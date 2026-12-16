@@ -183,6 +183,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Goiás — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiás)
 - Goiânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiânia)
 - União — clube que o ogol não tem; entra só pela RSSSF
+- 29 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Atlético-GO 2-1 União-GO
 
 ### 1950
 
@@ -1332,6 +1333,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Jataiense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jataiense)
 - Santa Helena — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- 167 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vencedor da final pelos jogos (Atlético-GO) diferente do campeão oficial (Goiás); fica o oficial
 
 ### 1997
@@ -1360,6 +1362,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Jataiense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jataiense)
 - Santa Helena — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- 30 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vice pela Wikipédia: CRAC (Futebol Nacional (CRAC) e Wikipédia (CRAC); o 2º da tabela é o Jataiense)
 
 ### 1998
@@ -1596,6 +1599,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Final: Aparecidense 0-0 Goiás (2018-04-01)
 - jogo só no ogol, incluído em Final: Goiás 3-1 Aparecidense (2018-04-08)
 - só na RSSSF (não achado no ogol): Anápolis 1-1 Iporá (2018-02-05)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Vila Nova-GO x Aparecidense 2018-03-28 -> 2018-03-04, Futebol Nacional (1ª fase, 04/03; o 2-2 de 27-28/03 é da semifinal; RC5-011))
 
 ### 2019
 

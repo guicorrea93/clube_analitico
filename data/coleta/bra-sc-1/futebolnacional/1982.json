@@ -1,0 +1,1388 @@
+{
+ "jogos_registrados": "172",
+ "jogos_com_resultado": "171",
+ "gols": "335",
+ "completude": "56.80",
+ "campeao": "Joinville",
+ "artilheiro": "Paulinho Cascavel (Criciúma) 16 gols",
+ "observacoes": "1ª Fase: Taça Santa Catarina",
+ "jogos": [
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-14",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-14",
+   "mandante": "Figueirense",
+   "placar": "5-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-14",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-14",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-14",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-14",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-17",
+   "mandante": "Blumenau EC",
+   "placar": "1-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-17",
+   "mandante": "Avaí",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-17",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-17",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-17",
+   "mandante": "Rio do Sul",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-17",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-20",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-20",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-20",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-20",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-20",
+   "mandante": "Chapecoense",
+   "placar": "3-2",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-20",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-23",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-23",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-23",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-23",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-23",
+   "mandante": "Joaçaba EC",
+   "placar": "1-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-23",
+   "mandante": "Rio do Sul",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-26",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-26",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-26",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-26",
+   "mandante": "Paysandu",
+   "placar": "2-2",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-26",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-26",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-29",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-29",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-29",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-29",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-29",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-08-29",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-01",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-01",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-01",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-01",
+   "mandante": "Blumenau EC",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-01",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-01",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-04",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-04",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-04",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-04",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-04",
+   "mandante": "Rio do Sul",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-04",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-07",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-07",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-07",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-07",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-07",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-07",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-10",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-10",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-10",
+   "mandante": "Internacional",
+   "placar": "0-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-10",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-10",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-11",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-14",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-14",
+   "mandante": "Paysandu",
+   "placar": "1-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-14",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-14",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-14",
+   "mandante": "Blumenau EC",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1982-09-14",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1982-09-19",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1982-09-19",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1982-09-22",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1982-09-22",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Decisão 3° Lugar",
+   "data": "1982-09-26",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Decisão 3° Lugar",
+   "data": "1982-09-29",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": "[Marcílio Dias 3° lugar]"
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1982-09-26",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1982-09-29",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Joinville campeão do 1° Turno]"
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Semifinal",
+   "data": "1982-09-18",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Semifinal",
+   "data": "1982-09-19",
+   "mandante": "Carlos Renaux",
+   "placar": "1-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Semifinal",
+   "data": "1982-09-19",
+   "mandante": "Rio do Sul",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Semifinal",
+   "data": "1982-09-19",
+   "mandante": "Paysandu",
+   "placar": "-",
+   "visitante": "Internacional",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Semifinal",
+   "data": "1982-09-22",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Chapecoense",
+   "nota": "[Jaci, Délcio, Almir]"
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Semifinal",
+   "data": "1982-09-22",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Semifinal",
+   "data": "1982-09-22",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Semifinal",
+   "data": "1982-09-22",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Final",
+   "data": "1982-09-26",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Final",
+   "data": "1982-09-26",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Final",
+   "data": "1982-09-26",
+   "mandante": "Carlos Renaux",
+   "placar": "4-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Final",
+   "data": "1982-09-26",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Final",
+   "data": "1982-09-29",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Figueirense cabeça de chave]"
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Final",
+   "data": "1982-09-29",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Internacional cabeça de chave]"
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Final",
+   "data": "1982-09-29",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão dos Cabeças de Chave - Final",
+   "data": "1982-09-29",
+   "mandante": "Joaçaba EC",
+   "placar": "0-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-03",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-03",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-03",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-03",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-03",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-03",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-06",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-06",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-06",
+   "mandante": "Joaçaba EC",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-06",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-06",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-06",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-10",
+   "mandante": "Rio do Sul",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-10",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-10",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-10",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-10",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-10",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-13",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-13",
+   "mandante": "Joaçaba EC",
+   "placar": "0-2",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-13",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-13",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-13",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-13",
+   "mandante": "Criciúma",
+   "placar": "4-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-17",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-17",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-17",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-17",
+   "mandante": "Joinville",
+   "placar": "1-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-17",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-17",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-20",
+   "mandante": "Internacional",
+   "placar": "7-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-20",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-20",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-20",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-20",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-20",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-24",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-24",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-24",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-24",
+   "mandante": "Rio do Sul",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-24",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-24",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-27",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-27",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-27",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-27",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-27",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-27",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-31",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-31",
+   "mandante": "Carlos Renaux",
+   "placar": "3-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-31",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-31",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-31",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-10-31",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-03",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-03",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-03",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-03",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-03",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-06",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-07",
+   "mandante": "Blumenau EC",
+   "placar": "1-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-07",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-10",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-10",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-10",
+   "mandante": "Rio do Sul",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1982-11-10",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de Final",
+   "data": "1982-11-14",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de Final",
+   "data": "1982-11-14",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de Final",
+   "data": "1982-11-14",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de Final",
+   "data": "1982-11-17",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Albeneir 45]"
+  },
+  {
+   "fase": "2° Turno - Quartas de Final",
+   "data": "1982-11-21",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Ademir]"
+  },
+  {
+   "fase": "2° Turno - Quartas de Final",
+   "data": "1982-11-21",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de Final",
+   "data": "1982-11-21",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Jorge]"
+  },
+  {
+   "fase": "2° Turno - Quartas de Final",
+   "data": "1982-11-21",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1982-11-24",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1982-11-24",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1982-11-28",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1982-11-28",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1982-12-01",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Paulinho Cascavel 81]"
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1982-12-05",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Criciúma campeão do 2° Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1982-12-08",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Zé Carlos Paulista 12p]"
+  },
+  {
+   "fase": "Final",
+   "data": "1982-12-11",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Dedé 13 | Paulo Santos 74] [Joinville campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9B099E08DD85D7178CA79DA978120F39&lang=pt-br"
+}

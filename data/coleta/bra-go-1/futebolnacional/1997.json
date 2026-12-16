@@ -1,0 +1,1508 @@
+{
+ "jogos_registrados": "187",
+ "jogos_com_resultado": "187",
+ "gols": "506",
+ "completude": "54.64",
+ "campeao": "Goiás",
+ "artilheiro": "Aloísio (Goiás) 27 gols",
+ "observacoes": "Os campeões de cada turno e os outros 6 melhores colocados passam para o Octagonal (2 grupos de 4 na verdade). Os dois mehores times, independente do grupo vão para a Semifinal. Os outros 2 são os vencedores dos turnos novamente e os vencedores da Semifinal decidem o título. Os 3 últimos somando os 2 turnos são rebaixados.",
+ "jogos": [
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-26",
+   "mandante": "Vila Nova",
+   "placar": "0-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-26",
+   "mandante": "CRAC",
+   "placar": "2-0",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-26",
+   "mandante": "Jataiense",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-26",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-26",
+   "mandante": "Aparecidense",
+   "placar": "1-2",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-26",
+   "mandante": "Santa Helena",
+   "placar": "1-0",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-29",
+   "mandante": "Goiás",
+   "placar": "4-0",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-29",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-29",
+   "mandante": "Bom Jesus",
+   "placar": "0-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-29",
+   "mandante": "Anápolis",
+   "placar": "1-2",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-29",
+   "mandante": "Santa Helena",
+   "placar": "3-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-01-29",
+   "mandante": "Itumbiara",
+   "placar": "0-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-02",
+   "mandante": "Vila Nova",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-02",
+   "mandante": "Goiás",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-02",
+   "mandante": "Anápolis",
+   "placar": "0-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-02",
+   "mandante": "Jataiense",
+   "placar": "3-2",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-02",
+   "mandante": "Bom Jesus",
+   "placar": "0-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-05",
+   "mandante": "Goiás",
+   "placar": "4-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-05",
+   "mandante": "Goiânia",
+   "placar": "0-2",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-05",
+   "mandante": "Anapolina",
+   "placar": "0-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-05",
+   "mandante": "Aparecidense",
+   "placar": "0-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-05",
+   "mandante": "América",
+   "placar": "3-0",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-05",
+   "mandante": "CRAC",
+   "placar": "3-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-08",
+   "mandante": "Itumbiara",
+   "placar": "1-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-08",
+   "mandante": "Vila Nova",
+   "placar": "2-0",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-08",
+   "mandante": "CRAC",
+   "placar": "3-1",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-08",
+   "mandante": "Jataiense",
+   "placar": "2-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-08",
+   "mandante": "Santa Helena",
+   "placar": "3-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-08",
+   "mandante": "Goiânia",
+   "placar": "3-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-13",
+   "mandante": "Anapolina",
+   "placar": "2-1",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-16",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-16",
+   "mandante": "Vila Nova",
+   "placar": "0-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-16",
+   "mandante": "Anapolina",
+   "placar": "1-2",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-16",
+   "mandante": "Bom Jesus",
+   "placar": "0-5",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-16",
+   "mandante": "América",
+   "placar": "0-3",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-16",
+   "mandante": "Itumbiara",
+   "placar": "3-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-19",
+   "mandante": "Anapolina",
+   "placar": "4-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-23",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-23",
+   "mandante": "Goiânia",
+   "placar": "2-2",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-23",
+   "mandante": "CRAC",
+   "placar": "1-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-23",
+   "mandante": "Aparecidense",
+   "placar": "0-2",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-02-23",
+   "mandante": "Anápolis",
+   "placar": "0-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-02",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-02",
+   "mandante": "Jataiense",
+   "placar": "1-0",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-02",
+   "mandante": "América",
+   "placar": "1-2",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-02",
+   "mandante": "Aparecidense",
+   "placar": "2-1",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-02",
+   "mandante": "Anapolina",
+   "placar": "2-2",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-02",
+   "mandante": "Santa Helena",
+   "placar": "1-4",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-05",
+   "mandante": "Aparecidense",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": "[América ficou com apenas 6 jogadores aos 82min quando esttava 2-2]"
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-08",
+   "mandante": "Goiânia",
+   "placar": "0-2",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-09",
+   "mandante": "Goiás",
+   "placar": "2-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-09",
+   "mandante": "CRAC",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-09",
+   "mandante": "Anápolis",
+   "placar": "2-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-09",
+   "mandante": "Bom Jesus",
+   "placar": "1-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-12",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-12",
+   "mandante": "CRAC",
+   "placar": "3-0",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-12",
+   "mandante": "Anápolis",
+   "placar": "1-0",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-12",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-12",
+   "mandante": "Jataiense",
+   "placar": "1-1",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-13",
+   "mandante": "Vila Nova",
+   "placar": "0-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-16",
+   "mandante": "Goiás",
+   "placar": "1-2",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-16",
+   "mandante": "Itumbiara",
+   "placar": "3-0",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-16",
+   "mandante": "Bom Jesus",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-16",
+   "mandante": "Anapolina",
+   "placar": "3-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-16",
+   "mandante": "Santa Helena",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-16",
+   "mandante": "Aparecidense",
+   "placar": "0-6",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-18",
+   "mandante": "Goiás",
+   "placar": "1-0",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-19",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-19",
+   "mandante": "Anápolis",
+   "placar": "0-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-19",
+   "mandante": "Jataiense",
+   "placar": "1-0",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-19",
+   "mandante": "CRAC",
+   "placar": "1-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-19",
+   "mandante": "Santa Helena",
+   "placar": "0-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-23",
+   "mandante": "Vila Nova",
+   "placar": "3-3",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-23",
+   "mandante": "Anapolina",
+   "placar": "1-4",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-23",
+   "mandante": "Itumbiara",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-23",
+   "mandante": "Goiânia",
+   "placar": "1-4",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-23",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1997-03-23",
+   "mandante": "Bom Jesus",
+   "placar": "0-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-26",
+   "mandante": "Goiás",
+   "placar": "5-1",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-26",
+   "mandante": "Goiânia",
+   "placar": "0-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-26",
+   "mandante": "Anápolis",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-26",
+   "mandante": "Bom Jesus",
+   "placar": "2-2",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-27",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-27",
+   "mandante": "Itumbiara",
+   "placar": "1-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-30",
+   "mandante": "Goiânia",
+   "placar": "0-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-30",
+   "mandante": "Vila Nova",
+   "placar": "2-0",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-30",
+   "mandante": "Aparecidense",
+   "placar": "0-3",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-30",
+   "mandante": "Anapolina",
+   "placar": "3-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-03-30",
+   "mandante": "Jataiense",
+   "placar": "2-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-03",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-06",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-06",
+   "mandante": "Aparecidense",
+   "placar": "1-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-06",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-06",
+   "mandante": "CRAC",
+   "placar": "1-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-06",
+   "mandante": "Santa Helena",
+   "placar": "1-2",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-06",
+   "mandante": "Itumbiara",
+   "placar": "0-3",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-08",
+   "mandante": "Vila Nova",
+   "placar": "2-4",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-09",
+   "mandante": "Anápolis",
+   "placar": "1-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-09",
+   "mandante": "Jataiense",
+   "placar": "3-1",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-09",
+   "mandante": "Santa Helena",
+   "placar": "2-0",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-09",
+   "mandante": "Bom Jesus",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-09",
+   "mandante": "Itumbiara",
+   "placar": "2-2",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-13",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-13",
+   "mandante": "Aparecidense",
+   "placar": "0-2",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-13",
+   "mandante": "Goiás",
+   "placar": "0-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-13",
+   "mandante": "Atlético",
+   "placar": "0-2",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-13",
+   "mandante": "Anapolina",
+   "placar": "1-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-13",
+   "mandante": "Bom Jesus",
+   "placar": "1-3",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-16",
+   "mandante": "Jataiense",
+   "placar": "1-2",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-16",
+   "mandante": "Aparecidense",
+   "placar": "0-4",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-16",
+   "mandante": "Goiás",
+   "placar": "3-1",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-16",
+   "mandante": "CRAC",
+   "placar": "1-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-16",
+   "mandante": "Anápolis",
+   "placar": "1-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-16",
+   "mandante": "Goiânia",
+   "placar": "1-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-20",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-20",
+   "mandante": "Goiás",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-20",
+   "mandante": "Jataiense",
+   "placar": "4-3",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-20",
+   "mandante": "Santa Helena",
+   "placar": "3-3",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-20",
+   "mandante": "Bom Jesus",
+   "placar": "2-1",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-20",
+   "mandante": "Itumbiara",
+   "placar": "2-1",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-23",
+   "mandante": "Itumbiara",
+   "placar": "2-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-23",
+   "mandante": "Vila Nova",
+   "placar": "3-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-23",
+   "mandante": "Goiás",
+   "placar": "2-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-23",
+   "mandante": "CRAC",
+   "placar": "1-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-23",
+   "mandante": "Anápolis",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-23",
+   "mandante": "Goiânia",
+   "placar": "4-1",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-27",
+   "mandante": "América",
+   "placar": "0-3",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-27",
+   "mandante": "Vila Nova",
+   "placar": "1-1",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-27",
+   "mandante": "Jataiense",
+   "placar": "0-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-27",
+   "mandante": "Santa Helena",
+   "placar": "1-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-27",
+   "mandante": "Atlético",
+   "placar": "0-2",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-04-27",
+   "mandante": "Anapolina",
+   "placar": "1-2",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-01",
+   "mandante": "Santa Helena",
+   "placar": "1-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-01",
+   "mandante": "Anapolina",
+   "placar": "3-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-01",
+   "mandante": "Goiânia",
+   "placar": "1-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-01",
+   "mandante": "Bom Jesus",
+   "placar": "1-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-01",
+   "mandante": "Itumbiara",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-01",
+   "mandante": "Aparecidense",
+   "placar": "0-3",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-04",
+   "mandante": "Vila Nova",
+   "placar": "2-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-04",
+   "mandante": "Anápolis",
+   "placar": "1-2",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-04",
+   "mandante": "Goiânia",
+   "placar": "2-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-04",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-04",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-04",
+   "mandante": "CRAC",
+   "placar": "8-0",
+   "visitante": "Aparecidense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-07",
+   "mandante": "Goiânia",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-07",
+   "mandante": "Vila Nova",
+   "placar": "3-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-07",
+   "mandante": "Aparecidense",
+   "placar": "1-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-07",
+   "mandante": "Bom Jesus",
+   "placar": "4-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-07",
+   "mandante": "Anapolina",
+   "placar": "1-2",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-07",
+   "mandante": "Itumbiara",
+   "placar": "4-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-10",
+   "mandante": "Jataiense",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-11",
+   "mandante": "Atlético",
+   "placar": "0-2",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-11",
+   "mandante": "Goiás",
+   "placar": "5-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-11",
+   "mandante": "Anápolis",
+   "placar": "4-1",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-11",
+   "mandante": "CRAC",
+   "placar": "2-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1997-05-11",
+   "mandante": "Santa Helena",
+   "placar": "0-1",
+   "visitante": "Bom Jesus",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-18",
+   "mandante": "CRAC",
+   "placar": "0-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-18",
+   "mandante": "Santa Helena",
+   "placar": "0-3",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-18",
+   "mandante": "Anápolis",
+   "placar": "0-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-18",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-21",
+   "mandante": "Vila Nova",
+   "placar": "2-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-21",
+   "mandante": "Jataiense",
+   "placar": "2-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-21",
+   "mandante": "Anápolis",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-21",
+   "mandante": "Goiás",
+   "placar": "2-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-25",
+   "mandante": "Jataiense",
+   "placar": "2-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-25",
+   "mandante": "CRAC",
+   "placar": "0-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-25",
+   "mandante": "Itumbiara",
+   "placar": "2-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-25",
+   "mandante": "Goiás",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-29",
+   "mandante": "Vila Nova",
+   "placar": "4-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-29",
+   "mandante": "Jataiense",
+   "placar": "1-1",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-29",
+   "mandante": "Goiás",
+   "placar": "3-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-05-29",
+   "mandante": "Itumbiara",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-06-01",
+   "mandante": "CRAC",
+   "placar": "2-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-06-01",
+   "mandante": "Santa Helena",
+   "placar": "4-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-06-01",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-06-01",
+   "mandante": "Itumbiara",
+   "placar": "0-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-06-07",
+   "mandante": "Vila Nova",
+   "placar": "0-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-06-07",
+   "mandante": "Santa Helena",
+   "placar": "2-1",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-06-07",
+   "mandante": "Goiás",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1997-06-07",
+   "mandante": "Anápolis",
+   "placar": "0-2",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-15",
+   "mandante": "Goiás",
+   "placar": "3-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-15",
+   "mandante": "Jataiense",
+   "placar": "3-2",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-18",
+   "mandante": "Vila Nova",
+   "placar": "1-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-18",
+   "mandante": "CRAC",
+   "placar": "4-3",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-21",
+   "mandante": "CRAC",
+   "placar": "5-2",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1997-06-24",
+   "mandante": "CRAC",
+   "placar": "1-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1997-06-29",
+   "mandante": "Goiás",
+   "placar": "4-1",
+   "visitante": "CRAC",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C4B10B821F65B17E29372CE2F8BC9FD6&lang=pt-br"
+}

@@ -1,0 +1,2121 @@
+{
+ "jogos_registrados": "234",
+ "jogos_com_resultado": "234",
+ "gols": "478",
+ "completude": "55.45",
+ "artilheiro": "Claudiomiro (Internacional) 10 gols",
+ "observacoes": "Primeiro Fase: Dois grupos de 9. Jogos dentro do grupo em turno e returno. Classificam-se os 5 primeiros de cada grupo Segunda Fase: Decagonal final. Turno e Returno. O melhor classificado é o campeão estadual de 1970. O nome da Taça (certame) era General Emílio Garrastazu Medici Pesquisa: Cristiano Diniz, Santiago Reis da Cruz",
+ "jogos": [
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-02-21",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Internacional(SM)",
+   "code": "74FACA79E0237CFA008489783D831BB7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-02-21",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Barroso-São José",
+   "code": "B726F247E03E0725B78EB229CDBC61C2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-02-21",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Gaúcho",
+   "code": "82F57303FCD72B52246CB28ADEE6C5A6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-02-22",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "8E67BADC15A11E8F6FC8566EE46A6DC6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-02-22",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "286E5E1F6A6C7034FE20D206F34625BF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-02-22",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "5776BA50C904C4444BEEF210F21E71D4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-02-22",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "1420B4E439BA88591C414BAB5CDBC36A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-02-26",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "3CB9D36A2D2BA79998A0F12AF55BC888",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-01",
+   "mandante": "Barroso-São José",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "B1BC10503644F1C3657989EB1BE9247A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-01",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "1ED809E6FD5726B1E8EB948714E9A7F1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-01",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "071AB85A070BAAF99D416A78BA3A995B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-01",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "0895A0E14AA4E8AF4D3048E3256B7AFB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-01",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "D8F7315C0B25AAAACA4DC47E0F9E73E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-01",
+   "mandante": "Guarany(B)",
+   "placar": "1-3",
+   "visitante": "Cruzeiro",
+   "code": "113E57A492A14266FEDC21580309EF0D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-08",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Barroso-São José",
+   "code": "AC64EDC1E07895CE318F396822A655AC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-08",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "1C3F49E004A185673881BA3883B07E1C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-08",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "6101B5AA19A22A6C65DFC0937F0DFA14",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-08",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "9ED8309F8B2A3104D75ADA2F646AB45E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-08",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "4B3D833CED32B15F8985CE825F0134A8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-08",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-2",
+   "visitante": "Pelotas",
+   "code": "EE08316DB666595C8C22D90EE3CBDE36",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-08",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "1147B235CE45FBA2C0DE7CC15E005C2F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-11",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "F5E2FF7558FB3C1254BA1D3B4A3B8733",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-15",
+   "mandante": "Grêmio",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "C45840CC8D4BCE647D667ED8D3BA945A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-15",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Gaúcho",
+   "code": "6CF052B85ADCFEA4D55215EE6A7ADBE2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-15",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "A79B765A1A8971A94E47760962695621",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-15",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "454BC3F28397B3CAEEC2E0806FF9064C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-15",
+   "mandante": "Pelotas",
+   "placar": "3-1",
+   "visitante": "Aimoré",
+   "code": "F18CD6B88D535DF705D07E63B48216C4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-15",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "3B142E7E32FDD9A17F65800A884AE456",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-15",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "37399015DE87842C7016BA96328E916E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-18",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Farroupilha",
+   "code": "04D8FCAD46204971A88335629354904C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-22",
+   "mandante": "Barroso-São José",
+   "placar": "0-2",
+   "visitante": "Esportivo",
+   "code": "49B2C96BEB32C8A0CB6BB03847F37ED2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-22",
+   "mandante": "Flamengo",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "8361722F52A7F5E75F74B2A67D66CEB3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-22",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "0725E76C03E522C15E599A7760A9C78F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1970 | Campeonato de Passo Fundo 1970]"
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-22",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "A6F1144085F5B9DFCE67485C13A90D1C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-22",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "BD50AE2137982B7BB46F519266FA8EC7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-22",
+   "mandante": "Santa Cruz",
+   "placar": "5-2",
+   "visitante": "Farroupilha",
+   "code": "65A55F84C3A668406CD6B3D8A3EF910D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-24",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "F3D8A725E2CEC457685216211B6E0B27",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-24",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "E2E7A6D73EA35AA8663170A266573A9F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-28",
+   "mandante": "Barroso-São José",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "DB03AC57F3D8A77BC88EB620C8C2CE1F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-28",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "E8C6B13BFCF9C538AA65D3AFCD0927F6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-28",
+   "mandante": "Pelotas",
+   "placar": "5-1",
+   "visitante": "Farroupilha",
+   "code": "32A3130220D542D1AC858FBD1FE10A35",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-29",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "14331FC6E606080C0A150386EB0CD444",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-29",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "76E97E14A81F0BB89A402F857EE3559D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-29",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "070709B98980BC0EE009B1FAFA4FA05D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-03-31",
+   "mandante": "Brasil",
+   "placar": "4-2",
+   "visitante": "Novo Hamburgo",
+   "code": "BBD8B5B032C8D0C8651DD273122740EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-05",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "FC36183034C78B0DD678521A5365B850",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-05",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Gaúcho",
+   "code": "FC618A3C3129D44547DCFEDE34C5C4C7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-05",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "B3F4D6B2B4504CBBBE8A18D101AFC221",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-05",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "AD4A7E688920D82D4195BD2A7F0DBE69",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-05",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "6A4864315AB3682EB2422DF03C073A75",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-07",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Barroso-São José",
+   "code": "522588463C5C87D501F129468CA1ACDA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-08",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Guarany(B)",
+   "code": "A1C7601E66744DC50C255952A9ED05F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-12",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "701FB2EAAED2712F23227DDE48EA5FD4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-12",
+   "mandante": "14 de Julho(PF)",
+   "placar": "3-1",
+   "visitante": "Esportivo",
+   "code": "25BFFD133F886E1368AF5FF727FBFFB0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-12",
+   "mandante": "Ypiranga",
+   "placar": "2-5",
+   "visitante": "Grêmio",
+   "code": "4D0BC0078CA80C0244825E6142D2BF32",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-12",
+   "mandante": "Cruzeiro",
+   "placar": "0-2",
+   "visitante": "Pelotas",
+   "code": "8A4BA7F2F99598F93FD1082632F44EE0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-12",
+   "mandante": "Farroupilha",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "AAA6F81992464F9800EF1E6C245180FA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-12",
+   "mandante": "Aimoré",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "433B8CB22E8CDD3C35DE8FCF621FD39A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-12",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "6B15C8DDC8B061DBD46CAA72001CDEB1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-12",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Barroso-São José",
+   "code": "3DF1AB93E1FD3E9DCAD37B4699091974",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-19",
+   "mandante": "Barroso-São José",
+   "placar": "2-2",
+   "visitante": "Ypiranga",
+   "code": "E963C317025289454245FD8A91E8C812",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-19",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "CD204B2BFA5D9F05F63E3E47C81811B6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-19",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "7B5209AF0B764B8AD05E282D3039A526",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-19",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "F5B118166C75632BBE12D063AB42865B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-19",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "Cruzeiro",
+   "code": "87329647D60A51F80C299362D79E8DF9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-19",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "CB1BF0442F76E86979B3D251C340A98D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-19",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "EDEA13BFB60557487F86A542F6AC14F6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-21",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "3D14ECED18EFD3580E5D1221431A39A3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-21",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "2984006F63C8A71A9C8EA87E2C0230C5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-21",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "C575B1DB27D009720343A431CD5A5DEA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-26",
+   "mandante": "Barroso-São José",
+   "placar": "1-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "78E6A608F8D52DD43CBB9FEFF8D84849",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-26",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "7FC575DCD727225498406044A491A21C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-26",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "6AFA7E28DCAC9D423558D108EAF2869F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-26",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "51DEDA3C16A5FBC580F4644D1CFFEF92",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-26",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "40C95606A1A4FB73CA217EAD6DEAA665",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-26",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "2D16CAB59E4D9F64A68F66288FE045AC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-26",
+   "mandante": "Guarany(B)",
+   "placar": "3-2",
+   "visitante": "Aimoré",
+   "code": "4462FFAC3F9EACB03F1A5E7E2E03E56A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-04-30",
+   "mandante": "Juventude",
+   "placar": "1-3",
+   "visitante": "Esportivo",
+   "code": "66E4106DDF54087A483803FFA4CEC5B7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-01",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "7BD6F13AF45FBFC962616E97AFA2123C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-01",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "CA82DA9216231DA3CF6CB415C09656B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-01",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "B0EE55286902288E7273442F461BD7FD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-03",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Barroso-São José",
+   "code": "2196FB51823D8C1523616411FF9999F7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-03",
+   "mandante": "Juventude",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "493370F893BE31E0DBFB134A2BE08DD0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-03",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "95EDB1482633A25DB52216856BD00214",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-03",
+   "mandante": "Guarany(B)",
+   "placar": "2-2",
+   "visitante": "Brasil",
+   "code": "FFD92BCDB3CBA5BDA94C6EE821A5853E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-03",
+   "mandante": "Farroupilha",
+   "placar": "0-5",
+   "visitante": "Novo Hamburgo",
+   "code": "132406D546F1B4963CF988AF32D41970",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-07",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "445A3C87749C14B682A219703D15B808",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-09",
+   "mandante": "Barroso-São José",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "0ECC0790275D17C57EFE7D828E8861BE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-09",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Novo Hamburgo",
+   "code": "2DEAFA60F1D96EAB33995B8E4D6A1FBB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-10",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "78B908176762352AF3DCF693FFBAF9A5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-10",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "1DC396D81856A438C04474EADED72BD1",
+   "nota": "[Gaúcho campeão citadino] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1970 | Campeonato de Passo Fundo 1970]"
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-10",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Internacional(SM)",
+   "code": "B8448021589C78ADB2B659E3DE8DA6AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-10",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "FBA4593CEB8C91241B6585CF107FA2A0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-10",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "57C7EE1DEDF72E49DE9EA0482966A7A7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-10",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "B5175E1EBC188653FADD21A96632F336",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-13",
+   "mandante": "Juventude",
+   "placar": "3-0",
+   "visitante": "Gaúcho",
+   "code": "2E80FE5A44AC1FBA47982BBA0B4BFC6E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-13",
+   "mandante": "Grêmio",
+   "placar": "4-1",
+   "visitante": "Flamengo",
+   "code": "C9F9EE9A15A96F636066634B89826DAC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-13",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "4DA0D54316EAED471E7C9F8FE8D41800",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-14",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "57DB053D81316F7C9DD24DF12FE716F1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-16",
+   "mandante": "Brasil",
+   "placar": "1-2",
+   "visitante": "Aimoré",
+   "code": "830247FBC76989278884F57FAABE39F4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-17",
+   "mandante": "Barroso-São José",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "06B88AC29B63A3FACC849D03A18D549A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-17",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "92D03D2BABEC1B6FDB9EC748DDD2EF42",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-17",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "EDE2C7DC2E150B665C4CF2AF010ED117",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-17",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "100913E8A708FCDFD562ECA811805F31",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-17",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "8F15FC1364A5EBFF480C7EB00E64B404",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-17",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "722A9F873A84F71BE11CBE4FEA064862",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-17",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "6012544298A1DF72FC84BB1D739F0801",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-20",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Ypiranga",
+   "code": "01BA424C49A7082B6E0AC29225621F34",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-21",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "16798B3592217913C7A5EA0DA0F94045",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-24",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "90D96C40800CCC4C183B876E21C93031",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-24",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "C8BD92E87A9CA1B841EF3B11CD0D246D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-24",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Barroso-São José",
+   "code": "E5F169C51C5B3C1A95A19CBE52E63C3D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-24",
+   "mandante": "Internacional(SM)",
+   "placar": "3-3",
+   "visitante": "Ypiranga",
+   "code": "DA8B8BC42C51B540590AA76E0FCD69EE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-24",
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Cruzeiro",
+   "code": "610A6127A020FA26DBADCF2426E96163",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-24",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "EBEAA028A10AB38C7045DB34CDC5483E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-24",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "767DB55988B247937ADC19DFD439F5A5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-24",
+   "mandante": "Novo Hamburgo",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "F8AD4A563B83535BBF65B5E27E39F5D7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-28",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "0C7A485F62325A0C87FB4AE2AD2B0F13",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-28",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "25CA10D98716501EE1F468AD8CA20DE4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-28",
+   "mandante": "Cruzeiro",
+   "placar": "4-0",
+   "visitante": "Farroupilha",
+   "code": "E0A8B14636D53B154FF0913FBB1C1DFB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-28",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "DDF8C67BA62DC8724B4FDABD7A57A9E2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-30",
+   "mandante": "Barroso-São José",
+   "placar": "1-2",
+   "visitante": "Internacional(SM)",
+   "code": "1A5368332534B5D4E75D918B236CA32F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-31",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "ABBF5F21A32DF6AEFC1CC7E9F6424B2B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-31",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "E4AAB94270B9DBD1A27FBBED9A240576",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-31",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "7C5C38F12251DE3B3A6EBE6E1485697F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-31",
+   "mandante": "Guarany(B)",
+   "placar": "2-4",
+   "visitante": "Internacional",
+   "code": "27F43102EFC3DB1992F81E67EFC28250",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-31",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Novo Hamburgo",
+   "code": "7C8BF11E19A50E99F0A1890D043C4D40",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-05-31",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "Farroupilha",
+   "code": "26478426530900CB1F245C976D785E2F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-03",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "5771A57AB3D1FA3BADF1C51BBD6FA853",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-04",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "9719106366E2EBA2BE52A3CFC3FED36D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-06",
+   "mandante": "Farroupilha",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "code": "D984E3DB96C17711DB287D8FA5AD4811",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-07",
+   "mandante": "Internacional(SM)",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "C03A7EA953CAE138F16E297B35675921",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-07",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-2",
+   "visitante": "Juventude",
+   "code": "7A95E688DEA3871AF1E516373AD4BA2D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-07",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Barroso-São José",
+   "code": "5375D65902225A088A23793B16D39ABB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-07",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "E9FBAF394D74CF1B155257D78D647CAD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-07",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "B5DD89818EA2ADC807118798833C61AB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-07",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "6D8DE79F082183A16AE43F8A17964E99",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-10",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Gaúcho",
+   "code": "3905D9D1197DFD0386585C3B40CF4257",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-13",
+   "mandante": "Brasil",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "code": "26306446210979A82991A8B1F2EE7868",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-14",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Barroso-São José",
+   "code": "D8BDFA7B035F14F6606AACC0C62AC621",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-14",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "C4AACECDF56C6B98C43BCCAF5125D46B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-14",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "6022ED115E2122CEF480C3DED38B7D5B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-14",
+   "mandante": "Pelotas",
+   "placar": "4-0",
+   "visitante": "Farroupilha",
+   "code": "26F5FEA9B6962DA79165BDF35178AC17",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1970-06-14",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "079EF7A57591C62E4CEBE1182A2A5C39",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-06-28",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "09551B89547E0B17FA25B4D3B8F4B75F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-01",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "1DC263CB29A059CF723B1B43707DA847",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-01",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "2A70C8E48C3EE22C3BD93D5DF925D212",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-05",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "41BE2A6DF1267487B092A256F8350BFA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-08",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "Internacional(SM)",
+   "code": "4D4C249CE3E7E3EF628EBE26CF5272D7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-08",
+   "mandante": "Pelotas",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "3114B85C862AE2DF4441744A468BF81F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-12",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "753422B785CE275B511B800011C63BE4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-12",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "0DF60FBAE292AFB60C7FB4E8F5B59D3D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-12",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "2230AD3E06A4BCBF812C107490726893",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-15",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "632CDE4651DAFEE2BEDBB10A9CEA0567",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-15",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "CC60DA2F11F657F7C29113D94B4D2DF5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-18",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "67C4A730EC1B5545F9654970F6DB8061",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-19",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "FC137B70319BA8BA569014D4A01F16F7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-19",
+   "mandante": "Flamengo",
+   "placar": "3-0",
+   "visitante": "Internacional(SM)",
+   "code": "611FFDA1391AB807F489189DCAC901CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-19",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-3",
+   "visitante": "Esportivo",
+   "code": "93C98184F527273D6F1DF77AE50D8202",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-19",
+   "mandante": "Santa Cruz",
+   "placar": "1-4",
+   "visitante": "Grêmio",
+   "code": "034FBE719B4C32B2345F922D6D5719BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-22",
+   "mandante": "Flamengo",
+   "placar": "3-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "33DE5187422E9DB8FF0D0A495E49F938",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-22",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "23E35980FD170ACCAC4CA23036C7A171",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-26",
+   "mandante": "Pelotas",
+   "placar": "0-3",
+   "visitante": "Flamengo",
+   "code": "6DBF3DB8D34AD1CB20FDAC8F4D382156",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-26",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "D4EDE6066040C870F99D50F1D3F214D1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-26",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "3BBB5081561A5BB0D9CF5FA989DB45FA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-26",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "0A18A12A0069FF1E285D61BCD5E36DFA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-26",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "85AB304EF45FB33D32B99362E6543389",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-29",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "A089684FFC1EBBBEED957125B9A15E03",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-29",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "A0F3A6D03477533F6238C26D5E3CC6FF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "7C00292C3F61D41B9F889D5E11A5BD62",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "4D93A3FF82F550BD73AAA47A99FC68F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "C593A5F9A6231E815AF80089E2014D7E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "FC096BC2ED863F496524E1767EF6E07D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "897D75973A27DA4DC8A223C22314A020",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-05",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "AD0198781EFC99E0A53A1430D97A13EA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-05",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "3CDF599CA6250B6FB8C7CA7A1FCE81F2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-08",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "59AACC7EA4702E0E2672003E8FA2094D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-09",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "6E7E09C632692F79C4E99EB3110B20AC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-09",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "BFF7155298D02BB7BD4BD7AFCDA552F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-09",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "B2AACEE6CB2319E9D38B72F0A6898A67",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-09",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "F8905E79046DA70B95A8AE39331180F4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-12",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "BB67EEB9EB63D34D3C08A67AA461F8FE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-12",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "56359483C9BE404061ABFA32AE017F8D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-16",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "FA959E5C3271DE616C3E2874E9925CEB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-16",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "2C499FED5C23145A6C25BA8F7286B8A7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-16",
+   "mandante": "Esportivo",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "58C153CA2FE0F576B170EC06AFABBFFF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-16",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "67D7F468A3CD555CA05B701D3D7C8A17",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-19",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "82D73C8F1C6EF561AB61C368458727A2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-19",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "7A25D104AD60AEE8E83F28C882338EA8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-22",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "1A343D0B98D70FC019E2FF561068C907",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-23",
+   "mandante": "Flamengo",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "DCF06C723BC0889AB5B88F3AD96B77B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-23",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "107C73AF38EBD229063748978C748E2C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-23",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "8FBAE1906CFC671FDD5EC55C2C579592",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-23",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "CA4A0AE649BB9E4444A274DFDF63C83F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-26",
+   "mandante": "Pelotas",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "A01F4699DBCDA76891CF031D689F1C1E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-26",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "6D2DCD97E11D3084CB727E805A3EA49F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-30",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "589A22E9B3C4CF96478DE6F75379C059",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-30",
+   "mandante": "Pelotas",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "E866AC92903B8367FC56D30DC789449B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-30",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "F44D554634B898890BC266C285B8675E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-30",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-4",
+   "visitante": "Cruzeiro",
+   "code": "B9872BA541B9706F1D1C1CFC2008CFF9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-02",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "411A3335BC771ED39710417B60EAAB35",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-02",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "0A8CFA06A258A53503780F5C26554A04",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-02",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-2",
+   "visitante": "Esportivo",
+   "code": "3744F8662EBA930502D230D91E513A58",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-06",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "C2516419CCBF2259E641302476CE9313",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-06",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "4967010C1309FFA7974F8FC99F916D64",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-06",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "8F9A05D8D5A8DD3AD1ED437E228B6BA2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-06",
+   "mandante": "Internacional(SM)",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "344CAD312ABBE70A79D6BF57187B52B3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-09",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "C8BB0489ACE5A7DCFF8AA554CBA1FD9E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-09",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Pelotas",
+   "code": "9C8AC8FBBAF4C707E856C0750D03E209",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-13",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "A22468C2489D0E4FBEE447C15AF4FE6C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-13",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "604E23910A778E33249706145C532910",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-13",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "2DB3786BB1C59AA44BF7B4670608F3B4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-13",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "code": "18B21EA9CC6F5F212A1FEFB2D4D661CB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-13",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "6059455A2415526997330E7DCD4FC24C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-16",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "2617268297FFE1F99CEC093D7EBDCBE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-16",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "76F9E2B2DA013EC9B941252AAA21774B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-20",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "0F6D06D07D57BE9C51E8EE33781951B3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-20",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "8EAD564DABC68DE20DF0FCDBE37BDFD0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-20",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "4A7CCC4FFD9057F2E56E3805BA9A07D5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-20",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "31BEBAFCE4ACBEA7970D781F7BB5F851",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-20",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "39E1BFCA5F6511B098F0E4543252434F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-23",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "B12342F6B758C11A9C9AE787B3D52131",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-23",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "473288B673AA0D6B9C52C6A08AE3A16B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-23",
+   "mandante": "Novo Hamburgo",
+   "placar": "4-2",
+   "visitante": "Internacional(SM)",
+   "code": "5EE3385CC7945E2894EE381118302D9C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-27",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "00B1886A01721B6672125926DB6923DE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-27",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "8324009E9A9883299376C7241F82177D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-27",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "262C34CE197758E4F88059D9387AC71C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-27",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "131FCDBB2C26ADEA0D841107DAB627B6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-27",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "280063473D62736EA8D041AE44C3D0CB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-10-04",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "D784D75EB4F63B020DCC202668B9B218",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-10-04",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "6F7CECC5CB5E0BDA2B19698FD0126857",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-10-04",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "5D1E93BDFF48DF262C3579D659D2D018",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-10-04",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "C960FD768837FDFCA48AF3966F883997",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-10-04",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Novo Hamburgo",
+   "code": "ACD0E741343D38998841D940C08CAB9D",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=181AF3A2B0FC6526B600F85B13013CAB&lang=pt-br",
+ "temporada_fn": "1970",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Grêmio",
+ "campeao": "Internacional"
+}

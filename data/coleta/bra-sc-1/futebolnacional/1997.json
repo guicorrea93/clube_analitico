@@ -1,0 +1,876 @@
+{
+ "jogos_registrados": "108",
+ "jogos_com_resultado": "108",
+ "gols": "312",
+ "completude": "54.74",
+ "campeao": "Avaí",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-15",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Jaraguá AC",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Tubarão FC",
+   "placar": "1-0",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Jaraguá AC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Alto Vale",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-20",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Tubarão FC",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Criciúma",
+   "placar": "4-2",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Jaraguá AC",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-02-27",
+   "mandante": "Alto Vale",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Jaraguá AC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Joinville",
+   "placar": "4-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Alto Vale",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-05",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-05",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-05",
+   "mandante": "Alto Vale",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-05",
+   "mandante": "Blumenau EC",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-05",
+   "mandante": "Tubarão FC",
+   "placar": "1-2",
+   "visitante": "Jaraguá AC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Jaraguá AC",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Chapecoense",
+   "placar": "2-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "Criciúma",
+   "placar": "9-1",
+   "visitante": "Jaraguá AC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Tubarão FC",
+   "placar": "3-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Jaraguá AC",
+   "placar": "0-3",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Joinville",
+   "placar": "6-2",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Criciúma",
+   "placar": "1-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Alto Vale",
+   "placar": "5-2",
+   "visitante": "Jaraguá AC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1997-03-26",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1997-03-26",
+   "mandante": "Alto Vale",
+   "placar": "0-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1997-03-30",
+   "mandante": "Chapecoense",
+   "placar": "4-3",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1997-03-30",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Pro 0-0]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1997-04-03",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1997-04-06",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": "[Avaí campeão do 1° Turno]"
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-12",
+   "mandante": "Alto Vale",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-12",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-13",
+   "mandante": "Blumenau EC",
+   "placar": "3-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-13",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Jaraguá AC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-13",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-16",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-16",
+   "mandante": "Jaraguá AC",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-16",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-16",
+   "mandante": "Tubarão FC",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-16",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-20",
+   "mandante": "Chapecoense",
+   "placar": "4-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-20",
+   "mandante": "Alto Vale",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-20",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-20",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-20",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Jaraguá AC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-23",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-23",
+   "mandante": "Jaraguá AC",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-23",
+   "mandante": "Tubarão FC",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-23",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-23",
+   "mandante": "Avaí",
+   "placar": "0-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-27",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-27",
+   "mandante": "Jaraguá AC",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-27",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-27",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-04-27",
+   "mandante": "Joinville",
+   "placar": "3-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-01",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Jaraguá AC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-01",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-01",
+   "mandante": "Tubarão FC",
+   "placar": "4-3",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-01",
+   "mandante": "Alto Vale",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-01",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-04",
+   "mandante": "Chapecoense",
+   "placar": "4-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-04",
+   "mandante": "Jaraguá AC",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-04",
+   "mandante": "Tubarão FC",
+   "placar": "3-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-04",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-04",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-11",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-11",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-11",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Jaraguá AC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-11",
+   "mandante": "Alto Vale",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-11",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-18",
+   "mandante": "Chapecoense",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-18",
+   "mandante": "Joinville",
+   "placar": "7-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-18",
+   "mandante": "Jaraguá AC",
+   "placar": "1-1",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-18",
+   "mandante": "Tubarão FC",
+   "placar": "3-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1997-05-18",
+   "mandante": "Avaí",
+   "placar": "4-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1997-05-21",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1997-05-21",
+   "mandante": "Chapecoense",
+   "placar": "2-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1997-05-25",
+   "mandante": "Joinville",
+   "placar": "4-3",
+   "visitante": "Figueirense",
+   "nota": "[Pro 0-0]"
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1997-05-25",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": "[Pro 1-0]"
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1997-05-28",
+   "mandante": "Tubarão FC",
+   "placar": "5-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1997-05-31",
+   "mandante": "Joinville",
+   "placar": "1-2",
+   "visitante": "Tubarão FC",
+   "nota": "[Tubarão campeão do 2° Turno]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-04",
+   "mandante": "Chapecoense",
+   "placar": "2-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-04",
+   "mandante": "Joinville",
+   "placar": "0-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-07",
+   "mandante": "Tubarão FC",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Pro 1-0]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-08",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1997-06-15",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1997-06-22",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Tubarão FC",
+   "nota": "[Avaí campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=40C5B925D48A7FFFF76E9D7F156CC678&lang=pt-br"
+}

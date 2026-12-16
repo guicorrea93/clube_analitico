@@ -1,0 +1,33 @@
+{
+ "jogos_registrados": "2",
+ "jogos_com_resultado": "2",
+ "gols": "8",
+ "completude": "56.50",
+ "artilheiro": null,
+ "observacoes": "Coritiba campeão e Guarani vice-campeão",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1932-04-03",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Guarany",
+   "code": "7C3AD5F2DBBF50BC6F8D22781C138787",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1932-04-10",
+   "mandante": "Guarany",
+   "placar": "2-3",
+   "visitante": "Coritiba",
+   "code": "742E13FA8D9F73AA7B67BE509CF889D8",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C778BEBA253EAC2F2B427BDC0E7E7777&lang=pt-br",
+ "temporada_fn": "1931",
+ "campeao_fn": "Coritiba",
+ "vice_fn": "Guarani",
+ "campeao": "Coritiba"
+}

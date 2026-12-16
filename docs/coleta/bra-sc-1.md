@@ -81,7 +81,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1985 | RSSSF | 13 | 354 (0) | 673 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 10 | 166 (0) | 327 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 10 | 195 (0) | 404 | 0 | 0 / 1 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 12 | 173 (0) | 372 | 12 | 0 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 12 | 173 (0) | 372 | 0 | 0 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 12 | 258 (0) | 508 | 34 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 12 | 206 (0) | 408 | 96 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 14 | 332 (0) | 688 | 0 | 8 / 1 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -175,7 +175,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
 - Adolpho Konder — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Adolpho Konder)
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
-- campeão pela lista oficial, Caxias-SC; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
+- 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1930
 
@@ -221,6 +221,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Iris — clube que o ogol não tem; entra só pela RSSSF
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tamandaré — clube que o ogol não tem; entra só pela RSSSF
+- 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 8 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Atlético Catarinense de Florianópolis 2-1 Tamandaré
 - vencedor da final pelos jogos (Atlético Catarinense de Florianópolis) diferente do campeão oficial (Figueirense); fica o oficial
 - vice pela Wikipédia: Iris (Futebol Nacional (Íris) e Wikipédia (Íris); o 2º da tabela é o Atlético Catarinense de Florianópolis)
 
@@ -240,6 +242,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - São Luiz — clube que o ogol não tem; entra só pela RSSSF
 - Tamandaré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tamandaré)
 - Ypiranga — clube que o ogol não tem; entra só pela RSSSF
+- 5 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Figueirense 4-2 Iris
 - vencedor da final pelos jogos (Pery Ferroviário) diferente do campeão oficial (Figueirense); fica o oficial
 - vice pela Wikipédia: Iris (Futebol Nacional (Íris) e Wikipédia (Íris); o 2º da tabela é o Pery Ferroviário)
 
@@ -253,6 +256,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Iris — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Iris)
 - Tamandaré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tamandaré)
+- 11 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Figueirense 10-2 Iris
 - vice pela Wikipédia: Caxias-SC (Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o Avaí)
 
 ### 1938
@@ -351,6 +355,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
 - Ipiranga — clube que o ogol não tem; entra só pela RSSSF
 - Paula Ramos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paula Ramos-SC)
+- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 5 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Blumenau 2-2 Paula Ramos-SC
 
 ### 1949
 
@@ -391,6 +397,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Estivadores — clube que o ogol não tem; entra só pela RSSSF
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
+- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1952
 
@@ -429,11 +436,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Cruzeiro-SC x Ferroviário-SC 1955-02-06 -> 1955-02-13, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1955
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Caxias-SC 2-2 Blumenau
 
 ### 1956
 
@@ -507,6 +516,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paula Ramos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paula Ramos-SC)
 - Seleto — clube que o ogol não tem; entra só pela RSSSF
 - Vasto Verde — clube que o ogol não tem; entra só pela RSSSF
+- 12 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Atlético Operário 1-2 Paula Ramos-SC
 - campeão pela lista oficial, Paula Ramos-SC; o 1º pela soma dos jogos da última fase é América-SC (desempate, jogo extra ou pontos tirados fora de campo)
 - vice pela Wikipédia: Caxias-SC (Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o América-SC)
 
@@ -526,6 +537,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Metropol — clube que o ogol não tem; entra só pela RSSSF
 - Paula Ramos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paula Ramos-SC)
+- 13 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 7 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Metropol 4-1 Blumenau
 - vencedor da final pelos jogos (Avaí) diferente do campeão oficial (Metropol); fica o oficial
 
 ### 1961
@@ -542,6 +555,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Metropol — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Metropol)
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
+- 13 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Metropol
 
 ### 1962
@@ -572,7 +586,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Metropol — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Metropol)
 - Ypiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ypiranga-SC)
-- campeão pela lista oficial, Metropol; o 1º pela soma dos jogos da última fase é Caxias-SC (desempate, jogo extra ou pontos tirados fora de campo)
+- 15 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Guarani-SC 0-3 Metropol
 - vice pela Wikipédia: Marcílio Dias (Futebol Nacional (Marcílio Dias) e Wikipédia (Marcílio Dias); o 2º da tabela é o Carlos Renaux)
 
 ### 1963
@@ -926,7 +941,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
-- campeão pela lista oficial, América-SC; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
+- 145 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Almirante Barroso None-None Hercílio Luz
 
 ### 1972
 
@@ -1136,6 +1152,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Operário-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
+- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Concordiense 0-2 Criciúma
 - vice pela Wikipédia: Chapecoense (Futebol Nacional (Chapecoense) e Wikipédia (Chapecoense); o 2º da tabela é o Internacional-SC)
 
 ### 1979
@@ -1232,6 +1250,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Rio do Sul — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio do Sul)
+- 109 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 82 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Chapecoense 0-1 Blumenau
 
 ### 1983
 
@@ -1351,23 +1371,25 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paysandú — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Prospera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
+- 32 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Internacional-SC 0-2 Paysandu-SC
 
 ### 1988
 
 - tabela publicada x jogos — 1º Turno - Fase final / -: Figueirense tabela [12, 2, 5, 5, 12, 20] jogos [12, 2, 4, 6, 11, 20] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno - Fase final / -: Próspera tabela [12, 1, 5, 6, 10, 16] jogos [12, 2, 4, 6, 10, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Criciúma tabela [10, 6, 3, 1, 11, 5] jogos [37, 19, 10, 8, 49, 28] — a tabela conta 10 jogos e as fontes trazem 37
-- tabela publicada x jogos — 2º Turno / -: Marcílio Dias tabela [10, 4, 5, 1, 15, 8] jogos [38, 13, 12, 13, 58, 51] — a tabela conta 10 jogos e as fontes trazem 38
-- tabela publicada x jogos — 2º Turno / -: Joinville tabela [10, 5, 2, 3, 16, 10] jogos [40, 15, 13, 12, 52, 41] — a tabela conta 10 jogos e as fontes trazem 40
-- tabela publicada x jogos — 2º Turno / -: Blumenau tabela [10, 4, 4, 2, 12, 7] jogos [34, 13, 12, 9, 35, 31] — a tabela conta 10 jogos e as fontes trazem 34
-- tabela publicada x jogos — 2º Turno / -: Figueirense tabela [10, 4, 4, 2, 12, 8] jogos [22, 6, 8, 8, 23, 28] — a tabela conta 10 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2º Turno / -: Avaí tabela [10, 4, 4, 2, 9, 7] jogos [34, 18, 9, 7, 43, 31] — a tabela conta 10 jogos e as fontes trazem 34
-- tabela publicada x jogos — 2º Turno / -: Chapecoense tabela [10, 4, 2, 4, 10, 11] jogos [22, 7, 6, 9, 18, 25] — a tabela conta 10 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2º Turno / -: Próspera tabela [10, 2, 5, 3, 8, 11] jogos [22, 4, 9, 9, 18, 26] — a tabela conta 10 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2º Turno / -: Brusque tabela [10, 1, 5, 4, 8, 12] jogos [32, 8, 13, 11, 31, 31] — a tabela conta 10 jogos e as fontes trazem 32
-- tabela publicada x jogos — 2º Turno / -: Internacional-SC tabela [10, 2, 3, 5, 11, 17] jogos [22, 3, 9, 10, 17, 30] — a tabela conta 10 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2º Turno / -: Hercílio Luz tabela [10, 0, 6, 4, 7, 13] jogos [22, 3, 10, 9, 16, 28] — a tabela conta 10 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2º Turno / -: Ferroviário-SC tabela [10, 0, 5, 5, 3, 13] jogos [21, 3, 11, 7, 12, 22] — a tabela conta 10 jogos e as fontes trazem 21
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Criciúma tabela [10, 6, 3, 1, 11, 5] jogos [37, 19, 10, 8, 49, 28] — a tabela conta 10 jogos e as fontes trazem 37
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Marcílio Dias tabela [10, 4, 5, 1, 15, 8] jogos [38, 13, 12, 13, 58, 51] — a tabela conta 10 jogos e as fontes trazem 38
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Joinville tabela [10, 5, 2, 3, 16, 10] jogos [40, 15, 13, 12, 52, 41] — a tabela conta 10 jogos e as fontes trazem 40
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Blumenau tabela [10, 4, 4, 2, 12, 7] jogos [34, 13, 12, 9, 35, 31] — a tabela conta 10 jogos e as fontes trazem 34
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Figueirense tabela [10, 4, 4, 2, 12, 8] jogos [22, 6, 8, 8, 23, 28] — a tabela conta 10 jogos e as fontes trazem 22
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Avaí tabela [10, 4, 4, 2, 9, 7] jogos [34, 18, 9, 7, 43, 31] — a tabela conta 10 jogos e as fontes trazem 34
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Chapecoense tabela [10, 4, 2, 4, 10, 11] jogos [22, 7, 6, 9, 18, 25] — a tabela conta 10 jogos e as fontes trazem 22
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Próspera tabela [10, 2, 5, 3, 8, 11] jogos [22, 4, 9, 9, 18, 26] — a tabela conta 10 jogos e as fontes trazem 22
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Brusque tabela [10, 1, 5, 4, 8, 12] jogos [32, 8, 13, 11, 31, 31] — a tabela conta 10 jogos e as fontes trazem 32
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Internacional-SC tabela [10, 2, 3, 5, 11, 17] jogos [22, 3, 9, 10, 17, 30] — a tabela conta 10 jogos e as fontes trazem 22
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Hercílio Luz tabela [10, 0, 6, 4, 7, 13] jogos [22, 3, 10, 9, 16, 28] — a tabela conta 10 jogos e as fontes trazem 22
+- tabela publicada x jogos — 2º Turno - Segunda fase / -: Ferroviário-SC tabela [10, 0, 5, 5, 3, 13] jogos [21, 3, 11, 7, 12, 22] — a tabela conta 10 jogos e as fontes trazem 21
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): BRUSQUE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CHAPECOENSE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRICIÚMA
@@ -1392,6 +1414,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - MARCÍLIO DIAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - PRÓSPERA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
+- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1989
 
@@ -1486,6 +1509,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
+- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vencedor da final pelos jogos (Criciúma) diferente do campeão oficial (Brusque); fica o oficial
 - vice pela Wikipédia: Avaí (Futebol Nacional (Avaí) e Wikipédia (Avaí); o 2º da tabela é o Criciúma)
 
@@ -1640,6 +1664,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
+- 13 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Tubarão FC 1-0 Chapecoense
 
 ### 1998
 
@@ -1667,6 +1693,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcilio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarao — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
+- 114 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Avaí 2-1 Chapecoense
 
 ### 1999
 
@@ -1709,6 +1737,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Kindermann — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Avaí/Kindermann)
 - Lages — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lages)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
+- 161 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Avaí 3-2 Tubarão FC
 - vice pela Wikipédia: Avaí (Futebol Nacional (Avaí) e Wikipédia (Avaí); o 2º da tabela é o Criciúma)
 
 ### 2000

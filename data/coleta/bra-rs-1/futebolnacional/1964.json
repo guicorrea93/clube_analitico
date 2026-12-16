@@ -1,0 +1,1203 @@
+{
+ "jogos_registrados": "132",
+ "jogos_com_resultado": "132",
+ "gols": "349",
+ "completude": "58.79",
+ "artilheiro": "Oli (Aimoré) 13 gols",
+ "observacoes": "As doze equipes se enfrentam em turno e returno. O clube com mais pontos é declarado o campeão e representará o Rio Grande do Sul na Taça Brasil 1965. O primeiro critério de desempate é saldo de gols. O último colocado enfrenta o campeão da Divisão de Acesso para definir o último integrante do Campeonato Gaúcho - Divisão Especial 1965. Este confronto é conhecido como Torneio da Morte. Pesquisa: Cristiano Diniz, João Lopes (SumulasTchê)",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-02",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Guarany(B)",
+   "code": "C26B04C5DA09A50A8CD92F6B89794074",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-03",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Floriano",
+   "code": "79C3A844BDF2A24ECDB998D09D77471B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-03",
+   "mandante": "Flamengo",
+   "placar": "3-2",
+   "visitante": "Cruzeiro",
+   "code": "2E9E2575181A501E8D584801BA4C942B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-03",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "26D49B11E8A9416EC96AC7D5B78E91EF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-03",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "872F63BD7125EA215077FB45F8ED75C3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-10",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Rio Grande",
+   "code": "33ADC6E71A50CAE701E814B85D247227",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-10",
+   "mandante": "Floriano",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "9834BDA6CBE77FACFE7DF846E423EA8F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-10",
+   "mandante": "Juventude",
+   "placar": "3-2",
+   "visitante": "Brasil",
+   "code": "F9C9CBF885BDD54A2B0A98FB0932921F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-10",
+   "mandante": "Pelotas",
+   "placar": "3-0",
+   "visitante": "Aimoré",
+   "code": "D2913FFD688D6F864C88ABD230DCA712",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-10",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "015E1BA1EAB667F284DE7A9279713758",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-17",
+   "mandante": "Cruzeiro",
+   "placar": "2-3",
+   "visitante": "Internacional",
+   "code": "1A0BE8B329823AB06E97441D728D4499",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1964 | Campeonato de Porto Alegre 1964]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-17",
+   "mandante": "Aimoré",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "B1D789A9B01164F403DDA7F6D62CB006",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-17",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "CE553E3C75C0CC991A8EC92B1119C4DD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-17",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "14037A9E50BA0CD9518B546219FAC2E9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-17",
+   "mandante": "Rio Grande",
+   "placar": "4-1",
+   "visitante": "Farroupilha",
+   "code": "A8CA0337B5886E592A6736AC1EA579A7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-23",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "D266C7C51F02A01873FDB0713A7E8E18",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-24",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "FC2F50EC7316DC269626AD98EECBBB26",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-24",
+   "mandante": "Farroupilha",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "AE37FC12B8B080C19A3EAC671ECF5B3E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-24",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Rio Grande",
+   "code": "BCB0CCB04128C9FB26FC91B16E30F333",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-24",
+   "mandante": "Floriano",
+   "placar": "3-2",
+   "visitante": "Cruzeiro",
+   "code": "377B909DDDED3E3AB7D2A03BB8422334",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-31",
+   "mandante": "Rio Grande",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "3E2F18B9B982749E329069F66CC5F02D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-31",
+   "mandante": "Aimoré",
+   "placar": "1-3",
+   "visitante": "Brasil",
+   "code": "07AFECABB0CDF74D121453EF99953AE4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-31",
+   "mandante": "Grêmio",
+   "placar": "8-0",
+   "visitante": "Cruzeiro",
+   "code": "FAADBD1C6E66E3E6DF9A1AEFA9797564",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1964 | Campeonato de Porto Alegre 1964]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-31",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Floriano",
+   "code": "F67EBFA6251426BB6AAB1EF6BA61A699",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-05-31",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "7B219A9C75FF980EF737AA0279960AA2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-06",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Rio Grande",
+   "code": "CAA6E07D836B0464975916B504480B0A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-07",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Farroupilha",
+   "code": "BBD48026FF99C08D160AAA3F44B3BA34",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-07",
+   "mandante": "Guarany(B)",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "480AE12CD1810D46A74C9949D77FC8EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-07",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Floriano",
+   "code": "4DAA084228084743B02FD36FE3EB5F0A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-07",
+   "mandante": "Flamengo",
+   "placar": "2-2",
+   "visitante": "Aimoré",
+   "code": "F47A2167FC12676068BAA130E8AE479E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-13",
+   "mandante": "Floriano",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "A51B1F1E8074F55749B3D8E7BAB31527",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-14",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "92BA89A300FCB0CF10E754474A955B40",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-14",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "C37D6C08899438B83212BD8CD385970F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-14",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "59D8111D8FA7C9A660C5D332D4E3D511",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-14",
+   "mandante": "Aimoré",
+   "placar": "4-0",
+   "visitante": "Rio Grande",
+   "code": "9D4D17178A6FD0A1D736761CD7A99435",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-14",
+   "mandante": "Guarany(B)",
+   "placar": "3-1",
+   "visitante": "Cruzeiro",
+   "code": "D434F92159EC32F5A1B31561B320A285",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-20",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "77248C93EB2E1692958810E33C538FB4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-20",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "BFE86EC98FD9D007C0F193362AEE7E80",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-21",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "E6D35005E12EE288FB22CD7DB092F2CB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-21",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "Aimoré",
+   "code": "1FA9C0F71A52877E16BE86B5389B46F8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-21",
+   "mandante": "Rio Grande",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "516D7B2D75BB1DA84353402A877AF7D1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-28",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "4F41A1B5FBA9BCB3FE47B73D1A0FF067",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-28",
+   "mandante": "Rio Grande",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "711C79EE084A0F6C83788E4EB7DA7E12",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-28",
+   "mandante": "Farroupilha",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "81F74892DC5EBBCF95C42B43E29E69C6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-28",
+   "mandante": "Juventude",
+   "placar": "4-0",
+   "visitante": "Flamengo",
+   "code": "840E6915D7505A9254CFC30E556942C4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-06-28",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Floriano",
+   "code": "F6931F58A80DE29563731843E2709FDC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-04",
+   "mandante": "Cruzeiro",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "DB86AE2ADE2A040579B3C40B1D85164B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-05",
+   "mandante": "Juventude",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "92BE830EA3C3371586C0BBC418FC4944",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-05",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "CE0137DD7CEEB87E875BB7D98E9501F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-05",
+   "mandante": "Pelotas",
+   "placar": "3-2",
+   "visitante": "Flamengo",
+   "code": "3970F314F57ED3701341F02023D9FC97",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-05",
+   "mandante": "Floriano",
+   "placar": "0-0",
+   "visitante": "Rio Grande",
+   "code": "E73477C0785D60CE97DAB80524647CE5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-12",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Floriano",
+   "code": "190FCC0380BC8FD41A2953DAF931CB69",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-12",
+   "mandante": "Flamengo",
+   "placar": "2-3",
+   "visitante": "Internacional",
+   "code": "674422D808CF0F2F2F20A3C5337A7A67",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-12",
+   "mandante": "Rio Grande",
+   "placar": "2-3",
+   "visitante": "Juventude",
+   "code": "7585F0867649201BC3DC13811C64B5AC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-12",
+   "mandante": "Aimoré",
+   "placar": "5-0",
+   "visitante": "Farroupilha",
+   "code": "C85A9FD512E52ADB4C32B2F24D15E58B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-12",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "Pelotas",
+   "code": "CDBE9EA2571781A18F7C90AF1DD70A0E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-19",
+   "mandante": "Floriano",
+   "placar": "2-2",
+   "visitante": "Aimoré",
+   "code": "4E1FD58E3E7B394907CD712E7929B522",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-19",
+   "mandante": "Cruzeiro",
+   "placar": "1-2",
+   "visitante": "Brasil",
+   "code": "433BC18FD05D5D346D625F8A3A09A005",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-19",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Rio Grande",
+   "code": "CA9FA3995CBFC75DA053320F72FA7CF5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-19",
+   "mandante": "Flamengo",
+   "placar": "1-2",
+   "visitante": "Farroupilha",
+   "code": "F41047F9738C8A34421AD1AB4E425A5F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-19",
+   "mandante": "Guarany(B)",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "4BCACC3FA9E16D2C2318812CBD32936B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-25",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Cruzeiro",
+   "code": "F005DB7C3B4C6EB1FBF5C089AC59C1A6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-26",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "9927ACC506486D2461B32F90C01804BC",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1964 | Campeonato de Porto Alegre 1964]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-26",
+   "mandante": "Brasil",
+   "placar": "3-2",
+   "visitante": "Farroupilha",
+   "code": "BAF331C4896FB7A96FFA681284277916",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-26",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Floriano",
+   "code": "F1179EB7D451955E2C07CF081DB2B7D3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-07-26",
+   "mandante": "Aimoré",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "290940B883559A014D1AE78204F8D83C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-08",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "6DC80FA74E4398645D95C80B7985D112",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-08",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "Rio Grande",
+   "code": "2B7909A7EB262EB3395D93E70FBABE1E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-09",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "375C2D1FCDCFDA556592E676E4F6AB74",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-09",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "27CD70769B1FDB8EDB26B4A985A5C77F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-09",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "C1A34D73B61E94F2F14C93540244150D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-16",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Floriano",
+   "code": "B8260B03B694CAD47B7BA1CD7C3050F7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-16",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Farroupilha",
+   "code": "A2017B403092756F3F1C860EC79B01B7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-16",
+   "mandante": "Juventude",
+   "placar": "4-2",
+   "visitante": "Guarany(B)",
+   "code": "8AB9273ED189F39FF323960271386D32",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-16",
+   "mandante": "Rio Grande",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "40B1A5CBC8958C56374468363E3DF277",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-16",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "529324225F840C4877CE1635D7F2B8B7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-23",
+   "mandante": "Cruzeiro",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "DB06450530D948C3963F9A888F127B60",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1964 | Campeonato de Porto Alegre 1964]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-23",
+   "mandante": "Farroupilha",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "4AFAB9F6628ACDD9FCCB3095D96FDB49",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-23",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "EC85A4B66AD64778902E0EE45F3A799C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-23",
+   "mandante": "Floriano",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "1B046A3DA18A69A2E359D71A8C74EC98",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-23",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "ED3F3A9492E0E0B48834BBB5C5F4970A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-29",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Floriano",
+   "code": "C552FCFD6ED727B37FFE482A450DCBB6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-30",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Guarany(B)",
+   "code": "981CA2FE8AADCF4A3009FA63549AAEB9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-30",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "298A667FD23D73F8F8ED442894E394BD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-30",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "7FC76D4A3E2983FD915B57684D5D44BD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-30",
+   "mandante": "Aimoré",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "51BDBE32363D0E2D983887FA995FA15E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-08-30",
+   "mandante": "Rio Grande",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "7BECDFAB8B3D9E64B11E23CC6AE1C264",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-06",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Rio Grande",
+   "code": "EA781F8F81615C4BE19D496DBCA84167",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-06",
+   "mandante": "Farroupilha",
+   "placar": "6-2",
+   "visitante": "Aimoré",
+   "code": "65B530615C321C789E9F18269968F5B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-06",
+   "mandante": "Juventude",
+   "placar": "3-0",
+   "visitante": "Flamengo",
+   "code": "52E4EEFA3F772C35F116B8C3234C22BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-06",
+   "mandante": "Floriano",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "CD20EB296AABA53F1390B576EA63AF58",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-06",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "5E4669486AC74BE612C0E82EEDD06653",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-12",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "35BC44ED705555F02A61B385115F1905",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-13",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "3DEAB6831D53260E1F59B746D59703D5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-13",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "Juventude",
+   "code": "C2CB96E1AA63E67BE811B1AB52C76CF2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-13",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Floriano",
+   "code": "4034A224214C4EC044675B700843DD2A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-13",
+   "mandante": "Guarany(B)",
+   "placar": "3-0",
+   "visitante": "Rio Grande",
+   "code": "98F330527A4D8DDC9F0449DD4444CC26",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-20",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "301C5B1DBD05CA0260B03F68DE70526F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-20",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Brasil",
+   "code": "A99678B061395F71DE161222F32EA133",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-20",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "13A1B2C6A1BDC7A6B9BCF519070FF373",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-20",
+   "mandante": "Floriano",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "B8324BE67F4DF9530E8AD360CCCBA91D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-20",
+   "mandante": "Rio Grande",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "7BCD24C2CE045F7B2D5A1431DD107B1A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-26",
+   "mandante": "Cruzeiro",
+   "placar": "2-1",
+   "visitante": "Guarany(B)",
+   "code": "D6C8C46B75825518602D2A23A58B29C5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-27",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "E6BD1BC5A5D4EBF1B25EDDB634D08634",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-27",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "D77DD9CAD63982BADF1EFB7DCA53BEBA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-27",
+   "mandante": "Flamengo",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "13DD5FB35CB2EE6F1896F8994434BF50",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-09-27",
+   "mandante": "Rio Grande",
+   "placar": "2-2",
+   "visitante": "Aimoré",
+   "code": "FC763C01AAC661FBFE2FC7A4A48C24D2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-04",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "34874364DF03CE3EEE3303E64FAD430C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-04",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "D200791982C2BB12FA163BDEE76C12CF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-04",
+   "mandante": "Juventude",
+   "placar": "3-2",
+   "visitante": "Aimoré",
+   "code": "CDAC86992AFE1C54E92EE6DC2C18C2EE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-04",
+   "mandante": "Floriano",
+   "placar": "3-0",
+   "visitante": "Farroupilha",
+   "code": "5A79DA0C714C0B238C8FF9705BC549BD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-04",
+   "mandante": "Guarany(B)",
+   "placar": "1-4",
+   "visitante": "Internacional",
+   "code": "1825CFFAA80D857A39A07A4063BB51B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-10",
+   "mandante": "Farroupilha",
+   "placar": "2-0",
+   "visitante": "Rio Grande",
+   "code": "E939B194B993EE77665B37891160A768",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-10",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "1BA419F7E8DC8188A41B220F1DBC4829",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-11",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "4F0C3BC835C72717B081FFD202F1B4BA",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1964 | Campeonato de Porto Alegre 1964]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-11",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "50C2F9A1558C1EAB032ED7714A2F4B54",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-11",
+   "mandante": "Floriano",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "85F233B96562FB74957FA3B06D41A71D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-18",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "37D53249D34898B6694AF7D48E7C0EEF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-18",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "9D334D117CBF0E5B57808A7704642D60",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-18",
+   "mandante": "Flamengo",
+   "placar": "4-0",
+   "visitante": "Brasil",
+   "code": "E0423AD54AAF80E63E9A849D34C33694",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-18",
+   "mandante": "Rio Grande",
+   "placar": "4-0",
+   "visitante": "Floriano",
+   "code": "6889D05AE4E25943FBABE9C2A16AB38E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-18",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "6D73F6B9F7E6907638B4776EF2905532",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-25",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "DADFA4CFA1902E565CA7D7D6FEEAD675",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-25",
+   "mandante": "Brasil",
+   "placar": "1-2",
+   "visitante": "Aimoré",
+   "code": "CEA2ED24031D16CB97E62C5DC60572F8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-25",
+   "mandante": "Flamengo",
+   "placar": "5-0",
+   "visitante": "Guarany(B)",
+   "code": "D3CC65331778F089C21AA3FB828F0B78",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-25",
+   "mandante": "Floriano",
+   "placar": "3-2",
+   "visitante": "Juventude",
+   "code": "98C4A77B234BE29417F9E73708879232",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-25",
+   "mandante": "Rio Grande",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "C7AFD30D00A5B6D1A1F9E3D0265D9ECF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-10-31",
+   "mandante": "Cruzeiro",
+   "placar": "2-1",
+   "visitante": "Floriano",
+   "code": "D2E775D421D90C6164304F753C3FBDCC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-11-01",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "code": "3A406B2B3FF22A20B40759610A0F29BC",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1964 | Campeonato de Porto Alegre 1964]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-11-01",
+   "mandante": "Farroupilha",
+   "placar": "3-1",
+   "visitante": "Flamengo",
+   "code": "CAC88B5C84A0940E3E210C216F2147EF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-11-01",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "13F4529C7B6B48703AF7B44BED6E6454",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1964-11-01",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Rio Grande",
+   "code": "72639168C45378D9B941D251F45327E0",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BCCFD5D3F7B6DF427127F2882F7FD21B&lang=pt-br",
+ "temporada_fn": "1964",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Internacional",
+ "campeao": "Grêmio"
+}

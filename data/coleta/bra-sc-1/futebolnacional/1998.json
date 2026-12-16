@@ -1,0 +1,932 @@
+{
+ "jogos_registrados": "115",
+ "jogos_com_resultado": "115",
+ "gols": "283",
+ "completude": "55.22",
+ "campeao": "Criciúma",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-01-31",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-01",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-01",
+   "mandante": "Alto Vale",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-01",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-01",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-05",
+   "mandante": "Criciúma",
+   "placar": "4-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-05",
+   "mandante": "Brusque",
+   "placar": "4-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-05",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-05",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-05",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-08",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-08",
+   "mandante": "Marcílio Dias",
+   "placar": "0-3",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-08",
+   "mandante": "Alto Vale",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-08",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-08",
+   "mandante": "Tubarão FC",
+   "placar": "3-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-11",
+   "mandante": "Joinville",
+   "placar": "2-3",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-11",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-11",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-11",
+   "mandante": "Brusque",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-11",
+   "mandante": "Blumenau EC",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Blumenau EC",
+   "placar": "0-4",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Figueirense",
+   "placar": "2-4",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Marcílio Dias",
+   "placar": "1-5",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Alto Vale",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-18",
+   "mandante": "Tubarão FC",
+   "placar": "2-1",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-18",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-18",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-18",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-02-18",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Brusque",
+   "placar": "3-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Blumenau EC",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Marcílio Dias",
+   "placar": "0-3",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Alto Vale",
+   "placar": "0-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-05",
+   "mandante": "Joinville",
+   "placar": "1-2",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-05",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-05",
+   "mandante": "Tubarão FC",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-05",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-05",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Brusque",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1998-03-09",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1998-03-15",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Pro 1-0]"
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1998-03-15",
+   "mandante": "Criciúma",
+   "placar": "2-3",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1998-03-19",
+   "mandante": "Tubarão FC",
+   "placar": "4-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1998-03-22",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": "[Pro 0-0] [Avaí campeão do 1° Turno]"
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-03-30",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-01",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-01",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-01",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-02",
+   "mandante": "Alto Vale",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-02",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Brusque",
+   "placar": "2-0",
+   "visitante": "Alto Vale",
+   "nota": "[Jairo, Viton]"
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Blumenau EC",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-08",
+   "mandante": "Tubarão FC",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-08",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-08",
+   "mandante": "Figueirense",
+   "placar": "2-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-08",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-08",
+   "mandante": "Alto Vale",
+   "placar": "2-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-11",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Brusque",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Joinville",
+   "placar": "3-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Tubarão FC",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-15",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-15",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-15",
+   "mandante": "Blumenau EC",
+   "placar": "0-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-15",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-15",
+   "mandante": "Alto Vale",
+   "placar": "0-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-18",
+   "mandante": "Joinville",
+   "placar": "0-2",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Tubarão FC",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Chapecoense",
+   "placar": "0-2",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-22",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-22",
+   "mandante": "Figueirense",
+   "placar": "0-3",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-22",
+   "mandante": "Blumenau EC",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-22",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-22",
+   "mandante": "Alto Vale",
+   "placar": "2-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-25",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-25",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-25",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-25",
+   "mandante": "Tubarão FC",
+   "placar": "3-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1998-04-25",
+   "mandante": "Alto Vale",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1998-04-28",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1998-04-30",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1998-05-02",
+   "mandante": "Tubarão FC",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1998-05-03",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Pro 0-1]"
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1998-05-06",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1998-05-09",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": "[Avaí campeão do 2° Turno]"
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-13",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-13",
+   "mandante": "Tubarão FC",
+   "placar": "3-3",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-16",
+   "mandante": "Criciúma",
+   "placar": "4-3",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-16",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-20",
+   "mandante": "Tubarão FC",
+   "placar": "2-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-20",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-23",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-24",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-27",
+   "mandante": "Tubarão FC",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-27",
+   "mandante": "Brusque",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-30",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1998-05-30",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1998-06-06",
+   "mandante": "Tubarão FC",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1998-06-13",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1998-06-20",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Tubarão FC",
+   "nota": "[Criciúma campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3D8F6178262FEF271EA8160C8AFD0B66&lang=pt-br"
+}

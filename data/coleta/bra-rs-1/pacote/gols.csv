@@ -88,7 +88,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0315,Bagé,Oly,86,,normal,RSSSF
 1975-0315,Alegrete,Ney,32,,normal,RSSSF
 1975-0315,Alegrete,Mariotti,55,,normal,RSSSF
-1977-0045,Internacional,Pedrinho,,,normal,RSSSF
+1977-0049,Internacional,Pedrinho,,,normal,RSSSF
 1977-0081,Internacional,Santos,,,normal,RSSSF
 1977-0122,Grêmio,Alcindo,,,normal,RSSSF
 1977-0122,Grêmio,Éder,,,normal,RSSSF
@@ -104,14 +104,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0153,Grêmio,Eurico,,,normal,RSSSF
 1977-0153,Grêmio,Tarciso,,,normal,RSSSF
 1977-0164,Caxias,Cedenir,57,,normal,RSSSF
-1977-0243,Caxias,Delmar,,,normal,RSSSF
-1977-0246,Juventude,Tonho,,,normal,RSSSF
-1977-0294,Bagé,Negrinho,,,normal,RSSSF
-1977-0294,Bagé,Neco,,,normal,RSSSF
-1977-0294,Bagé,Djalma,,,normal,RSSSF
-1977-0294,Bagé,Galeno,,,normal,RSSSF
-1977-0306,Bagé,Galeno,,,normal,RSSSF
-1977-0306,Cruzeiro-RS,Guta,,,normal,RSSSF
+1977-0243,Juventude,Tonho,,,normal,RSSSF
+1977-0246,Caxias,Delmar,,,normal,RSSSF
+1977-0295,Bagé,Negrinho,,,normal,RSSSF
+1977-0295,Bagé,Neco,,,normal,RSSSF
+1977-0295,Bagé,Djalma,,,normal,RSSSF
+1977-0295,Bagé,Galeno,,,normal,RSSSF
+1977-0307,Bagé,Galeno,,,normal,RSSSF
+1977-0307,Cruzeiro-RS,Guta,,,normal,RSSSF
 1977-0311,Grêmio,André Catimba,,,normal,RSSSF
 1978-0112,Gaúcho,Luis Fernando Paim,,,normal,RSSSF
 1978-0112,Gaúcho,Bebeto,,,normal,RSSSF

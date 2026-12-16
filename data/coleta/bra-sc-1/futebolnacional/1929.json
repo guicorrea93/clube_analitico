@@ -1,0 +1,20 @@
+{
+ "jogos_registrados": "1",
+ "jogos_com_resultado": "1",
+ "gols": "10",
+ "completude": "79.86",
+ "campeao": "Caxias Foto do Campeão",
+ "artilheiro": "Raul Schmidlin (Caxias) 3 gols",
+ "observacoes": "Caxias campeão e Adolpho Konder vice-campeão O Adolpho Konder recebeu o Troféu Daniel Guedes pelo vice-campeonato.",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1930-05-13",
+   "mandante": "Adolpho Konder",
+   "placar": "3-7",
+   "visitante": "Caxias",
+   "nota": "[Cidade 15'1T, Candinho 25'1T | Cylo (2) 06'1T, 09'1T, Raul Schmidlin (3) 07'1T, 13'2T, 31'2T, Reck 1T, Cyrillo 25'2T] [Reinauguração do antigo campo da Liga, agora com novo nome, após obras.]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=548CD92C3DF2A343B99175943516A38D&lang=pt-br"
+}

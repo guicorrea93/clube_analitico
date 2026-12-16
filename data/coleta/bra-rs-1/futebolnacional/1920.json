@@ -1,0 +1,60 @@
+{
+ "jogos_registrados": "5",
+ "jogos_com_resultado": "5",
+ "gols": "10",
+ "completude": "58.50",
+ "artilheiro": "Greco (Guarany-Bagé) 2 gols",
+ "observacoes": "Participantes (os campeões regionais disputaram a Fase Final): 1ª Região (Metropolitana): Grêmio (campeão), Nacional(SL) e Juventude 2ª Região (Sul): Guarany de Bagé (campeão), Ideal, São Paulo 3ª Região (Serra): Não houve inscritos 4ª Região (Fronteira): Uruguaiana (campeão), 14 de Julho de Livramento As partidas da Fase Final foram disputadas em Pelotas.",
+ "jogos": [
+  {
+   "fase": "1ª Região - Metropolitana",
+   "data": "1920-11-01",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "EC Nacional(SL)",
+   "code": "1DDEB64DDE3F79EC02B930B1E0996B3F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Região - Metropolitana",
+   "data": "1920-11-07",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Juventude",
+   "code": "71AD7BF9F4E0D7CAB7C9EEBFF8BBEE51",
+   "nota": "[Grêmio campeão da 1ª Região]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1920-11-15",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "7361DD07A89310FA37B15664AE4A132E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1920-11-18",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Uruguayana",
+   "code": "40C2B6A7B75D9E2882B2986AEBB35C03",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1920-11-21",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Uruguayana",
+   "code": "4D24F0894660E7320A4C73A173E6714E",
+   "nota": "[Guarany de Bagé campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=61E60E38EEB59A9F5F7DCD6DA570AC12&lang=pt-br",
+ "temporada_fn": "1920",
+ "campeao_fn": "Guarany(B)",
+ "vice_fn": "Grêmio",
+ "campeao": "Guarany(B)"
+}

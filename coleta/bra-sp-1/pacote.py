@@ -305,6 +305,17 @@ TRADUCOES: list[tuple[str, object]] = [
     (r"played at Estadio (.+?), in (.+)", r"jogo no estádio \1, em \2"),
     (r"(?:match )?played in (.+)", r"jogo em \1"),
     (r"Concluded on (\w{3})\w* (\d{1,2}), (\d{4})", lambda m: f"concluído em {int(m[2]):02d}/{MESES_EN[m[1].lower()]:02d}/{m[3]}"),
+    # notas que vinham no colchete dos autores (RC5-021)
+    (r"(.+?) and (.+?) qualified due to have scored more goals in 1st Phase",
+     r"\1 e \2 classificados por terem feito mais gols na 1ª fase"),
+    (r"(.+?) wins due to have better campaign", r"\1 classificado pela melhor campanha"),
+    (r"match interrupted due to rain and concluded on (\d{2})/(\w{3})",
+     lambda m: f"jogo interrompido pela chuva e concluído em {m[1]}/{MESES_EN[m[2].lower()]:02d}"),
+    (r"match interrupted and cancelled due to black-out in the stadium when score was (\d+-\d+)",
+     r"jogo interrompido e cancelado por falta de luz no estádio, com \1"),
+    (r"new match was realized on (\d{2})/(\w{3})", lambda m: f"novo jogo em {m[1]}/{MESES_EN[m[2].lower()]:02d}"),
+    (r"match abandoned after Edilson was attacked by three Palmeiras players.*",
+     "encerrado depois da agressão de três jogadores do Palmeiras ao Edílson"),
 ]
 
 
@@ -488,6 +499,11 @@ ARTILHEIRO_CORRIGIDO: dict[str, tuple[list[tuple[str, str, int]], str]] = {
     "1927 APEA": ([("Araken Patuska", "Santos", 36)], "Futebol Nacional (a sptops.htm só traz a LAF em 1927; SP-024)"),
     "1928 LAF": ([("Friedenreich", "Paulistano-SP", 29)], "Futebol Nacional (a sptops.htm só traz a APEA em 1928; SP-024)"),
     "1936 LPF": ([("Teleco", "Corinthians", 28)], "Futebol Nacional (a sptops.htm só traz a APEA em 1936; SP-024)"),
+    # os 29 da sptops.htm em 1929 são o número de 1928 LAF; Futebol Nacional: Friedenreich e Nabor, 16; Wikipédia pt:
+    # Friedenreich 16 na LAF (3ª fonte, D-13; SP-024)
+    "1929 LAF": ([("Friedenreich", "Paulistano-SP", 16), ("Nabor", "Ponte Preta", 16)],
+                 "Futebol Nacional (Friedenreich e Nabor, 16) e Wikipédia pt (Friedenreich 16); a sptops.htm dá 29, o número de "
+                 "1928 (SP-024)"),
 }
 
 

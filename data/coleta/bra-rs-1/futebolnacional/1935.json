@@ -1,0 +1,267 @@
+{
+ "jogos_registrados": "28",
+ "jogos_com_resultado": "26",
+ "gols": "137",
+ "completude": "61.12",
+ "artilheiro": "Russinho (Grêmio) 7 gols, Cardeal (9° Regimento)",
+ "observacoes": "Participantes Zona Centro: 1ª Região: Grêmio 2ª Região: Juventude (Caxias), Flamengo (Caxias) e Montenegro (Montenegro) 3ª Região: Nacional (S. Leopoldo), Leopoldense (S. Leopoldo), Taquarense (Taquara), Grêmio Ferroviário (Taquara) e Brasil (Canoas) Obs: Grêmio classificado para a Fase Final Zona Nordeste 4ª Região: Novo Hamburgo 5ª Região: Couto (Rio Pardo), América (Rio Pardo), Santa Cruz (Santa Cruz) 6ª Regiao: Brasil (Arroio dos Ratos), Guarany (Arrorio dos Ratos) e Lajeadense (Lajeado) Obs: Novo Hamburgo classificado para a Fase Final Zona da Serra: 7ª Região: Riograndense(SM), Tamandaré 8ª Região: Riograndense (Cruz Alta), Riograndense (Passo Fundo), 19 de Outubro (Ijui), Glória (Carazinho) Obs: Riograndense de Cruz Alta classificado para a Fase Final Zona Sul: 9ª Região: Militar (São Gabriel), Duque de Caxias (D. Pedrito) 10ª Região: General Osório (Jaguarão) e Guarany (Bagé) Obs: Guarany (Bagé) classificado para a Fase Final Zona Litoral: 11ª Região: 9º Regimento, São Paulo 12ª Região: Rio Branco de Vitória do Palmar Obs: 9º Regimento classificado para a Fase Final Zona Fronteira: 13ª Região: 14 de Julho de Itaqui, 14 de Julho de São Borja 14ª Região: Operário de Uruguaiana 15ª Região: Grêmio Santanense, Militar de Quaraí Obs: Grêmio Santanense classificado para a Fase Final Fase Final foi disputada em Porto Alegre. Pesquisa: Julio Bovi Diogo, Santiago Reis da Cruz, Douglas Marcelo Rambor, Izan Muller da Silva, Gerson Rodrigues Obs: Na época Arroio dos Ratos era distrito de Minas de São Jerônimo Obs: Fontes informam que o apenas Russinho foi o artilheiro da competição",
+ "jogos": [
+  {
+   "fase": "Zona Centro - 2ª Região",
+   "data": "1935-08-04",
+   "mandante": "Flamengo",
+   "placar": "3-1",
+   "visitante": "Juventude",
+   "code": "E4A3FF98246382D56797914A3FDC2479",
+   "nota": "[Filhinho 15, Antenor (2) 52, 65 | Bortinha 39]"
+  },
+  {
+   "fase": "Zona Centro - Semifinal",
+   "data": "1935-09-29",
+   "mandante": "Juventude",
+   "placar": "6-0",
+   "visitante": "EC Nacional(SL)",
+   "code": "C5FFCABE3BC490BC76485B69341521C7",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Centro - Final",
+   "data": "1935-10-05",
+   "mandante": "Grêmio",
+   "placar": "6-2",
+   "visitante": "Juventude",
+   "code": "38C0F6AF1567702CD4A37F52CE124C98",
+   "nota": "[Lacy (3), Torelly, Divino, Russo | Renato, Garbin]"
+  },
+  {
+   "fase": "Zona Nordeste - Semfinal",
+   "data": "1935-09-29",
+   "mandante": "Brasil(AR)",
+   "placar": "3-1",
+   "visitante": "Santa Cruz",
+   "code": "C175AA8A135F851319EE8B4807D3E550",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Nordeste - Final",
+   "data": "1935-10-03",
+   "mandante": "Novo Hamburgo",
+   "placar": "8-2",
+   "visitante": "Brasil(AR)",
+   "code": "72FC09698A936DA54F458AF3E307AB90",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Riograndense(SM)",
+   "placar": "3-1",
+   "visitante": "Tamandaré",
+   "code": "157CFCA5ECBFCEF645ABFB33B458EFF1",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Ida",
+   "data": "1935-09-29",
+   "mandante": "Tamandaré",
+   "placar": "2-5",
+   "visitante": "Riograndense(SM)",
+   "code": "D5FB28FAA997EE391C04A67D942BDE2A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Riograndense(CA)",
+   "placar": "4-3",
+   "visitante": "Rio Grandense(PF)",
+   "code": "225C512EB6C5EA3CC4033463E6D98AE5",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - Final",
+   "data": "1935-10-06",
+   "mandante": "Riograndense(SM)",
+   "placar": "6-2",
+   "visitante": "Riograndense(CA)",
+   "code": "83732E4E782EA25EDC8400AD24EAC6EE",
+   "nota": "[Bica, Mudo, Marques, Adao (2), Lady | Sorio, Lino]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Duque de Caxias",
+   "placar": "-",
+   "visitante": "Militar(SG)",
+   "code": "ADD8ABF6711B538AA620069807507BDD",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Zona Sul - 10ª Região",
+   "data": "1935-09-15",
+   "mandante": "Guarany(B)",
+   "placar": "1-2",
+   "visitante": "General Osório(J)",
+   "code": "3FDCED42467B247666A8FB35E9DB9D58",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Sul - 10ª Região",
+   "data": "1935-09-22",
+   "mandante": "General Osório(J)",
+   "placar": "2-3",
+   "visitante": "Guarany(B)",
+   "code": "D5DA0C3B2DB61F5B0DFFD650EAEB2B4A",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Sul - 10ª Região",
+   "data": "1935-09-29",
+   "mandante": "Guarany(B)",
+   "placar": "3-1",
+   "visitante": "General Osório(J)",
+   "code": "0ECBD3DCCC7642D7F008574E8885757A",
+   "nota": "[Libinho (2), Nicanor | Ratto]"
+  },
+  {
+   "fase": "Zona Sul - Final",
+   "data": "1935-10-06",
+   "mandante": "Guarany(B)",
+   "placar": "6-1",
+   "visitante": "Duque de Caxias",
+   "code": "7DED3227D5EB8C7E8FD2B1B57949BADB",
+   "nota": "[Dúvida] [Confirmar se o adversário do Guarany foi o Duque de Caxias ou o Gal. Osório]"
+  },
+  {
+   "fase": "Zona Litoral - 11ª Região",
+   "data": "1935-09-15",
+   "mandante": "9º Regimento",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "7331FE6119913EEC112EC47E3A4A386B",
+   "nota": "[Coruja, Cardeal]"
+  },
+  {
+   "fase": "Zona Litoral - 11ª Região",
+   "data": "1935-09-22",
+   "mandante": "São Paulo",
+   "placar": "0-2",
+   "visitante": "9º Regimento",
+   "code": "E00070652F120CE809034F0A2E4E9777",
+   "nota": "[Cerrito, Coruja]"
+  },
+  {
+   "fase": "Zona Litoral - Final",
+   "data": "1935-10-06",
+   "mandante": "9º Regimento",
+   "placar": "6-3",
+   "visitante": "Rio Branco(SVP)",
+   "code": "A8C78475370D8FD99143AEB505FB55CF",
+   "nota": "[Bichinho (3), Cerrito, Coruja, Itararé | Jorge (contra), Almada, Escurinho]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "14 de Julho(I)",
+   "placar": "-",
+   "visitante": "14 de Julho(SB)",
+   "code": "B5029913853311FE5811A9EB840C9262",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Grêmio Santanense",
+   "placar": "3-0",
+   "visitante": "Militar(Q)",
+   "code": "9FED209799922368DEF07FF7D30E8F13",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Operário",
+   "placar": "4-0",
+   "visitante": "14 de Julho(I)",
+   "code": "EA96249D38B1A4E92AB0E27A7BEB3859",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Fronteira - Final",
+   "data": "1935-10-06",
+   "mandante": "Grêmio Santanense",
+   "placar": "4-0",
+   "visitante": "Operário",
+   "code": "F03E0DDD3FF5F1947DBE2567E5B43AC6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1935-10-10",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-3",
+   "visitante": "Grêmio Santanense",
+   "code": "1DEC680F02F3827B5B27AEBC3641A29F",
+   "nota": "[Marques | Maidana, Pasqualito (2)]"
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1935-10-12",
+   "mandante": "Novo Hamburgo",
+   "placar": "8-3",
+   "visitante": "Guarany(B)",
+   "code": "EF906F025AB7BE84BA61E37C87923364",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1935-10-16",
+   "mandante": "Grêmio",
+   "placar": "6-0",
+   "visitante": "Grêmio Santanense",
+   "code": "E4E7762FB7742AE4B6B7093B64BA0E72",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1935-10-17",
+   "mandante": "9º Regimento",
+   "placar": "3-2",
+   "visitante": "Novo Hamburgo",
+   "code": "78CC002D2FB3053A2BA2B591F122E781",
+   "nota": "[Bichinho (2), Celistro | Miguel, Banana]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1935-10-20",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "9º Regimento",
+   "code": "E67A8D2D8EF867884180EEB515D030EC",
+   "nota": "[Russinho, Divino, Veronezi | Cardeal]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1935-10-24",
+   "mandante": "Grêmio",
+   "placar": "0-3",
+   "visitante": "9º Regimento",
+   "code": "F993D5DEC980ED745717D917D2740EA6",
+   "nota": "[Gasolina 01, Bichinho 17, Cerrito 36]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1935-10-27",
+   "mandante": "Grêmio",
+   "placar": "1-2",
+   "visitante": "9º Regimento",
+   "code": "DDAB4AF928AA694112FD333427CD2304",
+   "nota": "[Russinho 35 | Cardeal 01, Cerrito 18]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0A15520BB6968C9FC2CC2CE47F2943A7&lang=pt-br",
+ "temporada_fn": "1935",
+ "campeao_fn": "9º Regimento",
+ "vice_fn": "Grêmio",
+ "campeao": "9º Regimento"
+}

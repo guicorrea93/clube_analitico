@@ -1,0 +1,1662 @@
+{
+ "jogos_registrados": "183",
+ "jogos_com_resultado": "183",
+ "gols": "361",
+ "completude": "55.67",
+ "artilheiro": "Escurinho (Internacional) 11 gols",
+ "observacoes": "Grêmio e Internacional participam apenas na fase final. Primeiro critério de desempate era o saldo de gols. As equipes participantes vieram: Grêmio e Internacional pré-classificados Os 12 primeiros colocados da Taça Governador do Estado de 1973 Campeão e Vice da Copa Cícero Soares (Rio-grandense e Pratense) Pesquisa: Marcos Luiz Ibrahim Alves, Rafael Rizzon, Santiago R. C.",
+ "jogos": [
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-09",
+   "mandante": "Associação Caxias",
+   "placar": "2-2",
+   "visitante": "Associação Santa Cruz",
+   "code": "1AE90167541683F4C895F40315EA78E3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-09",
+   "mandante": "Encantado",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "FEEAB789BA62568781C1E6D51D7A7200",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-09",
+   "mandante": "Armour",
+   "placar": "1-1",
+   "visitante": "Pratense",
+   "code": "8F77C2DB95621D4E19A2959A2FC2B932",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-09",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "86D83748ED97D55C48CDB34DB0D33965",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-09",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "F83867438AD55C33F0F64B8FAEF2816C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-09",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "Riograndense",
+   "code": "4AAC7A05A3682647BB5F1DCC85D71186",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-17",
+   "mandante": "Encantado",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "E611EE8966C7436CAE83185114BB2A80",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-17",
+   "mandante": "São Luiz",
+   "placar": "3-0",
+   "visitante": "Pratense",
+   "code": "BC2807589F546E0D6A12D59574F28BA8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-17",
+   "mandante": "Armour",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "6FBF0069E981F23A3B2C6861D02CE3D0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-17",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Associação Caxias",
+   "code": "55CDC59E3CE2BAAF6FC1EF1582DA6D45",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-17",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "São José",
+   "code": "CDCFE8316A08A5578B89E7E1CA77A302",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-17",
+   "mandante": "Riograndense",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "CB0D9672DEF841CC2B1CC7455511FC7D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-24",
+   "mandante": "São José",
+   "placar": "1-3",
+   "visitante": "Novo Hamburgo",
+   "code": "36879610BF31EEFA119965C249F65BD4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-24",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "São Luiz",
+   "code": "9F9A743C37C007527B98C9E9268AACC5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-24",
+   "mandante": "Ypiranga",
+   "placar": "3-3",
+   "visitante": "Esportivo",
+   "code": "6C0B70BF3589571FBA8DE6DDE8C17B56",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-24",
+   "mandante": "Pratense",
+   "placar": "1-1",
+   "visitante": "Encantado",
+   "code": "843B8D858D626F81117000DF48CF45EA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-24",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "0743E4933A13841C5DF8B07ECCAC5CC6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-24",
+   "mandante": "Associação Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "1F6258B38C18DE5189CC510F979AF3C8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-30",
+   "mandante": "Encantado",
+   "placar": "5-1",
+   "visitante": "Armour",
+   "code": "3ACC56992A370C001563896C19E365CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-31",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "C13D50896804120D28A30B3B36C16A43",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-31",
+   "mandante": "São Luiz",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "D06EBC39CAAA37D991882FD2C9C3F083",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-31",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Riograndense",
+   "code": "90E57EA62281F64EF44D2D4E359A0CF7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-31",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Associação Caxias",
+   "code": "5E03A56F41024CFE04AAB0BA52FDA6D7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-03-31",
+   "mandante": "Internacional(SM)",
+   "placar": "2-2",
+   "visitante": "Associação Santa Cruz",
+   "code": "364197178C672122DAC4AF72C2BB052C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-06",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Armour",
+   "code": "9FD22A61EBC5B558901F00AB5AA3B9DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-06",
+   "mandante": "Ypiranga",
+   "placar": "4-1",
+   "visitante": "Pratense",
+   "code": "15C61101571B94E4A07C344E5B77AF43",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-06",
+   "mandante": "Associação Caxias",
+   "placar": "4-2",
+   "visitante": "Riograndense",
+   "code": "A932C38A490C94B6CFAEDAB39C8673C7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-06",
+   "mandante": "Associação Santa Cruz",
+   "placar": "2-1",
+   "visitante": "São José",
+   "code": "8C4F1887EF8414BDF635DD47AE6B5113",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-06",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "C3521EF24CF2D93E4E303823175393B5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-07",
+   "mandante": "Encantado",
+   "placar": "2-0",
+   "visitante": "São Luiz",
+   "code": "4D5CD359D990A637D0CED05D81732B15",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-13",
+   "mandante": "Pratense",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "E02963090D63F97FDEE749863D67AF5E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-13",
+   "mandante": "Armour",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "FCC97955D1A6CB7AC7C8AC7EE687481D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-13",
+   "mandante": "São Luiz",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "099CBBBEE2874EFC65A486B074B91AB1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-13",
+   "mandante": "São José",
+   "placar": "0-1",
+   "visitante": "Associação Caxias",
+   "code": "486BE312FD2636F2FE071A6099B2D026",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-13",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "4A3353D5F284A19C05E8567907AF1E9A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-13",
+   "mandante": "Riograndense",
+   "placar": "1-2",
+   "visitante": "Associação Santa Cruz",
+   "code": "3267C6403774F8413367214CFB657B7E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-20",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Encantado",
+   "code": "D06BAB00DBF7FEB14D30EA5FBCD8AC0D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-20",
+   "mandante": "Armour",
+   "placar": "0-1",
+   "visitante": "São Luiz",
+   "code": "C996A676A00A79E56317CB8CB47AC68C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-20",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Pratense",
+   "code": "D9572089A39DCF9D5D892A5310ECF496",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-20",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "960A46D5EDA2B46CA26FFE0FCB28C35E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-20",
+   "mandante": "Gaúcho",
+   "placar": "3-2",
+   "visitante": "São José",
+   "code": "47AD0736774C32740F79E8DEDC7BB359",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-20",
+   "mandante": "Riograndense",
+   "placar": "0-2",
+   "visitante": "Internacional(SM)",
+   "code": "5FB2B81083577748424E85C5C0B0A658",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-27",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "B64BD9CC4FD45A6239E2F694BE6776C9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-27",
+   "mandante": "Associação Caxias",
+   "placar": "0-0",
+   "visitante": "Encantado",
+   "code": "952AF37866BF1FAE1C2859A8999BCE8A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-27",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "4E752476F723DB425317630475264176",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-27",
+   "mandante": "Internacional(SM)",
+   "placar": "3-0",
+   "visitante": "Pratense",
+   "code": "8C33F58DCC564A3FB40C0513B1FDFC28",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-27",
+   "mandante": "São José",
+   "placar": "0-1",
+   "visitante": "Armour",
+   "code": "0293E0E4FB9BD8AA1B2240C7CA80C045",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-27",
+   "mandante": "São Luiz",
+   "placar": "3-2",
+   "visitante": "Gaúcho",
+   "code": "D644D2B3915247AF4F84A9B398A5E462",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-04-27",
+   "mandante": "Riograndense",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "EA95149CD3CB5A7D36470728E46ACE0B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-04",
+   "mandante": "São Luiz",
+   "placar": "1-2",
+   "visitante": "Internacional(SM)",
+   "code": "8F99CCB4A2AA5750E9AA92FE91408EE5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-04",
+   "mandante": "Pratense",
+   "placar": "1-5",
+   "visitante": "Associação Santa Cruz",
+   "code": "C9088AE3D5CF843A7D1B92A869AAADE4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-04",
+   "mandante": "Encantado",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "A6EDDCFD31E17F3AD8D5E27E1F3AD875",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-04",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Associação Caxias",
+   "code": "99C83AF5AAD090CD884BDE7A46DDB489",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-04",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "3483C5E7FA44F59FBBAC46F08A2A2AB1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-04",
+   "mandante": "Armour",
+   "placar": "1-0",
+   "visitante": "Riograndense",
+   "code": "15A64560D09BA3440928AF6A88123D89",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-04",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "21148679C3395492CE230151C5057559",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-11",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "Pratense",
+   "code": "0ACF498BF1DCD652F649CB9B9C33DF50",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-11",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-0",
+   "visitante": "São Luiz",
+   "code": "0065A8A5B91AEB340316A238FA3040D7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-11",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Encantado",
+   "code": "BA5A4A8236547A5EE40E137A04B3B8BB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-11",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "4EED3E186C28CB148A1ABBD5B1B5EF5F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-11",
+   "mandante": "Armour",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "95AF070FD0DCA1E2CC2518B8C51F8C52",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-11",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "9A9872B6B863A0F3813A979028AC5C58",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-11",
+   "mandante": "Riograndense",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "3A3EFCDA958E3DB5C1A39EB553F0731A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-18",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Internacional(SM)",
+   "code": "F86E4413B0F4E8BDD37A6C50553D6CA4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-18",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "37E85A0D19649AA193CB55BF968C0EAD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-18",
+   "mandante": "Encantado",
+   "placar": "1-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "D6CBC0431A1999C373D22B35E4CB2FF6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-18",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Armour",
+   "code": "49E8D33BAD04F684466B19CB2481E588",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-18",
+   "mandante": "São Luiz",
+   "placar": "1-1",
+   "visitante": "São José",
+   "code": "A9DEC1BD5069506B80602C148A93E297",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-18",
+   "mandante": "Pratense",
+   "placar": "0-2",
+   "visitante": "Riograndense",
+   "code": "FA1D5543968B51AA2701D5FE8C4FD118",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-19",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "71D2E535B7A9F11D246699999DC6EAC5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-26",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Associação Caxias",
+   "code": "1CB319A12B51CA7B3890BBB70074D7A5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-26",
+   "mandante": "Novo Hamburgo",
+   "placar": "4-0",
+   "visitante": "Pratense",
+   "code": "9A983F2315440D0E15F2E031DAC509E4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-26",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "Encantado",
+   "code": "DBF9FF03CA11D3E9684A2962EA16FE88",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-26",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "3EA95F37403BD1CF5E17C149A72940A8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-26",
+   "mandante": "Internacional(SM)",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "E7C657EF8350294673D429C6C7D342B7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-26",
+   "mandante": "Gaúcho",
+   "placar": "3-1",
+   "visitante": "Armour",
+   "code": "03521EEC3DE0B14D12C2E7ACF295ABB5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-05-26",
+   "mandante": "Riograndense",
+   "placar": "1-1",
+   "visitante": "São Luiz",
+   "code": "7A7655B715A13A382BD5E417403AF177",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-02",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "E6B0A4D3F989F42BB1146AF2FE2901EE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-02",
+   "mandante": "Pratense",
+   "placar": "0-1",
+   "visitante": "Associação Caxias",
+   "code": "7A99B6A3844443666DCC3378F4659AE6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-02",
+   "mandante": "São Luiz",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "D5BE1BB52C0562207084E55B59B534EE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-02",
+   "mandante": "Encantado",
+   "placar": "0-0",
+   "visitante": "Riograndense",
+   "code": "EB7AB368393C1F00CD5A89E91D42F973",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-02",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "F05426C2607A63B19622BAD0AEDE23D6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-02",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "E7F12032362F258319EF1BA8717DC280",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-02",
+   "mandante": "Armour",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "D494959636AC06DB4542CC34FEEDE12C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-09",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "09563E6789105D45162EA55638A9280F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-09",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "04517528B7CE7848FECFEE20FA14A338",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-09",
+   "mandante": "Associação Santa Cruz",
+   "placar": "4-0",
+   "visitante": "Armour",
+   "code": "2A112E26CB54CEFB08CB20F03C492BA1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-16",
+   "mandante": "Gaúcho",
+   "placar": "4-0",
+   "visitante": "Pratense",
+   "code": "E3DB92ABD3B23D4CFFB6DDBB17B49172",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-16",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Riograndense",
+   "code": "E20F653B1A0CA37D5ECB1CE8748C4075",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-16",
+   "mandante": "Associação Caxias",
+   "placar": "2-1",
+   "visitante": "São Luiz",
+   "code": "4E5254930571AACFFBBD1D51413D46F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1974-06-16",
+   "mandante": "Encantado",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "E3F32F2A50ED9CBC5682F43CF9CEB8D3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-04",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "ECC057DA015EDB4E844416F567940D83",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-04",
+   "mandante": "Grêmio",
+   "placar": "3-3",
+   "visitante": "Encantado",
+   "code": "0F233BBC9E242F1EB383B5C30DEE05E6",
+   "nota": "[Tarciso 58, Yura 77, Loivo 90+1 | Nana 31, Soares 43, Malomar 45]"
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-04",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "BE3B77809F08CF3FACE29B797F2BD2B2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-04",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "7D06C72BF59519F930A04A7DC130BBE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-04",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "2B6D9998D3D2FFFB519871DE414C36AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-11",
+   "mandante": "Internacional",
+   "placar": "5-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "150285F24DDB3C066EAB4B09FCC615DE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-11",
+   "mandante": "Internacional(SM)",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "74D3BB94CBD96F1A8BE922F50EECA64C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-11",
+   "mandante": "Associação Caxias",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "73A25AFCCB44418153AE2B959BCFDA2B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-11",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "1CBDF0D82B5AA6D3EC37EA6C0E687A49",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-11",
+   "mandante": "Encantado",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "B3F527030268411FFEB20DE506E24B7E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-18",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "4F43C173D038CBEF916C969F172D9E1F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-18",
+   "mandante": "Ypiranga",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "9D7D57879AAA00D38B552DA07E1A5BA6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-18",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Associação Caxias",
+   "code": "E550D75181A8F62A55489449A11383C2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-18",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "8F2B7430759B64CD6513EA5C9B62B3F4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-18",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Encantado",
+   "code": "17BC43D66436363505953C0B92EBB0DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-25",
+   "mandante": "Associação Caxias",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "04E2084AFE0D1749ACA736882E060BA7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-25",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Esportivo",
+   "code": "AA411EB4DF112EEB9A705CF017D25EE0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-25",
+   "mandante": "Gaúcho",
+   "placar": "2-2",
+   "visitante": "Associação Santa Cruz",
+   "code": "28A4483F70016975B7F607E02911A0F1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-25",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "EA45D2C889956B84CAB9BAB51AD04281",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-08-25",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Encantado",
+   "code": "54FC3353D8F96032033AC70658C57123",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-01",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "35C65656E2687B76520E00EBE81723F9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-01",
+   "mandante": "Encantado",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "509F88643B9DAC4E7E4F614BBFE6619E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-01",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "B6CEA12F6D62A68D163E7D70E30B885E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-01",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "E97577E09691A713AC9D55092B3DE6D6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-01",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Associação Caxias",
+   "code": "3FA1E6FCE941AB9BBA002EF8289E753A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-08",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "03CB7B30D2C668B0306023514F098E70",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-08",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Associação Caxias",
+   "code": "F281F6ABA0E7C9EB5781E62B67355C1F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-08",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "4A7BA5BA933D292797021CB75F5DB351",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-08",
+   "mandante": "Ypiranga",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "E93E0315AF5B6B5A400D7CFF024EBF2B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-08",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Encantado",
+   "code": "648F6978537C4A597A8C05076FCFD281",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-15",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "86D58183E33041CA20E83AF364F97F9A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-15",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "EB94A223C0CC6B1CF177FC1AB0931B63",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-15",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "050AF26628627CA862CD685F954B2182",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-15",
+   "mandante": "Associação Caxias",
+   "placar": "3-1",
+   "visitante": "Encantado",
+   "code": "D3DE2A66253BF3A365F728A2768FB129",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-15",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "682A6F03B179C1EA952FDE22D68A07AF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-22",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-4",
+   "visitante": "Grêmio",
+   "code": "91D736F927D481970853103BE9879BA9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-22",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Internacional(SM)",
+   "code": "A8D597296C44D97DF6C07C6BE7F163EA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-22",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "4B6935A2BAF50EDC8B4997758AB373B7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-22",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "4BD88A930B742BB44B53CFDEC469AE08",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-22",
+   "mandante": "Encantado",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "8E78C78BE2529D56FD02B70180277411",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-29",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "826720A1ACDE4BCDD8C648D509E013B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-29",
+   "mandante": "Encantado",
+   "placar": "1-2",
+   "visitante": "Internacional(SM)",
+   "code": "0FAC495F6F2F8A3993402E7BE59D7A54",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-29",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Associação Caxias",
+   "code": "89D87CB2FA387AC618BCFFB842FA5B69",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-29",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "F432D2A541FFBEDBDD07425105B1FA5A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1° Turno",
+   "data": "1974-09-29",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "C90840537F148974D5EB00BAB818EE56",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-06",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Gaúcho",
+   "code": "D49DE206DCF4435089EB3FFC40425104",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-06",
+   "mandante": "Encantado",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "5537F574A31A4988BDF138165705D8D5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-06",
+   "mandante": "Associação Caxias",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "7E56FEFBF2B8FA863952A473B7534605",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-06",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "A9CF21583F228A8DDF3FC749B41FBCF1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-06",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "5A9A99A58D7FEB603956A0A5627B5D51",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-13",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "139AAF53D92E560AB0A4C9CBD8AD3360",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-13",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "270D5AADFAB0E7624C8FC410258B0E05",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-13",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Associação Caxias",
+   "code": "425662E8B56214A24F3183749AD1DA09",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-13",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Encantado",
+   "code": "BAEB28B184E09B7D6CAD8D977CEFD019",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-13",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "151F7A1F110073B4423A6AEFD45D9E8B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-20",
+   "mandante": "Encantado",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "B0070BE6F2B445EB501107AE2F35CC78",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-20",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "C42B8BB1AD604994D1041573C4134329",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-20",
+   "mandante": "Associação Caxias",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "D170248FA1584F068B97ACECAE59544F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-20",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Ypiranga",
+   "code": "FB7A85605E3AD0FDE3D0FED381D4036E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-20",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "F3B346FD74C2FC2C64631CAE39717E44",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-27",
+   "mandante": "Encantado",
+   "placar": "1-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "8174A9A8D74FF6F6F70998327CF7925B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-27",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "B50D6A78D68D94ADDB014A028EB3C3D5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-27",
+   "mandante": "Gaúcho",
+   "placar": "2-3",
+   "visitante": "Ypiranga",
+   "code": "508BB2D241F18E689AE767068191CCC9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-27",
+   "mandante": "Internacional(SM)",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "D43BAC1C6E3EFE63DA910063EF130EAE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-10-27",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Associação Caxias",
+   "code": "1F749D918704A626F20ED7A0C58F8750",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-03",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "32E6AC1ED6DC2833CEBDAC08E8F8B721",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-03",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "206DE956CE1D73DC37CE1FABCEEE8415",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-03",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Encantado",
+   "code": "15914FE75D32E712A226D60E02BE87DB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-03",
+   "mandante": "Associação Caxias",
+   "placar": "3-0",
+   "visitante": "Gaúcho",
+   "code": "42C40F60A4E199A26C70F16C33193732",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-03",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "56786C6FB183A29B151975C859105751",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-10",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "B9D2ADA4CACD0805127B59739AE965C8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-10",
+   "mandante": "Grêmio",
+   "placar": "3-2",
+   "visitante": "Esportivo",
+   "code": "400A4FA4DAA328D37ABF86E22C4C9C73",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-10",
+   "mandante": "Encantado",
+   "placar": "0-2",
+   "visitante": "Associação Caxias",
+   "code": "B76266D03AEDF5651AC8182FFC9D1B8B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-10",
+   "mandante": "Internacional(SM)",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "8227B88C132C15619D1DCD5D1FC638E4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-10",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "A9CD92DA7989453EC183AA76E2B47B3E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-17",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Encantado",
+   "code": "63BE86A33E709FC11F28859B9C82A415",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-17",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Associação Caxias",
+   "code": "30760659E517BD29078120B15937F5E9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-17",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "A71A1FC5EC1E55A047D5CE5CEC02FBB1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-17",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Atlético",
+   "code": "3494E3DA184D31EACA1DD0205977F48F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-17",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "3CB47AEBCF97C0B840E86B4E34B6BE36",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-24",
+   "mandante": "Associação Caxias",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "61D34929806F03F6396AFD44CF5D7574",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-24",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Internacional(SM)",
+   "code": "A8C6664F205596D13F1B0AC0058BC898",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-24",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "7BDDCAE77EFA27CA273DDB1AFE48C32F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-24",
+   "mandante": "Encantado",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "4A20B85CE3E64199B15BB6D4E5157480",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-24",
+   "mandante": "Associação Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "4AEE0763891F6A320642FA632AAE4404",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-30",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "A8F290980AF8B3CB475BD4402A7772AF",
+   "nota": "[Internacional campeão do 2o turno e estadual]"
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-30",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "71BEFABB4319F700E521852FB7C5691E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-30",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Gaúcho",
+   "code": "7FC155FC31EADB55CE6A6F649954B18B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-11-30",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "9CCCC0D1F23A7658E346935E9A4FE428",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2° Turno",
+   "data": "1974-12-01",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Encantado",
+   "code": "8EABDCCFFEC53219E67E9865A0C3FFB2",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão do 3º Lugar",
+   "data": "1974-12-08",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Associação Caxias",
+   "code": "5EF53AF82041C9AE6B2733EF63683B57",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão do 3º Lugar",
+   "data": "1974-12-15",
+   "mandante": "Associação Caxias",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "DCFB7332D4C8067C9802085E6675521C",
+   "nota": "[Atlético campeão do interior]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=93410F8AE00E2FE5E321B3EEA400BB1D&lang=pt-br",
+ "temporada_fn": "1974",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Grêmio",
+ "campeao": "Internacional"
+}

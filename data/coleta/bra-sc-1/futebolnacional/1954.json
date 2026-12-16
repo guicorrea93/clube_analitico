@@ -1,0 +1,164 @@
+{
+ "jogos_registrados": "19",
+ "jogos_com_resultado": "19",
+ "gols": "97",
+ "completude": "56.66",
+ "campeao": "Caxias Foto do Campeão",
+ "artilheiro": "Juarez (Caxias) 18 gols",
+ "observacoes": "Caxias campeão e Ferroviário vice-campeão. Pariticpantes: Campeão de Florianópolis – Figueirense Futebol Clube (Florianópolis) Liga Atlética da Região Mineira – Atlético Operário Futebol Clube (Criciúma) Liga Blumenauense de Futebol – Clube Atlético Carlos Renaux (Brusque) Liga Concordiense de Futebol – Sociedade Esportiva Guaycurus Futebol Clube (Concórdia) Liga Esportiva do Oeste Catarinense- Cruzeiro Atlético Clube (Joaçaba) Liga Itajaiense de Futebol – Tiradentes Futebol Clube (Itajaí) Liga Jaraguaense de Futebol – Clube Atlético Baependi (Jaraguá do Sul) Liga Joinvillense de Futebol – Caxias Futebol Clube (Joinville) Liga Serrana de Desportos – Lages Futebol Clube (Lages) Liga Tubaronense de Desportos – Esporte Clube Ferroviário (Tubarão)",
+ "jogos": [
+  {
+   "fase": "1ª Eliminatória",
+   "data": "1955-01-16",
+   "mandante": "Atlético Operário",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Eliminatória",
+   "data": "1955-01-16",
+   "mandante": "Baependi",
+   "placar": "2-4",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Eliminatória",
+   "data": "1955-01-16",
+   "mandante": "Tiradentes(I)",
+   "placar": "1-3",
+   "visitante": "Carlos Renaux",
+   "nota": "[Em Brusque]"
+  },
+  {
+   "fase": "1ª Eliminatória",
+   "data": "1955-01-16",
+   "mandante": "Guaycurus",
+   "placar": "1-4",
+   "visitante": "Cruzeiro",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Eliminatória",
+   "data": "1955-01-23",
+   "mandante": "Caxias",
+   "placar": "10-0",
+   "visitante": "Baependi",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Eliminatória",
+   "data": "1955-01-23",
+   "mandante": "Carlos Renaux",
+   "placar": "10-1",
+   "visitante": "Tiradentes(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Eliminatória",
+   "data": "1955-01-23",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Guaycurus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Eliminatória",
+   "data": "1955-01-23",
+   "mandante": "Ferroviário",
+   "placar": "2-2",
+   "visitante": "Atlético Operário",
+   "nota": "[Pro 2-0]"
+  },
+  {
+   "fase": "2ª Eliminatória",
+   "data": "1955-01-30",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Eliminatória",
+   "data": "1955-01-30",
+   "mandante": "Cruzeiro",
+   "placar": "3-4",
+   "visitante": "Lages FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Eliminatória",
+   "data": "1955-01-30",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Eliminatória",
+   "data": "1955-02-06",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Eliminatória",
+   "data": "1955-02-06",
+   "mandante": "Carlos Renaux",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Eliminatória",
+   "data": "1955-02-06",
+   "mandante": "Lages FC",
+   "placar": "1-3",
+   "visitante": "Cruzeiro",
+   "nota": "[Pro 0-1]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1955-02-13",
+   "mandante": "Cruzeiro",
+   "placar": "1-3",
+   "visitante": "Ferroviário",
+   "nota": "[Dúvida] [1-3 ou 1-2?]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1955-02-27",
+   "mandante": "Ferroviário",
+   "placar": "4-1",
+   "visitante": "Cruzeiro",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1955-03-06",
+   "mandante": "Caxias",
+   "placar": "6-3",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1955-03-13",
+   "mandante": "Ferroviário",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1955-03-20",
+   "mandante": "Caxias",
+   "placar": "7-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DEA3D210BFCDF6E68888E9C4DB4AFD5B&lang=pt-br"
+}

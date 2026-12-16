@@ -11,7 +11,8 @@ import csv
 import re
 from pathlib import Path
 
-CAMPOS = ["temporada", "data", "mandante", "visitante", "placar_pacote", "placar_certo", "fonte", "gols_trocam_de_lado"]
+CAMPOS = ["temporada", "data", "mandante", "visitante", "placar_pacote", "placar_certo", "fonte", "gols_trocam_de_lado",
+          "nao_houve_jogo"]
 
 
 def ler(pasta: Path) -> list[dict]:
@@ -37,6 +38,11 @@ def aplicar(pasta: Path, ano, partidas: list, nome, log: list[str]) -> None:
         if r["placar_certo"] in ("wo-m", "wo-v"):
             usados.add(k)
             nota = f"[placar de campo {p.gm}-{p.gv}] pontos dados fora de campo; {r['fonte']}"
+            # coluna opcional nao_houve_jogo = "sim": W.O. de verdade, o outro clube não compareceu (D-15, D-59 A); o "1-0"
+            # da página não é placar de campo (Carioca 1907-1999, BRARJ1-010)
+            if (r.get("nao_houve_jogo") or "") == "sim":
+                venc = nome(p.mandante if r["placar_certo"] == "wo-m" else p.visitante)
+                nota = f"W.O.: vitória do {venc} (a página dá {p.gm}-{p.gv}); {r['fonte']}"
             p.especial, p.gm, p.gv = r["placar_certo"], None, None
             if getattr(p, "gols", None):
                 p.gols = []

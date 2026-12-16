@@ -1,0 +1,2544 @@
+{
+ "jogos_registrados": "281",
+ "jogos_com_resultado": "281",
+ "gols": "620",
+ "completude": "55.03",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Londrina",
+   "placar": "3-1",
+   "visitante": "Apucarana AC",
+   "code": "CD1898B96FCC1B9EC20914418EE71382",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "070225231CFEF9F125F82CE55A8965B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "EBB5F7F389EED3CC1DFF932AF44BE534",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "432E08F7680372C5E9E40FD707A222C7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Francisco Beltrão",
+   "code": "7B4CE979550CE1DFD4E7D11ACF3A0A1E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "E82D0DB1A8429172CB1C71E550B734A9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Goioerê",
+   "placar": "2-1",
+   "visitante": "Caramuru",
+   "code": "59FDB84ED840CFFCD3E70F7DE7DABDE4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "9E4E335E85BA57B8BDED52CD7C4190CE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Umuarama FC",
+   "placar": "1-0",
+   "visitante": "Toledo EC",
+   "code": "7948F2CAF124D60F52A9C4AD70A3ABBB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Batel",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "F5DD3A10C7CF57ABB62CFEB354F87A9C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-06",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Umuarama FC",
+   "code": "B7D5CF8E123F7A41703D93BDB9AEF866",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-06",
+   "mandante": "Toledo EC",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "0818A3D40E7703261BADD7A74C3F4FF0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-06",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-2",
+   "visitante": "Londrina",
+   "code": "ECB60BAF97D7E4421A0A73A352FA9376",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-07",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "D0EC83E778A6E50AF4A1168A40533020",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-07",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "46B7E4C97CBB410CE7E0EEE87B776002",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-07",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "1FA0687190728DF4B40CF7D985186CAD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-07",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "547EB9DFD30987A5346C3AB22BC3ECE3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-07",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-1",
+   "visitante": "Goioerê",
+   "code": "E9FD56439D099F73D60BCC3C156B108B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-07",
+   "mandante": "Caramuru",
+   "placar": "1-1",
+   "visitante": "Iguaçu EC",
+   "code": "688A946A1FF842C8E680C9570242979D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-07",
+   "mandante": "Operário",
+   "placar": "0-1",
+   "visitante": "Batel",
+   "code": "096597212623F7670BDFB4FB2D3F48F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Batel",
+   "code": "D370D643022309033336625DDDADDB07",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Operário",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "04337E03991625D994CA4D996D3BED42",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Goioerê",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "1229CB9690160B867723D8AC6FDDA226",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "9E56FD464F723254A6EC358560836AE8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Iguaçu EC",
+   "placar": "0-1",
+   "visitante": "Francisco Beltrão",
+   "code": "42647FC856534B079233078445D7F22C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "19E5070D657D724851DC83A4E0BAE869",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Paranavaí",
+   "placar": "2-0",
+   "visitante": "Caramuru",
+   "code": "3FC1479F2A53E52A5124C72B56B69BA1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Umuarama FC",
+   "placar": "2-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "6388649F098545E1DCABB7D85A807FD4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "A3FFAD84797364E2940950E6CACDC108",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Platinense",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "58AFDE4F70B2C99D637E5FB7F53BA2D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-27",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Iguaçu EC",
+   "code": "F7A8232AA875741550693E9F1F0EB3A1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-27",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "A3A93F2C6A79E85FE45496551C74F4D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Caramuru",
+   "placar": "2-2",
+   "visitante": "Operário",
+   "code": "FFB6D4227F0C4DAE9EFDCD51B3850528",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "322A045A03F62F63AEAE2404A50804F1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "8C7AA2E83F9E054EB56D6220DA471D7B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Batel",
+   "placar": "0-0",
+   "visitante": "Umuarama FC",
+   "code": "9D844D826F219ECFABA3E6902349B8B0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "DF869C090C31C39B4E64036487289FEA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Matsubara",
+   "placar": "3-0",
+   "visitante": "Cascavel EC",
+   "code": "64B05730689045C17B2663D9184A0133",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "5D111336CF9913165070F2204D1C7FAE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Goioerê",
+   "code": "E57FA2E72BEE8CA9194146E271E95CE9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-06",
+   "mandante": "Umuarama FC",
+   "placar": "0-5",
+   "visitante": "Paraná",
+   "code": "77FE8C3D8A45F94180A783B45C81C79E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "União Bandeirante",
+   "placar": "3-2",
+   "visitante": "Batel",
+   "code": "AA9E33FDB0A4E51D06F999D1065503FA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Iguaçu EC",
+   "placar": "4-2",
+   "visitante": "Apucarana AC",
+   "code": "5A899642E26208D29D8C7321A62C43BE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Operário",
+   "placar": "3-0",
+   "visitante": "Francisco Beltrão",
+   "code": "F7EEC3372B915203A5B009C4D4B2C28E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Platinense",
+   "placar": "2-1",
+   "visitante": "Caramuru",
+   "code": "04889782BC26D53F8A429562240CDA4B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "475F203AE8CAA7031475935D21CE2AE1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "595C99F4CBBF56A724E77916926D2C10",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Paranavaí",
+   "placar": "0-1",
+   "visitante": "Toledo EC",
+   "code": "8FD873C9C607B6B732966D1DD3B948EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "9F0C6A0191D7BFFA47C49540D9B04481",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Goioerê",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "03F83A96A44A723D5CF97B44CB01E88B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Goioerê",
+   "code": "E19883FBD8BD1FA43C013F863B33EF0A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Paraná",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "EC8D6B3621FE3363D87EB459A4AC56D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Atlético",
+   "placar": "4-1",
+   "visitante": "União Bandeirante",
+   "code": "2F95137BE7C0A0B3CD7541F7D177D63F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Caramuru",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "5E3131D096936EAB033E21D8DF3707D0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Apucarana AC",
+   "placar": "3-1",
+   "visitante": "Umuarama FC",
+   "code": "4BB6CE455D57DB8754866AEB72D46889",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Batel",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "0F9CDE7EA0EDFEC67FBCFA268816771A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Matsubara",
+   "placar": "3-0",
+   "visitante": "Paranavaí",
+   "code": "9733F1BFE728C8646FE6C706CE82DA6F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-2",
+   "visitante": "Iguaçu EC",
+   "code": "C676E56757790424B80B765019CE1EEE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-1",
+   "visitante": "Platinense",
+   "code": "CB42DEAF33A5447EE686FC5CA6DD671B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-11",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "3A828980A44FA45F3076F129D84D7425",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "EA1AD1E1DEBEECA606166C972E44F36E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "0E8370DF20DE424F89C4ECEC6159BD9F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "D9A535CEE353803FC84E3536BB089B5B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "União Bandeirante",
+   "placar": "3-2",
+   "visitante": "Caramuru",
+   "code": "56C8C7B9A0B096586F65D516AB3F7732",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Londrina",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "C5D63D6ED988ABD399E54A98103DBCF3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "A1B2F7ED6171282ACB80A54C017B6001",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "DD80B606AEDA1C1C9E4BD123D8133F4B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Goioerê",
+   "placar": "0-2",
+   "visitante": "Toledo EC",
+   "code": "CD632E3F552622C4600440170B183E2D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "49BE0041656E2732887A918D4ECFC6D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Umuarama FC",
+   "placar": "2-1",
+   "visitante": "Francisco Beltrão",
+   "code": "34A42C826F3AD5B559CB964C5156F821",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-20",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Paranavaí",
+   "code": "263E7B12B65D00A67E4314495CE2B77C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-20",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "F42A58C93F7364CDE55B48D643E4C0F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Goioerê",
+   "code": "B1931579B7894CBC2C74D77751C41905",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Paraná",
+   "placar": "3-1",
+   "visitante": "Coritiba",
+   "code": "F6F494FE755088036601AA5209FE8743",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "E897489B81460767E1329E523DCBC2A2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Caramuru",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "C6EB690D96861A88E2CE435FBA0C84A3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Umuarama FC",
+   "code": "236FEC80017EA279D508D1DFA44BAD40",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Platinense",
+   "code": "9F8BAF02FCB09757B5AAAC24DCCECC91",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "3-7",
+   "visitante": "Operário",
+   "code": "CC9F55ED627B2CCC3122630662E39CC8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Batel",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "F1A9A2C7F4062F9FC2B04EE3368074AD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-27",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "4A9FF7A1D2E8A2B418FD68DD998819E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "A2D054AB91DD2D3C2C7821D2A36BBEFB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Platinense",
+   "placar": "3-0",
+   "visitante": "Apucarana AC",
+   "code": "ABC770203E01AD60B552295F9399643D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Francisco Beltrão",
+   "code": "7C83CC902E34D3442CB60763A7FD4F60",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Operário",
+   "placar": "1-2",
+   "visitante": "Toledo EC",
+   "code": "F58F34B264BF46A6D5C901AB7EBA5F80",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "9B9B6AA07D4065599B8BFBEF0ABE6474",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Caramuru",
+   "code": "C28AB2A6A67917DEB8511E8E12E7A5BD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Goioerê",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "C4FB0E17A165DE762EA408CFAA8F40E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Batel",
+   "code": "A3E937BC04B9668CEA82F9882CA77E07",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "62CE54D331A3E128E9A3DA9EA856EA94",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Apucarana AC",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "3C7934D4D6CF1C19B3230FD7B2AA2E61",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-3",
+   "visitante": "Platinense",
+   "code": "58EA8DFA7428B6CBFA36367DF6FD640F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Paraná",
+   "placar": "4-1",
+   "visitante": "Londrina",
+   "code": "BD7F6533D1E0487DF5ABB8AABFB7B7E3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Toledo EC",
+   "placar": "1-2",
+   "visitante": "União Bandeirante",
+   "code": "B21C717E15881AD28B12A51BC162E7F8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "527CDE30B226FFB263B7586884ECDAFF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Caramuru",
+   "placar": "3-1",
+   "visitante": "Umuarama FC",
+   "code": "ED532904EF418BF9290424C959D97F84",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Cascavel EC",
+   "code": "8C81DB0191A987CF83FC8CBA326117FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "8A3E003C71551267EE86E6F1BB5D9CA1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "9ADD9CF189DAA8E7972989F0FC6A06A7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Batel",
+   "placar": "0-0",
+   "visitante": "Goioerê",
+   "code": "B2E0AF64A0128C14B865FA209FF89DFA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-17",
+   "mandante": "Toledo EC",
+   "placar": "1-1",
+   "visitante": "Batel",
+   "code": "5345A88BEAA58A00F8E0A94004398A2E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Apucarana AC",
+   "code": "8F42BA54BE33F558F9715AE9926B9905",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Paraná",
+   "placar": "3-1",
+   "visitante": "Matsubara",
+   "code": "7373B9D40235013563733D2242C5F6D8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-3",
+   "visitante": "Caramuru",
+   "code": "A1F675D9C4406FF0D46FA762BA2287FE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-3",
+   "visitante": "Francisco Beltrão",
+   "code": "686667905DE1884B5177D33DB06DBB2C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Umuarama FC",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "3E07983AA543C609A5667AAA12D77A7E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "F5EC0F070EFA259F20CA20F2A1BBF317",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Platinense",
+   "placar": "0-2",
+   "visitante": "Londrina",
+   "code": "92E1CE67D06340B55E0AA47608C1BF39",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Goioerê",
+   "placar": "2-0",
+   "visitante": "Iguaçu EC",
+   "code": "E5A3CE532F267AE848AFD839D3FA37CA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Cascavel EC",
+   "placar": "3-0",
+   "visitante": "Paranavaí",
+   "code": "8DBB45351F530BF97BE324D921EADAB8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "79350504FF47531789F118522234FB44",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "2-3",
+   "visitante": "Atlético",
+   "code": "AD31437AD7EE2CBC907AC14A962A921D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-2",
+   "visitante": "Paraná",
+   "code": "99C34DB4902418D5FC27778ECD3FADD6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Toledo EC",
+   "code": "FFBC05B8CB7AF213BACF6DA354CFF2DC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Batel",
+   "placar": "1-2",
+   "visitante": "Caramuru",
+   "code": "47C2072D07F71335B66E4543749136A9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Goioerê",
+   "code": "F1526A43AA0DD8B2C239030FE67080DA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Umuarama FC",
+   "code": "35098741330C7BEFD9E3215B2704D0E9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Platinense",
+   "code": "3D7B31F7B34A2F7A2CE6E5D6E6717C41",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "F1FC6F06814C6F47008A01F2E35F114A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-04-25",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "27ECACEEE114921BFA54F9F384BDCB16",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "F6CA6FE2A9E35A4BD74276678B1DEA69",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Toledo EC",
+   "code": "2D46AE90E1CC2B94AD5FD5B754A86947",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Batel",
+   "placar": "2-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "FB139BDBECC0997B8FADA5026E28E6F1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Matsubara",
+   "placar": "4-2",
+   "visitante": "Francisco Beltrão",
+   "code": "39789DF504A2A51EAD4FC46F03E51A1A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Caramuru",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "FD42504D5764F2B65526809556084F37",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "5D444AF1816708CCF2501B243AAFD2F8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Cascavel EC",
+   "placar": "4-1",
+   "visitante": "Goioerê",
+   "code": "D5CD043F8F282CD072D13D2E88CD1B97",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "93A5D63EBA28A942836B7412B84AEABD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-09",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Platinense",
+   "code": "D28BC8AF113E1D55193B5FB361D254DA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Iguaçu EC",
+   "placar": "2-2",
+   "visitante": "Umuarama FC",
+   "code": "29F521D51D8EC1BE864F68FD51804ACE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-15",
+   "mandante": "Paraná",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "163D7BFC919CFD218901016166156F60",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-15",
+   "mandante": "Umuarama FC",
+   "placar": "2-2",
+   "visitante": "Londrina",
+   "code": "522A40822D7FA13136D39332F6ACEDD0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "C16718A0DF95700F6D3EAF5EDAE8B3B4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "4-0",
+   "visitante": "Matsubara",
+   "code": "7611F31C4D219D0DD3EEA24500688C55",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Caramuru",
+   "placar": "1-1",
+   "visitante": "Francisco Beltrão",
+   "code": "348A8CA233AE391593633DEFC9CFDDAB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Apucarana AC",
+   "placar": "2-0",
+   "visitante": "Batel",
+   "code": "8E46230CB067EE9229D1819B2F2FFC5F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "66D4D7B64FE85147E6C0511A0E90D862",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Goioerê",
+   "placar": "3-3",
+   "visitante": "União Bandeirante",
+   "code": "AEE620B7C36A84CD7D693F3F4513A47C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "37C60AD13F2540B8AC1B92A6F1633078",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Platinense",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "8AD68B205128690844E317B67BA26D42",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Toledo EC",
+   "placar": "1-1",
+   "visitante": "Caramuru",
+   "code": "B7999F7B8FD4241DBFD868BBD337C1F8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "06CD23C588639AEB113FC17F34D286E7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Batel",
+   "code": "CE6D59E0178651C4E68E0C24577D5546",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Paraná",
+   "placar": "5-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "8C574186DFCF703176A576993DEDC1DA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Atlético",
+   "placar": "5-0",
+   "visitante": "Matsubara",
+   "code": "4899F8C3FBE30EDD78A05E0A51CBF11D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Goioerê",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "9817F41F376149EDC22E6D3DDDB94552",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Paranavaí",
+   "placar": "3-2",
+   "visitante": "Operário",
+   "code": "EC0951F569D545E5F008BC096684AC08",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-23",
+   "mandante": "União Bandeirante",
+   "placar": "4-0",
+   "visitante": "Umuarama FC",
+   "code": "E0AF5C3E3DCCF881B1ECB271EA8C24D4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "27103F8E8C8CC405C5CFFE11B0AED034",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Coritiba",
+   "code": "33A0B2B4F56A16F13F587F71D3104568",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-1",
+   "visitante": "Toledo EC",
+   "code": "D608E305FAABC42D739CA55C9D95F093",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "BC2FA6274F912E5C6FE02749CA102AA7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Apucarana AC",
+   "placar": "1-3",
+   "visitante": "Paraná",
+   "code": "736A17D46283F0D18828DE7303AAC6D6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Batel",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "E0EF2B9D504983A4C9A0E1BE57E9CE30",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Caramuru",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "E22C426B4A58090BF41C382CD23AC5CA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Coritiba",
+   "placar": "5-1",
+   "visitante": "Operário",
+   "code": "39669EF39A0FC2FA158EB7BF05A4FF5E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "União Bandeirante",
+   "placar": "2-2",
+   "visitante": "Paranavaí",
+   "code": "00B6D9DE1567E5719133B7B76F117EEE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "AA46645CE44E20917958883DD69A30F6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Umuarama FC",
+   "placar": "3-0",
+   "visitante": "Goioerê",
+   "code": "83CBC7ACCDCB77CB19A75C71F6BF5637",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Platinense",
+   "placar": "2-0",
+   "visitante": "Iguaçu EC",
+   "code": "3F85A92BD95C28393822065A7602F08E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-05",
+   "mandante": "Coritiba",
+   "placar": "5-0",
+   "visitante": "Goioerê",
+   "code": "16AE24B402DB74DD340DF51AA8D15D1A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Toledo EC",
+   "placar": "0-3",
+   "visitante": "Paraná",
+   "code": "DA79626D40CF98E82246D5FB15298CDF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Batel",
+   "placar": "3-2",
+   "visitante": "Francisco Beltrão",
+   "code": "A8F8E517C434E131A5D5655A9D281D07",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Caramuru",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "7BACE00DC73CC38FF208352C334772E1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "7499990D82830D8B2701ABA237D6C3E7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "80451BE8442A3D03B3E4833B3BB86FCE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Operário",
+   "placar": "3-0",
+   "visitante": "Umuarama FC",
+   "code": "72F69D7CA662450E2D377F3F7AFC712A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Londrina",
+   "placar": "2-2",
+   "visitante": "Paranavaí",
+   "code": "762445DE6917B975393BE5B727434A04",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Iguaçu EC",
+   "placar": "1-3",
+   "visitante": "União Bandeirante",
+   "code": "E88913A17DCE0E370B487F3CB2846727",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Platinense",
+   "placar": "0-2",
+   "visitante": "Cascavel EC",
+   "code": "9392890E6EEB74744AAEC701002B5780",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-10",
+   "mandante": "Matsubara",
+   "placar": "3-1",
+   "visitante": "Apucarana AC",
+   "code": "31DA4C5D0906CA79872771F6D94FEA27",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-10",
+   "mandante": "Toledo EC",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "37B8932455A096C0EF77D44A9C074486",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Caramuru",
+   "code": "16CF769A1233A2697BCB3D84DACBEA4E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Batel",
+   "code": "B659D06D34FF9F64F9D135EE56F58545",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "1FAAB75152A7EEC011D2E8D5A70E2963",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Goioerê",
+   "placar": "2-2",
+   "visitante": "Operário",
+   "code": "E50956EEEE8EF0E6ACEFF9C0A844E6B4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "DD91C73F576DA2A8C06A0276F0190FCD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Iguaçu EC",
+   "code": "516138C24FF4232B8AEE0DAC057E0A2F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "68EA117CC8301524080F5449D01E1AFF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Umuarama FC",
+   "placar": "2-1",
+   "visitante": "Platinense",
+   "code": "8D6F83FCA665092998AF782A19751445",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "4AC6C6B4030FA0200F4664BB57E1D004",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Toledo EC",
+   "code": "68F7216C4E48B0777978263686AC30BB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Francisco Beltrão",
+   "code": "70A76AACDD1FFB4B3F0CB22BF1095801",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "E3662943A69412CE52C94E203BB1E93C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Caramuru",
+   "code": "179F4BFDE3E3D1F99294A425D0313EF4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Iguaçu EC",
+   "code": "86FBBE6F4FC17E03F7C1D4E8E89A10E8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Goioerê",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "76417A0F0D57D86DBCDBD6CB6A3A6136",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "9A962343A114D077307AD25702EF5015",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "BC4062EE2A86B4925BD27DB78260F1BC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "DFE95AA0E3AE2B1F41336A5D62BA0A1F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-24",
+   "mandante": "Toledo EC",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "1E6D1E7BCCD9267B2E2701FF528334AF",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-24",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "107DDDD162121AC1D9C9F66CF3CBA37E",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-24",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "E67CE95B035B2A36B7B3617E7C296A65",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-24",
+   "mandante": "União Bandeirante",
+   "placar": "0-3",
+   "visitante": "Paraná",
+   "code": "9AF75F951E8551888D9821B5088B4C8F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-26",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Toledo EC",
+   "code": "31B7BDA54151E6452EB76293272C4233",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "5C5F74C21B792A2BC1FB0B29FEB6358B",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Coritiba",
+   "code": "E7938D7BA0EE261D1BA509AFA408F9BB",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "B043EA836AE1FA2DC205658F1B84E939",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-30",
+   "mandante": "Cascavel EC",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "79F8CAB4E4C3F283E6BF5925BDBA85BE",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-30",
+   "mandante": "Matsubara",
+   "placar": "3-0",
+   "visitante": "Toledo EC",
+   "code": "7A3FCE69E7C605C3C7B8E0EF7AC55413",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-30",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "545A54CB41BFA8E81B7990CE3D2D8052",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-06-30",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "BAA24FEEC0934C2E1BCFAFEE39A01DE1",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-04",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "BE1C0F99F38A593DF91F887CF7914EE3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-04",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Toledo EC",
+   "code": "8650A4C5A00E742220A6FE070AFDCA25",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-04",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "4C141DE1B2E6B4BCC0ED690F64A2B3A1",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-04",
+   "mandante": "Paraná",
+   "placar": "4-0",
+   "visitante": "União Bandeirante",
+   "code": "9936CA92B1873169317688D6FB17AD27",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-11",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Cascavel EC",
+   "code": "1CC67E4C0268EABAD533C01BAA817B7F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-11",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "D10970CA22B1553CCBAAE9DAE3C55DCB",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-11",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "1F3A14F422C249462F8AF8E81DA4FB8D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-11",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Paraná",
+   "code": "62A13CDDCF2F6FAB8DCD12DFDE4A0F73",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-14",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "6C9420B80170B002EDED2202F73874AC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-14",
+   "mandante": "Paraná",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "CE52643B9AC6C689242E013D1499FD6E",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-15",
+   "mandante": "Atlético",
+   "placar": "5-1",
+   "visitante": "Cascavel EC",
+   "code": "A1F74892ACDCF4868391A62CBAB6BA06",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1993-07-15",
+   "mandante": "Toledo EC",
+   "placar": "2-3",
+   "visitante": "Matsubara",
+   "code": "A63304CF7566C8670E089F9AFC006879",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-06-27",
+   "mandante": "Caramuru",
+   "placar": "0-0",
+   "visitante": "Goioerê",
+   "code": "C433E7244B81D0DBD65EF33D7F77F772",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-06-27",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "B62C187F835B3E0D931360C2FEEDAFB5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-06-27",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "7A33AEE3C39EC2AC036A9468ED9CCC50",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-06-27",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "0245121376C29561A42C7927FD762EC6",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-06-27",
+   "mandante": "Batel",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "5E58F79BEA2ADE52D3122CF284C998A1",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-04",
+   "mandante": "Goioerê",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "214D8C6B0EFEF57D04A33BD91B5D1A5F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-04",
+   "mandante": "Platinense",
+   "placar": "3-0",
+   "visitante": "Caramuru",
+   "code": "F5A9A886ADB6261DC74B821D058E3D3E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-04",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Francisco Beltrão",
+   "code": "D7C9F3903706B7034B4F69DF921B3736",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-04",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-1",
+   "visitante": "Iguaçu EC",
+   "code": "53802E7107C76E597CD8D515079F3181",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-04",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "BDF359B70E977471836B3FB0AB8E66EB",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-11",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "BFBC7DFEEC1EF9694E92526A20BF70D4",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-11",
+   "mandante": "Caramuru",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "4DDB4E1CD3BC45DF01F1801C0F68990E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-11",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "E5962CC786D9C6D3C1ED957573EA9362",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-11",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "6E0DE1FD42E21919447EE3F84571CEEC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-11",
+   "mandante": "Batel",
+   "placar": "1-0",
+   "visitante": "Goioerê",
+   "code": "0CFD86BC2B120EDBA8096E43287E69EC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-15",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "6A26047EB48829E7EC5036CCB096A60D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-15",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "2-1",
+   "visitante": "Caramuru",
+   "code": "BEE76FD396EFC2511EC94A7CB7D811FC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-15",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Francisco Beltrão",
+   "code": "16F524BF687F8DF094C9AB2407033E03",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-15",
+   "mandante": "Goioerê",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "91B07E7D18AC2AC5582250E672948528",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-15",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "05B33DBFC3CEE5F21A788D6B6EC838CA",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-18",
+   "mandante": "Caramuru",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "DD5B4BFDB2840D6C258FC9A4C5E9A93A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-18",
+   "mandante": "Francisco Beltrão",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "06FAA486B9BF3AA51BDD2F2DD0D1D91E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-18",
+   "mandante": "Batel",
+   "placar": "3-0",
+   "visitante": "Platinense",
+   "code": "9B31860EBBE55238D38699023485C6FF",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-18",
+   "mandante": "Iguaçu EC",
+   "placar": "2-0",
+   "visitante": "Goioerê",
+   "code": "83B9BFC5D855B71217BFD9667E8E67CB",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-18",
+   "mandante": "Paranavaí",
+   "placar": "2-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "49B024CCDC23DA565B143A8527B889E8",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-25",
+   "mandante": "Apucarana AC",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "80EA8B9C2822FF84C935CB36720221A5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-25",
+   "mandante": "Goioerê",
+   "placar": "1-1",
+   "visitante": "Francisco Beltrão",
+   "code": "CFA3258314F6B123B4864A34FE03470D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-25",
+   "mandante": "Platinense",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "612D5D8A9F822413254EDD102F3ADB85",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-25",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "69447E0118AEF92DAEDD36301EA424DC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-25",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "2E481E047CE0EC80E947424388067D94",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-31",
+   "mandante": "Operário",
+   "placar": "2-0",
+   "visitante": "Iguaçu EC",
+   "code": "F194FB1D46E6DFA1FCCB440B7D944918",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-31",
+   "mandante": "Batel",
+   "placar": "0-0",
+   "visitante": "Francisco Beltrão",
+   "code": "92311CA389AAD0262F3431AD85194F5E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-31",
+   "mandante": "Caramuru",
+   "placar": "0-0",
+   "visitante": "Paranavaí",
+   "code": "B35ED68170AA5A59A0C789BF6E3F2775",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-31",
+   "mandante": "Platinense",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "D7115EE251AA970031403BCFB3DDCD4C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-07-31",
+   "mandante": "Goioerê",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "6D98E167DBCD044B0583F8989AFB282F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-07",
+   "mandante": "Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Francisco Beltrão",
+   "code": "63B3CE83255D20FF16DA3C12C105CB61",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-08",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "AA8DD8AA48E185FAEAA6B8E716D8FD4F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-08",
+   "mandante": "Batel",
+   "placar": "1-1",
+   "visitante": "Caramuru",
+   "code": "8DC326FD6B933E8C8117AFAACA328A39",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-08",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "CD14CC0FB736511C2BF47D106E64AF20",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-08",
+   "mandante": "Apucarana AC",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá",
+   "code": "1FC3F2924714CAD939198F2EE5B6503A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-14",
+   "mandante": "Batel",
+   "placar": "2-0",
+   "visitante": "Iguaçu EC",
+   "code": "D6351D2F2768D14012DF778C88636B01",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-14",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá",
+   "code": "409709BCDF47D620401DF73AB6460977",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-15",
+   "mandante": "Goioerê",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "1C5824ED7A30F3802BAE6385E3B63186",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-15",
+   "mandante": "Caramuru",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "4B278A41C3F0B9DE88043E3EA4AC37F7",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-15",
+   "mandante": "Francisco Beltrão",
+   "placar": "0-0",
+   "visitante": "Paranavaí",
+   "code": "2FB7716203B82EAEBC1E284E1233346C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-21",
+   "mandante": "Caramuru",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "D37CC27A9A1AA6FFEADAE53EB7BBCBEC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-21",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-1",
+   "visitante": "Platinense",
+   "code": "F3BDC48F470BAE1E3EA3682F32BFBB91",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-22",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Francisco Beltrão",
+   "code": "FBFFCFEE25E6832E667ED1675CB12295",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-22",
+   "mandante": "Goioerê",
+   "placar": "0-1",
+   "visitante": "Apucarana AC",
+   "code": "FC227EB1B05E60884CFE447DCFF23782",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-22",
+   "mandante": "Paranavaí",
+   "placar": "3-2",
+   "visitante": "Batel",
+   "code": "575E5980805A60748213406D465F8CB2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-29",
+   "mandante": "Operário",
+   "placar": "3-0",
+   "visitante": "Batel",
+   "code": "B2E3FFF87C3024DD0C6750CB021CE349",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-29",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "79B5B9DE4791BEF574F97ED630771BD2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-29",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-0",
+   "visitante": "Caramuru",
+   "code": "39121230563B8A30EEB59CA714D2EF22",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-29",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "DB50D244D703DE961AAF4079F9C27846",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1993-08-29",
+   "mandante": "Grêmio Maringá",
+   "placar": "6-1",
+   "visitante": "Goioerê",
+   "code": "8A8662E0A9429221F9F6177049D922C3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1993-07-18",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "231855DBE756977A5AB721A2D7CC0CD8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1993-07-18",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "803DCD51CE0D1B9173B72E48D584488A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1993-07-24",
+   "mandante": "Matsubara",
+   "placar": "0-7",
+   "visitante": "Paraná",
+   "code": "60364B443EF67FF49E8B01F3CD03576F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1993-07-24",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "EA2AF4CC4B9143537B67C7BD683B93C4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1993-07-31",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "A55EC3C8F5CE0F5FD020C762515B3437",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1993-07-31",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "7D8EBEE67EE0246E9EB974294B6FE1C0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1993-08-08",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "3F9114599E4B53EEF8C63F11AD4E123A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1993-08-08",
+   "mandante": "Matsubara",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "D5E8C90340CFF5C70F727F70157066E6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1993-08-14",
+   "mandante": "Paraná",
+   "placar": "3-1",
+   "visitante": "Matsubara",
+   "code": "4B02CF9688C9CFF3D92441DD79094295",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1993-08-14",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "1B9340170A206D198EF2B33F6106273F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-08-19",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "C4480E7B484D25BFA78AFB19921A9D7E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-08-19",
+   "mandante": "Atlético",
+   "placar": "0-2",
+   "visitante": "Matsubara",
+   "code": "C187DA314BBD457787B3990E7B62A119",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B44AA7EAA7CD86DD7B7B7184AD82E1A3&lang=pt-br",
+ "temporada_fn": "1993",
+ "campeao_fn": "Paraná",
+ "vice_fn": "Athletico",
+ "campeao": "Paraná"
+}

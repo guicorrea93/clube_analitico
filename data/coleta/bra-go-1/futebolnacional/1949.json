@@ -1,0 +1,252 @@
+{
+ "jogos_registrados": "30",
+ "jogos_com_resultado": "30",
+ "gols": "145",
+ "completude": "49.17",
+ "campeao": "Atlético",
+ "artilheiro": "Tarzan (Atlético) 18 gols",
+ "observacoes": "Pesquisa: Ocimar Ziley e Guillermo Alexander Rivera",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "União",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Goiás",
+   "placar": "4-2",
+   "visitante": "Botafogo(G)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Goiânia",
+   "placar": "4-4",
+   "visitante": "Araguaia",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "União",
+   "placar": "2-3",
+   "visitante": "Araguaia",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Goiânia",
+   "placar": "2-0",
+   "visitante": "União",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Araguaia",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Botafogo(G)",
+   "placar": "0-9",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Goiás",
+   "placar": "1-0",
+   "visitante": "Araguaia",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Botafogo(G)",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Botafogo(G)",
+   "placar": "0-4",
+   "visitante": "União",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Goiânia",
+   "placar": "0-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Araguaia",
+   "placar": "3-3",
+   "visitante": "Botafogo(G)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Goiás",
+   "placar": "3-2",
+   "visitante": "União",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Atlético",
+   "placar": "2-4",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Botafogo(G)",
+   "placar": "0-3",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "União",
+   "placar": "1-9",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Araguaia",
+   "placar": "0-2",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "União",
+   "placar": "2-4",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Atlético",
+   "placar": "6-2",
+   "visitante": "Botafogo(G)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Araguaia",
+   "placar": "3-0",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "União",
+   "placar": "1-1",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Botafogo(G)",
+   "placar": "2-3",
+   "visitante": "Araguaia",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Goiás",
+   "placar": "2-4",
+   "visitante": "Goiânia",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "União",
+   "placar": "4-1",
+   "visitante": "Botafogo(G)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Atlético",
+   "placar": "5-3",
+   "visitante": "Araguaia",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Goiânia",
+   "placar": "6-0",
+   "visitante": "Botafogo(G)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Goiás",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Araguaia",
+   "placar": "5-3",
+   "visitante": "União",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1949-10-16",
+   "mandante": "Goiânia",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=649EB1D97FCA1651981CEAF603212534&lang=pt-br"
+}

@@ -1,0 +1,1348 @@
+{
+ "jogos_registrados": "167",
+ "jogos_com_resultado": "167",
+ "gols": "424",
+ "completude": "55.26",
+ "campeao": "Goiás",
+ "artilheiro": "Christian (Vila Nova) 21 gols",
+ "observacoes": "1o Turno: Taça Pepsi 2o Turno: Taça Antárctica 3o Turno: Taça TVA. Primeiro critério de desempate era o número de vitórias.",
+ "jogos": [
+  {
+   "fase": "1° Turno",
+   "data": "1996-01-28",
+   "mandante": "Vila Nova",
+   "placar": "2-1",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-01-28",
+   "mandante": "Anapolina",
+   "placar": "0-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-01-28",
+   "mandante": "Itumbiara",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-01-28",
+   "mandante": "Goiatuba",
+   "placar": "0-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-01-28",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-01-28",
+   "mandante": "Caldas",
+   "placar": "0-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-03",
+   "mandante": "Goiás",
+   "placar": "1-2",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-04",
+   "mandante": "Anápolis",
+   "placar": "0-3",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-04",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-04",
+   "mandante": "Jataiense",
+   "placar": "1-0",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-04",
+   "mandante": "CRAC",
+   "placar": "2-2",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-04",
+   "mandante": "Santa Helena",
+   "placar": "0-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-10",
+   "mandante": "Itumbiara",
+   "placar": "1-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-10",
+   "mandante": "Goiás",
+   "placar": "3-2",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-11",
+   "mandante": "Caldas",
+   "placar": "3-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-11",
+   "mandante": "Santa Helena",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-11",
+   "mandante": "Goiatuba",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-11",
+   "mandante": "Anapolina",
+   "placar": "0-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-14",
+   "mandante": "Anápolis",
+   "placar": "4-1",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-14",
+   "mandante": "Jataiense",
+   "placar": "1-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-14",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-15",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-15",
+   "mandante": "CRAC",
+   "placar": "0-0",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-16",
+   "mandante": "Vila Nova",
+   "placar": "5-2",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-17",
+   "mandante": "CRAC",
+   "placar": "0-4",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-17",
+   "mandante": "Anápolis",
+   "placar": "3-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-17",
+   "mandante": "Goiatuba",
+   "placar": "2-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-17",
+   "mandante": "Caldas",
+   "placar": "3-4",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-18",
+   "mandante": "Itumbiara",
+   "placar": "0-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-19",
+   "mandante": "Goiás",
+   "placar": "2-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-24",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-24",
+   "mandante": "Goiatuba",
+   "placar": "2-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-25",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-25",
+   "mandante": "Jataiense",
+   "placar": "0-3",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-25",
+   "mandante": "Anapolina",
+   "placar": "1-2",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-25",
+   "mandante": "Santa Helena",
+   "placar": "0-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-28",
+   "mandante": "Goiás",
+   "placar": "1-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-02-28",
+   "mandante": "Caldas",
+   "placar": "2-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-02",
+   "mandante": "Vila Nova",
+   "placar": "5-1",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-02",
+   "mandante": "Goiás",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-02",
+   "mandante": "América",
+   "placar": "3-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-02",
+   "mandante": "Anápolis",
+   "placar": "1-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-02",
+   "mandante": "Caldas",
+   "placar": "1-4",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-02",
+   "mandante": "CRAC",
+   "placar": "2-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-07",
+   "mandante": "Goiás",
+   "placar": "1-1",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-07",
+   "mandante": "Jataiense",
+   "placar": "0-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-07",
+   "mandante": "CRAC",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-07",
+   "mandante": "Anapolina",
+   "placar": "2-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-07",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-07",
+   "mandante": "Itumbiara",
+   "placar": "1-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-10",
+   "mandante": "Goiatuba",
+   "placar": "4-6",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-10",
+   "mandante": "América",
+   "placar": "1-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-10",
+   "mandante": "Anapolina",
+   "placar": "2-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-10",
+   "mandante": "Santa Helena",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-13",
+   "mandante": "Vila Nova",
+   "placar": "2-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-13",
+   "mandante": "Santa Helena",
+   "placar": "3-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-13",
+   "mandante": "Itumbiara",
+   "placar": "1-1",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-13",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-13",
+   "mandante": "Jataiense",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-15",
+   "mandante": "Anápolis",
+   "placar": "1-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-17",
+   "mandante": "Goiás",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-17",
+   "mandante": "Vila Nova",
+   "placar": "4-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-17",
+   "mandante": "Goiatuba",
+   "placar": "0-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-17",
+   "mandante": "Santa Helena",
+   "placar": "2-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-17",
+   "mandante": "CRAC",
+   "placar": "2-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1996-03-17",
+   "mandante": "Anapolina",
+   "placar": "3-1",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Jogo Extra",
+   "data": "1996-03-21",
+   "mandante": "Goiás",
+   "placar": "2-1",
+   "visitante": "Vila Nova",
+   "nota": "[Goiás campeão do 1° Turno]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-24",
+   "mandante": "Atlético",
+   "placar": "5-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-24",
+   "mandante": "Goiás",
+   "placar": "5-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-24",
+   "mandante": "CRAC",
+   "placar": "1-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-24",
+   "mandante": "Santa Helena",
+   "placar": "1-0",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-24",
+   "mandante": "Jataiense",
+   "placar": "3-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-24",
+   "mandante": "Anápolis",
+   "placar": "5-2",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-31",
+   "mandante": "Vila Nova",
+   "placar": "1-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-31",
+   "mandante": "Caldas",
+   "placar": "0-0",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-31",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-31",
+   "mandante": "Goiatuba",
+   "placar": "2-3",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-31",
+   "mandante": "Anapolina",
+   "placar": "4-1",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-03-31",
+   "mandante": "Itumbiara",
+   "placar": "1-2",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-07",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-07",
+   "mandante": "Jataiense",
+   "placar": "2-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-07",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-07",
+   "mandante": "Anápolis",
+   "placar": "2-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-07",
+   "mandante": "CRAC",
+   "placar": "5-1",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-10",
+   "mandante": "Goiás",
+   "placar": "3-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-10",
+   "mandante": "Anapolina",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-10",
+   "mandante": "Santa Helena",
+   "placar": "2-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-10",
+   "mandante": "Goiatuba",
+   "placar": "1-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-10",
+   "mandante": "Itumbiara",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-10",
+   "mandante": "Caldas",
+   "placar": "1-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-14",
+   "mandante": "Vila Nova",
+   "placar": "1-2",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-14",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-14",
+   "mandante": "Goiás",
+   "placar": "2-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-14",
+   "mandante": "Anapolina",
+   "placar": "2-2",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-14",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-14",
+   "mandante": "Jataiense",
+   "placar": "1-4",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-21",
+   "mandante": "Vila Nova",
+   "placar": "0-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-21",
+   "mandante": "Anápolis",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-21",
+   "mandante": "Caldas",
+   "placar": "1-1",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-21",
+   "mandante": "Itumbiara",
+   "placar": "2-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-21",
+   "mandante": "CRAC",
+   "placar": "0-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-24",
+   "mandante": "Vila Nova",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-24",
+   "mandante": "Goiás",
+   "placar": "0-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-28",
+   "mandante": "Goiás",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-28",
+   "mandante": "Goiatuba",
+   "placar": "0-2",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-28",
+   "mandante": "Jataiense",
+   "placar": "2-2",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-28",
+   "mandante": "Santa Helena",
+   "placar": "2-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-28",
+   "mandante": "Anapolina",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-04-28",
+   "mandante": "Itumbiara",
+   "placar": "1-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-01",
+   "mandante": "Vila Nova",
+   "placar": "1-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-01",
+   "mandante": "Goiatuba",
+   "placar": "0-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-01",
+   "mandante": "Caldas",
+   "placar": "1-4",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-01",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-01",
+   "mandante": "Santa Helena",
+   "placar": "1-2",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-01",
+   "mandante": "Anápolis",
+   "placar": "3-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-05",
+   "mandante": "Vila Nova",
+   "placar": "4-1",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-05",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-05",
+   "mandante": "Itumbiara",
+   "placar": "0-0",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-05",
+   "mandante": "CRAC",
+   "placar": "1-1",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-05",
+   "mandante": "Jataiense",
+   "placar": "3-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-05",
+   "mandante": "Anápolis",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-08",
+   "mandante": "Atlético",
+   "placar": "5-3",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-08",
+   "mandante": "Goiás",
+   "placar": "0-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-08",
+   "mandante": "Anapolina",
+   "placar": "1-3",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-08",
+   "mandante": "Santa Helena",
+   "placar": "1-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-08",
+   "mandante": "Goiatuba",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-08",
+   "mandante": "Itumbiara",
+   "placar": "2-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-12",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-12",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-12",
+   "mandante": "Itumbiara",
+   "placar": "2-2",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-12",
+   "mandante": "Jataiense",
+   "placar": "2-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-12",
+   "mandante": "Anápolis",
+   "placar": "3-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1996-05-12",
+   "mandante": "Caldas",
+   "placar": "3-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Jogo Extra",
+   "data": "1996-05-15",
+   "mandante": "Anápolis",
+   "placar": "0-0",
+   "visitante": "Goiás",
+   "nota": "[Anápolis campeão do 2° Turno]"
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-19",
+   "mandante": "Vila Nova",
+   "placar": "1-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-19",
+   "mandante": "Anápolis",
+   "placar": "0-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-19",
+   "mandante": "Goiás",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-22",
+   "mandante": "Itumbiara",
+   "placar": "0-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-23",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-23",
+   "mandante": "Santa Helena",
+   "placar": "2-2",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-26",
+   "mandante": "Goiás",
+   "placar": "2-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-26",
+   "mandante": "Vila Nova",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-26",
+   "mandante": "Santa Helena",
+   "placar": "1-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-29",
+   "mandante": "Goiás",
+   "placar": "0-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-29",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-05-29",
+   "mandante": "Anápolis",
+   "placar": "1-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-02",
+   "mandante": "Goiás",
+   "placar": "3-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-02",
+   "mandante": "Santa Helena",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-02",
+   "mandante": "Itumbiara",
+   "placar": "0-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-09",
+   "mandante": "Goiás",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-09",
+   "mandante": "Itumbiara",
+   "placar": "5-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-09",
+   "mandante": "Santa Helena",
+   "placar": "0-3",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-12",
+   "mandante": "Vila Nova",
+   "placar": "3-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-12",
+   "mandante": "Goiás",
+   "placar": "4-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-12",
+   "mandante": "Anápolis",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-16",
+   "mandante": "Atlético",
+   "placar": "1-3",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-16",
+   "mandante": "Anápolis",
+   "placar": "1-0",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-16",
+   "mandante": "Itumbiara",
+   "placar": "1-3",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-20",
+   "mandante": "Vila Nova",
+   "placar": "1-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-20",
+   "mandante": "Santa Helena",
+   "placar": "0-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-20",
+   "mandante": "Itumbiara",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-23",
+   "mandante": "Vila Nova",
+   "placar": "2-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-23",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Santa Helena",
+   "nota": "[Atlético campeão do 3o Turno]"
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1996-06-23",
+   "mandante": "Anápolis",
+   "placar": "0-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1996-06-30",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1996-07-03",
+   "mandante": "Goiás",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1996-07-07",
+   "mandante": "Anápolis",
+   "placar": "1-2",
+   "visitante": "Goiás",
+   "nota": "[Goiás campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=54D0F15913934C245279C0AC9693DA84&lang=pt-br"
+}

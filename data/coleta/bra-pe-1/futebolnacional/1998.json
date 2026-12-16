@@ -1,0 +1,1108 @@
+{
+ "jogos_registrados": "137",
+ "jogos_com_resultado": "137",
+ "gols": "408",
+ "completude": "54.66",
+ "campeao": "Sport",
+ "artilheiro": "Lêniton (Porto) 15 gols",
+ "observacoes": "Pontuação: Vitória: 3 pontos Empate com gols : 2 pontos para cada time Empate sem gols: 1 ponto Derrota: 0 ponto",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-25",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-25",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-25",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-25",
+   "mandante": "Porto",
+   "placar": "2-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-25",
+   "mandante": "Cabense",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-25",
+   "mandante": "Recife",
+   "placar": "0-0",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-28",
+   "mandante": "1º de Maio",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-28",
+   "mandante": "Ferroviário(ST)",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-28",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-28",
+   "mandante": "AD Vitória",
+   "placar": "1-1",
+   "visitante": "Porto",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-28",
+   "mandante": "Cabense",
+   "placar": "1-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-01-28",
+   "mandante": "Central",
+   "placar": "3-1",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-01",
+   "mandante": "1º de Maio",
+   "placar": "1-1",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-01",
+   "mandante": "Petrolândia",
+   "placar": "1-2",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-01",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-01",
+   "mandante": "Náutico",
+   "placar": "2-1",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-01",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-01",
+   "mandante": "Porto",
+   "placar": "6-1",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-07",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-07",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-08",
+   "mandante": "Petrolândia",
+   "placar": "4-2",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-08",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-08",
+   "mandante": "Recife",
+   "placar": "1-1",
+   "visitante": "Porto",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-08",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-14",
+   "mandante": "Náutico",
+   "placar": "5-1",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "AD Vitória",
+   "placar": "1-3",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Petrolândia",
+   "placar": "1-2",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Porto",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Ferroviário(ST)",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Cabense",
+   "placar": "0-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Náutico",
+   "placar": "5-2",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Recife",
+   "placar": "1-2",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Flamengo",
+   "placar": "0-3",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "AD Vitória",
+   "placar": "2-0",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "1º de Maio",
+   "placar": "1-1",
+   "visitante": "Porto",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-07",
+   "mandante": "Petrolândia",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Recife",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Porto",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Central",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Ferroviário(ST)",
+   "placar": "1-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Cabense",
+   "placar": "0-3",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "Náutico",
+   "placar": "0-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "AD Vitória",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "Porto",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "Cabense",
+   "placar": "1-6",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "Central",
+   "placar": "3-3",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "Ferroviário(ST)",
+   "placar": "2-2",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-20",
+   "mandante": "Recife",
+   "placar": "2-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-21",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-22",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-22",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-22",
+   "mandante": "Porto",
+   "placar": "4-1",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-22",
+   "mandante": "1º de Maio",
+   "placar": "2-1",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-23",
+   "mandante": "Recife",
+   "placar": "1-5",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-25",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Porto",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-25",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-25",
+   "mandante": "Ferroviário(ST)",
+   "placar": "2-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-25",
+   "mandante": "AD Vitória",
+   "placar": "1-0",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-25",
+   "mandante": "Petrolândia",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Sport",
+   "placar": "4-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Central",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "1º de Maio",
+   "placar": "1-0",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Cabense",
+   "placar": "1-3",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Flamengo",
+   "placar": "2-3",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Porto",
+   "placar": "3-2",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Sport",
+   "placar": "3-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-05",
+   "mandante": "AD Vitória",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Porto",
+   "placar": "6-1",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-06",
+   "mandante": "1º de Maio",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-11",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Central",
+   "placar": "0-1",
+   "visitante": "Porto",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Náutico",
+   "placar": "6-0",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Ferroviário(ST)",
+   "placar": "1-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Náutico",
+   "placar": "1-3",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Porto",
+   "placar": "1-3",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-19",
+   "mandante": "AD Vitória",
+   "placar": "0-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Ferroviário(ST)",
+   "placar": "3-0",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-22",
+   "mandante": "Náutico",
+   "placar": "4-1",
+   "visitante": "Porto",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-22",
+   "mandante": "1º de Maio",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-22",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-25",
+   "mandante": "Porto",
+   "placar": "1-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Sport",
+   "placar": "4-1",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Central",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Ferroviário(ST)",
+   "placar": "3-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Náutico",
+   "placar": "3-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Porto",
+   "placar": "4-0",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-05-03",
+   "mandante": "AD Vitória",
+   "placar": "1-2",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-05-09",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-05-09",
+   "mandante": "Central",
+   "placar": "2-0",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-05-10",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Porto",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-05-10",
+   "mandante": "1º de Maio",
+   "placar": "1-2",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-04-05",
+   "mandante": "Petrolândia",
+   "placar": "2-4",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-04-05",
+   "mandante": "Cabense",
+   "placar": "0-4",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-04-12",
+   "mandante": "Recife",
+   "placar": "2-1",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-04-12",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-04-19",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-04-19",
+   "mandante": "Petrolândia",
+   "placar": "0-0",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-04-26",
+   "mandante": "Recife",
+   "placar": "3-1",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-04-26",
+   "mandante": "Cabense",
+   "placar": "1-1",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-05-03",
+   "mandante": "Petrolândia",
+   "placar": "2-2",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-05-03",
+   "mandante": "Cabense",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-05-10",
+   "mandante": "Flamengo",
+   "placar": "3-0",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "Repescagem",
+   "data": "1998-05-10",
+   "mandante": "Recife",
+   "placar": "2-0",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Náutico",
+   "placar": "3-1",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Porto",
+   "placar": "0-3",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-20",
+   "mandante": "Recife",
+   "placar": "2-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-20",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-20",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Porto",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-24",
+   "mandante": "Náutico",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-24",
+   "mandante": "Ferroviário(ST)",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-24",
+   "mandante": "Porto",
+   "placar": "2-1",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-27",
+   "mandante": "Santa Cruz",
+   "placar": "1-3",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-27",
+   "mandante": "Ferroviário(ST)",
+   "placar": "0-2",
+   "visitante": "Porto",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-27",
+   "mandante": "Sport",
+   "placar": "2-1",
+   "visitante": "Recife",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-31",
+   "mandante": "Porto",
+   "placar": "3-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-31",
+   "mandante": "Recife",
+   "placar": "3-2",
+   "visitante": "Ferroviário(ST)",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1998-05-31",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-17",
+   "mandante": "Central",
+   "placar": "2-3",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-17",
+   "mandante": "AD Vitória",
+   "placar": "2-1",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-17",
+   "mandante": "Cabense",
+   "placar": "0-1",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-20",
+   "mandante": "AD Vitória",
+   "placar": "5-1",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-20",
+   "mandante": "1º de Maio",
+   "placar": "1-3",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-20",
+   "mandante": "Petrolândia",
+   "placar": "1-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-24",
+   "mandante": "Flamengo",
+   "placar": "0-4",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-24",
+   "mandante": "Cabense",
+   "placar": "1-4",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-24",
+   "mandante": "1º de Maio",
+   "placar": "2-0",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-27",
+   "mandante": "Central",
+   "placar": "5-1",
+   "visitante": "1º de Maio",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-27",
+   "mandante": "AD Vitória",
+   "placar": "6-0",
+   "visitante": "Petrolândia",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-27",
+   "mandante": "Flamengo",
+   "placar": "3-0",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-31",
+   "mandante": "Central",
+   "placar": "0-2",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-31",
+   "mandante": "Petrolândia",
+   "placar": "4-3",
+   "visitante": "Flamengo",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1998-05-31",
+   "mandante": "1º de Maio",
+   "placar": "1-3",
+   "visitante": "Cabense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1998-06-07",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Porto",
+   "nota": "[Sport campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B65AAC21C81A1326AF662AC9E275E925&lang=pt-br"
+}

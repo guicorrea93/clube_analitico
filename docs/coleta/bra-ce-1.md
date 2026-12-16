@@ -67,7 +67,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1958 | RSSSF | 8 | 90 (0) | 285 | 0 | 2 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1959 | RSSSF | 8 | 88 (0) | 279 | 0 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1960 | RSSSF | 8 | 85 (0) | 240 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF + ogol | 8 | 90 (87) | 266 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF + ogol | 8 | 88 (85) | 264 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1962 | RSSSF | 8 | 88 (0) | 371 | 0 | 4 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1963 | RSSSF | 8 | 71 (0) | 237 | 0 | 4 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF | 8 | 85 (0) | 275 | 0 | 4 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -127,7 +127,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2018 | RSSSF + ogol | 10 | 66 (66) | 192 | 0 | 1 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 62 (62) | 146 | 144 | 5 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 60 (60) | 139 | 111 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 10 | 59 (59) | 181 | 181 | 5 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
+| 2021 | RSSSF + ogol | 10 | 59 (59) | 181 | 181 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 10 | 65 (66) | 152 | 140 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 11 | 47 (47) | 132 | 62 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 10 | 47 (47) | 116 | 105 | 6 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -572,15 +572,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1961
 
+- jogo do ogol ignorado — Calouros do Ar 1-0 Usina Ceará (16/04/1961): é o jogo de 17/04 com o mando trocado (RSSSF e Futebol Nacional: Usina Ceará 1-0 Calouros do Ar, 17/04)
+- jogo do ogol ignorado — Ceará 1-0 Usina Ceará como "Final" em 11/06/1961: a final é a de 14/01/1962 (RSSSF e Futebol Nacional)
 - placar diferente no ogol — Ceará x Fortaleza (1961-10-22): RSSSF 1-0, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Fortaleza x Nacional-CE (1961-07-02): RSSSF 4-2, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Fortaleza x América-CE (1961-10-07): RSSSF 4-0, ogol 3-0; fica o da RSSSF
 - placar diferente no ogol — Usina Ceará x Gentilândia (1961-11-18): RSSSF 1-0, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — Ceará x Ferroviário-CE (1961-11-19): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Ceará x Fortaleza, ogol 1961-10-22); fica a do ogol
-- jogo só no ogol, incluído em 1. Turno: Calouros do Ar 1-0 Usina Ceará (1961-04-16)
 - jogo só no ogol, incluído em 1. Turno: Usina Ceará 1-0 Calouros do Ar (1961-04-17)
-- jogo só no ogol, incluído em Final: Ceará 1-0 Usina Ceará (1961-06-11)
 - só na RSSSF (não achado no ogol): Calouros do Ar 1-0 Usina Ceará (1961-10-11)
 - só na RSSSF (não achado no ogol): Ceará 0-0 Fortaleza (1961-10-22)
 - só na RSSSF (não achado no ogol): Usina Ceará 1-0 Calouros do Ar (1961-12-17)
@@ -1295,7 +1295,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [15, 9, 2, 4, 27, 16] jogos [30, 21, 3, 6, 76, 29] — a tabela conta 15 jogos e as fontes trazem 30
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [15, 7, 6, 2, 25, 7] jogos [30, 15, 9, 6, 48, 23] — a tabela conta 15 jogos e as fontes trazem 30
 - tabela publicada x jogos — Primeira fase / -: Guarany tabela [15, 7, 5, 3, 26, 17] jogos [30, 14, 6, 10, 41, 31] — a tabela conta 15 jogos e as fontes trazem 30
-- tabela publicada x jogos — Primeira fase / -: Esporte Limoeiro tabela [15, 7, 2, 6, 35, 32] jogos [30, 12, 3, 15, 56, 65] — a tabela conta 15 jogos e as fontes trazem 30
+- tabela publicada x jogos — Primeira fase / -: EC Limoeiro tabela [15, 7, 2, 6, 35, 32] jogos [30, 12, 3, 15, 56, 65] — a tabela conta 15 jogos e as fontes trazem 30
 - tabela publicada x jogos — Primeira fase / -: Tiradentes-CE tabela [15, 6, 4, 5, 18, 19] jogos [30, 10, 11, 9, 39, 38] — a tabela conta 15 jogos e as fontes trazem 30
 - tabela publicada x jogos — Primeira fase / -: Portuguesa-CE tabela [15, 6, 4, 5, 16, 18] jogos [30, 9, 5, 16, 31, 54] — a tabela conta 15 jogos e as fontes trazem 30
 - tabela publicada x jogos — Primeira fase / -: Russas tabela [15, 5, 1, 9, 22, 22] jogos [30, 12, 4, 14, 47, 48] — a tabela conta 15 jogos e as fontes trazem 30
@@ -1338,7 +1338,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Uruburetama tabela [5, 2, 1, 2, 7, 9] jogos [9, 3, 2, 4, 13, 18] — a tabela conta 5 jogos e as fontes trazem 9
 - tabela publicada x jogos — Primeira fase / -: Quixadá tabela [5, 3, 1, 1, 14, 10] jogos [14, 7, 2, 5, 25, 26] — a tabela conta 5 jogos e as fontes trazem 14
 - tabela publicada x jogos — Primeira fase / -: Fortaleza tabela [5, 2, 1, 2, 11, 9] jogos [15, 4, 5, 6, 22, 26] — a tabela conta 5 jogos e as fontes trazem 15
-- tabela publicada x jogos — Primeira fase / -: Esporte Limoeiro tabela [5, 1, 2, 2, 3, 6] jogos [15, 6, 3, 6, 19, 21] — a tabela conta 5 jogos e as fontes trazem 15
+- tabela publicada x jogos — Primeira fase / -: EC Limoeiro tabela [5, 1, 2, 2, 3, 6] jogos [15, 6, 3, 6, 19, 21] — a tabela conta 5 jogos e as fontes trazem 15
 - tabela publicada x jogos — Primeira fase / -: Calouros do Ar tabela [5, 0, 0, 5, 4, 16] jogos [12, 2, 1, 9, 11, 31] — a tabela conta 5 jogos e as fontes trazem 12
 - tabela publicada x jogos — Primeira fase / -: Guarany tabela [5, 0, 0, 5, 9, 17] jogos [8, 1, 1, 6, 9, 18] — a tabela conta 5 jogos e as fontes trazem 8
 - tabela publicada x jogos — Turnos - Fase final / -: Icasa tabela [2, 1, 0, 1, 5, 2] jogos [4, 1, 0, 3, 8, 8] — a tabela conta 2 jogos e as fontes trazem 4
@@ -1713,7 +1713,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2021
 
+- tabela publicada x jogos — Segunda fase / -: Caucaia tabela [7, 2, 1, 4, 12, 24] jogos [7, 1, 1, 5, 11, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Icasa tabela [7, 0, 0, 7, 2, 20] jogos [7, 1, 0, 6, 3, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Caucaia tabela [7, 2, 1, 4, 12, 24] jogos [7, 1, 1, 5, 11, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Icasa tabela [7, 0, 0, 7, 2, 20] jogos [7, 1, 0, 6, 3, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Caucaia tabela [14, 5, 2, 7, 26, 30] jogos [14, 4, 2, 8, 25, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Icasa tabela [14, 2, 4, 8, 11, 27] jogos [14, 3, 4, 7, 12, 26] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Icasa x Caucaia (2021-05-15): RSSSF 2-3, ogol 3-2; fica o da RSSSF
+- 1 placares corrigidos (placares_corrigidos.csv, O Povo 15/05/2021 ("Icasa 3 x 2 Caucaia": Bruno 4', Tião 10', Isaú 60'; Everton 16' e Túlio), Futebol Nacional e ogol; 3ª fonte pela D-13 (BRACE1-005))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Fortaleza
 
 ### 2022

@@ -156,17 +156,17 @@ como na RSSSF.
 | 2011 | RSSSF + ogol | 20 | 198 (202) | 506 | 498 | 2 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 20 | 198 (202) | 609 | 595 | 2 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 20 | 198 (202) | 546 | 546 | 2 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 20 | 158 (158) | 422 | 387 | 0 / 0 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 20 | 158 (158) | 422 | 403 | 0 / 0 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 20 | 158 (158) | 374 | 364 | 4 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 20 | 158 (158) | 411 | 405 | 9 / 1 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 16 | 110 (121) | 280 | 273 | 11 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 16 | 110 (121) | 219 | 79 | 12 / 0 | Corinthians | RSSSF (classificação geral publicada) |
+| 2018 | RSSSF + ogol | 16 | 110 (121) | 219 | 82 | 12 / 0 | Corinthians | RSSSF (classificação geral publicada) |
 | 2019 | RSSSF + ogol | 16 | 110 (121) | 232 | 227 | 11 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 16 | 104 (110) | 227 | 224 | 5 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 16 | 104 (109) | 235 | 232 | 9 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 16 | 104 (109) | 246 | 81 | 9 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 16 | 104 (109) | 246 | 84 | 9 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 16 | 104 (109) | 230 | 222 | 5 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 16 | 104 (104) | 230 | 76 | 8 / 3 | Palmeiras | RSSSF (classificação geral publicada) |
+| 2024 | RSSSF + ogol | 16 | 104 (104) | 230 | 79 | 8 / 3 | Palmeiras | RSSSF (classificação geral publicada) |
 | 2025 | RSSSF + ogol | 16 | 104 (104) | 252 | 25 | 0 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 16 | 72 (72) | 168 | 0 | 0 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 
@@ -1676,7 +1676,7 @@ como na RSSSF.
 
 - tabela publicada x jogos — 2º Turno / Grupo A: XV de Jaú tabela [19, 7, 7, 5, 26, 25] jogos [19, 6, 8, 5, 23, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo A: União São João tabela [19, 3, 5, 11, 15, 26] jogos [19, 3, 6, 10, 15, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- 11 jogos do Ponte Preta ficam de fora: perdeu a vaga na 1ª divisão e todos os jogos dela foram cancelados (nota da página; FN "Cancelado"; o ogol não os tem; achado SP-014)
+- 13 jogos do Ponte Preta ficam de fora: perdeu a vaga na 1ª divisão e todos os jogos dela foram cancelados (nota da página; FN "Cancelado"; o ogol não os tem; achado SP-014)
 - 10 jogos do Bandeirante ficam de fora: perdeu a vaga na 1ª divisão e todos os jogos dele foram cancelados (nota da página; FN "Cancelado"; o ogol não os tem; achado SP-014)
 - placar diferente no ogol — Guarani x Corinthians (1988-07-31): RSSSF 0-0, ogol 0-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Portuguesa x XV de Piracicaba, ogol 1988-06-02); fica a do ogol

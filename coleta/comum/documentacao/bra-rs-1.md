@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 119; **artilheiros:** 66 temporadas com artilheiro (76 linhas, com empates).
 - **Classificação final:** 106 temporadas; **rodada a rodada:** 20 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2163 linhas.
-- **No banco (`db/futebol.db`):** sim (107 edições, 12626 jogos).
+- **No banco (`db/futebol.db`):** sim (107 edições, 12591 jogos).
 - **Observação da competição:** 1ª divisão do Rio Grande do Sul, de 1919 a 2026 (1923 e 1924 não foram disputados). Até 1960 o campeonato era por regiões: os campeões regionais disputavam a fase estadual; a Divisão Especial, com clubes de todo o estado, começou em 1961. 1930 foi organizado pela FAGET.
 
 ## 2. Fontes e regras
@@ -34,14 +34,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 1910s | 1 | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1920s | 78 | 91% | 0% | 8% | 0% | 0% | 0% | 4% | 0.0 |
-| 1930s | 112 | 61% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
+| 1920s | 78 | 92% | 0% | 8% | 0% | 0% | 0% | 4% | 0.0 |
+| 1930s | 112 | 62% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
 | 1940s | 77 | 86% | 0% | 0% | 0% | 0% | 0% | 10% | 0.0 |
-| 1950s | 104 | 97% | 0% | 0% | 0% | 0% | 0% | 6% | 0.0 |
-| 1960s | 1294 | 85% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 2885 | 91% | 0% | 16% | 0% | 0% | 0% | 1% | 0.0 |
-| 1980s | 2141 | 99% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2739 | 97% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 104 | 100% | 0% | 0% | 0% | 0% | 0% | 6% | 0.0 |
+| 1960s | 1294 | 98% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 2885 | 99% | 0% | 16% | 0% | 0% | 0% | 1% | 0.0 |
+| 1980s | 2141 | 100% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2739 | 100% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1518 | 100% | 9% | 96% | 0% | 0% | 0% | 31% | 0.0 |
 | 2010s | 1140 | 100% | 100% | 78% | 0% | 0% | 0% | 60% | 0.0 |
 | 2020s | 502 | 100% | 100% | 66% | 14% | 1% | 0% | 57% | 0.0 |
@@ -648,7 +648,7 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 | `coleta/bra-rs-1/pacote.py` | Grava o pacote do Campeonato Gaúcho (data/coleta/bra-rs-1/pacote/) e o relatório (docs/coleta/bra-rs-1.md), no formato de docs/agente-coleta-COMECE-AQUI.md, seção 4. Chamado por importar.py. |
 | `coleta/bra-rs-1/rsssf_rs1.py` | Leitura das páginas do Campeonato Gaúcho da RSSSF Brasil (data/coleta/bra-rs-1/rsssfbrasil/rs{ano}.htm). |
 
-- Fontes baixadas: `data/coleta/bra-rs-1/` (ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-rs-1/pacote/`. Relatório: `docs/coleta/bra-rs-1.md`.
+- Fontes baixadas: `data/coleta/bra-rs-1/` (futebolnacional, ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-rs-1/pacote/`. Relatório: `docs/coleta/bra-rs-1.md`.
 - Código comum: `coleta/comum/` (`rsssf.py` leitor das páginas da RSSSF Brasil, `ogol.py` calendários e fichas, `gols.py` autores dos gols, `registro.py` cadastro comum de nomes `data/coleta/comum/clubes_ogol.json`, `baixar.py` download educado).
 - Refazer do zero (da raiz do `clube_analitico`, logs no scratchpad):
 

@@ -43,3 +43,8 @@ temporada,data_pacote,mandante,visitante,placar,data_certa,fonte
 2026,2026-03-03,Madureira,Flamengo,0-8,2026-03-02,Futebol Nacional (jogo noturno: o ogol grava o dia seguinte; BRARJ1-014)
 2000,2000-04-12,Madureira,América-RJ,1-1,2000-01-29,"Futebol Nacional: a seletiva com a data do jogo do 1º turno (mesmo placar); o do turno tinha sumido (RC5-002)"
 2000,2000-04-22,Madureira,Bangu,2-1,2000-03-01,"Futebol Nacional: a seletiva com a data do jogo do 1º turno (mesmo placar); o do turno tinha sumido (RC5-002)"
+1919,1920-01-06,Palmeiras-RJ,Carioca FC,4-2,1920-03-21,"RSSSF (súmula da repescagem: ""Data – 21 / 03 / 1920"", que o leitor não lê; BRARJ1-007)"
+2000,2000-03-19,Volta Redonda,Americano-RJ,0-1,2000-02-09,Futebol Nacional (seletiva; o 2-2 de 19/03 é do 1º turno; BRARJ1-007)
+2004,2004-02-14,Vasco,Flamengo,0-2,2004-02-15,RSSSF e Futebol Nacional (semifinal da Taça Guanabara em 15/02; BRARJ1-015)
+1997,1997-05-14,Americano-RJ,Flamengo,1-0,1997-07-01,"RSSSF (""rescheduled to Jul 1; Flamengo didn't play"") e Futebol Nacional (01/07); BRARJ1-010"
+1997,1997-07-02,Flamengo,Vasco,1-0,1997-07-03,"RSSSF (""Jul 3; Flamengo didn't play"") e Futebol Nacional (03/07); BRARJ1-010"

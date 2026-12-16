@@ -30,6 +30,7 @@ import gols as gols_rsssf  # noqa: E402
 import rsssf_sp1  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
+from observacao import penaltis_nomeados, separar_notas  # noqa: E402
 from rsssf_sp1 import rsssf  # noqa: E402
 
 wiki.PASTA = PASTA_DADOS / "wikipedia"
@@ -505,7 +506,15 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
         p = Partida(ano, j.fase, j.grupo, j.rodada, j.data, m, v, j.gm, j.gv, hora=j.hora or None, especial=j.especial,
                     estadio=j.estadio or None, publico=j.publico, fonte=FONTE_RSSSF.format(ano=str(ano)[:4]), gols_texto=j.gols, obs=j.nota, linha=j.linha)
         p.pen_m, p.pen_v = penaltis(f"{j.nota} {j.gols}")
-        txt = re.sub(r"\[pen \d+-\d+\]", "", j.gols or "").strip()   # pênaltis que vieram junto dos autores (2015)
+        # notas e o jogo seguinte colados no colchete dos autores: os autores ficam, as notas vão para a observação
+        # (os pênaltis com o nome dos clubes, "Pen Santos 3-1 Botafogo", viram os campos próprios; RC5-021)
+        autores, notas = separar_notas(j.gols)
+        if p.pen_m is None and (pn := penaltis_nomeados(notas, j.mandante, j.visitante)):
+            p.pen_m, p.pen_v = pn
+        if p.pen_m is not None:
+            notas = "; ".join(x for x in notas.split("; ") if not re.match(r"pen", x, re.I))
+        p.obs = "; ".join(x for x in (p.obs, notas) if x)
+        txt = re.sub(r"\[pen \d+-\d+\]", "", autores).strip()   # pênaltis que vieram junto dos autores (2015)
         p.gols_texto = txt
         if txt:
             lidos = gols_rsssf.ler_planilha(txt, j.gm, j.gv) if j.hora or j.estadio else None
@@ -682,7 +691,7 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
             else:
                 log.append(f"{ano}: placar diferente no ogol — {nome(p.mandante)} x {nome(p.visitante)} ({p.data}): "
                            f"RSSSF {p.gm}-{p.gv}, ogol {alt[0]}-{alt[1]}; fica o da RSSSF")
-        elif p.gm is None and alt[0] is not None:
+        elif p.gm is None and alt[0] is not None and p.especial not in ("wo-m", "wo-v"):   # W.O. sem gols (D-15, D-59)
             p.gm, p.gv = alt
     if datas_trocadas:
         log.append(f"{ano}: data com dia e mês trocados na RSSSF em {len(datas_trocadas)} jogos (ex.: {nome(datas_trocadas[0].mandante)} x "

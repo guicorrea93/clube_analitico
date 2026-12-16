@@ -54,7 +54,7 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 | 2005 | RSSSF + ogol | 63 | 254 (254) | 696 | 81 | 16 / 1 | Remo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 63 | 386 (386) | 1059 | 37 | 27 / 2 | Criciúma | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 64 | 392 (392) | 1026 | 29 | 25 / 4 | Bragantino | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 63 | 386 (386) | 1068 | 0 | 29 / 1 | Atlético-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 63 | 386 (386) | 1065 | 0 | 28 / 2 | Atlético-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 20 | 94 (94) | 264 | 207 | 5 / 0 | América-MG | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 20 | 94 (94) | 208 | 208 | 7 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 20 | 106 (106) | 289 | 0 | 8 / 2 | Joinville | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -296,6 +296,8 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 
 ### 2008
 
+- tabela publicada x jogos — Primeira fase / Grupo 1: Luverdense tabela [4, 3, 0, 1, 11, 8] jogos [4, 3, 0, 1, 8, 8] — placar diverge entre RSSSF e ogol em Luverdense x Fast-AM (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / Grupo 1: Fast-AM tabela [4, 0, 0, 4, 2, 11] jogos [4, 0, 0, 4, 2, 8] — placar diverge entre RSSSF e ogol em Luverdense x Fast-AM (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / Grupo 10: Itumbiara tabela [6, 2, 2, 2, 6, 5] jogos [6, 2, 2, 2, 6, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo da página que fica de fora (1): Inter/SM 3-2 Engenheiro Beltrão — jogo repetido na página (o grupo 15 fica com 7 jogos por clube; a tabela fecha com o 3-0 de 17/08) (revisão SC-010)
 - jogo da página que fica de fora (1): Toledo CW 1-1 Marcílio Dias — o mesmo jogo da 2ª fase (24/08), repetido na 1ª (revisão SC-010)

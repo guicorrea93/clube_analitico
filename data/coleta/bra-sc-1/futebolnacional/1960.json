@@ -1,0 +1,284 @@
+{
+ "jogos_registrados": "34",
+ "jogos_com_resultado": "34",
+ "gols": "124",
+ "completude": "62.26",
+ "campeao": null,
+ "artilheiro": null,
+ "observacoes": "Participantes: Zona Sul (Zona 1): Comerciário, Ferroviário, Hercílio Luz, Metropol, Atlético Mineiro, Minerasil Campeão: Metropol; Vice: Hercilio Luz (confirmar) Zona Litoral/Vale (Zona 2): Avaí, Figueirense, Carlos Renaux, Paysandu, Olímpico, Palmeiras, Marcílio Dias, Cimenport Campeão: Palmeiras; Vice: Marcílio Dias Zona Planalto/Serra/Alto Vale (Zona 3): Internacional, Guarani(L), Pery Ferroviário, Bancária, XV de Rio do Sul, Botafogo de Canoinhas, Santa Cruz, Operário de Mafra Campeão: Pery Ferroviário Zona Oeste (Zona 4): Comercial, Botafogo(PU), Tamandaré(PU), Grêmio Caçadorense, Vasco de Caçador, Cruzeiro Campeão: Comercial Zona Norte (Zona 5): Acaraí, América, Atlético SF, Baependi, Fluminense, Ypiranga Campeão: Ypiranga; Vice: Baependi Pré-classificados para a fase final: Paula Ramos e Caxias Pesquisa: Lisandro Pavan, Adalberto Jorge Kluser Fontes: Livro \"Histórias que a Bola Esqueceu - A Trajetória do E.C. Metropol' de José da Silva Jr., Livro \"Show de Bola - A História do Futebol em Joinville e Santa Catarina\" de Edson dos Santos, Arquivos de Adalberto Jorge Kluser",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1960-10-08",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-10-30",
+   "mandante": "Metropol",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-13",
+   "mandante": "Metropol",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Ferroviário",
+   "placar": "3-2",
+   "visitante": "Atlético Mineiro",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Comerciário",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Minerasil",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Paysandu",
+   "placar": "3-2",
+   "visitante": "Cimenport",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Palmeiras",
+   "placar": "4-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Grêmio Caçadorense",
+   "placar": "3-3",
+   "visitante": "Tamandaré(PU)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Comercial",
+   "placar": "4-0",
+   "visitante": "Vasco da Gama(C)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Baependi",
+   "placar": "1-1",
+   "visitante": "Acaraí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-11-20",
+   "mandante": "Atlético(SF)",
+   "placar": "4-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1960-12-04",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1961-01-18",
+   "mandante": "Avaí",
+   "placar": "3-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1961-01-29",
+   "mandante": "Metropol",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1961-02-26",
+   "mandante": "Paula Ramos",
+   "placar": "2-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1961-03-05",
+   "mandante": "Hercílio Luz",
+   "placar": "3-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1961-03-19",
+   "mandante": "Metropol",
+   "placar": "4-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1961-03-26",
+   "mandante": "Metropol",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-06-18",
+   "mandante": "Metropol",
+   "placar": "5-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-06-18",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-06-25",
+   "mandante": "Comercial",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-06-25",
+   "mandante": "Caxias",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-06-29",
+   "mandante": "Metropol",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-06-29",
+   "mandante": "Caxias",
+   "placar": "12-2",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-07-02",
+   "mandante": "Caxias",
+   "placar": "4-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-07-02",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-07-09",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-07-09",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-07-16",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1961-07-16",
+   "mandante": "Comercial",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7EE0FCA863F7CA49768C5647A126CCDE&lang=pt-br"
+}

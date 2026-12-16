@@ -88,10 +88,10 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1981 | RSSSF | 10 | 160 (0) | 430 | 0 | 6 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 12 | 177 (0) | 499 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 11 | 165 (0) | 471 | 0 | 4 / 14 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF | 11 | 66 (0) | 177 | 0 | 0 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 11 | 155 (0) | 414 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 11 | 157 (0) | 414 | 0 | 8 / 4 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 11 | 114 (0) | 325 | 0 | 17 / 3 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF | 11 | 83 (0) | 186 | 0 | 4 / 2 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 11 | 160 (0) | 375 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 101 (0) | 268 | 0 | 4 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 12 | 142 (0) | 370 | 2 | 4 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 12 | 139 (0) | 357 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -101,8 +101,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1994 | RSSSF | 16 | 177 (0) | 512 | 0 | 3 / 6 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 10 | 184 (0) | 571 | 0 | 4 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 9 | 124 (0) | 322 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 11 | 96 (0) | 259 | 0 | 6 / 3 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 11 | 114 (0) | 337 | 0 | 1 / 7 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 12 | 112 (0) | 295 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 12 | 137 (0) | 408 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 10 | 133 (133) | 343 | 0 | 3 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 10 | 122 (121) | 366 | 0 | 3 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 135 (124) | 377 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -111,7 +111,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 2004 | RSSSF + ogol | 10 | 92 (92) | 268 | 255 | 3 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 90 (90) | 277 | 0 | 3 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF + ogol | 10 | 92 (92) | 255 | 0 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 10 | 92 (90) | 269 | 0 | 1 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 10 | 90 (90) | 266 | 0 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 12 | 132 (102) | 384 | 0 | 2 / 4 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 12 | 132 (132) | 373 | 0 | 5 / 0 | Sport | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 12 | 144 (144) | 409 | 284 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
@@ -1414,24 +1414,18 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1984
 
-- tabela publicada x jogos — Primeira fase / -: Sport tabela [10, 9, 0, 1, 30, 6] jogos [10, 8, 1, 1, 30, 7] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Atlético Caruaru tabela [10, 2, 3, 5, 8, 16] jogos [10, 2, 4, 4, 9, 16] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Sete de Setembro-PE tabela [10, 2, 1, 7, 5, 19] jogos [10, 2, 1, 7, 4, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Santo Amaro-PE tabela [10, 0, 1, 9, 2, 28] jogos [10, 0, 1, 9, 2, 27] — há jogo do clube sem conferência no ogol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético Caruaru
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Central
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Náutico
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Cruz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sport
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Íbis
-- Atlético Caruaru — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Caruaru)
+- jogos do Futebol Nacional (155): a RSSSF e o ogol têm 66 dos 155 jogos (o Futebol Nacional tem todos)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Central
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Náutico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Sport
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Íbis
 - Central — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Central)
 - Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
 - Íbis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íbis)
-- campeão pela lista oficial, Náutico; o 1º pela soma dos jogos da última fase é Sport (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia: Santa Cruz (Futebol Nacional (Santa Cruz) e Wikipédia (Santa Cruz); o 2º da tabela é o Sport)
+- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Náutico
 
 ### 1985
 
@@ -1477,13 +1471,12 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1987
 
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Central tabela [6, 4, 1, 1, 4, 4] jogos [6, 2, 1, 3, 4, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Atlético Caruaru tabela [6, 2, 2, 2, 4, 7] jogos [6, 1, 2, 3, 4, 7] — há jogo do clube sem conferência no ogol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Central
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Náutico
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Cruz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sport
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Íbis
+- jogos do Futebol Nacional (160): a RSSSF e o ogol têm 83 dos 160 jogos (o Futebol Nacional tem todos)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Central
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Náutico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Sport
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Íbis
 - Central — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Central)
 - Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
@@ -1646,79 +1639,37 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1997
 
-- tabela publicada x jogos — 1º Turno / -: Santa Cruz tabela [6, 3, 2, 1, 8, 7] jogos [21, 7, 9, 5, 28, 28] — a tabela conta 6 jogos e as fontes trazem 21
-- tabela publicada x jogos — 1º Turno / -: Náutico tabela [6, 2, 2, 2, 8, 8] jogos [14, 5, 4, 5, 20, 21] — a tabela conta 6 jogos e as fontes trazem 14
-- tabela publicada x jogos — 1º Turno / -: Flamengo-PE tabela [6, 2, 2, 2, 6, 6] jogos [15, 4, 5, 6, 11, 17] — a tabela conta 6 jogos e as fontes trazem 15
-- tabela publicada x jogos — 1º Turno / -: Ypiranga-PE tabela [6, 1, 2, 3, 6, 11] jogos [9, 1, 4, 4, 10, 19] — a tabela conta 6 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno / -: Centro Limoeirense tabela [6, 1, 1, 4, 6, 12] jogos [9, 1, 1, 7, 9, 21] — a tabela conta 6 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno / -: Central tabela [6, 0, 2, 4, 4, 15] jogos [18, 2, 7, 9, 13, 31] — a tabela conta 6 jogos e as fontes trazem 18
-- tabela publicada x jogos — 1º Turno - Final / -: Porto-PE tabela [5, 3, 2, 0, 11, 3] jogos [21, 9, 7, 5, 30, 25] — a tabela conta 5 jogos e as fontes trazem 21
-- tabela publicada x jogos — 1º Turno - Final / -: Vitória-PE tabela [5, 2, 1, 2, 5, 3] jogos [14, 3, 5, 6, 12, 18] — a tabela conta 5 jogos e as fontes trazem 14
-- tabela publicada x jogos — 1º Turno - Final / -: Central tabela [5, 1, 4, 0, 2, 1] jogos [18, 2, 7, 9, 13, 31] — a tabela conta 5 jogos e as fontes trazem 18
-- tabela publicada x jogos — 1º Turno - Final / -: Ypiranga-PE tabela [5, 1, 2, 2, 8, 12] jogos [9, 1, 4, 4, 10, 19] — a tabela conta 5 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno - Final / -: Centro Limoeirense tabela [5, 1, 0, 4, 4, 11] jogos [9, 1, 1, 7, 9, 21] — a tabela conta 5 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Porto-PE tabela [5, 1, 4, 0, 4, 3] jogos [21, 9, 7, 5, 30, 25] — a tabela conta 5 jogos e as fontes trazem 21
-- tabela publicada x jogos — 2º Turno / -: Central tabela [5, 2, 2, 1, 4, 5] jogos [18, 2, 7, 9, 13, 31] — a tabela conta 5 jogos e as fontes trazem 18
-- tabela publicada x jogos — 2º Turno / -: Santo Amaro-PE tabela [5, 2, 1, 2, 8, 10] jogos [23, 8, 8, 7, 37, 32] — a tabela conta 5 jogos e as fontes trazem 23
-- tabela publicada x jogos — 2º Turno / -: Náutico tabela [5, 2, 0, 3, 5, 6] jogos [14, 5, 4, 5, 20, 21] — a tabela conta 5 jogos e as fontes trazem 14
-- tabela publicada x jogos — 2º Turno / -: Vitória-PE tabela [5, 1, 1, 3, 5, 8] jogos [14, 3, 5, 6, 12, 18] — a tabela conta 5 jogos e as fontes trazem 14
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cabense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Central
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Náutico
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Cruz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sport
+- jogos do Futebol Nacional (112): a RSSSF e o ogol têm 96 dos 112 jogos, 27 sem data (o Futebol Nacional tem todos)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Cabense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Central
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Centro Limoeirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Náutico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Sport
 - Cabense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cabense)
 - Central — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Central)
+- Centro Limoeirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Centro Limoeirense)
 - Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
 - campeão pela lista oficial, Sport; o 1º pela soma dos jogos da última fase é Porto-PE (desempate, jogo extra ou pontos tirados fora de campo)
+- vice pela Wikipédia: Porto-PE (Wikipédia (Porto) e a página do Futebol Nacional (Porto vice); o 2º da tabela é o Santo Amaro-PE)
 
 ### 1998
 
-- tabela publicada x jogos — Primeira fase / -: Sport tabela [11, 10, 1, 0, 35, 3] jogos [10, 10, 0, 0, 35, 3] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Náutico tabela [11, 8, 2, 1, 23, 9] jogos [10, 7, 2, 1, 18, 8] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Porto-PE tabela [11, 4, 5, 2, 20, 13] jogos [10, 4, 4, 2, 19, 12] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Santa Cruz tabela [11, 4, 5, 2, 17, 10] jogos [10, 3, 5, 2, 15, 9] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Central tabela [11, 4, 4, 3, 14, 15] jogos [10, 4, 3, 3, 11, 12] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Ferroviário do Recife tabela [11, 4, 4, 3, 13, 18] jogos [10, 4, 3, 3, 12, 17] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Vitória-PE tabela [11, 4, 3, 4, 11, 14] jogos [10, 3, 3, 4, 10, 14] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Santo Amaro-PE tabela [11, 3, 4, 4, 15, 14] jogos [21, 9, 5, 7, 36, 28] — a tabela conta 11 jogos e as fontes trazem 21
-- tabela publicada x jogos — Primeira fase / -: Flamengo-PE tabela [11, 2, 4, 5, 8, 14] jogos [20, 7, 4, 9, 26, 31] — a tabela conta 11 jogos e as fontes trazem 20
-- tabela publicada x jogos — Primeira fase / -: Petrolândia tabela [11, 1, 1, 9, 12, 26] jogos [20, 3, 5, 12, 23, 46] — a tabela conta 11 jogos e as fontes trazem 20
-- tabela publicada x jogos — Primeira fase / -: Cabense tabela [11, 0, 1, 10, 7, 36] jogos [20, 1, 3, 16, 12, 55] — a tabela conta 11 jogos e as fontes trazem 20
-- tabela publicada x jogos — Segunda fase / -: Sport tabela [7, 6, 1, 0, 18, 5] jogos [6, 5, 1, 0, 14, 4] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Segunda fase / -: Porto-PE tabela [7, 4, 1, 2, 15, 9] jogos [6, 3, 1, 2, 11, 9] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Segunda fase / -: Santa Cruz tabela [7, 3, 2, 2, 10, 7] jogos [6, 2, 2, 2, 9, 7] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Segunda fase / -: Náutico tabela [7, 3, 1, 3, 15, 10] jogos [6, 2, 1, 3, 9, 10] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Segunda fase / -: Ferroviário do Recife tabela [7, 3, 1, 3, 11, 13] jogos [6, 2, 1, 3, 8, 13] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Segunda fase / -: Vitória-PE tabela [7, 1, 3, 3, 5, 10] jogos [6, 0, 3, 3, 3, 9] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Segunda fase / -: Central tabela [7, 2, 1, 4, 5, 8] jogos [6, 2, 1, 3, 5, 7] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Repescagem / -: Petrolândia tabela [6, 0, 3, 3, 6, 13] jogos [6, 0, 3, 3, 6, 12] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / -: Sport tabela [23, 20, 3, 0, 62, 9] jogos [5, 4, 1, 0, 9, 1] — a tabela conta 23 jogos e as fontes trazem 5
-- tabela publicada x jogos — Terceira fase / -: Porto-PE tabela [23, 11, 7, 5, 43, 28] jogos [5, 3, 1, 1, 8, 6] — a tabela conta 23 jogos e as fontes trazem 5
-- tabela publicada x jogos — Terceira fase / -: Náutico tabela [23, 13, 4, 6, 46, 26] jogos [5, 2, 1, 2, 8, 7] — a tabela conta 23 jogos e as fontes trazem 5
-- tabela publicada x jogos — Terceira fase / -: Santa Cruz tabela [23, 8, 8, 7, 32, 26] jogos [5, 1, 1, 3, 5, 9] — a tabela conta 23 jogos e as fontes trazem 5
-- tabela publicada x jogos — Terceira fase / -: Ferroviário do Recife tabela [23, 8, 5, 10, 29, 41] jogos [5, 1, 0, 4, 5, 10] — a tabela conta 23 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase final / -: Vitória-PE tabela [5, 5, 0, 0, 19, 2] jogos [4, 4, 0, 0, 17, 1] — a tabela conta 5 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase final / -: Flamengo-PE tabela [5, 3, 0, 2, 12, 11] jogos [4, 2, 0, 2, 9, 10] — a tabela conta 5 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase final / -: Central tabela [5, 2, 1, 2, 12, 8] jogos [4, 1, 1, 2, 7, 7] — a tabela conta 5 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase final / -: Petrolândia tabela [5, 2, 1, 2, 6, 12] jogos [4, 2, 1, 1, 6, 10] — a tabela conta 5 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase final / -: Cabense tabela [5, 1, 0, 4, 5, 14] jogos [20, 1, 3, 16, 12, 55] — a tabela conta 5 jogos e as fontes trazem 20
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cabense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Central
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Náutico
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Petrolândia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Cruz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sport
+- jogos do Futebol Nacional (137): a RSSSF e o ogol têm 114 dos 137 jogos (o Futebol Nacional tem todos)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Cabense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Central
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Náutico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Petrolândia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Sport
 - Cabense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cabense)
 - Central — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Central)
 - Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
-- Petrolândia — clube que o ogol não tem; entra só pela RSSSF
+- Petrolândia — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
-- vencedor da final pelos jogos (Vitória-PE) diferente do campeão oficial (Sport); fica o oficial
-- vice pela Wikipédia: Porto-PE (Futebol Nacional (Porto) e Wikipédia (Porto); o 2º da tabela é o 16927)
 
 ### 1999
 
@@ -1833,23 +1784,12 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2007
 
-- tabela publicada x jogos — Segunda fase / -: Central tabela [9, 5, 2, 2, 12, 12] jogos [10, 5, 3, 2, 13, 13] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — Segunda fase / -: Náutico tabela [9, 5, 1, 3, 25, 10] jogos [10, 6, 1, 3, 26, 10] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — Segunda fase / -: Santa Cruz tabela [9, 3, 3, 3, 16, 18] jogos [10, 3, 4, 3, 17, 19] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — Segunda fase / -: Belo Jardim tabela [9, 3, 1, 5, 9, 15] jogos [10, 3, 1, 6, 9, 16] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — Segunda fase / -: Central tabela [18, 10, 2, 6, 22, 21] jogos [19, 10, 3, 6, 23, 22] — a tabela conta 18 jogos e as fontes trazem 19
-- tabela publicada x jogos — Segunda fase / -: Náutico tabela [18, 10, 1, 7, 39, 22] jogos [19, 11, 1, 7, 40, 22] — a tabela conta 18 jogos e as fontes trazem 19
-- tabela publicada x jogos — Segunda fase / -: Santa Cruz tabela [18, 6, 5, 7, 30, 33] jogos [19, 6, 6, 7, 31, 34] — a tabela conta 18 jogos e as fontes trazem 19
-- tabela publicada x jogos — Segunda fase / -: Belo Jardim tabela [18, 3, 2, 13, 16, 33] jogos [19, 3, 2, 14, 16, 34] — a tabela conta 18 jogos e as fontes trazem 19
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Santa Cruz x Central, ogol 2007-03-29); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Ypiranga-PE x Belo Jardim, ogol 2007-04-01); fica a do ogol
 - jogo só no ogol, incluído em SECOND STAGE - Taça Confederação Do Equador:: Vera Cruz-PE 0-0 Ypiranga-PE (2007-03-25)
 - jogo só no ogol, incluído em SECOND STAGE - Taça Confederação Do Equador:: Náutico 2-1 Santa Cruz (2007-03-25)
 - jogo só no ogol, incluído em SECOND STAGE - Taça Confederação Do Equador:: Serrano-PE 2-1 Cabense (2007-04-01)
 - jogo só no ogol, incluído em SECOND STAGE - Taça Confederação Do Equador:: Central 1-0 Porto-PE (2007-04-01)
 - jogo só no ogol, incluído em SECOND STAGE - Taça Confederação Do Equador:: Santa Cruz 2-1 Vera Cruz-PE (2007-04-01)
-- só na RSSSF (não achado no ogol): Santa Cruz 1-1 Central (2007-03-28)
-- só na RSSSF (não achado no ogol): Belo Jardim 0-1 Náutico (2007-03-28)
-- vice pela Wikipédia: Central (Futebol Nacional (Central) e Wikipédia (Central); o 2º da tabela é o Náutico)
 
 ### 2008
 

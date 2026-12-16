@@ -1,0 +1,30 @@
+temporada,data,mandante,visitante,placar_pacote,placar_certo,fonte,gols_trocam_de_lado,nao_houve_jogo
+1909,1909-10-10,Haddock Lobo,Botafogo,0-1,wo-v,"Futebol Nacional (0-WO: O Haddock Lobo não compareceu; D-59 A, BRARJ1-010)",,sim
+1910,1910-09-18,América-RJ,Riachuelo-RJ,1-0,wo-m,"Futebol Nacional (WO-0: O Riachuelo não compareceu; D-59 A, BRARJ1-010)",,sim
+1913,1913-06-29,Rio Cricket,SC Americano-RJ,1-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1913,1913-08-17,Flamengo,SC Americano-RJ,1-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1913,1913-09-07,Paysandu-RJ,SC Americano-RJ,1-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1913,1913-09-13,Mangueira,SC Americano-RJ,1-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1913,1913-11-01,América-RJ,Paysandu-RJ,1-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1913,1913-12-07,São Cristóvão,Rio Cricket,1-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1915,1915-07-11,São Cristóvão,Rio Cricket,0-1,wo-v,"Futebol Nacional (0-WO: O São Cristóvão deixou de comparecer a este jogo por estar com seu elenco completamente desfalcado após a partida contra o Bangu, em que o time terminou o jogo com apenas seis atletas em campo, ficando todos os outros contundidos; D-59 A, BRARJ1-010)",,sim
+1917,1917-11-18,Andarahy,Bangu,1-0,wo-m,"Futebol Nacional (WO-0: O Bangu não compareceu; D-59 A, BRARJ1-010)",,sim
+1917,1917-12-16,Bangu,Flamengo,0-1,wo-v,"Futebol Nacional (0-WO: O campo do Bangu estava interditado pela Liga, e a diretoria do Bangu não indicou outro local para o jogo. O Flamengo ganhou os pontos; D-59 A, BRARJ1-010)",,sim
+1918,1918-06-30,Mangueira,Botafogo,0-1,wo-v,"Futebol Nacional (0-WO: O Mangueira não compareceu; D-59 A, BRARJ1-010)",,sim
+1918,1918-12-22,Fluminense,Carioca FC,0-1,wo-v,"Futebol Nacional (0-WO: O Fluminense não compareceu; D-59 A, BRARJ1-010)",,sim
+1919,1919-12-25,Bangu,Andarahy,1-0,wo-m,"Futebol Nacional (WO-0: O Andarahy não compareceu; D-59 A, BRARJ1-010)",,sim
+1925,1925-11-01,Fluminense,América-RJ,2-0,wo-m,"Futebol Nacional (WO-0: América não compareceu devido a morte de seu presidente (em acidente de trem); D-59 A, BRARJ1-010)",,sim
+1925,1925-12-20,Botafogo,Bangu,2-0,wo-m,"Futebol Nacional (WO-0: Bangu não compareceu; D-59 A, BRARJ1-010)",,sim
+1928,1928-08-12,Fluminense,SC Brasil-RJ,1-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1975,1975-04-21,Vasco,Bangu,1-0,wo-m,"RSSSF e Futebol Nacional (jogo refeito depois do 3-1 anulado de 20/02: ""Vasco 0-WO Bangu [rmatch; awarded 1-0]""; o Futebol Nacional dá WO-0; D-59 A, BRARJ1-010)",,sim
+1997,1997-07-01,Americano-RJ,Flamengo,1-0,wo-m,"RSSSF e Futebol Nacional (""rescheduled to Jul 1; Flamengo didn't play""; D-59 A, BRARJ1-010)",,sim
+1997,1997-07-03,Flamengo,Vasco,1-0,wo-v,"RSSSF e Futebol Nacional (""Jul 3; Flamengo didn't play""; Vasco campeão do 3º turno; o pacote dava o 1-0 ao Flamengo; D-59 A, BRARJ1-010)",,sim
+1998,1998-05-17,Vasco,Flamengo,2-0,wo-m,"RSSSF e Futebol Nacional (""Flamengo dns, awarded 2-0 to Vasco""; D-59 A, BRARJ1-010)",,sim
+1999,1999-01-31,Volta Redonda,América-RJ,2-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1999,1999-02-07,Cabofriense,América-RJ,2-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1999,1999-02-10,América-RJ,Itaperuna,0-2,wo-v,"Futebol Nacional (0-WO; D-59 A, BRARJ1-010)",,sim
+1999,1999-02-13,América-RJ,Olaria,0-2,wo-v,"Futebol Nacional (0-WO; D-59 A, BRARJ1-010)",,sim
+1999,1999-02-18,América-RJ,Volta Redonda,0-2,wo-v,"Futebol Nacional (0-WO; D-59 A, BRARJ1-010)",,sim
+1999,1999-02-24,Cabofriense,América-RJ,2-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1999,1999-02-28,Itaperuna,América-RJ,2-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim
+1999,1999-03-03,Olaria,América-RJ,2-0,wo-m,"Futebol Nacional (WO-0; D-59 A, BRARJ1-010)",,sim

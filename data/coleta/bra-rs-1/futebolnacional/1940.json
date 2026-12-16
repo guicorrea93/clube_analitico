@@ -1,0 +1,177 @@
+{
+ "jogos_registrados": "18",
+ "jogos_com_resultado": "16",
+ "gols": "71",
+ "completude": "56.90",
+ "artilheiro": null,
+ "observacoes": "Participantes: Zona Nordeste: 1ª Região: Internacional (Porto Alegre) (classificado) 2ª Região: Novo Hamburgo (classificado) e Nacional (São Leopoldo) 3ª Região: Esportivo (Bento Gonçalves) (classificado), Atlético Caiense (São Sebastião do Caí) 4ª Região: Juventude (Caxias do Sul) (classificado) Obs: Internacional classificado para a Fase Final Zona Fronteira: 5ª Região: Uruguaiana (classificado) 6ª Região: Independente de Alegrete (classificado) 7ª Região: Representante de Quaraí 8ª Região: Fluminense (Santana do Livramento) (classificado) 9ª Região: Bagé (classificado) Obs: Bagé classificado para a Fase Final Zona Litoral: 10ª Região: Vitoriense (Sta. Vitória do Palmar) 11ª Região: Bancários de Pelotas, Rio-Grandense de Rio Grande (classificado) Obs: Rio-Grandense classificado para a Fase Final (desistiu de disputar posteriormente) Zona Serra: 12ª Região: Riograndense de Santa Maria (classificado) 13ª Região: Couto (classificado) 14ª Região: Guarany de Cachoeira do Sul (classificado) 15ª Região: Representante de Cruz Alta 16ª Região: Escola de Comércio de Carazinho, Riograndense(PF) (classificado) Obs: Riograndense(SM) classificado para a Fase Final Pesquisa: Gerson Rodrigues, Julio Bovi Diogo, Raul Pons e Santiago Reis da Cruz Fonte: Jornal \"Diário de Notícias\"",
+ "jogos": [
+  {
+   "fase": "Zona Nordeste - 2ª Região",
+   "data": "1940-09-22",
+   "mandante": "EC Nacional(SL)",
+   "placar": "1-3",
+   "visitante": "Novo Hamburgo",
+   "code": "2F35550FAE26B08A655EA449C22765B3",
+   "nota": "[Novo Hamburgo classificado]"
+  },
+  {
+   "fase": "Zona Nordeste - 3ª Região",
+   "data": "1940-09-22",
+   "mandante": "Esportivo",
+   "placar": "5-1",
+   "visitante": "Atlético Caiense",
+   "code": "39B93030A09BD35545F3E083DE3B507A",
+   "nota": "[Garganta (2) 20, 75, Ruiz (2) 35, 43, Dominic 72 | Alves 51] [Esportivo classificado]"
+  },
+  {
+   "fase": "Zona Nordeste - 2ª Fase",
+   "data": "1940-10-20",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "B3CDCB6204C6139E293E26562F844D73",
+   "nota": "[Juventude classificado]"
+  },
+  {
+   "fase": "Zona Nordeste - Semifinal",
+   "data": "1940-10-27",
+   "mandante": "Juventude",
+   "placar": "3-1",
+   "visitante": "Novo Hamburgo",
+   "code": "78714C53BA9577591DBDF877D27F2B80",
+   "nota": "[Juventude classificado]"
+  },
+  {
+   "fase": "Zona Nordeste - Final",
+   "data": "1940-11-10",
+   "mandante": "Internacional",
+   "placar": "6-3",
+   "visitante": "Juventude",
+   "code": "BB4D2F67A3D0635FE1687E23F1F475B9",
+   "nota": "[Castillo (2), Tesourinha (2), Magno, Marques] [Inter classificado para a Fase Final]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Uruguaiana",
+   "placar": "6-0",
+   "visitante": "Independente(A)",
+   "code": "25808A8B944594D8A7050D6548503689",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Fronteira - Semifinal",
+   "data": "1940-10-27",
+   "mandante": "Uruguaiana",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "code": "258530914F57885FA4F893C17070256E",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Fronteira - Final",
+   "data": "1940-11-02",
+   "mandante": "Fluminense",
+   "placar": "0-5",
+   "visitante": "Bagé",
+   "code": "F604BB8E3EFFD2DD2F10BDEBD4D4DE8C",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Litoral - 11ª Região",
+   "data": "1940-10-20",
+   "mandante": "Bancário",
+   "placar": "1-2",
+   "visitante": "Rio-Grandense",
+   "code": "AD91E4680FDDE913EDDB8AC0D930C394",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Litoral - 11ª Região",
+   "data": "1940-10-27",
+   "mandante": "Bancário",
+   "placar": "0-1",
+   "visitante": "Rio-Grandense",
+   "code": "282278DF9E07CEDDE078C1A3CAA81340",
+   "nota": "[Heitor 90]"
+  },
+  {
+   "fase": "Zona Litoral - Final",
+   "data": "1940-11-02",
+   "mandante": "Rio-Grandense",
+   "placar": "-",
+   "visitante": "Vitoriense",
+   "code": "C04FACDBEE2A970FB3425E1190DEF609",
+   "nota": "[Dúvida] [Rio-Grandense classificado]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Escola de Comércio",
+   "placar": "2-4",
+   "visitante": "Rio Grandense(PF)",
+   "code": "A1F41EE7094339160E3AB89DDB8F523F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Guarany(CS)",
+   "placar": "2-2",
+   "visitante": "Couto",
+   "code": "4663D43456BE41075123E8E80F2A1557",
+   "nota": "[Pro 3-0] [Guarany classificado]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Guarany(CS)",
+   "placar": "1-2",
+   "visitante": "Riograndense(SM)",
+   "code": "EAC18CA225C0E289004D5CB17BF1E898",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - Final",
+   "data": "1940-10-27",
+   "mandante": "Riograndense(SM)",
+   "placar": "-",
+   "visitante": "Rio Grandense(PF)",
+   "code": "5F35E08E382A2867BE2E76E39EF16FD2",
+   "nota": "[Rio Grandense de Passo Fundo recusou-se a jogar em Santa Maria e foi eliminado] [Riograndense(SM) ganhou os pontos da partida]"
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1940-11-17",
+   "mandante": "Internacional",
+   "placar": "4-2",
+   "visitante": "Riograndense(SM)",
+   "code": "597497DC9304E36F58347A9FD6DCF9DC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1940-11-19",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Bagé",
+   "code": "9B1D1C783A91F0D2B5A67874E3627B52",
+   "nota": "[Marques (3), Russinho]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1940-11-24",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Bagé",
+   "code": "4F7FC4CFAB57135EAD11906F3FFB3E9A",
+   "nota": "[Motorzinho, Russinho | Tupã]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=E23F5F11A8F96FA9C69A277947CA5C8F&lang=pt-br",
+ "temporada_fn": "1940",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Bagé",
+ "campeao": "Internacional"
+}

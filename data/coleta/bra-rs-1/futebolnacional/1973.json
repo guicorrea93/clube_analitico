@@ -1,0 +1,2913 @@
+{
+ "jogos_registrados": "322",
+ "jogos_com_resultado": "322",
+ "gols": "609",
+ "completude": "55.77",
+ "artilheiro": "Bebeto (Gaúcho) 13 gols",
+ "observacoes": "Tamoio e Grêmio de Santo Ângelo uniram-se para formar a AE Santo Ângelo. Grêmio e Internacional entram na fase final. Primeiro critério de desempate era o saldo de gols Pesquisa: Julio Bovi Diogo, José Luiz Tavares Maciel e Roselio Luis Basei",
+ "jogos": [
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-13",
+   "mandante": "Santa Cruz",
+   "placar": "3-3",
+   "visitante": "Internacional(SM)",
+   "code": "D7BAA01847B21153613D7BC2B98AEE9E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-13",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Riograndense",
+   "code": "0BCB89AD5719BDC33C0C489BCBB89BA1",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-13",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "3F5EB620A89952D2BA4A46C64FBD96A0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-13",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "744A5D3197A7EAC1DD2F08C6AD9BF9D2",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-13",
+   "mandante": "AESA",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "5EA4EF73565511BEE930DE832B350E51",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-13",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "2A10E622D2CC3BDF80F2E7065366FA23",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-13",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "Cachoeira",
+   "code": "1A6299A3389CB72E669EE328B812DBEC",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-20",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Guarany(B)",
+   "code": "2D5FBAF0ED6F5AE1EB92F0F3B6D146DD",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-20",
+   "mandante": "Riograndense",
+   "placar": "3-0",
+   "visitante": "Fluminense",
+   "code": "F1ABD1DA22883D0B8BC75ADFA2562069",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-20",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "AESA",
+   "code": "D2ACCD2FCAC6553B6EECAAA8141FDEFF",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-20",
+   "mandante": "Avenida",
+   "placar": "0-2",
+   "visitante": "Esportivo",
+   "code": "5FD75D4E950A3443944C351E821A3B3E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-20",
+   "mandante": "Associação Caxias",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "44A4E3A6FC88CE704AC738540144199C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-23",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "15FA57866E3A0546D291A92468F5FB2C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-23",
+   "mandante": "Cachoeira",
+   "placar": "0-1",
+   "visitante": "São José",
+   "code": "D8B46A624E614F130C4A9E9E569CDA0B",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-27",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Riograndense",
+   "code": "E809B3B12310CC983BCD0E9DFC0867E7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-27",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "EBAC70CEAE3F823403B1F73449C2A0F7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-08-27",
+   "mandante": "Gaúcho",
+   "placar": "4-1",
+   "visitante": "Novo Hamburgo",
+   "code": "08BC156F75356856FB416904EA9878E9",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-03",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "code": "E9BF28A538BDE1C2414C3B750A40DB7A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-03",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "4DB5A33AFDAF0DD65861B87AE910CC5E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-03",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "1C6C8C6C4B4EDB9BCA1E8DB227AD9484",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-03",
+   "mandante": "Guarany(B)",
+   "placar": "2-4",
+   "visitante": "Gaúcho",
+   "code": "AB07D5C077380D4E5C4D3E05DDBB18D5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-03",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "C89B16D8794F6EB395999A39C107DDD6",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-03",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "319A599ABD8C634CECCF613A83BC4D43",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-03",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "AESA",
+   "code": "61479FA63550225FBC106F70F8BB8B78",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-07",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "32F4B3BE10D63EBF2E1D9CB9FE3AB5FB",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-07",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-2",
+   "visitante": "Cruzeiro",
+   "code": "8CB6E2EEE5C46E23D8E897AAA8421DD9",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-07",
+   "mandante": "Pelotas",
+   "placar": "3-0",
+   "visitante": "Fluminense",
+   "code": "09035385D66C1232F916ACBFD1A7E881",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-07",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "70E370A361E048285BC6D21BD5D559F0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-07",
+   "mandante": "Riograndense",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "B80B3D0232FF3A1CA7C1CFF97A16A373",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-07",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "6DFFB4700509829F316C313B73D77026",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-07",
+   "mandante": "Cachoeira",
+   "placar": "1-1",
+   "visitante": "Bagé",
+   "code": "52D34E9E3F22EEC4A2064F7224BE420D",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-07",
+   "mandante": "São José",
+   "placar": "0-2",
+   "visitante": "Aimoré",
+   "code": "38E32885936A7845047F9AA840810A4F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-07",
+   "mandante": "AESA",
+   "placar": "2-0",
+   "visitante": "Avenida",
+   "code": "BA5FD92A02061C76BCCCEE25C6533C6A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-07",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "DF0D377D8FB086BE977A47BF3CEC37A4",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-10",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "01DD10531822AC32B3DCC07CCB1096AF",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-10",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "DEC862A46EE7EF35164EABA97CDAB5D5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-10",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Riograndense",
+   "code": "626D6B1D026EAD9DDFDE9319B7E3CD61",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-10",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "FB061E3B59763069DB270835FC12CF2F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-10",
+   "mandante": "Fluminense",
+   "placar": "3-1",
+   "visitante": "Santa Cruz",
+   "code": "D6DBAEE44B7304B4F749C48627E76FEE",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-10",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Bagé",
+   "code": "ED518B49443E1F1C9BC1C49DC0DF99A6",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-10",
+   "mandante": "AESA",
+   "placar": "2-0",
+   "visitante": "São José",
+   "code": "4EE2166F04E9B180E1CB82516267ACD5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-10",
+   "mandante": "Avenida",
+   "placar": "1-3",
+   "visitante": "Associação Caxias",
+   "code": "054C82C643CD6AA24A73986F9435A452",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-10",
+   "mandante": "Esportivo",
+   "placar": "4-1",
+   "visitante": "Cachoeira",
+   "code": "A386A2BBA4213A0A63E10778CB88F074",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-10",
+   "mandante": "Aimoré",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "A840878E2057C250B76EFADEB89A70C4",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-13",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Gaúcho",
+   "code": "D3CB745ED7CEC8E55C324B663263D0A4",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-13",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "BACEE9413F4C0B799123410CF56D4CE3",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-13",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Avenida",
+   "code": "0F1C1BD3DD0153F95E67AFEEE6E21616",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-13",
+   "mandante": "São José",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "7A8A4C11BA3E32174089D6BB1960998B",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-16",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Gaúcho",
+   "code": "07C7A1A58D14433BFC68BC89B779D64D",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-16",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "code": "BD05A73EEB31334BA41A17B98F73F937",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-16",
+   "mandante": "São José",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "CC5190F2DFABD1F5828C44AC0C7A3E38",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-17",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "A31DDEAE472809105E0F5C0F34DD8CBE",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-17",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "501AD5B23BAD1B68CD5B1051DC7EFB44",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-17",
+   "mandante": "Riograndense",
+   "placar": "1-2",
+   "visitante": "Novo Hamburgo",
+   "code": "3429890DC18FA2A303334F481A9387EE",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-17",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "AESA",
+   "code": "19AD7F1557435435657A008F3F460DA3",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-17",
+   "mandante": "Bagé",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "AB31F1BA34B5D2966AF340DD6292EAEF",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-17",
+   "mandante": "Avenida",
+   "placar": "0-3",
+   "visitante": "Brasil",
+   "code": "91453395D940A32E4576DBA3909210EE",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-17",
+   "mandante": "Associação Caxias",
+   "placar": "2-0",
+   "visitante": "Cachoeira",
+   "code": "E20E722D9F7A0DB1B716B292FE892250",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-20",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "E46D46382F1AB76DF9CA70A38E88FFEE",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-20",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "EB64AAF9EF0659696D5625F28864F169",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-20",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "70FA0934D1F209FD1664571A963B68C0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-20",
+   "mandante": "AESA",
+   "placar": "2-0",
+   "visitante": "Cachoeira",
+   "code": "CA4EFB9AAC0A9C6A8FF5C7E39E4AD412",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-20",
+   "mandante": "Aimoré",
+   "placar": "2-0",
+   "visitante": "Avenida",
+   "code": "0E41C4A2CD212DE87423E37A04BDD59F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-20",
+   "mandante": "São José",
+   "placar": "0-2",
+   "visitante": "Brasil",
+   "code": "FE87961BD1F2F417E305AE4DAC9E1B1E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-24",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "C4217B13AACEC23C8E6792F961186FF7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-24",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "679A0B7BDB1A061F4FD905665A0964B9",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-24",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "554D022A9D94F974F6A8DCA888243F6F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-24",
+   "mandante": "Riograndense",
+   "placar": "1-2",
+   "visitante": "Pelotas",
+   "code": "D400D7DAD794DD77D21E1888A105CF04",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-24",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "F22B85AC5E9F8C45CC56541F463C1992",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-24",
+   "mandante": "Cachoeira",
+   "placar": "0-0",
+   "visitante": "Avenida",
+   "code": "3AF00515C9A19EB87579899B7BBB9A8B",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-24",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "5781E7396AE0917B51A8E5EBBB55C76B",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-24",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "AESA",
+   "code": "0770B322810FC76F0C102762550B8387",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-24",
+   "mandante": "Associação Caxias",
+   "placar": "0-0",
+   "visitante": "São José",
+   "code": "CA39E1C8E94FE9EE31EEB6DE710983ED",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-24",
+   "mandante": "Aimoré",
+   "placar": "3-1",
+   "visitante": "Esportivo",
+   "code": "026AA34B3EDDFD9D71DA9D86731E16C5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-27",
+   "mandante": "Cachoeira",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "FFDCB187BA9F1D93F8EF114D5D55A3F7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-27",
+   "mandante": "Avenida",
+   "placar": "1-1",
+   "visitante": "São José",
+   "code": "6C8F7288DBFBEBA9598ECF75CF90CF9C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-09-30",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "74A226C7BA344FB2A38E0C07DC4FEA41",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-01",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "DE2A91B8495F331C096FF88A07713503",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-01",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "23D1B81B0E20DC7E7CFFF0EB391B8AE5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-01",
+   "mandante": "Cachoeira",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "EFD754159EEF635245678D35C31FF5EF",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-01",
+   "mandante": "São José",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "7378E984DAF1CF5359084B252336F6B5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-01",
+   "mandante": "AESA",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "60772AEE23A5E29C0F33C5DDDCD4FC10",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-01",
+   "mandante": "Avenida",
+   "placar": "0-2",
+   "visitante": "Bagé",
+   "code": "9D5F8B3FED8F116576144BE9553BAA73",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-01",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Associação Caxias",
+   "code": "7981225EFBE8BEFCA35C0960C8B05717",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-01",
+   "mandante": "Gaúcho",
+   "placar": "5-2",
+   "visitante": "Fluminense",
+   "code": "CCD34DEA7B9F463C4503CA3AB13D942F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-01",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "D05E75EF2ED63BBE94E8A6A0D3AADFC1",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-01",
+   "mandante": "Guarany(B)",
+   "placar": "3-1",
+   "visitante": "Riograndense",
+   "code": "7016213607151B9A5D004A33F934AFA5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-04",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "CDAA0718ED20AA23C93F5A4A4043E1D7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-04",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Riograndense",
+   "code": "F43C7824AEA4C8A7573CD23E3BA0B3AD",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-04",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "287C8CA2A78D7AC15B924DB0C4EDF411",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-07",
+   "mandante": "Cruzeiro",
+   "placar": "0-2",
+   "visitante": "Brasil",
+   "code": "A115CD800A0F4054A29DE2F53135C7D3",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-08",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "9521C737E0B3FCFCF2478F570DDF07DA",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-08",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "600A4D40C705A1F756830F1C1067D31F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-08",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "7D1925393403718183177F9DAD8176C0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-08",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "F9F91082402071263B79C0BE6E4C0CD3",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-08",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-2",
+   "visitante": "Bagé",
+   "code": "4D8B0D38B00A184A0398C5F7F4A2110F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-08",
+   "mandante": "Riograndense",
+   "placar": "2-2",
+   "visitante": "AESA",
+   "code": "B3E6CBC5B95D36F3055503CB9270EA85",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-08",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Avenida",
+   "code": "90BA3181BEBF79DADAF9C0FDF0EDF703",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-08",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Cachoeira",
+   "code": "6A3433245BDAC49BEB4C6F7098A95433",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-08",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "AF912B2EDD1A88342BF72EAA27A2A8B8",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-14",
+   "mandante": "São José",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "DE2D9AE41B1BB5790D68325056DAF5C4",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-15",
+   "mandante": "Associação Caxias",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "C9AD29C515D9F4933181EA03F8F4EEA6",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-15",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "BD6B5075409C7C5CBFD36D99F2A8980A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-15",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "F71413C95F32B5D7B467218D21DCED84",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-15",
+   "mandante": "Bagé",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "F00593E6FC4D6D2C6DBD29F418E55383",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-15",
+   "mandante": "AESA",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "8E754D886AEDF5F80B5418B00FF39E2D",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-15",
+   "mandante": "Avenida",
+   "placar": "0-2",
+   "visitante": "Ypiranga",
+   "code": "FF0FFB4ACC9741B9B3F6DABFADA0C4A3",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-15",
+   "mandante": "Cachoeira",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "code": "160EA1B291FCDBF4F4CD1F3F94706923",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-15",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Riograndense",
+   "code": "27AD32773BC15971ACBFE4A05BCC64D0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-15",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Cruzeiro",
+   "code": "7BB8852C850861DB1AB48FF9A46018B6",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-22",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Bagé",
+   "code": "DBD97330AA4085AD8D6EBAEA40FFA33F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-22",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Cachoeira",
+   "code": "FC56D05FCF46FD05AB43CA012AD43CEE",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-22",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "3DADFBB5DDBC3AE673321D969297F945",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-22",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "34FFD9CC27D48A13374D2EA3CE39CEFB",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-22",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Atlético",
+   "code": "C892A4232854439ED87356D785786F0B",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-22",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "6E1049106A3CDA6FAF10E63AAC3BC884",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-22",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "AESA",
+   "code": "A8AC7CAD3BA77545F133DAD42EBCBFDF",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-22",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "3E20A8B26F7BD604BB1A2E87B0B9817C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-22",
+   "mandante": "Riograndense",
+   "placar": "0-0",
+   "visitante": "Avenida",
+   "code": "A44BE9B8C47A6F03346C4FFF5B3FAACE",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-28",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "4A8497AF09A582F65F1FFFD6B54899FC",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-29",
+   "mandante": "Bagé",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "4B18FE4ACEE9DEC296C07AB2D460C500",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-29",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "81B14BAFD4DD3105A1594E3AA0F094B0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-29",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "357C1FC2615031110A5065BDF39C7C0E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-29",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "569D5E2103AB09E423E088074C10E970",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-29",
+   "mandante": "Associação Caxias",
+   "placar": "7-0",
+   "visitante": "Fluminense",
+   "code": "330E32BF0098FA8311FC5B34654341BB",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-29",
+   "mandante": "Esportivo",
+   "placar": "5-0",
+   "visitante": "Riograndense",
+   "code": "A483DCE7E5EBE104AE93A166E071DAED",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-29",
+   "mandante": "AESA",
+   "placar": "4-1",
+   "visitante": "Guarany(B)",
+   "code": "0EFDCD26AD677B802CA5A010F1445FA0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-10-29",
+   "mandante": "Avenida",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "0922534CCEE4EA2509F094C0FFACEC2E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-01",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "75BC65C38A59CC462D2E7FEF47A8FA3D",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-01",
+   "mandante": "Cachoeira",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "16E49A4A5F94F077B63178D97C0BDA4E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-04",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Associação Caxias",
+   "code": "947C51107953F02C6F6523CE2BB0F1E8",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-05",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "23D83392C566CAC5613124E0BADBF2DB",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-05",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "2C543660F8B7B9C46FAC3D26BA0831B7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-05",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "534C5F5EBD2A41E37AD00C4B2EC44095",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-05",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Bagé",
+   "code": "3AA92F355A20F16DB31007CAA22293E6",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-05",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "São José",
+   "code": "6B1D7A029B873AE4025C745E201C2D1A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-05",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "56C45A5ED8BA37D48E21DE94E3565CC2",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-05",
+   "mandante": "Riograndense",
+   "placar": "0-1",
+   "visitante": "Cachoeira",
+   "code": "A7858661A9E31D6C7D0FA790D2138294",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-05",
+   "mandante": "Guarany(B)",
+   "placar": "2-0",
+   "visitante": "Avenida",
+   "code": "FB68D7FC45B08933EED55713B64A24EE",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-05",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "AESA",
+   "code": "22EEEBF514A8ADBE5CFDBD5988C88CBF",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-11",
+   "mandante": "São José",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "FE2247AA8C57C596DD29A1023A5D88A0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-12",
+   "mandante": "Aimoré",
+   "placar": "3-1",
+   "visitante": "Guarany(B)",
+   "code": "FFA99BCBB2D05EE21C68F08215AB3F48",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-12",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Santa Cruz",
+   "code": "F37EC4A7461E19E9BBAA46B874FC200E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-12",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Cruzeiro",
+   "code": "ADB2399289C4AEC0A0DFF13E394E73F8",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-12",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "code": "8004225D48CF4D991B210D5FECD253C1",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-12",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "2DEB71D67D968915CF272FEF68A3BF18",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-12",
+   "mandante": "Cachoeira",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "D96D0AD1EE3F94A33AFC01470EA59386",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-12",
+   "mandante": "Avenida",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "7FEF0EC8FAB46F7D607449709202766A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-12",
+   "mandante": "AESA",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "8D6264AB8A56EA24D6DE3A28EBDFA641",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-12",
+   "mandante": "Associação Caxias",
+   "placar": "5-0",
+   "visitante": "Riograndense",
+   "code": "04513C448EBC8B29747CFE5C77FBB816",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-19",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "São José",
+   "code": "F906E76409EE2E3B35D8E299C35C39D4",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-19",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "AESA",
+   "code": "CD6C65AEAD3B7FD24C169F8D2A3AFCFF",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-19",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "F6CD3321154889E64CC7FDB749A92142",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-19",
+   "mandante": "Fluminense",
+   "placar": "2-3",
+   "visitante": "Atlético",
+   "code": "9EFBE5E90AFEEEF2FC5646BFDEEDFDD5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-19",
+   "mandante": "Ypiranga",
+   "placar": "1-4",
+   "visitante": "Brasil",
+   "code": "DA637A234CAE097BE980BB7DBE0B2C42",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-19",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "5FD10FE0F4466FDD3048598DA7129C1E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-19",
+   "mandante": "Gaúcho",
+   "placar": "3-0",
+   "visitante": "Avenida",
+   "code": "ACDAEFBBF16DFFCF1370FD2C81A26CCD",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-19",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Associação Caxias",
+   "code": "E7A0FE7AF9CDE270E5010741FDE22F70",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-19",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Cachoeira",
+   "code": "CC4865DEAEF4FC6EC5A8E8E59230BDD4",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-19",
+   "mandante": "Riograndense",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "674507C3237FA7296FC4C824AE8DC78E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-25",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "0847AD4CC90C8B5343D6C38B18A762B5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-26",
+   "mandante": "AESA",
+   "placar": "5-0",
+   "visitante": "Fluminense",
+   "code": "7BA890831C2F8FEFCD4E1E15E8F7B196",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-26",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Riograndense",
+   "code": "E9852C9EAE7326914B2B63E4E121C314",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-26",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Internacional(SM)",
+   "code": "52ACF1A8FE9F55B886027030AE81F219",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-26",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "CD34AF1AB8A68F081B0488AE5E08898A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-26",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "B911AA497C8E139DFE297671C6E4EA88",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-26",
+   "mandante": "Avenida",
+   "placar": "0-3",
+   "visitante": "Pelotas",
+   "code": "2C9CE5A696120DD70165AC2D4A47FF38",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-26",
+   "mandante": "Associação Caxias",
+   "placar": "2-1",
+   "visitante": "Gaúcho",
+   "code": "78177C7CEE9EE23CFA623FECE4BC80FD",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-26",
+   "mandante": "Cachoeira",
+   "placar": "2-3",
+   "visitante": "Guarany(B)",
+   "code": "E1A2320127F2742AD50BF504FC75473D",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-11-26",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "77832695FAF68D3F118B3CA013D66637",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-03",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "70426D0271404DF56F0FBFA186E9DA8D",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-03",
+   "mandante": "Fluminense",
+   "placar": "6-1",
+   "visitante": "Avenida",
+   "code": "F3322FD72BB517A7180E79D1FE1B765C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-03",
+   "mandante": "Riograndense",
+   "placar": "1-2",
+   "visitante": "São José",
+   "code": "954B3FEDC3B4289480BD6649A2489772",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-03",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "2E1EEF528D52712DF8E24513C9C28253",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-03",
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Associação Caxias",
+   "code": "91AEC013A8A9CCC9FE3FDC6634C52A08",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-03",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "5999C678A9D42E361F36E6FBF48B99D6",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-03",
+   "mandante": "Gaúcho",
+   "placar": "3-3",
+   "visitante": "Bagé",
+   "code": "B5BC995CF63F886670E2AD5097C15614",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-03",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "73448E12C7A41BE49B8FECF4ED811C92",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-03",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "AESA",
+   "code": "BE9AE099AD7D4986963E2D927BB29998",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-06",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Cachoeira",
+   "code": "7FC009D4D3DC97959AA7C7F9EF88A83D",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-09",
+   "mandante": "São José",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "B44EC2D020D4865CF636248404182BB8",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-10",
+   "mandante": "Atlético",
+   "placar": "0-2",
+   "visitante": "Guarany(B)",
+   "code": "A53846B4965E21C28AC248F280AD64EC",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-10",
+   "mandante": "Avenida",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "code": "8A0A11BBADE1D7CB8AE70BC2CD18B93B",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-10",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "8B547DC66B9B1EDF6D584F311DCCC2CF",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-10",
+   "mandante": "Associação Caxias",
+   "placar": "1-2",
+   "visitante": "Ypiranga",
+   "code": "C0A6CA78C038C4D9841B8A404A2576F7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-10",
+   "mandante": "Cachoeira",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "6BFD08EE21D2BD482909F8D72A0E0626",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-10",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "code": "08FDCCADCAFBF8BEAACE3BB8436411AF",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-10",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "DD95D57227EFAC17494EDD4FA2F33A5A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-10",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Riograndense",
+   "code": "DBBB5E076B1F75089584878DCCCD900A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1972-12-10",
+   "mandante": "AESA",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "2716072F0651EA6370896668C226A6AD",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1973 | Copa Governador do Estado 1972]"
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-11",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "505E4A04170B7374BCB91CB559DA8144",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-11",
+   "mandante": "Associação Caxias",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "D9745B5ECBF5FAB4966C875590367557",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-11",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "AESA",
+   "code": "9768E8BCE4E8C3523ADD058EA787CCF0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-11",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "São José",
+   "code": "26F07C486884C855430249207E8360B6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-11",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "7E2BCEF673235264477B059D2F4AD692",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-11",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "73932AC735856DE1D3CDCB95B4971AA7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-18",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "C230B8E4BE0B8A5AA45E7B998881D017",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-18",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "E0A2F3502E525752AB64A005D6AC48AD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-18",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "38687CCCD6230AE0B6C40B667D493C33",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-18",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Internacional(SM)",
+   "code": "83938BDC9FCF08D237F0FAF2F46FC955",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-18",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "B158D335EA3A47E46F2CF3810232C5D1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-18",
+   "mandante": "AESA",
+   "placar": "0-4",
+   "visitante": "Grêmio",
+   "code": "124C7337E8C433E54148C4E27DF0676A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-24",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "92D7830B18EE81D0EFA84CBAFF4080BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-25",
+   "mandante": "São José",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "5BEFB3B3BB42ED97B9AAFFF75B1CF46B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-25",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Bagé",
+   "code": "A0B00D69E5640F922CAD0E368EBA2621",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-25",
+   "mandante": "Associação Caxias",
+   "placar": "4-1",
+   "visitante": "Pelotas",
+   "code": "52FB9874F68CF5ADDC9EAC2486678F84",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-25",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "8BD7084D138C33C95F7A6370C8C3E2AD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-25",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "AESA",
+   "code": "CDD69F775C40000E33089965D50EB94E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-31",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "66568EDB6C032A65FF4F0A37CDE863B4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-31",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "São José",
+   "code": "1A2BD72C478BE9B2DE13AC823055193F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-31",
+   "mandante": "AESA",
+   "placar": "1-0",
+   "visitante": "Associação Caxias",
+   "code": "1AB418E7826692C736BEBE07B8FDAC0E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-31",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "D81F9166C853FE8EC36B1877AF153083",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-31",
+   "mandante": "Bagé",
+   "placar": "3-0",
+   "visitante": "Internacional(SM)",
+   "code": "F023D5968056C516058FF447FBB0F1E7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-03-31",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "CBEC2F38305C6BE2E856B3E9C89A5CD5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-08",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "AESA",
+   "code": "97D064A2D0F92BC2FD5141D4D9C8EDDD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-08",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "5E8D6D3CD0F815076FEABCFEC0960481",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-08",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "5153E991F0D403CC1355CFA12FBCC59E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-08",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "7E75A7C0CA0FA1070BE3D3B5153921FA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-08",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "A4AA79CC63FB53C40ECF22C7B09CCD45",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-08",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "São José",
+   "code": "802B812C7C740D168398B578CBBE69AD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-14",
+   "mandante": "São José",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "2B079FA1AE64E4E8B07838F387BA12C3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-15",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "1C2A4EE1C997F7C3497A186E5B9C3AA7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-15",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Internacional(SM)",
+   "code": "8CB8CE8485E0C94A7364F50DA4F33C6E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-15",
+   "mandante": "AESA",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "3780C347D4EB6D076C1306B6B1608467",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-15",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "415D4402B8974AE5F680140FED0DDF67",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-15",
+   "mandante": "Associação Caxias",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "C026A7CCFA32351B19C243F11E79695A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-25",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "BE385BA8BDB8BAB1E342201565993507",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-25",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "735C73825BBD6C6AD69393F408346A87",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-28",
+   "mandante": "Aimoré",
+   "placar": "0-4",
+   "visitante": "Internacional",
+   "code": "37265FC8A5DE27196338F029A374D9BE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-28",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "AESA",
+   "code": "18A29E3ED5A411E40148EDC53F9B1FE0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-28",
+   "mandante": "Bagé",
+   "placar": "3-0",
+   "visitante": "São José",
+   "code": "93A2130F8ABC3E8E28BDD15869A3A42D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-04-28",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "17249DC8CF788A00565827B1EA25FE8C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-01",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "A6659839C1233F320212218011AA8BC3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-01",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Associação Caxias",
+   "code": "62916139C1EACCC2E2FA19E85938681F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-01",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "268A9C9A2B8DB9A058CF26EBF6171C82",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-01",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "08649127930EF03BC6B62A68131052A1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-01",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "AESA",
+   "code": "38D1C4C15D63354F6E726EDB7CBA7BCD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-06",
+   "mandante": "Pelotas",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "ED9BE77772C701C80BF58CCE3D1BF9AB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-06",
+   "mandante": "AESA",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "7448E1161E6090B93163DE1F4F964C42",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-06",
+   "mandante": "Associação Caxias",
+   "placar": "2-2",
+   "visitante": "Gaúcho",
+   "code": "D34A4A22F2E0EAFD882F437BCA72C7C4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-06",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "0C3BE61AF6931323F2C1D9FF53398515",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-06",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Bagé",
+   "code": "875B79650524848F00A3C1628A6DE2E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-09",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "1CBC28D35210177259AA41C12A9AF8EA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-12",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Associação Caxias",
+   "code": "2F180691AEA6D6DCC4895646820A1927",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-12",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "AESA",
+   "code": "4F04F238C741421A3A6A124EE27D9E78",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-13",
+   "mandante": "Associação Caxias",
+   "placar": "3-1",
+   "visitante": "São José",
+   "code": "E9E61660998FB4668B4302391B80A271",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-13",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Brasil",
+   "code": "51B05CF683CDBD1E3002D94EF482BCEC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-13",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "E205EC18A4E0C469A92EFE3258BC1122",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-13",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "E4DAA98B3694F5BE123F7C7E0CB970A1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-13",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "1E4D15D24594468100C2B416150655DA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-19",
+   "mandante": "São José",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "E38335B14CF4855399F339FF0D17C7AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Associação Caxias",
+   "code": "C08BF6E78C41CDE1D24626A5ED62E91F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-20",
+   "mandante": "AESA",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "BFB3AB51E88265568039B9B3571D7C1D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "510DE6E454CD52FAAE4AA7ADAED68506",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "EDCCBC0BD07CB4BBDC58600034FD3A9E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "780A95C5A2CFB2A59D73C5DF7CC740AA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-05-26",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "9F742A6B36AFDDA674340F12DB1035CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-05-27",
+   "mandante": "Internacional",
+   "placar": "4-2",
+   "visitante": "Internacional(SM)",
+   "code": "084098D0ED597CDF0652472F12D5E500",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-05-27",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "907FFA6A80454F6359D0BA63E79711EE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-05-27",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Associação Caxias",
+   "code": "1527E2A453F5BB25589E5E34356A979B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-05-27",
+   "mandante": "AESA",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "C4842DE3A7EE53E0624AD94C7F09611E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-05-27",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "4641E1775F8B4A352D9E2594005815AD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-02",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "6A3A721641E5132961CA81B7D97DFD00",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-03",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "A40D18F1097DB3F69056A1A9D2FBF224",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-03",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "AD31D3B4D34500732C347E310BF6BAB4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-03",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "03E8E46E67525EB831B217D2B45F4570",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-03",
+   "mandante": "Gaúcho",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "8CD0E66E37E7F438BE02DDEA184FCC53",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-03",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "AESA",
+   "code": "BF51EAFF9235B3223089D6D77AB5400D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-10",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "17CA59CF003AB01FA2723533436C4301",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-10",
+   "mandante": "AESA",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "86EAE30C95592B21872A3CBCE157AC27",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-10",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "4637574F1F41EF9692E723E3421BC8FB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-10",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "06941518808DC18607E249FB511AD32C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-10",
+   "mandante": "Associação Caxias",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "795C45015F135DCD40081B748865CA80",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-10",
+   "mandante": "Pelotas",
+   "placar": "0-4",
+   "visitante": "Grêmio",
+   "code": "7F0ED0A0A1740D89929391E9BEFFBCB7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-17",
+   "mandante": "São José",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "991934CA900E7333EEC0104A0602DE27",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-17",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "2455F3F1EA8645E4B706BDB8AD457954",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-17",
+   "mandante": "AESA",
+   "placar": "2-4",
+   "visitante": "Internacional",
+   "code": "B06F74D097B0CBDAC3B77852D91C269F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-17",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "18E57C27A20F7312CE22B392687CBBBD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-17",
+   "mandante": "Bagé",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "27811640E0A625F2B1F998117FACC12C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-17",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Associação Caxias",
+   "code": "E77B92B10F8E975D572133C1BD77C36D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-24",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Bagé",
+   "code": "C2E11B23CF74127B2CA27C610C16342A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-24",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "FE1454BA1E5B6F6A82D7C5A67C767631",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-24",
+   "mandante": "Internacional(SM)",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "5E1F8ED3361A24A08F0279325363E579",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-24",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "AESA",
+   "code": "BAC0513C73F9A96F165ABC9F23A1E43A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-24",
+   "mandante": "Esportivo",
+   "placar": "4-2",
+   "visitante": "São José",
+   "code": "9CF8A1912538BECBA9C3B679EFC3BF8D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-28",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "150CB8C625C3C77E67E784D87F466448",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-06-30",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "AESA",
+   "code": "F66FA9B6BA78D0A06179CBF2ADE6F3C5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-01",
+   "mandante": "Esportivo",
+   "placar": "1-3",
+   "visitante": "Internacional",
+   "code": "36FF5D1019389366C340B18F3611ED67",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-01",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Associação Caxias",
+   "code": "DB68541E79B800AB10A47610EB8FB421",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-01",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "5431406BE007B1174895F355A3DA5C44",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-01",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "0DFAD13392F7063C0FB03D986AE4BA2F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-01",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "C4BA8CEF3A32F98E430D13FE482133C6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-07",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "27503FAEE83814601EECEC5D40680C06",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-08",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Pelotas",
+   "code": "B5E287BC34B2E14B11826F259546FD86",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-08",
+   "mandante": "Brasil",
+   "placar": "2-2",
+   "visitante": "Gaúcho",
+   "code": "48DDF7B7679C2A153997AA689CCF2247",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-08",
+   "mandante": "AESA",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "E1555139B251BBA8297C239336B4B320",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-08",
+   "mandante": "Associação Caxias",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "481BC0524A79E3806E59E79490B26051",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-08",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "E7423D81CCFBDBD556E36350F7C54E81",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-14",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "AESA",
+   "code": "02C750870C158ADA9A5FA4D38E14AA49",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-15",
+   "mandante": "Associação Caxias",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "213CD68B4EB58932B2F1BD988D68A4DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-15",
+   "mandante": "Gaúcho",
+   "placar": "2-2",
+   "visitante": "Bagé",
+   "code": "9AF624A9016E658FB564F9211833B8E9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-15",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "São José",
+   "code": "FB72B22C04088CF7A3026B13D7885F61",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-15",
+   "mandante": "Aimoré",
+   "placar": "0-2",
+   "visitante": "Internacional(SM)",
+   "code": "857C4D56D30E6F591507A98ACB719C2B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-15",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "E32A7FB2051BE254A228A1FC40D78DBF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-22",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "B961370218BD319B24E159B2E2007F4A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-22",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "D8F830B03B096C718D7FA2A20C7C8932",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-22",
+   "mandante": "Associação Caxias",
+   "placar": "2-0",
+   "visitante": "AESA",
+   "code": "BC8792F2FF0254D19D2CC21A50515882",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-22",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "4671D7D4E2471502AB7FA13E25318D3F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-22",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "D869D641F5FB4E064C3FDC58BF8B8879",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-25",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "977E523A0A74546BE7189EDCC1DDA263",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-28",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "3C7A649195B71ACE52A759429A19CC6F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-29",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "DAB99EA00B98CC95A02B655E58F663E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-29",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "6CEF1B8CAAC443C4845B31B36679BE8C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-29",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Associação Caxias",
+   "code": "CE761AD430931DDB6C24C005A73368B5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-29",
+   "mandante": "AESA",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "F15958503498A16EC9545A7E9E85B827",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-29",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "55043831E13C8DB9D9523B5755B4FABD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-08-04",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "E71E86C10F6E1DF49984BA40CDD4063C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-08-05",
+   "mandante": "AESA",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "DAC4FD9EB254822C02E3C99E3EFC72F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-08-05",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "São José",
+   "code": "C3CE4B5980970A5F86073E3AE315D03A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-08-05",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "D9EA305FA9888B27C9A1B7104CB8AC4C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-08-05",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "9BEDF9596FF537CDE6F97185C096C23C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-08-05",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "4221759E09BA34639916C67DED31118C",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2126B193ED393620F54ADB504DBE4A3D&lang=pt-br",
+ "temporada_fn": "1973",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Grêmio",
+ "campeao": "Internacional"
+}

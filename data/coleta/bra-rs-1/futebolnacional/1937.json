@@ -1,0 +1,141 @@
+{
+ "jogos_registrados": "14",
+ "jogos_com_resultado": "14",
+ "gols": "61",
+ "completude": "65.22",
+ "artilheiro": "Hortêncio Souza e Tom Mix (Grêmio Santanense)",
+ "observacoes": "Participantes: Zona Centro: 1ª Região: Novo Hamburgo (classificado), 8º Batalhão de Caçadores (São Leopoldo) 2ª Região: Esportivo (Bento Gonçalves), Flamengo (Caxias do Sul) (classificado) 3ª Região: Couto (Rio Pardo) 4ª Região: Guarani (Minas de São Jerônimo, atual Arroio dos Ratos) Obs: Novo Hamburgo classificado para a Fase Final Zona Serra: 5ª Região: Rio Grandense (S. Maria) (classificado) e Guarani (Cachoeira do Sul) 6ª Região: Cruzeiro (Passo Fundo) (classificado) e Riograndense (Cruz Alta) Obs: Rio Grandense de Santa Maria classificado para a Fase Final Zona Sul: 7ª Região: Botafogo (S. Gabriel) (classificado), Humaitá (Cacequí) e Duque de Caxias (Dom Pedrito) 8ª Região: Ferroviário de Bagé 9ª Região: Cruzeiro do Sul de Jaguarão Obs: Ferroviário de Bagé classificado para a Fase Final Zona Litoral: 10ª Região: Brasil (Pelotas) e Riograndense (Rio Grande) (classificado) 11ª Região: Vitoriense (Santa Vitória do Palmar) Obs: Riograndense classificado para a Fase Final Zona Fronteira: 12ª Região: Grêmio Santanense (S. Livramento) (classificado) e Uruguaiana Obs: Grêmio Santanense classificado para a Fase Final Pesquisa: Douglas Marcello Rambor, Julio Bovi Diogo e Santiago Reis da Cruz",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Novo Hamburgo",
+   "placar": "4-1",
+   "visitante": "Couto",
+   "code": "49C69AFF4E8FE0162A04446E90D95D63",
+   "nota": "[Confirmar se foi pela Semifinal ou Final]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Riograndense(SM)",
+   "placar": "3-2",
+   "visitante": "Guarany(CS)",
+   "code": "92F0CA9DD86605F6A7CAE43164DF62F9",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Riograndense(SM)",
+   "placar": "2-1",
+   "visitante": "Cruzeiro(PF)",
+   "code": "1C1FD87FC5C22DD30EA93BE0F8B64D65",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Sul - Semifinal",
+   "data": "1937-12-12",
+   "mandante": "Ferroviário(B)",
+   "placar": "2-1",
+   "visitante": "Cruzeiro do Sul",
+   "code": "44C95B4AEF0C14D81552726A99EBEF9F",
+   "nota": "[Lauro] [Confirmar se foi pela Semifinal ou Final]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio-Grandense",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "25AC16BF43398246D2DA59E67437C888",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio-Grandense",
+   "placar": "4-3",
+   "visitante": "Brasil",
+   "code": "F2DEA9A38BA9B45BA6B5FE4BA1F63EB8",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Grêmio Santanense",
+   "placar": "5-1",
+   "visitante": "Uruguayana",
+   "code": "E526E290195A437BC0D874CD985A083C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1937-12-26",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-4",
+   "visitante": "Grêmio Santanense",
+   "code": "79CEFA5F888C06BFA2C5E794FC60FAA0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1937-12-26",
+   "mandante": "Rio-Grandense",
+   "placar": "3-0",
+   "visitante": "Ferroviário(B)",
+   "code": "C1E60E49678A94D0E8F9EECE6F0F7436",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1938-01-02",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-2",
+   "visitante": "Grêmio Santanense",
+   "code": "272358A987F09C169717741A161A647F",
+   "nota": "[Pro 0-1]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1938-01-09",
+   "mandante": "Rio-Grandense",
+   "placar": "2-0",
+   "visitante": "Grêmio Santanense",
+   "code": "64A8468C885AD5003BE7FB139FDDA357",
+   "nota": "[Plá (2)]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1938-01-16",
+   "mandante": "Grêmio Santanense",
+   "placar": "3-2",
+   "visitante": "Rio-Grandense",
+   "code": "AC6D4AD20209DA1888E55F283646AC00",
+   "nota": "[Garcia, Hortêncio, Beca | Cardeal, Carruíra]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1938-01-19",
+   "mandante": "Grêmio Santanense",
+   "placar": "3-3",
+   "visitante": "Rio-Grandense",
+   "code": "F1ECFC21DACBDBCC110ABF0DB3AF009C",
+   "nota": "[Garcia, Hortêncio, Beca | Cardeal, Duarte, Mariano] [Por conta de uma briga generalizada, não houve prorrogação e uma nova partida foi marcada]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1938-02-02",
+   "mandante": "Grêmio Santanense",
+   "placar": "4-0",
+   "visitante": "Rio-Grandense",
+   "code": "BB9AFE41BBDDAB8E72DA165A88C257B5",
+   "nota": "[Bido (2), Sorro, Tom Mix] [Grêmio Santanense campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=4D810D56093141461E80FF46772ABD9F&lang=pt-br",
+ "temporada_fn": "1937",
+ "campeao_fn": "Grêmio Santanense",
+ "vice_fn": "Riograndense",
+ "campeao": "Grêmio Santanense"
+}

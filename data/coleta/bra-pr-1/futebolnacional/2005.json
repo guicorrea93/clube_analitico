@@ -1,0 +1,1113 @@
+{
+ "jogos_registrados": "122",
+ "jogos_com_resultado": "122",
+ "gols": "365",
+ "completude": "56.41",
+ "artilheiro": "Tiago (Iraty) 10 gols",
+ "observacoes": "As dezesseis equipes se dividem em dois grupos de oito. Após se enfrentarem dentro de suas chaves em jogos de ida e volta, os quatro primeiros de cada grupo de classificam para as quartas-de-final (1º A x 4º B, 2º A x 3º B, 1º B x 4º A e 2º B x 3º A). Os 2 últimos descem.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-19",
+   "mandante": "Rio Branco",
+   "placar": "3-1",
+   "visitante": "Cianorte Futebol Clube",
+   "code": "67164C1869CAE3BB9AE71BE663C0667C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-19",
+   "mandante": "Paraná",
+   "placar": "0-2",
+   "visitante": "Roma",
+   "code": "7B7DAEA4D1C803B07B61CB0F99B30195",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-19",
+   "mandante": "Malutrom",
+   "placar": "0-3",
+   "visitante": "Paranavaí",
+   "code": "2F9702B103412100F7C607DC83614588",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-19",
+   "mandante": "União Bandeirante",
+   "placar": "1-4",
+   "visitante": "ADAP",
+   "code": "BD24E6245C3E14F8D163BE47C3BCBA2A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-19",
+   "mandante": "Iraty",
+   "placar": "2-2",
+   "visitante": "Nacional",
+   "code": "4E0804A728A415B85B03876FDF8F0016",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-19",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Engenheiro Beltrão",
+   "code": "5193A31D76EE6841C90AD39F636438E9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-19",
+   "mandante": "Londrina",
+   "placar": "3-2",
+   "visitante": "Francisco Beltrão",
+   "code": "684CD9161D97FBD12A119507383FCE22",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-20",
+   "mandante": "Império Toledo",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "C53BBF532943CB5D4EBD8AAAADEA0A3A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-22",
+   "mandante": "Malutrom",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "05194693187FBAB00ABE42D02D9F2C64",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-23",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Francisco Beltrão",
+   "code": "9BF751827C07741405BD81ED90DC7FE4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-23",
+   "mandante": "Roma",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "88F11D63469676671B9390FC610BDC96",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-23",
+   "mandante": "Paranavaí",
+   "placar": "3-3",
+   "visitante": "Iraty",
+   "code": "3A2831BB5DF91F18C08BA58AA0DB979C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-23",
+   "mandante": "Nacional",
+   "placar": "4-3",
+   "visitante": "Império Toledo",
+   "code": "DF629D2F06524EF5DC5B7833767CC876",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-23",
+   "mandante": "Engenheiro Beltrão",
+   "placar": "0-0",
+   "visitante": "Paraná",
+   "code": "0586BD4A1F632A7D266B9B9CF936CF9D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-23",
+   "mandante": "Cianorte Futebol Clube",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "2CD4BE94C18402BDF5BDEEE1F71E82B0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-23",
+   "mandante": "ADAP",
+   "placar": "3-1",
+   "visitante": "Rio Branco",
+   "code": "91FDF3B4D3139E0D2B5A006A9BDC4E90",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-26",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Engenheiro Beltrão",
+   "code": "253EE787C04EB037E8D9016A902A422D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-26",
+   "mandante": "Cianorte Futebol Clube",
+   "placar": "4-0",
+   "visitante": "Roma",
+   "code": "721AE711D47F40DBB3EF122E7FBB109E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-26",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "ADAP",
+   "code": "A4A19C359AF401F0780C55CE52CBF6BB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-26",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "1599CBB32013921238E1876693E2779C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-26",
+   "mandante": "Iraty",
+   "placar": "1-0",
+   "visitante": "Malutrom",
+   "code": "4FDB35D0D54517B96B88D57CC3314480",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-26",
+   "mandante": "Francisco Beltrão",
+   "placar": "3-2",
+   "visitante": "Império Toledo",
+   "code": "BB37194CE5CEA318530EDEF6750713B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-26",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Nacional",
+   "code": "F0F58476312F10E8B413F972BA2A1F16",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-27",
+   "mandante": "Paraná",
+   "placar": "4-3",
+   "visitante": "União Bandeirante",
+   "code": "D8056C49857305821CE2FCE540EA9F5E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-29",
+   "mandante": "Império Toledo",
+   "placar": "2-2",
+   "visitante": "Londrina",
+   "code": "89C1EC4D946345CD12CC5AE9E9596F3F",
+   "nota": "[Ronaldo Capixaba 57, Igor 74 | Nem 24, Alex 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-29",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Iraty",
+   "code": "1450FED727AB0DFCC815E2B5BE67E6F3",
+   "nota": "[Denis Marques 03, William 30]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-30",
+   "mandante": "Roma",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "04D4B2E253611B0E161769395367C05F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-30",
+   "mandante": "Engenheiro Beltrão",
+   "placar": "1-4",
+   "visitante": "ADAP",
+   "code": "CB37F16946A33FDC178E24EE43C61BF0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-30",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "76C9B996F57F50D238113CDD3CD82245",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-30",
+   "mandante": "Paraná",
+   "placar": "0-1",
+   "visitante": "Cianorte Futebol Clube",
+   "code": "178CEE6BE27EC5B13C2D941AA25B5040",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-30",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-1",
+   "visitante": "Malutrom",
+   "code": "40B8AFF25AC87B662FDB5395521C7C07",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-01-30",
+   "mandante": "Nacional",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "F8DE71CE9CF6370F1529F64123835DF1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-03",
+   "mandante": "Paranavaí",
+   "placar": "3-0",
+   "visitante": "Império Toledo",
+   "code": "1D45625FA73BD30B18F77398070AEC6A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-05",
+   "mandante": "Coritiba",
+   "placar": "5-1",
+   "visitante": "União Bandeirante",
+   "code": "3E655752EFE249C737E97FFD038AD043",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-05",
+   "mandante": "Rio Branco",
+   "placar": "0-2",
+   "visitante": "Paraná",
+   "code": "AEE129215B1330BD7C5C5F17897D015A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-05",
+   "mandante": "Iraty",
+   "placar": "3-0",
+   "visitante": "Francisco Beltrão",
+   "code": "9531F9A6048D8762EDC9E90506EDE467",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-05",
+   "mandante": "Malutrom",
+   "placar": "3-1",
+   "visitante": "Nacional",
+   "code": "1B2F5E88C4F8E05081B80CBC3AE98051",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-05",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "DFEBE32BEF7085CF0DF77F3B544DCC1A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-05",
+   "mandante": "ADAP",
+   "placar": "2-2",
+   "visitante": "Roma",
+   "code": "D4C73D3FD100730B217E3737F1C66243",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-06",
+   "mandante": "Cianorte Futebol Clube",
+   "placar": "2-1",
+   "visitante": "Engenheiro Beltrão",
+   "code": "271591F082DF92C04DC5D07908F70CFD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-08",
+   "mandante": "Engenheiro Beltrão",
+   "placar": "4-1",
+   "visitante": "Roma",
+   "code": "D89BAC92BA4FC0E15871015C5DE63E74",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-09",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "B78A0B10E0020AF6AEAB5F68DAC077E6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-09",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-0",
+   "visitante": "Nacional",
+   "code": "69D17A8758155786B39BE407944BCF20",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-09",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "B721743CABE07602F84152A412B3BDAC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-09",
+   "mandante": "ADAP",
+   "placar": "2-0",
+   "visitante": "Paraná",
+   "code": "2BD0A9E2E0F8424DC303A564CCA1BBF6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-09",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Cianorte Futebol Clube",
+   "code": "1A057E478642CB4EE52D3314A8CA6113",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-09",
+   "mandante": "Império Toledo",
+   "placar": "1-2",
+   "visitante": "Iraty",
+   "code": "8A17707C7FE7A84BBE31EBF4ED43D8AD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-10",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Malutrom",
+   "code": "4D768CD93DBE664EB06C50F64A6E03CC",
+   "nota": "[Fernandinho, Denis Marques, Ticão | Cristiano]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-12",
+   "mandante": "Iraty",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "6F1B80BB61D26A4555523C4EE39A60DD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-13",
+   "mandante": "Paraná",
+   "placar": "1-3",
+   "visitante": "Coritiba",
+   "code": "3817A88FB630D3ED5B4B6EF2B6FF9E6D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-13",
+   "mandante": "Cianorte Futebol Clube",
+   "placar": "2-0",
+   "visitante": "ADAP",
+   "code": "008EC60C152663C82FEC81561B65F258",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-13",
+   "mandante": "Engenheiro Beltrão",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "90E6D751404C8F057814A1CFE9DE5809",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-13",
+   "mandante": "Roma",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "B75FAA57A1B04ECB9238FB01F51EDDDB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-13",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "47937BE52B3D87DC41001215CF268CE9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-13",
+   "mandante": "Nacional",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "EF14AD8E7163BAAFE5EB4AF9A351C531",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-13",
+   "mandante": "Malutrom",
+   "placar": "1-0",
+   "visitante": "Império Toledo",
+   "code": "4EE602D895BACEB3E02E9116A04C8E47",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-19",
+   "mandante": "Engenheiro Beltrão",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "0CBC3C14853719D973503E94E03F4558",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-20",
+   "mandante": "ADAP",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "2F871BE88ECB9038B42EED967D2555ED",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-20",
+   "mandante": "Roma",
+   "placar": "1-0",
+   "visitante": "Paraná",
+   "code": "AD2D87B79C3681E1E0273F8ED9180653",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-20",
+   "mandante": "Cianorte Futebol Clube",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "235317D6231FE0AF443E92257405E9A7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-20",
+   "mandante": "Nacional",
+   "placar": "2-2",
+   "visitante": "Iraty",
+   "code": "EF41E80EF1818E51354CD70F069EADAC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-20",
+   "mandante": "Paranavaí",
+   "placar": "4-2",
+   "visitante": "Malutrom",
+   "code": "261D10E623E7BC76BA500AC406B03760",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-20",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "3C81FE48B90E8D9D16A519A6FC20D6C8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-20",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Império Toledo",
+   "code": "5040E71863F68E06CF5521FFDA607A63",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-23",
+   "mandante": "União Bandeirante",
+   "placar": "3-2",
+   "visitante": "Roma",
+   "code": "7509081773F3163FA889DC2508D269CE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-23",
+   "mandante": "Paraná",
+   "placar": "4-2",
+   "visitante": "Engenheiro Beltrão",
+   "code": "F2B0AF6CA49A6D72358367C5D89BB91F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-23",
+   "mandante": "Rio Branco",
+   "placar": "2-2",
+   "visitante": "ADAP",
+   "code": "DA0C8806643AD0231CF24B5EB64EA185",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-23",
+   "mandante": "Iraty",
+   "placar": "4-0",
+   "visitante": "Paranavaí",
+   "code": "3C7032D069FAAD46969BB6861E6C4DB1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-23",
+   "mandante": "Império Toledo",
+   "placar": "3-1",
+   "visitante": "Nacional",
+   "code": "796A5D6E121A3F7002E643F92D577516",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-23",
+   "mandante": "Londrina",
+   "placar": "6-2",
+   "visitante": "Malutrom",
+   "code": "C398867F72A2A5F65DD1D123D0206928",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-23",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-3",
+   "visitante": "Atlético",
+   "code": "34B0E3DC07CD4E90BF9888533FC12146",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-24",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Cianorte Futebol Clube",
+   "code": "4AA843C0A69545ABC2FAF8B35CB4666C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-25",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Paranavaí",
+   "code": "E030CA08AE8A53FC0FC04592103913AA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-26",
+   "mandante": "Império Toledo",
+   "placar": "2-3",
+   "visitante": "Francisco Beltrão",
+   "code": "A8926D8211434C3295169B12629B023C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-27",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "594DC1800438B2F2CB31E63C8E5B082F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-27",
+   "mandante": "ADAP",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "959FB66900DA3A4A4BA415F417B0E4BA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-27",
+   "mandante": "Engenheiro Beltrão",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "32EA869774EEA796E01ACA30211B4A23",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-27",
+   "mandante": "Roma",
+   "placar": "3-3",
+   "visitante": "Cianorte Futebol Clube",
+   "code": "C1951F9F70024EBF0721901EF1CF42FB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-27",
+   "mandante": "Malutrom",
+   "placar": "2-0",
+   "visitante": "Iraty",
+   "code": "3B1FEAB54A0A30F3CF642638D973A2C4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-02-27",
+   "mandante": "Nacional",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "B8CA127293974C1DC65E546359CADFFC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-05",
+   "mandante": "Iraty",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "481ACC5F58BECED19BFC6EDDA365FBA7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-06",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Roma",
+   "code": "E340B06CE31379CE1A6B4EA430C08671",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-06",
+   "mandante": "ADAP",
+   "placar": "4-0",
+   "visitante": "Engenheiro Beltrão",
+   "code": "2D6A6CDC19A54F0C249CCD040524CE10",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-06",
+   "mandante": "Rio Branco",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "C94379A50304C70711864604B3325ED5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-06",
+   "mandante": "Cianorte Futebol Clube",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "43D32815D2F4E90E2FE335421CD9040F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-06",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Império Toledo",
+   "code": "1D0766CB96D9B4201EEF3FB91F403A5A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-06",
+   "mandante": "Malutrom",
+   "placar": "2-1",
+   "visitante": "Francisco Beltrão",
+   "code": "71D426045E64B58D57155C0EA4DA8BC7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-06",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Nacional",
+   "code": "5D721E458C2EC3798C73282E2E06B5FA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-12",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "436BB8D7E0A91FC411C6FD4B1CEE1093",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-13",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "D302C06D7B5F497A9E35167F6CBBD4F3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-13",
+   "mandante": "Roma",
+   "placar": "2-1",
+   "visitante": "ADAP",
+   "code": "5849479FCDA4EC1B1D079757A5488582",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-13",
+   "mandante": "Engenheiro Beltrão",
+   "placar": "1-2",
+   "visitante": "Cianorte Futebol Clube",
+   "code": "1B49DD3B874C04195158CBB3539B30EB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-13",
+   "mandante": "Nacional",
+   "placar": "0-0",
+   "visitante": "Malutrom",
+   "code": "A8853913EB31777DAEE3E63CF9EB37E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-13",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-4",
+   "visitante": "Iraty",
+   "code": "52374FC72897DE92A045624C1B8A7162",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-13",
+   "mandante": "Império Toledo",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "FD847610AB80269ECBCB5DC54E897B8F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-16",
+   "mandante": "Atlético",
+   "placar": "5-0",
+   "visitante": "Londrina",
+   "code": "2035B127A62ADA26112219619D79FEFF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-19",
+   "mandante": "Paraná",
+   "placar": "4-4",
+   "visitante": "ADAP",
+   "code": "DF40BB3B0980057A9300EEA3C95C17B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-20",
+   "mandante": "Cianorte Futebol Clube",
+   "placar": "4-0",
+   "visitante": "União Bandeirante",
+   "code": "710853436CCBEFBA98F86EA2BA3CE243",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-20",
+   "mandante": "Roma",
+   "placar": "0-0",
+   "visitante": "Engenheiro Beltrão",
+   "code": "FB87E787C4B25570023302BC0BE61703",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-20",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Rio Branco",
+   "code": "6934D74C6CB2525AB001F1A154D6CE09",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-20",
+   "mandante": "Malutrom",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "D51FAB689F01F8882E5F378E3FD2C002",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-20",
+   "mandante": "Iraty",
+   "placar": "5-0",
+   "visitante": "Império Toledo",
+   "code": "C0803C4B1D831D6673FD378AF5B26673",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-20",
+   "mandante": "Nacional",
+   "placar": "4-2",
+   "visitante": "Francisco Beltrão",
+   "code": "4DFFAD1F21A494027072B713D23BE74F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-20",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "72C52C889F5B960D2EEA1C9F718734AE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-23",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Engenheiro Beltrão",
+   "code": "B23163C9A25295D3716FD699DC1F5BCD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-23",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Paraná",
+   "code": "D2AA661F4C6B902BAC543C89BEDE5B05",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-23",
+   "mandante": "Rio Branco",
+   "placar": "5-2",
+   "visitante": "Roma",
+   "code": "08ED5E4953FD82C2C69FDEFF7E110E2C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-23",
+   "mandante": "ADAP",
+   "placar": "2-1",
+   "visitante": "Cianorte Futebol Clube",
+   "code": "E3C8FF4462C4C18BE54EE0C387F42043",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-23",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Nacional",
+   "code": "E5C9A936268431243CA2490406DC3874",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-23",
+   "mandante": "Império Toledo",
+   "placar": "2-2",
+   "visitante": "Malutrom",
+   "code": "E9A4F4939784C526222C5E1F19F6299A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-23",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Iraty",
+   "code": "A3B5CB21806E794EDABD5F560F128610",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2005-03-23",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Francisco Beltrão",
+   "code": "EF40F681B72B080E37F5AD10608AB511",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2005-03-26",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Roma",
+   "code": "B5C90F18032E8E08A506D16F19A1B4E3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2005-03-26",
+   "mandante": "Cianorte Futebol Clube",
+   "placar": "2-2",
+   "visitante": "Londrina",
+   "code": "6F86C101921103508E237D090B60A640",
+   "nota": "[Pen 2-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2005-03-26",
+   "mandante": "Iraty",
+   "placar": "1-1",
+   "visitante": "ADAP",
+   "code": "685A753BD36B69768279B946DD6B1411",
+   "nota": "[Pen 5-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2005-03-27",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Francisco Beltrão",
+   "code": "231E6F5C260DB39A9778947D2E72C7DD",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2005-03-30",
+   "mandante": "Londrina",
+   "placar": "0-4",
+   "visitante": "Atlético",
+   "code": "FA5722C5E9AF76785BF799A564452CAB",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2005-03-31",
+   "mandante": "Iraty",
+   "placar": "2-3",
+   "visitante": "Coritiba",
+   "code": "A18761906085DED2401AD42C3FF62466",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2005-04-02",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Londrina",
+   "code": "E870008EFB3D21324704345B8A925CAF",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2005-04-03",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Iraty",
+   "code": "EBB10D53D165D477CAE09F0C4CB961F2",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2005-04-10",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "54297835A8B4ED7B15AD88BDAABB791B",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2005-04-17",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "B1B1F0112464708922CCFA6E764ED79C",
+   "nota": "[Pro 0-0] [Pen 4-2] [Denis Marques 64]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=90A9CB23834C8343BE7289AE9C1AF747&lang=pt-br",
+ "temporada_fn": "2005",
+ "campeao_fn": "Athletico",
+ "vice_fn": "Coritiba",
+ "campeao": "Athletico"
+}

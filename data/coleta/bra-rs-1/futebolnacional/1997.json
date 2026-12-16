@@ -1,0 +1,2490 @@
+{
+ "jogos_registrados": "275",
+ "jogos_com_resultado": "275",
+ "gols": "818",
+ "completude": "54.65",
+ "artilheiro": "Marcus Vinicius (Guarani/VA) 28 gols",
+ "observacoes": "Verificar as datas dos jogos.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-02",
+   "mandante": "15 de Novembro",
+   "placar": "3-0",
+   "visitante": "São José",
+   "code": "32C5180D0287B28A7FAFCFBBA792B228",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-02",
+   "mandante": "14 de Julho",
+   "placar": "0-1",
+   "visitante": "Farroupilha",
+   "code": "9D541779F96F3728986609470200FEAC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-02",
+   "mandante": "Passo Fundo",
+   "placar": "4-0",
+   "visitante": "SE São Borja",
+   "code": "D75E101D4B99D253A1FE1D0F811F2105",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-02",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Palmeirense",
+   "code": "E682C8CD22E24B8E6E25C18AD51B271F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-04",
+   "mandante": "Santa Cruz",
+   "placar": "3-2",
+   "visitante": "Guarani(VA)",
+   "code": "A9B176C20D645CA70DD6F2225A786160",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-05",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "São Paulo",
+   "code": "0C282F3F59E9122FD7F9DE249085738E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-08",
+   "mandante": "Taquariense",
+   "placar": "2-2",
+   "visitante": "15 de Novembro",
+   "code": "BF1F7DA8EFCBA046130E461D8C4CE83A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-08",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "B4ED1EFFEACAE97C8C71E37E3213F8EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-08",
+   "mandante": "São José",
+   "placar": "4-0",
+   "visitante": "14 de Julho",
+   "code": "7E8153B9D124E242B4AE1075259814A6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-08",
+   "mandante": "Guarany(G)",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "B8CC6B61EA5FBBAED56A65D63C09FC65",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-08",
+   "mandante": "Guarani(VA)",
+   "placar": "6-4",
+   "visitante": "Passo Fundo",
+   "code": "913A29FA41A3FCF36BB77F4852CB4A27",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-08",
+   "mandante": "Palmeirense",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "E5C73051ED09DF094E2FB8354F5672F3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-09",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "4873644B4BC3458A8C62F653A5C62C9A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-09",
+   "mandante": "Grêmio",
+   "placar": "6-1",
+   "visitante": "Pelotas",
+   "code": "EC7FBB918BB3B2BCA9849BA4BA9AA89C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-09",
+   "mandante": "Brasil(F)",
+   "placar": "1-4",
+   "visitante": "Juventude",
+   "code": "BC422A4D2FCC9461F36CB5AE0CA264C3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-09",
+   "mandante": "Caxias",
+   "placar": "3-2",
+   "visitante": "Ypiranga",
+   "code": "37CB4556AD509E190AFA7CBAB68DFD7E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-09",
+   "mandante": "Veranópolis",
+   "placar": "3-0",
+   "visitante": "Grêmio Santanense",
+   "code": "A7DC3F7E84C6069BBC37B40EFB29A1B2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-09",
+   "mandante": "São Luiz",
+   "placar": "1-0",
+   "visitante": "Santo Ângelo",
+   "code": "D2F6F0CD173B63F04AFAE44C09C24C38",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-09",
+   "mandante": "Glória",
+   "placar": "4-1",
+   "visitante": "Esportivo",
+   "code": "34C168135715E8B7AD925884C23E34B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-15",
+   "mandante": "14 de Julho",
+   "placar": "1-2",
+   "visitante": "Taquariense",
+   "code": "E79DA10E8C9B6FE07ACCB67FEED938D6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-15",
+   "mandante": "Santa Cruz",
+   "placar": "3-2",
+   "visitante": "Guarany(G)",
+   "code": "419C0BD213F96DF0FD9972E09FBD7DF1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "São Paulo",
+   "placar": "2-2",
+   "visitante": "Farroupilha",
+   "code": "6D55AAA2AB3E220B46672F219EA032A5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "São José",
+   "code": "4A0022F9537D3FF01BFBB41220DD771B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "SE São Borja",
+   "placar": "0-1",
+   "visitante": "Guarani(VA)",
+   "code": "7587CBEBF3DA710629B6B772EB7A31F0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Passo Fundo",
+   "placar": "2-1",
+   "visitante": "Palmeirense",
+   "code": "3785AD521A467D22F079AEEF84DF5C1F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Juventude",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "B0CED9F0E40A322292F67DB3858AE843",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "A45A9D6AC1E3531A3942901F77C09446",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Veranópolis",
+   "code": "1A90CF53D9F14F98CB7A54F2C384C8C1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Santo Ângelo",
+   "placar": "0-1",
+   "visitante": "Brasil(F)",
+   "code": "8587985E2CEBC2A09DCC5E87A6EBACA0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Grêmio Santanense",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "E951AE1300010F41F056332D69E8B66F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "São Luiz",
+   "code": "4D83CBEFB062DB22F858E5A2E32605CC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-16",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Glória",
+   "code": "C5C3FD88CC7DD4C94A1E65626C0D3D27",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "15 de Novembro",
+   "placar": "1-1",
+   "visitante": "14 de Julho",
+   "code": "8543DFC9DA11ACCFBC18ABB443B61E35",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "3024EFDF0FA16AB04C5F9A9FDF7C5ACC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Taquariense",
+   "placar": "2-2",
+   "visitante": "Novo Hamburgo",
+   "code": "B304050951C1804E6BC542A32162D6B2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Internacional(SM)",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "350E54F387509CC2F19DD1AA22766CE4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Palmeirense",
+   "placar": "2-0",
+   "visitante": "SE São Borja",
+   "code": "5B7CC167E779BBDA9F73E19D6742E22C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Guarany(G)",
+   "placar": "1-1",
+   "visitante": "Passo Fundo",
+   "code": "EA6FD5643942FD2E0518E33EE25FBF75",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Esportivo",
+   "placar": "1-2",
+   "visitante": "Santo Ângelo",
+   "code": "5DE820D062E464BA9D4E85B9A6F85152",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Juventude",
+   "placar": "5-0",
+   "visitante": "Pelotas",
+   "code": "E81F5D2C72E2DF3755AC2AF1A11829CE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Veranópolis",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "A1258438CD3E54B1597F532CA0D5E566",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-19",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Glória",
+   "code": "10743DA15686D89B03FDCD20483E63DA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Farroupilha",
+   "placar": "2-2",
+   "visitante": "São José",
+   "code": "9C69E4F5C7DC4A74F7BF99E148646D81",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-2",
+   "visitante": "15 de Novembro",
+   "code": "D8F568D195F2614FDE9D5547955FBE96",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Taquariense",
+   "code": "2A3EE5A4877F24EE0BA13358A3CEE29D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Guarani(VA)",
+   "placar": "4-1",
+   "visitante": "Palmeirense",
+   "code": "73ED495720D8BE87D271C7C6ADE3B143",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Passo Fundo",
+   "placar": "3-3",
+   "visitante": "Internacional(SM)",
+   "code": "04DDDE724ED2FD8BC0B017354E2FC511",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Grêmio",
+   "placar": "6-1",
+   "visitante": "Grêmio Santanense",
+   "code": "92ED153D4D6BB4C87FF5C9F4F79BA242",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Veranópolis",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "6B6EE8CA3DA7D67EA6EF20051777448E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Brasil",
+   "placar": "4-2",
+   "visitante": "Esportivo",
+   "code": "47384EE4A750236FC1924B35D055E9A6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Santo Ângelo",
+   "placar": "2-5",
+   "visitante": "Caxias",
+   "code": "845B71FBAF5F9EE322A0FC97AC5C4967",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Brasil(F)",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "2FDDEF84DC4A1B73297313BC9B3079E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "São Luiz",
+   "placar": "2-3",
+   "visitante": "Internacional",
+   "code": "42500D3BB4243C87A7074D181DC27D07",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-23",
+   "mandante": "Glória",
+   "placar": "0-3",
+   "visitante": "Pelotas",
+   "code": "B5DECEDDA18D9A28D02C9D72FE8D06AF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-26",
+   "mandante": "Taquariense",
+   "placar": "4-1",
+   "visitante": "Farroupilha",
+   "code": "5815AB2CA2D52D28EC14252B0B474E20",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-26",
+   "mandante": "15 de Novembro",
+   "placar": "2-1",
+   "visitante": "São Paulo",
+   "code": "EC57595D68FBABF837251013B0A88022",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-26",
+   "mandante": "Guarany(G)",
+   "placar": "3-2",
+   "visitante": "Guarani(VA)",
+   "code": "D3091F53EA95FF915351999308E474B6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-26",
+   "mandante": "Internacional(SM)",
+   "placar": "3-0",
+   "visitante": "SE São Borja",
+   "code": "CE8B89D472E7C0790DF4CA4AB2E7FE4A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-27",
+   "mandante": "14 de Julho",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "1FBD06F9018474C1D52C5F660FBEB258",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-27",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Passo Fundo",
+   "code": "36947EA3EAE9F0A694D6DEF09660F7DD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-27",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Esportivo",
+   "code": "43D9056ADB5E81B97DCC7D710391416B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-27",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "3AF746A8C41D61D0B96D17D37DAF5DBB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-27",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Veranópolis",
+   "code": "7BC5EF893399894C7F7DE4368564AC53",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-27",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Brasil(F)",
+   "code": "9FC9A2377E128F83E1E240E0FA3E281D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-27",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Santo Ângelo",
+   "code": "42F46D3BCCAC0DA0575A293B7F4C2659",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-27",
+   "mandante": "São Luiz",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "74C40D8BF35CFB29ED8C2BEA467F08FB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-02-27",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Glória",
+   "code": "E44CE96DE28278AFDADF3174BF770A50",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-01",
+   "mandante": "São José",
+   "placar": "5-1",
+   "visitante": "Taquariense",
+   "code": "7AF566883B2879A59916CE31F58CD310",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "14 de Julho",
+   "code": "E201D6514071443352DD627BE8594C10",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Farroupilha",
+   "placar": "2-2",
+   "visitante": "15 de Novembro",
+   "code": "C7AFF962D3D84B37968601877F8CDE0B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Palmeirense",
+   "placar": "4-2",
+   "visitante": "Guarany(G)",
+   "code": "141F501CDFB2767512066D24FBFB6E84",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "SE São Borja",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "55BEB0F17F76A6703A7DA11A47DF09A1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Guarani(VA)",
+   "placar": "7-1",
+   "visitante": "Internacional(SM)",
+   "code": "3FB0DF3C2F3F39DE336A9CB0464BED15",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "B29599C58FBE3FD8639384E233BB8DA6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Santo Ângelo",
+   "code": "9D258227A78A25FDE9189679689EDECE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "F0C75851D89F057F0C857B3D04ACD0E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Brasil(F)",
+   "placar": "3-1",
+   "visitante": "Veranópolis",
+   "code": "7707624BD5DDEDC85F104986A88BFD0D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Grêmio Santanense",
+   "code": "BBB507956D429F85FA084D1D1FBA9D9A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "São Luiz",
+   "code": "DDAA59A582BABCFF89BA5B3938B8B59C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-02",
+   "mandante": "Glória",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "4FCC3D57C184E3E7C14C0D0B840387A1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-06",
+   "mandante": "SE São Borja",
+   "placar": "1-0",
+   "visitante": "Guarany(G)",
+   "code": "6636DA02E48610A221F7C4175763A55C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-08",
+   "mandante": "15 de Novembro",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "6DE6FA09A119A62EFCF7235C85DD4972",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Taquariense",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "C9D55394A13BECF99A178E033AD0B1AD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "14 de Julho",
+   "placar": "2-3",
+   "visitante": "São Paulo",
+   "code": "9CECBD4CBE43A97F73045AC5A2F68613",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Guarany(G)",
+   "placar": "3-1",
+   "visitante": "Palmeirense",
+   "code": "A664D99A07D997DE2C7FD007CD4CC928",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Santa Cruz",
+   "placar": "4-1",
+   "visitante": "SE São Borja",
+   "code": "CE20AD4FD4727CF5FEA6EBDD8D4AE7AB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Guarani(VA)",
+   "code": "70D86375B35C0EF41808B50412298F77",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "A9367C2C67EED3233259DA12B4F28CDA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Brasil",
+   "placar": "0-4",
+   "visitante": "Pelotas",
+   "code": "002395923E0A3EF42E686D12D9264C62",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "A7F8EEE66863DFA94F52DC825C318E25",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Brasil(F)",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "DF5F109922CF3EB9E4F0350864A1794F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Veranópolis",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "code": "8997CAE29B276DFE694C7CAE1E2C9D1C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Santo Ângelo",
+   "placar": "2-1",
+   "visitante": "Glória",
+   "code": "B24A2BE8FF4E231F5C7F526A8036951A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-09",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "São Luiz",
+   "code": "840903576496B0A33A6958662B313F9A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "14 de Julho",
+   "code": "7D7FC1CD616FC92D9674246A15B95B30",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Taquariense",
+   "code": "78387C316EBA8572DC07D9108DB876EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "15 de Novembro",
+   "code": "37D9633233BA1E336D4DA07F966BF6CB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "Passo Fundo",
+   "placar": "3-2",
+   "visitante": "Santa Cruz",
+   "code": "B364A2C6F57505F9217B2C1436BEE03E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "Guarani(VA)",
+   "placar": "3-1",
+   "visitante": "Guarany(G)",
+   "code": "E9E52E81E1F443B4FF063247444CAA6B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "SE São Borja",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "1E7CE31EC0ED27929ABEA0C451612099",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-12",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-0",
+   "visitante": "São Luiz",
+   "code": "368F01F89D85362027B0DBAF2098B7D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "São José",
+   "placar": "0-1",
+   "visitante": "Farroupilha",
+   "code": "C587C2808A3640C6D3EC3E3339E0785D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "15 de Novembro",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "BEF9C3CF1AC1EED2C6FC15D8D78B7DCE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Taquariense",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "9CC6DFB06627CE006E4430A2C035EBA7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Palmeirense",
+   "placar": "1-0",
+   "visitante": "Guarani(VA)",
+   "code": "5B191CA9A6CFBCC082DF6D449CCB14EF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Passo Fundo",
+   "code": "0E272A7C63A8C886426072E4A65605C2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Guarany(G)",
+   "placar": "3-1",
+   "visitante": "SE São Borja",
+   "code": "D28B61F1EBBECD5DFF1E39118AAB56D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Brasil",
+   "placar": "3-2",
+   "visitante": "Santo Ângelo",
+   "code": "2E4C495B45D0001011CB8F97BDAC3E39",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "ED39F5B87CE19BF76B7B739C28C8E6EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "34EF2243CE2719D6507CDC9A7E4C59E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Grêmio Santanense",
+   "placar": "0-1",
+   "visitante": "Brasil(F)",
+   "code": "8D155D6AA3514E3A94FDF5235CE274B1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Pelotas",
+   "placar": "3-2",
+   "visitante": "Ypiranga",
+   "code": "9FBA771A07441A06C8057280C93A732F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "Glória",
+   "placar": "2-3",
+   "visitante": "Grêmio",
+   "code": "10FDD385772FB634E1BB73B32E8EF8C0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-16",
+   "mandante": "São Luiz",
+   "placar": "1-0",
+   "visitante": "Veranópolis",
+   "code": "C2995890AD689F59021F691D4673CEC8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-19",
+   "mandante": "14 de Julho",
+   "placar": "0-4",
+   "visitante": "15 de Novembro",
+   "code": "25BCFB91AA1279AE250C6ED4BBBA9C52",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-19",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "1CE27DC43154B97303F6A8F0791F5136",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-19",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-2",
+   "visitante": "Taquariense",
+   "code": "24B91E9E0D611619C3EBCA787A6FF245",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-19",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "16BA590B9DDB8B0FA3467A0B14C06A56",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-19",
+   "mandante": "SE São Borja",
+   "placar": "2-1",
+   "visitante": "Palmeirense",
+   "code": "141A42E0E9234C189267CC47F61DB9E0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-19",
+   "mandante": "Passo Fundo",
+   "placar": "2-2",
+   "visitante": "Guarany(G)",
+   "code": "F8A9D6D937AAA95A383E1B6F4C709F93",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-22",
+   "mandante": "São José",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "D6768C5A3103B24E6DF708E370EE9B37",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Taquariense",
+   "placar": "2-1",
+   "visitante": "14 de Julho",
+   "code": "ABA338FFF8CA414BDA663966783C291D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "code": "0A3B040AC26C9FD14001ECE313815B7C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Guarani(VA)",
+   "placar": "4-0",
+   "visitante": "SE São Borja",
+   "code": "679806A7FEA6A0CE3C4BDDBA35277CB3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Guarany(G)",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "F03D6B6D2A500955CBBC7E0A443EFBE7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Palmeirense",
+   "placar": "1-1",
+   "visitante": "Passo Fundo",
+   "code": "35CDBB0C947CCD59A2FE88F1B5297DBF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "73F90BC76B3F56509EEEA72993CC106B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "1EB17A3B17D1191A7D5A2C635DF8492B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Veranópolis",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "code": "02B0775F15B5DF78A6B691F820EB2AAF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "C23F87D0974E562369A15FF4FAACEFB1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Santo Ângelo",
+   "placar": "1-1",
+   "visitante": "Grêmio Santanense",
+   "code": "03D5B492D51BECECF0D33367BAC80BEA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Brasil(F)",
+   "placar": "4-2",
+   "visitante": "Glória",
+   "code": "D90A6AA84C0E08A501F910F2524E1C57",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1997-03-23",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "São Luiz",
+   "code": "0E5C7F08B91D89386FDFF0DB2905B098",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Brasil",
+   "placar": "4-3",
+   "visitante": "Ypiranga",
+   "code": "45063F2D9EEA63474EE362516654B263",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-26",
+   "mandante": "15 de Novembro",
+   "placar": "2-0",
+   "visitante": "Taquariense",
+   "code": "B0999AEC0E20B1338BF03E5ACC13D704",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-26",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Farroupilha",
+   "code": "63AD28EC17A7F01A60C69FC0BE0DF0AB",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-26",
+   "mandante": "14 de Julho",
+   "placar": "0-4",
+   "visitante": "São José",
+   "code": "6D178E8398CE22F6068EFC98BD7A5F5D",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-26",
+   "mandante": "Internacional(SM)",
+   "placar": "3-1",
+   "visitante": "Guarany(G)",
+   "code": "8E36B3110D06A143A8634F78008BC361",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-26",
+   "mandante": "Passo Fundo",
+   "placar": "3-1",
+   "visitante": "Guarani(VA)",
+   "code": "A5CFB5DBF3F979461A9565D9232234F2",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-26",
+   "mandante": "Santa Cruz",
+   "placar": "4-1",
+   "visitante": "Palmeirense",
+   "code": "C1E103CB70F2F39714CAE60A7BDBC738",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-29",
+   "mandante": "São José",
+   "placar": "2-2",
+   "visitante": "15 de Novembro",
+   "code": "E6A6E5FBAF3E2CA45A47A1DBA0E24134",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-29",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "F941499ADC7A631426B0AC09DF918E40",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-29",
+   "mandante": "Farroupilha",
+   "placar": "5-0",
+   "visitante": "14 de Julho",
+   "code": "33C5DA1F6DCBF533F5A8F9E17CE2E4F9",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-30",
+   "mandante": "Veranópolis",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "AD42B1C7B5B003347AE313ADCD434931",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-30",
+   "mandante": "Pelotas",
+   "placar": "5-0",
+   "visitante": "Grêmio Santanense",
+   "code": "86A22B31EF823504AD5AE99668DDAFF3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-30",
+   "mandante": "Ypiranga",
+   "placar": "2-2",
+   "visitante": "Esportivo",
+   "code": "CA1D1346FC433C92F5D0389F6C1D026A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-30",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "code": "BAF919A262DB7D3FF3095A9CEAE00C2B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-30",
+   "mandante": "Juventude",
+   "placar": "4-1",
+   "visitante": "Santo Ângelo",
+   "code": "03E7F8B5AB43185A96E7C210E84BA724",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-30",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Glória",
+   "code": "F2451A74342C8960154E9EE3CF8E7BE8",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-30",
+   "mandante": "São Luiz",
+   "placar": "4-1",
+   "visitante": "Brasil(F)",
+   "code": "02845DD8AE35C4350E91A65ED518C9DC",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-30",
+   "mandante": "SE São Borja",
+   "placar": "0-1",
+   "visitante": "Passo Fundo",
+   "code": "0814451EF2CD94C5F3F187B8A2EAE2A1",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-30",
+   "mandante": "Palmeirense",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "FDEAC9866AD36420C593F16EE0BB12C1",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-03-30",
+   "mandante": "Guarani(VA)",
+   "placar": "5-0",
+   "visitante": "Santa Cruz",
+   "code": "82E4727E900F6A2615D8B13DDA4829D3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-02",
+   "mandante": "Brasil(F)",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "9A14CA63F34FFB10FBE86F2FFAA53A7D",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-06",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "D40712E979FE55ACABF39BD4DCE86842",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-06",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "E27D577E35DDED029BDE607D5B13E31B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-06",
+   "mandante": "Grêmio Santanense",
+   "placar": "0-3",
+   "visitante": "Juventude",
+   "code": "F44051C868EA8702D20A3C3A3C66F05F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-06",
+   "mandante": "Santo Ângelo",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "FF403F5B0C1C0E14E4020F66CA97FCEA",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-06",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Brasil(F)",
+   "code": "8653AB548B0E90363E7115B82D274A92",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-06",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "São Luiz",
+   "code": "C90E6DA15C6592969AE46A02270AA654",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-06",
+   "mandante": "Glória",
+   "placar": "3-1",
+   "visitante": "Veranópolis",
+   "code": "FAA61B11C3D5B088AB2496D18E8355C4",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-09",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "AFAB507583725EFB6436B6AC1E27239C",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-13",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "3A027B727EC7930634775E015EDA5899",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-13",
+   "mandante": "Grêmio",
+   "placar": "2-3",
+   "visitante": "Brasil",
+   "code": "A1535671A4C6BEE498F6EB1700E8E050",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-13",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Grêmio Santanense",
+   "code": "197B162CC6B5308ED760F116A48BA1FF",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-13",
+   "mandante": "Veranópolis",
+   "placar": "1-0",
+   "visitante": "Santo Ângelo",
+   "code": "8C41B2002D8F13B74D7BC48066B26644",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-13",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "55B2A3CDF0A3E634D1D9552E78DE9B9E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-13",
+   "mandante": "Brasil(F)",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "8B9D54E38DBA396659410AE30684487E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-13",
+   "mandante": "Glória",
+   "placar": "1-0",
+   "visitante": "São Luiz",
+   "code": "4135F4FF6734345D2ABB377E61596EE1",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-20",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "EDE137F50130714758A45A250888D499",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-20",
+   "mandante": "Internacional",
+   "placar": "2-3",
+   "visitante": "Brasil(F)",
+   "code": "2641A47668FB7CB015B99254C33DA379",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-20",
+   "mandante": "Santo Ângelo",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "5DAB0946A7D6ACE0F52A66D4FC89D3F4",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-20",
+   "mandante": "Esportivo",
+   "placar": "0-3",
+   "visitante": "Veranópolis",
+   "code": "71054C02128AC468B0383ED74B66F9A7",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-20",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-1",
+   "visitante": "Glória",
+   "code": "312E523AFFE8F6ACE59355F4F3AA3E51",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1997-04-20",
+   "mandante": "São Luiz",
+   "placar": "3-1",
+   "visitante": "Juventude",
+   "code": "4301029F39D195E6D9A3E1B04817A39A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-02",
+   "mandante": "São Paulo",
+   "placar": "2-1",
+   "visitante": "Passo Fundo",
+   "code": "82BFC58F0973DAF4713234AC455C4474",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-02",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "15 de Novembro",
+   "code": "1C3AFA949BCE4C52FF2BDFEC9E0027A5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-02",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Taquariense",
+   "code": "7D0C1141D1442727E3F003DD6A496AB4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-02",
+   "mandante": "Farroupilha",
+   "placar": "0-3",
+   "visitante": "Guarani(VA)",
+   "code": "608282E09FCF8F0522CF1961C8762403",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-06",
+   "mandante": "Passo Fundo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "013D4705431D2D2496F3306546A422EA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-06",
+   "mandante": "15 de Novembro",
+   "placar": "2-2",
+   "visitante": "São Paulo",
+   "code": "452F85A279B715EE754DCEFF67BA4DE9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-06",
+   "mandante": "Taquariense",
+   "placar": "2-1",
+   "visitante": "Farroupilha",
+   "code": "A2D5A700577BD60395CEE0EF62A7D61E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-06",
+   "mandante": "Guarani(VA)",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "63CE18FFE3834B9483FD2E0D14AB909B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-09",
+   "mandante": "Passo Fundo",
+   "placar": "2-1",
+   "visitante": "15 de Novembro",
+   "code": "48320F9E70EF57378E6D61ED1942A52D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-09",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "FDC4458D5C6454CDBE8C19EF53EAF2E1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-09",
+   "mandante": "Taquariense",
+   "placar": "3-1",
+   "visitante": "Guarani(VA)",
+   "code": "38D34B5BA10A81FEF88838964FEE7E94",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-09",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Farroupilha",
+   "code": "77D7C0A0AA08BCDD8151A0C63512CF93",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-13",
+   "mandante": "15 de Novembro",
+   "placar": "1-0",
+   "visitante": "Passo Fundo",
+   "code": "BBD5E1565C112137F0D2E6CED29D7821",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-13",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "São Paulo",
+   "code": "F0344032F92BFA49EA010F56B05FB3AF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-13",
+   "mandante": "Guarani(VA)",
+   "placar": "1-0",
+   "visitante": "Taquariense",
+   "code": "712B4FEDD454080BA742F7732F04BCBE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-13",
+   "mandante": "Farroupilha",
+   "placar": "1-2",
+   "visitante": "Internacional(SM)",
+   "code": "41789EB144A6D85133A086BD23EE3F62",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-19",
+   "mandante": "Farroupilha",
+   "placar": "0-2",
+   "visitante": "Taquariense",
+   "code": "82ACDB8B1F2ED2D21C9BACDA06196540",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-20",
+   "mandante": "São Paulo",
+   "placar": "2-0",
+   "visitante": "15 de Novembro",
+   "code": "98202724CD77B96D77E836D57A310CC5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-20",
+   "mandante": "Santa Cruz",
+   "placar": "5-3",
+   "visitante": "Passo Fundo",
+   "code": "E13D625F63DC87D6355649652C695E0C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-20",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Guarani(VA)",
+   "code": "57B7BC600BCECB9684BF6F770B2D2E76",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-23",
+   "mandante": "Passo Fundo",
+   "placar": "2-2",
+   "visitante": "São Paulo",
+   "code": "6B65B528B114F3B98640723E2F45AA5E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-23",
+   "mandante": "15 de Novembro",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "code": "E83A1B37D4F22C545C5B2113449933ED",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-23",
+   "mandante": "Taquariense",
+   "placar": "2-2",
+   "visitante": "Internacional(SM)",
+   "code": "2D2A9F6923DAA8FB61CEE8A6543A3CEE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1997-04-23",
+   "mandante": "Guarani(VA)",
+   "placar": "5-1",
+   "visitante": "Farroupilha",
+   "code": "4FDE249FCC90CA3A39F283553955BEF2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-04-27",
+   "mandante": "Pelotas",
+   "placar": "3-3",
+   "visitante": "Caxias",
+   "code": "43504CAD6D379CDE93FAA561298507E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-04-27",
+   "mandante": "Grêmio",
+   "placar": "5-0",
+   "visitante": "Santa Cruz",
+   "code": "0ADF2B9F5F8328C0C6246877A28A387F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-04-27",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "64D0CDCE8AF079E8148396AD0F934FFB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-04-27",
+   "mandante": "Guarani(VA)",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "1561875243419319EB1F84808E3FA32B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-01",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Veranópolis",
+   "code": "B35BFCA66DC4AF67CF008A1D4A993CB9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-01",
+   "mandante": "Santa Cruz",
+   "placar": "0-3",
+   "visitante": "Pelotas",
+   "code": "5E0CAA16632745C00B040A7AFF8AAD2D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-01",
+   "mandante": "Brasil(F)",
+   "placar": "2-3",
+   "visitante": "Juventude",
+   "code": "70A2B2BFAA7CA0F3C590CA31C155578F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-01",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Guarani(VA)",
+   "code": "6EDE46946B2307DA69887E909F6D06CB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-04",
+   "mandante": "Veranópolis",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "C7A99410AC146B3C6290B2E39EE57DF3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-04",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "3F57D9444005D759071D3063EC798454",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-04",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Juventude",
+   "code": "1C35D25587E7F76B1D9FF0D0235621EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-04",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Brasil(F)",
+   "code": "7A009ED616C3AD31855ACC5C60642287",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-07",
+   "mandante": "Veranópolis",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "8BAF3E0F668B12D77109A9C9B19F95F1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-07",
+   "mandante": "Caxias",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "BB7B9A649E1A0392CEFE49FC7CFA00A4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-07",
+   "mandante": "Brasil(F)",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "84249FE98C583EC05CCC84EC77EF82FD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-07",
+   "mandante": "Juventude",
+   "placar": "2-4",
+   "visitante": "Guarani(VA)",
+   "code": "67A8ACC04109A3A9B55CBFAAAB62CFE4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-11",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Veranópolis",
+   "code": "DFA87D98691003DFC930966CDD113515",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-11",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "35FCF73A607EF30508D79291E4F9290E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-11",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "CFE8739534520970D791B60293900586",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-11",
+   "mandante": "Guarani(VA)",
+   "placar": "1-1",
+   "visitante": "Brasil(F)",
+   "code": "39ABD493D05BEB7CB3D02E50FCFD153F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-25",
+   "mandante": "Grêmio",
+   "placar": "3-3",
+   "visitante": "Pelotas",
+   "code": "06800557050DB8BD8CA81E0D15E8CEDF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-25",
+   "mandante": "Santa Cruz",
+   "placar": "1-4",
+   "visitante": "Veranópolis",
+   "code": "1C3ABBA73FACF34503BE69BC4ABD25CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-25",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "6EE1ED4E7762861B318CD4357BD24566",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-05-25",
+   "mandante": "Brasil(F)",
+   "placar": "2-3",
+   "visitante": "Guarani(VA)",
+   "code": "22D728773B408798B15C9E107F6AD143",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-01",
+   "mandante": "Caxias",
+   "placar": "5-1",
+   "visitante": "Santa Cruz",
+   "code": "1FEBC836B4A606A906F64490B1CE877B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-01",
+   "mandante": "Veranópolis",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "ECF765F570A07ACF02A190AF907918DB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-01",
+   "mandante": "Internacional",
+   "placar": "5-2",
+   "visitante": "Brasil(F)",
+   "code": "75ED57CF522C0A6A182A42D301D1D5FF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-01",
+   "mandante": "Guarani(VA)",
+   "placar": "1-2",
+   "visitante": "Juventude",
+   "code": "B06CD6E2AE46A3125507FA66D5945E86",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-04",
+   "mandante": "Pelotas",
+   "placar": "4-2",
+   "visitante": "Santa Cruz",
+   "code": "680A2A89871299F0F674ACC3B01089FE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-04",
+   "mandante": "Veranópolis",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "code": "A5B76E77EE7DA80A8DEC2A1C8D281F98",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-04",
+   "mandante": "Juventude",
+   "placar": "5-2",
+   "visitante": "Brasil(F)",
+   "code": "F87425A3A900A6EBA94DDB017925E9C5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-04",
+   "mandante": "Guarani(VA)",
+   "placar": "4-3",
+   "visitante": "Brasil",
+   "code": "1D1BE63889FE6F86BC2961494622C74F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-08",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Caxias",
+   "code": "4DBEE1835964F80F54936215170CAEEC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-08",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Veranópolis",
+   "code": "6E0BAF6414AF718691C0C1FE4D254CC0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-08",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "00908F95769845DE14E23F7874DF7634",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-08",
+   "mandante": "Brasil(F)",
+   "placar": "1-2",
+   "visitante": "Brasil",
+   "code": "794CB3F25AD2A91AF9457A844FD20AF3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-15",
+   "mandante": "Caxias",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "483E2FBE5B51BFC66B1732710123121C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-15",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "3647902F890BEAE107F7191F5FC99178",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-15",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Guarani(VA)",
+   "code": "48999E4F1AF0797D37553823F75845B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1997-06-15",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "4E0C19BD9840D3A40EF71EC80FC9D309",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-19",
+   "mandante": "Veranópolis",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "7FA926CB04F73FE19AEB2E3A3FC096DA",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-19",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "443123B17E210E98F8BA4FBD2A188F8D",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-22",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Veranópolis",
+   "code": "CAB1B991B4423BA83329772E8561CA22",
+   "nota": "[Pro 2-0]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1997-06-22",
+   "mandante": "Grêmio",
+   "placar": "2-2",
+   "visitante": "Brasil",
+   "code": "AF5AEBC74E220BCB32455DB0B0367146",
+   "nota": "[Pro 0-0] [Pen 9-8]"
+  },
+  {
+   "fase": "Final",
+   "data": "1997-06-25",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "DDEBABADA60F37D2ABD5EE00527A134C",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1997-06-29",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "D4DBE39165E8BCD1D0C85379A65E2CB8",
+   "nota": "[Internacional conquistou o título]"
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-06",
+   "mandante": "SE São Borja",
+   "placar": "3-2",
+   "visitante": "São José",
+   "code": "05A5EBB235E4CA8E470AB3D2526A2F7C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-06",
+   "mandante": "Palmeirense",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "EB20FBC1727578C0E1CE91AB9C0E60C4",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-10",
+   "mandante": "14 de Julho",
+   "placar": "1-1",
+   "visitante": "Guarany(G)",
+   "code": "7E9FC53AEBB8D8AD20E8D005D911DF29",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-12",
+   "mandante": "São José",
+   "placar": "2-3",
+   "visitante": "Palmeirense",
+   "code": "468962C9F3DA6AC776980675E3DEFC8E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-13",
+   "mandante": "Guarany(G)",
+   "placar": "4-1",
+   "visitante": "SE São Borja",
+   "code": "77FF6008B57426FEBE2105EFB32D009F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-13",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "14 de Julho",
+   "code": "42F838A9198FE82DA07D3C5C3B68E3E1",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-18",
+   "mandante": "São José",
+   "placar": "4-1",
+   "visitante": "Novo Hamburgo",
+   "code": "6A61A40CD40ABB1728DC1CD3AE6C71B4",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-20",
+   "mandante": "Palmeirense",
+   "placar": "1-0",
+   "visitante": "Guarany(G)",
+   "code": "25942F57260723E567D948CDA073D7E9",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-23",
+   "mandante": "SE São Borja",
+   "placar": "2-2",
+   "visitante": "14 de Julho",
+   "code": "FD4325E466D0DFDA908BEF53E27400DD",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-27",
+   "mandante": "14 de Julho",
+   "placar": "1-1",
+   "visitante": "Palmeirense",
+   "code": "8721910EE585F5E083F810AF9C27EBA1",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-27",
+   "mandante": "SE São Borja",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "7D5004D931748B5E3D086E11A3F047D6",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-04-27",
+   "mandante": "Guarany(G)",
+   "placar": "1-2",
+   "visitante": "São José",
+   "code": "8BCD47E9DE6243D8B4C180E6DF086CF1",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-03",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "14 de Julho",
+   "code": "88B941F045C5C7156F4D8BC3B9607693",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-04",
+   "mandante": "Palmeirense",
+   "placar": "5-2",
+   "visitante": "SE São Borja",
+   "code": "6C14DE492A39ACB5840952BE8ED4D7D6",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-04",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Guarany(G)",
+   "code": "63C789CF7E56344704342CFDE3CD4693",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-11",
+   "mandante": "14 de Julho",
+   "placar": "1-1",
+   "visitante": "São José",
+   "code": "3EA6B27F11DA16FDBBBCE4331502F7BC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-11",
+   "mandante": "SE São Borja",
+   "placar": "3-3",
+   "visitante": "Palmeirense",
+   "code": "B2B3240FD94F7BC7BE47ED729293B898",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-11",
+   "mandante": "Guarany(G)",
+   "placar": "3-1",
+   "visitante": "Novo Hamburgo",
+   "code": "FDCB8F8E9DBC33462D230F059C79C69D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-17",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "Guarany(G)",
+   "code": "BBDE4EC7382A6E53314457C63E2D50AE",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-18",
+   "mandante": "Novo Hamburgo",
+   "placar": "3-2",
+   "visitante": "SE São Borja",
+   "code": "1E5AC312B423C4DE91B098B0FE33D92E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-18",
+   "mandante": "Palmeirense",
+   "placar": "4-2",
+   "visitante": "14 de Julho",
+   "code": "8F97912C9E32DCE0874E9EF3CDC0E3B7",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-25",
+   "mandante": "14 de Julho",
+   "placar": "2-1",
+   "visitante": "SE São Borja",
+   "code": "986DB0ABA8D76FC24F34CAA0E9772FED",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-25",
+   "mandante": "Guarany(G)",
+   "placar": "3-2",
+   "visitante": "Palmeirense",
+   "code": "45B35FD53377F1A79C61230758E2A760",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-25",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "São José",
+   "code": "08BFF82E9F0ACA92F5E619EB415D3DD2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-05-29",
+   "mandante": "Palmeirense",
+   "placar": "1-1",
+   "visitante": "São José",
+   "code": "F8F7D7B0C06BF60740A3E2E04592E9CE",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-06-01",
+   "mandante": "SE São Borja",
+   "placar": "4-1",
+   "visitante": "Guarany(G)",
+   "code": "267377FF5C6A4E5712645AEECEB86672",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-06-01",
+   "mandante": "14 de Julho",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "B32EEC051436FDB99042FD5E36FBFB12",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-06-07",
+   "mandante": "São José",
+   "placar": "3-2",
+   "visitante": "SE São Borja",
+   "code": "A1E3F62FFEDD703E6C8361FB960E40C5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-06-08",
+   "mandante": "Guarany(G)",
+   "placar": "2-2",
+   "visitante": "14 de Julho",
+   "code": "ADFF4FB7CDD8ABE7046D4FF52F284F7C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1997-06-08",
+   "mandante": "Novo Hamburgo",
+   "placar": "5-2",
+   "visitante": "Palmeirense",
+   "code": "9E2753C73F59D1702D187D9D849146B9",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0DDE4A7CE66ABF77DA49F1FDEEE5A453&lang=pt-br",
+ "temporada_fn": "1997",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Grêmio",
+ "campeao": "Internacional"
+}

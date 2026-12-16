@@ -1,0 +1,28 @@
+{
+ "jogos_registrados": "2",
+ "jogos_com_resultado": "2",
+ "gols": "8",
+ "completude": "75.80",
+ "campeao": "Figueirense",
+ "artilheiro": "Raul Schmindlin (Caxias), Otto (Caxias), Abreu (Pery) 2 gols",
+ "observacoes": "Participantes: Figueirense Foot-Ball Club (Florianópolis): campeão da LFF em 1937 Caxias Futebol Clube (Joinville): campeão da ACD em 1937 Pery Sport Club (Mafra): campeão da LEC em 1937 Pesquisa: Lisandro Pavan, Gerson Rodrigues Fonte: Fonte: Livro \"Show de Bola - A História do Futebol em Joinville e Santa Catarina\" de Edson dos Santos, Arquivo pessoal",
+ "jogos": [
+  {
+   "fase": "Semifinal",
+   "data": "1938-02-20",
+   "mandante": "Caxias",
+   "placar": "2-2",
+   "visitante": "Pery",
+   "nota": "[Pro 1-0] [Raul Schmindlin 2T, Schroeder (2) 2T, 93 | Abreu (2) 23, 34] [Caxias recebeu o título de campeão da Liga Serrana (Joinville e Mafra)]"
+  },
+  {
+   "fase": "Final",
+   "data": "1938-03-06",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "nota": "[Beck ?c, Calico ?c | Raul Schmindlin]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=66C675477190B861240818981B70F469&lang=pt-br"
+}

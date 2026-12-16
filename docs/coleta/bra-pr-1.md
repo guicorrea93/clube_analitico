@@ -316,6 +316,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional-PR)
 - Universal — clube que o ogol não tem; entra só pela RSSSF
+- 6 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Coritiba 1-4 Palestra Itália
 - vice de VICES_MANUAIS (Operário-PR) não está nos jogos; ninguém leva "vice" na classificação
 
 ### 1924
@@ -449,6 +450,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Olinda — clube que o ogol não tem; entra só pela RSSSF
 - Paranaense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranaense)
 - Poty — clube que o ogol não tem; entra só pela RSSSF
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Guarani-PR 1-0 Olinda
 - vice pela Wikipédia: Guarani-PR (Futebol Nacional (Guarani) e Wikipédia (Guarani); o 2º da tabela é o Palestra Itália)
 
 ### 1932
@@ -502,6 +504,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Oceania — clube que o ogol não tem; entra só pela RSSSF
 - Olinda — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olinda)
 - União — clube que o ogol não tem; entra só pela RSSSF
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Olinda 4-3 Operário-PR
 
 ### 1936
 
@@ -517,6 +520,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Junak — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Junak)
 - Matarazzo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Matarazzo)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Matarazzo 2-7 Rio Branco-PR
 - vencedor da final pelos jogos (Operário-PR) diferente do campeão oficial (Athletico-PR); fica o oficial
 
 ### 1937
@@ -548,6 +553,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Juventus — clube que o ogol não tem; entra só pela RSSSF
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Ypiranga — clube que o ogol não tem; entra só pela RSSSF
+- 14 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Britânia 1-1 Coritiba
 
 ### 1939
 
@@ -780,6 +786,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Caramuru — clube que o ogol não tem; entra só pela RSSSF
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - 41 datas corrigidas (datas_corrigidas.csv; ex.: Água Verde x Caramuru  -> 1955-04-30, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 24 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 17 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Coritiba 3-3 Monte Alegre
 - campeão pela lista oficial, Monte Alegre; o 1º pela soma dos jogos da última fase é Coritiba (desempate, jogo extra ou pontos tirados fora de campo)
 - vice pela Wikipédia: Ferroviário-PR (Futebol Nacional (Ferroviário) e Wikipédia (Ferroviário); o 2º da tabela é o Coritiba)
 
@@ -946,7 +954,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Mandaguari — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Mandaguari)
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
-- 30 datas corrigidas (datas_corrigidas.csv; ex.: Independente-PR x Londrina 1961-05-22 -> 1960-05-22, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
+- 36 datas corrigidas (datas_corrigidas.csv; ex.: Independente-PR x Londrina 1961-05-22 -> 1960-05-22, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 
 ### 1961
 
@@ -1330,6 +1338,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - União Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União Olímpico)
 - VII de Setembro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (VII de Setembro)
 - XV de Novembro — clube que o ogol não tem; entra só pela RSSSF
+- 40 jogos de maio em diante com o ano seguinte voltam a 1964 (Zona Norte Novo, que a página começa em 17/mai/1964, depois das zonas que vão até mar/1965)
+- 4 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Grêmio Maringá 2-1 Arapongas FC
 - vice pela Wikipédia: Seleto (fase final da página da RSSSF (Grêmio Maringá, Seleto, Cambará: Seleto 2º) e Wikipédia (Seleto); a página só tem as finais de zona como jogos (RC5-008))
 
 ### 1965
@@ -1399,6 +1409,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Seleto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Seleto)
 - São Paulo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Paulo-PR)
 - União Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União Olímpico)
+- 42 jogos de maio em diante com o ano seguinte voltam a 1965 (Zona Sul, que a página traz depois do "[Jan 01 66]" da Zona Norte)
 - placar diferente no ogol — Ferroviário-PR x Grêmio Maringá (1966-03-20): RSSSF 2-0, ogol 3-1; fica o da RSSSF
 - só na RSSSF (não achado no ogol): Grêmio Maringá 4-0 CAFE (1965-05-01)
 - só na RSSSF (não achado no ogol): Arapongas FC 0-0 Cambará (1965-05-02)
@@ -1669,48 +1680,48 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Comercial-PR 3-1 CAFE (1965-12-19)
 - só na RSSSF (não achado no ogol): Paranavaí 2-0 São Paulo-PR (1965-12-19)
 - só na RSSSF (não achado no ogol): Paranavaí 2-1 Jandaia (1966-01-01)
-- só na RSSSF (não achado no ogol): Palestra Itália 0-3 Athletico-PR (1966-05-08)
-- só na RSSSF (não achado no ogol): Coritiba 2-2 Operário-PR (1966-05-09)
-- só na RSSSF (não achado no ogol): Guarani-PR 3-2 Seleto (1966-05-09)
-- só na RSSSF (não achado no ogol): Rio Branco-PR 2-1 Primavera-PR (1966-05-09)
-- só na RSSSF (não achado no ogol): Água Verde 3-0 União Olímpico (1966-05-09)
-- só na RSSSF (não achado no ogol): Caramuru 1-2 Ferroviário-PR (1966-05-09)
-- só na RSSSF (não achado no ogol): Athletico-PR 6-1 Caramuru (1966-05-15)
-- só na RSSSF (não achado no ogol): Primavera-PR 3-0 Guarani-PR (1966-05-16)
-- só na RSSSF (não achado no ogol): Operário-PR 1-2 Britânia (1966-05-16)
-- só na RSSSF (não achado no ogol): Seleto 5-1 Palestra Itália (1966-05-16)
-- só na RSSSF (não achado no ogol): União Olímpico 0-2 Coritiba (1966-05-16)
-- só na RSSSF (não achado no ogol): Ferroviário-PR 2-1 Rio Branco-PR (1966-05-16)
-- só na RSSSF (não achado no ogol): Britânia 0-1 Seleto (1966-05-22)
-- só na RSSSF (não achado no ogol): Palestra Itália 2-2 União Olímpico (1966-05-23)
-- só na RSSSF (não achado no ogol): Coritiba 2-3 Primavera-PR (1966-05-23)
-- só na RSSSF (não achado no ogol): Guarani-PR 4-5 Ferroviário-PR (1966-05-23)
-- só na RSSSF (não achado no ogol): Rio Branco-PR 3-0 Operário-PR (1966-05-23)
-- só na RSSSF (não achado no ogol): Caramuru 0-5 Água Verde (1966-05-23)
-- só na RSSSF (não achado no ogol): Primavera-PR 1-2 Palestra Itália (1966-05-27)
-- só na RSSSF (não achado no ogol): Água Verde 1-0 Rio Branco-PR (1966-05-29)
-- só na RSSSF (não achado no ogol): União Olímpico 1-2 Caramuru (1966-05-30)
-- só na RSSSF (não achado no ogol): Operário-PR 2-4 Athletico-PR (1966-05-30)
-- só na RSSSF (não achado no ogol): Ferroviário-PR 0-0 Britânia (1966-05-30)
-- só na RSSSF (não achado no ogol): Seleto 2-1 Coritiba (1966-05-30)
-- só na RSSSF (não achado no ogol): Ferroviário-PR 2-2 Palestra Itália (1966-06-05)
-- só na RSSSF (não achado no ogol): Athletico-PR 2-2 Seleto (1966-06-06)
-- só na RSSSF (não achado no ogol): Rio Branco-PR 4-0 União Olímpico (1966-06-06)
-- só na RSSSF (não achado no ogol): Caramuru 1-3 Guarani-PR (1966-06-06)
-- só na RSSSF (não achado no ogol): Operário-PR 1-1 Primavera-PR (1966-06-06)
-- só na RSSSF (não achado no ogol): Britânia 3-2 Água Verde (1966-06-06)
-- só na RSSSF (não achado no ogol): Coritiba 5-0 Palestra Itália (1966-06-19)
-- só na RSSSF (não achado no ogol): Britânia 3-0 Caramuru (1966-06-19)
-- só na RSSSF (não achado no ogol): Primavera-PR 2-0 União Olímpico (1966-06-20)
-- só na RSSSF (não achado no ogol): Seleto 0-0 Rio Branco-PR (1966-06-20)
-- só na RSSSF (não achado no ogol): Athletico-PR 3-1 Guarani-PR (1966-06-20)
-- só na RSSSF (não achado no ogol): Operário-PR 1-2 Água Verde (1966-06-20)
-- só na RSSSF (não achado no ogol): Palestra Itália 1-1 Água Verde (1966-06-26)
-- só na RSSSF (não achado no ogol): Guarani-PR 1-1 Britânia (1966-06-27)
-- só na RSSSF (não achado no ogol): Seleto 6-1 Caramuru (1966-06-27)
-- só na RSSSF (não achado no ogol): União Olímpico 2-0 Athletico-PR (1966-06-27)
-- só na RSSSF (não achado no ogol): Coritiba 3-0 Rio Branco-PR (1966-06-27)
-- só na RSSSF (não achado no ogol): Ferroviário-PR 1-0 Operário-PR (1966-06-29)
+- só na RSSSF (não achado no ogol): Palestra Itália 0-3 Athletico-PR (1965-05-08)
+- só na RSSSF (não achado no ogol): Coritiba 2-2 Operário-PR (1965-05-09)
+- só na RSSSF (não achado no ogol): Guarani-PR 3-2 Seleto (1965-05-09)
+- só na RSSSF (não achado no ogol): Rio Branco-PR 2-1 Primavera-PR (1965-05-09)
+- só na RSSSF (não achado no ogol): Água Verde 3-0 União Olímpico (1965-05-09)
+- só na RSSSF (não achado no ogol): Caramuru 1-2 Ferroviário-PR (1965-05-09)
+- só na RSSSF (não achado no ogol): Athletico-PR 6-1 Caramuru (1965-05-15)
+- só na RSSSF (não achado no ogol): Primavera-PR 3-0 Guarani-PR (1965-05-16)
+- só na RSSSF (não achado no ogol): Operário-PR 1-2 Britânia (1965-05-16)
+- só na RSSSF (não achado no ogol): Seleto 5-1 Palestra Itália (1965-05-16)
+- só na RSSSF (não achado no ogol): União Olímpico 0-2 Coritiba (1965-05-16)
+- só na RSSSF (não achado no ogol): Ferroviário-PR 2-1 Rio Branco-PR (1965-05-16)
+- só na RSSSF (não achado no ogol): Britânia 0-1 Seleto (1965-05-22)
+- só na RSSSF (não achado no ogol): Palestra Itália 2-2 União Olímpico (1965-05-23)
+- só na RSSSF (não achado no ogol): Coritiba 2-3 Primavera-PR (1965-05-23)
+- só na RSSSF (não achado no ogol): Guarani-PR 4-5 Ferroviário-PR (1965-05-23)
+- só na RSSSF (não achado no ogol): Rio Branco-PR 3-0 Operário-PR (1965-05-23)
+- só na RSSSF (não achado no ogol): Caramuru 0-5 Água Verde (1965-05-23)
+- só na RSSSF (não achado no ogol): Primavera-PR 1-2 Palestra Itália (1965-05-27)
+- só na RSSSF (não achado no ogol): Água Verde 1-0 Rio Branco-PR (1965-05-29)
+- só na RSSSF (não achado no ogol): União Olímpico 1-2 Caramuru (1965-05-30)
+- só na RSSSF (não achado no ogol): Operário-PR 2-4 Athletico-PR (1965-05-30)
+- só na RSSSF (não achado no ogol): Ferroviário-PR 0-0 Britânia (1965-05-30)
+- só na RSSSF (não achado no ogol): Seleto 2-1 Coritiba (1965-05-30)
+- só na RSSSF (não achado no ogol): Ferroviário-PR 2-2 Palestra Itália (1965-06-05)
+- só na RSSSF (não achado no ogol): Athletico-PR 2-2 Seleto (1965-06-06)
+- só na RSSSF (não achado no ogol): Rio Branco-PR 4-0 União Olímpico (1965-06-06)
+- só na RSSSF (não achado no ogol): Caramuru 1-3 Guarani-PR (1965-06-06)
+- só na RSSSF (não achado no ogol): Operário-PR 1-1 Primavera-PR (1965-06-06)
+- só na RSSSF (não achado no ogol): Britânia 3-2 Água Verde (1965-06-06)
+- só na RSSSF (não achado no ogol): Coritiba 5-0 Palestra Itália (1965-06-19)
+- só na RSSSF (não achado no ogol): Britânia 3-0 Caramuru (1965-06-19)
+- só na RSSSF (não achado no ogol): Primavera-PR 2-0 União Olímpico (1965-06-20)
+- só na RSSSF (não achado no ogol): Seleto 0-0 Rio Branco-PR (1965-06-20)
+- só na RSSSF (não achado no ogol): Athletico-PR 3-1 Guarani-PR (1965-06-20)
+- só na RSSSF (não achado no ogol): Operário-PR 1-2 Água Verde (1965-06-20)
+- só na RSSSF (não achado no ogol): Palestra Itália 1-1 Água Verde (1965-06-26)
+- só na RSSSF (não achado no ogol): Guarani-PR 1-1 Britânia (1965-06-27)
+- só na RSSSF (não achado no ogol): Seleto 6-1 Caramuru (1965-06-27)
+- só na RSSSF (não achado no ogol): União Olímpico 2-0 Athletico-PR (1965-06-27)
+- só na RSSSF (não achado no ogol): Coritiba 3-0 Rio Branco-PR (1965-06-27)
+- só na RSSSF (não achado no ogol): Ferroviário-PR 1-0 Operário-PR (1965-06-29)
 - só na RSSSF (não achado no ogol): Athletico-PR 1-2 Britânia (1965-07-03)
 - só na RSSSF (não achado no ogol): Água Verde 7-2 Guarani-PR (1965-07-04)
 - só na RSSSF (não achado no ogol): Operário-PR 2-1 Palestra Itália (1965-07-04)
@@ -1829,6 +1840,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Primavera-PR 1-0 Britânia (None)
 - só na RSSSF (não achado no ogol): Seleto 2-0 Primavera-PR (None)
 - só na RSSSF (não achado no ogol): Seleto 2-1 Britânia (None)
+- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Primavera-PR 1-0 Britânia
 
 ### 1966
 
@@ -2051,6 +2063,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Primavera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Primavera-PR)
 - Seleto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Seleto)
 - 138 datas corrigidas (datas_corrigidas.csv; ex.: Apucarana x Paraná EC  -> 1969-01-26, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 27 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: União Bandeirante 0-1 Seleto
 
 ### 1970
 
@@ -2069,6 +2083,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Seleto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Seleto)
 - 168 datas corrigidas (datas_corrigidas.csv; ex.: Operário-PR x Apucarana  -> 1970-02-01, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 36 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 7 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Coritiba 4-0 União Bandeirante
 
 ### 1971
 
@@ -2182,6 +2198,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Umuarama — clube que o ogol não tem; entra só pela RSSSF
 - 62 datas corrigidas (datas_corrigidas.csv; ex.: Iguaçu x Pontagrossense  -> 1973-04-22, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 28 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1974
 
@@ -2327,6 +2344,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
 - 93 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Iguaçu  -> 1978-08-20, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 29 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Iguaçu None-None Rio Branco-PR
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Coritiba
 
 ### 1979
@@ -2534,6 +2553,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - 158 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Colorado-PR  -> 1984-06-03, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 50 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1985
 
@@ -2638,6 +2658,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - 86 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Matsubara  -> 1987-02-08, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 26 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - campeão pela lista oficial, Pinheiros-PR; o 1º pela soma dos jogos da última fase é Athletico-PR (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1988
@@ -2655,6 +2676,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - 110 datas corrigidas (datas_corrigidas.csv; ex.: Pinheiros-PR x Cascavel 1988-07-03 -> 1988-07-09, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 23 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1989
 
@@ -2741,6 +2763,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
 - 211 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Paraná  -> 1990-02-04, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 56 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Athletico-PR
 
 ### 1991
@@ -2800,6 +2823,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
 - 313 datas corrigidas (datas_corrigidas.csv; ex.: Arapongas x Apucarana  -> 1991-05-05, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 55 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Campo Mourão 0-2 Grêmio Maringá
 
 ### 1992
 
@@ -2830,6 +2855,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - UMUARAMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
 - 191 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Platinense  -> 1992-06-14, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 29 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 12 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Cascavel 1-1 Batel
 
 ### 1993
 
@@ -2855,6 +2882,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PLATINENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - UMUARAMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
 - 228 datas corrigidas (datas_corrigidas.csv; ex.: Londrina x Apucarana  -> 1993-01-31, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 50 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Londrina 1-1 Paraná
 
 ### 1994
 
@@ -3009,6 +3038,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ponta Grossa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ponta Grossa)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - 95 datas corrigidas (datas_corrigidas.csv; ex.: Paraná x Francisco Beltrão  -> 1996-02-04, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 15 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vencedor da final pelos jogos (Coritiba) diferente do campeão oficial (Paraná); fica o oficial
 
 ### 1997
@@ -3076,6 +3106,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paraná — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paraná)
 - Ponta Grossa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ponta Grossa)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1999
 
@@ -3094,6 +3125,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paraná — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paraná)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Paraná  -> 1999-06-27, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Paraná 2-2 Coritiba
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 2000
@@ -3148,7 +3180,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em First Phase / Group B: J.Malucelli 2-0 Iraty (None)
 - jogo só no ogol, incluído em First Phase / Group A: Coritiba 2-1 Engenheiro Beltrão (2005-01-19)
 - jogo só no ogol, incluído em First Phase / Group A: Rio Branco-PR 0-2 Paraná (2005-02-05)
-- 1 datas corrigidas (datas_corrigidas.csv; ex.: Nacional-PR x Londrina  -> 2005-02-27, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Nacional-PR x Londrina  -> 2005-02-27, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 
 ### 2006
 

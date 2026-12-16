@@ -1,0 +1,1203 @@
+{
+ "jogos_registrados": "132",
+ "jogos_com_resultado": "132",
+ "gols": "308",
+ "completude": "58.71",
+ "artilheiro": "Sapiranga (Floriano) 13 gols",
+ "observacoes": "As doze equipes se enfrentam em turno e returno. O clube com mais pontos é declarado o campeão e representará o Rio Grande do Sul na Taça Brasil 1967. O último colocado é rebaixado. O Flamengo foi o rebaixado. Assim sendo ou houve um jogo-desempate ou algum resultado está incorreto ou o confronto direto foi utilizado para definir a posição final. Pesquisa: Cristiano Diniz",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-17",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "C68654EDA07FAC454C13032328144A18",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-17",
+   "mandante": "Juventude",
+   "placar": "3-1",
+   "visitante": "Rio Grande",
+   "code": "6CFE2AE8F9E1550E1361AF686DA79342",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-17",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Floriano",
+   "code": "8EC7F21A3574A9A394F3ECF521740767",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-17",
+   "mandante": "Guarany(B)",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "03880C9B9AFF726313FB3050AECA0159",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-17",
+   "mandante": "Riograndense",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "BCD12327ECD94F6FAD32B53B16D4A66C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-23",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "F9D9AFAA6CBFF345D1456B3A947284D6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-23",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "11925F25AEB92CD97341A3970D7937AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-23",
+   "mandante": "Farroupilha",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "9FD9555ABB662ED2DFFC0AC3AA0CFF7A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-23",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Riograndense",
+   "code": "8EEC3C159215E999D5EBC63F34D60855",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-23",
+   "mandante": "Rio Grande",
+   "placar": "4-1",
+   "visitante": "Brasil",
+   "code": "5BFEC6AE1D4E3B4876030FD754CB472B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-31",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Rio Grande",
+   "code": "CE7FB54CA8E5829CBFE49919AFAB3922",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-31",
+   "mandante": "Floriano",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "A512236783E31BF85D44DDD549A601EA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-31",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "326E8E3C33D88F9A098B77F55F2AE2C3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-31",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "2CF0DB75862524F0D0F8F1D1924D0F47",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-07-31",
+   "mandante": "Riograndense",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "8E9B506DB0E341C0D51E4AC4E1435612",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-07",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Guarany(B)",
+   "code": "45620622D17B2650F67BF83804EC0F70",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-07",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "51442A2231B90E6358204EAB016393D2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-07",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Floriano",
+   "code": "C81AD8A240123ECAEB8DF1208447223F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-07",
+   "mandante": "Rio Grande",
+   "placar": "3-2",
+   "visitante": "Flamengo",
+   "code": "1FFB493A3C0D52C3FFADA318DD9E348B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-14",
+   "mandante": "Farroupilha",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "B1F6FD218B5AD1E0FFA6AE4A4623098D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-14",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Brasil",
+   "code": "30C139B0CEA4F11E81F6441A3913D063",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-14",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Rio Grande",
+   "code": "DC7826FAC91F971936C869A8E864C9AD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-14",
+   "mandante": "Riograndense",
+   "placar": "0-2",
+   "visitante": "Juventude",
+   "code": "9425FAC8817E4B9B929290D09F6E106A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-21",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "923270D3E78CC36F1746F9ED44BC0B49",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-21",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "259AC80FD8D77F2B448010BA24C70DB9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-21",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "61F010AA19C1178F8571AE556374E6D1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-21",
+   "mandante": "Floriano",
+   "placar": "4-1",
+   "visitante": "Riograndense",
+   "code": "FE45C0C5E125E82F3BA23B0D96C23D7B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-21",
+   "mandante": "Rio Grande",
+   "placar": "3-3",
+   "visitante": "Guarany(B)",
+   "code": "C29FC82AF38398A4C7866BD523449724",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-28",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Floriano",
+   "code": "5FD457CF8669FC744268E3C1F9016E96",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-28",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "947A8F4ABF7A6E290D39C9913A317F3C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-28",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "2E252E68CBB2132A3C3F2A1741147099",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-28",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "53C41A88F4C1550C5FA41BA8A2552043",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-08-28",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "B1DE98B51606E7494A529D22505213E3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-04",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "850E03D3227EF2B4FDA4EFD13685682D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-04",
+   "mandante": "Farroupilha",
+   "placar": "3-1",
+   "visitante": "Rio Grande",
+   "code": "33AC534BB0C83BA65D7C5CF0525219DE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-04",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "237C0C03AC597154B1EECDAF9BBF6F38",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-04",
+   "mandante": "Floriano",
+   "placar": "2-3",
+   "visitante": "Pelotas",
+   "code": "CC288957141EE7C4190DFF4E1034255E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-04",
+   "mandante": "Riograndense",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "80334384F119ABA182BCA40777A30028",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-07",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "E2FA46C3470A3A9F37AB4799BFBB4B4B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-10",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Rio Grande",
+   "code": "C22F7F0DA6D18B12C01C15B2AA40243D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-10",
+   "mandante": "Floriano",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "A3CE365E6F485D9A47DAF19A7CE2E86E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-11",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Riograndense",
+   "code": "B738B7631C428A1DAD64C861659F7BCB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-17",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "E03E8CFA4BFFB847E8379E525F64FAAC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-17",
+   "mandante": "Rio Grande",
+   "placar": "2-3",
+   "visitante": "Grêmio",
+   "code": "D75ACDF5F34BB0FC0F284465AD085F2A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-17",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "5B4E41A33E99E2D201DFDEAE294D736B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-17",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "C4060ACAFA4E81170BEB941597E9FD73",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-17",
+   "mandante": "Floriano",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "D7BBFEA98C3E4DEBFB86F52E236FCE0D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-25",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "EE73FA4DBE9632413CD3D0FAB5E09A28",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-25",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "20FC229A5F699BC5DCA429AAD05EE217",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-25",
+   "mandante": "Guarany(B)",
+   "placar": "1-2",
+   "visitante": "Aimoré",
+   "code": "EBAC714B17EDC6ADDCCD09864AAE6A98",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-25",
+   "mandante": "Riograndense",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "E67F4C4F126A69D02C06EA97C1FCE7F6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-25",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "A76EACA0E9C8B464E3F82619C87357D2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-28",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Riograndense",
+   "code": "F4ABC7795954B191639D0F62DD157FAF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-09-28",
+   "mandante": "Guarany(B)",
+   "placar": "2-2",
+   "visitante": "Farroupilha",
+   "code": "82847B55D7A9FEB9E5CDBFA42CA345D7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-02",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "FAA3BF6310344C134169216604762A82",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-02",
+   "mandante": "Rio Grande",
+   "placar": "0-0",
+   "visitante": "Riograndense",
+   "code": "167E76208136C58C3A927A11545CC27A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-02",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "D628868C252F99AA91876EE72AC77206",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-02",
+   "mandante": "Farroupilha",
+   "placar": "2-0",
+   "visitante": "Floriano",
+   "code": "27C73CED7008BA3E33B146C1628F0106",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-02",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "22A8550BE5BD754040E77C5FB4499E8F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-05",
+   "mandante": "Aimoré",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "40EE8DBEF787701D0B51073597E545BF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-09",
+   "mandante": "Guarany(B)",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "5484144528157017C5DECA96717C157D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-09",
+   "mandante": "Farroupilha",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "D36245AF010151D4609E6C6E517C9A31",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-09",
+   "mandante": "Rio Grande",
+   "placar": "3-2",
+   "visitante": "Floriano",
+   "code": "8807A96B50ADFFAB66BBC53556ADB3A9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-16",
+   "mandante": "Guarany(B)",
+   "placar": "3-3",
+   "visitante": "Riograndense",
+   "code": "D6922B828CB7874D218E989C2B3B3ECB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-16",
+   "mandante": "Brasil",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "F71A085557801F31B4BDD8B576CDF847",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-16",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "Floriano",
+   "code": "38B3258F1C437A6B39864D32294E6266",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-23",
+   "mandante": "Floriano",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "code": "40724398E23AE962516B8858612C2BB0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-23",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "CF4B4F0EF8459219426939681398F393",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-23",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "5FFBF324487F1CE6EA0A5E80409977FD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-23",
+   "mandante": "Rio Grande",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "310956B77C747315C5FA4F5F781D0A3D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-23",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Riograndense",
+   "code": "6A5BED0B933E9D0253C1739C381D42DA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-27",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Rio Grande",
+   "code": "B0AFFC72C3BC136CC40DF1C1F913B17A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-30",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Guarany(B)",
+   "code": "2EBF892A1F077EDA7ACC8E1B53411AA4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-30",
+   "mandante": "Aimoré",
+   "placar": "2-3",
+   "visitante": "Grêmio",
+   "code": "F06D79A52527140EE0FBF7E3F44467E4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-30",
+   "mandante": "Farroupilha",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "5D5AB85F383B09DC6BC8FCB69AAADB6A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-30",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "293EDBB658ED16855AEF87E2C96A4CD7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-10-30",
+   "mandante": "Riograndense",
+   "placar": "1-1",
+   "visitante": "Floriano",
+   "code": "C101C9D5DF1366DA753EDA4D3C80D98B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-03",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "75B3D944071A18B625CDD6C1CC327E45",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-03",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Rio Grande",
+   "code": "171206112762EE9CC1375342A2CFB968",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-03",
+   "mandante": "Floriano",
+   "placar": "2-2",
+   "visitante": "Aimoré",
+   "code": "8E3C5DED0D66D119EDF5137299D6C45E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-03",
+   "mandante": "Riograndense",
+   "placar": "3-2",
+   "visitante": "Flamengo",
+   "code": "A148ADAD0E369233D7E7FEE3DC296CA8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-03",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Farroupilha",
+   "code": "0502684AA2785E67F77BC32198A5FB09",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-05",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "9370F5119CD6FAABFAF6C3FE7B258F3A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-06",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Riograndense",
+   "code": "ED5DD1FA54FDF907D5E4360FF9783ED6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-06",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "42E56135560DD4CC04A260A96A764581",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-06",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "414902A310B7264E062DAEB65CBCE062",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-06",
+   "mandante": "Floriano",
+   "placar": "4-2",
+   "visitante": "Brasil",
+   "code": "D25F168028A47CF971D473C95183D65E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-06",
+   "mandante": "Rio Grande",
+   "placar": "0-2",
+   "visitante": "Juventude",
+   "code": "BBF31E42F3C3A2D3AA09130AEA397F24",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-12",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "85C4C1EFB33F697A5BEAC656D15B2DD6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-13",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "9267EC67149E6D65204FC6FDA64AA805",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-13",
+   "mandante": "Guarany(B)",
+   "placar": "1-3",
+   "visitante": "Floriano",
+   "code": "BADD92B5CC71A850E66E4A797CDD41DD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-13",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "4F2B0673C38170984E2F78AC056A58D9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-13",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Riograndense",
+   "code": "6EAD2750995663E926C7A8687342EE1E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-13",
+   "mandante": "Rio Grande",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "6141B79436531C1C53C758855976C8CD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-19",
+   "mandante": "Pelotas",
+   "placar": "3-1",
+   "visitante": "Floriano",
+   "code": "3E8750F35D718D64928D4B39A1CAF8D3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-20",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "ABF3438FD0988C65B78D573914CAB942",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-20",
+   "mandante": "Riograndense",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "433DFE82C74DA59FEE3074C2CB55052C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-20",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "00DAAC249694ACDACA93F671C37CEEFE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-20",
+   "mandante": "Flamengo",
+   "placar": "3-0",
+   "visitante": "Rio Grande",
+   "code": "0041EF486E682F0C882AAE6316036D6A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-20",
+   "mandante": "Aimoré",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "A04F0F9D1098F879BA9F8891B012242E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-24",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Floriano",
+   "code": "B9C0D16866338E3A23F9EB62E8B797DA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-24",
+   "mandante": "Farroupilha",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "0E2ACD2C7C6E52DDC61BAF78BA65D670",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-24",
+   "mandante": "Juventude",
+   "placar": "3-0",
+   "visitante": "Riograndense",
+   "code": "65FB60F05E1D7E76C9EE7726F90E836A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-24",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "429FCF186426552ED92BFA5CAFEA2B2C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-27",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "5DB44E7222FA23FB8B8C76B2FC811331",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-27",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "C37368AA0065224929A031AE1F0F2A13",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-27",
+   "mandante": "Rio Grande",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "87637D3C7AC94C1C4E6CCE82DFC543CF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-27",
+   "mandante": "Floriano",
+   "placar": "3-2",
+   "visitante": "Farroupilha",
+   "code": "F9766BBA9A425C52CAFA2756C38F321E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-11-27",
+   "mandante": "Pelotas",
+   "placar": "4-1",
+   "visitante": "Flamengo",
+   "code": "78C0F493998F7FE8A2575F5E8626CAC5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-04",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "D13C1CC1D33B26A77ADA50C72B4322C7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-04",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "9242D9E53F4ED12530893978D25290B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-04",
+   "mandante": "Farroupilha",
+   "placar": "4-1",
+   "visitante": "Pelotas",
+   "code": "3B13354900EDACE23B7EFA90E2CB160B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-04",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "7DB9497A92B83030D81C1F633E8C2E86",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-04",
+   "mandante": "Floriano",
+   "placar": "1-1",
+   "visitante": "Rio Grande",
+   "code": "F76308F40534746793841CC14A234B12",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-04",
+   "mandante": "Riograndense",
+   "placar": "0-4",
+   "visitante": "Brasil",
+   "code": "7100D99102CA07FF52E47A0C51514659",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-07",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Rio Grande",
+   "code": "D41E7F26AFB0C36C5DB7CDA1B2E0E5C0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-07",
+   "mandante": "Farroupilha",
+   "placar": "3-2",
+   "visitante": "Riograndense",
+   "code": "B232E4CD01D4E7C7AFD5BAC8BFFC772A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-08",
+   "mandante": "Brasil",
+   "placar": "5-0",
+   "visitante": "Guarany(B)",
+   "code": "BFF81FF135952F40D14E84CDB8815AB4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-08",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "F765F6C339095644C126CB6FB6DBD700",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-08",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "813AB9EBABDF02A57051B916F6C05E65",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-10",
+   "mandante": "Rio Grande",
+   "placar": "4-2",
+   "visitante": "Farroupilha",
+   "code": "03124C48A27AC272A25022F748A7A99E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-11",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "FB37F5E2DF472C01F6DDF6DDFCFC68A1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-11",
+   "mandante": "Juventude",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "C21972A16B3573FE0E99A02317370D34",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-11",
+   "mandante": "Riograndense",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "8C8A2516479A932C41E3B98E0FD88F86",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-11",
+   "mandante": "Floriano",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "FAB0F35F547A784C76F1E31C5E626605",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-11",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "Aimoré",
+   "code": "11ACC6A0BEB997E1F8443BB33812D60F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-17",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "9CC2DDDD1F95759BEA8D6840C4A024F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-17",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "C854EACB649F48F96997BC54BDDA1498",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-17",
+   "mandante": "Juventude",
+   "placar": "3-1",
+   "visitante": "Floriano",
+   "code": "BE93FB36EC8683E5F003B9F26FE8D889",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-18",
+   "mandante": "Pelotas",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "CBD4ED3E422194ACA40EC3B723E58FB0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-18",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "2223470480815DB007E715044335DB4C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1966-12-18",
+   "mandante": "Riograndense",
+   "placar": "2-1",
+   "visitante": "Rio Grande",
+   "code": "C1A2CC12C6E33A467B7F89A721CD7D3F",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=10AF82FB1A5F77E0AA86D80C376E7A63&lang=pt-br",
+ "temporada_fn": "1966",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Internacional",
+ "campeao": "Grêmio"
+}

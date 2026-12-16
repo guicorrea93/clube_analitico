@@ -1,0 +1,2812 @@
+{
+ "jogos_registrados": "350",
+ "jogos_com_resultado": "316",
+ "gols": "597",
+ "completude": "64.28",
+ "campeao": "Joinville",
+ "artilheiro": "Ademir (Criciúma) 19 gols (incluindo os jogos cancelados)",
+ "observacoes": "Joinville campeão e Chapecoense vice-campeão (Homologado em 1979 pelo STJD). Apesar de Criciúma e Chapecoense terminarem o Hexagonal Final empatados, na FCF consta a Chapecoense como vice. O campeão da 1ª Fase, os campeões dos grupos D e E (2ª Fase), o campeão e vice da 3ª fase (Grupo dos Vencedores) e o campeão da Repescagem formam o Hexagonal Final. O Concordiense abandonou a competição em 18/06 e o Guarani também abandonou a competição após o jogo de 14/05 e seus jogos foram cancelados",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-16",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Concordiense",
+   "nota": "[Cancelado] [Ademir (2)] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-16",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Guarani(SMO)",
+   "nota": "[Cancelado] [O Guarani(SMO) abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-16",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-16",
+   "mandante": "Operário(M)",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-16",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-16",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Bráulio, Gílson | Pirulito]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-16",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": "[Sidnei | Zequinha]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-19",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": "[Zé Paulo | Zeca]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-19",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Concordiense",
+   "nota": "[Cancelado] [Didi, Baldissera (contra)] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-19",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Chico Sâmara, Rinaldo | Arnaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-19",
+   "mandante": "Joaçaba EC",
+   "placar": "0-2",
+   "visitante": "Paysandu",
+   "nota": "[Paulo Garça (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-19",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-20",
+   "mandante": "Operário(M)",
+   "placar": "3-1",
+   "visitante": "Palmeiras",
+   "nota": "[Quincas (2), Chiquinho Explosão | Ari Prudente]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-20",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Guarani(SMO)",
+   "nota": "[Cancelado] [Ademir (2), Laerte | Chicão] [O Guarani(SMO) abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-23",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Dirceu]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-23",
+   "mandante": "Concordiense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Cancelado] [Cláudio | Souza] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-23",
+   "mandante": "Guarani(SMO)",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Cancelado] [Jaime | Ademir] [O Guarani(SMO) abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-23",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Válter | Mikimba]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-23",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Operário(M)",
+   "nota": "[Quincas]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-23",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Paulo Roberto]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-23",
+   "mandante": "Juventus(RS)",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": "[Valdeci | Zequinha]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-26",
+   "mandante": "Juventus(RS)",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Mauro, Vieira | Laerte]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-27",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": "[Bim | Joãozinho, Zé Paulo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-27",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-27",
+   "mandante": "Juventus",
+   "placar": "2-1",
+   "visitante": "Operário(M)",
+   "nota": "[Gomes 59p, Lara 69 | Marinho 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-27",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Mário Sérgio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-27",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Concordiense",
+   "nota": "[Cancelado] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-27",
+   "mandante": "Guarani(SMO)",
+   "placar": "0-3",
+   "visitante": "Palmeiras",
+   "nota": "[Cancelado] [Luiz Éverton (2), Bráulio] [O Guarani(SMO) abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-30",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Reginaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-30",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-30",
+   "mandante": "Joaçaba EC",
+   "placar": "3-1",
+   "visitante": "Concordiense",
+   "nota": "[Cancelado] [Adeli, Dirceu, Paulo Roberto | Mário José (contra)] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-30",
+   "mandante": "Caçadorense",
+   "placar": "2-3",
+   "visitante": "Palmeiras",
+   "nota": "[Caco (2) | Bráulio (2), Tarso]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-30",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Tonho (3) | Mauro]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-04-30",
+   "mandante": "Juventus",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Nelo (2) 30, 70 | Luiz Carlos 25]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-01",
+   "mandante": "Operário(M)",
+   "placar": "0-1",
+   "visitante": "Guarani(SMO)",
+   "nota": "[Cancelado] [Sérgio] [O Guarani(SMO) abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-03",
+   "mandante": "Criciúma",
+   "placar": "5-0",
+   "visitante": "Caçadorense",
+   "nota": "[Dirceu (3), Osmar, Zé Carlos (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-03",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Zé Paulo | Valadares]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-03",
+   "mandante": "Marcílio Dias",
+   "placar": "4-1",
+   "visitante": "Concordiense",
+   "nota": "[Cancelado] [Chico Sâmara (2), Reginaldo, Rinaldo | Cláudio] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-03",
+   "mandante": "Joaçaba EC",
+   "placar": "3-3",
+   "visitante": "Juventus(RS)",
+   "nota": "[Telo (3) | Jair, Mami, Nílton Gomes]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-03",
+   "mandante": "Operário(M)",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": "[Silveira]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-03",
+   "mandante": "Paysandu",
+   "placar": "1-3",
+   "visitante": "Palmeiras",
+   "nota": "[Luiz Carlos | Bráulio, Parazinho, Vado]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-03",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Guarani(SMO)",
+   "nota": "[Cancelado] [Lara 65 | Sérgio 84] [O Guarani(SMO) abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-06",
+   "mandante": "Joaçaba EC",
+   "placar": "0-3",
+   "visitante": "Criciúma",
+   "nota": "[Osmar, Ademir, Paulo Borges]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-06",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Operário(M)",
+   "nota": "[Joãozinho | Chiquinho Explosão]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-06",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-06",
+   "mandante": "Juventus(RS)",
+   "placar": "0-1",
+   "visitante": "Caçadorense",
+   "nota": "[Miúdo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-06",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-06",
+   "mandante": "Guarani(SMO)",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Cancelado] [Edson] [O Guarani(SMO) abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-07",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Concordiense",
+   "nota": "[Cancelado] [Lara] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-10",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Tonho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-10",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Dirmael]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-10",
+   "mandante": "Carlos Renaux",
+   "placar": "1-4",
+   "visitante": "Operário(M)",
+   "nota": "[Tonho | Quincas (3), Chiquinho Explosão]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-10",
+   "mandante": "Juventus(RS)",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Arnaldo | Léo (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-10",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-10",
+   "mandante": "Guarani(SMO)",
+   "placar": "2-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Cancelado] [Sérgio (2) | Dirceu] [O Guarani(SMO) abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-11",
+   "mandante": "Concordiense",
+   "placar": "0-3",
+   "visitante": "Paysandu",
+   "nota": "[Cancelado] [Luiz Carlos (2), Angioletti] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-14",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Juventus",
+   "nota": "[Taquito 28, Haroldo 55, Dirceu 75 | Nelo 59]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-14",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Paulo Roberto | Cardosinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-14",
+   "mandante": "Concordiense",
+   "placar": "1-2",
+   "visitante": "Operário(M)",
+   "nota": "[Cancelado] [Cid | Menga, Zé Luiz] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-14",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-14",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Caçadorense",
+   "nota": "[Tonho, Vacaria, Menegazzo (contra) | Zeca]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-14",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-14",
+   "mandante": "Guarani(SMO)",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": "[Cancelado] [O Guarani(SMO) abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-18",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-18",
+   "mandante": "Avaí",
+   "placar": "1-3",
+   "visitante": "Juventus",
+   "nota": "[Cardosinho 83 | Moacir 51, Zequinha 59, Nelo 74]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-18",
+   "mandante": "Caçadorense",
+   "placar": "2-0",
+   "visitante": "Operário(M)",
+   "nota": "[Cao, Claudinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-18",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-18",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Vado (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-18",
+   "mandante": "Juventus(RS)",
+   "placar": "5-2",
+   "visitante": "Concordiense",
+   "nota": "[Cancelado] [Toninho (2), Arnaldo, Jair, Mauro | Cláudio, Emílio] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-21",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[Ademir, Serrano]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-21",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Concordiense",
+   "nota": "[Cancelado] [Tarso]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-21",
+   "mandante": "Marcílio Dias",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Caco, Edson, Serginho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-21",
+   "mandante": "Operário(M)",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": "[Luiz]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-21",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Caçadorense",
+   "nota": "[Angioletti, Luiz Carlos | Cabinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-24",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Nelo 05]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-24",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Ari Prudente, Tarso]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-24",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "Juventus(RS)",
+   "nota": "[Luiz Carlos | Betinho, Mauro]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-25",
+   "mandante": "Operário(M)",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Luiz | Ademir]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-25",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Enio Fontana]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-27",
+   "mandante": "Avaí",
+   "placar": "1-3",
+   "visitante": "Palmeiras",
+   "nota": "[Célio | Bráulio, Luiz Éverton, Tarso]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-28",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Osmar]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-28",
+   "mandante": "Concordiense",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": "[Cancelado] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-28",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": "[Reginaldo 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-28",
+   "mandante": "Operário(M)",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Bira, Chiquinho Explosão]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-31",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Zé Paulo | Beto Lúcio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-05-31",
+   "mandante": "Paysandu",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": "[Angioletti 21, Mosca 50]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-04",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Adeli]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-08",
+   "mandante": "Concordiense",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Cancelado] [Taquito, Osmar] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-08",
+   "mandante": "Operário(M)",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Luiz]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-08",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Mikimba | Enio Fontana]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-08",
+   "mandante": "Juventus",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-08",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Baio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-08",
+   "mandante": "Marcílio Dias",
+   "placar": "3-0",
+   "visitante": "Caçadorense",
+   "nota": "[Beto Lúcio, Edson, Osmário]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-11",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Laerte]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-11",
+   "mandante": "Concordiense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Cancelado] [Cláudio, Reginaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-11",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Juventus(RS)",
+   "nota": "[Léo | Arnaldo, Valdeci]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-11",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-11",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-11",
+   "mandante": "Operário(M)",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-15",
+   "mandante": "Juventus",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Osmar 07, Laerte 51]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-15",
+   "mandante": "Juventus(RS)",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "nota": "[Romualdo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-15",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Rinaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-15",
+   "mandante": "Operário(M)",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Luciano]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-15",
+   "mandante": "Joaçaba EC",
+   "placar": "4-0",
+   "visitante": "Concordiense",
+   "nota": "[Cancelado] [Adeli, Enio Fontana, João Carlos, Paulo Roberto] [O Concordiense abandonou a competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-18",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Dirceu | Jair]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-18",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Bráulio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-18",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Paulo Sérgio | Ivan]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-18",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Chico Sâmara]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-18",
+   "mandante": "Operário(M)",
+   "placar": "0-2",
+   "visitante": "Caçadorense",
+   "nota": "[Zeca (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-20",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-22",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Laerte, Dirceu | Jair]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-22",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-22",
+   "mandante": "Juventus(RS)",
+   "placar": "0-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-22",
+   "mandante": "Operário(M)",
+   "placar": "3-1",
+   "visitante": "Juventus",
+   "nota": "[Chiquinho Explosão, Maurício, Paulo | Reinaldo 0'30]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-24",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[Luiz Carlos, Tonho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-25",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": "[Osmar, Dirceu]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-25",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Operário(M)",
+   "nota": "[Bim]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-25",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Betico]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-25",
+   "mandante": "Juventus",
+   "placar": "3-2",
+   "visitante": "Marcílio Dias",
+   "nota": "[Nelo (2) (p), 90, Jadir 50 | Careca, Edson]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-28",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Vanuza | Taco]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-28",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Léo | Bim]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-28",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": "[Cabinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-28",
+   "mandante": "Juventus(RS)",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Mauro, Valdeci]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-06-28",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Operário(M)",
+   "nota": "[Paranhos (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-02",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Nardo | Ademir]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-02",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-02",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-02",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Pelezinho 77]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-02",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Jair]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-02",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Operário(M)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-05",
+   "mandante": "Criciúma",
+   "placar": "4-1",
+   "visitante": "Operário(M)",
+   "nota": "[Vanuza, Ademir, Luizinho, Laerte | Luiz]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-05",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Tadeu]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-05",
+   "mandante": "Juventus",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": "[Vacaria 69]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-05",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-05",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": "[Bráulio (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-09",
+   "mandante": "Carlos Renaux",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Luiz Carlos, Paulo Sérgio, Toninho | João Luiz]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-09",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-09",
+   "mandante": "Juventus(RS)",
+   "placar": "0-1",
+   "visitante": "Operário(M)",
+   "nota": "[Paulo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-09",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": "[Márcio | Cabinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-09",
+   "mandante": "Paysandu",
+   "placar": "0-3",
+   "visitante": "Joaçaba EC",
+   "nota": "[Adeli, Enio Fontana, Taco]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-12",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": "[Osmar, Caçapava]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-12",
+   "mandante": "Caçadorense",
+   "placar": "2-2",
+   "visitante": "Avaí",
+   "nota": "[Cabinho, Zeca | Léo, Paulo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-12",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-12",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Operário(M)",
+   "nota": "[Lívio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-16",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "nota": "[Ademir | Carlos Roberto]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-16",
+   "mandante": "Joaçaba EC",
+   "placar": "5-0",
+   "visitante": "Caçadorense",
+   "nota": "[Adeli (3), Edson, Valmir]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-16",
+   "mandante": "Juventus",
+   "placar": "3-0",
+   "visitante": "Juventus(RS)",
+   "nota": "[Nelo, Pelezinho, Zequinha]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-16",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Duarte, Luizinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-16",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-19",
+   "mandante": "Caçadorense",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-20",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "nota": "[Tonho (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-22",
+   "mandante": "Paysandu",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[Mosca, Paulo Garça]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-23",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-23",
+   "mandante": "Caçadorense",
+   "placar": "1-3",
+   "visitante": "Juventus(RS)",
+   "nota": "[Cabinho | Arnaldo, Pedrão, Saulo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-23",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": "[Paulo Sérgio | Lara]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-07-23",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "nota": "[Bráulio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-04",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Fontan]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-04",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Dirceu]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-04",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-04",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-04",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Nelo]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-04",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Operário(M)",
+   "nota": "[Chiquinho Explosão]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-04",
+   "mandante": "Juventus(RS)",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Jair, Nílton Gomes | Paulo Sérgio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-06",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-06",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-06",
+   "mandante": "Operário(M)",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": "[Luiz]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-06",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Dirceu | Adelmo]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-06",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": "[Almir | Paulo Queiroz (contra)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-07",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Fontan]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-07",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Edson]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-12",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "nota": "[Vacaria, Tonho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-12",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Operário(M)",
+   "nota": "[Luiz Antônio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-12",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-12",
+   "mandante": "Juventus(RS)",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Valdeci | Sávio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-15",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-15",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Operário(M)",
+   "nota": "[Tato 82]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-15",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Bico Fino | Arnaldo]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-16",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-16",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-16",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Laerte | Jorge Guilherme]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Joaçaba EC",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": "[Carlos Alberto (2), Enio Fontana]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Bráulio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Operário(M)",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": "[Chico Botelho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": "[Egon Luiz, Jair]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Juventus(RS)",
+   "placar": "2-1",
+   "visitante": "Juventus",
+   "nota": "[Nílton Gomes, Valdeci | Nelo]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Juventus",
+   "nota": "[Sávio 40 | Moacir 51, Lara 58]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Juventus(RS)",
+   "nota": "[Ademir, Ferreira]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Operário(M)",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": "[Luiz, Luiz Antônio, Maurício | Mário]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Balduíno]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Adelmo, Flecha | Laerte]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Jorge]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Avaí",
+   "nota": "[Jean, Sávio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Operário(M)",
+   "placar": "4-2",
+   "visitante": "Juventus(RS)",
+   "nota": "[Chiquinho Explosão (4) | Carlinhos, Toninho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-28",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Tonho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Operário(M)",
+   "placar": "2-2",
+   "visitante": "Carlos Renaux",
+   "nota": "[Chiquinho Explosão, Paulo | Jair, Miltinho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Juventus",
+   "nota": "[Galego (2) | Ednei]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-31",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Otacílio, Lourival | Nílton Gomes]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Parazinho (2) | Careca]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-04",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": "[Nilo, Adair (contra)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-04",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Tangará]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-04",
+   "mandante": "Carlos Renaux",
+   "placar": "2-2",
+   "visitante": "Avaí",
+   "nota": "[Marcos, Pepe | Nílson, Otacílio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-04",
+   "mandante": "Juventus(RS)",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": "[Jair, Valdeci | Angioletti]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Operário(M)",
+   "nota": "[Linha (2), Sávio | Maurício]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Jadir Costa | Saulo]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Carlos Renaux",
+   "nota": "[Jair (2)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Operário(M)",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": "[Maurício Bonde | Jadir]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-14",
+   "mandante": "Joinville",
+   "placar": "4-0",
+   "visitante": "Operário(M)",
+   "nota": "[Italiano (2), Wagner, João Carlos (contra)]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-14",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Rinaldo]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-14",
+   "mandante": "Caçadorense",
+   "placar": "1-2",
+   "visitante": "Joaçaba EC",
+   "nota": "[Zeca | Edson, Paulo Roberto]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-15",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-15",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Jones]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "Juventus",
+   "nota": "[Mário | Ednei, Nelo]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Juventus(RS)",
+   "placar": "0-2",
+   "visitante": "Carlos Renaux",
+   "nota": "[Pepe, Valadares]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Barbieri]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Zé Amaro]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Gilberto]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Operário(M)",
+   "placar": "0-1",
+   "visitante": "Caçadorense",
+   "nota": "[Cabinho]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": "[Luiz Éverton, Moacir]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-20",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-20",
+   "mandante": "Juventus",
+   "placar": "3-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Ednei (2), Nelo | Nílton Gomes]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-20",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": "[Britinho (2)]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-20",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Operário(M)",
+   "nota": "[Paulo Borges]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-20",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Edson | Foguinho]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-20",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-20",
+   "mandante": "Caçadorense",
+   "placar": "1-2",
+   "visitante": "Palmeiras",
+   "nota": "[Sony (contra) | Caio, Márcio]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Ademir]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Jorge Luiz]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": "[Adelmo, Nílton Braga | Ivan]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "nota": "[Nilo | Zuza]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Operário(M)",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Rinaldo]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Caçadorense",
+   "nota": "[Zeca]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "nota": "[Zé Amaro | Paulinho (contra)]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Operário(M)",
+   "nota": "[Foguinho (2), Jorge | Maurício]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Claudinho]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": "[Otacílio (2)]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": "[Ademir]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Adeli]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Operário(M)",
+   "placar": "1-3",
+   "visitante": "Figueirense",
+   "nota": "[Luiz Antônio | Nílton Braga (2), Sebinho]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Palmeiras",
+   "placar": "4-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Caio (2), Bráulio, Márcio | Maurício]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Caçadorense",
+   "nota": "[Jorge, Valdir, Wilsinho | Cabinho]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Fontan]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Dirceu]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Operário(M)",
+   "placar": "2-2",
+   "visitante": "Joaçaba EC",
+   "nota": "[Chiquinho Explosão, Maurício | Nilo (2)]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Rinaldo | Jones]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-05",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": "[Janga, Valdir | Sebinho]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Juventus(RS)",
+   "nota": "[Carlinhos, Valdeci]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Joel, Vargas, Zé Amaro | Edson]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": "[Zezinho, Laerte]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Caçadorense",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[Nílton Braga, Valter]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Edson, Taco | Barbieri]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Operário(M)",
+   "placar": "3-1",
+   "visitante": "Palmeiras",
+   "nota": "[Chiquinho Explosão (2), Maurício | Bráulio]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Joinville",
+   "nota": "[Doriva (2) | Lico, Wagner]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Luiz Éverton | Barbieri]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Internacional",
+   "placar": "1-3",
+   "visitante": "Operário(M)",
+   "nota": "[Jorge Guilherme | Catarina (2), Maurício]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Valmor (contra)]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Operário(M)",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Fontan]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Ademir, Vanuza | Edson]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Palmeiras",
+   "nota": "[Valter (2), Adelmo, Basílio]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": "[Enio Fontana, Nilo]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": "[Jorge, Raulzinho, Ademir (contra) | Barbieri]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": "[Ademir]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": "[Laerte | Barbieri, Jorge]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Maurício | Doval]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Caçadorense",
+   "placar": "2-1",
+   "visitante": "Operário(M)",
+   "nota": "[Claudinho, Zeca | Menga]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-19",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": "[Fontan, Italiano]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Caçadorense",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": "[Délcio | Ademir, Laerte]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Vacaria | Adelmo]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Bráulio, Tarso | Enio Fontana]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Marcílio Dias",
+   "placar": "4-4",
+   "visitante": "Operário(M)",
+   "nota": "[Maurício (2), Carlinhos, Válter | Chiquinho Explosão (2), Luiz Antônio, Maurício]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": "[Lourival]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Operário(M)",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": "[Figueirense ganhou os pontos da partida]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Nilo]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Jorge]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-26",
+   "mandante": "Palmeiras",
+   "placar": "1-2",
+   "visitante": "Caçadorense",
+   "nota": "[Moacir | Celsinho, Valmor]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-28",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Jean, Otacílio | Jair]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Tangará (2) | Otávio]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Caçadorense",
+   "nota": "[Cafuringa (2), Bráulio]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Barbieri (2) | Nilo]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Operário(M)",
+   "nota": "[Zuza]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Fontan]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Paysandu",
+   "placar": "1-3",
+   "visitante": "Carlos Renaux",
+   "nota": "[Galego | Egon Luiz, Jair, Pepe]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-01",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-01",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-01",
+   "mandante": "Operário(M)",
+   "placar": "0-2",
+   "visitante": "Chapecoense",
+   "nota": "[Marco Antônio, Raul]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-01",
+   "mandante": "Joaçaba EC",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Edson, Nilo, Taco]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-01",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": "[Renato | Zeca]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-01",
+   "mandante": "Juventus(RS)",
+   "placar": "2-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-04",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Adeli]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-04",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Vargas]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-04",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": "[Alcir, Válter | Bráulio]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Operário(M)",
+   "nota": "[Beto Careca | Catarina, Maurício]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[Barbieri]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": "[Mário | Linha, Orivaldo]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Juventus",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Cizo, Jadir]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-08",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Zeca]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-08",
+   "mandante": "Palmeiras",
+   "placar": "3-3",
+   "visitante": "Criciúma",
+   "nota": "[Moacir (2), Caio | Laerte (2), Doriva]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-08",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Flávio, Sebinho | Jorge]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-08",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Operário(M)",
+   "nota": "[Edson, Nilo]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-09",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Mickey | Edson]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-11",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": "[Lourival, Maneca]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Juventus(RS)",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": "[Toninho, Valdeci | Angioletti]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": "[Britinho, Vargas]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Paulo Roberto]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Caçadorense",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Zeca (2)]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Operário(M)",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": "[Maurício (2), Chiquinho Explosão]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Barbieri]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-18",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Jorge | Vacaria]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-19",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": "[Cancelado] [Lourival, Orivaldo | Zé Amaro]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-19",
+   "mandante": "Criciúma",
+   "placar": "5-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Ademir (3), Taquito, Jorge Luiz | Nilo]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-22",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Veneza (contra) | Zezinho]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-22",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Cancelado] [Jones]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-22",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": "[Nilo (2)]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-26",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-26",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-26",
+   "mandante": "Chapecoense",
+   "placar": "4-1",
+   "visitante": "Avaí",
+   "nota": "[Cancelado] [Barbieri (2), Marcos, Wilsinho | Orivaldo]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-29",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Cancelado] [Joãozinho, Orivaldo | Ademir]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-30",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": "[Barbieri, Sérgio Santos | Veiga]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-11-30",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-02",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Jorge Luiz, Ademir | Ademir]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-03",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": "[João Carlos, Vargas]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-03",
+   "mandante": "Avaí",
+   "placar": "4-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Cancelado] [Linha (2), Sérgio Davi (2) | Adeli]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-06",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Cancelado] [Fontan]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-06",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Enio Fontana | Ademir]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-06",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-09",
+   "mandante": "Criciúma",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[Jorge Luiz, Veiga]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-09",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Jorge]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-10",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Cancelado] [Sávio | Jorge Guilherme]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-13",
+   "mandante": "Joinville",
+   "placar": "4-2",
+   "visitante": "Joaçaba EC",
+   "nota": "[Carlos Alberto, Fontan, Lico, Vargas | Edson, Nilo]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-13",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": "[Silveira | Laerte, Paulo Borges]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-13",
+   "mandante": "Avaí",
+   "placar": "-",
+   "visitante": "Chapecoense",
+   "nota": "[Cancelado] [O Avaí abandonou o campeonato e todas suas partidas nesta fase foram canceladas]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-16",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Chapecoense",
+   "nota": "[Vargas, Wagner | Barbieri (2)]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-16",
+   "mandante": "Joaçaba EC",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": "[Betico | Jones, Renato]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-16",
+   "mandante": "Avaí",
+   "placar": "-",
+   "visitante": "Criciúma",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-19",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Mickey]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-19",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Eluzardo, Marco Antônio | Ademir]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1978-12-19",
+   "mandante": "Joaçaba EC",
+   "placar": "-",
+   "visitante": "Avaí",
+   "nota": "[Cancelado]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2C1ADF358C2D1888F28012DFF63551BE&lang=pt-br"
+}

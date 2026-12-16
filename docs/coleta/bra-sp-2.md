@@ -119,7 +119,7 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 | 2011 | RSSSF + ogol | 20 | 205 (205) | 566 | 0 | 9 / 0 | XV de Piracicaba | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 20 | 216 (216) | 616 | 0 | 1 / 0 | São Bernardo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 20 | 216 (216) | 516 | 283 | 4 / 0 | Portuguesa | RSSSF (classificação geral publicada) |
-| 2014 | RSSSF + ogol | 20 | 190 (190) | 463 | 428 | 0 / 0 | Capivariano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 20 | 190 (190) | 463 | 448 | 0 / 0 | Capivariano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 20 | 190 (190) | 502 | 486 | 1 / 0 | Ferroviária-SP | RSSSF (classificação geral publicada) |
 | 2016 | RSSSF + ogol | 20 | 203 (203) | 462 | 452 | 7 / 0 | Santo André | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 20 | 195 (195) | 508 | 504 | 2 / 0 | São Caetano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -129,8 +129,8 @@ O Oeste aparece com a cidade de hoje (Osasco); até 2016 o clube era de Itápoli
 | 2021 | RSSSF + ogol | 16 | 134 (134) | 272 | 268 | 1 / 0 | São Bernardo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 16 | 134 (134) | 271 | 271 | 0 / 0 | Portuguesa | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 16 | 134 (134) | 327 | 318 | 0 / 0 | Ponte Preta | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 16 | 134 (134) | 317 | 301 | 0 / 0 | Velo Clube | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 16 | 134 (134) | 288 | 274 | 1 / 1 | Capivariano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 16 | 134 (134) | 317 | 315 | 0 / 0 | Velo Clube | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 16 | 134 (134) | 288 | 277 | 1 / 1 | Capivariano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 16 | 150 (150) | 352 | 0 | 0 / 0 | Juventus-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano

@@ -30,6 +30,8 @@ import gols as gols_rsssf  # noqa: E402
 import rsssf_rj1  # noqa: E402
 import datas_corrigidas  # noqa: E402
 import fases_corrigidas  # noqa: E402
+import futebol_nacional  # noqa: E402
+import placares_corrigidos  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from rsssf_rj1 import rsssf  # noqa: E402
@@ -194,6 +196,13 @@ JOGOS_ANULADOS: dict[tuple, str] = {
     ("1928", "SC AMÉRICA", "CAMPO GRANDE AC", 1, 0): "decisão da série de subúrbio (SC América, não o America FC); outra divisão",
     ("1929", "SC AMÉRICA", "MAVILIS FC", 3, 2): "final da série de subúrbio (SC América, não o America FC); outra divisão",
     ("1930", "GS SANTA CRUZ", "SC AMÉRICA", 2, 0): "final da série de subúrbio (GS Santa Cruz x SC América); outra divisão",
+    # BRARJ1-007: o mesmo confronto duas vezes, um deles anulado e jogado de novo
+    ("1913", "São Cristóvão", "América", 1, 0): "23/11/1913, anulado: o São Cristóvão escalou José Camarinha, que não estava "
+                                                "inscrito na Liga; jogado de novo em 30/11 (0-1) (Futebol Nacional)",
+    ("1975", "Vasco", "Bangu", 3, 1): "20/02/1975, anulado: a federação impugnou a súmula (Jair Pereira, do Vasco, sem condição de "
+                                      "jogo, pela nota da página); o jogo refeito em 21/04 foi W.O. (Futebol Nacional: [Cancelado])",
+    ("1919", "CARIOCA", "PALMEIRAS", 4, 1): "repescagem, 11/01/1920, anulado pela Metropolitana: o Carioca escalou jogadores "
+                                           "irregulares (Villa e Horácio Veiga); vale o Palmeiras 4x2 de 21/03/1920 (súmula da página)",
 }
 
 
@@ -438,6 +447,17 @@ def decidir_placar(p: Partida, alt: tuple[int, int], partidas: list[Partida], ta
     return depois < antes
 
 
+def _casar_sem_data(ano, p: Partida, o: dict, usados: set, sobra: list, log: list[str]) -> None:
+    """Jogo da RSSSF sem data casado com o do ogol: ganha a data, o código e a hora do ogol; o placar fica o da RSSSF."""
+    m, v, gm, gv = o["mandante_id"], o["visitante_id"], o["gols_mandante"], o["gols_visitante"]
+    usados.add(o["id"]); sobra.remove(p)
+    p.data, p.fonte_id, p.ogol_fase = o["data"], f"ogol:{o['id']}", o["fase"]
+    p.hora = p.hora or o.get("hora")
+    if (p.mandante, p.visitante, p.gm, p.gv) not in ((m, v, gm, gv), (v, m, gv, gm)):
+        log.append(f"{ano}: jogo sem data da RSSSF casado com o do ogol — RSSSF {nome(p.mandante)} {p.gm}-{p.gv} "
+                   f"{nome(p.visitante)}, ogol {nome(m)} {gm}-{gv} {nome(v)} ({o['data']}); fica a RSSSF, com a data do ogol")
+
+
 def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tuple], rs_ok: bool, log: list[str]) -> list[Partida]:
     """Casa cada jogo da RSSSF com o do ogol (mesmo par de clubes, data mais próxima); confere o placar; traz a hora,
     a data que falta e a rodada oficial ("R12"); inclui o que só o ogol tem."""
@@ -492,6 +512,10 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
         mesmo_placar = (o["gols_mandante"], o["gols_visitante"]) == (p.gm, p.gv)
         if dist(o) > 40 and not (mesmo_placar and dist(o) <= 120):   # data do título da fase nos jogos (1991, 1994)
             continue
+        if not _dia(p.data) and not mesmo_placar:
+            # sem data, o par de clubes não basta: no turno e returno com o mesmo mando (1952: Bangu 4-0 e 3-1
+            # Bonsucesso) pegava o jogo do outro turno. Fica para o passo dos jogos sem data, que olha o placar (BRARJ1-006)
+            continue
         usados.add(o["id"])
         if p.data and o["data"] and _dia(o["data"]) and _dist(o["data"], p.data) > 3:
             if trocada and _dist(o["data"], trocada) <= 3:
@@ -519,7 +543,7 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
             else:
                 log.append(f"{ano}: placar diferente no ogol — {nome(p.mandante)} x {nome(p.visitante)} ({p.data}): "
                            f"RSSSF {p.gm}-{p.gv}, ogol {alt[0]}-{alt[1]}; fica o da RSSSF")
-        elif p.gm is None and alt[0] is not None:
+        elif p.gm is None and alt[0] is not None and p.especial not in ("wo-m", "wo-v"):   # W.O. sem gols (D-15, D-59)
             p.gm, p.gv = alt
     if datas_trocadas:
         log.append(f"{ano}: data com dia e mês trocados na RSSSF em {len(datas_trocadas)} jogos (ex.: {nome(datas_trocadas[0].mandante)} x "
@@ -558,26 +582,27 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
                 usados.add(o["id"]); sobra.remove(p)
                 p.fonte_id = f"ogol:{o['id']}"
                 p.hora = p.hora or o.get("hora")
+                p.data = p.data or o["data"]   # jogo sem data na RSSSF com o mando invertido no ogol (BRARJ1-006)
                 log.append(f"{ano}: {texto} no ogol — RSSSF {nome(p.mandante)} {p.gm}-{p.gv} {nome(p.visitante)}, ogol {nome(m)} {gm}-{gv} "
                            f"{nome(v)} ({o['data']}); fica a RSSSF")
                 break
     # jogo da RSSSF sem data (1952, 1953, 1984, 1991): casa com o do ogol do mesmo confronto, de preferência com o mesmo mando
     # e placar; o jogo ganha a data do ogol e não entra duas vezes (BRARJ1-006)
-    for o in og:
-        if o["id"] in usados or o["gols_mandante"] is None or not (o.get("mandante_id") and o.get("visitante_id")):
-            continue
-        m, v, gm, gv = o["mandante_id"], o["visitante_id"], o["gols_mandante"], o["gols_visitante"]
-        cands = [p for p in sobra if not p.data and {p.mandante, p.visitante} == {m, v}]
-        exatos = [p for p in cands if (p.mandante, p.visitante, p.gm, p.gv) == (m, v, gm, gv)]
-        p = exatos[0] if len(exatos) == 1 else cands[0] if len(cands) == 1 else None
-        if p is None:
-            continue
-        usados.add(o["id"]); sobra.remove(p)
-        p.data, p.fonte_id, p.ogol_fase = o["data"], f"ogol:{o['id']}", o["fase"]
-        p.hora = p.hora or o.get("hora")
-        if (p.mandante, p.visitante, p.gm, p.gv) != (m, v, gm, gv):
-            log.append(f"{ano}: jogo sem data da RSSSF casado com o do ogol — RSSSF {nome(p.mandante)} {p.gm}-{p.gv} "
-                       f"{nome(p.visitante)}, ogol {nome(m)} {gm}-{gv} {nome(v)} ({o['data']}); fica a RSSSF, com a data do ogol")
+    # Três passadas: o mesmo placar (também com o mando trocado no ogol: 1952, ogol Bonsucesso 0-4 Bangu, RSSSF e Futebol
+    # Nacional Bangu 4-0); depois o único jogo sem data do confronto; por fim, o primeiro da página (como antes), para o
+    # jogo do ogol não entrar de novo como "só no ogol"
+    og_data = sorted(og, key=lambda o: o["data"] or "")
+    for passada in (1, 2, 3):
+        for o in og_data:
+            if o["id"] in usados or o["gols_mandante"] is None or not (o.get("mandante_id") and o.get("visitante_id")):
+                continue
+            m, v, gm, gv = o["mandante_id"], o["visitante_id"], o["gols_mandante"], o["gols_visitante"]
+            cands = [p for p in sobra if not p.data and {p.mandante, p.visitante} == {m, v}]
+            exatos = [p for p in cands if (p.mandante, p.visitante, p.gm, p.gv) in ((m, v, gm, gv), (v, m, gv, gm))]
+            p = (exatos[0] if exatos else None) if passada == 1 else cands[0] if len(cands) == 1 or (passada == 3 and cands) else None
+            if p is None:
+                continue
+            _casar_sem_data(ano, p, o, usados, sobra, log)
     novos = []
     # 2007-2013 e 2017-2023: o calendário do ogol traz junto o Troféu do Interior (2023: a Taça Independência), torneio à parte entre clubes já eliminados, que a
     # leitura da RSSSF deixa de fora. Depois da 1ª fase, jogo só do ogol fica de fora quando é um jogo do Troféu na página
@@ -1176,6 +1201,7 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     partidas = juntar_ogol(ano, partidas, og, tabs, rs_ok, log)
     wo_do_ogol(ano, partidas, og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
     juntar_espn(ano, partidas, log)   # sem arquivo da ESPN, não faz nada
+    futebol_nacional.datas_que_faltam(PASTA_DADOS, str(ano), partidas, nome, log)   # 1991: jogos que o ogol não tem (BRARJ1-006)
     # fases em português, nos jogos e nas tabelas (as tabelas já estão ligadas aos códigos dos clubes)
     for p in partidas:
         p.fase = fase_pt(p.fase) if rs_ok else fase_pt(OGOL_FASE.get(p.ogol_fase, p.fase))
@@ -1197,6 +1223,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # Futebol Nacional (BRARJ1-007)
     datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     fases_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)   # fase de cada jogo pelo FN (2017-2020; BRARJ1-004)
+    # placares por jogo com a fonte (data/coleta/<slug>/placares_corrigidos.csv): os W.O. sem gols (D-59 A; BRARJ1-010)
+    placares_corrigidos.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
     partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]), entre_fases=True)

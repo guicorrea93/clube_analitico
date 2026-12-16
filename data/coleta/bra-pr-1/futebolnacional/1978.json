@@ -1,0 +1,1122 @@
+{
+ "jogos_registrados": "123",
+ "jogos_com_resultado": "122",
+ "gols": "253",
+ "completude": "55.79",
+ "artilheiro": "Edu (Colorado) 8 gols",
+ "observacoes": "Coriiba campeão e Atlético vice-campeão",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Iguaçu",
+   "code": "5C3FCDF1EF2EADB12E9305EAE98C93F0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "EA2BC5145867704F5A1450D2EF1355D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "2B41D77E591841CD16831FFBD716CCC2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "9 de Julho",
+   "code": "2CC7CB9D1A4996995B66FCF9A9245CA5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Apucarana AC",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "E8739BE1BFB9B6A3FB5BF38C08D00758",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Umuarama FC",
+   "code": "1CF098042DAECC9395511849F9CCDCD2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Colorado",
+   "placar": "4-1",
+   "visitante": "Rio Branco",
+   "code": "6B57D5DEC6B51634186439D6AC0C480D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Palmeiras",
+   "code": "42A006BEE74E048B5F7B7B6D6E1CE2C6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Iguaçu",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "A082C78600968D40C47A1E435BFD7E27",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Londrina",
+   "placar": "1-2",
+   "visitante": "Apucarana AC",
+   "code": "AD6DB5BCED3D932C0662EB96BC14494E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "69AE73D81F1D49ACE90B42885FC30BF8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-23",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "D347A42AC4BB6B5D044C9CC95FDF8E0C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-26",
+   "mandante": "Pinheiros",
+   "placar": "4-0",
+   "visitante": "Palmeiras",
+   "code": "C39554B0EFF4DE2EAAB51270B74C2C4A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "F5328D6D3B98094603D9CCF14C23B88C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Iguaçu",
+   "code": "EA74A8705F9E59F27D3A20EEF9F34751",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "0136ABA45AE660F03E64F7176EE69E59",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-27",
+   "mandante": "9 de Julho",
+   "placar": "0-2",
+   "visitante": "Londrina",
+   "code": "76CF207B6726EDFAA7389446CCCE2706",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "166F0AD857797974E78325ECAE802E74",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "F78A9E66439362DC0ABBF69F72FA8130",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "26EE4342D208ED217EEDB99BAAA4B922",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Iguaçu",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "AA92AC36340428C9CBAD38607269D19A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Londrina",
+   "placar": "3-2",
+   "visitante": "Matsubara",
+   "code": "C13D03770ACEFF18A1ED31988C8D1E59",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-30",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "9ECAFDC65A04E8436CA485805BB099C1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "9 de Julho",
+   "code": "1F09CD2C16AB1C5BAC08CC550FCBAF07",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-02",
+   "mandante": "Colorado",
+   "placar": "4-0",
+   "visitante": "Iguaçu",
+   "code": "FF3F90DB0896F1B3E0451EDC4515CEB1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "16DD77D98983AFDBDBF038EC48D0EFD4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "67B821C9FE83647D7E956CBECF282D03",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "920FB712657F709031769B726559AB5E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "D72EB08BD8E1BB07205E530242BA2CA5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-03",
+   "mandante": "9 de Julho",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "E2B5A0510AF9EDDA5D0FD3C4BF809CA4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "9F62A14BEF368414E02375EB47650A57",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Rio Branco",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "65A16C9FB5A8357F35B46007055D4F74",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Iguaçu",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "code": "B55D3ABCED8B0BDAA5AD263260457FA5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "BD611212EB1E33D6F57A041B4643E381",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-07",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "9 de Julho",
+   "code": "C0F542DD7659AA3C113A5AADC028F74B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-09",
+   "mandante": "Rio Branco",
+   "placar": "1-3",
+   "visitante": "Pinheiros",
+   "code": "2EDE3B9B919222C9A39869D233529D75",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "379336595A195CCB5873F9B67024FFB7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Palmeiras",
+   "placar": "0-3",
+   "visitante": "Coritiba",
+   "code": "64608691A00CA6F82216E370EA6C2A93",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "152715F0B536D0906B43BCC139A5B9A5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-10",
+   "mandante": "9 de Julho",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "B219531A00D5DBE8F5DF73483B8DFE09",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Matsubara",
+   "placar": "0-2",
+   "visitante": "Grêmio Maringá",
+   "code": "1BBD236F21DE99580D6F23C764EF1210",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1978-09-12",
+   "mandante": "Umuarama FC",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "D1F900771F986128EA344E6A7359CADF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Londrina",
+   "placar": "1-4",
+   "visitante": "Coritiba",
+   "code": "23759D12F5426FBA043E54D77121A112",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "2C2F772AE6CFBC0F9ACB2A14C5B47AB1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Pinheiros",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "3948BEEF47C3EE4BB1D0471F357C0308",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Atlético",
+   "placar": "6-2",
+   "visitante": "Iguaçu",
+   "code": "463D0759F30DD1CCC00B407AFFBDA488",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-17",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "098B4D0C15CD87BA6606FB61D3F7E990",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-17",
+   "mandante": "9 de Julho",
+   "placar": "2-2",
+   "visitante": "Umuarama FC",
+   "code": "48E81100B84296A169021377A1C97FFE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Colorado",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "2A228B0F80C47EC6650741AC298CC381",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "1F1771315CE5C39BB91CF403594D9C04",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "88399C6B1C9F6A0C6D6AD1B7C4C0D63D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "1D2A0E067440AA9FF3D130CB55272B6C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Iguaçu",
+   "placar": "0-1",
+   "visitante": "Pinheiros",
+   "code": "4A00433ABA2B218B775D5B2E21AC565C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Apucarana AC",
+   "placar": "3-2",
+   "visitante": "9 de Julho",
+   "code": "2EF315E938FD506910888FD08BF3410F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "9A4D0525EBC37E8B854B14CCA40B49C9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Palmeiras",
+   "code": "2731E8EBDD203E5D4B02B344A07DDDDB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "CC97472E03FBF4E478BA3D8D7502E569",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Umuarama FC",
+   "placar": "0-1",
+   "visitante": "Apucarana AC",
+   "code": "634B68D703B2385662E15CEE56E28972",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-28",
+   "mandante": "Colorado",
+   "placar": "3-1",
+   "visitante": "Matsubara",
+   "code": "310477D9B99C117940198D4E83945586",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "032C5C16D8F849A48D559BDF94962FE0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Matsubara",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "A4DFFCBBF7EE29A1BE48A5A74C5C5620",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "2DE62E53D6443158237A7AA1E2530574",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "2F9AFFA1CFA04E7041A17E06EF95B86E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Iguaçu",
+   "code": "ECA7DAB3504D48034F767E9002663CED",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-01",
+   "mandante": "9 de Julho",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "39B896A79098CCF0FC1D717EAA3FC641",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Grêmio Maringá",
+   "placar": "5-1",
+   "visitante": "Matsubara",
+   "code": "8A8209DEA5B76258295AFDA0309BE3C0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Colorado",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "45895F8CB08DD36423DE073DBC6D3854",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-05",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "code": "0A426B65516AD5256DC8EEC9D4ABCC4A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Colorado",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "B86975072B02A61708A890366D030C2E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "6410070E3D9BCD2894011C0F174B9546",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Matsubara",
+   "placar": "1-2",
+   "visitante": "Grêmio Maringá",
+   "code": "888F5A21D321725BE01FDA2D4B1FDD3F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "9680250A82A7D5D105A69C6FE2D69103",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Iguaçu",
+   "code": "7092329A786704EEDECAB2030E13C1BF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Apucarana AC",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "03BF842529D0E29F7F5936FFD35F7F54",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Umuarama FC",
+   "placar": "4-2",
+   "visitante": "9 de Julho",
+   "code": "9459FF40E8466CAF051FA81A4C0D6EA6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "6F9C0678AE3542F2BFC8535D7B4E9010",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "DBC6F1CC3A8165E497176FCFF5968CD9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Colorado",
+   "placar": "4-0",
+   "visitante": "Palmeiras",
+   "code": "F2D1255EA28C933F066FEEA402997316",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-14",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "50C2CDEC124FBD40159C31F7297C1914",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "753A041C13175831842ECDAFA1091245",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "code": "41027425C26A4EC57EFEFB858E2BD0CF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Iguaçu",
+   "placar": "2-5",
+   "visitante": "Atlético",
+   "code": "160B0B88C5E7FA1D1E053DD3EC922A11",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "Pinheiros",
+   "code": "1433E48E5D747E86C70D1FBEDB16FD0F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-15",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Umuarama FC",
+   "code": "52AD9AF2B53BFD79207EEFA0BB762EDF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-15",
+   "mandante": "9 de Julho",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "2B4AA0AA141DFB989809AD0A2CBA49D1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "code": "9BC02BC6810362D516D2BC62A523C9F3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-19",
+   "mandante": "Londrina",
+   "placar": "0-2",
+   "visitante": "Colorado",
+   "code": "F0F567E96956FAE6F510DB28D7C4965B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-19",
+   "mandante": "Coritiba",
+   "placar": "1-2",
+   "visitante": "Matsubara",
+   "code": "37F023C3D8CED78AE40B7D0C92812C8F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "CF0BB5CA22A4EE485E86E65CF860810E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Colorado",
+   "code": "06B3F2E0BC69DC1923F10702059B4FD0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Palmeiras",
+   "placar": "3-1",
+   "visitante": "Coritiba",
+   "code": "7ED51476E65AF16223B1A24BD6FD7307",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Pinheiros",
+   "code": "8FA660837E2FFB4584CDAB018A156E8C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Iguaçu",
+   "placar": "-",
+   "visitante": "Rio Branco",
+   "code": "04DCE8E03F87D9E9045F0DC673A449EC",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-22",
+   "mandante": "União Bandeirante",
+   "placar": "4-2",
+   "visitante": "9 de Julho",
+   "code": "2B07C240D3425B5105210FC9790D6E55",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Apucarana AC",
+   "placar": "2-2",
+   "visitante": "Umuarama FC",
+   "code": "186290758E65986518D34C6E934C88C1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "0054E24F9B8B4CB2F60A93C27E206B7C",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "71D9204F9CE2F211AC4EB171B7D06179",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "FE3899F21E5D9E074D852865350C8E2E",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "D60AE9B3F2DF5E1132BCB481B174CACB",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "422035478D39D8B291C47891CE02A384",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-04",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "95D0648DA4B9939A66DDB7B795F8B3E0",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "BFC7B6E9F3420537ABACEE5071DD50FE",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "8836B5B47450B087241F60F73FD836AF",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Atlético",
+   "placar": "4-4",
+   "visitante": "Colorado",
+   "code": "B8AF9087366ECD665CBD885AE859E0FE",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-08",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "8B5DCF0937C3AA6C7A3ECF2FE65A2A02",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "3B390A177D70C6B327D448F9B568B056",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-12",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Apucarana AC",
+   "code": "7D02879BEFA3FC8FA0FD5D302C52C231",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "6E1AE8173C2AB357DD8AC1A4A755E463",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-19",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "CBDD6969A9B99DDA70F0B411FCF632C6",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-19",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "75E8F44CD3EE8FAD132D131D5AF8FAAF",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-19",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "A182ED46124FD6A4A6C88A1F8AEE3106",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-19",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "66C5D548D8EE70D4A4E2326834FB8C9B",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-26",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "961997FF81E2C106656EFCB64A5EBC2A",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-26",
+   "mandante": "Londrina",
+   "placar": "3-1",
+   "visitante": "Apucarana AC",
+   "code": "4B28EAB89ABF07EBE434715474145865",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-26",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "ABC643E4357388FAEB0D6A70F2E279D4",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-11-26",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "7155E6A836DBD3A70A2F349A3CE59354",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-12-02",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "C9952FBAD57343648B99C3B901B9B01A",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-12-03",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "FFDC351557866590EAECF7AA1054D2EB",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-12-03",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "BAEDE0CAC33E2B794D405A058214119A",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-12-03",
+   "mandante": "Atlético",
+   "placar": "4-1",
+   "visitante": "Pinheiros",
+   "code": "FE140335EE9BD8710145AC7849AC17F3",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1978-12-10",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "F4AC48E51E99B23114A3E29991CB01DE",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1978-12-14",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "93288B3DB5225BEFCABB9D118D2E848C",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1978-12-17",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "DDAEA2CD2FA82437201951F854242A51",
+   "nota": "[Pen 4-1]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DCD0C2731AF2DA6A724B504D578A7B08&lang=pt-br",
+ "temporada_fn": "1978",
+ "campeao_fn": "Coritiba",
+ "vice_fn": "Athletico",
+ "campeao": "Coritiba"
+}

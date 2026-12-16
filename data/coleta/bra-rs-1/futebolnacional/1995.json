@@ -1,0 +1,2949 @@
+{
+ "jogos_registrados": "326",
+ "jogos_com_resultado": "326",
+ "gols": "783",
+ "completude": "56.32",
+ "artilheiro": "Aílton (Ypiranga) 16 gols",
+ "observacoes": "Grêmio campeão e Internacional vice-campeão. Bagé e Lajeadense foram rebaixados",
+ "jogos": [
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-12",
+   "mandante": "Guarani(VA)",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "9AB268AD8F17053CE1D302D92D0F52A6",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-12",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "F747D75EA338486E078516260C7AAC17",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-13",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "C2B9C90948112E0041AF57E4748E111D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-17",
+   "mandante": "Grêmio",
+   "placar": "5-2",
+   "visitante": "Brasil(F)",
+   "code": "10AFC2F84CD357BE1D1264040F14A1BF",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-18",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Glória",
+   "code": "0AA6B3AAD99030FA9814366ED042D8B3",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-18",
+   "mandante": "São Luiz",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "23CC2266193182ED14F481CCC9B45974",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-18",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Veranópolis",
+   "code": "1654CB830E8D4F4073E63AC44AD98F17",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-18",
+   "mandante": "Brasil(F)",
+   "placar": "2-1",
+   "visitante": "Guarani(VA)",
+   "code": "3007E2F7338A46C02CEB0FC4BBF4935B",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-18",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Grêmio Santanense",
+   "code": "7DDAB069DBA062B8B050442E0B2BBAD8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-20",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "code": "5DB01D75267DA54865837DB95B5EA8ED",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Caxias",
+   "placar": "4-1",
+   "visitante": "Santa Cruz",
+   "code": "2B081E3DF232B0A712DB78CC364A0CA9",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "C6BE6634ED2C6389F7B20E54F60609F2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "F1C8F532799B1A8F02A91DA4DAE2D173",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Caxias",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "623FC738389F7A16490DBEAE84B40AA8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Brasil(F)",
+   "placar": "2-1",
+   "visitante": "São Luiz",
+   "code": "5EA947B9F29A233803B324A7E3E4E6B1",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Grêmio Santanense",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "6A51C5ADAB381032E6362E63A2D71449",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Veranópolis",
+   "placar": "0-1",
+   "visitante": "Glória",
+   "code": "0596F85E5ADFC82D56F9D77C9A89037B",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-08",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "29F634948AD5CDF7AE008EC3567200B3",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Veranópolis",
+   "code": "A302E0BE30A949E7192B53853347DCAF",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Glória",
+   "placar": "2-2",
+   "visitante": "Guarani(VA)",
+   "code": "856E291F8D6F68815FB26468620C1F3D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Juventude",
+   "placar": "4-4",
+   "visitante": "Brasil(F)",
+   "code": "B5E98B80D8207444527B85FB694FFAD2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "97A41D3B5BA35B7944142F832AE4D5F7",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Ypiranga",
+   "placar": "4-1",
+   "visitante": "Pelotas",
+   "code": "863839F5D9951D14F0B9CC9538CFB0A7",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "620D23E581D58A1AA3BCBD21996EB231",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Pelotas",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "94DA20A05BDF8DB329C88A91F28D5B8F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Guarani(VA)",
+   "placar": "1-0",
+   "visitante": "Veranópolis",
+   "code": "0FA5AC41809ED9EC130F34CDB1769D4F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Caxias",
+   "placar": "4-1",
+   "visitante": "Brasil",
+   "code": "628D5156B8137498D1EFA15775121295",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "São Luiz",
+   "placar": "2-0",
+   "visitante": "Grêmio Santanense",
+   "code": "CE312F98A7889C36D964DE43B31940E4",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Glória",
+   "placar": "0-1",
+   "visitante": "Brasil(F)",
+   "code": "6C3F31845D4F11CA6936B2398B17161E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "6353BFABF4A211710C5763CB97E44ADE",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Ypiranga",
+   "placar": "2-2",
+   "visitante": "Glória",
+   "code": "71C8D9D61405D070FFAA5BC5F24F1723",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-1",
+   "visitante": "Guarani(VA)",
+   "code": "83C7345C2C0C21E3DCC8D0ECEEDC0C2C",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Juventude",
+   "placar": "3-2",
+   "visitante": "Brasil",
+   "code": "84CD3656AE7B88689A4F214A6203E2D4",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Brasil(F)",
+   "placar": "3-1",
+   "visitante": "Caxias",
+   "code": "D21014FCEFCAB648C7E08E2158E2CE31",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "São Luiz",
+   "code": "292CFAC09EF7FB2FC4B7ED902DF14665",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Grêmio Santanense",
+   "code": "05C453EC42000E4FD08136141C489DD0",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Glória",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "7B580E9C077DF8AA31E49EC44A910B61",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Guarani(VA)",
+   "code": "E859F9F2ECE7BD5BCF1DD5454ED5EBEB",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "DC1542C2F5AFEDA2CFFBBD04074EB71F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Veranópolis",
+   "placar": "2-2",
+   "visitante": "Brasil(F)",
+   "code": "B8E5C7BC4C318D80C51AA2FAA4E91D35",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Brasil",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "33DB915E266B1086D94BD65C581CAB7D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "São Luiz",
+   "code": "A3A4FC96A8D6770ABE3E68B0FE6940CE",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-29",
+   "mandante": "Brasil(F)",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "code": "DE5332137999E1D5324835093932DE4D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-29",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-0",
+   "visitante": "Glória",
+   "code": "E592F45B811AD2431EA6FFE1827C5595",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-29",
+   "mandante": "São Luiz",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "6AD220A0D6AF450A3B662E7C23BD6BB1",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-29",
+   "mandante": "Juventude",
+   "placar": "2-2",
+   "visitante": "Ypiranga",
+   "code": "570D306459CE64BDB32FD947D0C503B5",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-29",
+   "mandante": "Guarani(VA)",
+   "placar": "4-2",
+   "visitante": "Pelotas",
+   "code": "F23D851E54F4499B6D9CF6C25C203773",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-03-29",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Veranópolis",
+   "code": "E203B62DAB24CD0AD4A460644E07A42E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "155B1335E07EE661E8815B8E52C9ED32",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "São Luiz",
+   "placar": "1-0",
+   "visitante": "Guarani(VA)",
+   "code": "AC6ACED0066C44BE9F5C5A81D21D72AC",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "BB4BACEA66A5E7972BF0E0D2A6CEE8B2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Veranópolis",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "9204F7F6683B440A4997DF0EC2301DBE",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Pelotas",
+   "placar": "4-3",
+   "visitante": "Brasil(F)",
+   "code": "8D60F4E722E6165A354198D6C8F74A71",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Glória",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "4F704C283995E7F54528991B0097E748",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Santa Cruz",
+   "placar": "3-2",
+   "visitante": "Grêmio Santanense",
+   "code": "BF47ACAE1577F66F3511E530FD42ED78",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-05",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Glória",
+   "code": "17ADB1EF39FEFFFC9A5E63A87021172B",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-05",
+   "mandante": "Grêmio",
+   "placar": "7-0",
+   "visitante": "Grêmio Santanense",
+   "code": "886021F1C4E2F34A7303D35EB397C5A7",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-05",
+   "mandante": "Ypiranga",
+   "placar": "3-0",
+   "visitante": "São Luiz",
+   "code": "3A10AB550E5F8712D3E756813E6B7FB2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-05",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "C35BE6E3F3632B38616ECB1E840C5E81",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-05",
+   "mandante": "Guarani(VA)",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "FF9E96BF0038F55536F4AADBBBAD506D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-05",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Veranópolis",
+   "code": "170A2FF5FC48E41F6708DD899DBF4A44",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-05",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Brasil(F)",
+   "code": "B7F42D0F5B8A10E382D8E67558674217",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-08",
+   "mandante": "São Luiz",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "8388D5CFC4670968FCA1B3960AE76194",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Juventude",
+   "placar": "4-0",
+   "visitante": "Glória",
+   "code": "1A21991535E8D28C8CCE866D0F810BD1",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "6E2A4A136DCF48D26212FD560CB5AB50",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Brasil(F)",
+   "placar": "2-2",
+   "visitante": "Grêmio Santanense",
+   "code": "B07129E5A69AB363AAD891A5EEA5EEF4",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Veranópolis",
+   "placar": "2-2",
+   "visitante": "Santa Cruz",
+   "code": "AD768C7DBEA30213E37F868CDB1B40B7",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Guarani(VA)",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "B3D0FC3D00B358C7EF26CB6FFB183CAE",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-12",
+   "mandante": "Veranópolis",
+   "placar": "1-0",
+   "visitante": "São Luiz",
+   "code": "71DC80B4B4313D569ED8B7DD1AFEC641",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-13",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Guarani(VA)",
+   "code": "EA50F8E131B655CCC5DA8B6007BAA7C0",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-13",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "0201D626E3F7F82A286C51114E154EE4",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-13",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Brasil(F)",
+   "code": "882869A9226A1CE3F5262495AB135638",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-15",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "028A98723BE20E3620E0415DB3FC088B",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Glória",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "code": "B78C61A0B85974EEA0CD7E515CE931DA",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "São Luiz",
+   "code": "011C8EB49C780AA304656E9673D8361A",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Veranópolis",
+   "placar": "2-1",
+   "visitante": "Grêmio Santanense",
+   "code": "98E3A7E4040F10E72CA180156F02122E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "E9D5CDA03E7BCEC7513C1AA91E77755D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "São Luiz",
+   "placar": "2-1",
+   "visitante": "Glória",
+   "code": "C5F30650D1CE3EE1A4CD4D454235D09E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "98FCDCD4125B4E122F4D26513E2DEA26",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Brasil(F)",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "D0F1FD9DD5F580A2ABCDEB0619D28ADA",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Veranópolis",
+   "code": "FCF18227DCAC87EBF66F6080E61B341F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Guarani(VA)",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "05F39966284EB7C95C320C8544010EF2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-21",
+   "mandante": "Veranópolis",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "0CBA11AE020A94A5D14E298EDAFA99B9",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-22",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "1958654AD4970CFC7C2CEAC2DBAA86D8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "09C9D9B1FDF7C232458813E6F3A83770",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Guarani(VA)",
+   "code": "879B21330B5A4966D66BE81D2EB3D489",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Glória",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "1D174D0E15B6C9EED13313F9AD25117C",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Ypiranga",
+   "placar": "3-0",
+   "visitante": "Grêmio Santanense",
+   "code": "5A43D596F743FB4DF89E8F8589DFF258",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-24",
+   "mandante": "São Luiz",
+   "placar": "0-0",
+   "visitante": "Veranópolis",
+   "code": "9D1F5BABCE5DD6458335D9D11943BC46",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-27",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "BE0FC0C24A4C0357A932AC7179B9D209",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-28",
+   "mandante": "Grêmio",
+   "placar": "4-3",
+   "visitante": "Santa Cruz",
+   "code": "A93C78F676518B726F7FA5C6246C8FC2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-28",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Glória",
+   "code": "0B1A7E5CF849F0D4D19881AEB81F1493",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Glória",
+   "placar": "4-0",
+   "visitante": "Santa Cruz",
+   "code": "1287EE6C71F20390E30C3AB77B494936",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "São Luiz",
+   "code": "3FA781A96F100245F3BC964BD687888A",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Veranópolis",
+   "placar": "3-0",
+   "visitante": "Ypiranga",
+   "code": "949F82A87BA5147577FCDFA6F73ED0A4",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Guarani(VA)",
+   "placar": "5-1",
+   "visitante": "Brasil(F)",
+   "code": "15F0EDCA0D471856B0D04AF2FB94130A",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "9027800CDE328D62B9D1398C435013A3",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Juventude",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "0AC7BB526529E8AA06326A79FAC7E43C",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "Guarani(VA)",
+   "code": "B02340DCF544107C465F6244AFEF4F82",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Ypiranga",
+   "placar": "5-1",
+   "visitante": "Santa Cruz",
+   "code": "BD3E2E7711F3975E829A847EE7902194",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Pelotas",
+   "placar": "1-4",
+   "visitante": "Caxias",
+   "code": "F5B3E4782F84594D62DF597A3465552A",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "São Luiz",
+   "placar": "1-1",
+   "visitante": "Brasil(F)",
+   "code": "FF2ECFD09BC0394723CF54B0922B8D8D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Glória",
+   "placar": "3-0",
+   "visitante": "Veranópolis",
+   "code": "26A09EC1A4BA102220E98544C7F8D3E2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-04",
+   "mandante": "Juventude",
+   "placar": "5-0",
+   "visitante": "Grêmio Santanense",
+   "code": "86840E311F96DB46C6633BBC57C709A2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-09",
+   "mandante": "Grêmio",
+   "placar": "4-3",
+   "visitante": "Ypiranga",
+   "code": "D72107AA8F4EE472327C928D739DC85E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-10",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "81B2E44631C47C6C5679C0FF4DDFF762",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-10",
+   "mandante": "Veranópolis",
+   "placar": "0-0",
+   "visitante": "Guarani(VA)",
+   "code": "B63B62CCAF94EA7F2ECA94250A3565CE",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-10",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "04202510EF6C969FCB90FEB3DB7D2CC9",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-10",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "86CA86803013F6D141CE694D2E61D09D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-10",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-1",
+   "visitante": "São Luiz",
+   "code": "46046D011E3752A28F116CAFC1E51A72",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-13",
+   "mandante": "Santa Cruz",
+   "placar": "1-4",
+   "visitante": "Internacional",
+   "code": "3BF11E0AB5FDC616E33891BA5E61B648",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Grêmio",
+   "code": "82B60C64A1356787BE818529929B4D9D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Glória",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "code": "ED5086EA23CC6547D06CA2F6D11C6CE7",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Guarani(VA)",
+   "placar": "2-0",
+   "visitante": "Grêmio Santanense",
+   "code": "6A8752150646A9FCD05B356C92815202",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Brasil",
+   "placar": "1-2",
+   "visitante": "Juventude",
+   "code": "57333357ED5EC774EB578A8982C7065C",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Brasil(F)",
+   "placar": "2-2",
+   "visitante": "Veranópolis",
+   "code": "623AC8914ECBABC0A5297F26509AD755",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-14",
+   "mandante": "São Luiz",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "E54EF6B0E4E104BDC385B877BDE550CE",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "5BFFF8C970D828A9271FA6DE3698F4DC",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "ACF68227B5EF3AEFD0FC7F596840CA2C",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Grêmio Santanense",
+   "code": "46C4F602E554822704598EF4F5C89940",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Brasil(F)",
+   "placar": "0-0",
+   "visitante": "Glória",
+   "code": "FA51B003A6E8551390B6FC18A84BA88A",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Guarani(VA)",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "34C7080F16C2F5AD52576C6FAE858919",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "São Luiz",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "440293D3BD3E9C5C4D09B1AE61FA079E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-20",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "DE7CDC4254DEDC5B7140FE947671563C",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-20",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Glória",
+   "code": "0FE9031C9EB9B128DB52A368867D23E9",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-21",
+   "mandante": "Guarani(VA)",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "5F230B077EAB78875690544062F0A9E7",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-21",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "E991A71EA3FB7FF3B2D3796ECBEAC3B0",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-21",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "1A59D1685F96876D71BCF43EBE785B36",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-21",
+   "mandante": "São Luiz",
+   "placar": "4-1",
+   "visitante": "Santa Cruz",
+   "code": "988167D5C56B1EBCD1D7F9A401790C21",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-24",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Brasil(F)",
+   "code": "C04A1F65629C31FA9ED1E04069351CD9",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-24",
+   "mandante": "Glória",
+   "placar": "4-1",
+   "visitante": "Grêmio Santanense",
+   "code": "CCC186C13590B033B6B7C77A3A0898EA",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-24",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "E90C47714C86FF52C955B6C45AC76853",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-24",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Guarani(VA)",
+   "code": "09D171AA282467B67439C12836D40F03",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-25",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "São Luiz",
+   "code": "BE0C1A5D2ACB85014FFC3B65F0199287",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-27",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "9DDD36DAC5A416FC7785F0A31027B9D9",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Guarani(VA)",
+   "placar": "0-2",
+   "visitante": "São Luiz",
+   "code": "60A8AC0D239C6C2C0FC68482DBC13190",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "code": "C0FFBA3105054E4542E52FD10F823327",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Veranópolis",
+   "code": "0C335505EAD4479EDDFD648CCD3EEB9D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Brasil(F)",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "7FCEF50FAFACA13B8424D209DB3195F0",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Grêmio Santanense",
+   "placar": "4-0",
+   "visitante": "Santa Cruz",
+   "code": "3998D28A7C16C3BA2396F6FEC55079B4",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-31",
+   "mandante": "Juventude",
+   "placar": "4-0",
+   "visitante": "Pelotas",
+   "code": "E12A3A0B72970024410E622692501747",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-31",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Guarani(VA)",
+   "code": "F818912CF409388DB7D1F86879140533",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-05-31",
+   "mandante": "Veranópolis",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "A720B0653FB23481DB451C21DA8C8EF2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-01",
+   "mandante": "Glória",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "FE262982AC80CB2B57C405454A933257",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-01",
+   "mandante": "Brasil(F)",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "7BE43E69E9410DCC14B7103B49B029E2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-03",
+   "mandante": "Pelotas",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "7A6920A67A4229353CAF3889AC5507A6",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "São Luiz",
+   "code": "DF3BCDCFA71750628F814A8435885979",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Glória",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "1885C2111BDD8CB1B2FEE2DF92DB7641",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Ypiranga",
+   "placar": "2-2",
+   "visitante": "Brasil",
+   "code": "78E7309E65DD050BD31CD05C07F00583",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Grêmio Santanense",
+   "placar": "0-0",
+   "visitante": "Brasil(F)",
+   "code": "9659F35B73623491AE752368EE51248D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Veranópolis",
+   "code": "BCE9A393312BD816AF923B3500659D41",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Caxias",
+   "placar": "3-1",
+   "visitante": "Guarani(VA)",
+   "code": "6EEC9A7366D32598C7371F8A4FC13E37",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-05",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "7CF30699CEA48F779BE2FC517EDCAAB6",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-07",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Glória",
+   "code": "92BDF2127D6221DA657C8024EC442AA0",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-07",
+   "mandante": "São Luiz",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "code": "FDE019721A6E6FA7A5EA90DCF98D1FD6",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-08",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Veranópolis",
+   "code": "549D370C194764F20D89996706E8F040",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-08",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Brasil(F)",
+   "code": "5150555C14359A7CCC41231A5F0E89B1",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-10",
+   "mandante": "Guarani(VA)",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "8261462C7DCEBB370AF333660AE88B94",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Ypiranga",
+   "code": "2D0185F33CB2A9DD0A661D0619A760E6",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-11",
+   "mandante": "São Luiz",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "FFDBAEBDE2A14C7885193792D955FBF1",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Brasil(F)",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "68C13026547F000C6CA699C6739F4144",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-0",
+   "visitante": "Veranópolis",
+   "code": "6A614762FACF03DEC9C64A999971B3E9",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Pelotas",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "F5C5FF1E3227C2D6BBBF54EC8579D120",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Glória",
+   "code": "A9088368C678E3C9CA56E17862C974C5",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-15",
+   "mandante": "Veranópolis",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "A0DE462F7D5747459231B067A8F6320C",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-15",
+   "mandante": "Guarani(VA)",
+   "placar": "2-2",
+   "visitante": "Glória",
+   "code": "15254C057A441A90C9C49C9B092233D6",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-16",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "São Luiz",
+   "code": "0D72FDA92D9F9513E48911AF2DD5148B",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-17",
+   "mandante": "Juventude",
+   "placar": "5-1",
+   "visitante": "Internacional",
+   "code": "916E06365553DA98FC71EDC3D599327A",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-18",
+   "mandante": "Veranópolis",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "ABF58621FFE3CC574CCC7D0CDE9C2156",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-18",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Brasil(F)",
+   "code": "A1D2C9BE853D755FE5AAE3FECF25FF30",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-18",
+   "mandante": "Grêmio Santanense",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "3A27A6510F44E1CE4A83E3B8FF3AACE8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-22",
+   "mandante": "Brasil",
+   "placar": "2-2",
+   "visitante": "Grêmio Santanense",
+   "code": "6FBE01950B2FC91D58F1583973D835CB",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-23",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "C5C9C40B18E3418F7C0066A53B5A9B34",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-24",
+   "mandante": "Brasil(F)",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "3FDE83C5B3063D28FB9EA8C60F523058",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-24",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Caxias",
+   "code": "E5232EDF70D5FE6830AE9647CD0D47CE",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-24",
+   "mandante": "Glória",
+   "placar": "2-1",
+   "visitante": "São Luiz",
+   "code": "6BE2CA1BF7FC6307E519679FC0668090",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-25",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "A64F29FB843B54393554612221A5BF33",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-25",
+   "mandante": "Veranópolis",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "5332042E17603E867C3D66033A7391D3",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-25",
+   "mandante": "Santa Cruz",
+   "placar": "1-6",
+   "visitante": "Guarani(VA)",
+   "code": "474C5FF3C029C1FA7A598D52BA650A00",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-26",
+   "mandante": "Grêmio",
+   "placar": "2-2",
+   "visitante": "Juventude",
+   "code": "E198AB7F0162270FC3A663ED08291F8E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-28",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "code": "4446BDE5E814CA69117D60906C9D6DB9",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase",
+   "data": "1995-06-30",
+   "mandante": "Brasil(F)",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "002A7A527F10A6CD4BCC3592326B4BE2",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-02-19",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Lajeadense",
+   "code": "AD31A3FD80E09A0DCB1E40752B53FBF6",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-02-19",
+   "mandante": "Guarany(CA)",
+   "placar": "2-2",
+   "visitante": "Aimoré",
+   "code": "3D73FBDA74B29C599F5581F2BE5CF05E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-02-19",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "7589B1760C11DDFF0E2DDD5FE9F0A2E8",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-02-19",
+   "mandante": "Passo Fundo",
+   "placar": "1-0",
+   "visitante": "Guarany(G)",
+   "code": "75AA49C6B5470F1DFB02DC1708A09C55",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-02-20",
+   "mandante": "15 de Novembro",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "26567E4AAADD19AE1806474D88B78736",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Lajeadense",
+   "placar": "2-1",
+   "visitante": "Guarany(CA)",
+   "code": "9D3DFD7E1565343CA6E0DC71F30F25C3",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Aimoré",
+   "placar": "3-6",
+   "visitante": "15 de Novembro",
+   "code": "2075F86C9E1E28A124DD8FEDA4C0B16D",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Internacional(SM)",
+   "code": "FEBCDBE6D3619BFB1D0363F4C5F9F751",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Passo Fundo",
+   "code": "447E91EF10DCD028CD9489BC81E41588",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Guarany(G)",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "7A6FE180D42F15FAAC5E1DC09EE8D00A",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Lajeadense",
+   "code": "6B69B8FB960327D324F1CDE8E95DCF5B",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Passo Fundo",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "CC0E2ACA835F13A7A4722251E6B28E00",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "15 de Novembro",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "003EF013F867D95235583320247FF2C6",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Guarany(CA)",
+   "placar": "1-0",
+   "visitante": "Guarany(G)",
+   "code": "8CD2FF7253EDA08A91B8D1942BD4AF23",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "99A2029CD7F084990BFB00582B6A6217",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-08",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "15 de Novembro",
+   "code": "8375596B5D0E97D231312070455E9365",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-08",
+   "mandante": "Internacional(SM)",
+   "placar": "3-0",
+   "visitante": "Passo Fundo",
+   "code": "46B12AB0304FA078656127E68173A4FE",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-08",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "7D35493E3F2CAF7A69DF4D4E0DFA7920",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-08",
+   "mandante": "Guarany(G)",
+   "placar": "1-2",
+   "visitante": "Aimoré",
+   "code": "F9E3CEF63FEA749A4BDE89C0F6208097",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-08",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Guarany(CA)",
+   "code": "C795D7D8DD4DB670D94D82DDF7550775",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-11",
+   "mandante": "Passo Fundo",
+   "placar": "3-1",
+   "visitante": "15 de Novembro",
+   "code": "60FCB8318D9FF02C229309CA1DE3F35C",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Guarany(G)",
+   "placar": "1-0",
+   "visitante": "Lajeadense",
+   "code": "3C19265F725B0294569F669AA47A1938",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "33F2E3EE98841863969FC7292CFB76CA",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Bagé",
+   "placar": "2-2",
+   "visitante": "Internacional(SM)",
+   "code": "11CA6F956CEE94A5A683CFBC9B3F9948",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Guarany(CA)",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "4816C7AD2E5E6DE0DF122ED2AAFDDF8F",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "42ED2B670A07A9B346D2B22F032EAE4B",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "15 de Novembro",
+   "placar": "1-1",
+   "visitante": "Guarany(G)",
+   "code": "71F2C924C64E79323B10548F0E6526C2",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Internacional(SM)",
+   "placar": "0-2",
+   "visitante": "Guarany(CA)",
+   "code": "4BD297E84F303AFF08902ABE992B3CDB",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Lajeadense",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "10523C1ECB297F2700972F7B567338D2",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Bagé",
+   "placar": "1-3",
+   "visitante": "Passo Fundo",
+   "code": "BC1D289EA23757C458DB2B70D47DC70B",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Lajeadense",
+   "code": "C6C45312B00A014209702976DE7A36B4",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "Passo Fundo",
+   "placar": "0-1",
+   "visitante": "Guarany(CA)",
+   "code": "4DA02E20FA906DAF735F9FE83B97F588",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Guarany(G)",
+   "code": "560BFE1DB7A976CF1C96132165AB0396",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "15 de Novembro",
+   "placar": "1-1",
+   "visitante": "Bagé",
+   "code": "60800FBFD641E79B15CCD65FC6DC81A6",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "CCBFB058A58A5BE0D2F2134A105B4A78",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Guarany(G)",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "F4D2EB04107B482355964EBFADD8D0D3",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "15 de Novembro",
+   "code": "FCED3631D54336B097C36E0B20CAE92A",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Guarany(CA)",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "26320544C4801B124DFD35FC2407804B",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Aimoré",
+   "placar": "2-2",
+   "visitante": "Passo Fundo",
+   "code": "5F1820145399D7AF116C798E66AD65CB",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "B2FE4E5886D46980F2CA816800A48BA2",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "8A2993ED3DE0038FB33AC254059F9FD5",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "15 de Novembro",
+   "placar": "1-0",
+   "visitante": "Guarany(CA)",
+   "code": "48CBC038A83FC18AE19F2C4107E57398",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Bagé",
+   "placar": "2-2",
+   "visitante": "Aimoré",
+   "code": "22579AA9C418F352A05FCD05084E5D19",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Guarany(G)",
+   "code": "158D3903FEECEFEC751A2200EC39503A",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Passo Fundo",
+   "placar": "2-0",
+   "visitante": "Lajeadense",
+   "code": "B0567C6E5F870402DAB41971E4BBB875",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "Guarany(CA)",
+   "code": "A462D8AC07700EF4DEE1A7521723B735",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "3586265986ADBBC59F6643F8993702C5",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Guarany(G)",
+   "placar": "4-2",
+   "visitante": "Passo Fundo",
+   "code": "F06E2866CC8B454EA27384EA9A72315F",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Esportivo",
+   "placar": "4-2",
+   "visitante": "15 de Novembro",
+   "code": "AB15E7BDF38C628C0A7784F0067F6EA0",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-10",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "1B5D6D5FDFC39190C493B842593FC3F9",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-14",
+   "mandante": "15 de Novembro",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "5A81E54E14B1235D612A2664B4592B41",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-15",
+   "mandante": "Guarany(CA)",
+   "placar": "1-2",
+   "visitante": "Lajeadense",
+   "code": "FBFB7141E1D9E1F99B02895367A8CBDB",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-15",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "038A0B32D1F493E67F4EBDA644740570",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-15",
+   "mandante": "Passo Fundo",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "7536FF6F99BAED097AE35152DBB7A1F1",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-15",
+   "mandante": "Bagé",
+   "placar": "0-4",
+   "visitante": "Guarany(G)",
+   "code": "7D2DBBF01415E4B52258B872B299A80C",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Lajeadense",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "2BE41BA953E967ACBE2AF2A61584BBAF",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Passo Fundo",
+   "code": "5EB2BDCBBAE3B173107794576FE343B8",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "15 de Novembro",
+   "code": "B08229E526E02281B08462A7148AD1EB",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Guarany(G)",
+   "placar": "1-0",
+   "visitante": "Guarany(CA)",
+   "code": "F29BA1704BC92F872C28FB159FD99A91",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "DAFDA920ADAEC5857767DFC8B5A42393",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "15 de Novembro",
+   "placar": "3-2",
+   "visitante": "Lajeadense",
+   "code": "C3F49F11C1955C7FE3DA08A88752112D",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Passo Fundo",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "38ABF4B1F31738AB7A2F0006D1E64A32",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Guarany(G)",
+   "code": "D62D61D3557A620EAF86EE3709F13934",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Guarany(CA)",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "6B49FD008056A8B461CDC9DB1D1E91D9",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "953B6DDCB5E877BA8137F4D21C030B3A",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-29",
+   "mandante": "15 de Novembro",
+   "placar": "1-2",
+   "visitante": "Passo Fundo",
+   "code": "5960420BB281EBC2D190C282464B7F5E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Lajeadense",
+   "placar": "1-1",
+   "visitante": "Guarany(G)",
+   "code": "54E58AEC5D37D92C8D2F844FABA095C7",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Atlético",
+   "placar": "0-2",
+   "visitante": "Aimoré",
+   "code": "ED48B8B2F79C2C5AB4E0B67E567093C3",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "0CAE525B3D73F52673D3510656B3D13E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Guarany(CA)",
+   "code": "5C127CF6F25E309138BB7C40EEE13E05",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "A2B1E6EAF54BC5081473A42AC8F88C3E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Guarany(G)",
+   "placar": "4-1",
+   "visitante": "15 de Novembro",
+   "code": "071E48E34F78E7DF26459B784E59DF84",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Guarany(CA)",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "378B871B4C462646D5F1AD49362E0987",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Lajeadense",
+   "code": "D40B27A752CE467481D5977D697FEA48",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Passo Fundo",
+   "placar": "6-1",
+   "visitante": "Bagé",
+   "code": "BAE80C0196B658DE9AF6595E74C9606A",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-10",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Guarany(G)",
+   "code": "2FD17B82B20E2E43FF9779CD0776521E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-10",
+   "mandante": "15 de Novembro",
+   "placar": "3-0",
+   "visitante": "Atlético",
+   "code": "557F803D63A490C02D5ACFD4CDFCE5F8",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-10",
+   "mandante": "Bagé",
+   "placar": "3-1",
+   "visitante": "Guarany(CA)",
+   "code": "29CB73209A84F371339F727A807BD3D7",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-10",
+   "mandante": "Passo Fundo",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "06CA28BA14BB211D2382AA09BDD0D444",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-10",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Lajeadense",
+   "code": "BA10202AD0AD3C409EC2CFCD1A250280",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-13",
+   "mandante": "Lajeadense",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "6ECAC3E2DA00ABE6CB76E97F6B8B0263",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Guarany(G)",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "FDB930E4D3DA1B15B988503080E1A1BF",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Bagé",
+   "placar": "1-2",
+   "visitante": "15 de Novembro",
+   "code": "4B0DD4D3E8C65BF2D9D201F6D37058F8",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "FAB58AC47984E0FC5D4783EF3BA9197B",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Guarany(CA)",
+   "placar": "1-1",
+   "visitante": "Passo Fundo",
+   "code": "16F6A966939EFBE319177FB9A77ACF49",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "055D2CFD5DB1AFF790164AEC0984532D",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Guarany(CA)",
+   "placar": "1-2",
+   "visitante": "15 de Novembro",
+   "code": "DEC59656A2BB6A8AA69705EF53E7B348",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Bagé",
+   "code": "92A0B775F12E89C6CF74854AF29924FF",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Lajeadense",
+   "placar": "1-2",
+   "visitante": "Passo Fundo",
+   "code": "3D8CC66EB09036FDC34F882773E88106",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Guarany(G)",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "AD63F470C628C584A9A12A81F3EDA842",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-05-21",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "4A34B67F6979CBC22EE8E726A503213A",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-05-21",
+   "mandante": "Guarany(G)",
+   "placar": "0-0",
+   "visitante": "Passo Fundo",
+   "code": "122E51D628D683443D5D1F9054EB0983",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "15 de Novembro",
+   "code": "8EB50377B955CFC200EBA7CE1B45DC41",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Passo Fundo",
+   "placar": "0-4",
+   "visitante": "Atlético",
+   "code": "0072A109FAE2777ABA4E79C1CA4F3D48",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-06-04",
+   "mandante": "15 de Novembro",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "B47181232CB524D67D31FC40315E6482",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Guarany(G)",
+   "code": "9D375DC61238F1E64A0090CEB01ACE78",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Esportivo",
+   "placar": "4-0",
+   "visitante": "15 de Novembro",
+   "code": "D9BBAFB38DD9D8C29D01D0A3310B0103",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Guarany(G)",
+   "placar": "3-2",
+   "visitante": "Atlético",
+   "code": "019678DF06BE12757DAA9406E4E3EDDA",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-06-15",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Passo Fundo",
+   "code": "58E850BEBFD489FD7034022E3C734B42",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-06-18",
+   "mandante": "15 de Novembro",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "23BD7175E3B542CE10FE3A0A2C0755A8",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-06-18",
+   "mandante": "Passo Fundo",
+   "placar": "2-2",
+   "visitante": "Guarany(G)",
+   "code": "238FAC2DC4C3C625E459421D35318A1B",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1995-06-28",
+   "mandante": "Internacional(SM)",
+   "placar": "0-2",
+   "visitante": "Esportivo",
+   "code": "A150E9F0EC5EFAD49A980D7CCEE775A7",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-05-21",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Lajeadense",
+   "code": "8BCEA51289F33D13BA8030099AF15C06",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-05-21",
+   "mandante": "Guarany(CA)",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "6FDB6B27762B03D06A74D65327FB6122",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-05-28",
+   "mandante": "Lajeadense",
+   "placar": "2-2",
+   "visitante": "Guarany(CA)",
+   "code": "19426DE6698CB0C9F0CCA77BD1C11E0A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-05-28",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Bagé",
+   "code": "23E65112A515C4BEFEB7146BF3F0A764",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-06-04",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Lajeadense",
+   "code": "2EF3E5462A68DFB9F60320ADCA7DBB9A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-06-04",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Guarany(CA)",
+   "code": "0AC30FE6DC4C3EF2F4EB4BEE8DCA4912",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-06-11",
+   "mandante": "Guarany(CA)",
+   "placar": "2-1",
+   "visitante": "Bagé",
+   "code": "70BF68C6DE5EED4B86C81FEC22CA0441",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-06-11",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "FD06EFB7DD5F7D9F1D8D79073387A469",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-06-15",
+   "mandante": "Guarany(CA)",
+   "placar": "2-0",
+   "visitante": "Lajeadense",
+   "code": "94A114C38D7E1F4E8A32481D043CC820",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-06-15",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "F8C25B016AD74BE75DF1446E2BAD8FA0",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-06-18",
+   "mandante": "Lajeadense",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "2A458461A81E6E7DDE737EACFDE4A6B1",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1995-06-18",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Guarany(CA)",
+   "code": "53A5558BDDAACCD8E6A6DA71B4042365",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-01",
+   "mandante": "Esportivo",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "395B3F23DABE2E7BB33C9B583B8184F3",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-01",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "FDB49E39D716C8243CBA56E73C54D224",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-01",
+   "mandante": "Grêmio",
+   "placar": "6-1",
+   "visitante": "Atlético",
+   "code": "360D73D9D491701CEEB2FFBCC9669B66",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-01",
+   "mandante": "Brasil(F)",
+   "placar": "2-0",
+   "visitante": "São Luiz",
+   "code": "70BE5EBB0B4B6780DE8C0837B8965B3F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-05",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "code": "C2A3A90E330E76516B798849FD3086D4",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-05",
+   "mandante": "Juventude",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "769EEC71FB94EDDB0B7E4A65D8573C2A",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-05",
+   "mandante": "São Luiz",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "CCCB6D356106734514BAB87D0DF6CFF3",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-05",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Brasil(F)",
+   "code": "E0D8256F4DA8A01CE685CA6523FED26F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-08",
+   "mandante": "Brasil(F)",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "0E16827B2CE74118A3032FD9CD5A5EED",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-09",
+   "mandante": "Internacional",
+   "placar": "0-2",
+   "visitante": "Juventude",
+   "code": "590DEB0122130CA171E6D3911EFFDB7C",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-09",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "CDC5AE17AE1D9589311BA80995CF06CA",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-09",
+   "mandante": "São Luiz",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "334C2B50A840075A1ED293AC63BF012F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-12",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "D0D21279CCFF2468DFFAC9B5BA636612",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-12",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "30E1C1E9445022CE3429B714B324E024",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-12",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Brasil(F)",
+   "code": "23A2835A7737EA04E9B20A080147554F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-12",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "São Luiz",
+   "code": "C26170292256B7C0E7D89B2906C016F7",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-15",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "CBADF8EE42D08C3181C3AE14C7DC4C2A",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-16",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Esportivo",
+   "code": "B945968AE1384EBCF11DD0B22938A6D8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-16",
+   "mandante": "Juventude",
+   "placar": "3-2",
+   "visitante": "Ypiranga",
+   "code": "213EE1C06441F1F4242664A54383316D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-16",
+   "mandante": "São Luiz",
+   "placar": "1-0",
+   "visitante": "Brasil(F)",
+   "code": "E6EAA22682A38D6004F2424836702299",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-19",
+   "mandante": "Grêmio",
+   "placar": "3-3",
+   "visitante": "São Luiz",
+   "code": "6AB8BABAD92D65282A4F86FCA65562BD",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-21",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "3C2FB0A2B754E034A315AC0ED293F3FB",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-21",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "ECDCA48082F11C0F001DCAB77A3A3C75",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1995-07-21",
+   "mandante": "Brasil(F)",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "2256E5A07047A3B64499C2608332ED02",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1995-07-22",
+   "mandante": "São Luiz",
+   "placar": "1-5",
+   "visitante": "Internacional",
+   "code": "5C092BF8FF6386045D140A83A6C0E9C0",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1995-07-22",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "28C0EA68E1EA36B302552C07AABE4619",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1995-07-29",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "2AA8A797DED18B14F1FDBE4BF4039EF5",
+   "nota": "[Pen 2-0]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1995-07-30",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "São Luiz",
+   "code": "8214A88CCF2AFB720B167FFD234DBBA9",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1995-08-06",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "369E52E86A71675EE4A17FD4A33FBBC4",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1995-08-13",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "2D178B24DACA3C4BAF828882A14110CA",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=736613C84C83AC20798B285F9CA29BC8&lang=pt-br",
+ "temporada_fn": "1995",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Internacional",
+ "campeao": "Grêmio"
+}

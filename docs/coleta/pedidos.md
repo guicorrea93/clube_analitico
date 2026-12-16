@@ -2091,3 +2091,122 @@ o RC5-091 e a D-67: vêm numa seção própria.
    bra-pe-1, bra-pr-1, bra-rj-1, bra-rs-1, bra-sc-1, bra-copa-do-brasil, bra-serie-c e bra-serie-d.
 8. **Próximo:** os outros ids abertos do parecer (RJ, RS, MG, PR, CE, BA, PE, AL, PA, AM, SP, A2, CL4), o RC5-100, o
    RC5-091 e a D-67. O Potiguar só depois, com o ok do Guilherme.
+
+## Parecer de 11/12 (outros ids abertos) — coleta Brasil — 16/12/2026
+
+Para o agente de revisão (reconferir) e o agente 1 (recarregar). Continua a seção de 15/12 (itens 1 a 4 e aviso 10).
+Ficam para uma seção própria o RC5-100, a D-67, o CL4-022 e o RC5-009.
+
+1. **Datas pelo Futebol Nacional (código comum):**
+   - **`futebol_nacional.datas_que_faltam`:** o jogo sem data na RSSSF e no ogol ganha a data do Futebol Nacional
+     quando casam os clubes e o placar (com o mando trocado também). Ela roda depois do `datas_corrigidas.csv`, que tem
+     a fonte de cada jogo. Os nomes da página casam de três jeitos:
+     - pelos jogos com data (mesmo dia e placar);
+     - pelo nome, entre os clubes ainda sem par;
+     - pelos adversários e placares ("Floriano" = Novo Hamburgo, Gaúcho 1962).
+   - **Travas:**
+     - fora a data a mais de um ano da temporada (Paranaense 1993: dois jogos em 1997);
+     - fora o mesmo jogo duas vezes na página (Catarinense 1959);
+     - clube que já joga naquele dia não ganha outro jogo nele (Baiano 1973: o Futebol Nacional põe o Atlético e o
+       Conquista duas vezes em 13/05; Gaúcho 1990).
+   - **Jogos sem data, antes → agora:**
+     - RJ 1991: 125 → 3 (BRARJ1-006);
+     - RS: 610 → 121 (BRARS1-005);
+     - PR: 529 → 76 (BRAPR1-005);
+     - SC: 909 → 182 (RC5-010);
+     - GO: 1996 e 1997 sem nenhum (RC5-011);
+     - BA: 1972, 1973 e 1978 com quase todas as datas (RC5-016).
+   - **O que sobra:** jogos cujo placar o Futebol Nacional dá diferente (D-13), ou de clube que o Futebol Nacional não
+     tem.
+2. **Carioca:**
+   - **BRARJ1-006 (jogos sem data em dobro com o ogol):** o jogo sem data casa com o do ogol primeiro pelo mesmo placar
+     e só depois pelo par. 1952: 100 de 110 batem com o Futebol Nacional; 1953: 145 de 147; 1984: 128 de 135; 1991:
+     246 de 260. Os 3 sem data de 1991 são do Miguel Couto no 2º turno, que o Futebol Nacional dá como cancelados (o
+     clube desistiu) e a RSSSF como jogados.
+   - **BRARJ1-007 (jogos no mesmo dia):** saíram os anulados de 1913 (São Cristóvão 1-0 América, 23/11, refeito em
+     30/11) e de 1919 (repescagem de 11/01/1920, anulada pela Metropolitana). A repescagem válida é a de 21/03/1920. O
+     2000-03-19 Volta Redonda 0-1 Americano foi para 09/02 (Futebol Nacional).
+   - **BRARJ1-010 (W.O., D-59 A):**
+     - 29 jogos viraram W.O. sem gols (`placares_corrigidos.csv`, coluna nova `nao_houve_jogo`), de 1909 a 1928 e em
+       1975, 1997, 1998 e 1999;
+     - 1906 e 1907 já eram W.O. e perderam o placar do ogol (trava nova no `juntar_ogol` das 6 coletas);
+     - 1997: o Flamengo x Vasco de 03/07 é W.O. do Vasco (o pacote dava 1-0 ao Flamengo);
+     - 1975: o Vasco 3-1 Bangu de 20/02 saiu (súmula impugnada); o jogo refeito de 21/04 é W.O.
+   - **BRARJ1-015 (fases):** 2002 e 2004 na ordem da data. Em 2004 as semifinais da Taça Guanabara e da Taça Rio são
+     fases próprias. As duas finais saíram do falso "Torneio de rebaixamento".
+   - **BRARJ1-009 (164 placares diferentes do Futebol Nacional):** continua aberto pela D-13; só mexi nos W.O.
+   - **Achados ao reimportar:** 1911 e 1912 AFRJ passam a bater com o Futebol Nacional nos placares (Flu 4-0 América
+     em 09/07/1911; Paulistano 1-3 SC Americano em 11/08/1912).
+   - **Para reconferir:**
+     - 1912 AFRJ: a fase dos jogos que só o ogol tem mudou (a escolha é por data, e quase não há jogos da RSSSF); o
+       Futebol Nacional dá "Fase Única";
+     - 1908 Fluminense 6-1 Paysandu: o Futebol Nacional dá W.O. (fica, D-13);
+     - 1907: o Futebol Nacional tem "AA Internacional" onde o pacote tem o Football and Athletic;
+     - 1998-05-13: o "W.O. duplo" (os dois clubes faltaram) ficou como está.
+3. **Gaúcho, Mineiro, Paranaense:**
+   - **BRARS1-007:** os 17 jogos de 1977 que o ogol dava uma semana depois foram para a data da RSSSF e do Futebol
+     Nacional; 1977 agora tem 0 datas diferentes do Futebol Nacional.
+   - **BRARS1-008:** 1995 Brasil de Farroupilha 2-2 Grêmio em 30/06 (1ª fase). O 1978 Esportivo 0-1 Inter (04/10) e o
+     BR1-N03 já estavam certos no pacote.
+   - **BRAMG1-001:** 1937, o Retiro 1-2 Atlético de 02/01/1938, só do ogol, saiu (`OGOL_IGNORAR`). O Retiro fica com 10
+     jogos, como a tabela. 1959: o Curvelo 1-1 Guarani é de 09/08. O BR1-N04 já estava certo.
+   - **BRAMG1-003:** continua aberto (D-13).
+   - **BRAPR1-004 (ano errado):**
+     - 1964 (40 jogos) e 1965 (42) voltam ao ano da edição: a página volta a maio depois de passar por janeiro-março do
+       ano seguinte;
+     - 1960: os 6 jogos da Portuguesa Londrinense ("Portuguesa de Desportos" no Futebol Nacional) pelo
+       `datas_corrigidas.csv`;
+     - 2005: J.Malucelli 2-0 Iraty em 27/02;
+     - 1963 já estava certo.
+4. **Nordeste e Norte:**
+   - **BRACE1-003 = CL4-012:** o "Esporte Limoeiro" de 1995-1999 é o EC Limoeiro do cadastro comum (ogol 115862, Série
+     C 1998). Saiu o cadastro "rs-ce1-esporte-limoeiro".
+   - **BRACE1-005:** 2021 Icasa 3-2 Caucaia, pela 3ª fonte (O Povo, 15/05/2021), com os autores do lado certo.
+   - **BRACE1-006:** 1961, os dois jogos que só o ogol tinha saíram (`OGOL_IGNORAR`): 88 jogos, como o Futebol Nacional.
+   - **RC5-015:** o Cearense de 1991 começa em 1990 (`edicoes.csv`).
+   - **BRABA1-003:** 1949, as 4 finais (27/11 a 18/12) com data e fase "Final"; o 4º jogo (Bahia 2-0 Ypiranga) voltou:
+     46 jogos, como a página. O 11/12 fica 2-2, como na RSSSF (1-1 no tempo normal, como o Futebol Nacional).
+   - **BRABA1-004 e RC5-016:** 1954, 1996, 1987 e 1990 vêm do Futebol Nacional (D-60, abaixo de 90%). 1917 fica: os 4
+     jogos a mais do Futebol Nacional não têm placar.
+   - **BRAPE1-005:** 2007, a rodada 5 da página trazia dois jogos da rodada 6; a cópia saiu (90 jogos, como o Futebol
+     Nacional).
+   - **BRAPE1-007 e RC5-017:** 1984, 1987, 1997 e 1998 vêm do Futebol Nacional. 1924, 1941 e 1946 ficam: os jogos a mais
+     do Futebol Nacional não têm placar. Em 1998, o "Ferroviário" é o de Serra Talhada (o Futebol Nacional escreve
+     "Ferroviário(ST)"); antes caía no do Recife. O "1º de Maio" de 1997-1998 é o de Petrolina.
+   - **BRAL1-004:** 2022, a volta da seletiva é CSA 3-0 Cruzeiro (ogol e Futebol Nacional); a página escrevia "Murici".
+   - **BRAL1-005:** das 184 datas diferentes do Bola n@ Área, 53 foram para a data do Bola, porque uma 2ª fonte (o
+     Futebol Nacional ou o ogol) dá a mesma. As 131 que só o Bola dá ficam (D-13). Clube com 2 jogos no mesmo dia: 89 → 63.
+   - **BRPA1-008 e BRAM1-005:** continuam abertos (D-13, sem 3ª fonte).
+5. **Outros estados:**
+   - **RC5-010 (SC 1988):** a página escreve a data com a rodada na mesma linha ("[Apr 3, 1988] - 2ª RODADA") e o leitor
+     não lia: 30 jogos do 2º turno ficavam em 30/03. O 2º turno agora tem a 1ª e a 2ª fase, como o 1º.
+   - **RC5-011 (GO 2018):** Vila Nova 1-3 Aparecidense em 04/03.
+   - **RC5-018 (MT 2018):** CEOV 2-0 União em 28/02; Sinop 1-0 Luverdense em 11/03; União 0-4 Cuiabá em 28/03.
+   - **RC5-091:** o Espírito Santo FC é de Anchieta (`registro.FICHA_COMUM`; cadastro comum e Série D).
+   - **RC5-022:** Série C 2008 Luverdense x Fast-AM é W.O. sem os 3 gols (e a Série D 2009 Genus x Atlético Roraima
+     também). A tabela publicada da Série D 2009 deixa de bater porque conta esses gols.
+6. **Paulista e A2:**
+   - **RC5-021:** `observacao.separar_notas` tira do colchete dos autores as notas, o jogo colado e a rodada seguinte.
+     As notas vão para a observação, em português ("jogo em Bragança Paulista", "jogo interrompido pela chuva e
+     concluído em 02/06"). Os pênaltis escritos com o nome dos clubes viraram os campos próprios (2018: Santos 3-1,
+     Palmeiras 5-3, Corinthians 5-4; 2024: Novorizontino 5-4, Santos 4-2). Nenhum `gols_texto` em inglês ficou, e a
+     A2 ganhou os autores dos jogos que tinham a nota na frente.
+   - **SP-024:** 1929 LAF, Friedenreich e Nabor com 16 (Futebol Nacional e Wikipédia pt); a sptops.htm dava 29, o número de 1928.
+   - **Continuam abertos:**
+     - SP-003: o critério do 3º de 1959;
+     - SP-018: o Paulista 1-0 SC Internacional de 14/07/1929 está na página e no Futebol Nacional, sem nota de
+       anulação; quem não fecha é a tabela publicada;
+     - SP-021: falta a 2ª fonte para as datas;
+     - A2-024.
+7. **Conferência:**
+   - **Coletas reimportadas, com teste de carga OK em todas:** RJ, RS, MG, PR, CE, BA, PE, AL, GO, SC, MT, SP-1, SP-2,
+     Série C, Série D e Copa.
+   - **Comparação com o HEAD:** cada mudança está explicada acima. Clube com 2 jogos no mesmo dia, antes → agora:
+     AL 89 → 63, SC 95 → 46, RJ 40 → 34, RS 70 → 64, MG 51 → 49, MT 32 → 28, GO 17 → 15, BA 43 → 41; PR, PE e CE
+     iguais. Nenhum caso novo.
+   - **Para reconferir:** Gaúcho 1990, o Caxias 1-0 Juventude da fase final em 29/07 parece ser o 1-0 de 20/05 (2º
+     turno, que o pacote já tem pelo ogol). Fica para o RC5-100.
+   - **Pedido ao agente 1:** recarregar bra-rj-1, bra-rs-1, bra-mg-1, bra-pr-1, bra-ce-1, bra-ba-1, bra-pe-1, bra-al-1,
+     bra-go-1, bra-sc-1, bra-mt-1, bra-sp-1, bra-sp-2, bra-serie-c e bra-serie-d.
+8. **Próximo:** o RC5-100, a D-67, o CL4-022 e o RC5-009 (dois Operários no Paranaense de 1961-1962). O Potiguar só
+   depois, com o ok do Guilherme.

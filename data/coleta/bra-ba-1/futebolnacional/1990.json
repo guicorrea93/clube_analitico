@@ -1,0 +1,564 @@
+{
+ "jogos_registrados": "69",
+ "jogos_com_resultado": "69",
+ "gols": "126",
+ "completude": "55.45",
+ "campeao": "Vitória",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-28",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-28",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-28",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-28",
+   "mandante": "Serrano",
+   "placar": "0-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-31",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "AE Catuense",
+   "placar": "0-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Bahia",
+   "placar": "4-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Jacuipense",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-07",
+   "mandante": "Serrano",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-07",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Jacuipense",
+   "placar": "2-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-14",
+   "mandante": "Galícia",
+   "placar": "1-0",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-14",
+   "mandante": "Leônico",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "AE Catuense",
+   "placar": "4-1",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1990-03-04",
+   "mandante": "Itabuna",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1990-03-04",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1990-03-08",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1990-03-08",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1990-03-11",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1990-03-18",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": "[Bahia campeão do 1° Turno]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-21",
+   "mandante": "Itabuna",
+   "placar": "1-3",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-21",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-21",
+   "mandante": "Galícia",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-22",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Vitória",
+   "placar": "1-3",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "AE Catuense",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Serrano",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-28",
+   "mandante": "Leônico",
+   "placar": "0-4",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-28",
+   "mandante": "Itabuna",
+   "placar": "3-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-28",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-31",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-04",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-04",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Serrano",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Jacuipense",
+   "placar": "5-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-11",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-11",
+   "mandante": "AE Catuense",
+   "placar": "0-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Galícia",
+   "placar": "4-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Serrano",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Itabuna",
+   "placar": "3-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Jacuipense",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Leônico",
+   "placar": "1-1",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1990-04-18",
+   "mandante": "Galícia",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1990-04-18",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1990-04-22",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": "[Pro 0-1]"
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1990-04-22",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": "[Pro 1-0]"
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1990-04-25",
+   "mandante": "Vitória",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1990-04-29",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": "[Bahia campeão do 2o Turno]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-03",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-08",
+   "mandante": "Bahia",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-11",
+   "mandante": "Galícia",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-12",
+   "mandante": "Bahia",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-15",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-15",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-19",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-20",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-23",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-23",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-26",
+   "mandante": "Bahia",
+   "placar": "0-2",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-27",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": "[Vitória campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C54DB3784A5BB95CD1ECAE311DFDE2AB&lang=pt-br"
+}

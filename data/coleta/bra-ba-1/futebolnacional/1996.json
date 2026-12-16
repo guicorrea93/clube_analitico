@@ -1,0 +1,1132 @@
+{
+ "jogos_registrados": "140",
+ "jogos_com_resultado": "140",
+ "gols": "367",
+ "completude": "54.93",
+ "campeao": "Vitória",
+ "artilheiro": "Adoílson (Vitória) 14 gols",
+ "observacoes": "Saldo de gols era, provavelmente o primeiro critério de desempate.",
+ "jogos": [
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "Galícia",
+   "placar": "1-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "Eunápolis",
+   "placar": "1-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "São Francisco",
+   "placar": "0-2",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Camaçari",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "Conquista",
+   "placar": "0-0",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-07",
+   "mandante": "Jacuipense",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-07",
+   "mandante": "Fluminense",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-07",
+   "mandante": "Poções",
+   "placar": "1-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-07",
+   "mandante": "Jequié",
+   "placar": "1-0",
+   "visitante": "São Francisco",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-07",
+   "mandante": "Conquista",
+   "placar": "0-0",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-08",
+   "mandante": "Bahia",
+   "placar": "5-2",
+   "visitante": "Camaçari",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-08",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "River",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "Camaçari",
+   "placar": "2-2",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "Jacuipense",
+   "placar": "1-1",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "Eunápolis",
+   "placar": "1-0",
+   "visitante": "River",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "São Francisco",
+   "placar": "2-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "AE Catuense",
+   "placar": "0-4",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "Jequié",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "Galícia",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "São Francisco",
+   "placar": "1-0",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "AE Catuense",
+   "placar": "0-1",
+   "visitante": "Camaçari",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "Galícia",
+   "placar": "0-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "Poções",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-22",
+   "mandante": "Bahia",
+   "placar": "6-0",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Jacuipense",
+   "placar": "1-1",
+   "visitante": "São Francisco",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Camaçari",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Galícia",
+   "placar": "0-3",
+   "visitante": "River",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Eunápolis",
+   "placar": "1-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Jequié",
+   "placar": "0-0",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Conquista",
+   "placar": "0-2",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-02-29",
+   "mandante": "Ypiranga",
+   "placar": "2-3",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-02",
+   "mandante": "Conquista",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-02",
+   "mandante": "Vitória",
+   "placar": "3-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-03",
+   "mandante": "River",
+   "placar": "4-0",
+   "visitante": "São Francisco",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-03",
+   "mandante": "Camaçari",
+   "placar": "1-1",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-03",
+   "mandante": "AE Catuense",
+   "placar": "5-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-03",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "Eunápolis",
+   "placar": "2-1",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "São Francisco",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "Jequié",
+   "placar": "1-0",
+   "visitante": "Camaçari",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "Poções",
+   "placar": "1-0",
+   "visitante": "River",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "Fluminense",
+   "placar": "5-0",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "AE Catuense",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase - Final",
+   "data": "1996-03-17",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": "[Vitória campeão da 1ª Fase do 1° Turno]"
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-20",
+   "mandante": "Jacuipense",
+   "placar": "2-3",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-20",
+   "mandante": "Ypiranga",
+   "placar": "2-2",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-20",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-20",
+   "mandante": "Jequié",
+   "placar": "1-1",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-20",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-20",
+   "mandante": "Conquista",
+   "placar": "2-1",
+   "visitante": "Camaçari",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-24",
+   "mandante": "Jacuipense",
+   "placar": "1-0",
+   "visitante": "Camaçari",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-24",
+   "mandante": "Eunápolis",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-24",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-24",
+   "mandante": "AE Catuense",
+   "placar": "1-0",
+   "visitante": "São Francisco",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-24",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-24",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "River",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-24",
+   "mandante": "Poções",
+   "placar": "3-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-26",
+   "mandante": "Poções",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-27",
+   "mandante": "Eunápolis",
+   "placar": "2-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-27",
+   "mandante": "Galícia",
+   "placar": "3-3",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-27",
+   "mandante": "Camaçari",
+   "placar": "3-3",
+   "visitante": "River",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-27",
+   "mandante": "São Francisco",
+   "placar": "0-0",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-27",
+   "mandante": "Conquista",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-30",
+   "mandante": "Ypiranga",
+   "placar": "0-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-31",
+   "mandante": "Jacuipense",
+   "placar": "1-0",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-31",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-31",
+   "mandante": "Conquista",
+   "placar": "2-1",
+   "visitante": "São Francisco",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-31",
+   "mandante": "Camaçari",
+   "placar": "0-1",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-03-31",
+   "mandante": "River",
+   "placar": "1-2",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-01",
+   "mandante": "Vitória",
+   "placar": "2-3",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-03",
+   "mandante": "Jacuipense",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-03",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Camaçari",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-03",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "São Francisco",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-03",
+   "mandante": "Poções",
+   "placar": "0-1",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-03",
+   "mandante": "Jequié",
+   "placar": "2-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-03",
+   "mandante": "AE Catuense",
+   "placar": "2-1",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-03",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-06",
+   "mandante": "Camaçari",
+   "placar": "2-3",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-07",
+   "mandante": "Eunápolis",
+   "placar": "1-1",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-07",
+   "mandante": "Jequié",
+   "placar": "2-2",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-07",
+   "mandante": "Bahia",
+   "placar": "4-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-07",
+   "mandante": "Galícia",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-07",
+   "mandante": "São Francisco",
+   "placar": "1-0",
+   "visitante": "River",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-07",
+   "mandante": "Poções",
+   "placar": "2-1",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-10",
+   "mandante": "Vitória",
+   "placar": "1-2",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-10",
+   "mandante": "São Francisco",
+   "placar": "1-1",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-11",
+   "mandante": "Camaçari",
+   "placar": "2-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Galícia",
+   "placar": "2-1",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Ypiranga",
+   "placar": "3-2",
+   "visitante": "São Francisco",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Vitória",
+   "placar": "5-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "River",
+   "placar": "4-1",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "AE Catuense",
+   "placar": "2-1",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase - Final",
+   "data": "1996-04-18",
+   "mandante": "Conquista",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "nota": "[Conquista campeão da 2ª Fase do 1° Turno]"
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1996-04-21",
+   "mandante": "Conquista",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1996-04-28",
+   "mandante": "Vitória",
+   "placar": "6-1",
+   "visitante": "Conquista",
+   "nota": "[Vitória campeão do 1° Turno]"
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Eunápolis",
+   "placar": "3-1",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Vitória",
+   "placar": "4-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Conquista",
+   "placar": "3-3",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-05",
+   "mandante": "AE Catuense",
+   "placar": "8-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Poções",
+   "placar": "1-1",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-12",
+   "mandante": "Eunápolis",
+   "placar": "3-3",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-12",
+   "mandante": "Jequié",
+   "placar": "1-0",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-12",
+   "mandante": "Fluminense",
+   "placar": "3-1",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-12",
+   "mandante": "AE Catuense",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-19",
+   "mandante": "Conquista",
+   "placar": "2-0",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-19",
+   "mandante": "Bahia",
+   "placar": "2-2",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-19",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-19",
+   "mandante": "Jequié",
+   "placar": "0-1",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-26",
+   "mandante": "Conquista",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-26",
+   "mandante": "Vitória",
+   "placar": "5-2",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-26",
+   "mandante": "AE Catuense",
+   "placar": "5-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-05-26",
+   "mandante": "Poções",
+   "placar": "3-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-02",
+   "mandante": "Eunápolis",
+   "placar": "3-2",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-02",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-02",
+   "mandante": "Vitória",
+   "placar": "3-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-02",
+   "mandante": "Poções",
+   "placar": "2-1",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-05",
+   "mandante": "Conquista",
+   "placar": "0-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-06",
+   "mandante": "Poções",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-06",
+   "mandante": "AE Catuense",
+   "placar": "0-0",
+   "visitante": "Eunápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-06",
+   "mandante": "Jequié",
+   "placar": "0-2",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Eunápolis",
+   "placar": "1-3",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Bahia",
+   "placar": "5-1",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Jequié",
+   "placar": "3-2",
+   "visitante": "Conquista",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1996-06-16",
+   "mandante": "Fluminense",
+   "placar": "0-3",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1996-06-16",
+   "mandante": "Poções",
+   "placar": "2-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1996-06-20",
+   "mandante": "Vitória",
+   "placar": "2-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1996-06-20",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Poções",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1996-06-30",
+   "mandante": "Poções",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1996-07-07",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Poções",
+   "nota": "[Vitória campeão do 2° Turno e consequentemente campeão baiano]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=52C9E27FE1961839DBE04AEFC867A1BF&lang=pt-br"
+}

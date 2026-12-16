@@ -32,6 +32,9 @@ FUTEBOL_NACIONAL: dict[str, str] = {
 }
 # título da fase na página do Futebol Nacional -> nome da fase, por temporada (a leitura geral basta aqui)
 FASES_FN: dict[str, dict[str, str]] = {}
+# temporada que começou no ano anterior: temporada -> ano de início (edicoes.csv). 1991: o Futebol Nacional dá o Cearense de
+# 12/08/1990 a 15/12/1991, e 75 jogos do pacote são de 1990 (RC5-015)
+ANO_INICIO: dict[str, int] = {"1991": 1990}
 
 
 def ano_de(temporada: str) -> int:

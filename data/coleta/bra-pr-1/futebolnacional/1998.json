@@ -1,0 +1,1338 @@
+{
+ "jogos_registrados": "147",
+ "jogos_com_resultado": "147",
+ "gols": "407",
+ "completude": "55.41",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-24",
+   "mandante": "Paraná",
+   "placar": "3-1",
+   "visitante": "Francisco Beltrão",
+   "code": "C4098B47950630FB9E7CC0932FB3EA03",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-25",
+   "mandante": "Iraty",
+   "placar": "0-2",
+   "visitante": "Rio Branco",
+   "code": "B2157A6E437343A346414DB80BB04610",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-25",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Apucarana",
+   "code": "3B1FB49AA62AD231C88CA58936F4D154",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-25",
+   "mandante": "Ponta Grossa",
+   "placar": "1-2",
+   "visitante": "União Bandeirante",
+   "code": "5DD414F86D596AF1CB364FFBB45F90A9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-25",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Matsubara",
+   "code": "E84BF8260AF7F1FD6C3975E45CD5CEAE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-25",
+   "mandante": "Maringá FC",
+   "placar": "2-3",
+   "visitante": "Coritiba",
+   "code": "55E39A9BDB206C0B22A72FB09382C036",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-27",
+   "mandante": "Paraná",
+   "placar": "3-1",
+   "visitante": "Matsubara",
+   "code": "B358E1790733AB20659CA78AD0347889",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-28",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "8CA3A0A65F4132F05F1FD79B60C8D90D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-28",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "8DFF4E0C65AA55E2F3182FD2444AA026",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-28",
+   "mandante": "Apucarana",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "0D62079B21A58C6CF2C334A72D38D863",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-01-29",
+   "mandante": "Maringá FC",
+   "placar": "1-1",
+   "visitante": "Ponta Grossa",
+   "code": "76996FBDECD5588FF6DBFDEA800C9A34",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-01",
+   "mandante": "Iraty",
+   "placar": "3-0",
+   "visitante": "União Bandeirante",
+   "code": "57AB67C75A3AB7B5569DA5122B6F6CBC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-01",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "Paraná",
+   "code": "EE67C6269ECFBACFEA68DFD41BD9F462",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-01",
+   "mandante": "Ponta Grossa",
+   "placar": "2-1",
+   "visitante": "Francisco Beltrão",
+   "code": "68929BE0A9FCE6CD08D081B1DD86481B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-01",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "Maringá FC",
+   "code": "911EA9BD029F8F4802462BE6D27319BF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-01",
+   "mandante": "Londrina",
+   "placar": "0-3",
+   "visitante": "Atlético",
+   "code": "E8B242E86BE93482067DDE921C14469E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-01",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "Apucarana",
+   "code": "B69819549DEDA8AE92ABE9DFEEAA61ED",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-04",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Ponta Grossa",
+   "code": "18CE4A49E81634BC6EE4D9901FCD6824",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-04",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "442CB598B0CAAA7BD2B5B6F756D0E518",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-04",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-0",
+   "visitante": "Iraty",
+   "code": "FB4DF22032B5F502E585B5D0804FB251",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-04",
+   "mandante": "Rio Branco",
+   "placar": "0-2",
+   "visitante": "Paraná",
+   "code": "F0CBF55C899190468CD0F88AC0EDA074",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-05",
+   "mandante": "Maringá FC",
+   "placar": "4-3",
+   "visitante": "Apucarana",
+   "code": "29AD4D9178C71BFB9DD519D2B995277C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-07",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Ponta Grossa",
+   "code": "FE7236C4067DB349B44D5AAFE93B9AB0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-08",
+   "mandante": "União Bandeirante",
+   "placar": "3-2",
+   "visitante": "Matsubara",
+   "code": "EC12A979DC3D71996EADB8D730D881C6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-08",
+   "mandante": "Apucarana",
+   "placar": "3-1",
+   "visitante": "Iraty",
+   "code": "F344B34D55CC595F94348B0085B2C87B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-08",
+   "mandante": "Francisco Beltrão",
+   "placar": "3-0",
+   "visitante": "Rio Branco",
+   "code": "B4B967E26B91D078ED56BB1D6269C6CF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-08",
+   "mandante": "Paraná",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "2FB9FC5C3248A726AEDBB08235516500",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-08",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Maringá FC",
+   "code": "1519DCDDF33C8FE5483F2EA0E13F3CEE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-11",
+   "mandante": "Apucarana",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "A3D7A9CFEDEC802191E1CB553F187806",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-11",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Maringá FC",
+   "code": "722DBBBAB9D9FE5E23AAD35EAF349A92",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-11",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "9C40BE82AEF01A49BFDA2326297E4827",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-11",
+   "mandante": "Iraty",
+   "placar": "2-2",
+   "visitante": "Paraná",
+   "code": "A43DD340C2EDFD7DC0CF163EEEFC71C9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-11",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "Francisco Beltrão",
+   "code": "C6C550FE2A1C4BC9AFB2414F1CA6DE66",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-15",
+   "mandante": "Francisco Beltrão",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "2993A8BB60F7E0B22C897D4FCBF24B3B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-15",
+   "mandante": "Rio Branco",
+   "placar": "3-0",
+   "visitante": "Londrina",
+   "code": "A7214C29229949190055DD69462827D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-15",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "B69B03AA0D2E7090CBDF2BAE43444B64",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-15",
+   "mandante": "Ponta Grossa",
+   "placar": "2-0",
+   "visitante": "Apucarana",
+   "code": "BBC08ED3FF2DA32E163E8CE735186FC5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-15",
+   "mandante": "Maringá FC",
+   "placar": "0-3",
+   "visitante": "Paraná",
+   "code": "E732969E789029E3C23F8503A0F20E4C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-15",
+   "mandante": "Iraty",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "5182C9EB9C38BDA603E5FD28FBFFA631",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-17",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Apucarana",
+   "code": "E7F6FD06D39BF4E3F2F07CF3022655C8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-18",
+   "mandante": "União Bandeirante",
+   "placar": "3-1",
+   "visitante": "Maringá FC",
+   "code": "0017FFE3DFE96BCC75B85BC998B7637B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-18",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-3",
+   "visitante": "Atlético",
+   "code": "C625E56193C0756C0DB6024FF28C2CD1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-18",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Iraty",
+   "code": "0B338D7B2AC45EEB4B0C96251DB5016C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-18",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Ponta Grossa",
+   "code": "42A8A7EE45FF4F828A913FB468D8182F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-18",
+   "mandante": "Matsubara",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "E3676EFDA6AA0B7C841B158AD5200FB0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-21",
+   "mandante": "Coritiba",
+   "placar": "1-2",
+   "visitante": "Iraty",
+   "code": "8EC51D017610FAB4801ACF63D170C48E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-21",
+   "mandante": "Ponta Grossa",
+   "placar": "5-0",
+   "visitante": "Londrina",
+   "code": "D2D752DC4FB977AB6494A815963605BD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-02-27",
+   "mandante": "União Bandeirante",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "7693EBF40926C7A769BD24D8D5FAC5A7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-01",
+   "mandante": "Iraty",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "4415763012771D0598D2839C36870FD3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-01",
+   "mandante": "Ponta Grossa",
+   "placar": "2-0",
+   "visitante": "Paraná",
+   "code": "419F9B687D999A27994C567CAD70A16C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-01",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "8ED1D8AE53539A90169F47804828D20C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-01",
+   "mandante": "Apucarana",
+   "placar": "5-2",
+   "visitante": "Matsubara",
+   "code": "75129BBCA1D964AACE173194D1B83DA9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-01",
+   "mandante": "Maringá FC",
+   "placar": "3-1",
+   "visitante": "Rio Branco",
+   "code": "8B28D3F5FED6F70B4BBB727AEC6F4EA4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-01",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Francisco Beltrão",
+   "code": "A57E3DC03D259B3A3122AD3FB11300AE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-04",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "3FE7AE09A3AA4FB13EC21C4A2F996781",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-04",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "309880B61050C3E7B88ACAA78A4A774A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-04",
+   "mandante": "Rio Branco",
+   "placar": "5-0",
+   "visitante": "Matsubara",
+   "code": "C2B16D407831D5CCCDC78E13B153B462",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-04",
+   "mandante": "Francisco Beltrão",
+   "placar": "3-0",
+   "visitante": "Maringá FC",
+   "code": "5D320EF9AEC01101652E09664D1EBB47",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-05",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Apucarana",
+   "code": "E0BCC18FBBD8A309B3206AA475DEE3B2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-05",
+   "mandante": "Ponta Grossa",
+   "placar": "1-3",
+   "visitante": "Iraty",
+   "code": "06B48C677A664547C03EB4CF45F1FD19",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-08",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "19EDB9CE7AA1AD1B0CE089A3D44C5A4D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-08",
+   "mandante": "Londrina",
+   "placar": "0-3",
+   "visitante": "Coritiba",
+   "code": "493D69B8F048DE47B1D3B346A304CBAF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-08",
+   "mandante": "Apucarana",
+   "placar": "2-1",
+   "visitante": "Francisco Beltrão",
+   "code": "6C844C918AC2B43B60B427FA939796F7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-08",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Ponta Grossa",
+   "code": "624DEB938D1437FC2739CD3783865D1E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-08",
+   "mandante": "Iraty",
+   "placar": "3-2",
+   "visitante": "Maringá FC",
+   "code": "116E697D5B5AFEA9B5FA4862EF7C5DA1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1998-03-08",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "B2E7BAB21BEBCA657CB0725B80BA8210",
+   "nota": "[Atlético campeão do 1º Turno. Ganhou um ponto extra no 1º Turno da 2ª Fase]"
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-15",
+   "mandante": "Francisco Beltrão",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "5415C9DB48A7A3533F89DC2620C339AB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-15",
+   "mandante": "Matsubara",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "D4D8A5D48256A2051EB75D1F9D552EFD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-15",
+   "mandante": "Coritiba",
+   "placar": "4-2",
+   "visitante": "Maringá FC",
+   "code": "8077E1FAD3BE56E9545C94CBCA011144",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-15",
+   "mandante": "Apucarana",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "A8BB4BEDEFB37D775F9C7CBC8D5D2D37",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-15",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Ponta Grossa",
+   "code": "2B13384A2E0FE8914CAD8C2CF69664F7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-15",
+   "mandante": "Rio Branco",
+   "placar": "2-3",
+   "visitante": "Iraty",
+   "code": "71BD0958FAE8DA417FC76B86D77F2631",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-17",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Paraná",
+   "code": "A872F3C7B1E6D6D81EBC399CF9A94AFC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-18",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "A0911F612B0F161D7793481DEF42C5C9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-18",
+   "mandante": "Iraty",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "DEBDDC5AA0C2C0ADDE072F798F6CB5E6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-18",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Francisco Beltrão",
+   "code": "A466098473F81408B4ACBD97A4A3EC22",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-18",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Apucarana",
+   "code": "438EE0A0B2398A56976EF3EB08497872",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-19",
+   "mandante": "Ponta Grossa",
+   "placar": "1-0",
+   "visitante": "Maringá FC",
+   "code": "32ABEDC052DEF09EA49BDA85CA30B2BF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-21",
+   "mandante": "Atlético",
+   "placar": "5-0",
+   "visitante": "Londrina",
+   "code": "1DE66710C48677205FC84A1835DDAC55",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-22",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "23B426D690E575C0ED68A84B09F59EE9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-22",
+   "mandante": "Maringá FC",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "0B616278B3BC027274D462608CA4D7C6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-22",
+   "mandante": "União Bandeirante",
+   "placar": "4-2",
+   "visitante": "Iraty",
+   "code": "7D0B941414405FB9964202D633BB161D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-22",
+   "mandante": "Apucarana",
+   "placar": "4-0",
+   "visitante": "Rio Branco",
+   "code": "FC42AB4FDAC8ED0F8C7ACD27173DB8FB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-22",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-0",
+   "visitante": "Ponta Grossa",
+   "code": "D2AE6436F956B661B1D2E117BB07830E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-25",
+   "mandante": "Ponta Grossa",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "50D769223817354E2F88DC5DBD6B29F1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-25",
+   "mandante": "Iraty",
+   "placar": "2-2",
+   "visitante": "Francisco Beltrão",
+   "code": "1031D13BF1B114218E6F7D3B522ED9DD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-25",
+   "mandante": "Paraná",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "594CDEBE5E19D15BCB5E81F26BE29D99",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-25",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "União Bandeirante",
+   "code": "0FBC2FCE0F817DCD0C7234C2FDD2F600",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-26",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "71D87DC94EF3268210DC48DF4C0F46AE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-26",
+   "mandante": "Apucarana",
+   "placar": "0-0",
+   "visitante": "Maringá FC",
+   "code": "445B5A4C21B48A8AC84CD21296925DD4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-29",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "5BB22029C009127780B91772D6FCE390",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-29",
+   "mandante": "Maringá FC",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "1B0216102F89CFF3FA35D8339704AC33",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-29",
+   "mandante": "Iraty",
+   "placar": "1-0",
+   "visitante": "Apucarana",
+   "code": "6EA24CF5A22A440FF15CD33C90073CDE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-29",
+   "mandante": "Matsubara",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "1E1AF1966828E8E22C31D54C83C07169",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-03-29",
+   "mandante": "Rio Branco",
+   "placar": "3-0",
+   "visitante": "Francisco Beltrão",
+   "code": "E7842B4F9B1B12C13E13B9FA7B094F9B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-01",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Apucarana",
+   "code": "108DCB1F8EDD5BC22DBFEB11366FE5B3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-01",
+   "mandante": "Rio Branco",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "1322F571D3BBF359EB0DA14E4C977619",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-01",
+   "mandante": "Maringá FC",
+   "placar": "1-6",
+   "visitante": "Atlético",
+   "code": "DF551A942542D7E6AC830DEE8339812C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-01",
+   "mandante": "Paraná",
+   "placar": "3-0",
+   "visitante": "Iraty",
+   "code": "7920DE39A059C034FE9863AE5F106E06",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-01",
+   "mandante": "Francisco Beltrão",
+   "placar": "3-2",
+   "visitante": "Matsubara",
+   "code": "1C47A912B2CB267163FB9D69EB03BBA3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-02",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Ponta Grossa",
+   "code": "8D6FE8355D31B5020CA63A42868664A5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-04",
+   "mandante": "Paraná",
+   "placar": "3-0",
+   "visitante": "Maringá FC",
+   "code": "B13DB3E7F2343BB9606AE68428008FEC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-04",
+   "mandante": "Matsubara",
+   "placar": "1-2",
+   "visitante": "Iraty",
+   "code": "F67D904111481511CDAB46785E30E0B6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-05",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "20DAF3A39FC0933F5BB3251812D8DAD2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-05",
+   "mandante": "Apucarana",
+   "placar": "1-0",
+   "visitante": "Ponta Grossa",
+   "code": "1D7CA0696C2C60B67EB3B345015E94EF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-05",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Francisco Beltrão",
+   "code": "B93C6B9377FE3596D256D866F966A59B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-05",
+   "mandante": "Londrina",
+   "placar": "0-2",
+   "visitante": "Rio Branco",
+   "code": "F3E0D169A74E7C9EF9BFC68CC6031FD3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-07",
+   "mandante": "Ponta Grossa",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "C16F53EE13669D86787C0D44407D2D5A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-08",
+   "mandante": "Maringá FC",
+   "placar": "1-2",
+   "visitante": "União Bandeirante",
+   "code": "0A5BFFADB7B4D483668F2B822D920B29",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-08",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Francisco Beltrão",
+   "code": "EE66FA337AE8157F501BA070E8ABC308",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-09",
+   "mandante": "Ponta Grossa",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "13D69AE611398F5A449A89D3BBA9ED5F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-09",
+   "mandante": "Iraty",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "2D00521C68C682D7D7895F7D5DAAF349",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-09",
+   "mandante": "Apucarana",
+   "placar": "1-0",
+   "visitante": "Paraná",
+   "code": "F31D038E1135C560AAA54B274EA08860",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-09",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Matsubara",
+   "code": "7123546C2284858F5F9680CD5871923A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-11",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Iraty",
+   "code": "7E588DCDBEDDAA66C34D3E35A9D114C0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-11",
+   "mandante": "Paraná",
+   "placar": "0-1",
+   "visitante": "Ponta Grossa",
+   "code": "92A52FB2B7ED250079A38C688DF5E6C1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-12",
+   "mandante": "União Bandeirante",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "E1C0FB251B92722AC877FDD14AC5AB67",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-12",
+   "mandante": "Matsubara",
+   "placar": "3-1",
+   "visitante": "Apucarana",
+   "code": "6C54BD2CFAE4A3717C45628A0D5A9FCF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-12",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Maringá FC",
+   "code": "EB3F37ED5D172028C6FE56331EFF1295",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-12",
+   "mandante": "Francisco Beltrão",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "52D7880C549EFBB7BD003193F1D79256",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-15",
+   "mandante": "Apucarana",
+   "placar": "2-3",
+   "visitante": "Coritiba",
+   "code": "8A8DBC4C4F80D025B6CBFFED95E85F09",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-15",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "18B5BEC0DAC923E0280C7406C72AB70E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-15",
+   "mandante": "Iraty",
+   "placar": "2-1",
+   "visitante": "Ponta Grossa",
+   "code": "ED077B67606F77A177D5D663C2E89916",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-15",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "E1B9D7BD75CA6ADA46A6DD32FF8B7F2F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-15",
+   "mandante": "Maringá FC",
+   "placar": "4-5",
+   "visitante": "Francisco Beltrão",
+   "code": "56AB83905CB1C2F3132EE69535B2AE86",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-16",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Paraná",
+   "code": "5C54EB632927734340F8679BD0C4B7EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-19",
+   "mandante": "Paraná",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "F4FF9A6BD02C91C5F2EC146BCEF374E6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-19",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Londrina",
+   "code": "53711937DE5192C6AD0D6AC3A5B682ED",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-19",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-1",
+   "visitante": "Apucarana",
+   "code": "C55DD98F5A7F7CBF0A1F2D0B604523FA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-19",
+   "mandante": "Ponta Grossa",
+   "placar": "3-1",
+   "visitante": "Matsubara",
+   "code": "7970829DF7EE8CD6F5DA853E2A8C0879",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-19",
+   "mandante": "Maringá FC",
+   "placar": "0-2",
+   "visitante": "Iraty",
+   "code": "39622F07FE5EAD06300CFD68B9CC2FD8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1998-04-19",
+   "mandante": "Rio Branco",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "F7297E32AAFED137A25C6230EC38A277",
+   "nota": "[Atlético campeão do 1º Turno. Ganhou um ponto extra no 2º Turno da 2ª Fase]"
+  },
+  {
+   "fase": "2º Fase - 1º Turno",
+   "data": "1998-04-26",
+   "mandante": "Iraty",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "C5262DEBA64841B8ED5969C027ECF8D6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Fase - 1º Turno",
+   "data": "1998-04-26",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "1835F83909AD6FC58B17BCE988BBCBDB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Fase - 1º Turno",
+   "data": "1998-05-02",
+   "mandante": "Paraná",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "A0A458EDC6A06254E0CF27E9F6B12C25",
+   "nota": ""
+  },
+  {
+   "fase": "2º Fase - 1º Turno",
+   "data": "1998-05-03",
+   "mandante": "Atlético",
+   "placar": "4-2",
+   "visitante": "Iraty",
+   "code": "406807FDF761DE2D1B9B5DEF70304B39",
+   "nota": ""
+  },
+  {
+   "fase": "2º Fase - 1º Turno",
+   "data": "1998-05-10",
+   "mandante": "Paraná",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "FF5CCA5F0E2FE4934CC3077AE4F51CD7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Fase - 1º Turno",
+   "data": "1998-05-10",
+   "mandante": "Coritiba",
+   "placar": "5-0",
+   "visitante": "Iraty",
+   "code": "96B3C79C9C63019B9496CBF4C260027C",
+   "nota": "[Coritiba finalista]"
+  },
+  {
+   "fase": "2º Fase - 2º Turno",
+   "data": "1998-05-17",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "CF51E9D4F7B198A32FA26D341EC6138E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Fase - 2º Turno",
+   "data": "1998-05-17",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Iraty",
+   "code": "944D4BEE32A17D23DEC494C0E6F95913",
+   "nota": ""
+  },
+  {
+   "fase": "2º Fase - 2º Turno",
+   "data": "1998-05-24",
+   "mandante": "Iraty",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "30808F468A632D48ABCC21DD5F9525E0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Fase - 2º Turno",
+   "data": "1998-05-24",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "96875291526B017EC628D33A5D956917",
+   "nota": ""
+  },
+  {
+   "fase": "2º Fase - 2º Turno",
+   "data": "1998-05-31",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Paraná",
+   "code": "25C6337A0E6DE6D18EB99585AD2DDAF7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Fase - 2º Turno",
+   "data": "1998-05-31",
+   "mandante": "Iraty",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "9229986C43F327D350D4B74CE4AFEC1F",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1998-06-03",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "9B7EB6F533014A7F048A1E840C470649",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1998-06-07",
+   "mandante": "Atlético",
+   "placar": "4-1",
+   "visitante": "Coritiba",
+   "code": "C80AFB5F9204B8923708DA320A7575CA",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1998-06-11",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "328F01850BC50A32FFB225EC0EF5300B",
+   "nota": "[Atlético campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3B922E9F2DED8A536A00284CED9C8262&lang=pt-br",
+ "temporada_fn": "1998",
+ "campeao_fn": "Athletico",
+ "vice_fn": "Coritiba",
+ "campeao": "Athletico"
+}

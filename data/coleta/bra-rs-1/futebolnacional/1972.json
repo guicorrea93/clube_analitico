@@ -1,0 +1,1815 @@
+{
+ "jogos_registrados": "200",
+ "jogos_com_resultado": "200",
+ "gols": "382",
+ "completude": "56.35",
+ "artilheiro": "Claudiomiro (Internacional) 13 gols",
+ "observacoes": "Caixas e Juventude se juntaram para formar o Associação Caxias. Internacional e Grêmio entraram na fase final. Saldo de gols era o primeiro critério de desempate. Pesquisa: Julio Bovi Diogo",
+ "jogos": [
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-15",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "4C6F884525C4AE710D2F1E032776F3B3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-15",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "4775EFC7C3F8FFB5291A9105F5EB2498",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-16",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "D3F53FFC22A7DAB521C9247A1E58FAFB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-16",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "FFF84F8C14E46CB4A7A594EFFCEF2E56",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-16",
+   "mandante": "Sá Viana",
+   "placar": "1-0",
+   "visitante": "Cachoeira",
+   "code": "4C5BCC6DC1C7B5F8B7F2E290E8E139A9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-16",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "EF20333BA69CDC3F356E79F0CC63EE81",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-16",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Bagé",
+   "code": "44C83FECE9A64FC3EC9D7DD1CEDF67F2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-16",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "São Paulo",
+   "code": "D126932225A63E63DDCA01BEEBFD30CA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-19",
+   "mandante": "Barroso-São José",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "808E8D5CC1D72F97DA21F1C3C1ED3597",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-19",
+   "mandante": "Associação Caxias",
+   "placar": "5-1",
+   "visitante": "Nacional(CA)",
+   "code": "3076DC23E9E4C6E8C98E50011CACF566",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-23",
+   "mandante": "Esportivo",
+   "placar": "2-2",
+   "visitante": "Gaúcho",
+   "code": "79AABF951C87F79AC127CE0EA15D546C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-23",
+   "mandante": "Tamoio",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "7379B4BFCAC17CADC87303304BEFAF7B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-23",
+   "mandante": "Nacional(CA)",
+   "placar": "1-2",
+   "visitante": "Barroso-São José",
+   "code": "CB96B3A9DE527DADAC0CFBC22A0D38DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-23",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "369EEB716AC8366A38C05AAC00725D0F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-23",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Associação Caxias",
+   "code": "02A2D86FD03B2C2CE72CCF1F54D966F2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-23",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "9EAE18980A25DA885E17FA7D1515D9E3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-23",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Sá Viana",
+   "code": "E8E2BCC6973F78C9402FD16CD1F8A821",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-23",
+   "mandante": "Cachoeira",
+   "placar": "1-0",
+   "visitante": "Riograndense(SM)",
+   "code": "C8BCB79BC4D5ACFEC720868CCD1510DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-23",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "4A6DBF120BA0DC00AD4969D9B098004F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-23",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "1AF2E50C63E923D7A48B453C92356748",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-26",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "73F4688BA8E990CC5D9DABC0D2006DC1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-29",
+   "mandante": "Guarany(B)",
+   "placar": "3-1",
+   "visitante": "Farroupilha",
+   "code": "6812B09CC8848089D8BF7354AC9B12AB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-30",
+   "mandante": "Gaúcho",
+   "placar": "3-1",
+   "visitante": "Tamoio",
+   "code": "54EEEA51F583DFA5B481ACA3DBF98981",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-30",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "89A3E69E7EF939EF8BA95F69529A9609",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-30",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "FBBE465142B34D146FB570D9FC0EE105",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-30",
+   "mandante": "Associação Caxias",
+   "placar": "0-0",
+   "visitante": "Barroso-São José",
+   "code": "EB8C20B7DE66DCFAC503617FD27C7C1A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-30",
+   "mandante": "Nacional(CA)",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "F1E1E472D8690B050F3B7B95E1F3FE0C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-30",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Sá Viana",
+   "code": "607BA33F491F0EE528BC70BCF48645C5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-30",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Cachoeira",
+   "code": "16065F26F95E31F55665D65D9339A2AF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-30",
+   "mandante": "Bagé",
+   "placar": "0-3",
+   "visitante": "Brasil",
+   "code": "2EA2EE1676D398A903D460CF83FC903F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-01-30",
+   "mandante": "Novo Hamburgo",
+   "placar": "3-1",
+   "visitante": "São Paulo",
+   "code": "02BFC83E509183D282CEF48448C622F2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-01",
+   "mandante": "Riograndense(SM)",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "18C3C9BCE6E9EFA9B0D8736B2FFCA5DB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-06",
+   "mandante": "Gaúcho",
+   "placar": "3-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "2383A39E29D17C2B2E78D6521EDBCCDD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-06",
+   "mandante": "Tamoio",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "9505064DCC63D262A0411B4EC47C92C6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-06",
+   "mandante": "Nacional(CA)",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "6FEAC38094A4987850451E2AAFA0AB79",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-06",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Associação Caxias",
+   "code": "0C3D44927BCA28D747F6AD5C6CD89A16",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-06",
+   "mandante": "Barroso-São José",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "8BA2050793129562ABB17945A7391A2A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-06",
+   "mandante": "Cachoeira",
+   "placar": "3-0",
+   "visitante": "Pelotas",
+   "code": "A95EF3C6802D324A15B87465FB0B7A2A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-06",
+   "mandante": "Sá Viana",
+   "placar": "1-0",
+   "visitante": "Riograndense(SM)",
+   "code": "6B74315C9D5193246BDC07531F90D1CF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-06",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Cruzeiro",
+   "code": "D4FAD2F7FF26D63A8AD308010DB6BCE5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-06",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "B46730555CE33A72B19FCBD2C346E84B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-06",
+   "mandante": "São Paulo",
+   "placar": "1-2",
+   "visitante": "Bagé",
+   "code": "A1D79FA4DA0AD296450FA1749D5DB9A1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-09",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "Farroupilha",
+   "code": "5823E5BAF03DE2A01C2BB9C1B40202E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "Gaúcho",
+   "placar": "4-3",
+   "visitante": "Ypiranga",
+   "code": "CCA93BB9FB59BE93CF6DE4BD2FF0A55E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "27F12684F6D7F482B53B25A5C7DDD971",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Nacional(CA)",
+   "code": "2A369C00F4BDB3A81B233CD33D916437",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Barroso-São José",
+   "code": "97D3A065878A01F8C3342E2469A5DD1E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "Associação Caxias",
+   "placar": "6-2",
+   "visitante": "Atlético",
+   "code": "87759F48E729A94DDA75772FB5B39D7C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Cachoeira",
+   "code": "AC05493D871C2487DCCF03BD50540F97",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "Sá Viana",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "E27108C736A22C0C176E58C3BBBE7143",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Riograndense(SM)",
+   "code": "A3B5BE7902BB1EBB499EA1962F435AF3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "D68E7D6A3833894F431F17F43EAF016C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "50BEB78EB8CE1E0357CA28053E1BD71A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-12",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "11FF4BD799359583A9229AD29837DD06",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-20",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "38B5AF354DFD9DBB9D4662480CD73ABA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-20",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-3",
+   "visitante": "Tamoio",
+   "code": "F4E3F29F71725D818AB31A3A6CD1B53D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-20",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "D0D2047438DD92C5B9E7A596894FA9D2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-20",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Barroso-São José",
+   "code": "A9AC7D2528D3FF7B8BE993126FE4DCD1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-20",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "2CD7032817ED042A78D00F858EEA0A8B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-20",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Riograndense(SM)",
+   "code": "136444B055368A2E92F27C0B6EBDFF62",
+   "nota": "[Cruzeiro ganhou os pontos da partida]"
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-20",
+   "mandante": "Cachoeira",
+   "placar": "1-0",
+   "visitante": "Sá Viana",
+   "code": "A8FB16658D589E4ECAFAF8FC7E09E684",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-20",
+   "mandante": "São Paulo",
+   "placar": "1-2",
+   "visitante": "Guarany(B)",
+   "code": "F91D6D247E242FCAA439F0DB99676EB4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-20",
+   "mandante": "Bagé",
+   "placar": "3-0",
+   "visitante": "Farroupilha",
+   "code": "87B288D8D07FACBBCC908274BF474DD8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-23",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "269772F8F1BA39DB0FC192AE0B1DE301",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-26",
+   "mandante": "Barroso-São José",
+   "placar": "1-0",
+   "visitante": "Nacional(CA)",
+   "code": "412EE57B90CFD6666928A9151F7B226D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-26",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "40A7EF40AB37A3CCC47A192B7232007E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-27",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "BD5915480816CD6A7189B5F222649117",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-27",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Tamoio",
+   "code": "97FD58BD035404059EDEBF0F2A3D9D91",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-27",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "F498B8781FFF435CBB078B512EE33804",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-27",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "FF6903EAE1B36D92CE12C7EA6570459F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-27",
+   "mandante": "Sá Viana",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "C42608D8B8F2B1C2D42A6427F5D1E6DE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-27",
+   "mandante": "Farroupilha",
+   "placar": "0-2",
+   "visitante": "São Paulo",
+   "code": "510C6D721A00BBC7AEFEEEC8E488B5A3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-27",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "8E3AFA3AC15424B1EEAD8DC7FD990127",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-02-27",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "139D42AC9B12824F7D3A10ED78BD0785",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-02",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-1",
+   "visitante": "Cachoeira",
+   "code": "22F118868049280E7B80EAA9EDFD6E0B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-05",
+   "mandante": "Tamoio",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "AC570AA05B54BD5EADA97E1ECDDB422E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-05",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "2B0FACFAEC2BF3C9F5444BFFBF63990C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-05",
+   "mandante": "Barroso-São José",
+   "placar": "0-2",
+   "visitante": "Associação Caxias",
+   "code": "570FDC0CC6B6A97A66DA83EB54732F53",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-05",
+   "mandante": "Nacional(CA)",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "441ADC2EFF894D68863BD1EC87EEC371",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-05",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "35DF3E84160E22C2B557E21D400A42F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-05",
+   "mandante": "Sá Viana",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "D3270B45C726CE02FB6F09CBD6B2B8A5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-05",
+   "mandante": "Cachoeira",
+   "placar": "0-2",
+   "visitante": "Cruzeiro",
+   "code": "C1667282262D5645F8AB9843B5453EEB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-05",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Riograndense(SM)",
+   "code": "51D17E41ED8D512397C8184C44001AB1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-05",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "998E9B3DFADBBAB4EF26651037FEA719",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-05",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "2D00FFEC12ECEFE399AEEBB9BA3273F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-08",
+   "mandante": "Brasil",
+   "placar": "3-2",
+   "visitante": "Bagé",
+   "code": "791E67F2E9126ADF56000B450C08097B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-11",
+   "mandante": "Associação Caxias",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "610FE2B665E5A266CA5E6EEEADDC85C7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-11",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "997C7CD576DD027D7E34CB4069400203",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-12",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "7F9BC2E63E2DC8B0E0A1C0995BC7116A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-12",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Tamoio",
+   "code": "B89ECE3A18994A36147A934733C750C6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-12",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Barroso-São José",
+   "code": "EFF0549F0EEC0AAF23699FB1192A6A5C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-12",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Nacional(CA)",
+   "code": "2B8CB92F0A2D98EB06A2585FA46E7CE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-12",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Cachoeira",
+   "code": "8A3B42F1B442D46B55AFCC7276202746",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-12",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "124D79B42D8DB022E9AD5710F221D64C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-12",
+   "mandante": "Bagé",
+   "placar": "3-0",
+   "visitante": "São Paulo",
+   "code": "90AC982C46287BA43C83920B9F1A9BFD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-12",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Guarany(B)",
+   "code": "D052FB4B6960D15FFA0EE11B68CE7F14",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-16",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-0",
+   "visitante": "Sá Viana",
+   "code": "09789E6CD9BFA32E0F36C1937456D743",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-19",
+   "mandante": "Ypiranga",
+   "placar": "0-2",
+   "visitante": "Gaúcho",
+   "code": "E263D67780B5CDE7ED46A3F06BB24AF1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-19",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "B0EEE9941A01955C79C3F1E260200036",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-19",
+   "mandante": "Barroso-São José",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "0DFEA301FECD602DB937D0734825D4B6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-19",
+   "mandante": "Nacional(CA)",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "83DA89E2F6A5ED05231CCC96E2130E4B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-19",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Associação Caxias",
+   "code": "0DC85E786E424ED2E3F0932875575205",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-19",
+   "mandante": "Cachoeira",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "FD231C04E617DCD514AD9EFA41F1EEEB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-19",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "8D3A01D214C37297DEE173A874781021",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-19",
+   "mandante": "Bagé",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "F7494512C62A3DC5D5DA073F33EF3B60",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-22",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "A9408E8E134492459AC21DD29DFBDA37",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-22",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "code": "C93421ABC2C8292A61496941604EA6E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-25",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "Sá Viana",
+   "code": "F61139195613B329B066DA3D775A8B25",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-26",
+   "mandante": "Tamoio",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "C9812AE80C64E48859421442FC31AE94",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1972-03-26",
+   "mandante": "Nacional(CA)",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "262D9A271755C79C246F4397EF363BD5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-02",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "6B915F2E9D39CA693DAE30A8CDD1EF01",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-02",
+   "mandante": "Aimoré",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "2CECE71BFAE3D077AE9532FCB3CFF9E3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-02",
+   "mandante": "Gaúcho",
+   "placar": "3-1",
+   "visitante": "Novo Hamburgo",
+   "code": "B65D5F34EE8F3E10F56853EC5E441222",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-02",
+   "mandante": "Associação Caxias",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "955730953A5503BADEFEEDBA24CBAC29",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-02",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "1A066E05DF10C5E9F277DCB4F37E8961",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-09",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "D8212FEC7CBEDEF799E16A2A70B57836",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-09",
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "1955A994BB96BD54D6C6DC16D5E51108",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-09",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "4324B2D40C4684D3565A583C2BE85AF8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-09",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Associação Caxias",
+   "code": "DDAB60EA1D105EF01742268B55915EE6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-09",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Cruzeiro",
+   "code": "7E2623657D1B7479CBC438B7049EC700",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-15",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "9676B7F9076C71E0240608E7ED619BA8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-16",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "F33364D37440309C0AF49D091BFDBA43",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-16",
+   "mandante": "Associação Caxias",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "581AD977C9F144B96A0FB6E2F0BD0CBD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-16",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "C785F2F93834D8582F4AC9A3854854E4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-16",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "A8040B7FEA9CAA02683B52758058BC98",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-23",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "CEADB1D50CC6474CB66CBFEA082F5B6E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-23",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Cruzeiro",
+   "code": "8104CAF0753C940E2F5DBD26218F62E1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-23",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "DED9B804B2B0EFC49CE1F05457DC7802",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-23",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "44AF731489176B1DCE2A8A3319F9FE8A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-23",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Associação Caxias",
+   "code": "42F85591B7EA8055A86C20271BF1B5F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-29",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Associação Caxias",
+   "code": "07BAD1BF58A7902F30B6AEA8D94F9470",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-30",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "4DC0A304D2FFC9ADB2A9658815FD55AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-30",
+   "mandante": "Cruzeiro",
+   "placar": "0-2",
+   "visitante": "Novo Hamburgo",
+   "code": "C951492B99EDBDAC9BB17EC75CE9F400",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-30",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "941A50041F2AC169ED7F5E8C824DF6D2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-04-30",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "05A64A44023752424F8856BF159ACAD3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-06",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "773E9EA70654ADCE6E3569625CEB08D7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-06",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "9D67C04779FF1016FD2864621E1DF77C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-07",
+   "mandante": "Grêmio",
+   "placar": "4-1",
+   "visitante": "Esportivo",
+   "code": "E1D4343F90F77BD8D0D77DC5CE5F1969",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-07",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "4F4481F3AD47A9D2DCE98D8199BBE173",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-07",
+   "mandante": "Associação Caxias",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "8224E0351374130574799346034616E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-10",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "BFB9527A99D66A6C59583DCDDCEE1C7B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-11",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "BD61FDE84AD1A9E348C0FB3E34EECF99",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-14",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "DA720320DF12F50B78131FFCF48D0928",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-14",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "BA4295AFBB89BD4C8D63A8D05326B9E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-14",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "9A94C437826CFAED5BC9FE5B3FC056CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-20",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Associação Caxias",
+   "code": "3AA1E4F7BDF8988B617F4CD3AD901B1E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-20",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "00C55F3843870265C9C31E89E851ED54",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-21",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "0723BF66A0281CC994B69A0836F1239F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-21",
+   "mandante": "Esportivo",
+   "placar": "1-2",
+   "visitante": "Gaúcho",
+   "code": "6FFD9D4AFDFE7D757DFBEB5675B75EA0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-21",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "99C742AE64B4E8E4DD82F3198CCF1150",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-28",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "9BC670BE6FBF422CF72A419C7F63EE06",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-28",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "F2566EC475563E49CDAA40E3DB728DB5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-28",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "666B1A3B4C5BCACD99117A6AB89DF9D6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-28",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "8019BD4BFF6CA561F168D0E454C2B1ED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-05-28",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "A13AD809DD83E52964C05E0421959BF8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-04",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "53FA4206BD064E709A313B86A3802B72",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-04",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Santa Cruz",
+   "code": "30D4E62C63A5C448A6A9A77A97AB8DED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-04",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "9ACDF6E78E64B4D05D79BD36ED74B0EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-04",
+   "mandante": "Esportivo",
+   "placar": "3-0",
+   "visitante": "Cruzeiro",
+   "code": "93C36835B968544B4CF87CE21A4319E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-04",
+   "mandante": "Associação Caxias",
+   "placar": "0-2",
+   "visitante": "Aimoré",
+   "code": "4059F864992F3AEC7EBFFBDCDB14E98D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-11",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Cruzeiro",
+   "code": "AEF5FC3D7994B6B02D782CA10DD2AAC9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-11",
+   "mandante": "Gaúcho",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "B30FB6B1D8947D378EB9CE500D21728F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-11",
+   "mandante": "Associação Caxias",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "1A105EE25A9473B7B60EFAC9C8DB208E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-11",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "48E21844D0E8EA1AC0E42C645B84C041",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-11",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "6F6A5BEFA0F11FD97F3D8EE2499CE82A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-25",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "1563F87441D03A2822D604B892F40706",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-25",
+   "mandante": "Brasil",
+   "placar": "0-4",
+   "visitante": "Internacional",
+   "code": "EE78FFCB23F4951817D4EDD8BC37A5A7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-25",
+   "mandante": "Associação Caxias",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "49E1EB958C673DB8F64792911025CC32",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-25",
+   "mandante": "Esportivo",
+   "placar": "1-3",
+   "visitante": "Novo Hamburgo",
+   "code": "20966526B9A1E5AD320396CC63EDC772",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-25",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "098795AD88551F43E2E95C8A3CDD4FB9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-06-30",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "CCC490437CF9AE7F5A63974D687DFD1E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-01",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Cruzeiro",
+   "code": "CEBB8C37CB018216BA61380513050380",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-01",
+   "mandante": "Brasil",
+   "placar": "1-3",
+   "visitante": "Associação Caxias",
+   "code": "6DD175E4E34030BFE03BFD15F37F824A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-01",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "80B44F1DC762F589B34A40121E4BB157",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-01",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "4FE9F90750EEFE60676AEBD212FFF6A4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-08",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "B65F04FB404816EF7CA371F632308B08",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-08",
+   "mandante": "Internacional",
+   "placar": "6-2",
+   "visitante": "Santa Cruz",
+   "code": "BC2032612DE88F00D97D1B045611C2C6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-08",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "4B4667D3498C84C019BA4441B6EBAE43",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-08",
+   "mandante": "Associação Caxias",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "1EE4BFD02EC36F992A2663E83E3260D3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-09",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "97D0127A27C032C3B52AD8FEB5F15F4A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-16",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "8E8B3CB6ED528F0FC8155B8BC34E7111",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-16",
+   "mandante": "Aimoré",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "CDF28E5D196AD32B64B5332A5055B454",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-16",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Associação Caxias",
+   "code": "36397B11FED414F7D5B8348039BCD157",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-16",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "BB46964C3CB9532AB22BFA1E2233F5F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-16",
+   "mandante": "Santa Cruz",
+   "placar": "2-3",
+   "visitante": "Cruzeiro",
+   "code": "BAD048D828A90354129DA02F75D29E47",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-23",
+   "mandante": "Associação Caxias",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "19DF06A9FFBD6E7EB8159C86F122A726",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-23",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "D89BBC2AF66B711EE732B2F65A223A42",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-23",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "1C02D4477BFED9F04542FA3ABE72C9D3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-23",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "A2F133AF79D8E19047868065BA7F85EF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-23",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "570F503771402111E050A4542BE0EAF3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-29",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Associação Caxias",
+   "code": "3B1001D8AD5606894C0DD68887467A5A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-30",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "BC0561CD1A05D21A6CC3B633AE3D44B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-30",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "C696A2D68D64F5CFB936B9B38E90AA3B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-30",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "01B4F4D2D610B1E000C738E32663DBF5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-07-30",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "8904EBA8C9A2D573AA19A0B728DB706D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-08-05",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "07FBCD8F805503AE53849F408BF03022",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-08-06",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "529550208A6745FD360CEEC0DF90094A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-08-06",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "536E6BDA9D8A1DC70378DB2AA67C5990",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-08-06",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "62D837192ECF24F06DCFB26569DE56F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1972-08-06",
+   "mandante": "Gaúcho",
+   "placar": "0-2",
+   "visitante": "Associação Caxias",
+   "code": "284778D1326C1D37F4E10C5F4AFC2C6A",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A502B57353BDDF6F4B40958B2EE3D4D3&lang=pt-br",
+ "temporada_fn": "1972",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Grêmio",
+ "campeao": "Internacional"
+}

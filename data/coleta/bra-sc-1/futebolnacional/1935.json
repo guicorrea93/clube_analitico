@@ -1,0 +1,76 @@
+{
+ "jogos_registrados": "8",
+ "jogos_com_resultado": "8",
+ "gols": "37",
+ "completude": "51.25",
+ "campeao": "Figueirense",
+ "artilheiro": "Calico (Figueirense) 9 gols",
+ "observacoes": "Nos anos de 1924, 25, 26, 34, 35 e 36 o Campeonato Citadino de Florianópolis foi também homologado Campeonato Estadual pela FCF. Pesquisa: Lisandro Pavan Fontes: Jornal Diário da Tarde, de Florianópolis, 10 de setembro de 1941, coluna \"Um pouco de estatística\"; Livro \"85 Anos de Bola, Memória do Futebol Catarinense\" de Maury Dal Grande Borges",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1935-07-14",
+   "mandante": "Avahy",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-10-30",
+   "mandante": "Figueirense",
+   "placar": "2-2",
+   "visitante": "Íris",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-11-03",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Avahy",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "4-2",
+   "visitante": "Athletico Catharinense",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "5-0",
+   "visitante": "Tamandaré",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "2-2",
+   "visitante": "Íris",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Athletico Catharinense",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "9-1",
+   "visitante": "Tamandaré",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=699FA64B96A6F8E0DE2AA60D6853EFEE&lang=pt-br"
+}

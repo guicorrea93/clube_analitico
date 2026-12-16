@@ -1,0 +1,1653 @@
+{
+ "jogos_registrados": "182",
+ "jogos_com_resultado": "182",
+ "gols": "346",
+ "completude": "55.76",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-20",
+   "mandante": "Passo Fundo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "E3FB4E77326984B4328ED7CD7B5A5B4E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Grêmio",
+   "placar": "3-2",
+   "visitante": "Guarany(CA)",
+   "code": "4C00189D4FA8D0E93D10B0980CBFB49C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "AC1D07BCAD2BF81C34485391F9BCAF38",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Lajeadense",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "108D8B5D67FDE4F7E3D3B21360B00EAB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "160A11F6307DB8BF7A283565B99F1B60",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "96E360A616B32BCBF0D403ECE12BD97F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "BF6A48F5272EFCE210D0C5976D062B16",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "AB535521B8CA0BBC4C530CDBDE773DDC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "8CC2F1BEE0607875876EFBF3F6E33E13",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Guarany(CA)",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "F8ABF356AA3AC911BECC5D6C7ACA4D87",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Passo Fundo",
+   "code": "6EE61CEF95AEBFF3D2C938EA337AB8E7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Internacional(SM)",
+   "placar": "2-2",
+   "visitante": "São Paulo",
+   "code": "B999E3C8DE17DDA39374FEC569DFFEA4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Esportivo",
+   "placar": "2-2",
+   "visitante": "Santa Cruz",
+   "code": "A99CA931465B7974F395AEFD87924108",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-27",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "18942B04BBF35EDBC388109CF5DEF62F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "C8B72CE957BA91DE86B11A10325C702F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Passo Fundo",
+   "code": "56C1E57B02B627008594A9E360ABB738",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Juventude",
+   "placar": "3-2",
+   "visitante": "Santa Cruz",
+   "code": "E6C054F8923FD768B7FCB6E0FFA5FDFD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Lajeadense",
+   "code": "45C4FD448FB4C0210BAC2DCA3654AA0D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Aimoré",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "code": "AC9A40595FFB2A64CFEBA84015DBAA8A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Guarany(CA)",
+   "placar": "2-2",
+   "visitante": "São Paulo",
+   "code": "0D8FBF5F96BB8EF3FE31C5BB3EFAA941",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-01",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Lajeadense",
+   "code": "1A6847FEEF8A942B96D20687A295550C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-03",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "C9D487C5BA8E0F54019F2040E4C3BB29",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-03",
+   "mandante": "Passo Fundo",
+   "placar": "1-1",
+   "visitante": "Guarany(CA)",
+   "code": "C7C0F2B648CFEC4FC98070C76D995A4E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-03",
+   "mandante": "Lajeadense",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "4C2FF0A249CF22D5532969FA771AEA3F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-03",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "1C4C89DB7BB608E927F365FC89439B8A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-03",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "62C2BF089A58781DDB827973E35EFEC9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-04",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "299D86E89143AED44E028ED4A7790A8F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-04",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "4368E3420206D46D5A609E5EEA5C469A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "E2AF1EF2296C77737A64C173BB2BF5B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "C80D4BE536FBB2B374E8CF1A5F1BA7C4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "DEE545E970491C8D64B0BE12B47D265B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Santa Cruz",
+   "placar": "5-1",
+   "visitante": "Guarany(CA)",
+   "code": "C0B859AC1C26C4AF65320FD8CE9720B5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "52786650C868AA97E36853461E55436C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "2381FCFA8D5E1D27923F2D48A286D46A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Passo Fundo",
+   "placar": "1-2",
+   "visitante": "Aimoré",
+   "code": "A8E117805F527A08957E508467D558FC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-09",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "60C87AAA5C3ACB9BF61B969A02C4D34D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-09",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "4C0A696F47B50BDA158A4DAF96F3B1E9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-09",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "2A897B0A3DA5FB59B53C3BE87D6DE83C",
+   "nota": "[Sílvio 07, Daniel 37 | Dias 80]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-09",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "code": "CF00E776D522E6F2FF2195A3B753F89B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-09",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "3C9DD5CBCDB8464C33103F5934643A35",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-09",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Passo Fundo",
+   "code": "D815AEE8EA3FD259BCD6EFBDE0763B5C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-09",
+   "mandante": "Guarany(CA)",
+   "placar": "2-1",
+   "visitante": "Lajeadense",
+   "code": "47B0207D09911FADA882BAEF6118E8D7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-12",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "17E10E12594B7DF648647F3AE0169275",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Lajeadense",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "A819E48FEB22075FB46E41807B658F7F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Passo Fundo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "205B42EBEEA6FBFADDDDFBD5D86AD63B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "64E7E986FDC534B04C50649CC4F3E95E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Guarany(CA)",
+   "code": "33CDD6509422351BB29A6C4BE2A14964",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "FDA417281ED23A51BB0F8937FDCFFCF5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "São Paulo",
+   "placar": "3-1",
+   "visitante": "Aimoré",
+   "code": "5391CE90AD10760210E85B5576282AF8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1988-03-19",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "E641E755D8506F589E7D52981762FA40",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1988-03-20",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "2C02B4019A9723FD86B258CD4BBF2FD5",
+   "nota": "[Pen 4-3]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1988-03-23",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "B3B4A5CBBE9ECAC65D291A567E017DFA",
+   "nota": "[Grêmio campeão do 1º Turno. Ganhou um ponto extra para o Hexagonal final]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-26",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "B70C635E89B1FD1234768168AE2E2949",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-26",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "65BF6EC69A04F6D3F49C7369C235144A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-27",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "4592C92C8C713C688A16B859083F82F9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-27",
+   "mandante": "Guarany(CA)",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "E999B65BB66DD2F9F2D0D29AFB38D04C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-27",
+   "mandante": "Caxias",
+   "placar": "0-3",
+   "visitante": "Lajeadense",
+   "code": "993D709C1DC1F006BE1F4C5B7D9EC01D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-27",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Passo Fundo",
+   "code": "D244866BAFB0F8EB1649D950DBBD2851",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "3141794404A3E7860AF615DA6CE2AA4E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "B47AB15617F5CFFF3F35A3B50D72B0CF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Internacional(SM)",
+   "placar": "2-2",
+   "visitante": "Guarany(CA)",
+   "code": "1C2320EBDAD909C7127BC54ECEC4197A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Lajeadense",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "5284A6C990095129C64D430FF47E73F4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "C26BF9316F74CC489C99A2D8A61DD1F9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Passo Fundo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "F89C5433582BE04F6FFB07B940267DBE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-02",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "FE263A5B6AC1706ABCF0D2E2E54E6DD6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-02",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "65A645136D85CB484637F4C0BF4BE115",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-02",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "AA4659923AB4E7544B1537A6AE5CE260",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-02",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Passo Fundo",
+   "code": "39C2B655F6C559688093E1095A363645",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-02",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "0071674208B10170D615EADA2CFCE108",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-02",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Lajeadense",
+   "code": "C4892A98B8B83610D832D5A03CB2ED6A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Guarany(CA)",
+   "code": "7769D8F5DBA0126DEB927E6F71B97AAC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "35863335FFC0C5D2AB7E180D0E2201CC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "A9422166E267A150BB5E43813ADFF14D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Brasil",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "code": "59B7E1CA64A2F053D3AC846BD348C0E8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Grêmio",
+   "placar": "6-1",
+   "visitante": "São Paulo",
+   "code": "D6FDB7703E7CB0A852F4278962CC7F8F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-07",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "1B73A38F6336EB800D3742C5CD2F3FE8",
+   "nota": "[Zé Melo 24, Anchieta 85]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-09",
+   "mandante": "Brasil",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "9DD7E9EC70C01531FEDBB738FE7031E3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Juventude",
+   "code": "AAAD45195EE921923F62A94365C41F24",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "63AE6E5751912D74512DB935B0EDC995",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Guarany(CA)",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "FA1A1E0C52A759902FB080CEAC57DB4F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Passo Fundo",
+   "code": "A04EEECE689BED2D4422D81D98539AA5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "São Paulo",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "B60A3721AD1F57804B9C08C2E046A708",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "CBC65043B68FD8988FC511D1A3A09FF2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Guarany(CA)",
+   "code": "328A3D614A1F0A344723A86FDA9787A9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "5624798B0D2A9CE78D9F2BB1643C7F89",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "560FAFFFF69C6163FDDEA74B9AE2C7C7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Passo Fundo",
+   "placar": "1-1",
+   "visitante": "Lajeadense",
+   "code": "BECDBAC8F02F9B96CEF7BCFEBD9D77E7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "80B3B0EF9CF2528A74E2F51205C03ABE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-16",
+   "mandante": "Guarany(CA)",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "24EED951D5C9BE61A35E954D7B75FB5B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "8A63AABE8F47232BE9CA195E42B87C84",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "E2A6FBC756EC7C2C27DCDC0023698529",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Grêmio",
+   "placar": "4-2",
+   "visitante": "Caxias",
+   "code": "B907BEBC01E37BE66B3DB7A2A0206D92",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Lajeadense",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "8F2F197D9D35F162DCFB1F76FFB24A0C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Passo Fundo",
+   "placar": "1-2",
+   "visitante": "São Paulo",
+   "code": "12F166CC157B1D3C8001980449537FC6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1988-04-23",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "27F381997A1520E442548D2B3D374170",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1988-04-24",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "83238B1778EEA83C8204BE7888D6CE4A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1988-04-28",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "code": "969510E5F5DEBD4372D368D98D4697C6",
+   "nota": "[Grêmio conquista o 2º Turno e conquista um ponto para o Hexagonal]"
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-01",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "EAE07B71E93B02D95793C2C0D4CD3924",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-01",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "84579AF5E746314C3D03533F8CEB5F9F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-01",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Passo Fundo",
+   "code": "BF2433CA2CCFFD2AED0EA49A4FBB15A1",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-01",
+   "mandante": "Guarany(CA)",
+   "placar": "0-0",
+   "visitante": "Lajeadense",
+   "code": "112CE5D0FF0B2948227D8D5F69A63F23",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-04",
+   "mandante": "Passo Fundo",
+   "placar": "0-0",
+   "visitante": "Guarany(CA)",
+   "code": "E449E5D771AFE52D43A8C85F02067469",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-04",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "C4A56ED82EFDD42841825893A277C057",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-04",
+   "mandante": "Lajeadense",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "09A70B3CA3D8ECBA15B85E0183B89E06",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-04",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "37FB028644D19FA56BD4309B7E56955C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-07",
+   "mandante": "São Paulo",
+   "placar": "2-1",
+   "visitante": "Guarany(CA)",
+   "code": "7FB019DF0DBDDF02073309367CF2E771",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-08",
+   "mandante": "Aimoré",
+   "placar": "0-4",
+   "visitante": "Lajeadense",
+   "code": "994562C3388C2FB0A50B03F6CACEB786",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-08",
+   "mandante": "Passo Fundo",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "4A89E05F42D038B3990EC1788EF5B45E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-08",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "F7F8BBB6A1A491A03F4ED94BCF1829C2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-12",
+   "mandante": "Guarany(CA)",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "E9A3603D92223D94C41EBFC3D309D106",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-12",
+   "mandante": "Lajeadense",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "545F1B2608F5ECB3F82DD596798868EA",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-12",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Passo Fundo",
+   "code": "B732753F45339FEE45DF31EF0C453297",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-12",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "São Paulo",
+   "code": "1C2BED03BF0553622B0C84C24FBFDBF8",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-14",
+   "mandante": "São Paulo",
+   "placar": "0-1",
+   "visitante": "Passo Fundo",
+   "code": "7F172A252067C8DD658377B452C517AC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-15",
+   "mandante": "Guarany(CA)",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "352795B88F3C5303436E8A516162ABC9",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-15",
+   "mandante": "Esportivo",
+   "placar": "3-2",
+   "visitante": "Lajeadense",
+   "code": "90BDE44D3EFAC058D5E8D40BEA770F63",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-15",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "617BD4180BCE8701F969C14C09939FC5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-21",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "B60DF7A3FF920D46116DBE898108F9E5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-21",
+   "mandante": "Passo Fundo",
+   "placar": "2-1",
+   "visitante": "Lajeadense",
+   "code": "C63FA55745C99F2EE54059B48A510B00",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-21",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Guarany(CA)",
+   "code": "56EB8130C0BD54360E058642FC8B800C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-21",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "F2A94124379F06CE8EA1DBDFFC38ABC6",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-27",
+   "mandante": "Aimoré",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "A66189D96A9C7CD36978AAECA34F94E2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-29",
+   "mandante": "Guarany(CA)",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "D4A5996E6856198A88781BDC4D7AEBC4",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-30",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Passo Fundo",
+   "code": "C25C3FF1034C4CB71C2966F2F3170A0F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-05-30",
+   "mandante": "Lajeadense",
+   "placar": "4-0",
+   "visitante": "São Paulo",
+   "code": "C1D2C8E791F68742FAC0146AF3341012",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-04",
+   "mandante": "São Paulo",
+   "placar": "4-1",
+   "visitante": "Aimoré",
+   "code": "E805D5C61B27B6955CCAAB46584060F2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-05",
+   "mandante": "Passo Fundo",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "2521EF01F2B50C28356C1F8BFA9BDAD4",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-05",
+   "mandante": "Lajeadense",
+   "placar": "1-0",
+   "visitante": "Guarany(CA)",
+   "code": "1CBB3E13B8D07AB7D51229205CDA120E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-05",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "A9519B3EF14A94C691547FADA9C4B846",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-08",
+   "mandante": "Guarany(CA)",
+   "placar": "1-2",
+   "visitante": "Passo Fundo",
+   "code": "5C5715E8390DD8E11ACE821B2D3C8915",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-08",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Lajeadense",
+   "code": "DF602826246FF388D1925ACDEDAB64B8",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-08",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "864366D7FB3F8119C664D3DEC4DAEB61",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-09",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "8E67D333F9BC2CFD6CFEE0E47DE958F3",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-12",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "A9769889C94E4BE2248ADDCB25B27878",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-12",
+   "mandante": "Guarany(CA)",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "32CCE882F2F6F5DB21F3E30154D309A6",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-12",
+   "mandante": "Lajeadense",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "25C4E2350D7084DCFE8FCA219943860C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-12",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Passo Fundo",
+   "code": "738C612AF0BB07AC29B504711E84C42C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-15",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Lajeadense",
+   "code": "720EA3B3866ADEEA46B17693BB2FA1A9",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-15",
+   "mandante": "Passo Fundo",
+   "placar": "3-2",
+   "visitante": "Aimoré",
+   "code": "22B1348C28E3841EA5386A9ACE1BA8F3",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-15",
+   "mandante": "São Paulo",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "0BABAFD7C31FB9BC2DD567F955E3EF7D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-15",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Guarany(CA)",
+   "code": "3D180707D4AE93924C4725CA4FE2E976",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-18",
+   "mandante": "Aimoré",
+   "placar": "2-0",
+   "visitante": "Guarany(CA)",
+   "code": "CE3B40C4EA43A46096680FA3A20364A6",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-18",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "46DFD6A8A42F24745BC69D5214B32464",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-19",
+   "mandante": "Lajeadense",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "CBED127FD46BB83AE158CBD03D7694AB",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-19",
+   "mandante": "Passo Fundo",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "555609D555F7E310AA54EC968FEA970C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-22",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "9318CCFE07D104666211D7A3EBD3FD8F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-22",
+   "mandante": "Lajeadense",
+   "placar": "2-1",
+   "visitante": "Passo Fundo",
+   "code": "5D0985C35BBD0790CF05C839596E6ABF",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-22",
+   "mandante": "Guarany(CA)",
+   "placar": "3-2",
+   "visitante": "Brasil",
+   "code": "28255DF478CA91DCB8BB940A5E02999A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-22",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "228701E80C77A9C48E6CDA8B66842225",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-25",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Lajeadense",
+   "code": "B8A027BE9EFFC22DB0D3101B157D1702",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-25",
+   "mandante": "Passo Fundo",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "53F719CAFC6B5FA6DB9011C1D7441219",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-25",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "82A6D093AC1CA4CECEBF4F3116D9C568",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1988-06-25",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Guarany(CA)",
+   "code": "0BCD1FDAC89D2B499A687DC46F010973",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-04-30",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "75BF77849DE73F6726299A718A6BCAB2",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-01",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "CA61F387FB4EAB605A981599F34890B0",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-04",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "51ECC3EAB92E7F0C18567D97A06425A9",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-07",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "E7442C585E7493F53C5F78FD6B1717C6",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-08",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "9AD28FAC958D5E4F5551CED40064426E",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-10",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "E98968A89F1AAB86C870435F0B5AC75C",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-14",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "50E864EB4454CB4D35439FBC6C1FAFA5",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-15",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "36CEA95BAD7EE413A4A551A46E3B88AB",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-18",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "F5D46320CB7D91D3CECD39001115084F",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-21",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "95EDE40B5646C1410EB1DBB1FE3DEFE5",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-22",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "8691345BC1EC6C7D9216B3CF800D3A75",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-25",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "CC5F6F205F430D5D727FFC5F8A346A1C",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-28",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "D9240DCBAC090AEF804C937BA430598C",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-28",
+   "mandante": "Juventude",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "D3E839D024B7B7C42F5BE40ABFFBF4A3",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-29",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "C663471B3BA309A7FCB10DB83D913002",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-01",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "198F8D8EB27700A62243A66C569763E0",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-01",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "6BA63BE392D855CB9E42FDE80344E9A5",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-01",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "9A0849139771ACEFB6AE581882284286",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-04",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "441C6081FDDE4F40EE2A441ED3DC49CD",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-05",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "5B189DFEB0304C74BFF2AEC7F5BC1780",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-11",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "AE24E764AF4F90189EAE215880D1E765",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-12",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "3670DC49DD8AB9771B136BC3710B769D",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-12",
+   "mandante": "Grêmio",
+   "placar": "4-1",
+   "visitante": "Pelotas",
+   "code": "996A4A0950FF985278A57ABFE69FDD45",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-16",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "82D522E151E451079AE51686A7F35711",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-18",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "4444A9FF1CD4066E091FDE446930C87D",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-19",
+   "mandante": "Grêmio",
+   "placar": "3-3",
+   "visitante": "Internacional",
+   "code": "231ACA44AA262C2EF354C8B9D2FC9C97",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-25",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "61EBB418ACF9F185498A5AAECF86758B",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-26",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "3DC4BDCE58EACB094A0621226AFA02AE",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-26",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "F3566B650719CDE9A182B00976DF58DB",
+   "nota": "[Grêmio campeão gaúcho]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=E954AED30E974590E1E478EE7D983853&lang=pt-br",
+ "temporada_fn": "1988",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Internacional",
+ "campeao": "Grêmio"
+}

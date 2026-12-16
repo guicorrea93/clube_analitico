@@ -1,0 +1,51 @@
+{
+ "jogos_registrados": "4",
+ "jogos_com_resultado": "4",
+ "gols": "11",
+ "completude": "56.50",
+ "artilheiro": "Nestor (Cruzeiro)",
+ "observacoes": "Campeões Regionais: ZONA SERRA: Riograndense (Santa Maria) ZONA FRONTEIRA : Ferro Carril (Uruguaiana) ZONA METROPOLITANA: Cruzeiro (Porto Alegre) ZONA SUL: Guarany (Bagé) ZONA NOROESTE: Juventude (Caxias do Sul) Pesquisa: Santiago Reis da Cruz",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cruzeiro",
+   "placar": "4-1",
+   "visitante": "Juventude",
+   "code": "F361422EBDD05A50A51EDEA2D65AEED1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1929-10-12",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-2",
+   "visitante": "Cruzeiro",
+   "code": "2ECEB758D316B9162BD8536112CE78F6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1929-10-13",
+   "mandante": "Ferro Carril",
+   "placar": "0-3",
+   "visitante": "Guarany(B)",
+   "code": "B2DEE5536B4128A12E47D3279F4E412D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1929-10-15",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "D6C7453D6AF271CFAA883C0599BB7161",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=09EEC94987D479B9F8CF9AB19872D8B7&lang=pt-br",
+ "temporada_fn": "1929",
+ "campeao_fn": "Cruzeiro",
+ "vice_fn": "Guarany(B)",
+ "campeao": "Cruzeiro"
+}

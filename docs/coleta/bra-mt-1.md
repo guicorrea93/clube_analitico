@@ -1043,6 +1043,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: CEOV Operário x União-MT, ogol 2018-03-24); fica a do ogol
 - adversário diferente no ogol — RSSSF Dom Bosco-MT 0-0 Cuiabá, ogol Ação 0-0 Cuiabá (2018-03-22); fica a RSSSF
 - adversário diferente no ogol — RSSSF Cuiabá 1-0 Dom Bosco-MT, ogol Cuiabá 1-0 Ação (2018-03-25); fica a RSSSF
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: CEOV Operário x União-MT 2018-03-24 -> 2018-02-28, Futebol Nacional (1ª fase, 28/02; em 24/03 é o 1-1 das quartas; RC5-018))
 
 ### 2019
 

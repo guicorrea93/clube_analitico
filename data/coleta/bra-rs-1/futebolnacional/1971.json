@@ -1,0 +1,3219 @@
+{
+ "jogos_registrados": "356",
+ "jogos_com_resultado": "353",
+ "gols": "820",
+ "completude": "55.93",
+ "artilheiro": "Valdomiro (Internacional), Décio (Esportivo) 6 gols",
+ "observacoes": "Obs: Para fins de artilharia só foi contabilizado a Fase Final (pesquisar uma mais completa) Pesquisa: Rafael Bernardi Rizzon, João Lopes (Súmulas Tchê), Gerson Rodrigues Fontes: Jornais Gaúchos, Revista Placar",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-23",
+   "mandante": "Barroso-São José",
+   "placar": "0-2",
+   "visitante": "Esportivo",
+   "code": "837000C91BDC6A9908DFACE87FD9B3BF",
+   "nota": "[Frazão 25 (contra), Neca 59]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-24",
+   "mandante": "Tamoio",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "64AB2DABF227AEC8AE352276549189C7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-24",
+   "mandante": "Rio Grande",
+   "placar": "0-2",
+   "visitante": "Farroupilha",
+   "code": "51145AA9C8AA32FD8863C76A64C3F280",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-24",
+   "mandante": "Internacional(SM)",
+   "placar": "3-0",
+   "visitante": "Atlântico",
+   "code": "89A59C1790253C532A033F45266C97F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-24",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "95CF6CC1B93D70F36F4788AC38C4820F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-24",
+   "mandante": "Ypiranga",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "BEDE4FA56F8542C7208F43469508AE50",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-24",
+   "mandante": "Avenida",
+   "placar": "3-1",
+   "visitante": "São Paulo",
+   "code": "094838D8C86573833CCA9C3DD0F32251",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-24",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "AAA19124E7508DD4249A739ECDE597BE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-24",
+   "mandante": "Guarany(B)",
+   "placar": "2-1",
+   "visitante": "Riograndense(SM)",
+   "code": "048BDEC89450E2C88B5754436816E71D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-25",
+   "mandante": "Brasil",
+   "placar": "2-2",
+   "visitante": "Juventude",
+   "code": "91FFBC4BE0310C1485271A55E2A40EB8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-25",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Pelotas",
+   "code": "6A206E68C5976BD08442BD4C18437013",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-28",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "71C3DCF99ECC1ECC10EBF3DD340351EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-30",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Ypiranga",
+   "code": "F4EFB6AA5EB7BDA89699679A71335718",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-30",
+   "mandante": "Farroupilha",
+   "placar": "1-3",
+   "visitante": "Flamengo",
+   "code": "614A616DB51BC19F69CD171EEACDA021",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-30",
+   "mandante": "Guarany(B)",
+   "placar": "1-2",
+   "visitante": "Cruzeiro",
+   "code": "13B180124E3D389F7AE443FE4AA9D3E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-31",
+   "mandante": "Tamoio",
+   "placar": "5-0",
+   "visitante": "Atlântico",
+   "code": "969F8704C50D3BDF21DEBFEC979E0751",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-31",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Avenida",
+   "code": "B55B98D723388E0578E8F6B5B2FE408C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-31",
+   "mandante": "São Paulo",
+   "placar": "0-2",
+   "visitante": "Brasil",
+   "code": "F82856492068F954C26529086EACF957",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-31",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-2",
+   "visitante": "Barroso-São José",
+   "code": "5A6439C24493773E5F13F52BF35630F3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-31",
+   "mandante": "Bagé",
+   "placar": "1-2",
+   "visitante": "Novo Hamburgo",
+   "code": "B7EA5D44650E1E04856C404E69EE4919",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-31",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "079E156B2EC2667D60DFEC920CA822A1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-01-31",
+   "mandante": "Esportivo",
+   "placar": "3-2",
+   "visitante": "Internacional(SM)",
+   "code": "B0D0C8267CBFFFED58A6161F2B422E48",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-01",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Rio Grande",
+   "code": "9F8A231082416DA97106F713E1CAF563",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-06",
+   "mandante": "Barroso-São José",
+   "placar": "2-1",
+   "visitante": "Atlântico",
+   "code": "A558BE7082A7E81910CFBE23BFB041EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-06",
+   "mandante": "Gaúcho",
+   "placar": "4-0",
+   "visitante": "Rio Grande",
+   "code": "DB569623CA16839CDED156DFD331EBBB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-07",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "484EA0CCC228A458018C2DB8F51BF29A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-07",
+   "mandante": "São Paulo",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "E786A48126614D8FA4AD65C3D3FCA19F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-07",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "9752739564A12D323F90C71DD5CA4EB0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-07",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-2",
+   "visitante": "Cruzeiro",
+   "code": "5B8262A6A868F436E7C036DBA2EC7AA7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-07",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "E26013A2D5747E2D118D5F1C42907550",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-07",
+   "mandante": "Avenida",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "9DECFA27D2370E9696DC0E2AB1DB191F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-07",
+   "mandante": "Novo Hamburgo",
+   "placar": "4-0",
+   "visitante": "Riograndense(SM)",
+   "code": "5ECCFE22440DBD4DF2F17870461774B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-07",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Guarany(B)",
+   "code": "5D86E1C5BCE55443AFE2B8EBDEB9920B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-07",
+   "mandante": "Tamoio",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "08D5747F9A58977E834F75668225E91D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-13",
+   "mandante": "Esportivo",
+   "placar": "5-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "85288EFD887F46CC70FF1D8B85CC2099",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-13",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "7D11014532967505E57BF9C8C3715BAF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-14",
+   "mandante": "Atlântico",
+   "placar": "0-2",
+   "visitante": "Novo Hamburgo",
+   "code": "A3DA6401808ECB35139059CF5C92A360",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-14",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "0C6A9E877D8083E73791A2BAFD9794FD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-14",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Avenida",
+   "code": "4059EC17E6C93E0D784F4AC9A9C33A57",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-14",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Barroso-São José",
+   "code": "FC88B94928E54C1F3FC1E25AFF49E3D7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-14",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "9C4FDCC1803A80C1F08AFD4A61245C89",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-14",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Tamoio",
+   "code": "09A5D0BA3A44FDDA5E5558B3439CABA7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-14",
+   "mandante": "Bagé",
+   "placar": "2-1",
+   "visitante": "Rio Grande",
+   "code": "96F2CC16FAEF16C8AAB7A996FF56B686",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-14",
+   "mandante": "Cruzeiro",
+   "placar": "3-2",
+   "visitante": "Flamengo",
+   "code": "7A910815CF54CF7106D377428158D64C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-15",
+   "mandante": "Grêmio",
+   "placar": "5-0",
+   "visitante": "Farroupilha",
+   "code": "48908841CEBA6D34E550B4D7AEFE869D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-18",
+   "mandante": "Grêmio",
+   "placar": "5-3",
+   "visitante": "Aimoré",
+   "code": "BDEFFA7D32B5F49AFB76E060955A1D5F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-21",
+   "mandante": "Barroso-São José",
+   "placar": "3-1",
+   "visitante": "São Paulo",
+   "code": "78AE93BF602BB87C447C7A6E2A51996F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-21",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "29FC8BDBC7B04A0AB3513B52D6A5B3D6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-21",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-2",
+   "visitante": "Santa Cruz",
+   "code": "6EF1965B74ED0BFC65167C656D922CB4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-21",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "6C55302C31914613E9C63E9C5E263246",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-21",
+   "mandante": "Rio Grande",
+   "placar": "1-1",
+   "visitante": "Riograndense(SM)",
+   "code": "1830845C617AB6996B7D1F61A925CE10",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-21",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "553032CD258AE4811B67B7418A55E119",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-21",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "C1ECCD8F047F286A7EE1C65AC0F8FF4C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-21",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "9D00C73E1FC4980B521609D90C12A415",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-21",
+   "mandante": "Avenida",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "581C8FDE1DA7B0FE5B6680F3F1FF1F71",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-21",
+   "mandante": "Tamoio",
+   "placar": "3-0",
+   "visitante": "Farroupilha",
+   "code": "3469644543B30B5395166C7F84E5B900",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-25",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "E0AA1F3E7CD4F94060E35B93CA21C6DD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-27",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "9DA297EC5EA8645E6AB39921EDED5372",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-27",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Barroso-São José",
+   "code": "C8F57BDB6CC4E2DCFD8063E233B3E2F9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-28",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "C4636626EE9A9E0FBD96393A411CEE2D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-28",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "6931EFF2118102085B863FEC87E31882",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-28",
+   "mandante": "São Paulo",
+   "placar": "0-2",
+   "visitante": "Novo Hamburgo",
+   "code": "3F0112BB00C50D9B5788EDCDCEC3CCAD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-28",
+   "mandante": "Juventude",
+   "placar": "4-1",
+   "visitante": "Guarany(B)",
+   "code": "D7E117E870511113380211C00BF13008",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-28",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-0",
+   "visitante": "Avenida",
+   "code": "BCA45BBF3D3E0CDAB07D5FACB2C186B0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-28",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Internacional(SM)",
+   "code": "D4CAD4B99569C6E071A37FD3B280FEB1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-28",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "AE80AFD847EF121BFC27A6E11DCBAF9C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-28",
+   "mandante": "Atlântico",
+   "placar": "1-1",
+   "visitante": "Rio Grande",
+   "code": "9EF1F57CB5625562508833464617A950",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-28",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Tamoio",
+   "code": "91CB96C2E707CC5A23C453839DA44A0D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-02-28",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "34DAE8F2584C4451CE3331AA75C1380F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-03",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Internacional(SM)",
+   "code": "0FC18AE311AAA461C51F6EB9A9BBC333",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-06",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "25E041F100D1530341E711984F3AB936",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-06",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "8DB256297E4A800D6B51DA3228C1B482",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-07",
+   "mandante": "Barroso-São José",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "D78937FAAF50682CF8DE138060004953",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-07",
+   "mandante": "Tamoio",
+   "placar": "0-2",
+   "visitante": "Cruzeiro",
+   "code": "05D8E7CBA4169E7AC19A8D4B12A792E5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-07",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "546BA072ABF877691CE8028CB8497468",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-07",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "C24749B5F8BF0A45FB09726E9213126C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-07",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Flamengo",
+   "code": "9783D99C92D77D08C4EA47F1EA1F89CC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-07",
+   "mandante": "14 de Julho(PF)",
+   "placar": "3-4",
+   "visitante": "Juventude",
+   "code": "7CA9A58A90FC51BAE2614E197B1D499B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-07",
+   "mandante": "Atlântico",
+   "placar": "0-4",
+   "visitante": "Avenida",
+   "code": "5EB795B63B713C9C99F1F596C0FF17A9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-07",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Rio Grande",
+   "code": "AE1915058DEB6F7DA9C99E31FC94FD43",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-07",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "C8D7AD36C0BEF4E2CDCAE04EAEB667B0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-13",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Tamoio",
+   "code": "896C5DCED633B9832791E3BCEAB9AB7E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-14",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "Avenida",
+   "code": "C28C3400CC4D3F2F17596A3EEBB5C09A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-14",
+   "mandante": "São Paulo",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "48EB9BF4A8AB04A54FD7BB9DAC4F116D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-14",
+   "mandante": "Atlântico",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "150FDF316C78FC859289369D1092A5F9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-14",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "80F9D6E6D5E01FB66A372AE404C7ECB3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-14",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "8271E23D9F46C4CE124352249C573EB6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-14",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "1BF1EC4DC158D38EDC82B460CDB29DAB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-14",
+   "mandante": "Aimoré",
+   "placar": "2-0",
+   "visitante": "Rio Grande",
+   "code": "0B15DBCFF0EF654E81E787C899C4FD68",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-14",
+   "mandante": "Gaúcho",
+   "placar": "4-1",
+   "visitante": "Brasil",
+   "code": "FCDF44AE2A97B869C6208866C8708423",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-15",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Barroso-São José",
+   "code": "6A71CA78581214FA5BB4742CE71C8966",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-17",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "3750099F3B2C1FAFDA1BD27D289ED2F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-20",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "453B8CFFE5A52713AC5730365B8C83DC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-20",
+   "mandante": "Rio Grande",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "86ED8468E5BE5271639AA23EFC8BC1E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-20",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Farroupilha",
+   "code": "DCB5C8CAECD6C6835CCA0DB17599B38E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-21",
+   "mandante": "Barroso-São José",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "FB2A78F93248B79DC82D7BB43FF1CB34",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-21",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Bagé",
+   "code": "A86C08D00B9C11531E2387790FCDEE61",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-21",
+   "mandante": "Flamengo",
+   "placar": "7-1",
+   "visitante": "Riograndense(SM)",
+   "code": "D7A772B765BD60BA8DC98EC95ED42936",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-21",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "342E24BBE52DD4512053F53DEA1C6353",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-21",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "8D78634A0AF0A903C37C2A4BEDEF9105",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-21",
+   "mandante": "Atlântico",
+   "placar": "1-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "7BE819BEF1CBE782E8BCE527C07ECA85",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-21",
+   "mandante": "Avenida",
+   "placar": "1-4",
+   "visitante": "Aimoré",
+   "code": "F6BAEDC217D957D0FC8F1F1E38532D14",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-21",
+   "mandante": "Internacional(SM)",
+   "placar": "4-0",
+   "visitante": "São Paulo",
+   "code": "C8F533D70766A92293BA838C6121C4F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-21",
+   "mandante": "Tamoio",
+   "placar": "1-2",
+   "visitante": "Juventude",
+   "code": "6DBAF752896C01D7EE609C3D935541B2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-27",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "FCE21C7BC387AA3799CF07114A353406",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-27",
+   "mandante": "Rio Grande",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "35A0CE64FB3036A6B843A7C3EB096B12",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-28",
+   "mandante": "Bagé",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "05379DA05E124F629657A93188ACC1D0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-28",
+   "mandante": "Atlântico",
+   "placar": "1-2",
+   "visitante": "Flamengo",
+   "code": "738256200CAE0D4CAA57B106D26014E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-28",
+   "mandante": "Santa Cruz",
+   "placar": "2-3",
+   "visitante": "14 de Julho(PF)",
+   "code": "8B0605BC6A26A636E63340044D35D42C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-28",
+   "mandante": "Riograndense(SM)",
+   "placar": "4-2",
+   "visitante": "Brasil",
+   "code": "B7DB11DFA38A67687F6318CDB038794D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-28",
+   "mandante": "Aimoré",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "B19B1878EE7D4D7183DE3EDAAF468F9E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-28",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Tamoio",
+   "code": "793D6EA922CCB3D62DD60205C9E3CE65",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-28",
+   "mandante": "Juventude",
+   "placar": "2-3",
+   "visitante": "Barroso-São José",
+   "code": "9DB80ECD77BC31ABD914401A0BEA8203",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-28",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "15A54C0387765244FA081494F4087F85",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-28",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "1CDF75ECB12CBA6603067964B9B6FE4C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-28",
+   "mandante": "Cruzeiro",
+   "placar": "5-0",
+   "visitante": "Avenida",
+   "code": "07298CB68DF1145313E20F9978F32F31",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-31",
+   "mandante": "Tamoio",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "6FA16865E7FAC2DF4488183F49A25399",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-31",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "AF7DCBE0F6ADD69A1F732296CBE52190",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-31",
+   "mandante": "Atlântico",
+   "placar": "1-2",
+   "visitante": "Riograndense(SM)",
+   "code": "96E26941FD9C01F8111294EEB8827FE3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-31",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Avenida",
+   "code": "DF133E22D50E08FE78855242150DFFF4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-31",
+   "mandante": "São Paulo",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "612630A78DFD15E4126BF254576CB3EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-31",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "Barroso-São José",
+   "code": "93028A4CC7AE31309857C30B27278D12",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-31",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "FE9262F2568C8295BD08C9BCBBE1DD2D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-31",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Bagé",
+   "code": "5F23A5AC68B984B76573E2E24D703896",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-03-31",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Rio Grande",
+   "code": "D1C8863662DA490001BEA5A72A2AC0D5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-01",
+   "mandante": "Ypiranga",
+   "placar": "0-2",
+   "visitante": "Esportivo",
+   "code": "0FD298E1A1D5A1624A98242563A01B59",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-01",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "E65C1729415DFF66E146960EF9E5933D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-03",
+   "mandante": "Barroso-São José",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "A34E5EA4F0676C2B73F4E6E916C13C38",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-04",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "C593F93C2F6424407F7C8F88D602D1B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-04",
+   "mandante": "Avenida",
+   "placar": "3-1",
+   "visitante": "Esportivo",
+   "code": "AE5AE0A05488AE95A5876EB04B676062",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-04",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "Atlântico",
+   "code": "0B6338C1806E5B1975B18D993180439B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-04",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "A50B9AACAF5AB41E7149E81010C458F0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-04",
+   "mandante": "14 de Julho(PF)",
+   "placar": "3-0",
+   "visitante": "São Paulo",
+   "code": "C6D951DDA46F1A2D718451BF554279CC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-04",
+   "mandante": "Guarany(B)",
+   "placar": "3-0",
+   "visitante": "Farroupilha",
+   "code": "F2309E2362D0F13573200861FC8235D9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-04",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "1199E739A76FE35AA99AFB371CEE9A52",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-04",
+   "mandante": "Tamoio",
+   "placar": "1-2",
+   "visitante": "Bagé",
+   "code": "C555631ADF26265F22E65B41415FDBE2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-04",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "9CC03CC617A9885A4905D6263E83830F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-05",
+   "mandante": "Grêmio",
+   "placar": "5-0",
+   "visitante": "Riograndense(SM)",
+   "code": "5671780825FD773E13B960CA3CEAC311",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-07",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "B5AB67B5611F92150BFF396639D51A02",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-07",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "FBF7B582B6A6F8D3CCF3407B86346C7D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-08",
+   "mandante": "São Paulo",
+   "placar": "1-2",
+   "visitante": "Flamengo",
+   "code": "A69A7B00640E6A7545AEAD3A2157D4B1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-08",
+   "mandante": "Bagé",
+   "placar": "0-3",
+   "visitante": "Esportivo",
+   "code": "E4296B31154ED8FF8EAC728823AED1F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-08",
+   "mandante": "Atlântico",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "E6A40327C7E02EE9BE0781D786605175",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-08",
+   "mandante": "Santa Cruz",
+   "placar": "5-2",
+   "visitante": "Farroupilha",
+   "code": "DDE736D41B46C6FE973A2C22D6811707",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-08",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-3",
+   "visitante": "Cruzeiro",
+   "code": "85DE26BF82EABC7E7725BC1EBA5BBF09",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-08",
+   "mandante": "Novo Hamburgo",
+   "placar": "5-2",
+   "visitante": "Avenida",
+   "code": "48B4C16C095C473BCAD4D16E8B5C59F0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-08",
+   "mandante": "Tamoio",
+   "placar": "3-3",
+   "visitante": "Internacional(SM)",
+   "code": "198B40BB92EF2DD37DCDB54C4DEA3F10",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "ACA9809E3BDC1298C6EED6DA2A224687",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Farroupilha",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "ED5A991678B615B9D5F23C415021BFAD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Barroso-São José",
+   "placar": "5-2",
+   "visitante": "Tamoio",
+   "code": "B96DE6714C9073DEF0F203A46B35C70C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "4AB97C63C8813B47DB7B8ACDA5B15A27",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Rio Grande",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "AFCC790C0B1B0B3E1204041E8F5BA6C4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Juventude",
+   "placar": "4-1",
+   "visitante": "Santa Cruz",
+   "code": "3E63D6EBDAEA51B8144749B99A329382",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Atlântico",
+   "code": "1A1EFBDB89C0775031364E659B19783C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Bagé",
+   "placar": "4-2",
+   "visitante": "Riograndense(SM)",
+   "code": "00DB88D7CEF7CBA67D77012101231FD2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Ypiranga",
+   "placar": "3-0",
+   "visitante": "Guarany(B)",
+   "code": "F77799C160C23B1FE599B97330AFED1E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Avenida",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "05A43370E12EE045E70E7A1D9A75C529",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-11",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "B00C4C6FC2114D2E4EBEA4B26A8E4980",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-14",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "2542D52CAD25E884F21D2F323FF8268F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-14",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "CB14C6EEACC15CE7B4D3EED9733F44E2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-14",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Rio Grande",
+   "code": "7322EBF8B4A5A8225D1824A1A6181561",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "Esportivo",
+   "placar": "5-2",
+   "visitante": "Grêmio",
+   "code": "8EA0AB647133A71B01F294997524293D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "32BBA5C54CDCDBABEDEBA264291AC6F6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "Barroso-São José",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "5B7112DD8C359FB102A9E5248B2FF958",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "Farroupilha",
+   "placar": "2-2",
+   "visitante": "Cruzeiro",
+   "code": "776448323BB00E6B20C33F9F75F6AF34",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "82759FB5F5A883EFD50E7B7BCE684E58",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "F1873EA2E77F7F1BF747D8D66BACA66A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "Atlântico",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "BC7CF79A5CBB6CA563D9AB97792DCBD9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "EF2F3B70F0E2A81D2A08DE8A8F820081",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "D37455B8687602001A2BAAEB385C6EC5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Avenida",
+   "code": "9F0F36DE1F8A61695689F11C28FD9E73",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-18",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "8F5FF50C42A90F2DA0CDEB33262FC6CD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-21",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "6444D74C9050846B820AF2015AFF9006",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-21",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "EF42ABC3B7F942E90D40CCE84B112230",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-21",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "47222EF583A00A011A46BF88E8D62D33",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-21",
+   "mandante": "Rio Grande",
+   "placar": "0-1",
+   "visitante": "Barroso-São José",
+   "code": "09DD3F2BE2C98632631C28B5600F970D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-21",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "D7BE6BD0700C11C9250F5E5382AF0857",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-21",
+   "mandante": "Avenida",
+   "placar": "0-1",
+   "visitante": "Tamoio",
+   "code": "810BF958670A7F99F73DD83872B457F6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-21",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "673DF9CE60C5082CA7DC7435DE952AC2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-21",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "code": "949532579C8BAE56EF5283F23FD90B45",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-21",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Atlântico",
+   "code": "A5CD0101808A9F9E65EBA4B9B9BB6684",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-22",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "DE5D718FB75DD836A684585A207B06F0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-22",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "CE62C5164473C1FFF4EB6366DE01A706",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-25",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "3CF60F6C603CC367ACD6F2223F761226",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-25",
+   "mandante": "Internacional(SM)",
+   "placar": "3-3",
+   "visitante": "Novo Hamburgo",
+   "code": "8DCF457C6807D8325A70FDA253D8300D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-25",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "B958763A7F0379933B1FD95DD4FB6ADA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-25",
+   "mandante": "São Paulo",
+   "placar": "3-0",
+   "visitante": "Atlântico",
+   "code": "33BA7E7F9EC1EA102EFC18DF80EA82FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-25",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Barroso-São José",
+   "code": "09A4B01844A06C3A91777793229EF4D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-25",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "E1572FAC8A115EB5C3798FBFBCEB9F81",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-25",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "AB38603ABF5132E4E408F7CE76DFABA6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-25",
+   "mandante": "Pelotas",
+   "placar": "2-4",
+   "visitante": "Internacional",
+   "code": "DB85D7D38C5E2F71541DF12A12FC26AD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-25",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "98BD0237F39B2B8CA30ABC26E21BFD91",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-25",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Tamoio",
+   "code": "8A2826B50F3F3BEEB8DA1086EB08E1EE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-26",
+   "mandante": "Avenida",
+   "placar": "4-2",
+   "visitante": "Rio Grande",
+   "code": "FE01C7E24E908FE5625778D5E0262591",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-28",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Riograndense(SM)",
+   "code": "D3D2935DCEE6F77B711F2A59615962EF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-28",
+   "mandante": "Barroso-São José",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "code": "A21DA668F453669AE2ECD61F7C7FB678",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-04-28",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "C40B1DF96860E77D534885824FA3780A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-02",
+   "mandante": "Atlântico",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "9845D80B57A8DD489EF9F18AF5C1B840",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-02",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "E30DEAAF8CA56F329BD8F6E7E992528C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-02",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "8A3157B1BC71DC7CEDC4B48701457993",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-02",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "F93DCC186FC3E2C667F6EF175854598D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-02",
+   "mandante": "Rio Grande",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "97A507965B141B63EC0C18F06FC23E9A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-02",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "4591839B7DC71D4466B0A5DC86386CFB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-02",
+   "mandante": "Bagé",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "670858DAB08A4A09776F990A703AA790",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-02",
+   "mandante": "Avenida",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "D36B1FB01ED3E62A4CD2FD1660669DF5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-02",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-2",
+   "visitante": "Santa Cruz",
+   "code": "CDCBAB97E24F2BC5216D4598BBAE95DA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-02",
+   "mandante": "Tamoio",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "AF697620249F591D3B65F3127F690ECB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-05",
+   "mandante": "Bagé",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "AAD2BE2C7D3A6B16B380DB4395CE4C06",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-05",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "EC0ED9EED8D53A9514DD0B44D54C83F1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-08",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "4F07037F1B435F2575DB414EDA0D677C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-09",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "80F85F8EB43B30E7BC1B679D91D350B6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-09",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "07E19FCD95E9CED14350A46EABD86848",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-09",
+   "mandante": "São Paulo",
+   "placar": "2-3",
+   "visitante": "Juventude",
+   "code": "1DF6F9F249A77B9F78F4A31AECCE4DE0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-09",
+   "mandante": "Atlântico",
+   "placar": "3-3",
+   "visitante": "Bagé",
+   "code": "F0C6FB4BA3A2D0CF52F18BEDFDBD8927",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-09",
+   "mandante": "Tamoio",
+   "placar": "1-0",
+   "visitante": "Riograndense(SM)",
+   "code": "E5B2417A96C78F2C34FDE7619BF59A7A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-09",
+   "mandante": "Guarany(B)",
+   "placar": "2-0",
+   "visitante": "Avenida",
+   "code": "B7CEE1E6C22D3B5DA06882A1CF16D4BE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-09",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "1A302935F425C93FB052C92E0A181032",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-09",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-0",
+   "visitante": "Rio Grande",
+   "code": "D9598413E688506F5DF53664A18976C3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-09",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "code": "6B06CE6D50E191FCB631207BC19CB2E9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-09",
+   "mandante": "Aimoré",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "A49C618C02B39138113E8F4AE670EBAA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-12",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Barroso-São José",
+   "code": "7455AE91623BD6E9D7941B04588B8C62",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-12",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Rio Grande",
+   "code": "9ED359203EE9B3C55CC537E4F3A0D3AB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-12",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "C1A605C5EB656C16370C641417E3768A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-12",
+   "mandante": "Internacional",
+   "placar": "6-0",
+   "visitante": "São Paulo",
+   "code": "45B7D504783BDEEBB38327905D477D25",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Rio Grande",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "AA932C587201FE03E13936AD2F2DD208",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Atlântico",
+   "code": "1E92343E34FE34B305B0271CA85E77C7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "E3653397459709126FF0320A8F7C25DB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Riograndense(SM)",
+   "code": "1C59B9C3AEEB3474C970CA1CD6620F1C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Barroso-São José",
+   "code": "6BB076B4DA4D24FBCCA7488FACF65547",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "8662EC6357F087FE909FD9C8B63D96F6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "68101CD3CFDA10434F80A0F72824CAC4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Novo Hamburgo",
+   "placar": "5-0",
+   "visitante": "Tamoio",
+   "code": "26A349CF54CA108787D7B7F4EC704AEC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Farroupilha",
+   "code": "47B5B77DB2B27121977614980ADD9B25",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "54EF48FCB52E445689D1F96FE0DE6CB6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-16",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Avenida",
+   "code": "B0F306132675B1B445D665F36F2EBAC5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-22",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "85FE0F698D12DDEF623B429377157B09",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-22",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "F5DE6610B15BCDC84BF70212EB26A9A5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-23",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Atlântico",
+   "code": "44D8CD25791FE6B6022CF22C9F3EF0EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-23",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "67F52A22F44FA1B7C588F92BF36B7A6B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-23",
+   "mandante": "São Paulo",
+   "placar": "2-4",
+   "visitante": "Cruzeiro",
+   "code": "C9681E623B045A4DA247C416D94B4C60",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-23",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "77BB0A4DD8C55DFA95445E79DD4445DD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-23",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "65E883EBCEC82C18668DAB43903116C2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-23",
+   "mandante": "Avenida",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "4E519B6E623E1C0CE731FEB81BA499CE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-23",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "DE8ACDCA62C7315482D7A0AD367ED584",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-23",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "8AB007DFF16FEC54C4FFD7FD36584F33",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-23",
+   "mandante": "Esportivo",
+   "placar": "4-2",
+   "visitante": "Santa Cruz",
+   "code": "478F409C28DAC044D9874447225B538B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-23",
+   "mandante": "Tamoio",
+   "placar": "0-1",
+   "visitante": "Rio Grande",
+   "code": "99DA928C9B36038B9F8CC6D9984F525B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-29",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "Barroso-São José",
+   "code": "39C2D61F62BE6D3898E67BFEE0269B00",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-29",
+   "mandante": "Novo Hamburgo",
+   "placar": "3-1",
+   "visitante": "Aimoré",
+   "code": "67C61A70272A34D01DCB36200F54B470",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-30",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "0AF9A7C497B4221C01491CDC40C55147",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-30",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "F5738F47B13313067C12C3AACDBA3DD7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-30",
+   "mandante": "São Paulo",
+   "placar": "2-0",
+   "visitante": "Rio Grande",
+   "code": "5C76BDCFEEB0858CCE765C0EE67AB18E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-30",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "299BACC8B065341E03947E9872C7CE3B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-30",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "D43A894ECD627769EABA13DF157296F1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-30",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "8B006A061B705B347E9DE4DC91B9AADF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-30",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Atlântico",
+   "code": "395743E4F2259647685C12214B118064",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-30",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Avenida",
+   "code": "DCB3552144882683121B4E547120CAE1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-30",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Riograndense(SM)",
+   "code": "90091FCC82381C91E2D929B3A8662DD2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-05-30",
+   "mandante": "Tamoio",
+   "placar": "2-4",
+   "visitante": "Esportivo",
+   "code": "6843CFA029764D0424B6CF31742C18D5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-05",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Bagé",
+   "code": "3C5C3709965F5433BEFB55F5689EF5EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Cruzeiro",
+   "placar": "6-0",
+   "visitante": "Atlântico",
+   "code": "6D0935426A46E09CCBD9B5F76E1DEE67",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Farroupilha",
+   "placar": "0-2",
+   "visitante": "São Paulo",
+   "code": "137DAEDDEA1B1510AA29F3DABB730018",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Rio Grande",
+   "placar": "0-4",
+   "visitante": "Novo Hamburgo",
+   "code": "2BB27F51D8C311DCD0C35D42820F215E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "A29B00F9A03110661F049EAADF80B683",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "802704067DB7B099BE8ED2B2F1C82C8A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "067CF3A19D2DDB6C9E6D2F737F56D8FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Ypiranga",
+   "placar": "4-0",
+   "visitante": "Tamoio",
+   "code": "5417D185DD2B62709F53EEC1664ED6D6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Avenida",
+   "placar": "1-2",
+   "visitante": "Barroso-São José",
+   "code": "8E82A55A2D439B4D044F0DBE7D9C717D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Internacional(SM)",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "0DE6E57F5381E7C1D69450A20D0E192D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "D27F845613B04E60BB77E2662A20629E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-06",
+   "mandante": "Esportivo",
+   "placar": "5-1",
+   "visitante": "Riograndense(SM)",
+   "code": "806454D05B94175961FF9390D5B4598A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-10",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "C861E572556C95C614B8C558AAAFE396",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-10",
+   "mandante": "Barroso-São José",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "55749F51811749AF5BAEFC4A69E0D226",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-12",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "95C79833A5B9674906BC7E01BBEAADE1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-13",
+   "mandante": "Barroso-São José",
+   "placar": "6-1",
+   "visitante": "Internacional(SM)",
+   "code": "8193E968E4CE827F043060EEE1004183",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-13",
+   "mandante": "Brasil",
+   "placar": "2-2",
+   "visitante": "Flamengo",
+   "code": "7709E358A5322716A411F6DF1E8EA98B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-13",
+   "mandante": "Rio Grande",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "2FC6E8D1EA3D3484A0A74DE4F81A2AE7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-13",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "16A570D63422D38C029C7BDA6C3EE8F1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-13",
+   "mandante": "Santa Cruz",
+   "placar": "1-3",
+   "visitante": "São Paulo",
+   "code": "6CBB2518CAAAF7027059BFB91746E478",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-13",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "B17F8F659791F9FB061D91096C6D2F9E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-13",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "41ED54DC2754585548E1E33ACE06791C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-13",
+   "mandante": "Tamoio",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "2CA72FF2D45AAE967245E3CB735C76CE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-13",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "A375B0E176BFC153D802B1032EC9A939",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-16",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "EDDB528E992B61D8E1E095A0CE8F4218",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-16",
+   "mandante": "Juventude",
+   "placar": "3-2",
+   "visitante": "Aimoré",
+   "code": "A01F3E8CF0376686EB0681BA91510E29",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-19",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "96145764AEAE52D817179B131C816937",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-19",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "A31D8026003C087D9E4D24447FC6E476",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "B7B25962EE50160BF36C2289C940A270",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Avenida",
+   "code": "D46A2C03CBDE59FD5284D7E7414A341C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Riograndense(SM)",
+   "code": "56C28E914A3BFBCA8DCA28AA7C016651",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "Flamengo",
+   "placar": "4-0",
+   "visitante": "Tamoio",
+   "code": "EFE60AC63CDCBC6A1B45EE93494541CE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-1",
+   "visitante": "Barroso-São José",
+   "code": "830C92DCDA32AEC8FC1CEE68CF02A129",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "Guarany(B)",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "08108A5630C2762513BAB60DDB65498E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "Ypiranga",
+   "placar": "2-2",
+   "visitante": "Rio Grande",
+   "code": "6664205759A8E3FB1A53AB8E5C76AECC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "Santa Cruz",
+   "placar": "4-1",
+   "visitante": "Atlântico",
+   "code": "8301E1665D369C9D8112E8B8D5CC0FCA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "EF86F063F2D08208B1D18605FC44B967",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "Esportivo",
+   "placar": "4-0",
+   "visitante": "Pelotas",
+   "code": "30DF3B6D50D35C81C1F95D18C341068A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "Farroupilha",
+   "placar": "-",
+   "visitante": "Atlântico",
+   "code": "4A0CDFDDD8427370BE56A0CEEC80CCA3",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "São Paulo",
+   "placar": "-",
+   "visitante": "Esportivo",
+   "code": "70C004A369B4000C404516E50BFAF4E6",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1971-06-20",
+   "mandante": "14 de Julho(PF)",
+   "placar": "-",
+   "visitante": "Farroupilha",
+   "code": "BE1C39E3B6E7A34BB2CE276003EB80E0",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-06-26",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "2ACE7A463EE1EF9E9B345E3CAF6B131A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-06-27",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "056144ABA9CE136211484B2BD357A2ED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-06-27",
+   "mandante": "Flamengo",
+   "placar": "2-3",
+   "visitante": "Esportivo",
+   "code": "8CCE639C6E2F80DA1DC8C07370F3100F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-06-27",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Barroso-São José",
+   "code": "E9C00E936D039389DE9E986E713792D3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-06-30",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Barroso-São José",
+   "code": "BABC88FD7BEB22E729191F105D849445",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-06-30",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "AD4D0139CBA84E0829C53635A42CE469",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-06-30",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "2B9E04E166D31927B3635F9F85190CFE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-01",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "A5251CA3BA1476A1980A5914EA07F846",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-03",
+   "mandante": "Barroso-São José",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "810FE75A2066BDF4043CBB5E8B426A62",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-04",
+   "mandante": "Grêmio",
+   "placar": "0-1",
+   "visitante": "Cruzeiro",
+   "code": "48482FE365DA827D793C680274A19C24",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-04",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "8D1EF350815BFD9B5C41ED7B65DBA280",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-04",
+   "mandante": "Flamengo",
+   "placar": "1-2",
+   "visitante": "Novo Hamburgo",
+   "code": "8E644625D951A94D18E3C17C4FF0B6C1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-07",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "101D6379E2BA1D711FC43DB0CA1BC083",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-07",
+   "mandante": "Esportivo",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "6733E10B6684EB2FB75BA6A74D883BDA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-07",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Barroso-São José",
+   "code": "0EC7987B4320F2CDA9A176C0F90012BF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-07",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "1DAE7AEE184AF8097830770F22DFB63E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-10",
+   "mandante": "Cruzeiro",
+   "placar": "2-1",
+   "visitante": "Barroso-São José",
+   "code": "1684231ECB7E4369999C0B4F9794303A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-11",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "E7A4F81EBB56CD17FA1E586807DA44A7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-11",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "2DC6916E1CA884A640E93E3BB2B595B0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-11",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "9C6D86372350BA9A8106B77B58489242",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-14",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "3F90C6371642AEE40682B3802A3F62E7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-14",
+   "mandante": "Gaúcho",
+   "placar": "1-3",
+   "visitante": "Barroso-São José",
+   "code": "A248F625E2B0E20D561D4A88CA0D9C98",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-14",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "800F68819E70C829A69F2056B2042925",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-15",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "806462D152119C15533C9BEEA44D7631",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-17",
+   "mandante": "Barroso-São José",
+   "placar": "3-1",
+   "visitante": "Flamengo",
+   "code": "1B8859705AF3E8D1CA4C307200534064",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-18",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "2981A773F4A58F86837E12704BBC58E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-18",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "1DDC6E7284E3B63DCD8932C296098C96",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-18",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "F51CF16C24013B03E7144F4A408A08A8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-21",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "39FCC100AA50348E8639034E252C268F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-21",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "59D0F2DC3B3668A8E42C88CD5CF55D65",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-21",
+   "mandante": "Barroso-São José",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "43F06508EC985C293F9AA424C743F0AC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-21",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "919D3ED87871E49C4101AB9DB68545E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-24",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "16DB7186C575B29F9AB55B4597BFA11E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-25",
+   "mandante": "Barroso-São José",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "794133FDE04B2CCE9B99F615A4E02D69",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-25",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "5DA15A3C7EF38B1BAE682C33A417C046",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-25",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "89731707F16AA5558940AAFF272010B1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-28",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "2B7F931326F2613357DE8F6B94E3A7C5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-29",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Gaúcho",
+   "code": "4AFF1B3813621B66BEB98B6E63BEF01C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-29",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Barroso-São José",
+   "code": "0BE33B2F17B5783006015C79CC298B28",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-29",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "C04ED0C3BD5090FA3087A9C1445B5614",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-31",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "96D1ABAE56D5CDAA765FFEC7BC8E7233",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-31",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "43B4378DE15C0075905CE26AF5325C39",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-07-31",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "D12F6089C2107B4D1FDB9EBBA7DBDA44",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-08-01",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Barroso-São José",
+   "code": "22DB8DF580427FA087B75D2033D742D8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-08-04",
+   "mandante": "Internacional",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "82C384BC5CA279D9D650B7BCBC893740",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-08-07",
+   "mandante": "Barroso-São José",
+   "placar": "1-2",
+   "visitante": "Novo Hamburgo",
+   "code": "CB23D6861460E1836E3AB5B341A4CDE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-08-08",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "4FF452985A966836775ACB56873A7D53",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-08-08",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "FFF3FE7264748806B871080676560F7D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-08-14",
+   "mandante": "Barroso-São José",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "F7E015A8D189817D93505156CE196D15",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-08-15",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "E1850A312BC55AC45B760882226CC9B3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-08-22",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "18B9E14FC7D1A2932AC0B24982BA2FDB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-08-22",
+   "mandante": "Flamengo",
+   "placar": "0-3",
+   "visitante": "Barroso-São José",
+   "code": "C4A647814AB470ACF8E562A09383FC68",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-09-15",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "FD3AD03D92A68DDF267E52F7228EB022",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-09-16",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "2152F9D43CA110154DE35BD656A6B464",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-09-22",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "3E3E54B81297912C61E4CCD174C2DC94",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1971-09-22",
+   "mandante": "Esportivo",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "95004A655E5CE346805EC86958306F3A",
+   "nota": "[Internacional campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BEDACFE9AFE80E88FB2DE3AC68AB96CC&lang=pt-br",
+ "temporada_fn": "1971",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Grêmio",
+ "campeao": "Internacional"
+}

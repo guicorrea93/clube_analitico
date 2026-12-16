@@ -1,0 +1,1653 @@
+{
+ "jogos_registrados": "182",
+ "jogos_com_resultado": "177",
+ "gols": "456",
+ "completude": "57.66",
+ "artilheiro": "Alcindo (Grêmio) 12 gols",
+ "observacoes": "O torneio deveria ter sido disputado por 12 clubes. Sob o pretexto de estar comemorando o seu cinquentenário, a FGF decidiu virar a mesa, alçando mais 6 clubes para a Divisão Especial de 1968. Assim em janeiro de 1968, debaixo de muita controvérsia, Novo Hamburgo (ex-Floriano), Aimoré, Barroso São José, Cruzeiro, Flamengo e São Paulo foram incluídos no campeonato. Regulamento Fase Preliminar, dois grupos de 9. Turno: Jogam dentro do grupo. Sete seguem por grupo. Os dois últimos de cada grupo vão pro Torneio de Descenso. Returno: Os sete clubes por grupo restantes se enfrentam dentro dos grupos. Soma-se turno e returno e os quatro primeiros de cada grupo chegam ao Octogonal Final. No Octogonal, todos contra todos, em turno e returno. Quem fizer mais ponto é campeão. Descenso: Os dois últimos de cada grupo da fase preliminar disputam um quadrangular em turno e returno. Os dois últimos são rebaixados. Pesquisa: Cristiano Diniz",
+ "jogos": [
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-04",
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "50D66DE07B417D97E52CE4FF86FEEDF4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-04",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Barroso-São José",
+   "code": "0780C3E2F5BAC7464EAF57F16EE24D69",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-04",
+   "mandante": "Flamengo",
+   "placar": "3-2",
+   "visitante": "Novo Hamburgo",
+   "code": "C48F1222DBA23889FFA824C4135CDDE6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-04",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "3858DA7BF20C537FA30D623064C2582F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-04",
+   "mandante": "São Paulo",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "898341F30569EC458119B39C081DCE05",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-05",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "Riograndense",
+   "code": "81E3391009157BEE6905C0167207B40F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-05",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "3D874E101F242B4C9FE350A51E37549F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-05",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "545026A97E74B59D8248F2659B478CD8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-08",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Rio Grande",
+   "code": "77262257674EDA59A67FC0FE926AE299",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-08",
+   "mandante": "Riograndense",
+   "placar": "1-2",
+   "visitante": "Gaúcho",
+   "code": "129B3471FF46F0F41B9462DC047A49EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-08",
+   "mandante": "Novo Hamburgo",
+   "placar": "3-2",
+   "visitante": "Brasil",
+   "code": "D57D855C869B09798BA95E98E2E50743",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-08",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Barroso-São José",
+   "code": "B200DE995A4B1827F7B30EBFE91E6246",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-08",
+   "mandante": "Guarany(B)",
+   "placar": "1-3",
+   "visitante": "Internacional",
+   "code": "4AA75166005035A55C87D9E002A6B3CE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-08",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "2B9DF91C6788F0AFC597F07AD3106226",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-08",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "code": "BD9D7FBEDF3F9955B4717F670ECD4C96",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-09",
+   "mandante": "Juventude",
+   "placar": "4-0",
+   "visitante": "Cruzeiro",
+   "code": "18CDA62F70C34C303F28CF7F6820AFEA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-11",
+   "mandante": "Rio Grande",
+   "placar": "3-2",
+   "visitante": "Santa Cruz",
+   "code": "0F414C8C33B07847B98DEED43782308F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-11",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "05EA2C7D8178B8A9618694CCBE7467AB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-11",
+   "mandante": "Barroso-São José",
+   "placar": "3-1",
+   "visitante": "Novo Hamburgo",
+   "code": "BB27B314C2D8CEAC7059271E322DD8CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-11",
+   "mandante": "Pelotas",
+   "placar": "4-3",
+   "visitante": "Farroupilha",
+   "code": "378745B9FC80A3D327068A62D8A77DDE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-11",
+   "mandante": "Ypiranga",
+   "placar": "3-2",
+   "visitante": "Guarany(B)",
+   "code": "D74E1038D4926C7EE80B4837B28F2F1B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-12",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "CC0522F0510B15B9E3FD848946F78274",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-12",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "8118DF1BC4F79337B476005C1A979EF4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-13",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Cruzeiro",
+   "code": "EC47A62981CACD43A5E901C7B40BC949",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-14",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "683F9F0FCB63AF7331C44515D8302A01",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-15",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Barroso-São José",
+   "code": "BF9CEF1BCF244768BF1FA4CF8584850F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-15",
+   "mandante": "Rio Grande",
+   "placar": "1-3",
+   "visitante": "Brasil",
+   "code": "9477662E7E260C92F5DF10C8901C41EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-15",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Riograndense",
+   "code": "D93AD2AB3004685B322F9EF6B3DFE6CA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-15",
+   "mandante": "Santa Cruz",
+   "placar": "5-0",
+   "visitante": "Gaúcho",
+   "code": "2FCA412720117467725F1EF71BD0159B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-15",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "9D8E288616A35B33460B6E647DADDBBE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-15",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "9F1B138C220A4EF10070A0AED7CEF402",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-18",
+   "mandante": "Barroso-São José",
+   "placar": "1-3",
+   "visitante": "Santa Cruz",
+   "code": "B4C1A6114A0D6532334CFDB3FF5DB157",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-18",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Rio Grande",
+   "code": "B8365477C29B2B5F3BFC4ACF5B0BB9B0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-18",
+   "mandante": "São Paulo",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "80D991897A8519DD3599E06D6363686F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-18",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "914324CFB651B254A89388FB1D52FF7B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-18",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "285E955695046032AB24721228DF79DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-19",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "CC33B49DE1CA6778F3BBA1A0684FAF87",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-19",
+   "mandante": "Riograndense",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "84DEB6033A9C4B821850DCCAC97B4D8F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-19",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "B770719323784B3EAA832854A848F9D6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-22",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "3E31C99C1E8094754A2B815288FF6878",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-22",
+   "mandante": "Rio Grande",
+   "placar": "5-1",
+   "visitante": "Riograndense",
+   "code": "F82D35EEE08614AD98F0CB52056414A0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-22",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "42C0FCAD2040B2D88316567C0F573593",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-22",
+   "mandante": "Juventude",
+   "placar": "3-0",
+   "visitante": "Farroupilha",
+   "code": "2B6ECE85A8748E8B2DC66C13BEEBD551",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-22",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "C7178C4119621E664B8B2F6BE4FA8F18",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-22",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "DC5F8EDD41C50184EFE106AA6B4FA4C0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-23",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "750C69AC773D47FEC7EF8B0021DEBFCC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-25",
+   "mandante": "Gaúcho",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "182D24356F89DC1C0A39CD7E05393C7B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-29",
+   "mandante": "Flamengo",
+   "placar": "2-3",
+   "visitante": "Rio Grande",
+   "code": "0A80C46C4E850FEE6CC179481794353D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-29",
+   "mandante": "Riograndense",
+   "placar": "0-1",
+   "visitante": "Barroso-São José",
+   "code": "DB5B5D7209121461984DD1342A72EA35",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-29",
+   "mandante": "Novo Hamburgo",
+   "placar": "4-3",
+   "visitante": "Santa Cruz",
+   "code": "8F0A8D8A8E40C9742D3D20213A885E60",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-29",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "1A0834A7AE898A411B40AA13E738A602",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-29",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "E9A760DDC429F58EAA04F5C0D5F51398",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-02-29",
+   "mandante": "Farroupilha",
+   "placar": "1-3",
+   "visitante": "Guarany(B)",
+   "code": "CA737FD5954E6B8EAAFF20DD532AFA62",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-01",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "7F2726B82F3D55B4B600D34458AD5728",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-03",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Rio Grande",
+   "code": "156016E92D456E59FA784F1705220C18",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-03",
+   "mandante": "Barroso-São José",
+   "placar": "0-3",
+   "visitante": "Brasil",
+   "code": "5FCE28F8F6ECBE77AE29329289B11208",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-03",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Riograndense",
+   "code": "30BBD68D604DC6A8E6DDCD9C48B1F83D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-03",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "4B9D827B78A547FFAEC7526EAD109BEA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-03",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "FF88EFC93EE35108D1869C070B1FC481",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-04",
+   "mandante": "Grêmio",
+   "placar": "6-3",
+   "visitante": "Flamengo",
+   "code": "5AB7584966283CEF5B406943C4DC54D2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-04",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "C41FF0C73DE45C17C7D3AE33B2A848C9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-04",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "9EC37EFD38F5B9B704CB22D828418CE1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-06",
+   "mandante": "Rio Grande",
+   "placar": "3-3",
+   "visitante": "Barroso-São José",
+   "code": "D5DA4FCD207BB0E6EE53CFBF704AF966",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-07",
+   "mandante": "Gaúcho",
+   "placar": "3-3",
+   "visitante": "Novo Hamburgo",
+   "code": "1E021988AC90E51876BDFF4C539DAF79",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-07",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "822A4BCDC4B13B1B2060EA65D241B12C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-07",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "85061A73FCBB78E24D99FA10190EBE9C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-07",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "FA98DE30D9ACC9D8F9BEA8D12B67D390",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-07",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "São Paulo",
+   "code": "34589E73687CE551A6ECF5DD67E6FA1B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-10",
+   "mandante": "Riograndense",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "7AEB2550F36BEE59CC33BE78AC2E3B36",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-10",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "7D3C9B8A91499F32A9F44213CE8F06AC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-10",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "81172D7AFD968A82023310E113312FD4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-13",
+   "mandante": "Grêmio",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "A07433903917665D6AB9BC38BD0E3BEC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-16",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "9939F6681C4D49E2706025FA822564D3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-17",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "FE52FC90D85C86099F3DB5277815D12B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-17",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "Rio Grande",
+   "code": "2FA813930E427B905B556E97FED9078F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-17",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Barroso-São José",
+   "code": "D05C73EE03EEE800A98C2A0B26BDC7FD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-17",
+   "mandante": "Juventude",
+   "placar": "3-0",
+   "visitante": "Pelotas",
+   "code": "B5502811FAAD2AC81C045BA873214786",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-18",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "4B9187B3520C00B7C4EF2F726D9E8C2C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-20",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "30D99657A0CABD3FE9C2487ECC80A0FD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-20",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "0ABA2857933710A5EC19B74C461F5C9B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-20",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Cruzeiro",
+   "code": "37995D7DF72767D603D61DC291BB3FF9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-21",
+   "mandante": "Grêmio",
+   "placar": "8-0",
+   "visitante": "Gaúcho",
+   "code": "EC33858A0E07E99AB5387EA71971DA11",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-21",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Barroso-São José",
+   "code": "33DAE033512657A319DFE01FF7074F9D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-21",
+   "mandante": "Juventude",
+   "placar": "5-3",
+   "visitante": "São Paulo",
+   "code": "489CC1CB5BA6CF8B6DC511FD9D5A7B4E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-23",
+   "mandante": "Rio Grande",
+   "placar": "2-2",
+   "visitante": "Novo Hamburgo",
+   "code": "A51C50EDF440C6A8EFE9C67D7AC77FB3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-24",
+   "mandante": "Barroso-São José",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "A6D581E43BE825F1CDA08EFBBCFBB3BE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-24",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "4AFA007E2C90B4FE9C9721D288CA89FA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-24",
+   "mandante": "Pelotas",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "6E459D2C2CC6DD89C1D51ECF3DA4EE12",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-24",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "0851ECB4F1B98B21C62CE62235116171",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-24",
+   "mandante": "São Paulo",
+   "placar": "1-3",
+   "visitante": "Cruzeiro",
+   "code": "A987FC05AA20AE1982D9EA712BEF7C09",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-27",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Barroso-São José",
+   "code": "477F5A65090282FAD233F58600EF1FE9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-27",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "FC48658DC488E482F7CF9E99AFA932E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-27",
+   "mandante": "Rio Grande",
+   "placar": "4-1",
+   "visitante": "Gaúcho",
+   "code": "D1039E32AEB6069520A0CC64C1FB00FB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-28",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "20F653C1C814F493205510802916F70C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-28",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "52905ABB68390A21C9FFDC22EB6454B6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-28",
+   "mandante": "São Paulo",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "5A769B1AF85FDA03C9424B0B8C3AAB17",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-30",
+   "mandante": "Barroso-São José",
+   "placar": "2-2",
+   "visitante": "Rio Grande",
+   "code": "672DA484987B7ED75A058D5CDE9AA762",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-31",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-7",
+   "visitante": "Grêmio",
+   "code": "FDA357A16CDAF851842BBB4F5A8195E5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-31",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "15D583CD37DDDC54ADE8BB363769C7FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-31",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "9D37D027C91536B46F6B15634F4E7C0B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-31",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "89371F4908E349AD5A0D5B8B3909C176",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-03-31",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "41B75D3EC012C29423A8E6406762DC7F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-03",
+   "mandante": "Santa Cruz",
+   "placar": "4-1",
+   "visitante": "Rio Grande",
+   "code": "3C98358F9C134C897829EB00AF128579",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-03",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Juventude",
+   "code": "D371FF6DA404FB622CD6C362BE93C03E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-03",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "595243FE6D78FB21CDC2F9CF915D9EEB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-04",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "27CB084A012213BF23725C5B067D2AB0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-04",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "São Paulo",
+   "code": "6B302D764656F7CFB14B4E3AE8D03EEE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-06",
+   "mandante": "Barroso-São José",
+   "placar": "3-0",
+   "visitante": "Gaúcho",
+   "code": "1AFBD20A4E70F72E2C8F308A4FAB20D6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-07",
+   "mandante": "Rio Grande",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "351AD67E951FA43F7F894DF35D62023D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-07",
+   "mandante": "Brasil",
+   "placar": "2-2",
+   "visitante": "Santa Cruz",
+   "code": "07F5811B17A071FE4E3E819FC1A3EFA3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-07",
+   "mandante": "Ypiranga",
+   "placar": "2-3",
+   "visitante": "Juventude",
+   "code": "FA67839DC598785F0E5EF4133AABA72B",
+   "nota": "[Dúvida] [Folha de SP: 2-0]"
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-07",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "A4EB6F9CCD3A086E1AB4D66EC7AB5B49",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-10",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "2AC57F451880901C7C0B4D95FE741BF1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1968-04-10",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "6B73DE7AE8CCE8F440E5B4B648DE9631",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-04-07",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "A2549E2207DF0A86C736EE642572C5E5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-04-07",
+   "mandante": "Guarany(B)",
+   "placar": "-",
+   "visitante": "Riograndense",
+   "code": "D148B8962681549CC661877D024A2755",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-04-14",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "9557F677E821C0B06D3F79E9AA1684E5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-04-14",
+   "mandante": "Riograndense",
+   "placar": "-",
+   "visitante": "Farroupilha",
+   "code": "6F190135D4385E59CE088A4FACEBF18D",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-04-21",
+   "mandante": "Farroupilha",
+   "placar": "-",
+   "visitante": "Guarany(B)",
+   "code": "8B2C7A28EDC0E4783C89996976C6D8CD",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-04-21",
+   "mandante": "Riograndense",
+   "placar": "2-3",
+   "visitante": "Flamengo",
+   "code": "F7BC501A6E6322C53D1C1A588180AA3B",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-04-28",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Farroupilha",
+   "code": "1B8995F7B9D6A2642311EDCC16C13586",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-04-28",
+   "mandante": "Riograndense",
+   "placar": "-",
+   "visitante": "Guarany(B)",
+   "code": "D39D1F703DB234F41D5689F3794455E0",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-05-05",
+   "mandante": "Guarany(B)",
+   "placar": "0-3",
+   "visitante": "Flamengo",
+   "code": "631A3D71EFE8F0E48AD1034399C62A93",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-05-05",
+   "mandante": "Farroupilha",
+   "placar": "-",
+   "visitante": "Riograndense",
+   "code": "5FDB5A76AD7453317B88DEFA40AFB81B",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-05-12",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Riograndense",
+   "code": "79D33760F6D57459CD106B08AC7ADCDD",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1968-05-12",
+   "mandante": "Guarany(B)",
+   "placar": "0-2",
+   "visitante": "Farroupilha",
+   "code": "AA5C7ED884BC8EEA0A019F9D1A219601",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-21",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "FFCA03D590EB9348EE85183FE7AB986C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-21",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "9B8F410A8F921B6B1235DE2077A020E9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-21",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "A4E6423D404CD2425262C41BEB4F589C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-21",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "743EBBBB0EDC77FEB656B786CE35C4CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-24",
+   "mandante": "Pelotas",
+   "placar": "4-1",
+   "visitante": "Cruzeiro",
+   "code": "AEEA93284977E30502A56429B94ACE33",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-25",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "96B20532BE9F8E991EC5113140687387",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-25",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "57B70106C8E5D2E90D601429E24E74AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-25",
+   "mandante": "Brasil",
+   "placar": "5-0",
+   "visitante": "Gaúcho",
+   "code": "20A7BA370A905FF3FFE09D43D8435C08",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-28",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "D4A977A3749C08C2FFAE9B4FE7F05CC5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-28",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "code": "741B35812C0533560CAF57EFCBAD0F5B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-28",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "D4973796CC357BBA28A8CF4E76327F97",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-04-28",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "80E19361955D31A244C7AE04ABD8C685",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-01",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "79927F2EE96CBAB9E69A91CFF20F4153",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-01",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "9B1CB18A8D29A8CA201054F41F3374CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-01",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "21C23DEAE3CA2A3F6B6AB0CF6B30D450",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-02",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "B521B3835F67C0180E25B8A86E6F5F9E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-04",
+   "mandante": "Cruzeiro",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "0C89459D5E0F2A2EDA1A8601681C0452",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-05",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "7D1DA915B74BB0976882609F11ED7D7F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-05",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "E28B287151E2B518F35379BC3FDB3C27",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-05",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "57536472C1A38C1D871A3F7E7FBEAC36",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-08",
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "BBD79EAE2E95DF5C1E06327B9048AF54",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-08",
+   "mandante": "Juventude",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "762D6B4BE8ED83141E8414F2AC9E1364",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-08",
+   "mandante": "Pelotas",
+   "placar": "2-1",
+   "visitante": "Gaúcho",
+   "code": "FC648360D98BA3D93E2D283BEE09444F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-08",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "240EFAD9B602D3E7F57B5B432969DCA6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-12",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "095C0130577972B455141D2AEB1E734B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-12",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "7AD4BA90A4D00416D43EF9A781219751",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-12",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "2B12124D931B1F812194D720246C67D8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-12",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "0693A96DFDB2A2FEC4F85BC0683EFAAC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-19",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "Pelotas",
+   "code": "95B127126869894E8D7CB7B413404ADA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-19",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "41436EC329E8F681AFB97B0341086F45",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-19",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "321FD7AA4DD2D88D8928E6B8DF9165B2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-19",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "124D600553E53C928D8CC8552A473E4C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-22",
+   "mandante": "Internacional",
+   "placar": "3-2",
+   "visitante": "Cruzeiro",
+   "code": "6C55D4A2B371147DED2B982F8750F3E6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-22",
+   "mandante": "Juventude",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "code": "8720407C59219C1C22A77D75B935D14D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-22",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "F6FB6BED0A545B3EB8B0917F2C757C38",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-23",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "753018855845ECBCE705EE82E1D5E5C3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-25",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "F4258BE2A1101D3DFAC9FB119985C17A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-25",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "DCED45D4448B751F2DFD359C39413644",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-26",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Cruzeiro",
+   "code": "B75756ED10F45FEC1C2866212D772288",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-26",
+   "mandante": "Pelotas",
+   "placar": "6-0",
+   "visitante": "Santa Cruz",
+   "code": "D72E1BB7497F2BF5D23C9B1908B498B0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-29",
+   "mandante": "Brasil",
+   "placar": "1-2",
+   "visitante": "Cruzeiro",
+   "code": "D2947735D60F2D8D92003D92E7F7E55D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-29",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "4427B90361A815EA6A9B1D500572329B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-29",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "E5544C76DCA6E74643A3A3F06534D8E2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-05-30",
+   "mandante": "Grêmio",
+   "placar": "4-1",
+   "visitante": "Santa Cruz",
+   "code": "571D1064D3FBC5683CAC979D8CC07CA7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-06-01",
+   "mandante": "Cruzeiro",
+   "placar": "3-2",
+   "visitante": "Juventude",
+   "code": "7134CCFB23DDC2B2263F46A1441948F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-06-02",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Internacional",
+   "code": "8D2096C23A15951696FC66617ABD3A88",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-06-02",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "6F71A8BABC949790F31DFED883312C0E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-06-02",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Gaúcho",
+   "code": "625C0ADA837CC15F94034CE57E746DEB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-07-24",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "EC740955B273AF92358509977E003E2F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-07-25",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "387F35954AF13A83E0EF6FBBF3927F2B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-07-25",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "30C216D42120302ADDC459CDFC9C7308",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-07-25",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "D6CBCD111D4A23D1602C13B8BEE1483C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-07-28",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "9F107822CBD8FA734FB31C336C19554D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-07-28",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "DAB2CFF5A44BF6796505914B4CA55D49",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-07-28",
+   "mandante": "Gaúcho",
+   "placar": "4-2",
+   "visitante": "Pelotas",
+   "code": "BADFDF61C61D4F754EB0F17E94F34D54",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1968-07-28",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "6703488F78FFA568AE02A982869BEF54",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9394A2CF998E2D705798E6A1ED533DF5&lang=pt-br",
+ "temporada_fn": "1968",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Internacional",
+ "campeao": "Grêmio"
+}

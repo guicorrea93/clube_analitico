@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 129, de 1906 a 2026.
-- **Jogos:** 14056; **gols:** 44205; **gols com autor:** 3383 (8%); **cartões:** 0.
+- **Jogos:** 14053; **gols:** 44157; **gols com autor:** 3383 (8%); **cartões:** 0.
 - **Clubes:** 84; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
-- **Classificação final:** 129 temporadas; **rodada a rodada:** 30 temporadas.
+- **Classificação final:** 129 temporadas; **rodada a rodada:** 29 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2878 linhas.
-- **No banco (`db/futebol.db`):** sim (129 edições, 14054 jogos).
+- **No banco (`db/futebol.db`):** sim (129 edições, 14056 jogos).
 - **Observação da competição:** 1ª divisão do Rio de Janeiro, de 1906 a 2026: até 1959 o campeonato do Distrito Federal (a cidade do Rio), de 1960 a 1974 o do estado da Guanabara e, depois da fusão de 1975, o do estado do Rio de Janeiro. Nos anos de ligas rivais (1912, 1924, 1933-1936) cada torneio reconhecido é uma edição ("1933 AMEA", "1933 LCF"); 1979 teve o campeonato normal e o Especial.
 
 ## 2. Fontes e regras
@@ -23,7 +23,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 3. Conferência
 
 - Cada temporada é comparada com as tabelas publicadas (RSSSF): 231 tabelas fecham com os jogos e 117 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1906, 1907, 1909, 1910, 1912 AFRJ, 1913, 1916, 1917, 1918, 1919, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1938, 1941, 1946, 1948, 1953, 1955, 1958, 1959, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1980, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2022, 2024.
+- Temporadas com alguma tabela divergente: 1907, 1909, 1910, 1912 AFRJ, 1913, 1916, 1917, 1918, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1938, 1941, 1946, 1948, 1953, 1955, 1958, 1959, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1980, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2022, 2024.
 - Temporadas sem tabela para conferir: 1911, 1912 LMSA, 1915, 1925, 1933 AMEA, 1934 LCF, 1940, 1944, 2018, 2020, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 1910 (28 de 30), 1912 AFRJ (27 de 30), 1912 LMSA (55 de 56), 1924 LMDT (153 de 156), 1931 (112 de 113), 1934 AMEA (39 de 41), 2011 (126 de 132), 2012 (128 de 134).
 
@@ -34,20 +34,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 1900s | 103 | 100% | 10% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1910s | 595 | 99% | 12% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1910s | 593 | 99% | 12% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 1071 | 100% | 10% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 1129 | 100% | 11% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 1065 | 100% | 9% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 1312 | 96% | 8% | 10% | 0% | 0% | 0% | 8% | 0.0 |
+| 1950s | 1312 | 100% | 8% | 10% | 0% | 0% | 0% | 8% | 0.0 |
 | 1960s | 1158 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 1618 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 1483 | 99% | 4% | 18% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1666 | 92% | 2% | 36% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 1617 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 1483 | 100% | 4% | 18% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 1666 | 100% | 2% | 36% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1059 | 100% | 60% | 93% | 0% | 0% | 0% | 6% | 0.0 |
 | 2010s | 1208 | 100% | 100% | 89% | 0% | 0% | 0% | 74% | 0.0 |
 | 2020s | 589 | 100% | 100% | 61% | 0% | 0% | 0% | 27% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 13522; ogol: 534.
+**Fonte de cada jogo:** RSSSF Brasil: 13519; ogol: 534.
 
 ## 5. Formato ao longo do tempo
 
@@ -147,7 +147,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1911: pontos corridos + mata-mata
 - 1912 AFRJ a 1914: pontos corridos
 - 1915: mata-mata + pontos corridos
-- 1916 a 1920: pontos corridos
+- 1916 a 1918: pontos corridos
+- 1919: mata-mata + pontos corridos
+- 1920: pontos corridos
 - 1921: pontos corridos + mata-mata + pontos corridos
 - 1922 a 1923: pontos corridos
 - 1924 LMDT: 2 grupos + pontos corridos
@@ -179,8 +181,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2001: pontos corridos + 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2002: pontos corridos + 2 grupos + mata-mata
 - 2003: pontos corridos + mata-mata
-- 2004: 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos
-- 2005: 2 grupos + mata-mata + pontos corridos + mata-mata
+- 2004 a 2005: 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2006: 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos + mata-mata
 - 2007 a 2009: 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2010: 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos
@@ -194,7 +195,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021 a 2025: pontos corridos + mata-mata
 - 2026: pontos corridos + mata-mata + pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): 1º Turno (64); 2º Turno (61); Fase única (48); Final (30); Primeira fase (20); 2º Turno - Final (18); 1º Turno - Final (17); Fase final (15); 2º Turno - Semifinal (15); 1º Turno - Semifinal (14); Semifinal (13); 3º Turno (12); Fase preliminar (9); Torneio de rebaixamento (7); Segunda fase (5); Taça Rio - Semifinal (4); Taça Rio - Final (4); Série B (3); Repescagem (1); Série B - Desempate do último lugar (1); 4º Turno (1); Desempate do vice (1); Terceira fase (1); Torneio extra (1); Quartas de final (1).
+**Fases que aparecem** (número de temporadas): 1º Turno (64); 2º Turno (61); Fase única (48); Final (32); Primeira fase (20); 1º Turno - Final (17); 2º Turno - Final (17); 2º Turno - Semifinal (16); Fase final (15); 1º Turno - Semifinal (15); 3º Turno (12); Semifinal (12); Fase preliminar (9); Torneio de rebaixamento (6); Segunda fase (5); Taça Rio - Semifinal (4); Taça Rio - Final (4); Série B (3); Repescagem (2); Série B - Desempate do último lugar (1); 4º Turno (1); Desempate do vice (1); Terceira fase (1); Torneio extra (1); Quartas de final (1).
 
 **Observações das edições:**
 
@@ -296,6 +297,9 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 - **1928 · SC AMÉRICA · CAMPO GRANDE AC · 1 · 0:** decisão da série de subúrbio (SC América, não o America FC); outra divisão
 - **1929 · SC AMÉRICA · MAVILIS FC · 3 · 2:** final da série de subúrbio (SC América, não o America FC); outra divisão
 - **1930 · GS SANTA CRUZ · SC AMÉRICA · 2 · 0:** final da série de subúrbio (GS Santa Cruz x SC América); outra divisão
+- **1913 · São Cristóvão · América · 1 · 0:** 23/11/1913, anulado: o São Cristóvão escalou José Camarinha, que não estava inscrito na Liga; jogado de novo em 30/11 (0-1) (Futebol Nacional)
+- **1975 · Vasco · Bangu · 3 · 1:** 20/02/1975, anulado: a federação impugnou a súmula (Jair Pereira, do Vasco, sem condição de jogo, pela nota da página); o jogo refeito em 21/04 foi W.O. (Futebol Nacional: [Cancelado])
+- **1919 · CARIOCA · PALMEIRAS · 4 · 1:** repescagem, 11/01/1920, anulado pela Metropolitana: o Carioca escalou jogadores irregulares (Villa e Horácio Veiga); vale o Palmeiras 4x2 de 21/03/1920 (súmula da página)
 
 ### Jogos do ogol ignorados (`importar.OGOL_IGNORAR`)
 
@@ -526,7 +530,7 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 | `coleta/bra-rj-1/pacote.py` | Grava o pacote do Campeonato Carioca (data/coleta/bra-rj-1/pacote/) e o relatório (docs/coleta/bra-rj-1.md), no formato de docs/agente-coleta-COMECE-AQUI.md, seção 4. Chamado por importar.py. |
 | `coleta/bra-rj-1/rsssf_rj1.py` | Leitura das páginas do Campeonato Carioca da RSSSF Brasil (data/coleta/bra-rj-1/rsssfbrasil/rj{ano}.htm). |
 
-- Fontes baixadas: `data/coleta/bra-rj-1/` (ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-rj-1/pacote/`. Relatório: `docs/coleta/bra-rj-1.md`.
+- Fontes baixadas: `data/coleta/bra-rj-1/` (futebolnacional, ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-rj-1/pacote/`. Relatório: `docs/coleta/bra-rj-1.md`.
 - Código comum: `coleta/comum/` (`rsssf.py` leitor das páginas da RSSSF Brasil, `ogol.py` calendários e fichas, `gols.py` autores dos gols, `registro.py` cadastro comum de nomes `data/coleta/comum/clubes_ogol.json`, `baixar.py` download educado).
 - Refazer do zero (da raiz do `clube_analitico`, logs no scratchpad):
 

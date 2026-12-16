@@ -288,7 +288,20 @@ def _ficha_2024(t: str) -> str:
 # público com ponto de milhar no fim da linha do jogo ("Juazeiro  1-3 Bahia de Feira  1.968"): o leitor recusava o jogo
 _PUBLICO_NO_FIM = (r"^(\S.*?\d+-\d+\s+\S.*?)\s+\d{1,3}(?:\.\d{3})*(?:\s*\((?:em|in)\s[^)]*\))?\s*$", r"\1",
                    "público \"1.968\" no fim da linha do jogo, às vezes com a cidade \"(em Serrinha)\"")
+_MESES_NUM = dict(zip(range(1, 13), ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")))
+
+
+def _finais_1949(t: str) -> str:
+    """1949: as finais em blocos ("Finais do Campeonato:", "27/11 - Primeiro Jogo:"); sem isso as quatro ficavam com a
+    data e a fase do último jogo do 2º turno (20/11), e a 4ª (Bahia 2-0 Ypiranga, 18/12) saía como repetida da 2ª
+    (BRABA1-003)."""
+    t = re.sub(r"(?m)^[ \t]*Finais do Campeonato:[ \t]*$", "Final:", t)
+    return re.sub(r"(?m)^[ \t]*(\d{1,2})/(\d{1,2})[ \t]*-[ \t]*\w+[ \t]+Jogo:[ \t]*$",
+                  lambda m: f"[{_MESES_NUM[int(m[2])]} {int(m[1])}]", t)
+
+
 _POR_PAGINA: list[tuple[str, list]] = [
+    ("ba1949.htm", [(_finais_1949, None, "finais em blocos (\"27/11 - Primeiro Jogo:\") com o título \"Finais do Campeonato:\"")]),
     ("ba2012.htm", [_PUBLICO_NO_FIM]),
     ("ba2016.htm", [_PUBLICO_NO_FIM]),
     ("ba2024.htm", [(_ficha_2024, None, "jogo com dia da semana, estádio e gols com minuto e sigla do clube")]),

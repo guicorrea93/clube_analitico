@@ -1,0 +1,222 @@
+{
+ "jogos_registrados": "23",
+ "jogos_com_resultado": "21",
+ "gols": "84",
+ "completude": "53.81",
+ "artilheiro": "Barros (Internacional)",
+ "observacoes": "Representantes: Zona Metropolitana 1ª Região: Internacional, Itapuí Obs: Internacional classificado para a Fase Final Zona Noroeste: 2ª Região: Juvenil, Novo Hamburgo, Nacional (SL) 3ª Região: Lajeadense, Santa Cruz Obs: Nacional(SL) classificado para a Fase Final Zona da Serra: 4ª Região: Riograndense (Santa Maria), Guarany(CS) 5ª Região: Gaúcho, Ítalo-Brasileiro, Grêmio Ijuhyense, Guarany(CA) Obs: Gaúcho classificado para a Fase Final Zona Sul: 6ª Região: Brasil, Vitoriense e São Paulo 7ª Região: Bagé, 15 de Novembro(DP) Obs: Bagé classificado para a Fase Final Zona da Fronteira: 8ª Região: 14 de Julho, Guarany(RS) 9ª Região: Uruguaiana, Guarani(A) Obs: 14 de Julho classficado para a Fase Final",
+ "jogos": [
+  {
+   "fase": "Zona Metropolitana - 1ª Região",
+   "data": "1927-08-14",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Itapuhy",
+   "code": "3E8DBFCA5A5CCD331346D36EE943C790",
+   "nota": "[Internacional classificado para a Fase Final]"
+  },
+  {
+   "fase": "__/__/____ - Semifinal",
+   "data": null,
+   "mandante": "Juvenil",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "18EDA43A5FBCE03639D95D7313672B41",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "EC Nacional(SL)",
+   "placar": "4-1",
+   "visitante": "Juvenil",
+   "code": "179078FC9B2872D761D95B6FCEA97A30",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Lageadense",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "C4B57ED4AE060DBB1C4CE2E368A06FAD",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "EC Nacional(SL)",
+   "placar": "3-1",
+   "visitante": "Lageadense",
+   "code": "9F76FD2C5361C9BF0698E1687748740F",
+   "nota": "[Nacional(SL) qualificado para a Fase Final]"
+  },
+  {
+   "fase": "Zona Serra - 4ª Região",
+   "data": "1927-08-14",
+   "mandante": "Riograndense(SM)",
+   "placar": "5-1",
+   "visitante": "Guarany(CS)",
+   "code": "C43A30AC6A38ECAC069D87D97D6AC102",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Semifinal",
+   "data": null,
+   "mandante": "Grêmio Ijuhyense",
+   "placar": "0-6",
+   "visitante": "Guarany(CA)",
+   "code": "8F2D73D15FE4202286F71646F89FA84A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Semifinal",
+   "data": null,
+   "mandante": "Gaúcho",
+   "placar": "7-1",
+   "visitante": "Ítalo-Brasileiro",
+   "code": "85E124C3578A15C01FEB3FF06B899AF7",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Gaúcho",
+   "placar": "3-1",
+   "visitante": "Guarany(CA)",
+   "code": "DA80C6000EA68BEB8C72A7565F2AA09D",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - Final",
+   "data": "1927-08-25",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-3",
+   "visitante": "Gaúcho",
+   "code": "B3CC11BAD05E997662151DE9B8D1FFCF",
+   "nota": "[Pro 1-0] [Prorrogação de 20min. Riograndense(SM) classificado]"
+  },
+  {
+   "fase": "__/__/____ - Semifinal",
+   "data": null,
+   "mandante": "Brasil",
+   "placar": "WO-0",
+   "visitante": "Vitoriense",
+   "code": "810A646F1B15B361CE90C31D75562B6B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Semifinal",
+   "data": "1927-11-06",
+   "mandante": "Brasil",
+   "placar": "4-1",
+   "visitante": "São Paulo",
+   "code": "35552898656589547394CAEA12D5E9A5",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Bagé",
+   "placar": "6-0",
+   "visitante": "15 de Novembro(DP)",
+   "code": "68C46CC2ED74394E27C38FF39714CE21",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Bagé",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "31415A34FDF945327F92FA8B970DD4A0",
+   "nota": "[Bagé classificado para a Fase Final]"
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "14 de Julho",
+   "placar": "1-0",
+   "visitante": "Guarany(RS)",
+   "code": "54B332C0F30CD5666E2F142AB43093A3",
+   "nota": "[Cancelado] [Este jogo foi anuladoi]"
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "14 de Julho",
+   "placar": "2-0",
+   "visitante": "Guarany(RS)",
+   "code": "D54ED2AC4B37A8F7C0AD98F2E3FBA637",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Uruguayana",
+   "placar": "0-1",
+   "visitante": "Guarani(A)",
+   "code": "3301C7D679FFC513DBD75BE226B88851",
+   "nota": "[O jogo terminou 1-1 mas posteriormente o gol do Uruguaiana foi anulado.]"
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "14 de Julho",
+   "placar": "-",
+   "visitante": "Guarani(A)",
+   "code": "22BDB2B39DF38F288B7BAEDFBFBD5785",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "14 de Julho",
+   "placar": "2-1",
+   "visitante": "Guarani(A)",
+   "code": "FDED4F84C83E85F0F772C13467DB8515",
+   "nota": "[14 de Julho classificado para a Fase Final]"
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1927-08-28",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-4",
+   "visitante": "14 de Julho",
+   "code": "2FB1368187488CE687A687FA47F0AF29",
+   "nota": "[Este jogo foi anulado devido a problemas na decisão do campeonato da 8ª Região (Zona da Fronteira) entre 14 de Julho e Guarany de Rosário. O 14 voltou a enfrentar com o Guarany e voltou a vencer. O jogo contra o Riograndense deveria ser repetido, mas o clube de Santa Maria entregou os pontos para o 14, pois considerou que já sido derrotado pelo clube da fronteira.]"
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1927-08-28",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "EC Nacional(SL)",
+   "code": "16C5EA2A4E86781C508D4F392751AA32",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1927-09-04",
+   "mandante": "Bagé",
+   "placar": "3-0",
+   "visitante": "14 de Julho",
+   "code": "EDF9C1CF7C8D8B1D401768F2D0C7B03C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1927-09-07",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Bagé",
+   "code": "FF641D27A9551878C438DB40D956C23E",
+   "nota": "[Barros (2), Nenê | Pasqualito]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=43549D87353F78E50329450B42C399FB&lang=pt-br",
+ "temporada_fn": "1927",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Bagé",
+ "campeao": "Internacional"
+}

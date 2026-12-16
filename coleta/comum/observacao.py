@@ -34,6 +34,21 @@ def penaltis_da_nota(nota: str, mandante: str, visitante: str) -> tuple[int, int
     return None
 
 
+def penaltis_nomeados(nota: str, mandante: str, visitante: str) -> tuple[int, int] | None:
+    """Pênaltis com os nomes dos clubes: "Pen Santos 3-1 Botafogo", "Penâltis: Gr. Novorizontino 5x4 São Paulo" (Paulista
+    2018 e 2024; RC5-021) -> (mandante, visitante). Só quando os dois nomes casam com os clubes do jogo."""
+    m = re.search(r"\bpen\w*\.?:?\s+(?P<a>[^\d;\]]+?)\s+(?P<ga>\d{1,2})\s*[-x]\s*(?P<gb>\d{1,2})\s+(?P<b>[^\d;\]]+)", nota or "", re.I)
+    if not m:
+        return None
+    a, b, km, kv = _chave(m["a"]), _chave(m["b"]), _chave(mandante), _chave(visitante)
+    casa = lambda x, k: bool(x) and bool(k) and (x in k or k in x or x.split()[-1] in k.split())
+    if casa(a, km) and casa(b, kv):
+        return int(m["ga"]), int(m["gb"])
+    if casa(a, kv) and casa(b, km):
+        return int(m["gb"]), int(m["ga"])
+    return None
+
+
 # notas da RSSSF que seguiam em inglês (achado QC-007): regex do pedaço inteiro -> português
 TRADUCOES: list[tuple[str, str]] = [
     (r"2nd match in (.+)", r"2º jogo em \1"),
@@ -105,6 +120,49 @@ def limpar_gols_texto(texto: str) -> str:
         if t.startswith("[") and t.count("[") > t.count("]"):
             t += "]"
     return t
+
+
+# colchete que é nota, não autores: "[played in Osasco]", "[match interrupted ...]", "[Santos and Guarani qualified ...]",
+# "[Penal: 1-4]", "[Pen Santos 3-1 Botafogo]", "[Mar 16]" (Paulista e A2; RC5-021)
+_NOTA = re.compile(r"^(?:played |match |pen\w*\b|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{1,2}$)|"
+                   r"\b(?:qualified|wins due|due to|abandoned|interrupted|postponed|posteponed)\b", re.I)
+# outro jogo colado depois dos autores: nome, dois espaços ou mais e o placar ("Mogi Mirim           3-3  Atlético Sorocaba")
+_JOGO_COLADO = re.compile(r"\)?\s+[A-ZÀ-Ý][^\[\];\d]*?\s{2,}\d+-\d+\s")   # o nome do clube não tem número; o do autor tem o minuto
+
+
+def separar_notas(texto: str) -> tuple[str, str]:
+    """gols_texto da RSSSF -> (autores, notas). A página cola no colchete dos autores as notas do jogo e, quando o "(own
+    goal" fica sem o ")", o jogo da linha seguinte; no fim do bloco, a tabela ou a rodada seguinte. Os autores ficam (o
+    "(own goal" vira "(contra)"); as notas vão para a observação; o resto sai (RC5-021)."""
+    t = (texto or "").strip().replace("(own goal]", "(contra)]").replace("(own goal)", "(contra)")
+    if t.startswith("[*]"):   # rodapé da página com a tabela final colada (Paulista 1940)
+        return "", ""
+    autores, notas, resto = [], [], t
+    while resto:
+        resto = resto.lstrip()
+        if resto.startswith("["):
+            fim = resto.find("]")
+            dentro, depois = (resto[1:fim], resto[fim + 1:]) if fim > 0 else (resto[1:], "")
+            if re.fullmatch(r"\d", dentro.strip()):   # chamada de rodapé "[1]": a nota vem depois, fora do colchete
+                nota = re.split(r"\s+(?:Match|The)\s", depois.strip())[0]   # a tradução inglesa que vem em seguida sai
+                notas.append(nota.strip())
+                break
+            m = _JOGO_COLADO.search(dentro) or re.search(r"\s+Round \d+\b", dentro)
+            if m:   # o colchete não fechou: o jogo seguinte entrou nele
+                dentro, depois = dentro[:m.start()], ""
+            (notas if _NOTA.search(dentro.strip()) else autores).append(dentro.strip())
+            resto = depois
+        else:
+            if re.search(r"\bpostep?oned\b|posteponed", resto, re.I):
+                notas.append("jogo adiado")
+            elif re.search(r"\brematch\b", resto, re.I):
+                notas.append("jogo refeito")
+            break   # texto fora de colchete depois dos autores: outro jogo, a rodada seguinte
+    # o ")" no lugar do "]" (Paulista 2018: "[Baralhas (ITU) 16 1T e Rodrygo 45 2T)") sai
+    autores = [a[:-1].rstrip() if a.endswith(")") and a.count(")") > a.count("(") else a for a in autores]
+    autores = [re.sub(r"(\d'?) and (\d)", r"\1 e \2", a) for a in autores if a]
+    notas = [n for n in notas if n and not re.fullmatch(r"[A-Z][a-z]{2} \d{1,2}", n)]   # a data solta do jogo adiado sai
+    return " ".join(f"[{a}]" for a in autores), "; ".join(notas)
 
 
 def obs_pt(texto: str) -> str:

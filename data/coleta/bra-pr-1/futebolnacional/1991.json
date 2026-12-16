@@ -1,0 +1,3336 @@
+{
+ "jogos_registrados": "369",
+ "jogos_com_resultado": "366",
+ "gols": "746",
+ "completude": "55.68",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1991-02-24",
+   "mandante": "Maringá AC",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "372FCC7367337D81B24FAA4B7A68BCDA",
+   "nota": "[Cancelado] [Maringá AC desistiu]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-02-25",
+   "mandante": "Goioerê",
+   "placar": "1-1",
+   "visitante": "SC Campo Mourão",
+   "code": "045CC524948CD807310193393E3D99CA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-02-25",
+   "mandante": "Paranavaí",
+   "placar": "2-3",
+   "visitante": "Umuarama FC",
+   "code": "0792401A30426E68DB069F0DEDA66BA3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-02-25",
+   "mandante": "Platinense",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "47D22BAABF2D04C89AA4A4DCB126AD3A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-02-25",
+   "mandante": "Arapongas",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "0BDA0E3DA1A5B4FA3320B1DAE1B2EBB9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-02-25",
+   "mandante": "EC Mixto Bordô",
+   "placar": "0-0",
+   "visitante": "9 de Julho",
+   "code": "6D1E89D798766EA1814F0BDD379B7FA9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-02-25",
+   "mandante": "Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "47D3C919FE3921A9AA2A93E560AC7551",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-02-25",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "18271EEDA4C6A968CCE86F114C4B769E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-02-25",
+   "mandante": "Batel",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "3B96173847822AEF46FAA12BB0F98391",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-03",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-0",
+   "visitante": "Maringá AC",
+   "code": "F453314F176C9975E48D865695C41194",
+   "nota": "[Cancelado] [Maringá AC desistiu]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-03",
+   "mandante": "Apucarana AC",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "42E7650AD792B4102EAE798434899569",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-03",
+   "mandante": "Goioerê",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "729ABAEC7918A24340529F2F0639C7A6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-03",
+   "mandante": "União Bandeirante",
+   "placar": "2-3",
+   "visitante": "9 de Julho",
+   "code": "2D5C22D51AFEFCA0BA023B0D5320EC2F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-03",
+   "mandante": "EC Mixto Bordô",
+   "placar": "1-1",
+   "visitante": "Arapongas",
+   "code": "5E02C1404BB85689FAFC5BCC0F579AFC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-03",
+   "mandante": "Matsubara",
+   "placar": "3-0",
+   "visitante": "Platinense",
+   "code": "BBD4CB1E166E975E00B17077E2170B78",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-03",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Batel",
+   "code": "BD55B9F199503A4B3A80163307EA72B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-03",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "A36AB1FFA616B6EABA7DEBB384D47645",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-03",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "C9D67913AB50A99D4279D4EAAB37D069",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-08",
+   "mandante": "Maringá AC",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "9B8BDD9544086CF8605B0FC93DA92968",
+   "nota": "[Cancelado] [Maringá AC desistiu]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-10",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "5DD1AB1BF799B725EBB42A1044AF9A52",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-10",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "Goioerê",
+   "code": "156BE964ECCCC79DFB279A9B0CD0C739",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-10",
+   "mandante": "Arapongas",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "C3CE681A48B66FA8538B554EC8DBB741",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-10",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "EC Mixto Bordô",
+   "code": "E00D3F31012451D4D9248632EB5166A3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-10",
+   "mandante": "9 de Julho",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "0FB78C6EBCB01F58F88A02794D94726E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-10",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "BA5BAD05DB52F6488DA2E95C9ADC8979",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-10",
+   "mandante": "Iguaçu EC",
+   "placar": "3-0",
+   "visitante": "Cascavel EC",
+   "code": "6825D0A5A9FD90D2AD926E0B7BA80102",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-10",
+   "mandante": "Batel",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "23C22113BAD13F220183903CCDF4841B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-17",
+   "mandante": "Apucarana AC",
+   "placar": "2-1",
+   "visitante": "Goioerê",
+   "code": "0386B65AA8927892813D1B518B63D8F4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-17",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "SC Campo Mourão",
+   "code": "FFD099F2820371BC3781A5CFF91414AF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-17",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "5F4D4B0BE0282FB48DD6B997EE29525D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-17",
+   "mandante": "Platinense",
+   "placar": "0-1",
+   "visitante": "EC Mixto Bordô",
+   "code": "837690AFC044945934B3D337C2C7CC25",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-17",
+   "mandante": "9 de Julho",
+   "placar": "1-2",
+   "visitante": "Arapongas",
+   "code": "5AB4BC182E8E306F302F01A4B8F3840C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-17",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Toledo EC",
+   "code": "179DB6064E3696FBA71F523C08297FF6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-17",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Batel",
+   "code": "C7CCB5CE97E9E85A4F2AC201DDA2403F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-17",
+   "mandante": "Iguaçu EC",
+   "placar": "4-0",
+   "visitante": "Pato Branco",
+   "code": "1997934A3BFF9AF6E1AB84116487CCF0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-20",
+   "mandante": "Paranavaí",
+   "placar": "0-1",
+   "visitante": "Apucarana AC",
+   "code": "9984485D8E9A5641F16D13899B485BC7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-20",
+   "mandante": "Umuarama FC",
+   "placar": "0-1",
+   "visitante": "SC Campo Mourão",
+   "code": "434351811EB38F463F4A8F86FB50E3CA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-20",
+   "mandante": "Arapongas",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "761282BCE8AA10499F1358F0DAFDAC3E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-20",
+   "mandante": "EC Mixto Bordô",
+   "placar": "2-2",
+   "visitante": "União Bandeirante",
+   "code": "E2CF906CA02198B8F1F1731C3DCD26F3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-20",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "9 de Julho",
+   "code": "73668DFCAA3FE8A50829BCDF22146673",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-20",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "99EC05C7988C10A472F2411E172FF8E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-20",
+   "mandante": "Batel",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "767712BF961F04AFA453379D556A2F42",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-21",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "050B6A26AE36DE2D536A3E27BCEB71E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-24",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-0",
+   "visitante": "Goioerê",
+   "code": "8D7F94471DE2D4EDC5BE6BBF613C1285",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-24",
+   "mandante": "Umuarama FC",
+   "placar": "3-0",
+   "visitante": "Paranavaí",
+   "code": "6B55CDE80B5E6BE94E78E91B56F77D5D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-24",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Platinense",
+   "code": "1DA9CF303C0FF22E5F806A2D713C4A22",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-24",
+   "mandante": "Matsubara",
+   "placar": "1-2",
+   "visitante": "Arapongas",
+   "code": "D5A52558A1AF5806FD5964BE41F163E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-24",
+   "mandante": "9 de Julho",
+   "placar": "1-0",
+   "visitante": "EC Mixto Bordô",
+   "code": "218DF4C577EC586850EBAAF975F0F82D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-24",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Iguaçu EC",
+   "code": "93506C87F6BD156A11A50743EF96820A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-24",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Batel",
+   "code": "6226F3175975D83BBF0AC2ECCF0DEAFF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-24",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "6F57C44C55675E3A8CFB9E7CB0643DFF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-28",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "F6101CDF044D6EB9CD42EFB6325F68D0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-28",
+   "mandante": "Paranavaí",
+   "placar": "3-2",
+   "visitante": "Goioerê",
+   "code": "5E1F1296AA9E9A4010ED65E7D36A3914",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-28",
+   "mandante": "9 de Julho",
+   "placar": "2-2",
+   "visitante": "União Bandeirante",
+   "code": "0C0273677B16F59E8D980AFC67ABCAF6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-28",
+   "mandante": "Arapongas",
+   "placar": "2-0",
+   "visitante": "EC Mixto Bordô",
+   "code": "47D5EACFC9A9D66EF4C763F89587F4D2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-28",
+   "mandante": "Platinense",
+   "placar": "1-3",
+   "visitante": "Matsubara",
+   "code": "1839DC28156CF2264697360C233089EF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-28",
+   "mandante": "Cascavel EC",
+   "placar": "3-3",
+   "visitante": "Pato Branco",
+   "code": "A8D4168EB83A5DB3BA5870CF14F6075A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-28",
+   "mandante": "Batel",
+   "placar": "1-2",
+   "visitante": "Toledo EC",
+   "code": "441CB3C6AB9FA90A1B5D0C2EE5DF6466",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-03-28",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "B3047D1C3CFD5A0E03FA14B31E55A535",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-07",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "SC Campo Mourão",
+   "code": "7F8928E6A9CC50CF5ABF4A863DC31181",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-07",
+   "mandante": "Goioerê",
+   "placar": "1-2",
+   "visitante": "Umuarama FC",
+   "code": "1A890EC9E0DD51D70319BAFA8D75CE1E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-07",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Arapongas",
+   "code": "1EC0BF3893C7A7AE0C2A41290DCFD84F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-07",
+   "mandante": "EC Mixto Bordô",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "2AEAA27F5F56B38C04EF3E3E7A1622D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-07",
+   "mandante": "Platinense",
+   "placar": "2-1",
+   "visitante": "9 de Julho",
+   "code": "2364A8A30E5738BC3591941102A18228",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-07",
+   "mandante": "Toledo EC",
+   "placar": "1-1",
+   "visitante": "Pato Branco",
+   "code": "DBA21BCC78FC1D511856B5B03833889A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-07",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Iguaçu EC",
+   "code": "57C39C40F7F84D3D78E7E9AF3145DD38",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-07",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "4-1",
+   "visitante": "Batel",
+   "code": "B1C50A82FC54BB2BC27D7862BB580BEA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-10",
+   "mandante": "SC Campo Mourão",
+   "placar": "8-0",
+   "visitante": "Paranavaí",
+   "code": "00E2BBC702EB1BB6DF16B2696300C81D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-10",
+   "mandante": "Goioerê",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "16B0180F20C410F5DAD630C784F33354",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-10",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "542FA3892ACF7BCE9CF4BD6D1C2C25E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-10",
+   "mandante": "EC Mixto Bordô",
+   "placar": "0-0",
+   "visitante": "Platinense",
+   "code": "EA9169470669724450544C6524D8D98B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-10",
+   "mandante": "Arapongas",
+   "placar": "2-2",
+   "visitante": "9 de Julho",
+   "code": "38033869B897D3752AB552B1C7A79318",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-10",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "5E6E55692797882B0609040EB4F29258",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-10",
+   "mandante": "Batel",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "F81EF88AD2F113095B4D4773F7AB7661",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-10",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "Iguaçu EC",
+   "code": "6341781F750DFF08494F65045401709E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-14",
+   "mandante": "SC Campo Mourão",
+   "placar": "4-2",
+   "visitante": "Umuarama FC",
+   "code": "22739BE6C8DAFD35DFE402C5D3A160E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-14",
+   "mandante": "Apucarana AC",
+   "placar": "3-0",
+   "visitante": "Paranavaí",
+   "code": "0A9EEF19EBCDA1E1A3103BAEC28A8505",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-14",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "EC Mixto Bordô",
+   "code": "4DF930E5FEE560876516D66BCC99DD14",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-14",
+   "mandante": "9 de Julho",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "E624B86443E551C11EB4AEE4493B66E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-14",
+   "mandante": "Platinense",
+   "placar": "1-2",
+   "visitante": "Arapongas",
+   "code": "156DDB25B413063AC6F7937703753DC1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-14",
+   "mandante": "Cascavel EC",
+   "placar": "1-2",
+   "visitante": "Toledo EC",
+   "code": "61FA77DBD8BED29AA3F600FA9CA70C76",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-14",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "69A5852C12C4EDB7E8A310A5C78E7409",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1991-04-14",
+   "mandante": "Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Batel",
+   "code": "336FC10DA03DF10E57611DF7911FBA55",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-21",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "711C7015B05174277235EF34759ECC82",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-21",
+   "mandante": "Arapongas",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "5247EE3A9AA76D6EC13ADEF75038D393",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-21",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Goioerê",
+   "code": "1609E637B139150BCC268120F1A83D89",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-21",
+   "mandante": "Batel",
+   "placar": "1-2",
+   "visitante": "SC Campo Mourão",
+   "code": "10F87B3E5F4FB81996D0F92B93570B33",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-21",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "9 de Julho",
+   "code": "A26330642E3501527B852BFE5BCB63C8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-21",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "839D4E440016D580CF7C16AD80062F74",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-21",
+   "mandante": "EC Mixto Bordô",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "BC39B3DDB83AA942062556B936F78C71",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-21",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "7CC950B182F7270AF9C9C8B5CE28027B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-28",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "10C266C58D901D3228D76CCA8E034DC6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-28",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "CF15F0B4D65010E951A9C31971365ED2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-28",
+   "mandante": "Goioerê",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "4539D8463C0BE96405C49E601ECD363E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-28",
+   "mandante": "Platinense",
+   "placar": "0-2",
+   "visitante": "Matsubara",
+   "code": "81F5D10C54734A052032AB3FE284A153",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-28",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "392BBF37B2A7829262DBF6E6DD4C1E61",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-28",
+   "mandante": "União Bandeirante",
+   "placar": "6-0",
+   "visitante": "EC Mixto Bordô",
+   "code": "7F60228BAE5DF21A1B7D51D79A446DFE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-04-28",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Umuarama FC",
+   "code": "DD22CB9A633B65C4B2DD1674780A07C2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-01",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Arapongas",
+   "code": "83D867CB8E418E0AFAA11FEA85453CAD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-01",
+   "mandante": "Batel",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "197EF218A757D5F2B2156C4C421F241D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-01",
+   "mandante": "Paranavaí",
+   "placar": "0-2",
+   "visitante": "Goioerê",
+   "code": "2FC59A14F5DB78F95D36EB75F04C4EA5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-01",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-1",
+   "visitante": "9 de Julho",
+   "code": "3F85CBAE6A08AAE2B2EFECDA38DD4601",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-01",
+   "mandante": "EC Mixto Bordô",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "19C7B9B19D3A648825E387070C7F72FE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-01",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "D3B95DE2F94B5120D4A56771944F6BBC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-01",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "1A33985B790FDE67025C602D3124F586",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-05",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "0EC3F584C1C033F9FA3DB35C60DECEAC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-05",
+   "mandante": "Arapongas",
+   "placar": "0-2",
+   "visitante": "Apucarana AC",
+   "code": "C84F4BDCC025F075A88DCC9EFC2CF382",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-05",
+   "mandante": "Goioerê",
+   "placar": "0-1",
+   "visitante": "9 de Julho",
+   "code": "C8EFCBD6A514491682EF846E423DA3FD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-05",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "5B8938CD9F74CB2886F4A0C8A88BF9D2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-05",
+   "mandante": "Matsubara",
+   "placar": "3-2",
+   "visitante": "Batel",
+   "code": "37A58BB7D6D70391BEB0D59DA53ACBC9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-05",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Iguaçu EC",
+   "code": "07E80240605702C22F9687185D4F2413",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-05",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "886E745A495233590713820D541C44DB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-05",
+   "mandante": "Umuarama FC",
+   "placar": "2-1",
+   "visitante": "EC Mixto Bordô",
+   "code": "9CEA950C221BB5CD73CA9425E5FF2F77",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-12",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Arapongas",
+   "code": "9182ECD7B89BF0F836A8EEE12F406251",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-12",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "A78A2083FCFD453FBF802D5B630688A8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-12",
+   "mandante": "SC Campo Mourão",
+   "placar": "3-0",
+   "visitante": "Platinense",
+   "code": "14AF608BFC2F83C2DE0C3664A5D59D64",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-12",
+   "mandante": "9 de Julho",
+   "placar": "2-0",
+   "visitante": "Matsubara",
+   "code": "DF5D07A0ABC380276C798E0A4613E64E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-12",
+   "mandante": "Paranavaí",
+   "placar": "4-2",
+   "visitante": "Batel",
+   "code": "4237569D7A9FAB9E7B4509B3D15A3E8D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-12",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "6375774D54EEA0DCF8AE1AD58A6530DE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-12",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "EC Mixto Bordô",
+   "code": "E1568B93CACDCEDCD94A46CBC634BF30",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-12",
+   "mandante": "Iguaçu EC",
+   "placar": "1-3",
+   "visitante": "Umuarama FC",
+   "code": "A1B3573FC7B9609F40761211B8A44BF2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-19",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "A405D11C3759C8FCB1287A5814FA9A23",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-19",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Apucarana AC",
+   "code": "62FD12E366DC93B5B302D245CF9FA1BC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-19",
+   "mandante": "Batel",
+   "placar": "0-0",
+   "visitante": "9 de Julho",
+   "code": "C88B1F7807A374E6125977E20B30A71B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-19",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-0",
+   "visitante": "Matsubara",
+   "code": "1BECBDA67370F0A1FE6677AE08EF6F5A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-19",
+   "mandante": "Platinense",
+   "placar": "0-0",
+   "visitante": "Goioerê",
+   "code": "6D5098B53D56E04166CAF4CC581DB4AB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-19",
+   "mandante": "EC Mixto Bordô",
+   "placar": "0-0",
+   "visitante": "Iguaçu EC",
+   "code": "343B1BAE18F66F50F7A1C7ED17C67CE6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-19",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "4FCE5818024F985C82B69D6086297B3B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-19",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "6A96272C0D879FFC1FD4B5288E30FDA3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-21",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "Pato Branco",
+   "code": "F38D96BFF0C265C5AC74C69D85ADFD8F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-22",
+   "mandante": "Goioerê",
+   "placar": "2-2",
+   "visitante": "SC Campo Mourão",
+   "code": "F100DEA388DB30EAC9CB0258C7827B96",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-22",
+   "mandante": "9 de Julho",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "71F0D5357231E2FDE3B0A6BF3FE19732",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-22",
+   "mandante": "Matsubara",
+   "placar": "3-1",
+   "visitante": "Paranavaí",
+   "code": "3207B9EB16F86692CA8A0C5782F766FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-22",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "B7C86580A11FEC515F57D8090170F0AA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-22",
+   "mandante": "Iguaçu EC",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "5590114A078120C30F96BB807740011D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-25",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Umuarama FC",
+   "code": "2A0FD78A0650325829CE3C442397AF8C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-26",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Toledo EC",
+   "code": "87010057E5273E6D4071542E81164F87",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-26",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Arapongas",
+   "code": "05031BA8BD5E569E052B4F412D22D99F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-26",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-1",
+   "visitante": "Batel",
+   "code": "A3DAB369EBB46F87053AF10887C87C2B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-26",
+   "mandante": "Goioerê",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "D6FB047B5F44F2FE2DA20501B7411D97",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-26",
+   "mandante": "9 de Julho",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "8151F39DA1C327B4FE7351625ABAA0B1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-26",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "EC Mixto Bordô",
+   "code": "166640A5EB015DFD2EF12043DCE9796B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-05-26",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "08F6B4A855F752AFA6628B768AC1EF08",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-01",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "38C50715DF5D49F9E3ACC85B1F95EA30",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-01",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "7233E23F8B7A5AFC9DCE2F1B0B0EC1A6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-02",
+   "mandante": "Arapongas",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "56859F8C5F0F52C1118E03C81BD784D0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-02",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "SC Campo Mourão",
+   "code": "73651D5610581548CA72397CA4AA736D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-02",
+   "mandante": "Batel",
+   "placar": "1-1",
+   "visitante": "Goioerê",
+   "code": "60E9C55B4F90076820E3DB54A636EA6F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-02",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "8D10EE11BD0EAF174D896317E2D487FF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-02",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Pato Branco",
+   "code": "17BCFA35C29627A7FD4B7CF7F68E8217",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-02",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "EC Mixto Bordô",
+   "code": "1A6EA6D27F23853A918F9D69EF91A1D6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-05",
+   "mandante": "Goioerê",
+   "placar": "0-0",
+   "visitante": "Paranavaí",
+   "code": "8748D7A3AA953127FD26459D0663B2A2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-05",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "18301C62E2B2855FF42538F497113470",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-05",
+   "mandante": "9 de Julho",
+   "placar": "1-0",
+   "visitante": "SC Campo Mourão",
+   "code": "058D58D692EF468F05815974E8243817",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-06",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Pato Branco",
+   "code": "BEF211B8572481509A3E50EAAA9EE242",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-06",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "EC Mixto Bordô",
+   "code": "8999EF620DFC0C3012EACB392C7D3F3C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-06",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "2-1",
+   "visitante": "Iguaçu EC",
+   "code": "A8D7734D05684DD6F848C3254206A22D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-08",
+   "mandante": "Paranavaí",
+   "placar": "4-2",
+   "visitante": "Platinense",
+   "code": "550DD30BAB592E2B8897B2F432455745",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-09",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "3A2FA48ADB7B88CA2230D5878675AA90",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-09",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Arapongas",
+   "code": "A80440B514FEE637F43E7DF92990EFFE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-09",
+   "mandante": "9 de Julho",
+   "placar": "0-0",
+   "visitante": "Goioerê",
+   "code": "87B58BD4D679800DF0A6FF23A02E051E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-09",
+   "mandante": "Batel",
+   "placar": "0-2",
+   "visitante": "Matsubara",
+   "code": "AD311B4422C0F896345FA7BD670C43A2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-09",
+   "mandante": "Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "FCD1F26D5EE2EA8E73F8294AF46BD022",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-09",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "EE89C76610B4E73E00D0FDEEDCCC1485",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-09",
+   "mandante": "EC Mixto Bordô",
+   "placar": "2-1",
+   "visitante": "Umuarama FC",
+   "code": "1DBFD2DE963D045DEF5B8126DFC366D4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-12",
+   "mandante": "Batel",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "54887D2EC1C4A7741CA82342A5A09D38",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-12",
+   "mandante": "Platinense",
+   "placar": "1-2",
+   "visitante": "SC Campo Mourão",
+   "code": "2A5F5120DD9BF7A9981861C6AF09FE1D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-12",
+   "mandante": "Matsubara",
+   "placar": "4-0",
+   "visitante": "9 de Julho",
+   "code": "2D35F6373DEF5F2C134F311BA39C0775",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-12",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "EEC2054101AEE515BB81011ECDEBE18E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-12",
+   "mandante": "EC Mixto Bordô",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "CA13DCE800C07211F49AA2324631F304",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-12",
+   "mandante": "Umuarama FC",
+   "placar": "2-2",
+   "visitante": "Iguaçu EC",
+   "code": "1C6F90064BFE8FBE10A036F70F0F1791",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-16",
+   "mandante": "Arapongas",
+   "placar": "4-0",
+   "visitante": "Toledo EC",
+   "code": "24C1FB97D7CE4DE8B4E12DE1F781490B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-16",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "AAA3CBB0DC586FE1E50F3B709AC7A655",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-16",
+   "mandante": "9 de Julho",
+   "placar": "3-2",
+   "visitante": "Batel",
+   "code": "6B630A65D0758F7BB229CA385358E5A5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-16",
+   "mandante": "Matsubara",
+   "placar": "3-1",
+   "visitante": "SC Campo Mourão",
+   "code": "28C3A699F1FBA87B8DFBA6348B21CFBA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-16",
+   "mandante": "Goioerê",
+   "placar": "2-1",
+   "visitante": "Platinense",
+   "code": "8F70C8C56480BF580C3CC4F5C21D35B6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-16",
+   "mandante": "Iguaçu EC",
+   "placar": "3-0",
+   "visitante": "EC Mixto Bordô",
+   "code": "7CB84C72A7FED4F3A9E2EE9675F4E741",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-16",
+   "mandante": "Umuarama FC",
+   "placar": "4-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "904EDD241EF09DE307D74159D9ED8FCD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-16",
+   "mandante": "União Bandeirante",
+   "placar": "2-5",
+   "visitante": "Cascavel EC",
+   "code": "7A80258C0A1790D3AAEC61B87BA2993B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-23",
+   "mandante": "Toledo EC",
+   "placar": "0-2",
+   "visitante": "Operário",
+   "code": "B391BA8275AC2EA288A6CD72DA3355C7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-23",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "2217257F99E7812DFDF4EA99FF472453",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-23",
+   "mandante": "SC Campo Mourão",
+   "placar": "3-1",
+   "visitante": "Goioerê",
+   "code": "29DCBCEB3888C5B9314C7A82ED4B52F1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-23",
+   "mandante": "Platinense",
+   "placar": "2-2",
+   "visitante": "9 de Julho",
+   "code": "C59B3FE8DBCD01D120FA5F8A27374C28",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-23",
+   "mandante": "Paranavaí",
+   "placar": "0-2",
+   "visitante": "Matsubara",
+   "code": "1B639EF1FD2BA1F67DADB4D4038F82D8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-23",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "7704ECA684E29E8458407ABB15DD5097",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-23",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Iguaçu EC",
+   "code": "4D33DCB7489B1A0BFBCF35DB620CC442",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1991-06-23",
+   "mandante": "Pato Branco",
+   "placar": "3-1",
+   "visitante": "Umuarama FC",
+   "code": "256060D20FA8CEA2080A32B4C5D4852A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-07-27",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Arapongas",
+   "code": "21A1CD96D69A9BCD2AB7E1BC8C73A039",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-07-28",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "9 de Julho",
+   "code": "C89A0B029B375D81716C86EB13864D9E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-07-28",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "72B23A730A0ABCB1BF7B328F9CC60A6B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-07-28",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "951BE717A5E8DEF8F6DB5D70BB64AFE8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-07-28",
+   "mandante": "Toledo EC",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "4545B1DEDE8FA6572453B592AE566C8E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-07-28",
+   "mandante": "Apucarana AC",
+   "placar": "1-2",
+   "visitante": "SC Campo Mourão",
+   "code": "53A2CA423FCAE3ACD46545AEBC75778E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-07-28",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "A99E2BC0B10D059C79BE54F43F817F6E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-04",
+   "mandante": "Cascavel EC",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "8BFB6CB6514900FE831761A73B8EE008",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-04",
+   "mandante": "Paraná",
+   "placar": "2-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "A1C119C4E918623B97FC6F4A60E9C5F5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-04",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "3302EBB1A7DC5897CE07A565D832B1ED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-04",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-0",
+   "visitante": "Toledo EC",
+   "code": "4F225E0116610CCAD00AEBD755915758",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-04",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "5DF6A5A804763741E9E027AF2F598B78",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-04",
+   "mandante": "Arapongas",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "6D6B8B7D7D3BB0D9AFBCD30433D16EC4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-04",
+   "mandante": "9 de Julho",
+   "placar": "1-3",
+   "visitante": "Operário",
+   "code": "64E9C0909D7BBC42DF92A732CC8B3DDC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-10",
+   "mandante": "Atlético",
+   "placar": "4-1",
+   "visitante": "Matsubara",
+   "code": "2B2D97456CD34CF3D836DCF17109F2F6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-11",
+   "mandante": "Coritiba",
+   "placar": "5-0",
+   "visitante": "Grêmio Maringá",
+   "code": "1F4541CCB1B8BFEA10D27D3D796F9DB2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-11",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Paraná",
+   "code": "E0D4A59AE1AB7BB71617034DAF3116AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-11",
+   "mandante": "Operário",
+   "placar": "2-0",
+   "visitante": "SC Campo Mourão",
+   "code": "0B2F5F6DEF3D1391E173993ACBBF6B0A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-11",
+   "mandante": "Londrina",
+   "placar": "4-0",
+   "visitante": "9 de Julho",
+   "code": "C0103E35F335076895AB4318671108D3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-11",
+   "mandante": "Toledo EC",
+   "placar": "2-1",
+   "visitante": "Cascavel EC",
+   "code": "0C4EDCC04998ADEAB141BC6A271BC40F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-11",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Arapongas",
+   "code": "6FBB1099D0C812BCB60D67ACA7D46AB7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-18",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "55EDB5FC8CE347B84051DE8FC0BE2DE2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-18",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "6816C98D72A285753AC8D83B43D70CF0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-18",
+   "mandante": "Paraná",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "4044A598428889E36AD428DB14A9E935",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-18",
+   "mandante": "Arapongas",
+   "placar": "0-1",
+   "visitante": "Apucarana AC",
+   "code": "FF0FAB04F4F2F73C98B987D3F81AC45A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-18",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "6218D42C421FFBD5545BEB8BEEBD2DE1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-18",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "663A5CAA533AD3E8CEE26F222657A69D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-18",
+   "mandante": "9 de Julho",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "869C995A3F331D93F664F8383C32E816",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-24",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Arapongas",
+   "code": "64F9F938E12DF9F6FB9D8030A2D0E05F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-25",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "SC Campo Mourão",
+   "code": "C5BFE92CBD9046AA069ED1A68529B21C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-25",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "567AC111DA78C94878F49B768A500A82",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-25",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "823CB9BC0231D0B12FB6B9A5DE0C2347",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-25",
+   "mandante": "Toledo EC",
+   "placar": "2-0",
+   "visitante": "9 de Julho",
+   "code": "74F086FC11E1CFA1C08DC7E3460711BC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-25",
+   "mandante": "Operário",
+   "placar": "0-2",
+   "visitante": "Paraná",
+   "code": "08B052EAB09D2A6D38B8AF71E410DB5D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-25",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "140BDDBBA1DF239B5CB380D54A6F1A97",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-08-31",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "8F8568DF6549E2F7D8ADFF37AB10B9D5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-01",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "0F6923EFB656CFC073A2D35CA048EE15",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-01",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "9 de Julho",
+   "code": "FF05C460D90F048C10946B5E210E6E8E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-01",
+   "mandante": "Arapongas",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "358F4A76E1FEA6236CB73C6FC9CF2751",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-01",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "ED0432F392A0048D9AACB6F0052EB93F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-01",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "CC56CFA3E2C66718EC5945F11F78253B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-01",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "4DB0D33B45E3607B1D45AFF56F7CAC30",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-04",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Matsubara",
+   "code": "202B8C2DE896DCFAA1A6697B469C0650",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-04",
+   "mandante": "Paraná",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "8EA6A3C371CCB3CE402DE8DEFDF40263",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-04",
+   "mandante": "Operário",
+   "placar": "3-0",
+   "visitante": "Arapongas",
+   "code": "746825A75464EE822BDDDC9F979A93AD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-04",
+   "mandante": "9 de Julho",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "09B860B5C4BAC646A37313624BBD6F91",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-04",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "DCE60B49EFE03873A9440C71B6504CA9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-04",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "1B542AA20A262CC881D6624EA275896D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-05",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "977A3E4DABF71E406325C5DF08374CAE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-08",
+   "mandante": "Matsubara",
+   "placar": "1-4",
+   "visitante": "Paraná",
+   "code": "06825AAEE2B4424010DD6D6140169519",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-08",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "644EC7197DE55E5E1A779F0DDF285FBE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-08",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "6866C3AC6E29926C9A7790BB845C0207",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-08",
+   "mandante": "Arapongas",
+   "placar": "0-2",
+   "visitante": "9 de Julho",
+   "code": "8CF1691141D80923CD6CC196DBF6CBCE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-08",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "5A5B59774EECFDE95B27EB73AE454CE7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-08",
+   "mandante": "Cascavel EC",
+   "placar": "0-2",
+   "visitante": "Grêmio Maringá",
+   "code": "4956BEFCE445211393AD8320545F5850",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-08",
+   "mandante": "Toledo EC",
+   "placar": "1-1",
+   "visitante": "SC Campo Mourão",
+   "code": "734ACBF66C752FF01080A457AEB63612",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-14",
+   "mandante": "Paraná",
+   "placar": "3-1",
+   "visitante": "Arapongas",
+   "code": "2966C015C31C3CF6D7C427CD6C9569F2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-15",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "3045241A3C99A56FD039100E15C3A6A2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-15",
+   "mandante": "Operário",
+   "placar": "2-2",
+   "visitante": "Toledo EC",
+   "code": "D33BC680AE6FF08C3A9C582253E959C3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-15",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "7359FAC6A690F1ED5AD33FF7E0166170",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-15",
+   "mandante": "SC Campo Mourão",
+   "placar": "3-1",
+   "visitante": "Cascavel EC",
+   "code": "03184AB7C686BB3B8E4FA5C69E2EDB24",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-15",
+   "mandante": "9 de Julho",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "92F90BDCDBD3DA4EF650E464A5021CBE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-15",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "5E2BEBEB45D9F39A2CC55CA4BC564BA6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-18",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "BBAD0AD0F0E0504BA3068960ED912476",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-18",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "BFE1F471B9AB447D2D9EB2307E4FFB79",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-18",
+   "mandante": "Paraná",
+   "placar": "4-1",
+   "visitante": "Grêmio Maringá",
+   "code": "60F94BC1B4BC921F2ACC7855E4715BF3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-18",
+   "mandante": "Operário",
+   "placar": "2-2",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "A52319E09A0B56879A60DB35743EDE6B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-18",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "4759657238FA63011205F130A17FADAF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-18",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "9 de Julho",
+   "code": "3606E4D65F8736FE8999AB13493CE9D6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-18",
+   "mandante": "Arapongas",
+   "placar": "1-2",
+   "visitante": "SC Campo Mourão",
+   "code": "57CB368235995A4FCE629A0D18E455D8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-21",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "2FAA207DD09C2A60E68AA953439A84BD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-22",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "3053D7BD610A5EAA190EDC6609294AAE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-22",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-3",
+   "visitante": "Apucarana AC",
+   "code": "6501A26640E91FADA7B8828678EE828E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-22",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Arapongas",
+   "code": "B9422CAED1258DB9970CB85B05AE5D70",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-22",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Toledo EC",
+   "code": "3706E51DEBD934CFAC88E4678566714D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-22",
+   "mandante": "9 de Julho",
+   "placar": "0-1",
+   "visitante": "SC Campo Mourão",
+   "code": "8AED0A401BE7A9D5B381E4C2C4F36B3E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-22",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "CAA398F77050856C0E740A7D2930389E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-28",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "374B3167E2C6C1767DA905E382EE3FC6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-29",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "3F7146FBA5DBA95C60431C2F3ACE3B86",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-29",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Operário",
+   "code": "83CB6001A4C2E73E6D0EE33A069375E4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-29",
+   "mandante": "Arapongas",
+   "placar": "2-2",
+   "visitante": "Matsubara",
+   "code": "B6FA5CB4C38943CDF18702988A7EF6F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-29",
+   "mandante": "9 de Julho",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "559BBE2F1EC49B36E55DB8C6F668B383",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-29",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "CDA4A37B598381CB94ED27EECAC6D72A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-09-29",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "B596005C496C5FBBC9E46F67708FDE1B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-05",
+   "mandante": "Toledo EC",
+   "placar": "0-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "90BF1C1D5880BAA5C55887CFCE447E3E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-06",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Coritiba",
+   "code": "D3643894A1926E501DDA90A161ED5C5C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-06",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "09BA151A3038871E2D74063DC908C763",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-06",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Apucarana AC",
+   "code": "642DB6F2C2A38DDE0BF978D50BFB4474",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-06",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "SC Campo Mourão",
+   "code": "1DF192B51B19EB88BC12B016FF9A64E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-06",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Arapongas",
+   "code": "152A6123A15FB1AB6D6655680ECBDA67",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-06",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "9 de Julho",
+   "code": "189769C4A89E54235C2C92DECD2EE7C2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-12",
+   "mandante": "9 de Julho",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "57E55EC3EBAA4C7BD291EF69FA18DE47",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-12",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-1",
+   "visitante": "Apucarana AC",
+   "code": "106400B02BD7ED197898BCC6275B9AAD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-13",
+   "mandante": "Arapongas",
+   "placar": "0-4",
+   "visitante": "Atlético",
+   "code": "E7B81F07455F132F7E59E481F58C0399",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-13",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-4",
+   "visitante": "Londrina",
+   "code": "49514E47F73C4C89356102903A597473",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-13",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "14A933FF873781DF9332CF826F398CA5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-13",
+   "mandante": "Paraná",
+   "placar": "3-1",
+   "visitante": "Toledo EC",
+   "code": "4198EA8C7A81307E61AF9CA457778BE8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-13",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "82E2F0C2E67A531CA683C3EBD49C575A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-16",
+   "mandante": "Atlético",
+   "placar": "5-0",
+   "visitante": "Cascavel EC",
+   "code": "4456860849D2C6D332973444B7CF9935",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-16",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Paraná",
+   "code": "1C8318316C7BC0D84195874A9D95271E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-16",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "SC Campo Mourão",
+   "code": "0202C33213F355D99F6CBABE937876BB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-16",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "C0B577D44A123DD7390AB75A414C80F7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-16",
+   "mandante": "Apucarana AC",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "5669C66DA7BEE2DEDCDEC600BA28ABC7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-16",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Arapongas",
+   "code": "BCBBA6334839339F45352777FDFC7F06",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-16",
+   "mandante": "Operário",
+   "placar": "2-0",
+   "visitante": "9 de Julho",
+   "code": "8DBBC877E5F47EB2A716246009A61A0B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-20",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-1",
+   "visitante": "Coritiba",
+   "code": "345AF1BA927B27746D94AB9239CC1A54",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-20",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "6B4FEDEAD17ECDF74EB7A8541A02F259",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-20",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "053A129E13B3379D7A363D10FCBA6E91",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-20",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "A67E8AA311E4B1B3E80001828207CB60",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-20",
+   "mandante": "9 de Julho",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "C6BD83F47C30469DEC354BB61314CDED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-20",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "1DB81214F8DE1AB71B3C05F79CB1B28C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-20",
+   "mandante": "Arapongas",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "8151D623905A2D2D3DA9F6ACE2445E7F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-26",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-3",
+   "visitante": "SC Campo Mourão",
+   "code": "558B310ED621BB76EC1C8F1FAE4A5092",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-27",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "0E57158337FA7213E097E0372057250F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-27",
+   "mandante": "Toledo EC",
+   "placar": "2-2",
+   "visitante": "Matsubara",
+   "code": "94C2EB2D8A5043842EB7356FDF73A447",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-27",
+   "mandante": "Londrina",
+   "placar": "1-6",
+   "visitante": "Paraná",
+   "code": "38713C7E21FE137F074D473544DF81D2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-27",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Arapongas",
+   "code": "1F8BC5A45EBE18A101CD7BD636B48A51",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-27",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "E442217AB6710BBB90221BE33BF6ACE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-27",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "9 de Julho",
+   "code": "ACE9CA2B5B8E93F6D9535609E7F8CD2B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-30",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "08885504A24E3694D8DC89D0DEB92D41",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-30",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "2D5F9F63026EC4F4E9EA32F940BF3534",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-30",
+   "mandante": "9 de Julho",
+   "placar": "1-1",
+   "visitante": "Toledo EC",
+   "code": "2D26739B7E4DF6648D4647F1F46B4289",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-30",
+   "mandante": "Paraná",
+   "placar": "4-0",
+   "visitante": "Operário",
+   "code": "9C4D959EE7AEE15979D69E15285F02B4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-31",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "D398A606CCCEAD3EBCA014310BFD4F67",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-31",
+   "mandante": "Arapongas",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "EF14C5FFCDA29511BC3BC5EE08150EFB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-10-31",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "9C4A898C5C1E64F465265455B15083CE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-03",
+   "mandante": "9 de Julho",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "2F1A40B93925039F97A9971D442B2BB9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-03",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "88BE77D6C44DA60BF44B9B1DC8FC0FFA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-03",
+   "mandante": "Apucarana AC",
+   "placar": "4-0",
+   "visitante": "Cascavel EC",
+   "code": "6A8D035B178A4263F9DCC609AA9B0385",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-03",
+   "mandante": "Toledo EC",
+   "placar": "2-2",
+   "visitante": "Arapongas",
+   "code": "006E8BB6B76D939DA6676EBED7FFA942",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-03",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá",
+   "code": "C7E1CA674DB7CF39DE06B9347CB5112E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-03",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "4EA4D000468DD0370905586D346C7306",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-03",
+   "mandante": "Londrina",
+   "placar": "2-2",
+   "visitante": "SC Campo Mourão",
+   "code": "1F9F9DD71D6ED21D363165920DC60656",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-06",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "2BEE4B574BC03C6EBFB2A3625972E6DD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-06",
+   "mandante": "Cascavel EC",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "5EEE0E0CAF578F9D5E168E753631A36E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-06",
+   "mandante": "Arapongas",
+   "placar": "0-2",
+   "visitante": "Operário",
+   "code": "FB3F4BA3E94DE215B62C6FFA2E187F7A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-06",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "9 de Julho",
+   "code": "C3499443C3B6F4017B87355DFF41425E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-06",
+   "mandante": "Apucarana AC",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "8D6A20E339B82607A0F6B6AB9CE5851D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-06",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-2",
+   "visitante": "SC Campo Mourão",
+   "code": "5B99105BDD7E9CAC393482E07906A5D2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-07",
+   "mandante": "Toledo EC",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "C4506264A31942CB367B75049C1773A7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-10",
+   "mandante": "Paraná",
+   "placar": "1-2",
+   "visitante": "Matsubara",
+   "code": "3423387A2C3ABA2C267D1F3F6E542B8A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-10",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "13FE20BC4D06EED2DBD069366FBE88BC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-10",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "426E6948C1DD1F16E89371159CB23AD1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-10",
+   "mandante": "9 de Julho",
+   "placar": "3-1",
+   "visitante": "Arapongas",
+   "code": "C8AEADE01CF53CF8EC95A5B39C6240B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-10",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "06158838C82AEC3573BB6EEF9CF53597",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-10",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "98BCE9040ADF7486B26C354C7078739F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-10",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-1",
+   "visitante": "Toledo EC",
+   "code": "5481A1780ACB419D15631AECA0AFB5E5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-17",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "B81FBEEB4E1F07559198F10C9128FDD6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-17",
+   "mandante": "Arapongas",
+   "placar": "1-4",
+   "visitante": "Paraná",
+   "code": "7205FEB7A5F87A5E9B70355E3D507610",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-17",
+   "mandante": "Toledo EC",
+   "placar": "0-2",
+   "visitante": "Operário",
+   "code": "4AA0809F4C066B5EC3802E5BD2FD4DCF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-17",
+   "mandante": "Londrina",
+   "placar": "5-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "9AC4CAD2284B2BFE3C758341E5B3A610",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-17",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "SC Campo Mourão",
+   "code": "0F384F9B3305BFE40E0D0FE3DBC664CF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-17",
+   "mandante": "Apucarana AC",
+   "placar": "0-3",
+   "visitante": "9 de Julho",
+   "code": "735FD6BF0E8B8C818DA32E71AA097003",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-17",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "C042AA5B8869A60BC9DA02897755E5DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-20",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "76900232300060DCC755F4D37CF3BCA1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-20",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Toledo EC",
+   "code": "8A69CE2DF95E9F838B3AF78494A06AB3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-20",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-2",
+   "visitante": "Paraná",
+   "code": "B2E7300ADF9244437538151D334E3A44",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-20",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-2",
+   "visitante": "Operário",
+   "code": "5CE5F834BE3A1B6463C4B17204F5DBA2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-20",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Cascavel EC",
+   "code": "F2B084E53D034D46CC7583628C8471F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-20",
+   "mandante": "9 de Julho",
+   "placar": "0-2",
+   "visitante": "Matsubara",
+   "code": "DD48FA3C8EBC3A5FBA8496D0C348520D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-20",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-3",
+   "visitante": "Arapongas",
+   "code": "60BEBF77373D66A5EDD9FD50C7CEFB64",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-24",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Paraná",
+   "code": "AD0FF7DDEE5DA3B46184669A0976F683",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-24",
+   "mandante": "Operário",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "1CAFEBD401984D62E313CAFE5E0BE8F4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-24",
+   "mandante": "Apucarana AC",
+   "placar": "3-5",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "BD82BAF51F602D13414E81AF2D5E7030",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-24",
+   "mandante": "Arapongas",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "E5E56BA829AF7F42088E6148A0A82766",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-24",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "5F6218D435F13E5A7142D92B5B007BDA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-24",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-0",
+   "visitante": "9 de Julho",
+   "code": "7F21D0FF5B4708CEFB5F9664BF40E3A9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-24",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "2E7FDBF711537E300BB3959875161F53",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-11-28",
+   "mandante": "Arapongas",
+   "placar": "0-3",
+   "visitante": "Cascavel EC",
+   "code": "CB092586689ECA4F1D288E99AB3007AF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-01",
+   "mandante": "Paraná",
+   "placar": "3-2",
+   "visitante": "SC Campo Mourão",
+   "code": "11A409F8100982D77DD18013A5A945A0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-01",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "13F5F2F14A8EF36D77E437A62D13B317",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-01",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "252F3D8793395B49F61304AAD85F31AA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-01",
+   "mandante": "Matsubara",
+   "placar": "6-0",
+   "visitante": "Arapongas",
+   "code": "B65B261143A5291BDD39C37B2D319E56",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-01",
+   "mandante": "Cascavel EC",
+   "placar": "3-1",
+   "visitante": "9 de Julho",
+   "code": "4F00770CD3769A9246A300375A9D853F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-01",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-2",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "9EA7EC322674C6FFE5E9ED1B2AFE2690",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-01",
+   "mandante": "Toledo EC",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "18D83D4CBCB15B5C48CE76A1681343AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-07",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "28CE5879ABD5B27F7C29E954F252F75A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-08",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "C3EE41F199A8CEAF71C04181DB1AE230",
+   "nota": "[Paraná campeão]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-08",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "C858BA5FA9C75094F226C5F15B359BC0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-08",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "C82C44D687368FEEFC8AEA6F5DAA30E6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-08",
+   "mandante": "9 de Julho",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "8BE6ADF2D4B9BC225852F24592AFF195",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1991-12-08",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "2-1",
+   "visitante": "Toledo EC",
+   "code": "4E6581C3804C4F494E53EF1517C2550E",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D23C65E8EFC79A53F3A26768DD264D39&lang=pt-br",
+ "temporada_fn": "1991",
+ "campeao_fn": "Paraná",
+ "vice_fn": "Athletico",
+ "campeao": "Paraná"
+}

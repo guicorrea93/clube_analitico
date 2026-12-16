@@ -123,6 +123,7 @@ def fichas() -> dict[str, dict]:
 
 # clubes de outra coleta (já no cadastro comum) que as tabelas de nomes do importador usam: código -> motivo
 DE_OUTRAS_COLETAS: dict[str, str] = {
+    "115862": "EC Limoeiro, de Limoeiro do Norte (Série C 1998): o Esporte Limoeiro das páginas de 1995-1999 (BRACE1-003, CL4-012)",
 }
 
 FICHA_CORRIGIDA: dict[str, dict] = {}   # as correções ficam em registro.FICHA_COMUM (valem para todas as coletas)

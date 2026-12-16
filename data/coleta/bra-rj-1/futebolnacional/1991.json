@@ -1,0 +1,2355 @@
+{
+ "jogos_registrados": "260",
+ "jogos_com_resultado": "257",
+ "gols": "515",
+ "completude": "56.72",
+ "artilheiro": "Gaúcho (Flamengo) 17 gols",
+ "observacoes": "1º Turno: Taça Guanabara 2º Turno: Taça Rio de Janeiro Campeonato disputado em 2 turnos. Foram 24 equipes divididas em 2 grupos (A e B). O campeão do grupo B do 1o. turno clssifica-se para o grupo A no 2o. turno e o campeão do grupo B do segundo turno classifica-se para o grupo A em 1992. A final foi disputada entre os campeões do grupo A de cada turno.",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-03",
+   "mandante": "America",
+   "placar": "2-1",
+   "visitante": "América(TR)",
+   "code": "7061911DC1B7B8BCAE0758FCB4AE0258",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-03",
+   "mandante": "Volta Redonda",
+   "placar": "0-1",
+   "visitante": "Portuguesa",
+   "code": "E7371CE4AF1C956E9DB08D58E0D2A985",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-03",
+   "mandante": "Vasco da Gama",
+   "placar": "1-0",
+   "visitante": "Campo Grande",
+   "code": "E40A6D256B29AA022B3ED67A52D95B87",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-04",
+   "mandante": "Miguel Couto",
+   "placar": "0-1",
+   "visitante": "Bonsucesso",
+   "code": "75C5F01C679AFB7E13E803A254111DD0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-04",
+   "mandante": "Madureira",
+   "placar": "1-0",
+   "visitante": "Goytacaz",
+   "code": "A99991F0CBA488CE51C3B0A55134D9E0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-04",
+   "mandante": "Paduano",
+   "placar": "1-1",
+   "visitante": "Mesquita",
+   "code": "45F4D7EB8EDFD0E40CEC4EF3CFD7449D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-04",
+   "mandante": "Olaria",
+   "placar": "2-1",
+   "visitante": "Friburguense",
+   "code": "58AAC8C2263CB9631CC0C677C6FABAD8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-04",
+   "mandante": "AA Cabofriense",
+   "placar": "0-2",
+   "visitante": "União Nacional",
+   "code": "BF7B91EF8C5BD3C068EDF958E43237DA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-04",
+   "mandante": "Nova Cidade",
+   "placar": "0-1",
+   "visitante": "São Cristóvão",
+   "code": "B624BB2F47EC04E0107C1DC270543AD8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-07",
+   "mandante": "America",
+   "placar": "1-0",
+   "visitante": "Itaperuna",
+   "code": "802714CDEF948C4FC308CC70ED3D62C7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-07",
+   "mandante": "América(TR)",
+   "placar": "2-2",
+   "visitante": "Bangu",
+   "code": "404A250B8EF36B23A0981663D730BB8D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-07",
+   "mandante": "Vasco da Gama",
+   "placar": "0-0",
+   "visitante": "Portuguesa",
+   "code": "B5DEF9F8681CC699CDA3CBD3F2219709",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-07",
+   "mandante": "Americano",
+   "placar": "1-1",
+   "visitante": "Campo Grande",
+   "code": "3C3F635EAE6B263B1523ACE3F98D95CC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-10",
+   "mandante": "Itaperuna",
+   "placar": "2-1",
+   "visitante": "Bangu",
+   "code": "59BB3FAF3B258CC5B9ADD1D121054428",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-10",
+   "mandante": "São Cristóvão",
+   "placar": "4-1",
+   "visitante": "Paduano",
+   "code": "20F841C1A6AE5B0ADC1A59183FB346E8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-11",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "America",
+   "code": "9535DB7ADFD3AA95F31D9BFC3F9C67E3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-11",
+   "mandante": "Bonsucesso",
+   "placar": "0-0",
+   "visitante": "Madureira",
+   "code": "068C5D9C33CB62AD46FEB01DAAECC49E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-11",
+   "mandante": "Mesquita",
+   "placar": "1-0",
+   "visitante": "Miguel Couto",
+   "code": "A6CCB5DA5AF8F588560D98BAB08C6FD6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-11",
+   "mandante": "União Nacional",
+   "placar": "0-0",
+   "visitante": "Nova Cidade",
+   "code": "4C720DC2B4D539A4FFE6116DFCDC45C2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-11",
+   "mandante": "Goytacaz",
+   "placar": "2-1",
+   "visitante": "Olaria",
+   "code": "7A4E619D37CAA3EF1EC8F684541C8992",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-11",
+   "mandante": "Friburguense",
+   "placar": "1-0",
+   "visitante": "AA Cabofriense",
+   "code": "ACB24065085592500855980E7BBDBE15",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-14",
+   "mandante": "Flamengo",
+   "placar": "5-3",
+   "visitante": "America",
+   "code": "783F32EBAD88113C2B4A4CAC8ED5876C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-14",
+   "mandante": "Campo Grande",
+   "placar": "2-2",
+   "visitante": "Volta Redonda",
+   "code": "2811F5565A4F96F0962AE1D7EDCC04A6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-14",
+   "mandante": "Bangu",
+   "placar": "0-0",
+   "visitante": "Americano",
+   "code": "D5308FB72A33A77B3A003B889FDB7D03",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-14",
+   "mandante": "Vasco da Gama",
+   "placar": "2-0",
+   "visitante": "América(TR)",
+   "code": "28BEEB9297A27A97E98D253C6F2E1E29",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-14",
+   "mandante": "Miguel Couto",
+   "placar": "1-1",
+   "visitante": "Madureira",
+   "code": "132F9BA1CC7AD1B80DA2B603A6F4B8D8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-14",
+   "mandante": "Paduano",
+   "placar": "1-1",
+   "visitante": "União Nacional",
+   "code": "65A1A74088000383451343FC860A2CF4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-14",
+   "mandante": "Olaria",
+   "placar": "0-0",
+   "visitante": "Bonsucesso",
+   "code": "6A2034AE2D2B17202D843D396A543706",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-14",
+   "mandante": "Mesquita",
+   "placar": "1-0",
+   "visitante": "São Cristóvão",
+   "code": "41AF03C0DEFF4A6B8732122715842FD3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-15",
+   "mandante": "Nova Cidade",
+   "placar": "0-1",
+   "visitante": "Friburguense",
+   "code": "52606BAD77182E88665E2F3A5AC3FB50",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-15",
+   "mandante": "AA Cabofriense",
+   "placar": "1-2",
+   "visitante": "Goytacaz",
+   "code": "87966A121A680253255082041F7AE7A6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-17",
+   "mandante": "America",
+   "placar": "0-0",
+   "visitante": "Portuguesa",
+   "code": "610DF887C389AAFC1BD094BD846B21FB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-17",
+   "mandante": "São Cristóvão",
+   "placar": "3-1",
+   "visitante": "Miguel Couto",
+   "code": "8DAC8DC033B9EAB299F63796D2A0F584",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-18",
+   "mandante": "América(TR)",
+   "placar": "0-2",
+   "visitante": "Fluminense",
+   "code": "2F30391374744D6A578DCFE71115B0B4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-18",
+   "mandante": "Bangu",
+   "placar": "1-1",
+   "visitante": "Campo Grande",
+   "code": "E865CF160F2636BE3E8E9B2DD02D8EE6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-18",
+   "mandante": "Volta Redonda",
+   "placar": "1-2",
+   "visitante": "Vasco da Gama",
+   "code": "AC54562ED93B20CD9B5E5E8B36D2EBE2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-18",
+   "mandante": "Itaperuna",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "095B9351BC6E6DF12111DC6D587FC2FD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-18",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Americano",
+   "code": "443CCB9CC2A1C69A42451633D9FB640C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-18",
+   "mandante": "União Nacional",
+   "placar": "0-1",
+   "visitante": "Mesquita",
+   "code": "FC37085626446FB34945E1534D0BF3AD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-18",
+   "mandante": "Madureira",
+   "placar": "0-0",
+   "visitante": "Olaria",
+   "code": "C2337F5AAA308627EC86B02804515693",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-18",
+   "mandante": "Friburguense",
+   "placar": "2-0",
+   "visitante": "Paduano",
+   "code": "0CD9BDBE29A5F1DF30796B053F99946A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-18",
+   "mandante": "Bonsucesso",
+   "placar": "1-0",
+   "visitante": "AA Cabofriense",
+   "code": "78AFB14D5F2C2DBFD91E08E8951FEC76",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-18",
+   "mandante": "Goytacaz",
+   "placar": "1-0",
+   "visitante": "Nova Cidade",
+   "code": "DE9B8C06F8009AEE54DDE5AAFBA5D32A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-24",
+   "mandante": "Fluminense",
+   "placar": "3-1",
+   "visitante": "Campo Grande",
+   "code": "D5E6EE93B139CFCC61472C45CCE7E2CA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-24",
+   "mandante": "Bangu",
+   "placar": "0-0",
+   "visitante": "Portuguesa",
+   "code": "B4BCB20BF9BD7067E48BC8ED64435835",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-24",
+   "mandante": "Nova Cidade",
+   "placar": "2-0",
+   "visitante": "Bonsucesso",
+   "code": "1FD894A13FA643BEEF769C7C08A175E1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-24",
+   "mandante": "São Cristóvão",
+   "placar": "2-0",
+   "visitante": "União Nacional",
+   "code": "D4FA37764260D1B98368C81A61C8E34A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-25",
+   "mandante": "América(TR)",
+   "placar": "2-2",
+   "visitante": "Flamengo",
+   "code": "2358AEE3289AA56966B0C277CD7D9C2B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-25",
+   "mandante": "Volta Redonda",
+   "placar": "0-0",
+   "visitante": "America",
+   "code": "A7DF1714CD3E8D7660A06EBF15579841",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-25",
+   "mandante": "Americano",
+   "placar": "0-0",
+   "visitante": "Itaperuna",
+   "code": "723437A8D08B11AEC031871F3E2763AB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-25",
+   "mandante": "Vasco da Gama",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "38A23FAD554DF044B326AB533C2B260E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-25",
+   "mandante": "Miguel Couto",
+   "placar": "1-0",
+   "visitante": "Olaria",
+   "code": "3F4548C776CC72373CF1017FD84A2415",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-25",
+   "mandante": "Paduano",
+   "placar": "1-2",
+   "visitante": "Goytacaz",
+   "code": "FD4A86795245A56BA75DFBD40C28D818",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-25",
+   "mandante": "AA Cabofriense",
+   "placar": "1-0",
+   "visitante": "Madureira",
+   "code": "79027E6FEE846AE53AF01467EDBFFDB9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-25",
+   "mandante": "Mesquita",
+   "placar": "2-0",
+   "visitante": "Friburguense",
+   "code": "A8D3EFCEA8B672B2ED6BE2ACFEB10E7E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-28",
+   "mandante": "Americano",
+   "placar": "0-2",
+   "visitante": "Fluminense",
+   "code": "7BD3107C0F202F244F73F931DB32848B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-28",
+   "mandante": "Itaperuna",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "A4FC768CB940D4F1AD6F3A8AAB4389BA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-28",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Bangu",
+   "code": "55B73ECD62D407B31DD9E0478690F626",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-28",
+   "mandante": "Goytacaz",
+   "placar": "1-0",
+   "visitante": "Mesquita",
+   "code": "7BC8494305F190B942431CB586FCD6E8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-28",
+   "mandante": "União Nacional",
+   "placar": "0-0",
+   "visitante": "Miguel Couto",
+   "code": "4F80EDBFE0F74D6CB201EC83925F8860",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-28",
+   "mandante": "Bonsucesso",
+   "placar": "1-0",
+   "visitante": "Paduano",
+   "code": "917A5CE9CDED957207E55959E5F5AF73",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-28",
+   "mandante": "Madureira",
+   "placar": "1-1",
+   "visitante": "Nova Cidade",
+   "code": "588031EA7B8A470464A9229A0504D9F7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-28",
+   "mandante": "Olaria",
+   "placar": "3-2",
+   "visitante": "AA Cabofriense",
+   "code": "3C4E41FF2D28DE6011E94D0C3A951471",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-28",
+   "mandante": "Friburguense",
+   "placar": "0-1",
+   "visitante": "São Cristóvão",
+   "code": "184F911971441B9D49212755273AA8F7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-31",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Bangu",
+   "code": "F5770516A0D65728A13D0F4F18E4DB03",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-31",
+   "mandante": "Nova Cidade",
+   "placar": "4-1",
+   "visitante": "Olaria",
+   "code": "3DA808EB65C94D8F69AEDBD5F14F18E6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-08-31",
+   "mandante": "São Cristóvão",
+   "placar": "1-0",
+   "visitante": "Goytacaz",
+   "code": "DA499F3E2F3B4992909523B153E95651",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-01",
+   "mandante": "Portuguesa",
+   "placar": "1-2",
+   "visitante": "América(TR)",
+   "code": "C1743F1C19C5E7C35B2A9848A7FC37BB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-01",
+   "mandante": "America",
+   "placar": "1-1",
+   "visitante": "Campo Grande",
+   "code": "2BB376F84B5E8AD693BEBA9667171CC1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-01",
+   "mandante": "Itaperuna",
+   "placar": "1-1",
+   "visitante": "Volta Redonda",
+   "code": "D64DDF6F9C263CD8289CA63A0ED8B133",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-01",
+   "mandante": "Americano",
+   "placar": "1-1",
+   "visitante": "Vasco da Gama",
+   "code": "96AD569A50CAE31170A44D51496D700B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-01",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "29EE31CEBF298D8C8CC207AC349C81AC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-01",
+   "mandante": "Miguel Couto",
+   "placar": "0-1",
+   "visitante": "AA Cabofriense",
+   "code": "ED996EEFB998F90D9FEAC6417AF8BD85",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-01",
+   "mandante": "Paduano",
+   "placar": "0-1",
+   "visitante": "Madureira",
+   "code": "6BE8404BA7E146BDB63100EF8EAF582B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-01",
+   "mandante": "Mesquita",
+   "placar": "0-0",
+   "visitante": "Bonsucesso",
+   "code": "44967A282E915AAC81FEFA7DE4B10975",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-01",
+   "mandante": "União Nacional",
+   "placar": "0-1",
+   "visitante": "Friburguense",
+   "code": "208A43EC076C872F4B5427CC058A126C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-04",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Americano",
+   "code": "0590F47C61CAB35D371F0FF3C2A93289",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-04",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Volta Redonda",
+   "code": "C7DE3A7CE81EF3832EC95FEB2C85F4D1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-04",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Campo Grande",
+   "code": "EB4CF65183043C4D3E8163D20958DFCD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-07",
+   "mandante": "Bangu",
+   "placar": "1-0",
+   "visitante": "America",
+   "code": "F03937BF1314AF73290B442616386090",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-07",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "Itaperuna",
+   "code": "CFE9D5940767D708C355513E47AF901E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-08",
+   "mandante": "América(TR)",
+   "placar": "1-2",
+   "visitante": "Campo Grande",
+   "code": "A678174F9203F8A5AE984F77E6BB4C2C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-08",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Portuguesa",
+   "code": "E05CB058CA375EFE902601EFFA051BFE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-08",
+   "mandante": "Volta Redonda",
+   "placar": "0-3",
+   "visitante": "Americano",
+   "code": "70840F87900D23A4165C710A41E6094A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-08",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "code": "ECC92A725E4FD15D0E0A2F566E732E54",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-08",
+   "mandante": "Goytacaz",
+   "placar": "2-0",
+   "visitante": "União Nacional",
+   "code": "BC602646B1948B8C6876FFCF5441ABF9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-08",
+   "mandante": "Friburguense",
+   "placar": "1-0",
+   "visitante": "Miguel Couto",
+   "code": "3F3C26F90090C2D3B70CC61E74D6F78D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-08",
+   "mandante": "Olaria",
+   "placar": "2-0",
+   "visitante": "Paduano",
+   "code": "E105F39F6375D158F82A3C638671C491",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-08",
+   "mandante": "AA Cabofriense",
+   "placar": "1-0",
+   "visitante": "Nova Cidade",
+   "code": "6CFA2B531336616521D4EAE5CFF1339D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-08",
+   "mandante": "Madureira",
+   "placar": "2-2",
+   "visitante": "Mesquita",
+   "code": "BE5A4DBCB99621A196683943E3448ACE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-08",
+   "mandante": "Bonsucesso",
+   "placar": "1-1",
+   "visitante": "São Cristóvão",
+   "code": "7F4DA3E6B7E8B0A58A4C79F46507BA2E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-11",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Volta Redonda",
+   "code": "E14FC780D6AAD29E25F8417521C90946",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-11",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Portuguesa",
+   "code": "43CF0C0A7041798B90ACC02435BAFC0E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-11",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "América(TR)",
+   "code": "8B98AD0A2094A25FCFF23A9A8119DEA6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-14",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Bangu",
+   "code": "CAF7B615A064E6891E6983DC1E990159",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "América(TR)",
+   "placar": "2-0",
+   "visitante": "Itaperuna",
+   "code": "CB049BCEDDA8AE9F0CAE6EB3F7B24BF0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "Volta Redonda",
+   "placar": "1-6",
+   "visitante": "Botafogo",
+   "code": "55A281E8DA6F01ACA8E100786F673719",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "Campo Grande",
+   "placar": "2-1",
+   "visitante": "Portuguesa",
+   "code": "FB9021B0D2CD520CA1ADDA1B740389F4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "Americano",
+   "placar": "2-1",
+   "visitante": "America",
+   "code": "552B3EF1F7EAD33C42A6EB6B3C7E6558",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Vasco da Gama",
+   "code": "3802F07AF2F40C1E86C86AB7F72C6100",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "Miguel Couto",
+   "placar": "0-0",
+   "visitante": "Nova Cidade",
+   "code": "BF71AB1F8E23FE735CEE4A2B80C930FB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "Paduano",
+   "placar": "1-1",
+   "visitante": "AA Cabofriense",
+   "code": "1C48B849AE20DD57F416D00AAB4933CE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "Mesquita",
+   "placar": "1-0",
+   "visitante": "Olaria",
+   "code": "A1FAD681821B0CEAA0DE40360EE4731A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "São Cristóvão",
+   "placar": "2-1",
+   "visitante": "Madureira",
+   "code": "D4B37366682ED5D1F66F42D439E2A414",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "União Nacional",
+   "placar": "1-0",
+   "visitante": "Bonsucesso",
+   "code": "45489834CE03FE7F27252B0C0FCC99E3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-15",
+   "mandante": "Friburguense",
+   "placar": "0-0",
+   "visitante": "Goytacaz",
+   "code": "4E4B8A3BC502406B2A8392346F9512BB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-18",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Portuguesa",
+   "code": "0C7FC47EA8778729AF66F1E33214FE3D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-18",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Itaperuna",
+   "code": "E9C6CF78D19D4670B173D15C2CED6BC4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Campo Grande",
+   "code": "13CD2440D463FC87BDC9FFB222C7E8EA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "Itaperuna",
+   "placar": "2-0",
+   "visitante": "Portuguesa",
+   "code": "4EF9136FAFC55E2E39FD4B35BD999AF0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "Bangu",
+   "placar": "1-1",
+   "visitante": "Volta Redonda",
+   "code": "56EB206D4D0772392153C21C8308789E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "Americano",
+   "placar": "0-0",
+   "visitante": "América(TR)",
+   "code": "9A1210B247013428A6DE64344B6B46DB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Vasco da Gama",
+   "code": "7E366D4CAB60778ECAFDADBB8621312E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "Goytacaz",
+   "placar": "3-1",
+   "visitante": "Miguel Couto",
+   "code": "8E7C09341F28425A58D211FB406EDA56",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "Nova Cidade",
+   "placar": "1-1",
+   "visitante": "Paduano",
+   "code": "C9BE4CAB75A43B7B332B5A15C0C08926",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "AA Cabofriense",
+   "placar": "0-1",
+   "visitante": "Mesquita",
+   "code": "06D41918CA0B5AE8F2DDB46F931FDA03",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "Olaria",
+   "placar": "0-0",
+   "visitante": "São Cristóvão",
+   "code": "DDB3E72D3AAA383C3D28BD9BBF4CF415",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "Madureira",
+   "placar": "2-1",
+   "visitante": "União Nacional",
+   "code": "BC9D606B901794715B07D992BF1E73A1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-22",
+   "mandante": "Bonsucesso",
+   "placar": "1-0",
+   "visitante": "Friburguense",
+   "code": "1368AA3DECBDCDE095FEF69F6B2934A8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-23",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "America",
+   "code": "8E8CCC0F8A82EDF6756900F938D82744",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-28",
+   "mandante": "Portuguesa",
+   "placar": "2-2",
+   "visitante": "Americano",
+   "code": "697D39AE13145D2E6231EC4095EFDBD3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-28",
+   "mandante": "Volta Redonda",
+   "placar": "3-0",
+   "visitante": "América(TR)",
+   "code": "9CBEDBC21683B70F5C29DFE9ADA0633F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-29",
+   "mandante": "Campo Grande",
+   "placar": "1-0",
+   "visitante": "Itaperuna",
+   "code": "8BFB0C7E97CDFF5B66BC1DAE0D7C9AE0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-29",
+   "mandante": "Vasco da Gama",
+   "placar": "2-0",
+   "visitante": "Bangu",
+   "code": "FFCAFD1264541D2AD51672BE6F807C06",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-29",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "code": "977E5D6478C1EEA36555DCE363309E14",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-29",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "America",
+   "code": "8AE9C2E8D05FD9D91CC699558B7A81C2",
+   "nota": "[Fluminense campeão do 1o. turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-29",
+   "mandante": "Miguel Couto",
+   "placar": "0-1",
+   "visitante": "Paduano",
+   "code": "0DEC96EF62A9A426086133454DFB3BBA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-29",
+   "mandante": "Mesquita",
+   "placar": "1-0",
+   "visitante": "Nova Cidade",
+   "code": "F4A464F2AD4B60E630A737504B43793A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-29",
+   "mandante": "São Cristóvão",
+   "placar": "1-0",
+   "visitante": "AA Cabofriense",
+   "code": "FBCDD4B94D3491F79B06C2AF6C8A5032",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-29",
+   "mandante": "União Nacional",
+   "placar": "1-0",
+   "visitante": "Olaria",
+   "code": "3C5C18ED61A9A212E613478E03E3E827",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-29",
+   "mandante": "Friburguense",
+   "placar": "1-0",
+   "visitante": "Madureira",
+   "code": "4CAC5B083D176B3A801EFE7E006F8D88",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1991-09-29",
+   "mandante": "Goytacaz",
+   "placar": "1-0",
+   "visitante": "Bonsucesso",
+   "code": "A28012E25C7F9470ED1F66FB8DA463D8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Decisão 2º Lugar",
+   "data": "1991-10-02",
+   "mandante": "Goytacaz",
+   "placar": "0-0",
+   "visitante": "Mesquita",
+   "code": "C100A37AC0BB69369DC6593C03884186",
+   "nota": "[Pen 4-1]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-05",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Itaperuna",
+   "code": "CF1682FED24A12194F94110361D7143D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-05",
+   "mandante": "Bonsucesso",
+   "placar": "1-1",
+   "visitante": "Miguel Couto",
+   "code": "C01C88BED8E1E45AEA1E7B7BC5B940F7",
+   "nota": "[Cancelado] [Miguel Couto desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-05",
+   "mandante": "Madureira",
+   "placar": "1-0",
+   "visitante": "Portuguesa",
+   "code": "276D3A41CE93DAEC839EA76BBE6F3380",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-06",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Bangu",
+   "code": "D3E50E44C08C1692B56D2DE899F63F34",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-06",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Americano",
+   "code": "8A349E3BBB55318AD53BAB9CF5F19E1B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-06",
+   "mandante": "São Cristóvão",
+   "placar": "1-0",
+   "visitante": "Goytacaz",
+   "code": "EBA6DBC3FE3D3E8AA4E49B05720A7DCD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-06",
+   "mandante": "América(TR)",
+   "placar": "0-0",
+   "visitante": "America",
+   "code": "C60172507327FA240DA19CB40DE6169B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-06",
+   "mandante": "Mesquita",
+   "placar": "0-0",
+   "visitante": "Paduano",
+   "code": "06A53DD6E69BBCB2FBBC9B2207E2DBF4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-06",
+   "mandante": "Volta Redonda",
+   "placar": "1-0",
+   "visitante": "Nova Cidade",
+   "code": "DC03511AA62C1EAEDF55CADDE0150275",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-06",
+   "mandante": "União Nacional",
+   "placar": "3-2",
+   "visitante": "AA Cabofriense",
+   "code": "4E3E1A60238EE2952D89B75DB992C166",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-06",
+   "mandante": "Friburguense",
+   "placar": "1-0",
+   "visitante": "Olaria",
+   "code": "27E4D3AC3DBC07DD39F43498E53FAC95",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-07",
+   "mandante": "Campo Grande",
+   "placar": "1-0",
+   "visitante": "Vasco da Gama",
+   "code": "ABDF3F0048D162FAADAFD6B1D0101FF3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-13",
+   "mandante": "Americano",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "A6A81D6BC98D29D718BA0E31D7E635F7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-13",
+   "mandante": "Itaperuna",
+   "placar": "0-0",
+   "visitante": "America",
+   "code": "EB5C6EFA99FF360FB99C5C441C96431F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-13",
+   "mandante": "Bangu",
+   "placar": "0-0",
+   "visitante": "América(TR)",
+   "code": "387D928590E3F43BFC9CF23D65F905C5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-13",
+   "mandante": "Nova Cidade",
+   "placar": "1-2",
+   "visitante": "União Nacional",
+   "code": "EA5E4F24894AEFECA2568CDAC378C317",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-13",
+   "mandante": "AA Cabofriense",
+   "placar": "1-1",
+   "visitante": "Friburguense",
+   "code": "DB6B6730069A9795DD8B5F8509975B02",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-13",
+   "mandante": "Olaria",
+   "placar": "3-0",
+   "visitante": "Portuguesa",
+   "code": "8083E9AB64F73CD2DF1073E08CAC74FF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-13",
+   "mandante": "Madureira",
+   "placar": "3-1",
+   "visitante": "Bonsucesso",
+   "code": "2801FD2A1C3025A9FE7A066EFDBE15B7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-14",
+   "mandante": "Goytacaz",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "code": "505D062A122C54D0D167C00D998FEE7C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-15",
+   "mandante": "Paduano",
+   "placar": "3-2",
+   "visitante": "Volta Redonda",
+   "code": "3B2A1F4E110BAF47DF1F294517BFCD77",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-17",
+   "mandante": "Campo Grande",
+   "placar": "2-3",
+   "visitante": "Botafogo",
+   "code": "92DC922119CA987220187EBAC120E516",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-19",
+   "mandante": "Portuguesa",
+   "placar": "0-0",
+   "visitante": "AA Cabofriense",
+   "code": "941F67CAADE9AC5AA6C00D100B3CA7F6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-19",
+   "mandante": "Bonsucesso",
+   "placar": "1-0",
+   "visitante": "Olaria",
+   "code": "E2614E6F2CBA14D702F5FD3978E18B49",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-20",
+   "mandante": "Fluminense",
+   "placar": "3-1",
+   "visitante": "São Cristóvão",
+   "code": "21744028B47C48AB012F7551557C932D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-20",
+   "mandante": "Bangu",
+   "placar": "0-0",
+   "visitante": "Itaperuna",
+   "code": "66703C79A55AE57ED34A6CD08B513316",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-20",
+   "mandante": "Campo Grande",
+   "placar": "3-2",
+   "visitante": "Americano",
+   "code": "EBF41BF3EED13FCF3DDE28809165027C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-20",
+   "mandante": "Vasco da Gama",
+   "placar": "3-0",
+   "visitante": "America",
+   "code": "81E4AC0E0F51AD0AB2A254B157666418",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-20",
+   "mandante": "Goytacaz",
+   "placar": "1-2",
+   "visitante": "Flamengo",
+   "code": "C0B08D7A4A753D891C2ED869C6B66ACF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-20",
+   "mandante": "Madureira",
+   "placar": "1-0",
+   "visitante": "Miguel Couto",
+   "code": "3306D18910CA48C5D4BCB670F70AA2C5",
+   "nota": "[Cancelado] [Miguel Couto desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-20",
+   "mandante": "União Nacional",
+   "placar": "1-1",
+   "visitante": "Paduano",
+   "code": "61F067D1CED8DEEF34061B7BAC1FDC55",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-20",
+   "mandante": "Friburguense",
+   "placar": "1-1",
+   "visitante": "Nova Cidade",
+   "code": "28DDF760A827CCFB59F4B538E9F3E9BF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-20",
+   "mandante": "Volta Redonda",
+   "placar": "3-2",
+   "visitante": "Mesquita",
+   "code": "2DEDF3958EBC32CCF460C3F013379115",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-21",
+   "mandante": "América(TR)",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "4477D3A9EB2A695B8C04BF94BCF61211",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-26",
+   "mandante": "Nova Cidade",
+   "placar": "0-0",
+   "visitante": "Portuguesa",
+   "code": "D2FBF0EEFDB24F50791840188B7A5E95",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-27",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "America",
+   "code": "323C32D99F481741F6BE8345B44E1B75",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-27",
+   "mandante": "Botafogo",
+   "placar": "5-1",
+   "visitante": "São Cristóvão",
+   "code": "7CFCC1E31C5025BAB542F8081A04AB15",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-27",
+   "mandante": "Goytacaz",
+   "placar": "1-2",
+   "visitante": "Campo Grande",
+   "code": "A79B464C23C2CEA8C7B6FF3D5F76F2A5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-27",
+   "mandante": "Americano",
+   "placar": "0-0",
+   "visitante": "Bangu",
+   "code": "7605E82F9412290BFF8C494D51CF1B79",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-27",
+   "mandante": "América(TR)",
+   "placar": "1-1",
+   "visitante": "Vasco da Gama",
+   "code": "403D2BD7392918A427D394923C100BDD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-27",
+   "mandante": "Paduano",
+   "placar": "0-1",
+   "visitante": "Friburguense",
+   "code": "9667D0F334BED4BD66E06076FF43AA7C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-27",
+   "mandante": "AA Cabofriense",
+   "placar": "1-1",
+   "visitante": "Bonsucesso",
+   "code": "E6E89873D3093B791ACEEC6D6E9A812E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-27",
+   "mandante": "Madureira",
+   "placar": "2-0",
+   "visitante": "Olaria",
+   "code": "D3F48C609CF8378D1E5811BBA4438C60",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-27",
+   "mandante": "Mesquita",
+   "placar": "1-0",
+   "visitante": "União Nacional",
+   "code": "BCA7851794E2AF1973E8BC6C774BBFE8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-30",
+   "mandante": "America",
+   "placar": "2-1",
+   "visitante": "São Cristóvão",
+   "code": "17B46B7824A88D29D16F995DF82777C9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-30",
+   "mandante": "Flamengo",
+   "placar": "3-0",
+   "visitante": "Itaperuna",
+   "code": "4159B953113CA5154149C06BA36CE405",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-30",
+   "mandante": "Campo Grande",
+   "placar": "2-0",
+   "visitante": "Bangu",
+   "code": "3B3D9F2238BAB89A41CE61A7FE6D8799",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-31",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "América(TR)",
+   "code": "E65ADFD0C424532F901F0488F3ECBA97",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-10-31",
+   "mandante": "Americano",
+   "placar": "1-4",
+   "visitante": "Botafogo",
+   "code": "123F3287546EDED923E482045EB06142",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-01",
+   "mandante": "Vasco da Gama",
+   "placar": "7-1",
+   "visitante": "Goytacaz",
+   "code": "D9348CEE850199E84E625A0459A97DB6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "América(TR)",
+   "code": "83DA3A89CD2B3B132AEF3425048E7506",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "Bangu",
+   "placar": "2-1",
+   "visitante": "São Cristóvão",
+   "code": "A32DE6A8959A16498A866FCA33DAA9DD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "America",
+   "placar": "4-0",
+   "visitante": "Goytacaz",
+   "code": "662DF8048C9498531D06605D6D9324C4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "Itaperuna",
+   "placar": "0-0",
+   "visitante": "Americano",
+   "code": "6DFFE0D1FB591B6E635873F1B5E82056",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "Botafogo",
+   "placar": "3-3",
+   "visitante": "Vasco da Gama",
+   "code": "7DA6CB76F488ADE59A075101FD575FAE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "Olaria",
+   "placar": "4-1",
+   "visitante": "Miguel Couto",
+   "code": "0900089FB1469A7ED8407DB53563E30C",
+   "nota": "[Cancelado] [Miguel Couto desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "Portuguesa",
+   "placar": "2-1",
+   "visitante": "Paduano",
+   "code": "75BC72CA6965977AC598F8014E4B3E58",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "Bonsucesso",
+   "placar": "1-0",
+   "visitante": "Nova Cidade",
+   "code": "B099CAD5DD9C897CEC4EDB4E2E524D9B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "Madureira",
+   "placar": "1-0",
+   "visitante": "AA Cabofriense",
+   "code": "C22806D24DFF49D7361E01A7504FB5D1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "Friburguense",
+   "placar": "1-1",
+   "visitante": "Mesquita",
+   "code": "E605B749894DFB6171AFBDE8FDEB17CE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-03",
+   "mandante": "União Nacional",
+   "placar": "0-2",
+   "visitante": "Volta Redonda",
+   "code": "DBF90C299BC2A5613D13CD77FC5D1B98",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-04",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Campo Grande",
+   "code": "BA8407B9D1B4F02944872D934A440BAD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-07",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "São Cristóvão",
+   "code": "FCF05942B5D47BF21DCBF6E77BFD87F2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-09",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "Bangu",
+   "code": "A2F7A9BEFA53E5059E9E5C392F4517F5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-09",
+   "mandante": "Nova Cidade",
+   "placar": "0-0",
+   "visitante": "Madureira",
+   "code": "2C75531206768C8A8D258DA097DFE342",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-10",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "code": "A04D312DC94BC0CA1E78EA3791ED28FE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-10",
+   "mandante": "America",
+   "placar": "4-2",
+   "visitante": "Campo Grande",
+   "code": "746054D17E5737C12928AD2CFDE148C9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-10",
+   "mandante": "América(TR)",
+   "placar": "1-0",
+   "visitante": "São Cristóvão",
+   "code": "051C75E39E6B0557978482E0AD463DC1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-10",
+   "mandante": "Goytacaz",
+   "placar": "1-1",
+   "visitante": "Itaperuna",
+   "code": "77FF4F188EF72C15B5E661794D768C54",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-10",
+   "mandante": "Mesquita",
+   "placar": "1-0",
+   "visitante": "Portuguesa",
+   "code": "4CB7DCA02A7908645258EE2D86187A66",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-10",
+   "mandante": "Paduano",
+   "placar": "2-0",
+   "visitante": "Bonsucesso",
+   "code": "12BEB0C63928F49344054C1963DF9682",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-10",
+   "mandante": "AA Cabofriense",
+   "placar": "0-1",
+   "visitante": "Olaria",
+   "code": "9DA699A271B4ADEDF8B3168282220CCD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-10",
+   "mandante": "Volta Redonda",
+   "placar": "0-0",
+   "visitante": "Friburguense",
+   "code": "763C54D11B376E87E80FDAED78980369",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-13",
+   "mandante": "Itaperuna",
+   "placar": "2-3",
+   "visitante": "Fluminense",
+   "code": "BC2EA6D341B2A9FB7E4A015B62724289",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-17",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "code": "19D3C4FBE6FC62D6EF98D4895CD70761",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-17",
+   "mandante": "Itaperuna",
+   "placar": "0-3",
+   "visitante": "Vasco da Gama",
+   "code": "6FFEB0A267958BD0E56FF31A1AFD18AD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-17",
+   "mandante": "Campo Grande",
+   "placar": "1-1",
+   "visitante": "América(TR)",
+   "code": "FD6262DFFE00908BF1EC4EF5BF84D38A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-17",
+   "mandante": "Americano",
+   "placar": "1-0",
+   "visitante": "Goytacaz",
+   "code": "95D4D490C259843F4946D8F6167C3D39",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-17",
+   "mandante": "Madureira",
+   "placar": "2-1",
+   "visitante": "Paduano",
+   "code": "972A497FC5A84B58C896F4B82D2F9E13",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-17",
+   "mandante": "Olaria",
+   "placar": "0-0",
+   "visitante": "Nova Cidade",
+   "code": "5A3CBBFC751CD3C6DB69C1AA87204DFF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-17",
+   "mandante": "Bonsucesso",
+   "placar": "1-0",
+   "visitante": "Mesquita",
+   "code": "FD3A49457FA451526D60261B348D5393",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-17",
+   "mandante": "Portuguesa",
+   "placar": "0-1",
+   "visitante": "Volta Redonda",
+   "code": "4DF933A0E9B2FE63F7545BCE6596A3E7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-17",
+   "mandante": "Friburguense",
+   "placar": "1-1",
+   "visitante": "União Nacional",
+   "code": "5447E698685171F5124A034DB87FA7B8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-18",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "São Cristóvão",
+   "code": "569F4558B61058DAD3D2ACEAF584A1EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-20",
+   "mandante": "Vasco da Gama",
+   "placar": "5-0",
+   "visitante": "Americano",
+   "code": "C95C8B403AE6702202FF0ADCF4C3A5D8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-21",
+   "mandante": "America",
+   "placar": "0-0",
+   "visitante": "Bangu",
+   "code": "14DC6C16340397AB45489355DDE7500F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-23",
+   "mandante": "America",
+   "placar": "2-0",
+   "visitante": "Americano",
+   "code": "BA202F1B2F9CD1627CCC4258818EE29B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-24",
+   "mandante": "São Cristóvão",
+   "placar": "3-2",
+   "visitante": "Campo Grande",
+   "code": "D885873D0A54B6B76C825F0BF687DCD2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-24",
+   "mandante": "Itaperuna",
+   "placar": "1-0",
+   "visitante": "América(TR)",
+   "code": "B12316E70AC0299E47534EC36A028A0D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-24",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Goytacaz",
+   "code": "404AB2CCE43A419A757DC63325B3DCB6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-24",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Vasco da Gama",
+   "code": "9C8AC7822597F3B834A890A5958F580F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-24",
+   "mandante": "União Nacional",
+   "placar": "1-0",
+   "visitante": "Portuguesa",
+   "code": "E3E7C3C6AFA0000A3DD58CDF26C71E87",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-24",
+   "mandante": "Paduano",
+   "placar": "1-0",
+   "visitante": "Olaria",
+   "code": "18420E836418D0E201923E8CE658E675",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-24",
+   "mandante": "Nova Cidade",
+   "placar": "0-1",
+   "visitante": "AA Cabofriense",
+   "code": "D4001D14F241BBD289F301BCCD6B9C54",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-24",
+   "mandante": "Mesquita",
+   "placar": "0-0",
+   "visitante": "Madureira",
+   "code": "00EEFA9543CA49881635561CA864EEFD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-24",
+   "mandante": "Volta Redonda",
+   "placar": "5-0",
+   "visitante": "Bonsucesso",
+   "code": "D9F304F8A5455BDBF874F784C512EBF6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-11-25",
+   "mandante": "Fluminense",
+   "placar": "3-1",
+   "visitante": "Bangu",
+   "code": "F98CD464B9872AB10F2F8E22AE2EB6AC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-01",
+   "mandante": "São Cristóvão",
+   "placar": "0-0",
+   "visitante": "Itaperuna",
+   "code": "0D8BC5A0FE3965E585CFDF24D7C3CBA4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-01",
+   "mandante": "Goytacaz",
+   "placar": "1-0",
+   "visitante": "Bangu",
+   "code": "9E06E25D6774C171E84CD6D6F683732C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-01",
+   "mandante": "América(TR)",
+   "placar": "1-1",
+   "visitante": "Americano",
+   "code": "E0684A520ADD78FDCA5EF63560A8E6BA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-01",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "America",
+   "code": "C57AB5D74B859A2CCB64F34A9955A09C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-01",
+   "mandante": "Vasco da Gama",
+   "placar": "4-0",
+   "visitante": "Fluminense",
+   "code": "43247833DFA830B577478A73B8B119C0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-01",
+   "mandante": "AA Cabofriense",
+   "placar": "0-0",
+   "visitante": "Paduano",
+   "code": "E8DBDF9BB5C6F27B38D6B1510C5DAB48",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-01",
+   "mandante": "Olaria",
+   "placar": "0-1",
+   "visitante": "Mesquita",
+   "code": "CBDE2C2105DB199319DCE7E6142586BA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-01",
+   "mandante": "Madureira",
+   "placar": "0-1",
+   "visitante": "Volta Redonda",
+   "code": "70104ED9F2E3AE8B72152182E4778EF5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-01",
+   "mandante": "Bonsucesso",
+   "placar": "1-0",
+   "visitante": "União Nacional",
+   "code": "9F19526D9E49603DC1FEDFE3B4B219CB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-01",
+   "mandante": "Portuguesa",
+   "placar": "0-1",
+   "visitante": "Friburguense",
+   "code": "8A2E26E3845AA3B194F3984C5C1FD84C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-02",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Campo Grande",
+   "code": "18707519783E5F6B59E837D830572E99",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-04",
+   "mandante": "Paduano",
+   "placar": "3-1",
+   "visitante": "Nova Cidade",
+   "code": "CE284D00580B4453AC1A43671F68704A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-04",
+   "mandante": "Mesquita",
+   "placar": "1-1",
+   "visitante": "AA Cabofriense",
+   "code": "F5CC49E24161540C3AFC3DBCD2AE406B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-04",
+   "mandante": "Volta Redonda",
+   "placar": "2-0",
+   "visitante": "Olaria",
+   "code": "43495A24546964A6FF96407965E085E2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-04",
+   "mandante": "União Nacional",
+   "placar": "0-1",
+   "visitante": "Madureira",
+   "code": "3C4360DB167E4E01D2840FFFD3D9BD32",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-04",
+   "mandante": "Friburguense",
+   "placar": "1-1",
+   "visitante": "Bonsucesso",
+   "code": "690FD74D9FBE6F52B30276C6896EF361",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-07",
+   "mandante": "América(TR)",
+   "placar": "1-0",
+   "visitante": "Goytacaz",
+   "code": "BB914993AAE2409D9263579C317BF26D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-07",
+   "mandante": "Itaperuna",
+   "placar": "0-1",
+   "visitante": "Campo Grande",
+   "code": "E44F4933628A75D13E36B47ADE3BF7B4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-07",
+   "mandante": "Americano",
+   "placar": "3-0",
+   "visitante": "São Cristóvão",
+   "code": "21241B71760238029AADD2FE9B832FEB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-07",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "America",
+   "code": "A5BA41887DF0C726DA2A33BAAD5A5AA4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-08",
+   "mandante": "Bangu",
+   "placar": "0-1",
+   "visitante": "Vasco da Gama",
+   "code": "DF2C638FF3BBB4BBD85F6E51FCB3617D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-08",
+   "mandante": "Flamengo",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "code": "39D0EF447BBE905F55C9B403C3874937",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-08",
+   "mandante": "Nova Cidade",
+   "placar": "0-1",
+   "visitante": "Mesquita",
+   "code": "D7AAC739B09FC9AE41D3AB623544F29C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-08",
+   "mandante": "Olaria",
+   "placar": "0-0",
+   "visitante": "União Nacional",
+   "code": "9CFF9C79195C07E2D9EB0DE3334DCB08",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-08",
+   "mandante": "Madureira",
+   "placar": "2-2",
+   "visitante": "Friburguense",
+   "code": "5D0488F4B8CE124FD136D2098A6DF488",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-08",
+   "mandante": "Portuguesa",
+   "placar": "3-0",
+   "visitante": "Bonsucesso",
+   "code": "3C789F4CAFB7192256EE120A2BDDE388",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1991-12-08",
+   "mandante": "AA Cabofriense",
+   "placar": "0-0",
+   "visitante": "Volta Redonda",
+   "code": "7CD84423A410752D916E9BB00C9ACAC2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Jogo Extra",
+   "data": "1991-12-11",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "24F3BA2545F8779540C1A30BDB05580D",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1991-12-15",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "code": "67E11C1BF3720DEF65C252654C62BA53",
+   "nota": "[Paulo Nunes 24 | Ézio 22p]"
+  },
+  {
+   "fase": "Final",
+   "data": "1991-12-19",
+   "mandante": "Flamengo",
+   "placar": "4-2",
+   "visitante": "Fluminense",
+   "code": "685CACF9F2959CD498959D37C39C5AC9",
+   "nota": "[Uidemar, Gaúcho, Zinho, Júnior | Ézio (2)] [Flamengo campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=97769E001DBE4661F0114D1303819653&lang=pt-br",
+ "temporada_fn": "1991",
+ "campeao_fn": "Flamengo",
+ "vice_fn": "Fluminense",
+ "campeao": "Flamengo"
+}

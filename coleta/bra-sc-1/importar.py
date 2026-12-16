@@ -1411,6 +1411,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # (nos anos do Futebol Nacional, não: as datas corrigidas desses anos vieram do próprio Futebol Nacional; SC 1989)
     if not fn:
         datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+        # o que ainda ficou sem data (1971, 1982, 1988, 1998, 1999...): a data do Futebol Nacional, pelos clubes e pelo
+        # placar (RC5-010)
+        futebol_nacional.datas_que_faltam(PASTA_DADOS, str(ano), partidas, nome, log)
     # placares por jogo com a fonte (data/coleta/<slug>/placares_corrigidos.csv): 1976, os pontos do Juventus x Figueirense
     # de 08/08 dados no recurso ao Juventus (BRASC1-004)
     placares_corrigidos.aplicar(PASTA_DADOS, ano, partidas, nome, log)

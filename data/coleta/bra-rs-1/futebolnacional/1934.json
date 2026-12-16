@@ -1,0 +1,168 @@
+{
+ "jogos_registrados": "17",
+ "jogos_com_resultado": "17",
+ "gols": "59",
+ "completude": "69.26",
+ "artilheiro": "Tupã (Internacional) 3 gols",
+ "observacoes": "Participantes Zona Centro: 1ª Região: Internacional Obs: Internacional classificado para a Fase Final (campeão de Porto Alegre) Zona Nordeste 2ª Região: Nacional(SL), Grêmio Leopoldense, Novo Hamburgo, Juventude, Ferroviário, Taquarense 3ª Região: Brasil(MSJ), Guarani(MSJ), Santa Cruz, Montenegro Obs: Novo Hamburgo classificado para a Fase Final Zona da Serra: 4ª Região: 7º Regimento, Tamandaré 5ª Região: Riograndense de Cruz Alta Obs: Rio Grandense de Cruz Alta classificado para a Fase Final Zona do Litoral-Sul: 6ª Região: 9º Regimento, Rio Branco, Rio Grande, Cruzeiro do Sul 7ª Região: Guarany de Bagé, representante de Dom Pedrito, representante de S. Gabriel Obs: 9º Regimento classificado para a Fase Final Zona da Fronteira: 8ª Região: 14 de Julho de Livramento, Guarani de Alegrete 9ª Região: Uruguaiana, 14 de Julho de Itaqui, representante de São Borja Obs: Uruguaiana classificado para a Fase Final Fase Final foi disputada em Porto Alegre. Pesquisa: Julio Bovi Diogo, Santiago Reis da Cruz, Douglas Marcelo Rambor, Gerson Rodrigues, RSSSF Brasil Obs: Na época Arroio dos Ratos era distrito de Minas de São Jerônimo",
+ "jogos": [
+  {
+   "fase": "Zona Nordeste - 2ª Região",
+   "data": "1934-11-04",
+   "mandante": "Juventude",
+   "placar": "3-1",
+   "visitante": "Grêmio Leopoldense",
+   "code": "15B53180E8A8583EB5763AAD30F36770",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Nordeste - 2ª Região",
+   "data": "1934-11-11",
+   "mandante": "Juventude",
+   "placar": "4-4",
+   "visitante": "Novo Hamburgo",
+   "code": "5D91A422D669D0BB2A9A725B91297939",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Nordeste - 2ª Região",
+   "data": "1934-11-15",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "2B5520A28AD80B10FEF0561494DB7A1D",
+   "nota": "[Banana 2T]"
+  },
+  {
+   "fase": "Zona Nordeste - 3ª Região",
+   "data": "1934-11-15",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Guarany",
+   "code": "36B32987087A9E177247C2F11B062ACD",
+   "nota": "[Barbeira, Hugo, Chagas | Jayme]"
+  },
+  {
+   "fase": "Zona Nordeste - Final",
+   "data": "1934-11-18",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-2",
+   "visitante": "Santa Cruz",
+   "code": "8C839C98F0CEA62882C32CF9FEEE8927",
+   "nota": "[Pro 1-0] [Miguel, Luiz, Mário ?pro | Zica (2)]"
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "7º Regimento",
+   "placar": "2-1",
+   "visitante": "Tamandaré",
+   "code": "9EC33921C6BCE70305E4EA329BB9EFC3",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - Final",
+   "data": "1934-11-25",
+   "mandante": "Riograndense(CA)",
+   "placar": "2-1",
+   "visitante": "7º Regimento",
+   "code": "90AE0BBBDBB7F0E41F7B6297F768DB80",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Litoral-Sul - 6ª Região",
+   "data": "1934-11-04",
+   "mandante": "Rio Grande",
+   "placar": "2-0",
+   "visitante": "Rio Branco(SVP)",
+   "code": "6B3C2A4F108DAEEA3760144B3274D959",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Litoral-Sul - 6ª Região",
+   "data": "1934-11-25",
+   "mandante": "9º Regimento",
+   "placar": "4-0",
+   "visitante": "Cruzeiro do Sul",
+   "code": "F1FC919B44CAFE90092297BE6B47FB8D",
+   "nota": "[Coruja (2), Bichinho (2)]"
+  },
+  {
+   "fase": "Zona Litoral-Sul - 6ª Região",
+   "data": "1934-12-02",
+   "mandante": "9º Regimento",
+   "placar": "1-1",
+   "visitante": "Rio Grande",
+   "code": "40E0533F2C8E51E5A26BB45495C09DAA",
+   "nota": "[Pro 2-0]"
+  },
+  {
+   "fase": "Zona Litoral-Sul - Final",
+   "data": "1934-12-09",
+   "mandante": "9º Regimento",
+   "placar": "2-1",
+   "visitante": "Guarany(B)",
+   "code": "68F9D2A7402925393FADFC79382C92BC",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "14 de Julho",
+   "placar": "5-0",
+   "visitante": "Guarani(A)",
+   "code": "42F0D4684F9AD24B68CA0393788C838E",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Fronteira - Final",
+   "data": "1934-11-25",
+   "mandante": "14 de Julho",
+   "placar": "0-0",
+   "visitante": "Uruguayana",
+   "code": "5DD1CD41C982157D79E6CF22F82D9DB1",
+   "nota": "[Pro 0-1]"
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1934-12-02",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-3",
+   "visitante": "Riograndense(CA)",
+   "code": "87BF106F7FEA9642B97F96A8AFBF8908",
+   "nota": "[Luiz 08 | Procópio 02, Marinho (2) 47p, 75] [O Novo Hamburgo abandonou a partida antes do final após a expulsão do jogador Fogareiro]"
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1934-12-09",
+   "mandante": "Internacional",
+   "placar": "4-2",
+   "visitante": "Uruguayana",
+   "code": "92CA86CC980C9FB87637F2F22D237F66",
+   "nota": "[Tupã (2) 05, 61, Mancuso 17, Cavaco 39 | Perrone, Marenco]"
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1934-12-13",
+   "mandante": "9º Regimento",
+   "placar": "0-0",
+   "visitante": "Riograndense(CA)",
+   "code": "2044BCAF91F06AD5CF9F91C4C15C0CD9",
+   "nota": "[Pro 1-0] [Cardeal ?pro]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1934-12-16",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "9º Regimento",
+   "code": "4ECE953982A78FCB612896E19C893242",
+   "nota": "[Tupã 73p]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=66EEF5DE564E94BAB2C95383920A7A4F&lang=pt-br",
+ "temporada_fn": "1934",
+ "campeao_fn": "Internacional",
+ "vice_fn": "9º Regimento",
+ "campeao": "Internacional"
+}

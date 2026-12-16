@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 18, de 2009 a 2026.
-- **Jogos:** 6032; **gols:** 14527; **gols com autor:** 11255 (77%); **cartões:** 0.
+- **Jogos:** 6032; **gols:** 14524; **gols com autor:** 11255 (77%); **cartões:** 0.
 - **Clubes:** 333; **artilheiros:** 18 temporadas com artilheiro (23 linhas, com empates).
 - **Classificação final:** 18 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1541 linhas.
@@ -20,7 +20,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 427 tabelas fecham com os jogos e 8 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 426 tabelas fecham com os jogos e 9 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 2009, 2010, 2014, 2020, 2024.
 - Temporadas sem tabela para conferir: 2021, 2023, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.
@@ -31,7 +31,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
-| 2000s | 158 | 100% | 100% | 72% | 0% | 0% | 0% | 91% | 0.0 |
+| 2000s | 158 | 100% | 100% | 72% | 0% | 0% | 0% | 92% | 0.0 |
 | 2010s | 2188 | 100% | 99% | 57% | 0% | 0% | 0% | 89% | 0.0 |
 | 2020s | 3686 | 100% | 100% | 51% | 0% | 0% | 0% | 70% | 0.0 |
 
@@ -194,7 +194,7 @@ Registradas nos módulos de `coleta/bra-serie-d/`; cada uma também aparece no r
 
 ### Nome de exibição de clube novo, dado à mão (`clubes_d.MANUAL_NOVO`)
 
-- **35176:** [Espírito Santo FC] Espírito Santo FC, de Alegre: jogou a Série D (2016-2018) com este nome (ogol e RSSSF); "Rive A.C." é nome posterior. Nome da época no cadastro (decisão D-03)
+- **35176:** [Espírito Santo FC] Espírito Santo FC, de Anchieta (registro.FICHA_COMUM; RC5-091): jogou a Série D (2016-2018) com este nome (ogol e RSSSF); "Rive A.C." é nome posterior. Nome da época no cadastro (decisão D-03)
 - **68358:** [Corinthians Prudente] EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco
 - **45210:** [Maringá] Maringá FC fundado em 2010 (Série D 2025): não é o GE Maringá do banco
 - **241210:** [Maringá FC 1995] Maringá FC fundado em 1995 (Série D 1997): outro clube, nome como no ogol

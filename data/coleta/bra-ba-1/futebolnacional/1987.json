@@ -1,0 +1,1276 @@
+{
+ "jogos_registrados": "158",
+ "jogos_com_resultado": "158",
+ "gols": "359",
+ "completude": "55.08",
+ "campeao": "Bahia",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-08",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-08",
+   "mandante": "Bahia de Feira",
+   "placar": "0-3",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-08",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-08",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-08",
+   "mandante": "Leônico",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-08",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-11",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-11",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-11",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-15",
+   "mandante": "Ypiranga",
+   "placar": "2-2",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-15",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-15",
+   "mandante": "Serrano",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-15",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-15",
+   "mandante": "Leônico",
+   "placar": "1-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-18",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-18",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-18",
+   "mandante": "Fluminense",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-22",
+   "mandante": "Bahia",
+   "placar": "3-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-22",
+   "mandante": "Itabuna",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-22",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-22",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-25",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-25",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-25",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-27",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-29",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-29",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-29",
+   "mandante": "Itabuna",
+   "placar": "3-0",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-29",
+   "mandante": "AE Catuense",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-29",
+   "mandante": "Leônico",
+   "placar": "2-3",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-01",
+   "mandante": "Botafogo",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-01",
+   "mandante": "Galícia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-01",
+   "mandante": "AE Catuense",
+   "placar": "5-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-05",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-05",
+   "mandante": "Fluminense",
+   "placar": "4-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-05",
+   "mandante": "Itabuna",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-05",
+   "mandante": "Leônico",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-08",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-08",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-08",
+   "mandante": "Bahia de Feira",
+   "placar": "1-4",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-12",
+   "mandante": "Galícia",
+   "placar": "0-3",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-12",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-12",
+   "mandante": "AE Catuense",
+   "placar": "0-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-12",
+   "mandante": "Leônico",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-15",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-15",
+   "mandante": "Ypiranga",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-15",
+   "mandante": "Bahia de Feira",
+   "placar": "0-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-19",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-19",
+   "mandante": "Bahia de Feira",
+   "placar": "0-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-19",
+   "mandante": "Serrano",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-19",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-19",
+   "mandante": "Leônico",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-22",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-22",
+   "mandante": "Bahia",
+   "placar": "4-0",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-22",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-26",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-26",
+   "mandante": "Itabuna",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-26",
+   "mandante": "Serrano",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-26",
+   "mandante": "AE Catuense",
+   "placar": "3-3",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-29",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-29",
+   "mandante": "Galícia",
+   "placar": "0-3",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-04-29",
+   "mandante": "Bahia de Feira",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-05-03",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-05-03",
+   "mandante": "AE Catuense",
+   "placar": "4-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-05-03",
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-05-03",
+   "mandante": "Leônico",
+   "placar": "2-2",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-06",
+   "mandante": "AE Catuense",
+   "placar": "2-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-06",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-10",
+   "mandante": "AE Catuense",
+   "placar": "1-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-10",
+   "mandante": "Serrano",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-13",
+   "mandante": "AE Catuense",
+   "placar": "2-0",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-13",
+   "mandante": "Itabuna",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-17",
+   "mandante": "Bahia",
+   "placar": "2-2",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-17",
+   "mandante": "Itabuna",
+   "placar": "3-0",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-20",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-20",
+   "mandante": "Itabuna",
+   "placar": "0-1",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-24",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-05-24",
+   "mandante": "Serrano",
+   "placar": "0-0",
+   "visitante": "AE Catuense",
+   "nota": "[Catuense campeão do 1o turno]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-27",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-27",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-31",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-31",
+   "mandante": "Bahia de Feira",
+   "placar": "2-3",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-31",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-31",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-03",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-03",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-07",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-07",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-07",
+   "mandante": "Serrano",
+   "placar": "0-0",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-07",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-07",
+   "mandante": "Leônico",
+   "placar": "3-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-10",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-10",
+   "mandante": "Galícia",
+   "placar": "2-3",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-14",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-14",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-14",
+   "mandante": "Itabuna",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-14",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-14",
+   "mandante": "Leônico",
+   "placar": "3-2",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-18",
+   "mandante": "Bahia",
+   "placar": "4-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-18",
+   "mandante": "Vitória",
+   "placar": "4-1",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-18",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-18",
+   "mandante": "Leônico",
+   "placar": "0-3",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-21",
+   "mandante": "Vitória",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-21",
+   "mandante": "Fluminense",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-21",
+   "mandante": "Itabuna",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-21",
+   "mandante": "AE Catuense",
+   "placar": "6-0",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-25",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-25",
+   "mandante": "Galícia",
+   "placar": "0-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-27",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-28",
+   "mandante": "Bahia de Feira",
+   "placar": "1-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-28",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-28",
+   "mandante": "AE Catuense",
+   "placar": "2-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-06-28",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-02",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-02",
+   "mandante": "Galícia",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-02",
+   "mandante": "Bahia de Feira",
+   "placar": "1-3",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-02",
+   "mandante": "AE Catuense",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-02",
+   "mandante": "Leônico",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-05",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-05",
+   "mandante": "Bahia de Feira",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-05",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-05",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-05",
+   "mandante": "AE Catuense",
+   "placar": "3-3",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-08",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-08",
+   "mandante": "Ypiranga",
+   "placar": "0-5",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-12",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-12",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-12",
+   "mandante": "Bahia de Feira",
+   "placar": "1-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-12",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-12",
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-15",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-15",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-19",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-19",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-19",
+   "mandante": "Bahia de Feira",
+   "placar": "1-4",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-19",
+   "mandante": "Serrano",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-19",
+   "mandante": "AE Catuense",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-22",
+   "mandante": "Galícia",
+   "placar": "0-0",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-22",
+   "mandante": "Botafogo",
+   "placar": "0-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-26",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-26",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-26",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-26",
+   "mandante": "Itabuna",
+   "placar": "4-1",
+   "visitante": "Bahia de Feira",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-07-26",
+   "mandante": "AE Catuense",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-07-29",
+   "mandante": "Serrano",
+   "placar": "3-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-07-29",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-08-02",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-08-02",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-08-05",
+   "mandante": "Serrano",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-08-05",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-08-09",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-08-09",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-08-12",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-08-12",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-08-17",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": "[Bahia campeão do 2o Turno]"
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1987-08-17",
+   "mandante": "Serrano",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1987-08-19",
+   "mandante": "AE Catuense",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1987-08-23",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "AE Catuense",
+   "nota": "[Bahia campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=225F0123B3B763DFCD3DFB10B9337CF3&lang=pt-br"
+}

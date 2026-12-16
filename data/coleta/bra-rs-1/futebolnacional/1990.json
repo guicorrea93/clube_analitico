@@ -1,0 +1,1770 @@
+{
+ "jogos_registrados": "195",
+ "jogos_com_resultado": "195",
+ "gols": "401",
+ "completude": "56.10",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-04",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "41D790322BE2DF999CCF912894315693",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-04",
+   "mandante": "Glória",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "BE830A3BE09FFFA5D7AF2A6AF5DB0153",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-05",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Aimoré",
+   "code": "2832835D2D87911222A1CD036F4D8E08",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-05",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Lajeadense",
+   "code": "8AA0499F3233FFB2DAC4AF61A04F8F83",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-05",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "5D86EAFC06FF005BFA26761C27C43751",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-05",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Passo Fundo",
+   "code": "1374DD5F25264A5CB227C2486D44F365",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-05",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Guarany(CA)",
+   "code": "A2C40111DE8BB354410245EF2D878D63",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-09",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "code": "5E9CE5C297C7596D8DA2FA53380C4E54",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-11",
+   "mandante": "Guarany(CA)",
+   "placar": "2-1",
+   "visitante": "Glória",
+   "code": "DD1A0A79639F7749F7B089069C6E31F1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-11",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "85BFDFB84ED992A8C616C5FABCECF020",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-11",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "B765C897D0BDFE083F19C65FAB6E8BDF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-12",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-2",
+   "visitante": "Passo Fundo",
+   "code": "CE6A15E4278B8A3F30552CB54527D63B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-12",
+   "mandante": "Pelotas",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "A3F12CD9653E1AFE5849C95121CAEF29",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-12",
+   "mandante": "Grêmio",
+   "placar": "4-1",
+   "visitante": "Caxias",
+   "code": "11F31DCF0D5B8B3388521433C6843818",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-15",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "34AEF90D89505CA8F0B67076639F4D3B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-15",
+   "mandante": "Guarany(CA)",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "615CD975F8AF84636B53FBDF43D64650",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-15",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "C22BCBB7DA0BB7B6A89C07D4B07C3B41",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-15",
+   "mandante": "Glória",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "784C7A6D7B6B7E4F8CD69E35A0754CA8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-15",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Lajeadense",
+   "code": "8D2CA58F3EB2FFF0D307C1986154B4F3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-15",
+   "mandante": "Passo Fundo",
+   "placar": "1-3",
+   "visitante": "Pelotas",
+   "code": "1E226AA83416FA9F7BD2F8B451609F30",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-15",
+   "mandante": "Esportivo",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "6DDF120E8DA990FB8DD7EDD8E5BBEF44",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-18",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "7D59FB07F452A814C2ADB5225C5DB178",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-18",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Passo Fundo",
+   "code": "EB849FF294E7EAF68A811EEDA5828841",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-18",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Guarany(CA)",
+   "code": "0E3295AFD5F02C155C1E523C75561A51",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-19",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Lajeadense",
+   "code": "72F807B43EEEDC3A36291BBD0F27FB7A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-19",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "3C7CC6C680A7ADCB64AABA2A7D380994",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-19",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "Glória",
+   "code": "AE22B4ABD9E6DA3341D9850FDA865EDC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-19",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "5AB053A61A1FBD67222EB9EA8C25222B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-21",
+   "mandante": "Passo Fundo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "01286D67A9521A07167555131681634D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-22",
+   "mandante": "Lajeadense",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "D1ED87B40225AE7FA92583CE6DB6719B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-22",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "7509832586D7310B2867CD653DDA84CB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-22",
+   "mandante": "Glória",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "8B17987A28649912CA9DB4200C3D4CF9",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-22",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Ypiranga",
+   "code": "A0DE2DA462763E26AAE15E6686AEED2B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-22",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "4AEB19422335EAAB77A847FB0C1D41FF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-02-23",
+   "mandante": "Guarany(CA)",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "CD5AD47A76629E8ACF1F775646017163",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-04",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "EAB2258AFF094B5D335589BE96440B74",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-04",
+   "mandante": "Ypiranga",
+   "placar": "4-1",
+   "visitante": "Lajeadense",
+   "code": "EFB5833A4173CEF6D8D07886F26151A5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-04",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "2E6958480A936CC5A967EB877DFBF26D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-04",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "D9A56A3CA6A9362897660DCB09626EC8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-04",
+   "mandante": "Passo Fundo",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "97AF1B9AC903C3611E72807218BB6177",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-04",
+   "mandante": "Esportivo",
+   "placar": "3-0",
+   "visitante": "Guarany(CA)",
+   "code": "9E69C2030C28CA74B6F6B5E7AC224AA7",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-04",
+   "mandante": "Pelotas",
+   "placar": "2-1",
+   "visitante": "Glória",
+   "code": "CEAA5A180E04FBF186DE1F444AD0D14D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-07",
+   "mandante": "Grêmio",
+   "placar": "4-1",
+   "visitante": "Passo Fundo",
+   "code": "87C43CB0EED0C964C97C32779CC59628",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-07",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "56BBA21A8A5F873902FA3996538FA272",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-07",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "06D73958CDAC96035624472E8362C8C3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-07",
+   "mandante": "Lajeadense",
+   "placar": "4-1",
+   "visitante": "Santa Cruz",
+   "code": "8BF293C6065C45EE6D4924F20C46DDBB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-07",
+   "mandante": "Guarany(CA)",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "FACCB0ABC447708F1B51A037EE170756",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-07",
+   "mandante": "Juventude",
+   "placar": "3-2",
+   "visitante": "Ypiranga",
+   "code": "B8A6B62A37BA477D645F7C227CFDFF7B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-07",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Glória",
+   "code": "08925AB923DDC3EFE06F69E2722F1FB2",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-10",
+   "mandante": "Guarany(CA)",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "BA1169449B3F6FCAC1EDEA258C517D43",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-11",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Passo Fundo",
+   "code": "A1C5054BBD1AC5171BC840940D7CC08F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-11",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "D9B3E0E4CFEA4DEE0EEAD8F6C25BC465",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-11",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "code": "30EF253DA84728D7D13BAC5BCA716F01",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-11",
+   "mandante": "Glória",
+   "placar": "3-0",
+   "visitante": "Lajeadense",
+   "code": "43E136FBC2974F2F92D71D0D4E46EFFF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-11",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "98B9866FE9E0944F38B5024C740E48B3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-12",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "17E169E833B60D4C3037F8CF972C2083",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-22",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "9F75ABE3C94F39A6CF1E05C02F6A46B7",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-22",
+   "mandante": "Lajeadense",
+   "placar": "1-0",
+   "visitante": "Guarany(CA)",
+   "code": "4628DB6C99F4AA427B730031CE25717B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-22",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "C930E54273316934D704D4FFA2A65E41",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-22",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Glória",
+   "code": "8AC2DBA103BF24CFBD638B1685D66122",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-22",
+   "mandante": "Passo Fundo",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "D7EF83ED26BE8D1472DC1FFBD37A9931",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-22",
+   "mandante": "Esportivo",
+   "placar": "1-2",
+   "visitante": "Juventude",
+   "code": "CC8F16C5270B542AFBD08FB8534706D8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-22",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "EBEFC29537329222DF1B86ADFB9932D4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-24",
+   "mandante": "Grêmio",
+   "placar": "6-0",
+   "visitante": "Novo Hamburgo",
+   "code": "368F82FC2B81A629ADA24C01A7947580",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-25",
+   "mandante": "Lajeadense",
+   "placar": "0-4",
+   "visitante": "Juventude",
+   "code": "F08045B4955D5CA90E8A929EBB51199A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-25",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "B18406E4399DA5FFEDF66BAA02D57C04",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-25",
+   "mandante": "Passo Fundo",
+   "placar": "2-0",
+   "visitante": "Guarany(CA)",
+   "code": "CE1D3F0E7DEF76FB3F7222D8984AB9F1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-25",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "7A0EFD6C47C8E22721E53E68669C6E41",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-25",
+   "mandante": "Glória",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "711247FD4BDFCCFC9CB0BC5FD92BA0EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-03-25",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "BE6617432F8ED59C978D1F14F47A61D3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-01",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Lajeadense",
+   "code": "B7B02CE763F9237C3E5CC369FA14668F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-01",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "8711A221AEBA8AF6A2F211FD3A977DF1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-01",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "45FBACDDCFCEB04D35A8594B3E197AF0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-01",
+   "mandante": "Guarany(CA)",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "84A91CAC3D6D30D7BB77106492D96BAB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-01",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Passo Fundo",
+   "code": "84288E8E89D08DAE788D4B2417F8A20A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-01",
+   "mandante": "Glória",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "code": "F81E729B23F67BA9B203BD99D1E5B2CB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-02",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "BD36082E910C4E09ED45394849D192CD",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-08",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "DB43F98E2EFB9626A5CAC8A5281D58AF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-08",
+   "mandante": "Passo Fundo",
+   "placar": "1-1",
+   "visitante": "Lajeadense",
+   "code": "212F2E0CF39F781EC43F7A7D3695E754",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-08",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "5CE614B94D34E5CB85024525F4F8831E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-08",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "252590133953993D499979BD940E978B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-08",
+   "mandante": "Ypiranga",
+   "placar": "1-3",
+   "visitante": "Guarany(CA)",
+   "code": "CA1B58CE4CF489B619C3339E078D60E3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-08",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "6C44BDCF9CE2CD324BFAB3A3BBCF1089",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-08",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Glória",
+   "code": "5D24E16F3F5281BB053F3912B8B30C2F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-12",
+   "mandante": "Lajeadense",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "C3BCC32DCA5C57CF22C41A59704C1B16",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-12",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Guarany(CA)",
+   "code": "EFFAA902381E8C0C4FBB3FBC10E20704",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-12",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Juventude",
+   "code": "19603C5A5E355D13F44C93A373BBDA19",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-15",
+   "mandante": "Santa Cruz",
+   "placar": "4-1",
+   "visitante": "Novo Hamburgo",
+   "code": "C05F712243F3BA1F7F51F619AF82D80F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-15",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "1E8050731E9C5909351D9C4765E4A295",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-15",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "B6AEB25A1D8FABA145DA8EF6B126CB77",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1990-04-15",
+   "mandante": "Glória",
+   "placar": "2-1",
+   "visitante": "Passo Fundo",
+   "code": "31E6F2C9A1E9D6A512C671E7A74AA4DB",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-21",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "82C852513932DADCAFDFF20AA52FA15A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-22",
+   "mandante": "Guarany(CA)",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "F9B5594DE626A21C037F4F40BDA17D6A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-22",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "988BD2442FADC355B98CF0FAC994C800",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-22",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Glória",
+   "code": "FEC225F1329283564E168DCB599386BB",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-22",
+   "mandante": "Passo Fundo",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "code": "14CC790EF84D333B1FABF4193EF229D5",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-22",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "598964804B12636A5E286E166AB5B2E5",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-22",
+   "mandante": "Lajeadense",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "FBEEE17DC1035470889BC670433A4B3D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-29",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "1360A9919BAE2A60C07F874E35A2568C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-29",
+   "mandante": "Ypiranga",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "C78BDA7B6D7884A380C37C8B47146964",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-29",
+   "mandante": "Aimoré",
+   "placar": "1-3",
+   "visitante": "Lajeadense",
+   "code": "7F821909F0D94F723C91DCA35711DFDC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-29",
+   "mandante": "Passo Fundo",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "02261AC813A721EE8CD59B6C0F21C6E7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-04-29",
+   "mandante": "Glória",
+   "placar": "0-0",
+   "visitante": "Guarany(CA)",
+   "code": "3BB0C0784C9C753BF54AC7D301474060",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-01",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "86FAC64985BB3CA5A88C3AC0D7A87431",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-01",
+   "mandante": "Caxias",
+   "placar": "4-2",
+   "visitante": "Grêmio",
+   "code": "66B7A4D79B86BF76A7145B60A366405D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-06",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Glória",
+   "code": "707D538B534355BCD207B876D4691423",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-06",
+   "mandante": "Caxias",
+   "placar": "3-0",
+   "visitante": "Lajeadense",
+   "code": "14EB56DF0C7B3CFE1B57FBC534AC12AA",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-06",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "F9977D5C27FAF4B1C8ED21F993D8BC3B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-06",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "E01C444B82A525D99E3C523C143B8EB7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-06",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Passo Fundo",
+   "code": "E1FD49820832305CE8F571E71D35B959",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-06",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Guarany(CA)",
+   "code": "0B4DF9DE9219588634B056118043E13C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-06",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "0A056C99E7CF22E18CB9CEF8F6D0CCA1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-09",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "code": "5D1F9C5A77FE7AD5BE3CAC64B0BC45E8",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-09",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "3C997C7B793F00F077DAAFEA610F1AD3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-09",
+   "mandante": "Guarany(CA)",
+   "placar": "1-2",
+   "visitante": "Juventude",
+   "code": "1E0E533CE1EE36F6DB04DABDA620B1BA",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-09",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "code": "B5B0433077834161CCC95DB3529382F7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-09",
+   "mandante": "Glória",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "AB453C3C7B5C798FCE1B32EE2912D812",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-09",
+   "mandante": "Passo Fundo",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "B5A8AC4E98D423D99014A2BFA2F52A4E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-09",
+   "mandante": "Pelotas",
+   "placar": "5-1",
+   "visitante": "Lajeadense",
+   "code": "55518CF156E9E495ECA8AB1839856976",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-12",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Lajeadense",
+   "code": "9D3D5DE77639A475D5943F5EA5AA3AFB",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-12",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "CADDEF13D2AD7086E813F134F66619FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-12",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "26FC4B34B495C2BFC94A90C502A9E1D0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-12",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-3",
+   "visitante": "Guarany(CA)",
+   "code": "5281D2A2C6BC1B225D915A3BBBA62450",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-12",
+   "mandante": "Juventude",
+   "placar": "0-2",
+   "visitante": "Passo Fundo",
+   "code": "3F2DFAC83D785D9AFE8BFE938AC471B4",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-12",
+   "mandante": "Ypiranga",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "code": "5F41A33BF1E6A9855BD07541596D361A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-12",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Glória",
+   "code": "E6A08545B481D5523E92B0FC1495083C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-20",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "3064FDA55757D5703394F2549EA93C50",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-20",
+   "mandante": "Aimoré",
+   "placar": "1-5",
+   "visitante": "Grêmio",
+   "code": "4076F5CAF3E5DE7EFE31BD52DB8BA73E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-20",
+   "mandante": "Guarany(CA)",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "5694A4C7BA6BF617E21D927F28A790EE",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-20",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "095C2064624264175F9CFF38C438871F",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-20",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Passo Fundo",
+   "code": "0F976AB328EC8F7157CA47E7E46A64E2",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-20",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "C9B33AAE9E4C35E8443D2D56CE46D40A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-20",
+   "mandante": "Glória",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "6B5C83F076CF09C4AC9A2FDFB69C201C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-23",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Guarany(CA)",
+   "code": "A26DE3582B05BC0D5B435120DF379D08",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-23",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "1F0DC14A160791228D3B55F7497A2DC2",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-23",
+   "mandante": "Passo Fundo",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "EE6A31FBB20FA984E560A267B001B490",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-23",
+   "mandante": "Glória",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "1FC605716AC3DA98F4299F9CCF9F77F3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-23",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "E69549A711155465CB4956EB0DB4324E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-23",
+   "mandante": "Ypiranga",
+   "placar": "0-2",
+   "visitante": "Juventude",
+   "code": "781222EB29F75843C62EABDDC0793953",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-23",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Lajeadense",
+   "code": "F2B3397E5829E4C3AAF5B1AE6CE3C7D1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-27",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "D0A0DCE6A58C89887CA519CFDC52315D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-27",
+   "mandante": "Esportivo",
+   "placar": "1-2",
+   "visitante": "Ypiranga",
+   "code": "156DFE6A0AEA51667FBEC8C4288282A9",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-27",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Guarany(CA)",
+   "code": "6E2DF0E3768203B88A45CA6BF12253D5",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-27",
+   "mandante": "Novo Hamburgo",
+   "placar": "4-1",
+   "visitante": "Aimoré",
+   "code": "3BB01990E4C30450E2D5D60AE8A14A01",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-27",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Glória",
+   "code": "A97997ECCC5B6CAF649424451B78333B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-27",
+   "mandante": "Passo Fundo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "94870D609B0809DC4FE9422B84DC6127",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-05-27",
+   "mandante": "Pelotas",
+   "placar": "3-1",
+   "visitante": "Juventude",
+   "code": "6B24B836BBECB61693ADD5BACA8D7579",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-03",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "D268FC65E8774F15CAB80E12EAC78C10",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-03",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "DB0A03D4F040CBE74CE33174E5FA7E6E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-03",
+   "mandante": "Aimoré",
+   "placar": "4-2",
+   "visitante": "Passo Fundo",
+   "code": "F30DADFADF90C52B59445254BB29E58D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-03",
+   "mandante": "Guarany(CA)",
+   "placar": "1-0",
+   "visitante": "Lajeadense",
+   "code": "295AD0BA0756F5F0E1D37E9216663647",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-03",
+   "mandante": "Ypiranga",
+   "placar": "1-3",
+   "visitante": "Novo Hamburgo",
+   "code": "F4180FD4583232486CCB7A6AED0DFC9F",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-03",
+   "mandante": "Glória",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "5B11C97361A25169161D85A6AC261216",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-03",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "F96A6F0CEF10C0BC0E47D09A6D6DD7B0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-06",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "C1A9AD8B89827C72AF010DB531632219",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-06",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "CBB254EEAF03368D4E3179EC01D5F582",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-06",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Lajeadense",
+   "code": "66F4FF7C2B1CE888DEC2085718167683",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-06",
+   "mandante": "Esportivo",
+   "placar": "3-2",
+   "visitante": "Caxias",
+   "code": "F20DBD4BF61D70D7155F64478853E4BE",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-06",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Glória",
+   "code": "5B70EC43731A31D50210F045755370B3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-06",
+   "mandante": "Guarany(CA)",
+   "placar": "2-0",
+   "visitante": "Passo Fundo",
+   "code": "3164787AE302D0CC1B1B2170D77420CF",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-06",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "6E525FD4AA23A146AF736B62557524A0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-11",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Santa Cruz",
+   "code": "97FACE986B871890FBCD99F18656F4B9",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-11",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "2F9FD1D360E4CB1B1CA3468D94813A3E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-11",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Glória",
+   "code": "7AC50902EAA2599B42708D971CDCFD20",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-11",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-2",
+   "visitante": "Juventude",
+   "code": "A9CB5E3F7CCACB64BCB7F5390B4BF57C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-11",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "D3A13D1D8FF75E873EA11A6C3BB76E34",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-11",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Guarany(CA)",
+   "code": "937751FDBE93EBB2C015575E22EC9C8D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-11",
+   "mandante": "Passo Fundo",
+   "placar": "3-2",
+   "visitante": "Esportivo",
+   "code": "6D2B8C272447AAC2D847F8B33802E37C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-18",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "C2FEA4D55FD8A167377DB4E28272D7E0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-18",
+   "mandante": "Glória",
+   "placar": "1-5",
+   "visitante": "Internacional",
+   "code": "70B55EF7790BCC40291119BA442503FD",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-18",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "2F24603DEFE1E3B2599A7AE897BD112B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-18",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "E9AB5DBFB07F83DF1D1B8EBDD64EAB10",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-18",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "3F2A966273FB4733605654B319A4F3A6",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-18",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Passo Fundo",
+   "code": "2D10CEAFC1631B9C2CE56D27C029032C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-18",
+   "mandante": "Guarany(CA)",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "6090E8D8A69BD7358E001631442A377C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-22",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "39F3FA1B5D3898B9AEF8A2C28ABBB610",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-22",
+   "mandante": "Internacional",
+   "placar": "1-3",
+   "visitante": "Caxias",
+   "code": "712F886069D971705010BCC62A78E067",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-22",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "code": "36FD0E267A35FD619CDEF0F75B073F9A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-22",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Guarany(CA)",
+   "code": "BBC027DF68788C82645FD1A7D76A3A0A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-22",
+   "mandante": "Ypiranga",
+   "placar": "3-0",
+   "visitante": "Aimoré",
+   "code": "80E74553C3D876D049045CB4BFB9D27A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-22",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Lajeadense",
+   "code": "C9DEE5995FBDB8B6960716B1A5A870F5",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1990-06-22",
+   "mandante": "Passo Fundo",
+   "placar": "0-3",
+   "visitante": "Glória",
+   "code": "63909CE6B7A7E15D4D8EBC4D6A439F6C",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão da Quarta Vaga",
+   "data": "1990-06-28",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "5DAFD08FB1FA5E08B856D19B1E8193F4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-11",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Juventude",
+   "code": "0BDEE88336080C143AB9D90CF056B0CE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-11",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "765767CDB276700F36A3CB65F8B3D778",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-15",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "9FB96B8078A01EEEAE275272423E4738",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-15",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "9B85CF9E5F5D88132CD73A118A04766E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-18",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "D3429FD323AC4DEFC57574E159AD28F2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-18",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "2CD96AF6653D146B01CABDD03AA257A3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-22",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "E98E304FCFEB72612ABBCE51AD2AC529",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-22",
+   "mandante": "Juventude",
+   "placar": "1-3",
+   "visitante": "Internacional",
+   "code": "537C3171F99A6A48AB0863CAB9DCE96C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-25",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "2639F4C72F132F04423EF6B8F2EAA9FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-25",
+   "mandante": "Juventude",
+   "placar": "3-3",
+   "visitante": "Grêmio",
+   "code": "B2CFC2EEEE2E824461FE72FBA7906DAF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-29",
+   "mandante": "Grêmio",
+   "placar": "4-1",
+   "visitante": "Internacional",
+   "code": "CF41A968E1DD6F3486F88DFA97E202F5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-07-29",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "9D5D5883E09711B66420C3EFAFCACF38",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D0C7E343854DACAE4C3E5EE904DD9CA8&lang=pt-br",
+ "temporada_fn": "1990",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Caxias",
+ "campeao": "Grêmio"
+}

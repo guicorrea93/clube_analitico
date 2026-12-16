@@ -1,0 +1,294 @@
+{
+ "jogos_registrados": "31",
+ "jogos_com_resultado": "27",
+ "gols": null,
+ "completude": "62.21",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "Zona Centro - 1ª Região",
+   "data": "1939-10-29",
+   "mandante": "Minas de São Jerônimo",
+   "placar": "8-3",
+   "visitante": "Capitão Salomão",
+   "code": "7C7854DFDE1287E59937573C3569275A",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Centro - 4ª Região",
+   "data": "1939-10-01",
+   "mandante": "Juventude",
+   "placar": "4-1",
+   "visitante": "Guarany(CS)",
+   "code": "D7D2E0EFCAF74317088923CF1FF38748",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Centro - 4ª Região",
+   "data": "1939-10-08",
+   "mandante": "Guarany(CS)",
+   "placar": "3-0",
+   "visitante": "Juventude",
+   "code": "D5ECBAD21CA0A4197C736B6407F46B38",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Centro - 4ª Região",
+   "data": "1939-10-29",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Guarany(CS)",
+   "code": "EB100A4DD61C70AF36142931239F24B6",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Centro - Semifinal",
+   "data": "1939-11-01",
+   "mandante": "Novo Hamburgo",
+   "placar": "4-3",
+   "visitante": "Juventude",
+   "code": "D343ABCE992DC69CA15C6BC3B5060BBE",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Centro - Semifinal",
+   "data": "1939-11-12",
+   "mandante": "Minas de São Jerônimo",
+   "placar": "6-0",
+   "visitante": "Couto",
+   "code": "C127C3D76C9310E44E382266B27474D4",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Centro - Final",
+   "data": "1939-11-17",
+   "mandante": "Novo Hamburgo",
+   "placar": "4-0",
+   "visitante": "Minas de São Jerônimo",
+   "code": "20E50D51AC937F7FE2E8C33939D50CBC",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Sul - 5ª Região",
+   "data": "1939-10-15",
+   "mandante": "Cruzeiro do Sul",
+   "placar": "1-4",
+   "visitante": "Bagé",
+   "code": "BE2A418BBA579EA164CF562DA777C66C",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Sul - 5ª Região",
+   "data": "1939-10-22",
+   "mandante": "Bagé",
+   "placar": "WO-0",
+   "visitante": "Cruzeiro do Sul",
+   "code": "962DF2A4F5EDC1B821575B582AD9E346",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - 6ª Região",
+   "data": "1939-09-10",
+   "mandante": "Riograndense(CA)",
+   "placar": "1-5",
+   "visitante": "Gaúcho",
+   "code": "6720361E4291FA62EF0D76DAFCB985DA",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - 6ª Região",
+   "data": "1939-09-17",
+   "mandante": "Gaúcho",
+   "placar": "0-2",
+   "visitante": "Riograndense(CA)",
+   "code": "D9E0EF65DE7DC5478651AE21B758F200",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - 6ª Região",
+   "data": "1939-09-24",
+   "mandante": "Gaúcho",
+   "placar": "2-2",
+   "visitante": "Riograndense(CA)",
+   "code": "CD77EB50441AC089E04FF4411082DBBB",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - 6ª Região",
+   "data": "1939-09-28",
+   "mandante": "Riograndense(CA)",
+   "placar": "0-2",
+   "visitante": "Gaúcho",
+   "code": "B4FF4F2DB53471B6064F376C4D0EE2BB",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - Final",
+   "data": "1939-10-08",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-2",
+   "visitante": "Gaúcho",
+   "code": "EA5402F3C6711C1BB450FC61C643BB6E",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Litoral - 8ª Região",
+   "data": "1939-10-01",
+   "mandante": "Rio-Grandense",
+   "placar": "1-2",
+   "visitante": "Pelotas",
+   "code": "B2864121D098EA5274656D6B4AB3051E",
+   "nota": "[Pardal, Arruda]"
+  },
+  {
+   "fase": "Zona Litoral - 8ª Região",
+   "data": "1939-10-15",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Rio-Grandense",
+   "code": "1357889DC1EBD3D6992E6E1828AF37FE",
+   "nota": "[Piá]"
+  },
+  {
+   "fase": "Zona Litoral - 8ª Região",
+   "data": "1939-10-22",
+   "mandante": "Rio-Grandense",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "5F7E2F80E19AF7D37043750D2347B9B8",
+   "nota": "[Carruira | Pedro Arruda]"
+  },
+  {
+   "fase": "Zona Litoral - 8ª Região",
+   "data": "1939-10-29",
+   "mandante": "Pelotas",
+   "placar": "-",
+   "visitante": "Rio-Grandense",
+   "code": "42089E27EB04D46881E090A543B28FB6",
+   "nota": "[Cancelado] [Não realizado pois o Pelotas foi para o campo do Guarany e o Rio-Grande para o campo do São Paulo por problemas de comunicação do representante da Federação. Uma nova partida foi marcada. O Pelotas não aceitou e desistiu da competição. O Rio-Grandense classificou-se.]"
+  },
+  {
+   "fase": "Zona Litoral - 8ª Região",
+   "data": "1939-11-12",
+   "mandante": "Rio-Grandense",
+   "placar": "WO-0",
+   "visitante": "Pelotas",
+   "code": "566B57AF24E993374A913699FCCEB94B",
+   "nota": "[Pelotas negou-se a jogar a partida]"
+  },
+  {
+   "fase": "Zona Litoral - Final",
+   "data": "1939-11-19",
+   "mandante": "Rio Branco(SVP)",
+   "placar": "1-4",
+   "visitante": "Rio-Grandense",
+   "code": "1467CDADBAAA68592E8CA75A422D2561",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Litoral - Final",
+   "data": "1939-11-26",
+   "mandante": "Rio-Grandense",
+   "placar": "7-0",
+   "visitante": "Rio Branco(SVP)",
+   "code": "AA8C31A58A197057FFD38FEB6517C061",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Fronteira - 10ª Região",
+   "data": "1939-09-13",
+   "mandante": "Quaray",
+   "placar": "-",
+   "visitante": "Uruguayana",
+   "code": "E9B3DA39C2B350EFE9F81F95A35DE0E1",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Zona Fronteira - 10ª Região",
+   "data": "1939-09-20",
+   "mandante": "Uruguayana",
+   "placar": "-",
+   "visitante": "Quaray",
+   "code": "15A7EB915875661F085203B07F486B19",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Zona Fronteira - 10ª Região",
+   "data": "1939-10-05",
+   "mandante": "Uruguayana",
+   "placar": "-",
+   "visitante": "Quaray",
+   "code": "0EE27190328D50A0DB9A0B9C853A2B0D",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Zona Fronteira - Final",
+   "data": "1939-10-13",
+   "mandante": "Grêmio Santanense",
+   "placar": "WO-0",
+   "visitante": "Uruguayana",
+   "code": "531B8E6FC6A6E8E240FF474864A81BAB",
+   "nota": "[O Uruguayana não aceitou jogar a final em Santana do Livramento]"
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1939-11-12",
+   "mandante": "Gaúcho",
+   "placar": "2-2",
+   "visitante": "Bagé",
+   "code": "50BF9DFCE5E6CCCC293BE9610DA2CF08",
+   "nota": "[Pro 2-1] [A vitória deu-se na segunda prorrogação. A primeira prorrogação terminou 1-1.]"
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1939-12-10",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Grêmio Santanense",
+   "code": "BBE74CC3FB19BB12030ABF4653538C16",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1940-01-07",
+   "mandante": "Rio-Grandense",
+   "placar": "WO-0",
+   "visitante": "Novo Hamburgo",
+   "code": "56DA0D007F65CD39F2AE636547EC3209",
+   "nota": "[O Novo Hamburgo desistiu da competição]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1940-01-14",
+   "mandante": "Grêmio Santanense",
+   "placar": "4-4",
+   "visitante": "Rio-Grandense",
+   "code": "D4FFEC63EA9E871D43CF29F9AA8400BF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1940-01-21",
+   "mandante": "Rio-Grandense",
+   "placar": "3-1",
+   "visitante": "Grêmio Santanense",
+   "code": "70D7820E83DB16439F4CD6EE6CF08E18",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1940-01-28",
+   "mandante": "Rio-Grandense",
+   "placar": "0-0",
+   "visitante": "Grêmio Santanense",
+   "code": "2FE7163EB3B8813CB7F95DCA1172498D",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=CEEE58D30E9E4DF11B54862C12EC8876&lang=pt-br",
+ "temporada_fn": "1939",
+ "campeao_fn": "Riograndense",
+ "vice_fn": "Grêmio Santanense",
+ "campeao": "Riograndense"
+}

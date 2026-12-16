@@ -364,6 +364,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0039,Rio Branco-SP,Otacílio Neto,,,normal,RSSSF
 2014-0039,Rio Branco-SP,Pedrão,,,normal,RSSSF
 2014-0039,Rio Branco-SP,Rafinha,,,normal,RSSSF
+2014-0040,Guarani,Gustavo Bastos,,,normal,RSSSF
+2014-0040,Guarani,Fumagalli,,,normal,RSSSF
+2014-0041,Marília,Wellington Amorim,,,normal,RSSSF
 2014-0042,São Caetano,Marcelo Soares,,,normal,RSSSF
 2014-0042,São Caetano,Ésley,,,normal,RSSSF
 2014-0042,São Caetano,Samuel Santos,,,normal,RSSSF
@@ -417,8 +420,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0067,Monte Azul,Fausto,,,normal,RSSSF
 2014-0067,Monte Azul,João Paulo,,,normal,RSSSF
 2014-0068,Mirassol,Fábio Bahia,,,normal,RSSSF
-2014-0069,Guaratinguetá,played in Taubaté,,,normal,RSSSF
-2014-0069,São José-SP,Nivaldo; Ícaro,,,normal,RSSSF
+2014-0069,Guaratinguetá,Nivaldo,,,normal,RSSSF
+2014-0069,São José-SP,Ícaro,,,normal,RSSSF
+2014-0070,Guarani,Fumagalli,,,normal,RSSSF
+2014-0070,Guarani,Fabinho,,,normal,RSSSF
 2014-0071,Monte Azul,Renan Mota,,,normal,RSSSF
 2014-0071,Monte Azul,João Gabriel,,,normal,RSSSF
 2014-0071,São Caetano,Cássio,,,normal,RSSSF
@@ -433,6 +438,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0075,Marília,Júlio César,,,normal,RSSSF
 2014-0076,Capivariano,Silas,,,normal,RSSSF
 2014-0077,Batatais,Diogo,,,normal,RSSSF
+2014-0078,Guarani,Gustavo Bastos,,,normal,RSSSF
+2014-0078,Guarani,Ricardo Oliveira,,,normal,RSSSF
+2014-0078,Ferroviária-SP,Alcides,,,normal,RSSSF
 2014-0079,Rio Branco-SP,Pedrão,,,normal,RSSSF
 2014-0079,Rio Branco-SP,Robertinho,,,normal,RSSSF
 2014-0079,Red Bull Bragantino II,Raul,,,normal,RSSSF
@@ -536,12 +544,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0123,Ferroviária-SP,Jonatas Obina,,,normal,RSSSF
 2014-0124,Capivariano,Silas,,,normal,RSSSF
 2014-0124,Grêmio Osasco,Peterson,,,normal,RSSSF
+2014-0125,Guarani,Fumagalli,,,normal,RSSSF
+2014-0125,Guarani,Mizael,,,normal,RSSSF
+2014-0125,Red Bull Bragantino II,Dinelson,,,normal,RSSSF
+2014-0125,Red Bull Bragantino II,Henan,,,normal,RSSSF
 2014-0126,Grêmio Catanduvense,Fabinho,,,normal,RSSSF
 2014-0127,Barueri,Ferro,,,normal,RSSSF
 2014-0128,Marília,Róbson,,,normal,RSSSF
 2014-0128,São Bento,Nando,,,normal,RSSSF
 2014-0128,São Bento,Makanaki,,,normal,RSSSF
 2014-0128,São Bento,João Paulo,,,normal,RSSSF
+2014-0130,Guaratinguetá,Dewide,,,normal,RSSSF
+2014-0130,Guaratinguetá,Dewide,,,normal,RSSSF
+2014-0130,Guaratinguetá,Bruno,,,normal,RSSSF
+2014-0130,Guaratinguetá,De Lazzari,,,contra,RSSSF
 2014-0131,Grêmio Osasco,Geninho,,,normal,RSSSF
 2014-0131,Grêmio Osasco,Geninho,,,normal,RSSSF
 2014-0131,Grêmio Osasco,Geninho,,,normal,RSSSF
@@ -608,6 +624,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0151,Guaratinguetá,Dewide,,,normal,RSSSF
 2014-0151,Guaratinguetá,Dewide,,,normal,RSSSF
 2014-0151,Guaratinguetá,Caio,,,normal,RSSSF
+2014-0152,Santo André,Nunes,,,normal,RSSSF
+2014-0152,Santo André,Nunes,,,normal,RSSSF
 2014-0153,Red Bull Bragantino II,Allan Dias,,,normal,RSSSF
 2014-0153,Red Bull Bragantino II,Pipico,,,normal,RSSSF
 2014-0153,Red Bull Bragantino II,Raul,,,normal,RSSSF
@@ -705,6 +723,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0187,Grêmio Catanduvense,Robson,,,normal,RSSSF
 2014-0187,São Bento,Herbert,,,normal,RSSSF
 2014-0187,São Bento,Marquinhos,,,normal,RSSSF
+2014-0188,Batatais,Flávio,,,normal,RSSSF
+2014-0188,Batatais,Luciano Gigante,,,normal,RSSSF
 2014-0190,Guarani,Neto,,,normal,RSSSF
 2014-0190,Guarani,Leonardo,,,normal,RSSSF
 2014-0190,Rio Branco-SP,Jaílton,,,normal,RSSSF
@@ -3984,6 +4004,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0015,Noroeste,Carlão,90,1,normal,RSSSF
 2024-0015,Capivariano,Alencar,21,,penalti,RSSSF
 2024-0015,Capivariano,Alencar,77,,normal,RSSSF
+2024-0016,Ferroviária-SP,Batista,16,,normal,RSSSF
+2024-0016,Ferroviária-SP,Lucas Rodrigues,47,,normal,RSSSF
+2024-0016,Juventus-SP,Thiago Rubim,58,,normal,RSSSF
 2024-0017,Primavera-SP,Patrick,44,,normal,RSSSF
 2024-0017,São José-SP,Wagner Balotelli,24,,normal,RSSSF
 2024-0017,São José-SP,Wagner Balotelli,90,2,normal,RSSSF
@@ -4036,6 +4059,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0042,Noroeste,PH,48,,normal,RSSSF
 2024-0043,Portuguesa Santista,Bruno Moraes,40,,normal,RSSSF
 2024-0043,Oeste,Alex Reinaldo,87,,normal,RSSSF
+2024-0044,São Bento,Diego Mathias,11,,normal,RSSSF
+2024-0044,São Bento,Cristiano,25,,normal,RSSSF
+2024-0044,São Bento,Coutinho,69,,normal,RSSSF
 2024-0046,Taubaté,David Ribeiro,72,,normal,RSSSF
 2024-0048,Monte Azul,Gui Sales,11,,normal,RSSSF
 2024-0048,Monte Azul,Gui Sales,43,,normal,RSSSF
@@ -4049,6 +4075,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0051,Rio Claro,Denilson,60,,normal,RSSSF
 2024-0051,Rio Claro,Denilson,89,,normal,RSSSF
 2024-0052,Velo Clube,Felipinho,86,,penalti,RSSSF
+2024-0053,Monte Azul,Gui Sales,25,,normal,RSSSF
 2024-0054,São Bento,Lucas Batatinha,8,,normal,RSSSF
 2024-0055,São José-SP,João Gabriel,45,5,normal,RSSSF
 2024-0055,São José-SP,Matheus Serafim,62,,normal,RSSSF
@@ -4076,6 +4103,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0065,Rio Claro,Gustavo Sapeka,90,,normal,RSSSF
 2024-0065,Taubaté,Yamada,45,,normal,RSSSF
 2024-0065,Taubaté,Bambam,87,,normal,RSSSF
+2024-0066,Oeste,Tite,74,,normal,RSSSF
+2024-0066,Oeste,Lucas,89,,normal,RSSSF
+2024-0066,Noroeste,Isael Barbosa,12,,normal,RSSSF
 2024-0067,São Bento,Lucas Sampaio,71,,normal,RSSSF
 2024-0068,Ferroviária-SP,Gustavo Nescau,53,,normal,RSSSF
 2024-0068,Ferroviária-SP,Thomaz,60,,normal,RSSSF
@@ -4221,6 +4251,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0116,Taubaté,Bruno Luiz,51,,normal,RSSSF
 2024-0117,Ferroviária-SP,Batista,33,,normal,RSSSF
 2024-0117,Primavera-SP,Patrick Fabiano,85,,normal,RSSSF
+2024-0118,Juventus-SP,Léo Castro,42,,normal,RSSSF
+2024-0118,Juventus-SP,Léo Castro,90,,normal,RSSSF
+2024-0118,Juventus-SP,Thiago Rubim,50,,normal,RSSSF
+2024-0118,Juventus-SP,Thiago Rubim,59,,normal,RSSSF
 2024-0120,XV de Piracicaba,Breno Almeida,48,,normal,RSSSF
 2024-0120,Rio Claro,Alysson Dutra,53,,normal,RSSSF
 2024-0120,Rio Claro,Cesinha,54,,normal,RSSSF
@@ -4331,6 +4365,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0039,Grêmio Prudente,Douglas,72,,normal,RSSSF
 2025-0039,Primavera-SP,Henan,40,,normal,RSSSF
 2025-0039,Primavera-SP,Renatinho,90,3,normal,RSSSF
+2025-0040,São José-SP,Pablo,28,,normal,RSSSF
+2025-0040,São José-SP,Rodrigo Varanda,73,,normal,RSSSF
+2025-0040,São José-SP,Jeferson Lima,88,,normal,RSSSF
 2025-0041,Juventus-SP,Natan,25,,normal,RSSSF
 2025-0041,Juventus-SP,Anderson Magrão,63,,penalti,RSSSF
 2025-0041,Juventus-SP,Weverton,71,,contra,RSSSF

@@ -50,7 +50,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1934 | RSSSF + ogol | 8 | 43 (43) | 174 | 147 | 2 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 | RSSSF + ogol | 6 | 30 (30) | 141 | 129 | 2 / 0 | Villa Nova-MG | RSSSF (classificação geral publicada) |
 | 1936 | RSSSF + ogol | 3 | 9 (36) | 57 | 57 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1937 | RSSSF + ogol | 6 | 34 (33) | 99 | 92 | 0 / 2 | Siderúrgica | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1937 | RSSSF + ogol | 6 | 33 (32) | 96 | 92 | 0 / 2 | Siderúrgica | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 | RSSSF + ogol | 6 | 45 (45) | 142 | 132 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF + ogol | 6 | 44 (45) | 129 | 114 | 0 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 | RSSSF + ogol | 5 | 23 (30) | 82 | 77 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -484,13 +484,12 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 ### 1937
 
 - tabela publicada x jogos — Fase única / -: Siderúrgica tabela [10, 6, 2, 2, 21, 10] jogos [10, 5, 3, 2, 21, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Atlético-MG tabela [10, 4, 2, 4, 15, 12] jogos [11, 5, 2, 4, 17, 13] — a tabela conta 10 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase única / -: Retiro tabela [10, 0, 2, 8, 6, 24] jogos [11, 0, 3, 8, 7, 26] — a tabela conta 10 jogos e as fontes trazem 11
+- tabela publicada x jogos — Fase única / -: Retiro tabela [10, 0, 2, 8, 6, 24] jogos [10, 0, 3, 7, 6, 24] — placar diverge entre RSSSF e ogol em Atlético-MG x Retiro (1-1 x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase única / -: Siderúrgica tabela [10, 6, 2, 2, 21, 10] jogos [10, 5, 3, 2, 21, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Retiro tabela [10, 0, 2, 8, 6, 24] jogos [10, 0, 3, 7, 6, 24] — placar diverge entre RSSSF e ogol em Atlético-MG x Retiro (1-1 x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- jogo do ogol ignorado — Retiro 1-2 Atlético-MG (02/01/1938): a RSSSF e o Futebol Nacional dão Atlético 1-1 Retiro nesse dia, e a tabela publicada fecha com 10 jogos do Retiro (BRAMG1-001)
 - placar diferente no ogol — Atlético-MG x Retiro (1938-01-26): RSSSF 1-1, ogol 3-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Atlético-MG x Retiro, ogol 1938-01-26); fica a do ogol
-- jogo só no ogol, incluído em Fase única: Retiro 1-2 Atlético-MG (1938-01-02)
 - só na RSSSF (não achado no ogol): Atlético-MG 3-0 Retiro (1938-01-26)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Atlético-MG x Retiro 1938-01-26 -> 1938-01-02, página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001))
 
@@ -714,7 +713,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Sete de Setembro-MG x Atlético-MG na QUALIFY TOURNAMENTS sempre na mesma ordem) — ogol Atlético-MG 0-0 Sete de Setembro-MG (1959-07-04)
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Atlético-MG x Renascença na LEAGUE sempre na mesma ordem) — ogol Renascença 0-2 Atlético-MG (1960-03-27)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 24 jogos (ex.: Bela Vista-MG x Curvelo, ogol 1959-07-05); fica a do ogol
-- 19 datas corrigidas (datas_corrigidas.csv; ex.: Asas x Bela Vista-MG 1959-07-05 -> 1959-08-09, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 20 datas corrigidas (datas_corrigidas.csv; ex.: Asas x Bela Vista-MG 1959-07-05 -> 1959-08-09, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1960
 

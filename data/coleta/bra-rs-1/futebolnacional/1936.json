@@ -1,0 +1,195 @@
+{
+ "jogos_registrados": "20",
+ "jogos_com_resultado": "14",
+ "gols": "81",
+ "completude": "53.93",
+ "artilheiro": "Oscar (Novo Hamburgo) 7 gols",
+ "observacoes": "Participantes Zona Centro: 1ª Região: Internacional (Porto Alegre) 2ª Região: FC Montenegro e Esportivo (Bento Gonçalves) 3ª Região: Juventude (Caxias) Obs: Internacional classificado para a Fase Final Zona Nordeste 4ª Região: Novo Hamburgo, Grêmio Leopoldense 5ª Região: América (Rio Pardo), Couto (Rio Pardo), Santa Cruz 6ª Regiao: Guarany (Minas de São Jerônimo) (*) atual Arroio dos Ratos Obs: Novo Hamburgo classificado para a Fase Final Zona da Serra: 7ª Região: Cruzeiro (Passo Fundo) 8ª Região: Riograndense (Cruz Alta) 9ª Região: Riograndense (Santa Maria) 10ª Região: Guarani (Cachoeira do Sul) Obs: Riograndense (Santa Maria) classificado para a Fase Final Zona Sul: 11ª Região: Duque de Caxias (Dom Pedrito), Botafogo(São Gabriel) 12ª Região: Bagé 13ª Região: General Osório (Jaguarão) Obs: Botafogo(São Gabriel) classificado para a Fase Final Zona Litoral: 14ª Região: Rio Grande, 9º Regimento (Pelotas) 15ª Região: Rio Branco (Sta. Vitória do Palmar) Obs: Rio Branco (Sta. Vitória do Palmar) classificado para a Fase Final Zona Fronteira: 16ª Região: 14 de Julho de Itaqui 17ª Região: Ferrocarril (Uruguaiana) 18ª Região: Grêmio Santanense, Ypiranga de Quaraí Obs: Grêmio Santanense classificado para a Fase Final Finalistas: Zona Serra: Riograndense (Santa Maria) Zona Nordeste: Novo Hamburgo Zona Fronteira: Botafogo (São Gabriel) Zona Litoral: Rio Grande Zona Metropolitana: Internacional Zona Sul: Grêmio Santanense (desistiu de disputar a Fase Final) Pesquisa: Julio Bovi Diogo, Santiago Reis da Cruz, Douglas Marcelo Rambor",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sportivo",
+   "placar": "-",
+   "visitante": "FC Montenegro",
+   "code": "8451DA96E5D48DB8764079696C66F2B3",
+   "nota": "[Dúvida] [Esportivo classificou-se]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Juventude",
+   "placar": "-",
+   "visitante": "Sportivo",
+   "code": "C3DDE2F46ED70628CC501130263E51C4",
+   "nota": "[Dúvida] [Juventude classificou-se]"
+  },
+  {
+   "fase": "Zona Centro - Final",
+   "data": "1936-12-20",
+   "mandante": "Internacional",
+   "placar": "9-0",
+   "visitante": "Juventude",
+   "code": "E91CD9B7C3440BD23C29D27F3B4A74BB",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Novo Hamburgo",
+   "placar": "-",
+   "visitante": "Grêmio Leopoldense",
+   "code": "956E3EA28292092478DC64C0967445A6",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cruzeiro(PF)",
+   "placar": "3-2",
+   "visitante": "Riograndense(CA)",
+   "code": "64FB111A2F047928A88BCE026D4C5E8F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Riograndense(SM)",
+   "placar": "5-2",
+   "visitante": "Guarany(CS)",
+   "code": "D81BC52EDDE0605E9ADE9847C143007A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cruzeiro(PF)",
+   "placar": "2-3",
+   "visitante": "Riograndense(SM)",
+   "code": "8C6B093DBAED2825BD2D025101F6A22D",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Botafogo(SG)",
+   "placar": "-",
+   "visitante": "Duque de Caxias",
+   "code": "F057E2222BB5384717C10AECE586A051",
+   "nota": "[Dúvida] [Botafogo classificou-se]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Bagé",
+   "placar": "3-2",
+   "visitante": "General Osório(J)",
+   "code": "42B085EC7D3D901262734309AC76933C",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Botafogo(SG)",
+   "placar": "-",
+   "visitante": "Bagé",
+   "code": "1C97591CD31BA5C853FF4B64CF9DBD56",
+   "nota": "[Dúvida] [Botafogo(SG) classificou-se]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio Grande",
+   "placar": "2-1",
+   "visitante": "9º Regimento",
+   "code": "CDA724B00259C7A87A66970B1695B4C8",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "9º Regimento",
+   "placar": "1-0",
+   "visitante": "Rio Grande",
+   "code": "66036D478551FD7E70CC790272282B26",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio Grande",
+   "placar": "2-1",
+   "visitante": "9º Regimento",
+   "code": "0FF087EB1709EF5B9DE0852848126B13",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio Grande",
+   "placar": "7-0",
+   "visitante": "Rio Branco(SVP)",
+   "code": "5C4945B0F5F9BA04E74B24BC714457E1",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Grêmio Santanense",
+   "placar": "-",
+   "visitante": "Ypiranga(Q)",
+   "code": "964176583CDFD4F7BCD050BB67C99D4B",
+   "nota": "[Dúvida] [Grêmio Santanense classificou-se]"
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1937-01-10",
+   "mandante": "Novo Hamburgo",
+   "placar": "11-0",
+   "visitante": "Botafogo(SG)",
+   "code": "1C4967646B08CB738874C04592656EB6",
+   "nota": "[Miguel (4) 03, 55, 82, 88, Oscar (7) 18, 27, 31, 35, 41, 44, 57]"
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1937-01-10",
+   "mandante": "Internacional",
+   "placar": "4-4",
+   "visitante": "Riograndense(SM)",
+   "code": "B3143EDA80D9599E98E51FA875F5D9C1",
+   "nota": "[Pro 3-0] [Salvador 034, Castillo (2) 058, 110, Natal 083p, Lewy 085, Sady (2) 094, 106 | Sadi (3) 22, 60, 86, Mário 55]"
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1937-01-14",
+   "mandante": "Rio Grande",
+   "placar": "5-2",
+   "visitante": "Novo Hamburgo",
+   "code": "2EF104929B426139E41986120E199B5E",
+   "nota": "[Ernestinho (2) 01, 53, Marzol 32p, Caringi (2) 55, 68 | Banana, Nonô 67p]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1937-01-17",
+   "mandante": "Internacional",
+   "placar": "2-3",
+   "visitante": "Rio Grande",
+   "code": "57F43F6D93311344A36721667DFB8056",
+   "nota": "[Sylvio Pirillo, Salvador 19 | Souza 13, Pecce 27, Ernestinho 88]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1937-01-21",
+   "mandante": "Internacional",
+   "placar": "0-2",
+   "visitante": "Rio Grande",
+   "code": "8001D6767A354663C6F1A1C3C3523A5A",
+   "nota": "[Gustavo Kraemer Filho, Souza 67, Pecce 67] [Rio Grande campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=77F873024F2C103DE7EBF3F6440C27A0&lang=pt-br",
+ "temporada_fn": "1936",
+ "campeao_fn": "Rio Grande",
+ "vice_fn": "Internacional",
+ "campeao": "Rio Grande"
+}

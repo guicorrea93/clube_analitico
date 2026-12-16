@@ -1,0 +1,96 @@
+{
+ "jogos_registrados": "9",
+ "jogos_com_resultado": "9",
+ "gols": "54",
+ "completude": "53.54",
+ "artilheiro": "Darci Encarnação (São Paulo), Cardeal (São Paulo)",
+ "observacoes": "Participantes Zona do Litoral: São Paulo, Vitoriense, Pelotas, Bagé Obs: São Paulo classificado para a Fase Final Zona da Serra: Guarani(CS), Riograndense(SM), Riograndense(CA) Obs: Riograndense(SM) classificado para a Fase Final Zona da Fronteira: Universal Obs: Universal classificado para a Fase Final Zona Centro: Grêmio Obs: Grêmio classificado para a Fase Final Zona Nordeste: Novo Hamburgo Obs: Novo Hamburgo classificado para a Fase Final Pesquisa: Julio Bovi Diogo e Santiago Reis da Cruz Obs: Fontes informam que o artilheiro foi Nenê (Grêmio)",
+ "jogos": [
+  {
+   "fase": "__/__/____ - Semifinal",
+   "data": null,
+   "mandante": "Guarany(CS)",
+   "placar": "1-2",
+   "visitante": "Riograndense(SM)",
+   "code": "50D945D0FABDAB7D132CEC8E1AAB14CF",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Riograndense(CA)",
+   "placar": "2-6",
+   "visitante": "Riograndense(SM)",
+   "code": "092AAB91EFE9E41F9EEF988E1D8C8D15",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 1ª Fase",
+   "data": null,
+   "mandante": "São Paulo",
+   "placar": "5-3",
+   "visitante": "Vitoriense",
+   "code": "1BAC16E77B4EADA4F4703E322B69E22B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Semifinal",
+   "data": null,
+   "mandante": "Pelotas",
+   "placar": "2-3",
+   "visitante": "São Paulo",
+   "code": "D456D532EBE04F1073F689A9CC020514",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "São Paulo",
+   "placar": "2-1",
+   "visitante": "Bagé",
+   "code": "21EE05D68D5EE9D786B1C1D11C077A9F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1933-11-11",
+   "mandante": "Novo Hamburgo",
+   "placar": "4-1",
+   "visitante": "Riograndense(SM)",
+   "code": "491B3879F74A40631386103E738A2D60",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1933-11-12",
+   "mandante": "Grêmio",
+   "placar": "12-2",
+   "visitante": "Universal",
+   "code": "21AD308E85FD79E96B94535B363E69BE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1933-11-15",
+   "mandante": "São Paulo",
+   "placar": "2-2",
+   "visitante": "Novo Hamburgo",
+   "code": "ED79BE2CA5ADB8784ABDCC427E105F73",
+   "nota": "[Pro 1-0]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1933-11-19",
+   "mandante": "Grêmio",
+   "placar": "1-2",
+   "visitante": "São Paulo",
+   "code": "5A58052CD45CE93160EA28DEB4EFF46E",
+   "nota": "[Cardeal]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5F62E68DFC3EDA52313F4595579FB8CF&lang=pt-br",
+ "temporada_fn": "1933",
+ "campeao_fn": "São Paulo",
+ "vice_fn": "Grêmio",
+ "campeao": "São Paulo"
+}

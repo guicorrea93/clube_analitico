@@ -1,0 +1,100 @@
+{
+ "jogos_registrados": "11",
+ "jogos_com_resultado": "7",
+ "gols": "25",
+ "completude": "46.95",
+ "campeao": "Caxias",
+ "artilheiro": "Didi (Caxias) 6 gols",
+ "observacoes": "Pesquisa: Lisandro Pavan Fonte: Jornal \"Diário Catarinense\"",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1956-04-08",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1956-04-08",
+   "mandante": "Aliados",
+   "placar": "2-3",
+   "visitante": "Cruzeiro",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1956-04-08",
+   "mandante": "Baependi",
+   "placar": "1-3",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1956-04-08",
+   "mandante": "Palmeiras",
+   "placar": "2-2",
+   "visitante": "Estivadores",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Aliados",
+   "placar": "-",
+   "visitante": "Cruzeiro",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Estivadores",
+   "placar": "-",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Cruzeiro",
+   "placar": "-",
+   "visitante": "Aliados",
+   "nota": "[Cruzeiro conquistou a Zona Oeste]"
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Palmeiras",
+   "placar": "-",
+   "visitante": "Estivadores",
+   "nota": "[Palmeiras conquistou a Zona Leste]"
+  },
+  {
+   "fase": "__/__/____ - 1º Jogo",
+   "data": null,
+   "mandante": "Caxias",
+   "placar": "2-2",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 2º Jogo",
+   "data": null,
+   "mandante": "Palmeiras",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 2º Jogo",
+   "data": "1955-09-06",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F4BDBA704727530BC88F9A5892C418A7&lang=pt-br"
+}

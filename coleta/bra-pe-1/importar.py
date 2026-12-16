@@ -171,6 +171,9 @@ NOME_CODIGO: dict[str, str] = {
     **_nomes("18913", "América"), **_nomes("3243", "Flamengo"), **_nomes("3405", "Porto"), **_nomes("3540", "Ypiranga"),
     **_nomes("15173", "Sete de Setembro", "S. de Setembro"), **_nomes("66985", "Paulistano"),
     **_nomes("rs:Tramways-PE", "Tramways"),
+    # 1997 e 1998 pelo Futebol Nacional (RC5-017): "Ferroviário(ST)" é o Ferroviário EC de Serra Talhada (a página da
+    # RSSSF de 1998 escrevia só "Ferroviário", e ele caía no do Recife); "1º de Maio" é o 1° de Maio EC de Petrolina (1985)
+    **_nomes("242602", "Ferroviário(ST)"), **_nomes("3412", "1º de Maio"),
     **_nomes("16927", "AD Vitória"),   # Associação Desportiva Vitória, de Vitória de Santo Antão (Futebol Nacional, 1991-1993)   # Comercial EC de Serra Talhada: "Comercial" (1980, 1982), "Comercial-ST" (1981)
 }
 NOME_ANO_SEPARADOS: dict = {}
@@ -805,7 +808,7 @@ FASES_PT = [
     (r"^decis[ãa]o da quarta vaga$", "Desempate da vaga"), (r"^decagonal", "Segunda fase"),
     (r"^decis[ãa]o do segundo lugar$", "Desempate do vice"), (r"^decis[ãa]o do terceiro lugar$", "Disputa do 3º lugar"),
     (r"^(first place decision|first stage decision)$", "Primeira fase - Final"),
-    (r"torneio da morte|^losers group - repescagem", "Torneio de rebaixamento"),
+    (r"torneio da morte|^losers group - repescagem|^torneio descenso$", "Torneio de rebaixamento"),   # 1998 (Futebol Nacional)
     (r"^(todos contra todos|resultados - primeira fase|geral primeira fase|first round - first phase|first round$|"
      r"first sub-stage)", "Primeira fase"),
     (r"^first round - second phase", "Segunda fase"), (r"^preliminar phase", "Fase preliminar"),
@@ -1184,6 +1187,8 @@ VICE_PELA_WIKI: dict[str, str] = {
     "1956": "Futebol Nacional (Náutico) e Wikipédia (Náutico); o 2º da tabela é o Santa Cruz",
     "1984": "Futebol Nacional (Santa Cruz) e Wikipédia (Santa Cruz); o 2º da tabela é o Sport",
     "1998": "Futebol Nacional (Porto) e Wikipédia (Porto); o 2º da tabela é o 16927",
+    # desde que 1997 vem do Futebol Nacional (RC5-017), que não dá o vice
+    "1997": "Wikipédia (Porto) e a página da RSSSF (Porto vice); o 2º da tabela é o Santo Amaro-PE",
     "2007": "Futebol Nacional (Central) e Wikipédia (Central); o 2º da tabela é o Náutico",
     "2010": "Futebol Nacional (Náutico) e Wikipédia (Náutico); o 2º da tabela é o Salgueiro",
 }

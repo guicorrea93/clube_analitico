@@ -174,9 +174,9 @@ NOME_CODIGO: dict[str, str] = {
     **_nomes("rs:Tramways", "Tramways-CE"),
     **_nomes("rs:Fluminense", "Fluminense FC", "Fluminense FC-CE"),   # SC Fluminense, Fortaleza (1928 e 1943)
     **_nomes("219253", "Peñarol", "Peñarol-CE"),   # Penarol Sport Club, Fortaleza (1934)
-    # Esporte Clube Limoeiro, de Limoeiro do Norte (páginas de 1997 e 1998): "Esporte" e "Esporte Limoeiro" na página; o
-    # Limoeiro do ogol (AD Limoeiro FC) é de 2001 (NOME_ANO)
-    **_nomes("rs:Esporte Limoeiro", "Esporte", "Esporte Limoeiro"),
+    # Esporte Clube Limoeiro, de Limoeiro do Norte (páginas de 1997 e 1998): "Esporte" e "Esporte Limoeiro" na página; é o
+    # EC Limoeiro do ogol (115862, Série C 1998), não o Limoeiro de 2001 (AD Limoeiro FC; NOME_ANO; BRACE1-003, CL4-012)
+    **_nomes("115862", "Esporte", "Esporte Limoeiro"),
 }
 NOME_ANO_SEPARADOS: dict = {}
 
@@ -191,7 +191,7 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
     # "Guarany" sem cidade: o Guarany Athletic Club de Fortaleza nos anos 1920; depois de 1960, o Guarany de Sobral
     **_anos("232684", "Guarany Athletic Club, de Fortaleza (página de 1920)", range(1915, 1961), "Guarany"),
     **_anos("3278", "Guarany Sporting Club, de Sobral (páginas de 1990, 2000 e 2001)", range(1961, 2027), "Guarany"),
-    **_anos("rs:Esporte Limoeiro", "Esporte Clube Limoeiro (páginas de 1997 e 1998); o Limoeiro do ogol é de 2001",
+    **_anos("115862", "Esporte Clube Limoeiro (páginas de 1997 e 1998; EC Limoeiro do ogol); o Limoeiro do ogol é de 2001",
             range(1995, 2001), "Limoeiro"),
     **_anos("rs:Iguatu 1996", "o Iguatu de 1996-1997; a ficha do ogol (AD Iguatu) é de 2010", (1996, 1997), "Iguatu", "Iguatú"),
 }
@@ -203,7 +203,12 @@ _CODIGO_NORMA = {clubes_ce1.norm(k) for k in NOME_CODIGO}
 def _nome_ano(ano, n: str) -> str | None:
     return (_NOME_ANO_NORMA.get((str(ano), clubes_ce1.norm(n))) or (None,))[0]
 # jogos do calendário do ogol que estão errados (a RSSSF e a tabela publicada mostram outro jogo): código do jogo -> motivo
-OGOL_IGNORAR: dict[str, str] = {}
+OGOL_IGNORAR: dict[str, str] = {
+    # o motivo começa pelo ano da edição (o relatório tira os 6 primeiros caracteres); BRACE1-006
+    "8805107": "1961: Calouros do Ar 1-0 Usina Ceará (16/04/1961): é o jogo de 17/04 com o mando trocado (RSSSF e Futebol "
+               "Nacional: Usina Ceará 1-0 Calouros do Ar, 17/04)",
+    "8805125": "1961: Ceará 1-0 Usina Ceará como \"Final\" em 11/06/1961: a final é a de 14/01/1962 (RSSSF e Futebol Nacional)",
+}
 # jogos da RSSSF que ficam de fora: (ano, nome do clube) -> motivo
 RSSSF_FORA: dict[tuple[str, str], str] = {}
 # jogos da RSSSF anulados: (ano, mandante, visitante, gols, gols) como na página -> motivo

@@ -1,0 +1,240 @@
+{
+ "jogos_registrados": "25",
+ "jogos_com_resultado": "25",
+ "gols": "114",
+ "completude": "62.22",
+ "artilheiro": "Picão (Guarany/Bagé)",
+ "observacoes": "Participantes: Zona Centro: 1ª Região: Renner (classificado), 8º Batalhão de Caçadores (São Leopoldo) 2ª Região: Esportivo (Bento Gonçalves), Juventude (Caxias do Sul) (classificado) 3ª Região: Santa Cruz 4ª Região: Guarani (Cachoeira do Sul) 5ª Região: Brasil (Minas de São Jerônimo) (atual Arroio dos Ratos) Obs: Renner classificado para a Fase Final Zona Serra: 6ª Região: Rio Grandense (S. Maria) 7ª Região: Riograndense (Cruz Alta) Obs: Rio Grandense (S. Maria) classificado para a Fase Final Zona Sul: 8ª Região: Guarany de Bagé 9ª Região: Cruzeiro do Sul Obs: Guarany de Bagé classificado para a Fase Final Zona Fronteira: 10ª Região: Uruguayana e Grêmio Santanense Obs: Uruguayana classificado para a Fase Final Zona Litoral: 11ª Região: 9º Regimento (Pelotas) e Riograndense (Rio Grande) (classificado) 12ª Região: Vitoriense Obs: Riograndense (Rio Grande) classificado para a Fase Final Pesquisa: Douglas Marcello Rambor, Julio Bovi Diogo e Santiago Reis da Cruz Fontes: Jornal \"A Época\", Arquivo pessoal dos pesquisadores",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "8º Batalhão de Caçadores",
+   "placar": "0-2",
+   "visitante": "Renner",
+   "code": "29F6203BE56E87CCDDC8B5783E988330",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Renner",
+   "placar": "2-1",
+   "visitante": "8º Batalhão de Caçadores",
+   "code": "256A003C1171567F1064BBAD20A0039C",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Centro - 2ª Região",
+   "data": "1938-11-13",
+   "mandante": "Juventude",
+   "placar": "3-2",
+   "visitante": "Sportivo",
+   "code": "D0165FF35C868F09CAC6B3B1E3B99DD3",
+   "nota": "[Mario (3) | Dal Sasso, Koff]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sportivo",
+   "placar": "2-2",
+   "visitante": "Juventude",
+   "code": "FAA05F4EAEF3A42079754D6658971848",
+   "nota": "[Garganta 04, Domires 33 | Mario 21, Bolaxa 75]"
+  },
+  {
+   "fase": "Zona Centro - 2ª Fase",
+   "data": "1938-11-28",
+   "mandante": "Renner",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "B79AD6382FDDCB127632FDF5C2C4C06A",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Centro - 2ª Fase",
+   "data": "1938-11-28",
+   "mandante": "Guarany(CS)",
+   "placar": "2-2",
+   "visitante": "Santa Cruz",
+   "code": "3EAF114323DAD3C4E448CDD54BD66DB8",
+   "nota": "[Pro 3-0]"
+  },
+  {
+   "fase": "Zona Centro - Semifinal",
+   "data": "1938-12-01",
+   "mandante": "Guarany(CS)",
+   "placar": "5-6",
+   "visitante": "Brasil(AR)",
+   "code": "242AC619D47F7E2F7C70C3C3C6AC3572",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Centro - Final",
+   "data": "1938-12-05",
+   "mandante": "Renner",
+   "placar": "1-1",
+   "visitante": "Brasil(AR)",
+   "code": "38F409ED4F5445C4C7D0288CC849362C",
+   "nota": "[Pro 1-0]"
+  },
+  {
+   "fase": "Zona Serra - Final",
+   "data": "1938-11-27",
+   "mandante": "Riograndense(CA)",
+   "placar": "4-5",
+   "visitante": "Riograndense(SM)",
+   "code": "B4A257033D8137AF9B819F68450D995B",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - Final",
+   "data": "1938-12-04",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-2",
+   "visitante": "Riograndense(CA)",
+   "code": "013F640BD066F5D812FDCEB94F642526",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Sul - Final",
+   "data": "1938-11-21",
+   "mandante": "Cruzeiro do Sul",
+   "placar": "0-5",
+   "visitante": "Guarany(B)",
+   "code": "16429004E9E98C292B28C8E635DAEC4C",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Sul - Final",
+   "data": "1938-11-28",
+   "mandante": "Guarany(B)",
+   "placar": "5-0",
+   "visitante": "Cruzeiro do Sul",
+   "code": "CF502FCFFC4D8A779CB2B8C4367079BF",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Fronteira - 10ª Região",
+   "data": "1938-11-21",
+   "mandante": "Uruguayana",
+   "placar": "4-1",
+   "visitante": "Grêmio Santanense",
+   "code": "83FE5F15A4D4FF47879B2842256CFD4B",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Fronteira - 10ª Região",
+   "data": "1938-11-28",
+   "mandante": "Grêmio Santanense",
+   "placar": "4-1",
+   "visitante": "Uruguayana",
+   "code": "33B3977F849D6F20EF4480CA1A2BCFBF",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Fronteira - 10ª Região",
+   "data": "1938-12-04",
+   "mandante": "Uruguayana",
+   "placar": "3-1",
+   "visitante": "Grêmio Santanense",
+   "code": "51BCF339B9D44F8CEADA5AAF7B5E3938",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Litoral - 11ª Região",
+   "data": "1938-12-04",
+   "mandante": "9º Regimento",
+   "placar": "1-2",
+   "visitante": "Rio-Grandense",
+   "code": "430F2DD676CB5882BAB548ED7AB63E47",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Litoral - 11ª Região",
+   "data": "1938-12-11",
+   "mandante": "Rio-Grandense",
+   "placar": "1-0",
+   "visitante": "9º Regimento",
+   "code": "E7287FF312289E300FA58384F011F96E",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Litoral - Final",
+   "data": "1938-12-18",
+   "mandante": "Rio-Grandense",
+   "placar": "5-0",
+   "visitante": "Vitoriense",
+   "code": "DD54D0C7BEC795609D8C4E85B3197143",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1938-12-11",
+   "mandante": "Riograndense(SM)",
+   "placar": "6-4",
+   "visitante": "Uruguayana",
+   "code": "CD2C82FCBCCC0D5326F041D7612E13FB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1938-12-18",
+   "mandante": "Guarany(B)",
+   "placar": "3-2",
+   "visitante": "Riograndense(SM)",
+   "code": "D7233899CC337C9BECEA30A5DECBC3D8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1938-12-22",
+   "mandante": "Rio-Grandense",
+   "placar": "2-1",
+   "visitante": "Renner",
+   "code": "7560C0F7052854FB7F202CF5E0D9D9F8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1939-01-08",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Rio-Grandense",
+   "code": "84641AA55E0C7136F99CC699207A335A",
+   "nota": "[Rubilar | Cardeal]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1939-01-15",
+   "mandante": "Rio-Grandense",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "8200118171B0E96C8DB750070390EAAE",
+   "nota": "[Oscar, Cardeal]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1939-01-22",
+   "mandante": "Guarany(B)",
+   "placar": "3-1",
+   "visitante": "Rio-Grandense",
+   "code": "9A6D94C4C54CB9F23644A6AE21A9B812",
+   "nota": "[Picão (2), Quesada | Cardeal]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1939-01-24",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Rio-Grandense",
+   "code": "BD555447858003C8D426851BC6669EBA",
+   "nota": "[Pro 1-0] [Medina, Rubilar 93 | Chinês] [O jogo foi suspenso aos 3 minutos da prorrogação por conta do tumulto após o gol de Rubilar. Posteriormente a FRGD confirmou o título do Guarany]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5DAA53A33BF8B99BE8F03E6FE1224D97&lang=pt-br",
+ "temporada_fn": "1938",
+ "campeao_fn": "Guarany(B)",
+ "vice_fn": "Riograndense",
+ "campeao": "Guarany(B)"
+}

@@ -324,6 +324,12 @@ def _planilha_2026(t: str) -> str:
 
 # correções de cada página, com o motivo (a mesma página pode estar em mais de um grupo: as listas se somam)
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1988: a data com a rodada na mesma linha ("[Apr 3, 1988] - 2ª RODADA", 33 rodadas) não era lida, e os jogos ficavam
+    # com a data da rodada anterior lida (30 jogos do 2º turno em 30/03; RC5-010); o título "2. TURNO - 1ª FASE - 1ª
+    # RODADA" também não virava fase
+    ("sc1988.htm", [(r"(?m)^(\[[A-Z][a-z]{2} \d{1,2}, \d{4}\])[ \t]*-[ \t]*\d+ª (?:E ÚLTIMA )?RODADA[ \t]*$", r"\1",
+                     "data com a rodada na mesma linha"),
+                    (r"(?m)^(2\. TURNO - 1ª FASE)[ \t]*-[ \t]*1ª RODADA[ \t]*$", r"\1", "título da fase com a rodada")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
@@ -466,7 +472,8 @@ FASE_ANO: dict[str, dict[str, str]] = {
              "SEMIFINAIS": "Turnos - Semifinal", "FINAL": "Turnos - Final", "TAÇA UNIVERSIDADE FEDERAL DE SANTA CATARINA": "2º Turno",
              "TAÇA PLÍNIO DE NES": "3º Turno", "HEXAGONAL DECISIVO - TAÇA PEDRO LOPES": "Fase final"},
     "1988": {"1. TURNO - 1ª FASE": "1º Turno", "2ª FASE": "1º Turno - Fase final", "1. TURNO - SEMIFINAL": "1º Turno - Fase final",
-             "2. TURNO - 2ª FASE": "2º Turno", "2. TURNO - SEMIFINAIS": "2º Turno - Semifinal", "2. TURNO - FINAL": "2º Turno - Final",
+             # o 2º turno como o 1º: 1ª fase e 2ª fase (antes a 1ª fase, sem título lido, ficava na 2ª fase do 1º turno; RC5-010)
+             "2. TURNO - 1ª FASE": "2º Turno", "2. TURNO - 2ª FASE": "2º Turno - Segunda fase", "2. TURNO - SEMIFINAIS": "2º Turno - Semifinal", "2. TURNO - FINAL": "2º Turno - Final",
              "DECISÃO - 1ª FASE -  HEXAGONAL FINAL": "Fase final", "HEXAGONAL DECISIVO - 2º TURNO": "Fase final"},
     "1989": {"PRIMEIRO TURNO": "1º Turno", "SEGUNDO TURNO": "2º Turno", "FINAIS": "Segunda fase", "SEMIFINAIS": "Semifinal",
              "QUADRANGULAR SELETIVO DE REPESCAGEM": "Repescagem", "QUADRANGULAR SELETIVO DE DESCENSO": "Torneio de rebaixamento",

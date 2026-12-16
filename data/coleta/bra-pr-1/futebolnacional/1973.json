@@ -1,0 +1,1473 @@
+{
+ "jogos_registrados": "162",
+ "jogos_com_resultado": "160",
+ "gols": "354",
+ "completude": "55.60",
+ "artilheiro": "Zé Robeto (Coritiba) 15 gols",
+ "observacoes": "Pesquisa: Gerson Rodrigues Fonte: Revista Placar, Livro \"Futebol do Paraná: 100 anos de história\" de Heriberto Ivan Machado e Levi Mulford Chrestenzen",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-10",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "97368683EA3DCA21EE8EA408A2A42AB3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-11",
+   "mandante": "Mourãoense",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "8262C57FB965AD009BF84ECDBAC908FB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-11",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "BDDD22338E2CBA4DC8157DA2A05F7A6A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-11",
+   "mandante": "Iguaçu",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "34586BB520926AC22513F88760B3B366",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-11",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Pontagrossense",
+   "code": "C9CA561D478D602A1A9291860B0C5891",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-11",
+   "mandante": "Coritiba",
+   "placar": "5-1",
+   "visitante": "Maringá EC",
+   "code": "640033C7E98F4FCC20CE269AD14866B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-17",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Iguaçu",
+   "code": "4B7CB52E4CF34D58171613EC0B29D436",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-17",
+   "mandante": "Maringá EC",
+   "placar": "1-2",
+   "visitante": "Pontagrossense",
+   "code": "F9B3F7EDF4BED29CCA5528E7F3B89C5C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-18",
+   "mandante": "Rio Branco",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "19E7BEB0253BC4889AACA81CD44985BD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-18",
+   "mandante": "Mourãoense",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "84965AC253B9A761708B16F897A8244A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-18",
+   "mandante": "Colorado",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "D2C784250DB3A7448408040AB0E3E0D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-21",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Mourãoense",
+   "code": "CFB68CD86E5AD263FA269EE92B458796",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-21",
+   "mandante": "Umuarama FC",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "84E656D7D67C68AAE8DC67C1A732F9B3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-21",
+   "mandante": "Pontagrossense",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "38B32D1DFEF2DE19B1AE1CE86650BD02",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-25",
+   "mandante": "Iguaçu",
+   "placar": "0-0",
+   "visitante": "Maringá EC",
+   "code": "35F6D0AE268ED8202CD6791C54E7F48F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-25",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "C0839510B2612DD31437E5726F2263C0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-25",
+   "mandante": "Mourãoense",
+   "placar": "0-0",
+   "visitante": "Umuarama FC",
+   "code": "F9835ADBEE2385B436D084AC8CBC85AB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-25",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Pontagrossense",
+   "code": "72DDA2A770C6207CAD3C1292E7AEFE8F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-02-25",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "68680FFD91049F03AA9CCB9325153699",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-04",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Mourãoense",
+   "code": "6FB8F0931A5C1F3DE999BF1542BB1E6D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-04",
+   "mandante": "Pontagrossense",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "51433FA3FE34A51F00CF03284BB3191C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-04",
+   "mandante": "Maringá EC",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "C04E5F44E424C46E65832E676DA1C252",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-11",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "734777C882EC7BB9FFCD70A4D2CD8B85",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-11",
+   "mandante": "Colorado",
+   "placar": "3-0",
+   "visitante": "Maringá EC",
+   "code": "A8411F0357031D3C4C66702F98CEB1EE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-11",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Pinheiros",
+   "code": "FA7ECCAD9B269D061D3AA076DEFA323C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-11",
+   "mandante": "Pontagrossense",
+   "placar": "3-0",
+   "visitante": "Mourãoense",
+   "code": "B47D5DF38A04686BB6DA4B9A6CEF7105",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-11",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "4E1788B33BE7AFFA33C5D68DBBEDE882",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-11",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Iguaçu",
+   "code": "200F487BF24A76ED738B6EDBEB406DF9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-14",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Londrina",
+   "code": "E5290B06A4E724193E99B326D17D5D62",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-14",
+   "mandante": "Colorado",
+   "placar": "3-0",
+   "visitante": "Pontagrossense",
+   "code": "614EE2F6B4F267FAC9B092EAFD01562F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-14",
+   "mandante": "Umuarama FC",
+   "placar": "0-1",
+   "visitante": "Iguaçu",
+   "code": "2B8C662BF935053F040A1CE9E7138153",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-17",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Maringá EC",
+   "code": "EDDA09B79CA0A5AE0CDE62FD2AC83FD4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-18",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Londrina",
+   "code": "7EB18CBDDA72C13DA5BE8698C427768D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-18",
+   "mandante": "Pontagrossense",
+   "placar": "2-1",
+   "visitante": "Umuarama FC",
+   "code": "D81C52AACCC75ACB7D2F8FA7C88813A0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-18",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Iguaçu",
+   "code": "874E3E2A6BC3B38FD639AFC0C9A8AD94",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-18",
+   "mandante": "União Bandeirante",
+   "placar": "2-3",
+   "visitante": "Coritiba",
+   "code": "AC39B1E5479C3AF2B245DEE263158D93",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-18",
+   "mandante": "Mourãoense",
+   "placar": "0-5",
+   "visitante": "Colorado",
+   "code": "CF515E959C62D21A45A3DAEBABA2A0BA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-21",
+   "mandante": "Maringá EC",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "42413677CB8CD6078C5452ED1979EB16",
+   "nota": "[Dúvida sobre a data do jogo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-21",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "C79042353A87711FF980CCB1A21B4885",
+   "nota": "[Dúvida sobre a data do jogo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-25",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Colorado",
+   "code": "FED6DD2119994A4A222C523883048C6B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-25",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Pontagrossense",
+   "code": "DFE65E38649FA83F3E4DB6407F552C4D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-25",
+   "mandante": "Londrina",
+   "placar": "4-0",
+   "visitante": "Maringá EC",
+   "code": "27AF153B31B7A604827FBA23A30CC570",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-25",
+   "mandante": "Mourãoense",
+   "placar": "3-0",
+   "visitante": "Rio Branco",
+   "code": "C2BBF299E217890A962D258D99C9D4EB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-25",
+   "mandante": "Iguaçu",
+   "placar": "1-3",
+   "visitante": "União Bandeirante",
+   "code": "3DA5A7B413AFD47358DA76CC55A659B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-25",
+   "mandante": "Umuarama FC",
+   "placar": "2-1",
+   "visitante": "Pinheiros",
+   "code": "CFF6A06D653C1765F77CCB37DE8A5163",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-29",
+   "mandante": "Maringá EC",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "A1308D1150D9F3BC928E5430441101D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-03-31",
+   "mandante": "Pinheiros",
+   "placar": "3-0",
+   "visitante": "Londrina",
+   "code": "89FD2E2B87BDA84E66E4D91376FB74B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-01",
+   "mandante": "Rio Branco",
+   "placar": "1-5",
+   "visitante": "Umuarama FC",
+   "code": "014B10362FAD385DFD668EE361D1E8E5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-01",
+   "mandante": "Colorado",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "F1B6981FCEF181BADEEA806580B8BCEE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-01",
+   "mandante": "União Bandeirante",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "A55FD5C307FCD818A47AB5727A8C82B7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-01",
+   "mandante": "Mourãoense",
+   "placar": "1-0",
+   "visitante": "Maringá EC",
+   "code": "77BBB84A47DC79ABF1BC19B34090EB66",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-01",
+   "mandante": "Pontagrossense",
+   "placar": "0-1",
+   "visitante": "Iguaçu",
+   "code": "15789D7F1A6516C12BCC98396223ADC7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-04",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Iguaçu",
+   "code": "32A48BDE158ECD94B8348367A480A59B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-04",
+   "mandante": "União Bandeirante",
+   "placar": "3-1",
+   "visitante": "Pinheiros",
+   "code": "ABDE34B3ACB0B713C09898E831FD367F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-04",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "87B6662A2067223E434755E74B1E2F71",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-04",
+   "mandante": "Londrina",
+   "placar": "5-0",
+   "visitante": "Rio Branco",
+   "code": "5C6877AF8AE5B7765EC67AB18A862CDE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-04",
+   "mandante": "Coritiba",
+   "placar": "5-0",
+   "visitante": "Mourãoense",
+   "code": "CEFD1EB42D539E7008A03C81236FD6D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-08",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "CB28CA4E10E111F88B5B2A5BCE1373C2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-08",
+   "mandante": "Pinheiros",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "0836AEB92F0B19128B833226D6C05FA4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-08",
+   "mandante": "Umuarama FC",
+   "placar": "0-3",
+   "visitante": "Coritiba",
+   "code": "17E25F7FF1A2D941E269F07DEBD21FD8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-08",
+   "mandante": "Maringá EC",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "CE1D5BBF7EBCE21EF01189E13FE6F85E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-08",
+   "mandante": "Pontagrossense",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "4AB8AA4BDAF4833038B8BB81570A2626",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-08",
+   "mandante": "Iguaçu",
+   "placar": "1-1",
+   "visitante": "Mourãoense",
+   "code": "3904BEDC57CF3A90B3C65ED28E169339",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-11",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "C22DC0892BCDF36B55781B881CDF9D0B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-15",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "698160505D7750E9BBA5437DD354BF4A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-15",
+   "mandante": "Iguaçu",
+   "placar": "1-3",
+   "visitante": "Coritiba",
+   "code": "6D54D66787DBF2C768AC81F701A7083F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-21",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Mourãoense",
+   "code": "DD478BC2A53BCA430C6AF4E25EF3B4D0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-22",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Maringá EC",
+   "code": "9878915334863E10166071E845D04664",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-22",
+   "mandante": "Iguaçu",
+   "placar": "2-1",
+   "visitante": "Pontagrossense",
+   "code": "9BC7762DD81E3DD531CC9E95F8FDC226",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-22",
+   "mandante": "União Bandeirante",
+   "placar": "3-0",
+   "visitante": "Rio Branco",
+   "code": "419DF5847D902C8A8EC202741F0C79A5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-22",
+   "mandante": "Umuarama FC",
+   "placar": "1-4",
+   "visitante": "Londrina",
+   "code": "C7B4007DE31443CF143A5654592B4A8F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-27",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Rio Branco",
+   "code": "BCCF60B90002420D0D184761A3B3DE85",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-29",
+   "mandante": "Mourãoense",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "02C86D56A3502428B230722A35884B1F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-29",
+   "mandante": "Iguaçu",
+   "placar": "2-1",
+   "visitante": "Umuarama FC",
+   "code": "AD322C7A8073BDFFAFAC8E3739C77E29",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-29",
+   "mandante": "Maringá EC",
+   "placar": "3-0",
+   "visitante": "Pinheiros",
+   "code": "45A5A4BCE76FF28CD0A9F0D0979B9706",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-29",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "65E7B8D8B69B051866E9B5A728AF0C4B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-04-29",
+   "mandante": "Londrina",
+   "placar": "1-3",
+   "visitante": "Pontagrossense",
+   "code": "8B8DD37FFCECC8B4E10A580A7A8CD487",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-02",
+   "mandante": "Colorado",
+   "placar": "3-0",
+   "visitante": "Umuarama FC",
+   "code": "8FBB96F37D9EDAC611071763A52BFAB1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-02",
+   "mandante": "Pontagrossense",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "310DBD118C7F80E9FE9A188C0E1494B5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-03",
+   "mandante": "Maringá EC",
+   "placar": "1-3",
+   "visitante": "Coritiba",
+   "code": "E40D7278B1833DCAA4C5B89568890336",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-05",
+   "mandante": "Atlético",
+   "placar": "5-1",
+   "visitante": "Umuarama FC",
+   "code": "0C1E612684AE31B259C6E05C1F1C03B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-06",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "C4034388C75E3B12EDAD6D310FFA0009",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-06",
+   "mandante": "Mourãoense",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "DB62A6CDD909E60438DC3C31F285C561",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-06",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Pontagrossense",
+   "code": "C42C882222BB50BBD5FF29636EEF36E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-06",
+   "mandante": "Iguaçu",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "742CF6D5D2F56F55331AE7AFB3CB30FB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-06",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Maringá EC",
+   "code": "B14046131E6016535862F67F537E6A6E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-09",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "13E705E4065C3B510FB4D94A94D395CC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-09",
+   "mandante": "Umuarama FC",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "3E48308C78D2BE4B8F721AFCB05A0B60",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-09",
+   "mandante": "Londrina",
+   "placar": "3-0",
+   "visitante": "Pinheiros",
+   "code": "0855B745ED17923A6BE4ECD8B94CC3B0",
+   "nota": "[Dúvida sobre a data do jogo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-10",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Iguaçu",
+   "code": "5F7A6173F494F8F8E396F1936BF5FB31",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-12",
+   "mandante": "Pinheiros",
+   "placar": "1-2",
+   "visitante": "União Bandeirante",
+   "code": "87B90BB44736BEFB15F3CB2EB696AC96",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-13",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "C81822F778F460D2A55373F73B8A6CA2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-13",
+   "mandante": "Iguaçu",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "42410522452BBF37249D62E00B4842A3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-13",
+   "mandante": "Pontagrossense",
+   "placar": "2-0",
+   "visitante": "Maringá EC",
+   "code": "386A6677A9CE9FB01F2BA9B7B968159D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-13",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Mourãoense",
+   "code": "80B0E4809E3D64DE8FBA502085593BBA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-19",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "D212193A7A75835DC88C55D2A5D1B59D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-20",
+   "mandante": "Pontagrossense",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "EBA3B19BBB80E9BA71B7530297E9DE36",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-20",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "FEECD6818383427B8C4CA77C3119E33D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-20",
+   "mandante": "Maringá EC",
+   "placar": "2-2",
+   "visitante": "Iguaçu",
+   "code": "5853690789076FAC8E1569EB17F29B8B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-20",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "31EE5E9A58449EABA48EBFAF55791390",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-23",
+   "mandante": "Maringá EC",
+   "placar": "1-0",
+   "visitante": "Mourãoense",
+   "code": "8ABDD4375531E70916FEB9F9115233FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-26",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Pontagrossense",
+   "code": "62BF328D3FE7CD3D347864FD8AA9148D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-27",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "A780101BD8335FF9DBD0C33CCED64C55",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-27",
+   "mandante": "Iguaçu",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "8E594D5EC1FA62E564C5F4DFA889BF7F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-27",
+   "mandante": "Mourãoense",
+   "placar": "0-2",
+   "visitante": "União Bandeirante",
+   "code": "095A55D983A6D8CA392E1121F1910491",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-27",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "Maringá EC",
+   "code": "395F69F4A3FDE16B1FFDF016659900B2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-27",
+   "mandante": "Rio Branco",
+   "placar": "WO-0",
+   "visitante": "Colorado",
+   "code": "FFD9BFDB65C5F9430F130EA239D06C53",
+   "nota": "[Colorado resolveu abandonar o campeonato por não ter sido convidado a participar do Brasileiro. Voltou atrás posteriormente]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-30",
+   "mandante": "Pinheiros",
+   "placar": "0-3",
+   "visitante": "Coritiba",
+   "code": "3307796E344F3980331EB86C0BF1FD35",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-30",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "865128DA2B611308B932BA2B9409D55A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-30",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Iguaçu",
+   "code": "5297AF7C3AFB1FA7044870BAC8EDE397",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-05-30",
+   "mandante": "Pontagrossense",
+   "placar": "WO-0",
+   "visitante": "Colorado",
+   "code": "C349B57B240925A17E521ED288C351EE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-02",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "União Bandeirante",
+   "code": "A4E5BAEC7A43140A305B79AD0C3CB659",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-02",
+   "mandante": "Maringá EC",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "64563B96068E7A8EE4804979229154F8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-03",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "1F78999B6927C188C38A94D83F007F36",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-03",
+   "mandante": "Colorado",
+   "placar": "0-WO",
+   "visitante": "Pinheiros",
+   "code": "367542D12AC1D321FFB951BA470580FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-03",
+   "mandante": "Mourãoense",
+   "placar": "0-0",
+   "visitante": "Iguaçu",
+   "code": "47C3166AE5ADD981C10763403B67EFE4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-06",
+   "mandante": "Colorado",
+   "placar": "0-WO",
+   "visitante": "Iguaçu",
+   "code": "6D692E60C5EEE62508A3404154FA582A",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-06",
+   "mandante": "Umuarama FC",
+   "placar": "2-1",
+   "visitante": "Mourãoense",
+   "code": "4C35CB63BEC17AD16FF6BCB6D43329EF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-06",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "CBD5B7DDEE71F347E2520870E4CF7870",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-10",
+   "mandante": "Colorado",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "38C6694C7C12114BCBF88249E06AB0C2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-10",
+   "mandante": "Pinheiros",
+   "placar": "3-1",
+   "visitante": "Umuarama FC",
+   "code": "3154E74731B40ECF840855405D12872C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-10",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "90B0B79C39838FFCB390A020A342114B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-10",
+   "mandante": "Rio Branco",
+   "placar": "3-2",
+   "visitante": "Maringá EC",
+   "code": "6107FA67EC584E82CE252AA532ABE94D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-10",
+   "mandante": "Mourãoense",
+   "placar": "2-2",
+   "visitante": "Pontagrossense",
+   "code": "86F6743655999AEAF070FD388ED5A45C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-13",
+   "mandante": "Colorado",
+   "placar": "2-1",
+   "visitante": "Mourãoense",
+   "code": "72C0FCA0BD4DC131E4F60F81DA87B219",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-13",
+   "mandante": "Umuarama FC",
+   "placar": "1-0",
+   "visitante": "Pontagrossense",
+   "code": "B7540B12A3B25597FFA2E3B83C9E4981",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-17",
+   "mandante": "Atlético",
+   "placar": "9-2",
+   "visitante": "Pinheiros",
+   "code": "364B2C241B1E474C71F81D5BE22AE990",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-17",
+   "mandante": "Pontagrossense",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "8608E79628B120C592CD43330FAA8A5C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-17",
+   "mandante": "União Bandeirante",
+   "placar": "1-2",
+   "visitante": "Umuarama FC",
+   "code": "138291269ADBBFF1988DA94AADE978E6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-17",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Mourãoense",
+   "code": "A38583B8FE6EBBE0759A7CF14725AEF3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-17",
+   "mandante": "Iguaçu",
+   "placar": "WO-0",
+   "visitante": "Rio Branco",
+   "code": "F3D6B9D4B03AF4B3FB3CF594F6A27810",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1973-06-17",
+   "mandante": "Maringá EC",
+   "placar": "-",
+   "visitante": "Colorado",
+   "code": "FAEFEC2B172FEF26C257EA65FCD43055",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-06-23",
+   "mandante": "Colorado",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "F23A2024D20A7FE3177F446A3C5478E2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-06-24",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "B063C88361EB418B1B3E37BA20FA9894",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-06-27",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "A7F41CE03545D97A9AC91F5CB7283146",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-06-27",
+   "mandante": "Pontagrossense",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "B2C49149DF01F907C623714918FD5F0C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-04",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "A3F9658E4127FDBDE0E2C4F9041629E9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-04",
+   "mandante": "Pontagrossense",
+   "placar": "1-2",
+   "visitante": "Colorado",
+   "code": "F7BC7C42C05AFE5EA2B0D74C9A6AC76F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-08",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "3A5688656641BFC00B8076A8CF1BDFF3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-08",
+   "mandante": "Pontagrossense",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "3F95FD3F5164DA50A51458E5CE305B08",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-08",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "54D01A646D178BD2819E80BE932B1B4A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-14",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "427795BE3A3D4D7504D6080C0E80228C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-15",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "E37A6173AD202B0768546300BC46A056",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-15",
+   "mandante": "Londrina",
+   "placar": "3-1",
+   "visitante": "Pontagrossense",
+   "code": "43BB62EC48C42A72AD425580D01B2B74",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-22",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Colorado",
+   "code": "3AA927DE46B2A40F7FD9E0B5D5753125",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-22",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "65420EB81D822F4A014A021256B4078E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-22",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Pontagrossense",
+   "code": "9202D3AB90FEEC5E005E47AE0D1F9F79",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-25",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Pontagrossense",
+   "code": "FDD7EEB5832E09E78D15245BD187DB95",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-28",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Pontagrossense",
+   "code": "87DE4A6B72A2ACB8348016475BFA35AF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-29",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "82135E6EEFEA6CCD74A3A29D1369A6D6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-07-29",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "90381BBD7DE1CB3D51A2967A18881E8D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-01",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "FF1564BE6561186915E78ACE1C1E17B7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-02",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "354E7B881B25FBE90C7D55D1862A6267",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-05",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "3C0CDEA7628A03DAB5D6A8F7DF4E647E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-05",
+   "mandante": "Pontagrossense",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "C81EDC8814CA725F7F5982EE183F7438",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-05",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "7325588A3069E548A8C0B37FCCC3FAFD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-08",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "69F148B4B3B9711BC3C318E488EE9842",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-08",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "EA26B797F936C90A2267BB481F734AB1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-08",
+   "mandante": "Colorado",
+   "placar": "0-1",
+   "visitante": "Pontagrossense",
+   "code": "803828D4588802B7C95D24A0516ED389",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-11",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "73425DC85B957ACE3541F0495C93F40C",
+   "nota": "[Coritiba campeão]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-12",
+   "mandante": "Colorado",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "F013C5DCCC413D2FBF323CE3F4AD63AA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1973-08-12",
+   "mandante": "Pontagrossense",
+   "placar": "4-0",
+   "visitante": "União Bandeirante",
+   "code": "AC1A264FA4401226E62439B3CA65B6B3",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9DF312428A40548A85B047FEAEAB8A82&lang=pt-br",
+ "temporada_fn": "1973",
+ "campeao_fn": "Coritiba",
+ "vice_fn": "Athletico",
+ "campeao": "Coritiba"
+}

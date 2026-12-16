@@ -189,7 +189,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             nome_campeao, vice = nome(cods[0]), (nome(cods[1]) if len(cods) > 1 else "")
             fontes, num_clubes = "RSSSF Brasil (lista de campeões) + Wikipédia", ""
             obs.insert(0, "edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia")
-        linhas_e.append([str(ano), int(str(ano)[:4]), int(str(ano)[:4]), NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes, pontos_vitoria(ano),
+        linhas_e.append([str(ano), edicoes_fn.ANO_INICIO.get(str(ano), int(str(ano)[:4])), int(str(ano)[:4]), NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes, pontos_vitoria(ano),
                          formato(desenho) if ps else "", nome_campeao, vice, co_campeao, fontes, "; ".join(obs),
                          "não" if str(ano) in NAO_OFICIAIS else ""])
         ng = sum((p.gm or 0) + (p.gv or 0) for p in ps)

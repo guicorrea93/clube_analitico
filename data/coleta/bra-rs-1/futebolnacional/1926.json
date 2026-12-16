@@ -1,0 +1,204 @@
+{
+ "jogos_registrados": "21",
+ "jogos_com_resultado": "20",
+ "gols": "118",
+ "completude": "58.54",
+ "artilheiro": "Coró (Grêmio)",
+ "observacoes": "Os representantes foram: Zona Metropolitana 1ª Região: Grêmio (Campeonato de Porto Alegre) Obs: Grêmio classificado Zona Noroeste 2ª Região: Juventude e Nacional(SL), Taquarense e Novo Hamburgo 3ª Região: Lajeadense Obs: Lajeadense campeão Zona da Serra 4ª Região: Guarany(CS), Santa Cruz, Riograndense(SM) 5ª Região: Gaúcho, Tabajara, Guarany(CA), Grêmio Santoangelense e Brasil(JC) Obs: Guarany(CS) campeão Zona Sul 6ª Região: Brasil, Rio Grande 7ª Região: Guarany(B), Athletico Gabrielense, 15 de Novembro de Dom Pedrito Obs: Guarany(B) campeão Zona da Fronteira 8ª Região: Independente(SL) 9ª Região: Guarani(A) Obs: Independente(SL) campeão Fontes: Blog do Marcão, Santiago Reis, RSSSF Brasil e Arquivo pessoal Pesquisa: Santiago Reis da Cruz, Gerson Rodrigues",
+ "jogos": [
+  {
+   "fase": "Zona Noroeste - 2ª Região",
+   "data": "1926-10-10",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Taquarense",
+   "code": "BA5C61627CDA02F17E5864D5240501B5",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Noroeste - 2ª Região",
+   "data": "1926-10-17",
+   "mandante": "Juventude",
+   "placar": "7-1",
+   "visitante": "EC Nacional(SL)",
+   "code": "88C2EFD9CD114F4487A5A6582D9496C2",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Noroeste - 2ª Região",
+   "data": "1926-10-24",
+   "mandante": "Juventude",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "92E4ACBC599D0DE5766FB8068A78AFB7",
+   "nota": "[Juventude conquistou a 2º Região]"
+  },
+  {
+   "fase": "Zona Noroeste - Final",
+   "data": "1926-11-21",
+   "mandante": "Lageadense",
+   "placar": "5-4",
+   "visitante": "Juventude",
+   "code": "43BD593151500776A5F35CFE836BF6B3",
+   "nota": "[Lajeadense campeão da Zona Noroeste]"
+  },
+  {
+   "fase": "Zona Serra - 4ª Região",
+   "data": "1926-10-17",
+   "mandante": "Santa Cruz",
+   "placar": "0-5",
+   "visitante": "Guarany(CS)",
+   "code": "617A92F4E19D532DD0765C12BE401C47",
+   "nota": "[Este jogo pode ter sido disputado no dia 19/10]"
+  },
+  {
+   "fase": "Zona Serra - 4ª Região",
+   "data": "1926-10-24",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-2",
+   "visitante": "Guarany(CS)",
+   "code": "A0B8AA4CB1D08737403241AF9C5C334E",
+   "nota": "[Este jogo pode ter sido disputado no dia 25/10. Guarany conquistou a 4ª Região]"
+  },
+  {
+   "fase": "Zona Serra - 5ª Região",
+   "data": "1926-10-31",
+   "mandante": "Gaúcho",
+   "placar": "4-0",
+   "visitante": "Tabajara",
+   "code": "40C419C24C728CE08046584D16AEFC5B",
+   "nota": "[Dúvida] [4-0 ou 3-0?]"
+  },
+  {
+   "fase": "Zona Serra - 5ª Região",
+   "data": "1926-11-07",
+   "mandante": "Guarany(CA)",
+   "placar": "-",
+   "visitante": "Brasil(JC)",
+   "code": "3F105E3B103410B1DF68A6BA733D300B",
+   "nota": "[Dúvida] [Guarany venceu]"
+  },
+  {
+   "fase": "Zona Serra - 5ª Região",
+   "data": "1926-11-11",
+   "mandante": "Guarany(CA)",
+   "placar": "7-2",
+   "visitante": "Grêmio Santoangelense",
+   "code": "CA764DDE6295A25DDEE91FD9F09ABA2B",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Serra - 5ª Região",
+   "data": "1926-11-14",
+   "mandante": "Guarany(CA)",
+   "placar": "1-2",
+   "visitante": "Gaúcho",
+   "code": "DFD66A7281C723E36680D0CDA5AF917F",
+   "nota": "[Gaúcho conquistou a 5ª Região]"
+  },
+  {
+   "fase": "Zona Serra - Final",
+   "data": "1926-11-28",
+   "mandante": "Guarany(CS)",
+   "placar": "3-2",
+   "visitante": "Gaúcho",
+   "code": "5442605C9E9486D7FEA2E62DEEAD50CA",
+   "nota": "[Guarany de Cachoeira do Sul campeã da Zona da Serra]"
+  },
+  {
+   "fase": "Zona Sul - 6ª Região",
+   "data": "1926-11-07",
+   "mandante": "Brasil",
+   "placar": "6-0",
+   "visitante": "Rio Grande",
+   "code": "067B0440DAF51B5B42D309B0A42FE6AC",
+   "nota": "[Brasil conquistou a 6ª Região]"
+  },
+  {
+   "fase": "Zona Sul - 7ª Região",
+   "data": "1926-10-17",
+   "mandante": "Athletico Gabrielense",
+   "placar": "4-1",
+   "visitante": "15 de Novembro(DP)",
+   "code": "B4FAA4C111CCA311620B96BADECC514F",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Sul - 7ª Região",
+   "data": "1926-11-09",
+   "mandante": "Guarany(B)",
+   "placar": "11-1",
+   "visitante": "Athletico Gabrielense",
+   "code": "8ABE43A9532FD059A15294E2ABC274C6",
+   "nota": "[Guarany de Bagé conquistou a 7ª Região]"
+  },
+  {
+   "fase": "Zona Sul - Final",
+   "data": "1926-11-14",
+   "mandante": "Guarany(B)",
+   "placar": "2-2",
+   "visitante": "Brasil",
+   "code": "A29ECD6AE80123D9258C5D5DFAD54BCB",
+   "nota": "[Pro 0-0]"
+  },
+  {
+   "fase": "Zona Sul - Final",
+   "data": "1926-11-15",
+   "mandante": "Guarany(B)",
+   "placar": "WO-0",
+   "visitante": "Brasil",
+   "code": "DB9438F07B37A75D108DBAF1B5C35805",
+   "nota": "[Guarany de Bagé campeão da Zona Sul]"
+  },
+  {
+   "fase": "Zona Fronteira - Final",
+   "data": "1926-10-24",
+   "mandante": "Independente(SL)",
+   "placar": "2-1",
+   "visitante": "Guarani(A)",
+   "code": "35F563BF44F7EC3C73A4374E7AEE1B61",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1926-11-23",
+   "mandante": "Grêmio",
+   "placar": "8-3",
+   "visitante": "Lageadense",
+   "code": "401F13E15676F77BC24EB0001F39A0AA",
+   "nota": "[Luiz (3), Telemaco (2), Esperança, Nene]"
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1926-11-28",
+   "mandante": "Guarany(B)",
+   "placar": "9-3",
+   "visitante": "Independente(SL)",
+   "code": "C5A663160412E5B83038703399B4410D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1926-12-02",
+   "mandante": "Grêmio",
+   "placar": "6-2",
+   "visitante": "Guarany(CS)",
+   "code": "66DAC87C2DD0C66DAB431AE07B432ACA",
+   "nota": "[Luiz, Telemaco (2), Esperança (2), Nene]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1926-12-05",
+   "mandante": "Grêmio",
+   "placar": "3-3",
+   "visitante": "Guarany(B)",
+   "code": "118761EBAF3ACA13922A5FEF50D33B39",
+   "nota": "[Pro 1-0] [Esperança, Domingos, Coró (2) | Pardo, Omar, Nicanor]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EE1A4DDEB357FC5819899D4C0C190806&lang=pt-br",
+ "temporada_fn": "1926",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Guarany(B)",
+ "campeao": "Grêmio"
+}

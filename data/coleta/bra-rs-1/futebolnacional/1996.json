@@ -1,0 +1,2112 @@
+{
+ "jogos_registrados": "233",
+ "jogos_com_resultado": "233",
+ "gols": "589",
+ "completude": "54.77",
+ "artilheiro": "Sandro Pires (Ypiranga) 12 gols",
+ "observacoes": "Saldo de gols foi o primeiro critério de desempate.",
+ "jogos": [
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-02",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "C3001DDD32ACB0865E4222FC4E815545",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-03",
+   "mandante": "São Luiz",
+   "placar": "0-4",
+   "visitante": "Grêmio",
+   "code": "DFF95D9FE63D42CE42B625347E331579",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-04",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Grêmio Santanense",
+   "code": "963046D94BE86049BF7861432762E488",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-04",
+   "mandante": "Guarani(VA)",
+   "placar": "2-3",
+   "visitante": "Brasil(F)",
+   "code": "D757F9FE1541D1C8C3FEFB8636CE4E3E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-06",
+   "mandante": "Glória",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "72066E0D536FA190F609BA4B64C42B26",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-07",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "2521B76A496BFD5E42ABB2F37CD857B9",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-07",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Veranópolis",
+   "code": "FF9ED4D7ED5319F461FE49E7ECC4EC63",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-10",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "B95A173439DAC1E729E475828E343DE2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-10",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Pelotas",
+   "code": "ABCA19547F06B4F4300D1849F6B7FC29",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-10",
+   "mandante": "Grêmio Santanense",
+   "placar": "0-1",
+   "visitante": "Glória",
+   "code": "683BEFAD89276680E3BD53C9DC67FFE8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "São Luiz",
+   "code": "90BBDA1C01C58F03D627469F5CC1B37D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Juventude",
+   "placar": "4-0",
+   "visitante": "Guarani(VA)",
+   "code": "509FB7362A0791990FC2D161E1995777",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Brasil(F)",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "93B78DBDC9A06006C7C7CBA0B86FAEA8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Veranópolis",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "60AF0AE23687FE0339366EB864629F93",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Esportivo",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "0F18DBD722776B67A487F0A5CC65500B",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Glória",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "561926302B4100BE0148DC9DE75A2740",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "São Luiz",
+   "placar": "3-0",
+   "visitante": "Grêmio Santanense",
+   "code": "86596B02550D3961AA2D501BE403B369",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Guarani(VA)",
+   "placar": "0-2",
+   "visitante": "Ypiranga",
+   "code": "76BC39D79A2285C1702FD2B8B8E1E22F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Juventude",
+   "code": "1DF923E819B481C3593B25C390B655F5",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Brasil(F)",
+   "code": "7D720259E3566F11026D4C32D09311CC",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-17",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Veranópolis",
+   "code": "49D69CE379E0DCDDC4752E905A001585",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-24",
+   "mandante": "Brasil(F)",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "E7282B0CE90920A49B7E8719A93174D6",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "Veranópolis",
+   "placar": "2-0",
+   "visitante": "Glória",
+   "code": "F71591B799DBFC7C726560C6D6438660",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "São Luiz",
+   "code": "8E0BB5A67EF7A046F6DA3AC06F230E7B",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "Grêmio Santanense",
+   "placar": "2-1",
+   "visitante": "Guarani(VA)",
+   "code": "8E186890CFB7B5AA3FC729D4932ECB18",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "76AD12689EB698C9F3950C43E28796D9",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "Juventude",
+   "placar": "3-1",
+   "visitante": "Esportivo",
+   "code": "874260E1EEFCDA84DEC407FB53EBAC84",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-02-28",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Caxias",
+   "code": "19E6083EBF624BA2AA2DFBD295B33F5F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-02",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Grêmio Santanense",
+   "code": "FF10317820C28879022E8CAC217C019F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-02",
+   "mandante": "Guarani(VA)",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "07F21642DDAA31587F85D3D220D4F11F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-03",
+   "mandante": "Glória",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "F70869A85C64FC4DC2C8CA99EC94EE20",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-03",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Brasil(F)",
+   "code": "64D81631FFE6239ECD9B4CE072613736",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-03",
+   "mandante": "Esportivo",
+   "placar": "3-2",
+   "visitante": "Veranópolis",
+   "code": "F64559CA3598C9A434F8441FDCC0FDF1",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-03",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "DA7FF14CD125C8B83ECBD0AADBC524F4",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-05",
+   "mandante": "São Luiz",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "85E1FA28AA87D5E4F6E7C43B7594D84E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-09",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Glória",
+   "code": "52EB0CF80363B481F3E3ACEA3357B150",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-10",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "FE736DA9AB7552385CF6BE4F98FF9322",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-10",
+   "mandante": "Brasil(F)",
+   "placar": "1-0",
+   "visitante": "São Luiz",
+   "code": "A0116583DBD47095EF76E30D839F3263",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-10",
+   "mandante": "Veranópolis",
+   "placar": "4-0",
+   "visitante": "Guarani(VA)",
+   "code": "8E70778CF20EB62D608A9EAEE023C68E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-10",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "DB95901C5C6C490FF4DE10C8AD9E9C33",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-10",
+   "mandante": "Grêmio Santanense",
+   "placar": "3-1",
+   "visitante": "Esportivo",
+   "code": "781D7B199F7612CBE50CA9F3B18317C1",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-10",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "code": "D9CDD78D2884B9FE4147F779EFE9B367",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-17",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "C25D5A023B5A919F6EF3675C87BB47FE",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-17",
+   "mandante": "Glória",
+   "placar": "1-0",
+   "visitante": "Brasil(F)",
+   "code": "51E1E531A76095119455BBC6DEC61E4E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-17",
+   "mandante": "São Luiz",
+   "placar": "0-0",
+   "visitante": "Veranópolis",
+   "code": "3AC39DDE57E90AE1E0AD45F18BB1606E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-17",
+   "mandante": "Guarani(VA)",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "EA98F084FB78FAC68ED71C074D36DC36",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-17",
+   "mandante": "Pelotas",
+   "placar": "5-1",
+   "visitante": "Grêmio Santanense",
+   "code": "98240FC39DA579EAEF2D4CD378FA0AE5",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-17",
+   "mandante": "Esportivo",
+   "placar": "1-3",
+   "visitante": "Ypiranga",
+   "code": "095DFCACA851ED790BF1C8AB3D64C883",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 1º Turno",
+   "data": "1996-03-17",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "A75C94170A1ABBC7AF9338787FB9DEF5",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-23",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "B2BE976989FB759193BD8612CB02A3EE",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "São Luiz",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "E1F2DD24450875DFC2AD6BCD74ED7085",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Juventude",
+   "placar": "4-0",
+   "visitante": "Brasil(F)",
+   "code": "CA8D83A278CBF43B40BC39D6D0763DAF",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Veranópolis",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "BE9C80811DD454C1F6FB025974D1A513",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Grêmio Santanense",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "E40F1B05E130671B159801A472718832",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-29",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "São Luiz",
+   "code": "73A29775F677F0AA42CE293C75F52662",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-30",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "BC1C9EC5375AB4418373CB2E27FFEEEA",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Brasil(F)",
+   "placar": "3-3",
+   "visitante": "Grêmio Santanense",
+   "code": "2834202603AA735A3660B9ACA376740C",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Veranópolis",
+   "code": "749E73F9AD2D5C638D9417FFE732AC96",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "6AB632F434F0254A62953CE1A9EAF7A1",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Guarani(VA)",
+   "code": "1FDB9AC57B0E0F3A6546B649BA5DCC15",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-04",
+   "mandante": "Guarani(VA)",
+   "placar": "2-2",
+   "visitante": "Glória",
+   "code": "90BDD01F348134CC2947C4B6F5172562",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-06",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "F2B3BBE4659D21E0764F834F6DDD7645",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-07",
+   "mandante": "Brasil(F)",
+   "placar": "1-0",
+   "visitante": "Veranópolis",
+   "code": "1115788B8E83B0F21D611FEC8FA167EE",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-07",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "São Luiz",
+   "code": "21624D3F79ADC6169C82AD37A7C8ADB8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-07",
+   "mandante": "Glória",
+   "placar": "3-2",
+   "visitante": "Esportivo",
+   "code": "BD5456A94E68FF2B607492769B2B3887",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-07",
+   "mandante": "Grêmio Santanense",
+   "placar": "0-2",
+   "visitante": "Juventude",
+   "code": "DF6DBF74EAE469626CD8807142AB714E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-08",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "CFEE848E1830C84AB92EA680FA5276A7",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-13",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Guarani(VA)",
+   "code": "87792E4DDEB6DD14C20A0F833C53EF06",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-13",
+   "mandante": "São Luiz",
+   "placar": "1-0",
+   "visitante": "Glória",
+   "code": "BD61F51B3E3FEDB24AA9BA0296D83242",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-14",
+   "mandante": "Veranópolis",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "5E6C4DC7589BA7E0E3A44216B79E27F2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-14",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "36CDF5711FF72EB1DF1AD729116CF318",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-14",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Grêmio Santanense",
+   "code": "BCF56B55193058FA80666675F6FB1641",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-14",
+   "mandante": "Esportivo",
+   "placar": "2-3",
+   "visitante": "Caxias",
+   "code": "F9DFF95990A4592C28EB4955C8385E9D",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-20",
+   "mandante": "Glória",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "code": "D056BF511799E2FF5AE8BC2194AFAAE5",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-21",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Brasil(F)",
+   "code": "64E250C48ECF2000E9BBB29871FAE9B2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-21",
+   "mandante": "Guarani(VA)",
+   "placar": "3-1",
+   "visitante": "Esportivo",
+   "code": "EC57CAE80ACB25501A1CF973C73AD119",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-21",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "code": "EBFD14621EE59275EACDFCFD9F8063BB",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-21",
+   "mandante": "Juventude",
+   "placar": "3-0",
+   "visitante": "Veranópolis",
+   "code": "F01648C77925A21CC59BF5E63014EAB6",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-21",
+   "mandante": "Caxias",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "5734CDBD3FBA3A9E4286842E0DC0FA8F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-27",
+   "mandante": "Grêmio Santanense",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "EA014CFAB7EB2FAAB6E4FB0A442E552B",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-27",
+   "mandante": "São Luiz",
+   "placar": "2-0",
+   "visitante": "Guarani(VA)",
+   "code": "D7F570F490A748FE42B4D258096100ED",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-28",
+   "mandante": "Juventude",
+   "placar": "2-3",
+   "visitante": "Ypiranga",
+   "code": "98045C93D9B688E40D9403A3B1045C14",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-28",
+   "mandante": "Brasil(F)",
+   "placar": "3-2",
+   "visitante": "Atlético",
+   "code": "CB0706092A2C3424A99489393247AB42",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-28",
+   "mandante": "Pelotas",
+   "placar": "2-1",
+   "visitante": "Glória",
+   "code": "51014B79D5105F54D7ED3120B203089F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-04-28",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "8375A8CAC18671DA33F8A9DC5DF4A55F",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-05-02",
+   "mandante": "Guarani(VA)",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "BEA34345F5EE890908761D01DF676F8B",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-05-05",
+   "mandante": "Grêmio",
+   "placar": "2-2",
+   "visitante": "Juventude",
+   "code": "CBDEA19AF1FCB86DC4D223DACA92C5A3",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-05-05",
+   "mandante": "Glória",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "code": "2CEDF211FD2F25646FF1A29DB642550E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-05-05",
+   "mandante": "Esportivo",
+   "placar": "3-0",
+   "visitante": "São Luiz",
+   "code": "A80DE98D3F25FAA795BCF40A30DF8342",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-05-05",
+   "mandante": "Veranópolis",
+   "placar": "1-1",
+   "visitante": "Grêmio Santanense",
+   "code": "9096502D561A4A524D22CB7040220A60",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 1ª Fase - 2º Turno",
+   "data": "1996-05-05",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Brasil(F)",
+   "code": "61A71012DE68D39952C9046563D0C900",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-03",
+   "mandante": "São Paulo",
+   "placar": "1-2",
+   "visitante": "15 de Novembro",
+   "code": "B99E919985AE52019C47C401DB2FA1EE",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "Taquariense",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "8F15E07EB806048B57C9E2DEDDF339F3",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "14 de Julho",
+   "placar": "1-2",
+   "visitante": "Brasil",
+   "code": "94465D38AB090A602E49D4DDF5E4662A",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "Santo Ângelo",
+   "placar": "1-2",
+   "visitante": "Internacional(SM)",
+   "code": "B863E32373416FA945B7111D1C521E8B",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "Palmeirense",
+   "placar": "1-0",
+   "visitante": "Rio Grande",
+   "code": "263364406099397F17250C5F48C437F0",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-04",
+   "mandante": "Passo Fundo",
+   "placar": "1-0",
+   "visitante": "Guarany(G)",
+   "code": "41CD949D5AFA72C9CA334AA0E78CA23F",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-08",
+   "mandante": "Internacional(SM)",
+   "placar": "0-2",
+   "visitante": "Passo Fundo",
+   "code": "9CBA73CBCCFBCA47C3AB0E493F2330DA",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-09",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "DFC4D09F92CFD2A4E42D43A49659CCBB",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "15 de Novembro",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "code": "4AB2602AC2B758A5BEB7B448C9C452AE",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "14 de Julho",
+   "code": "D02C3E6EEF5DFAADDE2B1C598A1F8645",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "Guarany(G)",
+   "placar": "1-0",
+   "visitante": "Pratense",
+   "code": "12D2433B7EADB5321B899401F2AB835C",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "Rio Grande",
+   "placar": "0-1",
+   "visitante": "Passo Fundo",
+   "code": "5F03219750A29FD68338DD7FE0938D63",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-11",
+   "mandante": "Internacional(SM)",
+   "placar": "0-2",
+   "visitante": "Palmeirense",
+   "code": "DFA10BC6047C75F2EEE90F826CB1882E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "14 de Julho",
+   "placar": "2-1",
+   "visitante": "Taquariense",
+   "code": "E03022C1CF9496057D5A815194909525",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "São Paulo",
+   "placar": "2-2",
+   "visitante": "Aimoré",
+   "code": "6D2CBB9ED3A66B6AD64CB62927DD0CEC",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "Santa Cruz",
+   "placar": "3-3",
+   "visitante": "Brasil",
+   "code": "E323DA9F60B09CF72E09695B56D8A640",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "Palmeirense",
+   "placar": "1-0",
+   "visitante": "Santo Ângelo",
+   "code": "74D8AE360F425EDCEF7943F0A3C72CEE",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-14",
+   "mandante": "Pratense",
+   "placar": "1-0",
+   "visitante": "Rio Grande",
+   "code": "DFF2DDC1C03CD20EB7469F58362F2EDE",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Taquariense",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "92B38FC5E0474BE95D63BC63672EA45B",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "770CD6BF68803507AB537F72A8FF8B77",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "15 de Novembro",
+   "code": "0DD474EF5185B222CACABCE78486782C",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Santo Ângelo",
+   "placar": "2-2",
+   "visitante": "Passo Fundo",
+   "code": "63D89F1BB0875917BD9E161848E2A48E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Pratense",
+   "code": "49B1D89C781C93E2708430055891540D",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-25",
+   "mandante": "Rio Grande",
+   "placar": "1-1",
+   "visitante": "Guarany(G)",
+   "code": "9BBAB284439046473BC7FC90498330C0",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-28",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "14 de Julho",
+   "code": "D3CA737B9A7185DF28C0461E490D5EF4",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-28",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Taquariense",
+   "code": "2C67BD6243DA37EED3B3F5DAC34D7C26",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-28",
+   "mandante": "Passo Fundo",
+   "placar": "1-1",
+   "visitante": "Palmeirense",
+   "code": "C33CAA3D0994A31F0599763E7DE63CBD",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-28",
+   "mandante": "Pratense",
+   "placar": "1-3",
+   "visitante": "Santo Ângelo",
+   "code": "F848A7F0261070C72B9853F2855094CD",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-02-29",
+   "mandante": "15 de Novembro",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "D760A2675EAE85F8E0A1962B0F09E314",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-03",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "18F6CD0FE63AE6453B9A5846AB1DB8BA",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-03",
+   "mandante": "Taquariense",
+   "placar": "1-1",
+   "visitante": "15 de Novembro",
+   "code": "FCA714883996E2C86A20D807C86C332F",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-03",
+   "mandante": "14 de Julho",
+   "placar": "0-5",
+   "visitante": "Santa Cruz",
+   "code": "2A95C5B5D83FF7338FC2FD282515A90D",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-03",
+   "mandante": "Palmeirense",
+   "placar": "1-0",
+   "visitante": "Pratense",
+   "code": "AF791D445B669D098E58D3C620D3352D",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-03",
+   "mandante": "Santo Ângelo",
+   "placar": "1-0",
+   "visitante": "Guarany(G)",
+   "code": "F7483C3907124153AA4C7003F0AEE03F",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-03",
+   "mandante": "Internacional(SM)",
+   "placar": "4-1",
+   "visitante": "Rio Grande",
+   "code": "AD04184736ABB46607A205E4834570FA",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-06",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "7AE412DADDF148C7E986229DC893A41D",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-06",
+   "mandante": "Pratense",
+   "placar": "0-2",
+   "visitante": "Passo Fundo",
+   "code": "CC2303D0FEC425DBDC7ED3FFCFBEE74A",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-06",
+   "mandante": "Guarany(G)",
+   "placar": "2-0",
+   "visitante": "Palmeirense",
+   "code": "EC73ADB2AF684789ECA3768FBD1CF22C",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-06",
+   "mandante": "Rio Grande",
+   "placar": "0-2",
+   "visitante": "Santo Ângelo",
+   "code": "DCAEAE695FBFF248E4F468C224177758",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-07",
+   "mandante": "15 de Novembro",
+   "placar": "2-2",
+   "visitante": "14 de Julho",
+   "code": "D8276893DC2D099254ACA18E0E8D98A2",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-07",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Taquariense",
+   "code": "1ABA2D8A45DACE9088AE7C996C085F5B",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-09",
+   "mandante": "14 de Julho",
+   "placar": "2-1",
+   "visitante": "15 de Novembro",
+   "code": "FBB0A7730476DAF051B15B2B7AA2C301",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "São Paulo",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "434BACC547EECABB83AB601EF83FB0B9",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "Taquariense",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "32E1ED6B1188BD01978564C051F7D28D",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "Passo Fundo",
+   "placar": "2-1",
+   "visitante": "Pratense",
+   "code": "BEABDE81FE7109ECFDCF9C1D7E0A11C7",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "Palmeirense",
+   "placar": "1-0",
+   "visitante": "Guarany(G)",
+   "code": "CCBF42094E256A4A8165B35197788962",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-10",
+   "mandante": "Santo Ângelo",
+   "placar": "3-1",
+   "visitante": "Rio Grande",
+   "code": "A0D3C9F7E00C20692A9141B7BE11B264",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-13",
+   "mandante": "Guarany(G)",
+   "placar": "0-2",
+   "visitante": "Internacional(SM)",
+   "code": "7FA81BF4B0FB43999C8E1D883297B7E4",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-16",
+   "mandante": "Brasil",
+   "placar": "3-2",
+   "visitante": "Aimoré",
+   "code": "55537EEF480D06FCFBB1A742C80D40B7",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-16",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "14 de Julho",
+   "code": "C91DA2F99FE20F48AD2F46A6F12404E5",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-17",
+   "mandante": "15 de Novembro",
+   "placar": "1-2",
+   "visitante": "Taquariense",
+   "code": "7B4A608106B87AAC34FE172496318C6B",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-17",
+   "mandante": "Pratense",
+   "placar": "1-1",
+   "visitante": "Palmeirense",
+   "code": "203D9B66570B87AF5AC7CD9CD5C9E4A5",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-17",
+   "mandante": "Guarany(G)",
+   "placar": "2-1",
+   "visitante": "Santo Ângelo",
+   "code": "2DAAF11139FD3597159E5397D73D40D7",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-17",
+   "mandante": "Rio Grande",
+   "placar": "1-2",
+   "visitante": "Internacional(SM)",
+   "code": "29AFBD075C63900561DE7375325447E7",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-20",
+   "mandante": "14 de Julho",
+   "placar": "2-1",
+   "visitante": "São Paulo",
+   "code": "3044AFF670FBD01E37C00DAC66F8FA55",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-20",
+   "mandante": "Taquariense",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "D25A643F54EC55B4148DD8617B18CB1C",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-20",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "15 de Novembro",
+   "code": "3FB6CF96F333C3C6E9B85DD5E8881FDD",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-20",
+   "mandante": "Palmeirense",
+   "placar": "1-1",
+   "visitante": "Passo Fundo",
+   "code": "65590630FBAEFC535A1700048CEE34E3",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-20",
+   "mandante": "Santo Ângelo",
+   "placar": "1-1",
+   "visitante": "Pratense",
+   "code": "A8D2B7345C10C3D60F29F42C4A6BC881",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-20",
+   "mandante": "Internacional(SM)",
+   "placar": "3-0",
+   "visitante": "Guarany(G)",
+   "code": "BD00EA9F173139A5F101F816015D8240",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-24",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Taquariense",
+   "code": "1BCE929810664D125992EAD0CCB31952",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-24",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "5D4A93CF30EE2FFD268CFB611F02FA2E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-24",
+   "mandante": "15 de Novembro",
+   "placar": "3-3",
+   "visitante": "Brasil",
+   "code": "7264FF4F46A58A1243D072B7BCFF60E8",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-24",
+   "mandante": "Passo Fundo",
+   "placar": "0-0",
+   "visitante": "Santo Ângelo",
+   "code": "5CE4E71906FFAC97C6ACD0057072BC2D",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-24",
+   "mandante": "Pratense",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "658B2927268189D33938FF538C899D66",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-24",
+   "mandante": "Guarany(G)",
+   "placar": "3-0",
+   "visitante": "Rio Grande",
+   "code": "6B14A15EED8F6F371212F757E13A47E8",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-27",
+   "mandante": "Taquariense",
+   "placar": "2-1",
+   "visitante": "14 de Julho",
+   "code": "BF9F8640F2D873BC316CE3DE0616A3B4",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-27",
+   "mandante": "Aimoré",
+   "placar": "5-0",
+   "visitante": "São Paulo",
+   "code": "BB12DA8ED9E45A3BEF04B348F6378711",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-27",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "Santa Cruz",
+   "code": "958B138A60A106B0BE08381104B2CAD3",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-27",
+   "mandante": "Santo Ângelo",
+   "placar": "1-0",
+   "visitante": "Palmeirense",
+   "code": "8F81E37E2E923996073B35EC3CC163DE",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-27",
+   "mandante": "Rio Grande",
+   "placar": "2-0",
+   "visitante": "Pratense",
+   "code": "F96349C025CCB5D4852348BDF633FECF",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-28",
+   "mandante": "Passo Fundo",
+   "placar": "3-0",
+   "visitante": "Internacional(SM)",
+   "code": "CA0E5129D0EE942657E04C18D37518B5",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-31",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "15 de Novembro",
+   "code": "9F1BB96B0EA5145937162EC4D4117F29",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-31",
+   "mandante": "São Paulo",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "AC769A915693778B399CB9710ABE686C",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-31",
+   "mandante": "14 de Julho",
+   "placar": "1-2",
+   "visitante": "Aimoré",
+   "code": "EE898627B4EA4C576539CF44DD672F55",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-31",
+   "mandante": "Pratense",
+   "placar": "1-1",
+   "visitante": "Guarany(G)",
+   "code": "4BFFB4427C26075B40DF1B701B96D38F",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-31",
+   "mandante": "Passo Fundo",
+   "placar": "2-1",
+   "visitante": "Rio Grande",
+   "code": "1262DE1B93255C97D86D499955A1F70C",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-03-31",
+   "mandante": "Palmeirense",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "ACA82E1288E9B8604814D4D52ADD318E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-04-03",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Santo Ângelo",
+   "code": "234E8BE42B6B6830A96498716FE67948",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-04-04",
+   "mandante": "15 de Novembro",
+   "placar": "3-1",
+   "visitante": "São Paulo",
+   "code": "86068788FABE93E0608806B0F5C7570F",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-04-04",
+   "mandante": "Guarany(G)",
+   "placar": "1-0",
+   "visitante": "Passo Fundo",
+   "code": "35057004F361C8102C5EFA34E0CA8EC6",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-04-06",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "14 de Julho",
+   "code": "A4517F77C408866A8A0ABD91757022DB",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-04-07",
+   "mandante": "Aimoré",
+   "placar": "1-3",
+   "visitante": "Taquariense",
+   "code": "DB458E52199723EF30E42A705C31195E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 1ª Fase",
+   "data": "1996-04-07",
+   "mandante": "Rio Grande",
+   "placar": "3-1",
+   "visitante": "Palmeirense",
+   "code": "6E076DC738B3F5248D80B6E30A9EC6F8",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Aimoré",
+   "placar": "3-2",
+   "visitante": "Internacional(SM)",
+   "code": "FAAFB400F6B9A74484787F4CD2A74B75",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Palmeirense",
+   "placar": "1-2",
+   "visitante": "Brasil",
+   "code": "C035A5263CC8ADE950A15E36BB0D19F2",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Santo Ângelo",
+   "placar": "2-1",
+   "visitante": "Taquariense",
+   "code": "866477238088FAA862828B12717A90D7",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Passo Fundo",
+   "code": "B112AE996BB92AB53928D2FF9C62A7C9",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-17",
+   "mandante": "Internacional(SM)",
+   "placar": "5-0",
+   "visitante": "Palmeirense",
+   "code": "65C3F52103E2916F26E369D4C3FC35D2",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-17",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "D0844AF78CEA890D080C28D39E4A949C",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-17",
+   "mandante": "Taquariense",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "55C29B1B1A3DF73E2DA2703EFDE75D01",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-17",
+   "mandante": "Passo Fundo",
+   "placar": "1-1",
+   "visitante": "Santo Ângelo",
+   "code": "D2DCFC5C3E77F5C10C47B45889173482",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-21",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "A39E7C1001750C13149561FA856F07A2",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-21",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Palmeirense",
+   "code": "71AE37559B50AC7F73B6B25A0DB1B56A",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-21",
+   "mandante": "Taquariense",
+   "placar": "1-1",
+   "visitante": "Passo Fundo",
+   "code": "94F20992513B99C8950C5D55E7D6FF71",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-21",
+   "mandante": "Santo Ângelo",
+   "placar": "3-2",
+   "visitante": "Santa Cruz",
+   "code": "AAC7E7F737236D5D5D07BC0E11D883EC",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-27",
+   "mandante": "Brasil",
+   "placar": "3-2",
+   "visitante": "Internacional(SM)",
+   "code": "57963EFDA2357F8CD93218A40E08D2F0",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-28",
+   "mandante": "Palmeirense",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "382914C4EABB89B4DD9B95800FCB41A4",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-28",
+   "mandante": "Passo Fundo",
+   "placar": "2-0",
+   "visitante": "Taquariense",
+   "code": "9DCB874C7960A4CA1EF47D7BBBE10858",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-04-28",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Santo Ângelo",
+   "code": "5DE089E3F6BAA4219ADB9F23C3761E15",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Palmeirense",
+   "placar": "2-2",
+   "visitante": "Internacional(SM)",
+   "code": "45C4072A781B3A877FB5970D2718F447",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "01F3DB2060FD7832D04EC8702821BA6A",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Santa Cruz",
+   "placar": "4-2",
+   "visitante": "Taquariense",
+   "code": "9E9C6FB2C9850EE644521B7724A22602",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Santo Ângelo",
+   "placar": "1-0",
+   "visitante": "Passo Fundo",
+   "code": "72043CF1F7DEC9BF4CEA0E20D2B8CF42",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "8979C3D34DAFB2E62C107F60A0E5A998",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Palmeirense",
+   "code": "BE0B7235EF7916AA07503D134864DF7E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Taquariense",
+   "placar": "1-2",
+   "visitante": "Santo Ângelo",
+   "code": "B89932EB3F52168E253E050B30BCA41E",
+   "nota": ""
+  },
+  {
+   "fase": "Série B - 2ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Passo Fundo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "6EB83C502FD57C67E70299E8669B655E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1996-04-28",
+   "mandante": "Rio Grande",
+   "placar": "0-0",
+   "visitante": "15 de Novembro",
+   "code": "18E16738DB3C2F1979346614D48EF61F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1996-04-28",
+   "mandante": "Pratense",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "8D3A88BC4643F16CDB0DE7B6415D7CA5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1996-05-01",
+   "mandante": "15 de Novembro",
+   "placar": "5-1",
+   "visitante": "Rio Grande",
+   "code": "DBA7A5266ABF23C9C00A321E8D951A35",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1996-05-01",
+   "mandante": "São Paulo",
+   "placar": "2-1",
+   "visitante": "Pratense",
+   "code": "CD23407188AF190C1A0EA1AA4CF77B77",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1996-05-05",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "15 de Novembro",
+   "code": "AB27707D1D7BC9EBE3AC744476078183",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1996-05-05",
+   "mandante": "Pratense",
+   "placar": "2-0",
+   "visitante": "Rio Grande",
+   "code": "E9181202B2FCBDC776D92E7A6D8E88A3",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1996-05-12",
+   "mandante": "15 de Novembro",
+   "placar": "3-1",
+   "visitante": "Pratense",
+   "code": "55495221C754418343C3E8365C68287D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1996-05-12",
+   "mandante": "Rio Grande",
+   "placar": "2-1",
+   "visitante": "São Paulo",
+   "code": "5E2EFFC1767D8C6D25EDC81A967B43B5",
+   "nota": "[O Rio Grande perdeu os pontos desta partida]"
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-11",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "C8BA75D3BE6DB48C9DB44941CEB1F3B2",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-12",
+   "mandante": "Ypiranga",
+   "placar": "2-2",
+   "visitante": "Juventude",
+   "code": "84DAC705F2FB5BCC62E91AA36FFC1CC8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-12",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Santo Ângelo",
+   "code": "D2405E1DFC90D4D2E43B4D179349ECD8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-12",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Glória",
+   "code": "CC019ABA8B2978EC7C82EEA2437A04F5",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-16",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Brasil",
+   "code": "7AA39E6D42E72E90779544FC4CCF0385",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-16",
+   "mandante": "Juventude",
+   "placar": "4-0",
+   "visitante": "Ypiranga",
+   "code": "79F79802372EAB50533C5D1104D069E8",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-18",
+   "mandante": "Glória",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "3A76570592F80A4252F3A32A2531422B",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-18",
+   "mandante": "Santo Ângelo",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "D0F0F90A5ADEE59759FB00CD288C4189",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-19",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Ypiranga",
+   "code": "567C4246068821713A8C72B9D267B4CB",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-19",
+   "mandante": "Juventude",
+   "placar": "6-2",
+   "visitante": "Brasil",
+   "code": "FD4059A533EA962E742FEA589D7F02C5",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-25",
+   "mandante": "Juventude",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "code": "1BAEF618543C1CEC2D18700A7579242A",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-26",
+   "mandante": "Brasil",
+   "placar": "1-4",
+   "visitante": "Ypiranga",
+   "code": "5102260A0A44935CC00A4822310AC513",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-26",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "code": "0E654FEB9F291DA3FC5CDEF83EE5170C",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-05-26",
+   "mandante": "Santo Ângelo",
+   "placar": "3-1",
+   "visitante": "Glória",
+   "code": "3B250D7828A5A73486A129DCF0480709",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-06-01",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "EE1C3BDCCF5F1AE2E6B6A81C2F0ADBB4",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-06-02",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "B047CEF8FF82E195FD5F5F4C0A787D0A",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-06-02",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "B0E836F0E82C6CBC3BF13B274B563A23",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-06-02",
+   "mandante": "Glória",
+   "placar": "0-1",
+   "visitante": "Santo Ângelo",
+   "code": "048462B767FB48BE0D9223B08CE5176E",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "7EB0B57D275C767BDE6EC409A7788DE6",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "389426ADB3FBA4828ECCA02B9E27AEFC",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Glória",
+   "code": "7D80E458F9D4A87AF8F7F9A86CEFA568",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Santo Ângelo",
+   "code": "BF7B8632111B22545D6CDEC1E15B9599",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-06-15",
+   "mandante": "Santo Ângelo",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "DB73490783CDE3755300538E613DA922",
+   "nota": ""
+  },
+  {
+   "fase": "Série A - 2ª Fase",
+   "data": "1996-06-15",
+   "mandante": "Glória",
+   "placar": "0-2",
+   "visitante": "Caxias",
+   "code": "EC421469A34A39A8D02E601E0E3F2C5D",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1996-06-23",
+   "mandante": "Juventude",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "FECCE5A1A48DB47CF10169B9A74AC17D",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1996-06-30",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Juventude",
+   "code": "2C23DB272450129794BC2F34D067226C",
+   "nota": "[Grêmio campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D74C1CD31BC6BE6798324DEC4A9A9581&lang=pt-br",
+ "temporada_fn": "1996",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Juventude",
+ "campeao": "Grêmio"
+}

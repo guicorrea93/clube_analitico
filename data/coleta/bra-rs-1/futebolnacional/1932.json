@@ -1,0 +1,69 @@
+{
+ "jogos_registrados": "6",
+ "jogos_com_resultado": "6",
+ "gols": "35",
+ "completude": "53.50",
+ "artilheiro": "Artigas (Grêmio)",
+ "observacoes": "Participantes: Zona Nordeste: Santa Cruz, Novo Hamburgo Obs: Santa Cruz classificado para a Fase Final Zona Centro: Grêmio Obs: Grêmio classificado para a Fase Final Zona do Litoral: Pelotas, São Paulo, Guarany(B) Obs: Pelotas classificado para a Fase Final Zona da Fronteira: 14 de Julho(I) Obs: 14 e Julho(I) classificado para a Fase Final Zona da Serra: não houve participantes inscritos Pesquisa: Julio Bovi Diogo e Santiago Reis da Cruz",
+ "jogos": [
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "B8E5EDE6819CBD9BE58607B26D6D6454",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Semifinal",
+   "data": null,
+   "mandante": "Pelotas",
+   "placar": "6-1",
+   "visitante": "São Paulo",
+   "code": "5701447E231BCD1C674CBA868C401A2C",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Pelotas",
+   "placar": "8-1",
+   "visitante": "Guarany(B)",
+   "code": "5265F30A2F6A45AD9A4E6B7B7AD4464E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1932-12-18",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "14 de Julho(I)",
+   "code": "C557952F010BE60B75FC862DA1B1DD07",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1932-12-21",
+   "mandante": "Pelotas",
+   "placar": "5-1",
+   "visitante": "Santa Cruz",
+   "code": "EADCD04AD47918EA8994714170B48309",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1932-12-25",
+   "mandante": "Grêmio",
+   "placar": "5-1",
+   "visitante": "Pelotas",
+   "code": "5416B85AD206693FCB13B9DADE962A58",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=88CBBA798462A033AA476F282754EEED&lang=pt-br",
+ "temporada_fn": "1932",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Pelotas",
+ "campeao": "Grêmio"
+}

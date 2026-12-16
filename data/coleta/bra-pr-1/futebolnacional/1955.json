@@ -1,0 +1,1185 @@
+{
+ "jogos_registrados": "130",
+ "jogos_com_resultado": "130",
+ "gols": "518",
+ "completude": "61.81",
+ "artilheiro": "Duílio (Coritiba) 26 gols",
+ "observacoes": "CAMA campeão e Ferroviário vice-campeão",
+ "jogos": [
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-04-23",
+   "mandante": "Caramuru EC",
+   "placar": "0-1",
+   "visitante": "Britânia",
+   "code": "365A650D29115C5E4C10579B024A24EF",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-04-24",
+   "mandante": "Guarani",
+   "placar": "2-3",
+   "visitante": "Palestra Itália",
+   "code": "B1D43B299FD16270D283227EA854BBCB",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-04-24",
+   "mandante": "CAMA",
+   "placar": "5-2",
+   "visitante": "Ferroviário",
+   "code": "D59D2EFA10CE3EF993B2E85676D9F7CF",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-04-24",
+   "mandante": "Bloco Morgenau",
+   "placar": "2-4",
+   "visitante": "Coritiba",
+   "code": "5E4484AF37E20C39561095205363C056",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-04-30",
+   "mandante": "Água Verde",
+   "placar": "4-1",
+   "visitante": "Caramuru EC",
+   "code": "FC6504FA77F0381EA718D602A29B24D3",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-01",
+   "mandante": "Operário",
+   "placar": "4-0",
+   "visitante": "Britânia",
+   "code": "066FFAB79792CB3CE820D8A5A0EBF30B",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-01",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Guarani",
+   "code": "008813ED2CBA9D2CB8D602428007655A",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-07",
+   "mandante": "Ferroviário",
+   "placar": "5-1",
+   "visitante": "Bloco Morgenau",
+   "code": "6A9D90DAB2646693C38F791F38D53188",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-08",
+   "mandante": "Operário",
+   "placar": "5-3",
+   "visitante": "Palestra Itália",
+   "code": "21A0D90E816E089B9F465855CB641CEB",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-08",
+   "mandante": "Coritiba",
+   "placar": "3-3",
+   "visitante": "CAMA",
+   "code": "0D591D482BF2CE3114EFF97FC62387F0",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-14",
+   "mandante": "Britânia",
+   "placar": "0-4",
+   "visitante": "Coritiba",
+   "code": "5FC7183AB909657E5710833A2B12E48F",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-15",
+   "mandante": "CAMA",
+   "placar": "4-2",
+   "visitante": "Água Verde",
+   "code": "E645028C15D9296A7254E2A5A41A1D51",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-15",
+   "mandante": "Caramuru EC",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "3CAD2565F6ED5627BA91F397CDFF68C3",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-21",
+   "mandante": "Britânia",
+   "placar": "1-3",
+   "visitante": "Guarani",
+   "code": "0E8D54439145AB7723F1299001B03A9E",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-22",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Caramuru EC",
+   "code": "50C39883322559539D9EACDD222963FF",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-22",
+   "mandante": "Água Verde",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "code": "C74BEAA93CADD7C776A872BEAF5C0827",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-28",
+   "mandante": "Bloco Morgenau",
+   "placar": "0-2",
+   "visitante": "CAMA",
+   "code": "C21562371E7A0A6DB9D9C30AC9B1038B",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-29",
+   "mandante": "Operário",
+   "placar": "3-1",
+   "visitante": "Coritiba",
+   "code": "7A966C293903ADFAC5B3FD82C6BACA12",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-05-29",
+   "mandante": "Palestra Itália",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "0D128DEA91542B3472E094020872E8A6",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-04",
+   "mandante": "Caramuru EC",
+   "placar": "4-1",
+   "visitante": "Bloco Morgenau",
+   "code": "E6DC5F23C39F0516F9049ED5BD4CEBCC",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-05",
+   "mandante": "Guarani",
+   "placar": "3-2",
+   "visitante": "Água Verde",
+   "code": "A3A34FD6105E2323B4D4D8B3832EA6CC",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-05",
+   "mandante": "CAMA",
+   "placar": "4-1",
+   "visitante": "Atlético",
+   "code": "4872FA3CD7E010BFCA1DB86ED732B3D7",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-05",
+   "mandante": "Coritiba",
+   "placar": "6-1",
+   "visitante": "Palestra Itália",
+   "code": "026148D4B2A9EE3CD1D5EE62CD547C46",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-11",
+   "mandante": "Água Verde",
+   "placar": "7-2",
+   "visitante": "Britânia",
+   "code": "128BAA3C3727C0D807B062D994B9BCB0",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-12",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "E4C409C238535AE2281F32484DC1E96F",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-12",
+   "mandante": "Guarani",
+   "placar": "2-2",
+   "visitante": "Caramuru EC",
+   "code": "8A1028A18DBD6C256B2B5B77C5BDA82D",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-18",
+   "mandante": "Palestra Itália",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "code": "3A2DBAD11A8783E888DC5619693D6CCC",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-19",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "EAD0CE0431B62D7E677FB2796DF83731",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-25",
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "Bloco Morgenau",
+   "code": "57A15127BC9E5D6DBE4AA10385980A85",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-26",
+   "mandante": "CAMA",
+   "placar": "2-2",
+   "visitante": "Operário",
+   "code": "A4DF8B719E5E60ACC96B3D1CFB0D0C6B",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-06-26",
+   "mandante": "Água Verde",
+   "placar": "3-3",
+   "visitante": "Palestra Itália",
+   "code": "0C6D04A0BC03D0EAA08FE9F782374EB9",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-02",
+   "mandante": "Britânia",
+   "placar": "5-1",
+   "visitante": "Bloco Morgenau",
+   "code": "5371956D7D961A58CD031C2F020AD5A7",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-03",
+   "mandante": "CAMA",
+   "placar": "1-1",
+   "visitante": "Guarani",
+   "code": "24B8103CCFDA64D64874A85A0DCB4EB2",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-03",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Caramuru EC",
+   "code": "6C65C6066DA874A4E47B25CB5B9A7204",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-09",
+   "mandante": "Britânia",
+   "placar": "1-4",
+   "visitante": "Atlético",
+   "code": "984E85E9979BE9F27DF0E064059A834D",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-10",
+   "mandante": "Guarani",
+   "placar": "0-3",
+   "visitante": "Ferroviário",
+   "code": "C425BEE1B27C2C8404E5C8FC4EF418C4",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-10",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Água Verde",
+   "code": "558DDF44E1B254AD3884431B4A7EEB53",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-16",
+   "mandante": "Bloco Morgenau",
+   "placar": "3-5",
+   "visitante": "Palestra Itália",
+   "code": "F4B7F93AEFAFC88D874B4E0CD0E07B75",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-17",
+   "mandante": "Água Verde",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "D065D0E31223306EB994CAF202F7A6A7",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-23",
+   "mandante": "Caramuru EC",
+   "placar": "1-2",
+   "visitante": "CAMA",
+   "code": "B026B0C144DA6E1FB9B9C63257867192",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-24",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Guarani",
+   "code": "52FA36096522FBC85538B502BFDB916B",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-30",
+   "mandante": "Ferroviário",
+   "placar": "8-1",
+   "visitante": "Britânia",
+   "code": "D752F53BFD30608383BF006A40BD0F09",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-07-31",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "C10FB70E61D95A7276642535E6026C83",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-08-06",
+   "mandante": "Bloco Morgenau",
+   "placar": "1-6",
+   "visitante": "Água Verde",
+   "code": "475EB5FEA7C4C9C5A455CB9FFF5FEBF1",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-08-07",
+   "mandante": "Palestra Itália",
+   "placar": "1-0",
+   "visitante": "CAMA",
+   "code": "5DD0A33D0C9A4D5A91A7BF12481D1FB7",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-08-13",
+   "mandante": "Caramuru EC",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "C5C7C11DC4D2CA8991FB63CDD2AECA74",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-08-21",
+   "mandante": "Guarani",
+   "placar": "2-0",
+   "visitante": "Operário",
+   "code": "AC695759E53DB9B9AE5989A4CE06EC22",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-08-21",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "693D4F63632B46205556B47A8DC5B471",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-08-27",
+   "mandante": "Palestra Itália",
+   "placar": "0-1",
+   "visitante": "Caramuru EC",
+   "code": "01FD177127306C0E379522732DEFD86E",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-08-28",
+   "mandante": "Britânia",
+   "placar": "0-6",
+   "visitante": "CAMA",
+   "code": "542EB2E7D8F80EBFCD4E45DC91ECD4CE",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-09-03",
+   "mandante": "Bloco Morgenau",
+   "placar": "1-1",
+   "visitante": "Guarani",
+   "code": "61449E7D8F02B026D979AD9632D160F8",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-09-04",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Água Verde",
+   "code": "AAE29D253EFD84046DEC957BD94A5789",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-09-10",
+   "mandante": "Palestra Itália",
+   "placar": "3-2",
+   "visitante": "Britânia",
+   "code": "E44685FFBF93BB0233BE16BDDF7ABB10",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-09-11",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "5F2CA1AF95E836199ED519B4F51A5577",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-09-11",
+   "mandante": "Operário",
+   "placar": "4-0",
+   "visitante": "Bloco Morgenau",
+   "code": "92A8732C982ADD5C9751E62466A8FA5E",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-09-24",
+   "mandante": "Caramuru EC",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "code": "4B37D9ED95411AEA0AAA685074C4E438",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-09-25",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Palestra Itália",
+   "code": "29F1512AD0E30FB64BD285492D82F7E0",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-09-25",
+   "mandante": "Água Verde",
+   "placar": "1-1",
+   "visitante": "Britânia",
+   "code": "9E1C035C76EEDD06D6FEE0B532D40297",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-09-25",
+   "mandante": "CAMA",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "89F128FBC432EBDAEA90CBE4EF0BEF39",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-01",
+   "mandante": "Britânia",
+   "placar": "2-3",
+   "visitante": "Atlético",
+   "code": "5428F9B1786127E07EAAB96EE07598B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-02",
+   "mandante": "Água Verde",
+   "placar": "0-1",
+   "visitante": "CAMA",
+   "code": "93BF2CAD83C0467A51F0F54D6E78D7AA",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-02",
+   "mandante": "Guarani",
+   "placar": "9-2",
+   "visitante": "Bloco Morgenau",
+   "code": "7D2A761C802A120E9613BB6B8AB112AF",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-08",
+   "mandante": "Coritiba",
+   "placar": "4-1",
+   "visitante": "Caramuru EC",
+   "code": "BD79B85214C7E9C367582630CF86BE41",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-09",
+   "mandante": "Palestra Itália",
+   "placar": "1-2",
+   "visitante": "Guarani",
+   "code": "A2C903366BCCDDA268624033FB4358C4",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-09",
+   "mandante": "Operário",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "478984EDE38E6082A3006DC7563EE934",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-15",
+   "mandante": "Bloco Morgenau",
+   "placar": "2-6",
+   "visitante": "Ferroviário",
+   "code": "CA2AFA81C0B69CF42416785B1D56791F",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-16",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "Água Verde",
+   "code": "A5C881DB683AB2B9CE7B4675A15F4881",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-16",
+   "mandante": "Caramuru EC",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "F85CF079FBBE9D067F8929A561A3FDBD",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-16",
+   "mandante": "CAMA",
+   "placar": "1-0",
+   "visitante": "Britânia",
+   "code": "2960419C2447D6284E129E56C6CBE4CF",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-22",
+   "mandante": "Bloco Morgenau",
+   "placar": "4-1",
+   "visitante": "Britânia",
+   "code": "C28F66BFFEE088D350604E824464D693",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-23",
+   "mandante": "Guarani",
+   "placar": "1-0",
+   "visitante": "CAMA",
+   "code": "EED838EB8C4074497B5F6D88E57F2747",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-23",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Palestra Itália",
+   "code": "951A6C2F65920213B2BBE9D1801E96E3",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-29",
+   "mandante": "Ferroviário",
+   "placar": "5-1",
+   "visitante": "Palestra Itália",
+   "code": "01C3388558D2844DE539445395F8549F",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-30",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Caramuru EC",
+   "code": "847EAE7D794CB642ED2D00176B9FB5F2",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-10-30",
+   "mandante": "Operário",
+   "placar": "3-1",
+   "visitante": "Água Verde",
+   "code": "7838A644D43D5F03D6789A4D2660530A",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-05",
+   "mandante": "Água Verde",
+   "placar": "4-3",
+   "visitante": "Guarani",
+   "code": "5EFFD145C7C143B897EDACC26AD93361",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-06",
+   "mandante": "Caramuru EC",
+   "placar": "3-2",
+   "visitante": "Palestra Itália",
+   "code": "25339816FD05BED00CC1F64E0D3414C2",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-06",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Operário",
+   "code": "F762DF222A426DE4F7F01294D5F51865",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-12",
+   "mandante": "Bloco Morgenau",
+   "placar": "4-0",
+   "visitante": "Caramuru EC",
+   "code": "8DC41E3916FF630EFFBB7633EA6D79A1",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-13",
+   "mandante": "Guarani",
+   "placar": "5-0",
+   "visitante": "Atlético",
+   "code": "C225F85507CF2AF62B26508890732B8E",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-13",
+   "mandante": "Coritiba",
+   "placar": "7-3",
+   "visitante": "Palestra Itália",
+   "code": "F25B9FD35AEAA1C71A38E4493FECD20F",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-19",
+   "mandante": "Britânia",
+   "placar": "0-1",
+   "visitante": "Palestra Itália",
+   "code": "613A3AFD846C1F4BFD2887E97896B7F4",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-20",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "CAMA",
+   "code": "BF13B7D9169A99404FEA54F021D9750E",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-20",
+   "mandante": "Água Verde",
+   "placar": "2-2",
+   "visitante": "Caramuru EC",
+   "code": "B11AA4E09908D376F9C97AE568986F78",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-26",
+   "mandante": "Coritiba",
+   "placar": "5-1",
+   "visitante": "Britânia",
+   "code": "A000086B2340A24807259A3F9D877BA4",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-27",
+   "mandante": "Operário",
+   "placar": "2-4",
+   "visitante": "Ferroviário",
+   "code": "48306DE55917E9360F8CAE74D8DACC1E",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-11-27",
+   "mandante": "CAMA",
+   "placar": "10-1",
+   "visitante": "Palestra Itália",
+   "code": "55C51172BFB84E0C822D8B9509D7CE6A",
+   "nota": "[Cezar Frizio (3) 10, 35, 57, Taico 12, Nestor (2) 20, 61, Ocimar (2) 51, 81, Torres (2) 66, 73 | Carlito 02]"
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-03",
+   "mandante": "Palestra Itália",
+   "placar": "1-2",
+   "visitante": "Bloco Morgenau",
+   "code": "560594F5E7A5A3F4BFB462BC10D452D0",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-04",
+   "mandante": "Guarani",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "23E87412B9F83C6FCF51ED60362DF36C",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-04",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "code": "8F2CB73B90FA7E4401B382DDA03699CE",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-10",
+   "mandante": "Água Verde",
+   "placar": "3-0",
+   "visitante": "Bloco Morgenau",
+   "code": "FD8861883403AFC6B76F5D5FCCF0205C",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-11",
+   "mandante": "Britânia",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "4C3908E992950679CBF8F19FB363E5D1",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-11",
+   "mandante": "CAMA",
+   "placar": "6-0",
+   "visitante": "Caramuru EC",
+   "code": "AFCB00F84A14950F1850CDE041C622FD",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-18",
+   "mandante": "Guarani",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "code": "96E0EB0AF6214A8C18FB9B522D0FEF58",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-18",
+   "mandante": "Coritiba",
+   "placar": "5-0",
+   "visitante": "Bloco Morgenau",
+   "code": "FE9901406B9BACE26950020969058703",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-24",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "CAMA",
+   "code": "68F1044D74D9125DEA4D01C6AAD39D93",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-24",
+   "mandante": "Água Verde",
+   "placar": "4-2",
+   "visitante": "Atlético",
+   "code": "25FAACC041FF66DEF0EC635299806F72",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1955-12-24",
+   "mandante": "Bloco Morgenau",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "334C02DDAA0F4007E960A2B4FD5ED76C",
+   "nota": "[Helio 01]"
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-07",
+   "mandante": "Britânia",
+   "placar": "1-0",
+   "visitante": "Caramuru EC",
+   "code": "B3199E45DDD5C0F8A062D5136EF91FFA",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-08",
+   "mandante": "Operário",
+   "placar": "4-2",
+   "visitante": "CAMA",
+   "code": "E1753A3CB0F5E04099F692BF29D9B396",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-08",
+   "mandante": "Bloco Morgenau",
+   "placar": "3-2",
+   "visitante": "Atlético",
+   "code": "E7FA4C80CED00D968B64C10E0D08DDA5",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-14",
+   "mandante": "Água Verde",
+   "placar": "2-1",
+   "visitante": "Palestra Itália",
+   "code": "71EB844C46CCC0F440B73141B1CAAF11",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-15",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "code": "772B23B4B503776400AB6222C267BD14",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-15",
+   "mandante": "Guarani",
+   "placar": "1-1",
+   "visitante": "Caramuru EC",
+   "code": "93D58CD87276EA1E8CDA04608B09C51A",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-21",
+   "mandante": "Britânia",
+   "placar": "0-2",
+   "visitante": "Guarani",
+   "code": "114C76EE07135D700720737AF60000F5",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-22",
+   "mandante": "CAMA",
+   "placar": "7-2",
+   "visitante": "Bloco Morgenau",
+   "code": "3B7634A9228F2AB195FEBF5E019B5160",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-22",
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "Água Verde",
+   "code": "18B59376CC73D62745EA5340E3F5A4D4",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-28",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Britânia",
+   "code": "A9D32A2DF5DBA5CD3787B96E779652F6",
+   "nota": ""
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-29",
+   "mandante": "Operário",
+   "placar": "2-2",
+   "visitante": "Guarani",
+   "code": "236175AB79382D9F69426143CF34BCB2",
+   "nota": "[Gabriel 64, Joel 70 | Lelo 57, Zeca 68]"
+  },
+  {
+   "fase": "1º e 2º Turno",
+   "data": "1956-01-29",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Atlético",
+   "code": "B41429CD0E7E6A367AF01DDB1537EFA9",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão da 6ª Vaga",
+   "data": "1956-02-04",
+   "mandante": "Água Verde",
+   "placar": "2-4",
+   "visitante": "Ferroviário",
+   "code": "042BADC22D99FD0898FA8D82D8D90DD4",
+   "nota": ""
+  },
+  {
+   "fase": "Decisão da 6ª Vaga",
+   "data": "1956-02-11",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Água Verde",
+   "code": "1DB9058CBC72A2858E3AB1C70399D50F",
+   "nota": "[Djalma 88]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-02-18",
+   "mandante": "Guarani",
+   "placar": "4-2",
+   "visitante": "Atlético",
+   "code": "1C8B09426B9FB473DC8A888C47CA85D5",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-02-19",
+   "mandante": "Ferroviário",
+   "placar": "3-0",
+   "visitante": "Operário",
+   "code": "719EE0DAF8B55640AE1A924BC8826941",
+   "nota": "[Braguinha (3) 76, 78, 84]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-02-25",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "058B9B9586F93D0ECC32D5A007AE5D94",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-02-26",
+   "mandante": "Coritiba",
+   "placar": "3-2",
+   "visitante": "CAMA",
+   "code": "BB5EDDD5C37FFCB5F5123C5589702F9A",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-02-26",
+   "mandante": "Operário",
+   "placar": "1-2",
+   "visitante": "Guarani",
+   "code": "28A1BCC2180AD55F2614EF5DBD45FB4B",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-03-03",
+   "mandante": "Coritiba",
+   "placar": "6-3",
+   "visitante": "Operário",
+   "code": "79473E3EC82C9588E41BD144302DE192",
+   "nota": "[William (3) 30, 43, 60, Duilio (3) 55, 61, 80 | Amarelinho 49, Gabriel 75, Zeca 83]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-03-04",
+   "mandante": "CAMA",
+   "placar": "4-2",
+   "visitante": "Guarani",
+   "code": "8DDBB8C86731769DFBC27143FF99F2A4",
+   "nota": "[Taico (3) 15, 17, 35, Aoísio 81 | Odilon 43, Joel 87]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-03-10",
+   "mandante": "Coritiba",
+   "placar": "4-4",
+   "visitante": "Atlético",
+   "code": "65895E6D8AC3AADF9571F51286639A7C",
+   "nota": "[Ivo 36, Miltinho 48, Renatinho 71, William 84 | Afinho 10, Isabelino 15, Sanford 34, Boluca 38]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-03-11",
+   "mandante": "Ferroviário",
+   "placar": "4-1",
+   "visitante": "CAMA",
+   "code": "E8CD9391C717D6B42F96F0B7F50B55D7",
+   "nota": "[Isaac 03, Braguinha (3) 20, 47, 75 | Ocimar 16]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-03-17",
+   "mandante": "Operário",
+   "placar": "4-1",
+   "visitante": "Atlético",
+   "code": "DA0C60A8C3FCC03347C7FE5BCAFB2A0F",
+   "nota": "[Gabriel 15, Helio 30, Ico 50, Amarelinho 51 | Belfare 84]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-03-18",
+   "mandante": "Guarani",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "code": "7EDA8AF08A3018E34DFC0C00EC33D956",
+   "nota": "[Maurilio 02]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-03-24",
+   "mandante": "Atlético",
+   "placar": "6-1",
+   "visitante": "CAMA",
+   "code": "D6AB1960A60F9DF921797996A89CC4A0",
+   "nota": "[Sanford (2) 06, 19, Afinho (3) 16, 22, 25, Isabelino 77 | Taico 61]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-03-25",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "code": "AF5C52FC36A6C4F4472DA3B9569ACBE2",
+   "nota": "[Duilio]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-03-31",
+   "mandante": "Coritiba",
+   "placar": "0-3",
+   "visitante": "Guarani",
+   "code": "A3836233D484DB58F91E2E708D67852E",
+   "nota": "[Ozires, Nivaldinho, Odilon] [ Ferroviário conquistou a fase ou turno]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1956-04-01",
+   "mandante": "CAMA",
+   "placar": "4-0",
+   "visitante": "Operário",
+   "code": "0C8CFBDA7F3C74256321C078EE43FB89",
+   "nota": "[Jutz 23, Taico (2) 33, 41, Nelson 68]"
+  },
+  {
+   "fase": "Final",
+   "data": "1956-04-08",
+   "mandante": "Ferroviário",
+   "placar": "2-2",
+   "visitante": "CAMA",
+   "code": "F3172DB30DD7525E02932811BFBE6A54",
+   "nota": "[China, Djalma | Cezar Frizio (2)]"
+  },
+  {
+   "fase": "Final",
+   "data": "1956-04-15",
+   "mandante": "CAMA",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "code": "6FEC434DB4F941ABD7A3B3AC149A648A",
+   "nota": "[Nelson (3) 20, 22, 60 | Arion 73]"
+  },
+  {
+   "fase": "Final",
+   "data": "1956-04-22",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "CAMA",
+   "code": "18C4273B50992771F25F0B20A4161B77",
+   "nota": "[Nelson 42]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=43672BF8AC8E9589BC31F10BAD2D9760&lang=pt-br",
+ "temporada_fn": "1955",
+ "campeao_fn": "CAMA",
+ "vice_fn": "Ferroviário",
+ "campeao": "CAMA"
+}

@@ -1,0 +1,1743 @@
+{
+ "jogos_registrados": "192",
+ "jogos_com_resultado": "192",
+ "gols": "506",
+ "completude": "55.06",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-04",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "D9611EF957BAEC59958129D59AF91114",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-04",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Francisco Beltrão",
+   "code": "E1997B8BB3392F3C67A52D3B76E74E4E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-04",
+   "mandante": "Batel",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "F989031A6ADF05F8F24853224C129FC4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-04",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "438B9BFBF71E23AE6E6EF97D074FF770",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-04",
+   "mandante": "Ponta Grossa",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá",
+   "code": "FA38F193FFD043779B58670A984E8191",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-04",
+   "mandante": "Maringá FC",
+   "placar": "0-2",
+   "visitante": "Paranavaí",
+   "code": "4217D451CC6AE1449A07A893378D7FCA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-04",
+   "mandante": "Cascavel EC",
+   "placar": "5-0",
+   "visitante": "Coronel Vivida EC",
+   "code": "A82E4DDE5BD39AD64E96B70C89333FF6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-04",
+   "mandante": "AA Arapongas",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "0307406670A780178EE5B32A4428B41D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-07",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "ED765618AAFAE42DF9615F646EF2D2B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-07",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "6CD4B77942C9D911963EFD821CACBA6F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-07",
+   "mandante": "Atlético",
+   "placar": "6-1",
+   "visitante": "Toledo EC",
+   "code": "85A17308ADAB22954A79363C95880F95",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-07",
+   "mandante": "União Bandeirante",
+   "placar": "1-2",
+   "visitante": "Batel",
+   "code": "C75B8BC5E6C3D94AB1E872F61BE11BDA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-07",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Ponta Grossa",
+   "code": "A160FC1AC6D29CFC23E2E9C6E69C2F44",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-07",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "C93462B50DFD92A313CCE64EE5587A61",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-07",
+   "mandante": "Apucarana AC",
+   "placar": "2-1",
+   "visitante": "Jandaia",
+   "code": "37A2DF01B10426E1A2D2C70202964B1A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-07",
+   "mandante": "Coronel Vivida EC",
+   "placar": "2-1",
+   "visitante": "AA Arapongas",
+   "code": "89A144A2D12A64786125CA87D1F75986",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "5C07940073ECC8FCEAAF9B1BAAEF16A4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "5AC02ED2A3CFAA0BBADE323BF6C1F8B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Coritiba",
+   "code": "4EAE8F73A53A977F11381FF2AF238D14",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Toledo EC",
+   "placar": "0-2",
+   "visitante": "União Bandeirante",
+   "code": "8A8E62982013E1ADD54D675401B0FF48",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Maringá FC",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "BFD39F168CA971CD0CC1FB8792DBE261",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Ponta Grossa",
+   "code": "5AE5F578B069406D9AF1897315F2EF90",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Jandaia",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "2D50C689B6C2DC6C78D62B9C78F7C85A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-11",
+   "mandante": "Coronel Vivida EC",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "DFF4E489E8446D8C841BDCF19A6B6939",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-0",
+   "visitante": "Matsubara",
+   "code": "88710CADE06F8AD83A70ED4DEC819BED",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Paraná",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "A8B1110712A00A6B98D6E51E908193B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Batel",
+   "placar": "0-1",
+   "visitante": "Toledo EC",
+   "code": "E6EE32FCB8DF21A8651A019B56A83331",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "7DD48A31DBBD9A725B842E7D18780B74",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Maringá FC",
+   "placar": "3-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "5F9BCA10E7252FA884B2B28B003B2206",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Paranavaí",
+   "placar": "3-2",
+   "visitante": "Grêmio Maringá",
+   "code": "05694C970AD845419BC4D606D11C59B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Cascavel EC",
+   "placar": "3-1",
+   "visitante": "AA Arapongas",
+   "code": "F83DDB69263B94B091A498FFB260A650",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-14",
+   "mandante": "Jandaia",
+   "placar": "2-1",
+   "visitante": "Coronel Vivida EC",
+   "code": "0251FF8C84606E8362E3AB946DF1E5AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-24",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Batel",
+   "code": "343D464F9F224397C85660290FBF1F34",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-24",
+   "mandante": "Ponta Grossa",
+   "placar": "1-1",
+   "visitante": "Maringá FC",
+   "code": "786A35E40C15F5C2BDD3E0911126EDBD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Francisco Beltrão",
+   "code": "904BCC33A32FA0899B259763E0BFF8B3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "Paraná",
+   "code": "17246B0BC34A64B3BAEEC048CA465CD5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "União Bandeirante",
+   "code": "C301811F5A2D80D64E67C583819AAC2E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-4",
+   "visitante": "Paranavaí",
+   "code": "0E82D89A3A4E878CAEFB3CE4415AE0C7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "3D2BC1FC2BCFFF00B114A57B34811651",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1996-02-25",
+   "mandante": "AA Arapongas",
+   "placar": "1-1",
+   "visitante": "Jandaia",
+   "code": "3B463B7561A47FAD025A069EECE23429",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Decisão Grupos A/B",
+   "data": "1996-03-03",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "BA7CDF7331E06A88A265D528B32A14AB",
+   "nota": "[Atlético ganhou 2 pontos para a 2ª Fase]"
+  },
+  {
+   "fase": "1º Turno - Decisão Grupos C/D",
+   "data": "1996-03-03",
+   "mandante": "Paranavaí",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "25997FE879C583CB8B00EB407920A36A",
+   "nota": "[Paranavaí ganhou 2 pontos para a 2ª Fase]"
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-03",
+   "mandante": "Coritiba",
+   "placar": "8-0",
+   "visitante": "Rio Branco",
+   "code": "06FC3378295EF2EC79FB0026CE6F551C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-03",
+   "mandante": "União Bandeirante",
+   "placar": "3-3",
+   "visitante": "Matsubara",
+   "code": "FA02291D38448E045426E6AF4B05B000",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-03",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "7105F45F6046075DA4EC2310869D61B0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-03",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-2",
+   "visitante": "Apucarana AC",
+   "code": "7AC027A47B948F4E811966118C91433C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-03",
+   "mandante": "AA Arapongas",
+   "placar": "0-3",
+   "visitante": "Maringá FC",
+   "code": "B7A3F98D672302DBAA655274354B36BE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-03",
+   "mandante": "Ponta Grossa",
+   "placar": "4-2",
+   "visitante": "Coronel Vivida EC",
+   "code": "094009AE9360FB26C31C65D883FF8ED1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-06",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "65DB38A12BB9FEAF38A6BBDF3270CDF3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-09",
+   "mandante": "Rio Branco",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "D32B3E1E1C0CEEE60B1E1585DD977C61",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-10",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "A0C88B0618E526DAF6D83E5F07D697C8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-10",
+   "mandante": "Toledo EC",
+   "placar": "1-3",
+   "visitante": "Londrina",
+   "code": "1966A731A89AD3AF804F5E4CE53794F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-10",
+   "mandante": "Francisco Beltrão",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "71261CB5A3130F5997B559BA7F7EA076",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-10",
+   "mandante": "Coronel Vivida EC",
+   "placar": "1-2",
+   "visitante": "Grêmio Maringá",
+   "code": "28F40233DBF8D8C1E8A486573A3C8767",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-10",
+   "mandante": "Maringá FC",
+   "placar": "1-1",
+   "visitante": "Jandaia",
+   "code": "5B7B43659F0D179B6AC2CC48ABA176EE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-10",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "5CFBA80099A21A042B8688BE7E0F462D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-10",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "3-2",
+   "visitante": "AA Arapongas",
+   "code": "B499417B077FD80AD72494B6469EAF57",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-10",
+   "mandante": "Cascavel EC",
+   "placar": "3-2",
+   "visitante": "Ponta Grossa",
+   "code": "B3EB9E1B02D1FEC5647D1F2A86CE915D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-11",
+   "mandante": "Matsubara",
+   "placar": "4-2",
+   "visitante": "Batel",
+   "code": "F8287E4F9B275920D332EAB8E41B9158",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-13",
+   "mandante": "Paraná",
+   "placar": "6-1",
+   "visitante": "Toledo EC",
+   "code": "802BE6D1CC0646268D81475A66F42C4F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-13",
+   "mandante": "Paranavaí",
+   "placar": "0-1",
+   "visitante": "Jandaia",
+   "code": "612181FAB6358E9899DDD880843E261A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-17",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Paraná",
+   "code": "CFCB5EFBFCAE2C263B695896AA7B5617",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-17",
+   "mandante": "Batel",
+   "placar": "3-0",
+   "visitante": "Rio Branco",
+   "code": "FE1DACEA54DC1398F6984E0B6599C331",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-17",
+   "mandante": "Francisco Beltrão",
+   "placar": "3-2",
+   "visitante": "Toledo EC",
+   "code": "BA44C6D2C80FF5227AE1D13ECA6C8DB1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-17",
+   "mandante": "Paranavaí",
+   "placar": "1-2",
+   "visitante": "AA Arapongas",
+   "code": "98EBA02A47629F1F17B5504EC1FD9CF3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-17",
+   "mandante": "Jandaia",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "01F0786DA307B6696687BBF59DB25033",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-17",
+   "mandante": "Coronel Vivida EC",
+   "placar": "2-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "9AC4D009E3B4E3EFC98273B770622459",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-17",
+   "mandante": "Ponta Grossa",
+   "placar": "1-2",
+   "visitante": "Apucarana AC",
+   "code": "D697D6264E4ACA63845B5228E48D0D4C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-17",
+   "mandante": "Maringá FC",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "C3811EC15318F1E0DA830C262C4454F8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-18",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "915F8E7D716FE8FB439E48588B4BA9D2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-20",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Francisco Beltrão",
+   "code": "D2A47618C3B775DE081F60AE823E2CC6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-20",
+   "mandante": "Matsubara",
+   "placar": "3-4",
+   "visitante": "Coritiba",
+   "code": "7E256F679509EC5AE5C19D3C60FC3419",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-23",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Matsubara",
+   "code": "4EC87B17EA732C020CF8F9B068AB175D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "3697A783F7BB95D872C602FDE6076AEC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Paraná",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "4040AC8D4CDA8F3B4572F68C338ED841",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Toledo EC",
+   "code": "AC58E1FB3E90A7AB33CFEAE43F9F058C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-0",
+   "visitante": "Batel",
+   "code": "DEC3D7E7DF8E82EB425B673FDBC41A07",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Coronel Vivida EC",
+   "placar": "0-4",
+   "visitante": "Paranavaí",
+   "code": "BDE6A20BDF6574B348F5DFC7AA531F38",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Maringá FC",
+   "code": "AA7EBB9B91FDE34B56AFC325B5F4E29F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "AA Arapongas",
+   "placar": "0-2",
+   "visitante": "Ponta Grossa",
+   "code": "27D381D785738247743AE41B199EA19F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Jandaia",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "6897B80FFF46346C65CABCEAEAC000E5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-24",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "7BD021F68C22F01DB5D687296A60F1CF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Batel",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "C61C6328DE0B1A8D9B2ED940526439EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "6BE5810BF6FB9A1225EE815D352F6F7B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Francisco Beltrão",
+   "code": "A498C76A22EFB85D90B0AD54BD6DB22B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "DD296AD1ACEAF7B288217D0B0A16068A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Toledo EC",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "43D8972354DCAFB1773E34A6AA43E325",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "3A1AEB205AEB7F869A29933DEAF9D9CC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-3",
+   "visitante": "Apucarana AC",
+   "code": "7F6D435237C161697D43452332E62FEE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "AA Arapongas",
+   "code": "5932340A03B007B441AD0B020CA196D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Ponta Grossa",
+   "placar": "2-1",
+   "visitante": "Jandaia",
+   "code": "63A367087145242CE08DE97924BF3127",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1996-03-31",
+   "mandante": "Maringá FC",
+   "placar": "3-0",
+   "visitante": "Coronel Vivida EC",
+   "code": "259E14B707F021057D9450C050F8D94E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Decisão Grupos A/B",
+   "data": "1996-04-07",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "1CD89714D0E8244088D68BC075FAD7E2",
+   "nota": "[Atlético ganhou 2 pontos para a 2ª Fase]"
+  },
+  {
+   "fase": "2º Turno - Decisão Grupos C/D",
+   "data": "1996-04-07",
+   "mandante": "Maringá FC",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "2C592F211F7D1A9FFFD78E95192061B0",
+   "nota": "[Maringá FC ganhou 2 pontos para a 2ª Fase]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-07",
+   "mandante": "Jandaia",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "FDCDE6B9C9A7D55516C0E8DF599416CF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-07",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "20CE11663EFC6B4DCE582C985A93E7D7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-07",
+   "mandante": "Batel",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "7A381F3A457F222681BB607AE6C5C36E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-10",
+   "mandante": "Atlético",
+   "placar": "5-1",
+   "visitante": "Londrina",
+   "code": "B9EF909F94839EA5F20458DE5C097C7B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-10",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "0536CD29112A17FFD0CBEAF6C0EE7B50",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-10",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "5729C6DA9E1ABAE5351F39898191961E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-10",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "45401037BFE5C3C0D8ED771E676E9A9D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-10",
+   "mandante": "Maringá FC",
+   "placar": "2-2",
+   "visitante": "Matsubara",
+   "code": "02227A7AA20894DF4D4418BC6F9A4FCA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-10",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Francisco Beltrão",
+   "code": "37C84D9649221A32CFCB522BF638F2A1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-10",
+   "mandante": "Jandaia",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "4DF62633117699E0B6CAD0052CA9100A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Atlético",
+   "code": "D9DD2D87B54E566DD4B208E0B2DAA62E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "F4467B953D1751067B0CB3DCDA8F45E6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Jandaia",
+   "code": "CCACD127CCA133617F83086FB7009A45",
+   "nota": "[Iran ?p, Hermínio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Londrina",
+   "placar": "3-0",
+   "visitante": "Ponta Grossa",
+   "code": "5B37DD2934DA9FEC719A15FBCEDD3E4D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Paraná",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "F3351D4C713CBA93ADC1AD673E6467D5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Francisco Beltrão",
+   "code": "C7DD25B3247BD4B1F5AFB60CA636CE15",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Matsubara",
+   "placar": "3-3",
+   "visitante": "Batel",
+   "code": "36E6DC37034431335BE3B46601E85265",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-14",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Maringá FC",
+   "code": "16CE7CEB06F4688F0796366C8417F3A0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-17",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Ponta Grossa",
+   "code": "521C2D50722584FCC8CF648EE4EB8D70",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-17",
+   "mandante": "Paranavaí",
+   "placar": "3-2",
+   "visitante": "Maringá FC",
+   "code": "341931A68527F60C91FA2777B6D65995",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-21",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "752D41B8EE7709D8FFAAE4F08046C0A6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-21",
+   "mandante": "Coritiba",
+   "placar": "5-2",
+   "visitante": "Jandaia",
+   "code": "46B0EA33A7DCE073200358039FE596C2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-21",
+   "mandante": "Ponta Grossa",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "B97FED1FE2D76433CD6344212B9B2DFE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-21",
+   "mandante": "Maringá FC",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "47E5748715C10161DAFD52BDB525143E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-21",
+   "mandante": "Batel",
+   "placar": "0-0",
+   "visitante": "Paranavaí",
+   "code": "24BC1195D2863597F2A3054CA5A6A331",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-21",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "731020E32D581254F74D81ECED761743",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-22",
+   "mandante": "Londrina",
+   "placar": "1-2",
+   "visitante": "Apucarana AC",
+   "code": "2D8A72495429E7C8972B69F582859BD3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-24",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "C2F1082CA098A5964112EBE5DE413099",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-25",
+   "mandante": "Ponta Grossa",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "2E2B2CF8DA4B1588DF6E47FDD9EF341F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-28",
+   "mandante": "Rio Branco",
+   "placar": "3-3",
+   "visitante": "Atlético",
+   "code": "EA06E9F2B697B7FF66355703E29A60E7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-28",
+   "mandante": "Coritiba",
+   "placar": "5-3",
+   "visitante": "Apucarana AC",
+   "code": "502436C9AE63FC6411F6B30426D20BAE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-28",
+   "mandante": "Ponta Grossa",
+   "placar": "3-0",
+   "visitante": "Jandaia",
+   "code": "6ABCCA1A22FD56D7F99F05F6F3CB45DC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-28",
+   "mandante": "Francisco Beltrão",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "39AC5E6053F18BAA0ABF8A66708A835C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-28",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "B4667C511D6B6EC7C0192639D17C6FAE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-04-30",
+   "mandante": "Batel",
+   "placar": "1-3",
+   "visitante": "União Bandeirante",
+   "code": "37F436ED23D3DF7BB52A86DA394814DD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Apucarana AC",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "B9B88947E2153129980F0FB0FF210A8F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "537A1B8996FC9F1C18B7257E05C7F3E9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Grêmio Maringá",
+   "code": "B4174725CF7C9057AF9D241A04517A0F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-1",
+   "visitante": "Maringá FC",
+   "code": "1CA1075FBFC6582AA835C474A049101D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-01",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "59F6552C02DCD45152DCEAEEF3BA3AC7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-04",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "6A3CCA4148E7243316EBD2052CB3E3C1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-04",
+   "mandante": "Paraná",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "81811B613BABC6B0B2B5A4A2B9892E98",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Ponta Grossa",
+   "code": "48B9FFAD54897A250D67811693440CC2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Jandaia",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "CF2F95B3307EA6F3E297AF099547229A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Francisco Beltrão",
+   "placar": "3-0",
+   "visitante": "Batel",
+   "code": "2E0B7FDA88CDE1FA37BC6689187C5F29",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Cascavel EC",
+   "placar": "3-1",
+   "visitante": "Matsubara",
+   "code": "B673C715FB8A27BEC65F110A4C85109D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-05",
+   "mandante": "Maringá FC",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "644E2AB4EF1F27A57479FB05BE5B36C6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-06",
+   "mandante": "Londrina",
+   "placar": "0-3",
+   "visitante": "Coritiba",
+   "code": "C19158EBAB5051C5091165670284E318",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-11",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Jandaia",
+   "code": "8FFB86D881BD0394E5B8978E2844809C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-11",
+   "mandante": "Ponta Grossa",
+   "placar": "2-1",
+   "visitante": "Apucarana AC",
+   "code": "8B06D37BF30232C54246FBAA460DD9A2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-11",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "573038FA054A8BB1A3FF06780D48A50A",
+   "nota": "[Coritiba ganhou 2 pontos para a 3ª Fase]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-11",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "C460A58F5F5681F52EE85E5E1696865C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-11",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Francisco Beltrão",
+   "code": "57C96016E6614B688CC1E9F05FAA070A",
+   "nota": "[União Bandeirante ganhou 2 pontos para a 3ª Fase]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-11",
+   "mandante": "Maringá FC",
+   "placar": "4-1",
+   "visitante": "Batel",
+   "code": "08A16B70C89038572D0A0AE7E560D794",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-11",
+   "mandante": "Cascavel EC",
+   "placar": "0-2",
+   "visitante": "Paraná",
+   "code": "F929A633556E5B34A996FA14A3C0C6A7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1996-05-11",
+   "mandante": "Paranavaí",
+   "placar": "2-2",
+   "visitante": "Matsubara",
+   "code": "5D6CB9027100BC4AF77AFB5B9F4A8824",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-18",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "C1DD0431949AB2D6FE7F2450F7DA5C9B",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-19",
+   "mandante": "Atlético",
+   "placar": "5-1",
+   "visitante": "Maringá FC",
+   "code": "5C21A66268F01A194FDDCE582BB2AD48",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-19",
+   "mandante": "Rio Branco",
+   "placar": "2-2",
+   "visitante": "Ponta Grossa",
+   "code": "9F206D41F5A451CD24F2076E73CA1FBB",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-19",
+   "mandante": "Paranavaí",
+   "placar": "1-3",
+   "visitante": "Paraná",
+   "code": "6B85D0A5D604E30412A5B0D13C8611DC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-23",
+   "mandante": "Ponta Grossa",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "63BFEFDF8B060D67EF35A256542DD77B",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-23",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "4ADFA322AFA87B88B5053FFA722CCE42",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-23",
+   "mandante": "Maringá FC",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "6AB2DC9193AE7CB4A8DA7FADB8214FBA",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-23",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "7BB0FD8FC32CBBD7B20CD3B6F22A3501",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-26",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "FE61EB9A797FA72423495D9E0AE6ADD7",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-26",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "Maringá FC",
+   "code": "BB998FA5EE61BE91AF0C3411C38A071F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-26",
+   "mandante": "Ponta Grossa",
+   "placar": "0-0",
+   "visitante": "Paranavaí",
+   "code": "A219FA9FFB9C20E62AAE820103CDBDF2",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-05-26",
+   "mandante": "União Bandeirante",
+   "placar": "1-3",
+   "visitante": "Paraná",
+   "code": "74FB140ADF538E4D7124EF6EE2D18A66",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-01",
+   "mandante": "Coritiba",
+   "placar": "4-1",
+   "visitante": "Rio Branco",
+   "code": "2D1F57B20E00A045CE2A86328101A43D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-02",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "E1CA07570E909462F83842075C25BE09",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-02",
+   "mandante": "Maringá FC",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "611C706012AE6EE1EBC2E83A68C0BB2D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-02",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Ponta Grossa",
+   "code": "9CBAAE0777FAC0A4C09839D3C5B3C376",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-06",
+   "mandante": "Maringá FC",
+   "placar": "0-1",
+   "visitante": "Ponta Grossa",
+   "code": "DF74F83354CE11B5233362184B5491A2",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "15546D98380534C21D164DF27774E78D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Paranavaí",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "5C17B926A3A92BECC743AD3C5B9881CD",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-09",
+   "mandante": "Rio Branco",
+   "placar": "2-2",
+   "visitante": "União Bandeirante",
+   "code": "E80A1EC9023B31142B1AFD4C0F3E8439",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-12",
+   "mandante": "Ponta Grossa",
+   "placar": "1-2",
+   "visitante": "Paraná",
+   "code": "F2311B13E51265062019C6E53D5BCDF3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-12",
+   "mandante": "Maringá FC",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "17EBB47A7D58588F799B278CF3D2CD51",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-12",
+   "mandante": "Atlético",
+   "placar": "4-3",
+   "visitante": "União Bandeirante",
+   "code": "F14FA17ACD0696963A7AC5210BED8DEA",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-12",
+   "mandante": "Paranavaí",
+   "placar": "2-2",
+   "visitante": "Rio Branco",
+   "code": "2BDECD8C8656818D12A632FF1E9BDF4C",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-15",
+   "mandante": "Paraná",
+   "placar": "4-0",
+   "visitante": "Maringá FC",
+   "code": "AB77B5C3278822B303379AC4EA180662",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-15",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "BFC5E999A2FEA77F8ADE67E59AA11DDD",
+   "nota": "[Atlético ganhou 1 ponto para a Fase Final]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-16",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Ponta Grossa",
+   "code": "0BA35067CDD0E29265C634825D53AF35",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1996-06-16",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Paranavaí",
+   "code": "DF11DB608535FDDCF3D031042D50737C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1996-06-22",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "09CD9780C8B416AD30EB26D8AEF9D1E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1996-06-23",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Paraná",
+   "code": "E7120610A018E0F43D8A4CED9D4E7D89",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1996-06-30",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "B404496B9BD5F8DB58C65D04D2ECF802",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1996-06-30",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "8819770B82B974766A018E754AFFDBA1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1996-07-07",
+   "mandante": "Paraná",
+   "placar": "4-1",
+   "visitante": "União Bandeirante",
+   "code": "009E6785D274898709740BC455A09225",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1996-07-07",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "5B2E223C99D38616C76D7394596093B7",
+   "nota": "[Coritiba é finalista]"
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1996-07-13",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "D9556F32522D0145DD3F4E1904649608",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1996-07-14",
+   "mandante": "Paraná",
+   "placar": "3-0",
+   "visitante": "Coritiba",
+   "code": "6E0E21BFCFE4F0C1FA0E1D7E789CA771",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1996-07-17",
+   "mandante": "Paraná",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "38555E3B3E936A3090CB6E861357D866",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1996-07-18",
+   "mandante": "Coritiba",
+   "placar": "4-1",
+   "visitante": "União Bandeirante",
+   "code": "C4B5AA4C62E4DAA886F710BC6394A3C2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1996-07-21",
+   "mandante": "Paraná",
+   "placar": "3-0",
+   "visitante": "União Bandeirante",
+   "code": "68119D1CA5ECD3C70756419C8C01638E",
+   "nota": "[Paraná é finalista]"
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1996-07-21",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "A12A41111804795C1D5112E64955F12F",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1996-07-24",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Coritiba",
+   "code": "367F7685F93734E3176A48D6D279A3BE",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1996-07-28",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "A6B09ACD2C8EC6C875F3F6B36E136A02",
+   "nota": "[Paraná campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=952515FE9AE3DB6A1ED511ACD2649B5E&lang=pt-br",
+ "temporada_fn": "1996",
+ "campeao_fn": "Paraná",
+ "vice_fn": "Coritiba",
+ "campeao": "Paraná"
+}

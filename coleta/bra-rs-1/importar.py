@@ -29,6 +29,7 @@ import clubes_rs1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_rs1  # noqa: E402
 import datas_corrigidas  # noqa: E402
+import futebol_nacional  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from rsssf_rs1 import rsssf  # noqa: E402
@@ -1338,6 +1339,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
     # Futebol Nacional (BRARJ1-007)
     datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+    # o que ainda ficou sem data (a RSSSF não data e o ogol não tem): a data do Futebol Nacional, pelos clubes e pelo
+    # placar; depois do csv, que tem a fonte de cada jogo (BRARS1-005)
+    futebol_nacional.datas_que_faltam(PASTA_DADOS, str(ano), partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
     partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]), entre_fases=True)

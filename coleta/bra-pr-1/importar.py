@@ -29,6 +29,7 @@ import clubes_pr1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_pr1  # noqa: E402
 import datas_corrigidas  # noqa: E402
+import futebol_nacional  # noqa: E402
 import placares_corrigidos  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
@@ -271,6 +272,12 @@ OGOL_IGNORAR: dict[str, str] = {}
 RSSSF_FORA: dict[tuple[str, str], str] = {}
 # jogos da RSSSF anulados: (ano, mandante, visitante, gols, gols) como na página -> motivo
 JOGOS_ANULADOS: dict[tuple, str] = {}
+# edições cuja página volta a maio depois de janeiro-março do ano seguinte: os jogos de maio em diante do ano seguinte são
+# do ano da edição (montar_edicao; BRAPR1-004)
+ANO_SEGUINTE_ERRADO: dict[int, str] = {   # 1960: jogo a jogo no datas_corrigidas.csv
+    1964: "Zona Norte Novo, que a página começa em 17/mai/1964, depois das zonas que vão até mar/1965",
+    1965: "Zona Sul, que a página traz depois do \"[Jan 01 66]\" da Zona Norte",
+}
 
 
 def mapear_nomes(ano: int, rs: list, og: list[dict], log: list[str]) -> dict:
@@ -1335,6 +1342,16 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
             log.append(f"{ano}: AVISO a página dá o mesmo nome aos dois clubes e o ogol não resolve: {nome(p.mandante)} "
                        f"{p.gm}-{p.gv} ({p.data})")
     partidas = [p for p in partidas if p.gm is not None or p.especial]
+    # a página volta a maio depois de passar por janeiro-março do ano seguinte (1965: a Zona Sul vem depois do "[Jan 01 66]"
+    # da Zona Norte; 1964: a Zona Norte Novo começa em 17/mai/1964), e a leitura segue no ano seguinte: maio em diante do
+    # ano seguinte é o ano da edição (BRAPR1-004)
+    a4 = int(str(ano)[:4])   # a temporada vem como texto ("1965")
+    if a4 in ANO_SEGUINTE_ERRADO:
+        n = 0
+        for p in partidas:
+            if p.data and p.data >= f"{a4 + 1}-05-01":
+                p.data, n = f"{a4}{p.data[4:]}", n + 1
+        log.append(f"{ano}: {n} jogos de maio em diante com o ano seguinte voltam a {a4} ({ANO_SEGUINTE_ERRADO[a4]})")
     tabs = tabelas_por_clube(tabelas, mapa, rs_usado)
     if int(str(ano)[:4]) in rsssf_pr1.ANOS_A_PARTE:   # jogos do torneio à parte, para tirar do ogol
         tj = rsssf_pr1.trofeu(str(ano))
@@ -1372,6 +1389,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
     # Futebol Nacional (BRARJ1-007)
     datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+    # o que ainda ficou sem data (a RSSSF não data e o ogol não tem): a data do Futebol Nacional, pelos clubes e pelo
+    # placar; depois do csv, que tem a fonte de cada jogo (BRAPR1-005)
+    futebol_nacional.datas_que_faltam(PASTA_DADOS, str(ano), partidas, nome, log)
     # placares por jogo com a fonte (data/coleta/<slug>/placares_corrigidos.csv): 1966, a lista de jogos da página não fecha a
     # tabela da página e os placares do Futebol Nacional fecham (BRAPR1-007)
     placares_corrigidos.aplicar(PASTA_DADOS, ano, partidas, nome, log)

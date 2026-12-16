@@ -1,0 +1,116 @@
+{
+ "jogos_registrados": "13",
+ "jogos_com_resultado": "11",
+ "gols": "53",
+ "completude": "54.65",
+ "campeao": "América",
+ "artilheiro": "Zabot (América) 8 gols",
+ "observacoes": "A patir deste ano, os números nas camisas passaram a ser obrigatórios, de acordo com a CBD. Pesquisa: Lisandro Pavan Fontes: Site do \"Paula Ramos Esporte Clube\"; Livro \"História do Futebol Catarinense\" de César do Canto Machado, Livro \"Show de Bola - A História do Futebol em Joinville e Santa Catarina\" de Edson dos Santos",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1949-01-09",
+   "mandante": "América",
+   "placar": "2-3",
+   "visitante": "Paula Ramos",
+   "nota": "[Cancelado] [O jogador Gonzaga do América atuou de forma irregular e a FCD anulou esse jogo. Uma nova partida foi disputada]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1949-01-16",
+   "mandante": "América",
+   "placar": "8-2",
+   "visitante": "Ipiranga(C)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1949-01-23",
+   "mandante": "Palmeiras",
+   "placar": "2-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Palmeiras",
+   "placar": "2-2",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Ipiranga(C)",
+   "placar": "3-1",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1949-01-30",
+   "mandante": "Paula Ramos",
+   "placar": "1-2",
+   "visitante": "América",
+   "nota": "[Cancelado] [O jogador Gonzaga do América atuou de forma irregular e a FCD anulou esse jogo. Uma nova partida foi disputada]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1949-02-06",
+   "mandante": "Ipiranga(C)",
+   "placar": "3-4",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Paula Ramos",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1949-02-13",
+   "mandante": "Paula Ramos",
+   "placar": "3-1",
+   "visitante": "Ipiranga(C)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1949-02-13",
+   "mandante": "América",
+   "placar": "3-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "América",
+   "placar": "3-5",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Paula Ramos",
+   "placar": "1-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1949-04-25",
+   "mandante": "Paula Ramos",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": "[Pro 0-0] [Pen 3-4] [A prorrogação e os pênaltis foram disputados no dia seguinte por falta de iluminação] [Jogo concluído em 26/04/1949]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=88F7AF85F98E961B40DC919008B130C2&lang=pt-br"
+}

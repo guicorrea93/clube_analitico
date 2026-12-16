@@ -31,6 +31,14 @@ _SEM_PAGINA = "a RSSSF Brasil não tem a página e o ogol não tem os jogos"
 FUTEBOL_NACIONAL: dict[str, str] = {
     **{str(a): _SEM_PAGINA for a in (*range(1922, 1936), 1961, 1962, 1963, 1969, 1970)},
     "1991": "a página da RSSSF tem só 1 jogo",
+    # abaixo do critério de 90% da coleta (BRABA1-004, D-60): a RSSSF e o ogol juntos têm 7 dos 34 jogos (1954) e 99 dos
+    # 140 (1996)
+    "1954": "a página da RSSSF tem 7 dos 34 jogos (o Futebol Nacional tem todos)",
+    "1996": "a RSSSF e o ogol têm 99 dos 140 jogos (o Futebol Nacional tem todos)",
+    # RC5-016: 1987 e 1990 abaixo de 90% (1990 com a fase final de datas e placares trocados). 1917 fica: os 4 jogos a
+    # mais do Futebol Nacional não têm placar, e os 26 com placar são os do pacote
+    "1987": "a RSSSF e o ogol têm 139 dos 158 jogos, 47 sem data (o Futebol Nacional tem todos)",
+    "1990": "a RSSSF e o ogol têm 59 dos 69 jogos, 15 sem data, e a fase final com datas e placares trocados",
 }
 # título da fase na página do Futebol Nacional -> nome da fase, por temporada (a leitura geral basta aqui)
 FASES_FN: dict[str, dict[str, str]] = {}

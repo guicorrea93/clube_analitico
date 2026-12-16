@@ -1,0 +1,789 @@
+{
+ "jogos_registrados": "86",
+ "jogos_com_resultado": "86",
+ "gols": "299",
+ "completude": "65.03",
+ "artilheiro": null,
+ "observacoes": "Último campeonato disputado por regiões. Em 1961, surge a divisão especial. Representantes: Zona da Fronteira: 14 de Julho(SL), Bagé Obs: 14 de Julho qualificado para a Fase Final Zona Metropolitana: Grêmio Obs: Grêmio qualificado para a Fase Final Zona do Litoral: Pelotas Obs: Pelotas qualificado para a Fase Final Zona da Serra: Nacional(CA) Obs: Nacional(CA) qualificado para a Fase Final Pesquisa: Santiago Reis da Cruz, João Lopes (SumulasTchê)",
+ "jogos": [
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "14 de Julho",
+   "placar": "2-1",
+   "visitante": "Bagé",
+   "code": "BB85D8DBEEEE4C3C8EECBEDBBDE27DEE",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Bagé",
+   "placar": "3-1",
+   "visitante": "14 de Julho",
+   "code": "A6F61478A50E9ED22F2977F9527D56F9",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Desempate",
+   "data": null,
+   "mandante": "14 de Julho",
+   "placar": "4-1",
+   "visitante": "Bagé",
+   "code": "918E6BE0C1BA35F3EF7F071D30F6612E",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-06-19",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "Juventude",
+   "code": "9DBBEB1FB49C6C24707BD0CC5D2EE5F2",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-06-19",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "BAAD49249F8395198213FE9EE573AFC9",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-06-19",
+   "mandante": "Floriano",
+   "placar": "1-1",
+   "visitante": "Veronese",
+   "code": "1FDE402D6E839F1745052F17174323FC",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-06-26",
+   "mandante": "Aimoré",
+   "placar": "3-1",
+   "visitante": "Veronese",
+   "code": "6D2A39580DB0DE82D39BC55A58876A9C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-06-26",
+   "mandante": "Floriano",
+   "placar": "2-1",
+   "visitante": "São José",
+   "code": "6E93E381B5D960D352C378611F562E1C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-06-26",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "BE754270A15F4175F51A89C263FDEA82",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-03",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Veronese",
+   "code": "F65A2112B743F35123E8EF3F3EA45F16",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-03",
+   "mandante": "Floriano",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "E44A798BE3453A0E5B1AEED5A35A471A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-03",
+   "mandante": "Internacional",
+   "placar": "5-3",
+   "visitante": "Cruzeiro",
+   "code": "BDE67F7098DB49AC57CDC8490C8E80C5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-10",
+   "mandante": "Veronese",
+   "placar": "2-2",
+   "visitante": "Cruzeiro",
+   "code": "2373FFBB5483C7DAC61E22BA928C2FED",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-10",
+   "mandante": "Aimoré",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "5D0384DDAAB3B20C91F5905FF3A8FB77",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-10",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "São José",
+   "code": "D3BC073DF7F4CBE02D9F36640B2322DA",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-17",
+   "mandante": "São José",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "E1844EFD74D805867A4A5F38E8EE28BB",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-17",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Floriano",
+   "code": "2015D662C04B342E392D648450BF9063",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-17",
+   "mandante": "Aimoré",
+   "placar": "0-3",
+   "visitante": "Cruzeiro",
+   "code": "B1F64FEFD6DF765B9D2DBCE5B0A13C58",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-24",
+   "mandante": "Cruzeiro",
+   "placar": "3-4",
+   "visitante": "Grêmio",
+   "code": "0DFCC90FDCBE60D96EF8E5FC5D3EAD00",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-07-24",
+   "mandante": "Floriano",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "AB00474471EE5400D9BC5558C2A51319",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-08-06",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Floriano",
+   "code": "BC39D88D9E3130BF7AA58026640BE168",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-08-07",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Veronese",
+   "code": "B64A089B2BD04A28D112733DEB4603D6",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-08-07",
+   "mandante": "Aimoré",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "0D319AA5E64FFAD595540825F5CF138A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-08-13",
+   "mandante": "Cruzeiro",
+   "placar": "3-1",
+   "visitante": "São José",
+   "code": "0F22EA188B40DFF9A347B6499459B231",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-08-14",
+   "mandante": "Floriano",
+   "placar": "5-2",
+   "visitante": "Aimoré",
+   "code": "C578C1B995E8B98C5B715048DBD62C78",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-08-14",
+   "mandante": "Veronese",
+   "placar": "1-4",
+   "visitante": "Internacional",
+   "code": "F77B40D04D611CD06C7039B027727A64",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-08-21",
+   "mandante": "Internacional",
+   "placar": "1-5",
+   "visitante": "Grêmio",
+   "code": "BAF9A4A816E851BFB3950AAE2333EA79",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-08-26",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "6CBF9B8FA3B395D34E66EC3404F48650",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-08-28",
+   "mandante": "Aimoré",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "8C8AC1ED92692CAF50543F5B01321D34",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-08-28",
+   "mandante": "São José",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "5E867714394528A694AA1311B190F97A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-09-01",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Veronese",
+   "code": "F8E413509BF01CA84F5D5C5CE0B0D023",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-09-03",
+   "mandante": "Veronese",
+   "placar": "0-1",
+   "visitante": "São José",
+   "code": "1A4B6C229F28AA48FEA8CBB1EC455580",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-09-08",
+   "mandante": "São José",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "58C2C1471E4BFCDFD6C0851C694FB5B6",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-09-11",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "809A8FBA45078268306967FAC2CA5C23",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-09-11",
+   "mandante": "São José",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "BAB9FBA8DC0594A267CECBF123202CC2",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-09-17",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "9F5569B94C96EDC77198E4837CDF846E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-09-18",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Veronese",
+   "code": "8A7D2ADF49BB8029339E3854B8ED338A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-09-18",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Floriano",
+   "code": "7C737D5FEB18CEDAAC098DA741E6141C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-09-21",
+   "mandante": "Juventude",
+   "placar": "1-4",
+   "visitante": "Grêmio",
+   "code": "A1FACF64A88E64FB71A287642F3A5717",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-01",
+   "mandante": "São José",
+   "placar": "1-0",
+   "visitante": "Floriano",
+   "code": "F8B3FF33734127E100F792FB9C731684",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-02",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "65622DE40AC2ACB077C863310EA056AA",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-09",
+   "mandante": "Veronese",
+   "placar": "2-5",
+   "visitante": "Grêmio",
+   "code": "B9A2C12389EDE629920CA44FE14EF3D2",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-09",
+   "mandante": "Floriano",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "6B77C2BB0CBCC112713236EC0C69C5EC",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-15",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "Veronese",
+   "code": "81B93B168C8DBE89AFBC9BDAC94CEF28",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-16",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Aimoré",
+   "code": "C2FBF8E6E338B141ED6E8F5C2DB46E22",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-23",
+   "mandante": "Veronese",
+   "placar": "1-2",
+   "visitante": "Juventude",
+   "code": "EBBB87EEF055314D7023013C8820A422",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-23",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Floriano",
+   "code": "B59C3F702E089696493185585FB7808C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-23",
+   "mandante": "Cruzeiro",
+   "placar": "5-0",
+   "visitante": "Internacional",
+   "code": "622762969C9C0D6D820E4E25C3ACF51F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-30",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Floriano",
+   "code": "1F2140F754DEC905BCDC87AB9212AFA4",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-30",
+   "mandante": "Juventude",
+   "placar": "1-5",
+   "visitante": "Internacional",
+   "code": "F11E4FE1FC1EFEBD55299CB0C7597F12",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-10-30",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "São José",
+   "code": "CE9420204DFCB97A1BA58DD296D7D418",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-05",
+   "mandante": "Veronese",
+   "placar": "2-3",
+   "visitante": "Floriano",
+   "code": "2E363F07A282C3997BBDA48FE8F5BD7E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-07",
+   "mandante": "Grêmio",
+   "placar": "1-3",
+   "visitante": "Cruzeiro",
+   "code": "ADB3E6BE528B6443DF9BC44A38229785",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-07",
+   "mandante": "Juventude",
+   "placar": "2-3",
+   "visitante": "São José",
+   "code": "6DDDCDCDD578FE0ABAC2F6D0C36D4DE7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-12",
+   "mandante": "Veronese",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "DB83E32BFBB1125A42CE31B36F461923",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-12",
+   "mandante": "Floriano",
+   "placar": "3-2",
+   "visitante": "Cruzeiro",
+   "code": "F1E826E6AF1ADF2AAD0F2BDD3FEA0EA0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-12",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "São José",
+   "code": "F27361DB3C7E4519F0B5B4F953200983",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-20",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "8781BDEEBC6C09BC64749767BE9F80EB",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-20",
+   "mandante": "Juventude",
+   "placar": "0-3",
+   "visitante": "Cruzeiro",
+   "code": "0DE5EB53C880FE47203CABF39A2385B7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-23",
+   "mandante": "São José",
+   "placar": "2-1",
+   "visitante": "Floriano",
+   "code": "463B4FA76BF91C7A50309E3DF4302E27",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-25",
+   "mandante": "Internacional",
+   "placar": "1-4",
+   "visitante": "Cruzeiro",
+   "code": "1DEE882562F3D16CB9D4E3B181BCAA58",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-11-28",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "6F0467F21E9D7374DA89CE8E8122ADA2",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-01",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "São José",
+   "code": "AB96B24BC64B4A9DB12F0050E3CA8F0B",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-01",
+   "mandante": "Grêmio",
+   "placar": "4-1",
+   "visitante": "Cruzeiro",
+   "code": "6669FAC3F90D46794DD3D13CA0800723",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-02",
+   "mandante": "Grêmio",
+   "placar": "2-2",
+   "visitante": "Floriano",
+   "code": "F3FA2B2AEEC741A572FF1D2EDEB39DD3",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-05",
+   "mandante": "Cruzeiro",
+   "placar": "5-3",
+   "visitante": "Juventude",
+   "code": "BBE7A6EF5758B80EB42BB9386516D88E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-07",
+   "mandante": "Internacional",
+   "placar": "4-2",
+   "visitante": "Floriano",
+   "code": "9B83F1E11B1617C04CD3E0C6605277D7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-08",
+   "mandante": "São José",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "3A1A21CBAFDCDC511AC376B23D856F07",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-14",
+   "mandante": "Internacional",
+   "placar": "6-0",
+   "visitante": "Juventude",
+   "code": "437954A5DB9969C0844CAC44D562F74D",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-16",
+   "mandante": "Floriano",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "2D28CDAD83966B4E862D08DAE6954381",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-19",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "São José",
+   "code": "FE1121E47B4546E33DEB319E3CEB18DA",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-22",
+   "mandante": "Floriano",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "1D2B94248F5C4677BEF849B4649C9F09",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-22",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "25F477B441E9CE8AE6C5309F31754926",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Zona Metropolitana",
+   "data": "1960-12-27",
+   "mandante": "São José",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "EF3F4443C0C6A913A84899C82182F787",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato de Porto Alegre 1960 | Campeonato Gaúcho 1960]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-01-22",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Nacional(CA)",
+   "code": "F061CDEC440EC98FD0D2E8C62CF8962C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-01-22",
+   "mandante": "14 de Julho",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "41CBFF14B0F013A749ABD937424BEED3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-01-25",
+   "mandante": "Grêmio",
+   "placar": "5-1",
+   "visitante": "Nacional(CA)",
+   "code": "CAEEF45F83B258D758932521F0C5B154",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-01-25",
+   "mandante": "14 de Julho",
+   "placar": "0-3",
+   "visitante": "Pelotas",
+   "code": "714D56AEAF27EE474764580DDDBB2934",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-01-29",
+   "mandante": "Nacional(CA)",
+   "placar": "2-1",
+   "visitante": "14 de Julho",
+   "code": "1DA0D9DA219EEEA4BEA6A0E195ADE28C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-01-29",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "F1D06153B58FB23B90649FEEC1D0126B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-02-01",
+   "mandante": "Nacional(CA)",
+   "placar": "2-5",
+   "visitante": "Pelotas",
+   "code": "F8177E6FBC016FC93FBA4C3CE6042D7D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-02-01",
+   "mandante": "Grêmio",
+   "placar": "6-0",
+   "visitante": "14 de Julho",
+   "code": "1FA8317EE320C5D7BE20C70422EFD891",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-02-04",
+   "mandante": "Pelotas",
+   "placar": "4-2",
+   "visitante": "14 de Julho",
+   "code": "6BD4B497803E8CC85960BDC4587B1799",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-02-05",
+   "mandante": "Nacional(CA)",
+   "placar": "0-4",
+   "visitante": "Grêmio",
+   "code": "BC25FA6855F19DA08AEAFCA235A4B4BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-02-08",
+   "mandante": "14 de Julho",
+   "placar": "1-1",
+   "visitante": "Nacional(CA)",
+   "code": "177D3B58EFDB26FF0BCCFF182CC70898",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1961-02-08",
+   "mandante": "Grêmio",
+   "placar": "7-0",
+   "visitante": "Pelotas",
+   "code": "8080D5239901A1F07E7A72EDEA3682C3",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F8BA2708183B8C2014EE4ACECF9CBC79&lang=pt-br",
+ "temporada_fn": "1960",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Pelotas",
+ "campeao": "Grêmio"
+}

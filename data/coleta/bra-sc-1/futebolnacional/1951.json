@@ -1,0 +1,164 @@
+{
+ "jogos_registrados": "19",
+ "jogos_com_resultado": "18",
+ "gols": "77",
+ "completude": "57.50",
+ "campeao": "América",
+ "artilheiro": "Bastinho (América) 9 gols",
+ "observacoes": "América campeão e Avaí vice-campeão",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1952-04-27",
+   "mandante": "Olímpico",
+   "placar": "2-1",
+   "visitante": "Duque de Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1952-04-27",
+   "mandante": "Cruzeiro",
+   "placar": "2-2",
+   "visitante": "Aliados",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1952-05-04",
+   "mandante": "Aliados",
+   "placar": "2-2",
+   "visitante": "Cruzeiro",
+   "nota": "[Pro 1-3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1952-05-04",
+   "mandante": "Duque de Caxias",
+   "placar": "2-4",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1952-04-27",
+   "mandante": "Estivadores",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1952-04-27",
+   "mandante": "Ipiranga(C)",
+   "placar": "0-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1952-04-27",
+   "mandante": "Comerciário",
+   "placar": "3-1",
+   "visitante": "Hercílio Luz",
+   "nota": "[Hercílio Luz ganhou os pontos da partida] [Placar atribuído: 0-1]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1952-05-04",
+   "mandante": "Hercílio Luz",
+   "placar": "2-0",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1952-05-04",
+   "mandante": "América",
+   "placar": "6-0",
+   "visitante": "Ipiranga(C)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1952-05-04",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Estivadores",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1952-05-11",
+   "mandante": "Cruzeiro",
+   "placar": "3-2",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1952-05-18",
+   "mandante": "Olímpico",
+   "placar": "3-2",
+   "visitante": "Cruzeiro",
+   "nota": "[Pro 1-0]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1952-05-11",
+   "mandante": "Hercílio Luz",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1952-05-25",
+   "mandante": "América",
+   "placar": "4-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1952-05-25",
+   "mandante": "Avaí",
+   "placar": "0-3",
+   "visitante": "Hercílio Luz",
+   "nota": "[Cancelado] [Pro 0-1] [O TJD cancelou a partida]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1952-06-01",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1952-06-01",
+   "mandante": "Olímpico",
+   "placar": "3-4",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1952-06-08",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1952-06-15",
+   "mandante": "Avaí",
+   "placar": "0-4",
+   "visitante": "América",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=20DB3B2DEF947FFC0AE40D1E00956921&lang=pt-br"
+}

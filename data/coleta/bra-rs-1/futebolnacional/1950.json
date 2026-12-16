@@ -1,0 +1,195 @@
+{
+ "jogos_registrados": "20",
+ "jogos_com_resultado": "19",
+ "gols": "76",
+ "completude": "59.00",
+ "artilheiro": "Ênio Andrade (Internacional) 3 gols",
+ "observacoes": "Participantes: 1ª Região: Brasil (classificado), Riograndense(RG) e Guarani Bagé 2ª Região: Fluminense, Internacional(SM) e Uruguaiana (classificado) 3ª Região: Cachoeira (desistiu), Floriano (classificado) e Santa Cruz 4ª Região: Internacional (classificado) Pesquisa: Júlio Bovi Diogo e Santiago Reis da Cruz",
+ "jogos": [
+  {
+   "fase": "1ª Região",
+   "data": "1950-11-05",
+   "mandante": "Guarany(B)",
+   "placar": "1-5",
+   "visitante": "Brasil",
+   "code": "53CE507F92B03B06B7916C146799B7C8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Região",
+   "data": "1950-11-12",
+   "mandante": "Rio-Grandense",
+   "placar": "2-3",
+   "visitante": "Guarany(B)",
+   "code": "521372C99694D6846B84E34E047EF55C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Região",
+   "data": "1950-11-19",
+   "mandante": "Brasil",
+   "placar": "5-2",
+   "visitante": "Rio-Grandense",
+   "code": "FC83363D2C53850810391CB759CC5CEB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Região",
+   "data": "1950-11-26",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "Guarany(B)",
+   "code": "883DB5E06FE5B67820560ED6ED112C8D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Região",
+   "data": "1950-12-03",
+   "mandante": "Guarany(B)",
+   "placar": "4-2",
+   "visitante": "Rio-Grandense",
+   "code": "680EDF744A64073A622DA2D79F5D8CDB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Região",
+   "data": "1950-12-10",
+   "mandante": "Rio-Grandense",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "D43AF6C49F9416A4C4F593F00A9A8C98",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Região",
+   "data": "1950-11-12",
+   "mandante": "Fluminense",
+   "placar": "5-2",
+   "visitante": "Internacional(SM)",
+   "code": "8F1716CCA4BA5843D5B9928378F04383",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Região",
+   "data": "1950-11-19",
+   "mandante": "Uruguaiana",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "code": "F4AAEBC30E2EFA85A6F3F7AAD52CCF2B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Região",
+   "data": "1950-11-26",
+   "mandante": "Internacional(SM)",
+   "placar": "4-1",
+   "visitante": "Uruguaiana",
+   "code": "E63283D5B22384A89304DA26A951B2DA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Região",
+   "data": "1950-12-03",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "code": "976440695F168AA22814ADD431B72E9C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Região",
+   "data": "1950-12-10",
+   "mandante": "Fluminense",
+   "placar": "2-4",
+   "visitante": "Uruguaiana",
+   "code": "938C7201D56AAADD1CB039998F86327B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Região",
+   "data": "1950-12-17",
+   "mandante": "Uruguaiana",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "823424843DF6DDF2C8149235D77B574D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Região",
+   "data": "1950-11-26",
+   "mandante": "Floriano",
+   "placar": "8-1",
+   "visitante": "Santa Cruz",
+   "code": "A1C26831EEFC8FD0E98828D64CCD87D1",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Região",
+   "data": "1950-12-03",
+   "mandante": "Santa Cruz",
+   "placar": "-",
+   "visitante": "Floriano",
+   "code": "091F57C508DDAB2568C760F9A844B46E",
+   "nota": "[O Santa Cruz desistiu de disputar o jogo de volta e entregou os pontos] [Floriano ganhou os pontos da partida]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1951-01-10",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "Uruguaiana",
+   "code": "BC5C15189C13B1508A85E9ABF313F151",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1951-01-10",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Floriano",
+   "code": "F5DFB63B33BCEE843FD0852847EBAD99",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1951-01-13",
+   "mandante": "Floriano",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "5B7693FE6D3D00E5ADFDFD84E9FB634E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1951-01-13",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Uruguaiana",
+   "code": "B8BFEC1EF6ED1933174E07D4E601E248",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1951-01-17",
+   "mandante": "Floriano",
+   "placar": "2-0",
+   "visitante": "Uruguaiana",
+   "code": "763125CC4CFBE530CB51E1CA651CBCA7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1951-01-17",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "0D49B46972083E9BBB10CD5D7AAD0AD4",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9D077A973292A4BE76A368D3EAE4445B&lang=pt-br",
+ "temporada_fn": "1950",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Floriano",
+ "campeao": "Internacional"
+}

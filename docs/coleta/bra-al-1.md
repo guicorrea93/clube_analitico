@@ -850,6 +850,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Corinthians-AL x Coruripe, ogol 2004-05-15); fica a do ogol
 - só na RSSSF (não achado no ogol): ASA 1-2 Coruripe (2004-04-21)
 - só na RSSSF (não achado no ogol): Coruripe 2-1 ASA (2004-04-25)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: CRB x ASA 2004-04-18 -> 2004-04-17, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 
 ### 2005
 
@@ -891,6 +892,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Second Phase: ASA 2-0 Penedense (2005-06-16)
 - jogo só no ogol, incluído em Second Phase Finals: ASA 1-1 Coruripe (2005-06-22)
 - jogo só no ogol, incluído em Second Stage Decision: ASA 0-0 Coruripe (2005-06-29)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Bom Jesus-AL x Corinthians-AL 2005-05-04 -> 2005-05-05, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 
 ### 2006
 
@@ -909,12 +911,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em First Phase: Corinthians-AL 0-1 Murici (2006-01-29)
 - jogo só no ogol, incluído em First Phase: CSE 2-0 Bom Jesus-AL (2006-01-29)
 - jogo só no ogol, incluído em First Phase: ASA 1-1 Coruripe (2006-01-29)
+- 18 datas corrigidas (datas_corrigidas.csv; ex.: Coruripe x CRB 2006-02-12 -> 2006-02-11, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 
 ### 2007
 
 - tabela publicada x jogos — Fase única / -: ASA tabela [28, 8, 12, 8, 46, 49] jogos [28, 8, 12, 8, 46, 50] — placar diverge entre RSSSF e ogol em Corinthians-AL x ASA (3-3 x 2-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase única / -: Igaci tabela [18, 5, 5, 8, 25, 30] jogos [18, 5, 5, 8, 24, 29] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Corinthians-AL x ASA (2007-04-28): RSSSF 3-3, ogol 2-3; fica o da RSSSF
+- 13 datas corrigidas (datas_corrigidas.csv; ex.: CRB x Igaci 2007-01-22 -> 2007-01-21, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - vice pela Wikipédia: Corinthians-AL (Futebol Nacional (Corinthians) e Wikipédia (Corinthians); o 2º da tabela é o CRB)
 
 ### 2008
@@ -955,20 +959,24 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Murici 1-1 Igaci (2008-02-10)
 - só na RSSSF (não achado no ogol): CSA 2-1 Corinthians-AL (2008-03-13)
 - só na RSSSF (não achado no ogol): Coruripe 2-1 Ipanema-AL (2008-03-13)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Igaci x ASA 2008-02-24 -> 2008-02-23, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 
 ### 2009
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Corinthians-AL x Ipanema-AL, ogol 2009-01-14); fica a do ogol
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Coruripe x Capelense-AL 2009-01-28 -> 2009-01-29, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - campeão pela lista oficial, ASA; o 1º pela soma dos jogos da última fase é Coruripe (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 2010
 
 - placar diferente no ogol — Ipanema-AL x Santa Rita (2010-02-28): RSSSF 2-1, ogol 1-2; fica o da RSSSF
+- 4 datas corrigidas (datas_corrigidas.csv; ex.: Ipanema-AL x União-AL 2010-04-03 -> 2010-04-04, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 
 ### 2011
 
 - placar diferente no ogol — Ipanema-AL x Sport Atalaia (2011-02-02): RSSSF 2-1, ogol 3-1; fica o da RSSSF
 - placar diferente no ogol — Santa Rita x Ipanema-AL (2011-02-09): RSSSF 4-1, ogol 4-0; fica o da RSSSF
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: ASA x Corinthians-AL 2011-04-09 -> 2011-04-10, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 
 ### 2012
 
@@ -981,6 +989,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno - Final / -: CSE tabela [18, 6, 4, 8, 32, 30] jogos [20, 6, 5, 9, 35, 36] — a tabela conta 18 jogos e as fontes trazem 20
 - tabela publicada x jogos — Fase final / -: CRB tabela [24, 12, 6, 6, 41, 27] jogos [24, 11, 7, 6, 41, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: ASA tabela [28, 13, 9, 6, 49, 31] jogos [28, 13, 10, 5, 49, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Corinthians-AL x Murici 2012-01-25 -> 2012-01-26, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 
 ### 2013
 
@@ -1075,6 +1084,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: CRB 0-2 ASA (2014-04-21)
 - jogo só no ogol, incluído em Final: Coruripe 2-1 CRB (2014-04-26)
 - jogo só no ogol, incluído em Final: CRB 0-0 Coruripe (2014-05-01)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Penedense x Comercial-AL 2014-01-14 -> 2014-01-15, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - vencedor da final pelos jogos (Murici) diferente do campeão oficial (Coruripe); fica o oficial
 - vice pela Wikipédia: CRB (Futebol Nacional (CRB) e Wikipédia (CRB); o 2º da tabela é o Murici)
 
@@ -1147,6 +1157,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Murici tabela [9, 4, 4, 1, 10, 9] jogos [11, 4, 6, 1, 12, 11] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase final / -: ASA tabela [9, 3, 2, 4, 6, 10] jogos [11, 3, 4, 4, 8, 12] — a tabela conta 9 jogos e as fontes trazem 11
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: ASA x Murici, ogol 2020-08-16); fica a do ogol
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: CRB x Murici 2020-01-25 -> 2020-01-26, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - vice pela Wikipédia: CSA (Futebol Nacional (CSA) e Wikipédia (CSA); o 2º da tabela é o Murici)
 
 ### 2021
@@ -1179,12 +1190,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em FIRST STAGE:: CSE 2-1 ASA (2021-05-23)
 - jogo só no ogol, incluído em FIRST STAGE:: ASA 2-1 CSE (2021-05-26)
 - só na RSSSF (não achado no ogol): Murici 0-0 CEO (2021-02-28)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Jaciobá x CSA 2021-02-24 -> 2021-02-25, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, CSA
 
 ### 2022
 
 - a página dá o mesmo nome aos dois clubes; vale o jogo do ogol: CRB 1-4 ASA (2022-03-08)
-- adversário diferente no ogol — RSSSF CSA 3-0 Murici, ogol CSA 3-0 Cruzeiro-AL (2022-05-02); fica a RSSSF
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Murici x Cruzeiro-AL 2022-02-02 -> 2022-02-03, Bola n@ Área e Futebol Nacional e ogol (a página da RSSSF dá outra data; BRAL1-005))
 
 ### 2023
 

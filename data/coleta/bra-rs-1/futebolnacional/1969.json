@@ -1,0 +1,1815 @@
+{
+ "jogos_registrados": "200",
+ "jogos_com_resultado": "200",
+ "gols": "487",
+ "completude": "58.60",
+ "artilheiro": "Paraguaio (Cruzeiro) 8 gols",
+ "observacoes": "Pesquisa: Cristiano Diniz Fonte: RSSSF Brasil",
+ "jogos": [
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-26",
+   "mandante": "Gaúcho",
+   "placar": "3-1",
+   "visitante": "Juventude",
+   "code": "7C7E1BDC0CB9AE7D815697E960DE51D6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-26",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "FAD5F43B941E875409E727CC67344118",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-26",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "FF78023D87F7D52179668B84FF375457",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-26",
+   "mandante": "Grêmio",
+   "placar": "4-1",
+   "visitante": "Barroso-São José",
+   "code": "8B5F2AC84A4CA5E583F335281791A28D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-26",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "14CD49C5B2C1A9FD9CFE0B27815937AF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-26",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "5B12E3598D145D2C433848FD040043AB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-26",
+   "mandante": "Rio Grande",
+   "placar": "3-2",
+   "visitante": "Brasil",
+   "code": "36C09280A5BC035A2A042E9CFCC1C190",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-27",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "São Paulo",
+   "code": "A70C86BC7E764318B864B7A2768C6A20",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-29",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "4271067D73EF91874214C7B7D75D27D8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-29",
+   "mandante": "Juventude",
+   "placar": "2-2",
+   "visitante": "Cruzeiro",
+   "code": "9E537D4FEA8619EABA0E87C0785DDE54",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-29",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "9320F8FC423AB4EB98063D9CD5195A1D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-29",
+   "mandante": "Ypiranga",
+   "placar": "4-1",
+   "visitante": "Rio Grande",
+   "code": "101668D43963A19ADFDB1DC1CCC0D46E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-30",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "1BEE6AF44CD6BEC190C4129A15B4608A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-30",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "D9228CEB8D0F57D176B7ABBD95CDE57A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-30",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "2F361B00EA9628930F0F4835EBF4FEE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-01-30",
+   "mandante": "Flamengo",
+   "placar": "4-3",
+   "visitante": "Aimoré",
+   "code": "A8128F2A6C464B4BBF3E4318D5BA1D7F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-02",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "Pelotas",
+   "code": "84D3E083500C5B1809EB57F86DC6AD20",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-02",
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "4C2CD4427E4B2ABDC84D23D48E7BABFD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-02",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "BA06EBDBD560BE966897849E2D35E883",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-02",
+   "mandante": "Gaúcho",
+   "placar": "3-2",
+   "visitante": "São Paulo",
+   "code": "36D7DB68C338871D31261A1646DC0DEC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-02",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Barroso-São José",
+   "code": "FE84B0E037279AE8B662627BD9EBC40D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-02",
+   "mandante": "Rio Grande",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "2591791AA1DD4F7F56E4D736FB0396B4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-02",
+   "mandante": "Flamengo",
+   "placar": "2-2",
+   "visitante": "Brasil",
+   "code": "DD49E7E5E146A13B84CA38EEFBDCA420",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-02",
+   "mandante": "Internacional(SM)",
+   "placar": "3-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "D1CA27B0BBCE7CF1F01942B29950A079",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-05",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "9A5FE470B4E9E7DAB88AF72BB42E2A71",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-05",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "6D2354FEE5569D1EB080DCE2B278288D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-05",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "Barroso-São José",
+   "code": "49EE185BB7B7B81522A0A1CACB456E78",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-06",
+   "mandante": "Cruzeiro",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "7B5CE0CCFFD397651294A76363599859",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-08",
+   "mandante": "Barroso-São José",
+   "placar": "3-1",
+   "visitante": "Flamengo",
+   "code": "52CB8CF845345C4221F1C75DA777A956",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-09",
+   "mandante": "São Paulo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "7D35A26F39750EA1B207A7D40C32BBE6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-09",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "9CBA3599F3AB6A86482C9F619D8C8488",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-09",
+   "mandante": "Cruzeiro",
+   "placar": "3-1",
+   "visitante": "Farroupilha",
+   "code": "0DCEE781EE5F7AA740E9363EF4018D89",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-09",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "255A28C9CE1E43B1D1231C2D54209129",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-09",
+   "mandante": "Ypiranga",
+   "placar": "5-1",
+   "visitante": "Internacional(SM)",
+   "code": "E0AB835E43D7E18B2562B308FA97ABAD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-12",
+   "mandante": "Juventude",
+   "placar": "2-2",
+   "visitante": "Santa Cruz",
+   "code": "2AACE6139E145F6BE39A747CBD669BBF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-12",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "0D6C8D5C0EE9656EE2C3454170B684D9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-20",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "482B9E3DD50A5A05CB75693A0FBBC83E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-20",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "11C77DAD402666F3A5C86C40134E3A2F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-22",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-2",
+   "visitante": "Ypiranga",
+   "code": "F7315408FE1AFF2662F6E51AC9B79D3D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-23",
+   "mandante": "São Paulo",
+   "placar": "2-2",
+   "visitante": "Juventude",
+   "code": "926D2EC5AB3607C3B5BC81535F290D18",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-23",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "0D47E71BDEE5C6A65EFD02235554F298",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-23",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "536A5DAAACB20F2B8E788562D3C2D297",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-23",
+   "mandante": "Aimoré",
+   "placar": "2-0",
+   "visitante": "Grêmio",
+   "code": "2B36BA269C69101A5E5DEBF5EC0C1DD9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-02-23",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Rio Grande",
+   "code": "5D76DD8C6573991F1036A07C53CB2041",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-01",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "717074DDD786109AE04AFED0C27665B7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-01",
+   "mandante": "Rio Grande",
+   "placar": "1-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "B27FC6364D3B8794FBF22DDE95AB728D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-02",
+   "mandante": "Farroupilha",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "B07461764274877F5869DBC6D14B411A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-02",
+   "mandante": "São Paulo",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "4D81BC5C80B4E47772A2C49107FDE83E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-02",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "1171821E52354442BB41F5EBB41DFE68",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-02",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Barroso-São José",
+   "code": "173741690E16DB9DAD843907E312A83F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-09",
+   "mandante": "Farroupilha",
+   "placar": "3-1",
+   "visitante": "São Paulo",
+   "code": "9667C380DB92190D030D274C40B16320",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-09",
+   "mandante": "Cruzeiro",
+   "placar": "2-3",
+   "visitante": "Santa Cruz",
+   "code": "745493EBBA0A0FEEB36D9CD559076FF4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-09",
+   "mandante": "Novo Hamburgo",
+   "placar": "4-1",
+   "visitante": "Gaúcho",
+   "code": "BA597A5E7D1B6F54A4D089649FCFAC59",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-09",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Rio Grande",
+   "code": "840DA546105D49607CD95AEBD82072E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-09",
+   "mandante": "14 de Julho(PF)",
+   "placar": "4-4",
+   "visitante": "Brasil",
+   "code": "96749853A544068F3C31FB4C586C0C86",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-09",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Barroso-São José",
+   "code": "E99240BC94C064654D4AEE0D3C801EBE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-12",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "224CBDE1940B6A73ED08035A09105299",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-12",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "Ypiranga",
+   "code": "B7C7F75BAA720A4C1032A6F118BEEDC2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-16",
+   "mandante": "Pelotas",
+   "placar": "3-0",
+   "visitante": "São Paulo",
+   "code": "487CD1135A7B3B4FE79A6489B1F9D527",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-16",
+   "mandante": "Novo Hamburgo",
+   "placar": "3-2",
+   "visitante": "Cruzeiro",
+   "code": "7E9216A8F1E7D6947318DFD5AB28A0AC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-16",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "24ABD37BF668506BFCC48895DDF191BD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-16",
+   "mandante": "Barroso-São José",
+   "placar": "3-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "37F40C7B8CAC1D993C0D0E64D54ECFD3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-16",
+   "mandante": "Rio Grande",
+   "placar": "1-1",
+   "visitante": "Aimoré",
+   "code": "933BF7F0849FFE47CA1F8F9CF43C21FD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-16",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "74A1DA12F42D6992837DABB0874BC29A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-22",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "6C52E60166BE00DF5844E6ECC414653A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-22",
+   "mandante": "Barroso-São José",
+   "placar": "3-2",
+   "visitante": "Rio Grande",
+   "code": "C08AF4E299B61F53E472CDF62EA6584B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-23",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "A5F65AF684418489354BA5377F61FB77",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-23",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "FF1D584D8821A15A8BBE65BCD0B2A601",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-23",
+   "mandante": "São Paulo",
+   "placar": "0-3",
+   "visitante": "Novo Hamburgo",
+   "code": "E337F71A81023CF11F249EB7B53DC135",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-23",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "1B1F4915666741B93CF41E7EE1A12081",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-23",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "859782D59336CA7AC9BEDB3A353BEE7E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-23",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "A5C52EEA9E3DF7614CA3F75645B1AE99",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-29",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "847F0CD4ED698D71F4CF97A72211F023",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-29",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "298145DC5290B00BA023B39FD5954906",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-29",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "C7E1CA2926B469F108736E18336E0F69",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-30",
+   "mandante": "São Paulo",
+   "placar": "1-3",
+   "visitante": "Internacional",
+   "code": "9C4C0DA01D9878FB5E67BF02062381F8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-30",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Farroupilha",
+   "code": "9F597AD1CDD92D3AB350470AAD9E05E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-30",
+   "mandante": "Gaúcho",
+   "placar": "7-1",
+   "visitante": "Santa Cruz",
+   "code": "0CD54702F9AF3DE109AE050DCF9983F5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-30",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Rio Grande",
+   "code": "65DDB83714C24C7141AA19F41F092329",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-03-30",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Barroso-São José",
+   "code": "F2EA8C0CD2898283A3BF051255BC5276",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-05",
+   "mandante": "Farroupilha",
+   "placar": "2-1",
+   "visitante": "Gaúcho",
+   "code": "24CEAF60BC4AAE0F177F26EF93880C17",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-05",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "C66FFA4845430D79E64F2691A57A2CD6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-05",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "0A2C8A83A21F8AD7B77534B91EE75925",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-06",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "38D9106B92733717ECD7986C05AF68A0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-06",
+   "mandante": "Rio Grande",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "code": "77FC695D9FF325AE5BF383773CBD0EE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-06",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-1",
+   "visitante": "Barroso-São José",
+   "code": "CD142047C705D8AD3CF9C89D2680BC42",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-06",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "3D574CFF1842C786F029E5050118035A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-06",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "6EDC01934A59A46A45ACADB142C1F26C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-12",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Rio Grande",
+   "code": "7E183E8E0ED594BCBE6B63E41FA6659B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-12",
+   "mandante": "Barroso-São José",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "0C39ECA3A95821CF32B1BDAE4568C55C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-13",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Cruzeiro",
+   "code": "99C0B85CCC790BC398A3D56580A76D73",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-13",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Farroupilha",
+   "code": "185BA8AFF769981FF9433419C6CF9DF0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-13",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "2DFE4FD71DAEA00BFC1DD0261D067DA1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-13",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "7EF837C2098EB3437AA46B1D504D88BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-13",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "FB13C2E05089697B098D683CF626C861",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-13",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "C5257FAFD3E7105AA043BEEF2B632942",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-19",
+   "mandante": "Pelotas",
+   "placar": "3-1",
+   "visitante": "Santa Cruz",
+   "code": "9D55C2E19F2A5CE95B31FEF47854BE92",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-19",
+   "mandante": "Aimoré",
+   "placar": "3-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "64B6842A69CFEF6C417BD75953C63E13",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-20",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "7EA2258DF7C0E9B9B5BFB64E13061E39",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-20",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "79F29E67257FFDF740A0BD61D71A9127",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-20",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "Cruzeiro",
+   "code": "39D4A404B5ADDD85B283A7ABB6EFB67A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-20",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "7075E3B57FD0B948FBCB0C546BD839E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-20",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "8086DC31E07362F84865FED76C5446A1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-20",
+   "mandante": "Rio Grande",
+   "placar": "2-2",
+   "visitante": "Barroso-São José",
+   "code": "BC2746788003DDD329E632D3FA2B7121",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-23",
+   "mandante": "Grêmio",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "CB38CB4FECD82F55673F1D38F421C37A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-24",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Farroupilha",
+   "code": "0E068F20565DF4E8F1FE75513D9A39F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-26",
+   "mandante": "Barroso-São José",
+   "placar": "1-2",
+   "visitante": "Aimoré",
+   "code": "582610081A63CA69B960D20474681BA3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-27",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "D8FEDE9AE3D1D046DA3AFFCB9A1864D4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-27",
+   "mandante": "Novo Hamburgo",
+   "placar": "6-1",
+   "visitante": "Farroupilha",
+   "code": "CE44752A289F065833822208BCADCD12",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-27",
+   "mandante": "Gaúcho",
+   "placar": "3-0",
+   "visitante": "Pelotas",
+   "code": "28201AE0746253D8EE4C62ED031FBEAD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-27",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "São Paulo",
+   "code": "7CE89C7E092D1CC13D0E0AD64962B6C9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-27",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "7B199AC0ECEA4A9CF23A62AE7C55007C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-27",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Internacional(SM)",
+   "code": "E677EE5CF86A3134E83279F6666E768E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-27",
+   "mandante": "Brasil",
+   "placar": "1-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "F0AF24031F03756FD3D39EDB54BE22E6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-30",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "D7AAD5D7011A0BE7936397C67688D190",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-04-30",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Rio Grande",
+   "code": "862EDD3DFFF72BB92BBB8C2AC34CF5CF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-01",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "E652128C6B03744FA0F226BF04D754CF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-01",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "F33ADE7B0243AD1E9176742EB5E62334",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-01",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "C291E12BB2620A1FF28756620ED44940",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-03",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "95312DCE79F8264C0AC87CA2192C6D2B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-03",
+   "mandante": "Barroso-São José",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "4ECCC6314A20C551BB543114C47AE72A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-04",
+   "mandante": "São Paulo",
+   "placar": "2-2",
+   "visitante": "Gaúcho",
+   "code": "E27988947168B44D8D2BFCA35A1A5940",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-04",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "DAB998156B92A9A9D18CFECF5F831DC1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-04",
+   "mandante": "Farroupilha",
+   "placar": "0-3",
+   "visitante": "Santa Cruz",
+   "code": "159A1F52C70602B5BE9F239AFDB00ADB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-04",
+   "mandante": "Flamengo",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "D5B17DF526C600CF0DC83C4F8DE45B36",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-04",
+   "mandante": "Internacional(SM)",
+   "placar": "4-1",
+   "visitante": "Ypiranga",
+   "code": "3D64FD42C5C51F62B9594B74CAA94FF2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-04",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Rio Grande",
+   "code": "560E19747E55EB1BAC02BE8D93603875",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-07",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "360E72D81A3461468E388AE69D6B253A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-08",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "9E86DCBD93B303E4F714DA17D8E5BF8D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-10",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "C2276BFECDBA97A80E28B6AE78B94DF9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-10",
+   "mandante": "Barroso-São José",
+   "placar": "1-3",
+   "visitante": "Ypiranga",
+   "code": "FD5C0F8E02569772A799AD39747BABDA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-11",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "AEFBBEB932DE5C9209748A1787FE2C2A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-11",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Pelotas",
+   "code": "9CC6E31A0CF010510E0D1943438D80F2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-11",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "F4C1E1B25D07D31F5921BD69B9612D89",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-11",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "F5E9B5ED60CCF6230E8C0B20DB566C02",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-11",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "9721F239B56F6B84C7220DCC44333478",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-11",
+   "mandante": "Rio Grande",
+   "placar": "2-3",
+   "visitante": "Internacional(SM)",
+   "code": "96303FC5CECF6714DEDBCEC750D62257",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-17",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "Juventude",
+   "code": "C35669B8D55E03484B3F2A2FFCE36225",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-17",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "1CB19690EAAE08C4B993E3CD6081C1A5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-18",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "20E47B1455804DC6F07717E1A602364F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-18",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Barroso-São José",
+   "code": "835644C203AA814E2B4ECBAAB877D622",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-18",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "09D14E503846562DF8A4E4FFE7C2AE85",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-18",
+   "mandante": "Rio Grande",
+   "placar": "0-WO",
+   "visitante": "Flamengo",
+   "code": "711AB1DFBF25BD70991DEF22BCF22491",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1969-05-21",
+   "mandante": "Pelotas",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "7B038047C7FBAFD4A6E6EAA55D988958",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-05-25",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "CC1092F9AD003F70FC2956538E219BAE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-05-25",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "EAD406A33E357F006AE5B6372E959439",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-05-25",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "43C2E6BF6387F7AE270602F7DFAB2F2C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-05-25",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "AF9B49E49B0FA039094F83DA29E6CBBF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-05-28",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "BE9D9E04906361894892B732EDCBB8AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-05-29",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "7FDCD6C446629036B00B7D1DE95BE677",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-01",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "F496275AEE90859896EEFE42F8872580",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-01",
+   "mandante": "Santa Cruz",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "6F8553C3408AF7DDBE25EC916EBC78D3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-01",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "D0FCBBCCC8356A5D838C8F98744E852C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-01",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "5925EA5D43DCB31E64B3801D8EEB7D8F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-05",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "345F6056197D366AEC53BC836F75B818",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-05",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "5711EB5D5467AEF9BFDD20C0F9288236",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-05",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "3A94FBAAC4EE8444087E7EFD505CE0C9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-05",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "2507D4C7C6849369573D76167388685D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-08",
+   "mandante": "Grêmio",
+   "placar": "5-1",
+   "visitante": "Gaúcho",
+   "code": "24488DB2ECD1A75DE15D15E99F8F5031",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-08",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "D6E10D8FFFD4DA0C174E04428DB8F5B2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-08",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "897E706D96F3CE10D5A5F4E7B2FEAF74",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-08",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "24225DFCD29D6632E7F1695DC6FAF2E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-14",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "696BC149CE2120E7D1478C16A3A99B42",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-15",
+   "mandante": "Internacional",
+   "placar": "3-2",
+   "visitante": "Brasil",
+   "code": "6E543FCD5356374CA4EA96DFAFBE0E29",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-22",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "EA3B361739B8D46DF4455B251B5FC881",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-22",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "2B8DC48ECA87FF4C0B5BEA634FF340CA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-22",
+   "mandante": "Brasil",
+   "placar": "5-3",
+   "visitante": "14 de Julho(PF)",
+   "code": "1C8A1D94C64F4D667176FF51185D36D8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-29",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "98195B050FCBBE4A59716AD1040B177E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-29",
+   "mandante": "Flamengo",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "F6DE325ACB298ECB0118BDEFF907C3D0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-06-29",
+   "mandante": "14 de Julho(PF)",
+   "placar": "3-2",
+   "visitante": "Santa Cruz",
+   "code": "9B2FA268A4FF98B4BFBFBF0344FE7B7F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-07-06",
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "FBF999B70891B4BAA290B0744F79E2BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-07-13",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "66F36074775B6878383EEF4216B36EC4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-08-24",
+   "mandante": "Flamengo",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "723681D990D2D26D63BB537944CE6310",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-08-30",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "48D4F830441CFCF473CAA492F7585DE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-08-30",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Flamengo",
+   "code": "E68024E77DBAD0CA83694D59FCC495B4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-08-31",
+   "mandante": "Brasil",
+   "placar": "3-3",
+   "visitante": "Santa Cruz",
+   "code": "9BC9E7248DF21BE64E513FC5538F725D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-04",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "F20B84B1252A88996452B5051DA24B22",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-06",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "47271ED9A3221B366060A403C38CA439",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-07",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "1E3C8403B698D63178DCA6255FA0EE83",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-07",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "9E5A5E1C8CFD1DEAC44AADDB21850DAB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-14",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "3AFDD5F8C6424D8FB80D2A12B2A17416",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-14",
+   "mandante": "Gaúcho",
+   "placar": "0-3",
+   "visitante": "Cruzeiro",
+   "code": "F7EE553ADD1036180BB7C00B0A78CA02",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-14",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "BE7ED07727AE1FFF0B72ED391F98E06B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-17",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "C77AAE9E2B3E234F7F4D21C555BD6A6C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-18",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "5BF49ED447A66426B6A97911B3C2E8EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-21",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Cruzeiro",
+   "code": "370148E6CD9402042D0D523492AC2BA4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-21",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "BFA903FCAD6E3C80AB5963DCD3A8B02A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-21",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "0F3B6C656797BEF8C2D84BA58E7A91D9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-28",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "Cruzeiro",
+   "code": "53124C3B9CFA8064FFBADE12F32417EE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-10-02",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "287FA6F52CB1041CBCAC1E7A8F77E448",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-10-05",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "B1DBBAEB14C8783DD0A285EFD2C8E05E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-10-14",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "B9C99FAF22699D7D655F5D6D2EF376BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-10-15",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "66D205577BE8A3F4D514334634DA2E01",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-10-19",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "AD9672CDBBE0E6A870FE8096AC256405",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-11-30",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "4634E3533A1F5086F2B55114A7F23EB6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-12-07",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "4CABABBC8400FB491A5C946AA9891AED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-12-07",
+   "mandante": "Gaúcho",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "A30EBA8BD7F6202A9D1CFC4AB74438A8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-12-14",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "DE36DBB496017618989EF476438BD0AD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-12-14",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "101D06EA072C725F7A717EEE301EED5E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-12-21",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "63ECDEEC8540D6065ED0578A2FBFD5F3",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DDD5FDF9BC1C594EE6F7F482886E00B5&lang=pt-br",
+ "temporada_fn": "1969",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Grêmio",
+ "campeao": "Internacional"
+}

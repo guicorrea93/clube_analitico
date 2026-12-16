@@ -142,6 +142,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1920
 
 - mando invertido no ogol — RSSSF Guarany de Bagé 1-0 Uruguaiana, ogol Uruguaiana 0-1 Guarany de Bagé (1920-11-21); fica a RSSSF
+- 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1921
 
@@ -173,6 +174,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Taquarense — clube que o ogol não tem; entra só pela RSSSF
 - 4 datas corrigidas (datas_corrigidas.csv; ex.: Bagé x Grêmio Santanense  -> 1925-11-15, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Juventude 3-1 Taquarense
 
 ### 1926
 
@@ -200,6 +202,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - Tabajara - Erechim — clube que o ogol não tem; entra só pela RSSSF
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Guarany de Bagé None-None Brasil de Pelotas
 
 ### 1927
 
@@ -222,6 +225,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Lajeadense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lajeadense)
 - Livramento — clube que o ogol não tem; entra só pela RSSSF
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Riograndense x Gaúcho  -> 1927-08-25, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Nacional (São Leopoldo) 3-1 Lajeadense
 
 ### 1928
 
@@ -247,6 +251,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventude
 - Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Cruzeiro-RS 4-1 Juventude
 
 ### 1930
 
@@ -276,6 +281,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Taquarense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Taquarense)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Brasil de Pelotas x São Paulo-RS  -> 1931-11-22, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 6 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Juventude 5-0 Taquarense
 
 ### 1932
 
@@ -288,6 +294,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Pelotas x Santa Cruz-RS  -> 1932-12-21, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Pelotas 6-1 São Paulo-RS
 
 ### 1933
 
@@ -303,6 +310,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Universal — clube que o ogol não tem; entra só pela RSSSF
 - Vitoriense — clube que o ogol não tem; entra só pela RSSSF
+- 5 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: São Paulo-RS 5-3 Vitoriense
 
 ### 1934
 
@@ -316,6 +324,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
+- 8 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Farroupilha 4-0 Cruzeiro do Sul (Jaguarão)
 
 ### 1935
 
@@ -338,6 +347,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Osório de Dom Pedrito — clube que o ogol não tem; entra só pela RSSSF
 - SC Rio Branco — clube que o ogol não tem; entra só pela RSSSF
 - 12 datas corrigidas (datas_corrigidas.csv; ex.: Juventude x Nacional (São Leopoldo)  -> 1935-09-29, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Riograndense 3-1 Tamandaré (Cachoeira do Sul)
 - vencedor da final pelos jogos (Grêmio Santanense) diferente do campeão oficial (Farroupilha); fica o oficial
 - vice pela Wikipédia: Grêmio (Futebol Nacional e Wikipédia (Grêmio); o 2º da tabela é o Grêmio Santanense)
 
@@ -353,6 +364,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
+- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Riograndense 5-2 Guarany (Cachoeira do Sul)
 
 ### 1937
 
@@ -366,6 +378,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Cruzeiro PF — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cruzeiro PF)
 - Ferroviário — clube que o ogol não tem; entra só pela RSSSF
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
+- 7 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: FC Riograndense 1-1 Brasil de Pelotas
 
 ### 1938
 
@@ -375,6 +388,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Esportivo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Esportivo-RS)
 - Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
 - Renner — clube que o ogol não tem; entra só pela RSSSF
+- 4 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Esportivo-RS 2-2 Juventude
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Guarany de Bagé
 
 ### 1939
@@ -386,6 +400,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Rio Branco - STV — clube que o ogol não tem; entra só pela RSSSF
 - 5 datas corrigidas (datas_corrigidas.csv; ex.: Gaúcho x Riograndense (Cruz Alta)  -> 1939-09-24, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 5 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Rio Branco (Santa Vitória do Palmar) 0-4 FC Riograndense
 
 ### 1940
 
@@ -400,6 +415,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Bancário x FC Riograndense  -> 1940-10-20, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 4 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Guarany (Cachoeira do Sul) 5-2 Couto
 
 ### 1941
 
@@ -410,6 +426,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Internacional x Novo Hamburgo  -> 1942-01-20, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 5 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Guarany (Cachoeira do Sul) 2-0 Riograndense
 
 ### 1942
 
@@ -421,6 +438,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Armour 0-3 Bagé
 
 ### 1943
 
@@ -492,6 +510,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - INTERNACIONAL — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - 3 datas corrigidas (datas_corrigidas.csv; ex.: Brasil de Pelotas x Uruguaiana  -> 1951-01-10, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vice pela Wikipédia: Novo Hamburgo (Wikipédia (Novo Hamburgo) e Futebol Nacional (Floriano, o nome antigo do Novo Hamburgo); o 2º da tabela é o Brasil de Pelotas)
 
 ### 1951
@@ -575,6 +594,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Bagé — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bagé)
 - Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
+- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: 14 de Julho 2-1 Bagé
 
 ### 1961
 
@@ -610,6 +630,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - 73 datas corrigidas (datas_corrigidas.csv; ex.: Internacional x Flamengo-RS  -> 1962-06-03, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 19 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 27 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Pelotas 1-1 Aimoré
 
 ### 1963
 
@@ -641,6 +663,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 106 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Pelotas  -> 1963-06-09, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 24 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1964
 
@@ -676,6 +699,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 102 datas corrigidas (datas_corrigidas.csv; ex.: Brasil de Pelotas x Guarany de Bagé  -> 1964-05-02, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 27 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1965
 
@@ -704,6 +728,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 100 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Pelotas  -> 1966-07-17, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 31 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - campeão pela lista oficial, Grêmio; o 1º pela soma dos jogos da última fase é Juventude (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1967
@@ -730,6 +755,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 101 datas corrigidas (datas_corrigidas.csv; ex.: Internacional x Guarany de Bagé  -> 1967-07-09, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 31 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1968
 
@@ -776,6 +802,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 159 datas corrigidas (datas_corrigidas.csv; ex.: Gaúcho x São José-RS  -> 1968-02-04, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 9 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1969
 
@@ -809,6 +836,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 176 datas corrigidas (datas_corrigidas.csv; ex.: Gaúcho x Juventude  -> 1969-01-26, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 22 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Rio Grande None-None Flamengo-RS
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Grêmio (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1970
@@ -857,6 +886,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - NOVO HAMBURGO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - 151 datas corrigidas (datas_corrigidas.csv; ex.: Ypiranga-RS x Gaúcho  -> 1970-02-21, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 18 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 21 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Grêmio 2-0 Inter de Santa Maria
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Grêmio (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1971
@@ -907,6 +938,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - Tamoio — clube que o ogol não tem; entra só pela RSSSF
 - 306 datas corrigidas (datas_corrigidas.csv; ex.: Tamoio x Internacional  -> 1971-01-24, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 44 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Guarani de Alegrete 1-1 Rio Grande
 
 ### 1972
 
@@ -953,6 +986,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sá Viana — clube que o ogol não tem; entra só pela RSSSF
 - Tamoio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tamoio)
 - 179 datas corrigidas (datas_corrigidas.csv; ex.: Internacional x Cruzeiro-RS  -> 1972-04-02, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 21 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vencedor da final pelos jogos (Brasil de Pelotas) diferente do campeão oficial (Internacional); fica o oficial
 - vice pela Wikipédia: Grêmio (Futebol Nacional (Grêmio) e Wikipédia (Grêmio); o 2º da tabela é o Brasil de Pelotas)
 
@@ -1001,6 +1035,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - 239 datas corrigidas (datas_corrigidas.csv; ex.: Gaúcho x Riograndense  -> 1972-08-13, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 81 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Atlético-RS 1-0 Esportivo-RS
 
 ### 1974
 
@@ -1028,7 +1064,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - NOVO HAMBURGO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - SÃO LUIZ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luiz)
 - 113 datas corrigidas (datas_corrigidas.csv; ex.: São José-RS x Riograndense  -> 1974-03-09, Futebol Nacional (jogo sem data na página; BRARS1-005))
-- campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Grêmio (desempate, jogo extra ou pontos tirados fora de campo)
+- 62 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Esportivo-RS 3-1 Caxias
+- campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Atlético-RS (desempate, jogo extra ou pontos tirados fora de campo)
 - vice pela Wikipédia: Grêmio (Futebol Nacional (Grêmio) e Wikipédia (Grêmio); o 2º da tabela é o Atlético-RS)
 
 ### 1975
@@ -1122,6 +1160,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sá Viana — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sá Viana)
 - São Luiz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luiz)
 - 11 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Internacional  -> 1976-07-28, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1977
 
@@ -1147,7 +1186,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Cruzeiro-RS tabela [9, 0, 5, 4, 3, 12] jogos [41, 9, 18, 14, 30, 49] — a tabela conta 9 jogos e as fontes trazem 41
 - tabela publicada x jogos — Segunda fase / -: Brasil de Pelotas tabela [9, 0, 3, 6, 1, 12] jogos [33, 7, 14, 12, 19, 33] — a tabela conta 9 jogos e as fontes trazem 33
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 157 jogos (ex.: Estrela-RS x Bagé, ogol 1977-04-27); fica a do ogol
-- 139 datas corrigidas (datas_corrigidas.csv; ex.: Estrela-RS x Bagé 1977-04-27 -> 1977-04-20, Futebol Nacional e RSSSF (o ogol dá a semana seguinte; BRARS1-007))
+- 156 datas corrigidas (datas_corrigidas.csv; ex.: Estrela-RS x Bagé 1977-04-27 -> 1977-04-20, Futebol Nacional e RSSSF (o ogol dá a semana seguinte; BRARS1-007))
 
 ### 1978
 
@@ -1216,6 +1255,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Esportivo-RS 1-0 Novo Hamburgo (None)
 - só na RSSSF (não achado no ogol): Santa Cruz-RS 0-1 Cruzeiro-RS (None)
 - 39 datas corrigidas (datas_corrigidas.csv; ex.: Santa Cruz-RS x São Paulo-RS  -> 1978-08-09, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 6 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Santa Cruz-RS 0-1 Cruzeiro-RS
 - 3 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1979
@@ -1486,6 +1527,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Inter de Santa Maria 2-0 Guarany-RS (None)
 - só na RSSSF (não achado no ogol): Caxias 0-0 Grêmio (None)
 - 41 datas corrigidas (datas_corrigidas.csv; ex.: Pelotas x Brasil de Pelotas  -> 1988-03-06, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 17 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1989
@@ -1618,6 +1660,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Pelotas 2-0 Guarany-RS (None)
 - só na RSSSF (não achado no ogol): Caxias 1-1 Juventude (None)
 - 5 datas corrigidas (datas_corrigidas.csv; ex.: Aimoré x Ypiranga-RS  -> 1990-04-15, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Caxias 1-1 Juventude
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1991
@@ -2087,7 +2130,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Internacional (1995-07-19)
 - só na RSSSF (não achado no ogol): Grêmio 3-3 São Luiz (1995-07-19)
 - só na RSSSF (não achado no ogol): São Luiz 1-5 Internacional (1995-07-22)
-- 71 datas corrigidas (datas_corrigidas.csv; ex.: São Luiz x Internacional 1995-07-22 -> 1995-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 72 datas corrigidas (datas_corrigidas.csv; ex.: São Luiz x Internacional 1995-07-22 -> 1995-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 47 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1996
 
@@ -2223,6 +2267,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Pratense 2-0 Rio Grande (None)
 - só na RSSSF (não achado no ogol): Rio Grande 2-1 São Paulo-RS (None)
 - 82 datas corrigidas (datas_corrigidas.csv; ex.: Taquariense x Aimoré  -> 1996-02-04, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 18 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1997
 
@@ -2266,6 +2311,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): GA Guarany 2-2 14 de Julho (None)
 - só na RSSSF (não achado no ogol): Novo Hamburgo 5-2 Palmeirense (None)
 - 41 datas corrigidas (datas_corrigidas.csv; ex.: Passo Fundo x SE São Borja  -> 1997-02-02, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 5 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Guarani V. Aires 3-1 Novo Hamburgo
 
 ### 1998
 

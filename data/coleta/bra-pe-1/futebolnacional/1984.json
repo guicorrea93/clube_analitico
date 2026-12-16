@@ -1,0 +1,1252 @@
+{
+ "jogos_registrados": "155",
+ "jogos_com_resultado": "155",
+ "gols": "418",
+ "completude": "55.03",
+ "campeao": "Náutico",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-03",
+   "mandante": "Náutico",
+   "placar": "8-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-03",
+   "mandante": "Sport",
+   "placar": "8-1",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-03",
+   "mandante": "Paulistano",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-03",
+   "mandante": "Sete de Setembro",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-06",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-06",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-06",
+   "mandante": "Central",
+   "placar": "3-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-06",
+   "mandante": "Paulistano",
+   "placar": "1-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-09",
+   "mandante": "Central",
+   "placar": "3-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-09",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-10",
+   "mandante": "Sete de Setembro",
+   "placar": "1-5",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-10",
+   "mandante": "Ferroviário",
+   "placar": "4-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-13",
+   "mandante": "Paulistano",
+   "placar": "2-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-13",
+   "mandante": "Central",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-13",
+   "mandante": "Ferroviário",
+   "placar": "3-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-13",
+   "mandante": "Sport",
+   "placar": "5-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-16",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-17",
+   "mandante": "Sete de Setembro",
+   "placar": "0-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-17",
+   "mandante": "Íbis",
+   "placar": "3-1",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-17",
+   "mandante": "Paulistano",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-20",
+   "mandante": "Paulistano",
+   "placar": "0-5",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-20",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-20",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-21",
+   "mandante": "Central",
+   "placar": "5-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-24",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-24",
+   "mandante": "América",
+   "placar": "5-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-24",
+   "mandante": "Sete de Setembro",
+   "placar": "WO-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-24",
+   "mandante": "Central",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-27",
+   "mandante": "Central",
+   "placar": "4-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-27",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-27",
+   "mandante": "Sport",
+   "placar": "4-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-06-28",
+   "mandante": "Náutico",
+   "placar": "4-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-01",
+   "mandante": "Paulistano",
+   "placar": "0-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-01",
+   "mandante": "Sete de Setembro",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-01",
+   "mandante": "Central",
+   "placar": "1-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-01",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-04",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-04",
+   "mandante": "Paulistano",
+   "placar": "2-3",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-04",
+   "mandante": "Central",
+   "placar": "4-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-04",
+   "mandante": "Sete de Setembro",
+   "placar": "1-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-05",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-08",
+   "mandante": "Paulistano",
+   "placar": "4-1",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-08",
+   "mandante": "Sete de Setembro",
+   "placar": "1-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-08",
+   "mandante": "Central",
+   "placar": "0-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-07-08",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase - Extra",
+   "data": "1984-07-11",
+   "mandante": "Sport",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": "[Pen 1-3] [Náutico campeão da 1a fase do 1o turno]"
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-07-16",
+   "mandante": "Náutico",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-07-16",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-07-22",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-07-22",
+   "mandante": "Sport",
+   "placar": "0-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-07-25",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-07-25",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-07-29",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-08-01",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-08-02",
+   "mandante": "América",
+   "placar": "1-3",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-08-05",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase - Extra",
+   "data": "1984-08-09",
+   "mandante": "Náutico",
+   "placar": "0-2",
+   "visitante": "Sport",
+   "nota": "[Sport campeão da 2a fase do 1o turno]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1984-08-12",
+   "mandante": "Sport",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": "[Pro 1-1] [Pen 3-4] [Náutico campeão do 1o turno]"
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-15",
+   "mandante": "Íbis",
+   "placar": "0-6",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-15",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-15",
+   "mandante": "Atlético",
+   "placar": "1-3",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-16",
+   "mandante": "América",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-16",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-19",
+   "mandante": "Náutico",
+   "placar": "8-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-19",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-19",
+   "mandante": "Santa Cruz",
+   "placar": "7-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-19",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-19",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-22",
+   "mandante": "Ferroviário",
+   "placar": "1-2",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-22",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-22",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-22",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-23",
+   "mandante": "Náutico",
+   "placar": "4-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-25",
+   "mandante": "Íbis",
+   "placar": "0-7",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-25",
+   "mandante": "Ferroviário",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-26",
+   "mandante": "Náutico",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-26",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-26",
+   "mandante": "Sete de Setembro",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-29",
+   "mandante": "Sete de Setembro",
+   "placar": "2-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-30",
+   "mandante": "Íbis",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-30",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-30",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-30",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-01",
+   "mandante": "Íbis",
+   "placar": "1-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-02",
+   "mandante": "América",
+   "placar": "2-3",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-02",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-02",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-02",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-05",
+   "mandante": "Sport",
+   "placar": "4-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-05",
+   "mandante": "Ferroviário",
+   "placar": "1-3",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-05",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-05",
+   "mandante": "Íbis",
+   "placar": "0-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-06",
+   "mandante": "Náutico",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-09",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-09",
+   "mandante": "Íbis",
+   "placar": "3-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-09",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-09",
+   "mandante": "Ferroviário",
+   "placar": "0-2",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-09",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-12",
+   "mandante": "Sport",
+   "placar": "5-0",
+   "visitante": "Ferroviário",
+   "nota": "[Sport campeão da 1a fase do 2o turno]"
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-12",
+   "mandante": "Íbis",
+   "placar": "0-9",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-12",
+   "mandante": "Santa Cruz",
+   "placar": "3-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-13",
+   "mandante": "Náutico",
+   "placar": "1-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-13",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1984-09-16",
+   "mandante": "Sete de Setembro",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1984-09-16",
+   "mandante": "Central",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1984-09-19",
+   "mandante": "Sete de Setembro",
+   "placar": "0-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1984-09-19",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1984-09-23",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1984-09-23",
+   "mandante": "Central",
+   "placar": "1-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1984-09-26",
+   "mandante": "Náutico",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1984-09-26",
+   "mandante": "Central",
+   "placar": "0-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1984-09-30",
+   "mandante": "Sport",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1984-09-30",
+   "mandante": "Sete de Setembro",
+   "placar": "1-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase - Extra",
+   "data": "1984-10-03",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "nota": "[Santa Cruz campeão da 2a fase do 2o turno]"
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1984-10-07",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": "[Pro 2-0] [Santa Cruz campeão do 2o turno]"
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-10",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-10",
+   "mandante": "Sport",
+   "placar": "5-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-10",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-11",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-14",
+   "mandante": "Náutico",
+   "placar": "3-2",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-14",
+   "mandante": "Santa Cruz",
+   "placar": "4-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-14",
+   "mandante": "Sport",
+   "placar": "3-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-14",
+   "mandante": "Sete de Setembro",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-17",
+   "mandante": "Sport",
+   "placar": "1-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-17",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-17",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-18",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-21",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-21",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-21",
+   "mandante": "Central",
+   "placar": "2-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-21",
+   "mandante": "Sete de Setembro",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-24",
+   "mandante": "Sport",
+   "placar": "6-2",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-24",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-24",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-25",
+   "mandante": "Náutico",
+   "placar": "0-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-27",
+   "mandante": "Sport",
+   "placar": "3-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-27",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-27",
+   "mandante": "Sete de Setembro",
+   "placar": "2-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-27",
+   "mandante": "Central",
+   "placar": "6-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-31",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-31",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-31",
+   "mandante": "Central",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-11-01",
+   "mandante": "Íbis",
+   "placar": "0-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1984-11-04",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1984-11-04",
+   "mandante": "Sete de Setembro",
+   "placar": "0-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1984-11-11",
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1984-11-11",
+   "mandante": "Sete de Setembro",
+   "placar": "0-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1984-11-15",
+   "mandante": "Sete de Setembro",
+   "placar": "1-4",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1984-11-15",
+   "mandante": "Central",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1984-11-18",
+   "mandante": "Sete de Setembro",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1984-11-18",
+   "mandante": "Central",
+   "placar": "2-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1984-11-25",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1984-11-25",
+   "mandante": "Sport",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Final",
+   "data": "1984-11-28",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Náutico",
+   "nota": "[Náutico campeão do 3o turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1984-12-02",
+   "mandante": "Náutico",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": "[Náutico campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2391AC08F51576BB172F14729969EB84&lang=pt-br"
+}

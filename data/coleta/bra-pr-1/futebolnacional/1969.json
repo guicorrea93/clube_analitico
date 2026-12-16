@@ -1,0 +1,1653 @@
+{
+ "jogos_registrados": "182",
+ "jogos_com_resultado": "179",
+ "gols": "515",
+ "completude": "60.04",
+ "artilheiro": "Paquito (União Bandeirante) 21 gols",
+ "observacoes": "Coritiba campeão e Ferroviário e União Bandeirante foram vice. Paraná (Z. Norte) e Primavera (Z. Sul) foram rebaixados.",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1969-01-25",
+   "mandante": "Água Verde",
+   "placar": "0-1",
+   "visitante": "Seleto",
+   "code": "2567EE59152C56A41FC2610045FEBAAA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-01-26",
+   "mandante": "Apucarana FC",
+   "placar": "0-0",
+   "visitante": "Paraná(L)",
+   "code": "9943EA67220510B879B71ECB015D64FE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-01-26",
+   "mandante": "CAFE",
+   "placar": "0-7",
+   "visitante": "Coritiba",
+   "code": "F28F9AC97E1496C4965C1B7DE6E57FF3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-01-26",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "1E8AA5969042F7878EF9AB0CB56020DD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-01-26",
+   "mandante": "Londrina FR",
+   "placar": "4-1",
+   "visitante": "Primavera",
+   "code": "0530FBDEE3EEF10272CA118CC1A298F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-01-26",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "2C49F000B968EB166A919872251B1A52",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-01-26",
+   "mandante": "União Bandeirante",
+   "placar": "3-0",
+   "visitante": "Grêmio Oeste",
+   "code": "02B268ABE0668E359F049FBD683AD1A9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-01",
+   "mandante": "Água Verde",
+   "placar": "5-1",
+   "visitante": "CAFE",
+   "code": "3A37F2D15DB15A4BC6818C25F4AEB22B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-02",
+   "mandante": "Seleto",
+   "placar": "1-3",
+   "visitante": "Primavera",
+   "code": "ABCAC18391838DFE06A0E1829172D10A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-02",
+   "mandante": "Londrina FR",
+   "placar": "4-1",
+   "visitante": "Grêmio Oeste",
+   "code": "957C784E94F5C29A298C970A2DB7C4F1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-02",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "3B5991419E88185E4AB5F02D5337FFB3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-02",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Paraná(L)",
+   "code": "C00FFE5791CAD587A4D2D60F9391736D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-02",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "1-2",
+   "visitante": "Apucarana FC",
+   "code": "A941EB89FAAFF3149CCB7F64B0538051",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-02",
+   "mandante": "Paranavaí",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "code": "BD414B108B67073675288A19C1880C46",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-08",
+   "mandante": "Primavera",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "3C73F4C4E78FDA725C5A7A2F3E9C6552",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-09",
+   "mandante": "Seleto",
+   "placar": "0-1",
+   "visitante": "Londrina FR",
+   "code": "54BEF7CB1F884BD7C176AE3EA1AD9300",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-09",
+   "mandante": "Apucarana FC",
+   "placar": "2-1",
+   "visitante": "CAFE",
+   "code": "EC5AEDE95C244B3C00A2A003F51B860D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-09",
+   "mandante": "Paraná(L)",
+   "placar": "2-2",
+   "visitante": "União Bandeirante",
+   "code": "E2708BCF35E7FA9C3A3F643C9820A248",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-09",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "C0354F04677BC995747882868C1EA514",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-09",
+   "mandante": "Ferroviário",
+   "placar": "5-0",
+   "visitante": "Água Verde",
+   "code": "F05B26D65A55A85D35B6EA592AA583C8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-15",
+   "mandante": "Água Verde",
+   "placar": "1-2",
+   "visitante": "União Bandeirante",
+   "code": "E62369EAC7F61A9A8750583CC73845CE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-16",
+   "mandante": "Primavera",
+   "placar": "2-2",
+   "visitante": "Apucarana FC",
+   "code": "270982D07C4F4DE72BCA276C09C9A8FF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-16",
+   "mandante": "CAFE",
+   "placar": "3-2",
+   "visitante": "Grêmio Maringá¹",
+   "code": "CA43EEB2C3DBFFE687042D9EDF193CCA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-16",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "63A2D28A49AE2AB244E9A6B4D4F5A1D0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-16",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Grêmio Oeste",
+   "code": "A863FD5CBBADB89C38C05FF3D5C8E733",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-16",
+   "mandante": "Londrina FR",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "0285ED356164792453738F161D164675",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-16",
+   "mandante": "Seleto",
+   "placar": "2-0",
+   "visitante": "Paraná(L)",
+   "code": "45F818163A245A72C48C9AEF65D150CA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-22",
+   "mandante": "Água Verde",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "6ED463BD252F84B21C44DCA52E3E98AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-23",
+   "mandante": "Apucarana FC",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "11CACE8277280C008F7976CA4680DFC3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-23",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "code": "393D6A66598C693BD22D8F8F196BE4FE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-23",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Seleto",
+   "code": "6BBE1E0995161AB9D57FAF528EF4FFE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-23",
+   "mandante": "CAFE",
+   "placar": "1-0",
+   "visitante": "Londrina FR",
+   "code": "9656C3C812675021DC1B435A1E9FAC36",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-23",
+   "mandante": "Paraná(L)",
+   "placar": "0-2",
+   "visitante": "Primavera",
+   "code": "8B107810F492E27FDB9235F499B226B3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-02-23",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "3-2",
+   "visitante": "União Bandeirante",
+   "code": "992D292C9376A7780F59DDF693576D62",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-01",
+   "mandante": "Primavera",
+   "placar": "0-2",
+   "visitante": "Grêmio Oeste",
+   "code": "92761B8223AE57FA3FF7DF56C9EDCB85",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-02",
+   "mandante": "Londrina FR",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "411CB16874DEA6A4C50199808B3C4564",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-02",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Paraná(L)",
+   "code": "6F317AAFC2C3AD4E6E6A894E133B72E5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-02",
+   "mandante": "Paranavaí",
+   "placar": "2-1",
+   "visitante": "CAFE",
+   "code": "C338DDCAC5B0767101953F4D16B5C683",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-02",
+   "mandante": "Seleto",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá¹",
+   "code": "84DDFAC7BD0CC255E299759BCC9B90E9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-02",
+   "mandante": "União Bandeirante",
+   "placar": "4-1",
+   "visitante": "Atlético",
+   "code": "4B56229C9DA7FBC2B98F2DD89549BF7D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-02",
+   "mandante": "Apucarana FC",
+   "placar": "1-2",
+   "visitante": "Água Verde",
+   "code": "0D655D92F0C75BF39182424930B19E03",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-08",
+   "mandante": "Água Verde",
+   "placar": "7-3",
+   "visitante": "Grêmio Oeste",
+   "code": "AF2871C8A447726F595427E822D8C16B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-09",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Apucarana FC",
+   "code": "8E99647DBFE3A2143C88819B51D9FB40",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-09",
+   "mandante": "União Bandeirante",
+   "placar": "4-4",
+   "visitante": "Primavera",
+   "code": "78DFF70DFD672E60F57D9DC3EAF31CD5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-09",
+   "mandante": "CAFE",
+   "placar": "3-0",
+   "visitante": "Seleto",
+   "code": "7504D41E50C2F10C99BE17A9A816A46B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-09",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Paraná(L)",
+   "code": "4B9854A463F30EC7CD290D831226F7C5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-09",
+   "mandante": "Londrina FR",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "code": "7A03CB0D763F9F2E55C2DBDB0D4BEC9F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-09",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "1D46AFC34228BBFC7C66004ED793ABA7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-15",
+   "mandante": "Primavera",
+   "placar": "1-2",
+   "visitante": "Paranavaí",
+   "code": "2F8A005C0FD23A5BA5C522253CCC9819",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-16",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-1",
+   "visitante": "CAFE",
+   "code": "3B6469365AF8DFC644301F83FF2565C3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-16",
+   "mandante": "Apucarana FC",
+   "placar": "4-1",
+   "visitante": "Londrina FR",
+   "code": "02003D9400D1A8ADFCA8FD21EA3BD702",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-16",
+   "mandante": "Seleto",
+   "placar": "3-5",
+   "visitante": "União Bandeirante",
+   "code": "998A0688DFC94EAC86BB298B5C0D416A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-16",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "code": "592302EAB1E4239DBF86940979A1F4C3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-16",
+   "mandante": "Paraná(L)",
+   "placar": "1-0",
+   "visitante": "Água Verde",
+   "code": "EAC24697F43DF7513707A30E512D4908",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-22",
+   "mandante": "Primavera",
+   "placar": "3-0",
+   "visitante": "CAFE",
+   "code": "4E9D87F524FA7105CD5DB6268D65CCB9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-23",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Seleto",
+   "code": "ECDD1902ED05EEADB280EEBE1E58B14B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-23",
+   "mandante": "Londrina FR",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá¹",
+   "code": "21CFF597EFBA9C720D2F0ACF67422816",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-23",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "code": "630BE868DE9646B6A3A0A41410E2842C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-23",
+   "mandante": "Água Verde",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "B2DB4C9FBFC217853E7B3FF4F14A738E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-23",
+   "mandante": "Paranavaí",
+   "placar": "2-0",
+   "visitante": "Apucarana FC",
+   "code": "BE44C2C528B35AB3DBB196E94FA6A5BD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-23",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-0",
+   "visitante": "Paraná(L)",
+   "code": "7ED87C2C072134AE1EDE65B4187A5131",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-29",
+   "mandante": "Primavera",
+   "placar": "0-4",
+   "visitante": "Água Verde",
+   "code": "6D4B0689082B543C880BF149026A4A8D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-30",
+   "mandante": "Apucarana FC",
+   "placar": "0-2",
+   "visitante": "União Bandeirante",
+   "code": "30297513B9AF1EA24EB80E01B737CE32",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-30",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Seleto",
+   "code": "17532C1C89590E6F00E25FAFC21718BC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-30",
+   "mandante": "Grêmio Oeste",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "DC52B5BCB67FB6FBE97E8B9EACCE0F91",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-30",
+   "mandante": "CAFE",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "405894F418A6119ECD7F0852B9523848",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-30",
+   "mandante": "Paranavaí",
+   "placar": "4-0",
+   "visitante": "Londrina FR",
+   "code": "05ED7862FDC2BE9CEDE1DA9831310592",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-03-30",
+   "mandante": "Paraná(L)",
+   "placar": "3-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "83B08A30D0425BB62285AE1AAB87501C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-02",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "0-3",
+   "visitante": "Coritiba",
+   "code": "234132639679C599D0A022A3644C0417",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-05",
+   "mandante": "Atlético",
+   "placar": "4-1",
+   "visitante": "Grêmio Oeste",
+   "code": "E87ED0651FE85F073387E52ABFF43838",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-05",
+   "mandante": "Ferroviário",
+   "placar": "4-0",
+   "visitante": "CAFE",
+   "code": "6852B4762124ACDEA05E217846CB3BA4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-06",
+   "mandante": "União Bandeirante",
+   "placar": "4-0",
+   "visitante": "Londrina FR",
+   "code": "4D3466B390BD1C4FF2C6359BF46CF2D7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-06",
+   "mandante": "Seleto",
+   "placar": "1-2",
+   "visitante": "Apucarana FC",
+   "code": "9AC522900AE3B360D5CB5AE9F301F6F7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-06",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "4-3",
+   "visitante": "Água Verde",
+   "code": "C43E4274A3D8CB20201C3093CAB7C381",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-06",
+   "mandante": "Paraná(L)",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "AEC91BFB090B57A02AB394AD1D6E9D0E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-06",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Primavera",
+   "code": "784988E818B3DCAD365A8A11BC5AB542",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-12",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "3CD0690C4F56E128B004B1EBD1E2C563",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-12",
+   "mandante": "Primavera",
+   "placar": "0-3",
+   "visitante": "Ferroviário",
+   "code": "D337629812C85D42CB978C31871A5D98",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-13",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Água Verde",
+   "code": "3C63B8256D16ABBDA24256EE6D964B60",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-13",
+   "mandante": "Londrina FR",
+   "placar": "2-1",
+   "visitante": "Paraná(L)",
+   "code": "445A7295376A98AE1E88B2EAAEC41ED7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-13",
+   "mandante": "Seleto",
+   "placar": "2-2",
+   "visitante": "Paranavaí",
+   "code": "7D7696A0414A1C8578B4961D06BB29C3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-13",
+   "mandante": "CAFE",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "B9A4B493290A980EF9FD7EC249847004",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-13",
+   "mandante": "Apucarana FC",
+   "placar": "1-1",
+   "visitante": "Grêmio Oeste",
+   "code": "3CDFDB7D4C1170AE168A1DF2EA283FC6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-19",
+   "mandante": "Água Verde",
+   "placar": "3-2",
+   "visitante": "Londrina FR",
+   "code": "950225F163885BC811F264FD518BD6E9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-19",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Apucarana FC",
+   "code": "C932681C967731D796EA90D86ADBF32E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-20",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "3EA7A2BE4E23979832B3A472E520F761",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-20",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-1",
+   "visitante": "Primavera",
+   "code": "A5E4A442107293A2E446046E87AE645D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-20",
+   "mandante": "Grêmio Oeste",
+   "placar": "0-1",
+   "visitante": "Seleto",
+   "code": "F0117E9C7821EA121C62CF54DADECCF5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-20",
+   "mandante": "Paraná(L)",
+   "placar": "2-1",
+   "visitante": "CAFE",
+   "code": "6B4BC1186AD347B95B6497684474CB0F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-20",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "8C82F31E4684821169B327E6E8932D5A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-26",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "CAFE",
+   "code": "3E2B420A5B50177E883AA638A4A09D6D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-27",
+   "mandante": "Paraná(L)",
+   "placar": "1-1",
+   "visitante": "Apucarana FC",
+   "code": "D98F132E8D80DF2C5D24DF14E8086B71",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-27",
+   "mandante": "Seleto",
+   "placar": "2-2",
+   "visitante": "Água Verde",
+   "code": "BBF271368C4F8B6AB06074F8E128F0FD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-27",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Paranavaí",
+   "code": "968505AEA87C9CB7651FB28B54853171",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-27",
+   "mandante": "Primavera",
+   "placar": "0-1",
+   "visitante": "Londrina FR",
+   "code": "D1EBBBB6D473DAB23D27322A99FA638E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-27",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "4-2",
+   "visitante": "Ferroviário",
+   "code": "BDBD56D286160665A5030AE99529E039",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-04-27",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-2",
+   "visitante": "União Bandeirante",
+   "code": "FA2D0359C0CE6F1CD1CCA822D96BC8E5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-01",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-4",
+   "visitante": "Grêmio Maringá¹",
+   "code": "4B71D645A8D6A69993A0AB7922E2F24F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-03",
+   "mandante": "Primavera",
+   "placar": "0-3",
+   "visitante": "Seleto",
+   "code": "33395B06397532E04A42F9CE02EB9D3C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-04",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-0",
+   "visitante": "Londrina FR",
+   "code": "DF4A22946D895B166CF72325E388E2DD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-04",
+   "mandante": "CAFE",
+   "placar": "2-0",
+   "visitante": "Água Verde",
+   "code": "6EC4B9CE01F191A57F3B22E03AF7767F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-04",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "73C2F9C0008B073625B666ECA2276297",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-04",
+   "mandante": "Paraná(L)",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "44D6B76DC8340698D3BC239FA5750970",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-04",
+   "mandante": "Apucarana FC",
+   "placar": "0-2",
+   "visitante": "Grêmio Maringá¹",
+   "code": "0232612D933492756E68974D3C507199",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-04",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "A92A0A509D4CB07AEE12DCA16E66601E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-10",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Primavera",
+   "code": "8E6C68EE439F3A903DBF29FEEE873F5E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-11",
+   "mandante": "Água Verde",
+   "placar": "0-2",
+   "visitante": "Ferroviário",
+   "code": "1698253DAD95B9E709423D09A595267F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-11",
+   "mandante": "Londrina FR",
+   "placar": "4-4",
+   "visitante": "Seleto",
+   "code": "E484C4ED90C69A4D5233051D46B97D1A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-11",
+   "mandante": "CAFE",
+   "placar": "1-0",
+   "visitante": "Apucarana FC",
+   "code": "47501ED32DC8D6B91FF20B0C36E8EFC1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-11",
+   "mandante": "União Bandeirante",
+   "placar": "4-2",
+   "visitante": "Paraná(L)",
+   "code": "DE3DF9AC32D8307358FED7C222E98994",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-11",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "E2F936EF7EB3948DD436CF93ECA94627",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-11",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "1-0",
+   "visitante": "Grêmio Oeste",
+   "code": "D22DCCA5FBFA02FDB434E0141FBD00C0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-14",
+   "mandante": "Paraná(L)",
+   "placar": "3-2",
+   "visitante": "Seleto",
+   "code": "8C89AACBC36903EF1C80320F4D522B8D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-17",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Londrina FR",
+   "code": "32AD598A3C26CBEC5E939F87D8010F85",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-18",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "894F6CCCDD1B9046C084217D90C830CF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-18",
+   "mandante": "Apucarana FC",
+   "placar": "4-0",
+   "visitante": "Primavera",
+   "code": "18D4BF6D5F02B84CE1454A8DE589C1A6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-18",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "code": "A111C9839DEF34E277082F4208466566",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-18",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-1",
+   "visitante": "CAFE",
+   "code": "BAA5111DD77150FBB1AC106BDE44BFDD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-18",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Água Verde",
+   "code": "668362D7FC252896EA662FB32C6EE04C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-18",
+   "mandante": "Primavera",
+   "placar": "3-1",
+   "visitante": "Paraná(L)",
+   "code": "BC493F8495F524E56FF4D70D96AE32CE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-25",
+   "mandante": "Ferroviário",
+   "placar": "0-2",
+   "visitante": "Grêmio Oeste",
+   "code": "63C3D66A83AE6BA9E90616A7E5FA8114",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-25",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Apucarana FC",
+   "code": "5BA815912DDBEA643A789DA5D069EB23",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-25",
+   "mandante": "Paranavaí",
+   "placar": "0-1",
+   "visitante": "Água Verde",
+   "code": "76E10EB60FF494386D52A72081AF906E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-25",
+   "mandante": "Seleto",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "68E75BDE4F25FC81B713AC5B9375B86D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-25",
+   "mandante": "Londrina FR",
+   "placar": "2-1",
+   "visitante": "CAFE",
+   "code": "2EF8B0E5A9BBD106320CBFF8B76D5208",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-25",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "DA5DA071658C88E6F80F4F45AF1AD1BB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-05-31",
+   "mandante": "Água Verde",
+   "placar": "0-0",
+   "visitante": "Apucarana FC",
+   "code": "A9ABEC57D4BB247013F64726E0FDCB32",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-01",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Londrina FR",
+   "code": "9D6F8FE29B2B6082CC8C20137052558B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-01",
+   "mandante": "Paraná(L)",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "code": "80FDD602F6BCFC8A5CF402325BDE2886",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-01",
+   "mandante": "CAFE",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "B90FC59F2D3AF87AC1BD8C18C5A0FE62",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-01",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-1",
+   "visitante": "Seleto",
+   "code": "2F7396B997C8B1A6651ED6A92F0D1BF1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-07",
+   "mandante": "Primavera",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "7FA1BFAC2ADCED4114B657E9522D5DDB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-08",
+   "mandante": "Apucarana FC",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "4463B2D59D1226C5D67FDE6B5F1A2206",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-08",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-0",
+   "visitante": "Água Verde",
+   "code": "659E84A4D3CE4E1D29BB347E626C97A0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-08",
+   "mandante": "Seleto",
+   "placar": "1-1",
+   "visitante": "CAFE",
+   "code": "C65B3733D66597AD1AA0FED89CB1C643",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-08",
+   "mandante": "Paraná(L)",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "CC629AD79D71AC853E50756B0E4F46F1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-08",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Londrina FR",
+   "code": "0CFBC6E28776F4386D634F02D11D3128",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-08",
+   "mandante": "Paranavaí",
+   "placar": "3-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "48A434CA9B2C56EC5D882840AAEFEDD7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-14",
+   "mandante": "Ferroviário",
+   "placar": "3-2",
+   "visitante": "Atlético",
+   "code": "CFE375B569261547DEA3655DCAFC5678",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-15",
+   "mandante": "Água Verde",
+   "placar": "4-0",
+   "visitante": "Paraná(L)",
+   "code": "F4EE49887C89BC0E9F138D71C5AB770E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-15",
+   "mandante": "Paranavaí",
+   "placar": "2-2",
+   "visitante": "Primavera",
+   "code": "7F48C697C665D9834964FEF227ADC642",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-15",
+   "mandante": "CAFE",
+   "placar": "3-1",
+   "visitante": "Grêmio Oeste",
+   "code": "94F77F8C0C49C17570C29B320DE29A9D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-15",
+   "mandante": "Londrina FR",
+   "placar": "3-0",
+   "visitante": "Apucarana FC",
+   "code": "FEA1CDD0BEC7ABE1EAD712E6CC20F2FF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-15",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "AEEDAE71ECE5E7BD47BE5EE08A8FE393",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-18",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-5",
+   "visitante": "Primavera",
+   "code": "1286F3BEB490892E06251CECEC29ACB9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-18",
+   "mandante": "Atlético",
+   "placar": "3-3",
+   "visitante": "União Bandeirante",
+   "code": "E708760095E48D9CC8931E1330D4EEE6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-22",
+   "mandante": "Seleto",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "1F905E12A64C63CB45865B686D5F530B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-22",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "4-2",
+   "visitante": "Londrina FR",
+   "code": "003FAF53C949BA946AECA46D8E7C041C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-22",
+   "mandante": "CAFE",
+   "placar": "2-0",
+   "visitante": "Primavera",
+   "code": "E2FD52C84B17BCA6867D1593E0A51CED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-22",
+   "mandante": "Ferroviário",
+   "placar": "3-0",
+   "visitante": "União Bandeirante",
+   "code": "14EC09142F25BD3FDB38EEC5707E2955",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-22",
+   "mandante": "Apucarana FC",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "8BA5D3E539265483B6B58010115D07B6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-22",
+   "mandante": "Paraná(L)",
+   "placar": "2-2",
+   "visitante": "Grêmio Oeste",
+   "code": "3A3A0A7F2C1AA509AF2620A53624D90C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-22",
+   "mandante": "Atlético",
+   "placar": "-",
+   "visitante": "Água Verde",
+   "code": "AFD94FB4BC8684A74091C5D6AB6D7129",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-28",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "CAFE",
+   "code": "466E751F96FB2E7809B785B5E3266815",
+   "nota": "[Nair 88]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-29",
+   "mandante": "União Bandeirante",
+   "placar": "8-1",
+   "visitante": "Apucarana FC",
+   "code": "8CA26EB69B5828F703066AFA224D105D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-29",
+   "mandante": "Seleto",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "code": "2C413C54EC7AB6D3C49349F89E2E9962",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-29",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Grêmio Oeste",
+   "code": "01D14264403B3BFCC55E42CC37C0846B",
+   "nota": "[Kosileck (2) 10'30, 72'30, Kruguer 19, Servílio 86]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-29",
+   "mandante": "Londrina FR",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "F65C85BE9CA37C58C13A31CB5AC67289",
+   "nota": "[Gauchinho 42]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-29",
+   "mandante": "Água Verde",
+   "placar": "0-0",
+   "visitante": "Primavera",
+   "code": "B4B7E671123E829D786DE7AB2776120A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-29",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-2",
+   "visitante": "Paraná(L)",
+   "code": "19CAD0AA93155B7678C90C6BBC4E7234",
+   "nota": "[Edegard (2) 58, 82 | Ciro 55, Tatá 60]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-06",
+   "mandante": "Londrina FR",
+   "placar": "4-1",
+   "visitante": "União Bandeirante",
+   "code": "1804F4ED3DB1E035E150AE9B812C2EF3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-06",
+   "mandante": "Apucarana FC",
+   "placar": "2-2",
+   "visitante": "Seleto",
+   "code": "F8F4029306AA4BA78A2F685551C51ACF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-06",
+   "mandante": "Paranavaí",
+   "placar": "0-1",
+   "visitante": "Paraná(L)",
+   "code": "00AD3A90E7AEE9EB2D78CDAB6BFC42C9",
+   "nota": "[Zé Leite 90] [Alguns jornais registraram o jogo como 0-0 pois após o gol no fim do jogo o árbitro encerrou a partida informando empate mas na súmula registrou 0-1.]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-06",
+   "mandante": "Primavera",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "8A55E7E4243E7C7F00100A26258142FB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-06",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "C7A049B021B7994EA677669C8CDD3273",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-06",
+   "mandante": "CAFE",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "code": "41DBD03267DAADBCB715EA63FD031AB9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-06",
+   "mandante": "Água Verde",
+   "placar": "-",
+   "visitante": "Grêmio Maringá¹",
+   "code": "75895D0727861C9110C957672DE689E1",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-09",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Seleto",
+   "code": "72729C1B7D0464905DC566BC0EF7FBB6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-12",
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "Primavera",
+   "code": "FA6CA49AB9D7FA5462F049BBA34D1464",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-13",
+   "mandante": "Água Verde",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "9E120CF24DCEB3AA8898870ACA1BF376",
+   "nota": "[Lucas ?f]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-13",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "4-1",
+   "visitante": "Atlético",
+   "code": "72B7B480084226AAC3FB55007D1B69DD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-13",
+   "mandante": "Paraná(L)",
+   "placar": "0-1",
+   "visitante": "Londrina FR",
+   "code": "3782128AD06C1CA2FA5817405747B3E4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-13",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Seleto",
+   "code": "80F89F3A3E8121C24C8FF350FFCFFFF6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-13",
+   "mandante": "União Bandeirante",
+   "placar": "4-1",
+   "visitante": "CAFE",
+   "code": "12484059C0A02ED730CD55A3D4BDD431",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-13",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-1",
+   "visitante": "Apucarana FC",
+   "code": "77A5DC8CBDFA53DDD3DFE079F0A7EDBC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-20",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "A2DFC81DD7C21386DC565B2210074058",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-20",
+   "mandante": "Londrina FR",
+   "placar": "3-4",
+   "visitante": "Água Verde",
+   "code": "7B31EF0F7CA543C1F656ED874E2AE2A4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-20",
+   "mandante": "Apucarana FC",
+   "placar": "2-1",
+   "visitante": "Ferroviário",
+   "code": "03BEFBA67C52C4BE6408D5799BF4B870",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-20",
+   "mandante": "Seleto",
+   "placar": "2-0",
+   "visitante": "Grêmio Oeste",
+   "code": "C72B398737F86F01C7A4E03F691E5301",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-20",
+   "mandante": "CAFE",
+   "placar": "3-2",
+   "visitante": "Paraná(L)",
+   "code": "13992EFF91E2273843EEA7C260FB8402",
+   "nota": "[Rubens (3) 15p, 67, 75p | Tatá (2) 43, 79]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-20",
+   "mandante": "União Bandeirante",
+   "placar": "3-0",
+   "visitante": "Paranavaí",
+   "code": "5A74AAEAC8D215CE5F803A526BF0896B",
+   "nota": "[Carlinhos (2) 25, 74, Paquito 77]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-20",
+   "mandante": "Primavera",
+   "placar": "-",
+   "visitante": "Grêmio Maringá¹",
+   "code": "80DC04ADABF333FA89C32C2D450A33DB",
+   "nota": "[Cancelado]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=424E7717F8766512270928781E7D194B&lang=pt-br",
+ "temporada_fn": "1969",
+ "campeao_fn": "Coritiba",
+ "vice_fn": "Ferroviário União Bandeirante (*) Dividido",
+ "campeao": "Coritiba"
+}

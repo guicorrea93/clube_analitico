@@ -173,7 +173,8 @@
   "uf": "CE",
   "cidade": "Limoeiro do Norte",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-ce-1"
   ]
  },
  "11646": {
@@ -5862,7 +5863,7 @@
  "35176": {
   "clube": "Espírito Santo FC",
   "uf": "ES",
-  "cidade": "Alegre",
+  "cidade": "Anchieta",
   "competicoes": [
    "bra-serie-d"
   ]
@@ -9256,14 +9257,6 @@
   "clube": "Cutuba",
   "uf": "CE",
   "cidade": "Fortaleza",
-  "competicoes": [
-   "bra-ce-1"
-  ]
- },
- "rs-ce1-esporte-limoeiro": {
-  "clube": "Esporte Limoeiro",
-  "uf": "CE",
-  "cidade": "Limoeiro do Norte",
   "competicoes": [
    "bra-ce-1"
   ]

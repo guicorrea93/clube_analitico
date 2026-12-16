@@ -449,6 +449,10 @@ def _al1984(t: str) -> str:
 _POR_PAGINA: list[tuple[str, list]] = [
     ("al1984.htm", [(_al1984, None, "do 2º turno em diante, a página repete a de 1983 (D-58)")]),
     ("al1988.htm", [(_al1988, None, "dia/mês na frente, \"??/??\" e jogos só com \"won\", \"lost\" ou \"drew\"")]),
+    # 2022: a volta da seletiva da Copa do Brasil é contra o Cruzeiro, o mesmo da ida (ogol 8651156 e Futebol Nacional:
+    # CSA 3-0 Cruzeiro Arapiraca, 02/05); a página escreve "Murici" (BRAL1-004)
+    ("al2022.htm", [(r"(\[May 02\]\nCSA[ \t]+3-0[ \t]+)Murici\b", r"\1Cruzeiro",
+                     "volta da seletiva contra o Cruzeiro (a página dá Murici)")]),
     ("al2023.htm", [(_dia_mes_hora, None, "dia/mês e hora na frente do jogo")]),
     ("al2025.htm", [(_data_hora_2025, None, "hora depois da data"), (_wo_traco, None, "W.O. \"W-O\" sem dizer quem venceu")]),
 ]

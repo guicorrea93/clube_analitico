@@ -33,7 +33,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0004,Portuguesa,Cléber,28,,normal,RSSSF
 2001-0004,Portuguesa,Édson Pelé,72,,normal,RSSSF
 2001-0004,União São João,Robinho,68,,normal,RSSSF
-2001-0005,Ponte Preta,Lima,49,,normal,RSSSF
+2001-0005,Ponte Preta,Lima,49,,contra,RSSSF
 2001-0006,Inter de Limeira,Paulinho,31,,normal,RSSSF
 2001-0006,União Barbarense,Johnson,48,,normal,RSSSF
 2001-0006,União Barbarense,Mauro,56,,normal,RSSSF
@@ -46,7 +46,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0008,Botafogo-SP,Gauchinho,90,1,normal,RSSSF
 2001-0008,Botafogo-SP,Jadílson,86,,normal,RSSSF
 2001-0008,Palmeiras,Claudecir,46,,normal,RSSSF
-2001-0008,Palmeiras,Maurício,51,,normal,RSSSF
+2001-0008,Palmeiras,Maurício,51,,contra,RSSSF
 2001-0008,Palmeiras,Alex,55,,normal,RSSSF
 2001-0009,Ponte Preta,Washington,33,,normal,RSSSF
 2001-0009,Ponte Preta,Washington,52,,penalti,RSSSF
@@ -70,7 +70,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0013,Santos,Robert,82,,normal,RSSSF
 2001-0013,Santos,Rodrigão,86,,normal,RSSSF
 2001-0013,Santos,Rodrigão,89,,normal,RSSSF
-2001-0014,Rio Branco-SP,Rogério Pinheiro,86,,normal,RSSSF
+2001-0014,Rio Branco-SP,Rogério Pinheiro,86,,contra,RSSSF
 2001-0014,Rio Branco-SP,Rafael,90,3,penalti,RSSSF
 2001-0014,São Paulo,França,10,,normal,RSSSF
 2001-0015,São Caetano,César,46,,normal,RSSSF
@@ -104,7 +104,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0021,Ponte Preta,Washington,72,,normal,RSSSF
 2001-0023,Botafogo-SP,Neto,73,,normal,RSSSF
 2001-0023,Botafogo-SP,Rogério,87,,normal,RSSSF
-2001-0023,União São João,Anderson Silva,10,,normal,RSSSF
+2001-0023,União São João,Anderson Silva,10,,contra,RSSSF
 2001-0024,São Caetano,Magrão,16,,normal,RSSSF
 2001-0024,São Caetano,Wágner,20,,normal,RSSSF
 2001-0024,Inter de Limeira,Alex Rossi,1,,normal,RSSSF
@@ -3831,6 +3831,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0016,XV de Piracicaba,Breitner,,,normal,RSSSF
 2014-0016,São Bernardo,Marino,,,normal,RSSSF
 2014-0016,São Bernardo,Bady,,,normal,RSSSF
+2014-0017,Corinthians,Paolo Guerrero,,,normal,RSSSF
 2014-0018,São Paulo,Luis Fabiano,,,normal,RSSSF
 2014-0018,São Paulo,Ademilson,,,normal,RSSSF
 2014-0018,São Paulo,Osvaldo,,,normal,RSSSF
@@ -3864,6 +3865,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0029,Comercial-RP,Rodrigo Jesus,,,normal,RSSSF
 2014-0029,Comercial-RP,Marcelo Toscano,,,normal,RSSSF
 2014-0030,Osasco Audax,Thiago Silvy,,,normal,RSSSF
+2014-0032,Paulista,David,,,normal,RSSSF
+2014-0032,Paulista,David,,,normal,RSSSF
+2014-0032,Ituano,Anderson Sales,,,normal,RSSSF
+2014-0032,Ituano,Rafael Silva,,,normal,RSSSF
+2014-0032,Ituano,Gian,,,contra,RSSSF
 2014-0034,Portuguesa,Giovanni,,,normal,RSSSF
 2014-0034,Botafogo-SP,Mike,,,normal,RSSSF
 2014-0034,Botafogo-SP,Wellington Bruno,,,normal,RSSSF
@@ -3882,7 +3888,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0037,São Paulo,Ewandro,,,normal,RSSSF
 2014-0037,Rio Claro,Léo Costa,,,normal,RSSSF
 2014-0037,Rio Claro,André Luiz,,,normal,RSSSF
-2014-0037,Rio Claro,Álvaro Pereira,,,normal,RSSSF
+2014-0037,Rio Claro,Álvaro Pereira,,,contra,RSSSF
 2014-0038,Palmeiras,Marquinhos Gabriel,,,normal,RSSSF
 2014-0039,XV de Piracicaba,Pipico,,,normal,RSSSF
 2014-0039,XV de Piracicaba,Adriano Ferreira,,,normal,RSSSF
@@ -3901,6 +3907,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0043,Rio Claro,Léo Costa,,,normal,RSSSF
 2014-0044,Bragantino,Léo Jaime,,,normal,RSSSF
 2014-0044,Bragantino,Léo Jaime,,,normal,RSSSF
+2014-0045,Osasco Audax,Velicka,,,normal,RSSSF
+2014-0045,Osasco Audax,Velicka,,,normal,RSSSF
+2014-0045,Osasco Audax,Camacho,,,normal,RSSSF
+2014-0045,Osasco Audax,Thiago Silvy,,,normal,RSSSF
+2014-0045,Portuguesa,Henrique,,,normal,RSSSF
+2014-0045,Portuguesa,Henrique,,,normal,RSSSF
 2014-0046,Ponte Preta,Ferrugem,,,normal,RSSSF
 2014-0046,Ponte Preta,Alemão,,,normal,RSSSF
 2014-0046,Corinthians,Uendel,,,normal,RSSSF
@@ -3921,7 +3933,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0052,Portuguesa,Henrique,,,normal,RSSSF
 2014-0053,Ponte Preta,Adrianinho,,,normal,RSSSF
 2014-0054,Bragantino,Tássio,,,normal,RSSSF
-2014-0054,Bragantino,Felipe,,,normal,RSSSF
+2014-0054,Bragantino,Felipe,,,contra,RSSSF
 2014-0055,XV de Piracicaba,Jonathan Cafu,,,normal,RSSSF
 2014-0055,Palmeiras,França,,,normal,RSSSF
 2014-0055,Palmeiras,Alan Kardec,,,normal,RSSSF
@@ -3948,6 +3960,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0063,São Paulo,Rogério Ceni,,,normal,RSSSF
 2014-0064,Palmeiras,Mendieta,,,normal,RSSSF
 2014-0064,Osasco Audax,Denilson,,,normal,RSSSF
+2014-0066,Mogi Mirim,Mirita,,,normal,RSSSF
+2014-0066,Corinthians,Mirita,,,contra,RSSSF
 2014-0067,Paulista,David,,,normal,RSSSF
 2014-0067,Penapolense,Alexandro,,,normal,RSSSF
 2014-0067,Penapolense,Alexandro,,,normal,RSSSF
@@ -3990,10 +4004,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0083,Osasco Audax,Didi,,,normal,RSSSF
 2014-0084,Penapolense,Douglas Tanque,,,normal,RSSSF
 2014-0084,Penapolense,Liel,,,normal,RSSSF
-2014-0084,Portuguesa,Luiz Gustavo,,,normal,RSSSF
+2014-0084,Portuguesa,Luiz Gustavo,,,contra,RSSSF
 2014-0085,Ponte Preta,Bruno Silva,,,normal,RSSSF
-2014-0086,Oeste,played in São José do Rio Preto,,,normal,RSSSF
-2014-0086,Corinthians,Lelê; Romarinho,,,normal,RSSSF
+2014-0086,Oeste,Lelê,,,normal,RSSSF
+2014-0086,Corinthians,Romarinho,,,normal,RSSSF
 2014-0086,Corinthians,Jadson,,,normal,RSSSF
 2014-0087,Palmeiras,Alan Kardec,,,normal,RSSSF
 2014-0088,Santos,Leandro Damião,,,normal,RSSSF
@@ -4098,8 +4112,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0123,Ponte Preta,Alemão,,,normal,RSSSF
 2014-0123,Ponte Preta,César,,,normal,RSSSF
 2014-0123,Rio Claro,Thiago Cristian,,,normal,RSSSF
-2014-0124,Corinthians,Antônio Carlos,,,normal,RSSSF
-2014-0124,Corinthians,Antônio Carlos,,,normal,RSSSF
+2014-0124,Corinthians,Antônio Carlos,,,contra,RSSSF
+2014-0124,Corinthians,Antônio Carlos,,,contra,RSSSF
 2014-0124,São Paulo,Rodrigo Caio,,,normal,RSSSF
 2014-0124,São Paulo,Ganso,,,normal,RSSSF
 2014-0124,São Paulo,Luís Fabiano,,,normal,RSSSF
@@ -4196,6 +4210,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0155,Penapolense,Guaru,,,normal,RSSSF
 2014-0155,Penapolense,Douglas Tanque,,,normal,RSSSF
 2014-0156,Ituano,Marcelinho,,,normal,RSSSF
+2014-0157,Ituano,Cristian,,,normal,RSSSF
+2014-0158,Santos,Cícero,,,normal,RSSSF
 2015-0001,Bragantino,Esquerdinha,83,,normal,RSSSF
 2015-0002,Osasco Audax,Rafael Longuine,90,3,normal,RSSSF
 2015-0002,Palmeiras,Leandro Pereira,6,,normal,RSSSF
@@ -5285,6 +5301,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0062,Novorizontino,Juninho,12,,normal,RSSSF
 2018-0062,Novorizontino,Leandro Silva,17,,normal,RSSSF
 2018-0062,Novorizontino,Franci,44,,normal,RSSSF
+2018-0065,Corinthians,Rodriguinho,39,,normal,RSSSF
+2018-0065,Corinthians,Clayson,38,,normal,RSSSF
 2018-0069,Santos,Gabriel Barbosa,29,,normal,RSSSF
 2018-0069,Santos,Eduardo Sasha,42,,normal,RSSSF
 2018-0070,Mirassol,André Luis,37,,normal,RSSSF
@@ -5315,6 +5333,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0104,Corinthians,Maycon,44,,normal,RSSSF
 2018-0105,Palmeiras,Willian,11,,normal,RSSSF
 2018-0106,São Paulo,Nenê,48,,normal,RSSSF
+2018-0108,Corinthians,Rodriguinho,47,,normal,RSSSF
 2018-0109,Palmeiras,Borja,7,,normal,RSSSF
 2018-0110,Corinthians,Rodriguinho,1,,normal,RSSSF
 2019-0002,Santos,Jean Mota,78,,normal,RSSSF
@@ -6047,11 +6066,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0058,Guarani,Giovanni Augusto,28,,normal,RSSSF
 2022-0058,Guarani,Diogo Mateus,70,,normal,RSSSF
 2022-0060,São Paulo,Eder,21,,normal,RSSSF
-2022-0060,São Paulo,Eduardo Bauermann,65,,normal,RSSSF
+2022-0060,São Paulo,Eduardo Bauermann,65,,contra,RSSSF
 2022-0060,São Paulo,Rodrigo Nestor,70,,normal,RSSSF
 2022-0061,Bragantino,Bruno Praxedes,37,,normal,RSSSF
 2022-0061,Bragantino,Luan Cândido,46,,normal,RSSSF
-2022-0061,Bragantino,Willean Lepo,86,,normal,RSSSF
+2022-0061,Bragantino,Willean Lepo,86,,contra,RSSSF
 2022-0066,Corinthians,Gustavo Mosquito,79,,normal,RSSSF
 2022-0069,Botafogo-SP,Dudu,45,,normal,RSSSF
 2022-0071,São Paulo,Calleri,1,,normal,RSSSF
@@ -6077,6 +6096,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0090,Ferroviária-SP,Vidal,22,,normal,RSSSF
 2022-0090,Ferroviária-SP,Bruno Mezenga,46,,normal,RSSSF
 2022-0096,Corinthians,Roger Guedes,60,,normal,RSSSF
+2022-0098,Bragantino,Artur,40,,normal,RSSSF
+2022-0099,Palmeiras,Raphael Veiga,2,,normal,RSSSF
+2022-0099,Palmeiras,Rony,54,,normal,RSSSF
 2022-0104,Palmeiras,Danilo,21,,normal,RSSSF
 2022-0104,Palmeiras,Zé Rafael,29,,normal,RSSSF
 2022-0104,Palmeiras,Raphael Veiga,47,,normal,RSSSF
@@ -6378,6 +6400,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0094,São Bernardo,Silvinho,87,,normal,RSSSF
 2024-0096,Novorizontino,Fabrício Daniel,9,,normal,RSSSF
 2024-0096,Novorizontino,Rômulo,52,,normal,RSSSF
+2024-0098,Bragantino,Thiago Borbas,40,,normal,RSSSF
+2024-0098,Bragantino,Thiago Borbas,57,,normal,RSSSF
+2024-0098,Bragantino,Vitinho,60,,normal,RSSSF
 2024-0102,Palmeiras,Endrick,54,,normal,RSSSF
 2025-0002,Mirassol,Gabriel,3,,normal,RSSSF
 2025-0002,Mirassol,Gabriel,7,,normal,RSSSF

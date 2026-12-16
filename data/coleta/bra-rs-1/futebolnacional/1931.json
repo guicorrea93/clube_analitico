@@ -1,0 +1,168 @@
+{
+ "jogos_registrados": "17",
+ "jogos_com_resultado": "13",
+ "gols": "56",
+ "completude": "53.55",
+ "artilheiro": "Artigas (Grêmio) 3 gols",
+ "observacoes": "Grêmio campeão e Guarani(A) vice-campeão. Participantes: Zona Litoral: Bagé, 15 de Novembro(DP), São Paulo, Vitoriense, Brasil Obs: Brasil classificado para a Fase Final Zona da Fronteira: Guarani(A) Obs: Guarani de Alegrete classificado para a Fase Final Zona da Serra: Riograndense(SM), 14 de Julho(PF) Obs: Riograndense(SM) classificado para a Fase Final Zona Centro: Grêmio Obs: Grêmio classificado para a Fase Final Zona Nordeste: Juventude, Taquarense, Guarany(MSJ) atual Guarani(AR), Lajeadense, Novo Hamburgo Obs: Novo Hamburgo classificado para a Fase Final",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Riograndense(SM)",
+   "placar": "-",
+   "visitante": "14 de Julho(PF)",
+   "code": "C1D55E16C255855AA8E82A03E5E17ABC",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Juventude",
+   "placar": "5-0",
+   "visitante": "Taquarense",
+   "code": "2181D6B566FE82B0C9DBCA5865FDA270",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Taquarense",
+   "code": "C6A43156A9A36459876613072475991B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Novo Hamburgo",
+   "placar": "4-2",
+   "visitante": "Juventude",
+   "code": "50AD6880946052A0900A48B85FF77153",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Guarany",
+   "placar": "4-1",
+   "visitante": "Lageadense",
+   "code": "D29930B8EE2910BCBBD18E166F69718E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Lageadense",
+   "placar": "4-0",
+   "visitante": "Guarany",
+   "code": "4646CDDA4F46F584CC18C4E52C7E4728",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Juventude",
+   "placar": "-",
+   "visitante": "Novo Hamburgo",
+   "code": "80E776055B1D48E05AFE32495C3CD050",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____ - Jogo Extra",
+   "data": null,
+   "mandante": "Lageadense",
+   "placar": "-",
+   "visitante": "Guarany",
+   "code": "983E674A7168613DCE880DFD9F055005",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Novo Hamburgo",
+   "placar": "3-1",
+   "visitante": "Guarany",
+   "code": "6B06842963F78F29645CE30AD2A9C12B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "São Paulo",
+   "placar": "5-0",
+   "visitante": "Vitoriense",
+   "code": "995985F02165AF03B1DE7A908C7CBE48",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Bagé",
+   "placar": "-",
+   "visitante": "15 de Novembro(DP)",
+   "code": "B1A5268BF1545F0D1C7FD4DD679A5549",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Zona Litoral - Semifinal",
+   "data": "1931-11-22",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "São Paulo",
+   "code": "717CC654D064E79675100F1863877FE0",
+   "nota": ""
+  },
+  {
+   "fase": "Zona Litoral - Final",
+   "data": "1931-11-29",
+   "mandante": "Brasil",
+   "placar": "4-1",
+   "visitante": "Bagé",
+   "code": "4FE75D063AC5A7F13AE3DA9D80BCF6EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1931-12-17",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "08C5D375F167F942828B26C24E7F65F1",
+   "nota": "[Luiz Carvalho 52, Nenê 78p]"
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1931-12-20",
+   "mandante": "Grêmio",
+   "placar": "7-1",
+   "visitante": "Riograndense(SM)",
+   "code": "BA4A7543FCA44AFB95821B42D1A6609D",
+   "nota": "[Nenê 10, Russo 21, Foguinho (2) 38, 46, Artigas (2) 56, 63, Lacy 73 | Zeca 17]"
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1931-12-25",
+   "mandante": "Guarani(A)",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "D2294655894057C34D3F4CA95E46C8C9",
+   "nota": "[Janota 30, Rômulo 72 | Eugênio 02]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1931-12-27",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Guarani(A)",
+   "code": "74643010B35A1C6ACFC55D1EEBFAD850",
+   "nota": "[Luiz Carvalho 55, Lacy 60, Artigas 65]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EA492803A7C19FCA2094D205417D5E66&lang=pt-br",
+ "temporada_fn": "1931",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Guarani(A)",
+ "campeao": "Grêmio"
+}

@@ -1,0 +1,42 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "17",
+ "completude": "53.17",
+ "artilheiro": null,
+ "observacoes": "Atlético campeão e Operário vice-campeão",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Matarazzo",
+   "placar": "2-7",
+   "visitante": "Rio Branco",
+   "code": "05623B3CFBEEA053C10BF2E73EEA87E4",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1937-02-28",
+   "mandante": "Operário",
+   "placar": "4-3",
+   "visitante": "Rio Branco",
+   "code": "C24FEBD493348BB693558BEAE7F8FC85",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1937-04-11",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "C48C37601B77DD8D51519D6F3BA881E0",
+   "nota": "[Operário desistiu]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=CDEBA44DE07BCF80A1BF2D54F0FEFFA8&lang=pt-br",
+ "temporada_fn": "1936",
+ "campeao_fn": "Athletico",
+ "vice_fn": "Operário",
+ "campeao": "Athletico"
+}

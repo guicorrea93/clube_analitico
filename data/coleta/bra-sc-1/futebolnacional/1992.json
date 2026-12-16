@@ -1,0 +1,1628 @@
+{
+ "jogos_registrados": "202",
+ "jogos_com_resultado": "202",
+ "gols": "418",
+ "completude": "56.63",
+ "campeao": "Brusque",
+ "artilheiro": "Zé Mello (Internacional) 16 gols",
+ "observacoes": "A 1ª Fase foi dividida em 2 turnos : 1º Turno : Taça Cidade de Brusque 2º Turno : Taça Cidade de Lages Os vencedores dos 2 turnos decidem a 1a Fase e o vencedor conquista a Taça Governador do Estado, A 2ª Fase é toda no modelo mata-mata baseado na classificação da primeira fase (1º x 8º, 2º x 7º, ...). O campeão catarinense ganha a Taça Irmãos Figueiró.",
+ "jogos": [
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-05",
+   "mandante": "Concórdia EC",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-05",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-05",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-05",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-07",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-09",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-09",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-12",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-12",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-12",
+   "mandante": "Brusque",
+   "placar": "2-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-12",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-12",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-15",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-18",
+   "mandante": "Tubarão FC",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-18",
+   "mandante": "Blumenau EC",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-18",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-18",
+   "mandante": "Chapecoense",
+   "placar": "3-2",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-19",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-19",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-22",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-22",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-22",
+   "mandante": "Concórdia EC",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-22",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-22",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-26",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-26",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-26",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-26",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-26",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-26",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-29",
+   "mandante": "Figueirense",
+   "placar": "0-4",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-29",
+   "mandante": "Concórdia EC",
+   "placar": "2-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-29",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-29",
+   "mandante": "Joinville",
+   "placar": "1-2",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-29",
+   "mandante": "Internacional",
+   "placar": "3-3",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-07-29",
+   "mandante": "Caçadorense",
+   "placar": "4-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-02",
+   "mandante": "Tubarão FC",
+   "placar": "2-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-02",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-02",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-02",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-02",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-02",
+   "mandante": "Brusque",
+   "placar": "4-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-08",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-08",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-09",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-09",
+   "mandante": "Araranguá",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-09",
+   "mandante": "Tubarão FC",
+   "placar": "2-2",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-12",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-12",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-16",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-16",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-16",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-16",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-16",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-16",
+   "mandante": "Concórdia EC",
+   "placar": "0-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-22",
+   "mandante": "Criciúma",
+   "placar": "4-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-23",
+   "mandante": "Brusque",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-23",
+   "mandante": "Concórdia EC",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-23",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-23",
+   "mandante": "Araranguá",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-23",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-26",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-26",
+   "mandante": "Brusque",
+   "placar": "1-2",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-26",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-26",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-26",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-29",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-30",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-30",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-30",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-30",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-08-30",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-02",
+   "mandante": "Marcílio Dias",
+   "placar": "4-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-02",
+   "mandante": "Tubarão FC",
+   "placar": "2-2",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-02",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-02",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-02",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-02",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-06",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-06",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-06",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-06",
+   "mandante": "Concórdia EC",
+   "placar": "1-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-06",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1992-09-06",
+   "mandante": "Internacional",
+   "placar": "0-6",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno - Final",
+   "data": "1992-09-09",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno - Final",
+   "data": "1992-09-12",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Araranguá",
+   "nota": "[Criciúma campeão do 1° Turno]"
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-20",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-20",
+   "mandante": "Blumenau EC",
+   "placar": "1-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-20",
+   "mandante": "Concórdia EC",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-20",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-20",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-20",
+   "mandante": "Marcílio Dias",
+   "placar": "3-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-20",
+   "mandante": "Caçadorense",
+   "placar": "2-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-24",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-24",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-24",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-24",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-24",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-25",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-27",
+   "mandante": "Araranguá",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-27",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-27",
+   "mandante": "Juventus",
+   "placar": "1-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-27",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-27",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-27",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-27",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-29",
+   "mandante": "Chapecoense",
+   "placar": "3-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-29",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-29",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-29",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-29",
+   "mandante": "Concórdia EC",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-29",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-09-29",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-04",
+   "mandante": "Brusque",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-04",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-04",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-04",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-04",
+   "mandante": "Juventus",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-04",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-04",
+   "mandante": "Caçadorense",
+   "placar": "3-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-07",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-07",
+   "mandante": "Concórdia EC",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-07",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-07",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-07",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-08",
+   "mandante": "Tubarão FC",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-09",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-11",
+   "mandante": "Concórdia EC",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-11",
+   "mandante": "Blumenau EC",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-11",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-11",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-11",
+   "mandante": "Brusque",
+   "placar": "3-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-11",
+   "mandante": "Caçadorense",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-11",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-14",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-17",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-18",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-18",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-18",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-18",
+   "mandante": "Tubarão FC",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-18",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-18",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-21",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-21",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-21",
+   "mandante": "Blumenau EC",
+   "placar": "0-3",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-21",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-21",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-21",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-21",
+   "mandante": "Concórdia EC",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-25",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-25",
+   "mandante": "Concórdia EC",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-25",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-25",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-25",
+   "mandante": "Blumenau EC",
+   "placar": "1-3",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-25",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-25",
+   "mandante": "Tubarão FC",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-27",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-28",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-28",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-28",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-28",
+   "mandante": "Brusque",
+   "placar": "3-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-28",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-10-29",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-01",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-01",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-01",
+   "mandante": "Concórdia EC",
+   "placar": "2-2",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-01",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-01",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-01",
+   "mandante": "Araranguá",
+   "placar": "2-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-01",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-04",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-04",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-04",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-04",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-04",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-04",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-06",
+   "mandante": "Blumenau EC",
+   "placar": "1-2",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-08",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-08",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-08",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-08",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-08",
+   "mandante": "Tubarão FC",
+   "placar": "0-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-08",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1992-11-08",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno - Final",
+   "data": "1992-11-11",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno - Final",
+   "data": "1992-11-15",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Joinville",
+   "nota": "[Pro 0-0] [Criciúma campeão do 2° Turno]"
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1992-11-18",
+   "mandante": "Brusque",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1992-11-22",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": "[Pro 2-0] [Criciúma campeão da 1ª Fase - Taça Governador do Estado]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "1992-11-26",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "1992-11-26",
+   "mandante": "Chapecoense",
+   "placar": "3-3",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "1992-11-26",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "1992-11-26",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "1992-11-29",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "1992-11-29",
+   "mandante": "Brusque",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "1992-11-29",
+   "mandante": "Araranguá",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "1992-11-29",
+   "mandante": "Joinville",
+   "placar": "3-2",
+   "visitante": "Internacional",
+   "nota": "[Pro 3-1]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1992-12-02",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1992-12-02",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1992-12-05",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[Pro 0-1]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1992-12-06",
+   "mandante": "Brusque",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Pro 0-0]"
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1992-12-09",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1992-12-13",
+   "mandante": "Brusque",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": "[Pro 1-0] [Brusque campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A3F1967FD68A5E9C75692D93C1A35D90&lang=pt-br"
+}

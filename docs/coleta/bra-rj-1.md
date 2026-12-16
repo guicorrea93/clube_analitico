@@ -23,31 +23,31 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1906 | RSSSF + ogol | 6 | 30 (30) | 137 | 0 | 0 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1907 | RSSSF + ogol | 4 | 12 (12) | 40 | 0 | 0 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1906 | RSSSF + ogol | 6 | 30 (30) | 134 | 0 | 1 / 0 | Fluminense | RSSSF (classificação geral publicada) |
+| 1907 | RSSSF + ogol | 4 | 12 (12) | 39 | 0 | 0 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1908 | RSSSF + ogol | 6 | 30 (30) | 103 | 0 | 1 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1909 | RSSSF + ogol | 7 | 31 (30) | 172 | 0 | 0 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1910 | RSSSF + ogol | 6 | 28 (30) | 157 | 0 | 0 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1911 | RSSSF + ogol | 4 | 12 (12) | 48 | 0 | 0 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1912 AFRJ | RSSSF + ogol | 7 | 27 (30) | 134 | 0 | 1 / 2 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1909 | RSSSF + ogol | 7 | 31 (30) | 171 | 0 | 0 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1910 | RSSSF + ogol | 6 | 28 (30) | 156 | 0 | 0 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1911 | RSSSF + ogol | 4 | 12 (12) | 50 | 0 | 0 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1912 AFRJ | RSSSF + ogol | 7 | 27 (30) | 138 | 0 | 1 / 2 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1912 LMSA | RSSSF + ogol | 8 | 55 (56) | 266 | 0 | 0 / 0 | Paysandu-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1913 | RSSSF + ogol | 10 | 67 (66) | 261 | 0 | 0 / 1 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1913 | RSSSF + ogol | 10 | 66 (66) | 254 | 0 | 0 / 1 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1914 | RSSSF + ogol | 7 | 42 (42) | 166 | 0 | 1 / 0 | Flamengo | RSSSF (classificação geral publicada) |
-| 1915 | RSSSF + ogol | 8 | 44 (42) | 211 | 0 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1915 | RSSSF + ogol | 8 | 44 (42) | 210 | 0 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1916 | RSSSF + ogol | 8 | 45 (42) | 173 | 0 | 0 / 1 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1917 | RSSSF + ogol | 11 | 91 (90) | 398 | 0 | 0 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1918 | RSSSF + ogol | 11 | 92 (90) | 428 | 0 | 0 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1919 | RSSSF + ogol | 11 | 92 (90) | 403 | 0 | 0 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1917 | RSSSF + ogol | 11 | 91 (90) | 396 | 0 | 0 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1918 | RSSSF + ogol | 11 | 92 (90) | 426 | 0 | 0 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1919 | RSSSF + ogol | 11 | 91 (90) | 397 | 0 | 1 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1920 | RSSSF + ogol | 10 | 90 (90) | 400 | 0 | 1 / 0 | Flamengo | RSSSF (classificação geral publicada) |
 | 1921 | RSSSF + ogol | 14 | 87 (44) | 338 | 0 | 2 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF + ogol | 14 | 86 (43) | 311 | 0 | 0 / 2 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1923 | RSSSF + ogol | 16 | 112 (57) | 451 | 0 | 1 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 LMDT | RSSSF + ogol | 23 | 153 (156) | 542 | 2 | 1 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 AMEA | RSSSF + ogol | 8 | 57 (56) | 266 | 0 | 1 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1925 | RSSSF + ogol | 12 | 91 (90) | 399 | 2 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1925 | RSSSF + ogol | 12 | 91 (90) | 395 | 2 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1926 | RSSSF + ogol | 10 | 91 (90) | 478 | 0 | 0 / 1 | São Cristóvão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1927 | RSSSF + ogol | 10 | 90 (90) | 468 | 0 | 1 / 0 | Flamengo | RSSSF (classificação geral publicada) |
-| 1928 | RSSSF + ogol | 11 | 100 (100) | 430 | 0 | 0 / 1 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1928 | RSSSF + ogol | 11 | 100 (100) | 429 | 0 | 0 / 1 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1929 | RSSSF + ogol | 11 | 114 (113) | 465 | 0 | 0 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 | RSSSF + ogol | 11 | 111 (110) | 454 | 0 | 0 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1931 | RSSSF + ogol | 11 | 112 (113) | 455 | 0 | 0 / 1 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -99,7 +99,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1972 | RSSSF + ogol | 12 | 125 (125) | 253 | 0 | 4 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF + ogol | 12 | 114 (114) | 258 | 0 | 1 / 3 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF + ogol | 12 | 126 (125) | 272 | 0 | 3 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1975 | RSSSF + ogol | 12 | 166 (165) | 441 | 0 | 2 / 2 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1975 | RSSSF + ogol | 12 | 165 (165) | 436 | 0 | 2 / 2 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF + ogol | 15 | 212 (209) | 503 | 0 | 5 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF + ogol | 15 | 212 (211) | 505 | 0 | 1 / 2 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF + ogol | 12 | 132 (132) | 339 | 0 | 2 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -122,9 +122,9 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1994 | RSSSF + ogol | 12 | 79 (79) | 179 | 0 | 3 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF + ogol | 17 | 170 (169) | 447 | 5 | 6 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF + ogol | 12 | 132 (132) | 344 | 0 | 4 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 12 | 113 (112) | 295 | 1 | 3 / 4 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF + ogol | 12 | 85 (56) | 221 | 0 | 0 / 3 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 13 | 112 (92) | 306 | 3 | 6 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 12 | 113 (112) | 293 | 1 | 3 / 4 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF + ogol | 12 | 85 (56) | 219 | 0 | 0 / 3 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 13 | 112 (92) | 290 | 3 | 4 / 2 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 14 | 153 (113) | 454 | 3 | 8 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 16 | 131 (101) | 397 | 0 | 5 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 12 | 148 (146) | 468 | 0 | 4 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -157,20 +157,17 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1906
 
-- tabela publicada x jogos — Fase única / -: Paysandu-RJ tabela [10, 7, 0, 3, 26, 12] jogos [10, 7, 0, 3, 27, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Rio Cricket tabela [10, 6, 0, 4, 23, 9] jogos [10, 6, 0, 4, 24, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Bangu tabela [10, 3, 0, 7, 13, 18] jogos [10, 3, 0, 7, 13, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Football and Athletic tabela [10, 1, 0, 9, 2, 55] jogos [10, 1, 0, 9, 3, 55] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo anulado fica de fora (1): F. ATHLETIC C 5-2 RIACHUELO F. C — jogo anotado depois da fonte, no fim da página (4/11/1906): o Riachuelo não jogou o campeonato de 1906 (não está na tabela nem no ogol)
 
 ### 1907
 
 - título dividido entre Fluminense e Botafogo: terminaram empatados (Botafogo 10 pontos e Fluminense 8 na tabela da RSSSF, os dois com 2 pontos perdidos), não houve acordo sobre o desempate e a LMSA acabou sem declarar campeão; em 1996 a FERJ declarou os dois campeões (RSSSF; Lance; Wikipédia). O pacote tem o Fluminense em campeao, o Botafogo em co_campeao e o vice vazio (D-07, como o Paulista 1973)
 - tabela publicada x jogos — Fase única / -: Botafogo tabela [6, 5, 0, 1, 14, 9] jogos [6, 5, 0, 1, 15, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Fluminense tabela [6, 5, 0, 1, 15, 5] jogos [6, 5, 0, 1, 16, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Football and Athletic tabela [6, 1, 0, 5, 2, 9] jogos [6, 1, 0, 5, 2, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Fluminense tabela [6, 5, 0, 1, 15, 5] jogos [6, 4, 0, 2, 15, 5] — placar diverge entre RSSSF e ogol em Fluminense x Football and Athletic (None-None x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase única / -: Football and Athletic tabela [6, 1, 0, 5, 2, 9] jogos [6, 2, 0, 4, 2, 10] — placar diverge entre RSSSF e ogol em Fluminense x Football and Athletic (None-None x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Paysandu-RJ x Fluminense, ogol 1907-06-16); fica a do ogol
 - jogo só no ogol, incluído em Fase única: Botafogo 1-0 Football and Athletic (1907-09-29)
+- campeão pela lista oficial, Fluminense; o 1º pela soma dos jogos da última fase é Botafogo (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1908
 
@@ -190,10 +187,8 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 ### 1909
 
 - tabela publicada x jogos — Fase única / -: Fluminense tabela [10, 8, 2, 0, 45, 8] jogos [10, 8, 2, 0, 54, 8] — placar diverge entre RSSSF e ogol em Riachuelo-RJ x Fluminense (2-8 x 2-7) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Fase única / -: Botafogo tabela [10, 7, 2, 1, 53, 6] jogos [10, 7, 2, 1, 54, 6] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: América-RJ tabela [10, 6, 2, 2, 28, 11] jogos [10, 6, 2, 2, 29, 11] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Riachuelo-RJ tabela [10, 3, 1, 6, 12, 32] jogos [11, 3, 1, 7, 14, 36] — a tabela conta 10 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase única / -: Haddock Lobo tabela [10, 1, 2, 7, 13, 53] jogos [10, 1, 2, 7, 13, 54] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Mangueira tabela [10, 0, 1, 9, 4, 45] jogos [8, 0, 1, 7, 4, 45] — a tabela conta 10 jogos e as fontes trazem 8
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bangu
 - Bangu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bangu)
@@ -206,11 +201,11 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - W.O. do ogol incluído: Botafogo x Mangueira (1909-09-12), vitória do Botafogo pela tabela publicada
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: America-RJ x Mangueira (1909-10-03)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Fluminense x Mangueira (1909-10-10)
+- 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (0-WO: O Haddock Lobo não compareceu; D-59 A, BRARJ1-010))
 
 ### 1910
 
-- tabela publicada x jogos — Fase única / -: América-RJ tabela [10, 7, 0, 3, 31, 18] jogos [10, 7, 0, 3, 32, 18] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Riachuelo-RJ tabela [10, 3, 0, 7, 16, 37] jogos [8, 2, 0, 6, 16, 38] — a tabela conta 10 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase única / -: Riachuelo-RJ tabela [10, 3, 0, 7, 16, 37] jogos [8, 2, 0, 6, 16, 37] — a tabela conta 10 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase única / -: Rio Cricket tabela [10, 2, 1, 7, 4, 26] jogos [8, 1, 1, 6, 4, 26] — a tabela conta 10 jogos e as fontes trazem 8
 - jogo só no ogol, incluído em Fase única: Rio Cricket 2-1 Haddock Lobo (1910-09-04)
 - jogo só no ogol, incluído em Fase única: América-RJ 1-0 Riachuelo-RJ (1910-09-18)
@@ -218,32 +213,33 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - W.O. do ogol incluído: Fluminense x Haddock Lobo (1910-10-20), vitória do Fluminense pela tabela publicada
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Riachuelo-RJ x Rio Cricket (1910-07-24)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Rio Cricket x Riachuelo-RJ (1910-10-30)
+- 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (WO-0: O Riachuelo não compareceu; D-59 A, BRARJ1-010))
 
 ### 1911
 
-- placar diferente no ogol — Fluminense x América-RJ (1911-07-09): RSSSF 2-0, ogol 4-0; fica o da RSSSF
+- mando invertido no ogol — RSSSF Fluminense 2-0 América-RJ, ogol América-RJ 0-2 Fluminense (1911-10-01); fica a RSSSF
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Paysandu-RJ 0-2 Fluminense (1911-05-07)
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Rio Cricket 3-3 América-RJ (1911-05-28)
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Rio Cricket 0-5 Fluminense (1911-06-11)
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Paysandu-RJ 2-4 América-RJ (1911-07-02)
+- jogo só no ogol, incluído em 2º Turno: Fluminense 4-0 América-RJ (1911-07-09)
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Rio Cricket 4-1 Paysandu-RJ (1911-07-23)
 - jogo só no ogol, incluído em Primeira fase / Grupo C: América-RJ 3-1 Rio Cricket (1911-08-27)
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Fluminense 3-1 Paysandu-RJ (1911-09-03)
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Fluminense 5-0 Rio Cricket (1911-09-10)
 - jogo só no ogol, incluído em Primeira fase / Grupo C: América-RJ 3-1 Paysandu-RJ (1911-09-24)
-- jogo só no ogol, incluído em 2º Turno: América-RJ 0-2 Fluminense (1911-10-01)
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Paysandu-RJ 2-1 Rio Cricket (1911-10-22)
 
 ### 1912 AFRJ
 
-- tabela publicada x jogos — 1º Turno / -: Paulistano-RJ tabela [5, 2, 1, 2, 9, 12] jogos [9, 3, 3, 3, 13, 23] — a tabela conta 5 jogos e as fontes trazem 9
+- tabela publicada x jogos — 1º Turno / -: Paulistano-RJ tabela [5, 2, 1, 2, 9, 12] jogos [9, 3, 2, 4, 14, 26] — a tabela conta 5 jogos e as fontes trazem 9
 - tabela publicada x jogos — 1º Turno / -: Germânia-RJ tabela [5, 1, 1, 3, 8, 16] jogos [9, 2, 1, 6, 11, 37] — a tabela conta 5 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: SC Americano-RJ tabela [10, 8, 1, 1, 46, 12] jogos [9, 6, 2, 1, 37, 10] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Paulistano-RJ tabela [10, 4, 2, 4, 17, 26] jogos [9, 3, 3, 3, 13, 23] — a tabela conta 10 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / -: SC Americano-RJ tabela [10, 8, 1, 1, 46, 12] jogos [9, 7, 1, 1, 40, 11] — a tabela conta 10 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / -: Paulistano-RJ tabela [10, 4, 2, 4, 17, 26] jogos [9, 3, 2, 4, 14, 26] — a tabela conta 10 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno / -: Germânia-RJ tabela [10, 3, 1, 6, 12, 33] jogos [9, 2, 1, 6, 11, 37] — a tabela conta 10 jogos e as fontes trazem 9
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Petropolitano F.C
 - Petropolitano F.C — clube que o ogol não tem; entra só pela RSSSF
-- placar diferente no ogol — Paulistano-RJ x SC Americano-RJ (1912-08-11): RSSSF 0-0, ogol 1-3; fica o da RSSSF
+- mando invertido no ogol — RSSSF Paulistano-RJ 0-0 SC Americano-RJ, ogol SC Americano-RJ 0-0 Paulistano-RJ (1912-10-27); fica a RSSSF
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Cattete FC 1-2 Paulistano-RJ (1912-05-12)
 - jogo só no ogol, incluído em 2° TURNO: SC Americano-RJ 3-1 Botafogo (1912-05-13)
 - jogo só no ogol, incluído em 1° TURNO: Internacional-RJ 1-3 Germânia-RJ (1912-05-19)
@@ -256,16 +252,16 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Internacional-RJ 1-8 SC Americano-RJ (1912-07-21)
 - jogo só no ogol, incluído em 2° TURNO: Germânia-RJ 1-9 SC Americano-RJ (1912-07-28)
 - jogo só no ogol, incluído em Primeira fase / Grupo C: Botafogo 9-0 Internacional-RJ (1912-08-04)
-- jogo só no ogol, incluído em 2° TURNO: Cattete FC 2-1 Germânia-RJ (1912-08-11)
+- jogo só no ogol, incluído em 1° TURNO: Cattete FC 2-1 Germânia-RJ (1912-08-11)
+- jogo só no ogol, incluído em 2° TURNO: Paulistano-RJ 1-3 SC Americano-RJ (1912-08-11)
 - jogo só no ogol, incluído em 2° TURNO: Botafogo 2-0 SC Americano-RJ (1912-08-18)
-- jogo só no ogol, incluído em 2° TURNO: Paulistano-RJ 0-5 Cattete FC (1912-09-01)
-- jogo só no ogol, incluído em 2° TURNO: Germânia-RJ 2-1 Internacional-RJ (1912-09-01)
-- jogo só no ogol, incluído em 2° TURNO: Cattete FC 0-0 Internacional-RJ (1912-09-07)
+- jogo só no ogol, incluído em Primeira fase / Grupo C: Paulistano-RJ 0-5 Cattete FC (1912-09-01)
+- jogo só no ogol, incluído em 1° TURNO: Germânia-RJ 2-1 Internacional-RJ (1912-09-01)
+- jogo só no ogol, incluído em 1° TURNO: Cattete FC 0-0 Internacional-RJ (1912-09-07)
 - jogo só no ogol, incluído em 2° TURNO: Botafogo 8-1 Paulistano-RJ (1912-09-08)
-- jogo só no ogol, incluído em 2° TURNO: Cattete FC 1-2 SC Americano-RJ (1912-09-15)
-- jogo só no ogol, incluído em 2° TURNO: SC Americano-RJ 10-1 Internacional-RJ (1912-09-22)
+- jogo só no ogol, incluído em Primeira fase / Grupo C: Cattete FC 1-2 SC Americano-RJ (1912-09-15)
+- jogo só no ogol, incluído em Primeira fase / Grupo C: SC Americano-RJ 10-1 Internacional-RJ (1912-09-22)
 - jogo só no ogol, incluído em 2° TURNO: Paulistano-RJ 4-1 Germânia-RJ (1912-10-13)
-- jogo só no ogol, incluído em 2° TURNO: SC Americano-RJ 0-0 Paulistano-RJ (1912-10-27)
 - só na RSSSF (não achado no ogol): Petropolitano 2-2 Internacional-RJ (1912-05-26)
 - só na RSSSF (não achado no ogol): Petropolitano 6-0 Germânia-RJ (1912-06-16)
 - só na RSSSF (não achado no ogol): Petropolitano 1-2 Cattete FC (1912-06-30)
@@ -278,7 +274,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1912 LMSA
 
-- placar diferente no ogol — Bangu x Rio Cricket (1912-10-13): RSSSF 3-5, ogol 2-5; fica o da RSSSF
+- jogo sem data da RSSSF casado com o do ogol — RSSSF Bangu 3-5 Rio Cricket, ogol Bangu 2-5 Rio Cricket (1912-10-13); fica a RSSSF, com a data do ogol
 - jogo só no ogol, incluído em 1º Turno: São Cristóvão 1-1 América-RJ (1912-05-05)
 - jogo só no ogol, incluído em 1º Turno: São Cristóvão 0-1 Fluminense (1912-06-02)
 - jogo só no ogol, incluído em 1º Turno: São Cristóvão 3-0 Mangueira (1912-06-30)
@@ -287,15 +283,9 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1913
 
-- tabela publicada x jogos — 2º Turno / -: América-RJ tabela [9, 0, 0, 9, 3, 31] jogos [16, 12, 0, 4, 41, 13] — a tabela conta 9 jogos e as fontes trazem 16
-- tabela publicada x jogos — 2º Turno / -: Flamengo tabela [15, 10, 2, 3, 43, 13] jogos [15, 10, 2, 3, 44, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Paysandu-RJ tabela [15, 7, 3, 5, 29, 25] jogos [15, 7, 3, 5, 30, 26] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: São Cristóvão tabela [15, 4, 4, 7, 22, 32] jogos [16, 5, 4, 7, 24, 32] — a tabela conta 15 jogos e as fontes trazem 16
-- tabela publicada x jogos — 2º Turno / -: Rio Cricket tabela [15, 4, 3, 8, 18, 27] jogos [15, 4, 3, 8, 19, 28] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Mangueira tabela [9, 3, 0, 6, 12, 42] jogos [9, 3, 0, 6, 13, 42] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: América-RJ tabela [9, 0, 0, 9, 3, 31] jogos [15, 12, 0, 3, 40, 12] — a tabela conta 9 jogos e as fontes trazem 15
+- jogo anulado fica de fora (1): São Cristóvão 1-0 América — 23/11/1913, anulado: o São Cristóvão escalou José Camarinha, que não estava inscrito na Liga; jogado de novo em 30/11 (0-1) (Futebol Nacional)
 - placar diferente no ogol — SC Americano-RJ x Bangu (1913-06-15): RSSSF 0-2, ogol 0-1; fica o da RSSSF
-- placar diferente no ogol — São Cristóvão x América-RJ (1913-11-30): RSSSF 1-0, ogol 0-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: São Cristóvão x América-RJ, ogol 1913-11-30); fica a do ogol
 - jogo só no ogol, incluído em 1º Turno: Rio Cricket 1-0 SC Americano-RJ (1913-06-29)
 - jogo só no ogol, incluído em 1º Turno: Rio Cricket 2-3 São Cristóvão (1913-08-17)
 - jogo só no ogol, incluído em 1º Turno: Flamengo 1-0 SC Americano-RJ (1913-08-17)
@@ -303,7 +293,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - jogo só no ogol, incluído em 1º Turno: Mangueira 1-0 SC Americano-RJ (1913-09-13)
 - jogo só no ogol, incluído em 2º Turno: América-RJ 1-0 Paysandu-RJ (1913-11-01)
 - jogo só no ogol, incluído em 2º Turno: São Cristóvão 1-0 Rio Cricket (1913-12-07)
-- só na RSSSF (não achado no ogol): São Cristóvão 0-1 América-RJ (1913-11-30)
+- 6 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (WO-0; D-59 A, BRARJ1-010))
 - campeão pela lista oficial, América-RJ; o 1º pela soma dos jogos da última fase é Flamengo (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1914
@@ -360,6 +350,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Rio Cricket 2-2 Andarahy (None)
 - só na RSSSF (não achado no ogol): Andarahy 4-2 Rio Cricket (None)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Flamengo x Rio Cricket (1915-05-02)
+- 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (0-WO: O São Cristóvão deixou de comparecer a este jogo por estar com seu elenco completamente desfalcado após a partida contra o Bangu, em que o time terminou o jogo com apenas seis atletas em campo, ficando todos os outros contundidos; D-59 A, BRARJ1-010))
 - campeão pela lista oficial, Flamengo; o 1º pela soma dos jogos da última fase é Fluminense (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1916
@@ -376,36 +367,36 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1917
 
-- tabela publicada x jogos — Fase única / -: Flamengo tabela [18, 12, 2, 4, 44, 25] jogos [17, 11, 2, 4, 44, 25] — a tabela conta 18 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase única / -: Andarahy tabela [18, 8, 3, 7, 36, 32] jogos [17, 7, 3, 7, 36, 32] — a tabela conta 18 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase única / -: Bangu tabela [18, 5, 1, 12, 27, 54] jogos [16, 5, 1, 10, 27, 54] — a tabela conta 18 jogos e as fontes trazem 16
+- tabela publicada x jogos — Fase única / -: Villa Isabel tabela [18, 1, 2, 15, 21, 54] jogos [19, 2, 2, 15, 26, 54] — a tabela conta 18 jogos e as fontes trazem 19
 - jogo só no ogol, incluído em Fase única: Andarahy 1-0 Bangu (1917-11-18)
 - jogo só no ogol, incluído em Fase única: Bangu 0-1 Flamengo (1917-12-16)
 - só na RSSSF (não achado no ogol): Villa Isabel 5-0 Cattete FC (1918-02-24)
+- 2 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (WO-0: O Bangu não compareceu; D-59 A, BRARJ1-010))
 
 ### 1918
 
-- tabela publicada x jogos — Fase única / -: Fluminense tabela [18, 13, 3, 2, 52, 17] jogos [17, 13, 3, 1, 52, 17] — a tabela conta 18 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase única / -: Botafogo tabela [18, 12, 2, 4, 55, 22] jogos [17, 11, 2, 4, 55, 22] — a tabela conta 18 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase única / -: Carioca FC tabela [18, 8, 0, 10, 31, 50] jogos [17, 7, 0, 10, 31, 50] — a tabela conta 18 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase única / -: Mangueira tabela [18, 0, 1, 17, 13, 58] jogos [17, 0, 1, 16, 13, 58] — a tabela conta 18 jogos e as fontes trazem 17
+- tabela publicada x jogos — Fase única / -: Botafogo tabela [18, 12, 2, 4, 55, 22] jogos [19, 13, 2, 4, 58, 24] — a tabela conta 18 jogos e as fontes trazem 19
+- tabela publicada x jogos — Fase única / -: São Cristóvão tabela [18, 12, 2, 4, 49, 26] jogos [19, 12, 2, 5, 51, 29] — a tabela conta 18 jogos e as fontes trazem 19
+- tabela publicada x jogos — Fase única / -: Mangueira tabela [18, 0, 1, 17, 13, 58] jogos [19, 1, 1, 17, 15, 59] — a tabela conta 18 jogos e as fontes trazem 19
 - jogo só no ogol, incluído em Fase única: Mangueira 0-1 Botafogo (1918-06-30)
 - jogo só no ogol, incluído em Fase única: Fluminense 0-1 Carioca FC (1918-12-22)
 - só na RSSSF (não achado no ogol): Botafogo 3-2 São Cristóvão (1919-04-06)
 - só na RSSSF (não achado no ogol): Mangueira 2-1 Americano FC Rio (1919-04-06)
+- 2 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (0-WO: O Mangueira não compareceu; D-59 A, BRARJ1-010))
 
 ### 1919
 
-- tabela publicada x jogos — Fase única / -: Bangu tabela [18, 8, 0, 10, 24, 38] jogos [18, 8, 0, 10, 25, 38] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Andarahy tabela [18, 5, 2, 11, 27, 40] jogos [18, 5, 2, 11, 27, 41] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Carioca FC tabela [18, 1, 3, 14, 24, 63] jogos [20, 2, 3, 15, 30, 68] — a tabela conta 18 jogos e as fontes trazem 20
+- jogo anulado fica de fora (1): CARIOCA 4-1 PALMEIRAS — repescagem, 11/01/1920, anulado pela Metropolitana: o Carioca escalou jogadores irregulares (Villa e Horácio Veiga); vale o Palmeiras 4x2 de 21/03/1920 (súmula da página)
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PALMEIRAS
 - PALMEIRAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-RJ)
 - jogo só no ogol, incluído em Fase única: Andarahy 4-0 Villa Isabel (1919-07-20)
 - jogo só no ogol, incluído em Fase única: Bangu 1-0 Andarahy (1919-12-25)
-- só na RSSSF (não achado no ogol): Carioca FC 4-1 Palmeiras-RJ (1920-01-06)
 - só na RSSSF (não achado no ogol): Palmeiras-RJ 4-2 Carioca FC (1920-01-06)
 - W.O. do ogol incluído: Bangu x Flamengo (1919-12-28), vitória do Bangu pela tabela publicada
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Palmeiras-RJ x Carioca FC 1920-01-06 -> 1920-03-21, RSSSF (súmula da repescagem: "Data – 21 / 03 / 1920", que o leitor não lê; BRARJ1-007))
+- 1 fases corrigidas (fases_corrigidas.csv, RSSSF (o último da 1ª divisão contra o campeão da 2ª: "Palmeiras promovido para a 1ª Divisão e Carioca rebaixado"; BRARJ1-007))
+- 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (WO-0: O Andarahy não compareceu; D-59 A, BRARJ1-010))
+- campeão pela lista oficial, Fluminense; o 1º pela soma dos jogos da última fase é Palmeiras-RJ (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1920
 
@@ -640,6 +631,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - jogo só no ogol, incluído em Fase única: Fluminense 2-0 América-RJ (1925-11-01)
 - jogo só no ogol, incluído em Fase única: Botafogo 2-0 Bangu (1925-12-20)
 - só na RSSSF (não achado no ogol): Engenho de Dentro 5-0 Americano FC Rio (1925-12-20)
+- 2 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (WO-0: América não compareceu devido a morte de seu presidente (em acidente de trem); D-59 A, BRARJ1-010))
 
 ### 1926
 
@@ -655,9 +647,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 ### 1928
 
 - tabela publicada x jogos — 2º Turno / -: Botafogo tabela [19, 10, 4, 5, 55, 32] jogos [19, 9, 5, 5, 55, 32] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Fluminense tabela [19, 11, 1, 7, 41, 32] jogos [19, 11, 1, 7, 42, 32] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Bangu tabela [19, 7, 1, 11, 37, 36] jogos [19, 7, 2, 10, 37, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / -: SC Brasil-RJ tabela [19, 2, 3, 14, 20, 49] jogos [19, 2, 3, 14, 20, 50] — há jogo do clube sem conferência no ogol
 - jogo anulado fica de fora (1): SC AMÉRICA 1-0 CAMPO GRANDE AC — decisão da série de subúrbio (SC América, não o America FC); outra divisão
 - jogo do ogol ignorado — 1º turno: o Syrio e Libanez estava suspenso
 - jogo do ogol ignorado — 1º turno: o Syrio e Libanez estava suspenso
@@ -674,6 +664,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - jogo só no ogol, incluído em 2º Turno: Fluminense 1-0 SC Brasil-RJ (1928-08-12)
 - jogo só no ogol, incluído em 2º Turno: América-RJ 2-2 Botafogo (1928-09-30)
 - jogo só no ogol, incluído em 2º Turno: Vasco 4-0 Villa Isabel (1928-10-07)
+- 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (WO-0; D-59 A, BRARJ1-010))
 - campeão pela lista oficial, América-RJ; o 1º pela soma dos jogos da última fase é Vasco (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1929
@@ -1055,25 +1046,25 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1952
 
-- placar diferente no ogol — Fluminense x Bonsucesso (1952-11-16): RSSSF 6-1, ogol 3-1; fica o da RSSSF
-- placar diferente no ogol — Botafogo x Olaria (1953-01-04): RSSSF 3-2, ogol 4-1; fica o da RSSSF
-- placar diferente no ogol — Olaria x Flamengo (1952-11-16): RSSSF 2-1, ogol 0-0; fica o da RSSSF
-- placar diferente no ogol — Bonsucesso x América-RJ (1952-11-30): RSSSF 4-2, ogol 0-4; fica o da RSSSF
-- placar diferente no ogol — Fluminense x Madureira (1952-11-23): RSSSF 3-1, ogol 1-2; fica o da RSSSF
-- placar diferente no ogol — Vasco x Olaria (1953-01-20): RSSSF 2-1, ogol 1-0; fica o da RSSSF
-- placar diferente no ogol — Bangu x Bonsucesso (1952-11-09): RSSSF 4-0, ogol 3-1; fica o da RSSSF
-- placar diferente no ogol — Flamengo x São Cristóvão (1952-11-29): RSSSF 9-0, ogol 4-2; fica o da RSSSF
-- placar diferente no ogol — Fluminense x Olaria (1953-01-17): RSSSF 3-1, ogol 3-0; fica o da RSSSF
-- placar diferente no ogol — Botafogo x Bonsucesso (1952-11-22): RSSSF 3-0, ogol 1-1; fica o da RSSSF
-- placar diferente no ogol — Madureira x Bonsucesso (1952-12-21): RSSSF 6-1, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — Vasco x São Cristóvão (1952-11-09): RSSSF 2-1, ogol 3-1; fica o da RSSSF
-- placar diferente no ogol — Madureira x Fluminense (1952-09-07): RSSSF 2-1, ogol 1-3; fica o da RSSSF
-- placar diferente no ogol — América-RJ x Bonsucesso (1952-09-06): RSSSF 4-0, ogol 2-4; fica o da RSSSF
+- mando invertido no ogol — RSSSF Botafogo 3-2 Olaria, ogol Olaria 2-3 Botafogo (1952-08-24); fica a RSSSF
+- mando invertido no ogol — RSSSF Fluminense 6-1 Bonsucesso, ogol Bonsucesso 1-6 Fluminense (1952-08-24); fica a RSSSF
+- mando invertido no ogol — RSSSF Olaria 2-1 Flamengo, ogol Flamengo 1-2 Olaria (1952-08-31); fica a RSSSF
+- mando invertido no ogol — RSSSF Bonsucesso 4-2 América-RJ, ogol América-RJ 2-4 Bonsucesso (1952-09-06); fica a RSSSF
+- mando invertido no ogol — RSSSF Fluminense 3-1 Madureira, ogol Madureira 1-3 Fluminense (1952-09-07); fica a RSSSF
+- mando invertido no ogol — RSSSF Vasco 2-1 Olaria, ogol Olaria 1-2 Vasco (1952-10-05); fica a RSSSF
+- mando invertido no ogol — RSSSF Bangu 4-0 Bonsucesso, ogol Bonsucesso 0-4 Bangu (1952-10-05); fica a RSSSF
+- mando invertido no ogol — RSSSF Flamengo 9-0 São Cristóvão, ogol São Cristóvão 0-9 Flamengo (1952-10-12); fica a RSSSF
+- mando invertido no ogol — RSSSF Botafogo 3-0 Bonsucesso, ogol Bonsucesso 0-3 Botafogo (1952-10-19); fica a RSSSF
+- mando invertido no ogol — RSSSF Fluminense 3-1 Olaria, ogol Olaria 1-3 Fluminense (1952-10-19); fica a RSSSF
+- mando invertido no ogol — RSSSF Madureira 6-1 Bonsucesso, ogol Bonsucesso 1-6 Madureira (1952-10-26); fica a RSSSF
+- mando invertido no ogol — RSSSF Vasco 2-1 São Cristóvão, ogol São Cristóvão 1-2 Vasco (1952-10-26); fica a RSSSF
 - mando invertido no ogol — RSSSF América-RJ 5-2 Olaria, ogol Olaria 2-5 América-RJ (1952-11-09); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 2-0 Madureira, ogol Madureira 0-2 Flamengo (1952-11-09); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 7-1 Canto do Rio, ogol Canto do Rio 1-7 Bangu (1952-11-16); fica a RSSSF
+- mando invertido no ogol — RSSSF Madureira 2-1 Fluminense, ogol Fluminense 1-2 Madureira (1952-11-23); fica a RSSSF
 - mando invertido no ogol — RSSSF Vasco 1-0 Canto do Rio, ogol Canto do Rio 0-1 Vasco (1952-11-23); fica a RSSSF
 - mando invertido no ogol — RSSSF Fluminense 3-0 Canto do Rio, ogol Canto do Rio 0-3 Fluminense (1952-11-30); fica a RSSSF
+- mando invertido no ogol — RSSSF América-RJ 4-0 Bonsucesso, ogol Bonsucesso 0-4 América-RJ (1952-11-30); fica a RSSSF
 - mando invertido no ogol — RSSSF Olaria 2-1 Madureira, ogol Madureira 1-2 Olaria (1952-11-30); fica a RSSSF
 - mando invertido no ogol — RSSSF Vasco 3-0 Madureira, ogol Madureira 0-3 Vasco (1952-12-07); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 3-0 Bangu, ogol Bangu 0-3 Flamengo (1952-12-07); fica a RSSSF
@@ -1094,43 +1085,27 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - mando invertido no ogol — RSSSF Botafogo 5-3 Madureira, ogol Madureira 3-5 Botafogo (1953-01-20); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 3-1 Fluminense, ogol Fluminense 1-3 Flamengo (1953-01-20); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 2-1 América-RJ, ogol América-RJ 1-2 Bangu (1953-01-22); fica a RSSSF
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Botafogo 4-1 Olaria, ogol Olaria 2-3 Botafogo (1952-08-24); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Fluminense 3-1 Bonsucesso, ogol Bonsucesso 1-6 Fluminense (1952-08-24); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Olaria 0-0 Flamengo, ogol Flamengo 1-2 Olaria (1952-08-31); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Vasco 1-0 Olaria, ogol Olaria 1-2 Vasco (1952-10-05); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Bangu 3-1 Bonsucesso, ogol Bonsucesso 0-4 Bangu (1952-10-05); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Flamengo 4-2 São Cristóvão, ogol São Cristóvão 0-9 Flamengo (1952-10-12); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Botafogo 1-1 Bonsucesso, ogol Bonsucesso 0-3 Botafogo (1952-10-19); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Fluminense 3-0 Olaria, ogol Olaria 1-3 Fluminense (1952-10-19); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Madureira 2-1 Bonsucesso, ogol Bonsucesso 1-6 Madureira (1952-10-26); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Vasco 3-1 São Cristóvão, ogol São Cristóvão 1-2 Vasco (1952-10-26); fica a RSSSF, com a data do ogol
 
 ### 1953
 
 - tabela publicada x jogos — 2º Turno / -: Botafogo tabela [22, 16, 3, 3, 57, 23] jogos [21, 15, 3, 3, 51, 23] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — 2º Turno / -: Bangu tabela [22, 9, 5, 8, 41, 39] jogos [21, 9, 5, 7, 41, 33] — a tabela conta 22 jogos e as fontes trazem 21
-- placar diferente no ogol — Vasco x Canto do Rio (1953-10-18): RSSSF 6-0, ogol 6-1; fica o da RSSSF
-- placar diferente no ogol — América-RJ x Canto do Rio (1953-10-31): RSSSF 2-0, ogol 4-1; fica o da RSSSF
-- placar diferente no ogol — Vasco x São Cristóvão (1953-09-26): RSSSF 3-0, ogol 3-3; fica o da RSSSF
-- placar diferente no ogol — Bonsucesso x Canto do Rio (1953-12-05): RSSSF 3-2, ogol 5-1; fica o da RSSSF
-- placar diferente no ogol — América-RJ x Portuguesa-RJ (1953-11-22): RSSSF 4-2, ogol 3-0; fica o da RSSSF
-- placar diferente no ogol — Olaria x Canto do Rio (1953-11-07): RSSSF 4-0, ogol 1-3; fica o da RSSSF
-- placar diferente no ogol — Botafogo x Olaria (1953-12-05): RSSSF 2-1, ogol 4-3; fica o da RSSSF
-- placar diferente no ogol — Madureira x Portuguesa-RJ (1953-09-27): RSSSF 1-0, ogol 1-2; fica o da RSSSF
-- placar diferente no ogol — Bonsucesso x Olaria (1953-11-22): RSSSF 3-2, ogol 0-0; fica o da RSSSF
-- placar diferente no ogol — Flamengo x Canto do Rio (1953-10-10): RSSSF 1-0, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — São Cristóvão x Portuguesa-RJ (1953-12-05): RSSSF 2-1, ogol 1-0; fica o da RSSSF
-- placar diferente no ogol — Portuguesa-RJ x Madureira (1953-08-30): RSSSF 2-1, ogol 0-1; fica o da RSSSF
-- placar diferente no ogol — Flamengo x Bangu (1954-01-03): RSSSF 7-2, ogol 2-0; fica o da RSSSF
-- placar diferente no ogol — Fluminense x Bangu (1954-01-06): RSSSF 2-1, ogol 1-3; fica o da RSSSF
-- placar diferente no ogol — Fluminense x América-RJ (1953-12-13): RSSSF 6-1, ogol 2-0; fica o da RSSSF
-- placar diferente no ogol — Canto do Rio x Olaria (1953-08-16): RSSSF 3-1, ogol 0-4; fica o da RSSSF
-- placar diferente no ogol — Flamengo x América-RJ (1953-12-28): RSSSF 3-2, ogol 2-0; fica o da RSSSF
-- placar diferente no ogol — Vasco x Botafogo (1953-12-27): RSSSF 2-1, ogol 1-1; fica o da RSSSF
-- placar diferente no ogol — Bangu x Fluminense (1953-10-11): RSSSF 3-1, ogol 1-2; fica o da RSSSF
+- mando invertido no ogol — RSSSF Vasco 6-0 Canto do Rio, ogol Canto do Rio 0-6 Vasco (1953-07-19); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 2-0 São Cristóvão, ogol São Cristóvão 0-2 Bangu (1953-07-19); fica a RSSSF
+- mando invertido no ogol — RSSSF América-RJ 2-0 Canto do Rio, ogol Canto do Rio 0-2 América-RJ (1953-08-02); fica a RSSSF
+- mando invertido no ogol — RSSSF Vasco 3-0 São Cristóvão, ogol São Cristóvão 0-3 Vasco (1953-08-02); fica a RSSSF
+- mando invertido no ogol — RSSSF Bonsucesso 3-2 Canto do Rio, ogol Canto do Rio 2-3 Bonsucesso (1953-08-09); fica a RSSSF
+- mando invertido no ogol — RSSSF América-RJ 4-2 Portuguesa-RJ, ogol Portuguesa-RJ 2-4 América-RJ (1953-08-16); fica a RSSSF
+- mando invertido no ogol — RSSSF Olaria 4-0 Canto do Rio, ogol Canto do Rio 0-4 Olaria (1953-08-16); fica a RSSSF
+- mando invertido no ogol — RSSSF Botafogo 2-1 Olaria, ogol Olaria 1-2 Botafogo (1953-08-30); fica a RSSSF
+- mando invertido no ogol — RSSSF Madureira 1-0 Portuguesa-RJ, ogol Portuguesa-RJ 0-1 Madureira (1953-08-30); fica a RSSSF
+- mando invertido no ogol — RSSSF Bonsucesso 3-2 Olaria, ogol Olaria 2-3 Bonsucesso (1953-09-06); fica a RSSSF
+- mando invertido no ogol — RSSSF São Cristóvão 2-1 Portuguesa-RJ, ogol Portuguesa-RJ 1-2 São Cristóvão (1953-09-13); fica a RSSSF
+- mando invertido no ogol — RSSSF Flamengo 1-0 Canto do Rio, ogol Canto do Rio 0-1 Flamengo (1953-09-13); fica a RSSSF
 - mando invertido no ogol — RSSSF Fluminense 2-1 Canto do Rio, ogol Canto do Rio 1-2 Fluminense (1953-09-27); fica a RSSSF
+- mando invertido no ogol — RSSSF Portuguesa-RJ 2-1 Madureira, ogol Madureira 1-2 Portuguesa-RJ (1953-09-27); fica a RSSSF
 - mando invertido no ogol — RSSSF Botafogo 2-0 Bonsucesso, ogol Bonsucesso 0-2 Botafogo (1953-09-27); fica a RSSSF
+- mando invertido no ogol — RSSSF Flamengo 7-2 Bangu, ogol Bangu 2-7 Flamengo (1953-09-27); fica a RSSSF
 - mando invertido no ogol — RSSSF América-RJ 2-1 Olaria, ogol Olaria 1-2 América-RJ (1953-09-27); fica a RSSSF
 - mando invertido no ogol — RSSSF Botafogo 4-0 Canto do Rio, ogol Canto do Rio 0-4 Botafogo (1953-10-04); fica a RSSSF
 - mando invertido no ogol — RSSSF Madureira 1-0 Bonsucesso, ogol Bonsucesso 0-1 Madureira (1953-10-04); fica a RSSSF
@@ -1139,37 +1114,30 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - mando invertido no ogol — RSSSF Flamengo 3-1 Olaria, ogol Olaria 1-3 Flamengo (1953-10-04); fica a RSSSF
 - mando invertido no ogol — RSSSF Botafogo 3-0 Portuguesa-RJ, ogol Portuguesa-RJ 0-3 Botafogo (1953-10-11); fica a RSSSF
 - mando invertido no ogol — RSSSF América-RJ 3-0 Bonsucesso, ogol Bonsucesso 0-3 América-RJ (1953-10-11); fica a RSSSF
+- mando invertido no ogol — RSSSF Fluminense 2-1 Bangu, ogol Bangu 1-2 Fluminense (1953-10-11); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 3-1 Bonsucesso, ogol Bonsucesso 1-3 Flamengo (1953-10-18); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 1-0 Olaria, ogol Olaria 0-1 Bangu (1953-10-18); fica a RSSSF
 - mando invertido no ogol — RSSSF Madureira 2-0 Canto do Rio, ogol Canto do Rio 0-2 Madureira (1953-10-25); fica a RSSSF
 - mando invertido no ogol — RSSSF Olaria 2-1 Portuguesa-RJ, ogol Portuguesa-RJ 1-2 Olaria (1953-10-25); fica a RSSSF
+- mando invertido no ogol — RSSSF Fluminense 6-1 América-RJ, ogol América-RJ 1-6 Fluminense (1953-10-25); fica a RSSSF
 - mando invertido no ogol — RSSSF Vasco 2-0 Bonsucesso, ogol Bonsucesso 0-2 Vasco (1953-11-01); fica a RSSSF
+- mando invertido no ogol — RSSSF Canto do Rio 3-1 Olaria, ogol Olaria 1-3 Canto do Rio (1953-11-07); fica a RSSSF
 - mando invertido no ogol — RSSSF Fluminense 2-1 Bonsucesso, ogol Bonsucesso 1-2 Fluminense (1953-11-08); fica a RSSSF
 - mando invertido no ogol — RSSSF Vasco 2-0 Madureira, ogol Madureira 0-2 Vasco (1953-11-08); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 5-0 Portuguesa-RJ, ogol Portuguesa-RJ 0-5 Flamengo (1953-11-11); fica a RSSSF
+- mando invertido no ogol — RSSSF Flamengo 3-2 América-RJ, ogol América-RJ 2-3 Flamengo (1953-11-14); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 3-2 Canto do Rio, ogol Canto do Rio 2-3 Bangu (1953-11-15); fica a RSSSF
 - mando invertido no ogol — RSSSF Botafogo 1-0 São Cristóvão, ogol São Cristóvão 0-1 Botafogo (1953-11-17); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 5-0 Madureira, ogol Madureira 0-5 Flamengo (1953-11-22); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 4-0 São Cristóvão, ogol São Cristóvão 0-4 Flamengo (1953-11-29); fica a RSSSF
 - mando invertido no ogol — RSSSF Fluminense 3-1 Olaria, ogol Olaria 1-3 Fluminense (1953-11-29); fica a RSSSF
+- mando invertido no ogol — RSSSF Vasco 2-1 Botafogo, ogol Botafogo 1-2 Vasco (1953-11-29); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 2-0 Bonsucesso, ogol Bonsucesso 0-2 Bangu (1953-11-29); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 2-1 Fluminense, ogol Fluminense 1-2 Flamengo (1953-12-22); fica a RSSSF
+- mando invertido no ogol — RSSSF Bangu 3-1 Fluminense, ogol Fluminense 1-3 Bangu (1954-01-06); fica a RSSSF
 - mando invertido no ogol — RSSSF América-RJ 1-0 Botafogo, ogol Botafogo 0-1 América-RJ (1954-01-09); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 4-1 Vasco, ogol Vasco 1-4 Flamengo (1954-01-10); fica a RSSSF
 - mando invertido no ogol — RSSSF Fluminense 3-2 Vasco, ogol Vasco 2-3 Fluminense (1954-01-14); fica a RSSSF
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Vasco 6-1 Canto do Rio, ogol Canto do Rio 0-6 Vasco (1953-07-19); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF América-RJ 4-1 Canto do Rio, ogol Canto do Rio 0-2 América-RJ (1953-08-02); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Vasco 3-3 São Cristóvão, ogol São Cristóvão 0-3 Vasco (1953-08-02); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Bonsucesso 5-1 Canto do Rio, ogol Canto do Rio 2-3 Bonsucesso (1953-08-09); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF América-RJ 3-0 Portuguesa-RJ, ogol Portuguesa-RJ 2-4 América-RJ (1953-08-16); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Botafogo 4-3 Olaria, ogol Olaria 1-2 Botafogo (1953-08-30); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Bonsucesso 0-0 Olaria, ogol Olaria 2-3 Bonsucesso (1953-09-06); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF São Cristóvão 1-0 Portuguesa-RJ, ogol Portuguesa-RJ 1-2 São Cristóvão (1953-09-13); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Flamengo 2-1 Canto do Rio, ogol Canto do Rio 0-1 Flamengo (1953-09-13); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Flamengo 2-0 Bangu, ogol Bangu 2-7 Flamengo (1953-09-27); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Fluminense 2-0 América-RJ, ogol América-RJ 1-6 Fluminense (1953-10-25); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Flamengo 2-0 América-RJ, ogol América-RJ 2-3 Flamengo (1953-11-14); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Vasco 1-1 Botafogo, ogol Botafogo 1-2 Vasco (1953-11-29); fica a RSSSF, com a data do ogol
 - jogo só no ogol, incluído em 2º Turno: Bangu 0-6 Botafogo (1953-10-24)
 
 ### 1954
@@ -1337,14 +1305,15 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1975
 
-- tabela publicada x jogos — 1º Turno / -: Vasco tabela [11, 7, 3, 1, 24, 11] jogos [12, 8, 3, 1, 27, 12] — a tabela conta 11 jogos e as fontes trazem 12
-- tabela publicada x jogos — 1º Turno / -: Bangu tabela [11, 4, 3, 4, 9, 12] jogos [12, 4, 3, 5, 10, 15] — a tabela conta 11 jogos e as fontes trazem 12
+- tabela publicada x jogos — 1º Turno / -: Vasco tabela [11, 7, 3, 1, 24, 11] jogos [11, 7, 3, 1, 23, 11] — placar diverge entre RSSSF e ogol em Vasco x Bangu (None-None x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — 1º Turno / -: Bangu tabela [11, 4, 3, 4, 9, 12] jogos [11, 4, 3, 4, 9, 11] — placar diverge entre RSSSF e ogol em Vasco x Bangu (None-None x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — 3º Turno / -: Vasco tabela [7, 6, 0, 1, 19, 7] jogos [8, 7, 0, 1, 20, 7] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — 3º Turno / -: Flamengo tabela [7, 6, 0, 1, 22, 6] jogos [8, 6, 0, 2, 22, 7] — a tabela conta 7 jogos e as fontes trazem 8
+- jogo anulado fica de fora (1): Vasco 3-1 Bangu — 20/02/1975, anulado: a federação impugnou a súmula (Jair Pereira, do Vasco, sem condição de jogo, pela nota da página); o jogo refeito em 21/04 foi W.O. (Futebol Nacional: [Cancelado])
 - mando invertido no ogol — RSSSF América-RJ 2-0 Campo Grande-RJ, ogol Campo Grande-RJ 0-2 América-RJ (1975-03-16); fica a RSSSF
 - mando invertido no ogol — RSSSF Vasco 1-2 Flamengo, ogol Flamengo 2-1 Vasco (1975-06-08); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 3-0 Portuguesa-RJ, ogol Portuguesa-RJ 0-3 Flamengo (1975-07-10); fica a RSSSF
-- só na RSSSF (não achado no ogol): Vasco 3-1 Bangu (1975-02-20)
+- 1 placares corrigidos (placares_corrigidos.csv, RSSSF e Futebol Nacional (jogo refeito depois do 3-1 anulado de 20/02: "Vasco 0-WO Bangu [rmatch; awarded 1-0]"; o Futebol Nacional dá WO-0; D-59 A, BRARJ1-010))
 - vice pela Wikipédia: Botafogo (Futebol Nacional (Botafogo) e Wikipédia (Botafogo); o 2º da tabela é o Vasco)
 
 ### 1976
@@ -1378,9 +1347,9 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1978
 
-- placar diferente no ogol — Fluminense x Campo Grande-RJ (1978-09-10): RSSSF 2-0, ogol 2-1; fica o da RSSSF
 - mando invertido no ogol — RSSSF Madureira 1-2 Bangu, ogol Bangu 2-1 Madureira (1978-10-28); fica a RSSSF
 - mando invertido no ogol — RSSSF Campo Grande-RJ 2-5 Flamengo, ogol Flamengo 5-2 Campo Grande-RJ (1978-10-29); fica a RSSSF
+- jogo sem data da RSSSF casado com o do ogol — RSSSF Fluminense 2-0 Campo Grande-RJ, ogol Fluminense 2-1 Campo Grande-RJ (1978-09-10); fica a RSSSF, com a data do ogol
 
 ### 1979
 
@@ -1605,19 +1574,19 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1984
 
-- placar diferente no ogol — Campo Grande-RJ x Vasco (1984-09-30): RSSSF 2-1, ogol 0-2; fica o da RSSSF
-- placar diferente no ogol — Fluminense x Olaria (1984-10-17): RSSSF 2-0, ogol 1-0; fica o da RSSSF
-- placar diferente no ogol — Bangu x Vasco (1984-10-07): RSSSF 4-0, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — Bangu x Olaria (1984-10-14): RSSSF 4-2, ogol 1-0; fica o da RSSSF
-- placar diferente no ogol — América-RJ x Campo Grande-RJ (1984-10-06): RSSSF 1-0, ogol 0-0; fica o da RSSSF
-- placar diferente no ogol — Botafogo x Campo Grande-RJ (1984-11-04): RSSSF 1-0, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — Vasco x Olaria (1984-11-10): RSSSF 2-1, ogol 0-0; fica o da RSSSF
-- placar diferente no ogol — Flamengo x Campo Grande-RJ (1984-11-23): RSSSF 1-0, ogol 1-1; fica o da RSSSF
-- placar diferente no ogol — Volta Redonda x Americano-RJ (1984-12-02): RSSSF 0-1, ogol 0-0; fica o da RSSSF
-- placar diferente no ogol — Vasco x Campo Grande-RJ (1984-07-01): RSSSF 2-0, ogol 1-2; fica o da RSSSF
+- mando invertido no ogol — RSSSF Campo Grande-RJ 2-1 Vasco, ogol Vasco 1-2 Campo Grande-RJ (1984-07-01); fica a RSSSF
+- mando invertido no ogol — RSSSF Fluminense 2-0 Olaria, ogol Olaria 0-2 Fluminense (1984-07-07); fica a RSSSF
+- mando invertido no ogol — RSSSF Bangu 4-0 Vasco, ogol Vasco 0-4 Bangu (1984-07-08); fica a RSSSF
+- mando invertido no ogol — RSSSF Bangu 4-2 Olaria, ogol Olaria 2-4 Bangu (1984-07-15); fica a RSSSF
 - mando invertido no ogol — RSSSF Friburguense 1-3 Botafogo, ogol Botafogo 3-1 Friburguense (1984-07-22); fica a RSSSF
+- mando invertido no ogol — RSSSF América-RJ 1-0 Campo Grande-RJ, ogol Campo Grande-RJ 0-1 América-RJ (1984-08-12); fica a RSSSF
+- mando invertido no ogol — RSSSF Botafogo 1-0 Campo Grande-RJ, ogol Campo Grande-RJ 0-1 Botafogo (1984-08-19); fica a RSSSF
+- mando invertido no ogol — RSSSF Vasco 2-1 Olaria, ogol Olaria 1-2 Vasco (1984-09-05); fica a RSSSF
+- mando invertido no ogol — RSSSF Flamengo 1-0 Campo Grande-RJ, ogol Campo Grande-RJ 0-1 Flamengo (1984-09-16); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 1-0 Fluminense, ogol Fluminense 0-1 Flamengo (1984-09-20); fica a RSSSF
+- mando invertido no ogol — RSSSF Volta Redonda 0-1 Americano-RJ, ogol Americano-RJ 1-0 Volta Redonda (1984-09-23); fica a RSSSF
 - mando invertido no ogol — RSSSF América-RJ 1-0 Vasco, ogol Vasco 0-1 América-RJ (1984-09-23); fica a RSSSF
+- mando invertido no ogol — RSSSF Vasco 2-0 Campo Grande-RJ, ogol Campo Grande-RJ 0-2 Vasco (1984-09-30); fica a RSSSF
 - mando invertido no ogol — RSSSF Friburguense 0-1 Bangu, ogol Bangu 1-0 Friburguense (1984-09-30); fica a RSSSF
 - mando invertido no ogol — RSSSF Botafogo 1-1 Olaria, ogol Olaria 1-1 Botafogo (1984-09-30); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo 3-2 Botafogo, ogol Botafogo 2-3 Flamengo (1984-10-14); fica a RSSSF
@@ -1632,14 +1601,6 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - mando invertido no ogol — RSSSF Vasco 2-1 Botafogo, ogol Botafogo 1-2 Vasco (1984-11-24); fica a RSSSF
 - mando invertido no ogol — RSSSF América-RJ 0-0 Bangu, ogol Bangu 0-0 América-RJ (1984-11-24); fica a RSSSF
 - mando invertido no ogol — RSSSF Botafogo 2-2 Bangu, ogol Bangu 2-2 Botafogo (1984-12-02); fica a RSSSF
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Fluminense 1-0 Olaria, ogol Olaria 0-2 Fluminense (1984-07-07); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Bangu 2-1 Vasco, ogol Vasco 0-4 Bangu (1984-07-08); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Bangu 1-0 Olaria, ogol Olaria 2-4 Bangu (1984-07-15); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF América-RJ 0-0 Campo Grande-RJ, ogol Campo Grande-RJ 0-1 América-RJ (1984-08-12); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Botafogo 2-1 Campo Grande-RJ, ogol Campo Grande-RJ 0-1 Botafogo (1984-08-19); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Vasco 0-0 Olaria, ogol Olaria 1-2 Vasco (1984-09-05); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Flamengo 1-1 Campo Grande-RJ, ogol Campo Grande-RJ 0-1 Flamengo (1984-09-16); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Volta Redonda 0-0 Americano-RJ, ogol Americano-RJ 1-0 Volta Redonda (1984-09-23); fica a RSSSF, com a data do ogol
 
 ### 1985
 
@@ -1883,33 +1844,28 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - Olaria — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olaria)
 - Paduano — clube que o ogol não tem; entra só pela RSSSF
 - União Nacional — clube que o ogol não tem; entra só pela RSSSF
-- placar diferente no ogol — Fluminense x Campo Grande-RJ (1991-11-04): RSSSF 3-1, ogol 1-1; fica o da RSSSF
-- placar diferente no ogol — Flamengo x Bangu (1991-10-06): RSSSF 1-0, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — América-RJ x Campo Grande-RJ (1991-11-10): RSSSF 1-1, ogol 4-2; fica o da RSSSF
-- placar diferente no ogol — Botafogo x Fluminense (1991-11-17): RSSSF 2-1, ogol 2-2; fica o da RSSSF
-- placar diferente no ogol — Fluminense x Bangu (1991-11-25): RSSSF 0-0, ogol 3-1; fica o da RSSSF
-- placar diferente no ogol — Flamengo x Campo Grande-RJ (1991-12-02): RSSSF 1-1, ogol 1-0; fica o da RSSSF
-- placar diferente no ogol — Fluminense x Botafogo (1991-09-08): RSSSF 2-2, ogol 1-2; fica o da RSSSF
-- placar diferente no ogol — Campo Grande-RJ x América de Três Rios (1991-11-17): RSSSF 1-1, ogol 1-0; fica o da RSSSF
 - mando invertido no ogol — RSSSF Vasco 0-0 Portuguesa-RJ, ogol Portuguesa-RJ 0-0 Vasco (1991-08-07); fica a RSSSF
+- mando invertido no ogol — RSSSF Fluminense 3-1 Campo Grande-RJ, ogol Campo Grande-RJ 1-3 Fluminense (1991-08-24); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 0-0 Portuguesa-RJ, ogol Portuguesa-RJ 0-0 Bangu (1991-08-24); fica a RSSSF
+- mando invertido no ogol — RSSSF Flamengo 1-0 Bangu, ogol Bangu 0-1 Flamengo (1991-08-29); fica a RSSSF
+- mando invertido no ogol — RSSSF América-RJ 1-1 Campo Grande-RJ, ogol Campo Grande-RJ 1-1 América-RJ (1991-09-01); fica a RSSSF
 - mando invertido no ogol — RSSSF Fluminense 2-1 Flamengo, ogol Flamengo 1-2 Fluminense (1991-09-01); fica a RSSSF
+- mando invertido no ogol — RSSSF Botafogo 2-1 Fluminense, ogol Fluminense 1-2 Botafogo (1991-09-08); fica a RSSSF
+- mando invertido no ogol — RSSSF Fluminense 0-0 Bangu, ogol Bangu 0-0 Fluminense (1991-09-14); fica a RSSSF
 - mando invertido no ogol — RSSSF Fluminense 3-0 Itaperuna, ogol Itaperuna 0-3 Fluminense (1991-09-18); fica a RSSSF
 - mando invertido no ogol — RSSSF Botafogo 1-0 Portuguesa-RJ, ogol Portuguesa-RJ 0-1 Botafogo (1991-09-18); fica a RSSSF
+- mando invertido no ogol — RSSSF Flamengo 1-1 Campo Grande-RJ, ogol Campo Grande-RJ 1-1 Flamengo (1991-09-22); fica a RSSSF
 - mando invertido no ogol — RSSSF Fluminense 3-1 São Cristóvão, ogol São Cristóvão 1-3 Fluminense (1991-10-19); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 0-0 Itaperuna, ogol Itaperuna 0-0 Bangu (1991-10-19); fica a RSSSF
 - mando invertido no ogol — RSSSF América-RJ 2-1 São Cristóvão, ogol São Cristóvão 1-2 América-RJ (1991-10-30); fica a RSSSF
 - mando invertido no ogol — RSSSF Botafogo 3-3 Vasco, ogol Vasco 3-3 Botafogo (1991-11-03); fica a RSSSF
 - mando invertido no ogol — RSSSF Goytacaz 1-1 Itaperuna, ogol Itaperuna 1-1 Goytacaz (1991-11-10); fica a RSSSF
 - mando invertido no ogol — RSSSF Itaperuna 0-3 Vasco, ogol Vasco 3-0 Itaperuna (1991-11-17); fica a RSSSF
+- mando invertido no ogol — RSSSF Fluminense 2-2 Botafogo, ogol Botafogo 2-2 Fluminense (1991-11-17); fica a RSSSF
 - mando invertido no ogol — RSSSF Vasco 4-0 Fluminense, ogol Fluminense 0-4 Vasco (1991-12-01); fica a RSSSF
 - mando invertido no ogol — RSSSF Campo Grande-RJ 1-0 Itaperuna, ogol Itaperuna 0-1 Campo Grande-RJ (1991-12-07); fica a RSSSF
 - mando invertido no ogol — RSSSF Fluminense 1-1 América-RJ, ogol América-RJ 1-1 Fluminense (1991-12-07); fica a RSSSF
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Fluminense 1-1 Campo Grande-RJ, ogol Campo Grande-RJ 1-3 Fluminense (1991-08-24); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Flamengo 2-1 Bangu, ogol Bangu 0-1 Flamengo (1991-08-29); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF América-RJ 4-2 Campo Grande-RJ, ogol Campo Grande-RJ 1-1 América-RJ (1991-09-01); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Fluminense 3-1 Bangu, ogol Bangu 0-0 Fluminense (1991-09-14); fica a RSSSF, com a data do ogol
-- jogo sem data da RSSSF casado com o do ogol — RSSSF Flamengo 1-0 Campo Grande-RJ, ogol Campo Grande-RJ 1-1 Flamengo (1991-09-22); fica a RSSSF, com a data do ogol
+- jogo sem data da RSSSF casado com o do ogol — RSSSF Campo Grande-RJ 1-1 América de Três Rios, ogol Campo Grande-RJ 1-0 América de Três Rios (1991-11-17); fica a RSSSF, com a data do ogol
 - só na RSSSF (não achado no ogol): Miguel Couto 0-1 Bonsucesso (None)
 - só na RSSSF (não achado no ogol): Madureira 1-0 Goytacaz (None)
 - só na RSSSF (não achado no ogol): Paduano 1-1 Mesquita (None)
@@ -2035,6 +1991,8 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Madureira 2-2 Friburguense (None)
 - só na RSSSF (não achado no ogol): Portuguesa-RJ 3-0 Bonsucesso (None)
 - só na RSSSF (não achado no ogol): AA Cabofriense 0-0 Volta Redonda (None)
+- 122 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Bonsucesso 1-1 Miguel Couto
 
 ### 1992
 
@@ -2508,10 +2466,12 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 - tabela publicada x jogos — 1º Turno / -: Botafogo tabela [11, 11, 0, 0, 29, 8] jogos [12, 12, 0, 0, 33, 9] — a tabela conta 11 jogos e as fontes trazem 12
 - tabela publicada x jogos — 1º Turno / -: Fluminense tabela [11, 4, 3, 4, 13, 13] jogos [12, 4, 3, 5, 14, 17] — a tabela conta 11 jogos e as fontes trazem 12
-- tabela publicada x jogos — Terceira fase / -: Vasco tabela [5, 3, 2, 0, 10, 3] jogos [5, 2, 2, 1, 9, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / -: Flamengo tabela [5, 1, 1, 3, 2, 5] jogos [5, 2, 1, 2, 3, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / -: Vasco tabela [5, 3, 2, 0, 10, 3] jogos [5, 2, 2, 1, 9, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / -: Flamengo tabela [5, 1, 1, 3, 2, 5] jogos [5, 2, 1, 2, 3, 4] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Terceira fase / -: Vasco tabela [5, 3, 2, 0, 10, 3] jogos [5, 3, 2, 0, 9, 3] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Terceira fase / -: Americano-RJ tabela [5, 2, 2, 1, 5, 4] jogos [5, 2, 2, 1, 4, 4] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Terceira fase / -: Flamengo tabela [5, 1, 1, 3, 2, 5] jogos [5, 1, 1, 3, 2, 3] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Terceira fase / -: Vasco tabela [5, 3, 2, 0, 10, 3] jogos [5, 3, 2, 0, 9, 3] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Terceira fase / -: Americano-RJ tabela [5, 2, 2, 1, 5, 4] jogos [5, 2, 2, 1, 4, 4] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Terceira fase / -: Flamengo tabela [5, 1, 1, 3, 2, 5] jogos [5, 1, 1, 3, 2, 3] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Final / -: Botafogo tabela [2, 1, 0, 1, 1, 1] jogos [3, 2, 0, 1, 2, 1] — a tabela conta 2 jogos e as fontes trazem 3
 - tabela publicada x jogos — Final / -: Vasco tabela [2, 1, 0, 1, 1, 1] jogos [3, 1, 0, 2, 1, 2] — a tabela conta 2 jogos e as fontes trazem 3
 - mando invertido no ogol — RSSSF América-RJ 1-1 Olaria, ogol Olaria 1-1 América-RJ (1997-01-11); fica a RSSSF
@@ -2531,6 +2491,8 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Flamengo 1-0 Vasco (1997-07-02)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Vasco x Flamengo (1997-05-18)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Flamengo x Americano (1997-06-01)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Americano-RJ x Flamengo 1997-05-14 -> 1997-07-01, RSSSF ("rescheduled to Jul 1; Flamengo didn't play") e Futebol Nacional (01/07); BRARJ1-010)
+- 2 placares corrigidos (placares_corrigidos.csv, RSSSF e Futebol Nacional ("rescheduled to Jul 1; Flamengo didn't play"; D-59 A, BRARJ1-010))
 
 ### 1998
 
@@ -2538,8 +2500,9 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - tabela publicada x jogos — Primeira fase / -: Itaperuna tabela [10, 1, 2, 7, 8, 22] jogos [10, 1, 1, 8, 7, 22] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Madureira tabela [7, 3, 1, 3, 10, 14] jogos [17, 8, 4, 5, 26, 22] — a tabela conta 7 jogos e as fontes trazem 17
 - tabela publicada x jogos — Primeira fase / -: Friburguense tabela [7, 1, 2, 4, 6, 12] jogos [17, 7, 5, 5, 24, 21] — a tabela conta 7 jogos e as fontes trazem 17
-- tabela publicada x jogos — Primeira fase / -: Vasco tabela [7, 6, 0, 1, 11, 3] jogos [6, 5, 0, 1, 9, 3] — a tabela conta 7 jogos e as fontes trazem 6
+- tabela publicada x jogos — Primeira fase / -: Vasco tabela [7, 6, 0, 1, 11, 3] jogos [6, 5, 0, 1, 7, 3] — a tabela conta 7 jogos e as fontes trazem 6
 - tabela publicada x jogos — Primeira fase / -: Fluminense tabela [7, 3, 2, 2, 10, 6] jogos [7, 4, 2, 1, 12, 4] — placar diverge entre RSSSF e ogol em Flamengo x Fluminense (0-2 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / -: Flamengo tabela [7, 3, 2, 2, 11, 11] jogos [7, 3, 2, 2, 11, 9] — placar diverge entre RSSSF e ogol em Flamengo x Fluminense (0-2 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / -: Botafogo tabela [7, 1, 3, 3, 10, 13] jogos [6, 1, 3, 2, 10, 11] — a tabela conta 7 jogos e as fontes trazem 6
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Itaperuna
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olaria
@@ -2581,10 +2544,16 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Friburguense 2-1 América-RJ (1998-03-01)
 - só na RSSSF (não achado no ogol): Vasco 2-0 Flamengo (1998-05-17)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Vasco x Botafogo (1998-05-10)
+- 1 placares corrigidos (placares_corrigidos.csv, RSSSF e Futebol Nacional ("Flamengo dns, awarded 2-0 to Vasco"; D-59 A, BRARJ1-010))
 - vice pela Wikipédia: Flamengo (Futebol Nacional (Flamengo) e Wikipédia (Flamengo); o 2º da tabela é o Fluminense)
 
 ### 1999
 
+- tabela publicada x jogos — Fase preliminar / -: Itaperuna tabela [8, 5, 2, 1, 11, 5] jogos [8, 5, 2, 1, 7, 5] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase preliminar / -: Volta Redonda tabela [8, 5, 1, 2, 10, 5] jogos [8, 5, 1, 2, 6, 5] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase preliminar / -: Cabofriense tabela [8, 3, 2, 3, 10, 10] jogos [8, 3, 2, 3, 6, 10] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase preliminar / -: Olaria tabela [8, 3, 3, 2, 11, 6] jogos [26, 8, 9, 9, 30, 35] — a tabela conta 8 jogos e as fontes trazem 26
+- tabela publicada x jogos — Fase preliminar / -: América-RJ tabela [8, 0, 0, 8, 0, 16] jogos [8, 0, 0, 8, 0, 0] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Volta Redonda
 - Volta Redonda — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Volta Redonda)
 - mando invertido no ogol — RSSSF Flamengo 0-2 Fluminense, ogol Fluminense 2-0 Flamengo (1999-05-23); fica a RSSSF
@@ -2609,6 +2578,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Itaperuna 2-0 América-RJ (1999-02-28)
 - só na RSSSF (não achado no ogol): Cabofriense 1-1 Itaperuna (1999-03-03)
 - só na RSSSF (não achado no ogol): Olaria 2-0 América-RJ (1999-03-03)
+- 8 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (WO-0; D-59 A, BRARJ1-010))
 
 ### 2000
 
@@ -2672,7 +2642,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Madureira 1-1 América-RJ (2000-04-12)
 - só na RSSSF (não achado no ogol): Madureira 4-1 Olaria (2000-04-16)
 - só na RSSSF (não achado no ogol): Madureira 2-1 Bangu (2000-04-22)
-- 5 datas corrigidas (datas_corrigidas.csv; ex.: Bangu x América-RJ 2000-03-29 -> 2000-02-19, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 6 datas corrigidas (datas_corrigidas.csv; ex.: Bangu x América-RJ 2000-03-29 -> 2000-02-19, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 2001
 
@@ -2733,6 +2703,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Americano-RJ x Friburguense, ogol 2002-05-21); fica a do ogol
 - só na RSSSF (não achado no ogol): Fluminense 0-0 Bangu (2002-06-16)
 - só na RSSSF (não achado no ogol): Americano-RJ 1-0 Friburguense (2002-06-16)
+- 2 fases corrigidas (fases_corrigidas.csv, RSSSF e Futebol Nacional (final do campeonato, depois das semifinais de 16/06; não é a final do 2º turno; BRARJ1-015))
 
 ### 2003
 
@@ -2753,7 +2724,8 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - mando invertido no ogol — RSSSF Vasco 0-2 Flamengo, ogol Flamengo 2-0 Vasco (2004-02-14); fica a RSSSF
 - placar diferente no ogol — Cabofriense x Portuguesa-RJ (2004-03-14): RSSSF 2-2, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — Olaria x Cabofriense (2004-03-21): RSSSF 0-0, ogol 3-0; fica o da RSSSF
-- vice pela Wikipédia: Vasco (Futebol Nacional (Vasco da Gama) e Wikipédia (Vasco); o 2º da tabela é o Fluminense)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Vasco x Flamengo 2004-02-14 -> 2004-02-15, RSSSF e Futebol Nacional (semifinal da Taça Guanabara em 15/02; BRARJ1-015))
+- 6 fases corrigidas (fases_corrigidas.csv, Futebol Nacional (semifinal da Taça Guanabara; BRARJ1-015))
 
 ### 2005
 

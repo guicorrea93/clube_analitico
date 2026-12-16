@@ -1,0 +1,284 @@
+{
+ "jogos_registrados": "34",
+ "jogos_com_resultado": "34",
+ "gols": "85",
+ "completude": "72.32",
+ "campeao": "Bahia",
+ "artilheiro": "Zague (Botafogo) 15 gols",
+ "observacoes": "O campeonato foi dividido em 3 turnos. O vencedor de cada um disputa o turno extra. Pesquisa: Ubiratan Brito (RSSSF Brasil), Pedro Nunes",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1954-05-30",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": "[Naninho]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1954-06-06",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1954-06-20",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1954-06-20",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1954-07-02",
+   "mandante": "Fluminense",
+   "placar": "5-2",
+   "visitante": "Bahia",
+   "nota": "[Isaltino, Carlito]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1954-07-25",
+   "mandante": "Bahia",
+   "placar": "1-2",
+   "visitante": "Ypiranga",
+   "nota": "[Carlito | Joãozinho, Walter Vieira]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1954-07-31",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1954-08-15",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1954-08-15",
+   "mandante": "Botafogo",
+   "placar": "3-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1954-09-26",
+   "mandante": "Galícia",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": "[Naninho, Laerte]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1954-09-26",
+   "mandante": "Fluminense",
+   "placar": "0-2",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1954-10-16",
+   "mandante": "Bahia",
+   "placar": "3-1",
+   "visitante": "Fluminense",
+   "nota": "[Naninho (2), Carlito | Maneca]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1954-10-24",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "Bahia",
+   "nota": "[Nelinho, Dedeu, Zague | Nelinho (contra), Carlito]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1954-10-24",
+   "mandante": "Galícia",
+   "placar": "3-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1954-11-07",
+   "mandante": "Fluminense",
+   "placar": "0-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1954-11-14",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": "[Antônio Mario | Carlito (2)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1954-11-21",
+   "mandante": "Fluminense",
+   "placar": "WO-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1954-11-21",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Naninho]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1955-01-09",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Galícia",
+   "nota": "[Naninho, Laerte]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1955-01-09",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1955-02-06",
+   "mandante": "Bahia",
+   "placar": "1-2",
+   "visitante": "Ypiranga",
+   "nota": "[Carlito]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1955-02-06",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1955-02-26",
+   "mandante": "Fluminense",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": "[Ruivo, Carlito]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1955-03-03",
+   "mandante": "Bahia",
+   "placar": "2-3",
+   "visitante": "Botafogo",
+   "nota": "[Hamilton (2)]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1955-03-03",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1955-03-23",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Carlito]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1955-03-23",
+   "mandante": "Galícia",
+   "placar": "4-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "Turno Extra",
+   "data": "1955-04-17",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "nota": "[Roliço, Lamarona | Nelinho (contra)]"
+  },
+  {
+   "fase": "Turno Extra",
+   "data": "1955-04-24",
+   "mandante": "Bahia",
+   "placar": "3-1",
+   "visitante": "Botafogo",
+   "nota": "[Sandoval, Naninho, Laerte | Lamarona]"
+  },
+  {
+   "fase": "Turno Extra",
+   "data": "1955-05-01",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Bahia",
+   "nota": "[Ciro, Alencar | Naninho]"
+  },
+  {
+   "fase": "Turno Extra",
+   "data": "1955-05-08",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "nota": "[Alberto, Zague]"
+  },
+  {
+   "fase": "Turno Extra",
+   "data": "1955-05-15",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Turno Extra",
+   "data": "1955-05-22",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "nota": "[Naninho (2)]"
+  },
+  {
+   "fase": "Final - Desempate",
+   "data": "1955-05-30",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "nota": "[Naninho, Carlito]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1FE311A48BA48041ECC103F3ED9BD0A9&lang=pt-br"
+}

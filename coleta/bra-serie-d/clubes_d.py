@@ -35,7 +35,7 @@ MANUAL_DB: dict[str, tuple[str, str]] = {
 }
 # código do ogol -> nome de exibição de clube novo (quando o nome curto do ogol não serve ou confunde), com o motivo
 MANUAL_NOVO: dict[str, tuple[str, str]] = {
-    "35176": ("Espírito Santo FC", "Espírito Santo FC, de Alegre: jogou a Série D (2016-2018) com este nome (ogol e RSSSF); "
+    "35176": ("Espírito Santo FC", "Espírito Santo FC, de Anchieta (registro.FICHA_COMUM; RC5-091): jogou a Série D (2016-2018) com este nome (ogol e RSSSF); "
                                    "\"Rive A.C.\" é nome posterior. Nome da época no cadastro (decisão D-03)"),
     "68358": ("Corinthians Prudente", "EC Corinthians de Presidente Prudente (1996): não é o Corinthians paulistano do banco"),
     "45210": ("Maringá", "Maringá FC fundado em 2010 (Série D 2025): não é o GE Maringá do banco"),

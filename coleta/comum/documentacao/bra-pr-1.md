@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 143; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 27 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3476 linhas.
-- **No banco (`db/futebol.db`):** sim (113 edições, 14228 jogos).
+- **No banco (`db/futebol.db`):** sim (113 edições, 14232 jogos).
 - **Observação da competição:** 1ª divisão do Paraná, de 1915 a 2026. 1980 teve título dividido (Colorado e Cascavel). Em 2002 houve dois torneios: o campeonato oficial da FPF ("2002", sem os clubes da Copa Sul-Minas) e o Supercampeonato ("2002 Supercampeonato", edição não oficial, coluna oficial = não).
 
 ## 2. Fontes e regras
@@ -37,11 +37,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1920s | 312 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 360 | 95% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 462 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 1032 | 96% | 0% | 10% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 2987 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 2066 | 95% | 0% | 58% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 1917 | 95% | 0% | 30% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2243 | 90% | 0% | 33% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 1032 | 98% | 0% | 10% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 2987 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 2066 | 100% | 0% | 58% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 1917 | 100% | 0% | 30% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2243 | 99% | 0% | 33% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1124 | 100% | 16% | 93% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1019 | 100% | 98% | 92% | 0% | 0% | 0% | 84% | 0.0 |
 | 2020s | 534 | 100% | 100% | 84% | 30% | 15% | 0% | 12% | 0.0 |
@@ -574,7 +574,7 @@ Registradas nos módulos de `coleta/bra-pr-1/`; cada uma também aparece no rela
 | `coleta/bra-pr-1/pacote.py` | Grava o pacote do Campeonato Paranaense (data/coleta/bra-pr-1/pacote/) e o relatório (docs/coleta/bra-pr-1.md), no formato de docs/agente-coleta-COMECE-AQUI.md, seção 4. Chamado por importar.py. |
 | `coleta/bra-pr-1/rsssf_pr1.py` | Leitura das páginas do Campeonato Paranaense da RSSSF Brasil (data/coleta/bra-pr-1/rsssfbrasil/pr{ano}.htm). |
 
-- Fontes baixadas: `data/coleta/bra-pr-1/` (ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-pr-1/pacote/`. Relatório: `docs/coleta/bra-pr-1.md`.
+- Fontes baixadas: `data/coleta/bra-pr-1/` (futebolnacional, ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-pr-1/pacote/`. Relatório: `docs/coleta/bra-pr-1.md`.
 - Código comum: `coleta/comum/` (`rsssf.py` leitor das páginas da RSSSF Brasil, `ogol.py` calendários e fichas, `gols.py` autores dos gols, `registro.py` cadastro comum de nomes `data/coleta/comum/clubes_ogol.json`, `baixar.py` download educado).
 - Refazer do zero (da raiz do `clube_analitico`, logs no scratchpad):
 

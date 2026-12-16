@@ -1,0 +1,1905 @@
+{
+ "jogos_registrados": "210",
+ "jogos_com_resultado": "210",
+ "gols": "409",
+ "completude": "56.24",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-02",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Toledo FC",
+   "code": "BD9274747869352703B3A78DB80F18D2",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-03",
+   "mandante": "Coritiba",
+   "placar": "4-2",
+   "visitante": "Colorado",
+   "code": "82CBA1FFE4F2C922CD7702DEA210BBF5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-03",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "1EB462B9331D9040CFD2C7DFAA0F4B29",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-03",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "DB6DC80A9CE0CFCE5D24ACF2E33F31FB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-03",
+   "mandante": "Matsubara",
+   "placar": "3-3",
+   "visitante": "Paranavaí",
+   "code": "FF18AA9B86A0C536B4368E8D49F9B4E6",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-03",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "924C18E0430A2CE2A9FBA6A64F90A624",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-09",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "EAC64E28F60C479A616E5FB1E4B4E9C4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-09",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "2DECA179D392662811ABF00B73CEE3A4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-09",
+   "mandante": "Toledo FC",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "EED9CFFEE0EA8FFFA05C4EDF2385A0A4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-09",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "3182B0563669450AC43E5151C0766F7C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-09",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "513CE1984AF1B1CA2A3C581EE44DB5C9",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-10",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "1A9840472C546109DF3F6FE6A0595D27",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-16",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "F1965823BC9A139060EB353318BFA821",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-17",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Pinheiros",
+   "code": "90B64503F648FD6B6C845F3B28E1BE30",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-17",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "ABC280E406D8A01AFE53C15EC3F3F6C8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-17",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Toledo FC",
+   "code": "FC8DF04BF0474AAA99E8A135B98DB4E0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-17",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "E87FAC574FFBB65F64C1BA711B09524A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-17",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "064C2DDBAE4EDECCDEDB86F49F75414F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-23",
+   "mandante": "Pinheiros",
+   "placar": "5-0",
+   "visitante": "Cascavel EC",
+   "code": "059792847F0122061677133AEE716007",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-24",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Matsubara",
+   "code": "B4BD4B8C7DCC8E4628278F494BC7165B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-24",
+   "mandante": "Toledo FC",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "443954F217C87DE6D7FEE7B983031D0A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-24",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Pato Branco",
+   "code": "E93E08F19C5E8D70F5188C68760E4122",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-24",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "0B80BF831DA0BA91A8FEF5997F7EBA4D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-24",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "241C93F73F2A31B5E4D12B63BD0455CE",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-06-30",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "D95CD20D882D273077AEA0DC15F532D1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-01",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "5E75F71F0B383315AF4744BB2C5957BB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-01",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "B99F45B6F4D4EF8B8DF3C066FCC8F25D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-01",
+   "mandante": "Londrina",
+   "placar": "3-1",
+   "visitante": "Toledo FC",
+   "code": "23533D1B48AF81F2BCFE9A19A61FD99D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-01",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "D48A8AB36C9F98F501DE3F1389FD3200",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-01",
+   "mandante": "Cascavel EC",
+   "placar": "3-0",
+   "visitante": "Paranavaí",
+   "code": "0D58B6344CEC7697B01A0848AF397A09",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-07",
+   "mandante": "Colorado",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "7B6F45E3E15EBE6E6CCE57F61F293920",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-08",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "F9F453BA6893F14168EEF2E7341B6910",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-08",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Matsubara",
+   "code": "A92D0321DF1B9B01AB6DCB3F2579E59D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-08",
+   "mandante": "Paranavaí",
+   "placar": "3-0",
+   "visitante": "Pato Branco",
+   "code": "AA64E7F718B72DDCC1505C5D5EB4AA14",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-08",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-2",
+   "visitante": "Londrina",
+   "code": "CE945F78EF274D6C00FB6730B771F524",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-08",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "836FB722C5C66B7CA105850BA8976669",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-14",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "D00434CD4CE87D558C932E09BDDCA5E2",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-15",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "ED3B71A1E83E313C6F58C6D9FC3DD931",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-15",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Pinheiros",
+   "code": "85B108F47FCD24CE6B502C744E3D1222",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-15",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "91EB4074788184F7CF10D177B3840632",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-15",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Toledo FC",
+   "code": "E75B0842128BEB8E7D0CEF8A9329D93F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-15",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "A61B151B483EB8249A225DF56C19428D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-21",
+   "mandante": "Colorado",
+   "placar": "2-0",
+   "visitante": "Pato Branco",
+   "code": "BC3908DAC29C1680AED3E6E5D0FF8D6C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-22",
+   "mandante": "Toledo FC",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "6C60BB18065C52DC31F8117A48D35F07",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-22",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "304817674053BC4CAF2CFFEE1EA57118",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-22",
+   "mandante": "Paranavaí",
+   "placar": "0-2",
+   "visitante": "União Bandeirante",
+   "code": "75F3863F04A911CB64564E0F4B539D24",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-22",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "487AEE3E4651E727E9678304A0B3D2FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-22",
+   "mandante": "Londrina",
+   "placar": "1-2",
+   "visitante": "Cascavel EC",
+   "code": "21AD1D1A38A3877729C40F595148DEEC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-28",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Londrina",
+   "code": "D1A0CEA528E77ECFBEDEB3A3C1578923",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-29",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "União Bandeirante",
+   "code": "13A77FB653448D51F5BD8F852F87887A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-29",
+   "mandante": "Toledo FC",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "8735F984B0A38EA3532533F2E03466BA",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-29",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "B289669E32E1496E78FC9BAE6602444D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-29",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "EA566795DD788B0633DF94156F7B4A39",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-07-29",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "44917CC012A9141BDBC9C9904A3C9864",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-04",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "21BA3F55FE19251485228FDE9578C45A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-05",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "32FDFF5A613BF9618D7282FC0B104F8D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-05",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "1A58B11367B6D8DC5FC295921E555AE2",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-05",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Toledo FC",
+   "code": "5E867F709D2044BC8822F0FC37299EF0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-05",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "D0C7CF302913F4AE20A5DCBEF54956C6",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-05",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "FD4051829C1F48C37E0171FC2EF2DC87",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-08",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Pinheiros",
+   "code": "58232BE48C6264E58F394CDE19B4088C",
+   "nota": "[Coritiba campeão do 1° Turno. Ganha 01 ponto extra na Fase Final]"
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-08",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "6B7228DEA4200EB42EAB85B51CF36C49",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-08",
+   "mandante": "Paranavaí",
+   "placar": "4-0",
+   "visitante": "Toledo FC",
+   "code": "0B9B842E0EF35621C7C24963684CA00D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-08",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "67A1250DA545E5F76CF44FA266FE85A6",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-08",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "48C1040E1FC0E0B6DE4779CAD7CE815D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1984-08-09",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "4B45AFCA3911276E98BC8ACC02A786ED",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-18",
+   "mandante": "Pinheiros",
+   "placar": "2-1",
+   "visitante": "Pato Branco",
+   "code": "CD1999687C1CE95538F9658A36AE6C42",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-19",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "16F7EF19CA4A9682BF6EE317BE2B2245",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-19",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "ADC5B209A9664E00961EDAC3F9A03848",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-19",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "B345F1580F663208620B198DA5F596B3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-19",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "52BE6D91059A8306A517D487193D787B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-19",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Cascavel EC",
+   "code": "F72CDB76BCA75286AD12D2B35BC71D28",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-25",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "6A130E7290D4CB41A2A6A02C6296B774",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-26",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "3841AEC0B34FC85ACC6DFACB5BDEE833",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-26",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "35BE8A5F69D4F7863AD1119AA201908F",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-26",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Toledo FC",
+   "code": "0726154D4E54A6CF4AFA68B03C470CCB",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-26",
+   "mandante": "Cascavel EC",
+   "placar": "3-0",
+   "visitante": "Coritiba",
+   "code": "CA593033CF9FBE5DA3A247E420242F62",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-26",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "785ECE2CFE146D15283D000D96B0C915",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-29",
+   "mandante": "Pinheiros",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "B9E7E273E118F9B9E02A7510BA831A3C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-29",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "Londrina",
+   "code": "7DCCA0C7A48B2C41FCB6C78ED5438AA2",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-29",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "CF3032D3B0466F70F09A0E390DE9AD03",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-29",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "429D5C87480C2A6D0CE21018BC2A72A1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-29",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "F61289D6EC1B59A55B03F1A25A53A178",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-08-29",
+   "mandante": "Paranavaí",
+   "placar": "1-2",
+   "visitante": "Colorado",
+   "code": "5CBFB012D201764D46C6ACD70E42A8C1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-01",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Toledo FC",
+   "code": "E36602FD7F4DD01C495F5AC1DDA66DEC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-02",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "0F7B35123209B12097F48C2D43615462",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-02",
+   "mandante": "Londrina",
+   "placar": "3-2",
+   "visitante": "Paranavaí",
+   "code": "4DDB86E5DC544BC8291FB0CFD2905080",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-02",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "2777B8DF606ACBC0E517704714822DDB",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-02",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Grêmio Maringá",
+   "code": "4ACC8E484A1D71CF0487AC032A63B146",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-02",
+   "mandante": "Cascavel EC",
+   "placar": "0-2",
+   "visitante": "Pinheiros",
+   "code": "16379C7D75A48684A930974E5214ED36",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-05",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Pato Branco",
+   "code": "761605AA5279819A7216F446DCEF2064",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-05",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "08715B60166E77288F8D0F931B9EFBE7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-05",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "0CE3363C51C907334CD1D66FEC77DB45",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-05",
+   "mandante": "Toledo FC",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "905ACE2492810FD275E9386083921939",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-05",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-2",
+   "visitante": "Colorado",
+   "code": "B21A6E6F893C7BC23F9919D37F862440",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-05",
+   "mandante": "Paranavaí",
+   "placar": "3-1",
+   "visitante": "Cascavel EC",
+   "code": "0A8169E5B526380B488811895A1577A5",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-08",
+   "mandante": "Colorado",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "FB05C7EFFA5085222A6D0952541081B9",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-09",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "6403ED6DF1C0EEB2E95B669F17643668",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-09",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "C1B8ADFC91B7B3A4953F6DB74B6CD285",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-09",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "065016418F9ACB0FF427B460E22E29C8",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-09",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Toledo FC",
+   "code": "E83EA7C29D368404587B34BAA3D53B74",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-09",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "38FDC71553A513029810CE2CA178A0AB",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-12",
+   "mandante": "Colorado",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "3AAB1CF3B8008207FAA0025817CE30FC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-12",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "20187D6EF74946993422FE79779EFCF6",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-12",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "A6A5AEC6F78109B95938271876523A94",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-12",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "20AACB147A43220AFD8AEF86EA851F41",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-12",
+   "mandante": "Toledo FC",
+   "placar": "1-2",
+   "visitante": "Grêmio Maringá",
+   "code": "059D56C630E8F509B0689BEC33AC53B1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-12",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "3D7F71BDEE13605D8EF69C5570DC6B5D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-15",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "507D5C42B3F33F8EA01BF436A9C84B93",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-16",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Toledo FC",
+   "code": "3431901223F7A8190C6FA2B1F69D3305",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-16",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "A3CC74D6A397F2A8A102C8D8DEDC61D9",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-16",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "0229F626E3ACEDD03F064936EACD83D0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-16",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-1",
+   "visitante": "Pinheiros",
+   "code": "0E490958F9F81DFBE596F1E543416DA2",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-16",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "15F7EE6DAA1A91E9C662DD377A39A87A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-22",
+   "mandante": "Pinheiros",
+   "placar": "2-1",
+   "visitante": "Toledo FC",
+   "code": "3EAC9F3A12252177295019BC6E912F03",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-23",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "13F10B20813D25D133400BCD4EEB5B28",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-23",
+   "mandante": "União Bandeirante",
+   "placar": "3-2",
+   "visitante": "Coritiba",
+   "code": "52266643A91E5124E4543E4151E79F34",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-23",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "6A372FCE50A33F77636C14BF6FFD53A1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-23",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "50F9E4ED79B533C62893887B4A1F1712",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-23",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "A00E106D662A927A69658A7316D2EBE7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-26",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Pato Branco",
+   "code": "8759DB005B89CEB16C78212A6E1FD62E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-26",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "91618748943387A634D9B3076E9CF5A3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-26",
+   "mandante": "Toledo FC",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "D1F740E44E808804EF6B34C6FC732390",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-26",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Grêmio Maringá",
+   "code": "D11A1BCFD2E21161203E58F45B8661A0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-26",
+   "mandante": "Cascavel EC",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "EE0AA5C02EDD61FCB8F10715815645BC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-30",
+   "mandante": "Colorado",
+   "placar": "3-1",
+   "visitante": "Londrina",
+   "code": "99DE49708C7246BDE2181E98D959CDEC",
+   "nota": "[Colorado campeão do 2° Turno. Ganha um ponto extra na Fase Final]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-30",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "6A25896B95950BCB0EF70777C1938990",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-30",
+   "mandante": "Pato Branco",
+   "placar": "4-1",
+   "visitante": "Matsubara",
+   "code": "9848D6DF7955C8F9D635662363FB55EA",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-30",
+   "mandante": "Toledo FC",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "8D75B8BF61F34B590EC21CCF8FA0A879",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-30",
+   "mandante": "Cascavel EC",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "552F8A73737C6CEE4F5330C5E228A91E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-09-30",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "A3C3EEF0CA663AC7D941900A61ABC662",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1984-10-04",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "832A66462DD550E5F7ECC516E520BB0C",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-07",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Londrina",
+   "code": "D7A4D7EE5A969EDF357F82B209E72DE2",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-07",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Toledo FC",
+   "code": "B747BC20CE14ADD606B890F0C73417DD",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-07",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "C3086AE9E89FE387ED7DEF97FB283CDB",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-07",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "7961A00D8A0D26F17DB237DF1FC4CA94",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-07",
+   "mandante": "Cascavel EC",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "7A30B30F9F94ACAA1ADBFEB2BF5539D5",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-07",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-0",
+   "visitante": "Paranavaí",
+   "code": "5C94A6D280EEC0D3AD96ADE552770DE0",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-10",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "1921A5568FB9FD22C0422633C03051AB",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-10",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "7753F0A46D743FCD84C6B3540A2E6B52",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-10",
+   "mandante": "Paranavaí",
+   "placar": "2-1",
+   "visitante": "Toledo FC",
+   "code": "4BF14EADCB55E0665105237B90DEF86B",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-10",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "6B464EACC1524E5FADA8E858B0C0D59B",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-10",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "446C166D95CA0D733B90E440B2DA1FF4",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-11",
+   "mandante": "Colorado",
+   "placar": "1-2",
+   "visitante": "Grêmio Maringá",
+   "code": "4C5A5553502991FF57CFAE677924FD31",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-12",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "FBC71FE2B899BD53F29C13B3B5CD7F63",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-13",
+   "mandante": "Coritiba",
+   "placar": "7-0",
+   "visitante": "Paranavaí",
+   "code": "E05DBFAE2C251092824D46854365F19C",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-13",
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "Pato Branco",
+   "code": "921E4270D1204CBA0F92842A409B8DC2",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-13",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "EB6BB0D768F402698FBA373D08A821E7",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-13",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "AE3A9CA628B4B16471AAEC82263F4A9A",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-13",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "3D69D9337B1ABA89299CD1B3100EC419",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-17",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "2DA7E7CFF1CEBA17CB2FF53AC8B6DD8A",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-17",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "8278393A7B24C858C91E11CE04A52C5C",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-17",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "951E1F00B7A38FD356F3086614F92D7E",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-17",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "EF2A9DC62228B9180351E8063B0A7AFB",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-17",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "D134E8C9B23722495B70D94BAD2BBCED",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-18",
+   "mandante": "Paranavaí",
+   "placar": "1-2",
+   "visitante": "Colorado",
+   "code": "1FCDCD1E79A697ED35F7063E6E5A2CC9",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-21",
+   "mandante": "Pinheiros",
+   "placar": "3-1",
+   "visitante": "Paranavaí",
+   "code": "60FE04E567C01A315E73EBE6393ACFC9",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-21",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "0BAF2BB7EFAF9930145110625634E691",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-21",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "E7080D7FCAE06511A667D21E2F13C030",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-21",
+   "mandante": "Pato Branco",
+   "placar": "2-2",
+   "visitante": "Colorado",
+   "code": "8547A09697BE772338360AF9D3A4B364",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-21",
+   "mandante": "Londrina",
+   "placar": "3-1",
+   "visitante": "Toledo FC",
+   "code": "815B4EE9778099D5EB1CB07543DBC3A9",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-21",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "7A04A7B2BD87722ECCEAFECE6B759D49",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-24",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "ACEEE6E29ADE654B06AE0AD08F0CF836",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-24",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "AFFAB7BBFE7472E12B42655C2F32B62A",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-24",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "EC1183642C4CAC433F23738DD0E09BE6",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-24",
+   "mandante": "Colorado",
+   "placar": "4-1",
+   "visitante": "Cascavel EC",
+   "code": "CE91A1DFC9188980BE6290AE98CB62F8",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-24",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Pato Branco",
+   "code": "880628A4368A93C3D5C711EBD62BE8CA",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-25",
+   "mandante": "Coritiba",
+   "placar": "5-0",
+   "visitante": "Toledo FC",
+   "code": "51291F461AABC995D1B0F4AD7D25DA60",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-27",
+   "mandante": "Pinheiros",
+   "placar": "3-0",
+   "visitante": "Grêmio Maringá",
+   "code": "F1DE5D27D7DC9D4211A7BB042667277B",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-28",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "9989D94997127D431CD2A1F45A97B0F1",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-28",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "B1A3E8E4A3758270B61F242A00214907",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-28",
+   "mandante": "Londrina",
+   "placar": "5-1",
+   "visitante": "Paranavaí",
+   "code": "963CD82C6812D73CBA772DEF53F48604",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-28",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "F79072ED3208B7471039C4942B9EB7DB",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-28",
+   "mandante": "Toledo FC",
+   "placar": "3-1",
+   "visitante": "Cascavel EC",
+   "code": "13AA5AD5BCCB3630C4F606A835BA1869",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-31",
+   "mandante": "Atlético",
+   "placar": "3-3",
+   "visitante": "Toledo FC",
+   "code": "EF58B829EE6823ECE39BF07D018943AD",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-31",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "EF588133F989F4004AD7E28AAAB35435",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-31",
+   "mandante": "União Bandeirante",
+   "placar": "3-0",
+   "visitante": "Paranavaí",
+   "code": "3305D0E4272EA0F63058B670C8BB67D0",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-31",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "EA91816EA7251E01EF4E7719E5960CC4",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-31",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "8240E146C98BE55ACB1448798114AF5D",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-10-31",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "BE85F9640A21BC22B97FB7A091E6C76E",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-04",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "364D6F96B1A8969D693C86030A352F90",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-04",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "E52BE52ED2811C3ABDAF82DB607EC2F5",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-04",
+   "mandante": "Cascavel EC",
+   "placar": "5-1",
+   "visitante": "Londrina",
+   "code": "2F8CED18AEEFF2A8E10D7073938E0ABE",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-04",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-2",
+   "visitante": "União Bandeirante",
+   "code": "29E177B7185B9FB51B4EDC259BD86DB9",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-06",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "9E50102160AA56A952B617F6C3ED62A6",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-06",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "1143704CDE8609FD5AF7B1EF84ECC036",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-07",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "52BE30661E40A276512659B772B6A9BF",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-07",
+   "mandante": "Matsubara",
+   "placar": "3-2",
+   "visitante": "Cascavel EC",
+   "code": "6BEA007FDB843550109F32B52BA992D6",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-08",
+   "mandante": "Pinheiros",
+   "placar": "3-1",
+   "visitante": "Toledo FC",
+   "code": "E3E87AE12AFC9526768E137B0699FDC5",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-08",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "8D81FF21B0911EAF6F0B698A7351BCF0",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-08",
+   "mandante": "Colorado",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "7A2DFC15F24C1F71288EFB8A3D43D174",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-08",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "21A130840E347C0F8B88197BC45CEC89",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-11",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "66655CCB2E2F498999F44A790CD3D223",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-11",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "C8C731098C22B3295824FC781A34BE50",
+   "nota": "[Pinheiros campeão do 3° Turno. Ganha um ponto extra na Fase Final]"
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-11",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "2EFEF29EA125F89BEE0E7C9905BB4D04",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-11",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "E8EDC40DCB5D6B8993045B436DF10586",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-11",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "B18E8B870608A1335A295A5FD16179FE",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1984-11-11",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "EFE21D7F5AC537FB167B4D9535750257",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-18",
+   "mandante": "Pinheiros",
+   "placar": "3-1",
+   "visitante": "Coritiba",
+   "code": "7BC188896E9EF6C6E6D4D98BE9669626",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-18",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "97A44BDC799ADC78E352B1270F2AF67E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-21",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "84C8946C62B4384E8FF173841A7D4FFF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-21",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "7E600F506EE9A19815FE45321CA9F0E3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-25",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "586792C890F7573C3AC64030B97E9EF9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-25",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "0AEBD54452C3340BC31568018AA3DEDD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-28",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "54727C99A69D34C6408BD8F2CF62F7ED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-29",
+   "mandante": "Colorado",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "6D0D4FE95FD4D51AB0233B8A6F9878DC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-12-01",
+   "mandante": "Pinheiros",
+   "placar": "2-1",
+   "visitante": "Colorado",
+   "code": "DB5B8991D2C8BEF2FE2FA3C70DA66885",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-12-02",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Coritiba",
+   "code": "EAF8B88809F7592B1841A03471D35F42",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-12-05",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "074B6DD227EF3396D394E17789B10E4A",
+   "nota": "[Pinheiros campeão]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-12-06",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Colorado",
+   "code": "F4B5E8818EB040D92C1C6BF355A6609B",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EAF90F8F7AFFB20EFF2E1558DDFD0FA7&lang=pt-br",
+ "temporada_fn": "1984",
+ "campeao_fn": "Pinheiros",
+ "vice_fn": "Coritiba",
+ "campeao": "Pinheiros"
+}

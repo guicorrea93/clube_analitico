@@ -24,7 +24,7 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 2009 | RSSSF + ogol | 39 | 158 (158) | 421 | 383 | 19 / 2 | São Raimundo-PA | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 39 | 158 (158) | 418 | 383 | 18 / 3 | São Raimundo-PA | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 40 | 164 (164) | 433 | 397 | 9 / 2 | Guarany | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 40 | 190 (190) | 493 | 483 | 10 / 0 | Tupi | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 40 | 190 (190) | 483 | 0 | 9 / 0 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
@@ -47,10 +47,12 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 
 ### 2009
 
-- tabela publicada x jogos — Primeira fase / Grupo 1: Genus tabela [4, 2, 0, 2, 6, 5] jogos [4, 2, 0, 2, 7, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / Grupo 1: Atlético Roraima tabela [4, 1, 0, 3, 3, 6] jogos [4, 1, 0, 3, 3, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Genus tabela [6, 2, 1, 3, 7, 8] jogos [6, 2, 1, 3, 8, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Atlético Roraima tabela [4, 1, 0, 3, 3, 6] jogos [4, 1, 0, 3, 3, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / Grupo 1: Genus tabela [4, 2, 0, 2, 6, 5] jogos [4, 2, 0, 2, 4, 5] — placar diverge entre RSSSF e ogol em Genus x Atlético Roraima (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / Grupo 1: Atlético Roraima tabela [4, 1, 0, 3, 3, 6] jogos [4, 1, 0, 3, 3, 4] — placar diverge entre RSSSF e ogol em Genus x Atlético Roraima (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / Grupo 1: Genus tabela [4, 2, 0, 2, 7, 5] jogos [4, 2, 0, 2, 4, 5] — placar diverge entre RSSSF e ogol em Genus x Atlético Roraima (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / Grupo 1: Atlético Roraima tabela [4, 1, 0, 3, 3, 7] jogos [4, 1, 0, 3, 3, 4] — placar diverge entre RSSSF e ogol em Genus x Atlético Roraima (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Segunda fase / -: Genus tabela [6, 2, 1, 3, 7, 8] jogos [6, 2, 1, 3, 5, 8] — placar diverge entre RSSSF e ogol em Genus x Atlético Roraima (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Segunda fase / -: Atlético Roraima tabela [4, 1, 0, 3, 3, 6] jogos [4, 1, 0, 3, 3, 4] — placar diverge entre RSSSF e ogol em Genus x Atlético Roraima (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, São Raimundo-PA
 - 4 datas corrigidas (datas_corrigidas.csv; ex.: Atlético Roraima x Nacional-AM 2009-08-01 -> 2009-08-02, ogol e Bola n@ Área contra a RSSSF (QC-006))
 

@@ -1,0 +1,150 @@
+{
+ "jogos_registrados": "15",
+ "jogos_com_resultado": "13",
+ "gols": "40",
+ "completude": "52.37",
+ "artilheiro": "Pasqualito (Bagé) 3 gols",
+ "observacoes": "Os representantes foram: Zona Metropolitana 1ª Região: Grêmio (Campeonato de Porto Alegre) Obs: Grêmio classificado Zona Noroeste 2ª Região: Taquarense e Novo Hamburgo 3ª Região: Juventude e Carlos Barbosa Obs: Juventude campeão Zona da Serra 4ª Região: Bataclan(SM) e Guarany(CS) 5ª Região: Guarany(CA) e 14 de Julho(PF) Obs: Guarany(CA) campeão Zona Sul 6ª Região: Pelotas, General Osório 7ª Região: Bagé, 15 de Novembro(DP) Obs: Bagé campeão Zona da Fronteira 8ª Região: Uruguaiana não conseguiu inscrever-se a tempo 9ª Região: Grêmio Santanense e Guarani(A) Obs: Grêmio Santanense campeão",
+ "jogos": [
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Taquarense",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "D0DE98060FDCB52840F2A8724121EDE1",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Carlos Barbosa",
+   "code": "905869E63E64DEE3013B5F8ACEFDD156",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Juventude",
+   "placar": "3-1",
+   "visitante": "Taquarense",
+   "code": "5FA2FEA5689BC199935B72165F4DD10B",
+   "nota": "[Juventude campeão da Zona Noroeste]"
+  },
+  {
+   "fase": "Zona Serra - 4ª Região",
+   "data": "1925-10-18",
+   "mandante": "Bataclan(SM)",
+   "placar": "5-2",
+   "visitante": "Guarany(CS)",
+   "code": "39B4B427AFEEE797405B35C30D10599E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Guarany(CA)",
+   "placar": "-",
+   "visitante": "14 de Julho(PF)",
+   "code": "E649C53ABE2A0527072BEA351114343B",
+   "nota": "[Dúvida] [Guarany(CA) venceu]"
+  },
+  {
+   "fase": "Zona Serra - Final",
+   "data": "1925-11-01",
+   "mandante": "Guarany(CA)",
+   "placar": "3-2",
+   "visitante": "Bataclan(SM)",
+   "code": "FDB9663AEC6C0CEB2C7C8651A96F1EAA",
+   "nota": "[Guarany(CA) campeão da Zona da Serra]"
+  },
+  {
+   "fase": "Zona Sul - 6ª Região",
+   "data": "1925-10-11",
+   "mandante": "Pelotas",
+   "placar": "4-0",
+   "visitante": "FBC General Osório",
+   "code": "B8F25C9F3A0F628EB3B695D62786205F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Final",
+   "data": null,
+   "mandante": "Bagé",
+   "placar": "4-2",
+   "visitante": "15 de Novembro(DP)",
+   "code": "1D7E42D8CC207881970BC68839233CAA",
+   "nota": "[Dúvida] [3-0 ou 4-2?]"
+  },
+  {
+   "fase": "Zona Sul - Final",
+   "data": "1925-11-01",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "A7E7F3FE1418586C5896153AF0D7A7DF",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Guarani(A)",
+   "placar": "-",
+   "visitante": "Grêmio Santanense",
+   "code": "C1B936CEA48B7D87F3A561D05EBE71AB",
+   "nota": "[Dúvida] [O jogo terminou empatado]"
+  },
+  {
+   "fase": "__/__/____ - Desempate",
+   "data": null,
+   "mandante": "Grêmio Santanense",
+   "placar": "WO-0",
+   "visitante": "Guarani(A)",
+   "code": "1BA0298252175DF0824F3C3027CFFEFE",
+   "nota": "[Guarani de Alegrete não foi no jogo de desempate]"
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1925-11-15",
+   "mandante": "Bagé",
+   "placar": "3-1",
+   "visitante": "Grêmio Santanense",
+   "code": "F4E9ED95AE88115F147B6BAF6EB97379",
+   "nota": "[Pasqualito (3)]"
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1925-11-15",
+   "mandante": "Guarany(CA)",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "013636BA7DF2D7B1146B26263B90B28D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1925-11-19",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Guarany(CA)",
+   "code": "5B7FF3F4390757F8CC4B33D7CD56CF47",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1925-11-22",
+   "mandante": "Grêmio",
+   "placar": "1-2",
+   "visitante": "Bagé",
+   "code": "B429966CFA1D8F10DFDC82B81DD80C91",
+   "nota": "[Feio | Oliveira (2)]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=589A1CE63037A02E4F5464BE22331BFF&lang=pt-br",
+ "temporada_fn": "1925",
+ "campeao_fn": "Bagé",
+ "vice_fn": "Grêmio",
+ "campeao": "Bagé"
+}

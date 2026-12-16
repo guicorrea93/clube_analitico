@@ -1,0 +1,1212 @@
+{
+ "jogos_registrados": "133",
+ "jogos_com_resultado": "133",
+ "gols": "357",
+ "completude": "62.00",
+ "artilheiro": "Paulo Lumumba (Aimoré), Geovani (Floriano) 13 gols",
+ "observacoes": "As doze equipes se enfrentam em turno e returno. O clube com mais pontos é declarado o campeão e representará o Rio Grande do Sul na Taça Brasil 1963. O primeiro critério de desempate é saldo de gols. O último colocado enfrenta o campeão da Divisão de Acesso para definir o último integrante do Campeonato Gaúcho - Divisão Especial 1963. Este confronto é conhecido como Torneio da Morte. Pesquisa: Izan Miller Fontes: Revista \"Brasil Gigante\" vol2, Site \"Grêmiopedia\", Site \"Futebol 80\", arquivos dos pesquisadores",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-03",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "99356621D4F8C33882A6221572CCC7F5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-03",
+   "mandante": "Juventude",
+   "placar": "6-2",
+   "visitante": "São José",
+   "code": "0DE59811E08CDD6EBAA539F08F4DB4BD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-03",
+   "mandante": "Floriano",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "966F87F5936A255D1BA5C8ABE93B8765",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-03",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "AE5280BFA68123246297B09837D74444",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-10",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Floriano",
+   "code": "CA824BAEE07EC10EBA5D323EBFE61D3F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-10",
+   "mandante": "Farroupilha",
+   "placar": "2-1",
+   "visitante": "São José",
+   "code": "4A93A4F0F18ED11B51738F3217BEC409",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-10",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "38FED07FE877AB3C86DB7BB3EACFB536",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-10",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "CCAA047616608EF032F8C51EC3DF2108",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-10",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "4BF6E4C4B85F69B83DFF12F0D7A9FB21",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-16",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "E520EBDAA1F2D4267D19235DCD6D4091",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-17",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Juventude",
+   "code": "F4345E839752C20E202483F8C6449886",
+   "nota": "[Joãozinho, Élton, Almir | José]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-17",
+   "mandante": "Pelotas",
+   "placar": "1-3",
+   "visitante": "Internacional",
+   "code": "FE9B840C9F9B94B34842969B1C2FCC15",
+   "nota": "[Gilberto Andrade, Sapiranga, Alfeu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-17",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "BE695D468C87F15C9F2640DDD2D31363",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-17",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "674179FE17A0EE7653C70C21D2BA25EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-21",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Aimoré",
+   "code": "2F7E82A3475DD23AFD12BD23388C0646",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-24",
+   "mandante": "São José",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "FC1D20C27468F38B9CA443B039EBB415",
+   "nota": "[Alfeu (2), Flávio Minuano]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-24",
+   "mandante": "Brasil",
+   "placar": "3-1",
+   "visitante": "Grêmio",
+   "code": "17FEEDD924D6D679BADEA413B125FCC7",
+   "nota": "[Luizinho, Naninho, Caçapava | Marino]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-24",
+   "mandante": "Guarany(B)",
+   "placar": "4-1",
+   "visitante": "Juventude",
+   "code": "AE4876B93D4421A4768EA8C394BDE5E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-24",
+   "mandante": "Floriano",
+   "placar": "3-1",
+   "visitante": "Farroupilha",
+   "code": "37838D49F2D1F7F2CA62052520268084",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-24",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "A515A9CD1883EDB465643FB10518275E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-30",
+   "mandante": "Farroupilha",
+   "placar": "0-2",
+   "visitante": "Brasil",
+   "code": "F4B49BC7EFEA7FBAF828B7D0E9B7C4F2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-06-30",
+   "mandante": "Cruzeiro",
+   "placar": "0-4",
+   "visitante": "Floriano",
+   "code": "F53F7C2CFC66949DC495565766F74631",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-01",
+   "mandante": "Guarany(B)",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "935490012073349D55B29FB48F427F95",
+   "nota": "[Tupan, Max | Aírton, Marino]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-01",
+   "mandante": "São José",
+   "placar": "1-3",
+   "visitante": "Flamengo",
+   "code": "527436F81630B4B7FE29528626014ADE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-01",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "0CE72F0587297E59D18AAAF9387CC2B2",
+   "nota": "[Sérgio Lopes]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-08",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Floriano",
+   "code": "A37D843103D7167C939D36C80AB90CC1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-08",
+   "mandante": "Aimoré",
+   "placar": "4-1",
+   "visitante": "São José",
+   "code": "462F2696D8C8D34F819C3D28CC26449F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-08",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Brasil",
+   "code": "64A1DB3655EDF0F16F7041648E9AA6A0",
+   "nota": "[Bedeuzinho (2), Flávio Minuano (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-08",
+   "mandante": "Flamengo",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "C39BA837A13AFAC39409EA0B949A6CF0",
+   "nota": "[Ivo Diogo (2), Gessy]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-08",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "329955F2BE2FCE64039CAE9AB744CE90",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-14",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "São José",
+   "code": "08FDB882A3AE4C8FD0A51A317013DE21",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-15",
+   "mandante": "Pelotas",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "66FFFAC8304D4A327A4B8687A4BA3060",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-15",
+   "mandante": "Floriano",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "D145192C6A7AF5E27DB4BEE74C4B8A55",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-22",
+   "mandante": "Grêmio",
+   "placar": "5-0",
+   "visitante": "São José",
+   "code": "8E5FF83F98812F1AC0B9C79E3B7216C3",
+   "nota": "[Abílio (4), Élton]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-22",
+   "mandante": "Flamengo",
+   "placar": "4-2",
+   "visitante": "Brasil",
+   "code": "1514104D5F9F19C6D9905CB07803D78F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-22",
+   "mandante": "Aimoré",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "414012315110B293AEFFDE91E448F01A",
+   "nota": "[Sérgio Lopes, Alfeu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-22",
+   "mandante": "Guarany(B)",
+   "placar": "2-2",
+   "visitante": "Farroupilha",
+   "code": "66E4816282C6DBEFFCC242441F1B39AA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-22",
+   "mandante": "Pelotas",
+   "placar": "0-2",
+   "visitante": "Cruzeiro",
+   "code": "749473B70DFAF8CABE3F2EFF3636D12A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-29",
+   "mandante": "Cruzeiro",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "869F086C55B58913AE335D7D494AD160",
+   "nota": "[Alfeu (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-29",
+   "mandante": "Aimoré",
+   "placar": "0-1",
+   "visitante": "Guarany(B)",
+   "code": "814E5F152AFAEE781BFD5781CD445E9B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-07-29",
+   "mandante": "Juventude",
+   "placar": "0-3",
+   "visitante": "Pelotas",
+   "code": "868A5AF729A183AE0301D47722DA6E0F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-05",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "A62E8615ABD8072F579FEFA0E715093E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-05",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "4FD4F71948A168E6C8817EAFAF26C98D",
+   "nota": "[Juarez]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-05",
+   "mandante": "Guarany(B)",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "BE4E8F916C4572DBC8E19C71918BA3CB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-05",
+   "mandante": "Floriano",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "149696AF603E5D69441310E4974DAF15",
+   "nota": "[Flávio Minuano (2), Alfeu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-12",
+   "mandante": "Floriano",
+   "placar": "3-0",
+   "visitante": "São José",
+   "code": "FFD775742C33A319118DC724A39FBDFF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-12",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "91507B842A3F296E4E3B59BE5D227D77",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-12",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "FFDDD831C75446E883312C71664C16CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-12",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "330252837C3004151621A346D274989E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-12",
+   "mandante": "Pelotas",
+   "placar": "0-2",
+   "visitante": "Farroupilha",
+   "code": "336259586CE88C443DA7636D30C8EA24",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-15",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "7D0A13F723026F6FA002388DB5C0E324",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-15",
+   "mandante": "Juventude",
+   "placar": "3-1",
+   "visitante": "Farroupilha",
+   "code": "70492A0A352C694095BD67DF85C29882",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-19",
+   "mandante": "São José",
+   "placar": "0-2",
+   "visitante": "Guarany(B)",
+   "code": "8EF250A5BBEA644775833BC7170BB933",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-19",
+   "mandante": "Flamengo",
+   "placar": "2-4",
+   "visitante": "Farroupilha",
+   "code": "0B6D14B3240E5DCCAFB35A916BE6A53F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-19",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "Floriano",
+   "code": "8DA76EEF59BEDD19FB86AF95F17467AB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-19",
+   "mandante": "Aimoré",
+   "placar": "2-3",
+   "visitante": "Grêmio",
+   "code": "4BEE51708AE5CBEB4E1D11C710D6284C",
+   "nota": "[Sebastião, Toruca | Milton, Juarez (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-25",
+   "mandante": "São José",
+   "placar": "2-3",
+   "visitante": "Pelotas",
+   "code": "BC2C9B48A441D77D426691778079047C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-26",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "37C3F9C5570AE967A99641F5A65CA6B2",
+   "nota": "[Marino, Vieira | Picão]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-26",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "3CBED2B6C9942E783910323B8940BE82",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-08-26",
+   "mandante": "Floriano",
+   "placar": "4-2",
+   "visitante": "Juventude",
+   "code": "D2197004C9B0C7DCC1DB3E02E5EA7AB3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-02",
+   "mandante": "Juventude",
+   "placar": "2-3",
+   "visitante": "Cruzeiro",
+   "code": "0CCA8FEB7A3F3717A591A27550CF0A10",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-02",
+   "mandante": "Floriano",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "1F2C4409DFA3B3B753F77E5B65FF866A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-02",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "5E3A9B5279EFC17BC9C0E64AA3A32602",
+   "nota": "[Zangão]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-02",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "FB18ABC8CE7CC8512BF8C899A76E39A5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-09",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Aimoré",
+   "code": "D8AE01735D960BBD962507EFE9735E61",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-09",
+   "mandante": "São José",
+   "placar": "1-2",
+   "visitante": "Cruzeiro",
+   "code": "7C18DE5EDFE8589A6161A78AE09555C4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-16",
+   "mandante": "São José",
+   "placar": "3-4",
+   "visitante": "Juventude",
+   "code": "69C326B5811F5B4395E6B08ECC73DCBC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-16",
+   "mandante": "Floriano",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "FCC8B50947C92F1EA0BA7E9AB0983198",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-16",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "B214F90F6FDA2D90257322715CE230A3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-23",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "São José",
+   "code": "A03B0B61F153AD06470C27BE57D3E1EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-23",
+   "mandante": "Farroupilha",
+   "placar": "3-1",
+   "visitante": "Flamengo",
+   "code": "763E8480A5ACA60994B9BD2041544442",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-23",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "2D98269EB29968E2D431699D350E70A6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-23",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Floriano",
+   "code": "F5CA8F874EBED436F11C41358CBEF2AC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-29",
+   "mandante": "Farroupilha",
+   "placar": "0-2",
+   "visitante": "Guarany(B)",
+   "code": "4E2B2CE8EBAE966FAF258D863E4EBC35",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-30",
+   "mandante": "Flamengo",
+   "placar": "2-4",
+   "visitante": "Aimoré",
+   "code": "29448548698EDF88BBD65C0E72BBFDBD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-30",
+   "mandante": "Aimoré",
+   "placar": "3-1",
+   "visitante": "Brasil",
+   "code": "68F30A9446A3E284B7A2E39669D1003A",
+   "nota": "[Paulo Lumumba]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-30",
+   "mandante": "Flamengo",
+   "placar": "2-4",
+   "visitante": "São José",
+   "code": "9B731CB47871ED899A00CDDD0126B8DB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-30",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Floriano",
+   "code": "1839D88A0895B7915093F53BC2F03508",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-09-30",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "1BDC0AD58FB669AAD33241B14F5FDDFC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-03",
+   "mandante": "Grêmio",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "1F41F43464A6EE9C24C0336DE9283527",
+   "nota": "[Jorge]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-06",
+   "mandante": "Internacional",
+   "placar": "6-3",
+   "visitante": "Juventude",
+   "code": "19A3BCD6A90CA601553409B35A875A98",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-13",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "1D2365F7824B1E9B39B243117E4B55BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-14",
+   "mandante": "Grêmio",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "534E859B96D9EB09B6968ED1B66F3D51",
+   "nota": "[Marino]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-14",
+   "mandante": "Floriano",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "4D7499357425091CA6B061CBAFF2B26A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-14",
+   "mandante": "Flamengo",
+   "placar": "3-2",
+   "visitante": "Internacional",
+   "code": "95C1CA7D2087A154D752D0B6ADC34F57",
+   "nota": "[Alfeu, Gilberto Andrade]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-14",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Guarany(B)",
+   "code": "7846E6FA3C7386BDD348ECA0B71FEFB7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-20",
+   "mandante": "Aimoré",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "A35AD46DC255986896B9F071C34D2EFF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-20",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "385344BA2C88BDFDA23C2C8EFC26EB39",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-21",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "São José",
+   "code": "78FC87A35870270B1B358E0B97627389",
+   "nota": "[Osvaldinho]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-21",
+   "mandante": "Grêmio",
+   "placar": "4-1",
+   "visitante": "Juventude",
+   "code": "0CCD7BE407A09432CC04A540C99C39CA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-21",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "6DC43A9FA4FCB7F36BBE1E29C6ECCCC7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-27",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "64FEEF2BD2101E04CD0151DBAB4C3906",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-28",
+   "mandante": "Farroupilha",
+   "placar": "2-1",
+   "visitante": "Floriano",
+   "code": "A243D65F68379795906A494ECB15E05A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-28",
+   "mandante": "Guarany(B)",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "55CDC0592AC09C556070E064741CC541",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-28",
+   "mandante": "Flamengo",
+   "placar": "4-2",
+   "visitante": "Pelotas",
+   "code": "6EFECBBAF828285C0AF6DE3A0EDEF5F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-10-28",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "95C26646CBC43964E0ED66892BC77118",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-03",
+   "mandante": "Cruzeiro",
+   "placar": "4-1",
+   "visitante": "Guarany(B)",
+   "code": "4C15E83D58BBCAD8AFDA901F16570C20",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-04",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "AB82B404D6208840F45F1FBCEADDF610",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-04",
+   "mandante": "Floriano",
+   "placar": "4-0",
+   "visitante": "São José",
+   "code": "B30C91A03A33BDF11562622338EE1A9E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-04",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "4C6C64E72F8A64A463383A90A51AFED0",
+   "nota": "[Osvaldinho, Vevé]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-04",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "F5052C7EC9E06059F3585450DF089C70",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-11",
+   "mandante": "São José",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "BFDB419989641D62AD89C10904655CD2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-11",
+   "mandante": "Cruzeiro",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "998F8CBDBA476808FD3F548D8BA8FBD8",
+   "nota": "[Abílio, Élton (2), Vieira]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-11",
+   "mandante": "Farroupilha",
+   "placar": "5-3",
+   "visitante": "Aimoré",
+   "code": "BDA4D87DC09D18D0E885B560C8310503",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-11",
+   "mandante": "Guarany(B)",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "code": "37B454D8089B83BF29424BE12BFBBEE9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-15",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "D27CCB56830DA0932650FCBA98696EA4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-15",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Farroupilha",
+   "code": "41A60612633484594819B99B07720B8D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-18",
+   "mandante": "Guarany(B)",
+   "placar": "4-0",
+   "visitante": "São José",
+   "code": "D81020CE08E9F59CE1003E177C8D3D39",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-18",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Floriano",
+   "code": "0F3911E272577D35C4031DAFFCCC9CC9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-24",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "EF2E0930AFE89ED8DF811D529161B00A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-25",
+   "mandante": "Aimoré",
+   "placar": "3-2",
+   "visitante": "Floriano",
+   "code": "FB974E95FB944E2D7D774C53F20BE154",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-25",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Guarany(B)",
+   "code": "774816034B12097A26B9057A22361224",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-11-25",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "14A0A39BDBEA4C3F22B5E32BCE519F1D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-02",
+   "mandante": "Farroupilha",
+   "placar": "1-3",
+   "visitante": "Pelotas",
+   "code": "8F741CE89F6DE9371F3ACF6300ACAC7A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-02",
+   "mandante": "Grêmio",
+   "placar": "4-2",
+   "visitante": "Floriano",
+   "code": "355A300E7843AB8D46F8BAA4C739257C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-08",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "E1099BC88DF6C4763562D54C363AAB74",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-08",
+   "mandante": "São José",
+   "placar": "0-2",
+   "visitante": "Farroupilha",
+   "code": "C103BC928AE752CB81FDBCA4DDD01B3D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-09",
+   "mandante": "Floriano",
+   "placar": "0-2",
+   "visitante": "Guarany(B)",
+   "code": "7BB6C6DF19774049273274A901184437",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-09",
+   "mandante": "Internacional",
+   "placar": "1-3",
+   "visitante": "Aimoré",
+   "code": "57FF69215A2215AEB27CD49BBD4F213B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-09",
+   "mandante": "Pelotas",
+   "placar": "0-4",
+   "visitante": "Grêmio",
+   "code": "9AEF48B203B53668A316930B0B865F81",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-15",
+   "mandante": "São José",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "293954E98B1E616EDA0E710DD1E637AD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-16",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "F4C1F4D0C1D1EE87E3115FA39C036CE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-16",
+   "mandante": "Internacional",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "61EB2F12ED49A9C19953F4C5164CFC07",
+   "nota": "[Marino (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1962-12-16",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "Farroupilha",
+   "code": "D99AA2D16D9BEC29D7F33901DF0DED16",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1963-01-27",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "Flamengo",
+   "code": "C22CE9F751D8B60569D90846D33D87A4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1963-02-03",
+   "mandante": "Floriano",
+   "placar": "2-2",
+   "visitante": "Flamengo",
+   "code": "97FFECDC95A0CB5F01338EDD61DCF4E1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1963-02-06",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "A9B0959F7DBC81F8876B6905D78CC410",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1963-02-07",
+   "mandante": "Flamengo",
+   "placar": "WO-0",
+   "visitante": "Guarany(B)",
+   "code": "C919762B195F5142BAD1587BBEB9A955",
+   "nota": "[Guarany entregou os pontos]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1963-02-10",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "0F362CE84846CCCB73F3D2C59D2F4D2C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1963-02-10",
+   "mandante": "Pelotas",
+   "placar": "WO-0",
+   "visitante": "Juventude",
+   "code": "A6408D021C41EAB798F14D01AFAFDADF",
+   "nota": "[Juventude entregou os pontos]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1963-02-10",
+   "mandante": "Cruzeiro",
+   "placar": "0-WO",
+   "visitante": "Flamengo",
+   "code": "CCD2934CD2C8A55987B6E35D51FC5F89",
+   "nota": "[Cruzeiro entregou os pontos]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1963-02-10",
+   "mandante": "Cruzeiro",
+   "placar": "WO-0",
+   "visitante": "Juventude",
+   "code": "4B564342C57835F72F426A8B651487C8",
+   "nota": "[Juventude entregou os pontos]"
+  },
+  {
+   "fase": "Final - Desempate",
+   "data": "1963-02-07",
+   "mandante": "Grêmio",
+   "placar": "4-2",
+   "visitante": "Internacional",
+   "code": "FE6E5F057540E93F3A004B4EBCEA9525",
+   "nota": "[Ivo Diogo (2), Joãozinho, Vieira | Flávio Minuano, Soligo]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C0DCF1057C5209FD1ADD84AB90C22368&lang=pt-br",
+ "temporada_fn": "1962",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Internacional",
+ "campeao": "Grêmio"
+}

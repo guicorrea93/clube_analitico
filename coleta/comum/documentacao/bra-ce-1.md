@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 112, de 1915 a 2026; sem nenhum jogo: 1916, 1917, 1918, 1919, 1924, 1925, 1926, 1927, 1929, 1930, 1931, 1932, 1934, 1935, 1936, 1937, 1938.
-- **Jogos:** 8598; **gols:** 24889; **gols com autor:** 2879 (12%); **cartões:** 0.
+- **Jogos:** 8596; **gols:** 24887; **gols com autor:** 2879 (12%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 102 temporadas com artilheiro (110 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 16 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1891 linhas.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 185 tabelas fecham com os jogos e 91 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1920, 1923, 1939, 1942, 1945, 1947, 1950, 1956, 1958, 1959, 1960, 1964, 1973, 1978, 1979, 1980, 1981, 1984, 1988, 1989, 1991, 1994, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2018, 2020, 2023.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 182 tabelas fecham com os jogos e 94 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1920, 1923, 1939, 1942, 1945, 1947, 1950, 1956, 1958, 1959, 1960, 1964, 1973, 1978, 1979, 1980, 1981, 1984, 1988, 1989, 1991, 1994, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2018, 2020, 2021, 2023.
 - Temporadas sem tabela para conferir: 1915, 1916, 1917, 1918, 1919, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1974, 1982, 1983, 1985, 1986, 1987, 1990, 1993, 1995, 1996, 1999, 2022, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 2012 (138 de 140), 2017 (61 de 62), 2022 (65 de 66).
 
@@ -38,7 +38,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 58 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 310 | 100% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 543 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 754 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 752 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1283 | 100% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
 | 1980s | 1503 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1610 | 91% | 0% | 4% | 0% | 0% | 0% | 0% | 0.0 |
@@ -46,7 +46,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 1003 | 100% | 99% | 92% | 0% | 0% | 0% | 41% | 0.0 |
 | 2020s | 363 | 100% | 100% | 59% | 0% | 0% | 0% | 64% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 8113; Futebol Nacional: 325; ogol: 160.
+**Fonte de cada jogo:** RSSSF Brasil: 8113; Futebol Nacional: 325; ogol: 158.
 
 ## 5. Formato ao longo do tempo
 
@@ -230,6 +230,11 @@ Registradas nos módulos de `coleta/bra-ce-1/`; cada uma também aparece no rela
 - **1992:** título dividido em comum acordo entre Fortaleza, Ceará, Tiradentes e Icasa (D-07)
 - **2004:** não houve a final entre os vencedores dos turnos (Fortaleza e Ceará): uma liminar suspendeu os jogos finais e o STJD deu o título ao Fortaleza
 
+### Jogos do ogol ignorados (`importar.OGOL_IGNORAR`)
+
+- **8805107:** 1961: Calouros do Ar 1-0 Usina Ceará (16/04/1961): é o jogo de 17/04 com o mando trocado (RSSSF e Futebol Nacional: Usina Ceará 1-0 Calouros do Ar, 17/04)
+- **8805125:** 1961: Ceará 1-0 Usina Ceará como "Final" em 11/06/1961: a final é a de 14/01/1962 (RSSSF e Futebol Nacional)
+
 ### Fases da página renomeadas (por temporada) (`rsssf_ce1.FASE_ANO`)
 
 - **1981:** 1ª Fase → Primeira fase; 2ª Fase → Segunda fase; Decision → Final
@@ -289,14 +294,14 @@ Registradas nos módulos de `coleta/bra-ce-1/`; cada uma também aparece no rela
 - **Fluminense FC-CE:** rs:Fluminense
 - **Peñarol:** 219253
 - **Peñarol-CE:** 219253
-- **Esporte:** rs:Esporte Limoeiro
-- **Esporte Limoeiro:** rs:Esporte Limoeiro
+- **Esporte:** 115862
+- **Esporte Limoeiro:** 115862
 
 ### Nomes ambíguos casados à mão, por temporada (`importar.NOME_ANO`)
 
 - **1915-1960 · Guarany:** [232684] Guarany Athletic Club, de Fortaleza (página de 1920)
 - **1961-2026 · Guarany:** [3278] Guarany Sporting Club, de Sobral (páginas de 1990, 2000 e 2001)
-- **1995-2000 · Limoeiro:** [rs:Esporte Limoeiro] Esporte Clube Limoeiro (páginas de 1997 e 1998); o Limoeiro do ogol é de 2001
+- **1995-2000 · Limoeiro:** [115862] Esporte Clube Limoeiro (páginas de 1997 e 1998; EC Limoeiro do ogol); o Limoeiro do ogol é de 2001
 - **1996-1997 · Iguatu:** [rs:Iguatu 1996] o Iguatu de 1996-1997; a ficha do ogol (AD Iguatu) é de 2010
 - **1996-1997 · Iguatú:** [rs:Iguatu 1996] o Iguatu de 1996-1997; a ficha do ogol (AD Iguatu) é de 2010
 

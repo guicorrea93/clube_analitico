@@ -161,7 +161,11 @@ NOME_MANUAL: dict[tuple[str, str], tuple[str, str]] = {
     ("1925", "Sport Calafate"): ("99078", "Sport Club Calafate, o Calafate de 1926-1932 no ogol (1925 não tem edição no ogol)"),
 }
 # jogos do calendário do ogol que estão errados (a RSSSF e a tabela publicada mostram outro jogo): código do jogo -> motivo
-OGOL_IGNORAR: dict[str, str] = {}
+OGOL_IGNORAR: dict[str, str] = {
+    # o motivo começa pelo ano da edição (o relatório tira os 6 primeiros caracteres)
+    "7886386": "1937: Retiro 1-2 Atlético-MG (02/01/1938): a RSSSF e o Futebol Nacional dão Atlético 1-1 Retiro nesse dia, e "
+               "a tabela publicada fecha com 10 jogos do Retiro (BRAMG1-001)",
+}
 # jogos da RSSSF que ficam de fora: (ano, nome do clube) -> motivo
 RSSSF_FORA: dict[tuple[str, str], str] = {
     **{("1936", _n): "abandonou a liga em 28/10/1936, antes do 3º turno; todos os jogos dele foram cancelados e não contam "

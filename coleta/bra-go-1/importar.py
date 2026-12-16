@@ -1341,6 +1341,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # (nos anos do Futebol Nacional, não: as datas corrigidas desses anos vieram do próprio Futebol Nacional; SC 1989)
     if not fn:
         datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+        # o que ainda ficou sem data (1996 e 1997): a data do Futebol Nacional, pelos clubes e pelo placar (RC5-011)
+        futebol_nacional.datas_que_faltam(PASTA_DADOS, str(ano), partidas, nome, log)
     # placares por jogo com a fonte (data/coleta/<slug>/placares_corrigidos.csv): 2007, Goiânia x Rioverdense (BRAGO1-008)
     placares_corrigidos.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º

@@ -1,0 +1,1266 @@
+{
+ "jogos_registrados": "139",
+ "jogos_com_resultado": "139",
+ "gols": "234",
+ "completude": "55.94",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-06",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "F858ECD6CE4041A77E9273311AD2A15D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-06",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "E179BC10BE5D068769605B134AC1F450",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-06",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "D92F62855E907452FF4D81C4EE0BBABE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-06",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "2948920787FE39C96E135D7F793394B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-06",
+   "mandante": "Iguaçu EC",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "4E7AEB1F832A769882465919AC10804A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-11",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "62C01BC39FD9116723A3E8A26A58FE23",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-20",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "1D7CEB0784E729C32C0F3D30B8BFEB3D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-20",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "5DF1D4AB6C511ABA06508AD6CD90819D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-20",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "53799C5395DEC5D8086D1BDC74DE2450",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-20",
+   "mandante": "Platinense",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "A87A5AD5A6234CF8E2FCF1F4C1534317",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-20",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "68ECFEE5099C82137D9A92785F75853C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-20",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Iguaçu EC",
+   "code": "DA21A1EAC010ABEFD0AAFCE504E7F20C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-27",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "5AC2BF115DF4EC299AFE928228E7826A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Pato Branco",
+   "code": "5A3F0235CA4C19C6ECF49ADA04070B33",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Apucarana AC",
+   "placar": "1-2",
+   "visitante": "Matsubara",
+   "code": "C5A20581D51D8B93CE2C4E619777499B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "777448FDB7B446FEEFE0AF6FA259442D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Iguaçu EC",
+   "placar": "0-1",
+   "visitante": "Pinheiros",
+   "code": "E314575EAAC1970BC452576EA87A0629",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Cascavel EC",
+   "code": "887C1323408D0954C8D82D6773A416F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-05",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Platinense",
+   "code": "1C44772395FAAB75278E57A5280CF773",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "61B1E4711DFAC845D6970782F7C01287",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Pato Branco",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "35DE109A77F17D0383AAAEF3B6AB7E25",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "7D9C37E3C9898F4A3023B89C990DFF3D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Iguaçu EC",
+   "code": "DA0487907A9CEF88624C3BE37C2BE676",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "2306FED7F758C82A036FA68AC8CAE6D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-12",
+   "mandante": "Pinheiros",
+   "placar": "2-1",
+   "visitante": "Cascavel EC",
+   "code": "B873CE74E3967CC93F0D44919C9E4E15",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Coritiba",
+   "code": "C5AD4EA168633FBC9C1A7ACE601D9BE9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "0F0C3E842F689223D940ECA8595A3F8C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Apucarana AC",
+   "placar": "3-0",
+   "visitante": "Londrina",
+   "code": "1BCCB803D2ADB17D90190B765BBCE05D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "22F184522DE3D62EAFAF22CFF58D35DD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "9A8DAEC95D9920AE1F5AA7731BF280BB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-19",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Matsubara",
+   "code": "382B326CCF836DC7E716AF654F948E03",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-20",
+   "mandante": "Colorado",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "07EFE4C53DCABDB8D56961EB76B7ED06",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-20",
+   "mandante": "Pato Branco",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "63D8CC34B3268520FE1627733B0C34EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-20",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-0",
+   "visitante": "Iguaçu EC",
+   "code": "590F9CBB7164E12C1773E0FAEA7EE28B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-20",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "E1091874F91FC45C21DE684B85684030",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-20",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Platinense",
+   "code": "15FF51CBEDC2ABFB0DAA71EF553ED419",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-26",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "78E03C920161F6A2346D4D1CFF4B3692",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-27",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "E49A3918DD2FB41F36F8B7EBF5BEC255",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-27",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "428409CBD6437028DEA871F5A370BE93",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-27",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "3E1C2FFB25B3F547DF02C3A2FAFFBD77",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-27",
+   "mandante": "Iguaçu EC",
+   "placar": "2-2",
+   "visitante": "Pato Branco",
+   "code": "A40CDFADCC2D33FD0A3575BAB87B7505",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-27",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "00797F9B274690B18A02EBEE109802CC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "8670C775C7D3A1D117E53F55B883BC11",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "714A9C215904EA2102CDC3DD572791E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "C1E31D28BFB96E608790867EA1EDBDEF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-1",
+   "visitante": "Cascavel EC",
+   "code": "A830FECADA9AEC52501385C52DF19DCF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "Apucarana AC",
+   "code": "9F901D070C8DA96E1FEF23263DF977F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-03-31",
+   "mandante": "Iguaçu EC",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "3B657F622571C505CFC09279C127CA01",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-02",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "87EFA38AF65B40C11782966CD733BAFC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Colorado",
+   "code": "72C72E8BA6ED8C86DFEF8E89ECD62191",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Cascavel EC",
+   "placar": "3-0",
+   "visitante": "Coritiba",
+   "code": "90F74C671A884B606109C66ACCC93E1A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Londrina",
+   "placar": "2-2",
+   "visitante": "Pato Branco",
+   "code": "CEC8B8BD38D102E8FD64338E8172591D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Platinense",
+   "code": "E5CF5BC04E05E39DCC69542939ADCF4A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Iguaçu EC",
+   "code": "1C3F6E71DE550CD468601AFA364D6107",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Colorado",
+   "placar": "3-0",
+   "visitante": "Apucarana AC",
+   "code": "BBAA6589C64D7CCE01E69BFE33AC3A25",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "7E9623104A7FF41055E9B3CA70D36DF9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "701F9749B1E7D17D3D5401BC38C406FB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Iguaçu EC",
+   "code": "666DF041C15B904852AB0A988D3E3AFD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Pato Branco",
+   "placar": "0-2",
+   "visitante": "Cascavel EC",
+   "code": "9D453229F7682F44784D8DC37CD32D6B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "93271A4FCA42B708F9C4B7DA9251BE1A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-09",
+   "mandante": "Colorado",
+   "placar": "0-2",
+   "visitante": "Pato Branco",
+   "code": "DD8A119C6EE700DD0F5D41D2B0A16B8E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Coritiba",
+   "placar": "0-2",
+   "visitante": "Pinheiros",
+   "code": "2583B601B10810A5395B37F7B4795713",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Apucarana AC",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "56EA2188D3DE041A04F2FBE1C832CB44",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Cascavel EC",
+   "placar": "3-0",
+   "visitante": "Matsubara",
+   "code": "64B3FC3D62B16BFE066E2073972D959F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-2",
+   "visitante": "Platinense",
+   "code": "29D48A59F02BBB8A9F98D91C23E742C5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Iguaçu EC",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "2AD5671D55AA642069FDAF67ADDAF965",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-16",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Iguaçu EC",
+   "code": "FAC6C46952015F0963F09D7E538D79C6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "26F4AD920C603A1CA9F8414D3B7590F1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "708AED51F8DE7A0A7CAD34613A8D931E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "15390C814E6DA94C889A6B4365A1B8E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-18",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "0582BE8780E57FD4950003640C460AAB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-18",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Pato Branco",
+   "code": "23D3110D2E1714334F2F4F857CD83E40",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-23",
+   "mandante": "Colorado",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá",
+   "code": "C5A4C6975E7C6AA847DCDBE982A08554",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "CF75662CEFFBF8D6E324FA2DBE4931BF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Apucarana AC",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "A8A29F40BE3EE13E819C887462ADB094",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Platinense",
+   "code": "1486EE6E1796465791799265B2C25252",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "93288782A016F6933FEA67460664B520",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Iguaçu EC",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "097B4118581FC37CE667DAB2974BE559",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-04-30",
+   "mandante": "Coritiba",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "1D493D348B751227F104F38D432C7295",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Pato Branco",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá",
+   "code": "3AF7DA286A5560EB56FFB20CF6981F8E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Matsubara",
+   "placar": "3-1",
+   "visitante": "Apucarana AC",
+   "code": "9D570C946148EB77ADC89EDC54B74020",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "E62C59DCF6A44E0718961ED14DEEA581",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "4977326488BB5D3180D77E1DB9F59D5F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "FABA1980AFC632CB53FA05BBE5A2EB15",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-08",
+   "mandante": "Platinense",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "4067012CA687288C21F9FF821BB5082A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-08",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "3227EBC69BE00435A8F9129D0F3C899D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-08",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "89ED3F81968537BAE236BDF5E6BEF97A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-08",
+   "mandante": "Colorado",
+   "placar": "2-0",
+   "visitante": "Matsubara",
+   "code": "B80507E428F1517460A4B97317B39385",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-08",
+   "mandante": "Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "3D60208DFDED35EADABC9DFB53A98353",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-08",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "DD01DEABF8FAE4B268728455457E6619",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-14",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Iguaçu EC",
+   "code": "30AFB8EE574E4D833C1296880715AF89",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-15",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "0C2FD68C89496455512FB7AB93B0B6FD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-15",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "94A71AAA93AC01BFF14EA241348C5808",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-15",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "Apucarana AC",
+   "code": "3A012E0C9BE009B445FF652DAFB6AB2A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-15",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "CB7E35E640E50B9DF90E634A5A722E6F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-15",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "1BC25DF577BE6B563D2CE65C052A307E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-22",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "C18C9E2D31654146F72F1CCC59598EFC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-22",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "261D378801148E03788A4C242E14686F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-22",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "EB3854F15803770BFF17D1E557C519AF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-22",
+   "mandante": "Iguaçu EC",
+   "placar": "3-2",
+   "visitante": "Grêmio Maringá",
+   "code": "F823E230C9B67DD5188EAE159FDED1A6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-22",
+   "mandante": "Apucarana AC",
+   "placar": "2-2",
+   "visitante": "Cascavel EC",
+   "code": "C8A0AF9C0AFE8A6328298E4001130397",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-22",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "A851761ECF7FC2B7DBB53F2DB171F560",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-28",
+   "mandante": "Colorado",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "3A6D2F79903967E3C0849F191C0CC641",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-29",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Apucarana AC",
+   "code": "E737A3EA062366B4F839242AD2485BD9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-29",
+   "mandante": "Pato Branco",
+   "placar": "2-1",
+   "visitante": "Iguaçu EC",
+   "code": "C5B40EDCEE6A623664E57C51C4BF59E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-29",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "36CB72B3018E3F2A9FC427DC29E3B3E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-05-29",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Platinense",
+   "code": "FDAA643B1853554D1FA82BBF9EAA447E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-02",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "E82449DD1430ECBF9EE91AB7D08E9332",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-05",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "DB7276F25BCEE9116201F92E6882B932",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-05",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "872D79A1FA061FF994D0F7F7F343D636",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-05",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "171AFAAA6C4885F69C7CA076603BE8D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-05",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "29A7309C0379C61698538A9989ED4E4E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-05",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Iguaçu EC",
+   "code": "ABBA799786BE32342F71D5D6A8C1B0D5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-05",
+   "mandante": "Apucarana AC",
+   "placar": "2-2",
+   "visitante": "Pato Branco",
+   "code": "A3A8C92BFBFA76CF9BD358D1519D7061",
+   "nota": "[Pato Branco perdeu os pontos da partida]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-11",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "E555E3C0082F529695F8A9BB4E76C461",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-12",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "C66D8DA82760797A6444DD0BF5C9E52D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-12",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "73F8DD36F2707E04C090792C9FCABC4F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-12",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "21B751CB1421E348E28FE074DF4602AB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-12",
+   "mandante": "Platinense",
+   "placar": "2-0",
+   "visitante": "Matsubara",
+   "code": "66196C320D76132092862EAE2AE025C3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-12",
+   "mandante": "Iguaçu EC",
+   "placar": "3-0",
+   "visitante": "Apucarana AC",
+   "code": "3130981114A855B04AFF740C06C97BAE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-18",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "FEF6AD6FEB019D07B378DE8E9D3AE911",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-18",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "5981FB3A1BCEFA3994C1D9DFF5F909C2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-19",
+   "mandante": "Apucarana AC",
+   "placar": "2-2",
+   "visitante": "Colorado",
+   "code": "04AC0B1647CC18C27F2ECA3CB0D3580E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-19",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "5C7AB2797BDC1D537E467A46E87908D7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-19",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Pato Branco",
+   "code": "7916F39D2994E54913AD9D006CAAA234",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-19",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "78CFEAC016DF7091594C3742A9D4592A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-26",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "D934F13DD3C2127D57285ACC966C10B1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-26",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "1C2526A26FB62AB6575A502D9F12322E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-26",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "2BED2248EFD3D80C9322BC7965214627",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-26",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "53BB1F880510C2C117660A0D8FDBC9A5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-26",
+   "mandante": "Platinense",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "650A324B3A7CB7E1546BA3ABF010A8B6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1988-06-26",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Iguaçu EC",
+   "code": "D60AAE1CB286CEC9C4CB5D739532F877",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1988-07-03",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "96008083D26518BAFE30EF1EB4C01FC1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1988-07-03",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "9361730CDBBA4D57B854A931E8F1CCC9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1988-07-09",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "EC41E43827826EBA4779902B89B8A3E0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1988-07-10",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "C84DA6C10DEAE0C65155E26934EB8C08",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1988-07-17",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "33880C2A2B1A11E78071EC85EB7BD1A7",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1988-07-24",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "3B3E40E97AE568081E70D1178EC16528",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1988-07-30",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "0B0E8B7413E617A2DAEEE0085F2CA1DF",
+   "nota": "[Atlético campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9361925E4099C7E35414C298F2F94C40&lang=pt-br",
+ "temporada_fn": "1988",
+ "campeao_fn": "Athletico",
+ "vice_fn": "Pinheiros",
+ "campeao": "Athletico"
+}

@@ -1,0 +1,1404 @@
+{
+ "jogos_registrados": "174",
+ "jogos_com_resultado": "174",
+ "gols": "373",
+ "completude": "55.68",
+ "campeao": "Avaí",
+ "artilheiro": "Joel (Marcílio Dias) 18 gols",
+ "observacoes": "Avaí campeão e Criciúma vice-campeão",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-24",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-24",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-24",
+   "mandante": "Blumenau EC",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-24",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-24",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-24",
+   "mandante": "Brusque",
+   "placar": "3-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-27",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-27",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-27",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-27",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-27",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-28",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-31",
+   "mandante": "Próspera",
+   "placar": "2-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-31",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-31",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-31",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-01-31",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-03",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-03",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-03",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-03",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-03",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-04",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-07",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-07",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-07",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-07",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-07",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-07",
+   "mandante": "Figueirense",
+   "placar": "3-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-10",
+   "mandante": "Criciúma",
+   "placar": "6-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-10",
+   "mandante": "Blumenau EC",
+   "placar": "4-2",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-10",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-10",
+   "mandante": "Brusque",
+   "placar": "3-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-10",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-11",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-13",
+   "mandante": "Internacional",
+   "placar": "1-3",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Chapecoense",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-21",
+   "mandante": "Hercílio Luz",
+   "placar": "0-3",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Próspera",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-24",
+   "mandante": "Marcílio Dias",
+   "placar": "4-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Blumenau EC",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-02-28",
+   "mandante": "Brusque",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-02",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-02",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-02",
+   "mandante": "Ferroviário",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-02",
+   "mandante": "Internacional",
+   "placar": "1-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-02",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-03",
+   "mandante": "Figueirense",
+   "placar": "5-3",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-06",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1988-03-13",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1988-03-16",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1988-03-16",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1988-03-20",
+   "mandante": "Criciúma",
+   "placar": "2-4",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1988-03-20",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1988-03-23",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1988-03-27",
+   "mandante": "Joinville",
+   "placar": "3-3",
+   "visitante": "Marcílio Dias",
+   "nota": "[Marcílio Dias campeão do 1º Turno]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-03-30",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Chapecoense",
+   "placar": "4-3",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Hercílio Luz",
+   "placar": "1-4",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-03",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Joinville",
+   "placar": "1-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Brusque",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-06",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-10",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Chapecoense",
+   "placar": "0-3",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-13",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Brusque",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Blumenau EC",
+   "placar": "4-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Próspera",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-17",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-20",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-20",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-20",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-20",
+   "mandante": "Próspera",
+   "placar": "1-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-20",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-20",
+   "mandante": "Ferroviário",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-24",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-27",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-27",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-27",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-27",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-27",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-04-27",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1988-05-01",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1988-05-04",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1988-05-05",
+   "mandante": "Joinville",
+   "placar": "4-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1988-05-08",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1988-05-08",
+   "mandante": "Criciúma",
+   "placar": "4-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1988-05-12",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1988-05-15",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": "[Criciúma campeão do 2º Turno]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-22",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-22",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-22",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-29",
+   "mandante": "Brusque",
+   "placar": "1-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-29",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-05-29",
+   "mandante": "Joinville",
+   "placar": "3-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-04",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-05",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-05",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-11",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-12",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-12",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-19",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-19",
+   "mandante": "Marcílio Dias",
+   "placar": "1-3",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-19",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-26",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-26",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-06-26",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-03",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-03",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-03",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-10",
+   "mandante": "Joinville",
+   "placar": "3-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-10",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-10",
+   "mandante": "Brusque",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-16",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-17",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-17",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-23",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-23",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Assis 05]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1988-07-24",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9E2060365C6E26CB7AD3EFD3B74ED6C0&lang=pt-br"
+}

@@ -1,0 +1,78 @@
+{
+ "jogos_registrados": "7",
+ "jogos_com_resultado": "7",
+ "gols": "32",
+ "completude": "56.50",
+ "artilheiro": null,
+ "observacoes": "Ferroviário campeão e Operário vice-campeão. O Ferroviário conquistou a Taça Cap. José da Silva Ribeiro Sobrinho Associação Esportiva Regional de Ponta Grossa – Operário Liga Antoninense de Esportes Atléticos – Ypiranga Liga Curitibana de Futebol – Ferroviário Liga Desportiva do Litoral Paranaense – Rio Branco Liga Esportiva Sul Paranaense – Guarany Pesquisa: Moacir Dalpiaz de Souza, Gerson Rodrigues",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1939-04-16",
+   "mandante": "Guarany(R)",
+   "placar": "1-4",
+   "visitante": "Operário",
+   "code": "A9E603F7CAF8565987A883EFDD89E222",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1939-04-16",
+   "mandante": "Ypiranga(A)",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "64BAE729BBA5E8F5206E1BFC91BE080E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1939-04-23",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Guarany(R)",
+   "code": "2228F284C02F22D43A166D4F93CCC0AA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1939-04-23",
+   "mandante": "Rio Branco",
+   "placar": "4-0",
+   "visitante": "Ypiranga(A)",
+   "code": "90FA591374323574411E2BF37B5D72C1",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1939-05-01",
+   "mandante": "Operário",
+   "placar": "3-2",
+   "visitante": "Rio Branco",
+   "code": "152FC2E7C4FE337D8880F044471E6565",
+   "nota": "[Na RSSSF consta vitória por WO]"
+  },
+  {
+   "fase": "Final",
+   "data": "1939-05-07",
+   "mandante": "Operário",
+   "placar": "1-3",
+   "visitante": "Ferroviário",
+   "code": "7E37F5E180DA685FB77D90FCD6DFD0B3",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1939-06-04",
+   "mandante": "Ferroviário",
+   "placar": "9-2",
+   "visitante": "Operário",
+   "code": "612FC30117FD5B72E188099C5E3CB82F",
+   "nota": "[Ferroviário campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=6173AEA908B39CCAF298849674E021D9&lang=pt-br",
+ "temporada_fn": "1938",
+ "campeao_fn": "Ferroviário",
+ "vice_fn": "Operário",
+ "campeao": "Ferroviário"
+}

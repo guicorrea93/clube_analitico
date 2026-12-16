@@ -1,0 +1,2931 @@
+{
+ "jogos_registrados": "324",
+ "jogos_com_resultado": "324",
+ "gols": "699",
+ "completude": "56.45",
+ "artilheiro": "Alcindo (Grêmio) 17 gols",
+ "observacoes": "Internacional campeão e Grêmio vice-campeão. Internacional e Grêmio não precisaram disputar a Fase Preliminar. Tupi conquistou no STJD a vaga do Tamoio, que originalmente disputaria a competição. Saldo de gols era o primeiro critério de desempate (seguido por gols a favor)",
+ "jogos": [
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-17",
+   "mandante": "São José",
+   "placar": "1-3",
+   "visitante": "Estrela",
+   "code": "FBED723D07AD0B31F18174DA7BAB96CE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-17",
+   "mandante": "São Luiz",
+   "placar": "4-2",
+   "visitante": "Juventude(G)",
+   "code": "2324D8AF65D3250959B5BBA786D5456B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-18",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Internacional(SB)",
+   "code": "2E18928562904A9AF95F881460B5BBE6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-18",
+   "mandante": "Ferro Carril",
+   "placar": "0-0",
+   "visitante": "Alegrete",
+   "code": "BB6F12DCA018A41E0E535BB0B0353E18",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-18",
+   "mandante": "Armour",
+   "placar": "1-1",
+   "visitante": "Riograndense(SM)",
+   "code": "884DCD568C71943A1EAA35A53C0978B1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-18",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Farroupilha",
+   "code": "40E8FD42846EF243B18604FB68314EB0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-18",
+   "mandante": "Lajeadense",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "8EF25DEDD8C2324F97D300C98DA92A02",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-18",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "8DAACF980343545ACBDCEDFA21CF5A8B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-18",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "code": "8E2D66E3CFDBC7A854785DFA572EF85E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-18",
+   "mandante": "Atlântico",
+   "placar": "2-0",
+   "visitante": "Pradense",
+   "code": "343746FEAEE9A5B42754CB394027B4BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-18",
+   "mandante": "Associação Santa Rosa",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "C934AA98FF8B9BC2BB794D55E8BB8571",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-18",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "E38A056EBDF25EC37CB89F496E3CE577",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-24",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "94F3EE59D0D76EDC0E18346BDB1DA7C6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-25",
+   "mandante": "Internacional(SB)",
+   "placar": "3-1",
+   "visitante": "Ferro Carril",
+   "code": "C2A07A49F744BE4B8BDEC67B33F64261",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-25",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "F373C78C42F977816DEDDADC8CDCC056",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-25",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-2",
+   "visitante": "Guarany(B)",
+   "code": "F9F717A4E6E70CF5352D7F391FC0AF5A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-25",
+   "mandante": "Sá Viana",
+   "placar": "1-0",
+   "visitante": "Armour",
+   "code": "3805084580782690E3DC21E52DB5A85C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-25",
+   "mandante": "Aimoré",
+   "placar": "1-0",
+   "visitante": "Lajeadense",
+   "code": "2CB4C3CAF641A5ABBFBF471AB65A1971",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-25",
+   "mandante": "Estrela",
+   "placar": "0-2",
+   "visitante": "Caxias",
+   "code": "5332B333713DC1C4F35EAF4C72929F2F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-25",
+   "mandante": "Guarany(G)",
+   "placar": "2-3",
+   "visitante": "São José",
+   "code": "F80F0F1375F49EB689F5956BA6B96345",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-25",
+   "mandante": "Juventude(G)",
+   "placar": "1-1",
+   "visitante": "Atlântico",
+   "code": "6D5A5A34619E6B18EE3F39F49099D6C4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-25",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "5C0CB720B8677670B4110093E71F2897",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-25",
+   "mandante": "Tupi",
+   "placar": "2-2",
+   "visitante": "Associação Santa Rosa",
+   "code": "80582760FAE0F619270B5701FFD627CF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-01-28",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "São Luiz",
+   "code": "12D3FD209D9A051FD2BB5606E52E8F9E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Ferro Carril",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "F987DAFEE9B7A8D25F3A1BC540475DEB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Alegrete",
+   "placar": "1-1",
+   "visitante": "Internacional(SB)",
+   "code": "8D4714AAAEEA809596A9F68D3581D22E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Sá Viana",
+   "code": "625017E737F7E12066EAC8AB5906D645",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Farroupilha",
+   "placar": "1-4",
+   "visitante": "Riograndense(SM)",
+   "code": "F89BF163EA47F573B5FD2A3481BAB523",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Aimoré",
+   "code": "3139009AB65079C45FDC19EDD89B21B7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "5179309CCA120B1B11BB28DA6CCAB81A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Caxias",
+   "placar": "5-0",
+   "visitante": "Guarany(G)",
+   "code": "E9A56B8C1C1289BFF6DAFB0876F1D0F1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Estrela",
+   "code": "F18B3EF99D9336F8EA13C9B986D6B2E5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Atlântico",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "DD89C26D4BC940FEF7942CE40898F3E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Pradense",
+   "placar": "1-4",
+   "visitante": "Juventude(G)",
+   "code": "7B1807DDD36802F5EC83F570434450D8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Gaúcho",
+   "placar": "7-2",
+   "visitante": "Tupi",
+   "code": "C18B7D5A89D36F34A57FD4FE0CBB8E26",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-01",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "2AB74837FA0F98201C63AB2B80BAE5FE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-07",
+   "mandante": "São José",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "code": "0BECE7662AD0144C6F77D8C9B6DE649F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-07",
+   "mandante": "São Luiz",
+   "placar": "0-0",
+   "visitante": "Atlântico",
+   "code": "A4812B0CA77A72A87FB3B72DE34AC409",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-08",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Ferro Carril",
+   "code": "7408A48B8EE4FCDCBBF76F8133DA8DDB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-08",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Alegrete",
+   "code": "DB77A70C33A2CCD0180FC16C5AD05CD7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-08",
+   "mandante": "Armour",
+   "placar": "0-2",
+   "visitante": "Guarany(B)",
+   "code": "835F392FE497100838F7B0C67BD067EB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-08",
+   "mandante": "Sá Viana",
+   "placar": "1-2",
+   "visitante": "Farroupilha",
+   "code": "06B092BD1813785F76BEE62120F39A23",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-08",
+   "mandante": "Lajeadense",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "803BDCE0BA534FCA40B1C414EAE6E201",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-08",
+   "mandante": "Aimoré",
+   "placar": "0-3",
+   "visitante": "Cruzeiro",
+   "code": "77027441212EDFF486BFB7A80661044D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-08",
+   "mandante": "Guarany(G)",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "9CA630A526FFACAF1F836711892EBB1B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-08",
+   "mandante": "Atlético",
+   "placar": "0-2",
+   "visitante": "Pradense",
+   "code": "4A78FDD21A2FDFA43773B2DFE4D54746",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-08",
+   "mandante": "Associação Santa Rosa",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "E5401DD55BADC39916F7ACF36026EEC7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-08",
+   "mandante": "Tupi",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "D0E8CF622C986FEE59E08B7B79CB880D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-14",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Aimoré",
+   "code": "83A4966D4EACC66F4AC835F29A7E8BEA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Alegrete",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "0C787E6FA6B67053705FC9F3840EFFFA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Internacional(SB)",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "CA55BEDAEA564A9DCF0460DA91AF9A24",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-1",
+   "visitante": "Sá Viana",
+   "code": "7C7BBE0B338313556D5101A097B18EE1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Armour",
+   "code": "E16EA80F68418C7C08D99330F3AEBE17",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Lajeadense",
+   "code": "96640F77744B89F5F223D1E7EF0D4B37",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "São José",
+   "code": "C690440D66800B76D772720FE7400367",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Estrela",
+   "placar": "4-1",
+   "visitante": "Guarany(G)",
+   "code": "CED10A3565C9713C0CD3A83E427905F1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Pradense",
+   "placar": "1-2",
+   "visitante": "São Luiz",
+   "code": "7C9BFC56A0B9B400CA82CDE2E428D42E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Juventude(G)",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "8504C523EF137139C84CF7419B3DACAD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Associação Santa Rosa",
+   "code": "544106DB789D8968673A60DFD44A89A5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-15",
+   "mandante": "Ypiranga",
+   "placar": "3-3",
+   "visitante": "Tupi",
+   "code": "4F89765690792D2C1FD15A84703126B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-21",
+   "mandante": "Internacional(SB)",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "4D4922953509024E36FCC645DA39DF81",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-21",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-0",
+   "visitante": "Armour",
+   "code": "3A0EC3FD6C9186EF0078209DB621CC65",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-21",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "356C261F7CCC9B2A4B2711A42840CBF3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-21",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Lajeadense",
+   "code": "872083F37D759F9D8FB514E43E90AC94",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-22",
+   "mandante": "Alegrete",
+   "placar": "1-0",
+   "visitante": "Ferro Carril",
+   "code": "AC29E996BBA902578CBA7413FB3A04C7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-22",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "7F013FC999B7B307C2AF4882DED851BE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-22",
+   "mandante": "Estrela",
+   "placar": "0-1",
+   "visitante": "São José",
+   "code": "6B71D91E6045B532D1BE9949342577B3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-22",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "code": "DA501A4B2D323CC852011877BEBE532D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-22",
+   "mandante": "Pradense",
+   "placar": "1-4",
+   "visitante": "Atlântico",
+   "code": "B0B14B4C02E3F04CE5BC0DAE320561DB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-22",
+   "mandante": "Juventude(G)",
+   "placar": "1-1",
+   "visitante": "São Luiz",
+   "code": "DE388C1A965ECA6F010251C46611C853",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-22",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Associação Santa Rosa",
+   "code": "9FDE9C35BB3CFECDDF0FEC49308805C5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-22",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "BDEFC0DF5A0F2544CFE6ED7002E29449",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "Pelotas",
+   "placar": "1-2",
+   "visitante": "Bagé",
+   "code": "1BBEB93ADC4CB23C10DFB6C087AC7CBE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "Ferro Carril",
+   "placar": "2-0",
+   "visitante": "Internacional(SB)",
+   "code": "46FE35C0ECB38029C6974CD6E8169102",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Riograndense(SM)",
+   "code": "10C1D7AE01BBC20B35605B093E37AD9C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "Armour",
+   "placar": "1-3",
+   "visitante": "Sá Viana",
+   "code": "CBDB171601B76B14221D5FB8826C2611",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "625D0BF3DECD28B637F883F2AE43B42D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "Lajeadense",
+   "placar": "0-1",
+   "visitante": "Aimoré",
+   "code": "77BCF5F0DB3F5387FFC28B32CA146C0A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Estrela",
+   "code": "50F11B3FF9AF59116F4F7F9D527ADB01",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "Guarany(G)",
+   "code": "A16F1EAE845991ECBDAACC0B238DCF3E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "São Luiz",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "D987A0F2442281E3DAF2DE66C123B7ED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "Atlântico",
+   "placar": "3-1",
+   "visitante": "Juventude(G)",
+   "code": "FC25855ABC196F5F3C402FC69F3FB9F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "code": "54218F365E7A3CDA2FC1AF573C4B6743",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-02-28",
+   "mandante": "Associação Santa Rosa",
+   "placar": "1-0",
+   "visitante": "Tupi",
+   "code": "2EDF984E24A637BF14CF24C3FA8E4458",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Ferro Carril",
+   "code": "1131EF40322F4C328A43F72C509BA013",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Internacional(SB)",
+   "placar": "2-0",
+   "visitante": "Alegrete",
+   "code": "6B25FE4CB617E84E04887F84DB081FC5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Sá Viana",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "EB72344D95A62FE7784AB06B950B4320",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-0",
+   "visitante": "Farroupilha",
+   "code": "A0F8113FC495547D7408E1511E526E50",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Aimoré",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "61D37FFCEBCDA1C8560A83957D890EE0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "874634A0481CF28440D163C00BE82323",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Guarany(G)",
+   "placar": "0-2",
+   "visitante": "Caxias",
+   "code": "9CC687B59232FC081BBE351DF7542D4A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Estrela",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "27DE75A9502B7386A694C9C39737D5A2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Atlântico",
+   "code": "2D83B18B1B07DB5789662449F844482E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Juventude(G)",
+   "placar": "1-0",
+   "visitante": "Pradense",
+   "code": "3D25D585E1C5182B74E1B145E1DEE6E6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Tupi",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "303E2E21CE44DBF2483297A4559009C6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-07",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "46264CDC34010A37AE9F1BF557E46CD4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Ferro Carril",
+   "placar": "3-1",
+   "visitante": "Pelotas",
+   "code": "16FFA2790E6185C97678B0A6DC0BACE6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Alegrete",
+   "placar": "2-1",
+   "visitante": "Bagé",
+   "code": "F7CAE9C8957A668177E6A43F8D154BD0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Armour",
+   "code": "2C09EA153E530755C0865731ABFB94D0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Farroupilha",
+   "placar": "3-0",
+   "visitante": "Sá Viana",
+   "code": "93D2A3F88710C3EEF7906275ECA8BDC4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Esportivo",
+   "placar": "3-0",
+   "visitante": "Lajeadense",
+   "code": "C39DB6EC381D7F41741C2096D7D65A8B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Aimoré",
+   "code": "EAB68DB2000A01989E2B9874DC790A63",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "São José",
+   "code": "96DF34931BA9F1138A14F35945B5318B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "Guarany(G)",
+   "code": "249A2CA133B6C630F04B2DD664DD206D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Atlântico",
+   "placar": "0-0",
+   "visitante": "São Luiz",
+   "code": "38B323044497F50D783BEE19770F463A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Pradense",
+   "placar": "0-3",
+   "visitante": "Atlético",
+   "code": "188409F0140D37DEB87ABC12C9B9C510",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Gaúcho",
+   "placar": "7-0",
+   "visitante": "Associação Santa Rosa",
+   "code": "1B5BF67141C30BFEB53FAA6B15B2BD5F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-14",
+   "mandante": "Internacional(SM)",
+   "placar": "3-1",
+   "visitante": "Tupi",
+   "code": "9A8E12C5D5C6A07CFF4A9C4F0EF5D389",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Alegrete",
+   "code": "0062CB1BD407C36599EC597CF823C195",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Internacional(SB)",
+   "code": "8BDE366D0898EDA3ED587F75922F422F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "Sá Viana",
+   "placar": "0-0",
+   "visitante": "Riograndense(SM)",
+   "code": "948A27677BF2BDC22FC7840542EB4C63",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "Armour",
+   "placar": "1-2",
+   "visitante": "Farroupilha",
+   "code": "AF08A8E7061097F04B4F547A72F4861C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "Aimoré",
+   "placar": "2-2",
+   "visitante": "Juventude",
+   "code": "7B4262B4CE6603DA35F1C1203C13946B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "Lajeadense",
+   "placar": "0-2",
+   "visitante": "Cruzeiro",
+   "code": "325EAF46188B4C3909C29A02747C00A7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "0B49FCFEA4D8BE5E2FF4E0C147E52D47",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "Guarany(G)",
+   "placar": "0-2",
+   "visitante": "Estrela",
+   "code": "1BF88A7E73162C2F6EA34E10291C2210",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "São Luiz",
+   "placar": "6-0",
+   "visitante": "Pradense",
+   "code": "377CCF7AFA07D29E4938C69AC990C6F7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Juventude(G)",
+   "code": "C7616BF435ACC118F151BA48B827B268",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "Associação Santa Rosa",
+   "placar": "0-4",
+   "visitante": "Internacional(SM)",
+   "code": "3EF4015649A476C1345AD17B76C2D1A5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1976-03-21",
+   "mandante": "Tupi",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "B92719D793B970EEC688EFA757BCEDA4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-03-28",
+   "mandante": "Bagé",
+   "placar": "1-2",
+   "visitante": "Ypiranga",
+   "code": "D5A1B5F5A67B0FB1E775AF6D4BF81629",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-03-28",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "0DA6303F377DB9C5B83DD628BF603464",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-03-28",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "4958AFF9D141BF56BB0DAFA30A13D9B5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-03-28",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Sá Viana",
+   "code": "CC999C6470DF5B627317E027415F8F9B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-03-28",
+   "mandante": "Ferro Carril",
+   "placar": "0-5",
+   "visitante": "Grêmio",
+   "code": "37030869CF23096C750449911322DE56",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-03-28",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "029E1FE406E04117F9B69F335468A2CC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-03-28",
+   "mandante": "Atlântico",
+   "placar": "2-0",
+   "visitante": "Internacional(SB)",
+   "code": "F1CC1DCDAB74A086F74D76BBD7E8ECE1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-03-28",
+   "mandante": "Guarany(B)",
+   "placar": "0-2",
+   "visitante": "Internacional(SM)",
+   "code": "3C198FD64E198CF44E3CF460EEBE494B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-03-28",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "ECBDF07617FDB75149F4EA0EA7C3BA1D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-03-31",
+   "mandante": "Internacional",
+   "placar": "5-1",
+   "visitante": "São Luiz",
+   "code": "10D8C49570FF76EED97D5450BB2CAEC8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-03",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "7A87347E32E84305ED4EE3FC1D3B0DA8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-03",
+   "mandante": "Ferro Carril",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "F4C13BD096C2FC460C2E90B0C43EE43F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "São Luiz",
+   "placar": "2-0",
+   "visitante": "Riograndense(SM)",
+   "code": "C404E7ACD8E728668FBA2F348B7EA66C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Juventude",
+   "placar": "4-1",
+   "visitante": "Gaúcho",
+   "code": "787E5DF3483BB5734AE48B65DCDBEBCE",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Sá Viana",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "6DD1803FCF491E3C45F9D516D9A14825",
+   "nota": "[Otavio (contra)]"
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Estrela",
+   "placar": "1-0",
+   "visitante": "Atlântico",
+   "code": "A7CA16C129901478396140E86229F6D0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Internacional(SB)",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "55E89F3186916A181A042B3CDF4CCF01",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "C791D2F138E55B1B52B754444029034A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "B4199976D2C40B4B6AA18C9454FD8AF6",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "0BDDF94BEACC05A54A6B6AA0C4FA5D57",
+   "nota": "[Ramón]"
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-08",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Sá Viana",
+   "code": "50A8D5849F1197E265C7F7829CC44832",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Caxias",
+   "placar": "3-0",
+   "visitante": "Riograndense(SM)",
+   "code": "7AF5331D9DE6ECD0D3C05143D295D268",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Cruzeiro",
+   "code": "BC2AC062BD7321B93D8086AB5CA88953",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Bagé",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "53D6AE3F90DC2C062F8B1F12CBFFE767",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "São Luiz",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "B388457BCF429CE95F9463E70B94516D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Santa Cruz",
+   "placar": "4-1",
+   "visitante": "Ferro Carril",
+   "code": "392B650C7CC6A0EA273B0F1AC47AB57B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Guarany(B)",
+   "placar": "3-0",
+   "visitante": "Estrela",
+   "code": "A4DE344BC59C798F40B19F0121436E3A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Esportivo",
+   "placar": "1-2",
+   "visitante": "Internacional(SB)",
+   "code": "A78964D4F2138624D40A9A2E50C1BCCE",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Internacional(SM)",
+   "code": "D177E861350DBD2600369133F3C4BA71",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Atlântico",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "D3FA2DACFF46D614DA50D87BB115FDFD",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-17",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "39E2D9FC37C12A69CDE72F895F5EA4F8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Riograndense(SM)",
+   "code": "D375A208E0A9BD3EAF825A776D49124B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Sá Viana",
+   "placar": "2-1",
+   "visitante": "São Luiz",
+   "code": "BDCF9FB8A4C9B265E5FBEC3D96F2BA27",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "0FC4A2738BC4F0A4A2F4D8B381663EA1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Ferro Carril",
+   "code": "F6005357E02F5C863C99692CEB0E7C4C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Estrela",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "19163627DB5F609B27C41193CBD30478",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Internacional(SB)",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "D9926A386017D997B86F093276A6AC2B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Atlântico",
+   "code": "CF36E1746D401EDDB7D5E87BE618E2AE",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Guarany(B)",
+   "code": "35B0F7CF204E04AFB053C118C6E6FFFD",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Juventude",
+   "placar": "1-4",
+   "visitante": "Internacional",
+   "code": "5DFCD220BF23FA1BE30777C65C9AFFEB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Riograndense(SM)",
+   "placar": "2-2",
+   "visitante": "Gaúcho",
+   "code": "3FFAA6A3701104236A02C94A564C0342",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "São Luiz",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "4A0835509C89D520C676A339EE698466",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Sá Viana",
+   "code": "AE35532B242926505ED8DD3189A074D3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Bagé",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "code": "7D29AD2BC2C61AC0E7983ECF3F088649",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Ferro Carril",
+   "placar": "1-1",
+   "visitante": "Atlântico",
+   "code": "315816D0E63C47FE9C676882627640BA",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "B28B3051A9726133F052D1130B1AA3B5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Internacional(SB)",
+   "code": "426E49B98D8C3425809DF47BBFD5EC95",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Esportivo",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "A5E398F23E9D539B25871C67EB066141",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "6D93272E331BC23FA3038AD8FF9A396E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "60C4A95510D96F6D8A9966F7D5931DFE",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-24",
+   "mandante": "Cruzeiro",
+   "placar": "1-2",
+   "visitante": "São Luiz",
+   "code": "D0C936802B174DDB06320C839F0E924F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-24",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "code": "F32E980F81C43713F7061A031A51D777",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Sá Viana",
+   "placar": "3-1",
+   "visitante": "Riograndense(SM)",
+   "code": "1FBBB8DCB8F7AE2BFA3BC44450BA831A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Bagé",
+   "code": "DF6E3ADF8C61C78F186C064E89706DAF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Ferro Carril",
+   "placar": "3-3",
+   "visitante": "Internacional(SB)",
+   "code": "A3CCB1EDA9BA803702296B5B680AE18D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "32A4C787417A9B43DA87CAE7D83EE40A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Santa Cruz",
+   "placar": "1-3",
+   "visitante": "Esportivo",
+   "code": "6CC3E8C128F8825BA97B77A7F4CC1DC5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Atlântico",
+   "placar": "0-1",
+   "visitante": "Guarany(B)",
+   "code": "7318DC6755227B518038D0B268A272B8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "9FD94FC38E18C758A34B7BD4458B7B78",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "B88C9D3FEB6E7E478F3104A0B7A05101",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-01",
+   "mandante": "Internacional(SB)",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "764A4A5C41A64C2805039E9A913E39F5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-01",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "E445BF070FC75A4A43927E1770D8228E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-01",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Atlântico",
+   "code": "B3B6B4836D74424DB6565E460729E8B0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-01",
+   "mandante": "Internacional(SM)",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "7FE7BD45097FB28C7A9C2DD1B24106D3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Bagé",
+   "placar": "2-0",
+   "visitante": "Riograndense(SM)",
+   "code": "D0C996EF18E05757EFF130F2EA20D94E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "820E4089C597BB5A0E27BFAEB65BF2BD",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Sá Viana",
+   "placar": "1-2",
+   "visitante": "Juventude",
+   "code": "342689B5FCF66E11FE4C8745EB1D7330",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "São Luiz",
+   "placar": "0-2",
+   "visitante": "Caxias",
+   "code": "4FCA8590335EDEB95233EEA29EC7DD19",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Guarany(B)",
+   "placar": "3-1",
+   "visitante": "Ferro Carril",
+   "code": "96EA124C96561AD0C043BC7837BC74ED",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Gaúcho",
+   "code": "17169335D56304773B6E5262D3E63639",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-08",
+   "mandante": "Cruzeiro",
+   "placar": "4-0",
+   "visitante": "Sá Viana",
+   "code": "46198F47DFB9A9AAFF4AD59AA12044E8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-08",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "C92A07FF5E2A1C233930D79FCA04A602",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "São Luiz",
+   "code": "AB7873328B53A200B927D8D853D48424",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Caxias",
+   "placar": "5-0",
+   "visitante": "Ypiranga",
+   "code": "16534A44867D09C2F001218422FE93AC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "0FB66F0280E84F17CA237F29122C9EBE",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Ferro Carril",
+   "placar": "0-4",
+   "visitante": "Estrela",
+   "code": "A65EDEF7E44664F6E6DD4305249CE417",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "82FCE791E975C8325D83E01528120142",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Atlântico",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "7CDD469BA36EED3352F696A911450C49",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Internacional(SB)",
+   "code": "DCC34B56444462FC7CAB3CF08C598519",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "973C86B3483075A7DC7EAF874400496F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "DC89F9EDEFC7BF0AE37D78731546D414",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Sá Viana",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "code": "84328A51CE11B9CDFB40474CC909E9B3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "747DF7C3206314FF1B9E05ED00A7AB1D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "São Luiz",
+   "placar": "2-0",
+   "visitante": "Bagé",
+   "code": "2614BFD1C255C1F25C6CDC10F45017A0",
+   "nota": "[Carioca, César]"
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Esportivo",
+   "placar": "4-1",
+   "visitante": "Ferro Carril",
+   "code": "7A3DAA1F8B995F61D3448FE6966D684D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Internacional(SB)",
+   "placar": "3-1",
+   "visitante": "Santa Cruz",
+   "code": "4E4CF96CE84C074AF83B5C3D9DBB0A32",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Atlântico",
+   "code": "522C2DC382BCF7AC4B708F8119AD034D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "4CCD8A0336A93F20F8075C30FBCD8C58",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Estrela",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "DC60FC96033D570CE55BE882D60F4118",
+   "nota": "[Alcino]"
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Riograndense(SM)",
+   "code": "FE4E99D31BED9D31E2B9657EEEA620A6",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-23",
+   "mandante": "Gaúcho",
+   "placar": "4-2",
+   "visitante": "Santa Cruz",
+   "code": "664AE72FCF9E0523D00D11148F537860",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-23",
+   "mandante": "Internacional(SB)",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "1BE2B3E9223F53B7FE6FCE7B8AD53BE4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-23",
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "Riograndense(SM)",
+   "code": "1E68A8829C6E305A6A318025FA3ED092",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-23",
+   "mandante": "Estrela",
+   "placar": "2-0",
+   "visitante": "Sá Viana",
+   "code": "2FF8377E06C95FF8B1DE104C4DA14A15",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-23",
+   "mandante": "São Luiz",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "DC5804751A22E551DEE88EF74AE31C73",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-23",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "BB9589D4A85CF9171B82596FE96657D4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-23",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Atlântico",
+   "code": "342506042C89D596B202807086657558",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-23",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "6DD6D8CA78AC181F3E356451458B1C66",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-23",
+   "mandante": "Internacional",
+   "placar": "14-0",
+   "visitante": "Ferro Carril",
+   "code": "BF9AA9FE7BC1A9C27F026ADB3C92D36D",
+   "nota": "[Caçapava (2) 01, 06, Genau 11, Paulo César Carpegiani 12, Flávio 42, Valdomiro (3) 48, 68, 90, Ramón (3) 49, 69, 83, Cláudio 50, Figueroa 55, Escurinho 73]"
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "24D8B5E80C0CEBB7556E9419DECE499A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Estrela",
+   "placar": "1-0",
+   "visitante": "Riograndense(SM)",
+   "code": "BC3F79D164BE86A38CB503A09CAD740D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "CD800109A9C4BC74ABE51A04ACB9DDBB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "FB52342F16E0DFAD51C1CC1DE5AFE530",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Atlântico",
+   "placar": "5-1",
+   "visitante": "Bagé",
+   "code": "817AB20A4A669151F3D8E57B47803281",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Sá Viana",
+   "placar": "1-0",
+   "visitante": "Ferro Carril",
+   "code": "BCB8AED4A021339BDB74B93E14572629",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Cruzeiro",
+   "placar": "1-2",
+   "visitante": "Internacional(SB)",
+   "code": "8A984952EB9A3E624C9D9B9CA59D7354",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Internacional(SM)",
+   "code": "FD83A0D4300FB1C37737A97EDCCF6003",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-03",
+   "mandante": "São Luiz",
+   "placar": "0-1",
+   "visitante": "Guarany(B)",
+   "code": "D47950CDCDF427A3F8CDB6EAAD98EA71",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-05",
+   "mandante": "Internacional(SM)",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "code": "7C08644744BEB111DD19A9140613B8DF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-05",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Atlântico",
+   "code": "CFBCC1449D611C8306EA2FF29B52D1C9",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "781BA6E9882124FC131697A9E154CA0A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Internacional(SB)",
+   "placar": "3-0",
+   "visitante": "Sá Viana",
+   "code": "A151088DBF8211CA509CCFE692F91ADB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "425DD7D94951B12E39892845C00D69FF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "São Luiz",
+   "code": "D21180AE051A3D652582FB4E9D627F64",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Ferro Carril",
+   "placar": "0-3",
+   "visitante": "Gaúcho",
+   "code": "A8B753D6DB311027F74E90A8857BF6A8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Estrela",
+   "code": "D98B7D847F50756F4A2F442232133331",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-12",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "C7FA0A501EA10B123AED5CF2BA999F91",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "5989006B3AB055D18843790C43B1C642",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Internacional(SB)",
+   "code": "03E95D458B9BA7A8999754F1F261A1F1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "São Luiz",
+   "placar": "1-3",
+   "visitante": "Esportivo",
+   "code": "90E46E318805EF3663DF421BE1D9987C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Sá Viana",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "DD67D3526B954CDDA7156B6E8D45051E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Grêmio",
+   "placar": "4-0",
+   "visitante": "Ypiranga",
+   "code": "B8BC43C8837DAB46296E43209815C934",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "BF2308C8A672418D831AE07E5717D7B0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-0",
+   "visitante": "Atlântico",
+   "code": "8A70A64FDD691A15E36FAE964CBA6E4F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Caxias",
+   "placar": "5-1",
+   "visitante": "Ferro Carril",
+   "code": "C683DC485A48A887AE856FCAE287D484",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Estrela",
+   "placar": "1-3",
+   "visitante": "Internacional",
+   "code": "032A60DCFC3AEA636EB2A81EEAC7E397",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-16",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "5B5F56E41AE0BC65E3FDCB97E1D04437",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-17",
+   "mandante": "Grêmio",
+   "placar": "4-2",
+   "visitante": "Bagé",
+   "code": "CE9DE8FF09CF76411FA743802855BC86",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-19",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "B8C6B64C4D6367E30761C67F5FAE74EA",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "6E6EAAC8ADDD4F341FC80C375DA95C0D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Atlântico",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "3A52460D86537CA339699B9BC97F9697",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Bagé",
+   "placar": "2-1",
+   "visitante": "Ferro Carril",
+   "code": "DD26B63887C38E9A3D55D53F63ACE8AE",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Riograndense(SM)",
+   "code": "5C95E7CD74FE317ED2179C807B834F4D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Sá Viana",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "247A0C8ABFDDF8B40A969F1D666CD21C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "São Luiz",
+   "placar": "3-2",
+   "visitante": "Internacional(SB)",
+   "code": "844620F8F2F54B2ABFD148F260DA73E7",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "B95EAD9FE7C1B0FE7DFB28AEAEB91853",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Internacional(SM)",
+   "placar": "2-2",
+   "visitante": "Gaúcho",
+   "code": "4F816AAB150AB559D53686A720D7F900",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "9FFA3D13B3B13A35573AA2D74E7735A3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-23",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "code": "2AD74B59E9F164C496FA69FF0273A8C3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Gaúcho",
+   "placar": "2-3",
+   "visitante": "Grêmio",
+   "code": "7DD3E5A2F39C6B4B5AB21900EE292652",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "1EAB1FEAD0FC2B630543694ED9101BD5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Cruzeiro",
+   "placar": "1-3",
+   "visitante": "Esportivo",
+   "code": "47E5D0C33A110435CD0406B5AACF99A1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Bagé",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "E6124CA41CAA9D77DE82F8202AFB2AE7",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Riograndense(SM)",
+   "placar": "2-2",
+   "visitante": "Internacional(SM)",
+   "code": "831E4BDE8FF05FE19B02802723794AAA",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Sá Viana",
+   "code": "A54B34A653156F5457427ED8EAA3F56F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Estrela",
+   "placar": "2-0",
+   "visitante": "São Luiz",
+   "code": "8F7FDE7F70DC053650816999D8F65BDC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Ferro Carril",
+   "placar": "0-2",
+   "visitante": "Ypiranga",
+   "code": "06CEC1D8C437D2C68AE0AADC5EAD1804",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Atlântico",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "099FCE3409731BD5A0D725BB9A51FF78",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Internacional(SB)",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "23ACF605A9C86E832E15FB88CA78E042",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-06-30",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Cruzeiro",
+   "code": "5F478E26B60D602E5EDC4CFA7A71048D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "São Luiz",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "B52B20FC6E54FC81C070A9EBDF7F62D2",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Internacional(SB)",
+   "code": "DB15097623A03B76D57CB677458E8B22",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Sá Viana",
+   "placar": "0-1",
+   "visitante": "Atlântico",
+   "code": "4D878E61655D5F2A5AC3FE6389F13586",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "CB20C4A01C543ACF7A1ABEBD9D12CE10",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "05981760C4B1EDA55685FB19B71E9298",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "88A59B7C313A1915EDCF07822466CDF9",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Estrela",
+   "placar": "2-0",
+   "visitante": "Bagé",
+   "code": "58FADD9DBC9FCD1AA59EDC3987501652",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "2A036B6ABA1431DD6E6265746B73A004",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Ferro Carril",
+   "placar": "0-1",
+   "visitante": "Riograndense(SM)",
+   "code": "9CF61050DEAEE567BF0D45BB11A20E90",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "A48AAE082C8C3CBAA5968D805B51F3DF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-10",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Atlântico",
+   "code": "182B804A10DD4C03B3E8C511058E156D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-11",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "090D93ADFC5A1C0A18F5748CA70E6C5C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-11",
+   "mandante": "Estrela",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "C6CBD6D2438278B4C3BDE0DB279E5A17",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-11",
+   "mandante": "Gaúcho",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "2B04136509077EF7EE62D8524274FE81",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-11",
+   "mandante": "Internacional(SB)",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "55A23A2F4113E64308805F04D174A487",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-11",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Riograndense(SM)",
+   "code": "0B558895511B9B1D3BD25105B1623739",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-11",
+   "mandante": "Sá Viana",
+   "placar": "2-3",
+   "visitante": "Internacional(SM)",
+   "code": "84E3D246B689723694BB313BAA7E7D82",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-11",
+   "mandante": "São Luiz",
+   "placar": "1-0",
+   "visitante": "Ferro Carril",
+   "code": "14BF6D1A2131B6970F0B303B836FB893",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-11",
+   "mandante": "Esportivo",
+   "placar": "2-2",
+   "visitante": "Bagé",
+   "code": "6798EFC4C9C26B4E4A10964C73C86692",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-11",
+   "mandante": "Guarany(B)",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "28589E1812992BADF74CB4F67E6DEF73",
+   "nota": "[Dario 11, Jair 20, Valdomiro 78]"
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-17",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Guarany(B)",
+   "code": "AC55DA3D0684F2D6ECE1C7CBD3F67150",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-17",
+   "mandante": "Atlântico",
+   "placar": "1-0",
+   "visitante": "São Luiz",
+   "code": "572AD46FE341955094A3C3F332B08520",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-18",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "6509653D389C2CE185FC4755241376A7",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-18",
+   "mandante": "Sá Viana",
+   "placar": "1-3",
+   "visitante": "Esportivo",
+   "code": "B390344E8D737CEAAA4999EEF01C6EB6",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-18",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Ferro Carril",
+   "code": "80157A4F061FA4C89AC6A38963C39EAE",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-18",
+   "mandante": "Gaúcho",
+   "placar": "4-1",
+   "visitante": "Estrela",
+   "code": "EAC14CF07E9A4A5969DD55F0C661CEF3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-18",
+   "mandante": "Bagé",
+   "placar": "1-2",
+   "visitante": "Internacional(SB)",
+   "code": "380954A6F7B31B1259B8AF4CCFB46FE1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-18",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "2E5E3A58ABA1B9C0F25DF86E65977427",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-18",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "055CCF0F49985CFDD55690BB69E12DFB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-18",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "D9762F34837D1643B13CDCE30EF495B7",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-24",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "code": "370F859FEDBD0155DA788B6A8E21C8AC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-24",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "5EB2E76C69F80087A0386ACD2477D84D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-24",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Sá Viana",
+   "code": "5692DC685CA1FAA6419F4A59E4E7F64F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-24",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "C508935B95FA2A45C8CE3BE8180448EB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-24",
+   "mandante": "São Luiz",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "AEC8124C7922B0D9024DA6D569E12496",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-24",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Estrela",
+   "code": "3B282AAA8283D0469A3024184F9E381E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-24",
+   "mandante": "Internacional(SB)",
+   "placar": "2-0",
+   "visitante": "Riograndense(SM)",
+   "code": "986B1FC255E3FA7416AEEE0458D6CC28",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-25",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "Ferro Carril",
+   "code": "4D53CEEFD65F852DA3E6F0C695015839",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-25",
+   "mandante": "Atlântico",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "2793F7083BCDABB6D8F7AC3BD1568587",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1976-07-25",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Grêmio",
+   "code": "11B74A0FC51DEBECA0235A9DBF379659",
+   "nota": "[Figueroa, Paulo César Carpegiani]"
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1976-07-28",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "code": "6177E1F9230413693AC376FD9DF16ED6",
+   "nota": "[Alexandre 40, Ancheta 57]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1976-08-01",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "8A08101C1C6E585385C53A6FED0844DD",
+   "nota": "[Jeronimo]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1976-08-01",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "99F382F576B180FF0652044D8C50B5ED",
+   "nota": "[Valdomiro (2) 37, 80, Jair 67]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1976-08-04",
+   "mandante": "Grêmio",
+   "placar": "5-2",
+   "visitante": "Esportivo",
+   "code": "514690268DCB760F7021AE693D5720F3",
+   "nota": "[Alcino (2), Tarciso (2), Vilson | Adilson, Luis Freire]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1976-08-05",
+   "mandante": "Internacional",
+   "placar": "4-2",
+   "visitante": "Caxias",
+   "code": "8EBDF3527249502AE0E4672F51A0A515",
+   "nota": "[Jair (2), Valdomiro, Lula | Cedenir, Claudinho]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1976-08-08",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Caxias",
+   "code": "EA63F61096175B8BF97AB6F899ECCCB7",
+   "nota": "[Zico (2), João Carlos | Ademir]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1976-08-09",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "273704C75AEE1346D670FA9FB6D6CBB0",
+   "nota": "[Beto Fuscão (contra)]"
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1976-08-11",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "0388D2B7B2F84AE6A7E24323F4F95545",
+   "nota": "[Ortiz | Jurandir]"
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1976-08-12",
+   "mandante": "Esportivo",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "4763390BF5284E1D835C6A5F13374808",
+   "nota": "[Carlão (contra), Batista]"
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1976-08-15",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "B1604D08765FDE66B1EDE72B66253299",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1976-08-15",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "2B8BEF6CEC5D4109E1BB5FA5CC0D0B6E",
+   "nota": "[Lula]"
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1976-08-18",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "7EAB0631E306E0E083C1FD42FB594EF5",
+   "nota": "[Tarciso | Escurinho]"
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1976-08-22",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "EE56329A10CEB99C045A53DD9BF0A677",
+   "nota": "[Cedenir | Rubens]"
+  },
+  {
+   "fase": "Final",
+   "data": "1976-08-22",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Grêmio",
+   "code": "031C3AF559C39BB57DF7CBC48ED02202",
+   "nota": "[Lula, Dario]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BE66055B7F950A3079BE4409EEC88173&lang=pt-br",
+ "temporada_fn": "1976",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Grêmio",
+ "campeao": "Internacional"
+}

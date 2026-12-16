@@ -1,0 +1,105 @@
+{
+ "jogos_registrados": "10",
+ "jogos_com_resultado": "10",
+ "gols": "63",
+ "completude": "58.47",
+ "artilheiro": "Vilalba (Internacional)",
+ "observacoes": "Participantes: Zona Centro: Riograndense(SM) (classificado), Guarany (Cachoeira do Sul) Zona Serra: Riograndense (Passo Fundo) (classificado), 14 de Julho (Erechim) Zona Nordeste: Internacional Zona Sul/Litoral: Rio Grande Zona Fronteira: Grêmio Bagé (1) O Bagé desistiu de disputar a Fase Final Obs: Ainda falta preencher todos os participantes",
+ "jogos": [
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "14 de Julho(E)",
+   "placar": "2-6",
+   "visitante": "Rio Grandense(PF)",
+   "code": "D954941D43DD41F50232310F44D9F629",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Rio Grandense(PF)",
+   "placar": "4-1",
+   "visitante": "14 de Julho(E)",
+   "code": "3F8F8EEE3DD8A08F58D3454D8D41E630",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Guarany(CS)",
+   "placar": "2-0",
+   "visitante": "Riograndense(SM)",
+   "code": "AC1FF0635685CB59562A2E7CD47DF836",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Riograndense(SM)",
+   "placar": "3-0",
+   "visitante": "Guarany(CS)",
+   "code": "E26A6837D11CF0122ECE96FA6ED5A342",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Riograndense(SM)",
+   "placar": "5-2",
+   "visitante": "Santa Cruz",
+   "code": "5159D0261476E9670914B1B4080D7DD3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1942-01-20",
+   "mandante": "Internacional",
+   "placar": "6-2",
+   "visitante": "Novo Hamburgo",
+   "code": "98ED57229B3F23464178D741F6BCE688",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1942-01-23",
+   "mandante": "Internacional",
+   "placar": "7-1",
+   "visitante": "Rio Grandense(PF)",
+   "code": "EDFAC7016CE0F111D8979BE729C152A3",
+   "nota": "[Vilalba (2), Russinho (2), Castillo, Carlitos, Brandão]"
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1942-01-25",
+   "mandante": "Rio Grande",
+   "placar": "2-1",
+   "visitante": "Riograndense(SM)",
+   "code": "8105C32D66EB4BBF86A999DBCB713BD2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1942-01-28",
+   "mandante": "Internacional",
+   "placar": "9-2",
+   "visitante": "Rio Grande",
+   "code": "3AA0B8CF9BF896478796A73F2DEA33B5",
+   "nota": "[Vilalba (4), Russinho (2), Tesourinha, Rui Motorzinho, Carlitos]"
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1942-02-01",
+   "mandante": "Internacional",
+   "placar": "6-2",
+   "visitante": "Rio Grande",
+   "code": "0F2FA699444CD88723D36BBD816DC834",
+   "nota": "[Vilalba (3), Tesourinha (2), Carlitos | Ernesto, Butel]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C360B24F9CBAC3474845BCDB5F37CAC0&lang=pt-br",
+ "temporada_fn": "1941",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Rio Grande",
+ "campeao": "Internacional"
+}

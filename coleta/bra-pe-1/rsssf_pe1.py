@@ -865,5 +865,17 @@ def _pe2007_rodada_repetida(t: str) -> str:
     return t[:m.start()] + "\n" + t[m.end():]
 
 
+def _pe2007_rodada5(t: str) -> str:
+    """2007, segunda fase: a rodada 5 (25/03) traz "Santa Cruz 1-1 Central" e "Belo Jardim 0-1 Náutico", que são da
+    rodada 6 (28/03, também na página); com eles o Central e o Belo Jardim jogariam duas vezes em 25/03, e a tabela da
+    página conta 9 jogos de cada um na fase. A rodada 5 do Futebol Nacional e do ogol tem Vera Cruz 0-0 Ypiranga e
+    Náutico 2-1 Santa Cruz no lugar (o ogol completa): a cópia sai (BRAPE1-005)."""
+    velho = "Porto       4-1 Belo Jardim\nSanta Cruz  1-1 Central\nBelo Jardim 0-1 Náutico\n\nRound 6\n[Mar 28]\n"
+    assert t.count(velho) == 1, "pe2007: o texto da rodada 5 mudou"
+    return t.replace(velho, "Porto       4-1 Belo Jardim\n\nRound 6\n[Mar 28]\n")
+
+
 rsssf.CORRECOES.setdefault(pagina_rsssf("2007"), []).append(
     (_pe2007_rodada_repetida, None, "rodada 6 repetida depois da rodada 9 (BRAPE1-005)"))
+rsssf.CORRECOES[pagina_rsssf("2007")].append(
+    (_pe2007_rodada5, None, "rodada 5 da segunda fase com dois jogos da rodada 6 (BRAPE1-005)"))

@@ -1,0 +1,3768 @@
+{
+ "jogos_registrados": "417",
+ "jogos_com_resultado": "417",
+ "gols": "834",
+ "completude": "71.81",
+ "artilheiro": "Jair (Internacional) e Valdomiro (Internacional) 15 gols",
+ "observacoes": "Internacional campeão e Grêmio vice-campeão. Cruzeiro perdeu a disputa com o vice-campeão da divisão de acesso e foi rebaixado. Associação Santa Cruz também foi rebaixado 1ª Fase: Copa Presidente Rubens Freire Hoffmeister 2ª Fase: Copa Governador do Estado - Sinval Guazelli (primeira dentro do campeonato estadual) 3ª Fase: Copa Estado do RS Fase Final: Copa FGF 60 Anos",
+ "jogos": [
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-04",
+   "mandante": "Internacional(SM)",
+   "placar": "3-2",
+   "visitante": "EC Santo Ângelo",
+   "code": "1B4C3D3FA43F73FCB31180AE23DA5BEA",
+   "nota": "[Nei 31, Braguinha (2) 61, 82 | Dejair 21, João Carlos 37] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-04",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "88CC47CAB32D0067663F13D72F2357D9",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-04",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Estrela",
+   "code": "CAFDB4D505D7E83B968D90A4DAA42893",
+   "nota": "[Rubem 10, Toninho Fronza 70 | Norberto 62] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-04",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "BE7999D1A1D29002FD345CB641646312",
+   "nota": "[Ivan Couto 33] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-04",
+   "mandante": "Associação Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "583CDA614935396DFF89DFEFDE2BC881",
+   "nota": "[Francisco (2) 07, 62 | Zezinho 15, Joaquinzinho 30] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-04",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "00226B790C3FE7AB2AAEF12709354DC6",
+   "nota": "[Levi 34] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-04",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "São Paulo",
+   "code": "4B64367D382563AE27C898AF7B5AA599",
+   "nota": "[Téio 85 | Éder 25, Toquinho 30] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-08",
+   "mandante": "SE São Borja",
+   "placar": "1-2",
+   "visitante": "Novo Hamburgo",
+   "code": "06C79861AA3CCE1352EC5289767C0959",
+   "nota": "[Manoel 47 | Bruno 13 (contra), João Batista 67] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-08",
+   "mandante": "Estrela",
+   "placar": "4-2",
+   "visitante": "Guarany(B)",
+   "code": "C1757E5AF2C8E55D971DDF564968369E",
+   "nota": "[Preguinho 04, Alberi (3) 75, 83, 90 | Ivan Couto 31, Júnior 61] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-08",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-2",
+   "visitante": "Esportivo",
+   "code": "1C726519DB364A6C7DDABFDC2C0BD56C",
+   "nota": "[Chicota (2) 15, 81 | Eraldo 36, Adilson 50] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-08",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "FA6395B84026441C30F8A9BDA60E2FD5",
+   "nota": "[Joaquinzinho 36] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-08",
+   "mandante": "EC Santo Ângelo",
+   "placar": "1-3",
+   "visitante": "Associação Santa Cruz",
+   "code": "3B78F1E7489AEA27FBE0DC6043413811",
+   "nota": "[Dejair 80 | Gérson 09, Astronauta 82, Francisco 84] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-08",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "code": "DCDE28FDA623B17F4884B18975A36DED",
+   "nota": "[Marcos 15 | Toquinho 60] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-09",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "62FB9E102AEBEA4E97F88BAF4803EC24",
+   "nota": "[Nicola 77] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-11",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "01C03DE3F5932A1CBD40F5A4E823E61D",
+   "nota": "[Raul 80 | Carlos 09] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-11",
+   "mandante": "Guarany(B)",
+   "placar": "2-2",
+   "visitante": "Esportivo",
+   "code": "67F2E5D285C20DB6B9ED8ABE13FF31BB",
+   "nota": "[Cacho Ferreira 22, Roni 43 | Eraldo (2) 25, 40] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-11",
+   "mandante": "Estrela",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "8D5F0CCFCD60E38C6CF357A595B77909",
+   "nota": "[Édson Gaúcho 06 (contra), Alberi 56 | Odir 86] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-11",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "00D0349ECE76FD80290531701AD36C38",
+   "nota": "[Remi 60 | Vicente 32] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-12",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Bagé",
+   "code": "56A5091425487D57BB7FB04BC2F8887E",
+   "nota": "[Toninho 54, Tarcisio 85] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-12",
+   "mandante": "São Paulo",
+   "placar": "1-2",
+   "visitante": "Cruzeiro",
+   "code": "0BC1188B9711BEA3B4D3E9FF7075EE62",
+   "nota": "[Éder 65 | Vágner 25, Chico Spina 42] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-12",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "EC Santo Ângelo",
+   "code": "94B9426A355909122799DE72E533123D",
+   "nota": "[Zezinho 47 | Mauro 48] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-14",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "171F11A3EE5693CB0A663D3658A0823B",
+   "nota": "[Eraldo 80] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-14",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "3DF51A999A521AD4C71F4BC1644294BA",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-14",
+   "mandante": "Internacional(SM)",
+   "placar": "4-0",
+   "visitante": "Pelotas",
+   "code": "65C66E00C5187DDC3B94E5E4440E674D",
+   "nota": "[Mílton 32, Laerte 63, Nequinho 81, Nei 88] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-14",
+   "mandante": "Associação Santa Cruz",
+   "placar": "5-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "E9349889DD3E964BD1BEE30F09C2866B",
+   "nota": "[Luiz Fernando 27, Nelson 40, Miltinho 50, Remi 52, Francisco 63] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-15",
+   "mandante": "São Paulo",
+   "placar": "3-1",
+   "visitante": "Bagé",
+   "code": "377E5BB088A2E48A9FEA27D09F1BA608",
+   "nota": "[Pinguela 32, Palito 48, Antônio Carlos 90 | Paraná 70] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-16",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "SE São Borja",
+   "code": "59019AC7C8FA3AB8391003E60B9AB6CC",
+   "nota": "[Ademir 52, Fernando Gaúcho 75] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-16",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "C2393738773838984ED65BE0B378635E",
+   "nota": "[Téio 87] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-18",
+   "mandante": "EC Santo Ângelo",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "26D52E7444DE6AC82D8CCFBC35A4043E",
+   "nota": "[João Carlos 21, Dejair 40 | Nequinho 57] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-18",
+   "mandante": "Estrela",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "A836ACC702A1A43E2EB56596D870C1CE",
+   "nota": "[Éderson 07, Norberto 32 | Edegar 72] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-18",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "F4107C54CFF20195C04241CDEBC7808F",
+   "nota": "[Guinga 57 | Júnior 51] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-18",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "8C468431BC18DFDAD9FF3EBD49D8B731",
+   "nota": "[Sérgio Santos 11, Zezinho 73] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-19",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "C2C96BCBD431807BFB670BE3676BACCA",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-19",
+   "mandante": "Bagé",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "368CC2C59AE096972C6868245F1A00AA",
+   "nota": "[Galeno (2) 14, 59] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-19",
+   "mandante": "São Paulo",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "AA0AB631522137ABC0853354C4E032A8",
+   "nota": "[Ronaldo 30, Toquinho (2) 40, 55 | Roberto 16] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-21",
+   "mandante": "14 de Julho(PF)",
+   "placar": "3-2",
+   "visitante": "Estrela",
+   "code": "99D06E7628336FB5ABF775C9F308486E",
+   "nota": "[Rogério 35, Kita (2) 49, 89 | Alberto 10, Silva 65] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-21",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "16F8C74A9D550D635F4FAA5DF4DC400F",
+   "nota": "[Dilvar 69] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-21",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "4697AF68A938232717A69B7A543A6E23",
+   "nota": "[Francisco 75] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-22",
+   "mandante": "EC Santo Ângelo",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "0584FA8960F500E98515EA97DA791ECA",
+   "nota": "[Bozó, Mauro | Mano, Celso Guimarães] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-22",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "SE São Borja",
+   "code": "B8039095C90A16A86DC11D4E0952EC85",
+   "nota": "[João Carlos 15, Fiorese 40, Joubert 44] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-22",
+   "mandante": "Bagé",
+   "placar": "0-2",
+   "visitante": "Gaúcho",
+   "code": "F164D5FD483C10BB54BAB73F220B1E48",
+   "nota": "[Larry (2) 36, 81] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1978-03-22",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "code": "B3836944C041BFBE92FABD82DD7F2346",
+   "nota": "[Geraldo 60 | Pinguela 15] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-25",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "E2028E9E0794DE2A575CEB2DB987D27E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-25",
+   "mandante": "Estrela",
+   "placar": "0-2",
+   "visitante": "São Paulo",
+   "code": "CB8A1F8E44C814767AE0808783171411",
+   "nota": "[Toquinho (2) 79, 86] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-25",
+   "mandante": "SE São Borja",
+   "placar": "4-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "D72D1C26CEBFEDB8837CC5E1AACA527D",
+   "nota": "[Jesus 10, Raul 42, Jadir 44, Vadinho 88] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-26",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-2",
+   "visitante": "Pelotas",
+   "code": "703F3B50A65845992B7484B1ECBDF600",
+   "nota": "[Dirceu (2) 63, 85 | Zezinho (2) 06, 30] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-26",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "45F6E00071ED2BA6605E73CEDFA56977",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-26",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "475067461B9377747E0A3A0027D13FE5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-26",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "310B9ABFF32B5B23844B94900A0A6B3A",
+   "nota": "[Francisco 35] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-29",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-3",
+   "visitante": "Novo Hamburgo",
+   "code": "E434D90DBAF61D281BD69EFAC6A0C97C",
+   "nota": "[Luiz Fernando 54 | Jorge Petry 02, Fernando Gaúcho 24, Birinha 88] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-29",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "E647AF0E7242B3456962CCB1D2C3C65F",
+   "nota": "[Oli 25, Zezinho 87] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-29",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "CFA8B764CE285DA6DD41547285BFBBFC",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-29",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "4130A513EF5381F4C0F973BF80AA8E83",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-29",
+   "mandante": "Internacional(SM)",
+   "placar": "2-2",
+   "visitante": "SE São Borja",
+   "code": "4C3693F53D069142683C4576B1721775",
+   "nota": "[Vicente 10, Nei 86 | Manoel (2) 65, 84] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-30",
+   "mandante": "Cruzeiro",
+   "placar": "1-3",
+   "visitante": "Estrela",
+   "code": "4E3652AA0509279634854A0A2E5200A6",
+   "nota": "[Itamar Silva 66 | Norberto (3) 41, 53, 65] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-03-30",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "Guarany(B)",
+   "code": "7F6819AB7E9ECCC0584D430A79C490EC",
+   "nota": "[Tarcisio 65 | Pedro César 05, Júnior 26] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-01",
+   "mandante": "SE São Borja",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "0A13928C3D8E47D0DE4A81D734815505",
+   "nota": "[Alamir 24] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-02",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-3",
+   "visitante": "Cruzeiro",
+   "code": "EEA2FB40F1D4C1A3E5B146836A97EB18",
+   "nota": "[Fernando Gaúcho 37 | Guta 17, Letiere 19, Chico Spina 25] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-02",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "3287B4EE29C8749AD43C7E05C5E71C31",
+   "nota": "[Negrinho 75] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-02",
+   "mandante": "Estrela",
+   "placar": "2-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "C417CDF4BEAF003539E46803C35BBACE",
+   "nota": "[Tadeu Xavier (2) 39, 43 | Silva 65 (contra)] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-02",
+   "mandante": "Atlético",
+   "placar": "4-1",
+   "visitante": "São Paulo",
+   "code": "37616495CCAF69E94B1CBEF5A0936FD0",
+   "nota": "[Fiorese (2) 25, 75, Luiz Fernando 55, Clóvis 70 | Pinguela 76] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-02",
+   "mandante": "14 de Julho(PF)",
+   "placar": "3-1",
+   "visitante": "Internacional(SM)",
+   "code": "27C5B74078DE4F830D4E58437D37D949",
+   "nota": "[Kita (3) 43, 73, 80 | Vicente 88] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-02",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "0D7EA9A791565ABB628A19079B4BB7F7",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-05",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "A96AA5BF94E3BE1DDAE0D4349FCDF64A",
+   "nota": "[Francisco 77] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-05",
+   "mandante": "Cruzeiro",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "1BB5439D2CC8EBE118D54FC1D8F6333B",
+   "nota": "[Aimoré 61 | Fiorese 02, João Carlos 30, Carlos 59] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-05",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "47C48836B5A211968770CACBE5CE988D",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-05",
+   "mandante": "Pelotas",
+   "placar": "2-1",
+   "visitante": "Estrela",
+   "code": "672CD26ACFE56211DD4B9E96AF3BD2F7",
+   "nota": "[Zezinho 20, Joaquinzinho 88 | Cuca 69] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-05",
+   "mandante": "Gaúcho",
+   "placar": "4-0",
+   "visitante": "SE São Borja",
+   "code": "4AAC0AAB45CE13042E8210777C410619",
+   "nota": "[Tarcisio (2) 03, 71, Jair (2) 70, 86] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-05",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "0767491B9F9967CCB14CD3426193CA82",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-05",
+   "mandante": "EC Santo Ângelo",
+   "placar": "3-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "D15124830927C770EDE99662D4421B58",
+   "nota": "[Dejair 44, Miraglia 46, João Carlos 84 | Rogério 70] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-08",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "2CB6D34F6F857C7382D9DFC6D9E315B5",
+   "nota": "[Neco 63] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-08",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "Estrela",
+   "code": "B5998EB0222D9A76F8FEAB003D5A45F2",
+   "nota": "[João Batista 37, Jorge Petry 69] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-08",
+   "mandante": "SE São Borja",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "AD87A706A777AF33AC79B3B549417203",
+   "nota": "[Manoel 15, Raul 51 | Moacir 76] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-09",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "F28045210DCC1F9146F6C3DB10A6714E",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-09",
+   "mandante": "São Paulo",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "2F63E0F5027DC732B68C2B7086E43124",
+   "nota": "[Oli 70] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-09",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "E40A5CD11524C7BB77F8FFB031BBDABB",
+   "nota": "[Valdeci 28 | Clóvis 58] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-09",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "EC Santo Ângelo",
+   "code": "985052D381BC787C849AB6141B97A329",
+   "nota": "[Tarcisio 43 | Dejair (2) 04, 77] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-12",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "D0AB2A374A192B43474EDE659DB9AA3A",
+   "nota": "[Fiorese 65] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-12",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "7E90C352666BE95D9906E0289E8646C0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-12",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "617671EFD567E19CDD486DBB22D8E549",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-12",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "9093B6E44CE7F4949BCA2B05AA191D24",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-12",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "9722D889DF2DA414E8D7BB8E8523BE84",
+   "nota": "[Galeno 07] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-12",
+   "mandante": "EC Santo Ângelo",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "550257C423E174EF59AB0727755AEBEA",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-13",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "5699C0D23C70EB3AEEDAFB3B230BB3A7",
+   "nota": "[Vágner 11, Guta 52] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-15",
+   "mandante": "SE São Borja",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "AD49FFACD236856065D2C311881B5A06",
+   "nota": "[Jadir 77] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-16",
+   "mandante": "Cruzeiro",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "83C59B8790A9ED976E9849200FAC121C",
+   "nota": "[Chico Spina 18, Aimoré 87 | Oli 51] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-16",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "238C668BCA5E346E7A17A10ED1B28709",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-16",
+   "mandante": "São Paulo",
+   "placar": "0-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "7AC0491D799B60974C786C0BDA388779",
+   "nota": "[Jair 75] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-16",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "0352967B4813A5E96DF1E5A1B411D79A",
+   "nota": "[João Luiz (2) 12, 65 | Valdeci 13] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-16",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "EC Santo Ângelo",
+   "code": "60388A8ABEE828394A82D1B4232967CF",
+   "nota": "[Neco 31 | Valim 79] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-16",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "3E76FD787FF2EF3CA839F020BA9F4FCB",
+   "nota": "[Tarcisio 28, Toninho 86 | Mílton 60] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-19",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Estrela",
+   "code": "B4DB82E4940D036056EDC1967E8B21F8",
+   "nota": "[Vadi 80 | Alberi 60] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-19",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "C507DFFE8FB02E7F6CD82CA16897055C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-19",
+   "mandante": "EC Santo Ângelo",
+   "placar": "1-1",
+   "visitante": "SE São Borja",
+   "code": "370C2E3E800F968B81C0421D3E99E015",
+   "nota": "[João Carlos 30 | Raul 33] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-19",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "8904C72DB54B43448F184530D4FAE0B4",
+   "nota": "[Toninho 77 | Kita 09] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-19",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "855B70862D09B82C8D2626566BC66E61",
+   "nota": "[Geraldo 30, Guta 68] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-19",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "4B15E8F7E49E68B1FC56A2800D674434",
+   "nota": "[Francisco | Fiorese] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-20",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "66924BB91150F83E41F39369EB519A6B",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-22",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "BBC6E6F75F35BC3098D54A5F0A340ED0",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-22",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "B726C7E5FA3AAF61A45E3DF6EDF3EB2F",
+   "nota": "[Téio 67 | Aírton 40] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-22",
+   "mandante": "SE São Borja",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "8425A2740127976F86D8B5528715EDC1",
+   "nota": "[Raul 43] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-23",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "2B735873B1038E583AEE01B10F4E628C",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-23",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "3882D7AD246B10B0529F9B1D338C2F71",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-23",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "5A34F9B93943B8870FCD0E5B3C94B4B1",
+   "nota": "[Valdeci 09] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-23",
+   "mandante": "Novo Hamburgo",
+   "placar": "3-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "A016DF4CAED5BBCF987B5D239044717E",
+   "nota": "[Fernando Rebello 60, Túlio 62, Aguiar 80 (contra) | Gérson 04] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-26",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "B294B7568BC9881E21C7102F504B983A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-26",
+   "mandante": "Cruzeiro",
+   "placar": "0-2",
+   "visitante": "Novo Hamburgo",
+   "code": "707A18F8F2D35B947A832CA4666C4E83",
+   "nota": "[Fernando Gaúcho (2) 22, 29] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-26",
+   "mandante": "São Paulo",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "A15CB4060F1ABB7443ABE4C23961A49C",
+   "nota": "[Amauri 68] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-26",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "DB5A51C6F5B846CF43DDC3B94DA3A997",
+   "nota": "[Mano 28, Jorge Luiz 48] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-26",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "SE São Borja",
+   "code": "3A80A4B4E2B8BD6866B0C30579BBD8C2",
+   "nota": "[Geraldo 51] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-26",
+   "mandante": "EC Santo Ângelo",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "1E53028EF5A327A39370EB69EB54FDBC",
+   "nota": "[Dejair] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-26",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "EA7C06D405209C5C2E3071DC2EAD8656",
+   "nota": "[Roberto 89 | Kita 20] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-29",
+   "mandante": "SE São Borja",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "7D0B8E1D189CA560F2FC6CE7032AEE52",
+   "nota": "[Toninho 26] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-30",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "A6CA15426694AFE2378598CD8F80D999",
+   "nota": "[Amauri 35] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-30",
+   "mandante": "Estrela",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "268B0975C3105272E4367A9FA5F178EF",
+   "nota": "[Figueiró 05, Norberto 61 | Jorge Luiz 54] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-30",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "3389C6D1646FBFF6524E045C6B518168",
+   "nota": "[Valnil (2) 70, 89, Adilson 80 | Francisco 34] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-30",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "D1857D9B4BF074198084558E10D2B2CA",
+   "nota": "[Quico 44] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-04-30",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "216E7C166E2EA84C522C25992976F0E0",
+   "nota": "[Badico 18] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-01",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "0278BD0C630D1DFEA80F5485580A98E4",
+   "nota": "[Kasper 46] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-03",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "D2824E1EF356A5E48575DAA140FC1B69",
+   "nota": "[Aita 70] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-03",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "5A428067696F6C51DB74F27DA7A6279D",
+   "nota": "[Valdeci 30] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-03",
+   "mandante": "Cruzeiro",
+   "placar": "4-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "92663D3AE12B2B2493697C48C6184025",
+   "nota": "[Chico Spina (2) 02, 10, Guta (2) 22, 80] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-03",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-2",
+   "visitante": "SE São Borja",
+   "code": "FAD9B7754D5686203DFD8366EDF32B74",
+   "nota": "[Quico 15, Ilo 30 | Geraldo 06, Raul 70] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-03",
+   "mandante": "EC Santo Ângelo",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "A7FFB5F9AEC109AD1FD227756FD3CA17",
+   "nota": "[Zé Guimarães 60, Janda 87] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-04",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "code": "07A1B790B2AAC4B4AB230EEA573CE34A",
+   "nota": "[Zezinho 15 | Ronaldo 88] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-04",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "4DC2C73C79F1D7A1A308D277CF8ED06F",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-06",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "EC Santo Ângelo",
+   "code": "CCDE614A99ADAC3DF503C1EEE3EA5F19",
+   "nota": "[Vicente 85 | Zé Guimarães 55] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-06",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "84BCBD523B3AB1B402D36984EFC32A0F",
+   "nota": "[Sérgio Ronaldo 77] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-07",
+   "mandante": "Associação Santa Cruz",
+   "placar": "2-4",
+   "visitante": "Pelotas",
+   "code": "563EBB5EC9D24B8F634703C98891EBBA",
+   "nota": "[Joãozinho Gaúcho 01, Francisco 37 | Marquinhos (2) 25, 50, Jorge Luiz 71, Joaquinzinho 90] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-07",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "993DADE0B5512687E58AAD7F509A5496",
+   "nota": "[Fernando Gaúcho 70, Claudiomiro 71 | Fiorese 09] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-07",
+   "mandante": "São Paulo",
+   "placar": "1-2",
+   "visitante": "Cruzeiro",
+   "code": "608E7C41F9D5EC29A989071E3AF86865",
+   "nota": "[Ronaldo 55 | Chico Spina 38, Itamar Silva 80] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-07",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Estrela",
+   "code": "FEEEA915AFB56A640B4FA2F3F1572E07",
+   "nota": "[Valnil 43, Lambari 75] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-07",
+   "mandante": "Gaúcho",
+   "placar": "2-2",
+   "visitante": "Bagé",
+   "code": "0284A63A2EC8A07869735ADDA156A9D7",
+   "nota": "[Roberto 12, Mário Tito 84 | Galeno 64, Mugica 87 (contra)] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-13",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "DCE9895743BAA4A1C1000919BB222469",
+   "nota": "[Nicola 88 (contra) | Chico Spina 31] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-13",
+   "mandante": "Estrela",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "2ABB6A4CFB3E3A13423866DA7A2995C0",
+   "nota": "[Tadeu Xavier 85 | Mariano 60, Carlos 87] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-13",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "7F84F9A81517ACA88E5D9212574CE67A",
+   "nota": "[Valnil 58, Rubem 89] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-13",
+   "mandante": "Guarany(B)",
+   "placar": "0-2",
+   "visitante": "SE São Borja",
+   "code": "CE95380CFCB1F9ABD85D82B0A10C9428",
+   "nota": "[Vadinho 06, Máximo 72] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-13",
+   "mandante": "EC Santo Ângelo",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "E4319ACF7A11557E21491461E51D9451",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-13",
+   "mandante": "Internacional(SM)",
+   "placar": "3-1",
+   "visitante": "Gaúcho",
+   "code": "92BF7B216F39CBF0A82CD3BD3AE5A65E",
+   "nota": "[Nei 26, Vicente 40, Braguinha 90+3 | Toninho 77] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1978-05-13",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "code": "191499CBCE5177977C3BE9F5A7AA295C",
+   "nota": "[Waldemar 76 | Flávio Corrêa 84] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-05-20",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "0368B7F216AE4B04A5AA9425735F7FA3",
+   "nota": "[Claudiomiro 87] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-05-20",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "F080E26755E29338FD134DC263B843BE",
+   "nota": "[Geraldo 55 | Flávio 85] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-05-28",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "1E364A32234E444126CCB28C13CE5B99",
+   "nota": "[Fernando Gaúcho 25, Kasper 40 | Zezinho 45] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-05-28",
+   "mandante": "SE São Borja",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "86FC04EAA3B280D86DD2B2B9FDD0D461",
+   "nota": "[Geraldo 64] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-05-28",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "282200CCADD4DA712DFCD3B4545A15F5",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-03",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "46EC3E71E6409083AA7B45B724F4EB10",
+   "nota": "[Geraldo 73] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-04",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "SE São Borja",
+   "code": "5DFECEF629F5FE3482822FC0E0F73198",
+   "nota": "[Eluzardo 41, Oli 83] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-04",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "3B35F6F15236774D16B093A756099EC9",
+   "nota": "[Rubem 31] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-10",
+   "mandante": "Cruzeiro",
+   "placar": "2-1",
+   "visitante": "Esportivo",
+   "code": "FFF7B1F30C01356BDF94FB09DB61984C",
+   "nota": "[Letiere 03, Levi 15 | Carlão 89] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-10",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "040178B6FF1034C0307CB884F6AA43DF",
+   "nota": "[Moisés 61 | Claudiomiro 16] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-11",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "C942C57C59565B2DCC3DCED81BFDCA04",
+   "nota": "[Oli 70] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-13",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "SE São Borja",
+   "code": "E3183D591EB2BD2FD4693992F902970C",
+   "nota": "[Eraldo 05, Negrinho 89] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-17",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "A17201A0B6EB90186FA6E8BB9252D0E0",
+   "nota": "[Valnil 54, Valdeci 60] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-17",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Bagé",
+   "code": "EC14182BF26EA68D044A459E4AD4DB4C",
+   "nota": "[Raul 87 | Galeno 60] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-17",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "80E14B83A56CAF45CB2B46270BE8E5A1",
+   "nota": "[Fernando Gaúcho 50 | Itamar Silva 07] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-24",
+   "mandante": "SE São Borja",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "08FD015D56DED140B70A135048B911E3",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-25",
+   "mandante": "Bagé",
+   "placar": "1-2",
+   "visitante": "Novo Hamburgo",
+   "code": "F9E171A5EDCC4EB816605D8D8BDBBC81",
+   "nota": "[Neco 23 | Cláudio Gaúcho 65, Loivo 78] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-06-25",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "B8AA7C4B199F58C0D7284E9BD7227F74",
+   "nota": "[Jorge Luiz (2) 31, 53] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-01",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "SE São Borja",
+   "code": "1F381FD2DA6CC7E0219EDC0076008FFC",
+   "nota": "[Geraldo 08, Itamar Silva (2) 25, 73] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-02",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "6C523DCC57F2BFE5EA1E7DC0B9BDB8F9",
+   "nota": "[Claudiomiro 70] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-02",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Bagé",
+   "code": "2237F0D82DD78B39516F5CA692B8F7C8",
+   "nota": "[José 08, Celso Freitas 67, Lambari 75 | Renato 82] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-09",
+   "mandante": "SE São Borja",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "E603252F36F8BD743AFF8B3507281A7A",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-09",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "1834A9AE6F8D513FC52346277D69F747",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-09",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "8A37F6461637CC16A37070621B710295",
+   "nota": "[Paraná 55] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-16",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "9120A2381C2DDC88AFA4E1895678B57C",
+   "nota": "[Nicola 77 (contra), Valdeci 84 | Doraci 27] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-16",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-2",
+   "visitante": "SE São Borja",
+   "code": "314CB09C58696EC3FAC23DC060E1E66E",
+   "nota": "[Dirceu 34, Claudiomiro 76 | Raul 57, Beto Gaúcho 81] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-16",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Bagé",
+   "code": "AD6DFA0C3496A9FCC9780972BEDE5163",
+   "nota": "[Íbis 28 (contra), Paulo Vieira 29] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-21",
+   "mandante": "Bagé",
+   "placar": "0-2",
+   "visitante": "SE São Borja",
+   "code": "E5B6F8ECECF5285860FF9E2CE50BCD5C",
+   "nota": "[Betinho 55, Vadinho 88] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-22",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "2DCEAE30C9531238FD0280B11F4BA40B",
+   "nota": "[Paulo Vieira 32 | Valdeci 89] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Hexagonal",
+   "data": "1978-07-22",
+   "mandante": "Cruzeiro",
+   "placar": "0-3",
+   "visitante": "Novo Hamburgo",
+   "code": "C7AB7832D335917D9DD6DB18F5093A9F",
+   "nota": "[Fernando Gaúcho 43, Cláudio Gaúcho (2) 75, 85] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "1ª Fase - Jogo Desempate",
+   "data": "1978-07-30",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Novo Hamburgo",
+   "code": "6BAD083196412F63BD9082F74EDA00F7",
+   "nota": "[Valdeci 55, Adilson 67, Espinosa 85 | Loivo 23] [Este jogo foi válido para as seguintes competições: Campeonato Gaúcho 1978 | Copa Presidente Rubens Hoffmeister 1978]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-02",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "8724B62A9EABF873825B69BAB532EE00",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-02",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "895CFA5FA98087F132841CF3F7C46905",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-02",
+   "mandante": "Novo Hamburgo",
+   "placar": "3-0",
+   "visitante": "Farroupilha",
+   "code": "6265AD88E25CEE32AE2FDC34DBA5CCB8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-02",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Estrela",
+   "code": "544931179B04A1F0E5929BBE2FE90825",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-02",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "5DC3C006B276B294F9AB9901F3B48A44",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-02",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "code": "F4434B9DA6ED843CD6B136660E1641B1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-02",
+   "mandante": "Brasil",
+   "placar": "4-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "A674C80143428404940341DCB0430817",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-02",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "164814AC3D04BAA6AFB3D78C08D7A68B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-03",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "15B96A03C6A6A1A03005A82CB666184A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-05",
+   "mandante": "Grêmio",
+   "placar": "5-0",
+   "visitante": "Bagé",
+   "code": "C543E6AE07F19FE8750ED8BE7A00DC45",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-05",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Farroupilha",
+   "code": "A39A1D542FB7A2931D6BF3E8EB1ABD96",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-05",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "D04BE5D914DFAC076FA33268C8711EE2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-05",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "6D6BF7EE5851F41B266B4AC3D6058F06",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-05",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "B85C1E1F779D9C814930E7CBDC3313DD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-05",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "23298695DC54DBEF8E04E13A507CE921",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-05",
+   "mandante": "SE São Borja",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "53EEB3F529CD0E4101BF418846C71B9D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-05",
+   "mandante": "Cruzeiro",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "D7607DFF6FC07D24DE18D7355F16CA9B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-05",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "7D012F934918B8BDCE2D69E04494D991",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-09",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-2",
+   "visitante": "São Paulo",
+   "code": "265794FF2690C63709D49FD86EC9480D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-09",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "F242E452004FAA2E1C983C288E0E006B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-09",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "306D5AA557CDB8D8FF45A3C6BDC343DC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-09",
+   "mandante": "Farroupilha",
+   "placar": "0-4",
+   "visitante": "Grêmio",
+   "code": "376BF9B21586A306DC78489F7A79D113",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-09",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Guarany(B)",
+   "code": "2A8AE59F6A0C1B951C4C344DDA752EF4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-09",
+   "mandante": "Esportivo",
+   "placar": "2-2",
+   "visitante": "Gaúcho",
+   "code": "7A789D3353B222AE9AC0526876E72203",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-09",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "SE São Borja",
+   "code": "85E09166F578EBD1205E1EFAA42FBA71",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-09",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "9F2A68F0EE9E1A3733C629352AA7B631",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-09",
+   "mandante": "EC Santo Ângelo",
+   "placar": "0-2",
+   "visitante": "Cruzeiro",
+   "code": "006BF2E79D1EE8334B7752E5005C290C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-10",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "174AF13DC43E67B2E22CE77BB662E17A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-12",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Internacional(SM)",
+   "code": "17FA5F5EAEDF46AE66FAB2BC8BDE78DC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-12",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "160E4C106E169A70B406B2ADCE6EA1CB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-12",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "F5702EDE767177DF4588BBC731863906",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-12",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "Novo Hamburgo",
+   "code": "64BE3CB0C985722D622D1E4768F21513",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-12",
+   "mandante": "Caxias",
+   "placar": "2-2",
+   "visitante": "Cruzeiro",
+   "code": "7F2A90D34B3639E093494CFDC9015684",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-12",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "476D3EDB977239C3846FBC14B77EABC9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-13",
+   "mandante": "Estrela",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "98A402287D286E09CD9D13B3723132F5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-13",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-3",
+   "visitante": "Juventude",
+   "code": "CC6E50512248876544C5C54298FE271F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-13",
+   "mandante": "Pelotas",
+   "placar": "3-0",
+   "visitante": "SE São Borja",
+   "code": "07C1C999F76F9C5F9536EBCAFC1BBDBE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-13",
+   "mandante": "EC Santo Ângelo",
+   "placar": "1-4",
+   "visitante": "Gaúcho",
+   "code": "DB2F59EF0041739D0CA467536E6020FA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-15",
+   "mandante": "São Paulo",
+   "placar": "3-6",
+   "visitante": "Internacional",
+   "code": "BE5469545E42365BB1CE525EE32E7001",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-16",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "C32750F1133B69C43138CB4FF525A80B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-16",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "41FACB58E3A4D8AA6C47714F67FD3777",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-16",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "379B183349C551D938D1C8267BF90416",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-16",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "7C712A58E24E3F600C0262C45C6C116D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "1C70B69CA364F5BD62E16302E8B0FD7B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "0BDAE60310DD4ABDF123AC814B6AD262",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Farroupilha",
+   "code": "0FDF8EDD83B01F4E6BE82900AE813238",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "345E64FDC91CB69EA5C81E6E6DD4F758",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "6F91E706D76162ED000B444C662DF487",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "SE São Borja",
+   "placar": "0-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "88723FEB533708077F6796CB8286C469",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "88A049A85F2DFEDDC86586ECEC9B0ACD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Gaúcho",
+   "code": "17AB03D8D36445841C3728EA79B7687E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-20",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "E0015C918FB4BC074AD3D9CBBB879F5D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-22",
+   "mandante": "Internacional",
+   "placar": "6-1",
+   "visitante": "Internacional(SM)",
+   "code": "959FE92690ED650CDAA78D54640B29AA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "7162CC509BFD74071936FCFB7B3C9127",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "6151B53D65FD07DB74C26ECBCA392A03",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "D226E99BA8C059726DE9E7009831BBD2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Estrela",
+   "placar": "4-0",
+   "visitante": "Guarany(B)",
+   "code": "1C406C11D907BA652C5DA39A83DFD1D6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-23",
+   "mandante": "EC Santo Ângelo",
+   "placar": "0-2",
+   "visitante": "Brasil",
+   "code": "456B8D3AE222DBCC75B4832FA66C2479",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-23",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "SE São Borja",
+   "code": "A7947F740E486B251588406839A80067",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-24",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "São Paulo",
+   "code": "E56C22539A63B230DA03D9DA9ADD2F76",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "9326E6716588E14A9510340610586FFA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "09221DDBDF148282D99236BC27707CA8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Estrela",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "4709B9015DC1634E6E1EB71F207B5604",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Guarany(B)",
+   "code": "C4FD5ECB36CD0C463705C5194DC5B8FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "2A55DE4D4A1B120FC206D362BAACA349",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "EC Santo Ângelo",
+   "placar": "0-2",
+   "visitante": "Juventude",
+   "code": "A81F098BE2A30794C4431F8AAAAA868E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "6304A3DBBFE89825C457E281C0BBB084",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "SE São Borja",
+   "code": "FE994D6694E73406B270B039664258BE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "A96E2B250C7BCF67B90A2F5A60A9C636",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-27",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "9C9964E2DCC7292E3A49787E14167E28",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-30",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "867123DCE1B5EF12C127C820B4E726C6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "D77326622C04D415C950734D8FE2C9F4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-30",
+   "mandante": "SE São Borja",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "D041EFDD4E36B1C9C038EBC6CF470E4E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Juventude",
+   "placar": "4-1",
+   "visitante": "Pelotas",
+   "code": "CDF755C14C41D1DDB9E8BBB98078D410",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "6DA0DF85B0467FC78EF8EF9BEB83C9ED",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Cruzeiro",
+   "placar": "4-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "255E3C3581A5FD0EC25C1642F47C7FCC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-31",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Farroupilha",
+   "code": "E217C5BDA1C4076037AA7AA891EED742",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-31",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "D9E6407A7A1CC0B1D8FDD2303825C4F6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-31",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Estrela",
+   "code": "002CEE38DC5C5D62C11B1C7D576BCC41",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-08-31",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "5ECDD9317658F0E6FB3F5C107A4A057F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-02",
+   "mandante": "Cruzeiro",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "code": "DEA664444EB069DB49949AF8634C1966",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-02",
+   "mandante": "SE São Borja",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "91E06B21748A92070B2B2BE2FF387333",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Estrela",
+   "code": "06C48ABB061225913559B5E33B6592E1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "A65D2669BE8449651426D2299522920D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "97999BE5FDD4690531FA9DAA9D43F27A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-03",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "B71A1F03B1332A6045A37C6ADCA8AA3F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "83C931036500BCA6702A425B16FB412B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "12E8E9A27B275136ABB28A15B62EF533",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "94F0A87AB7DBCA3166DC34611CB2CEFA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Gaúcho",
+   "placar": "9-1",
+   "visitante": "EC Santo Ângelo",
+   "code": "804AAD84119D461C499338C876155AD6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-06",
+   "mandante": "Estrela",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "0A6275DD23914F888D91379D36C2F0E4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-06",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "2E17CDE1E51FB537D0B649D5CA540998",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "84BA6B5BEF43D9C63F0E3B771B946D45",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "5A7EC3D2B542D873FBEABA50090750DC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "ED0077016358368BCA405D07CF970CDD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-07",
+   "mandante": "EC Santo Ângelo",
+   "placar": "0-2",
+   "visitante": "SE São Borja",
+   "code": "266EF922C79011A204E705D26184A13E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "97C730A07EAD03EC08323FAF6B886F33",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "9B3D7FC272AB79B1438BABBF6FBF81ED",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "BE4E0FAC19BFD54292D0E8F18E70DB17",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "68BF1D699E6D9D724F92716E961A6FA9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1978-09-10",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "152B3DD064CD34C1349611BF0F470B7F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1978-09-10",
+   "mandante": "Grêmio",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "code": "D13A929C51AB5592E80439F1BD7AC704",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1978-09-15",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "1FB12925019185E8E2A2A813A317E659",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1978-09-15",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "412E30A3387683556B751EBA1C9F6B62",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1978-09-17",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "783EEB4772E5AD349D650321B927D554",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1978-09-20",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "989869DE320CA3F822CF0D4CCE6FC1B4",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Grêmio",
+   "placar": "5-0",
+   "visitante": "Cruzeiro",
+   "code": "AFA6F1D7A021BFA6CD0D5FAA70C2C88C",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "148618347A2ED645F51C11BF5AC5AC17",
+   "nota": "[Luis Fernando Paim, Bebeto]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "60E8DC1957A9EAD6EE6A2A599125DBF2",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "São Paulo",
+   "code": "5563612CE89CBD67A24400004B7969A9",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "7D545C85885A4028A7FAA220A3D3A891",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "code": "D995801893772847DFC8C73A441C7550",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "6DB9929E608C30122F82FAED0189346F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Farroupilha",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "F744C54A90BC0DF430DF4120BA7B1D69",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "426009FD8CF45DE5F1039C5B087C0762",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Estrela",
+   "placar": "1-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "B730A90E0219C2826F1D2BD3C9A5DD5D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "81CF00705F41F95F980B7F32C3A6B25F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Internacional(SM)",
+   "code": "EECDA2703575831386473B5E287D009F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "SE São Borja",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "061A02CE7CD2A081CEC468B3F6FF2735",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "BE928C157F996EFFA7C62B5A64A75E2A",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Pelotas",
+   "code": "88CEE5F496F8A0E2B573C11C20A145CF",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Estrela",
+   "placar": "5-0",
+   "visitante": "Esportivo",
+   "code": "3B2B8D2CBCEE141BA4F01E889DB17E62",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Bagé",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "code": "EEF077201D77637CE8EE1B33CEDA6ABC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Associação Santa Cruz",
+   "placar": "2-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "7487BF956E48FB05189453DF628EFEC3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-28",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "86959BF1643D2E29196EC4CE0FEEB6D8",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-09-28",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "307264BE111E84B55F65AD9B628FA978",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Grêmio",
+   "placar": "5-0",
+   "visitante": "SE São Borja",
+   "code": "3F7EAAB33EF8FA7236C41AC0946681CB",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "60622CFCAA6558318EC14B28BB7877D3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Guarany(B)",
+   "placar": "1-2",
+   "visitante": "Juventude",
+   "code": "3AA87C4D21DD1EB581F5EB107F4367EB",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "09E902B68C88C749A9FF621FAE4F5ABA",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "8F5188ABDEA52484CFEC4B10F2BCD742",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Associação Santa Cruz",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "128ED50FA3BCEE8DA544362143AF98A8",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "EC Santo Ângelo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "A131BCD7AE202B770DFF894CDF831240",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "C08F1E9A8B937B30DE345108445F937F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "C0BFE38B4EF4774BB67B065735D0A0A0",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "A9828F51C70664BEAAEE7B3BC1817E5D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "0BF9D5962B9E8D84EBDE5A5FAFFF7D16",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "E7240B2426A0E7D27BB2C4CE8F1738D6",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "SE São Borja",
+   "code": "9F446A13680A2A53021926DA04A3B495",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Internacional(SM)",
+   "placar": "2-3",
+   "visitante": "Cruzeiro",
+   "code": "8E9ED13EB76DDDF9888C2F70A35C3C23",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "71EB5ACA11438637FC47824CAF497442",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "CA0C5BF96418E74607DC5D31E6A2FEF9",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "C8329AE8F9BE71E0581DEC3E4A4E5120",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "EC Santo Ângelo",
+   "placar": "0-3",
+   "visitante": "Farroupilha",
+   "code": "A1369BC022211D3AF06F5EC4651FBEDC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-04",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "AEE97B345BE61B6CBC0935463F868250",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-05",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "9F6FBA81AA8AD3100EBBE6F8493CA90F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "85EDD1F7DC1B2A542D311DE7137FE21D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "95EDDCCDAA921E7BCF77A358027EC93F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "15143FDC7C3B5B8389A72DA43EC4083F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "D48F868FB7D8774048ACDDE6B97F64E0",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "22BA1AC6A544FDE8659B31753FB098FD",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "3F6EE00C6DC2E1D22C9B589C502092E2",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Associação Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Esportivo",
+   "code": "BB2363F0FBF6277CCC3162014BA74755",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "EA22F1B608B2712A1AA0C6FA7280465E",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Bagé",
+   "placar": "5-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "AA25D6EFAC2C929982904F048B531A02",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Pelotas",
+   "placar": "3-2",
+   "visitante": "Farroupilha",
+   "code": "EE4E797C4EA3465CC6B0C676363870B7",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Grêmio",
+   "placar": "5-0",
+   "visitante": "Cruzeiro",
+   "code": "0C31667F77827786EAADF2A150C376C4",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "D70C8EF4D924EB7F57738BF9D353B6D5",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "153D0292963AFB7E7A940576085A513C",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "F3396C6125F4872D5787452A0AF83B5D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "B464A38572CEC040630A2803B9707D35",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "2BB1E407DC438390F9D8BA993D64C95D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Bagé",
+   "code": "34D00E41510E6143C7D83ED93C001AF6",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "EC Santo Ângelo",
+   "placar": "0-3",
+   "visitante": "Estrela",
+   "code": "D760BAFF83A92E3B6658A92838F91A5C",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-11",
+   "mandante": "Esportivo",
+   "placar": "1-2",
+   "visitante": "Farroupilha",
+   "code": "4A077F5CBC6836657E8A9738A58A0EB4",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-12",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "SE São Borja",
+   "code": "2C633C77CE8455FE52826CDF3DAB1947",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "3DC35F6EE492AE74B0A5040A09B4F9E0",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "FF9A9F8384753DDD55533C99C59DEE5B",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Guarany(B)",
+   "placar": "2-1",
+   "visitante": "Cruzeiro",
+   "code": "30A0E9E8728AEB9ECBAE4109098DF06D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "SE São Borja",
+   "code": "0E83E18816F972BD8A3520518E165B89",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Gaúcho",
+   "code": "B56C4CF031AC6878276C17AC28987B0C",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "7C07366BD4F3EF18D9BED70E40A10967",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Caxias",
+   "placar": "3-0",
+   "visitante": "Bagé",
+   "code": "E20B29DEB58D95F9829A4C89E327ED6F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-1",
+   "visitante": "Farroupilha",
+   "code": "FED0BF169BB77E342993549730E31289",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "EC Santo Ângelo",
+   "placar": "2-1",
+   "visitante": "Associação Santa Cruz",
+   "code": "6FEED4EADB5B36271C692E83448513DA",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Esportivo",
+   "placar": "0-2",
+   "visitante": "Estrela",
+   "code": "87FD34C8122B27C050D7701A94BDF683",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "5B5D4E603DEFD911A27718F1567436A3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "São Paulo",
+   "code": "CC053B915B3E378E846A067923CF23FD",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Juventude",
+   "placar": "0-2",
+   "visitante": "Guarany(B)",
+   "code": "28915E97FA39C1BA89DB43ABF14E1925",
+   "nota": "[Badico, Totonho]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "6A5D55B2FC5E3B889FFB49C4A9E30158",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Estrela",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "8A28129586606777C661D004B7D066F1",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Bagé",
+   "placar": "3-1",
+   "visitante": "Esportivo",
+   "code": "2A0DC5C7ECF135BFF8A607A27DFFFFB3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-19",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "A5723CA5893D3B3BA5F8BB5BC0413FF0",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-19",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "041C5579F7AE1640683A7612B0B5AF79",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-19",
+   "mandante": "Internacional",
+   "placar": "6-1",
+   "visitante": "EC Santo Ângelo",
+   "code": "F56063BCB257A6967C336A4EA468E093",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-19",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "4777A14E2B44916BE1394B2B4DF0FCB4",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "835C03AB16951FDB8D32EAF56DE5B9F3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Brasil",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "CE13903283BA11689AAA66C95312C026",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "51EAA34A0579139D5D4EF47602685F4C",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "D5138E6348E176B43CABFA76EF52C5F3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "8038A8EC101BF20F266F881D8B7856F1",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Farroupilha",
+   "placar": "2-0",
+   "visitante": "EC Santo Ângelo",
+   "code": "3042B08E5FFD4BE9BD1B4A2D8BBAE912",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Estrela",
+   "placar": "0-2",
+   "visitante": "Caxias",
+   "code": "708C2C5257FCE06AB0BE1325026E873D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "3B587ADFC6E2EC57648212FB9CD23CB4",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "B2AB8B97DB645A2617EB841F8963D944",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Grêmio",
+   "placar": "3-4",
+   "visitante": "Juventude",
+   "code": "5670938163ACE2FB2AAC26BAB3E83DDF",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Guarany(B)",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "990E7B10F9274A419ACAF9D22768DC96",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Internacional(SM)",
+   "placar": "4-1",
+   "visitante": "SE São Borja",
+   "code": "757FCB05FB12AA3E6832FC3E9710E633",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "São Paulo",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "125798C9F6E43E2DA2CCA06E05556BC3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Cruzeiro",
+   "code": "2E1B2C37B71E4B542F48C60FDEAC485E",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "B8D7D50193AEF3D44EAF4F978FEE2160",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Farroupilha",
+   "code": "149FD81A394D8B3BE7CC5F2280C25FF2",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "68CCCE0D2D896DB8A620C5CAE2CC66EE",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-0",
+   "visitante": "Estrela",
+   "code": "1FF17197B527A1F870EDB98B6CC8D121",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-25",
+   "mandante": "EC Santo Ângelo",
+   "placar": "4-1",
+   "visitante": "Bagé",
+   "code": "80F2DBB3C98B5497540161FE604576B6",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1978-10-28",
+   "mandante": "SE São Borja",
+   "placar": "3-1",
+   "visitante": "Guarany(B)",
+   "code": "79C1C8EC638AE8214613D22CD0125AFE",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1978-10-29",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Grêmio",
+   "code": "0880994EAB9AC07B12188C369CF2DEB5",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1978-10-29",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Juventude",
+   "code": "F4EB30EE8CDB4817B90722C8586CCE4A",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1978-11-01",
+   "mandante": "Grêmio",
+   "placar": "5-0",
+   "visitante": "Caxias",
+   "code": "AE5E5004296659E293AC93E2EFF7D63E",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1978-11-01",
+   "mandante": "Juventude",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "code": "9B06FB761533A4B791B824CACE0B8396",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1978-11-05",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "DDA1426917F4E20F5E08A5F121CE9622",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1978-11-08",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "3D3A5BE502FFE36DD637A80C108F2FBB",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1978-11-05",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "A27FE660F67E8042F96920FC82990398",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1978-11-11",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Associação Santa Cruz",
+   "code": "D0C39E0304A572DF26FDEB000BA45042",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio de Descenso",
+   "data": "1978-11-19",
+   "mandante": "Associação Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "code": "49E885A3E944EF33B5612E6C1D35C278",
+   "nota": "[Pro 0-1] [Sílvio 104]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-12",
+   "mandante": "Esportivo",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "9D98F80BB6C3320E7DBFE1A726430EBB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-12",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "6B74E7E4A304898C4E05186074E5226E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-12",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "0B20ED128931C5ED10C135C466756DFE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-16",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Caxias",
+   "code": "59B40C382FD97C5DAC3F9FF6B921D488",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-16",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "CA5892E3133732BF7EA260D8EB0EFD64",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-16",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "FF480968D3954C5EC1D1DD8A7590D604",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-19",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "8F37BAC6DCB6CA0846E782D9F1532B27",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-19",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "856B67DA1D746B4CB1EBB34CE497D9CD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-19",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "D957776805ED8042DB0683CB6EF73586",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-22",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "D8CA8229696EF02D16BEB6FCFEEB0A23",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-22",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "A769680DB2E640B5EF3CC24361CBB238",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-22",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "E986B500F2ACE144D10A40BC3B99F24A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-26",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "F34ED8CB2F007F72DF2559F1518CA3CE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-26",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "308C1F0E313060170F7925A1027AF0D5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-26",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "7651FCD5D9129674E9896DF2BBF9A745",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-29",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "8E1F60AEA54DF654471BB1C0C9A9BD13",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-29",
+   "mandante": "Juventude",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "1A316A786FC920D1B17ED2D387B68049",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-11-29",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "DD52BA202DE9B7A07DD8632E1B2DA786",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-03",
+   "mandante": "Internacional",
+   "placar": "5-1",
+   "visitante": "Esportivo",
+   "code": "34D007AB0F8C5E968CE47A0DECA4EB66",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-03",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "021772A5FDCEC580553B42C705463196",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-03",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "8AC608CBD7474045455B1C4D8F936602",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-06",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "002EC83E36F69CA46F5EC92B976F8844",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-06",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "B8DF40BD186E353BC6785986AA3B9345",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-06",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "1E5E1B2B91FC0CECD9693C9159F463F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-10",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Esportivo",
+   "code": "DFE2EA8977254CCBD89FBFC24B02C18D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-10",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "418F1FD8246B1A5FBDE5D70928FD8C0B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-10",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "FC82BDADBB90F8F90FCD50E4946EF472",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-13",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Grêmio",
+   "code": "86A41E1610015522A0D7A2E9D7A7E06B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-13",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "1E45CB1CBAF70CF57BF3DC701806BD77",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1978-12-13",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "9268D833EF6B6381AC0D3688E33686AA",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1978-12-17",
+   "mandante": "Grêmio",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "DED7C0B3E773E5380E9E0E226DAB8ECA",
+   "nota": "[Tarciso 79 | Valdomiro (2) 50, 86]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BDD476A2A726DEA54D0421E0174078FD&lang=pt-br",
+ "temporada_fn": "1978",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Grêmio",
+ "campeao": "Internacional"
+}

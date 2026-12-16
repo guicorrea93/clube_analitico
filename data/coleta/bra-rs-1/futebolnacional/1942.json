@@ -1,0 +1,87 @@
+{
+ "jogos_registrados": "8",
+ "jogos_com_resultado": "7",
+ "gols": "49",
+ "completude": "47.75",
+ "artilheiro": null,
+ "observacoes": "Primeiro campeonato profissional Zona Centro: Internacional Zona Serra: Internacional (Santa Maria) Zona Noroeste: Esporte Clube Floriano (Novo Hamburgo) Zona Sul/Litoral: Brasil (Pelotas), Rio Grande Zona Fronteira: Armour (Santana do Livramento), Bagé (Bagé) Pesquisa: Julio Bovi Diogo, Santiago Reis da Cruz",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Bagé",
+   "placar": "-",
+   "visitante": "Armour",
+   "code": "E0A34AF6D133E78CF3AAC873BE15ECA0",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Armour",
+   "placar": "0-3",
+   "visitante": "Bagé",
+   "code": "15B2E20CF0FCDB1433437DC0AB32EDA1",
+   "nota": "[Dúvida] [Armour venceu na prorrogação]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Brasil",
+   "placar": "3-2",
+   "visitante": "Rio Grande",
+   "code": "4EBF2BF7E9FD214D79EFEB93EA7C0FD0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1ª Fase",
+   "data": "1942-10-11",
+   "mandante": "Internacional",
+   "placar": "8-1",
+   "visitante": "Internacional(SM)",
+   "code": "F843C11DBC84E345892055035E408500",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1942-10-18",
+   "mandante": "Internacional",
+   "placar": "7-3",
+   "visitante": "Armour",
+   "code": "FE636C615FD8471365FC554943052A79",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Semifinal",
+   "data": "1942-10-19",
+   "mandante": "Floriano",
+   "placar": "5-0",
+   "visitante": "Brasil",
+   "code": "6E0458B423A57E4CAC73604DF7C9A0AA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1942-10-21",
+   "mandante": "Internacional",
+   "placar": "10-2",
+   "visitante": "Floriano",
+   "code": "6EAFB2220C95F4C665C8F5AD06539035",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - Final",
+   "data": "1942-10-25",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Floriano",
+   "code": "4B691782839649E6D11B7DAA50710F2E",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DD2BFDE4F467DE87CA67E42F1C0127E6&lang=pt-br",
+ "temporada_fn": "1942",
+ "campeao_fn": "Internacional",
+ "vice_fn": "Floriano",
+ "campeao": "Internacional"
+}

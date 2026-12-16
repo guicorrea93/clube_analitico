@@ -1,0 +1,24 @@
+{
+ "jogos_registrados": "1",
+ "jogos_com_resultado": "1",
+ "gols": "2",
+ "completude": "57.50",
+ "artilheiro": "Quarentinha (Seleto) e Grilo (Água Verde) 16 gols",
+ "observacoes": "Zona Sul: Seleto (campeão), Água Verde, Atlético, Primavera, Britânia, Rio Branco, Irati, Operário, Guarani, Coritiba, Bloco Morgenau, Palestra Itália, União Olímpico, Caramuru e Ferroviário. Norte Novo: Grêmio Maringá (campeão), Apucarana, São Paulo, Londrina, Mandaguari, Cambé, Paranavaí, Arapongas, Nacional, Bela Vista, Astorga, Estrela do Norte, Jandaia e Comercial. Norte Velho: Cambará (campeão), Jacarezinho, Guarani, Sete de Setembro, Ribeirão Claro, Pindorama Siqueirense e XV de Novembro.",
+ "jogos": [
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-04-11",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-0",
+   "visitante": "Seleto",
+   "code": "6F7E90139D1060905ADBCF6A09DCF81F",
+   "nota": "[Grêmio Maringá campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=596F7A96B9C09D0D9C2CB78594DA2779&lang=pt-br",
+ "temporada_fn": "1964",
+ "campeao_fn": "Grêmio Maringá¹",
+ "vice_fn": "-",
+ "campeao": "Grêmio Maringá¹"
+}

@@ -1,0 +1,1260 @@
+{
+ "jogos_registrados": "156",
+ "jogos_com_resultado": "156",
+ "gols": "323",
+ "completude": "53.60",
+ "campeao": null,
+ "artilheiro": null,
+ "observacoes": "Menor número de derrotas era o primeiro critério de desempate. Em várias fontes (Placar, Lance, FCF) o Próspera aparece com vice-campeão (com 10 pontos perdidos). É possível que o mesmo tenha ganho algum ponto extra-campo. Pesquisa: Marcos Lacerda Queiroz, Lisandro Pavan",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-04",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-04",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-04",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-04",
+   "mandante": "Hercílio Luz",
+   "placar": "2-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-04",
+   "mandante": "Carlos Renaux",
+   "placar": "0-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-04",
+   "mandante": "Próspera",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-11",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-11",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-11",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-11",
+   "mandante": "Juventus(RS)",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-11",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-11",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-18",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-18",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-18",
+   "mandante": "Almirante Barroso",
+   "placar": "0-2",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-18",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-18",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-18",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-25",
+   "mandante": "Almirante Barroso",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-25",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-25",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-25",
+   "mandante": "Paysandu",
+   "placar": "0-3",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-25",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-04-25",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-02",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-02",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-02",
+   "mandante": "América",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-02",
+   "mandante": "Juventus(RS)",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-02",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-02",
+   "mandante": "Próspera",
+   "placar": "4-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-09",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-09",
+   "mandante": "Almirante Barroso",
+   "placar": "4-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-09",
+   "mandante": "Ferroviário",
+   "placar": "1-3",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-09",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-09",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-09",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-16",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-16",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-16",
+   "mandante": "América",
+   "placar": "3-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-16",
+   "mandante": "Internacional",
+   "placar": "4-3",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-16",
+   "mandante": "Próspera",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-16",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-23",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-23",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-23",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-23",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-23",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-23",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-29",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-29",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-30",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-30",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-30",
+   "mandante": "Almirante Barroso",
+   "placar": "3-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-05-30",
+   "mandante": "Próspera",
+   "placar": "2-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-07",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-07",
+   "mandante": "Caxias",
+   "placar": "0-2",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-07",
+   "mandante": "Paysandu",
+   "placar": "3-3",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-07",
+   "mandante": "Juventus(RS)",
+   "placar": "4-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-07",
+   "mandante": "Almirante Barroso",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-07",
+   "mandante": "Internacional",
+   "placar": "5-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-13",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-13",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-13",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-13",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-13",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-20",
+   "mandante": "América",
+   "placar": "4-3",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-20",
+   "mandante": "Palmeiras",
+   "placar": "1-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-20",
+   "mandante": "Almirante Barroso",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-20",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-20",
+   "mandante": "Paysandu",
+   "placar": "3-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-27",
+   "mandante": "Ferroviário",
+   "placar": "0-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-27",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-27",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-27",
+   "mandante": "Carlos Renaux",
+   "placar": "1-2",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-27",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-06-27",
+   "mandante": "Internacional",
+   "placar": "0-3",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-04",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-04",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-08",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-10",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-11",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-11",
+   "mandante": "Palmeiras",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-11",
+   "mandante": "Figueirense",
+   "placar": "1-3",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-11",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-11",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-15",
+   "mandante": "Figueirense",
+   "placar": "2-2",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-15",
+   "mandante": "América",
+   "placar": "7-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-18",
+   "mandante": "Avaí",
+   "placar": "1-3",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-18",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-18",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-18",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-18",
+   "mandante": "Carlos Renaux",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-18",
+   "mandante": "Próspera",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-22",
+   "mandante": "Almirante Barroso",
+   "placar": "WO-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-22",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-23",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-25",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-25",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-25",
+   "mandante": "Próspera",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-25",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-25",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-07-25",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-01",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-01",
+   "mandante": "Internacional",
+   "placar": "0-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-01",
+   "mandante": "Caxias",
+   "placar": "3-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-01",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-01",
+   "mandante": "Almirante Barroso",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-01",
+   "mandante": "Figueirense",
+   "placar": "7-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-08",
+   "mandante": "Juventus(RS)",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-08",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-08",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-08",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-08",
+   "mandante": "Carlos Renaux",
+   "placar": "2-3",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-08",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-15",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-15",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-15",
+   "mandante": "Almirante Barroso",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-15",
+   "mandante": "Paysandu",
+   "placar": "7-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-15",
+   "mandante": "Palmeiras",
+   "placar": "3-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-15",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-21",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-22",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-22",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-22",
+   "mandante": "Almirante Barroso",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-22",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-22",
+   "mandante": "Próspera",
+   "placar": "1-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-29",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-29",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-29",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-29",
+   "mandante": "Juventus(RS)",
+   "placar": "1-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-29",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-08-29",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": "[o Paysandu perdeu os pontos da partida] [Caxias ganhou os pontos da partida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-05",
+   "mandante": "América",
+   "placar": "4-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-05",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-05",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-05",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-05",
+   "mandante": "Ferroviário",
+   "placar": "2-2",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-05",
+   "mandante": "Hercílio Luz",
+   "placar": "WO-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-12",
+   "mandante": "Hercílio Luz",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-19",
+   "mandante": "Figueirense",
+   "placar": "3-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-19",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-19",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-19",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-19",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-19",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-26",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-26",
+   "mandante": "Próspera",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-26",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-26",
+   "mandante": "Almirante Barroso",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-09-26",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-11-01",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-11-02",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-11-02",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-11-03",
+   "mandante": "Almirante Barroso",
+   "placar": "2-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-11-03",
+   "mandante": "Avaí",
+   "placar": "WO-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1971-11-03",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BA3233AAD8400E27FAD43380C77BAC35&lang=pt-br"
+}

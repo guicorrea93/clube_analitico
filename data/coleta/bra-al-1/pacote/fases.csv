@@ -161,7 +161,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2021,2,Semifinal,mata_mata,,ida_volta,
 2021,3,Final,mata_mata,,ida_volta,
 2022,1,Primeira fase,liga,,pontos_corridos,
-2022,2,Torneio extra,liga,,pontos_corridos,
+2022,2,Torneio extra,mata_mata,,ida_volta,
 2022,3,Semifinal,mata_mata,,ida_volta,
 2022,4,Disputa do 3º lugar,mata_mata,,ida_volta,
 2022,5,Final,mata_mata,,ida_volta,

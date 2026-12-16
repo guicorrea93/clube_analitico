@@ -401,10 +401,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0079,Corinthians-AL,Tico Mineiro,,,normal,RSSSF
 2005-0079,Corinthians-AL,Tico Mineiro,,,normal,RSSSF
 2005-0079,Corinthians-AL,Joãozinho,,,normal,RSSSF
-2005-0082,Bom Jesus-AL,Juninho,,,normal,RSSSF
-2005-0082,Corinthians-AL,Joãozinho,,,normal,RSSSF
-2005-0082,Corinthians-AL,Joãozinho,,,normal,RSSSF
-2005-0083,Murici,Sinvaldo/OG,,,normal,RSSSF
+2005-0082,Murici,Sinvaldo/OG,,,normal,RSSSF
+2005-0083,Bom Jesus-AL,Juninho,,,normal,RSSSF
+2005-0083,Corinthians-AL,Joãozinho,,,normal,RSSSF
+2005-0083,Corinthians-AL,Joãozinho,,,normal,RSSSF
 2005-0085,Bom Jesus-AL,Juninho,,,normal,RSSSF
 2005-0085,Coruripe,Mauro César,,,normal,RSSSF
 2005-0085,Coruripe,Babau,,,normal,RSSSF
@@ -479,9 +479,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0122,Coruripe,Rodrigo Antonelli,,,normal,RSSSF
 2005-0122,Corinthians-AL,Joãozinho,,,normal,RSSSF
 2005-0122,Corinthians-AL,Anderson Labamba,,,normal,RSSSF
-2005-0123,Corinthians-AL,Neto,,,normal,RSSSF
-2005-0123,Coruripe,Chris,,,normal,RSSSF
-2005-0123,Coruripe,Elzon,,,normal,RSSSF
+2005-0124,Corinthians-AL,Neto,,,normal,RSSSF
+2005-0124,Coruripe,Chris,,,normal,RSSSF
+2005-0124,Coruripe,Elzon,,,normal,RSSSF
 2005-0125,Coruripe,Edson Di,,,normal,RSSSF
 2005-0125,Coruripe,Babau,,,normal,RSSSF
 2006-0002,Corinthians-AL,Edson,,,normal,RSSSF
@@ -580,28 +580,28 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0051,Penedense,Ygor,,,normal,RSSSF
 2006-0051,Penedense,Rogério,,,normal,RSSSF
 2006-0052,Ipanema-AL,Gerônimo,,,normal,RSSSF
-2006-0054,Murici,Betinho,,,normal,RSSSF
-2006-0054,Murici,Betinho,,,normal,RSSSF
-2006-0054,Murici,Emerson,,,normal,RSSSF
-2006-0054,Murici,Aldo,,,normal,RSSSF
-2006-0055,Corinthians-AL,Diego,,,normal,RSSSF
-2006-0055,Corinthians-AL,Leo Macaé,,,normal,RSSSF
-2006-0055,Bom Jesus-AL,Osmário,,,normal,RSSSF
-2006-0055,Bom Jesus-AL,Rodrigo,,,normal,RSSSF
-2006-0056,Penedense,Jacobina,,,normal,RSSSF
-2006-0056,Penedense,Rogério,,,normal,RSSSF
-2006-0056,CSE,Nego Pai,,,normal,RSSSF
-2006-0056,CSE,Nego Pai,,,normal,RSSSF
-2006-0056,CSE,Cláudio,,,normal,RSSSF
-2006-0056,CSE,Ivonaldo,,,normal,RSSSF
-2006-0057,ASA,Raphael,,,normal,RSSSF
-2006-0057,CRB,Bebeto,,,normal,RSSSF
-2006-0057,CRB,Ben-Hur,,,normal,RSSSF
-2006-0059,CSE,Cláudio,,,normal,RSSSF
-2006-0059,CRB,Whellinton,,,normal,RSSSF
+2006-0054,CSE,Cláudio,,,normal,RSSSF
+2006-0054,CRB,Whellinton,,,normal,RSSSF
+2006-0054,CRB,Ben-Hur,,,normal,RSSSF
+2006-0055,ASA,Denilson,,,normal,RSSSF
+2006-0055,CSA,Jessuí,,,normal,RSSSF
+2006-0056,Murici,Betinho,,,normal,RSSSF
+2006-0056,Murici,Betinho,,,normal,RSSSF
+2006-0056,Murici,Emerson,,,normal,RSSSF
+2006-0056,Murici,Aldo,,,normal,RSSSF
+2006-0057,Corinthians-AL,Diego,,,normal,RSSSF
+2006-0057,Corinthians-AL,Leo Macaé,,,normal,RSSSF
+2006-0057,Bom Jesus-AL,Osmário,,,normal,RSSSF
+2006-0057,Bom Jesus-AL,Rodrigo,,,normal,RSSSF
+2006-0058,Penedense,Jacobina,,,normal,RSSSF
+2006-0058,Penedense,Rogério,,,normal,RSSSF
+2006-0058,CSE,Nego Pai,,,normal,RSSSF
+2006-0058,CSE,Nego Pai,,,normal,RSSSF
+2006-0058,CSE,Cláudio,,,normal,RSSSF
+2006-0058,CSE,Ivonaldo,,,normal,RSSSF
+2006-0059,ASA,Raphael,,,normal,RSSSF
+2006-0059,CRB,Bebeto,,,normal,RSSSF
 2006-0059,CRB,Ben-Hur,,,normal,RSSSF
-2006-0060,ASA,Denilson,,,normal,RSSSF
-2006-0060,CSA,Jessuí,,,normal,RSSSF
 2006-0061,Corinthians-AL,Diego,,,normal,RSSSF
 2006-0061,ASA,Cascata,,,normal,RSSSF
 2006-0062,Ipanema-AL,Adilson Paulista,,,normal,RSSSF
@@ -609,41 +609,41 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0063,Coruripe,Luciano Rosa,,,normal,RSSSF
 2006-0063,Coruripe,Calmon,,,normal,RSSSF
 2006-0063,Coruripe,Edson Di,,,normal,RSSSF
-2006-0064,Coruripe,Luciano Rosa,,,normal,RSSSF
-2006-0064,Coruripe,Calmon,,,normal,RSSSF
-2006-0064,ASA,Denilson,,,normal,RSSSF
-2006-0065,CRB,Thiago,,,normal,RSSSF
-2006-0066,Bom Jesus-AL,Valmir,,,normal,RSSSF
-2006-0066,CSE,Cláudio,,,normal,RSSSF
-2006-0068,CSA,Alexsandro,,,normal,RSSSF
-2006-0068,CSA,Ribamar,,,normal,RSSSF
-2006-0069,CRB,Marquinhos,,,normal,RSSSF
-2006-0069,CRB,Marquinhos,,,normal,RSSSF
-2006-0070,CSE,Mário,,,normal,RSSSF
-2006-0070,CSE,Júnior Pernambucano,,,normal,RSSSF
-2006-0070,CSA,Djames,,,normal,RSSSF
-2006-0070,CSA,Djames,,,normal,RSSSF
+2006-0065,CRB,Marquinhos,,,normal,RSSSF
+2006-0065,CRB,Marquinhos,,,normal,RSSSF
+2006-0066,CSE,Mário,,,normal,RSSSF
+2006-0066,CSE,Júnior Pernambucano,,,normal,RSSSF
+2006-0066,CSA,Djames,,,normal,RSSSF
+2006-0066,CSA,Djames,,,normal,RSSSF
+2006-0066,CSA,Ribamar,,,normal,RSSSF
+2006-0067,Coruripe,Luciano Rosa,,,normal,RSSSF
+2006-0067,Coruripe,Calmon,,,normal,RSSSF
+2006-0067,ASA,Denilson,,,normal,RSSSF
+2006-0068,CRB,Thiago,,,normal,RSSSF
+2006-0069,Bom Jesus-AL,Valmir,,,normal,RSSSF
+2006-0069,CSE,Cláudio,,,normal,RSSSF
+2006-0070,CSA,Alexsandro,,,normal,RSSSF
 2006-0070,CSA,Ribamar,,,normal,RSSSF
 2006-0071,CRB,Adriano Gerlin,,,normal,RSSSF
 2006-0071,CRB,Marquinhos,,,normal,RSSSF
 2006-0071,Murici,Mimi,,,normal,RSSSF
 2006-0072,Corinthians-AL,Leo Macaé,,,normal,RSSSF
-2006-0074,Murici,Mimi,,,normal,RSSSF
-2006-0074,Murici,Aldo,,,normal,RSSSF
-2006-0074,ASA,Zezinho,,,normal,RSSSF
-2006-0075,Bom Jesus-AL,Osmário,,,normal,RSSSF
-2006-0075,Bom Jesus-AL,Valmir,,,normal,RSSSF
-2006-0075,Penedense,Edvaldo,,,normal,RSSSF
-2006-0075,Penedense,Rogério,,,normal,RSSSF
-2006-0075,Penedense,Ygor,,,normal,RSSSF
-2006-0076,Ipanema-AL,Adilson Paulista,,,normal,RSSSF
-2006-0076,Ipanema-AL,Fabrício,,,normal,RSSSF
-2006-0076,CSE,Erivélton,,,normal,RSSSF
-2006-0076,CSE,Batistinha,,,normal,RSSSF
-2006-0076,CSE,Zé Carlos,,,normal,RSSSF
-2006-0077,CSA,Arivélton,,,normal,RSSSF
-2006-0077,CSA,Bruno,,,normal,RSSSF
-2006-0079,ASA,Zezinho,,,normal,RSSSF
+2006-0073,Murici,Mimi,,,normal,RSSSF
+2006-0073,Murici,Aldo,,,normal,RSSSF
+2006-0073,ASA,Zezinho,,,normal,RSSSF
+2006-0074,CSA,Arivélton,,,normal,RSSSF
+2006-0074,CSA,Bruno,,,normal,RSSSF
+2006-0076,ASA,Zezinho,,,normal,RSSSF
+2006-0078,Bom Jesus-AL,Osmário,,,normal,RSSSF
+2006-0078,Bom Jesus-AL,Valmir,,,normal,RSSSF
+2006-0078,Penedense,Edvaldo,,,normal,RSSSF
+2006-0078,Penedense,Rogério,,,normal,RSSSF
+2006-0078,Penedense,Ygor,,,normal,RSSSF
+2006-0079,Ipanema-AL,Adilson Paulista,,,normal,RSSSF
+2006-0079,Ipanema-AL,Fabrício,,,normal,RSSSF
+2006-0079,CSE,Erivélton,,,normal,RSSSF
+2006-0079,CSE,Batistinha,,,normal,RSSSF
+2006-0079,CSE,Zé Carlos,,,normal,RSSSF
 2006-0080,CRB,Ben-Hur,,,normal,RSSSF
 2006-0080,CRB,Saulo,,,normal,RSSSF
 2006-0081,Corinthians-AL,Leo Macaé,,,normal,RSSSF
@@ -1013,9 +1013,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0045,Ipanema-AL,Fuscão,,,normal,RSSSF
 2007-0045,Ipanema-AL,Fuscão,,,normal,RSSSF
 2007-0045,Ipanema-AL,Eto´o,,,normal,RSSSF
-2007-0046,Corinthians-AL,Reinaldo Alagoano,,,normal,RSSSF
-2007-0046,Corinthians-AL,Reinaldo Alagoano,,,normal,RSSSF
-2007-0046,Corinthians-AL,Carlos Henrique,,,normal,RSSSF
+2007-0047,Corinthians-AL,Reinaldo Alagoano,,,normal,RSSSF
+2007-0047,Corinthians-AL,Reinaldo Alagoano,,,normal,RSSSF
+2007-0047,Corinthians-AL,Carlos Henrique,,,normal,RSSSF
 2007-0048,CSE,Altair,,,normal,RSSSF
 2007-0048,CSE,Carlos,,,normal,RSSSF
 2007-0048,ASA,Esquerdinha,,,normal,RSSSF
@@ -1082,7 +1082,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0068,Igaci,Betinho,,,normal,RSSSF
 2007-0068,CSE,Fabiano,,,normal,RSSSF
 2007-0068,CSE,Neto,,,normal,RSSSF
-2007-0069,Murici,Bel,,,normal,RSSSF
+2007-0070,Murici,Bel,,,normal,RSSSF
 2007-0071,Murici,Peixinho,,,normal,RSSSF
 2007-0071,Murici,Ciel,,,normal,RSSSF
 2007-0072,Coruripe,Mauro César,,,normal,RSSSF
@@ -1154,12 +1154,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0096,Coruripe,Leandro,,,normal,RSSSF
 2007-0098,Coruripe,Luciano Rosa,,,normal,RSSSF
 2007-0099,ASA,Rincón,,,normal,RSSSF
-2007-0100,Corinthians-AL,Léo Macaé,,,normal,RSSSF
-2007-0100,Corinthians-AL,Paulo Roberto,,,normal,RSSSF
-2007-0100,Corinthians-AL,Luiz Gustavo,,,normal,RSSSF
-2007-0100,Corinthians-AL,Tiago,,,normal,RSSSF
-2007-0100,Corinthians-AL,Edson,,,normal,RSSSF
-2007-0100,Murici,Peixinho,,,normal,RSSSF
+2007-0101,Corinthians-AL,Léo Macaé,,,normal,RSSSF
+2007-0101,Corinthians-AL,Paulo Roberto,,,normal,RSSSF
+2007-0101,Corinthians-AL,Luiz Gustavo,,,normal,RSSSF
+2007-0101,Corinthians-AL,Tiago,,,normal,RSSSF
+2007-0101,Corinthians-AL,Edson,,,normal,RSSSF
+2007-0101,Murici,Peixinho,,,normal,RSSSF
 2007-0102,CRB,Givaldo,,,normal,RSSSF
 2007-0102,Coruripe,Alexsandro,,,normal,RSSSF
 2007-0102,Coruripe,Calmon,,,normal,RSSSF
@@ -1185,18 +1185,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0108,ASA,Rincón,,,normal,RSSSF
 2007-0108,Murici,Peixinho,,,normal,RSSSF
 2007-0108,Murici,Rogério,,,normal,RSSSF
-2007-0109,Corinthians-AL,Tiago,,,normal,RSSSF
-2007-0109,Corinthians-AL,Reinaldo Alagoano,,,normal,RSSSF
-2007-0109,Corinthians-AL,Edson,,,normal,RSSSF
-2007-0109,Corinthians-AL,Edson,,,normal,RSSSF
-2007-0109,Penedense,Cal,,,normal,RSSSF
-2007-0110,Murici,Peixinho,,,normal,RSSSF
-2007-0111,Coruripe,Mauro César,,,normal,RSSSF
-2007-0111,Coruripe,Alexsandro,,,normal,RSSSF
-2007-0111,Coruripe,Babau,,,normal,RSSSF
-2007-0111,Coruripe,Val Araguaia,,,normal,RSSSF
-2007-0111,ASA,Nem,,,normal,RSSSF
-2007-0111,ASA,Rincón,,,normal,RSSSF
+2007-0109,Murici,Peixinho,,,normal,RSSSF
+2007-0110,Coruripe,Mauro César,,,normal,RSSSF
+2007-0110,Coruripe,Alexsandro,,,normal,RSSSF
+2007-0110,Coruripe,Babau,,,normal,RSSSF
+2007-0110,Coruripe,Val Araguaia,,,normal,RSSSF
+2007-0110,ASA,Nem,,,normal,RSSSF
+2007-0110,ASA,Rincón,,,normal,RSSSF
+2007-0111,Corinthians-AL,Tiago,,,normal,RSSSF
+2007-0111,Corinthians-AL,Reinaldo Alagoano,,,normal,RSSSF
+2007-0111,Corinthians-AL,Edson,,,normal,RSSSF
+2007-0111,Corinthians-AL,Edson,,,normal,RSSSF
+2007-0111,Penedense,Cal,,,normal,RSSSF
 2007-0112,Coruripe,Alexsandro,,,normal,RSSSF
 2007-0112,Coruripe,Luciano Rosa,,,normal,RSSSF
 2007-0113,Penedense,Carlos,,,normal,RSSSF
@@ -1495,25 +1495,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0011,Murici,Hailton,30,,normal,RSSSF
 2009-0011,Murici,Hailton,70,,normal,RSSSF
 2009-0011,ASA,Rodriguinho,9,,normal,RSSSF
-2009-0012,Coruripe,Barbosa,,,normal,RSSSF
-2009-0012,Coruripe,Jô,,,normal,RSSSF
-2009-0012,Capelense-AL,Jonny,,,normal,RSSSF
-2009-0013,Igaci,Rincón,,,normal,RSSSF
-2009-0013,CSE,Luciano Rosa,46,,normal,RSSSF
-2009-0013,CSE,Rogério,81,,normal,RSSSF
-2009-0014,ASA,Milton,23,,contra,RSSSF
-2009-0014,ASA,Marcelinho,67,,normal,RSSSF
+2009-0012,Igaci,Rincón,,,normal,RSSSF
+2009-0012,CSE,Luciano Rosa,46,,normal,RSSSF
+2009-0012,CSE,Rogério,81,,normal,RSSSF
+2009-0013,ASA,Milton,23,,contra,RSSSF
+2009-0013,ASA,Marcelinho,67,,normal,RSSSF
+2009-0014,Coruripe,Barbosa,,,normal,RSSSF
+2009-0014,Coruripe,Jô,,,normal,RSSSF
+2009-0014,Capelense-AL,Jonny,,,normal,RSSSF
 2009-0015,CSA,Augusto,63,,normal,RSSSF
 2009-0015,CSA,Neto,81,,penalti,RSSSF
 2009-0015,Ipanema-AL,Dinda,12,,normal,RSSSF
 2009-0015,Ipanema-AL,Neto,39,,normal,RSSSF
-2009-0016,Ipanema-AL,Sóstenes,,,normal,RSSSF
-2009-0016,Ipanema-AL,Nenê,,,normal,RSSSF
-2009-0016,Ipanema-AL,Dinda,,,normal,RSSSF
-2009-0017,Capelense-AL,Zé Carlos,58,,normal,RSSSF
-2009-0017,Corinthians-AL,Alexandre Goulart,44,,normal,RSSSF
-2009-0018,CRB,Calmon,5,,normal,RSSSF
-2009-0018,Igaci,Rincón ?p,,,normal,RSSSF
+2009-0016,CRB,Calmon,5,,normal,RSSSF
+2009-0016,Igaci,Rincón ?p,,,normal,RSSSF
+2009-0017,Ipanema-AL,Sóstenes,,,normal,RSSSF
+2009-0017,Ipanema-AL,Nenê,,,normal,RSSSF
+2009-0017,Ipanema-AL,Dinda,,,normal,RSSSF
+2009-0018,Capelense-AL,Zé Carlos,58,,normal,RSSSF
+2009-0018,Corinthians-AL,Alexandre Goulart,44,,normal,RSSSF
 2009-0019,CSE,Rogério,62,,penalti,RSSSF
 2009-0019,Murici,Neguinho,45,1,normal,RSSSF
 2009-0021,CRB,Oliveira,90,2,falta,RSSSF
@@ -2013,12 +2013,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0021,Penedense,Rony,34,,normal,RSSSF
 2014-0022,Santa Rita,Daday,45,,normal,RSSSF
 2014-0022,Santa Rita,Marcos Antônio,84,,normal,RSSSF
-2014-0023,Penedense,Rony,42,,penalti,RSSSF
-2014-0024,ASA,Lima,7,,normal,RSSSF
-2014-0024,ASA,Lima,17,,normal,RSSSF
-2014-0024,ASA,Lima,62,,normal,RSSSF
-2014-0024,CSE,David,29,,normal,RSSSF
-2014-0024,CSE,Paulo Victor,37,,normal,RSSSF
+2014-0023,ASA,Lima,7,,normal,RSSSF
+2014-0023,ASA,Lima,17,,normal,RSSSF
+2014-0023,ASA,Lima,62,,normal,RSSSF
+2014-0023,CSE,David,29,,normal,RSSSF
+2014-0023,CSE,Paulo Victor,37,,normal,RSSSF
+2014-0024,Penedense,Rony,42,,penalti,RSSSF
 2014-0025,Coruripe,Etinho,1,,normal,RSSSF
 2014-0025,Coruripe,Jota,10,,normal,RSSSF
 2014-0025,Coruripe,Roni,33,,normal,RSSSF

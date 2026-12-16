@@ -387,7 +387,7 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
             else:
                 log.append(f"{ano}: placar diferente no ogol — {nome(p.mandante)} x {nome(p.visitante)} ({p.data}): "
                            f"RSSSF {p.gm}-{p.gv}, ogol {alt[0]}-{alt[1]}; fica o da RSSSF")
-        elif p.gm is None and alt[0] is not None:
+        elif p.gm is None and alt[0] is not None and p.especial not in ("wo-m", "wo-v"):   # W.O. sem gols (D-15, D-59)
             p.gm, p.gv = alt
     if datas_trocadas:
         log.append(f"{ano}: data com dia e mês trocados na RSSSF em {len(datas_trocadas)} jogos (ex.: {nome(datas_trocadas[0].mandante)} x "

@@ -1,0 +1,1292 @@
+{
+ "jogos_registrados": "160",
+ "jogos_com_resultado": "160",
+ "gols": "375",
+ "completude": "55.38",
+ "campeao": "Santa Cruz",
+ "artilheiro": "Dadinho (Santa Cruz) 19 gols",
+ "observacoes": "Campeonato dividido em 3 turnos. Cada turno é decidido entre o vencedor das 2 fases. Os vencedores dos turnos decidem o campeonato em uma fase final. Paralelamente ao grupo principal, há a disputa do grupo B, o vencedor do 1o turno do grupo B, passa ao grupo A no 2o turno, idem para o 2o turno e o vencedor do grupo B do 3o turno, classifica-se para o grupo A do 3o turno.",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-08",
+   "mandante": "Atlético",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-08",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-08",
+   "mandante": "Paulistano",
+   "placar": "2-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-11",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-11",
+   "mandante": "Paulistano",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-11",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-15",
+   "mandante": "Central",
+   "placar": "1-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-15",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-15",
+   "mandante": "Paulistano",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-18",
+   "mandante": "América",
+   "placar": "0-4",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-18",
+   "mandante": "Central",
+   "placar": "1-2",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-19",
+   "mandante": "Sport",
+   "placar": "5-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-21",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-22",
+   "mandante": "Atlético",
+   "placar": "5-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-22",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-25",
+   "mandante": "Náutico",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-25",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-26",
+   "mandante": "América",
+   "placar": "1-2",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-28",
+   "mandante": "Atlético",
+   "placar": "2-3",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-29",
+   "mandante": "Central",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1987-03-29",
+   "mandante": "Sport",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": "[Santa Cruz campeão da 1a fase do 1o turno]"
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-01",
+   "mandante": "Náutico",
+   "placar": "0-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-01",
+   "mandante": "América",
+   "placar": "0-5",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-02",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-04",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-05",
+   "mandante": "Sport",
+   "placar": "2-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-05",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-08",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-08",
+   "mandante": "Náutico",
+   "placar": "4-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-09",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-11",
+   "mandante": "América",
+   "placar": "0-3",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-12",
+   "mandante": "Central",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-12",
+   "mandante": "Sport",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-15",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-15",
+   "mandante": "Paulistano",
+   "placar": "0-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-15",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-18",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-19",
+   "mandante": "Paulistano",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-19",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-22",
+   "mandante": "Central",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-22",
+   "mandante": "Paulistano",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1987-04-23",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": "[Santa Cruz campeão da 2a fase do 1o turno e do 1o turno]"
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-03-08",
+   "mandante": "Íbis",
+   "placar": "0-3",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-03-08",
+   "mandante": "Sete de Setembro",
+   "placar": "0-1",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-03-11",
+   "mandante": "Íbis",
+   "placar": "0-2",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-03-15",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-03-15",
+   "mandante": "Sete de Setembro",
+   "placar": "1-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-03-22",
+   "mandante": "Sete de Setembro",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-04-01",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-04-01",
+   "mandante": "Santo Amaro",
+   "placar": "0-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-04-05",
+   "mandante": "Santo Amaro",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-04-05",
+   "mandante": "Íbis",
+   "placar": "1-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-04-08",
+   "mandante": "Santo Amaro",
+   "placar": "5-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Grupo B",
+   "data": "1987-04-12",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-04-26",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-04-26",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-04-26",
+   "mandante": "Santo Amaro",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-04-29",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-04-29",
+   "mandante": "Paulistano",
+   "placar": "2-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-04-29",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-03",
+   "mandante": "Central",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-03",
+   "mandante": "Sport",
+   "placar": "1-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-03",
+   "mandante": "Paulistano",
+   "placar": "1-1",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-06",
+   "mandante": "Paulistano",
+   "placar": "1-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-06",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-07",
+   "mandante": "Central",
+   "placar": "1-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-10",
+   "mandante": "Náutico",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-10",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-10",
+   "mandante": "Paulistano",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-13",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-13",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-13",
+   "mandante": "Santo Amaro",
+   "placar": "1-5",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-16",
+   "mandante": "Náutico",
+   "placar": "2-3",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-17",
+   "mandante": "Santa Cruz",
+   "placar": "2-3",
+   "visitante": "Sport",
+   "nota": "[Sport campeão da 1a fase do 2o turno]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1987-05-17",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-20",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-20",
+   "mandante": "Paulistano",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-20",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-23",
+   "mandante": "Santo Amaro",
+   "placar": "2-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-23",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-24",
+   "mandante": "Náutico",
+   "placar": "1-4",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-27",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-27",
+   "mandante": "Santo Amaro",
+   "placar": "0-3",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-28",
+   "mandante": "Central",
+   "placar": "2-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-30",
+   "mandante": "Santo Amaro",
+   "placar": "3-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-31",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-05-31",
+   "mandante": "Central",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-06-03",
+   "mandante": "Sport",
+   "placar": "6-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-06-03",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-06-03",
+   "mandante": "Central",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-06-06",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-06-07",
+   "mandante": "Central",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-06-07",
+   "mandante": "Sport",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "nota": "[Sport campeão da 2a fase do 2o turno e do 2o turno]"
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-06-10",
+   "mandante": "Náutico",
+   "placar": "4-4",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-06-10",
+   "mandante": "Santo Amaro",
+   "placar": "0-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1987-06-10",
+   "mandante": "Sport",
+   "placar": "2-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-04-26",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-05-01",
+   "mandante": "Sete de Setembro",
+   "placar": "1-1",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-05-10",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-05-10",
+   "mandante": "Sete de Setembro",
+   "placar": "2-3",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-05-16",
+   "mandante": "América",
+   "placar": "6-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-05-17",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-05-23",
+   "mandante": "Ferroviário",
+   "placar": "0-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-05-24",
+   "mandante": "Íbis",
+   "placar": "0-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-05-30",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-05-31",
+   "mandante": "Íbis",
+   "placar": "1-4",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-06-07",
+   "mandante": "Íbis",
+   "placar": "1-3",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Grupo B",
+   "data": "1987-06-07",
+   "mandante": "Sete de Setembro",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-14",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-14",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-14",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-17",
+   "mandante": "Sport",
+   "placar": "2-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-17",
+   "mandante": "Santa Cruz",
+   "placar": "5-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-21",
+   "mandante": "Central",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-21",
+   "mandante": "Santa Cruz",
+   "placar": "1-3",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-21",
+   "mandante": "Paulistano",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-24",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-27",
+   "mandante": "Sport",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-06-27",
+   "mandante": "Central",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-07-01",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-07-01",
+   "mandante": "Central",
+   "placar": "WO-0",
+   "visitante": "América",
+   "nota": "[O América entrou em campo com 8 jogadores irregulares. O jogo nem foi iniciado.]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-07-05",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "Sport",
+   "nota": "[Náutico campeão da 1a fase do 3o turno]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1987-07-05",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-07-08",
+   "mandante": "América",
+   "placar": "0-8",
+   "visitante": "Náutico",
+   "nota": "[América jogou ocm 10 jogadores.]"
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-07-08",
+   "mandante": "Paulistano",
+   "placar": "0-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-07-12",
+   "mandante": "Náutico",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-07-12",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-07-22",
+   "mandante": "Sport",
+   "placar": "3-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-07-22",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-07-26",
+   "mandante": "Náutico",
+   "placar": "0-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-07-26",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-07-29",
+   "mandante": "Sport",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-07-29",
+   "mandante": "Central",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-08-02",
+   "mandante": "América",
+   "placar": "0-7",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-08-02",
+   "mandante": "Paulistano",
+   "placar": "0-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-08-05",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-08-06",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 2ª Fase",
+   "data": "1987-08-06",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-06-14",
+   "mandante": "Ferroviário",
+   "placar": "3-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-06-14",
+   "mandante": "Santo Amaro",
+   "placar": "1-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-06-21",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-06-21",
+   "mandante": "Íbis",
+   "placar": "0-5",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-06-25",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-06-27",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-06-27",
+   "mandante": "Sete de Setembro",
+   "placar": "4-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-01",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-05",
+   "mandante": "Íbis",
+   "placar": "1-4",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-05",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-08",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-12",
+   "mandante": "Santo Amaro",
+   "placar": "5-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-12",
+   "mandante": "Sete de Setembro",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-19",
+   "mandante": "Sete de Setembro",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-22",
+   "mandante": "Íbis",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-26",
+   "mandante": "Santo Amaro",
+   "placar": "2-3",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-29",
+   "mandante": "Santo Amaro",
+   "placar": "1-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-07-29",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-08-02",
+   "mandante": "Santo Amaro",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Grupo B",
+   "data": "1987-08-05",
+   "mandante": "Íbis",
+   "placar": "0-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Final",
+   "data": "1987-08-12",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": "[Santa Cruz campeão do 3o turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1987-08-16",
+   "mandante": "Sport",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": "[Santa Cruz campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7D59BEA850E863CDDC26A729DF4EB49C&lang=pt-br"
+}

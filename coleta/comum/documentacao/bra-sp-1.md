@@ -5,8 +5,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 135, de 1902 a 2026.
-- **Jogos:** 21849; **gols:** 64382; **gols com autor:** 6405 (10%); **cartões:** 0.
-- **Clubes:** 112; **artilheiros:** 135 temporadas com artilheiro (160 linhas, com empates).
+- **Jogos:** 21849; **gols:** 64382; **gols com autor:** 6430 (10%); **cartões:** 0.
+- **Clubes:** 112; **artilheiros:** 135 temporadas com artilheiro (161 linhas, com empates).
 - **Classificação final:** 135 temporadas; **rodada a rodada:** 22 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2801 linhas.
 - **No banco (`db/futebol.db`):** sim (135 edições, 21849 jogos).
@@ -45,7 +45,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 2898 | 100% | 9% | 19% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1621 | 100% | 73% | 97% | 0% | 0% | 0% | 31% | 0.0 |
 | 2010s | 1594 | 100% | 100% | 93% | 1% | 1% | 6% | 95% | 0.0 |
-| 2020s | 696 | 100% | 100% | 76% | 0% | 0% | 0% | 54% | 0.0 |
+| 2020s | 696 | 100% | 100% | 76% | 0% | 0% | 0% | 55% | 0.0 |
 
 **Fonte de cada jogo:** RSSSF Brasil: 21641; ogol: 191; Futebol Nacional: 17.
 

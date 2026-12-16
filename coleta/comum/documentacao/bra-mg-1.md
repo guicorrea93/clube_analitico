@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 11519; **gols:** 31077; **gols com autor:** 24324 (78%); **cartões:** 0.
+- **Jogos:** 11518; **gols:** 31074; **gols com autor:** 24324 (78%); **cartões:** 0.
 - **Clubes:** 96; **artilheiros:** 111 temporadas com artilheiro (122 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 49 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 4045 linhas.
-- **No banco (`db/futebol.db`):** sim (113 edições, 11516 jogos).
+- **No banco (`db/futebol.db`):** sim (113 edições, 11519 jogos).
 - **Observação da competição:** 1ª divisão de Minas Gerais, de 1915 a 2026 (até os anos 1940 com os clubes de Belo Horizonte e arredores). Em 1932 houve duas ligas, e a FMF reconhece os dois títulos: cada torneio é uma edição ("1932 LMDT" e "1932 AMEG"). 1956 teve título dividido (Atlético e Cruzeiro).
 
 ## 2. Fontes e regras
@@ -35,7 +35,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|
 | 1910s | 85 | 100% | 0% | 0% | 0% | 0% | 0% | 61% | 0.0 |
 | 1920s | 377 | 100% | 2% | 0% | 0% | 0% | 0% | 62% | 0.0 |
-| 1930s | 427 | 100% | 0% | 10% | 0% | 0% | 0% | 83% | 0.0 |
+| 1930s | 426 | 100% | 0% | 10% | 0% | 0% | 0% | 83% | 0.0 |
 | 1940s | 474 | 100% | 0% | 0% | 0% | 0% | 0% | 94% | 0.0 |
 | 1950s | 1026 | 100% | 0% | 5% | 0% | 0% | 0% | 96% | 0.0 |
 | 1960s | 1594 | 100% | 0% | 25% | 0% | 0% | 0% | 97% | 0.0 |
@@ -46,7 +46,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 736 | 100% | 100% | 90% | 0% | 0% | 0% | 96% | 0.0 |
 | 2020s | 443 | 100% | 100% | 88% | 0% | 0% | 0% | 98% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 11501; ogol: 18.
+**Fonte de cada jogo:** RSSSF Brasil: 11501; ogol: 17.
 
 ## 5. Formato ao longo do tempo
 
@@ -255,6 +255,10 @@ Registradas nos módulos de `coleta/bra-mg-1/`; cada uma também aparece no rela
 - **1936 · Villa Nova:** abandonou a liga em 28/10/1936, antes do 3º turno; todos os jogos dele foram cancelados e não contam (RSSSF: a tabela final o traz com 0 jogos)
 - **1931 · América:** abandonou o campeonato (desacordo com a federação); todos os jogos dele foram anulados e a tabela final o traz sem jogos (RSSSF)
 - **1931 · Sete de Setembro:** abandonou o campeonato (desacordo com a federação); todos os jogos dele foram anulados e a tabela final o traz sem jogos (RSSSF)
+
+### Jogos do ogol ignorados (`importar.OGOL_IGNORAR`)
+
+- **7886386:** 1937: Retiro 1-2 Atlético-MG (02/01/1938): a RSSSF e o Futebol Nacional dão Atlético 1-1 Retiro nesse dia, e a tabela publicada fecha com 10 jogos do Retiro (BRAMG1-001)
 
 ### Fases da página renomeadas (por temporada) (`rsssf_mg1.FASE_ANO`)
 

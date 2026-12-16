@@ -1,0 +1,762 @@
+{
+ "jogos_registrados": "83",
+ "jogos_com_resultado": "83",
+ "gols": "233",
+ "completude": "54.60",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-07",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Malutrom",
+   "code": "B454B122C03BE4B90478CE21B9621DF2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-07",
+   "mandante": "Francisco Beltrão",
+   "placar": "4-1",
+   "visitante": "Iraty",
+   "code": "147EF41967AEC6E871F3BAF02C9367AE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-07",
+   "mandante": "Ponta Grossa",
+   "placar": "0-0",
+   "visitante": "Batel",
+   "code": "D1F1D921600A02F8BEEC7F490A57F8A9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-07",
+   "mandante": "Apucarana",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "73141F152A202C99F74D3C26E34EC328",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-10",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Matsubara",
+   "code": "C03FCF5B80E581AEDE1F99842000CA25",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-13",
+   "mandante": "Paraná",
+   "placar": "4-2",
+   "visitante": "Apucarana",
+   "code": "499F237F3380C278AAEBA913C4484A9B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Iraty",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "90D68FD26DDC1FBCA6292D80C429F218",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Ponta Grossa",
+   "code": "079B13E5AE3EDC5EE735E52539F902F8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Francisco Beltrão",
+   "code": "393CFC6AD0BC3E59B6BEDB25ACF1F89E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-17",
+   "mandante": "Batel",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "58803904A7F360729CC203567B70D2C1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-17",
+   "mandante": "Malutrom",
+   "placar": "1-3",
+   "visitante": "Coritiba",
+   "code": "3A3976479F735205156593CE622D879F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Apucarana",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "44FD1AA28257EA0C8F3170E613E465B7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "FDF376462FD83D89D8F4E71C9AD941A7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Ponta Grossa",
+   "placar": "0-0",
+   "visitante": "Paraná",
+   "code": "EF81C374EFB56DEDB4D13FD3D456B477",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Malutrom",
+   "placar": "2-0",
+   "visitante": "Batel",
+   "code": "B9CCA4B0D395E17BFF0A065B9E74918F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-24",
+   "mandante": "Rio Branco",
+   "placar": "1-3",
+   "visitante": "Paraná",
+   "code": "D5303FEF30DB0AC338117D0F58BFB8FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Batel",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "1619B813F3B1BFC2C9EDC975D67F823E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Francisco Beltrão",
+   "placar": "4-2",
+   "visitante": "Apucarana",
+   "code": "F1DD8E6CD36658BD5D129CC1A9C1B02E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Iraty",
+   "placar": "2-3",
+   "visitante": "Malutrom",
+   "code": "8C5F689686027975195B709004CDAC58",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Rio Branco",
+   "placar": "3-2",
+   "visitante": "Ponta Grossa",
+   "code": "252BC2DBED74B0B448347A54F0815F33",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-03",
+   "mandante": "Apucarana",
+   "placar": "2-1",
+   "visitante": "Batel",
+   "code": "BBCB37C701F605AA04A3CC2E28623FAB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-03",
+   "mandante": "Matsubara",
+   "placar": "1-5",
+   "visitante": "Malutrom",
+   "code": "CB248C973283F36A367836AF5FCBCB92",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-03",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "4C88397FBD4A17222CFD1C7C31D29066",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-04",
+   "mandante": "Ponta Grossa",
+   "placar": "1-2",
+   "visitante": "Francisco Beltrão",
+   "code": "DD8ED5E4574784F377E1F542BF7996B3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-07",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Francisco Beltrão",
+   "code": "10EC5051CC49230235CD0FA4D0428AF1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-10",
+   "mandante": "Malutrom",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "817B485C72DE0388EAA8BF5ACA1BDB1F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Apucarana",
+   "placar": "0-1",
+   "visitante": "Ponta Grossa",
+   "code": "2D994B0431ABC765F7449FCDA912DB9C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Batel",
+   "placar": "1-0",
+   "visitante": "Iraty",
+   "code": "05941DD5477CA061320230824F28D000",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "7EF152A7EB43FB3C5EC7800A8913D068",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Rio Branco",
+   "placar": "2-2",
+   "visitante": "Francisco Beltrão",
+   "code": "5A5C2BA0B3FED9876BF004EB5844FE2D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "C13476EE2C088118ED251D9F9D741DDE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-15",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Iraty",
+   "code": "0D56777278F5DF50FF9C0455D4CF8F57",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-17",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Apucarana",
+   "code": "D2804642149A9F00996A53EBB28AD687",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "Francisco Beltrão",
+   "placar": "3-2",
+   "visitante": "Malutrom",
+   "code": "034BF693FB3534A1A6618488978AA4D0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "Iraty",
+   "placar": "1-1",
+   "visitante": "Ponta Grossa",
+   "code": "DF5D6DA8A022C3FFBD2B9DA7EAB969D9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "5C8D5203E14E212752795D92CCEF68C8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Batel",
+   "code": "DC0D19C4D010055CBFB51E9BB2C3C3E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-21",
+   "mandante": "União Bandeirante",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "59BF5FFC53F05342A4C51CAEC6970595",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "Apucarana",
+   "placar": "1-3",
+   "visitante": "Coritiba",
+   "code": "DA2C8DA4D43938E4EE89C3675F308360",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "Rio Branco",
+   "placar": "1-2",
+   "visitante": "Malutrom",
+   "code": "F810DF8FCBB0C2D910DEBB8EEA6D509D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "Iraty",
+   "placar": "3-1",
+   "visitante": "Matsubara",
+   "code": "3A56F3C00D5FE93207CF6EAFB59AD8C2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "Ponta Grossa",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "0C90D84EBE7D9C7B9E54F5A20A10324A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-28",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "União Bandeirante",
+   "code": "FAA5C36DB5DE4AE7A50BB21C6186166A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-28",
+   "mandante": "Paraná",
+   "placar": "3-0",
+   "visitante": "Matsubara",
+   "code": "132592935AB09DFB64103DA83D846500",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-01",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Ponta Grossa",
+   "code": "14D40A8C1E7127FE8FBCC536431F6AEF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-01",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Francisco Beltrão",
+   "code": "2859CFB16ED2104A90B5FA068FC5C80B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-02",
+   "mandante": "Batel",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "4FC9B56A9BDACBA67563DD35AE577EE1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-02",
+   "mandante": "Malutrom",
+   "placar": "1-1",
+   "visitante": "Apucarana",
+   "code": "F648CCC1943D47252C67F7EBE2F3C189",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-02",
+   "mandante": "União Bandeirante",
+   "placar": "3-1",
+   "visitante": "Iraty",
+   "code": "361D083A93CF1424D45AB9E6DAC1BE29",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-02",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Paraná",
+   "code": "2991AB18D60D16CF71DF2C7B8DD1CBEB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-05",
+   "mandante": "Iraty",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "1D433BCF4D68563C99E4F25856D263DC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-08",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Ponta Grossa",
+   "code": "4FB3E823D31B641A9A8A53A7F9424011",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-08",
+   "mandante": "Malutrom",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "180D6448D82A4FD986F963D4DA807F4B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "Apucarana",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "A99A176F8F3BCC7B91A8EA91E6A91F32",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "Batel",
+   "placar": "3-2",
+   "visitante": "Matsubara",
+   "code": "A5A406A7D664831C92ECC996E6E6B73D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "Paraná",
+   "placar": "6-2",
+   "visitante": "Coritiba",
+   "code": "BC24497C2B49B97F9041D5E2DC117E15",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-11",
+   "mandante": "Paraná",
+   "placar": "4-0",
+   "visitante": "Batel",
+   "code": "AC84D6AE0CE61141F8ABF17D12BF8CBF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Coritiba",
+   "placar": "4-1",
+   "visitante": "Iraty",
+   "code": "AE321C6300E474CEDF385402C882E322",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Francisco Beltrão",
+   "placar": "2-3",
+   "visitante": "Atlético",
+   "code": "1DA7408A43083241E002E38D1FDE349C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Paraná",
+   "placar": "3-0",
+   "visitante": "Francisco Beltrão",
+   "code": "B4DFF6DB99DBC2D2232CA4A1CDBBED65",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Ponta Grossa",
+   "placar": "2-2",
+   "visitante": "Malutrom",
+   "code": "095B33808E77EA28461A170594E4E296",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "80CA88B6D1DB29A8FF712320EACFA3E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "37CEC5DFC98CB7BDB8EF040B1AAB7BD7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Iraty",
+   "placar": "0-2",
+   "visitante": "Apucarana",
+   "code": "F856EEAB7F30B65FEA3FEB14317F39A8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "180483A8C8FE9ECD83B35F898EE4C0E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Matsubara",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "1C75F1D0C036CE0B3EF46B754C7BCB65",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Francisco Beltrão",
+   "placar": "1-2",
+   "visitante": "Malutrom",
+   "code": "6F9583A863B87757E0C41C2A9B26784E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Ponta Grossa",
+   "placar": "1-4",
+   "visitante": "Atlético",
+   "code": "C99087FA53BD543C7C9688AFE4F4F15D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "001F6B7804BEE063162513DBAD2161B1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-30",
+   "mandante": "União Bandeirante",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "FAD3DF7DD041B26D4188AB61DA511E25",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-02",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "48EB6A35334D83C06AD7FF41623DA9D7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Malutrom",
+   "placar": "1-1",
+   "visitante": "Francisco Beltrão",
+   "code": "AD50AF6CFE43804EB05BA8E881E858C2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "ABB92163C634BE28F2DFD2F16DFC35C0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Ponta Grossa",
+   "code": "8F5305536FA81C11B347F24BC814571B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Malutrom",
+   "placar": "1-1",
+   "visitante": "Francisco Beltrão",
+   "code": "85F235BBFFF08E2521B7F4E6EEAC9E23",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Paraná",
+   "placar": "3-0",
+   "visitante": "Rio Branco",
+   "code": "1397FD877C04B4C4FEAC21889CB0529E",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1999-06-13",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "1AC1ECA48E5590A999F921EEDDE823F2",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1999-06-13",
+   "mandante": "Malutrom",
+   "placar": "0-3",
+   "visitante": "Paraná",
+   "code": "DB57315E1E19BD65E38508E1A040E1A4",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1999-06-19",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Malutrom",
+   "code": "790038797717ED8651811BFF5BFF35A1",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1999-06-20",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "0C6288A3D77F9BA1B9C5B42AF34BC18A",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1999-06-27",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Paraná",
+   "code": "322D7F6A3A5A3C753B9E936C3C51CB95",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1999-07-07",
+   "mandante": "Paraná",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "18775DDEBFC8BEB5895DE02CDDFD937E",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1999-07-09",
+   "mandante": "Paraná",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "DC183FBD4302E2ED7B91DBE65B919269",
+   "nota": "[O Coritiba sagrou-se campeao Paranaense.]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7BDDB5A82D9CC88C7C9D7475B519BC40&lang=pt-br",
+ "temporada_fn": "1999",
+ "campeao_fn": "Coritiba",
+ "vice_fn": "Paraná",
+ "campeao": "Coritiba"
+}

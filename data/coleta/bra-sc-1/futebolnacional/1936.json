@@ -1,0 +1,76 @@
+{
+ "jogos_registrados": "8",
+ "jogos_com_resultado": "7",
+ "gols": "39",
+ "completude": "51.27",
+ "campeao": null,
+ "artilheiro": null,
+ "observacoes": "Nos anos de 1924, 25, 26, 34, 35 e 36 o Campeonato Citadino de Florianópolis foi também homologado Campeonato Estadual pela FCF. Pesquisa: Lisando Pavan Fontes: Jornal Diário da Tarde, de Florianópolis, 10 de setembro de 1941, coluna \"Um pouco de estatística\"; Livro \"85 Anos de Bola, Memória do Futebol Catarinense\" de Maury Dal Grande Borges.",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1936-07-05",
+   "mandante": "Figueirense",
+   "placar": "6-2",
+   "visitante": "Athletico Catharinense",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1936 | Campeonato de Florianópolis 1936]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1936-07-26",
+   "mandante": "Figueirense",
+   "placar": "6-1",
+   "visitante": "Avahy",
+   "nota": "[Chocolate (4), Paraná, Antenor | Magrinho] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1936 | Campeonato de Florianópolis 1936]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1936-10-25",
+   "mandante": "Avahy",
+   "placar": "2-4",
+   "visitante": "Figueirense",
+   "nota": "[Calico (2) | Ivo, Medeiros, Pacheco, Chocolate] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1936 | Campeonato de Florianópolis 1936]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "4-2",
+   "visitante": "Íris",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1936 | Campeonato de Florianópolis 1936]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "5-1",
+   "visitante": "Tamandaré",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1936 | Campeonato de Florianópolis 1936]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "3-3",
+   "visitante": "Íris",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1936 | Campeonato de Florianópolis 1936]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "-",
+   "visitante": "Athletico Catharinense",
+   "nota": "[Dúvida] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1936 | Campeonato de Florianópolis 1936]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "WO-0",
+   "visitante": "Tamandaré",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1936 | Campeonato de Florianópolis 1936]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3CDC08789F293F07AC73CA6DEA5113A9&lang=pt-br"
+}

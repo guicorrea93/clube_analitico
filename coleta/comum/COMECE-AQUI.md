@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 15/12/2026 (parecer da revisão de 11/12, itens 1 a 4, e aviso 10 do agente 1; seção 3, item 1).
+Última atualização: 16/12/2026 (parecer da revisão de 11/12, os outros ids abertos; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -159,10 +159,17 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    **Parecer da revisão de 11/12 (`docs/revisao/reconferencia-2026-12-10.md`):** em 15/12, itens 1 a 4 feitos (código
    comum: volta apagada, ordem dos eliminados, título dividido, cancelados; vices sem fonte; 14 de Julho e Guaranis; os
    altos), junto com o aviso 10 do agente 1 (Brasília, W.O. da Série D 2014) e os pênaltis da Série C 1994. Registro
-   "Parecer de 11/12 (itens 1 a 4) e aviso 10" no fim de `pedidos.md`. **Falta:** os outros ids abertos do parecer (lista
-   no item 8 desse registro), o RC5-100 (114 linhas de clube com 2 jogos no mesmo dia, lista em `revisao/RC5/T3/`), o
-   RC5-091 (Espírito Santo FC: cidade Anchieta) e a D-67 (completar RJ, RS, PR e MG pelo Futebol Nacional, critério da
-   D-60). Depois, o Potiguar (`bra-rn-1`, 15º do RNF), só com o ok do Guilherme, com pesquisa e escopo antes.
+   "Parecer de 11/12 (itens 1 a 4) e aviso 10" no fim de `pedidos.md`. Em 16/12, os outros ids abertos (RJ, RS, MG, PR,
+   CE, BA, PE, AL, SC, GO, MT, SP, A2), o RC5-091 e o RC5-021 (registro "Parecer de 11/12 (outros ids abertos)" no fim
+   de `pedidos.md`). Peças novas do código comum: `futebol_nacional.datas_que_faltam` (data do Futebol Nacional para o
+   jogo sem data, pelos clubes e pelo placar, depois do `datas_corrigidas.csv`; chamada nos importadores de RJ, RS, PR,
+   BA, GO e SC), `observacao.separar_notas` e `observacao.penaltis_nomeados` (Paulista e A2) e a coluna
+   `nao_houve_jogo` do `placares_corrigidos.csv` (W.O. de verdade, D-59 A). Ficam abertos, com o motivo no registro:
+   BRARJ1-009, BRAMG1-003, BRPA1-008, BRAM1-005 (D-13), SP-003, SP-018, SP-021, A2-024. **Falta:** o RC5-100 (114
+   linhas de clube com 2 jogos no mesmo dia, lista em `revisao/RC5/T3/`), a D-67 (completar RJ, RS, PR e MG pelo Futebol
+   Nacional, critério da D-60), o CL4-022 (178 clubes sem cidade e as separações) e o RC5-009 (dois Operários no
+   Paranaense de 1961-1962). Depois, o Potiguar (`bra-rn-1`, 15º do RNF), só com o ok do Guilherme, com pesquisa e
+   escopo antes.
    **Atenção:** o pacote da Série C tira o acesso e o rebaixamento das Séries B e D do banco (`pacote.serie_b_por_ano`).
    Reimporte a Série C só com o banco completo, ou ela perde os "rebaixado" (aconteceu no commit 1d570c32).
    **Escopo do Amazonense, aprovado pelo Guilherme em 02/12:**

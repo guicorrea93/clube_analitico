@@ -1391,6 +1391,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # (nos anos do Futebol Nacional, não: as datas corrigidas desses anos vieram do próprio Futebol Nacional; SC 1989)
     if not fn:
         datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+        # o que ainda ficou sem data (1972, 1973 e 1978: nenhuma data na página nem no ogol): a data do Futebol Nacional,
+        # pelos clubes e pelo placar (RC5-016)
+        futebol_nacional.datas_que_faltam(PASTA_DADOS, str(ano), partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
     partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]), entre_fases=True)

@@ -1,0 +1,1923 @@
+{
+ "jogos_registrados": "212",
+ "jogos_com_resultado": "211",
+ "gols": "556",
+ "completude": "58.04",
+ "artilheiro": "Sicupira (Atlético) 20 gols",
+ "observacoes": "Atlético campeão e Coritiba vice-campeão. 1ª Fase: 14 clubes divididos em 2 grupos, classificando para a Fase Final os 3 primeiros de cada um.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1970-01-31",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Paranavaí",
+   "code": "24A9C55C974EED3C1379B6D1EF12CF66",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-01",
+   "mandante": "Atlético",
+   "placar": "0-2",
+   "visitante": "União Bandeirante",
+   "code": "03BD1736FCF75580B12523C7222376EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-01",
+   "mandante": "Jandaia",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "984BB286D841E4856A4661F8E8146487",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-01",
+   "mandante": "CAFE",
+   "placar": "4-2",
+   "visitante": "Água Verde",
+   "code": "876CFE3E061F034DF67CCF6BEAF2C1D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-01",
+   "mandante": "Seleto",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "D13D54C093B2823FD3B472013130B100",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-01",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Apucarana FC",
+   "code": "52EBEDD691C76CC0F1B0D6DD34D73CE7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-01",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "34BE4BE9B1B25D85A0E014B2FAE2F7E8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-07",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Grêmio Oeste",
+   "code": "146ECB64C5288CCAE62E61EC009D27AB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-08",
+   "mandante": "Água Verde",
+   "placar": "1-2",
+   "visitante": "Jandaia",
+   "code": "09C7CABE8F0F93DCCE463408D3C143F6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-08",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "AF7B55FE39E607C401B19D1C1246B7EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-08",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "9DE56B60DDEE5581F75A964313DB21A3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-08",
+   "mandante": "Apucarana FC",
+   "placar": "1-0",
+   "visitante": "Seleto",
+   "code": "C365DE837AAC56B889CF190A26F1631F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-08",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "AD8B6AC7B9765A010B9B7FFB02012504",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-08",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "3-0",
+   "visitante": "CAFE",
+   "code": "89049FBD584B8B783BDDDD0B08A42A81",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-14",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "859C2512767D0C124DE5A2D9F04987B2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-15",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "D474316B42150720E8DBC454BFF39772",
+   "nota": "[Carlos Roberto 47 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-15",
+   "mandante": "Seleto",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "0ACD850C898DD8308222F66EA4D42351",
+   "nota": "[Léo, Fábio | Nilson]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-15",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-0",
+   "visitante": "Água Verde",
+   "code": "BA6B907F49DDAB5BC307C60CF100EA70",
+   "nota": "[Válter]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-15",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "18B82FE21DDE714064B3DDE246587619",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-15",
+   "mandante": "Jandaia",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "30DE137F1287A0FE9DF54A7986DBE946",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-15",
+   "mandante": "CAFE",
+   "placar": "1-2",
+   "visitante": "Apucarana FC",
+   "code": "64A47E0E4931D8D0B43C574552E7BBD7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-21",
+   "mandante": "Atlético",
+   "placar": "6-2",
+   "visitante": "CAFE",
+   "code": "53D5F4286628F582505F10E0234E038B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-22",
+   "mandante": "Água Verde",
+   "placar": "1-4",
+   "visitante": "Ferroviário",
+   "code": "C618A8FEE9649EA3BFDEC3A4B05A6BFC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-22",
+   "mandante": "Apucarana FC",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "3871DC925352594BE235ED6FB509EB27",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-22",
+   "mandante": "Operário",
+   "placar": "4-2",
+   "visitante": "Londrina",
+   "code": "90F6C4B9CD5D49CE6716D0DD45EE37C9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-22",
+   "mandante": "União Bandeirante",
+   "placar": "1-2",
+   "visitante": "Seleto",
+   "code": "30B52C01643EDF6A1107F2E808B530AD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-22",
+   "mandante": "Jandaia",
+   "placar": "1-3",
+   "visitante": "Grêmio Oeste",
+   "code": "8670206242D137B1CE58C92E839E7BA9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-22",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "0939059CFE50A25064BFA3139F076E00",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-02-28",
+   "mandante": "Água Verde",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "E5A4F52E953585E573253EBBDEE777CF",
+   "nota": "[Orlando 73, Tião 87 | Alfaro 03]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-01",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "959C3549ABB8DBB42AF3B21E4C6DD99C",
+   "nota": "[Cardosinho 79 | Rodrigues 62]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-01",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "EBD8F8F5722350978144CC1A10B8C16E",
+   "nota": "[Quarentinha 30 | Nondas 03]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-01",
+   "mandante": "Apucarana FC",
+   "placar": "0-1",
+   "visitante": "Jandaia",
+   "code": "A572F837F995FC1DBD6A82CDCC5B3A61",
+   "nota": "[Carlos Roberto 06]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-01",
+   "mandante": "CAFE",
+   "placar": "1-4",
+   "visitante": "Ferroviário",
+   "code": "4E471ECF01FC9FC91E3FF07664AD8587",
+   "nota": "[Valdecir 22 | Wilson 29, Nei (2) 62, 77, Reginaldo 78]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-01",
+   "mandante": "Seleto",
+   "placar": "2-0",
+   "visitante": "Operário",
+   "code": "DB88CD539CD55CAF7EB953769DD03EC1",
+   "nota": "[Fábio (2) 28, 31]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-01",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "488ED29365D3E27B16F37E6AA7706F35",
+   "nota": "[Zé Leite 01]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-07",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Seleto",
+   "code": "56249CA99F3CBDF41099285078A7E2EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-08",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "A8AF8D167C66BB3BEDE3F6D13E2AC7DD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-08",
+   "mandante": "Grêmio Oeste",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "2229A2586E123CBC8C6E8E947898B067",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-08",
+   "mandante": "União Bandeirante",
+   "placar": "5-2",
+   "visitante": "Água Verde",
+   "code": "AEA728DB72F2020A1E2CA24AB7F78ABE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-08",
+   "mandante": "Jandaia",
+   "placar": "2-2",
+   "visitante": "Londrina",
+   "code": "0FD4730A7141FEC661EBEEB08F1E9ACB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-08",
+   "mandante": "Operário",
+   "placar": "3-1",
+   "visitante": "CAFE",
+   "code": "3C07DBC4B44266082E7C6A45A3D6482E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-08",
+   "mandante": "Paranavaí",
+   "placar": "3-0",
+   "visitante": "Apucarana FC",
+   "code": "1D6D2922A1C6C29E89E6127A3376B063",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-14",
+   "mandante": "Água Verde",
+   "placar": "3-3",
+   "visitante": "Atlético",
+   "code": "336A3EB61A2CA51066D7CECBCDCE120B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-15",
+   "mandante": "Paranavaí",
+   "placar": "4-1",
+   "visitante": "CAFE",
+   "code": "0BD7AB0E5E4744254EC3872404601467",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-15",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "1-1",
+   "visitante": "Seleto",
+   "code": "6DDFB6D69A57ADFFC31EC9BAD77FB66C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-15",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Jandaia",
+   "code": "2ED31AD719D4B5FC8609E3185F31DC0D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-15",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Operário",
+   "code": "C18EB77B219B26326A4101EE38AA3F43",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-15",
+   "mandante": "Apucarana FC",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "code": "F5D3CD212DC7C2E5B3664349452E1C01",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-15",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "B79258B677B592239CE1D227CDA4EFDC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-21",
+   "mandante": "Atlético",
+   "placar": "6-0",
+   "visitante": "Jandaia",
+   "code": "6FF4811CA08B38DE23190ED542D27471",
+   "nota": "[Liminha (3) 01, 22, 30, Sicupira (2) 35, 53, Nílson 56]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-22",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "EBA510BE7BADB1B6049A413F98FD0480",
+   "nota": "[Madureira 48 | Oromar 75]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-22",
+   "mandante": "CAFE",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "E61EE96C3FC9CDA51E49FF18FE7FB37B",
+   "nota": "[Valdeci (2) 53, 65 | Rinaldo 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-22",
+   "mandante": "Apucarana FC",
+   "placar": "2-1",
+   "visitante": "Água Verde",
+   "code": "6EBECB3DF19F75EE630EE131EEAD4F7D",
+   "nota": "[Zezé 20, Jairzinho 25 | Neto 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-22",
+   "mandante": "Londrina",
+   "placar": "2-2",
+   "visitante": "Paranavaí",
+   "code": "A0C9C1D965E5643AED69F52FF410081E",
+   "nota": "[Zé Roberto 32, Luís Batista 57 | Tatu 37, Moacir 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-22",
+   "mandante": "Seleto",
+   "placar": "1-0",
+   "visitante": "Grêmio Oeste",
+   "code": "B28B53FFF18BEDDB204AC948AA6A526B",
+   "nota": "[Olício 57]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-22",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "A8B992DF6665C328371E6ECECBE248F2",
+   "nota": "[Zé Luís 08, Rodrigues 87 | Servílio 68]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-28",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Grêmio Oeste",
+   "code": "81387F04FB9DC6CA8F465661EF333EEE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-29",
+   "mandante": "Água Verde",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "825F5B1814E783AC582F8254313AD707",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-29",
+   "mandante": "Seleto",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "31DC9FDF4E2ACB352B63EDD4C8E6430E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-29",
+   "mandante": "Apucarana FC",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "54E4C0FC17A1C683F966F8B48087B397",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-29",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "CAFE",
+   "code": "FE708A19C58A6983F67C38867F3B0552",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-29",
+   "mandante": "Paranavaí",
+   "placar": "2-2",
+   "visitante": "Jandaia",
+   "code": "C48F799BDBDFB6E5A2CE715C8AFA29F4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-03-29",
+   "mandante": "Operário",
+   "placar": "2-4",
+   "visitante": "União Bandeirante",
+   "code": "375EB7F6901FA98C16780736FECD862F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-05",
+   "mandante": "Jandaia",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "0F846913A64D2D5FCF36A0E9CA1A93D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-05",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "D389F820EA57F838C86B8EDDDF9A29EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-05",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Apucarana FC",
+   "code": "8EE9EECBC2F5BA5983987EB9C59D8DB3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-05",
+   "mandante": "CAFE",
+   "placar": "0-4",
+   "visitante": "Seleto",
+   "code": "42C2EFA8B3AC58152B4938CD73CFFE49",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-11",
+   "mandante": "União Bandeirante",
+   "placar": "3-3",
+   "visitante": "Grêmio Maringá¹",
+   "code": "B205F276D1E4AD4A8291D6BFB40A83C8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-12",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "699D7595A5AFBFC63B50884378F9FF92",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-12",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "Água Verde",
+   "code": "4411140C932BD91D1376B7132DB0F3BC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-12",
+   "mandante": "Paranavaí",
+   "placar": "0-2",
+   "visitante": "Ferroviário",
+   "code": "56B3E53B4647D44F48AA09B9ADF633E6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-12",
+   "mandante": "Seleto",
+   "placar": "3-1",
+   "visitante": "Jandaia",
+   "code": "47A67AE8EEB35BF480D33825AC7C183A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-12",
+   "mandante": "Londrina",
+   "placar": "2-3",
+   "visitante": "Apucarana FC",
+   "code": "B303EA8CF2253FE2C42B40BF407BF2A4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-12",
+   "mandante": "Grêmio Oeste",
+   "placar": "0-0",
+   "visitante": "CAFE",
+   "code": "54C61F9415A5B5C45773F52B23500EF7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-15",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "6F4411E93F0CA38652E2F928A4B6F4A1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-18",
+   "mandante": "Água Verde",
+   "placar": "1-0",
+   "visitante": "Seleto",
+   "code": "24310F7927F060F0DCB33DEB1DC66591",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-19",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "61A4A3C7253CC7D13E5BC431F331528E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-19",
+   "mandante": "Jandaia",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "73A0812476B22D82663CA132071398FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-19",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Grêmio Oeste",
+   "code": "09BD41669A587823C462B28E72EADEA4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-19",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "3-2",
+   "visitante": "Apucarana FC",
+   "code": "4A2E4C0BD92A59D87432835C4551F91A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-19",
+   "mandante": "CAFE",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "AB33A6641959050C69D4D37995F8466C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-21",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "2962EF7E3D99DB98DE847E797756E6B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-22",
+   "mandante": "Água Verde",
+   "placar": "2-2",
+   "visitante": "Londrina",
+   "code": "DE9581B4092C16DBEE4BF5FC5C54A14E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-25",
+   "mandante": "Atlético",
+   "placar": "1-4",
+   "visitante": "Grêmio Maringá¹",
+   "code": "E18286E70E89A452FF497CE3EF060245",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-26",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "FAE1A9CAD39E4B1D207C5EFFA8EBF37C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-26",
+   "mandante": "Apucarana FC",
+   "placar": "0-2",
+   "visitante": "Grêmio Oeste",
+   "code": "9D3996DB4C99E17EACD5D108FCAA3AD1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-26",
+   "mandante": "Seleto",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "EE7A8CB8ADE32D1EC8C52CA1CC6BCD72",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-26",
+   "mandante": "Operário",
+   "placar": "2-3",
+   "visitante": "Água Verde",
+   "code": "FA38D9071A6920599AF3053AE556E9D1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-26",
+   "mandante": "CAFE",
+   "placar": "1-1",
+   "visitante": "Jandaia",
+   "code": "94A8DA2567900153D0609F6F1548FA4D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-26",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "BFA4D256EE4F04FD5073BD208FE0EC49",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-01",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "E384305BBFB90AE9384A40061694860F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-02",
+   "mandante": "Água Verde",
+   "placar": "5-0",
+   "visitante": "CAFE",
+   "code": "DDB3C89B28BDF298F30BDA99DF2E9007",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-03",
+   "mandante": "Paranavaí",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "01B91974D508D10C950CA86B31806D23",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-03",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "2E3757F55C2180A3FB5A61790343B5B7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-03",
+   "mandante": "Ferroviário",
+   "placar": "4-0",
+   "visitante": "Jandaia",
+   "code": "CA7F19D691996A88E2AB59C559703036",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-03",
+   "mandante": "Londrina",
+   "placar": "5-1",
+   "visitante": "Seleto",
+   "code": "983785E372A75450FBCA7DACB7561413",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-03",
+   "mandante": "Apucarana FC",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "394E6D1874C36625B1F7D89E5887EAB3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-03",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-1",
+   "visitante": "Grêmio Oeste",
+   "code": "DB600E4FA0C1EA09770C9B539916676F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-09",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "C82ACB4C08E5B2FBA0D5BE0BE215B66B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-10",
+   "mandante": "Grêmio Oeste",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "code": "B514BD50473FB4DB86D280B6902D4A6F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-10",
+   "mandante": "Jandaia",
+   "placar": "2-4",
+   "visitante": "Água Verde",
+   "code": "C0A99F475C13829766A12DE7601FBAE1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-10",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "DD6D0D82C3677B5EDA0F800FBE06B071",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-10",
+   "mandante": "Seleto",
+   "placar": "1-0",
+   "visitante": "Apucarana FC",
+   "code": "C31B29613667FCD8E23403DE4199B4A2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-10",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "D0D71EE6CCA284C4C2435905DE7679D2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-10",
+   "mandante": "CAFE",
+   "placar": "1-3",
+   "visitante": "Grêmio Maringá¹",
+   "code": "395207A1FD9036B735C9A6CE7578639A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-16",
+   "mandante": "Água Verde",
+   "placar": "0-0",
+   "visitante": "Grêmio Oeste",
+   "code": "F3AB362256134E67D50A12DD772399EB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-17",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "93F7A810CB81D430201446C94A998507",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-17",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Seleto",
+   "code": "FA6FD4419875B18A41E6A280E2FF42E0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-17",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Ferroviário",
+   "code": "E498FCAD62251641B224888A99F96E98",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-17",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "22CEE19BAF0AAAE3CE459ADFEE13B716",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-17",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "5-0",
+   "visitante": "Jandaia",
+   "code": "AA10AB65B1D1D97A443E9CB6E9D553BE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-17",
+   "mandante": "Apucarana FC",
+   "placar": "1-1",
+   "visitante": "CAFE",
+   "code": "9411EC164EE252B557597DCD56D9F9C3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-23",
+   "mandante": "Ferroviário",
+   "placar": "0-2",
+   "visitante": "Água Verde",
+   "code": "15295CD6DA7C3275994A9AFFD6EB7697",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-24",
+   "mandante": "CAFE",
+   "placar": "1-4",
+   "visitante": "Atlético",
+   "code": "CC3073CC6E86348DE89BCF0610949DEB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-24",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Apucarana FC",
+   "code": "2CAF797F317C133829BD21869F7C9291",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-24",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "02F04390BCD4EAD24A6F988783A9F98B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-24",
+   "mandante": "Seleto",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "DA0DCD72E956C2987266EE49C00976FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-24",
+   "mandante": "Grêmio Oeste",
+   "placar": "3-0",
+   "visitante": "Jandaia",
+   "code": "98FD837CA85A8058FD588415FBFAADF0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-24",
+   "mandante": "Paranavaí",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "CA2D60EA62B447BD46D2F55C13A4A840",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-30",
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "CAFE",
+   "code": "B362E66C70E3827FEF7FD56D11938D0E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-31",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "4CED9C717B79089E85C1C2B0AB680604",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-31",
+   "mandante": "Paranavaí",
+   "placar": "2-3",
+   "visitante": "Água Verde",
+   "code": "62618752E3B6E05F64A7C7C80E624646",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-31",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Grêmio Oeste",
+   "code": "CFA7D46114E430D35FA04FDE68436A21",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-31",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "3EF9860BA376EC97FEF72F5FDAC71857",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-31",
+   "mandante": "Jandaia",
+   "placar": "1-1",
+   "visitante": "Apucarana FC",
+   "code": "50FE8CF5E9DB21E2090457E7EB0D2049",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-31",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Seleto",
+   "code": "555752F412A2764B965FFC6C9F0D34EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-06",
+   "mandante": "Água Verde",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "6509A29F734CDB9ECD2661132BEBBAA9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-06",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "F756B75F8E1B6828CF49BAA3465E6CDC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-07",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Grêmio Oeste",
+   "code": "13F411A14EBC384F2D3E3C3D066FFF59",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-07",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Jandaia",
+   "code": "C448A67F633D4F4669DFF8CC96B1B6F3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-07",
+   "mandante": "Apucarana FC",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "5B8B2C43C40877EBB394B95BEF9795F4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-07",
+   "mandante": "CAFE",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "57072E1F381E8EDAA556E01CCD05B126",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-13",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Água Verde",
+   "code": "84F77B3F5960CCF125A28C8D38BCF331",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-14",
+   "mandante": "Operário",
+   "placar": "1-3",
+   "visitante": "Coritiba",
+   "code": "95DC439A237F45172D267EB0F9318803",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-14",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Apucarana FC",
+   "code": "CDC8EDAA775768CBED016670FB651839",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-14",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Grêmio Oeste",
+   "code": "89B5411A8A2FF4BD0EFFC7FF52B179FB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-14",
+   "mandante": "CAFE",
+   "placar": "0-3",
+   "visitante": "Paranavaí",
+   "code": "3DD35EB3BD457731E5A59AF7C1ACEFA9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-14",
+   "mandante": "Seleto",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá¹",
+   "code": "86B85345C4BACC332261560557ADE9BB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-14",
+   "mandante": "Jandaia",
+   "placar": "0-2",
+   "visitante": "União Bandeirante",
+   "code": "85A3C23A5080FC9F67EA1B4EA930FA84",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-20",
+   "mandante": "Água Verde",
+   "placar": "3-2",
+   "visitante": "Apucarana FC",
+   "code": "1DD6BE84B649A562BEE58C7F39F84711",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-21",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "code": "D53161370D380DBE15DF75B579F00F56",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-21",
+   "mandante": "Jandaia",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "807156C4572D20CA28406E16007F91D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-21",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "CAFE",
+   "code": "22E5675B4032AB18F2D331ACE00F35D5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-21",
+   "mandante": "Paranavaí",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "EB350F08D3FE6A0A2A055CD40815F9B1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-21",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-0",
+   "visitante": "Seleto",
+   "code": "2AF302FA68FF7867E7A13683ABA3AEE5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-21",
+   "mandante": "Operário",
+   "placar": "2-3",
+   "visitante": "Grêmio Maringá¹",
+   "code": "C0CF2EB632B8C1EF93ED5618E8B8D3C2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-27",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Seleto",
+   "code": "842F64D3963384777FB49186195EF2AA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-28",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "54A08B654B551A11CC262E4A73DA8344",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-28",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-3",
+   "visitante": "Água Verde",
+   "code": "C2FCCAA96D5B9EED8481518A4B0EBF53",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-28",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Apucarana FC",
+   "code": "0AF12BF0DFFC4F184E32B262D59800DE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-28",
+   "mandante": "CAFE",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "714DF17F1D462B21382AE7F57F54EB78",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-28",
+   "mandante": "Jandaia",
+   "placar": "3-0",
+   "visitante": "Paranavaí",
+   "code": "35446FDCF2C190795071084F4E321207",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-28",
+   "mandante": "União Bandeirante",
+   "placar": "2-2",
+   "visitante": "Operário",
+   "code": "787354275BDDB46EEB28E4251C487687",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-01",
+   "mandante": "Seleto",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "8A4B6A4A00392B55A09CC8D9FA9A77D1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-04",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "9B3A230D1C53A9E2B9CC594723B356D7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-05",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "D7CCE6FF0DB6A975A1AEA7F2517A39DB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-05",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Grêmio Oeste",
+   "code": "8A25BF63CAD4E1F72583E41D8CD2D2E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-05",
+   "mandante": "Apucarana FC",
+   "placar": "0-4",
+   "visitante": "União Bandeirante",
+   "code": "41EAD03A78197E6518DBB92BF2AB3615",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-05",
+   "mandante": "Seleto",
+   "placar": "2-0",
+   "visitante": "CAFE",
+   "code": "E85AC5A81054AAADBF1CBF0A4C671B2C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-05",
+   "mandante": "Londrina",
+   "placar": "2-2",
+   "visitante": "Água Verde",
+   "code": "E455DDFECDB9FD78F6C66A998868F68C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-05",
+   "mandante": "Operário",
+   "placar": "3-1",
+   "visitante": "Jandaia",
+   "code": "69AD107A6E16DA20A8475106C606C1DA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-11",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "1FEA67811725257648D06CBF30D5A5AE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-11",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "6B1474F18FEA33B5F85DC528BCDC4A87",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-12",
+   "mandante": "Água Verde",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "6803569903E51273D30A603DB2CAF6A0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-12",
+   "mandante": "Jandaia",
+   "placar": "1-1",
+   "visitante": "Seleto",
+   "code": "9A6B8C48ACD154F176590F716D577835",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-12",
+   "mandante": "Operário",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "DE7CFF685CC76E57B64A3375D846460A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-12",
+   "mandante": "CAFE",
+   "placar": "2-4",
+   "visitante": "Grêmio Oeste",
+   "code": "B8B18CA0A609EBACCDE657AA0FCFF28A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-12",
+   "mandante": "Apucarana FC",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "E1760EBD0D990DBDE153F3EE0E01A57C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-18",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Jandaia",
+   "code": "059FBA895BDF594DD8B6E744B46E084D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-19",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "code": "066FEDCFCA5F03F7B89222FFDD74C97A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-19",
+   "mandante": "Seleto",
+   "placar": "1-0",
+   "visitante": "Água Verde",
+   "code": "AAD4229FC6DB1BC5C8F416975A82CBA6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-19",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Paranavaí",
+   "code": "303966CEBC9B5B3F0229B83B83E18710",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-19",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "390CEF863AE5B48CB56AA424A02EC037",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-19",
+   "mandante": "Apucarana FC",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá¹",
+   "code": "EB0A37EB7D64B3147F49160C684963D2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-19",
+   "mandante": "União Bandeirante",
+   "placar": "6-0",
+   "visitante": "CAFE",
+   "code": "AFC32D4BEC541AC2F090605A99D3DA3B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-25",
+   "mandante": "Água Verde",
+   "placar": "7-1",
+   "visitante": "Operário",
+   "code": "7730FA5A02A5860F3BC21B49CFFD81DB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-26",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "045F6784F482A18C92CF8065CE5A8BA4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-26",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "3-1",
+   "visitante": "Atlético",
+   "code": "73CBED9A80F1A16BECCE793C524B1EF9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-26",
+   "mandante": "Grêmio Oeste",
+   "placar": "3-0",
+   "visitante": "Apucarana FC",
+   "code": "5B57B55F5F0A4EC87E04B0A5AE656734",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-26",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "E26818A544440DBEF3D0A9B84D9B3325",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-26",
+   "mandante": "Jandaia",
+   "placar": "WO-0",
+   "visitante": "CAFE",
+   "code": "33CAF04161E18A6D0BF16D43076B1562",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 2º Turno",
+   "data": null,
+   "mandante": "Paranavaí",
+   "placar": "-",
+   "visitante": "Seleto",
+   "code": "C988548B6DCB0964490B0E6003033CB0",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Seleto",
+   "code": "AA350BDF5CAFDFDA0CA42B9C50E603D9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "93C386566897A4B416BB7C9AA58219D1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Grêmio Oeste",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "C483DA3DE056624A6E89D1A75F6A7C62",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-09",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá¹",
+   "code": "CCBFAF9DAD948B274F97FBBE259E8CF2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-09",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "4A49890CA5A4725E4D84FC3F148BC913",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-09",
+   "mandante": "Seleto",
+   "placar": "2-0",
+   "visitante": "Grêmio Oeste",
+   "code": "E54FDBC774C7996CB9555AD80684C528",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-16",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Grêmio Oeste",
+   "code": "5BC5E0BEBA43D4FA1CF55E9860157DA1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-16",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "DD8F6D754529EDAE9833611FA73D178A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-16",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "3-0",
+   "visitante": "Seleto",
+   "code": "1C597ADEC0CDBB3090A5A51A0BDB0D1A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-23",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "C6191DDC485E92FD5CA11007A09665DE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-23",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá¹",
+   "code": "6263BA7D97320C6ACF65BE9E4B05ECA0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-23",
+   "mandante": "Seleto",
+   "placar": "0-2",
+   "visitante": "União Bandeirante",
+   "code": "99AF2D94FBDF78FB036F4920362B6A3F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-26",
+   "mandante": "Grêmio Oeste",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "512284528537875388FCCF6036083B1B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-26",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Seleto",
+   "code": "434CDE82CDAB6860281C8B9AB9FD2F5F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-26",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "4221EB91A5A8790DB0628F29C6819333",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-30",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Grêmio Oeste",
+   "code": "8B29400AA3534485C805769394F60864",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-30",
+   "mandante": "Seleto",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "806C0D0346D0115E68EAD6C377E98F9F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-30",
+   "mandante": "União Bandeirante",
+   "placar": "3-2",
+   "visitante": "Grêmio Maringá¹",
+   "code": "9F2CA8F61C0F23556C82912B5EB69E52",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-02",
+   "mandante": "Grêmio Oeste",
+   "placar": "3-1",
+   "visitante": "Seleto",
+   "code": "64FD94B5E450FFC9B520E711B2D45719",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-02",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "834E54467A091035BD89AB9282C5BA8E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-02",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "EEEF04709D123662F7B112CC16D0BF66",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-06",
+   "mandante": "Grêmio Maringá¹",
+   "placar": "1-1",
+   "visitante": "Grêmio Oeste",
+   "code": "D24ED97BECECB27D778125A02D33E874",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-06",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "CA1B9801D7702448674C538EAFEA0521",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-06",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Seleto",
+   "code": "CA44A2A38C6BA77AB9114EE413EB040B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-09",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "8C0D840431808F892C8533B2740B9B82",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-09",
+   "mandante": "Grêmio Oeste",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "7420F1658D34E8DE9E3EAC9FD9569F44",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-09",
+   "mandante": "Seleto",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá¹",
+   "code": "14282C6C363ECBAEE60970E57C076125",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-13",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Grêmio Oeste",
+   "code": "0820490F8B93F62ABDECE9C0A33D6162",
+   "nota": "[Tião Abatiá (2) 24, 29]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-13",
+   "mandante": "Seleto",
+   "placar": "1-4",
+   "visitante": "Atlético",
+   "code": "21F4B1806F40AE5E9F99EB03384066EA",
+   "nota": "[Juquinha 24 | Nilson 06, Nelsinho 13, Liminha 35, Toninho 87]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-13",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá¹",
+   "code": "B7EEE3017DC93DBA2E9874939D4731BD",
+   "nota": "[Leocádio 11, Verneck 37] [A partida não terminou]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=09CF699EA5CDD1882510A21DFB76B367&lang=pt-br",
+ "temporada_fn": "1970",
+ "campeao_fn": "Athletico",
+ "vice_fn": "Coritiba",
+ "campeao": "Athletico"
+}

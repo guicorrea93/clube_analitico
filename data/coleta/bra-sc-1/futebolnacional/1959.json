@@ -1,0 +1,364 @@
+{
+ "jogos_registrados": "44",
+ "jogos_com_resultado": "41",
+ "gols": "169",
+ "completude": "52.92",
+ "campeao": null,
+ "artilheiro": null,
+ "observacoes": "Competição dividida em 4 Zonas onde o campeão e vice de cada uma classificam-se para a Fase Final: 1ª Zona - Zona Oeste (6 clubes) Comercial (Joaçaba) Vasco da Gama (Caçador) Grêmio Caçadorense (Caçador) Independente (Curitibanos) Internacional (Lages) Juventus (Tangará) Campeão: Comercial (Joaçaba) Vice: Independente (Curitibanos) 2ª Zona - Zona Leste (6 clubes) Figueirense (Florianópolis) Paula Ramos (Florianópolis) Carlos Renaux (Brusque) Paysandu (Brusque) Marcílio Dias (Itajaí) Almirante Barroso (Itajaí) Campeão: Paula Ramos (Florianópolis) Vice: Carlos Renaux (Brusque) 3º: Marcílio Dias (Itajaí) - mesma pontuação do Carlos Renaux, que teve melhor campanha 3ª Zona - Zona Sul (8 clubes) Atlético Operário (Criciúma) Comerciário (Criciúma) Henrique Lage (Lauro Müller) Guatá (Lauro Müller) Ferroviário (Tubarão) Hercílio Luz (Tubarão) Imbituba (Imbituba) Barriga Verde (Laguna) Campeão: Hercílio Luz (Tubarão) Vice: Atlético Operário (Criciúma) 4ª Zona - Zona Norte (6 clubes) América (Joinville) Caxias (Joinville) Baependi (Jaraguá do Sul) Seleto (Guaramirim) Palmeiras (Blumenau) Vasto Verde (Blumenau) Campeão: América (Joinville) Vice: Caxias (Joinville) Pesquisa: Lisandro Pavan, Adalberto Jorge Kluser Fontes: Jornal \"O Estado\", Livro \"Show de Bola - A História do Futebol em Joinville e Santa Catarina\" de Edson dos Santos, Livro \"História do Futebol Catarinense\" de César do Canto Machado",
+ "jogos": [
+  {
+   "fase": "Fase Preliminar",
+   "data": "1959-06-14",
+   "mandante": "Seleto",
+   "placar": "4-2",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1959-06-14",
+   "mandante": "Vasto Verde",
+   "placar": "1-4",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1959-06-14",
+   "mandante": "Caxias",
+   "placar": "-",
+   "visitante": "Baependi",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1959-06-27",
+   "mandante": "Baependi",
+   "placar": "3-0",
+   "visitante": "Vasto Verde",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Preliminar",
+   "data": "1959-07-04",
+   "mandante": "Baependi",
+   "placar": "4-2",
+   "visitante": "Seleto",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Vasto Verde",
+   "placar": "1-4",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "América",
+   "placar": "5-0",
+   "visitante": "Seleto",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": "1959-07-25",
+   "mandante": "Baependi",
+   "placar": "2-3",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": "1959-07-26",
+   "mandante": "Figueirense",
+   "placar": "3-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": "1959-08-01",
+   "mandante": "Baependi",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": "1959-08-16",
+   "mandante": "Caxias",
+   "placar": "2-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Vasto Verde",
+   "placar": "-",
+   "visitante": "Baependi",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Seleto",
+   "placar": "-",
+   "visitante": "Baependi",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "América",
+   "placar": "5-1",
+   "visitante": "Vasto Verde",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Seleto",
+   "placar": "0-4",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "América",
+   "placar": "4-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-09-17",
+   "mandante": "Independente(C)",
+   "placar": "0-2",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-10-04",
+   "mandante": "Paula Ramos",
+   "placar": "2-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-10-04",
+   "mandante": "Independente(C)",
+   "placar": "1-1",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-10-11",
+   "mandante": "Paula Ramos",
+   "placar": "3-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-10-11",
+   "mandante": "Caxias",
+   "placar": "3-2",
+   "visitante": "Independente(C)",
+   "nota": "[Mickey 25, Eri 85]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-10-18",
+   "mandante": "Independente(C)",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-10-18",
+   "mandante": "Comercial",
+   "placar": "1-2",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-10-25",
+   "mandante": "Hercílio Luz",
+   "placar": "4-2",
+   "visitante": "Independente(C)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-10-25",
+   "mandante": "Paula Ramos",
+   "placar": "4-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-11-02",
+   "mandante": "Independente(C)",
+   "placar": "3-2",
+   "visitante": "América",
+   "nota": "[Cledon (2) 14, 49, Toco 75]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-11-09",
+   "mandante": "Independente(C)",
+   "placar": "4-2",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1959-11-09",
+   "mandante": "Carlos Renaux",
+   "placar": "3-1",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-03-13",
+   "mandante": "Independente(C)",
+   "placar": "1-3",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-03-20",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-03-20",
+   "mandante": "Atlético Operário",
+   "placar": "2-0",
+   "visitante": "Independente(C)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-03-27",
+   "mandante": "Independente(C)",
+   "placar": "2-3",
+   "visitante": "Caxias",
+   "nota": "[Clidon 29, Mickey 80]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-03-27",
+   "mandante": "Hercílio Luz",
+   "placar": "3-0",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-04-03",
+   "mandante": "Carlos Renaux",
+   "placar": "5-1",
+   "visitante": "Independente(C)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-04-03",
+   "mandante": "Paula Ramos",
+   "placar": "4-0",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-04-10",
+   "mandante": "Independente(C)",
+   "placar": "3-3",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-04-10",
+   "mandante": "Caxias",
+   "placar": "2-2",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-04-17",
+   "mandante": "América",
+   "placar": "8-2",
+   "visitante": "Independente(C)",
+   "nota": "[Rubens 31, Clidon 68]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-04-17",
+   "mandante": "Paula Ramos",
+   "placar": "2-1",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-04-17",
+   "mandante": "Atlético Operário",
+   "placar": "1-2",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-04-24",
+   "mandante": "Comercial",
+   "placar": "3-1",
+   "visitante": "Independente(C)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1960-04-24",
+   "mandante": "Paula Ramos",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=026FA5E1162A1A20137871A1E2455574&lang=pt-br"
+}

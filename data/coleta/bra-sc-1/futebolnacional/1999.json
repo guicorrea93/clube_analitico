@@ -1,0 +1,1340 @@
+{
+ "jogos_registrados": "166",
+ "jogos_com_resultado": "166",
+ "gols": "535",
+ "completude": "54.60",
+ "campeao": "Figueirense",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-06",
+   "mandante": "Criciúma",
+   "placar": "5-0",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-07",
+   "mandante": "Alto Vale",
+   "placar": "2-0",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-07",
+   "mandante": "Botafogo",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-07",
+   "mandante": "Brusque",
+   "placar": "0-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-07",
+   "mandante": "Figueirense",
+   "placar": "5-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-07",
+   "mandante": "Tubarão FC",
+   "placar": "5-2",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-13",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Fraiburgo",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Kindermann",
+   "placar": "0-0",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Lages EC",
+   "placar": "6-3",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-17",
+   "mandante": "Alto Vale",
+   "placar": "1-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-17",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-17",
+   "mandante": "Brusque",
+   "placar": "0-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-17",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-17",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-20",
+   "mandante": "Joinville",
+   "placar": "4-3",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Avaí",
+   "placar": "4-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Fraiburgo",
+   "placar": "3-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Kindermann",
+   "placar": "2-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Lages EC",
+   "placar": "2-6",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Tubarão FC",
+   "placar": "2-1",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-23",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-24",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-24",
+   "mandante": "Brusque",
+   "placar": "4-4",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-24",
+   "mandante": "Criciúma",
+   "placar": "7-1",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-24",
+   "mandante": "Fraiburgo",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-27",
+   "mandante": "Tubarão FC",
+   "placar": "0-5",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Alto Vale",
+   "placar": "4-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Joinville",
+   "placar": "5-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Kindermann",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Lages EC",
+   "placar": "2-0",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-31",
+   "mandante": "Botafogo",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-31",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-01",
+   "mandante": "Fraiburgo",
+   "placar": "1-1",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-03",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-04",
+   "mandante": "Brusque",
+   "placar": "6-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-04",
+   "mandante": "Criciúma",
+   "placar": "1-3",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-04",
+   "mandante": "Figueirense",
+   "placar": "3-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-04",
+   "mandante": "Joinville",
+   "placar": "4-0",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-07",
+   "mandante": "Alto Vale",
+   "placar": "2-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-07",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-07",
+   "mandante": "Kindermann",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-07",
+   "mandante": "Lages EC",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-08",
+   "mandante": "Tubarão FC",
+   "placar": "4-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-10",
+   "mandante": "Brusque",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-10",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Figueirense",
+   "placar": "6-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Fraiburgo",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Lages EC",
+   "placar": "1-1",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-12",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-14",
+   "mandante": "Kindermann",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-14",
+   "mandante": "Alto Vale",
+   "placar": "1-1",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-14",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-14",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-14",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-14",
+   "mandante": "Tubarão FC",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-17",
+   "mandante": "Chapecoense",
+   "placar": "3-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-17",
+   "mandante": "Figueirense",
+   "placar": "4-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-17",
+   "mandante": "Fraiburgo",
+   "placar": "4-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-17",
+   "mandante": "Joinville",
+   "placar": "4-1",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-17",
+   "mandante": "Kindermann",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-17",
+   "mandante": "Lages EC",
+   "placar": "2-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quartas-de-Final",
+   "data": "1999-04-21",
+   "mandante": "Alto Vale",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quartas-de-Final",
+   "data": "1999-04-21",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quartas-de-Final",
+   "data": "1999-04-21",
+   "mandante": "Fraiburgo",
+   "placar": "2-4",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quartas-de-Final",
+   "data": "1999-04-21",
+   "mandante": "Tubarão FC",
+   "placar": "3-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quartas-de-Final",
+   "data": "1999-04-24",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": "[Pro 0-0]"
+  },
+  {
+   "fase": "1ª Fase - Quartas-de-Final",
+   "data": "1999-04-25",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quartas-de-Final",
+   "data": "1999-04-25",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Tubarão FC",
+   "nota": "[Pro 1-1]"
+  },
+  {
+   "fase": "1ª Fase - Quartas-de-Final",
+   "data": "1999-04-25",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Alto Vale",
+   "nota": "[Pro 0-0]"
+  },
+  {
+   "fase": "1ª Fase - Semifinal",
+   "data": "1999-04-28",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Semifinal",
+   "data": "1999-04-28",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Semifinal",
+   "data": "1999-05-01",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Semifinal",
+   "data": "1999-05-02",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1999-05-05",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1999-05-08",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Pro 1-1]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-15",
+   "mandante": "Chapecoense",
+   "placar": "2-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Joinville",
+   "placar": "4-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Kindermann",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Lages EC",
+   "placar": "2-0",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Fraiburgo",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Alto Vale",
+   "placar": "2-2",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Brusque",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-22",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Suspenso por falta de segurança aos 67min]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Fraiburgo",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Kindermann",
+   "placar": "4-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Lages EC",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-26",
+   "mandante": "Botafogo",
+   "placar": "2-6",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-26",
+   "mandante": "Brusque",
+   "placar": "2-0",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-26",
+   "mandante": "Chapecoense",
+   "placar": "2-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-26",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-26",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-27",
+   "mandante": "Alto Vale",
+   "placar": "1-3",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-29",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Alto Vale",
+   "placar": "1-3",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Kindermann",
+   "placar": "3-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Lages EC",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Tubarão FC",
+   "placar": "4-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Botafogo",
+   "placar": "0-2",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Brusque",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Fraiburgo",
+   "placar": "4-0",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Alto Vale",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Kindermann",
+   "placar": "0-2",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Lages EC",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Tubarão FC",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-09",
+   "mandante": "Brusque",
+   "placar": "3-1",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-09",
+   "mandante": "Criciúma",
+   "placar": "4-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-09",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-09",
+   "mandante": "Fraiburgo",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-09",
+   "mandante": "Joinville",
+   "placar": "3-2",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-10",
+   "mandante": "Chapecoense",
+   "placar": "3-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-12",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-13",
+   "mandante": "Criciúma",
+   "placar": "4-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-13",
+   "mandante": "Kindermann",
+   "placar": "4-1",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-13",
+   "mandante": "Tubarão FC",
+   "placar": "0-1",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-13",
+   "mandante": "Botafogo",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-13",
+   "mandante": "Alto Vale",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-17",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-17",
+   "mandante": "Chapecoense",
+   "placar": "4-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-17",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-17",
+   "mandante": "Fraiburgo",
+   "placar": "2-0",
+   "visitante": "Alto Vale",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-17",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-17",
+   "mandante": "Lages EC",
+   "placar": "2-5",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-20",
+   "mandante": "Alto Vale",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-20",
+   "mandante": "Botafogo",
+   "placar": "3-4",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-21",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-21",
+   "mandante": "Brusque",
+   "placar": "0-4",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-21",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1999-06-21",
+   "mandante": "Tubarão FC",
+   "placar": "1-0",
+   "visitante": "Lages EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "1999-06-24",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Fraiburgo",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "1999-06-24",
+   "mandante": "Joinville",
+   "placar": "3-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "1999-06-24",
+   "mandante": "Kindermann",
+   "placar": "1-5",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "1999-06-24",
+   "mandante": "Tubarão FC",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "1999-06-27",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "1999-06-27",
+   "mandante": "Criciúma",
+   "placar": "4-0",
+   "visitante": "Kindermann",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "1999-06-27",
+   "mandante": "Fraiburgo",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "1999-06-27",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": "[Pro 1-1]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-07-01",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-07-01",
+   "mandante": "Tubarão FC",
+   "placar": "1-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-07-04",
+   "mandante": "Criciúma",
+   "placar": "4-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-07-05",
+   "mandante": "Figueirense",
+   "placar": "2-3",
+   "visitante": "Tubarão FC",
+   "nota": "[Pro 0-0]"
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1999-07-08",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1999-07-11",
+   "mandante": "Criciúma",
+   "placar": "3-2",
+   "visitante": "Figueirense",
+   "nota": "[Pro 1-0]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1999-07-15",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1999-07-15",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1999-07-18",
+   "mandante": "Criciúma",
+   "placar": "2-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1999-07-18",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1999-07-21",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1999-07-25",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": "[O Figueirense sagrou-se campeao catarinense.]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7BB9645305037541CE892113C6F98B17&lang=pt-br"
+}

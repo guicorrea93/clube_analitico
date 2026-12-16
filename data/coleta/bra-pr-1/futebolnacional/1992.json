@@ -1,0 +1,2004 @@
+{
+ "jogos_registrados": "221",
+ "jogos_com_resultado": "221",
+ "gols": "507",
+ "completude": "55.31",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-14",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Platinense",
+   "code": "7A04EADE4E14B42593729CF741F56D1B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-14",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "86D450A5409BE5832848A8B6252B20C0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-14",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "B222E0E7E2ECDC063464E07FB131B6F5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-14",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "CCF72CBD778DC25470FB5DB7A959C6F1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-14",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-0",
+   "visitante": "SC Campo Mourão",
+   "code": "7110E1D1B81E6244A54950FD763F3140",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-14",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "A2322790D6FCBD9D6E8B0F99D268A57F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-14",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "5EC6FC086BA9921076E70CC8E1C9A642",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-14",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Goioerê",
+   "code": "A493F71560EA299F87D00E68428588EB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-14",
+   "mandante": "Umuarama FC",
+   "placar": "2-2",
+   "visitante": "Pato Branco",
+   "code": "8F0D0AE2FFD70D01E6907CB4520F92E8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-18",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "533ABFCBC739D07BE0C77A58354ED42B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-18",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "1A6EF5C00E900977F5E89C50BA7D2B2C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-18",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "AE0063D5389A1527658901F34C5305E2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-18",
+   "mandante": "Goioerê",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "34AE070969469402933E8A68C8DFEBD2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-18",
+   "mandante": "Pato Branco",
+   "placar": "0-2",
+   "visitante": "União Bandeirante",
+   "code": "F3FDA52F56D48958F609D7C4FE3716C3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-18",
+   "mandante": "Batel",
+   "placar": "0-4",
+   "visitante": "Operário",
+   "code": "2FF5E0FFBCAA90D70296DE9F6D6153DA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-18",
+   "mandante": "Apucarana AC",
+   "placar": "3-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "ACBE043CACBF7C91121564B3C3385AB0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-18",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "Toledo EC",
+   "code": "D7997CA691BF4EEB1C350D516CF9062B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-18",
+   "mandante": "Cascavel EC",
+   "placar": "0-1",
+   "visitante": "Umuarama FC",
+   "code": "9450C507E82840B590F3A924C3712D46",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-21",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Coritiba",
+   "code": "756C85045015F1743ACDA9EA090996AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-21",
+   "mandante": "Platinense",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "3E8BD15219E83245898E2EA7D4818DD8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-21",
+   "mandante": "Umuarama FC",
+   "placar": "0-1",
+   "visitante": "Batel",
+   "code": "EA888855E778ED7DA660C78293DD845D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-21",
+   "mandante": "Apucarana AC",
+   "placar": "3-1",
+   "visitante": "Toledo EC",
+   "code": "50F8B7659895372E9C9C3D56FBC934D0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-21",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Goioerê",
+   "code": "1E631D70215AF768B4B27CB362B91615",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-21",
+   "mandante": "Comercial",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "8F7163760142E77F3E18E4D43344D15B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-21",
+   "mandante": "Cascavel EC",
+   "placar": "3-2",
+   "visitante": "Matsubara",
+   "code": "57C7B590D812E3845040F311F4381F00",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-21",
+   "mandante": "Pato Branco",
+   "placar": "0-3",
+   "visitante": "Iguaçu EC",
+   "code": "52E955A2C4976CB7354FAC88EC6CA521",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-21",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-1",
+   "visitante": "SC Campo Mourão",
+   "code": "41F2F85D0365B5207C15A4EF61E3A4A8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-28",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "34C8737F422889B2320663A3E6DF7710",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-28",
+   "mandante": "Londrina",
+   "placar": "4-2",
+   "visitante": "Umuarama FC",
+   "code": "A28B55B19115020912DC247A051BE7A5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-28",
+   "mandante": "União Bandeirante",
+   "placar": "4-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "E3927FF0BF394867131E676092BF9BF1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-28",
+   "mandante": "Comercial",
+   "placar": "2-1",
+   "visitante": "Platinense",
+   "code": "1F6C3633FD32486BDB524E33C6097981",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-28",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-1",
+   "visitante": "Cascavel EC",
+   "code": "9310F594860A960296894F226FE3E487",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-28",
+   "mandante": "Toledo EC",
+   "placar": "0-4",
+   "visitante": "Coritiba",
+   "code": "942EC009FAB85C0F9FF8D0E98C5BE142",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-28",
+   "mandante": "Batel",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "C24F308EE22194BA373DC3E728F4B287",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-06-28",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "327565A76487C623E53BFB68DF1D1CBE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-05",
+   "mandante": "Operário",
+   "placar": "3-0",
+   "visitante": "Pato Branco",
+   "code": "62E71F58A1F35653E86B72CF14D399C6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-05",
+   "mandante": "Batel",
+   "placar": "1-3",
+   "visitante": "Coritiba",
+   "code": "6ABD9BE4977FDE8E5D5D77F45CE4C58A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-05",
+   "mandante": "Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "BE2B3B815E78A99EA5B713DB27D9DAF2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-05",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "05C3E0D0B7466E248061A377C2C8FFFB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-05",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "D5CEE836C0B93B38533FE214E7E27961",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-05",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "3-1",
+   "visitante": "Comercial",
+   "code": "70C04C487E93CF613F70C0C912C7EDE8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-05",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-1",
+   "visitante": "Toledo EC",
+   "code": "2F38C2102582F9BE7F9A501789D4F4DC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-05",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "1B479848DE675ECDA6D8EF9696FB892A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-05",
+   "mandante": "Goioerê",
+   "placar": "2-1",
+   "visitante": "Apucarana AC",
+   "code": "A0EC023DE50A3E2546E633AB0DB6AA7E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-12",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "9A4D63F9AA795F52CF4F33753F6821CA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-12",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-2",
+   "visitante": "Operário",
+   "code": "FF5C268CF9317F0A40A13FE10388B963",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-12",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Comercial",
+   "code": "15F1041F299C7BE2FFD409B7FB08E529",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-12",
+   "mandante": "Matsubara",
+   "placar": "8-0",
+   "visitante": "Batel",
+   "code": "84C99AFE1FB9CC34A6249CD4FA7F34C5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-12",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "SC Campo Mourão",
+   "code": "79525683F1C46CAD2F08C8C26B5F2DE6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-12",
+   "mandante": "Goioerê",
+   "placar": "0-4",
+   "visitante": "União Bandeirante",
+   "code": "84BC99EA40B586B8937047929A56AB5F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-12",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "B56FCCE068187792EA167485692AF157",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-12",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "C947AC083121EA5A8918E15045128C1B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-14",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Batel",
+   "code": "433E7704F9AF935CC20592AC657F5302",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-16",
+   "mandante": "Platinense",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "E38523FF848D637E0B17E29380136069",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-18",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "25A342A4C1F5457BDBEE9F161EF1DD2D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-19",
+   "mandante": "Paraná",
+   "placar": "3-1",
+   "visitante": "Cascavel EC",
+   "code": "7EFD817A5597FD9C202C176A4C9196CD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-19",
+   "mandante": "Umuarama FC",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "019AFDC903BFA53B32AE17D5BACC0536",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-19",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "8D3F1E90C38F8B0A06D78298A937DB62",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-19",
+   "mandante": "Comercial",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "4A895996691B590EE3F7116C296DFBF2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-19",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "05863ED8BAC73487F3E8C1AC26149A4B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-19",
+   "mandante": "Apucarana AC",
+   "placar": "2-1",
+   "visitante": "Platinense",
+   "code": "75EF038010CE483B37D3FFE3B478FE99",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-19",
+   "mandante": "União Bandeirante",
+   "placar": "2-2",
+   "visitante": "Londrina",
+   "code": "84D6667E30AD918E21B4B5F070249E07",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-19",
+   "mandante": "Goioerê",
+   "placar": "4-0",
+   "visitante": "SC Campo Mourão",
+   "code": "DFAADED54933B3DEE821FB778CE2EDAD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-19",
+   "mandante": "Toledo EC",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "611C60693115155E9D301983046F6EE2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-21",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Paraná",
+   "code": "74AAA30A8D23074732C4D31F6D0D4CDB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-21",
+   "mandante": "Iguaçu EC",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "E4D24FF1F45C4EDA39AB6E17025A98F7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-23",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Goioerê",
+   "code": "824A98F1A0E0D9A68CCDCF0729CCC1CF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-23",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "762E730B4147006DF5974B19F2E7E5FB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-25",
+   "mandante": "Toledo EC",
+   "placar": "0-2",
+   "visitante": "Paraná",
+   "code": "B52755FBEEF93C020CD0DDA53C0F58A1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-25",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "SC Campo Mourão",
+   "code": "9A963E25B87555BEB63DA6470DD0F5D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-26",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "8818B0F29C785D4DD163E4D5114763E0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-26",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "C52236C8854E4B822E73D0146417F089",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-26",
+   "mandante": "Batel",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "98023726B494872566313320F490F11C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-26",
+   "mandante": "Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Goioerê",
+   "code": "78FEEE921689C32156F45A3B6E566F99",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-26",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "127FECA53523F8CA1AC5622014861377",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-26",
+   "mandante": "Pato Branco",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "9F149B63D5B32A25BD56063234D2506E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-26",
+   "mandante": "Operário",
+   "placar": "2-0",
+   "visitante": "Platinense",
+   "code": "A5AA5746174D2D320395FDFB26406150",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-07-26",
+   "mandante": "Londrina",
+   "placar": "2-2",
+   "visitante": "Matsubara",
+   "code": "0A3B5E00ED937C3B13CA93956B5C2462",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-01",
+   "mandante": "Paraná",
+   "placar": "4-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "32A2C2FA1A1ADB4C8A1C6610C4CDAD05",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-02",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Pato Branco",
+   "code": "43DBD888F5753000427E9582C8BB2AC3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-02",
+   "mandante": "Matsubara",
+   "placar": "0-3",
+   "visitante": "Atlético",
+   "code": "A32CA5004D029E96495FA81DFE9139CA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-02",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "BC47EF8AFB90F68DC65AE63CE06DFC94",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-02",
+   "mandante": "Apucarana AC",
+   "placar": "3-0",
+   "visitante": "Grêmio Maringá",
+   "code": "277CAD3BAED48BD63261ADA6955C288C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-02",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Toledo EC",
+   "code": "57C782D76D1C45253FEA9DBBF3F3EE66",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-02",
+   "mandante": "Platinense",
+   "placar": "4-0",
+   "visitante": "Iguaçu EC",
+   "code": "62EAE90033AF6C56FB494B43CEE20267",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-02",
+   "mandante": "Goioerê",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "0CFC71BAC410E3104E402E17616B42FB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-02",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-2",
+   "visitante": "Batel",
+   "code": "904DC35801DFEFCC7099E84597DB50E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-02",
+   "mandante": "Comercial",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "A20B794D32A2A5DF1A703D22208B26B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-05",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "E9165BF5A5D7B0704389377B840FDCDE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-09",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "4454B215AA788BF933A19505AE80E899",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-09",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "AB2A462755801C602E41FAA0DC0862B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-09",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "876666A969245B94EB70A31E2300A612",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-09",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "82B61E0E6E8AD6310A4F6A8BBF9DB760",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-09",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "0694800827CB039062835C5E780A7145",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-09",
+   "mandante": "Matsubara",
+   "placar": "4-1",
+   "visitante": "Goioerê",
+   "code": "F10B7D2FB92848B3FD2F05159ADFA7B5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-09",
+   "mandante": "Toledo EC",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "code": "81B7DF953BB498A0574666547BC89467",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-09",
+   "mandante": "Umuarama FC",
+   "placar": "2-0",
+   "visitante": "Platinense",
+   "code": "9A4D5518D9FCB511B7A99B0BD06DAFEF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-09",
+   "mandante": "Batel",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "8DB71A9C840A4431F36E8C773753E06C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-09",
+   "mandante": "Iguaçu EC",
+   "placar": "2-2",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "0A82D76776A5666250274BD6D89C18BE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-16",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "2582553C4F92A6B1F0C0B895EE6EA929",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-16",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "98335984AFDEED66857B4FE0A7EFD263",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-16",
+   "mandante": "Umuarama FC",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "8A4618A612063944F813C9578133D1DB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-16",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-2",
+   "visitante": "Apucarana AC",
+   "code": "E2BF937707CC0CA1A6662B20FBB44D17",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-16",
+   "mandante": "Comercial",
+   "placar": "1-4",
+   "visitante": "União Bandeirante",
+   "code": "BDD3280F3D0883B67CD1DD20AA8D2865",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-16",
+   "mandante": "Goioerê",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "939A3883A170AC64F4EE755519E1B789",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-16",
+   "mandante": "Platinense",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "3DDE68D6011751CB1FFAE65198DEB0BB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-16",
+   "mandante": "Pato Branco",
+   "placar": "1-2",
+   "visitante": "Cascavel EC",
+   "code": "6B6A0278C12FD1EE2CDE4B70A8E78FEA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-16",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "3-0",
+   "visitante": "Batel",
+   "code": "936049E8D4C4CFB0B48D2906FFB02B38",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-19",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Toledo EC",
+   "code": "CB3781B7C0DE583E2F7101A3C5DF723D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-22",
+   "mandante": "Paraná",
+   "placar": "2-1",
+   "visitante": "Umuarama FC",
+   "code": "8DA33F5F268A98C0050308E04BBC7F9D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-23",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "D5841C86CCABC216B4F960AEE3226900",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-23",
+   "mandante": "Batel",
+   "placar": "0-3",
+   "visitante": "Atlético",
+   "code": "D8AEA20CB644C0592F84E3EE6CDF7841",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-23",
+   "mandante": "Operário",
+   "placar": "4-0",
+   "visitante": "Comercial",
+   "code": "AB82BE51A5F343B8E77A22796D8433F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-23",
+   "mandante": "União Bandeirante",
+   "placar": "0-3",
+   "visitante": "Matsubara",
+   "code": "E6425631A3FE234BC98E7CF7291B0A7F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-23",
+   "mandante": "Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "SC Campo Mourão",
+   "code": "D64C4C10E693457B11E18C930D3965B0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-23",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "560ED35D8F1B369A730A8BE2285DE542",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-23",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Pato Branco",
+   "code": "66FC87A74A6E60D7D3D7856515B1FF93",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-23",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "451F57BEECDFC60170F83910D9A392D5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-23",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Goioerê",
+   "code": "F4311F4AC7C7ABAC4B8692549D8661E9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-26",
+   "mandante": "Paraná",
+   "placar": "3-1",
+   "visitante": "Iguaçu EC",
+   "code": "7A8B0F10AF52CFE68F2977DD6FBDF9F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-30",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Operário",
+   "code": "410218DC829D7A4D2A90A5B70F433CFF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-30",
+   "mandante": "Apucarana AC",
+   "placar": "1-2",
+   "visitante": "União Bandeirante",
+   "code": "C203DCA8DAA856857165151A87FA9587",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-30",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "985FFA4300C672F786D4FB17D72D421B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-30",
+   "mandante": "Matsubara",
+   "placar": "3-1",
+   "visitante": "Iguaçu EC",
+   "code": "3D153289DFD27E008F5B064A991947D1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-30",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-1",
+   "visitante": "Umuarama FC",
+   "code": "446079565E4690AD9A925C5C0FB339C5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-30",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "0C9F5CBF83C39193734E24B230291D5D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-30",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-0",
+   "visitante": "Goioerê",
+   "code": "BC5BDDCBE6E035C304434E3357E978CD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-30",
+   "mandante": "Batel",
+   "placar": "0-0",
+   "visitante": "Platinense",
+   "code": "B3E1C259A00050422201F46051D04248",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-30",
+   "mandante": "Pato Branco",
+   "placar": "0-2",
+   "visitante": "Toledo EC",
+   "code": "2E62032C950D7BD8F5EB1827F36419CA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-08-30",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "12A18DDBBAE79F27AE025F609FF240E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-03",
+   "mandante": "Umuarama FC",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "code": "6A896035EF7F5533D2747F0866EDBC13",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-05",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "2F89577F9661EB1340F48576DB6FE4B7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-06",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "F789535C1C7D19FDC92339C9BB482079",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-06",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "EC67CF8919125C44925581734232F563",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-06",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "SC Campo Mourão",
+   "code": "B4037296F3A3A28F05AC0040F14CEA02",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-06",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Iguaçu EC",
+   "code": "753798119E6C82F56A6BD737749A56C5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-06",
+   "mandante": "Londrina",
+   "placar": "3-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "1B8DFD09C1FC22FE47980F3E87D8089F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-06",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Toledo EC",
+   "code": "A0A65F32F538DE715D521233E6FBDB8B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-06",
+   "mandante": "Goioerê",
+   "placar": "0-0",
+   "visitante": "Batel",
+   "code": "976C6928E15F20EEFF2F47ED850E2832",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-06",
+   "mandante": "Pato Branco",
+   "placar": "1-2",
+   "visitante": "Platinense",
+   "code": "1597006A7B0D201EBFE069BBC6692B24",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-12",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Goioerê",
+   "code": "2AEF7A9DB6565C35AC5ABA731DA60A5D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-13",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "151E485BFEDB4A3B412B8E14BE65556B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-13",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-2",
+   "visitante": "Matsubara",
+   "code": "633424F8A2FFBA38FA97BF4CB67B41C4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-13",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Umuarama FC",
+   "code": "398A8B3EAADC8BE1373370918070A430",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-13",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "Iguaçu EC",
+   "code": "D460702B2E59AD3855B305092B1756A3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-13",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-1",
+   "visitante": "Londrina",
+   "code": "A0AB16D740448F0C22A38006D7AD7703",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-13",
+   "mandante": "Platinense",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "29FEFB2FAB4A167FF007297B1F9A05FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-13",
+   "mandante": "Batel",
+   "placar": "4-2",
+   "visitante": "Pato Branco",
+   "code": "DBBA5FBCE2E75ECC8B7D596CC45E2518",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-13",
+   "mandante": "Toledo EC",
+   "placar": "3-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "33384DC286FA1350815CFE47542DB12F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-13",
+   "mandante": "Paraná",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "14D8E3EBB09AD551783E09C6534CA5DF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-20",
+   "mandante": "Umuarama FC",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "914B7192CB1739D3EDB10C7D3ED7D654",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-20",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "9B1C6E37051219C1FB5FD15E76A91982",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-20",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "SC Campo Mourão",
+   "code": "E4679C86012D4640FBFACFDF558CF2D9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-20",
+   "mandante": "Iguaçu EC",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "22619DF88C15775766917B9C06736C15",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-20",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "0441740A2312273724EF466AA8A4CD3D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-20",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "9A4C8F6025DB570D186A61ED7432F003",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-20",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "2-3",
+   "visitante": "Grêmio Maringá",
+   "code": "00F8DEB5DEDF511891D34717E446369D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-20",
+   "mandante": "Toledo EC",
+   "placar": "2-1",
+   "visitante": "Batel",
+   "code": "FCBABA33CD636F41C75C1AB1FC5790A8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-20",
+   "mandante": "Goioerê",
+   "placar": "0-0",
+   "visitante": "Platinense",
+   "code": "61D953C35C63DE7333E5E099BA017F9E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-23",
+   "mandante": "Paraná",
+   "placar": "3-0",
+   "visitante": "Matsubara",
+   "code": "AE8767CB659E6AF900A89867D1DCDB18",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-26",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Pato Branco",
+   "code": "C2114A006BC01BFD6E75BA8570AEC4AB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-27",
+   "mandante": "Matsubara",
+   "placar": "4-1",
+   "visitante": "Comercial",
+   "code": "974088C27AD9BA47D461B04E2DDF6996",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-27",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "B12BBF45385EEF88DC8C1A7E71F8D577",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-27",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "4DF16A142EBD96C3BB1EC5720C6DB225",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-27",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Umuarama FC",
+   "code": "7F1985B241DE3194617536028D77A531",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-27",
+   "mandante": "Coritiba",
+   "placar": "3-2",
+   "visitante": "União Bandeirante",
+   "code": "886D6C4190AB9C4DA7EF53AA3709F985",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-27",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Toledo EC",
+   "code": "B1CD0254253BCCE0A853558362D61440",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-27",
+   "mandante": "Grêmio Maringá",
+   "placar": "4-0",
+   "visitante": "Cascavel EC",
+   "code": "829C4A724FEBAA375D154BCAB25F9C90",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-27",
+   "mandante": "Londrina",
+   "placar": "4-0",
+   "visitante": "Batel",
+   "code": "E9BE106057E970AE47215479FEBA80B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-27",
+   "mandante": "Goioerê",
+   "placar": "0-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "0F6B0CA4026D60A9E95456DBB8AB5C70",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-30",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "A305E4AA7007B40E150D20981E9CFDA7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-30",
+   "mandante": "Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "DBC5CAC0CE7A446E1CD21341C761152A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-30",
+   "mandante": "Toledo EC",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "719D9CEF24FD57CC1451151456279E5E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-30",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "SC Campo Mourão",
+   "code": "0D55A69C2CB375ACCBC89E312020C950",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-30",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Platinense",
+   "code": "EE4EEC879CDA8B33B1EE2E2DACC6EB98",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-30",
+   "mandante": "Pato Branco",
+   "placar": "2-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "31F329751F4987484E87B5FEBF983B22",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-30",
+   "mandante": "Cascavel EC",
+   "placar": "3-1",
+   "visitante": "Goioerê",
+   "code": "6379CB63BA72AD367816E9B22D1E61A0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-30",
+   "mandante": "Batel",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "03F288F5C2CF4C3760E55711114B4C17",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-09-30",
+   "mandante": "Umuarama FC",
+   "placar": "3-0",
+   "visitante": "Matsubara",
+   "code": "76679682025FC94BE18E8C969E052F8E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-01",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "8A62E6790AAB1065142045F222E895FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-04",
+   "mandante": "Operário",
+   "placar": "0-1",
+   "visitante": "SC Campo Mourão",
+   "code": "01FA434998F27DCB34CAC81AE986EED2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-04",
+   "mandante": "Coritiba",
+   "placar": "4-0",
+   "visitante": "Comercial",
+   "code": "A078D691A88001078FA88F66760FE941",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-04",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "C0CB68256401F656389C8D6CD9AA5B80",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-04",
+   "mandante": "Iguaçu EC",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "FA70743F41F39F106947AB62002E4702",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-04",
+   "mandante": "Matsubara",
+   "placar": "2-3",
+   "visitante": "Apucarana AC",
+   "code": "AF1A715FABA18B635E0C4346712ED125",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-04",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-1",
+   "visitante": "Toledo EC",
+   "code": "A62FF91F0290CEC69F77ACAC444AD9CD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-04",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "68D19E565F3557DD047BB659338EE244",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-04",
+   "mandante": "Goioerê",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "CAA0B62FC1490E49F2C0002AD301AB3E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-04",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "5C763DFB7C9058BAA9FB611FF9A49385",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1992-10-05",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "AD37C1D9F5C0EA8C960100111B3E8D33",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-11",
+   "mandante": "Operário",
+   "placar": "2-3",
+   "visitante": "Paraná",
+   "code": "1201252619C3B8EB4201DB27AB209D61",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-11",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "E8D3F70CE3B8B61516469D176F36B9A5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-11",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "0A8C09450A7ABDA12B217A59AF75AF7D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-11",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Coritiba",
+   "code": "CC190A7AC6078237E816DDD4B437F2FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-18",
+   "mandante": "Paraná",
+   "placar": "4-2",
+   "visitante": "Cascavel EC",
+   "code": "0C7485533873C73EAE8A277A20907E38",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-18",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "7786CC66C8458E3F0EFBFF8D3433B2AA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-18",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "C28B802D57DECE697EF03A762E877D17",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-18",
+   "mandante": "Matsubara",
+   "placar": "1-2",
+   "visitante": "União Bandeirante",
+   "code": "D2915123350FC43CC40840F36A2CBA17",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-25",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "FD79D86F5A0A6F14137E196B2C47D5C7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-25",
+   "mandante": "Cascavel EC",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "AA1C1233B0E5DC9FC25FC0700C52FCFD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-25",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "769FB700ECE57FBCA2B70463EA32310D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-25",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "C6583BC0F3FC45FE0E1B8FE1CDDACF94",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-30",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "7E51C71088FBF3CA39D89E1ABCB56C92",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-10-31",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "3D4033D9FB857A39784F929A88BB63C2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-11-01",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "0BEAA9959854E305E8D2A8C78666DA24",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-11-01",
+   "mandante": "Coritiba",
+   "placar": "4-3",
+   "visitante": "Matsubara",
+   "code": "997587F42E922E98256AFC7C8D37E5D3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-11-08",
+   "mandante": "Cascavel EC",
+   "placar": "1-4",
+   "visitante": "Paraná",
+   "code": "91BFE39C1C5A7B635A9D6D12768E5650",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-11-08",
+   "mandante": "Londrina",
+   "placar": "3-1",
+   "visitante": "Operário",
+   "code": "C3431C09B52770A5EBC724559D0A0018",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-11-08",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "2BDE3BD92C542AA8EA5F444959280241",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-11-08",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "3F482FF535FC099ECC1DEC00CF76AE4A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-11-14",
+   "mandante": "Paraná",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "0E5B007FE0E2E437AD2421000B9A1DD3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-11-15",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "33D6F4C43CE9B8AC168E1C3A1C6311F1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-11-15",
+   "mandante": "União Bandeirante",
+   "placar": "3-2",
+   "visitante": "Coritiba",
+   "code": "48BF9BE552C1546EB6567AF7FFA393A3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1992-11-15",
+   "mandante": "Matsubara",
+   "placar": "2-3",
+   "visitante": "Atlético",
+   "code": "BA4C898F660197D62F0C2459CCB44EAD",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1992-11-22",
+   "mandante": "Paraná",
+   "placar": "1-3",
+   "visitante": "União Bandeirante",
+   "code": "F9C9D583D6FF691B28E74763038A6E7E",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1992-11-22",
+   "mandante": "Londrina",
+   "placar": "3-1",
+   "visitante": "Atlético",
+   "code": "56ED0A98881C54B088E442EE3914642D",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1992-11-28",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "BF5A0E1C8946CAFE2C76CED4E51621B1",
+   "nota": "[Pen 3-4]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1992-11-29",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "6F8ACDAA551DFB9008124CADA7017B53",
+   "nota": "[Pen 3-5]"
+  },
+  {
+   "fase": "Final",
+   "data": "1992-12-06",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "BB1186EE78475E7E2F6013E128998124",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1992-12-13",
+   "mandante": "Londrina",
+   "placar": "2-2",
+   "visitante": "União Bandeirante",
+   "code": "B9941835EBF71389A6A78312F0CFBF18",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1992-12-19",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "62C86FF664615B3E90BE12CDA6AB548D",
+   "nota": "[João Neves] [Londrina campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9DDD5B4FA095936687B4A32D8EDFEF1E&lang=pt-br",
+ "temporada_fn": "1992",
+ "campeao_fn": "Londrina",
+ "vice_fn": "União Bandeirante",
+ "campeao": "Londrina"
+}

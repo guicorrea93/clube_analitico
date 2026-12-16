@@ -1,0 +1,60 @@
+{
+ "jogos_registrados": "5",
+ "jogos_com_resultado": "5",
+ "gols": "29",
+ "completude": "56.50",
+ "artilheiro": null,
+ "observacoes": "Coritiba campeão e Olinda vice-campeão",
+ "jogos": [
+  {
+   "fase": "1ª Fase - Quartas de Final",
+   "data": "1936-02-09",
+   "mandante": "Oceania",
+   "placar": "4-3",
+   "visitante": "Matarazzo",
+   "code": "C4AB192F3E061417007BB5B5F44B1B18",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quartas de Final",
+   "data": "1936-02-09",
+   "mandante": "Olinda",
+   "placar": "5-3",
+   "visitante": "União(UV)",
+   "code": "43C52C6E2CA6E66666E35D2CA838AC65",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1936-02-16",
+   "mandante": "Olinda",
+   "placar": "6-3",
+   "visitante": "Oceania",
+   "code": "6ABA641B4C94F8DB92A3AC1D84F886C2",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1936-03-01",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Olinda",
+   "code": "C89B99238AA17BC4A4B0D56254A7EC72",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1936-03-08",
+   "mandante": "Olinda",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "F806CCDA057D6B23F4555A2567415F9B",
+   "nota": "[Em Ponta Grossa]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=E4A6FD803DA15B094B091CE7B76410BA&lang=pt-br",
+ "temporada_fn": "1935",
+ "campeao_fn": "Coritiba",
+ "vice_fn": "Olinda",
+ "campeao": "Coritiba"
+}

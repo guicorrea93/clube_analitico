@@ -1,0 +1,1300 @@
+{
+ "jogos_registrados": "161",
+ "jogos_com_resultado": "161",
+ "gols": "340",
+ "completude": "56.74",
+ "campeao": "Vitória",
+ "artilheiro": "João Daniel (Bahia) 13 gols",
+ "observacoes": "Pesquisa: Marcelo Leme de Arruda, Marcos Lacerda Queiroz, Marcos Nascimento, Gerson Rodrigues Fonte: Revista Placar, RSSSF Brasil",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-02",
+   "mandante": "Palestra",
+   "placar": "0-1",
+   "visitante": "Itabuna",
+   "nota": "[Dúvida] [0-1 (Revista Placar) ou 1-1 (RSSSF)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-06",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-06",
+   "mandante": "Ilhéus FR",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-06",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-09",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-09",
+   "mandante": "Galícia",
+   "placar": "1-1",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-18",
+   "mandante": "Bahia",
+   "placar": "2-2",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-18",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-20",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-20",
+   "mandante": "Conquista EC",
+   "placar": "1-0",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-20",
+   "mandante": "Leônico",
+   "placar": "1-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-20",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-20",
+   "mandante": "Itabuna",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-23",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-23",
+   "mandante": "Galícia",
+   "placar": "0-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-27",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-27",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-27",
+   "mandante": "Jequié",
+   "placar": "2-0",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-27",
+   "mandante": "Conquista EC",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-02-27",
+   "mandante": "Itabuna",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-01",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-01",
+   "mandante": "Leônico",
+   "placar": "0-0",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-05",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-05",
+   "mandante": "Bahia",
+   "placar": "5-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-05",
+   "mandante": "Jequié",
+   "placar": "2-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-05",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-05",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-05",
+   "mandante": "Ilhéus FR",
+   "placar": "1-1",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-08",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-08",
+   "mandante": "Leônico",
+   "placar": "0-0",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-12",
+   "mandante": "Vitória",
+   "placar": "5-0",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-12",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-12",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-12",
+   "mandante": "Conquista EC",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-12",
+   "mandante": "Jequié",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-12",
+   "mandante": "Itabuna",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-15",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-15",
+   "mandante": "Ypiranga",
+   "placar": "3-2",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-19",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-19",
+   "mandante": "Galícia",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-19",
+   "mandante": "Jequié",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-19",
+   "mandante": "Conquista EC",
+   "placar": "0-2",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-19",
+   "mandante": "Itabuna",
+   "placar": "3-1",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-22",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-22",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-26",
+   "mandante": "Bahia",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-26",
+   "mandante": "Ilhéus FR",
+   "placar": "1-2",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-26",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-26",
+   "mandante": "Conquista EC",
+   "placar": "2-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-29",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-03-29",
+   "mandante": "Botafogo",
+   "placar": "6-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-02",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-02",
+   "mandante": "Palestra",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-02",
+   "mandante": "Fluminense",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-02",
+   "mandante": "Itabuna",
+   "placar": "5-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-05",
+   "mandante": "Galícia",
+   "placar": "2-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-05",
+   "mandante": "Botafogo",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-09",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-09",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-09",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-09",
+   "mandante": "Jequié",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": "[Dúvida] [1-0 (Revista Placar) ou 1-1 (RSSSF)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-09",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-09",
+   "mandante": "Ypiranga",
+   "placar": "4-2",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-12",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-12",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-16",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-16",
+   "mandante": "Palestra",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-16",
+   "mandante": "Ilhéus FR",
+   "placar": "0-4",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-16",
+   "mandante": "Jequié",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-16",
+   "mandante": "Fluminense",
+   "placar": "0-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-20",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-20",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-20",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-23",
+   "mandante": "Ilhéus FR",
+   "placar": "1-1",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-23",
+   "mandante": "Conquista EC",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-23",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-27",
+   "mandante": "Conquista EC",
+   "placar": "0-0",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-04-27",
+   "mandante": "Ilhéus FR",
+   "placar": "0-3",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Jogo Desempate",
+   "data": "1972-04-23",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Bahia conquistou o 1º turno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-04-30",
+   "mandante": "Galícia",
+   "placar": "2-4",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-04-30",
+   "mandante": "Jequié",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-04-30",
+   "mandante": "Itabuna",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-04-30",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-04-30",
+   "mandante": "Conquista EC",
+   "placar": "0-1",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-04-30",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-03",
+   "mandante": "Vitória",
+   "placar": "3-1",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-03",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-07",
+   "mandante": "Bahia",
+   "placar": "5-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-07",
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-07",
+   "mandante": "Palestra",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-07",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-07",
+   "mandante": "Ilhéus FR",
+   "placar": "1-2",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-11",
+   "mandante": "Leônico",
+   "placar": "1-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-11",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-14",
+   "mandante": "Itabuna",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-14",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-14",
+   "mandante": "Palestra",
+   "placar": "2-0",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-14",
+   "mandante": "Conquista EC",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-17",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-17",
+   "mandante": "Galícia",
+   "placar": "2-2",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-21",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-21",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-21",
+   "mandante": "Jequié",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-21",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-21",
+   "mandante": "Palestra",
+   "placar": "1-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-21",
+   "mandante": "Fluminense",
+   "placar": "3-1",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-24",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-24",
+   "mandante": "Palestra",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-28",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-28",
+   "mandante": "Leônico",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-28",
+   "mandante": "Jequié",
+   "placar": "2-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-28",
+   "mandante": "Ilhéus FR",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-28",
+   "mandante": "Conquista EC",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-05-28",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-06-01",
+   "mandante": "Ilhéus FR",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1972-06-04",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": "[Pro 1-0] [Vitória conquistou o 2º turno]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-06",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-06",
+   "mandante": "Palestra",
+   "placar": "1-2",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-08",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-08",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-09",
+   "mandante": "Jequié",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": "[Pim 81 | Osni 58]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-09",
+   "mandante": "Conquista EC",
+   "placar": "0-2",
+   "visitante": "Galícia",
+   "nota": "[Luís Rodrigo 25, Tonho 89]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-09",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-09",
+   "mandante": "Ilhéus FR",
+   "placar": "0-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-12",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-16",
+   "mandante": "Botafogo",
+   "placar": "3-3",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-16",
+   "mandante": "Galícia",
+   "placar": "1-2",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-16",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-16",
+   "mandante": "Conquista EC",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-16",
+   "mandante": "Itabuna",
+   "placar": "4-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-19",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-19",
+   "mandante": "Galícia",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-23",
+   "mandante": "Leônico",
+   "placar": "0-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-23",
+   "mandante": "Botafogo",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-23",
+   "mandante": "Jequié",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-23",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-23",
+   "mandante": "Ilhéus FR",
+   "placar": "0-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-26",
+   "mandante": "Palestra",
+   "placar": "1-3",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-26",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-30",
+   "mandante": "Jequié",
+   "placar": "2-1",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-30",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-30",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-07-30",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-02",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-02",
+   "mandante": "Bahia",
+   "placar": "5-0",
+   "visitante": "Palestra",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-06",
+   "mandante": "Galícia",
+   "placar": "1-0",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-06",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-06",
+   "mandante": "Conquista EC",
+   "placar": "1-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-06",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-09",
+   "mandante": "Palestra",
+   "placar": "0-1",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-09",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-13",
+   "mandante": "Botafogo",
+   "placar": "0-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-13",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-13",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-13",
+   "mandante": "Itabuna",
+   "placar": "1-2",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-13",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-16",
+   "mandante": "Galícia",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-16",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Final",
+   "data": "1972-08-20",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": "[Pro 0-0] [Pen 5-4] [Bahia conquistou o 3º turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1972-12-10",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1972-12-17",
+   "mandante": "Vitória",
+   "placar": "3-1",
+   "visitante": "Bahia",
+   "nota": "[Vitória campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8EB4C19AB648B16EA6BA927C7C37000D&lang=pt-br"
+}

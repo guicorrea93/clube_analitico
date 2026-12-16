@@ -1,0 +1,2472 @@
+{
+ "jogos_registrados": "273",
+ "jogos_com_resultado": "273",
+ "gols": "583",
+ "completude": "55.50",
+ "artilheiro": "Chicão (Coritiba), Tico (Matsubara) 20 gols",
+ "observacoes": "Atlético e Grêmio Maringá ganharam 1 ponto extra na 2º Fase por vencerem o 1º e 2º Turnos do grupo BRANCO Coritiba ganhou 2 pontos extras na 2º Fase por vencer os 2 Turnos do grupo AZUL",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Paraná",
+   "code": "7D49736DE7B21113110FAF3727F4C88C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Maringá AC",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "351860ECDA7CFEA2873A2973CEAC4D8B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Matsubara",
+   "placar": "3-0",
+   "visitante": "Batel",
+   "code": "E9700F3D919AD7A6FA13C436113391D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "União Bandeirante",
+   "placar": "3-0",
+   "visitante": "9 de Julho",
+   "code": "634A94B0D40A3253EA9AC74B840753A5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Pato Branco",
+   "code": "E396B5B7A5EE77CB2C0F651E627E4572",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "3B0A92412437E8A4C78A58B67E8B69C7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Apucarana AC",
+   "placar": "3-0",
+   "visitante": "Platinense",
+   "code": "F7E9DF40589A990C0147CB10FF6A83BD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "96AF7C763ED7C3294ECC188679198724",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Operário",
+   "placar": "2-0",
+   "visitante": "Arapongas",
+   "code": "21F554863B001AA292C2E7A2A33D9978",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "9E9EC68C26559724772B481A4705750D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-10",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "981EE8955439C1150809683B661E4848",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "9 de Julho",
+   "placar": "0-3",
+   "visitante": "Coritiba",
+   "code": "45B604A3D9675D4D4466A1A06980D30C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Maringá AC",
+   "code": "BD2341BD604CB088088705A61BEC6BFB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "915C308B0C083C837C61C5F98FDCA545",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Batel",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "07B4428399718EE429F2F174909352D9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "94254628F8562ADF3E3799AD552C964D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Platinense",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "8CBD93F6B54828AEB6C19090E7EEC012",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-2",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "E05B122CB167CF2FEF5772E909E24F9C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Umuarama FC",
+   "code": "0606BEF295465ACFAEFA27C021866D2A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Arapongas",
+   "placar": "1-0",
+   "visitante": "SC Campo Mourão",
+   "code": "228EEA5E1D23DF0F1E78B6478E9B3793",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-17",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Maringá AC",
+   "code": "1659FE9D255B3F743E30313989E7D7BD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Coritiba",
+   "placar": "6-2",
+   "visitante": "Pato Branco",
+   "code": "C41A2A640518B6A2F8F3A0CEC5B20DCC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "1E1C2BB4F0BCF8210FF141AE43BACDB8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Toledo EC",
+   "code": "B63AEC6D11C37758040FCA1AAC71AC01",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Cascavel EC",
+   "placar": "3-2",
+   "visitante": "9 de Julho",
+   "code": "50B72430078DB43AFC3AF9CACB7DE0BA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "3999E5E31A9D7BC23B7E80C2FB3B0C77",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "08CC200CA2548273EFCC9030EBAD2AFF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "32CD0805E0529F653B17312B47A42A16",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-0",
+   "visitante": "Operário",
+   "code": "824FB762C13A313F233617BC33F0E391",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Arapongas",
+   "code": "509C07495D0CE02645CF73D0039287E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-22",
+   "mandante": "Maringá AC",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "6972D6A311DC06643077A27E9280EF61",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-22",
+   "mandante": "Paraná",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "4014847FE09611D3F2F6A4EB5958446E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-23",
+   "mandante": "Pato Branco",
+   "placar": "3-0",
+   "visitante": "Toledo EC",
+   "code": "802219D2F93E52C07EA19D643F3C8558",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-24",
+   "mandante": "Batel",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "EDE02C7AF2B0B08B929AF77CF8453A88",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-24",
+   "mandante": "9 de Julho",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "44CEEF9D16DE9798F0C320B1B8710A23",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-24",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "5E10B5710D0E012AEC30BA2243FCD25E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-24",
+   "mandante": "Umuarama FC",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "DCC25A6DA6A2763A7BF6802A829BBC41",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-24",
+   "mandante": "Arapongas",
+   "placar": "0-0",
+   "visitante": "Iguaçu EC",
+   "code": "C3180D63D579B527D5A9520658E16C0B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-24",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "CA394C8FC50FBE0891416F71BC8ADA72",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-02-24",
+   "mandante": "Platinense",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá",
+   "code": "AD0AA43BEC1AB173A6EF40289278279E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-03",
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "Platinense",
+   "code": "A126B943CB0BAB0ED587CC62866560E5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Maringá AC",
+   "code": "DA12CEC3D6A31739B1997C240D350441",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "E110741B3C8CA24BC4B2EE9C7A2FAC17",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-04",
+   "mandante": "União Bandeirante",
+   "placar": "0-2",
+   "visitante": "Matsubara",
+   "code": "02F08D46234A60DBD9ABB0548D699538",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Batel",
+   "code": "1FC1EEEA34CED778ABD1DF86185E3D51",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Toledo EC",
+   "placar": "0-3",
+   "visitante": "Paraná",
+   "code": "26547757CC2B7C1BD4BC9D74379040DE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Operário",
+   "placar": "3-1",
+   "visitante": "Iguaçu EC",
+   "code": "57D1C0104BACCBAE0E7BCE0DD40513E2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "Arapongas",
+   "code": "91FEE9DEB439F6CDA819F33B6D0C9FEE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-0",
+   "visitante": "Paranavaí",
+   "code": "E1F87561D5206FEEAF246904B63E2C3D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "SC Campo Mourão",
+   "code": "51F6692159D3FBDF19A3FE9B2EFDE218",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-10",
+   "mandante": "Paraná",
+   "placar": "2-1",
+   "visitante": "9 de Julho",
+   "code": "414D1D6CFEC62B535F75961004B3E7ED",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Matsubara",
+   "placar": "3-2",
+   "visitante": "Coritiba",
+   "code": "60D7B43E2A05582966F6C8DF236C0141",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "9D790F7444B67300165EA66FFEBA6188",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Batel",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "D4FB688EF8F16F7E01EE86EEDF4CCD43",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Maringá AC",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "B2BA14026B2AA7D0E957473C16A800E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Arapongas",
+   "code": "78981C173A42D847049D0031B1BFFFC4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "80B5AB7A0801DC37A7D72C936FF3039B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-11",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "CE47B128E7A5DDDD7A2F70C78A16784A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Iguaçu EC",
+   "placar": "1-2",
+   "visitante": "Apucarana AC",
+   "code": "E61AEF0AC62EAD9734056A0C56E5DB5E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Platinense",
+   "placar": "5-2",
+   "visitante": "Paranavaí",
+   "code": "96A0249A03BF892EFAA30933E7C5EA8C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-14",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "C03C9FF3714A940AA1DDE99AB1AE5C25",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-14",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "54D70418676B1108712B45E0058DA696",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-14",
+   "mandante": "Batel",
+   "placar": "3-2",
+   "visitante": "Pato Branco",
+   "code": "BFE57E110FC4E674ACCBEFCF4335390C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-14",
+   "mandante": "9 de Julho",
+   "placar": "0-2",
+   "visitante": "Toledo EC",
+   "code": "A9538B56D136EAAA26D9BD8F9CF59171",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-14",
+   "mandante": "Maringá AC",
+   "placar": "0-0",
+   "visitante": "Paraná",
+   "code": "24C52EA456DB66B35F0C45D28AE61EFA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-15",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "BE37154A2906356B94849F61308E846B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-15",
+   "mandante": "Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Umuarama FC",
+   "code": "CEDC0B4BAB52E84D6BB484009B97E012",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-15",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "0B5B7D9AD3631E21A90771ED1594D72F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-15",
+   "mandante": "Arapongas",
+   "placar": "0-0",
+   "visitante": "Platinense",
+   "code": "37EC5B933DE4C35FFDFBAF33D0B0E330",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-15",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "5DE598129DCD1C17E0627D995AE850D7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Toledo EC",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "C15A4CCC0EE5978DB99AF1BCBDEEFD4F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "33C17E22AF2FB3DA2DBA74333549B21A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Paraná",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "57C860A9699E2C00C9B722437657639A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Maringá AC",
+   "code": "FD145EF0F3E13BB6C8B2587FB577F193",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-18",
+   "mandante": "9 de Julho",
+   "placar": "2-0",
+   "visitante": "Batel",
+   "code": "614CB272FC5A6A2F0C2C0E6C303782D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "B250E1C7EFAC256C924E67D5FF548E2D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Paranavaí",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "A742FDD514E9F3CFD36497F5361596C1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-18",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "9FE7115DC0C76A7DCA200804F2B0F87A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Umuarama FC",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "384C0DBE93EFCCA7E6DE40FFF03F1648",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-0",
+   "visitante": "Arapongas",
+   "code": "CA6C056AD6660912083268B605579C1A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-21",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "AEF17E959ABA1C910B14F66F4E7D6F05",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-21",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Toledo EC",
+   "code": "7316C21601EC28223FAFD37CF715DDEB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-21",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Matsubara",
+   "code": "79E95738553F18D173B2B02C205734B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-21",
+   "mandante": "Batel",
+   "placar": "2-1",
+   "visitante": "Maringá AC",
+   "code": "71D4A63AC62F89B15138A7900C9DD890",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-21",
+   "mandante": "Pato Branco",
+   "placar": "2-0",
+   "visitante": "9 de Julho",
+   "code": "A2C740F49955C2424D05A9FDA3E67321",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-22",
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "Paranavaí",
+   "code": "DA6691B66B23386527BA7D52B97AAE66",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-22",
+   "mandante": "Operário",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "82F2A4B57BADF4D4E4261A37CBF965D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-22",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "SC Campo Mourão",
+   "code": "452E621B9CADAC434660EFE5C01AC7C2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-22",
+   "mandante": "Arapongas",
+   "placar": "3-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "E446FBF52658ABE4820B71A046A482AF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-22",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Iguaçu EC",
+   "code": "8A00E1B0D0D2C09C72E4007DC3AD1526",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-24",
+   "mandante": "Matsubara",
+   "placar": "3-1",
+   "visitante": "Toledo EC",
+   "code": "5B93863B3E08059A1C8906454E719B6D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Londrina",
+   "placar": "0-3",
+   "visitante": "Coritiba",
+   "code": "826688C0C0978B59C4D2E5C0E3F279EE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Maringá AC",
+   "placar": "0-0",
+   "visitante": "9 de Julho",
+   "code": "85DDD3C952CEFCA2E4C497C81106BC10",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Paraná",
+   "placar": "2-2",
+   "visitante": "Batel",
+   "code": "3D381D7B000FFB5001C8187DBCC00E32",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Pato Branco",
+   "code": "277BD031870815EC17FE388683ED5EC3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Iguaçu EC",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "6CDCED0E64AE406FFB83F1DCD76CCEED",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Apucarana AC",
+   "placar": "1-2",
+   "visitante": "Grêmio Maringá",
+   "code": "5385800DDCD672EC0E75B9E0A6CA2E70",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Operário",
+   "placar": "3-0",
+   "visitante": "Umuarama FC",
+   "code": "45FAC1F45DD03E8F4343DDD9AF57C1FD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Arapongas",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "AB5AF3ED2F8EEEC0A522BFD4F6D70F25",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Platinense",
+   "placar": "4-1",
+   "visitante": "SC Campo Mourão",
+   "code": "D2B6728F555A1FB75E3F3D9AC190EA34",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "E00008A9EA69191C3D268EEE8CDDC586",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "9E5CA5712AABDA183D9FD043782A54FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "9 de Julho",
+   "placar": "1-4",
+   "visitante": "Matsubara",
+   "code": "01C57CACCC99E42B392AB53130989F3B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Toledo EC",
+   "placar": "1-1",
+   "visitante": "Batel",
+   "code": "60F79D13BDD26D2827E5960D1650A86C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "Paraná",
+   "code": "D87F8EA735111E3A04FDC08703AAFE87",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Umuarama FC",
+   "code": "2CF9AB2D323658C6519D00A58B448567",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "338E0EB89D1AF0D8A20D0BDE6004D743",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "687E3FBEF322E802EEBB87A0A0BF8438",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-2",
+   "visitante": "Platinense",
+   "code": "49BBCA29F324A47147AC1C2C24E9EA69",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Paranavaí",
+   "placar": "0-1",
+   "visitante": "SC Campo Mourão",
+   "code": "9DE816EB4D2E7619035FBDCAF65286B6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-07",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "Arapongas",
+   "code": "DAF1E5DE366B8ACC53EAA89C91948B58",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-2",
+   "visitante": "Londrina",
+   "code": "AAF0E94F857FDA0DDAD9C5AF9AD4FE89",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Atlético",
+   "placar": "2-3",
+   "visitante": "Matsubara",
+   "code": "4ED3ED9E09EE6CBA3C5AC53894E6551C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Apucarana AC",
+   "placar": "3-1",
+   "visitante": "Pato Branco",
+   "code": "417DC4D91BC00BFC8494254ABB3F86BB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "FBE648461FE9A38E5F2439DB7DBC7FC9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "Maringá AC",
+   "code": "566F3021D2E6DD82A1519E821B07566C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "9D02BC3FD46C23C2F4AB8D108B5BD88B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Iguaçu EC",
+   "placar": "0-0",
+   "visitante": "Batel",
+   "code": "FCDCA6F09279B36665652884CB3DE518",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Platinense",
+   "placar": "2-0",
+   "visitante": "9 de Julho",
+   "code": "3BF8FB9B908BCC809A7C83A12D2571EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Operário",
+   "placar": "2-2",
+   "visitante": "Toledo EC",
+   "code": "BE4244AA8A42CAB2B6D3F685BB1DF078",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Umuarama FC",
+   "code": "CD4808D6B99A7B6E310141C4E4EC8BA9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-11",
+   "mandante": "Toledo EC",
+   "placar": "2-1",
+   "visitante": "Apucarana AC",
+   "code": "107796F51F223AFE493DF6BFC95AA2B7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-14",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "SC Campo Mourão",
+   "code": "0E6C0A5DA064B86A3FCC8A500E5DD947",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-14",
+   "mandante": "Matsubara",
+   "placar": "4-2",
+   "visitante": "Paranavaí",
+   "code": "3D0B3608925176E1BF84672A5FB3001D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "549C22B869BF249581A3E0166C361892",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Maringá AC",
+   "placar": "4-0",
+   "visitante": "Iguaçu EC",
+   "code": "5C644473A3414D6A4FA0D92E56C622F8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Arapongas",
+   "placar": "1-5",
+   "visitante": "União Bandeirante",
+   "code": "4268F36F0A1B4CD2552A57402AACDDDE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "9 de Julho",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "5A7C84A47FD76E16DC8572520B3A9E98",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Batel",
+   "placar": "4-1",
+   "visitante": "Platinense",
+   "code": "A701EA3FDBB17DE38EB91C9B5D932192",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Cascavel EC",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "9EDB3B3A91823E93F6209F115DD96266",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "712445F8F2A19D27322E0ADF43F284A7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "C9293D086B968FEFEBF22B756D03B246",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-21",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "3AD4683F0A39FA54ABB284BC03EB7DD4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-22",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "BA60DDD86611B11CD0959A9964928DFF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-22",
+   "mandante": "Matsubara",
+   "placar": "6-0",
+   "visitante": "Arapongas",
+   "code": "D8D2A951BB6D4779AD7AAD19A598A851",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-22",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-1",
+   "visitante": "Toledo EC",
+   "code": "B0858A4DC60A01A9B0CC13358E5FB5CD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-22",
+   "mandante": "Apucarana AC",
+   "placar": "2-0",
+   "visitante": "9 de Julho",
+   "code": "974E744B279D508800EC45ACA5A99FED",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-22",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Maringá AC",
+   "code": "B45D980A6B4F74A505C80F8370575D2D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-22",
+   "mandante": "SC Campo Mourão",
+   "placar": "3-0",
+   "visitante": "União Bandeirante",
+   "code": "E76FEBA64AB82EB205F804DEF013D371",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-22",
+   "mandante": "Operário",
+   "placar": "1-2",
+   "visitante": "Batel",
+   "code": "7CE88318020AFB37CB9D617CAEE40234",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-25",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Iguaçu EC",
+   "code": "059F26AD18AB72858DC6F61698B1EF9A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-25",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "BC59A331798280C0835353B01E2AF714",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "BF505191CE7DA840DD8796798215AA10",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-29",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "82162C581D9E1587426994C628492F79",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-29",
+   "mandante": "9 de Julho",
+   "placar": "2-3",
+   "visitante": "SC Campo Mourão",
+   "code": "94F8BA1786C1AE52DF8359ECDDE7213F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "82DF51B8B2A544CEF78D275C3549E32D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Batel",
+   "placar": "1-0",
+   "visitante": "Arapongas",
+   "code": "1B46E1F9395EBDE03B3DFE91B7EE326F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "AEA2815644728A845FBF02A6FDB476FD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Iguaçu EC",
+   "placar": "0-2",
+   "visitante": "Cascavel EC",
+   "code": "54FF3FC81ABBFEDB88C7C5252C80AF0A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "F1E186774D1146BA567DA140AE28F34E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Toledo EC",
+   "placar": "0-0",
+   "visitante": "Umuarama FC",
+   "code": "E2BC2F9BCBD55BF7770BFA15826FCB3C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Maringá AC",
+   "code": "0AD2751B69EE3F03637EBD7E48953924",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-01",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Atlético",
+   "code": "8E4D220D70BDE9EC2BFF876F626DEBB9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-03",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "Paraná",
+   "code": "5B665E945F9B379445086891FA874FB4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "58080D30FC365BBD9003A747EB0F246A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Iguaçu EC",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "6A89AF6A9B37C13609DBC8E3644C77F1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "SC Campo Mourão",
+   "code": "5C57DEC69517B23DAC6F431ACC496122",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "9 de Julho",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "3B3F12934A0ED256483591EAF91CD1F0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Batel",
+   "code": "5C9DC86A5D05DEDFC72ACBF4E0090027",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Maringá AC",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "7A375A0904D11E5DB007DFAF18284980",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Cascavel EC",
+   "placar": "6-0",
+   "visitante": "Arapongas",
+   "code": "22EFCACA4A47964496781DDC19EA7369",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "B2F82B2FFB38DED55191F13C29138D2B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "2-2",
+   "visitante": "Paraná",
+   "code": "7898B231BC9D79071C1D492AF2B48CFF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "3B4D9651A2A6E0346688A4CA38DF17A0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "3BFCC2A78CCF7A9182CCAE29E6D257DF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-12",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Umuarama FC",
+   "code": "E6A0B43FF42E9AB303689A0CF915A04B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-12",
+   "mandante": "Londrina",
+   "placar": "2-2",
+   "visitante": "Platinense",
+   "code": "CCDA1AA6AF8AFCEBAE9EF01FDBF3955F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-12",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "362B38B2709212B7AA687975ADEC3E74",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-12",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "3124F1E872E46BF5A4E469D30443DABD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-12",
+   "mandante": "SC Campo Mourão",
+   "placar": "2-1",
+   "visitante": "Cascavel EC",
+   "code": "1FA9E8E3E4878CA9DCDF50E151F7C970",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-12",
+   "mandante": "Iguaçu EC",
+   "placar": "1-2",
+   "visitante": "Paraná",
+   "code": "546A549F948E4619A4E53C0CBB697CE3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-12",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Arapongas",
+   "code": "18793816C3DB07AAE3456BDBAC5B77FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-13",
+   "mandante": "9 de Julho",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "AF29B00E07922F817106382C0D8F06A2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-13",
+   "mandante": "Apucarana AC",
+   "placar": "2-0",
+   "visitante": "Maringá AC",
+   "code": "7988DD1FDB43CA2F1A327FE825EEBCDE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-13",
+   "mandante": "Batel",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "6D7ACB72516F068F76344D910C2D2A84",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-13",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "733560955C84DA52AB126F59127C1771",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-15",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "4579A41853DEEFB926B925E13076AAC8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Arapongas",
+   "placar": "0-2",
+   "visitante": "Londrina",
+   "code": "F8849F9E197B42CF6D88C508414B0C16",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-16",
+   "mandante": "9 de Julho",
+   "placar": "1-1",
+   "visitante": "Iguaçu EC",
+   "code": "CF153E2DA4AAC11166B613F9A8814EEE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "C6C69CB310773D1FD858A402E9FD4263",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Platinense",
+   "placar": "0-0",
+   "visitante": "Toledo EC",
+   "code": "B1C84877364C81A93BF0AF3712AC322A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Cascavel EC",
+   "placar": "0-2",
+   "visitante": "Apucarana AC",
+   "code": "BDDDCC510B6F9A91E3F3FBDBA92BCE7D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "F11CC7AD0B5B58890D7D99B4C2E576FF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "SC Campo Mourão",
+   "code": "C78FB21CBFE76D20FC61D3CDE67427ED",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Batel",
+   "placar": "3-1",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "D6C8172BA1647D147B9637976EA24CFB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-17",
+   "mandante": "Maringá AC",
+   "placar": "3-1",
+   "visitante": "Umuarama FC",
+   "code": "D83911B0DBA5C50BD77FE3801EE1AE62",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-17",
+   "mandante": "Paraná",
+   "placar": "9-1",
+   "visitante": "Paranavaí",
+   "code": "D9BB40B1F7EF1DE2E1F4F1B8634933AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "E04604E57C7BD96EA7352D7479029A42",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "FFF90E000328FA79F067E85FE82B6789",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "União Bandeirante",
+   "placar": "2-3",
+   "visitante": "Platinense",
+   "code": "99711BA4D3CA22B72CAE9444E0CDB363",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "Arapongas",
+   "placar": "1-0",
+   "visitante": "9 de Julho",
+   "code": "C62935030433BCB071870524F4A385F6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "Matsubara",
+   "placar": "1-2",
+   "visitante": "Iguaçu EC",
+   "code": "867452DCAEB287F8A7D271598871144A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Maringá AC",
+   "code": "4EFBB0FCA37A64C40248B9B4505EBC20",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "Paraná",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "8E2D331DE0B39C9E328A5AA96090B966",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "BA8802C421AA272D394BEAB2C7C27CBF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "Umuarama FC",
+   "placar": "3-1",
+   "visitante": "Pato Branco",
+   "code": "713BBDD8A6CCA43DA8198DBB654FDA9F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Batel",
+   "code": "91D1909400F00DA7F0A81E50FBCEAFA7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-20",
+   "mandante": "Toledo EC",
+   "placar": "1-1",
+   "visitante": "SC Campo Mourão",
+   "code": "763BB93DD6066C054F1D3787F8EA2165",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-23",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "7143C5885A84D87B4893510F4980469F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-23",
+   "mandante": "Coritiba",
+   "placar": "6-0",
+   "visitante": "Paranavaí",
+   "code": "313D5C2B21C44F4A4736E7151B562C71",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-23",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "2DC0F2A14D68F6F0CF951F64A4B2B98C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-23",
+   "mandante": "Umuarama FC",
+   "placar": "0-1",
+   "visitante": "9 de Julho",
+   "code": "06619C195213CD7B8948FDBC44EF4F2D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-23",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Paraná",
+   "code": "C039AD988B1C345323A06C320D42D9BC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-23",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "70ED8BD00A236BCDAE5422B83CF11DBD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-23",
+   "mandante": "Toledo EC",
+   "placar": "1-0",
+   "visitante": "Foz do Iguaçu EC",
+   "code": "4E536E0B497EBDA7CC8BBA6C3B167127",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-23",
+   "mandante": "Platinense",
+   "placar": "2-2",
+   "visitante": "Cascavel EC",
+   "code": "3D51CEB7E4B248DA3E6C0D3ACDF2BAFD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-23",
+   "mandante": "Iguaçu EC",
+   "placar": "1-2",
+   "visitante": "Pato Branco",
+   "code": "EF5508EE54D114B8E15F79F59ED70C66",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-24",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "641A221FA1AE1C627077ECF64C021E51",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-24",
+   "mandante": "Maringá AC",
+   "placar": "2-1",
+   "visitante": "Arapongas",
+   "code": "CBF0277047602BC77BAA262C6703FB27",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-27",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "6665FFCA729EECFF10F6FC8B3E156A17",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-27",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "1825F8788995E1ABBA6810C7A9826CA0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-27",
+   "mandante": "Iguaçu EC",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "0B0B473D382F3C7A2B23567CAD5A292E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-27",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "9 de Julho",
+   "code": "1A721F24371B44BB2CCF50CA0CB12ED3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-27",
+   "mandante": "Maringá AC",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "193E206D82C4853D7FB158655F49B725",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-27",
+   "mandante": "Paraná",
+   "placar": "6-0",
+   "visitante": "Platinense",
+   "code": "65B3F68B98F9409C7DFC2C2321DEBD3D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-27",
+   "mandante": "Batel",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "3A37B8FA1269B048A7285E9903F2AEA9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-27",
+   "mandante": "Arapongas",
+   "placar": "1-2",
+   "visitante": "Toledo EC",
+   "code": "06FF99EDA4163CC8033AEC428E0D6DA0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-27",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "74B80688FA88650DCABE2C728736D416",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-27",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-2",
+   "visitante": "Matsubara",
+   "code": "671C83F240992267AA8FD42C550B5304",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-05-30",
+   "mandante": "Pato Branco",
+   "placar": "1-4",
+   "visitante": "SC Campo Mourão",
+   "code": "1F55003363B4119F0EDEE3D5360FDA83",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "Paranavaí",
+   "placar": "0-3",
+   "visitante": "Londrina",
+   "code": "305A58F340E1FD872338006602E1335F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "Arapongas",
+   "placar": "0-2",
+   "visitante": "Coritiba",
+   "code": "0646088C0CA6C80DF118FD9799417B05",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "A0E5ADF22BEA27B94BCA916953611F4F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "Foz do Iguaçu EC",
+   "placar": "1-1",
+   "visitante": "9 de Julho",
+   "code": "7A773D4FE2BE0028332AEA782E5C550B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-1",
+   "visitante": "Maringá AC",
+   "code": "595662FD2B7E1E46B997CC041FE86476",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "Umuarama FC",
+   "placar": "2-0",
+   "visitante": "Batel",
+   "code": "087C42F00F4472E9B5117B125D24F716",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "Toledo EC",
+   "placar": "2-0",
+   "visitante": "Iguaçu EC",
+   "code": "6E7A301EC3AA9C251B930A19E4C4DB85",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "DEAD24222E9A1EB839BB680B33DD2EDC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "Platinense",
+   "placar": "3-0",
+   "visitante": "Pato Branco",
+   "code": "66062CA9D8FA9218F1ADF6013E2D050D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "CC10F5A388587084C3F7C036DC1FAF09",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1990-06-03",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Paraná",
+   "code": "15B7CA31EBE8AADC45B9E0A742656084",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-06-28",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Batel",
+   "code": "92B03F3B1F4D9AF5F5B7B28136455A1F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-06-28",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "96A816C306B253E707E845B5B4A400EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-06-28",
+   "mandante": "Operário",
+   "placar": "6-0",
+   "visitante": "Platinense",
+   "code": "55D0E77C2FEC4D90D5A43E3BD9DBDFB1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-06-28",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "SC Campo Mourão",
+   "code": "7D8B0A01F8B20BC28FEF614C2E64976A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-06-28",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Paraná",
+   "code": "0F78578CFFD635C010726A34969C69A8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-01",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "2D6191E5467203729D5ECC6A025B83C4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-05",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-5",
+   "visitante": "Atlético",
+   "code": "A6CB98FBFFFB2DE5A214C85C3A5C5EE9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-05",
+   "mandante": "Platinense",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "EA01059455AACB598AA0CED567F35E0C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-05",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "E111CD30C926393D86FFCC3C6575AE8B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-05",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "7BC0661E776B657B58A59164829392FE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-05",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-2",
+   "visitante": "Apucarana AC",
+   "code": "A5A90071B0F0F34305A6ED1F052C6FF6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-07",
+   "mandante": "Cascavel EC",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "9153F0C83E9CE2A6FD33EC54285725AA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-07",
+   "mandante": "Paraná",
+   "placar": "2-0",
+   "visitante": "Batel",
+   "code": "0A018BB179DABBB9FD858BBC99015B7E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-11",
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "Matsubara",
+   "code": "BED512AB1A675D30D8638BE22F4E4CF4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-11",
+   "mandante": "Batel",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "54CF28D2AD24AC7B4AC19611C686E133",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-11",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "7542825D5D06D24B70EA7666C1E1D2CA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-11",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "6413D962F036E6406275BA78B9EEF66B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-11",
+   "mandante": "Paraná",
+   "placar": "1-0",
+   "visitante": "SC Campo Mourão",
+   "code": "CED6F0805DE6E2FDF31B1E01604407EA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-15",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "AAE4831A78214B02BD88A5F0588D34B8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-15",
+   "mandante": "Batel",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "A3D22872A14EBCA1159EAACF3E70C2CE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-15",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Platinense",
+   "code": "EE3087CE0D9F9C437745431F78E9E9BD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-15",
+   "mandante": "SC Campo Mourão",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "8C85A679788AD047B2B3694CB4DEB27A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-15",
+   "mandante": "Cascavel EC",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "B7E191C8522622147F41E9866D669B2B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-15",
+   "mandante": "Operário",
+   "placar": "2-2",
+   "visitante": "Paraná",
+   "code": "F21BB72821DAB8840ED4515A8EC5E540",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-18",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Operário",
+   "code": "C8961D8D2A8B9DB053AF90DE27157B6B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-18",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "C610F617195BC27D21E638E3E5A47295",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-18",
+   "mandante": "Batel",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "FF4B66C05427CD39175BC45B08C9B095",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-18",
+   "mandante": "Platinense",
+   "placar": "0-1",
+   "visitante": "SC Campo Mourão",
+   "code": "9867A9179542A1E0F14EDC308FECCDF1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-18",
+   "mandante": "Matsubara",
+   "placar": "2-2",
+   "visitante": "Grêmio Maringá",
+   "code": "BC1B1694D89AFC632DB57210C1FFAC4B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-18",
+   "mandante": "Paraná",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "165EA3B02A396CF4FDC81415F92046F9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-22",
+   "mandante": "Apucarana AC",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "46509DE82E6858188CF03910F62FB89E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-22",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "1DEDAC920F0888B8F618283D92A7F5BC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-22",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Batel",
+   "code": "AE8234D8ABCD235061691BD86B2959D0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-22",
+   "mandante": "SC Campo Mourão",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "FE8B3F7E721E8C809F789FBA5C4E814E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-22",
+   "mandante": "Platinense",
+   "placar": "2-3",
+   "visitante": "Matsubara",
+   "code": "B7D501FC66135B82CB4E8D4D0ECE7EE5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1990-07-22",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Paraná",
+   "code": "45FBE679692E17DFCBAB86775D46D9E5",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1990-07-25",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "218151952ED081142445FCFB4E30EDA0",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1990-07-25",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Paraná",
+   "code": "6B13690196A1E3AF20C4A3267D3C55D1",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1990-07-29",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "B00200D3A2398E77442DD55767BD7945",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1990-07-29",
+   "mandante": "Paraná",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "8C3BFE3E4BB38999A8E5088ECAB1B2BA",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1990-08-01",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "8446DA2F64A495DD1F1ABE40C9D3EEE4",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1990-08-05",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "09F849D1FC93BADA362D16353AC7E602",
+   "nota": "[Atlético campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8FE93406A591A0B6EE738CD61A31A2A3&lang=pt-br",
+ "temporada_fn": "1990",
+ "campeao_fn": "Athletico",
+ "vice_fn": "Coritiba",
+ "campeao": "Athletico"
+}

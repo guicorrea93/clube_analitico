@@ -1,0 +1,1473 @@
+{
+ "jogos_registrados": "162",
+ "jogos_com_resultado": "162",
+ "gols": "318",
+ "completude": "55.73",
+ "artilheiro": "Adalberto (Londrina) 14 gols",
+ "observacoes": "Rever as datas dos jogos pois em quase toda rodada teve um jogo na quinta ou no sábado.",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-08",
+   "mandante": "Pinheiros",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "9AB06FD037D076DA7AC2F75741DF46B3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-08",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "54993BB5FFDACE3CA0DD7BF63D0B8B0D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-08",
+   "mandante": "Cascavel EC",
+   "placar": "3-0",
+   "visitante": "União Bandeirante",
+   "code": "0C50F9D319ED6C34F2D747E6029B25AF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-08",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Pato Branco",
+   "code": "976946F279F37C5E2F5DFC2AEB046927",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-08",
+   "mandante": "Platinense",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "FB5B6A2054B33593BCF9CB5D0734BC97",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-08",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-3",
+   "visitante": "Colorado",
+   "code": "48BC515F30D6A00B47C5B94246DD5A30",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-11",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Platinense",
+   "code": "E56FD6FC4394A33348A1BAC087ADEC64",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-11",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "745DA8A29D877B72CC71E93C616AD763",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-11",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "66E0B7351FA44C43E861C47221D3FA6D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-11",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "866039FBEA05A4098B25C110FBAB9612",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-11",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "Pinheiros",
+   "code": "E03A02E3CC56C36EF8A28994C0F17B33",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-11",
+   "mandante": "Apucarana AC",
+   "placar": "0-2",
+   "visitante": "Cascavel EC",
+   "code": "B24EB75C7F7BE42D86BE1930D3413620",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-15",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "463BA39CE4EC225DD3A0AC2F0C07557D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-15",
+   "mandante": "Pinheiros",
+   "placar": "3-1",
+   "visitante": "União Bandeirante",
+   "code": "6D9BC87FEE6918DA726487CDECB3CE6F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-15",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "E73D40C853487545763B5D41B1767321",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-15",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "B30A83A72353F277CB2E1E321E6D7099",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-15",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "255556797F42E8AF331447CDC400745A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-15",
+   "mandante": "Platinense",
+   "placar": "1-2",
+   "visitante": "Colorado",
+   "code": "896C11BA9544640CFA0B53A819C7F5FB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-22",
+   "mandante": "Colorado",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "67D84B26199967294C55B9776486F82E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-22",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "4984276288CE53735F271FCA54EA7D7E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-22",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Platinense",
+   "code": "1A62574435077D995A9970258A967791",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-22",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "790CBAE23F4806CFF5298FE0BE27377E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-22",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "F2FCB11A64B3C91D83747A1711D5A813",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-22",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "890DF7C5463FA1A6FE0C7D50C6CBCC1E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-25",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "2686CDB7504CD32BE88840A360F4594C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-25",
+   "mandante": "Pinheiros",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "4B767FF64500950E6EE99E3F9DFC7F91",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-25",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Platinense",
+   "code": "D01589FCAC6E38348F54265F84F1F398",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-25",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "1993D7C062D7780A80836761EB2F7121",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-25",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "06E92A8E3A8E41442C393758C44C5DE2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-02-25",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "23F4A0FCA9416B33C4BF05B68AC23E9B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-01",
+   "mandante": "Colorado",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "44F86FEB264B33FBB90F21293C389CC3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-01",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "1D730EE1F0FCBE5683409D4DAF7DE364",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-08",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "E1FA5A26B3276ACAF3AC15638C137780",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-08",
+   "mandante": "Pinheiros",
+   "placar": "2-2",
+   "visitante": "Platinense",
+   "code": "6DAD8A58D7F7060FAD661133BE27F540",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-08",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-3",
+   "visitante": "Londrina",
+   "code": "7FE221AB312B6ECACB72F6B85EE3805B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-08",
+   "mandante": "Apucarana AC",
+   "placar": "3-1",
+   "visitante": "Colorado",
+   "code": "DE6FB4D8C4AAFAC6AB5BCCB3E116469B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-08",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "4F1EDF8D38ECCA542961D8F5F078374C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-08",
+   "mandante": "Matsubara",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "64A5CD3A48BB904BC20F80639BE2031E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-11",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "BF8B94EDEAA415D1B357F16A3AC60AEF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-11",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Coritiba",
+   "code": "61DAD50C7B8BAB5F5D39CF6AF4A4A9C9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-11",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "3526DC6083336942AEE25B6AB6AB7DCD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-11",
+   "mandante": "Platinense",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "CA612D7FDC1EF6C06B8A25F7AD38750D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-15",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "6AB9F3AF0604373D44BDD648EA037223",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-15",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Platinense",
+   "code": "6BB2590213BB5E506C7E605C6EE787D7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-15",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "012A431AC2D846C463165930B49F95E2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-15",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Cascavel EC",
+   "code": "2AC6AE28B76F1AE288CB98395A1BEE15",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-15",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "7495A386B5ABA75CF3E31CBBC3A02E2C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-15",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "2CBAAFBA7ED2135B0DC408901BF0B4C1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-22",
+   "mandante": "Coritiba",
+   "placar": "1-3",
+   "visitante": "Pinheiros",
+   "code": "A7781E5F8CB872630015B661D3F2DB08",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-22",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "F9FF36EEF1F4B8DF51BF9580F9B172F7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-22",
+   "mandante": "União Bandeirante",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "83E99960944BD3CDDEEFB93CB3427543",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-22",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "27C50432DA745F8F0942A5FA350954D6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-22",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "A478FE59B9E0E51D59804360DDE234EF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-22",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "CFFC887F05350886125C657EA67DE539",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-25",
+   "mandante": "Pinheiros",
+   "placar": "3-1",
+   "visitante": "Cascavel EC",
+   "code": "FC5A60B50187D382DCFDD770EFD21290",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-25",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Pato Branco",
+   "code": "8FF5CA932E6AEC0077A595DC1FB0610E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-25",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "48C3FAF02C4F8306D3370F47B8C6FDB0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-25",
+   "mandante": "Matsubara",
+   "placar": "2-2",
+   "visitante": "Colorado",
+   "code": "BB57D26EC43817BC52AC19D8F432A6F1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-25",
+   "mandante": "Platinense",
+   "placar": "0-2",
+   "visitante": "Londrina",
+   "code": "9F3AC1AFDB061D679DDAB0FBA342D3E3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-25",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "6374EF7BED2C1D685662A7768CA87FFF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-29",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "3332F7421CA85AA8A323F17CB16A0E5D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-29",
+   "mandante": "Pinheiros",
+   "placar": "3-3",
+   "visitante": "Grêmio Maringá",
+   "code": "A3C46ABE189423E592A6171E734BEF36",
+   "nota": "[Pinheiros campeão do 1º Turno (ganhou um ponto extra na Fase Final)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-29",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "36B826CF13F95271FBC029A830095EBE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-29",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "B12E6E39B42A47E371CFE423C93BABAB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-29",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "C46F3590CE90928B0B059ADA5AA01A27",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1987-03-29",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Colorado",
+   "code": "C6B0FDA8A78D6CF84E4E2DED073919C8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-05",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "27C0A0D38C3A0CFB665A0E13E36FB750",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-05",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "99A5809E9E03A9A979702493B2A077BB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-05",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "F259EDA4C194A115860CFD41D97FA580",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-05",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "7D0F2A56499F67AFD9E81864D494B927",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-05",
+   "mandante": "Apucarana AC",
+   "placar": "3-2",
+   "visitante": "Platinense",
+   "code": "5A1ACC246675F33072F4F91D5ECF10AF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-05",
+   "mandante": "Colorado",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "45A4526A5AE4C28515FBAF0B96F7F1CF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-08",
+   "mandante": "Platinense",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "C26413118FBD88F1378D81931FCB0DE8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-08",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "97E9EAC78DD0D77148FEE0729D1741DC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-08",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "EED7E06F56DAACAB67D146FF62CA45C3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-08",
+   "mandante": "Coritiba",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "8EF0EC5D46562BC01DC4CC706D72BF0B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-08",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "4202DFA6687E0641C3DEA21FD4FD8DFB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-08",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "E342D5D8DD678A603586C13E8F9876D0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-12",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "70E8FBC0E598319DDC1E8A7047719AD6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-12",
+   "mandante": "União Bandeirante",
+   "placar": "1-2",
+   "visitante": "Pinheiros",
+   "code": "49BFB54BDDD2608EFCFD8A0E60373621",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-12",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "27DA905846C9B89AF296797B4695E658",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-12",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "B8D50C7DBECFF07C6AA2361C217FE4B8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-12",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "D86D7BDF3295C72E4243D98C3C576271",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-12",
+   "mandante": "Colorado",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "79F939A266AAE47D7AFF1E0992848C8A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-19",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "2AB19ECC32452DDD1C064EFD106C9238",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-19",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "77FF80C93408D74E897109E25E53B625",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-19",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Pato Branco",
+   "code": "EE58EBC170BC817033C4F88FDA7775B9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-19",
+   "mandante": "Grêmio Maringá",
+   "placar": "6-1",
+   "visitante": "União Bandeirante",
+   "code": "E3FCD0F68934729944EDDDE6DACA48A0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-19",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "5C186DBF38F59134356B927B06566E5A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-19",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Matsubara",
+   "code": "838D9E9D2C6CC61E60A82BAF5EB89ACA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-22",
+   "mandante": "Pato Branco",
+   "placar": "1-3",
+   "visitante": "Coritiba",
+   "code": "783A7856C4C2F89752B98DF61760A018",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-22",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Pinheiros",
+   "code": "6EAD5389F335AA38FBC446EB031A4610",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-22",
+   "mandante": "Platinense",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "F4E33EEB701969C19D5D8083653FA8BB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-22",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "923690762733ABE3CB924FA3F7C23F73",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-22",
+   "mandante": "Colorado",
+   "placar": "3-0",
+   "visitante": "Cascavel EC",
+   "code": "FCBDCD2ED54A187F191FE6D88CEC6183",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-22",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Apucarana AC",
+   "code": "97894114655731C086F9CCDEA53EC071",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-26",
+   "mandante": "Pinheiros",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "A280AC3B223A37F943F2326358A10711",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-26",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-2",
+   "visitante": "Atlético",
+   "code": "DA55709E08B555E4FF0251875F5EFC10",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-26",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "0D02354C808AC3C69AAC09AAC1268E64",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-26",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Pato Branco",
+   "code": "6800B8135BDEDF4FADC640BF9721963E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-26",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Platinense",
+   "code": "193FF8C2E56AF55E08A7B8EDCE92C5CB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-04-26",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "1E0A389CBE221EDEEF6F53B395EE9E3A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-03",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "EE5FB836B8BFEA1ECB0EBFEC1EE1F652",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-03",
+   "mandante": "Platinense",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "89743682455253B93BD56EAD6D83BA30",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-03",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "AB772578AE61597B4D10FBED8EDAEC23",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-03",
+   "mandante": "Colorado",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "3159F1DE344C50E691A232FCD392406A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-03",
+   "mandante": "Pato Branco",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "B971A6D7D3301AD2262D0DE04E10B7AB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-03",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "2E90854A40CB8EA2268B659C284154F9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-10",
+   "mandante": "Colorado",
+   "placar": "0-3",
+   "visitante": "Atlético",
+   "code": "F8DDF820D761C61BDF1B3433DBB22CEB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-10",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "F01ABD6E72AD1CBEEFB513279A5AF8B1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-10",
+   "mandante": "Pinheiros",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "A4C3B5A077F9CE197CA8B24DA87BD261",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-10",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá",
+   "code": "DA0D4E9365B7CAB62927F2E76749FD9B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-10",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "A4D3B4292420484FE873BF678D39C42B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-10",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "007EDABA88DAF02B3E24A9900A4225BC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-17",
+   "mandante": "Pinheiros",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "304093CACEC1F50B693112728B49CC88",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-17",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "C0A02F5F05F20E06139A1BF8DCDE8075",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-17",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "57D97BE32D02407C01E596BEE8830D23",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-17",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Platinense",
+   "code": "67019AA8E9A0CDAA65F7B091C13265DE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-17",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Cascavel EC",
+   "code": "AAC0B0EA31FA152C07BA5B9DFDE3BD62",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-20",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "EB268208CC0E3179A2C4758CAE473D88",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-24",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "22D9155C6B6987100261E3E132A9EEFB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-24",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "97081A2ACCCEAE646A0FE25D98F700D2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-24",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "D26DA5441AB5F87A51C6B641227D4BA5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-24",
+   "mandante": "Colorado",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "56C1B41C68ADF83E7EF496CD78018083",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-24",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Platinense",
+   "code": "72FCA1DF3D1A3B7A530AC6981804079D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-24",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "B6DFED028EF70376500057EE01148264",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-31",
+   "mandante": "Coritiba",
+   "placar": "2-3",
+   "visitante": "Atlético",
+   "code": "8F83601169C4ABD10371010F42A46113",
+   "nota": "[Atlético campeão do 2º Turno (ganhou um ponto extra na Fase Final)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-31",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "E350606D15049CB2B033D04224212130",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-31",
+   "mandante": "Londrina",
+   "placar": "4-1",
+   "visitante": "Apucarana AC",
+   "code": "7E98A80838FADD1C5357A2FA8A2B437B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-31",
+   "mandante": "Platinense",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "DE7F9C09707B9962A7D0F2489EA74AB3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-31",
+   "mandante": "Matsubara",
+   "placar": "2-2",
+   "visitante": "Pato Branco",
+   "code": "3FDCA37B1B237FAA1C16566A84C8CDAE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-05-31",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "582723350399F817F678EAC3BC5C6811",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-07",
+   "mandante": "Pinheiros",
+   "placar": "2-1",
+   "visitante": "Colorado",
+   "code": "E5A5C00654C2D828E8186B8F596B9949",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-07",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Cascavel EC",
+   "code": "9A81A455D82A5B33E1576027D5EAD595",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-07",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "C997E1130648B567A12E93D147BCAF6A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-14",
+   "mandante": "Londrina",
+   "placar": "1-2",
+   "visitante": "Pinheiros",
+   "code": "22D719A3521AD73DE3B547B72118B3F1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-14",
+   "mandante": "Coritiba",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "68C7120D0AF80AD10108ECFBD3329C72",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-14",
+   "mandante": "Colorado",
+   "placar": "4-2",
+   "visitante": "Cascavel EC",
+   "code": "CD49A1EBCE981D37B8CE909469666F89",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-17",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "02E12E06FBA86C671A6E3FA3E966352F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-17",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Coritiba",
+   "code": "F0ED42A34B9C23BE2E56D55A6AF2F747",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-17",
+   "mandante": "Colorado",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "59AC1CD1521542BA034377B2B04C8D7E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-21",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "0304307F39212C2A1E369F4537A62E7A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-21",
+   "mandante": "Coritiba",
+   "placar": "1-2",
+   "visitante": "Pinheiros",
+   "code": "3F274A430F4BE8CA4BFE4C7D3C4104A3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-21",
+   "mandante": "Cascavel EC",
+   "placar": "3-1",
+   "visitante": "Londrina",
+   "code": "E2A0820BF4B55474697072CE5E6485E8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-28",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "694EA2B1A7EFE8D3B4C2E2E348134592",
+   "nota": "[O Londrina perdeu os pontos do jogo] [Atlético ganhou os pontos da partida] [Placar atribuído: 0-1]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-28",
+   "mandante": "Colorado",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "02EC8747CF00E504BDFD3139A3320B93",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-06-28",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "BDFD708DCF0074DF540D829F68A0F3D9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-01",
+   "mandante": "Colorado",
+   "placar": "0-1",
+   "visitante": "Pinheiros",
+   "code": "4A73A61E16858EF79A95136F4F9FE6FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-01",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "9F5C434953D0F2315740693184B3D189",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-01",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "11E69433FBBB707670E071E8A994BD0A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-05",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "35EA0ADE759EE53F7CFA2D5A1D630220",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-05",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "CC51DAC00BF38DEA0C2A9BE680E22461",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-05",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "7BFBC2D3F509CF2B23ADC4BF26F35E04",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-12",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Pinheiros",
+   "code": "50797E208E95B1EFA9F2BFE356199028",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-12",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "Cascavel EC",
+   "code": "F429B6156742882F0AB3BEFDDD31D9F8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-12",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "C01C84D3F0AFAA7F7CFB92064B754E64",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-15",
+   "mandante": "Colorado",
+   "placar": "1-4",
+   "visitante": "Atlético",
+   "code": "6D302E3E314E594585E4620A17E41243",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-15",
+   "mandante": "Pinheiros",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "58D3023E8EAEC2B22E7B48029456AECE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-15",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "726C4E8C666AD7111EE91AC683D63B9D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-19",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "5F37A2BE7A62862E9D041CC5A8E5E53A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-19",
+   "mandante": "Coritiba",
+   "placar": "2-3",
+   "visitante": "Colorado",
+   "code": "AFBC9858BA45306BAB7AED361E2E1CEB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1987-07-19",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "FBB61CC8E69C499E84A3A0C0D58CAE98",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F4D9642203C2E6CEB04BC8E8DB6A37E6&lang=pt-br",
+ "temporada_fn": "1987",
+ "campeao_fn": "Pinheiros",
+ "vice_fn": "Athletico",
+ "campeao": "Pinheiros"
+}

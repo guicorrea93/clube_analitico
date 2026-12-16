@@ -1,0 +1,700 @@
+{
+ "jogos_registrados": "86",
+ "jogos_com_resultado": "86",
+ "gols": "203",
+ "completude": "77.44",
+ "campeao": "Bahia",
+ "artilheiro": "Douglas (Bahia) 21 gols",
+ "observacoes": "Bahia campeão e Leônico vice-campeão",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Redenção",
+   "placar": "1-3",
+   "visitante": "Fluminense",
+   "nota": "[Tabatinga | Tatá, Edinho, Romel]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-08-23",
+   "mandante": "Bahia",
+   "placar": "3-1",
+   "visitante": "ABB",
+   "nota": "[Washington Luís, Douglas, Freitas | Moura]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Leônico",
+   "placar": "1-0",
+   "visitante": "ABB",
+   "nota": "[Chiquinho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Redenção",
+   "nota": "[Zé Julio, Válder]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-08-27",
+   "mandante": "Jequié",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": "[Bito, Fau]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-08-30",
+   "mandante": "Itabuna",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Bahia",
+   "placar": "6-0",
+   "visitante": "Redenção",
+   "nota": "[Douglas (3), Freitas, Jesus, Paulinho (contra)]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Jequié",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": "[Zé Julio]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Leônico",
+   "placar": "1-1",
+   "visitante": "Itabuna",
+   "nota": "[Tinteiro | Cacá]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-03",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": "[Benê | Agnaldo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-06",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Jequié",
+   "nota": "[Washington Luís | Jacozinho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-06",
+   "mandante": "Atlético",
+   "placar": "5-1",
+   "visitante": "ABB",
+   "nota": "[Esquerdinha (2), Dil, Ademir, Agnaldo | Zé Maria (contra)]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Tião]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-07",
+   "mandante": "Leônico",
+   "placar": "1-0",
+   "visitante": "Redenção",
+   "nota": "[Tinteiro]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "ABB",
+   "nota": "[Vicente, Sivaldo | Vildo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Itabuna",
+   "placar": "2-2",
+   "visitante": "Bahia",
+   "nota": "[Zé Raimundo (2) | Douglas (2)]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Jequié",
+   "placar": "1-1",
+   "visitante": "Redenção",
+   "nota": "[Cabinho | Moreira]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-10",
+   "mandante": "Leônico",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": "[Edinho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-13",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": "[Ricardo | Piolho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-13",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": "[Joel Zanata | Agnaldo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-13",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "ABB",
+   "nota": "[Hélio Índio, João Augusto]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-13",
+   "mandante": "Itabuna",
+   "placar": "0-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "ABB",
+   "nota": "[Cacá]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Redenção",
+   "nota": "[Esquerdinha, Américo | Pedrinho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Douglas]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-17",
+   "mandante": "Jequié",
+   "placar": "0-1",
+   "visitante": "Leônico",
+   "nota": "[Chiquinho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-20",
+   "mandante": "ABB",
+   "placar": "2-1",
+   "visitante": "Jequié",
+   "nota": "[Moura, Vildo | João Silva]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-20",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": "[Douglas | Carioca]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-20",
+   "mandante": "Itabuna",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": "[Cacá, Beca | Américo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Leônico",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Evilásio]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Redenção",
+   "placar": "1-2",
+   "visitante": "Itabuna",
+   "nota": "[Moreira | Edvaldo, Beca]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-24",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "Jequié",
+   "nota": "[Romel (2) | Jacozinho (2)]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Vitória",
+   "placar": "0-WO",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-27",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Leônico",
+   "nota": "[Evilásio]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-09-27",
+   "mandante": "ABB",
+   "placar": "1-0",
+   "visitante": "Redenção",
+   "nota": "[Zé Maria]"
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Itabuna",
+   "nota": "[Ricardo | Beca]"
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1978-10-01",
+   "mandante": "Leônico",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "nota": "[Chiquinho, Luís Ferreira | Maurino]"
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Fluminense",
+   "nota": "[Douglas (2), Washington Luís]"
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1978-10-04",
+   "mandante": "Leônico",
+   "placar": "2-0",
+   "visitante": "Itabuna",
+   "nota": "[Luís Ferreira, Chiquinho]"
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Itabuna",
+   "nota": "[Maurino, Tonho | Beca]"
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1978-10-08",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": "[Douglas]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-05",
+   "mandante": "Vitória",
+   "placar": "3-1",
+   "visitante": "ABB",
+   "nota": "[Sena, Zé Julio, Geraldão | Vildo]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-07",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Jequié",
+   "nota": "[Geraldão, Zé Julio | Jacozinho]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-10",
+   "mandante": "Itabuna",
+   "placar": "3-0",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Itabuna",
+   "nota": "[Reginaldo | Danielzinho]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-15",
+   "mandante": "Jequié",
+   "placar": "4-0",
+   "visitante": "ABB",
+   "nota": "[Pezão (4)]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Leônico",
+   "placar": "3-1",
+   "visitante": "ABB",
+   "nota": "[Chiquinho (3) | Lula]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-18",
+   "mandante": "Bahia",
+   "placar": "6-0",
+   "visitante": "Redenção",
+   "nota": "[Washington Luís (2), Douglas (2), Ricardo (2)]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": "[Ricardo]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Itabuna",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": "[Beca | Joãozinho]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-22",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Redenção",
+   "nota": "[Romel]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-26",
+   "mandante": "Bahia",
+   "placar": "8-0",
+   "visitante": "ABB",
+   "nota": "[Douglas (3), Ricardo (3), Washington Oliveira, Jésum]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-26",
+   "mandante": "Leônico",
+   "placar": "4-0",
+   "visitante": "Redenção",
+   "nota": "[Evilásio (2), Aldemir, Tião]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Jequié",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "nota": "[Dil, Joãozinho]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-29",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Redenção",
+   "nota": "[Edésio | Tabatinga]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-10-29",
+   "mandante": "ABB",
+   "placar": "0-2",
+   "visitante": "Itabuna",
+   "nota": "[Beca (2)]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-02",
+   "mandante": "Leônico",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "nota": "[Joãozinho]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-02",
+   "mandante": "Jequié",
+   "placar": "0-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-02",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Redenção",
+   "placar": "1-1",
+   "visitante": "Jequié",
+   "nota": "[Tabatinga | Sabino]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Itabuna",
+   "nota": "[Douglas, Ricardo, Baiaco]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Vitória",
+   "nota": "[Paulo Reina | Joel Zanata, Zé Julio]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-05",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-08",
+   "mandante": "Redenção",
+   "placar": "2-4",
+   "visitante": "Atlético",
+   "nota": "[Rubens, Valmor | Joãozinho (2), Agnaldo, Luís (contra)]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-08",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "nota": "[Joel Zanata, Edésio | Carioca]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-12",
+   "mandante": "ABB",
+   "placar": "1-1",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": "[Edmilson | Américo]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Itabuna",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-12",
+   "mandante": "Leônico",
+   "placar": "2-2",
+   "visitante": "Jequié",
+   "nota": "[Ferreira, Chiquinho | Sabino, Paulo Tarso]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-19",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-19",
+   "mandante": "Itabuna",
+   "placar": "0-1",
+   "visitante": "Leônico",
+   "nota": "[Tinteiro]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-19",
+   "mandante": "Atlético",
+   "placar": "5-1",
+   "visitante": "ABB",
+   "nota": "[Joãozinho (2), Hélio, Américo, Paulo Reina | Moura]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-19",
+   "mandante": "Jequié",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": "[Sabino | Romel, Maurino]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-22",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-22",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Jequié",
+   "nota": "[Fernando, Zé Augusto]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1978-11-22",
+   "mandante": "ABB",
+   "placar": "0-2",
+   "visitante": "Fluminense",
+   "nota": "[Jorge Oliveira, Tonho]"
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1978-11-26",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": "[Sena, Joel Zanata | Américo]"
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1978-11-26",
+   "mandante": "Bahia",
+   "placar": "2-2",
+   "visitante": "Leônico",
+   "nota": "[Ricardo, Douglas | Chiquinho, Tinteiro ?p]"
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1978-11-29",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": "[Douglas 04, Fito 60]"
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1978-11-29",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": "[Dendê | Édson (contra)]"
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1978-12-03",
+   "mandante": "Leônico",
+   "placar": "6-2",
+   "visitante": "Atlético",
+   "nota": "[Tinteiro, Chiquinho (2) ,, Luisinho p, Evilásio (2) | Joãozinho p, Fernando]"
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1978-12-03",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Douglas 58]"
+  },
+  {
+   "fase": "Final",
+   "data": "1978-12-10",
+   "mandante": "Bahia",
+   "placar": "2-2",
+   "visitante": "Leônico",
+   "nota": "[Douglas 69, Beijoca 90 | Tinteiro 54, Chiquinho 61]"
+  },
+  {
+   "fase": "Final",
+   "data": "1978-12-17",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": "[Baiaco, Merica | Luisinho]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5C74B6FB399D79F0C6CA89ABDA567138&lang=pt-br"
+}

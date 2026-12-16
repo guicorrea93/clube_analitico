@@ -308,12 +308,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1949,2º Turno,,5,Guarany,Guarany-BA,6,2,1,3,11,11,5,https://rsssfbrasil.com/tablesae/ba1949.htm
 1949,2º Turno,,6,São Cristóvão,São Cristóvão-BA,6,1,2,3,5,9,4,https://rsssfbrasil.com/tablesae/ba1949.htm
 1949,2º Turno,,7,Galícia,Galícia,6,0,1,5,5,12,1,https://rsssfbrasil.com/tablesae/ba1949.htm
-1949,2º Turno,,1,Bahia,Bahia,16,8,6,2,36,19,22,https://rsssfbrasil.com/tablesae/ba1949.htm
-1949,2º Turno,,2,Ypiranga,Ypiranga-BA,16,9,4,3,36,24,22,https://rsssfbrasil.com/tablesae/ba1949.htm
-1949,2º Turno,,4,Vitória,Vitória,12,4,3,5,23,21,11,https://rsssfbrasil.com/tablesae/ba1949.htm
-1949,2º Turno,,5,Galícia,Galícia,12,3,5,4,16,18,11,https://rsssfbrasil.com/tablesae/ba1949.htm
-1949,2º Turno,,6,São Cristóvão,São Cristóvão-BA,12,3,4,5,17,25,10,https://rsssfbrasil.com/tablesae/ba1949.htm
-1949,2º Turno,,7,Botafogo,Botafogo-BA,12,0,1,11,13,36,1,https://rsssfbrasil.com/tablesae/ba1949.htm
+1949,Final,,1,Bahia,Bahia,16,8,6,2,36,19,22,https://rsssfbrasil.com/tablesae/ba1949.htm
+1949,Final,,2,Ypiranga,Ypiranga-BA,16,9,4,3,36,24,22,https://rsssfbrasil.com/tablesae/ba1949.htm
+1949,Final,,4,Vitória,Vitória,12,4,3,5,23,21,11,https://rsssfbrasil.com/tablesae/ba1949.htm
+1949,Final,,5,Galícia,Galícia,12,3,5,4,16,18,11,https://rsssfbrasil.com/tablesae/ba1949.htm
+1949,Final,,6,São Cristóvão,São Cristóvão-BA,12,3,4,5,17,25,10,https://rsssfbrasil.com/tablesae/ba1949.htm
+1949,Final,,7,Botafogo,Botafogo-BA,12,0,1,11,13,36,1,https://rsssfbrasil.com/tablesae/ba1949.htm
 1951,1º Turno,,1,Vitória,Vitória,6,4,1,1,12,10,9,https://rsssfbrasil.com/tablesae/ba1951.htm
 1951,1º Turno,,2,Ypiranga,Ypiranga-BA,6,2,3,1,14,6,7,https://rsssfbrasil.com/tablesae/ba1951.htm
 1951,1º Turno,,3,Bahia,Bahia,6,3,1,2,12,10,7,https://rsssfbrasil.com/tablesae/ba1951.htm
@@ -1043,38 +1043,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1986,3º Turno - Final,,10,Galícia,Galícia,22,4,6,12,15,28,14,https://rsssfbrasil.com/tablesae/ba1986.htm
 1986,3º Turno - Final,,11,Botafogo,Botafogo-BA,22,2,10,10,8,27,14,https://rsssfbrasil.com/tablesae/ba1986.htm
 1986,3º Turno - Final,,12,ABB,ABB-BA,22,0,3,19,9,67,3,https://rsssfbrasil.com/tablesae/ba1986.htm
-1987,1º Turno,Grupo A,1,Bahia,Bahia,11,9,2,0,21,6,20,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo A,2,Itabuna,Itabuna-BA,11,6,2,3,16,11,14,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo A,3,Fluminense,Fluminense-BA,11,3,3,5,13,14,9,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo A,4,Bahia de Feira,Bahia de Feira,11,1,3,7,9,24,5,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo B,1,Catuense,Catuense,11,5,2,4,23,16,12,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo B,2,Atlético,Atlético-BA,11,4,3,4,12,11,11,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo B,3,Botafogo,Botafogo-BA,11,3,5,3,11,10,11,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo B,4,Leônico,Leônico-BA,11,3,5,3,16,16,11,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo C,1,Serrano,Serrano-BA,11,5,4,2,10,9,14,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo C,2,Vitória,Vitória,11,4,5,2,12,7,13,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo C,3,Galícia,Galícia,11,3,1,7,7,15,7,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno,Grupo C,4,Ypiranga,Ypiranga-BA,11,1,3,7,4,15,5,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno - Segunda fase,,1,Catuense,Catuense,6,4,2,0,8,3,11,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno - Segunda fase,,2,Bahia,Bahia,6,3,2,1,7,5,9,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno - Segunda fase,,3,Serrano,Serrano-BA,6,1,1,4,2,8,4,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,1º Turno - Segunda fase,,4,Itabuna,Itabuna-BA,6,1,1,4,3,4,3,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo A,1,Bahia,Bahia,11,8,3,0,26,7,19,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo A,2,Itabuna,Itabuna-BA,11,4,4,3,9,8,12,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo A,3,Fluminense,Fluminense-BA,11,4,4,3,10,9,12,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo A,4,Bahia de Feira,Bahia de Feira,11,1,1,9,11,31,3,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo B,1,Atlético,Atlético-BA,11,5,2,4,12,12,12,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo B,2,Catuense,Catuense,11,4,4,3,21,8,12,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo B,3,Botafogo,Botafogo-BA,11,2,6,3,11,13,10,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo B,4,Leônico,Leônico-BA,11,3,2,6,15,18,8,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo C,1,Vitória,Vitória,11,8,2,1,16,6,18,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo C,2,Serrano,Serrano-BA,11,5,4,2,9,8,14,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo C,3,Ypiranga,Ypiranga-BA,11,1,5,5,7,18,7,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno,Grupo C,4,Galícia,Galícia,11,1,3,7,8,17,5,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno - Segunda fase,,1,Bahia,Bahia,6,3,3,0,7,3,10,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno - Segunda fase,,2,Vitória,Vitória,6,2,3,1,8,7,8,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno - Segunda fase,,3,Serrano,Serrano-BA,6,2,2,2,5,5,6,https://rsssfbrasil.com/tablesae/ba1987.htm
-1987,2º Turno - Segunda fase,,4,Atlético,Atlético-BA,6,0,2,4,4,9,3,https://rsssfbrasil.com/tablesae/ba1987.htm
 1988,1º Turno,,1,Bahia,Bahia,5,2,2,1,8,4,6,https://rsssfbrasil.com/tablesae/ba1988.htm
 1988,1º Turno,,2,Serrano,Serrano-BA,5,1,3,1,2,2,5,https://rsssfbrasil.com/tablesae/ba1988.htm
 1988,1º Turno,,3,Atlético,Atlético-BA,5,1,1,3,1,3,3,https://rsssfbrasil.com/tablesae/ba1988.htm
@@ -1194,30 +1162,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1989,Fase final,,2,Bahia,Bahia,6,2,3,1,6,4,9,https://rsssfbrasil.com/tablesae/ba1989.htm
 1989,Fase final,,3,Catuense,Catuense,6,2,3,1,9,6,7,https://rsssfbrasil.com/tablesae/ba1989.htm
 1989,Fase final,,4,Leônico,Leônico-BA,6,0,1,5,2,10,1,https://rsssfbrasil.com/tablesae/ba1989.htm
-1990,1º Turno,Grupo A,1,Galícia,Galícia,4,2,2,0,4,2,6,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,1º Turno,Grupo A,2,Vitória,Vitória,4,1,3,0,3,2,5,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,1º Turno,Grupo A,3,Catuense,Catuense,4,1,2,1,4,2,4,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,1º Turno,Grupo A,4,Serrano,Serrano-BA,4,0,3,1,3,4,3,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,1º Turno,Grupo A,5,Jacuipense,Jacuipense,4,1,0,3,3,7,2,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,1º Turno,Grupo B,1,Bahia,Bahia,4,4,0,0,9,1,8,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,1º Turno,Grupo B,2,Itabuna,Itabuna-BA,4,3,0,1,3,2,6,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,1º Turno,Grupo B,3,Fluminense,Fluminense-BA,4,2,0,2,4,3,4,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,1º Turno,Grupo B,4,Atlético,Atlético-BA,4,1,0,3,2,5,2,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,1º Turno,Grupo B,5,Leônico,Leônico-BA,4,0,0,4,2,9,0,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,2º Turno,,1,Galícia,Galícia,5,2,2,1,8,3,6,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,2º Turno,,2,Vitória,Vitória,5,2,1,2,8,8,5,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,2º Turno,,3,Jacuipense,Jacuipense,5,2,0,3,8,6,4,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,2º Turno,,4,Serrano,Serrano-BA,5,1,2,2,4,6,4,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,2º Turno,,5,Catuense,Catuense,5,0,2,3,2,5,2,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,2º Turno,,1,Fluminense,Fluminense-BA,5,4,1,0,7,1,9,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,2º Turno,,2,Bahia,Bahia,5,3,1,1,7,4,7,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,2º Turno,,3,Itabuna,Itabuna-BA,5,3,0,2,8,6,6,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,2º Turno,,4,Atlético,Atlético-BA,5,1,2,2,3,7,4,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,2º Turno,,5,Leônico,Leônico-BA,5,0,3,2,3,12,3,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,Fase final,,1,Vitória,Vitória,6,3,3,0,3,0,10,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,Fase final,,2,Fluminense,Fluminense-BA,6,3,3,0,6,3,9,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,Fase final,,3,Bahia,Bahia,6,1,1,4,3,7,7,https://rsssfbrasil.com/tablesae/ba1990.htm
-1990,Fase final,,4,Galícia,Galícia,6,1,1,4,3,5,4,https://rsssfbrasil.com/tablesae/ba1990.htm
 1993,1º Turno,,1,Bahia,Bahia,5,3,1,1,7,3,7,https://rsssfbrasil.com/tablesae/ba1993.htm
 1993,1º Turno,,2,Serrano,Serrano-BA,5,1,3,1,4,4,5,https://rsssfbrasil.com/tablesae/ba1993.htm
 1993,1º Turno,,3,Galícia,Galícia,5,1,3,1,5,6,5,https://rsssfbrasil.com/tablesae/ba1993.htm
@@ -1355,42 +1299,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1995,2º Turno - Final,,11,Ypiranga,Ypiranga-BA,24,4,8,12,20,30,16,https://rsssfbrasil.com/tablesae/ba1995.htm
 1995,2º Turno - Final,,11,Camaçari,Camaçari,24,4,8,12,23,37,16,https://rsssfbrasil.com/tablesae/ba1995.htm
 1995,2º Turno - Final,,13,Atlético,Atlético-BA,24,4,5,15,18,43,13,https://rsssfbrasil.com/tablesae/ba1995.htm
-1996,1º Turno,,1,Vitória,Vitória,7,6,0,1,14,1,18,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,2,Eunápolis,Eunápolis,7,5,1,1,8,5,16,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,3,Poções,Poções,7,3,3,1,4,7,12,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,4,Fluminense,Fluminense-BA,7,2,2,3,13,12,8,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,5,Galícia,Galícia,7,2,2,3,5,7,8,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,6,São Francisco,São Francisco 1996,7,2,2,3,5,10,8,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,7,Camaçari,Camaçari,7,1,2,4,6,12,5,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,1,Bahia,Bahia,7,5,0,2,16,5,15,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,2,Jequié,Jequié,7,3,2,2,4,5,11,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,3,River,River Ilheense,7,3,1,3,9,5,10,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,4,Catuense,Catuense,7,3,0,4,8,8,9,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,5,Jacuipense,Jacuipense,7,1,4,2,7,9,7,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,6,Ypiranga,Ypiranga-BA,7,1,1,5,6,12,4,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno,,7,Conquista,Conquista-BA,7,0,4,3,3,11,4,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,1,Fluminense,Fluminense-BA,7,3,2,2,6,5,11,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,2,Poções,Poções,7,3,2,2,11,8,11,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,3,Vitória,Vitória,7,2,3,2,14,12,9,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,4,Galícia,Galícia,7,1,3,3,7,10,6,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,5,São Francisco,São Francisco 1996,7,1,2,4,5,8,5,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,6,Camaçari,Camaçari,7,1,1,5,9,13,4,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,7,Eunápolis,Eunápolis,7,0,4,3,6,11,4,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,1,Conquista,Conquista-BA,7,5,2,0,9,4,17,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,2,Catuense,Catuense,7,5,1,1,14,10,16,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,3,Jequié,Jequié,7,3,3,1,8,8,12,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,4,Bahia,Bahia,7,3,2,2,11,8,11,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,5,Ypiranga,Ypiranga-BA,7,2,4,1,9,9,10,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,6,Jacuipense,Jacuipense,7,2,2,3,6,7,8,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,1º Turno - Segunda fase,,7,River,River Ilheense,7,1,3,3,10,12,6,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,2º Turno,,1,Vitória,Vitória,8,5,2,1,22,11,17,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,2º Turno,,2,Poções,Poções,8,4,1,3,11,8,13,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,2º Turno,,3,Catuense,Catuense,8,3,1,4,17,11,10,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,2º Turno,,4,Conquista,Conquista-BA,8,1,2,5,10,16,5,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,2º Turno,,1,Bahia,Bahia,8,5,2,1,15,8,17,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,2º Turno,,2,Fluminense,Fluminense-BA,8,4,0,4,10,18,12,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,2º Turno,,3,Eunápolis,Eunápolis,8,2,3,3,13,17,9,https://rsssfbrasil.com/tablesae/ba1996.htm
-1996,2º Turno,,4,Jequié,Jequié,8,2,1,5,8,17,7,https://rsssfbrasil.com/tablesae/ba1996.htm
 1997,Fase final,Grupo A,1,Vitoria,Vitória,7,6,1,0,26,4,19,https://rsssfbrasil.com/tablesae/ba1997.htm
 1997,Fase final,Grupo A,2,São Francisco,São Francisco 1996,7,4,2,1,6,4,14,https://rsssfbrasil.com/tablesae/ba1997.htm
 1997,Fase final,Grupo A,3,Galicia,Galícia,7,4,1,2,10,7,13,https://rsssfbrasil.com/tablesae/ba1997.htm
