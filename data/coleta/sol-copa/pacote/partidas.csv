@@ -1,0 +1,25 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+2011-0001,2011,Quartas de final,,,2011-05-21,,Real Kakamora,Koloale,1,7,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:188,,
+2011-0002,2011,Quartas de final,,,2011-05-21,,Marist,Solomon Warriors,0,3,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:189,,
+2011-0003,2011,Quartas de final,,,2011-05-22,,Hana FC,KOSSA,1,4,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:191,,
+2011-0004,2011,Quartas de final,,,2011-05-22,,Malaita Kingz,Western United,2,2,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:192,,
+2011-0005,2011,Quartas de final,,,2011-05-28,,Western United,Malaita Kingz,0,0,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:196,,2-2 e 0-0: o Western United passou pelos gols fora
+2011-0006,2011,Quartas de final,,,2011-05-28,,KOSSA,Hana FC,4,2,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:197,,
+2011-0007,2011,Quartas de final,,,2011-05-29,,Solomon Warriors,Marist,3,0,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:199,,
+2011-0008,2011,Quartas de final,,,2011-05-29,,Koloale,Real Kakamora,1,1,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:200,,
+2011-0009,2011,Semifinal,,,2011-06-01,,Koloale,KOSSA,2,0,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:204,,
+2011-0010,2011,Semifinal,,,2011-06-02,,Solomon Warriors,Western United,5,1,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:206,,
+2011-0011,2011,Disputa do 3º lugar,,,2011-06-05,,Western United,KOSSA,3,1,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:209,,
+2011-0012,2011,Final,,,2011-06-05,,Solomon Warriors,Koloale,1,1,4,2,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2011:212,,depois da prorrogação
+2012-0001,2012,Quartas de final,,,2012-08-04,,Western United,Hana FC,8,0,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:46,,
+2012-0002,2012,Quartas de final,,,2012-08-04,,Solomon Warriors,Marist,11,2,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:47,,
+2012-0003,2012,Quartas de final,,,2012-08-05,,Koloale,KOSSA,1,4,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:49,,
+2012-0004,2012,Quartas de final,,,2012-08-05,,Malaita Kingz,Real Kakamora,0,4,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:50,,
+2012-0005,2012,Quartas de final,,,2012-08-07,,Hana FC,Western United,1,2,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:54,,
+2012-0006,2012,Quartas de final,,,2012-08-07,,Marist,Solomon Warriors,2,7,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:55,,
+2012-0007,2012,Quartas de final,,,2012-08-08,,KOSSA,Koloale,0,3,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:57,,
+2012-0008,2012,Quartas de final,,,2012-08-08,,Real Kakamora,Malaita Kingz,1,4,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:58,,4-0 e 1-4: o Real Kakamora passou no agregado (5-4)
+2012-0009,2012,Semifinal,,,2012-08-10,,Solomon Warriors,KOSSA,4,2,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:61,,
+2012-0010,2012,Semifinal,,,2012-08-10,,Western United,Real Kakamora,3,1,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:62,,
+2012-0011,2012,Disputa do 3º lugar,,,2012-08-12,,KOSSA,Real Kakamora,0,6,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:65,,
+2012-0012,2012,Final,,,2012-08-12,,Solomon Warriors,Western United,2,0,,,,Lawson Tama Stadium,Honiara,,RSSSF,rsssf:solom2012:68,,

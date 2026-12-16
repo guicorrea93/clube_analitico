@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 8360 (8327 com placar); **gols:** 36782; **gols com autor:** 4501 (12%); **cartões:** 0.
 - **Clubes:** 673; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 97 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** 89b2c888.
+- **No banco:** sim; **último commit do pacote:** 14a3c3a7.
 - **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida).
 
 ## 2. Edições, fontes e regras

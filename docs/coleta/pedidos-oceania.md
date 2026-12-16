@@ -636,3 +636,23 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
    - clubes automáticos parecidos (Massey e Massey University; Central City e Central United; Northern (Wellington), North
      Wellington e Brooklyn Northern United; Bohemian Celtic e Uni-Mount Bohemian).
 8. **Próxima competição:** a copa das Ilhas Salomão (`sol-copa`), 2ª da fase 2 pelo ranking, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — sol-copa — 16/12/2026
+
+1. **O que foi feito:** Knockout Championship das Ilhas Salomão (`sol-copa`), a única copa nacional de clubes do país: 2
+   edições (2011 e 2012), 24 jogos, 113 gols, os 8 clubes da S-League (todos já na sol-1, com os mesmos nomes). Quartas em
+   ida e volta, semifinais, 3º lugar e final, no Lawson Tama. Fonte: RSSSF (solom2011, solom2012; todos os jogos com
+   data); a OFC e a Wikipédia confirmam o campeão (Solomon Warriors nos dois anos).
+2. **Commit:** o deste recado ("Coleta Oceania: Knockout Championship das Ilhas Salomão (sol-copa)").
+3. **Teste de carga:** `sol-copa: 2 edições, 24 jogos, 0 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:** carregar `sol-copa` (tipo "copa", país `SOL`, menu "Ilhas Salomão · Knockout
+   Championship"); as quartas são em ida e volta (2011: o Western United passou pelos gols fora; 2012: o Real Kakamora
+   pelo agregado).
+5. **Decisões** (Guilherme, 16/12, depois de pesquisa a fundo): só o Knockout de 2011 e 2012; fora a Solomon Cup
+   (seleções provinciais), a President's Cup (cancelada; depois, futsal), os playoffs de 2015/16 e 2018 (estão na sol-1) e
+   os torneios regionais. Nada esperando o Guilherme.
+6. **O que não deu para coletar:** autores dos gols (a OFC cita Kakate e Feni na final de 2012, sem minutos), cartões e
+   público.
+7. **Onde a revisão deve olhar primeiro:** se a Solomon Cup (seleções das províncias) deve entrar em outra fase (torneios
+   regionais, fase 4); o critério de desempate das quartas de 2011 (gols fora, deduzido de quem jogou a semifinal).
+8. **Próxima competição:** a copa de Fiji (`fij-copa`), 3ª da fase 2 pelo ranking, com pesquisa e escopo antes.

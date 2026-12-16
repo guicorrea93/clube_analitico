@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Chatham Cup, `nzl-copa`, parte 3: 1998-2026; a copa está completa).
+Última atualização: 16/12/2026 (Knockout Championship das Ilhas Salomão, `sol-copa`).
 
 ## 1. Escopo e regras
 
@@ -42,7 +42,8 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `sam-1` Samoano | 36 (1979–2026, sem 1986-96; 23 com jogos) | 1451 | 41 | "Campeonato Samoano (sam-1)" | não |
 | `asa-1` Samoano-Americano | 30 (1976–2025, só anos com campeão conhecido; 20 com jogos) | 958 | 39 | "Campeonato Samoano-Americano (asa-1)", no GitHub (5bcde1eb) | não |
 | `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
-| `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 "Chatham Cup, parte 3 (nzl-copa)" | parte 1 |
+| `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 14a3c3a7 | parte 1 |
+| `sol-copa` Knockout Championship (copa) | 2 (2011 e 2012) | 24 | 8 (os da sol-1) | "Knockout Championship das Ilhas Salomão (sol-copa)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -77,8 +78,9 @@ Kiribati para o fim e passar às copas):
 | OFC | Seleção | Copa | Slug | Estado |
 |---|---|---|---|---|
 | 1 | Nova Zelândia | Chatham Cup | `nzl-copa` | pronta em 16/12: partes 1 (e5a7c3af), 2 (89b2c888) e 3 (1998-2026, commit "Chatham Cup, parte 3") |
-| 2 | Ilhas Salomão | a copa nacional, se houver | `sol-copa` | **próxima** (pesquisa e escopo antes) |
-| 3-11 | Fiji ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
+| 2 | Ilhas Salomão | Knockout Championship (2011-2012) | `sol-copa` | pronta em 16/12 |
+| 3 | Fiji | a copa nacional, se houver | `fij-copa` | **próxima** (pesquisa e escopo antes) |
+| 4-11 | Nova Caledônia ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
 
 ### Estado de cada competição
 
@@ -153,8 +155,10 @@ Kiribati para o fim e passar às copas):
    o mesmo `ler_moderno` (RSSSF em quase todos; Wikipédia com data e estádio em metade); 41 placares divergentes, pela
    regra; a final de 2026 da Wikipédia (a da página do ano do Ultimate NZ Soccer está errada); 2021 com `ano_fim` 2022.
    A parte 3 corrigiu também a parte 2: o "Diamond" de 1965-1967 é o Wellington United (9 jogos em dobro saíram).
-   **A Chatham Cup está completa** (98 edições, 8.360 jogos). **Próxima: a copa das Ilhas Salomão** (pesquisa e escopo
-   antes).
+   **A Chatham Cup está completa** (98 edições, 8.360 jogos). No GitHub (14a3c3a7).
+18. **Ilhas Salomão (`sol-copa`): pronta em 16/12** (escopo aprovado; decisões abaixo, em "Ilhas Salomão: escopo da copa");
+   o Knockout Championship de 2011 e 2012, 24 jogos, os clubes da sol-1; teste de carga OK; recado no fim de
+   `docs/coleta/pedidos-oceania.md`. **Próxima: a copa de Fiji (`fij-copa`)**, com pesquisa e escopo antes.
 
 ### Decisões do Guilherme (23/11)
 
@@ -306,6 +310,15 @@ Kiribati para o fim e passar às copas):
   (Marist nas Ilhas Salomão, Satellite FC na Costa do Marfim). Nomes das edições pelo título da página ("1977/78", não
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
+
+### Ilhas Salomão: escopo da copa (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
+
+- `sol-copa` = o Knockout Championship, 2011 e 2012: a única copa nacional de clubes (os 8 da S-League; quartas em ida e
+  volta, semifinais, 3º lugar e final, no Lawson Tama). Pela RSSSF (solom2011, solom2012); a OFC e a Wikipédia confirmam
+  o campeão (Solomon Warriors nos dois).
+- Fora: a Solomon Cup (seleções das províncias), a President's Cup (a de campo cancelada em 2022; depois, futsal), os
+  playoffs de 2015/16 e 2018 (estão na sol-1) e os torneios só de Honiara ou de Malaita. Clubes com os nomes da sol-1.
+- O código é pequeno: tudo em `coleta/sol-copa/importar.py` (sem edicoes/explicacoes à parte).
 
 ### Chatham Cup: escopo (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
 

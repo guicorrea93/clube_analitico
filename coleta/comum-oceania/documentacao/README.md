@@ -17,7 +17,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | sim | 1f28933d | 0 | [sam-1](sam-1.md) |
 | Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | sim | 5bcde1eb | 0 | [asa-1](asa-1.md) |
 | Campeonato Tonganês | 43 (1969/70–2025) | 25 | 201 | 3 | 0 | 46 | 3 / 0 | sim | e955be10 | 0 | [tga-1](tga-1.md) |
-| Chatham Cup | 98 (1923–2026) | 0 | 8360 | 4501 | 0 | 673 | 0 / 8 | sim | 89b2c888 | 0 | [nzl-copa](nzl-copa.md) |
+| Chatham Cup | 98 (1923–2026) | 0 | 8360 | 4501 | 0 | 673 | 0 / 8 | sim | 14a3c3a7 | 0 | [nzl-copa](nzl-copa.md) |
+| Knockout Championship (Ilhas Salomão) | 2 (2011–2012) | 0 | 24 | 0 | 0 | 8 | 0 / 0 | não | — | 0 | [sol-copa](sol-copa.md) |
 
 ## Pendências de todas as competições
 
@@ -82,6 +83,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **nzl-copa:** 1923-1964: as eliminatórias regionais quase todas faltam (só as que a Wikipédia traz); finais das ilhas com placar diferente entre a Wikipédia e o Ultimate NZ Soccer em 8 anos (vale a Wikipédia, que cita os jornais).
 - **nzl-copa:** 1965-2026: todas as fases pelo Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia; 52 placares divergentes (regra: duas fontes; sem isso a RSSSF; sem ela a Wikipédia; e o vencedor que joga a fase seguinte); data, estádio e autores só nos jogos que a Wikipédia tem (quase nunca antes de 2009).
 - **nzl-copa:** 1952 sem campeão (taça dividida, D-31). 435 clubes sem cidade nem região (os automáticos, que só jogam a copa). Clubes que a Wikipédia liga a um clube atual (fusão ou troca de nome) ficaram separados quando não há prova.
+- **sol-copa:** Só 2011 e 2012: a única copa nacional de clubes das Ilhas Salomão (fora a Solomon Cup, de seleções provinciais).
+- **sol-copa:** Sem autores dos gols, cartões e público; os clubes e a identidade deles são os da sol-1 (coleta/sol-1/clubes_sol.py).
 
 ## Próximas competições
 
