@@ -11,13 +11,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Copa do Brasil | 38 (1989–2026) | 4165 | 6006 | 0 | 416 | 77 / 0 | sim (38 edições, 4165 jogos) | 6 | [bra-copa-do-brasil](bra-copa-do-brasil.md) |
 | Campeonato Paulista | 135 (1902–2026) | 21849 | 6430 | 0 | 112 | 222 / 120 | sim (135 edições, 21849 jogos) | 4 | [bra-sp-1](bra-sp-1.md) |
 | Campeonato Paulista Série A2 | 80 (1947–2026) | 9214 | 4563 | 0 | 184 | 135 / 30 | sim (80 edições, 9214 jogos) | 5 | [bra-sp-2](bra-sp-2.md) |
-| Campeonato Carioca | 129 (1906–2026) | 14074 | 3399 | 0 | 84 | 230 / 116 | sim (129 edições, 14053 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
+| Campeonato Carioca | 129 (1906–2026) | 14074 | 3399 | 0 | 84 | 230 / 116 | sim (129 edições, 14074 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
 | Campeonato Mineiro | 113 (1915–2026) | 11518 | 24324 | 0 | 96 | 285 / 196 | sim (113 edições, 11518 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
-| Campeonato Gaúcho | 107 (1918–2026) | 12869 | 4187 | 0 | 119 | 199 / 127 | sim (107 edições, 12591 jogos) | 5 | [bra-rs-1](bra-rs-1.md) |
-| Campeonato Paranaense | 113 (1915–2026) | 14504 | 2484 | 0 | 143 | 207 / 204 | sim (113 edições, 14232 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
+| Campeonato Gaúcho | 107 (1918–2026) | 12869 | 4187 | 0 | 119 | 199 / 127 | sim (107 edições, 12869 jogos) | 5 | [bra-rs-1](bra-rs-1.md) |
+| Campeonato Paranaense | 113 (1915–2026) | 14504 | 2484 | 0 | 143 | 207 / 204 | sim (113 edições, 14504 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
 | Campeonato Cearense | 112 (1915–2026) | 8596 | 2879 | 0 | 57 | 182 / 94 | sim (112 edições, 8596 jogos) | 6 | [bra-ce-1](bra-ce-1.md) |
 | Campeonato Goiano | 83 (1944–2026) | 8745 | 2965 | 0 | 63 | 176 / 96 | sim (83 edições, 8745 jogos) | 5 | [bra-go-1](bra-go-1.md) |
-| Campeonato Catarinense | 102 (1924–2026) | 10322 | 4177 | 0 | 130 | 116 / 80 | sim (102 edições, 10322 jogos) | 6 | [bra-sc-1](bra-sc-1.md) |
+| Campeonato Catarinense | 102 (1924–2026) | 10324 | 4177 | 0 | 125 | 116 / 80 | sim (102 edições, 10322 jogos) | 6 | [bra-sc-1](bra-sc-1.md) |
 | Campeonato Baiano | 122 (1905–2026) | 8610 | 3171 | 0 | 82 | 235 / 108 | sim (122 edições, 8610 jogos) | 6 | [bra-ba-1](bra-ba-1.md) |
 | Campeonato Pernambucano | 112 (1915–2026) | 9314 | 2273 | 0 | 71 | 237 / 108 | sim (112 edições, 9314 jogos) | 5 | [bra-pe-1](bra-pe-1.md) |
 | Campeonato Alagoano | 105 (1918–2026) | 3920 | 2902 | 0 | 52 | 114 / 63 | sim (105 edições, 3920 jogos) | 5 | [bra-al-1](bra-al-1.md) |

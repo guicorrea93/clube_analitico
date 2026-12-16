@@ -9,11 +9,11 @@ Auto Bahia,BA,,BRA,fn:Auto Bahia:1923-1924
 Bahia,BA,Salvador,BRA,fn:Bahia:1931-1996|ogol:Bahia:1997-2026|rsssf:BAHIA:1978-2025|rsssf:Bahia:1936-2025
 Bahia de Feira,BA,Feira de Santana,BRA,fn:Bahia de Feira:1987|ogol:Bahia de Feira:2010-2026|rsssf:Bahia de Feira:1967-2024
 Bahiano,BA,Salvador,BRA,ogol:Bahiano:1905-1907|rsssf:SC Bahiano:1905-1907
-Bahiano de Tênis,BA,,BRA,fn:Bahiano de Tênis:1922-1929|rsssf:Bahiano de Tênis:1920-1921
+Bahiano de Tênis,BA,Salvador,BRA,fn:Bahiano de Tênis:1922-1929|rsssf:Bahiano de Tênis:1920-1921
 Barcelona de Ilhéus,BA,Ilhéus,BRA,ogol:Barcelona de Ilhéus:2022-2026|rsssf:Barcelona:2023|rsssf:Barcelona de Ilhéus:2025|rsssf:Barcelona-BA:2024
 Barreiras,BA,Barreiras,BRA,ogol:Barreiras:2001-2002|rsssf:Barreiras:2001-2002
 Botafogo-BA,BA,Salvador,BRA,fn:Botafogo:1922-1987|ogol:Botafogo-BA:2013-2014|rsssf:Botafogo:1916-2014
-Brasil-BA,BA,,BRA,fn:Brasil:1935|rsssf:Brasil:1936
+Brasil-BA,BA,Salvador,BRA,fn:Brasil:1935|rsssf:Brasil:1936
 Brasileiro,BA,Salvador,BRA,rsssf:Brasileiro:1914
 Camaçari,BA,Camaçari,BRA,fn:Camaçari:1996|ogol:Camaçari:1998-2012|rsssf:Camaçari:1993-2012
 Camaçariense,BA,Camaçari,BRA,ogol:Camaçariense:2004-2006|rsssf:Camaçariense:2004-2006
@@ -42,7 +42,7 @@ Ilhéus FR,BA,,BRA,fn:Ilhéus FR:1970
 Internacional de Cricket,BA,Salvador,BRA,fn:Internacional:1923|ogol:Internacional De Cricket:1905|rsssf:Internacional:1905-1921
 Ipitanga,BA,Senhor do Bonfim,BRA,ogol:Ipitanga:2005-2011|rsssf:Ipiranga:2010|rsssf:Ipitanga:2005-2011
 Itabuna-BA,BA,Itabuna,BRA,fn:Itabuna:1969-1991|ogol:Itabuna:1997-2024|rsssf:ITABUNA:1978|rsssf:Itabuna:1967-2024
-Itapagipe,BA,,BRA,rsssf:Itapagipe:1920
+Itapagipe,BA,Salvador,BRA,rsssf:Itapagipe:1920
 Jacobina,BA,Jacobina,BRA,ogol:Jacobina:2015-2025|rsssf:Jacobina:2015-2025
 Jacobinense,BA,Jacobina,BRA,ogol:Jacobinense:2023|rsssf:Jacobinense:2023
 Jacuipense,BA,Riachão do Jacuípe,BRA,fn:Jacuipense:1990-1996|ogol:Jacuipense:2013-2026|rsssf:Jacuipense:1993-2025
@@ -52,7 +52,7 @@ Juazeiro,BA,Juazeiro,BRA,ogol:Juazeiro:1997-2014|rsssf:Juazeiro:1997-2014
 Leônico-BA,BA,Salvador,BRA,fn:Leônico:1961-1990|rsssf:LEÔNICO:1978|rsssf:Leônico:1960-1989|rsssf:Leõnico:1983
 Madre de Deus,BA,Madre de Deus,BRA,ogol:Madre de Deus:2009-2010|rsssf:Madre de Deus:2009-2010
 Monte Líbano,BA,,BRA,fn:Monte Líbano:1970
-Nacional-BA,BA,,BRA,rsssf:Nacional:1920-1921
+Nacional-BA,BA,Salvador,BRA,rsssf:Nacional:1920-1921
 Palestra-BA,BA,,BRA,rsssf:Palestra:1972-1973
 Palmeiras Nordeste,BA,Feira de Santana,BRA,ogol:Palmeiras Nordeste:2002-2005|rsssf:Palmeiras:2002-2005
 Porto-BA,BA,Porto Seguro,BRA,ogol:Porto-BA:2025-2026|rsssf:Porto-BA:2025
@@ -63,12 +63,12 @@ Rio Vermelho,BA,Salvador,BRA,rsssf:Rio Vermelho:1910-1912
 River Ilheense,BA,Ilhéus,BRA,fn:River:1996|ogol:River Ilheeense:1997|rsssf:River:1997|rsssf:River Ilheense:1995
 Royal,BA,,BRA,fn:Royal:1930
 SMTC,BA,Salvador,BRA,rsssf:SMTC:1966
-Santa Cruz-BA,BA,,BRA,fn:Santa Cruz:1922|rsssf:Santa Cruz:1920-1921
+Santa Cruz-BA,BA,Salvador,BRA,fn:Santa Cruz:1922|rsssf:Santa Cruz:1920-1921
 Santos Dumont,BA,Salvador,BRA,ogol:Santos Dumont:1906-1907|rsssf:Atlético:1912|rsssf:Santos Dumont:1906-1911
 Serrano-BA,BA,Teixeira de Freitas,BRA,fn:Serrano:1987-1991|ogol:Serrano-BA:2003-2015|rsssf:Serrano:1981-2015
 Sport Club Bahia,BA,Salvador,BRA,rsssf:SC Bahia:1911-1912
 Sul América-BA,BA,Salvador,BRA,rsssf:Sul América:1913-1921
-São Bento-BA,BA,,BRA,fn:São Bento:1922-1923|rsssf:São Bento:1921
+São Bento-BA,BA,Salvador,BRA,fn:São Bento:1922-1923|rsssf:São Bento:1921
 São Cristóvão Auto,BA,,BRA,fn:São Cristóvão Auto:1931-1933
 São Cristóvão-BA,BA,Salvador,BRA,fn:São Cristóvão:1961-1970|rsssf:São Cristovão:1967|rsssf:São Cristóvão:1946-1968
 São Francisco 1996,BA,São Francisco do Conde,BRA,fn:São Francisco:1996|rsssf:Sao Francisco:1997|rsssf:São Francisco:1998
@@ -79,5 +79,5 @@ UNIRB,BA,Alagoinhas,BRA,ogol:UNIRB:2021-2022|rsssf:UNIRB:2021
 Vitória,BA,Salvador,BRA,fn:Victoria:1922-1935|fn:Vitória:1954-1996|ogol:Vitória:1905-2026|rsssf:VITÓRIA:1978-2025|rsssf:Vitoria:1976-1997|rsssf:Vitória:1905-2025|rsssf:Vitória':1921
 Vitória da Conquista,BA,Vitória da Conquista,BRA,ogol:Vitória da Conquista:2007-2022|rsssf:V. da Conquista:2021|rsssf:Vitória da Conquista:2007-2021
 Vitória de Ilhéus,BA,,BRA,fn:Cruzeiro(I):1969|rsssf:Vitória de Ilhéus:1967-1968
-Yankee,BA,,BRA,fn:Yankee:1923-1928|rsssf:Yankee:1920-1921
+Yankee,BA,Salvador,BRA,fn:Yankee:1923-1928|rsssf:Yankee:1920-1921
 Ypiranga-BA,BA,Salvador,BRA,fn:CF Ypiranga:1962-1969|fn:Ypiranga:1922-1996|ogol:Ypiranga-BA:1997-1999|rsssf:Ypiranga:1914-1999

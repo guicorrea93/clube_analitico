@@ -179,17 +179,18 @@ NOME_CODIGO: dict[str, str] = {
     **_nomes("rs:Pery Ferroviário", "Peri Ferroviário"), **_nomes("rs:Atlético Mineiro de Barro Branco", "Atlético Mineiro"),
     **_nomes("rs:Palmitos", "ECR Palmitos"), **_nomes("238972", "AD Joaçaba"),
     # a sigla da cidade entre parênteses separa clubes de mesmo nome: a cidade pelo cabeçalho de participantes da RSSSF
-    # (1964-1966, 1970) ou pela própria sigla (PU, SMO); "Atlético(C)" (1964-1966, zona de Caçador e Videira) fica à
+    # (1964-1966, 1970) ou pela própria sigla (PU, SMO); "Atlético(C)" (1964-1966, zona de Caçador e Videira) e
+    # "Tiradentes(I)" (1954, eliminatória contra o Carlos Renaux; não é o Tiradentes de Tijucas de 2002-2004) ficam à
     # parte, sem cidade, até achar qual é
     **_nomes("rs:Guarani (Blumenau)", "Guarani(B)"), **_nomes("rs:Guarani (Lages)", "Guarany(L)"),
     **_nomes("rs:Guarany (Xaxim)", "Guarany(X)"), **_nomes("rs:Botafogo (Canoinhas)", "Botafogo(C)"),
     **_nomes("rs:Tamandaré (Porto União)", "Tamandaré(PU)"), **_nomes("rs:Guarani (São Miguel do Oeste)", "Guarani(SMO)"),
-    **_nomes("rs:Atlético (C)", "Atlético(C)"),
+    **_nomes("rs:Atlético (C)", "Atlético(C)"), **_nomes("rs:Tiradentes (I)", "Tiradentes(I)"),
     **_nomes("rs:Pery Ferroviário", "Pery"),   # Pery Ferroviário EC, de Mafra
     **_nomes("rs:Atlético Operário", "Atl. Operário"),
     **_nomes("rs:Atlético Mineiro de Barro Branco", "Atl. Mineiro de Barro Branco", "Barro Branco"),
     # o Clube Atlético Catarinense, de Florianópolis (campeão de 1934); o "Atlético Catarinense" do ogol é de Criciúma (2020)
-    **_nomes("rs:Atlético Catarinense de Florianópolis", "Atlético Catarinense"),
+    **_nomes("rs:Atlético Catarinense de Florianópolis", "Atlético Catarinense", "Athletico Catharinense"),   # (Futebol Nacional, 1935)
 }
 NOME_ANO_SEPARADOS: dict = {}
 
@@ -1185,14 +1186,10 @@ VICE_PELA_WIKI: dict[str, str] = {
             "fonte dá o Metropol, 2º da ordem calculada (RC5-007)",
     "1966": "Wikipédia (Comercial) e o critério do quadrangular final do Futebol Nacional (6 pontos para os dois; Comercial com "
             "3 vitórias, Metropol com 2); o Futebol Nacional dá o vice dividido entre Comercial e Metropol (RC5-007)",
-    "1939": "Futebol Nacional e Wikipédia (Pery Ferroviário); o 2º da tabela é o Hercílio Luz",
-    "1924": "Futebol Nacional (Trabalhista) e Wikipédia (Trabalhista); o 2º da tabela é o Continental",
     "1927": "Futebol Nacional (Brasil) e Wikipédia (Blumenau); o 2º da tabela é o Figueirense",
     "1931": "Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o Atlético-SC",
-    "1935": "Futebol Nacional (Íris) e Wikipédia (Íris); o 2º da tabela é o Atlético Catarinense de Florianópolis",
     "1936": "Futebol Nacional (Íris) e Wikipédia (Íris); o 2º da tabela é o Pery Ferroviário",
     "1937": "Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o Avaí",
-    "1954": "Futebol Nacional (Ferroviário) e Wikipédia (Tubarão); o 2º da tabela é o Hercílio Luz",
     "1959": "Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o América-SC",
     "1962": "Futebol Nacional (Marcílio Dias) e Wikipédia (Marcílio Dias); o 2º da tabela é o Carlos Renaux",
     "1963": "Futebol Nacional (Almirante Barroso) e Wikipédia (Almirante Barroso); o 2º da tabela é o Caxias-SC",
@@ -1216,7 +1213,6 @@ VICE_PELA_TABELA: dict[str, str] = {
 }
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
     "1960": ("Marcílio Dias", "Wikipédia (empatado com o Caxias no quadrangular final; BRASC1-002); a \"Final\" Avaí x Metropol é a da Zona Sul"),
-    "1954": ('Ferroviário-SC', 'Wikipédia (Tubarão, "sob o nome de Esporte Clube Ferroviário") e Futebol Nacional (Ferroviário); o 2º da tabela é o Hercílio Luz'),
     "1976": ('Juventus de Rio do Sul', 'perdedor da nova final contra o Joinville (RSSSF), como a Wikipédia e o Futebol Nacional (BRASC1-004)'),
     "1967": ("Marcílio Dias", "vice pela Wikipédia; a página só traz parte da fase estadual (o Marcílio Dias não aparece)"),
     "1969": ("América-SC", "vice pela Wikipédia; a página só traz parte da fase estadual (o América não aparece)"),

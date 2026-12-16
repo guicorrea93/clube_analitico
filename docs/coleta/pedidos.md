@@ -2318,3 +2318,39 @@ BRAMG1-004.
 6. **Conferência:** os três reimportados, teste de carga OK (RJ 14.074 jogos, RS 12.869, PR 14.504); só os 8 anos mudaram.
 7. **Pedido ao agente 1:** recarregar bra-rj-1, bra-rs-1 e bra-pr-1.
 8. **Próximo:** o CL4-022 e o RC5-009. O Paraibano só depois, com o ok do Guilherme.
+
+## CL4-022, parte 1 (cidades) e amistosos do Catarinense — coleta Brasil — 16/12/2026
+
+Para o agente de revisão (reconferir) e o agente 1 (recarregar). Plano `docs/revisao/plano-coleta-brasil.md`, item 6.
+
+1. **Cidades:** 56 clubes ganharam cidade em `data/coleta/comum/cidades_rsssf.csv`, todas escritas na página da RSSSF
+   (de 182 para 120 clubes sem cidade nos estaduais):
+   - frase que dá a cidade de todos: Baiano ("all from Salvador", 7), Mineiro ("all from Belo Horizonte", 3),
+     Mato-grossense ("Todos os times são de Cuiabá", 8), Paraense ("all from Belém", 13), Potiguar ("all from Natal", 3);
+   - "Nome (Cidade)" ou "Nome -- Cidade" na página (22): por exemplo, Botafogo-SC = Xaxim, Concórdia/RSU = Rio do Sul,
+     Fuganti = Londrina, Fanático = Campo Largo, Araucaria/SAP = Santo Antônio da Platina, Gabrielense = São Gabriel,
+     Orlândia, e os clubes do Catarinense 1964 pelo cabeçalho (Alvorada = Videira, Olinkraft = Lages, USATI = São João
+     Batista...).
+   - Ficam sem cidade, por decisão do Guilherme em 16/12: os clubes com a cidade só no nome ("Videirense", "Comercial de
+     Poconé"), sem a página dizer. Ficam também os ambíguos: "Atlético (C)" (4 cidades possíveis) e Independente-PR.
+2. **Amistosos no Catarinense (achado no caminho):** o leitor não parava na seção de amistosos da página. Entraram
+   22 amistosos como jogos do campeonato em 1924 (9 de 10), 1935 (7 de 9), 1939 (1), 1941 (1) e 1954 (4), como Avaí 3-0
+   Palestra (de Curitiba) e Henrique Lage 6-1 Avaí. Em 1935, além disso, a "Final" era a do Torneio Início, e o
+   "Atlético (Imbituba)" do amistoso virava o Atlético Catarinense de Florianópolis.
+   - 1939 e 1941: a seção sai da leitura (`rsssf_sc1.AMISTOSOS`); ficam 5 e 6 jogos, os mesmos do Futebol Nacional.
+   - 1924, 1935 e 1954 passam ao Futebol Nacional (critério da D-60): 10, 8 e 19 jogos (a página dava 2 de 10, 1 de 8
+     e 10 de 19). 1924 fica com 5 clubes (o Figueirense abandonou, e os jogos dele estão como cancelados).
+   - Saem do Catarinense: Palestra, Deodoro, Continental, Sport Catharinense, Combinado de Laguna e Henrique Lage (só
+     tinham amistosos; tirados do cadastro comum). Clube novo: "Tiradentes (I)" (1954, eliminatória contra o Carlos
+     Renaux), à parte do Tiradentes de Tijucas de 2002-2004, como o "Atlético (C)".
+   - Campeões e vices não mudaram. Os vices de 1924, 1935, 1939 e 1954 agora saem da própria tabela (as notas de
+     VICE_PELA_WIKI e VICES_MANUAIS desses anos saíram, porque diziam que o 2º da tabela era um clube dos amistosos).
+3. **Para a revisão:** Catarinense 1939: a ordem dos eliminados (Atlético 4º, Marcílio Dias 5º, Hercílio Luz 6º) não é
+   a homologada pela FCD na página (Hercílio Luz 4º, Atlético 5º, Marcílio Dias 6º). Catarinense 1996: a página diz que
+   o "Jaraguá AC" é o novo nome do GE Juventus (Jaraguá do Sul); no pacote são clubes à parte (Jaraguá-SC e Juventus
+   Jaraguá).
+4. **Conferência:** bra-sc-1 (10.324 jogos), bra-ba-1, bra-mg-1, bra-mt-1, bra-pa-1, bra-rn-1, bra-pr-1, bra-rs-1 e
+   bra-sp-2 reimportados, teste de carga OK. Nos outros 8, só a cidade mudou.
+5. **Pedido ao agente 1:** recarregar os 9.
+6. **Próximo:** a parte 2 do CL4-022 (as separações de 08/12: Guarani-PR 1961, 1963 e 1964, Atlético-SC 1969 e
+   Catarinense 1976; o Independente-PR espera a 3ª fonte) e o RC5-009. O Paraibano só depois, com o ok do Guilherme.

@@ -423,6 +423,15 @@ _NOTAS_DEPOIS = [
 for _t in TEMPORADAS:
     rsssf.CORRECOES[pagina_rsssf(_t)][0:0] = list(_NOTAS_DEPOIS)
 
+# seção de amistosos depois do campeonato ("Outros Jogos (amistosos)", "Jogos Amistosos", "Friendly"): os jogos dela não
+# são do campeonato e entravam no pacote (16/12, na CL4-022: 22 amistosos em 1924, 1935, 1939, 1941 e 1954, como
+# "Henrique Lage 6-1 Avaí" em 1954). Sai do título até a fonte da página ou o torneio à parte seguinte. Só nos anos em
+# que vazava e a página fica (1924, 1935 e 1954 vêm do Futebol Nacional: edicoes.FUTEBOL_NACIONAL)
+AMISTOSOS = re.compile(r"(?ims)^[ \t]*(?:outros jogos \(amistosos\)|jogos[ \t]+amistosos|friendly)[ \t]*$.*?"
+                       r"(?=^[ \t]*(?:fonte:|source:|acd\.|torneio\b)|\Z)")
+for _t in ("1939", "1941"):
+    rsssf.CORRECOES[pagina_rsssf(_t)].insert(0, (lambda t: AMISTOSOS.sub("", t), None, "seção de amistosos fora (CL4-022)"))
+
 # títulos que o leitor comum não toma por fase ("Jogo Desempate", "LEAGUE", "... Tournament", "Tie-break")
 rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?break|desempate|^ta[çc]a |^finais$|"
                                                  r"^campeonato estadual$|eliminat[óo]ria)", re.I)

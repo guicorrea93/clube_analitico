@@ -1813,7 +1813,7 @@
  "239556": {
   "clube": "Syrio Horizontino",
   "uf": "MG",
-  "cidade": null,
+  "cidade": "Belo Horizonte",
   "competicoes": [
    "bra-mg-1"
   ]
@@ -2268,7 +2268,7 @@
  "259237": {
   "clube": "Christovam Colombo",
   "uf": "MG",
-  "cidade": null,
+  "cidade": "Belo Horizonte",
   "competicoes": [
    "bra-mg-1"
   ]
@@ -2284,7 +2284,7 @@
  "259266": {
   "clube": "Progresso-BH",
   "uf": "MG",
-  "cidade": null,
+  "cidade": "Belo Horizonte",
   "competicoes": [
    "bra-mg-1"
   ]
@@ -9006,7 +9006,7 @@
  "rs-ba1-bahiano-de-tenis": {
   "clube": "Bahiano de Tênis",
   "uf": "BA",
-  "cidade": null,
+  "cidade": "Salvador",
   "competicoes": [
    "bra-ba-1"
   ]
@@ -9014,7 +9014,7 @@
  "rs-ba1-brasil": {
   "clube": "Brasil-BA",
   "uf": "BA",
-  "cidade": null,
+  "cidade": "Salvador",
   "competicoes": [
    "bra-ba-1"
   ]
@@ -9126,7 +9126,7 @@
  "rs-ba1-itapagipe": {
   "clube": "Itapagipe",
   "uf": "BA",
-  "cidade": null,
+  "cidade": "Salvador",
   "competicoes": [
    "bra-ba-1"
   ]
@@ -9150,7 +9150,7 @@
  "rs-ba1-nacional": {
   "clube": "Nacional-BA",
   "uf": "BA",
-  "cidade": null,
+  "cidade": "Salvador",
   "competicoes": [
    "bra-ba-1"
   ]
@@ -9198,7 +9198,7 @@
  "rs-ba1-santa-cruz": {
   "clube": "Santa Cruz-BA",
   "uf": "BA",
-  "cidade": null,
+  "cidade": "Salvador",
   "competicoes": [
    "bra-ba-1"
   ]
@@ -9206,7 +9206,7 @@
  "rs-ba1-sao-bento": {
   "clube": "São Bento-BA",
   "uf": "BA",
-  "cidade": null,
+  "cidade": "Salvador",
   "competicoes": [
    "bra-ba-1"
   ]
@@ -9278,7 +9278,7 @@
  "rs-ba1-yankee": {
   "clube": "Yankee",
   "uf": "BA",
-  "cidade": null,
+  "cidade": "Salvador",
   "competicoes": [
    "bra-ba-1"
   ]
@@ -10135,7 +10135,7 @@
  "rs-mt1-abc": {
   "clube": "ABC-MT",
   "uf": "MT",
-  "cidade": null,
+  "cidade": "Cuiabá",
   "competicoes": [
    "bra-mt-1"
   ]
@@ -10143,7 +10143,7 @@
  "rs-mt1-americano": {
   "clube": "Americano-MT",
   "uf": "MT",
-  "cidade": null,
+  "cidade": "Cuiabá",
   "competicoes": [
    "bra-mt-1"
   ]
@@ -10191,7 +10191,7 @@
  "rs-mt1-comercio": {
   "clube": "Comércio-MT",
   "uf": "MT",
-  "cidade": null,
+  "cidade": "Cuiabá",
   "competicoes": [
    "bra-mt-1"
   ]
@@ -10199,7 +10199,7 @@
  "rs-mt1-destemido": {
   "clube": "Destemido",
   "uf": "MT",
-  "cidade": null,
+  "cidade": "Cuiabá",
   "competicoes": [
    "bra-mt-1"
   ]
@@ -10223,7 +10223,7 @@
  "rs-mt1-estado-novo": {
   "clube": "Estado Novo",
   "uf": "MT",
-  "cidade": null,
+  "cidade": "Cuiabá",
   "competicoes": [
    "bra-mt-1"
   ]
@@ -10295,7 +10295,7 @@
  "rs-mt1-moto-clube": {
   "clube": "Moto Clube-MT",
   "uf": "MT",
-  "cidade": null,
+  "cidade": "Cuiabá",
   "competicoes": [
    "bra-mt-1"
   ]
@@ -10311,7 +10311,7 @@
  "rs-mt1-paulistano": {
   "clube": "Paulistano-MT",
   "uf": "MT",
-  "cidade": null,
+  "cidade": "Cuiabá",
   "competicoes": [
    "bra-mt-1"
   ]
@@ -10335,7 +10335,7 @@
  "rs-mt1-tipografica": {
   "clube": "Tipográfica",
   "uf": "MT",
-  "cidade": null,
+  "cidade": "Cuiabá",
   "competicoes": [
    "bra-mt-1"
   ]
@@ -10399,7 +10399,7 @@
  "rs-orlandia": {
   "clube": "Orlândia",
   "uf": "SP",
-  "cidade": null,
+  "cidade": "Orlândia",
   "competicoes": [
    "bra-sp-2"
   ]
@@ -10431,7 +10431,7 @@
  "rs-pa1-alianca": {
   "clube": "Aliança-PA",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10447,7 +10447,7 @@
  "rs-pa1-armazenador": {
   "clube": "Armazenador",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10463,7 +10463,7 @@
  "rs-pa1-auto-club": {
   "clube": "Auto Club",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10487,7 +10487,7 @@
  "rs-pa1-brasil": {
   "clube": "Brasil-PA",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10495,7 +10495,7 @@
  "rs-pa1-combatentes": {
   "clube": "Combatentes",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10519,7 +10519,7 @@
  "rs-pa1-fenix": {
   "clube": "Fênix-PA",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10567,7 +10567,7 @@
  "rs-pa1-luso-brasileiro": {
   "clube": "Luso Brasileiro",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10575,7 +10575,7 @@
  "rs-pa1-marco": {
   "clube": "Marco",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10591,7 +10591,7 @@
  "rs-pa1-nacional": {
   "clube": "Nacional-PA",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10599,7 +10599,7 @@
  "rs-pa1-nacional-club": {
   "clube": "Nacional Club-PA",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10631,7 +10631,7 @@
  "rs-pa1-recreativa": {
   "clube": "Recreativa",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10655,7 +10655,7 @@
  "rs-pa1-sport-club-do-para": {
   "clube": "Sport Club do Pará",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10671,7 +10671,7 @@
  "rs-pa1-transviario": {
   "clube": "Transviário",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -10703,7 +10703,7 @@
  "rs-pa1-ypiranga": {
   "clube": "Ypiranga-PA",
   "uf": "PA",
-  "cidade": null,
+  "cidade": "Belém",
   "competicoes": [
    "bra-pa-1"
   ]
@@ -11095,7 +11095,7 @@
  "rs-pr1-araucaria-sap": {
   "clube": "Araucaria/SAP",
   "uf": "PR",
-  "cidade": null,
+  "cidade": "Santo Antônio da Platina",
   "competicoes": [
    "bra-pr-1"
   ]
@@ -11287,7 +11287,7 @@
  "rs-pr1-fanatico": {
   "clube": "Fanático",
   "uf": "PR",
-  "cidade": null,
+  "cidade": "Campo Largo",
   "competicoes": [
    "bra-pr-1"
   ]
@@ -11303,7 +11303,7 @@
  "rs-pr1-fuganti": {
   "clube": "Fuganti",
   "uf": "PR",
-  "cidade": null,
+  "cidade": "Londrina",
   "competicoes": [
    "bra-pr-1"
   ]
@@ -11815,7 +11815,7 @@
  "rs-rn1-baependi": {
   "clube": "Baependi-RN",
   "uf": "RN",
-  "cidade": null,
+  "cidade": "Natal",
   "competicoes": [
    "bra-rn-1"
   ]
@@ -11903,7 +11903,7 @@
  "rs-rn1-monte-castelo": {
   "clube": "Monte Castelo",
   "uf": "RN",
-  "cidade": null,
+  "cidade": "Natal",
   "competicoes": [
    "bra-rn-1"
   ]
@@ -11935,7 +11935,7 @@
  "rs-rn1-racing": {
   "clube": "Racing-RN",
   "uf": "RN",
-  "cidade": null,
+  "cidade": "Natal",
   "competicoes": [
    "bra-rn-1"
   ]
@@ -12119,7 +12119,7 @@
  "rs-rs1-club-athletico-gabrielense": {
   "clube": "Club Athlético Gabrielense",
   "uf": "RS",
-  "cidade": null,
+  "cidade": "São Gabriel",
   "competicoes": [
    "bra-rs-1"
   ]
@@ -12719,7 +12719,7 @@
  "rs-sc1-alvorada": {
   "clube": "Alvorada-SC",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Videira",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12735,7 +12735,7 @@
  "rs-sc1-america-maf": {
   "clube": "América/MAF",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Mafra",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12815,7 +12815,7 @@
  "rs-sc1-bom-retiro": {
   "clube": "Bom Retiro",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Blumenau",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12823,7 +12823,7 @@
  "rs-sc1-botafogo": {
   "clube": "Botafogo-SC",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Xaxim",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12839,7 +12839,7 @@
  "rs-sc1-brasil-de-tijucas": {
   "clube": "Brasil de Tijucas",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Tijucas",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12860,14 +12860,6 @@
    "bra-sc-1"
   ]
  },
- "rs-sc1-combinado-de-laguna": {
-  "clube": "Combinado de Laguna",
-  "uf": "SC",
-  "cidade": null,
-  "competicoes": [
-   "bra-sc-1"
-  ]
- },
  "rs-sc1-comercial": {
   "clube": "Comercial-SC",
   "uf": "SC",
@@ -12879,7 +12871,7 @@
  "rs-sc1-concordia-rsu": {
   "clube": "Concórdia/RSU",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Rio do Sul",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12892,26 +12884,10 @@
    "bra-sc-1"
   ]
  },
- "rs-sc1-continental": {
-  "clube": "Continental",
-  "uf": "SC",
-  "cidade": null,
-  "competicoes": [
-   "bra-sc-1"
-  ]
- },
  "rs-sc1-cruzeiro": {
   "clube": "Cruzeiro-SC",
   "uf": "SC",
   "cidade": "Joaçaba",
-  "competicoes": [
-   "bra-sc-1"
-  ]
- },
- "rs-sc1-deodoro": {
-  "clube": "Deodoro",
-  "uf": "SC",
-  "cidade": null,
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12927,7 +12903,7 @@
  "rs-sc1-estivadores": {
   "clube": "Estivadores",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Itajaí",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12943,7 +12919,7 @@
  "rs-sc1-estrella": {
   "clube": "Estrella",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Jaraguá do Sul",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12975,7 +12951,7 @@
  "rs-sc1-florianopolis": {
   "clube": "Florianópolis",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Florianópolis",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12999,7 +12975,7 @@
  "rs-sc1-gremio-cacadorense": {
   "clube": "Grêmio Caçadorense",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Caçador",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -13063,7 +13039,7 @@
  "rs-sc1-guata": {
   "clube": "Guatá",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Lauro Müller",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -13072,14 +13048,6 @@
   "clube": "Guaycurus",
   "uf": "SC",
   "cidade": "Concórdia",
-  "competicoes": [
-   "bra-sc-1"
-  ]
- },
- "rs-sc1-henrique-lage": {
-  "clube": "Henrique Lage",
-  "uf": "SC",
-  "cidade": null,
   "competicoes": [
    "bra-sc-1"
   ]
@@ -13135,7 +13103,7 @@
  "rs-sc1-jaragua": {
   "clube": "Jaraguá-SC",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Jaraguá do Sul",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -13167,7 +13135,7 @@
  "rs-sc1-mafra": {
   "clube": "Mafra",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Mafra",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -13183,7 +13151,7 @@
  "rs-sc1-minerasil": {
   "clube": "Minerasil",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Urussanga",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -13215,7 +13183,7 @@
  "rs-sc1-olinkraft": {
   "clube": "Olinkraft",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "Lages",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -13240,14 +13208,6 @@
   "clube": "Operário (Joinville)",
   "uf": "SC",
   "cidade": "Joinville",
-  "competicoes": [
-   "bra-sc-1"
-  ]
- },
- "rs-sc1-palestra": {
-  "clube": "Palestra",
-  "uf": "SC",
-  "cidade": null,
   "competicoes": [
    "bra-sc-1"
   ]
@@ -13356,14 +13316,6 @@
    "bra-sc-1"
   ]
  },
- "rs-sc1-sport-catharinense": {
-  "clube": "Sport Catharinense",
-  "uf": "SC",
-  "cidade": null,
-  "competicoes": [
-   "bra-sc-1"
-  ]
- },
  "rs-sc1-tamandare": {
   "clube": "Tamandaré",
   "uf": "SC",
@@ -13376,6 +13328,14 @@
   "clube": "Tamandaré (Porto União)",
   "uf": "SC",
   "cidade": "Porto União",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-tiradentes-i": {
+  "clube": "Tiradentes (I)",
+  "uf": "SC",
+  "cidade": null,
   "competicoes": [
    "bra-sc-1"
   ]
@@ -13431,7 +13391,7 @@
  "rs-sc1-usati": {
   "clube": "USATI",
   "uf": "SC",
-  "cidade": null,
+  "cidade": "São João Batista",
   "competicoes": [
    "bra-sc-1"
   ]

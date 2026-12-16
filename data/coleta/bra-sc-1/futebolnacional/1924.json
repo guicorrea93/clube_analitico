@@ -1,0 +1,132 @@
+{
+ "jogos_registrados": "15",
+ "jogos_com_resultado": "10",
+ "gols": "38",
+ "completude": "72.15",
+ "campeao": null,
+ "artilheiro": null,
+ "observacoes": "O Figueirense abandonou a competição por ter perdido pontos nas primeiras partidas por uso irregular de jogadores. Chegou a fundar a ACS - Associação Catharinense de Sports, junto com outros 5 clubes: Anhatomirim, Atalaia, Palestra, Catarinense e Instituto Comercial. A associação não saiu do papel e em 18 de março de 1925 a LSCDT aceita o seu pedido de readmissão. Nos anos de 1924, 25, 26, 34, 35 e 36 o Campeonato Citadino de Florianópolis foi também homologado Campeonato Estadual pela FCF. Obs: Aparentemente os jogos eram de 80 minutos.",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1924-06-29",
+   "mandante": "Florianópolis",
+   "placar": "1-3",
+   "visitante": "Internato",
+   "nota": "[La Porta I 12'2T | Jayme (2) 1T, 2T, Kriger 20'2Tp] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-07-13",
+   "mandante": "Figueirense",
+   "placar": "-",
+   "visitante": "Florianópolis",
+   "nota": "[Cancelado] [Figueirense abandonou a competição] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-07-20",
+   "mandante": "Internato",
+   "placar": "1-2",
+   "visitante": "Avahy",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-07-27",
+   "mandante": "Trabalhista",
+   "placar": "4-1",
+   "visitante": "Florianópolis",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-08-03",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Externato",
+   "nota": "[Cancelado] [Figueirense abandonou a competição] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-08-03",
+   "mandante": "Avahy",
+   "placar": "3-1",
+   "visitante": "Trabalhista",
+   "nota": "[Accioly (2), Zé Macaco] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-08-10",
+   "mandante": "Trabalhista",
+   "placar": "2-1",
+   "visitante": "Internato",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-08-17",
+   "mandante": "Figueirense",
+   "placar": "-",
+   "visitante": "Internato",
+   "nota": "[Dúvida] [Cancelado] [Figueirense abandonou a competição] [Figueirense ganhou a partida] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-08-31",
+   "mandante": "Externato",
+   "placar": "3-0",
+   "visitante": "Florianópolis",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-09-14",
+   "mandante": "Figueirense",
+   "placar": "-",
+   "visitante": "Avahy",
+   "nota": "[Cancelado] [Figueirense abandonou a competição] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-09-14",
+   "mandante": "Externato",
+   "placar": "0-5",
+   "visitante": "Internato",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-09-28",
+   "mandante": "Avahy",
+   "placar": "2-2",
+   "visitante": "Externato",
+   "nota": "[Originalmente prevista para 05/10] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-10-12",
+   "mandante": "Florianópolis",
+   "placar": "1-3",
+   "visitante": "Avahy",
+   "nota": "[Manbrini (2), Accioly] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-10-26",
+   "mandante": "Figueirense",
+   "placar": "-",
+   "visitante": "Trabalhista",
+   "nota": "[Cancelado] [Figueirense abandonou a competição] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-10-30",
+   "mandante": "Trabalhista",
+   "placar": "2-1",
+   "visitante": "Externato",
+   "nota": "[Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D50D5B2C99690BB23FA74332A15F0FC1&lang=pt-br"
+}

@@ -27,6 +27,11 @@ SEM_JOGOS = {"1925", "1926", "1928", "1933", "1934", "1943", "1945"}
 # temporada -> motivo. Páginas em data/coleta/bra-sc-1/futebolnacional/ (coleta/comum/futebol_nacional.py). Critério: a
 # RSSSF tem menos de 90% dos jogos do Futebol Nacional (onde tem quase todos, fica a RSSSF, que traz as tabelas)
 FUTEBOL_NACIONAL: dict[str, str] = {
+    # 16/12 (CL4-022): os jogos da página nesses anos eram quase todos amistosos ou do Torneio Início
+    "1924": "a página da RSSSF tem 2 dos 10 jogos com placar do Futebol Nacional (os outros 9 do pacote eram amistosos)",
+    "1935": "a página da RSSSF dá 1 dos 8 jogos do Futebol Nacional (turno e returno em duas colunas; o resto do pacote era "
+            "amistoso e a final do Torneio Início)",
+    "1954": "a página da RSSSF tem 10 dos 19 jogos do Futebol Nacional (fora os 4 amistosos que entravam)",
     "1964": "a página da RSSSF tem 24 dos 186 jogos do Futebol Nacional",
     "1965": "a página da RSSSF tem 161 dos 218 jogos do Futebol Nacional",
     "1966": "a página da RSSSF tem 54 dos 63 jogos do Futebol Nacional",
@@ -48,6 +53,10 @@ FUTEBOL_NACIONAL: dict[str, str] = {
 # título da fase na página do Futebol Nacional -> nome da fase, nos anos em que a leitura geral não basta (os mesmos nomes
 # que a RSSSF dava a essas fases no pacote anterior)
 FASES_FN: dict[str, dict[str, str]] = {
+    "1924": {"Fase Única": "Fase única"}, "1935": {"Fase Única": "Fase única"},
+    # 1954: as duas eliminatórias (a 2ª com Figueirense e Lages, que entram nela), a semifinal e a final
+    "1954": {"1ª Eliminatória": "Primeira fase", "2ª Eliminatória": "Segunda fase", "3ª Fase - Semifinal": "Semifinal",
+             "4ª Fase - Final": "Final"},
     "1968": {"3ª Fase - Final": "Final"},
     "1981": {"1ª Fase - Quadrangular": "Primeira fase - Final"},
     # 1983: três fases que são turnos, cada uma com o seu mata-mata, a decisão da 4ª vaga e o quadrangular decisivo

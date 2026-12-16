@@ -18,7 +18,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1924 | RSSSF | 10 | 10 (0) | 45 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1924 | RSSSF | 5 | 10 (0) | 38 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1927 | RSSSF | 6 | 5 (0) | 17 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -29,13 +29,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1932 | RSSSF | 4 | 4 (0) | 30 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1934 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1935 | RSSSF | 8 | 9 (0) | 43 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 5 | 8 (0) | 37 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1936 | RSSSF | 9 | 8 (0) | 38 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 | RSSSF | 6 | 13 (0) | 79 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 | RSSSF | 2 | 1 (0) | 2 | 0 | 0 / 0 | CIP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1939 | RSSSF | 7 | 6 (0) | 36 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1939 | RSSSF | 6 | 5 (0) | 29 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 | RSSSF | 6 | 5 (0) | 12 | 0 | 0 / 0 | Ypiranga-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1941 | RSSSF | 7 | 7 (0) | 32 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1941 | RSSSF | 7 | 6 (0) | 27 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1942 | RSSSF | 4 | 3 (0) | 11 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1943 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1944 | RSSSF | 5 | 8 (0) | 51 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -47,7 +47,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1951 | RSSSF | 8 | 12 (0) | 48 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 2 | 2 (0) | 10 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1953 | RSSSF | 5 | 8 (0) | 49 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1954 | RSSSF | 10 | 14 (0) | 84 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1954 | RSSSF | 10 | 19 (0) | 94 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1955 | RSSSF | 2 | 3 (0) | 10 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1956 | RSSSF | 5 | 4 (0) | 12 | 0 | 0 / 0 | Operário (Joinville) | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1957 | RSSSF | 8 | 17 (0) | 68 | 0 | 0 / 0 | Hercílio Luz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -125,25 +125,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1924
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Continental
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Deodoro
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Externato
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Florianópolis
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internato
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palestra
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sport Catharinense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Trabalhista
-- Continental — clube que o ogol não tem; entra só pela RSSSF
-- Deodoro — clube que o ogol não tem; entra só pela RSSSF
-- Externato — clube que o ogol não tem; entra só pela RSSSF
-- Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- Florianópolis — clube que o ogol não tem; entra só pela RSSSF
-- Internato — clube que o ogol não tem; entra só pela RSSSF
-- Palestra — clube que o ogol não tem; entra só pela RSSSF
-- Sport Catharinense — clube que o ogol não tem; entra só pela RSSSF
-- Trabalhista — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia: Trabalhista (Futebol Nacional (Trabalhista) e Wikipédia (Trabalhista); o 2º da tabela é o Continental)
+- jogos do Futebol Nacional (10): a página do Futebol Nacional tem 2 dos 10 jogos com placar do Futebol Nacional (os outros 9 do pacote eram amistosos)
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Figueirense - Florianópolis (1924-07-13) [Cancelado] [Figueirense abandonou a competição] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Figueirense 2-1 Externato (1924-08-03) [Cancelado] [Figueirense abandonou a competição] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Figueirense - Internato (1924-08-17) [Dúvida] [Cancelado] [Figueirense abandonou a competição] [Figueirense ganhou a partida] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Figueirense - Avahy (1924-09-14) [Cancelado] [Figueirense abandonou a competição] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Figueirense - Trabalhista (1924-10-26) [Cancelado] [Figueirense abandonou a competição] [Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924]
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Externato
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Florianópolis
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Internato
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Trabalhista
+- Externato — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Florianópolis — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Internato — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Trabalhista — clube que o ogol não tem; entra só pelo Futebol Nacional
 
 ### 1925
 
@@ -209,22 +204,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1935
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Combinado de Laguna
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Iris
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tamandaré
-- Combinado de Laguna — clube que o ogol não tem; entra só pela RSSSF
+- jogos do Futebol Nacional (8): a página do Futebol Nacional dá 1 dos 8 jogos do Futebol Nacional (turno e returno em duas colunas; o resto do pacote era amistoso e a final do Torneio Início)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Tamandaré
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Íris
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- Iris — clube que o ogol não tem; entra só pela RSSSF
-- Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- Tamandaré — clube que o ogol não tem; entra só pela RSSSF
-- 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 8 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Atlético Catarinense de Florianópolis 2-1 Tamandaré
-- vencedor da final pelos jogos (Atlético Catarinense de Florianópolis) diferente do campeão oficial (Figueirense); fica o oficial
-- vice pela Wikipédia: Iris (Futebol Nacional (Íris) e Wikipédia (Íris); o 2º da tabela é o Atlético Catarinense de Florianópolis)
+- Tamandaré — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Íris — clube que o ogol não tem; entra só pelo Futebol Nacional
 
 ### 1936
 
@@ -280,8 +266,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Pery Ferroviário — clube que o ogol não tem; entra só pela RSSSF
-- vencedor da final pelos jogos (Hercílio Luz) diferente do campeão oficial (Figueirense); fica o oficial
-- vice pela Wikipédia: Pery Ferroviário (Futebol Nacional e Wikipédia (Pery Ferroviário); o 2º da tabela é o Hercílio Luz)
 
 ### 1940
 
@@ -419,24 +403,25 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1954
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Baependi
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cruzeiro
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Henrique Lage
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
-- Baependi — clube que o ogol não tem; entra só pela RSSSF
+- jogos do Futebol Nacional (19): a página do Futebol Nacional tem 10 dos 19 jogos do Futebol Nacional (fora os 4 amistosos que entravam)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Atlético Operário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Baependi
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Caxias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Cruzeiro
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guaycurus
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Lages FC
+- Atlético Operário — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Baependi — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Cruzeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cruzeiro-SC)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
-- Henrique Lage — clube que o ogol não tem; entra só pela RSSSF
-- Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
-- 2 datas corrigidas (datas_corrigidas.csv; ex.: Cruzeiro-SC x Ferroviário-SC 1955-02-06 -> 1955-02-13, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
-- 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
+- Guaycurus — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Lages FC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lages)
 
 ### 1955
 
@@ -504,7 +489,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Seleto
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vasto Verde
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
-- Atlético Operário — clube que o ogol não tem; entra só pela RSSSF
+- Atlético Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Operário)
 - Baependi — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Baependi)
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
@@ -740,7 +725,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Guarany(F) — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Guatá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guatá)
-- Guaycurus — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Guaycurus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guaycurus)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Hervalense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hervalense)
 - Imbituba AC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Imbituba)

@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; seção 3, item 1).
+Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 parte 1 e amistosos do Catarinense; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -168,8 +168,11 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    BRARJ1-009, BRAMG1-003, BRPA1-008, BRAM1-005 (D-13), SP-003, SP-018, SP-021, A2-024. RC5-100 feito em 16/12
    (registro "RC5-100" no fim de `pedidos.md`; 278 datas pelo Futebol Nacional; sobram 264 casos clube-dia sem 2ª
    fonte). D-67 feita em 16/12 (registro "D-67" no fim de `pedidos.md`: 8 anos de RJ, RS e PR pelo Futebol Nacional,
-   `edicoes.FUTEBOL_NACIONAL`; os regionais do Gaúcho e os torneios à parte do Mineiro ficam). **Falta:** o CL4-022 (178 clubes
-   sem cidade e as separações) e o RC5-009 (dois Operários no Paranaense de 1961-1962). **Potiguar (`bra-rn-1`, 15º do
+   `edicoes.FUTEBOL_NACIONAL`; os regionais do Gaúcho e os torneios à parte do Mineiro ficam). CL4-022 parte 1 feita em 16/12 (registro
+   "CL4-022, parte 1" no fim de `pedidos.md`: 56 cidades pela frase "todos de X" ou "Nome (Cidade)" da página; de 182 para
+   120 sem cidade; os sem fonte ficam vazios, decisão do Guilherme; amistosos do Catarinense fora e 1924, 1935 e 1954 pelo
+   Futebol Nacional). **Falta:** a parte 2 do CL4-022 (separações: Guarani-PR 1961/1963/1964, Atlético-SC 1969, Catarinense
+   1976; Independente-PR espera 3ª fonte) e o RC5-009 (dois Operários no Paranaense de 1961-1962). **Potiguar (`bra-rn-1`, 15º do
    RNF) feito em 16/12** (o Guilherme deu o ok e aprovou o escopo; registro "Potiguar" no fim de `pedidos.md`). Próximo
    estadual: o Paraibano (`bra-pb-1`, 16º), só com o ok do Guilherme, com pesquisa e escopo antes.
    **Escopo do Potiguar, aprovado pelo Guilherme em 16/12:**
@@ -666,6 +669,10 @@ herdada do jogo de cima).
   cabeçalho de participantes ("Nome (Cidade)" ou "Nome -- Cidade") só nos anos em que o clube jogou, e o mesmo nome curto
   com cidades diferentes é clube diferente (`NOME_ANO` para "rs:Nome (Cidade)"; o nome inteiro dá o código e a cidade).
   Linha da página quebrada no meio do sufixo ("Juventus \n(RSU)", Catarinense 1976) perde o jogo: `rsssf.CORRECOES`.
+  Ler também as frases que dão a cidade de todos ("Participants - all from Belém", "Todos os times são de Cuiabá",
+  "Clubs (all from Natal)"; "da capital" sozinho não basta) e a cidade no corpo ("Botafogo (Xaxim)"). Cidade só pelo nome
+  do clube ("Videirense") não entra (Guilherme, 16/12). Seção de amistosos da página ("Jogos Amistosos", "Outros Jogos
+  (amistosos)", "Friendly") não é do campeonato: conferir se o leitor para nela (Catarinense: `rsssf_sc1.AMISTOSOS`).
 - **Na pesquisa de um estado novo:** conferir a página da RSSSF que repete outro ano (Alagoano 1984 = 1983, Paraense
   1971 = 1970) e a que traz a 2ª divisão junto (Gaúcho 1986-1987, "Second Level").
 - **Futebol Nacional no lugar da RSSSF (D-60, 09/12):** `coleta/comum/futebol_nacional.py` copia a edição de

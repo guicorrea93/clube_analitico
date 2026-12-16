@@ -1,14 +1,14 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1924-0001,1924,Fase única,,,1924-03-23,,Avaí,Palestra,3,0,,,,,,,RSSSF Brasil,,,
-1924-0002,1924,Fase única,,,1924-03-25,,Avaí,Deodoro,1,1,,,,,,,RSSSF Brasil,,,
-1924-0003,1924,Fase única,,,1924-04-13,,Avaí,Figueirense,3,4,,,,,,,RSSSF Brasil,,,
-1924-0004,1924,Fase única,,,1924-04-27,,Avaí,Trabalhista,1,1,,,,,,,RSSSF Brasil,,,
-1924-0005,1924,Fase única,,,1924-05-18,,Florianópolis,Internato,2,4,,,,,,,RSSSF Brasil,,,
-1924-0006,1924,Fase única,,,1924-06-22,,Avaí,Florianópolis,6,0,,,,,,,RSSSF Brasil,,,
-1924-0007,1924,Fase única,,,1924-07-06,,Continental,Sport Catharinense,5,2,,,,,,,RSSSF Brasil,,,
-1924-0008,1924,Fase única,,,1924-08-24,,Externato,Florianópolis,3,0,,,,,,,RSSSF Brasil,,,
-1924-0009,1924,Fase única,,,1924-08-31,,Continental,Sport Catharinense,4,2,,,,,,,RSSSF Brasil,,,
-1924-0010,1924,Fase única,,,1924-10-05,,Trabalhista,Continental,3,0,,,,,,,RSSSF Brasil,,,
+1924-0001,1924,Fase única,,,1924-06-29,,Florianópolis,Internato,1,3,,,,,,,Futebol Nacional,,"[La Porta I 12'2T ; Jayme (2) 1T, 2T, Kriger 20'2Tp]",Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924
+1924-0002,1924,Fase única,,,1924-07-20,,Internato,Avaí,1,2,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924
+1924-0003,1924,Fase única,,,1924-07-27,,Trabalhista,Florianópolis,4,1,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924
+1924-0004,1924,Fase única,,,1924-08-03,,Avaí,Trabalhista,3,1,,,,,,,Futebol Nacional,,"[Accioly (2), Zé Macaco]",Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924
+1924-0005,1924,Fase única,,,1924-08-10,,Trabalhista,Internato,2,1,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924
+1924-0006,1924,Fase única,,,1924-08-31,,Externato,Florianópolis,3,0,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924
+1924-0007,1924,Fase única,,,1924-09-14,,Externato,Internato,0,5,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924
+1924-0008,1924,Fase única,,,1924-09-28,,Avaí,Externato,2,2,,,,,,,Futebol Nacional,,[Originalmente prevista para 05/10],Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924
+1924-0009,1924,Fase única,,,1924-10-12,,Florianópolis,Avaí,1,3,,,,,,,Futebol Nacional,,"[Manbrini (2), Accioly]",Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924
+1924-0010,1924,Fase única,,,1924-10-30,,Trabalhista,Externato,2,1,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1924 | Campeonato de Florianópolis 1924
 1927-0001,1927,Primeira fase,,,1927-06-05,,Adolpho Konder,Figueirense,3,2,,,,,,,RSSSF Brasil,,,
 1927-0002,1927,Primeira fase,,,1927-06-08,,Externato,Trabalhista,2,2,,,,,,,RSSSF Brasil,,,
 1927-0003,1927,Primeira fase,,,1927-08-21,,Figueirense,Avaí,1,1,,,,,,,RSSSF Brasil,,,
@@ -24,15 +24,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1932-0002,1932,Fase preliminar,,,1932-12-11,,Brasil de Tijucas,Figueirense,1,5,,,,,,,RSSSF Brasil,,,
 1932-0003,1932,Semifinal,,,1932-12-18,,Blumenau,Brasil de Tijucas,6,3,,,,,,,RSSSF Brasil,,,
 1932-0004,1932,Final,,,1933-01-22,,Figueirense,Blumenau,7,3,,,,,,,RSSSF Brasil,,,
-1935-0001,1935,Primeira fase,,,1935-10-30,,Figueirense,Iris,2,2,,,,,,,RSSSF Brasil,,,
-1935-0002,1935,Primeira fase,,,,,Figueirense,Marcílio Dias,3,1,,,,,,,RSSSF Brasil,,,
-1935-0003,1935,Primeira fase,,,,,Figueirense,Combinado de Laguna,6,1,,,,,,,RSSSF Brasil,,,
-1935-0004,1935,Primeira fase,,,,,Figueirense,Hercílio Luz,1,1,,,,,,,RSSSF Brasil,,,
-1935-0005,1935,Primeira fase,,,,,Figueirense,Marcílio Dias,2,2,,,,,,,RSSSF Brasil,,,
-1935-0006,1935,Primeira fase,,,,,Figueirense,Iris,6,3,,,,,,,RSSSF Brasil,,,
-1935-0007,1935,Primeira fase,,,,,Figueirense,Avaí,1,6,,,,,,,RSSSF Brasil,,,
-1935-0008,1935,Primeira fase,,,,,Figueirense,Atlético Catarinense de Florianópolis,0,3,,,,,,,RSSSF Brasil,,,
-1935-0009,1935,Final,,,,,Atlético Catarinense de Florianópolis,Tamandaré,2,1,,,,,,,RSSSF Brasil,,,
+1935-0001,1935,Fase única,,,1935-07-14,,Avaí,Figueirense,0,1,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935
+1935-0002,1935,Fase única,,,1935-10-30,,Figueirense,Iris,2,2,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935
+1935-0003,1935,Fase única,,,1935-11-03,,Figueirense,Avaí,2,1,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935
+1935-0004,1935,Fase única,,,,,Figueirense,Atlético Catarinense de Florianópolis,4,2,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935
+1935-0005,1935,Fase única,,,,,Figueirense,Tamandaré,5,0,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935
+1935-0006,1935,Fase única,,,,,Figueirense,Iris,2,2,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935
+1935-0007,1935,Fase única,,,,,Figueirense,Atlético Catarinense de Florianópolis,4,0,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935
+1935-0008,1935,Fase única,,,,,Figueirense,Tamandaré,9,1,,,,,,,Futebol Nacional,,,Este jogo foi válido para as seguintes competições: Campeonato Catarinense 1935 | Campeonato de Florianópolis 1935
 1936-0001,1936,1º Turno,,,,,Figueirense,Iris,4,2,,,,,,,RSSSF Brasil,,,
 1936-0002,1936,1º Turno,,,,,Figueirense,Atlético Catarinense de Florianópolis,6,2,,,,,,,RSSSF Brasil,,,
 1936-0003,1936,1º Turno,,,,,Figueirense,Tamandaré,5,1,,,,,,,RSSSF Brasil,,,
@@ -59,8 +58,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1939-0002,1939,Fase regional,,,1940-05-03,,Figueirense,Hercílio Luz,5,4,,,,,,,RSSSF Brasil,,,
 1939-0003,1939,Fase preliminar,,,1940-02-25,,Caxias-SC,Atlético-SC,2,1,,,,,,,RSSSF Brasil,,,
 1939-0004,1939,Fase preliminar,,,1940-02-25,,Figueirense,Marcílio Dias,4,2,,,,,,,RSSSF Brasil,,,
-1939-0005,1939,Fase final,,,1939-05-02,,Avaí,Hercílio Luz,1,6,,,,,,,RSSSF Brasil,,,
-1939-0006,1939,Fase final,,,1940-05-17,,Figueirense,Pery Ferroviário,5,3,,,,,,,RSSSF Brasil,,,
+1939-0005,1939,Final,,,1940-05-17,,Figueirense,Pery Ferroviário,5,3,,,,,,,RSSSF Brasil,,,
 1940-0001,1940,Fase preliminar,,,1940-10-21,,Ypiranga-SC,Caxias-SC,3,0,,,,,,,RSSSF Brasil,,,
 1940-0002,1940,Fase preliminar,,,1940-10-21,,Avaí,Paysandu-SC,2,0,,,,,,,RSSSF Brasil,,,
 1940-0003,1940,Fase preliminar,,,1940-10-28,,Ypiranga-SC,Pery Ferroviário,2,0,,,,,,,RSSSF Brasil,,,
@@ -71,8 +69,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1941-0003,1941,Primeira fase,,,1941-08-25,,Caxias-SC,Ypiranga-SC,3,1,,,,,,,RSSSF Brasil,,,
 1941-0004,1941,Primeira fase,,,1941-08-25,,Figueirense,Hercílio Luz,4,0,,,,,,,RSSSF Brasil,,,
 1941-0005,1941,Primeira fase,,,1941-08-25,,Blumenau,Brusquense,3,5,,,,,,,RSSSF Brasil,,,
-1941-0006,1941,Fase final,,,1941-09-07,,Figueirense,Caxias-SC,3,0,,,,,,,RSSSF Brasil,,,
-1941-0007,1941,Fase final,,,1941-09-08,,Brusquense,Caxias-SC,0,5,,,,,,,RSSSF Brasil,,,
+1941-0006,1941,Final,,,1941-09-07,,Figueirense,Caxias-SC,3,0,,,,,,,RSSSF Brasil,,,
 1942-0001,1942,Semifinal,,,1942-09-27,,Avaí,Hercílio Luz,6,1,,,,,,,RSSSF Brasil,,,
 1942-0002,1942,Semifinal,,,1942-09-27,,América-SC,Brusquense,3,1,,,,,,,RSSSF Brasil,,,
 1942-0003,1942,Final,,,1942-10-04,,Avaí,América-SC,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Avaí
@@ -140,20 +137,25 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1953-0006,1953,Semifinal,,,1953-11-29,,Avaí,América-SC,1,1,,,,,,,RSSSF Brasil,,,
 1953-0007,1953,Final,,,1953-12-06,,Carlos Renaux,América-SC,4,3,,,,,,,RSSSF Brasil,,,
 1953-0008,1953,Final,,,1953-12-13,,América-SC,Carlos Renaux,2,3,,,,,,,RSSSF Brasil,,,
-1954-0001,1954,Primeira fase,,,1955-01-23,,Atlético Operário,Ferroviário-SC,2,2,,,,,,,RSSSF Brasil,,,
-1954-0002,1954,Quartas de final,,,1955-01-16,,Baependi,Caxias-SC,2,4,,,,,,,RSSSF Brasil,,,
-1954-0003,1954,Quartas de final,,,1955-01-23,,Caxias-SC,Baependi,10,0,,,,,,,RSSSF Brasil,,,
-1954-0004,1954,Semifinal,,,1955-01-30,,Caxias-SC,Carlos Renaux,2,1,,,,,,,RSSSF Brasil,,,
-1954-0005,1954,Semifinal,,,1955-02-06,,Carlos Renaux,Caxias-SC,1,2,,,,,,,RSSSF Brasil,,,
-1954-0006,1954,Semifinal,,,1955-02-13,,Cruzeiro-SC,Ferroviário-SC,1,3,,,,,,,RSSSF Brasil,,,
-1954-0007,1954,Semifinal,,,1955-02-27,,Ferroviário-SC,Cruzeiro-SC,4,1,,,,,,,RSSSF Brasil,,,
-1954-0008,1954,Fase final,,,1954-04-30,,Hercílio Luz,Avaí,7,1,,,,,,,RSSSF Brasil,,,
-1954-0009,1954,Fase final,,,1954-05-01,,Henrique Lage,Avaí,6,1,,,,,,,RSSSF Brasil,,,
-1954-0010,1954,Fase final,,,1955-01-19,,Avaí,Caxias-SC,0,5,,,,,,,RSSSF Brasil,,,
-1954-0011,1954,Fase final,,,1955-01-19,,Paysandu-SC,Avaí,7,2,,,,,,,RSSSF Brasil,,,
-1954-0012,1954,Fase final,,,1955-03-07,,Caxias-SC,Ferroviário-SC,6,3,,,,,,,RSSSF Brasil,,,
-1954-0013,1954,Fase final,,,1955-03-13,,Ferroviário-SC,Caxias-SC,2,2,,,,,,,RSSSF Brasil,,,
-1954-0014,1954,Fase final,,,1955-03-20,,Caxias-SC,Ferroviário-SC,7,0,,,,,,,RSSSF Brasil,,,
+1954-0001,1954,Primeira fase,,,1955-01-16,,Atlético Operário,Ferroviário-SC,1,1,,,,,,,Futebol Nacional,,,
+1954-0002,1954,Primeira fase,,,1955-01-16,,Baependi,Caxias-SC,2,4,,,,,,,Futebol Nacional,,,
+1954-0003,1954,Primeira fase,,,1955-01-16,,Tiradentes (I),Carlos Renaux,1,3,,,,,,,Futebol Nacional,,,Em Brusque
+1954-0004,1954,Primeira fase,,,1955-01-16,,Guaycurus,Cruzeiro-SC,1,4,,,,,,,Futebol Nacional,,,
+1954-0005,1954,Primeira fase,,,1955-01-23,,Caxias-SC,Baependi,10,0,,,,,,,Futebol Nacional,,,
+1954-0006,1954,Primeira fase,,,1955-01-23,,Carlos Renaux,Tiradentes (I),10,1,,,,,,,Futebol Nacional,,,
+1954-0007,1954,Primeira fase,,,1955-01-23,,Cruzeiro-SC,Guaycurus,2,0,,,,,,,Futebol Nacional,,,
+1954-0008,1954,Primeira fase,,,1955-01-23,,Ferroviário-SC,Atlético Operário,2,2,,,,,,,Futebol Nacional,,,prorrogação 2-0
+1954-0009,1954,Segunda fase,,,1955-01-30,,Caxias-SC,Carlos Renaux,2,1,,,,,,,Futebol Nacional,,,
+1954-0010,1954,Segunda fase,,,1955-01-30,,Cruzeiro-SC,Lages,3,4,,,,,,,Futebol Nacional,,,
+1954-0011,1954,Segunda fase,,,1955-01-30,,Ferroviário-SC,Figueirense,2,0,,,,,,,Futebol Nacional,,,
+1954-0012,1954,Segunda fase,,,1955-02-06,,Figueirense,Ferroviário-SC,1,1,,,,,,,Futebol Nacional,,,
+1954-0013,1954,Segunda fase,,,1955-02-06,,Carlos Renaux,Caxias-SC,1,2,,,,,,,Futebol Nacional,,,
+1954-0014,1954,Segunda fase,,,1955-02-06,,Lages,Cruzeiro-SC,1,3,,,,,,,Futebol Nacional,,,prorrogação 0-1
+1954-0015,1954,Semifinal,,,1955-02-13,,Cruzeiro-SC,Ferroviário-SC,1,3,,,,,,,Futebol Nacional,,[1-3 ou 1-2?],Dúvida
+1954-0016,1954,Semifinal,,,1955-02-27,,Ferroviário-SC,Cruzeiro-SC,4,1,,,,,,,Futebol Nacional,,,
+1954-0017,1954,Final,,,1955-03-06,,Caxias-SC,Ferroviário-SC,6,3,,,,,,,Futebol Nacional,,,
+1954-0018,1954,Final,,,1955-03-13,,Ferroviário-SC,Caxias-SC,2,2,,,,,,,Futebol Nacional,,,
+1954-0019,1954,Final,,,1955-03-20,,Caxias-SC,Ferroviário-SC,7,0,,,,,,,Futebol Nacional,,,
 1955-0001,1955,Fase única,,,1955-09-06,,Caxias-SC,Blumenau,2,0,,,,,,,RSSSF Brasil,,,
 1955-0002,1955,Fase única,,,,,Caxias-SC,Blumenau,2,2,,,,,,,RSSSF Brasil,,[date non available],
 1955-0003,1955,Fase única,,,,,Blumenau,Caxias-SC,2,2,,,,,,,RSSSF Brasil,,,
