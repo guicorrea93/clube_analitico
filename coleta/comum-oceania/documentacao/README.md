@@ -7,16 +7,17 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Campeonato Neozelandês | 55 (1970–2025) | 0 | 7481 | 2894 | 0 | 99 | 46 / 9 | sim | 1f28933d | 1 | [nzl-1](nzl-1.md) |
-| Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 112 | 0 | 35 | 23 / 0 | não | 1f28933d | 1 | [tah-1](tah-1.md) |
+| Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 112 | 0 | 35 | 23 / 0 | sim | 1f28933d | 1 | [tah-1](tah-1.md) |
 | Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | sim | 1f28933d | 0 | [ncl-1](ncl-1.md) |
 | Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 191 | 0 | 17 | 20 / 1 | sim | 1f28933d | 0 | [fij-1](fij-1.md) |
 | Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 76 | 15 / 3 | sim | 1f28933d | 1 | [png-1](png-1.md) |
 | Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | sim | 1f28933d | 0 | [sol-1](sol-1.md) |
-| Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | não | cb624823 | 0 | [van-1](van-1.md) |
+| Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | sim | cb624823 | 0 | [van-1](van-1.md) |
 | Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | sim | 1f28933d | 0 | [cok-1](cok-1.md) |
 | Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | sim | 1f28933d | 0 | [sam-1](sam-1.md) |
-| Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | não | 5bcde1eb | 0 | [asa-1](asa-1.md) |
-| Campeonato Tonganês | 43 (1969/70–2025) | 25 | 201 | 3 | 0 | 46 | 3 / 0 | não | — | 0 | [tga-1](tga-1.md) |
+| Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | sim | 5bcde1eb | 0 | [asa-1](asa-1.md) |
+| Campeonato Tonganês | 43 (1969/70–2025) | 25 | 201 | 3 | 0 | 46 | 3 / 0 | sim | e955be10 | 0 | [tga-1](tga-1.md) |
+| Chatham Cup | 37 (1923–1964) | 0 | 577 | 1763 | 0 | 173 | 0 / 8 | não | — | 0 | [nzl-copa](nzl-copa.md) |
 
 ## Pendências de todas as competições
 
@@ -77,6 +78,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **tga-1:** 2022: o placar da final (9-1) é do Oceania Football Center (a RSSSF só diz que o Veitongo venceu); 2021, 2022 e 2023 com parte do mata-mata sem placar na RSSSF.
 - **tga-1:** Lotoha'apai United ("Loto Ha'apai FC (Veitongo)" na lista de campeões) separado do Veitongo FC; a RSSSF de 2010/11 diz que o Veitongo da 1ª divisão talvez seja o próprio Lotoha'apai.
 - **tga-1:** Cidade (vila) desconhecida de vários clubes; autores dos gols só na final de 2010/11; artilheiros, cartões, estádio e público não coletados.
+- **nzl-copa:** Por enquanto só a parte 1 (1923-1964); 1965-1997 e 1998-2026 entram nas partes 2 e 3 (o Ultimate NZ Soccer tem todas as fases dessas edições).
+- **nzl-copa:** 1923-1964: as eliminatórias regionais quase todas faltam (só as que a Wikipédia traz; em vários anos só o caminho de um finalista); jogos sem placar na Wikipédia ficam de fora.
+- **nzl-copa:** Finais das ilhas (semifinais) com placar diferente entre a Wikipédia e o Ultimate NZ Soccer em 1923, 1925, 1930, 1931, 1934, 1935, 1936 e 1964: vale a Wikipédia (cita os jornais da época); a RSSSF não tem esses jogos.
+- **nzl-copa:** 1952 sem campeão (taça dividida, D-31). Clubes que a Wikipédia liga a um clube atual (fusão ou troca de nome) ficaram separados quando não há prova de que é o mesmo clube.
 
 ## Próximas competições
 

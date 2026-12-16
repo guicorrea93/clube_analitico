@@ -1,0 +1,291 @@
+"""Junta as fontes da Chatham Cup e grava o pacote em data/coleta/nzl-copa/pacote/ e o relatório em docs/coleta/nzl-copa.md.
+
+Fontes:
+- Wikipédia em inglês (wikipedia_cc.py): os jogos de 1923 a 1964, com data, estádio, cidade e autores (dos jornais da
+  época, no Papers Past);
+- Ultimate NZ Soccer (unzs.py): todas as finais e as finais das ilhas; o campeão e o vice;
+- RSSSF (nzcuphist.html): a lista de finais, segunda fonte do campeão e do placar da final.
+
+Classificação: calculada (fase alcançada; depois pontos, 3 por vitória, saldo e gols pró), como nas outras copas; o W.O.
+conta como vitória sem gols. Edição sem campeão (1952): sem vice nem classificação (D-31).
+
+Uso: python coleta/nzl-copa/importar.py
+"""
+from __future__ import annotations
+
+import csv
+import importlib.util
+import json
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+import conferir as conf  # noqa: E402
+import unzs  # noqa: E402
+from clubes_copa import CLUBES, clube  # noqa: E402
+from edicoes import ANOS, PACOTE, RELATORIO, SEM_CAMPEAO, SEM_EDICAO, SLUG  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
+from ler import FASES, ler  # noqa: E402
+
+_esp = importlib.util.spec_from_file_location("clubes_nzl", AQUI.parent / "nzl-1" / "clubes_nzl.py")
+clubes_nzl = importlib.util.module_from_spec(_esp)   # cidade e região dos clubes que estão na nzl-1
+_esp.loader.exec_module(clubes_nzl)
+
+FONTE = {"wikipedia": "Wikipédia", "unzs": "Ultimate NZ Soccer", "rsssf": "RSSSF"}
+TRADUZ = {   # notas da Wikipédia, em português
+    "Huntly protested the result": "o Huntly protestou o resultado",
+    "Extra time not played due to fading light": "sem prorrogação, pela falta de luz",
+    "Match abandoned": "",
+    "First ever floodlit match in New Zealand": "o primeiro jogo com iluminação artificial na Nova Zelândia",
+    "Match abandoned after 30 minutes": "aos 30 minutos",
+    "Final quarter of match played under floodlights": "o último quarto do jogo com iluminação artificial",
+    "Match result void after protest by Swifts": "resultado anulado depois do protesto do Swifts",
+    "No extra time played": "sem prorrogação",
+    "Taylorville walked off in the 80'": "o Taylorville abandonou o campo aos 80 minutos",
+    "Western won match on corners 3–1": "o Western passou nos escanteios (3-1)",
+    "Rovers won on corners": "o Rovers passou nos escanteios",
+    "aet": "",
+    "replayed": "",
+}
+
+
+def vencedor(j) -> str | None:
+    if j.especial in ("wo_m", "wo_v"):
+        return j.mandante if j.especial == "wo_m" else j.visitante
+    if j.gm is None or j.especial in ("abd", "anulado"):
+        return None
+    if j.gm != j.gv:
+        return j.mandante if j.gm > j.gv else j.visitante
+    if j.pen_m is not None and j.pen_v is not None and j.pen_m != j.pen_v:
+        return j.mandante if j.pen_m > j.pen_v else j.visitante
+    m = re.search(r"o (.+?) passou nos escanteios", traduz(j.nota))
+    if m:
+        for c in (j.mandante, j.visitante):
+            if m.group(1).lower() in c.lower():
+                return c
+    return None
+
+
+def traduz(nota: str) -> str:
+    m = re.fullmatch(r"Replayed (\d{1,2}) (July|August|June|May|September)", nota)
+    if m:   # "Replayed 22 July": a data do jogo repetido
+        return f"repetido em {int(m.group(1)):02d}/{dict(May=5, June=6, July=7, August=8, September=9)[m.group(2)]:02d}"
+    return TRADUZ.get(nota, nota)
+
+
+def campeao(ano: int) -> tuple[str | None, str | None, str]:
+    """(campeão, vice, texto da fonte) pelo Ultimate NZ Soccer (a última linha da final: o jogo repetido), conferido com a
+    RSSSF."""
+    if ano in SEM_CAMPEAO:
+        return None, None, SEM_CAMPEAO[ano]
+    f = unzs.finais()[ano][-1]
+    c, v = clube(f"{f['vencedor']} ({f['prov_v']})", ano), clube(f"{f['vice']} ({f['prov_vice']})", ano)
+    rs = conf.finais_rsssf().get(ano, [])
+    if rs:
+        a, b, ga, gb, _ = rs[-1]
+        ra, rb = clube(a, ano), clube(b, ano)
+        rc = ra if ga > gb else rb if gb > ga else None
+        txt = f"Ultimate NZ Soccer: {c}; RSSSF: {rc or 'final empatada'}"
+        assert rc in (c, None), f"{ano}: campeão {c} x RSSSF {rc}"
+    else:
+        txt = f"Ultimate NZ Soccer: {c}; RSSSF: sem a informação"
+    return c, v, txt
+
+
+def classificacao(ano: int, jogos, camp: str | None, vice: str | None) -> list[dict]:
+    if not camp:
+        return []
+    nivel = {f: k for k, f in enumerate(FASES)}
+    s: dict[str, dict] = defaultdict(lambda: {"j": 0, "v": 0, "e": 0, "d": 0, "gp": 0, "gc": 0, "fase": -1})
+    for j in jogos:
+        for c in (j.mandante, j.visitante):
+            s[c]["fase"] = max(s[c]["fase"], nivel[j.fase])
+        if j.especial in ("abd", "anulado") or (j.gm is None and j.especial not in ("wo_m", "wo_v")):
+            continue
+        venc = vencedor(j) if j.especial in ("wo_m", "wo_v") else None
+        for c, a, b in ((j.mandante, j.gm, j.gv), (j.visitante, j.gv, j.gm)):
+            r = s[c]
+            r["j"] += 1
+            if venc:
+                r["v" if c == venc else "d"] += 1
+                continue
+            r["v" if a > b else "e" if a == b else "d"] += 1
+            r["gp"] += a
+            r["gc"] += b
+    ordem = sorted(s, key=lambda c: (c != camp, c != vice, -s[c]["fase"], -(3 * s[c]["v"] + s[c]["e"]),
+                                     -(s[c]["gp"] - s[c]["gc"]), -s[c]["gp"], c))
+    out = []
+    for k, c in enumerate(ordem, 1):
+        r = s[c]
+        out.append({"pos": k, "clube": c, **{x: r[x] for x in ("j", "v", "e", "d", "gp", "gc")},
+                    "pts": 3 * r["v"] + r["e"], "situacao": "campeao" if c == camp else "vice" if c == vice else "",
+                    "obs": f"alcançou: {FASES[r['fase']].lower()}"})
+    return out
+
+
+def _csv(arquivo: str, cab: list[str], linhas: list[list]) -> None:
+    with open(PACOTE / arquivo, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(cab)
+        w.writerows(linhas)
+
+
+def gravar() -> list[dict]:
+    PACOTE.mkdir(parents=True, exist_ok=True)
+    nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
+    ed_l, fa_l, pa_l, go_l, cl_l, co_l, resumo = [], [], [], [], [], [], []
+    for ano in ANOS:
+        jogos, falta = ler(ano)
+        assert not falta, f"{ano}: nomes sem clube {falta}"
+        camp, vice, txt_camp = campeao(ano)
+        difs = conf.conferir(ano, jogos)
+        n_gols = n_autor = 0
+        for n, j in enumerate(jogos, 1):
+            pid = f"{ano}-{n:04d}"
+            nomes_fonte[j.mandante][f"{j.fonte}:{j.nome_m}"].append(ano)
+            nomes_fonte[j.visitante][f"{j.fonte}:{j.nome_v}"].append(ano)
+            obs, esp, gm, gv = [], "", j.gm, j.gv
+            if j.especial in ("wo_m", "wo_v"):
+                esp, gm, gv = "wo", None, None
+                obs.append(f"W.O. a favor do {vencedor(j)}")
+            elif j.especial == "abd":
+                esp, gm, gv = "abd", None, None
+                obs.append("abandonado" + (f" com {j.gm}-{j.gv}" if j.gm is not None else "") + "; jogado de novo")
+            elif j.especial == "anulado":
+                esp, gm, gv = "n/p", None, None
+                obs.append(f"resultado anulado ({j.gm}-{j.gv}); jogado de novo")
+            if j.prorrogacao and esp == "":
+                obs.append("depois da prorrogação")
+            if traduz(j.nota):
+                obs.append(traduz(j.nota))
+            if j.correcao:
+                obs.append(f"{'corrigido' if j.fonte == 'wikipedia' else 'acrescentado'}: {j.correcao}")
+            if gm is not None:
+                n_gols += gm + gv
+            gols_txt = ""
+            lados = ((j.gols_m, j.mandante, j.gm), (j.gols_v, j.visitante, j.gv))
+            if not esp and all(len(g) == (q or 0) for g, _, q in lados):
+                for g, c, _ in lados:
+                    for jog, mi, tipo in g:
+                        go_l.append([pid, c, jog, "" if mi is None else mi, "", tipo, FONTE[j.fonte]])
+                n_autor += (j.gm or 0) + (j.gv or 0)
+            elif not esp and (j.gols_m or j.gols_v):   # autores incompletos (há "?" na página): ficam no texto
+                gols_txt = "; ".join(", ".join(x[0] for x in g) for g, _, _ in lados)
+            pa_l.append([pid, ano, j.fase, j.grupo, "", j.data or "", "", j.mandante, j.visitante, "" if gm is None else gm,
+                         "" if gv is None else gv, "" if j.pen_m is None else j.pen_m, "" if j.pen_v is None else j.pen_v, esp,
+                         j.estadio or "", j.cidade or "", "" if j.publico is None else j.publico, FONTE[j.fonte], j.ref, gols_txt,
+                         "; ".join(obs)])
+        fases = [f for f in FASES if any(j.fase == f for j in jogos)]
+        for k, f in enumerate(fases, 1):
+            pares = defaultdict(int)
+            for j in jogos:
+                if j.fase == f:
+                    pares[frozenset((j.mandante, j.visitante))] += 1
+            fa_l.append([ano, k, f, "mata_mata", "", "jogo_unico", "eliminatória regional de cada federação, em jogo único"
+                         if f == "Fase regional" else "jogo único; empate: prorrogação e jogo repetido (ou escanteios)"])
+        cls = classificacao(ano, jogos, camp, vice)
+        for r in cls:
+            cl_l.append([ano, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"], r["pts"], "", r["situacao"],
+                         "calculada (fase alcançada, pontos, saldo, gols pró)", r["obs"]])
+        clubes_ed = {j.mandante for j in jogos} | {j.visitante for j in jogos}
+        obs_ed = [SEM_CAMPEAO[ano]] if ano in SEM_CAMPEAO else []
+        obs_ed.append("jogos das fases regionais incompletos (só os que a Wikipédia tem)")
+        ed_l.append([ano, ano, ano, f"Chatham Cup {ano}", len(clubes_ed), "", "mata-mata", camp or "", vice or "", "",
+                     "Wikipédia + Ultimate NZ Soccer + RSSSF", "; ".join(obs_ed), ""])
+        ob = [f"campeão {camp or '(sem campeão)'} ({txt_camp})"]
+        if difs:
+            ob.append(EXPLICACOES.get(ano, "divergência sem explicação: " + " | ".join(difs)))
+        co_l.append([ano, len(jogos), len(jogos), 0, len(difs), n_gols, n_autor, "; ".join(ob)])
+        resumo.append({"ano": ano, "jogos": len(jogos), "gols": n_gols, "autor": n_autor, "campeao": camp, "vice": vice,
+                       "difs": difs, "fases": fases})
+    _csv("edicoes.csv", ["temporada", "ano_inicio", "ano_fim", "nome_oficial", "num_clubes", "pontos_vitoria", "formato",
+                         "campeao", "vice", "co_campeao", "fontes", "observacao", "oficial"], ed_l)
+    _csv("fases.csv", ["temporada", "ordem", "fase", "tipo", "num_grupos", "formato_serie", "criterio"], fa_l)
+    _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
+                          "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade",
+                          "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
+    _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
+    _csv("cartoes.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
+    _csv("classificacao_final.csv", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
+                                     "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cl_l)
+    _csv("tabelas_publicadas.csv", ["temporada", "fase", "grupo", "posicao", "nome_fonte", "clube", "jogos", "vitorias",
+                                    "empates", "derrotas", "gols_pro", "gols_contra", "pontos", "fonte"], [])
+    _csv("artilheiros.csv", ["temporada", "jogador", "clube", "gols", "fonte"], [])
+    _csv("conferencia.csv", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols",
+                             "gols_com_autor", "observacao"], co_l)
+    clubes_l = []
+    for c in sorted(nomes_fonte):
+        cidade, regiao = clubes_nzl.CLUBES.get(c) or CLUBES[c]
+        nf = []
+        for k, anos in sorted(nomes_fonte[c].items()):
+            a = sorted(set(anos))
+            nf.append(f"{k}:{a[0]}" + (f"-{a[-1]}" if a[-1] != a[0] else ""))
+        clubes_l.append([c, regiao, cidade, "NZL", "|".join(nf)])
+    _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], clubes_l)
+    comp = {"slug": SLUG, "nome": "Chatham Cup", "nome_curto": "Chatham Cup", "tipo": "copa", "nivel": None, "pais": "NZL",
+            "pais_nome": "Nova Zelândia", "regiao": None, "confederacao": "OFC", "rotulo_painel": "Chatham Cup",
+            "menu_painel": "Nova Zelândia · Chatham Cup", "do_painel": "da Chatham Cup", "o_painel": "a Chatham Cup",
+            "observacao": "Copa nacional da Nova Zelândia, desde 1923 (sem 1937, 1941-1944 e 2020). Por enquanto, de 1923 a 1964: "
+                          "os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das "
+                          "ilhas, em diante quase completos). 1952 sem campeão (taça dividida)."}
+    (PACOTE / "competicao.json").write_text(json.dumps(comp, ensure_ascii=False, indent=1), encoding="utf-8")
+    return resumo
+
+
+def relatorio(resumo: list[dict]) -> None:
+    out = ["# Coleta: Chatham Cup (`nzl-copa`)", "",
+           "Gerado por `python coleta/nzl-copa/importar.py`. Pacote em `data/coleta/nzl-copa/pacote/`.", "", "## Resumo", "",
+           f"- Parte 1: {len(resumo)} edições (1923 a 1964, sem {', '.join(str(a) for a in SEM_EDICAO if a < 1965)}); "
+           f"{sum(r['jogos'] for r in resumo)} jogos, {sum(r['gols'] for r in resumo)} gols, "
+           f"{sum(r['autor'] for r in resumo)} com autor.",
+           "- Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/nzl-copa/edicoes.py`): de 1923 a 2026, todas as "
+           "fases que as fontes têm, em três partes (1923-1964, 1965-1997, 1998-2026); 1952 sem campeão (D-31); escanteios e "
+           "cara ou coroa = empate com quem passou na observação; jogos repetidos separados.",
+           "- Clubes: o critério da nzl-1 (troca de nome = um clube; fusão = outro); os que estão na nzl-1 com o nome de lá; "
+           "o link da Wikipédia não decide (docstring de `coleta/nzl-copa/clubes_copa.py`).", "",
+           "## Fontes", "",
+           "- **Wikipédia em inglês** (`data/coleta/nzl-copa/wikipedia/`, `baixar_wikipedia.py`): um artigo por edição; os "
+           "jogos em {{football box}} (data, estádio, cidade, autores), tirados dos jornais da época (Papers Past).",
+           "- **Ultimate NZ Soccer** (`data/coleta/nzl-copa/unzs/`, `baixar_unzs.py`): todas as finais (com os autores e a "
+           "província) e as finais das ilhas Norte e Sul; o campeão e o vice. Tem também todas as fases de 1965 em diante.",
+           "- **RSSSF** (`data/coleta/nzl-copa/rsssf/`, `baixar_rsssf.py`): a lista de finais (2ª fonte do campeão) e a final "
+           "de cada ano, com escalações, árbitro e público.", "",
+           "## Correções e decisões", ""]
+    for k, v in CORRIGE.items():
+        out.append(f"- `{k}`: " + (f"{v[1]}." if v else "descartado."))
+    for a, xs in EXTRAS.items():
+        for x in xs:
+            out.append(f"- {a}: {x['mandante']} {x['gm']}-{x['gv']} {x['visitante']} ({x['fase'].lower()}) acrescentado: {x['motivo']}.")
+    out += ["", "## Divergências entre as fontes que ficam", "",
+            "Na final da ilha (a semifinal), quando a Wikipédia e o Ultimate NZ Soccer divergem e a RSSSF não tem o jogo, fica o "
+            "da Wikipédia, que tem data e estádio e cita os jornais da época.", ""]
+    for a, v in EXPLICACOES.items():
+        out.append(f"- **{a}:** {v}.")
+    out += ["", "## Edição a edição", "", "| Ano | Jogos | Gols | Com autor | Fases | Campeão | Vice | Conferência |",
+            "|---|---|---|---|---|---|---|---|"]
+    for r in resumo:
+        out.append(f"| {r['ano']} | {r['jogos']} | {r['gols']} | {r['autor']} | {', '.join(r['fases'])} | "
+                   f"{r['campeao'] or '(sem campeão)'} | {r['vice'] or ''} | "
+                   f"{'final e semifinais iguais nas fontes' if not r['difs'] else 'divergência explicada'} |")
+    out += ["", "## O que não deu para coletar", "",
+            "- As eliminatórias regionais quase todas (só as que a Wikipédia traz; em vários anos, nenhuma, ou só o caminho "
+            "de um finalista, como em 1952); os jogos de 1965 em diante entram nas partes 2 e 3.",
+            "- Jogos sem placar na Wikipédia (\"? – ?\", adiados) ficam de fora.",
+            "- Minuto dos gols (só os autores), cartões e, na maioria dos jogos antes das finais, o público.", ""]
+    RELATORIO.write_text("\n".join(out), encoding="utf-8")
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    resumo = gravar()
+    relatorio(resumo)
+    for r in resumo:
+        print(f"{r['ano']}: {r['jogos']} jogos, {r['autor']}/{r['gols']} com autor, campeão {r['campeao']}, vice {r['vice']}"
+              + (f", {len(r['difs'])} divergência(s)" if r["difs"] else ""))
+
+
+if __name__ == "__main__":
+    main()

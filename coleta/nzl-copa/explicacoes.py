@@ -1,0 +1,69 @@
+"""Correções e decisões da coleta da Chatham Cup (nzl-copa), sempre com o motivo.
+
+- CORRIGE: ref do jogo ("wikipedia:1923:120") -> ({campo: valor}, motivo), ou None para descartar o jogo;
+- EXTRAS: ano -> jogos que a fonte principal não tem, de outra fonte (com a fonte, a ref e o motivo);
+- EXPLICACOES: ano -> texto das divergências entre as fontes que ficam.
+"""
+from __future__ import annotations
+
+CORRIGE: dict[str, tuple[dict, str] | None] = {
+    "wikipedia:1925:491": ({"especial": "wo_v"}, "\"RSA won by default\": W.O. a favor do Palmerston North RSA"),
+    "wikipedia:1925:571": ({"especial": "wo_v"}, "\"RSA won by default\": W.O. a favor do Palmerston North RSA"),
+    "wikipedia:1928:384": ({"especial": "wo_v"}, "\"Thistle withdrawn by N.Z.F.A\", \"Ponsonby win by default\": W.O. a favor "
+                                                "do Ponsonby (o Auckland Thistle foi tirado da copa pela federação)"),
+    "wikipedia:1929:237": ({"especial": "wo_m"}, "W.O. sem o vencedor na página: o Gisborne Thistle jogou as quartas de "
+                                                "final"),
+    "wikipedia:1933:131": ({"especial": "anulado", "nota": ""},
+                           "\"Match result void after protest by Swifts\": resultado anulado depois do protesto do Swifts (o "
+                           "jogo foi jogado de novo); não conta"),
+    "wikipedia:1949:148": ({"grupo": "Wellington", "nota": "jogo repetido (de novo 1-1)"},
+                           "a RSSSF dá dois empates em 1-1 entre Petone e Waterside na eliminatória de Wellington e o Petone "
+                           "passando nos escanteios (1-0) no segundo; a Wikipédia só tem um dos jogos"),
+    "wikipedia:1952:75": ({"fase": "Quartas de final", "grupo": ""},
+                          "a página põe todos os jogos em \"Results\", sem a fase; o Mangakino (Bay of Plenty) contra o North Shore "
+                          "(Auckland) uma semana antes da final da ilha Norte é o jogo entre as zonas (quartas de final); a "
+                          "página dá o Mangakino como representante da federação da Bay of Plenty"),
+    "wikipedia:1963:384": ({"gm": 3, "nota": ""},
+                           "a Wikipédia dá 4-1, mas lista só 3 autores do North Shore; o Ultimate NZ Soccer e a RSSSF dão 3-1"),
+}
+
+# jogos que a Wikipédia não tem; cada um com a fonte, a ref e o motivo
+EXTRAS: dict[int, list[dict]] = {
+    1949: [{"fonte": "rsssf", "ref": "rsssf:nz1949:113", "fase": "Fase regional", "grupo": "Wellington", "mandante": "Petone",
+            "visitante": "Wellington Marist", "gm": 7, "gv": 1,
+            "motivo": "eliminatória de Wellington que a Wikipédia não tem, pela RSSSF (sem data)"},
+           {"fonte": "rsssf", "ref": "rsssf:nz1949:116", "fase": "Fase regional", "grupo": "Wellington", "mandante": "Petone",
+            "visitante": "Waterside", "gm": 1, "gv": 1, "nota": "o Petone passou nos escanteios (1-0)",
+            "motivo": "o segundo 1-1 entre Petone e Waterside (\"1-1, 1-1 [1-0 on corners]\"), que a Wikipédia não tem, pela "
+                      "RSSSF (sem data)"}],
+    1961: [{"fonte": "rsssf", "ref": "rsssf:nz61:180", "fase": "Fase regional", "grupo": "Canterbury", "mandante": "Western AFC",
+            "visitante": "Christchurch City AFC", "gm": 4, "gv": 1,
+            "motivo": "semifinal da eliminatória de Canterbury que a Wikipédia não tem, pela RSSSF (sem data; a final dela, "
+                      "Western x Nomads, só com o vencedor)"},
+           {"fonte": "rsssf", "ref": "rsssf:nz61:181", "fase": "Fase regional", "grupo": "Canterbury", "mandante": "Nomads United",
+            "visitante": "Shamrock (Christchurch)", "gm": 5, "gv": 2,
+            "motivo": "semifinal da eliminatória de Canterbury que a Wikipédia não tem, pela RSSSF (sem data)"}],
+    1952: [{"fonte": "unzs", "ref": "unzs:finais_ilhas:1952:S", "fase": "Semifinal", "mandante": "Western AFC",
+            "visitante": "Roslyn-Wakari", "gm": 6, "gv": 2,
+            "motivo": "a final da ilha Sul, que a Wikipédia não tem (ela só traz o caminho do North Shore), pelo Ultimate NZ "
+                      "Soccer (sem data nem local); a RSSSF dá o Roslyn-Wakari como o representante de Otago"}],
+}
+
+# divergências entre as fontes que ficam (vale o jogo da Wikipédia, que tem data e estádio e cita os jornais da época
+# no Papers Past; a RSSSF não tem esses jogos)
+EXPLICACOES: dict[int, str] = {
+    1923: "final da ilha Norte: Wellington YMCA 2-0 Huntly pela Wikipédia; 4-1 contra o Huntly Thistle pelo Ultimate NZ "
+          "Soccer (a RSSSF só diz que o YMCA venceu); final da ilha Sul: Seacliff 7-0 Oamaru Rangers pela Wikipédia, "
+          "\"bye\" do Seacliff pelo Ultimate NZ Soccer e pela RSSSF (\"Seacliff played no matches before the final\")",
+    1925: "final da ilha Sul: Seacliff 2-0 Nomads pela Wikipédia; 2-1 pelo Ultimate NZ Soccer",
+    1930: "final da ilha Sul: Western 2-0 Port Chalmers pela Wikipédia; 2-1 pelo Ultimate NZ Soccer",
+    1931: "final da ilha Norte: Tramurewa 2-0 Petone pela Wikipédia; 2-1 pelo Ultimate NZ Soccer",
+    1934: "final da ilha Sul: Christchurch Thistle 3-0 Dobson pela Wikipédia; 1-0 contra o Northern pelo Ultimate NZ Soccer "
+          "(a RSSSF dá o Northern como representante de Otago, sem o jogo)",
+    1935: "final da ilha Sul: 0-0 e, no jogo repetido, Western 2-1 Millerton All Blacks pela Wikipédia; 8-1 no jogo "
+          "repetido pelo Ultimate NZ Soccer",
+    1936: "final da ilha Sul: Western 2-1 Millerton All Blacks pela Wikipédia; W.O. do Maori Hill (2-0) pelo Ultimate NZ "
+          "Soccer (a RSSSF dá o Maori Hill como representante de Otago, sem o jogo)",
+    1964: "final da ilha Sul: Dunedin Technical 4-1 Nelson Rangers pela Wikipédia; o Ultimate NZ Soccer põe o Christchurch "
+          "Technical, mas a final dele mesmo e a RSSSF dão o Dunedin Technical (\"Tech Old Boys (Dunedin)\") como finalista",
+}

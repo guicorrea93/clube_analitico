@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -144,6 +144,16 @@ PENDENCIAS: dict[str, list[str]] = {
         "2010/11 diz que o Veitongo da 1ª divisão talvez seja o próprio Lotoha'apai.",
         "Cidade (vila) desconhecida de vários clubes; autores dos gols só na final de 2010/11; artilheiros, cartões, estádio e "
         "público não coletados.",
+    ],
+    "nzl-copa": [
+        "Por enquanto só a parte 1 (1923-1964); 1965-1997 e 1998-2026 entram nas partes 2 e 3 (o Ultimate NZ Soccer tem "
+        "todas as fases dessas edições).",
+        "1923-1964: as eliminatórias regionais quase todas faltam (só as que a Wikipédia traz; em vários anos só o caminho "
+        "de um finalista); jogos sem placar na Wikipédia ficam de fora.",
+        "Finais das ilhas (semifinais) com placar diferente entre a Wikipédia e o Ultimate NZ Soccer em 1923, 1925, 1930, "
+        "1931, 1934, 1935, 1936 e 1964: vale a Wikipédia (cita os jornais da época); a RSSSF não tem esses jogos.",
+        "1952 sem campeão (taça dividida, D-31). Clubes que a Wikipédia liga a um clube atual (fusão ou troca de nome) "
+        "ficaram separados quando não há prova de que é o mesmo clube.",
     ],
 }
 

@@ -532,3 +532,41 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
      classificação sem jogar" nas edições só com o campeão ou só com a tabela (esperado).
 8. **Próxima competição:** a fase 1 por ranking acabou. Faltam só Tuvalu e Kiribati, que não estão no ranking da FIFA.
    Espero o Guilherme dizer se coleto as duas ou se passo à fase 2 (as copas nacionais).
+   (15/12: o Guilherme concordou em deixar Tuvalu e Kiribati para o fim e passar à fase 2.)
+
+## Recado de fim de coleta — nzl-copa, parte 1 (1923-1964) — 16/12/2026
+
+1. **O que foi feito:** Chatham Cup (`nzl-copa`), a copa nacional da Nova Zelândia, a 1ª da fase 2 da Oceania. Parte 1:
+   37 edições (1923 a 1964, sem 1937 e 1941-1944); 577 jogos, 173 clubes (144 novos no banco), 2808 gols, 1763 com autor
+   (63%), nenhum cartão. Fontes: Wikipédia em inglês (os jogos, com data, estádio e autores, dos jornais da época),
+   Ultimate NZ Soccer (todas as finais e as finais das ilhas; o campeão) e RSSSF (a lista de finais e a final de cada ano;
+   4 jogos regionais que a Wikipédia não tem). Conferência: a final de todos os anos bate nas três fontes (1963 corrigida
+   para 3-1, como dão duas delas); as finais das ilhas (semifinais) divergem em 8 anos, explicadas no relatório.
+2. **Commit:** o deste recado ("Coleta Oceania: Chatham Cup, parte 1 (nzl-copa)").
+3. **Teste de carga:** `nzl-copa: 37 edições, 577 jogos, 144 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `nzl-copa` (tipo "copa", país `NZL`, menu "Nova Zelândia · Chatham Cup"); **as partes 2 (1965-1997) e 3
+     (1998-2026) vão acrescentar edições ao mesmo pacote**: dá para carregar agora e recarregar depois, ou esperar;
+   - **1952 sem campeão** (taça dividida entre North Shore United e Western): `campeao` vazio, sem vice nem classificação
+     (D-31);
+   - 29 clubes já estão no banco pela nzl-1, com o mesmo nome (North Shore United, Petone, Waterside, Western AFC...);
+   - homônimos com a cidade: "Tramways (Auckland)", "Scottish Wanderers (Wellington)" (há os do Brasil), "Shamrock
+     (Christchurch)" (há o de Trinidad e Tobago);
+   - W.O. em 10 jogos, 2 abandonados e 1 anulado (resultado anulado depois de protesto, 1933); classificação calculada pela
+     fase alcançada.
+5. **Decisões** (Guilherme, 16/12, depois de pesquisa a fundo): `nzl-copa` de 1923 a 2026, todas as fases que as fontes
+   têm, em três partes; 1952 sem campeão; escanteios e cara ou coroa = empate, com quem passou na observação; jogos
+   repetidos separados; clubes pelo critério da nzl-1. Correções com motivo em `coleta/nzl-copa/explicacoes.py`. Nada
+   esperando o Guilherme.
+6. **O que não deu para coletar:** quase todas as eliminatórias regionais de 1923 a 1964 (só as que a Wikipédia traz; em
+   alguns anos só o caminho de um finalista, como 1952); jogos sem placar na Wikipédia ("? – ?", adiados); minuto dos
+   gols, cartões e, antes das finais, quase sempre o público.
+7. **Onde a revisão deve olhar primeiro:**
+   - as finais das ilhas que divergem entre a Wikipédia e o Ultimate NZ Soccer (1923, 1925, 1930, 1931, 1934, 1935, 1936,
+     1964): ficou a Wikipédia; em 1934 e 1936 o adversário é outro (a RSSSF dá o representante de Otago, que é o do
+     Ultimate NZ Soccer: pode ser que a Wikipédia tenha posto as quartas como final da ilha);
+   - a identidade dos clubes antigos que a Wikipédia liga a clubes atuais (Hospital -> Western Suburbs, Diamond ->
+     Wellington United, Swifts -> Waterside Karori, Tramways -> Manurewa...): ficaram separados, na dúvida;
+   - Huntly x Huntly Thistle em 1923 (a Wikipédia dá o Huntly como finalista da ilha Norte; o Ultimate NZ Soccer, o
+     Huntly Thistle).
+8. **Próxima competição:** a parte 2 da Chatham Cup (1965-1997), com o Ultimate NZ Soccer como fonte principal.

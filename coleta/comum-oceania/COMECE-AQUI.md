@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 15/12/2026 (Tonga, `tga-1`).
+Última atualização: 16/12/2026 (Chatham Cup, `nzl-copa`, parte 1: 1923-1964).
 
 ## 1. Escopo e regras
 
@@ -41,7 +41,8 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `cok-1` Cookense | 53 (1950–2026; 1950-1991 não oficiais; 28 com jogos) | 817 | 11 | "Campeonato Cookense (cok-1)" | não |
 | `sam-1` Samoano | 36 (1979–2026, sem 1986-96; 23 com jogos) | 1451 | 41 | "Campeonato Samoano (sam-1)" | não |
 | `asa-1` Samoano-Americano | 30 (1976–2025, só anos com campeão conhecido; 20 com jogos) | 958 | 39 | "Campeonato Samoano-Americano (asa-1)", no GitHub (5bcde1eb) | não |
-| `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)" | não |
+| `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
+| `nzl-copa` Chatham Cup (copa) | 37 (parte 1: 1923–1964; partes 2 e 3, 1965–2026, por fazer) | 577 | 173 | "Chatham Cup, parte 1 (nzl-copa)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -67,10 +68,16 @@ mais, como manda o plano).
 | 8 | 188 | Ilhas Cook | 877,87 | `cok-1` | pronto (02/12, commit "Campeonato Cookense (cok-1)") |
 | 9 | 189 | Samoa | 876,41 | `sam-1` | pronto (02/12, commit "Campeonato Samoano (sam-1)") |
 | 10 | 191 | Samoa Americana | 871,61 | `asa-1` | pronto (15/12, 5bcde1eb) |
-| 11 | 198 | Tonga | 835,64 | `tga-1` | pronto (15/12, commit "Campeonato Tonganês (tga-1)") |
-| — | — | Tuvalu, Kiribati | sem ranking (não são da FIFA) | `tuv-1`, `kir-1` | só no fim da fase 1, se houver fonte |
+| 11 | 198 | Tonga | 835,64 | `tga-1` | pronto (15/12, e955be10) |
+| — | — | Tuvalu, Kiribati | sem ranking (não são da FIFA) | `tuv-1`, `kir-1` | deixados para o fim (decisão do Guilherme, 15/12) |
 
-Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem.
+Fase 2 (copas nacionais, `<pais>-copa`), na mesma ordem, começada em 16/12 (o Guilherme concordou em deixar Tuvalu e
+Kiribati para o fim e passar às copas):
+
+| OFC | Seleção | Copa | Slug | Estado |
+|---|---|---|---|---|
+| 1 | Nova Zelândia | Chatham Cup | `nzl-copa` | **em andamento:** parte 1 (1923-1964) pronta em 16/12; partes 2 (1965-1997) e 3 (1998-2026) por fazer |
+| 2-11 | Ilhas Salomão ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
 
 ### Estado de cada competição
 
@@ -133,7 +140,13 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
    da revisão sem alerta novo de erro (só os esperados: edições só com o campeão ou só a tabela, edições com parte dos
    jogos, ordem final sem jogos e o 3º lugar no mesmo dia da final; o W.O. de 2021 com a mesma data de outro jogo do
    Navutoka ficou sem data); recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 1 por ranking concluída:** faltam
-   só Tuvalu e Kiribati (sem ranking da FIFA), se houver fonte; perguntar ao Guilherme antes.
+   só Tuvalu e Kiribati (sem ranking da FIFA), deixados para o fim. No GitHub (e955be10, 15/12).
+17. **Chatham Cup (`nzl-copa`), fase 2: parte 1 (1923-1964) pronta em 16/12** (escopo aprovado; decisões abaixo, em
+   "Chatham Cup: escopo"); 37 edições, 577 jogos; teste de carga OK; final e semifinais (finais das ilhas) conferidas
+   com o Ultimate NZ Soccer e a RSSSF (`coleta/nzl-copa/conferir.py`); as divergências que ficam estão em
+   `explicacoes.EXPLICACOES`; recado no fim de `docs/coleta/pedidos-oceania.md`. **Próximo: parte 2 (1965-1997)**, com o
+   Ultimate NZ Soccer como fonte principal (todas as fases; `unzs.ano(a)` ainda por escrever) e a data, o estádio e os
+   autores da Wikipédia e da RSSSF.
 
 ### Decisões do Guilherme (23/11)
 
@@ -286,6 +299,20 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
 
+### Chatham Cup: escopo (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
+
+- `nzl-copa` = a Chatham Cup, de 1923 a 2026, sem 1937 (poucos inscritos), 1941-1944 (guerra) e 2020 (covid); a de 2021
+  (final em 06/03/2022) fica como "2021". Todas as fases que as fontes têm, das eliminatórias regionais à final.
+- Fontes: Wikipédia em inglês ("<ano> Chatham Cup", jogos em {{football box}}; até 1964 é a fonte principal), Ultimate NZ
+  Soccer (todas as fases de 1965 em diante, só times e placar; as finais e as finais das ilhas de todos os anos) e RSSSF
+  (`tablesn/nzcuphist.html` e a página da temporada, com a final). Placar diferente: vale o que duas fontes dão; sem
+  isso, a RSSSF; quando a RSSSF não tem o jogo, a Wikipédia (cita os jornais).
+- 1952 (taça dividida entre North Shore United e Western): sem campeão (D-31). Escanteios e cara ou coroa: empate, com
+  quem passou na observação; jogos repetidos e as finais de ida e volta (1986-1988) são jogos separados.
+- Clubes: o critério da nzl-1; os que estão na nzl-1 com o nome de lá; o link da Wikipédia não decide (muitas vezes aponta
+  para o clube que nasceu de uma fusão anos depois). Homônimos com a cidade ("Tramways (Auckland)").
+- Três partes, cada uma com o seu commit: 1923-1964, 1965-1997, 1998-2026.
+
 ### Como a NZ foi feita (modelo para as próximas)
 
 | Arquivo (`coleta/nzl-1/`) | O que faz |
@@ -366,6 +393,15 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
     o nome guloso;
   - "Results Saturday 17-11-1970" (data do jornal, 1970/71) vira "[Nov 17]" em `ler.linhas`;
   - "~65pen" (minuto aproximado) põe o "~" no nome do autor: `CORRIGE` com `gols_texto`.
+- **Chatham Cup (16/12):**
+  - a Wikipédia põe a fase às vezes só no "event" do jogo ("North Island Final", "Canterbury Final", "1949 Chatham Cup
+    Final") e a seção diz só "Results": `ler.fase` olha o "event" primeiro (o "scorenote" é nota, não fase);
+  - "North/South Island Final" = semifinal; "Island semi-final", "Zone finals" = quartas de final;
+  - o link do nome do clube na Wikipédia aponta muitas vezes para o clube de uma fusão posterior: não use para a
+    identidade; "Huntly" e "Huntly Thistle" são dois clubes (jogam entre si em 1928);
+  - no Ultimate NZ Soccer, o nome do finalista é genérico ("Thistle", "Technical"): use a província da coluna ao lado;
+  - `clubes_nzl` (nzl-1) carregado pelo caminho do arquivo (`importlib`): pôr `coleta/nzl-1` no `sys.path` faz o
+    `import edicoes` pegar o da liga.
 - **Revisão de 03/12 (09/12), vale para todas as ligas:**
   - data com "?" ("[May 18?]") era descartada e o jogo de baixo herdava a data do anterior (o "?" ia até para os autores):
     o leitor comum aceita e põe "data aproximada (RSSSF)" na observação; o ano da data não passa de `ano_fim`;

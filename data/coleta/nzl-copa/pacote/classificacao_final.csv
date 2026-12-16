@@ -1,0 +1,590 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1923,1,Seacliff,2,2,0,0,11,0,6,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1923,2,Wellington YMCA,7,5,1,1,19,11,16,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1923,3,Huntly,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1923,4,Oamaru Rangers,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1923,5,Dawbers,5,3,1,1,15,6,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,6,Nelson Wanderers,3,2,0,1,10,12,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,7,Waingawa,3,2,0,1,6,9,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,8,Post and Telegraph (Masterton),2,1,0,1,11,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,9,Redwood Valley,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,10,Hospital,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,11,St Andrews (Palmerston North),2,0,1,1,3,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,12,Waterside,2,0,1,1,3,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,13,Masterton,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,14,Diamond,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,15,Nelson Thistle,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,16,Northcote,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,17,Palmerston North Rangers,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,18,Nelson Athletic,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1923,19,YMCA (Masterton),1,0,0,1,2,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,1,Auckland Harbour Board,4,4,0,0,13,1,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1924,2,Seacliff,4,2,1,1,10,6,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1924,3,Wellington Marist,7,5,1,1,19,11,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1924,4,Sunnyside,2,0,1,1,3,5,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1924,5,Dawbers,4,3,0,1,14,7,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,6,Waterside,3,2,0,1,10,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,7,Institute Old Boys,3,2,0,1,8,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,8,Hospital,3,2,0,1,7,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,9,Wellington YMCA,3,1,1,1,8,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,10,Diamond,2,1,0,1,8,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,11,Pukemiro Junction,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,12,Foxton,2,1,0,1,0,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,13,St Andrews (Palmerston North),1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,14,Palmerston North RSA,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,15,Wellington YMCA B,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,16,Scottish Wanderers (Wellington),1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,17,Pukemiro,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,18,Brooklyn (Wellington),1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,19,Swifts (Wellington),1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,20,Wellington Thistle,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,21,South Wellington,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,22,Whakatu,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,23,Oamaru Rangers,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,24,Auckland YMCA,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1924,25,Welgasco,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,1,Wellington YMCA,6,6,0,0,17,4,18,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1925,2,Seacliff,3,2,0,1,11,3,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1925,3,Ponsonby,5,4,0,1,12,5,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1925,4,Nomads United,3,2,0,1,6,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1925,5,Palmerston North RSA,5,4,0,1,6,7,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,6,Pukemiro,4,3,0,1,6,5,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,7,Auckland Thistle,3,2,0,1,10,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,8,Wellington Thistle,3,2,0,1,8,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,9,Scottish Wanderers (Wellington),3,2,0,1,3,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,10,Christchurch Rangers,3,1,1,1,6,8,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,11,Hospital,2,1,0,1,6,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,12,Rotowaro,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,13,Diamond,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,14,Palmerston North Athletic,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,15,North Shore United,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,16,Hellabys,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,17,Auckland YMCA,2,1,0,1,6,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,18,Lyttelton,2,0,1,1,3,5,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,19,Hastings United,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,20,St Andrews (Palmerston North),1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,21,Royal Navy (Auckland),1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,22,Wellington Marist,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,23,Sunnyside,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,24,Waterside,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,25,Institute Old Boys,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,26,Northcote,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,27,Tramways (Auckland),1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,28,Palmerston North Rangers,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,29,Brooklyn (Wellington),1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,30,Foxton,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,31,Frankton Railways,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,32,Johnsonville,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,33,Auckland Harbour Board,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,34,Huntly,2,0,0,2,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1925,35,Oamaru Rangers,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,1,Sunnyside,4,4,0,0,15,6,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1926,2,North Shore United,6,5,0,1,20,11,15,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1926,3,Hospital,5,4,0,1,20,8,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1926,4,Seacliff,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1926,5,Huntly Thistle,4,3,0,1,17,5,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,6,Wellington YMCA,3,2,0,1,11,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,7,Palmerston North Athletic,3,2,0,1,7,10,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,8,Petone,3,1,1,1,9,6,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,9,Hikurangi,3,1,1,1,6,6,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,10,Western AFC,3,1,1,1,3,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,11,Auckland Thistle,2,1,0,1,12,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,12,Northcote,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,13,Auckland YMCA,1,1,0,0,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,14,Wellington Thistle,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,15,Wanganui Woollen Mills,2,1,0,1,7,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,16,Palmerston North RSA,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,17,Wellington Marist,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,18,Nomads United,2,0,1,1,1,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,19,Johnsonville,2,0,1,1,3,7,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,20,Waro Wanderers,2,0,1,1,2,6,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,21,Eastown Workshops,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,22,Tramways (Auckland),1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,23,St Andrews (Palmerston North),1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,24,Institute Old Boys,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,25,Ponsonby,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,26,Christchurch Thistle,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,27,Seatoun,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,28,Huntly,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,29,Pukemiro,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,30,Chelsea (Auckland),1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,31,Waterside,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1926,32,Onehunga,1,0,0,1,2,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,1,Ponsonby,7,7,0,0,21,7,21,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1927,2,Northern AFC,2,1,0,1,4,4,3,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1927,3,Wellington Marist,5,4,0,1,22,4,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1927,4,Nomads United,3,2,0,1,9,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1927,5,Wellington YMCA,4,3,0,1,19,9,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,6,Auckland Thistle,3,2,0,1,6,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,7,Rotowaro,3,2,0,1,6,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,8,North Shore United,3,1,1,1,2,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,9,Petone,2,1,0,1,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,10,Institute Old Boys,1,1,0,0,3,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,11,Christchurch Technical,1,1,0,0,2,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,12,Onehunga,2,1,0,1,8,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,13,Hospital,2,1,0,1,7,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,14,St Andrews (Palmerston North),2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,15,Huntly Thistle,2,1,0,1,1,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,16,Tramways (Auckland),2,0,1,1,1,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,17,Northcote,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,18,Pukemiro,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,19,Royal Navy (Auckland),1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,20,Diamond,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,21,Huntly,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,22,Wellington Thistle,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,23,Auckland YMCA,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,24,Palmerston North Athletic,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,25,Western AFC,2,0,0,2,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,26,Christchurch Thistle,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,27,Johnsonville,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,28,Waro Wanderers,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,29,Welgasco,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,30,South Wellington,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1927,31,Swifts (Wellington),1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,1,Petone,7,7,0,0,20,6,21,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1928,2,Northern AFC,2,1,0,1,1,1,3,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1928,3,Auckland YMCA,5,4,0,1,15,7,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1928,4,Christchurch Thistle,4,3,0,1,9,3,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1928,5,Wellington Marist,3,2,0,1,7,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,6,St Andrews (Palmerston North),2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,7,Huntly,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,8,Western AFC,2,1,0,1,1,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,9,Hastings United,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,10,Pukemiro Junction,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,11,St Albans,2,1,0,1,1,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,12,Wellington YMCA,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,13,Ponsonby,2,1,0,1,1,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,14,Auckland Thistle,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,15,Diamond,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,16,Belmont,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,17,Hospital,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,18,Palmerston North Athletic,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,19,Huntly Thistle,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,20,Nomads United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,21,Lower Hutt,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,22,New Brighton,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,23,Waro Wanderers,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,24,Christchurch Technical,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1928,25,Wellington Thistle,2,0,0,2,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,1,Tramways (Auckland),5,5,0,0,21,5,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1929,2,Seacliff,2,1,0,1,1,4,3,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1929,3,Auckland Thistle,2,2,0,0,8,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1929,4,Auckland YMCA,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1929,5,Christchurch Thistle,3,2,0,1,7,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1929,6,Wellington YMCA,3,2,0,1,7,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1929,7,St Andrews (Palmerston North),3,2,0,1,17,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1929,8,Western AFC,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1929,9,Gisborne Thistle,2,1,0,1,2,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1929,10,Institute Old Boys,2,2,0,0,6,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,11,Celtic (Auckland),1,1,0,0,3,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,12,Northcote,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,13,Bon Accord,1,1,0,0,1,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,14,Manurewa,1,1,0,0,1,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,15,Huntly Thistle,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,16,Waro Wanderers,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,17,Wellington Marist,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,18,Hospital,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,19,Petone,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,20,Belmont,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,21,Onehunga,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,22,Ponsonby,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,23,Rangers (Auckland),1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,24,Christchurch Rangers,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,25,St Albans,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,26,Corinthians (Auckland),1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1929,27,Palmerston North RSA,2,0,0,2,2,15,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1930,1,Petone,3,3,0,0,8,1,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1930,2,Western AFC,3,2,0,1,6,4,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1930,3,Auckland Thistle,2,1,0,1,3,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1930,4,Port Chalmers,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1930,5,Christchurch Thistle,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1930,6,Northern AFC,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1930,7,Auckland YMCA,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1930,8,Kempthorne Prosser,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1931,1,Tramurewa,3,3,0,0,8,2,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1931,2,Nomads United,4,2,1,1,10,11,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1931,3,Seacliff,2,1,0,1,6,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1931,4,Petone,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1931,5,Dobson,2,0,1,1,5,6,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1931,6,Huntly Thistle,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1931,7,St Andrews (Palmerston North),1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1931,8,Northern AFC,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1932,1,Wellington Marist,4,4,0,0,21,6,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1932,2,Millerton All Blacks,4,3,0,1,9,9,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1932,3,Hamilton Wanderers,3,2,0,1,6,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1932,4,Maori Hill,2,1,0,1,8,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1932,5,Christchurch Thistle,2,1,0,1,8,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1932,6,Auckland YMCA,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1932,7,Dobson,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1932,8,Tramurewa,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1932,9,Hospital,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1932,10,Renown,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1932,11,Christchurch Technical B,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1932,12,St Andrews (Palmerston North),1,0,0,1,2,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1932,13,Port Chalmers,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,1,Ponsonby,5,4,1,0,14,6,13,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1933,2,Millerton All Blacks,5,4,0,1,7,5,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1933,3,Waterside,5,4,0,1,17,12,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1933,4,Maori Hill,3,2,0,1,5,1,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1933,5,Christchurch Thistle,4,3,0,1,16,4,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,6,Dobson,4,3,0,1,14,5,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,7,Petone,4,2,1,1,14,9,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,8,Christchurch Technical,4,2,1,1,13,10,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,9,St Andrews (Palmerston North),3,2,0,1,10,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,10,Linwood,3,1,1,1,12,8,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,11,Runanga,2,1,0,1,8,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,12,Seatoun,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,13,Swifts (Wellington),2,1,0,1,9,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,14,Rotowaro,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,15,Western AFC,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,16,Hamilton Wanderers,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,17,Tramways (Auckland),2,0,1,1,5,6,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,18,Hospital,2,0,1,1,3,7,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,19,Huntly Thistle,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,20,Denniston Celtic,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,21,Mosgiel,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,22,Christchurch Rangers,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,23,N.A.D.A.,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,24,Palmerston North Athletic,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,25,Wellington Marist,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,26,Northern AFC,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,27,Taylorville,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,28,Lower Hutt,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,29,Cobden,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,30,Nomads United B,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,31,Nomads United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,32,Wanganui Woollen Mills,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,33,Greymouth,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1933,34,St Albans,1,0,0,1,0,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1934,1,Auckland Thistle,2,2,0,0,6,2,6,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1934,2,Christchurch Thistle,2,1,0,1,4,2,3,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1934,3,Petone,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1934,4,Dobson,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1935,1,Hospital,3,3,0,0,8,1,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1935,2,Western AFC,4,2,1,1,9,4,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1935,3,Millerton All Blacks,3,1,1,1,6,2,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1935,4,Ponsonby,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1935,5,Hamilton Wanderers,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1935,6,Waterside,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1935,7,Greymouth Marist,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1935,8,Nomads United,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1936,1,Western AFC,3,3,0,0,5,3,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1936,2,Auckland Thistle,3,2,0,1,17,5,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1936,3,Millerton All Blacks,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1936,4,Waterside,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1936,5,Mosgiel,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1936,6,Runanga,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1936,7,Hospital,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1936,8,Starr-Town,1,0,0,1,1,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1938,1,Waterside,3,3,0,0,11,3,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1938,2,Mosgiel,4,2,1,1,15,9,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1938,3,Ponsonby,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1938,4,Nomads United,2,1,0,1,4,10,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1938,5,Maori Hill,2,0,1,1,4,5,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1938,6,Seatoun,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1938,7,Hamilton Wanderers,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1938,8,Taylorville,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1939,1,Waterside,2,2,0,0,7,3,6,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1939,2,Western AFC,2,1,0,1,6,7,3,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1939,3,Mosgiel,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1939,4,Ponsonby,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1940,1,Waterside,4,4,0,0,16,4,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1940,2,Mosgiel,3,2,0,1,17,8,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1940,3,Comrades,5,4,0,1,16,9,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1940,4,Millerton Thistle,5,3,1,1,9,9,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1940,5,Christchurch Thistle,5,2,2,1,17,9,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1940,6,Western AFC,4,2,1,1,16,6,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1940,7,Wellington Marist,3,2,0,1,10,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1940,8,Glen Massey,3,2,0,1,7,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1940,9,Metro FC,2,1,0,1,7,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,10,Mount Albert Grammar Old Boys,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,11,Auckland Thistle,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,12,Seatoun,2,1,0,1,7,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,13,Hospital,2,1,0,1,6,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,14,Northern AFC,2,1,0,1,6,12,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,15,Ngakawau,2,0,1,1,1,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,16,Christchurch Technical,2,0,1,1,1,8,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,17,Caversham,1,0,0,1,4,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,18,Abel's,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,19,Runanga,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,20,Auckland YMCA,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,21,Petone,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,22,Hamilton Wanderers,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,23,Nomads United,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,24,Rotowaro,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,25,Ponsonby,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,26,Swifts (Wellington),1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,27,Wellington Technical Old Boys,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1940,28,St Albans,1,0,0,1,0,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1945,1,Western AFC,3,3,0,0,15,9,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1945,2,Wellington Marist,4,2,1,1,12,6,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1945,3,Rotowaro,3,1,1,1,8,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1945,4,Mosgiel,2,1,0,1,7,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1945,5,Christchurch Thistle,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1945,6,Roslyn-Wakari,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1945,7,Glen Massey,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1945,8,Stop Out,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1946,1,Wellington Marist,3,3,0,0,13,3,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1946,2,Christchurch Technical,3,2,0,1,11,6,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1946,3,Mosgiel,2,1,0,1,9,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1946,4,Metro FC,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1946,5,Rotowaro,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1946,6,Nomads United,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1946,7,Invercargill Brigadiers,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1946,8,Wanganui Technical Old Boys,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1947,1,Waterside,3,3,0,0,9,3,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1947,2,Christchurch Technical,3,2,0,1,14,5,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1947,3,Mosgiel,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1947,4,North Shore United,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1947,5,Wanganui Technical Old Boys,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1947,6,Northern Hearts,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1948,1,Christchurch Technical,2,2,0,0,6,0,6,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1948,2,Waterside,2,1,0,1,1,2,3,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1948,3,Invercargill Brigadiers,2,1,0,1,6,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1948,4,Rotowaro,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1948,5,Roslyn-Wakari,1,0,0,1,3,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,1,Petone,8,5,3,0,21,6,18,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1949,2,Northern AFC,5,4,0,1,26,3,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1949,3,Christchurch Technical,4,3,0,1,25,7,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1949,4,Eden,3,1,1,1,5,8,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1949,5,Ohakea,2,1,0,1,6,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1949,6,Rotowaro,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1949,7,Invercargill Thistle,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1949,8,Stockton,1,0,0,1,0,14,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1949,9,Waterside,3,1,2,0,7,3,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,10,Nomads United,2,1,0,1,7,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,11,Green Island,2,1,0,1,3,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,12,Shamrock (Christchurch),1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,13,Institute Old Boys,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,14,Roslyn-Wakari,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,15,Seatoun,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,16,Wigram,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,17,Moturoa,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,18,Wellington Marist,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1949,19,Mosgiel,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1950,1,Eden,3,3,0,0,10,4,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1950,2,Christchurch Technical,3,2,0,1,9,8,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1950,3,Northern AFC,2,1,0,1,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1950,4,Institute Old Boys,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1950,5,Runanga,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1950,6,Claudelands Rovers,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1950,7,Wanganui Technical Old Boys,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1950,8,Invercargill Brigadiers,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1951,1,Eastern Suburbs,3,3,0,0,19,2,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1951,2,Northern AFC,3,2,0,1,11,8,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1951,3,Christchurch Thistle,2,1,0,1,9,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1951,4,Petone,2,1,0,1,8,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1951,5,Invercargill Thistle,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1951,6,Huntly Thistle,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1951,7,Millerton Thistle,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1951,8,Wanganui Technical Old Boys,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1953,1,Eastern Suburbs,3,3,0,0,8,4,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1953,2,Northern AFC,3,2,0,1,14,5,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1953,3,Seatoun,2,1,0,1,5,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1953,4,Christchurch Thistle,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1953,5,Millerton Thistle,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1953,6,Huntly Thistle,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1953,7,Wanganui Settlers,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1953,8,Invercargill Thistle,1,0,0,1,1,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1954,1,Onehunga,3,3,0,0,12,6,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1954,2,Western AFC,3,2,0,1,6,1,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1954,3,Stop Out,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1954,4,Northern AFC,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1954,5,Invercargill Brigadiers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1954,6,Moturoa,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1954,7,Eastern Union,1,0,0,1,4,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1954,8,Millerton Thistle,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1955,1,Western AFC,3,2,1,0,8,4,7,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1955,2,Eastern Suburbs,3,2,0,1,12,8,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1955,3,Roslyn-Wakari,2,1,1,0,4,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1955,4,Victoria University,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1955,5,Millerton Thistle,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1955,6,Invercargill Brigadiers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1955,7,Kiwi United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1955,8,Huntly Thistle,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1956,1,Stop Out,3,3,0,0,18,7,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1956,2,Shamrock (Christchurch),4,3,0,1,14,5,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1956,3,Invercargill Brigadiers,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1956,4,Eastern Suburbs,2,1,0,1,5,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1956,5,Northern AFC,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1956,6,Eastern Union,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1956,7,Masterton Athletic,1,0,0,1,3,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1956,8,Cobden-Greymouth,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1956,9,Western AFC,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1956,10,Roslyn-Wakari,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1957,1,Seatoun,3,3,0,0,10,3,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1957,2,Christchurch Technical,3,2,0,1,9,7,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1957,3,Eastern Union,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1957,4,Invercargill Brigadiers,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1957,5,Eastern Suburbs,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1957,6,Green Island,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1957,7,Western AFC,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1957,8,Wanganui Settlers,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1958,1,Seatoun,3,3,0,0,14,4,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1958,2,Christchurch City AFC,3,2,0,1,12,11,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1958,3,Northern AFC,3,2,0,1,24,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1958,4,Eastern Suburbs,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1958,5,Nomads United,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1958,6,Kiwi United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1958,7,Eastern Union,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1958,8,Invercargill Brigadiers,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1958,9,Oamaru,1,0,0,1,1,17,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1959,1,Northern AFC,3,3,0,0,7,3,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1959,2,North Shore United,3,2,0,1,7,6,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1959,3,Western AFC,2,1,0,1,6,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1959,4,Miramar Rangers,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1959,5,Moturoa,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1959,6,Eastern Union,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1959,7,Invercargill Brigadiers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1959,8,Nelson Rangers,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1960,1,North Shore United,3,3,0,0,17,6,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1960,2,Christchurch Technical,3,2,0,1,13,9,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1960,3,Northern AFC,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1960,4,Moturoa,2,1,0,1,4,11,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1960,5,Kahukura,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1960,6,Northern (Wellington),1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1960,7,Nelson Athletic,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1960,8,Invercargill Thistle,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1961,1,Northern AFC,6,6,0,0,19,5,18,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1961,2,North Shore United,5,4,0,1,17,8,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1961,3,Western AFC,5,4,0,1,20,7,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1961,4,Miramar Rangers,4,3,0,1,12,10,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1961,5,Napier Rovers,3,2,0,1,9,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1961,6,Invercargill Thistle,3,2,0,1,8,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1961,7,Eastern Union,3,2,0,1,11,9,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1961,8,Nelson Thistle,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1961,9,Dunedin Technical,3,2,0,1,3,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1961,10,Hamilton Technical Old Boys,2,1,0,1,10,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1961,11,Nelson Athletic,2,1,0,1,3,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1961,12,Mount Wellington,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1961,13,Western Suburbs,2,1,0,1,7,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1961,14,Moturoa,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1961,15,Rovers (Invercargill),2,0,1,1,0,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1961,16,Timaru Thistle,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1961,17,Nomads United,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,18,Caversham,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,19,Roslyn-Wakari,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,20,Invercargill United,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,21,Northern (Wellington),1,0,0,1,4,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,22,Kiwi United,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,23,Wanganui Settlers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,24,Mount Roskill,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,25,Waihopai,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,26,Kahukura,1,0,0,1,4,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,27,Nelson Rangers,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,28,Eastern Suburbs,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,29,Wellington Marist,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,30,Otangarei United,1,0,0,1,1,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1961,31,St Kilda,2,1,0,1,8,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1961,32,Green Island,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1961,33,Dunedin High School Old Boys,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1961,34,Maori Hill,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1961,35,Mosgiel,1,0,0,1,3,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1961,36,Shamrock (Christchurch),1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1961,37,Christchurch City AFC,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase regional
+1962,1,Hamilton Technical Old Boys,4,4,0,0,20,4,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1962,2,Northern AFC,6,5,0,1,16,10,15,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1962,3,Moturoa,5,4,0,1,15,7,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1962,4,Nelson Rangers,2,0,1,1,3,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1962,5,Western AFC,2,1,1,0,6,2,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1962,6,Seatoun,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1962,7,North Shore United,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1962,8,Invercargill Thistle,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1962,9,St Andrews (Palmerston North),3,2,0,1,10,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1962,10,Dunedin Technical,3,2,0,1,7,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1962,11,Blockhouse Bay,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1962,12,Northern (Wellington),1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1962,13,Timaru Thistle,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1962,14,Kahukura,1,0,0,1,1,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1962,15,Whanganui Athletic,2,1,0,1,4,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1962,16,Dunedin High School Old Boys,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1962,17,St Kilda,2,0,1,1,4,7,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1962,18,Hastings City,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1962,19,Roslyn-Wakari,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1962,20,Mosgiel,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1962,21,Maori Hill,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1962,22,Caversham,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1962,23,New Plymouth Old Boys,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1962,24,Wanganui Technical Old Boys,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1962,25,Palmerston North Thistle,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1963,1,North Shore United,4,4,0,0,23,6,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1963,2,Nomads United,4,3,0,1,14,4,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1963,3,Northern AFC,5,4,0,1,19,10,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1963,4,Wellington Marist,3,2,0,1,8,12,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1963,5,Invercargill Thistle,2,1,0,1,6,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1963,6,Blockhouse Bay,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1963,7,Wanganui United,2,1,0,1,7,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1963,8,Nelson Rangers,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1963,9,Otematata,2,1,0,1,8,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1963,10,Northern (Wellington),1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1963,11,Motueka,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1963,12,Moturoa,1,0,0,1,4,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1963,13,Kahukura,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1963,14,Invercargill United,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1963,15,Papatoetoe,1,0,0,1,1,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1963,16,Timaru Thistle,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1963,17,Oamaru,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de 32
+1963,18,Roslyn-Wakari,2,2,0,0,7,0,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1963,19,Green Island,2,1,0,1,5,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1963,20,St Kilda,2,1,0,1,5,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1963,21,Caversham,1,0,0,1,4,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1963,22,Dunedin Technical,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1963,23,Mosgiel,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1963,24,Dunedin High School Old Boys,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1964,1,Mount Roskill,8,8,0,0,34,10,24,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1964,2,Dunedin Technical,7,6,0,1,27,7,18,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1964,3,Palmerston North Thistle,3,2,0,1,13,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1964,4,Nelson Rangers,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1964,5,North Shore United,6,5,0,1,21,7,15,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1964,6,Nomads United,4,3,0,1,15,10,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1964,7,Waihopai,3,2,0,1,7,11,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1964,8,Miramar Rangers,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1964,9,Western AFC,4,3,0,1,10,6,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1964,10,Invercargill Thistle,3,2,0,1,13,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1964,11,Kahukura,2,1,0,1,3,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1964,12,Whangarei High School Old Boys,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1964,13,Oamaru,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1964,14,Christchurch City AFC,3,2,0,1,18,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,15,Claudelands Rovers,3,2,0,1,8,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,16,Northern AFC,3,2,0,1,6,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,17,Wanganui United,1,1,0,0,6,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,18,Eastern Union,2,1,0,1,6,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,19,Shamrock (Christchurch),2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,20,Moturoa,2,1,0,1,4,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,21,Invercargill United,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,22,St Andrews (Palmerston North),1,0,0,1,3,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,23,Invercargill Old Boys,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,24,Papatoetoe,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1964,25,Whakatane Town,1,1,0,0,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,26,New Brighton,2,1,0,1,9,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,27,Hamilton AFC,2,1,0,1,6,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,28,Roslyn-Wakari,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,29,Grey Lynn,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,30,Dunedin High School Old Boys,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,31,University of Canterbury,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,32,New Plymouth Old Boys,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,33,Blockhouse Bay,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,34,Christchurch Rangers,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,35,Kawerau,1,0,0,1,3,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,36,Christchurch Technical,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,37,Riverina (Wairoa),1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,38,Queens Park (Invercargill),1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1964,39,Mount Wellington,2,1,0,1,7,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,40,Christchurch High School Old Boys,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,41,Cashmere Wanderers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,42,Green Island,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,43,Eden,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,44,Mosgiel,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,45,Caversham,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,46,St Kilda,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,47,Mount Albert,2,0,0,2,4,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,48,Eastern Suburbs,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,49,Metro FC,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,50,Waterside Canterbury,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,51,Riccarton,1,0,0,1,1,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,52,Tokoroa,1,1,0,0,7,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1964,53,Huntly Thistle,1,1,0,0,11,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1964,54,Hamilton AFC B,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1964,55,Otorohanga,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1964,56,Matamata Swifts,1,0,0,1,5,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1964,57,Hamilton United,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
