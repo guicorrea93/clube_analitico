@@ -768,3 +768,14 @@ iguais às da recarga da manhã.
   revisão. No site: arg-1 e arg-2 marcam os clubes que vieram do 3º nível; na arg-copa, 78 trechos de clubes sem
   nível passam a nível 3. testar_telas 290 telas, 0 com erro; varreduras iguais.
 - Esperando: aus-1 e uzb-1 (só quando a revisão liberar).
+- 1ª revisão de 16/12 (cb5fa0dc) lida. Altos abertos: cub-1 5, gui-1 2, pur-1 0, aus-1 2, ven-2 5, bol-2 1, lca-1 1,
+  uzb-1 1, atg-1 1, bot-1 4. Só a pur-1 pode entrar na LIBERADAS (pergunta ao Guilherme). Bandeiras pedidas (THA1-022,
+  MAS1-020, CGO1-028, ZAM1-027, GUI1-018, LCA1-016, ATG1-018, BOT1-014): não há no acervo (não baixo bandeira de fora);
+  AUS1-030 e UZB1-023: au.png e uz.png do acervo no BANDEIRA. CUB1-021: CUB já no BANDEIRA (f2877731).
+- Carregados, todos "-> OK": aus-1 (49 edições, 6.121 jogos, 55 clubes novos), uzb-1 (35, 7.813, 41), tah-copa (82,
+  612, 38), vin-1 (19, 768, 34, como no recado), bra-pb-1 (104, 7.779, 62), sen-1 (64, 6.232, 62), aze-1 (33, 5.937,
+  55) e uru-3 (111, 2.840, 12, como no recado). Bandeira SEN do acervo (sn.png); VIN e AZE sem bandeira no acervo. Fora
+  da LIBERADAS até a 1ª revisão. No site: uru-1, uru-2 e uru-copa marcam os clubes do 3º nível. testar_telas 290 telas,
+  0 com erro; varredura igual; datas repetidas: só entram 11 linhas do bra-pb-1 (liga nova). Sem commit.
+- Esperando: chn-1 (eaf5088a, parte 1), só quando a revisão liberar.
+- Guilherme (16/12): pur-1 na LIBERADAS (1ª revisão feita, 0 altos); 112 competições; sem bandeira de Porto Rico no acervo; 18 escudos. testar_telas 292 telas, 0 com erro.
