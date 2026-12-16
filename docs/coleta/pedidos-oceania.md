@@ -715,3 +715,30 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
    - 2004, US Gélima x AS Poum (a RSSSF dá 2-3 com dúvida; quem passou foi o US Gélima);
    - 1964: a final da lista (JS Vallée du Tir 1-0 USC Nouméa) contra a versão do Facebook que a própria RSSSF cita.
 8. **Próxima competição:** a copa do Taiti (`tah-copa`), 5ª da fase 2 pelo ranking, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — tah-copa — 16/12/2026
+
+1. **O que foi feito:** a copa da FTF (`tah-copa`; "Coupe de Tahiti", "Coupe de Polynésie", "Coupe Tahiti Nui"), a copa
+   nacional do Taiti: 82 edições (1938 a 2026; não houve em 1993; 2020 parou nas quartas), 612 jogos, 71 clubes (33 da
+   tah-1 e 38 que só jogam a copa). Até 1998 quase só o campeão e a final; 1969/70, 1970 e 1999-2026 com o mata-mata das
+   páginas de temporada da RSSSF. Conferido com a Wikipédia (lista em francês; artigos em inglês de 2015/16 a 2020/21) e
+   com o calendário da FTF de 2016/17 a 2024/25: todos os placares batem; 6 datas diferem (vale a RSSSF).
+2. **Commit:** o deste recado ("Coleta Oceania: Coupe de Polynésie, a copa do Taiti (tah-copa)").
+3. **Teste de carga:** `tah-copa: 82 edições, 612 jogos, 38 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `tah-copa` (tipo "copa", país `TAH`, menu "Taiti · Coupe de Polynésie");
+   - 19 edições só com o campeão (sem jogos) e 2020 sem campeão (D-31), só com os jogos até as quartas;
+   - ida e volta de 2005 a 2011 (finais de 2007 e 2007/08 em dois jogos): fases com `formato_serie` "ida_volta";
+   - temporada cruzada quando a edição cruza o ano ("1969/70", "2007/08", "2009/10", "2011/12", "2015/16" a "2019/20").
+5. **Decisões:** as do escopo de 16/12 (a lista principal da RSSSF; a "Coupe de Tahiti" paralela de 2001-2006 fica para a
+   fase 4). Novas, do agente, em `coleta/tah-copa/clubes_copa.py`: "AS Postes" = AS PTT; "Tefana B" (2014) é outro clube;
+   "Paea" de 1969-70 = AS Manu-Ura; "Papeari" (1969-70) separado do AS Juventus; "AS Saint-Étienne (Ua Pou)" com a ilha
+   (nome de clube francês). 2000: os dois jogos com "Tiaré" ambíguo ficam de fora. Nada esperando o Guilherme.
+6. **O que não deu para coletar:** até 1998, tudo menos o campeão e a final (19 anos sem a final); 2000-2002, 2011, 2012 e
+   2015 incompletos; autores dos gols (a FTF tem com minuto desde 2016/17; não coletados), cartões e público.
+7. **Onde a revisão deve olhar primeiro:**
+   - 2001: a RSSSF troca os nomes das duas copas na página do ano, e a Wikipédia em francês dá outro placar na final;
+   - 2004: a Wikipédia em francês põe a final da outra copa;
+   - as junções e separações de clubes acima;
+   - as 6 datas diferentes entre RSSSF e FTF (2016/17 e 2019/20).
+8. **Próxima competição:** a copa de Vanuatu (`van-copa`), 6ª da fase 2 pelo ranking, com pesquisa e escopo antes.

@@ -1,0 +1,72 @@
+clube,regiao,cidade,pais,nomes_fonte
+AS Aorai,Tahiti,Papeete,TAH,rsssf:AS Aorai:2006-2007|rsssf:Aorai:1969-2018
+AS Arearii,Austrais,Rurutu,TAH,rsssf:AS Arearii:2006-2007
+AS Arue,Tahiti,Arue,TAH,rsssf:AS Arue:2007-2020|rsssf:Arue:1969-2026|rsssf:Arué:2014|rsssf:JS Arue
+AS Dragon,Tahiti,Papeete,TAH,rsssf:AS Dragon:1988-2020|rsssf:Dragon:1969-2026|rsssf:Dragons:2001
+AS Excelsior,Tahiti,Papeete,TAH,rsssf:AS Excelsior:1948-2020|rsssf:Excelsior:1969-2026
+AS Fei Pi,Tahiti,Papeete,TAH,rsssf:AS Fei-Pi:1947-1963|rsssf:Fei Pi:2001-2003|rsssf:Fei-Pi:1969-1970
+AS Hitiaa,Tahiti,Hitiaa,TAH,rsssf:Hitia'a:2023|rsssf:Hitiaa:2008
+AS Jeunes Tahitiens,Tahiti,Papeete,TAH,rsssf:AS J. Tahitiens:2007|rsssf:AS JT:2009|rsssf:AS Jeunes Tahitiens:1951-2020|rsssf:AS Js. Tahitiens:2007|rsssf:J. Tahitiens:2014-2025|rsssf:JT:2010-2022|rsssf:Jeunes Tahitiens:1969-2014|rsssf:Jns. Tahitiens:2026|rsssf:Js. Tahitiens:2016-2018
+AS Jeunesse Marquisienne,Marquesas,Taiohae,TAH,rsssf:J. Marquisienne:2022-2024|rsssf:Jeunesse Marquisienne:2001
+AS Juventus,Tahiti,Papeari,TAH,rsssf:Juventus de Papeari:2001
+AS Mahaena,Tahiti,Mahaena,TAH,rsssf:Mahaëna:1970
+AS Mahitoa,Tahiti,,TAH,rsssf:AS Mahitoa:2020
+AS Maire Nui,Tahiti,,TAH,rsssf:AS Maire Nui:2007|rsssf:Maire Nui:2008
+AS Manu-Ura,Tahiti,Paea,TAH,rsssf:AS Manu Ura:1995-2020|rsssf:Manu Ura:2000-2026|rsssf:Manu-Ura:2001|rsssf:Paea:1969-1970
+AS Mapua Ura,Tahiti,,TAH,rsssf:AS Mapua Ura:2007-2008|rsssf:Mapua Ura:2004-2008
+AS Mataiea,Tahiti,Mataiea,TAH,rsssf:AS Mataeia:2020|rsssf:AS Mataiea:2007-2020|rsssf:Mataiea:1969-2024
+AS Mira,Mooréa,Papetoai,TAH,rsssf:AS Mira:2006-2020|rsssf:Mira:2002-2026
+AS Naiki,Tahiti,,TAH,rsssf:AS Naiki:2007
+AS Olympic Mahina,Tahiti,Mahina,TAH,rsssf:AS Olympic Mahina:2007-2020|rsssf:Ol. Mahina:2010-2017|rsssf:Olympic:2021-2024|rsssf:Olympic Mahina:2003-2019|rsssf:Olympique Mahina:2008
+AS Otesse,Tahiti,,TAH,rsssf:AS Otesse:2003|rsssf:Otesse:2002
+AS PTT,Tahiti,Papeete,TAH,rsssf:AS Postes:1968-1986|rsssf:PTT:2003
+AS Papara,Tahiti,Papara,TAH,rsssf:AS Papara:2006|rsssf:AS Papara FC:2017-2020|rsssf:Papara:1969-2018|rsssf:Papara FC:2021
+AS Papenoo,Tahiti,Papenoo,TAH,rsssf:AS Papenoo:2007|rsssf:AS Papenoo FC:2020|rsssf:Papenoo:1969-2025
+AS Phénix,Tahiti,Punaauia,TAH,rsssf:Phénix:2003
+AS Pirae,Tahiti,Pirae,TAH,rsssf:AS Pirae:1977-2020|rsssf:Pirae:1969-2026|rsssf:Piraé:2002-2005
+AS Poumaka,Marquesas,,TAH,rsssf:AS Poumaka:2006
+AS Pueu,Tahiti,Pueu,TAH,rsssf:Pueu:1969-2026
+AS Racing,Tahiti,Papeete,TAH,rsssf:Racing:1969-1970
+AS Roniu,Tahiti,Papeete,TAH,rsssf:AS Roniu:2006-2007|rsssf:Roniu:2004-2015
+AS Saint-Étienne (Ua Pou),Marquesas,Hakahau,TAH,rsssf:Saint-Etienne:2025-2026|rsssf:Saint-Etienne des Marquises:2014
+AS Samine,Raiatea,Uturoa,TAH,rsssf:AS Samine:2006-2020|rsssf:Samine:2008-2026
+AS Taiarapu,Tahiti,Taiarapu,TAH,rsssf:AS Taiarapu FC:2020|rsssf:Taiarapu:2016-2026|rsssf:Taiarapu FC:2021-2022
+AS Tamarii Faa'a,Tahiti,Faaa,TAH,rsssf:AS Tamarii Fa'aa:2006-2012|rsssf:AS Tamarii Faa'a:2006-2009|rsssf:T. Faa'a:2010|rsssf:Tamarii Faa'a:2003-2013|rsssf:Tamarii Faaa:2005|rsssf:Tamarii Faa¹a:2003
+AS Tamarii Punaruu,Tahiti,Punaauia,TAH,rsssf:AS Punaruu:1968-2020|rsssf:AS T.Punaruu:2006|rsssf:AS Tamarii Punaruu:2009-2020|rsssf:Punaruu:1969-2026|rsssf:T. Punaruu:2008|rsssf:Tamarii Punaruu:2016-2017
+AS Tamarii Temanava,Mooréa,Maatea,TAH,rsssf:AS Temanava:2006-2020|rsssf:Tamarii Temanava:2016|rsssf:Temanava:2000-2026|rsssf:Temenava:2005
+AS Tapuhute,Mooréa,Haapiti,TAH,rsssf:AS Tamarii Tapuhute:2020|rsssf:AS Tapuhute:2006-2007|rsssf:Tapuhute:2008-2026
+AS Taravao AC,Tahiti,Taravao,TAH,rsssf:AS TAC:2007-2009|rsssf:AS Tac:2006|rsssf:AS Taravao AC:2020|rsssf:TAC:2002-2014|rsssf:Taravao AC:2003-2016
+AS Tautira,Tahiti,Tautira,TAH,rsssf:Tautira:1969-1970
+AS Teahupoo,Tahiti,Teahupoo,TAH,rsssf:Teahupoo:1969-1970
+AS Tearaa,Mooréa,,TAH,rsssf:AS Tearaa:2006-2007|rsssf:Tearaa:2005-2021
+AS Tefana,Tahiti,Faaa,TAH,rsssf:AS Tefana:1997-2020|rsssf:Tefana:1999-2026|rsssf:Tefana A:2014
+AS Tefana B,Tahiti,Faaa,TAH,rsssf:Tefana B:2014
+AS Teva FC,Tahiti,,TAH,rsssf:AS Teva FC:2017
+AS Tiare Anani,Mooréa,,TAH,rsssf:AS Tiare Anani:2006-2020|rsssf:Tiare Anani:2004-2026|rsssf:Tiaré Anani:2000-2005
+AS Tiare Hinano,Mooréa,,TAH,rsssf:AS Tiare Hinano:2006-2020|rsssf:Tiare Hinano:2002-2026
+AS Tiare Tahiti,Mooréa,Afareaitu,TAH,rsssf:AS Tiare Tahiti:2006-2020|rsssf:AS Tiari Tahiti:2009|rsssf:Tahiti Tiaré:2005|rsssf:Tiare Tahiti:2003-2026|rsssf:Tiaré Tahiti:2005-2014
+AS Tiarei,Tahiti,Tiarei,TAH,rsssf:AS Tiarei:2007|rsssf:Tiarei:2008
+AS Tohiea,Mooréa,,TAH,rsssf:AS Tohie'a FC:2020|rsssf:AS Tohiea:2006-2007|rsssf:AS Tohivea:2008|rsssf:Tohie'a:2021-2026|rsssf:Tohiea:2002-2003
+AS Tropic,Tahiti,,TAH,rsssf:Tropic:2003
+AS Vaiari Nui,Tahiti,,TAH,rsssf:AS Vaiari Nui:2007|rsssf:AS Vaiarii:2009|rsssf:Vaiari Nui:2003-2008|rsssf:Vaiarii Nui:2010
+AS Vaiete,Tahiti,Papeete,TAH,rsssf:AS Vaiete:1957-2009|rsssf:Vaiete:1969-2022|rsssf:Vaiété:2014
+AS Vaihi,Mooréa,,TAH,rsssf:AS Vaihi:2007
+AS Vaiotaha,Mooréa,,TAH,rsssf:AS Vaiotaha:2006-2007|rsssf:Vaiotaha:2002-2008
+AS Vairao,Tahiti,Vairao,TAH,rsssf:AS Vairao:2007-2014|rsssf:AS Vairoa:2007|rsssf:Vairao:1969-2010|rsssf:Vairoa:2008
+AS Vénus,Tahiti,Mahina,TAH,rsssf:AS Venus:2007|rsssf:AS Vénus:1950-2020|rsssf:Venus:2000|rsssf:Vénus:1969-2026
+ASPT,Tahiti,,TAH,rsssf:A.S.P.T.:1969-1970
+ASTG,Tahiti,,TAH,rsssf:A.S.T.G.:1969-1970
+Brasserie de Tahiti,Tahiti,Papeete,TAH,rsssf:Brasserie Tahiti:2003|rsssf:Brasserie de Tahiti:2004
+CAICT,Tahiti,Papeete,TAH,rsssf:C.A.I.C.T.:1947
+Central Sport,Tahiti,Papeete,TAH,rsssf:AS Central:2007|rsssf:AS Central Sport:2006-2020|rsssf:AS Central-Sport:1950-1995|rsssf:Central:1969-2026|rsssf:Central Sport:2000-2014|rsssf:Central-Sport
+Entente Tefana/CSA,Tahiti,Faaa,TAH,rsssf:Ent. Tefana/C.S.A.:1969-1970
+Marine,Tahiti,Papeete,TAH,rsssf:Marine
+Papeari,Tahiti,Papeari,TAH,rsssf:Papeari:1969-1970
+Plastiserd,Tahiti,,TAH,rsssf:Plastiserd:2000
+Tahatiri,,,TAH,rsssf:Tahatiri:2026
+Tahiti U-17,Tahiti,Papeete,TAH,rsssf:Tahiti Nui U-17:2014
+Tahiti U-20,Tahiti,Papeete,TAH,rsssf:Tahiti U-20:2009
+Team Faehiri,,,TAH,rsssf:Team Faehiri:2023-2026
+Team Mato,Huahine,,TAH,rsssf:Team Mato:2023-2024
+Team Terapu,Tahaa,,TAH,rsssf:Team Terapu:2025-2026
+Z'Alamort,Tahiti,,TAH,rsssf:Z'Alamort:1969-1970
