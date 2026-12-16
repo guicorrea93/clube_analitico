@@ -136,7 +136,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             c = nome if nome == campeao else clube(nome.strip(), e.ano_inicio)
             if c and all(r["clube"] != c for r in linhas):
                 linhas.append({"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
-                               "ajuste": None, "obs": "", "fonte": "lista de campeões da Wikipédia em inglês (campeão e vice)"})
+                               "ajuste": None, "obs": "", "fonte": "lista de campeões da RSSSF (nicachamp.html; campeão e vice)"})
     else:
         for c in clubes:
             x = calc.get(c, [0] * 6)
@@ -146,7 +146,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     # (nos anos sem jogos a classificação é a tabela do ano; campeão e vice da lista podem não estar nela: entram no topo,
     # sem a campanha, com a fonte da lista)
     sem_campanha = lambda c: {"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
-                              "ajuste": None, "obs": "", "fonte": "lista de campeões (RSSSF e Wikipédia)"}
+                              "ajuste": None, "obs": "", "fonte": "lista de campeões da RSSSF (nicachamp.html)"}
     if campeao and linhas and not any(r["clube"] == campeao for r in linhas) and (e.sem_jogos or e.incompleta):
         linhas.insert(0, sem_campanha(campeao))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):

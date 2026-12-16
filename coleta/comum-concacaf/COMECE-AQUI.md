@@ -8,7 +8,7 @@ Para o agente de coleta da América do Norte e Central (CONCACAF) que for contin
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 15/12/2026.
+Última atualização: 16/12/2026.
 
 **Documentação completa:** `coleta/comum-concacaf/documentacao/` (gerada por `python coleta/comum-concacaf/documentar.py`
 a partir dos pacotes, do código e dos relatórios). Rode depois de toda importação ou correção e mantenha à mão só as listas
@@ -56,7 +56,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `hai-1` Haitiano | 70 (Coupe Vincent 1932/33–1971, Championnat National 1987/88–2025/26) | 4.241 | 53 | aa0d5c7c (no GitHub) | não |
 | `tri-1` Trinidad e Tobago | 113 (Port of Spain FL 1908–1973, National League 1974–2025/26) | 2.577 | 53 | 7c84c702 (no GitHub) | não |
 | `sur-1` Surinamês | 89 (1923/24–2025/26) | 4.874 | 103 | bad78986 (no GitHub) | não |
-| `nca-1` Nicaraguense | 94 (1933–2026 Clausura) | 4.678 | 48 | sem commit (15/12, espera o ok) | não |
+| `nca-1` Nicaraguense | 94 (1933–2026 Clausura) | 4.678 | 48 | ecc107eb (16/12) | não |
+| `dom-1` Dominicano | 48 (Nacional 1970–2000/01, 2005–2006; Liga Mayor 2001/02–2014; LDF 2015–2025/26) | 1.623 | 45 | sem commit (16/12, espera o ok) | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -90,8 +91,8 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 11 | El Salvador (101) | `slv-1` | pronto, no banco |
 | 12 | Trinidad e Tobago (104) | `tri-1` | pronto, no GitHub (falta o agente 1 carregar) |
 | 13 | Suriname (128) | `sur-1` | pronto, no GitHub (falta o agente 1 carregar) |
-| 14 | Nicarágua (132) | `nca-1` | pronto, sem commit (15/12; espera o ok do Guilherme) |
-| 15 | República Dominicana (136) | `dom-1` | |
+| 14 | Nicarágua (132) | `nca-1` | no GitHub ecc107eb (16/12) |
+| 15 | República Dominicana (136) | `dom-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
 | 16 | Guiana (140) | `guy-1` | |
 | 17 | São Cristóvão e Névis (154) | `skn-1` | |
 | 18 | Porto Rico (155) | `pur-1` | |
@@ -130,9 +131,12 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    **Trinidad e Tobago (`tri-1`):** no GitHub (7c84c702); falta o agente 1 carregar no banco.
    **Suriname (`sur-1`):** no GitHub (bad78986); falta o agente 1 carregar no banco.
    **Nicarágua (`nca-1`):** pronta em 15/12 (escopo A aprovado nesse dia: a lista inteira da RSSSF, 1933 ao Clausura
-   2026, 94 edições), sem commit; o Apertura 2026 (`nica2027.html`) entra depois da final. Recado de fim de coleta no fim
-   de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: República Dominicana (`dom-1`)**, com o escopo antes;
-   depois Guiana, São Cristóvão...
+   2026, 94 edições), no GitHub ecc107eb (16/12); o Apertura 2026 (`nica2027.html`) entra depois da final. Recado de fim de coleta no fim
+   de `docs/coleta/pedidos-concacaf.md`.
+   **República Dominicana (`dom-1`):** pronta em 16/12 (escopo A aprovado nesse dia: o Campeonato Nacional de 1970 a 2000/01
+   e de 2005 e 2006, a Liga Mayor de 2001/02 a 2014 e a LDF de 2015 a 2025/26, 48 edições), sem commit; a 2026/27
+   (`domrep2027.html`) entra depois da final. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Próxima pelo ranking: Guiana (`guy-1`)**, com o escopo antes; depois São Cristóvão e Névis...
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -535,6 +539,16 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   oficiais), os títulos só da Zona Central (1931-36, 1939-41, 1944-45; regionais, como a Liga Capitalina da Guatemala, embora
   a tradição às vezes os conte), 1947 (parou depois de duas rodadas) e a Copa Pilsener 1998/99. O Clausura 2023 (cancelado
   depois da tragédia no Cuscatlán) entra sem campeão.
+- **República Dominicana (16/12, opção A, escolhida pelo Guilherme):** uma edição por título da lista de campeões da
+  RSSSF (`domrepchamp.html`): o Campeonato Nacional de 1970 a 2000/01 (só o campeão; os anos "not known" e o "no
+  competition" de 1996 sem edição), a Liga Mayor de 2001/02 a 2014, o Campeonato Nacional de 2005 e 2006 (o mais alto nos
+  anos sem Liga Mayor; os de 2001/02 a 2003/04 eram o 2º nível e ficam de fora) e a LDF de 2015 a 2025/26 (2019: Apertura e
+  Clausura como fases, decide a Gran Final). Identidades: Don Bosco (Moca) = Moca FC (a nota da RSSSF: 13 títulos do Moca
+  até 2015 = 9 do Moca FC + 4 do Don Bosco); Don Bosco (Jarabacoa) = SDB Jarabacoa = Jarabacoa FC (a Wikipédia tem um
+  artigo só; o ogol o chama de "Don Bosco" desde 2023); Romana FC = Delfines del Este; CD/Deportivo/Atlético Pantoja e
+  Barcelona FC/Atlético Barcelona/Barcelona Atlético (a RSSSF conta juntos); separados San Cristóbal FC e Atlético San
+  Cristóbal (2015), Domingo Savio e Atlético Vega Real (2014), Puerto Plata e Atlántico FC, Baninter e Jarabacoa FC. Homônimos
+  com o país: Sporting, Santos, San Cristóbal FC e Atlético San Cristóbal (os dois últimos são nomes de clubes da Venezuela).
 - **Nicarágua (15/12, opção A do escopo de 02/12, escolhida pelo Guilherme):** a lista de campeões da RSSSF inteira
   (`nicachamp.html`, 94 títulos), uma edição por título: 1933 a 1984 só com o campeão (os anos "not played" sem edição);
   1985 a 2002/03 um campeão por ano; Apertura e Clausura em 2003/04 e 2004/05 (dois títulos, como a lista); de 2005/06 a

@@ -51,6 +51,10 @@ APELIDOS = {
               "Botopasie": "Botopasi", "Excelsior Meerzorg": "Excelsior"},
     # nca-1 (15/12/2026): conferidos com os clubes do pacote nos mesmos anos (2013, 2020)
     "nca-1": {"Chinandega-ISA": "Chinandega FC", "Junior Managua": "Junior", "Juventus Managua": "Juventus"},
+    # República Dominicana: o ogol chama o Jarabacoa FC de "Don Bosco" de 2023 em diante (Don Bosco Jarabacoa) e o Atlético
+    # San Cristóbal (2015 em diante) quase sempre de "San Cristobal FC"
+    "dom-1": {"Don Bosco": "Jarabacoa FC", "San Cristobal FC": "Atlético San Cristóbal", "At. San Francisco": "Atlético San Francisco",
+              "Univ. O&M Santo Domingo": "Universidad OyM"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

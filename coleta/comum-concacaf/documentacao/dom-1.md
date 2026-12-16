@@ -1,0 +1,350 @@
+# Campeonato Dominicano (`dom-1`) — documentação
+
+Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data/coleta/dom-1/pacote/`, do código `coleta/dom-1/` e do relatório `docs/coleta/dom-1.md` (que tem o detalhe edição a edição).
+
+## 1. O que temos
+
+- **Edições:** 48, de 1970 a 2025/26; 29 sem jogos.
+- **Jogos:** 1623 (1605 com placar); **gols:** 4405; **gols com autor:** 397 (9%); **cartões:** 0.
+- **Clubes:** 45; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 200 linhas.
+- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Observação da competição:** 1ª divisão da República Dominicana de 1970 a 2025/26, uma edição por título, como a lista de campeões da RSSSF: o Campeonato Nacional de 1970 a 2000/01 (só o campeão; anos sem campeão conhecido sem edição), a Liga Mayor de 2001/02 a 2014 (e o Campeonato Nacional em 2005 e 2006, sem Liga Mayor) e a Liga Dominicana de Fútbol de 2015 a 2025/26.
+
+## 2. Edições, fontes e regras
+
+**Como as edições foram definidas** (docstring de `edicoes.py`):
+
+```
+Edições da 1ª divisão da República Dominicana (dom-1), uma por título, como na lista de campeões da RSSSF
+(tablesd/domrepchamp.html). Escopo aprovado pelo Guilherme em 16/12/2026 (opção A: tudo, 48 edições):
+
+- Campeonato Nacional de 1970 a 2000/01 (26): a principal competição do país; só o campeão (a RSSSF não tem páginas). Os
+  anos "not known" (1979-80, 1982-83) e "no competition" (1996) não têm edição.
+- Liga Mayor (2001/02 a 2014) e Liga Dominicana de Fútbol (2015 a 2025/26), 20 títulos: 2001/02, 2002/03 e 2004/05 só com o
+  campeão (sem página); as outras com a página da temporada (domrepAA.html, domrepAAAA.html).
+- Campeonato Nacional de 2005 e 2006: sem Liga Mayor nesses anos, foi a competição mais alta (nota da RSSSF na lista).
+  Os de 2001/02 a 2003/04 ficam de fora (eram o 2º nível, abaixo da Liga Mayor).
+- 2026/27 (domrep2027.html) fica para depois da final.
+```
+
+**Edições:** 48, uma por título, como a lista de campeões da RSSSF (`domrepchamp.html`). Escopo aprovado pelo Guilherme em 16/12/2026 (opção A: tudo): o Campeonato Nacional de 1970 a 2000/01 (os anos "not known", 1979-80 e 1982-83, e o "no competition" de 1996 não têm edição); a Liga Mayor de 2001/02 a 2014 (2003/04, 2005/06 e 2007/08 sem competição) e o Campeonato Nacional de 2005 e 2006, o mais alto nesses anos sem Liga Mayor (os de 2001/02 a 2003/04 eram o 2º nível e ficam de fora); a Liga Dominicana de Fútbol de 2015 a 2025/26. A 2026/27 (`domrep2027.html`) fica para depois da final.
+
+**Clubes:** nomes e identidades no começo de `coleta/dom-1/clubes_dom.py` (CD/Deportivo/Atlético Pantoja; Barcelona FC = Barcelona Atlético; Escuela Jorge Bauger = Bauger FC; Don Bosco (Moca) = Moca FC; Don Bosco (Jarabacoa) = SDB Jarabacoa = Jarabacoa FC; San Cristóbal FC e Atlético San Cristóbal, Domingo Savio e Atlético Vega Real separados). Homônimos de clubes do banco levam o país: Sporting (República Dominicana), Santos (República Dominicana), San Cristóbal FC (República Dominicana), Atlético San Cristóbal (República Dominicana).
+
+## 3. Conferência
+
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+
+- **Edições em que todas as tabelas fecham com os jogos:** 16.
+- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2007.
+- **Edições sem tabela para conferir** (31): 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1981, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1997, 1998, 1999, 2000/01, 2001/02, 2002/03, 2004/05, 2005, 2006.
+- **Edições com menos jogos que o esperado:** 2007 (81 de 80), 2010 (84 de 79), 2011/12 (30 de 29), 2015 (96 de 95), 2024 (121 de 120).
+
+## 4. Cobertura de cada campo, por década
+
+Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos gols). Década pelo ano de início da edição.
+
+| Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
+| 1980s | 7 | 0 | — | — | — | — | — | — | — | — |
+| 1990s | 9 | 0 | — | — | — | — | — | — | — | — |
+| 2000s | 8 | 206 | 99% | 0% | 93% | 0% | 0% | 0% | 41% | 0.0 |
+| 2010s | 9 | 796 | 100% | 0% | 95% | 0% | 0% | 0% | 6% | 0.0 |
+| 2020s | 6 | 621 | 100% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
+
+Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
+
+## 5. Formato do campeonato ao longo do tempo
+
+**Número de clubes:**
+
+- 1970 a 2004/05: 0 clubes
+- 2005: 13 clubes
+- 2006: 17 clubes
+- 2007: 8 clubes
+- 2009: 7 clubes
+- 2010: 8 clubes
+- 2011/12: 5 clubes
+- 2012/13: 8 clubes
+- 2014: 12 clubes
+- 2015 a 2017: 10 clubes
+- 2018: 12 clubes
+- 2019: 11 clubes
+- 2020: 8 clubes
+- 2021: 10 clubes
+- 2022: 8 clubes
+- 2023: 9 clubes
+- 2024: 8 clubes
+- 2025/26: 10 clubes
+
+**Pontos por vitória:**
+
+- 1970 a 2025/26: 3
+
+**Nome oficial:**
+
+- 1970 a 2000/01: Campeonato Nacional de Fútbol <ano>
+- 2001/02 a 2004/05: Liga Mayor de Fútbol <ano>
+- 2005 a 2006: Campeonato Nacional de Fútbol <ano>
+- 2007 a 2014: Liga Mayor de Fútbol <ano>
+- 2015 a 2025/26: Liga Dominicana de Fútbol <ano>
+
+**Formato** (fases na ordem, do edicoes.csv):
+
+- 1970 a 2004/05: sem jogos (só a tabela final)
+- 2005 a 2006: jogos incompletos; pontos corridos + mata-mata
+- 2007 a 2012/13: pontos corridos
+- 2014: 2 grupos + mata-mata
+- 2015 a 2018: pontos corridos + mata-mata
+- 2019: pontos corridos + mata-mata + pontos corridos + mata-mata
+- 2020: 2 grupos + mata-mata
+- 2021 a 2025/26: pontos corridos + mata-mata
+
+**Fases e grupos de cada edição com mais de uma fase:**
+
+- 2005: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2006: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2014: Primeira fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2015: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2016: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2017: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2018: Primeira fase (liga); Fase final (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2019: Apertura (liga); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, jogo_unico); Clausura (liga); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
+- 2020: Primeira fase (grupos, 2 grupos); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2021: Primeira fase (liga); Fase final (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2022: Primeira fase (liga); Fase final (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2023: Primeira fase (liga); Fase final (liga); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
+- 2024: Primeira fase (liga); Fase final (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2025/26: Primeira fase (liga); Fase final (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+
+**Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
+
+- lista de campeões da RSSSF: 30 edições
+- RSSSF: 18 edições
+
+**Observações das edições:**
+
+- 1970: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1971: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1972: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1973: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1974: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1975: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1976: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1977: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1978: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1981: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1984: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1985: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1986: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1987: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1988: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1989: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1990: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1991: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1992: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1993: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1994: só o campeão e o vice (lista da RSSSF: "Bancredicard bt Baninter", a final sem placar)
+- 1995: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1997: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1998: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 1999: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 2000/01: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada (32ª edição)
+- 2001/02: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 2002/03: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 2004/05: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 2005: jogos incompletos: a página da RSSSF não tem todos os jogos da 1ª fase (faltam jogos da Zona Sur) e as tabelas finais só têm os pontos
+- 2006: jogos incompletos: a página da RSSSF tem só parte dos jogos da 1ª fase (por zona, sem tabelas) e o mata-mata
+
+## 6. Campeões, rebaixados e ajustes de pontos
+
+**Títulos:**
+
+- Moca FC: 13
+- Atlético Pantoja: 6
+- Cibao FC: 5
+- UASD: 4
+- PUCMM: 3
+- Bancredicard: 3
+- España FC: 2
+- Baninter: 2
+- Barcelona Atlético: 2
+- San Cristóbal FC (República Dominicana): 1
+- Santos (República Dominicana): 1
+- Domingo Savio: 1
+- Jarabacoa FC: 1
+- La Vega: 1
+- Atlántico FC: 1
+- Universidad O&M: 1
+- Salcedo FC: 1
+
+**Campeão e vice de cada edição:**
+
+| Edição | Campeão | Vice |
+|---|---|---|
+| 1970 | España FC | — |
+| 1971 | España FC | — |
+| 1972 | PUCMM | — |
+| 1973 | PUCMM | — |
+| 1974 | PUCMM | — |
+| 1975 | Moca FC | — |
+| 1976 | Moca FC | — |
+| 1977 | Moca FC | — |
+| 1978 | Moca FC | — |
+| 1981 | UASD | — |
+| 1984 | Moca FC | — |
+| 1985 | Moca FC | — |
+| 1986 | Moca FC | — |
+| 1987 | Moca FC | — |
+| 1988 | UASD | — |
+| 1989 | UASD | — |
+| 1990 | UASD | — |
+| 1991 | Bancredicard | — |
+| 1992 | Bancredicard | — |
+| 1993 | San Cristóbal FC (República Dominicana) | — |
+| 1994 | Bancredicard | Baninter |
+| 1995 | Moca FC | — |
+| 1997 | Santos (República Dominicana) | — |
+| 1998 | Domingo Savio | — |
+| 1999 | Moca FC | — |
+| 2000/01 | Atlético Pantoja | — |
+| 2001/02 | Baninter | — |
+| 2002/03 | Baninter | — |
+| 2004/05 | Atlético Pantoja | — |
+| 2005 | Jarabacoa FC | Bayaguana |
+| 2006 | La Vega | San Cristóbal FC (República Dominicana) |
+| 2007 | Barcelona Atlético | Atlético Pantoja |
+| 2009 | Atlético Pantoja | San Cristóbal FC (República Dominicana) |
+| 2010 | Moca FC | Domingo Savio |
+| 2011/12 | Atlético Pantoja | Bauger FC |
+| 2012/13 | Moca FC | Jarabacoa FC |
+| 2014 | Moca FC | Jarabacoa FC |
+| 2015 | Atlético Pantoja | Atlántico FC |
+| 2016 | Barcelona Atlético | Cibao FC |
+| 2017 | Atlántico FC | Atlético Pantoja |
+| 2018 | Cibao FC | Atlético San Francisco |
+| 2019 | Atlético Pantoja | Cibao FC |
+| 2020 | Universidad O&M | Delfines del Este |
+| 2021 | Cibao FC | Atlético Vega Real |
+| 2022 | Cibao FC | Atlético Pantoja |
+| 2023 | Cibao FC | Moca FC |
+| 2024 | Cibao FC | Universidad O&M |
+| 2025/26 | Salcedo FC | Cibao FC |
+
+**Rebaixados marcados na classificação:** 0 em 0 edições (só onde a tabela publicada marca a queda).
+
+**Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
+
+- nenhum
+
+## 7. Correções e decisões (com o motivo)
+
+Registradas em `coleta/dom-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 1)
+
+- **domrep07a · 106:** «Carlos Minaya 80: Francisco» → «Carlos Minaya 80; Francisco»: dois-pontos no lugar do ponto e vírgula
+
+### Tabelas da página que não são da edição (`TABELAS_FORA`, 2)
+
+- **2005 · domrep06:44:** tabela da Zona Norte depois da 2ª rodada
+- **2005 · domrep06:53:** tabela da Zona Sur depois da 2ª rodada
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 12)
+
+- **1994:** campeão e vice pela lista da RSSSF ("Bancredicard bt Baninter": a final, sem placar)
+- **2005:** Campeonato Nacional (XXXVI Torneo Nacional): sem Liga Mayor em 2005, a competição mais alta do ano (nota da lista da RSSSF); 1ª fase por zonas (Norte e Sur), quartas, semifinais, 3º lugar e final
+- **2005:** a página não tem todos os jogos da Zona Sur ("Sporting and Bayaguana apparently have various matches in hand") e as tabelas finais só têm os pontos: as tabelas depois da 2ª rodada ficam fora da conferência
+- **2005:** semifinais Jarabacoa bt Sporting e Bayaguana bt La Romana: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
+- **2006:** Campeonato Nacional (XXXVII Torneo Nacional): sem Liga Mayor em 2006, a competição mais alta do ano; a página tem só três rodadas e algumas datas da 1ª fase (por zona, sem tabelas) e o mata-mata; a classificação é o campeão (La Vega) e o vice da final (San Cristóbal)
+- **2006:** "Under-17" (Zona Este) é a seleção sub-17 da República Dominicana
+- **2007:** Moca x Jarabacoa "drw" (empate sem placar): fica de fora (os empates sem placar não entram), e a tabela publicada, que conta o jogo, diverge do Moca FC e do Jarabacoa FC em um empate
+- **2007:** Casa España bt Dep. Pantoja e Barcelona bt Jarabacoa: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
+- **2007:** campeão Barcelona FC, vice Deportivo Pantoja ("Runners-Up" da página e a tabela)
+- **2010:** "remaining matches not played due to irrelevance": os jogos que faltavam não foram jogados (n/p)
+- **2019:** Apertura e Clausura são fases da edição; a Gran Final entre os campeões dos dois (Atlético Pantoja x Cibao FC) decide o título; a Tabla Anual fica fora do trecho
+- **2025/26:** Atlético San Cristóbal excluído pela FIFA (manipulação de resultados) no meio da temporada: os jogos que faltavam foram dados aos adversários (3-0)
+
+### Identidade dos clubes
+
+Regras em `coleta/dom-1/clubes_dom.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+
+```
+Identidade dos clubes da 1ª divisão da República Dominicana: cada grafia -> nome de exibição único no mundo.
+
+Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 16/12/2026 com a lista de campeões da RSSSF
+(tablesd/domrepchamp.html, em data/coleta/dom-1/rsssf/), as notas das páginas de temporada e a Wikipédia (en):
+- o mesmo clube com outro nome:
+  - CD Pantoja = Deportivo Pantoja = Atlético Pantoja (a RSSSF conta os títulos juntos: "[includes CD Pantoja]");
+  - Barcelona FC = Atlético Barcelona = Barcelona Atlético (a RSSSF: "[includes Barcelona FC]");
+  - Escuela de Jorge Bauger = Bauger FC ("Escuela Jorge Bauger were renamed Bauger FC", domrep2010);
+  - Don Bosco (Moca) = FC Don Bosco (Moca) = Moca FC: a RSSSF diz que o Moca "reportedly won the national championship on
+    13 occasions (as of March 2015)", que são os 9 do Moca FC (1975-1995) mais os 4 do Don Bosco (1999, 2010, 2012/13, 2014);
+    a Wikipédia (en, "Moca FC") dá o Estadio Don Bosco Moca como a casa do Moca FC de 1971 a 2014. Nos jogos de 2007 a 2014
+    a página escreve "Moca";
+  - Don Bosco (Jarabacoa) = SDB Jarabacoa ("Don Bosco (Jarabacoa) were renamed SDB Jarabacoa", domrep2010) = Jarabacoa
+    (2005, 2007) = Jarabacoa FC (2018 em diante): a Wikipédia (en) tem um artigo só, "Don Bosco Jarabacoa FC" (1986);
+  - La Romana (Romana FC) = Delfines del Este ("Romana FC were renamed Delfines del Este", domrep2015);
+  - Universidad O&M = Universidad Organización y Métodos = Universidad Dominicana O & M; ISA = Universitario del ISA
+    (Instituto Superior de Agricultura); Villa Tapia = Los 30 de Villa Tapia; SPM = San Pedro de Macorís; San Juan = San
+    Juan de la Maguana; Casa España = Casa de España; Moca B = Moca FC B; "La Vega" nos jogos da Liga Mayor de 2014 =
+    Domingo Savio (La Vega) da tabela;
+- clubes diferentes (sem fonte de continuidade): San Cristóbal FC (até 2014) e Atlético San Cristóbal (criado em 2014/15,
+  Wikipédia en); Domingo Savio (La Vega) e Atlético Vega Real (2014); Puerto Plata e Atlántico FC (2015); Bayaguana e Inter RD (Bayaguana, 2018); Salcedo (2005-2006) e Salcedo FC (2025/26); Baninter
+  (Jarabacoa, campeão de 1994 a 2002/03) e Jarabacoa FC; FC Santos (San Cristóbal, 1997) e San Cristóbal FC;
+- nos Campeonatos Nacionais de 2005 e 2006 jogam equipes das províncias e das universidades ("La Vega", "Santiago", "Azua",
+  "UCN"), e em 2006 a seleção sub-17 ("Under-17"): ficam com o nome da página;
+- homônimo de clube do banco leva o país: Sporting (República Dominicana), Santos (República Dominicana), San Cristóbal FC
+  (República Dominicana) e Atlético San Cristóbal (República Dominicana) (os dois nomes são de clubes da Venezuela).
+
+REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
+```
+
+## 8. O que não deu para coletar
+
+- **Edições sem jogos (29) e com parte dos jogos (2):** de 1970 a 2000/01, 2001/02, 2002/03 e 2004/05 só o campeão (a RSSSF não tem páginas; 1994 com o vice); 2006, parte da 1ª fase e o mata-mata.
+- **Edições sem jogos** (29): 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1981, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1997, 1998, 1999, 2000/01, 2001/02, 2002/03, 2004/05.
+- **Décadas com menos da metade dos gols com autor:** 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2000s, 2010s, 2020s.
+- Árbitro e estatísticas de jogo: nenhuma fonte em lote.
+
+## 9. Pendências e próximos passos
+
+- 29 edições só com o campeão (o Campeonato Nacional de 1970 a 2000/01 e a Liga Mayor de 2001/02, 2002/03 e 2004/05): a RSSSF não tem páginas; os anos "not known" (1979-80, 1982-83) e o "no competition" de 1996 não têm edição. Fonte que resolveria: Listín Diario / Hoy da época ou a Fedofútbol.
+- 2005 e 2006 (Campeonato Nacional, o mais alto nos anos sem Liga Mayor): parte dos jogos da 1ª fase e o mata-mata.
+- Identidades pelas notas da RSSSF: Don Bosco (Moca) = Moca FC (os 13 títulos da nota de 2015); Don Bosco (Jarabacoa) = SDB Jarabacoa = Jarabacoa FC; Romana FC = Delfines del Este; Escuela Jorge Bauger = Bauger FC. Separados sem fonte de continuidade: San Cristóbal FC e Atlético San Cristóbal, Domingo Savio e Atlético Vega Real, Puerto Plata e Atlántico FC, Baninter e Jarabacoa FC.
+- A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-dom-1/).
+- A 2026/27 (domrep2027.html) entra depois da final.
+
+## 10. Arquivos e comandos
+
+Código em `coleta/dom-1/`:
+
+| Arquivo | O que faz |
+|---|---|
+| `autores.py` | Autores dos gols como a RSSSF escreve -> lista de gols por lado (copiado de coleta/jam-1/autores.py em 15/12/2026, com |
+| `baixar_rsssf.py` | Baixa as páginas da RSSSF da 1ª divisão da Nicarágua para data/coleta/dom-1/rsssf/: a lista de campeões |
+| `clubes_dom.py` | Identidade dos clubes da 1ª divisão da República Dominicana: cada grafia -> nome de exibição único no mundo. |
+| `conferir.py` | Conferência de cada edição: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
+| `edicoes.py` | Edições da 1ª divisão da República Dominicana (dom-1), uma por título, como na lista de campeões da RSSSF |
+| `explicacoes.py` | Correções e explicações da coleta da 1ª divisão da República Dominicana, edição a edição (entram no relatório). |
+| `faltam.py` | Ajuda da conferência: na fase de pontos corridos de uma edição, os confrontos (mandante x visitante) que aparecem um número de |
+| `importar.py` | Junta as fontes da 1ª divisão da República Dominicana e grava o pacote em data/coleta/dom-1/pacote/ e o relatório em |
+| `ler_rsssf.py` | Lê os jogos de cada edição da 1ª divisão da República Dominicana nas páginas da RSSSF (data/coleta/dom-1/rsssf/) com o leitor comum |
+| `outras_fontes.py` | Casa os jogos da RSSSF com outras fontes (copiado de coleta/hon-1/). Na República Dominicana não há 2ª fonte dos jogos: a ESPN não |
+| `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
+
+- Fontes baixadas: `data/coleta/dom-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-dom-1/`.
+- Pacote: `data/coleta/dom-1/pacote/`; relatório: `docs/coleta/dom-1.md`.
+- Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
+
+```
+python coleta/dom-1/baixar_rsssf.py
+python coleta/dom-1/importar.py
+python coleta/dom-1/conferir.py [-v temporada]   # divergências
+python coleta/comum-concacaf/testar_carga.py dom-1 <scratchpad>
+python coleta/comum-concacaf/documentar.py
+```
+

@@ -1029,3 +1029,43 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    (clubes que jogaram fora da classificação), 1995/96 (o único jogo com data é da 1ª fase) e 2011/12 e 2013/14 (a lista
    não dá vice: vale a tabela acumulada ou a calculada, e não o finalista do Clausura).
 8. **Próxima competição:** República Dominicana (`dom-1`), com o escopo antes.
+
+## Recado de fim de coleta — dom-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Dominicano (`dom-1`), 48 edições, uma por título da lista de campeões da RSSSF
+   (`domrepchamp.html`): o Campeonato Nacional de 1970 a 2000/01 e de 2005 e 2006, a Liga Mayor de 2001/02 a 2014 e a Liga
+   Dominicana de Fútbol de 2015 a 2025/26. 1.623 jogos, 45 clubes, 4.405 gols (397 com autor), sem cartões. Fonte: RSSSF (a
+   ESPN não cobre a liga; o ogol só para os escudos, em `data/cache/ogol-dom-1/`). Campeão batendo com a lista em todas as
+   edições (Moca FC 13 títulos, como a nota da RSSSF; Atlético Pantoja 6; Cibao FC 5); tabelas conferidas com os jogos, só
+   2007 diverge (um empate sem placar, explicado).
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Dominicano (dom-1), 48 edições`).
+3. **Teste de carga:** `dom-1: 48 edições, 1623 jogos, 45 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/dom-1/pacote/`;
+   - **país novo: República Dominicana (`DOM`)**, em `paises.csv`; **baixar a bandeira** (não há bandeira da República
+     Dominicana em `painel/bandeiras/`);
+   - escudos: 14 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 29 edições sem jogos (só o campeão; 1994 com o vice) e 2 com parte dos jogos (2005 e 2006);
+   - vitórias sem placar ("bt" na página): `resultado_especial` = `wo` sem gols, como no `sur-1` e na `nca-1`.
+   - junto vai um conserto na `nca-1`: a fonte da classificação das edições sem jogos dizia "lista de campeões da Wikipédia
+     em inglês" (veio do `hon-1`); agora diz "lista de campeões da RSSSF (nicachamp.html)". Só a coluna `fonte` mudou.
+5. **Decisões** (16/12, opção A do escopo, escolhida pelo Guilherme): o Nacional até 2000/01 e de 2005 e 2006 (o mais alto
+   nos anos sem Liga Mayor; os de 2001/02 a 2003/04 eram o 2º nível e ficam de fora); 2019 com Apertura e Clausura como fases
+   (decide a Gran Final). Identidades: Don Bosco (Moca) = Moca FC (a nota da RSSSF dá 13 títulos ao Moca até 2015: 9 do Moca
+   FC e 4 do Don Bosco); Don Bosco (Jarabacoa) = SDB Jarabacoa = Jarabacoa FC (o ogol o chama de "Don Bosco" desde 2023);
+   Romana FC = Delfines del Este ("Romana FC were renamed Delfines del Este"); CD/Deportivo/Atlético Pantoja e Barcelona
+   FC/Barcelona Atlético (a RSSSF conta juntos); Escuela Jorge Bauger = Bauger FC. Separados sem fonte de continuidade: San
+   Cristóbal FC e Atlético San Cristóbal, Domingo Savio e Atlético Vega Real, Puerto Plata e Atlántico FC, Baninter e
+   Jarabacoa FC. Homônimos com o país: Sporting, Santos, San Cristóbal FC e Atlético San Cristóbal (nomes de clubes da
+   Venezuela).
+6. **O que não deu para coletar:** jogos e tabelas de 1970 a 2004/05 (só o campeão); a 1ª fase completa de 2005 e 2006;
+   artilheiros; hora, estádio e cartões; autores só onde a página traz (397 gols). Fonte que resolveria: Listín Diario / Hoy
+   da época ou a Fedofútbol.
+7. **Onde a revisão deve olhar primeiro:** as identidades Moca FC = Don Bosco (Moca) e Jarabacoa FC = Don Bosco (Jarabacoa)
+   (a Wikipédia e o ogol não deixam claro), 2005 e 2006 (Nacional por províncias, com a seleção sub-17 em 2006), 2007 (empate
+   sem placar fora dos jogos). Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 40
+   achados, todos esperados (29 edições só com o campeão; 2005, 2006 e 2023 com o 3º lugar no mesmo dia da final ou depois
+   dela; clubes de 2005 e 2006 fora da classificação de campeão e vice); nenhum clube com dois jogos no mesmo dia.
+8. **Próxima competição:** Guiana (`guy-1`), com o escopo antes.

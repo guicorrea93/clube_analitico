@@ -1,0 +1,16 @@
+{
+ "slug": "dom-1",
+ "nome": "Campeonato Dominicano",
+ "nome_curto": "Dominicano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "DOM",
+ "pais_nome": "República Dominicana",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Dominicano",
+ "menu_painel": "República Dominicana · 1ª divisão",
+ "do_painel": "do Campeonato Dominicano",
+ "o_painel": "o Campeonato Dominicano",
+ "observacao": "1ª divisão da República Dominicana de 1970 a 2025/26, uma edição por título, como a lista de campeões da RSSSF: o Campeonato Nacional de 1970 a 2000/01 (só o campeão; anos sem campeão conhecido sem edição), a Liga Mayor de 2001/02 a 2014 (e o Campeonato Nacional em 2005 e 2006, sem Liga Mayor) e a Liga Dominicana de Fútbol de 2015 a 2025/26."
+}

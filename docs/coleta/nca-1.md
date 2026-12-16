@@ -14,60 +14,60 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
-| 1933 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Alas | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1934 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Club Atlético de Managua | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1939 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Lido | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1940 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1941 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1942 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1943 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1944 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1945 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1946 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Ferrocarril de Managua | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1947 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colegio C-A | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1948 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Ferrocarril de Managua | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1949 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1950 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Aduana | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1951 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Aduana | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1953 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1954 | 0 | 0 (0) | 0 | 0 | 0 / 0 | La Salle (Nicarágua) | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1955 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Aduana | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1956 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1958 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Club Atlético de Managua | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1959 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1960 | 0 | 0 (0) | 0 | 0 | 0 / 0 | La Nica | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1961 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santa Cecilia | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1965 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santa Cecilia | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1966 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Flor de Caña | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1967 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Flor de Caña | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1968 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UCA (Nicarágua) | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1969 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1970 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1971 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santa Cecilia | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1972 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santa Cecilia | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1973 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santa Cecilia | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1974 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1975 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UCA (Nicarágua) | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1976 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UCA (Nicarágua) | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1977 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UCA (Nicarágua) | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1980 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Búfalos | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1981 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1982 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1983 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1984 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Deportivo Masaya | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1985 | 2 | 1 (1) | 3 | 0 | 0 / 0 | América de Managua | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1986 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Deportivo Masaya | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1987 | 2 | 1 (1) | 4 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1988 | 3 | 2 (2) | 7 | 0 | 0 / 0 | América de Managua | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1989 | 3 | 2 (2) | 13 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1990 | 4 | 3 (3) | 8 | 0 | 0 / 0 | América de Managua | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1991 | 3 | 2 (2) | 5 | 0 | 0 / 0 | Real Estelí | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1992 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1993 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Juventus de Managua | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1994 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Juventus de Managua | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1994/95 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1995/96 | 4 | 4 (4) | 7 | 0 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1996/97 | 4 | 5 (5) | 15 | 3 | 0 / 0 | Diriangén | lista de campeões da Wikipédia em inglês (campeão e vice) |
+| 1933 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Alas | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1934 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Club Atlético de Managua | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1939 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Lido | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1940 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1941 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1942 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1943 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1944 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1945 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1946 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Ferrocarril de Managua | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1947 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colegio C-A | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1948 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Ferrocarril de Managua | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1949 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1950 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Aduana | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1951 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Aduana | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1953 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1954 | 0 | 0 (0) | 0 | 0 | 0 / 0 | La Salle (Nicarágua) | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1955 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Aduana | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1956 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1958 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Club Atlético de Managua | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1959 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1960 | 0 | 0 (0) | 0 | 0 | 0 / 0 | La Nica | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1961 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santa Cecilia | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1965 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santa Cecilia | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1966 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Flor de Caña | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1967 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Flor de Caña | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1968 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UCA (Nicarágua) | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1969 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1970 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1971 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santa Cecilia | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1972 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santa Cecilia | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1973 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santa Cecilia | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1974 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1975 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UCA (Nicarágua) | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1976 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UCA (Nicarágua) | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1977 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UCA (Nicarágua) | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1980 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Búfalos | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1981 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1982 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1983 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1984 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Deportivo Masaya | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1985 | 2 | 1 (1) | 3 | 0 | 0 / 0 | América de Managua | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1986 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Deportivo Masaya | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1987 | 2 | 1 (1) | 4 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1988 | 3 | 2 (2) | 7 | 0 | 0 / 0 | América de Managua | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1989 | 3 | 2 (2) | 13 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1990 | 4 | 3 (3) | 8 | 0 | 0 / 0 | América de Managua | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1991 | 3 | 2 (2) | 5 | 0 | 0 / 0 | Real Estelí | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1992 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1993 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Juventus de Managua | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1994 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Juventus de Managua | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1994/95 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1995/96 | 4 | 4 (4) | 7 | 0 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
+| 1996/97 | 4 | 5 (5) | 15 | 3 | 0 / 0 | Diriangén | lista de campeões da RSSSF (nicachamp.html; campeão e vice) |
 | 1997/98 | 10 | 55 (55) | 179 | 0 | 0 / 0 | Walter Ferretti | RSSSF (nica98) |
 | 1998/99 | 10 | 139 (139) | 443 | 0 | 0 / 0 | Real Estelí | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1999/00 | 8 | 124 (124) | 411 | 18 | 1 / 0 | Diriangén | RSSSF (nica00 + jogos da fase final) |
