@@ -6,20 +6,21 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Argentino | 197 (1891–2026 Apertura) | 1 | 43691 | 37014 | 41343 | 173 | 143 / 50 | sim | ae42712e | 2 | [arg-1](arg-1.md) |
-| Campeonato Uruguaio | 126 (1900–2025) | 45 | 12456 | 19085 | 9481 | 84 | 59 / 22 | sim | ae42712e | 1 | [uru-1](uru-1.md) |
-| Campeonato Chileno | 109 (1933–2025) | 0 | 22586 | 21336 | 26756 | 53 | 76 / 32 | sim | ae42712e | 9 | [chi-1](chi-1.md) |
-| Campeonato Colombiano | 101 (1948–2025 Finalización) | 6 | 23528 | 22905 | 40533 | 42 | 51 / 41 | sim | ae42712e | 7 | [col-1](col-1.md) |
-| Campeonato Paraguaio | 134 (1906–2026 Apertura) | 76 | 7823 | 15853 | 14271 | 49 | 45 / 5 | sim | 558f0bc7 | 2 | [par-1](par-1.md) |
-| Campeonato Peruano | 109 (1912–2025) | 18 | 17314 | 23573 | 21067 | 167 | 52 / 38 | sim | 558f0bc7 | 3 | [per-1](per-1.md) |
-| Campeonato Equatoriano | 68 (1957–2025) | 0 | 14175 | 9900 | 15883 | 63 | 47 / 21 | sim | ae42712e | 3 | [ecu-1](ecu-1.md) |
-| Campeonato Boliviano | 94 (1950–2025) | 22 | 8563 | 21225 | 5255 | 77 | 42 / 10 | sim | 558f0bc7 | 5 | [bol-1](bol-1.md) |
-| Campeonato Venezuelano | 106 (1921–2025) | 25 | 13580 | 6815 | 6748 | 108 | 48 / 23 | sim | 558f0bc7 | 7 | [ven-1](ven-1.md) |
-| Segunda Divisão Argentina | 142 (1899–2025) | 28 | 38497 | 24354 | 42381 | 205 | 41 / 65 | sim | ae42712e | 4 | [arg-2](arg-2.md) |
-| Segunda Divisão Colombiana | 40 (1991–2026-II) | 2 | 8552 | 614 | 0 | 91 | 20 / 17 | sim | ea329d18 | 2 | [col-2](col-2.md) |
-| Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | sim | ae42712e | 1 | [uru-2](uru-2.md) |
-| Segunda Divisão Equatoriana | 76 (1967 Costa–2026) | 44 | 5403 | 0 | 0 | 88 | 14 / 14 | sim | ae42712e | 3 | [ecu-2](ecu-2.md) |
-| Segunda Divisão Paraguaia | 108 (1910–2026) | 79 | 4879 | 1530 | 0 | 78 | 9 / 15 | sim | 558f0bc7 | 21 | [par-2](par-2.md) |
+| Campeonato Argentino | 197 (1891–2026 Apertura) | 1 | 43691 | 37014 | 41343 | 173 | 143 / 50 | sim | 8c2778dd | 1 | [arg-1](arg-1.md) |
+| Campeonato Uruguaio | 126 (1900–2025) | 45 | 12456 | 19085 | 9481 | 84 | 59 / 22 | sim | ae42712e | 0 | [uru-1](uru-1.md) |
+| Campeonato Chileno | 109 (1933–2025) | 0 | 22586 | 21336 | 26756 | 53 | 76 / 32 | sim | 8c2778dd | 3 | [chi-1](chi-1.md) |
+| Campeonato Colombiano | 101 (1948–2025 Finalización) | 6 | 23528 | 22905 | 40533 | 42 | 51 / 41 | sim | 8c2778dd | 6 | [col-1](col-1.md) |
+| Campeonato Paraguaio | 134 (1906–2026 Apertura) | 76 | 7823 | 15853 | 14271 | 49 | 45 / 5 | sim | 558f0bc7 | 0 | [par-1](par-1.md) |
+| Campeonato Peruano | 109 (1912–2025) | 18 | 17314 | 23573 | 21067 | 167 | 52 / 38 | sim | 8c2778dd | 2 | [per-1](per-1.md) |
+| Campeonato Equatoriano | 68 (1957–2025) | 0 | 14175 | 9900 | 15883 | 63 | 47 / 21 | sim | ae42712e | 2 | [ecu-1](ecu-1.md) |
+| Campeonato Boliviano | 94 (1950–2025) | 22 | 8563 | 21225 | 5255 | 77 | 42 / 10 | sim | 8c2778dd | 2 | [bol-1](bol-1.md) |
+| Campeonato Venezuelano | 106 (1921–2025) | 25 | 13580 | 6815 | 6748 | 108 | 48 / 23 | sim | 558f0bc7 | 1 | [ven-1](ven-1.md) |
+| Segunda Divisão Argentina | 142 (1899–2025) | 28 | 38497 | 24354 | 42381 | 205 | 41 / 65 | sim | ae42712e | 2 | [arg-2](arg-2.md) |
+| Segunda Divisão Colombiana | 40 (1991–2026-II) | 2 | 8552 | 614 | 0 | 91 | 20 / 17 | sim | 8c2778dd | 1 | [col-2](col-2.md) |
+| Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | sim | ae42712e | 0 | [uru-2](uru-2.md) |
+| Segunda Divisão Equatoriana | 76 (1967 Costa–2026) | 44 | 5403 | 0 | 0 | 88 | 14 / 14 | sim | 8c2778dd | 2 | [ecu-2](ecu-2.md) |
+| Segunda Divisão Paraguaia | 108 (1910–2026) | 79 | 4879 | 1530 | 0 | 78 | 9 / 15 | sim | 558f0bc7 | 3 | [par-2](par-2.md) |
+| Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4259 | 2670 | 0 | 147 | 16 / 9 | não | — | 0 | [ven-2](ven-2.md) |
 
 ## Pendências de todas as competições
 
@@ -83,6 +84,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **par-2:** Divergências entre a lista da RSSSF e a página histórica dela (parahist) em 1913, 1920, 1929-1932: ficam as listas.
 - **par-2:** Marte Atlético (campeão de 1915 e 1916): cidade corrigida para Luque na par-1 em 10/12 (Wikipédia e RSSSF).
 - **par-2:** Sem autores dos gols de 2011 em diante (a Wikipédia não traz nas tabelas de resultados); a ESPN não tem a Intermedia; o ogol não tem a 2ª divisão paraguaia.
+- **ven-2:** Coletada em 16/12/2026 (fase 3 do plano único, 2ª divisão da Venezuela; escopo A: o 2º nível de cada época, 1944-2026). Ainda não está no banco.
+- **ven-2:** Sem jogos: 1944-1998/99 (só o campeão e o vice; 1991/92 a 1993/94 com as tabelas). Jogos parciais: 2010/11 (Clausura pela Wikipédia, com jogos sem placar), 2015, 2016, 2018, 2019, 2024 e 2025 (a fase regular só com tabelas). Fonte que resolveria: jornais da época (Meridiano, El Nacional) e a FVF.
+- **ven-2:** Terceira fonte pedida: como foi decidido o título de 2026 (1-1 no agregado da final, sem pênaltis na Wikipédia); o campeão de 1962 (só a Wikipédia); o vice de 1980 (RSSSF Unión Deportiva Valera, Wikipédia Unión Deportiva Lara).
+- **ven-2:** Artilheiros só de 2002/03 a 2016 (ficha da Wikipédia); de 2017 em diante a ficha não traz.
+- **ven-2:** Sem autores dos gols de 2008/09 em diante (a RSSSF e a Wikipédia não trazem); a ESPN e o ogol não têm a 2ª divisão.
 
 ## Próximas competições
 

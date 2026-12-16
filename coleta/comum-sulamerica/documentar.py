@@ -26,9 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
-        "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2"}
+        "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2",
+        "ven-2": "ven2"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -203,6 +204,16 @@ PENDENCIAS: dict[str, list[str]] = {
         "Marte Atlético (campeão de 1915 e 1916): cidade corrigida para Luque na par-1 em 10/12 (Wikipédia e RSSSF).",
         "Sem autores dos gols de 2011 em diante (a Wikipédia não traz nas tabelas de resultados); a ESPN não tem a Intermedia; "
         "o ogol não tem a 2ª divisão paraguaia.",
+    ],    "ven-2": [
+        "Coletada em 16/12/2026 (fase 3 do plano único, 2ª divisão da Venezuela; escopo A: o 2º nível de cada época, 1944-2026). "
+        "Ainda não está no banco.",
+        "Sem jogos: 1944-1998/99 (só o campeão e o vice; 1991/92 a 1993/94 com as tabelas). Jogos parciais: 2010/11 (Clausura "
+        "pela Wikipédia, com jogos sem placar), 2015, 2016, 2018, 2019, 2024 e 2025 (a fase regular só com tabelas). Fonte que "
+        "resolveria: jornais da época (Meridiano, El Nacional) e a FVF.",
+        "Terceira fonte pedida: como foi decidido o título de 2026 (1-1 no agregado da final, sem pênaltis na Wikipédia); o "
+        "campeão de 1962 (só a Wikipédia); o vice de 1980 (RSSSF Unión Deportiva Valera, Wikipédia Unión Deportiva Lara).",
+        "Artilheiros só de 2002/03 a 2016 (ficha da Wikipédia); de 2017 em diante a ficha não traz.",
+        "Sem autores dos gols de 2008/09 em diante (a RSSSF e a Wikipédia não trazem); a ESPN e o ogol não têm a 2ª divisão.",
     ],
 }
 

@@ -44,6 +44,27 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     # 2ª divisão (venez07, venez09-2012) com UCV La Victoria, La Victoria e Los Cachimbos. Cidade não confirmada
     "UCV Aragua": ("", "Aragua"), "UA Aragua": ("", "Aragua"),
 }
+# 16/12/2026 (coleta da ven-2): cidades pelas tabelas de clubes das páginas da 2ª divisão na Wikipédia em espanhol
+# (2009/10-2026) e pelas tabelas da RSSSF ("[Aragua de Maturín]", "[Mene Grande]"). O Real Bolívar é de Lagunillas (Zulia: o
+# "COL" do nome é a Costa Oriental del Lago) e o UA Piar, de Aragua de Maturín (Monagas): as regiões de antes estavam erradas.
+# Academia Rey virou Barquisimeto SC em 2025 (mesma cidade: um clube, com o nome atual, D-29 a); o TFC Maracaibo é o Titanes
+# FC, que saiu de Guanare para Maracaibo em 2021 (um artigo só na Wikipédia; a RSSSF dá "Titanes FC Maracibo" em 2021)
+CLUBES_COPA.update({
+    "América FC (Venezuela)": ("Barcelona", "Anzoátegui"),
+    "Atlético La Cruz": ("Maturín", "Monagas"), "Atlético Miranda": ("Los Teques", "Miranda"),
+    "Atlético Nacional (Venezuela)": ("Puerto La Cruz", "Anzoátegui"), "Atlético PDVSA Gas": ("Puerto La Cruz", "Anzoátegui"),
+    "Baralt FC": ("Mene Grande", "Zulia"), "Bolívar SC": ("Ciudad Bolívar", "Bolívar"),
+    "Ciudad Vinotinto": ("Lechería", "Anzoátegui"), "Deportivo Metropolitano": ("Los Teques", "Miranda"),
+    "Deportivo Miranda": ("Caracas", "Miranda"), "Dynamo Puerto": ("Puerto La Cruz", "Anzoátegui"),
+    "Estudiantes de Caroní": ("San Félix", "Bolívar"), "Fundación AIFI": ("Ciudad Guayana", "Bolívar"),
+    "Fundación Cesarger": ("Cumaná", "Sucre"), "Margarita FC": ("Pampatar", "Nueva Esparta"), "Minasoro": ("El Callao", "Bolívar"),
+    "Petroleros de Anzoátegui": ("Puerto La Cruz", "Anzoátegui"), "Real Anzoátegui": ("Puerto La Cruz", "Anzoátegui"),
+    "Real Bolívar": ("Lagunillas", "Zulia"), "SC Guaraní (Venezuela)": ("Valencia", "Carabobo"),
+    "Unión Atlético Piar": ("Aragua de Maturín", "Monagas"), "Unión Atlético Trujillo": ("Valera", "Trujillo"),
+    "Héroes de Falcón": ("Coro", "Falcón"), "Yaracuy FC": ("San Felipe", "Yaracuy"),
+    "Barquisimeto SC": ("Barquisimeto", "Lara"),
+})
+del CLUBES_COPA["Academia Rey"], CLUBES_COPA["TFC Maracaibo"]
 _T = 9999
 # (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano); casa o nome inteiro
 REGRAS_COPA: list[tuple[str, str, int, int]] = [
@@ -83,7 +104,7 @@ REGRAS_COPA: list[tuple[str, str, int, int]] = [
     (r"policia de lara( fc)?", "Policía de Lara", 0, _T), (r"potros de barinas", "Potros de Barinas", 0, _T),
     (r"redi colon", "REDI Colón", 0, _T), (r"real anzoategui", "Real Anzoátegui", 0, _T), (r"real bolivar( fc)?", "Real Bolívar", 0, _T),
     (r"real frontera", "Real Frontera", 0, _T), (r"santa barbara fc", "Santa Bárbara FC", 0, _T),
-    (r"(club |sc |ec )?guarani( sc)?", "SC Guaraní (Venezuela)", 2000, _T), (r"tfc maracaibo", "TFC Maracaibo", 0, _T),
+    (r"(club |sc |ec )?guarani( sc)?", "SC Guaraní (Venezuela)", 2000, _T), (r"tfc maracaibo", "Titanes FC", 0, _T),
     (r"talentos del sur", "Talentos del Sur", 0, _T), (r"titanes", "Titanes FC", 0, _T), (r"ucla fc", "UCLA FC", 0, _T),
     (r"unefa fc", "UNEFA FC", 0, _T), (r"universitario fc", "Universitario FC (Venezuela)", 0, _T),
     (r"(ua|union atletico) falcon", "Unión Atlético Falcón", 0, _T), (r"ua lagunillas", "Unión Atlético Lagunillas", 0, _T),
@@ -91,7 +112,7 @@ REGRAS_COPA: list[tuple[str, str, int, int]] = [
     (r"(ua|union atletico) trujillo", "Unión Atlético Trujillo", 0, _T), (r"union liga municipal", "Unión Liga Municipal", 0, _T),
     (r"yaracuy", "Yaracuy FC", 0, _T),
     # fase de grupos de 2024 (Wikipédia em espanhol, nomes curtos)
-    (r"academia rey( fc)?", "Academia Rey", 0, _T), (r"deportivo miranda( fc)?", "Deportivo Miranda", 0, _T),
+    (r"academia rey( fc)?|barquisimeto( sc| sport club)", "Barquisimeto SC", 0, _T), (r"deportivo miranda( fc)?", "Deportivo Miranda", 0, _T),
     (r"heroes de falcon( fc)?", "Héroes de Falcón", 0, _T), (r"aifi", "Fundación AIFI", 0, _T),
     (r"bolivar", "Bolívar SC", 2024, _T), (r"anzoategui", "Anzoátegui FC", 2020, _T),
     # a RSSSF chama de "Deportivo Anzoátegui" o Anzoátegui FC (2021) no mata-mata de 2024 (a Wikipédia liga ao de 2021)

@@ -547,11 +547,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Abertos fechados em 24/11: PY-008 (1996-2007: fases do Apertura e do Clausura com o nome do torneio, 'Final do Apertura'; 1981: 1º turno, triangular de desempate e final do ano), PY-012 (rebaixados pelas notas das páginas da RSSSF, explicacoes.REBAIXADOS: 55 marcas novas), PY-018 (artilheiros de 2011 em diante pela Wikipédia em espanhol, goleadores_es.py), PY-019 (números da paratops mantidos, divergências explicadas) e PY-031 (textos da ficha).
 - Rebaixados sem fonte: 2008 (a página não traz a tabela de promedios) e os anos antes de 1981.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/par-1.md`):
-
-- RC5-025 (alta) B classificação (tabela de uma fase só) — 1998; 1999; 2000; 2001; 2002; 2003; 2004; 2005; 2006; 2007: RSSSF para98 linha 415 'Aggregate Table' (22 J); D-02 (22/11): números = soma de todos os jogos; campeão, vice, última fase de liga, fase alcançada | SUGESTÃO: classificação pela D-02 (soma de todos os jogos de 1996-2007
-- RC5-027 (baixa) F estádio/cidade — 2017 Clausura: os outros 622 jogos no mesmo estádio têm 'Estadio Defensores del Chaco' (Asunción); o nome com '(Tarija)' veio da fonte de estádio | SUGESTÃO: 'Estadio Defensores del Chaco', cidade Asunción; fonte: data/coleta/par-1/pac
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/par-1/`:

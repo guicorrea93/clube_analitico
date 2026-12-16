@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 43691 (43001 com placar); **gols:** 121786; **gols com autor:** 37014 (30%); **cartões:** 41343.
 - **Clubes:** 173; **artilheiros:** 194 edições com artilheiro (233 linhas, com empates).
 - **Classificação final:** 197 edições; **tabelas publicadas guardadas para conferência:** 4453 linhas.
-- **No banco:** sim; **último commit do pacote:** ae42712e.
+- **No banco:** sim; **último commit do pacote:** 8c2778dd.
 - **Observação da competição:** 1ª divisão argentina de 1891 a 2025: uma edição por torneio que deu título de campeão (ligas rivais de 1912-1914, 1919-1926 e 1931-1934; Copa de Honor, Campeonato e Copa de Oro em 1936; Metropolitano e Nacional de 1967 a 1985; Apertura e Clausura de 1991/92 a 2013/14 e em 2025). Sem as copas da liga (2019-2024), a Copa Campeonato 2013/14, os torneios de reclassificação e as liguillas, que não davam o título.
 
 ## 2. Edições, fontes e regras
@@ -864,7 +864,6 @@ coluna, como "Estudiantes de La Plata Atlanta, Buenos Aires") não atrapalha: a 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-1.md`):
 
-- AR-023 (media) C datas — ~40 edições: 1990/91: ida 06/07 e volta 09/07/1991; 2006 Apertura: Estudiantes 2-1 Boca em 13/12/2006; 1939: desempate do 1º turno em 10/12/1939 e do 2º lugar em 09/11/1941 (no banco 1939-07-16 e 1939-12-22). | SUGESTÃO: Datas copiad
 - QU-005 (baixa) C datas — 1937; 1945; 1954; 1977 Metropolitano; 1977 Nacional; 1985/86; 1986/87; 1988/89; 1989/90; 1990/91; 1996/97 Clausura; 1997/98 Apertura; 2002/03 Clausura; 2010/11 Clausura: historiadeboca: 29/07/1945, 03/10/1945, 18/10/1954, 19/08/1977; as de 1 dia (1985/86 a 2010/11) podem ser fuso horário. Lista: revisao/QU/sim_ano_saida.txt (seção final). | SUGESTÃO: só as de mais de 1 dia (1945, 1954, 1
 
 ## 10. Arquivos e comandos

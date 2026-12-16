@@ -2130,3 +2130,47 @@ passa.
 
 **Para o agente 1:** recarregar arg-1, bol-1, chi-1, chi-copa, col-1, col-2, col-copa, ecu-2, ecu-copa, par-copa, per-1 e
 ven-1.
+
+## Recado de fim de coleta — ven-2 — 16/12/2026
+
+1. **O que foi feito:** 2ª divisão venezuelana (`ven-2`, Segunda División, hoje Liga FUTVE 2), o 2º nível de cada época
+   de 1944 a 2026 (escopo A, ok do Guilherme em 16/12). 48 edições: a Segunda División amadora de 1944 (só o campeão, La
+   Salle), 1962 (Unión Deportiva Canarias, só pela Wikipédia em espanhol), uma por título da lista da RSSSF de 1979 a 2024
+   (`venez2champ.html`; sem torneio em 1983, 1995/96 e 1999/00) e 2025-2026 pela Wikipédia (D-30). 4.259 jogos (27
+   edições com jogos), 147 clubes, 2.670 gols com autor (RSSSF, 2002/03-2007/08), artilheiros de 2002/03 a 2016 (ficha da
+   Wikipédia). Fontes: RSSSF (seção da 2ª divisão das páginas anuais da ven-1: jogos de 2000/01 a 2010/11, tabelas de
+   1991/92 a 1993/94, lista de campeões e vices) e Wikipédia em espanhol (páginas "Segunda División de Venezuela <ano>":
+   jogos e tabelas do Clausura de 2010/11 e de 2011/12 a 2026; ficha como 2ª fonte do campeão e do vice).
+2. **Commit:** o deste recado (`Coleta 2ª divisão venezuelana (ven-2): 48 edições, 4.259 jogos`).
+3. **Teste de carga:** OK nos dois testes (`ven-2`: 33 clubes novos; `ven-copa`: 1, o Barquisimeto SC). Os clubes novos
+   são os que só jogaram a 2ª divisão (UPEL Andina, UPEL Nacional, UD Marítimo, UD Aragua de Maturín, EF San Tomé,
+   Iberoamericano, Diorca Oriente, Atlético El Piñal, La Trinidad (Venezuela), Atlético Portuguesa, Unión Deportiva
+   Valera...) e os times B ("<clube> (reservas)"). 11 clubes sem cidade (mudaram de cidade ou sem fonte).
+4. **Pedidos ao banco/painel (agente 1):** carregar `ven-2` (`tipo` liga, `nivel` 2) e recarregar a `ven-copa`, que mudou
+   no `clubes.csv` (cidade de 23 clubes; Real Bolívar passa para Lagunillas, Zulia, e UA Piar para Aragua de Maturín,
+   Monagas) e em 6 jogos (Academia Rey passa a Barquisimeto SC; TFC Maracaibo passa a Titanes FC). 21 edições sem jogos
+   (18 só com campeão e vice; 1991/92 a 1993/94 com as tabelas).
+5. **Decisões:** escopo A. Campeão e vice pela lista da RSSSF; a Wikipédia dá o Llaneros de Guanare campeão de 1995/96,
+   mas ele jogou a 1ª divisão naquela temporada (venez96.html): fica "sem torneio", como a RSSSF. Fora do escopo: a
+   Segunda B e os Aspirantes (3º nível) e as séries que misturam a 2ª com a 3ª ("Torneo de Ascenso y Permanencia" de
+   2005/06; "Serie/Torneo de Promoción y Permanencia" e "Permanencia" de 2012/13 a 2015), como os playoffs contra a 3ª
+   da arg-2; a "Fase por la permanencia" de 2017 (só clubes da 2ª) entra. O "Promotion/Relegation Playoff" contra um clube
+   da 1ª (2001/02 a 2004/05) é a fase "Desempate da promoção". Times B como "(reservas)", também sem o "B" quando o time
+   principal estava na 1ª (Caracas 2000-2011, Trujillanos 2005/06, Mineros 2012/13, Zamora 2017; conferido no pacote da
+   ven-1). Identidade como na ven-1: Academia Rey = Barquisimeto SC (renomeado em 2025, mesma cidade); TFC Maracaibo =
+   Titanes FC (mudou de Guanare para Maracaibo); Sport Zulia FC = Zulia FC (a tabela e os jogos da RSSSF de 2005/06 e
+   2006/07 dão os dois nomes); CIV FC = SD Centro Ítalo; o "El Vigía" de 2001/02 é o UA El Vigía e o de 2014 em diante, o
+   Atlético El Vigía; licença comprada ou mudança de cidade = outro clube (Guaros de Lara x UPEL Nacional, EF San Tomé x
+   América FC, Iberoamericano x Minervén Bolívar). Fase só com tabela (a fase regular de 2015 a 2019, 2024 e 2025) entra
+   na campanha da classificação, fora da conferência.
+6. **O que não deu (limite de fonte):** sem jogos de 1944 a 1998/99 (o 1º jogo de 1979, Aragua x "Lara", fica de fora
+   porque a RSSSF não diz qual Lara); o Clausura de 2010/11 tem jogos sem placar ("PC") na Wikipédia; 2015, 2016, 2018,
+   2019, 2024 e 2025 só com as fases finais em jogos; 2026 sem grupos na fase regular e sem datas. Sem autores dos gols
+   de 2008/09 em diante; artilheiros só de 2002/03 a 2016. A ESPN e o ogol não têm a 2ª divisão. Conferência: 16 edições
+   fecham, 9 com divergência explicada (tabelas da Wikipédia e da RSSSF que não batem com os próprios resultados; as dos
+   hexagonais de 2017 param na 9ª rodada), 23 sem tabela. Fonte que resolveria: jornais (Meridiano, El Nacional) e a FVF.
+7. **Onde a revisão deve olhar primeiro:** o título de 2026 (1-1 no agregado da final, sem pênaltis na página); 1962 (só
+   a Wikipédia); o vice de 1980 (RSSSF Unión Deportiva Valera, Wikipédia Unión Deportiva Lara); 2004/05 (o corte nos
+   Aspirantes, linha 1401) e 2005/06 (o corte no Torneo de Ascenso y Permanencia, linha 1295); os times B sem "B"; as
+   cidades novas da ven-copa.
+8. **Próxima competição:** `chi-2` (2ª divisão do Chile), pelo ranking FIFA; escopo antes.

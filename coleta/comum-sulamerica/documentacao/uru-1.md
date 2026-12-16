@@ -537,10 +537,6 @@ da edição; por isso as mais específicas vêm antes.
 
 - Correções da revisão feitas em 23/11 (ids em docs/coleta/pedidos-sulamerica.md): classificação pela tabela anual de 1994 em diante, pódio pela lista da AUF, Supercopa fora, títulos da FUF e de 1926 sem campeão (D-09), clubes da FUF à parte (D-25 f), 2020 no ano certo, artilheiros (AUF 2013/14-2025; es 1900-1931).
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uru-1.md`):
-
-- UY-006 (alta) B classificação final = 1ª fase — 1994; 1995; 1996; 1998; 1999; 2000; 2001; 2002; 2003; 2004; 2006/07; 2007/08; 2008/09; 2009/10; 2010/11; 2011/12; 2012/13; 2013/14; 2014/15; 2015/16; 2017; 2019; 2020; 2021; 2022; 2023; 2024; 2025: Tabla Anual / acumulada: 2025 Nacional 79, Peñarol 78 (37 J), Liverpool 65, Juventud 61... Miramar Misiones 16º; 2023 Liverpool 74, Peñarol 69, Nacional 64, Defensor 60, Wanderers 50, Racing 50 (6º)... Diferenças linha a
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/uru-1/`:

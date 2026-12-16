@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 8552 (8552 com placar); **gols:** 20151; **gols com autor:** 614 (3%); **cartões:** 0.
 - **Clubes:** 91; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 40 edições; **tabelas publicadas guardadas para conferência:** 1057 linhas.
-- **No banco:** sim; **último commit do pacote:** ea329d18.
+- **No banco:** sim; **último commit do pacote:** 8c2778dd.
 - **Observação da competição:** Categoría Primera B, 2ª divisão colombiana, de 1991 (a primeira temporada) a 2025: uma edição por título da lista de campeões da RSSSF. 1995/96 e 1996/97 no calendário europeu, com o Torneo Adecuación de 1997 à parte; 2021 e 2025 com dois torneios (I e II). Em 2002 a Primera B foi jogada junto com o Torneo Nacional de Reservas: os times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos completos de 1995/96, 2000, 2001 e 2003 a 2025; parciais nos outros anos; 1993 e 1994 só com a ordem final.
 
 ## 2. Edições, fontes e regras
@@ -342,8 +342,7 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Colômbia)";
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/col-2.md`):
 
-- COL2-003 (baixa) A edições que faltam — 2026-I; 2026-II: Wikipédia es: 2026-I Envigado (vice Real Cartagena), 2026-II Deportes Quindío (vice Boca Juniors de Cali). | SUGESTÃO: incluir (D-01); fonte: https://es.wikipedia.org/wiki/Categor%C3%ADa_Primera_B ; mexer em: coleta/col-
-- COL2-004 (baixa) E cadastro — 1995; vários: O separador do campo é '|'. | SUGESTÃO: usar o texto do link (depois do '|') ao guardar nomes da Wikipédia; cidade: Real Cundinamarca (Soacha), Expreso Rojo (Zipaquirá/Fusagasugá conforme o ano), Orsomarso (Palmira/Yumbo
+- RC5-136 (media) C jogos que faltam — 2026-II: Wikipédia es Primera B 2026, seção 'Repechaje por el segundo ascenso' (data/coleta/col-2/wikipedia/es_2026.txt l.3460-3505): Envigado 1-0 Real Cartagena (04/12/2026, Polideportivo Sur) e Real Cartagena 2-0 Envigado (08/1
 
 ## 10. Arquivos e comandos
 

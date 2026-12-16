@@ -715,10 +715,8 @@ Identidades decididas (com o motivo):
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-2.md`):
 
-- ARG2-001 (alta) A campeão e vice — 1970: RSSSF arg2-70: Ferro 1º do Championship Group (5V 0E 2D, 10 pts) e promovido no reclassificatório; Morón 8º e último do grupo. Wikipédia es da temporada e do Ferro: campeão Ferro, vice Almirante Brown; es do Morón: 0 tít
 - ARG2-012 (media) C placares e datas (amostra) — 1938, 1945, 1955, 1965, 1970, 1975, 1985, 1990/91, 2005/06, 2015, 2023: Wikipédia es (temporadas) x RSSSF (base do pacote); a es cita a RSSSF em parte, então não decide sozinha. | SUGESTÃO: conferir as 30 linhas numa 3ª fonte (jornais El Gráfico/Clarín, BDFA) antes de mexer; lista em revisao
 - ARG2-013 (baixa) A edição que falta — 2026: Wikipédia es 'Primera B Nacional': 2026 campeão Godoy Cruz, vice Tristán Suárez; a arg-1 já tem 2026. | SUGESTÃO: incluir 2026 (D-01: o que já terminou entra); fonte: https://es.wikipedia.org/wiki/Primera_B_Nacional#Camp
-- RC5-033 (media) C datas herdadas (não visto antes) — 1998/99; 1999/00: RSSSF arg2-99 (l.801-916): a 'First Promotion Playoff' tem 'Second Leg [Jun 19]' e o Reducido escreve intervalos: 'First Leg [May 27-30]', 'Second Leg [Jun 3-6]', '[Jun 10-13]', '[Jun 17-20]'...; o leitor não lê o interv
 
 ## 10. Arquivos e comandos
 

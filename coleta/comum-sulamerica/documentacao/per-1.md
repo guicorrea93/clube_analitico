@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 17314 (17268 com placar); **gols:** 47447; **gols com autor:** 23573 (50%); **cartões:** 21067.
 - **Clubes:** 167; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2552 linhas.
-- **No banco:** sim; **último commit do pacote:** 558f0bc7.
+- **No banco:** sim; **último commit do pacote:** 8c2778dd.
 - **Observação da competição:** 1ª divisão peruana de 1912 a 2025, um campeão por ano (sem campeonato em 1922-1925 e 1936). 1912-1921: Liga Peruana de Football, só com campeão e vice. Sem jogos em 1970-1974, 1976, 1977 e 1979 (só a tabela final); jogos incompletos em 1926, 1982, 1984, 1986, 1988-1991 e 2003.
 
 ## 2. Edições, fontes e regras
@@ -677,9 +677,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-1.md`):
 
-- PE-003 (alta) B rebaixados marcados errado — 1938, 1970, 1977, 1979, 2002, 2006, 2008, 2014: RSSSF: 1938 'Alianza Lima 0-2 Sucre FBC [Alianza Lima relegated]'; 1970 só SIMA e Atlético Grau [Relegated]; 1979 só León de Huánuco; 2002 'Juan Aurich relegated'; 2006 José Gálvez caiu no playoff; 2008 'Atlético Minero 
 - PE-017 (media) C placares RSSSF x Wikipédia es — 1932, 1933, 1941, 1975, 1981, 1995, 1999, 2000, 2004: Wikipédia es (matriz de resultados da temporada): 0-0; 1-3; 1-1; 0-1; 1-2; 1-2; 2-0; 0-1 e 0-0; 1-1 | SUGESTÃO: conferir numa terceira fonte (jornal, dechalaca, transfermarkt para 2004) antes de trocar; fonte: https://es
-- RC5-026 (baixa) A clubes por edição — 1912-1921: classificacao_final.csv do próprio pacote (1912 8 clubes, 1917 13...) e RSSSF peru1912-peru1921 | SUGESTÃO: num_clubes = clubes da classificação; fonte: https://www.rsssf.org/tablesp/peru1913.html; mexer em: coleta/per-1
+- RC5-133 (media) C datas (ano errado) — 1968: RSSSF peru68 linhas 31-35: 'Championship playoff [Jan 15]' e 'Relegation playoff [Jan 15]' depois da tabela final de uma temporada que acaba em jan/1969 | SUGESTÃO: 1969-01-15 nos 2 jogos; fonte: https://www.rsssf.org/ta
 
 ## 10. Arquivos e comandos
 

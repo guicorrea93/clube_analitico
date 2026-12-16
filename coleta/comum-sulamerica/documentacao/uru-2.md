@@ -498,10 +498,6 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Uruguai)"; c
 - Identidade: o Huracán de 1993 e de 2010-11 a 2016 é o de Paso de la Arena (a RSSSF e os links da Wikipédia), não o Huracán Buceo; o Artigas de 2025 é o de Montevideo (mando no departamento de Artigas).
 - A liga uru.2 da ESPN não tem jogos; o ogol só tem a 1ª divisão.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uru-2.md`):
-
-- RC5-035 (media) A vice (mudança sem id) — 1953: RSSSF uru53 (data/coleta/uru-1/rsssf/uru53.html, 'Second Level (Primera B) 1953'): Miramar, Sud América e Progreso empatam com 18 e jogam o 'Promotion Playoff': 1.Miramar 3, 2.Progreso 2, 3.Sud América 1. A Wikipédia es 
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/uru-2/`:

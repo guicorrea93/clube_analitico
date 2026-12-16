@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 23528 (23516 com placar); **gols:** 62787; **gols com autor:** 22905 (36%); **cartões:** 40533.
 - **Clubes:** 42; **artilheiros:** 100 edições com artilheiro (123 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2349 linhas.
-- **No banco:** sim; **último commit do pacote:** ae42712e.
+- **No banco:** sim; **último commit do pacote:** 8c2778dd.
 - **Observação da competição:** 1ª divisão colombiana de 1948 a 2025: um campeão por ano até 2001 (1989 sem campeão; 1995/96 e 1996/97 no calendário europeu) e uma edição por torneio (Apertura e Finalización) de 2002 em diante. Jogos de 1948-1986, 1988-1990 e 1995/96 em diante; 1987 e 1991-1995 só com a tabela final e o campeão.
 
 ## 2. Edições, fontes e regras
@@ -567,7 +567,6 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 - CO-004 (alta) C jogos — 1955, 1958, 1959, 1960, 1961, 1963, 1966: RSSSF 'Final Table' de cada ano (1960: 12 clubes x 44 jogos; Wikipédia es 1960 tem 'Tercera vuelta' e 'Cuarta vuelta'; 1963: 52 fechas, 312 jogos) | SUGESTÃO: ler as 4 voltas e as listas 'Fecha N' da Wikipédia es (1963: 
 - CO-015 (media) C placares — 1948, 1949, 1974, 1977, 1979, 2001 e jogos 2005-2018 com a ESPN: RSSSF Cross-Table col48/col49 (fonte independente da Wikipédia, base da coleta nesses anos), jogos das fases finais col74-col79, Wikipédia es 2001, ESPN | SUGESTÃO: corrigir 1948-1949 pela tabela de confrontos da RSSSF (
 - CO-016 (media) B ajustes de pontos — 1983 a 1999 (fases finais) e 1995: RSSSF 'Bonus Table' em col83-col88, col93, col94; '[BP: 1.5]' em col98; 'Top-4 of Apertura and Finalizacion obtain bonus points' em col90-col92; col95 '11.Deportivo Tulua ... [2 pts deducted]' | SUGESTÃO: bônus em ajuste
-- CO-019 (baixa) A clubes por edição — 1986, 1989, 1995: RSSSF/Wikipédia es: 14 (1986), 15 (1989), 16 (1995) | SUGESTÃO: sai junto com a correção dos jogos e das tabelas (achados de 1986/1989 e 1995); fonte: https://www.rsssf.org/tablesc/col86.html, col95.html; mexer em: colet
 - CO-020 (baixa) C cobertura de datas — 1952-1963, 1968-1988: Wikipédia es: 'Fecha 1 — 1 de marzo de 1964', 'Fecha 1 septiembre 14' (1957), 'Fecha 1 (Marzo 5)' (1989); contagem por ano em revisao/CO/saida_cobertura_datas.txt | SUGESTÃO: ler a data do título da rodada nos formatos '
 - CO-022 (baixa) Seção 3 documentação — 38 edições com tabela divergente: achados de jogos e placares acima | SUGESTÃO: cada divergência com explicação ou correção em explicacoes.py; esperados() só com tabelas da mesma fase; mexer em: coleta/col-1/importar.py esperados() e diagnostico(), colet
 - RC5-028 (media) C jogos duplicados (rodada interzonal) — 1995/96: RSSSF col96: 'Oct 10 (A vs B)' nas linhas 100 e 222, mesma rodada listada nos dois grupos (o mesmo defeito do ARG2-017 na arg-2) | SUGESTÃO: ler a rodada interzonal uma vez só (16 jogos a menos) e a data 10/10/1995 ('Oct

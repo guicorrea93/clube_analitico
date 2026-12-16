@@ -537,13 +537,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ven-1.md`):
 
-- VEN1-001 (alta) B classificação/fases — 2021: RSSSF venez2021: 'Playoff Stage: Hexagonal A | Hexagonal B'; Hexagonal A 1.Caracas 2.Táchira 3.Monagas 4.Lara 5.La Guaira 6.Estudiantes; Hexagonal B numerado de 7 a 11: 7.Metropolitanos 8.H. Colmenárez 9.Portuguesa 10.Ar
 - VEN1-007 (baixa) D artilheiro — 1991/92; 1995/96; 2022; 2023: Wikipédia es (Anexo, coluna 'Máximo goleador'): 1991/92 Vogler 25; 1995/96 Dolgetta 24; 2022 Kevin Viveros e Juan Camilo Zapata 18; 2023 Luifer Hernández 17. 15 de 19 anos comparados batem. | SUGESTÃO: 3ª fonte (RSSSF ve
-- VEN1-009 (baixa) C placares a conferir — 1957; 1986: Wikipédia es 1957: Banco Obrero 4-3 Catalonia (14/03); es 1986: 'Marítimo 3-1 Estudiantes de Mérida' na rodada de 13/04. Nas amostras, 24 de 25 (1957) e 5 de 6 (1986) batem; a tabela da RSSSF de 1957 fecha com os jogos d
-- RC5-029 (alta) A vice (regressão) — 1969: A lista de campeões da RSSSF (venezchamp: '1969 Deportivo Galicia / Valencia FC'), a lista da Wikipédia en (campeoes_wiki: Valencia) e o Anexo da Wikipédia es (1969: campeão Galicia, 2º Valencia F.C., 3º Deportivo Italia
-- RC5-030 (media) C fases (regressão) — 2020: RSSSF venez2020: 'Torneo Apertura 2020' (NB: tournament annulled due to Covid-19; 'Table at abandonment') e, à parte, 'Group Stage' (Final Tables de 2 grupos) e 'Final' (o título de 2020). Efeito da troca de nomes do VEN
-- RC5-032 (baixa) C ordem das fases — 2025: Datas do próprio pacote; em 03/12 a ordem de 2025 era Apertura, Liguillas do Apertura, Clausura, Liguillas do Clausura, Final. | SUGESTÃO: 2025 na ordem de 2024 (Apertura, Liguillas do Apertura, Final do Apertura, Clausu
-- RC5-034 (media) C W.O. sem marca (não visto antes) — 1966; 1967; 1973; 1974; 1978; 1979; 1985: RSSSF venez73 (l.99-147), venez74 l.176, venez85 l.52 e 102: '1-0 ... (Forfeit)'. Os gols de W.O. entram nas contagens de gols do painel. | SUGESTÃO: resultado_especial 'wo' (ou 'awd') nos 23; fonte: https://www.rsssf.or
 
 ## 10. Arquivos e comandos
 

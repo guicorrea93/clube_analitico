@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 5403 (5399 com placar); **gols:** 13536; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 88; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 40 edições; **tabelas publicadas guardadas para conferência:** 551 linhas.
-- **No banco:** sim; **último commit do pacote:** ae42712e.
+- **No banco:** sim; **último commit do pacote:** 8c2778dd.
 - **Observação da competição:** 2ª divisão equatoriana de 1967 a 2025, com o torneio de cada época: Segunda División (1967-1970, 1973 e 1983-1988) e Serie B (1971-1972, 1974-1982 e 1989 em diante). Uma edição por título da lista da RSSSF: as etapas com campeão próprio (1972, 1974, 1976-1982, 1989-1992, 2005, 2006) são edições à parte. Jogos de 1971, 1972, 1982 (parcial), 2000, 2002-2010 e 2012-2025; os outros anos com o campeão e o vice (e a tabela, quando há).
 
 ## 2. Edições, fontes e regras
@@ -413,7 +413,6 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Equador)"; c
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ecu-2.md`):
 
-- ECU2-003 (alta) A campeão / E identidade — 1988: RSSSF ecua2champ: '1988 Delfín Sporting Club (Nueve de Octubre)'; Wikipédia es do Delfín: fundado em 01/03/1989 'tras la cesión de la franquicia del Club Deportivo 9 de Octubre de Manta'. O 1º da tabela é o 9 de Octubre 
 - ECU2-005 (media) C placar (amostra) — 2009: Wikipédia es 2009: 2-0. Amostra de 2009: 180 jogos casados, 179 iguais. | SUGESTÃO: conferir numa 3ª fonte (jornal El Universo/El Comercio) antes de mexer; fonte: https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F
 - ECU2-006 (baixa) E cidades — vários: Vários têm artigo na Wikipédia es (Audaz Octubrino: Machala; Chacaritas: Pelileo; Independiente Juniors: Sangolquí; Leones del Norte: Ibarra; Vargas Torres: Esmeraldas; Atlético Vinotinto: Quito). | SUGESTÃO: completar p
 

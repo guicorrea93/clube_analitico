@@ -447,9 +447,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ecu-1.md`):
 
-- EC-004 (alta) B rebaixados (faltam) — 1967, 1968, 1970-1981, 1983, 1984, 1986, 1988-2000, 2003, 2005 Apertura, 2006, 2009: Wikipédia es, seção 'Ascensos y descensos a la Serie A' (tabela ano a ano), e as próprias páginas da RSSSF (linhas 'Relegated' das tabelas de fase e notas 'X relegated', ex.: ecua00 linhas 402-403, ecua94 linha 465, ecua
 - EC-017 (baixa) C datas (página com data trocada) — 1988, 2006: ESPN (2006): Barcelona 1-0 Liga de Quito em 29/10/2006. 1988: a página (ecua88 linha 174) dá [Apr 20] para um jogo da rodada 11 (rodada 10 foi 23-24/04): provável 30/04. | SUGESTÃO: 2006 = 2006-10-29 (ESPN); 1988 conferi
-- RC5-023 (alta) A campeão fora do 1º (regressão) — 1972: RSSSF ecua72 linha 91: Fase final Emelec 5, El Nacional 4, Barcelona 3; edicoes.csv: campeão Emelec, vice El Nacional; o desempate é da 1ª fase (Barcelona e Emelec com 17) | SUGESTÃO: 1º Emelec, 2º El Nacional, 3º Barcel
+- RC5-134 (baixa) C datas (data impossível) — 1969: RSSSF ecua69 linha 140: 'Round 13 [Jan  1]' entre 'Round 12 ... [Sep 7]' e 'Round 21 [Nov 9]': nem 01/01/1969 nem 01/01/1970 cabem na ordem das rodadas (erro de digitação da página) | SUGESTÃO: deixar os 7 jogos sem data
 
 ## 10. Arquivos e comandos
 

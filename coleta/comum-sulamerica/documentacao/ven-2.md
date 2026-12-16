@@ -1,0 +1,394 @@
+# Segunda Divisão Venezuelana (`ven-2`) — documentação
+
+Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `data/coleta/ven-2/pacote/`, do código `coleta/ven-2/` e do relatório `docs/coleta/ven-2.md` (que tem o detalhe edição a edição).
+
+## 1. O que temos
+
+- **Edições:** 48, de 1944 a 2026; 21 sem jogos.
+- **Jogos:** 4259 (4244 com placar); **gols:** 11614; **gols com autor:** 2670 (23%); **cartões:** 0.
+- **Clubes:** 147; **artilheiros:** 15 edições com artilheiro (15 linhas, com empates).
+- **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 614 linhas.
+- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Observação da competição:** 2ª divisão venezuelana (Segunda División, hoje Liga FUTVE 2) de 1944 a 2026: a Segunda División amadora de 1944 e o título de 1962 (só o campeão), e a profissional desde 1979, uma edição por título da lista da RSSSF (1983, 1995/96 e 1999/00 sem torneio); 2025 e 2026 pela Wikipédia em espanhol. Times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 2000/01 em diante (2010/11 sem o Clausura; 2015, 2016, 2018, 2019, 2024 e 2025 só com as fases finais); antes, o campeão e o vice, com as tabelas de 1991/92 a 1993/94.
+
+## 2. Edições, fontes e regras
+
+**Como as edições foram definidas** (docstring de `edicoes.py`):
+
+```
+Edições da 2ª divisão venezuelana (ven-2, Segunda División, hoje Liga FUTVE 2): o 2º nível de cada época (escopo A,
+aprovado pelo Guilherme em 16/12/2026), 48 edições de 1944 a 2026.
+
+- 1944: a "Segunda División 1944" da era amadora (RSSSF, venez43.html: só o campeão, La Salle);
+- 1962: o Unión Deportiva Canarias, campeão pela Wikipédia em espanhol (historial do artigo "Segunda División de
+  Venezuela"; sem outra fonte e sem detalhe);
+- 1979 a 2024: uma edição por título da lista de campeões da RSSSF (venez2champ.html, que diz que 1979 foi a primeira
+  edição profissional); 1983, 1995/96 e 1999/00 sem torneio (a Wikipédia dá o Llaneros de Guanare campeão de 1995/96, mas
+  o Llaneros jogou a 1ª divisão de 1995/96: página venez96.html da RSSSF; fica a lista da RSSSF);
+- 2025 e 2026: pela Wikipédia em espanhol (a lista da RSSSF vai até 2024; D-30: edição terminada entra).
+
+Fontes dos jogos por edição:
+- trechos: [(página da RSSSF, linha inicial, linha final)] na seção "Second Level" / "Segunda División A" das páginas
+  anuais da ven-1 (data/coleta/ven-1/rsssf/, só leitura), com as linhas do texto puro (rsssf_sul.texto): 2000/01 a 2010/11.
+  A Segunda División B (o 3º nível de 2006/07 a 2011/12) fica de fora.
+- wiki: chave da página da Wikipédia em espanhol (data/coleta/ven-2/wikipedia/es_<chave>.txt): 2011/12 a 2026.
+- tabelas: trechos da RSSSF lidos só pelas tabelas (1991/92 a 1993/94, edições sem jogos).
+```
+
+**Fontes:** RSSSF (seção da 2ª divisão das páginas anuais em `data/coleta/ven-1/rsssf/`): base de jogos de 2000/01 a 2010/11, com fases, grupos, rodadas, datas e autores dos gols, e tabelas publicadas (conferência). Wikipédia em espanhol (páginas "Segunda División de Venezuela <ano>", `data/coleta/ven-2/wikipedia/`): jogos e tabelas de 2011/12 a 2026; a ficha de cada página é a segunda fonte do campeão e do vice. A ESPN e o ogol não têm a 2ª divisão venezuelana.
+
+**Clubes:** a identidade segue a da ven-1 (`coleta/ven-1/clubes_ven.py`): nome novo na mesma cidade é o mesmo clube; licença comprada ou mudança de cidade é outro clube (detalhe em `coleta/ven-2/clubes_ven2.py`).
+
+**Regras:** o placar é o da RSSSF (ou da Wikipédia, nos anos dela). A promoção contra a 1ª divisão é a fase "Desempate da promoção (contra a 1ª divisão)"; ela e os desempates não contam na tabela, e quem só joga desempates fica fora da classificação. A classificação é a tabela publicada que fecha com todos os clubes, ou a calculada pela fase alcançada e pelos pontos; o campeão e o vice da lista ficam em 1º e 2º. Pontos por vitória: 2 até 1994/95 e 3 a partir de 1995/96.
+
+## 3. Conferência
+
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+
+- **Edições em que todas as tabelas fecham com os jogos:** 16.
+- **Edições com alguma tabela divergente** (9; motivo no relatório, na edição): 2004/05, 2007/08, 2011/12, 2012/13, 2013/14, 2014/15, 2016, 2017, 2023.
+- **Edições sem tabela para conferir** (23): 1944, 1962, 1979, 1980, 1981, 1982, 1984, 1985, 1986, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1996/97, 1997/98, 1998/99, 2020, 2026.
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2009/10 (257 de 256).
+
+## 4. Cobertura de cada campo, por década
+
+Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos gols). Década pelo ano de início da edição.
+
+| Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1940s | 1 | 0 | — | — | — | — | — | — | — | — |
+| 1960s | 1 | 0 | — | — | — | — | — | — | — | — |
+| 1970s | 1 | 0 | — | — | — | — | — | — | — | — |
+| 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
+| 1990s | 8 | 0 | — | — | — | — | — | — | — | — |
+| 2000s | 10 | 1789 | 100% | 0% | 99% | 0% | 0% | 0% | 52% | 0.0 |
+| 2010s | 10 | 1521 | 23% | 0% | 12% | 3% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 949 | 97% | 0% | 91% | 9% | 0% | 0% | 0% | 0.0 |
+
+Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
+
+## 5. Formato do campeonato ao longo do tempo
+
+**Número de clubes:**
+
+- 1944 a 1990/91:  clubes
+- 1991/92: 8 clubes
+- 1992/93: 6 clubes
+- 1993/94: 8 clubes
+- 1994/95 a 1998/99:  clubes
+- 2000/01: 9 clubes
+- 2001/02: 10 clubes
+- 2002/03: 12 clubes
+- 2003/04: 13 clubes
+- 2004/05: 11 clubes
+- 2005/06 a 2006/07: 16 clubes
+- 2007/08: 12 clubes
+- 2008/09: 16 clubes
+- 2009/10: 17 clubes
+- 2010/11: 20 clubes
+- 2011/12: 24 clubes
+- 2012/13 a 2013/14: 20 clubes
+- 2014/15: 19 clubes
+- 2015: 18 clubes
+- 2016: 8 clubes
+- 2017: 24 clubes
+- 2018: 21 clubes
+- 2019: 20 clubes
+- 2020: 12 clubes
+- 2021: 18 clubes
+- 2022: 20 clubes
+- 2023 a 2025: 16 clubes
+- 2026: 17 clubes
+
+**Pontos por vitória:**
+
+- 1944 a 1994/95: 2
+- 1996/97 a 2026: 3
+
+**Nome oficial:**
+
+- 1944 a 1991/92: Segunda División <ano>
+- 1992/93 a 1993/94: Segunda División A <ano>
+- 1994/95 a 2014/15: Segunda División <ano>
+- 2015: Segunda División <ano> (Torneo de Adecuación)
+- 2016 a 2024: Segunda División <ano>
+- 2025 a 2026: Liga FUTVE 2 <ano>
+
+**Formato** (fases na ordem, do edicoes.csv):
+
+- 1944 a 1998/99: sem jogos (só a tabela final)
+- 2000/01: pontos corridos
+- 2001/02 a 2003/04: pontos corridos + mata-mata + desempate
+- 2004/05: pontos corridos + desempate
+- 2005/06: pontos corridos + mata-mata
+- 2006/07: 2 grupos + pontos corridos + mata-mata
+- 2007/08 a 2009/10: pontos corridos + mata-mata
+- 2010/11: 2 grupos + pontos corridos
+- 2011/12: 3 grupos + pontos corridos
+- 2012/13 a 2014/15: 2 grupos + pontos corridos
+- 2015: pontos corridos
+- 2016: 2 grupos + mata-mata
+- 2017: 3 grupos + 2 grupos + mata-mata
+- 2018 a 2019: mata-mata
+- 2020: pontos corridos + mata-mata
+- 2021: 2 grupos + pontos corridos + mata-mata
+- 2022 a 2023: 2 grupos + mata-mata
+- 2024 a 2025: mata-mata
+- 2026: pontos corridos + mata-mata
+
+**Fases e grupos de cada edição com mais de uma fase:**
+
+- 2001/02: Apertura (liga); Clausura (liga); Apertura: Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2002/03: Apertura (liga); Clausura (liga); Apertura: Final (mata_mata, jogo_unico); Clausura: Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2003/04: Apertura (liga); Clausura (liga); Clausura: Final (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2004/05: Primeira fase (liga); Clausura (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2005/06: Apertura (liga); Clausura (liga); Apertura: Final (mata_mata, ida_volta)
+- 2006/07: Primeira fase (grupos, 2 grupos); Clausura (liga); Final (mata_mata, jogo_unico)
+- 2007/08: Apertura (liga); Clausura (liga); Apertura: Final (mata_mata, jogo_unico); Clausura: Final (mata_mata, jogo_unico)
+- 2008/09: Apertura (liga); Clausura (liga); Final (mata_mata, jogo_unico)
+- 2009/10: Apertura (liga); Clausura (liga); Final (mata_mata, jogo_unico)
+- 2010/11: Clausura (grupos, 2 grupos); Apertura (liga); Fase final (liga)
+- 2011/12: Apertura (grupos, 3 grupos); Clausura (liga)
+- 2012/13: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 2013/14: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 2014/15: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 2016: Quadrangulares finais (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 2017: Grupo do rebaixamento (grupos, 3 grupos); Hexagonal final (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 2020: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2021: Primeira fase (grupos, 2 grupos); Fase preliminar (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2022: Primeira fase (grupos, 2 grupos); Fase final (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2023: Apertura (grupos, 2 grupos); Clausura (grupos, 2 grupos); Apertura: Quartas de final (mata_mata, ida_volta); Clausura: Quartas de final (mata_mata, ida_volta); Apertura: Semifinal (mata_mata, ida_volta); Apertura: Final (mata_mata, ida_volta); Clausura: Semifinal (mata_mata, ida_volta); Clausura: Final (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2024: Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2025: Quartas de final (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2026: Primeira fase (liga); Fase preliminar (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+
+**Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
+
+- calculada: 26 edições
+- RSSSF: 4 edições
+
+**Observações das edições:**
+
+- 1944: era amadora: a RSSSF (venez43.html) só dá o campeão, La Salle
+- 1962: campeão pela Wikipédia em espanhol (historial do artigo "Segunda División de Venezuela"), sem outra fonte; a lista da RSSSF começa em 1979
+- 1979: primeira edição profissional (RSSSF); só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1980: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1981: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1982: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1984: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1985: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1986: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1986/87: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1987/88: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1988/89: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1989/90: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1990/91: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1991/92: só a tabela da liguilla final e o desempate do 2º lugar (RSSSF)
+- 1992/93: só as tabelas da primeira fase e da fase final (RSSSF)
+- 1993/94: só as tabelas do Torneo Apertura e do Torneo Oficial (RSSSF)
+- 1994/95: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1996/97: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1997/98: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 1998/99: só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+- 2010/11: Apertura pela RSSSF; Clausura e quadrangular final ("Serie Final") pela Wikipédia em espanhol
+- 2015: Torneo de Adecuación: semestre de transição para o calendário anual
+- 2025: campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2024)
+- 2026: campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2024; D-30: a temporada terminou em 06/12/2026)
+
+## 6. Campeões, rebaixados e ajustes de pontos
+
+**Títulos:**
+
+- Deportivo Galicia: 3
+- Llaneros de Guanare: 3
+- Falcón FC: 2
+- Universidad de Los Andes: 2
+- Trujillanos: 2
+- Portuguesa FC: 2
+- Atlético Venezuela: 2
+- Ureña SC: 2
+- Yaracuyanos: 2
+- La Salle: 1
+- Unión Deportiva Canarias: 1
+- Atlético San Cristóbal: 1
+- Mineros de Guayana: 1
+- Caracas FC: 1
+- CS Marítimo: 1
+- Pepeganga Margarita: 1
+- Valencia FC: 1
+- Salineros de Araya: 1
+- El Vigía FC: 1
+- Unión Deportiva Lara: 1
+- Nacional Táchira: 1
+- Nueva Cádiz: 1
+- Zulianos: 1
+- Unión Atlético El Vigía: 1
+- UD Marítimo: 1
+- Aragua FC: 1
+- Atlético El Vigía: 1
+- Zulia FC: 1
+- Unión Atlético Trujillo: 1
+- Tucanes de Amazonas: 1
+- Monagas SC: 1
+- Metropolitanos: 1
+- Estudiantes de Caracas SC: 1
+- Hermanos Colmenárez: 1
+- Titanes FC: 1
+- Angostura FC: 1
+- Barquisimeto SC: 1
+
+**Campeão e vice de cada edição:**
+
+| Edição | Campeão | Vice |
+|---|---|---|
+| 1944 | La Salle | — |
+| 1962 | Unión Deportiva Canarias | — |
+| 1979 | Falcón FC | Atlético Portuguesa |
+| 1980 | Falcón FC | Unión Deportiva Valera |
+| 1981 | Atlético San Cristóbal | Petroleros del Zulia |
+| 1982 | Mineros de Guayana | Atlético Portuguesa |
+| 1984 | Caracas FC | Atlético Anzoátegui |
+| 1985 | CS Marítimo | Atlético Portuguesa |
+| 1986 | Universidad de Los Andes | Deportivo Galicia |
+| 1986/87 | Pepeganga Margarita | Peninsulares de Araya |
+| 1987/88 | Deportivo Galicia | Minervén |
+| 1988/89 | Trujillanos | Maracaibo FC |
+| 1989/90 | Valencia FC | Monagas SC |
+| 1990/91 | Salineros de Araya | Industriales del Caroní |
+| 1991/92 | Deportivo Galicia | Llaneros de Guanare |
+| 1992/93 | El Vigía FC | Maracaibo FC |
+| 1993/94 | Unión Deportiva Lara | Marinos de Sucre |
+| 1994/95 | Universidad de Los Andes | Atlético Zamora |
+| 1996/97 | Nacional Táchira | Valencia FC |
+| 1997/98 | Nueva Cádiz | Atlético Zamora |
+| 1998/99 | Llaneros de Guanare | Trujillanos |
+| 2000/01 | Deportivo Galicia | Portuguesa FC |
+| 2001/02 | Zulianos | Carabobo FC |
+| 2002/03 | Unión Atlético El Vigía | Unión Lara |
+| 2003/04 | UD Marítimo | Deportivo Anzoátegui |
+| 2004/05 | Aragua FC | Deportivo Maracaibo |
+| 2005/06 | Portuguesa FC | Atlético Zamora |
+| 2006/07 | Atlético El Vigía | Guaros de Lara |
+| 2007/08 | Zulia FC | Minervén |
+| 2008/09 | Unión Atlético Trujillo | SD Centro Ítalo |
+| 2009/10 | Atlético Venezuela | Caracas FC (reservas) |
+| 2010/11 | Llaneros de Guanare | Tucanes de Amazonas |
+| 2011/12 | Atlético Venezuela | Portuguesa FC |
+| 2012/13 | Tucanes de Amazonas | Carabobo FC |
+| 2013/14 | Portuguesa FC | Metropolitanos |
+| 2014/15 | Ureña SC | Estudiantes de Caracas SC |
+| 2015 | Monagas SC | Deportivo JBL Zulia |
+| 2016 | Metropolitanos | Atlético Socopó |
+| 2017 | Estudiantes de Caracas SC | GV Maracay |
+| 2018 | Llaneros de Guanare | LALA FC |
+| 2019 | Yaracuyanos | GV Maracay |
+| 2020 | Hermanos Colmenárez | Universidad Central |
+| 2021 | Titanes FC | Atlético La Cruz |
+| 2022 | Angostura FC | Anzoátegui FC |
+| 2023 | Ureña SC | Bolívar SC |
+| 2024 | Yaracuyanos | Anzoátegui FC |
+| 2025 | Trujillanos | Titanes FC |
+| 2026 | Barquisimeto SC | Deportivo Lara |
+
+**Rebaixados marcados na classificação:** 2 em 1 edições (só onde a tabela publicada marca a queda); quem mais caiu: Atlético Turén (1), América FC (Venezuela) (1).
+
+**Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
+
+- 1993/94: Unión Deportiva Lara +2
+- 1993/94: Deportivo Tuy +1
+- 1993/94: Minervén (reservas) +1
+
+## 7. Correções e decisões (com o motivo)
+
+Registradas em `coleta/ven-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 26)
+
+- **1944:** Era amadora: a página da RSSSF de 1943/44 (venez43.html) diz só "Segunda División 1944 — Champions: La Salle". Entra pelo escopo A (o 2º nível de cada época).
+- **1962:** O Unión Deportiva Canarias campeão vem só do historial do artigo "Segunda División de Venezuela" da Wikipédia em espanhol (sem vice, sem página da temporada); a lista da RSSSF começa em 1979 ("the 1979 edition was the first"). Entra pelo escopo A, com a fonte única anotada.
+- **1979:** A RSSSF (venez79.html) dá os 8 participantes e só o primeiro jogo (Aragua FC 1-1 "Lara", sem dizer se é o Endeca-Lara ou o Polisport-Lara): o jogo fica de fora. Sem jogos nem tabelas nas fontes: o campeão e o vice são os da lista da RSSSF (venez2champ.html).
+- **1980:** O vice é o Unión Deportiva Valera na lista da RSSSF; a Wikipédia em espanhol dá a Unión Deportiva Lara: fica a RSSSF. Sem jogos nem tabelas nas fontes: o campeão e o vice são os da lista da RSSSF (venez2champ.html).
+- **1991/92:** Só a tabela da liguilla final e o desempate do 2º lugar (Llaneros x UD Falcón) na RSSSF (venez92.html).
+- **1992/93:** Só as tabelas da primeira fase e da fase final (venez93.html).
+- **1993/94:** Só as tabelas do Torneo Apertura (com jogos não disputados) e do Torneo Oficial (venez94.html).
+- **1994/95:** A página da RSSSF de 1994/95 traz o "Torneo Ascenso y Permanencia", que mistura clubes da 1ª e da 2ª divisão (a final ULA x Atlético Zamora é a do título da lista): fica de fora. Sem jogos nem tabelas nas fontes: o campeão e o vice são os da lista da RSSSF (venez2champ.html).
+- **1996/97:** O "Torneo de Promoción 1997" da página da RSSSF mistura clubes da 1ª e da 2ª divisão (o Nacional Táchira, campeão da lista, ganhou o triangular): fica de fora. Sem jogos nem tabelas nas fontes: o campeão e o vice são os da lista da RSSSF (venez2champ.html).
+- **2004/05:** Os "Aspirantes 2004-05 (Third Level)" da página (linha 1401 em diante) são o 3º nível: ficam de fora. A tabela do Clausura (venez05:1033) dá 20 jogos ao Aragua FC e ao Deportivo Maracaibo, que têm 22 na página (a final do Clausura): a tabela é só da fase de pontos.
+- **2005/06:** O "Torneo de Ascenso y Permanencia" (venez06, linha 1295 em diante) junta os últimos da 2ª divisão com os primeiros dos Aspirantes (3º nível): fica de fora (como os playoffs contra a 3ª divisão da 2ª argentina). O "Trujillanos FC" desta temporada é o time B (o Trujillanos jogou a 1ª divisão).
+- **2007/08:** Os jogos do América FC (a EF San Tomé levada a Barcelona) e do Caracas FC B com W.O. contam na tabela da RSSSF de outro jeito (sem o jogo ou com os gols do campo); as outras linhas que não fecham são de 1 gol ou de um resultado entre a tabela e os jogos da página: a tabela da RSSSF não bate com os resultados da própria página (sem outra fonte com os jogos).
+- **2010/11:** A página da RSSSF de 2010/11 só tem o Torneo Apertura (o Clausura e a final ficam só no título): o Clausura e o quadrangular final ("Serie Final", campeão Llaneros de Guanare) vêm da Wikipédia em espanhol. Na matriz do Clausura há jogos sem placar ("PC"), que ficam de fora.
+- **2011/12:** Diferenças de gols em 5 linhas do Apertura: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (diferenças de 1 gol ou de um resultado; sem outra fonte com os jogos).
+- **2012/13:** A "Serie de Promoción y Permanencia" (os últimos da 2ª com os primeiros da Segunda División B, o 3º nível) fica de fora. O "Mineros de Guayana" da Serie de Ascenso é o time B (o Mineros jogou a 1ª). a tabela da Wikipédia em espanhol não bate com os resultados da própria página (diferenças de 1 gol ou de um resultado; sem outra fonte com os jogos).
+- **2013/14:** A "Serie de Promoción y Permanencia" fica de fora (como em 2012/13). a tabela da Wikipédia em espanhol não bate com os resultados da própria página (diferenças de 1 gol ou de um resultado; sem outra fonte com os jogos).
+- **2014/15:** O "Torneo de Promoción y Permanencia 2015" fica de fora (como em 2012/13). a tabela da Wikipédia em espanhol não bate com os resultados da própria página (diferenças de 1 gol ou de um resultado; sem outra fonte com os jogos); faltam na página 2 jogos do grupo Centro-Occidental (Atlético Socopó e Policía de Lara).
+- **2015:** Torneo de Adecuación: a fase de grupos só tem as tabelas na Wikipédia (os números delas entram na campanha); os jogos são os da Serie de Ascenso. A "Permanencia" (playoff com a Segunda B) fica de fora.
+- **2016:** A fase de grupos só tem a tabela na Wikipédia; os jogos são os dos quadrangulares finais e da final.
+- **2017:** As tabelas dos hexagonais finais da Wikipédia param na 9ª rodada; os jogos da página têm as 10 rodadas (cada clube tem um jogo a mais que a tabela). O "Atlético Falcón" dos jogos é o UA Falcón das tabelas e o "Zamora FC" do grupo do rebaixamento é o time B. A fase de grupos só tem as tabelas.
+- **2018:** A Wikipédia só tem as tabelas da fase de grupos e a final (os números das tabelas entram na campanha).
+- **2019:** A Wikipédia só tem as tabelas do Apertura e do Clausura e a final.
+- **2023:** Duas tabelas da Wikipédia diferem de 1 gol ou de um resultado dos jogos da página; a outra tabela da mesma fase fecha com os jogos.
+- **2024:** A Wikipédia só tem as tabelas do Apertura e do Clausura e o mata-mata.
+- **2025:** A Wikipédia só tem as tabelas da fase regular e parte do mata-mata (os cruzamentos das quartas sem placar).
+- **2026:** Final Absoluta: Deportivo Lara 1-0 Barquisimeto SC e Barquisimeto SC 1-0 Deportivo Lara (1-1 no agregado); a Wikipédia dá o título ao Barquisimeto SC sem dizer como o empate foi decidido (sem pênaltis nem datas na página): o desempate fica sem registro (3ª fonte em aberto). Os jogos da fase regular vêm sem grupo (a página lista as rodadas dos dois grupos juntas).
+
+### Identidade dos clubes
+
+Regras em `coleta/ven-2/clubes_ven2.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+
+```
+Clubes da 2ª divisão venezuelana (ven-2): as regras daqui vêm antes das da Copa Venezuela (coleta/ven-copa/clubes_copa.py) e
+da 1ª divisão (coleta/ven-1/clubes_ven.py), que valem para os clubes que já estão nelas. Casam o nome inteiro, por faixa de anos.
+
+Times reservas de clubes da 1ª ("Deportivo Táchira B", "Caracas FC B", "Caracas "B"") entram como clube à parte,
+"<clube> (reservas)", como na 2ª divisão argentina e na colombiana.
+Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Venezuela)"; conferido com todos os pacotes e o banco.
+```
+
+## 8. O que não deu para coletar
+
+- **Edições sem jogos (21):** 1944 a 1998/99: o campeão e o vice da lista; 1991/92 a 1993/94 com as tabelas da RSSSF.
+- **Edições sem jogos** (21): 1944, 1962, 1979, 1980, 1981, 1982, 1984, 1985, 1986, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1996/97, 1997/98, 1998/99.
+- **Décadas com menos da metade dos gols com autor:** 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2000s, 2010s, 2020s.
+- Árbitro e estatísticas de jogo: nenhuma fonte em lote.
+
+## 9. Pendências e próximos passos
+
+- Coletada em 16/12/2026 (fase 3 do plano único, 2ª divisão da Venezuela; escopo A: o 2º nível de cada época, 1944-2026). Ainda não está no banco.
+- Sem jogos: 1944-1998/99 (só o campeão e o vice; 1991/92 a 1993/94 com as tabelas). Jogos parciais: 2010/11 (Clausura pela Wikipédia, com jogos sem placar), 2015, 2016, 2018, 2019, 2024 e 2025 (a fase regular só com tabelas). Fonte que resolveria: jornais da época (Meridiano, El Nacional) e a FVF.
+- Terceira fonte pedida: como foi decidido o título de 2026 (1-1 no agregado da final, sem pênaltis na Wikipédia); o campeão de 1962 (só a Wikipédia); o vice de 1980 (RSSSF Unión Deportiva Valera, Wikipédia Unión Deportiva Lara).
+- Artilheiros só de 2002/03 a 2016 (ficha da Wikipédia); de 2017 em diante a ficha não traz.
+- Sem autores dos gols de 2008/09 em diante (a RSSSF e a Wikipédia não trazem); a ESPN e o ogol não têm a 2ª divisão.
+
+## 10. Arquivos e comandos
+
+Código em `coleta/ven-2/`:
+
+| Arquivo | O que faz |
+|---|---|
+| `autores.py` | Autores dos gols como a RSSSF escreve -> lista de gols por lado. |
+| `baixar_wikipedia.py` | Baixa da Wikipédia em espanhol o texto-fonte das páginas das temporadas da 2ª divisão venezuelana (2000/01 a 2026; os |
+| `campeoes_wiki.py` | Segunda fonte do campeão e do vice da ven-2: a ficha ("campeón" ou "primero", "subcampeón" ou "segundo") da página de cada temporada |
+| `clubes_ven2.py` | Clubes da 2ª divisão venezuelana (ven-2): as regras daqui vêm antes das da Copa Venezuela (coleta/ven-copa/clubes_copa.py) e |
+| `conferir.py` | Conferência de cada edição da ven-2: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
+| `edicoes.py` | Edições da 2ª divisão venezuelana (ven-2, Segunda División, hoje Liga FUTVE 2): o 2º nível de cada época (escopo A, |
+| `explicacoes.py` | Correções e explicações da coleta da 2ª divisão venezuelana (ven-2), edição a edição (entram no relatório). |
+| `importar.py` | Junta as fontes da 2ª divisão venezuelana (Segunda División, hoje Liga FUTVE 2) e grava o pacote em |
+| `ler_rsssf.py` | Lê os jogos de cada edição da ven-2: trechos da seção da 2ª divisão ("Second Level", "Segunda División A") das páginas |
+| `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
+| `wiki_tabelas.py` | Tabelas de classificação das páginas da Wikipédia em espanhol da ven-2 (data/coleta/ven-2/wikipedia/es_<chave>.txt), para |
+| `wikipedia_jogos.py` | Jogos da Wikipédia em espanhol (data/coleta/ven-2/wikipedia/es_<chave>.txt): cópia do leitor da col-2 com as fases da |
+
+- Fontes baixadas: `data/coleta/ven-2/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-sulamerica/`.
+- Pacote: `data/coleta/ven-2/pacote/`; relatório: `docs/coleta/ven-2.md`.
+- Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
+
+```
+python coleta/ven-2/baixar_wikipedia.py
+python coleta/ven-2/importar.py
+python coleta/ven-2/conferir.py [-v temporada]   # divergências
+python coleta/comum-sulamerica/testar_carga.py ven-2 <scratchpad>
+python coleta/comum-sulamerica/documentar.py
+```
+

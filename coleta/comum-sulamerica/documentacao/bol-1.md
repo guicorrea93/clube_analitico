@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 8563 (8556 com placar); **gols:** 26434; **gols com autor:** 21225 (80%); **cartões:** 5255.
 - **Clubes:** 77; **artilheiros:** 82 edições com artilheiro (92 linhas, com empates).
 - **Classificação final:** 94 edições; **tabelas publicadas guardadas para conferência:** 1626 linhas.
-- **No banco:** sim; **último commit do pacote:** 558f0bc7.
+- **No banco:** sim; **último commit do pacote:** 8c2778dd.
 - **Observação da competição:** 1ª divisão boliviana de 1950 a 2025, uma edição por título: liga de La Paz (1950-1953), Torneo Integrado (1954-1957), Certamen Mixto (1957/58), campeonato nacional (1958-1976, Copa Simón Bolívar a partir de 1960; sem campeonato em 1962) e liga profissional (1977 em diante; Apertura, Clausura e Adecuación dão título de 2003 a 2019 e em 2022). Jogos de 1950, 1953, 1971, 1977 e 1990 em diante (incompletos em 1990-1994); nos outros anos, campeão, vice e a tabela final da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -536,10 +536,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bol-1.md`):
 
-- BOL1-001 (alta) B classificação/fases — 1994: RSSSF bol94: 1ª fase em 2 grupos (12 clubes), Apertura Semifinals/Final/Playoff (Wilstermann campeão do Apertura), Second Stage em 2 grupos e 'Championship Playoff' 1.Bolívar 15, 2.Wilstermann 11, 3.The Strongest 10, 4.I
-- BOL1-002 (alta) C fases/A vice — 1982: Wikipédia es 'Liga de Fútbol Profesional Boliviano 1982' (base dos jogos da coleta): 'Final' 12 e 16/12 e 'Definición del Subcampeonato' Wilstermann x Blooming 19 e 23/12, subcampeão Blooming (Libertadores 1983 com Bolív
 - BOL1-010 (media) A vice (critério) — 1981; 1982; 1983; 1984; 1991: Wikipédia es (lista e páginas das temporadas) usa o 'subcampeón' da FBF (2º representante na Libertadores, às vezes por jogo de definição ou pela 1ª fase): 1981 The Strongest, 1982 Blooming, 1983 Blooming ('al ganar la p
-- BOL1-012 (baixa) D artilheiro — 2010 Apertura; 2025: Wikipédia es 'Campeonato de Primera División 2010 (Bolivia)': 'Apertura: Cristian Omar Díaz (18 goles) (San José)'. 'Adbiel' é erro de digitação da fonte. | SUGESTÃO: conferir 2010 Apertura numa 3ª fonte (soma dos gols c
 - BOL1-013 (baixa) C placares (ESPN) — 2006-2012 (63 jogos): ESPN (arquivos da coleta, data/coleta/bol-1/espn/) x banco: 4.747 de 4.824 placares iguais (98,4%). Exemplo em que a ESPN e o banco batem e a es erra: La Paz FC 4-2 San José (27/03/2010; es 1-3). | SUGESTÃO: conferir os 
 
 ## 10. Arquivos e comandos
