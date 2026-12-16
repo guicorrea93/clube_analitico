@@ -8,7 +8,7 @@ Para o agente de coleta da América do Norte e Central (CONCACAF) que for contin
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 23/11/2026.
+Última atualização: 15/12/2026.
 
 **Documentação completa:** `coleta/comum-concacaf/documentacao/` (gerada por `python coleta/comum-concacaf/documentar.py`
 a partir dos pacotes, do código e dos relatórios). Rode depois de toda importação ou correção e mantenha à mão só as listas
@@ -56,6 +56,7 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `hai-1` Haitiano | 70 (Coupe Vincent 1932/33–1971, Championnat National 1987/88–2025/26) | 4.241 | 53 | aa0d5c7c (no GitHub) | não |
 | `tri-1` Trinidad e Tobago | 113 (Port of Spain FL 1908–1973, National League 1974–2025/26) | 2.577 | 53 | 7c84c702 (no GitHub) | não |
 | `sur-1` Surinamês | 89 (1923/24–2025/26) | 4.874 | 103 | bad78986 (no GitHub) | não |
+| `nca-1` Nicaraguense | 94 (1933–2026 Clausura) | 4.678 | 48 | sem commit (15/12, espera o ok) | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -89,7 +90,7 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 11 | El Salvador (101) | `slv-1` | pronto, no banco |
 | 12 | Trinidad e Tobago (104) | `tri-1` | pronto, no GitHub (falta o agente 1 carregar) |
 | 13 | Suriname (128) | `sur-1` | pronto, no GitHub (falta o agente 1 carregar) |
-| 14 | Nicarágua (132) | `nca-1` | **próxima**, PARADA até a revisão de 03/12 (escopo enviado em 02/12, sem resposta) |
+| 14 | Nicarágua (132) | `nca-1` | pronto, sem commit (15/12; espera o ok do Guilherme) |
 | 15 | República Dominicana (136) | `dom-1` | |
 | 16 | Guiana (140) | `guy-1` | |
 | 17 | São Cristóvão e Névis (154) | `skn-1` | |
@@ -128,9 +129,10 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    **Haiti (`hai-1`):** no GitHub (aa0d5c7c); falta o agente 1 carregar no banco.
    **Trinidad e Tobago (`tri-1`):** no GitHub (7c84c702); falta o agente 1 carregar no banco.
    **Suriname (`sur-1`):** no GitHub (bad78986); falta o agente 1 carregar no banco.
-   **Próxima: Nicarágua (`nca-1`)**, PARADA (o Guilherme mandou fazer antes a revisão de 03/12, item 7). Escopo enviado
-   em 02/12, sem resposta: A) a lista inteira da RSSSF (1933 a Clausura 2026, 94 edições; Apertura 2026 depois da final),
-   B) só de 1985, C) só de 1999/00. Depois, pelo ranking: Rep. Dominicana, Guiana, São Cristóvão...
+   **Nicarágua (`nca-1`):** pronta em 15/12 (escopo A aprovado nesse dia: a lista inteira da RSSSF, 1933 ao Clausura
+   2026, 94 edições), sem commit; o Apertura 2026 (`nica2027.html`) entra depois da final. Recado de fim de coleta no fim
+   de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: República Dominicana (`dom-1`)**, com o escopo antes;
+   depois Guiana, São Cristóvão...
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -533,6 +535,14 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   oficiais), os títulos só da Zona Central (1931-36, 1939-41, 1944-45; regionais, como a Liga Capitalina da Guatemala, embora
   a tradição às vezes os conte), 1947 (parou depois de duas rodadas) e a Copa Pilsener 1998/99. O Clausura 2023 (cancelado
   depois da tragédia no Cuscatlán) entra sem campeão.
+- **Nicarágua (15/12, opção A do escopo de 02/12, escolhida pelo Guilherme):** a lista de campeões da RSSSF inteira
+  (`nicachamp.html`, 94 títulos), uma edição por título: 1933 a 1984 só com o campeão (os anos "not played" sem edição);
+  1985 a 2002/03 um campeão por ano; Apertura e Clausura em 2003/04 e 2004/05 (dois títulos, como a lista); de 2005/06 a
+  2016/17 um título por temporada (Apertura e Clausura como fases; decide a final entre os campeões, ou ganha quem venceu os
+  dois); Apertura e Clausura de 2017/18 ao Clausura 2026. Identidades pela lista de fundações da RSSSF (`nicafound.html`):
+  MINT = Walter Ferretti, Municipal Jalapa = ART Jalapa, Export Sébaco = Club Sport Sébaco, San Francisco FC = Masachapa FC
+  (San Francisco Masachapa, 2009), Indígenas de Matagalpa = Matagalpa FC; separados Deportivo Jalapa (1995-2008) e ART
+  Jalapa (2011), Deportivo Masachapa (1982) e San Francisco Masachapa.
 - **Guatemala (24/11, mesmo critério de Honduras, com o ok do Guilherme para seguir):** só o Campeonato de Liga (Liga
   Nacional), de 1942/43 em diante, como a contagem oficial (Municipal 33, Comunicaciones 32 títulos até o Clausura 2026). A
   Liga Capitalina / Liga Mayor (1919-1941, liga da capital) e os torneios nacionais da época (Campeonato Nacional 1919-1923,

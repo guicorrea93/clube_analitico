@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 5389 (5383 com placar); **gols:** 13981; **gols com autor:** 2585 (18%); **cartões:** 0.
 - **Clubes:** 54; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 89 edições; **tabelas publicadas guardadas para conferência:** 992 linhas.
-- **No banco:** sim; **último commit do pacote:** 296d91d0.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** Liga Nacional de Honduras de 1965/66 ao Clausura 2026, uma edição por título, como a lista de campeões da RSSSF: um campeão por temporada até 1996/97 (1972/73 abandonada, sem campeão), Apertura e Clausura de 1997/98 em diante (1999, torneio único; Clausura 2020 sem campeão). Até 1995/96 só as tabelas. A Liga Amateur de 1947-1964 fica fora (não é reconhecida pela liga).
 
 ## 2. Edições, fontes e regras
@@ -422,10 +422,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Apertura 2010 a Clausura 2012 só com as tabelas (a página da RSSSF não tem a fase regular).
 - Erros de um resultado na própria página em 1997 Apertura, 2002 Apertura, 2002 Clausura, 2005 Apertura e 2007 Clausura: explicados no relatório.
 - Liga Amateur de Honduras (1947-1964) fora do hon-1 (decisão de 24/11); se o Guilherme quiser, entra como competição própria.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/hon-1.md`):
-
-- HON1-005 (baixa) B pontos por vitória — 1974: RSSSF hondhist 1974: 'NB: 3 points per win'; empates decididos nos pênaltis (1 ponto ao vencedor e 0 ao perdedor nas rodadas 1-9; 2 e 1 nas rodadas 10-36). | SUGESTÃO: pontos_vitoria 3, pontos_empate 0 e os pontos dos pê
 
 ## 10. Arquivos e comandos
 

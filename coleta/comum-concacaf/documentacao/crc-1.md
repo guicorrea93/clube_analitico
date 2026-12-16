@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 7063 (7059 com placar); **gols:** 19004; **gols com autor:** 2995 (16%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 123 edições; **tabelas publicadas guardadas para conferência:** 1333 linhas.
-- **No banco:** sim; **último commit do pacote:** 296d91d0.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** 1ª divisão da Costa Rica de 1921 ao Clausura 2026, uma edição por título, como a contagem oficial da UNAFUT (lista da RSSSF): um campeão por ano até 2006/07 (1961 com duas entidades rivais; 1954 e 1956 sem campeonato), Apertura e Clausura de 2007/08 em diante. Até 1995/96 quase só tabelas.
 
 ## 2. Edições, fontes e regras
@@ -525,8 +525,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/crc-1.md`):
 
-- CRC1-012 (alta) B rebaixados — 2007 Apertura a 2026 Clausura: RSSSF cos2019 'Aggregate Table 2018/19 ... 12.AD Carmelita 44 8 11 25 50-80 35 Relegated' (idem nas outras páginas do ano). | SUGESTÃO: marcar 'rebaixado' no Clausura pelos 'Relegated' da Aggregate Table; mexer em: colet
-- RC5-060 (media) B rebaixados (perdedor da repescagem; regressão) — 1955; 1966; 1999/00; 2021 Clausura: cos55: 'Relegation Playoff Uruguay 2-1 UCR, UCR 0-3 Uruguay' e a UCR não joga 1957 (1956 não disputado); cos66: 'Uruguay 4-0 Turrialba, Turrialba 0-0 Uruguay', 'Promoted: Barrio México', Turrialba fora de 1967; cos00: 'G
+- RC5-109 (media) B rebaixados (perdedor da repescagem readmitido) — 1949: cos49 l.41-52: repescagem La Libertad 1-0 Uruguay, Uruguay 4-3 e 4-2 no desempate, e 'NB: Uruguay promoted; La Libertad were readmitted to the first level'. A regra do perdedor sem frase (_perdedor_playoff) não olha a no
 
 ## 10. Arquivos e comandos
 

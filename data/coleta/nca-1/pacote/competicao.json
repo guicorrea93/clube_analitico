@@ -1,0 +1,16 @@
+{
+ "slug": "nca-1",
+ "nome": "Campeonato Nicaraguense",
+ "nome_curto": "Nicaraguense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "NCA",
+ "pais_nome": "Nicarágua",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Nicaraguense",
+ "menu_painel": "Nicarágua · 1ª divisão",
+ "do_painel": "do Campeonato Nicaraguense",
+ "o_painel": "o Campeonato Nicaraguense",
+ "observacao": "Campeonato Nacional da Nicarágua de 1933 ao Clausura 2026, uma edição por título, como a lista de campeões da RSSSF (94 títulos): um campeão por ano até 2002/03 (de 1933 a 1984 só o campeão; anos sem campeonato sem edição), Apertura e Clausura em 2003/04 e 2004/05, um título por temporada de 2005/06 a 2016/17 (final entre os campeões do Apertura e do Clausura) e Apertura e Clausura de 2017/18 em diante."
+}

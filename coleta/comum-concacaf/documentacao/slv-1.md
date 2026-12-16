@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 6026 (6015 com placar); **gols:** 15505; **gols com autor:** 2796 (18%); **cartões:** 0.
 - **Clubes:** 73; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 111 edições; **tabelas publicadas guardadas para conferência:** 1209 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 296d91d0.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** Primera División de El Salvador de 1926 ao Clausura 2026, uma edição por título, como a lista da RSSSF (110 títulos): de 1926 a 1946 o campeonato nacional entre os campeões das zonas (final ou quadrangular); um campeão por temporada de 1948/49 a 1998/99; Apertura e Clausura de 1999/00 em diante (Clausura 2023 sem campeão). Até 1995/96 só as tabelas e as finais. Ficam fora 1924-25 (não oficiais), os títulos só da Zona Central (1931-36, 1939-41, 1944-45) e a Copa Pilsener 1998/99.
 
 ## 2. Edições, fontes e regras
@@ -556,9 +556,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/slv-1.md`):
 
-- SLV1-005 (media) C datas do mata-mata — 49 edições: Mesma causa do HON1-001. | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler() | RECONF 10/12: pacote: 0 pares de ida/volta na mesma data (eram 43). Falta: 2000 Clausura, as 4 semifinais sem 
-- SLV1-006 (alta) B rebaixados — 1999 Apertura a 2026 Clausura: RSSSF elsal2019 'Tabla Anual 2018/19 ... 12.Luis Ángel Firpo 44 ... 31 Relegated'; elsal07 '10.Indep. Nacional 1906 ... Relegated'. | SUGESTÃO: marcar 'rebaixado' no Clausura pelos 'Relegated' da Tabla Anual; mexer em: c
-- RC5-062 (media) B rebaixados (perdedor da repescagem; regressão) — 1991/92; 1997/98; 1998/99: elsalhist/elsal92 'Relegation Playoff Cojutepeque 2-1 Metapán ... Relegated: Metapán.'; elsal98 'El Roble relegated (worst overall record).'; elsal99 'Sonsonate are relegated.' | SUGESTÃO: rebaixado 1991/92 CD Metapán, 1
+- RC5-107 (media) B rebaixados (regra nova; regressão) — 1989/90: elsalhist, seção 1989/90 (l.1546-1587): só '10.Chalatenango ... Relegated'. A 1989/90 é a última edição lida da elsalhist (1990/91 em diante têm página própria) e rebaixados_do_ano() lê 'o resto da página' até um título 
+- RC5-108 (media) B rebaixados (regra nova; frase negada) — 1981: elsalhist l.1200-1201: 'CD Águila and Luis Àngel Firpo to be relegated but reprieved after accepting a points deduction for the 1982 season'; 1982 l.1251 'CD Àguila and Luis Ángel Firpo accepted a points deduction in ord
 
 ## 10. Arquivos e comandos
 

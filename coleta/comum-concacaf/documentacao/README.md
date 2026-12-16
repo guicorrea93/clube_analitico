@@ -6,19 +6,20 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Mexicano | 158 (1902/03–2026 Clausura) | 2 | 26598 | 72145 | 42825 | 92 | 119 / 30 | sim | 296d91d0 | 3 | [mex-1](mex-1.md) |
-| Campeonato Norte-Americano | 63 (1921/22–2025) | 35 | 8710 | 22417 | 30214 | 135 | 28 / 0 | não | de1f098e | 3 | [usa-1](usa-1.md) |
-| Campeonato Costarriquenho | 123 (1921–2026 Clausura) | 74 | 7063 | 2995 | 0 | 57 | 40 / 4 | sim | 296d91d0 | 2 | [crc-1](crc-1.md) |
-| Campeonato Hondurenho | 89 (1965/66–2026 Clausura) | 35 | 5389 | 2585 | 0 | 54 | 47 / 5 | sim | 296d91d0 | 1 | [hon-1](hon-1.md) |
-| Campeonato Guatemalteco | 101 (1942/43–2026 Clausura) | 48 | 6836 | 3003 | 0 | 72 | 48 / 3 | sim | 296d91d0 | 4 | [gua-1](gua-1.md) |
-| Campeonato Salvadorenho | 111 (1926–2026 Clausura) | 52 | 6026 | 2796 | 0 | 73 | 51 / 1 | não | 296d91d0 | 3 | [slv-1](slv-1.md) |
-| Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4519 | 1665 | 0 | 34 | 44 / 3 | sim | 296d91d0 | 3 | [pan-1](pan-1.md) |
-| Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | sim | de1f098e | 1 | [can-1](can-1.md) |
-| Campeonato Jamaicano | 52 (1973/74–2025/26) | 17 | 5672 | 2503 | 0 | 55 | 19 / 8 | sim | 296d91d0 | 3 | [jam-1](jam-1.md) |
-| Campeonato de Curaçao | 96 (1921–2025/26) | 60 | 2906 | 964 | 0 | 50 | 21 / 6 | sim | 296d91d0 | 2 | [cuw-1](cuw-1.md) |
-| Campeonato Haitiano | 70 (1932/33–2025/26 Clôture) | 29 | 4241 | 992 | 0 | 53 | 31 / 3 | sim | 296d91d0 | 0 | [hai-1](hai-1.md) |
-| Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2577 | 265 | 0 | 60 | 18 / 3 | não | 406145e0 | 0 | [tri-1](tri-1.md) |
-| Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4857 | 1472 | 0 | 102 | 28 / 3 | não | 296d91d0 | 7 | [sur-1](sur-1.md) |
+| Campeonato Mexicano | 158 (1902/03–2026 Clausura) | 2 | 26598 | 72145 | 42825 | 92 | 119 / 30 | sim | 48550716 | 1 | [mex-1](mex-1.md) |
+| Campeonato Norte-Americano | 63 (1921/22–2025) | 35 | 8710 | 22417 | 30214 | 135 | 28 / 0 | sim | 48550716 | 0 | [usa-1](usa-1.md) |
+| Campeonato Costarriquenho | 123 (1921–2026 Clausura) | 74 | 7063 | 2995 | 0 | 57 | 40 / 4 | sim | 48550716 | 1 | [crc-1](crc-1.md) |
+| Campeonato Hondurenho | 89 (1965/66–2026 Clausura) | 35 | 5389 | 2585 | 0 | 54 | 47 / 5 | sim | 48550716 | 0 | [hon-1](hon-1.md) |
+| Campeonato Guatemalteco | 101 (1942/43–2026 Clausura) | 48 | 6836 | 3003 | 0 | 72 | 48 / 3 | sim | 48550716 | 2 | [gua-1](gua-1.md) |
+| Campeonato Salvadorenho | 111 (1926–2026 Clausura) | 52 | 6026 | 2796 | 0 | 73 | 51 / 1 | sim | 48550716 | 2 | [slv-1](slv-1.md) |
+| Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4519 | 1665 | 0 | 34 | 44 / 3 | sim | 48550716 | 0 | [pan-1](pan-1.md) |
+| Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | sim | 48550716 | 0 | [can-1](can-1.md) |
+| Campeonato Jamaicano | 52 (1973/74–2025/26) | 17 | 5672 | 2503 | 0 | 55 | 19 / 8 | sim | 48550716 | 0 | [jam-1](jam-1.md) |
+| Campeonato de Curaçao | 96 (1921–2025/26) | 60 | 2906 | 964 | 0 | 50 | 21 / 6 | sim | 48550716 | 1 | [cuw-1](cuw-1.md) |
+| Campeonato Haitiano | 70 (1932/33–2025/26 Clôture) | 29 | 4241 | 992 | 0 | 53 | 31 / 3 | sim | 48550716 | 1 | [hai-1](hai-1.md) |
+| Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2577 | 265 | 0 | 60 | 18 / 3 | sim | 48550716 | 0 | [tri-1](tri-1.md) |
+| Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4857 | 1472 | 0 | 102 | 28 / 3 | sim | 48550716 | 7 | [sur-1](sur-1.md) |
+| Campeonato Nicaraguense | 94 (1933–2026 Clausura) | 46 | 4678 | 3389 | 0 | 48 | 37 / 0 | não | — | 0 | [nca-1](nca-1.md) |
 
 ## Pendências de todas as competições
 
@@ -80,6 +81,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **sur-1:** Vitórias sem placar ("bt", "lt") entram como vitória sem placar conhecido; os empates sem placar ("drw") ficam de fora.
 - **sur-1:** Ficam fora os torneios entre os primeiros depois da liga (Sterrentoernooi, Vierhoekstoernooi): fase 4.
 - **sur-1:** A ESPN não cobre a liga.
+- **nca-1:** 41 edições só com o campeão (1933 a 1984): a RSSSF não tem tabelas nem jogos; os anos "not played" da lista não têm edição. Fonte que resolveria: La Prensa / El Nuevo Diario da época ou a FENIFUT.
+- **nca-1:** De 1985 a 1996/97, só o campeão, o vice e as finais ou semifinais que as páginas trazem; 1997/98 e 2011/12 com a tabela publicada e parte dos jogos.
+- **nca-1:** Vitórias sem placar ("bt") entram como vitória sem placar conhecido; as que a página marca como W.O. ("forfeit", "dns") entram como W.O.
+- **nca-1:** 1989: a final da página é a de 1990 repetida; vale o campeão da lista (Diriangén) e a linha sai.
+- **nca-1:** Identidades pela lista de fundações da RSSSF (nicafound.html): Indígenas de Matagalpa = Matagalpa FC; San Francisco FC = Masachapa FC; Deportivo Jalapa e ART Jalapa, Deportivo Masachapa e San Francisco Masachapa separados. Club de Sébaco (2001/02) e Deportivo Sébaco (2014-2018) separados sem fonte que diga se são o mesmo clube.
+- **nca-1:** A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-nca-1/).
+- **nca-1:** O Apertura 2026 (nica2027.html) entra depois da final.
 
 ## Próximas competições
 

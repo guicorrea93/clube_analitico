@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 8710 (8690 com placar); **gols:** 24865; **gols com autor:** 22417 (90%); **cartões:** 30214.
 - **Clubes:** 135; **artilheiros:** 30 edições com artilheiro (37 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 981 linhas.
-- **No banco:** ainda não; **último commit do pacote:** de1f098e.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** 1ª divisão dos EUA, uma edição por título, como a lista "Division I" da RSSSF: ASL I (1921/22-1932/33, só tabelas), as duas ligas de 1967 (United Soccer Association e NPSL), NASL (1968-1984, só tabelas) e MLS (1996-2025; campeão = MLS Cup). Sem 1ª divisão de 1985 a 1995. Clubes do Canadá com país CAN.
 
 ## 2. Edições, fontes e regras
@@ -423,12 +423,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 2004: falta um DC United x New York Red Bulls (a ESPN não tem; a RSSSF só tem as tabelas).
 - Temporada 2026 da MLS: entra depois da final (18/12/2026).
 - Identidades a conferir pela revisão: Philadelphia Field Club de 1921/22 = Bethlehem Steel; os dois New York Giants da ASL (New York Soccer Club e New York Giants); os clubes da NASL separados dos da MLS com o mesmo nome.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/usa-1.md`):
-
-- USA1-008 (media) B classificação (1999 e 2002) — 1999; 2002: RSSSF usa99: DC United 32 17 6/3 6 65-43 57 (V, vitórias/derrotas no shootout, D), LA Galaxy 54; usa02 'Overall Table': LA Galaxy 28 13/3 3 6/3 44-33 51. O leitor de tabelas não lê os formatos 'W SOW/SOL L' e 'W/ETW D L/
-- USA1-010 (media) D artilheiros — 1996; 2003; 2004; 2010; 2011; 2014-2023; 2025 (e faltam 1997-2002, 2006, 2007): Chuteira de Ouro (artilharia da fase regular), Wikipédia en 'MLS Golden Boot': 1996 Roy Lassiter 27; 2010 Wondolowski 18; 2011 De Rosario 16 (por três clubes); 2014 BWP 27; 2015 Giovinco 22; 2018 Martínez 31; 2019 Vela 3
-- RC5-058 (media) B pontos (bônus inventado) — 1930: RSSSF asli 1930 e Wikipédia en '1930 American Soccer League' trazem '31 0 8 14 54 26 26 .419' (a Wikipédia repete a RSSSF); 26 pts = 2x9 + 8, 9+8+14 = 31 e .419 = 26/62: o '0' é erro de digitação de 9 | SUGESTÃO: 9 V, aj
 
 ## 10. Arquivos e comandos
 

@@ -986,3 +986,46 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
    - **RC5-059:** a data incerta fica vazia (a sugestão dava as duas saídas).
 7. **O que falta:** nada da lista. O revisor reconfere.
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue esperando o Guilherme.
+
+## Recado de fim de coleta — nca-1 — 15/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Nicaraguense (`nca-1`), 94 edições, uma por título da lista de campeões da RSSSF
+   (`nicachamp.html`, 94 títulos), de 1933 ao Clausura 2026. 4.678 jogos, 48 clubes, 13.676 gols (3.389 com autor), sem
+   cartões. Fonte: RSSSF (a ESPN não cobre a liga; o ogol só para os escudos, em `data/cache/ogol-nca-1/`). Campeão e vice
+   batem com a lista em todas as edições (Diriangén 34 títulos, Real Estelí 22, como a lista); 59 tabelas conferidas com
+   os jogos, nenhuma divergente.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Nicaraguense (nca-1), 94 edições`).
+3. **Teste de carga:** `nca-1: 94 edições, 4678 jogos, 48 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/nca-1/pacote/`;
+   - **país novo: Nicarágua (`NCA`)**, em `paises.csv`; **baixar a bandeira** (não há bandeira da Nicarágua em
+     `painel/bandeiras/`);
+   - escudos: 16 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 46 edições sem jogos (1933 a 1984, 1986 e 1992 a 1994 só com o campeão; 1994/95 com campeão e vice) e 10 com parte dos
+     jogos (a classificação é a da página ou só campeão e vice);
+   - vitórias sem placar ("bt" na página): `resultado_especial` = `wo` sem gols, com a observação "vitória ... sem placar
+     conhecido" (como no `sur-1`).
+5. **Decisões** (15/12, opção A do escopo, escolhida pelo Guilherme): a lista inteira da RSSSF; os anos "not played" sem
+   edição; Apertura e Clausura como títulos em 2003/04, 2004/05 e de 2017/18 em diante; de 2005/06 a 2016/17 um título por
+   temporada (o Apertura e o Clausura são fases; a final entre os campeões decide). Clubes pela lista de fundações da RSSSF
+   (`nicafound.html`): MINT = Walter Ferretti; Municipal Jalapa = ART Jalapa; Export Sébaco = Club Sport Sébaco; San
+   Francisco FC = Masachapa FC (San Francisco Masachapa); Indígenas de Matagalpa = Matagalpa FC; separados Deportivo Jalapa e
+   ART Jalapa, Deportivo Masachapa e San Francisco Masachapa, Real Estelí e Atlético Estelí, Chinandega FC e VCP
+   Chinandega. Homônimos com a cidade ou o país: América de Managua, Juventus de Managua, Ferrocarril de Managua, Club
+   Atlético de Managua, La Salle (Nicarágua), León (Nicarágua), UCA (Nicarágua).
+6. **O que não deu para coletar:** tabelas e jogos de 1933 a 1984 (só o campeão) e de 1985 a 1996/97 (só finais e
+   semifinais); a fase de liga de 1997/98 e de 2011/12; os artilheiros (as páginas têm listas por torneio, não lidas: ficou
+   só a contagem automática em 4 edições); hora, estádio e cartões. Fonte que resolveria: La Prensa / El Nuevo Diario da
+   época ou a FENIFUT.
+7. **Onde a revisão deve olhar primeiro:** 1989 (a final da página é a de 1990 repetida; saiu, vale a lista), 1998/99
+   (tabela da 25ª rodada, fora da conferência; classificação calculada), 1999/00 (rebaixamento do Chinandega revogado),
+   2006/07 (sem final entre os campeões na página), as edições de 2005/06 a 2016/17 (temporada com dois torneios) e as
+   identidades Club de Sébaco (2001/02) x Deportivo Sébaco (2014-2018), separados sem fonte. Varreduras do revisor
+   (`varredura.py` e `datas_repetidas.py`, com a nca-1 carregada numa cópia do banco): 72 achados, e três viraram consertos
+   (2005/06: o América x Real Estelí de 30/10, não jogado e mandado jogar de novo, saiu, e o de 16/11 ficou com a data certa;
+   1997/98: os jogos adiados sem data não herdam mais a data da rodada). O resto é esperado: edições com só campeão e vice
+   (clubes que jogaram fora da classificação), 1995/96 (o único jogo com data é da 1ª fase) e 2011/12 e 2013/14 (a lista
+   não dá vice: vale a tabela acumulada ou a calculada, e não o finalista do Clausura).
+8. **Próxima competição:** República Dominicana (`dom-1`), com o escopo antes.

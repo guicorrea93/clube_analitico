@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2906 (2871 com placar); **gols:** 8246; **gols com autor:** 964 (12%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 93 edições; **tabelas publicadas guardadas para conferência:** 682 linhas.
-- **No banco:** sim; **último commit do pacote:** 296d91d0.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** Campeonato da federação de Curaçao (C.V.B., hoje F.F.K.) de 1921 a 2025/26, uma edição por temporada, como a lista da RSSSF (92 títulos); semiprofissional desde 1974 (Sekshon Pagá, depois Promé Divishon). Os torneios não terminados (1923/24, 1939, 1946, 2023/24) entram sem campeão. A Kopa Antiano (Antilhas Holandesas, 1960-2010) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -480,7 +480,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cuw-1.md`):
 
 - RC5-055 (media) C rebaixados (regressão) — 1932; 1969/70; 1976; 2001/02; 2003/04; 2004/05; 2014; 2015; 2016: RSSSF: nedant32 'NB: Bismarck promoted, M.S.Z. relegated'; nedant70, tabela da repescagem: 'Wacker ... Relegated'; nedant76 'NB: Victory Boys promoted' (o Portugués perdeu e desistiu); nedant04 'NB: Inter Willemstad rele
-- RC5-059 (baixa) C data incerta — 2003/04: RSSSF nedant04 linhas 254-256: 'Round 18 [Apr 2?] Jong Holland 0-0 Inter [inferred]' (data com interrogação) | SUGESTÃO: deixar a data vazia ou anotar 'data incerta (Apr 2?)'; fonte: https://www.rsssf.org/tablesn/nedant0
 
 ## 10. Arquivos e comandos
 

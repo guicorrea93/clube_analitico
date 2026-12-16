@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 26598 (26535 com placar); **gols:** 76525; **gols com autor:** 72145 (94%); **cartões:** 42825.
 - **Clubes:** 92; **artilheiros:** 152 edições com artilheiro (185 linhas, com empates).
 - **Classificação final:** 158 edições; **tabelas publicadas guardadas para conferência:** 2586 linhas.
-- **No banco:** sim; **último commit do pacote:** 296d91d0.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** 1ª divisão mexicana de 1902/03 ao Clausura 2026, uma edição por título: era amadora (Primera Fuerza e Liga Mayor do Distrito Federal, 1902/03-1942/43; 1920/21 e 1921/22 com duas ligas), profissional (1943/44-1995/96, com os torneios curtos México 70, Prode 85 e México 86), Invierno e Verano (1996-2002) e Apertura e Clausura (2002 em diante). O Clausura 2020 (pandemia) e a temporada 1930/31 (cancelada) não têm campeão.
 
 ## 2. Edições, fontes e regras
@@ -677,9 +677,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mex-1.md`):
 
-- MEX1-004 (media) B/C playoff do rebaixamento dentro da tabela — 1932/33; 1968/69; 1970/71-1984/85 (14 edições): Plano de coleta 2.2 (jogos extras de rebaixamento ficam numa fase que começa por 'Desempate'); RSSSF mex72/mex73 ('Relegation playoffs'). | SUGESTÃO: renomear para 'Desempate do rebaixamento' e corrigir a fase dos 3 jogo
-- RC5-056 (media) C rebaixados (perdedor do desempate) — 1968/69; 1970/71; 1982/83: RSSSF mex69 'Jabatos Nuevo León relegated'; mex71 'Atlas relegated' e 'Relegated from first level: Atlas'; mex83 'Zacatepec relegated' | SUGESTÃO: 'rebaixado' para os três; ler a linha 'X relegated' depois da repescagem;
-- RC5-057 (media) C datas (ano da temporada) — 1959/60; 1962/63; 1964/65; 1965/66: RSSSF mex60 ('On June 24, 1959 the owner of Toluca...'; 'On July 2, 1959, the three teams of Mexico City agreed...'); mex63, mex65 e mex66 com datas sem ano a partir de [Jun 28], [Jun 4], [May 27]: a temporada começa no 
+- RC5-112 (baixa) B rebaixados (caiu em campo e ficou pela franquia) — 1987/88; 2013 Clausura: mex88 l.2200-2206: 'Relegated from first level: U.A.Tamaulipas' e 'NB: U.A. Tamaulipas had been relegated, however bought the franchise of Deportivo Neza and remains at first level'; mex2013 l.1060 'Querétaro 1.0196 Rele
 
 ## 10. Arquivos e comandos
 

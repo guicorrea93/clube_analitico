@@ -49,6 +49,8 @@ APELIDOS = {
     "usa-1": {"New York": "MetroStars"},   # 1996-1998: o NY/NJ MetroStars (hoje New York Red Bulls)
     "sur-1": {"Nishaan 42": "Nishan Forty-Two", "Surinaams Leger": "SNL", "Bintang Lair": "Bintang Lahir",
               "Botopasie": "Botopasi", "Excelsior Meerzorg": "Excelsior"},
+    # nca-1 (15/12/2026): conferidos com os clubes do pacote nos mesmos anos (2013, 2020)
+    "nca-1": {"Chinandega-ISA": "Chinandega FC", "Junior Managua": "Junior", "Juventus Managua": "Juventus"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

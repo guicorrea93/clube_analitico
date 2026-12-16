@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 6836 (6833 com placar); **gols:** 17562; **gols com autor:** 3003 (17%); **cartões:** 0.
 - **Clubes:** 72; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 1386 linhas.
-- **No banco:** sim; **último commit do pacote:** 296d91d0.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** Liga Nacional da Guatemala de 1942/43 ao Clausura 2026, uma edição por título, como a contagem oficial e a lista da RSSSF: um campeão por temporada até 1998/99, Apertura e Clausura de 1999/00 em diante (2001: Reordenamiento; Clausura 2020 sem campeão). Até 1995/96 só as tabelas. A Liga Capitalina (1919-1941) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -454,10 +454,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/gua-1.md`):
 
-- GUA1-001 (alta) A vice (torneios curtos) — 23 edições de 2001 Clausura a 2024 Apertura: Wikipédia es (Torneos cortos, coluna Subcampeón) e os próprios jogos da fase 'Final' do pacote; vice certo: 2001 Clausura (Antigua GFC), 2007 Clausura (Marquense), 2007 Apertura (Suchitepéquez), 2009 Apertura (Comunicaci
-- GUA1-005 (media) C datas do mata-mata — 52 edições: Mesma causa do HON1-001 (título com data: 'First Leg [Dec 14]'). | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler() | RECONF 10/12: pacote: 99 dos 100 pares de ida/volta na mesma data reso
-- GUA1-007 (alta) B rebaixados — 1999 Apertura a 2026 Clausura: RSSSF guat2019 'Tabla Anual 2018/19 ... 11.Chiantla Relegated, 12.Petapa Relegated' (idem nas outras páginas do ano). | SUGESTÃO: marcar 'rebaixado' no Clausura pelos 'Relegated' da Tabla Anual; mexer em: coleta/gua-1/im
-- RC5-061 (media) B rebaixados (perdedor da repescagem; regressão) — 1961/62; 1965/66; 1970/71; 1971; 1994/95: guat62 'Liguilla No Descenso ... 11.Zacapa ... Relegated'; guat65 repescagem '4.Cobán ... Relegated'; guat71a 'Repechaje ... 5.America ... Relegated'; guat71 'Juca promoted, Fegua relegated'; guat95 'Chiquimulilla are re
+- RC5-110 (media) B rebaixados (escapou no tribunal) — 2008 Clausura: guat08 l.494-497: 'NB: Universidad promoted, Heredia relegated; however, Heredia had protested against Universidad's use of two suspended players in the first leg and had it awarded 3-0 to them, thereby escaping relegati
+- RC5-111 (media) B classificação (grupo do rebaixamento fora da soma; regressão) — 1998/99: guat99 l.316-388 'Relegation Playoff', tabela acumulada de 32 jogos: 7.Cobán 44, 8.Escuintla 40, 9.Carchá 38, 10.Sacachispas 37, 11.Suchitepéquez 34, 12.Xelajú MC 26 Relegated. À parte (já em 773deb0b): a fase 'Semifinal
 
 ## 10. Arquivos e comandos
 

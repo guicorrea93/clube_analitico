@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4857 (4742 com placar); **gols:** 16453; **gols com autor:** 1472 (9%); **cartões:** 0.
 - **Clubes:** 102; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 86 edições; **tabelas publicadas guardadas para conferência:** 594 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 296d91d0.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** A liga da federação oficial (S.V.B., filiada à FIFA), de 1923/24 a 2025/26, como a lista de campeões da RSSSF (83 títulos). Ficam fora as tentativas anteriores (1914/15 a 1921), os títulos da R.K.S.C. (1922 e 1923) e as ligas das federações rivais (K.V.B./N.G.V.B. 1924-1955, U.V.V. 1932/33).
 
 ## 2. Edições, fontes e regras
@@ -505,13 +505,13 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sur-1.md`):
 
-- SUR1-002 (alta) B classificação (clube perdido) — 1999/00; 2025/26: RSSSF suri00, linhas 18-25: " 8. SV Moengotapoe 26 9 7 9 34-37 34", "14. De Rest 26 1 3 21 35-97 6 Relegated" (espaço depois do ponto); suri2026: " 5.Transvaal 24 8 5 10 31-32 30" (V+E+D = 23: erro da página; 30 pts = 8-
 - SUR1-003 (media) B classificação menor que a tabela da página — 1963/64; 1973/74; 1975/76 (talvez 1956, 1957/58, 1961, 1969, 1976/77): RSSSF suri63, linhas 156-209 ("Reported Table (Dec 16)" com os 9, "Top Final Table" com os 3 de cima, "Relegated: Coronie Boys, N.A.K.S."); suri75, linhas 136-147 (tabela de 10 da 1ª fase; os 4 de baixo foram à promoção/
-- RC5-065 (media) B classificação (linha errada) — 1961: RSSSF suri61 linha 30: ' 9.De Ster 16 0 1 15 16-72 -1 [-2] Relegated' (o leitor comum não lê ponto negativo; a coleta deixou como pendência) | SUGESTÃO: De Ster 16j 0-1-15 16-72, -1 pt com ajuste -2, rebaixado; fonte: ht
-- RC5-066 (alta) C/A jogos de outra competição e pódio — 1973/74: RSSSF suri73: o triangular decide a vaga (Jai Hind 'Promoted'); 'Final Table: 1.Transvaal 31 Champions, 2.Robinhood 23, 3.M.V.V. 21, 4.Tuna 20, 5.Leo Victor 19, 6.Voorwaarts 18, 7.P.V.V. 14, 8.Jai Hind 12 Relegation Play
-- RC5-067 (alta) A pódio (3º lugar) — 1969: RSSSF suri69 linhas 158-167: 'Final Table (Nov 27): 3.Leo Victor 17 9 4 4 35-18 22 / Robinhood 17 10 2 5 38-20 22' e 'Third Place Playoff [Nov 30] Leo Victor 4-2 Robinhood' | SUGESTÃO: 3º Leo Victor, 4º Robinhood (bronze
-- RC5-068 (media) C jogos de outra competição — 1953; 1960: RSSSF suri53 linhas 75-80: 'N.G.V.B. 1953/54 / Final Match [Feb 7, 1954] N.A.K.S. 4-1 Sonny Boys / Champions: N.A.K.S.' (outra federação); suri60 linhas 73-74: 'Friendly Match [Jan 14, 1961] Leo Victor 7-2 Robinhood' | S
-- RC5-069 (media) C jogos anulados e de outra competição — 1955/56: RSSSF suri55: Eerste Klasse 1955 'NB: competition abandoned ... all results annulled'; 'Knock-out competitie 1955' é torneio à parte (NB da página: a final não é 'championship playoff'); 'Stadskampioenschap 1955/56' com 
+- RC5-114 (media) B rebaixados (regressão) — 1950/51: RSSSF suri51 l.139-151: 'Promotion/Relegation Playoff ... Second Leg [Aug 26] P.V.V. - Xerxes / NB: result not known ...; Xerxes were promoted but P.V.V. remained at the top level' | SUGESTÃO: P.V.V. sem 'rebaixado' (a r
+- RC5-115 (media) B classificação (tabela parcial no lugar da final; regressão) — 1976/77; 1977/78: RSSSF suri77 l.117-122 (Championship Playoff Final Table), l.51-57 (Grupo A, Jan 10), l.80-86 (Grupo B, Jan 10: Transvaal 13, M.V.V. 8, Santos 7, Leo Victor 5, Paloeloe 3), l.138 'Relegated: Coronie Boys, Paloeloe'; suri
+- RC5-116 (media) A vice sem prova (regressão) — 1956: RSSSF suri56 l.46-53 'Table (at halfway stage): 1.Robinhood 5 5 0 0 10, 2.Voorwaarts 5 4 0 1 8, 3.Transvaal...' e l.77 'Champions: Robinhood'; surichamp l.159 '1956 Robinhood' sem vice | SUGESTÃO: vice vazio em 1956 (edi
+- RC5-117 (baixa) B rebaixados e jogo anulado — 1926: RSSSF suri26: '-.Transvaal withdrew; all results annulled' e 'Ajax awd Transvaal [annulled; awarded 5-0, Transvaal dns]'; 'NB: Excelsior and Transvaal were relegated because of their withdrawals, but readmitted in Apr 19
+- RC5-118 (baixa) B rebaixados e linha do campeão — 1955/56: RSSSF suri55 l.177 'NB: Billiton S.C., N.A.K.S. and P.V.V. relegated' (o nome da frase tem ' S.C.'); l.172-174 'Top Final Table: 1.Robinhood 8 6 1 1 39- 8 13 Champions' | SUGESTÃO: Billiton rebaixado (casar 'Billiton S.C
+- RC5-119 (media) A pódio (3º lugar; antigo, não é regressão) — 1962: RSSSF suri62 l.168-180 'Table (Dec 3): 3.Voorwaarts 14 7 2 5 28-25 16 / 4.Coronie Boys 13 7 3 3 25-16 15 [-2]' e 'NB: Coronie Boys 2 points deducted for walking off with 15 minutes left to play' | SUGESTÃO: Coronie Boys 
 
 ## 10. Arquivos e comandos
 

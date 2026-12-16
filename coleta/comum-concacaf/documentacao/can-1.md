@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 922 (922 com placar); **gols:** 2525; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 28; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 15 edições; **tabelas publicadas guardadas para conferência:** 111 linhas.
-- **No banco:** sim; **último commit do pacote:** de1f098e.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** As três ligas profissionais nacionais do Canadá, como a lista da RSSSF: Canadian Professional Soccer League (1983), Canadian Soccer League (1987-1992) e Canadian Premier League (2019-2026). Ficam fora a National Soccer League e as que a seguiram (regionais, de Toronto) e os clubes canadenses da MLS (no usa-1).
 
 ## 2. Edições, fontes e regras
@@ -219,10 +219,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Quase sem autores de gol: as páginas da CPL trazem só a lista de artilheiros da temporada, não os autores por jogo.
 - CPL 2026 só do ogol: conferir com a página da RSSSF quando ela sair.
 - Fora do can-1 (decisão de 25/11): a National Soccer League (1922-1997) e as ligas que a seguiram (1998-2025), regionais (Toronto); podem entrar na fase 4.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/can-1.md`):
-
-- CAN1-007 (baixa) C datas (ogol) e playoffs sem data — 2025; 2026: Transfermarkt CPL 2026 (saison_id 2025): 112 de 112 placares iguais; 69 datas iguais, 39 com 1 dia (fuso), 4 com 2 dias. | SUGESTÃO: conferir as 4 no canpl.ca e pôr as datas dos playoffs de 2025 (títulos da RSSSF can2025
 
 ## 10. Arquivos e comandos
 

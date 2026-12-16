@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4241 (4181 com placar); **gols:** 7494; **gols com autor:** 992 (13%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 669 linhas.
-- **No banco:** sim; **último commit do pacote:** 296d91d0.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** Coupe Vincent (1932/33 a 1971, o campeonato nacional entre os campeões regionais) e Championnat National (1987/88 a 2025/26, com os torneios de cada ano como edições à parte), como a lista da RSSSF. Ficam fora o Championnat de Port-au-Prince (liga da capital), o Trophée des Champions e o Super Huit.
 
 ## 2. Edições, fontes e regras
@@ -398,6 +398,10 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 1987/88 a 1997 só com o campeão ou com parte dos jogos (1992/93: só os do grupo do FICA); 1999 a 2001, 2011 e 2012 só com as tabelas. Fonte que resolveria: Le Nouvelliste da época ou a FHF.
 - O Championnat de Port-au-Prince (1912-1989) fora do hai-1: liga da capital (regional), fase 4.
 - A ESPN não cobre a liga do Haiti.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/hai-1.md`):
+
+- RC5-113 (baixa) B classificação (D-02, jogo fora da soma) — 2017 Clôture; 2018 Clôture: RSSSF haiti2018 l.545-547 'Playoff [Dec 27] Arcahaie 1-2 Don Bosco' (a 2ª final foi abandonada); haiti2017 l.527-528 'Playoff [Dec 17] Racing G 2-0 Mirebalais' (desempate da semifinal): são jogos do mata-mata, não bônus 
 
 ## 10. Arquivos e comandos
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 5672 (5651 com placar); **gols:** 13356; **gols com autor:** 2503 (19%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 451 linhas.
-- **No banco:** sim; **último commit do pacote:** 296d91d0.
+- **No banco:** sim; **último commit do pacote:** 48550716.
 - **Observação da competição:** National League (hoje Jamaica Premier League) de 1973/74 a 2025/26, uma edição por temporada, como a lista da RSSSF (50 títulos; 1978/79 e 2019/20 abandonadas, sem campeão). Até 1996/97 só as finais (quando a página tem) ou só o campeão e o vice. O All-Island Championship (1933/34 e 1951/52) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -347,12 +347,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 1998/99 a 2002/03: jogos só com o resultado (sem placar) na página, fora dos jogos; 2011/12 só com a tabela.
 - Hazard United de May Pen separado do Portmore United (regra do plano); a RSSSF conta os 8 títulos juntos.
 - A ESPN não cobre a liga; o ogol tem a liga (`/competicao/liga-jamaicana`) e pode completar hora e data num passo futuro.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jam-1.md`):
-
-- JAM1-002 (alta) A/B pódio (3º e 4º lugar) — 2009/10; 2012/13; 2018/19; 2021; 2022; 2023/24 (e semifinalista abaixo do 4º em 1999/00 e 2017/18): Wikipédia en "Jamaica Premier League", tabela "Finalists by Season" (3º/4º): 2009/10 Waterhouse/St. George's; 2012/13 Portmore/Arnett; 2018/19 Cavalier 1-0 Mount Pleasant; 2021 Tivoli 1-1 (4-3 pen) Mount Pleasant; 2022 C
-- RC5-063 (alta) C classificação soma jogos fora da tabela (regressão) — 2000/01 a 2012/13 (10 edições): RSSSF jam2013, Championship Playoff Final Table: Harbour View 38j 73, Waterhouse 65, Portmore 58 (+15), Arnett 58 (+1), Boys' Town 57; as finais de turno não estão na tabela (plano 2.2: fase 'Desempate' fica fora da tabe
-- RC5-064 (baixa) C data herdada — 1997/98: RSSSF jam98 linhas 156-157: 'Mid-season Final [not league match] / Arnett abd Waterhouse [abandoned at 0-2 in 55']' sem data; a data e a rodada vêm do 'Round 13 [Dec 21]' de cima | SUGESTÃO: data e rodada vazias nesse jo
 
 ## 10. Arquivos e comandos
 
