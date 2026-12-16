@@ -1,0 +1,14 @@
+C:\Users\guilhermecorrea\Downloads\Gui\GitHub\clube_analitico\revisao\SWE1\comparar_matriz_sv.py:1: SyntaxWarning: invalid escape sequence '\ '
+  """Revisão SWE1: matriz de resultados ("Resultattabell", Hemma \ Borta) da Wikipédia sv x jogos da liga do pacote, todas
+Counter({'células': 16476, 'iguais': 16434, 'sem jogo no pacote': 30, 'PLACAR': 12, 'sem matriz': 1})
+1920 {'células': 792, 'iguais': 792}
+1930 {'células': 1297, 'iguais': 1297}
+1940 {'células': 1320, 'iguais': 1319, 'diferentes': 1}
+1950 {'células': 1056, 'iguais': 1056}
+1960 {'células': 1320, 'iguais': 1320}
+1970 {'células': 1669, 'iguais': 1666, 'diferentes': 3}
+1980 {'células': 1420, 'iguais': 1420}
+1990 {'células': 1586, 'iguais': 1586}
+2000 {'células': 1936, 'iguais': 1900, 'diferentes': 6}
+2010 {'células': 2400, 'iguais': 2399, 'diferentes': 1}
+2020 {'células': 1680, 'iguais': 1679, 'diferentes': 1}

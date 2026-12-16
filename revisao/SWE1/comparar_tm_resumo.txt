@@ -1,0 +1,59 @@
+1926/27	PARCIAL	tm 6 jogos, pacote 132
+1928/29	PARCIAL	tm 6 jogos, pacote 132
+1929/30	PARCIAL	tm 6 jogos, pacote 132
+1930/31	PARCIAL	tm 6 jogos, pacote 132
+1931/32	PARCIAL	tm 12 jogos, pacote 132
+1932/33	PARCIAL	tm 6 jogos, pacote 132
+1933/34	PARCIAL	tm 14 jogos, pacote 110
+1934/35	PARCIAL	tm 12 jogos, pacote 132
+1935/36	PARCIAL	tm 6 jogos, pacote 132
+1936/37	PARCIAL	tm 14 jogos, pacote 132
+1937/38	PARCIAL	tm 6 jogos, pacote 132
+1938/39	PARCIAL	tm 6 jogos, pacote 132
+1939/40	PARCIAL	tm 6 jogos, pacote 132
+1940/41	PARCIAL	tm 60 jogos, pacote 132
+1941/42	PARCIAL	tm 6 jogos, pacote 132
+1942/43	PARCIAL	tm 6 jogos, pacote 132
+1943/44	PARCIAL	tm 90 jogos, pacote 132
+1945/46	PARCIAL	tm 72 jogos, pacote 132
+1946/47	PARCIAL	tm 6 jogos, pacote 132
+1947/48	PARCIAL	tm 6 jogos, pacote 132
+1948/49	PARCIAL	tm 6 jogos, pacote 132
+1949/50	PARCIAL	tm 36 jogos, pacote 132
+1950/51	PARCIAL	tm 6 jogos, pacote 132
+1951/52	PARCIAL	tm 18 jogos, pacote 132
+1952/53	PARCIAL	tm 6 jogos, pacote 132
+1953/54	PARCIAL	tm 6 jogos, pacote 132
+1954/55	PARCIAL	tm 18 jogos, pacote 132
+1956/57	PARCIAL	tm 6 jogos, pacote 132
+1957/58	PARCIAL	tm 12 jogos, pacote 198
+1959	PARCIAL	tm 12 jogos, pacote 132
+1960	PARCIAL	tm 60 jogos, pacote 132
+1961	PARCIAL	tm 24 jogos, pacote 132
+1963	PARCIAL	tm 30 jogos, pacote 132
+1964	PARCIAL	tm 6 jogos, pacote 132
+1966	PARCIAL	tm 54 jogos, pacote 132
+1967	PARCIAL	tm 18 jogos, pacote 132
+1968	PARCIAL	tm 6 jogos, pacote 132
+1969	PARCIAL	tm 42 jogos, pacote 132
+1970	PARCIAL	tm 54 jogos, pacote 132
+1971	PARCIAL	tm 18 jogos, pacote 132
+1972	PARCIAL	tm 6 jogos, pacote 132
+1973	PARCIAL	tm 7 jogos, pacote 182
+1974	PARCIAL	tm 14 jogos, pacote 182
+1975	PARCIAL	tm 7 jogos, pacote 182
+1977	PARCIAL	tm 7 jogos, pacote 182
+1978	PARCIAL	tm 7 jogos, pacote 182
+1980	PARCIAL	tm 7 jogos, pacote 182
+1996	PARCIAL	tm 7 jogos, pacote 182
+1997	PARCIAL	tm 56 jogos, pacote 182
+Counter({'casados': 7666, 'data igual': 6947, 'só o tm tem data': 396, 'data ±1': 201, 'data dif': 121, 'placar dif': 6, 'sem par': 2})
+1920 {'casados': 396, 'placar ok': 396, 'só o tm tem data': 396}
+1940 {'casados': 132, 'placar ok': 132, 'data igual': 132}
+1950 {'casados': 132, 'placar ok': 132, 'data igual': 132}
+1960 {'casados': 264, 'placar ok': 263, 'data igual': 263, 'placar dif': 1, 'data dif': 1}
+1970 {'casados': 362, 'placar ok': 359, 'data igual': 360, 'placar dif': 3, 'data dif': 2}
+1990 {'casados': 364, 'placar ok': 363, 'data ±1': 80, 'data igual': 254, 'data dif': 30, 'placar dif': 1}
+2000 {'casados': 1936, 'placar ok': 1935, 'data igual': 1757, 'data ±1': 104, 'data dif': 75, 'placar dif': 1}
+2010 {'casados': 2400, 'placar ok': 2400, 'data igual': 2373, 'data ±1': 13, 'data dif': 13}
+2020 {'casados': 1680, 'placar ok': 1680, 'data igual': 1676, 'data ±1': 4}

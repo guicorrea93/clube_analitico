@@ -246,10 +246,12 @@ Mais tarde no mesmo dia: 1ª revisão da Líbia (`lby-1`, cc1fde25): 22 achados,
 O agente 1 publicou às 10h (087f7812) 9 ligas novas sem a 1ª revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1, nca-1,
 qat-1, tga-1) e recarregou as outras: os altos da civ-1, cro-1, dom-1 e lby-1, o RC5-128 do hun-1 e as regressões de hoje
 (ex.: RC5-121, RC5-130) estão no ar. O Guilherme decidiu em 16/12: liga nova só vai ao site depois da 1ª revisão.
-Decisões D-75 a D-89 respondidas em 16/12 (recomendação em todas). A CONCACAF ainda não fez os consertos de 15/12 e
+Ainda em 16/12: 1ªs revisões da Tailândia (`tha-1`, 68fa7a24: 22 achados, 1 alto, o Uthai Thani com os títulos do Air
+Force) e da Suécia (`swe-1`, 78b3208c: 19 achados, 1 alto, semifinais da copa de 1919 como quartas). Nenhuma das duas no
+site. Decisões D-75 a D-95 respondidas em 16/12 (recomendação em todas). A CONCACAF ainda não fez os consertos de 15/12 e
 coletou a nca-1, a dom-1 e a guy-1 com o código antigo; a lby-1 (África, cc1fde25) está em 1ª revisão.
 
-`achados.csv` em 16/12: 1567 achados, 297 abertos (22 altos, 124 médios, 151 baixos), 1125 corrigidos,
-145 `nao-e-erro`. Abertos por dono: banco e painel 75, Brasil 70, CONCACAF 33, África 54,
-Europa 32, América do Sul 26, Oceania 5, Ásia 2. Recados: seções de 16/12 de `recado-rc6-2026-12-15.md`.
+`achados.csv` em 16/12: 1608 achados, 330 abertos (24 altos, 143 médios, 163 baixos), 1125 corrigidos,
+153 `nao-e-erro`. Abertos por dono: banco e painel 76, Brasil 70, CONCACAF 33, África 54,
+Europa 48, América do Sul 26, Oceania 5, Ásia 18. Recados: seções de 16/12 de `recado-rc6-2026-12-15.md`.
 Scripts: `revisao/RC6/<grupo>/`, `revisao/CIV1`, `revisao/CRO1`, `revisao/DOM1`; brutos: `revisao/RC6/brutos/`.

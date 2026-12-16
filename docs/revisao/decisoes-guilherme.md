@@ -158,11 +158,13 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
   D-82 A; D-83 A; D-84 A; D-85 A; D-86 A.
 - **D-87 a D-89 (Líbia):** recomendação: D-87 a) b) c) juntar, d) e) separados (e a repescagem de 2021/22 fora); D-88 A;
   D-89 A (escopo desde 1963/64 e 1978/79 sem campeão, com a votação do Darnes na observação).
+- **D-90 a D-95 (Tailândia e Suécia):** recomendação: D-90 B (Uthai Thani separado do Royal Thai Air Force; 1997 e 1999
+  ficam com o Air Force); D-91 A; D-92 A; D-93 A; D-94 B (1982-1990 só com os jogos da liga, ordem pela D-02); D-95 a A e
+  b A.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
 
-Nenhuma decisão esperando resposta.
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -1207,6 +1209,116 @@ pela D-29 a.
 - **Opções:** A) confirmar as duas coisas; B) dar o título de 1978/79 ao Darnes.
 - **Prova:** https://www.rsssf.org/tablesl/libchamp.html ; a Wikipédia fr também dá "non terminé".
 - **Recomendação:** A (é a D-31 e a D-44; o revisor concorda). Ids: LBY1-022.
+
+## Decisões novas (16/12/2026, Tailândia e Suécia)
+
+1ªs revisões do Campeonato Tailandês (`tha-1`, 68fa7a24) e do Sueco (`swe-1`, 78b3208c). **Todas respondidas em 16/12:
+recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-90 | Tailândia | Uthai Thani = Royal Thai Air Force (vaga vendida em 2019)? | B: separar; 1997 e 1999 ficam com o Air Force (**respondida 16/12: recomendação**) |
+| D-91 | Tailândia | Sinthana = BBCU? | A: juntar (**respondida 16/12: recomendação**) |
+| D-92 | Tailândia | SET/BMA = Rattana Bundit (RBAC)? | A: juntar (**respondida 16/12: recomendação**) |
+| D-93 | Tailândia | "Sisaket United" de 2014-2017 = Esan United (Sisaket FC)? | A: juntar (**respondida 16/12: recomendação**) |
+| D-94 | Suécia | 1982-1990: números da classificação só com os jogos da liga (ordem pela D-02)? | B: só a liga (**respondida 16/12: recomendação**) |
+| D-95 | Suécia | a) IF Gothia de 1917 = Kalmar FF? b) IF Svithiod de Helsingborg separado do de Estocolmo? | a) A; b) A (**respondida 16/12: recomendação**) |
+
+Todas são de identidade de clube (regra D-29 a). Pacote do commit 68fa7a24 (coleta Ásia). A tha-1 está no banco local e
+não está no site: nada disso está no ar.
+
+#### D-90 (THA1-D1) Uthai Thani = Royal Thai Air Force (Air Force United)?
+- **Hoje:** um clube só, "Uthai Thani", com os títulos de 1997 e 1999 e os vices de 1998 e 2000 do Royal Thai Air Force
+  (e as temporadas de 2014 e 2018 do Air Force Central). A coleta seguiu a Wikipédia en ("formed in 1937 as the Royal
+  Thai Air Force; rebranded as Uthai Thani... following the owner's decision to change the club's name and relocate").
+- **Opções:** A) como está (mudança de cidade e de nome do mesmo clube, D-29 a 1); B) separar: "Royal Thai Air Force"
+  (Air Force United, 1996/97 a 2018, com os 2 títulos) e "Uthai Thani" (2023/24 em diante), como venda da vaga (D-29 a 2).
+- **Prova:** Wikipédia th do Air Force United, 25/12/2019: "มีการขายสิทธิ์การทำทีมให้กับนายชาดา ไทยเศรษฐ์" (vendeu o
+  direito de fazer o time ao deputado Chada Thaiset, de Uthai Thani) "ถือเป็นการปิดฉาก 73 ปีของตำนานทีมบอล" (fim dos 73
+  anos do time); a própria en cita a Thai PBS: "แอร์ฟอร์ซ ขายสิทธิ์ทำทีมเปลี่ยนชื่อเป็น อุทัยธานี เอฟซี" (Air Force VENDE
+  o direito e vira Uthai Thani FC) https://news.thaipbs.or.th/content/287402 ; a th do Uthai Thani dá a fundação em 2010
+  (Uthai Thani Forest, clube do mesmo Chada) e 2019, e os títulos dela são só da T2 e T3
+  (https://th.wikipedia.org/wiki/สโมสรฟุตบอลอุทัยธานี); a Força Aérea montou outro time em 2019. O transfermarkt separa
+  "Air Force United FC (1937-2019)" e "Uthai Thani FC"; o Soccerway separa "Air Force Central" e "Uthai Thani". A lista de
+  campeões da th liga os títulos de 1997 e 1999 ao artigo do Air Force United, não ao do Uthai Thani.
+- **Recomendação:** B. É o mesmo caso do Krung Thai Bank / Bangkok Glass, que a coleta já separou (venda do direito de
+  jogar a liga), e a regra do Pas Hamedan (15/12): sem prova de continuidade, separado. Ids: THA1-001.
+
+#### D-91 (THA1-D2) Sinthana = BBCU?
+- **Hoje:** separados. Motivo da coleta: "na fusão de 2004 o Chula-Sinthana ficou com a história do Chula, fundado em 1976
+  como Bangtoey".
+- **Opções:** A) juntar: BBCU (Bangtoey 1976 > Sinthana 1990 > Chula-Sinthana 2004 > Chula United 2008 > BBCU 2011),
+  com o título de 1998 e o vice de 1997; B) como está.
+- **Prova:** o "Bangtoey" de 1976 é a origem do Sinthana, não do Chula: Wikipédia th do BBCU, "ก่อตั้ง พ.ศ. 2519 ในชื่อ
+  ทีมฟุตบอลบางเตย / พ.ศ. 2533 ในชื่อ สโมสรสินธนา", dono "สมาคมสโมสรสินธนา", "คว้าแชมป์ไทยพรีเมียร์ลีก 1 ครั้ง" sob o
+  nome Sinthana, e "é outro clube que o Chamchuri United, que veio do Chulalongkorn University FC"
+  (https://th.wikipedia.org/wiki/สโมสรฟุตบอลบีบีซียู ; "สโมสรฟุตบอลสินธนา" redireciona para lá); Wikipédia en do BBCU (o
+  arquivo que a coleta baixou, data/coleta/tha-1/wikipedia/clubes/BBCU_F.C..txt): "BBCU's predecessor, Sinthana FC... won
+  one Thai League 1 title"; o Soccerway chama o Sinthana de "BBCU" de 2000 a 2003/04; o transfermarkt dá "Big Bang Chula
+  United (1976-2017)".
+- **Recomendação:** A (D-29 a 4: a fusão continua o clube cuja história o novo assumiu, e é a do Sinthana). Ids: THA1-002.
+
+#### D-92 (THA1-D3) Bangkok Metropolitan Administration (SET) = Rattana Bundit (RBAC)?
+- **Hoje:** SET = BMA juntos (1996/97 a 2000); Rattana Bundit (2001/02) à parte; a coleta deixou "a confirmar".
+- **Opções:** A) um clube só (SET 1992 > BMA 1997 > Rattana Bundit 2001 > RBAC), nome de exibição "RBAC" (o último);
+  B) como está.
+- **Prova:** Wikipédia th do RBAC: a BMA "เทคโอเวอร์ทีม ในปี 2540" (comprou o time do SET em 1997) e o time "ตกชั้นใน
+  ฤดูกาล 2544/45 ซึ่งเป็นปีแรกที่รวมทีมเข้ากับทาง มหาวิทยาลัยรัตนบัณฑิต" (caiu em 2001/02, o primeiro ano junto com a
+  Universidade Rattana Bundit); a lista de resultados do artigo põe 1996/97 a 2001/02 no mesmo clube
+  (https://th.wikipedia.org/wiki/สโมสรฟุตบอลอาร์แบค); o artigo da temporada th de 1997 diz do "กรุงเทพมหานคร เอฟซี"
+  "renomeado do SET porque a BMA passou a administrar"; o Soccerway dá "RBAC FC" em 2000 e em 2001/02; a lista de campeões
+  da th liga o vice de 1996/97 ao artigo do RBAC. A Wikipédia en (infobox "founded 1992 as SET") também junta.
+- **Recomendação:** A (troca de dono e de nome na mesma cidade, D-29 a 3). Coerência: se a compra do SET pela BMA é o
+  mesmo clube (como a coleta fez), a entrada da universidade no ano seguinte também é. Ids: THA1-003.
+
+#### D-93 (THA1-D4) Sisaket de 2014 a 2017 = Esan United (Sisaket FC)?
+- **Hoje:** "Esan United" (Sisaket FC 2010-2011, Esan United 2012-2013) e "Sisaket United" (2014-2017) separados; a coleta
+  diz que o de 2014 em diante é "o clube novo de Sisaket".
+- **Opções:** A) um clube só (Sisaket FC, 1999), com Esan United como nome de 2012-2013 e a cidade de cada época; B) como
+  está.
+- **Prova:** o Sisaket United (fundado em 2012) jogou a Regional League Division 2 e a T3, nunca a 1ª divisão
+  (https://en.wikipedia.org/wiki/Sisaket_United_F.C.); o artigo en do Sisaket F.C. (que a coleta baixou): "In 2013... causing
+  the club return to Sisaket... The club returned to the Thai Premier League in 2014, returning to their old name of
+  Sisaket"; a th diz o mesmo (https://th.wikipedia.org/wiki/สโมสรฟุตบอลศรีสะเกษ); os artigos en das temporadas 2014 a 2017
+  ligam o "Sisaket" ao Sisaket F.C.; transfermarkt "Sisaket FC (1999-2022)" em 2014-2017; Soccerway "Sisaket" de 2010 a 2017.
+- **Recomendação:** A (fato, não escolha: as fontes da própria coleta dizem isso). Ids: THA1-004.
+
+#### D-94 (SWE1-D1) Sueco 1982 a 1990: números da classificação com ou sem os jogos do play-off do título
+- **Hoje:** a classificação traz só os 22 jogos da liga (a Allsvenskan). Os jogos do play-off (quartas, semifinais e final,
+  de 2 a 8 por clube) ficam como fases à parte, fora dos números. O campeão e o vice do play-off estão em 1º e 2º, e o
+  resto vem pela ordem da liga.
+- **Opções:**
+  - A) a D-02 ao pé da letra: números = soma de todos os jogos da edição (liga e play-off; o campeão de 1982 fica com
+    28 jogos), como na Série A antiga (SA-015);
+  - B) números só da liga, como as fontes publicam a tabela (Wikipédia sv e en, RSSSF), com o play-off como fase à parte.
+    A ordem segue a D-02 nas duas opções (campeão, vice, perdedores das semifinais, das quartas, depois o resto da liga:
+    SWE1-004).
+- **Prova:** https://sv.wikipedia.org/wiki/Fotbollsallsvenskan_1984 (tabela da liga e "SM-slutspel" à parte);
+  https://www.rsssf.org/tablesz/zwedhist.html (tabela da liga e o play-off embaixo);
+  https://sv.wikipedia.org/wiki/Svenska_m%C3%A4stare_i_fotboll ("1982–1990 – SM-slutspel": o vencedor da liga era só
+  "seriesegrare"; medalhas de ouro, prata e bronze para os dois perdedores das semifinais).
+- **Recomendação:** B. Nenhuma fonte publica uma tabela somada: a D-02 nasceu de ligas em que a federação publica a
+  "reclasificación". Aqui a tabela publicada é a da liga, e é o que a coleta já faz. Só a ordem muda (SWE1-004). Se a
+  campanha da ordem contar só os pontos da liga, mudam só os de 1984 (3º a 6º).
+- **Ids:** SWE1-004.
+
+#### D-95 (SWE1-D2) Sueco, copa (1905 e 1917): identidade de dois clubes
+- **Hoje:** a) o "IF Gothia" que perdeu por W.O. para o IK Sleipner em 1917 é um clube à parte, com cidade Gotemburgo;
+  b) o "IF Svithiod" de Helsingborg (Väsby FK 10-2, 04/06/1905) está junto com o IF Swithiod de Estocolmo.
+- **Opções:**
+  - a) A: IF Gothia de 1917 = Kalmar FF (nome de época "IF Gothia", cidade Kalmar); B: separado, como hoje (com a cidade
+    corrigida para Kalmar);
+  - b) A: IF Svithiod (Helsingborg) num cadastro próprio; B: junto com o IF Swithiod, como hoje.
+- **Prova:** a) https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1917 (chave "[[Kalmar FF|IF Gothia]]";
+  nota "IF Gothia från Kalmar tvingades lämna wo till IK Sleipner"); https://sv.wikipedia.org/wiki/Kalmar_FF (fundado em
+  1910 como IF Göta, IF Gothia desde 1912, Kalmar IS em 1918 com a fusão com o IFK Kalmar, Kalmar FF em 1927; o clube
+  conta a fundação de 1910). b) https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapet_i_fotboll_1905 ("[[IF Svithiod]]
+  ([[Helsingborg]])" no jogo de Skånes Väsby, e o IF Swithiod de Estocolmo na mesma rodada);
+  https://sv.wikipedia.org/wiki/IF_Swithiod ("idrottsförening i Stockholm, bildad 1900").
+- **Recomendação:** a) A, pela D-29 a (troca de nome na mesma cidade = mesmo clube; a fusão de 1918 assume a história do
+  IF Gothia, e a coleta já pôs o "Kalmar IS" de 1919 a 1923 no Kalmar FF). b) A: são duas cidades e os dois jogam a mesma
+  rodada de 1905. É um erro de cadastro, mais do que uma escolha.
+- **Ids:** SWE1-010 (a), SWE1-009 (b).
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 
