@@ -24,6 +24,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Paraense | 114 (1908–2026) | 4659 | 3581 | 0 | 67 | 275 / 109 | sim (114 edições, 4659 jogos) | 5 | [bra-pa-1](bra-pa-1.md) |
 | Campeonato Mato-Grossense | 88 (1936–2026) | 4019 | 2288 | 0 | 71 | 187 / 74 | sim (88 edições, 4019 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
 | Campeonato Amazonense | 110 (1914–2026) | 3755 | 2787 | 0 | 47 | 177 / 66 | sim (110 edições, 3755 jogos) | 5 | [bra-am-1](bra-am-1.md) |
+| Campeonato Potiguar | 107 (1919–2026) | 5725 | 2443 | 0 | 51 | 229 / 131 | não | 5 | [bra-rn-1](bra-rn-1.md) |
 
 Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 1937-2025, pedido do agente 1; `coleta/bra-serie-a-artilheiros/montar.py`, relatório `docs/coleta/bra-serie-a-artilheiros.md`). A Série A e a Série B são do agente 1 (`serie_b/`).
 
@@ -116,6 +117,11 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 - **bra-am-1:** Base do ogol: 1914 (a página da RSSSF só tem 2 jogos) e 2018 (a página só tem o começo, em todas as cópias); 2025 sem página. 1999: a Copa Amazonas (pré-temporada) sai; 2020: o 2º turno cancelado (pandemia) sai e o título é do 2º campeonato. 1976 e 1991: 4 jogos que só o ogol tem ficaram de fora.
 - **bra-am-1:** RSSSF: o site ficou fora do ar em 02/12 (a cópia do Internet Archive de 1963 era uma página de verificação de robô); as páginas do pacote vieram do site depois que ele voltou.
 - **bra-am-1:** Tabelas divergentes a explicar (68, contra 175 que batem; a maioria em 1976-1987). Autores dos gols: 26%. Cartões: só jogo a jogo, pela ficha do ogol.
+- **bra-rn-1:** Escopo de 16/12/2026: 1919 a 2026, 107 edições (fora 1918, não terminado, 1942, cancelado pela guerra, e 2027). 12 edições sem jogos (1921-1926, 1935-1938, 1940, 1946), só com campeão e vice (importar.PODIO_SEM_JOGOS). 1925: título dividido entre Alecrim e ABC (D-07). 1941 e 1945 pelo Futebol Nacional (D-60; sem página da RSSSF).
+- **bra-rn-1:** Vice pela maioria das três listas (RSSSF, Futebol Nacional e Wikipédia): VICE_PELA_WIKI, VICE_PELA_TABELA e VICES_MANUAIS (1997, 1998, 2002). 1921 e 1924 sem vice (dividido ou sem acordo).
+- **bra-rn-1:** Identidade: o Centro Esportivo Natalense é o Atlético Potiguar; três Potiguar (Mossoró, Parnamirim e o Potyguar Seridoense, de Currais Novos); o Santa Cruz de Natal até 1966 e o Força e Luz de 1932-1941 são clubes à parte (as fichas do ogol são de 1965 e 1966); o CAP de 2000-2004 é o Atlético Piranhas. A revisar: o Natal Sport Club (1927) e o Sport Club Natal (1928-1936), separados sem fonte que os junte.
+- **bra-rn-1:** Base do ogol: 2015, 2016, 2018-2023 (páginas da RSSSF incompletas; 2019 é a cópia de um site) e 2025 (sem página). O ogol tem jogos de 2001 em diante.
+- **bra-rn-1:** Tabelas divergentes a explicar (131, contra 229 que batem; mais em 1981, 1987, 1988 e 1994). 45 casos de clube com 2 jogos no mesmo dia. Autores dos gols: 15%. Cartões: só jogo a jogo, pela ficha do ogol.
 
 ## Próximas competições
 

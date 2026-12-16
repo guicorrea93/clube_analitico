@@ -1,0 +1,372 @@
+{
+ "jogos_registrados": "45",
+ "jogos_com_resultado": "42",
+ "gols": "236",
+ "completude": "68.24",
+ "campeao": "ABC",
+ "artilheiro": "Hermes (ABC) 9 gols",
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1941-04-27",
+   "mandante": "CS Força e Luz",
+   "placar": "2-1",
+   "visitante": "Alecrim",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-05-04",
+   "mandante": "Santa Cruz FC",
+   "placar": "4-3",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-05-11",
+   "mandante": "Paysandu",
+   "placar": "5-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-05-18",
+   "mandante": "ABC",
+   "placar": "3-5",
+   "visitante": "Santa Cruz FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-05-25",
+   "mandante": "Alecrim",
+   "placar": "2-5",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-06-01",
+   "mandante": "Santa Cruz FC",
+   "placar": "1-1",
+   "visitante": "CS Força e Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-06-08",
+   "mandante": "América",
+   "placar": "4-5",
+   "visitante": "ABC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-06-15",
+   "mandante": "Atlético",
+   "placar": "1-3",
+   "visitante": "Santa Cruz FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-06-22",
+   "mandante": "ABC",
+   "placar": "9-1",
+   "visitante": "Alecrim",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-06-29",
+   "mandante": "América",
+   "placar": "5-4",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-07-06",
+   "mandante": "CS Força e Luz",
+   "placar": "4-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-07-13",
+   "mandante": "Alecrim",
+   "placar": "0-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-07-20",
+   "mandante": "Santa Cruz FC",
+   "placar": "2-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-07-27",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "CS Força e Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-08-03",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "ABC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-08-10",
+   "mandante": "Alecrim",
+   "placar": "1-3",
+   "visitante": "Santa Cruz FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-08-17",
+   "mandante": "CS Força e Luz",
+   "placar": "1-6",
+   "visitante": "América",
+   "nota": "[Adão 53 | Ferreira (3) 10, 57, 70, Piriri 37, Stefson 63, Portela 85]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-08-24",
+   "mandante": "Atlético",
+   "placar": "3-6",
+   "visitante": "ABC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-08-31",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-09-07",
+   "mandante": "Alecrim",
+   "placar": "1-4",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-09-14",
+   "mandante": "ABC",
+   "placar": "10-1",
+   "visitante": "CS Força e Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-09-21",
+   "mandante": "Alecrim",
+   "placar": "2-2",
+   "visitante": "CS Força e Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-11-09",
+   "mandante": "América",
+   "placar": "1-3",
+   "visitante": "Santa Cruz FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-11-16",
+   "mandante": "Atlético",
+   "placar": "4-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-11-23",
+   "mandante": "Santa Cruz FC",
+   "placar": "2-2",
+   "visitante": "ABC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-11-30",
+   "mandante": "Paysandu",
+   "placar": "3-5",
+   "visitante": "Alecrim",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-12-07",
+   "mandante": "CS Força e Luz",
+   "placar": "2-7",
+   "visitante": "Santa Cruz FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-12-14",
+   "mandante": "ABC",
+   "placar": "1-6",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-12-21",
+   "mandante": "Santa Cruz FC",
+   "placar": "9-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1941-12-28",
+   "mandante": "Alecrim",
+   "placar": "2-6",
+   "visitante": "ABC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-01-04",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-01-11",
+   "mandante": "Paysandu",
+   "placar": "2-6",
+   "visitante": "CS Força e Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-01-18",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Alecrim",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-01-25",
+   "mandante": "Paysandu",
+   "placar": "3-0",
+   "visitante": "Santa Cruz FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-02-01",
+   "mandante": "CS Força e Luz",
+   "placar": "WO-0",
+   "visitante": "Atlético",
+   "nota": "[O Atlético entregou os pontos]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-02-08",
+   "mandante": "ABC",
+   "placar": "WO-0",
+   "visitante": "Paysandu",
+   "nota": "[O Paysandu entregou os pontos]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-02-22",
+   "mandante": "Santa Cruz FC",
+   "placar": "3-1",
+   "visitante": "Alecrim",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-03-01",
+   "mandante": "América",
+   "placar": "6-2",
+   "visitante": "CS Força e Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-03-08",
+   "mandante": "ABC",
+   "placar": "10-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-03-15",
+   "mandante": "Paysandu",
+   "placar": "0-8",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-03-22",
+   "mandante": "CS Força e Luz",
+   "placar": "0-6",
+   "visitante": "ABC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1942-03-29",
+   "mandante": "Atlético",
+   "placar": "-",
+   "visitante": "Alecrim",
+   "nota": "[Ambos perderam os pontos da partida]"
+  },
+  {
+   "fase": "Final - Desempate",
+   "data": "1942-04-05",
+   "mandante": "Santa Cruz FC",
+   "placar": "2-4",
+   "visitante": "ABC",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "ABC",
+   "placar": "-",
+   "visitante": "Santa Cruz FC",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "ABC",
+   "placar": "-",
+   "visitante": "Santa Cruz FC",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7E292B67AF32AA08631F81BDC525C1D1&lang=pt-br"
+}

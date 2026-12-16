@@ -1,0 +1,52 @@
+clube,regiao,cidade,pais,nomes_fonte
+ABC,RN,Natal,BRA,fn:ABC:1941-1945|ogol:ABC:2001-2026|rsssf:ABC:1919-2026
+ASAS-RN,RN,Natal,BRA,rsssf:ASAS:1956
+ASSU,RN,Assú,BRA,ogol:ASSU:2002-2022|rsssf:ASSU:2002-2017|rsssf:Assu:2008
+Alecrim,RN,Natal,BRA,fn:Alecrim:1941-1945|ogol:Alecrim:2001-2023|rsssf:ALECRIM:1939-1992|rsssf:Alecrim:1927-2017
+América-RN,RN,Natal,BRA,fn:América:1941-1945|ogol:América-RN:2001-2026|rsssf:AMERICA:1950-1987|rsssf:AMÉRICA:1939-1992|rsssf:America:1920-1997|rsssf:América:1919-2026|rsssf: AMERICA:1987
+Areia Branca,RN,Areia Branca,BRA,rsssf:Areia Branca:1994-1998
+Atlético Piranhas,RN,Jardim de Piranhas,BRA,ogol:Atlético Piranhas:2001-2004|rsssf:CAP:2000-2004|rsssf:Piranhas:1999
+Atlético Potiguar,RN,Natal,BRA,fn:Atlético:1941-1945|rsssf:ATLETICO:1950-1987|rsssf:ATLÉTICO:1956-1987|rsssf:Atlético:1943-1993|rsssf:Centro:1920|rsssf:Centro Esportivo:1919
+Baependi-RN,RN,,BRA,rsssf:Baependi:1943
+Baixa Verde,RN,,BRA,rsssf:Baixa Verde:1933
+Baraúnas,RN,Mossoró,BRA,ogol:Baraúnas:2001-2025|rsssf:BARAUNAS:1987|rsssf:BARAÚNAS:1992|rsssf:Baraúnas:1976-2024
+CS Força e Luz,RN,Natal,BRA,fn:CS Força e Luz:1941|rsssf:Força e Luz:1932-1934
+Caicó,RN,Caicó,BRA,ogol:Caicó:2004-2012|rsssf:Caicó:1979-2012
+Centenário Pauferrense,RN,Pau dos Ferros,BRA,ogol:Centenário Pauferrense:2010-2011|rsssf:Centenário:2010-2011
+Coríntians-RN,RN,Caicó,BRA,ogol:Coríntians-RN:2001-2015|rsssf:Corintians:2000-2014|rsssf:Coríntians:1977-2013
+Currais Novos,RN,Currais Novos,BRA,rsssf:Currais Novos:1993-1995
+Desportiva Vale do Açu,RN,Ipanguaçu,BRA,rsssf:DESPORTIVA:1992|rsssf:Desportiva:1993-1995
+Emserv,RN,Natal,BRA,rsssf:Emserv:1995
+Ferroviário-RN,RN,Natal,BRA,rsssf:Ferroviário:1961-1981
+Fluminense-RN,RN,Natal,BRA,rsssf:Fluminense:1996-1997
+Força e Luz-RN,RN,Natal,BRA,ogol:Força e Luz-RN:2015-2025|rsssf:Força e Luz:1970-2024
+Globo FC,RN,Ceará-Mirim,BRA,ogol:Globo FC:2014-2026|rsssf:Globo:2014-2026
+Globo SC,RN,Natal,BRA,rsssf:Globo/N:1960-1964
+Grêmio Natalense,RN,Natal,BRA,rsssf:GRÊMIO:1956|rsssf:Grêmio:1957
+Guamaré,RN,Guamaré,BRA,ogol:Guamaré:2007|rsssf:Guamaré:2007
+Juventus-RN,RN,Natal,BRA,rsssf:Juventus:1947-1948
+Laguna,RN,Tibau do Sul,BRA,ogol:Laguna:2025-2026|rsssf:Laguna:2026
+Macau,RN,Macau,BRA,ogol:Macau:2006-2009|rsssf:Macau:1978-2009
+Monte Castelo,RN,,BRA,rsssf:Monte Castelo:1971
+Mossoró,RN,Mossoró,BRA,rsssf:Mossoró:1996
+Natal Sport Club,RN,Natal,BRA,rsssf:Natal:1927
+Paissandu,RN,Natal,BRA,fn:Paysandu:1941|rsssf:PAYSANDU:1939|rsssf:Paissandu:1928
+Palmeira do Potengi,RN,Senador Elói de Souza,BRA,ogol:Palmeira do Potengi:2011-2021|rsssf:Palmeira:2011-2014
+Parnamirim SC,RN,Parnamirim,BRA,ogol:Parnamirim SC:2001|rsssf:Parnamirim:1996-2001
+Pauferrense,RN,Pau dos Ferros,BRA,ogol:Pauferrense:2001-2005|rsssf:Pauferrense:1996-2005
+Potengi,RN,Natal,BRA,ogol:Potengi:2003-2004|rsssf:Potengi:2003-2004
+Potiguar,RN,Mossoró,BRA,ogol:Potiguar:2001-2026|rsssf:POTIGUAR:1987|rsssf:Potiguar:1974-2026|rsssf:Potiguar(M):2014-2017|rsssf:Potiguar-M:1983-2006|rsssf:Potiguar/M:1975-2013
+Potiguar de Parnamirim,RN,Parnamirim,BRA,ogol:Potiguar de Parnamirim:2002-2008|rsssf:POTIGUAR:1950|rsssf:Potiguar:1952|rsssf:Potiguar-P:2004|rsssf:Potiguar/P:1947-2008
+Potyguar Seridoense,RN,Currais Novos,BRA,ogol:Potyguar Seridoense:2002-2026|rsssf:POTYGUAR:1992|rsssf:Potyguar:1991-2006|rsssf:Potyguar(CN):2009-2026|rsssf:Potyguar-CN:1983|rsssf:Potyguar/CN:1976-2013
+QFC,RN,Natal,BRA,ogol:QFC:2026|rsssf:QFC:2026
+Racing-RN,RN,,BRA,rsssf:Racing:1969
+Real Independente,RN,Jardim de Piranhas,BRA,ogol:Real Independente:2009|rsssf:Real Independente:2009
+Riachuelo-RN,RN,Natal,BRA,rsssf:RIACHUELO:1950-1987|rsssf:Riachuelo:1949-1993
+Santa Cruz Esporte e Cultura,RN,Natal,BRA,fn:Santa Cruz FC:1941-1945|rsssf:SANTA CRUZ:1939-1956|rsssf:Santa Cruz:1928-1964|rsssf:Santa Cruz/N:1943-1966
+Santa Cruz de Natal,RN,Natal,BRA,ogol:Santa Cruz de Natal:2017-2026|rsssf:Santa Cruz:2024-2026|rsssf:Santa Cruz FC:2017
+Santa Cruz-RN,RN,Santa Cruz,BRA,ogol:Santa Cruz-RN:2005-2015|rsssf:Santa Cruz:2005-2014
+Sport Club Natal,RN,Natal,BRA,rsssf:Sport:1928-1934
+São Gonçalo-RN,RN,São Gonçalo do Amarante,BRA,ogol:São Gonçalo-RN:2001-2008|rsssf:São Gonçalo:2000-2008
+São Paulo-RN,RN,Parnamirim,BRA,rsssf:São Paulo:1999-2000
+União de Parnamirim,RN,Parnamirim,BRA,rsssf:UNIAO:1950|rsssf:União:1949
+Vênus-RN,RN,Natal,BRA,rsssf:Vênus:1994-1995

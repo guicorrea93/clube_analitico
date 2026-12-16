@@ -1,0 +1,1929 @@
+temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
+1944,2º Turno,1,ABC,1,2,1,1,0,0,4,1,titulo
+1944,2º Turno,1,América-RN,2,2,1,1,0,0,5,3,meio
+1944,2º Turno,1,Atlético Potiguar,3,0,0,0,0,0,0,0,meio
+1944,2º Turno,1,Alecrim,4,0,1,0,0,1,3,5,meio
+1944,2º Turno,1,Santa Cruz Esporte e Cultura,5,0,1,0,0,1,1,4,meio
+1944,2º Turno,2,América-RN,1,4,2,2,0,0,8,5,titulo
+1944,2º Turno,2,Santa Cruz Esporte e Cultura,2,2,2,1,0,1,13,7,meio
+1944,2º Turno,2,ABC,3,2,1,1,0,0,4,1,meio
+1944,2º Turno,2,Atlético Potiguar,4,0,1,0,0,1,2,3,meio
+1944,2º Turno,2,Alecrim,5,0,2,0,0,2,6,17,meio
+1944,2º Turno,3,Santa Cruz Esporte e Cultura,1,4,3,2,0,1,20,7,titulo
+1944,2º Turno,3,ABC,2,4,2,2,0,0,7,3,meio
+1944,2º Turno,3,América-RN,3,4,3,2,0,1,8,12,meio
+1944,2º Turno,3,Atlético Potiguar,4,0,2,0,0,2,4,6,meio
+1944,2º Turno,3,Alecrim,5,0,2,0,0,2,6,17,meio
+1944,2º Turno,4,ABC,1,5,3,2,1,0,9,5,titulo
+1944,2º Turno,4,Santa Cruz Esporte e Cultura,2,4,4,2,0,2,21,11,meio
+1944,2º Turno,4,América-RN,3,4,3,2,0,1,8,12,meio
+1944,2º Turno,4,Atlético Potiguar,4,2,3,1,0,2,8,7,meio
+1944,2º Turno,4,Alecrim,5,1,3,0,1,2,8,19,meio
+1944,2º Turno,5,ABC,1,7,4,3,1,0,15,8,titulo
+1944,2º Turno,5,Santa Cruz Esporte e Cultura,2,4,4,2,0,2,21,11,meio
+1944,2º Turno,5,Atlético Potiguar,3,4,4,2,0,2,10,8,meio
+1944,2º Turno,5,América-RN,4,4,4,2,0,2,11,18,meio
+1944,2º Turno,5,Alecrim,5,1,4,0,1,3,9,21,meio
+1958,Desempate do 2º turno,1,ABC,1,2,1,1,0,0,6,1,meio
+1958,Desempate do 2º turno,1,América-RN,2,2,1,1,0,0,4,1,meio
+1958,Desempate do 2º turno,1,Alecrim,3,0,1,0,0,1,1,4,meio
+1958,Desempate do 2º turno,1,Riachuelo-RN,4,0,1,0,0,1,1,6,meio
+1958,Desempate do 2º turno,2,ABC,1,4,2,2,0,0,12,2,meio
+1958,Desempate do 2º turno,2,América-RN,2,2,2,1,0,1,5,4,meio
+1958,Desempate do 2º turno,2,Riachuelo-RN,3,2,2,1,0,1,4,7,meio
+1958,Desempate do 2º turno,2,Alecrim,4,0,2,0,0,2,2,10,meio
+1958,Desempate do 2º turno,3,ABC,1,5,3,2,1,0,14,4,meio
+1958,Desempate do 2º turno,3,Riachuelo-RN,2,4,3,2,0,1,8,7,meio
+1958,Desempate do 2º turno,3,América-RN,3,3,3,1,1,1,7,6,meio
+1958,Desempate do 2º turno,3,Alecrim,4,0,3,0,0,3,2,14,meio
+1959,Fase final,1,América-RN,1,2,1,1,0,0,1,0,titulo
+1959,Fase final,1,ABC,2,0,0,0,0,0,0,0,meio
+1959,Fase final,1,Santa Cruz Esporte e Cultura,3,0,1,0,0,1,0,1,meio
+1959,Fase final,2,ABC,1,2,1,1,0,0,2,0,titulo
+1959,Fase final,2,América-RN,2,2,1,1,0,0,1,0,meio
+1959,Fase final,2,Santa Cruz Esporte e Cultura,3,0,2,0,0,2,0,3,meio
+1959,Fase final,3,ABC,1,4,2,2,0,0,5,1,titulo
+1959,Fase final,3,América-RN,2,2,2,1,0,1,2,3,meio
+1959,Fase final,3,Santa Cruz Esporte e Cultura,3,0,2,0,0,2,0,3,meio
+1959,Fase final,4,ABC,1,4,2,2,0,0,5,1,titulo
+1959,Fase final,4,América-RN,2,4,3,2,0,1,6,3,meio
+1959,Fase final,4,Santa Cruz Esporte e Cultura,3,0,3,0,0,3,0,7,meio
+1959,Fase final,5,ABC,1,4,3,2,0,1,6,3,titulo
+1959,Fase final,5,América-RN,2,4,3,2,0,1,6,3,meio
+1959,Fase final,5,Santa Cruz Esporte e Cultura,3,2,4,1,0,3,2,8,meio
+1959,Fase final,6,ABC,1,6,4,3,0,1,10,6,titulo
+1959,Fase final,6,América-RN,2,4,4,2,0,2,9,7,meio
+1959,Fase final,6,Santa Cruz Esporte e Cultura,3,2,4,1,0,3,2,8,meio
+1960,1º Turno,1,Globo SC,1,2,1,1,0,0,3,1,meio
+1960,1º Turno,1,Alecrim,2,2,1,1,0,0,2,0,meio
+1960,1º Turno,1,ABC,3,0,0,0,0,0,0,0,meio
+1960,1º Turno,1,Riachuelo-RN,4,0,1,0,0,1,1,3,meio
+1960,1º Turno,1,Atlético Potiguar,5,0,1,0,0,1,0,2,meio
+1960,1º Turno,2,Globo SC,1,2,1,1,0,0,3,1,meio
+1960,1º Turno,2,Riachuelo-RN,2,2,2,1,0,1,4,4,meio
+1960,1º Turno,2,Alecrim,3,2,2,1,0,1,3,3,meio
+1960,1º Turno,2,ABC,4,1,1,0,1,0,4,4,meio
+1960,1º Turno,2,Atlético Potiguar,5,1,2,0,1,1,4,6,meio
+1960,1º Turno,3,ABC,1,3,2,1,1,0,6,4,meio
+1960,1º Turno,3,Atlético Potiguar,2,3,3,1,1,1,6,6,meio
+1960,1º Turno,3,Alecrim,3,2,2,1,0,1,3,3,meio
+1960,1º Turno,3,Globo SC,4,2,2,1,0,1,3,3,meio
+1960,1º Turno,3,Riachuelo-RN,5,2,3,1,0,2,4,6,meio
+1960,1º Turno,4,ABC,1,5,3,2,1,0,10,6,meio
+1960,1º Turno,4,Alecrim,2,4,3,2,0,1,5,3,meio
+1960,1º Turno,4,Atlético Potiguar,3,3,3,1,1,1,6,6,meio
+1960,1º Turno,4,Globo SC,4,2,3,1,0,2,3,5,meio
+1960,1º Turno,4,Riachuelo-RN,5,2,4,1,0,3,6,10,meio
+1960,1º Turno,5,ABC,1,7,4,3,1,0,11,6,meio
+1960,1º Turno,5,Alecrim,2,4,4,2,0,2,5,4,meio
+1960,1º Turno,5,Globo SC,3,4,4,2,0,2,5,6,meio
+1960,1º Turno,5,Atlético Potiguar,4,3,4,1,1,2,7,8,meio
+1960,1º Turno,5,Riachuelo-RN,5,2,4,1,0,3,6,10,meio
+1960,3º Turno,1,Riachuelo-RN,1,2,1,1,0,0,3,1,meio
+1960,3º Turno,1,Alecrim,2,2,1,1,0,0,3,2,meio
+1960,3º Turno,1,ABC,3,0,0,0,0,0,0,0,meio
+1960,3º Turno,1,Atlético Potiguar,4,0,1,0,0,1,2,3,meio
+1960,3º Turno,1,Globo SC,5,0,1,0,0,1,1,3,meio
+1960,3º Turno,2,Alecrim,1,4,2,2,0,0,6,2,meio
+1960,3º Turno,2,ABC,2,2,1,1,0,0,3,0,meio
+1960,3º Turno,2,Riachuelo-RN,3,2,2,1,0,1,3,4,meio
+1960,3º Turno,2,Globo SC,4,0,1,0,0,1,1,3,meio
+1960,3º Turno,2,Atlético Potiguar,5,0,2,0,0,2,2,6,meio
+1960,3º Turno,3,ABC,1,4,2,2,0,0,7,2,meio
+1960,3º Turno,3,Alecrim,2,4,2,2,0,0,6,2,meio
+1960,3º Turno,3,Riachuelo-RN,3,4,3,2,0,1,6,6,meio
+1960,3º Turno,3,Globo SC,4,0,2,0,0,2,3,7,meio
+1960,3º Turno,3,Atlético Potiguar,5,0,3,0,0,3,4,9,meio
+1960,3º Turno,4,ABC,1,6,3,3,0,0,10,4,meio
+1960,3º Turno,4,Alecrim,2,5,3,2,1,0,7,3,meio
+1960,3º Turno,4,Riachuelo-RN,3,4,4,2,0,2,8,9,meio
+1960,3º Turno,4,Globo SC,4,1,3,0,1,2,4,8,meio
+1960,3º Turno,4,Atlético Potiguar,5,0,3,0,0,3,4,9,meio
+1960,3º Turno,5,ABC,1,8,4,4,0,0,13,5,meio
+1960,3º Turno,5,Alecrim,2,5,4,2,1,1,8,6,meio
+1960,3º Turno,5,Riachuelo-RN,3,4,4,2,0,2,8,9,meio
+1960,3º Turno,5,Globo SC,4,3,4,1,1,2,6,8,meio
+1960,3º Turno,5,Atlético Potiguar,5,0,4,0,0,4,4,11,meio
+1963,3º Turno,1,Globo SC,1,2,1,1,0,0,5,2,meio
+1963,3º Turno,1,ABC,2,2,1,1,0,0,3,1,meio
+1963,3º Turno,1,Alecrim,3,0,1,0,0,1,1,3,meio
+1963,3º Turno,1,Riachuelo-RN,4,0,1,0,0,1,2,5,meio
+1963,3º Turno,2,ABC,1,4,2,2,0,0,5,2,meio
+1963,3º Turno,2,Globo SC,2,2,2,1,0,1,9,7,meio
+1963,3º Turno,2,Alecrim,3,2,2,1,0,1,6,7,meio
+1963,3º Turno,2,Riachuelo-RN,4,0,2,0,0,2,3,7,meio
+1963,3º Turno,3,Globo SC,1,4,3,2,0,1,12,8,meio
+1963,3º Turno,3,ABC,2,4,3,2,0,1,6,5,meio
+1963,3º Turno,3,Alecrim,3,2,3,1,0,2,7,9,meio
+1963,3º Turno,3,Riachuelo-RN,4,2,3,1,0,2,5,8,meio
+1965,2º Turno,1,ABC,1,2,1,1,0,0,3,0,meio
+1965,2º Turno,1,Alecrim,2,2,1,1,0,0,2,0,meio
+1965,2º Turno,1,Santa Cruz Esporte e Cultura,3,0,1,0,0,1,0,2,meio
+1965,2º Turno,1,Ferroviário-RN,4,0,1,0,0,1,0,3,meio
+1965,2º Turno,2,Alecrim,1,4,2,2,0,0,5,0,meio
+1965,2º Turno,2,ABC,2,4,2,2,0,0,4,0,meio
+1965,2º Turno,2,Santa Cruz Esporte e Cultura,3,0,2,0,0,2,0,3,meio
+1965,2º Turno,2,Ferroviário-RN,4,0,2,0,0,2,0,6,meio
+1965,2º Turno,3,Alecrim,1,6,3,3,0,0,7,0,meio
+1965,2º Turno,3,ABC,2,4,3,2,0,1,4,2,meio
+1965,2º Turno,3,Ferroviário-RN,3,2,3,1,0,2,5,10,meio
+1965,2º Turno,3,Santa Cruz Esporte e Cultura,4,0,3,0,0,3,4,8,meio
+1965,2º Turno,4,Alecrim,1,8,4,4,0,0,9,1,meio
+1965,2º Turno,4,ABC,2,6,4,3,0,1,6,3,meio
+1965,2º Turno,4,Ferroviário-RN,3,2,4,1,0,3,6,12,meio
+1965,2º Turno,4,Santa Cruz Esporte e Cultura,4,0,4,0,0,4,5,10,meio
+1965,2º Turno,5,Alecrim,1,10,5,5,0,0,11,1,meio
+1965,2º Turno,5,ABC,2,8,5,4,0,1,7,3,meio
+1965,2º Turno,5,Ferroviário-RN,3,2,5,1,0,4,6,14,meio
+1965,2º Turno,5,Santa Cruz Esporte e Cultura,4,0,5,0,0,5,5,11,meio
+1965,2º Turno,6,Alecrim,1,10,6,5,0,1,11,2,meio
+1965,2º Turno,6,ABC,2,10,6,5,0,1,8,3,meio
+1965,2º Turno,6,Ferroviário-RN,3,2,5,1,0,4,6,14,meio
+1965,2º Turno,6,Santa Cruz Esporte e Cultura,4,0,5,0,0,5,5,11,meio
+1966,2º Turno,1,ABC,1,2,1,1,0,0,4,2,meio
+1966,2º Turno,1,Alecrim,2,1,1,0,1,0,1,1,meio
+1966,2º Turno,1,América-RN,3,1,1,0,1,0,1,1,meio
+1966,2º Turno,1,Riachuelo-RN,4,0,1,0,0,1,2,4,meio
+1966,2º Turno,2,ABC,1,4,2,2,0,0,6,2,meio
+1966,2º Turno,2,Alecrim,2,3,2,1,1,0,4,1,meio
+1966,2º Turno,2,América-RN,3,1,2,0,1,1,1,3,meio
+1966,2º Turno,2,Riachuelo-RN,4,0,2,0,0,2,2,7,meio
+1966,2º Turno,3,Alecrim,1,5,3,2,1,0,6,1,meio
+1966,2º Turno,3,ABC,2,4,3,2,0,1,6,4,meio
+1966,2º Turno,3,Riachuelo-RN,3,2,3,1,0,2,5,7,meio
+1966,2º Turno,3,América-RN,4,1,3,0,1,2,1,6,meio
+1966,2º Turno,4,Alecrim,1,6,4,2,2,0,7,2,meio
+1966,2º Turno,4,ABC,2,5,4,2,1,1,7,5,meio
+1966,2º Turno,4,Riachuelo-RN,3,3,4,1,1,2,6,8,meio
+1966,2º Turno,4,América-RN,4,2,4,0,2,2,2,7,meio
+1966,2º Turno,5,Alecrim,1,7,5,2,3,0,8,3,meio
+1966,2º Turno,5,ABC,2,5,5,2,1,2,7,6,meio
+1966,2º Turno,5,Riachuelo-RN,3,4,5,1,2,2,7,9,meio
+1966,2º Turno,5,América-RN,4,4,5,1,2,2,3,7,meio
+1966,2º Turno,6,ABC,1,7,6,3,1,2,9,7,meio
+1966,2º Turno,6,Alecrim,2,7,6,2,3,1,9,5,meio
+1966,2º Turno,6,América-RN,3,6,6,2,2,2,4,7,meio
+1966,2º Turno,6,Riachuelo-RN,4,4,6,1,2,3,7,10,meio
+1969,1º Turno,1,América-RN,1,2,1,1,0,0,4,1,meio
+1969,1º Turno,1,ABC,2,2,1,1,0,0,3,0,meio
+1969,1º Turno,1,Alecrim,3,2,1,1,0,0,1,0,meio
+1969,1º Turno,1,Riachuelo-RN,4,0,0,0,0,0,0,0,meio
+1969,1º Turno,1,Racing-RN,5,0,1,0,0,1,0,1,meio
+1969,1º Turno,1,Atlético Potiguar,6,0,1,0,0,1,1,4,meio
+1969,1º Turno,1,Ferroviário-RN,7,0,1,0,0,1,0,3,rebaixamento
+1969,1º Turno,2,Alecrim,1,4,2,2,0,0,5,1,meio
+1969,1º Turno,2,América-RN,2,4,2,2,0,0,5,1,meio
+1969,1º Turno,2,ABC,3,2,1,1,0,0,3,0,meio
+1969,1º Turno,2,Riachuelo-RN,4,1,1,0,1,0,3,3,meio
+1969,1º Turno,2,Ferroviário-RN,5,1,2,0,1,1,3,6,meio
+1969,1º Turno,2,Racing-RN,6,0,2,0,0,2,0,2,meio
+1969,1º Turno,2,Atlético Potiguar,7,0,2,0,0,2,2,8,rebaixamento
+1969,1º Turno,3,Alecrim,1,6,3,3,0,0,9,2,meio
+1969,1º Turno,3,América-RN,2,6,3,3,0,0,9,2,meio
+1969,1º Turno,3,ABC,3,4,2,2,0,0,8,0,meio
+1969,1º Turno,3,Riachuelo-RN,4,1,2,0,1,1,4,7,meio
+1969,1º Turno,3,Ferroviário-RN,5,1,3,0,1,2,4,10,meio
+1969,1º Turno,3,Racing-RN,6,0,2,0,0,2,0,2,meio
+1969,1º Turno,3,Atlético Potiguar,7,0,3,0,0,3,2,13,rebaixamento
+1969,1º Turno,4,América-RN,1,8,4,4,0,0,11,2,meio
+1969,1º Turno,4,ABC,2,6,3,3,0,0,9,0,meio
+1969,1º Turno,4,Alecrim,3,6,4,3,0,1,9,4,meio
+1969,1º Turno,4,Atlético Potiguar,4,2,4,1,0,3,4,14,meio
+1969,1º Turno,4,Riachuelo-RN,5,1,3,0,1,2,4,8,meio
+1969,1º Turno,4,Ferroviário-RN,6,1,3,0,1,2,4,10,meio
+1969,1º Turno,4,Racing-RN,7,0,3,0,0,3,1,4,rebaixamento
+1969,1º Turno,5,América-RN,1,8,5,4,0,1,11,3,meio
+1969,1º Turno,5,ABC,2,6,4,3,0,1,9,3,meio
+1969,1º Turno,5,Alecrim,3,6,4,3,0,1,9,4,meio
+1969,1º Turno,5,Atlético Potiguar,4,4,5,2,0,3,6,15,meio
+1969,1º Turno,5,Ferroviário-RN,5,3,4,1,1,2,5,10,meio
+1969,1º Turno,5,Racing-RN,6,2,4,1,0,3,4,4,meio
+1969,1º Turno,5,Riachuelo-RN,7,1,4,0,1,3,5,10,rebaixamento
+1969,1º Turno,6,América-RN,1,9,6,4,1,1,12,4,meio
+1969,1º Turno,6,Alecrim,2,8,5,4,0,1,11,5,meio
+1969,1º Turno,6,ABC,3,7,5,3,1,1,10,4,meio
+1969,1º Turno,6,Racing-RN,4,4,5,2,0,3,7,5,meio
+1969,1º Turno,6,Atlético Potiguar,5,4,5,2,0,3,6,15,meio
+1969,1º Turno,6,Ferroviário-RN,6,3,5,1,1,3,6,13,meio
+1969,1º Turno,6,Riachuelo-RN,7,1,5,0,1,4,6,12,rebaixamento
+1969,1º Turno,7,América-RN,1,9,6,4,1,1,12,4,meio
+1969,1º Turno,7,Alecrim,2,9,6,4,1,1,11,5,meio
+1969,1º Turno,7,ABC,3,8,6,3,2,1,10,4,meio
+1969,1º Turno,7,Atlético Potiguar,4,5,6,2,1,3,8,17,meio
+1969,1º Turno,7,Racing-RN,5,4,6,2,0,4,7,9,meio
+1969,1º Turno,7,Ferroviário-RN,6,4,6,1,2,3,8,15,meio
+1969,1º Turno,7,Riachuelo-RN,7,3,6,1,1,4,10,12,rebaixamento
+1969,1º Turno,8,América-RN,1,11,7,5,1,1,16,5,meio
+1969,1º Turno,8,Alecrim,2,9,6,4,1,1,11,5,meio
+1969,1º Turno,8,ABC,3,8,7,3,2,2,11,6,meio
+1969,1º Turno,8,Ferroviário-RN,4,6,7,2,2,3,10,16,meio
+1969,1º Turno,8,Atlético Potiguar,5,5,7,2,1,4,9,21,meio
+1969,1º Turno,8,Racing-RN,6,4,6,2,0,4,7,9,meio
+1969,1º Turno,8,Riachuelo-RN,7,3,6,1,1,4,10,12,rebaixamento
+1969,1º Turno,9,América-RN,1,12,8,5,2,1,18,7,meio
+1969,1º Turno,9,Alecrim,2,10,7,4,2,1,12,6,meio
+1969,1º Turno,9,ABC,3,8,7,3,2,2,11,6,meio
+1969,1º Turno,9,Ferroviário-RN,4,6,7,2,2,3,10,16,meio
+1969,1º Turno,9,Racing-RN,5,5,7,2,1,4,8,10,meio
+1969,1º Turno,9,Atlético Potiguar,6,5,7,2,1,4,9,21,meio
+1969,1º Turno,9,Riachuelo-RN,7,4,7,1,2,4,12,14,rebaixamento
+1969,1º Turno,10,América-RN,1,12,8,5,2,1,18,7,meio
+1969,1º Turno,10,ABC,2,10,8,4,2,2,13,7,meio
+1969,1º Turno,10,Alecrim,3,10,7,4,2,1,12,6,meio
+1969,1º Turno,10,Atlético Potiguar,4,7,8,3,1,4,10,21,meio
+1969,1º Turno,10,Ferroviário-RN,5,6,7,2,2,3,10,16,meio
+1969,1º Turno,10,Racing-RN,6,5,8,2,1,5,8,11,meio
+1969,1º Turno,10,Riachuelo-RN,7,4,8,1,2,5,13,16,rebaixamento
+1969,1º Turno,11,ABC,1,12,9,5,2,2,21,9,meio
+1969,1º Turno,11,América-RN,2,12,8,5,2,1,18,7,meio
+1969,1º Turno,11,Alecrim,3,11,8,4,3,1,13,7,meio
+1969,1º Turno,11,Atlético Potiguar,4,7,9,3,1,5,12,29,meio
+1969,1º Turno,11,Ferroviário-RN,5,7,8,2,3,3,11,17,meio
+1969,1º Turno,11,Racing-RN,6,5,8,2,1,5,8,11,meio
+1969,1º Turno,11,Riachuelo-RN,7,4,8,1,2,5,13,16,rebaixamento
+1969,1º Turno,12,Alecrim,1,13,9,5,3,1,16,9,meio
+1969,1º Turno,12,ABC,2,12,9,5,2,2,21,9,meio
+1969,1º Turno,12,América-RN,3,12,8,5,2,1,18,7,meio
+1969,1º Turno,12,Ferroviário-RN,4,9,9,3,3,3,15,19,meio
+1969,1º Turno,12,Atlético Potiguar,5,7,9,3,1,5,12,29,meio
+1969,1º Turno,12,Racing-RN,6,5,9,2,1,6,10,15,meio
+1969,1º Turno,12,Riachuelo-RN,7,4,9,1,2,6,15,19,rebaixamento
+1969,1º Turno,13,América-RN,1,13,9,5,3,1,19,8,meio
+1969,1º Turno,13,Alecrim,2,13,9,5,3,1,16,9,meio
+1969,1º Turno,13,ABC,3,12,9,5,2,2,21,9,meio
+1969,1º Turno,13,Ferroviário-RN,4,10,10,3,4,3,16,20,meio
+1969,1º Turno,13,Atlético Potiguar,5,7,10,3,1,6,13,31,meio
+1969,1º Turno,13,Riachuelo-RN,6,6,10,2,2,6,17,20,meio
+1969,1º Turno,13,Racing-RN,7,5,9,2,1,6,10,15,rebaixamento
+1969,1º Turno,14,Alecrim,1,15,10,6,3,1,17,9,meio
+1969,1º Turno,14,América-RN,2,13,9,5,3,1,19,8,meio
+1969,1º Turno,14,ABC,3,12,10,5,2,3,21,10,meio
+1969,1º Turno,14,Ferroviário-RN,4,10,10,3,4,3,16,20,meio
+1969,1º Turno,14,Riachuelo-RN,5,8,11,3,2,6,20,20,meio
+1969,1º Turno,14,Atlético Potiguar,6,7,10,3,1,6,13,31,meio
+1969,1º Turno,14,Racing-RN,7,5,10,2,1,7,10,18,rebaixamento
+1969,1º Turno,15,Alecrim,1,17,11,7,3,1,18,9,meio
+1969,1º Turno,15,América-RN,2,15,10,6,3,1,23,8,meio
+1969,1º Turno,15,ABC,3,12,10,5,2,3,21,10,meio
+1969,1º Turno,15,Ferroviário-RN,4,10,10,3,4,3,16,20,meio
+1969,1º Turno,15,Riachuelo-RN,5,8,11,3,2,6,20,20,meio
+1969,1º Turno,15,Atlético Potiguar,6,7,11,3,1,7,13,32,meio
+1969,1º Turno,15,Racing-RN,7,5,11,2,1,8,10,22,rebaixamento
+1969,1º Turno,16,América-RN,1,17,11,7,3,1,26,10,meio
+1969,1º Turno,16,Alecrim,2,17,11,7,3,1,18,9,meio
+1969,1º Turno,16,ABC,3,12,11,5,2,4,23,13,meio
+1969,1º Turno,16,Ferroviário-RN,4,10,11,3,4,4,18,24,meio
+1969,1º Turno,16,Atlético Potiguar,5,9,12,4,1,7,17,34,meio
+1969,1º Turno,16,Riachuelo-RN,6,8,11,3,2,6,20,20,meio
+1969,1º Turno,16,Racing-RN,7,5,11,2,1,8,10,22,rebaixamento
+1969,1º Turno,17,América-RN,1,17,11,7,3,1,26,10,meio
+1969,1º Turno,17,Alecrim,2,17,11,7,3,1,18,9,meio
+1969,1º Turno,17,ABC,3,14,12,6,2,4,27,14,meio
+1969,1º Turno,17,Ferroviário-RN,4,12,12,4,4,4,22,26,meio
+1969,1º Turno,17,Atlético Potiguar,5,9,12,4,1,7,17,34,meio
+1969,1º Turno,17,Riachuelo-RN,6,8,12,3,2,7,22,24,meio
+1969,1º Turno,17,Racing-RN,7,5,12,2,1,9,11,26,rebaixamento
+1969,1º Turno,18,América-RN,1,18,12,7,4,1,27,11,meio
+1969,1º Turno,18,Alecrim,2,18,12,7,4,1,19,10,meio
+1969,1º Turno,18,ABC,3,14,12,6,2,4,27,14,meio
+1969,1º Turno,18,Ferroviário-RN,4,12,12,4,4,4,22,26,meio
+1969,1º Turno,18,Atlético Potiguar,5,9,12,4,1,7,17,34,meio
+1969,1º Turno,18,Riachuelo-RN,6,8,12,3,2,7,22,24,meio
+1969,1º Turno,18,Racing-RN,7,5,12,2,1,9,11,26,rebaixamento
+1969,2º Turno,1,ABC,1,2,1,1,0,0,4,2,meio
+1969,2º Turno,1,Alecrim,2,2,1,1,0,0,1,0,meio
+1969,2º Turno,1,América-RN,3,0,1,0,0,1,0,1,meio
+1969,2º Turno,1,Ferroviário-RN,4,0,1,0,0,1,2,4,meio
+1969,2º Turno,2,Alecrim,1,4,2,2,0,0,2,0,meio
+1969,2º Turno,2,ABC,2,2,2,1,0,1,4,3,meio
+1969,2º Turno,2,América-RN,3,2,2,1,0,1,2,1,meio
+1969,2º Turno,2,Ferroviário-RN,4,0,2,0,0,2,2,6,meio
+1969,2º Turno,3,ABC,1,4,3,2,0,1,6,4,meio
+1969,2º Turno,3,Alecrim,2,4,3,2,0,1,2,1,meio
+1969,2º Turno,3,América-RN,3,2,3,1,0,2,3,3,meio
+1969,2º Turno,3,Ferroviário-RN,4,2,3,1,0,2,3,6,meio
+1969,2º Turno,4,ABC,1,5,4,2,1,1,7,5,meio
+1969,2º Turno,4,América-RN,2,4,4,2,0,2,5,4,meio
+1969,2º Turno,4,Alecrim,3,4,4,2,0,2,3,3,meio
+1969,2º Turno,4,Ferroviário-RN,4,3,4,1,1,2,4,7,meio
+1969,2º Turno,5,ABC,1,7,5,3,1,1,9,5,meio
+1969,2º Turno,5,Alecrim,2,6,5,3,0,2,5,4,meio
+1969,2º Turno,5,América-RN,3,4,5,2,0,3,5,6,meio
+1969,2º Turno,5,Ferroviário-RN,4,3,5,1,1,3,5,9,meio
+1969,2º Turno,6,ABC,1,9,6,4,1,1,11,6,meio
+1969,2º Turno,6,América-RN,2,6,6,3,0,3,8,8,meio
+1969,2º Turno,6,Alecrim,3,6,6,3,0,3,6,6,meio
+1969,2º Turno,6,Ferroviário-RN,4,3,6,1,1,4,7,12,meio
+1970,1º Turno,1,Alecrim,1,2,1,1,0,0,1,0,meio
+1970,1º Turno,1,Riachuelo-RN,2,2,1,1,0,0,1,0,meio
+1970,1º Turno,1,ABC,3,0,0,0,0,0,0,0,meio
+1970,1º Turno,1,América-RN,4,0,0,0,0,0,0,0,meio
+1970,1º Turno,1,Atlético Potiguar,5,0,0,0,0,0,0,0,meio
+1970,1º Turno,1,Ferroviário-RN,6,0,1,0,0,1,0,1,meio
+1970,1º Turno,1,Força e Luz-RN,7,0,1,0,0,1,0,1,meio
+1970,1º Turno,2,América-RN,1,2,1,1,0,0,3,0,meio
+1970,1º Turno,2,ABC,2,2,1,1,0,0,2,0,meio
+1970,1º Turno,2,Alecrim,3,2,1,1,0,0,1,0,meio
+1970,1º Turno,2,Riachuelo-RN,4,2,1,1,0,0,1,0,meio
+1970,1º Turno,2,Força e Luz-RN,5,0,1,0,0,1,0,1,meio
+1970,1º Turno,2,Atlético Potiguar,6,0,1,0,0,1,0,3,meio
+1970,1º Turno,2,Ferroviário-RN,7,0,2,0,0,2,0,3,meio
+1970,1º Turno,3,ABC,1,4,2,2,0,0,6,1,meio
+1970,1º Turno,3,América-RN,2,2,1,1,0,0,3,0,meio
+1970,1º Turno,3,Alecrim,3,2,1,1,0,0,1,0,meio
+1970,1º Turno,3,Atlético Potiguar,4,2,2,1,0,1,3,5,meio
+1970,1º Turno,3,Riachuelo-RN,5,2,2,1,0,1,2,4,meio
+1970,1º Turno,3,Força e Luz-RN,6,0,2,0,0,2,2,4,meio
+1970,1º Turno,3,Ferroviário-RN,7,0,2,0,0,2,0,3,meio
+1970,1º Turno,4,América-RN,1,4,2,2,0,0,7,1,meio
+1970,1º Turno,4,ABC,2,4,2,2,0,0,6,1,meio
+1970,1º Turno,4,Alecrim,3,4,2,2,0,0,5,0,meio
+1970,1º Turno,4,Atlético Potiguar,4,2,2,1,0,1,3,5,meio
+1970,1º Turno,4,Riachuelo-RN,5,2,3,1,0,2,2,8,meio
+1970,1º Turno,4,Força e Luz-RN,6,0,2,0,0,2,2,4,meio
+1970,1º Turno,4,Ferroviário-RN,7,0,3,0,0,3,1,7,meio
+1970,1º Turno,5,ABC,1,6,3,3,0,0,7,1,meio
+1970,1º Turno,5,América-RN,2,4,2,2,0,0,7,1,meio
+1970,1º Turno,5,Alecrim,3,4,3,2,0,1,5,1,meio
+1970,1º Turno,5,Ferroviário-RN,4,2,4,1,0,3,5,7,meio
+1970,1º Turno,5,Atlético Potiguar,5,2,3,1,0,2,3,9,meio
+1970,1º Turno,5,Riachuelo-RN,6,2,3,1,0,2,2,8,meio
+1970,1º Turno,5,Força e Luz-RN,7,0,2,0,0,2,2,4,meio
+1970,1º Turno,6,América-RN,1,6,3,3,0,0,11,2,meio
+1970,1º Turno,6,ABC,2,6,3,3,0,0,7,1,meio
+1970,1º Turno,6,Alecrim,3,4,3,2,0,1,5,1,meio
+1970,1º Turno,6,Riachuelo-RN,4,4,4,2,0,2,3,8,meio
+1970,1º Turno,6,Ferroviário-RN,5,2,4,1,0,3,5,7,meio
+1970,1º Turno,6,Atlético Potiguar,6,2,4,1,0,3,3,10,meio
+1970,1º Turno,6,Força e Luz-RN,7,0,3,0,0,3,3,8,meio
+1970,1º Turno,7,América-RN,1,6,4,3,0,1,12,4,meio
+1970,1º Turno,7,ABC,2,6,3,3,0,0,7,1,meio
+1970,1º Turno,7,Alecrim,3,6,4,3,0,1,7,2,meio
+1970,1º Turno,7,Ferroviário-RN,4,4,5,2,0,3,6,7,meio
+1970,1º Turno,7,Riachuelo-RN,5,4,4,2,0,2,3,8,meio
+1970,1º Turno,7,Atlético Potiguar,6,2,4,1,0,3,3,10,meio
+1970,1º Turno,7,Força e Luz-RN,7,0,4,0,0,4,3,9,meio
+1970,1º Turno,8,ABC,1,8,4,4,0,0,15,1,meio
+1970,1º Turno,8,América-RN,2,6,4,3,0,1,12,4,meio
+1970,1º Turno,8,Alecrim,3,6,4,3,0,1,7,2,meio
+1970,1º Turno,8,Riachuelo-RN,4,6,5,3,0,2,5,8,meio
+1970,1º Turno,8,Ferroviário-RN,5,4,5,2,0,3,6,7,meio
+1970,1º Turno,8,Atlético Potiguar,6,2,5,1,0,4,3,18,meio
+1970,1º Turno,8,Força e Luz-RN,7,0,5,0,0,5,3,11,meio
+1970,1º Turno,9,ABC,1,8,4,4,0,0,15,1,meio
+1970,1º Turno,9,América-RN,2,8,5,4,0,1,16,6,meio
+1970,1º Turno,9,Alecrim,3,8,5,4,0,1,13,4,meio
+1970,1º Turno,9,Riachuelo-RN,4,6,6,3,0,3,7,12,meio
+1970,1º Turno,9,Ferroviário-RN,5,4,5,2,0,3,6,7,meio
+1970,1º Turno,9,Atlético Potiguar,6,2,6,1,0,5,5,24,meio
+1970,1º Turno,9,Força e Luz-RN,7,0,5,0,0,5,3,11,meio
+1970,1º Turno,10,ABC,1,10,5,5,0,0,17,1,meio
+1970,1º Turno,10,Alecrim,2,10,6,5,0,1,16,6,meio
+1970,1º Turno,10,América-RN,3,8,5,4,0,1,16,6,meio
+1970,1º Turno,10,Riachuelo-RN,4,6,6,3,0,3,7,12,meio
+1970,1º Turno,10,Ferroviário-RN,5,4,6,2,0,4,8,10,meio
+1970,1º Turno,10,Atlético Potiguar,6,2,6,1,0,5,5,24,meio
+1970,1º Turno,10,Força e Luz-RN,7,0,6,0,0,6,3,13,meio
+1970,1º Turno,11,ABC,1,12,6,6,0,0,19,2,meio
+1970,1º Turno,11,Alecrim,2,10,6,5,0,1,16,6,meio
+1970,1º Turno,11,América-RN,3,8,6,4,0,2,17,8,meio
+1970,1º Turno,11,Riachuelo-RN,4,6,6,3,0,3,7,12,meio
+1970,1º Turno,11,Ferroviário-RN,5,4,6,2,0,4,8,10,meio
+1970,1º Turno,11,Atlético Potiguar,6,2,6,1,0,5,5,24,meio
+1970,1º Turno,11,Força e Luz-RN,7,0,6,0,0,6,3,13,meio
+1970,1º Turno,12,ABC,1,12,6,6,0,0,19,2,meio
+1970,1º Turno,12,Alecrim,2,11,7,5,1,1,17,7,meio
+1970,1º Turno,12,América-RN,3,8,6,4,0,2,17,8,meio
+1970,1º Turno,12,Ferroviário-RN,4,6,7,3,0,4,9,10,meio
+1970,1º Turno,12,Riachuelo-RN,5,6,7,3,0,4,7,13,meio
+1970,1º Turno,12,Atlético Potiguar,6,2,6,1,0,5,5,24,meio
+1970,1º Turno,12,Força e Luz-RN,7,1,7,0,1,6,4,14,meio
+1970,1º Turno,13,ABC,1,14,7,7,0,0,25,3,meio
+1970,1º Turno,13,Alecrim,2,11,7,5,1,1,17,7,meio
+1970,1º Turno,13,América-RN,3,10,7,5,0,2,21,9,meio
+1970,1º Turno,13,Ferroviário-RN,4,6,8,3,0,5,10,16,meio
+1970,1º Turno,13,Riachuelo-RN,5,6,7,3,0,4,7,13,meio
+1970,1º Turno,13,Atlético Potiguar,6,2,7,1,0,6,6,28,meio
+1970,1º Turno,13,Força e Luz-RN,7,1,7,0,1,6,4,14,meio
+1970,1º Turno,14,ABC,1,16,8,8,0,0,28,4,meio
+1970,1º Turno,14,Alecrim,2,11,7,5,1,1,17,7,meio
+1970,1º Turno,14,América-RN,3,10,7,5,0,2,21,9,meio
+1970,1º Turno,14,Ferroviário-RN,4,6,8,3,0,5,10,16,meio
+1970,1º Turno,14,Riachuelo-RN,5,6,8,3,0,5,8,16,meio
+1970,1º Turno,14,Força e Luz-RN,6,3,8,1,1,6,7,14,meio
+1970,1º Turno,14,Atlético Potiguar,7,2,8,1,0,7,6,31,meio
+1970,1º Turno,15,ABC,1,16,8,8,0,0,28,4,meio
+1970,1º Turno,15,Alecrim,2,13,8,6,1,1,19,7,meio
+1970,1º Turno,15,América-RN,3,12,8,6,0,2,24,9,meio
+1970,1º Turno,15,Ferroviário-RN,4,6,9,3,0,6,10,19,meio
+1970,1º Turno,15,Riachuelo-RN,5,6,9,3,0,6,8,18,meio
+1970,1º Turno,15,Força e Luz-RN,6,3,8,1,1,6,7,14,meio
+1970,1º Turno,15,Atlético Potiguar,7,2,8,1,0,7,6,31,meio
+1970,1º Turno,16,ABC,1,16,9,8,0,1,28,5,meio
+1970,1º Turno,16,Alecrim,2,15,9,7,1,1,20,7,meio
+1970,1º Turno,16,América-RN,3,12,8,6,0,2,24,9,meio
+1970,1º Turno,16,Ferroviário-RN,4,8,10,4,0,6,12,20,meio
+1970,1º Turno,16,Riachuelo-RN,5,6,9,3,0,6,8,18,meio
+1970,1º Turno,16,Força e Luz-RN,6,3,8,1,1,6,7,14,meio
+1970,1º Turno,16,Atlético Potiguar,7,2,9,1,0,8,7,33,meio
+1970,1º Turno,17,ABC,1,16,9,8,0,1,28,5,meio
+1970,1º Turno,17,Alecrim,2,15,9,7,1,1,20,7,meio
+1970,1º Turno,17,América-RN,3,14,9,7,0,2,27,9,meio
+1970,1º Turno,17,Ferroviário-RN,4,8,10,4,0,6,12,20,meio
+1970,1º Turno,17,Riachuelo-RN,5,8,10,4,0,6,10,19,meio
+1970,1º Turno,17,Força e Luz-RN,6,3,9,1,1,7,7,17,meio
+1970,1º Turno,17,Atlético Potiguar,7,2,10,1,0,9,8,35,meio
+1970,1º Turno,18,ABC,1,18,10,9,0,1,31,5,meio
+1970,1º Turno,18,Alecrim,2,15,9,7,1,1,20,7,meio
+1970,1º Turno,18,América-RN,3,14,9,7,0,2,27,9,meio
+1970,1º Turno,18,Riachuelo-RN,4,10,11,5,0,6,14,21,meio
+1970,1º Turno,18,Ferroviário-RN,5,8,10,4,0,6,12,20,meio
+1970,1º Turno,18,Força e Luz-RN,6,3,10,1,1,8,9,21,meio
+1970,1º Turno,18,Atlético Potiguar,7,2,11,1,0,10,8,38,meio
+1970,1º Turno,19,ABC,1,18,10,9,0,1,31,5,meio
+1970,1º Turno,19,Alecrim,2,16,10,7,2,1,23,10,meio
+1970,1º Turno,19,América-RN,3,15,10,7,1,2,30,12,meio
+1970,1º Turno,19,Ferroviário-RN,4,10,11,5,0,6,17,23,meio
+1970,1º Turno,19,Riachuelo-RN,5,10,11,5,0,6,14,21,meio
+1970,1º Turno,19,Força e Luz-RN,6,3,11,1,1,9,12,26,meio
+1970,1º Turno,19,Atlético Potiguar,7,2,11,1,0,10,8,38,meio
+1970,1º Turno,20,ABC,1,20,11,10,0,1,35,6,meio
+1970,1º Turno,20,Alecrim,2,18,11,8,2,1,24,10,meio
+1970,1º Turno,20,América-RN,3,15,10,7,1,2,30,12,meio
+1970,1º Turno,20,Ferroviário-RN,4,10,12,5,0,7,17,24,meio
+1970,1º Turno,20,Riachuelo-RN,5,10,11,5,0,6,14,21,meio
+1970,1º Turno,20,Força e Luz-RN,6,3,12,1,1,10,13,30,meio
+1970,1º Turno,20,Atlético Potiguar,7,2,11,1,0,10,8,38,meio
+1970,1º Turno,21,ABC,1,20,11,10,0,1,35,6,meio
+1970,1º Turno,21,Alecrim,2,20,12,9,2,1,26,11,meio
+1970,1º Turno,21,América-RN,3,17,11,8,1,2,32,12,meio
+1970,1º Turno,21,Ferroviário-RN,4,10,12,5,0,7,17,24,meio
+1970,1º Turno,21,Riachuelo-RN,5,10,12,5,0,7,14,23,meio
+1970,1º Turno,21,Força e Luz-RN,6,3,12,1,1,10,13,30,meio
+1970,1º Turno,21,Atlético Potiguar,7,2,12,1,0,11,9,40,meio
+1970,1º Turno,22,ABC,1,21,12,10,1,1,35,6,meio
+1970,1º Turno,22,Alecrim,2,20,12,9,2,1,26,11,meio
+1970,1º Turno,22,América-RN,3,18,12,8,2,2,32,12,meio
+1970,1º Turno,22,Ferroviário-RN,4,10,12,5,0,7,17,24,meio
+1970,1º Turno,22,Riachuelo-RN,5,10,12,5,0,7,14,23,meio
+1970,1º Turno,22,Força e Luz-RN,6,3,12,1,1,10,13,30,meio
+1970,1º Turno,22,Atlético Potiguar,7,2,12,1,0,11,9,40,meio
+1970,2º Turno,1,ABC,1,2,1,1,0,0,1,0,meio
+1970,2º Turno,1,América-RN,2,1,1,0,1,0,1,1,meio
+1970,2º Turno,1,Ferroviário-RN,3,1,1,0,1,0,1,1,meio
+1970,2º Turno,1,Alecrim,4,0,1,0,0,1,0,1,meio
+1970,2º Turno,2,ABC,1,4,2,2,0,0,8,1,meio
+1970,2º Turno,2,Alecrim,2,2,2,1,0,1,2,2,meio
+1970,2º Turno,2,América-RN,3,1,2,0,1,1,2,3,meio
+1970,2º Turno,2,Ferroviário-RN,4,1,2,0,1,1,2,8,meio
+1970,2º Turno,3,ABC,1,5,3,2,1,0,8,1,meio
+1970,2º Turno,3,Alecrim,2,4,3,2,0,1,9,4,meio
+1970,2º Turno,3,América-RN,3,2,3,0,2,1,2,3,meio
+1970,2º Turno,3,Ferroviário-RN,4,1,3,0,1,2,4,15,meio
+1970,2º Turno,4,ABC,1,7,4,3,1,0,10,1,meio
+1970,2º Turno,4,Alecrim,2,4,4,2,0,2,9,6,meio
+1970,2º Turno,4,América-RN,3,4,4,1,2,1,6,4,meio
+1970,2º Turno,4,Ferroviário-RN,4,1,4,0,1,3,5,19,meio
+1970,2º Turno,5,ABC,1,9,5,4,1,0,12,2,meio
+1970,2º Turno,5,Alecrim,2,5,5,2,1,2,10,7,meio
+1970,2º Turno,5,América-RN,3,5,5,1,3,1,7,5,meio
+1970,2º Turno,5,Ferroviário-RN,4,1,5,0,1,4,6,21,meio
+1970,2º Turno,6,ABC,1,10,6,4,2,0,13,3,meio
+1970,2º Turno,6,Alecrim,2,7,6,3,1,2,12,8,meio
+1970,2º Turno,6,América-RN,3,6,6,1,4,1,8,6,meio
+1970,2º Turno,6,Ferroviário-RN,4,1,6,0,1,5,7,23,meio
+1971,1º Turno,1,ABC,1,2,1,1,0,0,3,0,meio
+1971,1º Turno,1,Alecrim,2,2,1,1,0,0,3,0,meio
+1971,1º Turno,1,Força e Luz-RN,3,2,1,1,0,0,3,1,meio
+1971,1º Turno,1,América-RN,4,2,1,1,0,0,4,3,meio
+1971,1º Turno,1,Atlético Potiguar,5,0,1,0,0,1,3,4,meio
+1971,1º Turno,1,Ferroviário-RN,6,0,1,0,0,1,1,3,meio
+1971,1º Turno,1,Monte Castelo,7,0,1,0,0,1,0,3,meio
+1971,1º Turno,1,Riachuelo-RN,8,0,1,0,0,1,0,3,meio
+1971,1º Turno,2,ABC,1,4,2,2,0,0,6,0,meio
+1971,1º Turno,2,América-RN,2,4,2,2,0,0,8,3,meio
+1971,1º Turno,2,Alecrim,3,3,2,1,1,0,4,1,meio
+1971,1º Turno,2,Força e Luz-RN,4,3,2,1,1,0,4,2,meio
+1971,1º Turno,2,Ferroviário-RN,5,1,2,0,1,1,1,3,meio
+1971,1º Turno,2,Monte Castelo,6,1,2,0,1,1,0,3,meio
+1971,1º Turno,2,Atlético Potiguar,7,0,2,0,0,2,3,7,meio
+1971,1º Turno,2,Riachuelo-RN,8,0,2,0,0,2,0,7,meio
+1971,1º Turno,3,ABC,1,6,3,3,0,0,15,0,meio
+1971,1º Turno,3,América-RN,2,6,3,3,0,0,10,4,meio
+1971,1º Turno,3,Alecrim,3,5,3,2,1,0,8,1,meio
+1971,1º Turno,3,Força e Luz-RN,4,3,3,1,1,1,5,4,meio
+1971,1º Turno,3,Monte Castelo,5,3,3,1,1,1,4,5,meio
+1971,1º Turno,3,Ferroviário-RN,6,1,3,0,1,2,1,7,meio
+1971,1º Turno,3,Atlético Potiguar,7,0,3,0,0,3,5,11,meio
+1971,1º Turno,3,Riachuelo-RN,8,0,3,0,0,3,0,16,meio
+1971,1º Turno,4,ABC,1,8,4,4,0,0,17,0,meio
+1971,1º Turno,4,América-RN,2,8,4,4,0,0,15,5,meio
+1971,1º Turno,4,Alecrim,3,7,4,3,1,0,11,3,meio
+1971,1º Turno,4,Força e Luz-RN,4,3,4,1,1,2,5,6,meio
+1971,1º Turno,4,Monte Castelo,5,3,4,1,1,2,6,8,meio
+1971,1º Turno,4,Atlético Potiguar,6,1,4,0,1,3,6,12,meio
+1971,1º Turno,4,Ferroviário-RN,7,1,4,0,1,3,2,12,meio
+1971,1º Turno,4,Riachuelo-RN,8,1,4,0,1,3,1,17,meio
+1971,1º Turno,5,ABC,1,10,5,5,0,0,20,1,meio
+1971,1º Turno,5,Alecrim,2,9,5,4,1,0,14,3,meio
+1971,1º Turno,5,América-RN,3,8,5,4,0,1,15,8,meio
+1971,1º Turno,5,Monte Castelo,4,5,5,2,1,2,8,8,meio
+1971,1º Turno,5,Força e Luz-RN,5,5,5,2,1,2,6,6,meio
+1971,1º Turno,5,Atlético Potiguar,6,1,5,0,1,4,6,13,meio
+1971,1º Turno,5,Ferroviário-RN,7,1,5,0,1,4,3,15,meio
+1971,1º Turno,5,Riachuelo-RN,8,1,5,0,1,4,1,19,meio
+1971,1º Turno,6,ABC,1,12,6,6,0,0,23,1,meio
+1971,1º Turno,6,América-RN,2,10,6,5,0,1,18,10,meio
+1971,1º Turno,6,Alecrim,3,9,6,4,1,1,14,6,meio
+1971,1º Turno,6,Força e Luz-RN,4,7,6,3,1,2,8,6,meio
+1971,1º Turno,6,Monte Castelo,5,5,6,2,1,3,10,11,meio
+1971,1º Turno,6,Atlético Potiguar,6,2,6,0,2,4,7,14,meio
+1971,1º Turno,6,Ferroviário-RN,7,2,6,0,2,4,4,16,meio
+1971,1º Turno,6,Riachuelo-RN,8,1,6,0,1,5,1,21,meio
+1971,1º Turno,7,ABC,1,14,7,7,0,0,25,1,meio
+1971,1º Turno,7,América-RN,2,10,7,5,0,2,18,12,meio
+1971,1º Turno,7,Alecrim,3,9,7,4,1,2,14,8,meio
+1971,1º Turno,7,Força e Luz-RN,4,9,7,4,1,2,9,6,meio
+1971,1º Turno,7,Monte Castelo,5,5,7,2,1,4,10,12,meio
+1971,1º Turno,7,Atlético Potiguar,6,4,7,1,2,4,9,14,meio
+1971,1º Turno,7,Ferroviário-RN,7,3,7,0,3,4,4,16,meio
+1971,1º Turno,7,Riachuelo-RN,8,2,7,0,2,5,1,21,meio
+1971,2º Turno,1,ABC,1,2,1,1,0,0,4,0,meio
+1971,2º Turno,1,Alecrim,2,2,1,1,0,0,1,0,meio
+1971,2º Turno,1,América-RN,3,0,0,0,0,0,0,0,meio
+1971,2º Turno,1,Força e Luz-RN,4,0,0,0,0,0,0,0,meio
+1971,2º Turno,1,Atlético Potiguar,5,0,1,0,0,1,0,1,meio
+1971,2º Turno,1,Monte Castelo,6,0,1,0,0,1,0,4,meio
+1971,2º Turno,2,ABC,1,2,1,1,0,0,4,0,meio
+1971,2º Turno,2,Força e Luz-RN,2,2,1,1,0,0,1,0,meio
+1971,2º Turno,2,Alecrim,3,2,2,1,0,1,1,1,meio
+1971,2º Turno,2,América-RN,4,1,1,0,1,0,1,1,meio
+1971,2º Turno,2,Atlético Potiguar,5,1,2,0,1,1,1,2,meio
+1971,2º Turno,2,Monte Castelo,6,0,1,0,0,1,0,4,meio
+1971,2º Turno,3,Força e Luz-RN,1,4,2,2,0,0,4,1,meio
+1971,2º Turno,3,América-RN,2,3,2,1,1,0,3,2,meio
+1971,2º Turno,3,ABC,3,2,2,1,0,1,5,3,meio
+1971,2º Turno,3,Alecrim,4,2,2,1,0,1,1,1,meio
+1971,2º Turno,3,Atlético Potiguar,5,1,2,0,1,1,1,2,meio
+1971,2º Turno,3,Monte Castelo,6,0,2,0,0,2,1,6,meio
+1971,2º Turno,4,Força e Luz-RN,1,4,2,2,0,0,4,1,meio
+1971,2º Turno,4,Alecrim,2,4,3,2,0,1,3,2,meio
+1971,2º Turno,4,ABC,3,3,3,1,1,1,6,4,meio
+1971,2º Turno,4,América-RN,4,3,2,1,1,0,3,2,meio
+1971,2º Turno,4,Atlético Potiguar,5,2,3,0,2,1,2,3,meio
+1971,2º Turno,4,Monte Castelo,6,0,3,0,0,3,2,8,meio
+1971,2º Turno,5,Força e Luz-RN,1,5,3,2,1,0,5,2,meio
+1971,2º Turno,5,Alecrim,2,5,4,2,1,1,5,4,meio
+1971,2º Turno,5,América-RN,3,4,3,1,2,0,5,4,meio
+1971,2º Turno,5,ABC,4,3,3,1,1,1,6,4,meio
+1971,2º Turno,5,Atlético Potiguar,5,3,4,0,3,1,3,4,meio
+1971,2º Turno,5,Monte Castelo,6,0,3,0,0,3,2,8,meio
+1971,2º Turno,6,América-RN,1,6,4,2,2,0,8,4,meio
+1971,2º Turno,6,Alecrim,2,5,4,2,1,1,5,4,meio
+1971,2º Turno,6,Força e Luz-RN,3,5,4,2,1,1,5,5,meio
+1971,2º Turno,6,ABC,4,3,3,1,1,1,6,4,meio
+1971,2º Turno,6,Atlético Potiguar,5,3,5,0,3,2,4,7,meio
+1971,2º Turno,6,Monte Castelo,6,2,4,1,0,3,5,9,meio
+1971,2º Turno,7,Força e Luz-RN,1,7,5,3,1,1,6,5,meio
+1971,2º Turno,7,América-RN,2,6,4,2,2,0,8,4,meio
+1971,2º Turno,7,ABC,3,5,4,2,1,1,9,4,meio
+1971,2º Turno,7,Alecrim,4,5,5,2,1,2,5,7,meio
+1971,2º Turno,7,Atlético Potiguar,5,3,5,0,3,2,4,7,meio
+1971,2º Turno,7,Monte Castelo,6,2,5,1,0,4,5,10,meio
+1971,2º Turno,8,Força e Luz-RN,1,7,5,3,1,1,6,5,meio
+1971,2º Turno,8,América-RN,2,7,5,2,3,0,8,4,meio
+1971,2º Turno,8,ABC,3,6,5,2,2,1,9,4,meio
+1971,2º Turno,8,Alecrim,4,5,5,2,1,2,5,7,meio
+1971,2º Turno,8,Atlético Potiguar,5,3,5,0,3,2,4,7,meio
+1971,2º Turno,8,Monte Castelo,6,2,5,1,0,4,5,10,meio
+1971,3º Turno,1,América-RN,1,2,1,1,0,0,2,1,meio
+1971,3º Turno,1,ABC,2,1,1,0,1,0,0,0,meio
+1971,3º Turno,1,Força e Luz-RN,3,1,1,0,1,0,0,0,meio
+1971,3º Turno,1,Alecrim,4,0,1,0,0,1,1,2,meio
+1971,3º Turno,2,ABC,1,3,2,1,1,0,3,2,meio
+1971,3º Turno,2,América-RN,2,3,2,1,1,0,2,1,meio
+1971,3º Turno,2,Força e Luz-RN,3,2,2,0,2,0,0,0,meio
+1971,3º Turno,2,Alecrim,4,0,2,0,0,2,3,5,meio
+1971,3º Turno,3,ABC,1,5,3,2,1,0,4,2,meio
+1971,3º Turno,3,América-RN,2,3,3,1,1,1,2,2,meio
+1971,3º Turno,3,Alecrim,3,2,3,1,0,2,5,6,meio
+1971,3º Turno,3,Força e Luz-RN,4,2,3,0,2,1,1,2,meio
+1971,3º Turno,4,ABC,1,7,4,3,1,0,6,2,meio
+1971,3º Turno,4,Alecrim,2,4,4,2,0,2,7,7,meio
+1971,3º Turno,4,América-RN,3,3,4,1,1,2,3,4,meio
+1971,3º Turno,4,Força e Luz-RN,4,2,4,0,2,2,1,4,meio
+1971,3º Turno,5,ABC,1,9,5,4,1,0,9,3,meio
+1971,3º Turno,5,América-RN,2,5,5,2,1,2,7,5,meio
+1971,3º Turno,5,Alecrim,3,4,5,2,0,3,8,10,meio
+1971,3º Turno,5,Força e Luz-RN,4,2,5,0,2,3,2,8,meio
+1971,3º Turno,6,ABC,1,11,6,5,1,0,10,3,meio
+1971,3º Turno,6,América-RN,2,5,6,2,1,3,7,6,meio
+1971,3º Turno,6,Alecrim,3,4,6,2,0,4,8,11,meio
+1971,3º Turno,6,Força e Luz-RN,4,4,6,1,2,3,3,8,meio
+1972,1º Turno,1,Força e Luz-RN,1,2,1,1,0,0,2,1,meio
+1972,1º Turno,1,ABC,2,1,1,0,1,0,1,1,meio
+1972,1º Turno,1,Riachuelo-RN,3,1,1,0,1,0,1,1,meio
+1972,1º Turno,1,Alecrim,4,0,0,0,0,0,0,0,meio
+1972,1º Turno,1,América-RN,5,0,0,0,0,0,0,0,meio
+1972,1º Turno,1,Atlético Potiguar,6,0,0,0,0,0,0,0,meio
+1972,1º Turno,1,Ferroviário-RN,7,0,1,0,0,1,1,2,meio
+1972,1º Turno,2,Riachuelo-RN,1,3,2,1,1,0,3,2,meio
+1972,1º Turno,2,ABC,2,3,2,1,1,0,2,1,meio
+1972,1º Turno,2,Força e Luz-RN,3,2,2,1,0,1,2,2,meio
+1972,1º Turno,2,Alecrim,4,0,0,0,0,0,0,0,meio
+1972,1º Turno,2,América-RN,5,0,0,0,0,0,0,0,meio
+1972,1º Turno,2,Atlético Potiguar,6,0,1,0,0,1,1,2,meio
+1972,1º Turno,2,Ferroviário-RN,7,0,1,0,0,1,1,2,meio
+1972,1º Turno,3,Riachuelo-RN,1,3,2,1,1,0,3,2,meio
+1972,1º Turno,3,ABC,2,3,2,1,1,0,2,1,meio
+1972,1º Turno,3,América-RN,3,2,1,1,0,0,3,0,meio
+1972,1º Turno,3,Alecrim,4,2,1,1,0,0,1,0,meio
+1972,1º Turno,3,Força e Luz-RN,5,2,2,1,0,1,2,2,meio
+1972,1º Turno,3,Ferroviário-RN,6,0,2,0,0,2,1,3,meio
+1972,1º Turno,3,Atlético Potiguar,7,0,2,0,0,2,1,5,meio
+1972,1º Turno,4,Riachuelo-RN,1,5,3,2,1,0,4,2,meio
+1972,1º Turno,4,Alecrim,2,4,2,2,0,0,2,0,meio
+1972,1º Turno,4,ABC,3,3,3,1,1,1,2,2,meio
+1972,1º Turno,4,América-RN,4,2,2,1,0,1,3,1,meio
+1972,1º Turno,4,Força e Luz-RN,5,2,2,1,0,1,2,2,meio
+1972,1º Turno,4,Ferroviário-RN,6,0,2,0,0,2,1,3,meio
+1972,1º Turno,4,Atlético Potiguar,7,0,2,0,0,2,1,5,meio
+1972,1º Turno,5,ABC,1,5,4,2,1,1,4,3,meio
+1972,1º Turno,5,Riachuelo-RN,2,5,4,2,1,1,4,3,meio
+1972,1º Turno,5,Alecrim,3,4,2,2,0,0,2,0,meio
+1972,1º Turno,5,Força e Luz-RN,4,4,3,2,0,1,3,2,meio
+1972,1º Turno,5,América-RN,5,2,2,1,0,1,3,1,meio
+1972,1º Turno,5,Ferroviário-RN,6,0,2,0,0,2,1,3,meio
+1972,1º Turno,5,Atlético Potiguar,7,0,3,0,0,3,2,7,meio
+1972,1º Turno,6,ABC,1,5,4,2,1,1,4,3,meio
+1972,1º Turno,6,Riachuelo-RN,2,5,4,2,1,1,4,3,meio
+1972,1º Turno,6,Força e Luz-RN,3,5,4,2,1,1,3,2,meio
+1972,1º Turno,6,Alecrim,4,4,3,2,0,1,2,2,meio
+1972,1º Turno,6,América-RN,5,3,3,1,1,1,3,1,meio
+1972,1º Turno,6,Atlético Potiguar,6,2,4,1,0,3,4,7,meio
+1972,1º Turno,6,Ferroviário-RN,7,0,2,0,0,2,1,3,meio
+1972,1º Turno,7,Alecrim,1,6,4,3,0,1,6,2,meio
+1972,1º Turno,7,ABC,2,5,4,2,1,1,4,3,meio
+1972,1º Turno,7,Força e Luz-RN,3,5,4,2,1,1,3,2,meio
+1972,1º Turno,7,Riachuelo-RN,4,5,5,2,1,2,4,7,meio
+1972,1º Turno,7,América-RN,5,3,3,1,1,1,3,1,meio
+1972,1º Turno,7,Atlético Potiguar,6,3,5,1,1,3,5,8,meio
+1972,1º Turno,7,Ferroviário-RN,7,1,3,0,1,2,2,4,meio
+1972,1º Turno,8,Alecrim,1,8,5,4,0,1,7,2,meio
+1972,1º Turno,8,ABC,2,7,5,3,1,1,11,3,meio
+1972,1º Turno,8,Força e Luz-RN,3,5,4,2,1,1,3,2,meio
+1972,1º Turno,8,Riachuelo-RN,4,5,5,2,1,2,4,7,meio
+1972,1º Turno,8,América-RN,5,3,4,1,1,2,3,2,meio
+1972,1º Turno,8,Atlético Potiguar,6,3,5,1,1,3,5,8,meio
+1972,1º Turno,8,Ferroviário-RN,7,1,4,0,1,3,2,11,meio
+1972,1º Turno,9,Alecrim,1,9,6,4,1,1,7,2,meio
+1972,1º Turno,9,ABC,2,7,5,3,1,1,11,3,meio
+1972,1º Turno,9,Força e Luz-RN,3,6,5,2,2,1,3,2,meio
+1972,1º Turno,9,América-RN,4,5,5,2,1,2,4,2,meio
+1972,1º Turno,9,Riachuelo-RN,5,5,5,2,1,2,4,7,meio
+1972,1º Turno,9,Atlético Potiguar,6,3,5,1,1,3,5,8,meio
+1972,1º Turno,9,Ferroviário-RN,7,1,5,0,1,4,2,12,meio
+1972,1º Turno,10,Alecrim,1,9,6,4,1,1,7,2,meio
+1972,1º Turno,10,Força e Luz-RN,2,8,6,3,2,1,7,2,meio
+1972,1º Turno,10,ABC,3,7,5,3,1,1,11,3,meio
+1972,1º Turno,10,Riachuelo-RN,4,6,6,2,2,2,5,8,meio
+1972,1º Turno,10,América-RN,5,5,5,2,1,2,4,2,meio
+1972,1º Turno,10,Atlético Potiguar,6,3,6,1,1,4,5,12,meio
+1972,1º Turno,10,Ferroviário-RN,7,2,6,0,2,4,3,13,meio
+1972,1º Turno,11,ABC,1,9,6,4,1,1,12,3,meio
+1972,1º Turno,11,Alecrim,2,9,6,4,1,1,7,2,meio
+1972,1º Turno,11,Força e Luz-RN,3,8,6,3,2,1,7,2,meio
+1972,1º Turno,11,Riachuelo-RN,4,6,6,2,2,2,5,8,meio
+1972,1º Turno,11,América-RN,5,5,6,2,1,3,4,3,meio
+1972,1º Turno,11,Atlético Potiguar,6,3,6,1,1,4,5,12,meio
+1972,1º Turno,11,Ferroviário-RN,7,2,6,0,2,4,3,13,meio
+1973,1º Turno,1,Riachuelo-RN,1,2,1,1,0,0,3,0,meio
+1973,1º Turno,1,Força e Luz-RN,2,2,1,1,0,0,2,1,meio
+1973,1º Turno,1,ABC,3,0,0,0,0,0,0,0,meio
+1973,1º Turno,1,América-RN,4,0,0,0,0,0,0,0,meio
+1973,1º Turno,1,Atlético Potiguar,5,0,0,0,0,0,0,0,meio
+1973,1º Turno,1,Ferroviário-RN,6,0,1,0,0,1,1,2,meio
+1973,1º Turno,1,Alecrim,7,0,1,0,0,1,0,3,meio
+1973,1º Turno,2,Força e Luz-RN,1,4,2,2,0,0,3,1,meio
+1973,1º Turno,2,América-RN,2,2,1,1,0,0,8,3,meio
+1973,1º Turno,2,Riachuelo-RN,3,2,1,1,0,0,3,0,meio
+1973,1º Turno,2,ABC,4,0,0,0,0,0,0,0,meio
+1973,1º Turno,2,Ferroviário-RN,5,0,1,0,0,1,1,2,meio
+1973,1º Turno,2,Alecrim,6,0,2,0,0,2,0,4,meio
+1973,1º Turno,2,Atlético Potiguar,7,0,1,0,0,1,3,8,meio
+1973,1º Turno,3,Força e Luz-RN,1,5,3,2,1,0,3,1,meio
+1973,1º Turno,3,América-RN,2,3,2,1,1,0,8,3,meio
+1973,1º Turno,3,Riachuelo-RN,3,2,1,1,0,0,3,0,meio
+1973,1º Turno,3,ABC,4,1,1,0,1,0,0,0,meio
+1973,1º Turno,3,Ferroviário-RN,5,1,2,0,1,1,1,2,meio
+1973,1º Turno,3,Alecrim,6,0,2,0,0,2,0,4,meio
+1973,1º Turno,3,Atlético Potiguar,7,0,1,0,0,1,3,8,meio
+1973,1º Turno,4,Força e Luz-RN,1,5,3,2,1,0,3,1,meio
+1973,1º Turno,4,ABC,2,3,2,1,1,0,6,0,meio
+1973,1º Turno,4,América-RN,3,3,2,1,1,0,8,3,meio
+1973,1º Turno,4,Riachuelo-RN,4,2,2,1,0,1,3,6,meio
+1973,1º Turno,4,Atlético Potiguar,5,2,2,1,0,1,7,11,meio
+1973,1º Turno,4,Ferroviário-RN,6,1,2,0,1,1,1,2,meio
+1973,1º Turno,4,Alecrim,7,0,3,0,0,3,3,8,meio
+1973,1º Turno,5,América-RN,1,5,3,2,1,0,11,3,meio
+1973,1º Turno,5,Força e Luz-RN,2,5,3,2,1,0,3,1,meio
+1973,1º Turno,5,ABC,3,3,2,1,1,0,6,0,meio
+1973,1º Turno,5,Atlético Potiguar,4,3,3,1,1,1,7,11,meio
+1973,1º Turno,5,Riachuelo-RN,5,2,3,1,0,2,3,9,meio
+1973,1º Turno,5,Ferroviário-RN,6,2,3,0,2,1,1,2,meio
+1973,1º Turno,5,Alecrim,7,0,3,0,0,3,3,8,meio
+1973,1º Turno,6,América-RN,1,7,4,3,1,0,14,3,meio
+1973,1º Turno,6,Força e Luz-RN,2,5,4,2,1,1,3,4,meio
+1973,1º Turno,6,ABC,3,3,2,1,1,0,6,0,meio
+1973,1º Turno,6,Atlético Potiguar,4,3,3,1,1,1,7,11,meio
+1973,1º Turno,6,Riachuelo-RN,5,3,4,1,1,2,4,10,meio
+1973,1º Turno,6,Ferroviário-RN,6,3,4,0,3,1,2,3,meio
+1973,1º Turno,6,Alecrim,7,0,3,0,0,3,3,8,meio
+1973,1º Turno,7,América-RN,1,7,4,3,1,0,14,3,meio
+1973,1º Turno,7,ABC,2,5,3,2,1,0,8,1,meio
+1973,1º Turno,7,Força e Luz-RN,3,5,4,2,1,1,3,4,meio
+1973,1º Turno,7,Atlético Potiguar,4,4,4,1,2,1,9,13,meio
+1973,1º Turno,7,Riachuelo-RN,5,4,5,1,2,2,6,12,meio
+1973,1º Turno,7,Ferroviário-RN,6,3,4,0,3,1,2,3,meio
+1973,1º Turno,7,Alecrim,7,0,4,0,0,4,4,10,meio
+1973,1º Turno,8,América-RN,1,7,4,3,1,0,14,3,meio
+1973,1º Turno,8,ABC,2,7,4,3,1,0,11,1,meio
+1973,1º Turno,8,Força e Luz-RN,3,5,4,2,1,1,3,4,meio
+1973,1º Turno,8,Riachuelo-RN,4,4,5,1,2,2,6,12,meio
+1973,1º Turno,8,Atlético Potiguar,5,4,5,1,2,2,9,16,meio
+1973,1º Turno,8,Ferroviário-RN,6,4,5,0,4,1,2,3,meio
+1973,1º Turno,8,Alecrim,7,1,5,0,1,4,4,10,meio
+1973,1º Turno,9,América-RN,1,9,5,4,1,0,17,3,meio
+1973,1º Turno,9,ABC,2,7,4,3,1,0,11,1,meio
+1973,1º Turno,9,Força e Luz-RN,3,7,5,3,1,1,7,5,meio
+1973,1º Turno,9,Riachuelo-RN,4,4,5,1,2,2,6,12,meio
+1973,1º Turno,9,Atlético Potiguar,5,4,6,1,2,3,10,20,meio
+1973,1º Turno,9,Ferroviário-RN,6,4,5,0,4,1,2,3,meio
+1973,1º Turno,9,Alecrim,7,1,6,0,1,5,4,13,meio
+1973,1º Turno,10,América-RN,1,9,5,4,1,0,17,3,meio
+1973,1º Turno,10,Força e Luz-RN,2,9,6,4,1,1,10,6,meio
+1973,1º Turno,10,ABC,3,8,5,3,2,0,12,2,meio
+1973,1º Turno,10,Ferroviário-RN,4,5,6,0,5,1,3,4,meio
+1973,1º Turno,10,Riachuelo-RN,5,4,6,1,2,3,7,15,meio
+1973,1º Turno,10,Atlético Potiguar,6,4,6,1,2,3,10,20,meio
+1973,1º Turno,10,Alecrim,7,1,6,0,1,5,4,13,meio
+1973,1º Turno,11,ABC,1,10,6,4,2,0,14,3,meio
+1973,1º Turno,11,América-RN,2,9,6,4,1,1,18,5,meio
+1973,1º Turno,11,Força e Luz-RN,3,9,6,4,1,1,10,6,meio
+1973,1º Turno,11,Ferroviário-RN,4,5,6,0,5,1,3,4,meio
+1973,1º Turno,11,Riachuelo-RN,5,4,6,1,2,3,7,15,meio
+1973,1º Turno,11,Atlético Potiguar,6,4,6,1,2,3,10,20,meio
+1973,1º Turno,11,Alecrim,7,1,6,0,1,5,4,13,meio
+1975,1º Turno - Fase final,1,América-RN,1,2,1,1,0,0,1,0,meio
+1975,1º Turno - Fase final,1,ABC,2,1,1,0,1,0,1,1,meio
+1975,1º Turno - Fase final,1,Alecrim,3,1,1,0,1,0,1,1,meio
+1975,1º Turno - Fase final,1,Potiguar,4,0,1,0,0,1,0,1,meio
+1975,1º Turno - Fase final,2,América-RN,1,4,2,2,0,0,2,0,meio
+1975,1º Turno - Fase final,2,ABC,2,3,2,1,1,0,2,1,meio
+1975,1º Turno - Fase final,2,Alecrim,3,1,2,0,1,1,1,2,meio
+1975,1º Turno - Fase final,2,Potiguar,4,0,2,0,0,2,0,2,meio
+1975,1º Turno - Fase final,3,América-RN,1,6,3,3,0,0,5,2,meio
+1975,1º Turno - Fase final,3,ABC,2,3,3,1,1,1,4,4,meio
+1975,1º Turno - Fase final,3,Potiguar,3,2,3,1,0,2,2,3,meio
+1975,1º Turno - Fase final,3,Alecrim,4,1,3,0,1,2,2,4,meio
+1975,2º Turno - Fase final,1,América-RN,1,2,1,1,0,0,2,0,meio
+1975,2º Turno - Fase final,1,ABC,2,1,1,0,1,0,2,2,meio
+1975,2º Turno - Fase final,1,Potiguar,3,1,1,0,1,0,2,2,meio
+1975,2º Turno - Fase final,1,Alecrim,4,0,1,0,0,1,0,2,meio
+1975,2º Turno - Fase final,2,Potiguar,1,3,2,1,1,0,4,3,meio
+1975,2º Turno - Fase final,2,ABC,2,3,2,1,1,0,3,2,meio
+1975,2º Turno - Fase final,2,América-RN,3,2,2,1,0,1,3,2,meio
+1975,2º Turno - Fase final,2,Alecrim,4,0,2,0,0,2,0,3,meio
+1975,2º Turno - Fase final,3,ABC,1,5,3,2,1,0,6,4,meio
+1975,2º Turno - Fase final,3,Potiguar,2,4,3,1,2,0,4,3,meio
+1975,2º Turno - Fase final,3,América-RN,3,2,3,1,0,2,5,5,meio
+1975,2º Turno - Fase final,3,Alecrim,4,1,3,0,1,2,0,3,meio
+1975,3º Turno,1,América-RN,1,2,1,1,0,0,3,1,meio
+1975,3º Turno,1,ABC,2,1,1,0,1,0,2,2,meio
+1975,3º Turno,1,Potiguar,3,1,1,0,1,0,2,2,meio
+1975,3º Turno,1,Alecrim,4,0,1,0,0,1,1,3,meio
+1975,3º Turno,2,América-RN,1,4,2,2,0,0,6,3,meio
+1975,3º Turno,2,ABC,2,3,2,1,1,0,4,2,meio
+1975,3º Turno,2,Potiguar,3,1,2,0,1,1,4,5,meio
+1975,3º Turno,2,Alecrim,4,0,2,0,0,2,1,5,meio
+1975,3º Turno,3,América-RN,1,5,3,2,1,0,7,4,meio
+1975,3º Turno,3,ABC,2,4,3,1,2,0,5,3,meio
+1975,3º Turno,3,Potiguar,3,3,3,1,1,1,5,5,meio
+1975,3º Turno,3,Alecrim,4,0,3,0,0,3,1,6,meio
+1975,3º Turno,4,América-RN,1,6,4,2,2,0,7,4,meio
+1975,3º Turno,4,ABC,2,5,4,1,3,0,5,3,meio
+1975,3º Turno,4,Potiguar,3,4,4,1,2,1,5,5,meio
+1975,3º Turno,4,Alecrim,4,1,4,0,1,3,1,6,meio
+1975,3º Turno,5,América-RN,1,8,5,3,2,0,10,4,meio
+1975,3º Turno,5,ABC,2,7,5,2,3,0,7,3,meio
+1975,3º Turno,5,Potiguar,3,4,5,1,2,2,5,8,meio
+1975,3º Turno,5,Alecrim,4,1,5,0,1,4,1,8,meio
+1975,3º Turno,6,América-RN,1,9,6,3,3,0,13,7,meio
+1975,3º Turno,6,ABC,2,8,6,2,4,0,10,6,meio
+1975,3º Turno,6,Potiguar,3,6,6,2,2,2,6,8,meio
+1975,3º Turno,6,Alecrim,4,1,6,0,1,5,1,9,meio
+1978,1º Turno - Fase final,1,ABC,1,2,1,1,0,0,1,0,meio
+1978,1º Turno - Fase final,1,Alecrim,2,1,1,0,1,0,1,1,meio
+1978,1º Turno - Fase final,1,Baraúnas,3,1,1,0,1,0,1,1,meio
+1978,1º Turno - Fase final,1,Potiguar,4,0,1,0,0,1,0,1,meio
+1978,1º Turno - Fase final,2,ABC,1,4,2,2,0,0,4,0,meio
+1978,1º Turno - Fase final,2,Potiguar,2,2,2,1,0,1,1,1,meio
+1978,1º Turno - Fase final,2,Alecrim,3,1,2,0,1,1,1,2,meio
+1978,1º Turno - Fase final,2,Baraúnas,4,1,2,0,1,1,1,4,meio
+1978,1º Turno - Fase final,3,ABC,1,6,3,3,0,0,6,1,meio
+1978,1º Turno - Fase final,3,Baraúnas,2,3,3,1,1,1,3,5,meio
+1978,1º Turno - Fase final,3,Potiguar,3,2,3,1,0,2,2,3,meio
+1978,1º Turno - Fase final,3,Alecrim,4,1,3,0,1,2,2,4,meio
+1978,2º Turno - Fase final,1,ABC,1,2,1,1,0,0,1,0,meio
+1978,2º Turno - Fase final,1,América-RN,2,2,1,1,0,0,1,0,meio
+1978,2º Turno - Fase final,1,Baraúnas,3,0,1,0,0,1,0,1,meio
+1978,2º Turno - Fase final,1,Potiguar,4,0,1,0,0,1,0,1,meio
+1978,2º Turno - Fase final,2,ABC,1,4,2,2,0,0,3,0,meio
+1978,2º Turno - Fase final,2,América-RN,2,4,2,2,0,0,3,1,meio
+1978,2º Turno - Fase final,2,Potiguar,3,0,2,0,0,2,1,3,meio
+1978,2º Turno - Fase final,2,Baraúnas,4,0,2,0,0,2,0,3,meio
+1978,2º Turno - Fase final,3,ABC,1,5,3,2,1,0,4,1,meio
+1978,2º Turno - Fase final,3,América-RN,2,5,3,2,1,0,4,2,meio
+1978,2º Turno - Fase final,3,Potiguar,3,1,3,0,1,2,1,3,meio
+1978,2º Turno - Fase final,3,Baraúnas,4,1,3,0,1,2,0,3,meio
+1980,4º Turno,1,ABC,1,2,1,1,0,0,2,0,meio
+1980,4º Turno,1,Alecrim,2,2,1,1,0,0,1,0,meio
+1980,4º Turno,1,América-RN,3,0,1,0,0,1,0,1,meio
+1980,4º Turno,1,Baraúnas,4,0,1,0,0,1,0,2,meio
+1980,4º Turno,2,ABC,1,4,2,2,0,0,5,0,meio
+1980,4º Turno,2,América-RN,2,2,2,1,0,1,2,2,meio
+1980,4º Turno,2,Alecrim,3,2,2,1,0,1,1,3,meio
+1980,4º Turno,2,Baraúnas,4,0,2,0,0,2,1,4,meio
+1981,1º Turno,1,América-RN,1,2,1,1,0,0,7,0,meio
+1981,1º Turno,1,Potyguar Seridoense,2,2,1,1,0,0,2,0,meio
+1981,1º Turno,1,ABC,3,2,1,1,0,0,2,1,meio
+1981,1º Turno,1,Baraúnas,4,1,1,0,1,0,1,1,meio
+1981,1º Turno,1,Ferroviário-RN,5,1,1,0,1,0,1,1,meio
+1981,1º Turno,1,Atlético Potiguar,6,0,1,0,0,1,1,2,meio
+1981,1º Turno,1,Alecrim,7,0,1,0,0,1,0,2,meio
+1981,1º Turno,1,Riachuelo-RN,8,0,1,0,0,1,0,7,meio
+1981,1º Turno,2,América-RN,1,4,2,2,0,0,10,1,meio
+1981,1º Turno,2,Baraúnas,2,3,2,1,1,0,4,1,meio
+1981,1º Turno,2,Potyguar Seridoense,3,3,2,1,1,0,4,2,meio
+1981,1º Turno,2,ABC,4,3,2,1,1,0,4,3,meio
+1981,1º Turno,2,Alecrim,5,2,2,1,0,1,1,2,meio
+1981,1º Turno,2,Ferroviário-RN,6,1,2,0,1,1,2,4,meio
+1981,1º Turno,2,Atlético Potiguar,7,0,2,0,0,2,1,3,meio
+1981,1º Turno,2,Riachuelo-RN,8,0,2,0,0,2,0,10,meio
+1981,1º Turno,3,América-RN,1,6,3,3,0,0,12,2,meio
+1981,1º Turno,3,Potyguar Seridoense,2,5,3,2,1,0,7,3,meio
+1981,1º Turno,3,Baraúnas,3,5,3,2,1,0,6,2,meio
+1981,1º Turno,3,ABC,4,3,3,1,1,1,5,5,meio
+1981,1º Turno,3,Atlético Potiguar,5,2,3,1,0,2,6,4,meio
+1981,1º Turno,3,Alecrim,6,2,3,1,0,2,2,4,meio
+1981,1º Turno,3,Ferroviário-RN,7,1,3,0,1,2,3,7,meio
+1981,1º Turno,3,Riachuelo-RN,8,0,3,0,0,3,1,15,meio
+1981,1º Turno,4,América-RN,1,8,4,4,0,0,13,2,meio
+1981,1º Turno,4,Potyguar Seridoense,2,7,4,3,1,0,11,3,meio
+1981,1º Turno,4,Baraúnas,3,7,4,3,1,0,8,3,meio
+1981,1º Turno,4,Atlético Potiguar,4,3,4,1,1,2,6,4,meio
+1981,1º Turno,4,ABC,5,3,4,1,1,2,5,6,meio
+1981,1º Turno,4,Alecrim,6,2,4,1,0,3,3,6,meio
+1981,1º Turno,4,Ferroviário-RN,7,2,4,0,2,2,3,7,meio
+1981,1º Turno,4,Riachuelo-RN,8,0,4,0,0,4,1,19,meio
+1981,1º Turno - Final,1,ABC,1,2,1,1,0,0,1,0,meio
+1981,1º Turno - Final,1,Alecrim,2,2,1,1,0,0,1,0,meio
+1981,1º Turno - Final,1,América-RN,3,0,1,0,0,1,0,1,meio
+1981,1º Turno - Final,1,Potyguar Seridoense,4,0,1,0,0,1,0,1,meio
+1981,1º Turno - Final,2,ABC,1,4,2,2,0,0,2,0,meio
+1981,1º Turno - Final,2,América-RN,2,2,2,1,0,1,2,1,meio
+1981,1º Turno - Final,2,Alecrim,3,2,2,1,0,1,1,1,meio
+1981,1º Turno - Final,2,Potyguar Seridoense,4,0,2,0,0,2,0,3,meio
+1981,1º Turno - Final,3,ABC,1,5,3,2,1,0,3,1,meio
+1981,1º Turno - Final,3,Alecrim,2,4,3,2,0,1,5,4,meio
+1981,1º Turno - Final,3,América-RN,3,3,3,1,1,1,3,2,meio
+1981,1º Turno - Final,3,Potyguar Seridoense,4,0,3,0,0,3,3,7,meio
+1981,2º Turno - Final,1,ABC,1,2,1,1,0,0,3,1,meio
+1981,2º Turno - Final,1,América-RN,2,2,1,1,0,0,3,1,meio
+1981,2º Turno - Final,1,Potyguar Seridoense,3,0,1,0,0,1,1,3,meio
+1981,2º Turno - Final,1,Riachuelo-RN,4,0,1,0,0,1,1,3,meio
+1981,2º Turno - Final,2,ABC,1,4,2,2,0,0,5,2,meio
+1981,2º Turno - Final,2,América-RN,2,4,2,2,0,0,5,2,meio
+1981,2º Turno - Final,2,Potyguar Seridoense,3,0,2,0,0,2,2,5,meio
+1981,2º Turno - Final,2,Riachuelo-RN,4,0,2,0,0,2,2,5,meio
+1981,2º Turno - Final,3,ABC,1,5,3,2,1,0,6,3,meio
+1981,2º Turno - Final,3,América-RN,2,5,3,2,1,0,6,3,meio
+1981,2º Turno - Final,3,Potyguar Seridoense,3,2,3,1,0,2,4,5,meio
+1981,2º Turno - Final,3,Riachuelo-RN,4,0,3,0,0,3,2,7,meio
+1982,3º Turno,1,América-RN,1,2,1,1,0,0,3,0,meio
+1982,3º Turno,1,Alecrim,2,2,1,1,0,0,4,2,meio
+1982,3º Turno,1,Baraúnas,3,1,1,0,1,0,1,1,meio
+1982,3º Turno,1,Potiguar,4,1,1,0,1,0,1,1,meio
+1982,3º Turno,1,ABC,5,0,1,0,0,1,2,4,meio
+1982,3º Turno,1,Potyguar Seridoense,6,0,1,0,0,1,0,3,meio
+1982,3º Turno,2,América-RN,1,4,2,2,0,0,5,1,meio
+1982,3º Turno,2,Alecrim,2,4,2,2,0,0,5,2,meio
+1982,3º Turno,2,Potiguar,3,1,2,0,1,1,2,3,meio
+1982,3º Turno,2,Baraúnas,4,1,2,0,1,1,1,2,meio
+1982,3º Turno,2,ABC,5,1,2,0,1,1,3,5,meio
+1982,3º Turno,2,Potyguar Seridoense,6,1,2,0,1,1,1,4,meio
+1982,3º Turno,3,América-RN,1,6,3,3,0,0,8,1,meio
+1982,3º Turno,3,Alecrim,2,4,3,2,0,1,5,5,meio
+1982,3º Turno,3,Potiguar,3,3,3,1,1,1,5,5,meio
+1982,3º Turno,3,ABC,4,3,3,1,1,1,5,6,meio
+1982,3º Turno,3,Baraúnas,5,1,3,0,1,2,2,4,meio
+1982,3º Turno,3,Potyguar Seridoense,6,1,3,0,1,2,3,7,meio
+1982,3º Turno,4,América-RN,1,8,4,4,0,0,10,2,meio
+1982,3º Turno,4,Alecrim,2,6,4,3,0,1,9,5,meio
+1982,3º Turno,4,ABC,3,5,4,2,1,1,10,8,meio
+1982,3º Turno,4,Potiguar,4,3,4,1,1,2,7,10,meio
+1982,3º Turno,4,Baraúnas,5,1,4,0,1,3,3,6,meio
+1982,3º Turno,4,Potyguar Seridoense,6,1,4,0,1,3,3,11,meio
+1982,3º Turno,5,América-RN,1,9,5,4,1,0,10,2,meio
+1982,3º Turno,5,Alecrim,2,8,5,4,0,1,13,8,meio
+1982,3º Turno,5,ABC,3,6,5,2,2,1,10,8,meio
+1982,3º Turno,5,Baraúnas,4,3,5,1,1,3,4,6,meio
+1982,3º Turno,5,Potiguar,5,3,5,1,1,3,10,14,meio
+1982,3º Turno,5,Potyguar Seridoense,6,1,5,0,1,4,3,12,meio
+1984,1º Turno - Segunda fase,1,ABC,1,2,1,1,0,0,2,0,meio
+1984,1º Turno - Segunda fase,1,América-RN,2,2,1,1,0,0,2,0,meio
+1984,1º Turno - Segunda fase,1,Alecrim,3,0,1,0,0,1,0,2,meio
+1984,1º Turno - Segunda fase,1,Riachuelo-RN,4,0,1,0,0,1,0,2,meio
+1984,1º Turno - Segunda fase,2,ABC,1,4,2,2,0,0,5,0,meio
+1984,1º Turno - Segunda fase,2,América-RN,2,3,2,1,1,0,3,1,meio
+1984,1º Turno - Segunda fase,2,Alecrim,3,1,2,0,1,1,1,3,meio
+1984,1º Turno - Segunda fase,2,Riachuelo-RN,4,0,2,0,0,2,0,5,meio
+1984,1º Turno - Segunda fase,3,ABC,1,5,3,2,1,0,5,0,meio
+1984,1º Turno - Segunda fase,3,América-RN,2,4,3,1,2,0,3,1,meio
+1984,1º Turno - Segunda fase,3,Alecrim,3,2,3,0,2,1,1,3,meio
+1984,1º Turno - Segunda fase,3,Riachuelo-RN,4,1,3,0,1,2,0,5,meio
+1984,1º Turno - Segunda fase,4,ABC,1,7,4,3,1,0,7,1,meio
+1984,1º Turno - Segunda fase,4,América-RN,2,5,4,1,3,0,3,1,meio
+1984,1º Turno - Segunda fase,4,Alecrim,3,2,4,0,2,2,2,5,meio
+1984,1º Turno - Segunda fase,4,Riachuelo-RN,4,2,4,0,2,2,0,5,meio
+1984,1º Turno - Segunda fase,5,ABC,1,7,5,3,1,1,7,2,meio
+1984,1º Turno - Segunda fase,5,América-RN,2,7,5,2,3,0,4,1,meio
+1984,1º Turno - Segunda fase,5,Alecrim,3,3,5,0,3,2,4,7,meio
+1984,1º Turno - Segunda fase,5,Riachuelo-RN,4,3,5,0,3,2,2,7,meio
+1984,1º Turno - Segunda fase,6,ABC,1,9,6,4,1,1,12,2,meio
+1984,1º Turno - Segunda fase,6,América-RN,2,8,6,2,4,0,5,2,meio
+1984,1º Turno - Segunda fase,6,Alecrim,3,4,6,0,4,2,5,8,meio
+1984,1º Turno - Segunda fase,6,Riachuelo-RN,4,3,6,0,3,3,2,12,meio
+1984,2º Turno - Segunda fase,1,ABC,1,2,1,1,0,0,5,1,meio
+1984,2º Turno - Segunda fase,1,América-RN,2,1,1,0,1,0,0,0,meio
+1984,2º Turno - Segunda fase,1,Potiguar,3,1,1,0,1,0,0,0,meio
+1984,2º Turno - Segunda fase,1,Baraúnas,4,0,1,0,0,1,1,5,meio
+1984,2º Turno - Segunda fase,2,ABC,1,4,2,2,0,0,8,2,meio
+1984,2º Turno - Segunda fase,2,América-RN,2,2,2,0,2,0,0,0,meio
+1984,2º Turno - Segunda fase,2,Potiguar,3,1,2,0,1,1,1,3,meio
+1984,2º Turno - Segunda fase,2,Baraúnas,4,1,2,0,1,1,1,5,meio
+1984,2º Turno - Segunda fase,3,ABC,1,6,3,3,0,0,10,2,meio
+1984,2º Turno - Segunda fase,3,Potiguar,2,3,3,1,1,1,2,3,meio
+1984,2º Turno - Segunda fase,3,América-RN,3,2,3,0,2,1,0,2,meio
+1984,2º Turno - Segunda fase,3,Baraúnas,4,1,3,0,1,2,1,6,meio
+1984,2º Turno - Segunda fase,4,ABC,1,7,4,3,1,0,10,2,meio
+1984,2º Turno - Segunda fase,4,Potiguar,2,4,4,1,2,1,2,3,meio
+1984,2º Turno - Segunda fase,4,Baraúnas,3,3,4,1,1,2,2,6,meio
+1984,2º Turno - Segunda fase,4,América-RN,4,2,4,0,2,2,0,3,meio
+1984,2º Turno - Segunda fase,5,ABC,1,7,5,3,1,1,10,3,meio
+1984,2º Turno - Segunda fase,5,Baraúnas,2,5,5,2,1,2,3,6,meio
+1984,2º Turno - Segunda fase,5,América-RN,3,4,5,1,2,2,6,3,meio
+1984,2º Turno - Segunda fase,5,Potiguar,4,4,5,1,2,2,2,9,meio
+1984,2º Turno - Segunda fase,6,ABC,1,9,6,4,1,1,11,3,meio
+1984,2º Turno - Segunda fase,6,Potiguar,2,6,6,2,2,2,4,9,meio
+1984,2º Turno - Segunda fase,6,Baraúnas,3,5,6,2,1,3,3,8,meio
+1984,2º Turno - Segunda fase,6,América-RN,4,4,6,1,2,3,6,4,meio
+1984,3º Turno - Segunda fase,1,Baraúnas,1,2,1,1,0,0,2,1,meio
+1984,3º Turno - Segunda fase,1,ABC,2,1,1,0,1,0,0,0,meio
+1984,3º Turno - Segunda fase,1,Alecrim,3,1,1,0,1,0,0,0,meio
+1984,3º Turno - Segunda fase,1,América-RN,4,0,1,0,0,1,1,2,meio
+1984,3º Turno - Segunda fase,2,Baraúnas,1,3,2,1,1,0,2,1,meio
+1984,3º Turno - Segunda fase,2,América-RN,2,2,2,1,0,1,2,2,meio
+1984,3º Turno - Segunda fase,2,ABC,3,2,2,0,2,0,0,0,meio
+1984,3º Turno - Segunda fase,2,Alecrim,4,1,2,0,1,1,0,1,meio
+1984,3º Turno - Segunda fase,3,América-RN,1,4,3,2,0,1,6,5,meio
+1984,3º Turno - Segunda fase,3,Baraúnas,2,4,3,1,2,0,3,2,meio
+1984,3º Turno - Segunda fase,3,ABC,3,2,3,0,2,1,3,4,meio
+1984,3º Turno - Segunda fase,3,Alecrim,4,2,3,0,2,1,1,2,meio
+1984,3º Turno - Segunda fase,4,América-RN,1,4,4,2,0,2,6,6,meio
+1984,3º Turno - Segunda fase,4,ABC,2,4,4,1,2,1,6,5,meio
+1984,3º Turno - Segunda fase,4,Alecrim,3,4,4,1,2,1,2,2,meio
+1984,3º Turno - Segunda fase,4,Baraúnas,4,4,4,1,2,1,4,5,meio
+1984,3º Turno - Segunda fase,5,Baraúnas,1,6,5,2,2,1,5,5,meio
+1984,3º Turno - Segunda fase,5,ABC,2,5,5,1,3,1,7,6,meio
+1984,3º Turno - Segunda fase,5,Alecrim,3,5,5,1,3,1,3,3,meio
+1984,3º Turno - Segunda fase,5,América-RN,4,4,5,2,0,3,6,7,meio
+1984,3º Turno - Segunda fase,6,Baraúnas,1,8,6,3,2,1,8,7,meio
+1984,3º Turno - Segunda fase,6,América-RN,2,6,6,3,0,3,8,8,meio
+1984,3º Turno - Segunda fase,6,ABC,3,5,6,1,3,2,8,8,meio
+1984,3º Turno - Segunda fase,6,Alecrim,4,5,6,1,3,2,5,6,meio
+1985,1º Turno - Segunda fase,1,ABC,1,2,1,1,0,0,2,0,meio
+1985,1º Turno - Segunda fase,1,América-RN,2,1,1,0,1,0,0,0,meio
+1985,1º Turno - Segunda fase,1,Potiguar,3,1,1,0,1,0,0,0,meio
+1985,1º Turno - Segunda fase,1,Alecrim,4,0,1,0,0,1,0,2,meio
+1985,1º Turno - Segunda fase,2,Potiguar,1,3,2,1,1,0,3,1,meio
+1985,1º Turno - Segunda fase,2,América-RN,2,3,2,1,1,0,1,0,meio
+1985,1º Turno - Segunda fase,2,ABC,3,2,2,1,0,1,3,3,meio
+1985,1º Turno - Segunda fase,2,Alecrim,4,0,2,0,0,2,0,3,meio
+1985,1º Turno - Segunda fase,3,América-RN,1,5,3,2,1,0,3,1,meio
+1985,1º Turno - Segunda fase,3,Potiguar,2,3,3,1,1,1,3,3,meio
+1985,1º Turno - Segunda fase,3,ABC,3,2,3,1,0,2,4,5,meio
+1985,1º Turno - Segunda fase,3,Alecrim,4,2,3,1,0,2,2,3,meio
+1985,1º Turno - Segunda fase,4,América-RN,1,7,4,3,1,0,4,1,meio
+1985,1º Turno - Segunda fase,4,Potiguar,2,5,4,2,1,1,5,3,meio
+1985,1º Turno - Segunda fase,4,Alecrim,3,2,4,1,0,3,2,4,meio
+1985,1º Turno - Segunda fase,4,ABC,4,2,4,1,0,3,4,7,meio
+1985,1º Turno - Segunda fase,5,América-RN,1,9,5,4,1,0,6,1,meio
+1985,1º Turno - Segunda fase,5,Potiguar,2,5,5,2,1,2,5,5,meio
+1985,1º Turno - Segunda fase,5,ABC,3,4,5,2,0,3,6,7,meio
+1985,1º Turno - Segunda fase,5,Alecrim,4,2,5,1,0,4,2,6,meio
+1985,1º Turno - Segunda fase,6,América-RN,1,9,6,4,1,1,7,3,meio
+1985,1º Turno - Segunda fase,6,Potiguar,2,7,6,3,1,2,7,6,meio
+1985,1º Turno - Segunda fase,6,ABC,3,6,6,3,0,3,8,8,meio
+1985,1º Turno - Segunda fase,6,Alecrim,4,2,6,1,0,5,3,8,meio
+1985,2º Turno - Segunda fase,1,ABC,1,1,1,0,1,0,1,1,meio
+1985,2º Turno - Segunda fase,1,Alecrim,2,1,1,0,1,0,1,1,meio
+1985,2º Turno - Segunda fase,1,América-RN,3,1,1,0,1,0,1,1,meio
+1985,2º Turno - Segunda fase,1,Potiguar,4,1,1,0,1,0,1,1,meio
+1985,2º Turno - Segunda fase,2,América-RN,1,3,2,1,1,0,2,1,meio
+1985,2º Turno - Segunda fase,2,ABC,2,2,2,0,2,0,2,2,meio
+1985,2º Turno - Segunda fase,2,Alecrim,3,2,2,0,2,0,2,2,meio
+1985,2º Turno - Segunda fase,2,Potiguar,4,1,2,0,1,1,1,2,meio
+1985,2º Turno - Segunda fase,3,América-RN,1,4,3,1,2,0,2,1,meio
+1985,2º Turno - Segunda fase,3,ABC,2,3,3,0,3,0,2,2,meio
+1985,2º Turno - Segunda fase,3,Alecrim,3,3,3,0,3,0,2,2,meio
+1985,2º Turno - Segunda fase,3,Potiguar,4,2,3,0,2,1,1,2,meio
+1985,2º Turno - Segunda fase,4,Alecrim,1,5,4,1,3,0,4,3,meio
+1985,2º Turno - Segunda fase,4,ABC,2,5,4,1,3,0,3,2,meio
+1985,2º Turno - Segunda fase,4,América-RN,3,4,4,1,2,1,3,3,meio
+1985,2º Turno - Segunda fase,4,Potiguar,4,2,4,0,2,2,1,3,meio
+1985,2º Turno - Segunda fase,5,ABC,1,7,5,2,3,0,4,2,meio
+1985,2º Turno - Segunda fase,5,América-RN,2,6,5,2,2,1,5,4,meio
+1985,2º Turno - Segunda fase,5,Alecrim,3,5,5,1,3,1,4,4,meio
+1985,2º Turno - Segunda fase,5,Potiguar,4,2,5,0,2,3,2,5,meio
+1985,2º Turno - Segunda fase,6,ABC,1,9,6,3,3,0,7,3,meio
+1985,2º Turno - Segunda fase,6,Alecrim,2,7,6,2,3,1,8,4,meio
+1985,2º Turno - Segunda fase,6,América-RN,3,6,6,2,2,2,6,7,meio
+1985,2º Turno - Segunda fase,6,Potiguar,4,2,6,0,2,4,2,9,meio
+1985,3º Turno - Segunda fase,1,Alecrim,1,2,1,1,0,0,3,1,meio
+1985,3º Turno - Segunda fase,1,ABC,2,1,1,0,1,0,0,0,meio
+1985,3º Turno - Segunda fase,1,Baraúnas,3,1,1,0,1,0,0,0,meio
+1985,3º Turno - Segunda fase,1,América-RN,4,0,1,0,0,1,1,3,meio
+1985,3º Turno - Segunda fase,2,Alecrim,1,4,2,2,0,0,5,1,meio
+1985,3º Turno - Segunda fase,2,América-RN,2,2,2,1,0,1,5,3,meio
+1985,3º Turno - Segunda fase,2,ABC,3,1,2,0,1,1,0,2,meio
+1985,3º Turno - Segunda fase,2,Baraúnas,4,1,2,0,1,1,0,4,meio
+1985,3º Turno - Segunda fase,3,Alecrim,1,6,3,3,0,0,7,2,meio
+1985,3º Turno - Segunda fase,3,América-RN,2,4,3,2,0,1,8,3,meio
+1985,3º Turno - Segunda fase,3,Baraúnas,3,1,3,0,1,2,1,6,meio
+1985,3º Turno - Segunda fase,3,ABC,4,1,3,0,1,2,0,5,meio
+1986,1º Turno - Segunda fase,1,América-RN,1,2,1,1,0,0,2,1,meio
+1986,1º Turno - Segunda fase,1,ABC,2,1,1,0,1,0,0,0,meio
+1986,1º Turno - Segunda fase,1,Alecrim,3,1,1,0,1,0,0,0,meio
+1986,1º Turno - Segunda fase,1,Potiguar,4,0,1,0,0,1,1,2,meio
+1986,1º Turno - Segunda fase,2,América-RN,1,3,2,1,1,0,2,1,meio
+1986,1º Turno - Segunda fase,2,Alecrim,2,3,2,1,1,0,1,0,meio
+1986,1º Turno - Segunda fase,2,ABC,3,2,2,0,2,0,0,0,meio
+1986,1º Turno - Segunda fase,2,Potiguar,4,0,2,0,0,2,1,3,meio
+1986,1º Turno - Segunda fase,3,América-RN,1,4,3,1,2,0,3,2,meio
+1986,1º Turno - Segunda fase,3,Alecrim,2,4,3,1,2,0,2,1,meio
+1986,1º Turno - Segunda fase,3,Potiguar,3,2,3,1,0,2,3,4,meio
+1986,1º Turno - Segunda fase,3,ABC,4,2,3,0,2,1,1,2,meio
+1986,1º Turno - Segunda fase,4,Alecrim,1,6,4,2,2,0,5,2,meio
+1986,1º Turno - Segunda fase,4,Potiguar,2,4,4,2,0,2,5,5,meio
+1986,1º Turno - Segunda fase,4,América-RN,3,4,4,1,2,1,4,5,meio
+1986,1º Turno - Segunda fase,4,ABC,4,2,4,0,2,2,2,4,meio
+1986,1º Turno - Segunda fase,5,América-RN,1,6,5,2,2,1,7,5,meio
+1986,1º Turno - Segunda fase,5,Alecrim,2,6,5,2,2,1,5,3,meio
+1986,1º Turno - Segunda fase,5,Potiguar,3,4,5,2,0,3,5,8,meio
+1986,1º Turno - Segunda fase,5,ABC,4,4,5,1,2,2,3,4,meio
+1986,1º Turno - Segunda fase,6,América-RN,1,8,6,3,2,1,8,5,meio
+1986,1º Turno - Segunda fase,6,Alecrim,2,8,6,3,2,1,7,4,meio
+1986,1º Turno - Segunda fase,6,Potiguar,3,4,6,2,0,4,6,10,meio
+1986,1º Turno - Segunda fase,6,ABC,4,4,6,1,2,3,3,5,meio
+1986,2º Turno - Segunda fase,1,Potiguar,1,2,1,1,0,0,2,0,meio
+1986,2º Turno - Segunda fase,1,ABC,2,1,1,0,1,0,0,0,meio
+1986,2º Turno - Segunda fase,1,Alecrim,3,1,1,0,1,0,0,0,meio
+1986,2º Turno - Segunda fase,1,América-RN,4,0,1,0,0,1,0,2,meio
+1986,2º Turno - Segunda fase,2,Alecrim,1,3,2,1,1,0,2,1,meio
+1986,2º Turno - Segunda fase,2,ABC,2,3,2,1,1,0,1,0,meio
+1986,2º Turno - Segunda fase,2,Potiguar,3,2,2,1,0,1,3,2,meio
+1986,2º Turno - Segunda fase,2,América-RN,4,0,2,0,0,2,0,3,meio
+1986,2º Turno - Segunda fase,3,Alecrim,1,5,3,2,1,0,6,3,meio
+1986,2º Turno - Segunda fase,3,ABC,2,5,3,2,1,0,2,0,meio
+1986,2º Turno - Segunda fase,3,Potiguar,3,2,3,1,0,2,3,3,meio
+1986,2º Turno - Segunda fase,3,América-RN,4,0,3,0,0,3,2,7,meio
+1986,2º Turno - Segunda fase,4,Alecrim,1,6,4,2,2,0,6,3,meio
+1986,2º Turno - Segunda fase,4,ABC,2,6,4,2,2,0,2,0,meio
+1986,2º Turno - Segunda fase,4,Potiguar,3,4,4,2,0,2,5,3,meio
+1986,2º Turno - Segunda fase,4,América-RN,4,0,4,0,0,4,2,9,meio
+1986,2º Turno - Segunda fase,5,Alecrim,1,8,5,3,2,0,7,3,meio
+1986,2º Turno - Segunda fase,5,ABC,2,8,5,3,2,0,3,0,meio
+1986,2º Turno - Segunda fase,5,Potiguar,3,4,5,2,0,3,5,4,meio
+1986,2º Turno - Segunda fase,5,América-RN,4,0,5,0,0,5,2,10,meio
+1986,2º Turno - Segunda fase,6,Alecrim,1,10,6,4,2,0,11,5,meio
+1986,2º Turno - Segunda fase,6,ABC,2,9,6,3,3,0,5,2,meio
+1986,2º Turno - Segunda fase,6,Potiguar,3,4,6,2,0,4,7,8,meio
+1986,2º Turno - Segunda fase,6,América-RN,4,1,6,0,1,5,4,12,meio
+1989,2º Turno,1,Baraúnas,1,2,1,1,0,0,4,1,meio
+1989,2º Turno,1,ABC,2,2,1,1,0,0,2,0,meio
+1989,2º Turno,1,América-RN,3,0,0,0,0,0,0,0,meio
+1989,2º Turno,1,Potiguar,4,0,1,0,0,1,0,2,meio
+1989,2º Turno,1,Alecrim,5,0,1,0,0,1,1,4,meio
+1989,2º Turno,2,ABC,1,4,2,2,0,0,3,0,meio
+1989,2º Turno,2,América-RN,2,2,1,1,0,0,4,0,meio
+1989,2º Turno,2,Baraúnas,3,2,2,1,0,1,4,2,meio
+1989,2º Turno,2,Potiguar,4,0,1,0,0,1,0,2,meio
+1989,2º Turno,2,Alecrim,5,0,2,0,0,2,1,8,meio
+1989,2º Turno,3,América-RN,1,4,2,2,0,0,5,0,meio
+1989,2º Turno,3,ABC,2,4,2,2,0,0,3,0,meio
+1989,2º Turno,3,Baraúnas,3,2,3,1,0,2,4,3,meio
+1989,2º Turno,3,Potiguar,4,2,2,1,0,1,2,2,meio
+1989,2º Turno,3,Alecrim,5,0,3,0,0,3,1,10,meio
+1989,2º Turno,4,ABC,1,6,3,3,0,0,7,1,meio
+1989,2º Turno,4,América-RN,2,6,3,3,0,0,6,0,meio
+1989,2º Turno,4,Baraúnas,3,2,3,1,0,2,4,3,meio
+1989,2º Turno,4,Potiguar,4,2,3,1,0,2,2,3,meio
+1989,2º Turno,4,Alecrim,5,0,4,0,0,4,2,14,meio
+1989,2º Turno,5,América-RN,1,8,4,4,0,0,7,0,meio
+1989,2º Turno,5,ABC,2,6,4,3,0,1,7,2,meio
+1989,2º Turno,5,Baraúnas,3,3,4,1,1,2,5,4,meio
+1989,2º Turno,5,Potiguar,4,3,4,1,1,2,3,4,meio
+1989,2º Turno,5,Alecrim,5,0,4,0,0,4,2,14,meio
+1989,2º Turno - Segunda fase,1,ABC,1,2,1,1,0,0,3,1,meio
+1989,2º Turno - Segunda fase,1,Alecrim,2,1,1,0,1,0,1,1,meio
+1989,2º Turno - Segunda fase,1,Baraúnas,3,1,1,0,1,0,1,1,meio
+1989,2º Turno - Segunda fase,1,América-RN,4,0,0,0,0,0,0,0,meio
+1989,2º Turno - Segunda fase,1,Potiguar,5,0,1,0,0,1,1,3,meio
+1989,2º Turno - Segunda fase,2,ABC,1,3,2,1,1,0,3,1,meio
+1989,2º Turno - Segunda fase,2,Alecrim,2,2,2,0,2,0,1,1,meio
+1989,2º Turno - Segunda fase,2,Baraúnas,3,2,2,0,2,0,1,1,meio
+1989,2º Turno - Segunda fase,2,América-RN,4,1,1,0,1,0,0,0,meio
+1989,2º Turno - Segunda fase,2,Potiguar,5,0,1,0,0,1,1,3,meio
+1989,2º Turno - Segunda fase,3,Alecrim,1,4,3,1,2,0,2,1,meio
+1989,2º Turno - Segunda fase,3,ABC,2,3,2,1,1,0,3,1,meio
+1989,2º Turno - Segunda fase,3,Baraúnas,3,3,3,0,3,0,1,1,meio
+1989,2º Turno - Segunda fase,3,América-RN,4,2,2,0,2,0,0,0,meio
+1989,2º Turno - Segunda fase,3,Potiguar,5,0,2,0,0,2,1,4,meio
+1989,2º Turno - Segunda fase,4,ABC,1,5,3,2,1,0,4,1,meio
+1989,2º Turno - Segunda fase,4,América-RN,2,4,3,1,2,0,2,0,meio
+1989,2º Turno - Segunda fase,4,Alecrim,3,4,4,1,2,1,2,2,meio
+1989,2º Turno - Segunda fase,4,Baraúnas,4,3,3,0,3,0,1,1,meio
+1989,2º Turno - Segunda fase,4,Potiguar,5,0,3,0,0,3,1,6,meio
+1989,2º Turno - Segunda fase,5,ABC,1,6,4,2,2,0,4,1,meio
+1989,2º Turno - Segunda fase,5,América-RN,2,5,4,1,3,0,2,0,meio
+1989,2º Turno - Segunda fase,5,Baraúnas,3,5,4,1,3,0,2,1,meio
+1989,2º Turno - Segunda fase,5,Alecrim,4,4,4,1,2,1,2,2,meio
+1989,2º Turno - Segunda fase,5,Potiguar,5,0,4,0,0,4,1,7,meio
+1989,3º Turno,1,ABC,1,2,1,1,0,0,1,0,meio
+1989,3º Turno,1,Alecrim,2,2,1,1,0,0,1,0,meio
+1989,3º Turno,1,América-RN,3,0,1,0,0,1,0,1,meio
+1989,3º Turno,1,Baraúnas,4,0,1,0,0,1,0,1,meio
+1989,3º Turno,2,Alecrim,1,4,2,2,0,0,2,0,meio
+1989,3º Turno,2,ABC,2,2,2,1,0,1,1,1,meio
+1989,3º Turno,2,América-RN,3,1,2,0,1,1,0,1,meio
+1989,3º Turno,2,Baraúnas,4,1,2,0,1,1,0,1,meio
+1989,3º Turno,3,Alecrim,1,6,3,3,0,0,3,0,meio
+1989,3º Turno,3,ABC,2,4,3,2,0,1,3,2,meio
+1989,3º Turno,3,América-RN,3,1,3,0,1,2,1,3,meio
+1989,3º Turno,3,Baraúnas,4,1,3,0,1,2,0,2,meio
+1989,3º Turno - Segunda fase,1,América-RN,1,2,1,1,0,0,2,0,meio
+1989,3º Turno - Segunda fase,1,ABC,2,2,1,1,0,0,1,0,meio
+1989,3º Turno - Segunda fase,1,Baraúnas,3,0,1,0,0,1,0,1,meio
+1989,3º Turno - Segunda fase,1,Alecrim,4,0,1,0,0,1,0,2,meio
+1989,3º Turno - Segunda fase,2,ABC,1,4,2,2,0,0,7,0,meio
+1989,3º Turno - Segunda fase,2,América-RN,2,4,2,2,0,0,3,0,meio
+1989,3º Turno - Segunda fase,2,Baraúnas,3,0,2,0,0,2,0,2,meio
+1989,3º Turno - Segunda fase,2,Alecrim,4,0,2,0,0,2,0,8,meio
+1989,3º Turno - Segunda fase,3,ABC,1,5,3,2,1,0,7,0,meio
+1989,3º Turno - Segunda fase,3,América-RN,2,5,3,2,1,0,3,0,meio
+1989,3º Turno - Segunda fase,3,Baraúnas,3,1,3,0,1,2,1,3,meio
+1989,3º Turno - Segunda fase,3,Alecrim,4,1,3,0,1,2,1,9,meio
+1993,1º Turno - Segunda fase,1,ABC,1,2,1,1,0,0,3,0,meio
+1993,1º Turno - Segunda fase,1,América-RN,2,2,1,1,0,0,3,2,meio
+1993,1º Turno - Segunda fase,1,Coríntians-RN,3,0,1,0,0,1,2,3,meio
+1993,1º Turno - Segunda fase,1,Desportiva Vale do Açu,4,0,1,0,0,1,0,3,meio
+1993,1º Turno - Segunda fase,2,América-RN,1,3,2,1,1,0,3,2,meio
+1993,1º Turno - Segunda fase,2,ABC,2,2,2,1,0,1,5,3,meio
+1993,1º Turno - Segunda fase,2,Coríntians-RN,3,2,2,1,0,1,5,5,meio
+1993,1º Turno - Segunda fase,2,Desportiva Vale do Açu,4,1,2,0,1,1,0,3,meio
+1993,1º Turno - Segunda fase,3,América-RN,1,4,3,1,2,0,5,4,meio
+1993,1º Turno - Segunda fase,3,ABC,2,3,3,1,1,1,7,5,meio
+1993,1º Turno - Segunda fase,3,Desportiva Vale do Açu,3,3,3,1,1,1,1,3,meio
+1993,1º Turno - Segunda fase,3,Coríntians-RN,4,2,3,1,0,2,5,6,meio
+1993,2º Turno - Segunda fase,1,América-RN,1,2,1,1,0,0,4,0,meio
+1993,2º Turno - Segunda fase,1,ABC,2,1,1,0,1,0,0,0,meio
+1993,2º Turno - Segunda fase,1,Coríntians-RN,3,1,1,0,1,0,0,0,meio
+1993,2º Turno - Segunda fase,1,Desportiva Vale do Açu,4,0,1,0,0,1,0,4,meio
+1993,2º Turno - Segunda fase,2,América-RN,1,3,2,1,1,0,4,0,meio
+1993,2º Turno - Segunda fase,2,ABC,2,3,2,1,1,0,3,0,meio
+1993,2º Turno - Segunda fase,2,Coríntians-RN,3,2,2,0,2,0,0,0,meio
+1993,2º Turno - Segunda fase,2,Desportiva Vale do Açu,4,0,2,0,0,2,0,7,meio
+1993,2º Turno - Segunda fase,3,ABC,1,5,3,2,1,0,4,0,meio
+1993,2º Turno - Segunda fase,3,Coríntians-RN,2,4,3,1,2,0,4,1,meio
+1993,2º Turno - Segunda fase,3,América-RN,3,3,3,1,1,1,4,1,meio
+1993,2º Turno - Segunda fase,3,Desportiva Vale do Açu,4,0,3,0,0,3,1,11,meio
+1993,3º Turno - Segunda fase,1,ABC,1,2,1,1,0,0,6,0,meio
+1993,3º Turno - Segunda fase,1,América-RN,2,2,1,1,0,0,1,0,meio
+1993,3º Turno - Segunda fase,1,Coríntians-RN,3,0,1,0,0,1,0,1,meio
+1993,3º Turno - Segunda fase,1,Alecrim,4,0,1,0,0,1,0,6,meio
+1993,3º Turno - Segunda fase,2,América-RN,1,4,2,2,0,0,2,0,meio
+1993,3º Turno - Segunda fase,2,ABC,2,2,2,1,0,1,6,1,meio
+1993,3º Turno - Segunda fase,2,Coríntians-RN,3,1,2,0,1,1,1,2,meio
+1993,3º Turno - Segunda fase,2,Alecrim,4,1,2,0,1,1,1,7,meio
+1993,3º Turno - Segunda fase,3,América-RN,1,6,3,3,0,0,3,0,meio
+1993,3º Turno - Segunda fase,3,ABC,2,4,3,2,0,1,9,2,meio
+1993,3º Turno - Segunda fase,3,Coríntians-RN,3,1,3,0,1,2,2,5,meio
+1993,3º Turno - Segunda fase,3,Alecrim,4,1,3,0,1,2,1,8,meio
+1999,Primeira fase,1,ABC,1,3,1,1,0,0,2,0,meio
+1999,Primeira fase,1,América-RN,2,3,1,1,0,0,2,0,meio
+1999,Primeira fase,1,Pauferrense,3,3,1,1,0,0,1,0,meio
+1999,Primeira fase,1,Baraúnas,4,1,1,0,1,0,2,2,meio
+1999,Primeira fase,1,São Paulo-RN,5,1,1,0,1,0,2,2,meio
+1999,Primeira fase,1,Potiguar,6,0,1,0,0,1,0,1,meio
+1999,Primeira fase,1,Alecrim,7,0,1,0,0,1,0,2,meio
+1999,Primeira fase,1,Atlético Piranhas,8,0,1,0,0,1,0,2,meio
+1999,Primeira fase,2,ABC,1,6,2,2,0,0,6,1,meio
+1999,Primeira fase,2,América-RN,2,6,2,2,0,0,4,1,meio
+1999,Primeira fase,2,Pauferrense,3,4,2,1,1,0,2,1,meio
+1999,Primeira fase,2,Potiguar,4,3,2,1,0,1,2,1,meio
+1999,Primeira fase,2,Baraúnas,5,1,2,0,1,1,3,4,meio
+1999,Primeira fase,2,Alecrim,6,1,2,0,1,1,1,3,meio
+1999,Primeira fase,2,São Paulo-RN,7,1,2,0,1,1,3,6,meio
+1999,Primeira fase,2,Atlético Piranhas,8,0,2,0,0,2,0,4,meio
+1999,Primeira fase,3,ABC,1,9,3,3,0,0,9,2,meio
+1999,Primeira fase,3,Pauferrense,2,7,3,2,1,0,4,1,meio
+1999,Primeira fase,3,América-RN,3,6,3,2,0,1,5,4,meio
+1999,Primeira fase,3,Potiguar,4,4,3,1,1,1,5,4,meio
+1999,Primeira fase,3,Baraúnas,5,2,3,0,2,1,6,7,meio
+1999,Primeira fase,3,Alecrim,6,2,3,0,2,1,2,4,meio
+1999,Primeira fase,3,Atlético Piranhas,7,1,3,0,1,2,1,5,meio
+1999,Primeira fase,3,São Paulo-RN,8,1,3,0,1,2,3,8,meio
+1999,Primeira fase,4,ABC,1,12,4,4,0,0,11,2,meio
+1999,Primeira fase,4,América-RN,2,9,4,3,0,1,8,5,meio
+1999,Primeira fase,4,Pauferrense,3,7,4,2,1,1,5,4,meio
+1999,Primeira fase,4,Baraúnas,4,5,4,1,2,1,8,7,meio
+1999,Primeira fase,4,Potiguar,5,4,4,1,1,2,5,6,meio
+1999,Primeira fase,4,São Paulo-RN,6,4,4,1,1,2,5,9,meio
+1999,Primeira fase,4,Alecrim,7,2,4,0,2,2,2,6,meio
+1999,Primeira fase,4,Atlético Piranhas,8,1,4,0,1,3,2,7,meio
+1999,Primeira fase,5,ABC,1,15,5,5,0,0,14,2,meio
+1999,Primeira fase,5,América-RN,2,12,5,4,0,1,11,6,meio
+1999,Primeira fase,5,Baraúnas,3,8,5,2,2,1,9,7,meio
+1999,Primeira fase,5,Pauferrense,4,7,5,2,1,2,5,5,meio
+1999,Primeira fase,5,São Paulo-RN,5,7,5,2,1,2,6,9,meio
+1999,Primeira fase,5,Potiguar,6,4,5,1,1,3,5,7,meio
+1999,Primeira fase,5,Alecrim,7,2,5,0,2,3,3,9,meio
+1999,Primeira fase,5,Atlético Piranhas,8,1,5,0,1,4,2,10,meio
+1999,Primeira fase,6,ABC,1,16,6,5,1,0,14,2,meio
+1999,Primeira fase,6,América-RN,2,15,6,5,0,1,13,7,meio
+1999,Primeira fase,6,Baraúnas,3,11,6,3,2,1,12,8,meio
+1999,Primeira fase,6,Pauferrense,4,8,6,2,2,2,5,5,meio
+1999,Primeira fase,6,São Paulo-RN,5,7,6,2,1,3,7,11,meio
+1999,Primeira fase,6,Potiguar,6,5,6,1,2,3,5,7,meio
+1999,Primeira fase,6,Alecrim,7,3,6,0,3,3,3,9,meio
+1999,Primeira fase,6,Atlético Piranhas,8,1,6,0,1,5,3,13,meio
+1999,Primeira fase,7,ABC,1,19,7,6,1,0,17,3,meio
+1999,Primeira fase,7,América-RN,2,18,7,6,0,1,14,7,meio
+1999,Primeira fase,7,Baraúnas,3,11,7,3,2,2,13,11,meio
+1999,Primeira fase,7,Pauferrense,4,9,7,2,3,2,5,5,meio
+1999,Primeira fase,7,São Paulo-RN,5,7,7,2,1,4,7,13,meio
+1999,Primeira fase,7,Alecrim,6,6,7,1,3,3,5,9,meio
+1999,Primeira fase,7,Potiguar,7,5,7,1,2,4,5,8,meio
+1999,Primeira fase,7,Atlético Piranhas,8,2,7,0,2,5,3,13,meio
+2000,1º Turno - Final,1,América-RN,1,3,1,1,0,0,3,1,meio
+2000,1º Turno - Final,1,São Gonçalo-RN,2,3,1,1,0,0,2,1,meio
+2000,1º Turno - Final,1,ABC,3,0,1,0,0,1,1,2,meio
+2000,1º Turno - Final,1,Coríntians-RN,4,0,1,0,0,1,1,3,meio
+2000,1º Turno - Final,2,São Gonçalo-RN,1,6,2,2,0,0,5,2,meio
+2000,1º Turno - Final,2,América-RN,2,3,2,1,0,1,4,4,meio
+2000,1º Turno - Final,2,ABC,3,3,2,1,0,1,3,3,meio
+2000,1º Turno - Final,2,Coríntians-RN,4,0,2,0,0,2,2,5,meio
+2000,1º Turno - Final,3,São Gonçalo-RN,1,7,3,2,1,0,6,3,meio
+2000,1º Turno - Final,3,ABC,2,6,3,2,0,1,4,3,meio
+2000,1º Turno - Final,3,América-RN,3,3,3,1,0,2,4,5,meio
+2000,1º Turno - Final,3,Coríntians-RN,4,1,3,0,1,2,3,6,meio
+2000,1º Turno - Final,4,São Gonçalo-RN,1,8,4,2,2,0,6,3,meio
+2000,1º Turno - Final,4,ABC,2,7,4,2,1,1,4,3,meio
+2000,1º Turno - Final,4,América-RN,3,6,4,2,0,2,6,6,meio
+2000,1º Turno - Final,4,Coríntians-RN,4,1,4,0,1,3,4,8,meio
+2000,1º Turno - Final,5,ABC,1,10,5,3,1,1,5,3,meio
+2000,1º Turno - Final,5,América-RN,2,9,5,3,0,2,7,6,meio
+2000,1º Turno - Final,5,São Gonçalo-RN,3,8,5,2,2,1,6,4,meio
+2000,1º Turno - Final,5,Coríntians-RN,4,1,5,0,1,4,4,9,meio
+2000,1º Turno - Final,6,ABC,1,13,6,4,1,1,7,3,meio
+2000,1º Turno - Final,6,São Gonçalo-RN,2,11,6,3,2,1,9,4,meio
+2000,1º Turno - Final,6,América-RN,3,9,6,3,0,3,7,8,meio
+2000,1º Turno - Final,6,Coríntians-RN,4,1,6,0,1,5,4,12,meio
+2000,2º Turno - Final,1,Atlético Piranhas,1,3,1,1,0,0,1,0,titulo
+2000,2º Turno - Final,1,América-RN,2,1,1,0,1,0,0,0,meio
+2000,2º Turno - Final,1,São Gonçalo-RN,3,1,1,0,1,0,0,0,meio
+2000,2º Turno - Final,1,ABC,4,0,1,0,0,1,0,1,meio
+2000,2º Turno - Final,2,São Gonçalo-RN,1,4,2,1,1,0,2,1,titulo
+2000,2º Turno - Final,2,Atlético Piranhas,2,3,2,1,0,1,2,2,meio
+2000,2º Turno - Final,2,ABC,3,3,2,1,0,1,1,1,meio
+2000,2º Turno - Final,2,América-RN,4,1,2,0,1,1,0,1,meio
+2000,2º Turno - Final,3,Atlético Piranhas,1,6,3,2,0,1,3,2,titulo
+2000,2º Turno - Final,3,ABC,2,6,3,2,0,1,2,1,meio
+2000,2º Turno - Final,3,São Gonçalo-RN,3,4,3,1,1,1,2,2,meio
+2000,2º Turno - Final,3,América-RN,4,1,3,0,1,2,0,2,meio
+2000,2º Turno - Final,4,Atlético Piranhas,1,7,4,2,1,1,3,2,titulo
+2000,2º Turno - Final,4,ABC,2,7,4,2,1,1,2,1,meio
+2000,2º Turno - Final,4,São Gonçalo-RN,3,5,4,1,2,1,3,3,meio
+2000,2º Turno - Final,4,América-RN,4,2,4,0,2,2,1,3,meio
+2000,2º Turno - Final,5,São Gonçalo-RN,1,8,5,2,2,1,5,4,titulo
+2000,2º Turno - Final,5,ABC,2,8,5,2,2,1,3,2,meio
+2000,2º Turno - Final,5,Atlético Piranhas,3,7,5,2,1,2,4,4,meio
+2000,2º Turno - Final,5,América-RN,4,3,5,0,3,2,2,4,meio
+2000,2º Turno - Final,6,ABC,1,11,6,3,2,1,5,2,titulo
+2000,2º Turno - Final,6,São Gonçalo-RN,2,8,6,2,2,2,5,6,meio
+2000,2º Turno - Final,6,Atlético Piranhas,3,7,6,2,1,3,5,8,meio
+2000,2º Turno - Final,6,América-RN,4,6,6,1,3,2,6,5,meio
+2003,Primeira fase,1,América-RN,1,3,1,1,0,0,3,2,meio
+2003,Primeira fase,1,Coríntians-RN,2,3,1,1,0,0,1,0,meio
+2003,Primeira fase,1,Pauferrense,3,3,1,1,0,0,1,0,meio
+2003,Primeira fase,1,Alecrim,4,1,1,0,1,0,2,2,meio
+2003,Primeira fase,1,Potiguar de Parnamirim,5,1,1,0,1,0,2,2,meio
+2003,Primeira fase,1,ABC,6,0,0,0,0,0,0,0,meio
+2003,Primeira fase,1,São Gonçalo-RN,7,0,0,0,0,0,0,0,meio
+2003,Primeira fase,1,ASSU,8,0,1,0,0,1,2,3,meio
+2003,Primeira fase,1,Potengi,9,0,1,0,0,1,0,1,meio
+2003,Primeira fase,1,Potyguar Seridoense,10,0,1,0,0,1,0,1,meio
+2003,Primeira fase,2,América-RN,1,6,2,2,0,0,7,2,meio
+2003,Primeira fase,2,São Gonçalo-RN,2,3,1,1,0,0,2,0,meio
+2003,Primeira fase,2,ABC,3,3,1,1,0,0,1,0,meio
+2003,Primeira fase,2,Pauferrense,4,3,1,1,0,0,1,0,meio
+2003,Primeira fase,2,Potyguar Seridoense,5,3,2,1,0,1,1,1,meio
+2003,Primeira fase,2,Coríntians-RN,6,3,2,1,0,1,1,2,meio
+2003,Primeira fase,2,Alecrim,7,1,2,0,1,1,2,3,meio
+2003,Primeira fase,2,Potiguar de Parnamirim,8,1,2,0,1,1,2,6,meio
+2003,Primeira fase,2,ASSU,9,0,1,0,0,1,2,3,meio
+2003,Primeira fase,2,Potengi,10,0,2,0,0,2,0,2,meio
+2003,Primeira fase,3,América-RN,1,9,3,3,0,0,10,4,meio
+2003,Primeira fase,3,São Gonçalo-RN,2,6,2,2,0,0,4,0,meio
+2003,Primeira fase,3,Pauferrense,3,4,2,1,1,0,2,1,meio
+2003,Primeira fase,3,Potyguar Seridoense,4,4,3,1,1,1,2,2,meio
+2003,Primeira fase,3,ASSU,5,3,2,1,0,1,4,3,meio
+2003,Primeira fase,3,ABC,6,3,2,1,0,1,3,3,meio
+2003,Primeira fase,3,Coríntians-RN,7,3,2,1,0,1,1,2,meio
+2003,Primeira fase,3,Alecrim,8,1,2,0,1,1,2,3,meio
+2003,Primeira fase,3,Potiguar de Parnamirim,9,1,3,0,1,2,2,8,meio
+2003,Primeira fase,3,Potengi,10,0,3,0,0,3,0,4,meio
+2003,Primeira fase,4,América-RN,1,12,4,4,0,0,13,6,meio
+2003,Primeira fase,4,São Gonçalo-RN,2,9,3,3,0,0,6,1,meio
+2003,Primeira fase,4,ABC,3,6,3,2,0,1,4,3,meio
+2003,Primeira fase,4,Coríntians-RN,4,6,3,2,0,1,3,3,meio
+2003,Primeira fase,4,Pauferrense,5,4,3,1,1,1,3,3,meio
+2003,Primeira fase,4,Potyguar Seridoense,6,4,3,1,1,1,2,2,meio
+2003,Primeira fase,4,ASSU,7,3,3,1,0,2,4,4,meio
+2003,Primeira fase,4,Alecrim,8,1,3,0,1,2,4,6,meio
+2003,Primeira fase,4,Potiguar de Parnamirim,9,1,3,0,1,2,2,8,meio
+2003,Primeira fase,4,Potengi,10,0,4,0,0,4,1,6,meio
+2003,Primeira fase,5,América-RN,1,12,4,4,0,0,13,6,meio
+2003,Primeira fase,5,Coríntians-RN,2,9,4,3,0,1,8,3,meio
+2003,Primeira fase,5,São Gonçalo-RN,3,9,4,3,0,1,8,4,meio
+2003,Primeira fase,5,ABC,4,7,4,2,1,1,5,4,meio
+2003,Primeira fase,5,Potyguar Seridoense,5,7,4,2,1,1,5,4,meio
+2003,Primeira fase,5,ASSU,6,6,4,2,0,2,5,4,meio
+2003,Primeira fase,5,Pauferrense,7,4,4,1,1,2,3,8,meio
+2003,Primeira fase,5,Potiguar de Parnamirim,8,2,4,0,2,2,3,9,meio
+2003,Primeira fase,5,Alecrim,9,1,4,0,1,3,4,7,meio
+2003,Primeira fase,5,Potengi,10,0,4,0,0,4,1,6,meio
+2007,Primeira fase,1,Guamaré,1,3,1,1,0,0,2,0,meio
+2007,Primeira fase,1,América-RN,2,3,1,1,0,0,2,1,meio
+2007,Primeira fase,1,Coríntians-RN,3,3,1,1,0,0,2,1,meio
+2007,Primeira fase,1,ABC,4,3,1,1,0,0,1,0,meio
+2007,Primeira fase,1,Alecrim,5,3,1,1,0,0,1,0,meio
+2007,Primeira fase,1,Potiguar de Parnamirim,6,3,1,1,0,0,1,0,meio
+2007,Primeira fase,1,Baraúnas,7,0,1,0,0,1,1,2,meio
+2007,Primeira fase,1,Macau,8,0,1,0,0,1,1,2,meio
+2007,Primeira fase,1,ASSU,9,0,1,0,0,1,0,1,meio
+2007,Primeira fase,1,Santa Cruz-RN,10,0,1,0,0,1,0,1,meio
+2007,Primeira fase,1,São Gonçalo-RN,11,0,1,0,0,1,0,1,meio
+2007,Primeira fase,1,Potiguar,12,0,1,0,0,1,0,2,rebaixamento
+2007,Primeira fase,2,Coríntians-RN,1,6,2,2,0,0,4,1,meio
+2007,Primeira fase,2,Guamaré,2,6,2,2,0,0,3,0,meio
+2007,Primeira fase,2,América-RN,3,6,2,2,0,0,4,2,meio
+2007,Primeira fase,2,ABC,4,6,2,2,0,0,3,1,meio
+2007,Primeira fase,2,Alecrim,5,3,2,1,0,1,2,2,meio
+2007,Primeira fase,2,Potiguar de Parnamirim,6,3,2,1,0,1,1,2,meio
+2007,Primeira fase,2,Baraúnas,7,1,2,0,1,1,3,4,meio
+2007,Primeira fase,2,ASSU,8,1,2,0,1,1,2,3,meio
+2007,Primeira fase,2,Santa Cruz-RN,9,1,2,0,1,1,2,3,meio
+2007,Primeira fase,2,São Gonçalo-RN,10,1,2,0,1,1,2,3,meio
+2007,Primeira fase,2,Macau,11,0,2,0,0,2,1,3,meio
+2007,Primeira fase,2,Potiguar,12,0,2,0,0,2,1,4,rebaixamento
+2007,Primeira fase,3,América-RN,1,9,3,3,0,0,5,2,meio
+2007,Primeira fase,3,Guamaré,2,7,3,2,1,0,4,1,meio
+2007,Primeira fase,3,ABC,3,7,3,2,1,0,3,1,meio
+2007,Primeira fase,3,Coríntians-RN,4,6,3,2,0,1,4,2,meio
+2007,Primeira fase,3,São Gonçalo-RN,5,4,3,1,1,1,4,4,meio
+2007,Primeira fase,3,Macau,6,3,3,1,0,2,4,4,meio
+2007,Primeira fase,3,Alecrim,7,3,3,1,0,2,3,5,meio
+2007,Primeira fase,3,Potiguar de Parnamirim,8,3,3,1,0,2,2,4,meio
+2007,Primeira fase,3,Santa Cruz-RN,9,2,3,0,2,1,4,5,meio
+2007,Primeira fase,3,ASSU,10,2,3,0,2,1,3,4,meio
+2007,Primeira fase,3,Baraúnas,11,2,3,0,2,1,3,4,meio
+2007,Primeira fase,3,Potiguar,12,1,3,0,1,2,3,6,rebaixamento
+2007,Primeira fase,4,ABC,1,10,4,3,1,0,7,1,meio
+2007,Primeira fase,4,Coríntians-RN,2,9,4,3,0,1,6,3,meio
+2007,Primeira fase,4,América-RN,3,9,4,3,0,1,6,4,meio
+2007,Primeira fase,4,Guamaré,4,7,4,2,1,1,5,3,meio
+2007,Primeira fase,4,ASSU,5,5,4,1,2,1,5,5,meio
+2007,Primeira fase,4,São Gonçalo-RN,6,5,4,1,2,1,4,4,meio
+2007,Primeira fase,4,Macau,7,4,4,1,1,2,5,5,meio
+2007,Primeira fase,4,Potiguar,8,4,4,1,1,2,6,7,meio
+2007,Primeira fase,4,Alecrim,9,3,4,1,0,3,4,8,meio
+2007,Primeira fase,4,Potiguar de Parnamirim,10,3,4,1,0,3,2,8,meio
+2007,Primeira fase,4,Santa Cruz-RN,11,3,4,0,3,1,5,6,meio
+2007,Primeira fase,4,Baraúnas,12,3,4,0,3,1,3,4,rebaixamento
+2007,Primeira fase,5,América-RN,1,12,5,4,0,1,9,5,meio
+2007,Primeira fase,5,ABC,2,10,5,3,1,1,7,2,meio
+2007,Primeira fase,5,Coríntians-RN,3,10,5,3,1,1,7,4,meio
+2007,Primeira fase,5,São Gonçalo-RN,4,8,5,2,2,1,5,4,meio
+2007,Primeira fase,5,Guamaré,5,7,5,2,1,2,6,5,meio
+2007,Primeira fase,5,Macau,6,7,5,2,1,2,6,5,meio
+2007,Primeira fase,5,Potiguar de Parnamirim,7,6,5,2,0,3,4,9,meio
+2007,Primeira fase,5,ASSU,8,6,5,1,3,1,6,6,meio
+2007,Primeira fase,5,Potiguar,9,4,5,1,1,3,6,8,meio
+2007,Primeira fase,5,Alecrim,10,4,5,1,1,3,5,9,meio
+2007,Primeira fase,5,Santa Cruz-RN,11,4,5,0,4,1,6,7,meio
+2007,Primeira fase,5,Baraúnas,12,3,5,0,3,2,4,7,rebaixamento
+2007,Primeira fase,6,América-RN,1,15,6,5,0,1,12,6,meio
+2007,Primeira fase,6,ABC,2,11,6,3,2,1,10,5,meio
+2007,Primeira fase,6,São Gonçalo-RN,3,11,6,3,2,1,7,5,meio
+2007,Primeira fase,6,Coríntians-RN,4,10,6,3,1,2,7,7,meio
+2007,Primeira fase,6,Macau,5,7,6,2,1,3,7,7,meio
+2007,Primeira fase,6,Alecrim,6,7,6,2,1,3,8,9,meio
+2007,Primeira fase,6,Guamaré,7,7,6,2,1,3,7,9,meio
+2007,Primeira fase,6,Santa Cruz-RN,8,7,6,1,4,1,8,8,meio
+2007,Primeira fase,6,Potiguar de Parnamirim,9,6,6,2,0,4,5,12,meio
+2007,Primeira fase,6,Baraúnas,10,6,6,1,3,2,8,8,meio
+2007,Primeira fase,6,ASSU,11,6,6,1,3,2,7,8,meio
+2007,Primeira fase,6,Potiguar,12,5,6,1,2,3,9,11,rebaixamento
+2007,Primeira fase,7,América-RN,1,18,7,6,0,1,14,6,meio
+2007,Primeira fase,7,São Gonçalo-RN,2,12,7,3,3,1,9,7,meio
+2007,Primeira fase,7,ABC,3,11,7,3,2,2,10,7,meio
+2007,Primeira fase,7,Macau,4,10,7,3,1,3,11,8,meio
+2007,Primeira fase,7,Coríntians-RN,5,10,7,3,1,3,8,11,meio
+2007,Primeira fase,7,Baraúnas,6,9,7,2,3,2,10,8,meio
+2007,Primeira fase,7,Potiguar,7,8,7,2,2,3,10,11,meio
+2007,Primeira fase,7,Guamaré,8,8,7,2,2,3,9,11,meio
+2007,Primeira fase,7,Santa Cruz-RN,9,8,7,1,5,1,8,8,meio
+2007,Primeira fase,7,Alecrim,10,7,7,2,1,4,8,11,meio
+2007,Primeira fase,7,Potiguar de Parnamirim,11,7,7,2,1,4,5,12,meio
+2007,Primeira fase,7,ASSU,12,6,7,1,3,3,7,9,rebaixamento
+2007,Primeira fase,8,América-RN,1,21,8,7,0,1,18,7,meio
+2007,Primeira fase,8,ABC,2,14,8,4,2,2,13,9,meio
+2007,Primeira fase,8,São Gonçalo-RN,3,12,8,3,3,2,10,11,meio
+2007,Primeira fase,8,Macau,4,11,8,3,2,3,12,9,meio
+2007,Primeira fase,8,Potiguar,5,11,8,3,2,3,12,12,meio
+2007,Primeira fase,8,Coríntians-RN,6,10,8,3,1,4,9,13,meio
+2007,Primeira fase,8,Potiguar de Parnamirim,7,10,8,3,1,4,6,12,meio
+2007,Primeira fase,8,Baraúnas,8,10,8,2,4,2,12,10,meio
+2007,Primeira fase,8,Santa Cruz-RN,9,9,8,1,6,1,10,10,meio
+2007,Primeira fase,8,Guamaré,10,8,8,2,2,4,11,14,meio
+2007,Primeira fase,8,Alecrim,11,7,8,2,1,5,8,12,meio
+2007,Primeira fase,8,ASSU,12,7,8,1,4,3,8,10,rebaixamento
+2007,Primeira fase,9,América-RN,1,22,9,7,1,1,20,9,meio
+2007,Primeira fase,9,ABC,2,17,9,5,2,2,15,9,meio
+2007,Primeira fase,9,Macau,3,14,9,4,2,3,14,10,meio
+2007,Primeira fase,9,Potiguar,4,14,9,4,2,3,16,13,meio
+2007,Primeira fase,9,São Gonçalo-RN,5,12,9,3,3,3,10,13,meio
+2007,Primeira fase,9,Santa Cruz-RN,6,12,9,2,6,1,11,10,meio
+2007,Primeira fase,9,Coríntians-RN,7,10,9,3,1,5,9,15,meio
+2007,Primeira fase,9,Potiguar de Parnamirim,8,10,9,3,1,5,7,14,meio
+2007,Primeira fase,9,ASSU,9,10,9,2,4,3,10,10,meio
+2007,Primeira fase,9,Baraúnas,10,10,9,2,4,3,13,14,meio
+2007,Primeira fase,9,Guamaré,11,8,9,2,2,5,11,15,meio
+2007,Primeira fase,9,Alecrim,12,8,9,2,2,5,10,14,rebaixamento
+2007,Primeira fase,10,América-RN,1,25,10,8,1,1,21,9,meio
+2007,Primeira fase,10,ABC,2,17,10,5,2,3,15,14,meio
+2007,Primeira fase,10,Macau,3,14,10,4,2,4,15,12,meio
+2007,Primeira fase,10,Potiguar,4,14,10,4,2,4,16,14,meio
+2007,Primeira fase,10,Coríntians-RN,5,13,10,4,1,5,11,15,meio
+2007,Primeira fase,10,Potiguar de Parnamirim,6,13,10,4,1,5,8,14,meio
+2007,Primeira fase,10,ASSU,7,13,10,3,4,3,15,10,meio
+2007,Primeira fase,10,Baraúnas,8,13,10,3,4,3,15,15,meio
+2007,Primeira fase,10,São Gonçalo-RN,9,12,10,3,3,4,10,15,meio
+2007,Primeira fase,10,Santa Cruz-RN,10,12,10,2,6,2,11,11,meio
+2007,Primeira fase,10,Guamaré,11,11,10,3,2,5,13,15,meio
+2007,Primeira fase,10,Alecrim,12,8,10,2,2,6,10,16,rebaixamento
+2007,Primeira fase,11,América-RN,1,28,11,9,1,1,23,10,meio
+2007,Primeira fase,11,ABC,2,20,11,6,2,3,17,15,meio
+2007,Primeira fase,11,ASSU,3,16,11,4,4,3,16,10,meio
+2007,Primeira fase,11,Baraúnas,4,16,11,4,4,3,18,16,meio
+2007,Primeira fase,11,Macau,5,15,11,4,3,4,18,15,meio
+2007,Primeira fase,11,Potiguar,6,15,11,4,3,4,19,17,meio
+2007,Primeira fase,11,Coríntians-RN,7,13,11,4,1,6,11,16,meio
+2007,Primeira fase,11,Potiguar de Parnamirim,8,13,11,4,1,6,9,17,meio
+2007,Primeira fase,11,São Gonçalo-RN,9,12,11,3,3,5,10,19,meio
+2007,Primeira fase,11,Santa Cruz-RN,10,12,11,2,6,3,12,13,meio
+2007,Primeira fase,11,Alecrim,11,11,11,3,2,6,14,16,meio
+2007,Primeira fase,11,Guamaré,12,11,11,3,2,6,14,17,rebaixamento
+2009,1º Turno,1,América-RN,1,3,1,1,0,0,2,0,meio
+2009,1º Turno,1,Coríntians-RN,2,3,1,1,0,0,2,1,meio
+2009,1º Turno,1,ASSU,3,3,1,1,0,0,1,0,meio
+2009,1º Turno,1,Santa Cruz-RN,4,3,1,1,0,0,1,0,meio
+2009,1º Turno,1,Alecrim,5,1,1,0,1,0,1,1,meio
+2009,1º Turno,1,Baraúnas,6,1,1,0,1,0,1,1,meio
+2009,1º Turno,1,Potiguar,7,0,0,0,0,0,0,0,meio
+2009,1º Turno,1,Real Independente,8,0,1,0,0,1,1,2,meio
+2009,1º Turno,1,ABC,9,0,1,0,0,1,0,1,meio
+2009,1º Turno,1,Potyguar Seridoense,10,0,1,0,0,1,0,1,meio
+2009,1º Turno,1,Macau,11,0,1,0,0,1,0,2,meio
+2009,1º Turno,2,ASSU,1,6,2,2,0,0,3,0,meio
+2009,1º Turno,2,Santa Cruz-RN,2,6,2,2,0,0,3,1,meio
+2009,1º Turno,2,ABC,3,3,2,1,0,1,4,1,meio
+2009,1º Turno,2,América-RN,4,3,2,1,0,1,4,3,meio
+2009,1º Turno,2,Potiguar,5,3,1,1,0,0,3,2,meio
+2009,1º Turno,2,Coríntians-RN,6,3,2,1,0,1,2,5,meio
+2009,1º Turno,2,Baraúnas,7,2,2,0,2,0,3,3,meio
+2009,1º Turno,2,Potyguar Seridoense,8,1,2,0,1,1,2,3,meio
+2009,1º Turno,2,Alecrim,9,1,2,0,1,1,1,3,meio
+2009,1º Turno,2,Real Independente,10,0,2,0,0,2,2,4,meio
+2009,1º Turno,2,Macau,11,0,1,0,0,1,0,2,meio
+2009,1º Turno,3,Santa Cruz-RN,1,9,3,3,0,0,4,1,meio
+2009,1º Turno,3,Potiguar,2,6,2,2,0,0,7,2,meio
+2009,1º Turno,3,ABC,3,6,3,2,0,1,6,2,meio
+2009,1º Turno,3,ASSU,4,6,3,2,0,1,4,2,meio
+2009,1º Turno,3,América-RN,5,4,3,1,1,1,4,3,meio
+2009,1º Turno,3,Coríntians-RN,6,3,3,1,0,2,2,9,meio
+2009,1º Turno,3,Baraúnas,7,3,3,0,3,0,3,3,meio
+2009,1º Turno,3,Potyguar Seridoense,8,2,3,0,2,1,2,3,meio
+2009,1º Turno,3,Real Independente,9,1,3,0,1,2,2,4,meio
+2009,1º Turno,3,Alecrim,10,1,2,0,1,1,1,3,meio
+2009,1º Turno,3,Macau,11,0,2,0,0,2,0,3,meio
+2009,1º Turno,4,Santa Cruz-RN,1,12,4,4,0,0,5,1,meio
+2009,1º Turno,4,ASSU,2,9,4,3,0,1,5,2,meio
+2009,1º Turno,4,América-RN,3,7,4,2,1,1,9,3,meio
+2009,1º Turno,4,Potiguar,4,6,3,2,0,1,7,3,meio
+2009,1º Turno,4,ABC,5,6,4,2,0,2,7,4,meio
+2009,1º Turno,4,Baraúnas,6,6,4,1,3,0,5,4,meio
+2009,1º Turno,4,Coríntians-RN,7,4,4,1,1,2,4,11,meio
+2009,1º Turno,4,Potyguar Seridoense,8,2,3,0,2,1,2,3,meio
+2009,1º Turno,4,Macau,9,1,3,0,1,2,2,5,meio
+2009,1º Turno,4,Real Independente,10,1,4,0,1,3,2,5,meio
+2009,1º Turno,4,Alecrim,11,1,3,0,1,2,1,8,meio
+2009,1º Turno,5,Santa Cruz-RN,1,15,5,5,0,0,6,1,meio
+2009,1º Turno,5,ASSU,2,10,5,3,1,1,7,4,meio
+2009,1º Turno,5,ABC,3,9,5,3,0,2,10,5,meio
+2009,1º Turno,5,América-RN,4,8,5,2,2,1,11,5,meio
+2009,1º Turno,5,Potiguar,5,6,4,2,0,2,8,6,meio
+2009,1º Turno,5,Baraúnas,6,6,4,1,3,0,5,4,meio
+2009,1º Turno,5,Potyguar Seridoense,7,5,4,1,2,1,4,4,meio
+2009,1º Turno,5,Real Independente,8,4,5,1,1,3,4,6,meio
+2009,1º Turno,5,Coríntians-RN,9,4,5,1,1,3,5,13,meio
+2009,1º Turno,5,Macau,10,1,4,0,1,3,3,7,meio
+2009,1º Turno,5,Alecrim,11,1,4,0,1,3,1,9,meio
+2009,1º Turno,6,Santa Cruz-RN,1,16,6,5,1,0,7,2,meio
+2009,1º Turno,6,ABC,2,12,6,4,0,2,13,6,meio
+2009,1º Turno,6,ASSU,3,11,6,3,2,1,9,6,meio
+2009,1º Turno,6,América-RN,4,9,6,2,3,1,12,6,meio
+2009,1º Turno,6,Potyguar Seridoense,5,8,5,2,2,1,5,4,meio
+2009,1º Turno,6,Potiguar,6,7,5,2,1,2,9,7,meio
+2009,1º Turno,6,Baraúnas,7,7,5,1,4,0,6,5,meio
+2009,1º Turno,6,Real Independente,8,4,6,1,1,4,4,7,meio
+2009,1º Turno,6,Coríntians-RN,9,4,5,1,1,3,5,13,meio
+2009,1º Turno,6,Macau,10,2,5,0,2,3,5,9,meio
+2009,1º Turno,6,Alecrim,11,1,5,0,1,4,2,12,meio
+2009,1º Turno,7,Santa Cruz-RN,1,16,7,5,1,1,8,4,meio
+2009,1º Turno,7,ABC,2,13,7,4,1,2,13,6,meio
+2009,1º Turno,7,ASSU,3,11,6,3,2,1,9,6,meio
+2009,1º Turno,7,Potyguar Seridoense,4,11,6,3,2,1,7,5,meio
+2009,1º Turno,7,Potiguar,5,10,6,3,1,2,10,7,meio
+2009,1º Turno,7,Baraúnas,6,10,6,2,4,0,8,6,meio
+2009,1º Turno,7,América-RN,7,9,7,2,3,2,13,8,meio
+2009,1º Turno,7,Coríntians-RN,8,5,6,1,2,3,6,14,meio
+2009,1º Turno,7,Real Independente,9,4,7,1,1,5,4,8,meio
+2009,1º Turno,7,Macau,10,3,6,0,3,3,5,9,meio
+2009,1º Turno,7,Alecrim,11,2,6,0,2,4,3,13,meio
+2009,1º Turno,8,Santa Cruz-RN,1,17,8,5,2,1,9,5,meio
+2009,1º Turno,8,ASSU,2,14,7,4,2,1,13,6,meio
+2009,1º Turno,8,Potyguar Seridoense,3,14,7,4,2,1,9,6,meio
+2009,1º Turno,8,ABC,4,13,8,4,1,3,14,8,meio
+2009,1º Turno,8,Potiguar,5,13,7,4,1,2,13,9,meio
+2009,1º Turno,8,América-RN,6,12,8,3,3,2,15,9,meio
+2009,1º Turno,8,Baraúnas,7,11,7,2,5,0,9,7,meio
+2009,1º Turno,8,Coríntians-RN,8,5,7,1,2,4,6,18,meio
+2009,1º Turno,8,Real Independente,9,4,7,1,1,5,4,8,meio
+2009,1º Turno,8,Macau,10,3,7,0,3,4,6,11,meio
+2009,1º Turno,8,Alecrim,11,2,7,0,2,5,5,16,meio
+2009,1º Turno,9,ASSU,1,17,8,5,2,1,16,7,meio
+2009,1º Turno,9,Santa Cruz-RN,2,17,8,5,2,1,9,5,meio
+2009,1º Turno,9,ABC,3,16,9,5,1,3,16,9,meio
+2009,1º Turno,9,América-RN,4,15,9,4,3,2,20,11,meio
+2009,1º Turno,9,Potyguar Seridoense,5,14,8,4,2,2,10,8,meio
+2009,1º Turno,9,Baraúnas,6,14,8,3,5,0,11,8,meio
+2009,1º Turno,9,Potiguar,7,13,8,4,1,3,14,12,meio
+2009,1º Turno,9,Alecrim,8,5,8,1,2,5,7,16,meio
+2009,1º Turno,9,Coríntians-RN,9,5,8,1,2,5,8,23,meio
+2009,1º Turno,9,Real Independente,10,4,8,1,1,6,4,10,meio
+2009,1º Turno,9,Macau,11,3,8,0,3,5,7,13,meio
+2009,1º Turno,10,Santa Cruz-RN,1,20,9,6,2,1,12,6,meio
+2009,1º Turno,10,ABC,2,19,10,6,1,3,17,9,meio
+2009,1º Turno,10,ASSU,3,18,9,5,3,1,17,8,meio
+2009,1º Turno,10,Potyguar Seridoense,4,17,9,5,2,2,12,8,meio
+2009,1º Turno,10,Potiguar,5,16,9,5,1,3,18,13,meio
+2009,1º Turno,10,América-RN,6,15,9,4,3,2,20,11,meio
+2009,1º Turno,10,Baraúnas,7,15,9,3,6,0,12,9,meio
+2009,1º Turno,10,Alecrim,8,5,9,1,2,6,7,18,meio
+2009,1º Turno,10,Coríntians-RN,9,5,9,1,2,6,9,26,meio
+2009,1º Turno,10,Real Independente,10,4,9,1,1,7,4,11,meio
+2009,1º Turno,10,Macau,11,3,9,0,3,6,8,17,meio
+2009,1º Turno,11,ASSU,1,21,10,6,3,1,18,8,meio
+2009,1º Turno,11,Santa Cruz-RN,2,20,10,6,2,2,12,7,meio
+2009,1º Turno,11,ABC,3,19,10,6,1,3,17,9,meio
+2009,1º Turno,11,América-RN,4,18,10,5,3,2,22,11,meio
+2009,1º Turno,11,Potyguar Seridoense,5,18,10,5,3,2,14,10,meio
+2009,1º Turno,11,Baraúnas,6,18,10,4,6,0,14,10,meio
+2009,1º Turno,11,Potiguar,7,17,10,5,2,3,20,15,meio
+2009,1º Turno,11,Alecrim,8,6,10,1,3,6,8,19,meio
+2009,1º Turno,11,Coríntians-RN,9,5,10,1,2,7,10,28,meio
+2009,1º Turno,11,Real Independente,10,4,10,1,1,8,4,13,meio
+2009,1º Turno,11,Macau,11,4,10,0,4,6,9,18,meio
+2010,Primeira fase,1,Centenário Pauferrense,1,3,1,1,0,0,1,0,meio
+2010,Primeira fase,1,ABC,2,1,1,0,1,0,2,2,meio
+2010,Primeira fase,1,América-RN,3,1,1,0,1,0,2,2,meio
+2010,Primeira fase,1,Coríntians-RN,4,1,1,0,1,0,2,2,meio
+2010,Primeira fase,1,Potiguar,5,1,1,0,1,0,2,2,meio
+2010,Primeira fase,1,ASSU,6,1,1,0,1,0,1,1,meio
+2010,Primeira fase,1,Alecrim,7,1,1,0,1,0,1,1,meio
+2010,Primeira fase,1,Baraúnas,8,1,1,0,1,0,1,1,meio
+2010,Primeira fase,1,Santa Cruz-RN,9,1,1,0,1,0,1,1,meio
+2010,Primeira fase,1,Potyguar Seridoense,10,0,1,0,0,1,0,1,rebaixamento
+2010,Primeira fase,2,ABC,1,4,2,1,1,0,4,3,meio
+2010,Primeira fase,2,América-RN,2,4,2,1,1,0,3,2,meio
+2010,Primeira fase,2,Coríntians-RN,3,4,2,1,1,0,3,2,meio
+2010,Primeira fase,2,Centenário Pauferrense,4,4,2,1,1,0,1,0,meio
+2010,Primeira fase,2,Potiguar,5,2,2,0,2,0,3,3,meio
+2010,Primeira fase,2,Alecrim,6,2,2,0,2,0,1,1,meio
+2010,Primeira fase,2,Baraúnas,7,1,2,0,1,1,2,3,meio
+2010,Primeira fase,2,ASSU,8,1,2,0,1,1,1,2,meio
+2010,Primeira fase,2,Potyguar Seridoense,9,1,2,0,1,1,1,2,meio
+2010,Primeira fase,2,Santa Cruz-RN,10,1,2,0,1,1,1,2,rebaixamento
+2010,Primeira fase,3,ABC,1,7,3,2,1,0,7,4,meio
+2010,Primeira fase,3,América-RN,2,5,3,1,2,0,5,4,meio
+2010,Primeira fase,3,Coríntians-RN,3,5,3,1,2,0,4,3,meio
+2010,Primeira fase,3,Baraúnas,4,4,3,1,1,1,5,4,meio
+2010,Primeira fase,3,Potyguar Seridoense,5,4,3,1,1,1,3,3,meio
+2010,Primeira fase,3,Centenário Pauferrense,6,4,3,1,1,1,2,3,meio
+2010,Primeira fase,3,Alecrim,7,3,3,0,3,0,3,3,meio
+2010,Primeira fase,3,Santa Cruz-RN,8,2,3,0,2,1,2,3,meio
+2010,Primeira fase,3,Potiguar,9,2,3,0,2,1,4,6,meio
+2010,Primeira fase,3,ASSU,10,1,3,0,1,2,2,4,rebaixamento
+2010,Primeira fase,4,ABC,1,10,4,3,1,0,9,4,meio
+2010,Primeira fase,4,Potyguar Seridoense,2,7,4,2,1,1,5,4,meio
+2010,Primeira fase,4,Alecrim,3,6,4,1,3,0,5,3,meio
+2010,Primeira fase,4,Coríntians-RN,4,6,4,1,3,0,5,4,meio
+2010,Primeira fase,4,Baraúnas,5,5,4,1,2,1,5,4,meio
+2010,Primeira fase,4,América-RN,6,5,4,1,2,1,6,6,meio
+2010,Primeira fase,4,Centenário Pauferrense,7,5,4,1,2,1,2,3,meio
+2010,Primeira fase,4,Potiguar,8,3,4,0,3,1,5,7,meio
+2010,Primeira fase,4,Santa Cruz-RN,9,2,4,0,2,2,2,5,meio
+2010,Primeira fase,4,ASSU,10,1,4,0,1,3,2,6,rebaixamento
+2010,Primeira fase,5,ABC,1,10,5,3,1,1,10,6,meio
+2010,Primeira fase,5,Alecrim,2,9,5,2,3,0,8,5,meio
+2010,Primeira fase,5,Baraúnas,3,8,5,2,2,1,7,5,meio
+2010,Primeira fase,5,América-RN,4,8,5,2,2,1,8,7,meio
+2010,Primeira fase,5,Potyguar Seridoense,5,7,5,2,1,2,6,6,meio
+2010,Primeira fase,5,Potiguar,6,6,5,1,3,1,9,8,meio
+2010,Primeira fase,5,Coríntians-RN,7,6,5,1,3,1,7,7,meio
+2010,Primeira fase,5,Centenário Pauferrense,8,5,5,1,2,2,3,7,meio
+2010,Primeira fase,5,Santa Cruz-RN,9,3,5,0,3,2,3,6,meio
+2010,Primeira fase,5,ASSU,10,2,5,0,2,3,3,7,rebaixamento
+2010,Primeira fase,6,América-RN,1,11,6,3,2,1,13,7,meio
+2010,Primeira fase,6,ABC,2,10,6,3,1,2,12,9,meio
+2010,Primeira fase,6,Alecrim,3,10,6,2,4,0,9,6,meio
+2010,Primeira fase,6,Coríntians-RN,4,9,6,2,3,1,10,9,meio
+2010,Primeira fase,6,Baraúnas,5,8,6,2,2,2,9,8,meio
+2010,Primeira fase,6,Potyguar Seridoense,6,7,6,2,1,3,8,10,meio
+2010,Primeira fase,6,Potiguar,7,7,6,1,4,1,10,9,meio
+2010,Primeira fase,6,Santa Cruz-RN,8,6,6,1,3,2,7,8,meio
+2010,Primeira fase,6,ASSU,9,5,6,1,2,3,6,9,meio
+2010,Primeira fase,6,Centenário Pauferrense,10,5,6,1,2,3,3,12,rebaixamento
+2010,Primeira fase,7,América-RN,1,14,7,4,2,1,15,7,meio
+2010,Primeira fase,7,ABC,2,13,7,4,1,2,14,10,meio
+2010,Primeira fase,7,Coríntians-RN,3,12,7,3,3,1,12,10,meio
+2010,Primeira fase,7,Baraúnas,4,11,7,3,2,2,11,8,meio
+2010,Primeira fase,7,Alecrim,5,11,7,2,5,0,9,6,meio
+2010,Primeira fase,7,Potyguar Seridoense,6,8,7,2,2,3,8,10,meio
+2010,Primeira fase,7,Potiguar,7,7,7,1,4,2,11,11,meio
+2010,Primeira fase,7,Santa Cruz-RN,8,6,7,1,3,3,7,10,meio
+2010,Primeira fase,7,ASSU,9,5,7,1,2,4,6,11,meio
+2010,Primeira fase,7,Centenário Pauferrense,10,5,7,1,2,4,4,14,rebaixamento
+2010,Primeira fase,8,América-RN,1,15,8,4,3,1,15,7,meio
+2010,Primeira fase,8,Coríntians-RN,2,15,8,4,3,1,13,10,meio
+2010,Primeira fase,8,ABC,3,14,8,4,2,2,15,11,meio
+2010,Primeira fase,8,Baraúnas,4,12,8,3,3,2,11,8,meio
+2010,Primeira fase,8,Alecrim,5,12,8,2,6,0,10,7,meio
+2010,Primeira fase,8,Potiguar,6,10,8,2,4,2,14,13,meio
+2010,Primeira fase,8,Potyguar Seridoense,7,8,8,2,2,4,8,11,meio
+2010,Primeira fase,8,Centenário Pauferrense,8,8,8,2,2,4,5,14,meio
+2010,Primeira fase,8,Santa Cruz-RN,9,6,8,1,3,4,9,13,meio
+2010,Primeira fase,8,ASSU,10,5,8,1,2,5,6,12,rebaixamento
+2010,Primeira fase,9,Coríntians-RN,1,18,9,5,3,1,15,11,meio
+2010,Primeira fase,9,América-RN,2,15,9,4,3,2,16,9,meio
+2010,Primeira fase,9,ABC,3,15,9,4,3,2,17,13,meio
+2010,Primeira fase,9,Alecrim,4,15,9,3,6,0,12,8,meio
+2010,Primeira fase,9,Baraúnas,5,12,9,3,3,3,12,10,meio
+2010,Primeira fase,9,Potiguar,6,10,9,2,4,3,14,15,meio
+2010,Primeira fase,9,Santa Cruz-RN,7,9,9,2,3,4,11,13,meio
+2010,Primeira fase,9,Potyguar Seridoense,8,9,9,2,3,4,10,13,meio
+2010,Primeira fase,9,ASSU,9,8,9,2,2,5,8,12,meio
+2010,Primeira fase,9,Centenário Pauferrense,10,8,9,2,2,5,5,16,rebaixamento
+2013,Primeira fase,1,Alecrim,1,3,1,1,0,0,1,0,meio
+2013,Primeira fase,1,Baraúnas,2,3,1,1,0,0,1,0,meio
+2013,Primeira fase,1,Palmeira do Potengi,3,3,1,1,0,0,1,0,meio
+2013,Primeira fase,1,Potiguar,4,3,1,1,0,0,1,0,meio
+2013,Primeira fase,1,ASSU,5,0,1,0,0,1,0,1,meio
+2013,Primeira fase,1,Coríntians-RN,6,0,1,0,0,1,0,1,meio
+2013,Primeira fase,1,Potyguar Seridoense,7,0,1,0,0,1,0,1,meio
+2013,Primeira fase,1,Santa Cruz-RN,8,0,1,0,0,1,0,1,meio
+2013,Primeira fase,2,Baraúnas,1,6,2,2,0,0,2,0,meio
+2013,Primeira fase,2,Palmeira do Potengi,2,4,2,1,1,0,1,0,meio
+2013,Primeira fase,2,ASSU,3,3,2,1,0,1,2,1,meio
+2013,Primeira fase,2,Potiguar,4,3,2,1,0,1,2,2,meio
+2013,Primeira fase,2,Santa Cruz-RN,5,3,2,1,0,1,2,2,meio
+2013,Primeira fase,2,Alecrim,6,3,2,1,0,1,1,2,meio
+2013,Primeira fase,2,Potyguar Seridoense,7,1,2,0,1,1,0,1,meio
+2013,Primeira fase,2,Coríntians-RN,8,0,2,0,0,2,0,2,meio
+2013,Primeira fase,3,Baraúnas,1,9,3,3,0,0,4,1,meio
+2013,Primeira fase,3,Palmeira do Potengi,2,7,3,2,1,0,3,1,meio
+2013,Primeira fase,3,ASSU,3,6,3,2,0,1,4,2,meio
+2013,Primeira fase,3,Santa Cruz-RN,4,6,3,2,0,1,3,2,meio
+2013,Primeira fase,3,Potiguar,5,3,3,1,0,2,3,4,meio
+2013,Primeira fase,3,Alecrim,6,3,3,1,0,2,1,3,meio
+2013,Primeira fase,3,Potyguar Seridoense,7,1,3,0,1,2,1,3,meio
+2013,Primeira fase,3,Coríntians-RN,8,0,3,0,0,3,1,4,meio
+2013,Primeira fase,4,ASSU,1,9,4,3,0,1,5,2,meio
+2013,Primeira fase,4,Baraúnas,2,9,4,3,0,1,4,2,meio
+2013,Primeira fase,4,Santa Cruz-RN,3,9,4,3,0,1,4,2,meio
+2013,Primeira fase,4,Palmeira do Potengi,4,7,4,2,1,1,3,2,meio
+2013,Primeira fase,4,Potyguar Seridoense,5,4,4,1,1,2,3,4,meio
+2013,Primeira fase,4,Coríntians-RN,6,3,4,1,0,3,3,4,meio
+2013,Primeira fase,4,Potiguar,7,3,4,1,0,3,3,6,meio
+2013,Primeira fase,4,Alecrim,8,3,4,1,0,3,2,5,meio
+2013,Primeira fase,5,Baraúnas,1,10,5,3,1,1,5,3,meio
+2013,Primeira fase,5,Santa Cruz-RN,2,10,5,3,1,1,5,3,meio
+2013,Primeira fase,5,ASSU,3,9,5,3,0,2,6,4,meio
+2013,Primeira fase,5,Palmeira do Potengi,4,7,5,2,1,2,3,3,meio
+2013,Primeira fase,5,Coríntians-RN,5,6,5,2,0,3,5,5,meio
+2013,Primeira fase,5,Potiguar,6,6,5,2,0,3,4,6,meio
+2013,Primeira fase,5,Potyguar Seridoense,7,5,5,1,2,2,4,5,meio
+2013,Primeira fase,5,Alecrim,8,4,5,1,1,3,3,6,meio
+2013,Primeira fase,6,Baraúnas,1,13,6,4,1,1,8,3,meio
+2013,Primeira fase,6,Santa Cruz-RN,2,13,6,4,1,1,7,4,meio
+2013,Primeira fase,6,ASSU,3,12,6,4,0,2,7,4,meio
+2013,Primeira fase,6,Alecrim,4,7,6,2,1,3,5,6,meio
+2013,Primeira fase,6,Palmeira do Potengi,5,7,6,2,1,3,3,6,meio
+2013,Primeira fase,6,Coríntians-RN,6,6,6,2,0,4,6,7,meio
+2013,Primeira fase,6,Potiguar,7,6,6,2,0,4,4,8,meio
+2013,Primeira fase,6,Potyguar Seridoense,8,5,6,1,2,3,4,6,meio
+2013,Primeira fase,7,Santa Cruz-RN,1,16,7,5,1,1,9,5,meio
+2013,Primeira fase,7,Baraúnas,2,13,7,4,1,2,8,5,meio
+2013,Primeira fase,7,ASSU,3,12,7,4,0,3,8,6,meio
+2013,Primeira fase,7,Palmeira do Potengi,4,10,7,3,1,3,4,6,meio
+2013,Primeira fase,7,Coríntians-RN,5,9,7,3,0,4,9,8,meio
+2013,Primeira fase,7,Potiguar,6,9,7,3,0,4,6,8,meio
+2013,Primeira fase,7,Alecrim,7,7,7,2,1,4,5,7,meio
+2013,Primeira fase,7,Potyguar Seridoense,8,5,7,1,2,4,5,9,meio
+2013,Primeira fase,8,Santa Cruz-RN,1,19,8,6,1,1,10,5,meio
+2013,Primeira fase,8,Baraúnas,2,16,8,5,1,2,10,6,meio
+2013,Primeira fase,8,Potiguar,3,12,8,4,0,4,11,8,meio
+2013,Primeira fase,8,ASSU,4,12,8,4,0,4,9,8,meio
+2013,Primeira fase,8,Coríntians-RN,5,10,8,3,1,4,9,8,meio
+2013,Primeira fase,8,Palmeira do Potengi,6,10,8,3,1,4,4,7,meio
+2013,Primeira fase,8,Alecrim,7,8,8,2,2,4,5,7,meio
+2013,Primeira fase,8,Potyguar Seridoense,8,5,8,1,2,5,5,14,meio
+2013,Primeira fase,9,Santa Cruz-RN,1,20,9,6,2,1,10,5,meio
+2013,Primeira fase,9,Baraúnas,2,17,9,5,2,2,10,6,meio
+2013,Primeira fase,9,Potiguar,3,13,9,4,1,4,11,8,meio
+2013,Primeira fase,9,ASSU,4,12,9,4,0,5,9,9,meio
+2013,Primeira fase,9,Coríntians-RN,5,11,9,3,2,4,9,8,meio
+2013,Primeira fase,9,Alecrim,6,11,9,3,2,4,6,7,meio
+2013,Primeira fase,9,Palmeira do Potengi,7,10,9,3,1,5,4,10,meio
+2013,Primeira fase,9,Potyguar Seridoense,8,8,9,2,2,5,8,14,meio
+2013,Primeira fase,10,Santa Cruz-RN,1,21,10,6,3,1,10,5,meio
+2013,Primeira fase,10,Baraúnas,2,18,10,5,3,2,10,6,meio
+2013,Primeira fase,10,Potiguar,3,16,10,5,1,4,14,8,meio
+2013,Primeira fase,10,ASSU,4,15,10,5,0,5,12,9,meio
+2013,Primeira fase,10,Alecrim,5,14,10,4,2,4,7,7,meio
+2013,Primeira fase,10,Coríntians-RN,6,11,10,3,2,5,9,11,meio
+2013,Primeira fase,10,Palmeira do Potengi,7,10,10,3,1,6,4,13,meio
+2013,Primeira fase,10,Potyguar Seridoense,8,8,10,2,2,6,8,15,meio
+2013,Primeira fase,11,Baraúnas,1,21,11,6,3,2,15,7,meio
+2013,Primeira fase,11,Santa Cruz-RN,2,21,11,6,3,2,10,6,meio
+2013,Primeira fase,11,Potiguar,3,19,11,6,1,4,15,8,meio
+2013,Primeira fase,11,Alecrim,4,17,11,5,2,4,8,7,meio
+2013,Primeira fase,11,ASSU,5,15,11,5,0,6,12,10,meio
+2013,Primeira fase,11,Coríntians-RN,6,12,11,3,3,5,10,12,meio
+2013,Primeira fase,11,Palmeira do Potengi,7,11,11,3,2,6,5,14,meio
+2013,Primeira fase,11,Potyguar Seridoense,8,8,11,2,2,7,9,20,meio
+2013,Primeira fase,12,Santa Cruz-RN,1,24,12,7,3,2,14,7,meio
+2013,Primeira fase,12,Potiguar,2,22,12,7,1,4,19,8,meio
+2013,Primeira fase,12,Baraúnas,3,22,12,6,4,2,15,7,meio
+2013,Primeira fase,12,Alecrim,4,18,12,5,3,4,8,7,meio
+2013,Primeira fase,12,ASSU,5,15,12,5,0,7,12,11,meio
+2013,Primeira fase,12,Coríntians-RN,6,15,12,4,3,5,11,12,meio
+2013,Primeira fase,12,Palmeira do Potengi,7,11,12,3,2,7,5,18,meio
+2013,Primeira fase,12,Potyguar Seridoense,8,8,12,2,2,8,10,24,meio
+2013,Primeira fase,13,Santa Cruz-RN,1,27,13,8,3,2,15,7,meio
+2013,Primeira fase,13,Potiguar,2,23,13,7,2,4,20,9,meio
+2013,Primeira fase,13,Baraúnas,3,23,13,6,5,2,16,8,meio
+2013,Primeira fase,13,Alecrim,4,21,13,6,3,4,10,8,meio
+2013,Primeira fase,13,Coríntians-RN,5,16,13,4,4,5,12,13,meio
+2013,Primeira fase,13,ASSU,6,15,13,5,0,8,12,12,meio
+2013,Primeira fase,13,Palmeira do Potengi,7,11,13,3,2,8,6,20,meio
+2013,Primeira fase,13,Potyguar Seridoense,8,9,13,2,3,8,11,25,meio
+2013,Primeira fase,14,Santa Cruz-RN,1,30,14,9,3,2,18,8,meio
+2013,Primeira fase,14,Potiguar,2,24,14,7,3,4,21,10,meio
+2013,Primeira fase,14,Baraúnas,3,23,14,6,5,3,17,10,meio
+2013,Primeira fase,14,Alecrim,4,22,14,6,4,4,11,9,meio
+2013,Primeira fase,14,ASSU,5,18,14,6,0,8,14,13,meio
+2013,Primeira fase,14,Coríntians-RN,6,16,14,4,4,6,13,16,meio
+2013,Primeira fase,14,Palmeira do Potengi,7,14,14,4,2,8,8,21,meio
+2013,Primeira fase,14,Potyguar Seridoense,8,9,14,2,3,9,12,27,meio
+2024,Segunda fase,1,Potiguar,1,3,1,1,0,0,3,2,meio
+2024,Segunda fase,1,ABC,2,1,1,0,1,0,2,2,meio
+2024,Segunda fase,1,Potyguar Seridoense,3,1,1,0,1,0,2,2,meio
+2024,Segunda fase,1,Força e Luz-RN,4,1,1,0,1,0,1,1,meio
+2024,Segunda fase,1,Globo FC,5,1,1,0,1,0,1,1,meio
+2024,Segunda fase,1,América-RN,6,1,1,0,1,0,0,0,meio
+2024,Segunda fase,1,Baraúnas,7,1,1,0,1,0,0,0,meio
+2024,Segunda fase,1,Santa Cruz de Natal,8,0,1,0,0,1,2,3,meio
+2024,Segunda fase,2,Potiguar,1,6,2,2,0,0,4,2,meio
+2024,Segunda fase,2,Baraúnas,2,4,2,1,1,0,4,2,meio
+2024,Segunda fase,2,Santa Cruz de Natal,3,3,2,1,0,1,4,4,meio
+2024,Segunda fase,2,ABC,4,2,2,0,2,0,2,2,meio
+2024,Segunda fase,2,América-RN,5,2,2,0,2,0,0,0,meio
+2024,Segunda fase,2,Força e Luz-RN,6,1,2,0,1,1,2,3,meio
+2024,Segunda fase,2,Globo FC,7,1,2,0,1,1,1,2,meio
+2024,Segunda fase,2,Potyguar Seridoense,8,1,2,0,1,1,4,6,meio
+2024,Segunda fase,3,Potiguar,1,9,3,3,0,0,6,2,meio
+2024,Segunda fase,3,Baraúnas,2,7,3,2,1,0,8,2,meio
+2024,Segunda fase,3,Santa Cruz de Natal,3,6,3,2,0,1,5,4,meio
+2024,Segunda fase,3,América-RN,4,5,3,1,2,0,4,1,meio
+2024,Segunda fase,3,ABC,5,2,3,0,2,1,2,3,meio
+2024,Segunda fase,3,Potyguar Seridoense,6,1,3,0,1,2,4,8,meio
+2024,Segunda fase,3,Força e Luz-RN,7,1,3,0,1,2,3,7,meio
+2024,Segunda fase,3,Globo FC,8,1,3,0,1,2,1,6,meio
+2024,Segunda fase,4,Potiguar,1,10,4,3,1,0,7,3,meio
+2024,Segunda fase,4,Baraúnas,2,8,4,2,2,0,9,3,meio
+2024,Segunda fase,4,Santa Cruz de Natal,3,7,4,2,1,1,6,5,meio
+2024,Segunda fase,4,América-RN,4,6,4,1,3,0,5,2,meio
+2024,Segunda fase,4,ABC,5,3,4,0,3,1,2,3,meio
+2024,Segunda fase,4,Potyguar Seridoense,6,2,4,0,2,2,5,9,meio
+2024,Segunda fase,4,Força e Luz-RN,7,2,4,0,2,2,4,8,meio
+2024,Segunda fase,4,Globo FC,8,2,4,0,2,2,1,6,meio
+2026,Fase única,1,América-RN,1,3,1,1,0,0,4,1,meio
+2026,Fase única,1,ABC,2,3,1,1,0,0,2,0,meio
+2026,Fase única,1,Potiguar,3,3,1,1,0,0,1,0,meio
+2026,Fase única,1,QFC,4,3,1,1,0,0,1,0,meio
+2026,Fase única,1,Globo FC,5,0,1,0,0,1,0,1,meio
+2026,Fase única,1,Santa Cruz de Natal,6,0,1,0,0,1,0,1,meio
+2026,Fase única,1,Laguna,7,0,1,0,0,1,0,2,meio
+2026,Fase única,1,Potyguar Seridoense,8,0,1,0,0,1,1,4,meio
+2026,Fase única,2,América-RN,1,6,2,2,0,0,8,2,meio
+2026,Fase única,2,QFC,2,6,2,2,0,0,5,1,meio
+2026,Fase única,2,ABC,3,6,2,2,0,0,4,0,meio
+2026,Fase única,2,Santa Cruz de Natal,4,3,2,1,0,1,3,2,meio
+2026,Fase única,2,Potiguar,5,3,2,1,0,1,1,2,meio
+2026,Fase única,2,Globo FC,6,0,2,0,0,2,1,5,meio
+2026,Fase única,2,Potyguar Seridoense,7,0,2,0,0,2,2,7,meio
+2026,Fase única,2,Laguna,8,0,2,0,0,2,1,6,meio
+2026,Fase única,3,América-RN,1,9,3,3,0,0,12,3,meio
+2026,Fase única,3,ABC,2,9,3,3,0,0,9,0,meio
+2026,Fase única,3,QFC,3,7,3,2,1,0,5,1,meio
+2026,Fase única,3,Potiguar,4,4,3,1,1,1,1,2,meio
+2026,Fase única,3,Potyguar Seridoense,5,3,3,1,0,2,3,7,meio
+2026,Fase única,3,Santa Cruz de Natal,6,3,3,1,0,2,3,7,meio
+2026,Fase única,3,Globo FC,7,0,3,0,0,3,1,6,meio
+2026,Fase única,3,Laguna,8,0,3,0,0,3,2,10,meio
+2026,Fase única,4,América-RN,1,10,4,3,1,0,12,3,meio
+2026,Fase única,4,ABC,2,10,4,3,1,0,9,0,meio
+2026,Fase única,4,QFC,3,10,4,3,1,0,9,2,meio
+2026,Fase única,4,Potiguar,4,7,4,2,1,1,3,2,meio
+2026,Fase única,4,Laguna,5,3,4,1,0,3,7,11,meio
+2026,Fase única,4,Potyguar Seridoense,6,3,4,1,0,3,3,9,meio
+2026,Fase única,4,Santa Cruz de Natal,7,3,4,1,0,3,4,11,meio
+2026,Fase única,4,Globo FC,8,0,4,0,0,4,2,11,meio
+2026,Fase única,5,ABC,1,13,5,4,1,0,13,2,meio
+2026,Fase única,5,América-RN,2,13,5,4,1,0,13,3,meio
+2026,Fase única,5,QFC,3,10,5,3,1,1,9,3,meio
+2026,Fase única,5,Potiguar,4,10,5,3,1,1,4,2,meio
+2026,Fase única,5,Santa Cruz de Natal,5,4,5,1,1,3,6,13,meio
+2026,Fase única,5,Laguna,6,3,5,1,0,4,7,12,meio
+2026,Fase única,5,Potyguar Seridoense,7,3,5,1,0,4,5,13,meio
+2026,Fase única,5,Globo FC,8,1,5,0,1,4,4,13,meio
+2026,Fase única,6,ABC,1,14,6,4,2,0,15,4,meio
+2026,Fase única,6,América-RN,2,14,6,4,2,0,13,3,meio
+2026,Fase única,6,QFC,3,13,6,4,1,1,13,4,meio
+2026,Fase única,6,Potiguar,4,11,6,3,2,1,4,2,meio
+2026,Fase única,6,Santa Cruz de Natal,5,5,6,1,2,3,9,16,meio
+2026,Fase única,6,Laguna,6,4,6,1,1,4,10,15,meio
+2026,Fase única,6,Potyguar Seridoense,7,3,6,1,0,5,6,17,meio
+2026,Fase única,6,Globo FC,8,2,6,0,2,4,6,15,meio
+2026,Fase única,7,América-RN,1,17,7,5,2,0,16,3,meio
+2026,Fase única,7,ABC,2,15,7,4,3,0,16,5,meio
+2026,Fase única,7,QFC,3,14,7,4,2,1,14,5,meio
+2026,Fase única,7,Potiguar,4,14,7,4,2,1,7,3,meio
+2026,Fase única,7,Laguna,5,5,7,1,2,4,12,17,meio
+2026,Fase única,7,Santa Cruz de Natal,6,5,7,1,2,4,9,19,meio
+2026,Fase única,7,Potyguar Seridoense,7,4,7,1,1,5,8,19,meio
+2026,Fase única,7,Globo FC,8,2,7,0,2,5,7,18,meio

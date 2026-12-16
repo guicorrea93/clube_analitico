@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (parecer da revisão de 11/12, os outros ids abertos; seção 3, item 1).
+Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -125,7 +125,7 @@ As 27 posições foram conferidas no PDF.
 | 12 | PA | 10.710 | `bra-pa-1` Paraense | **pronto** (3932b8c0, 02/12; no banco) |
 | 13 | MT | 9.346 | `bra-mt-1` Mato-Grossense | **pronto** (635ba314, 02/12; no banco) |
 | 14 | AM | 6.688 | `bra-am-1` Amazonense | **pronto** (02/12; falta o agente 1 carregar) |
-| 15 | RN | 6.131 | `bra-rn-1` Potiguar | falta |
+| 15 | RN | 6.131 | `bra-rn-1` Potiguar | **pronto** (16/12; falta o agente 1 carregar) |
 | 16 | PB | 5.507 | `bra-pb-1` Paraibano | falta |
 | 17 | MA | 5.451 | `bra-ma-1` Maranhense | falta |
 | 18 | SE | 5.082 | `bra-se-1` Sergipano | falta |
@@ -168,8 +168,21 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    BRARJ1-009, BRAMG1-003, BRPA1-008, BRAM1-005 (D-13), SP-003, SP-018, SP-021, A2-024. RC5-100 feito em 16/12
    (registro "RC5-100" no fim de `pedidos.md`; 278 datas pelo Futebol Nacional; sobram 264 casos clube-dia sem 2ª
    fonte). **Falta:** a D-67 (completar RJ, RS, PR e MG pelo Futebol Nacional, critério da D-60), o CL4-022 (178 clubes
-   sem cidade e as separações) e o RC5-009 (dois Operários no Paranaense de 1961-1962). Depois, o Potiguar (`bra-rn-1`,
-   15º do RNF), só com o ok do Guilherme, com pesquisa e escopo antes.
+   sem cidade e as separações) e o RC5-009 (dois Operários no Paranaense de 1961-1962). **Potiguar (`bra-rn-1`, 15º do
+   RNF) feito em 16/12** (o Guilherme deu o ok e aprovou o escopo; registro "Potiguar" no fim de `pedidos.md`). Próximo
+   estadual: o Paraibano (`bra-pb-1`, 16º), só com o ok do Guilherme, com pesquisa e escopo antes.
+   **Escopo do Potiguar, aprovado pelo Guilherme em 16/12:**
+   - 1919 a 2026, 107 edições (a conta da RSSSF Brasil, do Futebol Nacional e da Wikipédia). Ficam de fora 1918 (não
+     terminou), 1942 (cancelado pela Segunda Guerra) e 2027 (ainda não jogado).
+   - Campeão pelas três listas, que concordam (1921 Centro Esportivo, 1924 Alecrim, 1928 e 1929 ABC, onde a Wikipédia
+     diverge ou duvida). 1925: título dividido entre Alecrim e ABC (D-07). Vice por duas das três listas.
+   - Jogos: RSSSF (`tablesr/rn{ano}.htm`, 91 páginas de 1919 a 2024); ogol de 2001 a 2026 (base em 2015, 2016, 2018-2023 e
+     2025); Futebol Nacional em 1941 e 1945 (D-60). 12 edições sem jogos, só com campeão e vice.
+   - Clubes: o Centro Esportivo Natalense é o Atlético Potiguar; Potiguar (Mossoró), Potiguar de Parnamirim e Potyguar
+     Seridoense (Currais Novos) separados; o Santa Cruz de Natal até 1966 e o Força e Luz de 1932-1941 à parte (as fichas
+     do ogol são de 1965 e 1966: a pesquisa do escopo supunha o mesmo Santa Cruz, e a ficha mostrou outro); o CAP é o
+     Atlético Piranhas.
+   - Ficam para a etapa 4: a 2ª divisão, o Torneio Início e as taças.
    **Atenção:** o pacote da Série C tira o acesso e o rebaixamento das Séries B e D do banco (`pacote.serie_b_por_ano`).
    Reimporte a Série C só com o banco completo, ou ela perde os "rebaixado" (aconteceu no commit 1d570c32).
    **Escopo do Amazonense, aprovado pelo Guilherme em 02/12:**

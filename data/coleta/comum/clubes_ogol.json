@@ -316,7 +316,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "13685": {
@@ -698,13 +699,22 @@
    "bra-copa-do-brasil"
   ]
  },
+ "15647": {
+  "clube": "Potiguar de Parnamirim",
+  "uf": "RN",
+  "cidade": "Parnamirim",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
  "15648": {
   "clube": "ASSU",
   "uf": "RN",
   "cidade": "Assú",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "15649": {
@@ -714,7 +724,16 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
+  ]
+ },
+ "15650": {
+  "clube": "Macau",
+  "uf": "RN",
+  "cidade": "Macau",
+  "competicoes": [
+   "bra-rn-1"
   ]
  },
  "15720": {
@@ -885,6 +904,14 @@
   "cidade": "Santa Maria",
   "competicoes": [
    "bra-rs-1"
+  ]
+ },
+ "15866": {
+  "clube": "Guamaré",
+  "uf": "RN",
+  "cidade": "Guamaré",
+  "competicoes": [
+   "bra-rn-1"
   ]
  },
  "16130": {
@@ -1510,6 +1537,14 @@
    "bra-serie-c",
    "bra-copa-do-brasil",
    "bra-ba-1"
+  ]
+ },
+ "22646": {
+  "clube": "Real Independente",
+  "uf": "RN",
+  "cidade": "Jardim de Piranhas",
+  "competicoes": [
+   "bra-rn-1"
   ]
  },
  "227344": {
@@ -2306,7 +2341,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "2617": {
@@ -2513,7 +2549,16 @@
   "cidade": "Tibau do Sul",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
+  ]
+ },
+ "274184": {
+  "clube": "Parnamirim SC",
+  "uf": "RN",
+  "cidade": "Parnamirim",
+  "competicoes": [
+   "bra-rn-1"
   ]
  },
  "275483": {
@@ -2664,7 +2709,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "30838": {
@@ -2760,7 +2806,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "3090": {
@@ -3573,7 +3620,8 @@
   "cidade": "Caicó",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "3207": {
@@ -3729,6 +3777,14 @@
    "bra-serie-c",
    "bra-serie-d",
    "bra-copa-do-brasil"
+  ]
+ },
+ "322400": {
+  "clube": "QFC",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
   ]
  },
  "3227": {
@@ -4953,7 +5009,8 @@
   "uf": "RN",
   "cidade": "Pau dos Ferros",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-rn-1"
   ]
  },
  "3388": {
@@ -5120,6 +5177,14 @@
    "bra-rj-1"
   ]
  },
+ "3409": {
+  "clube": "Potengi",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
  "3410": {
   "clube": "Potiguar",
   "uf": "RN",
@@ -5127,7 +5192,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "3411": {
@@ -5135,7 +5201,8 @@
   "uf": "RN",
   "cidade": "Currais Novos",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "3412": {
@@ -5452,7 +5519,8 @@
   "cidade": "São Gonçalo do Amarante",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "3463": {
@@ -6131,6 +6199,14 @@
    "bra-am-1"
   ]
  },
+ "37896": {
+  "clube": "Centenário Pauferrense",
+  "uf": "RN",
+  "cidade": "Pau dos Ferros",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
  "38520": {
   "clube": "Sport Atalaia",
   "uf": "AL",
@@ -6806,6 +6882,14 @@
    "bra-ce-1"
   ]
  },
+ "59058": {
+  "clube": "Palmeira do Potengi",
+  "uf": "RN",
+  "cidade": "Senador Elói de Souza",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
  "59514": {
   "clube": "Jardim América",
   "uf": "SP",
@@ -6866,6 +6950,14 @@
    "bra-mg-1"
   ]
  },
+ "60766": {
+  "clube": "Caicó",
+  "uf": "RN",
+  "cidade": "Caicó",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
  "60800": {
   "clube": "Mackenzie-SP",
   "uf": "SP",
@@ -6923,6 +7015,14 @@
   "cidade": "São Paulo",
   "competicoes": [
    "bra-sp-1"
+  ]
+ },
+ "62251": {
+  "clube": "Força e Luz-RN",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
   ]
  },
  "62254": {
@@ -7109,7 +7209,8 @@
   "cidade": "Natal",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "71846": {
@@ -7572,6 +7673,14 @@
    "bra-rj-1"
   ]
  },
+ "83517": {
+  "clube": "Atlético Piranhas",
+  "uf": "RN",
+  "cidade": "Jardim de Piranhas",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
  "8451": {
   "clube": "CTE Colatina",
   "uf": "ES",
@@ -7626,7 +7735,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rn-1"
   ]
  },
  "85267": {
@@ -11676,6 +11786,206 @@
   "cidade": "São José do Rio Pardo",
   "competicoes": [
    "bra-sp-2"
+  ]
+ },
+ "rs-rn1-areia-branca": {
+  "clube": "Areia Branca",
+  "uf": "RN",
+  "cidade": "Areia Branca",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-asas": {
+  "clube": "ASAS-RN",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-atletico-potiguar": {
+  "clube": "Atlético Potiguar",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-baependi": {
+  "clube": "Baependi-RN",
+  "uf": "RN",
+  "cidade": null,
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-baixa-verde": {
+  "clube": "Baixa Verde",
+  "uf": "RN",
+  "cidade": null,
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-cs-forca-e-luz": {
+  "clube": "CS Força e Luz",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-currais-novos": {
+  "clube": "Currais Novos",
+  "uf": "RN",
+  "cidade": "Currais Novos",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-desportiva-vale-do-acu": {
+  "clube": "Desportiva Vale do Açu",
+  "uf": "RN",
+  "cidade": "Ipanguaçu",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-emserv": {
+  "clube": "Emserv",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-ferroviario": {
+  "clube": "Ferroviário-RN",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-fluminense": {
+  "clube": "Fluminense-RN",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-globo-sc": {
+  "clube": "Globo SC",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-gremio-natalense": {
+  "clube": "Grêmio Natalense",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-juventus": {
+  "clube": "Juventus-RN",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-monte-castelo": {
+  "clube": "Monte Castelo",
+  "uf": "RN",
+  "cidade": null,
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-mossoro": {
+  "clube": "Mossoró",
+  "uf": "RN",
+  "cidade": "Mossoró",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-natal-sport-club": {
+  "clube": "Natal Sport Club",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-paissandu": {
+  "clube": "Paissandu",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-racing": {
+  "clube": "Racing-RN",
+  "uf": "RN",
+  "cidade": null,
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-riachuelo": {
+  "clube": "Riachuelo-RN",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-santa-cruz-esporte-e-cultura": {
+  "clube": "Santa Cruz Esporte e Cultura",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-sao-paulo": {
+  "clube": "São Paulo-RN",
+  "uf": "RN",
+  "cidade": "Parnamirim",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-sport-club-natal": {
+  "clube": "Sport Club Natal",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-uniao-de-parnamirim": {
+  "clube": "União de Parnamirim",
+  "uf": "RN",
+  "cidade": "Parnamirim",
+  "competicoes": [
+   "bra-rn-1"
+  ]
+ },
+ "rs-rn1-venus": {
+  "clube": "Vênus-RN",
+  "uf": "RN",
+  "cidade": "Natal",
+  "competicoes": [
+   "bra-rn-1"
   ]
  },
  "rs-rs1-14-de-julho-erechim": {

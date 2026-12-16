@@ -1,0 +1,2444 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1941-0017,CS Força e Luz,Adão,53,,normal,RSSSF
+1941-0017,América-RN,Ferreira,10,,normal,RSSSF
+1941-0017,América-RN,Ferreira,57,,normal,RSSSF
+1941-0017,América-RN,Ferreira,70,,normal,RSSSF
+1941-0017,América-RN,Piriri,37,,normal,RSSSF
+1941-0017,América-RN,Stefson,63,,normal,RSSSF
+1941-0017,América-RN,Portela,85,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Toninho,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Toninho,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Toninho,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Toninho,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Toninho,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Lazito,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Lazito,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Lazito,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Lazito,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Muzico,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Muzico,,,normal,RSSSF
+1945-0001,Santa Cruz Esporte e Cultura,Biá,,,normal,RSSSF
+1945-0001,América-RN,Viana,,,normal,RSSSF
+1945-0002,ABC,Zé Leão,,,normal,RSSSF
+1945-0002,ABC,Zé Leão,,,normal,RSSSF
+1945-0002,ABC,Hermínio,,,normal,RSSSF
+1945-0002,ABC,Reinaldo,,,normal,RSSSF
+1945-0002,Atlético Potiguar,Valtinho,,,normal,RSSSF
+1945-0003,América-RN,Hélio,,,normal,RSSSF
+1945-0003,América-RN,Viana,,,normal,RSSSF
+1945-0003,Alecrim,Perequeté,,,normal,RSSSF
+1945-0003,Alecrim,Perequeté,,,normal,RSSSF
+1945-0003,Alecrim,Vieira,,,normal,RSSSF
+1945-0005,Alecrim,Barabau,,,normal,RSSSF
+1945-0005,Atlético Potiguar,Valtinho,,,normal,RSSSF
+1945-0005,Atlético Potiguar,Valtinho,,,normal,RSSSF
+1945-0005,Atlético Potiguar,Valtinho,,,normal,RSSSF
+1945-0006,ABC,Morais,,,normal,RSSSF
+1945-0006,ABC,Morais,,,normal,RSSSF
+1945-0006,ABC,Zé Leão,,,normal,RSSSF
+1945-0006,ABC,Tico,,,normal,RSSSF
+1945-0006,ABC,Pajeú,,,normal,RSSSF
+1945-0006,América-RN,Ferreira,,,normal,RSSSF
+1945-0008,América-RN,Natanael,,,normal,RSSSF
+1945-0008,América-RN,Natanael,,,normal,RSSSF
+1945-0008,América-RN,Natanael,,,normal,RSSSF
+1945-0008,América-RN,Clóvis,,,normal,RSSSF
+1945-0008,América-RN,Viana,,,normal,RSSSF
+1945-0008,Atlético Potiguar,Edmilson,,,contra,RSSSF
+1945-0008,Atlético Potiguar,Valtinho,,,normal,RSSSF
+1945-0008,Atlético Potiguar,Nelson,,,normal,RSSSF
+1945-0009,ABC,Tico,,,normal,RSSSF
+1945-0009,ABC,Albano,,,normal,RSSSF
+1945-0009,ABC,Zé Leão,,,normal,RSSSF
+1945-0009,ABC,Morais,,,normal,RSSSF
+1945-0009,Alecrim,Veiga,,,normal,RSSSF
+1945-0009,Alecrim,Veiga,,,normal,RSSSF
+1945-0009,Alecrim,Chicanga,,,normal,RSSSF
+1945-0009,Alecrim,Chicanga,,,normal,RSSSF
+1945-0011,ABC,Geraldo,,,normal,RSSSF
+1945-0011,ABC,Geraldo,,,normal,RSSSF
+1945-0011,ABC,Geraldo,,,normal,RSSSF
+1945-0011,ABC,Albano,,,normal,RSSSF
+1945-0011,ABC,Albano,,,normal,RSSSF
+1945-0011,ABC,Tico,,,normal,RSSSF
+1945-0012,Alecrim,Veiga,,,normal,RSSSF
+1945-0012,Alecrim,Manoel,,,normal,RSSSF
+1945-0012,América-RN,Stefenson,,,normal,RSSSF
+1945-0012,América-RN,Stefenson,,,normal,RSSSF
+1945-0012,América-RN,Viana,,,normal,RSSSF
+1945-0015,América-RN,Domício,,,normal,RSSSF
+1945-0015,ABC,Euclides,,,normal,RSSSF
+1945-0015,ABC,Euclides,,,normal,RSSSF
+1945-0015,ABC,Albano,,,normal,RSSSF
+1945-0015,ABC,Tico,,,normal,RSSSF
+1945-0015,ABC,Tico,,,normal,RSSSF
+1945-0015,ABC,Tico,,,normal,RSSSF
+1945-0015,ABC,Tico,,,normal,RSSSF
+1945-0015,ABC,Pajeú,,,normal,RSSSF
+1945-0016,Santa Cruz Esporte e Cultura,Zé Ferreira,,,normal,RSSSF
+1945-0016,Santa Cruz Esporte e Cultura,Zé Ferreira,,,normal,RSSSF
+1945-0016,Santa Cruz Esporte e Cultura,Zeno,,,normal,RSSSF
+1945-0017,Atlético Potiguar,Nelson,,,normal,RSSSF
+1945-0017,América-RN,Domício,,,normal,RSSSF
+1945-0017,América-RN,Domício,,,normal,RSSSF
+1945-0017,América-RN,Viana,,,normal,RSSSF
+1945-0017,América-RN,Viana,,,normal,RSSSF
+1945-0017,América-RN,Natanael,,,normal,RSSSF
+1945-0017,América-RN,Stefenson,,,normal,RSSSF
+1945-0018,ABC,Albano,,,normal,RSSSF
+1945-0018,ABC,Albano,,,normal,RSSSF
+1945-0018,ABC,Geraldo,,,normal,RSSSF
+1955-0001,América-RN,Gilvan,2,,normal,RSSSF
+1955-0001,América-RN,Gilvan,83,,normal,RSSSF
+1955-0001,América-RN,Gilvandro,10,,normal,RSSSF
+1955-0001,América-RN,Gilvandro,82,,normal,RSSSF
+1955-0002,ABC,Mota,,,normal,RSSSF
+1955-0002,ABC,Mota,,,normal,RSSSF
+1955-0002,ABC,Mota,,,normal,RSSSF
+1955-0002,ABC,Paulo Izidro,26,,normal,RSSSF
+1955-0002,ABC,idão,72,,normal,RSSSF
+1955-0002,Alecrim,Chiquinho,,,normal,RSSSF
+1955-0003,Riachuelo-RN,Basinho,,,normal,RSSSF
+1955-0003,Riachuelo-RN,Basinho,,,normal,RSSSF
+1955-0004,Alecrim,Canindé,52,,normal,RSSSF
+1955-0004,Santa Cruz Esporte e Cultura,Vicente,55,,normal,RSSSF
+1955-0004,Santa Cruz Esporte e Cultura,Honorato,70,,normal,RSSSF
+1955-0005,América-RN,Wallace,4,,normal,RSSSF
+1955-0005,América-RN,Gilvan,85,,normal,RSSSF
+1955-0006,Atlético Potiguar,Zesantos,13,,normal,RSSSF
+1955-0006,ABC,Jorginho,4,,penalti,RSSSF
+1955-0007,Riachuelo-RN,Piloto,,,normal,RSSSF
+1955-0007,Santa Cruz Esporte e Cultura,Vicente,23,,normal,RSSSF
+1955-0007,Santa Cruz Esporte e Cultura,Vicente,62,,normal,RSSSF
+1955-0007,Santa Cruz Esporte e Cultura,Vicente,77,,normal,RSSSF
+1955-0007,Santa Cruz Esporte e Cultura,Zeca,67,,contra,RSSSF
+1955-0008,América-RN,Gilvan,,,normal,RSSSF
+1955-0008,América-RN,Saquinho,,,normal,RSSSF
+1955-0008,Atlético Potiguar,Barros,,,normal,RSSSF
+1955-0008,Atlético Potiguar,Wagner,,,normal,RSSSF
+1955-0009,ABC,Gileno,86,,normal,RSSSF
+1955-0009,Riachuelo-RN,Gutemberg,9,,normal,RSSSF
+1955-0010,Santa Cruz Esporte e Cultura,Jonas,7,,normal,RSSSF
+1955-0010,Santa Cruz Esporte e Cultura,Jonas,53,,normal,RSSSF
+1955-0010,Santa Cruz Esporte e Cultura,Severo,,,normal,RSSSF
+1955-0010,Santa Cruz Esporte e Cultura,Honorato,59,,normal,RSSSF
+1955-0010,Santa Cruz Esporte e Cultura,Honorato,67,,normal,RSSSF
+1955-0011,Alecrim,Osi,,,normal,RSSSF
+1955-0011,Alecrim,Osi,,,normal,RSSSF
+1955-0011,Alecrim,Petit,,,normal,RSSSF
+1955-0011,Alecrim,Miltinho,,,normal,RSSSF
+1955-0011,América-RN,Gilvan,,,normal,RSSSF
+1955-0011,América-RN,Gilvan,,,normal,RSSSF
+1955-0012,ABC,Mota,33,,normal,RSSSF
+1955-0012,ABC,Oliveira,57,,normal,RSSSF
+1955-0013,Alecrim,Louro,61,,normal,RSSSF
+1955-0013,Alecrim,Zeca,87,,normal,RSSSF
+1955-0013,Riachuelo-RN,Araruna,39,,normal,RSSSF
+1955-0013,Riachuelo-RN,Chiquinho,79,,normal,RSSSF
+1955-0014,Atlético Potiguar,Barros,2,,normal,RSSSF
+1955-0014,Atlético Potiguar,Totinha,86,,penalti,RSSSF
+1955-0014,Alecrim,Chiquinho,9,,normal,RSSSF
+1955-0014,Alecrim,Chiquinho,71,,normal,RSSSF
+1955-0014,Alecrim,Osi,29,,normal,RSSSF
+1955-0014,Alecrim,Miltinho,55,,normal,RSSSF
+1955-0014,Alecrim,Araken,61,,normal,RSSSF
+1955-0015,América-RN,Calinha,8,,contra,RSSSF
+1955-0015,ABC,Paulo Izidro,76,,normal,RSSSF
+1955-0016,América-RN,Saquinho,4,,normal,RSSSF
+1955-0016,América-RN,Véo,10,,normal,RSSSF
+1955-0016,América-RN,Gilvan,44,,normal,RSSSF
+1955-0016,América-RN,Gilvan,51,,normal,RSSSF
+1955-0017,Alecrim,Jair,42,,normal,RSSSF
+1955-0017,Alecrim,Chiquinho,44,,normal,RSSSF
+1955-0017,ABC,Jorginho,14,,normal,RSSSF
+1955-0017,ABC,Jorginho,58,,normal,RSSSF
+1955-0017,ABC,Macau,52,,normal,RSSSF
+1955-0018,Atlético Potiguar,Marconi,,,normal,RSSSF
+1955-0018,Atlético Potiguar,Marconi,,,normal,RSSSF
+1955-0018,Atlético Potiguar,Valdemir,,,normal,RSSSF
+1955-0018,Riachuelo-RN,Piloto,,,normal,RSSSF
+1955-0018,Riachuelo-RN,Piloto,,,normal,RSSSF
+1955-0018,Riachuelo-RN,Macauzinho,,,normal,RSSSF
+1955-0019,Alecrim,Jair,,,normal,RSSSF
+1955-0019,Alecrim,Chiquinho,,,normal,RSSSF
+1955-0020,Riachuelo-RN,Piloto,29,,penalti,RSSSF
+1955-0020,América-RN,Véo,4,,normal,RSSSF
+1955-0020,América-RN,Saquinho,61,,normal,RSSSF
+1955-0020,América-RN,Saquinho,80,,normal,RSSSF
+1955-0020,América-RN,Gilvandro,82,,normal,RSSSF
+1955-0021,ABC,Tidão,3,,normal,RSSSF
+1955-0021,ABC,Macau,14,,normal,RSSSF
+1955-0021,ABC,Macau,28,,normal,RSSSF
+1955-0021,ABC,Mota,55,,normal,RSSSF
+1955-0021,ABC,Mota,74,,normal,RSSSF
+1955-0021,ABC,Mota,88,,normal,RSSSF
+1955-0021,ABC,Souto,73,,contra,RSSSF
+1955-0021,Atlético Potiguar,Marconi,5,,normal,RSSSF
+1955-0021,Atlético Potiguar,Marconi,72,,normal,RSSSF
+1955-0021,Atlético Potiguar,Totinha,52,,normal,RSSSF
+1955-0022,Santa Cruz Esporte e Cultura,Gileno,29,,penalti,RSSSF
+1955-0023,Atlético Potiguar,Arara,,,normal,RSSSF
+1955-0023,América-RN,Aladim,,,normal,RSSSF
+1955-0023,América-RN,Saquinho,,,normal,RSSSF
+1955-0023,América-RN,Saquinho,,,normal,RSSSF
+1955-0023,América-RN,Gilvandro,,,normal,RSSSF
+1955-0023,América-RN,Gilvandro,,,normal,RSSSF
+1955-0023,América-RN,Gilvandro,,,normal,RSSSF
+1955-0023,América-RN,Gilvandro,,,normal,RSSSF
+1955-0023,América-RN,Gilvandro,,,normal,RSSSF
+1955-0024,Riachuelo-RN,Miguel,14,,normal,RSSSF
+1955-0024,ABC,Oliveira,7,,normal,RSSSF
+1955-0024,ABC,Ney,30,,normal,RSSSF
+1955-0024,ABC,Macau,89,,normal,RSSSF
+1955-0025,Santa Cruz Esporte e Cultura,Gilvan,61,,normal,RSSSF
+1955-0025,Santa Cruz Esporte e Cultura,Honorato,75,,normal,RSSSF
+1955-0026,América-RN,Gilvandro,19,,normal,RSSSF
+1955-0026,América-RN,Gilvandro,42,,normal,RSSSF
+1955-0026,América-RN,Saquinho,73,,normal,RSSSF
+1955-0026,Alecrim,Chiquinho,63,,penalti,RSSSF
+1955-0028,Riachuelo-RN,Piloto,,,normal,RSSSF
+1955-0028,Riachuelo-RN,Piloto,,,normal,RSSSF
+1955-0028,Riachuelo-RN,Piloto,,,normal,RSSSF
+1955-0028,Alecrim,Araken,,,normal,RSSSF
+1955-0028,Alecrim,Miltinho,,,normal,RSSSF
+1955-0029,Alecrim,Artêmio,22,,normal,RSSSF
+1955-0029,Alecrim,Chiquinho,74,,penalti,RSSSF
+1955-0029,Atlético Potiguar,Marconi,4,,penalti,RSSSF
+1955-0031,América-RN,Saquinho,,,normal,RSSSF
+1955-0031,América-RN,Wallace,89,,normal,RSSSF
+1955-0032,ABC,Mota,80,,normal,RSSSF
+1955-0033,Alecrim,Araken,39,,normal,RSSSF
+1955-0033,ABC,Paulo Izidro,54,,normal,RSSSF
+1955-0033,ABC,Tidão,75,,normal,RSSSF
+1955-0034,América-RN,Juarez,50,,normal,RSSSF
+1955-0034,América-RN,Juarez,65,,normal,RSSSF
+1955-0034,América-RN,Saquinho,64,,normal,RSSSF
+1955-0034,América-RN,Gilvandro,83,,normal,RSSSF
+1955-0035,Santa Cruz Esporte e Cultura,Wilton,,,normal,RSSSF
+1955-0035,Alecrim,Miltinho,1,,normal,RSSSF
+1955-0035,Alecrim,Araken,11,,normal,RSSSF
+1955-0035,Alecrim,Araken,43,,normal,RSSSF
+1955-0035,Alecrim,Biró,27,,normal,RSSSF
+1955-0036,ABC,Bira,12,,normal,RSSSF
+1955-0036,ABC,Jorginho,68,,normal,RSSSF
+1955-0036,ABC,Macau,69,,normal,RSSSF
+1955-0036,América-RN,Saquinho,19,,normal,RSSSF
+1955-0036,América-RN,Saquinho,43,,normal,RSSSF
+1955-0036,América-RN,Gilvandro,,,normal,RSSSF
+1955-0037,Alecrim,Jair,12,,normal,RSSSF
+1955-0037,América-RN,Saquinho,20,,normal,RSSSF
+1955-0037,América-RN,Saquinho,67,,normal,RSSSF
+1955-0037,América-RN,Gilvandro,50,,normal,RSSSF
+1955-0037,América-RN,Véo,82,,normal,RSSSF
+1955-0038,ABC,Macau,,,normal,RSSSF
+1955-0038,ABC,Tidão,37,,normal,RSSSF
+1955-0039,ABC,Lula,,,normal,RSSSF
+1955-0039,ABC,Tidão,,,normal,RSSSF
+1955-0039,ABC,Mota,90,,normal,RSSSF
+1955-0040,Santa Cruz Esporte e Cultura,Lima,67,,normal,RSSSF
+1955-0040,América-RN,Juarez,,,normal,RSSSF
+1955-0040,América-RN,Juarez,64,,normal,RSSSF
+1955-0040,América-RN,Juarez,81,,normal,RSSSF
+1955-0040,América-RN,Véo,61,,normal,RSSSF
+1955-0041,América-RN,Saquinho,80,,normal,RSSSF
+1955-0041,ABC,Tidão,35,,normal,RSSSF
+1955-0041,ABC,Mota,69,,normal,RSSSF
+1983-0073,América-RN,Sep,18,,normal,RSSSF
+1991-0001,América-RN,Paloma,,,normal,RSSSF
+1991-0001,América-RN,Dora,,,normal,RSSSF
+1991-0001,América-RN,Baíca,,,normal,RSSSF
+1991-0001,América-RN,Róbson,,,normal,RSSSF
+1991-0001,América-RN,Marquinhos,,,normal,RSSSF
+1991-0002,Potiguar,Cacau,,,normal,RSSSF
+1991-0002,ABC,Toté,,,normal,RSSSF
+1991-0002,ABC,Odilon,,,normal,RSSSF
+1991-0003,Atlético Potiguar,Luiz,,,normal,RSSSF
+1991-0006,Potyguar Seridoense,Osmari,,,normal,RSSSF
+1991-0006,Alecrim,Luizinho,,,normal,RSSSF
+1991-0006,Alecrim,Luizinho,,,normal,RSSSF
+1991-0007,ABC,Odilon,,,normal,RSSSF
+1991-0007,ABC,Quinho,,,normal,RSSSF
+1991-0008,ABC,Leto,,,normal,RSSSF
+1991-0008,ABC,Jaílson/OG,,,normal,RSSSF
+1991-0008,Alecrim,Luizinho,,,normal,RSSSF
+1991-0009,Potiguar,Cacau,,,normal,RSSSF
+1991-0009,Potiguar,?,,,normal,RSSSF
+1991-0009,Atlético Potiguar,Tarzan,,,normal,RSSSF
+1991-0011,Potiguar,Toinho,,,normal,RSSSF
+1991-0012,América-RN,Marquinhos,,,normal,RSSSF
+1991-0012,América-RN,Gito,,,normal,RSSSF
+1991-0012,Atlético Potiguar,?,,,normal,RSSSF
+1991-0013,ABC,Odilon,,,normal,RSSSF
+1991-0013,ABC,Wamberto,,,normal,RSSSF
+1991-0013,ABC,Wanderley,,,normal,RSSSF
+1991-0014,América-RN,Magno,,,normal,RSSSF
+1991-0016,Alecrim,Luizinho,,,normal,RSSSF
+1991-0016,Alecrim,Djalminha,,,normal,RSSSF
+1991-0016,Alecrim,Sérgio,,,normal,RSSSF
+1991-0016,Alecrim,Chico Bala,,,normal,RSSSF
+1991-0017,Atlético Potiguar,?,,,normal,RSSSF
+1991-0017,ABC,Leto,,,normal,RSSSF
+1991-0017,ABC,Odilon,,,normal,RSSSF
+1991-0017,ABC,Odilon,,,normal,RSSSF
+1991-0019,América-RN,Marquinhos,,,normal,RSSSF
+1991-0020,ABC,Odilon,,,normal,RSSSF
+1991-0020,Potiguar,Cacau,,,normal,RSSSF
+1991-0021,América-RN,Róbson,,,normal,RSSSF
+1991-0021,América-RN,Paloma,,,normal,RSSSF
+1991-0022,Potiguar,Cacau,,,normal,RSSSF
+1991-0022,América-RN,D.Dora,,,normal,RSSSF
+1991-0023,ABC,Edson,,,normal,RSSSF
+1991-0024,Potiguar,Florisvaldo,,,normal,RSSSF
+1991-0025,América-RN,Baíca,,,normal,RSSSF
+1991-0025,América-RN,D.Dora,,,normal,RSSSF
+1991-0026,ABC,Edvaldo,,,normal,RSSSF
+1991-0026,ABC,Edvaldo,,,normal,RSSSF
+1991-0026,ABC,Silvinho,,,normal,RSSSF
+1991-0026,ABC,Silvinho,,,normal,RSSSF
+1991-0026,ABC,Wanderlei,,,normal,RSSSF
+1991-0026,ABC,Wanderlei,,,normal,RSSSF
+1991-0026,ABC,Borsato,,,normal,RSSSF
+1991-0026,Atlético Potiguar,Irandi,,,normal,RSSSF
+1991-0027,América-RN,Baíca,,,normal,RSSSF
+1991-0029,Atlético Potiguar,Erivan,,,normal,RSSSF
+1991-0029,Atlético Potiguar,Erivan,,,normal,RSSSF
+1991-0029,Alecrim,Adalberto,,,normal,RSSSF
+1991-0029,Alecrim,Adalberto,,,normal,RSSSF
+1991-0029,Alecrim,Djalminha,,,normal,RSSSF
+1991-0030,ABC,Leto,,,normal,RSSSF
+1991-0032,América-RN,Baíca,,,normal,RSSSF
+1991-0032,América-RN,Marquinhos,,,normal,RSSSF
+1991-0032,América-RN,Erivandro,,,normal,RSSSF
+1991-0032,América-RN,Jair/OG,,,normal,RSSSF
+1991-0035,América-RN,Baíca,,,normal,RSSSF
+1991-0036,Alecrim,Adalberto,,,normal,RSSSF
+1991-0036,Alecrim,Djalminha,,,normal,RSSSF
+1991-0036,Potyguar Seridoense,?,,,normal,RSSSF
+1991-0036,Potyguar Seridoense,?,,,normal,RSSSF
+1991-0037,Alecrim,Sérgio Cabral,,,normal,RSSSF
+1991-0037,Alecrim,sandoval,,,normal,RSSSF
+1991-0038,Potyguar Seridoense,Rítalo,,,normal,RSSSF
+1991-0038,ABC,Valdo,,,normal,RSSSF
+1991-0038,ABC,Silvinho,,,normal,RSSSF
+1991-0039,América-RN,Mota,,,normal,RSSSF
+1991-0039,América-RN,Baíca,,,normal,RSSSF
+1991-0039,América-RN,Gito,,,normal,RSSSF
+1991-0039,América-RN,Erijânio,,,normal,RSSSF
+1991-0039,América-RN,Magno,,,normal,RSSSF
+1991-0041,ABC,Edson,,,normal,RSSSF
+1991-0042,América-RN,Marquinhos,,,normal,RSSSF
+1991-0043,ABC,Edvaldo,,,normal,RSSSF
+1991-0043,ABC,Edvaldo,,,normal,RSSSF
+1991-0043,ABC,Quinho,,,normal,RSSSF
+1991-0044,Potiguar,A.Patrício,,,normal,RSSSF
+1991-0044,Potiguar,Cacau,,,normal,RSSSF
+1991-0044,América-RN,Paloma,,,normal,RSSSF
+1991-0045,América-RN,Magno,,,normal,RSSSF
+1991-0046,Atlético Potiguar,Erivan,,,normal,RSSSF
+1991-0046,Potyguar Seridoense,Rítalo,,,normal,RSSSF
+1991-0047,ABC,Cal,,,normal,RSSSF
+1991-0048,Alecrim,Clóvis,,,normal,RSSSF
+1991-0049,Potyguar Seridoense,Osmari,,,normal,RSSSF
+1991-0049,Potyguar Seridoense,Osmari,,,normal,RSSSF
+1991-0049,Potyguar Seridoense,Rítalo,,,normal,RSSSF
+1991-0049,Potiguar,Vaval,,,normal,RSSSF
+1991-0050,ABC,Toté,,,normal,RSSSF
+1991-0052,América-RN,Marquinhos,,,normal,RSSSF
+1991-0052,América-RN,Lico,,,normal,RSSSF
+1991-0052,América-RN,Baíca,,,normal,RSSSF
+1991-0052,América-RN,Paloma,,,normal,RSSSF
+1991-0055,Potiguar,Cacau,,,normal,RSSSF
+1991-0055,Potiguar,Mardônio,,,normal,RSSSF
+1991-0056,Alecrim,Luizinho,,,normal,RSSSF
+1991-0056,América-RN,Baíca,,,normal,RSSSF
+1991-0056,América-RN,Baíca,,,normal,RSSSF
+1991-0056,América-RN,Romildo,,,normal,RSSSF
+1991-0057,Potyguar Seridoense,Luciano,,,normal,RSSSF
+1991-0057,ABC,Edvaldo,,,normal,RSSSF
+1991-0057,ABC,Mazo,,,normal,RSSSF
+1991-0057,ABC,Silvério,,,normal,RSSSF
+1991-0057,ABC,Quinho,,,normal,RSSSF
+1991-0058,Potiguar,Vaval,,,normal,RSSSF
+1991-0058,América-RN,Romildo,,,normal,RSSSF
+1991-0059,ABC,Mazo,,,normal,RSSSF
+1991-0059,ABC,Silvério,,,normal,RSSSF
+1991-0059,América-RN,Lico,,,normal,RSSSF
+1991-0060,Potiguar,Cacau,,,normal,RSSSF
+1991-0061,Alecrim,Joel,,,normal,RSSSF
+1991-0061,Potyguar Seridoense,Rítalo,,,normal,RSSSF
+1991-0062,Alecrim,Sandoval,,,normal,RSSSF
+1991-0062,ABC,Dadinho,,,normal,RSSSF
+1991-0062,ABC,Leto,,,normal,RSSSF
+1991-0062,ABC,Wanderlei,,,normal,RSSSF
+1991-0063,Potyguar Seridoense,Júnior,,,normal,RSSSF
+1991-0063,Potiguar,Cacau,,,normal,RSSSF
+1991-0063,Potiguar,Cacau,,,normal,RSSSF
+1991-0064,ABC,Dadinho,,,normal,RSSSF
+1991-0065,América-RN,Magno,,,normal,RSSSF
+1991-0065,Potiguar,Sabiá,,,normal,RSSSF
+1991-0065,Potiguar,Cacau,,,normal,RSSSF
+1991-0066,ABC,Edson,,,normal,RSSSF
+1991-0067,Potyguar Seridoense,Romari,,,normal,RSSSF
+1991-0067,América-RN,Magno,,,normal,RSSSF
+1991-0068,América-RN,Magno,,,normal,RSSSF
+1991-0068,América-RN,Magno,,,normal,RSSSF
+1991-0068,América-RN,Gito,,,normal,RSSSF
+1991-0068,Alecrim,?,,,normal,RSSSF
+1991-0070,ABC,Dadinho,,,normal,RSSSF
+1991-0071,América-RN,Baíca,,,normal,RSSSF
+1991-0072,América-RN,Magno,,,normal,RSSSF
+1993-0091,ABC,Café,,,normal,RSSSF
+1993-0091,América-RN,Bebeto,,,normal,RSSSF
+1993-0092,América-RN,Bebeto,,,normal,RSSSF
+1993-0092,América-RN,Paloma,,,normal,RSSSF
+1994-0001,Potiguar,Silva,,,normal,RSSSF
+1994-0001,América-RN,Baíca,,,normal,RSSSF
+1994-0002,Caicó,Roni,,,normal,RSSSF
+1994-0002,Coríntians-RN,Toinho,,,normal,RSSSF
+1994-0002,Coríntians-RN,Jaélson,,,normal,RSSSF
+1994-0002,Coríntians-RN,Nêgo,,,normal,RSSSF
+1994-0004,Currais Novos,Osmar,,,normal,RSSSF
+1994-0004,Currais Novos,Joãozinho,,,normal,RSSSF
+1994-0004,Vênus-RN,Aguinaldo,,,normal,RSSSF
+1994-0004,Vênus-RN,Carlinhos,,,normal,RSSSF
+1994-0005,ABC,Valdo,,,normal,RSSSF
+1994-0005,ABC,Renílson,,,normal,RSSSF
+1994-0005,Caicó,Márcio,,,normal,RSSSF
+1994-0005,Caicó,Chico Bala,,,normal,RSSSF
+1994-0007,Alecrim,Rocha,,,normal,RSSSF
+1994-0007,Alecrim,China/GK pen,,,normal,RSSSF
+1994-0008,ABC,Renílson,,,normal,RSSSF
+1994-0008,ABC,Renílson,,,normal,RSSSF
+1994-0008,ABC,Bidinha,,,normal,RSSSF
+1994-0008,ABC,Bidinha,,,normal,RSSSF
+1994-0008,ABC,Valdo,,,normal,RSSSF
+1994-0008,Areia Branca,Ceni,,,normal,RSSSF
+1994-0009,Coríntians-RN,Erivan,,,normal,RSSSF
+1994-0010,Potiguar,Henrique,,,normal,RSSSF
+1994-0010,Potiguar,Gato,,,normal,RSSSF
+1994-0010,Potiguar,Zacome,,,normal,RSSSF
+1994-0012,América-RN,Gito,,,normal,RSSSF
+1994-0012,América-RN,Gito,,,normal,RSSSF
+1994-0012,América-RN,Baíca,,,normal,RSSSF
+1994-0012,América-RN,Boiadeiro,,,normal,RSSSF
+1994-0012,América-RN,Boiadeiro,,,normal,RSSSF
+1994-0012,América-RN,Bebeto,,,normal,RSSSF
+1994-0012,América-RN,Bebeto,,,normal,RSSSF
+1994-0012,Vênus-RN,Naldo,,,normal,RSSSF
+1994-0012,Vênus-RN,Agnaldo,,,normal,RSSSF
+1994-0012,Vênus-RN,?,,,normal,RSSSF
+1994-0013,ABC,Odilon,,,normal,RSSSF
+1994-0015,Alecrim,Rocha,,,normal,RSSSF
+1994-0016,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0016,ABC,Odilon,,,normal,RSSSF
+1994-0016,ABC,Odilon,,,normal,RSSSF
+1994-0016,ABC,Nito,,,normal,RSSSF
+1994-0019,Alecrim,Rocha,,,normal,RSSSF
+1994-0021,América-RN,Gilmar,,,normal,RSSSF
+1994-0021,América-RN,Betinho,,,normal,RSSSF
+1994-0022,Vênus-RN,Daniel,,,normal,RSSSF
+1994-0022,Areia Branca,Nonato,,,normal,RSSSF
+1994-0022,Areia Branca,Nonato,,,normal,RSSSF
+1994-0022,Areia Branca,Zé Aírton,,,normal,RSSSF
+1994-0023,Desportiva Vale do Açu,Roberto,,,normal,RSSSF
+1994-0026,Potiguar,Toinho,,,normal,RSSSF
+1994-0027,Alecrim,Rocha,,,normal,RSSSF
+1994-0027,Alecrim,Wildemar,,,normal,RSSSF
+1994-0027,Alecrim,Tostão,,,normal,RSSSF
+1994-0027,Alecrim,Zé Aírton/OG,,,normal,RSSSF
+1994-0028,América-RN,Matias,,,normal,RSSSF
+1994-0029,Caicó,Betinho Cruz,,,normal,RSSSF
+1994-0029,Caicó,Hélio,,,normal,RSSSF
+1994-0029,ABC,Bidinha,,,normal,RSSSF
+1994-0029,ABC,Bidinha,,,normal,RSSSF
+1994-0029,ABC,Bidinha,,,normal,RSSSF
+1994-0029,ABC,Valdo,,,normal,RSSSF
+1994-0029,ABC,Silvério,,,normal,RSSSF
+1994-0030,Potiguar,Toinho,,,normal,RSSSF
+1994-0030,Currais Novos,Josivaldo,,,normal,RSSSF
+1994-0031,Desportiva Vale do Açu,Jorge,,,normal,RSSSF
+1994-0031,Alecrim,Amauri,,,normal,RSSSF
+1994-0032,Vênus-RN,Wilde,,,normal,RSSSF
+1994-0033,América-RN,Gilmar,,,normal,RSSSF
+1994-0034,Vênus-RN,Chico Bala,,,normal,RSSSF
+1994-0034,Caicó,Naldo,,,normal,RSSSF
+1994-0035,ABC,Bitinha,,,normal,RSSSF
+1994-0035,ABC,Bitinha,,,normal,RSSSF
+1994-0035,ABC,Bitinha,,,normal,RSSSF
+1994-0035,ABC,Renílson,,,normal,RSSSF
+1994-0035,ABC,Renílson,,,normal,RSSSF
+1994-0035,ABC,Renílson,,,normal,RSSSF
+1994-0035,ABC,Valdo,,,normal,RSSSF
+1994-0035,ABC,Odilon,,,normal,RSSSF
+1994-0035,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0036,Potiguar,Henrique,,,normal,RSSSF
+1994-0036,Potiguar,T.Bacurau,,,normal,RSSSF
+1994-0036,Areia Branca,Binha,,,normal,RSSSF
+1994-0036,Areia Branca,Marquinhos,,,normal,RSSSF
+1994-0037,Coríntians-RN,André,,,normal,RSSSF
+1994-0037,Currais Novos,Robson,,,normal,RSSSF
+1994-0038,ABC,Renílson,,,normal,RSSSF
+1994-0038,Currais Novos,Róbson,,,normal,RSSSF
+1994-0042,Caicó,Joãozinho,,,normal,RSSSF
+1994-0042,Coríntians-RN,Fábio/OG,,,normal,RSSSF
+1994-0043,Areia Branca,Binha,,,normal,RSSSF
+1994-0043,ABC,Valdo,,,normal,RSSSF
+1994-0043,ABC,Renílson,,,normal,RSSSF
+1994-0043,ABC,Odilon,,,normal,RSSSF
+1994-0044,Desportiva Vale do Açu,Marconde,,,normal,RSSSF
+1994-0044,Desportiva Vale do Açu,Marconde,,,normal,RSSSF
+1994-0044,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0044,Potiguar,Toinho,,,normal,RSSSF
+1994-0044,Potiguar,Henrique,,,normal,RSSSF
+1994-0045,Vênus-RN,Rômulo,,,normal,RSSSF
+1994-0045,Vênus-RN,Carlinhos,,,normal,RSSSF
+1994-0045,Desportiva Vale do Açu,Osmar,,,normal,RSSSF
+1994-0045,Desportiva Vale do Açu,Josinaldo,,,normal,RSSSF
+1994-0048,Coríntians-RN,André Luis,,,normal,RSSSF
+1994-0048,Coríntians-RN,Cabeludo,,,normal,RSSSF
+1994-0049,Currais Novos,Robson,,,normal,RSSSF
+1994-0049,Currais Novos,Paulinho,,,normal,RSSSF
+1994-0049,Currais Novos,Daniel,,,normal,RSSSF
+1994-0049,Currais Novos,Júnior Né,,,normal,RSSSF
+1994-0049,Alecrim,André,,,normal,RSSSF
+1994-0049,Alecrim,André,,,normal,RSSSF
+1994-0050,ABC,Oliveira,,,normal,RSSSF
+1994-0050,ABC,Denílson,,,normal,RSSSF
+1994-0051,América-RN,Gito,,,normal,RSSSF
+1994-0051,América-RN,Joélson,,,normal,RSSSF
+1994-0051,América-RN,Mingo,,,normal,RSSSF
+1994-0051,ABC,Odilon,,,normal,RSSSF
+1994-0051,ABC,Oliveira,,,normal,RSSSF
+1994-0052,ABC,Silvério,,,normal,RSSSF
+1994-0052,ABC,Denílson,,,normal,RSSSF
+1994-0052,América-RN,William,,,normal,RSSSF
+1994-0053,Currais Novos,Júnior Né,,,normal,RSSSF
+1994-0053,Currais Novos,Robson,,,normal,RSSSF
+1994-0053,Caicó,Sainclair,,,normal,RSSSF
+1994-0053,Caicó,Sainclair,,,normal,RSSSF
+1994-0053,Caicó,Betinho Curuzu,,,normal,RSSSF
+1994-0055,Potiguar,Henrique,,,normal,RSSSF
+1994-0055,ABC,Odilon,,,normal,RSSSF
+1994-0056,Desportiva Vale do Açu,Netinho,,,normal,RSSSF
+1994-0056,América-RN,Ragne,,,normal,RSSSF
+1994-0058,ABC,Oliveira,,,normal,RSSSF
+1994-0058,ABC,Oliveira,,,normal,RSSSF
+1994-0058,ABC,Oliveira,,,normal,RSSSF
+1994-0058,ABC,Odilon,,,normal,RSSSF
+1994-0058,ABC,Odilon,,,normal,RSSSF
+1994-0059,Coríntians-RN,Anderson,,,normal,RSSSF
+1994-0059,Alecrim,Roni,,,normal,RSSSF
+1994-0060,América-RN,Alcino,,,normal,RSSSF
+1994-0060,América-RN,Alcino,,,normal,RSSSF
+1994-0060,América-RN,Baíca,,,normal,RSSSF
+1994-0060,América-RN,Baíca,,,normal,RSSSF
+1994-0060,Desportiva Vale do Açu,Netinho,,,normal,RSSSF
+1994-0061,Coríntians-RN,Maradona,,,normal,RSSSF
+1994-0061,Coríntians-RN,Anderson,,,normal,RSSSF
+1994-0061,ABC,Odilon,,,normal,RSSSF
+1994-0061,ABC,Romildo,,,normal,RSSSF
+1994-0062,Caicó,Chico Bala,,,normal,RSSSF
+1994-0062,América-RN,Lico,,,normal,RSSSF
+1994-0062,América-RN,Gito,,,normal,RSSSF
+1994-0063,ABC,Silvério,,,normal,RSSSF
+1994-0063,ABC,Silvério,,,normal,RSSSF
+1994-0063,ABC,Marinaldo,,,normal,RSSSF
+1994-0063,ABC,Valdo,,,normal,RSSSF
+1994-0064,América-RN,Matias,,,normal,RSSSF
+1994-0064,América-RN,Matias,,,normal,RSSSF
+1994-0064,América-RN,Baíca,,,normal,RSSSF
+1994-0064,Caicó,Ivo,,,normal,RSSSF
+1994-0065,ABC,Renílson,,,normal,RSSSF
+1994-0065,ABC,Renílson,,,normal,RSSSF
+1994-0065,ABC,Renílson,,,normal,RSSSF
+1994-0065,ABC,Oliveira,,,normal,RSSSF
+1994-0065,América-RN,Lico,,,normal,RSSSF
+1994-0065,América-RN,Lico,,,normal,RSSSF
+1994-0065,América-RN,Baíca,,,normal,RSSSF
+1994-0065,América-RN,Erivonaldo,,,normal,RSSSF
+1994-0066,América-RN,William,,,normal,RSSSF
+1994-0066,ABC,Renílson,,,normal,RSSSF
+1994-0068,Currais Novos,Daniel,,,normal,RSSSF
+1994-0068,Alecrim,Júnior,,,normal,RSSSF
+1994-0072,ABC,Quirino,,,normal,RSSSF
+1994-0072,ABC,Silvério,,,normal,RSSSF
+1994-0073,América-RN,Josué,,,normal,RSSSF
+1994-0074,Areia Branca,Marquinhos,,,normal,RSSSF
+1994-0074,Areia Branca,Lizandro,,,normal,RSSSF
+1994-0074,Areia Branca,Renato,,,normal,RSSSF
+1994-0074,Areia Branca,Nezinho,,,normal,RSSSF
+1994-0074,Coríntians-RN,Toinho,,,normal,RSSSF
+1994-0076,Potiguar,Bacurau,,,normal,RSSSF
+1994-0076,Potiguar,Neto,,,normal,RSSSF
+1994-0076,Potiguar,Gato,,,normal,RSSSF
+1994-0076,Desportiva Vale do Açu,Erandi,,,normal,RSSSF
+1994-0077,Alecrim,Josimar,,,normal,RSSSF
+1994-0077,Alecrim,Erivandro,,,normal,RSSSF
+1994-0079,ABC,Silvério,,,normal,RSSSF
+1994-0079,ABC,Silvério,,,normal,RSSSF
+1994-0079,ABC,Barata,,,normal,RSSSF
+1994-0079,ABC,Oliveira,,,normal,RSSSF
+1994-0081,Coríntians-RN,Toinho,,,normal,RSSSF
+1994-0081,ABC,Emerson,,,normal,RSSSF
+1994-0081,ABC,Barata,,,normal,RSSSF
+1994-0082,Potiguar,Bacurau,,,normal,RSSSF
+1994-0082,Potiguar,Geraldo,,,normal,RSSSF
+1994-0083,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0083,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0087,Potiguar,Bacurau,,,normal,RSSSF
+1994-0089,Vênus-RN,Adalberto,,,normal,RSSSF
+1994-0089,Vênus-RN,Adalberto,,,normal,RSSSF
+1994-0089,Currais Novos,Daniel,,,normal,RSSSF
+1994-0089,Currais Novos,?,,,normal,RSSSF
+1994-0090,América-RN,Matias,,,normal,RSSSF
+1994-0091,Alecrim,André Marrom,,,normal,RSSSF
+1994-0091,Alecrim,Marquinhos,,,normal,RSSSF
+1994-0093,América-RN,Carioca,,,normal,RSSSF
+1994-0094,ABC,Renílson,,,normal,RSSSF
+1994-0094,ABC,Renílson,,,normal,RSSSF
+1994-0094,ABC,Wininton,,,normal,RSSSF
+1994-0097,América-RN,Lico,,,normal,RSSSF
+1994-0097,América-RN,Gito,,,normal,RSSSF
+1994-0097,América-RN,Alcino,,,normal,RSSSF
+1994-0097,América-RN,Matias,,,normal,RSSSF
+1994-0099,Alecrim,China,,,normal,RSSSF
+1994-0099,Alecrim,Everton,,,normal,RSSSF
+1994-0099,Currais Novos,Assis,,,normal,RSSSF
+1994-0099,Currais Novos,Daniel,,,normal,RSSSF
+1994-0099,Currais Novos,Junior Né,,,normal,RSSSF
+1994-0100,América-RN,Bebeto,,,normal,RSSSF
+1994-0100,América-RN,Alcino,,,normal,RSSSF
+1994-0101,Potiguar,Toinho,,,normal,RSSSF
+1994-0101,Potiguar,?,,,normal,RSSSF
+1994-0101,ABC,Renílson,,,normal,RSSSF
+1994-0101,ABC,Marinaldo,,,normal,RSSSF
+1994-0104,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0104,Desportiva Vale do Açu,Jorge,,,normal,RSSSF
+1994-0104,Desportiva Vale do Açu,?,,,normal,RSSSF
+1994-0104,Vênus-RN,Adalberto,,,normal,RSSSF
+1994-0105,América-RN,Bebeto,,,normal,RSSSF
+1994-0105,América-RN,Bebeto,,,normal,RSSSF
+1994-0105,América-RN,Bebeto,,,normal,RSSSF
+1994-0105,América-RN,Alcino,,,normal,RSSSF
+1994-0105,América-RN,Marquinhos og,,,normal,RSSSF
+1994-0107,Areia Branca,Netinho,,,normal,RSSSF
+1994-0108,ABC,Zezito,,,normal,RSSSF
+1994-0112,Vênus-RN,Roberto,,,normal,RSSSF
+1994-0113,América-RN,Ragne,,,normal,RSSSF
+1994-0113,América-RN,Baíca,,,normal,RSSSF
+1994-0114,Caicó,Joãozinho,,,normal,RSSSF
+1994-0117,ABC,Joãozinho,,,normal,RSSSF
+1994-0117,América-RN,Alcino,,,normal,RSSSF
+1994-0118,América-RN,Gito,,,normal,RSSSF
+1994-0118,América-RN,Romildo/OG,,,normal,RSSSF
+1994-0118,ABC,Renílson,,,normal,RSSSF
+1994-0123,ABC,Wininton,,,normal,RSSSF
+1994-0123,ABC,Gilmar,,,normal,RSSSF
+1994-0123,Desportiva Vale do Açu,Marconi,,,normal,RSSSF
+1994-0123,Desportiva Vale do Açu,Zé Ivaldo,,,normal,RSSSF
+1994-0127,América-RN,Alcino,,,normal,RSSSF
+1994-0127,América-RN,Alcino,,,normal,RSSSF
+1994-0127,Potiguar,Toinho,,,normal,RSSSF
+1994-0128,Potiguar,Henrique,,,normal,RSSSF
+1994-0128,América-RN,Bebeto,,,normal,RSSSF
+1994-0128,América-RN,Erivandro,,,normal,RSSSF
+1994-0128,América-RN,Lico,,,normal,RSSSF
+1994-0129,Caicó,Joãozinho,,,normal,RSSSF
+1994-0129,Caicó,Joãozinho,,,normal,RSSSF
+1994-0130,ABC,Renílson,,,normal,RSSSF
+1994-0130,ABC,Renílson,,,normal,RSSSF
+1994-0130,ABC,Barata,,,normal,RSSSF
+1994-0131,América-RN,Gito,,,normal,RSSSF
+1994-0131,América-RN,Alcino,,,normal,RSSSF
+1994-0131,América-RN,Baíca,,,normal,RSSSF
+1994-0131,ABC,Renílson,,,normal,RSSSF
+1994-0132,ABC,Odilon,,,normal,RSSSF
+1994-0132,ABC,Jaílson,,,normal,RSSSF
+1994-0132,ABC,Barata,,,normal,RSSSF
+1994-0133,América-RN,Bebeto,,,normal,RSSSF
+1994-0133,ABC,Odilon,,,normal,RSSSF
+1994-0134,ABC,Renílson,,,normal,RSSSF
+1994-0134,ABC,Oliveira,,,normal,RSSSF
+1994-0134,ABC,Barata,,,normal,RSSSF
+1994-0134,América-RN,Baíca,,,normal,RSSSF
+1994-0135,ABC,Renílson,,,normal,RSSSF
+1994-0135,América-RN,Gito,,,normal,RSSSF
+1994-0135,América-RN,Lico,,,normal,RSSSF
+1994-0136,América-RN,Carioca,,,normal,RSSSF
+1994-0136,América-RN,Alcino,,,normal,RSSSF
+1994-0136,América-RN,Tie,,,normal,RSSSF
+1994-0137,ABC,Joãozinho,,,normal,RSSSF
+2004-0002,ABC,Adilson,20,,normal,RSSSF
+2004-0002,ABC,Adilson,39,,normal,RSSSF
+2004-0002,ABC,Leandro,24,,normal,RSSSF
+2004-0002,ABC,Leonardo,61,,normal,RSSSF
+2004-0002,ABC,Raimundo,70,,normal,RSSSF
+2004-0002,Potiguar de Parnamirim,Júlio César,7,,normal,RSSSF
+2004-0002,Potiguar de Parnamirim,Josivan,44,,normal,RSSSF
+2004-0003,Potyguar Seridoense,Rildenes,4,,normal,RSSSF
+2004-0003,América-RN,Fabinho,44,,normal,RSSSF
+2004-0003,América-RN,Helinho,90,1,normal,RSSSF
+2004-0004,Potiguar de Parnamirim,Eduardo,2,,normal,RSSSF
+2004-0004,Potiguar de Parnamirim,Eduardo,86,,normal,RSSSF
+2004-0004,Potiguar de Parnamirim,Josenildo,13,,normal,RSSSF
+2004-0004,Alecrim,Robson,14,,normal,RSSSF
+2004-0004,Alecrim,Robson,41,,normal,RSSSF
+2004-0004,Alecrim,Alessandro,67,,normal,RSSSF
+2004-0006,América-RN,Fabinho,,,normal,RSSSF
+2004-0006,América-RN,Luiz Fabiano,,,normal,RSSSF
+2004-0006,América-RN,Helinho,,,normal,RSSSF
+2004-0007,Potyguar Seridoense,Alex Sandro,,,normal,RSSSF
+2004-0008,América-RN,Luiz Fabiano,,,normal,RSSSF
+2004-0008,América-RN,Luiz Fabiano,,,normal,RSSSF
+2004-0008,América-RN,Alex,,,normal,RSSSF
+2004-0008,Alecrim,Erinaldo,,,normal,RSSSF
+2004-0009,Potiguar de Parnamirim,Nildo,,,normal,RSSSF
+2004-0009,Potengi,Wasghinton,,,normal,RSSSF
+2004-0009,Potengi,Wasghinton,,,normal,RSSSF
+2004-0009,Potengi,Wasghinton,,,normal,RSSSF
+2004-0010,ABC,Leonardo,,,normal,RSSSF
+2004-0010,São Gonçalo-RN,Marlos,,,normal,RSSSF
+2004-0011,Alecrim,Joelson,,,normal,RSSSF
+2004-0011,Alecrim,Wagner,,,normal,RSSSF
+2004-0011,Potyguar Seridoense,Didi,,,normal,RSSSF
+2004-0012,Potiguar de Parnamirim,Batista,,,normal,RSSSF
+2004-0012,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
+2004-0012,América-RN,Fabinho Pontes,,,normal,RSSSF
+2004-0013,Potengi,Wasghinton,,,normal,RSSSF
+2004-0013,São Gonçalo-RN,Pantera,,,normal,RSSSF
+2004-0013,São Gonçalo-RN,Marlos,,,normal,RSSSF
+2004-0014,São Gonçalo-RN,Fernando Pilar,,,normal,RSSSF
+2004-0014,América-RN,Barata,,,normal,RSSSF
+2004-0015,Alecrim,Naldinho,,,normal,RSSSF
+2004-0015,Alecrim,Silverio,,,normal,RSSSF
+2004-0015,Potengi,Júnior,,,normal,RSSSF
+2004-0015,Potengi,Lula,,,normal,RSSSF
+2004-0016,ABC,Reinaldo Aleluia,,,normal,RSSSF
+2004-0016,ABC,Reinaldo Aleluia,,,normal,RSSSF
+2004-0016,ABC,Finazzi,,,normal,RSSSF
+2004-0017,Potengi,Hendrich,13,,normal,RSSSF
+2004-0017,ABC,Márcio,9,,normal,RSSSF
+2004-0017,ABC,Leonardo,39,,normal,RSSSF
+2004-0017,ABC,Edson Júnior,52,,normal,RSSSF
+2004-0018,Potyguar Seridoense,Claudinho,30,,normal,RSSSF
+2004-0019,América-RN,Fabinho,,,normal,RSSSF
+2004-0019,América-RN,Fabinho,,,normal,RSSSF
+2004-0019,América-RN,Silvio,,,normal,RSSSF
+2004-0020,ABC,Márcio Carioca,,,normal,RSSSF
+2004-0020,Alecrim,Naldinho,,,normal,RSSSF
+2004-0021,Potyguar Seridoense,Ângelo,,,normal,RSSSF
+2004-0021,Potyguar Seridoense,Quinho,,,normal,RSSSF
+2004-0021,Potiguar de Parnamirim,Batista,,,normal,RSSSF
+2004-0023,Potiguar de Parnamirim,Rinaldo,,,normal,RSSSF
+2004-0023,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
+2004-0023,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
+2004-0023,Potiguar de Parnamirim,Josivan,,,normal,RSSSF
+2004-0023,ABC,Adilson,,,normal,RSSSF
+2004-0023,ABC,Finazzi,,,normal,RSSSF
+2004-0023,ABC,Reinaldo Aleluia,,,normal,RSSSF
+2004-0023,ABC,Reinaldo Aleluia,,,normal,RSSSF
+2004-0024,América-RN,Adriano,,,normal,RSSSF
+2004-0025,ABC,Leonardo,,,normal,RSSSF
+2004-0025,ABC,Leonardo,,,normal,RSSSF
+2004-0025,ABC,Marciano,,,normal,RSSSF
+2004-0026,Alecrim,Chapinha,,,normal,RSSSF
+2004-0026,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
+2004-0026,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
+2004-0027,ABC,Fabiano,,,normal,RSSSF
+2004-0027,ABC,Reinaldo Aleluia,,,normal,RSSSF
+2004-0028,Potengi,Washington,,,normal,RSSSF
+2004-0028,Potyguar Seridoense,Didi,,,normal,RSSSF
+2004-0028,Potyguar Seridoense,Didi,,,normal,RSSSF
+2004-0029,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
+2004-0029,São Gonçalo-RN,Fabiano,,,normal,RSSSF
+2004-0029,São Gonçalo-RN,Rodrigão,,,normal,RSSSF
+2004-0030,América-RN,Everton,,,normal,RSSSF
+2004-0030,América-RN,Helinho,,,normal,RSSSF
+2004-0030,América-RN,Fabinho,,,normal,RSSSF
+2004-0031,Potengi,Hendrix,,,normal,RSSSF
+2004-0031,Potiguar de Parnamirim,Nildo,,,normal,RSSSF
+2004-0031,Potiguar de Parnamirim,Nildo,,,normal,RSSSF
+2004-0031,Potiguar de Parnamirim,Josivan,,,normal,RSSSF
+2004-0032,ABC,Allison,,,normal,RSSSF
+2004-0032,ABC,Reinaldo Aleluia,,,normal,RSSSF
+2004-0032,São Gonçalo-RN,Madureira,,,normal,RSSSF
+2004-0032,São Gonçalo-RN,Madureira,,,normal,RSSSF
+2004-0033,Potengi,Washington,,,normal,RSSSF
+2004-0033,São Gonçalo-RN,Geraldo,,,normal,RSSSF
+2004-0033,São Gonçalo-RN,Rodrigão,,,normal,RSSSF
+2004-0034,América-RN,Fabinho,,,normal,RSSSF
+2004-0034,América-RN,Fabinho,,,normal,RSSSF
+2004-0034,América-RN,Fabinho,,,normal,RSSSF
+2004-0034,América-RN,Diego,,,normal,RSSSF
+2004-0034,América-RN,Diego,,,normal,RSSSF
+2004-0034,América-RN,Renatinho,,,normal,RSSSF
+2004-0034,América-RN,Helinho,,,normal,RSSSF
+2004-0034,América-RN,Edinho,,,normal,RSSSF
+2004-0034,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
+2004-0035,Potyguar Seridoense,Didi,,,normal,RSSSF
+2004-0035,Potyguar Seridoense,Angelo,,,normal,RSSSF
+2004-0036,Alecrim,Naldinho,,,normal,RSSSF
+2004-0036,Alecrim,Naldinho,,,normal,RSSSF
+2004-0036,Alecrim,Alexandre,,,normal,RSSSF
+2004-0036,Potengi,Washington,,,normal,RSSSF
+2004-0038,Potyguar Seridoense,Claudinho,,,normal,RSSSF
+2004-0038,Potyguar Seridoense,Marcos Alemão/OG,,,normal,RSSSF
+2004-0039,Potyguar Seridoense,Nino Potiguar,,,normal,RSSSF
+2004-0040,América-RN,Luiz Fabiano,,,normal,RSSSF
+2004-0040,América-RN,Edinho,,,normal,RSSSF
+2004-0041,ABC,Fabiano,,,normal,RSSSF
+2004-0041,ABC,Fabiano,,,normal,RSSSF
+2004-0041,Alecrim,Gustavo,,,normal,RSSSF
+2004-0041,Alecrim,Caquinho,,,normal,RSSSF
+2004-0042,Potyguar Seridoense,Nino Potiguar,,,normal,RSSSF
+2004-0042,Potyguar Seridoense,Nino Potiguar,,,normal,RSSSF
+2004-0042,Potyguar Seridoense,Rildenes,,,normal,RSSSF
+2004-0043,Baraúnas,Carlos Henrique,36,,normal,RSSSF
+2004-0043,Baraúnas,Júlio César,68,,normal,RSSSF
+2004-0043,Baraúnas,Júlio César,75,,normal,RSSSF
+2004-0043,Potiguar,Erli,43,,normal,RSSSF
+2004-0043,Potiguar,Canindezinho,58,,normal,RSSSF
+2004-0043,Potiguar,Gleidson,62,,normal,RSSSF
+2004-0044,Coríntians-RN,Haroldo,72,,normal,RSSSF
+2004-0045,ASSU,Eridan,49,,normal,RSSSF
+2004-0046,Potiguar,Canindezinho,15,,normal,RSSSF
+2004-0046,Potiguar,Marcelo,70,,normal,RSSSF
+2004-0046,Coríntians-RN,Vanderley,4,,normal,RSSSF
+2004-0047,Caicó,Jorlan,,,normal,RSSSF
+2004-0048,Atlético Piranhas,Roberto,80,,normal,RSSSF
+2004-0048,Baraúnas,José Gonçalves,57,,normal,RSSSF
+2004-0050,Baraúnas,Elder,,,normal,RSSSF
+2004-0050,Baraúnas,Elder,,,normal,RSSSF
+2004-0050,Baraúnas,Geilson,,,normal,RSSSF
+2004-0051,ASSU,Baiano,,,normal,RSSSF
+2004-0051,ASSU,Diassis,,,normal,RSSSF
+2004-0051,ASSU,Marcelo,,,normal,RSSSF
+2004-0051,Potiguar,Chiquinho,,,normal,RSSSF
+2004-0051,Potiguar,Canindezinho,,,normal,RSSSF
+2004-0051,Potiguar,Wellington,,,normal,RSSSF
+2004-0052,ASSU,Viola,,,normal,RSSSF
+2004-0053,Caicó,Nino Baiano,,,normal,RSSSF
+2004-0053,Caicó,Mazinho,,,normal,RSSSF
+2004-0053,Baraúnas,João Carlos,,,normal,RSSSF
+2004-0053,Baraúnas,Geilson,,,normal,RSSSF
+2004-0054,Pauferrense,Rodrigues,,,normal,RSSSF
+2004-0054,Pauferrense,Jacobina,,,normal,RSSSF
+2004-0054,Coríntians-RN,Oliveira,,,normal,RSSSF
+2004-0056,Potiguar,Chiquinho,,,normal,RSSSF
+2004-0057,Atlético Piranhas,Paulinho,,,normal,RSSSF
+2004-0057,Pauferrense,Pedro,,,normal,RSSSF
+2004-0058,Potiguar,Canindezinho,,,normal,RSSSF
+2004-0058,Potiguar,Canindezinho,,,normal,RSSSF
+2004-0058,Potiguar,Canindezinho,,,normal,RSSSF
+2004-0058,Potiguar,Marcelo Martinelli,,,normal,RSSSF
+2004-0058,Potiguar,Marcelo Martinelli,,,normal,RSSSF
+2004-0061,Potiguar,Vivi,,,normal,RSSSF
+2004-0061,Potiguar,Marcelo,,,normal,RSSSF
+2004-0061,Atlético Piranhas,Baiano,,,normal,RSSSF
+2004-0061,Atlético Piranhas,Rivelino,,,normal,RSSSF
+2004-0062,Coríntians-RN,Marquinhos,,,normal,RSSSF
+2004-0062,Coríntians-RN,Oliveira,,,normal,RSSSF
+2004-0063,ASSU,Baiano,,,normal,RSSSF
+2004-0063,ASSU,Marcelo,,,normal,RSSSF
+2004-0063,Caicó,Roquelano,,,normal,RSSSF
+2004-0064,Potiguar,Canindezinho,,,normal,RSSSF
+2004-0065,Atlético Piranhas,Manoel,,,normal,RSSSF
+2004-0065,Atlético Piranhas,Baiano,,,normal,RSSSF
+2004-0065,Coríntians-RN,Val Araguai,,,normal,RSSSF
+2004-0065,Coríntians-RN,Val Araguai,,,normal,RSSSF
+2004-0065,Coríntians-RN,Haroldo,,,normal,RSSSF
+2004-0066,ASSU,Marcelo,,,normal,RSSSF
+2004-0066,ASSU,Baiano,,,normal,RSSSF
+2004-0066,ASSU,Baiano,,,normal,RSSSF
+2004-0066,ASSU,Assis,,,normal,RSSSF
+2004-0066,Pauferrense,Jacobina,,,normal,RSSSF
+2004-0067,Coríntians-RN,Marquinhos,,,normal,RSSSF
+2004-0068,Baraúnas,Helder,,,normal,RSSSF
+2004-0068,Baraúnas,Brinquedo,,,normal,RSSSF
+2004-0069,Caicó,Janilson,,,normal,RSSSF
+2004-0069,Caicó,Nino Baiano,,,normal,RSSSF
+2004-0070,Potiguar,Canindezinho,,,normal,RSSSF
+2004-0070,Potiguar,Canindezinho,,,normal,RSSSF
+2004-0070,Potiguar,Vivi,,,normal,RSSSF
+2004-0070,Potiguar,André,,,normal,RSSSF
+2004-0070,Potiguar,Bartô,,,normal,RSSSF
+2004-0072,Pauferrense,Pedro Pereira,5,,normal,RSSSF
+2004-0072,Pauferrense,José Haroldo,69,,normal,RSSSF
+2004-0072,Pauferrense,Ademilton,80,,normal,RSSSF
+2004-0072,Baraúnas,Geilson,87,,normal,RSSSF
+2004-0073,Coríntians-RN,Val Araguaia,,,normal,RSSSF
+2004-0073,Coríntians-RN,Val Araguaia,,,normal,RSSSF
+2004-0073,Coríntians-RN,Val Araguaia,,,normal,RSSSF
+2004-0073,Coríntians-RN,Oliveira,,,normal,RSSSF
+2004-0073,Coríntians-RN,Jorge Efrain,,,normal,RSSSF
+2004-0073,Coríntians-RN,Paulinho Pernambucano,,,normal,RSSSF
+2004-0073,Pauferrense,?,,,normal,RSSSF
+2004-0074,Baraúnas,Edinho,,,normal,RSSSF
+2004-0074,Caicó,Fredson,,,normal,RSSSF
+2004-0074,Caicó,Nino Baiano,,,normal,RSSSF
+2004-0075,Atlético Piranhas,Dudé,,,normal,RSSSF
+2004-0075,ASSU,Baiano,,,normal,RSSSF
+2004-0075,ASSU,Baiano,,,normal,RSSSF
+2004-0075,ASSU,Marcelo,,,normal,RSSSF
+2004-0076,ASSU,Viola,,,normal,RSSSF
+2004-0076,ASSU,Baiano,,,normal,RSSSF
+2004-0076,Coríntians-RN,Carlos Mota,,,normal,RSSSF
+2004-0077,Caicó,Janilson,,,normal,RSSSF
+2004-0077,Caicó,Normando,,,normal,RSSSF
+2004-0077,Potiguar,André,,,normal,RSSSF
+2004-0077,Potiguar,Bartô,,,normal,RSSSF
+2004-0078,Pauferrense,Jacobina,,,normal,RSSSF
+2004-0078,Pauferrense,Jacobina,,,normal,RSSSF
+2004-0078,Pauferrense,Rodrigo,,,normal,RSSSF
+2004-0078,Pauferrense,Haroldo,,,normal,RSSSF
+2004-0078,Atlético Piranhas,Samuel,,,normal,RSSSF
+2004-0078,Atlético Piranhas,Manoel,,,normal,RSSSF
+2004-0078,Atlético Piranhas,Júnior,,,normal,RSSSF
+2004-0079,Caicó,Sidmar,,,normal,RSSSF
+2004-0079,Atlético Piranhas,Manoel,,,normal,RSSSF
+2004-0079,Atlético Piranhas,Val,,,normal,RSSSF
+2004-0080,Potiguar,Vivi,,,normal,RSSSF
+2004-0080,Potiguar,Puma,,,normal,RSSSF
+2004-0080,Potiguar,André,,,normal,RSSSF
+2004-0080,Pauferrense,João Paulo,,,normal,RSSSF
+2004-0081,ASSU,Marcelo,,,normal,RSSSF
+2004-0081,Baraúnas,Josicley,,,normal,RSSSF
+2004-0082,Baraúnas,Josicley,,,normal,RSSSF
+2004-0082,Baraúnas,Geilson,,,normal,RSSSF
+2004-0082,Coríntians-RN,Carlos Mota,,,normal,RSSSF
+2004-0083,Caicó,Israel,,,normal,RSSSF
+2004-0083,Caicó,Janilson,,,normal,RSSSF
+2004-0083,Caicó,Sidmir,,,normal,RSSSF
+2004-0084,Potiguar,Canindezinho,,,normal,RSSSF
+2004-0085,América-RN,Adriano,,,normal,RSSSF
+2004-0086,São Gonçalo-RN,Rodrigão,,,normal,RSSSF
+2004-0086,São Gonçalo-RN,Rodrigão,,,normal,RSSSF
+2004-0086,São Gonçalo-RN,Rodrigão,,,normal,RSSSF
+2004-0086,Potyguar Seridoense,Claudinho,,,normal,RSSSF
+2004-0086,Potyguar Seridoense,Didi,,,normal,RSSSF
+2004-0087,ASSU,André,,,normal,RSSSF
+2004-0087,ASSU,Baiano,,,normal,RSSSF
+2004-0087,ASSU,Dido,,,normal,RSSSF
+2004-0087,Coríntians-RN,Cleyton,,,normal,RSSSF
+2004-0087,Coríntians-RN,Marquinhos,,,normal,RSSSF
+2004-0088,Caicó,Agnaldo,,,normal,RSSSF
+2004-0088,Caicó,Nino Baiano,,,normal,RSSSF
+2004-0088,Potiguar,Bartô,,,normal,RSSSF
+2004-0088,Potiguar,Canindezinho,,,normal,RSSSF
+2004-0090,Potyguar Seridoense,Angelo,23,,normal,RSSSF
+2004-0090,São Gonçalo-RN,Fabiano,13,,normal,RSSSF
+2004-0090,São Gonçalo-RN,Marcos,21,,normal,RSSSF
+2004-0091,Potiguar,José Wilson,47,,normal,RSSSF
+2004-0091,Caicó,Sileny,90,,normal,RSSSF
+2004-0092,Coríntians-RN,Paulo Roberto,18,,normal,RSSSF
+2004-0092,Coríntians-RN,Carlos Mota,29,,normal,RSSSF
+2004-0092,Coríntians-RN,Marivaldo,37,,normal,RSSSF
+2004-0092,Coríntians-RN,Marcos Antônio,48,,normal,RSSSF
+2004-0092,Coríntians-RN,João Teixeira,90,,normal,RSSSF
+2004-0092,ASSU,Adriano,51,,normal,RSSSF
+2004-0092,ASSU,Adeilson,63,,normal,RSSSF
+2004-0095,América-RN,Helinho,,,normal,RSSSF
+2004-0095,América-RN,Helinho,,,normal,RSSSF
+2004-0095,América-RN,Helinho,,,normal,RSSSF
+2004-0095,América-RN,Marcelo Rosa,,,normal,RSSSF
+2004-0095,América-RN,Luiz Fabiano,,,normal,RSSSF
+2004-0096,São Gonçalo-RN,Canindezinho,59,,normal,RSSSF
+2004-0096,Potiguar,Allison; Canindezinho,,,normal,RSSSF
+2005-0001,Potiguar de Parnamirim,Julio César,,,normal,RSSSF
+2005-0001,Potiguar de Parnamirim,Julio César,,,normal,RSSSF
+2005-0001,América-RN,Reinaldo,,,normal,RSSSF
+2005-0001,América-RN,Reinaldo,,,normal,RSSSF
+2005-0001,América-RN,Diego,,,normal,RSSSF
+2005-0001,América-RN,Belkior,,,normal,RSSSF
+2005-0002,Potyguar Seridoense,Baiano,,,normal,RSSSF
+2005-0002,Potyguar Seridoense,Samuel,,,normal,RSSSF
+2005-0002,São Gonçalo-RN,Franklin,,,normal,RSSSF
+2005-0002,São Gonçalo-RN,Franklin,,,normal,RSSSF
+2005-0003,Alecrim,Teobaldo,,,normal,RSSSF
+2005-0003,ABC,Toinzé,,,normal,RSSSF
+2005-0003,ABC,Ney Bala,,,normal,RSSSF
+2005-0003,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0004,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0004,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0004,ABC,Toinzé,,,normal,RSSSF
+2005-0004,Potyguar Seridoense,Osivânio,,,normal,RSSSF
+2005-0006,América-RN,Zezinho,,,normal,RSSSF
+2005-0006,América-RN,Zezinho,,,normal,RSSSF
+2005-0006,Alecrim,Nildo,,,normal,RSSSF
+2005-0007,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0007,ABC,Ivan,,,normal,RSSSF
+2005-0007,São Gonçalo-RN,Gil Bala,,,normal,RSSSF
+2005-0007,São Gonçalo-RN,Gil Bala,,,normal,RSSSF
+2005-0008,Potyguar Seridoense,Samuel,,,normal,RSSSF
+2005-0008,Potyguar Seridoense,Zenon,,,normal,RSSSF
+2005-0008,América-RN,Paulo Magno,,,normal,RSSSF
+2005-0008,América-RN,Zezinho,,,normal,RSSSF
+2005-0009,Potiguar de Parnamirim,Montanha,,,normal,RSSSF
+2005-0009,Potiguar de Parnamirim,Josivan,,,normal,RSSSF
+2005-0009,Alecrim,Gustavo,,,normal,RSSSF
+2005-0011,América-RN,Reinaldo,,,normal,RSSSF
+2005-0011,América-RN,Reinaldo,,,normal,RSSSF
+2005-0011,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0011,ABC,Ivan,,,normal,RSSSF
+2005-0012,Potiguar de Parnamirim,Damião,,,normal,RSSSF
+2005-0012,Potyguar Seridoense,Baiano,,,normal,RSSSF
+2005-0013,São Gonçalo-RN,Max,,,normal,RSSSF
+2005-0013,América-RN,Paulo Magno,,,normal,RSSSF
+2005-0013,América-RN,Isac,,,normal,RSSSF
+2005-0014,ABC,Tiago,,,normal,RSSSF
+2005-0014,ABC,Tiago,,,normal,RSSSF
+2005-0014,ABC,Toinzé,,,normal,RSSSF
+2005-0014,ABC,Toinzé,,,normal,RSSSF
+2005-0014,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0014,ABC,Nego,,,normal,RSSSF
+2005-0015,Potyguar Seridoense,Baiano,,,normal,RSSSF
+2005-0015,Alecrim,Michel,,,normal,RSSSF
+2005-0015,Alecrim,Paulinho,,,normal,RSSSF
+2005-0015,Alecrim,Naldinho,,,normal,RSSSF
+2005-0016,ABC,Bruno Lourenço,,,normal,RSSSF
+2005-0018,América-RN,Reinaldo,,,normal,RSSSF
+2005-0018,América-RN,Reinaldo,,,normal,RSSSF
+2005-0018,América-RN,Arilson,,,normal,RSSSF
+2005-0018,América-RN,Arilson,,,normal,RSSSF
+2005-0018,América-RN,João Marcelo,,,normal,RSSSF
+2005-0018,América-RN,Rogério Baiano,,,normal,RSSSF
+2005-0018,América-RN,Paulo Magno,,,normal,RSSSF
+2005-0020,Alecrim,Silvério,,,normal,RSSSF
+2005-0020,América-RN,Diego,,,normal,RSSSF
+2005-0020,América-RN,Reinaldo,,,normal,RSSSF
+2005-0020,América-RN,Marcelo Passos,,,normal,RSSSF
+2005-0021,América-RN,Rogério Baiano,,,normal,RSSSF
+2005-0023,ABC,Ivan,,,normal,RSSSF
+2005-0023,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0026,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0026,ABC,Barata,,,normal,RSSSF
+2005-0027,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0027,ABC,Fabiano Silva,,,normal,RSSSF
+2005-0027,ABC,Barata,,,normal,RSSSF
+2005-0029,São Gonçalo-RN,Marielson,,,normal,RSSSF
+2005-0030,Potiguar de Parnamirim,Damião,,,normal,RSSSF
+2005-0030,ABC,Barata,,,normal,RSSSF
+2005-0030,ABC,Barata,,,normal,RSSSF
+2005-0030,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0031,Pauferrense,Artur,,,normal,RSSSF
+2005-0031,Pauferrense,Lano,,,normal,RSSSF
+2005-0031,Coríntians-RN,Mazinho,,,normal,RSSSF
+2005-0031,Coríntians-RN,Beto,,,normal,RSSSF
+2005-0032,ASSU,Chiquinho,,,normal,RSSSF
+2005-0032,Baraúnas,Cicero Ramalho,,,normal,RSSSF
+2005-0032,Baraúnas,Cicero Ramalho,,,normal,RSSSF
+2005-0033,Potiguar,Canidezinho,,,normal,RSSSF
+2005-0033,Santa Cruz-RN,Didi,,,normal,RSSSF
+2005-0034,Baraúnas,Cícero Ramalho,,,normal,RSSSF
+2005-0034,Baraúnas,Cícero Ramalho,,,normal,RSSSF
+2005-0034,Baraúnas,Toni,,,normal,RSSSF
+2005-0034,Baraúnas,Álvaro,,,normal,RSSSF
+2005-0034,Baraúnas,Val,,,normal,RSSSF
+2005-0035,Coríntians-RN,Ferrim,,,normal,RSSSF
+2005-0035,Potiguar,Claudio,,,normal,RSSSF
+2005-0035,Potiguar,Canidezinho,,,normal,RSSSF
+2005-0036,Santa Cruz-RN,Fischer,,,normal,RSSSF
+2005-0036,ASSU,Chiquinho,,,normal,RSSSF
+2005-0037,Potiguar,Canidezinho,,,normal,RSSSF
+2005-0037,Potiguar,Canidezinho,,,normal,RSSSF
+2005-0037,Potiguar,André,,,normal,RSSSF
+2005-0037,Potiguar,Edson,,,normal,RSSSF
+2005-0038,Santa Cruz-RN,Rodrigão,,,normal,RSSSF
+2005-0038,Santa Cruz-RN,Didi,,,normal,RSSSF
+2005-0038,Santa Cruz-RN,Eraldo,,,normal,RSSSF
+2005-0039,ASSU,Júnior Olimpio,,,normal,RSSSF
+2005-0039,ASSU,André,,,normal,RSSSF
+2005-0039,Coríntians-RN,Piubinha,,,normal,RSSSF
+2005-0040,Potiguar,Cláudio,,,normal,RSSSF
+2005-0041,Coríntians-RN,Wiliam,,,normal,RSSSF
+2005-0041,Santa Cruz-RN,Fábio,,,normal,RSSSF
+2005-0041,Santa Cruz-RN,Didi,,,normal,RSSSF
+2005-0042,Pauferrense,Hélder,,,normal,RSSSF
+2005-0042,Pauferrense,Otaviano,,,normal,RSSSF
+2005-0042,ASSU,Chiquinho,,,normal,RSSSF
+2005-0043,Santa Cruz-RN,Everton,,,normal,RSSSF
+2005-0043,Santa Cruz-RN,Carlos Mota,,,normal,RSSSF
+2005-0043,Santa Cruz-RN,Fábio,,,normal,RSSSF
+2005-0044,Potiguar,Wasghinton,,,normal,RSSSF
+2005-0044,ASSU,Marcelo,,,normal,RSSSF
+2005-0044,ASSU,Marcelo,,,normal,RSSSF
+2005-0045,Coríntians-RN,Tamboril,,,normal,RSSSF
+2005-0045,Coríntians-RN,Tamboril,,,normal,RSSSF
+2005-0045,Baraúnas,João Batista,,,normal,RSSSF
+2005-0046,Coríntians-RN,Marquinhos,,,normal,RSSSF
+2005-0046,Coríntians-RN,Marquinhos,,,normal,RSSSF
+2005-0046,Coríntians-RN,Marquinhos,,,normal,RSSSF
+2005-0046,Coríntians-RN,Ferrim,,,normal,RSSSF
+2005-0046,Coríntians-RN,Lélio,,,normal,RSSSF
+2005-0046,Pauferrense,Ailton,,,normal,RSSSF
+2005-0047,Santa Cruz-RN,Caquinho,,,normal,RSSSF
+2005-0048,Baraúnas,Cícero Ramalho,,,normal,RSSSF
+2005-0048,ASSU,Marcelo,,,normal,RSSSF
+2005-0048,ASSU,Marcelo,,,normal,RSSSF
+2005-0048,ASSU,Luciano Paraíba,,,normal,RSSSF
+2005-0050,Baraúnas,Edinho,,,normal,RSSSF
+2005-0050,Baraúnas,Da Silva,,,normal,RSSSF
+2005-0050,Baraúnas,Cícero Ramalho,,,normal,RSSSF
+2005-0051,Potiguar,Wasghinton,,,normal,RSSSF
+2005-0051,Coríntians-RN,Luís Eduardo,,,normal,RSSSF
+2005-0051,Coríntians-RN,Ferrim,,,normal,RSSSF
+2005-0053,Pauferrense,Adalberto,,,normal,RSSSF
+2005-0053,Pauferrense,Adalberto,,,normal,RSSSF
+2005-0053,Potiguar,Canidezinho,,,normal,RSSSF
+2005-0053,Potiguar,Canidezinho,,,normal,RSSSF
+2005-0053,Potiguar,Paulinho Andrade,,,normal,RSSSF
+2005-0053,Potiguar,Paulinho Andrade,,,normal,RSSSF
+2005-0053,Potiguar,Márcio Cardoso,,,normal,RSSSF
+2005-0053,Potiguar,Wasghinton,,,normal,RSSSF
+2005-0054,Coríntians-RN,Tamboril,,,normal,RSSSF
+2005-0054,ASSU,Paulinho,,,normal,RSSSF
+2005-0054,ASSU,Chiquinho,,,normal,RSSSF
+2005-0054,ASSU,Luciano Paraíba,,,normal,RSSSF
+2005-0055,Potiguar,Márcio Cardoso,,,normal,RSSSF
+2005-0055,Baraúnas,Cícero Ramalho,,,normal,RSSSF
+2005-0055,Baraúnas,Toni,,,normal,RSSSF
+2005-0055,Baraúnas,Nildo,,,normal,RSSSF
+2005-0056,ASSU,Marcelo,,,normal,RSSSF
+2005-0056,ASSU,Naldo,,,normal,RSSSF
+2005-0056,ASSU,André,,,normal,RSSSF
+2005-0056,ASSU,Leandro,,,normal,RSSSF
+2005-0056,ASSU,Chiquinho,,,normal,RSSSF
+2005-0057,Santa Cruz-RN,Eraldo,,,normal,RSSSF
+2005-0057,Coríntians-RN,Luiz Eduardo,,,normal,RSSSF
+2005-0058,ASSU,Marcelo,,,normal,RSSSF
+2005-0058,ASSU,Marcelo,,,normal,RSSSF
+2005-0059,Santa Cruz-RN,Caquinho,,,normal,RSSSF
+2005-0059,Santa Cruz-RN,Rodrigão,,,normal,RSSSF
+2005-0059,Santa Cruz-RN,Vitor,,,normal,RSSSF
+2005-0060,Baraúnas,Álvaro,,,normal,RSSSF
+2005-0060,Baraúnas,Hermano,,,normal,RSSSF
+2005-0060,Coríntians-RN,Tamboril,,,normal,RSSSF
+2005-0061,ABC,Bruno Lourenço,,,normal,RSSSF
+2005-0062,São Gonçalo-RN,Gil Bala,,,normal,RSSSF
+2005-0062,São Gonçalo-RN,Franklin,,,normal,RSSSF
+2005-0062,América-RN,Reinaldo,,,normal,RSSSF
+2005-0063,Potiguar,Canidezinho,,,normal,RSSSF
+2005-0063,ASSU,Paulinho,,,normal,RSSSF
+2005-0064,Santa Cruz-RN,Ricardo,,,normal,RSSSF
+2005-0065,ABC,Acioly,,,normal,RSSSF
+2005-0065,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0065,ABC,Barata,,,normal,RSSSF
+2005-0065,ABC,Barata,,,normal,RSSSF
+2005-0065,Potiguar de Parnamirim,Josemar,,,normal,RSSSF
+2005-0066,América-RN,Leandro,,,normal,RSSSF
+2005-0066,América-RN,Rogério Baiano,,,normal,RSSSF
+2005-0066,América-RN,Marcelo Passos,,,normal,RSSSF
+2005-0067,ASSU,Marcelo,,,normal,RSSSF
+2005-0067,ASSU,Marcelo,,,normal,RSSSF
+2005-0067,ASSU,Luciano Paraíba,,,normal,RSSSF
+2005-0067,ASSU,Elissandro,,,normal,RSSSF
+2005-0067,Potiguar,Marcelo Martineli,,,normal,RSSSF
+2005-0068,Baraúnas,Da Silva,,,normal,RSSSF
+2005-0069,Santa Cruz-RN,Rodrigão,,,normal,RSSSF
+2005-0070,ASSU,Marcelo,,,normal,RSSSF
+2005-0070,ASSU,Chiquinho,,,normal,RSSSF
+2005-0071,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0071,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0071,ABC,Barata,,,normal,RSSSF
+2005-0071,Santa Cruz-RN,Rodrigão,,,normal,RSSSF
+2005-0072,América-RN,Evertom,,,normal,RSSSF
+2005-0072,América-RN,Zezinho,,,normal,RSSSF
+2005-0072,América-RN,Reinaldo,,,normal,RSSSF
+2005-0073,ABC,Barata,,,normal,RSSSF
+2005-0073,ABC,Barata,,,normal,RSSSF
+2005-0073,ABC,Sérgio Alves,,,normal,RSSSF
+2006-0001,América-RN,Leandro Sena,14,,normal,RSSSF
+2006-0001,América-RN,Claudinho Baiano,75,,normal,RSSSF
+2006-0001,América-RN,Paulinho Marília,84,,normal,RSSSF
+2006-0003,ABC,Barata,,,normal,RSSSF
+2006-0003,Alecrim,Chapinha,,,normal,RSSSF
+2006-0004,Potiguar de Parnamirim,Damião,,,normal,RSSSF
+2006-0004,Baraúnas,Maurício Pantera,,,normal,RSSSF
+2006-0004,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0005,América-RN,Paulinho Marília,,,normal,RSSSF
+2006-0006,ABC,Barata,90,3,penalti,RSSSF
+2006-0006,Macau,Marcelinho,60,,normal,RSSSF
+2006-0007,ASSU,Marcelo,,,normal,RSSSF
+2006-0009,Baraúnas,Luciano Paraíba,18,,normal,RSSSF
+2006-0009,Baraúnas,Maurício Pantera,23,,normal,RSSSF
+2006-0009,Baraúnas,Chiquinho,53,,normal,RSSSF
+2006-0009,Baraúnas,Ely Tadeu,39,,normal,RSSSF
+2006-0009,Baraúnas,Ely Tadeu,76,,normal,RSSSF
+2006-0009,Baraúnas,William,86,,normal,RSSSF
+2006-0009,Coríntians-RN,Valério,4,,normal,RSSSF
+2006-0009,Coríntians-RN,Merica,45,,normal,RSSSF
+2006-0011,Potiguar,Canidezinho,,,normal,RSSSF
+2006-0012,Coríntians-RN,Valério,,,normal,RSSSF
+2006-0012,Coríntians-RN,Tamboriul,,,normal,RSSSF
+2006-0012,São Gonçalo-RN,Diego,,,normal,RSSSF
+2006-0012,São Gonçalo-RN,Coleho,,,normal,RSSSF
+2006-0012,São Gonçalo-RN,Alessandro Bocão,,,normal,RSSSF
+2006-0013,Macau,Baega,,,normal,RSSSF
+2006-0013,Santa Cruz-RN,Júlio César,,,normal,RSSSF
+2006-0015,Alecrim,Rodolfo,,,normal,RSSSF
+2006-0015,América-RN,Paulinho Kobayashi,,,normal,RSSSF
+2006-0015,América-RN,Adílson,,,normal,RSSSF
+2006-0016,Potiguar,Fábio Giuntini,,,normal,RSSSF
+2006-0016,Baraúnas,Eliomar,,,normal,RSSSF
+2006-0016,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0017,Potiguar de Parnamirim,Clayton Maranhense,,,normal,RSSSF
+2006-0017,Potiguar de Parnamirim,Didi,,,normal,RSSSF
+2006-0018,São Gonçalo-RN,Piuba,,,normal,RSSSF
+2006-0019,Potyguar Seridoense,Nino Potiguar,,,normal,RSSSF
+2006-0019,Coríntians-RN,Valério,,,normal,RSSSF
+2006-0019,Coríntians-RN,Valério,,,normal,RSSSF
+2006-0019,Coríntians-RN,Valério,,,normal,RSSSF
+2006-0020,ASSU,Marcelo,,,normal,RSSSF
+2006-0020,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0020,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0020,Baraúnas,Cícero Ramalho,,,normal,RSSSF
+2006-0021,Potiguar,Fábio Giuntini,,,normal,RSSSF
+2006-0024,América-RN,Adílson,,,normal,RSSSF
+2006-0024,América-RN,Xuxa,,,normal,RSSSF
+2006-0026,ASSU,Carlos Mota,,,normal,RSSSF
+2006-0026,ASSU,Paulinho,,,normal,RSSSF
+2006-0026,ASSU,Marcelo,,,normal,RSSSF
+2006-0026,Potiguar,Erivelton,,,normal,RSSSF
+2006-0026,Potiguar,Erivelton,,,normal,RSSSF
+2006-0027,Baraúnas,Maurício Pantera,,,normal,RSSSF
+2006-0027,ABC,Carioca,,,normal,RSSSF
+2006-0029,Potyguar Seridoense,Nino Potiguar,,,normal,RSSSF
+2006-0029,ABC,Barata,,,normal,RSSSF
+2006-0029,ABC,Ivan,,,normal,RSSSF
+2006-0030,ASSU,Marcelo,,,normal,RSSSF
+2006-0030,ASSU,Flavinho,,,normal,RSSSF
+2006-0032,Alecrim,Pequeno,,,normal,RSSSF
+2006-0033,São Gonçalo-RN,Diego,,,normal,RSSSF
+2006-0033,Potyguar Seridoense,Kal,,,normal,RSSSF
+2006-0034,ASSU,Welington,,,normal,RSSSF
+2006-0034,ASSU,Sílvio Madona,,,normal,RSSSF
+2006-0034,Macau,Paulo Maranhão,,,normal,RSSSF
+2006-0035,América-RN,Robson,,,normal,RSSSF
+2006-0035,América-RN,Xuxa,,,normal,RSSSF
+2006-0036,Coríntians-RN,Valério,,,normal,RSSSF
+2006-0036,Coríntians-RN,Valério,,,normal,RSSSF
+2006-0036,Potiguar de Parnamirim,César,,,normal,RSSSF
+2006-0037,Baraúnas,Maurício Pantera,,,normal,RSSSF
+2006-0037,Baraúnas,Maurício Pantera,,,normal,RSSSF
+2006-0037,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0038,ABC,Daniel Bemberg,,,normal,RSSSF
+2006-0040,Macau,Wendel,,,normal,RSSSF
+2006-0040,Macau,William,,,normal,RSSSF
+2006-0040,Macau,Marcelo da Guia,,,normal,RSSSF
+2006-0041,Alecrim,Alessandro,,,normal,RSSSF
+2006-0041,Alecrim,Vasconcelos,,,normal,RSSSF
+2006-0041,Alecrim,Denilson,,,normal,RSSSF
+2006-0041,São Gonçalo-RN,Sérgio Alves,,,normal,RSSSF
+2006-0041,São Gonçalo-RN,Júnior,,,normal,RSSSF
+2006-0042,Potiguar de Parnamirim,César,,,normal,RSSSF
+2006-0042,Potiguar de Parnamirim,Ivson,,,normal,RSSSF
+2006-0042,Potiguar de Parnamirim,Dudu Cearense,,,normal,RSSSF
+2006-0043,Santa Cruz-RN,Didi,,,normal,RSSSF
+2006-0043,ASSU,Marcelo,,,normal,RSSSF
+2006-0043,ASSU,Marcelo,,,normal,RSSSF
+2006-0044,Coríntians-RN,Leandro,,,normal,RSSSF
+2006-0044,Coríntians-RN,Tiago,,,normal,RSSSF
+2006-0044,Potiguar,Canidezinho,,,normal,RSSSF
+2006-0045,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0045,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0046,ABC,Ivan,,,normal,RSSSF
+2006-0046,ABC,Ivan,,,normal,RSSSF
+2006-0046,ABC,Beto,,,normal,RSSSF
+2006-0047,Alecrim,Rodolfo,,,normal,RSSSF
+2006-0047,Alecrim,Vasconcelos,,,normal,RSSSF
+2006-0047,Potyguar Seridoense,Gunga,,,normal,RSSSF
+2006-0048,América-RN,Leandro Sena,,,normal,RSSSF
+2006-0048,Baraúnas,Robinho,,,normal,RSSSF
+2006-0050,ABC,Barata,,,normal,RSSSF
+2006-0050,ABC,Barata,,,normal,RSSSF
+2006-0050,ABC,Barata,,,normal,RSSSF
+2006-0050,ABC,Ivan,,,normal,RSSSF
+2006-0050,ABC,Ivan,,,normal,RSSSF
+2006-0050,Coríntians-RN,Tiago Potiguar,,,normal,RSSSF
+2006-0052,Potiguar,Canidezinho,,,normal,RSSSF
+2006-0052,Potiguar,Canidezinho,,,normal,RSSSF
+2006-0052,Potiguar,Fábio Giuntini,,,normal,RSSSF
+2006-0052,Potiguar,Herivelton,,,normal,RSSSF
+2006-0052,Santa Cruz-RN,Didi,,,normal,RSSSF
+2006-0052,Santa Cruz-RN,Júlio Cesar,,,normal,RSSSF
+2006-0053,São Gonçalo-RN,Mariozam,,,normal,RSSSF
+2006-0053,Potiguar de Parnamirim,Clayton Maranhense,,,normal,RSSSF
+2006-0053,Potiguar de Parnamirim,Breno,,,normal,RSSSF
+2006-0054,ABC,Beto,,,normal,RSSSF
+2006-0054,ABC,Aciole,,,normal,RSSSF
+2006-0054,ABC,Geraldo Madureira,,,normal,RSSSF
+2006-0055,Potiguar de Parnamirim,Polaco,,,normal,RSSSF
+2006-0055,Macau,William,,,normal,RSSSF
+2006-0055,Macau,Bruno Torres,,,normal,RSSSF
+2006-0056,Baraúnas,Mauricio Pantera,,,normal,RSSSF
+2006-0056,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0056,Baraúnas,Hermano,,,normal,RSSSF
+2006-0056,Baraúnas,César Romero,,,normal,RSSSF
+2006-0059,Potiguar,Canidezinho,,,normal,RSSSF
+2006-0059,Potiguar,Herivelton,,,normal,RSSSF
+2006-0060,Baraúnas,Índio,,,normal,RSSSF
+2006-0060,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0060,Baraúnas,César Romero,,,normal,RSSSF
+2006-0060,Baraúnas,Robinho,,,normal,RSSSF
+2006-0060,Alecrim,Denilson,,,normal,RSSSF
+2006-0062,Potyguar Seridoense,Lelo,,,normal,RSSSF
+2006-0062,Santa Cruz-RN,Barto,,,normal,RSSSF
+2006-0062,Santa Cruz-RN,Gito,,,normal,RSSSF
+2006-0062,Santa Cruz-RN,Geilsone,,,normal,RSSSF
+2006-0062,Santa Cruz-RN,Júlio,,,normal,RSSSF
+2006-0064,ABC,Mazinho,,,normal,RSSSF
+2006-0064,Potiguar,Mazinho,,,normal,RSSSF
+2006-0064,Potiguar,Canidezinho,,,normal,RSSSF
+2006-0066,Alecrim,Vasconcelos,,,normal,RSSSF
+2006-0066,Alecrim,Torona,,,normal,RSSSF
+2006-0066,Macau,Marcelinho,,,normal,RSSSF
+2006-0067,ABC,Barata Potiguar,,,normal,RSSSF
+2006-0067,Potiguar de Parnamirim,Didi,,,normal,RSSSF
+2006-0067,Potiguar de Parnamirim,Marcus Vinicius,,,normal,RSSSF
+2006-0068,Santa Cruz-RN,Julio César,,,normal,RSSSF
+2006-0068,Santa Cruz-RN,Julio César,,,normal,RSSSF
+2006-0068,Santa Cruz-RN,Negreti,,,normal,RSSSF
+2006-0068,Baraúnas,Cláudio,,,normal,RSSSF
+2006-0068,Baraúnas,Mauricio Pantera,,,normal,RSSSF
+2006-0069,Coríntians-RN,Tiago,,,normal,RSSSF
+2006-0069,América-RN,Roni,,,normal,RSSSF
+2006-0069,América-RN,Renatinho,,,normal,RSSSF
+2006-0071,Potiguar,Paloma,,,normal,RSSSF
+2006-0071,Potiguar,Paloma,,,normal,RSSSF
+2006-0071,Potiguar,Gustavo Dourado,,,normal,RSSSF
+2006-0071,Potiguar,Niel,,,normal,RSSSF
+2006-0072,Alecrim,Torona,,,normal,RSSSF
+2006-0073,Potiguar,Fabio Giuntini,,,normal,RSSSF
+2006-0073,Santa Cruz-RN,Didi,,,normal,RSSSF
+2006-0074,ASSU,Lanzinho,,,normal,RSSSF
+2006-0074,ABC,Marcelo Rocha,,,normal,RSSSF
+2006-0075,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0075,São Gonçalo-RN,Mariozam,,,normal,RSSSF
+2006-0076,América-RN,Adilson,72,,normal,RSSSF
+2006-0077,Santa Cruz-RN,Negreti,,,normal,RSSSF
+2006-0077,Santa Cruz-RN,Negreti,,,normal,RSSSF
+2006-0077,Santa Cruz-RN,Negreti,,,normal,RSSSF
+2006-0077,Potiguar,Fabio Giuntini,,,normal,RSSSF
+2006-0077,Potiguar,Fabio Giuntini,,,normal,RSSSF
+2006-0077,Potiguar,Ricardo Lima,,,normal,RSSSF
+2006-0078,ABC,Ivan,18,,normal,RSSSF
+2006-0078,ABC,Ivan,40,,normal,RSSSF
+2006-0078,ASSU,Marcelo,54,,normal,RSSSF
+2006-0078,ASSU,Izaquiel,70,,normal,RSSSF
+2006-0079,América-RN,Robson,,,normal,RSSSF
+2006-0079,Baraúnas,César Romero,,,normal,RSSSF
+2006-0080,Baraúnas,Robinho,82,,normal,RSSSF
+2006-0080,América-RN,Souza,49,,normal,RSSSF
+2006-0081,ASSU,Flavinho,,,normal,RSSSF
+2006-0081,Potiguar,Berg,,,normal,RSSSF
+2006-0082,Potiguar,Canindezinho,,,normal,RSSSF
+2006-0082,Potiguar,Canindezinho,,,normal,RSSSF
+2006-0082,Potiguar,Marcelo,,,normal,RSSSF
+2006-0082,Potiguar,Marcelo,,,normal,RSSSF
+2006-0082,Potiguar,Paulinho,,,normal,RSSSF
+2006-0082,Potiguar,Paulinho,,,normal,RSSSF
+2006-0082,Potiguar,Luís Carlos,,,normal,RSSSF
+2006-0082,Potiguar,Berg,,,normal,RSSSF
+2007-0001,Alecrim,Bebeto,,,normal,RSSSF
+2007-0002,América-RN,Luciano Santos,,,normal,RSSSF
+2007-0002,América-RN,Márcio Santos,,,normal,RSSSF
+2007-0002,Macau,Missinho,,,normal,RSSSF
+2007-0003,ABC,Valbson,,,normal,RSSSF
+2007-0004,Baraúnas,Da Silva,,,normal,RSSSF
+2007-0004,Coríntians-RN,Marcelo,,,normal,RSSSF
+2007-0004,Coríntians-RN,Zé Maria,,,normal,RSSSF
+2007-0005,Potiguar de Parnamirim,Marcelo,,,normal,RSSSF
+2007-0006,São Gonçalo-RN,Damião,,,normal,RSSSF
+2007-0006,São Gonçalo-RN,Gilcley,,,normal,RSSSF
+2007-0006,Santa Cruz-RN,Janiel,,,normal,RSSSF
+2007-0006,Santa Cruz-RN,Romildo,,,normal,RSSSF
+2007-0007,ABC,Wallyson,,,normal,RSSSF
+2007-0007,ABC,Wallyson,,,normal,RSSSF
+2007-0007,Alecrim,Pequeno,,,normal,RSSSF
+2007-0008,ASSU,Lanzinho,,,normal,RSSSF
+2007-0008,ASSU,Marcelo,,,normal,RSSSF
+2007-0008,Baraúnas,Pedrosa,,,normal,RSSSF
+2007-0008,Baraúnas,Marquinhos,,,normal,RSSSF
+2007-0009,Coríntians-RN,Marcelo,,,normal,RSSSF
+2007-0009,Coríntians-RN,Marcinho,,,normal,RSSSF
+2007-0010,Potiguar,Canidezinho,,,normal,RSSSF
+2007-0010,América-RN,Rodrigo Paulista,,,normal,RSSSF
+2007-0010,América-RN,Rodrigo Paulista,,,normal,RSSSF
+2007-0011,América-RN,Rodrigo Paulista,,,normal,RSSSF
+2007-0012,Potiguar de Parnamirim,Ítalo,,,normal,RSSSF
+2007-0012,São Gonçalo-RN,Josué,,,normal,RSSSF
+2007-0012,São Gonçalo-RN,Magrão,,,normal,RSSSF
+2007-0013,Santa Cruz-RN,Leonardo,,,normal,RSSSF
+2007-0013,Santa Cruz-RN,Júlio César,,,normal,RSSSF
+2007-0013,Potiguar,Canindezinho,,,normal,RSSSF
+2007-0013,Potiguar,Sideny,,,normal,RSSSF
+2007-0014,Alecrim,Pequeno,,,normal,RSSSF
+2007-0014,Macau,Wellington Jacaré,,,normal,RSSSF
+2007-0014,Macau,Nicinho,,,normal,RSSSF
+2007-0014,Macau,Célio,,,normal,RSSSF
+2007-0016,Macau,Carlos Mota,,,normal,RSSSF
+2007-0016,Santa Cruz-RN,Rômulo,,,normal,RSSSF
+2007-0017,Potiguar,Paulinho,,,normal,RSSSF
+2007-0017,Potiguar,Paulinho,,,normal,RSSSF
+2007-0017,Potiguar,Canidezinho,,,normal,RSSSF
+2007-0017,Alecrim,Denílson,,,normal,RSSSF
+2007-0018,ASSU,Lanzinho,,,normal,RSSSF
+2007-0018,ASSU,Flaviano,,,normal,RSSSF
+2007-0018,América-RN,Bruno Coutinho,,,normal,RSSSF
+2007-0020,ABC,Adelino,,,normal,RSSSF
+2007-0020,ABC,Adelino,,,normal,RSSSF
+2007-0020,ABC,Márcio,,,normal,RSSSF
+2007-0020,ABC,Osvaldo/OG,,,normal,RSSSF
+2007-0021,Alecrim,Bebeto,,,normal,RSSSF
+2007-0021,ASSU,Flaviano,,,normal,RSSSF
+2007-0022,Santa Cruz-RN,Julio Cesar,,,normal,RSSSF
+2007-0022,Coríntians-RN,Lima,,,normal,RSSSF
+2007-0023,América-RN,Bruno Coutinho,,,normal,RSSSF
+2007-0023,América-RN,Dinei,,,normal,RSSSF
+2007-0023,América-RN,Giovani,,,normal,RSSSF
+2007-0023,Baraúnas,Clayton,,,normal,RSSSF
+2007-0024,São Gonçalo-RN,Fernando,,,normal,RSSSF
+2007-0025,Macau,Wiliam Carioca,,,normal,RSSSF
+2007-0026,Potiguar de Parnamirim,Ítalo,,,normal,RSSSF
+2007-0026,América-RN,Rodrigo Paulista,,,normal,RSSSF
+2007-0026,América-RN,Eduardo,,,normal,RSSSF
+2007-0026,América-RN,Souza,,,normal,RSSSF
+2007-0027,ASSU,Leandro,,,normal,RSSSF
+2007-0027,Santa Cruz-RN,Léo Papel,,,normal,RSSSF
+2007-0027,Santa Cruz-RN,Léo Papel,,,normal,RSSSF
+2007-0028,São Gonçalo-RN,Ricardo,,,normal,RSSSF
+2007-0028,São Gonçalo-RN,Josué,,,normal,RSSSF
+2007-0028,Macau,Nicinho,,,normal,RSSSF
+2007-0029,ABC,Válbson,,,normal,RSSSF
+2007-0029,ABC,Bebeto,,,normal,RSSSF
+2007-0029,ABC,Nego,,,normal,RSSSF
+2007-0029,Potiguar,Wellington,,,normal,RSSSF
+2007-0029,Potiguar,Paulinho,,,normal,RSSSF
+2007-0029,Potiguar,Lucas,,,normal,RSSSF
+2007-0030,Alecrim,Vasconcelos,,,normal,RSSSF
+2007-0030,Alecrim,Vasconcelos,,,normal,RSSSF
+2007-0030,Alecrim,Denílson,,,normal,RSSSF
+2007-0031,Guamaré,Paloma,,,normal,RSSSF
+2007-0031,Guamaré,Robertinho,,,normal,RSSSF
+2007-0032,Guamaré,Chiquinho,,,normal,RSSSF
+2007-0033,América-RN,Sousa,,,normal,RSSSF
+2007-0033,América-RN,Paulo Isidoro,,,normal,RSSSF
+2007-0034,Baraúnas,Nildo,,,normal,RSSSF
+2007-0034,Baraúnas,Dasilva,,,normal,RSSSF
+2007-0035,Macau,Nicinho,,,normal,RSSSF
+2007-0035,Macau,Carlos Mota,,,normal,RSSSF
+2007-0035,Macau,Henrique,,,normal,RSSSF
+2007-0035,Macau,Clécio,,,normal,RSSSF
+2007-0035,Coríntians-RN,Diego,,,normal,RSSSF
+2007-0036,Guamaré,Roquete,,,normal,RSSSF
+2007-0036,Guamaré,Dudu Cearense,,,normal,RSSSF
+2007-0036,São Gonçalo-RN,Aldemir,,,normal,RSSSF
+2007-0036,São Gonçalo-RN,Damião,,,normal,RSSSF
+2007-0038,Potiguar,Ricardo Shombeger,,,normal,RSSSF
+2007-0039,Guamaré,Wilson,,,normal,RSSSF
+2007-0039,ASSU,Marcelo,,,normal,RSSSF
+2007-0040,São Gonçalo-RN,Damião,,,normal,RSSSF
+2007-0040,América-RN,Sousa,,,normal,RSSSF
+2007-0040,América-RN,P.Isidoro,,,normal,RSSSF
+2007-0040,América-RN,Astreudillo,,,normal,RSSSF
+2007-0040,América-RN,Geovani,,,normal,RSSSF
+2007-0041,ASSU,Maciel,,,normal,RSSSF
+2007-0041,Macau,Bruno Potiguar,,,normal,RSSSF
+2007-0042,ABC,Nildo,,,normal,RSSSF
+2007-0042,ABC,Nildo,,,normal,RSSSF
+2007-0042,ABC,Nego,,,normal,RSSSF
+2007-0042,Guamaré,Wilson,,,normal,RSSSF
+2007-0042,Guamaré,Nino Potiguar,,,normal,RSSSF
+2007-0043,Potiguar de Parnamirim,Anderson,,,normal,RSSSF
+2007-0044,Baraúnas,Marquinhos,,,normal,RSSSF
+2007-0044,Baraúnas,Cicero Ramalho,,,normal,RSSSF
+2007-0044,Santa Cruz-RN,Joelan,,,normal,RSSSF
+2007-0044,Santa Cruz-RN,Pedrosa,,,normal,RSSSF
+2007-0045,Coríntians-RN,Alemão,,,normal,RSSSF
+2007-0045,Potiguar,Mauricio Pantera,,,normal,RSSSF
+2007-0045,Potiguar,Mauricio Pantera,,,normal,RSSSF
+2007-0046,Baraúnas,Macelo Santos,,,normal,RSSSF
+2007-0046,Baraúnas,Macelo Santos,,,normal,RSSSF
+2007-0046,Baraúnas,Herivelto,,,normal,RSSSF
+2007-0046,Baraúnas,Marquinhos,,,normal,RSSSF
+2007-0046,Guamaré,Chiquinho,,,normal,RSSSF
+2007-0047,Alecrim,Gustavo,,,normal,RSSSF
+2007-0047,Alecrim,João Paulo,,,normal,RSSSF
+2007-0047,América-RN,Astrudillo,,,normal,RSSSF
+2007-0047,América-RN,Douglas,,,normal,RSSSF
+2007-0048,Macau,Henrique,,,normal,RSSSF
+2007-0048,Macau,Nicinho,,,normal,RSSSF
+2007-0048,Potiguar de Parnamirim,Ítalo,,,normal,RSSSF
+2007-0049,ASSU,Maciel,,,normal,RSSSF
+2007-0049,ASSU,Carlinhos,,,normal,RSSSF
+2007-0050,Potiguar,Paulinho,,,normal,RSSSF
+2007-0050,Potiguar,Canideziho,,,normal,RSSSF
+2007-0050,Potiguar,Mauricio Pantera,,,normal,RSSSF
+2007-0050,Potiguar,Angelo,,,normal,RSSSF
+2007-0050,Baraúnas,Cícero Ramalho,,,normal,RSSSF
+2007-0051,ABC,Bebeto,,,normal,RSSSF
+2007-0051,ABC,Wallyson,,,normal,RSSSF
+2007-0052,Santa Cruz-RN,Didi,,,normal,RSSSF
+2007-0053,Guamaré,Viola,,,normal,RSSSF
+2007-0053,Potiguar de Parnamirim,Júnior Paraíba,,,normal,RSSSF
+2007-0053,Potiguar de Parnamirim,Júnior Paraíba,,,normal,RSSSF
+2007-0054,América-RN,Souza,,,normal,RSSSF
+2007-0055,Guamaré,Wilson,,,normal,RSSSF
+2007-0055,Guamaré,Wilson,,,normal,RSSSF
+2007-0056,ASSU,Leandro Carioca,,,normal,RSSSF
+2007-0056,ASSU,Leandro Carioca,,,normal,RSSSF
+2007-0056,ASSU,Marcelo,,,normal,RSSSF
+2007-0056,ASSU,Carlinhos,,,normal,RSSSF
+2007-0056,ASSU,Marielson,,,normal,RSSSF
+2007-0057,Potiguar de Parnamirim,Ítalo,,,normal,RSSSF
+2007-0058,Coríntians-RN,Alemão,,,normal,RSSSF
+2007-0058,Coríntians-RN,Wellington,,,normal,RSSSF
+2007-0059,Baraúnas,Marcelo,,,normal,RSSSF
+2007-0059,Baraúnas,Josicley,,,normal,RSSSF
+2007-0059,Macau,Nicinho,,,normal,RSSSF
+2007-0060,Coríntians-RN,Zé Maria,,,normal,RSSSF
+2007-0060,Coríntians-RN,Batistinha,,,normal,RSSSF
+2007-0060,Guamaré,Paloma Potiguar,,,normal,RSSSF
+2007-0061,América-RN,Douglas,,,normal,RSSSF
+2007-0061,América-RN,Souza,,,normal,RSSSF
+2007-0061,Guamaré,Paloma Potiguar,,,normal,RSSSF
+2007-0062,Potiguar,Maurício Pantera,,,normal,RSSSF
+2007-0062,Potiguar,Maurício Pantera,,,normal,RSSSF
+2007-0062,Potiguar,Wellington Carioca,,,normal,RSSSF
+2007-0062,Macau,Nêgo,,,normal,RSSSF
+2007-0062,Macau,Bruno Torres,,,normal,RSSSF
+2007-0062,Macau,Nicinho,,,normal,RSSSF
+2007-0063,Santa Cruz-RN,Didi,,,normal,RSSSF
+2007-0063,ABC,Bebeto,,,normal,RSSSF
+2007-0063,ABC,Wallyson,,,normal,RSSSF
+2007-0064,Alecrim,João Paulo,,,normal,RSSSF
+2007-0064,Alecrim,Daniel,,,normal,RSSSF
+2007-0064,Alecrim,Daniel,,,normal,RSSSF
+2007-0064,Alecrim,Juliano,,,normal,RSSSF
+2007-0065,Baraúnas,César Romero,,,normal,RSSSF
+2007-0065,Baraúnas,Nildo,,,normal,RSSSF
+2007-0065,Baraúnas,Herivelto,,,normal,RSSSF
+2007-0065,Potiguar de Parnamirim,Du,,,normal,RSSSF
+2007-0066,ASSU,Xole,,,normal,RSSSF
+2007-0067,Potiguar de Parnamirim,Ítalo,,,normal,RSSSF
+2007-0067,América-RN,Luciano Santos,,,normal,RSSSF
+2007-0067,América-RN,Luciano Santos,,,normal,RSSSF
+2007-0067,América-RN,Luciano Santos,,,normal,RSSSF
+2007-0067,América-RN,Rodrigo Paulista,,,normal,RSSSF
+2007-0067,América-RN,Geovane,,,normal,RSSSF
+2007-0068,Coríntians-RN,Fabinho,,,normal,RSSSF
+2007-0071,América-RN,Paulo Isidoro,,,normal,RSSSF
+2007-0071,América-RN,Paulo Isidoro,,,normal,RSSSF
+2007-0071,América-RN,Geovane,,,normal,RSSSF
+2007-0071,Potiguar de Parnamirim,Ítalo,,,normal,RSSSF
+2007-0071,Potiguar de Parnamirim,Ítalo,,,normal,RSSSF
+2007-0072,ABC,Nildo,,,normal,RSSSF
+2007-0072,ABC,Bebeto,,,normal,RSSSF
+2007-0072,ABC,Genílson,,,normal,RSSSF
+2007-0073,Potiguar,Berg,,,normal,RSSSF
+2007-0074,Baraúnas,Erivan,,,normal,RSSSF
+2007-0074,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2007-0077,América-RN,Bruno Coutinho,,,normal,RSSSF
+2007-0077,América-RN,Geovane,,,normal,RSSSF
+2007-0077,América-RN,Souza,,,normal,RSSSF
+2007-0077,Baraúnas,Cícero Ramalho,,,normal,RSSSF
+2007-0078,ABC,Wallyson,,,normal,RSSSF
+2007-0078,Potiguar,Mauricio Pantera,,,normal,RSSSF
+2007-0079,ABC,Geovani,,,normal,RSSSF
+2007-0079,América-RN,Walysson,,,normal,RSSSF
+2007-0080,América-RN,Souza,,,normal,RSSSF
+2007-0080,América-RN,Geovani,,,normal,RSSSF
+2007-0080,ABC,Walysson,,,normal,RSSSF
+2007-0080,ABC,Walysson,,,normal,RSSSF
+2007-0080,ABC,Walysson,,,normal,RSSSF
+2007-0080,ABC,Walysson,,,normal,RSSSF
+2007-0080,ABC,Nego,,,normal,RSSSF
+2009-0001,ASSU,Luciano Paraíba,,,normal,RSSSF
+2009-0002,Coríntians-RN,Márcio Silva,,,normal,RSSSF
+2009-0002,Coríntians-RN,Júlio,,,normal,RSSSF
+2009-0002,Real Independente,Paulinho Andrade,,,normal,RSSSF
+2009-0003,Santa Cruz-RN,Jandir,,,normal,RSSSF
+2009-0004,Baraúnas,Paulinho,,,normal,RSSSF
+2009-0004,Alecrim,Franklin,,,normal,RSSSF
+2009-0005,América-RN,Cleisson,,,normal,RSSSF
+2009-0005,América-RN,Alexandre,,,normal,RSSSF
+2009-0006,ABC,Ivan,11,,normal,RSSSF
+2009-0006,ABC,Ivan,15,,normal,RSSSF
+2009-0006,ABC,Paulinho Macaíba,43,,normal,RSSSF
+2009-0006,ABC,Moré,83,,normal,RSSSF
+2009-0007,Potyguar Seridoense,Quirino,50,,normal,RSSSF
+2009-0007,Potyguar Seridoense,Elian,90,3,normal,RSSSF
+2009-0007,Baraúnas,Maurício Pantera,12,,normal,RSSSF
+2009-0007,Baraúnas,Maurício Pantera,36,,normal,RSSSF
+2009-0008,Potiguar,Helinho,19,,normal,RSSSF
+2009-0008,Potiguar,Vaninho,66,,normal,RSSSF
+2009-0008,Potiguar,Renan,75,,normal,RSSSF
+2009-0008,América-RN,Carlinhos,76,,normal,RSSSF
+2009-0008,América-RN,Thiago Messias,85,,normal,RSSSF
+2009-0009,Real Independente,Serjão,43,,normal,RSSSF
+2009-0009,Santa Cruz-RN,Kel,16,,normal,RSSSF
+2009-0009,Santa Cruz-RN,Jandir,73,,normal,RSSSF
+2009-0010,ASSU,Pantera,1,,normal,RSSSF
+2009-0010,ASSU,Gerailton,12,,normal,RSSSF
+2009-0011,Potiguar,Rumenigue,,,normal,RSSSF
+2009-0011,Potiguar,Marcelo Dias,,,normal,RSSSF
+2009-0011,Potiguar,Max,,,normal,RSSSF
+2009-0011,Potiguar,Helinho,,,normal,RSSSF
+2009-0013,ABC,Gabriel,20,,normal,RSSSF
+2009-0013,ABC,Paulinho Macaiba,78,,normal,RSSSF
+2009-0013,ASSU,Kauê,89,,normal,RSSSF
+2009-0015,Santa Cruz-RN,Jandir,,,normal,RSSSF
+2009-0016,América-RN,Lúcio Curió,5,,normal,RSSSF
+2009-0016,América-RN,Lúcio Curió,38,,normal,RSSSF
+2009-0016,América-RN,Cleison,56,,normal,RSSSF
+2009-0016,América-RN,Fábio Neves,67,,normal,RSSSF
+2009-0016,América-RN,Fábio Neves,83,,normal,RSSSF
+2009-0017,Santa Cruz-RN,Geriel,76,,normal,RSSSF
+2009-0018,Coríntians-RN,Júlio,46,,normal,RSSSF
+2009-0018,Coríntians-RN,Júlio,85,,normal,RSSSF
+2009-0018,Macau,Nôni,25,,normal,RSSSF
+2009-0018,Macau,Demir,39,,normal,RSSSF
+2009-0019,Baraúnas,Mauricio Pantera,9,,normal,RSSSF
+2009-0019,Baraúnas,Josicley,82,,normal,RSSSF
+2009-0019,ABC,João Paulo,73,,normal,RSSSF
+2009-0020,ASSU,Leandro Mineiro,60,,normal,RSSSF
+2009-0021,Real Independente,Gil,8,,normal,RSSSF
+2009-0021,Real Independente,Lelê,82,,normal,RSSSF
+2009-0021,Macau,Demir,90,4,normal,RSSSF
+2009-0022,Santa Cruz-RN,Kel,48,,normal,RSSSF
+2009-0023,ASSU,Pantera,71,,normal,RSSSF
+2009-0023,ASSU,Leandro Mineiro,73,,normal,RSSSF
+2009-0023,América-RN,Lúcio Curió,10,,normal,RSSSF
+2009-0023,América-RN,Lúcio Curió,56,,normal,RSSSF
+2009-0024,ABC,Paulinho Macaíba,7,,normal,RSSSF
+2009-0024,ABC,Paulinho Macaíba,23,,normal,RSSSF
+2009-0024,ABC,Moré,78,,normal,RSSSF
+2009-0024,Potiguar,Helinho,31,,normal,RSSSF
+2009-0025,Potyguar Seridoense,Roberto Goiano,28,,normal,RSSSF
+2009-0025,Potyguar Seridoense,Everaldo,34,,normal,RSSSF
+2009-0025,Coríntians-RN,Márcio Silva,88,,normal,RSSSF
+2009-0026,América-RN,Berg,90,1,normal,RSSSF
+2009-0026,Santa Cruz-RN,Fernandes,53,,normal,RSSSF
+2009-0028,Alecrim,Torona,,,normal,RSSSF
+2009-0028,ABC,Diogo,,,normal,RSSSF
+2009-0028,ABC,Ben-Hur,,,normal,RSSSF
+2009-0028,ABC,João Paulo,,,normal,RSSSF
+2009-0029,Potyguar Seridoense,Roquete,,,normal,RSSSF
+2009-0030,Potiguar,Paulão,,,normal,RSSSF
+2009-0030,Baraúnas,Maurício Pantera,,,normal,RSSSF
+2009-0032,América-RN,Lúcio Curió,,,normal,RSSSF
+2009-0032,Baraúnas,Bruno Rangel,,,normal,RSSSF
+2009-0032,Baraúnas,Paulinho,,,normal,RSSSF
+2009-0033,Potiguar,Fábio,,,normal,RSSSF
+2009-0034,Coríntians-RN,Douglas,,,normal,RSSSF
+2009-0034,Alecrim,Cledinaldo,,,normal,RSSSF
+2009-0035,Santa Cruz-RN,Sandro,,,contra,RSSSF
+2009-0035,Potyguar Seridoense,Quirino,,,normal,RSSSF
+2009-0035,Potyguar Seridoense,Gil,,,normal,RSSSF
+2009-0036,ASSU,Pantera,15,,normal,RSSSF
+2009-0036,ASSU,Geraílton,19,,normal,RSSSF
+2009-0036,ASSU,Luciano Paraíba,59,,normal,RSSSF
+2009-0036,ASSU,Marcelo,90,1,normal,RSSSF
+2009-0037,Alecrim,Torona,12,,normal,RSSSF
+2009-0037,Alecrim,Cledinaldo,43,,normal,RSSSF
+2009-0037,Potiguar,Helinho,8,,normal,RSSSF
+2009-0037,Potiguar,Helinho,35,,normal,RSSSF
+2009-0037,Potiguar,Flavinho,82,,normal,RSSSF
+2009-0038,Baraúnas,Maurício Pantera,31,,normal,RSSSF
+2009-0038,Santa Cruz-RN,Rogério Baiano,35,,normal,RSSSF
+2009-0039,ABC,Gabriel,83,,normal,RSSSF
+2009-0039,América-RN,Cleisson,19,,normal,RSSSF
+2009-0039,América-RN,Lúcio Curió,60,,normal,RSSSF
+2009-0040,Potyguar Seridoense,Gil,62,,normal,RSSSF
+2009-0040,Potyguar Seridoense,Quirino,69,,normal,RSSSF
+2009-0040,Macau,Demir,73,,normal,RSSSF
+2009-0042,Baraúnas,Índio,,,normal,RSSSF
+2009-0042,Baraúnas,Maurício Pantera,,,normal,RSSSF
+2009-0042,Macau,Diego,,,normal,RSSSF
+2009-0043,Coríntians-RN,Márcio Silva,63,,normal,RSSSF
+2009-0043,Coríntians-RN,Márcio Silva,68,,normal,RSSSF
+2009-0043,América-RN,Frede,10,,normal,RSSSF
+2009-0043,América-RN,Lúcio Curió,31,,normal,RSSSF
+2009-0043,América-RN,Lúcio Curió,83,,normal,RSSSF
+2009-0043,América-RN,Lúcio Curió,90,3,normal,RSSSF
+2009-0043,América-RN,Cleisson,39,,normal,RSSSF
+2009-0044,ABC,Paulinho Macaíba,,,normal,RSSSF
+2009-0044,ABC,Ivan,,,normal,RSSSF
+2009-0044,Potyguar Seridoense,Roquete,,,normal,RSSSF
+2009-0045,Potiguar,Rircado Lima,,,normal,RSSSF
+2009-0045,ASSU,Luciano Paraíba,18,,normal,RSSSF
+2009-0045,ASSU,Leandro Mineiro,38,,normal,RSSSF
+2009-0045,ASSU,Leandro Mineiro,77,,normal,RSSSF
+2009-0046,ASSU,Marcelo Assu,,,normal,RSSSF
+2009-0046,Baraúnas,Paulinho,,,normal,RSSSF
+2009-0047,Macau,Fabinho,,,normal,RSSSF
+2009-0047,Potiguar,Helinho,,,normal,RSSSF
+2009-0047,Potiguar,Helinho,,,normal,RSSSF
+2009-0047,Potiguar,Fábio,,,normal,RSSSF
+2009-0047,Potiguar,Kelton,,,normal,RSSSF
+2009-0048,Santa Cruz-RN,Jandir,,,normal,RSSSF
+2009-0048,Santa Cruz-RN,Jandir,,,normal,RSSSF
+2009-0048,Santa Cruz-RN,Breno,,,normal,RSSSF
+2009-0048,Coríntians-RN,Damião,,,normal,RSSSF
+2009-0049,Potyguar Seridoense,Quirino,,,normal,RSSSF
+2009-0049,Potyguar Seridoense,Roberto Goiano,,,normal,RSSSF
+2009-0050,ABC,Paulinho Macaiba,,,normal,RSSSF
+2009-0051,Alecrim,Júlio César,,,normal,RSSSF
+2009-0051,Macau,Lanzinho,,,normal,RSSSF
+2009-0052,ASSU,Pedro,,,normal,RSSSF
+2009-0053,América-RN,Rinaldo,,,normal,RSSSF
+2009-0053,América-RN,Rinaldo,,,normal,RSSSF
+2009-0054,Potiguar,Marcelo Lopes,,,normal,RSSSF
+2009-0054,Potiguar,Robson,,,normal,RSSSF
+2009-0054,Potyguar Seridoense,Tiago,,,normal,RSSSF
+2009-0054,Potyguar Seridoense,Gil,,,normal,RSSSF
+2009-0055,Coríntians-RN,Damião,,,normal,RSSSF
+2009-0055,Baraúnas,Maurício Pantera,,,normal,RSSSF
+2009-0055,Baraúnas,Josicley,,,normal,RSSSF
+2009-0057,ASSU,Pantera,,,normal,RSSSF
+2009-0057,ASSU,Lanu,26,,normal,RSSSF
+2009-0057,ASSU,Adam,34,,normal,RSSSF
+2009-0058,Potyguar Seridoense,Quirino,,,normal,RSSSF
+2009-0058,Baraúnas,Mauricio Pantera,,,normal,RSSSF
+2009-0063,Baraúnas,Maurício Pantera,,,normal,RSSSF
+2009-0063,Baraúnas,Índio,,,normal,RSSSF
+2009-0063,América-RN,Bibi,,,normal,RSSSF
+2009-0063,América-RN,Lúcio Curió,,,normal,RSSSF
+2009-0064,Potyguar Seridoense,Tiago,,,normal,RSSSF
+2009-0064,Potyguar Seridoense,Tiago,,,normal,RSSSF
+2009-0064,Potyguar Seridoense,Gil Paraíba,,,normal,RSSSF
+2009-0064,ASSU,Luciano Paraíba,,,normal,RSSSF
+2009-0064,ASSU,Alan,,,normal,RSSSF
+2009-0066,ABC,Gabriel,35,,normal,RSSSF
+2009-0066,ABC,Sandro,53,,normal,RSSSF
+2009-0066,Potyguar Seridoense,Leandro,61,,falta,RSSSF
+2009-0067,América-RN,Bibi,28,,normal,RSSSF
+2009-0067,América-RN,Teles,90,2,penalti,RSSSF
+2009-0068,ASSU,Adam,15,,normal,RSSSF
+2009-0068,ASSU,Alisson,18,,normal,RSSSF
+2009-0068,Baraúnas,Ânderson Bicudo,37,,normal,RSSSF
+2009-0068,Baraúnas,Índio,60,,penalti,RSSSF
+2009-0068,Baraúnas,Vieira,85,,normal,RSSSF
+2009-0069,América-RN,Helinho,80,,normal,RSSSF
+2009-0069,ASSU,Alisson,60,,penalti,RSSSF
+2009-0069,ASSU,Marcelo Açuense,79,,normal,RSSSF
+2009-0070,Potyguar Seridoense,Carlinhos Carioca,,,normal,RSSSF
+2009-0070,Potyguar Seridoense,Carlinhos Carioca,,,normal,RSSSF
+2009-0070,Potyguar Seridoense,Quirino,,,normal,RSSSF
+2009-0070,Santa Cruz-RN,Pinha,,,normal,RSSSF
+2009-0071,ABC,Simão,,,normal,RSSSF
+2009-0072,Santa Cruz-RN,Hamilton,,,normal,RSSSF
+2009-0072,Santa Cruz-RN,Hamilton,,,normal,RSSSF
+2009-0072,Santa Cruz-RN,Kel,,,normal,RSSSF
+2009-0073,Potyguar Seridoense,Everaldo,,,normal,RSSSF
+2009-0073,América-RN,Diego,,,normal,RSSSF
+2009-0076,América-RN,Lúcio,72,,normal,RSSSF
+2009-0076,América-RN,Helinho,76,,normal,RSSSF
+2009-0076,ABC,Erandir,73,,normal,RSSSF
+2009-0076,ABC,Valdir Papel,90,,normal,RSSSF
+2009-0077,Baraúnas,Anderson Bicuado,,,normal,RSSSF
+2009-0077,Potyguar Seridoense,Carlinhos,,,normal,RSSSF
+2009-0078,Potyguar Seridoense,Gil Pernambucano,34,,normal,RSSSF
+2009-0078,Potyguar Seridoense,Quirino,38,,normal,RSSSF
+2009-0078,Potyguar Seridoense,Carlinhos,58,,normal,RSSSF
+2009-0078,ABC,Gaúcho,86,,normal,RSSSF
+2009-0079,América-RN,Lúcio Curió,90,2,normal,RSSSF
+2009-0079,Santa Cruz-RN,Kel,63,,normal,RSSSF
+2009-0079,Santa Cruz-RN,Kel,65,,normal,RSSSF
+2009-0079,Santa Cruz-RN,Dênis,75,,normal,RSSSF
+2009-0080,ASSU,Marcelo Açuense,10,,normal,RSSSF
+2009-0084,ABC,Erandir,5,,normal,RSSSF
+2009-0084,ABC,Paulinho Macaíba,81,,penalti,RSSSF
+2009-0084,ABC,Joãozinho,90,4,normal,RSSSF
+2009-0084,Santa Cruz-RN,Denis,28,,normal,RSSSF
+2009-0084,Santa Cruz-RN,Hamilton,65,,normal,RSSSF
+2009-0085,ASSU,Leandro Mineiro,,,normal,RSSSF
+2009-0085,ASSU,Jéferson,,,normal,RSSSF
+2009-0085,Potyguar Seridoense,Leandro Macaxeira,19,,falta,RSSSF
+2009-0088,ASSU,Luciano Paraíba,,,normal,RSSSF
+2009-0088,ASSU,Luciano Paraíba,,,normal,RSSSF
+2009-0088,ASSU,Marcelo Açuense,,,normal,RSSSF
+2009-0088,ASSU,Pantera,,,normal,RSSSF
+2009-0088,Potyguar Seridoense,Tiago,,,normal,RSSSF
+2009-0089,Potyguar Seridoense,Leandro Mineiro,,,contra,RSSSF
+2009-0089,Potyguar Seridoense,Lano,,,contra,RSSSF
+2009-0089,ASSU,Luciano Paraíba,,,normal,RSSSF
+2012-0096,ABC,Alison,36,,normal,RSSSF
+2012-0097,ABC,Washington,25,,normal,RSSSF
+2013-0087,Coríntians-RN,Delani,66,,normal,RSSSF
+2013-0087,América-RN,Alysson,19,,normal,RSSSF
+2013-0087,América-RN,Gláucio,39,,normal,RSSSF
+2013-0088,Santa Cruz-RN,Alvinho,33,,normal,RSSSF
+2013-0088,Santa Cruz-RN,Alvinho,44,,normal,RSSSF
+2013-0089,Potiguar,Cleiton,48,,normal,RSSSF
+2013-0089,Potiguar,Katê,63,,normal,RSSSF
+2013-0089,Potiguar,Ítalo,82,,normal,RSSSF
+2013-0090,ASSU,Paulinho,90,,normal,RSSSF
+2013-0091,América-RN,Itamar,20,,normal,RSSSF
+2013-0091,Baraúnas,Léo Guerreiro,17,,normal,RSSSF
+2013-0092,Potiguar,Ítalo,8,,normal,RSSSF
+2013-0092,Potiguar,Catê,75,,normal,RSSSF
+2013-0093,ABC,Júnior,64,,normal,RSSSF
+2013-0094,ASSU,Paulinho,52,,normal,RSSSF
+2013-0094,Coríntians-RN,Delani,28,,normal,RSSSF
+2013-0095,Alecrim,Felipe Moreira,26,,normal,RSSSF
+2013-0095,Alecrim,Felipe Moreira,89,,normal,RSSSF
+2013-0095,Alecrim,Diego Pit Bull,40,,normal,RSSSF
+2013-0095,Alecrim,William Carioca,64,,normal,RSSSF
+2013-0095,Alecrim,Gilberto Matuto,83,,normal,RSSSF
+2013-0096,América-RN,Cascata,54,,normal,RSSSF
+2013-0097,Potiguar,Vaninho,64,,normal,RSSSF
+2013-0099,ABC,Lino,67,,normal,RSSSF
+2013-0099,ABC,Hamilton,87,,normal,RSSSF
+2013-0100,Baraúnas,Wilker,3,,normal,RSSSF
+2013-0100,Baraúnas,Ricardinho,72,,normal,RSSSF
+2013-0100,Alecrim,Miller,80,,normal,RSSSF
+2013-0101,ASSU,Ricardinho,65,,normal,RSSSF
+2013-0102,América-RN,Itamar,11,,normal,RSSSF
+2013-0102,América-RN,Édson Rocha,45,2,normal,RSSSF
+2013-0102,América-RN,Daniel,68,,normal,RSSSF
+2013-0102,América-RN,Jorge Santos,89,,normal,RSSSF
+2013-0102,Potiguar,Daniel,51,,normal,RSSSF
+2013-0103,Alecrim,Felipe Moreira,29,,normal,RSSSF
+2013-0103,Alecrim,Diego Pit Bull,69,,normal,RSSSF
+2013-0103,Alecrim,Rico,76,,normal,RSSSF
+2013-0103,ASSU,Ricardinho,86,,normal,RSSSF
+2013-0104,ABC,Édson Rocha,74,,contra,RSSSF
+2013-0104,América-RN,Índio Oliveira,71,,normal,RSSSF
+2013-0105,Coríntians-RN,Ebinho,19,,normal,RSSSF
+2013-0105,Coríntians-RN,Ito Cruz,49,,normal,RSSSF
+2013-0105,Coríntians-RN,Ito Cruz,57,,normal,RSSSF
+2013-0105,Coríntians-RN,Ailton,79,,normal,RSSSF
+2013-0105,Santa Cruz-RN,Fernandes,25,,normal,RSSSF
+2013-0105,Santa Cruz-RN,Fernandes,29,,normal,RSSSF
+2013-0105,Santa Cruz-RN,Neto,76,,normal,RSSSF
+2013-0106,Baraúnas,Fidélis,43,,normal,RSSSF
+2013-0107,Potiguar,Katê,41,,normal,RSSSF
+2013-0107,Potiguar,Katê,48,,normal,RSSSF
+2013-0107,Potiguar,Messinho,52,,normal,RSSSF
+2013-0107,Potiguar,Lima,90,2,normal,RSSSF
+2013-0107,Coríntians-RN,Ailton,26,,normal,RSSSF
+2013-0108,Baraúnas,Fidélis,48,,normal,RSSSF
+2013-0108,Baraúnas,Fidélis,66,,normal,RSSSF
+2013-0108,Baraúnas,Léo Guerreiro,51,,normal,RSSSF
+2013-0108,Baraúnas,Carlinhos,86,,normal,RSSSF
+2013-0109,ASSU,Júnior Bahia,36,,normal,RSSSF
+2013-0109,América-RN,Índio,42,,normal,RSSSF
+2013-0110,ABC,Rodrigo Silva,58,,normal,RSSSF
+2013-0111,Baraúnas,Fidélis,21,,normal,RSSSF
+2013-0111,Baraúnas,Marcelinho,52,,normal,RSSSF
+2013-0111,Baraúnas,Léo Guerreiro,77,,normal,RSSSF
+2013-0111,Coríntians-RN,Ebinho,47,,penalti,RSSSF
+2013-0112,América-RN,Itamar,65,,normal,RSSSF
+2013-0112,América-RN,Tiago Adan,82,,normal,RSSSF
+2013-0112,Alecrim,Felipe Moreira,22,,normal,RSSSF
+2013-0113,ABC,Júnior,23,,normal,RSSSF
+2013-0113,ABC,Diogo Barcellos,78,,falta,RSSSF
+2013-0114,Santa Cruz-RN,Nino,77,,normal,RSSSF
+2013-0114,Potiguar,Paulinho,58,,normal,RSSSF
+2013-0114,Potiguar,Paulinho,81,,normal,RSSSF
+2013-0117,Potiguar,Daniel,14,,normal,RSSSF
+2013-0117,Potiguar,Paulinho,24,,normal,RSSSF
+2013-0117,América-RN,Índio,4,,normal,RSSSF
+2013-0117,América-RN,Renatinho,31,,normal,RSSSF
+2013-0118,América-RN,Índio,37,,normal,RSSSF
+2013-0118,Potiguar,Chiquinho,75,,falta,RSSSF
+2014-0001,Palmeira do Potengi,Rael,51,,normal,RSSSF
+2014-0001,ABC,Michel Schmoller,42,,normal,RSSSF
+2014-0003,Santa Cruz-RN,Fábio Faquinha,37,,normal,RSSSF
+2014-0003,Santa Cruz-RN,Fábio Faquinha,48,,normal,RSSSF
+2014-0003,Santa Cruz-RN,Fábio Faquinha,74,,normal,RSSSF
+2014-0003,Santa Cruz-RN,Fábio Faquinha,81,,normal,RSSSF
+2014-0003,Santa Cruz-RN,Fernandes,44,,normal,RSSSF
+2014-0003,Santa Cruz-RN,Serginho,70,,normal,RSSSF
+2014-0004,Globo FC,Didi Potiguar,90,3,normal,RSSSF
+2014-0004,Alecrim,Diego Mipibu,66,,normal,RSSSF
+2014-0006,Palmeira do Potengi,Fabinho,70,,normal,RSSSF
+2014-0006,Globo FC,Delany,22,,normal,RSSSF
+2014-0007,Alecrim,Felipe Piraju,89,,normal,RSSSF
+2014-0007,ABC,Samuel,81,,normal,RSSSF
+2014-0008,Santa Cruz-RN,Tomas Anderson,9,,normal,RSSSF
+2014-0009,Baraúnas,Vaninho,88,,normal,RSSSF
+2014-0010,Alecrim,Diego Mipibu,29,,normal,RSSSF
+2014-0010,Palmeira do Potengi,Rael,40,,normal,RSSSF
+2014-0011,ABC,Patrick,67,,normal,RSSSF
+2014-0011,Globo FC,Messinho,69,,normal,RSSSF
+2014-0012,Coríntians-RN,Rogerinho,16,,normal,RSSSF
+2014-0012,Coríntians-RN,Wilson,48,,normal,RSSSF
+2014-0013,Globo FC,Ricardo Lopes,70,,normal,RSSSF
+2014-0013,Globo FC,Ricardo Lopes,72,,normal,RSSSF
+2014-0014,Coríntians-RN,Michel,54,,contra,RSSSF
+2014-0014,Coríntians-RN,Ebinho,11,,normal,RSSSF
+2014-0014,ASSU,Edivan,58,,normal,RSSSF
+2014-0015,Baraúnas,Kaká,,,normal,RSSSF
+2014-0015,Baraúnas,Vítor,90,3,normal,RSSSF
+2014-0015,Santa Cruz-RN,Arthur,,,normal,RSSSF
+2014-0016,Palmeira do Potengi,Hendrich,30,,normal,RSSSF
+2014-0016,Palmeira do Potengi,Rael,53,,normal,RSSSF
+2014-0016,Alecrim,Felipe Alves,3,,normal,RSSSF
+2014-0016,Alecrim,Pedro Ivo,41,,normal,RSSSF
+2014-0017,Santa Cruz-RN,Fábio Faquinha,22,,normal,RSSSF
+2014-0017,Santa Cruz-RN,Tomas Anderson,52,,normal,RSSSF
+2014-0018,Globo FC,Robson,61,,normal,RSSSF
+2014-0018,Globo FC,Ricardo Lopes,73,,normal,RSSSF
+2014-0018,Globo FC,Delany,90,2,normal,RSSSF
+2014-0019,Baraúnas,Kaká,56,,normal,RSSSF
+2014-0019,Coríntians-RN,Ebinho,61,,normal,RSSSF
+2014-0020,ABC,Beto,13,,normal,RSSSF
+2014-0020,ABC,Lúcio Flávio,80,,normal,RSSSF
+2014-0021,ABC,Gilmar,52,,normal,RSSSF
+2014-0021,ABC,Beto,82,,normal,RSSSF
+2014-0021,ABC,Lúcio Flávio,85,,normal,RSSSF
+2014-0022,Coríntians-RN,Cris,39,,normal,RSSSF
+2014-0022,Santa Cruz-RN,Tomas Anderson,65,,normal,RSSSF
+2014-0023,Alecrim,Macaíba,58,,normal,RSSSF
+2014-0023,Globo FC,Ricardo Lopes,9,,normal,RSSSF
+2014-0024,ASSU,Ailson,7,,normal,RSSSF
+2014-0024,ASSU,Neto,31,,normal,RSSSF
+2014-0024,Baraúnas,Kaká,38,,normal,RSSSF
+2014-0024,Baraúnas,Kaká,89,,normal,RSSSF
+2014-0024,Baraúnas,Índio,90,3,normal,RSSSF
+2014-0026,ASSU,Sandro,57,,normal,RSSSF
+2014-0026,ASSU,Leonardo,70,,normal,RSSSF
+2014-0026,Palmeira do Potengi,Quirino,76,,normal,RSSSF
+2014-0027,Palmeira do Potengi,Quirino,55,,normal,RSSSF
+2014-0028,Baraúnas,Vaninho,26,,normal,RSSSF
+2014-0028,Globo FC,Ricardo Lopes,10,,normal,RSSSF
+2014-0029,América-RN,Alfredo,66,,normal,RSSSF
+2014-0029,América-RN,Adalberto,90,1,normal,RSSSF
+2014-0030,Globo FC,Didi Potiguar,25,,normal,RSSSF
+2014-0030,Globo FC,Ricardo Lopes,45,,normal,RSSSF
+2014-0030,Globo FC,Robson,66,,normal,RSSSF
+2014-0030,Globo FC,Rael,75,,normal,RSSSF
+2014-0031,Coríntians-RN,Paulão,14,,normal,RSSSF
+2014-0031,ABC,Gilmar,67,,normal,RSSSF
+2014-0032,Potiguar,Giovani Carioca,17,,normal,RSSSF
+2014-0032,Alecrim,Felipe Moreira,18,,normal,RSSSF
+2014-0032,Alecrim,?,,,normal,RSSSF
+2014-0033,Alecrim,Felipe Moreira,13,,normal,RSSSF
+2014-0033,Alecrim,Diego Mipibu,41,,normal,RSSSF
+2014-0034,Baraúnas,Kaká,36,,normal,RSSSF
+2014-0034,Baraúnas,Kaká,58,,normal,RSSSF
+2014-0034,Baraúnas,Alan,88,,normal,RSSSF
+2014-0034,América-RN,Gláucio,63,,normal,RSSSF
+2014-0035,Santa Cruz-RN,Rivaldo,18,,normal,RSSSF
+2014-0035,Globo FC,Ricardo Lopes,36,,normal,RSSSF
+2014-0035,Globo FC,Ricardo Lopes,68,,normal,RSSSF
+2014-0035,Globo FC,Rael,81,,normal,RSSSF
+2014-0035,Globo FC,Ramon,90,1,normal,RSSSF
+2014-0036,Potiguar,Vavá,20,,normal,RSSSF
+2014-0038,Alecrim,Felipe Moreira,80,,normal,RSSSF
+2014-0039,Santa Cruz-RN,Paulinho,60,,normal,RSSSF
+2014-0039,Baraúnas,Pedroza,78,,normal,RSSSF
+2014-0040,Globo FC,Romarinho,22,,normal,RSSSF
+2014-0040,Globo FC,Romarinho,69,,normal,RSSSF
+2014-0040,América-RN,Adriano Pardal,26,,normal,RSSSF
+2014-0041,ABC,Lúcio Curió,55,,normal,RSSSF
+2014-0041,ABC,Beto,80,,normal,RSSSF
+2014-0041,Alecrim,Quirino,90,,penalti,RSSSF
+2014-0042,Coríntians-RN,Ebinho,2,,normal,RSSSF
+2014-0042,Coríntians-RN,Wilson,40,,normal,RSSSF
+2014-0042,Coríntians-RN,Coruja,60,,normal,RSSSF
+2014-0044,Alecrim,Quirino,72,,normal,RSSSF
+2014-0044,Globo FC,Ricardo Lopes,84,,normal,RSSSF
+2014-0045,América-RN,Adriano Pardal,26,,normal,RSSSF
+2014-0045,América-RN,Arthur Maia,49,,falta,RSSSF
+2014-0045,América-RN,Rafinha,88,,normal,RSSSF
+2014-0045,ABC,Suéliton,47,,normal,RSSSF
+2014-0045,ABC,Lúcio Flávio,90,6,normal,RSSSF
+2014-0046,Santa Cruz-RN,Jardel,34,,normal,RSSSF
+2014-0046,Coríntians-RN,Wilson,38,,normal,RSSSF
+2014-0048,Potiguar,Rayllan,18,,normal,RSSSF
+2014-0048,Potiguar,Lindoval,75,,normal,RSSSF
+2014-0048,Santa Cruz-RN,Tomas,50,,normal,RSSSF
+2014-0048,Santa Cruz-RN,Tomas,80,,normal,RSSSF
+2014-0049,Alecrim,Gabriel,83,,normal,RSSSF
+2014-0049,América-RN,Adalberto,51,,normal,RSSSF
+2014-0050,América-RN,Márcio Passos,18,,normal,RSSSF
+2014-0050,América-RN,Arthur Maia,58,,normal,RSSSF
+2014-0050,América-RN,Val,61,,normal,RSSSF
+2014-0050,Potiguar,Lindoval,54,,normal,RSSSF
+2014-0050,Potiguar,Giovani Carioca,82,,normal,RSSSF
+2014-0051,ABC,Lúcio Flávio,14,,normal,RSSSF
+2014-0051,ABC,Lúcio Flávio,90,,penalti,RSSSF
+2014-0051,ABC,Messinho,37,,normal,RSSSF
+2014-0051,Globo FC,Ricardo Lopes,5,,normal,RSSSF
+2014-0051,Globo FC,Ricardo Lopes,69,,normal,RSSSF
+2014-0052,Coríntians-RN,Paulão,16,,normal,RSSSF
+2014-0052,Baraúnas,Lima,25,,normal,RSSSF
+2014-0052,Baraúnas,Lima,45,,penalti,RSSSF
+2014-0052,Baraúnas,Glaubinho,27,,normal,RSSSF
+2014-0052,Baraúnas,Renatinho Carioca,65,,normal,RSSSF
+2014-0053,Baraúnas,Renatinho,63,,normal,RSSSF
+2014-0053,Alecrim,Quirino,88,,normal,RSSSF
+2014-0054,Santa Cruz-RN,Maurício Pantera,15,,penalti,RSSSF
+2014-0054,ABC,Lúcio Flávio,45,,normal,RSSSF
+2014-0055,América-RN,Adriano Pardal,42,,normal,RSSSF
+2014-0055,América-RN,Adriano Pardal,45,,normal,RSSSF
+2014-0055,América-RN,Adriano Pardal,45,1,normal,RSSSF
+2014-0055,América-RN,Arthur Maia,71,,penalti,RSSSF
+2014-0055,Coríntians-RN,Ebinho,66,,normal,RSSSF
+2014-0055,Coríntians-RN,Ebinho,83,,normal,RSSSF
+2014-0055,Coríntians-RN,Ebinho,87,,normal,RSSSF
+2014-0056,Globo FC,Ricardo Lopes,8,,normal,RSSSF
+2014-0057,Alecrim,Kiko,38,,normal,RSSSF
+2014-0057,Potiguar,Chulapa,82,,normal,RSSSF
+2014-0058,Baraúnas,Kattê,51,,normal,RSSSF
+2014-0058,Globo FC,Ricardo Lopes,37,,normal,RSSSF
+2014-0058,Globo FC,Ricardo Lopes,67,,normal,RSSSF
+2014-0059,Globo FC,Ricardo Lopes,35,,normal,RSSSF
+2014-0060,Coríntians-RN,Wilson,87,,normal,RSSSF
+2014-0060,Coríntians-RN,Lê,90,,normal,RSSSF
+2014-0060,Alecrim,Quirino,80,,normal,RSSSF
+2014-0061,Potiguar,Rayllan,20,,normal,RSSSF
+2014-0061,Potiguar,Rogério,61,,normal,RSSSF
+2014-0061,ABC,Lúcio Curió,32,,normal,RSSSF
+2014-0062,América-RN,Dener,35,,normal,RSSSF
+2014-0062,América-RN,Adriano Pardal,37,,normal,RSSSF
+2014-0062,América-RN,Adriano Pardal,63,,normal,RSSSF
+2014-0062,América-RN,Rodrigo Pimpão,60,,normal,RSSSF
+2014-0062,Baraúnas,Catê,35,,normal,RSSSF
+2014-0062,Baraúnas,Lima,67,,penalti,RSSSF
+2014-0063,Santa Cruz-RN,Maiquel,81,,normal,RSSSF
+2014-0064,Globo FC,Rael,45,1,normal,RSSSF
+2014-0064,Globo FC,Ricardo Lopes,54,,normal,RSSSF
+2014-0065,ABC,Moisés,7,,normal,RSSSF
+2014-0065,ABC,Octávio,75,,normal,RSSSF
+2014-0065,ABC,Octávio,80,,normal,RSSSF
+2014-0067,América-RN,Dener,27,,normal,RSSSF
+2014-0067,América-RN,Arthur Maia,44,,normal,RSSSF
+2014-0068,Coríntians-RN,Ebinho,16,,normal,RSSSF
+2014-0068,Coríntians-RN,Ebinho,62,,normal,RSSSF
+2014-0068,Coríntians-RN,Wilson,26,,normal,RSSSF
+2014-0068,Coríntians-RN,Leleu,37,,normal,RSSSF
+2014-0068,Potiguar,Marcelo Paraiba,52,,normal,RSSSF
+2014-0069,Alecrim,Quirino,16,,normal,RSSSF
+2014-0069,Alecrim,Pedro Ivo,88,,normal,RSSSF
+2014-0070,ABC,Daniel Paulista,5,,normal,RSSSF
+2014-0070,ABC,Lúcio Curió,16,,normal,RSSSF
+2014-0070,ABC,Lúcio Curió,45,2,normal,RSSSF
+2014-0070,ABC,Octávio,54,,normal,RSSSF
+2014-0070,Coríntians-RN,Rogerinho,40,,normal,RSSSF
+2014-0071,Santa Cruz-RN,Rivaldo,44,,penalti,RSSSF
+2014-0071,América-RN,Cléber,5,,normal,RSSSF
+2014-0071,América-RN,Max,86,,penalti,RSSSF
+2014-0072,Santa Cruz-RN,Val,30,,normal,RSSSF
+2014-0072,Potiguar,Giovani Carioca,10,,normal,RSSSF
+2014-0072,Potiguar,Giovani Carioca,89,,normal,RSSSF
+2014-0072,Potiguar,Neilson,68,,normal,RSSSF
+2014-0073,América-RN,Arthur Maia,28,,normal,RSSSF
+2014-0073,América-RN,Max,58,,normal,RSSSF
+2014-0073,Alecrim,Felipe Moreira,45,1,normal,RSSSF
+2014-0074,Baraúnas,Paraíba,44,,falta,RSSSF
+2014-0074,Baraúnas,Vaninho,52,,normal,RSSSF
+2014-0074,Baraúnas,Alan,79,,normal,RSSSF
+2014-0074,Coríntians-RN,Charles,74,,normal,RSSSF
+2014-0075,ABC,Patrick,77,,falta,RSSSF
+2014-0076,Coríntians-RN,Coruja,56,,normal,RSSSF
+2014-0076,Santa Cruz-RN,Val,75,,normal,RSSSF
+2014-0076,Santa Cruz-RN,Maurício Pantera,90,,penalti,RSSSF
+2014-0077,Alecrim,Felipe Moreira,31,,normal,RSSSF
+2014-0078,Baraúnas,Glaubinho,55,,normal,RSSSF
+2014-0078,Potiguar,Rayllan,68,,normal,RSSSF
+2014-0078,Potiguar,Vavá,81,,normal,RSSSF
+2014-0079,América-RN,Valber,90,3,normal,RSSSF
+2014-0080,Coríntians-RN,Ebinho,43,,normal,RSSSF
+2014-0080,Coríntians-RN,Ebinho,75,,normal,RSSSF
+2014-0080,Coríntians-RN,Gaúcho,77,,normal,RSSSF
+2014-0080,América-RN,Dener,4,,normal,RSSSF
+2014-0080,América-RN,Max,28,,normal,RSSSF
+2014-0080,América-RN,Max,84,,normal,RSSSF
+2014-0080,América-RN,Rodrigo Pimpão,64,,normal,RSSSF
+2014-0081,ABC,Octávio,3,,normal,RSSSF
+2014-0081,ABC,Lúcio Flávio,57,,normal,RSSSF
+2014-0081,ABC,Lúcio Flávio,70,,normal,RSSSF
+2014-0081,Santa Cruz-RN,Fernandes,37,,normal,RSSSF
+2014-0082,Alecrim,Diego Piraju,5,,normal,RSSSF
+2014-0082,Alecrim,Matheus,31,,normal,RSSSF
+2014-0082,Alecrim,Rodrigo,88,,normal,RSSSF
+2014-0082,Baraúnas,Wendel,10,,normal,RSSSF
+2014-0082,Baraúnas,Vítor,87,,normal,RSSSF
+2014-0083,Potiguar,Sávio,39,,normal,RSSSF
+2014-0083,América-RN,Adriano Pardal,53,,normal,RSSSF
+2014-0084,Potiguar,Sávio,12,,normal,RSSSF
+2014-0084,Globo FC,Odair,48,,normal,RSSSF
+2014-0085,Globo FC,Renatinho Potiguar,13,,normal,RSSSF
+2014-0085,América-RN,Max,54,,normal,RSSSF
+2014-0085,América-RN,Max,69,,normal,RSSSF
+2017-0002,ASSU,Diego Lomba,25,,normal,RSSSF
+2017-0002,Potiguar,Lucy Júnior,10,,normal,RSSSF
+2017-0002,Potiguar,Josicley,90,3,normal,RSSSF
+2017-0003,ABC,Nando,35,,normal,RSSSF
+2017-0003,ABC,Nando,80,,normal,RSSSF
+2017-0004,Baraúnas,Beleu,66,,normal,RSSSF
+2017-0004,Baraúnas,Caio Dittmar,86,,penalti,RSSSF
+2017-0006,Globo FC,Romarinho,48,,normal,RSSSF
+2017-0006,Globo FC,Luisão,63,,normal,RSSSF
+2017-0006,Globo FC,Renatinho,90,,falta,RSSSF
+2017-0007,América-RN,Tony,87,,normal,RSSSF
+2017-0008,ASSU,Diego Lomba,31,,normal,RSSSF
+2017-0008,ASSU,Paulinho,83,,normal,RSSSF
+2017-0009,ABC,Romano,25,,falta,RSSSF
+2017-0010,Santa Cruz de Natal,Daniel Caiçara,34,,normal,RSSSF
+2017-0010,Globo FC,Bismarck,77,,normal,RSSSF
+2017-0011,Alecrim,Léo Bahia,68,,normal,RSSSF
+2017-0011,ASSU,Romeu,51,,normal,RSSSF
+2017-0012,Potiguar,Cleiton Júnior,18,,normal,RSSSF
+2017-0012,Baraúnas,Gabriel,31,,normal,RSSSF
+2017-0012,Baraúnas,Caio Dittmar,87,,normal,RSSSF
+2017-0013,Alecrim,Moisés,28,,normal,RSSSF
+2017-0013,Alecrim,Léo Bahia,33,,normal,RSSSF
+2017-0013,Potiguar,Cleiton Júnior,51,,normal,RSSSF
+2017-0013,Potiguar,Giovanni,80,,normal,RSSSF
+2017-0014,ABC,Nando,3,,normal,RSSSF
+2017-0014,ABC,Nando,80,,normal,RSSSF
+2017-0014,ABC,Erivélton,21,,normal,RSSSF
+2017-0014,ABC,Gegê,76,,normal,RSSSF
+2017-0014,Santa Cruz de Natal,Victor,9,,normal,RSSSF
+2017-0015,ASSU,Diego Lomba,29,,normal,RSSSF
+2017-0016,Globo FC,Renatinho Carioca,23,,normal,RSSSF
+2017-0016,Globo FC,Renatinho Carioca,83,,falta,RSSSF
+2017-0017,ASSU,Paulinho,73,,normal,RSSSF
+2017-0017,ABC,Erivélton,90,3,normal,RSSSF
+2017-0018,América-RN,Marcos Júnior,19,,normal,RSSSF
+2017-0018,América-RN,Tony,24,,normal,RSSSF
+2017-0018,Alecrim,Léo Bahia,9,,normal,RSSSF
+2017-0019,Globo FC,Renatinho Carioca,61,,normal,RSSSF
+2017-0020,Baraúnas,Beleu,28,,normal,RSSSF
+2017-0020,Baraúnas,Gabriel Maia,67,,normal,RSSSF
+2017-0021,Santa Cruz de Natal,Thiago Barra,65,,normal,RSSSF
+2017-0021,Alecrim,Léo Bahia,39,,normal,RSSSF
+2017-0021,Alecrim,Renato,72,,normal,RSSSF
+2017-0022,ASSU,Diego Lomba,52,,normal,RSSSF
+2017-0022,Globo FC,Renatinho Carioca,82,,normal,RSSSF
+2017-0023,ABC,Caio Mancha,18,,normal,RSSSF
+2017-0023,ABC,Caio Mancha,75,,normal,RSSSF
+2017-0023,ABC,Echeverría,20,,normal,RSSSF
+2017-0023,ABC,Echeverría,90,1,normal,RSSSF
+2017-0023,ABC,Levy,77,,normal,RSSSF
+2017-0023,Potiguar,Giovanni,46,,normal,RSSSF
+2017-0024,América-RN,Tony,38,,normal,RSSSF
+2017-0025,Alecrim,Léo Bahia,12,,normal,RSSSF
+2017-0025,Alecrim,Léo Bahia,83,,normal,RSSSF
+2017-0025,ABC,Fábio Gama,6,,normal,RSSSF
+2017-0025,ABC,Fábio Gama,43,,normal,RSSSF
+2017-0025,ABC,Dalberto,18,,normal,RSSSF
+2017-0026,Potiguar,Du Paraíba,,,normal,RSSSF
+2017-0026,Potiguar,Cláudio Baiano,,,normal,RSSSF
+2017-0026,Santa Cruz de Natal,Índio Oliveira,,,normal,RSSSF
+2017-0027,América-RN,Raul,9,,normal,RSSSF
+2017-0027,América-RN,Tony,36,,normal,RSSSF
+2017-0027,América-RN,Marcelinho,79,,normal,RSSSF
+2017-0027,América-RN,Marcos Júnior,82,,normal,RSSSF
+2017-0027,ASSU,Dedé Macaíba,65,,normal,RSSSF
+2017-0028,Globo FC,Luisão,5,,normal,RSSSF
+2017-0029,Globo FC,Luisão,2,,normal,RSSSF
+2017-0029,ABC,Jamerson,18,,contra,RSSSF
+2017-0030,Globo FC,Renatinho Carioca,45,,falta,RSSSF
+2017-0030,Globo FC,Renatinho Carioca,90,,normal,RSSSF
+2017-0032,Potiguar,Robert,18,,penalti,RSSSF
+2017-0032,Potiguar,Du Paraíba,30,,normal,RSSSF
+2017-0033,Baraúnas,Beleu,24,,normal,RSSSF
+2017-0033,Alecrim,Léo Bahia,49,,normal,RSSSF
+2017-0034,ASSU,Romeu,90,5,normal,RSSSF
+2017-0035,Alecrim,Moisés,33,,normal,RSSSF
+2017-0035,Globo FC,Pablo Oliveira,35,,normal,RSSSF
+2017-0035,Globo FC,Thiago Lima,52,,normal,RSSSF
+2017-0035,Globo FC,Bismarck,66,,normal,RSSSF
+2017-0036,Potiguar,Glaubinho,17,,normal,RSSSF
+2017-0036,Potiguar,Robert,19,,normal,RSSSF
+2017-0036,Potiguar,Luan,61,,normal,RSSSF
+2017-0036,América-RN,Giovanni,50,,normal,RSSSF
+2017-0038,Baraúnas,Ítalo Robben,11,,normal,RSSSF
+2017-0038,Baraúnas,Beleu,35,,falta,RSSSF
+2017-0038,Potiguar,Robert,33,,normal,RSSSF
+2017-0038,Potiguar,Robert,84,,normal,RSSSF
+2017-0039,ASSU,Vanderley,64,,normal,RSSSF
+2017-0039,ASSU,Fábio Faquinha,83,,normal,RSSSF
+2017-0039,Alecrim,Moisés,3,,normal,RSSSF
+2017-0040,ABC,Richardson,53,,contra,RSSSF
+2017-0040,ABC,Cleiton Potiguar,18,,falta,RSSSF
+2017-0040,ABC,Gegê,41,,normal,RSSSF
+2017-0040,ABC,Gegê,90,3,normal,RSSSF
+2017-0040,América-RN,Paulão,56,,normal,RSSSF
+2017-0041,ABC,Nando,21,,normal,RSSSF
+2017-0041,ABC,Nando,67,,normal,RSSSF
+2017-0041,ABC,Marques,87,,normal,RSSSF
+2017-0043,América-RN,Tony,25,,normal,RSSSF
+2017-0043,América-RN,Tony,29,,penalti,RSSSF
+2017-0043,Globo FC,Jamerson,5,,normal,RSSSF
+2017-0043,Globo FC,Romarinho,70,,penalti,RSSSF
+2017-0044,ASSU,Almir,84,,normal,RSSSF
+2017-0045,ABC,Márcio Passos,45,,normal,RSSSF
+2017-0046,ABC,Gegê,2,,normal,RSSSF
+2017-0046,ABC,Caio Mancha,76,,normal,RSSSF
+2017-0046,ASSU,Fábio Faquinha,30,,normal,RSSSF
+2017-0047,Globo FC,Bismarck,31,,normal,RSSSF
+2017-0047,Globo FC,Thiago Lima,81,,normal,RSSSF
+2017-0047,Globo FC,Romarinho,88,,normal,RSSSF
+2017-0048,Baraúnas,Deivinho,50,,normal,RSSSF
+2017-0048,Santa Cruz de Natal,Mael,43,,normal,RSSSF
+2017-0048,Santa Cruz de Natal,Jean Natal,57,,normal,RSSSF
+2017-0049,Alecrim,Xilu,28,,normal,RSSSF
+2017-0049,América-RN,Daniel Morais,77,,normal,RSSSF
+2017-0049,América-RN,Daniel Morais,81,,normal,RSSSF
+2017-0050,ABC,Gegê,16,,normal,RSSSF
+2017-0050,ABC,Gegê,29,,normal,RSSSF
+2017-0050,Baraúnas,Capacete,13,,normal,RSSSF
+2017-0051,Potiguar,Wellington,28,,normal,RSSSF
+2017-0051,Potiguar,Tarrafas,36,,normal,RSSSF
+2017-0051,Potiguar,Josicley,67,,normal,RSSSF
+2017-0051,ABC,Caio Mancha,15,,normal,RSSSF
+2017-0051,ABC,Echeverría,56,,normal,RSSSF
+2017-0052,Santa Cruz de Natal,Jean Natal,45,3,normal,RSSSF
+2017-0053,América-RN,Daniel Morais,3,,normal,RSSSF
+2017-0053,América-RN,Richardson,34,,normal,RSSSF
+2017-0053,América-RN,Dija Baiano,59,,normal,RSSSF
+2017-0053,Baraúnas,Gabriel Maia,12,,normal,RSSSF
+2017-0053,Baraúnas,Capacete,35,,normal,RSSSF
+2017-0053,Baraúnas,Ítalo,83,,normal,RSSSF
+2017-0054,ASSU,Romeu,65,,normal,RSSSF
+2017-0056,Potiguar,Sabão,17,,normal,RSSSF
+2017-0056,Potiguar,Hugo,87,,normal,RSSSF
+2017-0057,ABC,Marques,73,,normal,RSSSF
+2017-0057,ABC,Gegê,89,,normal,RSSSF
+2017-0057,Alecrim,Léo Bahia,58,,normal,RSSSF
+2017-0058,América-RN,Daniel Morais,70,,normal,RSSSF
+2017-0058,América-RN,Daniel Morais,72,,penalti,RSSSF
+2017-0059,ABC,Joseph,67,,contra,RSSSF
+2017-0059,ABC,Nando,30,,normal,RSSSF
+2017-0059,ABC,Gegê,55,,normal,RSSSF
+2017-0059,ABC,Erivélton,59,,normal,RSSSF
+2017-0060,ABC,Nando,49,,normal,RSSSF
+2017-0060,ABC,Nando,71,,normal,RSSSF
+2017-0060,Potiguar,Luan,89,,normal,RSSSF
+2017-0061,ABC,Echeverría,49,,normal,RSSSF
+2024-0001,Potyguar Seridoense,Janio Daniel,34,,normal,RSSSF
+2024-0001,Potyguar Seridoense,Janio Daniel,54,,normal,RSSSF
+2024-0001,Potyguar Seridoense,Jefinho,59,,normal,RSSSF
+2024-0001,Potyguar Seridoense,Renan,61,,normal,RSSSF
+2024-0003,Santa Cruz de Natal,Paulinho,11,,normal,RSSSF
+2024-0003,Globo FC,Everton,35,,normal,RSSSF
+2024-0004,América-RN,Matheuzinho,44,,normal,RSSSF
+2024-0005,Santa Cruz de Natal,Cleiton,63,,normal,RSSSF
+2024-0005,Santa Cruz de Natal,Lucas Rodrigues,65,,normal,RSSSF
+2024-0006,América-RN,Gustavo Ramos,4,,normal,RSSSF
+2024-0007,América-RN,Souza,53,,normal,RSSSF
+2024-0007,América-RN,Brener,69,,contra,RSSSF
+2024-0007,América-RN,Rafinha,74,,normal,RSSSF
+2024-0007,América-RN,Giovani,78,,normal,RSSSF
+2024-0008,Santa Cruz de Natal,Igor,56,,normal,RSSSF
+2024-0009,América-RN,Salazar,9,,normal,RSSSF
+2024-0009,América-RN,Giovani Albuquerque,14,,normal,RSSSF
+2024-0009,América-RN,Souza,18,,normal,RSSSF
+2024-0009,América-RN,Souza,53,,normal,RSSSF
+2024-0009,América-RN,Rodriguinho,29,,normal,RSSSF
+2024-0009,América-RN,Gustavo Henrique,65,,normal,RSSSF
+2024-0009,América-RN,Marcos Ytalo,72,,normal,RSSSF
+2024-0010,Santa Cruz de Natal,Rafael Mandacaru,76,,normal,RSSSF
+2024-0010,Santa Cruz de Natal,Paulinho,82,,normal,RSSSF
+2024-0010,Santa Cruz de Natal,Paulinho,90,2,normal,RSSSF
+2024-0010,Santa Cruz de Natal,Wesley,88,,normal,RSSSF
+2024-0011,Globo FC,Fillipi Pires,63,,normal,RSSSF
+2024-0011,Globo FC,Renilson,70,,normal,RSSSF
+2024-0011,Potyguar Seridoense,Anderson Soares,61,,normal,RSSSF
+2024-0012,Santa Cruz de Natal,Vitinho,32,,normal,RSSSF
+2024-0012,Santa Cruz de Natal,Paulinho,51,,normal,RSSSF
+2024-0012,América-RN,Guilherme Guedes,44,,normal,RSSSF
+2024-0012,América-RN,Souza,68,,normal,RSSSF
+2024-0013,Baraúnas,Cleilton,54,,normal,RSSSF
+2024-0013,Baraúnas,Wester,89,,normal,RSSSF
+2024-0014,Potiguar,Walber,42,,normal,RSSSF
+2024-0014,Baraúnas,Gabriel,74,,normal,RSSSF
+2024-0014,Baraúnas,Cleilton,82,,normal,RSSSF
+2024-0015,ABC,Wallyson,28,,normal,RSSSF
+2024-0015,ABC,Diego Jardel,66,,normal,RSSSF
+2024-0015,ABC,Diego Jardel,79,,normal,RSSSF
+2024-0015,ABC,Parraguez,74,,normal,RSSSF
+2024-0015,ABC,Léo Guerra,81,,normal,RSSSF
+2024-0015,ABC,Richardson,87,,normal,RSSSF
+2024-0016,Força e Luz-RN,Lucas Bala,45,2,normal,RSSSF
+2024-0016,ABC,Wallyson,85,,normal,RSSSF
+2024-0017,Baraúnas,Léo Bahia,61,,normal,RSSSF
+2024-0017,Potiguar,Sampaio,59,,normal,RSSSF
+2024-0017,Potiguar,Marco Antônio,90,1,normal,RSSSF
+2024-0018,ABC,Ruan,1,,normal,RSSSF
+2024-0018,ABC,Daniel Cruz,25,,normal,RSSSF
+2024-0019,Potiguar,Sampaio,1,,normal,RSSSF
+2024-0019,Potiguar,Sampaio,26,,normal,RSSSF
+2024-0019,Potiguar,Walber,13,,normal,RSSSF
+2024-0020,Potiguar,Pecel,45,4,normal,RSSSF
+2024-0020,Potiguar,Pecel,67,,normal,RSSSF
+2024-0020,ABC,Daniel Cruz,11,,normal,RSSSF
+2024-0020,ABC,Randerson,39,,normal,RSSSF
+2024-0020,ABC,Léo Guerra,40,,normal,RSSSF
+2024-0021,Força e Luz-RN,João Pedro,42,,normal,RSSSF
+2024-0021,Força e Luz-RN,Luiz Guilherme,90,,normal,RSSSF
+2024-0021,Potiguar,Sampaio,39,,normal,RSSSF
+2024-0022,ABC,Léo Guerra,43,,normal,RSSSF
+2024-0023,Força e Luz-RN,Luiz Guilherme,90,3,normal,RSSSF
+2024-0023,Baraúnas,Wester,76,,normal,RSSSF
+2024-0023,Baraúnas,Everton Cabaré,83,,normal,RSSSF
+2024-0024,ABC,Douglas Skilo,39,,normal,RSSSF
+2024-0025,ABC,Daniel Cruz,36,,normal,RSSSF
+2024-0025,ABC,Walfrido,65,,normal,RSSSF
+2024-0025,Santa Cruz de Natal,Paulinho,7,,normal,RSSSF
+2024-0025,Santa Cruz de Natal,Paulinho,32,,normal,RSSSF
+2024-0026,América-RN,Ferreira,2,,normal,RSSSF
+2024-0026,América-RN,Gustavo Henrique,43,,normal,RSSSF
+2024-0026,América-RN,Rodriguinho,90,2,normal,RSSSF
+2024-0028,Globo FC,Guila,62,,normal,RSSSF
+2024-0028,Força e Luz-RN,João Pedro,15,,normal,RSSSF
+2024-0029,Santa Cruz de Natal,Paulinho,33,,normal,RSSSF
+2024-0029,Santa Cruz de Natal,Erick,60,,normal,RSSSF
+2024-0029,Potiguar,Marco Antônio,61,,normal,RSSSF
+2024-0029,Potiguar,Douglas Santos,67,,normal,RSSSF
+2024-0029,Potiguar,Wilson Potiguar,87,,normal,RSSSF
+2024-0030,ABC,Diego Jardel,46,,normal,RSSSF
+2024-0030,ABC,Diego Jardel,61,,normal,RSSSF
+2024-0030,Potyguar Seridoense,Jânio Daniel,14,,normal,RSSSF
+2024-0030,Potyguar Seridoense,Mikael Mendes,45,6,normal,RSSSF
+2024-0032,Força e Luz-RN,Lucas Bala,80,,normal,RSSSF
+2024-0032,Santa Cruz de Natal,Paulinho,65,,normal,RSSSF
+2024-0032,Santa Cruz de Natal,Paulinho,90,6,normal,RSSSF
+2024-0033,Potyguar Seridoense,Mikael,26,,normal,RSSSF
+2024-0033,Potyguar Seridoense,Jânio Daniel,45,3,normal,RSSSF
+2024-0033,Baraúnas,Ferrugem,31,,normal,RSSSF
+2024-0033,Baraúnas,Ferrugem,35,,normal,RSSSF
+2024-0033,Baraúnas,Ferrugem,48,,normal,RSSSF
+2024-0033,Baraúnas,Everton,39,,normal,RSSSF
+2024-0034,Potiguar,Sampaio,90,8,normal,RSSSF
+2024-0036,Baraúnas,Everton Cabaré,9,,normal,RSSSF
+2024-0036,Baraúnas,Everton Cabaré,77,,normal,RSSSF
+2024-0036,Baraúnas,Marcelo Júnior,18,,normal,RSSSF
+2024-0036,Baraúnas,Marcelo Júnior,32,,normal,RSSSF
+2024-0037,Força e Luz-RN,Wagner Carioca,80,,normal,RSSSF
+2024-0037,América-RN,Gustavo Ramos,14,,normal,RSSSF
+2024-0037,América-RN,Nikola,34,,contra,RSSSF
+2024-0037,América-RN,Rafinha,36,,normal,RSSSF
+2024-0037,América-RN,Rafinha,88,,normal,RSSSF
+2024-0038,Potiguar,Talisson,39,,normal,RSSSF
+2024-0038,Potiguar,Wilson Potiguar,41,,normal,RSSSF
+2024-0039,Santa Cruz de Natal,Matheus Bambu,32,,normal,RSSSF
+2024-0041,Potyguar Seridoense,Mikael Mendes,37,,normal,RSSSF
+2024-0041,Força e Luz-RN,Robinho,27,,normal,RSSSF
+2024-0042,América-RN,Rafinha,14,,normal,RSSSF
+2024-0042,Potiguar,Talisson,65,,normal,RSSSF
+2024-0043,Baraúnas,Everton,5,,normal,RSSSF
+2024-0043,Santa Cruz de Natal,Paulinho,31,,normal,RSSSF
+2024-0044,Santa Cruz de Natal,Victor,78,,normal,RSSSF
+2024-0044,Santa Cruz de Natal,Victor,81,,normal,RSSSF
+2024-0045,Potiguar,Wilson Potiguar,18,,normal,RSSSF
+2024-0045,América-RN,Gustavo Henrique,2,,normal,RSSSF
+2024-0045,América-RN,Souza,28,,normal,RSSSF
+2024-0045,América-RN,Rafinha,33,,normal,RSSSF
+2024-0046,América-RN,Salazar,87,,normal,RSSSF
+2026-0001,América-RN,Salatiel,4,,normal,RSSSF
+2026-0001,América-RN,Joãozinho,70,,normal,RSSSF
+2026-0001,América-RN,Heliardo,86,,normal,RSSSF
+2026-0001,América-RN,Antônio Villa,90,2,normal,RSSSF
+2026-0001,Potyguar Seridoense,Charles,68,,contra,RSSSF
+2026-0002,QFC,Marlon Anthony,24,,contra,RSSSF
+2026-0003,Potiguar,Erick Landini,37,,normal,RSSSF
+2026-0004,ABC,João Diogo,13,,normal,RSSSF
+2026-0004,ABC,Édson,49,,normal,RSSSF
+2026-0005,Laguna,Noninha,60,,normal,RSSSF
+2026-0005,QFC,Diego Costa,19,,normal,RSSSF
+2026-0005,QFC,Raphael,55,,normal,RSSSF
+2026-0005,QFC,Paulinho,90,1,normal,RSSSF
+2026-0005,QFC,Paulinho,90,6,normal,RSSSF
+2026-0006,Potyguar Seridoense,Robertinho,86,,normal,RSSSF
+2026-0006,Santa Cruz de Natal,Leonardo Tiba,62,,normal,RSSSF
+2026-0006,Santa Cruz de Natal,Leonardo Tiba,68,,normal,RSSSF
+2026-0006,Santa Cruz de Natal,Leonardo Tiba,90,6,normal,RSSSF
+2026-0007,ABC,Édson,56,,normal,RSSSF
+2026-0007,ABC,Lucas Souza,59,,normal,RSSSF
+2026-0008,Globo FC,Kaká,10,,normal,RSSSF
+2026-0008,América-RN,Alexandre Aruá,7,,normal,RSSSF
+2026-0008,América-RN,Alexandre Aruá,74,,normal,RSSSF
+2026-0008,América-RN,Iarley,16,,normal,RSSSF
+2026-0008,América-RN,Iarley,60,,normal,RSSSF
+2026-0010,ABC,Geilson,39,,normal,RSSSF
+2026-0010,ABC,Thiaguinho,45,,normal,RSSSF
+2026-0010,ABC,Lucas Marques,57,,normal,RSSSF
+2026-0010,ABC,Igor Bahia,71,,normal,RSSSF
+2026-0010,ABC,Édson,82,,normal,RSSSF
+2026-0011,Potyguar Seridoense,Hugo de Oliveira,53,,normal,RSSSF
+2026-0012,América-RN,Salatiel,6,,normal,RSSSF
+2026-0012,América-RN,Souza,17,,normal,RSSSF
+2026-0012,América-RN,Alexandre Aruá,27,,normal,RSSSF
+2026-0012,América-RN,Evandro,41,,normal,RSSSF
+2026-0012,Laguna,Erivelton,45,3,normal,RSSSF
+2026-0014,Laguna,Emmanuel,32,,normal,RSSSF
+2026-0014,Laguna,Morán,43,,normal,RSSSF
+2026-0014,Laguna,João Andrade,47,,normal,RSSSF
+2026-0014,Laguna,João Andrade,63,,normal,RSSSF
+2026-0014,Laguna,Kaiky Silva,83,,normal,RSSSF
+2026-0014,Globo FC,Baeca,86,,normal,RSSSF
+2026-0015,Santa Cruz de Natal,Natan Masiero,45,3,normal,RSSSF
+2026-0015,QFC,Vitinho,27,,normal,RSSSF
+2026-0015,QFC,Victor Souza,58,,normal,RSSSF
+2026-0015,QFC,Paulinho,74,,normal,RSSSF
+2026-0015,QFC,Paulinho,88,,normal,RSSSF
+2026-0016,Potiguar,Erick Landini,68,,normal,RSSSF
+2026-0016,Potiguar,Pedro Furlan,84,,normal,RSSSF
+2026-0017,Potiguar,Adriano Babi,54,,normal,RSSSF
+2026-0018,América-RN,Alexandre Aruá,85,,normal,RSSSF
+2026-0019,Potyguar Seridoense,Fechale Tchagnao,32,,normal,RSSSF
+2026-0019,Potyguar Seridoense,Robertinho,38,,normal,RSSSF
+2026-0019,ABC,Igor Bahia,72,,penalti,RSSSF
+2026-0019,ABC,Igor Bahia,76,,penalti,RSSSF
+2026-0019,ABC,Wallyson,78,,normal,RSSSF
+2026-0019,ABC,Cayo Tenório,86,,normal,RSSSF
+2026-0020,Globo FC,Murilo,48,,normal,RSSSF
+2026-0020,Globo FC,Jairon,86,,normal,RSSSF
+2026-0020,Santa Cruz de Natal,Tallison,23,,normal,RSSSF
+2026-0020,Santa Cruz de Natal,Ricardo Santana,56,,normal,RSSSF
+2026-0021,Santa Cruz de Natal,Tallison,2,,normal,RSSSF
+2026-0021,Santa Cruz de Natal,Luís Felipe,3,,normal,RSSSF
+2026-0021,Santa Cruz de Natal,Ricardo Santana,90,5,normal,RSSSF
+2026-0021,Laguna,Morán,34,,normal,RSSSF
+2026-0021,Laguna,Euller Silva,35,,normal,RSSSF
+2026-0021,Laguna,Euller Silva,73,,normal,RSSSF
+2026-0022,QFC,Carlos Junio,26,,normal,RSSSF
+2026-0022,QFC,Paulinho,32,,normal,RSSSF
+2026-0022,QFC,Diego Costa,83,,normal,RSSSF
+2026-0022,QFC,Beto,90,4,penalti,RSSSF
+2026-0022,Potyguar Seridoense,Fechale Tchagnao,66,,normal,RSSSF
+2026-0023,ABC,Thalissinho,35,,normal,RSSSF
+2026-0023,ABC,Igor Bahia,90,4,normal,RSSSF
+2026-0023,Globo FC,Murilo,50,,normal,RSSSF
+2026-0023,Globo FC,Breno,60,,normal,RSSSF
+2026-0025,Potiguar,Alexandre Talento,25,,normal,RSSSF
+2026-0025,Potiguar,Natanael,33,,normal,RSSSF
+2026-0025,Potiguar,S. Lerma,87,,normal,RSSSF
+2026-0025,Globo FC,Murilo,10,,normal,RSSSF
+2026-0026,ABC,Thiaguinho,45,4,normal,RSSSF
+2026-0026,QFC,Israel,61,,normal,RSSSF
+2026-0028,Laguna,Erivelton,23,,normal,RSSSF
+2026-0028,Laguna,Noninha,78,,normal,RSSSF
+2026-0028,Potyguar Seridoense,Nino,35,,normal,RSSSF
+2026-0028,Potyguar Seridoense,Neto,65,,normal,RSSSF
+2026-0029,Santa Cruz de Natal,Tálisson Cauã,49,,normal,RSSSF
+2026-0029,QFC,Diego Costa,45,3,normal,RSSSF
+2026-0031,QFC,Paulinho,28,,normal,RSSSF
+2026-0031,QFC,Wellington,90,1,normal,RSSSF
+2026-0032,Potiguar,Adriano Babi,24,,normal,RSSSF
+2026-0033,Potiguar,Adriano Babi,38,,normal,RSSSF
+2026-0033,América-RN,Salatiel,51,,normal,RSSSF
+2026-0033,América-RN,Cassiano,62,,normal,RSSSF
+2026-0033,América-RN,Wellington Tanque,90,3,normal,RSSSF
+2026-0034,QFC,Vítor,87,,normal,RSSSF
+2026-0034,ABC,João Diogo,37,,normal,RSSSF
+2026-0034,ABC,Thiaguinho,57,,normal,RSSSF
+2026-0034,ABC,Igor Bahia,78,,normal,RSSSF
+2026-0035,ABC,Thiaguinho,19,,normal,RSSSF
+2026-0035,ABC,Bruno Leite,23,,normal,RSSSF
+2026-0035,ABC,Lima,86,,normal,RSSSF
+2026-0035,QFC,Paulinho,52,,normal,RSSSF
+2026-0036,América-RN,Ricardo Lopes,35,,penalti,RSSSF
+2026-0036,Potiguar,Mateus,14,,normal,RSSSF
+2026-0037,América-RN,Cassiano,40,,normal,RSSSF
+2026-0037,ABC,Lima,90,7,normal,RSSSF
+2026-0038,ABC,Wallyson,74,,normal,RSSSF
+2026-0038,América-RN,Renzo,85,,normal,RSSSF

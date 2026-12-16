@@ -1,0 +1,172 @@
+{
+ "jogos_registrados": "20",
+ "jogos_com_resultado": "19",
+ "gols": "105",
+ "completude": "67.11",
+ "campeao": "ABC",
+ "artilheiro": "Tico (ABC) 11 gols",
+ "observacoes": "Pesquisa: Ricardo Amaral",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1945-05-06",
+   "mandante": "Santa Cruz FC",
+   "placar": "12-1",
+   "visitante": "América",
+   "nota": "[Toninho (5), Lazito (4), Muzico (2), Biá | Viana]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-05-13",
+   "mandante": "ABC",
+   "placar": "4-1",
+   "visitante": "Atlético",
+   "nota": "[Zé Leão (2), Hermínio, Reinaldo | Valtinho]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-05-20",
+   "mandante": "América",
+   "placar": "2-3",
+   "visitante": "Alecrim",
+   "nota": "[Hélio, Viana | Perequeté (2), Vieira]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-05-27",
+   "mandante": "ABC",
+   "placar": "2-2",
+   "visitante": "Santa Cruz FC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-06-03",
+   "mandante": "Alecrim",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "nota": "[Barabau | Valtinho (3)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-06-10",
+   "mandante": "ABC",
+   "placar": "5-1",
+   "visitante": "América",
+   "nota": "[Morais (2), Zé Leão, Tico, Pajeú | Ferreira]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-06-17",
+   "mandante": "Santa Cruz FC",
+   "placar": "2-3",
+   "visitante": "Alecrim",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-07-08",
+   "mandante": "América",
+   "placar": "5-3",
+   "visitante": "Atlético",
+   "nota": "[Natanael (3), Clóvis, Viana | Edmilson (contra), Valtinho, Nelson] [ABC conquistou o 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-07-22",
+   "mandante": "ABC",
+   "placar": "4-4",
+   "visitante": "Alecrim",
+   "nota": "[Tico, Albano, Zé Leão, Morais | Veiga (2), Chicanga (2)] [ABC conquistou o 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-07-29",
+   "mandante": "Santa Cruz FC",
+   "placar": "-",
+   "visitante": "Atlético",
+   "nota": "[Dúvida] [Provavelmente foi cancelado]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-09-09",
+   "mandante": "América",
+   "placar": "3-2",
+   "visitante": "Santa Cruz FC",
+   "nota": "[Viana, Natanael, Domício | Lima, Lázaro]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-09-16",
+   "mandante": "Atlético",
+   "placar": "0-6",
+   "visitante": "ABC",
+   "nota": "[Geraldo (3), Albano (2), Tico]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-09-23",
+   "mandante": "Alecrim",
+   "placar": "2-3",
+   "visitante": "América",
+   "nota": "[Veiga, Manoel | Stefenson (2), Viana]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-09-30",
+   "mandante": "Santa Cruz FC",
+   "placar": "2-2",
+   "visitante": "ABC",
+   "nota": "[Gonzaga, Luisinho | Geraldo, Petronilo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-10-07",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Alecrim",
+   "nota": "[Veiga]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-10-14",
+   "mandante": "América",
+   "placar": "1-8",
+   "visitante": "ABC",
+   "nota": "[Domício | Euclides (2), Albano, Tico (4), Pajeú]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-10-21",
+   "mandante": "Alecrim",
+   "placar": "0-3",
+   "visitante": "Santa Cruz FC",
+   "nota": "[Zé Ferreira (2), Zeno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-10-28",
+   "mandante": "Atlético",
+   "placar": "1-6",
+   "visitante": "América",
+   "nota": "[Nelson | Domício (2), Viana (2), Natanael, Stefenson]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-11-04",
+   "mandante": "Alecrim",
+   "placar": "0-3",
+   "visitante": "ABC",
+   "nota": "[Albano (2), Geraldo] [ABC conquistou o 2º Turno e sagrou-se campeão]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-11-04",
+   "mandante": "Atlético",
+   "placar": "0-4",
+   "visitante": "Santa Cruz FC",
+   "nota": "[Piolho, Luisinho, Altair, Biá]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=92A235CF82E69EB3F666E2AD102DD493&lang=pt-br"
+}

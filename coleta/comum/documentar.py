@@ -28,7 +28,8 @@ AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
 COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "bra-sp-2", "bra-rj-1", "bra-mg-1", "bra-rs-1",
-               "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1", "bra-mt-1", "bra-am-1"]
+               "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1", "bra-mt-1", "bra-am-1",
+               "bra-rn-1"]
 
 # o que falta em cada competição (manter à mão; a ordem geral está em COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
@@ -305,6 +306,21 @@ PENDENCIAS: dict[str, list[str]] = {
         "as páginas do pacote vieram do site depois que ele voltou.",
         "Tabelas divergentes a explicar (68, contra 175 que batem; a maioria em 1976-1987). Autores dos gols: 26%. Cartões: "
         "só jogo a jogo, pela ficha do ogol.",
+    ],
+    "bra-rn-1": [
+        "Escopo de 16/12/2026: 1919 a 2026, 107 edições (fora 1918, não terminado, 1942, cancelado pela guerra, e 2027). 12 "
+        "edições sem jogos (1921-1926, 1935-1938, 1940, 1946), só com campeão e vice (importar.PODIO_SEM_JOGOS). 1925: título "
+        "dividido entre Alecrim e ABC (D-07). 1941 e 1945 pelo Futebol Nacional (D-60; sem página da RSSSF).",
+        "Vice pela maioria das três listas (RSSSF, Futebol Nacional e Wikipédia): VICE_PELA_WIKI, VICE_PELA_TABELA e "
+        "VICES_MANUAIS (1997, 1998, 2002). 1921 e 1924 sem vice (dividido ou sem acordo).",
+        "Identidade: o Centro Esportivo Natalense é o Atlético Potiguar; três Potiguar (Mossoró, Parnamirim e o Potyguar "
+        "Seridoense, de Currais Novos); o Santa Cruz de Natal até 1966 e o Força e Luz de 1932-1941 são clubes à parte (as "
+        "fichas do ogol são de 1965 e 1966); o CAP de 2000-2004 é o Atlético Piranhas. A revisar: o Natal Sport Club (1927) "
+        "e o Sport Club Natal (1928-1936), separados sem fonte que os junte.",
+        "Base do ogol: 2015, 2016, 2018-2023 (páginas da RSSSF incompletas; 2019 é a cópia de um site) e 2025 (sem página). "
+        "O ogol tem jogos de 2001 em diante.",
+        "Tabelas divergentes a explicar (131, contra 229 que batem; mais em 1981, 1987, 1988 e 1994). 45 casos de clube com 2 "
+        "jogos no mesmo dia. Autores dos gols: 15%. Cartões: só jogo a jogo, pela ficha do ogol.",
     ],
 }
 

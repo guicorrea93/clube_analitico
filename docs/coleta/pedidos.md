@@ -2239,3 +2239,50 @@ Para o agente de revisão (reconferir) e o agente 1 (recarregar). Continua a se�
 7. **Conferência:** os 10 estaduais reimportados, com teste de carga OK. **Pedido ao agente 1:** recarregar bra-ba-1,
    bra-ce-1, bra-go-1, bra-mg-1, bra-pa-1, bra-pe-1, bra-pr-1, bra-rj-1, bra-rs-1 e bra-sc-1.
 8. **Próximo:** a D-67, o CL4-022 e o RC5-009. O Potiguar só depois, com o ok do Guilherme.
+
+## Recado de fim de coleta — bra-rn-1 (Potiguar) — 16/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 16/12.
+
+1. **O que foi feito:**
+   - **Números:** 107 edições (1919 a 2026, sem 1918, 1942 e 2027), 95 com jogos e 12 só com campeão e vice; 5.725 jogos;
+     51 clubes (37 novos no banco); gols com autor: 15% (2.443 de 16.757); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesr/rn{ano}.htm`, 91 páginas de 1919 a 2024); ogol (jogos de 2001 a 2026, base em
+     2015, 2016, 2018 a 2023 e 2025); Futebol Nacional (1941 e 1945, D-60); Wikipédia pt (campeão e vice, 2ª fonte).
+   - **Código:** `coleta/bra-rn-1/`, copiado do Baiano. Leitor novo para a data dia/mês sem ano na frente do jogo
+     ("22/06 - América 3-0 ABC", "08-05 América 2-0 Potiguar-M"), e o ano de dois dígitos segue o século da temporada
+     (1927: "28/08/27" era lido como 2027).
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 107 edições, 5.725 jogos, 37 clubes novos, nenhuma trava.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-rn-1` (competição nova: nome curto "Potiguar", região RN);
+   - 1925 tem título dividido (`co_campeao` = ABC), como o Baiano de 1938;
+   - 1921 e 1924 sem vice;
+   - os W.O. vêm como "awd" sem gols (D-59 A), e 1929 tem dois jogos com os pontos dados fora de campo.
+5. **Decisões:**
+   - **Campeão:** pelas três listas, que concordam em todos os anos. Em 1921, 1924, 1928 e 1929 a Wikipédia diverge ou
+     diz "não concluído"; fica a RSSSF com o Futebol Nacional.
+   - **Vice:** por duas das três listas (VICE_PELA_WIKI, VICE_PELA_TABELA e VICES_MANUAIS: 1997 América, 1998 Baraúnas,
+     2002 ABC).
+   - **Identidade dos clubes:**
+     - o Centro Esportivo Natalense é o Atlético Potiguar (a RSSSF diz que mudou de nome);
+     - os três "Potiguar": Potiguar de Mossoró (3410), Potiguar de Parnamirim (15647, e o "Potiguar" sem cidade até
+       1964) e Potyguar Seridoense, de Currais Novos (3411);
+     - o "CAP" de 2000-2004 é o Clube Atlético Piranhas (83517), não o Atlético Potiguar.
+   - **Mudou em relação ao escopo:** o Santa Cruz de Natal até 1966 e o Força e Luz de 1932 a 1941 ficam como clubes à
+     parte ("Santa Cruz Esporte e Cultura" e "CS Força e Luz"). As fichas do ogol do Santa Cruz de Natal (71792) e do
+     Força e Luz (62251) dão a fundação em 1965 e 1966. A pesquisa do escopo supunha o mesmo Santa Cruz, porque a
+     Wikipédia liga os dois ao mesmo artigo. **Espera o Guilherme**, se ele preferir juntar.
+6. **O que não deu e pendências:**
+   - **Vice de 1921 e 1924:** a RSSSF dá o de 1921 dividido; para 1924 as três listas divergem (precisa de jornal).
+   - **Natal Sport Club (1927) e Sport Club Natal (1928-1936):** ficam separados, porque não há fonte que os junte.
+   - **Sem cidade:** Baependi, Baixa Verde, Monte Castelo e Racing.
+   - **2ª divisão, Torneio Início e taças:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:**
+   - as tabelas que não batem (131, contra 229 que batem), mais em 1981, 1987, 1988 e 1994. A página de 1987 tinha os
+     títulos dos turnos com a taça e o troféu, corrigidos à mão (`rsssf_rn1._POR_PAGINA`);
+   - 45 casos de clube com 2 jogos no mesmo dia;
+   - os anos de base ogol, contra as páginas parciais da RSSSF;
+   - os jogos sem data (1999 13, 2000 6, e poucos em outros anos).
+8. **Próximo campeonato:** o Paraibano (`bra-pb-1`, 16º do RNF), só com o ok do Guilherme. Antes dele, ainda faltam do
+   parecer de 11/12 a D-67, o CL4-022 e o RC5-009.
