@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -350,6 +350,25 @@ PENDENCIAS: dict[str, list[str]] = {
         "Sporting; Molepolole City Stars = Sharps Shooting Stars; MR Highlanders = BR Highlanders; Security Systems = "
         "Tsholofelo Rolling Boys; Union Flamengo Santos = Gabane Santos; separados: Orapa Wanderers e Orapa United (fusão "
         "de 2012), Boteti e Mokgosi Young Fighters. Nome com a cidade: Black Lions de Gaborone (o da Jamaica está na jam-1).",
+    ],
+    "sen-1": [
+        "1959/60 a 1988: quase só o campeão (a RSSSF não tem página da maioria dos anos; 1981 com a tabela final, 1982 e "
+        "1984 com o topo ou os pontos; 1971, 1979 e 1990 com o vice na lista). Fonte que resolveria: o arquivo da FSF ou "
+        "a imprensa de Dakar (Le Soleil).",
+        "1988/89 a 1998: jogos incompletos (rodadas que faltam, jogos só com o vencedor, tabelas sem alguns gols); 1988/89, "
+        "1992/93, 1997 e 1998 com a classificação só com os pontos. 2010/11 e 2011/12: os jogos vêm do ogol (a RSSSF só "
+        "traz as tabelas).",
+        "Decisões do Guilherme (16/12, opção A nas duas): antes da independência fora; 1965 (not awarded) e 2019/20 "
+        "(abandonado) sem campeão. 1966: vale a RSSSF (Saint-Louisienne), a Wikipédia dá o Olympique de Thiès (como a "
+        "D-44). A lista de campeões da Wikipédia en copia a da RSSSF.",
+        "Divergências que ficam (sem terceira fonte): 1995, 1999, 2000, 2005, 2010/11, 2023/24 e 2025/26 (1 a 2 gols); "
+        "2006/07: os 9 jogos com 0-2 para os dois (a tabela conta os gols). Artilheiros só nas 4 temporadas com duas "
+        "fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.",
+        "Identidade a conferir: ASC Jaraaf = Diaraf = Foyer France; Sonacos = Suneor (o SEIB separado: os dois na liga de "
+        "1988/89); Guédiawaye FC = GFC = Grand Yoff FC; US Ouakam = ESO; CSS = Assur; o ogol chama de Mbour Petite Cote o "
+        "Touré Kunda de 2010/11 e 2011/12; separados: Espoir de Saint-Louis e ASC La Linguère, Renaissance de Dakar e RS "
+        "Yoff, Touré Kunda e Mbour Petite Côte. Nomes com a cidade: AS Douanes de Dakar e ASC Police de Dakar (os da "
+        "Mauritânia estão na mtn-1).",
     ],
 }
 

@@ -1,0 +1,327 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1995-0145,ASC Jaraaf,Mamoune Diop,41,,normal,RSSSF
+1995-0145,ASC Jaraaf,Cissoko,112,,normal,RSSSF
+1995-0145,US Ouakam,Sène,35,,penalti,RSSSF
+1996-0104,Sonacos,Sidi Niang,36,,normal,RSSSF
+1996-0104,Sonacos,Cheikh Oumar Tall,49,,penalti,RSSSF
+1996-0104,Sonacos,Cheikh Oumar Tall,85,,normal,RSSSF
+2000-01-0002,CSS Richard-Toll,Makhète Ndiaye,,,normal,RSSSF
+2000-01-0005,Stade de Mbour,Guilaye Gora Diop,38,,normal,RSSSF
+2000-01-0005,DUC,Ababacar Guèye,85,,normal,RSSSF
+2000-01-0006,US Gorée,Adama Lô Koné,30,,normal,RSSSF
+2000-01-0006,US Gorée,Cheikh Ndiaye,70,,normal,RSSSF
+2000-01-0006,US Rail,Souleymane Dougnon,40,,normal,RSSSF
+2000-01-0006,US Rail,Amadou Coly Diop,57,,normal,RSSSF
+2000-01-0007,ASC Jeanne d'Arc,Jupiter Guèye,70,,normal,RSSSF
+2000-01-0009,DUC,Ababacar Séye Guéye,42,,normal,RSSSF
+2000-01-0009,DUC,Ousmane Ndao,90,,normal,RSSSF
+2000-01-0010,ASC Niayes,Cissé Seck,2,,normal,RSSSF
+2000-01-0011,Casa Sports,Idrissa Diatta,60,,normal,RSSSF
+2000-01-0011,CSS Richard-Toll,David Nunez,11,,normal,RSSSF
+2000-01-0012,ASC Jaraaf,Souleymane Niang,45,,normal,RSSSF
+2000-01-0016,ASC Jeanne d'Arc,Mame Gana Camara,63,,normal,RSSSF
+2000-01-0018,Stade de Mbour,Guilaye Gora Diop,54,,normal,RSSSF
+2000-01-0018,Stade de Mbour,Yakhouba Diaité,84,,penalti,RSSSF
+2000-01-0019,ASEC Ndiambour,Abdoulaye Diagne Faye,,,penalti,RSSSF
+2000-01-0021,US Gorée,Pape Georges Latouf,48,,normal,RSSSF
+2000-01-0021,US Gorée,Cheikh Ndiaye,83,,normal,RSSSF
+2000-01-0022,AS Douanes de Dakar,Richard Manga,35,,normal,RSSSF
+2000-01-0023,ASC Jeanne d'Arc,Mame Gana Camara,11,,normal,RSSSF
+2000-01-0023,ASC Jeanne d'Arc,Claude Preira,84,,normal,RSSSF
+2000-01-0024,Stade de Mbour,Guilaye Diop,7,,normal,RSSSF
+2000-01-0024,Stade de Mbour,Guilaye Diop,8,,normal,RSSSF
+2000-01-0024,Stade de Mbour,Touba Fall,,,normal,RSSSF
+2000-01-0024,Casa Sports,Nfaly Dramé,23,,normal,RSSSF
+2000-01-0026,US Rail,Nicholas Ndione,54,,normal,RSSSF
+2000-01-0028,DUC,Mamadou Soughou,47,,normal,RSSSF
+2000-01-0029,Sonacos,Cheikh Tall,18,,normal,RSSSF
+2000-01-0029,Sonacos,Olivier Kabou,52,,normal,RSSSF
+2000-01-0029,ASFA,Mamadou Alboury Ndao,41,,normal,RSSSF
+2000-01-0029,ASFA,Ablaye Ngom,85,,normal,RSSSF
+2000-01-0031,Sonacos,Amidou Goudiaby,80,,normal,RSSSF
+2000-01-0038,ASC Jeanne d'Arc,Pape Niokhor Fall,,,normal,RSSSF
+2000-01-0042,Port Autonome,Attab Diatta,7,,penalti,RSSSF
+2000-01-0042,ASC Jaraaf,Cheikh Daffé,47,,penalti,RSSSF
+2000-01-0044,ASC Jaraaf,Ousmane Ndoye,88,,normal,RSSSF
+2000-01-0044,ASEC Ndiambour,Fabrice Coly,1,,normal,RSSSF
+2000-01-0048,US Rail,Adama Goudiaby,82,,normal,RSSSF
+2006-07-0143,AS Douanes de Dakar,Sadio Diao,72,,normal,RSSSF
+2006-07-0144,ASC Saloum,Ben Bass Dabo,81,,normal,RSSSF
+2006-07-0145,Casa Sports,Damao Diatta,77,,normal,RSSSF
+2006-07-0145,Casa Sports,Abdoulaye Badiane,90,,normal,RSSSF
+2006-07-0146,ASC Saloum,Ben Bass Dabo,52,,normal,RSSSF
+2006-07-0146,ASC Saloum,Souleymane Dicko,74,,normal,RSSSF
+2006-07-0147,US Ouakam,Moustapha Cissé,53,,normal,RSSSF
+2006-07-0148,AS Douanes de Dakar,Babacar Mbengue,5,,normal,RSSSF
+2006-07-0148,AS Douanes de Dakar,Babacar Mbengue,61,,normal,RSSSF
+2006-07-0148,AS Douanes de Dakar,Sadio Diao,34,,normal,RSSSF
+2006-07-0148,AS Douanes de Dakar,Sadio Diao,48,,normal,RSSSF
+2006-07-0148,AS Douanes de Dakar,Pape Malick Cissé,64,,normal,RSSSF
+2006-07-0148,AS Douanes de Dakar,Louis J. PN Dièmé,76,,normal,RSSSF
+2006-07-0148,ASC Xam-Xam,Mohamed Ndiaye,42,,normal,RSSSF
+2006-07-0155,AS Douanes de Dakar,Babacar Mbengue,57,,normal,RSSSF
+2006-07-0155,AS Douanes de Dakar,Mody Ndiaye,89,,normal,RSSSF
+2006-07-0156,ASC Saloum,Nicholas Diankha,40,,normal,RSSSF
+2006-07-0156,ASC Saloum,Ousmane Keïta,49,,normal,RSSSF
+2006-07-0157,Stade de Mbour,Mbaye Babacar Bâ,29,,normal,RSSSF
+2006-07-0160,AS Douanes de Dakar,Mame Adama Guèye,28,,contra,RSSSF
+2006-07-0160,AS Douanes de Dakar,Louis J. PN Dièmé,54,,normal,RSSSF
+2006-07-0160,AS Douanes de Dakar,Ibrahima Faye,56,,normal,RSSSF
+2006-07-0160,AS Douanes de Dakar,Ibrahima Faye,74,,normal,RSSSF
+2006-07-0162,AS Douanes de Dakar,Louis J. PN Dièmé,20,,normal,RSSSF
+2006-07-0162,AS Douanes de Dakar,Babacar Mbengue,56,,normal,RSSSF
+2006-07-0162,AS Douanes de Dakar,Babacar Mbengue,73,,normal,RSSSF
+2006-07-0163,Stade de Mbour,Boubacar Borry Bâ,22,,normal,RSSSF
+2008-0011,AS Douanes de Dakar,Sadio Diao,77,,normal,RSSSF
+2008-0012,Port Autonome,Massar Camara,55,,normal,RSSSF
+2008-0012,Port Autonome,Massar Camara,89,,penalti,RSSSF
+2008-0012,ASC La Linguère,Mourchid Iyane Ly,9,,penalti,RSSSF
+2008-0014,ASC HLM,Pape Daouda Sène,3,,normal,RSSSF
+2008-0014,Sonacos,Idrissa Doumbouya,67,,normal,RSSSF
+2008-0015,ASC Jeanne d'Arc,Sara Ndaw,26,,normal,RSSSF
+2008-0015,ASEC Ndiambour,Abdourahmane Lô,87,,normal,RSSSF
+2008-0019,ASC Jaraaf,Pape Ma Bousso Mbaye,21,,normal,RSSSF
+2008-0019,US Gorée,Papa Madické Cissé,43,,normal,RSSSF
+2008-0032,ASC La Linguère,Mourchid Iyane Ly,,,normal,RSSSF
+2008-0032,ASC La Linguère,Maguette Tine,,,normal,RSSSF
+2008-0032,ASC La Linguère,Tapha Sow,,,normal,RSSSF
+2008-0032,ASC La Linguère,Mbaye Mbengue,,,normal,RSSSF
+2008-0064,ASC HLM,Cheikh Ahmet Sow,39,,normal,RSSSF
+2008-0064,ASC HLM,Cheikh Ahmet Sow,70,,normal,RSSSF
+2008-0065,ASC La Linguère,Mbaye Thiam,90,,normal,RSSSF
+2008-0069,ASC Jaraaf,Ibrahima Ndoye,10,,normal,RSSSF
+2008-0069,ASC Jaraaf,Ibrahima Ndoye,82,,normal,RSSSF
+2008-0069,ASC Yakaar,Abdou Diakhaté,56,,normal,RSSSF
+2008-0075,ASEC Ndiambour,Pape Amadou Diop,,,normal,RSSSF
+2008-0075,ASEC Ndiambour,El hadji Alassane Diouf,,,normal,RSSSF
+2008-0076,Port Autonome,Sy Sao Biaye,,,normal,RSSSF
+2008-0076,Port Autonome,Sy Sao Biaye,,,normal,RSSSF
+2008-0078,CNEPS Excellence,Amadou Diallo,,,normal,RSSSF
+2008-0093,ASC HLM,Mamadou Fadel Fall,82,,normal,RSSSF
+2008-0093,ASC HLM,Ibrahima Camara,84,,normal,RSSSF
+2008-0097,CNEPS Excellence,Moulaye Sine,17,,normal,RSSSF
+2008-0101,Renaissance de Dakar,Baye Ndoye,25,,normal,RSSSF
+2008-0101,Renaissance de Dakar,Pape Camara,65,,normal,RSSSF
+2008-0121,ASC Jaraaf,Djibril Sidibé,80,,normal,RSSSF
+2008-0121,Stade de Mbour,Mbaye Babacar Bâ,52,,normal,RSSSF
+2008-0126,ASC HLM,Ibrahima Camara,9,,normal,RSSSF
+2008-0126,ASC HLM,Amadou Bathily,31,,normal,RSSSF
+2008-0133,AS Douanes de Dakar,Cheikh Oumar Niang,48,,normal,RSSSF
+2008-0133,ASC La Linguère,Papa Samba Ndiaye,85,,normal,RSSSF
+2008-0134,ASC HLM,Babacar Ndoye,80,,normal,RSSSF
+2008-0141,Casa Sports,Ousmane Biaye,,,normal,RSSSF
+2008-0142,ASC Jaraaf,Moumadou Lamine Kidièra,22,,normal,RSSSF
+2008-0142,ASC Jaraaf,Moumadou Lamine Kidièra,80,,normal,RSSSF
+2008-0143,ASC La Linguère,Mourchid Iyane Ly,,,normal,RSSSF
+2008-0146,Port Autonome,Alexandre Gomis,44,,normal,RSSSF
+2008-0146,US Ouakam,Abdoulaye Diakhaté,37,,normal,RSSSF
+2008-0147,ASC Jeanne d'Arc,Jules Diouf,88,,normal,RSSSF
+2008-0147,AS Douanes de Dakar,Benoît Toupane,10,,normal,RSSSF
+2008-0148,Renaissance de Dakar,Michel Sarr,89,,normal,RSSSF
+2008-0148,ASC Yakaar,Pape Alioune Kassé,43,,normal,RSSSF
+2008-0149,ASC Jaraaf,Moustapha Diallo,79,,normal,RSSSF
+2008-0149,ASC Saloum,Lamine Diatta,14,,normal,RSSSF
+2008-0149,ASC Saloum,El Hadj Djilabolodji,64,,normal,RSSSF
+2008-0151,DUC,Malick Dione,65,,normal,RSSSF
+2008-0151,Casa Sports,Ousmane Biaye,45,,normal,RSSSF
+2008-0151,Casa Sports,Mamanding Kidiera,49,,normal,RSSSF
+2008-0152,US Gorée,Abdoulaye Fall,12,,normal,RSSSF
+2008-0152,US Gorée,Malick Thiaw,24,,normal,RSSSF
+2008-0152,CNEPS Excellence,Yaly Fall Diène,46,,normal,RSSSF
+2008-0152,CNEPS Excellence,Ahmadou Kane,50,,normal,RSSSF
+2008-0154,Thiès FC,Amadou Mbaye,7,,normal,RSSSF
+2008-0154,AS Douanes de Dakar,Ousmane Sarr,40,,normal,RSSSF
+2008-0154,AS Douanes de Dakar,Landing Diatta,47,,normal,RSSSF
+2008-0155,ASC La Linguère,Mourchid Iyane Ly,,,normal,RSSSF
+2008-0155,ASC Jeanne d'Arc,Saliou Dioh,,,normal,RSSSF
+2008-0158,DUC,Malick Dione,1,,normal,RSSSF
+2008-0158,ASC Saloum,Amadou Socé Diouf,44,,normal,RSSSF
+2008-0162,Casa Sports,Damao Diatta,13,,normal,RSSSF
+2008-0175,ASC HLM,Pape Daouda Sène,12,,normal,RSSSF
+2008-0176,ASC La Linguère,Mourchid Iyane Ly,37,,normal,RSSSF
+2008-0177,Casa Sports,Damao Diatta,14,,normal,RSSSF
+2008-0177,Casa Sports,Abdoulaye Badiane,70,,normal,RSSSF
+2008-0178,Stade de Mbour,El Hadj Ibrahima Diallo,25,,normal,RSSSF
+2008-0181,ASC HLM,Bakary Mbaye,33,,normal,RSSSF
+2008-0181,ASC Yakaar,Pape Alioune Kassé,18,,normal,RSSSF
+2009-0001,AS Douanes de Dakar,Ngalla Sylla,75,,normal,RSSSF
+2009-0002,ASC Jaraaf,Amadou Touré,16,,normal,RSSSF
+2009-0002,ASC Jaraaf,Ismaila Niang,75,,normal,RSSSF
+2009-0007,RS Yoff,El Hadj Nfamady Cissokho,87,,normal,RSSSF
+2009-0011,DUC,Mansour Badji,80,,normal,RSSSF
+2009-0011,CSS Richard-Toll,Badara Coulibaly,2,,normal,RSSSF
+2009-0014,Sonacos,Souleymane Diop,55,,normal,RSSSF
+2009-0016,Port Autonome,Alexandre Gomis,3,,normal,RSSSF
+2009-0016,Port Autonome,Balla Biaye,65,,normal,RSSSF
+2009-0017,CSS Richard-Toll,Mamadou Lamine Mané,87,,normal,RSSSF
+2009-0019,ASC La Linguère,Moussa Dembélé,60,,normal,RSSSF
+2009-0023,RS Yoff,Mamadou Gningue,37,,normal,RSSSF
+2009-0028,ASC La Linguère,Serigne Cheikh Diouck,,,normal,RSSSF
+2009-0028,ASC La Linguère,Serigne Cheikh Diouck,,,normal,RSSSF
+2009-0038,US Gorée,Léon-Paul Diatta,56,,normal,RSSSF
+2009-0038,US Gorée,Malick Thiaw,62,,normal,RSSSF
+2009-0041,DUC,Pape Alioune Diouf,72,,normal,RSSSF
+2009-0041,ASC La Linguère,Serigne Cheikh Sène Diouck,43,,normal,RSSSF
+2009-0042,US Ouakam,Jean François Dioh,78,,penalti,RSSSF
+2009-0043,ASEC Ndiambour,Abdou Diène,31,,normal,RSSSF
+2009-0045,Stade de Mbour,Ousmane Guèye,1,,normal,RSSSF
+2009-0047,Port Autonome,Ibrahima Fall,52,,normal,RSSSF
+2009-0047,Sonacos,Aly Sall,16,,normal,RSSSF
+2009-0048,RS Yoff,El Hassane Diène,33,,normal,RSSSF
+2009-0048,Casa Sports,Damao Diatta,43,,normal,RSSSF
+2009-0049,ASC Jaraaf,Cheikh Tidaine Ndao,53,,normal,RSSSF
+2009-0049,ASC Jaraaf,Djibril Sidibé,58,,normal,RSSSF
+2009-0050,ASC Yakaar,Pape Alioune Kassé,3,,normal,RSSSF
+2009-0050,ASC Yakaar,Pape Alioune Kassé,92,,normal,RSSSF
+2009-0056,Casa Sports,Alpha Oumar Sow,53,,penalti,RSSSF
+2009-0056,Guédiawaye FC,Mouhamadou Kane,33,,normal,RSSSF
+2009-0058,AS Douanes de Dakar,Mor Diouf,75,,penalti,RSSSF
+2009-0061,Sonacos,Alhassane Diouf,65,,normal,RSSSF
+2009-0061,Casa Sports,Alpha Oumar Sow,55,,normal,RSSSF
+2009-0061,Casa Sports,Ousmane Biaye,92,,normal,RSSSF
+2009-0062,ASC Saloum,Oumar Dieng,,,normal,RSSSF
+2009-0062,Port Autonome,Aly Sébor,8,,normal,RSSSF
+2009-0062,Port Autonome,Aly Sébor,49,,normal,RSSSF
+2009-0062,Port Autonome,Assane Kane,28,,normal,RSSSF
+2009-0064,Guédiawaye FC,Cheikh Thiam,9,,penalti,RSSSF
+2009-0067,US Ouakam,Pape Seyni Touré,45,,normal,RSSSF
+2009-0067,US Ouakam,Robert François Bodian,50,,normal,RSSSF
+2009-0067,US Ouakam,Robert François Bodian,66,,normal,RSSSF
+2009-0069,Port Autonome,Pape Sissao Biaye,30,,normal,RSSSF
+2009-0069,Port Autonome,Karim Diop,62,,normal,RSSSF
+2009-0071,Casa Sports,Saër Thioune,87,,penalti,RSSSF
+2009-0072,US Gorée,Maguette Tine,62,,normal,RSSSF
+2009-0075,DUC,Papa Alioune Diouf,72,,normal,RSSSF
+2009-0075,ASEC Ndiambour,El Hadji Assane Diouf,60,,penalti,RSSSF
+2009-0080,Casa Sports,Damao Diatta,90,,normal,RSSSF
+2009-0082,ASC HLM,Cheikh Sow,23,,normal,RSSSF
+2009-0084,US Ouakam,Pape Seyni Touré,4,,normal,RSSSF
+2009-0084,US Ouakam,Pape Seyni Touré,71,,normal,RSSSF
+2009-0084,ASC Jaraaf,Mamadou Lamine Kidiéra,85,,normal,RSSSF
+2009-0092,ASC HLM,Hamed Sow,46,,normal,RSSSF
+2009-0093,RS Yoff,Mamadou Fall,51,,normal,RSSSF
+2009-0093,ASC Saloum,Mame Socé Diop,71,,penalti,RSSSF
+2009-0093,ASC Saloum,Maguette Diop,90,,normal,RSSSF
+2009-0094,US Gorée,Mohamed Dramé,67,,normal,RSSSF
+2009-0094,US Gorée,Pape Maly Diamanka,,,normal,RSSSF
+2009-0095,Port Autonome,Oumar Seck,24,,normal,RSSSF
+2009-0095,Casa Sports,Abdou Sagna,45,,normal,RSSSF
+2009-0095,Casa Sports,Damao Diatta,71,,normal,RSSSF
+2009-0097,ASC La Linguère,Samba Ndiaye,85,,normal,RSSSF
+2009-0099,DUC,Mamadou Diouf,35,,normal,RSSSF
+2009-0099,ASC HLM,Abdoulaye Sèye,45,,normal,RSSSF
+2009-0100,CSS Richard-Toll,Alpha Oumar Diallo,44,,normal,RSSSF
+2009-0101,US Gorée,Léo Paul Diatta,31,,normal,RSSSF
+2009-0101,US Gorée,Ibou Sène Diouf,41,,normal,RSSSF
+2009-0109,Guédiawaye FC,Moustapha Mendy,82,,normal,RSSSF
+2009-0112,Stade de Mbour,Mamadou Thiam,5,,normal,RSSSF
+2009-0112,Stade de Mbour,Adama Guèye,56,,normal,RSSSF
+2009-0116,ASC La Linguère,Serigne Séne Diouck,48,,normal,RSSSF
+2009-0116,ASC La Linguère,Serigne Séne Diouck,90,,normal,RSSSF
+2009-0126,Guédiawaye FC,Moustapha Mendy,24,,normal,RSSSF
+2009-0126,Guédiawaye FC,Mamadou Niang,35,,normal,RSSSF
+2009-0126,Casa Sports,Moustapha Diatta,74,,normal,RSSSF
+2009-0127,Sonacos,Moustapha Diop,69,,normal,RSSSF
+2009-0127,ASC Jeanne d'Arc,Ibrahima Cissé,55,,normal,RSSSF
+2009-0127,ASC Jeanne d'Arc,Ibrahima Cissé,95,,normal,RSSSF
+2009-0130,ASC La Linguère,Moussa Dembélé,12,,normal,RSSSF
+2009-0133,ASC Jeanne d'Arc,Ibrahima Cissé,49,,normal,RSSSF
+2009-0133,ASC Jeanne d'Arc,Ibrahima Cissé,60,,normal,RSSSF
+2009-0136,Casa Sports,Damao Diatta,15,,normal,RSSSF
+2009-0136,Casa Sports,Damao Diatta,49,,normal,RSSSF
+2009-0136,Casa Sports,Oumar Alpha Sow,89,,normal,RSSSF
+2010-0001,Stade de Mbour,Mame Birame,76,,normal,RSSSF
+2010-0001,Stade de Mbour,Ousmane Biaye,90,,normal,RSSSF
+2010-0001,ASC HLM,Saliou Badji,45,,normal,RSSSF
+2010-0005,DUC,Dembo Coly,73,,normal,RSSSF
+2010-0006,ASC Niary Tally,Abdoulaye Badiane,53,,penalti,RSSSF
+2010-0006,ASC Niary Tally,Mouhamadou Ndiaye,67,,normal,RSSSF
+2010-0009,CSS Richard-Toll,Alpha Oumar Diallo,53,,normal,RSSSF
+2010-0009,CSS Richard-Toll,Boubacar Toumany Diop,68,,normal,RSSSF
+2010-0010,ASC Jeanne d'Arc,Mademba Diaw,33,,normal,RSSSF
+2010-0010,ASC HLM,Pa Amadou Gai,85,,normal,RSSSF
+2010-0015,AS Douanes de Dakar,Benoît Toupane,52,,normal,RSSSF
+2010-0015,Port Autonome,Assane Kane,15,,normal,RSSSF
+2010-0015,Port Autonome,Ousmane Hanne,90,,normal,RSSSF
+2010-0017,ASC Jeanne d'Arc,Mouhamadou Ndoye,40,,normal,RSSSF
+2010-0017,ASC Jeanne d'Arc,Mouhamed Diop,60,,normal,RSSSF
+2010-0017,CSS Richard-Toll,François Badji,,,normal,RSSSF
+2010-0020,ASC HLM,Pa Amadou Gai,78,,normal,RSSSF
+2010-0021,ASC Niary Tally,Ibou Sène Diouf,10,,normal,RSSSF
+2010-0021,ASC Niary Tally,Mouhamadou M Ndiaye,58,,normal,RSSSF
+2010-0021,ASC Niary Tally,Andoulaye Badiane,90,,normal,RSSSF
+2010-0021,Port Autonome,Ousmane Anne,17,,normal,RSSSF
+2010-0022,ASC Jeanne d'Arc,Mademba Diaw,45,,normal,RSSSF
+2010-0024,CSS Richard-Toll,Boubacar T. Diop,67,,normal,RSSSF
+2010-0024,CSS Richard-Toll,Mouhammad Cissé,69,,normal,RSSSF
+2010-0028,ASC La Linguère,Mouhamed Rémi Gomis,18,,normal,RSSSF
+2010-0028,ASC La Linguère,Mouhamed Rémi Gomis,27,,normal,RSSSF
+2010-0028,CSS Richard-Toll,Modou Bassène,3,,normal,RSSSF
+2010-0028,CSS Richard-Toll,Modou Bassène,50,,normal,RSSSF
+2010-0029,ASC Niary Tally,Ass Mandaw Sy,64,,normal,RSSSF
+2010-0029,ASC Niary Tally,Benjamin Diompy,69,,normal,RSSSF
+2010-0037,AS Douanes de Dakar,Ousmane Sarr,61,,normal,RSSSF
+2010-0039,Port Autonome,Ousmane Kane,45,,normal,RSSSF
+2010-0039,Port Autonome,Ousmane Kane,64,,normal,RSSSF
+2010-0039,Port Autonome,Ousmane Anne,70,,normal,RSSSF
+2010-0039,CSS Richard-Toll,Mouhamed Cissé,60,,normal,RSSSF
+2010-0040,ASC Niary Tally,Mouhamadou Moustapha Ndiaye,37,,normal,RSSSF
+2010-0044,ASC Niary Tally,Abdoulaye Badiane,51,,normal,RSSSF
+2010-0044,ASC Niary Tally,Eric Traoré,90,,normal,RSSSF
+2010-0045,AS Douanes de Dakar,Célestin Faye,83,,penalti,RSSSF
+2010-0045,DUC,Cheikh Ababacar Khalifa Cissé,6,,normal,RSSSF
+2010-0051,DUC,Cheikh Ndiaye,47,,normal,RSSSF
+2010-0051,DUC,Cheikh Ndiaye,68,,normal,RSSSF
+2010-0051,DUC,Cheikh Ndiaye,80,,normal,RSSSF
+2010-0051,DUC,Abdoulaye Touré,85,,normal,RSSSF
+2010-0051,DUC,Alioune Diouf,90,,normal,RSSSF
+2010-0051,Stade de Mbour,Mame Birame Gaye,42,,normal,RSSSF
+2010-0056,ASC Niary Tally,Eric Traoré,45,,normal,RSSSF
+2010-0056,DUC,Cheikh Ndiaye,75,,normal,RSSSF
+2010-0061,AS Douanes de Dakar,Bouba Cissokho,25,,normal,RSSSF
+2010-0065,ASC HLM,Mamadou Niang,16,,normal,RSSSF
+2010-0065,ASC HLM,Pape Mabousso Mbaye,90,1,normal,RSSSF
+2010-0065,Port Autonome,Serigne Ndiaga Bâ,37,,normal,RSSSF
+2010-0073,ASC Jaraaf,Abdou Khadre Dieylani Fall,38,,normal,RSSSF
+2010-0075,US Ouakam,Jean François Diokh,16,,normal,RSSSF
+2010-0075,US Ouakam,Meïssa Bineta Ndiaye,90,,normal,RSSSF
+2010-0080,ASC Yakaar,Mamadou Ibrahima Diallo,17,,contra,RSSSF
+2010-0080,ASC Yakaar,Pape Gnagna Cissé,24,,normal,RSSSF
+2010-0080,AS Pikine,Badara Diop,66,,normal,RSSSF
+2010-0082,US Ouakam,Meïssa Binta Ndiaye,30,,normal,RSSSF
+2010-0084,ASC Jaraaf,Abdou Lahat Fall,20,,normal,RSSSF
+2010-0084,ASC Jaraaf,Abdou Lahat Fall,24,,normal,RSSSF
+2010-0084,ASC Jaraaf,Abdou Lahat Fall,30,,normal,RSSSF
+2010-0084,ASC Jaraaf,Abdou Lahat Fall,63,,normal,RSSSF
+2010-0084,ASC Jaraaf,Abdou Khadre Dieylani Fall,41,,normal,RSSSF
+2010-0084,ASC Jaraaf,Alioune Badara Diouf,75,,normal,RSSSF
+2010-0087,ASC Saloum,Ousmane Keïta,50,,normal,RSSSF
+2010-0087,ASC Saloum,Ibrahima Soumah,63,,normal,RSSSF
+2010-0088,ASC Jaraaf,Dominique Gomis,,,normal,RSSSF
+2010-0088,ASC Jaraaf,Abdou Khadre Dieylani Fall,,,normal,RSSSF
+2010-0088,ASC Jaraaf,Ismaila Niang,,,normal,RSSSF
+2010-0091,ASC Jaraaf,Abdou Lahat Fall,10,,normal,RSSSF
+2010-0091,RS Yoff,Mamadou Fall,,,normal,RSSSF
+2010-0096,US Gorée,Yally Fall Guène,66,,penalti,RSSSF
+2010-0096,ASC Jaraaf,Ibrahima Ndoye,55,,normal,RSSSF
+2010-0103,US Gorée,Yalli Fall Guene,72,,penalti,RSSSF
+2010-0104,ASC Jaraaf,Abdou Ahat Fall,15,,normal,RSSSF
+2010-0104,ASC Jaraaf,Abdou Ahat Fall,76,,normal,RSSSF
+2010-0104,ASC Jaraaf,Ibrahima Ndoye,45,,normal,RSSSF
+2010-0106,US Ouakam,Ibrahima Guèye,89,,normal,RSSSF
+2010-0117,US Ouakam,François Badiane,70,,normal,RSSSF
+2010-0117,RS Yoff,Moy Sy,35,,contra,RSSSF
+2010-0121,Guédiawaye FC,Ibrahima Goundoul,43,,normal,RSSSF
+2010-0121,Guédiawaye FC,Ibrahima Yoro Bâ,90,,contra,RSSSF
+2010-0122,US Gorée,Alassane Diallo,37,,normal,RSSSF
+2010-0130,Guédiawaye FC,Ibrahima B. Coundoul,,,normal,RSSSF
+2010-0133,Casa Sports,Aloïse Thiaw,74,,normal,RSSSF
+2010-0135,US Gorée,Alassane Diallo,42,,normal,RSSSF
+2010-0136,ASC Jaraaf,Djibril Sidibé,61,,normal,RSSSF
+2010-0136,ASC Jaraaf,Abdou Khadre Dieylani Fall,65,,normal,RSSSF
+2010-0136,ASC Jaraaf,Ismaïla Niang,81,,normal,RSSSF
+2010-0145,ASC Niary Tally,Abdoulaye Badiane,72,,normal,RSSSF
+2010-0146,ASC Jaraaf,Dieylani Fall,19,,normal,RSSSF
+2010-0146,ASC Jaraaf,Dieylani Fall,84,,normal,RSSSF
+2010-0146,ASC Jaraaf,Mor Soumaré,55,,normal,RSSSF
+2010-0146,ASC Niary Tally,Ass Mandaw Sy,87,,normal,RSSSF

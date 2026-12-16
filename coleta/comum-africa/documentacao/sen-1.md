@@ -1,0 +1,425 @@
+# Campeonato Senegalês (`sen-1`) — documentação
+
+Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/coleta/sen-1/pacote/`, do código `coleta/sen-1/` e do relatório `docs/coleta/sen-1.md` (que tem o detalhe edição a edição).
+
+## 1. O que temos
+
+- **Edições:** 64, de 1959/60 a 2025/26; 28 sem jogos.
+- **Jogos:** 6232 (5971 com placar); **gols:** 10040; **gols com autor:** 326 (3%); **cartões:** 0.
+- **Clubes:** 62; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
+- **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 557 linhas.
+- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Observação da competição:** Campeonato nacional do Senegal desde a independência, de 1959/60 a 2025/26, como a lista de campeões da RSSSF (Division 1, Ligue 1): 62 campeões, e 1965 (título não atribuído) e 2019/20 (abandonado, covid-19) sem campeão. Sem o campeonato de antes da independência (1955/56 a 1958/59); 1961 a 1963 não tiveram campeonato.
+
+## 2. Edições, fontes e regras
+
+**Como as edições foram definidas** (docstring de `edicoes.py`):
+
+```
+Edições do campeonato nacional do Senegal (sen-1): de 1959/60 a 2025/26, como a lista de campeões da RSSSF.
+
+Escopo (pesquisa de 16/12/2026, aprovada pelo Guilherme em 16/12; registrada em coleta/comum-africa/COMECE-AQUI.md): o
+campeonato nacional desde a independência, como a lista da RSSSF (tabless/senechamp.html, "since independence"): 62
+títulos, de 1959/60 ("1960") a 2025/26. Decisões do Guilherme (16/12, opção A nas duas):
+- o campeonato de antes da independência (1955/56 a 1958/59, "before independence") fica de fora, como na Guiné;
+- 1965 ("not awarded") e 2019/20 ("abandoned", covid-19) entram como edições sem campeão: 64 edições.
+1961 a 1963 ("not disputed") não são edição. 1966: a RSSSF dá a Saint-Louisienne ("some sources list Olympique (Thiès) as
+1966 champions", como a Wikipédia en): vale a RSSSF, com a nota (como a D-44 e a gui-1). Ficam de fora a 2026/27 (em
+andamento), as copas e as divisões de baixo.
+
+Temporadas como as páginas da RSSSF (ano civil ou duas metades, como a página do ano); a lista usa o ano do fim: o
+"1960" é a 1959/60, o "1989" a 1988/89, o "2001" a 2000/01 ... o "2026" a 2025/26 (ROTULO_LISTA).
+
+Fontes dos jogos por edição:
+- trechos: [(página da RSSSF, linha inicial, linha final)]; linha inicial 0: logo depois do título da 1ª divisão
+  ("Championnat National de 1ère Division", "Championnat Professionnel Ligue 1", "Ligue 1"; as páginas de 2010 em diante
+  repetem o título no índice do topo); linha final None: a copa ou outra divisão (FIM_PADRAO).
+- o ogol (Ligue 1) tem os jogos de 2010/11 a 2025/26: a base dos jogos de 2010/11 e 2011/12 (a RSSSF só traz a tabela
+  e poucos jogos) e a 2ª fonte (data e placar) dos outros anos, casado em outras_fontes.
+Pontos: 3-2-1 em 1959/60 (a página: "3-2-1 points system"); 2-1-0 de 1964 a 1990/91 (as tabelas de 1981 e 1990/91 contam
+assim); 3-1-0 desde 1991/92.
+```
+
+**Edições:** 64, de 1959/60 a 2025/26, como a lista de campeões da RSSSF (`senechamp.html`, "since independence"): 62 campeões, e 1965 e 2019/20 sem campeão. Temporadas como as páginas (ano civil ou duas metades); a lista usa o ano do fim (o "1960" é a 1959/60, o "2001" a 2000/01 ... o "2026" a 2025/26). Pesquisa de 16/12/2026, aprovada pelo Guilherme em 16/12.
+
+**Fontes:** RSSSF (lista de campeões, com o vice em três anos; páginas de 1959/60, 1981, 1982, 1984 e de cada temporada de 1988/89 em diante, fora 1990: até 1999 jogos e tabelas incompletos; a temporada inteira de 2000 em diante, fora 2010/11 e 2011/12); ogol (Ligue 1: os jogos de 2010/11 a 2025/26, para conferir data e placar, e a base dos jogos de 2010/11 e 2011/12, em que a RSSSF só traz a tabela); Wikipédia em inglês (lista de campeões, que copia a da RSSSF; artilheiros) e as tabelas dos artigos de temporada em inglês e em francês (3ª fonte).
+
+**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pela lista de títulos e pelas notas das páginas. Regras em `coleta/sen-1/clubes_sen.py`.
+
+**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw", "tie") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
+
+## 3. Conferência
+
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+
+- **Edições em que todas as tabelas fecham com os jogos:** 20.
+- **Edições com alguma tabela divergente** (8; motivo no relatório, na edição): 1995, 1999, 2000, 2005, 2006/07, 2010/11, 2023/24, 2025/26.
+- **Edições sem tabela para conferir** (36): 1959/60, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1988/89, 1990, 1990/91, 1991/92, 1992/93, 1993/94, 1996, 1997, 1998, 2019/20.
+- **Edições com menos jogos que o esperado:** nenhuma.
+
+## 4. Cobertura de cada campo, por década
+
+Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos gols). Década pelo ano de início da edição.
+
+| Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1950s | 1 | 0 | — | — | — | — | — | — | — | — |
+| 1960s | 6 | 0 | — | — | — | — | — | — | — | — |
+| 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
+| 1980s | 10 | 54 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 982 | 79% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
+| 2000s | 10 | 2024 | 100% | 0% | 100% | 0% | 0% | 0% | 7% | 0.0 |
+| 2010s | 11 | 1962 | 100% | 0% | 98% | 0% | 0% | 0% | 3% | 0.0 |
+| 2020s | 6 | 1210 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+
+Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na África: nenhuma fonte em lote tem.
+
+## 5. Formato do campeonato ao longo do tempo
+
+**Número de clubes:**
+
+- 1959/60 a 1964: 1 clubes
+- 1965: 0 clubes
+- 1966 a 1970: 1 clubes
+- 1971: 2 clubes
+- 1972 a 1978: 1 clubes
+- 1979: 2 clubes
+- 1980: 1 clubes
+- 1981: 14 clubes
+- 1982: 2 clubes
+- 1983: 1 clubes
+- 1984: 14 clubes
+- 1985 a 1988: 1 clubes
+- 1988/89: 16 clubes
+- 1990: 2 clubes
+- 1990/91 a 1991/92: 16 clubes
+- 1992/93: 15 clubes
+- 1993/94: 20 clubes
+- 1995: 18 clubes
+- 1996: 16 clubes
+- 1997 a 1999: 14 clubes
+- 2000: 12 clubes
+- 2000/01 a 2002/03: 14 clubes
+- 2003/04: 20 clubes
+- 2005 a 2006/07: 18 clubes
+- 2008: 20 clubes
+- 2009 a 2010: 18 clubes
+- 2010/11 a 2013: 16 clubes
+- 2013/14 a 2016/17: 14 clubes
+- 2017/18: 15 clubes
+- 2018/19 a 2023/24: 14 clubes
+- 2024/25 a 2025/26: 16 clubes
+
+**Pontos por vitória:**
+
+- 1959/60: 3
+- 1964 a 1990/91: 2
+- 1991/92 a 2025/26: 3
+
+**Nome oficial:**
+
+- 1959/60 a 2008: Division 1
+- 2009 a 2025/26: Ligue 1
+
+**Formato** (fases na ordem, do edicoes.csv):
+
+- 1959/60 a 1964: sem jogos (só o campeão)
+- 1965: temporada não terminada
+- 1966 a 1970: sem jogos (só o campeão)
+- 1971: sem jogos (só o campeão e o vice)
+- 1972 a 1978: sem jogos (só o campeão)
+- 1979: sem jogos (só o campeão e o vice)
+- 1980: sem jogos (só o campeão)
+- 1981: sem jogos (só a tabela final)
+- 1982: sem jogos (só a classificação incompleta)
+- 1983: sem jogos (só o campeão)
+- 1984: sem jogos (só a classificação incompleta)
+- 1985 a 1988: sem jogos (só o campeão)
+- 1988/89: jogos incompletos (só os resultados que a página traz)
+- 1990: sem jogos (só o campeão e o vice)
+- 1990/91: sem jogos (só a tabela final)
+- 1991/92 a 1993/94: jogos incompletos (só os resultados que a página traz)
+- 1995: 2 grupos + mata-mata
+- 1996 a 1998: jogos incompletos (só os resultados que a página traz)
+- 1999 a 2005: pontos corridos
+- 2006 a 2006/07: 2 grupos + fase final
+- 2008: 2 grupos + jogos de classificação + mata-mata
+- 2009 a 2010: 2 grupos + mata-mata
+- 2010/11: pontos corridos
+- 2011/12: 2 grupos + fase final
+- 2013 a 2018/19: pontos corridos
+- 2019/20: temporada não terminada
+- 2021 a 2025/26: pontos corridos
+
+**Fases e grupos de cada edição com mais de uma fase:**
+
+- 1993/94: Primeira fase (grupos, 2 grupos); Final (mata_mata, jogo_unico)
+- 1995: Primeira fase (grupos, 2 grupos); Final (mata_mata, jogo_unico)
+- 1996: Primeira fase (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 2006: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 2006/07: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 2008: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Final (mata_mata, jogo_unico)
+- 2009: Primeira fase (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 2010: Primeira fase (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 2011/12: Primeira fase (grupos, 2 grupos); Fase final (liga)
+
+**Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
+
+- RSSSF: 38 edições
+- lista de campeões da RSSSF: 23 edições
+- calculada com os jogos que a página traz: 1 edições
+- calculada: 1 edições
+
+**Observações das edições:**
+
+- 1959/60: a RSSSF só traz o campeão e uma tabela depois da 5ª rodada (3-2-1 pontos); pontos 3-2-1 (vitória, empate, derrota)
+- 1964: a RSSSF só traz o campeão; "some sources list US Rail (Thiès) as 1962 champions but omit the 1964 title of Olympique (Thiès)": vale a RSSSF
+- 1965: título não atribuído ("not awarded"), sem campeão; a RSSSF só diz que o título não foi atribuído (decisão do Guilherme, 16/12/2026: entra sem campeão)
+- 1966: a RSSSF só traz o campeão; "some sources list Olympique (Thiès) as 1966 champions" (a Wikipédia en também): vale a RSSSF (decisão do Guilherme, 16/12/2026, como a D-44)
+- 1967: a RSSSF só traz o campeão
+- 1968: a RSSSF só traz o campeão
+- 1969: a RSSSF só traz o campeão
+- 1970: a RSSSF só traz o campeão
+- 1971: a RSSSF só traz o campeão
+- 1972: a RSSSF só traz o campeão
+- 1973: a RSSSF só traz o campeão
+- 1974: a RSSSF só traz o campeão
+- 1975: a RSSSF só traz o campeão
+- 1976: a RSSSF só traz o campeão
+- 1977: a RSSSF só traz o campeão
+- 1978: a RSSSF só traz o campeão
+- 1979: a RSSSF só traz o campeão
+- 1980: a RSSSF só traz o campeão
+- 1981: a RSSSF só traz a tabela final
+- 1982: a RSSSF só traz os dois primeiros da tabela final
+- 1983: a RSSSF só traz o campeão
+- 1984: a RSSSF só traz a tabela final com os pontos (os números completos só do campeão)
+- 1985: a RSSSF só traz o campeão
+- 1986: a RSSSF só traz o campeão
+- 1987: a RSSSF só traz o campeão
+- 1988: a RSSSF só traz o campeão
+- 1988/89: a página começa na 10ª rodada; a classificação é a tabela final, só com os pontos
+- 1990: a RSSSF só traz o campeão
+- 1990/91: a RSSSF só traz a tabela final
+- 1991/92: muitos jogos sem os gols ("missing goals for various matches"); a classificação é a tabela final reportada
+- 1992/93: a classificação é a tabela final, só com os jogos e os pontos; o Dial Diop SC foi desclassificado depois de dois W.O., com os jogos anulados; não houve rebaixamento
+- 1993/94: dois grupos de 10 e a final entre os vencedores (Ndiambour 0-0 Rail, 4-3 nos pênaltis); a página só traz a 1ª rodada e a final
+- 1996: dois grupos de 8 e a final entre os vencedores (Sonacos 3-0 e 0-1 ASC La Linguère); a página traz as tabelas depois da 13ª rodada (a 14ª sem resultados) e a fase final sem as semifinais
+- 1997: a classificação é a tabela final, só com os jogos e os pontos
+- 1998: a classificação é a tabela final "reportada", só com os jogos e os pontos; o ASC La Linguère e a ESO (US Ouakam) caíram (o protesto da Linguère foi recusado depois do fim da temporada)
+- 2019/20: campeonato abandonado (covid-19), sem campeão
+
+## 6. Campeões, rebaixados e ajustes de pontos
+
+**Títulos:**
+
+- ASC Jaraaf: 13
+- ASC Jeanne d'Arc: 10
+- AS Douanes de Dakar: 6
+- US Gorée: 4
+- ASFA: 3
+- SEIB Diourbel: 3
+- Port Autonome: 3
+- ASEC Ndiambour: 3
+- Génération Foot: 3
+- Teungueth FC: 3
+- Casa Sports: 2
+- Olympique de Thiès: 1
+- Saint-Louisienne: 1
+- Espoir de Saint-Louis: 1
+- ASC Police de Dakar: 1
+- Sonacos: 1
+- ASC La Linguère: 1
+- US Ouakam: 1
+- Diambars: 1
+- AS Pikine: 1
+- Sem campeão: 1965, 2019/20
+
+**Campeão e vice de cada edição:**
+
+| Edição | Campeão | Vice |
+|---|---|---|
+| 1959/60 | ASC Jeanne d'Arc | — |
+| 1964 | Olympique de Thiès | — |
+| 1965 | — | — |
+| 1966 | Saint-Louisienne | — |
+| 1967 | Espoir de Saint-Louis | — |
+| 1968 | ASC Jaraaf | — |
+| 1969 | ASC Jeanne d'Arc | — |
+| 1970 | ASC Jaraaf | — |
+| 1971 | ASFA | ASC Jaraaf |
+| 1972 | ASFA | — |
+| 1973 | ASC Jeanne d'Arc | — |
+| 1974 | ASFA | — |
+| 1975 | ASC Jaraaf | — |
+| 1976 | ASC Jaraaf | — |
+| 1977 | ASC Jaraaf | — |
+| 1978 | US Gorée | — |
+| 1979 | ASC Police de Dakar | ASC Jaraaf |
+| 1980 | SEIB Diourbel | — |
+| 1981 | US Gorée | SEIB Diourbel |
+| 1982 | ASC Jaraaf | SEIB Diourbel |
+| 1983 | SEIB Diourbel | — |
+| 1984 | US Gorée | Casa Sports |
+| 1985 | ASC Jeanne d'Arc | — |
+| 1986 | ASC Jeanne d'Arc | — |
+| 1987 | SEIB Diourbel | — |
+| 1988 | ASC Jeanne d'Arc | — |
+| 1988/89 | ASC Jaraaf | ETICS de Mboro |
+| 1990 | Port Autonome | ETICS de Mboro |
+| 1990/91 | Port Autonome | ASEC Ndiambour |
+| 1991/92 | ASEC Ndiambour | ASC Jeanne d'Arc |
+| 1992/93 | AS Douanes de Dakar | ASC Jaraaf |
+| 1993/94 | ASEC Ndiambour | US Rail |
+| 1995 | ASC Jaraaf | US Ouakam |
+| 1996 | Sonacos | ASC La Linguère |
+| 1997 | AS Douanes de Dakar | ASC Jeanne d'Arc |
+| 1998 | ASEC Ndiambour | ASC Jaraaf |
+| 1999 | ASC Jeanne d'Arc | ASEC Ndiambour |
+| 2000 | ASC Jaraaf | Port Autonome |
+| 2000/01 | ASC Jeanne d'Arc | ASEC Ndiambour |
+| 2001/02 | ASC Jeanne d'Arc | Sonacos |
+| 2002/03 | ASC Jeanne d'Arc | ASC Jaraaf |
+| 2003/04 | ASC Jaraaf | AS Douanes de Dakar |
+| 2005 | Port Autonome | ASC Jaraaf |
+| 2006 | AS Douanes de Dakar | ASC Jaraaf |
+| 2006/07 | AS Douanes de Dakar | ASC Saloum |
+| 2008 | AS Douanes de Dakar | Casa Sports |
+| 2009 | ASC La Linguère | Casa Sports |
+| 2010 | ASC Jaraaf | ASC Niary Tally |
+| 2010/11 | US Ouakam | ASC Jaraaf |
+| 2011/12 | Casa Sports | Diambars |
+| 2013 | Diambars | Olympique de Ngor |
+| 2013/14 | AS Pikine | ASC Jaraaf |
+| 2014/15 | AS Douanes de Dakar | ASC Niary Tally |
+| 2015/16 | US Gorée | ASC Jaraaf |
+| 2016/17 | Génération Foot | Guédiawaye FC |
+| 2017/18 | ASC Jaraaf | Génération Foot |
+| 2018/19 | Génération Foot | ASC Jaraaf |
+| 2019/20 | — | — |
+| 2021 | Teungueth FC | Diambars |
+| 2021/22 | Casa Sports | ASC Jaraaf |
+| 2022/23 | Génération Foot | Casa Sports |
+| 2023/24 | Teungueth FC | ASC Jaraaf |
+| 2024/25 | ASC Jaraaf | US Gorée |
+| 2025/26 | Teungueth FC | AJEL de Rufisque |
+
+**Rebaixados marcados na classificação:** 71 em 31 edições (só onde a tabela publicada marca a queda); quem mais caiu: US Gorée (4), Stade de Mbour (4), Sonacos (4), ASC La Linguère (3), ETICS de Mboro (3).
+
+**Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
+
+- 1981: ASC Jeanne d'Arc +1
+- 1981: ASC Mbosse +1
+- 1991/92: ASEC Ndiambour -14
+- 1991/92: ASC Jeanne d'Arc -15
+- 1991/92: Port Autonome -12
+- 1991/92: ASC La Linguère -13
+- 1991/92: ASC Jaraaf -11
+- 1991/92: ETICS de Mboro -7
+- 1991/92: AS Douanes de Dakar -8
+- 1991/92: Stade de Mbour -6
+- 1991/92: SOTRAC -9
+- 1991/92: Casa Sports -6
+- 1991/92: US Rail -9
+- 1991/92: ASC Mbosse -5
+- 1991/92: Dial Diop SC -7
+- 1991/92: US Ouakam -5
+- 1991/92: US Gorée -4
+- 1991/92: Damels de Tivaouane -3
+- 2005: ASC Jeanne d'Arc -2
+- 2025/26: Stade de Mbour -2
+
+## 7. Correções e decisões (com o motivo)
+
+Registradas em `coleta/sen-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
+
+- **sene08 · 514:** «Doaunes» → «Douanes»: final do título (AS Douanes 2-1 Casa Sport): "Doaunes" é erro de digitação (a escalação de baixo: "AS Douanes"); sem a troca a final ficava de fora
+- **sene96 · 224:** «13  3  6  5   3-7  15» → «13  3  6  4   3-7  15»: ETICS na tabela do grupo B: 13 jogos, mas 3 vitórias, 6 empates e 5 derrotas somam 14; os 15 pontos fecham com 3 vitórias e 6 empates: as derrotas são 4 (sem a troca a linha não era lida)
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
+
+- **2006/07:** 9 jogos com derrota por 0-2 para os dois clubes ("both 0-2 awarded", os dois não foram): entram sem placar, como derrota dos dois; a tabela da página conta os 2 gols sofridos de cada lado, e por isso os gols sofridos de ASC Jeanne d'Arc, ASC HLM, ASC Jaraaf, US Gorée, DUC, Renaissance de Dakar e ASC Yakaar ficam abaixo da tabela; 8 clubes foram excluídos de todas as competições nacionais (ficam na classificação dos grupos) e jogaram o "Tournoi du CCPC", fora do pacote
+- **2010/11:** os jogos vêm do ogol (a página da RSSSF só traz a tabela final); diferenças de 1 gol entre as duas fontes em vários clubes (a tabela da Wikipédia confirma ora uma, ora a outra)
+- **2011/12:** os jogos vêm do ogol (a página da RSSSF só traz as tabelas): os 12 jogos da fase final ("Championship Playoff") estão nas rodadas 1 a 6 do ogol, depois do fim dos grupos (20/05/2012), e vão para a fase final pela data; o ogol dá o nome de hoje ("Mbour Petite Cote") ao Touré Kunda
+
+### Identidade dos clubes
+
+Regras em `coleta/sen-1/clubes_sen.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+
+```
+Identidade dos clubes do Senegal: cada grafia de cada fonte (RSSSF, ogol, Wikipédia) -> um nome de exibição.
+
+- o nome de exibição é o nome de hoje ou o mais usado pela RSSSF recente ("ASC Jaraaf", "Casa Sports", "US Gorée");
+- as páginas abreviam os nomes nas rodadas ("Port", "Rail", "Douane", "Diaraf", "Jne d'Arc", "GFC", "USO"): cada grafia
+  na regra do clube;
+- o mesmo clube com outro nome é um só (decisão D-29 a), pela lista de títulos e pelas notas das páginas da RSSSF:
+  ASC Jaraaf = ASC Diaraf = Foyer France ("ASC Jaraaf (Dakar) [includes Foyer France]"); Sonacos = Suneor ("ASC SONACOS
+  changed name to SUNEOR", 2006/07); Port Autonome = UCST Port Autonome; Guédiawaye FC = GFC
+  ("Guédiawaye Football Club (Gfc)", 2006/07) = Grand Yoff FC ("Guédiawaye FC changed name to Grand Yoff FC", 2006/07);
+  US Ouakam = ESO ("US = Union Sportive; club formerly known as ESO",
+  2002/03: a Entente Sotrac-Ouakam, de 1995, voltou ao nome do Ouakam); CSS = Assur ("CSS were renamed Assur", 2013);
+  ASC Police = ASF Police = AS Police; ASFA = AS Forces Armées;
+- nomes que já existiam no banco levam a cidade: "AS Douanes de Dakar" e "ASC Police de Dakar" (os da Mauritânia estão
+  na mtn-1);
+- ficaram separados (sem fonte que os junte): SEIB Diourbel e Sonacos (a lista da RSSSF soma os títulos do SEIB ao Sonacos,
+  "includes SEIB", mas os dois jogaram a liga de 1988/89: fusão = clube novo); Espoir de Saint-Louis (campeão de 1967) e ASC La Linguère; Olympique de
+  Thiès e US Rail; SOTRAC e US Ouakam (a fusão de 1995); Renaissance de Dakar e Renaissance Sportive de Yoff (os dois
+  na mesma tabela de 2010/11); Touré Kunda e Mbour Petite Côte ("merger between Touré Kunda and several other clubs in
+  Mbour", clube novo); Stade de Mbour e Mbour Petite Côte; ASC Niayes (Pikine) e AS Pikine;
+
+REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
+ano_inicio da temporada.
+```
+
+## 8. O que não deu para coletar
+
+- **Fora do pacote:** o campeonato de antes da independência, 1961 a 1963 (sem campeonato), a 2026/27 (em andamento), as copas e as divisões de baixo.
+- **Edições sem jogos** (28): 1959/60, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1990, 1990/91.
+- **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
+- Árbitro e estatísticas de jogo: nenhuma fonte em lote.
+
+## 9. Pendências e próximos passos
+
+- 1959/60 a 1988: quase só o campeão (a RSSSF não tem página da maioria dos anos; 1981 com a tabela final, 1982 e 1984 com o topo ou os pontos; 1971, 1979 e 1990 com o vice na lista). Fonte que resolveria: o arquivo da FSF ou a imprensa de Dakar (Le Soleil).
+- 1988/89 a 1998: jogos incompletos (rodadas que faltam, jogos só com o vencedor, tabelas sem alguns gols); 1988/89, 1992/93, 1997 e 1998 com a classificação só com os pontos. 2010/11 e 2011/12: os jogos vêm do ogol (a RSSSF só traz as tabelas).
+- Decisões do Guilherme (16/12, opção A nas duas): antes da independência fora; 1965 (not awarded) e 2019/20 (abandonado) sem campeão. 1966: vale a RSSSF (Saint-Louisienne), a Wikipédia dá o Olympique de Thiès (como a D-44). A lista de campeões da Wikipédia en copia a da RSSSF.
+- Divergências que ficam (sem terceira fonte): 1995, 1999, 2000, 2005, 2010/11, 2023/24 e 2025/26 (1 a 2 gols); 2006/07: os 9 jogos com 0-2 para os dois (a tabela conta os gols). Artilheiros só nas 4 temporadas com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
+- Identidade a conferir: ASC Jaraaf = Diaraf = Foyer France; Sonacos = Suneor (o SEIB separado: os dois na liga de 1988/89); Guédiawaye FC = GFC = Grand Yoff FC; US Ouakam = ESO; CSS = Assur; o ogol chama de Mbour Petite Cote o Touré Kunda de 2010/11 e 2011/12; separados: Espoir de Saint-Louis e ASC La Linguère, Renaissance de Dakar e RS Yoff, Touré Kunda e Mbour Petite Côte. Nomes com a cidade: AS Douanes de Dakar e ASC Police de Dakar (os da Mauritânia estão na mtn-1).
+
+## 10. Arquivos e comandos
+
+Código em `coleta/sen-1/`:
+
+| Arquivo | O que faz |
+|---|---|
+| `autores.py` | Autores dos gols como a RSSSF escreve -> lista de gols por lado. |
+| `baixar_ogol.py` | Baixa o calendário de cada edição da 1ª divisão do Senegal no ogol ("Ligue 1") para data/coleta/sen-1/ogol/<id>.json. |
+| `baixar_rsssf.py` | Baixa as páginas da RSSSF do campeonato nacional do Senegal para data/coleta/sen-1/rsssf/: a lista de campeões |
+| `baixar_wikipedia.py` | Baixa da Wikipédia (wikitexto, pela API) os artigos da liga do Senegal, em inglês ("Senegal Premier League") e em |
+| `clubes_sen.py` | Identidade dos clubes do Senegal: cada grafia de cada fonte (RSSSF, ogol, Wikipédia) -> um nome de exibição. |
+| `conferir.py` | Conferência de cada edição: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
+| `edicoes.py` | Edições do campeonato nacional do Senegal (sen-1): de 1959/60 a 2025/26, como a lista de campeões da RSSSF. |
+| `explicacoes.py` | Correções e explicações da coleta da 1ª divisão do Senegal, edição a edição (entram no relatório). |
+| `importar.py` | Junta as fontes do campeonato nacional do Senegal e grava o pacote em data/coleta/sen-1/pacote/ e o relatório em |
+| `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/sen-1/rsssf/) com o leitor comum (rsssf_africa), |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
+| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/sen-1/wikipedia/en_<temporada>.txt; sem ele, o |
+
+- Fontes baixadas: `data/coleta/sen-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`, do ogol em `data/cache/ogol-sen-1/`.
+- Pacote: `data/coleta/sen-1/pacote/`; relatório: `docs/coleta/sen-1.md`.
+- Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
+
+```
+python coleta/sen-1/baixar_ogol.py
+python coleta/sen-1/baixar_rsssf.py
+python coleta/sen-1/baixar_wikipedia.py
+python coleta/sen-1/importar.py
+python coleta/sen-1/conferir.py [-v temporada]   # divergências
+python coleta/comum-africa/testar_carga.py sen-1 <scratchpad>
+python coleta/comum-africa/documentar.py
+```
+

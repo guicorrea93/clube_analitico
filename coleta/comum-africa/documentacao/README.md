@@ -25,7 +25,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7523 | 12745 | 0 | 72 | 24 / 1 | sim | 882db7c4 | 27 | [zam-1](zam-1.md) |
 | Campeonato Guineense | 55 (1965–2025/26) | 27 | 3271 | 23 | 0 | 40 | 16 / 3 | não | 529901ab | 18 | [gui-1](gui-1.md) |
 | Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3794 | 59 | 0 | 59 | 20 / 2 | não | eed56045 | 0 | [mtn-1](mtn-1.md) |
-| Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5568 | 359 | 0 | 51 | 21 / 1 | não | — | 0 | [bot-1](bot-1.md) |
+| Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5568 | 359 | 0 | 51 | 21 / 1 | não | 1b976e58 | 0 | [bot-1](bot-1.md) |
+| Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 326 | 0 | 62 | 20 / 8 | não | — | 0 | [sen-1](sen-1.md) |
 
 ## Pendências de todas as competições
 
@@ -137,6 +138,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **bot-1:** Decisões do Guilherme (16/12, opção A): a mini liga de transição de 1999 entra, com a nota (a RSSSF: this title may not be official); 1967, 1969 e 1970 entram sem jogos. Desempates do título: 2003 (Fighters x Police) e 2015/16 (Township Rollers x Centre Chiefs).
 - **bot-1:** A lista de campeões da Wikipédia en copia a da RSSSF (não é fonte independente). Artilheiros só nas 4 temporadas com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
 - **bot-1:** Identidade a conferir: Extension Gunners = LCS Gunners = Lobtrans Gunners; Gilport Lions = BMC; Police XI = Wonder Sporting; Molepolole City Stars = Sharps Shooting Stars; MR Highlanders = BR Highlanders; Security Systems = Tsholofelo Rolling Boys; Union Flamengo Santos = Gabane Santos; separados: Orapa Wanderers e Orapa United (fusão de 2012), Boteti e Mokgosi Young Fighters. Nome com a cidade: Black Lions de Gaborone (o da Jamaica está na jam-1).
+- **sen-1:** 1959/60 a 1988: quase só o campeão (a RSSSF não tem página da maioria dos anos; 1981 com a tabela final, 1982 e 1984 com o topo ou os pontos; 1971, 1979 e 1990 com o vice na lista). Fonte que resolveria: o arquivo da FSF ou a imprensa de Dakar (Le Soleil).
+- **sen-1:** 1988/89 a 1998: jogos incompletos (rodadas que faltam, jogos só com o vencedor, tabelas sem alguns gols); 1988/89, 1992/93, 1997 e 1998 com a classificação só com os pontos. 2010/11 e 2011/12: os jogos vêm do ogol (a RSSSF só traz as tabelas).
+- **sen-1:** Decisões do Guilherme (16/12, opção A nas duas): antes da independência fora; 1965 (not awarded) e 2019/20 (abandonado) sem campeão. 1966: vale a RSSSF (Saint-Louisienne), a Wikipédia dá o Olympique de Thiès (como a D-44). A lista de campeões da Wikipédia en copia a da RSSSF.
+- **sen-1:** Divergências que ficam (sem terceira fonte): 1995, 1999, 2000, 2005, 2010/11, 2023/24 e 2025/26 (1 a 2 gols); 2006/07: os 9 jogos com 0-2 para os dois (a tabela conta os gols). Artilheiros só nas 4 temporadas com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
+- **sen-1:** Identidade a conferir: ASC Jaraaf = Diaraf = Foyer France; Sonacos = Suneor (o SEIB separado: os dois na liga de 1988/89); Guédiawaye FC = GFC = Grand Yoff FC; US Ouakam = ESO; CSS = Assur; o ogol chama de Mbour Petite Cote o Touré Kunda de 2010/11 e 2011/12; separados: Espoir de Saint-Louis e ASC La Linguère, Renaissance de Dakar e RS Yoff, Touré Kunda e Mbour Petite Côte. Nomes com a cidade: AS Douanes de Dakar e ASC Police de Dakar (os da Mauritânia estão na mtn-1).
 
 ## Próximas competições
 

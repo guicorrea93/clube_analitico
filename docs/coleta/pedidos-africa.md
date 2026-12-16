@@ -1470,3 +1470,54 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** `sen-1` (Senegal), depois da decisão do Guilherme sobre o escopo.
 
 País novo: Botswana (BOT).
+
+## Recado de fim de coleta — sen-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `sen-1` (Campeonato Senegalês), 64 edições de 1959/60 a 2025/26: 62 com campeão, 1965 (título
+   não atribuído) e 2019/20 (abandonado, covid-19) sem campeão; 6.232 jogos (RSSSF, e os de 2010/11 e 2011/12 do ogol;
+   137 só com o vencedor, 74 decididos fora de campo, 71 empates sem placar, 34 não jogados, 8 abandonados); 10.040
+   gols, 326 com autor; 0 cartões; 62 clubes, todos novos; artilheiros em 4 temporadas (só os de duas fontes: a página
+   da RSSSF e a Wikipédia, como no COD1-009). Fontes: RSSSF (lista de campeões, com o vice em três anos; páginas de
+   1959/60, 1981, 1982, 1984 e de cada temporada de 1988/89 em diante, fora 1990), ogol ("Ligue 1": todos os jogos de
+   2010/11 a 2025/26, data e placar para conferir; a base de 2010/11 e 2011/12), Wikipédia (a lista de campeões do
+   artigo "Senegal Premier League", copiada da RSSSF; 28 artigos de temporada em inglês e 38 em francês, 3ª fonte das
+   tabelas).
+2. **Commit:** o deste recado (`Coleta Senegal (sen-1): 64 edições, 6.232 jogos`).
+3. **Teste de carga:** `sen-1: 64 edições, 6232 jogos, 62 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `sen-1`; **país novo: SEN (Senegal, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **duas edições sem campeão** ("temporada não terminada"): 1965 (sem jogos nem classificação) e 2019/20 (com os jogos
+     e a tabela do abandono);
+   - **temporadas**: como as páginas (ano civil ou duas metades; a 1959/60 é a "1960" da lista, a 2021 é ano civil);
+   - **pontos**: 3-2-1 em 1959/60; 2-1-0 até 1990/91; 3-1-0 desde 1991/92;
+   - **27 edições "sem jogos"** (20 só com o campeão, 3 com o campeão e o vice, 1981 e 1990/91 com a tabela final,
+     1982 e 1984 com a classificação incompleta) e **7 com "jogos incompletos"** (1988/89, 1991/92, 1992/93, 1993/94,
+     1996, 1997, 1998);
+   - fases: grupos e final ou fase final em 1993/94 a 1996, 2006, 2006/07, 2008 a 2010 e 2011/12;
+   - nomes que já existiam no banco levam a cidade: "AS Douanes de Dakar" e "ASC Police de Dakar" (os da Mauritânia
+     estão na mtn-1).
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional desde a independência, como a lista da RSSSF (aprovado pelo Guilherme em 16/12); fora
+     o de antes da independência (1955/56 a 1958/59; decisão do Guilherme, como na Guiné), 1961 a 1963 (sem campeonato),
+     a 2026/27, as copas e as divisões de baixo;
+   - 1965 e 2019/20 entram sem campeão (decisão do Guilherme, 16/12); 1966: vale a RSSSF (Saint-Louisienne), com a
+     nota de que a Wikipédia dá o Olympique de Thiès (como a D-44);
+   - identidade pela lista de títulos e pelas notas das páginas: ASC Jaraaf = Diaraf = Foyer France; Sonacos = Suneor;
+     Guédiawaye FC = GFC = Grand Yoff FC; US Ouakam = ESO; CSS Richard-Toll = Assur; o SEIB fica separado do Sonacos
+     (os dois na liga de 1988/89, embora a RSSSF some os títulos); separados: Espoir de Saint-Louis e ASC La Linguère,
+     Renaissance de Dakar e RS Yoff, Touré Kunda e Mbour Petite Côte;
+   - 2006/07: o "Tournoi du CCPC" dos clubes rebeldes fica de fora; 9 jogos com 0-2 para os dois entram sem placar;
+   - 1992/93: o Dial Diop SC desclassificado, com os jogos anulados; 2 consertos de texto com motivo (`CONSERTA_TEXTO`):
+     a campanha do ETICS na tabela de 1996 e o "Doaunes" da final de 2008 (AS Douanes 2-1 Casa Sport);
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos de 1959/60 a 1988 (só o campeão; a RSSSF não tem página da maioria dos
+   anos) e parte dos de 1988/89 a 1998 (fonte que resolveria: o arquivo da FSF ou a imprensa de Dakar, Le Soleil); o
+   vice dos anos sem tabela; parte dos autores dos gols e os cartões.
+7. **Onde a revisão deve olhar primeiro:** 2006/07 (os jogos de 0-2 para os dois e os clubes excluídos); 2011/12 (a fase
+   final do ogol separada pela data); 1988/89 a 1998 (jogos incompletos e classificações só com os pontos); 2010/11 (os
+   jogos do ogol contra a tabela da RSSSF); a identidade do SEIB e do Sonacos e a do US Ouakam e da ESO.
+8. **Próxima competição:** `ken-1` (Quênia), depois da decisão do Guilherme sobre o escopo.
+
+País novo: Senegal (SEN).

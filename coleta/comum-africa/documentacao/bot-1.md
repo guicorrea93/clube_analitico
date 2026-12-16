@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5568 (5502 com placar); **gols:** 14515; **gols com autor:** 359 (2%); **cartões:** 0.
 - **Clubes:** 51; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 1b976e58.
 - **Observação da competição:** Campeonato nacional de Botswana de 1967 a 2025/26, como a lista de campeões da RSSSF (Castle Super League, Premier League, FNB Premiership): 51 campeões. 1966, 1968 e 1971 a 1977 sem campeão conhecido; 2020/21 não teve campeonato. 1999 é a mini liga de transição (o título talvez não seja oficial) e 2003 a mini liga depois da briga entre as duas federações.
 
 ## 2. Edições, fontes e regras

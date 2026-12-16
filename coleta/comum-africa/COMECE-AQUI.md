@@ -94,9 +94,9 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 17 | 17 |  | Guiné (GUI) | `gui-1` | pronto |
 | 18 | 18 | 118 | Mauritânia (MTN) | `mtn-1` | pronto |
 | 19 | 18 | 139 | Botsuana (BOT) | `bot-1` | pronto |
-| 20 | 20 |  | Senegal (SEN) | `sen-1` | **próximo** |
+| 20 | 20 |  | Senegal (SEN) | `sen-1` | pronto |
 | 21 | 21 | 42 | Camarões (CMR) | `cmr-1` | pronto |
-| 22 | 21 | 115 | Quênia (KEN) | `ken-1` |  |
+| 22 | 21 | 115 | Quênia (KEN) | `ken-1` | **próximo** |
 | 23 | 23 | 89 | Uganda (UGA) | `uga-1` |  |
 | 24 | 23 | 98 | Moçambique (MOZ) | `moz-1` |  |
 | 25 | 23 | 113 | Togo (TOG) | `tog-1` |  |
@@ -151,7 +151,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `zam-1` Zambiano | 65 (1962–2025/26) | 7.523 | 72 | "Coleta Zâmbia (zam-1)..." (16/12; teste OK) | sim (16/12) |
 | `gui-1` Guineense | 55 (1965–2025/26) | 3.271 | 40 | "Coleta Guiné (gui-1)..." (16/12; teste OK) | sim (16/12) |
 | `mtn-1` Mauritano | 47 (1976–2025/26) | 3.794 | 57 | "Coleta Mauritânia (mtn-1)..." (16/12; teste OK) | sim (16/12) |
-| `bot-1` Botsuanês | 51 (1967–2025/26) | 5.568 | 51 | pronto em 16/12, sem commit (teste de carga OK) | não |
+| `bot-1` Botsuanês | 51 (1967–2025/26) | 5.568 | 51 | "Coleta Botswana (bot-1)..." (16/12; teste OK) | sim (16/12) |
+| `sen-1` Senegalês | 64 (1959/60–2025/26) | 6.232 | 62 | pronto em 16/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -201,8 +202,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (eed56045).
 13g. `bot-1` (Botswana): escopo aprovado pelo Guilherme em 16/12 (1967 a 2025/26, 51 edições, todas com campeão; opção
     A nas duas decisões: a mini liga de 1999 entra com nota, 1967/1969/1970 entram sem jogos). Pacote pronto em 16/12
-    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois,
-    `sen-1` (Senegal): escopo antes.
+    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (1b976e58).
+13h. `sen-1` (Senegal): escopo aprovado pelo Guilherme em 16/12 (1959/60 a 2025/26, 64 edições: 62 campeões e 1965 e
+    2019/20 sem campeão; antes da independência fora; 1966 pela RSSSF). Pacote pronto em 16/12 (teste de carga OK; recado
+    no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `ken-1` (Quênia): escopo
+    antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -460,6 +464,28 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Senegal (`sen-1`):**
+- **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato nacional desde a independência, como a lista
+  da RSSSF (`tabless/senechamp.html`, "since independence"): 62 títulos, de 1959/60 ("1960") a 2025/26. Temporadas como
+  as páginas (ano civil ou duas metades); a lista usa o ano do fim (`ROTULO_LISTA`). Fora: 1961 a 1963 ("not disputed"),
+  a 2026/27 (em andamento), as copas e as divisões de baixo.
+- **Decisões do Guilherme (16/12, opção A nas duas):** o campeonato de antes da independência (1955/56 a 1958/59) fica
+  de fora, como na Guiné; 1965 ("not awarded") e 2019/20 ("abandoned", covid-19) entram sem campeão (64 edições). 1966:
+  vale a RSSSF (Saint-Louisienne); a Wikipédia dá o Olympique de Thiès (como a D-44).
+- Pontos: 3-2-1 em 1959/60 ("3-2-1 points system"); 2-1-0 até 1990/91; 3-1-0 desde 1991/92.
+- Casos especiais: 2006/07 com o "Tournoi du CCPC" dos clubes rebeldes (fora: encerra o trecho) e 9 jogos com 0-2 para
+  os dois; 2010/11 e 2011/12 com os jogos do ogol (em 2011/12 a fase final está nas rodadas 1 a 6 do ogol, depois do fim
+  dos grupos: `ler_rsssf.OGOL_FASE_DEPOIS`); 1992/93 com o Dial Diop desclassificado (`ANULA_CLUBE`); 1996 com a
+  campanha do ETICS errada na tabela (`CONSERTA_TEXTO`).
+- Identidade pela lista de títulos e pelas notas das páginas (ver `clubes_sen.py`); o SEIB fica separado do Sonacos (os
+  dois na liga de 1988/89, embora a RSSSF some os títulos). "AS Douanes de Dakar" e "ASC Police de Dakar" levam a cidade
+  (os da Mauritânia estão na mtn-1). O ogol dá nomes de hoje a anos antigos ("Mbour Petite Cote" para o Touré Kunda,
+  "ASSUR" para o CSS).
+- ogol ("Ligue 1", `ogol.com.br/pais/senegal`): todos os jogos de 2010/11 a 2025/26 (rótulos de duas metades: o
+  "2012/13" é a 2013 da RSSSF, o "2020/21" a 2021). Wikipédia: a lista de campeões do artigo "Senegal Premier League"
+  (copiada da RSSSF; diverge só em 1966) e os artigos de temporada em inglês (28) e em francês (38), 3ª fonte das
+  tabelas.
 
 **Botswana (`bot-1`):**
 - **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato oficial, desde 1966, como a lista da RSSSF
@@ -818,6 +844,14 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Senegal):**
+- A 1ª divisão começa no título ("Championnat National de 1ère Division", "Championnat Professionnel Ligue 1", "Ligue 1";
+  de 2010 em diante o topo repete os títulos num índice). Acaba nas copas ("Coupe du Sénégal", "Coupe de la Ligue",
+  "Senegal Cup"), na 2ª e na 3ª divisões ("Ligue 2", "National 1", "Nationale 1"), nas ligas regionais e no "Tournoi du
+  CCPC" (2006/07).
+- Muitas tabelas antigas só trazem os jogos e os pontos ("28  54 Champions"): são a classificação incompleta
+  (`Edicao.parcial`). A lista de campeões traz o vice em três anos ("[runners-up: ASC Jaraaf]").
 
 **RSSSF (Botswana):**
 - A 1ª divisão começa no título ("Castle Super League", "St Louis Premier League", "Mascom Premier League", "Premier

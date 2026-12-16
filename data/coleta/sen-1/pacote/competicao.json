@@ -1,0 +1,16 @@
+{
+ "slug": "sen-1",
+ "nome": "Campeonato Senegalês",
+ "nome_curto": "Senegalês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "SEN",
+ "pais_nome": "Senegal",
+ "regiao": null,
+ "confederacao": "CAF",
+ "rotulo_painel": "Senegalês",
+ "menu_painel": "Senegal · 1ª divisão",
+ "do_painel": "do Campeonato Senegalês",
+ "o_painel": "o Campeonato Senegalês",
+ "observacao": "Campeonato nacional do Senegal desde a independência, de 1959/60 a 2025/26, como a lista de campeões da RSSSF (Division 1, Ligue 1): 62 campeões, e 1965 (título não atribuído) e 2019/20 (abandonado, covid-19) sem campeão. Sem o campeonato de antes da independência (1955/56 a 1958/59); 1961 a 1963 não tiveram campeonato."
+}
