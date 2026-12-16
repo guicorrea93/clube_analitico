@@ -56,6 +56,8 @@ def limpar(s: str) -> str:
     RC4-007, as datas de 1909/10 a 1924/25 vinham vazias)."""
     s = re.sub(r"⟦[^⟧]*⟧", "", sem_refs(s.replace("&nbsp;", " ")))
     s = re.sub(r"\{\{(?:Calcio|Bandiera|simbolo|Sfondo)[^{}]*\}\}", lambda m: _modelo(m.group(0)), s)
+    # {{TA|Bagnolese-Cavese}} (texto alinhado) guarda o conteúdo: é o par do jogo no calendário (RC4-007)
+    s = re.sub(r"\{\{TA\|([^{}]*)\}\}", r"\1", s)
     s = re.sub(r"\{\{[^{}]*\}\}", "", s)
     s = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", s)
     s = re.sub(r"<[^>]+>", "", s).replace("{{", "").replace("}}", "")

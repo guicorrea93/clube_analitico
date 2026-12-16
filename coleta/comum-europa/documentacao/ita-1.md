@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 124, de 1898 a 2025/26.
-- **Jogos:** 34771; **gols:** 94399; **gols com autor:** 24598 (26%); **cartões:** 43962; **jogos com estatísticas** (chutes, faltas, escanteios): 7965.
+- **Jogos:** 34787; **gols:** 94442; **gols com autor:** 24598 (26%); **cartões:** 43962; **jogos com estatísticas** (chutes, faltas, escanteios): 7965.
 - **Clubes:** 191; **artilheiros:** 95 temporadas com artilheiro (106 linhas, com empates).
 - **Classificação final:** 124 temporadas; **rodada a rodada:** 94 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2958 linhas, de 139 tabelas.
@@ -28,9 +28,9 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 269 tabelas fecham com os jogos e 41 divergem (divergência sempre explicada no relatório).
-- Temporadas em que nenhuma tabela publicada fecha: 1898, 1899, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909/10.
-- Temporadas com alguma tabela divergente: 1929/30, 1930/31, 1948/49, 1959/60, 1993/94, 1909/10, 1911/12, 1912/13, 1914/15, 1919/20, 1920/21, 1921/22 (FIGC), 1921/22 (CCI), 1922/23, 1923/24, 1924/25, 1925/26.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 272 tabelas fecham com os jogos e 39 divergem (divergência sempre explicada no relatório).
+- Temporadas em que nenhuma tabela publicada fecha: 1898, 1899, 1901, 1903, 1904, 1905, 1906, 1907, 1908, 1909/10.
+- Temporadas com alguma tabela divergente: 1929/30, 1930/31, 1948/49, 1959/60, 1993/94, 1909/10, 1911/12, 1912/13, 1914/15, 1919/20, 1920/21, 1921/22 (FIGC), 1921/22 (CCI), 1922/23, 1923/24, 1925/26.
 - Temporadas com número de jogos diferente do turno e returno completo: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -40,9 +40,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1890s | 6 | 100% | 0% | 0% | 100% | 0% | 100% | 0% | 12% | 0.0 |
-| 1900s | 161 | 100% | 0% | 4% | 36% | 0% | 34% | 0% | 3% | 0.0 |
-| 1910s | 1508 | 99% | 0% | 46% | 1% | 0% | 2% | 0% | 0% | 0.0 |
-| 1920s | 4128 | 97% | 0% | 73% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1900s | 167 | 98% | 0% | 4% | 35% | 0% | 32% | 0% | 3% | 0.0 |
+| 1910s | 1508 | 100% | 0% | 46% | 1% | 0% | 2% | 0% | 0% | 0.0 |
+| 1920s | 4138 | 99% | 0% | 73% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 2665 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 2632 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 3216 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -137,7 +137,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1899: Eliminatória piemontesa (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1900: Eliminatórias piemontesas (grupos, pontos_corridos); Eliminatória lígure (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1901: Eliminatória piemontesa (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 1902: Eliminatória lígure (mata_mata, jogo_unico); Eliminatória inter-regional lígure-lombarda (mata_mata, jogo_unico); Eliminatórias piemontesas · Desempate (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1902: Eliminatórias piemontesas (grupos, pontos_corridos); Eliminatória lígure (mata_mata, jogo_unico); Eliminatória inter-regional lígure-lombarda (mata_mata, jogo_unico); Eliminatórias piemontesas · Desempate (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1903: Eliminatória piemontesa (grupos, pontos_corridos); Eliminatória inter-regional lígure-piemontesa (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1904: Eliminatória piemontesa (mata_mata, jogo_unico); Eliminatória inter-regional lígure-lombarda (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Desempate da semifinal (repetição) (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1905: Eliminatória lígure (mata_mata, ida_volta); Eliminatória lombarda (mata_mata, ida_volta); Eliminatória piemontesa (mata_mata, ida_volta); Fase única (grupos, pontos_corridos)
@@ -151,7 +151,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1912/13: Eliminatórias pré-campeonato · Piemonte (mata_mata, jogo_unico); Eliminatórias pré-campeonato · Lombardia-Ligúria · 1º turno (grupos, pontos_corridos); Eliminatórias pré-campeonato · Lácio · 1º turno (grupos, pontos_corridos); Eliminatórias pré-campeonato · Lácio · 2º turno (mata_mata, jogo_unico); Eliminatórias pré-campeonato · Lombardia-Ligúria · 2º turno (mata_mata, jogo_unico); Torneio do Norte (grupos, pontos_corridos); Torneio do Centro-Sul (grupos, pontos_corridos); Torneio do Centro-Sul · Fase final · Semifinal Itália do Sul (mata_mata, ida_volta); Torneio do Centro-Sul · Fase final · Semifinal Itália Central (mata_mata, ida_volta); Torneio do Norte · Grupo final (grupos, pontos_corridos); Torneio do Centro-Sul · Fase final · Final do Centro-Sul (mata_mata, ida_volta); Final nacional (mata_mata, jogo_unico)
 - 1913/14: Torneio principal (grupos, pontos_corridos); Torneio do Centro-Sul (grupos, pontos_corridos); Torneio do Centro-Sul · Fase final · Semifinal Itália do Sul (mata_mata, ida_volta); Torneio do Centro-Sul · Fase final · Semifinal Itália Central (mata_mata, ida_volta); Torneio do Centro-Sul · Fase final · Final do Centro-Sul (mata_mata, ida_volta); Final nacional (mata_mata, ida_volta)
 - 1914/15: Torneio principal · Grupos de qualificação (grupos, pontos_corridos); Torneio do Centro-Sul (grupos, pontos_corridos); Torneio principal · Semifinais nacionais (grupos, pontos_corridos); Torneio do Centro-Sul · Semifinais da Itália Central (grupos, pontos_corridos); Torneio principal · Grupo final do Norte (grupos, pontos_corridos)
-- 1919/20: Eliminatórias pré-campeonato · Emília · 1º turno (mata_mata, jogo_unico); Eliminatórias pré-campeonato · Emília · 2º turno (mata_mata, jogo_unico); Eliminatórias pré-campeonato · Ligúria · 1º turno (grupos, pontos_corridos); Eliminatórias pré-campeonato · Ligúria · 2º turno (mata_mata, jogo_unico); Eliminatórias pré-campeonato · Lombardia (grupos, pontos_corridos); Eliminatórias pré-campeonato · Piemonte (mata_mata, jogo_unico); Torneio principal · Grupos regionais de qualificação (grupos, pontos_corridos); Torneio principal · Grupos regionais de qualificação · Seção lombarda (grupos, pontos_corridos); Torneio principal · Grupos regionais de qualificação · Seção piemontesa (grupos, pontos_corridos); Eliminatórias pré-campeonato · Campânia · 1º turno (grupos, pontos_corridos); Eliminatórias pré-campeonato · Campânia · Final (mata_mata, jogo_unico); Torneio do Centro-Sul · Grupos regionais de qualificação (grupos, pontos_corridos); Torneio do Centro-Sul · Semifinais inter-regionais (grupos, pontos_corridos); Torneio principal · Semifinais nacionais (grupos, pontos_corridos); Torneio do Centro-Sul · Final do Centro-Sul (mata_mata, jogo_unico); Final nacional (mata_mata, jogo_unico)
+- 1919/20: Eliminatórias pré-campeonato · Emília · 1º turno (mata_mata, jogo_unico); Eliminatórias pré-campeonato · Emília · 2º turno (mata_mata, jogo_unico); Eliminatórias pré-campeonato · Ligúria · 1º turno (grupos, pontos_corridos); Eliminatórias pré-campeonato · Ligúria · 2º turno (mata_mata, jogo_unico); Eliminatórias pré-campeonato · Lombardia (grupos, pontos_corridos); Eliminatórias pré-campeonato · Piemonte (mata_mata, jogo_unico); Torneio principal · Grupos regionais de qualificação (grupos, pontos_corridos); Torneio principal · Grupos regionais de qualificação · Seção lombarda (grupos, pontos_corridos); Torneio principal · Grupos regionais de qualificação · Seção piemontesa (grupos, pontos_corridos); Eliminatórias pré-campeonato · Campânia · 1º turno (grupos, pontos_corridos); Eliminatórias pré-campeonato · Campânia · Final (mata_mata, jogo_unico); Torneio do Centro-Sul · Grupos regionais de qualificação (grupos, pontos_corridos); Torneio principal · Semifinais nacionais (grupos, pontos_corridos); Torneio do Centro-Sul · Semifinais inter-regionais (grupos, pontos_corridos); Torneio do Centro-Sul · Final do Centro-Sul (mata_mata, jogo_unico); Final nacional (mata_mata, jogo_unico)
 - 1920/21: Torneio do Norte · Campeonatos regionais de qualificação · Seção emiliana (grupos, pontos_corridos); Torneio do Norte · Campeonatos regionais de qualificação · Seção lombarda (grupos, pontos_corridos); Torneio do Norte · Campeonatos regionais de qualificação · Seção lombarda · Grupo C · Desempate (grupos, pontos_corridos); Torneio do Norte · Campeonatos regionais de qualificação · Seção lombarda · Grupo D · Desempate (grupos, pontos_corridos); Torneio do Norte · Campeonatos regionais de qualificação · Seção piemontesa (grupos, pontos_corridos); Torneio do Norte · Campeonatos regionais de qualificação · Seção vêneta (grupos, pontos_corridos); Torneio do Norte · Campeonatos regionais de qualificação · Seção vêneta · Grupo B · Desempate do rebaixamento (grupos, pontos_corridos); Torneio do Norte · Campeonatos regionais de qualificação (grupos, pontos_corridos); Torneio peninsular · Grupos regionais de qualificação (grupos, pontos_corridos); Torneio peninsular · Grupos regionais de qualificação · Seção toscana · Desempate do rebaixamento (grupos, pontos_corridos); Torneio peninsular · Grupos regionais de qualificação · Seção da Campânia (grupos, pontos_corridos); Torneio do Norte · Campeonatos regionais de qualificação · Seção lombarda · Grupo final regional (grupos, pontos_corridos); Torneio peninsular · Grupos regionais de qualificação · Seção da Campânia · Grupo final regional (grupos, pontos_corridos); Torneio do Norte · Campeonatos regionais de qualificação · Seção vêneta · Grupo final (grupos, pontos_corridos); Torneio do Norte · Campeonatos regionais de qualificação · Seção piemontesa · Finais regionais · Final pelo 5º lugar (mata_mata, ida_volta); Torneio do Norte · Campeonatos regionais de qualificação · Seção piemontesa · Grupo A · Desempate (mata_mata, jogo_unico); Torneio do Norte · Semifinais nacionais (grupos, pontos_corridos); Torneio do Norte · Semifinais nacionais · Grupo B · Desempate do primeiro lugar (grupos, pontos_corridos); Torneio peninsular · Semifinais inter-regionais (grupos, pontos_corridos); Torneio peninsular · Final do Centro-Sul (mata_mata, jogo_unico); Torneio do Norte · Semifinais do Norte (mata_mata, jogo_unico); Torneio do Norte · Final do Norte (mata_mata, jogo_unico); Final nacional (mata_mata, jogo_unico)
 - 1921/22 (FIGC): Grupos regionais de qualificação · Seção emiliana (grupos, pontos_corridos); Grupos regionais de qualificação (grupos, pontos_corridos); Grupos regionais de qualificação · Seção lombarda (grupos, pontos_corridos); Grupos regionais de qualificação · Seção lombarda · Grupo final (grupos, pontos_corridos); Grupos regionais de qualificação · Seção emiliana · Desempate de acesso ao grupo final (mata_mata, ida_volta); Grupos regionais de qualificação · Seção emiliana · Desempate contra o rebaixamento (mata_mata, jogo_unico); Grupos regionais de qualificação · Seção emiliana · Grupo final (grupos, pontos_corridos); Semifinais nacionais (grupos, pontos_corridos); Semifinais nacionais · Grupo B · Desempate de acesso ao grupo final (mata_mata, jogo_unico); Final nacional (mata_mata, ida_volta); Final nacional · Desempate (mata_mata, jogo_unico)
 - 1921/22 (CCI): Liga Norte (grupos, pontos_corridos); Liga Sul (grupos, pontos_corridos); Liga Sul · Seção do Lácio · Desempate do rebaixamento (grupos, pontos_corridos); Liga Sul · Seção das Marcas (grupos, pontos_corridos); Liga Sul · Seção das Marcas · Grupo final (grupos, pontos_corridos); Liga Norte · Finais da Liga Norte (mata_mata, ida_volta); Liga Sul · Seção da Campânia · Desempate pré-campeonato (grupos, pontos_corridos); Liga Sul · Finais da Liga · 1º turno (grupos, pontos_corridos); Liga Sul · Finais da Liga · Semifinal (mata_mata, jogo_unico); Liga Sul · Finais da Liga · Final (mata_mata, jogo_unico); Final nacional (mata_mata, ida_volta)
@@ -166,7 +166,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Critério de desempate** (o que reproduz a ordem oficial em cada temporada):
 
 - resultado: 93 temporadas
-- pontos: 86 temporadas
+- pontos: 87 temporadas
 - pontos, confronto direto, saldo de gols, gols pró: 56 temporadas
 - pontos, saldo de gols, gols pró: 27 temporadas
 - jogos-desempate entre clubes empatados em pontos; fora da tabela da liga: 15 temporadas
@@ -182,7 +182,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1987/88: punições: Empoli -5 pontos
 - 1998/99: punições: Empoli -2 pontos
 - 2004/05: título não atribuído
-- 2005/06: punições: Milan -30 pontos; Fiorentina -30 pontos; Lazio -30 pontos
+- 2005/06: punições: Milan -30 pontos; Fiorentina -30 pontos; Lazio -30 pontos; Juventus rebaixada ao último lugar pelo Calciopoli (os pontos de campo ficam na linha); o título foi dado à Inter de Milão (Wikipédia it)
 - 2006/07: punições: Lazio -3 pontos; Milan -8 pontos; Fiorentina -15 pontos; Reggina -11 pontos; Siena -1 pontos
 - 2010/11: punições: Bologna -3 pontos
 - 2011/12: punições: Atalanta -6 pontos

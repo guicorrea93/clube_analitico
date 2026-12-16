@@ -2304,3 +2304,55 @@ Fica aberto: as matrizes antigas do item 9 (Wikipédia húngara); 1902 Budapesti
 
 Pedido ao banco: recarregar hun-1 (ainda não está no banco). Teste de carga "-> OK"; varredura e datas repetidas sem
 outra marca.
+
+## Parecer da revisão de 10/12 — parte 3 (ritmo normal) — 15/12/2026
+
+Para o agente de revisão e o agente 1. Feitos:
+
+1. **RC5-042 (D-31):** edição sem campeão sem vice: ned-1 2019/20, ita-1 2004/05 e fra-1 1992/93 (`vice` vazio quando
+   `sem_titulo`, nos três importadores); a observação da edição fica.
+2. **RC5-095 (ita-1 2005/06):** a observação da edição diz que a Juventus foi rebaixada ao último lugar pelo Calciopoli e
+   que o título foi dado à Inter (`OBS_EDICAO`).
+3. **BEL1-006 (ficha):** a seção "Punições em pontos" sai da observação da edição ("punições: Clube -N pontos"), não do
+   `ajuste_pontos`: o bel-1 fica só com 2016/17 Standard Liège -3 (sem o -17 da metade dos pontos e sem o ajuste do Racing
+   Gent de 1926/27). Vale para todas as fichas (`punicoes_da_edicao` em `documentar.py`).
+4. **RC5-037 (pol-1 2002/03):** Legia x Wisła Płock com a data e o placar do 90minut (3-0 em 11/05/2003; o ogol dava 1-0
+   em 2002-05-11), que fecham as tabelas da Wikipédia (Legia 61-29, Wisła Płock 29-38) (`CORRIGE_OGOL`).
+5. **RC5-038 (pol-1):** o formato de 1927 a 1962 diz "datas e público do 90minut, sem rodadas" (não mais "sem datas");
+   o relatório e a ficha falam do público do 90minut e dos artilheiros de 1934, 1950 e 1981/82 já corrigidos (fica 1932).
+6. **RC5-039 (nor-1 1996):** Vålerenga x Kongsvinger fica 0-0 com `awd` (o placar oficial das tabelas), com a vitória do
+   Kongsvinger na observação; nas contas da tabela segue a vitória.
+7. **RC5-043 (gdr-1):** o leitor da RSSSF aceita "20.ROUND", "5ROUND 15", "EOUND 18" e o "ROUND 19" repetido de 1977/78
+   (o bloco anterior era a 18); as cinco temporadas ficam com 7 ou 8 jogos por rodada, sem rodada faltando.
+8. **RC4-007 (ita-1):** o `{{TA|...}}` do calendário da it.wikipedia guarda o par do jogo: entram as datas dessas linhas
+   (98 jogos) e 17 jogos que faltavam (1902 eliminatória piemontesa; 1921/22 CCI, 1923/24 e 1924/25 na Liga Sul); as
+   tabelas de 1923/24 e 1924/25 passam a fechar, e as de 1921/22 ficam a um gol.
+9. **RC5-044 (nomes):** os caracteres do cp1252 lidos como latin-1 voltam à letra certa (Salihamidžić, Živković,
+   Biliškov, Ćirić, Džoni Novak, O'Neill, N'Doye) e os apóstrofos tipográficos viram o simples; a grafia única por
+   jogador no clube ignora também ponto, espaço e apóstrofo (G.Müller = G. Müller, K-H.Förster = K.H-Förster, N'Diaye =
+   NDiaye); "(Meyong" = Meyong (`nomes_jogadores.py`). Gerados de novo: ger-1, por-1, fra-1 (e sui-1, den-1).
+10. **RC5-045 (por-1):** 66 nomes de documento da ESPN viram o nome de jogo que o mesmo clube já tem no pacote (Liédson,
+    José Pedro, Hugo Viana, Yannick Djaló, Wender, Lito, Silas...), mais Dady, Weldon, Mossoró e Marcelão; os outros
+    ~110 nomes de 4+ palavras sem par no clube ficam como a ESPN dá (sem referência para conferir).
+11. **SUI1-004 (sui-1):** as 4 rodadas com a data da anterior (1952/53 R13 e R23, 1953/54 R18, 1958/59 R11) ficam com a
+    data do jogo do Basel pelo Basler Fussballarchiv (en.wikipedia "FC Basel season"): 21/12/1952, 16/05/1953,
+    21/02/1954 e 07/12/1958; os outros jogos da rodada com a mesma data, como provável (observação no jogo). 1954/55 R25
+    (22/05/1955) fica: o Basel não joga nela.
+12. **RC5-036 (den-1):** os 20 jogos dos 11 casos de clube com dois jogos no mesmo dia pelo haslund ficam sem data (a
+    Wikipédia dinamarquesa não traz a data de cada jogo; sem 2ª fonte), com a data do haslund na observação.
+13. **CZE1-002:** resolvido com o RC5-041 da parte 1 (as datas impossíveis voltaram).
+14. Efeito do conserto do leitor da RSSSF (RC5-041) noutros pacotes que o usam: o nor-1 ganha 4 autores de gol (2000) e o
+    den-1 1, das linhas com um autor só ("[Flem 89]"), que antes eram tomadas por data.
+
+Ficam abertos (fonte ou volume):
+- **DEN1-003:** os 3 artilheiros em dúvida (1956/57, 1989, 2013/14) pedem a 3ª fonte (DBU ou haslund "topscorere").
+- **BEL1-005:** os 5 números pela RSSSF (1946/47, 1962/63, 2015/16, 2021/22, 2022/23) pedem um critério só (com ou sem
+  play-off) e a fonte que o dê.
+- **POL1-004:** os autores dos gols do 90minut (o pacote não tem gols.csv): falta ler e casar as fichas.
+- **FR-009** (99 datas de 1-2 dias, fontes divididas), **FR-017** (jornal da época), **PT-010** (1938/39 e 1939/40),
+  **PT-020** (árbitro, ~11 mil fichas), **DE-010** (10 jogos sem autor; o transfermarkt respondeu 405) e **CL4-036**
+  (escudos do gdr-1, pelo `baixar_escudos.py`, que é do agente 1).
+- ger-1: duas linhas antigas de autor com texto da RSSSF no lugar do nome ("Weinkauff 57 Stuttgart 0-1 Schalke
+  (Fischer", "Kraus 44( Hamburger 0-1 Bayern (G.Müller"): a conferir no leitor.
+
+Pedido ao banco: recarregar ita-1, ned-1, fra-1, pol-1, nor-1, gdr-1, den-1, sui-1, ger-1 e por-1.

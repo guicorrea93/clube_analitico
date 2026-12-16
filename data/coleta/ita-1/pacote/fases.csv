@@ -122,11 +122,12 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1901,1,Eliminatória piemontesa,mata_mata,,jogo_unico,resultado
 1901,2,Semifinal,mata_mata,,jogo_unico,resultado
 1901,3,Final,mata_mata,,jogo_unico,resultado
-1902,1,Eliminatória lígure,mata_mata,,jogo_unico,resultado
-1902,2,Eliminatória inter-regional lígure-lombarda,mata_mata,,jogo_unico,resultado
-1902,3,Eliminatórias piemontesas · Desempate,mata_mata,,jogo_unico,resultado
-1902,4,Semifinal,mata_mata,,jogo_unico,resultado
-1902,5,Final,mata_mata,,jogo_unico,resultado
+1902,1,Eliminatórias piemontesas,grupos,1,pontos_corridos,pontos
+1902,2,Eliminatória lígure,mata_mata,,jogo_unico,resultado
+1902,3,Eliminatória inter-regional lígure-lombarda,mata_mata,,jogo_unico,resultado
+1902,4,Eliminatórias piemontesas · Desempate,mata_mata,,jogo_unico,resultado
+1902,5,Semifinal,mata_mata,,jogo_unico,resultado
+1902,6,Final,mata_mata,,jogo_unico,resultado
 1903,1,Eliminatória piemontesa,grupos,1,pontos_corridos,pontos
 1903,2,Eliminatória inter-regional lígure-piemontesa,mata_mata,,jogo_unico,resultado
 1903,3,Semifinal,mata_mata,,jogo_unico,resultado
@@ -201,8 +202,8 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1919/20,10,Eliminatórias pré-campeonato · Campânia · 1º turno,grupos,1,pontos_corridos,pontos
 1919/20,11,Eliminatórias pré-campeonato · Campânia · Final,mata_mata,,jogo_unico,resultado
 1919/20,12,Torneio do Centro-Sul · Grupos regionais de qualificação,grupos,3,pontos_corridos,pontos
-1919/20,13,Torneio do Centro-Sul · Semifinais inter-regionais,grupos,2,pontos_corridos,pontos
-1919/20,14,Torneio principal · Semifinais nacionais,grupos,3,pontos_corridos,pontos
+1919/20,13,Torneio principal · Semifinais nacionais,grupos,3,pontos_corridos,pontos
+1919/20,14,Torneio do Centro-Sul · Semifinais inter-regionais,grupos,2,pontos_corridos,pontos
 1919/20,15,Torneio do Centro-Sul · Final do Centro-Sul,mata_mata,,jogo_unico,resultado
 1919/20,16,Final nacional,mata_mata,,jogo_unico,resultado
 1920/21,1,Torneio do Norte · Campeonatos regionais de qualificação · Seção emiliana,grupos,2,pontos_corridos,pontos

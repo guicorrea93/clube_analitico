@@ -122,6 +122,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Punições em pontos:**
 
 - 2007/08: Belenenses -3
+- 2007/08: Porto +0
 - 2007/08: União de Leiria -3
 
 ## 7. Correções e decisões (com o motivo)

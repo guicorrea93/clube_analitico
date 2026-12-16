@@ -428,7 +428,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0072,AB,Christian Lundberg,34,,normal,RSSSF
 2001-02-0072,AB,Christian Lundberg,46,,normal,RSSSF
 2001-02-0072,AB,Abdul Sule,35,,normal,RSSSF
-2001-02-0072,AB,Kenny Thorup ',58,,normal,RSSSF
+2001-02-0072,AB,Kenny Thorup,58,,normal,RSSSF
 2001-02-0073,Copenhague,Christian Poulsen,9,,normal,RSSSF
 2001-02-0073,Copenhague,Sibusiso Zuma,42,,normal,RSSSF
 2001-02-0073,Copenhague,Morten Bisgaard,65,,normal,RSSSF
@@ -1151,7 +1151,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0124,Nordsjælland,Thomas Schultz,6,,normal,RSSSF
 2002-03-0124,Nordsjælland,Jacob Gregersen,70,,normal,RSSSF
 2002-03-0125,Silkeborg,Anders Veller,52,,normal,RSSSF
-2002-03-0125,OB,Thomas Jørgensen,28,,normal,RSSSF
+2002-03-0125,OB,Thomas Jørgensen ',28,,normal,RSSSF
 2002-03-0126,OB,Steffen Højer,57,,normal,RSSSF
 2002-03-0126,Brøndby,Peter Foldgast,31,,normal,RSSSF
 2002-03-0127,AB,Sammy Yousouf,1,,normal,RSSSF
@@ -2085,6 +2085,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0123,OB,Mwape Miti,43,,normal,RSSSF
 2004-05-0123,Copenhague,Michael Silberbauer,65,,normal,RSSSF
 2004-05-0123,Copenhague,Michael Silberbauer,88,,normal,RSSSF
+2004-05-0124,Randers,Rask,88,,normal,RSSSF
 2004-05-0125,Viborg,Gravgaard,8,,normal,RSSSF
 2004-05-0125,Viborg,Andie,44,,normal,RSSSF
 2004-05-0125,AaB,Lindsrom,88,,normal,RSSSF
@@ -2631,7 +2632,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0124,Esbjerg,Fredrik Berglund,69,,normal,RSSSF
 2005-06-0124,Esbjerg,Fredrik Berglund,81,,normal,RSSSF
 2005-06-0125,OB,Morten Fevang,7,,normal,RSSSF
-2005-06-0125,OB,Jose Luis Guimaraes Sanabio Junior,70,,normal,RSSSF
+2005-06-0125,OB,Jose Luis Guimaraes Sanabio “Junior”,70,,normal,RSSSF
 2005-06-0126,Viborg,David Rasmussen,44,,normal,RSSSF
 2005-06-0126,Viborg,Jacob Olesen,77,,normal,RSSSF
 2005-06-0126,Silkeborg,Hördur Sveinsson,29,,normal,RSSSF
@@ -2654,14 +2655,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0131,OB,Søren Berg,61,,normal,RSSSF
 2005-06-0132,SønderjyskE,Peter Sand,10,,normal,RSSSF
 2005-06-0132,SønderjyskE,Simon A. Pedersen,34,,normal,RSSSF
-2005-06-0132,AaB,Lucas de Deus Santos Caca,64,,normal,RSSSF
+2005-06-0132,AaB,Lucas de Deus Santos “Caca”,64,,normal,RSSSF
 2005-06-0132,AaB,Kenneth From,90,,contra,RSSSF
 2005-06-0133,Esbjerg,Michaël Murcy,65,,normal,RSSSF
 2005-06-0134,AGF,Christer George,3,,normal,RSSSF
 2005-06-0134,Midtjylland,Magnus Troest,21,,normal,RSSSF
 2005-06-0134,Midtjylland,Magnus Troest,41,,normal,RSSSF
-2005-06-0135,AaB,Lucas de Deus Santos Caca,72,,normal,RSSSF
-2005-06-0135,AaB,Lucas de Deus Santos Caca,85,,normal,RSSSF
+2005-06-0135,AaB,Lucas de Deus Santos “Caca”,72,,normal,RSSSF
+2005-06-0135,AaB,Lucas de Deus Santos “Caca”,85,,normal,RSSSF
 2005-06-0135,SønderjyskE,Peter Sand,26,,normal,RSSSF
 2005-06-0135,SønderjyskE,Peter Nymann,55,,normal,RSSSF
 2005-06-0136,Brøndby,Johan Elmander,11,,normal,RSSSF
@@ -2703,7 +2704,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0150,Brøndby,Johan Elmander,61,,normal,RSSSF
 2005-06-0150,AaB,Artim Sakiri,24,,normal,RSSSF
 2005-06-0150,AaB,Jón Rói Jacobsen,51,,normal,RSSSF
-2005-06-0150,AaB,Lucas de Deus Santos Caca,90,,normal,RSSSF
+2005-06-0150,AaB,Lucas de Deus Santos “Caca”,90,,normal,RSSSF
 2005-06-0151,AC Horsens,Joel Tchami,2,,normal,RSSSF
 2005-06-0151,AC Horsens,Besart Berisha,54,,normal,RSSSF
 2005-06-0152,Copenhague,Marcus Allbäck,14,,normal,RSSSF
@@ -2905,7 +2906,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0029,Silkeborg,Thomas Raun,82,,normal,ESPN
 2006-07-0031,AaB,Rasmus Würtz,14,,normal,ESPN
 2006-07-0031,Randers,Karsten Johansen,78,,normal,ESPN
-2006-07-0031,AaB,Lucas de Deus Santos Caca,82,,normal,ESPN
+2006-07-0031,AaB,Lucas de Deus Santos “Caca”,82,,normal,ESPN
 2006-07-0032,Brøndby,Per Nielsen,17,,normal,ESPN
 2006-07-0032,Brøndby,Martin Ericsson,86,,normal,ESPN
 2006-07-0032,Brøndby,Jean Phillipe Peguero,89,,normal,ESPN
@@ -3709,7 +3710,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0006,OB,Henrik Hansen,61,,normal,ESPN
 2008-09-0006,Vejle,Sladen Peric,90,,normal,ESPN
 2008-09-0007,Brøndby,Max Von Schlebrugge,27,,normal,ESPN
-2008-09-0007,AaB,Lucas de Deus Santos Caca,29,,normal,ESPN
+2008-09-0007,AaB,Lucas de Deus Santos “Caca”,29,,normal,ESPN
 2008-09-0007,Brøndby,Max Von Schlebrugge,42,,normal,ESPN
 2008-09-0008,Vejle,Thomas Roll Larsen,52,,normal,ESPN
 2008-09-0009,Randers,Bedi Buval,42,,normal,ESPN
@@ -3723,8 +3724,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0012,Vejle,Thomas Roll Larsen,0,,normal,ESPN
 2008-09-0012,Vejle,Valentino Lai,34,,normal,ESPN
 2008-09-0012,AaB,Sladen Peric,60,,contra,ESPN
-2008-09-0012,AaB,Lucas de Deus Santos Caca,62,,normal,ESPN
-2008-09-0012,AaB,Lucas de Deus Santos Caca,80,,normal,ESPN
+2008-09-0012,AaB,Lucas de Deus Santos “Caca”,62,,normal,ESPN
+2008-09-0012,AaB,Lucas de Deus Santos “Caca”,80,,normal,ESPN
 2008-09-0013,Randers,Carsten Fredgaard,45,,normal,ESPN
 2008-09-0013,Randers,Bedi Buval,76,,normal,ESPN
 2008-09-0013,Randers,Tidiane Sane,78,,normal,ESPN
@@ -3894,7 +3895,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0081,AC Horsens,Rawez Lawan,80,,normal,ESPN
 2008-09-0081,Randers,Marc Nygaard,86,,normal,ESPN
 2008-09-0082,Esbjerg,Michael Jakobsen,8,,contra,ESPN
-2008-09-0082,AaB,Lucas de Deus Santos Caca,14,,normal,ESPN
+2008-09-0082,AaB,Lucas de Deus Santos “Caca”,14,,normal,ESPN
 2008-09-0082,AaB,Kasper Risgaard,90,,normal,ESPN
 2008-09-0083,Copenhague,William Kvist,2,,normal,ESPN
 2008-09-0083,Copenhague,Ailton Jose Almeida,47,,normal,ESPN
@@ -3930,7 +3931,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0093,AaB,Marek Saganowski,9,,normal,ESPN
 2008-09-0093,Copenhague,Steve Olfers,21,,contra,ESPN
 2008-09-0093,AaB,Kasper Risgaard,27,,normal,ESPN
-2008-09-0093,AaB,Lucas de Deus Santos Caca,69,,normal,ESPN
+2008-09-0093,AaB,Lucas de Deus Santos “Caca”,69,,normal,ESPN
 2008-09-0094,Randers,Issah Ahmed,45,,normal,ESPN
 2008-09-0094,Randers,Marc Nygaard,53,,normal,ESPN
 2008-09-0094,Esbjerg,Martin Vingard,55,,normal,ESPN
@@ -4094,7 +4095,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0153,AGF,Jeremiah White,76,,normal,ESPN
 2008-09-0154,Esbjerg,Jesper Heide Lange,23,,normal,ESPN
 2008-09-0154,Esbjerg,Jesper Heide Lange,55,,normal,ESPN
-2008-09-0154,AaB,Lucas de Deus Santos Caca,71,,normal,ESPN
+2008-09-0154,AaB,Lucas de Deus Santos “Caca”,71,,normal,ESPN
 2008-09-0154,Esbjerg,Jesper Jorgensen,75,,penalti,ESPN
 2008-09-0155,Brøndby,Samuel Holmén,36,,normal,ESPN
 2008-09-0155,Nordsjælland,Bajram Fetai,50,,normal,ESPN
@@ -4153,7 +4154,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0171,Brøndby,Duncan,42,,penalti,ESPN
 2008-09-0171,Esbjerg,Jesper Heide Lange,70,,normal,ESPN
 2008-09-0174,AGF,Jakob Poulsen,52,,normal,ESPN
-2008-09-0174,AaB,Lucas de Deus Santos Caca,76,,normal,ESPN
+2008-09-0174,AaB,Lucas de Deus Santos “Caca”,76,,normal,ESPN
 2008-09-0176,OB,Njugo Demba-Nyren,18,,normal,ESPN
 2008-09-0176,OB,Henrik Hansen,37,,normal,ESPN
 2008-09-0176,Copenhague,Ailton Jose Almeida,47,,normal,ESPN
@@ -4173,7 +4174,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0180,Midtjylland,Jonas Borring,65,,normal,ESPN
 2008-09-0181,OB,Peter Utaka,10,,normal,ESPN
 2008-09-0181,SønderjyskE,Solvi Ottesen,90,,normal,ESPN
-2008-09-0182,AaB,Lucas de Deus Santos Caca,18,,normal,ESPN
+2008-09-0182,AaB,Lucas de Deus Santos “Caca”,18,,normal,ESPN
 2008-09-0182,AC Horsens,Adam Eckersley,22,,normal,ESPN
 2008-09-0182,AC Horsens,Macena Gilberto,79,,normal,ESPN
 2008-09-0182,AaB,Luton Shelton,90,,normal,ESPN

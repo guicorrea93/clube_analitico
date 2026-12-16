@@ -4,7 +4,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 **Edições:** 112, de 1912/13 a 2025/26: os 112 títulos que a federação reconhece.
 
-**Total:** 14016 jogos, 42941 gols, 11648 gols com autor, 12026 cartões, 75 clubes.
+**Total:** 14016 jogos, 42941 gols, 11649 gols com autor, 12026 cartões, 75 clubes.
 
 **Fontes:**
 - Wikipédia (en): tabelas, matriz de resultados (base dos jogos de 1945/46 a 1990), mata-mata da Landsfodboldturneringen e do torneio da guerra;
@@ -111,7 +111,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 | 2001/02 | 12 | 198 | 573 | 531 | 2 / 0 | Brøndby | — |
 | 2002/03 | 12 | 198 | 620 | 548 | 2 / 0 | Copenhague | — |
 | 2003/04 | 12 | 198 | 600 | 409 | 2 / 0 | Copenhague | AB -9 pontos |
-| 2004/05 | 12 | 198 | 579 | 536 | 2 / 0 | Brøndby | — |
+| 2004/05 | 12 | 198 | 579 | 537 | 2 / 0 | Brøndby | — |
 | 2005/06 | 12 | 198 | 554 | 546 | 1 / 1 | Copenhague | — |
 | 2006/07 | 12 | 198 | 555 | 385 | 1 / 1 | Copenhague | — |
 | 2007/08 | 12 | 198 | 543 | 476 | 1 / 1 | AaB | — |
@@ -313,6 +313,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 ### 1956/57
 
 - haslund.info: 1 jogo(s) sem data (placar diferente ou ausente): AIA Aarhus x Frem 1-3 (haslund: sem o jogo)
+- haslund.info: 5 jogos sem data (dois jogos do mesmo clube no mesmo dia, sem 2ª fonte; RC5-036)
 - tabela da Wikipédia x jogos — Frem tabela [27, 13, 6, 8, 61, 44, 32] jogos [28, 14, 6, 8, 64, 45, 34]
 - tabela da Wikipédia x jogos — KB tabela [27, 9, 9, 9, 40, 48, 27] jogos [26, 8, 9, 9, 37, 47, 25]
 - tabela da RSSSF x jogos — Frem tabela [27, 13, 6, 8, 61, 44, 32] jogos [28, 14, 6, 8, 64, 45, 34]
@@ -326,7 +327,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1959
 
-- sem ocorrências
+- haslund.info: 3 jogos sem data (dois jogos do mesmo clube no mesmo dia, sem 2ª fonte; RC5-036)
 
 ### 1960
 
@@ -366,11 +367,11 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1969
 
-- sem ocorrências
+- haslund.info: 2 jogos sem data (dois jogos do mesmo clube no mesmo dia, sem 2ª fonte; RC5-036)
 
 ### 1970
 
-- sem ocorrências
+- haslund.info: 2 jogos sem data (dois jogos do mesmo clube no mesmo dia, sem 2ª fonte; RC5-036)
 
 ### 1971
 
@@ -378,10 +379,11 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1972
 
-- sem ocorrências
+- haslund.info: 2 jogos sem data (dois jogos do mesmo clube no mesmo dia, sem 2ª fonte; RC5-036)
 
 ### 1973
 
+- haslund.info: 2 jogos sem data (dois jogos do mesmo clube no mesmo dia, sem 2ª fonte; RC5-036)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Nykøbing FC', 'Næstved'])
 
 ### 1974
@@ -406,11 +408,11 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1979
 
-- sem ocorrências
+- haslund.info: 2 jogos sem data (dois jogos do mesmo clube no mesmo dia, sem 2ª fonte; RC5-036)
 
 ### 1980
 
-- sem ocorrências
+- haslund.info: 2 jogos sem data (dois jogos do mesmo clube no mesmo dia, sem 2ª fonte; RC5-036)
 
 ### 1981
 

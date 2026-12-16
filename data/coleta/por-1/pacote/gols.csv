@@ -841,7 +841,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0039,Sporting,Sá Pinto,63,,normal,RSSSF
 2000-0039,Sporting,Alberto Acosta,85,,penalti,RSSSF
 2000-0041,Braga,Riva Silva,25,,normal,RSSSF
-2000-0041,Alverca,Nelson Verissimo 879 Porto           1-0 Maritimo [Jesus Pena,26,,normal,RSSSF
+2000-0041,Alverca,Nelson Verissimo 879 Porto 1-0 Maritimo [Jesus Pena,26,,normal,RSSSF
 2000-0042,Desportivo das Aves,Quinzinho,14,,normal,RSSSF
 2000-0042,Desportivo das Aves,Rui Lima,35,,normal,RSSSF
 2000-0042,Desportivo das Aves,Rui Lima,75,,normal,RSSSF
@@ -909,7 +909,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0063,Salgueiros,Joaquim Neves,31,,normal,RSSSF
 2000-0063,Salgueiros,Edu Ramos,73,,normal,RSSSF
 2000-0063,Salgueiros,Edu Ramos,90,,normal,RSSSF
-2000-0063,Alverca,Pedro Mantorras,84,,normal,RSSSF
+2000-0063,Alverca,Mantorras,84,,normal,RSSSF
 2000-0066,Porto,Jesus Pena,70,,normal,RSSSF
 2000-0067,Alverca,Ricardo Ramires,20,,normal,RSSSF
 2000-0067,Alverca,Ricardo Ramires,59,,normal,RSSSF
@@ -1013,7 +1013,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0101,Benfica,Joao Tomas,90,,normal,RSSSF
 2000-0102,Alverca,Rui Borges,27,,normal,RSSSF
 2000-0102,Alverca,Ricardo Ramires,37,,normal,RSSSF
-2000-0102,Alverca,Pedro Mantorras,52,,normal,RSSSF
+2000-0102,Alverca,Mantorras,52,,normal,RSSSF
 2000-0102,Estrela da Amadora,Djalma Santos,31,,normal,RSSSF
 2000-0103,Campomaiorense,Detinho Santos,13,,normal,RSSSF
 2000-0103,Braga,Edmilson Lucena,84,,normal,RSSSF
@@ -1126,8 +1126,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0147,Desportivo das Aves,Quinzinho Silva,61,,normal,RSSSF
 2000-0148,Boavista,Joaquim Martelinho,31,,normal,RSSSF
 2000-0149,Alverca,Diogo,3,,normal,RSSSF
-2000-0149,Alverca,Pedro Mantorras,29,,normal,RSSSF
-2000-0149,Alverca,Pedro Mantorras,84,,normal,RSSSF
+2000-0149,Alverca,Mantorras,29,,normal,RSSSF
+2000-0149,Alverca,Mantorras,84,,normal,RSSSF
 2000-0149,Alverca,Caju Neves,77,,normal,RSSSF
 2000-0150,Estrela da Amadora,Eric Gaucho,13,,normal,RSSSF
 2000-0150,Beira-Mar,Fary Faye,26,,normal,RSSSF
@@ -1155,7 +1155,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0161,Salgueiros,João Pedro,20,,normal,RSSSF
 2000-0162,Marítimo,Quim Ferraz,43,,normal,RSSSF
 2000-0162,Marítimo,Ricardo Ramirez,56,,contra,RSSSF
-2000-0162,Alverca,Pedro Mantorras,84,,normal,RSSSF
+2000-0162,Alverca,Mantorras,84,,normal,RSSSF
 2000-0163,Braga,Jose Roberto,10,,normal,RSSSF
 2000-0163,Estrela da Amadora,Antonio Semedo,32,,normal,RSSSF
 2000-0165,Sporting,Alberto Acosta,13,,normal,RSSSF
@@ -1193,7 +1193,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0181,Benfica,Pierre van Hooijdonk,20,,normal,RSSSF
 2000-0181,Benfica,Joao Tomas,64,,normal,RSSSF
 2000-0182,Alverca,Jose Antonio,35,,normal,RSSSF
-2000-0182,Alverca,Pedro Mantorras,75,,normal,RSSSF
+2000-0182,Alverca,Mantorras,75,,normal,RSSSF
 2000-0182,Alverca,Nikola Milinkovic,87,,normal,RSSSF
 2000-0182,Sporting,Robert Spehar,73,,normal,RSSSF
 2000-0183,Braga,Riva Silva,82,,normal,RSSSF
@@ -1221,7 +1221,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0192,Alverca,Caju Neves,18,,normal,RSSSF
 2000-0192,Alverca,Ricardo Carvalho,22,,normal,RSSSF
 2000-0192,Alverca,Ricardo Ramires,43,,normal,RSSSF
-2000-0192,Alverca,Pedro Mantorras,57,,normal,RSSSF
+2000-0192,Alverca,Mantorras,57,,normal,RSSSF
 2000-0192,Braga,Miklos Feher,72,,normal,RSSSF
 2000-0194,Beira-Mar,Joao Fusco,15,,normal,RSSSF
 2000-0194,Beira-Mar,Jorge Gamboa,34,,normal,RSSSF
@@ -1389,7 +1389,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0256,Benfica,Abdelsatar Sabry,30,,normal,RSSSF
 2000-0257,Estrela da Amadora,Gaucho Gomes,5,,normal,RSSSF
 2000-0257,Alverca,Ricardo Ramirez,36,,normal,RSSSF
-2000-0257,Alverca,Pedro Mantorras,61,,normal,RSSSF
+2000-0257,Alverca,Mantorras,61,,normal,RSSSF
 2000-0258,Paços de Ferreira,Leonardo Ribeiro,13,,penalti,RSSSF
 2000-0258,Paços de Ferreira,Everaldo Silva,20,,normal,RSSSF
 2000-0258,Marítimo,Predrag Jokanovic,36,,normal,RSSSF
@@ -1404,7 +1404,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0261,Belenenses,Guga Santos,87,,normal,RSSSF
 2000-0261,Farense,Carlos Fernandes,24,,normal,RSSSF
 2000-0261,Farense,Patrick Silva,85,,penalti,RSSSF
-2000-0262,Alverca,Pedro Mantorras,69,,normal,RSSSF
+2000-0262,Alverca,Mantorras,69,,normal,RSSSF
 2000-0262,Boavista,Duda Ventura,20,,normal,RSSSF
 2000-0262,Boavista,Elpídio Silva,41,,normal,RSSSF
 2000-0263,Vitória de Guimarães,Romano Sion,83,,normal,RSSSF
@@ -1588,9 +1588,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0016,Vitória de Setúbal,Hugo Henrique,47,,normal,ogol (ficha 17828)
 2001-0016,Vitória de Setúbal,Hugo Henrique,63,,normal,ogol (ficha 17828)
 2001-0017,Vitória de Guimarães,Cléber Lima,27,,normal,ogol (ficha 17891)
-2001-0018,Benfica,Pedro Mantorras,32,,normal,ogol (ficha 17673)
-2001-0018,Benfica,Pedro Mantorras,37,,normal,ogol (ficha 17673)
-2001-0018,Benfica,Pedro Mantorras,69,,normal,ogol (ficha 17673)
+2001-0018,Benfica,Mantorras,32,,normal,ogol (ficha 17673)
+2001-0018,Benfica,Mantorras,37,,normal,ogol (ficha 17673)
+2001-0018,Benfica,Mantorras,69,,normal,ogol (ficha 17673)
 2001-0018,Vitória de Setúbal,Marco Ferreira,21,,normal,ogol (ficha 17673)
 2001-0018,Vitória de Setúbal,Hugo Henrique,87,,normal,ogol (ficha 17673)
 2001-0020,Alverca,Cristian Zarate,83,,normal,ogol (ficha 17627)
@@ -1625,7 +1625,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0031,Beira-Mar,Hugo Santos,44,,penalti,ogol (ficha 17784)
 2001-0031,Beira-Mar,Fary Faye,46,,normal,ogol (ficha 17784)
 2001-0031,Beira-Mar,Fary Faye,48,,normal,ogol (ficha 17784)
-2001-0031,Benfica,Pedro Mantorras,2,,normal,ogol (ficha 17784)
+2001-0031,Benfica,Mantorras,2,,normal,ogol (ficha 17784)
 2001-0031,Benfica,Ljubinko Drulović,27,,normal,ogol (ficha 17784)
 2001-0031,Benfica,Tomo Sokota,58,,normal,ogol (ficha 17784)
 2001-0032,Farense,Ferreira,89,,normal,ogol (ficha 17896)
@@ -1687,7 +1687,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0050,Beira-Mar,Jorge Gamboa,11,,normal,ogol (ficha 17795)
 2001-0050,Salgueiros,Delson,3,,normal,ogol (ficha 17795)
 2001-0051,Belenenses,Marcão,67,,normal,ogol (ficha 17682)
-2001-0051,Benfica,Pedro Mantorras,52,,normal,ogol (ficha 17682)
+2001-0051,Benfica,Mantorras,52,,normal,ogol (ficha 17682)
 2001-0052,Sporting,Jardel,5,,penalti,transfermarkt (ficha 2854279)
 2001-0052,Farense,Carlos Costa,31,,normal,transfermarkt (ficha 2854279)
 2001-0052,Sporting,Jardel,88,,normal,transfermarkt (ficha 2854279)
@@ -1821,7 +1821,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0101,Alverca,Miguel Vargas,19,,normal,ogol (ficha 17915)
 2001-0101,Salgueiros,Toy,53,,normal,ogol (ficha 17915)
 2001-0101,Salgueiros,Zé António,75,,contra,ogol (ficha 17915)
-2001-0102,Benfica,Pedro Mantorras,69,,normal,ogol (ficha 17767)
+2001-0102,Benfica,Mantorras,69,,normal,ogol (ficha 17767)
 2001-0103,Farense,Ferreira,5,,normal,ogol (ficha 17893)
 2001-0104,Gil Vicente,Manoel,77,,normal,ogol (ficha 17800)
 2001-0104,Gil Vicente,Carlos Martins,85,,penalti,ogol (ficha 17800)
@@ -1849,7 +1849,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0112,União de Leiria,Maciel,55,,normal,ogol (ficha 17906)
 2001-0114,Belenenses,Zé Afonso,84,,normal,ogol (ficha 17689)
 2001-0115,Benfica,Simão Sabrosa,20,,penalti,ogol (ficha 17674)
-2001-0115,Benfica,Pedro Mantorras,40,,normal,ogol (ficha 17674)
+2001-0115,Benfica,Mantorras,40,,normal,ogol (ficha 17674)
 2001-0115,Santa Clara,Rui Gregório,4,,normal,ogol (ficha 17674)
 2001-0116,Paços de Ferreira,Leonardo,14,,normal,ogol (ficha 17856)
 2001-0116,Paços de Ferreira,Leonardo,55,,normal,ogol (ficha 17856)
@@ -2036,7 +2036,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0183,Benfica,Simão Sabrosa,41,,normal,ogol (ficha 17671)
 2001-0183,Benfica,Edgaras Jankauskas,46,,normal,ogol (ficha 17671)
 2001-0183,Benfica,Edgaras Jankauskas,81,,normal,ogol (ficha 17671)
-2001-0183,Benfica,Pedro Mantorras,90,,normal,ogol (ficha 17671)
+2001-0183,Benfica,Mantorras,90,,normal,ogol (ficha 17671)
 2001-0183,Beira-Mar,Juninho Petrolina,6,,normal,ogol (ficha 17671)
 2001-0184,Belenenses,Verona,39,,normal,ogol (ficha 17700)
 2001-0184,Belenenses,Djalmir,79,,normal,ogol (ficha 17700)
@@ -2065,7 +2065,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0197,Porto,Dmitri Alenichev,49,,normal,ogol (ficha 17647)
 2001-0197,Porto,Capucho,54,,normal,ogol (ficha 17647)
 2001-0197,Benfica,Simão Sabrosa,18,,normal,ogol (ficha 17647)
-2001-0197,Benfica,Pedro Mantorras,55,,normal,ogol (ficha 17647)
+2001-0197,Benfica,Mantorras,55,,normal,ogol (ficha 17647)
 2001-0199,Vitória de Setúbal,Hugo Henrique,89,,normal,ogol (ficha 17817)
 2001-0199,Porto,Rui André,18,,contra,ogol (ficha 17817)
 2001-0199,Porto,Costinha,79,,normal,ogol (ficha 17817)
@@ -2302,7 +2302,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0292,Paços de Ferreira,Beto,36,,normal,ogol (ficha 17788)
 2001-0292,Paços de Ferreira,Zé Manuel,85,,normal,ogol (ficha 17788)
 2001-0293,Benfica,Argel,54,,normal,ogol (ficha 17663)
-2001-0293,Benfica,Pedro Mantorras,81,,normal,ogol (ficha 17663)
+2001-0293,Benfica,Mantorras,81,,normal,ogol (ficha 17663)
 2001-0293,Boavista,Erwin Sánchez,40,,normal,ogol (ficha 17663)
 2001-0294,Gil Vicente,José Lemos,27,,normal,ogol (ficha 17812)
 2001-0294,Gil Vicente,Paulo Alves,44,,normal,ogol (ficha 17812)
@@ -2341,8 +2341,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0301,Marítimo,Gaúcho,49,,normal,ogol (ficha 17699)
 2001-0301,Marítimo,Gaúcho,86,,penalti,ogol (ficha 17699)
 2001-0301,Marítimo,Kenedy,72,,normal,ogol (ficha 17699)
-2001-0301,Benfica,Pedro Mantorras,38,,normal,ogol (ficha 17699)
-2001-0301,Benfica,Pedro Mantorras,55,,normal,ogol (ficha 17699)
+2001-0301,Benfica,Mantorras,38,,normal,ogol (ficha 17699)
+2001-0301,Benfica,Mantorras,55,,normal,ogol (ficha 17699)
 2001-0302,Paços de Ferreira,Leonardo,45,,normal,ogol (ficha 17732)
 2001-0302,Porto,Deco,38,,normal,ogol (ficha 17732)
 2001-0302,Porto,Benni McCarthy,47,,normal,ogol (ficha 17732)
@@ -3999,7 +3999,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0039,Vitória de Setúbal,José Rui,65,,normal,RSSSF
 2004-0040,Penafiel,Wesley,19,,normal,RSSSF
 2004-0040,Penafiel,Wesley,23,,normal,RSSSF
-2004-0040,Estoril,NDoye,41,,penalti,RSSSF
+2004-0040,Estoril,N'Doye,41,,penalti,RSSSF
 2004-0041,Porto,Maniche,34,,normal,RSSSF
 2004-0041,Porto,McCarthy,72,,normal,RSSSF
 2004-0041,Porto,McCarthy,90,,normal,RSSSF
@@ -4409,7 +4409,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0210,Penafiel,Wesley,1,,normal,RSSSF
 2004-0210,Porto,Pedro Manuel,80,,normal,RSSSF
 2004-0210,Porto,McCarthy,93,,normal,RSSSF
-2004-0211,Belenenses,Pelé ,59,,normal,RSSSF
+2004-0211,Belenenses,Pelé,59,,normal,RSSSF
 2004-0212,Marítimo,Silas,90,,normal,RSSSF
 2004-0212,Académica,Marcel,11,,normal,RSSSF
 2004-0213,Benfica,Nuno Gomes,49,,normal,RSSSF
@@ -4437,7 +4437,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0221,Beira-Mar,McPhee,90,,normal,RSSSF
 2004-0221,Estoril,João Paulo,26,,normal,RSSSF
 2004-0223,Penafiel,Roberto,66,,normal,RSSSF
-2004-0223,Penafiel,NDoye,80,,normal,RSSSF
+2004-0223,Penafiel,N'Doye,80,,normal,RSSSF
 2004-0224,Vitória de Guimarães,Silva,15,,normal,RSSSF
 2004-0224,Vitória de Guimarães,Silva,45,,normal,RSSSF
 2004-0224,Vitória de Guimarães,Djurdjevic,66,,normal,RSSSF
@@ -4625,8 +4625,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0010,Porto,César Peixoto,45,,normal,RSSSF
 2005-0010,Porto,César Peixoto,53,,normal,RSSSF
 2005-0010,Porto,Hugo Almeida,82,,normal,RSSSF
-2005-0011,Belenenses,(Meyong,5,,normal,RSSSF
-2005-0011,Belenenses,(Meyong,41,,normal,RSSSF
+2005-0011,Belenenses,Meyong,5,,normal,RSSSF
+2005-0011,Belenenses,Meyong,41,,normal,RSSSF
 2005-0011,Belenenses,José Pedro,34,,normal,RSSSF
 2005-0011,União de Leiria,Lourenço,16,,normal,RSSSF
 2005-0012,Gil Vicente,Arturinho,22,,normal,RSSSF
@@ -4802,7 +4802,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0085,Rio Ave,Chidi,56,,normal,RSSSF
 2005-0086,Gil Vicente,Carlos Carneiro,28,,normal,RSSSF
 2005-0086,Gil Vicente,Carlitos,58,,normal,RSSSF
-2005-0086,Penafiel,NDoye,53,,normal,RSSSF
+2005-0086,Penafiel,N'Doye,53,,normal,RSSSF
 2005-0086,Penafiel,Bibishkov,61,,normal,RSSSF
 2005-0087,Nacional da Madeira,Anic,70,,normal,RSSSF
 2005-0087,Nacional da Madeira,Goulart,89,,penalti,RSSSF
@@ -5297,28 +5297,28 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0002,Beira-Mar,Mario Jardel,40,,normal,ESPN
 2006-0002,Beira-Mar,Miguel Vasco Matos,82,,normal,ESPN
 2006-0002,Desportivo das Aves,Jose Anilton Junior,85,,normal,ESPN
-2006-0003,Braga,da Silva Santos Ze Carlos,73,,normal,ESPN
+2006-0003,Braga,Zé Carlos,73,,normal,ESPN
 2006-0003,Paços de Ferreira,Carlos Ronny,80,,normal,ESPN
-2006-0003,Braga,Alves Washington Regufe Geraldo,90,,contra,ESPN
-2006-0004,Boavista,Fernandes da Silva Jose Manuel,17,,normal,ESPN
+2006-0003,Braga,Geraldo,90,,contra,ESPN
+2006-0004,Boavista,Zé Manuel,17,,normal,ESPN
 2006-0004,Sporting,Nani,64,,normal,ESPN
 2006-0004,Sporting,de Souza Deivid,66,,normal,ESPN
 2006-0004,Sporting,de Souza Deivid,90,,normal,ESPN
-2006-0004,Boavista,Fernandes da Silva Jose Manuel,90,1,normal,ESPN
+2006-0004,Boavista,Zé Manuel,90,1,normal,ESPN
 2006-0005,Marítimo,Cederic Moukouri,29,,normal,ESPN
 2006-0006,Naval 1º de Maio,Aparecido Nei,13,,normal,ESPN
-2006-0006,Naval 1º de Maio,Claudio Zelito da Fonseca Aguiar Lito,75,,normal,ESPN
+2006-0006,Naval 1º de Maio,Lito,75,,normal,ESPN
 2006-0007,Vitória de Setúbal,Nandinho,47,,normal,ogol (ficha 225220)
 2006-0007,Académica,Hélder Barbosa,57,,normal,ogol (ficha 225220)
-2006-0008,Braga,Wenderson Arruda Said Wender,33,,penalti,ESPN
+2006-0008,Braga,Wender,33,,penalti,ESPN
 2006-0009,Boavista,Roland Linz,35,,normal,ESPN
 2006-0009,Boavista,Roland Linz,75,,normal,ESPN
 2006-0009,Boavista,Przemyslaw Kazmierczak,88,,normal,ESPN
 2006-0010,Sporting,Nani,11,,normal,ESPN
-2006-0011,Académica,Dorvalino Alves Maciel Lino,28,,normal,ESPN
-2006-0011,Naval 1º de Maio,Claudio Zelito da Fonseca Aguiar Lito,63,,normal,ESPN
+2006-0011,Académica,Lino,28,,normal,ESPN
+2006-0011,Naval 1º de Maio,Lito,63,,normal,ESPN
 2006-0011,Naval 1º de Maio,Aparecido Nei,66,,normal,ESPN
-2006-0012,Belenenses,Salazar Alves Jose Pedro,21,,normal,ESPN
+2006-0012,Belenenses,José Pedro,21,,normal,ESPN
 2006-0012,Belenenses,Paulo Roma,83,,normal,ESPN
 2006-0013,Porto,Pedro Viegas e Silva Gomes Rui Duarte,55,,contra,ESPN
 2006-0013,Porto,Raúl Meireles,81,,normal,ESPN
@@ -5337,7 +5337,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0018,Beira-Mar,Antolin Alcaraz,76,,normal,ESPN
 2006-0019,Benfica,Luisão,29,,normal,ESPN
 2006-0021,Porto,Marek Cech,10,,normal,ESPN
-2006-0021,Porto,Leal Nogueira Mario Sergio,25,,contra,ESPN
+2006-0021,Porto,Mário Sérgio,25,,contra,ESPN
 2006-0022,União de Leiria,Ricardo Rocha,8,,normal,ESPN
 2006-0023,Vitória de Setúbal,De Sousa Julien,50,,normal,ESPN
 2006-0024,Benfica,Kostas Katsouranis,23,,normal,ESPN
@@ -5348,7 +5348,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0027,Sporting,Alecsandro,15,,normal,ESPN
 2006-0027,Sporting,Antonio Leone,82,,normal,ESPN
 2006-0029,Boavista,Roland Linz,22,,normal,ESPN
-2006-0029,Académica,Dorvalino Alves Maciel Lino,42,,normal,ESPN
+2006-0029,Académica,Lino,42,,normal,ESPN
 2006-0029,Académica,.... Gyano,55,,normal,ESPN
 2006-0029,Boavista,Miguel Helder Rosario,70,,normal,ESPN
 2006-0030,Nacional da Madeira,Juliano Goncalves Spadacio,58,,normal,ESPN
@@ -5358,7 +5358,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0032,Naval 1º de Maio,Aparecido Nei,90,5,normal,ESPN
 2006-0033,Boavista,Roland Linz,3,,normal,ogol (ficha 225252)
 2006-0033,Boavista,Zé Manuel,35,,normal,ogol (ficha 225252)
-2006-0034,Académica,Dame N´Doye,7,,normal,ogol (ficha 225253)
+2006-0034,Académica,Dame N'Doye,7,,normal,ogol (ficha 225253)
 2006-0034,Nacional da Madeira,Ricardo Pateiro,42,,normal,ogol (ficha 225253)
 2006-0034,Nacional da Madeira,Adriano Rodrigues,59,,normal,ogol (ficha 225253)
 2006-0034,Nacional da Madeira,Bruno,65,,penalti,ogol (ficha 225253)
@@ -5372,14 +5372,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0036,Marítimo,Marcelo Lopez Lipatin,85,,normal,ESPN
 2006-0037,Braga,Ortolan Marcel,24,,normal,ESPN
 2006-0037,Porto,Hélder Postiga,41,,normal,ESPN
-2006-0037,Braga,Fernandes Angelo Luis Filipe,55,,normal,ESPN
+2006-0037,Braga,Luis Filipe,55,,normal,ESPN
 2006-0038,Sporting,Nani,34,,normal,ESPN
-2006-0038,Sporting,Da Silva Muniz Liedson,57,,penalti,ESPN
+2006-0038,Sporting,Liédson,57,,penalti,ESPN
 2006-0039,Vitória de Setúbal,Costa Mario Carlos,26,,normal,ESPN
 2006-0039,Paços de Ferreira,Carlos Ronny,74,,normal,ESPN
-2006-0040,Braga,Soares Gomes Paulo Jorge,2,,normal,ESPN
-2006-0040,Braga,Wenderson Arruda Said Wender,57,,normal,ESPN
-2006-0040,Braga,Alberto Medeiros Ricardo Chaves,71,,normal,ESPN
+2006-0040,Braga,Paulo Jorge,2,,normal,ESPN
+2006-0040,Braga,Wender,57,,normal,ESPN
+2006-0040,Braga,Ricardo Chaves,71,,normal,ESPN
 2006-0041,Porto,Hélder Postiga,33,,normal,ESPN
 2006-0041,Porto,Lucho González,63,,penalti,ESPN
 2006-0041,Porto,Hélder Postiga,84,,normal,ESPN
@@ -5393,15 +5393,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0044,Sporting,Antonio Leone,45,,normal,ESPN
 2006-0045,Nacional da Madeira,Manuel Ricardo Fernandes,16,,normal,ESPN
 2006-0045,Belenenses,Oliveira da Silva Rodrigo Alvim,20,,normal,ESPN
-2006-0045,Nacional da Madeira,Sousa Barros Bruno Amaro,58,,normal,ESPN
+2006-0045,Nacional da Madeira,Bruno Amaro,58,,normal,ESPN
 2006-0046,Académica,Antonio Teixeira Ferreira Miguel Pedro,25,,normal,ESPN
-2006-0046,Paços de Ferreira,Stukas Guedes Luiz Carlos,87,,normal,ESPN
+2006-0046,Paços de Ferreira,Luiz Carlos,87,,normal,ESPN
 2006-0047,Naval 1º de Maio,Kalifa Cisse,77,,contra,ESPN
-2006-0048,Belenenses,Salazar Alves Jose Pedro,15,,penalti,ESPN
-2006-0048,Belenenses,Salazar Alves Jose Pedro,38,,normal,ESPN
+2006-0048,Belenenses,José Pedro,15,,penalti,ESPN
+2006-0048,Belenenses,José Pedro,38,,normal,ESPN
 2006-0049,Nacional da Madeira,Silva Rodrigo,2,,normal,ESPN
-2006-0049,Nacional da Madeira,Vieira Jardim Ze Vitor,14,,normal,ESPN
-2006-0049,Nacional da Madeira,Bruno Alexandre dos Santos Patacas,53,,normal,ESPN
+2006-0049,Nacional da Madeira,Zé Vitor,14,,normal,ESPN
+2006-0049,Nacional da Madeira,Patacas,53,,normal,ESPN
 2006-0049,Nacional da Madeira,Kalifa Cisse,68,,contra,ESPN
 2006-0050,Académica,Antonio Teixeira Ferreira Miguel Pedro,3,,normal,ESPN
 2006-0050,Académica,Moreira Danilo,63,,normal,ESPN
@@ -5412,7 +5412,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0052,Marítimo,Collins Mbesuma,57,,normal,ESPN
 2006-0052,Marítimo,Jose Ze Gomes,82,,normal,ESPN
 2006-0052,Beira-Mar,Magalhaes Wegno,85,,normal,ESPN
-2006-0053,Sporting,Yanick dos Santos Abreu Djalo,43,,normal,ESPN
+2006-0053,Sporting,Yannick Djaló,43,,normal,ESPN
 2006-0053,Porto,Ricardo Quaresma,47,,normal,ESPN
 2006-0054,Vitória de Setúbal,Kevin Amuneke,28,,normal,ESPN
 2006-0054,União de Leiria,Jorge Paulo Gomes,33,,normal,ESPN
@@ -5421,9 +5421,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0055,Naval 1º de Maio,Aparecido Nei,90,1,normal,ESPN
 2006-0056,Beira-Mar,Yohanna Buba,14,,normal,ESPN
 2006-0056,Sporting,Alecsandro,56,,normal,ESPN
-2006-0056,Sporting,Yanick dos Santos Abreu Djalo,80,,normal,ESPN
+2006-0056,Sporting,Yannick Djaló,80,,normal,ESPN
 2006-0056,Beira-Mar,Yohanna Buba,86,,normal,ESPN
-2006-0056,Sporting,Da Silva Muniz Liedson,89,,normal,ESPN
+2006-0056,Sporting,Liédson,89,,normal,ESPN
 2006-0056,Beira-Mar,Yohanna Buba,90,3,normal,ESPN
 2006-0057,Porto,Hélder Postiga,11,,normal,ESPN
 2006-0057,Porto,Ricardo Quaresma,19,,normal,ESPN
@@ -5434,21 +5434,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0058,União de Leiria,Bartosz Slusarski,81,,normal,ESPN
 2006-0059,Marítimo,Grégory,4,,normal,ESPN
 2006-0059,Marítimo,Collins Mbesuma,23,,normal,ESPN
-2006-0059,Marítimo,Ivanildo Da Silva Marcinho,54,,normal,ESPN
+2006-0059,Marítimo,Marcinho,54,,normal,ESPN
 2006-0059,Marítimo,Alex Von Schwedler,58,,normal,ESPN
 2006-0059,Braga,Carlos Cesinha,83,,normal,ESPN
-2006-0060,Belenenses,Eduardo Fernando Pereira Dady,63,,normal,ESPN
+2006-0060,Belenenses,Dady,63,,normal,ESPN
 2006-0061,Estrela da Amadora,Goncalves Paulo Sergio,80,,normal,ESPN
 2006-0062,Nacional da Madeira,Silva Rodrigo,14,,normal,ESPN
 2006-0062,Naval 1º de Maio,Alves Tiago Fraga,34,,normal,ESPN
-2006-0063,Paços de Ferreira,Nobre de Jesus Edson,19,,normal,ESPN
+2006-0063,Paços de Ferreira,Edson,19,,normal,ESPN
 2006-0063,Paços de Ferreira,Cleidimar Didi,75,,normal,ESPN
 2006-0064,União de Leiria,Soares Cassama Ivanildo,22,,normal,ESPN
 2006-0065,Desportivo das Aves,Adriano Nene,8,,normal,ESPN
 2006-0065,Boavista,Andre Ricardo Sousa,74,,normal,ESPN
 2006-0065,Boavista,Roland Linz,90,2,normal,ESPN
 2006-0066,Académica,Dame N'Doye,60,,normal,ESPN
-2006-0066,Académica,Jorge Leal Rodrigues Helder Barbosa,67,,normal,ESPN
+2006-0066,Académica,Hélder Barbosa,67,,normal,ESPN
 2006-0067,Benfica,Kostas Katsouranis,53,,normal,ESPN
 2006-0067,Benfica,Petit,55,,normal,ESPN
 2006-0067,Benfica,Jorge Ricardo Katchana,75,,contra,ESPN
@@ -5456,10 +5456,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0068,Nacional da Madeira,Carlos Chainho,24,,normal,ESPN
 2006-0068,Nacional da Madeira,Silva Rodrigo,42,,normal,ESPN
 2006-0068,Paços de Ferreira,Cleidimar Didi,49,,normal,ESPN
-2006-0068,Nacional da Madeira,Sousa Barros Bruno Amaro,63,,normal,ESPN
+2006-0068,Nacional da Madeira,Bruno Amaro,63,,normal,ESPN
 2006-0068,Nacional da Madeira,Simonetto Luciano Fonseca,87,,normal,ESPN
-2006-0069,Marítimo,Elias de Oliveira Rosa Kanu,71,,normal,ESPN
-2006-0070,Sporting,Fernandes Angelo Luis Filipe,14,,contra,ESPN
+2006-0069,Marítimo,Kanu,71,,normal,ESPN
+2006-0070,Sporting,Luis Filipe,14,,contra,ESPN
 2006-0070,Sporting,Rinaldo Nem,34,,contra,ESPN
 2006-0070,Sporting,Alecsandro,63,,normal,ESPN
 2006-0071,Porto,Lisandro López,4,,normal,ESPN
@@ -5467,10 +5467,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0071,Porto,Ricardo Quaresma,75,,normal,ESPN
 2006-0072,Beira-Mar,Ferreira Luciano Ratinho,72,,normal,ESPN
 2006-0072,Vitória de Setúbal,Silvestre Varela,84,,normal,ESPN
-2006-0073,Braga,da Silva Santos Ze Carlos,7,,normal,ESPN
+2006-0073,Braga,Zé Carlos,7,,normal,ESPN
 2006-0073,Benfica,Ricardo Rocha,32,,normal,ESPN
 2006-0073,Braga,Lima Barbosa da Cunha Maciel,41,,normal,ESPN
-2006-0073,Braga,Soares Gomes Paulo Jorge,81,,normal,ESPN
+2006-0073,Braga,Paulo Jorge,81,,normal,ESPN
 2006-0074,Porto,Hélder Postiga,49,,normal,ESPN
 2006-0074,Académica,Alvarez Nestor,76,,normal,ESPN
 2006-0074,Porto,Pepe,83,,normal,ESPN
@@ -5479,38 +5479,38 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0075,Desportivo das Aves,Jorge Artur Futre,61,,normal,ESPN
 2006-0075,Desportivo das Aves,Sousa Vitor Manuel,85,,normal,ESPN
 2006-0076,Sporting,Rodrigo Tello,63,,normal,ESPN
-2006-0077,Paços de Ferreira,Nobre de Jesus Edson,44,,normal,ESPN
-2006-0077,Naval 1º de Maio,Rodrigues Dos Santos Saulo,69,,normal,ESPN
+2006-0077,Paços de Ferreira,Edson,44,,normal,ESPN
+2006-0077,Naval 1º de Maio,Saúlo,69,,normal,ESPN
 2006-0079,Estrela da Amadora,Aquino Junior da Silva Jaime,31,,normal,ESPN
 2006-0080,Estrela da Amadora,Aquino Junior da Silva Jaime,11,,normal,ESPN
 2006-0080,Boavista,Andre Ricardo Sousa,61,,normal,ESPN
 2006-0081,Benfica,Alex Von Schwedler,31,,contra,ESPN
-2006-0081,Marítimo,Ivanildo Da Silva Marcinho,40,,normal,ESPN
+2006-0081,Marítimo,Marcinho,40,,normal,ESPN
 2006-0081,Benfica,Kostas Katsouranis,66,,normal,ESPN
 2006-0082,Beira-Mar,Jorge Leitao,33,,normal,ESPN
 2006-0082,Académica,Carlos Litos,43,,normal,ESPN
 2006-0082,Académica,Dame N'Doye,47,,normal,ESPN
 2006-0082,Académica,Szabolcs Gyano,55,,normal,ESPN
 2006-0083,Porto,Hélder Postiga,41,,normal,ESPN
-2006-0084,Nacional da Madeira,Ferreira De Matos Alonso,40,,normal,ESPN
+2006-0084,Nacional da Madeira,Alonso,40,,normal,ESPN
 2006-0084,União de Leiria,Modou Sougou,74,,normal,ESPN
 2006-0084,Nacional da Madeira,Marcelo Pereira Fernandes Bruno,76,,normal,ESPN
 2006-0085,Sporting,de Araujo Heberson Furtado Ronny,87,,normal,ESPN
-2006-0086,Paços de Ferreira,Nobre de Jesus Edson,25,,normal,ESPN
+2006-0086,Paços de Ferreira,Edson,25,,normal,ESPN
 2006-0086,Paços de Ferreira,Pedro Manuel Primo,57,,normal,ESPN
-2006-0087,Braga,Soares Gomes Paulo Jorge,44,,normal,ESPN
+2006-0087,Braga,Paulo Jorge,44,,normal,ESPN
 2006-0087,Vitória de Setúbal,Emile Mbamba,48,,normal,ESPN
-2006-0087,Braga,Wenderson Arruda Said Wender,79,,penalti,ESPN
+2006-0087,Braga,Wender,79,,penalti,ESPN
 2006-0088,Benfica,Ricardo Rocha,3,,normal,ESPN
 2006-0088,Benfica,Simão,36,,normal,ESPN
-2006-0089,Belenenses,Salazar Alves Jose Pedro,5,,normal,ESPN
-2006-0089,Belenenses,Eduardo Fernando Pereira Dady,41,,normal,ESPN
+2006-0089,Belenenses,José Pedro,5,,normal,ESPN
+2006-0089,Belenenses,Dady,41,,normal,ESPN
 2006-0089,Beira-Mar,Jorge Leitao,50,,normal,ESPN
 2006-0090,Porto,Ricardo Quaresma,51,,normal,ESPN
 2006-0090,Porto,Hélder Postiga,72,,normal,ESPN
-2006-0091,Académica,Dorvalino Alves Maciel Lino,2,,normal,ESPN
+2006-0091,Académica,Lino,2,,normal,ESPN
 2006-0091,Braga,Carlos Cesinha,9,,normal,ESPN
-2006-0091,Braga,Soares Gomes Paulo Jorge,16,,normal,ESPN
+2006-0091,Braga,Paulo Jorge,16,,normal,ESPN
 2006-0091,Académica,Carlos Litos,40,,normal,ESPN
 2006-0091,Braga,Manuel Vieira Joao Pinto,51,,normal,ESPN
 2006-0091,Braga,Frechaut,60,,normal,ESPN
@@ -5519,73 +5519,73 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0093,Estrela da Amadora,Aquino Junior da Silva Jaime,56,,normal,ESPN
 2006-0093,Estrela da Amadora,Filipe Tiago Gomes,62,,normal,ESPN
 2006-0095,Marítimo,Marcelo Lopez Lipatin,67,,normal,ESPN
-2006-0096,Belenenses,Jorge Manuel Rebelo Fernandes Silas,2,,normal,ESPN
+2006-0096,Belenenses,Silas,2,,normal,ESPN
 2006-0096,Belenenses,Rúben Amorim,77,,normal,ESPN
 2006-0097,Boavista,Rafal Grzelak,14,,normal,ESPN
 2006-0097,Boavista,Rafal Grzelak,45,,normal,ESPN
 2006-0097,Boavista,Roland Linz,51,,normal,ESPN
-2006-0098,Sporting,Da Silva Muniz Liedson,3,,normal,ESPN
+2006-0098,Sporting,Liédson,3,,normal,ESPN
 2006-0098,Sporting,Nani,19,,normal,ESPN
-2006-0098,Sporting,Da Silva Muniz Liedson,53,,normal,ESPN
+2006-0098,Sporting,Liédson,53,,normal,ESPN
 2006-0099,Marítimo,Collins Mbesuma,32,,normal,ESPN
 2006-0099,Marítimo,Collins Mbesuma,76,,normal,ESPN
 2006-0099,Académica,Szabolcs Gyano,81,,normal,ESPN
 2006-0100,União de Leiria,Modou Sougou,59,,normal,ESPN
 2006-0102,Estrela da Amadora,Aquino Junior da Silva Jaime,29,,normal,ESPN
-2006-0102,Paços de Ferreira,Nobre de Jesus Edson,44,,normal,ESPN
-2006-0103,Nacional da Madeira,Vieira Jardim Ze Vitor,37,,normal,ESPN
+2006-0102,Paços de Ferreira,Edson,44,,normal,ESPN
+2006-0103,Nacional da Madeira,Zé Vitor,37,,normal,ESPN
 2006-0103,Porto,Dos Santos Bruno Moraes,74,,normal,ESPN
 2006-0103,Porto,Lucho González,88,,normal,ESPN
-2006-0104,Belenenses,Jorge Manuel Rebelo Fernandes Silas,9,,normal,ESPN
-2006-0104,Belenenses,Salazar Alves Jose Pedro,38,,normal,ESPN
+2006-0104,Belenenses,Silas,9,,normal,ESPN
+2006-0104,Belenenses,José Pedro,38,,normal,ESPN
 2006-0104,Belenenses,Eliseu,59,,normal,ESPN
-2006-0104,Belenenses,Salazar Alves Jose Pedro,64,,penalti,ESPN
+2006-0104,Belenenses,José Pedro,64,,penalti,ESPN
 2006-0104,Marítimo,Marcelo Lopez Lipatin,67,,normal,ESPN
 2006-0105,Benfica,Nuno Gomes,13,,normal,ESPN
 2006-0105,Benfica,Simão,63,,normal,ESPN
-2006-0105,Benfica,Lopes Almeida Nuno Assis,86,,normal,ESPN
-2006-0106,Sporting,Da Silva Muniz Liedson,27,,normal,ESPN
-2006-0107,Nacional da Madeira,Sousa Barros Bruno Amaro,65,,normal,ESPN
+2006-0105,Benfica,Nuno Assis,86,,normal,ESPN
+2006-0106,Sporting,Liédson,27,,normal,ESPN
+2006-0107,Nacional da Madeira,Bruno Amaro,65,,normal,ESPN
 2006-0107,Beira-Mar,Mario Jardel,67,,penalti,ESPN
 2006-0108,Estrela da Amadora,Sales Edu Silva,9,,normal,ESPN
 2006-0109,União de Leiria,Ricardo Rocha,4,,normal,ESPN
-2006-0109,Naval 1º de Maio,Claudio Zelito da Fonseca Aguiar Lito,69,,normal,ESPN
+2006-0109,Naval 1º de Maio,Lito,69,,normal,ESPN
 2006-0109,Naval 1º de Maio,Alves Junior Orestes,74,,normal,ESPN
 2006-0110,Porto,Pepe,24,,normal,ESPN
 2006-0110,Porto,Hélder Postiga,42,,normal,ESPN
 2006-0110,Porto,Pepe,66,,normal,ESPN
 2006-0110,Porto,Lucho González,86,,normal,ESPN
-2006-0111,Braga,da Silva Santos Ze Carlos,31,,normal,ESPN
+2006-0111,Braga,Zé Carlos,31,,normal,ESPN
 2006-0111,Braga,Frechaut,43,,normal,ESPN
-2006-0111,Boavista,Fernandes da Silva Jose Manuel,45,,normal,ESPN
+2006-0111,Boavista,Zé Manuel,45,,normal,ESPN
 2006-0111,Boavista,Roland Linz,58,,normal,ESPN
 2006-0112,Benfica,Simão,20,,penalti,ESPN
 2006-0112,Benfica,Georgios Karagounis,44,,normal,ESPN
 2006-0112,Benfica,Francisco Fonseca,53,,normal,ESPN
 2006-0112,Benfica,Kostas Katsouranis,78,,normal,ESPN
-2006-0113,Marítimo,Ivanildo Da Silva Marcinho,20,,normal,ESPN
+2006-0113,Marítimo,Marcinho,20,,normal,ESPN
 2006-0113,Boavista,Przemyslaw Kazmierczak,45,,normal,ESPN
 2006-0116,Porto,Lucho González,9,,normal,ESPN
 2006-0116,Porto,Ricardo Quaresma,90,2,normal,ESPN
-2006-0117,Paços de Ferreira,Stukas Guedes Luiz Carlos,80,,normal,ESPN
-2006-0119,Naval 1º de Maio,Joao Paulo Silva Freitas Fajardo,10,,normal,ESPN
+2006-0117,Paços de Ferreira,Luiz Carlos,80,,normal,ESPN
+2006-0119,Naval 1º de Maio,Fajardo,10,,normal,ESPN
 2006-0119,Naval 1º de Maio,Aparecido Nei,49,,normal,ESPN
-2006-0119,Naval 1º de Maio,Leal Nogueira Mario Sergio,83,,normal,ESPN
+2006-0119,Naval 1º de Maio,Mário Sérgio,83,,normal,ESPN
 2006-0120,Benfica,Ricardo Rocha,2,,normal,ESPN
 2006-0120,Benfica,Bastos Lourenco Leo,88,,normal,ESPN
 2006-0121,União de Leiria,Damien Tixier,70,,normal,ESPN
-2006-0122,Paços de Ferreira,da Silva Alves Elias,18,,normal,ESPN
+2006-0122,Paços de Ferreira,Elias,18,,normal,ESPN
 2006-0122,Paços de Ferreira,Andrade Joao Paulo,53,,normal,ESPN
 2006-0122,Paços de Ferreira,Vitorino Antunes,58,,normal,ESPN
-2006-0122,Braga,Wenderson Arruda Said Wender,80,,penalti,ESPN
+2006-0122,Braga,Wender,80,,penalti,ESPN
 2006-0122,Braga,Andrade Joao Amaral,88,,normal,ESPN
 2006-0123,Vitória de Setúbal,George Binho,52,,normal,ESPN
 2006-0124,Benfica,Simão,14,,normal,ESPN
 2006-0124,Benfica,Luisão,36,,normal,ESPN
-2006-0124,Belenenses,Jorge Manuel Rebelo Fernandes Silas,86,,normal,ESPN
-2006-0125,Sporting,Da Silva Muniz Liedson,49,,normal,ESPN
+2006-0124,Belenenses,Silas,86,,normal,ESPN
+2006-0125,Sporting,Liédson,49,,normal,ESPN
 2006-0125,Boavista,Andre Ricardo Sousa,56,,penalti,ESPN
-2006-0128,Nacional da Madeira,Sousa Barros Bruno Amaro,9,,normal,ESPN
+2006-0128,Nacional da Madeira,Bruno Amaro,9,,normal,ESPN
 2006-0128,Nacional da Madeira,Grégory,13,,contra,ESPN
 2006-0128,Marítimo,Filipe Oliveira,67,,normal,ESPN
 2006-0128,Nacional da Madeira,Marcelo Pereira Fernandes Bruno,69,,normal,ESPN
@@ -5594,27 +5594,27 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0131,Nacional da Madeira,Bruno Basto,26,,normal,ESPN
 2006-0131,Sporting,Carlos Bueno,75,,normal,ESPN
 2006-0131,Sporting,Carlos Bueno,78,,normal,ESPN
-2006-0131,Sporting,Da Silva Muniz Liedson,83,,normal,ESPN
+2006-0131,Sporting,Liédson,83,,normal,ESPN
 2006-0131,Sporting,Carlos Bueno,89,,normal,ESPN
 2006-0131,Sporting,Carlos Bueno,90,3,normal,ESPN
 2006-0132,Beira-Mar,Juliano Roma,44,,normal,ESPN
-2006-0133,Braga,da Silva Santos Ze Carlos,81,,normal,ESPN
+2006-0133,Braga,Zé Carlos,81,,normal,ESPN
 2006-0134,Marítimo,Marcelo Lopez Lipatin,66,,normal,ESPN
-2006-0134,Paços de Ferreira,Stukas Guedes Luiz Carlos,90,,normal,ESPN
+2006-0134,Paços de Ferreira,Luiz Carlos,90,,normal,ESPN
 2006-0135,Académica,Pinto Chaves Joeano,82,,normal,ESPN
-2006-0136,Belenenses,Eduardo Fernando Pereira Dady,9,,normal,ESPN
+2006-0136,Belenenses,Dady,9,,normal,ESPN
 2006-0137,Porto,Lisandro López,20,,normal,ESPN
 2006-0137,Porto,Lucho González,36,,normal,ESPN
 2006-0137,Porto,Lisandro López,47,,normal,ESPN
 2006-0137,Porto,Vieira Louzada Adriano,90,3,normal,ESPN
 2006-0138,Boavista,Rafal Grzelak,58,,normal,ESPN
 2006-0138,Vitória de Setúbal,Kwame Ayew,83,,normal,ESPN
-2006-0139,Sporting,Da Silva Muniz Liedson,50,,normal,ESPN
+2006-0139,Sporting,Liédson,50,,normal,ESPN
 2006-0139,Paços de Ferreira,Cristian Mora,70,,normal,ESPN
 2006-0140,Marítimo,Jorge Moreno,21,,normal,ESPN
 2006-0140,Desportivo das Aves,Filipe Oliveira,44,,contra,ESPN
 2006-0141,Estrela da Amadora,Manuel da Graca Luis Loureiro,8,,normal,ESPN
-2006-0141,Estrela da Amadora,de Lemos Faria Marco Paulo,16,,normal,ESPN
+2006-0141,Estrela da Amadora,Marco Paulo,16,,normal,ESPN
 2006-0141,Beira-Mar,Antolin Alcaraz,40,,normal,ESPN
 2006-0141,Beira-Mar,da Silva Bruno Edgar,45,,normal,ESPN
 2006-0142,Benfica,Fabrizio Miccoli,61,,normal,ESPN
@@ -5622,14 +5622,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0143,União de Leiria,Bartosz Slusarski,90,1,normal,ESPN
 2006-0144,Académica,Alvarez Nestor,71,,normal,ESPN
 2006-0144,Belenenses,Batista Santana Nivaldo,72,,normal,ESPN
-2006-0144,Académica,Dorvalino Alves Maciel Lino,86,,normal,ESPN
+2006-0144,Académica,Lino,86,,normal,ESPN
 2006-0146,Boavista,Rafal Grzelak,23,,normal,ESPN
 2006-0146,Boavista,Przemyslaw Kazmierczak,43,,normal,ESPN
 2006-0147,Belenenses,Batista Santana Nivaldo,1,,normal,ESPN
-2006-0147,Belenenses,Eduardo Fernando Pereira Dady,11,,normal,ESPN
-2006-0147,Naval 1º de Maio,Claudio Zelito da Fonseca Aguiar Lito,37,,normal,ESPN
+2006-0147,Belenenses,Dady,11,,normal,ESPN
+2006-0147,Naval 1º de Maio,Lito,37,,normal,ESPN
 2006-0147,Naval 1º de Maio,Marcio Rodrigo Trombetta Gaucho,50,,normal,ESPN
-2006-0147,Belenenses,Salazar Alves Jose Pedro,70,,normal,ESPN
+2006-0147,Belenenses,José Pedro,70,,normal,ESPN
 2006-0148,Porto,Lisandro López,18,,normal,ESPN
 2006-0148,Porto,Lucho González,70,,normal,ESPN
 2006-0148,Porto,Raúl Meireles,74,,normal,ESPN
@@ -5642,15 +5642,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0150,Paços de Ferreira,Leandro Fahel,45,,normal,ESPN
 2006-0150,Benfica,Simão,65,,normal,ESPN
 2006-0151,Estrela da Amadora,José Fonte,12,,normal,ESPN
-2006-0151,Braga,Soares Gomes Paulo Jorge,36,,penalti,ESPN
-2006-0151,Braga,Wenderson Arruda Said Wender,90,,normal,ESPN
+2006-0151,Braga,Paulo Jorge,36,,penalti,ESPN
+2006-0151,Braga,Wender,90,,normal,ESPN
 2006-0152,União de Leiria,Santos Elias Marcos Antonio,4,,normal,ESPN
 2006-0152,Marítimo,Collins Mbesuma,45,3,normal,ESPN
-2006-0152,Marítimo,Nuno Filipe Rodrigues Laranjeiro,79,,contra,ESPN
+2006-0152,Marítimo,Laranjeiro,79,,contra,ESPN
 2006-0153,Paços de Ferreira,Andrade Joao Paulo,11,,penalti,ESPN
 2006-0154,Benfica,Nuno Gomes,59,,normal,ESPN
 2006-0155,Porto,Vieira Louzada Adriano,9,,normal,ESPN
-2006-0156,Naval 1º de Maio,Rodrigues Dos Santos Saulo,56,,normal,ESPN
+2006-0156,Naval 1º de Maio,Saúlo,56,,normal,ESPN
 2006-0156,Beira-Mar,da Silva Bruno Edgar,64,,normal,ESPN
 2006-0156,Naval 1º de Maio,Aparecido Nei,81,,penalti,ESPN
 2006-0156,Naval 1º de Maio,Aparecido Nei,87,,normal,ESPN
@@ -5659,16 +5659,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0158,Nacional da Madeira,Vargas Barbosa Cassio,47,,normal,ESPN
 2006-0158,Nacional da Madeira,Clementino Diego,83,,normal,ESPN
 2006-0158,Nacional da Madeira,Vargas Barbosa Cassio,88,,normal,ESPN
-2006-0161,Naval 1º de Maio,Rodrigues Dos Santos Saulo,2,,normal,ESPN
+2006-0161,Naval 1º de Maio,Saúlo,2,,normal,ESPN
 2006-0161,Boavista,Krzysztof Kazimierczak,45,,normal,ESPN
-2006-0162,Belenenses,Salazar Alves Jose Pedro,12,,penalti,ESPN
-2006-0162,Belenenses,Eduardo Fernando Pereira Dady,41,,normal,ESPN
+2006-0162,Belenenses,José Pedro,12,,penalti,ESPN
+2006-0162,Belenenses,Dady,41,,normal,ESPN
 2006-0163,Sporting,João Moutinho,39,,normal,ESPN
-2006-0163,Sporting,Yanick dos Santos Abreu Djalo,48,,normal,ESPN
-2006-0163,Sporting,Yanick dos Santos Abreu Djalo,50,,normal,ESPN
+2006-0163,Sporting,Yannick Djaló,48,,normal,ESPN
+2006-0163,Sporting,Yannick Djaló,50,,normal,ESPN
 2006-0163,Estrela da Amadora,Sakyi Moses,85,,normal,ESPN
-2006-0164,Paços de Ferreira,Alves Washington Regufe Geraldo,12,,normal,ESPN
-2006-0164,Paços de Ferreira,Moreira Nunes Renato Queiros,80,,normal,ESPN
+2006-0164,Paços de Ferreira,Geraldo,12,,normal,ESPN
+2006-0164,Paços de Ferreira,Renato Queirós,80,,normal,ESPN
 2006-0166,Porto,Vieira Louzada Adriano,18,,normal,ESPN
 2006-0166,Porto,Raúl Meireles,27,,normal,ESPN
 2006-0166,Marítimo,Darl Douglas,88,,normal,ESPN
@@ -5687,29 +5687,29 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0172,Desportivo das Aves,Jorge Ribeiro,72,,normal,ESPN
 2006-0172,Desportivo das Aves,Borges Hernani,85,,normal,ESPN
 2006-0172,Académica,Andrade Filipe Teixeira,90,,normal,ESPN
-2006-0173,Belenenses,Alves Moreira Candido Costa,45,2,normal,ESPN
-2006-0173,Belenenses,Eduardo Fernando Pereira Dady,78,,normal,ESPN
-2006-0174,União de Leiria,Serge Ngal,53,,normal,ESPN
+2006-0173,Belenenses,Cândido Costa,45,2,normal,ESPN
+2006-0173,Belenenses,Dady,78,,normal,ESPN
+2006-0174,União de Leiria,Serge N'gal,53,,normal,ESPN
 2006-0174,Vitória de Setúbal,Kwame Ayew,90,,normal,ESPN
 2006-0175,Benfica,Petit,80,,normal,ESPN
 2006-0176,Braga,Manuel Vieira Joao Pinto,27,,normal,ESPN
 2006-0176,Naval 1º de Maio,Aparecido Nei,66,,normal,ESPN
-2006-0176,Braga,da Silva Santos Ze Carlos,86,,penalti,ESPN
-2006-0177,Belenenses,Eduardo Fernando Pereira Dady,16,,normal,ESPN
+2006-0176,Braga,Zé Carlos,86,,penalti,ESPN
+2006-0177,Belenenses,Dady,16,,normal,ESPN
 2006-0178,Boavista,Krzysztof Kazimierczak,36,,normal,ESPN
 2006-0178,Boavista,Roland Linz,59,,normal,ESPN
 2006-0178,Paços de Ferreira,Vitorino Antunes,60,,normal,ESPN
 2006-0178,Boavista,Roland Linz,73,,normal,ESPN
 2006-0180,Porto,Pepe,40,,normal,ESPN
 2006-0180,Benfica,Lucho González,83,,contra,ESPN
-2006-0181,Marítimo,Ivanildo Da Silva Marcinho,4,,normal,ESPN
-2006-0181,Braga,Wenderson Arruda Said Wender,27,,normal,ESPN
+2006-0181,Marítimo,Marcinho,4,,normal,ESPN
+2006-0181,Braga,Wender,27,,normal,ESPN
 2006-0181,Braga,Lima Barbosa da Cunha Maciel,89,,normal,ESPN
 2006-0183,Vitória de Setúbal,Grais Pedro Simoes,21,,contra,ESPN
 2006-0183,Vitória de Setúbal,Kevin Amuneke,67,,normal,ESPN
-2006-0184,Sporting,Fernando Moreira Ferreira Abel,15,,normal,ESPN
-2006-0184,Sporting,Da Silva Muniz Liedson,33,,normal,ESPN
-2006-0185,Porto,Luis Pereira de Sousa Jorginho,6,,normal,ESPN
+2006-0184,Sporting,Abel Ferreira,15,,normal,ESPN
+2006-0184,Sporting,Liédson,33,,normal,ESPN
+2006-0185,Porto,Jorginho,6,,normal,ESPN
 2006-0185,Porto,Vieira Louzada Adriano,15,,normal,ESPN
 2006-0185,Porto,Hélder Postiga,21,,normal,ESPN
 2006-0185,Porto,Vieira Louzada Adriano,36,,normal,ESPN
@@ -5726,20 +5726,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0189,Marítimo,Grégory,12,,normal,ESPN
 2006-0189,Naval 1º de Maio,Joao Pimenta,81,,normal,ESPN
 2006-0190,Nacional da Madeira,Leandro Bonfim,5,,normal,ESPN
-2006-0190,Paços de Ferreira,Alves Washington Regufe Geraldo,74,,normal,ESPN
-2006-0190,Paços de Ferreira,Alves Washington Regufe Geraldo,85,,normal,ESPN
-2006-0191,Belenenses,Eduardo Fernando Pereira Dady,67,,normal,ESPN
+2006-0190,Paços de Ferreira,Geraldo,74,,normal,ESPN
+2006-0190,Paços de Ferreira,Geraldo,85,,normal,ESPN
+2006-0191,Belenenses,Dady,67,,normal,ESPN
 2006-0192,Beira-Mar,Ferreira Luciano Ratinho,23,,normal,ESPN
-2006-0192,Benfica,Pedro Manuel Torres Mantorras,82,,normal,ESPN
+2006-0192,Benfica,Mantorras,82,,normal,ESPN
 2006-0192,Beira-Mar,Andrija Delibasic,86,,normal,ESPN
 2006-0192,Benfica,Simão,90,3,penalti,ESPN
-2006-0193,Sporting,Da Silva Muniz Liedson,1,,normal,ESPN
+2006-0193,Sporting,Liédson,1,,normal,ESPN
 2006-0193,Sporting,Leandro Atilio Romagnoli,17,,normal,ESPN
 2006-0193,Sporting,João Moutinho,80,,normal,ESPN
 2006-0193,Sporting,Alecsandro,86,,normal,ESPN
 2006-0194,Porto,Bruno Alves,42,,normal,ESPN
 2006-0194,Porto,Vieira Louzada Adriano,70,,normal,ESPN
-2006-0194,Académica,Dorvalino Alves Maciel Lino,76,,penalti,ESPN
+2006-0194,Académica,Lino,76,,penalti,ESPN
 2006-0195,Belenenses,Jose Luis Garces,14,,normal,ESPN
 2006-0195,Belenenses,Rolando,17,,normal,ESPN
 2006-0195,Belenenses,Jose Luis Garces,34,,normal,ESPN
@@ -5752,9 +5752,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0197,Desportivo das Aves,Almani Moreira,79,,normal,ESPN
 2006-0197,Nacional da Madeira,Clementino Diego,89,,normal,ESPN
 2006-0197,Nacional da Madeira,Clementino Diego,90,,normal,ESPN
-2006-0198,Naval 1º de Maio,Rodrigues Dos Santos Saulo,42,,normal,ESPN
-2006-0198,Paços de Ferreira,Moreira Nunes Renato Queiros,85,,normal,ESPN
-2006-0199,Vitória de Setúbal,Laranjeira Miguel Mendes Sandro,13,,normal,ESPN
+2006-0198,Naval 1º de Maio,Saúlo,42,,normal,ESPN
+2006-0198,Paços de Ferreira,Renato Queirós,85,,normal,ESPN
+2006-0199,Vitória de Setúbal,Sandro,13,,normal,ESPN
 2006-0199,Beira-Mar,da Silva Bruno Edgar,53,,normal,ESPN
 2006-0199,Beira-Mar,Ferreira Luciano Ratinho,77,,normal,ESPN
 2006-0199,Beira-Mar,da Silva Bruno Edgar,80,,normal,ESPN
@@ -5776,43 +5776,43 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0206,União de Leiria,Bartosz Slusarski,61,,normal,ESPN
 2006-0207,Académica,Szabolcs Gyano,82,,normal,ESPN
 2006-0210,Belenenses,Jose Luis Garces,16,,normal,ESPN
-2006-0210,Belenenses,Eduardo Fernando Pereira Dady,89,,normal,ESPN
+2006-0210,Belenenses,Dady,89,,normal,ESPN
 2006-0211,Boavista,Emidio Ramalho Ricardo Silva,15,,normal,ESPN
-2006-0211,Boavista,Fernandes da Silva Jose Manuel,52,,normal,ESPN
+2006-0211,Boavista,Zé Manuel,52,,normal,ESPN
 2006-0211,Porto,Lucho González,73,,penalti,ESPN
-2006-0212,Sporting,Da Silva Muniz Liedson,1,,normal,ESPN
+2006-0212,Sporting,Liédson,1,,normal,ESPN
 2006-0212,Benfica,Fabrizio Miccoli,23,,normal,ESPN
 2006-0213,Nacional da Madeira,Juliano Goncalves Spadacio,90,4,normal,ESPN
 2006-0214,Desportivo das Aves,Jorge Ribeiro,57,,normal,ESPN
 2006-0215,Marítimo,Marcelo Lopez Lipatin,52,,normal,ESPN
 2006-0215,Vitória de Setúbal,Silvestre Varela,66,,normal,ESPN
-2006-0216,Braga,da Silva Santos Ze Carlos,66,,normal,ESPN
+2006-0216,Braga,Zé Carlos,66,,normal,ESPN
 2006-0217,Beira-Mar,Vukasin Devic,75,,normal,ESPN
 2006-0218,Benfica,Petit,13,,normal,ESPN
-2006-0218,Naval 1º de Maio,Claudio Zelito da Fonseca Aguiar Lito,79,,normal,ESPN
+2006-0218,Naval 1º de Maio,Lito,79,,normal,ESPN
 2006-0218,Benfica,Fabrizio Miccoli,89,,normal,ESPN
 2006-0220,Porto,Anderson,67,,normal,ESPN
 2006-0220,Porto,Jorge Fucile,88,,normal,ESPN
-2006-0221,Braga,da Silva Santos Ze Carlos,20,,normal,ESPN
-2006-0221,Belenenses,Eduardo Fernando Pereira Dady,83,,normal,ESPN
-2006-0221,Braga,Miguel Brandao Carlos Fernandes,89,,normal,ESPN
+2006-0221,Braga,Zé Carlos,20,,normal,ESPN
+2006-0221,Belenenses,Dady,83,,normal,ESPN
+2006-0221,Braga,Carlos Fernandes,89,,normal,ESPN
 2006-0222,Estrela da Amadora,Filipe Tiago Gomes,84,,normal,ESPN
 2006-0223,Sporting,Rodrigo Tello,2,,normal,ESPN
-2006-0223,Sporting,Da Silva Muniz Liedson,27,,normal,ESPN
-2006-0223,Sporting,Da Silva Muniz Liedson,53,,normal,ESPN
+2006-0223,Sporting,Liédson,27,,normal,ESPN
+2006-0223,Sporting,Liédson,53,,normal,ESPN
 2006-0223,Vitória de Setúbal,Kevin Amuneke,78,,normal,ESPN
 2006-0224,União de Leiria,Bartosz Slusarski,52,,normal,ESPN
 2006-0224,União de Leiria,Bonfim Jose de Oliveira Eder,55,,normal,ESPN
 2006-0224,Desportivo das Aves,Mobido William,77,,normal,ESPN
 2006-0224,União de Leiria,Bonfim Jose de Oliveira Eder,79,,penalti,ESPN
 2006-0225,Belenenses,Jose Luis Garces,34,,normal,ESPN
-2006-0225,Belenenses,Eduardo Fernando Pereira Dady,72,,penalti,ESPN
-2006-0226,Braga,Wenderson Arruda Said Wender,20,,normal,ESPN
-2006-0227,Sporting,Da Silva Muniz Liedson,3,,normal,ESPN
+2006-0225,Belenenses,Dady,72,,penalti,ESPN
+2006-0226,Braga,Wender,20,,normal,ESPN
+2006-0227,Sporting,Liédson,3,,normal,ESPN
 2006-0227,Sporting,João Moutinho,89,,normal,ESPN
 2006-0228,Estrela da Amadora,Sakyi Moses,15,,normal,ESPN
 2006-0229,Nacional da Madeira,Manuel Ricardo Fernandes,10,,normal,ESPN
-2006-0229,Nacional da Madeira,Vieira Jardim Ze Vitor,26,,normal,ESPN
+2006-0229,Nacional da Madeira,Zé Vitor,26,,normal,ESPN
 2006-0229,Nacional da Madeira,Silva Rodrigo,42,,normal,ESPN
 2006-0230,Paços de Ferreira,Vitorino Antunes,20,,normal,ESPN
 2006-0230,Porto,Vieira Louzada Adriano,76,,normal,ESPN
@@ -5826,12 +5826,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0233,Boavista,Roland Linz,68,,normal,ESPN
 2006-0234,Paços de Ferreira,Cristian Mora,8,,normal,ESPN
 2006-0234,Beira-Mar,Miguel Vasco Matos,46,,normal,ESPN
-2006-0235,Benfica,Vanderlei Fernandes Da Silva Derlei,15,,normal,ESPN
-2006-0235,Benfica,Pedro Manuel Torres Mantorras,82,,normal,ESPN
+2006-0235,Benfica,Derlei,15,,normal,ESPN
+2006-0235,Benfica,Mantorras,82,,normal,ESPN
 2006-0236,Nacional da Madeira,Clementino Diego,2,,normal,ESPN
-2006-0236,Braga,Wenderson Arruda Said Wender,9,,normal,ESPN
+2006-0236,Braga,Wender,9,,normal,ESPN
 2006-0237,Estrela da Amadora,Goncalves Cardoso Anselmo,58,,normal,ESPN
-2006-0237,União de Leiria,Luis Miguel Assuncao Joaquim Alhandra,65,,normal,ESPN
+2006-0237,União de Leiria,Alhandra,65,,normal,ESPN
 2006-0238,Naval 1º de Maio,Elivelton,9,,normal,ESPN
 2006-0238,Vitória de Setúbal,Faustino Auri,17,,normal,ESPN
 2006-0238,Vitória de Setúbal,Kwame Ayew,33,,normal,ESPN
@@ -5840,12 +5840,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0239,Porto,Lisandro López,52,,normal,ESPN
 2006-0239,Porto,Jorge Ribeiro,59,,contra,ESPN
 2006-0239,Porto,Lisandro López,89,,normal,ESPN
-2006-0240,Sporting,Da Silva Muniz Liedson,10,,normal,ESPN
+2006-0240,Sporting,Liédson,10,,normal,ESPN
 2006-0240,Sporting,Alecsandro,20,,normal,ESPN
-2006-0240,Sporting,Yanick dos Santos Abreu Djalo,90,,normal,ESPN
+2006-0240,Sporting,Yannick Djaló,90,,normal,ESPN
 2006-0240,Sporting,Bruno Pereirinha,90,2,normal,ESPN
-2007-0001,Sporting,Vanderlei Fernandes Da Silva Derlei,26,,normal,ESPN
-2007-0001,Sporting,Da Silva Muniz Liedson,45,,normal,ESPN
+2007-0001,Sporting,Derlei,26,,normal,ESPN
+2007-0001,Sporting,Liédson,45,,normal,ESPN
 2007-0001,Sporting,Antonio Leone,69,,normal,ESPN
 2007-0001,Académica,Szabolcs Gyano,83,,normal,ESPN
 2007-0001,Sporting,João Moutinho,90,,penalti,ESPN
@@ -5858,29 +5858,29 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0004,Marítimo,Quaresma Farias Edigle,24,,normal,ESPN
 2007-0004,Marítimo,Ariza Makukula,39,,normal,ESPN
 2007-0004,Paços de Ferreira,Aderito Waldemar Dede,48,,normal,ESPN
-2007-0007,Vitória de Guimarães,Joao Paulo Silva Freitas Fajardo,5,,normal,ESPN
+2007-0007,Vitória de Guimarães,Fajardo,5,,normal,ESPN
 2007-0007,Vitória de Setúbal,Nascimento Leite Matheus,25,,normal,ESPN
 2007-0008,Belenenses,Domingos Moura Fernando,80,,normal,ESPN
-2007-0008,Naval 1º de Maio,Junior Afonso Santos Paulao,89,,normal,ESPN
-2007-0009,Braga,Paulo Silva Cesar Peixoto,24,,penalti,ESPN
-2007-0009,Braga,Vanderson Valter Almeida Vandinho,57,,normal,ESPN
+2007-0008,Naval 1º de Maio,Paulão,89,,normal,ESPN
+2007-0009,Braga,César Peixoto,24,,penalti,ESPN
+2007-0009,Braga,Vandinho,57,,normal,ESPN
 2007-0011,União de Leiria,João Paulo,47,,normal,ESPN
 2007-0011,Académica,Pinto Chaves Joeano,62,,penalti,ESPN
-2007-0012,Marítimo,Elias de Oliveira Rosa Kanu,2,,normal,ESPN
-2007-0012,Marítimo,Elias de Oliveira Rosa Kanu,20,,normal,ESPN
+2007-0012,Marítimo,Kanu,2,,normal,ESPN
+2007-0012,Marítimo,Kanu,20,,normal,ESPN
 2007-0013,Naval 1º de Maio,Oliveira Marcelinho,26,,normal,ESPN
 2007-0013,Estrela da Amadora,Carlos Cardoso,41,,normal,ESPN
 2007-0013,Estrela da Amadora,Jose Dos Santos Wagnao,54,,normal,ESPN
 2007-0013,Estrela da Amadora,Garcia Borges Mateus,61,,normal,ESPN
-2007-0014,Paços de Ferreira,Nobre de Jesus Edson,50,,normal,ESPN
+2007-0014,Paços de Ferreira,Edson,50,,normal,ESPN
 2007-0014,Leixões,Marco Cadete,75,,normal,ESPN
 2007-0015,Porto,Raúl Meireles,54,,normal,ESPN
 2007-0016,Nacional da Madeira,Marcelo Lopez Lipatin,8,,normal,ESPN
 2007-0016,Vitória de Setúbal,Sobrinho Paulo Roberto,19,,normal,ESPN
 2007-0017,Leixões,Paulo Machado,5,,normal,ESPN
-2007-0017,Vitória de Guimarães,Joao Paulo Silva Freitas Fajardo,19,,normal,ESPN
+2007-0017,Vitória de Guimarães,Fajardo,19,,normal,ESPN
 2007-0017,Leixões,Vieirinha,35,,normal,ESPN
-2007-0017,Vitória de Guimarães,Joao Paulo Silva Freitas Fajardo,77,,normal,ESPN
+2007-0017,Vitória de Guimarães,Fajardo,77,,normal,ESPN
 2007-0018,Estrela da Amadora,Démé N'Diaye,9,,normal,ESPN
 2007-0018,Braga,Alberto Rodríguez,82,,normal,ESPN
 2007-0018,Braga,Roland Linz,89,,normal,ESPN
@@ -5891,37 +5891,37 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0021,Benfica,Óscar Cardozo,18,,normal,ESPN
 2007-0021,Benfica,Manuel Rui Costa,69,,normal,ESPN
 2007-0021,Benfica,Óscar Cardozo,76,,penalti,ESPN
-2007-0023,Sporting,Da Silva Muniz Liedson,80,,normal,ESPN
+2007-0023,Sporting,Liédson,80,,normal,ESPN
 2007-0024,Porto,Tarik Sektioui,36,,normal,ESPN
 2007-0024,Porto,Bruno Alves,48,,normal,ESPN
 2007-0024,Porto,Andrade Joao Paulo,65,,normal,ESPN
 2007-0025,Vitória de Setúbal,Nascimento Leite Matheus,12,,normal,ESPN
-2007-0025,Vitória de Setúbal,da Silva Alves Elias,57,,normal,ESPN
-2007-0025,Braga,Paulo Silva Cesar Peixoto,70,,penalti,ESPN
+2007-0025,Vitória de Setúbal,Elias,57,,normal,ESPN
+2007-0025,Braga,César Peixoto,70,,penalti,ESPN
 2007-0025,Vitória de Setúbal,da Silva Edinho,82,,normal,ESPN
 2007-0026,Benfica,Cristian Rodríguez,23,,normal,ESPN
 2007-0026,Benfica,Manuel Rui Costa,35,,normal,ESPN
 2007-0026,Benfica,Nuno Gomes,52,,normal,ESPN
 2007-0028,Porto,Lisandro López,56,,normal,ESPN
-2007-0029,Académica,Jorge Leal Rodrigues Helder Barbosa,86,,normal,ESPN
+2007-0029,Académica,Hélder Barbosa,86,,normal,ESPN
 2007-0030,União de Leiria,João Paulo,15,,normal,ESPN
 2007-0030,Belenenses,do Nascimento Evandro Paulista,55,,normal,ESPN
 2007-0030,Belenenses,Hugo Silva,72,,normal,ESPN
-2007-0031,Sporting,Da Silva Muniz Liedson,8,,normal,ESPN
+2007-0031,Sporting,Liédson,8,,normal,ESPN
 2007-0031,Sporting,Simon Vukcevic,29,,normal,ESPN
 2007-0032,Vitória de Guimarães,Tiago Targino,81,,normal,ESPN
-2007-0033,Naval 1º de Maio,Junior Afonso Santos Paulao,13,,normal,ESPN
-2007-0033,Vitória de Guimarães,Miguel Magalhaes de Sousa Flavio Meireles,32,,normal,ESPN
-2007-0033,Vitória de Guimarães,Joao Paulo Silva Freitas Fajardo,33,,normal,ESPN
+2007-0033,Naval 1º de Maio,Paulão,13,,normal,ESPN
+2007-0033,Vitória de Guimarães,Flávio Meireles,32,,normal,ESPN
+2007-0033,Vitória de Guimarães,Fajardo,33,,normal,ESPN
 2007-0033,Vitória de Guimarães,Miljan Mrdakovic,49,,normal,ESPN
 2007-0033,Vitória de Guimarães,Kamel Fathi Ghilas,77,,normal,ESPN
 2007-0035,Nacional da Madeira,Marcelo Lopez Lipatin,15,,normal,ESPN
 2007-0035,Leixões,Nuno Miguel Pereira Diogo,79,,normal,ESPN
-2007-0036,Marítimo,Elias de Oliveira Rosa Kanu,26,,normal,ESPN
+2007-0036,Marítimo,Kanu,26,,normal,ESPN
 2007-0036,Marítimo,Ariza Makukula,90,,normal,ESPN
 2007-0037,Porto,Lisandro López,11,,normal,ESPN
 2007-0037,Porto,Lisandro López,67,,normal,ESPN
-2007-0038,Vitória de Setúbal,da Silva Alves Elias,41,,normal,ESPN
+2007-0038,Vitória de Setúbal,Elias,41,,normal,ESPN
 2007-0038,Sporting,João Moutinho,65,,penalti,ESPN
 2007-0038,Vitória de Setúbal,Nascimento Leite Matheus,77,,normal,ESPN
 2007-0038,Sporting,Milan Purovic,86,,normal,ESPN
@@ -5930,13 +5930,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0043,Belenenses,Evandro Roncatto,42,,normal,ESPN
 2007-0044,Estrela da Amadora,Filipe Tiago Gomes,47,,normal,ESPN
 2007-0044,Marítimo,Dinarte Santos Fernando Silva,58,,normal,ESPN
-2007-0045,Nacional da Madeira,Silva de Mello Fellype Gabriel,49,,normal,ESPN
+2007-0045,Nacional da Madeira,Fellype Gabriel,49,,normal,ESPN
 2007-0045,Nacional da Madeira,Vargas Barbosa Cassio,90,1,normal,ESPN
 2007-0046,Vitória de Guimarães,Pedro Geromel,51,,normal,ESPN
 2007-0047,Vitória de Setúbal,Faustino Auri,59,,normal,ESPN
 2007-0047,Vitória de Setúbal,da Silva Edinho,90,4,normal,ESPN
 2007-0048,Leixões,Hugo Dos Santos Morais,63,,normal,ESPN
-2007-0048,Académica,Claudio Zelito da Fonseca Aguiar Lito,77,,normal,ESPN
+2007-0048,Académica,Lito,77,,normal,ESPN
 2007-0049,Sporting,Marat Izmailov,61,,normal,ESPN
 2007-0049,Sporting,Marat Izmailov,69,,normal,ESPN
 2007-0049,Sporting,Antonio Leone,86,,normal,ESPN
@@ -5945,43 +5945,43 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0053,União de Leiria,Carlos Eduardo Castro Cadu Silva,2,,normal,ESPN
 2007-0053,Benfica,Nuno Gomes,15,,normal,ESPN
 2007-0053,Benfica,Nuno Gomes,64,,normal,ESPN
-2007-0054,Belenenses,Salazar Alves Jose Pedro,26,,penalti,ESPN
-2007-0054,Boavista,Anderson Da Silva Marcelao,30,,normal,ESPN
-2007-0054,Belenenses,Jorge Manuel Rebelo Fernandes Silas,51,,normal,ESPN
-2007-0054,Boavista,Anderson Da Silva Marcelao,67,,normal,ESPN
+2007-0054,Belenenses,José Pedro,26,,penalti,ESPN
+2007-0054,Boavista,Marcelão,30,,normal,ESPN
+2007-0054,Belenenses,Silas,51,,normal,ESPN
+2007-0054,Boavista,Marcelão,67,,normal,ESPN
 2007-0054,Belenenses,Gabriel Gómez,69,,normal,ESPN
-2007-0054,Belenenses,Salazar Alves Jose Pedro,90,,normal,ESPN
+2007-0054,Belenenses,José Pedro,90,,normal,ESPN
 2007-0055,Braga,Roland Linz,86,,penalti,ESPN
 2007-0056,Paços de Ferreira,Jose Emilio Furtado,76,,normal,ESPN
-2007-0056,Paços de Ferreira,Moreira Nunes Renato Queiros,78,,normal,ESPN
+2007-0056,Paços de Ferreira,Renato Queirós,78,,normal,ESPN
 2007-0056,Estrela da Amadora,Goncalves Cardoso Anselmo,87,,normal,ESPN
 2007-0057,União de Leiria,João Paulo,16,,normal,ESPN
 2007-0057,Vitória de Guimarães,Miljan Mrdakovic,46,,normal,ESPN
 2007-0057,Vitória de Guimarães,Tiago Andre Coelho Lopes Rabiola,90,4,normal,ESPN
 2007-0060,Vitória de Setúbal,Faustino Auri,28,,normal,ESPN
-2007-0060,Paços de Ferreira,Stukas Guedes Luiz Carlos,62,,penalti,ESPN
+2007-0060,Paços de Ferreira,Luiz Carlos,62,,penalti,ESPN
 2007-0060,Vitória de Setúbal,da Silva Edinho,67,,normal,ESPN
-2007-0060,Vitória de Setúbal,Alexandre Vilela Bruno Gama,79,,normal,ESPN
-2007-0061,Marítimo,Elias de Oliveira Rosa Kanu,9,,normal,ESPN
+2007-0060,Vitória de Setúbal,Bruno Gama,79,,normal,ESPN
+2007-0061,Marítimo,Kanu,9,,normal,ESPN
 2007-0061,Benfica,Óscar Cardozo,18,,penalti,ESPN
 2007-0061,Benfica,Freddy Adu,87,,normal,ESPN
-2007-0063,Naval 1º de Maio,Rodrigues Dos Santos Saulo,1,,normal,ESPN
+2007-0063,Naval 1º de Maio,Saúlo,1,,normal,ESPN
 2007-0063,Braga,Roland Linz,58,,penalti,ESPN
 2007-0064,Porto,Lisandro López,5,,normal,ESPN
 2007-0064,Porto,Tarik Sektioui,8,,normal,ESPN
 2007-0064,Porto,Lisandro López,78,,normal,ESPN
 2007-0065,Porto,Hélder Postiga,21,,normal,ESPN
-2007-0065,Belenenses,Salazar Alves Jose Pedro,50,,normal,ESPN
+2007-0065,Belenenses,José Pedro,50,,normal,ESPN
 2007-0066,Leixões,Alcantara Ballesteros Roberto,35,,normal,ESPN
 2007-0066,Leixões,Manuel Rodrigues Bruno China,45,,normal,ESPN
 2007-0066,Leixões,Jorge Goncalves,74,,normal,ESPN
 2007-0067,Benfica,Cristian Rodríguez,19,,normal,ESPN
-2007-0067,Paços de Ferreira,Carlos Morais Tiago Valente,30,,normal,ESPN
+2007-0067,Paços de Ferreira,Tiago Valente,30,,normal,ESPN
 2007-0067,Benfica,Kostas Katsouranis,84,,normal,ESPN
-2007-0068,Académica,Claudio Zelito da Fonseca Aguiar Lito,25,,normal,ESPN
+2007-0068,Académica,Lito,25,,normal,ESPN
 2007-0068,Estrela da Amadora,Fernandes Mauricio,36,,normal,ESPN
-2007-0068,Académica,Claudio Zelito da Fonseca Aguiar Lito,47,,normal,ESPN
-2007-0068,Académica,Claudio Zelito da Fonseca Aguiar Lito,58,,normal,ESPN
+2007-0068,Académica,Lito,47,,normal,ESPN
+2007-0068,Académica,Lito,58,,normal,ESPN
 2007-0068,Estrela da Amadora,Goncalves Cardoso Anselmo,61,,normal,ESPN
 2007-0068,Estrela da Amadora,Jose Dos Santos Wagnao,89,,normal,ESPN
 2007-0069,Boavista,David Fleurival,20,,normal,ESPN
@@ -5992,15 +5992,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0069,Boavista,Emidio Ramalho Ricardo Silva,69,,normal,ESPN
 2007-0070,Sporting,João Moutinho,10,,normal,ESPN
 2007-0070,Naval 1º de Maio,Angelo Diego,28,,normal,ESPN
-2007-0070,Sporting,Da Silva Muniz Liedson,62,,normal,ESPN
+2007-0070,Sporting,Liédson,62,,normal,ESPN
 2007-0070,Sporting,Simon Vukcevic,85,,normal,ESPN
 2007-0070,Sporting,Pereira Della Valentina Gladstone,90,,normal,ESPN
 2007-0071,Nacional da Madeira,Juliano Goncalves Spadacio,7,,normal,ESPN
-2007-0071,Nacional da Madeira,Junio Cesar Arcanjo Juninho,52,,normal,ESPN
-2007-0071,Nacional da Madeira,Silva de Mello Fellype Gabriel,82,,normal,ESPN
+2007-0071,Nacional da Madeira,Juninho,52,,normal,ESPN
+2007-0071,Nacional da Madeira,Fellype Gabriel,82,,normal,ESPN
 2007-0071,União de Leiria,Ricardo Rocha,89,,normal,ESPN
 2007-0072,Vitória de Guimarães,Kamel Fathi Ghilas,70,,normal,ESPN
-2007-0073,Belenenses,Salazar Alves Jose Pedro,3,,normal,ESPN
+2007-0073,Belenenses,José Pedro,3,,normal,ESPN
 2007-0073,Leixões,Udochukwu Nwoko,79,,normal,ESPN
 2007-0075,Benfica,Óscar Cardozo,17,,normal,ESPN
 2007-0075,Boavista,Jorge Ribeiro,58,,normal,ESPN
@@ -6011,23 +6011,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0075,Benfica,Nuno Gomes,90,,normal,ESPN
 2007-0076,Braga,Frechaut,26,,normal,ESPN
 2007-0076,Braga,Roland Linz,63,,normal,ESPN
-2007-0076,Braga,Luis Pereira de Sousa Jorginho,65,,normal,ESPN
+2007-0076,Braga,Jorginho,65,,normal,ESPN
 2007-0077,Porto,Lisandro López,24,,normal,ESPN
 2007-0077,Porto,Raúl Meireles,49,,normal,ESPN
 2007-0077,Estrela da Amadora,Fernandes Mauricio,85,,normal,ESPN
 2007-0077,Estrela da Amadora,Garcia Borges Mateus,90,,penalti,ESPN
 2007-0078,Naval 1º de Maio,Oliveira Marcelinho,57,,normal,ESPN
 2007-0079,Vitória de Setúbal,Nascimento Leite Matheus,17,,normal,ESPN
-2007-0079,Vitória de Setúbal,da Silva Alves Elias,19,,normal,ESPN
+2007-0079,Vitória de Setúbal,Elias,19,,normal,ESPN
 2007-0079,Académica,Gaoussou Fofana,54,,normal,ESPN
 2007-0079,Vitória de Setúbal,Mejolaro Claudio Pitbull,61,,penalti,ESPN
 2007-0080,Marítimo,Ariza Makukula,26,,normal,ESPN
 2007-0080,Marítimo,Moraes Pio Wenio,65,,normal,ESPN
-2007-0082,Académica,Claudio Zelito da Fonseca Aguiar Lito,23,,normal,ESPN
+2007-0082,Académica,Lito,23,,normal,ESPN
 2007-0082,Benfica,Manuel Rui Costa,33,,normal,ESPN
 2007-0082,Benfica,Luisão,86,,normal,ESPN
 2007-0082,Benfica,Freddy Adu,90,3,normal,ESPN
-2007-0083,Leixões,Fernando Moreira Ferreira Abel,14,,contra,ESPN
+2007-0083,Leixões,Abel Ferreira,14,,contra,ESPN
 2007-0083,Sporting,Milan Purovic,87,,normal,ESPN
 2007-0085,Naval 1º de Maio,Angelo Diego,2,,normal,ESPN
 2007-0086,Paços de Ferreira,Wesley Lopes da Silva,6,,normal,ESPN
@@ -6038,30 +6038,30 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0088,Vitória de Guimarães,Conceicao Felipe Tigrao,28,,normal,ESPN
 2007-0088,Vitória de Guimarães,Tiago Targino,66,,normal,ESPN
 2007-0088,Boavista,Emidio Ramalho Ricardo Silva,81,,normal,ESPN
-2007-0089,Belenenses,Santos de Andrade Weldon,5,,normal,ESPN
+2007-0089,Belenenses,Weldon,5,,normal,ESPN
 2007-0089,Vitória de Setúbal,Rúben Amorim,12,,contra,ESPN
 2007-0090,Porto,Ricardo Quaresma,42,,normal,ESPN
 2007-0091,Marítimo,Ariza Makukula,46,,normal,ESPN
-2007-0091,Braga,Wenderson Arruda Said Wender,56,,normal,ESPN
+2007-0091,Braga,Wender,56,,normal,ESPN
 2007-0091,Braga,Roland Linz,90,2,normal,ESPN
 2007-0092,Estrela da Amadora,Garcia Borges Mateus,52,,normal,ESPN
 2007-0092,Estrela da Amadora,Garcia Borges Mateus,57,,normal,ESPN
-2007-0093,Nacional da Madeira,Vieira Jardim Ze Vitor,56,,normal,ESPN
+2007-0093,Nacional da Madeira,Zé Vitor,56,,normal,ESPN
 2007-0093,Nacional da Madeira,Marcelo Lopez Lipatin,68,,normal,ESPN
 2007-0094,Naval 1º de Maio,Elivelton,65,,normal,ESPN
 2007-0094,Naval 1º de Maio,da Rocha Joao Ribeiro,80,,normal,ESPN
-2007-0094,Paços de Ferreira,Moreira Nunes Renato Queiros,89,,normal,ESPN
+2007-0094,Paços de Ferreira,Renato Queirós,89,,normal,ESPN
 2007-0095,Sporting,Marat Izmailov,52,,normal,ESPN
 2007-0095,União de Leiria,Antonio Jesus Garcia Gonzalez Tonito,83,,normal,ESPN
 2007-0096,Académica,Milos Pavlovic,22,,normal,ESPN
 2007-0096,Vitória de Guimarães,Kamel Fathi Ghilas,51,,normal,ESPN
 2007-0096,Vitória de Guimarães,Miljan Mrdakovic,69,,normal,ESPN
 2007-0097,Braga,Roland Linz,34,,normal,ESPN
-2007-0097,Braga,Vanderson Valter Almeida Vandinho,59,,normal,ESPN
+2007-0097,Braga,Vandinho,59,,normal,ESPN
 2007-0098,Belenenses,Nicolas Munoz,69,,normal,ESPN
 2007-0099,Porto,Tarik Sektioui,55,,normal,ESPN
 2007-0099,Porto,Lisandro López,72,,normal,ESPN
-2007-0100,Académica,Bruno Conceicao Carvalho Santos Cris,85,,normal,ESPN
+2007-0100,Académica,Cris,85,,normal,ESPN
 2007-0101,Boavista,Faye Fary,20,,normal,ESPN
 2007-0101,Boavista,Rafal Grzelak,35,,normal,ESPN
 2007-0102,Vitória de Setúbal,da Silva Edinho,56,,normal,ESPN
@@ -6075,8 +6075,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0105,Benfica,Óscar Cardozo,70,,penalti,ESPN
 2007-0105,Benfica,Nuno Gomes,90,,normal,ESPN
 2007-0106,Nacional da Madeira,Marcelo Lopez Lipatin,57,,normal,ESPN
-2007-0107,Académica,Bruno Conceicao Carvalho Santos Cris,47,,normal,ESPN
-2007-0108,Paços de Ferreira,Nobre de Jesus Edson,10,,normal,ESPN
+2007-0107,Académica,Cris,47,,normal,ESPN
+2007-0108,Paços de Ferreira,Edson,10,,normal,ESPN
 2007-0108,Sporting,Simon Vukcevic,19,,normal,ESPN
 2007-0108,Sporting,Leandro Atilio Romagnoli,63,,penalti,ESPN
 2007-0109,Vitória de Guimarães,Kamel Fathi Ghilas,28,,normal,ESPN
@@ -6086,31 +6086,31 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0112,União de Leiria,Modou Sougou,24,,normal,ESPN
 2007-0112,Marítimo,Djalma Campos,80,,normal,ESPN
 2007-0113,Braga,Roland Linz,22,,normal,ESPN
-2007-0113,Académica,Jorge Leal Rodrigues Helder Barbosa,43,,normal,ESPN
+2007-0113,Académica,Hélder Barbosa,43,,normal,ESPN
 2007-0113,Académica,William Tiero,57,,normal,ESPN
-2007-0113,Braga,Luis Pereira de Sousa Jorginho,59,,normal,ESPN
+2007-0113,Braga,Jorginho,59,,normal,ESPN
 2007-0113,Braga,Roland Linz,69,,normal,ESPN
 2007-0113,Académica,Pinto Chaves Joeano,90,2,normal,ESPN
-2007-0114,Boavista,Anderson Da Silva Marcelao,39,,normal,ESPN
+2007-0114,Boavista,Marcelão,39,,normal,ESPN
 2007-0114,Boavista,Jorge Ribeiro,82,,normal,ESPN
-2007-0115,Benfica,Pedro Manuel Torres Mantorras,71,,normal,ESPN
+2007-0115,Benfica,Mantorras,71,,normal,ESPN
 2007-0115,Vitória de Setúbal,da Silva Edinho,88,,normal,ESPN
 2007-0116,Vitória de Guimarães,Miljan Mrdakovic,36,,normal,ESPN
 2007-0116,Estrela da Amadora,Nuno Viveiros,51,,normal,ESPN
 2007-0116,Estrela da Amadora,Pedro Pereira,60,,normal,ESPN
-2007-0116,Estrela da Amadora,Jose Vaz Helder Cabral,71,,normal,ESPN
+2007-0116,Estrela da Amadora,Hélder Cabral,71,,normal,ESPN
 2007-0116,Estrela da Amadora,Pedro Pereira,85,,normal,ESPN
 2007-0117,Marítimo,Bruno Franca Fogaca,3,,normal,ESPN
 2007-0117,Leixões,Filipe Ricardo dos Santos Esteves,5,,contra,ESPN
 2007-0117,Marítimo,Grégory,22,,normal,ESPN
-2007-0118,Paços de Ferreira,Carlos Morais Tiago Valente,56,,normal,ESPN
+2007-0118,Paços de Ferreira,Tiago Valente,56,,normal,ESPN
 2007-0118,Paços de Ferreira,Wesley Lopes da Silva,67,,normal,ESPN
 2007-0118,União de Leiria,João Paulo,79,,normal,ESPN
 2007-0119,Porto,Raúl Meireles,58,,normal,ESPN
 2007-0120,Belenenses,Evandro Roncatto,51,,normal,ESPN
 2007-0120,Nacional da Madeira,Marcelo Lopez Lipatin,63,,normal,ESPN
-2007-0121,Paços de Ferreira,Nobre de Jesus Edson,8,,normal,ESPN
-2007-0121,Marítimo,Marcio Jose da Costa Mossoro,26,,normal,ESPN
+2007-0121,Paços de Ferreira,Edson,8,,normal,ESPN
+2007-0121,Marítimo,Mossoró,26,,normal,ESPN
 2007-0121,Paços de Ferreira,Wesley Lopes da Silva,33,,normal,ESPN
 2007-0121,Paços de Ferreira,Wesley Lopes da Silva,43,,normal,ESPN
 2007-0123,Porto,Lisandro López,4,,normal,ESPN
@@ -6120,10 +6120,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0124,Sporting,Antonio Leone,81,,normal,ESPN
 2007-0124,Académica,Milos Pavlovic,90,3,normal,ESPN
 2007-0126,União de Leiria,João Paulo,13,,normal,ESPN
-2007-0126,Boavista,Anderson Da Silva Marcelao,59,,normal,ESPN
+2007-0126,Boavista,Marcelão,59,,normal,ESPN
 2007-0126,Boavista,Jorge Ribeiro,76,,normal,ESPN
 2007-0126,Boavista,Faye Fary,85,,normal,ESPN
-2007-0127,Nacional da Madeira,Ferreira De Matos Alonso,63,,normal,ESPN
+2007-0127,Nacional da Madeira,Alonso,63,,normal,ESPN
 2007-0128,Vitória de Guimarães,Miljan Mrdakovic,58,,normal,ESPN
 2007-0129,Belenenses,Rolando,39,,normal,ESPN
 2007-0129,Braga,Roland Linz,66,,normal,ESPN
@@ -6133,23 +6133,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0130,Benfica,Óscar Cardozo,90,3,normal,ESPN
 2007-0131,Leixões,Alcantara Ballesteros Roberto,59,,normal,ESPN
 2007-0133,Naval 1º de Maio,Oliveira Marcelinho,22,,normal,ESPN
-2007-0133,Estrela da Amadora,Manuel Borges Vitor Moreno,90,,normal,ESPN
+2007-0133,Estrela da Amadora,Vitor Moreno,90,,normal,ESPN
 2007-0134,Sporting,Simon Vukcevic,13,,normal,ESPN
 2007-0134,Sporting,Marat Izmailov,15,,normal,ESPN
 2007-0135,União de Leiria,João Paulo,24,,normal,ESPN
 2007-0135,União de Leiria,João Paulo,67,,normal,ESPN
-2007-0135,União de Leiria,Nuno Filipe Rodrigues Laranjeiro,88,,penalti,ESPN
+2007-0135,União de Leiria,Laranjeiro,88,,penalti,ESPN
 2007-0135,Académica,da Silva Bruno Edgar,89,,normal,ESPN
 2007-0136,Marítimo,Ariza Makukula,32,,normal,ESPN
 2007-0136,Marítimo,Djalma Campos,44,,normal,ESPN
-2007-0137,Braga,Luis Pereira de Sousa Jorginho,81,,normal,ESPN
+2007-0137,Braga,Jorginho,81,,normal,ESPN
 2007-0137,Estrela da Amadora,Fernando,90,1,penalti,ESPN
 2007-0139,Porto,Bosingwa,16,,normal,ESPN
 2007-0139,Porto,Ernesto Antonio Farias,24,,normal,ESPN
 2007-0139,Porto,Lisandro López,43,,normal,ESPN
 2007-0139,Porto,Ernesto Antonio Farias,61,,normal,ESPN
 2007-0140,Académica,Evaldo,4,,contra,ESPN
-2007-0141,Belenenses,Salazar Alves Jose Pedro,38,,normal,ESPN
+2007-0141,Belenenses,José Pedro,38,,normal,ESPN
 2007-0142,Paços de Ferreira,Cicero Ricardo de Souza Ricardinho,7,,normal,ESPN
 2007-0142,Boavista,Ramalho Silva Laionel,17,,normal,ESPN
 2007-0142,Boavista,Ramalho Silva Laionel,26,,normal,ESPN
@@ -6169,27 +6169,27 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0146,Boavista,Charles Obi,55,,normal,ESPN
 2007-0146,Leixões,Jorge Duarte,74,,normal,ESPN
 2007-0146,Leixões,Jorge Goncalves,81,,normal,ESPN
-2007-0146,Boavista,Anderson Da Silva Marcelao,89,,normal,ESPN
+2007-0146,Boavista,Marcelão,89,,normal,ESPN
 2007-0147,Vitória de Setúbal,Severino da Silva Robson,12,,normal,ESPN
 2007-0147,Braga,Roland Linz,26,,normal,ESPN
-2007-0147,Vitória de Setúbal,Alberto Medeiros Ricardo Chaves,41,,normal,ESPN
-2007-0147,Vitória de Setúbal,da Silva Alves Elias,78,,normal,ESPN
+2007-0147,Vitória de Setúbal,Ricardo Chaves,41,,normal,ESPN
+2007-0147,Vitória de Setúbal,Elias,78,,normal,ESPN
 2007-0147,Braga,Alexandre Santos Jailson,90,3,normal,ESPN
 2007-0148,Nacional da Madeira,Fabiano Oliveira,53,,normal,ESPN
 2007-0149,Benfica,Cristian Rodríguez,23,,normal,ESPN
-2007-0149,Benfica,Lopes Almeida Nuno Assis,90,2,normal,ESPN
-2007-0150,Académica,Claudio Zelito da Fonseca Aguiar Lito,80,,normal,ESPN
+2007-0149,Benfica,Nuno Assis,90,2,normal,ESPN
+2007-0150,Académica,Lito,80,,normal,ESPN
 2007-0150,Paços de Ferreira,Wesley Lopes da Silva,90,3,normal,ESPN
 2007-0151,Sporting,João Moutinho,17,,normal,ESPN
-2007-0151,Sporting,Da Silva Muniz Liedson,77,,normal,ESPN
-2007-0152,Belenenses,Santos de Andrade Weldon,11,,normal,ESPN
-2007-0152,Belenenses,Santos de Andrade Weldon,68,,normal,ESPN
-2007-0152,União de Leiria,Da Silva Nery Harison,71,,normal,ESPN
+2007-0151,Sporting,Liédson,77,,normal,ESPN
+2007-0152,Belenenses,Weldon,11,,normal,ESPN
+2007-0152,Belenenses,Weldon,68,,normal,ESPN
+2007-0152,União de Leiria,Harison,71,,normal,ESPN
 2007-0153,Vitória de Guimarães,Yves Hadley Desmarets,22,,normal,ESPN
-2007-0154,Belenenses,Santos de Andrade Weldon,18,,normal,ESPN
+2007-0154,Belenenses,Weldon,18,,normal,ESPN
 2007-0154,Marítimo,Marcelo Pereira Fernandes Bruno,30,,penalti,ESPN
-2007-0154,Marítimo,Ivanildo Da Silva Marcinho,48,,normal,ESPN
-2007-0154,Marítimo,Marcio Jose da Costa Mossoro,77,,normal,ESPN
+2007-0154,Marítimo,Marcinho,48,,normal,ESPN
+2007-0154,Marítimo,Mossoró,77,,normal,ESPN
 2007-0155,União de Leiria,Ricardo Rocha,16,,normal,ESPN
 2007-0155,União de Leiria,Josiesley Rosa Ferreira,39,,normal,ESPN
 2007-0155,Estrela da Amadora,Antonio Manuel Viana Mendonca,61,,normal,ESPN
@@ -6199,7 +6199,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0156,Porto,Lisandro López,44,,normal,ESPN
 2007-0156,Porto,Lisandro López,52,,normal,ESPN
 2007-0156,Porto,Mariano González,90,2,normal,ESPN
-2007-0157,Braga,Fernandes da Silva Jose Manuel,5,,normal,ESPN
+2007-0157,Braga,Zé Manuel,5,,normal,ESPN
 2007-0157,Benfica,Luisão,21,,normal,ESPN
 2007-0158,Nacional da Madeira,Juliano Goncalves Spadacio,84,,normal,ESPN
 2007-0159,Vitória de Setúbal,Miguel Fernandes,17,,normal,ESPN
@@ -6210,7 +6210,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0163,Académica,Pinto Chaves Joeano,63,,normal,ESPN
 2007-0163,Leixões,Jorge Goncalves,90,,penalti,ESPN
 2007-0164,Vitória de Setúbal,Mejolaro Claudio Pitbull,10,,normal,ESPN
-2007-0164,Vitória de Setúbal,Alexandre Vilela Bruno Gama,74,,normal,ESPN
+2007-0164,Vitória de Setúbal,Bruno Gama,74,,normal,ESPN
 2007-0165,Estrela da Amadora,Fernandes Mauricio,20,,normal,ESPN
 2007-0165,Marítimo,Marcelo Pereira Fernandes Bruno,72,,normal,ESPN
 2007-0166,Nacional da Madeira,Juliano Goncalves Spadacio,45,,penalti,ESPN
@@ -6218,26 +6218,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0167,Sporting,Simon Vukcevic,11,,normal,ESPN
 2007-0167,Benfica,Óscar Cardozo,38,,normal,ESPN
 2007-0168,Paços de Ferreira,William Santos,10,,normal,ESPN
-2007-0168,Belenenses,Salazar Alves Jose Pedro,21,,penalti,ESPN
+2007-0168,Belenenses,José Pedro,21,,penalti,ESPN
 2007-0168,Belenenses,Peterson dos Santos Pecanha,41,,contra,ESPN
 2007-0169,Vitória de Setúbal,Mejolaro Claudio Pitbull,76,,penalti,ESPN
 2007-0170,Estrela da Amadora,Goncalves Cardoso Anselmo,40,,normal,ESPN
-2007-0171,Braga,Fernandes da Silva Jose Manuel,26,,normal,ESPN
+2007-0171,Braga,Zé Manuel,26,,normal,ESPN
 2007-0172,União de Leiria,Ricardo Rocha,43,,normal,ESPN
 2007-0172,Benfica,Marc Zoro,51,,normal,ESPN
 2007-0172,Benfica,Óscar Cardozo,56,,normal,ESPN
-2007-0172,União de Leiria,Serge Ngal,69,,normal,ESPN
-2007-0173,Naval 1º de Maio,Rodrigues Dos Santos Saulo,30,,normal,ESPN
+2007-0172,União de Leiria,Serge N'gal,69,,normal,ESPN
+2007-0173,Naval 1º de Maio,Saúlo,30,,normal,ESPN
 2007-0173,Leixões,Alcantara Ballesteros Roberto,37,,normal,ESPN
 2007-0173,Naval 1º de Maio,Oliveira Marcelinho,74,,normal,ESPN
 2007-0174,Porto,Ricardo Quaresma,30,,normal,ESPN
 2007-0175,Vitória de Guimarães,Henrique Sereno,45,,normal,ESPN
-2007-0175,Vitória de Guimarães,Joao Paulo Silva Freitas Fajardo,90,2,normal,ESPN
-2007-0176,Belenenses,Jorge Manuel Rebelo Fernandes Silas,19,,normal,ESPN
+2007-0175,Vitória de Guimarães,Fajardo,90,2,normal,ESPN
+2007-0176,Belenenses,Silas,19,,normal,ESPN
 2007-0176,Boavista,Mateus Galiano,25,,normal,ESPN
 2007-0176,Boavista,Manuel da Graca Luis Loureiro,37,,normal,ESPN
-2007-0176,Belenenses,Santos de Andrade Weldon,45,,normal,ESPN
-2007-0176,Boavista,Alves Moreira Candido Costa,60,,contra,ESPN
+2007-0176,Belenenses,Weldon,45,,normal,ESPN
+2007-0176,Boavista,Cândido Costa,60,,contra,ESPN
 2007-0177,Vitória de Guimarães,Kamel Fathi Ghilas,65,,normal,ESPN
 2007-0179,Leixões,Alcantara Ballesteros Roberto,52,,normal,ESPN
 2007-0179,Porto,Lisandro López,77,,normal,ESPN
@@ -6246,23 +6246,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0180,Boavista,Jorge Ribeiro,61,,normal,ESPN
 2007-0180,Estrela da Amadora,Moro da Silva Giancarlo,72,,normal,ESPN
 2007-0181,Braga,Alcantara Fabricio Lopes,1,,contra,ESPN
-2007-0181,Braga,Wenderson Arruda Said Wender,47,,normal,ESPN
+2007-0181,Braga,Wender,47,,normal,ESPN
 2007-0181,Braga,Alexandre Santos Jailson,89,,normal,ESPN
 2007-0182,Benfica,Óscar Cardozo,25,,normal,ESPN
 2007-0182,Marítimo,Jose Oliveira Ytalo,74,,normal,ESPN
-2007-0183,Paços de Ferreira,Nobre de Jesus Edson,27,,normal,ESPN
-2007-0183,Paços de Ferreira,Nobre de Jesus Edson,61,,normal,ESPN
-2007-0183,Vitória de Setúbal,Alberto Medeiros Ricardo Chaves,81,,normal,ESPN
-2007-0184,Sporting,Da Silva Muniz Liedson,55,,normal,ESPN
+2007-0183,Paços de Ferreira,Edson,27,,normal,ESPN
+2007-0183,Paços de Ferreira,Edson,61,,normal,ESPN
+2007-0183,Vitória de Setúbal,Ricardo Chaves,81,,normal,ESPN
+2007-0184,Sporting,Liédson,55,,normal,ESPN
 2007-0184,Sporting,João Moutinho,57,,normal,ESPN
-2007-0184,Sporting,Da Silva Muniz Liedson,59,,normal,ESPN
-2007-0184,Sporting,Yanick dos Santos Abreu Djalo,66,,normal,ESPN
+2007-0184,Sporting,Liédson,59,,normal,ESPN
+2007-0184,Sporting,Yannick Djaló,66,,normal,ESPN
 2007-0184,Nacional da Madeira,Marcelo Lopez Lipatin,90,,normal,ESPN
 2007-0185,Vitória de Guimarães,Felix Calmon Roberto,85,,normal,ESPN
 2007-0186,Estrela da Amadora,Goncalves Cardoso Anselmo,15,,normal,ESPN
-2007-0186,Académica,Claudio Zelito da Fonseca Aguiar Lito,21,,normal,ESPN
+2007-0186,Académica,Lito,21,,normal,ESPN
 2007-0186,Estrela da Amadora,Fernandes Mauricio,31,,normal,ESPN
-2007-0186,Estrela da Amadora,Manuel Borges Vitor Moreno,79,,normal,ESPN
+2007-0186,Estrela da Amadora,Vitor Moreno,79,,normal,ESPN
 2007-0187,Belenenses,Domingos Moura Fernando,41,,normal,ESPN
 2007-0187,Porto,Lisandro López,49,,normal,ESPN
 2007-0187,Porto,Lucho González,90,,penalti,ESPN
@@ -6275,11 +6275,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0190,Nacional da Madeira,Fábio Coentrão,71,,normal,ESPN
 2007-0191,Naval 1º de Maio,Oliveira Marcelinho,12,,normal,ESPN
 2007-0191,Sporting,Miguel Veloso,20,,normal,ESPN
-2007-0191,Sporting,Da Silva Muniz Liedson,22,,normal,ESPN
-2007-0191,Sporting,Da Silva Muniz Liedson,37,,normal,ESPN
-2007-0191,Sporting,Yanick dos Santos Abreu Djalo,81,,normal,ESPN
+2007-0191,Sporting,Liédson,22,,normal,ESPN
+2007-0191,Sporting,Liédson,37,,normal,ESPN
+2007-0191,Sporting,Yannick Djaló,81,,normal,ESPN
 2007-0192,Boavista,Jorge Ribeiro,5,,normal,ESPN
-2007-0192,Vitória de Setúbal,Alexandre Vilela Bruno Gama,17,,normal,ESPN
+2007-0192,Vitória de Setúbal,Bruno Gama,17,,normal,ESPN
 2007-0192,Vitória de Setúbal,Mejolaro Claudio Pitbull,36,,normal,ESPN
 2007-0192,Vitória de Setúbal,Mejolaro Claudio Pitbull,65,,penalti,ESPN
 2007-0193,Vitória de Guimarães,Yves Hadley Desmarets,12,,normal,ESPN
@@ -6293,51 +6293,51 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0195,Porto,Bruno Alves,78,,normal,ESPN
 2007-0195,Porto,Lisandro López,87,,normal,ESPN
 2007-0197,Marítimo,Bruno Franca Fogaca,74,,normal,ESPN
-2007-0198,Sporting,Yanick dos Santos Abreu Djalo,36,,normal,ESPN
-2007-0198,Sporting,Yanick dos Santos Abreu Djalo,38,,normal,ESPN
-2007-0199,Naval 1º de Maio,Junior Afonso Santos Paulao,37,,normal,ESPN
-2007-0199,Naval 1º de Maio,Tomas Rui Correia Marinho,82,,normal,ESPN
-2007-0200,Belenenses,Santos de Andrade Weldon,26,,normal,ESPN
-2007-0200,Belenenses,Santos de Andrade Weldon,54,,normal,ESPN
+2007-0198,Sporting,Yannick Djaló,36,,normal,ESPN
+2007-0198,Sporting,Yannick Djaló,38,,normal,ESPN
+2007-0199,Naval 1º de Maio,Paulão,37,,normal,ESPN
+2007-0199,Naval 1º de Maio,Marinho,82,,normal,ESPN
+2007-0200,Belenenses,Weldon,26,,normal,ESPN
+2007-0200,Belenenses,Weldon,54,,normal,ESPN
 2007-0200,Leixões,Paulo Machado,79,,normal,ESPN
 2007-0201,Académica,Antonio Teixeira Ferreira Miguel Pedro,4,,normal,ESPN
 2007-0201,Académica,Markus Berger,32,,normal,ESPN
 2007-0201,Académica,Luis Bernardo Burgos Aguiar,66,,normal,ESPN
 2007-0202,Belenenses,Rolando,12,,normal,ESPN
-2007-0202,Belenenses,Salazar Alves Jose Pedro,51,,normal,ESPN
+2007-0202,Belenenses,José Pedro,51,,normal,ESPN
 2007-0203,Vitória de Guimarães,Miljan Mrdakovic,33,,normal,ESPN
 2007-0204,Porto,Lisandro López,25,,normal,ESPN
 2007-0204,Porto,Mariano González,30,,normal,ESPN
 2007-0204,Vitória de Setúbal,Hugo Vieira,38,,normal,ESPN
-2007-0205,Paços de Ferreira,Francisco Miguel Soares Chico Silva,38,,normal,ESPN
+2007-0205,Paços de Ferreira,Chico Silva,38,,normal,ESPN
 2007-0205,Paços de Ferreira,Wesley Lopes da Silva,39,,normal,ESPN
 2007-0205,Nacional da Madeira,Da Silva Fernando Cardozo,69,,normal,ESPN
-2007-0206,Marítimo,Marcio Jose da Costa Mossoro,13,,normal,ESPN
-2007-0206,Marítimo,Marcio Jose da Costa Mossoro,41,,normal,ESPN
+2007-0206,Marítimo,Mossoró,13,,normal,ESPN
+2007-0206,Marítimo,Mossoró,41,,normal,ESPN
 2007-0206,Marítimo,Anderson Gomes,90,,normal,ESPN
 2007-0207,Sporting,Antonio Leone,51,,normal,ESPN
-2007-0207,Sporting,Da Silva Muniz Liedson,59,,normal,ESPN
-2007-0208,União de Leiria,Serge Ngal,68,,normal,ESPN
-2007-0210,Braga,Paulo Silva Cesar Peixoto,45,,penalti,ESPN
-2007-0210,Marítimo,Ivanildo Da Silva Marcinho,48,,normal,ESPN
+2007-0207,Sporting,Liédson,59,,normal,ESPN
+2007-0208,União de Leiria,Serge N'gal,68,,normal,ESPN
+2007-0210,Braga,César Peixoto,45,,penalti,ESPN
+2007-0210,Marítimo,Marcinho,48,,normal,ESPN
 2007-0210,Marítimo,Ramires Joao Luiz,53,,normal,ESPN
-2007-0210,Marítimo,Marcio Jose da Costa Mossoro,66,,normal,ESPN
-2007-0210,Marítimo,Marcio Jose da Costa Mossoro,68,,normal,ESPN
+2007-0210,Marítimo,Mossoró,66,,normal,ESPN
+2007-0210,Marítimo,Mossoró,68,,normal,ESPN
 2007-0211,Boavista,Mourtala Diakite,61,,normal,ESPN
 2007-0213,Paços de Ferreira,William Santos,3,,normal,ESPN
 2007-0213,Naval 1º de Maio,Oliveira Marcelinho,32,,penalti,ESPN
-2007-0213,Paços de Ferreira,Ricardo Marques Pereira Monteiro Pedrinha,58,,normal,ESPN
+2007-0213,Paços de Ferreira,Pedrinha,58,,normal,ESPN
 2007-0213,Naval 1º de Maio,Angelo Diego,90,1,normal,ESPN
 2007-0214,Porto,Lisandro López,7,,normal,ESPN
 2007-0214,Porto,Lisandro López,80,,normal,ESPN
 2007-0215,União de Leiria,Ricardo Rocha,15,,normal,ESPN
 2007-0215,União de Leiria,Ricardo Rocha,18,,normal,ESPN
-2007-0215,União de Leiria,Serge Ngal,83,,normal,ESPN
-2007-0215,Sporting,Da Silva Muniz Liedson,86,,normal,ESPN
+2007-0215,União de Leiria,Serge N'gal,83,,normal,ESPN
+2007-0215,Sporting,Liédson,86,,normal,ESPN
 2007-0215,União de Leiria,Carlos Eduardo Castro Cadu Silva,90,3,normal,ESPN
-2007-0216,Belenenses,Santos de Andrade Weldon,18,,normal,ESPN
-2007-0216,Belenenses,Santos de Andrade Weldon,26,,normal,ESPN
-2007-0216,Belenenses,Salazar Alves Jose Pedro,34,,penalti,ESPN
+2007-0216,Belenenses,Weldon,18,,normal,ESPN
+2007-0216,Belenenses,Weldon,26,,normal,ESPN
+2007-0216,Belenenses,José Pedro,34,,penalti,ESPN
 2007-0216,Belenenses,Joao Paulo Oliveira,85,,normal,ESPN
 2007-0216,Belenenses,Joao Paulo Oliveira,90,2,normal,ESPN
 2007-0217,Braga,Roland Linz,14,,normal,ESPN
@@ -6345,15 +6345,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0217,Paços de Ferreira,William Santos,63,,normal,ESPN
 2007-0218,Benfica,Luisão,41,,normal,ESPN
 2007-0218,Benfica,Óscar Cardozo,64,,normal,ESPN
-2007-0219,Académica,Bruno Conceicao Carvalho Santos Cris,7,,normal,ESPN
-2007-0219,Académica,Bruno Conceicao Carvalho Santos Cris,29,,normal,ESPN
+2007-0219,Académica,Cris,7,,normal,ESPN
+2007-0219,Académica,Cris,29,,normal,ESPN
 2007-0219,Académica,da Silva Bruno Edgar,74,,normal,ESPN
 2007-0220,Naval 1º de Maio,Jose Teixeira Delfim,33,,normal,ESPN
 2007-0221,Marítimo,Bruno Franca Fogaca,2,,normal,ESPN
 2007-0221,Sporting,Leandro Atilio Romagnoli,17,,penalti,ESPN
-2007-0221,Sporting,Da Silva Muniz Liedson,49,,normal,ESPN
+2007-0221,Sporting,Liédson,49,,normal,ESPN
 2007-0222,Leixões,Jorge Goncalves,1,,normal,ESPN
-2007-0222,União de Leiria,Guterres Silveira Eder Gaucho,19,,penalti,ESPN
+2007-0222,União de Leiria,Éder Gaúcho,19,,penalti,ESPN
 2007-0222,Leixões,Santos Eduardo Hugo Morais,62,,normal,ESPN
 2007-0222,Leixões,Vitor Ilidio Penas Castanheira,68,,normal,ESPN
 2007-0223,Porto,Bruno Alves,53,,normal,ESPN
@@ -6363,39 +6363,39 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0223,Porto,Vieira Louzada Adriano,83,,normal,ESPN
 2007-0225,Nacional da Madeira,Fábio Coentrão,20,,normal,ESPN
 2007-0225,Nacional da Madeira,Fábio Coentrão,45,,normal,ESPN
-2007-0225,Nacional da Madeira,Junio Cesar Arcanjo Juninho,90,2,normal,ESPN
+2007-0225,Nacional da Madeira,Juninho,90,2,normal,ESPN
 2007-0226,Naval 1º de Maio,Angelo Diego,23,,normal,ESPN
-2007-0226,Académica,Claudio Zelito da Fonseca Aguiar Lito,61,,normal,ESPN
-2007-0227,Belenenses,Santos de Andrade Weldon,5,,normal,ESPN
-2007-0227,Vitória de Guimarães,Miguel Magalhaes de Sousa Flavio Meireles,35,,normal,ESPN
+2007-0226,Académica,Lito,61,,normal,ESPN
+2007-0227,Belenenses,Weldon,5,,normal,ESPN
+2007-0227,Vitória de Guimarães,Flávio Meireles,35,,normal,ESPN
 2007-0230,Marítimo,Marcelo Pereira Fernandes Bruno,26,,penalti,ESPN
 2007-0230,Marítimo,Quaresma Farias Edigle,49,,normal,ESPN
-2007-0231,Sporting,Yanick dos Santos Abreu Djalo,35,,normal,ESPN
+2007-0231,Sporting,Yannick Djaló,35,,normal,ESPN
 2007-0232,Vitória de Setúbal,Mejolaro Claudio Pitbull,16,,normal,ESPN
-2007-0232,Vitória de Setúbal,Alexandre Vilela Bruno Gama,65,,normal,ESPN
-2007-0233,Académica,Claudio Zelito da Fonseca Aguiar Lito,48,,normal,ESPN
+2007-0232,Vitória de Setúbal,Bruno Gama,65,,normal,ESPN
+2007-0233,Académica,Lito,48,,normal,ESPN
 2007-0233,Braga,Nascimento Leite Matheus,56,,normal,ESPN
-2007-0233,Braga,Henrique Pataco Joao Tomas,79,,normal,ESPN
+2007-0233,Braga,João Tomás,79,,normal,ESPN
 2007-0234,Nacional da Madeira,Fábio Coentrão,48,,normal,ESPN
-2007-0234,Belenenses,Santos de Andrade Weldon,49,,normal,ESPN
+2007-0234,Belenenses,Weldon,49,,normal,ESPN
 2007-0234,Belenenses,Joao Paulo Oliveira,57,,normal,ESPN
 2007-0235,Porto,Ernesto Antonio Farias,37,,normal,ESPN
 2007-0235,Porto,Ernesto Antonio Farias,41,,normal,ESPN
 2007-0236,Benfica,Kostas Katsouranis,25,,normal,ESPN
 2007-0236,Benfica,Óscar Cardozo,39,,normal,ESPN
 2007-0236,Benfica,Nuno Gomes,88,,normal,ESPN
-2007-0237,Marítimo,Marcio Jose da Costa Mossoro,69,,normal,ESPN
+2007-0237,Marítimo,Mossoró,69,,normal,ESPN
 2007-0238,Boavista,Manuel Ivan Santos,5,,normal,ESPN
 2007-0238,Sporting,Leandro Atilio Romagnoli,12,,penalti,ESPN
 2007-0238,Sporting,Rodrigo Bonifacio da Rocha Tiui,23,,normal,ESPN
 2007-0239,Paços de Ferreira,William Santos,28,,normal,ESPN
 2007-0239,União de Leiria,Lopes Fabion Patrick,90,,normal,ESPN
-2007-0240,Vitória de Guimarães,Miguel Magalhaes de Sousa Flavio Meireles,37,,normal,ESPN
+2007-0240,Vitória de Guimarães,Flávio Meireles,37,,normal,ESPN
 2007-0240,Vitória de Guimarães,Alan,70,,normal,ESPN
 2007-0240,Vitória de Guimarães,Ricardo Soares Andrezinho,74,,normal,ESPN
 2007-0240,Vitória de Guimarães,Yves Hadley Desmarets,88,,normal,ESPN
 2008-0001,Vitória de Guimarães,Douglas,45,,normal,ESPN
-2008-0001,Vitória de Setúbal,da Silva Alves Elias,82,,normal,ESPN
+2008-0001,Vitória de Setúbal,Elias,82,,normal,ESPN
 2008-0002,Braga,Albert Ze Meyong,47,,normal,ESPN
 2008-0002,Braga,Paulo Rosales,85,,normal,ESPN
 2008-0003,Sporting,Tonel,4,,normal,ogol (ficha 468537)
@@ -6504,7 +6504,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0051,Sporting,Liédson,41,,normal,ESPN
 2008-0052,Académica,Pedrinho,48,,normal,ESPN
 2008-0052,Braga,Albert Ze Meyong,61,,normal,ESPN
-2008-0053,Belenenses,Wenderson Arruda Said Wender,14,,normal,ESPN
+2008-0053,Belenenses,Wender,14,,normal,ESPN
 2008-0053,Estrela da Amadora,Silvestre Varela,39,,normal,ESPN
 2008-0054,Leixões,Wesley,27,,penalti,ESPN
 2008-0054,Leixões,Diogo Valente,31,,normal,ESPN
@@ -6519,7 +6519,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0056,Nacional da Madeira,Nenê,82,,normal,ESPN
 2008-0056,Marítimo,Bruno Fernandes,87,,penalti,ESPN
 2008-0057,Marítimo,Djalma Campos,61,,normal,ESPN
-2008-0057,Marítimo,Serra de Oliveira Olberdam,70,,normal,ESPN
+2008-0057,Marítimo,Olberdam,70,,normal,ESPN
 2008-0058,Porto,Lisandro López,65,,normal,ESPN
 2008-0058,Porto,Ernesto Farías,88,,normal,ESPN
 2008-0059,Leixões,Roberto Sousa,66,,normal,ESPN
@@ -6564,7 +6564,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0081,Académica,Rui Orlando Ribeiro Santos Neto,88,,normal,ESPN
 2008-0082,Nacional da Madeira,Nenê,23,,normal,ESPN
 2008-0082,Nacional da Madeira,Nenê,38,,normal,ESPN
-2008-0082,Belenenses,Jorge Manuel Rebelo Fernandes Silas,59,,normal,ESPN
+2008-0082,Belenenses,Silas,59,,normal,ESPN
 2008-0082,Belenenses,Edson,82,,normal,ESPN
 2008-0082,Nacional da Madeira,Mateus Galiano,83,,normal,ESPN
 2008-0082,Nacional da Madeira,Cléber,88,,normal,ESPN
@@ -6590,7 +6590,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0092,Trofense,Eduardo de Souza,23,,normal,ESPN
 2008-0092,Trofense,Valdomiro Duarte de Macedo,45,,normal,ESPN
 2008-0092,Belenenses,Edson,57,,normal,ESPN
-2008-0092,Belenenses,Wenderson Arruda Said Wender,68,,normal,ESPN
+2008-0092,Belenenses,Wender,68,,normal,ESPN
 2008-0092,Belenenses,Gabriel,78,,normal,ESPN
 2008-0093,Leixões,Wesley,58,,normal,ESPN
 2008-0093,Estrela da Amadora,Pedro Silva Soares,79,,penalti,ESPN
@@ -6639,7 +6639,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0117,Nacional da Madeira,Nenê,7,,normal,ESPN
 2008-0117,Sporting,Simon Vukcevic,45,,normal,ESPN
 2008-0118,Trofense,Reguila,6,,normal,ESPN
-2008-0118,Paços de Ferreira,Dédé ,21,,normal,ESPN
+2008-0118,Paços de Ferreira,Dédé,21,,normal,ESPN
 2008-0118,Paços de Ferreira,Ferreira,69,,normal,ESPN
 2008-0118,Paços de Ferreira,Cristiano,83,,normal,ESPN
 2008-0119,Naval 1º de Maio,Marinho,19,,normal,ESPN
@@ -6652,7 +6652,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0121,Vitória de Setúbal,R Chaves,37,,normal,ESPN
 2008-0121,Vitória de Guimarães,Nuno Assis,83,,normal,ESPN
 2008-0121,Vitória de Guimarães,Nuno Assis,90,,normal,ESPN
-2008-0122,Benfica,Pedro Manuel Torres Mantorras,70,,normal,ESPN
+2008-0122,Benfica,Mantorras,70,,normal,ESPN
 2008-0124,Estrela da Amadora,Anselmo,10,,normal,ESPN
 2008-0124,Académica,Modou Sougou,47,,normal,ESPN
 2008-0124,Académica,Lito,61,,normal,ESPN
@@ -6674,7 +6674,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0132,Porto,Lucho González,71,,penalti,ESPN
 2008-0133,Rio Ave,Yazalde,17,,normal,ESPN
 2008-0134,Braga,Albert Ze Meyong,59,,normal,ESPN
-2008-0134,Sporting,Derlei Derlei,69,,normal,ESPN
+2008-0134,Sporting,Derlei,69,,normal,ESPN
 2008-0134,Braga,Wason Rentería,81,,normal,ESPN
 2008-0134,Braga,Mossoró,84,,normal,ESPN
 2008-0134,Sporting,Marat Izmailov,89,,normal,ESPN
@@ -6712,7 +6712,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0146,Rio Ave,Yazalde,61,,normal,ESPN
 2008-0147,Sporting,Liédson,11,,normal,ESPN
 2008-0147,Benfica,José Antonio Reyes,36,,penalti,ESPN
-2008-0147,Sporting,Derlei Derlei,47,,normal,ESPN
+2008-0147,Sporting,Derlei,47,,normal,ESPN
 2008-0147,Sporting,Liédson,82,,normal,ESPN
 2008-0147,Benfica,Óscar Cardozo,89,,normal,ESPN
 2008-0148,Académica,Luiz Nunes Duarte,5,,normal,ESPN
@@ -6738,7 +6738,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0155,Paços de Ferreira,Leandro Martins,54,,normal,ESPN
 2008-0155,Paços de Ferreira,Rui Miguel,67,,normal,ESPN
 2008-0157,Naval 1º de Maio,Nicolas Godemèche,21,,normal,ESPN
-2008-0157,Belenenses,Wenderson Arruda Said Wender,45,,normal,ESPN
+2008-0157,Belenenses,Wender,45,,normal,ESPN
 2008-0157,Naval 1º de Maio,Gilmar Da Rocha,90,,normal,ESPN
 2008-0158,Marítimo,Severino da Silva Robson,17,,contra,ESPN
 2008-0158,Marítimo,Babá,20,,normal,ESPN
@@ -6757,7 +6757,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0162,Porto,Ernesto Farías,76,,normal,ESPN
 2008-0162,Leixões,Diogo Valente,89,,normal,ESPN
 2008-0163,Sporting,Liédson,8,,normal,ESPN
-2008-0163,Sporting,Derlei Derlei,34,,normal,ESPN
+2008-0163,Sporting,Derlei,34,,normal,ESPN
 2008-0164,Académica,Modou Sougou,66,,normal,ESPN
 2008-0165,Estrela da Amadora,Jardel,31,,normal,ESPN
 2008-0165,Braga,Paulo Rosales,54,,normal,ESPN
@@ -6783,7 +6783,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0172,Estrela da Amadora,Pedro Silva Soares,26,,normal,ESPN
 2008-0172,Belenenses,José Salazar,41,,normal,ESPN
 2008-0172,Belenenses,Saulo,61,,normal,ESPN
-2008-0173,Académica,Carlos Miguel Mondim Saleiro,32,,normal,ESPN
+2008-0173,Académica,Carlos Saleiro,32,,normal,ESPN
 2008-0173,Braga,Paulo Rosales,64,,normal,ESPN
 2008-0174,Porto,Mariano González,30,,normal,ESPN
 2008-0174,Porto,Lucho González,69,,normal,ESPN
@@ -6798,7 +6798,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0179,Benfica,Óscar Cardozo,5,,penalti,ESPN
 2008-0179,Benfica,Óscar Cardozo,16,,penalti,ESPN
 2008-0179,Estrela da Amadora,Silvestre Varela,29,,penalti,ESPN
-2008-0180,Sporting,Derlei Derlei,13,,normal,ESPN
+2008-0180,Sporting,Derlei,13,,normal,ESPN
 2008-0181,Marítimo,Bruno Fernandes,28,,penalti,ESPN
 2008-0181,Trofense,Reguila,40,,normal,ESPN
 2008-0183,Braga,Orlando Sá,56,,normal,ogol (ficha 468711)
@@ -6831,7 +6831,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0194,Braga,Luis Aguiar,34,,penalti,ESPN
 2008-0194,Nacional da Madeira,Nenê,61,,normal,ESPN
 2008-0195,Vitória de Guimarães,Roberto,55,,normal,ESPN
-2008-0195,Sporting,Derlei Derlei,81,,normal,ESPN
+2008-0195,Sporting,Derlei,81,,normal,ESPN
 2008-0195,Sporting,Liédson,89,,normal,ESPN
 2008-0196,Porto,Rolando,57,,normal,ESPN
 2008-0196,Porto,Lisandro López,60,,penalti,ESPN
@@ -6883,7 +6883,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0215,Vitória de Setúbal,Faustino Auri,44,,penalti,ESPN
 2008-0216,Trofense,Varela,12,,normal,ESPN
 2008-0216,Trofense,Hugo Leal,22,,penalti,ESPN
-2008-0216,Belenenses,Wenderson Arruda Said Wender,26,,normal,ESPN
+2008-0216,Belenenses,Wender,26,,normal,ESPN
 2008-0217,Rio Ave,Fábio Coentrão,40,,penalti,ESPN
 2008-0218,Trofense,Valdomiro Duarte de Macedo,30,,normal,ESPN
 2008-0218,Benfica,Óscar Cardozo,36,,normal,ESPN
@@ -6905,12 +6905,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0225,Naval 1º de Maio,Paulão,26,,normal,ESPN
 2008-0225,Académica,Éder,65,,normal,ESPN
 2008-0225,Académica,Modou Sougou,67,,normal,ESPN
-2008-0225,Académica,Carlos Miguel Mondim Saleiro,71,,normal,ESPN
+2008-0225,Académica,Carlos Saleiro,71,,normal,ESPN
 2008-0226,Belenenses,Wender,88,,normal,ogol (ficha 468757)
 2008-0227,Estrela da Amadora,Anselmo,90,,normal,ogol (ficha 468764)
 2008-0228,Sporting,Liédson,26,,normal,ESPN
 2008-0228,Sporting,Liédson,75,,normal,ESPN
-2008-0228,Marítimo,Serra de Oliveira Olberdam,89,,normal,ESPN
+2008-0228,Marítimo,Olberdam,89,,normal,ESPN
 2008-0229,Porto,Ernesto Farías,29,,normal,ESPN
 2008-0229,Porto,Lisandro López,43,,normal,ESPN
 2008-0229,Porto,Lisandro López,62,,normal,ESPN
@@ -6922,10 +6922,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0231,Benfica,Jonathan Urretaviscaya,47,,normal,ESPN
 2008-0231,Braga,Luis Aguiar,90,,normal,ESPN
 2008-0232,Nacional da Madeira,Cléber,83,,normal,ESPN
-2008-0233,Belenenses,Jorge Manuel Rebelo Fernandes Silas,3,,normal,ESPN
+2008-0233,Belenenses,Silas,3,,normal,ESPN
 2008-0233,Benfica,Óscar Cardozo,21,,normal,ESPN
 2008-0233,Benfica,Fellipe Bastos,63,,normal,ESPN
-2008-0233,Benfica,Pedro Manuel Torres Mantorras,90,,normal,ESPN
+2008-0233,Benfica,Mantorras,90,,normal,ESPN
 2008-0234,Leixões,Diogo Valente,70,,normal,ESPN
 2008-0235,Naval 1º de Maio,Marcelinho,39,,penalti,ESPN
 2008-0235,Vitória de Setúbal,Bruno Gama,53,,normal,ESPN
@@ -6935,22 +6935,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0237,Rio Ave,Henrique Silva Edson,17,,normal,ESPN
 2008-0237,Rio Ave,António Livramento,66,,normal,ESPN
 2008-0237,Estrela da Amadora,Pedro Pereira,80,,normal,ESPN
-2008-0238,Académica,Carlos Miguel Mondim Saleiro,23,,normal,ESPN
+2008-0238,Académica,Carlos Saleiro,23,,normal,ESPN
 2008-0238,Vitória de Guimarães,Rui Orlando Ribeiro Santos Neto,39,,contra,ESPN
 2008-0238,Vitória de Guimarães,Roberto,67,,normal,ESPN
 2008-0238,Vitória de Guimarães,Roberto,70,,normal,ESPN
-2008-0238,Académica,Carlos Miguel Mondim Saleiro,74,,normal,ESPN
+2008-0238,Académica,Carlos Saleiro,74,,normal,ESPN
 2008-0239,Porto,Ernesto Farías,42,,normal,ESPN
 2008-0239,Braga,Edimar,56,,normal,ESPN
-2008-0240,Sporting,Derlei Derlei,4,,normal,ESPN
-2008-0240,Sporting,Derlei Derlei,8,,normal,ESPN
+2008-0240,Sporting,Derlei,4,,normal,ESPN
+2008-0240,Sporting,Derlei,8,,normal,ESPN
 2008-0240,Nacional da Madeira,Nenê,12,,normal,ESPN
 2008-0240,Sporting,Leandro Romagnoli,90,1,penalti,ESPN
 2009-0002,Braga,Albert Ze Meyong,87,,normal,ESPN
 2009-0003,Nacional da Madeira,João Aurélio,27,,normal,ESPN
 2009-0003,Sporting,João Aurélio,75,,contra,ESPN
 2009-0004,Marítimo,Alonso,25,,penalti,ESPN
-2009-0004,Benfica,Weldon Santos de Andrade,86,,normal,ESPN
+2009-0004,Benfica,Weldon,86,,normal,ESPN
 2009-0006,Paços de Ferreira,Jorge Fucile,12,,contra,ESPN
 2009-0006,Porto,Radamel Falcao,78,,normal,ESPN
 2009-0007,Rio Ave,Wíres José de Souza,37,,penalti,ESPN
@@ -6976,8 +6976,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0019,Sporting,Yannick Djaló,84,,normal,ESPN
 2009-0020,Braga,Mourtala Diakite,28,,contra,ESPN
 2009-0020,Belenenses,Yontcha,51,,normal,ESPN
-2009-0020,Braga,Hugo Miguel Ferreira Viana,60,,falta,ESPN
-2009-0020,Braga,Hugo Miguel Ferreira Viana,90,3,normal,ESPN
+2009-0020,Braga,Hugo Viana,60,,falta,ESPN
+2009-0020,Braga,Hugo Viana,90,3,normal,ESPN
 2009-0023,Benfica,Javi García,16,,normal,ESPN
 2009-0023,Benfica,Luisão,21,,normal,ESPN
 2009-0023,Benfica,Óscar Cardozo,29,,penalti,ESPN
@@ -7011,10 +7011,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0030,Olhanense,Toy,36,,normal,ESPN
 2009-0031,Sporting,Liédson,81,,normal,ESPN
 2009-0032,União de Leiria,Carlão,16,,normal,ESPN
-2009-0032,União de Leiria,Jorge Manuel Rebelo Fernandes Silas,58,,normal,ESPN
+2009-0032,União de Leiria,Silas,58,,normal,ESPN
 2009-0032,União de Leiria,Saidou Panandétiguiri,63,,penalti,ESPN
 2009-0032,União de Leiria,Rainford Kalaba,90,,normal,ESPN
-2009-0033,Leixões,Nuno Filipe Rodrigues Laranjeiro,19,,penalti,ESPN
+2009-0033,Leixões,Laranjeiro,19,,penalti,ESPN
 2009-0033,Vitória de Guimarães,Nuno Assis,31,,normal,ESPN
 2009-0033,Leixões,Christian Pouga,49,,normal,ESPN
 2009-0033,Leixões,Zé Manel,90,,normal,ESPN
@@ -7057,7 +7057,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0048,Marítimo,Bruno Fernandes,82,,normal,ESPN
 2009-0048,Académica,Modou Sougou,84,,normal,ESPN
 2009-0049,Braga,Ricardo Rocha,60,,normal,ESPN
-2009-0049,Braga,Hugo Miguel Ferreira Viana,90,,normal,ESPN
+2009-0049,Braga,Hugo Viana,90,,normal,ESPN
 2009-0050,Rio Ave,Wíres José de Souza,37,,penalti,ESPN
 2009-0050,Naval 1º de Maio,Diego Angelo de Oliveira,41,,penalti,ESPN
 2009-0050,Naval 1º de Maio,Mehdi Kerrouche,56,,normal,ESPN
@@ -7103,7 +7103,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0064,Vitória de Guimarães,Rui Miguel,90,3,normal,ESPN
 2009-0065,Belenenses,Lima,46,,normal,ESPN
 2009-0065,Porto,Ernesto Farías,64,,normal,ESPN
-2009-0066,Braga,Hugo Miguel Ferreira Viana,7,,normal,ESPN
+2009-0066,Braga,Hugo Viana,7,,normal,ESPN
 2009-0066,Braga,Ricardo Rocha,78,,normal,ESPN
 2009-0067,Naval 1º de Maio,Mehdi Kerrouche,53,,normal,ESPN
 2009-0068,Vitória de Setúbal,Ladji Keita,11,,penalti,ESPN
@@ -7190,7 +7190,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0103,Porto,Silvestre Varela,25,,normal,ESPN
 2009-0104,Vitória de Guimarães,Roberto,62,,normal,ESPN
 2009-0105,Braga,Albert Ze Meyong,45,,normal,ESPN
-2009-0106,Sporting,Carlos Miguel Mondim Saleiro,35,,normal,ESPN
+2009-0106,Sporting,Carlos Saleiro,35,,normal,ESPN
 2009-0107,Vitória de Guimarães,Andrézinho,52,,normal,ESPN
 2009-0108,Benfica,Javier Saviola,23,,normal,ESPN
 2009-0109,Nacional da Madeira,Mateus Galiano,3,,normal,ESPN
@@ -7259,7 +7259,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0131,Porto,Radamel Falcao,62,,normal,ESPN
 2009-0131,Porto,Silvestre Varela,87,,normal,ESPN
 2009-0132,Naval 1º de Maio,Nicolas Godemèche,17,,normal,ESPN
-2009-0133,União de Leiria,Jorge Manuel Rebelo Fernandes Silas,61,,normal,ESPN
+2009-0133,União de Leiria,Silas,61,,normal,ESPN
 2009-0133,União de Leiria,Vitor Moreno,90,,normal,ESPN
 2009-0134,Académica,Markus Berger,47,,normal,ESPN
 2009-0134,Paços de Ferreira,Ricardo,85,,normal,ESPN
@@ -7381,7 +7381,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0182,Belenenses,Barge,79,,normal,ESPN
 2009-0183,Sporting,Leandro Grimi,8,,normal,ESPN
 2009-0183,Sporting,Liédson,9,,normal,ESPN
-2009-0183,Sporting,Carlos Miguel Mondim Saleiro,21,,normal,ESPN
+2009-0183,Sporting,Carlos Saleiro,21,,normal,ESPN
 2009-0183,Vitória de Guimarães,Valdomiro Duarte de Macedo,67,,normal,ESPN
 2009-0184,Paços de Ferreira,Bruno,52,,normal,ESPN
 2009-0185,Marítimo,Tchô,17,,normal,ESPN
@@ -7429,8 +7429,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0199,Porto,Hulk,78,,normal,ESPN
 2009-0200,Naval 1º de Maio,Fábio Júnior dos Santos,1,,normal,ESPN
 2009-0200,Naval 1º de Maio,Bolívia,10,,normal,ESPN
-2009-0200,Benfica,Weldon Santos de Andrade,14,,normal,ESPN
-2009-0200,Benfica,Weldon Santos de Andrade,18,,normal,ESPN
+2009-0200,Benfica,Weldon,14,,normal,ESPN
+2009-0200,Benfica,Weldon,18,,normal,ESPN
 2009-0200,Benfica,Ángel Di María,36,,normal,ESPN
 2009-0200,Benfica,Óscar Cardozo,55,,normal,ESPN
 2009-0202,Porto,Ernesto Farías,66,,normal,ESPN
@@ -7462,9 +7462,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0211,Naval 1º de Maio,Joäo Real,38,,normal,ESPN
 2009-0211,Paços de Ferreira,Joäo Real,67,,contra,ESPN
 2009-0211,Naval 1º de Maio,Kelly Berville,70,,contra,ESPN
-2009-0212,Benfica,Weldon Santos de Andrade,2,,normal,ESPN
+2009-0212,Benfica,Weldon,2,,normal,ESPN
 2009-0212,Académica,Diogo Soares Gomes,28,,normal,ESPN
-2009-0212,Benfica,Weldon Santos de Andrade,41,,normal,ESPN
+2009-0212,Benfica,Weldon,41,,normal,ESPN
 2009-0212,Benfica,Rúben Amorim,80,,normal,ESPN
 2009-0212,Académica,Willian Tiero,88,,normal,ESPN
 2009-0214,Nacional da Madeira,Pedro Oldoni,20,,normal,ESPN
@@ -7608,7 +7608,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0030,Rio Ave,Yazalde,61,,normal,ESPN
 2010-0030,Portimonense,Daniel Candeias,65,,normal,ESPN
 2010-0031,União de Leiria,Marcos Paulo,50,,normal,ESPN
-2010-0031,Nacional da Madeira,Junio Cesar Arcanjo Juninho,55,,normal,ESPN
+2010-0031,Nacional da Madeira,Juninho,55,,normal,ESPN
 2010-0031,União de Leiria,Serge N'gal,57,,normal,ESPN
 2010-0033,Olhanense,Paulo Moreira Gonçalves,17,,normal,ESPN
 2010-0033,Olhanense,Djalmir,58,,penalti,ESPN
@@ -8176,7 +8176,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0021,Benfica,Óscar Cardozo,25,,normal,ESPN
 2011-0021,Benfica,Bruno César,90,5,normal,ESPN
 2011-0022,Braga,Hélder Barbosa,82,,normal,ESPN
-2011-0023,Vitória de Guimarães,Mahamadou N´Diaye,3,,normal,ESPN
+2011-0023,Vitória de Guimarães,Mahamadou N'Diaye,3,,normal,ESPN
 2011-0023,Vitória de Guimarães,Marcelo Toscano,33,,normal,ESPN
 2011-0023,Nacional da Madeira,Bruno Teles,56,,contra,ESPN
 2011-0023,Vitória de Guimarães,Edgar Bruno da Silva,58,,normal,ESPN
@@ -8223,7 +8223,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0035,Benfica,Pablo Aimar,82,,normal,ESPN
 2011-0035,Benfica,Nolito,90,1,normal,ESPN
 2011-0037,Marítimo,Babá,20,,normal,ESPN
-2011-0037,Marítimo,Serra de Oliveira Olberdam,22,,normal,ESPN
+2011-0037,Marítimo,Olberdam,22,,normal,ESPN
 2011-0037,Marítimo,Babá,69,,normal,ESPN
 2011-0037,União de Leiria,Manuel Jose da Luz Correia,78,,normal,ESPN
 2011-0038,Vitória de Setúbal,Ricardo Silva,68,,normal,ESPN
@@ -8268,7 +8268,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0051,Porto,James Rodríguez,33,,normal,ESPN
 2011-0051,Porto,Fredy Guarín,58,,normal,ESPN
 2011-0052,CD Feirense,Siaka Bamba,9,,normal,ESPN
-2011-0052,Marítimo,Serra de Oliveira Olberdam,11,,normal,ESPN
+2011-0052,Marítimo,Olberdam,11,,normal,ESPN
 2011-0052,CD Feirense,Siaka Bamba,48,,normal,ESPN
 2011-0052,Marítimo,Danilo Días,67,,normal,ESPN
 2011-0053,Nacional da Madeira,Elizeu Araújo de Melo Batista,14,,normal,ESPN
@@ -8361,7 +8361,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0089,Paços de Ferreira,Lorenzo Melgarejo,43,,normal,ESPN
 2011-0089,Paços de Ferreira,Javier Cohene,59,,normal,ESPN
 2011-0089,Braga,Lima,71,,normal,ESPN
-2011-0089,Braga,Hugo Miguel Ferreira Viana,86,,normal,ESPN
+2011-0089,Braga,Hugo Viana,86,,normal,ESPN
 2011-0089,Braga,Ricardo Rocha,90,1,normal,ESPN
 2011-0090,Beira-Mar,Zhang Chengdong,33,,normal,ESPN
 2011-0090,Porto,James Rodríguez,40,,normal,ESPN
@@ -8602,7 +8602,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0179,Braga,Hélder Barbosa,6,,normal,ESPN
 2011-0179,Braga,Lima,55,,normal,ESPN
 2011-0179,Braga,Mossoró,58,,normal,ESPN
-2011-0179,Braga,Hugo Miguel Ferreira Viana,72,,normal,ESPN
+2011-0179,Braga,Hugo Viana,72,,normal,ESPN
 2011-0179,CD Feirense,Bedi Buval,75,,normal,ESPN
 2011-0180,União de Leiria,Bruno Moraes,59,,normal,ESPN
 2011-0181,Paços de Ferreira,Arturo Álvarez,5,,normal,ESPN
@@ -8857,7 +8857,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0033,Benfica,Lima,18,,normal,ESPN
 2012-0033,Benfica,Lima,71,,normal,ESPN
 2012-0034,Braga,Éder,55,,normal,ESPN
-2012-0034,Braga,Hugo Miguel Ferreira Viana,86,,normal,ESPN
+2012-0034,Braga,Hugo Viana,86,,normal,ESPN
 2012-0035,Porto,Miguel Lopes,33,,normal,ESPN
 2012-0035,Rio Ave,Tarantini,79,,normal,ESPN
 2012-0035,Rio Ave,Tarantini,86,,normal,ESPN
@@ -8933,7 +8933,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0059,Braga,Zé Luís,17,,normal,ESPN
 2012-0059,Gil Vicente,Kalidou Coulibaly Yero,55,,normal,ESPN
 2012-0059,Braga,Alan,64,,penalti,ESPN
-2012-0059,Braga,Hugo Miguel Ferreira Viana,88,,normal,ESPN
+2012-0059,Braga,Hugo Viana,88,,normal,ESPN
 2012-0060,Estoril,Bruno Nascimento,84,,normal,ESPN
 2012-0060,Estoril,Licá,90,4,normal,ESPN
 2012-0061,Rio Ave,Joao Pataco Tomás,58,,normal,ESPN
@@ -9025,7 +9025,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0092,Gil Vicente,Luis Carlos,66,,normal,ESPN
 2012-0092,Olhanense,Nuno Piloto,67,,normal,ESPN
 2012-0092,Olhanense,Evandro Brandão,79,,normal,ESPN
-2012-0093,Braga,Hugo Miguel Ferreira Viana,4,,normal,ESPN
+2012-0093,Braga,Hugo Viana,4,,normal,ESPN
 2012-0093,Braga,Mossoró,58,,normal,ESPN
 2012-0093,Braga,Éder,61,,normal,ESPN
 2012-0094,Moreirense,Nabil Ghilas,27,,normal,ESPN
@@ -9231,7 +9231,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0169,Porto,Jackson Martínez,14,,penalti,ESPN
 2012-0170,Académica,Wilson Eduardo,26,,penalti,ESPN
 2012-0170,Sporting,Ricky van Wolfswinkel,78,,normal,ESPN
-2012-0171,Braga,Hugo Miguel Ferreira Viana,41,,normal,ESPN
+2012-0171,Braga,Hugo Viana,41,,normal,ESPN
 2012-0171,Braga,Alan,90,1,normal,ESPN
 2012-0172,Benfica,Maxi Pereira,12,,normal,ESPN
 2012-0172,Benfica,Eduardo Salvio,22,,normal,ESPN
@@ -9249,9 +9249,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0176,Vitória de Setúbal,Ariza Makukula,81,,normal,ESPN
 2012-0176,Vitória de Setúbal,Pedro Santos,84,,normal,ESPN
 2012-0176,Vitória de Guimarães,Amido Balde,90,4,normal,ESPN
-2012-0177,Braga,Hugo Miguel Ferreira Viana,45,3,normal,ESPN
+2012-0177,Braga,Hugo Viana,45,3,normal,ESPN
 2012-0177,Gil Vicente,Hugo Vieira,61,,normal,ESPN
-2012-0177,Braga,Hugo Miguel Ferreira Viana,81,,normal,ESPN
+2012-0177,Braga,Hugo Viana,81,,normal,ESPN
 2012-0177,Braga,Zé Luís,83,,normal,ESPN
 2012-0178,Paços de Ferreira,Manuel José,5,,normal,ESPN
 2012-0178,Olhanense,Nuno Santos,39,,contra,ESPN
@@ -9394,7 +9394,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0224,Benfica,Maxi Pereira,68,,normal,ESPN
 2012-0225,Paços de Ferreira,Manuel José,55,,normal,ESPN
 2012-0225,Académica,Edinho,72,,penalti,ESPN
-2012-0226,Braga,Hugo Miguel Ferreira Viana,35,,normal,ESPN
+2012-0226,Braga,Hugo Viana,35,,normal,ESPN
 2012-0226,Nacional da Madeira,Ladji Keita,76,,normal,ESPN
 2012-0226,Nacional da Madeira,Aderlan Santos,79,,contra,ESPN
 2012-0226,Nacional da Madeira,Mateus Galiano,80,,normal,ESPN
@@ -9575,7 +9575,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0053,Estoril,Javier Balboa,73,,normal,ESPN
 2013-0054,Gil Vicente,Pécks,71,,normal,ESPN
 2013-0054,Gil Vicente,João Vilela,81,,normal,ESPN
-2013-0054,Paços de Ferreira,Tiago Carlos Morais Valente,90,3,normal,ESPN
+2013-0054,Paços de Ferreira,Tiago Valente,90,3,normal,ESPN
 2013-0055,Nacional da Madeira,Mário Rondón,6,,normal,ESPN
 2013-0055,Nacional da Madeira,Djaniny,40,,normal,ESPN
 2013-0055,Nacional da Madeira,Daniel João Santos Candeias,87,,normal,ESPN
@@ -9686,7 +9686,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0103,Estoril,Evandro Goebel,27,,normal,ESPN
 2013-0103,Estoril,Diogo Amado,86,,normal,ESPN
 2013-0104,Nacional da Madeira,Daniel João Santos Candeias,20,,penalti,ESPN
-2013-0104,Paços de Ferreira,Tiago Carlos Morais Valente,51,,normal,ESPN
+2013-0104,Paços de Ferreira,Tiago Valente,51,,normal,ESPN
 2013-0104,Nacional da Madeira,Diego Barcelos,61,,normal,ESPN
 2013-0105,Marítimo,Danilo Pereira,35,,normal,ESPN
 2013-0105,Marítimo,Derley,38,,normal,ESPN
@@ -9911,7 +9911,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0201,Estoril,Bruno Lopes,69,,normal,ESPN
 2013-0201,Estoril,Gerso,90,3,normal,ESPN
 2013-0202,Braga,Raul Rusescu,84,,penalti,ESPN
-2013-0202,Braga,Piqueti ,90,,normal,ESPN
+2013-0202,Braga,Piqueti,90,,normal,ESPN
 2013-0203,Sporting,William Carvalho,14,,normal,ESPN
 2013-0203,Sporting,Marcos Rojo,33,,normal,ESPN
 2013-0203,Paços de Ferreira,Bebé,54,,normal,ESPN
@@ -10358,7 +10358,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0146,Vitória de Guimarães,André André,35,,penalti,ESPN
 2014-0146,Vitória de Guimarães,Tómané,40,,normal,ESPN
 2014-0146,Vitória de Guimarães,Hernâni,81,,normal,ESPN
-2014-0147,Belenenses,Pelé ,27,,normal,ESPN
+2014-0147,Belenenses,Pelé,27,,normal,ESPN
 2014-0147,Belenenses,Deyverson,38,,normal,ESPN
 2014-0148,Boavista,Idrissa Mandiang,3,,normal,ESPN
 2014-0148,Estoril,Kléber,43,,normal,ESPN
@@ -10486,7 +10486,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0195,Estoril,Léo Bonatini,84,,normal,ESPN
 2014-0196,Belenenses,Abel Camará,26,,normal,ESPN
 2014-0196,Marítimo,Edgar Costa,30,,normal,ESPN
-2014-0196,Belenenses,Pelé ,90,,penalti,ESPN
+2014-0196,Belenenses,Pelé,90,,penalti,ESPN
 2014-0197,Sporting,Junya Tanaka,52,,normal,ESPN
 2014-0197,Sporting,Nani,68,,normal,ESPN
 2014-0198,Porto,Jackson Martínez,79,,normal,ESPN
@@ -10515,7 +10515,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0206,Porto,Cristian Tello,82,,normal,ESPN
 2014-0207,Paços de Ferreira,Bruno Moreira,32,,normal,ESPN
 2014-0208,Porto,Cristian Tello,73,,normal,ESPN
-2014-0209,Belenenses,Pelé ,6,,penalti,ESPN
+2014-0209,Belenenses,Pelé,6,,penalti,ESPN
 2014-0209,Vitória de Setúbal,João Schmidt,30,,normal,ESPN
 2014-0210,Arouca,Iuri Medeiros,7,,normal,ESPN
 2014-0210,Benfica,Jonas,51,,normal,ESPN
@@ -10542,7 +10542,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0217,Paços de Ferreira,Manuel José,45,1,penalti,ESPN
 2014-0218,Estoril,Javier Balboa,15,,penalti,ESPN
 2014-0218,Belenenses,Ricardo Dias,35,,normal,ESPN
-2014-0218,Belenenses,Pelé ,51,,penalti,ESPN
+2014-0218,Belenenses,Pelé,51,,penalti,ESPN
 2014-0218,Estoril,Tozé,81,,normal,ESPN
 2014-0219,Benfica,Jonas,21,,normal,ESPN
 2014-0219,Benfica,Eliseu,76,,normal,ESPN
@@ -10600,7 +10600,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0243,Porto,Ricardo Quaresma,52,,penalti,ESPN
 2014-0243,Porto,Danilo,70,,normal,ESPN
 2014-0243,Porto,Ricardo Quaresma,76,,normal,ESPN
-2014-0244,Belenenses,Pelé ,53,,penalti,ESPN
+2014-0244,Belenenses,Pelé,53,,penalti,ESPN
 2014-0245,Benfica,Jardel,8,,normal,ESPN
 2014-0245,Benfica,Jonas,11,,normal,ESPN
 2014-0245,Benfica,Lima,19,,penalti,ESPN
@@ -10643,7 +10643,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0260,Estoril,Sebá,58,,normal,ESPN
 2014-0261,Marítimo,Bruno Gallo,33,,penalti,ESPN
 2014-0261,Nacional da Madeira,Tiquinho Soares,81,,normal,ESPN
-2014-0262,Belenenses,Pelé ,15,,normal,ESPN
+2014-0262,Belenenses,Pelé,15,,normal,ESPN
 2014-0262,Braga,Pedro Tiba,86,,normal,ESPN
 2014-0263,Académica,Rui Pedro,27,,penalti,ESPN
 2014-0263,Gil Vicente,Rúben Ribeiro,38,,penalti,ESPN
@@ -10797,7 +10797,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0011,Marítimo,Edgar Costa,5,,normal,ESPN
 2015-0011,Porto,Héctor Herrera,34,,normal,ESPN
 2015-0012,Sporting,André Carrillo,41,,normal,ESPN
-2015-0012,Paços de Ferreira,Pelé ,80,,penalti,ESPN
+2015-0012,Paços de Ferreira,Pelé,80,,penalti,ESPN
 2015-0013,Arouca,Roberto,3,,normal,ESPN
 2015-0014,Boavista,Luisinho,47,,normal,ESPN
 2015-0015,Estoril,Gerso,67,,normal,ESPN
@@ -10901,7 +10901,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0056,Académica,Rui Pedro,64,,penalti,ESPN
 2015-0057,Paços de Ferreira,Bruno Moreira,18,,normal,ESPN
 2015-0057,Nacional da Madeira,Bruno Moreira,26,,contra,ESPN
-2015-0057,Paços de Ferreira,Pelé ,55,,penalti,ESPN
+2015-0057,Paços de Ferreira,Pelé,55,,penalti,ESPN
 2015-0057,Paços de Ferreira,Bruno Moreira,60,,normal,ESPN
 2015-0058,Rio Ave,Renan Bressan,90,4,normal,ESPN
 2015-0059,Moreirense,Rafael Martins,34,,normal,ESPN
@@ -11075,7 +11075,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0124,União da Madeira,Danilo Días,69,,normal,ESPN
 2015-0125,Belenenses,Filipe Ferreira,3,,normal,ESPN
 2015-0126,Braga,Nikola Stojiljkovic,22,,normal,ESPN
-2015-0126,Paços de Ferreira,Pelé ,52,,penalti,ESPN
+2015-0126,Paços de Ferreira,Pelé,52,,penalti,ESPN
 2015-0127,Académica,Ricardo Nascimento,8,,normal,ESPN
 2015-0127,União da Madeira,Paulo Monteiro,21,,penalti,ESPN
 2015-0127,Académica,Fernando Alexandre,67,,normal,ESPN
@@ -11520,7 +11520,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0281,Braga,Rafa Silva,60,,normal,ESPN
 2015-0281,Vitória de Setúbal,João Costa,80,,normal,ESPN
 2015-0282,Paços de Ferreira,Barnes Osei,21,,normal,ESPN
-2015-0282,Paços de Ferreira,Pelé ,51,,normal,ESPN
+2015-0282,Paços de Ferreira,Pelé,51,,normal,ESPN
 2015-0283,Sporting,Islam Slimani,23,,normal,ESPN
 2015-0283,Porto,Héctor Herrera,35,,penalti,ESPN
 2015-0283,Sporting,Islam Slimani,44,,normal,ESPN
@@ -12614,7 +12614,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0110,Sporting,Bas Dost,13,,penalti,ESPN
 2017-0112,Moreirense,Tozé,26,,penalti,ESPN
 2017-0112,Marítimo,Dráusio,30,,normal,ESPN
-2017-0113,Rio Ave,Pelé ,9,,penalti,ESPN
+2017-0113,Rio Ave,Pelé,9,,penalti,ESPN
 2017-0113,Rio Ave,Hélder Guedes,47,,normal,ESPN
 2017-0113,Tondela,Tómané,53,,normal,ESPN
 2017-0113,Rio Ave,Rúben Ribeiro,81,,normal,ESPN
@@ -12782,7 +12782,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0173,Portimonense,Fabrício,3,,normal,ESPN
 2017-0173,Portimonense,Fabrício,15,,normal,ESPN
 2017-0173,Portimonense,Shoya Nakajima,29,,normal,ESPN
-2017-0173,Rio Ave,Pelé ,51,,penalti,ESPN
+2017-0173,Rio Ave,Pelé,51,,penalti,ESPN
 2017-0173,Portimonense,Fabrício,90,1,penalti,ESPN
 2017-0174,Braga,Raul,8,,normal,ESPN
 2017-0174,Braga,Ricardo Esgaio,47,,normal,ESPN
@@ -12816,7 +12816,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0184,Tondela,Miguel Cardoso,19,,normal,ESPN
 2017-0184,Moreirense,Tozé,73,,normal,ESPN
 2017-0185,Vitória de Guimarães,João Afonso,5,,normal,ESPN
-2017-0185,Paços de Ferreira,Pedrão ,22,,contra,ESPN
+2017-0185,Paços de Ferreira,Pedrão,22,,contra,ESPN
 2017-0185,Vitória de Guimarães,Raphinha,31,,normal,ESPN
 2017-0185,Vitória de Guimarães,Paolo Hurtado,50,,penalti,ESPN
 2017-0185,Paços de Ferreira,Luiz Phellype,75,,normal,ESPN
@@ -12839,7 +12839,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0191,Portimonense,Felipe Macedo,65,,normal,ESPN
 2017-0191,Benfica,Franco Cervi,77,,falta,ESPN
 2017-0191,Benfica,Andrija Zivkovic,90,5,normal,ESPN
-2017-0192,Rio Ave,Pelé ,28,,penalti,ESPN
+2017-0192,Rio Ave,Pelé,28,,penalti,ESPN
 2017-0192,Rio Ave,João Novais,39,,falta,ESPN
 2017-0192,Rio Ave,Diego Lopes,74,,normal,ESPN
 2017-0193,Desportivo das Aves,Mama Baldé,2,,normal,ESPN
@@ -12891,7 +12891,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0209,Belenenses,Vincent Sasso,54,,normal,ESPN
 2017-0210,Marítimo,Ricardo Valente,13,,normal,ESPN
 2017-0210,Vitória de Guimarães,Paolo Hurtado,15,,normal,ESPN
-2017-0210,Marítimo,Pablo ,22,,normal,ESPN
+2017-0210,Marítimo,Pablo,22,,normal,ESPN
 2017-0210,Marítimo,Joel,26,,normal,ESPN
 2017-0210,Vitória de Guimarães,Paolo Hurtado,70,,penalti,ESPN
 2017-0211,Paços de Ferreira,Luiz Phellype,9,,normal,ESPN
@@ -12945,7 +12945,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0228,Boavista,David Simão,85,,penalti,ESPN
 2017-0229,CD Feirense,Luis Machado,8,,normal,ESPN
 2017-0229,Rio Ave,Hélder Guedes,57,,normal,ESPN
-2017-0229,Rio Ave,Pelé ,86,,penalti,ESPN
+2017-0229,Rio Ave,Pelé,86,,penalti,ESPN
 2017-0231,Marítimo,Joel,8,,normal,ESPN
 2017-0231,Marítimo,Ricardo Valente,31,,normal,ESPN
 2017-0231,Marítimo,Ricardo Valente,45,,normal,ESPN
@@ -12995,7 +12995,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0246,Marítimo,Ricardo Valente,60,,normal,ESPN
 2017-0246,CD Feirense,Babanco,66,,falta,ESPN
 2017-0246,Marítimo,Jean Cleber,81,,normal,ESPN
-2017-0247,Rio Ave,Pelé ,12,,penalti,ESPN
+2017-0247,Rio Ave,Pelé,12,,penalti,ESPN
 2017-0247,Rio Ave,Francisco Geraldes,39,,normal,ESPN
 2017-0248,Benfica,Jonas,45,1,penalti,ESPN
 2017-0248,Benfica,Jonas,78,,normal,ESPN
@@ -13102,8 +13102,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0284,Braga,Paulinho,71,,normal,ESPN
 2017-0285,Boavista,Renato Santos,83,,normal,ESPN
 2017-0286,Porto,Moussa Marega,89,,normal,ESPN
-2017-0287,Rio Ave,Pelé ,66,,penalti,ESPN
-2017-0287,Rio Ave,Pelé ,80,,penalti,ESPN
+2017-0287,Rio Ave,Pelé,66,,penalti,ESPN
+2017-0287,Rio Ave,Pelé,80,,penalti,ESPN
 2017-0287,Chaves,Matheus Pereira,90,4,normal,ESPN
 2017-0288,Desportivo das Aves,Nildo Petrolina,81,,normal,ESPN
 2017-0289,Boavista,Yusupha Njie,45,,normal,ESPN
@@ -13200,7 +13200,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0016,Rio Ave,Gelson Dala,40,,normal,ESPN
 2018-0016,Marítimo,Joel,73,,penalti,ESPN
 2018-0016,Rio Ave,Damien Furtado,87,,normal,ESPN
-2018-0017,Braga,Pablo ,24,,normal,ESPN
+2018-0017,Braga,Pablo,24,,normal,ESPN
 2018-0017,Braga,Wilson Eduardo,29,,normal,ESPN
 2018-0017,Braga,Dyego Sousa,40,,normal,ESPN
 2018-0017,Santa Clara,Thiago Santana,46,,normal,ESPN
@@ -13234,7 +13234,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0026,Vitória de Setúbal,Éber,88,,falta,ESPN
 2018-0027,Belenenses SAD,Alhassane Keita,76,,normal,ESPN
 2018-0027,Moreirense,João Aurélio,90,5,normal,ESPN
-2018-0028,Braga,Pablo ,43,,normal,ESPN
+2018-0028,Braga,Pablo,43,,normal,ESPN
 2018-0029,Vitória de Guimarães,Alhassan Wakaso,18,,normal,ESPN
 2018-0031,Santa Clara,Thiago Santana,19,,normal,ESPN
 2018-0031,Boavista,Federico Falcone,45,2,normal,ESPN
@@ -13427,7 +13427,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0107,Rio Ave,Carlos Vinícius,22,,penalti,ESPN
 2018-0107,Vitória de Guimarães,André André,43,,penalti,ESPN
 2018-0107,Rio Ave,Gabrielzinho,53,,normal,ESPN
-2018-0107,Vitória de Guimarães,Pedrão ,87,,normal,ESPN
+2018-0107,Vitória de Guimarães,Pedrão,87,,normal,ESPN
 2018-0108,CD Feirense,Tiago Silva,70,,penalti,ESPN
 2018-0108,Marítimo,Ricardo Valente,90,5,normal,ESPN
 2018-0109,Braga,Dyego Sousa,27,,normal,ESPN
@@ -13731,7 +13731,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0229,Vitória de Guimarães,Mattheus,7,,normal,ESPN
 2018-0229,Boavista,Federico Falcone,53,,normal,ESPN
 2018-0229,Vitória de Guimarães,Davidson,57,,normal,ESPN
-2018-0229,Vitória de Guimarães,Pedrão ,70,,normal,ESPN
+2018-0229,Vitória de Guimarães,Pedrão,70,,normal,ESPN
 2018-0230,Braga,Murilo,35,,normal,ESPN
 2018-0231,Chaves,Nikola Maras,10,,normal,ESPN
 2018-0232,Benfica,João Félix,37,,normal,ESPN
@@ -13944,7 +13944,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0297,Vitória de Guimarães,Rochinha,86,,normal,ESPN
 2018-0297,Vitória de Guimarães,Dodô,90,1,normal,ESPN
 2018-0298,Belenenses SAD,Kikas,15,,normal,ESPN
-2018-0298,Belenenses SAD,Cleylton ,47,,normal,ESPN
+2018-0298,Belenenses SAD,Cleylton,47,,normal,ESPN
 2018-0298,Belenenses SAD,André Santos,79,,normal,ESPN
 2018-0299,Braga,Bruno Xadas,12,,normal,ESPN
 2018-0299,Braga,Dyego Sousa,56,,penalti,ESPN
@@ -15005,7 +15005,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0110,Porto,Joao Victor,89,,normal,ESPN
 2020-0111,Sporting,Nuno Santos,43,,normal,ESPN
 2020-0111,Sporting,Jovane Cabral,90,,normal,ESPN
-2020-0112,Rio Ave,Pelé ,51,,penalti,ESPN
+2020-0112,Rio Ave,Pelé,51,,penalti,ESPN
 2020-0112,Rio Ave,Ryotaro Meshino,54,,normal,ESPN
 2020-0112,Rio Ave,Carlos Mané,78,,normal,ESPN
 2020-0113,Boavista,Nuno Santos,20,,normal,ESPN
@@ -15198,7 +15198,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0194,Portimonense,Beto,54,,normal,ESPN
 2020-0195,Moreirense,Filipe Soares,23,,normal,ESPN
 2020-0195,Moreirense,Filipe Soares,89,,normal,ESPN
-2020-0196,Rio Ave,Pelé ,27,,penalti,ESPN
+2020-0196,Rio Ave,Pelé,27,,penalti,ESPN
 2020-0196,Rio Ave,Rafael Camacho,70,,normal,ESPN
 2020-0197,Benfica,Haris Seferovic,55,,normal,ESPN
 2020-0197,Benfica,Haris Seferovic,58,,normal,ESPN
@@ -15988,7 +15988,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0187,Sporting,Matheus Reis,63,,normal,ESPN
 2021-0188,Moreirense,Yan,18,,normal,ESPN
 2021-0188,Belenenses SAD,Abel Camará,25,,normal,ESPN
-2021-0188,Moreirense,Pablo ,43,,normal,ESPN
+2021-0188,Moreirense,Pablo,43,,normal,ESPN
 2021-0188,Moreirense,André Luis,67,,normal,ESPN
 2021-0188,Moreirense,Derik Lacerda,88,,normal,ESPN
 2021-0189,Benfica,Everton,23,,normal,ESPN

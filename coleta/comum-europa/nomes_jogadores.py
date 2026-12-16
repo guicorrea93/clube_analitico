@@ -87,7 +87,50 @@ NOMES_JOGADORES = {
     # RC4-015: grafias erradas de uma fonte (a regra de acentos abaixo escolheria a errada)
     'Frëdëric Da Rocha': 'Frédéric Da Rocha', 'Gõrts': 'Görts', 'WIndhausen': 'Windhausen',
     'Marco Van Hoogdalem': 'Marco van Hoogdalem',
+    # RC5-045 (por-1): nome de documento da ESPN -> o nome de jogo que o mesmo clube já tem no pacote (ogol, RSSSF); os 4
+    # sem par no clube (Dady, Weldon, Mossoró, Marcelão) pela revisão e pela Wikipédia pt
+    'Da Silva Muniz Liedson': 'Liédson', 'Salazar Alves Jose Pedro': 'José Pedro', 'Hugo Miguel Ferreira Viana': 'Hugo Viana',
+    'Yanick dos Santos Abreu Djalo': 'Yannick Djaló', 'Wenderson Arruda Said Wender': 'Wender', 'Nobre de Jesus Edson': 'Edson',
+    'Claudio Zelito da Fonseca Aguiar Lito': 'Lito', 'Jorge Manuel Rebelo Fernandes Silas': 'Silas',
+    'Ivanildo Da Silva Marcinho': 'Marcinho', 'Rodrigues Dos Santos Saulo': 'Saúlo', 'da Silva Alves Elias': 'Elias',
+    'Joao Paulo Silva Freitas Fajardo': 'Fajardo', 'Pedro Manuel Torres Mantorras': 'Mantorras', 'Pedro Mantorras': 'Mantorras',
+    'Elias de Oliveira Rosa Kanu': 'Kanu', 'Alexandre Vilela Bruno Gama': 'Bruno Gama',
+    'Fernandes da Silva Jose Manuel': 'Zé Manuel', 'Serra de Oliveira Olberdam': 'Olberdam',
+    'Stukas Guedes Luiz Carlos': 'Luiz Carlos', 'Moreira Nunes Renato Queiros': 'Renato Queirós',
+    'Sousa Barros Bruno Amaro': 'Bruno Amaro', 'Vieira Jardim Ze Vitor': 'Zé Vitor', 'Bruno Conceicao Carvalho Santos Cris': 'Cris',
+    'Miguel Magalhaes de Sousa Flavio Meireles': 'Flávio Meireles', 'Paulo Silva Cesar Peixoto': 'César Peixoto',
+    'Alves Washington Regufe Geraldo': 'Geraldo', 'Jorge Leal Rodrigues Helder Barbosa': 'Hélder Barbosa',
+    'Junior Afonso Santos Paulao': 'Paulão', 'Carlos Miguel Mondim Saleiro': 'Carlos Saleiro',
+    'Soares Gomes Paulo Jorge': 'Paulo Jorge', 'Eduardo Fernando Pereira Dady': 'Dady', 'Santos de Andrade Weldon': 'Weldon',
+    'Weldon Santos de Andrade': 'Weldon', 'Marcio Jose da Costa Mossoro': 'Mossoró', 'Anderson Da Silva Marcelao': 'Marcelão',
+    'Dorvalino Alves Maciel Lino': 'Lino', 'Junio Cesar Arcanjo Juninho': 'Juninho', 'Luis Pereira de Sousa Jorginho': 'Jorginho',
+    'da Silva Santos Ze Carlos': 'Zé Carlos', 'Alberto Medeiros Ricardo Chaves': 'Ricardo Chaves',
+    'Vanderson Valter Almeida Vandinho': 'Vandinho', 'Lopes Almeida Nuno Assis': 'Nuno Assis',
+    'Manuel Borges Vitor Moreno': 'Vitor Moreno', 'Ferreira De Matos Alonso': 'Alonso',
+    'Fernando Moreira Ferreira Abel': 'Abel Ferreira', 'Vanderlei Fernandes Da Silva Derlei': 'Derlei', 'Derlei Derlei': 'Derlei',
+    'Laranjeira Miguel Mendes Sandro': 'Sandro', 'Fernandes Angelo Luis Filipe': 'Luis Filipe',
+    'Henrique Pataco Joao Tomas': 'João Tomás', 'Luis Miguel Assuncao Joaquim Alhandra': 'Alhandra',
+    'Nuno Filipe Rodrigues Laranjeiro': 'Laranjeiro', 'Da Silva Nery Harison': 'Harison',
+    'Guterres Silveira Eder Gaucho': 'Éder Gaúcho', 'Ricardo Marques Pereira Monteiro Pedrinha': 'Pedrinha',
+    'Bruno Alexandre dos Santos Patacas': 'Patacas', 'Tomas Rui Correia Marinho': 'Marinho',
+    'Tiago Carlos Morais Valente': 'Tiago Valente', 'Carlos Morais Tiago Valente': 'Tiago Valente',
+    'Silva de Mello Fellype Gabriel': 'Fellype Gabriel', 'Miguel Brandao Carlos Fernandes': 'Carlos Fernandes',
+    'Leal Nogueira Mario Sergio': 'Mário Sérgio', 'Alves Moreira Candido Costa': 'Cândido Costa',
+    'Jose Vaz Helder Cabral': 'Hélder Cabral', 'Francisco Miguel Soares Chico Silva': 'Chico Silva',
+    'de Lemos Faria Marco Paulo': 'Marco Paulo',
+    # RC5-044: grafias que sobram depois de consertar os caracteres do cp1252 (o "(" da RSSSF do por-1)
+    '(Meyong': 'Meyong',
 }
+
+# RC5-044: caracteres de controle do cp1252 lidos como latin-1 nas fichas do ogol e na RSSSF ("Salihamidić",
+# "ONeill"): voltam à letra certa; os apóstrofos tipográficos viram o simples
+_CP1252 = {chr(b): bytes([b]).decode("cp1252", errors="replace") for b in range(0x80, 0xA0)}
+_APOSTROFOS = str.maketrans({"’": "'", "´": "'", "`": "'", "‘": "'"})
+
+
+def _consertar(nome: str) -> str:
+    s = "".join(_CP1252.get(c, c) for c in nome).translate(_APOSTROFOS)
+    return re.sub(r"\s+", " ", s).strip()
 
 # RC4-015: no mesmo clube, nomes iguais a menos de acento, hífen ou maiúscula são o mesmo jogador em fontes diferentes
 # (ESPN sem acento, ogol e RSSSF com): fica a grafia com mais letras acentuadas e, no empate, a mais usada. Exceções:
@@ -96,12 +139,17 @@ DOIS_JOGADORES = {("Porto", "pepe"), ("Hamburgo", "scholl")}   # Pepe e Pepê; S
 
 
 def nome_jogador(nome: str | None) -> str | None:
-    return NOMES_JOGADORES.get(nome, nome) if nome else nome
+    if not nome:
+        return nome
+    nome = _consertar(nome)
+    return NOMES_JOGADORES.get(nome, nome)
 
 
 def _sem_acento(nome: str) -> str:
+    """Chave do jogador no clube: sem acento, hífen, ponto, apóstrofo e espaço ("G.Müller" = "G. Müller", "K-H.Förster" =
+    "K.H-Förster", "N'gal" = "Ngal"; RC5-044)."""
     s = unicodedata.normalize("NFKD", nome.replace("ß", "ss")).encode("ascii", "ignore").decode().lower()
-    return " ".join(s.replace("-", " ").split())
+    return re.sub(r"[-.' ]", "", s)
 
 
 def unificar(tabelas: dict) -> dict[tuple, str]:

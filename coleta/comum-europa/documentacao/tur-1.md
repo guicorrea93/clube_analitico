@@ -234,17 +234,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- 2011/12: Eskişehirspor -11
-- 2011/12: İstanbul Başakşehir -7
-- 2011/12: Sivasspor -4
-- 2011/12: Bursaspor -12
 - 2022/23: Kayserispor -3
 - 2023/24: Kayserispor -3
 - 2023/24: İstanbulspor -3
 - 2024/25: Adana Demirspor -12
-- 1938 (Millî Küme): Altay -1
-- 1938 (Millî Küme): Fenerbahçe -10
-- 1939 (Millî Küme): Galatasaray -1
 
 ## 7. Correções e decisões (com o motivo)
 

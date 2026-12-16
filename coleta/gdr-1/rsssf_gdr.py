@@ -57,9 +57,17 @@ def ler(arq: Path) -> dict:
                 estado = "jogos"
             continue
         if estado == "jogos":
-            m = re.match(r"(?i)^ROUND\s+(\d+)", s)
+            # cabeçalhos fora do padrão (RC5-043): "20.ROUND" (ddr53, ddr74), "5ROUND 15" (ddr65), "EOUND 18" (ddr69) e o
+            # "ROUND 19" repetido (ddr78): o bloco anterior, com o mesmo número, era o da rodada que falta (18)
+            m = (re.match(r"(?i)^\d*[RE]OUND\s+(\d+)\s*$", s) or re.match(r"(?i)^(\d+)\.\s*ROUND\s*$", s)
+                 or re.match(r"(?i)^ROUND\s+(\d+)", s))
             if m:
-                rodada = int(m.group(1))
+                n = int(m.group(1))
+                if rodada is not None and n == rodada and n - 1 not in {j["rodada"] for j in jogos}:
+                    for j in jogos:
+                        if j["rodada"] == n:
+                            j["rodada"] = n - 1
+                rodada = n
                 data = None   # rodada sem linha de data fica sem data, nunca com a da anterior (GDR1-001)
                 continue
             if DATA.match(s) or (arq.stem, s) in DATA_CORRIGE:

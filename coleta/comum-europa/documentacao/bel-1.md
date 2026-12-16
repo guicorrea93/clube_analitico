@@ -168,8 +168,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- 1926/27: Racing Gent 1
-- 2016/17: Standard Liège -17
+- 2016/17: Standard Liège -3
 
 ## 7. Correções e decisões (com o motivo)
 

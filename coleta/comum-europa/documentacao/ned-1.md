@@ -207,7 +207,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2014/15: Twente -6
 - 2015/16: Twente -3
 - 2023/24: Vitesse -18
-- 1922/23: Willem II -2
 
 ## 7. Correções e decisões (com o motivo)
 

@@ -107,6 +107,11 @@ ANULADOS = {
 }
 # jogo decidido fora de campo ("DA" no ogol, sem placar) com o placar dado aqui: (temporada, mandante, visitante) -> ...
 DECIDIDOS: dict[tuple, tuple] = {}
+# jogo do ogol com data e placar errados, pelo código: id -> (data, gols, gols, motivo) (RC5-037)
+CORRIGE_OGOL: dict[str, tuple] = {
+    "1125259": ("2003-05-11", 3, 0, "o ogol dá 1-0 em 2002-05-11 (antes do início da temporada); data e placar do 90minut "
+                "(3-0 em 11/05/2003), que fecham as tabelas da Wikipédia (Legia 61-29, Wisła Płock 29-38)"),
+}
 # título fora da ordem da liga: temporada -> (clube, motivo)
 CAMPEAO_FORA = {"1951": ("Ruch Chorzów", "o título polonês foi para o vencedor da Copa da Polônia de 1950/51 (decisão da "
                                          "federação antes da temporada): o Ruch, 6º na liga; a Wisła venceu a liga")}
@@ -260,10 +265,13 @@ def carregar_ogol(t: str) -> list[dict]:
             raise SystemExit(f"{t}: clube do ogol sem cadastro: {o['mandante']} ({o['mandante_id']}) x "
                              f"{o['visitante']} ({o['visitante_id']})")
         r = re.match(r"^R(\d+)$", o["fase"] or "")
+        corr = CORRIGE_OGOL.get(str(o["id"]))
+        if corr:
+            o = dict(o, data=corr[0], gols_mandante=corr[1], gols_visitante=corr[2])
         res.append({"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
                     "gm": o["gols_mandante"], "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None,
                     "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
-                    "etapa": o["fase"] or ""})
+                    "etapa": o["fase"] or "", **({"obs": f"data e placar corrigidos: {corr[3]}"} if corr else {})})
     return res
 
 
@@ -1163,6 +1171,9 @@ def main() -> None:
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
         aplicar_90minut(t, jogos, ocorr[t], nomes)
+        sem_d = "; sem datas (só a matriz de resultados)"
+        if sem_d in est["formato"] and any(j["data"] for j in jogos):   # as datas agora vêm do 90minut (RC5-038)
+            est["formato"] = est["formato"].replace(sem_d, "; datas e público do 90minut, sem rodadas")
         # ---- partidas
         if ano_inicio(t) < 1962 or t == "1962":
             ordem_fase = {f: k for k, f in enumerate(dict.fromkeys(j["fase"] for j in jogos))}
@@ -1280,7 +1291,8 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacote/`.", "",
         f"**Edições:** {len(linhas)}, de 1921 a 2025/26: os 98 títulos que a federação reconhece (torneios entre os campeões "
         "regionais em 1921-1926, 1946 e 1947; liga de 1927 a 1938 e desde 1948; 1962 só com a primavera).", "",
-        f"**Total:** {jogos} jogos, {gols} gols, {len(tab['clubes'])} clubes. Sem autores dos gols, cartões e público.", "",
+        f"**Total:** {jogos} jogos, {gols} gols, {len(tab['clubes'])} clubes. Sem autores dos gols e cartões; público do "
+        "90minut onde ele tem.", "",
         "**Fontes:**",
         "- RSSSF (polhist.html): matriz dos torneios (base dos jogos de 1921-1926, 1946 e 1947), tabela e matriz de cada "
         "temporada até 2000/01 (conferência), final de 1922 e play-offs de 1962; lista de campeões e de artilheiros;",

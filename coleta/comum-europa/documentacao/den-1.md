@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 112, de 1912/13 a 2025/26.
-- **Jogos:** 14016; **gols:** 42941; **gols com autor:** 11648 (27%); **cartões:** 12026; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Jogos:** 14016; **gols:** 42941; **gols com autor:** 11649 (27%); **cartões:** 12026; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 75; **artilheiros:** 95 temporadas com artilheiro (109 linhas, com empates).
 - **Classificação final:** 112 temporadas; **rodada a rodada:** 30 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2390 linhas, de 181 tabelas.
@@ -43,7 +43,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1910s | 33 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 39 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 493 | 91% | 0% | 0% | 0% | 18% | 0% | 0% | 0% | 0.0 |
-| 1950s | 939 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 939 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 1320 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1860 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2168 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -177,38 +177,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- 1991/92: Lyngby -11
-- 1991/92: B 1903 -10
-- 1991/92: Frem -8
-- 1991/92: AGF -9
-- 1991/92: AaB -9
-- 1991/92: Silkeborg -8
-- 1991/92: Brøndby -12
-- 1991/92: Næstved -8
-- 1992/93: Copenhague -13
-- 1992/93: OB -11
-- 1992/93: Brøndby -10
-- 1992/93: AaB -10
-- 1992/93: Silkeborg -9
-- 1992/93: AGF -9
-- 1992/93: Lyngby -8
-- 1992/93: Næstved -7
-- 1993/94: Silkeborg -12
-- 1993/94: Copenhague -11
-- 1993/94: Brøndby -10
-- 1993/94: OB -12
-- 1993/94: AaB -8
-- 1993/94: Lyngby -10
-- 1993/94: Ikast -8
-- 1993/94: AGF -7
-- 1994/95: AaB -13
-- 1994/95: Brøndby -13
-- 1994/95: Silkeborg -8
-- 1994/95: AGF -7
-- 1994/95: Næstved -8
-- 1994/95: Copenhague -8
-- 1994/95: Lyngby -9
-- 1994/95: OB -12
 - 2003/04: AB -9
 
 ## 7. Correções e decisões (com o motivo)

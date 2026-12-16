@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 98, de 1921 a 2025/26.
-- **Jogos:** 19667; **gols:** 53027; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Jogos:** 19667; **gols:** 53029; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 103; **artilheiros:** 98 temporadas com artilheiro (110 linhas, com empates).
 - **Classificação final:** 98 temporadas; **rodada a rodada:** 62 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2521 linhas, de 166 tabelas.
@@ -26,9 +26,9 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 139 tabelas fecham com os jogos e 74 divergem (divergência sempre explicada no relatório).
-- Temporadas em que nenhuma tabela publicada fecha: 1922, 1923, 1927, 1934, 1935, 1937, 1938, 1949, 1953, 1956, 1957, 1958, 1960, 1963/64, 1968/69, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1999/00, 2000/01, 2002/03, 2003/04, 2010/11.
-- Temporadas com alguma tabela divergente: 1922, 1923, 1926, 1927, 1928, 1929, 1930, 1931, 1933, 1934, 1935, 1936, 1937, 1938, 1947, 1949, 1953, 1956, 1957, 1958, 1960, 1961, 1963/64, 1968/69, 1972/73, 1974/75, 1978/79, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1999/00, 2000/01, 2002/03, 2003/04, 2010/11.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 140 tabelas fecham com os jogos e 73 divergem (divergência sempre explicada no relatório).
+- Temporadas em que nenhuma tabela publicada fecha: 1922, 1923, 1927, 1934, 1935, 1937, 1938, 1949, 1953, 1956, 1957, 1958, 1960, 1963/64, 1968/69, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1999/00, 2000/01, 2003/04, 2010/11.
+- Temporadas com alguma tabela divergente: 1922, 1923, 1926, 1927, 1928, 1929, 1930, 1931, 1933, 1934, 1935, 1936, 1937, 1938, 1947, 1949, 1953, 1956, 1957, 1958, 1960, 1961, 1963/64, 1968/69, 1972/73, 1974/75, 1978/79, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1999/00, 2000/01, 2003/04, 2010/11.
 - Temporadas com número de jogos diferente do turno e returno completo: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -176,127 +176,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- 1986/87: Górnik Zabrze 7
-- 1986/87: Pogoń Szczecin 4
-- 1986/87: GKS Katowice 5
-- 1986/87: Śląsk Wrocław 3
-- 1986/87: Widzew Łódź 1
-- 1986/87: ŁKS Łódź 1
-- 1986/87: Górnik Wałbrzych -2
-- 1986/87: Lechia Gdańsk 1
-- 1986/87: Olimpia Poznań -4
-- 1986/87: Polonia Bytom -3
-- 1986/87: Ruch Chorzów -2
-- 1986/87: Stal Mielec -3
-- 1986/87: Motor Lublin -8
-- 1987/88: Górnik Zabrze 6
-- 1987/88: GKS Katowice 3
-- 1987/88: Legia Varsóvia 1
-- 1987/88: ŁKS Łódź 2
-- 1987/88: Szombierki Bytom -1
-- 1987/88: Lech Poznań -1
-- 1987/88: Pogoń Szczecin -1
-- 1987/88: Zagłębie Lubin -1
-- 1987/88: Olimpia Poznań -1
-- 1987/88: Górnik Wałbrzych 1
-- 1987/88: Bałtyk Gdynia -3
-- 1987/88: Stal Stalowa Wola -5
-- 1988/89: Ruch Chorzów 6
-- 1988/89: GKS Katowice 5
-- 1988/89: Górnik Zabrze 6
-- 1988/89: Legia Varsóvia 6
-- 1988/89: Lech Poznań 1
-- 1988/89: Widzew Łódź -1
-- 1988/89: Jagiellonia Białystok -1
-- 1988/89: ŁKS Łódź -1
-- 1988/89: Olimpia Poznań -2
-- 1988/89: Wisła Cracóvia -3
-- 1988/89: Pogoń Szczecin -3
-- 1988/89: GKS Jastrzębie -5
-- 1988/89: Górnik Wałbrzych -4
-- 1988/89: Szombierki Bytom -4
-- 1989/90: Lech Poznań 4
-- 1989/90: Zagłębie Lubin 2
-- 1989/90: GKS Katowice 2
-- 1989/90: Zawisza Bydgoszcz 4
-- 1989/90: Olimpia Poznań 2
-- 1989/90: Legia Varsóvia -1
-- 1989/90: Wisła Cracóvia 3
-- 1989/90: Śląsk Wrocław 1
-- 1989/90: Motor Lublin -4
-- 1989/90: Zagłębie Sosnowiec -4
-- 1989/90: Widzew Łódź -3
-- 1989/90: Jagiellonia Białystok -6
 - 1993/94: Legia Varsóvia -3
 - 1993/94: ŁKS Łódź -3
 - 1993/94: Wisła Cracóvia -3
 - 2009/10: Jagiellonia Białystok -10
 - 2012/13: Zagłębie Lubin -3
-- 2013/14: Legia Varsóvia -31
-- 2013/14: Lech Poznań -26
-- 2013/14: Ruch Chorzów -25
-- 2013/14: Lechia Gdańsk -20
-- 2013/14: Wisła Cracóvia -22
-- 2013/14: Górnik Zabrze -21
-- 2013/14: Pogoń Szczecin -23
-- 2013/14: Zawisza Bydgoszcz -21
-- 2013/14: Śląsk Wrocław -17
-- 2013/14: Podbeskidzie -15
-- 2013/14: Jagiellonia Białystok -19
-- 2013/14: Piast Gliwice -17
-- 2013/14: Korona Kielce -18
-- 2013/14: Cracovia -19
-- 2013/14: Widzew Łódź -11
-- 2013/14: Zagłębie Lubin -14
-- 2014/15: Lech Poznań -27
-- 2014/15: Legia Varsóvia -28
-- 2014/15: Jagiellonia Białystok -24
-- 2014/15: Śląsk Wrocław -23
-- 2014/15: Lechia Gdańsk -20
-- 2014/15: Wisła Cracóvia -21
-- 2014/15: Górnik Zabrze -21
-- 2014/15: Pogoń Szczecin -20
-- 2014/15: Cracovia -18
-- 2014/15: Ruch Chorzów -16
-- 2014/15: Korona Kielce -19
-- 2014/15: Piast Gliwice -19
-- 2014/15: Podbeskidzie -19
-- 2014/15: Górnik Łęczna -17
-- 2014/15: Zawisza Bydgoszcz -14
-- 2014/15: GKS Bełchatów -15
-- 2015/16: Legia Varsóvia -30
-- 2015/16: Piast Gliwice -29
-- 2015/16: Zagłębie Lubin -22
-- 2015/16: Cracovia -22
-- 2015/16: Lechia Gdańsk -20
-- 2015/16: Pogoń Szczecin -23
-- 2015/16: Lech Poznań -21
-- 2015/16: Ruch Chorzów -20
-- 2015/16: Wisła Cracóvia -19
-- 2015/16: Śląsk Wrocław -17
-- 2015/16: Jagiellonia Białystok -17
-- 2015/16: Korona Kielce -18
-- 2015/16: Termalica Nieciecza -16
-- 2015/16: Górnik Łęczna -15
-- 2015/16: Górnik Zabrze -13
-- 2015/16: Podbeskidzie -19
-- 2016/17: Legia Varsóvia -29
-- 2016/17: Jagiellonia Białystok -29
-- 2016/17: Lech Poznań -27
-- 2016/17: Lechia Gdańsk -26
-- 2016/17: Korona Kielce -19
-- 2016/17: Wisła Cracóvia -22
-- 2016/17: Pogoń Szczecin -21
-- 2016/17: Termalica Nieciecza -21
-- 2016/17: Zagłębie Lubin -19
-- 2016/17: Piast Gliwice -15
-- 2016/17: Śląsk Wrocław -17
-- 2016/17: Wisła Płock -19
-- 2016/17: Arka Gdynia -15
-- 2016/17: Cracovia -15
-- 2016/17: Górnik Łęczna -15
-- 2016/17: Ruch Chorzów -19
-- 2017/18: Lechia Gdańsk -1
 - 2020/21: Cracovia -5
 - 2025/26: Lechia Gdańsk -5
 
@@ -333,7 +217,7 @@ Registradas em `coleta/pol-1/importar.py`; cada uma também aparece no relatóri
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
 - Sem datas de 1921 a 1926, 1946 e 1947 e sem rodadas até 1962 (só as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora e público do 90minut (até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004). Sem autores dos gols e cartões em toda a liga (sem ESPN; o football-data não traz cartões da Polônia).
-- Artilheiros de 1932, 1934, 1950 e 1981/82: a RSSSF e a Wikipédia polonesa divergem em 1 gol, sem 3ª fonte (o 90minut não tem a lista dessas temporadas); fica a RSSSF.
+- Artilheiros de 1934, 1950 e 1981/82 pelo bloco da temporada na RSSSF (polhist) e pela Wikipédia polonesa, que concordam (a lista poltops erra por 1 gol; POL1-006); 1932 segue pela RSSSF, sem 3ª fonte.
 - Grupo final de 1926 sem os jogos em nenhuma fonte (RSSSF, Wikipédia em inglês e em polonês): fica a tabela publicada.
 - 9 temporadas antigas em que a matriz não fecha com as tabelas (que concordam entre si): a classificação fica com os números publicados.
 - Fora do escopo (decisão do Guilherme, 25/11/2026): 1920 (abandonado), 1924 (não disputado), 1939 (interrompido) e as ligas municipais da guerra; os jogos de acesso contra a 2ª divisão.

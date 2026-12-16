@@ -64,7 +64,8 @@ ORDEM_FASES = {"Liga": 0, "Grupos": 1, "Preliminar": 2, "Desempate da preliminar
 # jogo decidido fora de campo ("DA" no ogol, sem placar) com o placar dado aqui: (temporada, mandante, visitante) -> ...
 DECIDIDOS: dict[tuple, tuple] = {}
 # resultado de mesa com os gols contados na tabela: (temporada, mandante, visitante, data) -> (vencedor, gols, gols, motivo);
-# o jogo fica 3-0 para o vencedor, com os gols da tabela em "campo" (NOR1-001)
+# nas contas o jogo é 3-0 para o vencedor, com os gols da tabela em "campo" (NOR1-001); no pacote fica o placar oficial,
+# o das tabelas, com "awd" e o vencedor na observação (RC5-039; plano de coleta 2.2)
 MESA: dict[tuple, tuple] = {
     ("1996", "Vålerenga", "Kongsvinger", "1996-09-08"): (
         "Kongsvinger", 0, 0, "1-1 em campo; o Vålerenga escalou um jogador irregular (Juro Kuvicek) e a federação deu a "
@@ -623,7 +624,7 @@ def main() -> None:
                 if mesa:
                     venc, cm, cv, motivo = mesa
                     j["gm"], j["gv"] = (3, 0) if venc == j["m"] else (0, 3)
-                    j["campo"] = (cm, cv)
+                    j["campo"], j["mesa"] = (cm, cv), True
                     j["especial"], j["obs"] = "awd", f"resultado decidido fora de campo: {motivo}"
                     ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): fica {j['gm']}-{j['gv']} ({motivo})")
             # ---- decididos fora de campo (sem placar no ogol): placar da matriz da Wikipédia
@@ -954,13 +955,14 @@ def main() -> None:
             tab["partidas"].append({
                 "id": pid, "temporada": t, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
                 "hora": hora, "mandante": clubes.exibicao(j["m"]), "visitante": clubes.exibicao(j["v"]),
-                "gols_mandante": j["gm"], "gols_visitante": j["gv"],
+                "gols_mandante": j["campo"][0] if j.get("mesa") else j["gm"],
+                "gols_visitante": j["campo"][1] if j.get("mesa") else j["gv"],
                 "penaltis_mandante": j["pen"][0] if j.get("pen") else None,
                 "penaltis_visitante": j["pen"][1] if j.get("pen") else None,
                 "resultado_especial": j["especial"], "estadio": (e or {}).get("estadio"), "cidade": (e or {}).get("cidade"),
                 "publico": (e or {}).get("publico") or None, "fonte": " + ".join(fontes), "fonte_id": "|".join(ids) or None,
                 "gols_texto": None, "observacao": obs, "arbitro": None})
-            gols_ano += j["gm"] + j["gv"]
+            gols_ano += sum(j["campo"]) if j.get("mesa") else j["gm"] + j["gv"]
             lado_de = {"home": j["m"], "away": j["v"]}
             if e and e["lances"] and not j["especial"]:
                 vistos = set()

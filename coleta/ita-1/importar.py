@@ -154,6 +154,12 @@ EXPLICACOES: dict[int, list[str]] = {
            "a Inter recebeu o título"],
 }
 
+# nota da edição além das punições (RC5-095)
+OBS_EDICAO: dict[int, str] = {
+    2005: "Juventus rebaixada ao último lugar pelo Calciopoli (os pontos de campo ficam na linha); o título foi dado à "
+          "Inter de Milão (Wikipédia it)",
+}
+
 COMPETICAO = {
     "slug": "ita-1", "nome": "Campeonato Italiano", "nome_curto": "Italiano", "tipo": "liga", "nivel": 1,
     "pais": "ITA", "pais_nome": "Itália", "regiao": None, "confederacao": "UEFA",
@@ -951,10 +957,12 @@ def main() -> None:
                                "pontos_vitoria": pv,
                                "formato": "pontos corridos (turno e returno)" if a != DIVISIONE else
                                "grupos Norte (14) e Centro-Sul (11), em turno e returno; grupo final com os 4 primeiros de cada",
-                               "campeao": None if sem_titulo else clubes.exibicao(campeao), "vice": clubes.exibicao(vice),
+                               "campeao": None if sem_titulo else clubes.exibicao(campeao),
+                               "vice": None if sem_titulo else clubes.exibicao(vice),   # sem campeão, sem vice (D-31, RC5-042)
                                "fontes": " + ".join(fontes_ed),
                                "observacao": "; ".join(x for x in (f"punições: {pun}" if pun else "",
-                                                                    "título não atribuído" if sem_titulo else "") if x) or None})
+                                                                    "título não atribuído" if sem_titulo else "",
+                                                                    OBS_EDICAO.get(a, "")) if x) or None})
         crit_txt = {"confronto": "pontos, confronto direto, saldo de gols, gols pró", "saldo": "pontos, saldo de gols, gols pró",
                     "media": "pontos, média de gols (goal average)"}[criterio]
         if a == DIVISIONE:

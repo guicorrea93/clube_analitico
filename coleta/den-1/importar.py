@@ -659,6 +659,23 @@ def datas_haslund(t: str, js: list[dict], ocorr: list[str]) -> int:
         n += 1
     if difs:
         ocorr.append(f"haslund.info: {len(difs)} jogo(s) sem data (placar diferente ou ausente): " + "; ".join(difs))
+    # clube com dois jogos no mesmo dia pelo haslund (RC5-036): uma das datas é de outra célula ou de jogo adiado; sem 2ª
+    # fonte jogo a jogo (a Wikipédia dinamarquesa não traz as datas), as duas ficam vazias
+    por_dia = defaultdict(list)
+    for j in js:
+        if j["data"] and "haslund" in j["fonte"]:
+            for c in (j["m"], j["v"]):
+                por_dia[(c, j["data"])].append(j)
+    duvida = {id(j): (j, d) for (c, d), lista in por_dia.items() if len(lista) > 1 for j in lista}
+    for j, d in duvida.values():
+        j["data"], j["publico"] = None, None
+        j["fonte"] = j["fonte"].replace(" + haslund.info (data)", "")
+        j["obs"] = "; ".join(x for x in (j.get("obs"), f"sem data: o haslund.info dá {d}, o mesmo dia de outro jogo de um "
+                                                       f"dos clubes, sem 2ª fonte para saber qual está certa") if x)
+        n -= 1
+    if duvida:
+        ocorr.append(f"haslund.info: {len(duvida)} jogos sem data (dois jogos do mesmo clube no mesmo dia, sem 2ª fonte; "
+                     f"RC5-036)")
     return n
 
 

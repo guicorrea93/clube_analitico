@@ -6965,7 +6965,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0289,Auxerre,Lionel Mathis,88,,amarelo,ESPN
 2005-0289,Nice,Jacques Abardonado,88,,amarelo,ESPN
 2005-0290,Monaco,Lucas Ademar Bernardi,33,,amarelo,ESPN
-2005-0290,Sochaux,Santos de Andrade Weldon,84,,amarelo,ESPN
+2005-0290,Sochaux,Weldon,84,,amarelo,ESPN
 2005-0290,Sochaux,Souleymane Diawara,90,,amarelo,ESPN
 2005-0291,Nancy,Manuel da Costa,16,,amarelo,ESPN
 2005-0291,PSG,Bonaventure Kalou,32,,amarelo,ESPN
@@ -7358,7 +7358,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0026,PSG,Pauleta,67,,amarelo,ESPN
 2006-0026,Lille,Kader Keita,70,,amarelo,ESPN
 2006-0027,Lens,Jonathan Lacourt,40,,amarelo,ESPN
-2006-0027,Lorient,Amadou David M`Bodji,45,,amarelo,ESPN
+2006-0027,Lorient,Amadou David M'Bodji,45,,amarelo,ESPN
 2006-0027,Lens,Nicolas Gillet,54,,amarelo,ESPN
 2006-0027,Lorient,Christophe Jallet,73,,amarelo,ESPN
 2006-0027,Lens,Aruna Dindane,90,1,amarelo,ESPN
@@ -8855,7 +8855,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0049,Valenciennes,Filip Sebo,75,,amarelo,ESPN
 2007-0051,Strasbourg,Guillaume Lacour,35,,vermelho,ESPN
 2007-0051,Saint-Étienne,Stathis Tavlaridis,41,,amarelo,ESPN
-2007-0051,Saint-Étienne,Rodolphe M´Bela Douala,64,,amarelo,ESPN
+2007-0051,Saint-Étienne,Rodolphe M'Bela Douala,64,,amarelo,ESPN
 2007-0051,Strasbourg,Renaud Cohade,76,,amarelo,ESPN
 2007-0051,Saint-Étienne,Blaise Matuidi,82,,amarelo,ESPN
 2007-0051,Strasbourg,Jacob Mulenga,87,,amarelo,ESPN
@@ -9876,7 +9876,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0322,Lens,Nadir Belhadj,21,,amarelo,ESPN
 2007-0322,Lorient,Yann Jouffre,34,,amarelo,ESPN
 2007-0322,Lens,Hilton,68,,amarelo,ESPN
-2007-0323,Metz,Momar NDiaye,78,,amarelo,ESPN
+2007-0323,Metz,Momar N'Diaye,78,,amarelo,ESPN
 2007-0323,Metz,Cédric Barbosa,87,,amarelo,ESPN
 2007-0324,Saint-Étienne,Moustapha Sall,74,,amarelo,ESPN
 2007-0325,Le Mans,Mamadou Samassa,45,1,amarelo,ESPN
@@ -10057,7 +10057,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0375,Metz,Pascal Delhommeau,38,,amarelo,ESPN
 2007-0375,Le Mans,Jean Calvé,41,,vermelho,ESPN
 2007-0375,Le Mans,Stéphane Sessegnon,49,,amarelo,ESPN
-2007-0375,Metz,Momar NDiaye,80,,amarelo,ESPN
+2007-0375,Metz,Momar N'Diaye,80,,amarelo,ESPN
 2007-0375,Le Mans,Modibo Maïga,88,,amarelo,ESPN
 2007-0375,Metz,Babacar Guèye,90,,amarelo,ESPN
 2007-0376,Sochaux,Rabiu Afolabi,25,,amarelo,ESPN
@@ -15196,7 +15196,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0214,Bordeaux,Ludovic Obraniak,42,,amarelo,ESPN
 2011-0214,Toulouse,Moussa Sissoko,42,,amarelo,ESPN
 2011-0214,Toulouse,Moussa Sissoko,43,,vermelho,ESPN
-2011-0214,Bordeaux,Mariano ,58,,amarelo,ESPN
+2011-0214,Bordeaux,Mariano,58,,amarelo,ESPN
 2011-0214,Bordeaux,Henrique,60,,amarelo,ESPN
 2011-0214,Toulouse,Cheikh M'Bengue,83,,amarelo,ESPN
 2011-0215,Montpellier,Garry Bocaly,66,,amarelo,ESPN
@@ -15818,7 +15818,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0370,Valenciennes,Renaud Cohade,67,,amarelo,ESPN
 2011-0371,Auxerre,Prince Segbefia,73,,amarelo,ESPN
 2011-0372,Saint-Étienne,Josuha Guilavogui,19,,amarelo,ESPN
-2011-0372,Bordeaux,Mariano ,45,1,amarelo,ESPN
+2011-0372,Bordeaux,Mariano,45,1,amarelo,ESPN
 2011-0372,Saint-Étienne,Fabien Lemoine,67,,amarelo,ESPN
 2011-0372,Bordeaux,Cheick Diabaté,90,1,amarelo,ESPN
 2011-0373,Brest,Santiago Gentiletti,28,,amarelo,ESPN
@@ -16016,7 +16016,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0046,Brest,Geoffrey Dernis,64,,amarelo,ESPN
 2012-0046,Brest,Eden Ben Basat,65,,amarelo,ESPN
 2012-0046,Nice,Mahamane Traore,82,,amarelo,ESPN
-2012-0047,Bordeaux,Mariano ,58,,amarelo,ESPN
+2012-0047,Bordeaux,Mariano,58,,amarelo,ESPN
 2012-0047,Bordeaux,Gregory Sertic,86,,amarelo,ESPN
 2012-0048,Nancy,Salif Sané,43,,amarelo,ESPN
 2012-0048,Nancy,Jeff Louis,88,,amarelo,ESPN
@@ -16461,7 +16461,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0160,Bordeaux,Henrique,60,,amarelo,ESPN
 2012-0160,Reims,Kamel Ghilas,60,,amarelo,ESPN
 2012-0160,Reims,Bocundji Ca,77,,amarelo,ESPN
-2012-0160,Bordeaux,Mariano ,84,,amarelo,ESPN
+2012-0160,Bordeaux,Mariano,84,,amarelo,ESPN
 2012-0160,Reims,Gaetan Courtet,90,2,amarelo,ESPN
 2012-0161,Toulouse,Jean-Daniel Akpa Akpro,33,,amarelo,ESPN
 2012-0161,Toulouse,Jonathan Zebina,37,,amarelo,ESPN
@@ -16492,7 +16492,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0169,Brest,Geoffrey Dernis,44,,amarelo,ESPN
 2012-0169,Montpellier,Rémy Cabella,72,,amarelo,ESPN
 2012-0170,Saint-Étienne,François Clerc,12,,amarelo,ESPN
-2012-0170,Bordeaux,Mariano ,43,,amarelo,ESPN
+2012-0170,Bordeaux,Mariano,43,,amarelo,ESPN
 2012-0170,Saint-Étienne,Moustapha Sall,54,,amarelo,ESPN
 2012-0170,Bordeaux,André Biyogo Poko,72,,amarelo,ESPN
 2012-0171,Valenciennes,Carlos Sánchez,79,,amarelo,ESPN
@@ -16911,7 +16911,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0295,Bordeaux,Cheick Diabaté,32,,amarelo,ESPN
 2012-0295,Lorient,Maxime Barthelmé,57,,amarelo,ESPN
 2012-0295,Bordeaux,Gregory Sertic,77,,amarelo,ESPN
-2012-0295,Bordeaux,Mariano ,85,,amarelo,ESPN
+2012-0295,Bordeaux,Mariano,85,,amarelo,ESPN
 2012-0296,Nancy,Sébastien Puygrenier,24,,amarelo,ESPN
 2012-0296,Nancy,Jordan Loties,72,,amarelo,ESPN
 2012-0296,Rennes,Romain Danzé,86,,amarelo,ESPN
@@ -17016,7 +17016,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0324,Sochaux,Joseph Lopy,23,,amarelo,ESPN
 2012-0324,Sochaux,Sébastien Corchia,48,,amarelo,ESPN
 2012-0324,Bordeaux,André Biyogo Poko,73,,amarelo,ESPN
-2012-0324,Bordeaux,Mariano ,86,,amarelo,ESPN
+2012-0324,Bordeaux,Mariano,86,,amarelo,ESPN
 2012-0324,Sochaux,Cédric Bakambu,87,,amarelo,ESPN
 2012-0325,PSG,Jérémy Ménez,24,,amarelo,ESPN
 2012-0325,Nice,Didier Digard,43,,amarelo,ESPN
@@ -17664,7 +17664,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0110,Bordeaux,Abdou Traoré,11,,amarelo,ESPN
 2013-0110,Montpellier,Yassine Jebbour,19,,vermelho,ESPN
 2013-0110,Bordeaux,Diego Rolán,21,,amarelo,ESPN
-2013-0110,Bordeaux,Mariano ,45,1,amarelo,ESPN
+2013-0110,Bordeaux,Mariano,45,1,amarelo,ESPN
 2013-0112,Valenciennes,David Ducourtioux,14,,amarelo,ESPN
 2013-0112,Valenciennes,Maor Melikson,16,,amarelo,ESPN
 2013-0112,Ajaccio,Junior Tallo,37,,amarelo,ESPN
@@ -17961,7 +17961,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0193,Saint-Étienne,Jérémy Clément,75,,amarelo,ESPN
 2013-0194,Toulouse,Uros Spajic,24,,vermelho,ESPN
 2013-0194,Bordeaux,Maxime Poundjé,34,,vermelho,ESPN
-2013-0194,Bordeaux,Mariano ,44,,amarelo,ESPN
+2013-0194,Bordeaux,Mariano,44,,amarelo,ESPN
 2013-0194,Bordeaux,Ludovic Obraniak,55,,amarelo,ESPN
 2013-0194,Toulouse,Étienne Didot,63,,amarelo,ESPN
 2013-0195,Sochaux,Razak Boukari,75,,amarelo,ESPN
@@ -18287,7 +18287,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0292,Montpellier,Geoffrey Jourdren,85,,amarelo,ESPN
 2013-0292,Nantes,Banel Nicolita,86,,amarelo,ESPN
 2013-0292,Nantes,Rémi Gomis,90,1,amarelo,ESPN
-2013-0293,Bordeaux,Mariano ,15,,amarelo,ESPN
+2013-0293,Bordeaux,Mariano,15,,amarelo,ESPN
 2013-0293,Bordeaux,Henrique,52,,amarelo,ESPN
 2013-0293,Bordeaux,Abdou Traoré,83,,amarelo,ESPN
 2013-0293,Bordeaux,Abdou Traoré,86,,vermelho,ESPN
@@ -18659,7 +18659,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0025,Bordeaux,Cheick Diabaté,37,,amarelo,ESPN
 2014-0025,Bordeaux,Nicolas Pallois,54,,amarelo,ESPN
 2014-0025,Bordeaux,Cheick Diabaté,82,,vermelho,ESPN
-2014-0025,Bordeaux,Mariano ,87,,amarelo,ESPN
+2014-0025,Bordeaux,Mariano,87,,amarelo,ESPN
 2014-0025,Nice,Souleymane Diawara,90,1,amarelo,ESPN
 2014-0026,Toulouse,Francois Moubandje,23,,amarelo,ESPN
 2014-0026,Bastia,El-Hadji Ba,35,,amarelo,ESPN
@@ -18814,7 +18814,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0077,Lyon,Nabil Fekir,37,,amarelo,ESPN
 2014-0077,Nantes,Chaker Alhadhur,66,,amarelo,ESPN
 2014-0077,Nantes,Yacine Bammou,76,,amarelo,ESPN
-2014-0078,Bordeaux,Mariano ,44,,amarelo,ESPN
+2014-0078,Bordeaux,Mariano,44,,amarelo,ESPN
 2014-0078,Rennes,Pedro Henrique,89,,amarelo,ESPN
 2014-0079,Saint-Étienne,Yohan Mollo,51,,amarelo,ESPN
 2014-0079,Saint-Étienne,Ismael Diomandé,79,,amarelo,ESPN
@@ -19365,7 +19365,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0231,Lens,Ahmed Kantari,72,,amarelo,ESPN
 2014-0231,Lens,Pierrick Valdivia,88,,amarelo,ESPN
 2014-0231,Saint-Étienne,Fabien Lemoine,88,,amarelo,ESPN
-2014-0232,Bordeaux,Mariano ,42,,amarelo,ESPN
+2014-0232,Bordeaux,Mariano,42,,amarelo,ESPN
 2014-0232,Évian,Gilles Sunu,49,,amarelo,ESPN
 2014-0232,Bordeaux,Wahbi Khazri,67,,amarelo,ESPN
 2014-0232,Bordeaux,Diego Contento,90,3,amarelo,ESPN
@@ -19595,7 +19595,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0287,PSG,Marco Verratti,43,,amarelo,ESPN
 2014-0287,Bordeaux,Diego Contento,47,,amarelo,ESPN
 2014-0287,PSG,Gregory van der Wiel,64,,amarelo,ESPN
-2014-0287,Bordeaux,Mariano ,84,,amarelo,ESPN
+2014-0287,Bordeaux,Mariano,84,,amarelo,ESPN
 2014-0288,Rennes,Abdoulaye Doucouré,42,,amarelo,ESPN
 2014-0288,Lille,Benjamin Pavard,44,,amarelo,ESPN
 2014-0289,Lyon,Jordan Ferri,25,,amarelo,ESPN
@@ -19761,7 +19761,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0326,Reims,Valentin Roberge,69,,amarelo,ESPN
 2014-0326,Reims,Nicolas de Préville,70,,amarelo,ESPN
 2014-0326,Bastia,Mathieu Peybernes,71,,amarelo,ESPN
-2014-0327,Bordeaux,Mariano ,30,,amarelo,ESPN
+2014-0327,Bordeaux,Mariano,30,,amarelo,ESPN
 2014-0327,Lille,Rio Mavuba,37,,amarelo,ESPN
 2014-0327,Lille,Florent Balmont,65,,amarelo,ESPN
 2014-0327,Bordeaux,André Biyogo Poko,65,,amarelo,ESPN
@@ -24918,8 +24918,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0116,Caen,Adama Mbengué,34,,amarelo,ESPN
 2018-0116,Rennes,Romain Del Castillo,84,,amarelo,ESPN
 2018-0117,Reims,Alaixys Romao,49,,vermelho,ESPN
-2018-0117,Monaco,Pelé ,58,,amarelo,ESPN
-2018-0117,Monaco,Pelé ,71,,vermelho,ESPN
+2018-0117,Monaco,Pelé,58,,amarelo,ESPN
+2018-0117,Monaco,Pelé,71,,vermelho,ESPN
 2018-0117,Monaco,Samuel Grandsir,88,,amarelo,ESPN
 2018-0118,Angers,Jeff Reine-Adélaide,29,,amarelo,ESPN
 2018-0118,Saint-Étienne,Arnaud Nordin,50,,amarelo,ESPN
@@ -33600,7 +33600,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0160,Angers,Emmanuel Biumla,14,,amarelo,ESPN
 2024-0160,Auxerre,Gabriel Osho,22,,vermelho,ESPN
 2024-0160,Angers,Jim Allevinah,60,,amarelo,ESPN
-2024-0160,Auxerre,Ange Loïc N’Gatta,90,,amarelo,ESPN
+2024-0160,Auxerre,Ange Loïc N'Gatta,90,,amarelo,ESPN
 2024-0161,Strasbourg,Emmanuel Emegha,26,,amarelo,ESPN
 2024-0161,Strasbourg,Guela Doué,28,,amarelo,ESPN
 2024-0161,Strasbourg,Felix Lemarechal,42,,amarelo,ESPN

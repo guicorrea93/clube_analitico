@@ -3875,7 +3875,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0323,Sochaux,Guiranne N'daw,17,,normal,ESPN
 2005-0323,Sochaux,Beli Moumouni Dagano,28,,normal,ESPN
 2005-0323,Ajaccio,Antonio Santos,64,,normal,ESPN
-2005-0323,Sochaux,Santos de Andrade Weldon,90,,normal,ESPN
+2005-0323,Sochaux,Weldon,90,,normal,ESPN
 2005-0324,Lille,Peter Odemwingie,22,,normal,ESPN
 2005-0324,Auxerre,Peguy Luyindula,28,,normal,ESPN
 2005-0325,Nice,Florian Jarjat,62,,normal,ESPN
@@ -4038,7 +4038,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0379,Lille,Nicolas Fauvergue,78,,normal,ESPN
 2005-0379,Lille,Mathieu Bodmer,85,,normal,ESPN
 2005-0380,Toulouse,Laurent Batlles,7,,normal,ESPN
-2005-0380,Sochaux,Santos de Andrade Weldon,79,,normal,ESPN
+2005-0380,Sochaux,Weldon,79,,normal,ESPN
 2005-0380,Sochaux,Mevlut Erdinç,89,,normal,ESPN
 2006-0001,Nantes,Nourdin Boukhari,4,,falta,ESPN
 2006-0001,Lyon,Karim Benzema,5,,normal,ESPN
@@ -4909,7 +4909,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0016,Nice,Vincent Hognon,86,,normal,ESPN
 2007-0018,Toulouse,Johan Elmander,90,,normal,ESPN
 2007-0019,Lille,Michel Bastos,20,,normal,ESPN
-2007-0019,Metz,Momar NDiaye,83,,normal,ESPN
+2007-0019,Metz,Momar N'Diaye,83,,normal,ESPN
 2007-0019,Lille,Marko Maric,88,,normal,ESPN
 2007-0021,Monaco,François Modesto,31,,normal,ESPN
 2007-0021,Monaco,Frédéric Piquionne,85,,normal,ESPN
@@ -5053,7 +5053,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0079,Nice,David Hellebuyck,83,,normal,ESPN
 2007-0080,Le Mans,Christian Koffi,37,,normal,ESPN
 2007-0081,Caen,Yoan Gouffran,9,,normal,ESPN
-2007-0081,Metz,Momar NDiaye,37,,normal,ESPN
+2007-0081,Metz,Momar N'Diaye,37,,normal,ESPN
 2007-0081,Metz,Daniel Gygax,66,,normal,ESPN
 2007-0082,Toulouse,Bryan Bergougnoux,23,,normal,ESPN
 2007-0082,Lens,Olivier Monterubbio,39,,normal,ESPN
@@ -5359,7 +5359,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0218,Lens,Kévin Monnet-Paquet,64,,normal,ESPN
 2007-0219,Bordeaux,Fernando Cavenaghi,56,,normal,ESPN
 2007-0221,Rennes,Olivier Thomert,28,,normal,ESPN
-2007-0221,Metz,Momar NDiaye,80,,normal,ESPN
+2007-0221,Metz,Momar N'Diaye,80,,normal,ESPN
 2007-0222,Sochaux,Jérémie Bréchet,23,,normal,ESPN
 2007-0223,Le Mans,Daisuke Matsui,23,,normal,ESPN
 2007-0225,Caen,Julien Toudic,2,,normal,ESPN
@@ -5468,7 +5468,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0273,Metz,Babacar Guèye,56,,normal,ESPN
 2007-0273,Metz,Cédric Barbosa,76,,normal,ESPN
 2007-0273,Strasbourg,Álvaro Santos,84,,penalti,ESPN
-2007-0273,Metz,Momar NDiaye,89,,normal,ESPN
+2007-0273,Metz,Momar N'Diaye,89,,normal,ESPN
 2007-0275,Rennes,Mamadou Sakho,44,,contra,ESPN
 2007-0275,Rennes,Jimmy Briand,50,,normal,ESPN
 2007-0276,Sochaux,Mevlut Erdinç,6,,normal,ESPN
@@ -5573,7 +5573,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0311,Saint-Étienne,Geoffrey Dernis,64,,normal,ESPN
 2007-0311,Saint-Étienne,Pascal Feindouno,87,,normal,ESPN
 2007-0313,Lens,Olivier Monterubbio,33,,penalti,ESPN
-2007-0313,Metz,Momar NDiaye,90,,normal,ESPN
+2007-0313,Metz,Momar N'Diaye,90,,normal,ESPN
 2007-0314,Monaco,Nenê,67,,normal,ESPN
 2007-0314,Monaco,Fábio Santos,83,,normal,ESPN
 2007-0315,Caen,Issam Jemâa,20,,normal,ESPN
@@ -10162,7 +10162,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0323,Nancy,Benjamin Moukandjo,65,,normal,ESPN
 2012-0323,Nancy,Benjamin Moukandjo,80,,normal,ESPN
 2012-0324,Sochaux,Ryad Boudebouz,34,,penalti,ESPN
-2012-0324,Bordeaux,Mariano ,51,,normal,ESPN
+2012-0324,Bordeaux,Mariano,51,,normal,ESPN
 2012-0324,Sochaux,Cédric Bakambu,64,,normal,ESPN
 2012-0324,Bordeaux,Cheick Diabaté,78,,normal,ESPN
 2012-0325,PSG,Jérémy Ménez,10,,normal,ESPN
@@ -11976,7 +11976,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0307,Nantes,Alejandro Bedoya,11,,normal,ESPN
 2014-0307,Caen,Emiliano Sala,80,,penalti,ESPN
 2014-0307,Caen,Thomas Lemar,90,2,falta,ESPN
-2014-0308,Bordeaux,Mariano ,80,,normal,ESPN
+2014-0308,Bordeaux,Mariano,80,,normal,ESPN
 2014-0308,Lens,Pablo Chavarría,86,,normal,ESPN
 2014-0308,Bordeaux,Nico Mau,90,3,normal,ESPN
 2014-0309,Olympique de Marseille,André-Pierre Gignac,30,,normal,ESPN

@@ -107,9 +107,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- 1961/62: Erzgebirge Aue -2
-- 1967/68: Vorwärts Frankfurt/Oder -2
-- 1973/74: Stahl Riesa -2
+- nenhuma
 
 ## 7. Correções e decisões (com o motivo)
 

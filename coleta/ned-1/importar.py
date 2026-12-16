@@ -913,7 +913,8 @@ def main() -> None:
         tab["edicoes"].append({"temporada": T, "ano_inicio": a, "ano_fim": a + 1, "nome_oficial": nome_oficial(a), "num_clubes": n,
                                "pontos_vitoria": pv,
                                "formato": "pontos corridos (turno e returno)",
-                               "campeao": None if sem_titulo else clubes.exibicao(campeao), "vice": clubes.exibicao(vice),
+                               "campeao": None if sem_titulo else clubes.exibicao(campeao),
+                               "vice": None if sem_titulo else clubes.exibicao(vice),   # sem campeão, sem vice (D-31, RC5-042)
                                "fontes": " + ".join(fontes_ed),
                                "observacao": "; ".join(x for x in (
                                    f"punições: {pun}" if pun else "", "título não atribuído" if sem_titulo else "",

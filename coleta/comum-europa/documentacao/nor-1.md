@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 80, de 1937/38 a 2025.
-- **Jogos:** 12368; **gols:** 38464; **gols com autor:** 14832 (39%); **cartões:** 11952; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Jogos:** 12368; **gols:** 38461; **gols com autor:** 14836 (39%); **cartões:** 11952; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 128; **artilheiros:** 77 temporadas com artilheiro (83 linhas, com empates).
 - **Classificação final:** 80 temporadas; **rodada a rodada:** 64 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1693 linhas, de 107 tabelas.
@@ -137,17 +137,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- 1987: Moss 2
-- 1987: Molde 3
-- 1987: Kongsvinger 4
-- 1987: Rosenborg 4
-- 1987: Tromsø 7
-- 1987: Vålerenga 1
-- 1987: Brann 3
-- 1987: Lillestrøm 3
-- 1987: HamKam 3
-- 1987: Mjøndalen 2
-- 1987: Start 2
 - 1995: Vålerenga -2
 - 2012: Odd -1
 - 2015: Lillestrøm -1

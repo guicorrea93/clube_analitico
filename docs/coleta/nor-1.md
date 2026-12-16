@@ -4,7 +4,7 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 
 **Edições:** 80, de 1937/38 a 2025: os 79 títulos de liga que a federação reconhece (Norgesserien, Hovedserien, 1. divisjon, Tippeligaen e Eliteserien).
 
-**Total:** 12368 jogos, 38464 gols, 14832 gols com autor, 11952 cartões, 128 clubes.
+**Total:** 12368 jogos, 38461 gols, 14836 gols com autor, 11952 cartões, 128 clubes.
 
 **Fontes:**
 - Wikipédia (en): tabela de cada fase (ordem oficial, punições), matriz de resultados (base dos jogos de 1948/49 a 1960/61, conferência depois), mata-mata da Norgesserien e finais da Hovedserien;
@@ -70,11 +70,11 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 | 1993 | 12 | 132 | 423 | 0 | 1 / 0 | Rosenborg | — |
 | 1994 | 12 | 132 | 430 | 0 | 1 / 0 | Rosenborg | — |
 | 1995 | 14 | 182 | 679 | 0 | 1 / 0 | Rosenborg | Vålerenga -2 pontos |
-| 1996 | 14 | 182 | 641 | 0 | 0 / 1 | Rosenborg | — |
+| 1996 | 14 | 182 | 638 | 0 | 0 / 1 | Rosenborg | — |
 | 1997 | 14 | 182 | 599 | 0 | 1 / 0 | Rosenborg | — |
 | 1998 | 14 | 182 | 671 | 0 | 1 / 0 | Rosenborg | — |
 | 1999 | 14 | 182 | 697 | 253 | 2 / 0 | Rosenborg | — |
-| 2000 | 14 | 182 | 626 | 165 | 2 / 0 | Rosenborg | — |
+| 2000 | 14 | 182 | 626 | 169 | 2 / 0 | Rosenborg | — |
 | 2001 | 14 | 182 | 651 | 637 | 2 / 0 | Rosenborg | — |
 | 2002 | 14 | 182 | 545 | 526 | 2 / 0 | Rosenborg | — |
 | 2003 | 14 | 182 | 568 | 554 | 2 / 0 | Rosenborg | — |

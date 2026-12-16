@@ -4,7 +4,7 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 
 **Edições:** 124: as 29 de antes da Serie A (1898 a 1928/29, com grupos regionais e finais; em 1921/22 dois campeonatos, FIGC e CCI) e a Serie A de 1929/30 a 2025/26 (1945/46 foi a Divisione Nazionale). Sem 1915/16 a 1918/19 (Primeira Guerra) e 1943/44 e 1944/45 (Segunda Guerra).
 
-**Total:** 34771 jogos, 94399 gols, 24598 gols com autor (ESPN; na era antiga, as fichas da Wikipédia it), 43962 cartões, 191 clubes.
+**Total:** 34787 jogos, 94442 gols, 24598 gols com autor (ESPN; na era antiga, as fichas da Wikipédia it), 43962 cartões, 191 clubes.
 
 **Era antiga (1898 a 1928/29):** Wikipédia em italiano, artigo de cada edição — classificação de cada grupo, Calendario (jogos com data e rodada) ou Tabellone (sem data) e fichas das finais (estádio, público, árbitro, gols). Campeão pelo albo d'oro oficial (1915 dado ao Genoa depois da guerra; 1927 revogado do Torino). Ver `coleta/ita-1/antigo.py`.
 
@@ -26,7 +26,7 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 | 1899 | Wikipédia it | 4 | 3 (0) | 8 | 2 | 0 / 0 | Genoa | — |
 | 1900 | Wikipédia it | 6 | 9 (0) | 28 | 3 | 1 / 0 | Genoa | — |
 | 1901 | Wikipédia it | 4 | 3 (0) | 13 | 5 | 0 / 0 | Milan | — |
-| 1902 | Wikipédia it | 8 | 5 (0) | 20 | 4 | 0 / 0 | Genoa | — |
+| 1902 | Wikipédia it | 8 | 11 (0) | 41 | 4 | 1 / 0 | Genoa | — |
 | 1903 | Wikipédia it | 6 | 5 (0) | 21 | 0 | 0 / 0 | Genoa | — |
 | 1904 | Wikipédia it | 5 | 5 (0) | 12 | 2 | 0 / 0 | Genoa | — |
 | 1905 | Wikipédia it | 6 | 12 (0) | 45 | 0 | 0 / 0 | Juventus | — |
@@ -43,10 +43,10 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 | 1919/20 | Wikipédia it | 75 | 448 (0) | 1639 | 3 | 12 / 4 | Inter de Milão | — |
 | 1920/21 | Wikipédia it | 88 | 525 (0) | 1873 | 1 | 16 / 10 | Pro Vercelli | — |
 | 1921/22 (FIGC) | Wikipédia it | 46 | 220 (0) | 651 | 0 | 12 / 2 | Novese | — |
-| 1921/22 (CCI) | Wikipédia it | 58 | 446 (0) | 1482 | 0 | 5 / 4 | Pro Vercelli | — |
+| 1921/22 (CCI) | Wikipédia it | 58 | 448 (0) | 1489 | 0 | 5 / 4 | Pro Vercelli | — |
 | 1922/23 | Wikipédia it | 56 | 503 (0) | 1495 | 0 | 4 / 6 | Genoa | — |
-| 1923/24 | Wikipédia it | 48 | 392 (0) | 1145 | 0 | 6 / 2 | Genoa | — |
-| 1924/25 | Wikipédia it | 45 | 383 (0) | 1160 | 0 | 6 / 1 | Bologna | — |
+| 1923/24 | Wikipédia it | 48 | 398 (0) | 1154 | 0 | 7 / 1 | Genoa | — |
+| 1924/25 | Wikipédia it | 45 | 385 (0) | 1166 | 0 | 7 / 0 | Bologna | — |
 | 1925/26 | Wikipédia it | 44 | 384 (0) | 1511 | 0 | 5 / 2 | Juventus | — |
 | 1926/27 | Wikipédia it | 20 | 210 (0) | 695 | 0 | 3 / 0 | — (revogado) | — |
 | 1927/28 | Wikipédia it | 22 | 276 (0) | 963 | 0 | 3 / 0 | Torino | — |
@@ -284,7 +284,8 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 
 ### 1921/22 (CCI)
 
-- 9 jogos do calendário sem placar (não disputados): Libertas-Vigor; Messinese-Vigor; Libertas-Palermo; Messinese-Libertas; Messina-Vigor; Umberto I-Vigor; Libertas-Messina; Vigor-Palermo
+- 2 jogos de fases anteriores que o regulamento manteve válidos na fase seguinte (a Wikipédia os repete no calendário dela): ficam uma vez só, na fase em que foram disputados, e contam na conferência das duas — Ancona 5-0 Vigor Senigallia (Liga Sul · Seção das Marcas · Grupo final); Helvia Recina 2-1 Macerata (Liga Sul · Seção das Marcas · Grupo final)
+- 16 jogos do calendário sem placar (não disputados): Bagnolese-Nocerina; Nocerina-Savoia; Salernitana-Nocerina; Nocerina-Puteolana; Nocerina-Internazionale; Stabia-Nocerina; Naples-Nocerina; Libertas-Vigor
 - 3 jogos do artigo sem clube reconhecido (ficam de fora): Nocerina-Cavese; Cavese-Nocerina; Roman-Audace
 - temporada com dois campeonatos, depois da cisão dos grandes clubes: o da CCI (Prima Divisione, Pro Vercelli) e o da FIGC (Prima Categoria, Novese); os dois títulos são oficiais
 - classificação do Liga Norte · Grupo B x jogos — Savona tabela [22, 9, 2, 11, 28, 33, 20] jogos [22, 8, 2, 12, 28, 36, 18]
@@ -294,10 +295,8 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 - classificação do Liga Sul · Seção do Lácio x jogos — Juventus Audax tabela [16, 8, 4, 4, 45, 26, 20] jogos [17, 9, 4, 4, 43, 26, 22]
 - classificação do Liga Sul · Seção do Lácio x jogos — Lazio tabela [16, 8, 4, 4, 37, 22, 20] jogos [16, 8, 4, 4, 35, 22, 20]
 - classificação do Liga Sul · Seção do Lácio x jogos — US Romana tabela [16, 5, 4, 7, 24, 29, 14] jogos [17, 7, 4, 6, 33, 28, 18]
-- classificação do Liga Sul · Seção das Marcas · Grupo final x jogos — Ancona tabela [6, 6, 0, 0, 19, 3, 12] jogos [4, 4, 0, 0, 13, 3, 8]
-- classificação do Liga Sul · Seção das Marcas · Grupo final x jogos — Vigor Senigallia tabela [6, 3, 1, 2, 13, 12, 7] jogos [4, 3, 1, 0, 13, 6, 7]
-- classificação do Liga Sul · Seção das Marcas · Grupo final x jogos — Helvia Recina tabela [6, 2, 0, 4, 8, 13, 4] jogos [4, 0, 0, 4, 3, 10, 0]
-- classificação do Liga Sul · Seção das Marcas · Grupo final x jogos — Macerata tabela [6, 0, 1, 5, 9, 21, 1] jogos [4, 0, 1, 3, 6, 16, 1]
+- classificação do Liga Sul · Seção das Marcas · Grupo final x jogos — Ancona tabela [6, 6, 0, 0, 19, 3, 12] jogos [6, 6, 0, 0, 20, 3, 12]
+- classificação do Liga Sul · Seção das Marcas · Grupo final x jogos — Helvia Recina tabela [6, 2, 0, 4, 8, 13, 4] jogos [6, 2, 0, 4, 8, 14, 4]
 - classificação do Liga Sul · Seção da Apúlia x jogos — Pro Italia Taranto tabela [6, 3, 2, 1, 11, 6, 8] jogos [6, 3, 2, 1, 18, 6, 8]
 - classificação do Liga Sul · Seção da Apúlia x jogos — Liberty Bari tabela [6, 2, 2, 2, 13, 8, 6] jogos [5, 1, 2, 2, 5, 8, 4]
 - classificação do Liga Sul · Seção da Apúlia x jogos — Veloce Taranto tabela [6, 0, 1, 5, 1, 20, 1] jogos [5, 0, 1, 4, 1, 19, 1]
@@ -328,16 +327,10 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 - classificação do Liga Norte · Grupo B x jogos — Pisa tabela [22, 7, 8, 7, 26, 35, 22] jogos [22, 7, 8, 7, 28, 37, 22]
 - classificação do Liga Norte · Grupo B x jogos — Andrea Doria tabela [22, 7, 7, 8, 28, 26, 21] jogos [22, 7, 7, 8, 30, 28, 21]
 - classificação do Liga Norte · Grupo B x jogos — Spezia tabela [22, 7, 3, 12, 16, 35, 17] jogos [21, 6, 3, 12, 15, 35, 15]
-- classificação do Liga Sul · Grupos regionais de qualificação · Seção da Apúlia x jogos — Audace Taranto tabela [10, 7, 2, 1, 16, 4, 16] jogos [8, 6, 1, 1, 15, 4, 13]
-- classificação do Liga Sul · Grupos regionais de qualificação · Seção da Apúlia x jogos — Ideale Bari tabela [10, 7, 1, 2, 20, 6, 15] jogos [8, 5, 1, 2, 15, 6, 11]
-- classificação do Liga Sul · Grupos regionais de qualificação · Seção da Apúlia x jogos — Enotria Taranto tabela [10, 4, 2, 4, 10, 11, 10] jogos [8, 3, 1, 4, 8, 10, 7]
-- classificação do Liga Sul · Grupos regionais de qualificação · Seção da Apúlia x jogos — Liberty Bari tabela [10, 4, 2, 4, 12, 13, 10] jogos [8, 4, 1, 3, 12, 12, 9]
-- classificação do Liga Sul · Grupos regionais de qualificação · Seção da Apúlia x jogos — Pro Italia Taranto tabela [10, 4, 0, 6, 8, 13, 8] jogos [8, 4, 0, 4, 8, 8, 8]
 
 ### 1924/25
 
-- classificação do Liga Sul · Grupos regionais de qualificação · Seção do Lácio x jogos — Lazio tabela [8, 5, 1, 2, 20, 10, 11] jogos [6, 3, 1, 2, 14, 10, 7]
-- classificação do Liga Sul · Grupos regionais de qualificação · Seção do Lácio x jogos — Pro Roma tabela [8, 0, 2, 6, 4, 21, 2] jogos [6, 0, 2, 4, 4, 15, 2]
+- sem ocorrências
 
 ### 1925/26
 

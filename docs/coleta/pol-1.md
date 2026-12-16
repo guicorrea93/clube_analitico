@@ -4,7 +4,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 
 **Edições:** 98, de 1921 a 2025/26: os 98 títulos que a federação reconhece (torneios entre os campeões regionais em 1921-1926, 1946 e 1947; liga de 1927 a 1938 e desde 1948; 1962 só com a primavera).
 
-**Total:** 19667 jogos, 53027 gols, 103 clubes. Sem autores dos gols, cartões e público.
+**Total:** 19667 jogos, 53029 gols, 103 clubes. Sem autores dos gols e cartões; público do 90minut onde ele tem.
 
 **Fontes:**
 - RSSSF (polhist.html): matriz dos torneios (base dos jogos de 1921-1926, 1946 e 1947), tabela e matriz de cada temporada até 2000/01 (conferência), final de 1922 e play-offs de 1962; lista de campeões e de artilheiros;
@@ -92,7 +92,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 | 1999/00 | 16 | 240 | 675 | 0 / 2 | Polonia Varsóvia | — |
 | 2000/01 | 16 | 240 | 615 | 0 / 1 | Wisła Cracóvia | — |
 | 2001/02 | 16 | 224 | 562 | 4 / 0 | Legia Varsóvia | — |
-| 2002/03 | 16 | 240 | 647 | 0 / 1 | Wisła Cracóvia | — |
+| 2002/03 | 16 | 240 | 649 | 1 / 0 | Wisła Cracóvia | — |
 | 2003/04 | 14 | 182 | 500 | 0 / 1 | Wisła Cracóvia | — |
 | 2004/05 | 14 | 182 | 498 | 1 / 0 | Wisła Cracóvia | — |
 | 2005/06 | 16 | 240 | 557 | 1 / 0 | Legia Varsóvia | — |
@@ -681,15 +681,14 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 
 - Ruch Chorzów x Pogoń Szczecin (2002-06-03): DA no ogol; fica 3-0 pela matriz da Wikipédia
 - placar diferente na matriz da Wikipédia — Ruch Chorzów x Zagłębie Lubin: ogol 0-3; Wikipédia 3-0
+- placar diferente na matriz da Wikipédia — Legia Varsóvia x Wisła Płock: ogol 3-0; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Widzew Łódź x Wisła Cracóvia: ogol 2-4; Wikipédia 2-3
 - placar diferente na matriz da Wikipédia — Wisła Cracóvia x Polonia Varsóvia: ogol 3-0; Wikipédia 2-0
-- tabela da Wikipédia x jogos — Legia Varsóvia tabela [30, 17, 9, 4, 61, 29, 60] jogos [30, 17, 9, 4, 59, 29, 60]
-- tabela da Wikipédia x jogos — Wisła Płock tabela [30, 10, 7, 13, 29, 38, 37] jogos [30, 10, 7, 13, 29, 36, 37]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Widzew Łódź', 'Wisła Płock'])
 - 90minut: "KSZO Ostrowiec Świętokrzyski" casado com KSZO Ostrowiec pelos jogos (26 placares iguais)
 - 90minut: "Szczakowianka Jaworzno" casado com Szczakowianka pelos jogos (26 placares iguais)
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (26 placares iguais)
-- 90minut: 239 de 240 jogos casados (data, hora e público); 239 datas do 90minut
+- 90minut: 240 de 240 jogos casados (data, hora e público); 239 datas do 90minut
 
 ### 2003/04
 

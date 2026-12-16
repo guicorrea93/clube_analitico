@@ -277,9 +277,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2014/15: Panathinaikos -3
 - 2014/15: OFI Creta -29
 - 2014/15: Niki Volos -13
-- 2015/16: PAOK -3
 - 2015/16: Panathinaikos -3
 - 2015/16: AEK Atenas -3
+- 2015/16: PAOK -3
 - 2015/16: Atromitos -3
 - 2016/17: PAOK -3
 - 2017/18: PAOK -3
@@ -290,23 +290,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018/19: Panathinaikos -11
 - 2019/20: Xanthi -12
 - 2019/20: Panionios -6
-- 2024/25: Aris Salônica -21
-- 2024/25: Asteras Tripolis -17
-- 2024/25: Atromitos -17
-- 2024/25: OFI Creta -18
-- 2025/26: Aris Salônica -15
-- 2025/26: Levadiakos -21
-- 2025/26: OFI Creta -16
-- 2025/26: Volos NFC -15
-- 1946/47: Iraklis -1
-- 1946/47: Makedonikos -2
-- 1948/49: Panathinaikos -1
-- 1948/49: Aris Salônica -1
-- 1950/51: Iraklis -1
-- 1956/57: Ethnikos Piraeus -4
-- 1956/57: Panargiakos -2
 - 1957/58: Ethnikos Piraeus -2
-- 1958/59: Apollon Kalamarias -1
 
 ## 7. Correções e decisões (com o motivo)
 

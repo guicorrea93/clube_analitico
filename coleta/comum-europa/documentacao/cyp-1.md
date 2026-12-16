@@ -187,8 +187,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2013/14: Enosis Paralimni -3
 - 2013/14: Alki Larnaca -41
 - 2015/16: AEL Limassol -2
-- 2016/17: Ermis Aradippou -6
 - 2016/17: AEZ Zakakiou -6
+- 2016/17: Ermis Aradippou -6
 - 2018/19: Anorthosis -6
 - 2018/19: Pafos FC -6
 

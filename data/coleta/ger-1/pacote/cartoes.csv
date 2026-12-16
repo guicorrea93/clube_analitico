@@ -148,7 +148,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0036,Hansa Rostock,René Rydlewicz,72,,amarelo,ESPN
 2001-0037,Bayer Leverkusen,Ulf Kirsten,52,,amarelo,ESPN
 2001-0037,Borussia Mönchengladbach,Steffen Korell,68,,amarelo,ESPN
-2001-0037,Bayer Leverkusen,Boris Zivkovic,84,,amarelo,ESPN
+2001-0037,Bayer Leverkusen,Boris Živković,84,,amarelo,ESPN
 2001-0037,Bayer Leverkusen,Bernd Schneider,85,,amarelo,ESPN
 2001-0038,Bayern de Munique,Thorsten Fink,39,,amarelo,ESPN
 2001-0038,Bayern de Munique,Samuel Kuffour,58,,amarelo,ESPN
@@ -211,7 +211,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0051,Wolfsburg,Dusan Petkovic,14,,amarelo,ESPN
 2001-0051,Stuttgart,Zvonimir Soldo,32,,amarelo,ESPN
 2001-0051,Wolfsburg,Charles Akonnor,48,,amarelo,ESPN
-2001-0051,Wolfsburg,Marino Biliskov,79,,amarelo,ESPN
+2001-0051,Wolfsburg,Marino Biliškov,79,,amarelo,ESPN
 2001-0052,Werder Bremen,Marco Bode,42,,amarelo,ESPN
 2001-0052,Colônia,Janosch Dziwior,61,,amarelo,ESPN
 2001-0052,Colônia,Miroslav Baranek,63,,amarelo,ESPN
@@ -267,7 +267,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0063,1860 Munique,Daniel Borimirov,39,,amarelo,ESPN
 2001-0063,Wolfsburg,Charles Akonnor,74,,amarelo,ESPN
 2001-0063,Wolfsburg,Charles Akonnor,84,,vermelho,ESPN
-2001-0063,Wolfsburg,Marino Biliskov,90,,vermelho,ESPN
+2001-0063,Wolfsburg,Marino Biliškov,90,,vermelho,ESPN
 2001-0064,Hamburgo,Sergej Barbarez,15,,amarelo,ESPN
 2001-0064,Hamburgo,Jorg Albertz,25,,amarelo,ESPN
 2001-0064,Nuremberg,Marek Nikl,51,,amarelo,ESPN
@@ -344,7 +344,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0082,Borussia Mönchengladbach,Marcin Mieciel,84,,amarelo,ESPN
 2001-0083,Bayer Leverkusen,Lúcio,26,,amarelo,ESPN
 2001-0083,Stuttgart,Timo Wenzel,39,,amarelo,ESPN
-2001-0083,Bayer Leverkusen,Boris Zivkovic,61,,amarelo,ESPN
+2001-0083,Bayer Leverkusen,Boris Živković,61,,amarelo,ESPN
 2001-0085,Schalke 04,Sven Vermant,30,,amarelo,ESPN
 2001-0085,1860 Munique,Uwe Ehlers,49,,amarelo,ESPN
 2001-0085,1860 Munique,Didier Dheedene,52,,amarelo,ESPN
@@ -567,7 +567,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0133,Bayer Leverkusen,Carsten Ramelow,52,,amarelo,ESPN
 2001-0133,Bayer Leverkusen,Ulf Kirsten,68,,amarelo,ESPN
 2001-0133,Bayer Leverkusen,Jens Nowotny,70,,vermelho,ESPN
-2001-0133,Bayer Leverkusen,Boris Zivkovic,79,,amarelo,ESPN
+2001-0133,Bayer Leverkusen,Boris Živković,79,,amarelo,ESPN
 2001-0133,Werder Bremen,Paul Stalteri,84,,amarelo,ESPN
 2001-0133,Bayer Leverkusen,Zé Roberto,86,,amarelo,ESPN
 2001-0134,Hamburgo,Jorg Albertz,1,,amarelo,ESPN
@@ -692,7 +692,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0161,Schalke 04,Victor Okechekwu Agali,56,,amarelo,ESPN
 2001-0161,Schalke 04,Andreas Möller,59,,amarelo,ESPN
 2001-0161,Schalke 04,Niels Oude Kamphuis,61,,amarelo,ESPN
-2001-0162,Wolfsburg,Marino Biliskov,26,,amarelo,ESPN
+2001-0162,Wolfsburg,Marino Biliškov,26,,amarelo,ESPN
 2001-0162,Bayer Leverkusen,Diego Placente,28,,amarelo,ESPN
 2001-0162,Bayer Leverkusen,Carsten Ramelow,45,,amarelo,ESPN
 2001-0162,Bayer Leverkusen,Dimitar Berbatov,58,,amarelo,ESPN
@@ -762,7 +762,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0176,Hertha Berlin,Andreas Neuendorf,45,,amarelo,ESPN
 2001-0177,Borussia Dortmund,Christoph Metzelder,33,,amarelo,ESPN
 2001-0177,Borussia Dortmund,Aparecido Evanilson,37,,amarelo,ESPN
-2001-0177,Wolfsburg,Marino Biliskov,49,,amarelo,ESPN
+2001-0177,Wolfsburg,Marino Biliškov,49,,amarelo,ESPN
 2001-0177,Wolfsburg,Martin Petrov,59,,amarelo,ESPN
 2001-0177,Borussia Dortmund,Sebastian Kehl,60,,amarelo,ESPN
 2001-0177,Wolfsburg,Maik Franz,70,,amarelo,ESPN
@@ -1096,7 +1096,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0257,Hamburgo,Nico-Jan Hoogma,41,,amarelo,ESPN
 2001-0257,Bayern de Munique,Owen Hargreaves,67,,amarelo,ESPN
 2001-0257,Hamburgo,Bernd Hollerbach,80,,amarelo,ESPN
-2001-0257,Bayern de Munique,Hasan Salihamidzic,81,,amarelo,ESPN
+2001-0257,Bayern de Munique,Hasan Salihamidžić,81,,amarelo,ESPN
 2001-0257,Bayern de Munique,Thomas Linke,90,,amarelo,ESPN
 2001-0258,1860 Munique,Markus Weissenberger,23,,amarelo,ESPN
 2001-0258,St. Pauli,Oliver Held,30,,amarelo,ESPN
@@ -1116,7 +1116,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0261,Hansa Rostock,Mohamed Emara,76,,amarelo,ESPN
 2001-0261,Hansa Rostock,Steffen Baumgart,82,,amarelo,ESPN
 2001-0261,Werder Bremen,Frank Verlaat,83,,amarelo,ESPN
-2001-0262,Bayer Leverkusen,Boris Zivkovic,5,,amarelo,ESPN
+2001-0262,Bayer Leverkusen,Boris Živković,5,,amarelo,ESPN
 2001-0262,Colônia,Alexander Voigt,7,,amarelo,ESPN
 2001-0262,Colônia,Dirk Lottner,22,,amarelo,ESPN
 2001-0262,Bayer Leverkusen,Ulf Kirsten,45,,amarelo,ESPN
@@ -1151,7 +1151,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0267,Nuremberg,Paulo Rink,27,,amarelo,ESPN
 2001-0267,Hansa Rostock,René Rydlewicz,45,,amarelo,ESPN
 2001-0268,Hertha Berlin,Bart Goor,25,,amarelo,ESPN
-2001-0268,Wolfsburg,Marino Biliskov,39,,amarelo,ESPN
+2001-0268,Wolfsburg,Marino Biliškov,39,,amarelo,ESPN
 2001-0268,Wolfsburg,Dorinel Munteanu,42,,amarelo,ESPN
 2001-0268,Wolfsburg,Maik Franz,60,,amarelo,ESPN
 2001-0268,Hertha Berlin,Marcelino Paraiba,60,,amarelo,ESPN
@@ -1387,7 +1387,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0019,Wolfsburg,Stefan Schnoor,68,,amarelo,ESPN
 2002-0019,Wolfsburg,Diego Klimowicz,88,,amarelo,ESPN
 2002-0019,Wolfsburg,Miroslav Karhan,90,,amarelo,ESPN
-2002-0020,Bayer Leverkusen,Boris Zivkovic,39,,amarelo,ESPN
+2002-0020,Bayer Leverkusen,Boris Živković,39,,amarelo,ESPN
 2002-0020,Bayer Leverkusen,Oliver Neuville,57,,amarelo,ESPN
 2002-0020,Bochum,Filip Tapalovic,85,,amarelo,ESPN
 2002-0021,Borussia Mönchengladbach,Lawrence Aidoo,37,,amarelo,ESPN
@@ -1417,7 +1417,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0028,1860 Munique,Marcus Purk,42,,amarelo,ESPN
 2002-0028,Bayern de Munique,Bixente Lizarazu,43,,amarelo,ESPN
 2002-0028,Bayern de Munique,Thomas Linke,44,,amarelo,ESPN
-2002-0028,Bayern de Munique,Hasan Salihamidzic,69,,amarelo,ESPN
+2002-0028,Bayern de Munique,Hasan Salihamidžić,69,,amarelo,ESPN
 2002-0028,1860 Munique,Martin Max,90,,amarelo,ESPN
 2002-0029,Hertha Berlin,Stefan Beinlich,10,,amarelo,ESPN
 2002-0029,Borussia Mönchengladbach,Max Eberl,42,,amarelo,ESPN
@@ -1460,7 +1460,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0036,Wolfsburg,Stefan Schnoor,74,,amarelo,ESPN
 2002-0036,Hamburgo,Marek Heinz,81,,amarelo,ESPN
 2002-0037,Bayern de Munique,Jens Jeremies,26,,amarelo,ESPN
-2002-0037,Bayern de Munique,Hasan Salihamidzic,69,,amarelo,ESPN
+2002-0037,Bayern de Munique,Hasan Salihamidžić,69,,amarelo,ESPN
 2002-0037,Nuremberg,Cacau,80,,amarelo,ESPN
 2002-0038,Hertha Berlin,Michael Hartmann,35,,amarelo,ESPN
 2002-0038,Arminia Bielefeld,Rüdiger Kauf,43,,amarelo,ESPN
@@ -1553,7 +1553,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0056,Bayern de Munique,Robert Kovac,44,,amarelo,ESPN
 2002-0056,Bayer Leverkusen,Pascal Ojigwe,55,,amarelo,ESPN
 2002-0056,Bayern de Munique,Michael Ballack,66,,amarelo,ESPN
-2002-0056,Bayer Leverkusen,Boris Zivkovic,75,,amarelo,ESPN
+2002-0056,Bayer Leverkusen,Boris Živković,75,,amarelo,ESPN
 2002-0056,Bayern de Munique,Niko Kovač,84,,amarelo,ESPN
 2002-0057,Borussia Dortmund,Stefan Reuter,26,,amarelo,ESPN
 2002-0057,Borussia Mönchengladbach,Jeff Strasser,28,,amarelo,ESPN
@@ -1619,10 +1619,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0072,Werder Bremen,Mladen Krstajic,89,,amarelo,ESPN
 2002-0072,Hansa Rostock,Gerd Wimmer,90,,amarelo,ESPN
 2002-0073,Bayer Leverkusen,Hanno Balitsch,3,,amarelo,ESPN
-2002-0073,Bayer Leverkusen,Boris Zivkovic,16,,amarelo,ESPN
+2002-0073,Bayer Leverkusen,Boris Živković,16,,amarelo,ESPN
 2002-0073,Kaiserslautern,Mario Basler,19,,amarelo,ESPN
 2002-0073,Kaiserslautern,Thomas Riedl,24,,amarelo,ESPN
-2002-0073,Bayer Leverkusen,Boris Zivkovic,33,,vermelho,ESPN
+2002-0073,Bayer Leverkusen,Boris Živković,33,,vermelho,ESPN
 2002-0073,Kaiserslautern,Harry Koch,44,,amarelo,ESPN
 2002-0074,Borussia Dortmund,Márcio Amoroso,26,,amarelo,ESPN
 2002-0074,Arminia Bielefeld,Mamadou Diabang,87,,amarelo,ESPN
@@ -1745,7 +1745,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0101,Borussia Dortmund,Jan Koller,65,,amarelo,ESPN
 2002-0101,Borussia Dortmund,Jens Lehmann,67,,vermelho,ESPN
 2002-0101,Borussia Dortmund,Sebastian Kehl,71,,amarelo,ESPN
-2002-0102,Bayer Leverkusen,Boris Zivkovic,21,,amarelo,ESPN
+2002-0102,Bayer Leverkusen,Boris Živković,21,,amarelo,ESPN
 2002-0102,Schalke 04,Christian Poulsen,27,,amarelo,ESPN
 2002-0102,Bayer Leverkusen,Oliver Neuville,33,,amarelo,ESPN
 2002-0102,Bayer Leverkusen,Diego Placente,48,,amarelo,ESPN
@@ -1783,7 +1783,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0110,Bayer Leverkusen,Diego Placente,75,,vermelho,ESPN
 2002-0110,Borussia Mönchengladbach,Jorg Stiel,88,,amarelo,ESPN
 2002-0110,Bayer Leverkusen,Bernd Schneider,89,,amarelo,ESPN
-2002-0110,Bayer Leverkusen,Boris Zivkovic,90,,amarelo,ESPN
+2002-0110,Bayer Leverkusen,Boris Živković,90,,amarelo,ESPN
 2002-0111,Wolfsburg,Maik Franz,33,,amarelo,ESPN
 2002-0111,Bayern de Munique,Mehmet Scholl,55,,amarelo,ESPN
 2002-0111,Wolfsburg,Hans Sarpei,65,,amarelo,ESPN
@@ -1930,7 +1930,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0145,Nuremberg,Andreas Wolf,30,,amarelo,ESPN
 2002-0145,Bayer Leverkusen,Yıldıray Baştürk,41,,amarelo,ESPN
 2002-0145,Bayer Leverkusen,Hanno Balitsch,55,,amarelo,ESPN
-2002-0145,Bayer Leverkusen,Boris Zivkovic,65,,amarelo,ESPN
+2002-0145,Bayer Leverkusen,Boris Živković,65,,amarelo,ESPN
 2002-0145,Nuremberg,Tommy Svindal Larsen,67,,amarelo,ESPN
 2002-0145,Bayer Leverkusen,Bernd Schneider,79,,amarelo,ESPN
 2002-0146,Bayern de Munique,Michael Ballack,40,,amarelo,ESPN
@@ -2050,7 +2050,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0174,Schalke 04,Victor Okechekwu Agali,76,,amarelo,ESPN
 2002-0175,Bayer Leverkusen,Juan,15,,amarelo,ESPN
 2002-0175,Bayer Leverkusen,Bernd Schneider,44,,amarelo,ESPN
-2002-0175,Bayer Leverkusen,Boris Zivkovic,50,,amarelo,ESPN
+2002-0175,Bayer Leverkusen,Boris Živković,50,,amarelo,ESPN
 2002-0175,Bochum,Sebastian Schindzielorz,50,,amarelo,ESPN
 2002-0176,Arminia Bielefeld,Rüdiger Kauf,18,,amarelo,ESPN
 2002-0176,Wolfsburg,Dorinel Munteanu,59,,amarelo,ESPN
@@ -2149,7 +2149,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0200,Werder Bremen,Fabian Ernst,24,,amarelo,ESPN
 2002-0200,Bayer Leverkusen,Marko Babic,30,,amarelo,ESPN
 2002-0200,Werder Bremen,Razundara Tjikuzu,32,,amarelo,ESPN
-2002-0200,Bayer Leverkusen,Boris Zivkovic,47,,amarelo,ESPN
+2002-0200,Bayer Leverkusen,Boris Živković,47,,amarelo,ESPN
 2002-0200,Werder Bremen,Aílton,88,,amarelo,ESPN
 2002-0200,Bayer Leverkusen,Carsten Ramelow,88,,amarelo,ESPN
 2002-0201,Borussia Mönchengladbach,Max Eberl,45,,amarelo,ESPN
@@ -2178,7 +2178,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0207,Hamburgo,Christian Rahn,80,,amarelo,ESPN
 2002-0207,Hertha Berlin,Thorben Marx,83,,amarelo,ESPN
 2002-0208,Bayer Leverkusen,Diego Placente,9,,amarelo,ESPN
-2002-0208,Bayer Leverkusen,Boris Zivkovic,27,,amarelo,ESPN
+2002-0208,Bayer Leverkusen,Boris Živković,27,,amarelo,ESPN
 2002-0208,Bayer Leverkusen,Carsten Ramelow,38,,amarelo,ESPN
 2002-0208,Bayern de Munique,Robert Kovac,58,,amarelo,ESPN
 2002-0209,Borussia Mönchengladbach,Max Eberl,52,,amarelo,ESPN
@@ -2423,7 +2423,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0272,Kaiserslautern,Bill Tchato,74,,amarelo,ESPN
 2002-0272,Bayern de Munique,Willy Sagnol,90,,amarelo,ESPN
 2002-0272,Bayern de Munique,Michael Ballack,90,,amarelo,ESPN
-2002-0273,Wolfsburg,Marino Biliskov,34,,amarelo,ESPN
+2002-0273,Wolfsburg,Marino Biliškov,34,,amarelo,ESPN
 2002-0273,Wolfsburg,Stefan Schnoor,52,,amarelo,ESPN
 2002-0273,Borussia Dortmund,Christian Wörns,60,,amarelo,ESPN
 2002-0273,Wolfsburg,Thomas Rytter,62,,amarelo,ESPN
@@ -2485,7 +2485,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0285,Werder Bremen,Paul Stalteri,90,,amarelo,ESPN
 2002-0286,Kaiserslautern,Ciriaco Sforza,39,,amarelo,ESPN
 2002-0286,Wolfsburg,Patrick Weiser,55,,amarelo,ESPN
-2002-0286,Wolfsburg,Marino Biliskov,60,,amarelo,ESPN
+2002-0286,Wolfsburg,Marino Biliškov,60,,amarelo,ESPN
 2002-0286,Kaiserslautern,Vratislav Lokvenc,79,,amarelo,ESPN
 2002-0286,Kaiserslautern,Miroslav Klose,89,,amarelo,ESPN
 2002-0287,Arminia Bielefeld,Daniel Bogusz,16,,amarelo,ESPN
@@ -2529,7 +2529,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0297,Werder Bremen,Johan Micoud,67,,amarelo,ESPN
 2002-0297,Schalke 04,Émile Mpenza,80,,amarelo,ESPN
 2002-0298,Nuremberg,Dieter Frey,44,,amarelo,ESPN
-2002-0298,Bayer Leverkusen,Boris Zivkovic,61,,amarelo,ESPN
+2002-0298,Bayer Leverkusen,Boris Živković,61,,amarelo,ESPN
 2002-0298,Bayer Leverkusen,Oliver Neuville,82,,amarelo,ESPN
 2002-0299,Arminia Bielefeld,Ansgar Brinkmann,23,,amarelo,ESPN
 2002-0299,Arminia Bielefeld,Daniel Bogusz,63,,amarelo,ESPN
@@ -2559,7 +2559,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0305,1860 Munique,Roman Týce,56,,amarelo,ESPN
 2002-0305,Bochum,Soren Colding,71,,amarelo,ESPN
 2002-0306,Wolfsburg,Pablo Thiam,51,,amarelo,ESPN
-2002-0306,Wolfsburg,Marino Biliskov,53,,amarelo,ESPN
+2002-0306,Wolfsburg,Marino Biliškov,53,,amarelo,ESPN
 2002-0306,Stuttgart,Heiko Gerber,79,,amarelo,ESPN
 2003-0001,Eintracht Frankfurt,Alexander Schur,36,,amarelo,ESPN
 2003-0001,Bayern de Munique,Owen Hargreaves,75,,amarelo,ESPN
@@ -2582,7 +2582,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0005,Hamburgo,Bastian Reinhardt,73,,amarelo,ESPN
 2003-0006,Hertha Berlin,Michael Hartmann,5,,amarelo,ESPN
 2003-0006,Werder Bremen,Ludovic Magnin,37,,amarelo,ESPN
-2003-0007,Wolfsburg,Marino Biliskov,19,,amarelo,ESPN
+2003-0007,Wolfsburg,Marino Biliškov,19,,amarelo,ESPN
 2003-0007,Bochum,Peter Madsen,38,,amarelo,ESPN
 2003-0007,Wolfsburg,Andres Nicolas D'Alessandro,43,,amarelo,ESPN
 2003-0007,Bochum,Raymond Kalla Nkongo,56,,amarelo,ESPN
@@ -2607,7 +2607,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0010,Colônia,Andriy Voronin,83,,amarelo,ESPN
 2003-0010,Kaiserslautern,Stijn Vreven,83,,amarelo,ESPN
 2003-0010,Kaiserslautern,Mika Nurmela,89,,amarelo,ESPN
-2003-0011,Wolfsburg,Marino Biliskov,40,,amarelo,ESPN
+2003-0011,Wolfsburg,Marino Biliškov,40,,amarelo,ESPN
 2003-0011,Wolfsburg,Andres Nicolas D'Alessandro,60,,amarelo,ESPN
 2003-0011,Wolfsburg,Thomas Rytter,62,,amarelo,ESPN
 2003-0012,Hannover 96,Julian de Guzman,15,,amarelo,ESPN
@@ -2817,7 +2817,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0060,Stuttgart,Imre Szabics,43,,amarelo,ESPN
 2003-0060,Stuttgart,Kevin Kuranyi,65,,amarelo,ESPN
 2003-0061,Bayer Leverkusen,Robson Ponte,12,,amarelo,ESPN
-2003-0061,Wolfsburg,Marino Biliskov,31,,amarelo,ESPN
+2003-0061,Wolfsburg,Marino Biliškov,31,,amarelo,ESPN
 2003-0061,Wolfsburg,Stefan Schnoor,54,,amarelo,ESPN
 2003-0061,Bayer Leverkusen,Teddy Lucic,73,,amarelo,ESPN
 2003-0061,Wolfsburg,Andres Nicolas D'Alessandro,80,,amarelo,ESPN
@@ -2834,7 +2834,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0063,Hertha Berlin,Alexander Mladenov,88,,amarelo,ESPN
 2003-0063,Hamburgo,Collin Benjamin,89,,amarelo,ESPN
 2003-0064,Hertha Berlin,Michael Hartmann,43,,amarelo,ESPN
-2003-0064,Bayern de Munique,Hasan Salihamidzic,51,,amarelo,ESPN
+2003-0064,Bayern de Munique,Hasan Salihamidžić,51,,amarelo,ESPN
 2003-0064,Bayern de Munique,Bixente Lizarazu,61,,amarelo,ESPN
 2003-0064,Hertha Berlin,Roberto Pinto,87,,amarelo,ESPN
 2003-0065,Eintracht Frankfurt,Alexander Schur,44,,amarelo,ESPN
@@ -2870,14 +2870,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0071,Bayer Leverkusen,Oliver Neuville,55,,amarelo,ESPN
 2003-0071,Bayer Leverkusen,Daniel Bierofka,88,,amarelo,ESPN
 2003-0071,Hansa Rostock,Razundara Tjikuzu,88,,amarelo,ESPN
-2003-0072,Wolfsburg,Marino Biliskov,21,,amarelo,ESPN
+2003-0072,Wolfsburg,Marino Biliškov,21,,amarelo,ESPN
 2003-0072,Wolfsburg,Andres Nicolas D'Alessandro,22,,amarelo,ESPN
 2003-0072,Wolfsburg,Stefan Schnoor,45,,amarelo,ESPN
 2003-0072,Werder Bremen,Paul Stalteri,72,,amarelo,ESPN
 2003-0073,Freiburg,Zlatan Bajramovic,24,,amarelo,ESPN
 2003-0073,Freiburg,Dennis Kruppke,69,,amarelo,ESPN
 2003-0073,Colônia,Sebastian Helbig,72,,amarelo,ESPN
-2003-0074,Bayern de Munique,Hasan Salihamidzic,28,,amarelo,ESPN
+2003-0074,Bayern de Munique,Hasan Salihamidžić,28,,amarelo,ESPN
 2003-0074,Borussia Mönchengladbach,Jeff Strasser,55,,amarelo,ESPN
 2003-0075,Borussia Dortmund,Niclas Jensen,26,,amarelo,ESPN
 2003-0075,Hannover 96,Thomas Christiansen,36,,amarelo,ESPN
@@ -2897,7 +2897,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0078,Wolfsburg,Francesco Baiano,39,,amarelo,ESPN
 2003-0078,Hansa Rostock,Jochen Kientz,48,,amarelo,ESPN
 2003-0078,Hansa Rostock,Gernot Plassnegger,68,,amarelo,ESPN
-2003-0078,Wolfsburg,Marino Biliskov,73,,amarelo,ESPN
+2003-0078,Wolfsburg,Marino Biliškov,73,,amarelo,ESPN
 2003-0078,Hansa Rostock,Gernot Plassnegger,81,,vermelho,ESPN
 2003-0079,Stuttgart,Jurica Vranjes,26,,amarelo,ESPN
 2003-0079,Werder Bremen,Umit Davala,45,,amarelo,ESPN
@@ -2973,7 +2973,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0096,Hertha Berlin,Pál Dárdai,34,,amarelo,ESPN
 2003-0096,Wolfsburg,Juan Carlos Menseguez,37,,amarelo,ESPN
 2003-0096,Hertha Berlin,Bart Goor,66,,amarelo,ESPN
-2003-0096,Wolfsburg,Marino Biliskov,67,,amarelo,ESPN
+2003-0096,Wolfsburg,Marino Biliškov,67,,amarelo,ESPN
 2003-0096,Hertha Berlin,Luizao,68,,amarelo,ESPN
 2003-0096,Wolfsburg,Miroslav Karhan,76,,amarelo,ESPN
 2003-0097,Eintracht Frankfurt,Stefan Lexa,32,,amarelo,ESPN
@@ -3029,7 +3029,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0108,Borussia Dortmund,Ewerthon,29,,amarelo,ESPN
 2003-0108,Borussia Dortmund,Markus Brzenska,35,,amarelo,ESPN
 2003-0108,Borussia Dortmund,Markus Brzenska,43,,vermelho,ESPN
-2003-0108,Bayern de Munique,Hasan Salihamidzic,89,,amarelo,ESPN
+2003-0108,Bayern de Munique,Hasan Salihamidžić,89,,amarelo,ESPN
 2003-0109,Hamburgo,Naohiro Takahara,54,,amarelo,ESPN
 2003-0109,Colônia,Christian Springer,59,,amarelo,ESPN
 2003-0109,Hamburgo,Raphael Wicky,79,,amarelo,ESPN
@@ -3051,7 +3051,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0112,Bayern de Munique,Roy Makaay,45,,amarelo,ESPN
 2003-0112,1860 Munique,Andreas Gorlitz,54,,amarelo,ESPN
 2003-0112,1860 Munique,Andreas Gorlitz,60,,vermelho,ESPN
-2003-0112,Bayern de Munique,Hasan Salihamidzic,60,,vermelho,ESPN
+2003-0112,Bayern de Munique,Hasan Salihamidžić,60,,vermelho,ESPN
 2003-0113,Hannover 96,Mohammadou Idrissou,45,,amarelo,ESPN
 2003-0113,Hannover 96,Thomas Brdaric,86,,amarelo,ESPN
 2003-0114,Borussia Mönchengladbach,Joris Van Hout,30,,amarelo,ESPN
@@ -3153,7 +3153,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0137,Bayer Leverkusen,Bernd Schneider,65,,amarelo,ESPN
 2003-0137,Werder Bremen,Johan Micoud,67,,vermelho,ESPN
 2003-0137,Bayer Leverkusen,Jens Nowotny,89,,vermelho,ESPN
-2003-0138,Bayern de Munique,Hasan Salihamidzic,7,,amarelo,ESPN
+2003-0138,Bayern de Munique,Hasan Salihamidžić,7,,amarelo,ESPN
 2003-0138,Stuttgart,Imre Szabics,56,,amarelo,ESPN
 2003-0138,Bayern de Munique,Michael Ballack,58,,amarelo,ESPN
 2003-0138,Stuttgart,Andreas Hinkel,77,,amarelo,ESPN
@@ -3386,7 +3386,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0191,Bayern de Munique,Willy Sagnol,29,,amarelo,ESPN
 2003-0191,Wolfsburg,Marko Topic,29,,amarelo,ESPN
 2003-0191,Bayern de Munique,Martín Demichelis,37,,amarelo,ESPN
-2003-0191,Wolfsburg,Marino Biliskov,44,,amarelo,ESPN
+2003-0191,Wolfsburg,Marino Biliškov,44,,amarelo,ESPN
 2003-0191,Bayern de Munique,Jens Jeremies,75,,amarelo,ESPN
 2003-0192,Eintracht Frankfurt,Alexander Schur,22,,amarelo,ESPN
 2003-0192,Borussia Mönchengladbach,Thomas Broich,24,,amarelo,ESPN
@@ -3793,7 +3793,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0279,Bochum,Goncalves Edu,87,,amarelo,ESPN
 2003-0280,Wolfsburg,Stefan Schnoor,5,,amarelo,ESPN
 2003-0280,Kaiserslautern,Thomas Riedl,29,,amarelo,ESPN
-2003-0280,Wolfsburg,Marino Biliskov,70,,amarelo,ESPN
+2003-0280,Wolfsburg,Marino Biliškov,70,,amarelo,ESPN
 2003-0280,Wolfsburg,Hans Sarpei,84,,amarelo,ESPN
 2003-0280,Wolfsburg,Stefan Schnoor,85,,vermelho,ESPN
 2003-0280,Wolfsburg,Patrick Weiser,86,,amarelo,ESPN
@@ -3851,7 +3851,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0292,Kaiserslautern,Bill Tchato,67,,amarelo,ESPN
 2003-0292,Schalke 04,Jörg Böhme,78,,amarelo,ESPN
 2003-0292,Kaiserslautern,Stijn Vreven,78,,amarelo,ESPN
-2003-0293,Wolfsburg,Marino Biliskov,58,,amarelo,ESPN
+2003-0293,Wolfsburg,Marino Biliškov,58,,amarelo,ESPN
 2003-0294,Freiburg,Andreas Zeyer,5,,amarelo,ESPN
 2003-0294,Hamburgo,Milan Fukal,26,,amarelo,ESPN
 2003-0294,Hamburgo,Naohiro Takahara,60,,amarelo,ESPN
@@ -3867,7 +3867,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0296,Stuttgart,Horst Heldt,10,,amarelo,ESPN
 2003-0296,Bayern de Munique,Zé Roberto,18,,amarelo,ESPN
 2003-0296,Bayern de Munique,Michael Ballack,38,,amarelo,ESPN
-2003-0296,Bayern de Munique,Hasan Salihamidzic,41,,amarelo,ESPN
+2003-0296,Bayern de Munique,Hasan Salihamidžić,41,,amarelo,ESPN
 2003-0296,Bayern de Munique,Owen Hargreaves,41,,amarelo,ESPN
 2003-0296,Bayern de Munique,Jens Jeremies,70,,amarelo,ESPN
 2003-0296,Bayern de Munique,Claudio Pizarro,76,,amarelo,ESPN
@@ -4369,7 +4369,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0116,Hansa Rostock,Thomas Rasmussen,42,,amarelo,ESPN
 2004-0116,Hansa Rostock,Uwe Mohrle,61,,amarelo,ESPN
 2004-0116,Hamburgo,Sergej Barbarez,61,,amarelo,ESPN
-2004-0117,Bayern de Munique,Hasan Salihamidzic,51,,amarelo,ESPN
+2004-0117,Bayern de Munique,Hasan Salihamidžić,51,,amarelo,ESPN
 2004-0117,Bayern de Munique,Willy Sagnol,56,,amarelo,ESPN
 2004-0117,Bochum,Christoph Preuss,60,,amarelo,ESPN
 2004-0117,Bochum,Tomasz Zdebel,69,,amarelo,ESPN
@@ -4441,7 +4441,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0136,Nuremberg,Andreas Wolf,25,,vermelho,ESPN
 2004-0136,Nuremberg,Marek Nikl,59,,amarelo,ESPN
 2004-0136,Nuremberg,Tommy Svindal Larsen,67,,amarelo,ESPN
-2004-0136,Bayern de Munique,Hasan Salihamidzic,74,,vermelho,ESPN
+2004-0136,Bayern de Munique,Hasan Salihamidžić,74,,vermelho,ESPN
 2004-0136,Bayern de Munique,Zé Roberto,76,,amarelo,ESPN
 2004-0137,Hansa Rostock,Marcus Lantz,20,,amarelo,ESPN
 2004-0137,Hansa Rostock,Uwe Mohrle,33,,amarelo,ESPN
@@ -4556,7 +4556,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0169,Stuttgart,Cacau,71,,amarelo,ESPN
 2004-0169,Nuremberg,Mario Cantaluppi,76,,amarelo,ESPN
 2004-0170,Hertha Berlin,Yıldıray Baştürk,56,,amarelo,ESPN
-2004-0170,Bayern de Munique,Hasan Salihamidzic,56,,amarelo,ESPN
+2004-0170,Bayern de Munique,Hasan Salihamidžić,56,,amarelo,ESPN
 2004-0170,Hertha Berlin,Niko Kovač,79,,amarelo,ESPN
 2004-0170,Bayern de Munique,Mehmet Scholl,81,,amarelo,ESPN
 2004-0170,Hertha Berlin,Marcelinho,87,,amarelo,ESPN
@@ -5401,7 +5401,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0076,Schalke 04,Fabian Ernst,16,,amarelo,ESPN
 2005-0076,Bayern de Munique,Oliver Kahn,45,,amarelo,ESPN
 2005-0076,Bayern de Munique,Roque Santa Cruz,45,,amarelo,ESPN
-2005-0076,Bayern de Munique,Hasan Salihamidzic,68,,amarelo,ESPN
+2005-0076,Bayern de Munique,Hasan Salihamidžić,68,,amarelo,ESPN
 2005-0076,Bayern de Munique,Roy Makaay,70,,amarelo,ESPN
 2005-0076,Schalke 04,Mladen Krstajic,78,,amarelo,ESPN
 2005-0076,Bayern de Munique,Michael Ballack,80,,amarelo,ESPN
@@ -6001,7 +6001,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0221,Stuttgart,Mario Gómez,73,,amarelo,ESPN
 2005-0221,Stuttgart,Heiko Gerber,78,,amarelo,ESPN
 2005-0222,Wolfsburg,Pablo Thiam,37,,amarelo,ESPN
-2005-0222,Bayern de Munique,Hasan Salihamidzic,49,,amarelo,ESPN
+2005-0222,Bayern de Munique,Hasan Salihamidžić,49,,amarelo,ESPN
 2005-0222,Wolfsburg,Hans Sarpei,55,,amarelo,ESPN
 2005-0222,Wolfsburg,Kevin Hofland,61,,amarelo,ESPN
 2005-0223,Hertha Berlin,Yıldıray Baştürk,4,,amarelo,ESPN
@@ -6106,8 +6106,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0246,Colônia,Lukas Podolski,38,,amarelo,ESPN
 2005-0246,Bayern de Munique,Michael Ballack,44,,amarelo,ESPN
 2005-0246,Bayern de Munique,Michael Ballack,44,,amarelo,ESPN
-2005-0246,Bayern de Munique,Hasan Salihamidzic,55,,amarelo,ESPN
-2005-0246,Bayern de Munique,Hasan Salihamidzic,55,,amarelo,ESPN
+2005-0246,Bayern de Munique,Hasan Salihamidžić,55,,amarelo,ESPN
+2005-0246,Bayern de Munique,Hasan Salihamidžić,55,,amarelo,ESPN
 2005-0246,Colônia,Christian Lell,80,,amarelo,ESPN
 2005-0246,Colônia,Christian Lell,80,,amarelo,ESPN
 2005-0247,Borussia Mönchengladbach,Niels Oude Kamphuis,40,,amarelo,ESPN
@@ -6450,7 +6450,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0020,Bayer Leverkusen,Carsten Ramelow,83,,vermelho,ESPN
 2006-0021,Nuremberg,Andreas Wolf,60,,amarelo,ESPN
 2006-0021,Bayern de Munique,Willy Sagnol,74,,amarelo,ESPN
-2006-0021,Bayern de Munique,Hasan Salihamidzic,84,,amarelo,ESPN
+2006-0021,Bayern de Munique,Hasan Salihamidžić,84,,amarelo,ESPN
 2006-0022,Arminia Bielefeld,Ioannis Masmanidis,66,,amarelo,ESPN
 2006-0023,Alemannia Aachen,Sergio Pinto,42,,amarelo,ESPN
 2006-0023,Hannover 96,Altin Lala,45,,amarelo,ESPN
@@ -6765,7 +6765,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0100,Borussia Dortmund,Marc-André Kruska,62,,amarelo,ESPN
 2006-0100,Borussia Dortmund,Tinga,73,,amarelo,ESPN
 2006-0100,Werder Bremen,Tim Borowski,76,,amarelo,ESPN
-2006-0101,Bayern de Munique,Hasan Salihamidzic,74,,amarelo,ESPN
+2006-0101,Bayern de Munique,Hasan Salihamidžić,74,,amarelo,ESPN
 2006-0101,Bayer Leverkusen,Tranquillo Barnetta,90,,amarelo,ESPN
 2006-0102,Arminia Bielefeld,Jonas Kamper,36,,amarelo,ESPN
 2006-0102,Arminia Bielefeld,Bernd Korzynietz,43,,amarelo,ESPN
@@ -7106,7 +7106,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0187,Stuttgart,Ludovic Magnin,79,,amarelo,ESPN
 2006-0188,Arminia Bielefeld,Markus Schuler,28,,amarelo,ESPN
 2006-0188,Arminia Bielefeld,Thorben Marx,43,,amarelo,ESPN
-2006-0188,Bayern de Munique,Hasan Salihamidzic,56,,amarelo,ESPN
+2006-0188,Bayern de Munique,Hasan Salihamidžić,56,,amarelo,ESPN
 2006-0188,Bayern de Munique,Martín Demichelis,68,,amarelo,ESPN
 2006-0189,Nuremberg,Javier Pinola,47,,amarelo,ESPN
 2006-0189,Nuremberg,Vratislav Gresko,72,,amarelo,ESPN
@@ -7119,7 +7119,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0191,Bayern de Munique,Bastian Schweinsteiger,65,,amarelo,ESPN
 2006-0191,Bayern de Munique,Willy Sagnol,68,,amarelo,ESPN
 2006-0191,Alemannia Aachen,Reiner Plaßhenrich,86,,amarelo,ESPN
-2006-0191,Bayern de Munique,Hasan Salihamidzic,89,,amarelo,ESPN
+2006-0191,Bayern de Munique,Hasan Salihamidžić,89,,amarelo,ESPN
 2006-0191,Bayern de Munique,Martín Demichelis,90,,amarelo,ESPN
 2006-0191,Alemannia Aachen,Sascha Dum,90,1,amarelo,ESPN
 2006-0192,Hannover 96,Frank Fahrenhorst,41,,amarelo,ESPN
@@ -7470,7 +7470,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0274,Alemannia Aachen,Sascha Dum,67,,amarelo,ESPN
 2006-0275,Bayern de Munique,Mark van Bommel,15,,amarelo,ESPN
 2006-0275,Hamburgo,Timothée Atouba,40,,amarelo,ESPN
-2006-0275,Bayern de Munique,Hasan Salihamidzic,76,,amarelo,ESPN
+2006-0275,Bayern de Munique,Hasan Salihamidžić,76,,amarelo,ESPN
 2006-0275,Hamburgo,Timothée Atouba,90,,vermelho,ESPN
 2006-0276,Stuttgart,Roberto Hilbert,21,,amarelo,ESPN
 2006-0276,Borussia Mönchengladbach,Nando Rafael,56,,amarelo,ESPN
@@ -9482,7 +9482,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0168,Hamburgo,Guy Demel,77,,amarelo,ESPN
 2008-0168,Karlsruhe,Marco Engelhardt,82,,vermelho,ESPN
 2008-0169,Wolfsburg,Andrea Barzagli,54,,amarelo,ESPN
-2008-0169,Wolfsburg,Caiuby ,63,,amarelo,ESPN
+2008-0169,Wolfsburg,Caiuby,63,,amarelo,ESPN
 2008-0169,Bochum,Christoph Dabrowski,76,,amarelo,ESPN
 2008-0170,Borussia Dortmund,Tamás Hajnal,37,,amarelo,ESPN
 2008-0170,Borussia Dortmund,Roman Weidenfeller,84,,amarelo,ESPN
@@ -15954,7 +15954,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0041,Augsburg,Dominik Kohr,39,,amarelo,ESPN
 2014-0041,Bayer Leverkusen,Stefan Reinartz,41,,amarelo,ESPN
 2014-0041,Bayer Leverkusen,Emir Spahic,51,,amarelo,ESPN
-2014-0041,Augsburg,Caiuby ,90,3,amarelo,ESPN
+2014-0041,Augsburg,Caiuby,90,3,amarelo,ESPN
 2014-0042,Borussia Mönchengladbach,Christoph Kramer,19,,amarelo,ESPN
 2014-0042,Hamburgo,Dennis Diekmeier,41,,amarelo,ESPN
 2014-0043,Borussia Dortmund,Sokratis Papastathopoulos,61,,amarelo,ESPN
@@ -16108,7 +16108,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0082,Schalke 04,Jan Kirchhoff,66,,amarelo,ESPN
 2014-0082,Augsburg,Dominik Kohr,69,,amarelo,ESPN
 2014-0082,Schalke 04,Dennis Aogo,84,,amarelo,ESPN
-2014-0082,Augsburg,Caiuby ,86,,amarelo,ESPN
+2014-0082,Augsburg,Caiuby,86,,amarelo,ESPN
 2014-0083,Werder Bremen,Felix Kroos,18,,amarelo,ESPN
 2014-0083,Werder Bremen,Alejandro Gálvez,21,,amarelo,ESPN
 2014-0083,Mainz 05,Loris Karius,43,,amarelo,ESPN
@@ -16582,7 +16582,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0204,Hannover 96,Joselu,90,1,amarelo,ESPN
 2014-0205,Augsburg,Daniel Baier,36,,amarelo,ESPN
 2014-0205,Hertha Berlin,Per Skjelbred,68,,amarelo,ESPN
-2014-0205,Augsburg,Caiuby ,70,,amarelo,ESPN
+2014-0205,Augsburg,Caiuby,70,,amarelo,ESPN
 2014-0205,Augsburg,Markus Feulner,74,,amarelo,ESPN
 2014-0205,Hertha Berlin,Peter Niemeyer,76,,amarelo,ESPN
 2014-0205,Augsburg,Raúl Bobadilla,76,,amarelo,ESPN
@@ -17065,7 +17065,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0022,Bayer Leverkusen,Christoph Kramer,18,,amarelo,ESPN
 2015-0022,Bayern de Munique,Thiago Alcantara,19,,amarelo,ESPN
 2015-0022,Bayer Leverkusen,Robbie Kruse,72,,amarelo,ESPN
-2015-0023,Augsburg,Caiuby ,13,,amarelo,ESPN
+2015-0023,Augsburg,Caiuby,13,,amarelo,ESPN
 2015-0023,Augsburg,Hong Jeong-Ho,26,,amarelo,ESPN
 2015-0023,Ingolstadt,Mathew Leckie,41,,amarelo,ESPN
 2015-0023,Ingolstadt,Moritz Hartmann,57,,amarelo,ESPN
@@ -17283,7 +17283,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0075,Darmstadt 98,Marcel Heller,47,,amarelo,ESPN
 2015-0075,Augsburg,Daniel Baier,61,,amarelo,ESPN
 2015-0075,Darmstadt 98,György Garics,66,,amarelo,ESPN
-2015-0075,Augsburg,Caiuby ,67,,amarelo,ESPN
+2015-0075,Augsburg,Caiuby,67,,amarelo,ESPN
 2015-0075,Darmstadt 98,Luca Caldirola,85,,amarelo,ESPN
 2015-0076,Hertha Berlin,Genki Haraguchi,16,,amarelo,ESPN
 2015-0076,Schalke 04,Franco Di Santo,17,,amarelo,ESPN
@@ -17495,7 +17495,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0126,Augsburg,Raúl Bobadilla,39,,amarelo,ESPN
 2015-0126,Wolfsburg,Naldo,44,,amarelo,ESPN
 2015-0126,Augsburg,Ja-Cheol Koo,53,,amarelo,ESPN
-2015-0126,Augsburg,Caiuby ,60,,amarelo,ESPN
+2015-0126,Augsburg,Caiuby,60,,amarelo,ESPN
 2015-0126,Wolfsburg,Dante,65,,amarelo,ESPN
 2015-0126,Wolfsburg,Daniel Caligiuri,83,,amarelo,ESPN
 2015-0126,Wolfsburg,Dante,85,,vermelho,ESPN
@@ -17591,7 +17591,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0148,Ingolstadt,Danny da Costa,76,,amarelo,ESPN
 2015-0148,Bayer Leverkusen,Kevin Kampl,90,3,amarelo,ESPN
 2015-0149,Augsburg,Alexander Esswein,52,,amarelo,ESPN
-2015-0149,Augsburg,Caiuby ,56,,amarelo,ESPN
+2015-0149,Augsburg,Caiuby,56,,amarelo,ESPN
 2015-0151,Stuttgart,Toni Sunjic,56,,amarelo,ESPN
 2015-0151,Wolfsburg,André Schürrle,68,,amarelo,ESPN
 2015-0151,Stuttgart,Toni Sunjic,70,,vermelho,ESPN
@@ -17629,7 +17629,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0160,Hertha Berlin,Vedad Ibisevic,25,,amarelo,ESPN
 2015-0160,Augsburg,Philipp Max,42,,amarelo,ESPN
 2015-0160,Hertha Berlin,John Brooks,45,1,amarelo,ESPN
-2015-0160,Augsburg,Caiuby ,45,1,amarelo,ESPN
+2015-0160,Augsburg,Caiuby,45,1,amarelo,ESPN
 2015-0160,Augsburg,Paul Verhaegh,75,,amarelo,ESPN
 2015-0161,Eintracht Frankfurt,Szabolcs Huszti,56,,amarelo,ESPN
 2015-0161,Eintracht Frankfurt,Makoto Hasebe,85,,amarelo,ESPN
@@ -17685,7 +17685,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0174,Stuttgart,Daniel Didavi,67,,vermelho,ESPN
 2015-0174,Eintracht Frankfurt,Carlos Zambrano,75,,vermelho,ESPN
 2015-0175,Augsburg,Paul Verhaegh,20,,amarelo,ESPN
-2015-0175,Augsburg,Caiuby ,45,1,amarelo,ESPN
+2015-0175,Augsburg,Caiuby,45,1,amarelo,ESPN
 2015-0175,Ingolstadt,Pascal Gross,62,,amarelo,ESPN
 2015-0175,Ingolstadt,Darío Lezcano,87,,amarelo,ESPN
 2015-0175,Augsburg,Markus Feulner,87,,amarelo,ESPN
@@ -17823,7 +17823,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0209,Wolfsburg,Luiz Gustavo,24,,amarelo,ESPN
 2015-0209,Hannover 96,Marius Wolf,42,,amarelo,ESPN
 2015-0209,Hannover 96,Christian Schulz,56,,amarelo,ESPN
-2015-0210,Augsburg,Caiuby ,22,,amarelo,ESPN
+2015-0210,Augsburg,Caiuby,22,,amarelo,ESPN
 2015-0210,Augsburg,Paul Verhaegh,34,,amarelo,ESPN
 2015-0210,Hoffenheim,Niklas Süle,39,,amarelo,ESPN
 2015-0210,Hoffenheim,Kevin Volland,62,,amarelo,ESPN
@@ -17942,7 +17942,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0241,Werder Bremen,Papy Djilobodji,62,,amarelo,ESPN
 2015-0241,Mainz 05,Stefan Bell,89,,amarelo,ESPN
 2015-0242,Borussia Dortmund,Henrikh Mkhitaryan,24,,amarelo,ESPN
-2015-0242,Augsburg,Caiuby ,33,,amarelo,ESPN
+2015-0242,Augsburg,Caiuby,33,,amarelo,ESPN
 2015-0242,Augsburg,Jeffrey Gouweleeuw,87,,amarelo,ESPN
 2015-0242,Augsburg,Dominik Kohr,88,,amarelo,ESPN
 2015-0242,Augsburg,Ragnar Klavan,90,2,amarelo,ESPN
@@ -18020,7 +18020,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0258,Wolfsburg,Bruno Henrique,84,,amarelo,ESPN
 2015-0258,Wolfsburg,Dante,86,,amarelo,ESPN
 2015-0258,Wolfsburg,Dante,90,1,vermelho,ESPN
-2015-0259,Augsburg,Caiuby ,12,,amarelo,ESPN
+2015-0259,Augsburg,Caiuby,12,,amarelo,ESPN
 2015-0259,Augsburg,Daniel Opare,50,,amarelo,ESPN
 2015-0259,Werder Bremen,Theodor Gebre Selassie,68,,amarelo,ESPN
 2015-0259,Augsburg,Alfred Finnbogason,70,,amarelo,ESPN
@@ -18097,7 +18097,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0275,Bayern de Munique,Thiago Alcantara,77,,amarelo,ESPN
 2015-0276,Borussia Dortmund,Christian Pulisic,49,,amarelo,ESPN
 2015-0277,Augsburg,Daniel Baier,54,,amarelo,ESPN
-2015-0277,Augsburg,Caiuby ,90,2,amarelo,ESPN
+2015-0277,Augsburg,Caiuby,90,2,amarelo,ESPN
 2015-0278,Hoffenheim,Sebastian Rudy,20,,amarelo,ESPN
 2015-0278,Hoffenheim,Eugen Polanski,40,,amarelo,ESPN
 2015-0278,Borussia Mönchengladbach,Håvard Nordtveit,70,,amarelo,ESPN
@@ -18171,7 +18171,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0293,Augsburg,Daniel Baier,52,,amarelo,ESPN
 2015-0293,Augsburg,Alfred Finnbogason,62,,amarelo,ESPN
 2015-0293,Augsburg,Jeffrey Gouweleeuw,69,,amarelo,ESPN
-2015-0293,Augsburg,Caiuby ,80,,amarelo,ESPN
+2015-0293,Augsburg,Caiuby,80,,amarelo,ESPN
 2015-0293,Augsburg,Konstantinos Stafylidis,85,,amarelo,ESPN
 2015-0295,Hoffenheim,Eugen Polanski,10,,amarelo,ESPN
 2015-0295,Hannover 96,Salif Sané,26,,amarelo,ESPN
@@ -18297,7 +18297,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0018,Augsburg,Konstantinos Stafylidis,15,,amarelo,ESPN
 2016-0018,Werder Bremen,Theodor Gebre Selassie,25,,amarelo,ESPN
 2016-0018,Augsburg,Jeffrey Gouweleeuw,56,,amarelo,ESPN
-2016-0018,Augsburg,Caiuby ,87,,amarelo,ESPN
+2016-0018,Augsburg,Caiuby,87,,amarelo,ESPN
 2016-0019,Freiburg,Nicolas Höfler,39,,amarelo,ESPN
 2016-0019,Colônia,Marcel Risse,83,,amarelo,ESPN
 2016-0020,Wolfsburg,Yannick Gerhardt,11,,amarelo,ESPN
@@ -19630,7 +19630,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0050,RB Leipzig,Dayot Upamecano,62,,amarelo,ESPN
 2017-0050,Eintracht Frankfurt,Ante Rebic,90,,amarelo,ESPN
 2017-0051,Augsburg,Jan Morávek,39,,amarelo,ESPN
-2017-0051,Augsburg,Caiuby ,41,,amarelo,ESPN
+2017-0051,Augsburg,Caiuby,41,,amarelo,ESPN
 2017-0051,Stuttgart,Santiago Ascacibar,66,,amarelo,ESPN
 2017-0052,Werder Bremen,Robert Bauer,18,,amarelo,ESPN
 2017-0052,Werder Bremen,Florian Kainz,19,,amarelo,ESPN
@@ -19655,7 +19655,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0057,Stuttgart,Santiago Ascacibar,33,,amarelo,ESPN
 2017-0057,Eintracht Frankfurt,Simon Falette,64,,vermelho,ESPN
 2017-0057,Eintracht Frankfurt,Sébastien Haller,90,4,amarelo,ESPN
-2017-0058,Augsburg,Caiuby ,62,,amarelo,ESPN
+2017-0058,Augsburg,Caiuby,62,,amarelo,ESPN
 2017-0058,Borussia Dortmund,Jeremy Toljan,73,,amarelo,ESPN
 2017-0058,Augsburg,Marcel Heller,75,,amarelo,ESPN
 2017-0058,Augsburg,Ja-Cheol Koo,78,,amarelo,ESPN
@@ -19785,7 +19785,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0093,Bayern de Munique,David Alaba,65,,amarelo,ESPN
 2017-0093,Bayern de Munique,Javi Martínez,75,,amarelo,ESPN
 2017-0094,Augsburg,Daniel Opare,19,,amarelo,ESPN
-2017-0094,Augsburg,Caiuby ,38,,amarelo,ESPN
+2017-0094,Augsburg,Caiuby,38,,amarelo,ESPN
 2017-0094,Bayer Leverkusen,Panagiotis Retsos,39,,amarelo,ESPN
 2017-0094,Bayer Leverkusen,Leon Bailey,43,,amarelo,ESPN
 2017-0094,Augsburg,Jeffrey Gouweleeuw,43,,amarelo,ESPN
@@ -19939,7 +19939,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0133,Freiburg,Tim Kleindienst,90,1,amarelo,ESPN
 2017-0133,Colônia,Serhou Guirassy,90,5,amarelo,ESPN
 2017-0134,Hertha Berlin,Mathew Leckie,32,,amarelo,ESPN
-2017-0134,Augsburg,Caiuby ,42,,amarelo,ESPN
+2017-0134,Augsburg,Caiuby,42,,amarelo,ESPN
 2017-0134,Augsburg,Philipp Max,63,,amarelo,ESPN
 2017-0134,Hertha Berlin,Karim Rekik,87,,amarelo,ESPN
 2017-0135,Hoffenheim,Dennis Geiger,22,,amarelo,ESPN
@@ -20230,7 +20230,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0215,RB Leipzig,Kevin Kampl,87,,amarelo,ESPN
 2017-0216,Augsburg,Jan Morávek,75,,amarelo,ESPN
 2017-0216,Augsburg,Shawn Parker,81,,amarelo,ESPN
-2017-0216,Augsburg,Caiuby ,88,,amarelo,ESPN
+2017-0216,Augsburg,Caiuby,88,,amarelo,ESPN
 2017-0217,Borussia Mönchengladbach,Denis Zakaria,10,,amarelo,ESPN
 2017-0217,Werder Bremen,Maximilian Eggestein,27,,amarelo,ESPN
 2017-0217,Werder Bremen,Niklas Moisander,61,,amarelo,ESPN
@@ -20305,7 +20305,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0237,Mainz 05,Levin Öztunali,80,,amarelo,ESPN
 2017-0238,Augsburg,Gojko Kacar,38,,amarelo,ESPN
 2017-0238,Werder Bremen,Jirí Pavlenka,70,,amarelo,ESPN
-2017-0238,Augsburg,Caiuby ,80,,amarelo,ESPN
+2017-0238,Augsburg,Caiuby,80,,amarelo,ESPN
 2017-0239,Hertha Berlin,Valentino Lazaro,33,,amarelo,ESPN
 2017-0239,Hamburgo,Rick Van Drongelen,41,,amarelo,ESPN
 2017-0239,Hertha Berlin,Thomas Kraft,48,,amarelo,ESPN
@@ -20438,7 +20438,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0279,Augsburg,Philipp Max,29,,amarelo,ESPN
 2017-0279,Augsburg,Jeffrey Gouweleeuw,66,,amarelo,ESPN
 2017-0279,Mainz 05,Alexandru Maxim,68,,amarelo,ESPN
-2017-0279,Augsburg,Caiuby ,76,,amarelo,ESPN
+2017-0279,Augsburg,Caiuby,76,,amarelo,ESPN
 2017-0279,Augsburg,Alfred Finnbogason,90,2,amarelo,ESPN
 2017-0280,Hannover 96,Timo Hübers,40,,amarelo,ESPN
 2017-0280,Hoffenheim,Nadiem Amiri,57,,amarelo,ESPN
@@ -20454,7 +20454,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0283,Borussia Mönchengladbach,Jannik Vestergaard,65,,amarelo,ESPN
 2017-0283,Schalke 04,Franco Di Santo,84,,amarelo,ESPN
 2017-0284,Augsburg,Sergio Córdova,77,,amarelo,ESPN
-2017-0284,Augsburg,Caiuby ,78,,amarelo,ESPN
+2017-0284,Augsburg,Caiuby,78,,amarelo,ESPN
 2017-0284,Augsburg,Marcel Heller,90,,vermelho,ESPN
 2017-0285,Freiburg,Marco Terrazzino,45,,amarelo,ESPN
 2017-0285,Colônia,Yuya Osako,45,,amarelo,ESPN
@@ -20738,7 +20738,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0058,Borussia Dortmund,Marco Reus,52,,amarelo,ESPN
 2018-0058,Augsburg,Rani Khedira,54,,amarelo,ESPN
 2018-0058,Augsburg,Jeffrey Gouweleeuw,59,,amarelo,ESPN
-2018-0058,Augsburg,Caiuby ,63,,amarelo,ESPN
+2018-0058,Augsburg,Caiuby,63,,amarelo,ESPN
 2018-0058,Augsburg,Alfred Finnbogason,79,,amarelo,ESPN
 2018-0058,Augsburg,Sergio Córdova,90,5,amarelo,ESPN
 2018-0059,Schalke 04,Hamza Mendyl,26,,amarelo,ESPN
@@ -20777,7 +20777,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0067,RB Leipzig,Stefan Ilsanker,29,,amarelo,ESPN
 2018-0067,RB Leipzig,Yussuf Poulsen,45,3,amarelo,ESPN
 2018-0067,RB Leipzig,Ibrahima Konaté,54,,amarelo,ESPN
-2018-0067,Augsburg,Caiuby ,66,,amarelo,ESPN
+2018-0067,Augsburg,Caiuby,66,,amarelo,ESPN
 2018-0067,Augsburg,Ja-Cheol Koo,77,,amarelo,ESPN
 2018-0067,RB Leipzig,Marcel Halstenberg,79,,amarelo,ESPN
 2018-0067,RB Leipzig,Marcel Sabitzer,90,3,amarelo,ESPN
@@ -20849,7 +20849,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0085,Nuremberg,Tim Leibold,33,,amarelo,ESPN
 2018-0085,Nuremberg,Alexander Fuchs,46,,amarelo,ESPN
 2018-0085,Nuremberg,Georg Margreitter,75,,amarelo,ESPN
-2018-0085,Augsburg,Caiuby ,78,,amarelo,ESPN
+2018-0085,Augsburg,Caiuby,78,,amarelo,ESPN
 2018-0085,Augsburg,André Hahn,90,,amarelo,ESPN
 2018-0086,Schalke 04,Matija Nastasic,35,,amarelo,ESPN
 2018-0086,Hannover 96,Kevin Wimmer,45,2,amarelo,ESPN

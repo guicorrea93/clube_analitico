@@ -66,6 +66,14 @@ CORRIGE_OGOL: dict[str, tuple] = {
     "180778": ("2005-04-06", 0, 1, "o ogol dá 02/03/2005, a data marcada; adiado para 06/04/2005 (RSSSF e transfermarkt)"),
     "3578763": ("2014-10-05", 3, 1, "o ogol dá 01/03/2015, a data do jogo da 22ª rodada; 05/10/2014 pelo transfermarkt"),
 }
+# rodada inteira com a data da rodada anterior no ogol e no transfermarkt (dois jogos de cada clube no mesmo dia; SUI1-004):
+# (temporada, rodada do ogol, data do ogol) -> data da rodada, pelo jogo do Basel nas páginas "FC Basel season" da
+# en.wikipedia (Basler Fussballarchiv). Os outros jogos da rodada ficam com a mesma data, como provável. 1954/55 (rodada 25,
+# 22/05/1955) fica: o Basel não joga nela
+DATA_RODADA: dict[tuple, str] = {
+    ("1952/53", "R13", "1952-12-14"): "1952-12-21", ("1952/53", "R23", "1953-05-10"): "1953-05-16",
+    ("1953/54", "R18", "1953-12-27"): "1954-02-21", ("1958/59", "R11", "1958-11-23"): "1958-12-07",
+}
 COMPLETA_FD: set = set()
 # 1967/68: Zürich, Grasshopper e Lugano empataram no 1º lugar e decidiram o título num triangular (tabela da Wikipédia)
 TRIANGULAR = {"1967/68"}
@@ -241,11 +249,19 @@ def carregar_ogol(t: str) -> list[dict]:
         corr = CORRIGE_OGOL.get(str(o["id"]))
         if corr:
             o = dict(o, data=corr[0], gols_mandante=corr[1], gols_visitante=corr[2])
+        rod_d = DATA_RODADA.get((t, o["fase"], o["data"]))
+        if rod_d:
+            basel = "Basel" in (m, v)
+            corr = (rod_d, o["gols_mandante"], o["gols_visitante"],
+                    f"o ogol (e o transfermarkt) dá {o['data']}, o dia da rodada anterior; "
+                    + ("data do jogo pelo Basler Fussballarchiv (en.wikipedia, temporada do FC Basel)" if basel else
+                       "data provável: a do jogo do Basel na mesma rodada (Basler Fussballarchiv, en.wikipedia)"))
+            o = dict(o, data=rod_d)
         r = re.match(r"^R(\d+)$", o["fase"] or "")
         res.append({"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
                     "gm": o["gols_mandante"], "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None,
                     "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
-                    "especial": None, "obs": (f"data e placar corrigidos: {corr[3]}" if corr else None), "pen": None,
+                    "especial": None, "obs": (f"{'data corrigida' if rod_d else 'data e placar corrigidos'}: {corr[3]}" if corr else None), "pen": None,
                     "regular": bool(r) or not (o["fase"] or ""),
                     "fase_fixa": "Desempate da final" if o["fase"] == "F" else None})
     return res

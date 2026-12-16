@@ -176,8 +176,8 @@ LIMITES: dict[str, list[str]] = {
         "RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora e público do 90minut "
         "(até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004). Sem autores dos gols e cartões em toda a liga "
         "(sem ESPN; o football-data não traz cartões da Polônia).",
-        "Artilheiros de 1932, 1934, 1950 e 1981/82: a RSSSF e a Wikipédia polonesa divergem em 1 gol, sem 3ª fonte (o "
-        "90minut não tem a lista dessas temporadas); fica a RSSSF.",
+        "Artilheiros de 1934, 1950 e 1981/82 pelo bloco da temporada na RSSSF (polhist) e pela Wikipédia polonesa, que "
+        "concordam (a lista poltops erra por 1 gol; POL1-006); 1932 segue pela RSSSF, sem 3ª fonte.",
         "Grupo final de 1926 sem os jogos em nenhuma fonte (RSSSF, Wikipédia em inglês e em polonês): fica a tabela publicada.",
         "9 temporadas antigas em que a matriz não fecha com as tabelas (que concordam entre si): a classificação fica com os "
         "números publicados.",
@@ -473,6 +473,18 @@ CAMPOS_COBERTURA = [("data", "data"), ("hora", "hora"), ("rodada", "rodada"), ("
                     ("arbitro", "árbitro")]
 
 
+def punicoes_da_edicao(obs: str | None) -> list[tuple[str, str]]:
+    """As punições da observação da edição: "punições: Standard Liège -3 pontos; Genoa -18 pontos" -> [(clube, "-3")]."""
+    m = re.search(r"punições: (.*)", obs or "")
+    res = []
+    for parte in (m.group(1).split("; ") if m else []):
+        x = re.fullmatch(r"(.+?) ([-+]\d+) pontos?", parte.strip())
+        if not x:
+            break
+        res.append((x.group(1), x.group(2)))
+    return res
+
+
 def ler(slug: str, nome: str) -> list[dict]:
     arq = RAIZ / "data" / "coleta" / slug / "pacote" / f"{nome}.csv"
     if not arq.exists():
@@ -648,10 +660,9 @@ def ficha(slug: str) -> tuple[str, dict]:
     nao_oficiais = Counter(e["campeao"] for e in ed if e["campeao"] and e.get("oficial") == "não")
     sem_campeao = [e["temporada"] for e in ed if not e["campeao"] and e.get("oficial") != "não"]
     reb = Counter(c["clube"] for c in clf if c["situacao"] == "rebaixado")
-    # sem os pontos de partida dos play-offs e dos grupos finais (BEL1-006): só as punições
-    puni = [(c["temporada"], c["clube"], c["ajuste_pontos"]) for c in clf if c["ajuste_pontos"] not in ("", "0")
-            and ("punição" in (c.get("observacao") or "")
-                 or not re.match(r"pontos (do|da) |grupo final com metade", c.get("observacao") or ""))]
+    # as punições que o importador lista na observação da edição ("punições: Clube -3 pontos; ..."), não o ajuste_pontos,
+    # que soma os pontos de partida dos play-offs, os bônus e os ajustes das tabelas publicadas (BEL1-006)
+    puni = [(e["temporada"], c, a) for e in ed for c, a in punicoes_da_edicao(e["observacao"])]
     out += ["## 6. Campeões, rebaixados e punições", "", "**Títulos:**", ""]
     out += [f"- {c}: {n}" for c, n in camp.most_common()]
     if sem_campeao:

@@ -8,7 +8,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 |---|---|---|---|---|---|---|---|---|
 | Campeonato Inglês | 127 (1888/89–2025/26) | 51330 | 25878 | 33166 | 65 | 226 / 1 | 0 | [eng-1](eng-1.md) |
 | Campeonato Espanhol | 95 (1928/29–2025/26) | 27716 | 25072 | 51662 | 63 | 180 / 11 | 0 | [esp-1](esp-1.md) |
-| Campeonato Italiano | 124 (1898–2025/26) | 34771 | 24598 | 43962 | 191 | 269 / 41 | 0 | [ita-1](ita-1.md) |
+| Campeonato Italiano | 124 (1898–2025/26) | 34787 | 24598 | 43962 | 191 | 272 / 39 | 0 | [ita-1](ita-1.md) |
 | Campeonato Alemão | 124 (1902/03–2025/26) | 20303 | 57523 | 30251 | 194 | 181 / 7 | 0 | [ger-1](ger-1.md) |
 | Campeonato Francês | 88 (1932/33–2025/26) | 30466 | 22613 | 35434 | 78 | 153 / 21 | 0 | [fra-1](fra-1.md) |
 | Campeonato Português | 92 (1934/35–2025/26) | 20978 | 19532 | 30915 | 73 | 171 / 13 | 0 | [por-1](por-1.md) |
@@ -20,9 +20,9 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Grego | 90 (1927/28–2025/26) | 18689 | 8900 | 20025 | 69 | 164 / 31 | 0 | [gre-1](gre-1.md) |
 | Campeonato Tcheco | 33 (1993/94–2025/26) | 8234 | 7247 | 0 | 35 | 75 / 1 | 0 | [cze-1](cze-1.md) |
 | Campeonato Tchecoslovaco | 68 (1925–1992/93) | 11792 | 0 | 0 | 66 | 121 / 17 | 0 | [tch-1](tch-1.md) |
-| Campeonato Polonês | 98 (1921–2025/26) | 19667 | 0 | 0 | 103 | 139 / 74 | 0 | [pol-1](pol-1.md) |
-| Campeonato Norueguês | 80 (1937/38–2025) | 12368 | 14832 | 11952 | 128 | 116 / 4 | 0 | [nor-1](nor-1.md) |
-| Campeonato Dinamarquês | 112 (1912/13–2025/26) | 14016 | 11648 | 12026 | 75 | 170 / 9 | 0 | [den-1](den-1.md) |
+| Campeonato Polonês | 98 (1921–2025/26) | 19667 | 0 | 0 | 103 | 140 / 73 | 0 | [pol-1](pol-1.md) |
+| Campeonato Norueguês | 80 (1937/38–2025) | 12368 | 14836 | 11952 | 128 | 116 / 4 | 0 | [nor-1](nor-1.md) |
+| Campeonato Dinamarquês | 112 (1912/13–2025/26) | 14016 | 11649 | 12026 | 75 | 170 / 9 | 0 | [den-1](den-1.md) |
 | Campeonato Cipriota | 86 (1934/35–2025/26) | 13465 | 231 | 0 | 46 | 128 / 37 | 0 | [cyp-1](cyp-1.md) |
 | Campeonato Suíço | 127 (1898/99–2025/26) | 21965 | 8232 | 12960 | 66 | 261 / 63 | 0 | [sui-1](sui-1.md) |
 | Campeonato Austríaco | 114 (1911/12–2025/26) | 18673 | 8349 | 12751 | 81 | 239 / 13 | 0 | [aut-1](aut-1.md) |
@@ -93,7 +93,7 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **tch-1:** 10 temporadas em que a matriz da Wikipédia não fecha com as tabelas (que concordam entre si): a classificação fica com os números publicados; só um jornal da época diria qual jogo está errado.
 - **tch-1:** Fora do escopo (decisão do Guilherme, 25/11/2026): Boêmia Central antes de 1925, campeonato amador, 1944/45 e liga eslovaca da guerra.
 - **pol-1:** Sem datas de 1921 a 1926, 1946 e 1947 e sem rodadas até 1962 (só as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora e público do 90minut (até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004). Sem autores dos gols e cartões em toda a liga (sem ESPN; o football-data não traz cartões da Polônia).
-- **pol-1:** Artilheiros de 1932, 1934, 1950 e 1981/82: a RSSSF e a Wikipédia polonesa divergem em 1 gol, sem 3ª fonte (o 90minut não tem a lista dessas temporadas); fica a RSSSF.
+- **pol-1:** Artilheiros de 1934, 1950 e 1981/82 pelo bloco da temporada na RSSSF (polhist) e pela Wikipédia polonesa, que concordam (a lista poltops erra por 1 gol; POL1-006); 1932 segue pela RSSSF, sem 3ª fonte.
 - **pol-1:** Grupo final de 1926 sem os jogos em nenhuma fonte (RSSSF, Wikipédia em inglês e em polonês): fica a tabela publicada.
 - **pol-1:** 9 temporadas antigas em que a matriz não fecha com as tabelas (que concordam entre si): a classificação fica com os números publicados.
 - **pol-1:** Fora do escopo (decisão do Guilherme, 25/11/2026): 1920 (abandonado), 1924 (não disputado), 1939 (interrompido) e as ligas municipais da guerra; os jogos de acesso contra a 2ª divisão.

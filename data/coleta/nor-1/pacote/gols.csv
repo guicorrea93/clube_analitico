@@ -289,6 +289,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0020,Moss,Petersen,40,,normal,RSSSF
 2000-0020,Moss,Ramberg,56,,normal,RSSSF
 2000-0020,Moss,Brenne,87,,normal,RSSSF
+2000-0021,Stabæk,Flem,89,,normal,RSSSF
+2000-0022,Molde,Hasselgard,8,,normal,RSSSF
 2000-0023,Brann,Helstad,31,,normal,RSSSF
 2000-0023,Brann,Karadas,46,,normal,RSSSF
 2000-0024,Bodø/Glimt,Saeternes,7,,normal,RSSSF
@@ -334,6 +336,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0033,Stabæk,Belsvik,56,,penalti,RSSSF
 2000-0033,Stabæk,Ackon,80,,normal,RSSSF
 2000-0033,Bodø/Glimt,Bergersen,2,,normal,RSSSF
+2000-0034,Rosenborg,Carew,69,,normal,RSSSF
 2000-0035,Brann,Karadas,38,,normal,RSSSF
 2000-0035,Brann,Knudsen,66,,normal,RSSSF
 2000-0037,Bodø/Glimt,Saeternes,11,,normal,RSSSF
@@ -399,6 +402,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0054,Viking,Hansen,49,,normal,RSSSF
 2000-0054,Viking,Dadason,67,,normal,RSSSF
 2000-0054,Viking,Espevoll,90,,normal,RSSSF
+2000-0055,Lillestrøm,Powell,54,,normal,RSSSF
 2000-0056,Brann,Helstad,83,,normal,RSSSF
 2000-0056,Brann,Karadas,88,,normal,RSSSF
 2000-0057,Stabæk,Wilhelmsson,24,,normal,RSSSF
