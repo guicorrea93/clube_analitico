@@ -21,9 +21,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Maliano | 57 (1966–2025/26) | 33 | 4568 | 444 | 0 | 52 | 19 / 2 | sim | 1127f788 | 0 | [mli-1](mli-1.md) |
 | Campeonato Marfinense | 67 (1960–2025/26) | 35 | 5007 | 218 | 0 | 58 | 23 / 5 | sim | 1127f788 | 23 | [civ-1](civ-1.md) |
 | Campeonato Líbio | 54 (1963/64–2025/26) | 8 | 5859 | 6 | 0 | 76 | 29 / 6 | sim | cc1fde25 | 20 | [lby-1](lby-1.md) |
-| Campeonato Congolês | 53 (1961–2025) | 21 | 3290 | 300 | 0 | 93 | 14 / 0 | sim | d85d18d2 | 0 | [cgo-1](cgo-1.md) |
-| Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7523 | 12745 | 0 | 72 | 24 / 1 | sim | 882db7c4 | 0 | [zam-1](zam-1.md) |
-| Campeonato Guineense | 55 (1965–2025/26) | 27 | 3271 | 23 | 0 | 40 | 16 / 3 | não | — | 0 | [gui-1](gui-1.md) |
+| Campeonato Congolês | 53 (1961–2025) | 21 | 3290 | 300 | 0 | 93 | 14 / 0 | sim | d85d18d2 | 27 | [cgo-1](cgo-1.md) |
+| Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7523 | 12745 | 0 | 72 | 24 / 1 | sim | 882db7c4 | 27 | [zam-1](zam-1.md) |
+| Campeonato Guineense | 55 (1965–2025/26) | 27 | 3271 | 23 | 0 | 40 | 16 / 3 | não | 529901ab | 18 | [gui-1](gui-1.md) |
+| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3794 | 59 | 0 | 59 | 20 / 2 | não | — | 0 | [mtn-1](mtn-1.md) |
 
 ## Pendências de todas as competições
 
@@ -125,6 +126,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **gui-1:** Divergências que ficam (sem terceira fonte): 2008/09 Espoir de Labé (1 gol), 2009/10 AS Baté Nafadji (1 gol), 2017/18 Hafia FC x Fello Star (a Wikipédia confirma a tabela).
 - **gui-1:** Campeões em que a Wikipédia en diverge (1965, 1970, 1982; e os títulos de 1969 e 1973 a 1977, anos sem campeonato na RSSSF): vale a RSSSF (decisão do Guilherme, 16/12, como a D-44). Artilheiros só nas 5 temporadas com duas fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum. O ogol não tem a liga.
 - **gui-1:** Identidade a conferir: Conakry II = Hafia FC, Conakry I = AS Kaloum Star (o Conakry 2e arrondissement de 1970 separado); CO Coyah = Académie SOAR; Renaissance FC = FC Renaissance de Conakry; Baraka SSG e AS Baraka Djoma separados (fusão de 2008); Atlético Coléah e Eléphant Coléah separados. 2008: o AS Kaloum Star excluído, com os jogos anulados (os 4 "(?!)" também).
+- **mtn-1:** 1976 a 1999: quase só o campeão (a RSSSF não tem página de 1976 a 1987, 1994 e 1995; 1988 e 1992 só com a tabela final e os pontos, 1991 e 1993 só com a ordem do topo, 1990, 1998 e 1999 só com os clubes). Fonte que resolveria: o arquivo da FFRIM ou a imprensa de Nouakchott (Horizons, Chaab).
+- **mtn-1:** 2000 a 2004: jogos incompletos (2000 só a fase final, 2001 seis rodadas, 2002 algumas rodadas, 2003 e 2004 muitos jogos sem resultado); 2001 só o campeão; 2000, 2002 e 2004 com a classificação incompleta.
+- **mtn-1:** Divergências que ficam (sem terceira fonte; tabelas sem alguns gols, a página avisa): 2005 ASAC Concorde (1 gol), 2005/06 ASAC Concorde (2 gols).
+- **mtn-1:** 2024/25: o Al-Hilal de Omdurman e o Al-Merreikh (Sudão) jogaram como convidados, fora da disputa do título; o Al-Hilal terminou em 1º e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12, opção A); os dois são os clubes da sdn-1. Artilheiros só nas 8 temporadas com duas fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum.
+- **mtn-1:** Identidade a conferir: ASC SNIM = CF Cansado; FC Tevragh-Zeïne = FC Khaïry; Chemal FC = ASC Tidjikja = El Ahmedi; Nouakchott King's = ASC Zem-Zem = NASR de Sebkha; FC Ksar = ACS Ksar; ASC Police = ASC Corpus Police; AS Armée Nationale = AS Forces Armées (ASFA); separados: os cinco Trarza de Rosso (SDPA, FC Trarza, Legwareb, Nadi Sporting, Médine), Amicale Douanes e AS Douanes, Ittihad Assaba e ASC Itihad de Sélibaby.
 
 ## Próximas competições
 

@@ -1,0 +1,60 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2001-0007,ASC Gendrim,Oumar Ould Atigh,15,,normal,RSSSF
+2005-06-0044,Chemal FC,tba,,,normal,RSSSF
+2007-08-0002,Chemal FC,Cheikh Mamy Boureïmou,10,,normal,RSSSF
+2007-08-0003,ASAC Concorde,Ismaël Diakité,25,,normal,RSSSF
+2007-08-0004,FC Nouadhibou,Mohamed Khouna Ould Mahfoudh,6,,normal,RSSSF
+2007-08-0004,FC Nouadhibou,El Mamy Traoré,57,,normal,RSSSF
+2007-08-0004,ASC SNIM,Seyadé,23,,normal,RSSSF
+2007-08-0004,ASC SNIM,Moussa Ibrahima Niass,77,,penalti,RSSSF
+2007-08-0005,FC Ksar,El Kottob,25,,normal,RSSSF
+2007-08-0005,FC Ksar,Denah,67,,normal,RSSSF
+2007-08-0005,FC Ksar,Malha,82,,normal,RSSSF
+2007-08-0007,ASC Mauritel,Boubou N Diaye,2,,normal,RSSSF
+2007-08-0007,ASC Mauritel,Mohamed Abdel Kader,89,,normal,RSSSF
+2007-08-0009,FC Tevragh-Zeïne,Elhadj Moctar,87,,normal,RSSSF
+2007-08-0010,ASAC Concorde,Ismaël Diakité,28,,normal,RSSSF
+2007-08-0011,FC Trarza,Bamba Tall,27,,normal,RSSSF
+2007-08-0011,FC Trarza,Rizine,75,,normal,RSSSF
+2007-08-0011,FC Trarza,Hassan Guèye,88,,normal,RSSSF
+2007-08-0012,Nouakchott King's,Cheikh Biyaye,54,,normal,RSSSF
+2007-08-0012,Nouakchott King's,Cheikh Biyaye,58,,normal,RSSSF
+2007-08-0012,Nouakchott King's,Khattry Ould Khourou,75,,normal,RSSSF
+2007-08-0012,FC Ksar,Souleymane Jeïlany Lö,85,,normal,RSSSF
+2007-08-0019,Chemal FC,Abdallahi Ould Hamer,48,,normal,RSSSF
+2007-08-0019,Chemal FC,Babacar Wade,80,,normal,RSSSF
+2007-08-0022,ASC Police,Mohamed Ould Ethmane,13,,normal,RSSSF
+2007-08-0022,ASC Police,Mohamed Ould Ethmane,24,,normal,RSSSF
+2007-08-0023,ASC Mauritel,Cheikh Sow,,,normal,RSSSF
+2007-08-0023,ASC Mauritel,Cheikh Sow,,,normal,RSSSF
+2007-08-0023,ASC Mauritel,Nesta,,,normal,RSSSF
+2007-08-0024,FC Ksar,Ely Cheikh Ould Voulany,30,,normal,RSSSF
+2007-08-0024,FC Ksar,Ely Cheikh Ould Voulany,57,,normal,RSSSF
+2007-08-0024,FC Ksar,Ely Cheikh Ould Voulany,62,,normal,RSSSF
+2007-08-0024,FC Ksar,Mohamed Abdallahi Ould Nouman,77,,normal,RSSSF
+2007-08-0033,FC Nouadhibou,Khouna Ould Mahfoudh,,,normal,RSSSF
+2007-08-0078,FC Ksar,Malha,,,normal,RSSSF
+2007-08-0078,Nouakchott King's,Ebaye,,,normal,RSSSF
+2007-08-0078,Nouakchott King's,Khattrou Ould Khourou,,,normal,RSSSF
+2010-11-0001,FC Tevragh-Zeïne,Mohamed Abdel Wedou,18,,normal,RSSSF
+2010-11-0002,ASC SNIM,"Mohamed Youssouf Sy ""Siada""",,,normal,RSSSF
+2010-11-0002,ASC SNIM,"Mohamed Youssouf Sy ""Siada""",,,normal,RSSSF
+2010-11-0005,FC Tevragh-Zeïne,Alioune N Diaye,,,normal,RSSSF
+2010-11-0007,ASC Kédia,Ely Cheikh Doumbia,22,,normal,RSSSF
+2010-11-0009,FC Tevragh-Zeïne,Samba Abdellahi Moussa,14,,normal,RSSSF
+2010-11-0011,ASAC Concorde,Liman Badiane,,,normal,RSSSF
+2010-11-0011,ASAC Concorde,Boune,,,normal,RSSSF
+2010-11-0014,FC Tevragh-Zeïne,Samba Abdellahi Moussa,,,normal,RSSSF
+2010-11-0016,ASAC Concorde,Moustapha Badiane,,,normal,RSSSF
+2010-11-0016,ASAC Concorde,Bayo N diaye,53,,normal,RSSSF
+2010-11-0016,ASAC Concorde,Ismael Diakité,,,normal,RSSSF
+2010-11-0016,ASAC Concorde,Moctar Sidi Beïla,70,,normal,RSSSF
+2010-11-0020,FC Tevragh-Zeïne,Alioune,17,,normal,RSSSF
+2010-11-0020,ASC Imraguens,Didi,37,,normal,RSSSF
+2010-11-0020,ASC Imraguens,Ishaga Abdallahi,87,,normal,RSSSF
+2010-11-0022,ASC Kédia,Doumbia Boubou,53,,normal,RSSSF
+2010-11-0037,ASC SNIM,Mohamed Youssef Sy,32,,normal,RSSSF
+2010-11-0039,FC Tevragh-Zeïne,Ely Cheikh Ould Voulani,,,normal,RSSSF
+2010-11-0040,FC Nouadhibou,Almamy Traoré,,,normal,RSSSF
+2010-11-0064,FC Nouadhibou,Sallé Traoré,,,normal,RSSSF
+2010-11-0064,FC Nouadhibou,El Mami Traoré,,,normal,RSSSF

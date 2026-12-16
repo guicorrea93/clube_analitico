@@ -92,8 +92,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 15 | 15 |  | Zâmbia (ZAM) | `zam-1` | pronto |
 | 16 | 16 |  | Gana (GHA) | `gha-1` | pronto |
 | 17 | 17 |  | Guiné (GUI) | `gui-1` | pronto |
-| 18 | 18 | 118 | Mauritânia (MTN) | `mtn-1` | **próximo** |
-| 19 | 18 | 139 | Botsuana (BOT) | `bot-1` |  |
+| 18 | 18 | 118 | Mauritânia (MTN) | `mtn-1` | pronto |
+| 19 | 18 | 139 | Botsuana (BOT) | `bot-1` | **próximo** |
 | 20 | 20 |  | Senegal (SEN) | `sen-1` |  |
 | 21 | 21 | 42 | Camarões (CMR) | `cmr-1` | pronto |
 | 22 | 21 | 115 | Quênia (KEN) | `ken-1` |  |
@@ -149,7 +149,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `lby-1` Líbio | 54 (1963/64–2025/26) | 5.859 | 76 | "Coleta Líbia (lby-1)..." (16/12; teste OK) | sim (16/12) |
 | `cgo-1` Congolês | 53 (1961–2025) | 3.290 | 93 | "Coleta Congo (cgo-1)..." (16/12; teste OK) | sim (16/12) |
 | `zam-1` Zambiano | 65 (1962–2025/26) | 7.523 | 72 | "Coleta Zâmbia (zam-1)..." (16/12; teste OK) | sim (16/12) |
-| `gui-1` Guineense | 55 (1965–2025/26) | 3.271 | 40 | pronto em 16/12, sem commit (teste de carga OK) | não |
+| `gui-1` Guineense | 55 (1965–2025/26) | 3.271 | 40 | "Coleta Guiné (gui-1)..." (16/12; teste OK) | sim (16/12) |
+| `mtn-1` Mauritano | 47 (1976–2025/26) | 3.794 | 57 | pronto em 16/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -193,8 +194,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     no GitHub (882db7c4).
 13e. `gui-1` (Guiné): escopo aprovado pelo Guilherme em 16/12 (1965 a 2025/26, 55 edições: 54 campeões da lista da
     RSSSF e 1997 cancelado; a RSSSF vale onde a Wikipédia diverge; 2004 com o Fello Star). Pacote pronto em 16/12 (teste
-    de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `mtn-1`
-    (Mauritânia): escopo antes.
+    de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (529901ab).
+13f. `mtn-1` (Mauritânia): escopo aprovado pelo Guilherme em 16/12 (1976 a 2025/26, 47 edições, todas com campeão; a
+    lista da RSSSF = as Wikipédias; opção A em 2024/25: os convidados do Sudão entram). Pacote pronto em 16/12 (teste de
+    carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `bot-1`
+    (Botsuana): escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -452,6 +456,28 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Mauritânia (`mtn-1`):**
+- **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato nacional desde 1976, o primeiro com liga
+  nacional, como a lista da RSSSF (`tablesm/maurchamp.html`; a `maurichamp` é a de Maurício): 47 títulos, de 1976 a
+  2025/26. Temporadas como as páginas: ano civil até 2005, duas metades de 2005/06 em diante (fora 2009 e 2010); a lista
+  usa o ano do fim (o "2006" é a 2005/06 ... o "2026" a 2025/26). Fora: a fase por regiões de 1973/74 a 1975 (campeão
+  desconhecido), os anos sem campeonato (1980, 1989, 1996, 1997), a 2026/27 (em andamento), a copa, a supercopa e as
+  divisões de baixo.
+- **Decisão do Guilherme (16/12, opção A):** em 2024/25 o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como
+  convidados, fora da disputa do título ("hors concours"): os jogos entram e a tabela fica como a página (o Al-Hilal em
+  1º, "champion d'honneur"); o campeão é o FC Nouadhibou, 2º, e o vice o Chemal FC, 3º (`FORA_DO_TITULO` no importar).
+  Os dois levam o nome da `sdn-1` ("Al-Hilal de Omdurman", "Al-Merreikh", país SDN: `clubes_mtn.PAIS`) e caem nos clubes
+  que já estão no banco.
+- Identidade pelas notas das páginas: ASC SNIM = CF Cansado (2010 a 2013/14); FC Tevragh-Zeïne = FC Khaïry; Chemal FC =
+  ASC Tidjikja = El Ahmedi; Nouakchott King's = ASC Zem-Zem = NASR de Sebkha; FC Ksar = ACS Ksar = ASC Sonader Ksar;
+  ASC Police = ASC Corpus Police; AS Armée Nationale = AS Forces Armées (ASFA). Separados: os cinco Trarza de Rosso,
+  Amicale Douanes (1988) e AS Douanes (2021 em diante), Ittihad Assaba e ASC Itihad de Sélibaby.
+- Pontos: 2-1-0 até 1993 (as somas das tabelas de 1988 e 1992 fecham assim); 3-1-0 desde 2000. Artilheiros: só as 8
+  temporadas com duas fontes (a página da RSSSF e a lista "Top goalscorers" da Wikipédia en; COD1-009).
+- ogol ("Super D1", `ogol.com.br/edicao/super-d1-2026-27/227013`): todos os jogos de 2017/18 a 2025/26 e 12 de 2005/06,
+  2ª fonte (data e placar; os 13 jogos com o clube "999999" de 2017/18 ficam de fora). Wikipédia: a lista de campeões
+  do artigo "Super D1" (47 de 47 iguais) e os artigos de temporada em inglês (9) e em francês (20), 3ª fonte das tabelas.
 
 **Guiné (`gui-1`):**
 - **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato nacional desde a independência, de 1965 a
@@ -765,6 +791,17 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Mauritânia):**
+- A 1ª divisão começa no título ("Championnat national de 1ère division", "Championnat National de Première Division";
+  de 2010 em diante o topo repete os títulos num índice: vale o último dos 30 primeiros; em 2000, sem título, logo depois
+  do cabeçalho "Mauritania 2000"). Acaba nas copas ("Coupe Nationale", "Coupe du Président", "Cup Tournaments"), na
+  supercopa, na 2ª e na 3ª divisões ("Super D2", "Deuxième Division", "Troisième Division"). O "Top scorer" não encerra
+  (em 2003 ele vem entre a 1ª fase e a fase final).
+- Muitas páginas repetem a tabela final no topo e no fim (a conferência as conta uma vez). Fases: grupos e "Play-Off" /
+  "Play-down" (2005/06), "Championship Playoff" e "Relegation Playoff" (2013/14 e 2020/21; em 2020/21 as tabelas finais
+  já somam os jogos da 1ª fase entre os clubes do grupo): `TABELAS_CLASS` e `TABELAS_FIM` no importar.
+- "annulation revoked" (2010) e a campanha entre parênteses na tabela de 2004 vão pelo `CONSERTA_TEXTO`.
 
 **RSSSF (Guiné):**
 - A 1ª divisão começa no título ("Championnat National de 1ère Division", "Championnat National de Ligue 1 [patrocinador]",

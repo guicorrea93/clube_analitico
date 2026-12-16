@@ -1366,3 +1366,55 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** `mtn-1` (Mauritânia), depois da decisão do Guilherme sobre o escopo.
 
 País novo: Guiné (GUI).
+
+## Recado de fim de coleta — mtn-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `mtn-1` (Campeonato Mauritano), 47 edições de 1976 a 2025/26, todas com campeão; 3.794 jogos
+   (todos da RSSSF; 36 decididos fora de campo, 19 só com o vencedor, 15 empates sem placar, 7 não jogados, 5
+   abandonados); 8.548 gols, 59 com autor; 0 cartões; 59 clubes, 57 novos (os outros dois são os convidados do Sudão de
+   2024/25, que já estão no banco pela sdn-1); artilheiros em 8 temporadas (só os de duas fontes: a página da RSSSF e a
+   Wikipédia, como no COD1-009). Fontes: RSSSF (lista de campeões, sem vice; páginas de 1988, 1990 a 1993, 1998, 1999 e
+   de cada temporada de 2000 em diante), ogol ("Super D1": todos os jogos de 2017/18 a 2025/26, data e placar para
+   conferir), Wikipédia (a lista de campeões do artigo "Super D1", 47 de 47 iguais; 9 artigos de temporada em inglês e 20
+   em francês, 3ª fonte das tabelas).
+2. **Commit:** o deste recado (`Coleta Mauritânia (mtn-1): 47 edições, 3.794 jogos`).
+3. **Teste de carga:** `mtn-1: 47 edições, 3794 jogos, 57 clubes novos -> OK` (numa cópia do banco de 16/12, com a zam-1;
+   o Al-Hilal de Omdurman e o Al-Merreikh caíram nos clubes da sdn-1, ids 7015 e 7022).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `mtn-1`; **país novo: MTN (Mauritânia, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **2024/25:** o Al-Hilal de Omdurman e o Al-Merreikh jogaram como convidados, fora da disputa do título: a
+     classificação tem o **Al-Hilal em 1º sem situação** ("champion d'honneur", na observação) e o **campeão (FC
+     Nouadhibou) em 2º**; o vice é o Chemal FC, 3º. O painel não pode tirar o campeão da posição 1: vale o `campeao` da
+     edição e a situação "campeao" da classificação. Nos clubes do Sudão, a 2024/25 da mtn-1 aparece como competição
+     deles (é uma liga de outro país);
+   - **temporadas**: ano civil até 2005; duas metades de 2005/06 em diante, fora 2009 e 2010 (ano civil);
+   - **pontos**: 2-1-0 até 1993; 3-1-0 desde 2000;
+   - **20 edições "sem jogos"** (1976 a 1999: só o campeão, ou com a classificação incompleta em 1988, 1991, 1992 e 1993) e
+     **5 com "jogos incompletos"** (2000 a 2004; 2001 só com o campeão; 2000, 2002 e 2004 com a classificação incompleta);
+   - fases: 2005/06 (grupos + "Play-Off" e "Play-down"), 2013/14 e 2020/21 (grupos + grupos do título e do
+     rebaixamento; em 2020/21 as tabelas finais somam os jogos da 1ª fase entre os clubes do grupo).
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional de 1976 a 2025/26, como a lista da RSSSF (aprovado pelo Guilherme em 16/12); fora a
+     fase por regiões de 1973/74 a 1975 (campeão desconhecido), os anos sem campeonato (1980, 1989, 1996, 1997), a
+     2026/27 (em andamento), a copa, a supercopa e as divisões de baixo;
+   - 2024/25, opção A (decisão do Guilherme, 16/12): os jogos dos convidados entram e a tabela fica como a página;
+   - identidade pelas notas das páginas: ASC SNIM = CF Cansado; FC Tevragh-Zeïne = FC Khaïry; Chemal FC = ASC Tidjikja =
+     El Ahmedi; Nouakchott King's = ASC Zem-Zem = NASR de Sebkha; FC Ksar = ACS Ksar = ASC Sonader Ksar; ASC Police = ASC
+     Corpus Police; AS Armée Nationale = AS Forces Armées (ASFA, pela lista de clubes de 1991 e 1992); separados (sem fonte
+     que os junte): os cinco Trarza de Rosso, Amicale Douanes e AS Douanes, Ittihad Assaba e ASC Itihad de Sélibaby;
+   - 3 consertos de texto com motivo (`CONSERTA_TEXTO`): "annulation revoked" (2010, o jogo vale), a linha do ASC
+     Mauritel colada no número (2005/06) e a campanha entre parênteses do FC Ksar (2004);
+   - ogol: os 13 jogos de 2017/18 com o clube "999999" (time desconhecido do ogol, nome partido) ficam de fora;
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos de 1976 a 1999 (só o campeão; a RSSSF não tem página da maioria dos anos) e
+   parte dos de 2000 a 2004 (fonte que resolveria: o arquivo da FFRIM ou a imprensa de Nouakchott); o vice dos anos sem
+   tabela; os autores dos gols (quase nenhum) e os cartões.
+7. **Onde a revisão deve olhar primeiro:** 2024/25 (os convidados e o campeão em 2º); 2003 (as tabelas dos grupos são de
+   antes do fim da 1ª fase); 2004 (a classificação é a tabela "on Oct 5", sem o ASC Gendrim e o Terrouzi FC, que
+   desistiram); 2005 e 2005/06 (ASAC Concorde por 1 e 2 gols, tabelas "w/o some goals"); 2020/21 (tabelas finais com os
+   jogos da 1ª fase); a identidade dos Trarza.
+8. **Próxima competição:** `bot-1` (Botsuana), depois da decisão do Guilherme sobre o escopo.
+
+País novo: Mauritânia (MTN).
