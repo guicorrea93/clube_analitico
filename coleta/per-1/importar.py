@@ -296,8 +296,9 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
+        # (o nome no fim desempata: 1991, as quartas do Regional e do Regional II empatam e a ordem dependia do set)
         ordem_f = sorted(fases, key=lambda f: (NIVEL_FASE.get(f, 0),
-                                               min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
+                                               min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0), f))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
             grupos = sorted({j["grupo"] for j in js if j["grupo"] and j["grupo"] != "Interzonal"})

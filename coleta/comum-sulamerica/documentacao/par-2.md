@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4879 (4868 com placar); **gols:** 12149; **gols com autor:** 1530 (13%); **cartões:** 0.
 - **Clubes:** 78; **artilheiros:** 9 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 678 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ae42712e.
+- **No banco:** sim; **último commit do pacote:** 558f0bc7.
 - **Observação da competição:** 2ª divisão paraguaia de 1910 a 2026, com o torneio de cada época: Segunda División (1910-1917 e 1951-1963), División Intermedia (1918-1950), Primera División de Ascenso (1964-1996, a Primera B da RSSSF) e a División Intermedia de hoje (1997 em diante). Uma edição por título da lista da RSSSF. Jogos de 2000 a 2026 (2017 parcial; 2020 cancelado) e só as fases finais de 1994, 1998 e 1999; os outros anos com o campeão e o vice (e a tabela de 1981).
 
 ## 2. Edições, fontes e regras

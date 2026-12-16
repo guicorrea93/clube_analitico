@@ -1,4 +1,4 @@
-"""Baixa da Wikipédia em espanhol o texto-fonte das páginas das temporadas da Primera B colombiana (1991-2025,
+"""Baixa da Wikipédia em espanhol o texto-fonte das páginas das temporadas da Primera B colombiana (1991-2026,
 "Primera B <ano> (Colombia)"; 1995-96, 1996-97, 2021-I e 2021-II à parte) para data/coleta/col-2/wikipedia/es_<chave>.txt.
 São a base dos jogos onde a RSSSF não tem e a conferência onde tem.
 
@@ -17,7 +17,7 @@ from baixar import pegar  # noqa: E402
 PASTA = AQUI.parent.parent / "data" / "coleta" / "col-2" / "wikipedia"
 URL = "https://es.wikipedia.org/w/index.php?title={t}&action=raw"
 
-PAGINAS = {**{str(a): f"Primera B {a} (Colombia)" for a in range(1991, 2026) if a not in (1995, 1996, 2021)},
+PAGINAS = {**{str(a): f"Primera B {a} (Colombia)" for a in range(1991, 2027) if a not in (1995, 1996, 2021)},
            "1995": "Primera B 1995 (Colombia)", "1995-96": "Primera B 1995-96 (Colombia)", "1996-97": "Primera B 1996-97 (Colombia)",
            "1997": "Primera B 1997 (Colombia)",
            "2021-I": "Primera B 2021-I (Colombia)", "2021-II": "Primera B 2021-II (Colombia)"}

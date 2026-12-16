@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 13580 (13528 com placar); **gols:** 34189; **gols com autor:** 6815 (20%); **cartões:** 6748.
 - **Clubes:** 108; **artilheiros:** 69 edições com artilheiro (74 linhas, com empates).
 - **Classificação final:** 106 edições; **tabelas publicadas guardadas para conferência:** 1733 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ae42712e.
+- **No banco:** sim; **último commit do pacote:** 558f0bc7.
 - **Observação da competição:** 1ª divisão venezuelana de 1921 (temporada 1920/21) a 2025, uma edição por título, como na lista de campeões da RSSSF: era amadora (1921-1956; jogos só em parte), profissional em ano fechado (1957-1986), calendário europeu (1986/87 a 2014/15; Apertura e Clausura são fases), Torneo de Adecuación 2015 e Liga FUTVE (2016 em diante). Jogos completos de 1957 em diante, salvo 1993/94 e 1994/95 (fases só com tabelas); sem jogos em 1922, 1924, 1931, 1938, 1939, 1949 e 1950.
 
 ## 2. Edições, fontes e regras
@@ -465,8 +465,9 @@ Registradas em `coleta/ven-1/explicacoes.py`; cada uma também aparece no relat�
 - **2010/11 · espn:311428:** [gm = 3, gv = 0] a ESPN dá 15-0; a tabela final da RSSSF só fecha com 3-0 (gols pró do El Vigía e contra do Caroní)
 - **2010/11 · espn:311418:** [placar oficial 0-3] a ESPN dá 0-0 e a RSSSF lista o jogo sem placar; a tabela final da RSSSF conta vitória do Mineros por 3-0 (provável W.O.)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 15)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 16)
 
+- **1986:** fase final: a Wikipédia em espanhol dá Marítimo 3-1 Estudiantes de Mérida na rodada de 13/04; a RSSSF dá Marítimo 0-0 Estudiantes (30/04) e Estudiantes 2-1 Marítimo (31/05), sem jogo em 13/04. Fica a RSSSF: uma das duas tabelas da página (venez86) fecha com os jogos dela (VEN1-009)
 - **1973:** os 8 W.O. do Aragua FC (abandonou o campeonato) estão todos em 02/11/1973: é a data que a página escreve em cada um ("02.11 ... (Forfeit)"), provavelmente a da decisão; fica a da fonte (VEN1-010)
 - **1966:** a lista de campeões da RSSSF dá o vice Deportivo Galicia; a tabela da própria página, a Wikipédia em espanhol e a em inglês dão o Deportivo Portugués, que fica em 2º (VEN1-005, 04/12/2026)
 - **1969:** vice Valencia FC pelas três listas (RSSSF, Wikipédia em inglês e Anexo da Wikipédia em espanhol); a tabela da página (venez69) põe o Deportivo Italia em 2º: os dois com 40 pontos e saldo +23, o Valencia com mais gols (59 x 55), o Italia na frente pelo goal average (RC5-029, 11/12/2026: a regra do VEN1-005 vale só onde a lista é a única)

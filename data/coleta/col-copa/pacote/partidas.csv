@@ -1470,7 +1470,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0199,2014,Quartas de final,,,2014-10-02,19:30,Deportes Quindío,Independiente Santa Fe,0,2,,,,Centenario de Armenia,Buenos Aires,,RSSSF,rsssf:col2014:902 espn:406589,,
 2014-0200,2014,Quartas de final,,,2014-10-02,19:45,Atlético Nacional,Deportes Tolima,2,2,,,,Atanasio Girardot,Medellin,,RSSSF,rsssf:col2014:903 espn:406631,,
 2014-0201,2014,Quartas de final,,,2014-10-08,18:30,Junior de Barranquilla,Valledupar FC,4,2,,,,Metropolitano Roberto Meléndez,Barranquilla,,RSSSF,rsssf:col2014:906 espn:406588,,
-2014-0202,2014,Quartas de final,,,2014-10-08,,Independiente Santa Fe,Deportes Quindío,2,1,,,,,,,RSSSF,rsssf:col2014:907,,
+2014-0202,2014,Quartas de final,,,2014-10-08,19:45,Independiente Santa Fe,Deportes Quindío,2,2,,,,Nemesio Camacho (El Campin),Bogota,,RSSSF,rsssf:col2014:907 espn:406587,,
 2014-0203,2014,Quartas de final,,,2014-10-08,19:45,Deportes Tolima,Atlético Nacional,2,0,,,,Manuel Murillo Toro,Ibague,,RSSSF,rsssf:col2014:908 espn:406630,,
 2014-0204,2014,Quartas de final,,,2014-10-08,,Once Caldas,Patriotas Boyacá,1,4,,,,Palogrande,Manizales,,RSSSF,rsssf:col2014:909 espn:406586,,
 2014-0205,2014,Semifinal,,,2014-10-22,19:45,Junior de Barranquilla,Independiente Santa Fe,0,0,,,,Metropolitano Roberto Meléndez,Barranquilla,,RSSSF,rsssf:col2014:914 espn:408026,,
@@ -2084,7 +2084,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0041,2020,Oitavas de final,,,2020-11-18,15:00,Deportes Quindío,Deportivo Cali,1,1,5,4,,Centenario de Armenia,Buenos Aires,,RSSSF,rsssf:col2020:573 espn:588111,,
 2020-0042,2020,Oitavas de final,,,2020-11-18,15:30,Envigado,Junior de Barranquilla,3,3,3,4,,Polideportivo Sur,Envigado,,RSSSF,rsssf:col2020:574 espn:588114,,
 2020-0043,2020,Oitavas de final,,,2020-11-18,17:45,Águilas Doradas,Atlético Nacional,2,2,4,5,,Alberto Grisales,Rionegro,,RSSSF,rsssf:col2020:575 espn:588110,,
-2020-0044,2020,Oitavas de final,,,2020-11-18,,Independiente Santa Fe,América de Cali,1,1,3,4,,,,,RSSSF,rsssf:col2020:576,,
+2020-0044,2020,Oitavas de final,,,2020-11-18,20:00,Independiente Santa Fe,América de Cali,0,0,3,4,,Nemesio Camacho (El Campin),Bogota,,RSSSF,rsssf:col2020:576 espn:588109,,
 2020-0045,2020,Oitavas de final,,,2020-11-19,15:00,Deportivo Pereira,Independiente Medellín,0,2,,,,Hernán Ramirez Villegas,Pereira,,RSSSF,rsssf:col2020:578 espn:588113,,
 2020-0046,2020,Oitavas de final,,,2020-11-19,,Cúcuta Deportivo,Deportes Tolima,0,3,,,wo,,,,RSSSF,rsssf:col2020:579,,W.O. (nota da fonte: awarded 0-3)
 2020-0047,2020,Oitavas de final,,,2020-11-19,19:40,Alianza FC,Millonarios,2,2,4,3,,Daniel Villa Zapata,Barrancabermeja,,RSSSF,rsssf:col2020:580 espn:588115,,

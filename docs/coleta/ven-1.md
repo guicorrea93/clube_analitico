@@ -437,6 +437,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 ### 1986
 
+- fase final: a Wikipédia em espanhol dá Marítimo 3-1 Estudiantes de Mérida na rodada de 13/04; a RSSSF dá Marítimo 0-0 Estudiantes (30/04) e Estudiantes 2-1 Marítimo (31/05), sem jogo em 13/04. Fica a RSSSF: uma das duas tabelas da página (venez86) fecha com os jogos dela (VEN1-009)
 - tabela publicada x jogos — venez86:137: Estudiantes de Mérida tabela [10, 6, 2, 2, 12, 6] jogos [10, 5, 3, 2, 11, 6] — a outra tabela publicada (venez86) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — venez86:137: Caracas FC tabela [10, 1, 2, 7, 8, 17] jogos [10, 1, 3, 6, 8, 16] — a outra tabela publicada (venez86) fecha com os jogos: o erro é desta tabela
 

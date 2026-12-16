@@ -116,8 +116,12 @@ EDICOES = [
 _CORRIGE_RSSSF = {
     2008: ([(r"^(Atl\. Junior\s+3-2 Envigado FC)\s*$", r"\1   [5-6 pen]")],
            "Junior x Envigado (segunda fase, 0-1 e 3-2): pênaltis 6-5 para o Envigado, pela Wikipédia em espanhol"),
-    2014: ([(r"^(Deportes Tolima\s+)2-0( Independiente Medellín)\s*$", r"\g<1>4-2\2")],
-           "Deportes Tolima 4-2 Independiente Medellín (oitavas, volta): a RSSSF dá 2-0; a Wikipédia em espanhol e a ESPN, 4-2"),
+    2014: ([(r"^(Deportes Tolima\s+)2-0( Independiente Medellín)\s*$", r"\g<1>4-2\2"),
+            # ARGCOPA-003: a RSSSF dá o placar do intervalo (2-1)
+            (r"^(Santa Fe\s+)2-1( Deportivo Quindio)\s*$", r"\g<1>2-2\2")],
+           "Deportes Tolima 4-2 Independiente Medellín (oitavas, volta): a RSSSF dá 2-0; a Wikipédia em espanhol e a ESPN, 4-2; "
+           "Santa Fe 2-2 Deportes Quindío (08/10): a RSSSF dá 2-1 (o placar do intervalo); a Wikipédia em espanhol e a ESPN, "
+           "2-2"),
     2015: ([(r"^(Independiente Medellín\s+)1-2( Envigado FC)\s*$", r"\g<1>2-1\2")],
            "Independiente Medellín 2-1 Envigado (oitavas, volta): a RSSSF dá 1-2; a Wikipédia em espanhol e a ESPN, 2-1"),
     2016: ([(r"^(Envigado FC\s+)0-2( Patriotas)\s*$", r"\g<1>0-1\2")],
@@ -126,6 +130,10 @@ _CORRIGE_RSSSF = {
            "Alianza Petrolera 2-2 Millonarios (oitavas): a RSSSF dá 2-4; a Wikipédia em espanhol e a ESPN, 2-2"),
     2018: ([(r"^(Deportes Quindio\s+)3-1( Bogotá FC)\s*$", r"\g<1>3-0\2")],
            "Deportes Quindío 3-0 Bogotá FC (fase I): a RSSSF dá 3-1; a Wikipédia em espanhol e a ESPN, 3-0"),
+    # ARGCOPA-003: oitavas, Santa Fe 0-0 América (pênaltis 3-4): a RSSSF dá 1-1; a Wikipédia em espanhol e a ESPN, 0-0
+    2020: ([(r"^(Santa Fe\s+)1-1( América\s+\[3-4 pen\])", r"\g<1>0-0\2")],
+           "Santa Fe 0-0 América de Cali (oitavas, 18/11/2020; pênaltis 3-4): a RSSSF dá 1-1; a Wikipédia em espanhol e a ESPN, "
+           "0-0"),
     2021: ([(r"^(Jaguares\s+)2-0( 0-2 Barranquilla)", r"\g<1>3-0\2")],
            "Jaguares 3-0 Barranquilla FC (fase III, ida): a RSSSF dá 2-0; a Wikipédia em espanhol e a ESPN, 3-0 (o Jaguares passa "
            "por 3-2 no agregado)"),

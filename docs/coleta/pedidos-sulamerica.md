@@ -2072,3 +2072,61 @@ CH-028, QU-005, RC4-021, PN4-016, ARGCOPA-003, PARCOPA-003, BOL1-013, VEN1-007, 
 COL2-004, ECU2-005, ECU2-006; e do bloco 4 CO-004 e CH-007 (sem fonte).
 
 **Para o agente 1:** recarregar par-1, par-2, par-copa, chi-copa, bol-1, per-1 e ven-1.
+
+## Parecer da revisão de 10/12 — resto dos abertos (parte 2) — 15/12/2026
+
+Comparação com o pacote do GitHub (558f0bc7).
+
+**Datas impossíveis (achadas pelo teste de carga do Brasil, `coleta/comum/testar_carga.py`):**
+- `rsssf_sul.py`: data que não existe na página fica vazia (bol-1 1998: "February 29" em ano comum, 3 jogos; antes
+  "1998-02-29");
+- per-1 1950, fecha 13: a Wikipédia escreve "21 y 22 de octubre de 1943" (entre 14/10 e 29/10/1950): vale o ano da edição
+  (`wikipedia_jogos.py`; 5 jogos).
+
+**chi-1 2020 (achado nesta rodada):** as rodadas 3 a 7 (fev-mar/2020) estavam em 2021: o `acerta_ano` (CH-011) escolhia o
+ano mais perto do jogo anterior e virava depois dos jogos adiados para agosto e setembro. As datas de jan-mar/2020 das
+rodadas 1-8 agora levam o ano escrito (`explicacoes._D2020`) e o `acerta_ano` ficou desligado: 27 datas certas, e esses
+jogos agora casam com a ESPN (gols e cartões dela).
+
+**Ids:**
+- AR-023 (arg-1): 1920 Asociación (35 W.O. dados ao fim do campeonato) e 1907 (10 W.O. "computados" depois da desistência
+  do Barracas Athletic) ficam sem data (herdavam 09/01/1921 e 09/07/1907); 1929 (W.O. das desistências com "[Dec 22]" na
+  página) e 1926 Amateurs (jogos atrasados de várias rodadas em 31/10) ficam com a data da página, explicados.
+- CO-019 (col-1): 1986 com 14 clubes (os da classificação; antes 8, só os da fase com jogos).
+- CH-014 (chi-1): 1988 Naval 1-1 O'Higgins sem data e sem rodada (herdava 28/08/1988 e a rodada 8 do jogo que o ogol repete).
+- CH-018 (chi-1, D-17 d): 1968 Eladio Zárate 32 (Wikipédia es, campeonatochileno.cl e national-football-teams: a 3ª fonte;
+  a RSSSF dá Reinoso 21); 1998 fica Pedro González 23 (RSSSF e o próprio jogador, Cooperativa 2005; es e
+  national-football-teams dão 25: anotado); 2013/14 Clausura Esteban Paredes 16, 2014/15 Apertura Paredes 12, 2014/15
+  Clausura Paredes e Jean Paul Pineda 11, 2020 Fernando Zampedri 20 (fichas da Wikipédia es, baixadas em
+  `data/coleta/chi-1/wikipedia/`).
+- RC4-021 (chi-1): 1997 Clausura com Unión Española e Deportes Antofagasta rebaixados (Overall Table da chile97).
+- PN4-016 (chi-1 e chi-copa): Green Cross de Santiago na região "Metropolitana de Santiago".
+- PARCOPA-003 (par-copa): 2019 "3 de Februero FBC" = 3 de Febrero de Asunción (uma regra antiga mandava para o de Ciudad del
+  Este, que ficava com 2 jogos na Primeira fase).
+- VEN1-009 (ven-1): 1986 explicado (a Wikipédia dá Marítimo 3-1 Estudiantes em 13/04; fica a RSSSF, cuja tabela fecha).
+- COL2-003 (col-2, D-30): 2026-I (Envigado; vice Real Cartagena) e 2026-II (Deportes Quindío; vice Boca Juniors de Cali),
+  146 jogos cada, as duas tabelas fecham. Clubes novos: Independiente Valle del Cauca (Palmira; era o Independiente Yumbo,
+  a ficha do Atlético Huila) e Inter de Palmira.
+- COL2-004: Orsomarso em Yumbo (Valle del Cauca; Wikipédia es 2026). ECU2-006: Atlético Vinotinto em Quito (Expreso,
+  Primicias); os outros 5 continuam sem fonte.
+- ARGCOPA-003 (os 25 placares diferentes da ESPN, conferidos na Wikipédia es): corrigidos col-copa 2014 Santa Fe 2-2
+  Quindío (a RSSSF dava o placar do intervalo) e 2020 Santa Fe 0-0 América (pênaltis 3-4; a RSSSF dava 1-1), e chi-copa
+  2019 Palestino x Santiago Morning como W.O. 0-3 (Palestino com um só sub-21; 4-3 em campo pela ESPN). Ficam como estão,
+  com a Wikipédia igual ao pacote: arg-copa 2013/14, 2015/16, 2016/17 e 2022 Arsenal (empates decididos nos pênaltis), 2014/15
+  e 2018/19 Lanús (mando nominal em campo neutro), chi-copa 2016, col-copa 2014 (4 jogos), 2017 (4) e 2025. Sem 3ª fonte:
+  arg-copa 2018/19 Nueva Chicago x Central Córdoba (RSSSF 0-1, Wikipédia 1-2, ESPN 1-0) e 2022 Tigre x Los Andes; chi-copa
+  2021 Cauquenes x Fernández Vial e 2023 Colo Colo x Magallanes; col-copa 2018 Bucaramanga x Huila.
+- per-1: as quartas do Regional e do Regional II de 1991 empatavam na ordem das fases e trocavam de lugar a cada rodada (ordem
+  de `set`): o nome desempata.
+
+**Ainda abertos:** CO-004, CO-015, CO-016, CO-020, CO-022, EC-017, PE-017, CH-007, CH-013, CH-028, QU-005, BOL1-013,
+VEN1-007, ARG2-012, ECU2-005 (3ª fonte ou trabalho grande, ver cada um) e ARG2-013 (arg-2 2026: a final do reducido é em
+19/12/2026).
+
+**Achado no teste de carga do Brasil (mais rígido, já estava no ar):** arg-1 tem 2 jogos com data fora da temporada, os dois
+pela RSSSF: o desempate do 1º turno de 1937, River Plate 5-3 Boca Juniors, com data "[11 Feb 1939]" (pode ser 1938), e o 1º
+jogo do desempate do vice de 1939, River Plate 3-3 Huracán, em "[Nov 9, 1941]". Sem 3ª fonte, ficam como estão; o meu teste
+passa.
+
+**Para o agente 1:** recarregar arg-1, bol-1, chi-1, chi-copa, col-1, col-2, col-copa, ecu-2, ecu-copa, par-copa, per-1 e
+ven-1.

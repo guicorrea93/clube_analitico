@@ -2,7 +2,7 @@
 
 Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacote/`.
 
-**Escopo (ok do Guilherme, 02/12/2026):** a Categoría Primera B de 1991 (a primeira temporada; antes não houve 2ª divisão nacional) a 2025. **Edições:** 38, uma por título da lista de campeões da RSSSF (`col2champ.html`): 1995 foi o torneio de transição; 1995/96 e 1996/97 seguiram o calendário europeu e o Torneo Adecuación de 1997 é edição à parte; 2021 e 2025 tiveram dois torneios (2021-I e 2021-II; 2025-I e 2025-II, D-48). Os torneios do ano (Copa Concasa I e II, Torneo I e II, Copa Premier I e II, Apertura e Finalización) são fases da edição anual, com o nome no prefixo da fase ("Apertura: Final"). A final extra de 2021 (Atlético Huila, campeão de 2020, x Deportes Quindío, campeão da 2021-I, ganha pelo Huila) é a fase "Desempate do título (final extra)" da 2021-I: não muda o campeão da lista.
+**Escopo (ok do Guilherme, 02/12/2026):** a Categoría Primera B de 1991 (a primeira temporada; antes não houve 2ª divisão nacional) a 2025. **Edições:** 40, uma por título da lista de campeões da RSSSF (`col2champ.html`): 1995 foi o torneio de transição; 1995/96 e 1996/97 seguiram o calendário europeu e o Torneo Adecuación de 1997 é edição à parte; 2021 e 2025 tiveram dois torneios (2021-I e 2021-II; 2025-I e 2025-II, D-48). Os torneios do ano (Copa Concasa I e II, Torneo I e II, Copa Premier I e II, Apertura e Finalización) são fases da edição anual, com o nome no prefixo da fase ("Apertura: Final"). A final extra de 2021 (Atlético Huila, campeão de 2020, x Deportes Quindío, campeão da 2021-I, ganha pelo Huila) é a fase "Desempate do título (final extra)" da 2021-I: não muda o campeão da lista.
 
 **Edições sem jogos (2):** 1993 e 1994 (nem a RSSSF nem a Wikipédia têm os jogos): entram com a ordem final da RSSSF ("Final Ranking") e o campeão.
 
@@ -54,6 +54,8 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 | 2024 | 16 | 310 (310) | 735 | 0 | 2 / 0 | Unión Magdalena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025-I | 16 | 154 (154) | 370 | 0 | 1 / 0 | Jaguares de Córdoba | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025-II | 16 | 154 (154) | 357 | 0 | 1 / 0 | Cúcuta Deportivo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2026-I | 16 | 146 (146) | 320 | 0 | 1 / 0 | Envigado | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2026-II | 16 | 146 (146) | 320 | 0 | 1 / 0 | Deportes Quindío | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -335,4 +337,12 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 
 - D-48 (04/12/2026): o Finalización de 2025 é edição à parte; campeão Cúcuta Deportivo (final contra o Real Cundinamarca, 3-2 nos pênaltis).
 - Torneo Finalización (D-48): campeão Cúcuta Deportivo, vice Real Cundinamarca; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação
+
+### 2026-I
+
+- Torneo Apertura: campeão Envigado, vice Real Cartagena (Wikipédia em espanhol; a lista da RSSSF vai até 2025)
+
+### 2026-II
+
+- Torneo Finalización: campeão Deportes Quindío, vice Boca Juniors de Cali (Wikipédia em espanhol); subiram o Quindío (1º da reclassificação) e o Real Cartagena (repescagem contra o Envigado)
 

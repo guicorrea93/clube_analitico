@@ -428,9 +428,11 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 ano = ano_ini
             ultimo_mes = mes
             ano_linha = ano
+        # data que não existe na página (bol98 "February 29" de 1998): fica sem data, como no leitor do Brasil (RC5-046)
         try:
-            return f"{ano_linha:04d}-{mes:02d}-{dia:02d}" if 1 <= dia <= 31 else None
-        except ValueError:
+            import datetime as _dt
+            return _dt.date(ano_linha, mes, dia).isoformat()
+        except (ValueError, TypeError):
             return None
 
     pular: set[int] = set()   # linhas de continuação dos autores, já juntadas à linha de cima

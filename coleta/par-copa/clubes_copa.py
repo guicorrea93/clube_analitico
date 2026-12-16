@@ -54,7 +54,7 @@ REGRAS_COPA: list[tuple[str, str]] = [
     (r"15 de agosto ba", "15 de Agosto (BA)"), (r"15 de agosto s", "15 de Agosto (S)"), (r"16 de agosto", "16 de Agosto"),
     (r"19 de marzo( fbc)?", "19 de Marzo"), (r"22 de setiembre encarnacion", "22 de Setiembre de Encarnación"),
     (r"24 de junio", "24 de Junio"), (r"24 de setiembre( de valle pucu| valle pucu| vp)?", "24 de Setiembre de Valle Pucú"),
-    (r"29 de sep?tiembre", "29 de Setiembre"), (r"3 de februero( ciudad del este| fbc)?", "3 de Febrero"),
+    (r"29 de sep?tiembre", "29 de Setiembre"), (r"3 de februero( ciudad del este)?", "3 de Febrero"),   # (o "3 de Februero FBC" de 2019 é o de Asunción: PARCOPA-003)
     (r"3 de mayo", "3 de Mayo"), (r"3 de novi?embre", "3 de Noviembre"), (r"4 de mayo", "4 de Mayo"),
     (r"5 de octubre( santa elena)?", "5 de Octubre de Santa Elena"), (r"8 de setiembre", "8 de Setiembre"),
     (r"aquidaban", "Aquidabán"), (r"athletic club", "Athletic Club (Paraguai)"), (r"athletic fbc", "Athletic FBC"),
@@ -62,7 +62,7 @@ REGRAS_COPA: list[tuple[str, str]] = [
     # par-1); o "3 de Febrero FBC" de 2021 é outro, o da Primera B (Ricardo Brugada, Asunción), que perdeu de 0-6 do Sol de
     # América na mesma rodada em que o de Ciudad del Este ganhou do Nanawa
     (r"atletico 13 de jun[iu]o", "Atlético 13 de Junio"), (r"atletico 3 de febrero", "3 de Febrero"),
-    (r"3 de febrero fbc", "3 de Febrero de Asunción"),
+    (r"3 de febru?ero fbc", "3 de Febrero de Asunción"),   # 2019: "3 de Februero FBC" (para2019 l.946)
     (r"atletico amambay", "Atlético Amambay"), (r"atletico juventud", "Atlético Juventud"), (r"atletico mil palos", "Atlético Mil Palos"),
     (r"atletico trebol", "Atlético Trébol"), (r"atyra", "Atyrá FC"), (r"benjamin aceval", "Benjamín Aceval"),
     (r"(club )?oriental", "Club Oriental (Paraguai)"), (r"coronel martinez", "Coronel Martínez"),

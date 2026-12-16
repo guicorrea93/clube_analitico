@@ -5,8 +5,8 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1933 a 2025; 0 sem jogos.
-- **Jogos:** 22586 (22565 com placar); **gols:** 69170; **gols com autor:** 21278 (31%); **cartões:** 26621.
-- **Clubes:** 53; **artilheiros:** 105 edições com artilheiro (128 linhas, com empates).
+- **Jogos:** 22586 (22565 com placar); **gols:** 69170; **gols com autor:** 21336 (31%); **cartões:** 26756.
+- **Clubes:** 53; **artilheiros:** 109 edições com artilheiro (133 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2038 linhas.
 - **No banco:** sim; **último commit do pacote:** ae42712e.
 - **Observação da competição:** 1ª divisão chilena de 1933 a 2025: uma edição por torneio que deu título de campeão (Apertura e Clausura em 1997, 2002-2009, 2011, 2012 e 2013/14-2016/17; Transición em 2013 e 2017; "2020" é a temporada 2020/21). Sem a Copa Chile, as liguillas e os jogos de promoção.
@@ -65,7 +65,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 11 | 2514 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 18 | 3366 | 100% | 48% | 92% | 51% | 49% | 0% | 98% | 1.2 |
 | 2010s | 17 | 2776 | 100% | 97% | 81% | 99% | 95% | 42% | 94% | 5.2 |
-| 2020s | 6 | 1541 | 100% | 96% | 100% | 98% | 98% | 71% | 97% | 5.2 |
+| 2020s | 6 | 1541 | 100% | 97% | 100% | 100% | 100% | 73% | 98% | 5.3 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -386,7 +386,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Colo Colo | Universidad de Chile |
 | 2025 | Coquimbo Unido | Universidad Católica |
 
-**Rebaixados marcados na classificação:** 107 em 53 edições (só onde a tabela publicada marca a queda); quem mais caiu: Deportes La Serena (7), San Luis de Quillota (6), Rangers de Talca (6), Santiago Wanderers (6), O'Higgins (5).
+**Rebaixados marcados na classificação:** 109 em 54 edições (só onde a tabela publicada marca a queda); quem mais caiu: Deportes La Serena (7), San Luis de Quillota (6), Rangers de Talca (6), Santiago Wanderers (6), O'Higgins (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -461,7 +461,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 37)
 
 - **chile44 · 167:** «Everton                 0-2 Santiago Morning» → «Everton                 0-2 Universidad Católica»: clube trocado na rodada (um clube aparece duas vezes, o outro nenhuma); com a troca a tabela publicada fecha (CH-002)
 - **chile43 · 186:** «Audax Italiano          3-4 Santiago Morning» → «Audax Italiano          3-4 Badminton»: clube trocado na rodada (um clube aparece duas vezes, o outro nenhuma); com a troca a tabela publicada fecha (CH-002)
@@ -469,6 +469,37 @@ Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relat�
 - **chile72 · 214:** «Universidad Católica    2-0 Unión San Felipe» → «Unión Española          2-0 Unión San Felipe»: clube trocado na rodada (um clube aparece duas vezes, o outro nenhuma); com a troca a tabela publicada fecha (CH-002)
 - **chiletops · 16:** «Costa Rica Audax» → «Costa Rica  Audax»: um espaço só entre o país e o clube: a linha não era lida (CH-018)
 - **chiletops · 17:** «Costa Rica Audax» → «Costa Rica  Audax»: um espaço só entre o país e o clube (CH-018)
+- **chile2020 · 47:** «[Jan 24]» → «[Jan 24, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 50:** «[Jan 25]» → «[Jan 25, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 53:** «[Jan 26]» → «[Jan 26, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 57:** «[Jan 28]» → «[Jan 28, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 62:** «[Jan 31]» → «[Jan 31, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 64:** «[Feb 1]» → «[Feb 1, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 68:** «[Feb 2]» → «[Feb 2, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 72:** «[Feb 3]» → «[Feb 3, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 78:** «[Feb 7]» → «[Feb 7, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 80:** «[Feb 8]» → «[Feb 8, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 84:** «[Feb 9]» → «[Feb 9, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 88:** «[Feb 10]» → «[Feb 10, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 93:** «[Feb 14]» → «[Feb 14, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 95:** «[Feb 15]» → «[Feb 15, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 99:** «[Feb 16]» → «[Feb 16, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 103:** «[Feb 17]» → «[Feb 17, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 109:** «[Feb 21]» → «[Feb 21, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 112:** «[Feb 22]» → «[Feb 22, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 115:** «[Feb 23]» → «[Feb 23, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 119:** «[Feb 24]» → «[Feb 24, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 124:** «[Feb 28]» → «[Feb 28, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 126:** «[Feb 29]» → «[Feb 29, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 130:** «[Mar 1]» → «[Mar 1, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 134:** «[Mar 2]» → «[Mar 2, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 136:** «[Mar 3]» → «[Mar 3, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 140:** «[Mar 5]» → «[Mar 5, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 143:** «[Mar 7]» → «[Mar 7, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 147:** «[Mar 9]» → «[Mar 9, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 149:** «[Mar 10]» → «[Mar 10, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 156:** «[Mar 14]» → «[Mar 14, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
+- **chile2020 · 159:** «[Mar 15]» → «[Mar 15, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
 
 ### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 17)
 
@@ -487,11 +518,13 @@ Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relat�
 - **1993 · ogol:5247516:** [gm = 2, gv = 1] Everton 2-1 Unión Española: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
 - **1994 · ogol:5241920:** [gm = 1, gv = 0] Universidad Católica 1-0 Universidad de Chile: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
 - **1995 · ogol:5237549:** [gm = 2, gv = 0] Palestino 2-0 La Serena: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
-- **1988 · ogol:5293713:** [m = Naval de Talcahuano, v = O'Higgins, gm = 1, gv = 1] o ogol repete O'Higgins 0-2 Naval; o jogo que falta é Naval 1-1 O'Higgins (CH-014)
+- **1988 · ogol:5293713:** [m = Naval de Talcahuano, v = O'Higgins, gm = 1, gv = 1, data = None, rodada = None] o ogol repete O'Higgins 0-2 Naval (com a mesma data, 28/08/1988, e a rodada 8); o jogo que falta é Naval 1-1 O'Higgins, de data desconhecida (CH-014)
 - **2011 Apertura · chile2011:67:** [vale o placar de campo, gm = 2, gv = 0] Ñublense 2-0 Wanderers: a decisão do tribunal foi revogada ("award revoked") (CH-015)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 5)
 
+- **1998:** Artilheiro Pedro González 23 (RSSSF chiletops; o próprio jogador, em entrevista à Cooperativa de 2005, diz 23); a Wikipédia em espanhol e o national-football-teams dão 25 (CH-018, D-17 d).
+- **1968:** Artilheiro Eladio Zárate 32 (Wikipédia em espanhol, campeonatochileno.cl e national-football-teams); a RSSSF chiletops dá Carlos Reinoso 21 (CH-018, D-17 d).
 - **1986:** Everton e Rangers: a tabela da chilehist dá ao Everton 2 gols a mais contra o Rangers (33-38 e 33-42); só cabe no Everton 1-0 Rangers de 09/11/1986 (3-0 não muda vitórias, empates e derrotas), mas sem 3ª fonte fica o placar do ogol
 - **1984:** duas zonas (Norte e Sul) de 13 clubes e um quadrangular final. As tabelas das zonas (chilehist.html) dão 26 jogos por clube: os 24 da zona e 2 interzonais. O calendário do ogol, a base deste ano, não tem os 26 jogos interzonais; nenhuma outra fonte que baixamos os traz. A classificação é calculada com os jogos que há
 - **1999:** o octogonal final ("Championship Playoff") somou aos clubes um quarto dos pontos e todos os gols da 1ª fase: a tabela publicada mostra esses gols acumulados. Vitórias, empates e derrotas fecham com os jogos

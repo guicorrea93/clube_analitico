@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 17314 (17268 com placar); **gols:** 47447; **gols com autor:** 23573 (50%); **cartões:** 21067.
 - **Clubes:** 167; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2552 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ae42712e.
+- **No banco:** sim; **último commit do pacote:** 558f0bc7.
 - **Observação da competição:** 1ª divisão peruana de 1912 a 2025, um campeão por ano (sem campeonato em 1922-1925 e 1936). 1912-1921: Liga Peruana de Football, só com campeão e vice. Sem jogos em 1970-1974, 1976, 1977 e 1979 (só a tabela final); jogos incompletos em 1926, 1982, 1984, 1986, 1988-1991 e 2003.
 
 ## 2. Edições, fontes e regras
@@ -239,7 +239,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988: Regional (grupos, 4 grupos); Desempate do rebaixamento (mata_mata, jogo_unico); Fase final do Regional (liga); Primeira fase (grupos, 4 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1989: Regional (grupos, 2 grupos); Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1990: Regional (liga); Regional II (liga); Final do Regional II (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 1991: Quartas de final do Regional II (mata_mata, ida_volta); Quartas de final do Regional (mata_mata, ida_volta); Regional (liga); Regional II (grupos, 2 grupos)
+- 1991: Quartas de final do Regional (mata_mata, ida_volta); Quartas de final do Regional II (mata_mata, ida_volta); Regional (liga); Regional II (grupos, 2 grupos)
 - 1994: Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico); Primeira fase (grupos, 2 grupos)
 - 1995: Primeira fase (liga); Fase final (liga)
 - 1997: Apertura (liga); Clausura (liga)

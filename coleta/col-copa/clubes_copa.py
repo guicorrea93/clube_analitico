@@ -27,10 +27,11 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     # COL2-004 (08/12/2026): cidade da ficha da Wikipédia es (clubes que mudaram de sede). Expreso Rojo: Cartagena (2003-2004),
     # Sincelejo, Fusagasugá, Zipaquirá, Soacha, Facatativá e Girardot, refundado como Tigres FC em 2016; Real Cundinamarca:
     # Soacha (2023), Bogotá (2024-2025), Mosquera (2026); Real Santander: Floridablanca e Bucaramanga, San Andrés (2019),
-    # Piedecuesta desde 2021. Orsomarso: sem artigo achado.
+    # Piedecuesta desde 2021. Orsomarso: Yumbo (COL2-004).
     "Deportes Palmira": ("Palmira", VALLE), "Expreso Rojo": ("Zipaquirá", "Cundinamarca"), "Girardot FC": ("Girardot", "Cundinamarca"),
     "Internacional de Palmira": ("Palmira", VALLE), "Juventud Soacha": ("Soacha", "Cundinamarca"),
-    "Once Manizales": ("Manizales", "Caldas"), "Orsomarso": SEM, "Pacífico de Buenaventura": ("Buenaventura", VALLE),
+    "Once Manizales": ("Manizales", "Caldas"), "Orsomarso": ("Yumbo", VALLE),   # COL2-004: Yumbo (Wikipédia es 2026: voltou a Yumbo depois de um ano em Barrancabermeja)
+    "Pacífico de Buenaventura": ("Buenaventura", VALLE),
     "Real Cundinamarca": ("Mosquera", "Cundinamarca"), "Real San Andrés": ("San Andrés", "San Andrés y Providencia"), "Real Santander": ("Piedecuesta", "Santander"),
     "Sucre FC": ("Sincelejo", "Sucre"), "Universitario de Popayán": ("Popayán", "Cauca"), "Valledupar FC": ("Valledupar", "Cesar"),
 }

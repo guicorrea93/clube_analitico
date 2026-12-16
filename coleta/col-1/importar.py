@@ -507,7 +507,9 @@ def gravar(eds: list[dict]) -> None:
         # edição
         final = d["final"]
         vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else ""   # 1989: sem campeão, sem vice
-        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
+        # CO-019: com jogos parciais (1986: só a fase final), os clubes da classificação final contam
+        n_clubes = max(len(d["clubes"]), len({r["clube"] for r in d["final"]}))
+        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, n_clubes, e.pontos_vitoria,
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["Wikipédia (es)"] if e.wiki else []) +

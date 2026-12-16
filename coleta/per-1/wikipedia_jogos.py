@@ -173,6 +173,9 @@ def jogos(ano: int | str) -> list[Jogo]:
             continue
         if rodada is not None and data is None and (d := _data(s, ano)) and not s.startswith(("|", "{", "!")):
             data = d   # "Los partidos se jugaron el 22 y 23 de julio de 1950."
+            # ano errado na página (1950, fecha 13: "21 y 22 de octubre de 1943", entre 14/10 e 29/10/1950): vale o da edição
+            if int(d[:4]) not in (int(str(ano)[:4]), int(str(ano)[:4]) + 1):
+                data = f"{str(ano)[:4]}{d[4:]}"
     # seção em que a lista tem todos os jogos da matriz (ou mais): fica só a lista. A matriz de 1950, 1958 e 1965 põe na
     # linha o clube do 1º turno, não o mandante da lista, e repetiria os jogos com o mando trocado
     n_lista, n_matriz = Counter(s for s, _ in lista), Counter(s for s, _ in matriz)

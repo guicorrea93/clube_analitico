@@ -120,8 +120,16 @@ EDICOES: list[Edicao] = [
        campeao_rsssf="Cúcuta Deportivo",
        obs="Torneo Finalización (D-48): campeão Cúcuta Deportivo, vice Real Cundinamarca; a grande final do ano não foi "
            "jogada porque os dois campeões subiram pela reclassificação"),
+    # COL2-003 (D-30): 2026 terminou (08/12/2026); como 2025, um campeão por torneio (Wikipédia es; a RSSSF vai até 2025)
+    _e("2026-I", 2026, 2026, [], "Primera B 2026-I (Torneo Apertura)", wiki="2026", torneio="Apertura",
+       campeao_rsssf="Envigado",
+       obs="Torneo Apertura: campeão Envigado, vice Real Cartagena (Wikipédia em espanhol; a lista da RSSSF vai até 2025)"),
+    _e("2026-II", 2026, 2026, [], "Primera B 2026-II (Torneo Finalización)", wiki="2026", torneio="Finalización",
+       campeao_rsssf="Deportes Quindío",
+       obs="Torneo Finalización: campeão Deportes Quindío, vice Boca Juniors de Cali (Wikipédia em espanhol); subiram o "
+           "Quindío (1º da reclassificação) e o Real Cartagena (repescagem contra o Envigado)"),
 ]
-assert len(EDICOES) == 38, len(EDICOES)
+assert len(EDICOES) == 40, len(EDICOES)
 _RANKING = {"1991": ("col91", 115, 125), "1992": ("col92", 139, 151), "1993": ("col93", 144, 158), "1994": ("col94", 150, 164),
             "1995": ("col95", 77, 91), "1995/96": ("col96", 1506, 1520), "1996/97": ("col97", 1519, 1535),
             "1997": ("col97", 1608, 1624), "1998": ("col98", 1006, 1022)}

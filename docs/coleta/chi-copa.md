@@ -43,7 +43,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 | 2016 | 56 | Primeira fase, Oitavas de final, Quartas de final, Semifinal, Final | Colo Colo | Everton de Viña del Mar | Colo Colo | 4 de 158 |
 | 2017 | 61 | Primeira fase, Segunda fase, Quartas de final, Semifinal, Final | Santiago Wanderers | Universidad de Chile | Santiago Wanderers | 4 de 154 |
 | 2018 | 94 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Palestino | Audax Italiano | Palestino | 0 de 249 |
-| 2019/20 | 75 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Colo Colo | Universidad de Chile | Colo Colo | 0 de 189 |
+| 2019/20 | 75 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Colo Colo | Universidad de Chile | Colo Colo | 0 de 186 |
 | 2021 | 73 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Colo Colo | Everton de Viña del Mar | Colo Colo | 2 de 176 |
 | 2022 | 91 | Primeira fase, Segunda fase, Terceira fase, Oitavas de final, Quartas de final, Semifinal, Final | Magallanes | Unión Española | Magallanes | 0 de 247 |
 | 2023 | 88 | Segunda fase preliminar, Fase regional: oitavas, Fase regional: quartas, Fase regional: semifinal, Fase regional: final, Semifinal, Final | Colo Colo | Magallanes | Colo Colo | 0 de 285 |
@@ -91,10 +91,9 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 
 **Datas da Wikipédia em espanhol:** 29 jogos que a RSSSF e a ESPN deixam sem data ganharam a da página da edição na Wikipédia (mesmo mandante, visitante e placar; nota na observação).
 
-**Placar diferente da ESPN (4 jogos; mesmos clubes, data até 1 dia; decidir com a Wikipédia em espanhol como 3ª fonte):**
+**Placar diferente da ESPN (3 jogos; mesmos clubes, data até 1 dia; decidir com a Wikipédia em espanhol como 3ª fonte):**
 
 - 2016 2016-07-08 Deportes Copiapó 3-0 Cobresal (chile2017:541); ESPN Deportes Copiapó 0-1 Cobresal (457393)
-- 2019/20 2019-06-05 Palestino 0-3 Santiago Morning (chile2019:508); ESPN Palestino 4-3 Santiago Morning (540001)
 - 2021 2021-06-15 Independiente de Cauquenes 1-3 Fernández Vial (chile2021:606); ESPN Independiente de Cauquenes 1-2 Fernández Vial (604223)
 - 2023 2023-12-13 Colo Colo 3-1 Magallanes (chile2023:559); ESPN Magallanes 2-2 Colo Colo (688945)
 

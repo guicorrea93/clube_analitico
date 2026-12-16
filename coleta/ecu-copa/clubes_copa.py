@@ -38,7 +38,8 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Valle Catamayo": ("Catamayo", "Loja"), "Vargas Torres": ("Esmeraldas", "Esmeraldas"),
     # 2024 e 2025 (fases iniciais pela Wikipédia em espanhol, pendência D5)
     "22 de Julio": ("Esmeraldas", "Esmeraldas"), "AV25": SEM, "Atlético Quinindé": ("Quinindé", "Esmeraldas"),
-    "Atlético Vinotinto": SEM, "Baños Ciudad de Fuego": ("Baños", "Tungurahua"), "Deportivo Coca": ("El Coca", "Orellana"),
+    "Atlético Vinotinto": ("Quito", "Pichincha"),   # ECU2-006 (filial do Vinotinto; Expreso, Primicias)
+    "Baños Ciudad de Fuego": ("Baños", "Tungurahua"), "Deportivo Coca": ("El Coca", "Orellana"),
     "Deportivo Ibarra": ("Ibarra", "Imbabura"), "Ecuagenera": SEM, "Folke Anderson": ("Esmeraldas", "Esmeraldas"),
     "Grupo 7": SEM, "Huaquillas": ("Huaquillas", "El Oro"), "Junior (Equador)": SEM, "La Castellana": SEM,
     "La Paz (Equador)": SEM, "La Troncal": ("La Troncal", "Cañar"),

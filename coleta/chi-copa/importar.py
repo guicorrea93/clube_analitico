@@ -288,7 +288,11 @@ EDICOES += [
     ed("2017", 2017, 2017, [_moderna("chile2017a", "Copa Chile 2017")], RODADAS + KO),
     ed("2018", 2018, 2018, [_moderna("chile2018", "Copa Chile 2018")], RODADAS + KO),
     ed("2019/20", 2019, 2020, [_moderna("chile2019", "Copa Chile 2019/20")], RODADAS + KO,
-       anos_leitura=(2019, 2019), obs="a Wikipédia chama de 2019; final em janeiro de 2020"),
+       anos_leitura=(2019, 2019), obs="a Wikipédia chama de 2019; final em janeiro de 2020",
+       # ARGCOPA-003: a ida Palestino x Santiago Morning (05/06) foi dada ao Santiago Morning, 0-3: o Palestino escalou um só
+       # sub-21 (Wikipédia em espanhol, nota da ANFP); em campo, 4-3 para o Palestino (ESPN)
+       trocas=[(r"^(Palestino\s+0-3\s+Santiago Morning)\s*$",
+                r"\1   [awarded 0-3: Palestino fielded only one under-21 player; 4-3 on the field (ESPN)]")]),
     ed("2021", 2021, 2021, [_moderna("chile2021", "Copa Chile 2021")], RODADAS + KO),
     ed("2022", 2022, 2022, [_moderna("chile2022", "Copa Chile 2022")], KO, extras=_wiki_2022,
        obs="das quartas de final em diante pela RSSSF; fases 1 a 3 e oitavas pela Wikipédia em espanhol (página da edição "

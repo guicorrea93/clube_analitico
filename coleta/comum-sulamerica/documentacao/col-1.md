@@ -84,9 +84,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1958: 10 clubes
 - 1959 a 1962: 12 clubes
 - 1963 a 1965: 13 clubes
-- 1966 a 1985: 14 clubes
-- 1986: 8 clubes
-- 1987: 14 clubes
+- 1966 a 1987: 14 clubes
 - 1988 a 1991: 15 clubes
 - 1992 a 2001: 16 clubes
 - 2002 Apertura a 2014 Finalización: 18 clubes

@@ -35,13 +35,28 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("1993", "ogol:5247516"): {"gm": 2, "gv": 1, "motivo": "Everton 2-1 Unión Española: " + _TM},
     ("1994", "ogol:5241920"): {"gm": 1, "gv": 0, "motivo": "Universidad Católica 1-0 Universidad de Chile: " + _TM},
     ("1995", "ogol:5237549"): {"gm": 2, "gv": 0, "motivo": "Palestino 2-0 La Serena: " + _TM},
-    ("1988", "ogol:5293713"): {"m": "Naval de Talcahuano", "v": "O'Higgins", "gm": 1, "gv": 1,
-                               "motivo": "o ogol repete O'Higgins 0-2 Naval; o jogo que falta é Naval 1-1 O'Higgins (CH-014)"},
+    ("1988", "ogol:5293713"): {"m": "Naval de Talcahuano", "v": "O'Higgins", "gm": 1, "gv": 1, "data": None, "rodada": None,
+                               "motivo": "o ogol repete O'Higgins 0-2 Naval (com a mesma data, 28/08/1988, e a rodada 8); o jogo "
+                                         "que falta é Naval 1-1 O'Higgins, de data desconhecida (CH-014)"},
     ("2011 Apertura", "chile2011:67"): {"esp": "", "gm": 2, "gv": 0,
                                        "motivo": "Ñublense 2-0 Wanderers: a decisão do tribunal foi revogada (\"award revoked\") (CH-015)"},
 }
+# 2020 (temporada até fev/2021): nas rodadas 1-8 (jan-mar/2020) os jogos adiados para ago-set no meio das rodadas faziam o
+# leitor (ano pelo mês) pôr fevereiro e março em 2021 (rodadas 3-7, e a data inválida "2021-02-29"); o ano vai escrito
+_D2020 = {47: "Jan 24", 50: "Jan 25", 53: "Jan 26", 57: "Jan 28", 62: "Jan 31", 64: "Feb 1", 68: "Feb 2", 72: "Feb 3",
+          78: "Feb 7", 80: "Feb 8", 84: "Feb 9", 88: "Feb 10", 93: "Feb 14", 95: "Feb 15", 99: "Feb 16", 103: "Feb 17",
+          109: "Feb 21", 112: "Feb 22", 115: "Feb 23", 119: "Feb 24", 124: "Feb 28", 126: "Feb 29", 130: "Mar 1", 134: "Mar 2",
+          136: "Mar 3", 140: "Mar 5", 143: "Mar 7", 147: "Mar 9", 149: "Mar 10", 156: "Mar 14", 159: "Mar 15"}
+for _n, _d in _D2020.items():
+    assert ("chile2020", _n) not in CONSERTA_TEXTO
+    CONSERTA_TEXTO[("chile2020", _n)] = (f"[{_d}]", f"[{_d}, 2020]", "rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da "
+                                                                     "pausa da pandemia")
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {
+    "1998": ["Artilheiro Pedro González 23 (RSSSF chiletops; o próprio jogador, em entrevista à Cooperativa de 2005, diz 23); "
+             "a Wikipédia em espanhol e o national-football-teams dão 25 (CH-018, D-17 d)."],
+    "1968": ["Artilheiro Eladio Zárate 32 (Wikipédia em espanhol, campeonatochileno.cl e national-football-teams); a RSSSF "
+             "chiletops dá Carlos Reinoso 21 (CH-018, D-17 d)."],
     "1986": ["Everton e Rangers: a tabela da chilehist dá ao Everton 2 gols a mais contra o Rangers (33-38 e 33-42); só cabe "
              "no Everton 1-0 Rangers de 09/11/1986 (3-0 não muda vitórias, empates e derrotas), mas sem 3ª fonte fica o "
              "placar do ogol"],

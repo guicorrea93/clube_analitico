@@ -328,16 +328,16 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - W.O./pontos para o mandante — Belgrano Athletic Barracas Athletic (1907-06-29): Barracas Athletic withdrew
 - W.O./pontos para o mandante — Porteño Barracas Athletic (1907-06-30): Barracas Athletic withdrew
 - W.O./pontos para o mandante — Lomas Athletic Barracas Athletic (1907-07-09): Barracas Athletic withdrew
-- W.O./pontos para o mandante — Alumni Barracas Athletic (1907-07-09)
-- W.O./pontos para o mandante — Estudiantes de Buenos Aires Barracas Athletic (1907-07-09)
-- W.O./pontos para o visitante — Barracas Athletic Estudiantes de Buenos Aires (1907-07-09)
-- W.O./pontos para o visitante — Barracas Athletic Belgrano Athletic (1907-07-09)
-- W.O./pontos para o visitante — Barracas Athletic Porteño (1907-07-09)
-- W.O./pontos para o visitante — Barracas Athletic Reformer (1907-07-09)
-- W.O./pontos para o visitante — Barracas Athletic Argentino de Quilmes (1907-07-09)
-- W.O./pontos para o mandante — Quilmes Barracas Athletic (1907-07-09)
-- W.O./pontos para o mandante — San Isidro Barracas Athletic (1907-07-09)
-- W.O./pontos para o mandante — San Martín Athletic Barracas Athletic (1907-07-09)
+- W.O./pontos para o mandante — Alumni Barracas Athletic (s/d)
+- W.O./pontos para o mandante — Estudiantes de Buenos Aires Barracas Athletic (s/d)
+- W.O./pontos para o visitante — Barracas Athletic Estudiantes de Buenos Aires (s/d)
+- W.O./pontos para o visitante — Barracas Athletic Belgrano Athletic (s/d)
+- W.O./pontos para o visitante — Barracas Athletic Porteño (s/d)
+- W.O./pontos para o visitante — Barracas Athletic Reformer (s/d)
+- W.O./pontos para o visitante — Barracas Athletic Argentino de Quilmes (s/d)
+- W.O./pontos para o mandante — Quilmes Barracas Athletic (s/d)
+- W.O./pontos para o mandante — San Isidro Barracas Athletic (s/d)
+- W.O./pontos para o mandante — San Martín Athletic Barracas Athletic (s/d)
 - W.O./pontos para o mandante — Quilmes Reformer (1907-09-22): Reformer withdrew
 - W.O./pontos para o visitante — San Martín Athletic Argentino de Quilmes (1907-10-06): not played, awarded lp-wp
 - W.O./pontos para o visitante — Quilmes Belgrano Athletic (1907-10-27)
@@ -560,41 +560,41 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - W.O./pontos para o mandante — Banfield Estudiantes (1921-01-02): Estudiantes LP forfeited
 - W.O./pontos para o mandante — Huracán Porteño (1921-01-02): Porteño forfeited
 - W.O./pontos para o visitante — Porteño Sportivo Barracas (1921-01-09): Porteño forfeited, it was played friendly (result: 1-2)
-- W.O./pontos para o mandante — Nueva Chicago Banfield (1921-01-09)
-- W.O./pontos para o mandante — Nueva Chicago Sportivo Palermo (1921-01-09)
-- W.O./pontos para o mandante — Porteño Banfield (1921-01-09)
-- W.O./pontos para o mandante — Colegiales Estudiantes (1921-01-09)
-- W.O./pontos para o mandante — Colegiales Sportivo Barracas (1921-01-09)
-- W.O./pontos para o visitante — Sportivo Palermo Sportivo Barracas (1921-01-09): The following matches were decided by point awarding after Lanús, Sportivo Almagro and
-- W.O./pontos para o mandante — Banfield Palermo (1921-01-09)
-- W.O./pontos para o mandante — Banfield Almagro (1921-01-09)
-- W.O./pontos para o mandante — Boca Juniors Lanús (1921-01-09)
-- W.O./pontos para o mandante — Boca Juniors Palermo (1921-01-09)
-- W.O./pontos para o mandante — Boca Juniors Almagro (1921-01-09)
-- W.O./pontos para o mandante — Del Plata Lanús (1921-01-09)
-- W.O./pontos para o mandante — Huracán Almagro (1921-01-09)
-- W.O./pontos para o visitante — Lanús Banfield (1921-01-09)
-- W.O./pontos para o visitante — Lanús Estudiantes (1921-01-09)
-- W.O./pontos para o visitante — Lanús Huracán (1921-01-09)
-- W.O./pontos para o visitante — Lanús Nueva Chicago (1921-01-09)
-- W.O./pontos para o visitante — Lanús Porteño (1921-01-09)
-- W.O./pontos para o visitante — Lanús Sportivo Palermo (1921-01-09)
-- W.O./pontos para o mandante — Nueva Chicago Almagro (1921-01-09)
-- W.O./pontos para o visitante — Palermo Del Plata (1921-01-09)
-- W.O./pontos para o visitante — Palermo Estudiantes (1921-01-09)
-- W.O./pontos para o visitante — Palermo Huracán (1921-01-09)
-- W.O./pontos para o visitante — Palermo Nueva Chicago (1921-01-09)
-- W.O./pontos para o visitante — Palermo Porteño (1921-01-09)
-- W.O./pontos para o visitante — Palermo Colegiales (1921-01-09)
-- W.O./pontos para o mandante — Porteño Almagro (1921-01-09)
-- W.O./pontos para o visitante — Almagro Del Plata (1921-01-09)
-- W.O./pontos para o visitante — Almagro Estudiantes (1921-01-09)
-- W.O./pontos para o visitante — Almagro Sportivo Palermo (1921-01-09)
-- W.O./pontos para o mandante — Sportivo Barracas Lanús (1921-01-09)
-- W.O./pontos para o mandante — Sportivo Barracas Almagro (1921-01-09)
-- W.O./pontos para o mandante — Colegiales Lanús (1921-01-09)
-- W.O./pontos para o mandante — Colegiales Almagro (1921-01-09)
-- W.O./pontos para o mandante — Sportivo Palermo Palermo (1921-01-09)
+- W.O./pontos para o mandante — Nueva Chicago Banfield (s/d)
+- W.O./pontos para o mandante — Nueva Chicago Sportivo Palermo (s/d)
+- W.O./pontos para o mandante — Porteño Banfield (s/d)
+- W.O./pontos para o mandante — Colegiales Estudiantes (s/d)
+- W.O./pontos para o mandante — Colegiales Sportivo Barracas (s/d)
+- W.O./pontos para o visitante — Sportivo Palermo Sportivo Barracas (s/d): The following matches were decided by point awarding after Lanús, Sportivo Almagro and
+- W.O./pontos para o mandante — Banfield Palermo (s/d)
+- W.O./pontos para o mandante — Banfield Almagro (s/d)
+- W.O./pontos para o mandante — Boca Juniors Lanús (s/d)
+- W.O./pontos para o mandante — Boca Juniors Palermo (s/d)
+- W.O./pontos para o mandante — Boca Juniors Almagro (s/d)
+- W.O./pontos para o mandante — Del Plata Lanús (s/d)
+- W.O./pontos para o mandante — Huracán Almagro (s/d)
+- W.O./pontos para o visitante — Lanús Banfield (s/d)
+- W.O./pontos para o visitante — Lanús Estudiantes (s/d)
+- W.O./pontos para o visitante — Lanús Huracán (s/d)
+- W.O./pontos para o visitante — Lanús Nueva Chicago (s/d)
+- W.O./pontos para o visitante — Lanús Porteño (s/d)
+- W.O./pontos para o visitante — Lanús Sportivo Palermo (s/d)
+- W.O./pontos para o mandante — Nueva Chicago Almagro (s/d)
+- W.O./pontos para o visitante — Palermo Del Plata (s/d)
+- W.O./pontos para o visitante — Palermo Estudiantes (s/d)
+- W.O./pontos para o visitante — Palermo Huracán (s/d)
+- W.O./pontos para o visitante — Palermo Nueva Chicago (s/d)
+- W.O./pontos para o visitante — Palermo Porteño (s/d)
+- W.O./pontos para o visitante — Palermo Colegiales (s/d)
+- W.O./pontos para o mandante — Porteño Almagro (s/d)
+- W.O./pontos para o visitante — Almagro Del Plata (s/d)
+- W.O./pontos para o visitante — Almagro Estudiantes (s/d)
+- W.O./pontos para o visitante — Almagro Sportivo Palermo (s/d)
+- W.O./pontos para o mandante — Sportivo Barracas Lanús (s/d)
+- W.O./pontos para o mandante — Sportivo Barracas Almagro (s/d)
+- W.O./pontos para o mandante — Colegiales Lanús (s/d)
+- W.O./pontos para o mandante — Colegiales Almagro (s/d)
+- W.O./pontos para o mandante — Sportivo Palermo Palermo (s/d)
 
 ### 1920 Amateurs
 
@@ -883,6 +883,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 ### 1926 Amateurs
 
 - a página arg26 põe cada linha num <PRE> próprio, sem quebra: o texto puro juntava os jogos e só 43 dos 325 eram lidos; com a quebra por <PRE> (ler_rsssf.PRE_POR_LINHA) entram todos (AR-006, AR-034)
+- 14 jogos em 31/10/1926: jogos atrasados de várias rodadas, cada um com a data na página ("[Oct 31, Sun]"); fica a data da fonte (AR-023).
 - tabela publicada x jogos — arghist-ama1920s:615: Racing Club tabela [25, 16, 2, 7, 51, 36] jogos [25, 16, 2, 7, 55, 38] — a outra tabela publicada (arg26) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arghist-ama1920s:615: Tigre tabela [25, 7, 8, 10, 32, 36] jogos [25, 7, 8, 10, 34, 40] — a outra tabela publicada (arg26) fecha com os jogos: o erro é desta tabela
 - W.O./pontos para o mandante — Lanús Liberal Argentino (1926-12-26): Liberal Argentino withdrew
@@ -940,6 +941,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 ### 1929
 
 - classificação com os números das tabelas dos grupos (com os pontos dados por W.O.: Tigre x Lanús, Defensores x Barracas Central, Quilmes x Sportivo Barracas) mais os desempates, o 3º lugar e a final (AR-020)
+- Muitos clubes com 2 jogos em 22/12/1929 e 29/12/1929: são os W.O. das desistências ("[Dec 22]" antes de cada um, na página); fica a data da fonte (AR-023).
 - tabela publicada x jogos — arg29:16: Lanús tabela [17, 8, 8, 1, 31, 17] jogos [16, 7, 8, 1, 31, 16] — a diferença vem de Tigre x Lanús (1929-12-29), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg29:16: San Fernando tabela [17, 6, 5, 6, 31, 20] jogos [16, 6, 5, 5, 31, 20] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg29:16: El Porvenir tabela [17, 7, 3, 7, 19, 26] jogos [16, 6, 3, 7, 19, 26] — a diferença vem de Estudiantes x El Porvenir (1929-09-15), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)

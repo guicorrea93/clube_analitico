@@ -59,9 +59,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1890s | 8 | 220 | 100% | 0% | 9% | 11% | 0% | 0% | 2% | 0.0 |
-| 1900s | 10 | 491 | 100% | 0% | 18% | 9% | 0% | 0% | 2% | 0.0 |
+| 1900s | 10 | 491 | 98% | 0% | 18% | 9% | 0% | 0% | 2% | 0.0 |
 | 1910s | 14 | 1670 | 100% | 0% | 41% | 9% | 0% | 0% | 1% | 0.0 |
-| 1920s | 17 | 5141 | 100% | 0% | 93% | 12% | 0% | 0% | 20% | 0.0 |
+| 1920s | 17 | 5141 | 99% | 0% | 93% | 12% | 0% | 0% | 20% | 0.0 |
 | 1930s | 16 | 4186 | 100% | 0% | 86% | 10% | 0% | 7% | 19% | 0.0 |
 | 1940s | 10 | 2539 | 100% | 0% | 100% | 7% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 2510 | 100% | 0% | 100% | 7% | 0% | 0% | 0% | 0.0 |
@@ -770,8 +770,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 8)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 10)
 
+- **arg20 · 725:** «» → «[dates?]»: os 36 W.O. dados ao fim do campeonato (Porteño, Sportivo Barracas...) não têm data na página; herdavam 09/01/1921
+- **arg1907 · 126:** «» → «[dates?]»: "Barracas Athletic forfeited the championship. So, the following scorers were computed": os 10 W.O. não têm data; herdavam 09/07/1907
 - **arg1895 · 19:** «~29:~ 8» → «29:  8»: tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)
 - **arg1895 · 21:** «~20:~11» → «20: 11»: tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)
 - **arg1895 · 23:** «~12:~15» → «12: 15»: tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)
@@ -804,7 +806,7 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **2016/17:** Tigre 0-1 Gimnasia La Plata (, espn:462684) jogo que só a ESPN tem
 - **1936 Copa de Oro:** River Plate 4-2 San Lorenzo (Final, rsssf:arg-oro36:9) jogo único; o 2-1 de Bernabé Ferreyra desviou em Chividini; o 3-2 é de Cavadini (outras fontes: Canteli)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 16)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 18)
 
 - **1945:** o historiadeboca dá 03/10/1945 para Gimnasia La Plata 1-1 Boca Juniors (RSSSF: 09/09); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
 - **1954:** o historiadeboca dá 18/10/1954 para Ferro Carril Oeste 0-0 Boca Juniors (RSSSF: 16/10); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
@@ -812,12 +814,14 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **1989/90:** o historiadeboca dá 25/03/1990 para Deportivo Mandiyú 2-2 Boca Juniors (RSSSF, ogol e footballdatabase: 18/03); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
 - **1908:** Nacional de Buenos Aires: eliminado depois de 2 jogos, anulados (nota da página); fica no fim da classificação, fora da tabela publicada (AR-020)
 - **1929:** classificação com os números das tabelas dos grupos (com os pontos dados por W.O.: Tigre x Lanús, Defensores x Barracas Central, Quilmes x Sportivo Barracas) mais os desempates, o 3º lugar e a final (AR-020)
+- **1929:** Muitos clubes com 2 jogos em 22/12/1929 e 29/12/1929: são os W.O. das desistências ("[Dec 22]" antes de cada um, na página); fica a data da fonte (AR-023).
 - **1965:** Estudiantes e Racing empatam com 36 pontos: a tabela da RSSSF põe o Estudiantes em 5º, a Wikipédia em espanhol, o Racing; vale o saldo de gols, a regra da época (D-19): Racing 5º (AR-020, 04/12/2026)
 - **1934 Liga:** fusões temporárias de 1934 à parte dos clubes (D-25 h): os jogos de "Atlanta/Argentinos Jrs" ficam com o Atlanta-Argentinos Juniors e os de "Talleres/Lanús" com a Unión Talleres-Lanús; a tabela da RSSSF põe a campanha inteira (39 jogos) na linha do Argentinos Juniors, que fica com só os 14 jogos de antes da fusão
 - **1893:** Quilmes Club (1893) e Quilmes Rovers (1895) são clubes à parte do Quilmes atual: a ligação não tem prova (D-25 g)
 - **2026 Apertura:** edição de 2026 que já terminou, entra agora (D-01); o Clausura 2026 e a tabela anual entram quando acabarem
 - **1975 Metropolitano:** a tabela da Wikipédia em espanhol tem 1 gol a mais para River (contra), Huracán (contra), Estudiantes (pró) e Banfield (pró): ela conta os gols de campo de Estudiantes 1-2 Huracán (abandonado aos 78', dado 0-2) e Banfield 1-2 River Plate (dado 0-2); a RSSSF e o pacote contam o placar dado (AR-019)
 - **1926 Amateurs:** a página arg26 põe cada linha num <PRE> próprio, sem quebra: o texto puro juntava os jogos e só 43 dos 325 eram lidos; com a quebra por <PRE> (ler_rsssf.PRE_POR_LINHA) entram todos (AR-006, AR-034)
+- **1926 Amateurs:** 14 jogos em 31/10/1926: jogos atrasados de várias rodadas, cada um com a data na página ("[Oct 31, Sun]"); fica a data da fonte (AR-023).
 - **1919 Asociación:** o campeonato começado em março foi anulado (clubes desfiliados ou expulsos) e recomeçado em setembro com 6 clubes; só os jogos do recomeçado entram (12 não foram jogados) (AR-008)
 - **1912 Asociación:** a classificação é a tabela publicada, sem os clubes que saíram para a FAF no meio do campeonato (os jogos deles ficam) (AR-010)
 - **1891:** a liga da época deu o título dividido entre Saint Andrew's e Caledonians (empatados); Saint Andrew's venceu o desempate pelas medalhas. A AFA cita só o Saint Andrew's, que fica como campeão no pacote

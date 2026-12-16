@@ -117,7 +117,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 | 2017 Transición | 16 | 120 (120) | 276 | 272 | 1 / 0 | Colo Colo | RSSSF (chile2017a) |
 | 2018 | 16 | 240 (240) | 621 | 621 | 1 / 0 | Universidad Católica | RSSSF (chile2018) |
 | 2019 | 16 | 195 (194) | 514 | 512 | 1 / 0 | Universidad Católica | RSSSF (chile2019) |
-| 2020 | 18 | 308 (307) | 791 | 687 | 1 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 18 | 308 (307) | 791 | 745 | 1 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 17 | 272 (272) | 683 | 679 | 1 / 0 | Universidad Católica | RSSSF (chile2021) |
 | 2022 | 16 | 240 (240) | 616 | 613 | 1 / 0 | Colo Colo | RSSSF (chile2022) |
 | 2023 | 16 | 241 (240) | 654 | 645 | 1 / 0 | Huachipato | RSSSF (chile2023) |
@@ -492,6 +492,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1968
 
+- Artilheiro Eladio Zárate 32 (Wikipédia em espanhol, campeonatochileno.cl e national-football-teams); a RSSSF chiletops dá Carlos Reinoso 21 (CH-018, D-17 d).
 - ogol: 308 jogos casados (edição 37082 do ogol, 327 jogos)
 - tabela publicada x jogos — chilehist:727: O'Higgins tabela [18, 4, 3, 11, 22, 30] jogos [18, 5, 3, 10, 22, 30] — a outra tabela publicada (chile68) fecha com os jogos: o erro é desta tabela
 - corrigido — Deportes La Serena x Everton de Viña del Mar (None): quadrangular do 5º lugar do Provincial ("Fifth Place Playoff:"), não a 1ª fase (CH-022)
@@ -682,7 +683,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 - tabela publicada x jogos — chilehist:1428: Deportes Concepción tabela [30, 11, 7, 12, 30, 32] jogos [30, 11, 7, 12, 29, 32] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — chilehist:1428: Everton de Viña del Mar tabela [30, 10, 8, 12, 32, 39] jogos [30, 10, 8, 12, 31, 39] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — chilehist:1428: Unión Española tabela [30, 9, 8, 13, 34, 41] jogos [30, 9, 8, 13, 34, 40] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- corrigido — Naval de Talcahuano x O'Higgins (1988-08-28): o ogol repete O'Higgins 0-2 Naval; o jogo que falta é Naval 1-1 O'Higgins (CH-014)
+- corrigido — Naval de Talcahuano x O'Higgins (None): o ogol repete O'Higgins 0-2 Naval (com a mesma data, 28/08/1988, e a rodada 8); o jogo que falta é Naval 1-1 O'Higgins, de data desconhecida (CH-014)
 
 ### 1989
 
@@ -750,6 +751,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1998
 
+- Artilheiro Pedro González 23 (RSSSF chiletops; o próprio jogador, em entrevista à Cooperativa de 2005, diz 23); a Wikipédia em espanhol e o national-football-teams dão 25 (CH-018, D-17 d).
 - ogol: 240 jogos casados (edição 37061 do ogol, 240 jogos)
 - data diferente no ogol — Provincial Osorno x Coquimbo Unido: RSSSF 1998-05-05, ogol 1998-05-09; fica a da RSSSF
 - data diferente no ogol — Santiago Wanderers x Deportes Iquique: RSSSF 1998-05-05, ogol 1998-05-09; fica a da RSSSF
@@ -953,8 +955,8 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 ### 2020
 
 - temporada esticada até fevereiro de 2021 pela pandemia (a RSSSF chama de 2020/21)
-- ogol: 280 jogos casados (edição 141527 do ogol, 307 jogos)
-- ESPN: 280 jogos casados
+- ogol: 307 jogos casados (edição 141527 do ogol, 307 jogos)
+- ESPN: 307 jogos casados
 - abandonado/suspenso, sem valer — Curicó Unido Universidad Católica (2020-10-15): abandoned at 2-0 in 50' due to power cut
 
 ### 2021

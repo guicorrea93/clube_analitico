@@ -39,6 +39,19 @@ NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0,
               "Desempate da tabela anual": 1, "Fase final": 2, "Semifinal": 5, "Final": 6, "Desempate do título": 6}
 WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
+TOPS_FONTE: dict[str, str] = {}   # temporada -> fonte, quando não é a chiletops (CH-018)
+# CH-018 (D-17 d): sem a lista da RSSSF, a ficha da Wikipédia em espanhol da temporada (data/coleta/chi-1/wikipedia/);
+# 1968: a chiletops dá Carlos Reinoso 21, mas a es, o campeonatochileno.cl (Zárate 32, um a mais que Osvaldo Castro) e o
+# national-football-teams (32 em 35 jogos) dão Eladio Zárate: a 3ª fonte decide
+_ES = "Wikipédia em espanhol (ficha da temporada)"
+TOPS_CORRIGE: dict[str, tuple[list[tuple[str, str, int]], str]] = {
+    "1968": ([("Eladio Zárate", "Unión Española", 32)],
+             "Wikipédia em espanhol, campeonatochileno.cl e national-football-teams (a RSSSF dá Carlos Reinoso 21)"),
+    "2013/14 Clausura": ([("Esteban Paredes", "Colo-Colo", 16)], _ES),
+    "2014/15 Apertura": ([("Esteban Paredes", "Colo-Colo", 12)], _ES),
+    "2014/15 Clausura": ([("Esteban Paredes", "Colo-Colo", 11), ("Jean Paul Pineda", "Unión La Calera", 11)], _ES),
+    "2020": ([("Fernando Zampedri", "Universidad Católica", 20)], _ES),
+}
 
 
 def nome_fase(f: str, fases: set[str]) -> str:
@@ -55,11 +68,17 @@ def especial(esp: str) -> str:
     return {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "anulado": "n/p", "n/p": "n/p"}.get(esp, "")
 
 
+ACERTA_ANO: set[str] = set()   # (era {"2020"}, CH-011)
+
+
 def acerta_ano(e: Edicao, jogos: list[dict]) -> None:
     """CH-011: em 2020 a 1ª data (Jan 24) é <= junho numa edição com ano_fim 2021, e o leitor comum leva a temporada inteira
     um ano para a frente. Janela da temporada a partir do 1º jogo da página (mesma regra do AR-022 do arg-1 e do UY-015 do uru-1)."""
     from datetime import date, timedelta
-    if e.temporada != "2020":
+    # 15/12/2026: desligada. O ano mais perto do jogo anterior errava em fevereiro de 2020 (rodadas 3-7 iam para 2021 depois
+    # de um jogo adiado para setembro); as datas de jan-mar/2020 agora levam o ano escrito (explicacoes._D2020), e com elas o
+    # leitor comum acerta a temporada inteira
+    if e.temporada not in ACERTA_ANO:
         return
     da_pagina = [j for j in jogos if j["j"] and j["j"].data and not j["j"].texto.startswith(("espn", "wiki", "ogol"))]
     da_pagina.sort(key=lambda j: int(j["j"].texto.split(":")[1]))
@@ -320,7 +339,9 @@ def rebaixados_hist() -> dict[str, list[str]]:
 # rebaixados por temporada (CH-010): a lista da chilehist em 1955-1996; 2020: a U. de Concepción perdeu o desempate
 # RC5-024 (11/12/2026): em 2020 caíram três, Deportes Iquique e Coquimbo Unido ("Relegated" na tabela da chile2020, linhas
 # 34-36) e a U. de Concepción no desempate (linha 642); a lista de 2020 tem de ter os três (com ela, a nota da tabela não vale)
-REBAIXADOS: dict[str, set[str]] = {"2020": {"Universidad de Concepción", "Deportes Iquique", "Coquimbo Unido"}}
+# RC4-021: em 1997 a queda é pela tabela do ano (Apertura + Clausura, "Overall Table" da chile97, linhas 35-36); vai no Clausura
+REBAIXADOS: dict[str, set[str]] = {"2020": {"Universidad de Concepción", "Deportes Iquique", "Coquimbo Unido"},
+                                   "1997 Clausura": {"Unión Española", "Deportes Antofagasta"}}
 
 
 def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
@@ -522,7 +543,8 @@ def gravar(eds: list[dict]) -> None:
         tops = TOPS.get(e.temporada)
         if tops:
             for jog, ctxt, ng in tops:
-                L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng, "RSSSF (chiletops.html)"])
+                L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng,
+                                         TOPS_FONTE.get(e.temporada, "RSSSF (chiletops.html)")])
         elif gols_ed and autor_ed >= 0.95 * gols_ed:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:
@@ -706,6 +728,8 @@ if __name__ == "__main__":
         if len(REBAIXADOS[_ano]) != len(_ns):
             print(f"rebaixado da chilehist não reconhecido em {_ano}: {_ns}")
     TOPS.update(artilheiros_rsssf())
+    for _t, (_l, _f) in TOPS_CORRIGE.items():
+        TOPS[_t], TOPS_FONTE[_t] = _l, _f
     eds = []
     for e in EDICOES:
         d = montar(e, cps)

@@ -32,6 +32,11 @@ EXTRAS: dict[str, list[dict]] = {
 
 # erros de digitação da página da RSSSF: (página, linha) -> (trecho, troca, motivo)
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    # AR-023: lista de W.O. "computados" depois de uma desistência, sem data na página: herdava a data de cima ("[dates?]" zera)
+    ("arg20", 725): ("", "[dates?]", "os 36 W.O. dados ao fim do campeonato (Porteño, Sportivo Barracas...) não têm data na "
+                                     "página; herdavam 09/01/1921"),
+    ("arg1907", 126): ("", "[dates?]", "\"Barracas Athletic forfeited the championship. So, the following scorers were "
+                                       "computed\": os 10 W.O. não têm data; herdavam 09/07/1907"),
     ("arg1895", 19): ("~29:~ 8", " 29:  8", "tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)"),
     ("arg1895", 21): ("~20:~11", " 20: 11", "tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)"),
     ("arg1895", 23): ("~12:~15", " 12: 15", "tabela final de 1895 com gols provisórios marcados com '~' (faltam 7 resultados): sem o '~' a linha é lida (AR-012)"),
@@ -107,3 +112,10 @@ EXPLICACOES: dict[str, list[str]] = {
     "1936 Copa de Oro": ["jogo único entre os campeões da Copa de Honor (San Lorenzo) e da Copa Campeonato (River Plate), "
                          "lido à mão da página arg-oro36 da RSSSF (texto corrido)"],
 }
+
+
+# AR-023 (15/12/2026): datas repetidas que são as da página e ficam
+EXPLICACOES["1929"].append("Muitos clubes com 2 jogos em 22/12/1929 e 29/12/1929: são os W.O. das desistências (\"[Dec 22]\" "
+                           "antes de cada um, na página); fica a data da fonte (AR-023).")
+EXPLICACOES["1926 Amateurs"].append("14 jogos em 31/10/1926: jogos atrasados de várias rodadas, cada um com a data na página "
+                                    "(\"[Oct 31, Sun]\"); fica a data da fonte (AR-023).")

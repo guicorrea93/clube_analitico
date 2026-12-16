@@ -27,6 +27,9 @@ _ZULIA = ("o Atlético Zulia (Maracaibo) é o Unicol (Lagunillas) renomeado, com
           "1996/97, a Wikipédia em espanhol e a ForoVinotinto (decisão C1 do Guilherme, 24/11/2026); a nota da lista de campeões "
           "da RSSSF (\"ULA relocated and renamed Atlético Zulia\") não se sustenta: a ULA jogou o Torneo de Promoción de 1997")
 EXPLICACOES: dict[str, list[str]] = {
+    "1986": ["fase final: a Wikipédia em espanhol dá Marítimo 3-1 Estudiantes de Mérida na rodada de 13/04; a RSSSF dá Marítimo "
+             "0-0 Estudiantes (30/04) e Estudiantes 2-1 Marítimo (31/05), sem jogo em 13/04. Fica a RSSSF: uma das duas tabelas da "
+             "página (venez86) fecha com os jogos dela (VEN1-009)"],
     "1973": ["os 8 W.O. do Aragua FC (abandonou o campeonato) estão todos em 02/11/1973: é a data que a página escreve em "
              "cada um (\"02.11 ... (Forfeit)\"), provavelmente a da decisão; fica a da fonte (VEN1-010)"],
     "1966": ["a lista de campeões da RSSSF dá o vice Deportivo Galicia; a tabela da própria página, a Wikipédia em espanhol e a em "

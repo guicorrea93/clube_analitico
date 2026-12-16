@@ -18641,10 +18641,145 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0018,Audax Italiano,Cristobal Marín,71,,amarelo,ESPN
 2020-0018,Audax Italiano,Pablo Lavandeira,87,,amarelo,ESPN
 2020-0018,Coquimbo Unido,Federico Pereyra,89,,amarelo,ESPN
+2020-0019,Cobresal,Cristopher Mesías,36,,amarelo,ESPN
+2020-0019,Cobresal,Sebastián Silva,41,,amarelo,ESPN
+2020-0019,Cobresal,Pablo Cárdenas,76,,amarelo,ESPN
+2020-0019,Deportes La Serena,Stefan Pino,89,,amarelo,ESPN
+2020-0019,Cobresal,Marcelo Filla,90,1,amarelo,ESPN
+2020-0020,Universidad de Concepción,Leonardo Povea,22,,amarelo,ESPN
+2020-0020,Huachipato,Diego Oyarzún,43,,amarelo,ESPN
+2020-0020,Universidad de Concepción,Nicolás Correa,78,,vermelho,ESPN
+2020-0020,Universidad de Concepción,Juan Abarzúa,84,,amarelo,ESPN
+2020-0020,Huachipato,Joffre Escobar,90,,amarelo,ESPN
+2020-0021,Unión La Calera,Juan Leiva,9,,amarelo,ESPN
+2020-0021,Universidad de Chile,Joaquin Larrivey,52,,amarelo,ESPN
+2020-0021,Universidad de Chile,Joaquin Larrivey,54,,vermelho,ESPN
+2020-0021,Unión La Calera,Sebastián Sáez,71,,amarelo,ESPN
+2020-0021,Unión La Calera,Nicolás Stefanelli,78,,amarelo,ESPN
+2020-0021,Universidad de Chile,Fernando de Paul,81,,amarelo,ESPN
+2020-0021,Unión La Calera,Thomas Rodriguez,82,,vermelho,ESPN
+2020-0021,Unión La Calera,Santiago Garcia,90,3,amarelo,ESPN
+2020-0022,Deportes Iquique,Lucas Aveldaño,69,,amarelo,ESPN
+2020-0022,Deportes Iquique,Felipe Saavedra,75,,amarelo,ESPN
+2020-0022,Curicó Unido,Franco Bechtholdt,80,,amarelo,ESPN
+2020-0023,Deportes Antofagasta,Cristián Rojas,19,,amarelo,ESPN
+2020-0023,Universidad Católica,José Fuenzalida,90,10,amarelo,ESPN
+2020-0024,Audax Italiano,Nicolás Orellana,33,,amarelo,ESPN
+2020-0024,Audax Italiano,Carlos Alfredo Labrin Candia,45,,amarelo,ESPN
+2020-0024,Colo Colo,Marco Bolados,71,,amarelo,ESPN
+2020-0024,Colo Colo,Cesar Fuentes,80,,amarelo,ESPN
+2020-0024,Colo Colo,Branco Provoste,90,3,amarelo,ESPN
+2020-0025,Palestino,Jorge Araya,17,,amarelo,ESPN
+2020-0025,Palestino,Guillermo Soto,28,,amarelo,ESPN
+2020-0025,Unión Española,Víctor Méndez,30,,amarelo,ESPN
+2020-0025,Unión Española,Víctor Méndez,44,,vermelho,ESPN
+2020-0025,Palestino,Sebastián Silva,49,,amarelo,ESPN
+2020-0025,Palestino,Bryan Carrasco,64,,amarelo,ESPN
+2020-0025,Palestino,Sergio Felipe,72,,amarelo,ESPN
+2020-0026,O'Higgins,Matías Sepúlveda,44,,amarelo,ESPN
+2020-0026,Santiago Wanderers,Francisco Alarcón Cruz,45,2,amarelo,ESPN
+2020-0026,O'Higgins,José Muñoz,51,,amarelo,ESPN
+2020-0026,Santiago Wanderers,Bernardo Cerezo,61,,amarelo,ESPN
+2020-0026,Santiago Wanderers,Juan Pablo Miño,85,,amarelo,ESPN
+2020-0026,O'Higgins,Albert Acevedo,86,,amarelo,ESPN
+2020-0026,Santiago Wanderers,Enzo Gutierrez,90,9,vermelho,ESPN
+2020-0027,Coquimbo Unido,Gaspar Íñiguez,5,,amarelo,ESPN
+2020-0027,Everton de Viña del Mar,Sebastián Pereira,23,,amarelo,ESPN
+2020-0027,Coquimbo Unido,Joaquín Abdala,46,,amarelo,ESPN
+2020-0027,Everton de Viña del Mar,Fernando Saavedra,79,,amarelo,ESPN
+2020-0027,Coquimbo Unido,Gaspar Íñiguez,82,,vermelho,ESPN
+2020-0027,Everton de Viña del Mar,Fernando Saavedra,90,4,vermelho,ESPN
+2020-0028,Deportes La Serena,Franco Olego,29,,amarelo,ESPN
+2020-0028,Unión La Calera,Esteban Valencia,90,3,amarelo,ESPN
+2020-0029,Universidad de Chile,Camilo Moya,21,,vermelho,ESPN
+2020-0029,Universidad de Chile,Luís García,45,,amarelo,ESPN
+2020-0029,Universidad de Chile,Bernardo Cerezo,45,1,amarelo,ESPN
+2020-0029,Universidad de Chile,Nicolás Guerra,51,,amarelo,ESPN
+2020-0029,Universidad de Chile,Cristóbal Campos,57,,amarelo,ESPN
+2020-0029,Universidad de Chile,Luis Mago,78,,vermelho,ESPN
+2020-0029,Universidad de Chile,Mauricio Viana,90,7,amarelo,ESPN
+2020-0030,Palestino,Sergio Felipe,45,,amarelo,ESPN
+2020-0030,Palestino,Nicolás Diaz,50,,amarelo,ESPN
+2020-0030,Palestino,Lucas Acevedo,87,,amarelo,ESPN
+2020-0030,Palestino,Luis Jimenez,90,,amarelo,ESPN
+2020-0031,Deportes Antofagasta,Marco Collao Ramos,22,,amarelo,ESPN
+2020-0031,Deportes Iquique,Sebastián Zuñiga,23,,amarelo,ESPN
+2020-0031,Deportes Antofagasta,Byron Nieto,30,,amarelo,ESPN
+2020-0031,Deportes Iquique,Felipe Saavedra,68,,amarelo,ESPN
+2020-0031,Deportes Antofagasta,Branco Ampuero,75,,amarelo,ESPN
+2020-0031,Deportes Iquique,Gustavo Lorenzetti,82,,amarelo,ESPN
+2020-0032,Cobresal,Franco Ragusa,23,,amarelo,ESPN
+2020-0032,Cobresal,Marcelo Filla,76,,amarelo,ESPN
+2020-0032,Cobresal,Marcelo Filla,90,4,vermelho,ESPN
+2020-0033,Universidad Católica,Luciano Aued,9,,amarelo,ESPN
+2020-0033,Colo Colo,Marco Bolados,38,,amarelo,ESPN
+2020-0033,Colo Colo,Cesar Fuentes,49,,amarelo,ESPN
+2020-0033,Universidad Católica,Ignacio Saavedra,54,,amarelo,ESPN
+2020-0034,Universidad de Concepción,Leonardo Povea,24,,amarelo,ESPN
+2020-0034,Curicó Unido,Pablo Parra,45,,amarelo,ESPN
+2020-0034,Universidad de Concepción,Alejandro Camargo,53,,amarelo,ESPN
+2020-0034,Universidad de Concepción,Guillermo Reyes,55,,amarelo,ESPN
+2020-0034,Curicó Unido,Paulo Garcés,63,,amarelo,ESPN
+2020-0034,Universidad de Concepción,Martín Lara,72,,amarelo,ESPN
+2020-0034,Universidad de Concepción,Cecilio Waterman,74,,amarelo,ESPN
+2020-0035,Unión Española,Mario Sandoval,44,,amarelo,ESPN
+2020-0035,Audax Italiano,Carlos Alfredo Labrin Candia,46,,amarelo,ESPN
+2020-0035,Unión Española,Nicolas Mancilla,55,,amarelo,ESPN
+2020-0035,Audax Italiano,Bryan Figueroa,70,,amarelo,ESPN
 2020-0036,Huachipato,Juan Sánchez Sotelo,7,,amarelo,ESPN
 2020-0036,Huachipato,Cristian Cuevas,32,,amarelo,ESPN
 2020-0036,Huachipato,Israel Poblete,47,,amarelo,ESPN
 2020-0036,Coquimbo Unido,Federico Pereyra,68,,amarelo,ESPN
+2020-0037,Deportes Antofagasta,Tobías Figueroa,29,,amarelo,ESPN
+2020-0037,Deportes Antofagasta,Marco Collao Ramos,78,,amarelo,ESPN
+2020-0037,Universidad de Concepción,Cecilio Waterman,89,,amarelo,ESPN
+2020-0038,Deportes Iquique,Gustavo Lorenzetti,11,,amarelo,ESPN
+2020-0038,Deportes Iquique,Felipe Saavedra,21,,amarelo,ESPN
+2020-0038,Deportes Iquique,Felipe Saavedra,23,,vermelho,ESPN
+2020-0038,Deportes Iquique,Ricardo Blanco,29,,amarelo,ESPN
+2020-0038,Universidad Católica,Alfonso Parot,58,,amarelo,ESPN
+2020-0038,Universidad Católica,Marcelino Núñez,83,,amarelo,ESPN
+2020-0039,Huachipato,Cristian Cuevas,12,,amarelo,ESPN
+2020-0039,Cobresal,Marcelo Cañete,27,,amarelo,ESPN
+2020-0039,Huachipato,Israel Poblete,35,,vermelho,ESPN
+2020-0039,Huachipato,Joffre Escobar,45,1,amarelo,ESPN
+2020-0039,Cobresal,Mario Pardo,59,,amarelo,ESPN
+2020-0039,Cobresal,Cristopher Mesías,65,,amarelo,ESPN
+2020-0039,Cobresal,Sebastián Silva,68,,amarelo,ESPN
+2020-0039,Huachipato,Juan Cordova,69,,amarelo,ESPN
+2020-0039,Cobresal,Rodolfo González,84,,amarelo,ESPN
+2020-0039,Cobresal,Franco Ragusa,90,2,amarelo,ESPN
+2020-0040,Unión La Calera,Santiago Garcia,80,,amarelo,ESPN
+2020-0040,Unión La Calera,Gonzalo Castellani,86,,amarelo,ESPN
+2020-0040,Everton de Viña del Mar,Rodrigo Echeverría,86,,amarelo,ESPN
+2020-0041,Deportes La Serena,David Vallejos,32,,amarelo,ESPN
+2020-0041,Deportes La Serena,Felipe Barrientos,50,,amarelo,ESPN
+2020-0041,Santiago Wanderers,Gustavo Lanaro,90,1,amarelo,ESPN
+2020-0042,Coquimbo Unido,Víctor González,30,,amarelo,ESPN
+2020-0042,Coquimbo Unido,Joaquín Abdala,46,,amarelo,ESPN
+2020-0042,Coquimbo Unido,Rúben Farfán,90,4,amarelo,ESPN
+2020-0043,Palestino,Jorge Araya,59,,amarelo,ESPN
+2020-0043,Audax Italiano,Carlos Alfredo Labrin Candia,84,,amarelo,ESPN
+2020-0043,Audax Italiano,Rodrigo Holgado,90,1,amarelo,ESPN
+2020-0044,Colo Colo,Ronald De La Fuente,40,,amarelo,ESPN
+2020-0044,Colo Colo,Carlos Carmona,45,2,amarelo,ESPN
+2020-0044,Colo Colo,Carlos Carmona,54,,vermelho,ESPN
+2020-0044,Curicó Unido,Carlos Espinosa,67,,amarelo,ESPN
+2020-0044,Colo Colo,Juan Insaurralde,72,,amarelo,ESPN
+2020-0044,Curicó Unido,Bayron Oyarzo,80,,amarelo,ESPN
+2020-0044,Curicó Unido,Pablo Corral,90,3,amarelo,ESPN
+2020-0045,O'Higgins,Diego González,19,,amarelo,ESPN
+2020-0045,Unión Española,Nicolas Mancilla,22,,amarelo,ESPN
+2020-0045,O'Higgins,Tomás Alarcón,34,,amarelo,ESPN
+2020-0045,Unión Española,Mario Sandoval,37,,amarelo,ESPN
+2020-0045,O'Higgins,Gerardo Navarrete,51,,amarelo,ESPN
+2020-0045,O'Higgins,Albert Acevedo,89,,amarelo,ESPN
+2020-0045,O'Higgins,Roberto Gutiérrez,90,4,amarelo,ESPN
+2020-0046,Unión La Calera,Gonzalo Castellani,19,,amarelo,ESPN
+2020-0046,Universidad Católica,Alfonso Parot,36,,amarelo,ESPN
+2020-0046,Unión La Calera,Esteban Valencia,42,,amarelo,ESPN
+2020-0046,Universidad Católica,José Fuenzalida,45,3,amarelo,ESPN
+2020-0046,Unión La Calera,Nicolás Stefanelli,89,,amarelo,ESPN
 2020-0047,Cobresal,Marcelo Cañete,40,,amarelo,ESPN
 2020-0047,Cobresal,John Santander,63,,amarelo,ESPN
 2020-0047,Deportes Iquique,Hans Salinas,69,,amarelo,ESPN

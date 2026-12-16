@@ -44,6 +44,9 @@ CLUBES_2: dict[str, tuple[str, str]] = {
     "El Cóndor": ("Bogotá", "Bogotá D.C."), "Chía FC": ("Chía", "Cundinamarca"),
     "Deportivo Armenia": ("Armenia", "Quindío"), "Deportes Dinastía": ("Riosucio", "Caldas"),
     "Atlético Buenaventura": ("Buenaventura", VALLE), "Expreso Palmira": ("Palmira", VALLE),
+    # 2026 (COL2-003): o Independiente Yumbo (a ficha do Atlético Huila, que saiu de Neiva) mudou para Palmira em julho com o
+    # nome Independiente Valle del Cauca: um clube só, com o nome atual; o Inter de Palmira é outro
+    "Independiente Valle del Cauca": ("Palmira", VALLE), "Inter de Palmira": ("Palmira", VALLE),
     "Escuela Carlos Sarmiento Lora": ("Tuluá", VALLE), "Univalle FC": ("Cali", VALLE),
     "River Plate de Buga": ("Buga", VALLE), "Cartago FC": ("Cartago", VALLE),
     "Atlético Guadalajara de Buga": ("Buga", VALLE),
@@ -57,6 +60,8 @@ CLUBES_2: dict[str, tuple[str, str]] = {
     "Deportivo El Cerrito": ("El Cerrito", VALLE),
 }
 _REGRAS_CRUAS: list[tuple[str, str, int, int]] = [
+    (r"independiente (yumbo|valle del cauca|valle)", "Independiente Valle del Cauca", 2026, _T),
+    (r"inter( de)? palmira", "Inter de Palmira", 2026, _T),
     # nomes que a Wikipédia deixa com o link inteiro ("Deportivo Unicosta|Deportivo Antioquia"): vale o texto mostrado
     (r"(a|alianza)\.? ?llanos|llanos", "Alianza Llanos", 0, _T), (r"alianza", "Alianza Llanos", 1991, 1991),
     (r"(a|al|alianza)\.? ?petro(lera|elra)?( \(?barrancabermeja\)?)?|alianza p|petrolera|alianza", "Alianza FC", 0, _T),

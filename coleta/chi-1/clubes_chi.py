@@ -39,7 +39,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Deportes Limache": ("Limache", "Valparaíso"),
     "Cobreloa": ("Calama", "Antofagasta"), "Deportes Antofagasta": ("Antofagasta", "Antofagasta"),
     "Cobresal": ("El Salvador", "Atacama"), "Regional Atacama": ("Copiapó", "Atacama"), "Deportes Copiapó": ("Copiapó", "Atacama"),
-    "Deportes Iquique": ("Iquique", "Tarapacá"), "Green Cross de Santiago": ("Santiago", "Metropolitana"),
+    "Deportes Iquique": ("Iquique", "Tarapacá"), "Green Cross de Santiago": ("Santiago", RM),   # PN4-016
     "San Marcos de Arica": ("Arica", "Arica y Parinacota"),
     "Coquimbo Unido": ("Coquimbo", "Coquimbo"), "Deportes La Serena": ("La Serena", "Coquimbo"), "Deportes Ovalle": ("Ovalle", "Coquimbo"),
     "O'Higgins": ("Rancagua", "O'Higgins"), "Unión Santa Cruz": ("Santa Cruz", "O'Higgins"),
