@@ -20,8 +20,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2577 | 265 | 0 | 60 | 18 / 3 | sim | 48550716 | 0 | [tri-1](tri-1.md) |
 | Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4857 | 1472 | 0 | 102 | 28 / 3 | sim | 48550716 | 7 | [sur-1](sur-1.md) |
 | Campeonato Nicaraguense | 94 (1933–2026 Clausura) | 46 | 4678 | 3389 | 0 | 48 | 37 / 0 | sim | da9789de | 0 | [nca-1](nca-1.md) |
-| Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1623 | 397 | 0 | 45 | 16 / 1 | sim | da9789de | 0 | [dom-1](dom-1.md) |
-| Campeonato Guianense | 22 (1977/78–2025) | 4 | 1036 | 469 | 0 | 45 | 11 / 0 | não | — | 0 | [guy-1](guy-1.md) |
+| Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1623 | 397 | 0 | 45 | 16 / 1 | sim | da9789de | 18 | [dom-1](dom-1.md) |
+| Campeonato Guianense | 22 (1977/78–2025) | 4 | 1036 | 469 | 0 | 45 | 11 / 0 | sim | 055f5f73 | 0 | [guy-1](guy-1.md) |
+| Campeonato São-Cristovense | 50 (1951/52–2025/26) | 23 | 2295 | 906 | 0 | 34 | 17 / 0 | não | — | 0 | [skn-1](skn-1.md) |
 
 ## Pendências de todas as competições
 
@@ -101,9 +102,14 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **guy-1:** Dois Beacons: YSM Beacons (Bartica) e Beacon FC (Georgetown), separados pelo que as páginas dizem de cada ano.
 - **guy-1:** A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-guy-1/).
 - **guy-1:** A 2026/27 (guyana2027.html) entra depois da final.
+- **skn-1:** 24 edições só com o campeão (1951/52 a 1998, menos 1976, 1996 e 1997; os anos "unknown" sem edição) e 10 com parte dos jogos (1996, 1997, 1999, 2000/01, 2001/02, 2002/03, 2004/05, 2005/06, 2007/08, 2011/12: a classificação é a tabela publicada). Fonte que resolveria: SKNFA, The Democrat / SKN Observer da época.
+- **skn-1:** 2 pontos por vitória até 2000/01.
+- **skn-1:** Identidades pelas tabelas: Superstars = Village Superstars; Cayon FC = Cayon Rockets; Strikers / Trinity Strikers = St. Thomas Trinity Strikers. Separados sem fonte: Old Road United e United Old Road Jets; Saddlers FC, SPD United e Saddlers United.
+- **skn-1:** A ESPN e o ogol não cobrem a liga (sem escudos pelo ogol).
+- **skn-1:** A 2026/27 (stkitts2027.html) entra depois da final.
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é São Cristóvão e Névis (`skn-1`); depois Porto Rico... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Porto Rico (`pur-1`); depois as seguintes da seção 3.1... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).

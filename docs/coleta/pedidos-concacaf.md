@@ -1109,3 +1109,43 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    de cima: 2 clubes com dois jogos no mesmo dia); o resto é esperado (edições só com o campeão ou com parte dos jogos;
    2009/10 com o 3º lugar no dia da final).
 8. **Próxima competição:** São Cristóvão e Névis (`skn-1`), com o escopo antes.
+
+## Recado de fim de coleta — skn-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato São-Cristovense (`skn-1`), 50 edições, uma por título da lista de São Cristóvão da RSSSF
+   (`stkittschamp.html`), de 1951/52 a 2025/26. 2.295 jogos, 34 clubes, 7.208 gols (906 com autor), sem cartões. Fonte:
+   RSSSF (a ESPN e o ogol não cobrem a liga). Campeão batendo com a lista em todas as edições (Newtown United 16, Village
+   Superstars 9, St. Paul's United 8, como a contagem da RSSSF); tabelas conferidas com os jogos, nenhuma divergente (2006/07
+   com a tabela da fase final consertada).
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato São-Cristovense (skn-1), 50 edições`).
+3. **Teste de carga:** `skn-1: 50 edições, 2295 jogos, 34 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/skn-1/pacote/`;
+   - **país novo: São Cristóvão e Névis (`SKN`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos: o ogol não tem a liga (nenhum clube com nome do ogol);
+   - 24 edições sem jogos (só o campeão) e 10 com parte dos jogos (a classificação é a tabela publicada); 2 pontos por vitória
+     até 2000/01;
+   - vitórias sem placar ("bt"): `resultado_especial` = `wo` sem gols, como no `sur-1`.
+   - **achado para o banco e para a revisão:** o leitor de tabelas copiado do `hon-1` toma o subtítulo da tabela ("Final
+     Table:", "Table:", "Aggregate Table:") como nome de grupo, e quando a fase tem duas tabelas os jogos herdam esse "grupo"
+     (`partidas.csv`, coluna `grupo`). Consertado na `skn-1`; nos pacotes já no GitHub são cerca de 6.000 jogos: crc-1 492,
+     hon-1 465, gua-1 90, slv-1 444, pan-1 245, jam-1 1.530, cuw-1 845, tri-1 711, nca-1 450, dom-1 441, guy-1 390. O conserto
+     nesses pacotes espera o ok do Guilherme.
+5. **Decisões** (16/12, opção A do escopo, escolhida pelo Guilherme): os 50 títulos; a liga regional de Névis fica de fora;
+   2008/09 só a Super League 2009 (a Premier League foi anulada); sem os playoffs de acesso (2023: no meio da página);
+   2019/20 com o Super Six e a final em novembro e dezembro de 2020 (a página dá as datas sem o ano). Identidades pelas
+   tabelas: Superstars = Village Superstars (nota da lista), Cayon FC = Cayon Rockets (nunca os dois no mesmo ano),
+   Strikers / Trinity Strikers / St. Thomas Trinity United = St. Thomas Trinity Strikers, Conaree United = Conaree; separados
+   sem fonte Old Road United e United Old Road Jets, Saddlers FC / SPD United / Saddlers United. Homônimos com o país: Rovers
+   FC, Manchester United, Blackpool, Santos, Benfica e Chelsea (São Cristóvão e Névis).
+6. **O que não deu para coletar:** os jogos de 1951/52 a 1998 (só o campeão; 1976 a tabela); a fase de liga completa de
+   1999 a 2007/08 e de 2011/12; artilheiros; hora, estádio e cartões. Fonte que resolveria: SKNFA, The Democrat / SKN
+   Observer da época.
+7. **Onde a revisão deve olhar primeiro:** Cayon FC = Cayon Rockets e os Strikers, 2008/09 (a Super League no lugar da
+   Premier anulada), 2005/06 (a 15ª rodada repete a 14ª), 2019/20 (datas de 2020). Varreduras do revisor (`varredura.py` e
+   `datas_repetidas.py`, numa cópia do banco): 43 achados; três viraram consertos (datas de 2001/02, 2005/06 e 2019/20);
+   ficam um da página (2006/07: o Cayon em dois jogos em 28/03/2007, um abandonado) e os esperados (24 edições só com o
+   campeão; 1996, 1997, 1999 e 2001/02 com parte dos jogos).
+8. **Próxima competição:** Porto Rico (`pur-1`), com o escopo antes.

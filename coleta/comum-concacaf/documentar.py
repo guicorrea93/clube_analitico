@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["mex-1", "usa-1", "crc-1", "hon-1", "gua-1", "slv-1", "pan-1", "can-1", "jam-1", "cuw-1", "hai-1", "tri-1", "sur-1", "nca-1", "dom-1", "guy-1"]   # slugs prontos, na ordem da coleta (mex-1, usa-1, ...)
-PAIS: dict[str, str] = {"mex-1": "mex", "usa-1": "usa", "crc-1": "crc", "hon-1": "hon", "gua-1": "gua", "slv-1": "slv", "pan-1": "pan", "can-1": "can", "jam-1": "jam", "cuw-1": "cuw", "hai-1": "hai", "tri-1": "tri", "sur-1": "sur", "nca-1": "nca", "dom-1": "dom", "guy-1": "guy"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["mex-1", "usa-1", "crc-1", "hon-1", "gua-1", "slv-1", "pan-1", "can-1", "jam-1", "cuw-1", "hai-1", "tri-1", "sur-1", "nca-1", "dom-1", "guy-1", "skn-1"]   # slugs prontos, na ordem da coleta (mex-1, usa-1, ...)
+PAIS: dict[str, str] = {"mex-1": "mex", "usa-1": "usa", "crc-1": "crc", "hon-1": "hon", "gua-1": "gua", "slv-1": "slv", "pan-1": "pan", "can-1": "can", "jam-1": "jam", "cuw-1": "cuw", "hai-1": "hai", "tri-1": "tri", "sur-1": "sur", "nca-1": "nca", "dom-1": "dom", "guy-1": "guy", "skn-1": "skn"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -184,6 +184,17 @@ PENDENCIAS: dict[str, list[str]] = {
         "Dois Beacons: YSM Beacons (Bartica) e Beacon FC (Georgetown), separados pelo que as páginas dizem de cada ano.",
         "A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-guy-1/).",
         "A 2026/27 (guyana2027.html) entra depois da final.",
+    ],
+    "skn-1": [
+        "24 edições só com o campeão (1951/52 a 1998, menos 1976, 1996 e 1997; os anos \"unknown\" sem edição) e 10 com "
+        "parte dos jogos (1996, 1997, 1999, 2000/01, 2001/02, 2002/03, 2004/05, 2005/06, 2007/08, 2011/12: a classificação é a "
+        "tabela publicada). Fonte que resolveria: SKNFA, The Democrat / SKN Observer da época.",
+        "2 pontos por vitória até 2000/01.",
+        "Identidades pelas tabelas: Superstars = Village Superstars; Cayon FC = Cayon Rockets; Strikers / Trinity Strikers = "
+        "St. Thomas Trinity Strikers. Separados sem fonte: Old Road United e United Old Road Jets; Saddlers FC, SPD United e "
+        "Saddlers United.",
+        "A ESPN e o ogol não cobrem a liga (sem escudos pelo ogol).",
+        "A 2026/27 (stkitts2027.html) entra depois da final.",
     ],
 }
 
@@ -517,8 +528,8 @@ def main() -> None:
             idx.append(f"- **{slug}:** {p}")
     idx += ["", "## Próximas competições", "",
             "- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da "
-            "CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é São Cristóvão "
-            "e Névis (`skn-1`); depois Porto Rico... Antes de cada uma, o escopo ao Guilherme.",
+            "CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Porto Rico "
+            "(`pur-1`); depois as seguintes da seção 3.1... Antes de cada uma, o escopo ao Guilherme.",
             "- Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.",
             "- A MLS 2026 entra na `usa-1` depois da final (18/12/2026).", ""]
     (SAIDA / "README.md").write_text("\n".join(idx), encoding="utf-8")

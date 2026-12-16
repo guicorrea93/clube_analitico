@@ -58,7 +58,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `sur-1` Surinamês | 89 (1923/24–2025/26) | 4.874 | 103 | bad78986 (no GitHub) | não |
 | `nca-1` Nicaraguense | 94 (1933–2026 Clausura) | 4.678 | 48 | ecc107eb (16/12) | não |
 | `dom-1` Dominicano | 48 (Nacional 1970–2000/01, 2005–2006; Liga Mayor 2001/02–2014; LDF 2015–2025/26) | 1.623 | 45 | da9789de (16/12) | não |
-| `guy-1` Guianense | 22 (1977/78–2025: Champions of Champions, Carib League, NBIC, NFL, Elite League) | 1.036 | 45 | sem commit (16/12, espera o ok) | não |
+| `guy-1` Guianense | 22 (1977/78–2025: Champions of Champions, Carib League, NBIC, NFL, Elite League) | 1.036 | 45 | 055f5f73 (16/12) | não |
+| `skn-1` São-Cristovense | 50 (1951/52–2025/26) | 2.295 | 34 | sem commit (16/12, espera o ok) | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -94,8 +95,8 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 13 | Suriname (128) | `sur-1` | pronto, no GitHub (falta o agente 1 carregar) |
 | 14 | Nicarágua (132) | `nca-1` | no GitHub ecc107eb (16/12) |
 | 15 | República Dominicana (136) | `dom-1` | no GitHub da9789de (16/12) |
-| 16 | Guiana (140) | `guy-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
-| 17 | São Cristóvão e Névis (154) | `skn-1` | |
+| 16 | Guiana (140) | `guy-1` | no GitHub 055f5f73 (16/12) |
+| 17 | São Cristóvão e Névis (154) | `skn-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
 | 18 | Porto Rico (155) | `pur-1` | |
 | 19 | Cuba (162) | `cub-1` | |
 | 20 | Santa Lúcia (163) | `lca-1` | |
@@ -138,9 +139,12 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    e de 2005 e 2006, a Liga Mayor de 2001/02 a 2014 e a LDF de 2015 a 2025/26, 48 edições), no GitHub da9789de (16/12); a 2026/27
    (`domrep2027.html`) entra depois da final. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
    **Guiana (`guy-1`):** pronta em 16/12 (escopo A aprovado nesse dia: os 22 títulos da lista da RSSSF, 1977/78 a 2025),
-   sem commit; a 2026/27 (`guyana2027.html`) entra depois da final. Recado de fim de coleta no fim de
-   `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: São Cristóvão e Névis (`skn-1`)**, com o escopo antes;
-   depois Porto Rico...
+   no GitHub 055f5f73 (16/12); a 2026/27 (`guyana2027.html`) entra depois da final. Recado de fim de coleta no fim de
+   `docs/coleta/pedidos-concacaf.md`.
+   **São Cristóvão e Névis (`skn-1`):** pronta em 16/12 (escopo A aprovado nesse dia: os 50 títulos da lista de São
+   Cristóvão, 1951/52 a 2025/26; Névis fora), sem commit; a 2026/27 (`stkitts2027.html`) entra depois da final. Recado de
+   fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Porto Rico (`pur-1`)**, com o escopo
+   antes.
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -543,6 +547,15 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   oficiais), os títulos só da Zona Central (1931-36, 1939-41, 1944-45; regionais, como a Liga Capitalina da Guatemala, embora
   a tradição às vezes os conte), 1947 (parou depois de duas rodadas) e a Copa Pilsener 1998/99. O Clausura 2023 (cancelado
   depois da tragédia no Cuscatlán) entra sem campeão.
+- **São Cristóvão e Névis (16/12, opção A, escolhida pelo Guilherme):** os 50 títulos da lista de São Cristóvão da RSSSF
+  (`stkittschamp.html`), uma edição por título: 1951/52 a 1998 quase só o campeão (1976 com a tabela; os anos "unknown" sem
+  edição); 1999 a 2025/26 com a página da temporada (fase de liga, fase final e a final em dois ou três jogos); 2008/09 só a
+  Super League 2009 (a Premier League foi anulada); 2018/19 (abandonada) e 2020/21 sem edição. A liga regional de Névis
+  fica de fora. 2 pontos por vitória até 2000/01. Identidades pelas tabelas: Superstars = Village Superstars, Cayon FC =
+  Cayon Rockets (nunca os dois no mesmo ano), Strikers / Trinity Strikers = St. Thomas Trinity Strikers; separados sem
+  fonte Old Road United e United Old Road Jets, Saddlers FC / SPD United / Saddlers United. Homônimos com o país:
+  Rovers FC, Manchester United, Blackpool, Santos, Benfica e Chelsea (São Cristóvão e Névis). Na leitura: o "grupo" Final Table dos
+  jogos (vinha do `hon-1`) sai.
 - **Guiana (16/12, opção A, escolhida pelo Guilherme):** os 22 títulos do "National Championship" da lista da RSSSF
   (`guyanachamp.html`), uma edição por título: Champions of Champions (1977/78, 1990, 1991/92, 1992), Carib League (1994/95
   a 1997; 1996 e 1997 só com o campeão, porque as páginas são da liga das seleções regionais), NBIC (1998 = o torneio de

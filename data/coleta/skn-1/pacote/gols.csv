@@ -1,0 +1,907 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2003-04-0001,Village Superstars,Kayu Hendrickson,25,,normal,RSSSF
+2003-04-0001,Village Superstars,Jevon Francis,36,,normal,RSSSF
+2003-04-0001,Village Superstars,Jevon Francis,44,,normal,RSSSF
+2003-04-0001,Village Superstars,Jevon Francis,89,,normal,RSSSF
+2003-04-0001,St. Peter's,Aiden Nurse,64,,normal,RSSSF
+2003-04-0002,Garden Hotspurs,Austin Huggins,70,,normal,RSSSF
+2003-04-0002,Cayon Rockets,Steadroy Charles,44,,normal,RSSSF
+2003-04-0002,Cayon Rockets,Leroy Daniel,49,,normal,RSSSF
+2003-04-0003,Newtown United,Zevon Archbald,48,,normal,RSSSF
+2003-04-0003,Newtown United,Larry Greaux,50,,normal,RSSSF
+2003-04-0004,St. Thomas Trinity Strikers,Sheldon Doyling,21,,normal,RSSSF
+2003-04-0004,St. Thomas Trinity Strikers,Gavin Burnham,37,,normal,RSSSF
+2003-04-0004,St. Thomas Trinity Strikers,Rasid Hodge,43,,normal,RSSSF
+2003-04-0004,St. Thomas Trinity Strikers,Hazom Marshall,58,,normal,RSSSF
+2003-04-0004,St. Peter's,Walter James,40,,normal,RSSSF
+2003-04-0005,Village Superstars,Alister Warner,41,,normal,RSSSF
+2003-04-0005,Village Superstars,Kishun Liburd,55,,normal,RSSSF
+2003-04-0005,St. Paul's United,Stenerh Weekes,31,,normal,RSSSF
+2003-04-0005,St. Paul's United,Rohan Francis,59,,normal,RSSSF
+2003-04-0006,Newtown United,Keithroy Saddler,70,,normal,RSSSF
+2003-04-0008,Garden Hotspurs,Vernon Sargeant,,,normal,RSSSF
+2003-04-0008,Newtown United,Keithroy Saddler,,,normal,RSSSF
+2003-04-0008,Newtown United,Keithroy Saddler,,,normal,RSSSF
+2003-04-0008,Newtown United,Larry Greaux,,,normal,RSSSF
+2003-04-0008,Newtown United,Larry Greaux,,,normal,RSSSF
+2003-04-0008,Newtown United,Ian Lake,,,normal,RSSSF
+2003-04-0008,Newtown United,Zevon Archbald,,,normal,RSSSF
+2003-04-0009,St. Paul's United,Curtis Woods,18,,normal,RSSSF
+2003-04-0011,St. Thomas Trinity Strikers,Sheldon Doyling,72,,normal,RSSSF
+2003-04-0011,St. Thomas Trinity Strikers,Elston Perciva,79,,normal,RSSSF
+2003-04-0012,Garden Hotspurs,Austin Huggins,61,,normal,RSSSF
+2003-04-0012,St. Paul's United,Rohan Francis,85,,normal,RSSSF
+2006-07-0079,Village Superstars,Glenn Rogers,43,,contra,RSSSF
+2006-07-0080,Newtown United,Imran Ponteen,28,,normal,RSSSF
+2006-07-0080,Newtown United,Imran Ponteen,47,,normal,RSSSF
+2006-07-0080,Newtown United,Zevon Archibald,79,,normal,RSSSF
+2006-07-0080,Newtown United,Ian Lake,86,,normal,RSSSF
+2006-07-0080,Village Superstars,Alister Warner,39,,normal,RSSSF
+2006-07-0081,Newtown United,Zevon Archibald,17,,normal,RSSSF
+2006-07-0081,Newtown United,Ian Lake,75,,normal,RSSSF
+2007-08-0001,Village Superstars,Jevon Francis,35,,normal,RSSSF
+2007-08-0001,Village Superstars,Jevon Francis,65,,normal,RSSSF
+2007-08-0002,Newtown United,Imran Ponteen,84,,normal,RSSSF
+2007-08-0004,St. Paul's United,Rommel Francis,9,,normal,RSSSF
+2007-08-0005,Village Superstars,Keshawn Liburd,7,,normal,RSSSF
+2007-08-0005,Village Superstars,Delroy Liburd,80,,normal,RSSSF
+2007-08-0005,St. Peter's,Ashton Davis,27,,normal,RSSSF
+2007-08-0006,Garden Hotspurs,D.Huggins,78,,normal,RSSSF
+2007-08-0010,Village Superstars,D.Allers,63,,normal,RSSSF
+2007-08-0010,Newtown United,Orlando Mitchum,4,,normal,RSSSF
+2007-08-0010,Newtown United,Zevon Archibald,8,,normal,RSSSF
+2007-08-0010,Newtown United,Zevon Archibald,82,,normal,RSSSF
+2007-08-0010,Newtown United,Ian Lake,51,,normal,RSSSF
+2007-08-0011,Washington Archibald High School,V.Richardson,15,,normal,RSSSF
+2007-08-0011,Washington Archibald High School,K.Benjamin,45,,normal,RSSSF
+2007-08-0011,Washington Archibald High School,J.Blanchette,72,,normal,RSSSF
+2007-08-0011,Washington Archibald High School,T.Sommersall,69,,normal,RSSSF
+2007-08-0011,Washington Archibald High School,T.Sommersall,81,,normal,RSSSF
+2007-08-0011,St. Thomas Trinity Strikers,G.Burnham,33,,normal,RSSSF
+2007-08-0011,St. Thomas Trinity Strikers,D.Caines,85,,normal,RSSSF
+2007-08-0012,Conaree,D.Arthurton,85,,normal,RSSSF
+2007-08-0013,Newtown United,Oldain Powell,5,,normal,RSSSF
+2007-08-0013,Newtown United,Oldain Powell,31,,normal,RSSSF
+2007-08-0013,Newtown United,Orlando Mitchum,74,,normal,RSSSF
+2007-08-0014,Village Superstars,Keshawn Liburd,43,,normal,RSSSF
+2007-08-0016,St. Peter's,Kirkland Harris,55,,normal,RSSSF
+2007-08-0016,St. Peter's,Ashton Davis,76,,normal,RSSSF
+2007-08-0022,Newtown United,Oldain Powell,11,,normal,RSSSF
+2007-08-0022,Newtown United,Oldain Powell,38,,normal,RSSSF
+2007-08-0022,Newtown United,Orlando Mitchum,27,,normal,RSSSF
+2007-08-0023,Village Superstars,Jevon Francis,,,normal,RSSSF
+2007-08-0023,Village Superstars,Jevon Francis,,,normal,RSSSF
+2007-08-0023,Village Superstars,Keshawn Liburd,,,normal,RSSSF
+2007-08-0023,Village Superstars,Keshawn Liburd,,,normal,RSSSF
+2007-08-0024,St. Paul's United,Rasheed Hodge,,,normal,RSSSF
+2007-08-0025,Garden Hotspurs,Steven Clarke,,,normal,RSSSF
+2007-08-0025,Garden Hotspurs,Steven Clarke,,,normal,RSSSF
+2007-08-0025,Garden Hotspurs,Austin Huggins,,,normal,RSSSF
+2007-08-0025,Garden Hotspurs,Leroy Clarke,,,normal,RSSSF
+2007-08-0025,St. Thomas Trinity Strikers,Dexter Richardson,,,normal,RSSSF
+2007-08-0025,St. Thomas Trinity Strikers,Trevor Wrensford,,,normal,RSSSF
+2007-08-0026,Conaree,Byon Morson,,,normal,RSSSF
+2007-08-0026,Conaree,Delwayne Delaney,,,normal,RSSSF
+2007-08-0026,Conaree,Delwayne Delaney,,,normal,RSSSF
+2007-08-0026,Conaree,Delroy Arthurton,,,normal,RSSSF
+2007-08-0026,Newtown United,Orlando Mitchum,18,,normal,RSSSF
+2007-08-0026,Newtown United,Orlando Mitchum,41,,normal,RSSSF
+2007-08-0027,Village Superstars,Kishaun Liburd,,,normal,RSSSF
+2007-08-0027,Village Superstars,Jevon Francis,,,normal,RSSSF
+2007-08-0027,Village Superstars,Jevon Francis,,,normal,RSSSF
+2007-08-0027,Washington Archibald High School,Travis Sommersall,,,normal,RSSSF
+2007-08-0027,Washington Archibald High School,Mudassa Howe,,,normal,RSSSF
+2007-08-0028,Village Superstars,Kishaun Liburd,,,normal,RSSSF
+2007-08-0028,Village Superstars,Kishaun Liburd,,,normal,RSSSF
+2007-08-0028,Village Superstars,Alister Warner,,,normal,RSSSF
+2007-08-0028,Village Superstars,Delroy Jeffers,,,normal,RSSSF
+2007-08-0028,Village Superstars,Leon Willock,,,normal,RSSSF
+2007-08-0028,Village Superstars,Jevon Francis,,,normal,RSSSF
+2007-08-0028,St. Thomas Trinity Strikers,Lisimba Challenger,,,normal,RSSSF
+2007-08-0029,Garden Hotspurs,Austin Huggins,,,normal,RSSSF
+2007-08-0030,Newtown United,Ian Lake,,,normal,RSSSF
+2007-08-0030,Newtown United,Oldain Powell,,,normal,RSSSF
+2007-08-0030,Washington Archibald High School,Mudassa Howe,,,normal,RSSSF
+2007-08-0030,Washington Archibald High School,Travis Sommersall,,,normal,RSSSF
+2007-08-0033,Newtown United,Zevon Archibald,46,,normal,RSSSF
+2007-08-0033,Newtown United,Zevon Archibald,76,,normal,RSSSF
+2007-08-0033,Newtown United,Kesta Petty,48,,normal,RSSSF
+2007-08-0052,Newtown United,Ian Lake,38,,normal,RSSSF
+2007-08-0052,Newtown United,Ian Lake,62,,normal,RSSSF
+2007-08-0052,Newtown United,Oldain Powell,54,,normal,RSSSF
+2007-08-0052,Newtown United,Oldain Powell,81,,normal,RSSSF
+2007-08-0052,Newtown United,Avalon Challenger,75,,normal,RSSSF
+2007-08-0053,St. Peter's,Rovan Wigley,76,,normal,RSSSF
+2007-08-0053,St. Peter's,Rovan Wigley,86,,normal,RSSSF
+2007-08-0053,Mantab,Lanceroy Challenger,5,,normal,RSSSF
+2007-08-0055,Newtown United,Ian Lake,41,,normal,RSSSF
+2007-08-0055,Newtown United,Ian Lake,44,,normal,RSSSF
+2007-08-0055,Village Superstars,Jevon Francis,70,,normal,RSSSF
+2007-08-0077,Garden Hotspurs,Tiran Hanley,,,normal,RSSSF
+2007-08-0077,Washington Archibald High School,Irandy Byron,46,,normal,RSSSF
+2007-08-0079,Village Superstars,Dwight Allers,90,,normal,RSSSF
+2007-08-0081,Village Superstars,Floyd Hodge,,,normal,RSSSF
+2007-08-0081,Village Superstars,Alex Riley,,,normal,RSSSF
+2007-08-0081,Newtown United,Zevon Archibald,,,normal,RSSSF
+2007-08-0081,Newtown United,Alexis Saddler,,,normal,RSSSF
+2007-08-0081,Newtown United,Keithroy Richards,,,normal,RSSSF
+2008-09-0001,Conaree,Delroy Aurthurton,90,,normal,RSSSF
+2008-09-0002,Newtown United,Alexis Saddler,9,,contra,RSSSF
+2008-09-0002,Newtown United,Oldain West Powell,20,,normal,RSSSF
+2008-09-0002,Newtown United,Zevan Archibald,33,,penalti,RSSSF
+2008-09-0002,Garden Hotspurs,Tiran Hanley,30,,normal,RSSSF
+2008-09-0002,Garden Hotspurs,Stevie Clarke,45,,normal,RSSSF
+2008-09-0002,Garden Hotspurs,Tishan Hanley,51,,normal,RSSSF
+2008-09-0003,St. Peter's,Aiden Nurse,26,,normal,RSSSF
+2008-09-0003,St. Peter's,Bejay Tuckett,,,normal,RSSSF
+2008-09-0005,St. Thomas Trinity Strikers,Darryl Caines,22,,normal,RSSSF
+2008-09-0005,St. Thomas Trinity Strikers,Dornell Bernier,86,,normal,RSSSF
+2008-09-0005,Parsons United,Lenston Alford,17,,normal,RSSSF
+2008-09-0008,Newtown United,Ian Lake,62,,normal,RSSSF
+2008-09-0008,Newtown United,Ian Lake,90,,normal,RSSSF
+2008-09-0008,Newtown United,Zevon Archibald,,,normal,RSSSF
+2008-09-0010,St. Paul's United,George Isaac,85,,penalti,RSSSF
+2008-09-0010,Garden Hotspurs,Tishan Hanley,90,,normal,RSSSF
+2008-09-0011,Challengers United,Kieth Browne,38,,normal,RSSSF
+2008-09-0011,Cayon Rockets,Shawvon Jeffers,6,,normal,RSSSF
+2008-09-0013,St. Thomas Trinity Strikers,Jason Jarvis,17,,normal,RSSSF
+2008-09-0013,Garden Hotspurs,Shervin Allen,8,,normal,RSSSF
+2008-09-0013,Garden Hotspurs,Tiran Hanley,46,,normal,RSSSF
+2008-09-0014,St. Paul's United,Kishorn Ward,25,,normal,RSSSF
+2008-09-0014,St. Paul's United,Javeim Blanchette,56,,normal,RSSSF
+2008-09-0014,Newtown United,Ian Lake,1,,normal,RSSSF
+2008-09-0014,Newtown United,Ian Lake,35,,normal,RSSSF
+2008-09-0014,Newtown United,Orlando Mitchum,50,,normal,RSSSF
+2008-09-0017,St. Peter's,Ashton Davis,,,normal,RSSSF
+2008-09-0017,St. Peter's,Ashton Davis,,,normal,RSSSF
+2008-09-0017,St. Peter's,Aiden Nurse,,,normal,RSSSF
+2008-09-0018,Challengers United,Attis Hughes,84,,normal,RSSSF
+2008-09-0019,Parsons United,Dexter Mentos,4,,normal,RSSSF
+2008-09-0019,Parsons United,Kenston Alford,18,,normal,RSSSF
+2008-09-0019,Parsons United,Kenston Alford,42,,penalti,RSSSF
+2008-09-0019,Parsons United,Julian Mason,83,,normal,RSSSF
+2008-09-0020,St. Peter's,Aiden Nurse,12,,normal,RSSSF
+2008-09-0020,St. Peter's,Ashton Davis,,,normal,RSSSF
+2008-09-0020,Washington Archibald High School,Timothy Francis,40,,normal,RSSSF
+2008-09-0020,Washington Archibald High School,Timothy Francis,66,,normal,RSSSF
+2008-09-0022,Newtown United,Olden West Powell,48,,normal,RSSSF
+2008-09-0022,Newtown United,Kennedy Isles,50,,normal,RSSSF
+2008-09-0022,Conaree,Errol O'Loughlin,64,,penalti,RSSSF
+2008-09-0023,St. Paul's United,George Isaac,,,normal,RSSSF
+2008-09-0023,St. Paul's United,George Isaac,,,normal,RSSSF
+2008-09-0024,Garden Hotspurs,Tiran Hanley,4,,penalti,RSSSF
+2008-09-0024,Garden Hotspurs,Rovan Wigley,11,,normal,RSSSF
+2008-09-0024,Garden Hotspurs,Shaquille Adams,31,,normal,RSSSF
+2008-09-0024,Garden Hotspurs,Sherwin Allen,51,,normal,RSSSF
+2008-09-0024,Mantab,Charles Carey,73,,normal,RSSSF
+2008-09-0025,Challengers United,Hazon Marshall,42,,normal,RSSSF
+2008-09-0025,Washington Archibald High School,Kareem Mitchum,61,,penalti,RSSSF
+2008-09-0025,Washington Archibald High School,Timothy Francis,83,,normal,RSSSF
+2008-09-0026,Garden Hotspurs,Shaquille Adams,29,,normal,RSSSF
+2008-09-0026,Garden Hotspurs,Shaquille Adams,33,,normal,RSSSF
+2008-09-0026,Garden Hotspurs,Shaquille Adams,89,,normal,RSSSF
+2008-09-0027,Conaree,Errol Oloughlin,21,,normal,RSSSF
+2008-09-0027,Conaree,Errol Oloughlin,71,,normal,RSSSF
+2008-09-0027,Conaree,Michael Samuels,63,,normal,RSSSF
+2008-09-0028,St. Thomas Trinity Strikers,Azeem James,62,,normal,RSSSF
+2008-09-0028,Newtown United,Maliva Harris,1,,normal,RSSSF
+2008-09-0028,Newtown United,Ian Lake,27,,normal,RSSSF
+2008-09-0028,Newtown United,Ian Lake,56,,normal,RSSSF
+2008-09-0028,Newtown United,Ian Lake,89,,normal,RSSSF
+2008-09-0028,Newtown United,Shashi Isaac,36,,normal,RSSSF
+2008-09-0028,Newtown United,Imron Ponteen,75,,normal,RSSSF
+2008-09-0029,Parsons United,Sean Liburd,88,,normal,RSSSF
+2008-09-0029,Village Superstars,Daryl Challenger,39,,normal,RSSSF
+2008-09-0029,Village Superstars,Kareem Williams,80,,normal,RSSSF
+2008-09-0030,St. Paul's United,George Isaac,53,,penalti,RSSSF
+2008-09-0030,St. Paul's United,Jarren Leader,68,,normal,RSSSF
+2008-09-0030,St. Paul's United,Joash Leader,72,,normal,RSSSF
+2008-09-0030,Mantab,Eldeen Huggins,39,,normal,RSSSF
+2008-09-0033,Conaree,Errol O'Loughlin,61,,normal,RSSSF
+2008-09-0033,Conaree,Isaac,88,,normal,RSSSF
+2008-09-0033,Garden Hotspurs,Tiran Hanley,18,,normal,RSSSF
+2008-09-0033,Garden Hotspurs,Tiran Hanley,36,,normal,RSSSF
+2008-09-0034,Village Superstars,Kaya Hendrickson,48,,normal,RSSSF
+2008-09-0034,Village Superstars,Keshawn Liburd,62,,normal,RSSSF
+2008-09-0034,Village Superstars,Delroy Jeffers,86,,normal,RSSSF
+2008-09-0035,Newtown United,Alexis Saddler,53,,normal,RSSSF
+2008-09-0035,Newtown United,Alexis Saddler,80,,normal,RSSSF
+2008-09-0035,Cayon Rockets,Jason Richards,17,,normal,RSSSF
+2008-09-0036,Washington Archibald High School,Devaughn Elliot,,,normal,RSSSF
+2008-09-0036,St. Paul's United,Kimbie Francis,12,,normal,RSSSF
+2008-09-0037,St. Thomas Trinity Strikers,Dornel Bernier,36,,normal,RSSSF
+2008-09-0038,St. Paul's United,Thrizen Leader,18,,normal,RSSSF
+2008-09-0038,St. Paul's United,Delvin Harris,76,,normal,RSSSF
+2008-09-0039,Newtown United,Ian Lake,52,,normal,RSSSF
+2008-09-0039,Newtown United,Ian Lake,57,,normal,RSSSF
+2008-09-0039,Newtown United,Elcardo Jacobs,68,,normal,RSSSF
+2008-09-0039,Newtown United,Oldain Powell,71,,normal,RSSSF
+2008-09-0039,Newtown United,Orlando Mitcham,83,,normal,RSSSF
+2008-09-0040,Village Superstars,Iroy Jeffers,21,,penalti,RSSSF
+2008-09-0040,Village Superstars,Kaya Hendrickson,37,,normal,RSSSF
+2008-09-0040,Village Superstars,Floyd Hodge,56,,normal,RSSSF
+2008-09-0040,Village Superstars,Kishawn Liburd,65,,normal,RSSSF
+2008-09-0041,Garden Hotspurs,Stephen Clarke,24,,normal,RSSSF
+2008-09-0041,Garden Hotspurs,Stephen Clarke,84,,normal,RSSSF
+2008-09-0041,Garden Hotspurs,Tishan Hanley,58,,normal,RSSSF
+2008-09-0041,Challengers United,Patrick Dias,89,,normal,RSSSF
+2008-09-0042,Washington Archibald High School,Devaughn Elliott,27,,normal,RSSSF
+2008-09-0043,Mantab,Jermaine Carey,69,,normal,RSSSF
+2008-09-0043,Mantab,Jermaine Carey,84,,normal,RSSSF
+2008-09-0043,Village Superstars,Delroy Jeffers,14,,normal,RSSSF
+2008-09-0043,Village Superstars,Joel Jeffers,42,,normal,RSSSF
+2008-09-0043,Village Superstars,Floyd Hodge,88,,normal,RSSSF
+2008-09-0044,Newtown United,Imron Ponteen,29,,normal,RSSSF
+2008-09-0044,Newtown United,Imron Ponteen,39,,normal,RSSSF
+2008-09-0044,Newtown United,Shashi Isaac,87,,normal,RSSSF
+2008-09-0045,Washington Archibald High School,Devaughn Elliott,80,,normal,RSSSF
+2008-09-0046,Garden Hotspurs,Tishan Hanley,39,,normal,RSSSF
+2008-09-0046,Garden Hotspurs,Tishan Hanley,77,,normal,RSSSF
+2008-09-0046,Garden Hotspurs,Tishan Hanley,81,,normal,RSSSF
+2008-09-0046,St. Peter's,Ashton Davis,52,,normal,RSSSF
+2008-09-0048,St. Paul's United,Joash Leader,55,,normal,RSSSF
+2008-09-0048,St. Paul's United,George Isaac,62,,normal,RSSSF
+2008-09-0048,St. Paul's United,Kevin Benjamin,81,,normal,RSSSF
+2008-09-0049,St. Thomas Trinity Strikers,Lisimba Challenger,51,,normal,RSSSF
+2008-09-0050,Village Superstars,Kaya Hendrickson,79,,normal,RSSSF
+2008-09-0050,Village Superstars,Kaya Hendrickson,85,,normal,RSSSF
+2008-09-0051,Washington Archibald High School,Kevon Browne,15,,normal,RSSSF
+2008-09-0051,Washington Archibald High School,Kadeem Inniss,52,,normal,RSSSF
+2008-09-0051,Washington Archibald High School,Devaughn Elliott,68,,normal,RSSSF
+2008-09-0051,Cayon Rockets,Raun Morton,2,,normal,RSSSF
+2008-09-0051,Cayon Rockets,Tyrone Oloughlin,4,,penalti,RSSSF
+2008-09-0052,Garden Hotspurs,Steve Clarke,33,,normal,RSSSF
+2008-09-0052,Garden Hotspurs,Austin Huggins,39,,normal,RSSSF
+2008-09-0052,Garden Hotspurs,Austin Huggins,61,,normal,RSSSF
+2008-09-0052,Garden Hotspurs,Rovan Wigley,79,,normal,RSSSF
+2008-09-0052,Parsons United,Philomore Rawlins,27,,normal,RSSSF
+2008-09-0053,St. Paul's United,George Isaac,68,,penalti,RSSSF
+2008-09-0053,St. Paul's United,Javien Blanchette,80,,normal,RSSSF
+2008-09-0053,Challengers United,Chesney James,31,,normal,RSSSF
+2008-09-0054,Mantab,Deshawn Jarvis,15,,normal,RSSSF
+2008-09-0054,Mantab,Deshawn Jarvis,37,,normal,RSSSF
+2008-09-0057,St. Peter's,Dennis Stephen,21,,normal,RSSSF
+2008-09-0057,St. Peter's,Morvan Francis,64,,normal,RSSSF
+2008-09-0057,St. Peter's,Morvan Francis,78,,normal,RSSSF
+2008-09-0057,St. Peter's,Karee Galloway,71,,normal,RSSSF
+2008-09-0058,Garden Hotspurs,Stephen Clarke,17,,normal,RSSSF
+2008-09-0058,Garden Hotspurs,Austin Huggins,66,,normal,RSSSF
+2008-09-0058,Washington Archibald High School,Tiran Hanley,44,,contra,RSSSF
+2008-09-0059,Cayon Rockets,Ruan Morton,73,,normal,RSSSF
+2008-09-0060,St. Paul's United,Joash Leader,37,,normal,RSSSF
+2008-09-0060,St. Paul's United,Rasheed Hodge,85,,normal,RSSSF
+2008-09-0060,Village Superstars,Kishawn Liburd,66,,normal,RSSSF
+2008-09-0067,Conaree,Byun Morson,61,,normal,RSSSF
+2008-09-0067,Challengers United,Attis Hughes,87,,normal,RSSSF
+2008-09-0068,Cayon Rockets,Rasheed Hodge,22,,normal,RSSSF
+2008-09-0068,St. Paul's United,Tavis Abbott,35,,normal,RSSSF
+2008-09-0069,Mantab,Kareem Lowry,14,,normal,RSSSF
+2008-09-0069,Mantab,Kievon Morris,35,,normal,RSSSF
+2008-09-0069,Mantab,Javin Rawlins,89,,normal,RSSSF
+2008-09-0069,St. Thomas Trinity Strikers,Javin Davis,79,,normal,RSSSF
+2008-09-0070,St. Peter's,Ashton Davis,39,,penalti,RSSSF
+2008-09-0070,St. Peter's,B.J.Tuckette,50,,normal,RSSSF
+2008-09-0070,Newtown United,Oldain Powell,86,,normal,RSSSF
+2008-09-0072,Conaree,Stedroy Charles,89,,normal,RSSSF
+2008-09-0075,Newtown United,Alexis Saddler,11,,normal,RSSSF
+2008-09-0075,Newtown United,Alexis Saddler,81,,normal,RSSSF
+2008-09-0075,Newtown United,Shashi Isaac,53,,normal,RSSSF
+2008-09-0075,Village Superstars,Travis Sommersal,67,,normal,RSSSF
+2008-09-0076,St. Paul's United,Deshawn Francis,45,,normal,RSSSF
+2008-09-0076,St. Paul's United,Deshawn Francis,55,,normal,RSSSF
+2008-09-0076,St. Paul's United,Morley Gumbs,72,,normal,RSSSF
+2008-09-0076,St. Paul's United,Kishorn Ward,75,,normal,RSSSF
+2008-09-0076,Parsons United,Kenston Alford,54,,normal,RSSSF
+2008-09-0078,Washington Archibald High School,Kurvin Benjamin,42,,normal,RSSSF
+2008-09-0080,Washington Archibald High School,Devaughn Elliott,76,,normal,RSSSF
+2008-09-0080,Garden Hotspurs,Austin Huggins,58,,normal,RSSSF
+2008-09-0080,Garden Hotspurs,Stephen Clarke,83,,normal,RSSSF
+2008-09-0080,Garden Hotspurs,Tiran Hanley,85,,normal,RSSSF
+2008-09-0081,Newtown United,Alexis Saddler,76,,normal,RSSSF
+2008-09-0081,St. Paul's United,Rasheed Hodge,66,,normal,RSSSF
+2008-09-0081,St. Paul's United,Keyshaun Ward,83,,normal,RSSSF
+2008-09-0083,Newtown United,Orlando Mitcham,34,,normal,RSSSF
+2008-09-0083,Newtown United,Ian Lake,45,,normal,RSSSF
+2008-09-0083,Newtown United,Zevan Archibald,77,,normal,RSSSF
+2008-09-0084,Washington Archibald High School,Kareem Harris,36,,normal,RSSSF
+2008-09-0084,Washington Archibald High School,Devaughn Elliott,84,,penalti,RSSSF
+2008-09-0084,St. Paul's United,George Isaac,7,,normal,RSSSF
+2008-09-0084,St. Paul's United,Kevin Benjamin,70,,normal,RSSSF
+2008-09-0085,St. Paul's United,George Isaac,59,,normal,RSSSF
+2009-10-0001,Washington Archibald High School,Kadeem Inniss,13,,normal,RSSSF
+2009-10-0001,Washington Archibald High School,Timothy Harris,14,,normal,RSSSF
+2009-10-0001,Washington Archibald High School,Kassal Green,25,,normal,RSSSF
+2009-10-0001,Clarence Fitzroy Bryant College,Dial Hercules,36,,normal,RSSSF
+2009-10-0001,Clarence Fitzroy Bryant College,Dial Hercules,66,,normal,RSSSF
+2009-10-0001,Clarence Fitzroy Bryant College,Akeem Phipps,59,,normal,RSSSF
+2009-10-0001,Clarence Fitzroy Bryant College,Rohn Brookes,77,,normal,RSSSF
+2009-10-0002,Newtown United,Ian Lake,7,,normal,RSSSF
+2009-10-0002,Newtown United,Kareem Mitcham,88,,normal,RSSSF
+2009-10-0002,St. Paul's United,Rasheed Hodge,17,,normal,RSSSF
+2009-10-0002,St. Paul's United,Rasheed Hodge,85,,normal,RSSSF
+2009-10-0002,St. Paul's United,Kishorn Ward,89,,normal,RSSSF
+2009-10-0003,Conaree,Errol O'Loughlin,21,,normal,RSSSF
+2009-10-0003,St. Peter's,Ashton Davis,6,,normal,RSSSF
+2009-10-0004,Mantab,Javid Rawlins,11,,normal,RSSSF
+2009-10-0004,Garden Hotspurs,Tishan Hanley,41,,normal,RSSSF
+2009-10-0005,Challengers United,Sheldon Doyling,,,penalti,RSSSF
+2009-10-0005,Village Superstars,Steve Clarke,23,,normal,RSSSF
+2009-10-0005,Village Superstars,Steve Clarke,71,,normal,RSSSF
+2009-10-0005,Village Superstars,Steve Clarke,76,,normal,RSSSF
+2009-10-0005,Village Superstars,Bradley Williams,35,,normal,RSSSF
+2009-10-0005,Village Superstars,Steven Keller,53,,contra,RSSSF
+2009-10-0006,Conaree,Errol O'Loughlin,8,,normal,RSSSF
+2009-10-0007,Newtown United,Ian Lake,34,,normal,RSSSF
+2009-10-0007,Newtown United,Ian Lake,50,,normal,RSSSF
+2009-10-0007,Newtown United,Zevon Archibald,70,,normal,RSSSF
+2009-10-0008,Clarence Fitzroy Bryant College,Allanje Clarke,6,,normal,RSSSF
+2009-10-0008,Clarence Fitzroy Bryant College,Rae Clarke,40,,normal,RSSSF
+2009-10-0008,Clarence Fitzroy Bryant College,Rae Clarke,69,,normal,RSSSF
+2009-10-0008,Mantab,Javid Rawlins,70,,normal,RSSSF
+2009-10-0009,St. Paul's United,Kervin Benjamin,38,,normal,RSSSF
+2009-10-0009,St. Paul's United,George Isaac,78,,normal,RSSSF
+2009-10-0009,St. Paul's United,George Isaac,80,,normal,RSSSF
+2009-10-0009,St. Paul's United,Stenneth Weekes,81,,normal,RSSSF
+2009-10-0010,Village Superstars,Val J Hendrickson,89,,normal,RSSSF
+2009-10-0010,Garden Hotspurs,Tishan Hanley,54,,normal,RSSSF
+2009-10-0010,Garden Hotspurs,Tishan Hanley,56,,normal,RSSSF
+2009-10-0012,Newtown United,Ian Lake,39,,normal,RSSSF
+2009-10-0012,Newtown United,Kennedy Isles,44,,normal,RSSSF
+2009-10-0012,Newtown United,Shashi Isaac,89,,normal,RSSSF
+2009-10-0013,Challengers United,Sheldon Doyling,8,,normal,RSSSF
+2009-10-0013,Challengers United,Sheldon Doyling,74,,penalti,RSSSF
+2009-10-0013,Challengers United,Hazon Marshall,16,,normal,RSSSF
+2009-10-0013,Garden Hotspurs,Crispin Nisbett,54,,normal,RSSSF
+2009-10-0013,Garden Hotspurs,Tiran Hanley,61,,normal,RSSSF
+2009-10-0014,St. Paul's United,Kevin Benjamin,1,,normal,RSSSF
+2009-10-0014,St. Paul's United,Kevin Benjamin,8,,normal,RSSSF
+2009-10-0014,St. Paul's United,Kevin Benjamin,60,,normal,RSSSF
+2009-10-0014,St. Paul's United,Kervin Benjamin,24,,normal,RSSSF
+2009-10-0014,St. Paul's United,Kervin Benjamin,51,,normal,RSSSF
+2009-10-0014,St. Paul's United,George Isaac,89,,normal,RSSSF
+2009-10-0014,Washington Archibald High School,Leroy Hanley,53,,normal,RSSSF
+2009-10-0015,Village Superstars,Lawrence Berkeley,15,,normal,RSSSF
+2009-10-0015,Village Superstars,Travis Sommersall,77,,normal,RSSSF
+2009-10-0015,Conaree,Errol O'Loughlin,88,,penalti,RSSSF
+2009-10-0016,Clarence Fitzroy Bryant College,Dieal Hercules,63,,normal,RSSSF
+2009-10-0017,Newtown United,Kennedy Isles,8,,normal,RSSSF
+2009-10-0017,Newtown United,Ian Lake,11,,normal,RSSSF
+2009-10-0017,Newtown United,Orlando Mitcham,38,,normal,RSSSF
+2009-10-0017,Newtown United,Zevon Archibald,46,,normal,RSSSF
+2009-10-0017,Newtown United,Oldain Powell,85,,normal,RSSSF
+2009-10-0020,Village Superstars,Travis Sommersaul,46,,normal,RSSSF
+2009-10-0020,Village Superstars,Lawrence Jeffers,68,,normal,RSSSF
+2009-10-0020,Village Superstars,Kayin Hendrickson,73,,normal,RSSSF
+2009-10-0020,Village Superstars,Stephen Clarke,88,,penalti,RSSSF
+2009-10-0021,Newtown United,Lester Gumbs,,,normal,RSSSF
+2009-10-0021,Newtown United,Marley Gumbs,6,,normal,RSSSF
+2009-10-0021,Newtown United,Ian Lake,10,,normal,RSSSF
+2009-10-0021,Newtown United,Ian Lake,33,,normal,RSSSF
+2009-10-0021,Newtown United,Ian Lake,39,,normal,RSSSF
+2009-10-0021,Newtown United,Orlando Mitchum,69,,normal,RSSSF
+2009-10-0021,Newtown United,Orlando Mitchum,89,,normal,RSSSF
+2009-10-0021,Newtown United,Jermaine Battice,90,,normal,RSSSF
+2009-10-0022,St. Paul's United,George Isaac,52,,normal,RSSSF
+2009-10-0022,St. Paul's United,Rommel Francis,76,,normal,RSSSF
+2009-10-0022,Clarence Fitzroy Bryant College,Allanje Rogers,86,,normal,RSSSF
+2009-10-0024,Village Superstars,Bradley Williams,85,,normal,RSSSF
+2009-10-0024,St. Peter's,Aden Nurse,58,,normal,RSSSF
+2009-10-0025,Garden Hotspurs,Shawn Williams,79,,normal,RSSSF
+2009-10-0025,Conaree,Byun Morson,76,,normal,RSSSF
+2009-10-0025,Conaree,Byun Morson,85,,normal,RSSSF
+2009-10-0026,Washington Archibald High School,Irandi Byron,63,,normal,RSSSF
+2009-10-0026,Washington Archibald High School,Irandi Byron,65,,normal,RSSSF
+2009-10-0026,Challengers United,Kieth Browne,77,,normal,RSSSF
+2009-10-0027,St. Paul's United,Kurvin Benjamin,2,,normal,RSSSF
+2009-10-0027,St. Paul's United,Kurvin Benjamin,86,,normal,RSSSF
+2009-10-0027,St. Paul's United,Sheldon Buchanan,56,,normal,RSSSF
+2009-10-0027,Mantab,Eldeen Huggins,45,,normal,RSSSF
+2009-10-0028,Village Superstars,Shaguille Pringle,62,,normal,RSSSF
+2009-10-0028,Village Superstars,Travis Sommersall,90,,penalti,RSSSF
+2009-10-0030,Newtown United,Orlando Mitchum,55,,normal,RSSSF
+2009-10-0030,Newtown United,Oldain West,,,normal,RSSSF
+2009-10-0032,Garden Hotspurs,Nzube Okonkwo,25,,normal,RSSSF
+2009-10-0032,Garden Hotspurs,Rovan Wigley,40,,normal,RSSSF
+2009-10-0033,Newtown United,Alexis Saddler,66,,normal,RSSSF
+2009-10-0034,Conaree,Mudassa Howe,22,,normal,RSSSF
+2009-10-0034,Conaree,Michael Samuel,61,,normal,RSSSF
+2009-10-0034,Conaree,Zekiah Fyfield,85,,normal,RSSSF
+2009-10-0035,St. Peter's,Aden Nurse,10,,normal,RSSSF
+2009-10-0035,St. Peter's,Kareem Harris,59,,normal,RSSSF
+2009-10-0035,St. Peter's,Kirkland Harris,74,,normal,RSSSF
+2009-10-0035,Mantab,Jermaine Carey,67,,normal,RSSSF
+2009-10-0036,Challengers United,Sheldon Doyling,26,,normal,RSSSF
+2009-10-0036,St. Peter's,Trevon James,57,,contra,RSSSF
+2009-10-0036,St. Peter's,Kenyatha Morton,84,,normal,RSSSF
+2009-10-0037,Newtown United,"Orlando ""Mitchum",9,,normal,RSSSF
+2009-10-0037,Newtown United,"Orlando ""Mitchum",84,,normal,RSSSF
+2009-10-0037,Newtown United,Ian Lake,30,,penalti,RSSSF
+2009-10-0037,Newtown United,Ian Lake,43,,normal,RSSSF
+2009-10-0037,Newtown United,Ian Lake,44,,normal,RSSSF
+2009-10-0037,Newtown United,Shashi Isaac,37,,normal,RSSSF
+2009-10-0037,Newtown United,Kennedy Isles,41,,normal,RSSSF
+2009-10-0037,Newtown United,Kennedy Isles,88,,normal,RSSSF
+2009-10-0037,Newtown United,Alexis Saddler,83,,normal,RSSSF
+2009-10-0038,Conaree,Errol O'Loughlin,23,,penalti,RSSSF
+2009-10-0038,Conaree,Kedeem Lewis,32,,normal,RSSSF
+2009-10-0038,Conaree,Modassa Howe,52,,normal,RSSSF
+2009-10-0039,Village Superstars,Avalon Challenger,52,,normal,RSSSF
+2009-10-0039,Mantab,Danville Eddy,2,,normal,RSSSF
+2009-10-0040,St. Paul's United,Stenneth Weekes,19,,normal,RSSSF
+2009-10-0040,St. Paul's United,Jouvette Leader,28,,normal,RSSSF
+2009-10-0040,Garden Hotspurs,Rovan Wigley,38,,normal,RSSSF
+2009-10-0040,Garden Hotspurs,Sherwin Allen,81,,normal,RSSSF
+2009-10-0043,Newtown United,Alexis Saddler,73,,normal,RSSSF
+2009-10-0043,Newtown United,Orlando Mitchum,89,,normal,RSSSF
+2009-10-0044,Conaree,Byun Morson,90,,normal,RSSSF
+2009-10-0045,Garden Hotspurs,Akeda Eddy,24,,normal,RSSSF
+2009-10-0045,Garden Hotspurs,Rovan Wigley,81,,normal,RSSSF
+2009-10-0045,Clarence Fitzroy Bryant College,Rae Clarke,50,,normal,RSSSF
+2009-10-0046,Newtown United,Ian Lake,22,,normal,RSSSF
+2009-10-0046,Newtown United,Ian Lake,28,,normal,RSSSF
+2009-10-0046,Newtown United,Orlando Mitchum,89,,normal,RSSSF
+2009-10-0047,Conaree,Austin Lewis,72,,normal,RSSSF
+2009-10-0047,Conaree,Errol O'Loughlin,88,,normal,RSSSF
+2009-10-0047,Garden Hotspurs,Rovan Wigley,9,,normal,RSSSF
+2009-10-0047,Garden Hotspurs,Rovan Wigley,44,,normal,RSSSF
+2009-10-0047,Garden Hotspurs,Tishan Hanley,23,,normal,RSSSF
+2009-10-0048,St. Paul's United,Kervin Benjamin,11,,normal,RSSSF
+2009-10-0048,St. Paul's United,Kassal Greene,18,,contra,RSSSF
+2009-10-0048,St. Paul's United,George Isaac,,,normal,RSSSF
+2009-10-0048,St. Paul's United,Kishorne Warde,51,,normal,RSSSF
+2009-10-0048,St. Paul's United,Kishorne Warde,83,,penalti,RSSSF
+2009-10-0048,St. Paul's United,Deshawn Francis,83,,normal,RSSSF
+2009-10-0049,Mantab,Kareem Lowerie,17,,normal,RSSSF
+2009-10-0049,Mantab,Kareem Lowerie,52,,normal,RSSSF
+2009-10-0049,Mantab,Deshawn Jarvis,39,,normal,RSSSF
+2009-10-0050,St. Peter's,Kareem Harris,38,,normal,RSSSF
+2009-10-0050,Village Superstars,Devaughn Elliott,69,,normal,RSSSF
+2009-10-0051,Garden Hotspurs,Sherwin Allen,51,,normal,RSSSF
+2009-10-0051,Challengers United,Ottis Hughes,35,,normal,RSSSF
+2009-10-0051,Challengers United,Ottis Hughes,77,,normal,RSSSF
+2009-10-0052,Newtown United,Timothy Francis,4,,normal,RSSSF
+2009-10-0052,Newtown United,Kiethroy Richards,62,,normal,RSSSF
+2009-10-0052,Mantab,Ejayson Henry,38,,normal,RSSSF
+2009-10-0053,St. Paul's United,Kervin Benjamin,30,,normal,RSSSF
+2009-10-0055,Village Superstars,Michael Thompson,54,,normal,RSSSF
+2009-10-0055,Village Superstars,Steven Clarke,90,,normal,RSSSF
+2009-10-0055,Conaree,Byun Morson,70,,normal,RSSSF
+2009-10-0055,Conaree,Modassa Howe,82,,normal,RSSSF
+2009-10-0056,St. Paul's United,Jahren Leader,34,,normal,RSSSF
+2009-10-0056,St. Paul's United,George Isaac,72,,normal,RSSSF
+2009-10-0056,St. Paul's United,George Isaac,88,,normal,RSSSF
+2009-10-0056,St. Paul's United,Marlo Gumbs,76,,contra,RSSSF
+2009-10-0056,Challengers United,Attis Hughes,21,,normal,RSSSF
+2009-10-0057,Conaree,Hadeem Lewis,10,,normal,RSSSF
+2009-10-0057,Conaree,Hadeem Lewis,30,,normal,RSSSF
+2009-10-0057,Conaree,Hadeem Lewis,77,,normal,RSSSF
+2009-10-0057,Conaree,Byun Morson,88,,normal,RSSSF
+2009-10-0057,Conaree,Justin Codrington,89,,normal,RSSSF
+2009-10-0060,Mantab,Ejayson Henry,4,,normal,RSSSF
+2009-10-0060,Mantab,Jermaine Carey,29,,normal,RSSSF
+2009-10-0060,Mantab,Eldean Huggins,90,,normal,RSSSF
+2009-10-0061,Clarence Fitzroy Bryant College,Allanja Rogers,24,,normal,RSSSF
+2009-10-0061,Conaree,Byon Morson,27,,normal,RSSSF
+2009-10-0061,Conaree,Marvin Charles,36,,normal,RSSSF
+2009-10-0061,Conaree,Andy Samuel,88,,normal,RSSSF
+2009-10-0061,Conaree,Andy Samuel,90,,normal,RSSSF
+2009-10-0063,St. Peter's,Kirkland Harris,34,,normal,RSSSF
+2009-10-0063,St. Peter's,Kirkland Harris,71,,normal,RSSSF
+2009-10-0063,St. Peter's,Marlo Gumbs,74,,contra,RSSSF
+2009-10-0063,St. Peter's,Kareem Harris,75,,normal,RSSSF
+2009-10-0063,St. Peter's,Aiden Nurse,86,,normal,RSSSF
+2009-10-0065,Newtown United,Orlando Mitchum,8,,normal,RSSSF
+2009-10-0065,Newtown United,Orlando Mitchum,14,,normal,RSSSF
+2009-10-0065,Newtown United,Orlando Mitchum,29,,normal,RSSSF
+2009-10-0065,Newtown United,Orlando Mitchum,30,,normal,RSSSF
+2009-10-0065,Newtown United,Orlando Mitchum,35,,normal,RSSSF
+2009-10-0065,Newtown United,Orlando Mitchum,67,,normal,RSSSF
+2009-10-0065,Newtown United,Malivia Harris,26,,normal,RSSSF
+2009-10-0065,Newtown United,Alexis Saddler,37,,normal,RSSSF
+2009-10-0065,Newtown United,Oldaind Powell,42,,normal,RSSSF
+2009-10-0065,Newtown United,Sashi Isaac,73,,normal,RSSSF
+2009-10-0065,Newtown United,Ian Lake,80,,normal,RSSSF
+2009-10-0065,Newtown United,Ian Lake,89,,normal,RSSSF
+2009-10-0065,Newtown United,Timothy Francis,83,,normal,RSSSF
+2009-10-0065,Newtown United,Kennedy Isles,85,,normal,RSSSF
+2009-10-0065,Newtown United,Vincent Sutton,88,,normal,RSSSF
+2009-10-0066,Newtown United,Orlando Mitcham,67,,normal,RSSSF
+2009-10-0066,Newtown United,Zevon Archibald,88,,normal,RSSSF
+2009-10-0067,St. Peter's,Kirkland Harris,6,,normal,RSSSF
+2009-10-0067,St. Peter's,Aiden Nurse,42,,normal,RSSSF
+2009-10-0068,Garden Hotspurs,Shawn Williams,14,,penalti,RSSSF
+2009-10-0069,Village Superstars,Kishawn Liburd,3,,normal,RSSSF
+2009-10-0069,Village Superstars,Devaughn Elliott,44,,normal,RSSSF
+2009-10-0069,St. Paul's United,Joash Leader,25,,normal,RSSSF
+2009-10-0069,St. Paul's United,Kevin Benjamin,86,,normal,RSSSF
+2009-10-0072,Garden Hotspurs,Shaquille Adams,52,,normal,RSSSF
+2009-10-0072,St. Peter's,Jason Prince,46,,normal,RSSSF
+2009-10-0073,Mantab,Ehjason Henry,30,,normal,RSSSF
+2009-10-0073,St. Paul's United,Kevin Benjamin,45,,normal,RSSSF
+2009-10-0074,Challengers United,Hazon Marshall,10,,normal,RSSSF
+2009-10-0074,Challengers United,Hazon Marshall,80,,normal,RSSSF
+2009-10-0074,Challengers United,Hazon Marshall,85,,normal,RSSSF
+2009-10-0074,Challengers United,Attis Hughes,43,,normal,RSSSF
+2009-10-0074,Challengers United,Attis Hughes,51,,normal,RSSSF
+2009-10-0074,Challengers United,Attis Hughes,57,,normal,RSSSF
+2009-10-0074,Challengers United,Attis Hughes,83,,normal,RSSSF
+2009-10-0076,Challengers United,Keith Browne,3,,normal,RSSSF
+2009-10-0076,Challengers United,Sheldon Doyling,23,,normal,RSSSF
+2009-10-0076,Challengers United,Sheldon Doyling,42,,normal,RSSSF
+2009-10-0076,Challengers United,Sheldon Doyling,75,,normal,RSSSF
+2009-10-0076,Challengers United,Attis Hughes,45,,normal,RSSSF
+2009-10-0076,Challengers United,Kayain Boynes,50,,normal,RSSSF
+2009-10-0076,Clarence Fitzroy Bryant College,Kassal Greene,21,,normal,RSSSF
+2009-10-0076,Clarence Fitzroy Bryant College,Kanalli Armstrong,85,,normal,RSSSF
+2009-10-0077,Village Superstars,Kelston Chumney,5,,contra,RSSSF
+2009-10-0077,Village Superstars,Bradley Williams,38,,normal,RSSSF
+2009-10-0077,Village Superstars,Stephen Clarke,75,,normal,RSSSF
+2009-10-0077,Village Superstars,Daryl Challenger,86,,normal,RSSSF
+2009-10-0079,Conaree,Errol O'Loughlin,50,,penalti,RSSSF
+2009-10-0079,Mantab,Ehjayson Henry,46,,normal,RSSSF
+2009-10-0080,St. Paul's United,Kishorn Ward,37,,normal,RSSSF
+2009-10-0080,St. Paul's United,Kishorn Ward,87,,normal,RSSSF
+2009-10-0080,St. Paul's United,Jahren Leader,44,,normal,RSSSF
+2009-10-0082,Village Superstars,Stephen Clark,18,,normal,RSSSF
+2009-10-0082,Village Superstars,Stephen Clark,54,,normal,RSSSF
+2009-10-0082,Village Superstars,Stephen Clark,73,,normal,RSSSF
+2009-10-0082,Village Superstars,Kishawn Liburd,29,,normal,RSSSF
+2009-10-0083,St. Paul's United,Kishorne Ward,34,,normal,RSSSF
+2009-10-0083,Newtown United,Alexis Saddler,11,,normal,RSSSF
+2009-10-0084,Washington Archibald High School,Irandy Byron,52,,normal,RSSSF
+2009-10-0084,Clarence Fitzroy Bryant College,Kassal Greene,85,,normal,RSSSF
+2009-10-0086,St. Peter's,Aiden Nurse,12,,normal,RSSSF
+2009-10-0086,St. Peter's,Aiden Nurse,49,,normal,RSSSF
+2009-10-0086,St. Peter's,Aiden Nurse,66,,normal,RSSSF
+2009-10-0086,St. Peter's,BJ Tuckett,26,,normal,RSSSF
+2009-10-0086,St. Peter's,BJ Tuckett,60,,normal,RSSSF
+2009-10-0086,St. Peter's,BJ Tuckett,72,,normal,RSSSF
+2009-10-0086,St. Peter's,Kirkland Harris,31,,normal,RSSSF
+2009-10-0086,St. Peter's,Kareem Harris,45,,normal,RSSSF
+2009-10-0086,St. Peter's,Delroy Barzey,65,,normal,RSSSF
+2009-10-0086,St. Peter's,Diones Steven,77,,normal,RSSSF
+2009-10-0086,St. Peter's,Kareem Galloway,81,,normal,RSSSF
+2009-10-0086,St. Peter's,Kareem Galloway,83,,normal,RSSSF
+2009-10-0086,St. Peter's,Clyde Morris,88,,normal,RSSSF
+2009-10-0087,Garden Hotspurs,Shaquille Adams,25,,normal,RSSSF
+2009-10-0087,Garden Hotspurs,Rovan Wigley,55,,normal,RSSSF
+2009-10-0088,Newtown United,Oldain Powell,61,,normal,RSSSF
+2009-10-0088,Village Superstars,Kishawn Liburd,51,,normal,RSSSF
+2009-10-0091,Newtown United,Alexis Saddler,55,,normal,RSSSF
+2009-10-0091,Newtown United,Kiethroy Richards,79,,normal,RSSSF
+2009-10-0091,Newtown United,Malivia Harris,90,,normal,RSSSF
+2009-10-0092,St. Peter's,Ashton Davis,26,,normal,RSSSF
+2009-10-0093,St. Paul's United,George Isaac,47,,penalti,RSSSF
+2009-10-0093,St. Paul's United,Javiem Blanchette,59,,normal,RSSSF
+2009-10-0094,Newtown United,Ian Lake,17,,normal,RSSSF
+2009-10-0094,Newtown United,Kiethroy Richards,57,,normal,RSSSF
+2009-10-0094,Newtown United,Orlando Mitchum,79,,normal,RSSSF
+2009-10-0095,Conaree,Sean Martin,62,,normal,RSSSF
+2009-10-0095,St. Peter's,Aiden Nurse,4,,normal,RSSSF
+2009-10-0095,St. Peter's,Dionis Stevens,30,,normal,RSSSF
+2009-10-0096,Newtown United,Ian Lake,50,,normal,RSSSF
+2009-10-0096,Newtown United,Alexis Saddler,54,,normal,RSSSF
+2009-10-0096,St. Paul's United,George Isaac,31,,normal,RSSSF
+2009-10-0096,St. Paul's United,Jahren Leader,64,,normal,RSSSF
+2009-10-0097,Newtown United,Kiethroy Richards,35,,normal,RSSSF
+2009-10-0097,Newtown United,Kennedy Isles,48,,normal,RSSSF
+2009-10-0097,Newtown United,Alexis Saddler,54,,normal,RSSSF
+2009-10-0098,St. Peter's,Kirkland Harris,1,,normal,RSSSF
+2009-10-0098,Newtown United,Orlando Mitchum,26,,normal,RSSSF
+2009-10-0098,Newtown United,Ian Lake,31,,normal,RSSSF
+2009-10-0098,Newtown United,Jason Isaac,77,,normal,RSSSF
+2009-10-0098,Newtown United,Zevon Archibald,80,,normal,RSSSF
+2010-11-0001,St. Thomas Trinity Strikers,Miguel Crawford,21,,normal,RSSSF
+2010-11-0001,St. Thomas Trinity Strikers,Jervin Davis,67,,normal,RSSSF
+2010-11-0001,Village Superstars,Allister Warner,81,,normal,RSSSF
+2010-11-0001,Village Superstars,Dahjal Kelly,89,,normal,RSSSF
+2010-11-0003,Garden Hotspurs,Glendford Percival,,,normal,RSSSF
+2010-11-0003,Garden Hotspurs,Glendford Percival,,,normal,RSSSF
+2010-11-0003,Garden Hotspurs,Rovan Wigley,,,normal,RSSSF
+2010-11-0003,Mantab,Jermaine Carey,20,,normal,RSSSF
+2010-11-0004,St. Paul's United,George Isaac,11,,normal,RSSSF
+2010-11-0004,St. Paul's United,Terrance Warde,62,,normal,RSSSF
+2010-11-0005,Conaree,Shawn Martin,10,,normal,RSSSF
+2010-11-0005,Conaree,Imron Ponteen,41,,normal,RSSSF
+2010-11-0005,Conaree,Imron Ponteen,77,,normal,RSSSF
+2010-11-0005,Conaree,Marvin Charles,48,,normal,RSSSF
+2010-11-0005,Conaree,Kadeen Lewis,62,,normal,RSSSF
+2010-11-0005,Challengers United,Tyrone James,,,normal,RSSSF
+2010-11-0006,Newtown United,Orlando Mitcham,22,,normal,RSSSF
+2010-11-0006,Newtown United,Orlando Mitcham,33,,normal,RSSSF
+2010-11-0006,Newtown United,Orlando Mitcham,53,,normal,RSSSF
+2010-11-0006,Newtown United,Zevon Archibald,57,,normal,RSSSF
+2010-11-0006,St. Thomas Trinity Strikers,Azeem James,17,,normal,RSSSF
+2010-11-0006,St. Thomas Trinity Strikers,Philmore Powell,46,,normal,RSSSF
+2010-11-0007,St. Paul's United,Terrence Warde,21,,normal,RSSSF
+2010-11-0007,St. Paul's United,Joash Leader,43,,normal,RSSSF
+2010-11-0007,Garden Hotspurs,Sherwin Allen,60,,normal,RSSSF
+2010-11-0008,St. Peter's,Rodell Clarke,44,,normal,RSSSF
+2010-11-0008,St. Peter's,Kirkland Harris,75,,normal,RSSSF
+2010-11-0008,St. Peter's,Kirkland Harris,80,,normal,RSSSF
+2010-11-0008,Conaree,Byon Morson,56,,normal,RSSSF
+2010-11-0008,Conaree,Kadeem Lewis,89,,normal,RSSSF
+2010-11-0009,Mantab,Kirae Jarvis,44,,normal,RSSSF
+2010-11-0009,Mantab,Kelvon Harris,53,,normal,RSSSF
+2010-11-0009,St. Thomas Trinity Strikers,Quincy Marsham,35,,normal,RSSSF
+2010-11-0009,St. Thomas Trinity Strikers,Azeem James,76,,normal,RSSSF
+2010-11-0009,St. Thomas Trinity Strikers,Lesimba Challenger,90,,normal,RSSSF
+2010-11-0010,Conaree,Imron Ponteen,50,,normal,RSSSF
+2010-11-0010,Conaree,Michael Samuel,67,,normal,RSSSF
+2010-11-0010,Conaree,Errol O'Loughlin,73,,normal,RSSSF
+2010-11-0010,Garden Hotspurs,Andre Matthew,67,,normal,RSSSF
+2010-11-0011,St. Paul's United,Terrance Warde,40,,normal,RSSSF
+2010-11-0011,St. Paul's United,Stenneth Weekes,,,normal,RSSSF
+2010-11-0011,St. Paul's United,Stenneth Weekes,,,normal,RSSSF
+2010-11-0012,Newtown United,Zevan Archibald,23,,normal,RSSSF
+2010-11-0012,Newtown United,Zevan Archibald,35,,normal,RSSSF
+2010-11-0012,Newtown United,Jason Isaac,42,,normal,RSSSF
+2010-11-0012,Newtown United,Alexis Saddler,,,normal,RSSSF
+2010-11-0013,Challengers United,Hazon Marsham,90,,normal,RSSSF
+2010-11-0013,St. Thomas Trinity Strikers,Azeem James,24,,normal,RSSSF
+2010-11-0013,St. Thomas Trinity Strikers,Azeem James,52,,normal,RSSSF
+2010-11-0016,Garden Hotspurs,Tishan Hanley,5,,normal,RSSSF
+2010-11-0016,Garden Hotspurs,Tiran Hanley,33,,normal,RSSSF
+2010-11-0016,Village Superstars,Alister Warner,57,,normal,RSSSF
+2010-11-0017,St. Thomas Trinity Strikers,Jervain Davis,86,,normal,RSSSF
+2010-11-0018,St. Paul's United,Darren Challenger,2,,normal,RSSSF
+2010-11-0020,St. Paul's United,Kishorne Warde,42,,normal,RSSSF
+2010-11-0020,St. Paul's United,Kishorne Warde,55,,normal,RSSSF
+2010-11-0020,St. Paul's United,Terrence Warde,52,,normal,RSSSF
+2010-11-0020,Conaree,Errol O'Loughlin,34,,normal,RSSSF
+2010-11-0020,Conaree,Errol O'Loughlin,61,,normal,RSSSF
+2010-11-0021,Garden Hotspurs,Ray Clarke,65,,normal,RSSSF
+2010-11-0021,Garden Hotspurs,Tishan Hanley,83,,normal,RSSSF
+2010-11-0021,Newtown United,Akeem Francis,53,,normal,RSSSF
+2010-11-0021,Newtown United,Malivia Harris,85,,normal,RSSSF
+2010-11-0021,Newtown United,Kadeem Inniss,88,,normal,RSSSF
+2010-11-0022,Challengers United,Tevorn James,28,,normal,RSSSF
+2010-11-0022,Challengers United,Hazon Marsham,47,,penalti,RSSSF
+2010-11-0022,St. Peter's,Kieron Phillip,36,,normal,RSSSF
+2010-11-0022,St. Peter's,Dionese Steven,77,,normal,RSSSF
+2010-11-0022,St. Peter's,Kimaree Armstrong,88,,normal,RSSSF
+2010-11-0023,Conaree,Imron Ponteen,44,,normal,RSSSF
+2010-11-0023,Village Superstars,Steven Clarke,32,,normal,RSSSF
+2010-11-0024,St. Thomas Trinity Strikers,Kendale Liburd,48,,normal,RSSSF
+2010-11-0024,St. Thomas Trinity Strikers,Javan Huggins,70,,normal,RSSSF
+2010-11-0024,Garden Hotspurs,Tishan Hanley,45,,normal,RSSSF
+2010-11-0025,Mantab,Edeem Huggins,45,,normal,RSSSF
+2010-11-0025,Mantab,Edeem Huggins,59,,normal,RSSSF
+2010-11-0025,St. Paul's United,Josh Leader,8,,normal,RSSSF
+2010-11-0026,St. Paul's United,Deshawn Francis,23,,normal,RSSSF
+2010-11-0026,St. Paul's United,George Isaac,77,,normal,RSSSF
+2010-11-0027,St. Peter's,Dionese Stevens,88,,normal,RSSSF
+2010-11-0027,St. Peter's,Dionese Stevens,89,,normal,RSSSF
+2010-11-0028,Mantab,Jermaine Carey,39,,normal,RSSSF
+2010-11-0029,Newtown United,Zevon Archibald,4,,normal,RSSSF
+2010-11-0029,Conaree,Imron Ponteen,17,,normal,RSSSF
+2010-11-0029,Conaree,Michael Samuel,75,,normal,RSSSF
+2010-11-0030,Challengers United,Shawn Williams,83,,contra,RSSSF
+2010-11-0030,Garden Hotspurs,Tiran Hanley,47,,normal,RSSSF
+2010-11-0030,Garden Hotspurs,Tiran Hanley,53,,penalti,RSSSF
+2010-11-0030,Garden Hotspurs,Tiran Hanley,88,,normal,RSSSF
+2010-11-0030,Garden Hotspurs,Sherwin Allen,63,,normal,RSSSF
+2010-11-0030,Garden Hotspurs,Rovan Wigley,78,,normal,RSSSF
+2010-11-0031,St. Peter's,Kieron Phillip,60,,normal,RSSSF
+2010-11-0032,Village Superstars,Alister Warner,12,,normal,RSSSF
+2010-11-0032,Village Superstars,Steven Clarke,44,,normal,RSSSF
+2010-11-0032,St. Paul's United,Terrance Warde,45,,normal,RSSSF
+2010-11-0032,St. Paul's United,Josh Leader,64,,penalti,RSSSF
+2010-11-0033,St. Thomas Trinity Strikers,Azeem James,44,,normal,RSSSF
+2010-11-0033,Conaree,Imron Ponteen,28,,normal,RSSSF
+2010-11-0033,Conaree,Imron Ponteen,40,,normal,RSSSF
+2010-11-0033,Conaree,Errol O'Loughlin,64,,penalti,RSSSF
+2010-11-0033,Conaree,Byon Morson,66,,normal,RSSSF
+2010-11-0033,Conaree,Austin Lewis,80,,normal,RSSSF
+2010-11-0034,Mantab,Eldean Huggins,55,,normal,RSSSF
+2010-11-0034,Newtown United,Orlando Mitcham,31,,normal,RSSSF
+2010-11-0034,Newtown United,Alexis Saddler,65,,normal,RSSSF
+2010-11-0035,Village Superstars,Kishawn Liburd,37,,normal,RSSSF
+2010-11-0035,Village Superstars,Kishawn Liburd,87,,normal,RSSSF
+2010-11-0035,St. Peter's,BJ Tuckett,29,,normal,RSSSF
+2010-11-0037,Challengers United,Ansel Revan,8,,normal,RSSSF
+2010-11-0037,St. Peter's,B.J Tuckette,55,,normal,RSSSF
+2010-11-0038,Conaree,Imron Ponteen,28,,normal,RSSSF
+2010-11-0038,Conaree,Imron Ponteen,29,,normal,RSSSF
+2010-11-0038,Conaree,Austin Lewis,33,,normal,RSSSF
+2010-11-0038,Conaree,Erol O'Loughlin,43,,normal,RSSSF
+2010-11-0038,Mantab,Christanja Carey,26,,normal,RSSSF
+2010-11-0038,Mantab,Christanja Carey,77,,normal,RSSSF
+2010-11-0039,St. Paul's United,Terrance Ward,13,,normal,RSSSF
+2010-11-0039,St. Paul's United,Kishorn Ward,76,,normal,RSSSF
+2010-11-0041,Garden Hotspurs,Tishan Hanley,23,,normal,RSSSF
+2010-11-0041,Garden Hotspurs,Tishan Hanley,57,,normal,RSSSF
+2010-11-0041,Garden Hotspurs,Tishan Hanley,63,,normal,RSSSF
+2010-11-0042,Village Superstars,Devaughn Elliott,24,,normal,RSSSF
+2010-11-0042,Village Superstars,Devaughn Elliott,66,,normal,RSSSF
+2010-11-0042,Village Superstars,Ajah Berkeley,36,,normal,RSSSF
+2010-11-0042,Village Superstars,Kishawn Liburd,68,,normal,RSSSF
+2010-11-0042,Village Superstars,Steven Clarke,77,,normal,RSSSF
+2010-11-0045,Village Superstars,Ajah Berkley,65,,normal,RSSSF
+2010-11-0046,St. Paul's United,Terrence Warde,60,,normal,RSSSF
+2010-11-0046,St. Paul's United,Terrence Warde,64,,normal,RSSSF
+2010-11-0046,St. Paul's United,Josh Leader,90,,normal,RSSSF
+2010-11-0053,Garden Hotspurs,Shervin Allen,12,,normal,RSSSF
+2010-11-0053,Garden Hotspurs,Valmon Jeffers,17,,normal,RSSSF
+2010-11-0053,Garden Hotspurs,Tiran Hanley,27,,normal,RSSSF
+2010-11-0053,Newtown United,Ian Lake,52,,normal,RSSSF
+2010-11-0053,Newtown United,Alexis Saddler,62,,normal,RSSSF
+2010-11-0054,Conaree,Erol O'Loughlin,84,,normal,RSSSF
+2010-11-0055,St. Paul's United,Thrizen Leader,8,,normal,RSSSF
+2010-11-0055,St. Paul's United,Kervin Benjamin,13,,normal,RSSSF
+2010-11-0055,St. Paul's United,George Isaac,37,,normal,RSSSF
+2010-11-0055,St. Paul's United,Terrence Ward,39,,normal,RSSSF
+2010-11-0055,St. Peter's,Alton Brookes,5,,normal,RSSSF
+2010-11-0055,St. Peter's,Kurkland Harris,34,,normal,RSSSF
+2010-11-0057,St. Peter's,Jashan Liburd,76,,normal,RSSSF
+2010-11-0058,St. Thomas Trinity Strikers,Quincy Marsham,26,,normal,RSSSF
+2010-11-0058,St. Thomas Trinity Strikers,Azeem James,33,,normal,RSSSF
+2010-11-0058,St. Thomas Trinity Strikers,Kendale Liburd,49,,normal,RSSSF
+2010-11-0058,St. Thomas Trinity Strikers,Dornel Bernier,62,,normal,RSSSF
+2010-11-0058,St. Thomas Trinity Strikers,Kieth Browne,87,,normal,RSSSF
+2010-11-0058,St. Peter's,Kirkland Harris,22,,normal,RSSSF
+2010-11-0058,St. Peter's,Kirkland Harris,45,,normal,RSSSF
+2010-11-0059,St. Paul's United,Darryl Challenger,22,,normal,RSSSF
+2010-11-0059,St. Paul's United,George Isaac,45,,normal,RSSSF
+2010-11-0059,Conaree,Lionel Morson,83,,normal,RSSSF
+2010-11-0060,Village Superstars,Devaughn Elliott,20,,normal,RSSSF
+2010-11-0060,Village Superstars,Ajah Berkeley,43,,normal,RSSSF
+2010-11-0061,St. Peter's,Jerome Richards,39,,normal,RSSSF
+2010-11-0061,Conaree,Michael Samuel,3,,normal,RSSSF
+2010-11-0061,Conaree,Justin Condrington,13,,normal,RSSSF
+2010-11-0061,Conaree,Lionel Morson,45,,normal,RSSSF
+2010-11-0062,St. Paul's United,Josh Leader,86,,normal,RSSSF
+2010-11-0062,Garden Hotspurs,Tiran Hanley,10,,penalti,RSSSF
+2010-11-0063,Newtown United,Shashi Isaac,69,,normal,RSSSF
+2010-11-0063,Newtown United,Zevon Archibald,81,,normal,RSSSF
+2010-11-0063,Newtown United,Jermaine Battice,88,,normal,RSSSF
+2010-11-0064,Mantab,Nigel Browne,14,,normal,RSSSF
+2010-11-0064,Mantab,Nigel Browne,58,,normal,RSSSF
+2010-11-0064,Challengers United,Anthony Grant,61,,normal,RSSSF
+2010-11-0066,St. Thomas Trinity Strikers,Azeem James,25,,penalti,RSSSF
+2010-11-0066,St. Thomas Trinity Strikers,Lesimba Challenger,79,,normal,RSSSF
+2010-11-0068,Village Superstars,Devaughn Elliott,41,,normal,RSSSF
+2010-11-0068,Village Superstars,Devaughn Elliott,85,,normal,RSSSF
+2010-11-0069,Newtown United,Shashi Isaac,10,,normal,RSSSF
+2010-11-0069,Newtown United,Shashi Isaac,44,,normal,RSSSF
+2010-11-0069,St. Peter's,Kareem Harris,38,,normal,RSSSF
+2010-11-0069,St. Peter's,Kirkland Harris,85,,normal,RSSSF
+2010-11-0070,St. Paul's United,Terrence Warde,34,,normal,RSSSF
+2010-11-0070,St. Paul's United,Terrence Warde,60,,normal,RSSSF
+2010-11-0071,St. Thomas Trinity Strikers,Azeem James,56,,normal,RSSSF
+2010-11-0071,Newtown United,Zevon Archibald,65,,penalti,RSSSF
+2010-11-0072,Newtown United,Kevon Browne,37,,normal,RSSSF
+2010-11-0072,Newtown United,Jason Isaac,43,,normal,RSSSF
+2010-11-0072,Newtown United,Alexis Saddler,48,,normal,RSSSF
+2010-11-0072,Newtown United,Ian Lake,65,,penalti,RSSSF
+2010-11-0072,Newtown United,Dylon Ferdinand,81,,normal,RSSSF
+2010-11-0072,Challengers United,Hazon Marshall,31,,normal,RSSSF
+2010-11-0072,Challengers United,Jardarne Browne,84,,normal,RSSSF
+2010-11-0073,St. Peter's,Alton Brookes,71,,normal,RSSSF
+2010-11-0073,St. Peter's,Delroy Barzey,81,,normal,RSSSF
+2010-11-0074,Village Superstars,Devaughn Elliinute,3,,normal,RSSSF
+2010-11-0074,Village Superstars,Alister Warner,63,,normal,RSSSF
+2010-11-0074,Village Superstars,Alister Warner,75,,normal,RSSSF
+2010-11-0074,St. Paul's United,Jahren Leader,27,,normal,RSSSF
+2010-11-0074,St. Paul's United,Joash Leader,,,normal,RSSSF
+2010-11-0075,Conaree,Kadeem Lewis,11,,normal,RSSSF
+2010-11-0075,Conaree,Errol O'loughlin,84,,normal,RSSSF
+2010-11-0076,Newtown United,Timothy Francis,45,,normal,RSSSF
+2010-11-0076,Newtown United,Kevon Browne,47,,normal,RSSSF
+2010-11-0076,Newtown United,Jason Isaac,75,,normal,RSSSF
+2010-11-0078,St. Paul's United,Terrence Warde,43,,normal,RSSSF
+2010-11-0079,Garden Hotspurs,Tishan Hanley,40,,normal,RSSSF
+2010-11-0079,Garden Hotspurs,Tishan Hanley,82,,normal,RSSSF
+2010-11-0079,Garden Hotspurs,Tishan Hanley,83,,normal,RSSSF
+2010-11-0079,Garden Hotspurs,Rowan Wigley,55,,normal,RSSSF
+2010-11-0079,Garden Hotspurs,Rowan Wigley,66,,normal,RSSSF
+2010-11-0079,Garden Hotspurs,Rowan Wigley,69,,normal,RSSSF
+2010-11-0079,Garden Hotspurs,Ray Clarke,55,,normal,RSSSF
+2010-11-0079,Garden Hotspurs,Tiran Hanley,90,,normal,RSSSF
+2010-11-0080,Conaree,Austin Lewis,19,,normal,RSSSF
+2010-11-0080,Conaree,Kadeem Lewis,47,,normal,RSSSF
+2010-11-0080,Village Superstars,AJah Berkeley,21,,penalti,RSSSF
+2010-11-0089,Newtown United,Kevon Browne,90,,normal,RSSSF
+2010-11-0090,St. Paul's United,Kevin Benjamin,20,,normal,RSSSF
+2010-11-0090,St. Paul's United,Terrance Ward,61,,normal,RSSSF
+2010-11-0090,Mantab,Jermaine Carey,16,,normal,RSSSF
+2010-11-0091,Village Superstars,Devaughn Elliott,15,,penalti,RSSSF
+2010-11-0091,Village Superstars,Devaughn Elliott,77,,normal,RSSSF
+2010-11-0091,Village Superstars,Steven Clarke,58,,normal,RSSSF
+2010-11-0091,Village Superstars,Joey Jeffers,75,,normal,RSSSF
+2010-11-0091,Mantab,Kirea James,88,,penalti,RSSSF
+2010-11-0092,Conaree,Lamar Peart,54,,normal,RSSSF
+2010-11-0092,Conaree,Stedroy Charles,90,,normal,RSSSF
+2010-11-0092,Garden Hotspurs,Rowan Wigley,66,,normal,RSSSF
+2010-11-0092,Garden Hotspurs,Glenford Percival,73,,normal,RSSSF
+2010-11-0093,St. Thomas Trinity Strikers,Miquel Crawford,37,,normal,RSSSF
+2010-11-0093,St. Thomas Trinity Strikers,Glenson Burke,86,,normal,RSSSF
+2010-11-0095,Village Superstars,Alister Warner,13,,normal,RSSSF
+2010-11-0095,Village Superstars,Devaughn Elliott,22,,normal,RSSSF
+2010-11-0095,Village Superstars,Travis Sommersall,31,,normal,RSSSF
+2010-11-0095,Village Superstars,Travis Sommersall,61,,normal,RSSSF
+2010-11-0095,Village Superstars,Travis Sommersall,75,,normal,RSSSF
+2010-11-0095,Village Superstars,Kaya Hendrickson,83,,normal,RSSSF
+2010-11-0096,Garden Hotspurs,Rovan Wigley,72,,normal,RSSSF
+2010-11-0096,St. Paul's United,George Issac,29,,normal,RSSSF
+2010-11-0096,St. Paul's United,Anthony Caines,54,,normal,RSSSF
+2010-11-0097,St. Peter's,Kurkland Harris,7,,normal,RSSSF
+2010-11-0097,St. Peter's,Kurkland Harris,75,,normal,RSSSF
+2010-11-0097,St. Peter's,Delroy Barzey,20,,normal,RSSSF
+2010-11-0097,St. Peter's,Kareem Harris,70,,penalti,RSSSF
+2010-11-0097,St. Peter's,Dennis Stevens,82,,normal,RSSSF
+2010-11-0098,Village Superstars,Zicomo Condor,29,,normal,RSSSF
+2010-11-0098,Newtown United,Ian Lake,72,,normal,RSSSF
+2010-11-0099,St. Paul's United,Rommel Francis,73,,penalti,RSSSF
+2010-11-0099,St. Thomas Trinity Strikers,Dornel Bernier,26,,normal,RSSSF
+2010-11-0099,St. Thomas Trinity Strikers,Azeem James,74,,normal,RSSSF
+2010-11-0100,Conaree,Andy Samuel,39,,normal,RSSSF
+2010-11-0100,Conaree,Andy Samuel,45,,penalti,RSSSF
+2010-11-0100,Conaree,Errol O'loughlin,80,,normal,RSSSF
+2010-11-0100,Mantab,Jermaine Carey,20,,normal,RSSSF
+2010-11-0101,Garden Hotspurs,Glenford Percival,33,,normal,RSSSF
+2010-11-0101,Garden Hotspurs,Tishan Hanley,56,,normal,RSSSF
+2010-11-0101,Mantab,Christanza Carey,39,,normal,RSSSF
+2010-11-0101,Mantab,Kenston Alford,53,,normal,RSSSF
+2010-11-0102,Conaree,Errol O'Loughlin,57,,normal,RSSSF
+2010-11-0102,St. Thomas Trinity Strikers,Dornell Bernier,62,,normal,RSSSF
+2010-11-0109,Newtown United,Earl Jones,11,,normal,RSSSF
+2010-11-0109,Conaree,Ashton Davis,85,,normal,RSSSF
+2010-11-0110,St. Paul's United,Terrence Ward,35,,normal,RSSSF
+2010-11-0110,Village Superstars,Alister Warner,59,,normal,RSSSF
+2010-11-0111,St. Paul's United,Marvin Buchanan,30,,normal,RSSSF
+2010-11-0112,Newtown United,Ian Lake,23,,normal,RSSSF
+2010-11-0112,Village Superstars,Shaquille Pringle,55,,normal,RSSSF
+2010-11-0112,Village Superstars,Travis Sommersall,74,,normal,RSSSF
+2010-11-0113,Conaree,Errol O'loughlin,18,,normal,RSSSF
+2010-11-0113,Conaree,Irandy Byron,60,,normal,RSSSF
+2010-11-0113,Village Superstars,Kayan Hendrickson,13,,normal,RSSSF
+2010-11-0113,Village Superstars,Travis Sommersall,35,,normal,RSSSF
+2010-11-0113,Village Superstars,Steven Clarke,53,,normal,RSSSF
+2010-11-0114,St. Paul's United,Javiem Blanchette,37,,normal,RSSSF
+2010-11-0115,St. Paul's United,Terrence Ward,65,,normal,RSSSF
+2010-11-0115,Village Superstars,Kaju Hendrickson,43,,normal,RSSSF
+2010-11-0115,Village Superstars,Lawrence Jeffers,75,,normal,RSSSF
+2010-11-0116,Village Superstars,Jevon Francis,65,,normal,RSSSF
+2010-11-0116,St. Paul's United,George Isaac,43,,normal,RSSSF
+2010-11-0116,St. Paul's United,Josh Leader,68,,normal,RSSSF
+2010-11-0117,Village Superstars,Lawrence Berkely,62,,normal,RSSSF
+2010-11-0117,Village Superstars,Alister Warner,85,,normal,RSSSF
+2010-11-0117,Village Superstars,Jevon Francis,89,,normal,RSSSF
+2011-12-0007,Newtown United,Ian Lake,25,,normal,RSSSF
+2011-12-0007,Newtown United,Shashi Isaac,57,,normal,RSSSF
+2011-12-0008,Newtown United,Alexis Saddler,4,,normal,RSSSF
+2011-12-0008,Newtown United,Ian Lake,80,,normal,RSSSF
+2012-13-0098,Conaree,Andy Liburd,89,,normal,RSSSF
+2014-15-0136,Conaree,Glenroy Samuel,76,,normal,RSSSF
+2014-15-0137,St. Paul's United,Keithroy Freeman,8,,normal,RSSSF
+2014-15-0137,Village Superstars,Kimaree Rogers,44,,normal,RSSSF
+2014-15-0138,Conaree,Tristan Samuel,42,,normal,RSSSF
+2014-15-0138,Conaree,Keshorne Warde,90,2,normal,RSSSF
+2014-15-0138,Conaree,Errol O'Loughlin,90,3,normal,RSSSF
+2014-15-0138,Village Superstars,Kimaree Rogers,26,,normal,RSSSF
+2014-15-0138,Village Superstars,Kimaree Rogers,33,,normal,RSSSF
+2014-15-0139,St. Paul's United,Joash Leader,60,,normal,RSSSF
+2014-15-0139,St. Paul's United,Julian Benjamin,64,,normal,RSSSF
+2014-15-0139,St. Peter's,Dionis Stevens,71,,normal,RSSSF
+2014-15-0140,Village Superstars,Gevaune Amory,59,,normal,RSSSF
+2014-15-0140,Village Superstars,Gevaune Amory,75,,normal,RSSSF
+2014-15-0141,St. Paul's United,Keithroy Freeman,50,,penalti,RSSSF
+2014-15-0141,St. Paul's United,Rasheed Hodge,77,,normal,RSSSF
+2014-15-0141,Conaree,Keshorne Warde,27,,normal,RSSSF
+2014-15-0142,Conaree,Glenroy Samuel,4,,normal,RSSSF
+2014-15-0142,St. Paul's United,Keithroy Freeman,21,,normal,RSSSF
+2014-15-0142,St. Paul's United,Darren Caines,26,,normal,RSSSF
+2014-15-0142,St. Paul's United,Joash Leader,45,,normal,RSSSF
+2014-15-0143,St. Paul's United,Keithroy Freeman,30,,normal,RSSSF
+2017-18-0143,Conaree,Errol O'Loughlin,10,,normal,RSSSF
+2017-18-0143,Village Superstars,Raheem Francis,4,,normal,RSSSF
+2017-18-0143,Village Superstars,Tahir Hanley,82,,normal,RSSSF
+2017-18-0143,Village Superstars,Kimaree Rogers,88,,normal,RSSSF
+2021-22-0148,St. Paul's United,Keithroy Freeman,82,,normal,RSSSF
+2021-22-0149,St. Paul's United,Keithroy Freeman,21,,normal,RSSSF
+2021-22-0149,St. Paul's United,Keithroy Freeman,51,,normal,RSSSF
+2021-22-0149,St. Paul's United,Keithroy Freeman,88,,normal,RSSSF
+2021-22-0149,St. Paul's United,Kalonji Clark,41,,normal,RSSSF
+2021-22-0149,St. Paul's United,Petrez Williams,80,,normal,RSSSF
+2021-22-0149,Conaree,Petrez Williams,66,,contra,RSSSF
