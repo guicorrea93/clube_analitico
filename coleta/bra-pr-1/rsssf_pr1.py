@@ -204,6 +204,16 @@ def _sem_copia_1963(t: str) -> str:
 rsssf.CORRECOES["pr1963.htm"].insert(0, (_guarani_norte("TURNO NORTE VELHO", "TURNO NORTE NOVO"), None,
                                          "o Guarani da Zona Norte Velho é o de Bandeirantes (RC5-102)"))
 rsssf.CORRECOES["pr1963.htm"].insert(0, (_sem_copia_1963, None, "cópia dos jogos do Norte Velho no Norte Novo"))
+# 1961 e 1962: o "Operario (Cambara)" da Zona Norte Velho é o CER Operário de Cambará, não o Operário Ferroviário de Ponta
+# Grossa da Zona Sul; o leitor tirava a cidade dos parênteses e juntava os dois (RC5-009). Vira "Operário Cambará"
+# (importar.NOME_ANO)
+for _arq in ("pr1961.htm", "pr1962.htm"):
+    rsssf.CORRECOES[_arq].insert(0, (r"\bOper[aá]rio ?\(Cambar[aá]\)", "Operário Cambará",
+                                     "o Operário da Zona Norte Velho é o de Cambará (RC5-009)"))
+# 1961: o 4º jogo da final da Zona Sul (17/12, Coritiba 1-1 Operário, prorrogação 0-0) tinha a nota do título colada na
+# linha e o leitor perdia o jogo (o Operário ficava com 35 dos 36 jogos da tabela da página)
+rsssf.CORRECOES["pr1961.htm"].insert(0, (r"(Coritiba[ \t]+1-1 Operario)[ \t]+Prorrogacao: 0-0[ \t]*$", r"\1  [aet 0-0]",
+                                         "prorrogação colada no 4º jogo da final da Zona Sul"))
 
 MESES_PT ="jan fev mar abr mai jun jul ago set out nov dez".split()
 

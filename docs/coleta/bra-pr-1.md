@@ -65,8 +65,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1958 | RSSSF | 11 | 110 (0) | 401 | 0 | 1 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1959 | RSSSF | 19 | 177 (0) | 681 | 0 | 1 / 5 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1960 | RSSSF | 25 | 313 (0) | 1073 | 0 | 1 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF | 36 | 433 (0) | 1441 | 0 | 1 / 10 | Comercial-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1962 | RSSSF | 37 | 441 (0) | 1585 | 0 | 3 / 8 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF | 37 | 434 (0) | 1443 | 0 | 2 / 9 | Comercial-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1962 | RSSSF | 38 | 441 (0) | 1585 | 0 | 3 / 8 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1963 | RSSSF | 35 | 390 (0) | 1347 | 0 | 3 / 5 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF | 36 | 360 (0) | 1169 | 0 | 3 / 6 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF + ogol | 30 | 431 (2) | 1411 | 0 | 0 / 7 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -937,8 +937,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase única / ZONA SUL - 1º: Iraty tabela [14, 6, 3, 5, 17, 18] jogos [14, 5, 3, 6, 17, 18] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / ZONA SUL - 1º: Palestra Itália tabela [14, 2, 2, 10, 16, 31] jogos [14, 3, 2, 9, 16, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / ZONA SUL - 2º: Seleto tabela [14, 5, 1, 8, 22, 26] jogos [14, 5, 1, 8, 21, 25] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — duas primeiras partidas da decisão / -: Coritiba tabela [28, 18, 7, 3, 72, 23] jogos [31, 19, 8, 4, 76, 26] — a tabela conta 28 jogos e as fontes trazem 31
-- tabela publicada x jogos — duas primeiras partidas da decisão / -: Operário-PR tabela [28, 18, 7, 3, 64, 24] jogos [53, 27, 12, 14, 116, 75] — a tabela conta 28 jogos e as fontes trazem 53
+- tabela publicada x jogos — duas primeiras partidas da decisão / -: Coritiba tabela [28, 18, 7, 3, 72, 23] jogos [32, 19, 9, 4, 77, 27] — a tabela conta 28 jogos e as fontes trazem 32
+- tabela publicada x jogos — duas primeiras partidas da decisão / -: Operário-PR tabela [28, 18, 7, 3, 64, 24] jogos [36, 21, 10, 5, 82, 34] — a tabela conta 28 jogos e as fontes trazem 36
 - tabela publicada x jogos — duas primeiras partidas da decisão / -: Iraty tabela [28, 16, 4, 8, 47, 34] jogos [28, 15, 4, 9, 47, 34] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — duas primeiras partidas da decisão / -: Seleto tabela [28, 7, 6, 15, 37, 55] jogos [28, 7, 6, 15, 36, 54] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — duas primeiras partidas da decisão / -: Palestra Itália tabela [27, 3, 2, 22, 25, 71] jogos [27, 4, 2, 21, 25, 71] — há jogo do clube sem conferência no ogol
@@ -961,22 +961,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - FINAL: Paranavaí tabela [21, 10, 6, 5, 30, 23] jogos [23, 10, 6, 7, 31, 26] — a tabela conta 21 jogos e as fontes trazem 23
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - FINAL: Nacional-PR tabela [21, 10, 4, 7, 30, 26] jogos [20, 9, 4, 7, 30, 23] — a tabela conta 21 jogos e as fontes trazem 20
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - FINAL: Arapongas FC tabela [21, 9, 6, 6, 33, 28] jogos [21, 10, 6, 5, 33, 28] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 1º: Operário-PR tabela [9, 2, 2, 5, 17, 20] jogos [40, 21, 10, 9, 84, 48] — a tabela conta 9 jogos e as fontes trazem 40
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Jacarezinho tabela [9, 8, 0, 1, 24, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Santa Mariana tabela [9, 5, 1, 3, 29, 15] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Tavorense tabela [9, 5, 1, 3, 27, 18] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Pindorama-PR tabela [9, 4, 3, 2, 26, 27] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Guarani (Bandeirantes) tabela [9, 4, 2, 3, 16, 13] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Araucaria/SAP tabela [9, 4, 1, 4, 15, 16] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Operário-PR tabela [9, 4, 1, 4, 18, 22] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
+- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Operário (Cambará) tabela [9, 4, 1, 4, 18, 22] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Ribeirão Claro tabela [9, 4, 0, 5, 17, 23] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: VII de Setembro tabela [9, 1, 3, 5, 17, 22] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Cambaraense tabela [9, 0, 0, 9, 17, 43] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Pindorama-PR tabela [18, 7, 5, 6, 40, 44] jogos [18, 6, 6, 6, 40, 44] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Operário-PR tabela [18, 6, 3, 9, 35, 42] jogos [49, 25, 11, 13, 102, 70] — a tabela conta 18 jogos e as fontes trazem 49
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Cambaraense tabela [18, 1, 3, 14, 26, 61] jogos [18, 1, 4, 13, 26, 61] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Operário-PR tabela [18, 6, 3, 9, 35, 42] jogos [53, 27, 12, 14, 116, 75] — a tabela conta 18 jogos e as fontes trazem 53
-- tabela publicada x jogos — Fase final / -: Coritiba tabela [32, 19, 9, 4, 77, 27] jogos [31, 19, 8, 4, 76, 26] — a tabela conta 32 jogos e as fontes trazem 31
 - tabela publicada x jogos — Fase final / -: Mandaguari tabela [26, 12, 11, 3, 36, 21] jogos [25, 11, 11, 3, 33, 21] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Fase final / -: Iraty tabela [28, 16, 4, 8, 47, 34] jogos [28, 15, 4, 9, 47, 34] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Nacional-PR tabela [21, 10, 4, 7, 30, 26] jogos [20, 9, 4, 7, 30, 23] — a tabela conta 21 jogos e as fontes trazem 20
@@ -1064,14 +1060,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase única / ZONA NORTE VELHO - 2º Turno: Ribeirão Claro tabela [9, 5, 2, 2, 19, 10] jogos [8, 4, 2, 2, 18, 10] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase única / ZONA NORTE VELHO - 2º Turno: Tavorense tabela [9, 4, 1, 4, 12, 12] jogos [8, 4, 1, 3, 12, 11] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Santa Mariana tabela [21, 13, 2, 6, 38, 27] jogos [20, 12, 2, 6, 38, 27] — a tabela conta 21 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Operário-PR tabela [18, 10, 4, 4, 46, 18] jogos [46, 25, 11, 10, 114, 74] — a tabela conta 18 jogos e as fontes trazem 46
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Ribeirão Claro tabela [19, 7, 4, 8, 32, 37] jogos [18, 6, 4, 8, 31, 37] — a tabela conta 19 jogos e as fontes trazem 18
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Tavorense tabela [19, 7, 3, 9, 31, 34] jogos [18, 7, 3, 8, 31, 33] — a tabela conta 19 jogos e as fontes trazem 18
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Araucária tabela [19, 3, 2, 14, 16, 45] jogos [17, 2, 2, 13, 16, 45] — a tabela conta 19 jogos e as fontes trazem 17
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Pindorama-PR tabela [18, 3, 1, 14, 11, 43] jogos [17, 3, 1, 13, 11, 43] — a tabela conta 18 jogos e as fontes trazem 17
 - tabela publicada x jogos — Fase final / -: Londrina tabela [30, 20, 7, 3, 67, 35] jogos [29, 19, 7, 3, 65, 34] — a tabela conta 30 jogos e as fontes trazem 29
 - tabela publicada x jogos — Fase final / -: Santa Mariana tabela [21, 13, 2, 6, 38, 27] jogos [20, 12, 2, 6, 38, 27] — a tabela conta 21 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase final / -: Operário-PR tabela [28, 15, 7, 6, 68, 56] jogos [46, 25, 11, 10, 114, 74] — a tabela conta 28 jogos e as fontes trazem 46
 - tabela publicada x jogos — Fase final / -: Apucarana tabela [26, 13, 8, 5, 54, 40] jogos [25, 13, 8, 4, 53, 38] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Fase final / -: Mandaguari tabela [22, 10, 7, 5, 38, 23] jogos [21, 9, 7, 5, 37, 23] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — Fase final / -: Paranavaí tabela [22, 11, 3, 8, 43, 30] jogos [20, 10, 3, 7, 41, 30] — a tabela conta 22 jogos e as fontes trazem 20

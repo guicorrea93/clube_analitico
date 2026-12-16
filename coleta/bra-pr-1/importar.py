@@ -265,6 +265,10 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
             "Guarani Bandeirantes"),
     **_anos("rs:Guarani (Bandeirantes)", "Guarani FC, de Bandeirantes (Zona Norte Velho; RC5-102)", (1964,), "Guarani SC"),
     **_anos("rs:Guarani", "Guarani de Ponta Grossa (Zonas Centro-Oeste e Sul; RC5-102)", (1964,), "Guarani FC"),
+    # o "Operario (Cambara)" da Zona Norte Velho (rsssf_pr1 escreve "Operário Cambará"): o CER Operário, de Cambará
+    # (participantes das páginas de 1961 e 1962), não o Operário Ferroviário de Ponta Grossa da Zona Sul (RC5-009)
+    **_anos("rs:Operário (Cambará)", "Clube Esportivo e Recreativo Operário, de Cambará (Zona Norte Velho; RC5-009)",
+            (1961, 1962), "Operário Cambará"),
 }
 NOME_ANO.update(NOME_ANO_SEPARADOS)
 _NOME_ANO_NORMA = {(a, clubes_pr1.norm(n)): v for (a, n), v in NOME_ANO.items()}

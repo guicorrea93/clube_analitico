@@ -2354,3 +2354,31 @@ Para o agente de revisão (reconferir) e o agente 1 (recarregar). Plano `docs/re
 5. **Pedido ao agente 1:** recarregar os 9.
 6. **Próximo:** a parte 2 do CL4-022 (as separações de 08/12: Guarani-PR 1961, 1963 e 1964, Atlético-SC 1969 e
    Catarinense 1976; o Independente-PR espera a 3ª fonte) e o RC5-009. O Paraibano só depois, com o ok do Guilherme.
+
+## CL4-022, parte 2 (separações), e RC5-009 (dois Operários no Paranaense) — coleta Brasil — 16/12/2026
+
+Para o agente de revisão (reconferir) e o agente 1 (recarregar). Fecha o CL4-022 (menos o Independente-PR) e o RC5-009.
+
+1. **Separações que ficaram abertas em 08/12 (item 4 do registro "CL4-022"):** já estavam resolvidas por trabalhos
+   posteriores; nada mudou nelas agora.
+   - Guarani-PR 1961, 1963 e 1964: separados na RC5-102 (Guarani de Bandeirantes na Zona Norte Velho, Guarani de Ponta
+     Grossa na Zona Sul). Para a revisão: em 1961 a página chama o do norte de "Guarani (Arapoti)" nos jogos e nas
+     tabelas, mas a lista de participantes diz "Guarani Futebol Clube (Bandeirante)"; fica Bandeirantes.
+   - Atlético-SC 1969 e Catarinense 1976: os dois anos vêm do Futebol Nacional desde a D-60. Em 1969 só há o Atlético
+     Operário (Criciúma); em 1976 a Primeira fase é regular (14 clubes, 26 jogos cada).
+   - Fica aberto: o Independente-PR (Mandaguari em 1961, Mandaguaçu em 1962), que espera a 3ª fonte.
+2. **RC5-009:** o "Operario (Cambara)" da Zona Norte Velho de 1961 e 1962 é o CER Operário, de Cambará (lista de
+   participantes das duas páginas), e o leitor o juntava ao Operário Ferroviário de Ponta Grossa. Clube novo "Operário
+   (Cambará)" (Cambará), com 18 jogos em cada ano; o Operário-PR fica com os jogos da Zona Sul e do triangular final. As
+   9 linhas do `datas_corrigidas.csv` dos jogos do norte passaram para o novo nome. Nenhum clube tem mais 2 jogos no
+   mesmo dia em 1961-1962; as tabelas fecham com as da página (1962: 18 J e 24 pontos para o de Cambará, 28 J e 37 para
+   o de Ponta Grossa; 1961: 18 J e 15 pontos para o de Cambará).
+3. **Jogo que faltava (achado no caminho):** Paranaense 1961, 4º jogo da final da Zona Sul (17/12, Coritiba 1-1
+   Operário, prorrogação 0-0): a prorrogação colada na linha fazia o leitor perder o jogo. Entrou com "aet 0-0"; o
+   Operário fica com 36 jogos e 52 pontos, como a tabela da página (1961: de 433 para 434 jogos).
+4. **Para a revisão:** Paranaense 1961: os jogos das zonas do norte e das finais estão todos no grupo "ZONA SUL -
+   FINAL" (218 jogos); os grupos dessa edição precisam de revisão.
+5. **Conferência:** bra-pr-1 reimportado, teste de carga OK (14.505 jogos); campeões e vices iguais.
+6. **Pedido ao agente 1:** recarregar bra-pr-1. Clube novo: "Operário (Cambará)".
+7. **Próximo:** os ids que esperam 3ª fonte (Independente-PR e os do registro "Parecer de 11/12"). O Paraibano só
+   depois, com o ok do Guilherme.

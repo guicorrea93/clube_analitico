@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 parte 1 e amistosos do Catarinense; seção 3, item 1).
+Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -171,8 +171,9 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    `edicoes.FUTEBOL_NACIONAL`; os regionais do Gaúcho e os torneios à parte do Mineiro ficam). CL4-022 parte 1 feita em 16/12 (registro
    "CL4-022, parte 1" no fim de `pedidos.md`: 56 cidades pela frase "todos de X" ou "Nome (Cidade)" da página; de 182 para
    120 sem cidade; os sem fonte ficam vazios, decisão do Guilherme; amistosos do Catarinense fora e 1924, 1935 e 1954 pelo
-   Futebol Nacional). **Falta:** a parte 2 do CL4-022 (separações: Guarani-PR 1961/1963/1964, Atlético-SC 1969, Catarinense
-   1976; Independente-PR espera 3ª fonte) e o RC5-009 (dois Operários no Paranaense de 1961-1962). **Potiguar (`bra-rn-1`, 15º do
+   Futebol Nacional). Parte 2 do CL4-022 e RC5-009 feitos em 16/12 (registro "CL4-022, parte 2, e RC5-009" no
+   fim de `pedidos.md`: as separações de 08/12 já estavam resolvidas pela RC5-102 e pela D-60; o Operário de Cambará
+   separado do de Ponta Grossa em 1961-1962). **Falta:** o Independente-PR (espera 3ª fonte). **Potiguar (`bra-rn-1`, 15º do
    RNF) feito em 16/12** (o Guilherme deu o ok e aprovou o escopo; registro "Potiguar" no fim de `pedidos.md`). Próximo
    estadual: o Paraibano (`bra-pb-1`, 16º), só com o ok do Guilherme, com pesquisa e escopo antes.
    **Escopo do Potiguar, aprovado pelo Guilherme em 16/12:**
