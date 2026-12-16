@@ -747,4 +747,11 @@ iguais às da recarga da manhã.
 - Decisão do Guilherme (16/12): mas-1, cgo-1 e skn-1 saem da LIBERADAS até a 1ª revisão e os altos consertados;
   painel/dados/mas-1.js, cgo-1.js e skn-1.js apagados (o gerador não apaga os de liga que sai). Carregado também o
   fij-copa (8212d77b, 35 edições, 518 jogos, 0 clubes novos, "-> OK"). 111 competições no site; 290 telas, 0 com erro.
-- Esperando: bol-2 (recado chegou, pacote ainda sem commit) e aus-1 (480d940d, só quando a revisão liberar).
+- Esperando a liberação da revisão para carregar: aus-1 (480d940d) e uzb-1 (8f85e2e7; país novo UZB; 1992 com co-campeão; 2018 com segunda fase em 2 grupos; 2017 com 7 jogos awd do Obod).
+- Carregado o bol-2 (f6d78125): 38 edições, 2.485 jogos, 174 clubes novos, "-> OK"; fora da LIBERADAS até a 1ª revisão.
+  No bol-1 (no site), a coluna de movimento passa a marcar os clubes que subiram da 2ª divisão. testar_telas 239 telas
+  (bol-1), 0 com erro. Sem commit: vai junto com a próxima publicação.
+- Carregados do d131a004: lca-1 (26 edições, 538 jogos, 52 clubes novos, como no recado) e os 9 estaduais do CL4-022
+  parte 1 (bra-ba/mg/mt/pa/pr/rn/rs/sc-1 e bra-sp-2), todos "-> OK". País LCA sem bandeira no acervo; lca-1 fora da
+  LIBERADAS até a 1ª revisão. Escudos pelo ogol: 96 novos. No site muda só o bra-sc-1 (amistosos fora). testar_telas
+  358 telas, 0 com erro; varredura igual; datas repetidas: sai bra-sc-1 1954 (Avaí em 1955-01-19). Sem commit.
