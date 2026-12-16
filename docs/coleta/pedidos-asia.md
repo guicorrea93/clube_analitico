@@ -507,3 +507,32 @@ abaixo).
    dois artigos); as datas das temporadas de dois anos (`JANELA` do `ler_rsssf.py`, 2020/21); a troca de placar de
    2011 pela Wikipédia; as datas de 2014 (jogos adiados); a fase final de 1996/97.
 8. **Próximo:** Malásia (`mas-1`), com o escopo antes.
+
+## Recado de fim de coleta — `mas-1` — 16/12/2026
+
+1. **Feito:** Campeonato Malaio, 44 edições de 1982 a 2025/26 (escopo de 16/12; 1979 a 1981, a fase de classificação
+   da Malaysia Cup sem campeão, ficam de fora). 3.880 jogos, 44 clubes, 1.596 gols com autor, sem cartões. Fontes: RSSSF
+   (`tablesm/`), ogol "liga-malaia" (2009, 2010 e 2013 a 2024/25), Wikipédia en (artigos das temporadas de 1989 em
+   diante, com tabela e matriz de resultados, e dos clubes). Relatório em `docs/coleta/mas-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py mas-1` -> OK (44 edições, 3.880 jogos, 44 clubes novos). Varreduras da revisão
+   no banco de teste: só "na classificação sem jogar" nas edições sem jogos ou incompletas (esperado).
+4. **Ao agente 1:** carregar `mas-1` (país novo: `MAS`, Malásia, AFC; o pacote traz também `SGP` e `BRU` em
+   `paises.csv`: Singapore FA e Lions XII são de Singapura, Brunei FA e DPMM do Brunei). A temporada é a escrita
+   ("1982", "2005/06"). 13 edições sem jogos, só a tabela; 1982 com só os 3 primeiros; 1987 e 1991 só com os pontos.
+5. **Decisões:** do agente, pelos artigos dos clubes (regra D-29 a; motivos no `clubes_mas.py`): a privatização dos
+   times estaduais (2020-2021) é troca de nome (Kuala Lumpur City = Federal Territory; Selangor; Sri Pahang = Pahang FA;
+   Kedah Darul Aman = Kedah FA; Penang; Perak; Sabah; Negeri Sembilan; Terengganu; Melaka United = Malacca FA);
+   Johor Darul Ta'zim = Johor FC ≠ Johor FA (campeão de 1991); separados: Kelantan ≠ Kelantan Darul Naim ≠ Kelantan
+   The Real Warriors, Sarawak ≠ Sarawak United, Melaka United ≠ Melaka FC ≠ Melaka Telekom, Brunei FA ≠ DPMM,
+   Singapore FA ≠ Lions XII. Correções com prova em `explicacoes.py`: 4 nomes trocados no ogol (2019, 2021, 2022), 3
+   consertos de texto na RSSSF (1982, 1988: 36 pontos do Johor que são 26, 1998) e o torneio de classificação de 1998
+   tirado da liga. **Nada espera o Guilherme.**
+6. **Não deu:** sem os jogos de 1982 a 1988, de 1990 a 1993, de 2011 e de 2012; 1989, 1994, 1995 e 1996 em parte; 1994
+   com a tabela de 13/08; 2001 com tabelas que não fecham com os jogos; 2005 com 28 placares diferentes da matriz da
+   Wikipédia. Fonte que resolveria: o arquivo da FAM, o New Straits Times ou o site da Malaysian Football League.
+7. **Onde a revisão deve olhar primeiro:** os formatos de tabela de época (1986, 1987, 1990, 1991, 1994, 1999) e as
+   tabelas da Wikipédia em 1989, 1990 e 1993; a identidade do Johor (FA x JDT), do Kelantan e do "Air Force" de 1988;
+   os nomes trocados do ogol; 2005 (mando) e 2001.
+8. **Próximo:** Austrália (`aus-1`), com o escopo antes (cidade nos australianos que colidem com as Ilhas Salomão,
+   plano 2.2).

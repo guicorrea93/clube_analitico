@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
-PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha"}  # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
+PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas"}  # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -136,6 +136,18 @@ PENDENCIAS: dict[str, list[str]] = {
         "Autores dos gols só em poucos jogos da RSSSF; sem cartões, estádio e público; o transfermarkt não foi baixado "
         "(as datas do ogol só são conferidas com a RSSSF). Fonte que resolveria: o site da liga (thaileague.co.th) ou o "
         "FBref.",
+    ],
+    "mas-1": [
+        "Sem os jogos de 1982 a 1988 (a RSSSF só tem as tabelas da liga, que era a fase de classificação da Malaysia Cup), "
+        "de 1990 a 1993 e em 2011 e 2012 (nem a RSSSF nem o ogol têm); 1989, 1994, 1995 e 1996 com parte dos jogos; 1982 "
+        "só com os 3 primeiros; 1987 e 1991 só com os pontos; 1994 com a tabela de 13/08 (27 ou 28 jogos de 30). Fonte que "
+        "resolveria: o arquivo da FAM (fam.org.my), o New Straits Times (arquivo) ou o Utusan.",
+        "Tabelas que não fecham com os jogos da RSSSF (2001) e diferenças com a matriz da Wikipédia (2005: 28 placares, "
+        "provavelmente o mando trocado em um dos dois), listadas em cada edição.",
+        "Identidade a confirmar: o \"Air Force\" de 1988 (a Força Aérea) fica separado do ATM (Armed Forces), que não "
+        "joga nesse ano; o Johor FA (campeão de 1991) é hoje o Johor Darul Ta'zim II, o time B do JDT.",
+        "Autores dos gols só nos jogos da RSSSF que os têm; sem cartões, estádio e público; o transfermarkt não foi "
+        "baixado. Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o FBref.",
     ],
 }
 

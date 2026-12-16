@@ -1,0 +1,593 @@
+[
+{
+"temporada": "1982",
+"difs": [],
+"obs": [
+"a liga era a fase de classificação da Malaysia Cup; a RSSSF só dá os 3 primeiros e os classificados (4º a 8º) e não tem os jogos"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 3 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1983",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1984",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1985",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1986",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1987",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 17 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1988",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 17 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1989",
+"difs": [],
+"obs": [
+"tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 9 clubes (jogos incompletos)"
+},
+{
+"temporada": "1990",
+"difs": [],
+"obs": [
+"tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1991",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1992",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1993",
+"difs": [],
+"obs": [
+"tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1994",
+"difs": [],
+"obs": [
+"a tabela da RSSSF é a de 13/08/1994, com 27 ou 28 jogos de 30 (a temporada não tinha acabado); o campeão é o da lista (Singapore FA)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes (jogos incompletos)"
+},
+{
+"temporada": "1995",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 15 clubes (jogos incompletos)"
+},
+{
+"temporada": "1996",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 15 clubes (jogos incompletos)"
+},
+{
+"temporada": "1997",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 15 clubes"
+},
+{
+"temporada": "1998",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "1999",
+"difs": [],
+"obs": [
+"o empate era decidido nos pênaltis, com um ponto a mais para quem ganhava (2 por empate com vitória nos pênaltis, 1 por empate com derrota); a tabela da RSSSF separa os dois empates (\"2/ 3\")"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2000",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2001",
+"difs": [
+"tabela, Kelantan: RSSSF {'jogos': 22, 'vitorias': 11, 'empates': 5, 'derrotas': 6, 'gols_pro': 33, 'gols_contra': 21}, jogos {'jogos': 22, 'vitorias': 11, 'empates': 6, 'derrotas': 5, 'gols_pro': 33, 'gols_contra': 20}",
+"tabela, Melaka United: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 4, 'derrotas': 12, 'gols_pro': 25, 'gols_contra': 38}, jogos {'jogos': 22, 'vitorias': 5, 'empates': 5, 'derrotas': 12, 'gols_pro': 24, 'gols_contra': 38}",
+"tabela RSSSF x Wikipédia, Perlis: 22 9-4-9 31-31 x 22 9-4-9 31-21"
+],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2002",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2003",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes"
+},
+{
+"temporada": "2004",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes"
+},
+{
+"temporada": "2005",
+"difs": [
+"2005-04-30 Melaka Telekom 0-1 Selangor MPPJ (Wikipédia 0-0)",
+"2005-05-21 Melaka Telekom 0-0 Public Bank (Wikipédia 1-2)",
+"2005-05-21 Perak 3-1 Perlis (Wikipédia 1-2)",
+"2005-05-21 Selangor MPPJ 1-1 Sri Pahang (Wikipédia 1-2)",
+"2005-05-21 Sabah 2-1 Penang (Wikipédia 0-4)",
+"2005-06-11 Public Bank 0-4 Perak (Wikipédia 2-1)",
+"2005-06-11 Sri Pahang 3-2 Sabah (Wikipédia 3-3)",
+"2005-06-11 Perlis 4-0 Selangor MPPJ (Wikipédia 2-0)",
+"2005-06-18 Perak 3-1 Melaka Telekom (Wikipédia 0-0)",
+"2005-06-18 Selangor MPPJ 2-1 Public Bank (Wikipédia 2-4)",
+"2005-06-18 Sabah 0-1 Perlis (Wikipédia 2-0)",
+"2005-06-18 Sri Pahang 2-1 Penang (Wikipédia 4-1)",
+"2005-06-25 Public Bank 1-0 Sabah (Wikipédia 1-3)",
+"2005-06-25 Melaka Telekom 3-1 Selangor MPPJ (Wikipédia 0-0)",
+"2005-06-25 Perlis 2-1 Sri Pahang (Wikipédia 5-1)",
+"2005-06-25 Penang 0-3 Perak (Wikipédia 2-1)",
+"2005-07-02 Selangor MPPJ 1-5 Perak (Wikipédia 3-1)",
+"2005-07-02 Sabah 4-1 Melaka Telekom (Wikipédia 1-1)",
+"2005-07-02 Sri Pahang 0-0 Public Bank (Wikipédia 1-2)",
+"2005-07-02 Perlis 1-0 Penang (Wikipédia 2-0)",
+"2005-07-05 Public Bank 3-3 Perlis (Wikipédia 0-2)",
+"2005-07-05 Melaka Telekom 3-2 Sri Pahang (Wikipédia 1-1)",
+"2005-07-05 Perak 3-0 Sabah (Wikipédia 2-0)",
+"2005-07-05 Penang 1-3 Selangor MPPJ (Wikipédia 2-3)",
+"2005-07-09 Sabah 0-1 Selangor MPPJ (Wikipédia 1-1)",
+"2005-07-09 Sri Pahang 1-0 Perak (Wikipédia 4-1)",
+"2005-07-09 Perlis 4-0 Melaka Telekom (Wikipédia 1-2)",
+"2005-07-09 Penang 1-0 Public Bank (Wikipédia 3-1)"
+],
+"obs": [],
+"conf": {
+"Wikipédia": [
+56,
+28
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes"
+},
+{
+"temporada": "2005/06",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes"
+},
+{
+"temporada": "2006/07",
+"difs": [
+"tabela RSSSF x Wikipédia, Melaka Telekom: 24 10-6-8 35-35 x 24 10-6-8 34-33",
+"tabela RSSSF x Wikipédia, Selangor: 24 8-4-12 28-35 x 24 8-4-12 27-36"
+],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes"
+},
+{
+"temporada": "2007/08",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes"
+},
+{
+"temporada": "2009",
+"difs": [
+"2009-06-23 Sri Pahang 2-3 UPB-MyTeam (Wikipédia 1-2)",
+"tabela RSSSF x Wikipédia, Terengganu: 26 15-2-9 46-32 x 26 15-2-9 46-29",
+"tabela RSSSF x Wikipédia, UPB-MyTeam: 26 9-3-14 29-50 x 26 9-3-14 28-49",
+"tabela RSSSF x Wikipédia, Sri Pahang: 26 5-2-19 32-63 x 26 5-2-19 31-62"
+],
+"obs": [
+"UPB-MyTeam x Kuala Muda Naza: placar da RSSSF (o ogol dá 1-2)",
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+182,
+0
+],
+"Wikipédia": [
+181,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2010",
+"difs": [],
+"obs": [
+"7 data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro jogo do clube)"
+],
+"conf": {
+"RSSSF": [
+181,
+0
+],
+"Wikipédia": [
+181,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2011",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 14 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "2012",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 14 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "2013",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+132,
+0
+],
+"Wikipédia": [
+132,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2014",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+130,
+0
+],
+"Wikipédia": [
+130,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2015",
+"difs": [],
+"obs": [
+"Sime Darby x PDRM: placar da RSSSF (o ogol dá 1-3)"
+],
+"conf": {
+"RSSSF": [
+132,
+0
+],
+"Wikipédia": [
+132,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2016",
+"difs": [],
+"obs": [
+"2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+131,
+0
+],
+"Wikipédia": [
+131,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2017",
+"difs": [
+"2017-02-18 T-Team 2-2 PKNS (Wikipédia 2-1)",
+"2017-07-11 T-Team 3-1 Kelantan (Wikipédia 1-3)",
+"2017-07-26 Penang 2-0 Sri Pahang (Wikipédia 0-2)"
+],
+"obs": [
+"Kelantan x Kedah Darul Aman: placar da RSSSF (o ogol dá 1-0)",
+"Kedah Darul Aman x Johor Darul Ta'zim: placar da RSSSF (o ogol dá 0-2)",
+"2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
+"T-Team: -3 ponto(s) na tabela (RSSSF; punição ou bônus)",
+"Kelantan: -3 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"RSSSF": [
+132,
+0
+],
+"Wikipédia": [
+129,
+3
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2018",
+"difs": [
+"2018-06-26 Kedah Darul Aman 2-0 PKNS (Wikipédia 2-1)"
+],
+"obs": [
+"PKNS x Kelantan: placar da RSSSF (o ogol dá 4-1)",
+"2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
+"1 data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro jogo do clube)"
+],
+"conf": {
+"RSSSF": [
+132,
+0
+],
+"Wikipédia": [
+131,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2019",
+"difs": [
+"2019-02-22 Kuala Lumpur City 0-1 Terengganu (Wikipédia 1-0)"
+],
+"obs": [
+"PKNP x Perak: placar da RSSSF (o ogol dá 0-0)",
+"9 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+132,
+0
+],
+"Wikipédia": [
+131,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2020",
+"difs": [
+"2020-09-19 UiTM 2-1 Terengganu (Wikipédia 3-1)"
+],
+"obs": [
+"temporada interrompida pela covid: 11 rodadas de 22, com a tabela do dia como final (Johor Darul Ta'zim campeão)",
+"Melaka United: -3 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"RSSSF": [
+65,
+0
+],
+"Wikipédia": [
+64,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes (interrompida; jogos até a parada)"
+},
+{
+"temporada": "2021",
+"difs": [
+"2021-08-25 Petaling Jaya City 1-4 Kedah Darul Aman (Wikipédia 1-5)"
+],
+"obs": [
+"1 jogo(s) sem placar no ogol entraram pela RSSSF",
+"Melaka United: -3 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"RSSSF": [
+131,
+0
+],
+"Wikipédia": [
+131,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2022",
+"difs": [],
+"obs": [
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+132,
+0
+],
+"Wikipédia": [
+132,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2023",
+"difs": [],
+"obs": [
+"1 jogo(s) sem placar no ogol entraram pela RSSSF"
+],
+"conf": {
+"RSSSF": [
+181,
+0
+],
+"Wikipédia": [
+177,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2024/25",
+"difs": [
+"2025-02-07 Kelantan Darul Naim 1-6 Penang (Wikipédia 0-3)"
+],
+"obs": [
+"1 jogo(s) sem placar no ogol entraram pela RSSSF",
+"Kuala Lumpur City: -6 ponto(s) na tabela (RSSSF; punição ou bônus)",
+"Kedah Darul Aman: -3 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"RSSSF": [
+155,
+0
+],
+"Wikipédia": [
+154,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 13 clubes"
+},
+{
+"temporada": "2025/26",
+"difs": [],
+"obs": [],
+"conf": {
+"Wikipédia": [
+128,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes"
+}
+]

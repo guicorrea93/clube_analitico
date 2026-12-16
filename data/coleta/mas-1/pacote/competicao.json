@@ -1,0 +1,16 @@
+{
+ "slug": "mas-1",
+ "nome": "Campeonato Malaio",
+ "nome_curto": "Malaio",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MAS",
+ "pais_nome": "Malásia",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Malaio",
+ "menu_painel": "Malásia · 1ª divisão",
+ "do_painel": "do Campeonato Malaio",
+ "o_painel": "o Campeonato Malaio",
+ "observacao": "Liga Malaysia (1982-1988), Liga Semi-Pro Divisyen 1 (1989-1993), Liga Perdana (1994-1997), Liga Perdana 1 (1998-2003) e Malaysia Super League (2004 em diante)"
+}

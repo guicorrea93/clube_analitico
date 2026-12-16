@@ -12,7 +12,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | sim | e0afcd3a | 0 | [uae-1](uae-1.md) |
 | Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | sim | a8e11a97 | 2 | [irn-1](irn-1.md) |
 | Campeonato Catariano | 62 (1963/64–2025/26) | 32 | 3606 | 1950 | 0 | 20 | 27 / 1 | sim | c32d822f | 0 | [qat-1](qat-1.md) |
-| Campeonato Tailandês | 29 (1996/97–2025/26) | 2 | 5866 | 167 | 0 | 56 | 24 / 0 | não | — | 0 | [tha-1](tha-1.md) |
+| Campeonato Tailandês | 29 (1996/97–2025/26) | 2 | 5866 | 167 | 0 | 56 | 24 / 0 | sim | 68fa7a24 | 0 | [tha-1](tha-1.md) |
+| Campeonato Malaio | 44 (1982–2025/26) | 13 | 3880 | 1596 | 0 | 44 | 26 / 1 | não | — | 0 | [mas-1](mas-1.md) |
 
 ## Pendências de todas as competições
 
@@ -49,6 +50,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **tha-1:** Tabelas que não fecham ou divergem: 1996/97 (a RSSSF repete na linha do Royal Thai Air Force os números do Royal Thai Army e avisa; a Wikipédia dá outros, que também não fecham); 1 gol de diferença entre a tabela da RSSSF e a da Wikipédia em 2004/05, 2008, 2011 e 2016; placares que diferem só da matriz da Wikipédia em 2007, 2011, 2014, 2015 e 2025/26 (listados em cada edição).
 - **tha-1:** Identidade a confirmar: Bangkok Metropolitan Administration ≠ Rattana Bundit (o artigo do RBAC junta os dois, mas diz que o Rattana Bundit, "newly formed club", substituiu o BMA em 2001); Sriracha (2009 e 2011) tem dois artigos na Wikipédia (Thawiwatthana-Sriracha e Nakhon Ratchasima United) com a mesma fundação.
 - **tha-1:** Autores dos gols só em poucos jogos da RSSSF; sem cartões, estádio e público; o transfermarkt não foi baixado (as datas do ogol só são conferidas com a RSSSF). Fonte que resolveria: o site da liga (thaileague.co.th) ou o FBref.
+- **mas-1:** Sem os jogos de 1982 a 1988 (a RSSSF só tem as tabelas da liga, que era a fase de classificação da Malaysia Cup), de 1990 a 1993 e em 2011 e 2012 (nem a RSSSF nem o ogol têm); 1989, 1994, 1995 e 1996 com parte dos jogos; 1982 só com os 3 primeiros; 1987 e 1991 só com os pontos; 1994 com a tabela de 13/08 (27 ou 28 jogos de 30). Fonte que resolveria: o arquivo da FAM (fam.org.my), o New Straits Times (arquivo) ou o Utusan.
+- **mas-1:** Tabelas que não fecham com os jogos da RSSSF (2001) e diferenças com a matriz da Wikipédia (2005: 28 placares, provavelmente o mando trocado em um dos dois), listadas em cada edição.
+- **mas-1:** Identidade a confirmar: o "Air Force" de 1988 (a Força Aérea) fica separado do ATM (Armed Forces), que não joga nesse ano; o Johor FA (campeão de 1991) é hoje o Johor Darul Ta'zim II, o time B do JDT.
+- **mas-1:** Autores dos gols só nos jogos da RSSSF que os têm; sem cartões, estádio e público; o transfermarkt não foi baixado. Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o FBref.
 
 ## Próximas competições
 

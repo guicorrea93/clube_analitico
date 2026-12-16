@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (qat-1 no GitHub, c32d822f; Pas Hamedan (1970) separado, a8e11a97; tha-1 pronto, sem commit: espera o ok).
+Última atualização: 16/12/2026 (tha-1 no GitHub, 68fa7a24; mas-1 pronto, sem commit: espera o ok).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -55,7 +55,8 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `uae-1` Emiradense | 53 (1973/74–2025/26) | 4.581 | 23 | e0afcd3a (no GitHub) | recarregar (agente 1) |
 | `irn-1` Iraniano | 44 (1970/71–2025/26) | 6.754 | 108 | e0afcd3a (no GitHub) | recarregar (agente 1) |
 | `qat-1` Catariano | 62 (1963/64–2025/26; 9 não oficiais) | 3.606 | 20 | c32d822f (no GitHub) | não |
-| `tha-1` Tailandês | 29 (1996/97–2025/26) | 5.866 | 56 | sem commit (espera o ok) | não |
+| `tha-1` Tailandês | 29 (1996/97–2025/26) | 5.866 | 56 | 68fa7a24 (no GitHub) | não |
+| `mas-1` Malaio | 44 (1982–2025/26) | 3.880 | 44 | sem commit (espera o ok) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -76,8 +77,8 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 4 | Emirados Árabes Unidos | 76,831 | `uae-1` | pronto (fedf051f), no GitHub |
 | 5 | Irã | 64,050 | `irn-1` | pronto (8703b7f1), no GitHub |
 | 6 | Catar | 62,552 | `qat-1` | pronto (15/12), **sem commit** |
-| 7 | Tailândia | 56,197 | `tha-1` | pronto (16/12), **sem commit** |
-| 8 | Malásia | 45,642 | `mas-1` | |
+| 7 | Tailândia | 56,197 | `tha-1` | pronto (68fa7a24) |
+| 8 | Malásia | 45,642 | `mas-1` | pronto (16/12), **sem commit** |
 | 9 | Austrália | 46,078 | `aus-1` | (ao chegar: cidade nos australianos que colidem com as Ilhas Salomão, plano 2.2) |
 | 10 | Uzbequistão | 45,349 | `uzb-1` | |
 | 11 | China | 43,897 | `chn-1` | |
@@ -167,7 +168,7 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      rebaixamento" (2010/11; a varredura acusa "pódio x final", falso positivo);
    - a RSSSF repete o mandante em vários pares (2001/02-2003/04, 2006/07): aviso automático na edição;
    - 2025/26: dois jogos "DA" no ogol entram pelo `AWD` (a tabela da RSSSF e a da Wikipédia fecham com eles).
-5. **Tailândia (`tha-1`): pronta em 16/12**, sem commit (teste de carga OK: 29 edições, 5.866 jogos, 56 clubes). Escopo
+5. **Tailândia (`tha-1`): pronta em 16/12**, no GitHub (68fa7a24; teste de carga OK: 29 edições, 5.866 jogos, 56 clubes). Escopo
    na seção 7 (só a liga, 1996/97 a 2025/26). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em
    `tablest/` (uma página por temporada, menos 1997), ogol "liga-tailandesa" (jogos de 2009 em diante, menos 2016),
    Wikipédia (lista de campeões, artigos das 29 temporadas e de 130 clubes, `coleta/tha-1/baixar_wikipedia.py`). A ESPN
@@ -189,6 +190,24 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      Tobacco Monopoly e Esan United;
    - 1996/97 com a fase final dos 4 primeiros (fases "Semifinais" e "Final"); 2013 sem os jogos anulados do Esan
      United; 2016 interrompida pela morte do rei.
+6. **Malásia (`mas-1`): pronta em 16/12**, sem commit (teste de carga OK: 44 edições, 3.880 jogos, 44 clubes). Escopo
+   na seção 7 (1982 a 2025/26). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesm/` (uma página
+   por temporada; `malay21`...`malay26` são da Malaya Cup dos anos 1920, por isso o nome de 4 dígitos de 2010 em diante),
+   ogol "liga-malaia" (jogos de 2009, 2010 e de 2013 a 2024/25; há dois "2019": vale o de mais jogos), Wikipédia
+   (artigos das temporadas de 1989 em diante e dos clubes). Arquivos como na Tailândia (`campeoes.py` pela RSSSF). O que
+   a liga tem de diferente:
+   - a página da RSSSF tem formatos de tabela de época: só jogos e pontos ("15-38", 1986), só pontos (1987, 1990, 1991),
+     sem posição e sem traço (1994), empates com pênaltis ("2/ 3", 1999); jogos sem traço ("Selangor  5  Brunei  1",
+     1996); datas por extenso ("March 24, 1996", "(March 28)") e "[20.03]" (1999);
+   - a liga nunca teve mata-mata: quartas, semifinais e final da página são da Malaysia Cup (`MATA_MATA` no
+     `fontes.py`); em 1989 só os "Known Results" (`BLOCO_DA_LIGA`); a tabela escolhida é a final de mais jogos (não a
+     dos jogos conhecidos nem a do meio do campeonato); sem os V/E/D, a da Wikipédia;
+   - a nota da linha da data ("(also Charity Shield match)", "for Piala Sumbangsih]") e as frases ("Olympic 2000 and
+     Penang qualified.") não são título; o título "Regular Stage" da 3ª divisão não volta para a liga;
+   - o ogol troca nomes (2019: "Selangor 2" é o PKNS e "PJ Rangers" o Petaling Jaya City; 2021 e 2022: "PBAPP FC" é o
+     Penang; 2022: "Sarawak FA" é o Sarawak United): `OGOL_CORRIGE`;
+   - clubes de Singapura e do Brunei com o país deles (o `CLUBES` do `clubes_mas.py` tem o país; o `paises.csv` tem
+     MAS, SGP e BRU); "Johor" é o Johor FA e "Johor FC" o Johor Darul Ta'zim (`clube()`).
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
@@ -393,6 +412,10 @@ pacotes não mudaram.
 - 24/11, Coreia: o Guilherme pediu que o agente pesquisasse e decidisse o escopo ("faça uma pesquisa mais a fundo para
   julgar o que é necessário"). Decidido: K League 1983-2025 (sem a semiprofissional), clube por código do portal (os
   Sangmu separados), campeão oficial, divisão em grupos numa fase só, 2026 quando acabar (seção 3).
+- 16/12, Malásia: **de 1982 a 2025/26** (44 temporadas: 1982 a 2005, 2005/06 a 2007/08, 2009 a 2023, 2024/25 e
+  2025/26), opção A, recomendada pelo agente: 1982 é o ano do troféu da liga e o começo das listas de campeões da RSSSF
+  e da Wikipédia. Fora: 1979 a 1981 (a liga era só a fase de classificação da Malaysia Cup, sem campeão) e a Malaysia
+  Cup (fase das copas). Singapura (até 1994; Lions XII, 2012-2015) e o Brunei (DPMM) entram com o país deles.
 - 16/12, Tailândia: **só a liga, de 1996/97 a 2025/26** (29 temporadas: 1996/97 e 1997; 1998 a 2000; 2001/02 a
   2004/05; 2006 a 2019; 2020/21 a 2025/26; sem 2005), opção A, recomendada pelo agente. A Yai Cup / Kor Royal Cup
   (1916-1995), copa semiprofissional em mata-mata que a RSSSF e a Wikipédia listam como "campeões", fica de fora (é

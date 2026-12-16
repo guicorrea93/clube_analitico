@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5866 (5866 com placar); **gols:** 15908; **gols com autor:** 167 (1%); **cartões:** 0.
 - **Clubes:** 56; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 441 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** 68fa7a24.
 - **Observação da competição:** Thailand Soccer League (1996/97-1997), Thai Premier League (1998-2000, 2009-2016), Thai League (2001/02-2004/05), Thailand Premier League (2006-2008) e Thai League 1 (2017 em diante)
 
 ## 2. Edições, fontes e regras
