@@ -23,8 +23,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1623 | 397 | 0 | 45 | 16 / 1 | sim | e3514d61 | 18 | [dom-1](dom-1.md) |
 | Campeonato Guianense | 22 (1977/78–2025) | 4 | 1036 | 469 | 0 | 45 | 11 / 0 | sim | e3514d61 | 13 | [guy-1](guy-1.md) |
 | Campeonato São-Cristovense | 50 (1951/52–2025/26) | 23 | 2295 | 906 | 0 | 34 | 17 / 0 | sim | c9c0d3b4 | 0 | [skn-1](skn-1.md) |
-| Campeonato Porto-Riquenho | 88 (1911–2026 Apertura) | 64 | 1197 | 223 | 0 | 80 | 20 / 1 | sim | 2fd710ea | 0 | [pur-1](pur-1.md) |
-| Campeonato Cubano | 107 (1912–2025) | 69 | 3724 | 3459 | 0 | 48 | 26 / 0 | não | — | 0 | [cub-1](cub-1.md) |
+| Campeonato Porto-Riquenho | 88 (1911–2026 Apertura) | 64 | 1197 | 223 | 0 | 80 | 20 / 1 | sim | 2fd710ea | 19 | [pur-1](pur-1.md) |
+| Campeonato Cubano | 107 (1912–2025) | 69 | 3724 | 3459 | 0 | 48 | 26 / 0 | sim | 1c8d53b2 | 20 | [cub-1](cub-1.md) |
+| Campeonato Santa-Lucense | 26 (1997–2023) | 5 | 538 | 155 | 0 | 52 | 5 / 0 | não | — | 0 | [lca-1](lca-1.md) |
 
 ## Pendências de todas as competições
 
@@ -119,9 +120,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **cub-1:** 1999/00 a 2002/03: empates decididos nos pênaltis com ponto extra (ajuste de pontos). 2 pontos por vitória até 1998.
 - **cub-1:** Identidades: Ciudad de La Habana = La Habana (a capital) e a antiga província de La Habana (até 2010) = Provincia de La Habana, como a RSSSF conta. O Campeonato Cubano Profesional (1948 a 1956) fica de fora.
 - **cub-1:** A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-cub-1/).
+- **lca-1:** 1998, 2004/05, 2007/08, 2008 e 2009 só com o campeão; até 2017 as páginas têm só parte dos jogos (1997, 2001, 2006/07 e 2010 quase só o mata-mata; 2003/04, 2011, 2012 e 2016 sem a tabela final completa). Fonte que resolveria: a SLFA (St. Lucia Football Association) ou a imprensa local (The Voice, St. Lucia Star).
+- **lca-1:** 2000, 2003/04 e 2005/06: empate com gols vale 2 pontos e 0-0 vale 1 (ajuste de pontos). 2020: abandonado, sem campeão.
+- **lca-1:** Identidades: Northern United = Northern United All Stars; Elite Challengers (2005/06) = Challengers; Platinum FC (Vieux Fort North, pela RSSSF; o ogol diz "FC Platinum Babonneau") separado do FC Platinum de 2005/06 (Babonneau).
+- **lca-1:** Ficam de fora os campeões de 1980 a 1988 (a lista não sabe se eram nacionais) e a Semi-Professional League de 2024 em diante (seleções dos distritos). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-lca-1/).
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Santa Lúcia (`lca-1`); depois Antígua e Barbuda... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Antígua e Barbuda (`atg-1`); depois São Vicente e Granadinas... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).

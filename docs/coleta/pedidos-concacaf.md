@@ -1235,3 +1235,43 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    página; o desempate do 8º lugar de 1980; a liga provincial de 2008/09 fora; o "Play-In" de 2025); o resto é esperado
    (edições só com o campeão; 3º lugar no dia da final).
 8. **Próxima competição:** Santa Lúcia (`lca-1`), com o escopo antes.
+
+## Recado de fim de coleta — lca-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Santa-Lucense (`lca-1`), 26 edições: os 25 títulos da lista de campeões da RSSSF
+   (`stluciachamp.html`), de 1997 a 2023 (2014 não houve), e o campeonato de 2020, abandonado sem campeão. 538 jogos, 52
+   clubes, 1.706 gols (155 com autor), sem cartões. Fonte: RSSSF (a ESPN não cobre a liga; o ogol só para os escudos, em
+   `data/cache/ogol-lca-1/`). Campeão batendo com a lista em todas as edições; as tabelas de 2018, 2019, 2021, 2022 e 2023
+   (as edições com todos os jogos) fecham com os jogos.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Santa-Lucense (lca-1), 26 edições`).
+3. **Teste de carga:** `lca-1: 26 edições, 538 jogos, 52 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/lca-1/pacote/`;
+   - **país novo: Santa Lúcia (`LCA`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos: 19 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 5 edições sem jogos (1998, 2004/05, 2007/08, 2008, 2009: só o campeão) e 16 com parte dos jogos; 2020 sem campeão
+     (a classificação é a tabela da parada); em 2000, 2003/04 e 2005/06 o empate com gols vale 2 pontos e o 0-0 vale 1
+     (ajuste de pontos).
+5. **Decisões** (16/12, opção A do escopo, escolhida pelo Guilherme): os 25 títulos e 2020; de cada página só o
+   campeonato nacional de clubes (2015 = a President's Cup, o título da lista; 2005/06 = a "Fruta and Wibdeco Football
+   Competition", sem o torneio de classificação de abril; 2003/04 sem a "Final Round" de março, de clubes que a página não
+   sabe se são da 1ª divisão). Fora os campeões de 1980 a 1988 (a lista não sabe se eram nacionais ou distritais) e a
+   Semi-Professional League de 2024 em diante (seleções dos distritos). Tabelas do meio do campeonato (2003/04, 2010, 2011)
+   fora da classificação; nas edições com o mata-mata na página (1997, 2000, 2001, 2005/06, 2006/07, 2010) a
+   classificação vai pela fase alcançada. Identidades: VSADC = VSDAC; GSYO = GYSO = Ghetto Stars; Northern United =
+   Northern United All Stars = Super J Northern United; Elite Challengers (2005/06) = Challengers. Homônimos com o país:
+   Northern United, Police e Juventus (Santa Lúcia).
+6. **O que não deu para coletar:** os jogos de 1998, 2004/05, 2007/08, 2008 e 2009; a maior parte da fase de liga de
+   1997 a 2017 (as páginas têm parte dos jogos, e os jogos sem placar, " - ", ficam de fora); a final de 2015 e as
+   quartas de final de 2005/06; tabelas finais de 2002, 2003/04, 2010, 2012 (e completas de 2011 e 2016); artilheiros;
+   hora, estádio e cartões. Fonte que resolveria: a SLFA ou a imprensa local (The Voice, St. Lucia Star).
+7. **Onde a revisão deve olhar primeiro:** o Platinum FC (a RSSSF o põe em Vieux Fort North; o ogol chama o campeão de
+   2018, 2019 e 2021 de "FC Platinum Babonneau"), separado do FC Platinum de 2005/06 (zona Norte, da liga de Babonneau):
+   se o ogol estiver certo, são o mesmo clube. Também Elite Challengers = Challengers, e NYAH (Castries) separado de
+   Nyabinghi (Marchand). Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 29 achados;
+   8 viraram consertos (o mata-mata de 1997, 2001, 2006/07 e 2010 e os semifinalistas de 2000 e 2005/06 na
+   classificação; as quartas de 2001; a ordem das fases de 2015); os 21 que ficam são esperados (edições só com o
+   campeão ou sem tabela final; 3º lugar no dia da final).
+8. **Próxima competição:** Antígua e Barbuda (`atg-1`), com o escopo antes.

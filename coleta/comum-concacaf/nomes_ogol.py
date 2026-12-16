@@ -58,6 +58,9 @@ APELIDOS = {
     "guy-1": {"Sunburst Camptown": "Camptown"},   # o nome do patrocinador (Elite League 2026)
     "pur-1": {"Caribe": "Caribe Soccer", "Edusoccer": "DS Edusoccer", "PR Surf": "Puerto Rico Surf SC"},
     "cub-1": {"CF Granma": "Granma"},
+    # lca-1 (16/12/2026): o ogol chama o Platinum FC (campeão de 2018, 2019 e 2021) de "FC Platinum Babonneau"; a RSSSF o põe
+    # em Vieux Fort North (a cidade fica a da RSSSF; a revisão confere)
+    "lca-1": {"Allez S&CC": "Allez", "Challengers Soufrière": "Challengers", "FC Platinum Babonneau": "Platinum FC"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

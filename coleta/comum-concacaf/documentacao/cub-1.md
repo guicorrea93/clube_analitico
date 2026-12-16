@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3724 (3602 com placar); **gols:** 8663; **gols com autor:** 3459 (40%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 6 edições com artilheiro (7 linhas, com empates).
 - **Classificação final:** 107 edições; **tabelas publicadas guardadas para conferência:** 452 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** 1c8d53b2.
 - **Observação da competição:** Campeonato Nacional de Fútbol de Cuba de 1912 a 2025, uma edição por título, como a lista de campeões da RSSSF (107 títulos): clubes até 1977 (quase só o campeão) e seleções das províncias de 1978 em diante. O Campeonato Cubano Profesional (1948 a 1956), liga paralela, fica de fora.
 
 ## 2. Edições, fontes e regras
@@ -545,6 +545,29 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 1999/00 a 2002/03: empates decididos nos pênaltis com ponto extra (ajuste de pontos). 2 pontos por vitória até 1998.
 - Identidades: Ciudad de La Habana = La Habana (a capital) e a antiga província de La Habana (até 2010) = Provincia de La Habana, como a RSSSF conta. O Campeonato Cubano Profesional (1948 a 1956) fica de fora.
 - A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-cub-1/).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cub-1.md`):
+
+- CUB1-001 (alta) B classificação — 1980: A Final Table da cuba80 (linhas 21-22) põe os dois em '=8.' (12 pts) e o desempate do 8º lugar foi 'Guantánamo w/o Santiago' (linha 173); o leitor comum (rsssf_concacaf.linha_tabela, _LINHA_TAB) não lê a posição '=8.' | 
+- CUB1-002 (alta) B rebaixados — 1980; 1982; 2009/10: 1980: 'top eight teams to comprise the Primera División 1981; bottom six teams the Segunda División' (cuba80, l.175-176): Santiago de Cuba (9º depois do W.O.), Holguín, Sancti Spíritus, Matanzas, Ciego de Ávila e Granma.
+- CUB1-003 (alta) B classificação (D-02, NIVEL_FASE) — 2025: Guantánamo 0-0 Villa Clara (3-2 pen) na Third Place Match de 14/12/2025 (cuba2025, l.408) e a lista dá 3º Guantánamo; Ciego de Ávila e Artemisa perderam o Play-In (l.336-350) e não jogaram o Clausura. Causa: o NIVEL_FASE
+- CUB1-004 (alta) B classificação (3º lugar) — 2002/03: 'Cienfuegos finished third, presumably after defeating Pinar del Río' (cuba03, l.502) e a lista de campeões dá 3º Cienfuegos | SUGESTÃO: 3º Cienfuegos, 4º Pinar del Río, com a nota da página; fonte: https://www.rsssf.org
+- CUB1-005 (alta) B classificação (jogos incompletos e pênaltis) — 1999/00; 2000/01; 2001/02; 2003: A página publica as tabelas completas de cada grupo e da 2ª fase no formato 'V E1/E2 D' (empate ganho nos pênaltis = 2 pts, perdido = 1): 2000/01 (cuba01, l.40-89): Granma 19, Guantánamo 11, Las Tunas 10, Isla 7, Matanza
+- CUB1-006 (media) C jogos (nota em duas colunas, GUY1-003) — 2003; 2004/05: Na página a continuação da nota fica na linha do jogo de baixo: cuba03a l.333-334 'Matanzas awd Cienfuegos [abandoned at 3-2 in 86;' / 'Ciego de Ávila 3-0 Santiago de Cuba   awarded 0-3]'; cuba04 l.211-212 'Ciego de Ávil
+- CUB1-007 (media) C jogos decididos fora de campo sem vencedor — 1980; 2001/02; 2003: As notas dizem o vencedor: 'Guantánamo w/o Santiago' (cuba80 l.173), 'awarded to HOL', 'awarded to SSP, GRM showed late', 'awarded to CFG, LHA dns', 'awarded to CFG; IJV did not organise', 'awarded to IND, VCL dns' (cuba
+- CUB1-008 (media) B pontos por vitória — 1998: A tabela do hexagonal (cuba98, l.41-46 e 127-133) é de 3 pontos por vitória: Villa Clara 11-3-1 = 36, Ciudad de La Habana 7-4-4 = 25, Camagüey 6-2-7 = 20, Santiago 6-1-8 = 19, Cienfuegos 17, Pinar 11; o 'ajuste' é só o n
+- CUB1-009 (media) B grupos — 1999/00 a 2004/05; 2007/08 a 2009/10; 2013; 2017; 2018; 2019; 2022; 2023; 2025: As páginas dividem a 1ª fase em grupos: 'Grupo A'...'Grupo D' (cuba00), 'Group A (West)' (cuba04), 'Zona Occidental - Llave A' (cuba08, cuba09), 'Grupo A'-'D' (cuba2010), 'Llave A' (cuba2013, 2017, 2018), 'Grupo Occident
+- CUB1-010 (media) B nomes e tipos de fase — 1998; 1999/00; 2000/01; 2013; 2025: cuba98 l.37 'Hexagonal (apparently also known as "semifinal")'; cuba00 l.427 'Third Place Matches'; cuba2013; cuba2025 l.336-350 | SUGESTÃO: 1998 'Hexagonal final' (liga, pontos corridos); 'Disputa do 3º lugar' à parte e
+- CUB1-011 (media) A vices — 1912; 1925; 1931; 1933; 1941; 1948; 1949: As páginas que a coleta baixou dão o vice: 1931 'Top Overall Ranking: 1.Centro Gallego 35, 2.Iberia 34' (cuba31); 1933 '2.Iberia' (cuba33); 1941 '2.Centro Gallego [4 points behind]' (cuba41); 1948 'Championship Playoff: 
+- CUB1-012 (media) A 3º lugar e semifinalistas — 1956; 1978/79 a 1997: A lista de campeões tem a coluna 'Third' em todas (ex.: 1978/79 Las Tunas, 1984 Villa Clara, 1993 Pinar del Río); cuba78, 79, 81, 83 e 85 dão o 'Top Final Ranking' com o 3º; cuba97 dá a 'Table of the Final Tournament' co
+- CUB1-013 (media) D artilheiros — 2005/06; 2006; 2007/08; 2008/09; 2009/10; 2012: A página da temporada e as Wikipédias dão: 2006 Alexei Zuaznabar (Guantánamo) 15 (cuba07 l.493, es, en); 2007/08 Geovanni Ayala (Las Tunas) 22 (cuba08 l.758, en; a es diz 21); 2009/10 Sander Fernández 29 (cuba2010 l.739,
+- CUB1-014 (media) E identidade — 1916; 1965 a 1970/71: cuba67 l.50: 'Centrales, Occidentales and Orientales all were regional selections' (Habana, Oriente e Las Villas eram as províncias); os clubes privados acabaram em 1961 (o campeonato de 1962 não houve). A RSSSF conta ju
+- CUB1-015 (media) E identidade — 2004/05: cuba03a l.185-186: 'Guantánamo relegated or excluded for 2004 and replaced by Azucareros (2nd team from Villa Clara province)': time criado em 2004 para a vaga. Nenhuma fonte o liga ao time dos anos 1960-70. D-29 a (2): 
+- CUB1-016 (media) E identidade — 1963 a 1977; 1999/00 a 2009/10: Só o nome e a cidade são iguais; a RSSSF não liga os dois (cuba00 l.49: 'apart from Industriales all teams are provincial selections'); a Wikipédia en (FC Industriales, artigo com 'one source') dá os 4 títulos ao time de
+- CUB1-017 (baixa) A campeões (2ª fonte diferente) — 1913; 1914; 1916; 1918; 1930: A Wikipédia es dá Euskeria SC (1913 e 1914), CD Hispano-América (1916) e Fortuna SC (1918): são os 'championship leader' do [Pra 13] que a própria lista da RSSSF cita nas notas [*1] a [*4] ([*5]: Juventud Asturiana em 19
+- CUB1-018 (baixa) A edições 'sem jogos' que têm dados — 1912; 1934; 1948: cuba12: 1912 com 2 rodadas, 5 jogos e a tabela (Hatüey 3, Rovers 2, Hispano-América 2, Euskeria 1) antes da 3ª rodada; cuba34: tabela de 06/11 do 'Torneo de Campeones' (Olimpia 18 em 1º; o campeão é o Real Iberia: tabela
+- CUB1-019 (baixa) D autor de gol falso — 1999/00: cuba00 l.184: '[Grupo C vs Grupo D]' é subtítulo da rodada, não autor | SUGESTÃO: sem autor; fonte: https://www.rsssf.org/tablesc/cuba00.html; mexer em: coleta/cub-1/autores.py (ignorar '[Grupo X vs Grupo Y]')
+- CUB1-020 (baixa) F textos da ficha e do pacote — 2008/09; 2009/10; 2015; 2016; 1999/00 a 2002/03: Mesmo defeito do DOM1-015 e do GUY1-013 em documentar.py; o banco local já tem a cub-1 (107 edições, 3.724 jogos) e o pacote está no 1c8d53b2 | SUGESTÃO: 'jogos a mais que o esperado'; regerar a ficha depois da carga; ci
 
 ## 10. Arquivos e comandos
 
