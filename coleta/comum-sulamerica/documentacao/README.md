@@ -22,7 +22,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Segunda Divisão Paraguaia | 108 (1910–2026) | 79 | 4879 | 1530 | 0 | 78 | 9 / 15 | sim | 558f0bc7 | 3 | [par-2](par-2.md) |
 | Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4259 | 2670 | 0 | 147 | 16 / 9 | sim | 1cc43352 | 0 | [ven-2](ven-2.md) |
 | Segunda Divisão Chilena | 89 (1935–2026) | 19 | 14187 | 6407 | 0 | 80 | 37 / 30 | não | 7b851971 | 0 | [chi-2](chi-2.md) |
-| Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4525 | 2484 | 0 | 148 | 17 / 12 | não | — | 0 | [per-2](per-2.md) |
+| Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4525 | 2484 | 0 | 148 | 17 / 12 | sim | 48e96788 | 0 | [per-2](per-2.md) |
+| Segunda Divisão Boliviana | 38 (1989–2026) | 9 | 2485 | 957 | 0 | 220 | 17 / 7 | não | — | 0 | [bol-2](bol-2.md) |
 
 ## Pendências de todas as competições
 
@@ -100,6 +101,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **per-2:** Divergências de campeão com a Wikipédia em espanhol (1929, 1936, 1940; campeões em 1937, 1938, 1941, 1942 e 1973, sem torneio na RSSSF): ficam a RSSSF; terceira fonte pedida.
 - **per-2:** Artilheiros só onde a ficha da Wikipédia traz (4 edições); as listas da RSSSF não entraram.
 - **per-2:** A Copa Perú fica de fora (competição à parte; pode entrar depois como per-copa ou como 2º nível da época).
+- **bol-2:** Coletada em 16/12/2026 (fase 3 do plano único, 2ª divisão da Bolívia; escopo A: o 2º nível nacional, 1989-2026, com todas as fases da Copa Simón Bolívar). Ainda não está no banco.
+- **bol-2:** Sem jogos: 1989-1997 (só o campeão e o vice da lista da RSSSF). Jogos parciais: as etapas departamentais de 2020-2025 só têm as tabelas (os números entram na campanha); 2026: o mata-mata final só pelo chaveamento da Wikipédia (mando presumido, sem data) e a promoção ainda não jogada (16 e 20/12).
+- **bol-2:** Clubes: 174 novos, 48 só com o departamento (a fonte não dá a cidade). A conferir com uma 3ª fonte: Universidad Cruceña (bol-2) e Universidad Santa Cruz (bol-1, 1969-1972) podem ser o mesmo clube; o vice de 1996 ("Universidad") e o de 1992 ("Universidad Católica") ficaram sem cidade na lista; o 31 de Octubre de 2010 ("-Huanuni", Oruro) ficou como o de La Paz da bol-1 (mudança de cidade).
+- **bol-2:** Na bol-1, três dados que a bol-2 contradiz: Atlético Pompeya é de Trinidad (Beni) na RSSSF de 1998-1999 (a bol-1 põe Santa Cruz); ABB é de La Paz (a bol-1 põe Sucre); Gualberto Villarroel é de Oruro (a bol-1 põe San José de Chiquitos). E o "Francesa" da bol-1 pode ser a Fancesa.
+- **bol-2:** Artilheiros só onde a ficha da Wikipédia traz (3 edições); autores dos gols da RSSSF de 1998 a 2010.
+- **bol-2:** Fora do escopo: a Copa Bolivia de 2012-2016 (o 3º nível) e as ligas departamentais (Primera A).
 
 ## Próximas competições
 

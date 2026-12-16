@@ -1,0 +1,958 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1998-0038,Unión Central,Serrano,,,normal,RSSSF
+2000-0041,Aurora,M. Paez,,,normal,RSSSF
+2000-0042,Real Santa Cruz,H. Chiorazzo,,,normal,RSSSF
+2000-0042,Real Santa Cruz,H. Chiorazzo,,,normal,RSSSF
+2000-0042,Real Santa Cruz,H. Chiorazzo,,,normal,RSSSF
+2000-0042,Real Santa Cruz,J. Méndez,,,normal,RSSSF
+2002-0011,Aurora,Adalberto Cuéllar,12,,normal,RSSSF
+2002-0011,Aurora,Tito Ortiz,28,,normal,RSSSF
+2002-0011,Aurora,Tito Ortiz,46,,normal,RSSSF
+2002-0012,Primero de Mayo de Trinidad,Carlos Molina,19,,normal,RSSSF
+2002-0012,Primero de Mayo de Trinidad,Fernando Anet,32,,normal,RSSSF
+2002-0012,Primero de Mayo de Trinidad,Fernando Anet,80,,normal,RSSSF
+2002-0012,Fancesa,Pablo Castro,8,,normal,RSSSF
+2002-0013,Fancesa,Vladimir Carballo,18,,normal,RSSSF
+2002-0013,Fancesa,Mancilla,21,,normal,RSSSF
+2002-0013,Fancesa,Edwin Callejas,45,2,normal,RSSSF
+2002-0013,Fancesa,Edwin Callejas,47,,normal,RSSSF
+2002-0013,Aurora,Tito Ortiz,23,,normal,RSSSF
+2003-0002,Mariscal Braun,Edson Santos,64,,normal,RSSSF
+2003-0002,La Paz FC,Cuba Tórrez,40,,normal,RSSSF
+2003-0003,Ingenieros,Valentin Sanca,62,,normal,RSSSF
+2003-0003,Ingenieros,Javier Santenitz,83,,normal,RSSSF
+2003-0003,Ingenieros,Marcos Arias,87,,normal,RSSSF
+2003-0003,Oruro Royal,Zenón Ledezma,47,,normal,RSSSF
+2003-0038,Real Santa Cruz,Ricardo Moreno,32,,normal,RSSSF
+2003-0038,Real Santa Cruz,Ricardo Moreno,69,,normal,RSSSF
+2003-0038,Real Santa Cruz,Ricardo Justiniano,41,,normal,RSSSF
+2003-0038,Destroyers,Carlos Saucedo,23,,normal,RSSSF
+2003-0038,Destroyers,Roberto Tórrez,85,,normal,RSSSF
+2003-0055,Primero de Mayo de Trinidad,Germán Arnet,38,,normal,RSSSF
+2003-0056,Royal Obrero,Luis Darío Vides,11,,normal,RSSSF
+2003-0056,Royal Obrero,Juan Maraude,37,,normal,RSSSF
+2003-0056,Royal Obrero,Juan Maraude,45,1,normal,RSSSF
+2003-0056,Universitario de Beni,Juan Jose Gonzales,52,,normal,RSSSF
+2003-0056,Universitario de Beni,Juan Jose Gonzales,81,,normal,RSSSF
+2003-0057,Real Santa Cruz,Limberg Céspedes,16,,normal,RSSSF
+2003-0057,Real Santa Cruz,Rosario Rivero,20,,normal,RSSSF
+2003-0057,Real Santa Cruz,Ronald Justiniano,45,3,normal,RSSSF
+2003-0057,Fancesa,Juan Vallejos,47,,normal,RSSSF
+2003-0057,Fancesa,Juan Vallejos,65,,normal,RSSSF
+2004-0001,Esparta,Gualberto Pardo,8,,normal,RSSSF
+2004-0001,Esparta,Dante Céspedes,62,,normal,RSSSF
+2004-0001,Atlético Independiente de Cochabamba,Juan Villegas,63,,normal,RSSSF
+2004-0004,Ingenieros,Hebert Riveros,90,1,normal,RSSSF
+2004-0004,Deportivo Zuraca,Miguel Pérez,90,,normal,RSSSF
+2004-0005,Esparta,Álvaro Pardo,58,,normal,RSSSF
+2004-0005,ABB,Alejandro Colombo,28,,normal,RSSSF
+2004-0006,Atlético Independiente de Cochabamba,Rubén Secco,42,,normal,RSSSF
+2004-0006,Atlético Independiente de Cochabamba,Marco dos Santos,77,,normal,RSSSF
+2004-0011,Atlético La Joya,Óscar Tapia,36,,normal,RSSSF
+2004-0012,Deportivo Zuraca,Richard Espinoza,26,,normal,RSSSF
+2004-0012,Deportivo Zuraca,Juan Gonzáles,81,,normal,RSSSF
+2004-0012,Atlético Independiente de Cochabamba,Oscar Siles,36,,normal,RSSSF
+2004-0012,Atlético Independiente de Cochabamba,Oscar Siles,74,,normal,RSSSF
+2004-0013,ABB,Mauricio Hinojosa,6,,normal,RSSSF
+2004-0013,ABB,Rodrigo Viscarra,39,,normal,RSSSF
+2004-0013,ABB,Roberto Ramirez,51,,normal,RSSSF
+2004-0014,Ingenieros,Serio Oliveira,57,,normal,RSSSF
+2004-0014,Ingenieros,Ramiro Gimenez,89,,normal,RSSSF
+2004-0014,Atlético Independiente de Cochabamba,Cardozo,47,,normal,RSSSF
+2004-0015,Esparta,Aldo Céspedes,63,,normal,RSSSF
+2004-0015,Esparta,Freddy Castellón,80,,normal,RSSSF
+2004-0015,Deportivo Zuraca,Wilson Sanchez,24,,normal,RSSSF
+2004-0015,Deportivo Zuraca,Daniel Taborga,85,,normal,RSSSF
+2004-0016,Nacional Potosí,Maximiliano Andrada,5,,normal,RSSSF
+2004-0016,Nacional Potosí,Sandro López,16,,normal,RSSSF
+2004-0016,Universitario de Potosí,Ariel Acevedo,31,,normal,RSSSF
+2004-0017,Atlético Bermejo,Franz Bustamante,45,2,normal,RSSSF
+2004-0031,Universidad Cruceña,Jorge Perrota,63,,normal,RSSSF
+2004-0034,Destroyers,Carlos Vagas 22sec,,,normal,RSSSF
+2004-0034,Destroyers,47sec,,,normal,RSSSF
+2004-0034,Destroyers,Pedro Rosa,13,,normal,RSSSF
+2004-0034,Destroyers,Isaías Viuet,20,,normal,RSSSF
+2004-0034,Destroyers,Ronald Correa,80,,normal,RSSSF
+2004-0035,Universitario de Beni,Juan Carlos Gúzman,27,,normal,RSSSF
+2004-0035,Universitario de Beni,Aldo Peña,45,1,normal,RSSSF
+2004-0035,Universitario de Beni,Aldo Peña,59,,normal,RSSSF
+2004-0035,Universitario de Beni,Manuel Brito,67,,normal,RSSSF
+2004-0035,Universitario de Beni,Hugo Ruiz,87,,normal,RSSSF
+2004-0046,Primero de Mayo de Trinidad,Roberto Torrez,42,,normal,RSSSF
+2004-0046,Universitario de Sucre,Raúl Justiniano,21,,normal,RSSSF
+2004-0047,Atlético Bermejo,Abdón Reyes,28,,normal,RSSSF
+2004-0047,Destroyers,Germán Mendez,78,,normal,RSSSF
+2004-0048,Esparta,Mario Romero,2,,normal,RSSSF
+2004-0048,Independiente Petrolero,Henry Ortiz,44,,normal,RSSSF
+2004-0049,Deportivo Zuraca,Eguez,35,,normal,RSSSF
+2004-0049,ABB,Alejandro Colombo,53,,normal,RSSSF
+2004-0050,Destroyers,Freddy Chispas,6,,normal,RSSSF
+2004-0051,Independiente Petrolero,Cardozo,62,,normal,RSSSF
+2004-0051,Esparta,Cortez,80,,normal,RSSSF
+2004-0051,Esparta,Machuca,86,,normal,RSSSF
+2004-0052,ABB,Alejandro Colomo,68,,normal,RSSSF
+2004-0052,Deportivo Zuraca,González,56,,normal,RSSSF
+2004-0053,Universitario de Sucre,Antonio Palacios,56,,normal,RSSSF
+2004-0053,Primero de Mayo de Trinidad,Marcelo Molina,32,,normal,RSSSF
+2005-0002,Atlético Independiente de Cochabamba,Andres Zurita,12,,normal,RSSSF
+2005-0002,Atlético Independiente de Cochabamba,William Lara,46,,normal,RSSSF
+2005-0003,Deportivo Huachacalla,Róger Vera,76,,normal,RSSSF
+2005-0004,ABB,Rodrigo López,5,,normal,RSSSF
+2005-0004,ABB,Mauricio Makhol,20,,normal,RSSSF
+2005-0004,ABB,Addy Ribeiro,41,,normal,RSSSF
+2005-0005,Atlético Independiente de Cochabamba,William Lara,46,,normal,RSSSF
+2005-0005,Atlético Independiente de Cochabamba,Mauricio Flores,83,,normal,RSSSF
+2005-0006,Mariscal Braun,Daniel Surubí,23,,normal,RSSSF
+2005-0006,Mariscal Braun,Daniel Surubí,37,,normal,RSSSF
+2005-0006,Esparta,Álex Zurita,6,,normal,RSSSF
+2005-0006,Esparta,Álex Zurita,41,,normal,RSSSF
+2005-0006,Esparta,Deyvi Troncoso,27,,normal,RSSSF
+2005-0007,ABB,Addy Ribeiro,15,,normal,RSSSF
+2005-0007,Atlético Independiente de Cochabamba,Norman Mendoza,31,,normal,RSSSF
+2005-0007,Atlético Independiente de Cochabamba,Andrés Zenteno,34,,normal,RSSSF
+2005-0008,Mariscal Braun,Alejandro Fernández,16,,normal,RSSSF
+2005-0008,Mariscal Braun,Edson Santos,87,,normal,RSSSF
+2005-0009,Esparta,Freddy Bermúdez,86,,normal,RSSSF
+2005-0011,ABB,Ramiro Retamozo,25,,normal,RSSSF
+2005-0011,ABB,Paolo Jacques,28,,normal,RSSSF
+2005-0011,ABB,Paolo Jacques,42,,normal,RSSSF
+2005-0011,Esparta,Álex Zurita,90,1,normal,RSSSF
+2005-0012,Mariscal Braun,Cortez,5,,normal,RSSSF
+2005-0012,Mariscal Braun,Díaz,22,,normal,RSSSF
+2005-0012,Mariscal Braun,Surubí,36,,normal,RSSSF
+2005-0012,Mariscal Braun,Surubí,44,,normal,RSSSF
+2005-0012,Mariscal Braun,Edson Santos,88,,normal,RSSSF
+2005-0012,Deportivo Huachacalla,Moreira,29,,normal,RSSSF
+2005-0013,Esparta,Deyvi Troncoso,3,,normal,RSSSF
+2005-0013,Esparta,Deyvi Troncoso,52,,normal,RSSSF
+2005-0013,Esparta,Deyvi Troncoso,68,,normal,RSSSF
+2005-0013,Esparta,Pardo,47,,normal,RSSSF
+2005-0013,Esparta,Pardo,81,,normal,RSSSF
+2005-0013,Esparta,Álex Zurita,74,,normal,RSSSF
+2005-0013,Esparta,Freddy Bermúdez,66,,normal,RSSSF
+2005-0013,Esparta,Freddy Bermúdez,85,,normal,RSSSF
+2005-0013,Atlético La Joya,Pereira,4,,normal,RSSSF
+2005-0013,Atlético La Joya,Huarita,76,,normal,RSSSF
+2005-0014,ABB,Rafael Tallaeche,6,,normal,RSSSF
+2005-0014,ABB,Addy Ribeiro,10,,normal,RSSSF
+2005-0014,ABB,José Luis Martela,45,,normal,RSSSF
+2005-0015,Atlético Independiente de Cochabamba,Marcelo Escobar,46,,normal,RSSSF
+2005-0016,Universitario de Potosí,Oscar Andrada,20,,normal,RSSSF
+2005-0017,Entel,Luis Darío Vides,,,normal,RSSSF
+2005-0018,Fancesa,Hermosilla,,,normal,RSSSF
+2005-0018,Universitario de Sucre,Marcelo Gomes,44,,normal,RSSSF
+2005-0019,Royal Obrero,Oscar Corbalán,7,,normal,RSSSF
+2005-0019,Royal Obrero,Juan Antonio Maraude,48,,normal,RSSSF
+2005-0019,Royal Obrero,Juan Antonio Maraude,87,,normal,RSSSF
+2005-0019,Royal Obrero,Franz Bustamante,74,,normal,RSSSF
+2005-0019,Universitario de Potosí,Max Andrada,71,,normal,RSSSF
+2005-0020,Universitario de Sucre,Gustavo Romanello,20,,normal,RSSSF
+2005-0020,Universitario de Sucre,Adrián Calatayud,44,,normal,RSSSF
+2005-0020,Universitario de Sucre,Ronald Hermosillo,46,,normal,RSSSF
+2005-0021,Entel,Luis Vides,54,,normal,RSSSF
+2005-0022,Royal Obrero,Oscar Carbolán,26,,normal,RSSSF
+2005-0022,Royal Obrero,Cristian Cúcaro,88,,normal,RSSSF
+2005-0023,Universitario de Sucre,Marcelo Gómez,45,,normal,RSSSF
+2005-0023,Universitario de Sucre,Marcelo Gómez,53,,normal,RSSSF
+2005-0023,Universitario de Sucre,Marcelo Gómez,65,,normal,RSSSF
+2005-0023,Entel,Carlos López,30,,normal,RSSSF
+2005-0024,Fancesa,Cristian Hemosilla,55,,normal,RSSSF
+2005-0024,Fancesa,Cristian Hemosilla,63,,normal,RSSSF
+2005-0024,Fancesa,Cristian Hemosilla,90,,normal,RSSSF
+2005-0024,Fancesa,Luis Fernando Viera,59,,normal,RSSSF
+2005-0026,Universitario de Sucre,Marcelo Gómez,90,3,normal,RSSSF
+2005-0027,Fancesa,Ezequiel Rodríguez,3,,normal,RSSSF
+2005-0027,Fancesa,Ezequiel Rodríguez,73,,normal,RSSSF
+2005-0027,Fancesa,Richard Cueto,11,,normal,RSSSF
+2005-0027,Fancesa,Jairo Reales,32,,normal,RSSSF
+2005-0027,Fancesa,Omar Guillermo,54,,normal,RSSSF
+2005-0027,Fancesa,Edwin Torres,60,,normal,RSSSF
+2005-0027,Fancesa,Diego Ruiz,87,,normal,RSSSF
+2005-0027,Stormers San Lorenzo,Rogelio Wayar,82,,normal,RSSSF
+2005-0028,Universitario de Sucre,Abdón Reyes,45,,normal,RSSSF
+2005-0028,Universitario de Sucre,Edwin Callejas,60,,normal,RSSSF
+2005-0028,Universitario de Sucre,Marcelo Gómez,90,1,normal,RSSSF
+2005-0028,Universitario de Potosí,Oscar Baéz,77,,normal,RSSSF
+2005-0030,Entel,Nelvin Soliz,43,,normal,RSSSF
+2005-0030,Entel,Marcelo Daza,81,,normal,RSSSF
+2005-0031,Universitario de Beni,Jorge Bruno,3,,normal,RSSSF
+2005-0031,Universitario de Beni,Cristian Reynaldo,35,,normal,RSSSF
+2005-0032,Vaca Díez,Sergimei Silva,22,,normal,RSSSF
+2005-0033,Guabirá,Damián Monges,47,,normal,RSSSF
+2005-0035,Universidad Cruceña,Paulo Luis Pereira,5,,normal,RSSSF
+2005-0035,Universidad Cruceña,Luis Melgar,19,,normal,RSSSF
+2005-0035,Universidad Cruceña,Jorge Perrota,47,,normal,RSSSF
+2005-0035,Universidad Cruceña,Jorge Perrota,89,,normal,RSSSF
+2005-0035,Universidad Cruceña,Morgan Mendoza,56,,normal,RSSSF
+2005-0035,Universidad Cruceña,Abraham Limpias,83,,normal,RSSSF
+2005-0035,Universidad Cruceña,Abraham Limpias,84,,normal,RSSSF
+2005-0036,Universitario de Beni,Luis Reyes,24,,normal,RSSSF
+2005-0037,Guabirá,Damián Monjes,13,,normal,RSSSF
+2005-0037,Guabirá,Carlos Saucedo,56,,normal,RSSSF
+2005-0037,Universitario de Beni,Luis Montero,18,,normal,RSSSF
+2005-0038,Municipal de Beni,Miguel Ángel Noé,65,,normal,RSSSF
+2005-0038,Municipal de Beni,Rubén Barthelemí,84,,normal,RSSSF
+2005-0039,Universidad Cruceña,Cleibe Braz de Lima,40,,normal,RSSSF
+2005-0039,Universidad Cruceña,Cleibe Braz de Lima,42,,normal,RSSSF
+2005-0039,Universidad Cruceña,Paulo Luis Pereira,52,,normal,RSSSF
+2005-0040,Paraíso de Pando,Julio Suárez,9,,normal,RSSSF
+2005-0040,Universitario de Beni,Nelson Fernández,21,,normal,RSSSF
+2005-0040,Universitario de Beni,Nelson Fernández,44,,normal,RSSSF
+2005-0040,Universitario de Beni,Christian Reynaldo,89,,normal,RSSSF
+2005-0040,Universitario de Beni,Christian Reynaldo,90,,normal,RSSSF
+2005-0041,Universidad Cruceña,José Luis Subirana,5,,normal,RSSSF
+2005-0041,Municipal de Beni,Miguel Noé,35,,normal,RSSSF
+2005-0042,Guabirá,Damián Monjes,4,,normal,RSSSF
+2005-0042,Guabirá,Juan Mendoza,8,,normal,RSSSF
+2005-0042,Guabirá,Elvis Uriona,61,,normal,RSSSF
+2005-0042,Guabirá,Wálter Balcázar,76,,normal,RSSSF
+2005-0042,Vaca Díez,Erivan Pinto,68,,normal,RSSSF
+2005-0043,Guabirá,Elvis Uriona,39,,normal,RSSSF
+2005-0043,Guabirá,Elvis Uriona,40,,normal,RSSSF
+2005-0043,Guabirá,Elvis Uriona,71,,normal,RSSSF
+2005-0043,Guabirá,Saulo Barba,61,,normal,RSSSF
+2005-0043,Guabirá,Saulo Barba,74,,normal,RSSSF
+2005-0044,Universidad Cruceña,Miguel Ortiz,90,,normal,RSSSF
+2005-0046,Entel,Nelson Chaparro,62,,normal,RSSSF
+2005-0046,Entel,Rodrigo Bottaro,83,,normal,RSSSF
+2005-0046,ABB,Rodrigo Viscarra,10,,normal,RSSSF
+2005-0047,Universidad Cruceña,Cleibe Braz de Lima,36,,normal,RSSSF
+2005-0047,Universidad Cruceña,Luis Melgar,,,normal,RSSSF
+2005-0047,Universidad Cruceña,Carlos Montero,87,,normal,RSSSF
+2005-0047,Universidad Cruceña,Adunay,90,,normal,RSSSF
+2005-0048,Universitario de Sucre,Rónald Justiniano,5,,normal,RSSSF
+2005-0048,Universitario de Sucre,Rónald Justiniano,56,,normal,RSSSF
+2005-0048,Universitario de Sucre,Gustavo Romanello,33,,normal,RSSSF
+2005-0049,Fancesa,Cristian Hermosillo,1,,normal,RSSSF
+2005-0049,Guabirá,Carlos Saucedo,23,,normal,RSSSF
+2005-0050,ABB,José Luis Martela,12,,normal,RSSSF
+2005-0050,ABB,Rodrigo Viscarra,70,,normal,RSSSF
+2005-0050,ABB,Addy Ribeiro,83,,normal,RSSSF
+2005-0051,Universidad Cruceña,Carlos Montero,83,,normal,RSSSF
+2005-0052,Universitario de Sucre,Ronald Justiniano,7,,normal,RSSSF
+2005-0052,Universitario de Sucre,Ronald Justiniano,38,,normal,RSSSF
+2005-0052,Universitario de Sucre,Gonzalo Manjón,21,,normal,RSSSF
+2005-0052,Universitario de Sucre,Roy Arroyo,33,,normal,RSSSF
+2005-0052,Universitario de Sucre,Abdón Reyes,83,,normal,RSSSF
+2005-0052,Esparta,Julio Rodrigo Alcón,46,,normal,RSSSF
+2005-0052,Esparta,Alex Zurita,49,,normal,RSSSF
+2005-0053,Guabirá,Damián Monges,36,,normal,RSSSF
+2005-0053,Guabirá,Elvis Uriona,61,,normal,RSSSF
+2005-0053,Fancesa,Cristian Hermosilla,44,,normal,RSSSF
+2005-0054,ABB,Bismarck Egüez,72,,normal,RSSSF
+2005-0054,ABB,Bismarck Egüez,86,,normal,RSSSF
+2005-0054,Guabirá,Aquino,38,,normal,RSSSF
+2005-0055,Universitario de Sucre,Ronald Justiniano,79,,normal,RSSSF
+2005-0057,Guabirá,Carlos Paz,8,,normal,RSSSF
+2005-0057,Guabirá,Carlos Saucedo,15,,normal,RSSSF
+2005-0057,Guabirá,Carlos Saucedo,25,,normal,RSSSF
+2005-0057,Guabirá,Carlos Saucedo,76,,normal,RSSSF
+2005-0057,Guabirá,Damián Monges,19,,normal,RSSSF
+2005-0057,Guabirá,Juan Mendoza,40,,normal,RSSSF
+2005-0057,Guabirá,Francisco Argüello,66,,normal,RSSSF
+2005-0057,ABB,Addy Ribeiro,67,,normal,RSSSF
+2005-0057,ABB,Mauricio Makhoul,72,,normal,RSSSF
+2005-0057,ABB,Rodrigo Viscarra,81,,normal,RSSSF
+2005-0058,Universitario de Sucre,Ronald Justiniano,49,,normal,RSSSF
+2005-0058,Universitario de Sucre,Gómez,84,,normal,RSSSF
+2005-0059,Universitario de Sucre,Ronald Justiniano,54,,normal,RSSSF
+2005-0059,Universitario de Sucre,Ronald Justiniano,75,,normal,RSSSF
+2005-0059,Universitario de Sucre,Edwin Callejas,60,,normal,RSSSF
+2005-0059,Universitario de Sucre,Abdón Reyes,71,,normal,RSSSF
+2005-0059,Universitario de Sucre,Abdón Reyes,85,,normal,RSSSF
+2005-0059,Universitario de Sucre,Gustavo Romanello,86,,normal,RSSSF
+2005-0059,Guabirá,Carlos Saucedo,42,,normal,RSSSF
+2005-0060,Destroyers,Óscar Mario Araúz,52,,normal,RSSSF
+2005-0061,Guabirá,Juan Mendoza,64,,normal,RSSSF
+2005-0061,Destroyers,Óscar Mario Araúz,21,,normal,RSSSF
+2005-0061,Destroyers,Carlos Edú Monteiro,39,,penalti,RSSSF
+2005-0061,Destroyers,Carlos Edú Monteiro,89,,normal,RSSSF
+2005-0061,Destroyers,Gilberto Ayala,59,,normal,RSSSF
+2005-0061,Destroyers,Ernesto Cabello,84,,normal,RSSSF
+2006-0001,Chaco Petrolero,Edwin Saravia,,,normal,RSSSF
+2006-0001,Chaco Petrolero,Edwin Saravia,,,normal,RSSSF
+2006-0001,Esparta,Alonso Pardo,,,normal,RSSSF
+2006-0001,Esparta,Marco dos Santos,,,normal,RSSSF
+2006-0002,Mariscal Braun,Edson Santos,,,normal,RSSSF
+2006-0002,Mariscal Braun,Luis Mendoza,,,normal,RSSSF
+2006-0003,Oruro Royal,César Toconaz,,,normal,RSSSF
+2006-0004,Esparta,Freddy Bermúdez,,,normal,RSSSF
+2006-0004,Esparta,Alonso Pardo,,,normal,RSSSF
+2006-0004,Esparta,Alonso Pardo,,,normal,RSSSF
+2006-0004,Esparta,Alex Zurita,,,normal,RSSSF
+2006-0004,Cala Cala,Jimmy Paredes,,,normal,RSSSF
+2006-0004,Cala Cala,Daniel Quiroz,,,normal,RSSSF
+2006-0005,Mariscal Braun,Edson Santos,,,normal,RSSSF
+2006-0006,Chaco Petrolero,Erwin Saravia,,,normal,RSSSF
+2006-0006,Chaco Petrolero,Erwin Saravia,,,normal,RSSSF
+2006-0006,Oruro Royal,Julio César Acosta,,,normal,RSSSF
+2006-0006,Oruro Royal,Julio César Acosta,,,normal,RSSSF
+2006-0007,Oruro Royal,Wilfredo Condori,10,,normal,RSSSF
+2006-0007,Oruro Royal,Julio César Acosta,55,,normal,RSSSF
+2006-0007,Oruro Royal,Julio César Acosta,71,,normal,RSSSF
+2006-0007,Esparta,Daniel Claure,54,,normal,RSSSF
+2006-0007,Esparta,Freddy Bermúdez,56,,normal,RSSSF
+2006-0007,Esparta,César Cespedes,77,,normal,RSSSF
+2006-0008,Cala Cala,Jimmy Paredes,60,,normal,RSSSF
+2006-0008,Cala Cala,José Quiroz,79,,normal,RSSSF
+2006-0009,Mariscal Braun,Edson Santos,16,,normal,RSSSF
+2006-0009,Mariscal Braun,Rodrigo Marcelo López,75,,normal,RSSSF
+2006-0009,Chaco Petrolero,Erwin Saravia,84,,normal,RSSSF
+2006-0009,Chaco Petrolero,Erwin Saravia,90,4,normal,RSSSF
+2006-0010,Cala Cala,Jimmy Paredes,45,,normal,RSSSF
+2006-0010,Mariscal Braun,Edson Santos,73,,normal,RSSSF
+2006-0012,Oruro Royal,Wilfredo Condori,70,,normal,RSSSF
+2006-0012,Deportivo Cristal,Germán Arias,16,,normal,RSSSF
+2006-0013,Mariscal Braun,Waldo Torrez,26,,normal,RSSSF
+2006-0013,Mariscal Braun,Waldo Torrez,53,,normal,RSSSF
+2006-0013,Mariscal Braun,Edson Santos,89,,normal,RSSSF
+2006-0013,Mariscal Braun,Rodrigo Marcelo López,90,1,normal,RSSSF
+2006-0014,Chaco Petrolero,Ricardo Medina,35,,normal,RSSSF
+2006-0015,Esparta,Freddy Bermúdez,15,,normal,RSSSF
+2006-0015,Esparta,Freddy Bermúdez,67,,normal,RSSSF
+2006-0015,Esparta,Alex Zurita,64,,normal,RSSSF
+2006-0016,Esparta,César Cespedes,12,,normal,RSSSF
+2006-0016,Oruro Royal,Mauricio Tejada,42,,normal,RSSSF
+2006-0017,Cala Cala,Josimar Montenegro,45,,normal,RSSSF
+2006-0017,Deportivo Cristal,Sergio de Oliveira,8,,normal,RSSSF
+2006-0017,Deportivo Cristal,Alexander Balanta,26,,normal,RSSSF
+2006-0017,Deportivo Cristal,Germán Arias,32,,normal,RSSSF
+2006-0018,Chaco Petrolero,Edwin Saravia,64,,normal,RSSSF
+2006-0018,Mariscal Braun,Marcial Leiva,45,,normal,RSSSF
+2006-0018,Mariscal Braun,Edson Santos,90,,normal,RSSSF
+2006-0019,Universitario de Tarija,Gustavo Romanello,,,normal,RSSSF
+2006-0019,Universitario de Tarija,Gustavo Romanello,,,normal,RSSSF
+2006-0019,Universitario de Tarija,Sergio Arriola,,,normal,RSSSF
+2006-0019,Universitario de Tarija,Sergio Arriola,,,normal,RSSSF
+2006-0019,Universitario de Tarija,Héctor Canqui,,,normal,RSSSF
+2006-0019,Municipal de Potosí,Pedro Ortiz,,,normal,RSSSF
+2006-0020,Ciclón,Germán Cruz,,,normal,RSSSF
+2006-0020,Ciclón,Jorge Benitez,,,normal,RSSSF
+2006-0021,Fancesa,Roy Arroyo,,,normal,RSSSF
+2006-0021,Fancesa,Jorge Daza,,,normal,RSSSF
+2006-0021,Deportivo Alemán de Chuquisaca,Jaime León,,,normal,RSSSF
+2006-0022,Nacional Potosí,Oscar Andrada,,,normal,RSSSF
+2006-0022,Nacional Potosí,Oscar Andrada,,,normal,RSSSF
+2006-0022,Nacional Potosí,Saúl Montoya,,,normal,RSSSF
+2006-0023,Fancesa,Richard Torrico,,,normal,RSSSF
+2006-0023,Fancesa,Rolando Torres,,,normal,RSSSF
+2006-0023,Fancesa,Frigmar Daniel Yarari,,,normal,RSSSF
+2006-0024,Universitario de Tarija,Edgar Solíz,,,normal,RSSSF
+2006-0025,Deportivo Alemán de Chuquisaca,José Barros,76,,normal,RSSSF
+2006-0025,Ciclón,Rodrigo Botaro,17,,normal,RSSSF
+2006-0025,Ciclón,Rodrigo Botaro,57,,normal,RSSSF
+2006-0025,Ciclón,Rodrigo Botaro,87,,normal,RSSSF
+2006-0025,Ciclón,Juan Maraude,82,,normal,RSSSF
+2006-0026,Fancesa,Juan Pablo Grass,64,,normal,RSSSF
+2006-0026,Fancesa,Rafael Paqui,68,,normal,RSSSF
+2006-0026,Universitario de Tarija,Héctor Canchi,72,,normal,RSSSF
+2006-0027,Nacional Potosí,Ronald Puma,,,normal,RSSSF
+2006-0027,Nacional Potosí,Ronald Puma,,,normal,RSSSF
+2006-0027,Nacional Potosí,Oscar Andrada,,,normal,RSSSF
+2006-0027,Nacional Potosí,Oscar Andrada,,,normal,RSSSF
+2006-0027,Nacional Potosí,Nicolás Canalis,,,normal,RSSSF
+2006-0027,Nacional Potosí,Jorge Segovia,,,normal,RSSSF
+2006-0028,Universitario de Tarija,Gustavo Luis Romanello,46,,normal,RSSSF
+2006-0028,Universitario de Tarija,Gustavo Luis Romanello,65,,normal,RSSSF
+2006-0028,Universitario de Tarija,Edgar Solíz,89,,normal,RSSSF
+2006-0028,Universitario de Tarija,Sergio Sosa,90,,normal,RSSSF
+2006-0029,Fancesa,Juan Pablo Grass,40,,normal,RSSSF
+2006-0029,Fancesa,Derlis Arca,46,,normal,RSSSF
+2006-0030,Nacional Potosí,Nicolás Canalis,75,,normal,RSSSF
+2006-0030,Ciclón,Eduardo Pereira,61,,normal,RSSSF
+2006-0030,Ciclón,Iván Zerda,81,,normal,RSSSF
+2006-0030,Ciclón,Iván Zerda,86,,normal,RSSSF
+2006-0031,Universitario de Tarija,Gustavo Luis Romanello,9,,normal,RSSSF
+2006-0031,Universitario de Tarija,Rickson Santos Santana,51,,normal,RSSSF
+2006-0031,Ciclón,Juan Maraude,26,,normal,RSSSF
+2006-0031,Ciclón,Juan Maraude,39,,normal,RSSSF
+2006-0031,Ciclón,Juan Maraude,70,,normal,RSSSF
+2006-0031,Ciclón,Juan Maraude,78,,normal,RSSSF
+2006-0032,Fancesa,Juan Pablo Grass,3,,penalti,RSSSF
+2006-0032,Fancesa,Juan Pablo Grass,87,,normal,RSSSF
+2006-0032,Fancesa,Juan Pablo Grass,89,,normal,RSSSF
+2006-0032,Fancesa,Richard Torrico,83,,normal,RSSSF
+2006-0033,Deportivo Alemán de Chuquisaca,Jorge Calvo,23,,normal,RSSSF
+2006-0033,Deportivo Alemán de Chuquisaca,Romel Mariscal,29,,normal,RSSSF
+2006-0033,Deportivo Alemán de Chuquisaca,José Vaca,76,,penalti,RSSSF
+2006-0033,Nacional Potosí,Raúl Cardozo,19,,normal,RSSSF
+2006-0033,Nacional Potosí,Raúl Cardozo,55,,normal,RSSSF
+2006-0033,Nacional Potosí,Saúl Montoya,24,,normal,RSSSF
+2006-0033,Nacional Potosí,Saúl Montoya,63,,normal,RSSSF
+2006-0033,Nacional Potosí,Nicolás Canalis,63,,normal,RSSSF
+2006-0033,Nacional Potosí,Ronald Puma,73,,normal,RSSSF
+2006-0034,Ciclón,Germán Cruz,20,,normal,RSSSF
+2006-0034,Ciclón,Juan Maraude,23,,normal,RSSSF
+2006-0034,Ciclón,Juan Maraude,38,,normal,RSSSF
+2006-0034,Ciclón,Iván Zerda,45,,normal,RSSSF
+2006-0034,Ciclón,Wilber Viluyo,84,,normal,RSSSF
+2006-0035,Universitario de Tarija,Adrián Alberto Cúcaro,46,,normal,RSSSF
+2006-0035,Fancesa,Addy Ribeiro,39,,normal,RSSSF
+2006-0035,Fancesa,José Daza,47,,normal,RSSSF
+2006-0036,Nacional Potosí,Ronald Puma,10,,normal,RSSSF
+2006-0036,Nacional Potosí,Ronald Puma,25,,normal,RSSSF
+2006-0036,Nacional Potosí,Ronald Puma,61,,normal,RSSSF
+2006-0036,Nacional Potosí,Nicolás Canalis,81,,normal,RSSSF
+2006-0036,Nacional Potosí,Oscar Andrada,84,,normal,RSSSF
+2006-0038,Vaca Díez,Yarned Castedo,52,,normal,RSSSF
+2006-0038,27 de Mayo de Pando,Leonardo Bruno Suárez,57,,normal,RSSSF
+2006-0039,Real Mamoré,Alfaro Uriona,71,,normal,RSSSF
+2006-0039,Real Mamoré,Felipe de Oliveira,84,,normal,RSSSF
+2006-0039,PSJ La Palmera,Nelson Fernández,68,,normal,RSSSF
+2006-0041,Guabirá,José Barba,57,,normal,RSSSF
+2006-0042,27 de Mayo de Pando,Carlos Cardenas,1,,normal,RSSSF
+2006-0043,PSJ La Palmera,Darwin Coimbra,43,,normal,RSSSF
+2006-0043,Real Mamoré,Carlos Molina,41,,normal,RSSSF
+2006-0043,Real Mamoré,Felipe De Oliveira,44,,normal,RSSSF
+2006-0044,Guabirá,Juliano De Lima Silva,4,,normal,RSSSF
+2006-0044,Guabirá,Alonso Camarena,34,,normal,RSSSF
+2006-0045,PSJ La Palmera,Juan José Gonzáles,22,,normal,RSSSF
+2006-0045,PSJ La Palmera,Rigoberto Calzadilla,41,,normal,RSSSF
+2006-0045,PSJ La Palmera,Rigoberto Calzadilla,69,,normal,RSSSF
+2006-0045,Universidad Cruceña,Paulo Luis Pereira,81,,normal,RSSSF
+2006-0046,Real Mamoré,Rodrigo Urquiza,15,,normal,RSSSF
+2006-0046,Vaca Díez,Hammer Roca,68,,normal,RSSSF
+2006-0047,Real Mamoré,Carlos Alberto Molina,5,,normal,RSSSF
+2006-0048,Universidad Cruceña,Aldo Peña,1,,normal,RSSSF
+2006-0048,Universidad Cruceña,Aldo Peña,20,,normal,RSSSF
+2006-0048,Universidad Cruceña,Aldo Peña,40,,normal,RSSSF
+2006-0048,Universidad Cruceña,Aldo Peña,45,,normal,RSSSF
+2006-0048,Universidad Cruceña,Aldo Peña,55,,normal,RSSSF
+2006-0048,Universidad Cruceña,Aldo Peña,81,,normal,RSSSF
+2006-0048,Universidad Cruceña,Paulo Luis Pereira,24,,normal,RSSSF
+2006-0048,Universidad Cruceña,Paulo Luis Pereira,31,,normal,RSSSF
+2006-0048,Universidad Cruceña,Freddy Chispas,51,,normal,RSSSF
+2006-0048,Universidad Cruceña,Freddy Chispas,56,,normal,RSSSF
+2006-0048,Universidad Cruceña,Abraham Limpias,70,,normal,RSSSF
+2006-0048,Universidad Cruceña,Abraham Limpias,80,,normal,RSSSF
+2006-0048,Universidad Cruceña,Juan Pablo Fernández,61,,normal,RSSSF
+2006-0049,PSJ La Palmera,Wilfredo Cubillas,18,,normal,RSSSF
+2006-0049,PSJ La Palmera,Juan José Gonzáles,72,,normal,RSSSF
+2006-0049,Vaca Díez,Johamet Castedo,33,,normal,RSSSF
+2006-0049,Vaca Díez,Osvaldito Hurtado,73,,normal,RSSSF
+2006-0050,Real Mamoré,José Leandro Padilla,37,,normal,RSSSF
+2006-0050,Real Mamoré,Emerson Felipe de Oliveira,82,,normal,RSSSF
+2006-0051,Universidad Cruceña,Carlos Alberto Montero,3,,normal,RSSSF
+2006-0051,Universidad Cruceña,Carlos Alberto Montero,38,,normal,RSSSF
+2006-0051,Universidad Cruceña,Aldo Peña,25,,normal,RSSSF
+2006-0051,Universidad Cruceña,Aldo Peña,54,,normal,RSSSF
+2006-0051,Universidad Cruceña,Luis Fernando Hurtado,67,,normal,RSSSF
+2006-0051,Universidad Cruceña,José Luis Rodriguez,83,,normal,RSSSF
+2006-0052,PSJ La Palmera,Juan José Gonzáles,40,,normal,RSSSF
+2006-0052,PSJ La Palmera,Darwin Coimbra,47,,normal,RSSSF
+2006-0052,Guabirá,Elvis Uriona,58,,normal,RSSSF
+2006-0052,Guabirá,Juliano de Lima Silva,70,,normal,RSSSF
+2006-0053,Real Mamoré,Miguel Noé,50,,normal,RSSSF
+2006-0053,Universidad Cruceña,Javier Zeballos,40,,normal,RSSSF
+2006-0053,Universidad Cruceña,Carlos Alberto Montero,70,,normal,RSSSF
+2006-0054,PSJ La Palmera,Roboan Suárez,21,,normal,RSSSF
+2006-0054,PSJ La Palmera,Roboan Suárez,58,,normal,RSSSF
+2006-0054,PSJ La Palmera,Rigoberto Calzadilla,37,,normal,RSSSF
+2006-0054,PSJ La Palmera,Juan José González,71,,normal,RSSSF
+2006-0054,PSJ La Palmera,Juan José González,73,,normal,RSSSF
+2006-0054,PSJ La Palmera,Nelson Fernández,79,,normal,RSSSF
+2006-0054,PSJ La Palmera,Alvaro Orellana,89,,normal,RSSSF
+2006-0054,27 de Mayo de Pando,Sergio Gonzáles,11,,normal,RSSSF
+2006-0054,27 de Mayo de Pando,Leonardo Bruno Suárez,27,,normal,RSSSF
+2006-0055,Guabirá,Alonso Camarena,44,,normal,RSSSF
+2006-0056,Esparta,Marco dos Santos,77,,normal,RSSSF
+2006-0056,Mariscal Braun,Waldo Torrez,14,,normal,RSSSF
+2006-0056,Mariscal Braun,Edson Santos,90,,normal,RSSSF
+2006-0057,Guabirá,Alonso Miguel Camarena,74,,normal,RSSSF
+2006-0057,Ciclón,Juan Antonio Maraude,22,,normal,RSSSF
+2006-0057,Ciclón,Juan Antonio Maraude,58,,normal,RSSSF
+2006-0058,Real Mamoré,Carlos Alberto Molina,20,,normal,RSSSF
+2006-0059,Fancesa,Arístides Nuñez,29,,normal,RSSSF
+2006-0059,Ciclón,Juan Antonio Maraude,15,,normal,RSSSF
+2006-0059,Ciclón,Juan Antonio Maraude,24,,normal,RSSSF
+2006-0059,Ciclón,Juan Antonio Maraude,69,,normal,RSSSF
+2006-0059,Ciclón,Germán Cruz,21,,normal,RSSSF
+2006-0059,Ciclón,Marcelo Ugarte,61,,normal,RSSSF
+2006-0059,Ciclón,Rodrigo Bottaro,81,,normal,RSSSF
+2006-0060,Guabirá,Alonso Miguel Camarena,17,,normal,RSSSF
+2006-0060,Guabirá,Roly Sejas,67,,normal,RSSSF
+2006-0060,Guabirá,Marco Jordán,75,,normal,RSSSF
+2006-0060,Esparta,César Céspedes,90,1,normal,RSSSF
+2006-0061,Real Mamoré,José Leandro Padilla,53,,normal,RSSSF
+2006-0062,Guabirá,Alonso Miguel Camarena,57,,normal,RSSSF
+2006-0063,Esparta,Freddy Bermudez,10,,normal,RSSSF
+2006-0063,Esparta,Marco dos Santos,67,,normal,RSSSF
+2006-0063,Fancesa,Addy Ribeiro,16,,normal,RSSSF
+2006-0063,Fancesa,Johnny Coronado,38,,normal,RSSSF
+2006-0064,Real Mamoré,Carlos Alberto Molina,85,,normal,RSSSF
+2006-0064,Ciclón,Rodrigo Bottaro,66,,normal,RSSSF
+2006-0065,Guabirá,Elvis Uriona,17,,normal,RSSSF
+2006-0065,Guabirá,Jorge Damián Perrota,72,,normal,RSSSF
+2006-0065,Fancesa,Johnny Coronado,18,,normal,RSSSF
+2006-0065,Fancesa,Jorge Luis Daza,86,,normal,RSSSF
+2006-0065,Fancesa,Mauricio Guzmán,90,,normal,RSSSF
+2006-0066,Ciclón,Juan Antonio Maraude,14,,normal,RSSSF
+2006-0066,Ciclón,Juan Antonio Maraude,60,,normal,RSSSF
+2006-0066,Ciclón,Iván Zerda,,,normal,RSSSF
+2006-0067,Real Mamoré,Emerson Felipe de Oliveira,37,,normal,RSSSF
+2006-0067,Real Mamoré,Emerson Felipe de Oliveira,58,,normal,RSSSF
+2006-0067,Real Mamoré,Carlos Alberto Molina,45,,normal,RSSSF
+2006-0067,Real Mamoré,Miguel Camacho,72,,normal,RSSSF
+2006-0067,Esparta,César Céspedes,44,,normal,RSSSF
+2006-0068,Ciclón,Juan Maraude,38,,normal,RSSSF
+2006-0068,Esparta,René Chávez,79,,normal,RSSSF
+2006-0069,Fancesa,Richard Torrico,44,,normal,RSSSF
+2006-0069,Fancesa,Lino Candia,85,,normal,RSSSF
+2006-0069,Mariscal Braun,Alejandro Fernández,26,,normal,RSSSF
+2006-0069,Mariscal Braun,Alejandro Colomo,37,,normal,RSSSF
+2006-0070,Real Mamoré,Miguel Angel Noé,30,,normal,RSSSF
+2006-0070,Real Mamoré,Miguel Angel Noé,60,,normal,RSSSF
+2006-0070,Real Mamoré,José Leandro Padilla,75,,normal,RSSSF
+2006-0070,Guabirá,Marco Jordán,86,,normal,RSSSF
+2006-0071,Destroyers,Oscar Mario Arauz,81,,normal,RSSSF
+2006-0071,Ciclón,Rodrigo Bottaro,77,,normal,RSSSF
+2006-0072,Ciclón,Rodrigo Bottaro,53,,normal,RSSSF
+2006-0072,Destroyers,Gilberto Ayala,14,,normal,RSSSF
+2006-0072,Destroyers,Luiz Murilo Cazagrande Sampaio,64,,normal,RSSSF
+2007-0055,Fancesa,Marcelo Chavez,,,normal,RSSSF
+2007-0055,Fancesa,Antonio Palacios,,,normal,RSSSF
+2007-0055,Universitario de Cochabamba,Pablo Perez,,,normal,RSSSF
+2007-0056,Mariscal Braun,Ruben Alcocer,,,normal,RSSSF
+2007-0057,Real Santa Cruz,Luis Salazar,,,normal,RSSSF
+2007-0057,Real Santa Cruz,Luis Salazar,,,normal,RSSSF
+2007-0057,Real Santa Cruz,Luis Carlos Paz,,,normal,RSSSF
+2007-0057,Real Santa Cruz,Juliano De Lima,,,normal,RSSSF
+2007-0057,Nacional Potosí,Nicolas Canadis,,,normal,RSSSF
+2007-0057,Nacional Potosí,Ronald Puma,,,normal,RSSSF
+2007-0058,Guabirá,Jose Martin Menacho,,,normal,RSSSF
+2007-0058,Guabirá,Jose Martin Menacho,,,normal,RSSSF
+2007-0058,Guabirá,Jose Martin Menacho,,,normal,RSSSF
+2007-0058,Guabirá,Freddy Chispas,,,normal,RSSSF
+2007-0058,Guabirá,Guillermo Agudelo,,,normal,RSSSF
+2007-0058,Guabirá,Elvis Godoy,,,normal,RSSSF
+2007-0058,Guabirá,Elvis Uriona,,,normal,RSSSF
+2007-0059,Nacional Potosí,Ronald Puma,,,normal,RSSSF
+2007-0059,Nacional Potosí,Ronald Puma,,,normal,RSSSF
+2007-0059,Nacional Potosí,Maximiliano Andrada,,,normal,RSSSF
+2007-0060,Universitario de Cochabamba,Javier Alejandro Guzman,,,normal,RSSSF
+2007-0060,Universitario de Cochabamba,Edwin Guardia,,,penalti,RSSSF
+2007-0060,Universitario de Cochabamba,Edwin Guardia,,,penalti,RSSSF
+2007-0061,Guabirá,Jose Martin Menacho,,,penalti,RSSSF
+2007-0061,Guabirá,Jose Martin Menacho,,,normal,RSSSF
+2007-0061,Guabirá,Guillermo Agudelo,,,normal,RSSSF
+2007-0061,Guabirá,Guillermo Agudelo,,,normal,RSSSF
+2007-0061,Guabirá,Guillermo Agudelo,,,normal,RSSSF
+2007-0061,Guabirá,Freddy Chispas,,,normal,RSSSF
+2007-0061,Fancesa,Antonio Palacios,,,normal,RSSSF
+2007-0063,Fancesa,Limbert Osinaga,,,normal,RSSSF
+2007-0064,Nacional Potosí,Ernesto Cabello,,,normal,RSSSF
+2007-0065,Guabirá,Guillermo Agudelo,,,normal,RSSSF
+2007-0065,Guabirá,Guillermo Agudelo,,,normal,RSSSF
+2007-0065,Nacional Potosí,Ernesto Cabello,,,normal,RSSSF
+2007-0066,Nacional Potosí,Nicolas Canadis,,,normal,RSSSF
+2007-0066,Nacional Potosí,Ernesto Cabello,,,normal,RSSSF
+2007-0068,Aurora,Edson Zenteno,12,,penalti,RSSSF
+2007-0068,Aurora,Oliver Christian Fernandez,23,,normal,RSSSF
+2007-0068,Aurora,Isidro Candia,90,3,normal,RSSSF
+2007-0069,Nacional Potosí,Fernando Batiste,25,,contra,RSSSF
+2007-0069,Nacional Potosí,Maximiliano Andrada,50,,normal,RSSSF
+2007-0069,Aurora,Oliver Christian Fernandez,1,,normal,RSSSF
+2007-0069,Aurora,Isidro Candia,43,,normal,RSSSF
+2009-0001,Universitario de Cochabamba,Javier Alejandro Guzman,90,,normal,RSSSF
+2009-0001,Universitario de Cochabamba,Elias Perez,91,,normal,RSSSF
+2009-0002,Enrique Happ,Rogelio Correa,45,,normal,RSSSF
+2009-0002,Enrique Happ,Rogelio Correa,80,,normal,RSSSF
+2009-0002,Enrique Happ,Cesar Cespedes,60,,penalti,RSSSF
+2009-0002,Enrique Happ,Alexander Dorado,93,,normal,RSSSF
+2009-0002,Fraternidad Tigres,Ruben Alcocer,21,,normal,RSSSF
+2009-0003,Oruro Royal,Wellington Martins,52,,normal,RSSSF
+2009-0003,Oruro Royal,Daison de Jesus Guale,70,,normal,RSSSF
+2009-0004,Oruro Royal,Wellington Martins,5,,normal,RSSSF
+2009-0004,Oruro Royal,Wellington Martins,12,,normal,RSSSF
+2009-0004,Oruro Royal,Luis Alberto Ramos,36,,normal,RSSSF
+2009-0004,Oruro Royal,Luis Alberto Ramos,41,,normal,RSSSF
+2009-0004,Oruro Royal,Luis Alberto Ramos,92,,normal,RSSSF
+2009-0004,Oruro Royal,Gabriel Vazquez,85,,normal,RSSSF
+2009-0004,Universitario de Cochabamba,Romer Guillen,21,,normal,RSSSF
+2009-0004,Universitario de Cochabamba,Javier Alejandro Guzman,80,,normal,RSSSF
+2009-0004,Universitario de Cochabamba,Richard Rodriguez,88,,normal,RSSSF
+2009-0005,Deportivo Cristal,Norman Cardozo,2,,normal,RSSSF
+2009-0005,Deportivo Cristal,Gualberto Pardo,71,,normal,RSSSF
+2009-0005,Deportivo Cristal,Alexander Llanos,90,,normal,RSSSF
+2009-0005,Enrique Happ,Dardo Joaquin Rios,65,,normal,RSSSF
+2009-0006,Fraternidad Tigres,Yamil Viscarra,10,,normal,RSSSF
+2009-0006,Fraternidad Tigres,Carlos Guardia,51,,normal,RSSSF
+2009-0007,31 de Octubre,Daniel Condori,2,,normal,RSSSF
+2009-0008,Fraternidad Tigres,Yamil Viscarra,24,,normal,RSSSF
+2009-0008,Fraternidad Tigres,Marcelo Bracamante,81,,penalti,RSSSF
+2009-0009,Enrique Happ,Dardo Joaquin Rios,63,,normal,RSSSF
+2009-0010,Universitario de Cochabamba,Huascar Zeballos,50,,normal,RSSSF
+2009-0010,Universitario de Cochabamba,Jimmy Paredes,58,,normal,RSSSF
+2009-0010,Universitario de Cochabamba,Javier Alejandro Guzman,89,,normal,RSSSF
+2009-0010,Oruro Royal,Daison de Jesus Guale,67,,normal,RSSSF
+2009-0010,Oruro Royal,Wellington Martins,76,,normal,RSSSF
+2009-0011,Enrique Happ,Carlos Arias,27,,normal,RSSSF
+2009-0011,Enrique Happ,Carlos Arias,45,,normal,RSSSF
+2009-0011,Deportivo Cristal,Gualberto Pardo,28,,normal,RSSSF
+2009-0013,Fraternidad Tigres,Diego Ortiz,53,,normal,RSSSF
+2009-0013,Fraternidad Tigres,Mike Montaño,55,,normal,RSSSF
+2009-0013,Enrique Happ,Carlos Arias,24,,normal,RSSSF
+2009-0013,Enrique Happ,Dardo Joaquin Rios,30,,normal,RSSSF
+2009-0013,Enrique Happ,Dardo Joaquin Rios,50,,normal,RSSSF
+2009-0014,31 de Octubre,Diones Da Silva,49,,normal,RSSSF
+2009-0014,Universitario de Cochabamba,Javier Alejandro Guzman,93,,normal,RSSSF
+2009-0015,Oruro Royal,Wellington Martins,14,,normal,RSSSF
+2009-0015,Oruro Royal,Wellington Martins,21,,normal,RSSSF
+2009-0015,Oruro Royal,Wellington Martins,34,,normal,RSSSF
+2009-0015,Oruro Royal,Wellington Martins,44,,normal,RSSSF
+2009-0015,Oruro Royal,Luis Alberto Ramos,81,,normal,RSSSF
+2009-0015,Deportivo Cristal,Paulo Viana Da Silva,6,,normal,RSSSF
+2009-0015,Deportivo Cristal,Gualberto Pardo,88,,penalti,RSSSF
+2009-0016,Oruro Royal,Wellington Martins,33,,normal,RSSSF
+2009-0016,31 de Octubre,Marcelo Vitto,66,,normal,RSSSF
+2009-0017,Deportivo Cristal,Francisco Lijeron,3,,normal,RSSSF
+2009-0017,Deportivo Cristal,Norman Cardozo,76,,normal,RSSSF
+2009-0017,Fraternidad Tigres,Mike Montaño,1,,normal,RSSSF
+2009-0017,Fraternidad Tigres,Mike Montaño,49,,normal,RSSSF
+2009-0017,Fraternidad Tigres,Mike Montaño,50,,normal,RSSSF
+2009-0017,Fraternidad Tigres,Mike Montaño,85,,normal,RSSSF
+2009-0018,Enrique Happ,Cesar Cespedes,21,,normal,RSSSF
+2009-0018,Enrique Happ,Alexander Dorado,72,,normal,RSSSF
+2009-0018,Universitario de Cochabamba,Alex Aguilar,49,,penalti,RSSSF
+2009-0018,Universitario de Cochabamba,Alex Aguilar,81,,penalti,RSSSF
+2009-0018,Universitario de Cochabamba,Javier Alejandro Guzman,87,,normal,RSSSF
+2009-0019,Real Charcas Petrolero,Edwin Carrion,8,,penalti,RSSSF
+2009-0019,Real Charcas Petrolero,Rudy Paez,62,,normal,RSSSF
+2009-0019,Real Charcas Petrolero,Elvio Erazo,63,,normal,RSSSF
+2009-0019,Real Charcas Petrolero,Juan Cuenca,88,,normal,RSSSF
+2009-0019,Stormers San Lorenzo,Ulises Cespedes,32,,normal,RSSSF
+2009-0019,Stormers San Lorenzo,Adrian Cuellar,54,,normal,RSSSF
+2009-0020,Independiente Petrolero,Luis Fernando Galvez,65,,contra,RSSSF
+2009-0021,Ciclón,Victor Hugo Melgar,3,,normal,RSSSF
+2009-0021,Ciclón,Victor Hugo Melgar,39,,normal,RSSSF
+2009-0021,Ciclón,Gonzalo Daniel Acosta,36,,normal,RSSSF
+2009-0021,Ciclón,Gonzalo Daniel Acosta,52,,normal,RSSSF
+2009-0021,Ciclón,Gonzalo Daniel Acosta,90,,normal,RSSSF
+2009-0021,Universitario de Potosí,Oscar Andrada,6,,normal,RSSSF
+2009-0022,Ciclón,Gonzalo Acosta,14,,normal,RSSSF
+2009-0022,Ciclón,Gonzalo Acosta,73,,normal,RSSSF
+2009-0022,Ciclón,Gonzalo Acosta,92,,normal,RSSSF
+2009-0022,Ciclón,Edson Marcelo Zenteno,63,,normal,RSSSF
+2009-0024,Universitario de Potosí,Jorge Choque,55,,normal,RSSSF
+2009-0024,Stormers San Lorenzo,Ulises Cespedes,1,,normal,RSSSF
+2009-0024,Stormers San Lorenzo,Alain Saavedra,2,,normal,RSSSF
+2009-0024,Stormers San Lorenzo,Alain Saavedra,86,,normal,RSSSF
+2009-0025,Stormers San Lorenzo,Enrique Mendoza,12,,normal,RSSSF
+2009-0025,Stormers San Lorenzo,Enrique Mendoza,36,,normal,RSSSF
+2009-0025,Stormers San Lorenzo,Rolando Salces,75,,normal,RSSSF
+2009-0026,Universitario de Potosí,Oscar Andrada,70,,penalti,RSSSF
+2009-0026,Independiente Petrolero,Juan Perez,30,,normal,RSSSF
+2009-0026,Independiente Petrolero,Juan Perez,59,,normal,RSSSF
+2009-0026,Independiente Petrolero,Juan Perez,64,,normal,RSSSF
+2009-0026,Independiente Petrolero,Pedro Puma,41,,normal,RSSSF
+2009-0027,Ciclón,Gonzalo Daniel Acosta,43,,normal,RSSSF
+2009-0028,Ciclón,Victor Hugo Melgar,22,,normal,RSSSF
+2009-0028,Ciclón,Gonzalo Daniel Acosta,48,,normal,RSSSF
+2009-0028,Ciclón,Leonardo Jesus Palombizio,91,,normal,RSSSF
+2009-0030,Real Charcas Petrolero,Eladio Centurion,45,,normal,RSSSF
+2009-0030,Real Charcas Petrolero,Juan Cuenca,63,,normal,RSSSF
+2009-0030,Fancesa,Ronald Caballero,35,,normal,RSSSF
+2009-0031,Universitario de Potosí,Oscar Andrada,55,,normal,RSSSF
+2009-0032,Stormers San Lorenzo,Alaime Saavedra,14,,penalti,RSSSF
+2009-0032,Stormers San Lorenzo,Alaime Saavedra,82,,normal,RSSSF
+2009-0032,Stormers San Lorenzo,Alaime Saavedra,86,,normal,RSSSF
+2009-0032,Real Charcas Petrolero,Eladio Centurion,37,,penalti,RSSSF
+2009-0033,Independiente Petrolero,Antonio Palacios,54,,normal,RSSSF
+2009-0034,Fancesa,Carlos Silva,1,,normal,RSSSF
+2009-0034,Fancesa,Robin Polanco,68,,normal,RSSSF
+2009-0034,Fancesa,Rodrigo Avila,91,,normal,RSSSF
+2009-0034,Stormers San Lorenzo,Alain Saavedra,30,,normal,RSSSF
+2009-0036,Ciclón,Edson Marcelo Zenteno,24,,normal,RSSSF
+2009-0036,Ciclón,Edson Marcelo Zenteno,77,,normal,RSSSF
+2009-0037,Guabirá,Victor Hugo Angola,31,,normal,RSSSF
+2009-0037,Guabirá,Victor Hugo Angola,65,,normal,RSSSF
+2009-0037,Destroyers,Grover Cuellar,75,,normal,RSSSF
+2009-0039,Universitario de Beni,Christian del Rosario Gonzalez,67,,normal,RSSSF
+2009-0040,Guabirá,Edwin Alpire,76,,normal,RSSSF
+2009-0041,Universitario de Pando,Jamer Soria,11,,normal,RSSSF
+2009-0041,Universitario de Pando,Jamer Soria,36,,normal,RSSSF
+2009-0042,Primero de Mayo de Trinidad,Julio Cesar Caceres,5,,normal,RSSSF
+2009-0042,Universitario de Beni,Christian del Rosario Gonzalez,28,,normal,RSSSF
+2009-0044,Primero de Mayo de Trinidad,David Alfaro,19,,normal,RSSSF
+2009-0044,Universitario de Pando,Francisco Diaz,50,,normal,RSSSF
+2009-0044,Universitario de Pando,Jamer Soria,54,,normal,RSSSF
+2009-0044,Universitario de Pando,Miguel Angel Mercado,67,,normal,RSSSF
+2009-0045,Universitario de Beni,Ronald Justiniano,8,,normal,RSSSF
+2009-0045,Universitario de Beni,Ronald Justiniano,20,,normal,RSSSF
+2009-0045,Destroyers,Wilberto Cubilla,11,,normal,RSSSF
+2009-0045,Destroyers,Carlos Eduardo Monteiro,65,,penalti,RSSSF
+2009-0045,Destroyers,Johnny Etcheverry,80,,normal,RSSSF
+2009-0046,Destroyers,Carlos Eduardo Monteiro,18,,normal,RSSSF
+2009-0046,Destroyers,Carlos Eduardo Monteiro,39,,normal,RSSSF
+2009-0046,Destroyers,Wilberto Cubilla,68,,normal,RSSSF
+2009-0046,Destroyers,Carlos Montero,90,,normal,RSSSF
+2009-0047,Primero de Mayo de Trinidad,Gustavo Arce,2,,normal,RSSSF
+2009-0047,Primero de Mayo de Trinidad,David Alfaro,6,,normal,RSSSF
+2009-0047,Guabirá,Luis Carlos Paz,63,,normal,RSSSF
+2009-0047,Guabirá,Delio Ojeda,94,,normal,RSSSF
+2009-0048,Universitario de Beni,Ronald Justiniano,25,,penalti,RSSSF
+2009-0048,Universitario de Beni,Franz Roman,40,,normal,RSSSF
+2009-0048,Universitario de Beni,Mario Vargas,83,,normal,RSSSF
+2009-0048,Universitario de Beni,Mario Vargas,87,,normal,RSSSF
+2009-0048,Universitario de Pando,Miguel Angel Mercado,62,,normal,RSSSF
+2009-0049,Guabirá,Alvaro Paniagua,47,,normal,RSSSF
+2009-0049,Guabirá,Carlos Eduardo Sabja,68,,normal,RSSSF
+2009-0050,Universitario de Beni,Christian del Rosario Gonzalez,23,,normal,RSSSF
+2009-0050,Universitario de Beni,Christian del Rosario Gonzalez,53,,normal,RSSSF
+2009-0050,Universitario de Beni,Ronald Justiniano,51,,normal,RSSSF
+2009-0050,Universitario de Beni,Ronald Justiniano,54,,normal,RSSSF
+2009-0050,Universitario de Beni,Darwin Coimbra,70,,normal,RSSSF
+2009-0050,Universitario de Beni,Diego Zabrana,77,,normal,RSSSF
+2009-0050,Vaca Díez,Julio Cesar Suarez,80,,normal,RSSSF
+2009-0051,Primero de Mayo de Trinidad,Lorgio Samir Leon,45,1,normal,RSSSF
+2009-0051,Destroyers,Carlos Eduardo Monteiro,28,,normal,RSSSF
+2009-0051,Destroyers,Grover Cuellar,51,,normal,RSSSF
+2009-0051,Destroyers,Grover Cuellar,74,,normal,RSSSF
+2009-0051,Destroyers,Grover Cuellar,90,,normal,RSSSF
+2009-0052,Destroyers,Laercio Jose Aguiar Cavalheiro,13,,normal,RSSSF
+2009-0052,Destroyers,Laercio Jose Aguiar Cavalheiro,31,,normal,RSSSF
+2009-0052,Destroyers,Carlos Montero,72,,normal,RSSSF
+2009-0053,Universitario de Beni,Christian del Rosario Gonzalez,90,,normal,RSSSF
+2009-0053,Guabirá,Edwin Alpire,60,,normal,RSSSF
+2009-0053,Guabirá,Cesar Bordaberry,85,,normal,RSSSF
+2009-0054,Primero de Mayo de Trinidad,Limberg Mendez,36,,normal,RSSSF
+2009-0054,Primero de Mayo de Trinidad,Limberg Mendez,40,,normal,RSSSF
+2009-0054,Primero de Mayo de Trinidad,Limberg Mendez,42,,normal,RSSSF
+2009-0054,Primero de Mayo de Trinidad,Limberg Mendez,72,,normal,RSSSF
+2009-0054,Primero de Mayo de Trinidad,Guillermo Agudelo,57,,normal,RSSSF
+2009-0054,Primero de Mayo de Trinidad,David Alfaro,73,,normal,RSSSF
+2009-0054,Vaca Díez,Johnny Nay,81,,normal,RSSSF
+2009-0055,Destroyers,Laercio Jose Aguiar Cavalheiro,57,,normal,RSSSF
+2009-0055,Destroyers,Carlos Eduardo Monteiro,67,,normal,RSSSF
+2009-0056,Stormers San Lorenzo,Alain Saavedra,40,,normal,RSSSF
+2009-0056,Stormers San Lorenzo,Alain Saavedra,76,,normal,RSSSF
+2009-0056,Stormers San Lorenzo,Rolando Salces,48,,normal,RSSSF
+2009-0057,Oruro Royal,Sergio Oscar Urey,20,,normal,RSSSF
+2009-0057,Oruro Royal,Luis Alberto Ramos,53,,normal,RSSSF
+2009-0057,Oruro Royal,Wellington Martins,71,,normal,RSSSF
+2009-0057,Oruro Royal,Daison de Jesus Guale,79,,normal,RSSSF
+2009-0057,Guabirá,Freddy Chispas,81,,normal,RSSSF
+2009-0058,Ciclón,Edson Marcelo Zenteno,10,,normal,RSSSF
+2009-0058,Ciclón,Edson Marcelo Zenteno,15,,normal,RSSSF
+2009-0058,Ciclón,Vladimir Compas,40,,normal,RSSSF
+2009-0058,Ciclón,Gonzalo Daniel Acosta,88,,normal,RSSSF
+2009-0058,Destroyers,Laercio Jose Aguiar Cavalheiro,22,,normal,RSSSF
+2009-0058,Destroyers,Laercio Jose Aguiar Cavalheiro,72,,normal,RSSSF
+2009-0059,Fraternidad Tigres,Jorge Flavio Zapata,62,,normal,RSSSF
+2009-0060,Guabirá,Delio Ojeda,15,,normal,RSSSF
+2009-0060,Guabirá,Delio Ojeda,57,,normal,RSSSF
+2009-0060,Guabirá,Alvaro Paniagua,21,,normal,RSSSF
+2009-0060,Guabirá,Cesar Bordaberry,23,,penalti,RSSSF
+2009-0060,Guabirá,Freddy Chispas,85,,normal,RSSSF
+2009-0060,Oruro Royal,Wellington Martins,74,,penalti,RSSSF
+2009-0061,Fraternidad Tigres,Diego Ortiz,29,,normal,RSSSF
+2009-0061,Fraternidad Tigres,Mike Montaño,89,,normal,RSSSF
+2009-0062,Stormers San Lorenzo,Alain Saavedra,55,,penalti,RSSSF
+2009-0062,Stormers San Lorenzo,Alain Saavedra,61,,normal,RSSSF
+2009-0062,Ciclón,John Arnold Tiro,16,,normal,RSSSF
+2009-0062,Ciclón,Leonardo Jesus Palombizio,26,,normal,RSSSF
+2009-0062,Ciclón,Fernando Matias Algarañaz,89,,normal,RSSSF
+2009-0063,Ciclón,Vladimir Compas,20,,normal,RSSSF
+2009-0063,Ciclón,Gonzalo Daniel Acosta,66,,penalti,RSSSF
+2009-0063,Ciclón,Gonzalo Daniel Acosta,83,,normal,RSSSF
+2009-0063,Ciclón,Leonardo Jesus Palombizio,79,,normal,RSSSF
+2009-0063,Ciclón,Felipe Antonio Lema,86,,normal,RSSSF
+2009-0064,Guabirá,Freddy Chispas,2,,normal,RSSSF
+2009-0064,Guabirá,Freddy Chispas,41,,normal,RSSSF
+2009-0064,Guabirá,Alvaro Paniagua,5,,normal,RSSSF
+2009-0064,Guabirá,Luis Gustavo Lugo,13,,penalti,RSSSF
+2009-0064,Guabirá,Victor Hugo Angola,73,,normal,RSSSF
+2009-0065,Guabirá,Freddy Chispas,70,,normal,RSSSF
+2009-0065,Guabirá,Getulio Joaquin Vaca Diez,95,,normal,RSSSF
+2009-0065,Ciclón,Victor Hugo Melgar,75,,normal,RSSSF
+2010-0001,Enrique Happ,Edwin Baldelomar,41,,normal,RSSSF
+2010-0001,Enrique Happ,Cesar Cespedes,90,,normal,RSSSF
+2010-0001,Enrique Happ,Derlis Miguel Paredes,94,,penalti,RSSSF
+2010-0002,31 de Octubre,Josue De Souza,47,,normal,RSSSF
+2010-0002,31 de Octubre,Nestor Joaquin Chippitee,83,,normal,RSSSF
+2010-0003,Oruro Royal,Wellington Martins,48,,normal,RSSSF
+2010-0003,Oruro Royal,Boris Chura,59,,normal,RSSSF
+2010-0004,ABB,Christian Gallardo,34,,normal,RSSSF
+2010-0004,ABB,Jose Luis Martela,57,,normal,RSSSF
+2010-0004,ABB,German Arias,60,,normal,RSSSF
+2010-0004,Mariscal Braun,Raul Castro,28,,normal,RSSSF
+2010-0004,Mariscal Braun,Alejandro Fernandez,41,,normal,RSSSF
+2010-0005,Bata,Oscar Vaca,40,,normal,RSSSF
+2010-0005,Bata,Pastor Monroy,55,,normal,RSSSF
+2010-0005,Bata,Richard Rodriguez,66,,normal,RSSSF
+2010-0006,31 de Octubre,William Gomez,30,,normal,RSSSF
+2010-0006,Enrique Happ,Carlos Soto,66,,normal,RSSSF
+2010-0007,ABB,Andres Burke,5,,normal,RSSSF
+2010-0007,ABB,German Arias,49,,penalti,RSSSF
+2010-0007,Enrique Happ,Derlis Miguel Paredes,11,,normal,RSSSF
+2010-0007,Enrique Happ,Derlis Miguel Paredes,35,,normal,RSSSF
+2010-0007,Enrique Happ,Derlis Miguel Paredes,69,,normal,RSSSF
+2010-0007,Enrique Happ,Derlis Miguel Paredes,78,,normal,RSSSF
+2010-0007,Enrique Happ,Richard Jose Rojas,35,,penalti,RSSSF
+2010-0007,Enrique Happ,Dardo Rios,85,,normal,RSSSF
+2010-0009,31 de Octubre,Norman Cardozo,27,,normal,RSSSF
+2010-0009,31 de Octubre,Josue De Souza,39,,normal,RSSSF
+2010-0009,Oruro Royal,Jhosimar Prado,13,,normal,RSSSF
+2010-0010,Enrique Happ,Dardo Rios,23,,normal,RSSSF
+2010-0010,Enrique Happ,Luis Martinez,26,,normal,RSSSF
+2010-0011,Bata,Daygor Butron,16,,normal,RSSSF
+2010-0012,Oruro Royal,Christian Lopez,40,,normal,RSSSF
+2010-0012,31 de Octubre,Ruben Alvaro Felipe,15,,normal,RSSSF
+2010-0013,Oruro Royal,Gabriel Vazquez,54,,normal,RSSSF
+2010-0013,Oruro Royal,Gabriel Vazquez,76,,normal,RSSSF
+2010-0014,Enrique Happ,Derlis Miguel Paredes,13,,normal,RSSSF
+2010-0014,Enrique Happ,Dardo Rios,27,,normal,RSSSF
+2010-0014,Enrique Happ,Dardo Rios,41,,normal,RSSSF
+2010-0014,Enrique Happ,Dardo Rios,65,,normal,RSSSF
+2010-0014,Enrique Happ,Carlos Arias,80,,normal,RSSSF
+2010-0015,Mariscal Braun,Ramiro Ariel Berrios,5,,normal,RSSSF
+2010-0015,Mariscal Braun,Carlos Guardia,17,,normal,RSSSF
+2010-0015,Mariscal Braun,Ruben Alcocer,83,,normal,RSSSF
+2010-0015,ABB,Miguel Silva,59,,normal,RSSSF
+2010-0015,ABB,Daniel Rodriguez,72,,normal,RSSSF
+2010-0016,Bata,Luis Vargas,13,,normal,RSSSF
+2010-0016,Bata,Pastor Monroy,20,,normal,RSSSF
+2010-0016,Bata,Daygor Butron,38,,normal,RSSSF
+2010-0016,Enrique Happ,Dardo Rios,19,,normal,RSSSF
+2010-0016,Enrique Happ,Dardo Rios,32,,normal,RSSSF
+2010-0016,Enrique Happ,Derlis Miguel Paredes,46,,normal,RSSSF
+2010-0016,Enrique Happ,Derlis Miguel Paredes,70,,normal,RSSSF
+2010-0016,Enrique Happ,Marcelo Coronel,71,,normal,RSSSF
+2010-0016,Enrique Happ,Marcelo Coronel,90,,normal,RSSSF
+2010-0017,ABB,Daniel Chavez,48,,normal,RSSSF
+2010-0017,ABB,German Arauz,70,,normal,RSSSF
+2010-0017,ABB,Miguel Silva,90,,normal,RSSSF
+2010-0017,31 de Octubre,Nestor Joaquin Chippitee,30,,normal,RSSSF
+2010-0018,Mariscal Braun,Alejandro Fernandez,76,,penalti,RSSSF
+2010-0018,Oruro Royal,Wellington Martins,29,,penalti,RSSSF
+2010-0019,Nacional Potosí,Herlan Gaston Mealla,73,,normal,RSSSF
+2010-0020,Independiente Petrolero,Jose Ramirez,23,,normal,RSSSF
+2010-0020,Universitario de Potosí,Roberto Ayarza,73,,normal,RSSSF
+2010-0020,Universitario de Potosí,Carlos Garcia,90,,normal,RSSSF
+2010-0021,Ciclón,Ronny Da Silva,18,,normal,RSSSF
+2010-0021,García Agreda,Franz Saldaña,19,,normal,RSSSF
+2010-0022,Nacional Potosí,Herlan Gaston Mealla,30,,normal,RSSSF
+2010-0022,Nacional Potosí,Jose Martin Menacho,45,,normal,RSSSF
+2010-0022,Nacional Potosí,Jose Martin Menacho,46,,normal,RSSSF
+2010-0022,Nacional Potosí,Manuel Pugliese,71,,normal,RSSSF
+2010-0023,García Agreda,John Arnold Tito,79,,normal,RSSSF
+2010-0023,Independiente Petrolero,Marcel Ortega,14,,normal,RSSSF
+2010-0024,Ciclón,Ronny Da Silva,57,,penalti,RSSSF
+2010-0025,Universitario de Potosí,Carlos Garcia,8,,normal,RSSSF
+2010-0025,García Agreda,John Arnold Tito,7,,normal,RSSSF
+2010-0025,García Agreda,John Arnold Tito,51,,penalti,RSSSF
+2010-0026,Nacional Potosí,Herlan Gaston Mealla,45,,normal,RSSSF
+2010-0027,Fancesa,Cosme Garcete,65,,normal,RSSSF
+2010-0027,Fancesa,Cosme Garcete,90,,normal,RSSSF
+2010-0027,Fancesa,Antonio Palacios,86,,normal,RSSSF
+2010-0028,Nacional Potosí,Jose Martin Menacho,25,,penalti,RSSSF
+2010-0028,Nacional Potosí,Charlie Cuellar,79,,normal,RSSSF
+2010-0028,Fancesa,Cosme Garcete,19,,normal,RSSSF
+2010-0028,Fancesa,Cosme Garcete,78,,normal,RSSSF
+2010-0029,Universitario de Potosí,Carlos Garcia,52,,normal,RSSSF
+2010-0029,Universitario de Potosí,Carlos Garcia,64,,normal,RSSSF
+2010-0029,Universitario de Potosí,Luis Loredo,87,,normal,RSSSF
+2010-0030,García Agreda,John Arnold Tito,2,,normal,RSSSF
+2010-0031,García Agreda,Jose Luis Iturri,29,,penalti,RSSSF
+2010-0031,García Agreda,Victor Barrientos,38,,normal,RSSSF
+2010-0031,García Agreda,Carlos Sanabria,59,,normal,RSSSF
+2010-0031,Universitario de Potosí,Efrain Quispe,47,,penalti,RSSSF
+2010-0032,Fancesa,Humberto Viviani,9,,normal,RSSSF
+2010-0033,Ciclón,Ronny Da Silva,84,,penalti,RSSSF
+2010-0033,Nacional Potosí,Ricardo Da Silva,78,,normal,RSSSF
+2010-0034,Independiente Petrolero,Ivan Vidaurre,87,,normal,RSSSF
+2010-0034,García Agreda,Luciano Mancilla,17,,normal,RSSSF
+2010-0034,García Agreda,Luciano Mancilla,88,,normal,RSSSF
+2010-0035,Fancesa,Antonio Palacios,8,,normal,RSSSF
+2010-0035,Fancesa,Milton Miranda,45,,normal,RSSSF
+2010-0035,Fancesa,Saul Torres,85,,normal,RSSSF
+2010-0035,Fancesa,Cosme Garcete,87,,normal,RSSSF
+2010-0035,Ciclón,Carlos Collazos,70,,normal,RSSSF
+2010-0036,Nacional Potosí,Ricardo Da Silva,49,,normal,RSSSF
+2010-0037,Primero de Mayo de Trinidad,Mario Vargas,34,,normal,RSSSF
+2010-0038,Real América,Rony Montero,83,,normal,RSSSF
+2010-0038,Calleja,Jorge Cuellar,37,,normal,RSSSF
+2010-0038,Calleja,Carlos Hugo Bejarano,46,,normal,RSSSF
+2010-0038,Calleja,Juan Pablo Zabala,77,,normal,RSSSF
+2010-0040,Pedro Marbán,Christian del Rosario Gonzalez,87,,normal,RSSSF
+2010-0040,Primero de Mayo de Trinidad,Franz Roman,30,,penalti,RSSSF
+2010-0040,Primero de Mayo de Trinidad,Hugo Muñoz,92,,normal,RSSSF
+2010-0041,Real América,Gustavo David Arce,18,,normal,RSSSF
+2010-0041,Real América,Grober Cuellar,52,,normal,RSSSF
+2010-0041,Real América,Roger Espinoza,89,,normal,RSSSF
+2010-0042,Universitario de Pando,Limbert Salas,22,,normal,RSSSF
+2010-0042,Universitario de Pando,Jamil Soria,28,,normal,RSSSF
+2010-0042,Vaca Díez,Manolo Mirlo Lopez,89,,normal,RSSSF
+2010-0043,Primero de Mayo de Trinidad,Mario Vargas,4,,normal,RSSSF
+2010-0044,Real América,Julio Cesar Cantie,44,,penalti,RSSSF
+2010-0044,Real América,Julio Cesar Cantie,55,,normal,RSSSF
+2010-0044,Real América,Samuel Herrera,71,,normal,RSSSF
+2010-0044,Real América,Jose Carlo Barba,76,,normal,RSSSF
+2010-0044,Real América,Jose Antonio Revuelta,79,,normal,RSSSF
+2010-0044,Real América,Gustavo David Arce,83,,normal,RSSSF
+2010-0044,Real América,Alejandro Nava,88,,normal,RSSSF
+2010-0044,Real América,Grober Cuellar,89,,normal,RSSSF
+2010-0044,Vaca Díez,Rodrigo Noe Mejido,10,,normal,RSSSF
+2010-0045,Calleja,Juan Pablo Zabala,71,,normal,RSSSF
+2010-0045,Pedro Marbán,Christian del Rosario Gonzalez,61,,normal,RSSSF
+2010-0045,Pedro Marbán,Iver Eduardo Castedo,66,,normal,RSSSF
+2010-0046,Real América,Ronald Justiniano,62,,normal,RSSSF
+2010-0047,Pedro Marbán,Christian del Rosario Gonzalez,29,,normal,RSSSF
+2010-0047,Pedro Marbán,Christian del Rosario Gonzalez,59,,normal,RSSSF
+2010-0047,Vaca Díez,Franz Parada,11,,normal,RSSSF
+2010-0047,Vaca Díez,Nicky Ariel Castro,75,,normal,RSSSF
+2010-0048,Primero de Mayo de Trinidad,Boris Justiniano,57,,normal,RSSSF
+2010-0049,Pedro Marbán,Johan Castrilon,,,normal,RSSSF
+2010-0049,Pedro Marbán,Johan Castrilon,,,normal,RSSSF
+2010-0049,Pedro Marbán,Christian del Rosario Gonzalez,,,normal,RSSSF
+2010-0049,Universitario de Pando,Franklin Guzman,,,penalti,RSSSF
+2010-0050,Calleja,Francisco Jimmy Isita,42,,normal,RSSSF
+2010-0051,Real América,Ronald Justiniano,8,,normal,RSSSF
+2010-0051,Real América,Gustavo David Arce,15,,normal,RSSSF
+2010-0051,Primero de Mayo de Trinidad,Carlos Molina,58,,normal,RSSSF
+2010-0052,Calleja,Carlos Hugo Bejarano,43,,penalti,RSSSF
+2010-0052,Calleja,Carmelo Faldin,48,,normal,RSSSF
+2010-0052,Calleja,Antonio Vaca,76,,normal,RSSSF
+2010-0053,Primero de Mayo de Trinidad,Carlos Molina,2,,normal,RSSSF
+2010-0053,Primero de Mayo de Trinidad,Mario Vargas,46,,normal,RSSSF
+2010-0053,Primero de Mayo de Trinidad,Mario Vargas,91,,penalti,RSSSF
+2010-0053,Primero de Mayo de Trinidad,Diego Zambrana,62,,normal,RSSSF
+2010-0054,Real América,Jorge Flavio Zapata,43,,normal,RSSSF
+2010-0054,Real América,Juan Carlos Galvis,53,,normal,RSSSF
+2010-0054,Real América,Julio Cesar Cantie,83,,normal,RSSSF
+2010-0054,Real América,Miguel Raul Justiniano,89,,penalti,RSSSF
+2010-0055,Primero de Mayo de Trinidad,Carlos Molina,18,,normal,RSSSF
+2010-0055,Primero de Mayo de Trinidad,Mario Vargas,55,,penalti,RSSSF
+2010-0055,Primero de Mayo de Trinidad,Marcelo Vildoso,64,,contra,RSSSF
+2010-0055,Primero de Mayo de Trinidad,Arturo Jiménez,90,1,normal,RSSSF
+2010-0055,Nacional Potosí,Alaín Saavedra,33,,normal,RSSSF
+2010-0055,Nacional Potosí,Alaín Saavedra,41,,normal,RSSSF
+2010-0056,Oruro Royal,Wellington Martins,5,,normal,RSSSF
+2010-0056,Oruro Royal,Miguel Angel Llusco,64,,normal,RSSSF
+2010-0057,García Agreda,Aldo Gallardo,49,,normal,RSSSF
+2010-0058,Real América,Grover Cuéllar,64,,normal,RSSSF
+2010-0058,Real América,Grover Cuéllar,76,,normal,RSSSF
+2010-0058,Real América,Grover Cuéllar,78,,normal,RSSSF
+2010-0058,Oruro Royal,Boris Chúa,77,,normal,RSSSF
+2010-0059,Nacional Potosí,Martín Menacho,3,,normal,RSSSF
+2010-0059,Nacional Potosí,Gastón Mealla,22,,normal,RSSSF
+2010-0059,Nacional Potosí,Alaín Saavedra,42,,normal,RSSSF
+2010-0059,Nacional Potosí,Alaín Saavedra,65,,normal,RSSSF
+2010-0059,Nacional Potosí,Juan Carlos Figueroa,45,,normal,RSSSF
+2010-0059,Nacional Potosí,Manuel Pugliese,80,,normal,RSSSF
+2010-0061,Real América,Rony Montero,21,,normal,RSSSF
+2010-0061,Real América,Grover Cuéllar,25,,normal,RSSSF
+2010-0061,Real América,José Carlo Barba,43,,normal,RSSSF
+2010-0061,García Agreda,Gerardo Castellón,77,,normal,RSSSF
+2010-0062,Nacional Potosí,Alaín Saavedra,5,,normal,RSSSF
+2010-0062,Nacional Potosí,Gastón Mealla,68,,normal,RSSSF
+2010-0062,Primero de Mayo de Trinidad,Luis Fernando Marteli,81,,normal,RSSSF
+2010-0063,García Agreda,John Arnold Tito,1,,normal,RSSSF
+2010-0063,Real América,Roger Espinoza,86,,normal,RSSSF
+2010-0064,Primero de Mayo de Trinidad,Boris Montaño,29,,normal,RSSSF
+2010-0064,Primero de Mayo de Trinidad,Carlos Molina,59,,normal,RSSSF
+2010-0064,Nacional Potosí,Nicolas Marcelo Canalis,37,,normal,RSSSF
+2010-0064,Nacional Potosí,Aristides Nuñez,75,,normal,RSSSF
+2010-0065,Nacional Potosí,Alain Saavedra,73,,normal,RSSSF
+2010-0065,Nacional Potosí,Ricardo Da Silva,90,,normal,RSSSF
+2010-0066,Nacional Potosí,Carlos Osvaldo Camacho,90,,normal,RSSSF

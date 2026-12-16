@@ -162,7 +162,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **15/12: parecer de 10/12, par-2 e parte do resto.** Blocos 2 e 3 no GitHub (ae42712e). Feitos: os 15 ids da par-2 (D-68 e D-69 nas observações; Meilicke = General Caballero e C.A.L.T. = Atlético Corrales; Soccerway como 3ª fonte, `coleta/par-2/soccerway.py`, com 112 jogos novos em 2017; tabelas da RSSSF que caíam como repetidas; artilheiros da lista da RSSSF; edição 2026), CHICOPA-003 (campo "resultado penalti" no `wiki_copas.py`; 2011 em fase de pontos), BOL1-012, RC5-026, RC5-027, RC5-032 e RC5-034. No GitHub (558f0bc7). Parte 2 dos abertos (15/12): datas impossíveis (o `rsssf_sul` deixa vazia data que não existe; per-1 1950; o teste do Brasil, `coleta/comum/testar_carga.py`, pega essas), chi-1 2020 (rodadas de fev-mar/2020 com o ano escrito; `acerta_ano` desligado), AR-023, CO-019, CH-014, CH-018, RC4-021, PN4-016, PARCOPA-003, VEN1-009, COL2-003 (col-2 2026), COL2-004, ECU2-006 (parte), ARGCOPA-003. No GitHub (8c2778dd, 16/12). Ficam: 3ª fonte (CO-015, PE-017, CH-013, QU-005, BOL1-013, VEN1-007, ARG2-012, ECU2-005, EC-017, CH-007), trabalho grande (CO-016, CO-020, CO-022, CH-028), CO-004 e ARG2-013 (depois de 19/12); depois avisar a revisão; só então a `ven-2`. Heredoc com aspas (`<<'X'`) e string Python comum também transformou `\b` em backspace (chi-copa): patch de regex só pelo Write.
 - **16/12: `ven-2` coletada (escopo A, ok do Guilherme em 16/12).** No GitHub (1cc43352). Recado no fim de `pedidos-sulamerica.md`. Mexeu também na `ven-copa` (só `clubes_copa.py` e o pacote: cidades de 23 clubes; Academia Rey = Barquisimeto SC; TFC Maracaibo = Titanes FC). Próxima: `chi-2` (escopo antes).
 - **16/12: `chi-2` coletada (escopo A, ok do Guilherme em 16/12).** No GitHub (7b851971). Recado no fim de `pedidos-sulamerica.md`. Próxima: `per-2` (escopo antes).
-- **16/12: `per-2` coletada (escopo A, ok do Guilherme em 16/12; anos com dois campeões em duas edições).** Recado no fim de `pedidos-sulamerica.md`. Próxima: `bol-2` (escopo antes).
+- **16/12: `per-2` coletada (escopo A, ok do Guilherme em 16/12; anos com dois campeões em duas edições).** No GitHub (48e96788). Recado no fim de `pedidos-sulamerica.md`. Próxima: `bol-2` (escopo antes).
+- **16/12: `bol-2` coletada (escopo A, ok do Guilherme em 16/12; todas as fases da Copa Simón Bolívar, opção 1 do 16/12).** Recado no fim de `pedidos-sulamerica.md`. Com ela a fase 3 (2ªs divisões) fica completa na região. Próxima: fase 4, pela Argentina (escopo com o Guilherme antes).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -185,7 +186,7 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 7 | Venezuela (50º) | pronta `ven-1` | pronta `ven-copa` | pronta `ven-2` (16/12) |
 | 8 | Chile (51º) | pronta `chi-1` | pronta `chi-copa` | pronta `chi-2` (16/12) |
 | 9 | Peru (52º) | pronta `per-1` | sem copa (decisão de 24/11) | pronta `per-2` (16/12) |
-| 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | falta |
+| 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | pronta `bol-2` (16/12) |
 
 Fases 1 e 2 terminadas na região. Antes da fase 3: fechar a D5b (abaixo) no que tiver fonte acessível; o que depender de
 jornal ou arquivo fica anotado como limite de fonte.
@@ -429,6 +430,22 @@ abaixo são o histórico; o que está em aberto é esta lista.
       Miraflores; Aviación FAP = Deportivo Aviación; "U" de América = Universitario de América (a regra da per-1 casava com
       o Universitario); reservas também com “B” (aspas tipográficas); "II" não é reserva (Juan Pablo II). Pendências na
       ficha (`documentacao/per-2.md`).
+    - **`bol-2` PRONTA (16/12/2026; escopo A, ok do Guilherme em 16/12; todas as fases).** O 2º nível nacional, 1989-2026,
+      uma edição por título de `bolcuphist.html` (na pasta da bol-1): a Copa Simón Bolívar como torneio de acesso
+      (1989-2010, 2016/17 em diante) e a Nacional B (2011/12-2015/16); 2026 pela Wikipédia (San Juan). Fora: a Copa Bolivia
+      de 2012-2016 (3º nível), as ligas departamentais (Primera A) e a Simón Bolívar de 1960-1976 (já na bol-1). Código em
+      `coleta/bol-2/`: copiado da per-2. Números: 38 edições (9 sem jogos, 1989-1997), 2.485 jogos (1998-2026), 174
+      clubes novos (48 só com o departamento), 957 gols com autor. Mecanismos novos: ida e volta na mesma linha com
+      pênaltis e as datas das duas pernas (1998-1999; "17-1 w/o": a volta não entra); fases "Segunda/Terceira fase" e as
+      três etapas de 2020 em diante (departamental, Segunda Fase, Tercera Fase), com "Fase de grupos" = Segunda fase só de
+      2020 em diante (`wikipedia_jogos.ANO`); fases de um trecho só (`FASES_TRECHO`: os mata-matas departamentais de 2024
+      ficam "Desempate departamental"); grupos 2026 por departamento ("Beni A") e coluna "Grupo" das listas; chaveamento
+      {{Copa}} da Wikipédia (2026, mando presumido); em `wiki_fases = "*"`, em cada fase fica a fonte com mais jogos;
+      tabela sem jogo entre os seus clubes fica fora da conferência (grupos só com tabela). Identidade: muitos clubes de
+      nome igual (Universitario, Municipal, Libertad, Primero de Mayo, Stormers): o nome com o que vem entre parênteses
+      casa antes, e `clubes_bol2.CONTEXTO` põe o departamento pelo grupo ou pela fase; a nota da tabela ("[Tarija]")
+      também; as regras da bol-1 casam por prefixo e não valem para esses nomes. Pendências na ficha
+      (`documentacao/bol-2.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

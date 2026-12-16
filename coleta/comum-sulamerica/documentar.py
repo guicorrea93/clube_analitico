@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
         "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2",
-        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2"}
+        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -233,6 +233,22 @@ PENDENCIAS: dict[str, list[str]] = {
         "sem torneio na RSSSF): ficam a RSSSF; terceira fonte pedida.",
         "Artilheiros só onde a ficha da Wikipédia traz (4 edições); as listas da RSSSF não entraram.",
         "A Copa Perú fica de fora (competição à parte; pode entrar depois como per-copa ou como 2º nível da época).",
+    ],
+    "bol-2": [
+        "Coletada em 16/12/2026 (fase 3 do plano único, 2ª divisão da Bolívia; escopo A: o 2º nível nacional, 1989-2026, "
+        "com todas as fases da Copa Simón Bolívar). Ainda não está no banco.",
+        "Sem jogos: 1989-1997 (só o campeão e o vice da lista da RSSSF). Jogos parciais: as etapas departamentais de "
+        "2020-2025 só têm as tabelas (os números entram na campanha); 2026: o mata-mata final só pelo chaveamento da "
+        "Wikipédia (mando presumido, sem data) e a promoção ainda não jogada (16 e 20/12).",
+        "Clubes: 174 novos, 48 só com o departamento (a fonte não dá a cidade). A conferir com uma 3ª fonte: Universidad "
+        "Cruceña (bol-2) e Universidad Santa Cruz (bol-1, 1969-1972) podem ser o mesmo clube; o vice de 1996 (\"Universidad\") "
+        "e o de 1992 (\"Universidad Católica\") ficaram sem cidade na lista; o 31 de Octubre de 2010 (\"-Huanuni\", Oruro) "
+        "ficou como o de La Paz da bol-1 (mudança de cidade).",
+        "Na bol-1, três dados que a bol-2 contradiz: Atlético Pompeya é de Trinidad (Beni) na RSSSF de 1998-1999 (a bol-1 põe "
+        "Santa Cruz); ABB é de La Paz (a bol-1 põe Sucre); Gualberto Villarroel é de Oruro (a bol-1 põe San José de "
+        "Chiquitos). E o \"Francesa\" da bol-1 pode ser a Fancesa.",
+        "Artilheiros só onde a ficha da Wikipédia traz (3 edições); autores dos gols da RSSSF de 1998 a 2010.",
+        "Fora do escopo: a Copa Bolivia de 2012-2016 (o 3º nível) e as ligas departamentais (Primera A).",
     ],
 }
 

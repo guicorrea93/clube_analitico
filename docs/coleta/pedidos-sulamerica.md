@@ -2242,3 +2242,39 @@ ven-1.
    (a lista da Región IX); as divergências de campeão com a Wikipédia (1929, 1936, 1940); os cortes de 2006, 2009 e 2020;
    o Willy Serrato (mudança de cidade tratada como o mesmo clube).
 8. **Próxima competição:** `bol-2` (2ª divisão da Bolívia), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — bol-2 — 16/12/2026
+
+1. **O que foi feito:** 2ª divisão boliviana (`bol-2`), o 2º nível nacional de 1989 a 2026 (escopo A, ok do Guilherme em
+   16/12; todas as fases, opção 1): a Copa Simón Bolívar como torneio de acesso (1989-2010 e 2016/17-2026) e a Nacional B
+   (2011/12-2015/16). 38 edições, uma por título da lista da RSSSF (`bolcuphist.html`, na pasta da bol-1); 2026 pela
+   Wikipédia em espanhol (D-30: Integración del Norte San Juan campeão, Mineros Potosí vice). 2.485 jogos (1998-2026),
+   174 clubes novos, 957 gols com autor. Fontes: RSSSF (etapa nacional das páginas anuais da bol-1; tabelas; lista de
+   campeões e vices) e Wikipédia em espanhol (jogos de 2009 em diante; em cada fase fica a fonte com mais jogos).
+2. **Commit:** o deste recado (`Coleta 2ª divisão boliviana (bol-2): 38 edições, 2.485 jogos`).
+3. **Teste de carga:** OK nos dois testes (174 clubes novos: a Copa Simón Bolívar junta os campeões departamentais, com
+   muitos clubes amadores; 48 só com o departamento, sem cidade na fonte). Quatro nomes que já existiam em outros países
+   ganharam o lugar: Academia FC de Santa Cruz, Atlético Independiente de Cochabamba, Deportivo Alemán de Chuquisaca e
+   Moto Club de Cobija.
+4. **Pedidos ao banco/painel (agente 1):** carregar `bol-2` (`tipo` liga, `nivel` 2). Nenhum outro pacote mudou. 9
+   edições sem jogos (1989-1997, só o campeão e o vice).
+5. **Decisões:** escopo A, todas as fases. Fora: a Copa Bolivia de 2012-2016 (acesso à Nacional B, 3º nível), as ligas
+   departamentais das páginas (Primera A, liga de La Paz) e a Simón Bolívar de 1960-1976 (campeonato nacional, na bol-1).
+   2020-2026 em três etapas: a departamental ("" na fase; os mata-matas departamentais de 2024 como "Desempate
+   departamental", e os quadrangulares de 2026 como "Quadrangular departamental"), a "Segunda fase" e o mata-mata final. A
+   promoção contra a 1ª divisão é a fase "Desempate da promoção (contra a 1ª divisão)"; a de 2026 ainda não foi jogada
+   (16 e 20/12). Identidade: muitos clubes de nome igual em departamentos diferentes (Universitario, Municipal, Libertad,
+   Primero de Mayo, Stormers); o departamento vem do nome, da nota da RSSSF ou do grupo (`clubes_bol2.CONTEXTO`). Stormers
+   San Lorenzo (Potosí) não é o Stormers (Sucre); Universidad, Universidad GRM e Universidad Cruceña = Universidad Cruceña;
+   Independiente Recreo = Independiente de Camargo (2023); 10 de Noviembre W.C. = Wilstermann Cooperativas; Municipal Real
+   Mamoré = Real Mamoré (a fusão de 2006); Totora Real Oruro = Real Oruro; GV San José = Gualberto Villarroel.
+6. **O que não deu (limite de fonte):** sem jogos de 1989 a 1997; as etapas departamentais de 2020-2025 só com as
+   tabelas (os números entram na campanha); 2026: o mata-mata final só pelo chaveamento da Wikipédia (mando presumido, sem
+   data); artilheiros só em 3 edições (ficha da Wikipédia). Conferência: 17 edições fecham, 7 com divergência de 1 gol ou
+   1 jogo entre as fontes (2012/13 explicada: dois placares que a própria RSSSF marca com "?"), 14 sem tabela.
+7. **Onde a revisão deve olhar primeiro:** as identidades dos nomes genéricos (`CONTEXTO` em `coleta/bol-2/clubes_bol2.py`);
+   o 31 de Octubre de 2010 ("-Huanuni", Oruro), que ficou como o de La Paz; Universidad Cruceña x Universidad Santa Cruz
+   (bol-1, 1969-1972); três dados da bol-1 que a bol-2 contradiz (Atlético Pompeya de Trinidad, ABB de La Paz, Gualberto
+   Villarroel de Oruro) e o "Francesa" da bol-1, que pode ser a Fancesa; o chaveamento de 2026.
+8. **Próxima competição:** com a `bol-2`, a fase 3 (2ªs divisões) fica completa na região (o Brasil é do agente 2). A
+   fase 4 (3ª divisão e abaixo, supercopas e copas da liga, regionais) começa pela Argentina; escopo com o Guilherme antes.
