@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
-PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas"}  # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1", "aus-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
+PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas", "aus-1": "aus"}  # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -148,6 +148,18 @@ PENDENCIAS: dict[str, list[str]] = {
         "joga nesse ano; o Johor FA (campeão de 1991) é hoje o Johor Darul Ta'zim II, o time B do JDT.",
         "Autores dos gols só nos jogos da RSSSF que os têm; sem cartões, estádio e público; o transfermarkt não foi "
         "baixado. Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o FBref.",
+    ],
+    "aus-1": [
+        "Sem os jogos da fase regular de 1984 a 1995/96 (menos 1987, em parte): a RSSSF só tem as tabelas e a fase final, "
+        "e o ogol só tem 1977 a 1983 e a A-League; 1986, 1989/90 e 1990/91 sem a página da temporada (só a tabela). "
+        "Fonte que resolveria: o arquivo da Football Australia, o Ozfootball.net ou os jornais (Trove).",
+        "Diferenças de placar com a matriz da Wikipédia em 1977 e 1983 (listadas em cada edição); 2000/01 com o Carlton "
+        "fora da tabela e todos os jogos dele dados por 3-0 ao adversário.",
+        "Identidade a confirmar: o Brisbane Lions (Queensland Lions, ainda em atividade) fica separado do Brisbane Roar, "
+        "embora o artigo do Roar diga \"founded 1957 as Hollandia-Inala\"; o \"Newcastle United\" de 1984 fica com o "
+        "Rosebud United (que tomou a vaga do KB United em 1984).",
+        "Autores dos gols só nos jogos da RSSSF que os têm; sem cartões, estádio e público; o transfermarkt não foi "
+        "baixado. Fonte que resolveria: o site da A-League (keepup.com.au) ou o FBref.",
     ],
 }
 

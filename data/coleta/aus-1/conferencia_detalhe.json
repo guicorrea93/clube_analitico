@@ -1,0 +1,624 @@
+[
+{
+"temporada": "1977",
+"difs": [
+"1977-04-11 West Adelaide 0-1 Western Suburbs de Sydney (Wikipédia 0-3)",
+"1977-05-23 West Adelaide 3-3 St George (Wikipédia 2-0)",
+"1977-06-06 West Adelaide 1-1 South Melbourne (Wikipédia 0-2)",
+"1977-06-27 St George 2-2 Heidelberg United (Wikipédia 1-2)",
+"1977-07-11 St George 2-0 Footscray JUST (Wikipédia 2-2)",
+"1977-07-25 West Adelaide 1-0 Sydney Olympic (Wikipédia 0-4)"
+],
+"obs": [
+"primeira edição da liga nacional; até 1983 o campeão é o primeiro da tabela"
+],
+"conf": {
+"Wikipédia": [
+173,
+6
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "1978",
+"difs": [],
+"obs": [],
+"conf": {
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "1979",
+"difs": [
+"1979-06-24 APIA Leichhardt 1-2 Brisbane City (Wikipédia 1-1)"
+],
+"obs": [],
+"conf": {
+"Wikipédia": [
+181,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "1980",
+"difs": [
+"1980-03-16 Adelaide City 0-0 Brisbane City (Wikipédia 1-1)"
+],
+"obs": [],
+"conf": {
+"Wikipédia": [
+178,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "1981",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "1982",
+"difs": [],
+"obs": [],
+"conf": {
+"Wikipédia": [
+240,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "1983",
+"difs": [
+"1983-03-26 St George 1-1 Preston Lions (Wikipédia 1-2)",
+"1983-04-24 Brisbane City 3-0 South Melbourne (Wikipédia 2-0)",
+"tabela, APIA Leichhardt: RSSSF {'jogos': 30, 'vitorias': 11, 'empates': 6, 'derrotas': 13, 'gols_pro': 42, 'gols_contra': 36}, jogos {'jogos': 30, 'vitorias': 11, 'empates': 6, 'derrotas': 13, 'gols_pro': 43, 'gols_contra': 36}",
+"tabela, West Adelaide: RSSSF {'jogos': 30, 'vitorias': 7, 'empates': 12, 'derrotas': 11, 'gols_pro': 25, 'gols_contra': 36}, jogos {'jogos': 30, 'vitorias': 7, 'empates': 12, 'derrotas': 11, 'gols_pro': 25, 'gols_contra': 37}",
+"tabela RSSSF x Wikipédia, APIA Leichhardt: 30 11-6-13 42-36 x 30 11-6-13 43-36",
+"tabela RSSSF x Wikipédia, West Adelaide: 30 7-12-11 25-36 x 30 7-12-11 25-37"
+],
+"obs": [],
+"conf": {
+"Wikipédia": [
+236,
+2
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "1984",
+"difs": [],
+"obs": [
+"duas conferências (norte e sul), cada uma com a sua fase final, e a final nacional em ida e volta",
+"melhor campanha da fase regular (Premier): Hakoah Sydney City East; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "duas conferências (norte e sul), 24 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1985",
+"difs": [],
+"obs": [
+"duas conferências (norte e sul), cada uma com a sua fase final, e a final nacional em ida e volta",
+"melhor campanha da fase regular (Premier): Hakoah Sydney City East; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "duas conferências (norte e sul), 24 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1986",
+"difs": [],
+"obs": [
+"duas conferências (norte e sul); a RSSSF não tem a página da temporada (tabela das tabelas finais, aushist.html) e os jogos da fase final não entram"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "duas conferências (norte e sul), 24 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1987",
+"difs": [
+"None Heidelberg United 3-0 Footscray JUST (Wikipédia 0-3)"
+],
+"obs": [],
+"conf": {
+"Wikipédia": [
+29,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes, e fase final (Grand Final) (jogos incompletos)"
+},
+{
+"temporada": "1988",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Wollongong Wolves; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1989",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1989/90",
+"difs": [],
+"obs": [
+"a RSSSF não tem a página da temporada (tabela das tabelas finais, aushist.html); sem os jogos"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 14 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1990/91",
+"difs": [],
+"obs": [
+"a RSSSF não tem a página da temporada (tabela das tabelas finais, aushist.html); sem os jogos"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 14 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1991/92",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Melbourne Knights; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1992/93",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): South Melbourne; o campeão é o vencedor da Grand Final",
+"Preston Lions: -4 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1993/94",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Melbourne Knights; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1994/95",
+"difs": [],
+"obs": [
+"tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1995/96",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Marconi Stallions; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes, e fase final (Grand Final) (sem os jogos da fase regular)"
+},
+{
+"temporada": "1996/97",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Sydney United; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "1997/98",
+"difs": [
+"tabela, Sydney Olympic: RSSSF {'jogos': 26, 'vitorias': 10, 'empates': 5, 'derrotas': 11, 'gols_pro': 37, 'gols_contra': 43}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 36, 'gols_contra': 44}",
+"tabela, Newcastle Breakers: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 9, 'derrotas': 13, 'gols_pro': 30, 'gols_contra': 50}, jogos {'jogos': 26, 'vitorias': 5, 'empates': 9, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 49}"
+],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "1998/99",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 15 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "1999/00",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Perth Glory; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2000/01",
+"difs": [],
+"obs": [
+"O Carlton desistiu depois da rodada 8 e o Eastern Pride (Falcons 2000) também saiu no meio da temporada; a RSSSF dá todos os jogos do Carlton como 3-0 para o adversário (\"all matches vs Carlton awarded 3-0 to opponents\") e tira o Carlton da tabela; os jogos ficam como \"awd\".",
+"Falcons 2000: -20 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 15 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2001/02",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Perth Glory; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2002/03",
+"difs": [],
+"obs": [
+"depois da fase regular, os 6 primeiros jogaram um grupo em turno e returno (\"Championship Playoff\") e os 2 primeiros dele, a Grand Final",
+"melhor campanha da fase regular (Premier): Sydney Olympic; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes, grupo dos 6 primeiros e Grand Final"
+},
+{
+"temporada": "2003/04",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2005/06",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Adelaide United; o campeão é o vencedor da Grand Final"
+],
+"conf": {
+"RSSSF": [
+84,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 8 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2006/07",
+"difs": [],
+"obs": [
+"Sydney FC: -3 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"RSSSF": [
+84,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 8 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2007/08",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Central Coast Mariners; o campeão é o vencedor da Grand Final"
+],
+"conf": {
+"RSSSF": [
+84,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 8 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2008/09",
+"difs": [],
+"obs": [
+"14 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+84,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 8 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2009/10",
+"difs": [],
+"obs": [
+"4 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+135,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 10 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2010/11",
+"difs": [],
+"obs": [
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+165,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 11 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2011/12",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Central Coast Mariners; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 10 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2012/13",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Western Sydney Wanderers; o campeão é o vencedor da Grand Final"
+],
+"conf": {
+"RSSSF": [
+135,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 10 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2013/14",
+"difs": [],
+"obs": [
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+135,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 10 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2014/15",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+134,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 10 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2015/16",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+135,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 10 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2016/17",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+135,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 10 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2017/18",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Sydney FC; o campeão é o vencedor da Grand Final"
+],
+"conf": {
+"RSSSF": [
+135,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 10 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2018/19",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Perth Glory; o campeão é o vencedor da Grand Final"
+],
+"conf": {
+"RSSSF": [
+135,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 10 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2019/20",
+"difs": [],
+"obs": [
+"temporada parada pela covid de março a julho de 2020 e terminada em agosto",
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+143,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 11 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2020/21",
+"difs": [],
+"obs": [
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+156,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2021/22",
+"difs": [],
+"obs": [
+"2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
+"melhor campanha da fase regular (Premier): Melbourne City; o campeão é o vencedor da Grand Final"
+],
+"conf": {
+"RSSSF": [
+154,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2022/23",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Melbourne City; o campeão é o vencedor da Grand Final"
+],
+"conf": {
+"RSSSF": [
+156,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2023/24",
+"difs": [],
+"obs": [
+"3 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+162,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2024/25",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Auckland FC; o campeão é o vencedor da Grand Final"
+],
+"conf": {
+"RSSSF": [
+169,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 13 clubes, e fase final (Grand Final)"
+},
+{
+"temporada": "2025/26",
+"difs": [],
+"obs": [
+"melhor campanha da fase regular (Premier): Newcastle Jets; o campeão é o vencedor da Grand Final"
+],
+"conf": {},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes, e fase final (Grand Final)"
+}
+]

@@ -1,0 +1,183 @@
+"""Jogos e tabelas de cada fonte da liga australiana, já com o nome de exibição dos clubes (clubes_aus.py). A temporada
+é a escrita ("1977", "1989/90").
+
+- rsssf_jogos(tp): jogos da página da RSSSF da temporada que são da 1ª divisão (as copas, as ligas estaduais e a W-League
+  ficam fora; ler_rsssf.py), com a fase: "Liga" na fase regular; na fase final (FASE_FINAL), "Eliminatória",
+  "Semifinal de classificação", "Semifinal menor", "Semifinal maior", "Semifinais", "Preliminar da Grand Final",
+  "Decisão da conferência" (1984 e 1985) e "Final" (a Grand Final); "Grupo do título" (2002/03, o grupo dos 6 primeiros). Os
+  abandonados sem placar dado e os anulados ficam de fora;
+- rsssf_tabelas(tp): a tabela da fase regular (a final de mais jogos da página; em 1984, 1985 e 1986 as duas
+  conferências), com as notas entre colchetes tiradas da observação; 1986, 1989/90 e 1990/91 das tabelas finais
+  (aushist.html);
+- ogol(tp): jogos do calendário do ogol (1977 a 1983 e 2005/06 em diante; só a fase regular, R1, R2...; sem os sem
+  placar). A edição do ogol de cada temporada sai das datas (o rótulo do ogol está deslocado: "1976/77" é 1977);
+- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+import ler_rsssf  # noqa: E402
+import wiki  # noqa: E402
+from clubes_aus import clube  # noqa: E402
+from explicacoes import OGOL_CORRIGE  # noqa: E402
+
+DADOS = AQUI.parent.parent / "data" / "coleta" / "aus-1"
+# fase final: (expressão sobre o título da seção, fase)
+CONFERENCIAS = {"1984", "1985", "1986"}
+FASE_FINAL = [
+    (r"(?i)^(northern|southern) grand final", "Decisão da conferência"),
+    (r"(?i)^grand final|^final\b(?! (table|standings|series))", "Final"),
+    (r"(?i)^preliminary final", "Preliminar da Grand Final"),
+    (r"(?i)^major semi", "Semifinal maior"),
+    (r"(?i)^minor semi", "Semifinal menor"),
+    (r"(?i)^qualifying semi", "Semifinal de classificação"),
+    (r"(?i)^(elimination|first round|playoff stage|quarter)", "Eliminatória"),
+    (r"(?i)^semi", "Semifinais"),
+    (r"(?i)^championship playoff", "Grupo do título"),   # 2002/03: grupo dos 6; em 1984 e 1985 é a final (importar.py)
+]
+
+
+def fase_da_secao(secao: str, bloco: str) -> str:
+    if re.match(r"(?i)^(first|second) legs?", secao):   # "First Legs [May 5]": a fase é a do bloco de cima
+        secao = bloco
+    for rx, f in FASE_FINAL:
+        if re.match(rx, secao):
+            return f
+    if re.match(r"(?i)^championship playoff", bloco):
+        return "Grupo do título"
+    return "Liga"
+
+
+def _c(nome: str, tp: str) -> str:
+    c = clube(nome, tp)
+    if c is None:
+        raise SystemExit(f"clube sem regra: {nome!r} ({tp}; acrescente em clubes_aus.REGRAS)")
+    return c
+
+
+def _penaltis(obs: str) -> tuple[int | None, int | None]:
+    m = re.search(r"(\d+)\s*-\s*(\d+)\s*(?:pen|p\b)", obs or "")
+    return (int(m.group(1)), int(m.group(2))) if m else (None, None)
+
+
+def _publico(autores: str) -> tuple[int | None, str]:
+    """"[Teerasil 10; att: 12,000]" -> (12000, "[Teerasil 10]")."""
+    m = re.search(r"[;,]?\s*att\s*:\s*([\d,.]+)", autores or "")
+    if not m:
+        return None, autores
+    n = int(re.sub(r"\D", "", m.group(1)) or 0) or None
+    resto = (autores[:m.start()] + autores[m.end():]).strip()
+    return n, ("" if re.fullmatch(r"\[\s*\]?", resto) else resto)
+
+
+def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
+    j = {"mandante": m, "visitante": v, "gm": gm, "gv": gv, "pm": None, "pv": None, "prorrogacao": False, "data": data,
+         "hora": None, "rodada": None, "fase": "Liga", "grupo": "", "estadio": None, "publico": None, "fonte": fonte,
+         "fonte_id": fonte_id, "autores": "", "obs_fonte": "", "perna": None, "secao": "", "bloco": "", "etapa": "",
+         "gols": [], "cartoes": [], "obs": [], "awd": False, "wo": False, "campo": None}
+    j.update(extra)
+    return j
+
+
+def rsssf_jogos(tp: str) -> list[dict]:
+    saida = []
+    if tp in ler_rsssf.HIST:   # as tabelas finais de 1977 a 2002/03 só servem para a tabela
+        return saida
+    for j in ler_rsssf.pagina(tp)["jogos"]:
+        if j["fora"] or re.search(r"(?i)annulled", j["obs"]):
+            continue
+        if j["visitante"].lower() == "on penalties" and saida:   # "Marconi Fairfield win 4-3 on penalties": o jogo de cima
+            ant, venc = saida[-1], clube(re.sub(r"(?i)\s+win$", "", j["mandante"]), tp)
+            ant["pm"], ant["pv"] = (j["gm"], j["gv"]) if venc == ant["mandante"] else (j["gv"], j["gm"])
+            continue
+        if not j["mandante"][:1].isupper():   # nota ("all matches vs Carlton awarded to opponents", 2000/01)
+            continue
+        if re.search(r"(?i)abandoned", j["obs"]) and not j.get("awd"):   # abandonado sem placar dado: sem resultado
+            continue
+        m, v = _c(j["mandante"], tp), _c(j["visitante"], tp)
+        pm, pv = _penaltis(j["obs"])
+        publico, autores = _publico(j.get("autores", ""))
+        rod = re.match(r"(?i)(?:round|week)\s+(\d+)", j["secao"])
+        fase = fase_da_secao(j["secao"], j["bloco"])
+        saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", ler_rsssf.ARQUIVO.get(tp, "aushist.html")[:-5], pm=pm, pv=pv,
+                           prorrogacao=bool(re.search(r"(?i)aet|asdet|extra", j["obs"])), publico=publico,
+                           rodada=int(rod.group(1)) if rod and fase == "Liga" else None, autores=autores,
+                           obs_fonte=j["obs"], fase=fase, secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False),
+                           wo=j.get("wo", False), campo=j.get("campo")))
+    return saida
+
+
+def rsssf_tabelas(tp: str) -> list[list[dict]]:
+    """A tabela final da liga: a primeira da página (as de baixo são a do meio do campeonato e as das copas)."""
+    brutas = []
+    for x in ler_rsssf.pagina(tp)["tabelas"]:
+        if x["fora"]:
+            continue
+        if x["pos"] == 1 or not brutas:
+            brutas.append([])
+        brutas[-1].append(x)
+    # a final ("Final Table", "Final Standings") de mais jogos (1989: a "Final Standings", e não a dos "Known Results";
+    # a do meio do campeonato tem menos); no empate, a primeira
+    if tp in CONFERENCIAS:   # 1984, 1985 e 1986: as duas conferências, as duas primeiras tabelas da página
+        return [[dict(x, clube=_c(x["nome"], tp), obs=re.sub(r"\[[^\]]*\]", "", x["obs"]).strip(),
+                      conferencia="Conferência Norte" if i == 0 else "Conferência Sul") for x in t]
+                for i, t in enumerate(brutas[:2])]
+    melhor = max(brutas, key=lambda t: (bool(re.search(r"(?i)final|standings", t[0]["secao"])), sum(x["jogos"] or 0 for x in t),
+                                         len(t), -brutas.index(t))) if brutas else None
+    tabs = [[dict(x, clube=_c(x["nome"], tp), obs=re.sub(r"\[[^\]]*\]", "", x["obs"]).strip()) for x in t]
+            for t in ([melhor] if melhor else [])]
+    for t in tabs:
+        clubes = [x["clube"] for x in t]
+        assert len(set(clubes)) == len(clubes), (tp, t[0]["secao"], clubes)   # duas grafias no mesmo clube: regra errada
+    return tabs
+
+
+def edicao_ogol(tp: str) -> int | None:
+    """O id da edição do ogol da temporada, pelas datas: a de calendário tem o último jogo no ano dela; a de dois anos, o
+    primeiro no ano em que começa e o último no seguinte (em 1983 a primeira data do ogol é "0000-00-00")."""
+    ini = int(tp[:4])
+    fim = ini + 1 if "/" in tp else ini
+    for e in json.loads((DADOS / "ogol" / "edicoes.json").read_text(encoding="utf-8")):
+        if not e["ultima"] or not e["jogos"]:
+            continue
+        p, u = int((e["primeira"] or "0")[:4]), int(e["ultima"][:4])
+        if u == fim and p in (ini, 0) and (("/" in tp) == (p != u) or p == 0):
+            return e["id"]
+    return None
+
+
+def _ogol_bruto(tp: str) -> list[dict]:
+    ed = edicao_ogol(tp)
+    return json.loads((DADOS / "ogol" / f"{ed}.json").read_text(encoding="utf-8")) if ed else []
+
+
+def ogol(tp: str) -> list[dict]:
+    saida = []
+    for o in _ogol_bruto(tp):
+        if not re.match(r"^R\d+$", o.get("fase") or "") or o.get("gols_mandante") is None:
+            continue
+        m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
+        saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           secao=o.get("fase")))
+    return saida
+
+
+def ogol_sem_placar(tp: str) -> list[dict]:
+    """Jogos do calendário do ogol sem placar (ADI adiado, DA decisão administrativa, SUSP suspenso, ANU anulado)."""
+    return [dict(o, mandante=_c(o["mandante"], tp), visitante=_c(o["visitante"], tp)) for o in _ogol_bruto(tp)
+            if re.match(r"^R\d+$", o.get("fase") or "") and o.get("gols_mandante") is None]
+
+
+def wiki_tabela(tp: str) -> list[dict]:
+    return wiki.tabela(tp)
+
+
+def wiki_resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
+    return wiki.resultados(tp)

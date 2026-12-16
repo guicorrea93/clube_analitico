@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (tha-1 no GitHub, 68fa7a24; mas-1 pronto, sem commit: espera o ok).
+Última atualização: 16/12/2026 (mas-1 no GitHub, f3bef587; aus-1 pronto, sem commit: espera o ok).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -56,7 +56,8 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `irn-1` Iraniano | 44 (1970/71–2025/26) | 6.754 | 108 | e0afcd3a (no GitHub) | recarregar (agente 1) |
 | `qat-1` Catariano | 62 (1963/64–2025/26; 9 não oficiais) | 3.606 | 20 | c32d822f (no GitHub) | não |
 | `tha-1` Tailandês | 29 (1996/97–2025/26) | 5.866 | 56 | 68fa7a24 (no GitHub) | não |
-| `mas-1` Malaio | 44 (1982–2025/26) | 3.880 | 44 | sem commit (espera o ok) | não |
+| `mas-1` Malaio | 44 (1982–2025/26) | 3.880 | 44 | f3bef587 (no GitHub) | não |
+| `aus-1` Australiano | 49 (1977–2025/26) | 6.121 | 55 | sem commit (espera o ok) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -78,8 +79,8 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 5 | Irã | 64,050 | `irn-1` | pronto (8703b7f1), no GitHub |
 | 6 | Catar | 62,552 | `qat-1` | pronto (15/12), **sem commit** |
 | 7 | Tailândia | 56,197 | `tha-1` | pronto (68fa7a24) |
-| 8 | Malásia | 45,642 | `mas-1` | pronto (16/12), **sem commit** |
-| 9 | Austrália | 46,078 | `aus-1` | (ao chegar: cidade nos australianos que colidem com as Ilhas Salomão, plano 2.2) |
+| 8 | Malásia | 45,642 | `mas-1` | pronto (f3bef587) |
+| 9 | Austrália | 46,078 | `aus-1` | pronto (16/12), **sem commit** |
 | 10 | Uzbequistão | 45,349 | `uzb-1` | |
 | 11 | China | 43,897 | `chn-1` | |
 | 12 | Iraque | 42,846 | `irq-1` | |
@@ -190,7 +191,7 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      Tobacco Monopoly e Esan United;
    - 1996/97 com a fase final dos 4 primeiros (fases "Semifinais" e "Final"); 2013 sem os jogos anulados do Esan
      United; 2016 interrompida pela morte do rei.
-6. **Malásia (`mas-1`): pronta em 16/12**, sem commit (teste de carga OK: 44 edições, 3.880 jogos, 44 clubes). Escopo
+6. **Malásia (`mas-1`): pronta em 16/12**, no GitHub (f3bef587; teste de carga OK: 44 edições, 3.880 jogos, 44 clubes). Escopo
    na seção 7 (1982 a 2025/26). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesm/` (uma página
    por temporada; `malay21`...`malay26` são da Malaya Cup dos anos 1920, por isso o nome de 4 dígitos de 2010 em diante),
    ogol "liga-malaia" (jogos de 2009, 2010 e de 2013 a 2024/25; há dois "2019": vale o de mais jogos), Wikipédia
@@ -208,6 +209,23 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      Penang; 2022: "Sarawak FA" é o Sarawak United): `OGOL_CORRIGE`;
    - clubes de Singapura e do Brunei com o país deles (o `CLUBES` do `clubes_mas.py` tem o país; o `paises.csv` tem
      MAS, SGP e BRU); "Johor" é o Johor FA e "Johor FC" o Johor Darul Ta'zim (`clube()`).
+7. **Austrália (`aus-1`): pronta em 16/12**, sem commit (teste de carga OK: 49 edições, 6.121 jogos, 55 clubes).
+   Escopo na seção 7 (NSL e A-League, 1977 a 2025/26). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em
+   `tablesa/` (uma página por temporada, com os nomes de 2 e 4 dígitos misturados; 1986, 1989/90 e 1990/91 das tabelas
+   finais `aushist.html`, `HIST` no `ler_rsssf.py`), ogol "liga-australiana" (rótulos deslocados: "1976/77" é 1977; a
+   edição sai das datas), Wikipédia (lista de campeões com o vice, temporadas e clubes). O que a liga tem de diferente:
+   - campeão = vencedor da Grand Final desde 1984 (como na MLS, coleta CONCACAF); o Premier (1º da fase regular) na
+     observação; o vice pela Wikipédia quando a RSSSF não dá; até 1983, o 2º da tabela;
+   - a fase final em fases próprias (`FASE_FINAL` no `fontes.py`; "First Legs" pega a fase do bloco), ordenadas pela
+     data (a semifinal maior vem antes ou depois da menor conforme a época); 1984 e 1985 com duas conferências
+     (`CONFERENCIAS`) e a final nacional em ida e volta ("Championship Playoff" com 2 jogos vira "Final"); 2002/03 com o
+     "Grupo do título" dos 6 primeiros;
+   - a parte estadual da página ("State Leagues") tem "Super League", "Premier League" e "Grand Final" próprios: só o
+     título nacional ("National Soccer League", "A-League") volta para a liga;
+   - o ogol troca nomes ("Brisbane Roar" na NSL de 1977-1983 é o Brisbane Lions; "Sydney FC" em 1983 é o Sydney City;
+     "North Queensland Thunder" em 2009/10 e 2010/11 é o Fury): `OGOL_CORRIGE`;
+   - os neozelandeses com o país NZL; homônimos com a cidade (Western United de Melbourne, Carlton de Melbourne,
+     Western Suburbs de Sydney: o teste de carga recusa o nome repetido).
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 

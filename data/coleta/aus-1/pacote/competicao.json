@@ -1,0 +1,16 @@
+{
+ "slug": "aus-1",
+ "nome": "Campeonato Australiano",
+ "nome_curto": "Australiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "AUS",
+ "pais_nome": "Austrália",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Australiano",
+ "menu_painel": "Austrália · 1ª divisão",
+ "do_painel": "do Campeonato Australiano",
+ "o_painel": "o Campeonato Australiano",
+ "observacao": "National Soccer League (1977-2003/04) e A-League (2005/06 em diante; A-League Men desde 2021/22); campeão = vencedor da Grand Final desde 1984"
+}

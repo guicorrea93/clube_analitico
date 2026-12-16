@@ -536,3 +536,33 @@ abaixo).
    os nomes trocados do ogol; 2005 (mando) e 2001.
 8. **Próximo:** Austrália (`aus-1`), com o escopo antes (cidade nos australianos que colidem com as Ilhas Salomão,
    plano 2.2).
+
+## Recado de fim de coleta — `aus-1` — 16/12/2026
+
+1. **Feito:** Campeonato Australiano, 49 edições de 1977 a 2025/26 (escopo de 16/12: NSL e A-League). 6.121 jogos, 55
+   clubes, 280 gols com autor, sem cartões. Fontes: RSSSF (`tablesa/` e as tabelas finais `aushist.html`), ogol
+   "liga-australiana" (1977 a 1983 e A-League), Wikipédia en (lista de campeões com o vice, temporadas, clubes).
+   Relatório em `docs/coleta/aus-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py aus-1` -> OK (49 edições, 6.121 jogos, 55 clubes novos), depois de dar a cidade
+   a Carlton e Western Suburbs (o teste recusou: já existem na Nova Zelândia). Varreduras: "na classificação sem jogar"
+   nas edições sem a fase regular (esperado), "semifinalista fora do top 4" na A-League (6 clubes na fase final: falso
+   positivo) e o Carlton de 2000/01 fora da classificação (desistiu; a RSSSF o tira da tabela).
+4. **Ao agente 1:** carregar `aus-1` (país novo: `AUS`, Austrália, AFC; o pacote traz `NZL` em `paises.csv`: Football
+   Kingz, New Zealand Knights, Wellington Phoenix e Auckland FC; o Wellington Phoenix e o Auckland FC com o mesmo nome do
+   agente da Oceania). Fases novas da fase final: "Eliminatória", "Semifinal de classificação", "Semifinal maior",
+   "Semifinal menor", "Semifinais", "Preliminar da Grand Final", "Decisão da conferência" (1984 e 1985), "Final"; e o
+   "Grupo do título" (2002/03, em pontos corridos). 1984 a 1986 com a fase regular em 2 grupos (as conferências).
+5. **Decisões:** campeão = vencedor da Grand Final desde 1984 (como na MLS); o Premier na observação. Do agente, pelos
+   artigos dos clubes (regra D-29 a; motivos no `clubes_aus.py`): as trocas de nome (Sydney City = Hakoah; South
+   Melbourne; Melbourne Knights; Sydney United; Brisbane Roar = Queensland Roar; Melbourne City = Heart; o Newcastle
+   United da NSL = Newcastle Jets); separados: Newcastle KB United, Rosebud United (tomou a vaga), Breakers e Jets;
+   Football Kingz e New Zealand Knights; Brisbane Lions e Brisbane Roar. Correções com prova em `explicacoes.py`: 5 nomes
+   trocados no ogol, a rodada 25 de 2002/03 em fevereiro (é março), a Preliminary Final de 1999/00 chamada de "Major
+   Semifinal" e a data da Grand Final de 1999/00. **Nada espera o Guilherme.**
+6. **Não deu:** sem os jogos da fase regular de 1984 a 1995/96 (menos 1987, em parte); 1986, 1989/90 e 1990/91 sem os
+   jogos da fase final (só a tabela). Fonte que resolveria: o arquivo da Football Australia, o Ozfootball.net ou o Trove.
+7. **Onde a revisão deve olhar primeiro:** a identidade (Brisbane Lions x Roar, os quatro Newcastle, Kingz x Knights);
+   as fases da fase final e a ordem delas; as conferências de 1984 a 1986; o Carlton de 2000/01; os nomes trocados do
+   ogol.
+8. **Próximo:** Uzbequistão (`uzb-1`), com o escopo antes.

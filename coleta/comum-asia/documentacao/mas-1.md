@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 3880 (3880 com placar); **gols:** 11275; **gols com autor:** 1596 (14%); **cartões:** 0.
 - **Clubes:** 44; **artilheiros:** 4 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 550 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** f3bef587.
 - **Observação da competição:** Liga Malaysia (1982-1988), Liga Semi-Pro Divisyen 1 (1989-1993), Liga Perdana (1994-1997), Liga Perdana 1 (1998-2003) e Malaysia Super League (2004 em diante)
 
 ## 2. Edições, fontes e regras
@@ -297,6 +297,30 @@ na Wikipédia em inglês (data/coleta/mas-1/wikipedia/clubes/, consulta de 16/12
 - Tabelas que não fecham com os jogos da RSSSF (2001) e diferenças com a matriz da Wikipédia (2005: 28 placares, provavelmente o mando trocado em um dos dois), listadas em cada edição.
 - Identidade a confirmar: o "Air Force" de 1988 (a Força Aérea) fica separado do ATM (Armed Forces), que não joga nesse ano; o Johor FA (campeão de 1991) é hoje o Johor Darul Ta'zim II, o time B do JDT.
 - Autores dos gols só nos jogos da RSSSF que os têm; sem cartões, estádio e público; o transfermarkt não foi baixado. Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o FBref.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mas-1.md`):
+
+- MAS1-001 (alta) B classificação (formato de tabela de 1995) — 1995: a RSSSF dá a linha inteira sem traço entre os gols ("1.PAHANG (Pah) 28 20 5 3 46 23 65"); a ms dá o campeão 28 20 5 3 46 23 65 | SUGESTÃO: ler J V E D GP GC Pts: 65, 54, 54, 45, 44, 42, 40, 39, 36, 32, 30, 28, 26, 24, 23
+- MAS1-002 (alta) B classificação (pontos por vitória de 1990) — 1990: em 1990 a vitória valia 2: RSSSF "Final Standings" Selangor 25, Singapore 25, Perak 24, Johor 20, KL 19, Kedah 19, Pahang 18, Sabah 15, Perlis 11, Sarawak 5; a ms (Senarai pemenang) dá Selangor 18 10 5 3 37 18 25; o arqu
+- MAS1-003 (media) B rebaixados sem marca (THA1-015 herdado) — 1988; 1989; 1990; 1992; 1997; 1999; 2003; 2004; 2011; 2012; 2015: RSSSF 1989/1990 "Relegated" nas Final Standings (a tabela veio da Wikipédia e a marca ficou para trás); dimos 1989 "Kelantan dan Pulau Pinang diturunkan"; Wikipédia en 1990 result9/10=R; RSSSF 1992 "Sabah 2-2 0-3 Kelanta
+- MAS1-004 (media) B rebaixado readmitido — 2009: RSSSF malay09: "[*] Pahang later reprieved from relegation due to withdrawals of Kuala Muda and UPB-MyTeam for 2010"; ms 2010 tem o Pahang FA entre os 14 | SUGESTÃO: sem marca, observação "rebaixado em campo, readmitido 
+- MAS1-005 (media) B classificação (pontos negativos) — 2020: RSSSF: "12.PDRM 11 0 2 9 5-29 -1 [-3] [P] Relegated"; ms 2020: "PDRM telah ditolak 3 mata oleh FAM atas sebab kelewatan membayar gaji"; os jogos do pacote dão 0-2-9, 5-29 | SUGESTÃO: 11 0 2 9 5 29, pontos -1, ajuste -3 (
+- MAS1-006 (media) C placar (tabela de 2001 que não fecha) — 2001: Soccerway: 14/07/2001 Melaka United 2-1 Kelantan; com 2-1 as tabelas da RSSSF e da Wikipédia fecham para os dois | SUGESTÃO: 2-1, observação "a lista de jogos da RSSSF dá 1-1; tabela da RSSSF e Soccerway dão 2-1"; fonte:
+- MAS1-007 (media) C datas do ogol (THA1-009 herdado) — 2009; 2010; 2017; 2018; 2019: RSSSF e transfermarkt dão (Soccerway também em 2019): 26/05/2009; 17/07/2010 (os 7); 21/02, 12/04 e 28/10/2017; 09/03/2018; 27/04, 14/06 e 16/07/2019. Em 3 deles (Kedah x JDT 2017, PKNS x Kelantan 2018, PKNP x Perak 2019
+- MAS1-008 (media) B classificação (gols da Wikipédia em 1993) — 1993: Wikipédia en 1993: gf_PER=3 (erro de digitação): a soma dos gols pró (241) fica 20 abaixo da dos gols contra (261); a RSSSF só tem os pontos | SUGESTÃO: 23-13 (o que fecha a soma), com aviso; fonte: https://en.wikipedia.
+- MAS1-009 (media) E clube duplicado (decisão MAS1-D2) — 2023; 2024/25; 2025/26: o artigo en que a própria coleta baixou (data/coleta/mas-1/wikipedia/clubes/Kelantan_The_Real_Warriors_F.C..txt, igual ao Kelantan_Darul_Naim_F.C..txt) dá "founded 2016 as MPKB-BRI UBeS, 2017 Kelantan United, 2024 Kelant
+- MAS1-010 (media) E identidade (decisão MAS1-D1) — 1988: o arquivo dimos chama o 17º de 1988 de "ATM" com os mesmos números (16 0 4 12 9-40 4); a RSSSF chama de "Air Force" também o time de 1992 que o dimos dá como ATM (Divisão 2: 14 2 6 6 13-25 10 nas duas), e o dimos dá o AT
+- MAS1-011 (media) D artilheiro — 2004: um gol do Indra Putra está com a grafia "Indra Putra Mahayudin" (jogo 2004-0005, minuto 71), e a soma separa as grafias: são 15; a ms (Liga Super Malaysia, Penjaring Terbanyak) dá "2004 Indra Putra, Pahang, 15" | SUGESTÃ
+- MAS1-012 (baixa) D gols contra como gols normais — 2003; 2004; 2005: na RSSSF "og" é gol contra | SUGESTÃO: tipo "contra" e o nome sem " og"; fonte: https://www.rsssf.org/tablesm/malay03.html ; mexer em: coleta/mas-1/ler_rsssf.py (autores(): reconhecer " og" além do "(og)")
+- MAS1-013 (baixa) B saídas sem nota (THA1-016) — 1986; 1994; 2002; 2005/06; 2006/07; 2007/08; 2009; 2010; 2011; 2015; 2017; 2022; 2023; 2024/25: 1986 Sabah desistiu em 18/03/1986 com 12 jogos (resultados anulados: dimos); 1994 Singapore FA deixou a liga; 2002 NS Chempaka "pulled out" (RSSSF 2003); 2005/06 Selangor MPPJ "failed to register" (RSSSF 2006/07); 2006/0
+- MAS1-014 (baixa) B classificação (ordem) — 2013: a RSSSF inverte os dois; a Wikipédia en 2013 dá Perak 7º (8-5-9, 29) e PKNS 8º (8-4-10, 28) | SUGESTÃO: Perak 7º, PKNS 8º; fonte: https://en.wikipedia.org/wiki/2013_Malaysia_Super_League ; mexer em: coleta/mas-1/explicac
+- MAS1-015 (baixa) A edições (número de clubes e pontos por vitória) — 1982; 1986; 1987; 1991; 1995; 1999: RSSSF 1986 "NB: 3 points/win"; dimos 1986-1988 com V/E/D que dão 3 por vitória; 1991 2 por vitória (ms e dimos: Johor 18 9 4 5 37-21 22); 1995 3 (MAS1-001); 1999 3 + 1 ponto da disputa de pênaltis; 1982: a RSSSF fala em 
+- MAS1-016 (baixa) C hora (THA1-012 herdado) — 2009 a 2024/25: os jogos da noite na Malásia começam às 20:45-21:00 (UTC+8) = 09:45-10:00 em Brasília (UTC-3); o transfermarkt dá esse jogo às 2:00 PM no horário da Europa central (13:00 UTC = 21:00 em Kuala Lumpur = 10:00 em Brasília) 
+- MAS1-017 (baixa) C datas a 1 dia (RSSSF sozinha) — 2017; 2019: ogol e transfermarkt concordam em 09/05/2017 e 20/04/2019 | SUGESTÃO: conferir com uma 3ª fonte (Soccerway 2017, malaysianfootballleague.com) antes de trocar; fonte: https://www.transfermarkt.com/malaysia-super-league/ge
+- MAS1-018 (baixa) C mando repetido (sem 2ª fonte) — 1997; 1998: a RSSSF dá assim; transfermarkt e Soccerway não cobrem 1997-1998 | SUGESTÃO: deixar e conferir quando houver fonte (arquivo da FAM, New Straits Times); fonte: https://www.rsssf.org/tablesm/malay97.html ; mexer em: nada p
+- MAS1-019 (baixa) C jogos de 1989 x arquivo dimos — 1989: o dimos dá 01/07 Selangor 0-3 Kuala Lumpur (mando trocado) e 05/07 Pahang 2-1 Johor; os outros 23 dos 25 jogos batem (data, mando e placar) | SUGESTÃO: conferir com uma 3ª fonte; se o dimos entrar (MAS1-D3), os 72 jogos 
+- MAS1-021 (baixa) D artilheiros que faltam (D-75) — 1994; 1995; 1997; 1999; 2005/06 a 2025/26: RSSSF e ms concordam em 1997 (Laszlo Repasi, Perak, 19), 1999 (Azman Adnan, Penang, 13) e 2024/25 (Bergson, JDT, 32); a ms tem a lista de 1997 a 2025/26 e o transfermarkt a de cada temporada desde 2003; a RSSSF dá 1994 (
+- MAS1-022 (baixa) C edições sem jogos (fontes novas) — 1986 a 1992; 2011; 2012: arquivo malaysiafootball-dimos (blog com resultado, data e estádio, citado pela Wikipédia en): 1986 138, 1987 143, 1988 143, 1989 72 da 1ª divisão, 1990 186, 1991 187, 1992 189 jogos (com as copas), e as tabelas completa
 
 ## 10. Arquivos e comandos
 

@@ -12,8 +12,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | sim | e0afcd3a | 0 | [uae-1](uae-1.md) |
 | Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | sim | a8e11a97 | 2 | [irn-1](irn-1.md) |
 | Campeonato Catariano | 62 (1963/64–2025/26) | 32 | 3606 | 1950 | 0 | 20 | 27 / 1 | sim | c32d822f | 0 | [qat-1](qat-1.md) |
-| Campeonato Tailandês | 29 (1996/97–2025/26) | 2 | 5866 | 167 | 0 | 56 | 24 / 0 | sim | 68fa7a24 | 0 | [tha-1](tha-1.md) |
-| Campeonato Malaio | 44 (1982–2025/26) | 13 | 3880 | 1596 | 0 | 44 | 26 / 1 | não | — | 0 | [mas-1](mas-1.md) |
+| Campeonato Tailandês | 29 (1996/97–2025/26) | 2 | 5866 | 167 | 0 | 56 | 24 / 0 | sim | 68fa7a24 | 16 | [tha-1](tha-1.md) |
+| Campeonato Malaio | 44 (1982–2025/26) | 13 | 3880 | 1596 | 0 | 44 | 26 / 1 | sim | f3bef587 | 21 | [mas-1](mas-1.md) |
+| Campeonato Australiano | 49 (1977–2025/26) | 3 | 6121 | 280 | 0 | 55 | 34 / 2 | não | — | 0 | [aus-1](aus-1.md) |
 
 ## Pendências de todas as competições
 
@@ -54,6 +55,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **mas-1:** Tabelas que não fecham com os jogos da RSSSF (2001) e diferenças com a matriz da Wikipédia (2005: 28 placares, provavelmente o mando trocado em um dos dois), listadas em cada edição.
 - **mas-1:** Identidade a confirmar: o "Air Force" de 1988 (a Força Aérea) fica separado do ATM (Armed Forces), que não joga nesse ano; o Johor FA (campeão de 1991) é hoje o Johor Darul Ta'zim II, o time B do JDT.
 - **mas-1:** Autores dos gols só nos jogos da RSSSF que os têm; sem cartões, estádio e público; o transfermarkt não foi baixado. Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o FBref.
+- **aus-1:** Sem os jogos da fase regular de 1984 a 1995/96 (menos 1987, em parte): a RSSSF só tem as tabelas e a fase final, e o ogol só tem 1977 a 1983 e a A-League; 1986, 1989/90 e 1990/91 sem a página da temporada (só a tabela). Fonte que resolveria: o arquivo da Football Australia, o Ozfootball.net ou os jornais (Trove).
+- **aus-1:** Diferenças de placar com a matriz da Wikipédia em 1977 e 1983 (listadas em cada edição); 2000/01 com o Carlton fora da tabela e todos os jogos dele dados por 3-0 ao adversário.
+- **aus-1:** Identidade a confirmar: o Brisbane Lions (Queensland Lions, ainda em atividade) fica separado do Brisbane Roar, embora o artigo do Roar diga "founded 1957 as Hollandia-Inala"; o "Newcastle United" de 1984 fica com o Rosebud United (que tomou a vaga do KB United em 1984).
+- **aus-1:** Autores dos gols só nos jogos da RSSSF que os têm; sem cartões, estádio e público; o transfermarkt não foi baixado. Fonte que resolveria: o site da A-League (keepup.com.au) ou o FBref.
 
 ## Próximas competições
 

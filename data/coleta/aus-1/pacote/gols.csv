@@ -1,0 +1,281 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1988-0001,Sydney United,Ingham,72,,normal,RSSSF
+1988-0001,Sydney United,Jones,90,7,normal,RSSSF
+1988-0001,South Melbourne,Postecoglou,38,,normal,RSSSF
+1988-0002,Marconi Stallions,Katholos,82,,normal,RSSSF
+1988-0002,Marconi Stallions,Nastevski,90,14,normal,RSSSF
+1988-0002,Marconi Stallions,Nastevski,90,21,normal,RSSSF
+1988-0002,Sydney Olympic,Patalis,18,,normal,RSSSF
+1988-0004,South Melbourne,Wright,67,,normal,RSSSF
+1988-0004,Marconi Stallions,Gray,77,,normal,RSSSF
+1988-0004,Marconi Stallions,Colagiuri,90,5,normal,RSSSF
+1988-0005,Marconi Stallions,Lowe,55,,normal,RSSSF
+1988-0005,Marconi Stallions,Farina,57,,normal,RSSSF
+1988-0006,Sydney United,Hunter,57,,normal,RSSSF
+1988-0006,Sydney United,Lamond,90,18,normal,RSSSF
+1988-0006,Marconi Stallions,Calderon,39,,normal,RSSSF
+1988-0006,Marconi Stallions,Nastevski,90,27,penalti,RSSSF
+199192-0001,South Melbourne,Wright,43,,normal,RSSSF
+199192-0001,South Melbourne,Michalakopoulos,87,,normal,RSSSF
+199192-0002,Adelaide City,Carl Veart,5,,normal,RSSSF
+199192-0004,Sydney Olympic,Saad,75,,normal,RSSSF
+199192-0004,Adelaide City,Veart,18,,normal,RSSSF
+199192-0004,Adelaide City,Veart,90,27,normal,RSSSF
+199192-0005,Adelaide City,Aloisi,49,,normal,RSSSF
+199192-0005,Adelaide City,Veart,75,,normal,RSSSF
+199293-0001,Wollongong Wolves,M O'Shea,3,,normal,RSSSF
+199293-0001,Wollongong Wolves,R Wheatley,71,,contra,RSSSF
+199293-0001,Wollongong Wolves,C Yankos,82,,normal,RSSSF
+199293-0002,West Adelaide,S Lazaridis,50,,normal,RSSSF
+199293-0003,Parramatta FC,G Mendez,30,,normal,RSSSF
+199293-0003,Parramatta FC,M Soper,90,2,normal,RSSSF
+199293-0003,Wollongong Wolves,M Horsley,52,,normal,RSSSF
+199293-0004,Adelaide City,S Maxwell,35,,normal,RSSSF
+199293-0004,Adelaide City,S Maxwell,79,,normal,RSSSF
+199293-0004,West Adelaide,B Hiern,87,,normal,RSSSF
+199293-0005,Marconi Stallions,S Corica,67,,normal,RSSSF
+199293-0006,Marconi Stallions,A Harper,8,,normal,RSSSF
+199293-0006,Marconi Stallions,A Harper,36,,normal,RSSSF
+199293-0006,Marconi Stallions,J deMarigny,10,,normal,RSSSF
+199293-0006,Marconi Stallions,K Taliadoros,60,,normal,RSSSF
+199293-0006,Marconi Stallions,G van Egmond,69,,normal,RSSSF
+199293-0006,Marconi Stallions,G Johnson,84,,normal,RSSSF
+199293-0006,Marconi Stallions,B Kuleski,86,,normal,RSSSF
+199293-0007,Adelaide City,C Veart,1,,normal,RSSSF
+199293-0007,Adelaide City,C Veart,77,,normal,RSSSF
+199293-0007,Adelaide City,D Mori,58,,normal,RSSSF
+199293-0007,Adelaide City,S Maxwell,70,,normal,RSSSF
+199293-0008,South Melbourne,F Awaritefe,87,,normal,RSSSF
+199293-0008,Adelaide City,S Melta,4,,normal,RSSSF
+199293-0008,Adelaide City,D Mori,26,,normal,RSSSF
+199293-0008,Adelaide City,D Mori,74,,normal,RSSSF
+199293-0009,Marconi Stallions,A Harper,53,,penalti,RSSSF
+199394-0001,Sydney United,Ante Moric,56,,normal,RSSSF
+199394-0002,Sydney Olympic,Ivan Kelic,26,,normal,RSSSF
+199394-0002,Sydney Olympic,Matthew Bingley,79,,contra,RSSSF
+199394-0002,Marconi Stallions,Jean-Paul deMarigny,37,,normal,RSSSF
+199394-0003,South Melbourne,Paul Trimboli,82,,normal,RSSSF
+199394-0003,Melbourne Knights,Adrian Cervinski,20,,normal,RSSSF
+199394-0003,Melbourne Knights,Adrian Cervinski,68,,normal,RSSSF
+199394-0004,Adelaide City,Brad Hassell,55,,normal,RSSSF
+199394-0004,Adelaide City,Damian Mori,72,,normal,RSSSF
+199394-0005,Marconi Stallions,Steve Corica,11,,normal,RSSSF
+199394-0005,Marconi Stallions,Kimon Taliadoros,30,,normal,RSSSF
+199394-0005,Marconi Stallions,Jean-Paul deMarigny,60,,normal,RSSSF
+199394-0005,Sydney Olympic,Kris Trajanovski,80,,normal,RSSSF
+199394-0006,Melbourne Knights,Mark Viduka,4,,normal,RSSSF
+199394-0006,Melbourne Knights,Fausto De Amicis,86,,normal,RSSSF
+199394-0006,South Melbourne,Paul Wade,41,,normal,RSSSF
+199394-0006,South Melbourne,Francis Awaritefe,80,,normal,RSSSF
+199394-0007,Marconi Stallions,Andrew Harper,72,,normal,RSSSF
+199394-0007,Adelaide City,Joe Mullen,25,,normal,RSSSF
+199394-0007,Adelaide City,Damien Mori,27,,normal,RSSSF
+199394-0007,Adelaide City,Brad Hassell,67,,normal,RSSSF
+199394-0008,Adelaide City,Tony Vidmar,65,,normal,RSSSF
+199394-0008,Adelaide City,Brad Hassell,86,,normal,RSSSF
+199394-0009,Adelaide City,Damien Mori,68,,normal,RSSSF
+199495-0001,South Melbourne,Ivan Kelic,60,,normal,RSSSF
+199495-0002,West Adelaide,Robbie Hooker,44,,penalti,RSSSF
+199495-0002,Sydney United,Mario Jermen,90,,normal,RSSSF
+199495-0003,Adelaide City,Damien Mori,12,,penalti,RSSSF
+199495-0004,South Melbourne,Paul Trimboli,12,,normal,RSSSF
+199495-0004,South Melbourne,Mike Petersen,30,,normal,RSSSF
+199495-0004,South Melbourne,Kevin Muscat,45,,normal,RSSSF
+199495-0004,South Melbourne,Ivan Kelic,59,,normal,RSSSF
+199495-0004,South Melbourne,Jason Polak,64,,normal,RSSSF
+199495-0004,Falcons 2000,John Markovski,66,,normal,RSSSF
+199495-0005,Sydney United,Ante Milicic,51,,normal,RSSSF
+199495-0006,Melbourne Knights,Danny Tiatto,3,,normal,RSSSF
+199495-0006,Adelaide City,Sergio Melta,6,,normal,RSSSF
+199495-0006,Adelaide City,Craig Foster,55,,normal,RSSSF
+199495-0008,Melbourne Knights,Mark Viduka,27,,normal,RSSSF
+199495-0008,Melbourne Knights,Mark Viduka,37,,normal,RSSSF
+199495-0008,Melbourne Knights,Mark Viduka,53,,normal,RSSSF
+199495-0008,South Melbourne,Con Boutsianis,44,,normal,RSSSF
+199495-0008,South Melbourne,Con Boutsianis,72,,normal,RSSSF
+199495-0009,Melbourne Knights,Andrew Marth,36,,normal,RSSSF
+199495-0009,Melbourne Knights,Joe Spiteri,41,,normal,RSSSF
+199596-0001,Sydney United,David Zdrilic,13,,normal,RSSSF
+199596-0001,Sydney United,Ante Moric,59,,normal,RSSSF
+199596-0002,Adelaide City,Bradley Hassell,6,,normal,RSSSF
+199596-0002,Adelaide City,Bradley Hassell,48,,normal,RSSSF
+199596-0003,Melbourne Knights,Adrian Cervinski,62,,normal,RSSSF
+199596-0004,Brisbane Strikers,Frank Farina,44,,normal,RSSSF
+199596-0004,Sydney United,Manis Lamond,83,,normal,RSSSF
+199596-0004,Sydney United,Ante Moric,87,,normal,RSSSF
+199596-0006,Adelaide City,Dino Mennillo,70,,normal,RSSSF
+199596-0007,Adelaide City,Bradley Armour,44,,normal,RSSSF
+199596-0008,Marconi Stallions,Brendan Renaud,3,,normal,RSSSF
+199596-0008,Marconi Stallions,Brad Maloney,4,,normal,RSSSF
+199596-0008,Marconi Stallions,Brad Maloney,79,,normal,RSSSF
+199596-0008,Marconi Stallions,Francis Awaritefe,31,,normal,RSSSF
+199596-0008,Adelaide City,Alex Tobin,43,,penalti,RSSSF
+199596-0009,Melbourne Knights,Andrew Marth,58,,normal,RSSSF
+199596-0009,Melbourne Knights,Adrian Cervinski,74,,normal,RSSSF
+199596-0009,Marconi Stallions,Andrew Harper,78,,normal,RSSSF
+199697-0052,South Melbourne,Dec,90,6,normal,RSSSF
+199697-0100,Marconi Stallions,Feb,90,7,normal,RSSSF
+199697-0120,Newcastle Breakers,Feb,90,7,normal,RSSSF
+199697-0150,Falcons 2000,Mar,90,7,normal,RSSSF
+199697-0157,Adelaide City,Mar,90,7,normal,RSSSF
+199798-0006,Sydney Olympic,Feb,90,8,normal,RSSSF
+199798-0008,Brisbane Strikers,Oct,90,7,normal,RSSSF
+199798-0046,Perth Glory,Nov,90,7,normal,RSSSF
+199798-0052,Sydney Olympic,Nov,90,7,normal,RSSSF
+199798-0067,Brisbane Strikers,Dec,90,7,normal,RSSSF
+199798-0094,Carlton de Melbourne,Jan,90,8,normal,RSSSF
+199798-0097,Melbourne Knights,Jan,90,8,normal,RSSSF
+199798-0123,Canberra Cosmos,Feb,90,8,normal,RSSSF
+199798-0142,Marconi Stallions,Mar,90,8,normal,RSSSF
+199798-0150,Marconi Stallions,Mar,90,8,normal,RSSSF
+199798-0153,West Adelaide,Mar,90,8,normal,RSSSF
+199798-0171,Wollongong Wolves,Apr,90,8,normal,RSSSF
+199900-0231,Wollongong Wolves,around May,3,,normal,RSSSF
+199900-0279,Perth Glory,Bobby Despotovski,20,,normal,RSSSF
+199900-0279,Perth Glory,Lubjo Milicevic,31,,normal,RSSSF
+199900-0279,Perth Glory,Jamie Harnwell,41,,normal,RSSSF
+199900-0279,Wollongong Wolves,Scott Chipperfield,57,,normal,RSSSF
+199900-0279,Wollongong Wolves,Matthew Horsley,69,,normal,RSSSF
+199900-0279,Wollongong Wolves,Paul Reid,89,,normal,RSSSF
+200102-0165,Sydney Olympic,Ante Milicic,49,,normal,RSSSF
+200203-0157,Adelaide City,Lozanovski,73,,normal,RSSSF
+200203-0158,Perth Glory,Despotovski,30,,normal,RSSSF
+200203-0158,Perth Glory,Despotovski,36,,normal,RSSSF
+200203-0158,Perth Glory,Despotovski,43,,normal,RSSSF
+200203-0158,Perth Glory,Despotovski,87,,normal,RSSSF
+200203-0158,Perth Glory,Caceres,81,,normal,RSSSF
+200203-0159,Newcastle Jets,Griffiths,43,,normal,RSSSF
+200203-0159,Parramatta Power,O'Grady,78,,normal,RSSSF
+200203-0159,Parramatta Power,Zorbas,88,,normal,RSSSF
+200203-0160,Adelaide City,Thomas,18,,contra,RSSSF
+200203-0160,Adelaide City,Smeltz,47,,normal,RSSSF
+200203-0160,Adelaide City,Smeltz,90,,normal,RSSSF
+200203-0160,Newcastle Jets,Dodd,7,,normal,RSSSF
+200203-0160,Newcastle Jets,Masi,82,,normal,RSSSF
+200203-0161,Sydney Olympic,Parisi,13,,normal,RSSSF
+200203-0161,Northern Spirit,Spencer,31,,normal,RSSSF
+200203-0161,Northern Spirit,Hutchinson,36,,normal,RSSSF
+200203-0161,Northern Spirit,MacAllister,78,,normal,RSSSF
+200203-0162,Parramatta Power,Brown,23,,normal,RSSSF
+200203-0162,Parramatta Power,Elrich,34,,normal,RSSSF
+200203-0162,Perth Glory,Hanwell,47,,normal,RSSSF
+200203-0163,Newcastle Jets,Griffiths,28,,normal,RSSSF
+200203-0163,Sydney Olympic,Milicic,24,,normal,RSSSF
+200203-0163,Sydney Olympic,Milicic,38,,normal,RSSSF
+200203-0163,Sydney Olympic,Pondeljak,90,2,normal,RSSSF
+200203-0164,Northern Spirit,Tomasevic,25,,normal,RSSSF
+200203-0165,Perth Glory,Mori,8,,normal,RSSSF
+200203-0165,Perth Glory,Hassell,32,,normal,RSSSF
+200203-0165,Perth Glory,Despotovski,81,,normal,RSSSF
+200203-0165,Adelaide City,Peloisi,17,,normal,RSSSF
+200203-0166,Adelaide City,Pantelis,36,,normal,RSSSF
+200203-0166,Adelaide City,Pelosi,53,,normal,RSSSF
+200203-0166,Parramatta Power,Reddy,35,,penalti,RSSSF
+200203-0166,Parramatta Power,Zorbas,81,,normal,RSSSF
+200203-0168,Sydney Olympic,Milicic,57,,penalti,RSSSF
+200203-0168,Perth Glory,Mori,1,,normal,RSSSF
+200203-0168,Perth Glory,Mrdja,88,,normal,RSSSF
+200203-0169,Northern Spirit,Hutchinson,47,,normal,RSSSF
+200203-0169,Adelaide City,Pelosi,63,,normal,RSSSF
+200203-0169,Adelaide City,Watts,88,,contra,RSSSF
+200203-0170,Perth Glory,Despotovski,26,,normal,RSSSF
+200203-0170,Perth Glory,Despotovski,59,,normal,RSSSF
+200203-0170,Perth Glory,Byrnes,83,,normal,RSSSF
+200203-0170,Perth Glory,Mori,90,,normal,RSSSF
+200203-0171,Parramatta Power,Buonavoglia,62,,normal,RSSSF
+200203-0171,Parramatta Power,Cardoza,90,,normal,RSSSF
+200203-0171,Sydney Olympic,Harris,54,,normal,RSSSF
+200203-0171,Sydney Olympic,Milicic,78,,penalti,RSSSF
+200203-0175,Adelaide City,Lozanovski,76,,penalti,RSSSF
+200203-0176,Perth Glory,Mori,36,,normal,RSSSF
+200203-0176,Perth Glory,Mori,65,,normal,RSSSF
+200203-0176,Perth Glory,Despotovski,52,,normal,RSSSF
+200203-0176,Perth Glory,Despotovski,56,,normal,RSSSF
+200203-0176,Perth Glory,Despotovski,64,,normal,RSSSF
+200203-0176,Perth Glory,Mrdja,82,,normal,RSSSF
+200203-0176,Parramatta Power,Maloney,23,,normal,RSSSF
+200203-0177,Sydney Olympic,Milicic,38,,normal,RSSSF
+200203-0177,Sydney Olympic,Porter,55,,normal,RSSSF
+200203-0177,Sydney Olympic,Porter,59,,normal,RSSSF
+200203-0181,Perth Glory,Mori,10,,normal,RSSSF
+200203-0182,Parramatta Power,Elrich,58,,normal,RSSSF
+200203-0182,Adelaide City,Tunbridge,33,,normal,RSSSF
+200203-0186,Perth Glory,Jamie Harnwell,30,,normal,RSSSF
+200203-0186,Perth Glory,Damian Mori,87,,normal,RSSSF
+200304-0158,Adelaide United,Veart,31,,normal,RSSSF
+200304-0158,Adelaide United,Agius,67,,normal,RSSSF
+200304-0158,Adelaide United,Brooks,90,2,normal,RSSSF
+200304-0159,Brisbane Strikers,Moon,45,,normal,RSSSF
+200304-0159,Brisbane Strikers,Rose,58,,normal,RSSSF
+200304-0159,Brisbane Strikers,Brain,82,,normal,RSSSF
+200304-0159,Brisbane Strikers,Grierson,87,,normal,RSSSF
+200304-0159,Adelaide United,Veart,65,,normal,RSSSF
+200304-0160,South Melbourne,Curcija,20,,normal,RSSSF
+200304-0160,South Melbourne,Curcija,60,,normal,RSSSF
+200304-0161,Parramatta Power,Ceccoli,9,,normal,RSSSF
+200304-0161,Parramatta Power,Petrovski,41,,normal,RSSSF
+200304-0161,Parramatta Power,Zorbas,45,,normal,RSSSF
+200304-0161,Parramatta Power,Milicic,75,,normal,RSSSF
+200304-0161,Perth Glory,Despotovski,46,,normal,RSSSF
+200304-0161,Perth Glory,Harnwell,56,,normal,RSSSF
+200304-0162,Parramatta Power,Elrich,15,,normal,RSSSF
+200304-0162,Parramatta Power,Petrovski,65,,normal,RSSSF
+200304-0163,South Melbourne,Curcija,12,,normal,RSSSF
+200304-0163,Adelaide United,Aloisi,71,,normal,RSSSF
+200304-0163,Adelaide United,Alagich,90,15,penalti,RSSSF
+200304-0164,Perth Glory,Despotovski,10,,normal,RSSSF
+200304-0164,Perth Glory,Despotovski,81,,normal,RSSSF
+200304-0164,Perth Glory,Mori,51,,normal,RSSSF
+200304-0164,Perth Glory,Mori,69,,normal,RSSSF
+200304-0164,Perth Glory,Mrdja,88,,normal,RSSSF
+200304-0165,Perth Glory,Nick Mrdja,90,9,normal,RSSSF
+200506-0085,Central Coast Mariners,Matthew Osman,75,,normal,RSSSF
+200506-0086,Adelaide United,Travis Dodd,31,,normal,RSSSF
+200506-0086,Adelaide United,Fernando Rech,33,,normal,RSSSF
+200506-0086,Sydney FC,Steve Corica,9,,normal,RSSSF
+200506-0086,Sydney FC,Sasho Petrovski,39,,normal,RSSSF
+200506-0087,Central Coast Mariners,Dean Heffernan,79,,normal,RSSSF
+200506-0087,Newcastle Jets,Matt Thompson,27,,normal,RSSSF
+200506-0088,Sydney FC,Sasho Petrovski,29,,normal,RSSSF
+200506-0088,Sydney FC,Mark Rudan,76,,normal,RSSSF
+200506-0088,Adelaide United,Qu Shengqing,60,,normal,RSSSF
+200506-0089,Central Coast Mariners,Tom Pondeljak,7,,normal,RSSSF
+200506-0090,Sydney FC,Steve Corica,62,,normal,RSSSF
+200809-0085,Brisbane Roar,Nichols,30,,normal,RSSSF
+200809-0085,Brisbane Roar,van Dijk,54,,penalti,RSSSF
+200809-0086,Melbourne Victory,Hernández,13,,normal,RSSSF
+200809-0086,Melbourne Victory,Allsopp,89,,normal,RSSSF
+200809-0087,Brisbane Roar,Nichols,21,,normal,RSSSF
+200809-0087,Brisbane Roar,McKay,49,,normal,RSSSF
+200809-0087,Central Coast Mariners,Mrdja,64,,normal,RSSSF
+200809-0088,Melbourne Victory,Thompson,10,,normal,RSSSF
+200809-0088,Melbourne Victory,Hernández,24,,normal,RSSSF
+200809-0088,Melbourne Victory,Allsopp,44,,normal,RSSSF
+200809-0088,Melbourne Victory,Pondeljak,48,,normal,RSSSF
+200809-0089,Adelaide United,Barbiero,25,,normal,RSSSF
+200809-0090,Melbourne Victory,Pondeljak,60,,normal,RSSSF
+200910-0136,Melbourne Victory,Mrdja,16,,normal,RSSSF
+200910-0136,Melbourne Victory,Hernandez,40,,normal,RSSSF
+200910-0136,Sydney FC,Aloisi,42,,normal,RSSSF
+200910-0138,Wellington Phoenix,Greenacre,36,,normal,RSSSF
+200910-0138,Perth Glory,Neville,67,,normal,RSSSF
+200910-0139,Sydney FC,Kisel,36,,penalti,RSSSF
+200910-0139,Sydney FC,Bridge,53,,normal,RSSSF
+200910-0139,Melbourne Victory,Kruse,15,,normal,RSSSF
+200910-0139,Melbourne Victory,Thompson,90,23,normal,RSSSF
+200910-0140,Wellington Phoenix,Brown,33,,normal,RSSSF
+200910-0140,Wellington Phoenix,Ifill,90,16,normal,RSSSF
+200910-0140,Wellington Phoenix,Dadi,90,25,normal,RSSSF
+200910-0140,Newcastle Jets,Thompson,20,,normal,RSSSF
+200910-0141,Sydney FC,Payne,22,,normal,RSSSF
+200910-0141,Sydney FC,Payne,31,,normal,RSSSF
+200910-0141,Sydney FC,Brosque,63,,normal,RSSSF
+200910-0141,Sydney FC,Bridge,71,,normal,RSSSF
+200910-0141,Wellington Phoenix,Durante,27,,normal,RSSSF
+200910-0141,Wellington Phoenix,Dadi,81,,normal,RSSSF
+200910-0142,Melbourne Victory,Leijer,81,,normal,RSSSF
+200910-0142,Sydney FC,Bridge,62,,normal,RSSSF
+201112-0142,Brisbane Roar,Berisha,84,,normal,RSSSF
+201112-0142,Brisbane Roar,Berisha,90,4,penalti,RSSSF
+201112-0142,Perth Glory,Franjic,51,,contra,RSSSF
+201920-0148,Sydney FC,Rhyan Grant,90,10,normal,RSSSF
