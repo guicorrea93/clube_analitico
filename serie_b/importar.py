@@ -214,13 +214,15 @@ DATAS_REVISADAS = RAIZ / "data" / "serie_b" / "datas_revisadas.csv"
 def datas_revisadas(ano: int, partidas: list[Partida], log: list[str]) -> None:
     """Datas da revisão (SB-017, QA-012, RC-001, RV-003, TL-003): a Bola na Área com a Wikipédia pt ou o Transfermarkt, ou
     só a Bola na Área nos anos liberados (data/serie_b/datas_revisadas.csv). O jogo é o do mesmo mando e placar (a data de
-    antes desempata). Troca todas de uma vez (as datas velhas que ainda não mudaram não atrapalham) e desfaz as que deixam
-    um clube com 2 jogos no mesmo dia, até não sobrar nenhuma (RC-001)."""
+    antes desempata). Troca todas de uma vez e resolve os dias em que um clube fica com 2 jogos (RC-001), nesta ordem:
+    a data só da Bola na Área cede; a de duas fontes apaga a data antiga (ogol ou RSSSF) do outro jogo do dia, menos a
+    confirmada por duas fontes (linha "(confirma)"); duas de duas fontes no mesmo dia são desfeitas (parecer de 11/12)."""
     with open(DATAS_REVISADAS, encoding="utf-8", newline="") as f:
         linhas = [r for r in csv.DictReader(f) if int(r["ano"]) == ano]
     if not linhas:
         return
-    trocas = []   # (jogo, data de antes)
+    trocas = []   # (jogo, data de antes, de duas fontes)
+    firmes = set()   # jogos com a data já confirmada por duas fontes
     for r in linhas:
         cands = [p for p in partidas if (p.mandante, p.visitante, p.gm, p.gv) == (r["mandante"], r["visitante"], int(r["gols_mandante"]), int(r["gols_visitante"]))]
         if len(cands) > 1:
@@ -228,17 +230,33 @@ def datas_revisadas(ano: int, partidas: list[Partida], log: list[str]) -> None:
         if len(cands) != 1:
             log.append(f"{ano}: data revisada sem jogo único ({r['mandante']} {r['gols_mandante']}x{r['gols_visitante']} {r['visitante']}, {r['data_antiga']})")
         elif cands[0].data != r["data"]:
-            trocas.append((cands[0], cands[0].data))
+            trocas.append((cands[0], cands[0].data, " e " in r["fonte"]))
             cands[0].data = r["data"]
+        else:
+            firmes.add(id(cands[0]))
     while True:
         no_dia = Counter((p.data, c) for p in partidas if p.data for c in (p.mandante, p.visitante))
-        ruins = [(p, d) for p, d in trocas if no_dia[(p.data, p.mandante)] > 1 or no_dia[(p.data, p.visitante)] > 1]
+        ruins = [x for x in trocas if no_dia[(x[0].data, x[0].mandante)] > 1 or no_dia[(x[0].data, x[0].visitante)] > 1]
         if not ruins:
             break
-        for p, d in ruins:
+        fracas = [x for x in ruins if not x[2]]
+        revisados = {id(x[0]) for x in trocas} | firmes
+        velhos = {id(q): q for x in ruins if x[2] for q in partidas if q.data == x[0].data and id(q) not in revisados
+                  and {q.mandante, q.visitante} & {x[0].mandante, x[0].visitante}}
+        if fracas:   # só a Bola na Área: cede
+            desfazer = fracas
+        elif velhos:
+            for q in velhos.values():
+                log.append(f"{ano}: data antiga apagada, {q.mandante} x {q.visitante} em {q.data} (outro jogo do clube tem esta data por duas fontes)")
+                q.data = None
+            continue
+        else:   # duas datas de duas fontes (ou uma confirmada) no mesmo dia: desfaz
+            desfazer = ruins
+        for x in desfazer:
+            p, d = x[0], x[1]
             log.append(f"{ano}: data revisada desfeita, {p.mandante} x {p.visitante} fica em {d} (em {p.data} um dos dois já joga)")
             p.data = d
-            trocas.remove((p, d))
+            trocas.remove(x)
     log.append(f"{ano}: {len(trocas)} datas revisadas aplicadas ({len(linhas)} na lista)")
 
 

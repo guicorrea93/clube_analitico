@@ -691,3 +691,18 @@ painel com 109 competições. Escudos pelo ogol (`baixar_escudos.py --ogol`): 10
 hun-1, civ-1, nzl-copa); Libertas Viena deu 404; nenhum do lby-1 (o cache `data/cache/ogol-lby-1` não casou com os
 nomes; a ver). Sem bandeira no acervo: República Dominicana e Líbia. `testar_telas` 264 telas, 0 com erro; varreduras
 iguais às da recarga da manhã.
+
+## Agente 1 (16/12/2026): parecer de 11/12, bloco "DEPOIS", datas da Série B
+
+- **SB-017, RC-001, RV-003 (1991), RC-001 (1998), TL-003 e QA-012 (1989):** `serie_b/importar.py` (`datas_revisadas`)
+  com três forças de data: a só da Bola na Área cede no conflito; a de duas fontes apaga a data antiga (ogol ou RSSSF)
+  do outro jogo do clube no mesmo dia; a confirmada por duas fontes não sai (linhas "(confirma)" em
+  `data/serie_b/datas_revisadas.csv`, agora 4.312 linhas). Antes a revisada era desfeita e a troca descia em cascata
+  (1991: 42 desfeitas). 1991 libera a "só BNA" (o SB-017 só a proíbe em 1988, 1989, 1992, 1994 e 1995). Dois jogos à mão:
+  1989 São José-SP 0x1 Bragantino em 30/09 (Bola na Área e ogol) e 1998 Volta Redonda 0x2 Santa Cruz em 02/08 (ogol; é o
+  dia da rodada 1 na Bola na Área).
+- Resultado: nenhum clube com 2 jogos no mesmo dia em nenhum ano da Série B (1989, 1991 e 1998 zeram); 1991 com 35 jogos
+  sem data (eram 55): 16 sem fonte nova, 9 com a BNA e a pt divergindo, o resto só da BNA em conflito; 1982 Sampaio
+  Corrêa 2x2 Tiradentes-CE e Fast-AM 2x0 Tiradentes-CE ficam sem data (a data antiga caía no dia de outro jogo do clube
+  confirmado por duas fontes). Número de jogos de cada ano igual.
+- Banco refeito inteiro (HEAD 1cc43352) em 2 min 45 s com o carregador novo; `testar_telas` 289 telas, 0 com erro.
