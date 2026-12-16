@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 2485 (2483 com placar); **gols:** 8585; **gols com autor:** 957 (11%); **cartões:** 0.
 - **Clubes:** 220; **artilheiros:** 3 edições com artilheiro (4 linhas, com empates).
 - **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 800 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** f6d78125.
 - **Observação da competição:** 2ª divisão boliviana de 1989 a 2026: a Copa Simón Bolívar como torneio de acesso (1989-2010 e de 2016/17 em diante; o campeão sobe à 1ª divisão) e a Nacional B (2011/12 a 2015/16). Antes de 1989 não houve 2º nível nacional. Uma edição por título da lista da RSSSF (2026 pela Wikipédia em espanhol). Jogos da etapa nacional de 1998 em diante (em parte dos anos só as fases finais); 1989-1997 só com o campeão e o vice. As ligas departamentais (Primera A) e a Copa Bolivia ficam de fora.
 
 ## 2. Edições, fontes e regras

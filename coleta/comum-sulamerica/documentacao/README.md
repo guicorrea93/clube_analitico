@@ -20,10 +20,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | sim | ae42712e | 0 | [uru-2](uru-2.md) |
 | Segunda Divisão Equatoriana | 76 (1967 Costa–2026) | 44 | 5403 | 0 | 0 | 88 | 14 / 14 | sim | 8c2778dd | 2 | [ecu-2](ecu-2.md) |
 | Segunda Divisão Paraguaia | 108 (1910–2026) | 79 | 4879 | 1530 | 0 | 78 | 9 / 15 | sim | 558f0bc7 | 3 | [par-2](par-2.md) |
-| Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4259 | 2670 | 0 | 147 | 16 / 9 | sim | 1cc43352 | 0 | [ven-2](ven-2.md) |
+| Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4259 | 2670 | 0 | 147 | 16 / 9 | sim | 1cc43352 | 24 | [ven-2](ven-2.md) |
 | Segunda Divisão Chilena | 89 (1935–2026) | 19 | 14187 | 6407 | 0 | 80 | 37 / 30 | não | 7b851971 | 0 | [chi-2](chi-2.md) |
 | Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4525 | 2484 | 0 | 148 | 17 / 12 | sim | 48e96788 | 0 | [per-2](per-2.md) |
-| Segunda Divisão Boliviana | 38 (1989–2026) | 9 | 2485 | 957 | 0 | 220 | 17 / 7 | não | — | 0 | [bol-2](bol-2.md) |
+| Segunda Divisão Boliviana | 38 (1989–2026) | 9 | 2485 | 957 | 0 | 220 | 17 / 7 | sim | f6d78125 | 0 | [bol-2](bol-2.md) |
+| Terceira Divisão Argentina | 139 (1900–2026) | 97 | 14339 | 167 | 0 | 107 | 19 / 21 | não | — | 0 | [arg-3](arg-3.md) |
 
 ## Pendências de todas as competições
 
@@ -107,6 +108,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **bol-2:** Na bol-1, três dados que a bol-2 contradiz: Atlético Pompeya é de Trinidad (Beni) na RSSSF de 1998-1999 (a bol-1 põe Santa Cruz); ABB é de La Paz (a bol-1 põe Sucre); Gualberto Villarroel é de Oruro (a bol-1 põe San José de Chiquitos). E o "Francesa" da bol-1 pode ser a Fancesa.
 - **bol-2:** Artilheiros só onde a ficha da Wikipédia traz (3 edições); autores dos gols da RSSSF de 1998 a 2010.
 - **bol-2:** Fora do escopo: a Copa Bolivia de 2012-2016 (o 3º nível) e as ligas departamentais (Primera A).
+- **arg-3:** Coletada em 16/12/2026 (fase 4 do plano único, letra a: 3ª divisão da Argentina; escopo A: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA). Ainda não está no banco.
+- **arg-3:** Sem jogos de 1900 a 1985 (só o campeão da lista da RSSSF). A RSSSF tem as tabelas de 1937-1969 (arg3hist.html, só pontos), ainda não lidas; a Wikipédia em espanhol pode ter as da Primera C de 1970-1985. Gols com autor só onde a página traz (167).
+- **arg-3:** Fora do escopo, a ver depois: o 3º nível do interior (Torneo del Interior, Argentino A, Federal A) como competição paralela; os Torneos Zonales de 1986/87-1992/93; o Torneo Apertura de 1986 da Primera C.
+- **arg-3:** 2026: falta a volta da final do reducido (até 19/12/2026). 2014 Grupo B: a classificação traz os clubes do Grupo A que jogaram o reducido do ano (que vai nessa edição).
+- **arg-3:** Segunda fonte do campeão só em 2012/13 e 2026 (ficha da Wikipédia); nos outros anos, só a lista da RSSSF.
 
 ## Próximas competições
 

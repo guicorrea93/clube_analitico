@@ -163,7 +163,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **16/12: `ven-2` coletada (escopo A, ok do Guilherme em 16/12).** No GitHub (1cc43352). Recado no fim de `pedidos-sulamerica.md`. Mexeu também na `ven-copa` (só `clubes_copa.py` e o pacote: cidades de 23 clubes; Academia Rey = Barquisimeto SC; TFC Maracaibo = Titanes FC). Próxima: `chi-2` (escopo antes).
 - **16/12: `chi-2` coletada (escopo A, ok do Guilherme em 16/12).** No GitHub (7b851971). Recado no fim de `pedidos-sulamerica.md`. Próxima: `per-2` (escopo antes).
 - **16/12: `per-2` coletada (escopo A, ok do Guilherme em 16/12; anos com dois campeões em duas edições).** No GitHub (48e96788). Recado no fim de `pedidos-sulamerica.md`. Próxima: `bol-2` (escopo antes).
-- **16/12: `bol-2` coletada (escopo A, ok do Guilherme em 16/12; todas as fases da Copa Simón Bolívar, opção 1 do 16/12).** Recado no fim de `pedidos-sulamerica.md`. Com ela a fase 3 (2ªs divisões) fica completa na região. Próxima: fase 4, pela Argentina (escopo com o Guilherme antes).
+- **16/12: `bol-2` coletada (escopo A, ok do Guilherme em 16/12; todas as fases da Copa Simón Bolívar, opção 1 do 16/12).** No GitHub (f6d78125). Recado no fim de `pedidos-sulamerica.md`. Com ela a fase 3 (2ªs divisões) fica completa na região. Próxima: fase 4, pela Argentina (escopo com o Guilherme antes).
+- **16/12: `arg-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA; a letra a da fase 4 vai na região inteira antes das letras b e c).** Recado no fim de `pedidos-sulamerica.md`. Próxima: perguntar ao Guilherme se a Argentina segue com a 4ª divisão (Primera C) ou se passa ao 3º nível do Uruguai.
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -187,6 +188,10 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 8 | Chile (51º) | pronta `chi-1` | pronta `chi-copa` | pronta `chi-2` (16/12) |
 | 9 | Peru (52º) | pronta `per-1` | sem copa (decisão de 24/11) | pronta `per-2` (16/12) |
 | 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | pronta `bol-2` (16/12) |
+
+**Fase 4 (decisão de 16/12):** a letra a (3ª divisão e abaixo) na região inteira, pelo ranking, antes das letras b
+(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). A Copa de la Liga Profesional (2020-2024) e
+a Supercopa Argentina ficam para a letra b.
 
 Fases 1 e 2 terminadas na região. Antes da fase 3: fechar a D5b (abaixo) no que tiver fonte acessível; o que depender de
 jornal ou arquivo fica anotado como limite de fonte.
@@ -446,6 +451,18 @@ abaixo são o histórico; o que está em aberto é esta lista.
       casa antes, e `clubes_bol2.CONTEXTO` põe o departamento pelo grupo ou pela fase; a nota da tabela ("[Tarija]")
       também; as regras da bol-1 casam por prefixo e não valem para esses nomes. Pendências na ficha
       (`documentacao/bol-2.md`).
+    - **`arg-3` PRONTA (16/12/2026; fase 4 letra a; escopo A, ok do Guilherme em 16/12).** O 3º nível de cada época,
+      1900-2026, uma edição por título de `arg3champ.html` (baixado em `data/coleta/arg-3/rsssf/`): Tercera División,
+      Segunda División, Intermedia, Primera Amateur, Primera C e Primera B Metropolitana (1986/87 em diante); ligas rivais
+      em 1912-1914 e 1919-1926; 2014 em dois grupos. Fora: o 3º nível do interior (Torneo del Interior, Argentino A,
+      Federal A), os Torneos Zonales, os playoffs contra a 4ª divisão e o Torneo Complemento de 2021. Código em
+      `coleta/arg-3/`: copiado da arg-2 (mesmo leitor das páginas anuais), com o leitor da Wikipédia da bol-2 para 2012/13
+      e 2026. Números: 139 edições (97 sem jogos, 1900-1985), 14.339 jogos (1986/87-2026), 26 clubes novos. Mecanismos:
+      `Edicao.zonas` para o reducido e a promoção contra a 2ª divisão onde o título não basta; `TABELAS_FORA`; clubes pelo
+      `clubes_arg3.py`, que encadeia o da arg-2 (carregado pelo caminho do arquivo; `CLUBES` é um ChainMap) e corrige os
+      homônimos que as regras de cima mandam para o clube errado (Talleres = Remedios de Escalada; Brown = Adrogué;
+      Estudiantes = Buenos Aires; Central Córdoba = Rosario; "A. de Quilmes" = Argentino de Quilmes); "III" vira
+      "(terceiro time)". Pendências na ficha (`documentacao/arg-3.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

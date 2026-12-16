@@ -2278,3 +2278,35 @@ ven-1.
    Villarroel de Oruro) e o "Francesa" da bol-1, que pode ser a Fancesa; o chaveamento de 2026.
 8. **Próxima competição:** com a `bol-2`, a fase 3 (2ªs divisões) fica completa na região (o Brasil é do agente 2). A
    fase 4 (3ª divisão e abaixo, supercopas e copas da liga, regionais) começa pela Argentina; escopo com o Guilherme antes.
+
+## Recado de fim de coleta — arg-3 — 16/12/2026
+
+1. **O que foi feito:** 3º nível argentino (`arg-3`), fase 4 do plano, letra a (escopo A, ok do Guilherme em 16/12): o 3º
+   nível de cada época, de 1900 a 2026, na linha metropolitana da AFA: Tercera División (1900-1910), Segunda División
+   (1911-1926), División Intermedia (1927-1932), Tercera División (1933-1949), Primera División Amateur (1950-1961), Segunda
+   División (1962-1973), Primera C (1974-1985) e Primera B Metropolitana (1986/87 em diante). 139 edições, uma por título da
+   lista da RSSSF (`arg3champ.html`): ligas rivais em 1912-1914 e 1919-1926; 2014 em dois grupos. 14.339 jogos
+   (1986/87-2026), 26 clubes novos. Fontes: RSSSF (páginas `arg3-*` de 1986/87 a 2009/10, baixadas agora; a seção da
+   Primera B nas páginas anuais da arg-1 de 2010/11 em diante) e Wikipédia em espanhol (2012/13, que a RSSSF não traz, e
+   2026).
+2. **Commit:** o deste recado (`Coleta 3º nível argentino (arg-3): 139 edições, 14.339 jogos`).
+3. **Teste de carga:** OK nos dois testes (26 clubes novos: os que só jogaram o 3º nível, como Fénix, Atlético Campana,
+   Tigre Juniors, e os reservas e terceiros times campeões). 8 clubes sem cidade (campeões antigos sem fonte).
+4. **Pedidos ao banco/painel (agente 1):** carregar `arg-3` (`tipo` liga, `nivel` 3). Nenhum outro pacote mudou. 97
+   edições sem jogos (1900-1985, só o campeão).
+5. **Decisões:** escopo A; a letra a da fase 4 vai na região inteira antes das letras b e c. Fora: o 3º nível do interior
+   (Argentino A, Federal A: competição paralela), os Torneos Zonales de 1986/87-1992/93, os playoffs contra a 4ª divisão (vão
+   com a 4ª), o Torneo Apertura de 1986 da Primera C e o Torneo Complemento de 2021. A promoção contra a 2ª divisão entra
+   ("Desempate da promoção (contra a 2ª divisão)"), como a da arg-2 contra a 1ª. Identidade: as regras da arg-1/arg-2
+   mandavam homônimos para o clube errado no 3º nível: Talleres = Talleres de Remedios de Escalada; Brown e "Brown (A)" =
+   Brown de Adrogué; Estudiantes = Estudiantes de Buenos Aires; Central Córdoba = o de Rosario; "A. de Quilmes" = Argentino
+   de Quilmes. Sportivo Italiano = Deportivo Italiano e Social Español = Deportivo Español (mesmo clube, outro nome).
+6. **O que não deu (limite de fonte):** sem jogos de 1900 a 1985; as tabelas de 1937-1969 (`arg3hist.html`, só pontos)
+   ainda não foram lidas; gols com autor só 167 (a página quase não traz); sem ESPN. 2026: falta a volta da final do
+   reducido (até 19/12). Conferência: 19 edições fecham, 21 com divergência de 1 gol ou 1 jogo (W.O. e jogos abandonados
+   contados de outro jeito; em 2005/06 a tabela da zona B conta os jogos interzonais), 99 sem tabela.
+7. **Onde a revisão deve olhar primeiro:** os homônimos acima; o reducido e a promoção por faixa de linhas
+   (`Edicao.zonas`); 2019/20 (Apertura e Clausura interrompidos e o Transición de 2020-21); 2014 Grupo B (traz o reducido,
+   com clubes do Grupo A); os campeões antigos com "II", "III" e "A"/"B"/"C" (times reservas e terceiros times).
+8. **Próxima competição:** pergunta ao Guilherme: a Argentina segue com a 4ª divisão (Primera C) antes, ou a letra a passa
+   ao 3º nível do próximo país (Uruguai)?
