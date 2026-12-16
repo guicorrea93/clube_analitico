@@ -1,0 +1,62 @@
+{'sw': 1677, 'casados': 1677, 'placar_igual': 1669, 'data_igual': 1654, 'data_dif': 23, 'mando_inv': 2, 'placar_dif': 8}
+   2010/11 {'sw': 106, 'casados': 106, 'placar_igual': 106, 'data_igual': 105}
+   2011/12 {'sw': 108, 'casados': 108, 'placar_igual': 108, 'data_igual': 108}
+   2013 {'sw': 104, 'casados': 104, 'placar_igual': 104, 'data_igual': 104}
+   2013/14 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 104}
+   2014/15 {'sw': 107, 'casados': 107, 'placar_igual': 106, 'data_igual': 99}
+   2015/16 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 105}
+   2016/17 {'sw': 108, 'casados': 108, 'placar_igual': 108, 'data_igual': 101}
+   2017/18 {'sw': 108, 'casados': 108, 'placar_igual': 104, 'data_igual': 106}
+   2018/19 {'sw': 103, 'casados': 103, 'placar_igual': 103, 'data_igual': 103}
+   2019/20 {'sw': 91, 'casados': 91, 'placar_igual': 91, 'data_igual': 87}
+   2021 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 105}
+   2021/22 {'sw': 110, 'casados': 110, 'placar_igual': 110, 'data_igual': 110}
+   2022/23 {'sw': 105, 'casados': 105, 'placar_igual': 104, 'data_igual': 105}
+   2023/24 {'sw': 104, 'casados': 104, 'placar_igual': 102, 'data_igual': 104}
+   2024/25 {'sw': 104, 'casados': 104, 'placar_igual': 104, 'data_igual': 104}
+   2025/26 {'sw': 104, 'casados': 104, 'placar_igual': 104, 'data_igual': 104}
+('2010/11', 'DATA') 1
+('2013', 'MANDO INVERTIDO') 1
+('2013/14', 'DATA') 1
+('2013/14', 'MANDO INVERTIDO') 1
+('2014/15', 'DATA') 8
+('2014/15', 'PLACAR') 1
+('2016/17', 'DATA') 7
+('2017/18', 'DATA') 2
+('2017/18', 'PLACAR') 4
+('2019/20', 'DATA') 4
+('2022/23', 'PLACAR') 1
+('2023/24', 'PLACAR') 2
+2010/11 | DATA | 2011-05-30 | ASC Niary Tally | ASC HLM | (0, 0) | Round 17 | pacote 2011-05-29 (ogol)
+2013 | MANDO INVERTIDO | 2013-07-10 | ASC Jaraaf | ASC Niary Tally | (1, 2) | Round 24 | pacote 2013-07-10 ASC Niary Tally 2-1 ASC Jaraaf  RSSSF
+2013/14 | DATA | 2014-06-22 | Touré Kunda | Diambars | (0, 0) | Round 26 | pacote 2014-06-21 (RSSSF)
+2013/14 | MANDO INVERTIDO | 2014-03-15 | AS Pikine | Sonacos | (0, 1) | Round 13 | pacote 2014-03-15 Sonacos 1-0 AS Pikine  RSSSF
+2014/15 | PLACAR | 2015-07-26 | Stade de Mbour | US Ouakam | (2, 0) | Round 26 | pacote 2015-07-26 Stade de Mbour 2-1 US Ouakam  RSSSF 
+2014/15 | DATA | 2015-07-25 | Guédiawaye FC | Casa Sports | (1, 1) | Round 26 | pacote 2015-07-26 (RSSSF)
+2014/15 | DATA | 2015-07-25 | ASC Jaraaf | Mbour Petite Côte | (1, 2) | Round 26 | pacote 2015-07-26 (RSSSF)
+2014/15 | DATA | 2015-05-16 | Sonacos | ASC Niary Tally | (0, 0) | Round 20 | pacote 2015-05-17 (RSSSF)
+2014/15 | DATA | 2015-03-21 | Guédiawaye FC | Olympique de Ngor | (3, 0) | Round 12 | pacote 2015-03-24 (RSSSF)
+2014/15 | DATA | 2015-03-02 | AS Douanes de Dakar | Casa Sports | (0, 2) | Round 12 | pacote 2015-03-01 (RSSSF)
+2014/15 | DATA | 2015-03-02 | ASC Jaraaf | ASC La Linguère | (3, 1) | Round 12 | pacote 2015-03-01 (RSSSF)
+2014/15 | DATA | 2015-03-02 | Mbour Petite Côte | ASC Niary Tally | (0, 1) | Round 12 | pacote 2015-03-01 (RSSSF)
+2014/15 | DATA | 2015-03-02 | Sonacos | Diambars | (1, 1) | Round 12 | pacote 2015-03-01 (RSSSF)
+2016/17 | DATA | 2017-06-25 | ASC Niary Tally | Stade de Mbour | (2, 1) | Round 26 | pacote 2017-06-24 (RSSSF)
+2016/17 | DATA | 2017-05-20 | Mbour Petite Côte | Guédiawaye FC | (1, 1) | Round 22 | pacote 2017-05-21 (RSSSF)
+2016/17 | DATA | 2017-05-20 | Diambars | Stade de Mbour | (2, 1) | Round 22 | pacote 2017-05-21 (RSSSF)
+2016/17 | DATA | 2017-05-20 | Teungueth FC | ASC Niary Tally | (0, 0) | Round 22 | pacote 2017-05-21 (RSSSF)
+2016/17 | DATA | 2017-05-20 | Génération Foot | ASEC Ndiambour | (5, 0) | Round 22 | pacote 2017-05-21 (RSSSF)
+2016/17 | DATA | 2017-03-20 | US Gorée | Stade de Mbour | (0, 0) | Round 14 | pacote 2017-03-19 (RSSSF)
+2016/17 | DATA | 2017-03-05 | ASC La Linguère | Diambars | (0, 0) | Round 13 | pacote 2017-03-04 (RSSSF)
+2017/18 | PLACAR | 2018-06-10 | Stade de Mbour | US Ouakam | (0, 2) | Round 23 | pacote 2018-06-10 Stade de Mbour 0-3 US Ouakam awd RSSSF decidido fora de campo; awarded 0-3, Stade Mbour forfeited
+2017/18 | DATA | 2018-05-30 | Génération Foot | ASEC Ndiambour | (2, 1) | Round 21 | pacote 2018-05-31 (RSSSF)
+2017/18 | PLACAR | 2018-05-24 | US Ouakam | Mbour Petite Côte | (1, 4) | Round 14 | pacote 2018-05-24 US Ouakam 1-2 Mbour Petite Côte  RSSSF 
+2017/18 | PLACAR | 2018-05-19 | Stade de Mbour | Guédiawaye FC | (2, 0) | Round 27 | pacote 2018-05-19 Stade de Mbour 3-1 Guédiawaye FC  RSSSF 
+2017/18 | PLACAR | 2018-05-10 | Diambars | US Ouakam | (5, 0) | Round 11 | pacote 2018-05-10 Diambars 5-2 US Ouakam  RSSSF 
+2017/18 | DATA | 2018-03-22 | Génération Foot | AS Douanes de Dakar | (0, 2) | Round 13 | pacote 2018-03-21 (RSSSF)
+2019/20 | DATA | 2020-03-08 | ASEC Ndiambour | Génération Foot | (0, 0) | Round 13 | pacote 2020-03-07 (RSSSF)
+2019/20 | DATA | 2020-03-08 | Diambars | AS Pikine | (1, 1) | Round 13 | pacote 2020-03-07 (RSSSF)
+2019/20 | DATA | 2020-03-08 | ASC Jaraaf | ASC Niary Tally | (2, 0) | Round 13 | pacote 2020-03-07 (RSSSF)
+2019/20 | DATA | 2020-03-08 | Stade de Mbour | US Gorée | (2, 1) | Round 13 | pacote 2020-03-07 (RSSSF)
+2022/23 | PLACAR | 2023-05-14 | Guédiawaye FC | Casa Sports | (0, 1) | Round 21 | pacote 2023-05-14 Guédiawaye FC 0-3 Casa Sports awd RSSSF decidido fora de campo; awarded 0-3, abandoned at 0-1 in 89'
+2023/24 | PLACAR | 2024-05-19 | ASC Jaraaf | Jamono Fatick | (0, 0) | Round 24 | pacote 2024-05-19 ASC Jaraaf 0-3 Jamono Fatick awd RSSSF decidido fora de campo; awarded 0-3; originally 0-0
+2023/24 | PLACAR | 2024-05-13 | Stade de Mbour | ASC Jaraaf | (0, 2) | Round 23 | pacote 2024-05-13 Stade de Mbour 3-0 ASC Jaraaf awd RSSSF decidido fora de campo; awarded 3-0; originally 0-2

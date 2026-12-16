@@ -167,6 +167,7 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
   D-105 escopo confirmado e aviso em 2025; D-106 A nas 8 partes; D-107 City of Lusaka; D-108 listas da RSSSF com nota.
 - **D-109 a D-142 (dez ligas da tarde):** recomendação em todas (ver a tabela da seção "Decisões novas (16/12/2026, dez
   ligas da tarde)"; D-125 é B: Brisbane Lions e Brisbane Roar separados).
+- **D-143 a D-157 (seis ligas da noite):** recomendação em todas (D-150 é C; D-153 é B).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -2078,6 +2079,310 @@ sem prova, clubes separados.
   - "obviously there must be a mistake in either Comets' or TAFIC's record".
 - **Recomendação:** A. É o único jeito de não mostrar uma ordem que a fonte não tem.
 - **Ids:** BOT1-003.
+
+## Decisões novas (16/12/2026, seis ligas da noite)
+
+1ªs revisões de São Vicente (`vin-1`), 3º uruguaio (`uru-3`), Mauritânia (`mtn-1`), Senegal (`sen-1`), 3º argentino
+(`arg-3`) e China, parte 1 (`chn-1`). **Todas respondidas em 16/12: recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-143 | São Vicente | Os campeonatos de 2003/04, 2004/05 e 2005/06 | A: 2003/04 Samba, 2004/05 Hope, 2005/06 sai (**respondida 16/12: recomendação**) |
+| D-144 | São Vicente | Importar a 2014/15 do ogol? | A: importar (**respondida 16/12: recomendação**) |
+| D-145 | 3º uruguaio | 1932-1935: o 3º nível é a División Extra da AUF ou a Intermedia da Liga Amateur? | A: Intermedia da Liga Amateur (**respondida 16/12: recomendação**) |
+| D-146 | 3º uruguaio | Campeão da Extra de 1913: Independencia ou Defensor? | A: Defensor, com nota (**respondida 16/12: recomendação**) |
+| D-147 | Mauritânia | 2024/25: os convidados do Sudão (Al-Hilal de Omdurman e Al-Merreikh), como mostrar? | A: como está (tabela da RSSSF) (**respondida 16/12: recomendação**) |
+| D-148 | Mauritânia | Clubes de Rosso, Kaédi e Nouakchott com nomes parecidos: juntar? | A: separados nas quatro (**respondida 16/12: recomendação**) |
+| D-149 | Senegal | Confirmar o escopo: antes da independência fora, 1962, 1965 e 2019/20 | A: confirmar, com nota de 1962 (**respondida 16/12: recomendação**) |
+| D-150 | Senegal | SEIB Diourbel = Sonacos? | C: Sonacos continua o SEIB; o de 1988/89 à parte (**respondida 16/12: recomendação**) |
+| D-151 | Senegal | ASC Niayes (Pikine) = AS Pikine? | A: juntar (**respondida 16/12: recomendação**) |
+| D-152 | Senegal | Touré Kunda = Mbour Petite Côte? | A: juntar (**respondida 16/12: recomendação**) |
+| D-153 | 3º argentino | Primera B 2014 (transição em dois grupos): Chacarita e Los Andes campeões? | B: sem campeão (**respondida 16/12: recomendação**) |
+| D-154 | 3º argentino | 2019/20 e o Transición 2020: uma edição ou duas? | A: separar (**respondida 16/12: recomendação**) |
+| D-155 | 3º argentino | 1920 (Asociación Argentina): Sportivo Avellaneda (reservas) ou Dock Sud? | A: Dock Sud (**respondida 16/12: recomendação**) |
+| D-156 | China | O Guangzhou City (Guangzhou R&F, 2011-2022) é o mesmo clube do Shenyang / Changsha Ginde (1986-2010)? | A: um clube só (**respondida 16/12: recomendação**) |
+| D-157 | China | Clubes com os resultados da temporada cassados em 2013 (1999 e 2003): como mostrar? | A: manter posições, com nota (**respondida 16/12: recomendação**) |
+
+Pacote do commit b4f244c8 (coleta CONCACAF). A vin-1 está no banco local (igual ao pacote) e não está no site.
+
+#### D-143 (VIN1-D1) Os campeonatos de 2003/04, 2004/05 e 2005/06
+- **Hoje:** três edições, pela lista de campeões da RSSSF:
+  - 2003/04: campeão Hope International. Tem 16 jogos do System 3 da "System 3 National League", com datas de nov/2003 a fev/2004 e o System 3 sempre em casa;
+  - 2004/05: campeão Samba, com 1 jogo (Samba 1-0 Buccament, 06/11/2004);
+  - 2005/06: campeão Hope. Tem os 36 jogos da grade do 1º turno e a tabela final (Hope 40, System 3 32).
+- **O que a prova mostra:** as três edições são um campeonato só, a 1ª National League (de nov/2004 a 2005), ganha pelo Hope. O título de 2004 é de outro torneio, a "Guinness National Club Championship" (de fev. a abr. de 2004), ganha pelo Samba.
+  - O jogo da "2004/05" é a abertura da National League.
+  - Os 9 clubes da grade da "2005/06" são os 9 que o Searchlight anuncia para essa liga.
+  - O Hope tinha 34 pontos em 14 jogos (31-7) em 25/02/2005. A tabela da stvin06 dá 40 pontos em 16 jogos (36-7).
+  - A linha do System 3 na stvin03 (16 10 2 4 27-17 32) é igual à da stvin06, e 7 dos 8 primeiros jogos dele estão também na grade.
+  - Hoje há 8 jogos repetidos entre as edições, e as datas da stvin03 estão um ano antes.
+- **Opções:**
+  - A) Seguir a imprensa:
+    - 2003/04 = a 2004 Guinness National Club Championship: campeão Samba, vice Hope International, com a final de 30/04/2004 (Samba 1-0 Hope, Victoria Park);
+    - 2004/05 = a 1ª National League: campeão Hope, vice System 3, com a tabela final da stvin06, a grade do 1º turno e os 8 jogos do 2º turno do System 3, com o ano de 2005 e sem mando;
+    - 2005/06 sai. A nota de cada edição explica a diferença com a lista da RSSSF.
+    - Os títulos ficam assim: Hope 3 (2004/05, 2014/15 e 2019/20; hoje são 4), Samba 1 (2003/04, que hoje é 2004/05). São 16 títulos, como a contagem de 3 do Hope na Wikipédia en.
+  - B) Manter a lista da RSSSF (Hope em 2003/04, Samba em 2004/05, Hope em 2005/06), tirando só os jogos repetidos e as datas erradas, com a divergência na observação.
+- **Prova:**
+  - https://www.searchlight.vc/sports/2004/04/30/football-finals-tonight
+  - https://www.searchlight.vc/sports/2004/05/07/samba-snuffs-out-nemwil-hope/ ("Universal Mufflers Frenches/Samba FC is the 2004 Guinness National Football Club champions")
+  - https://www.searchlight.vc/sports/2004/10/08/national-football-league-reopens
+  - https://searchlight.vc/searchlight/sports/2004/11/05/national-league-swings-into-action
+  - https://www.searchlight.vc/sports/2005/02/25/nemwil-hope-back ("won the Premiership of the inaugural National Football League"; "2004 National Club champions, Universal Mufflers Samba")
+  - https://www.rsssf.org/tabless/stvin03.html, stvin04.html e stvin06.html
+  - https://en.wikipedia.org/wiki/SVGFF_Premier_Division (dá Samba em 2003-04)
+- **Recomendação:** A. Cinco matérias do Searchlight da época e a Wikipédia en concordam. A própria RSSSF diz que a liga do System 3 "is apparently not clearly related" ao campeonato de 2004, e chama o campeonato de 2004/05 de "reported as 'first ever'".
+  - Fica uma dúvida em 2005/06: nenhuma fonte prova outro campeonato nacional nessa temporada. A lista da RSSSF e a Wikipédia (que copia a RSSSF) dão o Hope, mas a única tabela é a de 2004/05.
+  - Se o Guilherme preferir não apagar a edição, uma alternativa é deixar 2005/06 só com o campeão Hope e um aviso.
+- **Ids:** VIN1-001.
+
+#### D-144 (VIN1-D2) Importar a 2014/15 do ogol?
+- **Hoje:** a 2014/15 tem só o campeão, Hope International (lista da RSSSF, que não tem página da temporada).
+- **O ogol:** o cache da coleta (data/cache/ogol-vin-1/78880.json) tem 77 jogos de 13/09 a 05/12/2014:
+  - as zonas: 49 de 56 jogos. Faltam os 7 do K&R Strikers, que o Searchlight põe no grupo A;
+  - o Super 8 completo, com 28 jogos. A soma dá Hope 21 pontos (campeão, como a lista), Camdonia Chelsea 18 e System 3 15.
+  - Os 270 placares que o ogol tem de 2017, 2019/20 e 2022/23 batem com a RSSSF. As datas do ogol são as da rodada, e não as do jogo.
+- **Opções:**
+  - A) Importar os 77 jogos, como na D-139 (atg-1 2011/12):
+    - fases Primeira fase (Grupos A e B) e Fase final (Super 8);
+    - classificação pela D-02, com vice Camdonia Chelsea;
+    - placar e rodada do ogol, e a data só com aviso (ou sem data);
+    - nota: faltam os jogos do K&R Strikers.
+  - B) Manter só o campeão.
+- **Prova:**
+  - https://www.ogol.com.br/jogo/2014-09-13-prospect-united-fc-richmond-hill-fc/4322183 (e os outros jogos do 78880.json)
+  - https://www.searchlight.vc/sports/2014/09/12/national-football-club-championships-kick-off-this-weekend/ (16 clubes, 2 grupos de 8, Super 8, 4 rebaixados)
+  - https://www.searchlight.vc/sports/2014/09/23/besco-pastures-redeemed-in-national-football-competition (Camdonia 5-0 Pastures e Prospect 1-0 Pastures, como no ogol)
+- **Recomendação:** A. O campeão do ogol é o da lista, os placares do ogol batem nas outras edições, e é a mesma regra da D-139.
+- **Ids:** VIN1-005.
+
+#### D-145 (URU3-D1) 1932-1935: o 3º nível é a División Extra da AUF ou a Intermedia da Liga Amateur?
+- **Hoje:** a uru-3 usa a División Extra da AUF em 1932-1935 (Última Hora, La Luz, Artigas, Bolton Wanderers). A uru-2 do
+  banco já usa a Primera División da Liga Uruguaya de Football Amateur (LUFA) como 2º nível em 1932-1934 ("o 2º nível de
+  fato"), e não tem 1935.
+- **Opções:**
+  - A) 1932-1935 pela Divisional Intermedia da Liga Amateur (Wilson 1932, Montevideo Olimpia 1933, Maroñas 1934, Miramar
+    1935), e a Extra desses anos fica fora (4º nível de fato);
+  - B) manter a Extra da AUF (lista da RSSSF, que chama essa Intermedia de "2nd level").
+- **Prova:** https://es.wikipedia.org/wiki/Tercera_categor%C3%ADa_de_f%C3%BAtbol_en_Uruguay#T%C3%ADtulos_por_a%C3%B1o ("Divisional
+  Intermedia (Liga Amateur) — Segunda categoría de la estructura amateur": 1932-1935) ;
+  https://www.rsssf.org/tablesu/uru3champ.html ; https://www.rsssf.org/tablesu/uruexchamp.html ; a uru-2 no banco
+  (edições "1932/1933/1934 Liga Amateur").
+- **Recomendação:** A. Com a LUFA Primera como 2º nível (decisão já no banco), a Intermedia da LUFA é o 3º; hoje os 4
+  títulos dela não estão em nenhuma das duas competições.
+- **Ids:** URU3-021.
+
+#### D-146 (URU3-D2) Campeão da Extra de 1913: Independencia ou Defensor?
+- **Hoje:** Independencia (RSSSF). O mesmo Independencia é o campeão da Segunda (uru-2) de 1913 e sobe à 1ª em 1914: seria
+  campeão de dois níveis no mesmo ano.
+- **Opções:** A) Defensor, com a nota "a RSSSF dá Independencia"; B) manter Independencia, com a nota "a Wikipédia es dá
+  Defensor"; C) 1913 sem campeão até uma 3ª fonte.
+- **Prova:** https://www.rsssf.org/tablesu/uruexchamp.html (1913 Independencia) ;
+  https://es.wikipedia.org/wiki/Tercera_categor%C3%ADa_de_f%C3%BAtbol_en_Uruguay#T%C3%ADtulos_por_a%C3%B1o (1913 Defensor, "Primera
+  edición de la Tercera Extra", citando elarea, 2022) ; uru-2 do banco, 1913 (Independencia campeão da Segunda).
+- **Recomendação:** A. O Independencia já tem o título da 2ª em 1913; a fonte da es é fraca (blog), por isso a nota.
+- **Ids:** URU3-020.
+
+#### D-147 (MTN1-D1) 2024/25: os convidados do Sudão (Al-Hilal de Omdurman e Al-Merreikh), como mostrar?
+- **Hoje:** o pacote diz "decisão do Guilherme, 16/12, opção A" (`FORA_DO_TITULO` em `coleta/mtn-1/importar.py`), mas
+  não há registro em `docs/revisao/decisoes-guilherme.md` nem em `docs/coleta/pedidos-africa.md`. Os 240 jogos entram
+  (os dos convidados também). A tabela é a da página: Al-Hilal 1º (67 pts, sem situação, "champion d'honneur"), FC
+  Nouadhibou 2º e campeão, Chemal FC 3º e vice, Al-Merreikh 6º. Os dois clubes são os da `sdn-1` e passam a ter a
+  `mtn-1` nas competições deles.
+- **Opção A:** confirmar como está. O painel precisa usar o campeão da edição e não o 1º da tabela (Resumo, Pódio,
+  avisos).
+- **Opção B:** os jogos entram, mas os dois convidados saem da tabela e vão para a lista de baixo (D-38, "jogaram nesta
+  edição, fora da classificação final"). O FC Nouadhibou fica em 1º e o Chemal FC em 2º. É mais simples para o painel,
+  mas a tabela deixa de ser a publicada.
+- **Prova:** https://www.rsssf.org/tablesm/maurchamp.html (l.72-74: "FC Nouadhibou finished second behind Sudanese
+  guest side Al-Hilal (Omdurman), but were awarded the championship title (whereas Al-Hilal were proclaimed the champion
+  d honneur)"); https://www.rsssf.org/tablesm/maur2025.html (tabela final);
+  https://fr.wikipedia.org/wiki/Championnat_de_Mauritanie_de_football_2024-2025 (a mesma tabela, com o Al-Hilal em 1º).
+- **Recomendação:** A. É a tabela das duas fontes, e a coleta já grava o campeão certo. O agente 1 confere as telas na
+  carga (MTN1-021).
+- **Ids:** MTN1-022, MTN1-021.
+
+#### D-148 (MTN1-D2) Clubes de Rosso, Kaédi e Nouakchott com nomes parecidos: juntar?
+- **Hoje:** a coleta deixou separados, "sem fonte que os junte":
+  - a) FC Trarza (2006/07 a 2009) e FC Legwareb-Trarza (2011/12);
+  - b) Trarza AC Médine (2019/20 a 2022/23) e FC Trarza Nadi Sporting (2013/14);
+  - c) ADK Moderne (Kaédi, 2013/14 e 2014/15) e Kaédi FC (2017/18 em diante);
+  - d) Amicale Douanes (1988; "AS Amical Douanes" na 1ª de 1999) e AS Douanes (2021/22 em diante).
+
+  O FC Legwareb-Trarza = FC Trarza Nadi Sporting não entra aqui: a Wikipédia fr diz que é troca de nome (D-29 a (3);
+  achado MTN1-005).
+- **Opção A:** como está (separados), com uma nota em cada um, até aparecer uma fonte que diga "mudou de nome".
+- **Opção B:** juntar, pela D-29 a (3), mesma cidade:
+  - a) e c) com base no Soccerway, que usa o mesmo clube: FC Trarza em 2009 e em 2011-2012 (id QaV9tzgs); "Kaedi"
+    de 2013-2014 a 2025-2026 (id ETK1WIMp);
+  - b) pela Wikipédia en, que liga "ASC Médine Trarza" ao artigo "ASC Trarza Nadi Sporting";
+  - d) só pelo nome.
+- **Prova:**
+  - https://www.soccerway.com/mauritania/ligue-1-2011-2012/results/ e
+    https://www.soccerway.com/mauritania/ligue-1-2009/results/ (a, FC Trarza);
+  - https://www.soccerway.com/mauritania/ligue-1-2013-2014/results/ e
+    https://www.soccerway.com/mauritania/ligue-1-2017-2018/results/ (c, Kaedi);
+  - https://en.wikipedia.org/wiki/ASC_Trarza_Nadi_Sporting (b): é um esboço que cita ao mesmo tempo o Soccerway do FC
+    Trarza (QaV9tzgs) e o do Nadi Sporting (O4kAkFeh), uma fonte confusa;
+  - https://en.wikipedia.org/wiki/2022%E2%80%9323_Super_D1 (b);
+  - https://www.rsssf.org/tablesm/maur99.html l.24 (d).
+
+  Contra a junção:
+  - a) o FC Trarza caiu em 2009 e o Legwareb-Trarza subiu em 2011 ("Promu de D2", fr 2011-2012);
+  - b) o Médine subiu em 2019 como "ASC Médine (Rosso)" (maur2019 l.560);
+  - c) o ADK Moderne caiu em 2015 e o Kaédi FC subiu em 2017 como campeão da 2ª divisão (maur2017 l.779);
+  - o Soccerway erra a identidade nesta liga: chama o Zem Zem (= Nouakchott King's) de "Teyarett" em 2011-2012.
+- **Recomendação:** A nas quatro. O Soccerway e o esboço da en não bastam: o próprio Soccerway confunde clubes nesta
+  liga.
+- **Ids:** MTN1-019 (e MTN1-005, que já tem fonte).
+
+Pacote do commit ecd6e9c8 (coleta África). Relatório: `docs/revisao/sen-1.md`.
+
+#### D-149 (SEN1-D1) Confirmar o escopo: antes da independência fora, 1962, 1965 e 2019/20
+- **Hoje:** 64 edições de 1959/60 a 2025/26, os 62 campeões da lista da RSSSF. O campeonato de antes da independência
+  (1955/56 a 1958/59) fica de fora; 1961 a 1963 não têm edição; 1965 ("not awarded") e 2019/20 (abandonado, covid-19)
+  entram sem campeão e sem vice (D-31 A). O recado da coleta diz "decisão do Guilherme, 16/12", mas não há registro em
+  `docs/revisao/decisoes-guilherme.md`. (1966 com a Saint-Louisienne é a D-44 A: `nao-e-erro`, SEN1-025.)
+- **Opções:** A) confirmar como está, com a nota de 1962 na observação ("algumas fontes dão o US Rail campeão de 1962");
+  B) criar a edição 1962 sem jogos, com o US Rail campeão (fr e transfermarkt); C) incluir também 1955/56 a 1958/59
+  (Réveil de Saint-Louis 2, Saint-Louisienne 2).
+- **Prova:** https://www.rsssf.org/tabless/senechamp.html ("before independence"; "1961-63 not disputed [*1] some sources
+  list US Rail (Thiès) as 1962 champions but omit the 1964 title of Olympique (Thiès)"; "1965 not awarded"; "2020
+  abandoned"); https://fr.wikipedia.org/wiki/Championnat_du_S%C3%A9n%C3%A9gal_de_football (palmarès: "US Rail 1962" e
+  também "Olympique de Thiès 1964"); https://www.transfermarkt.com/senegal-premier-league/erfolge/wettbewerb/SEN1
+  ("61/62 US Rail Thies"; sem 1964, 1966 e 1967); fr 2019-2020, Tableau d'honneur: "champion = non décerné".
+- **Recomendação:** A. A RSSSF explica a divergência (as fontes que dão 1962 omitem 1964: parece o mesmo título com o
+  ano trocado) e as duas outras fontes não têm jogos nem tabela de 1962. É a lógica da D-44 A e da GUI1-D1 (D-114 A).
+- **Ids:** SEN1-021 (e SEN1-025).
+
+#### D-150 (SEN1-D2) SEIB Diourbel = Sonacos?
+- **Hoje:** dois cadastros. "SEIB Diourbel" (campeão em 1980, 1983 e 1987; joga até 1990/91, quando cai) e "Sonacos"
+  (1988/89 e de 1992/93 em diante, campeão em 1996; = Suneor). A coleta separou porque os dois jogaram a liga de 1988/89.
+- **Opções:** A) como está (separados; Sonacos com 1 título); B) um clube só com o SEIB (Sonacos com 4 títulos, como a
+  RSSSF), o que põe o mesmo clube duas vezes na tabela de 1988/89 (impossível); C) o Sonacos de 1992/93 em diante é a
+  continuação do SEIB (um cadastro "Sonacos" com o nome da época "SEIB Diourbel" até 1990/91, 4 títulos), e o SONACOS
+  de 1988/89 fica num cadastro à parte ("Sonacos (1988)").
+- **Prova:** https://www.rsssf.org/tabless/senechamp.html ("Sonacos (Diourbel) [includes SEIB; now called Suneor]");
+  https://fr.wikipedia.org/wiki/Association_sportive_et_culturelle_Sonacos ("1941-1991 : SEIB Diourbel; 1991-2006 :
+  Sonacos; 2006- Suneor", fundação 1941; o palmarès da liga dá 1980, 1983, 1987 e 1996 ao Sonacos);
+  https://www.rsssf.org/tabless/sene91.html (SEIB "Relegated" em 1990/91) e sene92.html ("Promoted: ... SONACOS
+  (Diourbel)" para 1992/93): o SEIB cai em 1991, troca de nome em 1991 e o Sonacos sobe em 1992. Contra:
+  https://www.rsssf.org/tabless/sene89.html (SONACOS e SEIB, os dois de Diourbel, em 1988/89); o transfermarkt separa
+  "SEIB Diourbel" (1980, 1983, 1987) e "SONACOS Diourbel" (1996).
+- **Recomendação:** C. Pela D-29 a (4) a fusão (ou absorção) continua o clube cuja história o novo assume, e as duas
+  fontes de clube (RSSSF e fr) dão a história do SEIB ao Sonacos; a sequência queda em 1991, troca de nome em 1991 e acesso
+  em 1992 é a de um clube só. O SONACOS de 1988/89 era outro time, que some depois dessa temporada (a fr diz que ele caiu).
+- **Ids:** SEN1-022.
+
+#### D-151 (SEN1-D3) ASC Niayes (Pikine) = AS Pikine?
+- **Hoje:** dois cadastros: "ASC Niayes" (Pikine; 1981 a 2000/01, rebaixado em 1984, 2000/01...) e "AS Pikine" (2010 em
+  diante, campeão de 2013/14). A coleta separou "sem fonte que os junte".
+- **Opções:** A) juntar num clube só ("AS Pikine", com "ASC Niayes" / "ASC Niayes-Pikine" como nome da época até 2006);
+  B) como está (separados).
+- **Prova:** https://fr.wikipedia.org/wiki/Association_sportive_de_Pikine (criado em 1970; "L'équipe des Niayes de 1982";
+  "L'équipe connut la descente en 1984"; "En 2006, une mutation est intervenue le club change de nom, est prend celui de
+  l'AS Pikine"); os artigos de temporada da fr (1981, 1984, 1996, 1998, 1999, 2000, 2000-2001) ligam o "ASC Niayes-Pikine"
+  ao artigo do AS Pikine; a RSSSF escreve "ASC Niayes-Pikine (Dakar)" (sene00, sene01) e "ASC Niayes (Pikine)" (sene96).
+- **Recomendação:** A. É troca só de nome na mesma cidade (D-29 a 3), com uma fonte que diz o ano da troca e casa com a
+  queda de 1984 do pacote. Não confundir com o ETICS de Mboro, que em 2023 virou "Niayes Football Club" (outro clube, que
+  fica como está).
+- **Ids:** SEN1-023.
+
+#### D-152 (SEN1-D4) Touré Kunda = Mbour Petite Côte?
+- **Hoje:** dois cadastros: "Touré Kunda" (2010/11 a 2013/14) e "Mbour Petite Côte" (2014/15 a 2023/24). A coleta
+  separou: "merger between Touré Kunda and several other clubs in Mbour" = clube novo.
+- **Opções:** A) juntar num clube só ("Mbour Petite Côte", com "Touré Kunda" como nome da época até 2013/14); B) como
+  está (separados).
+- **Prova:** https://www.rsssf.org/tabless/sene2015.html ("[*] Mbour Petite Côte = merger between Touré Kunda and several
+  other clubs in Mbour"); https://fr.wikipedia.org/wiki/Mbour_Petite-C%C3%B4te_Football_Club (fundação "1 octobre 1986
+  ... 2014 (fusion)", a data do Touré Kunda; "l'ASC Touré Kunda fusionne avec Keur Madior (N1), Diamaguene (N2), Mbour AC
+  (N2), Océan de Mbour (N2), AJ Saly (N2) ... pour devenir Mbour Petite-Côte FC"); o Touré Kunda não caiu em 2013/14 e o
+  MPC joga a 1ª em 2014/15 na vaga dele; o ogol e o Soccerway usam um clube só ("Mbour Petite Cote" já em 2010/11).
+- **Recomendação:** A. Pela D-29 a (4): o clube da 1ª divisão absorveu clubes de divisões de baixo, ficou com a vaga e
+  com a data de fundação; a história é a do Touré Kunda. Diferente da La Linguère e do Thiès FC (fusão de dois clubes que
+  as fontes tratam como clube novo, com data de fundação própria: 1969 e 1980), que ficam separados (SEN1-026).
+- **Ids:** SEN1-024.
+
+#### D-153 (ARG3-D1) Primera B 2014 (transição em dois grupos): Chacarita e Los Andes campeões?
+- **Hoje:** duas edições, "2014 Grupo A" (campeão Chacarita Juniors) e "2014 Grupo B" (campeão Los Andes), pela lista da
+  RSSSF (arg3champ). O Reducido do ano (com clubes dos dois grupos; ganhou o Villa Dálmine, do A) está no Grupo B.
+- **Opções:** A) como está: dois campeões; B) sem campeão nos dois grupos (como a D-49 na arg-2), com a nota "subiram o
+  1º de cada grupo (Chacarita Juniors e Los Andes) e o vencedor do Reducido (Villa Dálmine)".
+- **Prova:** https://es.wikipedia.org/wiki/Tercera_categor%C3%ADa_del_f%C3%BAtbol_argentino e
+  https://es.wikipedia.org/wiki/Primera_B_(Argentina) (2014: "No hubo" campeão);
+  https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2014_(Argentina) (ascendidos Chacarita, Los Andes e Villa Dálmine);
+  a favor de A: https://www.rsssf.org/tablesa/arg3champ.html .
+- **Recomendação:** B. É o mesmo caso da 2ª divisão de 2014 (D-49 B: "sem campeão nas duas zonas") e a Wikipédia es não
+  dá campeão; o painel ficaria coerente entre a arg-2 e a arg-3.
+- **Ids:** ARG3-008.
+
+#### D-154 (ARG3-D2) 2019/20 e o Transición 2020: uma edição ou duas?
+- **Hoje:** uma edição "2019/20" com o Apertura 2019, o Clausura 2020 (interrompido pela pandemia) e o Transición de
+  2020-21; campeão Almirante Brown, vice Justo José de Urquiza.
+- **Opções:** A) como a arg-2: "2019/20" sem campeão (D-31: sem vice nem pódio, nota "cancelado pela pandemia") e uma
+  edição "2020" (Torneo Transición) com o Almirante Brown campeão e sem vice ("subcampeón: no hubo"; subiram também o
+  Tristán Suárez e o San Telmo); B) como está.
+- **Prova:** https://es.wikipedia.org/wiki/Tercera_categor%C3%ADa_del_f%C3%BAtbol_argentino ("2019-20: Cancelado sin
+  definición"; "2020 (Torneo de transición): Almirante Brown, No hubo");
+  https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2020_(Argentina) ; no banco, a arg-2 tem "2019/20" (sem
+  campeão) e "2020" (Primera Nacional 2020 – Campeonato Transición, Sarmiento).
+- **Recomendação:** A. As duas Wikipédias e a própria arg-2 do projeto separam; resolve junto o ano errado das datas
+  (ARG3-006).
+- **Ids:** ARG3-007 (e ARG3-006).
+
+#### D-155 (ARG3-D3) 1920 (Asociación Argentina): Sportivo Avellaneda (reservas) ou Dock Sud?
+- **Hoje:** campeão "Sportivo Avellaneda (reservas)" ("Sportivo Avellaneda II" da lista da RSSSF).
+- **Opções:** A) Sportivo Dock Sud campeão (fonte: Biblioteca da AFA, pela Wikipédia es), com a nota "a RSSSF dá o
+  Sportivo Avellaneda II"; B) como está.
+- **Prova:** https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1920_(Argentina) ("consagró campeón por
+  primera vez en su historia a Dock Sud, tras vencer a Huracán III en la final", ref. https://biblioteca.afa.org.ar/libros/libro_43/#page/6 ;
+  Dock Sud 1º da Zona Sul invicto, 12-2-0; o Sportivo Avellaneda não está entre os participantes);
+  https://es.wikipedia.org/wiki/Club_Sportivo_Dock_Sud (ascenso de 3/10/1920);
+  https://es.wikipedia.org/wiki/Tercera_categor%C3%ADa_del_f%C3%BAtbol_argentino (1920 AAF: Dock Sud, vice Huracán III);
+  a favor de B: https://www.rsssf.org/tablesa/arg3champ.html .
+- **Recomendação:** A. A D-09 manda seguir a federação, e a es cita o livro da AFA com a tabela da temporada.
+- **Ids:** ARG3-009.
+
+#### D-156 (CHN1-D1) O Guangzhou City (Guangzhou R&F, 2011-2022) é o mesmo clube do Shenyang / Changsha Ginde (1986-2010)?
+- **Hoje:** um clube só, "Guangzhou City", com 25 temporadas de 1994 a 2022: Shenyang Liuyao (1994), Shenyang Haishi e
+  Ginde (1998-2006), Changsha Ginde (2007-2010) e Guangzhou R&F / Guangzhou City (2012-2022). A coleta juntou pela D-29 a
+  (mudança de cidade do mesmo clube).
+- **A dúvida:** a D-29 a 1 fala em "mesmo dono e registro". Em 2011 o clube mudou de dono junto com a cidade, duas vezes:
+  a Mazamba comprou o Changsha Ginde e o levou para Shenzhen (Shenzhen Phoenix, fevereiro de 2011), e a R&F comprou o
+  Shenzhen Phoenix e o levou para Guangzhou (junho de 2011).
+- **Opções:**
+  - A) um clube só (como está): a compra foi do clube inteiro, com o registro e o elenco, e as duas Wikipédias contam uma
+    história só;
+  - B) separar: "Shenyang / Changsha Ginde" (1994-2010) e "Guangzhou City" (2012-2022), como compra que cria time novo
+    (D-29 a 2).
+- **Prova:** https://zh.wikipedia.org/wiki/广州城足球俱乐部 (成立: "1986（沈阳足球队）/ 1995（职业化改制）/ 2011-06-25
+  （迁往广州）"); https://en.wikipedia.org/wiki/Guangzhou_City_F.C. (o infobox diz "founded 2011", mas o texto conta a
+  história desde 1986: "the club was purchased by Mazamba ... The club was bought by Chinese property developers Guangzhou
+  R&F who moved the club"); Sina, 25/06/2011: "富力地产低调接手深圳凤凰" (a R&F assume o Shenzhen Phoenix),
+  http://sports.sina.com.cn/b/2011-06-25/08575632297.shtml .
+- **Recomendação:** A. Não é a venda só da vaga, como na D-90 (Air Force United) e no Pas Hamedan: o clube foi comprado
+  inteiro e seguiu com o registro, e a zh dá a fundação em 1986. Muda pouco no painel (o clube não tem título).
+- **Ids:** CHN1-019.
+
+#### D-157 (CHN1-D2) Clubes com os resultados da temporada cassados em 2013 (1999 e 2003): como mostrar?
+- **Hoje:** 2003 sem campeão (o título do Shanghai Shenhua foi cassado), com o Shenhua em 1º e a nota. Os outros clubes
+  que a CFA puniu na mesma decisão aparecem sem nota.
+- **O que a CFA fez (18/02/2013):** "收回 ... 全部奖项" (tirou todos os resultados e prêmios da temporada) de: 1999
+  Shenyang Haishi (Guangzhou City) e Guangzhou Songri (Guangzhou Matsunichi), pelo jogo Chongqing x Shenyang
+  ("渝沈之战"); 2003 Shanghai Shenhua, Sichuan Guancheng (Sichuan First City), Tianjin Teda (Tianjin Jinmen Tiger) e
+  Shaanxi Guoli (Harbin Guoli). Nenhum título foi dado a outro clube e as posições dos outros não mudaram (a Wikipédia
+  zh põe as posições desses clubes entre parênteses, sem renumerar).
+- **Opções:**
+  - A) manter as posições e pôr a observação "resultados da temporada cassados pela CFA em 18/02/2013 (manipulação)"
+    nessas linhas (como a RSSSF e a Wikipédia en, que não tiram ninguém da tabela);
+  - B) tirar esses clubes da ordem (posição vazia, como a zh), deixando as outras posições como estão.
+- **Prova:** https://zh.wikipedia.org/wiki/1999年中国足球甲A联赛 e https://zh.wikipedia.org/wiki/2003年中国足球甲A联赛
+  (notas da tabela, com a fonte da Sina de 18/02/2013:
+  http://slide.sports.sina.com.cn/n/slide_2_789_42024.html); https://www.rsssf.org/tablesc/chinachamp.html (só o
+  título de 2003).
+- **Recomendação:** A. É a regra da D-31 (sem campeão: só a nota) levada às outras linhas; não mexe em rebaixamentos
+  nem na ordem, e o painel não precisa tratar posição vazia.
+- **Ids:** CHN1-007.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

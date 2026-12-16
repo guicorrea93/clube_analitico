@@ -1,0 +1,27 @@
+== 2006/07 [12] linhas na fr; 12 no pacote
+== 2007/08 [12] linhas na fr; 12 no pacote
+== 2009 [12] linhas na fr; 12 no pacote
+== 2010/11 [9] linhas na fr; 9 no pacote
+== 2010 [12] linhas na fr; 12 no pacote
+== 2011/12 [14] linhas na fr; 14 no pacote
+== 2012/13 [14] linhas na fr; 14 no pacote
+== 2013/14 [7, 7, 6, 4] linhas na fr; 14 no pacote
+== 2014/15 [14] linhas na fr; 14 no pacote
+== 2015/16 [13] linhas na fr; 13 no pacote
+== 2016/17 [14] linhas na fr; 14 no pacote
+== 2017/18 [14] linhas na fr; 14 no pacote
+== 2018/19 [14] linhas na fr; 14 no pacote
+== 2019/20 [14] linhas na fr; 14 no pacote
+== 2020/21 [8, 8, 8, 8] linhas na fr; 16 no pacote
+   DIF ASC Kédia: fr (tabela 3, pos 14) ['19', '14', '4', '6', '3', '15', '11'] | pacote (pos 14) ['19', '14', '4', '7', '3', '15', '11']
+== 2021/22 [14] linhas na fr; 14 no pacote
+   DIF Chemal FC: fr (tabela 0, pos 6) ['38', '26', '9', '11', '6', '30', '31'] | pacote (pos 6) ['38', '26', '9', '11', '6', '30', '21']
+== 2022/23 [14] linhas na fr; 14 no pacote
+== 2023/24 [14] linhas na fr; 14 no pacote
+== 2024/25 [16] linhas na fr; 16 no pacote
+   DIF AS Pompiers: fr (tabela 0, pos 8) ['38', '30', '9', '11', '10', '31', '30'] | pacote (pos 8) ['38', '30', '9', '11', '10', '30', '29']
+   DIF FC Nzidane: fr (tabela 0, pos 13) ['30', '30', '6', '12', '12', '31', '42'] | pacote (pos 13) ['30', '30', '6', '12', '12', '30', '41']
+== 2025/26 [14] linhas na fr; 14 no pacote
+   DIF Nouakchott King's: fr (tabela 0, pos 8) ['34', '26', '8', '10', '8', '37', '34'] | pacote (pos 8) ['33', '26', '8', '9', '9', '37', '35']
+   DIF Kaédi FC: fr (tabela 0, pos 12) ['25', '26', '6', '7', '13', '24', '37'] | pacote (pos 11) ['27', '26', '7', '6', '13', '25', '37']
+{'linhas': 270, 'iguais': 264, 'dif': 6}

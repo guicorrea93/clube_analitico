@@ -1,0 +1,73 @@
+1994 Dalian Shide: pacote (1, 22, 14, 5, 3, 43, 21, 33) | tm (1, 22, 14, 5, 3, 43, 21, 47) | difere ['Pts'] | ajuste pacote 
+1994 Guangzhou FC: pacote (2, 22, 11, 5, 6, 36, 27, 27) | tm (2, 22, 11, 5, 6, 36, 27, 38) | difere ['Pts'] | ajuste pacote 
+1994 Liaoning Whowin: pacote (4, 22, 11, 3, 8, 47, 36, 25) | tm (3, 22, 11, 3, 8, 47, 36, 36) | difere ['pos', 'Pts'] | ajuste pacote 
+1994 Shanghai Shenhua: pacote (3, 22, 10, 6, 6, 36, 36, 26) | tm (4, 22, 10, 6, 6, 36, 36, 36) | difere ['pos', 'Pts'] | ajuste pacote 
+1994 Shandong Taishan: pacote (5, 22, 10, 4, 8, 22, 22, 24) | tm (5, 22, 10, 4, 8, 22, 22, 34) | difere ['Pts'] | ajuste pacote 
+1994 Sichuan First City: pacote (6, 22, 8, 7, 7, 31, 24, 23) | tm (6, 22, 8, 7, 7, 31, 24, 31) | difere ['Pts'] | ajuste pacote 
+1994 Guangdong Hongyuan: pacote (7, 22, 8, 7, 7, 28, 21, 23) | tm (7, 22, 8, 7, 7, 28, 21, 31) | difere ['Pts'] | ajuste pacote 
+1994 Beijing Guoan: pacote (8, 22, 7, 8, 7, 42, 34, 22) | tm (8, 22, 7, 8, 7, 42, 34, 29) | difere ['Pts'] | ajuste pacote 
+1994 Bayi: pacote (9, 22, 6, 9, 7, 15, 19, 21) | tm (9, 22, 6, 9, 7, 15, 19, 27) | difere ['Pts'] | ajuste pacote 
+1994 Yanbian Funde: pacote (10, 22, 6, 7, 9, 25, 31, 19) | tm (10, 22, 6, 7, 9, 25, 31, 25) | difere ['Pts'] | ajuste pacote 
+1994 Guangzhou City: pacote (11, 22, 1, 9, 12, 16, 39, 11) | tm (11, 22, 1, 9, 12, 16, 39, 12) | difere ['Pts'] | ajuste pacote 
+1994 Jiangsu FC: pacote (12, 22, 1, 8, 13, 13, 44, 10) | tm (12, 22, 1, 8, 13, 13, 44, 11) | difere ['Pts'] | ajuste pacote 
+== 1994: 12 linhas, 0 iguais
+== 1995: 12 linhas, 12 iguais
+== 1996: 12 linhas, 12 iguais
+1997 Yanbian Funde: pacote (4, 22, 8, 5, 9, 23, 23, 29) | tm (4, 22, 8, 5, 9, 22, 22, 29) | difere ['GP', 'GC'] | ajuste pacote 
+1997 Bayi: pacote (10, 22, 5, 10, 7, 22, 34, 25) | tm (10, 22, 5, 10, 7, 21, 33, 25) | difere ['GP', 'GC'] | ajuste pacote 
+== 1997: 12 linhas, 10 iguais
+== 1998: 14 linhas, 14 iguais
+1999 Tianjin Jinmen Tiger: pacote (7, 26, 8, 11, 7, 32, 28, 35) | tm (7, 26, 8, 11, 7, 32, 27, 35) | difere ['GC'] | ajuste pacote 
+1999 Yanbian Funde: pacote (8, 26, 8, 9, 9, 27, 40, 33) | tm (8, 26, 8, 9, 9, 26, 40, 33) | difere ['GP'] | ajuste pacote 
+== 1999: 14 linhas, 12 iguais
+== 2000: 14 linhas, 14 iguais
+2001 Bayi: pacote (12, 26, 5, 10, 11, 24, 36, 25) | tm (12, 26, 5, 10, 11, 25, 36, 25) | difere ['GP'] | ajuste pacote 
+2001 Guangzhou City: pacote (14, 26, 2, 1, 23, 23, 69, 7) | tm (14, 26, 2, 1, 23, 23, 70, 7) | difere ['GC'] | ajuste pacote 
+== 2001: 14 linhas, 12 iguais
+== 2006: 15 linhas, 15 iguais
+== 2007: 15 linhas, 15 iguais
+== 2008: 16 linhas, 16 iguais
+2009 Shanghai Shenhua: pacote (5, 30, 12, 9, 9, 39, 29, 45) | tm (4, 30, 12, 9, 9, 39, 29, 45) | difere ['pos'] | ajuste pacote 
+2009 Tianjin Jinmen Tiger: pacote (6, 30, 12, 9, 9, 36, 29, 45) | tm (5, 30, 12, 9, 9, 36, 29, 45) | difere ['pos'] | ajuste pacote 
+2009 Shandong Taishan: pacote (4, 30, 11, 12, 7, 35, 30, 45) | tm (6, 30, 11, 12, 7, 35, 30, 45) | difere ['pos'] | ajuste pacote 
+2009 Beijing Chengfeng: pacote (12, 30, 9, 10, 11, 26, 24, 37) | tm (9, 30, 9, 10, 11, 26, 24, 37) | difere ['pos'] | ajuste pacote 
+2009 Guangzhou FC: pacote (9, 30, 9, 10, 11, 38, 38, 37) | tm (10, 30, 9, 10, 11, 38, 38, 37) | difere ['pos'] | ajuste pacote 
+2009 Jiangsu FC: pacote (10, 30, 9, 10, 11, 30, 30, 37) | tm (11, 30, 9, 10, 11, 30, 30, 37) | difere ['pos'] | ajuste pacote 
+2009 Shenzhen FC: pacote (11, 30, 10, 10, 10, 36, 40, 37) | tm (12, 30, 10, 10, 10, 36, 40, 37) | difere ['pos'] | ajuste pacote -3
+== 2009: 16 linhas, 9 iguais
+== 2010: 16 linhas, 16 iguais
+== 2011: 16 linhas, 16 iguais
+== 2012: 16 linhas, 16 iguais
+== 2013: 16 linhas, 16 iguais
+2014 Zhejiang FC: pacote (13, 30, 8, 8, 14, 43, 60, 32) | tm (12, 30, 8, 8, 14, 43, 60, 32) | difere ['pos'] | ajuste pacote 
+2014 Changchun Yatai: pacote (12, 30, 8, 8, 14, 33, 40, 32) | tm (13, 30, 8, 8, 14, 33, 40, 32) | difere ['pos'] | ajuste pacote 
+== 2014: 16 linhas, 14 iguais
+2015 Changchun Yatai: pacote (10, 30, 8, 11, 11, 39, 47, 35) | tm (9, 30, 8, 11, 11, 39, 47, 35) | difere ['pos'] | ajuste pacote 
+2015 Jiangsu FC: pacote (9, 30, 9, 8, 13, 39, 48, 35) | tm (10, 30, 9, 8, 13, 39, 48, 35) | difere ['pos'] | ajuste pacote 
+2015 Guangzhou City: pacote (14, 30, 8, 7, 15, 35, 41, 31) | tm (13, 30, 8, 7, 15, 35, 41, 31) | difere ['pos'] | ajuste pacote 
+2015 Tianjin Jinmen Tiger: pacote (13, 30, 7, 10, 13, 39, 46, 31) | tm (14, 30, 7, 10, 13, 39, 46, 31) | difere ['pos'] | ajuste pacote 
+== 2015: 16 linhas, 12 iguais
+2016 Liaoning Whowin: pacote (11, 30, 9, 9, 12, 38, 47, 36) | tm (10, 30, 9, 9, 12, 38, 47, 36) | difere ['pos'] | ajuste pacote 
+2016 Tianjin Jinmen Tiger: pacote (10, 30, 9, 9, 12, 38, 50, 36) | tm (11, 30, 9, 9, 12, 38, 50, 36) | difere ['pos'] | ajuste pacote 
+== 2016: 16 linhas, 14 iguais
+== 2017: 16 linhas, 16 iguais
+== 2018: 16 linhas, 16 iguais
+== 2019: 16 linhas, 16 iguais
+== 2022: 18 linhas, 18 iguais
+== 2023: 16 linhas, 16 iguais
+2024 Cangzhou Mighty Lions: pacote (13, 30, 7, 8, 15, 33, 57, 29) | tm (12, 30, 7, 8, 15, 33, 57, 29) | difere ['pos'] | ajuste pacote 
+2024 Shenzhen Peng City: pacote (14, 30, 7, 8, 15, 29, 55, 29) | tm (13, 30, 7, 8, 15, 29, 55, 29) | difere ['pos'] | ajuste pacote 
+2024 Qingdao Hainiu: pacote (12, 30, 8, 5, 17, 28, 55, 29) | tm (14, 30, 8, 5, 17, 28, 55, 29) | difere ['pos'] | ajuste pacote 
+== 2024: 16 linhas, 13 iguais
+== 2025: 16 linhas, 16 iguais
+2026 Beijing Guoan: pacote (3, 30, 15, 10, 5, 58, 36, 55) | tm (3, 30, 15, 10, 5, 58, 36, 50) | difere ['Pts'] | ajuste pacote 
+2026 Shandong Taishan: pacote (4, 30, 16, 5, 9, 60, 49, 53) | tm (4, 30, 16, 5, 9, 60, 49, 47) | difere ['Pts'] | ajuste pacote 
+2026 Shanghai Port: pacote (5, 30, 14, 8, 8, 56, 37, 50) | tm (5, 30, 14, 8, 8, 56, 37, 45) | difere ['Pts'] | ajuste pacote 
+2026 Shanghai Shenhua: pacote (7, 30, 15, 5, 10, 67, 50, 50) | tm (7, 30, 15, 5, 10, 67, 50, 40) | difere ['Pts'] | ajuste pacote 
+2026 Zhejiang FC: pacote (9, 30, 12, 6, 12, 55, 54, 42) | tm (9, 30, 12, 6, 12, 55, 54, 37) | difere ['Pts'] | ajuste pacote 
+2026 Tianjin Jinmen Tiger: pacote (12, 30, 11, 8, 11, 40, 38, 41) | tm (12, 30, 11, 8, 11, 40, 38, 31) | difere ['Pts'] | ajuste pacote 
+2026 Henan FC: pacote (14, 30, 8, 10, 12, 38, 46, 34) | tm (14, 30, 8, 10, 12, 38, 46, 28) | difere ['Pts'] | ajuste pacote 
+2026 Wuhan Three Towns: pacote (15, 30, 5, 12, 13, 45, 57, 27) | tm (15, 30, 5, 12, 13, 45, 57, 22) | difere ['Pts'] | ajuste pacote 
+2026 Qingdao Hainiu: pacote (16, 30, 6, 4, 20, 36, 64, 22) | tm (16, 30, 6, 4, 20, 36, 64, 15) | difere ['Pts'] | ajuste pacote 
+== 2026: 16 linhas, 7 iguais
+TOTAL 408 linhas, 363 iguais

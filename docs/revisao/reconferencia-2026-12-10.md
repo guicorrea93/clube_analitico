@@ -256,10 +256,13 @@ fora do site. O agente 1 publicou também a swe-1 (da747571), com o alto SWE1-00
 (`pur-1`, 25, 0), Austrália (`aus-1`, 32, 2), 2ª venezuelana (`ven-2`, 28, 5), 2ª boliviana (`bol-2`, 25, 1), Santa Lúcia
 (`lca-1`, 20, 1), Uzbequistão (`uzb-1`, 30, 1), Antígua (`atg-1`, 25, 1) e Botsuana (`bot-1`, 20, 4). Os altos são quase
 todos de rebaixados que faltam e de classificação pela D-02, defeitos de código comum que cada coleta repete liga após liga.
-Decisões D-109 a D-142 respondidas em 16/12 (recomendação; D-125 B). A CONCACAF ainda não fez os consertos de 15/12 e
+Decisões D-109 a D-142 respondidas em 16/12 (recomendação; D-125 B).
+À noite, mais seis, nenhuma no site: São Vicente (`vin-1`, 19 achados, 2 altos), 3º uruguaio (`uru-3`, 24, 5), Mauritânia
+(`mtn-1`, 25, 3), Senegal (`sen-1`, 27, 2), 3º argentino (`arg-3`, 29, 4) e China parte 1 (`chn-1`, 22, 1). Decisões D-143
+a D-157 respondidas em 16/12 (recomendação; D-150 C, D-153 B). A CONCACAF ainda não fez os consertos de 15/12 e
 coletou a nca-1, a dom-1 e a guy-1 com o código antigo; a lby-1 (África, cc1fde25) está em 1ª revisão.
 
-`achados.csv` em 16/12: 1967 achados, 636 abertos (57 altos, 280 médios, 299 baixos), 1125 corrigidos,
-206 `nao-e-erro`. Abertos por dono: banco e painel 88, Brasil 70, CONCACAF 119, África 142,
-Europa 48, América do Sul 73, Oceania 5, Ásia 91. Recados: seções de 16/12 de `recado-rc6-2026-12-15.md`.
+`achados.csv` em 16/12: 2113 achados, 763 abertos (74 altos, 332 médios, 357 baixos), 1125 corrigidos,
+225 `nao-e-erro`. Abertos por dono: banco e painel 93, Brasil 70, CONCACAF 133, África 186,
+Europa 48, América do Sul 119, Oceania 5, Ásia 109. Recados: seções de 16/12 de `recado-rc6-2026-12-15.md`.
 Scripts: `revisao/RC6/<grupo>/`, `revisao/CIV1`, `revisao/CRO1`, `revisao/DOM1`; brutos: `revisao/RC6/brutos/`.
