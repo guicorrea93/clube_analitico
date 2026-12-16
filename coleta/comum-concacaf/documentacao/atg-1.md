@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2328 (2262 com placar); **gols:** 7663; **gols com autor:** 1360 (18%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 53 edições; **tabelas publicadas guardadas para conferência:** 319 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** a73b43a4.
 - **Observação da competição:** 1ª divisão de Antígua e Barbuda (Premier Division) de 1961 a 2025/26, uma edição por título da lista de campeões da RSSSF (52 títulos), e o campeonato de 2019/20, abandonado sem campeão. Até 1996/97 só o campeão (1974/75 com a tabela final); de 1997/98 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras

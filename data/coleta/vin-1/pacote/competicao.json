@@ -1,0 +1,16 @@
+{
+ "slug": "vin-1",
+ "nome": "Campeonato Vicentino",
+ "nome_curto": "Vicentino",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "VIN",
+ "pais_nome": "São Vicente e Granadinas",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Vicentino",
+ "menu_painel": "São Vicente e Granadinas · 1ª divisão",
+ "do_painel": "do Campeonato Vicentino",
+ "o_painel": "o Campeonato Vicentino",
+ "observacao": "Campeonato nacional de clubes de São Vicente e Granadinas (Premier Division) de 1961 a 2026, uma edição por título da lista de campeões da RSSSF (17 títulos), e os campeonatos de 2007/08 e 2020/21, abandonados sem campeão. Os campeonatos regionais da mesma lista ficam de fora."
+}

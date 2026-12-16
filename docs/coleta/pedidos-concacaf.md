@@ -1313,3 +1313,40 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    só com o campeão ou a tabela; tabelas de 1997/98 e 1998/99 sem todos os clubes; as quatro finais de 1999/00, duas
    abandonadas; o intervalo de datas "Jan 4-7" de 2001/02).
 8. **Próxima competição:** São Vicente e Granadinas (`vin-1`), com o escopo antes.
+
+## Recado de fim de coleta — vin-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Vicentino (`vin-1`), 19 edições: os 17 títulos do campeonato nacional de clubes da lista
+   da RSSSF (`stvinchamp.html`, "National Club Championship"), de 1961 a 2026, e os campeonatos de 2007/08 e 2020/21,
+   abandonados sem campeão. 768 jogos, 34 clubes, 2.711 gols (228 com autor), sem cartões. Fonte: RSSSF (a ESPN não cobre a
+   liga; o ogol só para os escudos, em `data/cache/ogol-vin-1/`). Campeão batendo com a lista em todas as edições; as tabelas
+   de 2017, 2019/20, 2022/23, 2024/25 e 2026 (as edições com todos os jogos) fecham com os jogos.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Vicentino (vin-1), 19 edições`).
+3. **Teste de carga:** `vin-1: 19 edições, 768 jogos, 34 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/vin-1/pacote/`;
+   - **país novo: São Vicente e Granadinas (`VIN`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos: 19 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 3 edições sem jogos (1961, 2012, 2014/15: só o campeão) e 9 com parte dos jogos; 2007/08 e 2020/21 sem campeão (a
+     classificação é a tabela da página); 2005/06 com jogos sem mando e sem data (a grade de resultados do 1º turno).
+5. **Decisões** (16/12, opção A do escopo, escolhida pelo Guilherme): os 17 títulos e os dois abandonados; de cada página só
+   o campeonato nacional (1998/99 o "Hairoun Club Championship"; 2003/04 a "System 3 National League", só com os jogos do
+   System 3; a "Guinness Club Championship" de 2004, campeão Samba, fica de fora); os campeonatos regionais da lista, a 1ª e
+   a 2ª divisões e as copas fora. Tabelas: a de 2010/11 (só os resultados conhecidos) fora da classificação; 2016 com a
+   "Final Table" (4 primeiros) e a tabela de abril para o resto; 2013/14 pela fase alcançada (zonas e Super 8). Identidades:
+   nomes sem o patrocinador (Nemwil Hope International = Hope International, Universal Mufflers Samba = Samba, Digicel
+   Jebelle = Jebelle, JG Stingers = Stingers...); BESCO Pastures = Pastures United (o ogol também); North Leeward Predators =
+   Predators of Fitz Hughes = North Leeward; Parkside Rollers = Parkside Rovers; Pepsi (Sion Hill) = Sion Hill; a seleção
+   sub-20 do país jogou ("SVG Under-20"). Homônimo com o país: Hotspurs (São Vicente).
+6. **O que não deu para coletar:** os jogos de 1961, 2012 e 2014/15; a maior parte dos jogos de 1998/99 a 2016 (e 5 de
+   2018/19); a final do Super 8 de 2013/14; hora, estádio e cartões. Fonte que resolveria: a SVGFF ou o Searchlight / The
+   Vincentian da época.
+7. **Onde a revisão deve olhar primeiro:** North Leeward Predators (o ogol tem "North Leeward FC" em 2014 e 2022 e
+   "Predators FC" em 2019; ficaram juntos); Parkside Rovers (2013/14) = Parkside Rollers; Pepsi = Sion Hill (1998/99); a
+   seleção sub-20 no campeonato (2003/04, 2005/06, 2010/11). Varreduras do revisor (`varredura.py` e `datas_repetidas.py`,
+   numa cópia do banco): 11 achados, todos esperados (edições só com o campeão; tabelas de 2013/14 sem os jogos; edições
+   com parte dos jogos; o System 3 com dois jogos em 05/02/2004, como a página dá). Os consertos foram feitos antes da
+   varredura (a grade de 2005/06, "System 3" lido como número na tabela, o "Digicel Jebelle  FC" de 2009/10).
+8. **Próxima competição:** Granada (`grn-1`), com o escopo antes.

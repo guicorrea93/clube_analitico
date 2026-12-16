@@ -314,6 +314,24 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades: Northern United = Northern United All Stars; Elite Challengers (2005/06) = Challengers; Platinum FC (Vieux Fort North, pela RSSSF; o ogol diz "FC Platinum Babonneau") separado do FC Platinum de 2005/06 (Babonneau).
 - Ficam de fora os campeões de 1980 a 1988 (a lista não sabe se eram nacionais) e a Semi-Professional League de 2024 em diante (seleções dos distritos). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-lca-1/).
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/lca-1.md`):
+
+- LCA1-001 (alta) B rebaixados — 2010; 2016: RSSSF stlucia2011 (2010), linha 92 do HTML: "Relegated: Roots Alley Ballers FC, GSYO FC"; RSSSF stlucia2016, linha 53: "Relegated: Ciceron Seagulls, Rovers United". Os 4 não jogam a edição seguinte (2011: os 8 da stlucia
+- LCA1-002 (media) D artilheiros — 2021; 2018: 2021: RSSSF stlucia2021, linha 116: "Topscorer: 7 Sherwin Simon (Northern United)"; Wikipédia en (SLFA First Division, Top goalscorers): 2021 Sherwin Simon, Northern United, 7: duas fontes que se conferem (D-75). 2018: R
+- LCA1-003 (media) D artilheiros — 2017: a página stlucia2017 tem só 2 jogos da temporada (RV Junior 1-4 Ti Rocher, 04/11; Northern United 0-0 Platinum, 21/11); os 3 gols são de um jogo só. A regra do importar.py conta quando 95% dos gols têm autor, mas não olh
+- LCA1-004 (media) E clubes — 2000; 2001; 2003/04: no banco já existe "Orión" (CRC, crc-1); pela chave sem acento e caixa (D-35) os dois nomes são o mesmo, e o painel junta clubes pelo nome (caso "Nautico") | SUGESTÃO: "Orion (Santa Lúcia)", como Northern United, Police 
+- LCA1-005 (media) C jogos — 2003/04: RSSSF stlucia03: o bloco "[Dec ?]" (linhas 69-79) repete placar e mando de jogos já listados em "[Nov 29,30]" (linhas 55-56) e o 1-1 de Pioneers x VSADC aparece em 19/11, 03/12 e no "[Dec ?]". Turno e returno não repetem
+- LCA1-006 (media) E clubes — 2005/06 | 2015-2023: as fontes discordam. Pelo de Vieux Fort: lista de campeões da RSSSF ("Platinum FC (Vieux Fort North)"), RSSSF 2015 (Platinum FC na Southern Zone), Wikipédia en (Platinum FC "based in Vieux Fort", Philip Marcellin Grounds
+- LCA1-007 (baixa) C jogos — 2000; 2003/04; 2011: RSSSF stlucia00 (linhas 36, 40, 41), stlucia03 (36, 77), stlucia2012 (92, 120, 133): bt/lt = venceu/perdeu, placar não conhecido, não W.O. É o CIV1-014/CGO1-021 herdado | SUGESTÃO: um código próprio de "vitória sem placa
+- LCA1-008 (baixa) C jogos — 2016: RSSSF stlucia2016, linha 34: "Platinum FC n/p Ciceron Seagulls [Ciceron dns]": o Ciceron não apareceu, W.O. para o Platinum (como o GUY1-004) | SUGESTÃO: W.O. a favor do Platinum FC, sem placar; fonte: https://www.rsssf.
+- LCA1-009 (baixa) B classificação (texto) — 2000; 2005/06; 2003/04; 1999: RSSSF stlucia00/stlucia05: "score draws yield 2 points" (empate com gols), não pênaltis; stlucia99 linha 28: "it is assumed score draws gave 2 points" | SUGESTÃO: observação "empate com gols vale 2 pontos e 0-0 vale 1 (o
+- LCA1-010 (baixa) C jogos (rodada) — 2011; 2016: RSSSF stlucia2012 linha 90 ("Round ? [Sep 11]") e stlucia2016 linhas 27-45 ("Round 2 [Oct 26]" sem jogos, depois só datas) | SUGESTÃO: rodada vazia nesses jogos; fonte: https://www.rsssf.org/tabless/stlucia2012.html ; ht
+- LCA1-011 (baixa) C datas — 2011: RSSSF stlucia2012 linha 36: "Round 4 [Jul 9-10]"; a Wikipédia en (2011 Saint Lucia Gold Division, Round 4) separa: 9 July Northern United 5-2 Pakis e VSADC 2-1 Challengers; 10 July Big Players 1-1 Square United e Lancers
+- LCA1-012 (baixa) C datas — 2016: RSSSF stlucia2016 linha 43 "[Dec 14]"; a Wikipédia en (2016 SLFA First Division) diz que a temporada "concluded on 8 December 2016" e dá "Platinum 3-0 RV Juniors (8 Dec 2016)"; a nota da SLFA do campeão é de 08/12/2016 (
+- LCA1-013 (baixa) B classificação — 2017: RSSSF stlucia2017 linhas 29-30: " .Ti Rocher" e " .VSADC" (3º lugar dividido, como a própria coleta escreveu no CONSERTA_TEXTO); o Young Roots está abaixo da linha de corte (linha 33) e não joga a 2018 (os 8 da stlucia20
+- LCA1-014 (baixa) B fases — 2002: RSSSF stlucia02 linhas 12-38: "Qualifying Rounds", Group A e Group B ("top-2 qualify for league stage"); Northern United e Challengers são do Group B | SUGESTÃO: fase "Primeira fase", grupo "Grupo B"; fonte: https://www.
+- LCA1-015 (baixa) E clubes (cidade) — vários: RSSSF stluciafound: 1987 All Stars (Anse-la-Raye), Allez (Anse-la-Raye), B1 FC (Marchand), T-Valley FC (Bois Dinde Jacmel), Fire Strikers (Desruisseaux); RSSSF stlucia2019 linhas 349-350: GMC United (Gros Islet), Knights
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/lca-1/`:
