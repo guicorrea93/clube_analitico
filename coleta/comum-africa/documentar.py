@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -333,6 +333,23 @@ PENDENCIAS: dict[str, list[str]] = {
         "Nouakchott King's = ASC Zem-Zem = NASR de Sebkha; FC Ksar = ACS Ksar; ASC Police = ASC Corpus Police; AS Armée "
         "Nationale = AS Forces Armées (ASFA); separados: os cinco Trarza de Rosso (SDPA, FC Trarza, Legwareb, Nadi Sporting, "
         "Médine), Amicale Douanes e AS Douanes, Ittihad Assaba e ASC Itihad de Sélibaby.",
+    ],
+    "bot-1": [
+        "1967 a 1998: quase só o campeão (a RSSSF não tem página de 1967 a 1979, 1982, 1984 a 1987, 1989 e 1995; 1980 e "
+        "1981 com o vice; 1983, 1991 e 1996 com uma tabela do meio da temporada; 1990, 1993 e 1994 com o topo da tabela; "
+        "1988, 1992, 1997 e 1998 com a tabela final). Fonte que resolveria: o arquivo da BFA ou o Mmegi e o Daily News.",
+        "Jogos incompletos ou incertos em 1999, 1999/00 (placares [?] e [inferred]), 2003 (a mini liga), 2003/04 (só uma "
+        "tabela reportada; campeão e vice pela página) e 2004/05 (221 de 240 jogos). 2011/12: os jogos vêm do ogol (a "
+        "RSSSF só traz a tabela); seis clubes não fecham por 1 a 4 gols (sem terceira fonte).",
+        "Decisões do Guilherme (16/12, opção A): a mini liga de transição de 1999 entra, com a nota (a RSSSF: this title "
+        "may not be official); 1967, 1969 e 1970 entram sem jogos. Desempates do título: 2003 (Fighters x Police) e "
+        "2015/16 (Township Rollers x Centre Chiefs).",
+        "A lista de campeões da Wikipédia en copia a da RSSSF (não é fonte independente). Artilheiros só nas 4 temporadas "
+        "com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.",
+        "Identidade a conferir: Extension Gunners = LCS Gunners = Lobtrans Gunners; Gilport Lions = BMC; Police XI = Wonder "
+        "Sporting; Molepolole City Stars = Sharps Shooting Stars; MR Highlanders = BR Highlanders; Security Systems = "
+        "Tsholofelo Rolling Boys; Union Flamengo Santos = Gabane Santos; separados: Orapa Wanderers e Orapa United (fusão "
+        "de 2012), Boteti e Mokgosi Young Fighters. Nome com a cidade: Black Lions de Gaborone (o da Jamaica está na jam-1).",
     ],
 }
 

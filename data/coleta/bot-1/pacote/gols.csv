@@ -1,0 +1,360 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2007-08-0039,Mogoditshane Fighters,Patrick Mpofus,51,,normal,RSSSF
+2007-08-0040,Notwane FC,Keoagetse Radipotsane,47,,normal,RSSSF
+2007-08-0040,Notwane FC,Keoagetse Radipotsane,90,,normal,RSSSF
+2007-08-0040,Township Rollers,Sekhana Koko,48,,normal,RSSSF
+2007-08-0040,Township Rollers,Bernard Semakwezi,78,,normal,RSSSF
+2007-08-0043,Union Flamengo Santos,Seabo Gabanakgosi,,,normal,RSSSF
+2007-08-0043,Union Flamengo Santos,Botlhe Rankgomo,59,,normal,RSSSF
+2007-08-0043,TAFIC,Tamocha Bedi,13,,normal,RSSSF
+2007-08-0045,Mochudi Centre Chiefs,Jerome Ramtlhakwana,,,normal,RSSSF
+2007-08-0046,Mogoditshane Fighters,Poloko Seduke,47,,normal,RSSSF
+2007-08-0046,Extension Gunners,Otlaadisa Mohambi,20,,normal,RSSSF
+2007-08-0047,Township Rollers,Zulan Phiri,88,,normal,RSSSF
+2009-10-0005,Township Rollers,Aubrey Kebonnetse,58,,normal,RSSSF
+2009-10-0005,Township Rollers,Onalethata Tshekiso,85,,normal,RSSSF
+2009-10-0012,Gaborone United,Wellington Maposa,40,,normal,RSSSF
+2009-10-0012,ECCO City Greens,Bonolo Fraiser,7,,normal,RSSSF
+2009-10-0014,TAFIC,Elijah Kemmonye,,,normal,RSSSF
+2009-10-0014,Killer Giants,Pane Rakhobo,,,normal,RSSSF
+2009-10-0017,Gilport Lions,Kenanao Khetholetsile,35,,normal,RSSSF
+2009-10-0018,Union Flamengo Santos,Boitshoko Zikhale,16,,normal,RSSSF
+2009-10-0021,Gaborone United,Sageby Sandaka,13,,penalti,RSSSF
+2009-10-0021,Gaborone United,Botlhe Rankgomo,46,,normal,RSSSF
+2009-10-0021,Gaborone United,Botlhe Rankgomo,53,,normal,RSSSF
+2009-10-0022,Mochudi Centre Chiefs,Sekhana Koko,,,normal,RSSSF
+2009-10-0022,Mochudi Centre Chiefs,Sekhana Koko,,,normal,RSSSF
+2009-10-0022,Mochudi Centre Chiefs,Mara Moloi,,,normal,RSSSF
+2009-10-0026,Extension Gunners,Bernard Semakwezi,20,,normal,RSSSF
+2009-10-0026,Extension Gunners,Aime Nzohabanayo,35,,normal,RSSSF
+2009-10-0026,Extension Gunners,Ofentse Mmepi,60,,normal,RSSSF
+2009-10-0030,Mochudi Centre Chiefs,Sekana Koko,25,,normal,RSSSF
+2009-10-0030,Mochudi Centre Chiefs,Sekana Koko,70,,normal,RSSSF
+2009-10-0030,Mochudi Centre Chiefs,Moemedi Moatlhaping,78,,normal,RSSSF
+2009-10-0037,Extension Gunners,Monametsi Kelebale,15,,normal,RSSSF
+2009-10-0037,Mochudi Centre Chiefs,Thulani Moyo,17,,contra,RSSSF
+2009-10-0037,Mochudi Centre Chiefs,Musonda Mweuka,68,,normal,RSSSF
+2009-10-0041,Extension Gunners,Christopher Ndayishime,90,,normal,RSSSF
+2009-10-0044,Motlakase Power Dynamos,Maxwell Mburayi,30,,normal,RSSSF
+2009-10-0044,Motlakase Power Dynamos,Hillary Madzivanyika,70,,normal,RSSSF
+2009-10-0044,Motlakase Power Dynamos,Mojamorago Radiphophi,,,normal,RSSSF
+2009-10-0044,Motlakase Power Dynamos,Lesego Lubinda,,,normal,RSSSF
+2009-10-0044,Gaborone United,Sageby Sandaka,,,penalti,RSSSF
+2009-10-0046,Township Rollers,Terrence Mandaza,46,,normal,RSSSF
+2009-10-0046,Township Rollers,Lawrence Majawa,57,,normal,RSSSF
+2009-10-0046,Township Rollers,Edwin Moalosi,87,,normal,RSSSF
+2009-10-0052,Notwane FC,Langson Sichola,78,,normal,RSSSF
+2009-10-0052,Motlakase Power Dynamos,Lesego Moiphemedi,61,,normal,RSSSF
+2009-10-0060,BDF XI,Patrick Motsepe,66,,normal,RSSSF
+2009-10-0060,BDF XI,Patrick Motsepe,79,,normal,RSSSF
+2009-10-0064,Extension Gunners,Bernard Semakwezi,,,normal,RSSSF
+2009-10-0064,Extension Gunners,Bernard Semakwezi,,,normal,RSSSF
+2009-10-0064,Extension Gunners,Bernard Semakwezi,,,normal,RSSSF
+2009-10-0064,Extension Gunners,Bernard Semakwezi,,,normal,RSSSF
+2009-10-0065,Township Rollers,Thando Moreki,64,,normal,RSSSF
+2009-10-0065,Township Rollers,Edwin Moalosi,85,,normal,RSSSF
+2009-10-0066,Notwane FC,Desire Bafana,73,,normal,RSSSF
+2009-10-0066,Nico United,Tendaiu Ndoro,,,normal,RSSSF
+2009-10-0069,Gilport Lions,Phemelo Ditsile,30,,normal,RSSSF
+2009-10-0069,Gilport Lions,Ofana Motsumi,61,,normal,RSSSF
+2009-10-0069,BDF XI,Patrick Motsepe,4,,normal,RSSSF
+2009-10-0069,BDF XI,Lemponye Tshireletso,59,,normal,RSSSF
+2009-10-0069,BDF XI,Peter Ngwenya,83,,normal,RSSSF
+2009-10-0071,ECCO City Greens,Robert Tamba,44,,normal,RSSSF
+2009-10-0071,ECCO City Greens,Robert Tamba,75,,normal,RSSSF
+2009-10-0071,Boteti Young Fighters,Cosmos Sebona,32,,normal,RSSSF
+2009-10-0071,Boteti Young Fighters,Cosmos Sebona,85,,normal,RSSSF
+2009-10-0073,Mochudi Centre Chiefs,Dirang Moloi,35,,normal,RSSSF
+2009-10-0073,Mochudi Centre Chiefs,Keaketswe Moloi,89,,normal,RSSSF
+2009-10-0073,Notwane FC,Keoagetse Radipotsane,71,,normal,RSSSF
+2009-10-0073,Notwane FC,Keoagetse Radipotsane,93,,normal,RSSSF
+2009-10-0077,Extension Gunners,Kelebale Monametsi,25,,normal,RSSSF
+2009-10-0077,Extension Gunners,Aime Nzohambanayo,50,,normal,RSSSF
+2009-10-0077,Gaborone United,Wellington Maposa,2,,normal,RSSSF
+2009-10-0080,BDF XI,Peter Ngwenya,,,normal,RSSSF
+2009-10-0080,Township Rollers,Oscar Ncenga,,,normal,RSSSF
+2009-10-0080,Township Rollers,Terrence Mandaza,,,normal,RSSSF
+2009-10-0086,Gilport Lions,Galefetoge Kenaope,34,,normal,RSSSF
+2009-10-0086,Boteti Young Fighters,Isaac Lungu,16,,normal,RSSSF
+2009-10-0086,Boteti Young Fighters,Kgakgamatso Pharo,47,,normal,RSSSF
+2009-10-0087,Notwane FC,Pako Moloi,,,normal,RSSSF
+2009-10-0087,Notwane FC,Barnes Radipotsane,,,penalti,RSSSF
+2009-10-0087,Extension Gunners,Emmanuel Nlu,,,penalti,RSSSF
+2009-10-0087,Extension Gunners,Kgololo Leteane,,,normal,RSSSF
+2009-10-0088,Township Rollers,Terrence Mandaza,,,normal,RSSSF
+2009-10-0088,Township Rollers,Terrence Mandaza,,,normal,RSSSF
+2009-10-0088,Township Rollers,Thando Moreki,,,normal,RSSSF
+2009-10-0098,Extension Gunners,Monageng Thaele,12,,normal,RSSSF
+2009-10-0098,Extension Gunners,Monageng Thaele,52,,penalti,RSSSF
+2009-10-0098,Extension Gunners,Aime Nzohambanyo,,,normal,RSSSF
+2009-10-0108,Notwane FC,Elijah Kabwe,,,normal,RSSSF
+2009-10-0108,Notwane FC,Elijah Kabwe,,,normal,RSSSF
+2009-10-0108,Notwane FC,Keoagetse Radipotsane,,,normal,RSSSF
+2009-10-0108,Notwane FC,Tebogo Sembowa,,,normal,RSSSF
+2009-10-0113,Mochudi Centre Chiefs,Sekhana Koko,6,,normal,RSSSF
+2009-10-0113,Mochudi Centre Chiefs,Musonda Mweuka,40,,normal,RSSSF
+2009-10-0113,Mochudi Centre Chiefs,Lesego Galenamotlhale,,,normal,RSSSF
+2009-10-0113,Police XI,Betsho Pius,83,,normal,RSSSF
+2009-10-0117,Extension Gunners,Kgololo Leteane,90,,normal,RSSSF
+2009-10-0119,Township Rollers,Edwin Olerile,84,,normal,RSSSF
+2009-10-0119,Gaborone United,Ofentse Nato,32,,normal,RSSSF
+2009-10-0122,Gilport Lions,Hendrick Moyo,,,normal,RSSSF
+2009-10-0122,Gilport Lions,Kenny Ramodisa,,,normal,RSSSF
+2009-10-0122,Extension Gunners,Derrick Ntumbayi,,,normal,RSSSF
+2009-10-0122,Extension Gunners,Kenanao Kgetholetsile,,,normal,RSSSF
+2009-10-0126,Township Rollers,Edwin Olerile,,,normal,RSSSF
+2009-10-0126,Township Rollers,Joel Mogorosi,,,normal,RSSSF
+2009-10-0126,Mochudi Centre Chiefs,Sekhana Koko,,,normal,RSSSF
+2009-10-0126,Mochudi Centre Chiefs,Dirang Moloi,,,normal,RSSSF
+2009-10-0126,Mochudi Centre Chiefs,Oteng Moalosi,,,normal,RSSSF
+2009-10-0130,Mochudi Centre Chiefs,Sekhana Koko,26,,normal,RSSSF
+2009-10-0130,Mochudi Centre Chiefs,Musonda Mweuku,58,,normal,RSSSF
+2009-10-0132,Gilport Lions,Floh Kgetholetsile,,,normal,RSSSF
+2009-10-0132,Gilport Lions,Floh Kgetholetsile,,,normal,RSSSF
+2009-10-0132,Gilport Lions,Floh Kgetholetsile,,,normal,RSSSF
+2009-10-0132,Gilport Lions,Thebe Maiketso,,,normal,RSSSF
+2009-10-0132,Nico United,Tendai Ndoro,71,,penalti,RSSSF
+2010-11-0001,Gilport Lions,Kgetholetsile,,,normal,RSSSF
+2010-11-0002,Notwane FC,Lekoko,56,,normal,RSSSF
+2010-11-0002,Gaborone United,S Maposa,12,,normal,RSSSF
+2010-11-0002,Gaborone United,Mgadla,20,,normal,RSSSF
+2010-11-0002,Gaborone United,Nato,59,,normal,RSSSF
+2010-11-0002,Gaborone United,Sandaka,86,,normal,RSSSF
+2010-11-0003,TASC,Mthonzi,7,,normal,RSSSF
+2010-11-0003,Miscellaneous,Kanyenvu,,,normal,RSSSF
+2010-11-0004,Black Peril,Michelo,4,,normal,RSSSF
+2010-11-0004,Township Rollers,Molefe,86,,normal,RSSSF
+2010-11-0004,Township Rollers,Molefe,96,,normal,RSSSF
+2010-11-0004,Township Rollers,Koko,91,,normal,RSSSF
+2010-11-0007,ECCO City Greens,Mandlaenkosi Sibanda,,,normal,RSSSF
+2010-11-0007,ECCO City Greens,Mandlaenkosi Sibanda,,,normal,RSSSF
+2010-11-0007,ECCO City Greens,Bonolo Fraiser,,,normal,RSSSF
+2010-11-0007,ECCO City Greens,Bonolo Fraiser,,,normal,RSSSF
+2010-11-0008,Mochudi Centre Chiefs,Pontsho Moloi,,,normal,RSSSF
+2010-11-0008,Mochudi Centre Chiefs,Pontsho Moloi,,,normal,RSSSF
+2010-11-0008,Mochudi Centre Chiefs,Moemedi Moatlhaping,,,normal,RSSSF
+2010-11-0008,Mochudi Centre Chiefs,Lesego Galenamotlhale,,,normal,RSSSF
+2010-11-0009,Mochudi Centre Chiefs,Galabgwe Moyana,19,,normal,RSSSF
+2010-11-0009,Mochudi Centre Chiefs,Mara Moloi,23,,normal,RSSSF
+2010-11-0009,Mochudi Centre Chiefs,Mara Moloi,82,,normal,RSSSF
+2010-11-0009,Mochudi Centre Chiefs,Mara Moloi,85,,normal,RSSSF
+2010-11-0009,Mochudi Centre Chiefs,Pontsho Moloi,45,,normal,RSSSF
+2010-11-0009,Mochudi Centre Chiefs,Jomo Moatlhaping,46,,normal,RSSSF
+2010-11-0009,Mochudi Centre Chiefs,Jomo Moatlhaping,77,,normal,RSSSF
+2010-11-0009,Mochudi Centre Chiefs,Moalosi,71,,normal,RSSSF
+2010-11-0009,Black Peril,Raymond Gumbo,55,,normal,RSSSF
+2010-11-0018,Extension Gunners,Tiroyamodimo Mohambi,3,,normal,RSSSF
+2010-11-0018,Extension Gunners,Kgololo Leteane,81,,normal,RSSSF
+2010-11-0019,Nico United,Ndoro,70,,penalti,RSSSF
+2010-11-0019,Township Rollers,Mogorosi,17,,normal,RSSSF
+2010-11-0019,Township Rollers,Mogorosi,65,,normal,RSSSF
+2010-11-0019,Township Rollers,Tshekiso,36,,normal,RSSSF
+2010-11-0019,Township Rollers,Tshekiso,85,,normal,RSSSF
+2010-11-0019,Township Rollers,Koko,50,,normal,RSSSF
+2010-11-0019,Township Rollers,Mweuku,91,,normal,RSSSF
+2010-11-0021,TAFIC,Uyapo Seleka,91,,penalti,RSSSF
+2010-11-0021,Gilport Lions,Kooagile Kobe,10,,normal,RSSSF
+2010-11-0023,Black Peril,Kakanyo Motlhabanare,,,normal,RSSSF
+2010-11-0043,Mochudi Centre Chiefs,Lesego Galenamotlhale,,,normal,RSSSF
+2010-11-0043,Mochudi Centre Chiefs,Oteng Moalosi,86,,normal,RSSSF
+2010-11-0043,Mochudi Centre Chiefs,Othusitse Pilane,89,,normal,RSSSF
+2010-11-0048,Township Rollers,Mweuka Musonda,51,,normal,RSSSF
+2010-11-0048,Township Rollers,Joel Mogorosi,,,penalti,RSSSF
+2010-11-0048,Gilport Lions,Ofana Motsumi,83,,normal,RSSSF
+2010-11-0056,Nico United,Bernard Semakwezi,8,,normal,RSSSF
+2010-11-0056,Nico United,Tendai Ndoro,,,normal,RSSSF
+2010-11-0056,Gaborone United,Ntesang Shimanyana,,,normal,RSSSF
+2010-11-0057,Mochudi Centre Chiefs,Moemedi Moatlhaping,51,,normal,RSSSF
+2010-11-0057,Township Rollers,Mweuko Musonda,11,,normal,RSSSF
+2010-11-0057,Township Rollers,Powell Abednico,,,normal,RSSSF
+2010-11-0069,TAFIC,Wellington Sibanda,,,normal,RSSSF
+2010-11-0069,TAFIC,Clarkson Dzimbiro,,,normal,RSSSF
+2010-11-0073,Gaborone United,Sageby Sandaka,45,,normal,RSSSF
+2010-11-0073,Gaborone United,Ronald Chikomo,47,,normal,RSSSF
+2010-11-0073,Gilport Lions,Kenanao Kgetlholetsile,,,normal,RSSSF
+2010-11-0087,Township Rollers,Mweuku Musonda,20,,normal,RSSSF
+2010-11-0087,Gaborone United,Ronald Chikomo,89,,normal,RSSSF
+2010-11-0089,Township Rollers,Edwin Olerile,8,,normal,RSSSF
+2010-11-0089,Township Rollers,Mweuka Musonda,40,,normal,RSSSF
+2010-11-0089,Township Rollers,Joel Mogorosi,53,,normal,RSSSF
+2010-11-0089,Township Rollers,Onalethata Tshekiso,74,,normal,RSSSF
+2010-11-0093,Black Peril,Lally Oabile,9,,normal,RSSSF
+2010-11-0093,Black Peril,Oaitse Lamme,66,,normal,RSSSF
+2010-11-0093,Nico United,Ndoro,5,,normal,RSSSF
+2010-11-0093,Nico United,Ndoro,52,,normal,RSSSF
+2010-11-0093,Nico United,Ndoro,57,,normal,RSSSF
+2010-11-0094,ECCO City Greens,Patrick Lenyeletse,16,,normal,RSSSF
+2010-11-0094,Extension Gunners,Otlaadisa Mohambi,12,,normal,RSSSF
+2010-11-0096,Gaborone United,Sageby Sandaka,55,,normal,RSSSF
+2010-11-0096,Mochudi Centre Chiefs,Moemedi Moatlhaping,12,,normal,RSSSF
+2010-11-0097,Gaborone United,Kenny Ledikwe,30,,normal,RSSSF
+2010-11-0097,Miscellaneous,G.Kanyevu,52,,normal,RSSSF
+2010-11-0098,Motlakase Power Dynamos,Thatayothe Gaokgorwe,1,,normal,RSSSF
+2010-11-0099,TAFIC,Ckarkson Dzimbiri,70,,normal,RSSSF
+2010-11-0102,Gilport Lions,Owen Mwendambai,19,,normal,RSSSF
+2010-11-0102,Gilport Lions,Kenanao Kgetholetsile,59,,normal,RSSSF
+2010-11-0103,Notwane FC,Kenamile Mani,12,,normal,RSSSF
+2010-11-0103,BDF XI,Mokgathi Mokgathi,60,,normal,RSSSF
+2010-11-0107,TAFIC,Wellington Sibanda,18,,normal,RSSSF
+2010-11-0107,TAFIC,Uyapo Seleka,,,penalti,RSSSF
+2010-11-0107,Black Peril,Bakang Masisi,,,normal,RSSSF
+2010-11-0114,Township Rollers,Mogorosi,73,,penalti,RSSSF
+2010-11-0114,Township Rollers,Musonda,91,,normal,RSSSF
+2010-11-0116,ECCO City Greens,Patrick Lenyeletse,9,,normal,RSSSF
+2010-11-0116,ECCO City Greens,Patrick Lenyeletse,54,,normal,RSSSF
+2010-11-0116,ECCO City Greens,Malepa Bolelang,29,,normal,RSSSF
+2010-11-0116,Gaborone United,Kaelo Kgaswane,36,,normal,RSSSF
+2010-11-0116,Gaborone United,Tshepo Molefe,69,,normal,RSSSF
+2010-11-0124,BDF XI,Motlotlegi Kootshwetse,1,,normal,RSSSF
+2010-11-0124,BDF XI,Letlhomela Ramabele,10,,normal,RSSSF
+2010-11-0124,TASC,Opelo Godfrey,66,,normal,RSSSF
+2010-11-0130,Extension Gunners,Martin Mathongwane,45,,contra,RSSSF
+2010-11-0130,Extension Gunners,Bernard Semakwezi,80,,normal,RSSSF
+2010-11-0130,Nico United,Monageng Thaele,41,,normal,RSSSF
+2010-11-0130,Nico United,Kgololo Leteane,55,,normal,RSSSF
+2010-11-0131,Notwane FC,Kitso Tlhowe,40,,normal,RSSSF
+2010-11-0131,Mochudi Centre Chiefs,Galabgwe Moyana,54,,normal,RSSSF
+2010-11-0132,Township Rollers,Sekhana Koko,12,,normal,RSSSF
+2010-11-0132,Township Rollers,Sekhana Koko,51,,normal,RSSSF
+2010-11-0132,Township Rollers,Sekhana Koko,86,,normal,RSSSF
+2010-11-0132,Township Rollers,Sekhana Koko,90,,normal,RSSSF
+2010-11-0132,Township Rollers,Onalethata Tshekiso,27,,normal,RSSSF
+2010-11-0139,Mochudi Centre Chiefs,Pontsho Moloi,39,,normal,RSSSF
+2010-11-0139,Mochudi Centre Chiefs,Galabgwe Moyana,94,,normal,RSSSF
+2010-11-0139,TASC,Keabetswe Batunda,70,,normal,RSSSF
+2010-11-0140,Miscellaneous,Thakadu,35,,normal,RSSSF
+2010-11-0140,Gaborone United,Godiraone Segaise,47,,normal,RSSSF
+2010-11-0140,Gaborone United,Kgaswane,49,,normal,RSSSF
+2010-11-0142,TAFIC,Clarkson Dzimbiri,3,,normal,RSSSF
+2010-11-0142,TAFIC,Godfrey Lemphorwana,42,,normal,RSSSF
+2010-11-0142,TAFIC,Obonye Moswafe,46,,normal,RSSSF
+2010-11-0142,Extension Gunners,Kgololo Leteane,80,,normal,RSSSF
+2010-11-0153,TAFIC,Kemmonye Elijah,,,normal,RSSSF
+2010-11-0153,TAFIC,Obonye Moswate,,,normal,RSSSF
+2010-11-0155,ECCO City Greens,Emanuel Nlu,,,normal,RSSSF
+2010-11-0155,BDF XI,Mokgathi Mokgathi,,,normal,RSSSF
+2010-11-0155,BDF XI,Lemponye Tshireletso,,,normal,RSSSF
+2010-11-0157,Township Rollers,Sekhana Koko,80,,normal,RSSSF
+2010-11-0162,Black Peril,Botlhe Rankgomo,,,normal,RSSSF
+2010-11-0170,ECCO City Greens,Malepa Bolelang,2,,penalti,RSSSF
+2010-11-0170,ECCO City Greens,Mandlaenkosi Sibanda,76,,normal,RSSSF
+2010-11-0170,Mochudi Centre Chiefs,Keaketswe Moloi,43,,normal,RSSSF
+2010-11-0170,Mochudi Centre Chiefs,Keaketswe Moloi,54,,normal,RSSSF
+2010-11-0170,Mochudi Centre Chiefs,Galabgwe Moyana,49,,normal,RSSSF
+2010-11-0172,Gaborone United,Dylan Chivandire,9,,normal,RSSSF
+2010-11-0172,Gaborone United,Ronald Chikomo,67,,normal,RSSSF
+2010-11-0172,Motlakase Power Dynamos,Bodigelo,85,,normal,RSSSF
+2010-11-0178,ECCO City Greens,Patrick Lenyeletse,20,,normal,RSSSF
+2010-11-0178,ECCO City Greens,Mandlaenkosi Sibanda,44,,normal,RSSSF
+2010-11-0178,ECCO City Greens,Malepa Bolelang,78,,normal,RSSSF
+2010-11-0180,Township Rollers,Thapelo Balepi,34,,normal,RSSSF
+2010-11-0180,Township Rollers,Amos Godirwang,70,,normal,RSSSF
+2010-11-0180,Mochudi Centre Chiefs,Joel Mogorosi,6,,normal,RSSSF
+2010-11-0180,Mochudi Centre Chiefs,Joel Mogorosi,54,,penalti,RSSSF
+2010-11-0180,Mochudi Centre Chiefs,Sageby Sandaka,82,,normal,RSSSF
+2010-11-0183,Gilport Lions,Kenanao Kgetholetsile,8,,penalti,RSSSF
+2010-11-0183,BDF XI,Jones Kwapa,5,,normal,RSSSF
+2010-11-0185,Notwane FC,Kitso Tlhowe,4,,normal,RSSSF
+2010-11-0185,Notwane FC,Kitso Tlhowe,10,,normal,RSSSF
+2010-11-0197,Extension Gunners,Hendrick Moyo,23,,normal,RSSSF
+2010-11-0197,Extension Gunners,Maano Ditshupo,41,,normal,RSSSF
+2010-11-0197,Gaborone United,Ronald Chikomo,67,,normal,RSSSF
+2010-11-0218,Township Rollers,Onalethata Tshekiso,,,normal,RSSSF
+2010-11-0218,Township Rollers,Mweuku Musonda,31,,normal,RSSSF
+2010-11-0218,Township Rollers,Mweuku Musonda,52,,normal,RSSSF
+2010-11-0218,Nico United,Tendai Ndoro,,,normal,RSSSF
+2010-11-0220,Notwane FC,Langson Sichola,,,normal,RSSSF
+2010-11-0220,Notwane FC,Lemogang Maswena,,,normal,RSSSF
+2010-11-0220,TASC,Anesu Gondo,,,normal,RSSSF
+2010-11-0220,TASC,Anesu Gondo,,,normal,RSSSF
+2010-11-0222,Miscellaneous,Emmanuel Thakadu,,,normal,RSSSF
+2010-11-0222,Miscellaneous,Emmanuel Thakadu,,,normal,RSSSF
+2010-11-0222,Miscellaneous,Emmanuel Thakadu,,,normal,RSSSF
+2010-11-0222,Miscellaneous,Master Masitara,67,,normal,RSSSF
+2010-11-0222,Union Flamengo Santos,Mogakolodi Ngele,19,,normal,RSSSF
+2010-11-0224,Gaborone United,Dillon Chidvandire,,,normal,RSSSF
+2010-11-0224,Gaborone United,Dillon Chidvandire,,,normal,RSSSF
+2010-11-0224,Police XI,Richard Mwanza,,,normal,RSSSF
+2010-11-0224,Police XI,Richard Mwanza,,,normal,RSSSF
+2010-11-0239,Miscellaneous,Gookeditswe Kanyenvu,,,normal,RSSSF
+2018-19-0001,Security Systems,Eric Molefi,,,normal,RSSSF
+2018-19-0001,Notwane FC,Michael Pepukane,20,,penalti,RSSSF
+2018-19-0001,Notwane FC,Lesego Lubinda,72,,normal,RSSSF
+2018-19-0002,Sankoyo Bush Bucks,Gosaitse Manuel,59,,normal,RSSSF
+2018-19-0002,Miscellaneous,Moyenga Chakova,,,normal,RSSSF
+2018-19-0003,Police XI,Bonolo Fraizer,39,,normal,RSSSF
+2018-19-0004,Extension Gunners,Kenanao Kgetholetsile,11,,normal,RSSSF
+2018-19-0004,Extension Gunners,Kenanao Kgetholetsile,31,,normal,RSSSF
+2018-19-0004,Extension Gunners,Kenanao Kgetholetsile,80,,penalti,RSSSF
+2018-19-0004,Mochudi Centre Chiefs,Bakang Leshona,53,,normal,RSSSF
+2018-19-0004,Mochudi Centre Chiefs,Unobatsha Mbaiwa,73,,normal,RSSSF
+2018-19-0004,Mochudi Centre Chiefs,Unobatsha Mbaiwa,78,,normal,RSSSF
+2018-19-0005,Orapa United,Gofaone Mabaya,85,,normal,RSSSF
+2018-19-0005,BDF XI,Keeagile Kobe,,,normal,RSSSF
+2018-19-0006,Jwaneng Galaxy,Thero Setsile,,,normal,RSSSF
+2018-19-0006,Jwaneng Galaxy,Patrick Kaunda,,,normal,RSSSF
+2018-19-0006,Jwaneng Galaxy,Lebogang Ditsele,,,normal,RSSSF
+2018-19-0006,Jwaneng Galaxy,Gofaone Molapi,,,normal,RSSSF
+2018-19-0006,Jwaneng Galaxy,Gilbert Baruti,,,normal,RSSSF
+2018-19-0007,Molepolole City Stars,Khumo Bogale,6,,normal,RSSSF
+2018-19-0007,Molepolole City Stars,Tshepo Malgas,75,,normal,RSSSF
+2018-19-0007,Molepolole City Stars,Tshepo Malgas,83,,normal,RSSSF
+2018-19-0007,Gaborone United,Obonwe Maome,88,,penalti,RSSSF
+2018-19-0009,Orapa United,Tendai Nyumasi,25,,penalti,RSSSF
+2018-19-0009,Orapa United,Kobamelo Kebaikanye,72,,normal,RSSSF
+2018-19-0009,Sankoyo Bush Bucks,Refilwe Senyane,29,,normal,RSSSF
+2018-19-0010,Jwaneng Galaxy,Tebogo Sembowa,,,normal,RSSSF
+2018-19-0010,Jwaneng Galaxy,Tebogo Sembowa,,,normal,RSSSF
+2018-19-0010,Jwaneng Galaxy,Patrick Kaunda,,,normal,RSSSF
+2018-19-0010,Jwaneng Galaxy,Patrick Kaunda,,,normal,RSSSF
+2018-19-0010,Jwaneng Galaxy,Atisang Batsi,45,,normal,RSSSF
+2018-19-0011,Miscellaneous,Atang Morwamang,31,,normal,RSSSF
+2018-19-0011,Miscellaneous,Kaelo Kgano,47,,normal,RSSSF
+2018-19-0011,Black Forest,Maikano Maikano,55,,normal,RSSSF
+2018-19-0012,Molepolole City Stars,Khumoetsile Kufigwa,60,,normal,RSSSF
+2018-19-0012,Molepolole City Stars,Gift Maworere,85,,normal,RSSSF
+2018-19-0012,Molepolole City Stars,Allen Ndodole,88,,normal,RSSSF
+2018-19-0013,Gaborone United,Jackie Mothatego,19,,normal,RSSSF
+2018-19-0013,Police XI,Bonolo Fraizer,88,,normal,RSSSF
+2018-19-0014,Extension Gunners,Oabile Makopo,3,,normal,RSSSF
+2018-19-0014,Extension Gunners,Ogomoditse Sitang,24,,normal,RSSSF
+2018-19-0014,MR Highlanders,Mosimanegape Ntwaetsile,53,,contra,RSSSF
+2018-19-0015,BDF XI,Lovemore Bogatsu,51,,normal,RSSSF
+2018-19-0015,BDF XI,Lovemore Bogatsu,71,,normal,RSSSF
+2018-19-0015,Prisons XI,Kitso Mpuisang,26,,normal,RSSSF
+2018-19-0017,BDF XI,Moatlhodi Ralesota,44,,normal,RSSSF
+2018-19-0017,BDF XI,Moatlhodi Ralesota,75,,normal,RSSSF
+2018-19-0017,BDF XI,Phenyo Serameng,62,,normal,RSSSF
+2018-19-0018,Gaborone United,Obonwe Maome,51,,penalti,RSSSF
+2018-19-0018,Extension Gunners,Ogomoditse Sitang,,,normal,RSSSF
+2018-19-0018,Extension Gunners,Ogomoditse Sitang,,,normal,RSSSF
+2018-19-0019,Police XI,Bonolo Fraiser,,,normal,RSSSF
+2018-19-0019,Police XI,Bonolo Fraiser,,,normal,RSSSF
+2018-19-0019,Police XI,Eliphas Nyambi,,,normal,RSSSF
+2018-19-0019,Police XI,Joseph Joseph,90,,normal,RSSSF
+2018-19-0019,Black Forest,Koketso Majafi,,,normal,RSSSF
+2018-19-0021,Molepolole City Stars,Tshepo Malgas,84,,normal,RSSSF
+2018-19-0022,Sankoyo Bush Bucks,Gosaitse Manuel,,,normal,RSSSF
+2018-19-0022,Prisons XI,Olebogeng Ranko,,,normal,RSSSF
+2018-19-0022,Prisons XI,David Makakaba,,,normal,RSSSF
+2018-19-0023,Notwane FC,Michael Pepukani,84,,penalti,RSSSF
+2018-19-0023,Notwane FC,Emanuel Sekwena,90,,normal,RSSSF
+2018-19-0023,Miscellaneous,Sadiki Takunda,28,,normal,RSSSF
+2018-19-0023,Miscellaneous,Mooketsi Gareonne,80,,normal,RSSSF
+2023-24-0001,TAFIC,Vincent Lekorwe,,,normal,RSSSF
+2023-24-0001,Orapa United,Mpho Kgaswane,45,,normal,RSSSF
+2023-24-0004,Township Rollers,Segolame Boy,14,,normal,RSSSF
+2023-24-0004,Township Rollers,Edwin Moalosi,90,,normal,RSSSF
+2023-24-0007,Police XI,Oarabile Sekwai,31,,normal,RSSSF
+2023-24-0007,Sua Flamingoes,Botshelo Mafoko,44,,normal,RSSSF
+2023-24-0008,Jwaneng Galaxy,Gilbert Baruti,30,,normal,RSSSF
+2023-24-0008,Jwaneng Galaxy,Daniel Msendami,,,normal,RSSSF
+2023-24-0027,Jwaneng Galaxy,Daniel Msendami,83,,normal,RSSSF
+2023-24-0035,Eleven Angels,Daniel Msendami,11,,normal,RSSSF
+2023-24-0035,Eleven Angels,Ofentse Mbaiwa,28,,normal,RSSSF
+2023-24-0035,Jwaneng Galaxy,Gift Moyo,8,,normal,RSSSF
+2023-24-0035,Jwaneng Galaxy,Gift Moyo,57,,normal,RSSSF
+2023-24-0035,Jwaneng Galaxy,Daniel Msendami,11,,normal,RSSSF
+2023-24-0035,Jwaneng Galaxy,Thabang Sesinyi,62,,penalti,RSSSF
+2023-24-0035,Jwaneng Galaxy,Thabang Sesinyi,73,,normal,RSSSF
+2023-24-0035,Jwaneng Galaxy,Cleopas Dube,91,,normal,RSSSF

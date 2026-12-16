@@ -93,8 +93,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 16 | 16 |  | Gana (GHA) | `gha-1` | pronto |
 | 17 | 17 |  | Guiné (GUI) | `gui-1` | pronto |
 | 18 | 18 | 118 | Mauritânia (MTN) | `mtn-1` | pronto |
-| 19 | 18 | 139 | Botsuana (BOT) | `bot-1` | **próximo** |
-| 20 | 20 |  | Senegal (SEN) | `sen-1` |  |
+| 19 | 18 | 139 | Botsuana (BOT) | `bot-1` | pronto |
+| 20 | 20 |  | Senegal (SEN) | `sen-1` | **próximo** |
 | 21 | 21 | 42 | Camarões (CMR) | `cmr-1` | pronto |
 | 22 | 21 | 115 | Quênia (KEN) | `ken-1` |  |
 | 23 | 23 | 89 | Uganda (UGA) | `uga-1` |  |
@@ -150,7 +150,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `cgo-1` Congolês | 53 (1961–2025) | 3.290 | 93 | "Coleta Congo (cgo-1)..." (16/12; teste OK) | sim (16/12) |
 | `zam-1` Zambiano | 65 (1962–2025/26) | 7.523 | 72 | "Coleta Zâmbia (zam-1)..." (16/12; teste OK) | sim (16/12) |
 | `gui-1` Guineense | 55 (1965–2025/26) | 3.271 | 40 | "Coleta Guiné (gui-1)..." (16/12; teste OK) | sim (16/12) |
-| `mtn-1` Mauritano | 47 (1976–2025/26) | 3.794 | 57 | pronto em 16/12, sem commit (teste de carga OK) | não |
+| `mtn-1` Mauritano | 47 (1976–2025/26) | 3.794 | 57 | "Coleta Mauritânia (mtn-1)..." (16/12; teste OK) | sim (16/12) |
+| `bot-1` Botsuanês | 51 (1967–2025/26) | 5.568 | 51 | pronto em 16/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -197,8 +198,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (529901ab).
 13f. `mtn-1` (Mauritânia): escopo aprovado pelo Guilherme em 16/12 (1976 a 2025/26, 47 edições, todas com campeão; a
     lista da RSSSF = as Wikipédias; opção A em 2024/25: os convidados do Sudão entram). Pacote pronto em 16/12 (teste de
-    carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `bot-1`
-    (Botsuana): escopo antes.
+    carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (eed56045).
+13g. `bot-1` (Botswana): escopo aprovado pelo Guilherme em 16/12 (1967 a 2025/26, 51 edições, todas com campeão; opção
+    A nas duas decisões: a mini liga de 1999 entra com nota, 1967/1969/1970 entram sem jogos). Pacote pronto em 16/12
+    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois,
+    `sen-1` (Senegal): escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -456,6 +460,29 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Botswana (`bot-1`):**
+- **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato oficial, desde 1966, como a lista da RSSSF
+  (`tablesb/botschamp.html`): 51 títulos, de 1967 a 2025/26. Temporadas como as páginas: ano civil até 1999 e em 2003;
+  duas metades de 1999/2000 em diante (a lista usa o ano do fim: o "2000" é a 1999/00 ... o "2026" a 2025/26). Fora: a
+  liga da época colonial (Bechuanaland Union, 1949 a 1977), os anos sem campeão conhecido (1966, 1968, 1971 a 1977), a
+  2020/21 ("not held"), a 2026/27 (em andamento), as copas e as divisões de baixo.
+- **Decisões do Guilherme (16/12, opção A nas duas):** a "Mini League" de transição de 1999 entra, com a nota da RSSSF
+  ("this title may not be official"); 1967, 1969 e 1970 entram sem jogos, só com o campeão (Gaborone United).
+- Casos especiais: 2003 é a "Mini-League" depois da briga da BFA com a BOSA, com desempate do título (Fighters 2-1
+  Police); 2003/04 só tem uma tabela "reportada" (campeão e vice pela página: `ORDEM_FINAL`); 2015/16 teve desempate do
+  título (a federação: o título não pode vir só de jogos decididos fora de campo); 2019/20 abandonada pela covid (a
+  tabela do abandono vale); 2023/24 com 12 jogos "awarded 0-0 loss to both" (o leitor da bot-1 troca o "loss to both"
+  pelo "loss against both" do leitor comum); 2011/12 com os jogos do ogol (a RSSSF só traz a tabela).
+- Identidade pelas notas das páginas (ver `clubes_bot.py`); "Black Lions de Gaborone" leva a cidade (o Black Lions da
+  Jamaica está na jam-1: o carregador recusa nome repetido de outro país).
+- Pontos: 2-1-0 até 1992; 3-1-0 desde 1993 (a tabela do meio de 1996 e a de 1997). Artilheiros: só as 4 temporadas com
+  duas fontes (COD1-009).
+- ogol ("Botswana Premier League", `ogol.com.br/pais/botswana`): todos os jogos de 2009/10 a 2025/26 (nada antes; 2020/21
+  vazia). Wikipédia: a lista de campeões do artigo "Botswana Premier League" (51 de 51 iguais, mas copiada da RSSSF) e os
+  artigos de temporada em inglês (13) e em francês (21), 3ª fonte das tabelas.
+- Classificação incompleta com posições puladas (1994: "1. 2. 3. . 11. 12."): fica a posição da página
+  (`parcial_class`, como pede o GUI1-002).
 
 **Mauritânia (`mtn-1`):**
 - **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato nacional desde 1976, o primeiro com liga
@@ -791,6 +818,15 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Botswana):**
+- A 1ª divisão começa no título ("Castle Super League", "St Louis Premier League", "Mascom Premier League", "Premier
+  League", "FNB Premiership", "Mini League", "Mini-League 2003", "Castle League"); de 2009/10 em diante o topo repete os
+  títulos num índice: vale o último dos 30 primeiros. Acaba nas copas ("Coca Cola Cup", "Orange FA Cup", "Mascom Top-8",
+  "Challenge Cup"), na 2ª e na 3ª divisões ("First Division", "Regional Leagues") e na repescagem com a 2ª divisão
+  ("Promotion/Relegation Playoffs", "Promotion Playoffs to First Division").
+- A nota da tabela "Relegation Playoff: Comets, Centre Chiefs" (2003/04) parecia título de fase: a edição a manda para a
+  fase única (`Edicao.fases`). A RSSSF põe a tabela final no topo e no fim da página.
 
 **RSSSF (Mauritânia):**
 - A 1ª divisão começa no título ("Championnat national de 1ère division", "Championnat National de Première Division";

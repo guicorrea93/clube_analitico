@@ -1418,3 +1418,55 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** `bot-1` (Botsuana), depois da decisão do Guilherme sobre o escopo.
 
 País novo: Mauritânia (MTN).
+
+## Recado de fim de coleta — bot-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `bot-1` (Campeonato Botsuanês), 51 edições de 1967 a 2025/26, todas com campeão; 5.568 jogos
+   (RSSSF, e os 240 de 2011/12 do ogol; 31 decididos fora de campo, 14 só com o vencedor, 15 empates sem placar, 18
+   abandonados, 7 não jogados); 14.515 gols, 359 com autor; 0 cartões; 51 clubes, todos novos; artilheiros em 4
+   temporadas (só os de duas fontes: a página da RSSSF e a Wikipédia, como no COD1-009). Fontes: RSSSF (lista de
+   campeões, sem vice; páginas de 1980 a 1999 em parte dos anos e de cada temporada de 1999/2000 em diante), ogol
+   ("Botswana Premier League": todos os jogos de 2009/10 a 2025/26, data e placar para conferir; a base de 2011/12),
+   Wikipédia (a lista de campeões do artigo "Botswana Premier League", 51 de 51 iguais, mas copiada da RSSSF; 13 artigos
+   de temporada em inglês e 21 em francês, 3ª fonte das tabelas).
+2. **Commit:** o deste recado (`Coleta Botswana (bot-1): 51 edições, 5.568 jogos`).
+3. **Teste de carga:** `bot-1: 51 edições, 5568 jogos, 51 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `bot-1`; **país novo: BOT (Botswana, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil até 1999 e em 2003; duas metades de 1999/2000 em diante;
+   - **pontos**: 2-1-0 até 1992; 3-1-0 desde 1993;
+   - **24 edições "sem jogos"** (15 só com o campeão, 1980 e 1981 com o campeão e o vice, 1990, 1993 e 1994 com a
+     classificação incompleta, 1988, 1992, 1997 e 1998 só com a tabela final) e **5 com "jogos incompletos"** (1999,
+     1999/00, 2003, 2003/04, 2004/05);
+   - **1994:** a classificação incompleta pula posições (1º, 2º, 3º, 11º e 12º, como a página): o painel não pode
+     renumerar;
+   - **desempates do título:** 2003 (Mogoditshane Fighters 2-1 Police XI, depois da mini liga) e 2015/16 (Township
+     Rollers 5-1 Mochudi Centre Chiefs: o Chiefs terminou 1 ponto à frente na tabela);
+   - nome que já existia no banco leva a cidade: "Black Lions de Gaborone" (o Black Lions da Jamaica está na jam-1).
+5. **Decisões tomadas:**
+   - escopo: o campeonato oficial de 1967 a 2025/26, como a lista da RSSSF (aprovado pelo Guilherme em 16/12); fora a
+     liga da época colonial (1949 a 1977), os anos sem campeão conhecido (1966, 1968, 1971 a 1977), a 2020/21 (não teve
+     campeonato), a 2026/27 (em andamento), as copas e as divisões de baixo;
+   - decisões do Guilherme (16/12, opção A nas duas): a mini liga de transição de 1999 entra, com a nota da RSSSF ("this
+     title may not be official"); 1967, 1969 e 1970 entram sem jogos;
+   - 2003/04: a página só traz uma tabela "reportada", com 20 a 22 jogos por clube; o campeão (BDF XI) e o vice (Police
+     XI) são os que ela dá abaixo; o Jwaneng Comets caiu na repescagem;
+   - 2023/24: 12 jogos com derrota por 0-0 para os dois ("awarded 0-0 loss to both", rodadas 13 e 14 boicotadas);
+   - identidade pelas notas das páginas: Extension Gunners = LCS Gunners = Lobtrans Gunners; Gilport Lions = BMC;
+     Police XI = Wonder Sporting; Molepolole City Stars = Sharps Shooting Stars; MR Highlanders = BR Highlanders; Security
+     Systems = Tsholofelo Rolling Boys; Union Flamengo Santos = Gabane Santos; Mochudi Centre Chiefs = Pitse Centre
+     Chiefs; separados: Orapa Wanderers e Orapa United (fusão de 2012 = clube novo), Boteti e Mokgosi Young Fighters;
+   - "Tafic lost 2-3" (2003, sem o adversário) fica de fora;
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos de 1967 a 1998 (só o campeão ou a tabela; a RSSSF não tem página da maioria
+   dos anos) e parte dos de 1999 a 2004/05 (fonte que resolveria: o arquivo da BFA ou a imprensa de Gaborone, Mmegi e
+   Daily News); o vice dos anos sem tabela; parte dos autores dos gols e os cartões.
+7. **Onde a revisão deve olhar primeiro:** 2003/04 (a tabela reportada e o campeão em 1º pela página); 2011/12 (os jogos
+   do ogol: seis clubes não fecham com a tabela da RSSSF por 1 a 4 gols); 1999/00 (placares incertos; a tabela final é a
+   classificação); 2015/16 e 2003 (os desempates do título); 1994 (as posições puladas); a identidade dos clubes
+   renomeados.
+8. **Próxima competição:** `sen-1` (Senegal), depois da decisão do Guilherme sobre o escopo.
+
+País novo: Botswana (BOT).
