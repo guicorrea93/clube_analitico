@@ -91,8 +91,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 14 | 14 |  | Congo (CGO) | `cgo-1` | pronto |
 | 15 | 15 |  | Zâmbia (ZAM) | `zam-1` | pronto |
 | 16 | 16 |  | Gana (GHA) | `gha-1` | pronto |
-| 17 | 17 |  | Guiné (GUI) | `gui-1` | **próximo** |
-| 18 | 18 | 118 | Mauritânia (MTN) | `mtn-1` |  |
+| 17 | 17 |  | Guiné (GUI) | `gui-1` | pronto |
+| 18 | 18 | 118 | Mauritânia (MTN) | `mtn-1` | **próximo** |
 | 19 | 18 | 139 | Botsuana (BOT) | `bot-1` |  |
 | 20 | 20 |  | Senegal (SEN) | `sen-1` |  |
 | 21 | 21 | 42 | Camarões (CMR) | `cmr-1` | pronto |
@@ -148,7 +148,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `civ-1` Marfinense | 67 (1960–2025/26) | 5.007 | 58 | "Coleta Costa do Marfim (civ-1)..." (15/12; teste OK) | sim (16/12) |
 | `lby-1` Líbio | 54 (1963/64–2025/26) | 5.859 | 76 | "Coleta Líbia (lby-1)..." (16/12; teste OK) | sim (16/12) |
 | `cgo-1` Congolês | 53 (1961–2025) | 3.290 | 93 | "Coleta Congo (cgo-1)..." (16/12; teste OK) | sim (16/12) |
-| `zam-1` Zambiano | 65 (1962–2025/26) | 7.523 | 72 | pronto em 16/12, sem commit (teste de carga OK) | não |
+| `zam-1` Zambiano | 65 (1962–2025/26) | 7.523 | 72 | "Coleta Zâmbia (zam-1)..." (16/12; teste OK) | sim (16/12) |
+| `gui-1` Guineense | 55 (1965–2025/26) | 3.271 | 40 | pronto em 16/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -189,7 +190,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     no fim de `docs/coleta/pedidos-africa.md`); no GitHub (d85d18d2).
 13d. `zam-1` (Zâmbia): escopo aprovado pelo Guilherme em 16/12 (1962 a 2025/26, 65 edições, todas com campeão; a lista
     da RSSSF = Wikipédia). Pacote pronto em 16/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`);
-    commit e push com o ok do Guilherme. Depois, `gui-1` (Guiné): escopo antes.
+    no GitHub (882db7c4).
+13e. `gui-1` (Guiné): escopo aprovado pelo Guilherme em 16/12 (1965 a 2025/26, 55 edições: 54 campeões da lista da
+    RSSSF e 1997 cancelado; a RSSSF vale onde a Wikipédia diverge; 2004 com o Fello Star). Pacote pronto em 16/12 (teste
+    de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `mtn-1`
+    (Mauritânia): escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -447,6 +452,23 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Guiné (`gui-1`):**
+- **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato nacional desde a independência, de 1965 a
+  2025/26 ("Championnat National", "Ligue 1"), como a lista da RSSSF (`guineachamp.html`, "since independence"): 54
+  títulos e 1997 ("championship cancelled"). Temporadas como as páginas: o "1988" da lista é a 1987/88, o "2005" a
+  2004/05, o "2013" a 2012/13. Fora: o campeonato de antes da independência (1937 a 1957), os anos sem campeonato (1973
+  a 1977, 1999), a copa, a supercopa e as divisões de baixo.
+- **Decisões do Guilherme (16/12):** onde a Wikipédia en diverge (1965, 1970, 1982; e os títulos de 1969 e 1973 a 1977,
+  anos sem edição na RSSSF), vale a RSSSF, com nota (como a D-44); 2004 (sem campeonato) entra sem jogos, com o Fello
+  Star, vencedor da copa e campeão pela federação (a RSSSF o conta).
+- Identidade: Conakry II = Hafia FC, Conakry I = AS Kaloum Star (a lista da RSSSF); o Conakry 2e arrondissement (campeão
+  de 1970) é separado. Nomes que já existiam no banco levam a cidade: "Satellite FC de Conakry", "Milo FC de Kankan",
+  "FC Renaissance de Conakry".
+- Pontos: 2-1-0 até 1992; 3-1-0 desde 1998. Artilheiros: só as 5 temporadas com duas fontes (a página da RSSSF e a lista
+  "Top goalscorers" da Wikipédia; COD1-009).
+- O ogol não tem a liga. Wikipédia en: a lista de campeões do artigo da liga (53 de 53 casadas; 3 divergem, as da
+  decisão) e 6 artigos de temporada (2015/16 a 2019/20, 2022/23), a 3ª fonte das tabelas.
 
 **Zâmbia (`zam-1`):**
 - **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato nacional de 1962 a 2025/26 ("Northern
@@ -743,6 +765,19 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Guiné):**
+- A 1ª divisão começa no título ("Championnat National de 1ère Division", "Championnat National de Ligue 1 [patrocinador]",
+  "Ligue 1", "Championship 2005", "Superdivision" em 1998; sem título, logo depois do cabeçalho "Guinea 1999/2000"); de
+  2009/10 em diante o topo repete os títulos num índice ("Ligue 1 / Coupe Nationale / Ligue 2 / Championnat National de
+  Ligue 1"): vale o último dos 30 primeiros. Acaba nas copas ("Coupe Nationale", "Cup Tournaments", "Cup Final",
+  "Super Coupe"), na 2ª divisão ("Championnat National de Ligue 2") ou nas regionais.
+- 1998 a 2006: grupos ("Poule A", "Groupe A") e fase final ("Super Division", "Second Stage", "Playoffs", "Final Stage").
+  As tabelas com a cidade acentuada entre colchetes ("[Labé]", "[Boké]") viram parênteses no `linhas` (sem isso a linha
+  da tabela não era lida).
+- Classificação só com a ordem e os pontos (`Edicao.parcial`) em 2004/05, 2007, 2008 e 2008/09; só o campeão
+  (`SO_CAMPEAO`) de 1998 a 2003. A cidade entre colchetes dessas linhas ("19 pts [Conakry] Champions") sai da observação.
+- Abandonados com o placar que valeu: "result stood" e "3-0 awarded" na linha "abd" vão pelo `CONSERTA_TEXTO`.
 
 **RSSSF (Zâmbia):**
 - A 1ª divisão começa no título ("National Football League", "Premier League", "Konkola Copper Mines Premier League",

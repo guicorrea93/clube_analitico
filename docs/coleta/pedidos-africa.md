@@ -1318,3 +1318,51 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** `gui-1` (Guiné), depois da decisão do Guilherme sobre o escopo.
 
 País novo: Zâmbia (ZAM).
+
+## Recado de fim de coleta — gui-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `gui-1` (Campeonato Guineense), 55 edições de 1965 a 2025/26: 54 com campeão e 1997 (cancelado,
+   sem campeão); 3.271 jogos (todos da RSSSF; 45 só com o vencedor, 23 decididos fora de campo, 20 empates sem placar,
+   11 abandonados, 11 não jogados); 6.544 gols, 23 com autor; 0 cartões; 40 clubes, todos novos; artilheiros em 5
+   temporadas (só os de duas fontes: a página da RSSSF e a Wikipédia, como no COD1-009). Fontes: RSSSF (lista de
+   campeões, sem vice; páginas de 1968/69, 1987/88, 1992 e de 1998 em diante), Wikipédia em inglês (lista de campeões, 53
+   casadas, 3 divergem; 6 artigos de temporada como 3ª fonte das tabelas). O ogol não tem a liga.
+2. **Commit:** o deste recado (`Coleta Guiné (gui-1): 55 edições, 3.271 jogos`).
+3. **Teste de carga:** `gui-1: 55 edições, 3271 jogos, 40 clubes novos -> OK` (numa cópia do banco de 16/12, que já tem a
+   zam-1).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `gui-1`; **país novo: GUI (Guiné, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil até 2008 (fora 1967/68, 1968/69, 1987/88, 1999/00 e 2004/05, de duas metades, como as
+     páginas), duas metades de 2008/09 em diante;
+   - **pontos**: 2-1-0 até 1992; 3-1-0 desde 1998;
+   - **25 edições "sem jogos"** (só o campeão: 1965 a 1996, fora 1968/69 e 1992, e 2004), 1992 só com a tabela final,
+     1968/69 só com a final e **8 com "jogos incompletos"** (1998, 1999/00, 2001 a 2003, 2004/05, 2007, 2008);
+   - nomes que já existiam no banco levam a cidade: "Satellite FC de Conakry" (o de Abidjan está na civ-1), "Milo FC de
+     Kankan", "FC Renaissance de Conakry".
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional desde a independência, de 1965 a 2025/26, como a lista da RSSSF (aprovado pelo
+     Guilherme em 16/12); fora o campeonato de antes da independência (1937 a 1957), os anos sem campeonato (1973 a 1977,
+     1999), a copa, a supercopa e as divisões de baixo;
+   - onde a Wikipédia diverge (1965, 1970, 1982; e os títulos de 1969 e 1973 a 1977, sem edição na RSSSF), vale a RSSSF,
+     com nota (decisão do Guilherme, 16/12, como a D-44);
+   - 2004: sem campeonato; o Fello Star (vencedor da copa) é o campeão pela federação, edição sem jogos (decisão do
+     Guilherme, 16/12); 2019/20: abandonado depois da metade, o Horoya AC campeão pela federação (tabela do abandono);
+   - identidade: Conakry II = Hafia FC, Conakry I = AS Kaloum Star (a lista da RSSSF); Conakry 2e arrondissement (1970)
+     separado; CO Coyah = Académie SOAR (renomeado); Baraka SSG e AS Baraka Djoma separados (fusão de 2008);
+   - 2008: o AS Kaloum Star foi excluído, com os jogos anulados (os 4 que a página marca "(?!)" também);
+   - 6 consertos de texto com motivo (`CONSERTA_TEXTO`): 3 abandonados com o placar que valeu ou que foi dado, um "bt"
+     trocado (2006, Kamsar x Soumba, pela tabela dos dois), uma alternativa da própria página ("or 0-1?", 2010/11) e uma
+     nota partida em duas linhas (2008);
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos de 1965 a 1996 (só o campeão; a RSSSF não tem página) e a maior parte dos de
+   1998 a 2008 (fonte que resolveria: o arquivo da FGF ou a imprensa de Conakry); o vice dos anos sem tabela; os
+   autores dos gols (quase nenhum) e os cartões.
+7. **Onde a revisão deve olhar primeiro:** 2006 (grupos + fase final, muitos jogos sem placar; a classificação abre com a
+   tabela da fase final); 2008/09 (classificação só com os pontos; Espoir de Labé por 1 gol); 2009/10 (AS Baté Nafadji
+   por 1 gol); 2017/18 (Hafia FC x Fello Star: a Wikipédia confirma a tabela); o mando repetido de 2012/13 a 2014/15, que
+   é da página; 2004/05 e 2008 (os rebaixados ficam fora da classificação incompleta).
+8. **Próxima competição:** `mtn-1` (Mauritânia), depois da decisão do Guilherme sobre o escopo.
+
+País novo: Guiné (GUI).

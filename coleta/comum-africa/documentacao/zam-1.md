@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 7523 (7486 com placar); **gols:** 15418; **gols com autor:** 12745 (83%); **cartões:** 0.
 - **Clubes:** 72; **artilheiros:** 20 edições com artilheiro (29 linhas, com empates).
 - **Classificação final:** 65 edições; **tabelas publicadas guardadas para conferência:** 619 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** 882db7c4.
 - **Observação da competição:** Campeonato nacional da Zâmbia de 1962 a 2025/26, como a lista de campeões da RSSSF (National Football League, Premier League, Super League): ano civil até 2019, duas metades de 2019/20 em diante. Sem a liga da Rodésia e Niassalândia de 1961 e os campeonatos regionais de antes de 1962.
 
 ## 2. Edições, fontes e regras

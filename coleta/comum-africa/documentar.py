@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -299,6 +299,23 @@ PENDENCIAS: dict[str, list[str]] = {
         "tabela). O ogol não tem a liga; a Wikipédia en dá os campeões por clube (65 de 65 iguais).",
         "Identidade a conferir: Nkana = Nkana Red Devils = Rhokana United; Green Buffaloes = Zambia Army; City of Lusaka e "
         "Lusaka City Council separados; o \"Dynamos\" de 1993 é o Power Dynamos (o Lusaka Dynamos subiu para 1994).",
+    ],
+    "gui-1": [
+        "1965 a 1996 (fora 1968/69 e 1992): só o campeão (a RSSSF não tem página do ano; 1968/69 só com a final, 1992 só "
+        "com a tabela final, 1987/88 com uma tabela do meio da temporada). Fonte que resolveria: o arquivo da FGF, o "
+        "Horoya (jornal) ou a imprensa de Conakry.",
+        "1998 a 2008: jogos incompletos (os do Satellite FC, algumas rodadas) e tabelas só com os pontos; de 1998 a 2003 a "
+        "classificação é só o campeão; 2004/05, 2007, 2008 e 2008/09 com a classificação incompleta (só a ordem e os "
+        "pontos). 2004: sem campeonato, o Fello Star campeão pela federação (decisão do Guilherme, 16/12).",
+        "Divergências que ficam (sem terceira fonte): 2008/09 Espoir de Labé (1 gol), 2009/10 AS Baté Nafadji (1 gol), "
+        "2017/18 Hafia FC x Fello Star (a Wikipédia confirma a tabela).",
+        "Campeões em que a Wikipédia en diverge (1965, 1970, 1982; e os títulos de 1969 e 1973 a 1977, anos sem campeonato "
+        "na RSSSF): vale a RSSSF (decisão do Guilherme, 16/12, como a D-44). Artilheiros só nas 5 temporadas com duas "
+        "fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum. O ogol não tem a liga.",
+        "Identidade a conferir: Conakry II = Hafia FC, Conakry I = AS Kaloum Star (o Conakry 2e arrondissement de 1970 "
+        "separado); CO Coyah = Académie SOAR; Renaissance FC = FC Renaissance de Conakry; Baraka SSG e AS Baraka Djoma "
+        "separados (fusão de 2008); Atlético Coléah e Eléphant Coléah separados. 2008: o AS Kaloum Star excluído, com os "
+        "jogos anulados (os 4 \"(?!)\" também).",
     ],
 }
 

@@ -1,0 +1,16 @@
+{
+ "slug": "gui-1",
+ "nome": "Campeonato Guineense",
+ "nome_curto": "Guineense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "GUI",
+ "pais_nome": "Guiné",
+ "regiao": null,
+ "confederacao": "CAF",
+ "rotulo_painel": "Guineense",
+ "menu_painel": "Guiné · 1ª divisão",
+ "do_painel": "do Campeonato Guineense",
+ "o_painel": "o Campeonato Guineense",
+ "observacao": "Campeonato nacional da Guiné de 1965 a 2025/26, como a lista de campeões da RSSSF (Championnat National, Ligue 1): 54 campeões e 1997 cancelado. Sem o campeonato de antes da independência (1937 a 1957); 1973 a 1977 e 1999 não tiveram campeonato; 2004 não teve, e o Fello Star, vencedor da copa, é o campeão pela federação."
+}

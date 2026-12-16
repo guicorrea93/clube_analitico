@@ -22,7 +22,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Marfinense | 67 (1960–2025/26) | 35 | 5007 | 218 | 0 | 58 | 23 / 5 | sim | 1127f788 | 23 | [civ-1](civ-1.md) |
 | Campeonato Líbio | 54 (1963/64–2025/26) | 8 | 5859 | 6 | 0 | 76 | 29 / 6 | sim | cc1fde25 | 20 | [lby-1](lby-1.md) |
 | Campeonato Congolês | 53 (1961–2025) | 21 | 3290 | 300 | 0 | 93 | 14 / 0 | sim | d85d18d2 | 0 | [cgo-1](cgo-1.md) |
-| Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7523 | 12745 | 0 | 72 | 24 / 1 | não | — | 0 | [zam-1](zam-1.md) |
+| Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7523 | 12745 | 0 | 72 | 24 / 1 | sim | 882db7c4 | 0 | [zam-1](zam-1.md) |
+| Campeonato Guineense | 55 (1965–2025/26) | 27 | 3271 | 23 | 0 | 40 | 16 / 3 | não | — | 0 | [gui-1](gui-1.md) |
 
 ## Pendências de todas as competições
 
@@ -119,6 +120,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **zam-1:** Mando repetido na própria página em 1972 e 1999 (a página lista assim; não muda a tabela).
 - **zam-1:** Autores dos gols em boa parte dos jogos de 2000 em diante; cartões, nenhum. A lista da RSSSF não tem vice (sai da tabela). O ogol não tem a liga; a Wikipédia en dá os campeões por clube (65 de 65 iguais).
 - **zam-1:** Identidade a conferir: Nkana = Nkana Red Devils = Rhokana United; Green Buffaloes = Zambia Army; City of Lusaka e Lusaka City Council separados; o "Dynamos" de 1993 é o Power Dynamos (o Lusaka Dynamos subiu para 1994).
+- **gui-1:** 1965 a 1996 (fora 1968/69 e 1992): só o campeão (a RSSSF não tem página do ano; 1968/69 só com a final, 1992 só com a tabela final, 1987/88 com uma tabela do meio da temporada). Fonte que resolveria: o arquivo da FGF, o Horoya (jornal) ou a imprensa de Conakry.
+- **gui-1:** 1998 a 2008: jogos incompletos (os do Satellite FC, algumas rodadas) e tabelas só com os pontos; de 1998 a 2003 a classificação é só o campeão; 2004/05, 2007, 2008 e 2008/09 com a classificação incompleta (só a ordem e os pontos). 2004: sem campeonato, o Fello Star campeão pela federação (decisão do Guilherme, 16/12).
+- **gui-1:** Divergências que ficam (sem terceira fonte): 2008/09 Espoir de Labé (1 gol), 2009/10 AS Baté Nafadji (1 gol), 2017/18 Hafia FC x Fello Star (a Wikipédia confirma a tabela).
+- **gui-1:** Campeões em que a Wikipédia en diverge (1965, 1970, 1982; e os títulos de 1969 e 1973 a 1977, anos sem campeonato na RSSSF): vale a RSSSF (decisão do Guilherme, 16/12, como a D-44). Artilheiros só nas 5 temporadas com duas fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum. O ogol não tem a liga.
+- **gui-1:** Identidade a conferir: Conakry II = Hafia FC, Conakry I = AS Kaloum Star (o Conakry 2e arrondissement de 1970 separado); CO Coyah = Académie SOAR; Renaissance FC = FC Renaissance de Conakry; Baraka SSG e AS Baraka Djoma separados (fusão de 2008); Atlético Coléah e Eléphant Coléah separados. 2008: o AS Kaloum Star excluído, com os jogos anulados (os 4 "(?!)" também).
 
 ## Próximas competições
 
