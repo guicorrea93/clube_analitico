@@ -164,7 +164,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **16/12: `chi-2` coletada (escopo A, ok do Guilherme em 16/12).** No GitHub (7b851971). Recado no fim de `pedidos-sulamerica.md`. Próxima: `per-2` (escopo antes).
 - **16/12: `per-2` coletada (escopo A, ok do Guilherme em 16/12; anos com dois campeões em duas edições).** No GitHub (48e96788). Recado no fim de `pedidos-sulamerica.md`. Próxima: `bol-2` (escopo antes).
 - **16/12: `bol-2` coletada (escopo A, ok do Guilherme em 16/12; todas as fases da Copa Simón Bolívar, opção 1 do 16/12).** No GitHub (f6d78125). Recado no fim de `pedidos-sulamerica.md`. Com ela a fase 3 (2ªs divisões) fica completa na região. Próxima: fase 4, pela Argentina (escopo com o Guilherme antes).
-- **16/12: `arg-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA; a letra a da fase 4 vai na região inteira antes das letras b e c).** Recado no fim de `pedidos-sulamerica.md`. Próxima: perguntar ao Guilherme se a Argentina segue com a 4ª divisão (Primera C) ou se passa ao 3º nível do Uruguai.
+- **16/12: `arg-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA; a letra a da fase 4 vai na região inteira antes das letras b e c).** No GitHub (5a2fdd07). Recado no fim de `pedidos-sulamerica.md`. Próxima: perguntar ao Guilherme se a Argentina segue com a 4ª divisão (Primera C) ou se passa ao 3º nível do Uruguai (ele escolheu o Uruguai).
+- **16/12: `uru-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1913-2026).** Recado no fim de `pedidos-sulamerica.md`. Ficou para trás a Colômbia (10º, antes do Uruguai no ranking): levantar o 3º nível colombiano (escopo antes) e depois o Equador.
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -190,7 +191,7 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | pronta `bol-2` (16/12) |
 
 **Fase 4 (decisão de 16/12):** a letra a (3ª divisão e abaixo) na região inteira, pelo ranking, antes das letras b
-(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). A Copa de la Liga Profesional (2020-2024) e
+(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: falta (pulada; é a próxima). A Copa de la Liga Profesional (2020-2024) e
 a Supercopa Argentina ficam para a letra b.
 
 Fases 1 e 2 terminadas na região. Antes da fase 3: fechar a D5b (abaixo) no que tiver fonte acessível; o que depender de
@@ -463,6 +464,15 @@ abaixo são o histórico; o que está em aberto é esta lista.
       homônimos que as regras de cima mandam para o clube errado (Talleres = Remedios de Escalada; Brown = Adrogué;
       Estudiantes = Buenos Aires; Central Córdoba = Rosario; "A. de Quilmes" = Argentino de Quilmes); "III" vira
       "(terceiro time)". Pendências na ficha (`documentacao/arg-3.md`).
+    - **`uru-3` PRONTA (16/12/2026; fase 4 letra a; escopo A, ok do Guilherme em 16/12).** O 3º nível de cada época,
+      1913-2026, uma edição por título das listas da RSSSF (`uruexchamp.html`: División Extra 1913-1941; `uru3champ.html`:
+      Intermedia 1942-1971 e Segunda División Amateur e sucessoras de 1972 em diante; baixadas em
+      `data/coleta/uru-3/rsssf/` com as páginas `uru3-*` de 1999 a 2008/09). Fora: OFI e Divisional D. Código em
+      `coleta/uru-3/`: copiado da uru-2 (mesmas páginas anuais). Números: 111 edições (81 sem jogos, 1913-1995), 2.840
+      jogos (1996-2026), 12 clubes novos, 7.260 gols com autor. `clubes_uru3.py` encadeia o da uru-2 pelo caminho do
+      arquivo; a limpeza de módulos do clubes_uru2 tirava os da uru-3 em importação (guardados e devolvidos); `_base` tira
+      os prefixos formais das listas ("C:A:", "Club Social y Deportivo", "F.C."). Huracán = Paso de la Arena (1954 em
+      diante); Italiano = Deportivo Italiano (1990 em diante). Pendências na ficha (`documentacao/uru-3.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

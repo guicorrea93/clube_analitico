@@ -2310,3 +2310,30 @@ ven-1.
    com clubes do Grupo A); os campeões antigos com "II", "III" e "A"/"B"/"C" (times reservas e terceiros times).
 8. **Próxima competição:** pergunta ao Guilherme: a Argentina segue com a 4ª divisão (Primera C) antes, ou a letra a passa
    ao 3º nível do próximo país (Uruguai)?
+
+## Recado de fim de coleta — uru-3 — 16/12/2026
+
+1. **O que foi feito:** 3º nível uruguaio (`uru-3`), fase 4 do plano, letra a (escopo A, ok do Guilherme em 16/12): o 3º
+   nível de cada época, de 1913 a 2026: División Extra (1913-1941), Divisional Intermedia (1942-1971) e Segunda División
+   Amateur e sucessoras (1972 em diante: Primera C, Liga Metropolitana Amateur, Segunda Divisional B Amateur, Primera
+   Divisional Amateur, Tercera Divisional). 111 edições, uma por título das listas da RSSSF (`uruexchamp.html` e
+   `uru3champ.html`). 2.840 jogos (1996-2026), 12 clubes novos, 7.260 gols com autor. Fontes: RSSSF (páginas `uru3-*` de
+   1999 a 2008/09, baixadas agora; a seção do 3º nível das páginas anuais da uru-1 em 1994, 1996-1998 e de 2009/10 em
+   diante).
+2. **Commit:** o deste recado (`Coleta 3º nível uruguaio (uru-3): 111 edições, 2.840 jogos`).
+3. **Teste de carga:** OK nos dois testes (12 clubes novos: Coraceros Polo Club, Los Gorriones, Deportivo LSM, Deportivo
+   Italiano de Montevideo e os campeões antigos da División Extra).
+4. **Pedidos ao banco/painel (agente 1):** carregar `uru-3` (`tipo` liga, `nivel` 3). Nenhum outro pacote mudou. 81
+   edições sem jogos (1913-1995).
+5. **Decisões:** escopo A. Fora: os torneios do interior (OFI) e a Divisional D e as Extras de 1942 em diante (4º nível).
+   Calendário europeu de 2007/08 a 2015/16 (a lista põe o ano do fim). 2009/10: o Basáñez foi desclassificado (jogos
+   anulados). 2021: as tabelas da Segunda Fase somam a Primera Fase (pontos ajustados) e ficam fora da conferência.
+   Identidade: "Huracán" de 1954 em diante = Huracán de Paso de la Arena; "Italiano" de 1990 em diante = Deportivo Italiano
+   (o Sportivo Italiano, campeão de 1985, é outro clube).
+6. **O que não deu (limite de fonte):** sem jogos de 1913 a 1995; 1996 sem as rodadas 1 e 2; sem segunda fonte do
+   campeão. 2026: falta a última rodada do Torneo Final e o Segundo Ascenso. Conferência: 14 edições fecham, 15 com
+   divergência de 1 gol ou 1 jogo, 82 sem tabela.
+7. **Onde a revisão deve olhar primeiro:** Deportivo Italiano x Sportivo Italiano; o Huracán dos anos antigos; os campeões
+   da División Extra (clubes novos "de Montevideo" sem outra fonte).
+8. **Próxima competição:** a Colômbia (10º no ranking, antes do Uruguai) ficou para trás: levantar o 3º nível colombiano
+   (escopo antes); depois o Equador.

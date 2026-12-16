@@ -23,8 +23,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4259 | 2670 | 0 | 147 | 16 / 9 | sim | 1cc43352 | 24 | [ven-2](ven-2.md) |
 | Segunda Divisão Chilena | 89 (1935–2026) | 19 | 14187 | 6407 | 0 | 80 | 37 / 30 | não | 7b851971 | 0 | [chi-2](chi-2.md) |
 | Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4525 | 2484 | 0 | 148 | 17 / 12 | sim | 48e96788 | 0 | [per-2](per-2.md) |
-| Segunda Divisão Boliviana | 38 (1989–2026) | 9 | 2485 | 957 | 0 | 220 | 17 / 7 | sim | f6d78125 | 0 | [bol-2](bol-2.md) |
-| Terceira Divisão Argentina | 139 (1900–2026) | 97 | 14339 | 167 | 0 | 107 | 19 / 21 | não | — | 0 | [arg-3](arg-3.md) |
+| Segunda Divisão Boliviana | 38 (1989–2026) | 9 | 2485 | 957 | 0 | 220 | 17 / 7 | sim | f6d78125 | 23 | [bol-2](bol-2.md) |
+| Terceira Divisão Argentina | 139 (1900–2026) | 97 | 14339 | 167 | 0 | 107 | 19 / 21 | sim | 5a2fdd07 | 0 | [arg-3](arg-3.md) |
+| Terceira Divisão Uruguaia | 111 (1913–2026) | 82 | 2840 | 7260 | 0 | 71 | 14 / 15 | não | — | 0 | [uru-3](uru-3.md) |
 
 ## Pendências de todas as competições
 
@@ -113,6 +114,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **arg-3:** Fora do escopo, a ver depois: o 3º nível do interior (Torneo del Interior, Argentino A, Federal A) como competição paralela; os Torneos Zonales de 1986/87-1992/93; o Torneo Apertura de 1986 da Primera C.
 - **arg-3:** 2026: falta a volta da final do reducido (até 19/12/2026). 2014 Grupo B: a classificação traz os clubes do Grupo A que jogaram o reducido do ano (que vai nessa edição).
 - **arg-3:** Segunda fonte do campeão só em 2012/13 e 2026 (ficha da Wikipédia); nos outros anos, só a lista da RSSSF.
+- **uru-3:** Coletada em 16/12/2026 (fase 4 do plano único, letra a: 3ª divisão do Uruguai; escopo A: o 3º nível de cada época, 1913-2026). Ainda não está no banco.
+- **uru-3:** Sem jogos de 1913 a 1995 (só o campeão; 1994 com as tabelas). 1996: a página começa na 3ª rodada. Sem segunda fonte do campeão (a Wikipédia em espanhol do 3º nível não foi baixada).
+- **uru-3:** Identidade a conferir: "Italiano" de 1990 em diante ficou como o Deportivo Italiano (o Sportivo Italiano, campeão de 1985, é outro); "Huracán" de 1954 em diante, o de Paso de la Arena.
+- **uru-3:** 2026: falta a última rodada do Torneo Final e o Segundo Ascenso (D-30).
+- **uru-3:** Fora do escopo: os torneios do interior (OFI) e a Divisional D (4º nível).
 
 ## Próximas competições
 

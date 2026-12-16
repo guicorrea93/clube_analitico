@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 14339 (14317 com placar); **gols:** 31869; **gols com autor:** 167 (1%); **cartões:** 0.
 - **Clubes:** 107; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 42 edições; **tabelas publicadas guardadas para conferência:** 1430 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** 5a2fdd07.
 - **Observação da competição:** 3º nível argentino de 1900 a 2026, com o nome de cada época: Tercera División (1900-1910), Segunda División (1911-1926), División Intermedia (1927-1932), Tercera División (1933-1949), Primera División Amateur (1950-1961), Segunda División (1962-1973), Primera División C (1974-1985) e Primera B Metropolitana (1986/87 em diante, os clubes diretamente filiados à AFA). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914 e 1919-1926; dois grupos em 2014. Jogos de 1986/87 em diante; antes, só o campeão. O 3º nível do interior (Torneo del Interior, Argentino A, Federal A) fica de fora.
 
 ## 2. Edições, fontes e regras
