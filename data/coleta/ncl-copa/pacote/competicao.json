@@ -1,0 +1,16 @@
+{
+ "slug": "ncl-copa",
+ "nome": "Coupe de Calédonie",
+ "nome_curto": "Coupe de Calédonie",
+ "tipo": "copa",
+ "nivel": null,
+ "pais": "NCL",
+ "pais_nome": "Nova Caledônia",
+ "regiao": null,
+ "confederacao": "OFC",
+ "rotulo_painel": "Coupe de Calédonie",
+ "menu_painel": "Nova Caledônia · Coupe de Calédonie",
+ "do_painel": "da Coupe de Calédonie",
+ "o_painel": "a Coupe de Calédonie",
+ "observacao": "A copa nacional da Nova Caledônia, desde 1954, aberta a todos os clubes (o campeão vai à 7ª fase da Copa da França). Não houve em 1955 nem em 2024; 2021 parou nas quartas (covid). De 1954 a 1998, só as finais; de 1999 em diante, a fase nacional (as eliminatórias das províncias ficam de fora)."
+}

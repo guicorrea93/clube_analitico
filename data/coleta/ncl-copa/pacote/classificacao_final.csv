@@ -1,0 +1,518 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1999,1,JS Traput,4,4,0,0,8,4,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1999,2,AS Auteuil,4,3,0,1,8,4,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1999,3,AS Magenta,3,2,0,1,4,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1999,4,AS Poum,3,1,1,1,5,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+1999,5,Wé-Luécilla,2,1,0,1,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1999,6,CA Saint-Louis,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1999,7,Thio Sport,2,1,0,1,1,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1999,8,Gaïtcha FC,2,1,0,1,0,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1999,9,CS Nékoué,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1999,10,JS Tiéta,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1999,11,US Pénélo-Cuaden,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1999,12,AS Mont-Dore,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1999,13,FC Koh,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1999,14,USC Nouméa,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1999,15,AS Tchambouène,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+1999,16,Étoile de Banoutr,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2000,1,AS Magenta,4,3,1,0,14,3,10,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2000,2,JS Traput,4,3,1,0,10,4,10,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2000,3,JS Baco,3,2,0,1,8,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2000,4,AS Mont-Dore,3,1,1,1,5,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2000,5,AS Poum,2,1,1,0,1,0,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2000,6,Gaïtcha FC,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2000,7,USC Nouméa,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2000,8,AC Canala,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2000,9,AC Thio,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2000,10,Coq d'Or,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2000,11,CS Nékoué,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2000,12,JS Ouvéa,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2000,13,Wé-Luécilla,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2000,14,AS Païta,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2000,15,Hienghène Sport,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2000,16,Wénéki,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2001,1,AS Magenta,4,4,0,0,14,4,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2001,2,AS Mont-Dore,4,3,0,1,11,5,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2001,3,Inter Bounatcha,3,1,1,1,8,11,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2001,4,USC Nouméa,3,0,2,1,4,5,2,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2001,5,JS Traput,2,1,1,0,1,1,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2001,6,JS Baco,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2001,7,AS Kunié,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2001,8,Thio Sport,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2001,9,RC Poindimié,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2001,10,AS Auteuil,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2001,11,CS Nékoué,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2001,12,US Pénélo-Cuaden,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2001,13,RS Koumac,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2001,14,Olympique Nouméa,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2001,15,ASLN Kouaoua,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2001,16,AS Ponoz,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002,1,AS Magenta,5,5,0,0,16,5,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2002,2,JS Ouvéa,5,4,0,1,15,11,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2002,3,AS Mont-Dore,4,3,0,1,10,4,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2002,4,Gaïtcha FC,4,3,0,1,9,6,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2002,5,USC Nouméa,3,2,0,1,5,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2002,6,AS Auteuil,3,2,0,1,4,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2002,7,Stade Koniambo,3,1,1,1,7,7,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2002,8,US Pénélo-Cuaden,2,0,1,1,3,7,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2002,9,Entente Gélima,2,1,0,1,8,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002,10,JS Baco,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002,11,JS Amoa,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002,12,AC Thio,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002,13,ASLN Kouaoua,2,1,0,1,0,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002,14,FC Koh,2,1,0,1,4,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002,15,AS Kirikitr,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002,16,Inter Bounatcha,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002,17,ACB Poya,1,0,1,0,5,5,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,18,AS Lössi,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,19,CS Traput,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,20,AO Népoui,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,21,CA Saint-Louis,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,22,Thio Sport,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,23,CS Nékoué,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,24,RC Poindimié,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,25,AS Poum,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,26,Entente du Sud,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,27,AS Wet,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,28,JS Tiéta,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002,29,AS Témala-Ouélisse,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,1,AS Magenta,5,5,0,0,16,5,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2002/03,2,JS Baco,5,3,1,1,10,4,10,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2002/03,3,AS Auteuil,4,3,1,0,12,4,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2002/03,4,Gaïtcha FC,4,1,2,1,6,6,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2002/03,5,AS Poum,3,2,1,0,12,6,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2002/03,6,AS Mont-Dore,3,2,0,1,9,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2002/03,7,Voh Sport,3,2,0,1,10,11,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2002/03,8,AS Kirikitr,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2002/03,9,US Païta 2000,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002/03,10,USC Nouméa,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002/03,11,JS Ouvéa,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002/03,12,JS Maré,2,1,0,1,6,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002/03,13,CA Saint-Louis,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002/03,14,AS Témala-Ouélisse,2,1,0,1,3,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002/03,15,AS Horizon Patho,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002/03,16,AS Ponoz,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2002/03,17,US Gélima,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,18,ACB Poya,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,19,FC Koh,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,20,JS Tiéta,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,21,PV Sarraméa,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,22,Olympique Nouméa,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,23,RC Poindimié,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,24,AS Mouli,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,25,CS Nékoué,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,26,Entente Gélima,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,27,ASLN Kouaoua,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,28,Thio Sport,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2002/03,29,AO Népoui,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,1,AS Magenta,5,5,0,0,22,9,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2003/04,2,AS Mont-Dore,5,4,0,1,14,5,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2003/04,3,JS Baco,4,3,0,1,13,3,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2003/04,4,RS Koumac,4,3,0,1,10,7,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2003/04,5,CA Saint-Louis,3,2,0,1,8,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2003/04,6,AS Kunié,3,2,0,1,6,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2003/04,7,Gaïtcha FC,3,2,0,1,5,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2003/04,8,Thio Sport,3,1,1,1,8,7,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2003/04,9,ACB Poya,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2003/04,10,Olympique Nouméa,2,1,0,1,8,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2003/04,11,SC Ponérihouen,2,1,0,1,7,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2003/04,12,US Gélima,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2003/04,13,Béthel Sport,1,0,1,0,4,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2003/04,14,AS Témala-Ouélisse,2,0,1,1,2,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2003/04,15,Saint Jean-Baptiste Nathalo,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2003/04,16,AS Qanono,1,0,0,1,4,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2003/04,17,FC Koh,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,18,AS Poum,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,19,AS Auteuil,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,20,ASLN Kouaoua,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,21,SC Thuahaïck,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,22,JS Ny,1,0,0,1,3,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,23,USC Nouméa,1,0,0,1,3,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,24,JS Tindu,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,25,Entente Gélima,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,26,JS Tiéta,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,27,JS Maré,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,28,Hienghène Sport,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2003/04,29,JS Ouvéa,1,0,0,1,1,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,1,AS Magenta,5,5,0,0,37,4,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2004/05,2,JS Baco,5,3,1,1,17,9,10,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2004/05,3,USC Nouméa,4,3,0,1,11,10,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2004/05,4,AS Poum,3,2,0,1,6,11,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2004/05,5,AS Kunié,3,2,0,1,5,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2004/05,6,Entente Gélima,3,1,1,1,8,8,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2004/05,7,AS Auteuil,3,1,1,1,5,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2004/05,8,AS Kirikitr,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2004/05,9,Hienghène Sport,2,1,1,0,10,6,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004/05,10,SC Ponérihouen,2,1,1,0,7,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004/05,11,CA Saint-Louis,2,1,1,0,5,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004/05,12,AS Tiga Sport,2,1,0,1,5,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004/05,13,Gaïtcha FC,2,1,0,1,8,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004/05,14,JS Maré,2,1,0,1,6,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004/05,15,AS Mont-Dore,2,0,1,1,3,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004/05,16,FC Nengoné Association,1,0,0,1,1,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004/05,17,Thio Sport,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,18,AS Témala-Ouélisse,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,19,RC Poindimié,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,20,RS Koumac,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,21,AJN Gouaro,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,22,US Gélima,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,23,AS Wet,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,24,ASLN Kouaoua,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,25,ASC Boulouparis,1,0,0,1,3,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,26,SC Xwasu,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,27,ACB Poya,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,28,Entente du Nord,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2004/05,29,SC Thuahaïck,1,0,0,1,1,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2005/06,1,AS Mont-Dore,4,4,0,0,13,3,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2005/06,2,JS Baco,4,3,0,1,8,3,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2005/06,3,Thio Sport,3,2,0,1,9,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2005/06,4,RS Koumac,3,2,0,1,7,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2005/06,5,AS Magenta,2,1,0,1,8,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2005/06,6,USC Nouméa,2,1,0,1,3,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2005/06,7,RC Poindimié,2,1,0,1,9,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2005/06,8,Béthel Sport,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2005/06,9,AS Auteuil,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2005/06,10,AS Kirikitr,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2005/06,11,SC Ponérihouen,1,0,0,1,5,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2005/06,12,CA Saint-Louis,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2005/06,13,Gaïtcha FC,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2005/06,14,ACB Poya,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2005/06,15,AS Kunié,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2005/06,16,AS Mouli,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006/07,1,AS Lössi,4,3,1,0,14,6,10,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2006/07,2,AS Mont-Dore,4,3,0,1,11,2,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2006/07,3,AS Magenta,3,2,0,1,12,8,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2006/07,4,AS Kirikitr,3,2,0,1,3,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2006/07,5,AS Qanono,2,1,1,0,4,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2006/07,6,JS Baco,2,1,0,1,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2006/07,7,Thio Sport,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2006/07,8,ASC Boulouparis,2,0,1,1,5,10,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2006/07,9,USC Nouméa,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006/07,10,AS Poum,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006/07,11,AS Kunié,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006/07,12,AS Témala-Ouélisse,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006/07,13,RC Poindimié,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006/07,14,AS Auteuil,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006/07,15,JS Ny,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006/07,16,AC Canala,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2007/08,1,AS Mont-Dore,4,4,0,0,15,2,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2007/08,2,AS Lössi,4,2,1,1,9,6,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2007/08,3,AS Magenta,3,2,0,1,13,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2007/08,4,Thio Sport,3,1,1,1,7,7,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2007/08,5,JS Baco,2,1,1,0,3,2,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2007/08,6,Hienghène Sport,2,1,0,1,11,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2007/08,7,Gaïtcha FC,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2007/08,8,AS Témala-Ouélisse,2,1,0,1,3,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2007/08,9,AS Kirikitr,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2007/08,10,ACB Poya,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2007/08,11,ES Houaïlou,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2007/08,12,AS Kunié,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2007/08,13,FC Auteuil,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2007/08,14,Étoile de Banoutr,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2007/08,15,AS Mouli,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2007/08,16,JS Maré,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2008/09,1,AS Mont-Dore,4,3,1,0,21,8,10,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2008/09,2,AS Magenta,4,3,1,0,11,4,10,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2008/09,3,AS Mouli,3,2,0,1,8,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2008/09,4,Thio Sport,3,2,0,1,7,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2008/09,5,AS Qanono,2,1,0,1,7,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2008/09,6,Hienghène Sport,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2008/09,7,Gaïtcha FC,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2008/09,8,AS Kunié,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2008/09,9,JS Baco,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2008/09,10,AS Lössi,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2008/09,11,AS Poum,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2008/09,12,JS Maré,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2008/09,13,AS Goa,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2008/09,14,AS Témala-Ouélisse,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2008/09,15,AS Wetr,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2008/09,16,AS Tiga Sport,1,0,0,1,2,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2010,1,AS Magenta,1,1,0,0,2,1,3,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2010,2,Gaïtcha FC,1,0,0,1,1,2,0,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2011,1,Gaïtcha FC,4,4,0,0,7,0,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2011,2,AS Magenta,4,3,0,1,3,3,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2011,3,AS Lössi,3,2,0,1,5,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2011,4,Thio Sport,3,2,0,1,2,1,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2011,5,Hienghène Sport,2,1,0,1,9,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2011,6,AS Mont-Dore,2,1,0,1,5,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2011,7,AS Tiga Sport,2,1,0,1,7,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2011,8,AS Qanono,2,1,0,1,3,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2011,9,AS Mouli,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2011,10,AS Kunié,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2011,11,USC Nouméa,1,0,0,1,4,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2011,12,AS Goa,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2011,13,CA Saint-Louis,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2011,14,AS Ponoz,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2011,15,RC Poindimié,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2011,16,ASC Boulouparis,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2012,1,AS Lössi,4,3,1,0,19,5,10,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2012,2,AS Magenta,4,3,1,0,16,5,10,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2012,3,AS Qanono,3,2,0,1,8,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2012,4,JS Baco,3,1,1,1,3,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2012,5,Gaïtcha FC,2,1,1,0,2,2,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2012,6,Hienghène Sport,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2012,7,AS Mont-Dore,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2012,8,FC Bélep,2,1,0,1,2,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2012,9,AS Grand Nord,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2012,10,AS Tiga Sport,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2012,11,ES Maréenne,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2012,12,Thio Sport,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2012,13,AS Wet,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2012,14,AS Kunié,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2012,15,JS Maré,1,0,0,1,3,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2012,16,AS Mouli,1,0,0,1,2,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,1,Hienghène Sport,5,5,0,0,24,6,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2013,2,AS Qanono,5,4,0,1,11,8,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2013,3,ES Maréenne,4,3,0,1,5,4,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2013,4,AS Lössi,4,2,1,1,9,5,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2013,5,AS Mont-Dore,3,2,0,1,9,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2013,6,AS Wetr,3,2,0,1,8,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2013,7,AS Tiga Sport,3,2,0,1,3,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2013,8,Saint Jean-Baptiste Nathalo,3,1,1,1,2,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2013,9,Tonnerre de Tchamba,2,1,1,0,6,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,10,SC Ne Drehu,2,1,0,1,11,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,11,AS Mouli,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,12,FC Bélep,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,13,AS Magenta,2,1,0,1,7,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,14,USC Nouméa,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,15,AS Kunié,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,16,Gaïtcha FC,2,1,0,1,1,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,17,AS Grand Nord,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,18,AS Goa,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,19,ASC Boulouparis,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,20,Espadons de Bélep,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,21,SC Ponérihouen,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,22,ES Wacaélé,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,23,FC Auteuil,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,24,Thio Sport,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,25,JS Baco,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,26,JS Maré,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,27,AGJP,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,28,Entente du Sud,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,29,RC Poindimié,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,30,Sporting Pwevo,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,31,CMO La Foa,1,0,0,1,1,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2013,32,AS Témala-Ouélisse,1,0,0,1,1,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2014,1,AS Magenta,4,4,0,0,13,5,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2014,2,AS Lössi,4,2,1,1,8,7,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2014,3,AS Grand Nord,3,2,0,1,8,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2014,4,Gaïtcha FC,3,1,1,1,8,6,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2014,5,AS Kirikitr,2,1,1,0,5,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2014,6,Hienghène Sport,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2014,7,AS Qanono,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2014,8,AS Tiga Sport,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2014,9,FC Bélep,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2014,10,FC Auteuil,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2014,11,SC Ne Drehu,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2014,12,AGJP,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2014,13,AS Mont-Dore,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2014,14,AS Wetr,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2014,15,AS Kunié,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2014,16,Thio Sport,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2015,1,Hienghène Sport,4,3,1,0,14,4,10,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2015,2,AS Mont-Dore,4,1,2,1,5,7,5,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2015,3,AS Magenta,3,2,1,0,6,2,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2015,4,AS Goa,3,2,1,0,6,4,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2015,5,AS Ponoz,2,1,1,0,4,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2015,6,AS Wetr,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2015,7,SC Ne Drehu,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2015,8,AS Grand Nord,2,0,1,1,1,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2015,9,AS Lössi,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2015,10,FC Bélep,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2015,11,AS Qanono,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2015,12,AS Tiga Sport,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2015,13,Gaïtcha FC,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2015,14,ES Wacaélé,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2015,15,FC Auteuil,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2015,16,JS Baco,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2016,1,AS Magenta,4,3,1,0,11,3,10,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2016,2,Hienghène Sport,4,3,1,0,10,7,10,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2016,3,AS Lössi,3,2,0,1,6,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2016,4,AS Horizon Patho,3,2,0,1,6,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2016,5,AS Wetr,2,1,0,1,7,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2016,6,AS Grand Nord,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2016,7,SC Ne Drehu,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2016,8,ES Wacaélé,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2016,9,AS Mont-Dore,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2016,10,RC Poindimié,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2016,11,Gaïtcha FC,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2016,12,USC Nouméa,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2016,13,AS Kunié,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2016,14,FC Bélep,1,0,0,1,3,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2016,15,AS Tiga Sport,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2016,16,FC Auteuil-Dumbéa,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,1,AS Lössi,4,4,0,0,10,4,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2017,2,Hienghène Sport,4,2,1,1,9,3,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2017,3,SC Ne Drehu,3,2,0,1,8,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2017,4,AS Wetr,3,2,0,1,6,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2017,5,ES Wacaélé,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2017,6,AS Horizon Patho,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2017,7,AS Grand Nord,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2017,8,AGJP,2,1,0,1,5,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2017,9,AS Tiga Sport,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,10,RC Poindimié,1,0,0,1,4,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,11,FC Bélep,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,12,AS Kunié,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,13,AS Mont-Dore,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,14,AS Magenta,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,15,AS Mouli,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,16,JS Baco,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2018,1,AS Magenta,4,3,1,0,6,3,10,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2018,2,Hienghène Sport,4,3,0,1,14,6,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2018,3,AS Mont-Dore,3,2,0,1,7,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2018,4,SC Ne Drehu,3,1,1,1,7,6,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2018,5,ES Wacaélé,2,1,0,1,6,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2018,6,AS Tiga Sport,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2018,7,CA Saint-Louis,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2018,8,AS Lössi,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2018,9,Trio Kedeigne,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2018,10,Thio Sport,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2018,11,AS Wetr,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2018,12,AS Horizon Patho,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2018,13,SC Ponérihouen,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2018,14,RC Poindimié,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2018,15,AS Kunié,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2018,16,AGJP,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2019,1,Hienghène Sport,4,4,0,0,10,5,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2019,2,AS Lössi,4,3,0,1,10,6,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2019,3,AS Mont-Dore,3,2,0,1,3,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2019,4,AS Wetr,3,1,1,1,8,7,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2019,5,ES Wacaélé,2,1,0,1,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2019,6,AS Magenta,2,1,0,1,6,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2019,7,Dumbéa FC,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2019,8,AS Tiga Sport,2,0,2,0,5,5,2,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2019,9,RC Poindimié,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2019,10,AS Horizon Patho,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2019,11,JS Baco,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2019,12,SC Ne Drehu,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2019,13,Trio Kedeigne,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2019,14,Essor de Maré,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2019,15,Inter Bounatcha,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2019,16,CA Saint-Louis,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2020,1,Hienghène Sport,5,5,0,0,12,3,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2020,2,SC Ne Drehu,5,4,0,1,8,4,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2020,3,AS Magenta,4,3,0,1,15,5,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2020,4,AS Mont-Dore,4,3,0,1,9,2,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2020,5,Olympique Nouméa,3,2,0,1,10,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2020,6,AS Kunié,3,2,0,1,8,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2020,7,RC Poindimié,3,2,0,1,10,9,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2020,8,AS Qanono,3,2,0,1,3,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2020,9,Dumbéa FC,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2020,10,US Gélima,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2020,11,CA Saint-Louis,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2020,12,Gaïtcha FC,2,1,0,1,1,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2020,13,AS Tiga Sport,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2020,14,ASC Boulouparis,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2020,15,Goéland Sport Oundjo,2,1,0,1,3,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2020,16,JS Baco,2,0,1,1,1,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2020,17,AS Horizon Patho,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,18,AS Lössi,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,19,ES Wacaélé,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,20,AS Poum,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,21,AS Wetr,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,22,AS Kirikitr,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,23,AS Mouli,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,24,AS Ponoz,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,25,Inter Bounatcha,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,26,Essor de Maré,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,27,US Kouergoa,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,28,Djemeu Sport,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,29,AS Paolo,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,30,Thio Sport,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,31,Étoile de Banoutr,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2020,32,AS Watiwe,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2022,1,Hienghène Sport,4,4,0,0,8,4,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2022,2,AS Tiga Sport,4,2,1,1,9,8,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2022,3,AS Lössi,3,2,0,1,5,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2022,4,AS Kunié,3,1,1,1,4,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2022,5,AS Magenta,2,1,1,0,7,2,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2022,6,AS Horizon Patho,2,1,1,0,6,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2022,7,OC Hmeleck,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2022,8,AS Wetr,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2022,9,AS Mont-Dore,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2022,10,AS Poum,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2022,11,SC Ne Drehu,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2022,12,AS Qanono,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2022,13,Dumbéa FC,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2022,14,CA Saint-Louis,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2022,15,JS Baco,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2022,16,ES Wacaélé,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,1,Hienghène Sport,5,3,2,0,10,5,11,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2023,2,AS Magenta,5,2,3,0,7,4,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2023,3,SC Ne Drehu,4,3,0,1,10,4,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2023,4,AS Lössi,4,3,0,1,9,4,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2023,5,AS Tiga Sport,3,2,1,0,7,1,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,6,AS Kunié,3,2,1,0,6,3,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,7,AS Watiwe,3,2,0,1,12,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,8,USC Nouméa,3,1,1,1,4,6,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,9,Thio Sport,2,1,0,1,6,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,10,AJS Koindé,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,11,CA Saint-Louis,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,12,Dumbéa FC,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,13,FC Bélep,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,14,AS Mouli,2,1,0,1,1,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,15,AS Wetr,2,0,2,0,2,2,2,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,16,AS Qanono,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,17,Trio Kedeigne,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,18,Waawiluu Sport,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,19,AS Poum,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,20,CS Nengone,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,21,CO Main Noire,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,22,AS Horizon Patho,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,23,ASC Gaïca,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,24,Drehu AC,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,25,AS Mont-Dore,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,26,JS Baco,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,27,SC Ponérihouen,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,28,Inter Bounatcha,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,29,US Yaté,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,30,AC Canala,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2023,31,AS Nakéty,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2025,1,AS Magenta,4,4,0,0,14,1,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2025,2,AS Tiga Sport,4,3,0,1,9,1,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2025,3,AS Horizon Patho,3,2,0,1,10,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2025,4,CA Saint-Louis,3,2,0,1,6,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2025,5,FC Bélep,2,1,0,1,8,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2025,6,Hienghène Sport,2,1,0,1,7,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2025,7,AS Kunié,2,0,1,1,2,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2025,8,AS Lössi,2,0,1,1,1,7,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2025,9,Drehu AC,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,10,SC Ne Drehu,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,11,ASC Gaïca,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,12,AS Emo Bélep,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,13,ES Wacaélé,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,14,AS Mont-Dore,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,15,SC Ponérihouen,1,0,0,1,1,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,16,Thio Sport,1,0,0,1,1,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2026,1,AS Horizon Patho,5,5,0,0,12,3,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2026,2,AS Kunié,5,4,0,1,11,2,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2026,3,FC Bélep,4,3,0,1,11,6,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2026,4,Essor Dumbéa,4,2,1,1,12,7,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2026,5,AS Wetr,3,2,0,1,7,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2026,6,AS Lössi,3,2,0,1,8,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2026,7,ASC Boulouparis,3,2,0,1,4,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2026,8,CA Saint-Louis,3,1,1,1,4,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2026,9,AS Magenta,2,1,0,1,4,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2026,10,ES Wacaélé,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2026,11,SC Ne Drehu,2,1,0,1,7,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2026,12,AS Qanono,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2026,13,OC Hmeleck,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2026,14,Trio Kedeigne,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2026,15,RC Poindimié,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2026,16,Thio Sport,2,0,2,0,5,5,2,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2026,17,ASC Gaïca,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,18,Hienghène Sport,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,19,CS Nengone,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,20,CO Main Noire,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,21,Vook Olympique,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,22,AS Emo Bélep,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,23,AS Mont-Dore,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,24,Waguelilo Kapital,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,25,AS Tiga Sport,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,26,Inter Bounatcha,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,27,Païta FC,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,28,SC Ponérihouen,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,29,Waawiluu Sport,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,30,AS Mouli,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,31,USC Nouméa,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final
+2026,32,JS Baco,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: dezesseis-avos de final

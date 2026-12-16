@@ -19,7 +19,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Tonganês | 43 (1969/70–2025) | 25 | 201 | 3 | 0 | 46 | 3 / 0 | sim | e955be10 | 0 | [tga-1](tga-1.md) |
 | Chatham Cup | 98 (1923–2026) | 0 | 8360 | 4501 | 0 | 673 | 0 / 8 | sim | 14a3c3a7 | 0 | [nzl-copa](nzl-copa.md) |
 | Knockout Championship (Ilhas Salomão) | 2 (2011–2012) | 0 | 24 | 0 | 0 | 8 | 0 / 0 | sim | fd6bf7f1 | 0 | [sol-copa](sol-copa.md) |
-| Fiji FA Cup Tournament | 35 (1991–2026) | 0 | 518 | 0 | 0 | 14 | 23 / 3 | não | — | 0 | [fij-copa](fij-copa.md) |
+| Fiji FA Cup Tournament | 35 (1991–2026) | 0 | 518 | 0 | 0 | 14 | 23 / 3 | sim | 8212d77b | 0 | [fij-copa](fij-copa.md) |
+| Coupe de Calédonie | 71 (1954–2026) | 0 | 549 | 0 | 0 | 112 | 0 / 0 | não | — | 0 | [ncl-copa](ncl-copa.md) |
 
 ## Pendências de todas as competições
 
@@ -90,6 +91,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **fij-copa:** 1991, 1995-1999: só o mata-mata ou só a final na RSSSF; 1992: grupos só pela tabela; 1993 e 1994: só a final, da lista de campeões (a página de 1993 põe outra final, Ba 1-0 Labasa, que fica de fora).
 - **fij-copa:** 5 jogos sem resultado na RSSSF (2002, 2011, 2013) ficam de fora; tabelas publicadas que não batem com os jogos em 2000, 2009 e 2012 (erros da página). 1997: título dividido (co-campeões Ba e Labasa).
 - **fij-copa:** Autores dos gols só em algumas finais; cartões e público não coletados. Clubes = os da fij-1 (clubes_fij.py).
+- **ncl-copa:** A Coupe de Calédonie, 1954-2026 (sem 1955 e 2024; 2021 parou nas quartas pela covid: sem campeão, D-31).
+- **ncl-copa:** 1954-1998: só as finais (lista da RSSSF; finais repetidas de 1961, 1967, 1968 e 1976 com os dois jogos); 1999-2026: só a fase nacional (16-avos ou oitavas em diante); as eliminatórias das províncias ficam de fora; 2010 só com a final.
+- **ncl-copa:** Jogos só com o vencedor ("bt"/"lt") como W.O. sem gols (6 em 2011). Clubes da ncl-1 e 57 que só jogam a copa (clubes_copa.py), vários sem cidade; Croix Bleue: a RSSSF diz Ponérihouen, a ncl-1 Nouméa.
 
 ## Próximas competições
 

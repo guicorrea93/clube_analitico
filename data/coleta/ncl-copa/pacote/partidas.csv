@@ -1,0 +1,550 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+1954-0001,1954,Final,,,,,SS Indépendante,Uniforme Fayaoué,5,3,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1956-0001,1956,Final,,,,,PLGC,Seleção de Ouvéa,2,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1957-0001,1957,Final,,,,,Impassible,PLGC,5,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1958-0001,1958,Final,,,,,PLGC,Impassible,6,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1959-0001,1959,Final,,,,,Wé-Luécilla,Impassible,4,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1960-0001,1960,Final,,,,,Uniforme Fayaoué,SS Indépendante,4,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,depois da prorrogação
+1961-0001,1961,Final,,,,,AS Kunié,Impassible,1,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,empate; a final foi repetida
+1961-0002,1961,Final,,,,,AS Kunié,Impassible,3,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,final repetida (a primeira terminou empatada)
+1962-0001,1962,Final,,,,,Olympique Nouméa,PLGC,5,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1963-0001,1963,Final,,,,,Olympique Nouméa,AS Kunié,5,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1964-0001,1964,Final,,,,,JS Vallée du Tir,USC Nouméa,1,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,"a RSSSF marca esta final com dúvida: segundo Dick Saihu (Facebook), a final de 1964 foi USC Nouméa bt Pôms de Mou (Lifou)"
+1965-0001,1965,Final,,,,,JS Vallée du Tir,AS Kunié,5,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1966-0001,1966,Final,,,,,JS Vallée du Tir,Thio Sport,3,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1967-0001,1967,Final,,,,,JS Vallée du Tir,Club Sportif Militaire,3,3,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,empate; a final foi repetida
+1967-0002,1967,Final,,,,,JS Vallée du Tir,Club Sportif Militaire,1,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,final repetida (a primeira terminou empatada)
+1968-0001,1968,Final,,,,,JS Vallée du Tir,AS Magenta,1,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,empate; a final foi repetida
+1968-0002,1968,Final,,,,,JS Vallée du Tir,AS Magenta,3,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,final repetida (a primeira terminou empatada)
+1969-0001,1969,Final,,,,,AS Magenta,JS Vallée du Tir,2,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1970-0001,1970,Final,,,,,AS Magenta,Saint Jean-Baptiste Nathalo,3,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1971-0001,1971,Final,,,,,AS Magenta,Gaïtcha FC,2,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1972-0001,1972,Final,,,,,AS Magenta,Croix Bleue,4,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1973-0001,1973,Final,,,,,UAC Yaté,JS Vallée du Tir,1,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1974-0001,1974,Final,,,,,UAC Yaté,AS Magenta,5,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,depois da prorrogação
+1975-0001,1975,Final,,,,,AS Magenta,JS Vallée du Tir,1,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1976-0001,1976,Final,,,,,Kehdek de Koumac,AS Magenta,1,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,empate; a final foi repetida
+1976-0002,1976,Final,,,,,Kehdek de Koumac,AS Magenta,2,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,final repetida (a primeira terminou empatada)
+1977-0001,1977,Final,,,,,USL Gélima,AS Magenta,2,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1978-0001,1978,Final,,,,,USL Gélima,JS Maré,4,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1979-0001,1979,Final,,,,,USL Gélima,JS Maré,3,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1980-0001,1980,Final,,,,,JS Baco,CA Saint-Louis,3,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,depois da prorrogação
+1981-0001,1981,Final,,,,,CA Saint-Louis,AS Ponoz,2,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1982-0001,1982,Final,,,,,USL Gélima,JS Baco,1,1,3,0,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1983-0001,1983,Final,,,,,AS Païta,Croix Bleue,2,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1984-0001,1984,Final,,,,,JS Baco,AS Kunié,2,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1985-0001,1985,Final,,,1985-11-03,,CA Saint-Louis,AS Kunié,3,1,,,,Stade PLGC,Nouméa,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1986-0001,1986,Final,,,,,CA Saint-Louis,AS 6e km,3,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1987-0001,1987,Final,,,,,JS Baco,AS Kunié,2,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1988-0001,1988,Final,,,,,Wé-Luécilla,CA Saint-Louis,1,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1989-0001,1989,Final,,,,,AS Frégate,JS Baco,3,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1990-0001,1990,Final,,,,,CA Saint-Louis,Entente Gélima,1,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1991-0001,1991,Final,,,,,JS Baco,AS Magenta,3,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1992-0001,1992,Final,,,,,Wé-Luécilla,AS Kunié,3,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1993-0001,1993,Final,,,,,Thio Sport,CA Saint-Louis,4,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1994-0001,1994,Final,,,,,CA Saint-Louis,AS Qanono,5,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1995-0001,1995,Final,,,,,JS Baco,Wé-Luécilla,3,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1996-0001,1996,Final,,,,,AS Magenta,Uniforme Fayaoué,3,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1997-0001,1997,Final,,,,,CA Saint-Louis,Gaïtcha FC,1,1,4,3,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1998-0001,1998,Final,,,,,JS Traput,CS Nékoué,1,1,5,4,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1999-0001,1999,Oitavas de final,,,,,Wé-Luécilla,Étoile de Banoutr,6,1,,,,,,,RSSSF,rsssf:newcal99:189,,
+1999-0002,1999,Oitavas de final,,,,,AS Poum,CS Nékoué,2,2,5,4,,,,,RSSSF,rsssf:newcal99:190,,
+1999-0003,1999,Oitavas de final,,,,,AS Mont-Dore,AS Auteuil,2,3,,,,,,,RSSSF,rsssf:newcal99:191,,
+1999-0004,1999,Oitavas de final,,,,,Gaïtcha FC,JS Tiéta,,,,,wo,,,,RSSSF,rsssf:newcal99:192,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0005,1999,Oitavas de final,,,,,FC Koh,JS Traput,2,3,,,,,,,RSSSF,rsssf:newcal99:193,,
+1999-0006,1999,Oitavas de final,,,,,Thio Sport,USC Nouméa,1,0,,,,,,,RSSSF,rsssf:newcal99:194,,
+1999-0007,1999,Oitavas de final,,,,,US Pénélo-Cuaden,AS Magenta,,,,,awd,,,,RSSSF,rsssf:newcal99:195,,"W.O.: o US Pénélo-Cuaden não compareceu (""forfeited""); vitória dada ao Magenta"
+1999-0008,1999,Oitavas de final,,,,,CA Saint-Louis,AS Tchambouène,2,0,,,,,,,RSSSF,rsssf:newcal99:196,,
+1999-0009,1999,Quartas de final,,,,,AS Poum,Thio Sport,2,0,,,,,,,RSSSF,rsssf:newcal99:199,,
+1999-0010,1999,Quartas de final,,,,,JS Traput,Wé-Luécilla,2,1,,,,,,,RSSSF,rsssf:newcal99:200,,
+1999-0011,1999,Quartas de final,,,,,AS Auteuil,Gaïtcha FC,1,0,,,,,,,RSSSF,rsssf:newcal99:201,,
+1999-0012,1999,Quartas de final,,,,,AS Magenta,CA Saint-Louis,3,2,,,,,,,RSSSF,rsssf:newcal99:202,,
+1999-0013,1999,Semifinal,,,1999-11-07,,JS Traput,AS Poum,2,1,,,,,,,RSSSF,rsssf:newcal99:205,,
+1999-0014,1999,Semifinal,,,1999-11-07,,AS Magenta,AS Auteuil,1,4,,,,,,,RSSSF,rsssf:newcal99:206,,
+1999-0015,1999,Final,,,1999-11-14,,JS Traput,AS Auteuil,1,0,,,,,,,RSSSF,rsssf:newcal99:209,,depois da prorrogação
+2000-0001,2000,Oitavas de final,,,2000-09-03,,AS Poum,CS Nékoué,1,0,,,,,,,RSSSF,rsssf:newcal00:989,,data aproximada (RSSSF)
+2000-0002,2000,Oitavas de final,,,2000-09-03,,AC Canala,Coq d'Or,2,1,,,,,,,RSSSF,rsssf:newcal00:990,,data aproximada (RSSSF)
+2000-0003,2000,Oitavas de final,,,2000-09-03,,Wé-Luécilla,AS Mont-Dore,2,4,,,,,,,RSSSF,rsssf:newcal00:991,,data aproximada (RSSSF)
+2000-0004,2000,Oitavas de final,,,2000-09-03,,Gaïtcha FC,Hienghène Sport,4,1,,,,,,,RSSSF,rsssf:newcal00:992,,data aproximada (RSSSF)
+2000-0005,2000,Oitavas de final,,,2000-09-03,,AS Magenta,Wénéki,6,0,,,,,,,RSSSF,rsssf:newcal00:993,,data aproximada (RSSSF)
+2000-0006,2000,Oitavas de final,,,2000-09-03,,AS Païta,JS Traput,2,5,,,,,,,RSSSF,rsssf:newcal00:994,,data aproximada (RSSSF)
+2000-0007,2000,Oitavas de final,,,2000-09-03,,USC Nouméa,AC Thio,2,1,,,,,,,RSSSF,rsssf:newcal00:995,,data aproximada (RSSSF)
+2000-0008,2000,Oitavas de final,,,2000-09-06,,JS Ouvéa,JS Baco,2,4,,,,,,,RSSSF,rsssf:newcal00:996,,depois da prorrogação; data aproximada (RSSSF)
+2000-0009,2000,Quartas de final,,,2000-09-16,,AS Mont-Dore,AS Poum,0,0,5,3,,,,,RSSSF,rsssf:newcal00:1000,,depois da prorrogação
+2000-0010,2000,Quartas de final,,,2000-09-16,,JS Baco,USC Nouméa,3,1,,,,,,,RSSSF,rsssf:newcal00:1001,,
+2000-0011,2000,Quartas de final,,,2000-09-16,,JS Traput,Gaïtcha FC,1,0,,,,,,,RSSSF,rsssf:newcal00:1002,,
+2000-0012,2000,Quartas de final,,,2000-09-17,,AS Magenta,AC Canala,4,1,,,,,,,RSSSF,rsssf:newcal00:1004,,
+2000-0013,2000,Semifinal,,,2000-10-08,,AS Magenta,AS Mont-Dore,3,1,,,,,,,RSSSF,rsssf:newcal00:1007,,depois da prorrogação
+2000-0014,2000,Semifinal,,,2000-10-08,,JS Traput,JS Baco,3,1,,,,,,,RSSSF,rsssf:newcal00:1008,,depois da prorrogação
+2000-0015,2000,Final,,,2000-11-05,,AS Magenta,JS Traput,1,1,4,1,,,,,RSSSF,rsssf:newcal00:1011,,depois da prorrogação
+2001-0001,2001,Oitavas de final,,,2001-08-24,,AS Auteuil,USC Nouméa,2,2,2,4,,,,,RSSSF,rsssf:newcal01:695,,
+2001-0002,2001,Oitavas de final,,,2001-08-24,,Olympique Nouméa,JS Baco,1,3,,,,,,,RSSSF,rsssf:newcal01:696,,
+2001-0003,2001,Oitavas de final,,,2001-08-25,,US Pénélo-Cuaden,AS Magenta,,,,,wo,,,,RSSSF,rsssf:newcal01:698,,vitória do AS Magenta sem placar conhecido (a RSSSF diz só quem venceu)
+2001-0004,2001,Oitavas de final,,,2001-08-25,,JS Traput,CS Nékoué,,,,,wo,,,,RSSSF,rsssf:newcal01:699,,vitória do JS Traput sem placar conhecido (a RSSSF diz só quem venceu)
+2001-0005,2001,Oitavas de final,,,2001-08-25,,RS Koumac,Thio Sport,2,3,,,,,,,RSSSF,rsssf:newcal01:700,,
+2001-0006,2001,Oitavas de final,,,2001-08-25,,ASLN Kouaoua,AS Kunié,0,2,,,,,,,RSSSF,rsssf:newcal01:701,,
+2001-0007,2001,Oitavas de final,,,2001-08-26,,Inter Bounatcha,RC Poindimié,3,3,6,5,,,,,RSSSF,rsssf:newcal01:703,,
+2001-0008,2001,Oitavas de final,,,2001-08-26,,AS Ponoz,AS Mont-Dore,0,5,,,,,,,RSSSF,rsssf:newcal01:704,,
+2001-0009,2001,Quartas de final,,,2001-09-15,,JS Baco,AS Mont-Dore,0,1,,,,,,,RSSSF,rsssf:newcal01:707,,
+2001-0010,2001,Quartas de final,,,2001-09-15,,Thio Sport,AS Magenta,0,3,,,,,,,RSSSF,rsssf:newcal01:708,,
+2001-0011,2001,Quartas de final,,,2001-09-15,,JS Traput,USC Nouméa,1,1,4,5,,,,,RSSSF,rsssf:newcal01:709,,
+2001-0012,2001,Quartas de final,,,2001-09-15,,Inter Bounatcha,AS Kunié,4,1,,,,,,,RSSSF,rsssf:newcal01:710,,
+2001-0013,2001,Semifinal,,,2001-09-29,,Inter Bounatcha,AS Magenta,1,7,,,,,,,RSSSF,rsssf:newcal01:713,,
+2001-0014,2001,Semifinal,,,2001-09-29,,USC Nouméa,AS Mont-Dore,1,2,,,,,,,RSSSF,rsssf:newcal01:714,,
+2001-0015,2001,Final,,,2001-10-13,,AS Magenta,AS Mont-Dore,4,3,,,,,,,RSSSF,rsssf:newcal01:717,,
+2002-0001,2002,Dezesseis-avos de final,,,,,AS Lössi,ASLN Kouaoua,,,,,wo,,,,RSSSF,rsssf:newcal02:349,,adiado; data desconhecida (RSSSF); vitória do ASLN Kouaoua sem placar conhecido (a RSSSF diz só quem venceu)
+2002-0002,2002,Dezesseis-avos de final,,,,,CS Traput,USC Nouméa,,,,,wo,,,,RSSSF,rsssf:newcal02:350,,adiado; data desconhecida (RSSSF); vitória do USC Nouméa sem placar conhecido (a RSSSF diz só quem venceu)
+2002-0003,2002,Dezesseis-avos de final,,,2002-06-21,,AS Mont-Dore,AS Wet,2,0,,,,,,,RSSSF,rsssf:newcal02:335,,
+2002-0004,2002,Dezesseis-avos de final,,,2002-06-21,,AS Magenta,CA Saint-Louis,2,1,,,,,,,RSSSF,rsssf:newcal02:336,,
+2002-0005,2002,Dezesseis-avos de final,,,2002-06-22,,AO Népoui,JS Ouvéa,1,2,,,,,,,RSSSF,rsssf:newcal02:338,,
+2002-0006,2002,Dezesseis-avos de final,,,2002-06-22,,ACB Poya,Stade Koniambo,5,5,1,3,,,,,RSSSF,rsssf:newcal02:339,,depois da prorrogação
+2002-0007,2002,Dezesseis-avos de final,,,2002-06-22,,JS Baco,JS Tiéta,2,0,,,,,,,RSSSF,rsssf:newcal02:340,,
+2002-0008,2002,Dezesseis-avos de final,,,2002-06-22,,RC Poindimié,FC Koh,2,4,,,,,,,RSSSF,rsssf:newcal02:341,,
+2002-0009,2002,Dezesseis-avos de final,,,2002-06-22,,JS Amoa,Entente du Sud,3,1,,,,,,,RSSSF,rsssf:newcal02:342,,
+2002-0010,2002,Dezesseis-avos de final,,,2002-06-22,,Entente Gélima,CS Nékoué,5,3,,,,,,,RSSSF,rsssf:newcal02:343,,depois da prorrogação
+2002-0011,2002,Dezesseis-avos de final,,,2002-06-22,,AC Thio,AS Témala-Ouélisse,3,0,,,,,,,RSSSF,rsssf:newcal02:344,,
+2002-0012,2002,Dezesseis-avos de final,,,2002-06-23,,Gaïtcha FC,AS Poum,3,1,,,,,,,RSSSF,rsssf:newcal02:346,,
+2002-0013,2002,Dezesseis-avos de final,,,2002-06-23,,AS Auteuil,Thio Sport,1,0,,,,,,,RSSSF,rsssf:newcal02:347,,
+2002-0014,2002,Oitavas de final,,,2002-08-03,,AS Auteuil,ASLN Kouaoua,2,0,,,,,,,RSSSF,rsssf:newcal02:354,,
+2002-0015,2002,Oitavas de final,,,2002-08-03,,AS Magenta,FC Koh,5,0,,,,,,,RSSSF,rsssf:newcal02:355,,
+2002-0016,2002,Oitavas de final,,,2002-08-03,,Entente Gélima,JS Ouvéa,3,4,,,,,,,RSSSF,rsssf:newcal02:356,,
+2002-0017,2002,Oitavas de final,,,2002-08-03,,AC Thio,AS Mont-Dore,0,3,,,,,,,RSSSF,rsssf:newcal02:357,,
+2002-0018,2002,Oitavas de final,,,2002-08-03,,JS Amoa,USC Nouméa,2,4,,,,,,,RSSSF,rsssf:newcal02:358,,
+2002-0019,2002,Oitavas de final,,,2002-08-03,,JS Baco,Gaïtcha FC,2,3,,,,,,,RSSSF,rsssf:newcal02:359,,depois da prorrogação
+2002-0020,2002,Oitavas de final,,,2002-08-03,,Stade Koniambo,Inter Bounatcha,1,0,,,,,,,RSSSF,rsssf:newcal02:360,,
+2002-0021,2002,Oitavas de final,,,2002-08-04,,US Pénélo-Cuaden,AS Kirikitr,3,3,3,2,,,,,RSSSF,rsssf:newcal02:362,,depois da prorrogação
+2002-0022,2002,Quartas de final,,,2002-08-15,,USC Nouméa,AS Magenta,1,2,,,,,,,RSSSF,rsssf:newcal02:365,,
+2002-0023,2002,Quartas de final,,,2002-08-15,,US Pénélo-Cuaden,AS Mont-Dore,0,4,,,,,,,RSSSF,rsssf:newcal02:366,,
+2002-0024,2002,Quartas de final,,,2002-08-15,,AS Auteuil,JS Ouvéa,1,3,,,,,,,RSSSF,rsssf:newcal02:367,,depois da prorrogação
+2002-0025,2002,Quartas de final,,,2002-08-15,,Gaïtcha FC,Stade Koniambo,2,1,,,,,,,RSSSF,rsssf:newcal02:368,,
+2002-0026,2002,Semifinal,,,2002-08-24,,Gaïtcha FC,AS Magenta,1,2,,,,,,,RSSSF,rsssf:newcal02:371,,
+2002-0027,2002,Semifinal,,,2002-08-24,,JS Ouvéa,AS Mont-Dore,4,1,,,,,,,RSSSF,rsssf:newcal02:372,,
+2002-0028,2002,Final,,,2002-08-31,,AS Magenta,JS Ouvéa,5,2,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal02:375,"N. Ouka 18, 88, D. Hay 30, C. Taom 47og, F. Watrone 65; D. Kaouma 56, J. Honeme 92",
+2003-0001,2002/03,Dezesseis-avos de final,,,,,AS Auteuil,AO Népoui,7,2,,,,,,,RSSSF,rsssf:newcal03:329,,
+2003-0002,2002/03,Dezesseis-avos de final,,,,,AS Mont-Dore,CS Nékoué,4,2,,,,,,,RSSSF,rsssf:newcal03:330,,
+2003-0003,2002/03,Dezesseis-avos de final,,,,,FC Koh,AS Poum,3,4,,,,,,,RSSSF,rsssf:newcal03:331,,
+2003-0004,2002/03,Dezesseis-avos de final,,,,,AS Témala-Ouélisse,PV Sarraméa,2,1,,,,,,,RSSSF,rsssf:newcal03:332,,
+2003-0005,2002/03,Dezesseis-avos de final,,,,,JS Baco,ASLN Kouaoua,3,0,,,,,,,RSSSF,rsssf:newcal03:333,,
+2003-0006,2002/03,Dezesseis-avos de final,,,,,US Païta 2000,Entente Gélima,4,1,,,,,,,RSSSF,rsssf:newcal03:334,,
+2003-0007,2002/03,Dezesseis-avos de final,,,,,Gaïtcha FC,US Gélima,1,1,3,2,,,,,RSSSF,rsssf:newcal03:335,,depois da prorrogação
+2003-0008,2002/03,Dezesseis-avos de final,,,,,USC Nouméa,RC Poindimié,5,3,,,,,,,RSSSF,rsssf:newcal03:336,,
+2003-0009,2002/03,Dezesseis-avos de final,,,,,JS Ouvéa,JS Tiéta,3,2,,,,,,,RSSSF,rsssf:newcal03:337,,
+2003-0010,2002/03,Dezesseis-avos de final,,,,,AS Magenta,Thio Sport,6,2,,,,,,,RSSSF,rsssf:newcal03:338,,depois da prorrogação
+2003-0011,2002/03,Dezesseis-avos de final,,,,,JS Maré,AS Mouli,4,2,,,,,,,RSSSF,rsssf:newcal03:339,,
+2003-0012,2002/03,Dezesseis-avos de final,,,,,CA Saint-Louis,ACB Poya,4,3,,,,,,,RSSSF,rsssf:newcal03:340,,depois da prorrogação
+2003-0013,2002/03,Dezesseis-avos de final,,,,,Olympique Nouméa,Voh Sport,3,5,,,,,,,RSSSF,rsssf:newcal03:341,,
+2003-0014,2002/03,Oitavas de final,,,2003-04-26,,AS Kirikitr,JS Maré,5,2,,,,,,,RSSSF,rsssf:newcal03:349,,
+2003-0015,2002/03,Oitavas de final,,,2003-04-26,,Gaïtcha FC,JS Ouvéa,2,1,,,,,,,RSSSF,rsssf:newcal03:350,,depois da prorrogação
+2003-0016,2002/03,Oitavas de final,,,2003-04-26,,CA Saint-Louis,JS Baco,0,2,,,,,,,RSSSF,rsssf:newcal03:351,,
+2003-0017,2002/03,Oitavas de final,,,2003-04-26,,AS Auteuil,USC Nouméa,2,0,,,,,,,RSSSF,rsssf:newcal03:352,,
+2003-0018,2002/03,Oitavas de final,,,2003-04-26,,AS Témala-Ouélisse,AS Poum,1,6,,,,,,,RSSSF,rsssf:newcal03:353,,
+2003-0019,2002/03,Oitavas de final,,,2003-04-26,,Voh Sport,AS Horizon Patho,4,3,,,,,,,RSSSF,rsssf:newcal03:354,,
+2003-0020,2002/03,Oitavas de final,,,2003-04-27,,AS Magenta,US Païta 2000,2,1,,,,,,,RSSSF,rsssf:newcal03:356,,
+2003-0021,2002/03,Oitavas de final,,,2003-04-27,,AS Mont-Dore,AS Ponoz,4,1,,,,,,,RSSSF,rsssf:newcal03:357,,
+2003-0022,2002/03,Quartas de final,,,,,Gaïtcha FC,AS Poum,2,2,4,2,,,,,RSSSF,rsssf:newcal03:360,,depois da prorrogação
+2003-0023,2002/03,Quartas de final,,,,,Voh Sport,AS Magenta,1,5,,,,,,,RSSSF,rsssf:newcal03:361,,
+2003-0024,2002/03,Quartas de final,,,,,JS Baco,AS Mont-Dore,3,1,,,,,,,RSSSF,rsssf:newcal03:362,,
+2003-0025,2002/03,Quartas de final,,,,,AS Kirikitr,AS Auteuil,0,1,,,,,,,RSSSF,rsssf:newcal03:363,,
+2003-0026,2002/03,Semifinal,,,2003-05-11,,AS Auteuil,JS Baco,2,2,3,4,,,,,RSSSF,rsssf:newcal03:366,,depois da prorrogação
+2003-0027,2002/03,Semifinal,,,2003-05-11,,Gaïtcha FC,AS Magenta,1,2,,,,,,,RSSSF,rsssf:newcal03:367,,
+2003-0028,2002/03,Final,,,2003-08-30,,AS Magenta,JS Baco,1,0,,,,,,,RSSSF,rsssf:newcal03:370,André Sinédo 64,
+2004-0001,2003/04,Dezesseis-avos de final,,,2004-03-06,,JS Tiéta,AS Mont-Dore,1,5,,,,,,,RSSSF,rsssf:newcal04:386,,também publicado como 0-4
+2004-0002,2003/04,Dezesseis-avos de final,,,2004-03-06,,JS Baco,JS Ouvéa,8,1,,,,,,,RSSSF,rsssf:newcal04:387,,
+2004-0003,2003/04,Dezesseis-avos de final,,,2004-03-13,,Hienghène Sport,AS Magenta,1,7,,,,,,,RSSSF,rsssf:newcal04:389,,
+2004-0004,2003/04,Dezesseis-avos de final,,,2004-03-13,,JS Maré,Thio Sport,0,4,,,,,,,RSSSF,rsssf:newcal04:390,,
+2004-0005,2003/04,Dezesseis-avos de final,,,2004-03-13,,CA Saint-Louis,JS Tindu,5,2,,,,,,,RSSSF,rsssf:newcal04:391,,
+2004-0006,2003/04,Dezesseis-avos de final,,,2004-03-13,,FC Koh,AS Témala-Ouélisse,2,2,0,3,,,,,RSSSF,rsssf:newcal04:392,,
+2004-0007,2003/04,Dezesseis-avos de final,,,2004-03-13,,SC Ponérihouen,JS Ny,6,3,,,,,,,RSSSF,rsssf:newcal04:393,,
+2004-0008,2003/04,Dezesseis-avos de final,,,2004-03-27,,RS Koumac,ASLN Kouaoua,2,1,,,,,,,RSSSF,rsssf:newcal04:395,,
+2004-0009,2003/04,Dezesseis-avos de final,,,2004-03-27,,AS Kunié,SC Thuahaïck,2,0,,,,,,,RSSSF,rsssf:newcal04:396,,
+2004-0010,2003/04,Dezesseis-avos de final,,,2004-04-03,,AS Auteuil,Gaïtcha FC,1,2,,,,,,,RSSSF,rsssf:newcal04:398,,
+2004-0011,2003/04,Dezesseis-avos de final,,,2004-04-03,,Olympique Nouméa,USC Nouméa,6,3,,,,,,,RSSSF,rsssf:newcal04:399,,depois da prorrogação
+2004-0012,2003/04,Dezesseis-avos de final,,,2004-04-03,,US Gélima,AS Poum,,,,,awd,,,,RSSSF,rsssf:newcal04:400,,"a RSSSF dá 2-3 com a nota ""3-2 or awarded to US Gélima?""; quem jogou as oitavas foi o US Gélima: vitória do US Gélima, placar desconhecido"
+2004-0013,2003/04,Dezesseis-avos de final,,,2004-04-03,,Entente Gélima,ACB Poya,1,4,,,,,,,RSSSF,rsssf:newcal04:401,,
+2004-0014,2003/04,Oitavas de final,,,2004-04-17,,JS Baco,AS Témala-Ouélisse,2,0,,,,,,,RSSSF,rsssf:newcal04:409,,
+2004-0015,2003/04,Oitavas de final,,,2004-04-17,,Olympique Nouméa,AS Mont-Dore,2,4,,,,,,,RSSSF,rsssf:newcal04:410,,
+2004-0016,2003/04,Oitavas de final,,,2004-04-17,,US Gélima,AS Kunié,2,3,,,,,,,RSSSF,rsssf:newcal04:411,,
+2004-0017,2003/04,Oitavas de final,,,2004-04-17,,ACB Poya,CA Saint-Louis,0,1,,,,,,,RSSSF,rsssf:newcal04:412,,depois da prorrogação
+2004-0018,2003/04,Oitavas de final,,,2004-04-17,,Gaïtcha FC,Saint Jean-Baptiste Nathalo,1,0,,,,,,,RSSSF,rsssf:newcal04:413,,
+2004-0019,2003/04,Oitavas de final,,,2004-04-18,,Thio Sport,Béthel Sport,4,4,4,1,,,,,RSSSF,rsssf:newcal04:415,,depois da prorrogação
+2004-0020,2003/04,Oitavas de final,,,2004-04-30,,AS Magenta,AS Qanono,6,4,,,,,,,RSSSF,rsssf:newcal04:417,,
+2004-0021,2003/04,Oitavas de final,,,2004-05-01,,SC Ponérihouen,RS Koumac,1,4,,,,,,,RSSSF,rsssf:newcal04:419,,
+2004-0022,2003/04,Quartas de final,,,2004-05-07,,Gaïtcha FC,AS Magenta,2,4,,,,,,,RSSSF,rsssf:newcal04:423,,
+2004-0023,2003/04,Quartas de final,,,2004-05-08,,AS Kunié,JS Baco,1,3,,,,,,,RSSSF,rsssf:newcal04:425,,depois da prorrogação
+2004-0024,2003/04,Quartas de final,,,2004-05-08,,RS Koumac,CA Saint-Louis,3,2,,,,,,,RSSSF,rsssf:newcal04:426,,
+2004-0025,2003/04,Quartas de final,,,2004-05-08,,AS Mont-Dore,Thio Sport,3,0,,,,,,,RSSSF,rsssf:newcal04:427,,
+2004-0026,2003/04,Semifinal,,,2004-06-19,,JS Baco,AS Mont-Dore,0,1,,,,,,,RSSSF,rsssf:newcal04:430,Joris Pibée 75,
+2004-0027,2003/04,Semifinal,,,2004-06-19,,AS Magenta,RS Koumac,3,1,,,,,,,RSSSF,rsssf:newcal04:432,,
+2004-0028,2003/04,Final,,,2004-07-10,,AS Mont-Dore,AS Magenta,1,2,,,,,,,RSSSF,rsssf:newcal04:435,"José Euriboa 58; Stevens Longue 53, André Sinédo 68",
+2005-0001,2004/05,Dezesseis-avos de final,,,,,Hienghène Sport,ASC Boulouparis,7,3,,,,,,,RSSSF,rsssf:newcal05:347,,
+2005-0002,2004/05,Dezesseis-avos de final,,,,,SC Xwasu,JS Maré,1,5,,,,,,,RSSSF,rsssf:newcal05:348,,
+2005-0003,2004/05,Dezesseis-avos de final,,,,,Entente Gélima,Entente du Nord,7,1,,,,,,,RSSSF,rsssf:newcal05:349,,
+2005-0004,2004/05,Dezesseis-avos de final,,,,,ACB Poya,AS Tiga Sport,0,4,,,,,,,RSSSF,rsssf:newcal05:350,,
+2005-0005,2004/05,Dezesseis-avos de final,,,,,ASLN Kouaoua,USC Nouméa,0,3,,,,,,,RSSSF,rsssf:newcal05:351,,
+2005-0006,2004/05,Dezesseis-avos de final,,,,,JS Baco,US Gélima,5,2,,,,,,,RSSSF,rsssf:newcal05:352,,
+2005-0007,2004/05,Dezesseis-avos de final,,,,,AS Auteuil,RC Poindimié,2,1,,,,,,,RSSSF,rsssf:newcal05:353,,
+2005-0008,2004/05,Dezesseis-avos de final,,,,,AS Magenta,SC Thuahaïck,11,1,,,,,,,RSSSF,rsssf:newcal05:354,,
+2005-0009,2004/05,Dezesseis-avos de final,,,,,Gaïtcha FC,AS Wet,4,1,,,,,,,RSSSF,rsssf:newcal05:355,,
+2005-0010,2004/05,Dezesseis-avos de final,,,2005-04-02,,RS Koumac,SC Ponérihouen,3,5,,,,,,,RSSSF,rsssf:newcal05:358,,
+2005-0011,2004/05,Dezesseis-avos de final,,,2005-04-02,,AS Mont-Dore,Thio Sport,2,2,4,2,,,,,RSSSF,rsssf:newcal05:359,,depois da prorrogação
+2005-0012,2004/05,Dezesseis-avos de final,,,2005-04-02,,AS Témala-Ouélisse,AS Kunié,1,2,,,,,,,RSSSF,rsssf:newcal05:360,,depois da prorrogação
+2005-0013,2004/05,Dezesseis-avos de final,,,2005-04-02,,CA Saint-Louis,AJN Gouaro,4,2,,,,,,,RSSSF,rsssf:newcal05:361,,
+2005-0014,2004/05,Oitavas de final,,,2005-04-09,,AS Mont-Dore,AS Kirikitr,1,2,,,,,,,RSSSF,rsssf:newcal05:371,,
+2005-0015,2004/05,Oitavas de final,,,2005-04-09,,AS Magenta,FC Nengoné Association,9,1,,,,,,,RSSSF,rsssf:newcal05:372,,também publicado como 9-2
+2005-0016,2004/05,Oitavas de final,,,2005-04-16,,SC Ponérihouen,AS Auteuil,2,2,3,4,,,,,RSSSF,rsssf:newcal05:374,,depois da prorrogação
+2005-0017,2004/05,Oitavas de final,,,2005-04-16,,USC Nouméa,Gaïtcha FC,5,4,,,,,,,RSSSF,rsssf:newcal05:375,,
+2005-0018,2004/05,Oitavas de final,,,2005-04-16,,AS Tiga Sport,AS Kunié,1,2,,,,,,,RSSSF,rsssf:newcal05:376,,
+2005-0019,2004/05,Oitavas de final,,,2005-04-16,,AS Poum,JS Maré,3,1,,,,,,,RSSSF,rsssf:newcal05:377,,
+2005-0020,2004/05,Oitavas de final,,,2005-04-16,,Entente Gélima,CA Saint-Louis,1,1,4,2,,,,,RSSSF,rsssf:newcal05:378,,depois da prorrogação
+2005-0021,2004/05,Oitavas de final,,,2005-04-30,,Hienghène Sport,JS Baco,3,3,0,3,,,,,RSSSF,rsssf:newcal05:380,,depois da prorrogação
+2005-0022,2004/05,Quartas de final,,,2005-04-30,,AS Poum,AS Auteuil,2,1,,,,,,,RSSSF,rsssf:newcal05:384,,
+2005-0023,2004/05,Quartas de final,,,2005-05-07,,AS Magenta,Entente Gélima,6,0,,,,,,,RSSSF,rsssf:newcal05:386,,
+2005-0024,2004/05,Quartas de final,,,2005-05-07,,USC Nouméa,AS Kunié,3,1,,,,,,,RSSSF,rsssf:newcal05:387,,
+2005-0025,2004/05,Quartas de final,,,2005-05-07,,AS Kirikitr,JS Baco,2,3,,,,,,,RSSSF,rsssf:newcal05:388,,
+2005-0026,2004/05,Semifinal,,,2005-05-14,,AS Magenta,AS Poum,9,1,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal05:391,,
+2005-0027,2004/05,Semifinal,,,2005-05-14,,JS Baco,USC Nouméa,5,0,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal05:392,,
+2005-0028,2004/05,Final,,,2005-05-21,,AS Magenta,JS Baco,2,1,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal05:395,,
+2006-0001,2005/06,Oitavas de final,,,2006-03-11,,ACB Poya,AS Magenta,1,7,,,,,,,RSSSF,rsssf:newcal06:379,,
+2006-0002,2005/06,Oitavas de final,,,2006-03-11,,AS Kirikitr,JS Baco,0,1,,,,,,,RSSSF,rsssf:newcal06:380,,
+2006-0003,2005/06,Oitavas de final,,,2006-03-11,,Béthel Sport,AS Auteuil,2,1,,,,,,,RSSSF,rsssf:newcal06:381,,depois da prorrogação
+2006-0004,2005/06,Oitavas de final,,,2006-03-11,,AS Mouli,AS Mont-Dore,1,7,,,,,,,RSSSF,rsssf:newcal06:382,,
+2006-0005,2005/06,Oitavas de final,,,2006-03-11,,Thio Sport,AS Kunié,7,1,,,,,,,RSSSF,rsssf:newcal06:383,,
+2006-0006,2005/06,Oitavas de final,,,2006-03-11,,RS Koumac,CA Saint-Louis,4,1,,,,,,,RSSSF,rsssf:newcal06:384,,
+2006-0007,2005/06,Oitavas de final,,,2006-03-11,,Gaïtcha FC,USC Nouméa,0,3,,,,,,,RSSSF,rsssf:newcal06:385,,
+2006-0008,2005/06,Oitavas de final,,,2006-03-11,,SC Ponérihouen,RC Poindimié,5,7,,,,,,,RSSSF,rsssf:newcal06:386,,depois da prorrogação
+2006-0009,2005/06,Quartas de final,,,2006-04-01,,Béthel Sport,AS Mont-Dore,0,2,,,,,,,RSSSF,rsssf:newcal06:390,,
+2006-0010,2005/06,Quartas de final,,,2006-04-01,,RS Koumac,RC Poindimié,3,2,,,,,,,RSSSF,rsssf:newcal06:391,,
+2006-0011,2005/06,Quartas de final,,,2006-04-01,,USC Nouméa,Thio Sport,0,1,,,,,,,RSSSF,rsssf:newcal06:392,,
+2006-0012,2005/06,Quartas de final,,,2006-04-22,,JS Baco,AS Magenta,3,1,,,,,,,RSSSF,rsssf:newcal06:394,,depois da prorrogação
+2006-0013,2005/06,Semifinal,,,2006-04-29,,AS Mont-Dore,Thio Sport,2,1,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal06:397,,depois da prorrogação
+2006-0014,2005/06,Semifinal,,,2006-04-29,,JS Baco,RS Koumac,3,0,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal06:398,,
+2006-0015,2005/06,Final,,,2006-05-27,,AS Mont-Dore,JS Baco,2,1,,,,,,,RSSSF,rsssf:newcal06:401,"Djamali 34, L. Wakanumuné 100; My 90+2",depois da prorrogação
+2007-0001,2006/07,Oitavas de final,,,2007-02-17,,AS Kirikitr,AS Kunié,1,0,,,,,,,RSSSF,rsssf:newcal07:350,,
+2007-0002,2006/07,Oitavas de final,,,2007-02-17,,AS Auteuil,Thio Sport,1,5,,,,,,,RSSSF,rsssf:newcal07:351,,
+2007-0003,2006/07,Oitavas de final,,,2007-02-17,,AS Poum,AS Qanono,1,2,,,,,,,RSSSF,rsssf:newcal07:352,,
+2007-0004,2006/07,Oitavas de final,,,2007-02-17,,ASC Boulouparis,USC Nouméa,3,3,2,1,,,,,RSSSF,rsssf:newcal07:353,,depois da prorrogação
+2007-0005,2006/07,Oitavas de final,,,2007-02-17,,AS Lössi,AS Témala-Ouélisse,5,2,,,,,,,RSSSF,rsssf:newcal07:354,,
+2007-0006,2006/07,Oitavas de final,,,2007-02-17,,AS Mont-Dore,AC Canala,6,0,,,,,,,RSSSF,rsssf:newcal07:355,,
+2007-0007,2006/07,Oitavas de final,,,2007-02-17,,JS Baco,JS Ny,7,2,,,,,,,RSSSF,rsssf:newcal07:356,,
+2007-0008,2006/07,Oitavas de final,,,2007-02-17,,RC Poindimié,AS Magenta,0,3,,,,,,,RSSSF,rsssf:newcal07:357,,
+2007-0009,2006/07,Quartas de final,,,2007-03-10,,AS Qanono,AS Lössi,2,2,2,4,,,,,RSSSF,rsssf:newcal07:360,,depois da prorrogação
+2007-0010,2006/07,Quartas de final,,,2007-03-10,,AS Magenta,ASC Boulouparis,7,2,,,,,,,RSSSF,rsssf:newcal07:361,,
+2007-0011,2006/07,Quartas de final,,,2007-03-10,,JS Baco,AS Kirikitr,0,1,,,,,,,RSSSF,rsssf:newcal07:362,,
+2007-0012,2006/07,Quartas de final,,,2007-03-10,,Thio Sport,AS Mont-Dore,0,3,,,,,,,RSSSF,rsssf:newcal07:363,,
+2007-0013,2006/07,Semifinal,,,2007-03-24,,AS Kirikitr,AS Mont-Dore,1,2,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal07:366,"Wajoka 77; Djamali 55, Hapalama 70pen",
+2007-0014,2006/07,Semifinal,,,2007-03-24,,AS Lössi,AS Magenta,6,2,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal07:368,"Watrone 7, Tain 13, Wajoka 14, 32, L.Wahnyamalla 30, Naxue 40; P.Kaudré 9, Goué 77",
+2007-0015,2006/07,Final,,,2007-05-05,,AS Mont-Dore,AS Lössi,0,1,,,,Stade Numa-Daly,Nouméa,6000,RSSSF,rsssf:newcal07:373,Luther Wahnyamala 52,
+2008-0001,2007/08,Oitavas de final,,,2008-02-14,,AS Magenta,JS Maré,9,0,,,,,,,RSSSF,rsssf:newcal08:522,,
+2008-0002,2007/08,Oitavas de final,,,2008-02-16,,AS Mont-Dore,Étoile de Banoutr,4,0,,,,,,,RSSSF,rsssf:newcal08:524,,
+2008-0003,2007/08,Oitavas de final,,,2008-02-16,,AS Kirikitr,AS Lössi,1,1,0,3,,,,,RSSSF,rsssf:newcal08:525,,depois da prorrogação
+2008-0004,2007/08,Oitavas de final,,,2008-02-16,,Gaïtcha FC,AS Kunié,2,0,,,,,,,RSSSF,rsssf:newcal08:526,,
+2008-0005,2007/08,Oitavas de final,,,2008-02-16,,ES Houaïlou,JS Baco,1,2,,,,,,,RSSSF,rsssf:newcal08:527,,
+2008-0006,2007/08,Oitavas de final,,,2008-02-17,,FC Auteuil,Thio Sport,2,6,,,,,,,RSSSF,rsssf:newcal08:529,,
+2008-0007,2007/08,Oitavas de final,,,2008-02-17,,AS Mouli,Hienghène Sport,0,9,,,,,,,RSSSF,rsssf:newcal08:530,,
+2008-0008,2007/08,Oitavas de final,,,2008-02-24,,AS Témala-Ouélisse,ACB Poya,2,1,,,,,,,RSSSF,rsssf:newcal08:532,,
+2008-0009,2007/08,Quartas de final,,,2008-03-15,,Gaïtcha FC,AS Mont-Dore,2,4,,,,,,,RSSSF,rsssf:newcal08:536,,
+2008-0010,2007/08,Quartas de final,,,2008-03-15,,Hienghène Sport,AS Magenta,2,3,,,,,,,RSSSF,rsssf:newcal08:537,,
+2008-0011,2007/08,Quartas de final,,,2008-03-16,,JS Baco,Thio Sport,1,1,3,5,,,,,RSSSF,rsssf:newcal08:539,,depois da prorrogação
+2008-0012,2007/08,Quartas de final,,,2008-03-16,,AS Témala-Ouélisse,AS Lössi,1,6,,,,,,,RSSSF,rsssf:newcal08:540,,
+2008-0013,2007/08,Semifinal,,,2008-04-12,,Thio Sport,AS Mont-Dore,0,4,,,,,,,RSSSF,rsssf:newcal08:543,,
+2008-0014,2007/08,Semifinal,,,2008-04-12,,AS Magenta,AS Lössi,1,2,,,,,,,RSSSF,rsssf:newcal08:544,,
+2008-0015,2007/08,Final,,,2008-05-03,,AS Mont-Dore,AS Lössi,3,0,,,,Stade Numa-Daly,Nouméa,3500,RSSSF,rsssf:newcal08:547,"Ramon Djamali 1, Marius Mapou 34, Dominique Sawa 77",
+2009-0001,2008/09,Oitavas de final,,,2009-02-12,,AS Tiga Sport,AS Mont-Dore,2,10,,,,,,,RSSSF,rsssf:newcal09:611,,
+2009-0002,2008/09,Oitavas de final,,,2009-02-14,,AS Wetr,Gaïtcha FC,0,5,,,,,,,RSSSF,rsssf:newcal09:613,,
+2009-0003,2008/09,Oitavas de final,,,2009-02-14,,AS Magenta,AS Lössi,3,1,,,,,,,RSSSF,rsssf:newcal09:614,,
+2009-0004,2008/09,Oitavas de final,,,2009-02-14,,AS Kunié,JS Maré,3,1,,,,,,,RSSSF,rsssf:newcal09:615,,
+2009-0005,2008/09,Oitavas de final,,,2009-02-14,,AS Mouli,AS Poum,3,1,,,,,,,RSSSF,rsssf:newcal09:616,,
+2009-0006,2008/09,Oitavas de final,,,2009-02-14,,AS Témala-Ouélisse,AS Qanono,2,7,,,,,,,RSSSF,rsssf:newcal09:617,,
+2009-0007,2008/09,Oitavas de final,,,2009-02-14,,JS Baco,Thio Sport,,,,,abd,,,,RSSSF,rsssf:newcal09:618,,"abandonado aos 5 minutos com 0-0, pela chuva; jogado de novo em 07/03"
+2009-0008,2008/09,Oitavas de final,,,2009-03-07,,AS Goa,Hienghène Sport,2,7,,,,,,,RSSSF,rsssf:newcal09:620,,
+2009-0009,2008/09,Oitavas de final,,,2009-03-07,,JS Baco,Thio Sport,2,4,,,,,,,RSSSF,rsssf:newcal09:621,,jogo repetido (o de 14/02 foi abandonado pela chuva)
+2009-0010,2008/09,Quartas de final,,,2009-04-04,,Thio Sport,AS Kunié,3,1,,,,,,,RSSSF,rsssf:newcal09:624,,
+2009-0011,2008/09,Quartas de final,,,2009-04-04,,AS Mouli,AS Qanono,2,0,,,,,,,RSSSF,rsssf:newcal09:625,,
+2009-0012,2008/09,Quartas de final,,,2009-04-04,,AS Mont-Dore,Gaïtcha FC,4,0,,,,,,,RSSSF,rsssf:newcal09:626,,
+2009-0013,2008/09,Quartas de final,,,2009-04-04,,Hienghène Sport,AS Magenta,0,3,,,,,,,RSSSF,rsssf:newcal09:627,,
+2009-0014,2008/09,Semifinal,,,2009-05-23,,Thio Sport,AS Magenta,0,2,,,,,,,RSSSF,rsssf:newcal09:630,"Fabrice Wacapo 42, 63",
+2009-0015,2008/09,Semifinal,,,2009-05-23,,AS Mouli,AS Mont-Dore,3,4,,,,,,,RSSSF,rsssf:newcal09:632,"Johan Gnavit 44, Gwenaël Poulawa 52, Marcel Mindia 90; Rémy Matao 15og, 90+2og, Georges Wadrenges 58, Ramon Djamali 87",
+2009-0016,2008/09,Final,,,2009-05-30,,AS Magenta,AS Mont-Dore,3,3,2,4,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal09:637,"Marius Bako 35, Pierre Wajoka 74, Philippe Kokone 120; Francis Watrone 65, Georges Wadrengess 90+1, 99pen",depois da prorrogação
+2010-0001,2010,Final,,,,,AS Magenta,Gaïtcha FC,2,1,,,,,,,RSSSF,rsssf:newcal2010:353,,
+2011-0001,2011,Oitavas de final,,,2011-06-15,,AS Kunié,AS Magenta,1,3,,,,,,,RSSSF,rsssf:newcal2011:268,,
+2011-0002,2011,Oitavas de final,,,2011-06-18,,Hienghène Sport,ASC Boulouparis,9,0,,,,,,,RSSSF,rsssf:newcal2011:270,,
+2011-0003,2011,Oitavas de final,,,2011-06-18,,AS Goa,AS Lössi,2,5,,,,,,,RSSSF,rsssf:newcal2011:271,,
+2011-0004,2011,Oitavas de final,,,2011-06-18,,CA Saint-Louis,AS Qanono,0,3,,,,,,,RSSSF,rsssf:newcal2011:272,,
+2011-0005,2011,Oitavas de final,,,2011-06-18,,Gaïtcha FC,AS Ponoz,5,0,,,,,,,RSSSF,rsssf:newcal2011:273,,
+2011-0006,2011,Oitavas de final,,,2011-06-18,,AS Tiga Sport,USC Nouméa,7,4,,,,,,,RSSSF,rsssf:newcal2011:274,,
+2011-0007,2011,Oitavas de final,,,2011-06-18,,AS Mouli,Thio Sport,1,2,,,,,,,RSSSF,rsssf:newcal2011:275,,
+2011-0008,2011,Oitavas de final,,,2011-06-18,,AS Mont-Dore,RC Poindimié,5,0,,,,,,,RSSSF,rsssf:newcal2011:276,,
+2011-0009,2011,Quartas de final,,,,,AS Qanono,Thio Sport,,,,,wo,,,,RSSSF,rsssf:newcal2011:279,,vitória do Thio Sport sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0010,2011,Quartas de final,,,,,AS Mont-Dore,AS Magenta,,,,,wo,,,,RSSSF,rsssf:newcal2011:280,,vitória do AS Magenta sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0011,2011,Quartas de final,,,,,AS Tiga Sport,Gaïtcha FC,,,,,wo,,,,RSSSF,rsssf:newcal2011:281,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0012,2011,Quartas de final,,,,,AS Lössi,Hienghène Sport,,,,,wo,,,,RSSSF,rsssf:newcal2011:282,,vitória do AS Lössi sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0013,2011,Semifinal,,,2011-07-16,,Thio Sport,Gaïtcha FC,,,,,wo,,,,RSSSF,rsssf:newcal2011:285,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0014,2011,Semifinal,,,2011-07-16,,AS Lössi,AS Magenta,,,,,wo,,,,RSSSF,rsssf:newcal2011:286,,vitória do AS Magenta sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0015,2011,Final,,,2011-07-30,,Gaïtcha FC,AS Magenta,2,0,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2011:289,"Wajoka 1, Hmuzo 36",
+2012-0001,2012,Oitavas de final,,,2012-07-14,,AS Wet,AS Qanono,0,1,,,,,,,RSSSF,rsssf:newcal2012:287,,
+2012-0002,2012,Oitavas de final,,,2012-07-14,,FC Bélep,AS Kunié,2,0,,,,,,,RSSSF,rsssf:newcal2012:288,,
+2012-0003,2012,Oitavas de final,,,2012-07-14,,JS Baco,AS Tiga Sport,,,,,wo,,,,RSSSF,rsssf:newcal2012:289,,vitória do JS Baco sem placar conhecido (a RSSSF diz só quem venceu)
+2012-0004,2012,Oitavas de final,,,2012-07-14,,AS Grand Nord,Gaïtcha FC,,,,,wo,,,,RSSSF,rsssf:newcal2012:290,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+2012-0005,2012,Oitavas de final,,,2012-07-14,,JS Maré,AS Lössi,3,7,,,,,,,RSSSF,rsssf:newcal2012:291,,
+2012-0006,2012,Oitavas de final,,,2012-07-14,,Hienghène Sport,ES Maréenne,,,,,wo,,,,RSSSF,rsssf:newcal2012:292,,vitória do Hienghène Sport sem placar conhecido (a RSSSF diz só quem venceu)
+2012-0007,2012,Oitavas de final,,,2012-07-14,,AS Mont-Dore,Thio Sport,2,1,,,,,,,RSSSF,rsssf:newcal2012:293,,
+2012-0008,2012,Oitavas de final,,,2012-07-15,,AS Mouli,AS Magenta,2,8,,,,,,,RSSSF,rsssf:newcal2012:295,,
+2012-0009,2012,Quartas de final,,,2012-08-11,,Gaïtcha FC,JS Baco,2,2,3,4,,,,,RSSSF,rsssf:newcal2012:298,,depois da prorrogação
+2012-0010,2012,Quartas de final,,,2012-08-11,,FC Bélep,AS Lössi,0,9,,,,,,,RSSSF,rsssf:newcal2012:299,,
+2012-0011,2012,Quartas de final,,,2012-08-11,,AS Mont-Dore,AS Magenta,1,5,,,,,,,RSSSF,rsssf:newcal2012:300,,
+2012-0012,2012,Quartas de final,,,2012-08-11,,AS Qanono,Hienghène Sport,6,5,,,,,,,RSSSF,rsssf:newcal2012:301,,
+2012-0013,2012,Semifinal,,,2012-09-01,,AS Lössi,AS Qanono,2,1,,,,,,,RSSSF,rsssf:newcal2012:304,,
+2012-0014,2012,Semifinal,,,2012-09-01,,AS Magenta,JS Baco,2,1,,,,,,,RSSSF,rsssf:newcal2012:305,,
+2012-0015,2012,Final,,,2012-11-03,,AS Lössi,AS Magenta,1,1,3,2,,,,,RSSSF,rsssf:newcal2012:308,,depois da prorrogação
+2013-0001,2013,Dezesseis-avos de final,,,2013-07-06,,AS Témala-Ouélisse,Hienghène Sport,1,11,,,,,,,RSSSF,rsssf:newcal2013:352,,
+2013-0002,2013,Dezesseis-avos de final,,,2013-07-06,,AS Mouli,Entente du Sud,4,1,,,,,,,RSSSF,rsssf:newcal2013:353,,
+2013-0003,2013,Dezesseis-avos de final,,,2013-07-06,,Sporting Pwevo,AS Mont-Dore,1,7,,,,,,,RSSSF,rsssf:newcal2013:354,,
+2013-0004,2013,Dezesseis-avos de final,,,2013-07-06,,AS Kunié,JS Baco,1,0,,,,,,,RSSSF,rsssf:newcal2013:355,,
+2013-0005,2013,Dezesseis-avos de final,,,2013-07-06,,Tonnerre de Tchamba,RC Poindimié,4,1,,,,,,,RSSSF,rsssf:newcal2013:356,,
+2013-0006,2013,Dezesseis-avos de final,,,2013-07-06,,ES Maréenne,Espadons de Bélep,,,,,wo,,,,RSSSF,rsssf:newcal2013:357,,W.O.: o Espadons de Bélep não compareceu
+2013-0007,2013,Dezesseis-avos de final,,,2013-07-07,,AS Wetr,FC Auteuil,2,1,,,,,,,RSSSF,rsssf:newcal2013:359,,
+2013-0008,2013,Dezesseis-avos de final,,,2013-07-07,,JS Maré,FC Bélep,1,3,,,,,,,RSSSF,rsssf:newcal2013:360,,
+2013-0009,2013,Dezesseis-avos de final,,,2013-07-10,,AS Magenta,AGJP,5,2,,,,,,,RSSSF,rsssf:newcal2013:362,,
+2013-0010,2013,Dezesseis-avos de final,,,2013-07-13,,AS Lössi,AS Grand Nord,1,1,,,,,,,RSSSF,rsssf:newcal2013:364,,depois da prorrogação; o AS Lössi venceu nos pênaltis (placar dos pênaltis desconhecido)
+2013-0011,2013,Dezesseis-avos de final,,,2013-07-13,,USC Nouméa,ES Wacaélé,2,1,,,,,,,RSSSF,rsssf:newcal2013:365,,
+2013-0012,2013,Dezesseis-avos de final,,,2013-07-13,,AS Goa,Gaïtcha FC,,,,,wo,,,,RSSSF,rsssf:newcal2013:366,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+2013-0013,2013,Dezesseis-avos de final,,,2013-07-13,,Saint Jean-Baptiste Nathalo,ASC Boulouparis,,,,,wo,,,,RSSSF,rsssf:newcal2013:367,,vitória do Saint Jean-Baptiste Nathalo sem placar conhecido (a RSSSF diz só quem venceu)
+2013-0014,2013,Dezesseis-avos de final,,,2013-07-13,,Thio Sport,AS Qanono,1,2,,,,,,,RSSSF,rsssf:newcal2013:368,,depois da prorrogação
+2013-0015,2013,Dezesseis-avos de final,,,2013-07-13,,SC Ponérihouen,AS Tiga Sport,,,,,wo,,,,RSSSF,rsssf:newcal2013:369,,vitória do AS Tiga Sport sem placar conhecido (a RSSSF diz só quem venceu)
+2013-0016,2013,Dezesseis-avos de final,,,2013-07-18,,SC Ne Drehu,CMO La Foa,10,1,,,,,,,RSSSF,rsssf:newcal2013:371,,
+2013-0017,2013,Oitavas de final,,,2013-08-03,,AS Qanono,AS Kunié,2,1,,,,,,,RSSSF,rsssf:newcal2013:375,,
+2013-0018,2013,Oitavas de final,,,2013-08-03,,AS Wetr,FC Bélep,3,2,,,,,,,RSSSF,rsssf:newcal2013:376,,
+2013-0019,2013,Oitavas de final,,,2013-08-03,,Gaïtcha FC,AS Mont-Dore,1,2,,,,,,,RSSSF,rsssf:newcal2013:377,,
+2013-0020,2013,Oitavas de final,,,2013-08-03,,Tonnerre de Tchamba,Saint Jean-Baptiste Nathalo,2,2,,,,,,,RSSSF,rsssf:newcal2013:378,,depois da prorrogação; o Saint Jean-Baptiste Nathalo venceu nos pênaltis (placar dos pênaltis desconhecido)
+2013-0021,2013,Oitavas de final,,,2013-08-03,,Hienghène Sport,AS Magenta,5,2,,,,,,,RSSSF,rsssf:newcal2013:379,,
+2013-0022,2013,Oitavas de final,,,2013-08-04,,AS Tiga Sport,USC Nouméa,2,1,,,,,,,RSSSF,rsssf:newcal2013:381,,
+2013-0023,2013,Oitavas de final,,,2013-08-04,,AS Mouli,ES Maréenne,1,2,,,,,,,RSSSF,rsssf:newcal2013:382,,
+2013-0024,2013,Oitavas de final,,,2013-08-04,,SC Ne Drehu,AS Lössi,1,3,,,,,,,RSSSF,rsssf:newcal2013:383,,depois da prorrogação
+2013-0025,2013,Quartas de final,,,2013-09-04,,ES Maréenne,AS Tiga Sport,3,1,,,,,,,RSSSF,rsssf:newcal2013:387,,
+2013-0026,2013,Quartas de final,,,2013-09-07,,AS Mont-Dore,Hienghène Sport,0,2,,,,,,,RSSSF,rsssf:newcal2013:389,,
+2013-0027,2013,Quartas de final,,,2013-09-07,,AS Wetr,AS Qanono,3,4,,,,,,,RSSSF,rsssf:newcal2013:390,,
+2013-0028,2013,Quartas de final,,,2013-09-07,,Saint Jean-Baptiste Nathalo,AS Lössi,0,3,,,,,,,RSSSF,rsssf:newcal2013:391,,
+2013-0029,2013,Semifinal,,,2013-10-05,,Hienghène Sport,AS Lössi,3,2,,,,,,,RSSSF,rsssf:newcal2013:396,,
+2013-0030,2013,Semifinal,,,2013-10-05,,AS Qanono,ES Maréenne,2,0,,,,,,,RSSSF,rsssf:newcal2013:397,,
+2013-0031,2013,Final,,,2013-11-02,,Hienghène Sport,AS Qanono,3,1,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2013:400,,
+2014-0001,2014,Oitavas de final,,,2014-08-09,,Gaïtcha FC,FC Bélep,3,3,5,4,,,,,RSSSF,rsssf:newcal2014:303,,depois da prorrogação
+2014-0002,2014,Oitavas de final,,,2014-08-09,,AS Grand Nord,FC Auteuil,4,3,,,,,,,RSSSF,rsssf:newcal2014:304,,depois da prorrogação
+2014-0003,2014,Oitavas de final,,,2014-08-09,,Hienghène Sport,AS Wetr,4,2,,,,,,,RSSSF,rsssf:newcal2014:305,,
+2014-0004,2014,Oitavas de final,,,2014-08-09,,AS Magenta,AS Kunié,3,1,,,,,,,RSSSF,rsssf:newcal2014:306,,
+2014-0005,2014,Oitavas de final,,,2014-08-09,,AGJP,AS Tiga Sport,1,2,,,,,,,RSSSF,rsssf:newcal2014:307,,
+2014-0006,2014,Oitavas de final,,,2014-08-30,,AS Qanono,Thio Sport,4,0,,,,,,,RSSSF,rsssf:newcal2014:309,,
+2014-0007,2014,Oitavas de final,,,2014-08-30,,SC Ne Drehu,AS Lössi,2,3,,,,,,,RSSSF,rsssf:newcal2014:310,,
+2014-0008,2014,Oitavas de final,,,2014-08-30,,AS Kirikitr,AS Mont-Dore,4,2,,,,,,,RSSSF,rsssf:newcal2014:311,,
+2014-0009,2014,Quartas de final,,,2014-09-06,,Gaïtcha FC,AS Qanono,4,0,,,,,,,RSSSF,rsssf:newcal2014:315,,
+2014-0010,2014,Quartas de final,,,2014-09-06,,AS Magenta,Hienghène Sport,4,2,,,,,,,RSSSF,rsssf:newcal2014:316,,
+2014-0011,2014,Quartas de final,,,2014-09-13,,AS Grand Nord,AS Tiga Sport,3,1,,,,,,,RSSSF,rsssf:newcal2014:318,,depois da prorrogação
+2014-0012,2014,Quartas de final,,,2014-09-14,,AS Lössi,AS Kirikitr,1,1,3,0,,,,,RSSSF,rsssf:newcal2014:320,,depois da prorrogação
+2014-0013,2014,Semifinal,,,2014-10-05,,Gaïtcha FC,AS Magenta,1,3,,,,,,,RSSSF,rsssf:newcal2014:323,,
+2014-0014,2014,Semifinal,,,2014-10-05,,AS Lössi,AS Grand Nord,3,1,,,,,,,RSSSF,rsssf:newcal2014:324,,
+2014-0015,2014,Final,,,2014-11-01,,AS Magenta,AS Lössi,3,1,,,,,,,RSSSF,rsssf:newcal2014:327,,
+2015-0001,2015,Oitavas de final,,,2015-08-07,,AS Wetr,FC Auteuil,4,1,,,,,,,RSSSF,rsssf:newcal2015:372,,
+2015-0002,2015,Oitavas de final,,,2015-08-08,,Hienghène Sport,JS Baco,6,2,,,,,,,RSSSF,rsssf:newcal2015:374,,
+2015-0003,2015,Oitavas de final,,,2015-08-08,,Gaïtcha FC,AS Mont-Dore,1,2,,,,,,,RSSSF,rsssf:newcal2015:375,,
+2015-0004,2015,Oitavas de final,,,2015-08-08,,ES Wacaélé,AS Magenta,1,4,,,,,,,RSSSF,rsssf:newcal2015:376,,
+2015-0005,2015,Oitavas de final,,,2015-08-08,,AS Lössi,AS Grand Nord,0,0,6,7,,,,,RSSSF,rsssf:newcal2015:377,,depois da prorrogação
+2015-0006,2015,Oitavas de final,,,2015-08-08,,AS Goa,AS Qanono,2,1,,,,,,,RSSSF,rsssf:newcal2015:378,,
+2015-0007,2015,Oitavas de final,,,2015-08-26,,AS Ponoz,FC Bélep,3,2,,,,,,,RSSSF,rsssf:newcal2015:380,,depois da prorrogação
+2015-0008,2015,Oitavas de final,,,2015-09-01,,AS Tiga Sport,SC Ne Drehu,1,2,,,,,,,RSSSF,rsssf:newcal2015:382,,
+2015-0009,2015,Quartas de final,,,2015-09-04,,AS Grand Nord,Hienghène Sport,1,4,,,,,,,RSSSF,rsssf:newcal2015:386,,
+2015-0010,2015,Quartas de final,,,2015-09-05,,AS Goa,AS Wetr,2,1,,,,,,,RSSSF,rsssf:newcal2015:388,,
+2015-0011,2015,Quartas de final,,,2015-09-11,,AS Mont-Dore,AS Ponoz,1,1,6,5,,,,,RSSSF,rsssf:newcal2015:390,,depois da prorrogação
+2015-0012,2015,Quartas de final,,,2015-09-12,,SC Ne Drehu,AS Magenta,0,1,,,,,,,RSSSF,rsssf:newcal2015:392,,
+2015-0013,2015,Semifinal,,,2015-10-02,,AS Mont-Dore,AS Goa,2,2,5,3,,,,,RSSSF,rsssf:newcal2015:396,,depois da prorrogação
+2015-0014,2015,Semifinal,,,2015-10-03,,AS Magenta,Hienghène Sport,1,1,4,5,,,,,RSSSF,rsssf:newcal2015:398,,depois da prorrogação
+2015-0015,2015,Final,,,2015-10-24,,AS Mont-Dore,Hienghène Sport,0,3,,,,,,,RSSSF,rsssf:newcal2015:401,,
+2016-0001,2016,Oitavas de final,,,2016-08-13,,Gaïtcha FC,AS Horizon Patho,1,2,,,,,,,RSSSF,rsssf:newcal2016:435,,depois da prorrogação
+2016-0002,2016,Oitavas de final,,,2016-08-13,,USC Nouméa,AS Grand Nord,1,2,,,,,,,RSSSF,rsssf:newcal2016:436,,
+2016-0003,2016,Oitavas de final,,,2016-08-13,,AS Tiga Sport,AS Lössi,0,4,,,,,,,RSSSF,rsssf:newcal2016:437,,
+2016-0004,2016,Oitavas de final,,,2016-08-13,,Hienghène Sport,AS Mont-Dore,3,2,,,,,,,RSSSF,rsssf:newcal2016:438,,
+2016-0005,2016,Oitavas de final,,,2016-08-13,,AS Kunié,SC Ne Drehu,0,1,,,,,,,RSSSF,rsssf:newcal2016:439,,
+2016-0006,2016,Oitavas de final,,,2016-08-13,,AS Wetr,FC Bélep,7,3,,,,,,,RSSSF,rsssf:newcal2016:440,,
+2016-0007,2016,Oitavas de final,,,2016-08-17,,AS Magenta,FC Auteuil-Dumbéa,4,0,,,,,,,RSSSF,rsssf:newcal2016:442,,
+2016-0008,2016,Oitavas de final,,,2016-09-03,,RC Poindimié,ES Wacaélé,2,3,,,,,,,RSSSF,rsssf:newcal2016:444,,
+2016-0009,2016,Quartas de final,,,2016-09-10,,AS Horizon Patho,AS Wetr,3,0,,,,,,,RSSSF,rsssf:newcal2016:447,,
+2016-0010,2016,Quartas de final,,,2016-09-10,,ES Wacaélé,AS Magenta,1,4,,,,,,,RSSSF,rsssf:newcal2016:448,,
+2016-0011,2016,Quartas de final,,,2016-09-10,,SC Ne Drehu,Hienghène Sport,2,3,,,,,,,RSSSF,rsssf:newcal2016:449,,
+2016-0012,2016,Quartas de final,,,2016-09-10,,AS Grand Nord,AS Lössi,1,2,,,,,,,RSSSF,rsssf:newcal2016:450,,
+2016-0013,2016,Semifinal,,,2016-10-14,,AS Lössi,AS Magenta,0,1,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2016:454,,
+2016-0014,2016,Semifinal,,,2016-10-15,,Hienghène Sport,AS Horizon Patho,2,1,,,,Stade Yoshida,Koné,,RSSSF,rsssf:newcal2016:456,,
+2016-0015,2016,Final,,,2016-10-22,,AS Magenta,Hienghène Sport,2,2,4,3,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2016:459,,depois da prorrogação
+2017-0001,2017,Oitavas de final,,,2017-08-05,,AS Grand Nord,AS Kunié,3,1,,,,,,,RSSSF,rsssf:newcal2017:306,,
+2017-0002,2017,Oitavas de final,,,2017-08-05,,RC Poindimié,AGJP,4,5,,,,,,,RSSSF,rsssf:newcal2017:307,,
+2017-0003,2017,Oitavas de final,,,2017-08-05,,AS Tiga Sport,Hienghène Sport,0,0,2,4,,,,,RSSSF,rsssf:newcal2017:308,,depois da prorrogação
+2017-0004,2017,Oitavas de final,,,2017-08-05,,AS Lössi,AS Magenta,4,1,,,,,,,RSSSF,rsssf:newcal2017:309,,
+2017-0005,2017,Oitavas de final,,,2017-08-06,,AS Wetr,FC Bélep,2,1,,,,,,,RSSSF,rsssf:newcal2017:311,,
+2017-0006,2017,Oitavas de final,,,2017-08-12,,AS Horizon Patho,AS Mont-Dore,3,1,,,,,,,RSSSF,rsssf:newcal2017:313,,
+2017-0007,2017,Oitavas de final,,,2017-08-12,,ES Wacaélé,JS Baco,3,0,,,awd,,,,RSSSF,rsssf:newcal2017:314,,W.O.: o JS Baco não compareceu; placar dado 3-0
+2017-0008,2017,Oitavas de final,,,2017-08-26,,SC Ne Drehu,AS Mouli,3,0,,,,,,,RSSSF,rsssf:newcal2017:316,,
+2017-0009,2017,Quartas de final,,,2017-09-09,,AS Wetr,AS Grand Nord,3,0,,,,,,,RSSSF,rsssf:newcal2017:319,,
+2017-0010,2017,Quartas de final,,,2017-09-09,,Hienghène Sport,AGJP,4,0,,,,,,,RSSSF,rsssf:newcal2017:320,,
+2017-0011,2017,Quartas de final,,,2017-09-09,,AS Horizon Patho,AS Lössi,0,1,,,,,,,RSSSF,rsssf:newcal2017:321,,
+2017-0012,2017,Quartas de final,,,2017-09-09,,ES Wacaélé,SC Ne Drehu,2,3,,,,,,,RSSSF,rsssf:newcal2017:322,,
+2017-0013,2017,Semifinal,,,2017-10-07,,AS Wetr,Hienghène Sport,1,4,,,,,,,RSSSF,rsssf:newcal2017:326,,
+2017-0014,2017,Semifinal,,,2017-10-14,,SC Ne Drehu,AS Lössi,2,3,,,,,,,RSSSF,rsssf:newcal2017:328,,depois da prorrogação
+2017-0015,2017,Final,,,2017-10-21,,AS Lössi,Hienghène Sport,2,1,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2017:331,"Roy Kayara 28, Richard Selé 47; Bertrand Kai 42",
+2018-0001,2018,Oitavas de final,,,2018-08-04,,AGJP,Hienghène Sport,0,7,,,,,,,RSSSF,rsssf:newcal2018:349,,
+2018-0002,2018,Oitavas de final,,,2018-08-04,,AS Magenta,Thio Sport,2,2,2,0,,,,,RSSSF,rsssf:newcal2018:350,,depois da prorrogação
+2018-0003,2018,Oitavas de final,,,2018-08-04,,ES Wacaélé,AS Kunié,6,2,,,,,,,RSSSF,rsssf:newcal2018:351,,depois da prorrogação
+2018-0004,2018,Oitavas de final,,,2018-08-04,,AS Horizon Patho,AS Tiga Sport,1,3,,,,,,,RSSSF,rsssf:newcal2018:352,,
+2018-0005,2018,Oitavas de final,,,2018-08-04,,Trio Kedeigne,SC Ne Drehu,3,3,3,4,,,,,RSSSF,rsssf:newcal2018:353,,depois da prorrogação
+2018-0006,2018,Oitavas de final,,,2018-08-04,,SC Ponérihouen,AS Lössi,1,3,,,,,,,RSSSF,rsssf:newcal2018:354,,
+2018-0007,2018,Oitavas de final,,,2018-08-05,,CA Saint-Louis,RC Poindimié,5,2,,,,,,,RSSSF,rsssf:newcal2018:356,,
+2018-0008,2018,Oitavas de final,,,2018-08-05,,AS Mont-Dore,AS Wetr,2,1,,,,,,,RSSSF,rsssf:newcal2018:357,,
+2018-0009,2018,Quartas de final,,,2018-09-01,,AS Tiga Sport,Hienghène Sport,3,4,,,,,,,RSSSF,rsssf:newcal2018:361,,
+2018-0010,2018,Quartas de final,,,2018-09-01,,CA Saint-Louis,AS Mont-Dore,0,3,,,,,,,RSSSF,rsssf:newcal2018:362,,
+2018-0011,2018,Quartas de final,,,2018-09-01,,ES Wacaélé,AS Magenta,0,1,,,,,,,RSSSF,rsssf:newcal2018:363,,
+2018-0012,2018,Quartas de final,,,2018-09-02,,AS Lössi,SC Ne Drehu,1,3,,,,,,,RSSSF,rsssf:newcal2018:365,,
+2018-0013,2018,Semifinal,,,2018-10-06,,AS Mont-Dore,Hienghène Sport,2,3,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2018:368,,
+2018-0014,2018,Semifinal,,,2018-10-06,,AS Magenta,SC Ne Drehu,2,1,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2018:369,,
+2018-0015,2018,Final,,,2018-10-13,,AS Magenta,Hienghène Sport,1,0,,,,Stade Numa-Daly,Nouméa,3500,RSSSF,rsssf:newcal2018:372,Erwan Ausu 57og,
+2019-0001,2019,Oitavas de final,,,2019-09-14,,AS Magenta,CA Saint-Louis,5,0,,,,,,,RSSSF,rsssf:newcal2019:221,,
+2019-0002,2019,Oitavas de final,,,2019-09-14,,AS Wetr,Essor de Maré,4,0,,,,,,,RSSSF,rsssf:newcal2019:222,,
+2019-0003,2019,Oitavas de final,,,2019-09-14,,AS Tiga Sport,RC Poindimié,1,1,3,1,,,,,RSSSF,rsssf:newcal2019:223,,depois da prorrogação
+2019-0004,2019,Oitavas de final,,,2019-09-14,,AS Mont-Dore,JS Baco,1,0,,,,,,,RSSSF,rsssf:newcal2019:224,,
+2019-0005,2019,Oitavas de final,,,2019-09-14,,Dumbéa FC,Trio Kedeigne,3,0,,,,,,,RSSSF,rsssf:newcal2019:225,,
+2019-0006,2019,Oitavas de final,,,2019-09-14,,Hienghène Sport,AS Horizon Patho,1,0,,,,,,,RSSSF,rsssf:newcal2019:226,,
+2019-0007,2019,Oitavas de final,,,2019-09-14,,ES Wacaélé,Inter Bounatcha,7,2,,,,,,,RSSSF,rsssf:newcal2019:227,,
+2019-0008,2019,Oitavas de final,,,2019-09-14,,SC Ne Drehu,AS Lössi,0,1,,,,,,,RSSSF,rsssf:newcal2019:228,,
+2019-0009,2019,Quartas de final,,,2019-09-21,,AS Lössi,Dumbéa FC,3,1,,,,,,,RSSSF,rsssf:newcal2019:231,,
+2019-0010,2019,Quartas de final,,,2019-09-21,,Hienghène Sport,AS Magenta,2,1,,,,,,,RSSSF,rsssf:newcal2019:232,,depois da prorrogação
+2019-0011,2019,Quartas de final,,,2019-09-21,,AS Mont-Dore,ES Wacaélé,1,0,,,,,,,RSSSF,rsssf:newcal2019:233,,
+2019-0012,2019,Quartas de final,,,2019-09-21,,AS Tiga Sport,AS Wetr,4,4,3,4,,,,,RSSSF,rsssf:newcal2019:234,,depois da prorrogação
+2019-0013,2019,Semifinal,,,2019-09-28,,AS Mont-Dore,Hienghène Sport,1,2,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2019:237,,
+2019-0014,2019,Semifinal,,,2019-09-28,,AS Wetr,AS Lössi,0,3,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2019:238,,
+2019-0015,2019,Final,,,2019-10-19,,Hienghène Sport,AS Lössi,5,3,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2019:241,,
+2020-0001,2020,Dezesseis-avos de final,,,2020-08-29,,AS Wetr,SC Ne Drehu,1,2,,,,Stade Edouard Pentecost,Nouméa,,RSSSF,rsssf:newcal2020:184,,
+2020-0002,2020,Dezesseis-avos de final,,,2020-08-29,,AS Lössi,AS Tiga Sport,2,3,,,,Stade Edouard Pentecost,Nouméa,,RSSSF,rsssf:newcal2020:185,,depois da prorrogação
+2020-0003,2020,Dezesseis-avos de final,,,2020-08-29,,AS Mont-Dore,AS Watiwe,5,0,,,,Stade Edouard Pentecost,Nouméa,,RSSSF,rsssf:newcal2020:186,,
+2020-0004,2020,Dezesseis-avos de final,,,2020-08-29,,AS Kirikitr,Hienghène Sport,0,1,,,,Stade Edouard Pentecost,Nouméa,,RSSSF,rsssf:newcal2020:187,,
+2020-0005,2020,Dezesseis-avos de final,,,2020-08-29,,Inter Bounatcha,Goéland Sport Oundjo,0,1,,,,Stade Rivière Salée,Nouméa,,RSSSF,rsssf:newcal2020:189,,
+2020-0006,2020,Dezesseis-avos de final,,,2020-08-29,,US Gélima,Djemeu Sport,5,2,,,,Stade de Boulouparis,,,RSSSF,rsssf:newcal2020:191,,
+2020-0007,2020,Dezesseis-avos de final,,,2020-08-29,,US Kouergoa,ASC Boulouparis,1,3,,,,Stade de Boulouparis,,,RSSSF,rsssf:newcal2020:192,,
+2020-0008,2020,Dezesseis-avos de final,,,2020-08-29,,JS Baco,AS Horizon Patho,0,0,5,4,,Stade Yoshida,Koné,,RSSSF,rsssf:newcal2020:194,,depois da prorrogação
+2020-0009,2020,Dezesseis-avos de final,,,2020-08-29,,ES Wacaélé,AS Kunié,2,3,,,,Stade de la Roche,Maré,,RSSSF,rsssf:newcal2020:196,,depois da prorrogação
+2020-0010,2020,Dezesseis-avos de final,,,2020-08-29,,Essor de Maré,AS Magenta,1,3,,,,Stade de la Roche,Maré,,RSSSF,rsssf:newcal2020:197,,
+2020-0011,2020,Dezesseis-avos de final,,,2020-08-29,,RC Poindimié,AS Paolo,3,0,,,,Stade de Poindimié,,,RSSSF,rsssf:newcal2020:199,,
+2020-0012,2020,Dezesseis-avos de final,,,2020-08-29,,Dumbéa FC,Thio Sport,3,0,,,,Parc G. Dalmas de Koutio,Dumbéa,,RSSSF,rsssf:newcal2020:201,,
+2020-0013,2020,Dezesseis-avos de final,,,2020-08-29,,AS Ponoz,Gaïtcha FC,0,1,,,,Parc G. Dalmas de Koutio,Dumbéa,,RSSSF,rsssf:newcal2020:202,,
+2020-0014,2020,Dezesseis-avos de final,,,2020-08-30,,AS Qanono,AS Mouli,1,0,,,,Stade Edouard Pentecost,Nouméa,,RSSSF,rsssf:newcal2020:204,,
+2020-0015,2020,Dezesseis-avos de final,,,2020-08-30,,CA Saint-Louis,AS Poum,2,1,,,,Stade Rivière Salée,Nouméa,,RSSSF,rsssf:newcal2020:206,,
+2020-0016,2020,Dezesseis-avos de final,,,2020-08-30,,Olympique Nouméa,Étoile de Banoutr,5,1,,,,Stade Rivière Salée,Nouméa,,RSSSF,rsssf:newcal2020:207,,
+2020-0017,2020,Oitavas de final,,,2020-09-12,,US Gélima,SC Ne Drehu,0,2,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2020:211,,
+2020-0018,2020,Oitavas de final,,,2020-09-12,,CA Saint-Louis,AS Magenta,1,3,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2020:212,,
+2020-0019,2020,Oitavas de final,,,2020-09-12,,Olympique Nouméa,JS Baco,4,1,,,,Parc G. Dalmas de Koutio,Dumbéa,,RSSSF,rsssf:newcal2020:214,,
+2020-0020,2020,Oitavas de final,,,2020-09-12,,Dumbéa FC,AS Qanono,1,2,,,,Parc G. Dalmas de Koutio,Dumbéa,,RSSSF,rsssf:newcal2020:215,,
+2020-0021,2020,Oitavas de final,,,2020-09-12,,AS Mont-Dore,Gaïtcha FC,2,0,,,,Stade Rivière Salée,Nouméa,,RSSSF,rsssf:newcal2020:217,,
+2020-0022,2020,Oitavas de final,,,2020-09-12,,Hienghène Sport,AS Tiga Sport,3,0,,,,Stade de Hienghène,,,RSSSF,rsssf:newcal2020:219,,
+2020-0023,2020,Oitavas de final,,,2020-09-12,,RC Poindimié,Goéland Sport Oundjo,7,2,,,,Stade Yoshida,Koné,,RSSSF,rsssf:newcal2020:221,,depois da prorrogação
+2020-0024,2020,Oitavas de final,,,2020-09-12,,AS Kunié,ASC Boulouparis,5,0,,,,Stade Charles de Gaulle,Île des Pins,,RSSSF,rsssf:newcal2020:223,,
+2020-0025,2020,Quartas de final,,,2020-09-26,,SC Ne Drehu,AS Kunié,2,0,,,,Stade Edouard Pentecost,Nouméa,,RSSSF,rsssf:newcal2020:227,,
+2020-0026,2020,Quartas de final,,,2020-09-26,,Hienghène Sport,AS Qanono,2,0,,,,Stade Edouard Pentecost,Nouméa,,RSSSF,rsssf:newcal2020:228,,
+2020-0027,2020,Quartas de final,,,2020-09-26,,RC Poindimié,AS Magenta,0,7,,,,Stade Yoshida,Koné,,RSSSF,rsssf:newcal2020:230,,
+2020-0028,2020,Quartas de final,,,2020-09-27,,AS Mont-Dore,Olympique Nouméa,2,1,,,,Parc G. Dalmas de Koutio,Dumbéa,,RSSSF,rsssf:newcal2020:232,,
+2020-0029,2020,Semifinal,,,2020-10-17,,AS Mont-Dore,SC Ne Drehu,0,1,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2020:235,,
+2020-0030,2020,Semifinal,,,2020-10-17,,AS Magenta,Hienghène Sport,2,3,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2020:236,,depois da prorrogação
+2020-0031,2020,Final,,,2020-10-31,,SC Ne Drehu,Hienghène Sport,1,3,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2020:239,"Mone Wamowe 8; Willy Yentao 45, Yvanoe Bamy 91, 96",depois da prorrogação
+2021-0001,2021,Oitavas de final,,,2021-08-21,,AS Qanono,AS Horizon Patho,1,2,,,,,,,RSSSF,rsssf:newcal2021:260,,
+2021-0002,2021,Oitavas de final,,,2021-08-21,,AS Grand Nord,AS Lössi,0,3,,,,,,,RSSSF,rsssf:newcal2021:261,,
+2021-0003,2021,Oitavas de final,,,2021-08-21,,Dumbéa FC,Hienghène Sport,1,6,,,,,,,RSSSF,rsssf:newcal2021:262,,
+2021-0004,2021,Oitavas de final,,,2021-08-21,,AS Wetr,AS Kunié,3,4,,,,,,,RSSSF,rsssf:newcal2021:263,,
+2021-0005,2021,Oitavas de final,,,2021-08-21,,Gaïtcha FC,AS Mont-Dore,0,5,,,,,,,RSSSF,rsssf:newcal2021:264,,
+2021-0006,2021,Oitavas de final,,,2021-08-21,,RC Poindimié,AS Magenta,0,6,,,,,,,RSSSF,rsssf:newcal2021:265,,
+2021-0007,2021,Oitavas de final,,,2021-09-04,,Trio Kedeigne,JS Baco,2,2,5,6,,,,,RSSSF,rsssf:newcal2021:267,,
+2021-0008,2021,Oitavas de final,,,2021-09-04,,SC Ne Drehu,AS Tiga Sport,0,1,,,,,,,RSSSF,rsssf:newcal2021:268,,
+2022-0001,2022,Oitavas de final,,,2022-08-27,,AS Kunié,Dumbéa FC,1,0,,,,,,,RSSSF,rsssf:newcal2022:375,,
+2022-0002,2022,Oitavas de final,,,2022-08-27,,AS Wetr,SC Ne Drehu,2,1,,,,,,,RSSSF,rsssf:newcal2022:376,,
+2022-0003,2022,Oitavas de final,,,2022-08-27,,AS Tiga Sport,AS Mont-Dore,2,1,,,,,,,RSSSF,rsssf:newcal2022:377,,
+2022-0004,2022,Oitavas de final,,,2022-08-27,,ES Wacaélé,AS Magenta,0,5,,,,,,,RSSSF,rsssf:newcal2022:378,,
+2022-0005,2022,Oitavas de final,,,2022-08-27,,AS Horizon Patho,CA Saint-Louis,4,1,,,,,,,RSSSF,rsssf:newcal2022:379,,
+2022-0006,2022,Oitavas de final,,,2022-08-27,,JS Baco,OC Hmeleck,1,4,,,,,,,RSSSF,rsssf:newcal2022:380,,
+2022-0007,2022,Oitavas de final,,,2022-08-27,,AS Poum,AS Lössi,1,2,,,,,,,RSSSF,rsssf:newcal2022:381,,
+2022-0008,2022,Oitavas de final,,,2022-09-02,,Hienghène Sport,AS Qanono,1,0,,,,,,,RSSSF,rsssf:newcal2022:383,,
+2022-0009,2022,Quartas de final,,,2022-09-01,,AS Lössi,OC Hmeleck,2,1,,,,,,,RSSSF,rsssf:newcal2022:387,,depois da prorrogação
+2022-0010,2022,Quartas de final,,,2022-09-10,,Hienghène Sport,AS Wetr,1,0,,,,,,,RSSSF,rsssf:newcal2022:389,,
+2022-0011,2022,Quartas de final,,,2022-09-10,,AS Magenta,AS Tiga Sport,2,2,2,4,,,,,RSSSF,rsssf:newcal2022:390,,depois da prorrogação
+2022-0012,2022,Quartas de final,,,2022-09-10,,AS Kunié,AS Horizon Patho,2,2,5,4,,,,,RSSSF,rsssf:newcal2022:391,,depois da prorrogação
+2022-0013,2022,Semifinal,,,2022-10-02,,AS Kunié,Hienghène Sport,1,2,,,,,,,RSSSF,rsssf:newcal2022:394,,
+2022-0014,2022,Semifinal,,,2022-10-02,,AS Lössi,AS Tiga Sport,1,2,,,,,,,RSSSF,rsssf:newcal2022:395,,
+2022-0015,2022,Final,,,2022-10-08,,Hienghène Sport,AS Tiga Sport,4,3,,,,,,,RSSSF,rsssf:newcal2022:398,"Shaffy Mandaoué 27, Joseph Athalé 73, 76, Brice Dahité 80; Morgan Mathelon 20, Shene Welepane 44, David Bearune 60",
+2023-0001,2023,Dezesseis-avos de final,,,2023-07-08,,SC Ponérihouen,AJS Koindé,0,2,,,,,,,RSSSF,rsssf:newcal2023:300,,
+2023-0002,2023,Dezesseis-avos de final,,,2023-07-08,,ASC Gaïca,AS Lössi,1,3,,,,,,,RSSSF,rsssf:newcal2023:301,,
+2023-0003,2023,Dezesseis-avos de final,,,2023-07-08,,FC Bélep,Drehu AC,3,1,,,,,,,RSSSF,rsssf:newcal2023:302,,depois da prorrogação
+2023-0004,2023,Dezesseis-avos de final,,,2023-07-08,,US Yaté,AS Tiga Sport,0,3,,,,,,,RSSSF,rsssf:newcal2023:303,,
+2023-0005,2023,Dezesseis-avos de final,,,2023-07-08,,JS Baco,Dumbéa FC,0,2,,,,,,,RSSSF,rsssf:newcal2023:304,,
+2023-0006,2023,Dezesseis-avos de final,,,2023-07-08,,Inter Bounatcha,SC Ne Drehu,2,5,,,,,,,RSSSF,rsssf:newcal2023:305,,
+2023-0007,2023,Dezesseis-avos de final,,,2023-07-08,,Waawiluu Sport,USC Nouméa,1,1,1,3,,,,,RSSSF,rsssf:newcal2023:306,,depois da prorrogação
+2023-0008,2023,Dezesseis-avos de final,,,2023-07-08,,CO Main Noire,CA Saint-Louis,2,4,,,,,,,RSSSF,rsssf:newcal2023:307,,depois da prorrogação
+2023-0009,2023,Dezesseis-avos de final,,,2023-07-08,,CS Nengone,AS Kunié,0,1,,,,,,,RSSSF,rsssf:newcal2023:308,,
+2023-0010,2023,Dezesseis-avos de final,,,2023-07-08,,Trio Kedeigne,AS Wetr,2,2,4,5,,,,,RSSSF,rsssf:newcal2023:309,,depois da prorrogação
+2023-0011,2023,Dezesseis-avos de final,,,2023-07-08,,AS Mouli,AS Poum,1,0,,,,,,,RSSSF,rsssf:newcal2023:310,,depois da prorrogação
+2023-0012,2023,Dezesseis-avos de final,,,2023-07-08,,AS Horizon Patho,Hienghène Sport,1,3,,,,,,,RSSSF,rsssf:newcal2023:311,,
+2023-0013,2023,Dezesseis-avos de final,,,2023-07-08,,AS Magenta,AS Mont-Dore,2,0,,,,,,,RSSSF,rsssf:newcal2023:312,,
+2023-0014,2023,Dezesseis-avos de final,,,2023-07-08,,AS Nakéty,AS Watiwe,1,7,,,,,,,RSSSF,rsssf:newcal2023:313,,
+2023-0015,2023,Dezesseis-avos de final,,,2023-07-08,,AC Canala,Thio Sport,0,5,,,,,,,RSSSF,rsssf:newcal2023:314,,
+2023-0016,2023,Oitavas de final,,,2023-07-29,,FC Bélep,AS Lössi,0,3,,,,,,,RSSSF,rsssf:newcal2023:318,,
+2023-0017,2023,Oitavas de final,,,2023-07-29,,Hienghène Sport,Dumbéa FC,3,1,,,,,,,RSSSF,rsssf:newcal2023:319,,
+2023-0018,2023,Oitavas de final,,,2023-07-29,,USC Nouméa,Thio Sport,2,1,,,,,,,RSSSF,rsssf:newcal2023:320,,
+2023-0019,2023,Oitavas de final,,,2023-07-29,,AS Wetr,AS Magenta,0,0,2,4,,,,,RSSSF,rsssf:newcal2023:321,,depois da prorrogação
+2023-0020,2023,Oitavas de final,,,2023-07-29,,SC Ne Drehu,AS Qanono,1,0,,,,,,,RSSSF,rsssf:newcal2023:322,,
+2023-0021,2023,Oitavas de final,,,2023-07-29,,AS Watiwe,AJS Koindé,3,2,,,,,,,RSSSF,rsssf:newcal2023:323,,depois da prorrogação
+2023-0022,2023,Oitavas de final,,,2023-07-29,,AS Mouli,AS Tiga Sport,0,3,,,,,,,RSSSF,rsssf:newcal2023:324,,
+2023-0023,2023,Oitavas de final,,,2023-07-29,,CA Saint-Louis,AS Kunié,1,3,,,,,,,RSSSF,rsssf:newcal2023:325,,depois da prorrogação
+2023-0024,2023,Quartas de final,,,,,AS Tiga Sport,Hienghène Sport,1,1,5,6,,,,,RSSSF,rsssf:newcal2023:328,,depois da prorrogação
+2023-0025,2023,Quartas de final,,,,,SC Ne Drehu,USC Nouméa,4,1,,,,,,,RSSSF,rsssf:newcal2023:329,,
+2023-0026,2023,Quartas de final,,,,,AS Kunié,AS Magenta,2,2,2,4,,,,,RSSSF,rsssf:newcal2023:330,,depois da prorrogação
+2023-0027,2023,Quartas de final,,,,,AS Watiwe,AS Lössi,2,3,,,,,,,RSSSF,rsssf:newcal2023:331,,depois da prorrogação
+2023-0028,2023,Semifinal,,,2023-09-23,,AS Lössi,Hienghène Sport,0,1,,,,,,,RSSSF,rsssf:newcal2023:334,,depois da prorrogação
+2023-0029,2023,Semifinal,,,2023-09-23,,SC Ne Drehu,AS Magenta,0,1,,,,,,,RSSSF,rsssf:newcal2023:335,,
+2023-0030,2023,Final,,,2023-10-07,,AS Magenta,Hienghène Sport,2,2,4,5,,,,,RSSSF,rsssf:newcal2023:338,,depois da prorrogação
+2025-0001,2025,Oitavas de final,,,2025-08-02,,AS Horizon Patho,AS Mont-Dore,7,1,,,,,,,RSSSF,rsssf:newcal2025:169,,
+2025-0002,2025,Oitavas de final,,,2025-08-02,,Hienghène Sport,AS Emo Bélep,5,3,,,,,,,RSSSF,rsssf:newcal2025:170,,
+2025-0003,2025,Oitavas de final,,,2025-08-02,,FC Bélep,SC Ponérihouen,8,1,,,,,,,RSSSF,rsssf:newcal2025:171,,
+2025-0004,2025,Oitavas de final,,,2025-08-02,,ASC Gaïca,AS Tiga Sport,0,1,,,,,,,RSSSF,rsssf:newcal2025:172,,
+2025-0005,2025,Oitavas de final,,,2025-08-02,,AS Kunié,SC Ne Drehu,1,1,6,5,,,,,RSSSF,rsssf:newcal2025:173,,
+2025-0006,2025,Oitavas de final,,,2025-08-03,,AS Magenta,Thio Sport,8,1,,,,,,,RSSSF,rsssf:newcal2025:175,,
+2025-0007,2025,Oitavas de final,,,2025-08-10,,AS Lössi,Drehu AC,1,1,4,2,,,,,RSSSF,rsssf:newcal2025:177,,
+2025-0008,2025,Oitavas de final,,,2025-08-13,,ES Wacaélé,CA Saint-Louis,0,4,,,,,,,RSSSF,rsssf:newcal2025:179,,
+2025-0009,2025,Quartas de final,,,2025-08-16,,AS Horizon Patho,Hienghène Sport,3,2,,,,,,,RSSSF,rsssf:newcal2025:183,,
+2025-0010,2025,Quartas de final,,,2025-08-16,,AS Kunié,CA Saint-Louis,1,2,,,,,,,RSSSF,rsssf:newcal2025:184,,
+2025-0011,2025,Quartas de final,,,2025-08-17,,AS Magenta,FC Bélep,3,0,,,,,,,RSSSF,rsssf:newcal2025:186,,
+2025-0012,2025,Quartas de final,,,2025-08-17,,AS Tiga Sport,AS Lössi,6,0,,,,,,,RSSSF,rsssf:newcal2025:187,,
+2025-0013,2025,Semifinal,,,2025-08-30,,AS Horizon Patho,AS Magenta,0,2,,,,,,,RSSSF,rsssf:newcal2025:190,,
+2025-0014,2025,Semifinal,,,2025-08-30,,AS Tiga Sport,CA Saint-Louis,2,0,,,,,,,RSSSF,rsssf:newcal2025:191,,
+2025-0015,2025,Final,,,2025-09-20,,AS Magenta,AS Tiga Sport,1,0,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2025:194,,
+2026-0001,2026,Dezesseis-avos de final,,,2026-06-27,,AS Mont-Dore,SC Ne Drehu,3,5,,,,,,,RSSSF,rsssf:newcal2026:233,,
+2026-0002,2026,Dezesseis-avos de final,,,2026-06-27,,Hienghène Sport,CA Saint-Louis,1,1,5,6,,,,,RSSSF,rsssf:newcal2026:234,,
+2026-0003,2026,Dezesseis-avos de final,,,2026-06-27,,AS Kunié,USC Nouméa,5,0,,,,,,,RSSSF,rsssf:newcal2026:235,,
+2026-0004,2026,Dezesseis-avos de final,,,2026-06-27,,Païta FC,AS Horizon Patho,0,3,,,,,,,RSSSF,rsssf:newcal2026:236,,
+2026-0005,2026,Dezesseis-avos de final,,,2026-06-27,,Thio Sport,ASC Gaïca,2,2,4,3,,,,,RSSSF,rsssf:newcal2026:237,,
+2026-0006,2026,Dezesseis-avos de final,,,2026-06-27,,OC Hmeleck,AS Emo Bélep,5,3,,,,,,,RSSSF,rsssf:newcal2026:238,,
+2026-0007,2026,Dezesseis-avos de final,,,2026-06-27,,ASC Boulouparis,Vook Olympique,2,1,,,,,,,RSSSF,rsssf:newcal2026:239,,
+2026-0008,2026,Dezesseis-avos de final,,,2026-06-27,,JS Baco,Essor Dumbéa,1,7,,,,,,,RSSSF,rsssf:newcal2026:240,,
+2026-0009,2026,Dezesseis-avos de final,,,2026-06-27,,Inter Bounatcha,AS Qanono,1,4,,,,,,,RSSSF,rsssf:newcal2026:241,,
+2026-0010,2026,Dezesseis-avos de final,,,2026-06-27,,ES Wacaélé,SC Ponérihouen,3,0,,,awd,,,,RSSSF,rsssf:newcal2026:242,,W.O.: o SC Ponérihouen não compareceu; placar dado 3-0
+2026-0011,2026,Dezesseis-avos de final,,,2026-06-27,,Trio Kedeigne,CS Nengone,3,2,,,,,,,RSSSF,rsssf:newcal2026:243,,
+2026-0012,2026,Dezesseis-avos de final,,,2026-06-27,,CO Main Noire,RC Poindimié,1,2,,,,,,,RSSSF,rsssf:newcal2026:244,,
+2026-0013,2026,Dezesseis-avos de final,,,2026-06-28,,AS Magenta,AS Mouli,4,0,,,,,,,RSSSF,rsssf:newcal2026:246,,
+2026-0014,2026,Dezesseis-avos de final,,,2026-06-28,,AS Lössi,AS Tiga Sport,4,1,,,,,,,RSSSF,rsssf:newcal2026:247,,
+2026-0015,2026,Dezesseis-avos de final,,,2026-07-04,,Waguelilo Kapital,FC Bélep,0,2,,,,,,,RSSSF,rsssf:newcal2026:249,,
+2026-0016,2026,Dezesseis-avos de final,,,2026-07-04,,AS Wetr,Waawiluu Sport,3,0,,,,,,,RSSSF,rsssf:newcal2026:250,,
+2026-0017,2026,Oitavas de final,,,2026-07-18,,AS Lössi,RC Poindimié,4,2,,,,,,,RSSSF,rsssf:newcal2026:254,,
+2026-0018,2026,Oitavas de final,,,2026-07-18,,Trio Kedeigne,ASC Boulouparis,,,,,abd,,,,RSSSF,rsssf:newcal2026:255,,abandonado no intervalo com 0-1; jogado de novo em 22/07
+2026-0019,2026,Oitavas de final,,,2026-07-19,,AS Wetr,AS Qanono,3,1,,,,,,,RSSSF,rsssf:newcal2026:257,,
+2026-0020,2026,Oitavas de final,,,2026-07-19,,AS Horizon Patho,ES Wacaélé,2,1,,,,,,,RSSSF,rsssf:newcal2026:258,,
+2026-0021,2026,Oitavas de final,,,2026-07-19,,SC Ne Drehu,FC Bélep,2,3,,,,,,,RSSSF,rsssf:newcal2026:259,,depois da prorrogação
+2026-0022,2026,Oitavas de final,,,2026-07-22,,Trio Kedeigne,ASC Boulouparis,1,2,,,,,,,RSSSF,rsssf:newcal2026:262,,jogo repetido (o de 18/07 foi abandonado no intervalo)
+2026-0023,2026,Oitavas de final,,,2026-07-25,,AS Magenta,AS Kunié,0,1,,,,,,,RSSSF,rsssf:newcal2026:264,,
+2026-0024,2026,Oitavas de final,,,2026-07-25,,OC Hmeleck,CA Saint-Louis,0,2,,,,,,,RSSSF,rsssf:newcal2026:265,,
+2026-0025,2026,Oitavas de final,,,2026-07-26,,Essor Dumbéa,Thio Sport,3,3,4,2,,,,,RSSSF,rsssf:newcal2026:267,,depois da prorrogação
+2026-0026,2026,Quartas de final,,,2026-08-01,,ASC Boulouparis,FC Bélep,0,4,,,,,,,RSSSF,rsssf:newcal2026:271,,
+2026-0027,2026,Quartas de final,,,2026-08-09,,AS Kunié,CA Saint-Louis,3,1,,,,,,,RSSSF,rsssf:newcal2026:273,,
+2026-0028,2026,Quartas de final,,,2026-08-09,,AS Wetr,Essor Dumbéa,1,2,,,,,,,RSSSF,rsssf:newcal2026:274,,
+2026-0029,2026,Quartas de final,,,2026-08-09,,AS Lössi,AS Horizon Patho,0,2,,,,,,,RSSSF,rsssf:newcal2026:275,,depois da prorrogação
+2026-0030,2026,Semifinal,,,2026-08-29,,Essor Dumbéa,AS Kunié,0,2,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2026:278,,
+2026-0031,2026,Semifinal,,,2026-08-29,,AS Horizon Patho,FC Bélep,4,2,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2026:279,,
+2026-0032,2026,Final,,,2026-09-12,,AS Kunié,AS Horizon Patho,0,1,,,,,,,RSSSF,rsssf:newcal2026:282,Cylo Gope 85,

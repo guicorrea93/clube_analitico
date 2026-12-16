@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (FACT, a copa de Fiji, `fij-copa`).
+Última atualização: 16/12/2026 (Coupe de Calédonie, `ncl-copa`).
 
 ## 1. Escopo e regras
 
@@ -44,7 +44,8 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
 | `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 14a3c3a7 | parte 1 |
 | `sol-copa` Knockout Championship (copa) | 2 (2011 e 2012) | 24 | 8 (os da sol-1) | "Knockout Championship das Ilhas Salomão (sol-copa)" | não |
-| `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | "FACT, a copa de Fiji (fij-copa)" | não |
+| `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | 8212d77b | não |
+| `ncl-copa` Coupe de Calédonie (copa) | 71 (1954–2026, sem 1955 e 2024; 2021 sem campeão) | 549 | 112 (57 só da copa) | "Coupe de Calédonie (ncl-copa)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -80,9 +81,10 @@ Kiribati para o fim e passar às copas):
 |---|---|---|---|---|
 | 1 | Nova Zelândia | Chatham Cup | `nzl-copa` | pronta em 16/12: partes 1 (e5a7c3af), 2 (89b2c888) e 3 (1998-2026, commit "Chatham Cup, parte 3") |
 | 2 | Ilhas Salomão | Knockout Championship (2011-2012) | `sol-copa` | pronta em 16/12 (fd6bf7f1) |
-| 3 | Fiji | FACT, Fiji FA Cup Tournament (1991-2026) | `fij-copa` | pronta em 16/12 |
-| 4 | Nova Caledônia | a copa nacional, se houver | `ncl-copa` | **próxima** (pesquisa e escopo antes) |
-| 5-11 | Taiti ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
+| 3 | Fiji | FACT, Fiji FA Cup Tournament (1991-2026) | `fij-copa` | pronta em 16/12 (8212d77b) |
+| 4 | Nova Caledônia | Coupe de Calédonie (1954-2026) | `ncl-copa` | pronta em 16/12 |
+| 5 | Taiti | a copa nacional, se houver | `tah-copa` | **próxima** (pesquisa e escopo antes) |
+| 6-11 | Vanuatu ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
 
 ### Estado de cada competição
 
@@ -163,7 +165,10 @@ Kiribati para o fim e passar às copas):
    `docs/coleta/pedidos-oceania.md`. No GitHub (fd6bf7f1).
 19. **Fiji (`fij-copa`): pronta em 16/12** (escopo aprovado; decisões abaixo, em "Fiji: escopo da copa"); a FACT, 35
    edições (1991-2026, sem 2021), 518 jogos, os clubes da fij-1; teste de carga OK; recado no fim de
-   `docs/coleta/pedidos-oceania.md`. **Próxima: a copa da Nova Caledônia (`ncl-copa`)**, com pesquisa e escopo antes.
+   `docs/coleta/pedidos-oceania.md`. No GitHub (8212d77b).
+20. **Nova Caledônia (`ncl-copa`): pronta em 16/12** (escopo aprovado; decisões abaixo, em "Nova Caledônia: escopo da
+   copa"); a Coupe de Calédonie, 71 edições (1954-2026), 549 jogos, 112 clubes (57 só da copa); teste de carga OK; recado
+   no fim de `docs/coleta/pedidos-oceania.md`. **Próxima: a copa do Taiti (`tah-copa`)**, com pesquisa e escopo antes.
 
 ### Decisões do Guilherme (23/11)
 
@@ -315,6 +320,22 @@ Kiribati para o fim e passar às copas):
   (Marist nas Ilhas Salomão, Satellite FC na Costa do Marfim). Nomes das edições pelo título da página ("1977/78", não
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
+
+### Nova Caledônia: escopo da copa (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
+
+- `ncl-copa` = a Coupe de Calédonie, de 1954 a 2026 (não houve em 1955 nem em 2024, os distúrbios; 2021 parou nas
+  quartas pela covid: entra com as oitavas, sem campeão, D-31). O campeão vai à 7ª fase da Copa da França.
+- Só a fase nacional (a partir de onde entram os clubes da 1ª divisão: 16-avos ou oitavas): as eliminatórias das
+  províncias ficam de fora (poucos anos, incompletas, clubes de vila sem identidade). De 1954 a 1998 só as finais (a
+  lista da RSSSF), com as finais repetidas (1961, 1967, 1968, 1976) com os dois jogos; 1964 pela lista, com a versão
+  duvidosa (USC Nouméa bt Pôms de Mou) na observação.
+- Temporada cruzada de 2003 a 2009 ("2002/03" a "2008/09", como a Wikipédia em inglês e a ncl-1); as datas da fase
+  nacional são do ano da final.
+- Fontes: RSSSF (newcalcuphist e as páginas de temporada de 1999 a 2026) e Wikipédia (listas de finais em inglês e
+  francês; artigos de 2018 e 2019). Tudo bate.
+- Fora: o Trophée des Champions (supercopa), a Coupe T.O.M. e as copas de futsal, femininas e de base.
+- Código: `ler.py` (TRECHOS: as linhas da fase nacional de cada página), `clubes_copa.py` (a ncl-1 mais os clubes só da
+  copa, com as separações) e `importar.py`.
 
 ### Fiji: escopo da copa (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
 
@@ -480,6 +501,17 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
     2007: semifinais e final com data "Apr 6" (era 6 de maio); 2020: semifinal interrompida e terminada uma semana depois
     (duas linhas, um jogo só);
   - a Wikipédia soma os pênaltis ao placar em algumas finais (2001 "7 - 6", 2025 "4 - 2"): só serve para o campeão.
+- **Coupe de Calédonie (16/12):**
+  - a seção da copa muda de lugar e de forma a cada ano (eliminatórias por província, "territorial phase", "National
+    Stage"): o trecho da fase nacional de cada página está fixo em `ler.TRECHOS` (linhas do `ler.texto`);
+  - nomes com o nível ("(DH)", "(PH)", "(D1)") e a ilha ("[Lifou]") dentro da linha: saem antes de ler o jogo; datas com
+    dois dias ("[May 3,4]", "[Sep 4,5]") ficam sem data; colchete com estádio, cidade e público ("[May 5, stade Numa-Daly,
+    Nouméa; att: 6,000]") vira as colunas;
+  - a regra da ncl-1 tira o prefixo do nome e juntaria clubes diferentes (AC Thio e Thio Sport; CS Traput e JS Traput;
+    AS Wet e AS Wetr): `clubes_copa.ANTES` separa antes;
+  - "[aet, Lössi on pen]" = venceu nos pênaltis sem o placar; "w/o" = vitória do da esquerda; "awarded 3-0, X forfeited"
+    = W.O. com placar dado; as listas da Wikipédia escrevem os nomes por extenso ("Olympique de Nouméa", "ASLN Nouméa"):
+    `importar.WIKI_NOMES` só para conferir.
 - **Revisão de 03/12 (09/12), vale para todas as ligas:**
   - data com "?" ("[May 18?]") era descartada e o jogo de baixo herdava a data do anterior (o "?" ia até para os autores):
     o leitor comum aceita e põe "data aproximada (RSSSF)" na observação; o ano da data não passa de `ano_fim`;

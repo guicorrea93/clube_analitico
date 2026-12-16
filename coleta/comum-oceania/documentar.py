@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -167,6 +167,14 @@ PENDENCIAS: dict[str, list[str]] = {
         "5 jogos sem resultado na RSSSF (2002, 2011, 2013) ficam de fora; tabelas publicadas que não batem com os jogos em "
         "2000, 2009 e 2012 (erros da página). 1997: título dividido (co-campeões Ba e Labasa).",
         "Autores dos gols só em algumas finais; cartões e público não coletados. Clubes = os da fij-1 (clubes_fij.py).",
+    ],
+    "ncl-copa": [
+        "A Coupe de Calédonie, 1954-2026 (sem 1955 e 2024; 2021 parou nas quartas pela covid: sem campeão, D-31).",
+        "1954-1998: só as finais (lista da RSSSF; finais repetidas de 1961, 1967, 1968 e 1976 com os dois jogos); "
+        "1999-2026: só a fase nacional (16-avos ou oitavas em diante); as eliminatórias das províncias ficam de fora; 2010 só "
+        "com a final.",
+        "Jogos só com o vencedor (\"bt\"/\"lt\") como W.O. sem gols (6 em 2011). Clubes da ncl-1 e 57 que só jogam a copa "
+        "(clubes_copa.py), vários sem cidade; Croix Bleue: a RSSSF diz Ponérihouen, a ncl-1 Nouméa.",
     ],
 }
 

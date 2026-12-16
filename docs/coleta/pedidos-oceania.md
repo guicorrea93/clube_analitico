@@ -685,3 +685,33 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
    - 1999, semifinal Labasa x "Nadi?" (a RSSSF põe o adversário com dúvida);
    - as sedes: só as que a RSSSF dá (a Wikipédia às vezes diverge).
 8. **Próxima competição:** a copa da Nova Caledônia (`ncl-copa`), 4ª da fase 2 pelo ranking, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — ncl-copa — 16/12/2026
+
+1. **O que foi feito:** Coupe de Calédonie (`ncl-copa`), a copa nacional da Nova Caledônia: 71 edições (1954 a 2026; não
+   houve em 1955 nem em 2024; 2021 parou nas quartas), 549 jogos, 112 clubes (55 da ncl-1 e 57 que só jogam a copa).
+   De 1954 a 1998 só as finais; de 1999 a 2026 a fase nacional (16-avos ou oitavas em diante). Fontes: RSSSF (lista de
+   finais e páginas de temporada) e Wikipédia (listas em inglês e francês; artigos de 2018 e 2019). As 70 finais batem
+   com a lista da RSSSF e com as duas Wikipédias; os jogos de 2018 e 2019 batem com a Wikipédia.
+2. **Commit:** o deste recado ("Coleta Oceania: Coupe de Calédonie (ncl-copa)").
+3. **Teste de carga:** `ncl-copa: 71 edições, 549 jogos, 57 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `ncl-copa` (tipo "copa", país `NCL`, menu "Nova Caledônia · Coupe de Calédonie");
+   - temporadas cruzadas de 2003 a 2009 ("2002/03" a "2008/09"), como na ncl-1;
+   - 2021 sem campeão e sem classificação (D-31), só com as oitavas;
+   - finais repetidas (1961, 1967, 1968, 1976): dois jogos na fase "Final"; o campeão é o do segundo;
+   - jogos abandonados e repetidos (2009, 2026): o primeiro como "abd".
+5. **Decisões:** as do escopo de 16/12 (só a fase nacional; sem as eliminatórias das províncias). Novas, do agente, em
+   `coleta/ncl-copa/clubes_copa.py`: clubes que a regra da ncl-1 juntaria pelo nome e ficam separados (AC Thio x Thio
+   Sport; CS Traput x JS Traput; AS Wet x AS Wetr; US Yaté x UAC Yaté; US Gélima x USL Gélima; FC Auteuil-Dumbéa à
+   parte); "AS Magenta Le Nickel" (1991) = AS Magenta; "CSM" (1967) = Club Sportif Militaire; o vice de 1956 é a
+   "Seleção de Ouvéa". Nada esperando o Guilherme.
+6. **O que não deu para coletar:** de 1954 a 1998, tudo menos as finais; 2010 só a final; as eliminatórias das províncias
+   (fora do escopo); autores dos gols (só em algumas finais), cartões; estádio e público na maioria dos jogos; a cidade de
+   vários clubes que só jogam a copa.
+7. **Onde a revisão deve olhar primeiro:**
+   - Croix Bleue: a lista da RSSSF diz Ponérihouen (finais de 1972 e 1983); a ncl-1 tem o clube em Nouméa;
+   - as separações e junções de clubes acima (nenhuma fonte liga ou separa de vez), e "ES Maré" = "ES Maréenne";
+   - 2004, US Gélima x AS Poum (a RSSSF dá 2-3 com dúvida; quem passou foi o US Gélima);
+   - 1964: a final da lista (JS Vallée du Tir 1-0 USC Nouméa) contra a versão do Facebook que a própria RSSSF cita.
+8. **Próxima competição:** a copa do Taiti (`tah-copa`), 5ª da fase 2 pelo ranking, com pesquisa e escopo antes.
