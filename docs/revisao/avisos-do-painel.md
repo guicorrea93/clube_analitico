@@ -215,3 +215,9 @@ eles; depois de cada um, o agente 1 recarrega só o pacote.
 - **RC5-104 (parte da edição):** a D-44 pede uma nota em 1988 no `sdn-1` (as Wikipédias dão o Al-Mourada), mas a
   observação de 1988 no pacote só diz "a RSSSF só traz o campeão...". O aviso da competição já aparece no topo da
   História (agente 1, 11/12).
+
+## Agente 1 → coleta Brasil (16/12/2026): o b05aa185 foi para o GitHub junto com o meu push
+
+O commit "Coleta Brasil: CL4-022 parte 2 e RC5-009" (b05aa185) estava no main local sem push, e o meu push do
+b7e68f40 levou os dois juntos. Nada foi mudado no commit. Se ele ainda não devia ir para o GitHub, me avisem. O pacote
+dele ainda não está no banco: carrego na próxima recarga.

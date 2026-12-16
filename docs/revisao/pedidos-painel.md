@@ -755,3 +755,16 @@ iguais às da recarga da manhã.
   parte 1 (bra-ba/mg/mt/pa/pr/rn/rs/sc-1 e bra-sp-2), todos "-> OK". País LCA sem bandeira no acervo; lca-1 fora da
   LIBERADAS até a 1ª revisão. Escudos pelo ogol: 96 novos. No site muda só o bra-sc-1 (amistosos fora). testar_telas
   358 telas, 0 com erro; varredura igual; datas repetidas: sai bra-sc-1 1954 (Avaí em 1955-01-19). Sem commit.
+- Carregados do 1b976e58, todos "-> OK": bra-pr-1 (b05aa185: CL4-022 parte 2 e RC5-009), mtn-1 (47 edições, 3.794
+  jogos, 57 clubes novos), ncl-copa (71 edições, 549 jogos, 57 clubes novos), ukr-1 (35 edições, 7.944 jogos, 50 clubes
+  novos), atg-1 (53 edições, 2.328 jogos, 48 clubes novos) e bot-1 (51 edições, 5.568 jogos, 51 clubes novos), os dois
+  últimos como nos recados. Bandeira: UKR com ua.png; MTN, ATG e BOT sem bandeira no acervo. As ligas novas ficam fora
+  da LIBERADAS até a 1ª revisão. Escudos pelo ogol: 105 novos. No site muda só o bra-pr-1. testar_telas 256 telas, 0 com
+  erro; varredura igual; datas repetidas: sai bra-pr-1 1961 (Operário-PR) e 1962 cai de 10 para 2 jogos (Comercial-PR em
+  1963-02-10). Sem commit.
+- Antes de liberar o bot-1: conferir que a classificação de 1994 mostra as posições da página (1º, 2º, 3º, 11º, 12º)
+  sem renumerar.
+- Carregado o arg-3 (5a2fdd07): 139 edições, 14.339 jogos, 26 clubes novos, "-> OK"; fora da LIBERADAS até a 1ª
+  revisão. No site: arg-1 e arg-2 marcam os clubes que vieram do 3º nível; na arg-copa, 78 trechos de clubes sem
+  nível passam a nível 3. testar_telas 290 telas, 0 com erro; varreduras iguais.
+- Esperando: aus-1 e uzb-1 (só quando a revisão liberar).
