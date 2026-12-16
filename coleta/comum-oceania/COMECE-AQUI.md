@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Knockout Championship das Ilhas Salomão, `sol-copa`).
+Última atualização: 16/12/2026 (FACT, a copa de Fiji, `fij-copa`).
 
 ## 1. Escopo e regras
 
@@ -44,6 +44,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
 | `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 14a3c3a7 | parte 1 |
 | `sol-copa` Knockout Championship (copa) | 2 (2011 e 2012) | 24 | 8 (os da sol-1) | "Knockout Championship das Ilhas Salomão (sol-copa)" | não |
+| `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | "FACT, a copa de Fiji (fij-copa)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -78,9 +79,10 @@ Kiribati para o fim e passar às copas):
 | OFC | Seleção | Copa | Slug | Estado |
 |---|---|---|---|---|
 | 1 | Nova Zelândia | Chatham Cup | `nzl-copa` | pronta em 16/12: partes 1 (e5a7c3af), 2 (89b2c888) e 3 (1998-2026, commit "Chatham Cup, parte 3") |
-| 2 | Ilhas Salomão | Knockout Championship (2011-2012) | `sol-copa` | pronta em 16/12 |
-| 3 | Fiji | a copa nacional, se houver | `fij-copa` | **próxima** (pesquisa e escopo antes) |
-| 4-11 | Nova Caledônia ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
+| 2 | Ilhas Salomão | Knockout Championship (2011-2012) | `sol-copa` | pronta em 16/12 (fd6bf7f1) |
+| 3 | Fiji | FACT, Fiji FA Cup Tournament (1991-2026) | `fij-copa` | pronta em 16/12 |
+| 4 | Nova Caledônia | a copa nacional, se houver | `ncl-copa` | **próxima** (pesquisa e escopo antes) |
+| 5-11 | Taiti ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
 
 ### Estado de cada competição
 
@@ -158,7 +160,10 @@ Kiribati para o fim e passar às copas):
    **A Chatham Cup está completa** (98 edições, 8.360 jogos). No GitHub (14a3c3a7).
 18. **Ilhas Salomão (`sol-copa`): pronta em 16/12** (escopo aprovado; decisões abaixo, em "Ilhas Salomão: escopo da copa");
    o Knockout Championship de 2011 e 2012, 24 jogos, os clubes da sol-1; teste de carga OK; recado no fim de
-   `docs/coleta/pedidos-oceania.md`. **Próxima: a copa de Fiji (`fij-copa`)**, com pesquisa e escopo antes.
+   `docs/coleta/pedidos-oceania.md`. No GitHub (fd6bf7f1).
+19. **Fiji (`fij-copa`): pronta em 16/12** (escopo aprovado; decisões abaixo, em "Fiji: escopo da copa"); a FACT, 35
+   edições (1991-2026, sem 2021), 518 jogos, os clubes da fij-1; teste de carga OK; recado no fim de
+   `docs/coleta/pedidos-oceania.md`. **Próxima: a copa da Nova Caledônia (`ncl-copa`)**, com pesquisa e escopo antes.
 
 ### Decisões do Guilherme (23/11)
 
@@ -311,6 +316,20 @@ Kiribati para o fim e passar às copas):
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
 
+### Fiji: escopo da copa (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
+
+- `fij-copa` = a FACT (Fiji FA Cup Tournament, "FF Cup" na Wikipédia), de 1991 a 2026, sem 2021 (covid): os distritos da
+  1ª divisão (os times da fij-1), num torneio de poucos dias numa sede só, com dois grupos (de 5 até 2013 e em 2022; de
+  4 nos outros), semifinais e final (3º lugar em 2013, 2014, 2015 e 2019).
+- Fora, para a fase 4: o Inter-District Championship (IDC, desde 1938, o mais tradicional), a Battle of the Giants
+  (desde 1978), a Champions versus Champions (supercopa) e o National Club Championship (clubes, desde 1986).
+- Fontes: RSSSF (seção da FACT nas páginas de temporada fiji91 a fiji2026; lista de finais em fijicuphist) e Wikipédia
+  ("Fiji FA Cup Tournament", só para conferir a final). As contagens de títulos da FBC News não batem; não foram usadas.
+- 1997: título dividido (0-0 com o Labasa): Ba FC campeão e Labasa co-campeão (coluna `co_campeao`), sem vice; a proposta
+  de escopo dizia "sem campeão", mas o plano de coleta manda o título dividido para `co_campeao`.
+- Código: `coleta/fij-copa/ler.py` (leitor próprio da seção da FACT; os nomes por `clubes_fij.clube`, carregado com
+  importlib) e `importar.py` (correções, sedes, classificação, pacote e relatório).
+
 ### Ilhas Salomão: escopo da copa (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
 
 - `sol-copa` = o Knockout Championship, 2011 e 2012: a única copa nacional de clubes (os 8 da S-League; quartas em ida e
@@ -450,6 +469,17 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
     vencedor em campo foi desclassificado; "* won by default" e "withdrew" = W.O.;
   - University-Mount Wellington = Mount Wellington até 2015; o "Uni-Mt Wellington" da Wikipédia de 2016 em diante é o
     Uni-Mount Bohemian (o Bohemian Celtic segue à parte).
+- **FACT, copa de Fiji (16/12):**
+  - a seção da FACT fica no meio da página de temporada, com o índice do topo repetindo o título: `ler.secao` junta os
+    trechos que começam num título da FACT e acabam no título da competição seguinte (inclusive "Senior Division", 2020);
+  - de 2022 em diante a tabela dos grupos sai duas vezes (antes e depois dos jogos): fica uma; 2003 chama os dois grupos de
+    "Pool A" (o segundo vira B); o grupo de cada jogo vem da tabela que tem os dois times;
+  - "bt"/"lt" = só o vencedor (W.O. sem gols); "drw" = empate sem placar ("emp"); "-" e "unk" = sem resultado (sai);
+    "bye" = folga; nota que continua na linha do jogo de baixo (2005, "after brawl ...]") volta para o de cima;
+  - a página de 1993 dá como final da FACT "Ba 1-0 Labasa", que não é (a lista e a Wikipédia dão Nadroga 2-0 Tavua);
+    2007: semifinais e final com data "Apr 6" (era 6 de maio); 2020: semifinal interrompida e terminada uma semana depois
+    (duas linhas, um jogo só);
+  - a Wikipédia soma os pênaltis ao placar em algumas finais (2001 "7 - 6", 2025 "4 - 2"): só serve para o campeão.
 - **Revisão de 03/12 (09/12), vale para todas as ligas:**
   - data com "?" ("[May 18?]") era descartada e o jogo de baixo herdava a data do anterior (o "?" ia até para os autores):
     o leitor comum aceita e põe "data aproximada (RSSSF)" na observação; o ano da data não passa de `ano_fim`;

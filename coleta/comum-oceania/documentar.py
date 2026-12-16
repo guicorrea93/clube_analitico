@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -158,6 +158,15 @@ PENDENCIAS: dict[str, list[str]] = {
     "sol-copa": [
         "Só 2011 e 2012: a única copa nacional de clubes das Ilhas Salomão (fora a Solomon Cup, de seleções provinciais).",
         "Sem autores dos gols, cartões e público; os clubes e a identidade deles são os da sol-1 (coleta/sol-1/clubes_sol.py).",
+    ],
+    "fij-copa": [
+        "A FACT (Fiji FA Cup Tournament), 1991-2026, sem 2021 (covid); fora o IDC, a Battle of the Giants, a supercopa e o "
+        "National Club Championship (fase 4).",
+        "1991, 1995-1999: só o mata-mata ou só a final na RSSSF; 1992: grupos só pela tabela; 1993 e 1994: só a final, da "
+        "lista de campeões (a página de 1993 põe outra final, Ba 1-0 Labasa, que fica de fora).",
+        "5 jogos sem resultado na RSSSF (2002, 2011, 2013) ficam de fora; tabelas publicadas que não batem com os jogos em "
+        "2000, 2009 e 2012 (erros da página). 1997: título dividido (co-campeões Ba e Labasa).",
+        "Autores dos gols só em algumas finais; cartões e público não coletados. Clubes = os da fij-1 (clubes_fij.py).",
     ],
 }
 

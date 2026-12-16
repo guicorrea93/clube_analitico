@@ -1,0 +1,16 @@
+{
+ "slug": "fij-copa",
+ "nome": "Fiji FA Cup Tournament",
+ "nome_curto": "FACT",
+ "tipo": "copa",
+ "nivel": null,
+ "pais": "FIJ",
+ "pais_nome": "Fiji",
+ "regiao": null,
+ "confederacao": "OFC",
+ "rotulo_painel": "FACT (Copa de Fiji)",
+ "menu_painel": "Fiji · FACT (copa)",
+ "do_painel": "da FACT",
+ "o_painel": "a FACT",
+ "observacao": "A copa nacional de Fiji (Fiji FA Cup Tournament, ou FF Cup), desde 1991, entre os distritos da 1ª divisão: um torneio de poucos dias numa sede só, com dois grupos, semifinais e final. Não houve em 2021 (covid); em 1997 o título foi dividido entre Ba e Labasa."
+}

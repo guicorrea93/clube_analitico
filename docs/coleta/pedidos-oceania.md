@@ -656,3 +656,32 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
 7. **Onde a revisão deve olhar primeiro:** se a Solomon Cup (seleções das províncias) deve entrar em outra fase (torneios
    regionais, fase 4); o critério de desempate das quartas de 2011 (gols fora, deduzido de quem jogou a semifinal).
 8. **Próxima competição:** a copa de Fiji (`fij-copa`), 3ª da fase 2 pelo ranking, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — fij-copa — 16/12/2026
+
+1. **O que foi feito:** FACT, Fiji FA Cup Tournament (`fij-copa`), a copa nacional de Fiji: 35 edições (1991 a 2026; não
+   houve em 2021), 518 jogos, os 14 distritos que a jogaram (todos já na fij-1, com os mesmos nomes). Dois grupos,
+   semifinais e final, numa sede só. Fontes: RSSSF (seção da FACT nas páginas de temporada; lista de finais em
+   fijicuphist) e Wikipédia (as finais, para conferir). As 35 finais batem com a lista da RSSSF; os 34 campeões únicos
+   batem com a Wikipédia.
+2. **Commit:** o deste recado ("Coleta Oceania: FACT, a copa de Fiji (fij-copa)").
+3. **Teste de carga:** `fij-copa: 35 edições, 518 jogos, 0 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `fij-copa` (tipo "copa", país `FIJ`, menu "Fiji · FACT (copa)");
+   - 1997 com título dividido: Ba FC campeão e Labasa co-campeão (`co_campeao`), sem vice;
+   - jogos sem placar: "wo" (só o vencedor; 1991, 2011) e "emp" (empate sem placar, decidido nos pênaltis; 1999, 2005);
+     1999, final abandonada e dada ao Labasa ("awd", 2-1); 2005, Nadi x Nasinu dado ao Nadi ("awd", 1-0);
+   - 1992: os grupos estão só nas tabelas (sem os jogos); a classificação soma a tabela publicada e o mata-mata.
+5. **Decisões:** as do escopo de 16/12 (só a FACT; o IDC, a Battle of the Giants, a supercopa e o National Club
+   Championship ficam para a fase 4). **Para o Guilherme confirmar:** em 1997 a proposta de escopo dizia "sem campeão",
+   mas o plano de coleta manda o título dividido para `co_campeao`; segui o plano (Ba FC e Labasa co-campeões). Novas,
+   do agente: a página de 1993 dá outra final ("Ba 1-0 Labasa", deve ser de outro torneio) e fica de fora; vale a lista e
+   a Wikipédia (Nadroga 2-0 Tavua).
+6. **O que não deu para coletar:** os grupos de 1991 e de 1993 a 1999 (só o mata-mata, ou só a final); os jogos dos
+   grupos de 1992; 5 jogos sem resultado na RSSSF (2002, 2011 e 2013); autores dos gols (só em algumas finais), cartões e
+   público.
+7. **Onde a revisão deve olhar primeiro:**
+   - as tabelas publicadas que não batem com os jogos (2000, 2009 e 2012; explicadas no relatório `docs/coleta/fij-copa.md`);
+   - 1999, semifinal Labasa x "Nadi?" (a RSSSF põe o adversário com dúvida);
+   - as sedes: só as que a RSSSF dá (a Wikipédia às vezes diverge).
+8. **Próxima competição:** a copa da Nova Caledônia (`ncl-copa`), 4ª da fase 2 pelo ranking, com pesquisa e escopo antes.

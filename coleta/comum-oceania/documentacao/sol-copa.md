@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 24 (24 com placar); **gols:** 113; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 8; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 2 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** fd6bf7f1.
 - **Observação da competição:** A copa nacional de clubes das Ilhas Salomão, em 2011 e 2012, entre os 8 clubes da S-League (quartas em ida e volta, semifinais, 3º lugar e final, no Lawson Tama, Honiara). Os dois títulos são do Solomon Warriors.
 
 ## 2. Edições, fontes e regras
