@@ -56,6 +56,7 @@ APELIDOS = {
     "dom-1": {"Don Bosco": "Jarabacoa FC", "San Cristobal FC": "Atlético San Cristóbal", "At. San Francisco": "Atlético San Francisco",
               "Univ. O&M Santo Domingo": "Universidad OyM"},
     "guy-1": {"Sunburst Camptown": "Camptown"},   # o nome do patrocinador (Elite League 2026)
+    "pur-1": {"Caribe": "Caribe Soccer", "Edusoccer": "DS Edusoccer", "PR Surf": "Puerto Rico Surf SC"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

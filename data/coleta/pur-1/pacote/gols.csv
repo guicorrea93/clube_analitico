@@ -1,0 +1,224 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2007-0001,Fraigcomar,José García,,,normal,RSSSF
+2007-0001,Fraigcomar,Omar Borralí,,,normal,RSSSF
+2007-0010,Fraigcomar,José García,65,,normal,RSSSF
+2007-0010,Fraigcomar,Omar Borralí,73,,normal,RSSSF
+2007-0010,Fraigcomar,Pedro Chacón,86,,normal,RSSSF
+2007-0011,Tornados de Humacao,Alberto Bermúdez,27,,normal,RSSSF
+2007-0011,Tornados de Humacao,Alberto Bermúdez,53,,normal,RSSSF
+2007-0011,Galaxy (San Juan),Edwin Feliciano,20,,normal,RSSSF
+2007-0012,Atléticos de Levittown,Carlos Lain,25,,normal,RSSSF
+2007-0012,Atléticos de Levittown,Fabián Allain,41,,normal,RSSSF
+2007-0012,Atléticos de Levittown,Fidel Guerrero,54,,normal,RSSSF
+2007-0036,Fraigcomar,Pedro Chacón,25,,normal,RSSSF
+2007-0036,Fraigcomar,Carlos Astondoa,88,,normal,RSSSF
+2007-0036,Atléticos de Levittown,Rizzo,,,normal,RSSSF
+2008-0001,River Plate Ponce,Daniel Gómez Vinazco,43,,normal,RSSSF
+2008-0001,River Plate Ponce,Harry Irizarry,84,,normal,RSSSF
+2008-0002,Sevilla FC (Porto Rico),Ernesto Armstrong,61,,contra,RSSSF
+2008-0003,Academia Quintana,Aiman Omar Yahia,28,,normal,RSSSF
+2008-0003,Academia Quintana,Aiman Omar Yahia,77,,normal,RSSSF
+2008-0003,Academia Quintana,Francisco Cirino,52,,normal,RSSSF
+2008-0003,Academia Quintana,Efraín Torres,75,,normal,RSSSF
+2008-0003,Academia Quintana,Sergio Castro,80,,normal,RSSSF
+2008-0004,Guaynabo Fluminense,Pedro Power,55,,normal,RSSSF
+2008-0004,Guaynabo Fluminense,Keith Pavón,63,,normal,RSSSF
+2008-0004,Gigantes de Carolina,Mauricio Turizo,62,,normal,RSSSF
+2008-0004,Gigantes de Carolina,Javier Moya,,,contra,RSSSF
+2008-0006,Academia Quintana,Francisco Cirino,51,,normal,RSSSF
+2008-0006,Academia Quintana,Jesús Garrido,,,contra,RSSSF
+2008-0006,Atlético San Juan FC,Eloy Matos,10,,normal,RSSSF
+2008-0006,Atlético San Juan FC,Eloy Matos,81,,normal,RSSSF
+2008-0006,Atlético San Juan FC,Rudson Crisóstomo,34,,normal,RSSSF
+2008-0008,Tornados de Humacao,Alberto Villegas,33,,normal,RSSSF
+2008-0008,Gigantes de Carolina,Ramón De Santos,10,,normal,RSSSF
+2008-0008,Gigantes de Carolina,Ramón De Santos,89,,normal,RSSSF
+2008-0008,Gigantes de Carolina,Ernesto Roldán,25,,normal,RSSSF
+2008-0008,Gigantes de Carolina,Cristian Turizo,70,,normal,RSSSF
+2008-0008,Gigantes de Carolina,Cristian Turizo,75,,normal,RSSSF
+2008-0009,Atlético San Juan FC,Geison Carvalho,7,,normal,RSSSF
+2008-0009,Atlético San Juan FC,Geison Carvalho,42,,normal,RSSSF
+2008-0009,Atlético San Juan FC,Eloy Matos,15,,normal,RSSSF
+2008-0009,Atlético San Juan FC,Rudson Crisóstomo,27,,normal,RSSSF
+2008-0009,Atlético San Juan FC,Rudson Crisóstomo,69,,normal,RSSSF
+2008-0009,Atlético San Juan FC,Ricardo Vigo,48,,normal,RSSSF
+2008-0009,Atlético San Juan FC,Ricardo Vigo,87,,normal,RSSSF
+2008-0009,Atlético San Juan FC,Ricardo Vigo,89,,normal,RSSSF
+2008-0009,Atlético San Juan FC,Lenin Cruz,,,normal,RSSSF
+2008-0010,Gigantes de Carolina,Ramón Mariano De los Santos,41,,normal,RSSSF
+2008-0010,Gigantes de Carolina,Ramón Mariano De los Santos,70,,normal,RSSSF
+2008-0010,Gigantes de Carolina,Mauricio Turizo,76,,normal,RSSSF
+2008-0011,Sevilla FC (Porto Rico),Víctor Rivera,11,,contra,RSSSF
+2008-0011,Sevilla FC (Porto Rico),Isaac Nieves,15,,normal,RSSSF
+2008-0011,Sevilla FC (Porto Rico),Elliot Vélez,,,normal,RSSSF
+2008-0011,Sevilla FC (Porto Rico),Alberto Delgado,88,,normal,RSSSF
+2008-0011,Academia Quintana,Jesús Lebrón,59,,penalti,RSSSF
+2008-0011,Academia Quintana,Aiman Omar Yahia,71,,normal,RSSSF
+2008-0012,River Plate Ponce,Michael Reyes,22,,normal,RSSSF
+2008-0012,Guaynabo Fluminense,Yaike Pérez,70,,normal,RSSSF
+2008-0013,Guaynabo Fluminense,Yaikel Pérez,,,normal,RSSSF
+2008-0013,Academia Quintana,Aiman Omar Yahia,20,,normal,RSSSF
+2008-0013,Academia Quintana,Aiman Omar Yahia,90,,normal,RSSSF
+2008-0014,Tornados de Humacao,Luis Ángel Díaz,4,,normal,RSSSF
+2008-0014,Tornados de Humacao,Gean Villanueva,17,,normal,RSSSF
+2008-0014,Huracanes de Caguas,José Delgado,6,,normal,RSSSF
+2008-0014,Huracanes de Caguas,José Delgado,9,,normal,RSSSF
+2008-0014,Huracanes de Caguas,José Delgado,19,,normal,RSSSF
+2008-0015,River Plate Ponce,Marcelo Moya,6,,normal,RSSSF
+2008-0015,River Plate Ponce,Alexis Medina,25,,normal,RSSSF
+2008-0015,River Plate Ponce,Michael Vélez,90,,normal,RSSSF
+2008-0015,Gigantes de Carolina,Chris Gore,50,,normal,RSSSF
+2008-0016,Sevilla FC (Porto Rico),Víctor Herrera,42,,normal,RSSSF
+2008-0017,River Plate Ponce,Jerónimo González,46,,normal,RSSSF
+2008-0017,River Plate Ponce,Michael Reyes,50,,normal,RSSSF
+2008-0017,River Plate Ponce,Oliver Líelo Joseph Brisson,90,,penalti,RSSSF
+2008-0018,Guaynabo Fluminense,Carlos Méndez,8,,normal,RSSSF
+2008-0018,Guaynabo Fluminense,Yaikel Pérez,63,,normal,RSSSF
+2008-0018,Guaynabo Fluminense,Keith Pavón,77,,normal,RSSSF
+2008-0018,Guaynabo Fluminense,Keith Pavón,83,,normal,RSSSF
+2008-0018,Atlético San Juan FC,Lenin Cruz,15,,normal,RSSSF
+2008-0018,Atlético San Juan FC,Jaison Carvalho,36,,normal,RSSSF
+2008-0018,Atlético San Juan FC,Héctor Rivera,78,,normal,RSSSF
+2008-0018,Atlético San Juan FC,Héctor Calderón,89,,normal,RSSSF
+2008-0021,Atlético San Juan FC,Rudson Crisóstomo,27,,normal,RSSSF
+2008-0021,Atlético San Juan FC,Rudson Crisóstomo,35,,normal,RSSSF
+2008-0021,Atlético San Juan FC,Rudson Crisóstomo,71,,normal,RSSSF
+2008-0021,Atlético San Juan FC,Rudson Crisóstomo,90,,normal,RSSSF
+2008-0021,Gigantes de Carolina,Oscar Sánchez,34,,normal,RSSSF
+2008-0021,Gigantes de Carolina,Ernesto Guerrero,58,,penalti,RSSSF
+2008-0023,Academia Quintana,Francisco Cirino,23,,normal,RSSSF
+2008-0023,Academia Quintana,Luis Bermúdez,32,,normal,RSSSF
+2008-0023,Academia Quintana,Kelvin Flores,50,,normal,RSSSF
+2008-0023,Academia Quintana,Efraín Torres,,,normal,RSSSF
+2008-0023,Huracanes de Caguas,Julio Moreno,55,,normal,RSSSF
+2008-0026,Huracanes de Caguas,Ángel Ortiz,,,normal,RSSSF
+2008-0026,Atlético San Juan FC,Rudson Crisótomo,,,normal,RSSSF
+2008-0026,Atlético San Juan FC,y Eloy Matos,,,normal,RSSSF
+2008-0027,Guaynabo Fluminense,Yaikel Pérez,24,,normal,RSSSF
+2008-0027,Guaynabo Fluminense,Yaikel Pérez,32,,normal,RSSSF
+2008-0027,Guaynabo Fluminense,Yaikel Pérez,45,,normal,RSSSF
+2008-0027,Guaynabo Fluminense,Yaikel Pérez,73,,normal,RSSSF
+2008-0027,Guaynabo Fluminense,Yaikel Pérez,77,,normal,RSSSF
+2008-0027,Guaynabo Fluminense,Keith Pavon,36,,normal,RSSSF
+2008-0027,Guaynabo Fluminense,Chago Matos,52,,normal,RSSSF
+2008-0027,Guaynabo Fluminense,Jininho,63,,normal,RSSSF
+2008-0027,Guaynabo Fluminense,Joe Jara,71,,normal,RSSSF
+2008-0028,Sevilla FC (Porto Rico),Víctor Herrera,62,,normal,RSSSF
+2008-0028,Sevilla FC (Porto Rico),Julio César,90,,normal,RSSSF
+2008-0029,Gigantes de Carolina,Christian Turizo,17,,normal,RSSSF
+2008-0029,Gigantes de Carolina,Luis Ramírez,,,normal,RSSSF
+2008-0029,Guaynabo Fluminense,Ricardo Alcerro Madariaga,7,,normal,RSSSF
+2008-0029,Guaynabo Fluminense,Ricardo Alcerro Madariaga,32,,normal,RSSSF
+2008-0029,Guaynabo Fluminense,Juninho,24,,normal,RSSSF
+2008-0030,River Plate Ponce,Michael Reyes,22,,normal,RSSSF
+2008-0030,River Plate Ponce,Michael Reyes,40,,normal,RSSSF
+2008-0030,River Plate Ponce,Alejandro Russo,29,,normal,RSSSF
+2008-0030,River Plate Ponce,Alexis Medina,52,,normal,RSSSF
+2008-0030,River Plate Ponce,Alexis Medina,89,,normal,RSSSF
+2008-0030,Atlético San Juan FC,Rudson Crisóstomo,,,normal,RSSSF
+2008-0031,Tornados de Humacao,Agenis Soria,39,,normal,RSSSF
+2008-0031,Academia Quintana,Efraín Torres,21,,normal,RSSSF
+2008-0031,Academia Quintana,Efraín Torres,50,,normal,RSSSF
+2008-0031,Academia Quintana,Efraín Torres,71,,normal,RSSSF
+2008-0031,Academia Quintana,Daniel Salazar,62,,normal,RSSSF
+2008-0031,Academia Quintana,Omar Montero,90,,penalti,RSSSF
+2008-0032,Huracanes de Caguas,Ernesto Armstrong,76,,penalti,RSSSF
+2008-0032,Sevilla FC (Porto Rico),Víctor Herrera,11,,penalti,RSSSF
+2008-0032,Sevilla FC (Porto Rico),Víctor Herrera,41,,normal,RSSSF
+2008-0032,Sevilla FC (Porto Rico),Mahamadou Simpara,26,,normal,RSSSF
+2008-0032,Sevilla FC (Porto Rico),Alberto Delgado,37,,normal,RSSSF
+2008-0032,Sevilla FC (Porto Rico),Julio Maya,63,,normal,RSSSF
+2008-0033,Atlético San Juan FC,Rudson Crisóstomo,43,,normal,RSSSF
+2008-0033,Atlético San Juan FC,Geison Moura,47,,normal,RSSSF
+2008-0033,Atlético San Juan FC,Geison Moura,66,,normal,RSSSF
+2008-0033,Academia Quintana,Luis Bermúdez,71,,normal,RSSSF
+2008-0034,River Plate Ponce,Alexis Medina,18,,normal,RSSSF
+2008-0034,Sevilla FC (Porto Rico),Víctor Herrera,28,,normal,RSSSF
+2008-0035,Guaynabo Fluminense,Gustavo Fernández,7,,normal,RSSSF
+2008-0035,Guaynabo Fluminense,Gustavo Fernández,18,,normal,RSSSF
+2008-0035,Guaynabo Fluminense,Yaikel Pérez,10,,normal,RSSSF
+2008-0035,Guaynabo Fluminense,Yaikel Pérez,14,,normal,RSSSF
+2008-0035,Guaynabo Fluminense,Yaikel Pérez,26,,normal,RSSSF
+2008-0035,Guaynabo Fluminense,Edilvaldo Juninho Da Silva,34,,normal,RSSSF
+2008-0036,Gigantes de Carolina,Christian Turizo,20,,normal,RSSSF
+2008-0036,Gigantes de Carolina,Nicolas Weeb,47,,normal,RSSSF
+2008-0036,Gigantes de Carolina,Ramón Mariano De los Santos,87,,normal,RSSSF
+2008-0036,Gigantes de Carolina,Luis Ramírez,90,,normal,RSSSF
+2008-0037,Atlético San Juan FC,Jeison Moura,10,,normal,RSSSF
+2008-0037,Atlético San Juan FC,Rudson Crisóstomo,26,,normal,RSSSF
+2008-0037,Atlético San Juan FC,Eloy Matos,36,,normal,RSSSF
+2008-0037,Atlético San Juan FC,Gilmar Suana,45,,normal,RSSSF
+2008-0037,Atlético San Juan FC,Luiz Lucio Gonzaga,58,,penalti,RSSSF
+2008-0037,Atlético San Juan FC,Luiz Lucio Gonzaga,72,,normal,RSSSF
+2008-0037,Atlético San Juan FC,Adriano,71,,normal,RSSSF
+2008-0037,Atlético San Juan FC,Luis Caballero,74,,contra,RSSSF
+2008-0037,Atlético San Juan FC,Arnaldo Ortiz,90,,normal,RSSSF
+2008-0038,Guaynabo Fluminense,Ricardo Alcerro,66,,normal,RSSSF
+2008-0038,River Plate Ponce,Marcelo Moya,51,,normal,RSSSF
+2008-0040,Sevilla FC (Porto Rico),Víctor Herrera,75,,penalti,RSSSF
+2008-0040,Sevilla FC (Porto Rico),Luis Arroyo Lebrón,83,,normal,RSSSF
+2008-0042,Atlético San Juan FC,Rudson Crisostomo,40,,normal,RSSSF
+2008-0042,Atlético San Juan FC,Eloy Matos,43,,normal,RSSSF
+2008-0042,Atlético San Juan FC,Eloy Matos,67,,normal,RSSSF
+2008-0042,Sevilla FC (Porto Rico),Alberto Delgado,50,,normal,RSSSF
+2008-0043,Guaynabo Fluminense,Yordani Oropeza,32,,normal,RSSSF
+2008-0043,Guaynabo Fluminense,Yaikel Pérez,62,,normal,RSSSF
+2008-0044,Gigantes de Carolina,Cristian Turizo,65,,normal,RSSSF
+2008-0044,Gigantes de Carolina,Nicolas Webb,82,,normal,RSSSF
+2008-0044,River Plate Ponce,Daniel Gómez,9,,normal,RSSSF
+2008-0044,River Plate Ponce,Alejandro Russo,75,,normal,RSSSF
+2008-0045,Academia Quintana,Yahya Musa,44,,normal,RSSSF
+2008-0045,Academia Quintana,Harold Chiclana,68,,normal,RSSSF
+2008-0045,Academia Quintana,Efraín Centeno,71,,normal,RSSSF
+2008-0045,Gigantes de Carolina,Nicolas Webb,13,,normal,RSSSF
+2008-0045,Gigantes de Carolina,Nicolas Webb,36,,normal,RSSSF
+2008-0049,Atlético San Juan FC,Eloy Matos,27,,normal,RSSSF
+2008-0049,Atlético San Juan FC,Eloy Matos,35,,normal,RSSSF
+2008-0050,Huracanes de Caguas,Jean Villanueva,,,normal,RSSSF
+2008-0050,Huracanes de Caguas,Jorge Batista,,,normal,RSSSF
+2008-0050,Academia Quintana,Sergio Castro,,,normal,RSSSF
+2008-0052,River Plate Ponce,Michael Reyes,5,,normal,RSSSF
+2008-0052,River Plate Ponce,Michael Reyes,18,,normal,RSSSF
+2008-0052,River Plate Ponce,Alejandro Russo,21,,normal,RSSSF
+2008-0052,River Plate Ponce,Miguel Ángel López,89,,normal,RSSSF
+2008-0053,Sevilla FC (Porto Rico),Víctor Herrera,48,,normal,RSSSF
+2008-0053,Sevilla FC (Porto Rico),Alberto Delgado,51,,normal,RSSSF
+2008-0053,Sevilla FC (Porto Rico),Julio Maya,63,,normal,RSSSF
+2008-0053,Sevilla FC (Porto Rico),Luis Arroyo,76,,normal,RSSSF
+2008-0053,Sevilla FC (Porto Rico),William Torres,87,,normal,RSSSF
+2008-0053,Sevilla FC (Porto Rico),Omar Cartagena,90,,normal,RSSSF
+2008-0054,Academia Quintana,Efraín Torres,40,,normal,RSSSF
+2008-0054,Academia Quintana,Efraín Torres,84,,normal,RSSSF
+2008-0054,River Plate Ponce,Alexis Medina,71,,normal,RSSSF
+2008-0055,Atlético San Juan FC,Arnaldo Ortiz,44,,normal,RSSSF
+2008-0055,Atlético San Juan FC,Carlos Montalvo,57,,normal,RSSSF
+2008-0055,Huracanes de Caguas,Jorge Batista,12,,normal,RSSSF
+2008-0055,Huracanes de Caguas,Marcos Berríos,18,,normal,RSSSF
+2008-0056,Guaynabo Fluminense,Yaikel Pérez,9,,normal,RSSSF
+2008-0056,Guaynabo Fluminense,Yaikel Pérez,41,,normal,RSSSF
+2008-0056,Guaynabo Fluminense,Yaikel Pérez,53,,normal,RSSSF
+2008-0056,Guaynabo Fluminense,Yaikel Pérez,56,,normal,RSSSF
+2008-0056,Guaynabo Fluminense,Yordani Oropeza,30,,normal,RSSSF
+2008-0056,Guaynabo Fluminense,Yordani Oropeza,86,,normal,RSSSF
+2008-0057,Sevilla FC (Porto Rico),Julio Maya,31,,normal,RSSSF
+2008-0057,Sevilla FC (Porto Rico),Alberto Delgado,51,,normal,RSSSF
+2008-0059,Sevilla FC (Porto Rico),Víctor Herrera,98,,normal,RSSSF
+2008-0059,Atlético San Juan FC,Rudson Crisóstomo,45,,normal,RSSSF
+2008-0059,Atlético San Juan FC,Luiz Lucio,82,,normal,RSSSF
+2008-0060,River Plate Ponce,Gilberto Mendoza,28,,normal,RSSSF
+2008-0060,River Plate Ponce,Michael Reyes,90,,normal,RSSSF
+2008-0060,Guaynabo Fluminense,Yordani Oropeza,18,,normal,RSSSF
+2009-0077,Atlético San Juan FC,Yaikel Pérez,45,,normal,RSSSF
+2009-0077,Atlético San Juan FC,Rudson Crisóstomo,83,,normal,RSSSF
+2009-0077,Bayamón FC,Jonathan García,16,,normal,RSSSF
+2009-0077,Bayamón FC,Jean Menelas,73,,normal,RSSSF
+2009-0078,Bayamón FC,Adrian Brown,65,,normal,RSSSF
+2014-0071,Yabuco SUAL,Luis Arroyo,5,,normal,RSSSF
+2014-0071,Yabuco SUAL,Angel Andujar,81,,normal,RSSSF
+2014-0071,Guayama FC,Cristobal Fernández,9,,normal,RSSSF
+2014-0071,Guayama FC,Juan Cruz,21,,normal,RSSSF
+2022-0059,Metropolitan FA,Julián Terrón,15,,normal,RSSSF
+2022-0059,Metropolitan FA,Francisco Ladogana,22,,normal,RSSSF
+2022-0059,Metropolitan FA,Álex Martínez,56,,normal,RSSSF
+2022-0059,Metropolitan FA,Álex Martínez,59,,normal,RSSSF
+2022-0059,Metropolitan FA,Marcos Martínez,79,,penalti,RSSSF

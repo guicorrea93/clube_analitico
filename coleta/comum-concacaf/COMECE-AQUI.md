@@ -60,6 +60,7 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `dom-1` Dominicano | 48 (Nacional 1970–2000/01, 2005–2006; Liga Mayor 2001/02–2014; LDF 2015–2025/26) | 1.623 | 45 | da9789de (16/12) | não |
 | `guy-1` Guianense | 22 (1977/78–2025: Champions of Champions, Carib League, NBIC, NFL, Elite League) | 1.036 | 45 | 055f5f73 (16/12) | não |
 | `skn-1` São-Cristovense | 50 (1951/52–2025/26) | 2.295 | 34 | c9c0d3b4 (16/12) | não |
+| `pur-1` Porto-Riquenho | 88 (1911–Apertura 2026, linha oficial) | 1.197 | 80 | sem commit (16/12, espera o ok) | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -97,7 +98,7 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 15 | República Dominicana (136) | `dom-1` | no GitHub da9789de (16/12) |
 | 16 | Guiana (140) | `guy-1` | no GitHub 055f5f73 (16/12) |
 | 17 | São Cristóvão e Névis (154) | `skn-1` | no GitHub c9c0d3b4 (16/12) |
-| 18 | Porto Rico (155) | `pur-1` | |
+| 18 | Porto Rico (155) | `pur-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
 | 19 | Cuba (162) | `cub-1` | |
 | 20 | Santa Lúcia (163) | `lca-1` | |
 | 21 | Antígua e Barbuda (164) | `atg-1` | |
@@ -143,8 +144,10 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    `docs/coleta/pedidos-concacaf.md`.
    **São Cristóvão e Névis (`skn-1`):** pronta em 16/12 (escopo A aprovado nesse dia: os 50 títulos da lista de São
    Cristóvão, 1951/52 a 2025/26; Névis fora), no GitHub c9c0d3b4 (16/12); a 2026/27 (`stkitts2027.html`) entra depois da final. Recado de
-   fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Porto Rico (`pur-1`)**, com o escopo
-   antes.
+   fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Porto Rico (`pur-1`):** pronta em 16/12 (escopo A aprovado nesse dia: a linha oficial da lista da RSSSF, 1911 ao
+   Apertura 2026, 88 edições; a Liga Mayor dissidente de 1997-2005 fora), sem commit. Recado de fim de coleta no fim de
+   `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Cuba (`cub-1`)**, com o escopo antes.
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -547,6 +550,15 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   oficiais), os títulos só da Zona Central (1931-36, 1939-41, 1944-45; regionais, como a Liga Capitalina da Guatemala, embora
   a tradição às vezes os conte), 1947 (parou depois de duas rodadas) e a Copa Pilsener 1998/99. O Clausura 2023 (cancelado
   depois da tragédia no Cuscatlán) entra sem campeão.
+- **Porto Rico (16/12, opção A, escolhida pelo Guilherme):** a linha oficial da lista da RSSSF (`p-ricochamp.html`), uma
+  edição por título: Torneo Nacional Superior de 1911 a 2001/02 (até 1997/98 só o campeão; os resultados de 1911-1949 são de
+  status incerto e não entram; 1963 com Apertura e Clausura), Campeonato Nacional de 2005 a 2007 (a LMFN de 2006 e 2007 é o
+  campeonato da federação), PRSL e Liga Nacional de 2008 a 2016 (2010 só o campeão) e Liga Puerto Rico de 2018/19 ao
+  Apertura 2026 (os títulos da lista: temporada e, de 2022 em diante, Apertura e Clausura). Fora: a Liga Mayor de Fútbol
+  dissidente (1997-2005) e a Copa Excelencia 2017. 2 pontos por vitória até 1999/00. Identidades pelas tabelas: Atléticos
+  Fraigcomar = Fraigcomar (separado dos Atléticos de Río Piedras), dois Leones (Ponce e Maunabo); Roosevelt, Guayama e Don
+  Bosco dos títulos antigos = os de mesmo nome depois; homônimos com o país: River Plate Ponce, Sevilla FC, Don Bosco,
+  España FC e Deportivo Español (Porto Rico).
 - **Grupo falso nos jogos (16/12, ok do Guilherme para consertar):** o `tabelas_texto` dos leitores (vindo do `hon-1`)
   tomava o subtítulo da tabela ("Final Table:", "Table:", "Aggregate Table:") e linhas de nota ("[date?]", "for the
   Mid-Season Final.") como nome de grupo, e os jogos herdavam esse "grupo" quando a fase tinha duas tabelas. Consertado nas

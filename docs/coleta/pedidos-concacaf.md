@@ -1165,3 +1165,37 @@ Oct]") não viram mais nome de grupo.
   ou "Table").
 - **Ficaram** só os grupos de verdade: A/B/C (Guatemala, El Salvador), Zona Oriente/Centro/Occidente (El Salvador), Circuito
   Norte/Sur e Zona Norte/Sur (República Dominicana).
+
+## Recado de fim de coleta — pur-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Porto-Riquenho (`pur-1`), 88 edições, uma por título da linha oficial da lista de campeões
+   da RSSSF (`p-ricochamp.html`), de 1911 ao Apertura 2026: Torneo Nacional Superior, Campeonato Nacional, Puerto Rico Soccer
+   League, Liga Nacional e Liga Puerto Rico. 1.197 jogos, 80 clubes, 5.297 gols (223 com autor), sem cartões. Fonte: RSSSF (a
+   ESPN não cobre a liga; o ogol só para os escudos, em `data/cache/ogol-pur-1/`). Campeão batendo com a lista em todas as
+   edições; tabelas conferidas com os jogos, só 2014 diverge (gols de um W.O. que a tabela não conta, explicado).
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Porto-Riquenho (pur-1), 88 edições`).
+3. **Teste de carga:** `pur-1: 88 edições, 1197 jogos, 80 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/pur-1/pacote/`;
+   - **país novo: Porto Rico (`PUR`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos: 17 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 64 edições sem jogos (até 1997/98 só o campeão; 1999/00, 2000/01 e 2012 só a tabela; PRSL 2010) e 3 com parte dos
+     jogos (1998/99, 2011, 2016); 2 pontos por vitória até 1999/00.
+5. **Decisões** (16/12, opção A do escopo, escolhida pelo Guilherme): a linha oficial; fora a Liga Mayor de Fútbol
+   dissidente (1997-2005) e a Copa Excelencia 2017; os resultados de 1911-1949 da RSSSF ("status of matches uncertain") não
+   entram; a LMFN de 2006 e 2007 é o Campeonato Nacional da lista; 2016 com o Apertura e o Clausura como fases e a final.
+   Identidades pelas tabelas: Atléticos Fraigcomar = Fraigcomar (separado dos Atléticos de Río Piedras), "Carolina" em
+   1998/99 = Nacional de Carolina, dois Leones (Ponce e Maunabo), Diablos Rojos (los Suizos) = Suizos FC; Roosevelt, Guayama
+   e Don Bosco dos títulos antigos = os de mesmo nome depois. Homônimos com o país: River Plate Ponce, Sevilla FC, Don
+   Bosco, España FC e Deportivo Español (Porto Rico).
+6. **O que não deu para coletar:** jogos e tabelas de 1911 a 1997/98; os jogos de 1999/00, 2000/01, 2012 e a maior parte de
+   1998/99, 2011 e 2016; artilheiros; hora, estádio e cartões. Fonte que resolveria: El Nuevo Día / El Vocero da época ou a
+   FPF.
+7. **Onde a revisão deve olhar primeiro:** Roosevelt, Guayama e Don Bosco antigos = modernos (sem fonte de continuidade
+   além do nome), 2001/02 (placar invertido consertado pela tabela), 2013 e 2014 (W.O. pela tabela). Varreduras do revisor
+   (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 74 achados; um virou conserto (2005: rodadas sem data
+   herdavam a de 27/11); o resto esperado (65 edições só com o campeão ou a tabela; 1998/99 com parte dos jogos; 2007 com o
+   3º lugar no dia da final).
+8. **Próxima competição:** Cuba (`cub-1`), com o escopo antes.
