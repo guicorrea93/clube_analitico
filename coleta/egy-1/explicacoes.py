@@ -62,6 +62,16 @@ CORRIGE: dict[tuple[str, str], dict] = {
     # tinham sido jogados no 1º turno)
     ("2010/11", "ogol:1277662"): _c2011("Wadi Degla 1-1 Al-Mokawloon Al-Arab", "1-1", "Wadi Degla", "Misr Lel Makkasa"),
     ("2010/11", "ogol:1277660"): _c2011("El-Entag El-Harby 1-1 Misr Lel Makkasa", "1-1", "El-Entag El-Harby", "Al-Mokawloon Al-Arab"),
+    # 2000/01: a página põe o mesmo mandante na ida e na volta; o ogol e o transfermarkt dão a ida com o mando invertido
+    # (EGY1-008, reconferência de 10/12). O Al-Ittihad x Sohag fica: o ogol não tem o jogo (ver EXPLICACOES)
+    ("2000/01", "egy01:36"): {"m": "El-Qanah", "v": "Al-Mokawloon Al-Arab", "gm": 0, "gv": 1,
+                              "nota": "a RSSSF dá Al-Mokawloon Al-Arab 1-0 El-Qanah (o mesmo mando da volta, 24/12)",
+                              "motivo": "mando invertido: o ogol (El Qanah 0-1 El Mokawloon, 15/09/2000) e o transfermarkt "
+                                        "dão o El-Qanah em casa na ida (EGY1-008)"},
+    ("2000/01", "egy01:71"): {"m": "Dina Farms", "v": "Al-Masry", "gm": 0, "gv": 1,
+                              "nota": "a RSSSF dá Al-Masry 1-0 Dina Farms (o mesmo mando da volta, 18/01/2001)",
+                              "motivo": "mando invertido: o ogol (Dina Farms 0-1 Al-Masry, 27/09/2000) e o transfermarkt dão "
+                                        "o Dina Farms em casa na ida (EGY1-008)"},
     ("1948/49", "egy49:43"): {"data": None, "motivo": "desempate do 2º lugar sem data na página (a data lida era a da "
                                                       "rodada de cima)"},
     ("2023/24", "egy2024:479"): {"descartar": True, "motivo": "Pyramids x Smouha (28/6/2025) foi interrompido aos 50' com 1-1 "
@@ -85,6 +95,9 @@ CORRIGE: dict[tuple[str, str], dict] = {
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {
+    "2000/01": ["Al-Ittihad de Alexandria x Sohag: a página põe o Al-Ittihad em casa na ida (1-0, 28/09) e na volta (3-1, "
+                "18/01); a revisão de 10/12 diz que o transfermarkt dá a ida com o mando invertido, mas o ogol não tem os "
+                "jogos do Sohag e o transfermarkt não abriu aqui: o mando fica o da página (EGY1-008)"],
     "1992/93": ["a tabela da RSSSF dá 26 jogos a El-Merreikh e El-Minya, com uma derrota a mais para cada um (e 5 gols "
                 "sofridos a mais para o Merreikh); o ogol e a tabela da Wikipédia dão 25 jogos aos dois. O jogo entre eles "
                 "não aparece em nenhuma fonte de jogos (provavelmente decidido fora de campo, com derrota para os dois). A "

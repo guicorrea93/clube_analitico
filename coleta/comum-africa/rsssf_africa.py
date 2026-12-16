@@ -201,6 +201,10 @@ def cabecalho_sem_dia(l: str) -> bool:
     """Linha de cabeçalho que diz que a data não é conhecida ou não é a de cima (os jogos de baixo ficam sem data, não
     herdam a anterior); a linha de autores ("[Gulla Joshua 2, 28]") e a nota de jogo não são isso."""
     s = l.strip()
+    # "[played before Jul 14]", "[Jul 24 - moved forward to a date before Jul 22]": a data escrita não é a do jogo (RC5-078)
+    if s.startswith("[") and s.count("[") == 1 and len(s) <= 80 and \
+            re.search(r"\b(played|moved|brought)\b[^\]]*\b(before|after)\b|\bmoved forward\b", s, re.I):
+        return True
     if _DIA.search(s):
         return False
     if s.startswith("[") and s.count("[") == 1 and (s.endswith("]") or "]" not in s) and len(s) <= 80:
@@ -247,9 +251,10 @@ def rotulo_com_data(l: str) -> tuple[str, tuple[int, int, int | None]] | None:
     m = _ROTULO_DATA.match(l.strip())
     if not m or re.match(r"(NB|Note|N\.B\.)\b", m.group("rot")) or re.search(r"\d\s*-\s*\d|\b(awd|w/o|n/p|bt|lt)\b", m.group("rot")) \
             or re.search(r"\S\s{2,}-\s+\S|\S\s+-\s{2,}\S", m.group("rot")) \
-            or not _DATA_NO_COMECO.match(m.group("dentro")):   # (jogo sem placar, "Jasper United   -  Rangers  [May 24]")
-        return None
-    md = achar_data(m.group("dentro"))
+            or not (_DATA_NO_COMECO.match(m.group("dentro")) or   # (jogo sem placar, "Jasper United   -  Rangers  [May 24]")
+                    _DATA_NO_COMECO.match(re.sub(r"^[A-Z][\w'. -]{2,30},\s*", "", m.group("dentro")))):
+        return None   # (o local antes da data: "Second Leg (Replay?) [Lubumbashi, Oct 30]", RC5-078)
+    md = achar_data(re.sub(r"^[A-Z][\w'. -]{2,30},\s*(?=\S)", "", m.group("dentro")) if not _DATA_NO_COMECO.match(m.group("dentro")) else m.group("dentro"))
     return (m.group("rot").strip(), md) if md else None
 
 

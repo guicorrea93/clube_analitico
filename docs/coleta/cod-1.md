@@ -271,7 +271,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - provável jogo da diferença: TP Mazembe 2-0 AS Saint-Luc (2002-10-26, zaire02:129); com 4-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - W.O./pontos para o visitante — AS Makinku AS Saint-Luc (2002-06-16): lt
 - decidido fora de campo — AS Saint-Luc SC Cilu (2002-07-10): awarded 0-2 on Jul 25, originally drawn
-- W.O./pontos para o mandante — SC Cilu AS Makinku (2002-07-14): bt
+- W.O./pontos para o mandante — SC Cilu AS Makinku (s/d): bt; played before Jul 14
 - W.O./pontos para o visitante — AS Makinku FC Saint-Eloi Lupopo (s/d): lt
 - decidido fora de campo — AS Saint-Luc AS Makinku (2002-08-11): awarded 0-2 due to suspension St. Luc
 - decidido fora de campo — AS Saint-Luc FC Saint-Eloi Lupopo (2002-08-18): awarded 0-2 due to suspension St. Luc

@@ -49,11 +49,18 @@ TABELAS_CLASS: dict[str, list[str]] = {
 ORDEM_FINAL: dict[str, list[str]] = {
     "1995": ["Shooting Stars", "Gombe United"],   # tabela de antes do fim; vice pela D-57 b (NGA1-001)
 }
+# observação da linha da classificação (RC5-082: a nota da D-57 b também na linha, não só no relatório)
+OBS_LINHA: dict[str, dict[str, str]] = {
+    "1995": {"Gombe United": "tabela de antes do fim da temporada (RSSSF); vice pelo texto da RSSSF (decisão D-57 b)"},
+}
 # rebaixamento que a tabela não diz (ou diz errado)
 SITUACAO_FIXA: dict[str, dict[str, str]] = {
     # notas da página: "Rovers, ACB relegated. Stores demoted on technical grounds" (1993); "Concord and NEPA relegated" (1996)
     "1993": {"Calabar Rovers": "rebaixado", "ACB": "rebaixado", "Stationery Stores": "rebaixado"},
     "1996": {"Concord": "rebaixado", "NEPA": "rebaixado"},
+    # 2001: a tabela diz "Relegated" para os 4 últimos, mas a barragem de dezembro salvou três ("Yobe Stars, Plateau
+    # United, Jasper and Jigawa Golden Stars will play next season on Division I"); o Katsina caiu (RC5-086)
+    "2001": {"Jigawa Golden Stars": "", "Plateau United": "", "Jasper United": ""},
 }
 
 
@@ -399,7 +406,9 @@ def gravar(eds: list[dict]) -> None:
                                              r["pts"], r["ajuste"],
                                              SITUACAO_FIXA.get(e.temporada, {}).get(r["clube"],
                                                  situacao(r, d["campeao"], r["pos"], bool(e.cancelada))),
-                                             r["fonte"], r.get("anulado") or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")])
+                                             r["fonte"], "; ".join(o for o in (
+                                                 r.get("anulado") or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""),
+                                                 OBS_LINHA.get(e.temporada, {}).get(r["clube"], "")) if o)])
         # tabelas publicadas (as da página da RSSSF)
         vistas = set()
         for tb in p["tabelas"]:

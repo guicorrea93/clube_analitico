@@ -5093,7 +5093,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0001,2000/01,Fase única,,1,2000-09-15,,Ghazl El-Mahalla,Ismaily,0,3,,,,,,,RSSSF,rsssf:egy01:31 ogol:11797102,,
 2000-01-0002,2000/01,Fase única,,1,2000-09-15,,El-Koroum,Zamalek,0,2,,,,,,,RSSSF,rsssf:egy01:33 ogol:11797100,,
 2000-01-0003,2000/01,Fase única,,1,2000-09-15,,Dina Farms,Al-Ahly,0,0,,,,,,,RSSSF,rsssf:egy01:35 ogol:11797101,,
-2000-01-0004,2000/01,Fase única,,1,2000-09-15,,Al-Mokawloon Al-Arab,El-Qanah,1,0,,,,,,,RSSSF,rsssf:egy01:36,,
+2000-01-0004,2000/01,Fase única,,1,2000-09-15,,El-Qanah,Al-Mokawloon Al-Arab,0,1,,,,,,,RSSSF,rsssf:egy01:36 ogol:11797104,,"a RSSSF dá Al-Mokawloon Al-Arab 1-0 El-Qanah (o mesmo mando da volta, 24/12)"
 2000-01-0005,2000/01,Fase única,,1,2000-09-15,,Tersana,Al-Ittihad de Alexandria,2,0,,,,,,,RSSSF,rsssf:egy01:38 ogol:11797106,,
 2000-01-0006,2000/01,Fase única,,1,2000-09-15,,Sohag,El-Mansoura,0,0,,,,,,,RSSSF,rsssf:egy01:40,,
 2000-01-0007,2000/01,Fase única,,1,2000-09-15,,Goldy,Al-Masry,2,2,,,,,,,RSSSF,rsssf:egy01:41 ogol:11797105,,
@@ -5109,7 +5109,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0017,2000/01,Fase única,,3,2000-09-28,,Ghazl El-Mahalla,Al-Ahly,0,2,,,,,,,RSSSF,rsssf:egy01:65 ogol:11797115,,
 2000-01-0018,2000/01,Fase única,,3,2000-09-28,,El-Qanah,El-Mansoura,2,0,,,,,,,RSSSF,rsssf:egy01:67 ogol:11797117,,
 2000-01-0019,2000/01,Fase única,,3,2000-09-28,,Al-Ittihad de Alexandria,Sohag,1,0,,,,,,,RSSSF,rsssf:egy01:69,,
-2000-01-0020,2000/01,Fase única,,3,2000-09-28,,Al-Masry,Dina Farms,1,0,,,,,,,RSSSF,rsssf:egy01:71,,
+2000-01-0020,2000/01,Fase única,,3,2000-09-28,,Dina Farms,Al-Masry,0,1,,,,,,,RSSSF,rsssf:egy01:71 ogol:11797120,,"a RSSSF dá Al-Masry 1-0 Dina Farms (o mesmo mando da volta, 18/01/2001)"
 2000-01-0021,2000/01,Fase única,,3,2000-09-28,,El-Koroum,Al-Mokawloon Al-Arab,1,1,,,,,,,RSSSF,rsssf:egy01:73 ogol:11797118,,
 2000-01-0022,2000/01,Fase única,,4,2000-10-13,,Al-Masry,El-Qanah,3,1,,,,,,,RSSSF,rsssf:egy01:78 ogol:11797122,,
 2000-01-0023,2000/01,Fase única,,4,2000-10-13,,El-Mansoura,Ghazl El-Mahalla,1,1,,,,,,,RSSSF,rsssf:egy01:80 ogol:11797121,,

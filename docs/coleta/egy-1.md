@@ -370,7 +370,12 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 2000/01
 
-- ogol: 146 jogos casados (edição 37342 do ogol, 182 jogos)
+- Al-Ittihad de Alexandria x Sohag: a página põe o Al-Ittihad em casa na ida (1-0, 28/09) e na volta (3-1, 18/01); a revisão de 10/12 diz que o transfermarkt dá a ida com o mando invertido, mas o ogol não tem os jogos do Sohag e o transfermarkt não abriu aqui: o mando fica o da página (EGY1-008)
+- ogol: 148 jogos casados (edição 37342 do ogol, 182 jogos)
+- corrigido — El-Qanah x Al-Mokawloon Al-Arab (2000-09-15): mando invertido: o ogol (El Qanah 0-1 El Mokawloon, 15/09/2000) e o transfermarkt dão o El-Qanah em casa na ida (EGY1-008)
+- corrigido — Dina Farms x Al-Masry (2000-09-28): mando invertido: o ogol (Dina Farms 0-1 Al-Masry, 27/09/2000) e o transfermarkt dão o Dina Farms em casa na ida (EGY1-008)
+- placar diferente no ogol — El-Qanah x Al-Mokawloon Al-Arab (2000-09-15): RSSSF 1-0, ogol 0-1; fica o da RSSSF
+- placar diferente no ogol — Dina Farms x Al-Masry (2000-09-28): RSSSF 1-0, ogol 0-1; fica o da RSSSF
 - data diferente no ogol — Ismaily x Al-Ittihad de Alexandria: RSSSF 2000-12-04, ogol 2000-12-11; fica a da RSSSF
 
 ### 2001/02

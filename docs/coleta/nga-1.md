@@ -43,7 +43,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 | 1998 | 18 | 116 (116) | 246 | 0 | 0 / 0 | Shooting Stars | jogos incompletos (só os resultados que a página traz) |
 | 1999 | 18 | 186 (186) | 341 | 0 | 0 / 0 | Lobi Stars | jogos incompletos (só os resultados que a página traz) |
 | 2000 | 17 | 210 (210) | 393 | 4 | 0 / 0 | Julius Berger | jogos incompletos (só os resultados que a página traz) |
-| 2001 | 17 | 252 (252) | 488 | 0 | 0 / 0 | Enyimba | jogos incompletos (só os resultados que a página traz) |
+| 2001 | 16 | 249 (249) | 483 | 0 | 0 / 0 | Enyimba | jogos incompletos (só os resultados que a página traz) |
 | 2002 | 18 | 274 (274) | 535 | 0 | 0 / 0 | Enyimba | jogos incompletos (só os resultados que a página traz) |
 | 2003 | 18 | 155 (155) | 270 | 0 | 0 / 0 | Enyimba | jogos incompletos (só os resultados que a página traz) |
 | 2004 | 18 | 306 (306) | 613 | 62 | 1 / 0 | Dolphin | pontos corridos |
@@ -167,7 +167,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 ### 1995
 
 - A página só traz a tabela "just before end of season" (Shooting Stars 1º, BCC Lions 2º). O vice é o Gombe United, pela decisão D-57 b do Guilherme (09/12/2026), com a nota de que a tabela é de antes do fim.
-- a RSSSF só traz a tabela final
+- a RSSSF só traz a tabela de antes do fim da temporada ("just before end of season"); vice Gombe United pelo texto da RSSSF (decisão D-57 b)
 
 ### 1996
 
@@ -199,6 +199,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 ### 2001
 
 - jogos incompletos (só os resultados que a página traz)
+- a barragem de dezembro (Jigawa Golden Stars, Plateau United, Jasper United e Katsina United com clubes da 2ª divisão) fica fora: Jigawa, Plateau e Jasper continuaram na 1ª divisão, Katsina caiu
 - decidido fora de campo — Jasper United 1-0 El-Kanemi Warriors (2001-02-18): awarded, 0-3?
 - decidido fora de campo — Plateau United El-Kanemi Warriors (2001-02-03): temporarily awarded 0-3; originally 2-0
 - não jogado — Ifeanyi Ubah El-Kanemi Warriors (2001-03-11): annulled; finished 1-0
@@ -207,7 +208,6 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - decidido fora de campo — Jasper United Enyimba (2001-05-06): awarded 0-3 (inferred); abandoned at 0-1
 - W.O./pontos para o mandante — Plateau United Ifeanyi Ubah (2001-06-02): bt
 - decidido fora de campo — Ifeanyi Ubah Katsina United (2001-06-10): awarded 3-0; Katsina dns
-- W.O./pontos para o mandante — Plateau United Jasper United (2001-12-05): bt
 
 ### 2002
 

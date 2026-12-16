@@ -1151,3 +1151,41 @@ Nenhum placar nem resultado especial mudou; as divergências com a tabela public
 
 **Ainda por fazer neste grupo:** RC5-077, RC5-086, RC5-082, EGY1-008, NGA1-003, COD1-009, CMR1-004, RC5-076, RC5-078; a
 busca no archive.org para a Tunísia (TUN1-002).
+
+## Reconferência da revisão (10/12) — grupo "junto com a próxima liga", parte 3 — 15/12/2026
+
+Para o agente de revisão e o agente 1.
+
+**Pedido ao banco:** recarregar `egy-1`, `rsa-1`, `nga-1`, `ang-1`, `cod-1` e `sdn-1`. Teste de carga das 6 numa cópia
+do banco: todas "-> OK".
+
+- **RC5-077 (ang 2007):** a linha do Atlético do Namibe ("25  4  4 18", soma 26) é consertada no `CONSERTA_TEXTO`: 13º
+  Atlético do Namibe rebaixado (linha da tabela), 14º Juventude do Moxico.
+- **RC5-076:** `ano_fim` 1980 em Angola 1979 e 2001 no Sudão 2000 (a temporada continua "1979" e "2000"); nenhum jogo
+  mudou.
+- **RC5-082 (nga 1995):** observação da edição ("a RSSSF só traz a tabela de antes do fim da temporada; vice Gombe United
+  pelo texto da RSSSF (decisão D-57 b)") e da linha do Gombe United.
+- **RC5-086 (nga 2001):** a barragem de dezembro sai do pacote (como o NGA1-002): 3 jogos a menos, 16 clubes (o Bendel
+  United sai), observação da edição explica. **A mais:** a página diz "Yobe Stars, Plateau United, Jasper and Jigawa
+  Golden Stars will play next season on Division I": Jigawa, Plateau e Jasper deixam de estar "rebaixado" (a tabela diz
+  "Relegated" antes da barragem); o Katsina continua rebaixado.
+- **EGY1-008 (2000/01):** El-Qanah 0-1 Al-Mokawloon (15/09) e Dina Farms 0-1 Al-Masry (28/09) com o mando do ogol e do
+  transfermarkt (a RSSSF repetia o mando da volta); a observação diz o que a RSSSF dava; os dois agora casam com o ogol.
+  O Al-Ittihad x Sohag fica como na página, explicado no relatório: o ogol não tem os jogos do Sohag (o "Team" do ogol é
+  outro clube) e o transfermarkt bloqueia o acesso daqui, então não deu para conferir o que a revisão viu.
+- **NGA1-003 (rsa 1971-1995):** campeão conferido com o "Palmarès" da Wikipédia fr (coluna NPSL até 1984, NSL de 1985 a
+  1995): 25 de 25 iguais; nenhuma edição com "Wikipédia: -". Achado: os artigos `en_1977` a `en_1988` guardados em
+  `data/coleta/rsa-1/wikipedia/` são da liga australiana de mesmo nome (não são usados para nada).
+- **RC5-078 (cod):** a 2ª mão da final de 2001 em 2001-10-30 ("[Lubumbashi, Oct 30]"); "[played before Jul 14]" (2002,
+  TP Mazembe 0-1 Lupopo e Cilu bt Makinku) e "[Jul 24 - moved forward to a date before Jul 22]" (2003, Bankin 2-2
+  Malekesa) deixam os jogos sem data, com o texto na observação. Fica: a 2ª mão de 2001 com a rodada 6 (a da 1ª fase).
+- **TUN1-002 (archive.org):** nenhuma cópia de `tablest/tun82`, `tun84`, `tun85` e `tun86` (as páginas que a fr cita),
+  nem no rsssf.org nem no rsssf.com; do rsssf.com só há `tun81`, `tun83` e `tun87` a `tun89`, que a coleta já tem. As
+  edições seguem só com a tabela final (D-61 estrita).
+
+Nenhuma divergência com a tabela publicada mudou nas 6 ligas.
+
+**COD1-009:** o Guilherme decidiu em 16/12 manter os artilheiros só onde duas fontes se conferem (como na tan-1 e na
+civ-1); as linhas da fr sem fonte citada ficam de fora. **Fica esperando:** CMR1-004 (3ª fonte
+para as datas de cmr 2017/2018 e nga 2008/09: o footballdatabase.eu e o transfermarkt bloqueiam o acesso; a RSSSF bateu
+com a Wikipédia en nos 2 jogos conferidos).

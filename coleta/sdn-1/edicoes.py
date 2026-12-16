@@ -90,6 +90,8 @@ def _edicao(t: str) -> Edicao:
 
 EDICOES: list[Edicao] = [_edicao(t) for t in _LISTA]
 _POR = {e.temporada: e for e in EDICOES}
+# 2000: da 8ª rodada em diante, os jogos são de janeiro a março de 2001; a temporada é "2000" e termina em 2001 (RC5-076)
+_POR["2000"].ano_fim = 2001
 for _x in EDICOES:
     if not _x.trechos:
         _x.obs = "a RSSSF só traz o campeão (e o vice, quando a lista o dá)"

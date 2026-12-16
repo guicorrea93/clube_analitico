@@ -116,6 +116,9 @@ for _a in range(1989, 1998):
     _x = _POR[str(_a)]
     _x.tabelas, _x.trechos = _x.trechos, []
     _x.obs = "a RSSSF só traz a tabela final"
+# 1995: a tabela é de antes do fim (o BCC Lions está em 2º nela); o vice é o Gombe United (D-57 b; RC5-082)
+_POR["1995"].obs = ("a RSSSF só traz a tabela de antes do fim da temporada (\"just before end of season\"); vice Gombe "
+                    "United pelo texto da RSSSF (decisão D-57 b)")
 # pontos: 2-1-0 até 1989; de 1990 a 1994, 3 por vitória, 2 por empate com gols e 1 por empate sem gols (o ponto a mais do
 # empate com gols vai no ajuste_pontos); 3-1-0 desde 1995
 for _x in EDICOES:
@@ -147,6 +150,12 @@ for _t in ("2009/10", "2010/11", "2011/12"):
 # 1998 a 2003 e 2007/08: a RSSSF não traz todos os jogos e o ogol não tem esses anos
 for _t in ("1998", "1999", "2000", "2001", "2002", "2003", "2007/08"):
     _POR[_t].incompleta = "jogos incompletos (só os resultados que a página traz)"
+# 2001: a barragem de dezembro (os 4 últimos da 1ª divisão com os 2ºs da 2ª, para a liga ir a 18 clubes) não é jogo da
+# liga: fica fora, como o playoff da 2ª divisão de 1998 (NGA1-002); a Super League depois dela segue (RC5-086)
+_POR["2001"].trechos = [("nig01", 0, 548), ("nig01", 577, None)]
+_POR["2001"].obs = ("a barragem de dezembro (Jigawa Golden Stars, Plateau United, Jasper United e Katsina "
+                    "United com clubes da 2ª divisão) fica fora: Jigawa, Plateau e Jasper continuaram na 1ª divisão, Katsina "
+                    "caiu")
 # 2011/12: o ogol escreve o Akwa United com caracteres invisíveis e outro nome ("Akwa Star..."); a tabela da RSSSF dá Akwa
 # United
 _POR["2011/12"].nomes = {"A\ufeffkwa S\ufefftar\u028c": "Akwa United"}

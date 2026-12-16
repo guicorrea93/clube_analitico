@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 55, de 1972 a 2025/26; 26 sem jogos.
-- **Jogos:** 8909 (8834 com placar); **gols:** 17818; **gols com autor:** 78 (0%); **cartões:** 0.
+- **Jogos:** 8906 (8832 com placar); **gols:** 17813; **gols com autor:** 78 (0%); **cartões:** 0.
 - **Clubes:** 82; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 802 linhas.
-- **No banco:** sim; **último commit do pacote:** b92c5b59.
+- **No banco:** sim; **último commit do pacote:** 1127f788.
 - **Observação da competição:** 1ª divisão nigeriana (hoje Nigeria Premier Football League) desde a criação da liga nacional, de 1972 a 2025/26. Sem a Amachree Gold Cup de 1971 (torneio anterior à liga). 2018 e 2019/20 abandonados, sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1989; de 1990 a 1994, 3 por vitória, 2 por empate com gols e 1 por empate sem gols; 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -62,7 +62,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 302 | 92% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 3085 | 99% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
+| 2000s | 11 | 3082 | 99% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2010s | 10 | 3417 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 2105 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -80,7 +80,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994: 17 clubes
 - 1995: 16 clubes
 - 1996 a 1999: 18 clubes
-- 2000 a 2001: 17 clubes
+- 2000: 17 clubes
+- 2001: 16 clubes
 - 2002 a 2004: 18 clubes
 - 2005 a 2018: 20 clubes
 - 2019: 25 clubes
@@ -157,9 +158,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1992: a RSSSF só traz a tabela final
 - 1993: a RSSSF só traz a tabela final
 - 1994: a RSSSF só traz a tabela final
-- 1995: a RSSSF só traz a tabela final
+- 1995: a RSSSF só traz a tabela de antes do fim da temporada ("just before end of season"); vice Gombe United pelo texto da RSSSF (decisão D-57 b)
 - 1996: a RSSSF só traz a tabela final
 - 1997: a RSSSF só traz a tabela final
+- 2001: a barragem de dezembro (Jigawa Golden Stars, Plateau United, Jasper United e Katsina United com clubes da 2ª divisão) fica fora: Jigawa, Plateau e Jasper continuaram na 1ª divisão, Katsina caiu
 - 2009/10: os jogos vêm do calendário do ogol (a RSSSF só traz a tabela)
 - 2010/11: os jogos vêm do calendário do ogol (a RSSSF só traz parte deles)
 - 2011/12: os jogos vêm do calendário do ogol (a RSSSF só traz a tabela)
@@ -254,7 +256,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Remo Stars | Rivers United |
 | 2025/26 | Enugu Rangers | Rivers United |
 
-**Rebaixados marcados na classificação:** 110 em 29 edições (só onde a tabela publicada marca a queda); quem mais caiu: Jigawa Golden Stars (5), El-Kanemi Warriors (5), Sharks (4), Shooting Stars (4), Kwara United (4).
+**Rebaixados marcados na classificação:** 107 em 29 edições (só onde a tabela publicada marca a queda); quem mais caiu: El-Kanemi Warriors (5), Sharks (4), Shooting Stars (4), Jigawa Golden Stars (4), Kwara United (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

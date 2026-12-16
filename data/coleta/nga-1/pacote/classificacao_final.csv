@@ -104,7 +104,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994,16,NITEL Vasco,32,9,10,13,20,37,41,4,,"RSSSF (nig94, linha 19)",punição/bônus de pontos (tabela publicada)
 1994,17,Ranchers Bees,32,4,13,15,15,39,32,7,,"RSSSF (nig94, linha 19)",punição/bônus de pontos (tabela publicada)
 1995,1,Shooting Stars,26,14,6,6,34,19,48,0,campeao,"RSSSF (nig95, linha 19)",
-1995,2,Gombe United,29,13,4,12,32,28,43,0,vice,"RSSSF (nig95, linha 19)",
+1995,2,Gombe United,29,13,4,12,32,28,43,0,vice,"RSSSF (nig95, linha 19)",tabela de antes do fim da temporada (RSSSF); vice pelo texto da RSSSF (decisão D-57 b)
 1995,3,BCC Lions,29,13,5,11,32,27,44,0,,"RSSSF (nig95, linha 19)",
 1995,4,El-Kanemi Warriors,28,13,4,11,32,27,43,0,,"RSSSF (nig95, linha 19)",
 1995,5,Julius Berger,29,9,15,5,30,21,42,0,,"RSSSF (nig95, linha 19)",
@@ -220,11 +220,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,10,Julius Berger,30,11,7,12,27,23,40,0,,"RSSSF (nig01, linha 14)",
 2001,11,Sharks,30,11,7,12,30,35,40,0,,"RSSSF (nig01, linha 14)",
 2001,12,Heartland,30,12,4,14,25,30,40,0,,"RSSSF (nig01, linha 14)",
-2001,13,Jigawa Golden Stars,30,11,6,13,24,31,39,0,rebaixado,"RSSSF (nig01, linha 14)",
-2001,14,Plateau United,30,10,8,12,24,29,38,0,rebaixado,"RSSSF (nig01, linha 14)",
-2001,15,Jasper United,30,11,5,14,23,35,38,0,rebaixado,"RSSSF (nig01, linha 14)",
+2001,13,Jigawa Golden Stars,30,11,6,13,24,31,39,0,,"RSSSF (nig01, linha 14)",
+2001,14,Plateau United,30,10,8,12,24,29,38,0,,"RSSSF (nig01, linha 14)",
+2001,15,Jasper United,30,11,5,14,23,35,38,0,,"RSSSF (nig01, linha 14)",
 2001,16,Katsina United,30,10,6,14,20,36,36,0,rebaixado,"RSSSF (nig01, linha 14)",
-2001,17,Bendel United,2,0,1,1,2,3,1,0,,calculada (fora das tabelas publicadas),
 2002,1,Enyimba,34,18,7,9,34,19,61,0,campeao,"RSSSF (nig02, linha 14)",
 2002,2,Enugu Rangers,34,17,6,11,42,30,57,0,vice,"RSSSF (nig02, linha 14)",
 2002,3,Kano Pillars,34,17,5,12,40,35,56,0,,"RSSSF (nig02, linha 14)",

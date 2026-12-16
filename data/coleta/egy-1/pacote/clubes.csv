@@ -2,8 +2,8 @@ clube,regiao,cidade,pais,nomes_fonte
 Al-Ahly,Cairo,Cairo,EGY,ogol:Al-Ahly:1964-2025|rsssf:Ahli:2006|rsssf:Ahly:1957-2024|rsssf:Al Ahly:1991-1998|rsssf:Al Ahly (Cairo):2000-2002|rsssf:Al-Ahly:1948-1993|rsssf:Al-Ahly (Cairo):1999-2025
 Al-Ittihad de Alexandria,Alexandria,Alexandria,EGY,ogol:Ittihad Alexandria:1964-2025|rsssf:Al Ittihad:1991-1992|rsssf:Al Ittihad (Alexandria):1994-1995|rsssf:Al-Ittihad:1990-2000|rsssf:Al-Ittihad (Alexandria):2016-2025|rsssf:Itt Alex:1997|rsssf:Ittihad:1948-2024|rsssf:Ittihad (Alexandria):1999-2015|rsssf:Ittihad Alexandria:1997
 Al-Ittihad de Suez,Suez,Suez,EGY,ogol:Suez Club:1965|rsssf:Ittihad Suez:1955-1965
-Al-Masry,Port Said,Port Said,EGY,ogol:Al-Masry:1964-2025|rsssf:Al Masri:1991-1995|rsssf:Al Masry:1997-1998|rsssf:Al Masry (Port Said):2000-2002|rsssf:Al-Masry (Port Said):1999-2025|rsssf:Masry:1948-2024
-Al-Mokawloon Al-Arab,Cairo,Cairo,EGY,ogol:El Mokawloon:1978-2025|ogol:Misr Lel Makkasa:2010|rsssf:Al Mokaoulun:1991-1995|rsssf:Al-Mokaoulun:1990|rsssf:Mokawleen:2005-2007|rsssf:Mokawloon:1978-2023|rsssf:Mokawloon al-Arab (Cairo):1999-2025
+Al-Masry,Port Said,Port Said,EGY,ogol:Al-Masry:1964-2025|rsssf:Al Masri:1991-1995|rsssf:Al Masry:1997-1998|rsssf:Al Masry (Port Said):2000-2002|rsssf:Al-Masry (Port Said):1999-2025|rsssf:Dina:2000|rsssf:Masry:1948-2024
+Al-Mokawloon Al-Arab,Cairo,Cairo,EGY,ogol:El Mokawloon:1978-2025|ogol:Misr Lel Makkasa:2010|rsssf:Al Mokaoulun:1991-1995|rsssf:Al-Mokaoulun:1990|rsssf:Mokawleen:2005-2007|rsssf:Mokawloon:1978-2023|rsssf:Mokawloon al-Arab (Cairo):1999-2025|rsssf:Qanat:2000
 Al-Nasr Lel Taadin,,,EGY,rsssf:Al-Nasr Taadeen:2016|rsssf:Nasr Taadeen:2016
 Al-Nasr do Cairo,Cairo,Cairo,EGY,ogol:Al Nasr SC:2014-2017|rsssf:Al-Nasr (Cairo):2014-2017|rsssf:Nasr:2014-2017
 Al-Raja,Matruh,Marsa Matruh,EGY,ogol:Al-Raja:2013-2017|rsssf:Razjah:2013-2017
@@ -19,7 +19,7 @@ Beni Suef,Beni Suef,Beni Suef,EGY,ogol:Beni Suef Club:1974|rsssf:Bani Suef:1962-
 Ceramica Cleopatra,Cairo,Cairo,EGY,ogol:Ceramica Cleopatra:2020-2025|rsssf:Ceramica Cl:2020-2024|rsssf:Ceramica Cleopatra (Cairo):2020-2025
 Damanhour,Beheira,Damanhour,EGY,ogol:Damanhour:1978-2014|rsssf:Alaab:2014|rsssf:Alaab Damanhour:2014|rsssf:Damanhour:1962-1991
 Damietta,Damietta,Damietta,EGY,ogol:Domyat Club:1966-1995|rsssf:Demiat:1995|rsssf:Domiat:1962-1982
-Dina Farms,Cairo,Cairo,EGY,ogol:Dina Farms:1994-2000|rsssf:Al Ittihad Othman:1994|rsssf:Dina:1999-2000|rsssf:Dina Farms:1997-2000|rsssf:Itt Othman:1997|rsssf:Ittihad Osman:1996|rsssf:Mazarea Dina (Cairo):1999-2000
+Dina Farms,Cairo,Cairo,EGY,ogol:Dina Farms:1994-2000|rsssf:Al Ittihad Othman:1994|rsssf:Dina:1999-2000|rsssf:Dina Farms:1997-2000|rsssf:Itt Othman:1997|rsssf:Ittihad Osman:1996|rsssf:Masry:2000|rsssf:Mazarea Dina (Cairo):1999-2000
 ENPPI,Cairo,Cairo,EGY,ogol:ENPPI:2002-2025|rsssf:ENBE:2003|rsssf:ENPII:2004-2009|rsssf:ENPPI:2002-2024|rsssf:ENPPI (Cairo):2002-2025
 Eastern Company,Cairo,Cairo,EGY,ogol:Al Sharquia:2021|rsssf:El-Sharkeyah Leldukhan:2021|rsssf:Sharkeyah LD:2021
 El-Dakhleya,Cairo,Cairo,EGY,ogol:El Dakhleya:2011-2023|rsssf:Al-Dakhleya:2011-2023|rsssf:Dakhleya:2012-2023
@@ -30,7 +30,7 @@ El-Koroum,Alexandria,Alexandria,EGY,ogol:Al Koroum:1979-2005|rsssf:Chrome:1996|r
 El-Mansoura,Dakahlia,Mansoura,EGY,ogol:El-Mansurah:1974-2009|rsssf:Mansoura:1955-2009|rsssf:Mansoura (Cairo):2009|rsssf:Mansoura (Mansoura):1999-2004|rsssf:Masoura:1999
 El-Merreikh de Port Said,Port Said,Port Said,EGY,ogol:El Mareekh SC:1986-1996|rsssf:Al Merreikh:1991-1992|rsssf:Al-Merreikh:1990|rsssf:Mareekh:1986-1988|rsssf:Marikh:1996|rsssf:Marrekh:1993
 El-Minya,Minya,Minya,EGY,ogol:Minya SC:1974-2013|rsssf:Al Menia:1992|rsssf:El-Minya:2013|rsssf:Menya:1962-1990|rsssf:Minya:1997-2013
-El-Qanah,Port Said,Port Said,EGY,ogol:El Qanah:1964-2013|rsssf:Al Qanah (Suez):1992|rsssf:Al Qanat (Suez):1991-1995|rsssf:Canal:1996-1997|rsssf:Qanah:1953-1993|rsssf:Qanat:1998-2013|rsssf:Qanat (Port Said):1999-2013
+El-Qanah,Port Said,Port Said,EGY,ogol:El Qanah:1964-2013|rsssf:Al Qanah (Suez):1992|rsssf:Al Qanat (Suez):1991-1995|rsssf:Canal:1996-1997|rsssf:Mokawloon:2000|rsssf:Qanah:1953-1993|rsssf:Qanat:1998-2013|rsssf:Qanat (Port Said):1999-2013
 El-Sekka El-Hadid,Cairo,Cairo,EGY,ogol:Sekka Hadid:1964-1992|rsssf:Al-Sekka (Cairo):1957-1966|rsssf:Al-Sekka Al-Hadid:1948-1976|rsssf:Sekka:1980-1992
 El-Shams,Cairo,Cairo,EGY,ogol:El-Shams SC:1997|rsssf:Al Shams:1997|rsssf:Shams:1997
 El-Sharkia,Sharqia,Zagazig,EGY,ogol:El Sharkia SC:1974-2016|rsssf:Al-Sharkya:2016|rsssf:Sharkya:2016|rsssf:Sharqeya:1974-1975|rsssf:Sharqiya:1998-1999|rsssf:Sharqiya (Zaqaziq):1999

@@ -325,7 +325,7 @@ Registradas em `coleta/egy-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **egy94 · 27:** «13.Marrekh       26  2 14  9» → «13.Marrekh       26  3 14  9»: a linha soma 25 jogos e não era lida; com 3 vitórias fecha os 26 jogos e os 20 pontos (2 por vitória em 1993/94), como os jogos do ogol e a tabela da Wikipédia em inglês (a fr diz 2-14-10, que dá 18 pontos) (EGY1-003)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 16)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 18)
 
 - **2010/11 · ogol:1277607:** [gm = 1, gv = 0, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão Haras El-Hodoud 1-0 Wadi Degla; o ogol dá Wadi Degla 0-1 Haras El-Hodoud (mando trocado), m = Haras El-Hodoud, v = Wadi Degla] a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-0; o ogol dá Wadi Degla 0-1 Haras El-Hodoud (mando trocado)
 - **2010/11 · ogol:1277727:** [gm = 0, gv = 5, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão Wadi Degla 0-5 Haras El-Hodoud; o ogol dá Haras El-Hodoud 5-0 Wadi Degla (mando trocado), m = Wadi Degla, v = Haras El-Hodoud] a Wikipédia en (matriz de resultados) e o transfermarkt dão 0-5; o ogol dá Haras El-Hodoud 5-0 Wadi Degla (mando trocado)
@@ -335,6 +335,8 @@ Registradas em `coleta/egy-1/explicacoes.py`; cada uma também aparece no relat�
 - **2010/11 · ogol:1277699:** [gm = 0, gv = 2, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão 0-2; o ogol dá 1-2] a Wikipédia en (matriz de resultados) e o transfermarkt dão 0-2; o ogol dá 1-2
 - **2010/11 · ogol:1277662:** [gm = 1, gv = 1, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão Wadi Degla 1-1 Misr Lel Makkasa; o ogol dá Wadi Degla 1-1 Al-Mokawloon Al-Arab, m = Wadi Degla, v = Misr Lel Makkasa] a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá Wadi Degla 1-1 Al-Mokawloon Al-Arab
 - **2010/11 · ogol:1277660:** [gm = 1, gv = 1, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão El-Entag El-Harby 1-1 Al-Mokawloon Al-Arab; o ogol dá El-Entag El-Harby 1-1 Misr Lel Makkasa, m = El-Entag El-Harby, v = Al-Mokawloon Al-Arab] a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá El-Entag El-Harby 1-1 Misr Lel Makkasa
+- **2000/01 · egy01:36:** [m = El-Qanah, v = Al-Mokawloon Al-Arab, gm = 0, gv = 1, nota = a RSSSF dá Al-Mokawloon Al-Arab 1-0 El-Qanah (o mesmo mando da volta, 24/12)] mando invertido: o ogol (El Qanah 0-1 El Mokawloon, 15/09/2000) e o transfermarkt dão o El-Qanah em casa na ida (EGY1-008)
+- **2000/01 · egy01:71:** [m = Dina Farms, v = Al-Masry, gm = 0, gv = 1, nota = a RSSSF dá Al-Masry 1-0 Dina Farms (o mesmo mando da volta, 18/01/2001)] mando invertido: o ogol (Dina Farms 0-1 Al-Masry, 27/09/2000) e o transfermarkt dão o Dina Farms em casa na ida (EGY1-008)
 - **1948/49 · egy49:43:** [data = None] desempate do 2º lugar sem data na página (a data lida era a da rodada de cima)
 - **2023/24 · egy2024:479:** [descartado] Pyramids x Smouha (28/6/2025) foi interrompido aos 50' com 1-1 (incêndio no estádio) e completado em 2/7: fica só a linha da continuação, com o placar final
 - **2023/24 · egy2024:485:** [nota = interrompido aos 50' com 1-1 em 28/6/2025 (incêndio no estádio); os 40 minutos que faltavam foram jogados em 2/7/2025] a página escreve o jogo em duas linhas (interrupção e continuação)
@@ -359,8 +361,9 @@ Registradas em `coleta/egy-1/explicacoes.py`; cada uma também aparece no relat�
 - **2011/12:** Al-Masry 3-1 Al-Ahly (, egy2012: tabela no abandono (a Wikipédia traz a mesma)) o jogo da tragédia do estádio de Port Said (74 mortos, depois do apito final); o ogol o marca como anulado, mas a tabela no abandono conta o 3-1
 - **1993/94:** Al-Ahly 1-1 Ismaily (, egy94: tabela final) jogo do returno que falta no ogol (o da 6ª rodada também foi 1-1); o placar sai da tabela
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 2)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
 
+- **2000/01:** Al-Ittihad de Alexandria x Sohag: a página põe o Al-Ittihad em casa na ida (1-0, 28/09) e na volta (3-1, 18/01); a revisão de 10/12 diz que o transfermarkt dá a ida com o mando invertido, mas o ogol não tem os jogos do Sohag e o transfermarkt não abriu aqui: o mando fica o da página (EGY1-008)
 - **1992/93:** a tabela da RSSSF dá 26 jogos a El-Merreikh e El-Minya, com uma derrota a mais para cada um (e 5 gols sofridos a mais para o Merreikh); o ogol e a tabela da Wikipédia dão 25 jogos aos dois. O jogo entre eles não aparece em nenhuma fonte de jogos (provavelmente decidido fora de campo, com derrota para os dois). A classificação usa os números dos jogos; faltam 1 dos 182 jogos esperados pela tabela da RSSSF
 - **1974/75:** a tabela da RSSSF troca os números de Plastic e Suez (12º e 13º, os dois com 28 pontos); o ogol e a tabela da Wikipédia dão a cada um os seus. A classificação usa os números dos jogos
 

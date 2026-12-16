@@ -7,8 +7,8 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Edições:** 48, de 1979 a 2025/26; 17 sem jogos.
 - **Jogos:** 6488 (6397 com placar); **gols:** 13984; **gols com autor:** 436 (3%); **cartões:** 0.
 - **Clubes:** 88; **artilheiros:** 47 edições com artilheiro (48 linhas, com empates).
-- **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 710 linhas.
-- **No banco:** sim; **último commit do pacote:** b92c5b59.
+- **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 711 linhas.
+- **No banco:** sim; **último commit do pacote:** 1127f788.
 - **Observação da competição:** 1ª divisão angolana: o Girabola de 1979 a 2025/26, como a federação o numera (2025/26 é o XLVIII Girabola); sem o Campeonato Provincial da era colonial (1941 a 1974). 2019/20 abandonado (Covid-19), sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -201,7 +201,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Petro de Luanda | Wiliete |
 | 2025/26 | Petro de Luanda | Wiliete |
 
-**Rebaixados marcados na classificação:** 132 em 45 edições (só onde a tabela publicada marca a queda); quem mais caiu: 1º de Maio (7), Progresso do Sambizanga (6), Sporting de Cabinda (6), FC Cabinda (5), Académica do Lobito (5).
+**Rebaixados marcados na classificação:** 133 em 45 edições (só onde a tabela publicada marca a queda); quem mais caiu: 1º de Maio (7), Progresso do Sambizanga (6), Sporting de Cabinda (6), FC Cabinda (5), Académica do Lobito (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -216,6 +216,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/ang-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
+
+- **ango07 · 48:** «Namibe    25  4  4 18» → «Namibe    26  4  4 18»: a linha do Atlético do Namibe diz 25 jogos com 4-4-18 (26) e não era lida; com 26 fecha os 26 jogos (a página tem a tabela duas vezes) e o 13º lugar rebaixado, acima do Juventude do Moxico (RC5-077)
+- **ango07 · 364:** «Namibe    25  4  4 18» → «Namibe    26  4  4 18»: a linha do Atlético do Namibe diz 25 jogos com 4-4-18 (26) e não era lida; com 26 fecha os 26 jogos (a página tem a tabela duas vezes) e o 13º lugar rebaixado, acima do Juventude do Moxico (RC5-077)
 
 ### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
 

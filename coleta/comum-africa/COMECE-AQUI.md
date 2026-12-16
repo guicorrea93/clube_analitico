@@ -174,7 +174,7 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     `docs/coleta/pedidos-africa.md`). Sudão 2026: conferir de tempos em tempos se o CAS decidiu (D-28).
     Reconferência da revisão (10/12, `docs/revisao/reconferencia-2026-12-10.md`): os 3 consertos de antes de voltar a
     coletar (datas, autores, regressões) feitos em 11/12; o resto ("junto com a próxima liga") vai com a `civ-1`
-    (RC5-084, o empate sem placar, e RC5-083 + TAN1-001 + RSA1-009, o cabeçalho sem dia, feitos em 15/12; os outros ids, registro no fim de `docs/coleta/pedidos-africa.md`).
+    (RC5-084, RC5-083 + TAN1-001 + RSA1-009, RC5-077, 076, 078, 082, 086, EGY1-008 e NGA1-003 feitos em 15/12; COD1-009 fechado pelo Guilherme em 16/12 (artilheiros só onde duas fontes se conferem); CMR1-004 espera 3ª fonte; os outros ids, registro no fim de `docs/coleta/pedidos-africa.md`).
 13a. `civ-1` (Costa do Marfim): escopo aprovado pelo Guilherme em 15/12 (1960 a 2025/26, 67 edições, a lista da RSSSF =
     Wikipédia; fora 1956 e 1958, da era colonial). Pacote pronto em 15/12 (teste de carga OK; recado no fim de
     `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `lby-1` (Líbia): escopo antes.
@@ -235,6 +235,9 @@ tem jogos, ogol onde ela só tem a tabela"). Módulos:
   vai para a nota dos jogos de baixo, até a próxima data ou rodada. Nas 14 ligas: 172 jogos sem a data falsa (tan 75,
   rsa 36, nga 14, cod 12...); na tan-1, os clubes com 2 ou mais jogos no mesmo dia caíram de 55 para 7. O RSA1-009 (os
   8 "[data]" seguidos da continuação da nota) já tinha saído com a nota em duas colunas.
+- **Data que não é a do jogo** (RC5-078, 15/12): "[played before Jul 14]" e "[Jul 24 - moved forward to a date before Jul
+  22]" também são cabeçalho sem dia (o texto vai para a nota); o rótulo com o local antes da data ("Second Leg (Replay?)
+  [Lubumbashi, Oct 30]") é lido pelo `rotulo_com_data`.
 - **Autores:** `autores._limpa_jogador` separa minuto, acréscimo e pênalti ("90+1 pen", "51Pen", "41 (2 pen)") e anula o
   jogo quando o "autor" é nota: melhor sem autor que com autor falso. Revisto em 11/12 (RC5-079/080): a aspa do apelido
   fica quando tem par ('"Patou" Kabangu Mulota', 'Mohamed Abdel Rahman "Henkesh"'); data de cabeçalho só com nome de
@@ -297,6 +300,9 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 ## 5. Fontes por país (o que já se sabe)
 
 **Egito (`egy-1`):**
+- 2000/01 (EGY1-008, 15/12): a página põe o mesmo mandante na ida e na volta em três pares; El-Qanah x Al-Mokawloon
+  e Dina Farms x Al-Masry (ida) ficam com o mando do ogol e do transfermarkt (`CORRIGE`); o Al-Ittihad x Sohag fica o da
+  página (o ogol não tem o Sohag; o transfermarkt bloqueia o acesso daqui).
 - RSSSF: lista de campeões em `tablese/egychamp.html` (não `egypchamp`); uma página por temporada (`egy49` ... `egy99`,
   `egy00` ... `egy09`, `egy2010` ... `egy2026`, pelo ano em que a temporada termina). Faltam as das temporadas não
   terminadas 1954/55, 1970/71, 1973/74 e 1989/90; 2011/12 (`egy2012`) só tem a tabela no abandono.
@@ -378,6 +384,9 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
   Championnat National"; desde 2010/11, "Algerian Ligue Professionnelle 1"); a lista de campeões traz vice, 3º e artilheiro.
 
 **África do Sul (`rsa-1`):**
+- Campeão de 1971 a 1995 com a 2ª fonte (NGA1-003, 15/12): o "Palmarès" da Wikipédia fr (`fr_liga.txt`), coluna NPSL
+  até 1984 e NSL de 1985 a 1995 (`wiki_tabelas._palmares_fr`); 25 de 25 iguais. Atenção: os `en_1977` a `en_1988`
+  baixados são da liga australiana de mesmo nome ("National Soccer League"); não servem para nada aqui.
 - **Escopo (pesquisa de 24/11; o Guilherme aprovou em 24/11):** a linha do futebol profissional que a RSSSF ("NPSL/NSL/PSL
   championships, 55, since 1971") e a imprensa contam (Sundowns 18, Chiefs 12, Pirates 10): NPSL 1971-1984, NSL
   1985-1995, PSL desde 1996/97. Fora: as ligas separadas por raça do apartheid (NFL dos brancos, SASL/FPL), a NPSL paralela
@@ -389,6 +398,10 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - Wikipédia: artigos por temporada (48 de 55); o artigo da liga não tem lista de campeões que sirva (desligada).
 
 **Nigéria (`nga-1`):**
+- 1995 (RC5-082, 15/12): a nota da D-57 b na observação da edição e na linha do Gombe United (`importar.OBS_LINHA`).
+- 2001 (RC5-086, 15/12): a barragem de dezembro (os 4 últimos com os 2ºs da 2ª divisão) fica fora do pacote, como o
+  playoff de 1998 (NGA1-002): o trecho é cortado nas linhas 548-576 da `nig01`; 16 clubes; Jigawa, Plateau e Jasper
+  sem "rebaixado" (a página diz que ficaram), o Katsina caiu (`SITUACAO_FIXA`).
 - **Escopo (pesquisa de 24/11; o Guilherme aprovou em 24/11):** a liga nacional desde 1972, como a liga e a imprensa contam
   (o título de 2025/26 foi o "9º" do Enugu Rangers); fora a Amachree Gold Cup de 1971 (a RSSSF conta), as ligas
   regionais e as copas. 2018 e 2019/20 abandonados, sem campeão.
@@ -437,6 +450,7 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
   campeões e de artilheiros (1992 em diante) no artigo da liga.
 
 **Sudão (`sdn-1`):**
+- 2000 termina em 2001 (`ano_fim`, RC5-076, 15/12): da 8ª rodada em diante os jogos são de jan-mar de 2001.
 - **Escopo (pesquisa de 02/12; o Guilherme aprovou em 02/12):** o campeonato nacional de 1962 a 2026 (61 edições), como a
   lista da RSSSF: o playoff entre os campeões provinciais (o "Shield") até o início dos anos 1990 e a liga nacional depois.
   1963, 1976, 1979 e 1980 sem campeonato; dois campeonatos em 1974 ("1974 (1)" e "1974 (2)"); 2022/23 abandonado, sem
@@ -468,6 +482,8 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - Wikipédia: "AAAA–AA Linafoot", tabela de 14 temporadas (2011 em diante).
 
 **Angola (`ang-1`):**
+- 1979 termina em 1980 (`ano_fim`, RC5-076, 15/12). 2007 (RC5-077): a linha do Atlético do Namibe diz 25 jogos com
+  4-4-18; `CONSERTA_TEXTO` (26) nas duas cópias da tabela: 13º rebaixado, Juventude do Moxico 14º.
 - **Escopo (pesquisa de 25/11; o Guilherme aprovou em 25/11):** o Girabola de 1979 a 2025/26 (48 edições), como a
   federação o numera (2025/26 = "XLVIII Girabola") e os clubes contam os títulos. 2019/20 abandonado (Covid-19), sem
   campeão. Fora: o Campeonato Provincial da era colonial (1941–1974; 1975 abandonado), a Taça e a Supertaça.

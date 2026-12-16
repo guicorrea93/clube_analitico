@@ -113,10 +113,39 @@ def campeoes() -> dict[str, tuple[str, str]]:
     from edicoes import EDICOES
     from wikipedia import casar_temporadas, lista_campeoes
     arq = arquivo(_LISTA[0])
+    saida = casar_temporadas(lista_campeoes(arq.read_text(encoding="utf-8"), _LISTA[1]), [e.temporada for e in EDICOES],
+                             TEMPORADA_WIKI) if arq.exists() else {}
+    for t, c in _palmares_fr().items():   # 1971 a 1995: a en não tem lista (NGA1-003)
+        saida.setdefault(t, (c, ""))
+    return saida
+
+
+# 1971 a 1995: o "Palmarès" da Wikipédia fr ("Championnat d'Afrique du Sud de football", fr_liga.txt) tem uma coluna por
+# liga: a do pacote é a NPSL até 1984 (4ª coluna na tabela "avant 1978", 2ª na "de 1978 à 1995") e a NSL de 1985 a 1995
+# (3ª coluna). Sem vice. (Os en_1977 a en_1988 baixados são da liga australiana de mesmo nome: não servem.)
+_NOMES_FR = {"Rangers Johannesburg": "Rangers"}   # (1986: o Rangers da RSSSF)
+
+
+def _palmares_fr() -> dict[str, str]:
+    from wikipedia import _limpa_celula
+    arq = arquivo("x").with_name("fr_liga.txt")
     if not arq.exists():
         return {}
-    return casar_temporadas(lista_campeoes(arq.read_text(encoding="utf-8"), _LISTA[1]), [e.temporada for e in EDICOES],
-                            TEMPORADA_WIKI)
+    texto = arq.read_text(encoding="utf-8")
+    saida = {}
+    for tit, col in ((r"Palmarès avant 1978", None), (r"Palmarès de 1978 à 1995", None)):
+        m = re.search(r"===\s*" + tit + r"\s*===(.*?)\n\|\}", texto, re.S)
+        if not m:
+            continue
+        for bloco in m.group(1).split("\n|-")[1:]:
+            cel = [_limpa_celula(c) for c in re.split(r"\n\||\|\|", bloco) if c.strip()]
+            if not cel or not re.fullmatch(r"\d{4}", cel[0]):
+                continue
+            ano = int(cel[0])
+            k = 3 if ano <= 1977 else 1 if ano <= 1984 else 2
+            if 1971 <= ano <= 1995 and len(cel) > k and cel[k] not in ("", "?"):
+                saida[str(ano)] = _NOMES_FR.get(cel[k], cel[k])
+    return saida
 
 
 def artilheiros() -> dict[str, list[tuple[str, str, int]]]:

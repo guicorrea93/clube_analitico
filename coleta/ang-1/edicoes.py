@@ -108,7 +108,9 @@ for _x in EDICOES:
     if 1981 <= _x.ano_inicio <= 1997:
         _x.tabelas, _x.trechos = _x.trechos, []
         _x.obs = "a RSSSF só traz a tabela final"
-# 1979: quatro grupos de seis, fase final e final
+# 1979: quatro grupos de seis, fase final e final; "Started on Dec 8 1979. Ended on Mar 23 1980": a temporada é "1979"
+# e termina em 1980 (RC5-076)
+_POR["1979"].ano_fim = 1980
 
 # 1998: a página não traz todos os jogos (de 20 a 22 dos 28 de cada clube); a classificação é a tabela final
 _POR["1998"].incompleta = "jogos incompletos (só os resultados que a página traz)"

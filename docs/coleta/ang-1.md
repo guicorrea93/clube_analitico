@@ -42,7 +42,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 | 2004 | 14 | 182 (182) | 396 | 0 | 1 / 0 | ASA de Luanda | pontos corridos |
 | 2005 | 14 | 182 (182) | 355 | 283 | 1 / 0 | Sagrada Esperança | pontos corridos |
 | 2006 | 14 | 182 (182) | 340 | 0 | 1 / 0 | 1º de Agosto | pontos corridos |
-| 2007 | 14 | 183 (183) | 372 | 0 | 1 / 1 | Interclube | pontos corridos |
+| 2007 | 14 | 183 (183) | 372 | 0 | 0 / 1 | Interclube | pontos corridos |
 | 2008 | 14 | 182 (182) | 368 | 0 | 1 / 0 | Petro de Luanda | pontos corridos |
 | 2009 | 14 | 182 (182) | 455 | 0 | 1 / 0 | Petro de Luanda | pontos corridos |
 | 2010 | 16 | 241 (241) | 544 | 0 | 1 / 0 | Interclube | pontos corridos |

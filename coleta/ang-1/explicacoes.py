@@ -10,7 +10,12 @@
 from __future__ import annotations
 
 EXTRAS: dict[str, list[dict]] = {}
-CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
+_NAMIBE07 = ("a linha do Atlético do Namibe diz 25 jogos com 4-4-18 (26) e não era lida; com 26 fecha os 26 jogos "
+             "(a página tem a tabela duas vezes) e o 13º lugar rebaixado, acima do Juventude do Moxico (RC5-077)")
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("ango07", 48): ("Namibe    25  4  4 18", "Namibe    26  4  4 18", _NAMIBE07),
+    ("ango07", 364): ("Namibe    25  4  4 18", "Namibe    26  4  4 18", _NAMIBE07),
+}
 CORRIGE: dict[tuple[str, str], dict] = {
     ("1999", "ango99:235"): {"descartar": True, "motivo": "a linha repete o Sporting de Cabinda 2-1 Sagrada Esperança da "
                              "linha 232 (colada na continuação da nota do jogo de cima)"},
