@@ -726,3 +726,21 @@ iguais às da recarga da manhã.
   (grupo falso "Final Table"), todos "-> OK"; países novos MAS, SGP, BRU, CGO, ZAM, PUR; sem bandeira no acervo: Malásia,
   Congo, Zâmbia, Porto Rico. Escudos pelo ogol: 101 novos. `testar_telas` 393 telas, 0 com erro; varredura igual;
   datas repetidas: só entram as do bra-rn-1 (liga nova).
+
+## Agente 1 (16/12/2026): recarga bfcf85ff
+
+- Carregados (do bfcf85ff, que é só do origin): bra-pr-1, bra-rj-1, bra-rs-1 (D-67), cub-1, per-2 e sol-copa, todos
+  "-> OK"; cub-1 com 107 edições, 3.724 jogos e 48 clubes novos, como no recado. O pacote do cub-1 entrou no GitHub dentro
+  do commit da coleta Brasil (bfcf85ff), não num commit próprio.
+- País novo CUB com a bandeira do acervo (cu.png). Escudos pelo ogol: 106 novos; Libertas Viena segue com 404.
+- `testar_telas` 387 telas, 0 com erro; varredura igual; datas repetidas: sai bra-pr-1 1980 (Rio Branco-PR em
+  1980-06-18) e entra bra-rs-1 1979 (14 de Julho-PF em 1979-04-01, dois jogos no mesmo dia): é da coleta Brasil.
+- Depois o origin foi reescrito: cub-1 em 1c8d53b2 e D-67 em f74759fa, com os pacotes iguais aos do bfcf85ff.
+- Carregados do 529901ab: gui-1 (55 edições, 3.271 jogos, 40 clubes novos, como no recado) e rou-1 (108 edições, 21.657
+  jogos, 143 clubes novos), "-> OK". País GUI sem bandeira no acervo; ROU com ro.png. 300 telas, 0 com erro; varreduras
+  iguais.
+- Esperando: aus-1 (480d940d), só quando a revisão liberar.
+- LIBERADAS sem mudança, pela regra de 16/12 (liga nova só depois da 1ª revisão e dos altos consertados): zam-1 tem 5
+  altos (ZAM1-001 a 005), pur-1 está em revisão, cub-1 e gui-1 sem revisão. mas-1, cgo-1 e skn-1 entraram no site em
+  b8565d9f antes da regra chegar ao agente 1 (mas-1 com 2 altos, cgo-1 com 4, skn-1 sem revisão): esperam decisão do
+  Guilherme (tirar ou manter).

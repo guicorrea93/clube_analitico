@@ -83,7 +83,7 @@ COMPETICOES = {
 BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PAR": "py", "PER": "pe", "ECU": "ec", "BOL": "bo", "VEN": "ve",
             "ENG": "gb-eng", "SCO": "gb-sct", "WAL": "gb-wls", "NIR": "gb-nir", "ESP": "es", "ITA": "it", "GER": "de", "FRA": "fr",
             "POR": "pt", "NED": "nl", "BEL": "be", "TUR": "tr", "MEX": "mx", "USA": "us", "EGY": "eg", "NZL": "nz", "JPN": "jp", "GDR": "dd", "MAR": "ma", "TAH": "pf", "CAN": "ca", "ALG": "dz", "HON": "hn", "KOR": "kr", "CRC": "cr", "TUN": "tn", "NCL": "nc", "RSA": "za", "FIJ": "fj", "GUA": "gt", "NGA": "ng", "GRE": "gr", "GHA": "gh", "PNG": "pg", "SLV": "sv", "KSA": "sa", "PAN": "pa", "CZE": "cz", "SOL": "sb", "CMR": "cm", "TCH": "cz", "NOR": "no", "TAN": "tz", "ANG": "ao", "DEN": "dk", "POL": "pl", "CYP": "cy", "SUI": "ch", "VAN": "vu", "JAM": "jm", "COD": "cd", "CUW": "cw", "SDN": "sd", "HAI": "ht", "COK": "ck", "TRI": "tt", "MLI": "ml", "IRN": "ir", "AUT": "at", "SAM": "ws", "SUR": "sr", "UAE": "ae",
-            "CRO": "hr", "CIV": "ci", "QAT": "qa", "HUN": "hu", "SWE": "se"}
+            "CRO": "hr", "CIV": "ci", "QAT": "qa", "HUN": "hu", "SWE": "se", "CUB": "cu", "ROU": "ro"}
 CONTINENTE = {"CONMEBOL": "América do Sul", "UEFA": "Europa", "CONCACAF": "América do Norte e Central", "CAF": "África",
               "AFC": "Ásia", "OFC": "Oceania"}
 GRUPO = {"liga": "Ligas", "copa": "Copas", "estadual": "Estaduais"}
