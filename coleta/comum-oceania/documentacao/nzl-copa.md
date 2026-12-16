@@ -4,12 +4,12 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 1. O que temos
 
-- **Edições:** 37, de 1923 a 1964; 0 sem jogos.
-- **Jogos:** 577 (564 com placar); **gols:** 2808; **gols com autor:** 1763 (63%); **cartões:** 0.
-- **Clubes:** 173; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
-- **Observação da competição:** Copa nacional da Nova Zelândia, desde 1923 (sem 1937, 1941-1944 e 2020). Por enquanto, de 1923 a 1964: os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos). 1952 sem campeão (taça dividida).
+- **Edições:** 70, de 1923 a 1997; 0 sem jogos.
+- **Jogos:** 4776 (4753 com placar); **gols:** 20445; **gols com autor:** 1915 (9%); **cartões:** 0.
+- **Clubes:** 474; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 69 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
+- **No banco:** sim; **último commit do pacote:** e5a7c3af.
+- **Observação da competição:** Copa nacional da Nova Zelândia, desde 1923 (sem 1937, 1941-1944 e 2020). Por enquanto, de 1923 a 1997. De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 1997, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida).
 
 ## 2. Edições, fontes e regras
 
@@ -25,7 +25,9 @@ Edições da Chatham Cup (nzl-copa), a copa nacional da Nova Zelândia, de 1923 
 - jogo desempatado nos escanteios ou no cara ou coroa: empate, com quem passou na observação; os jogos repetidos e as finais
   de ida e volta (1986-1988) são jogos separados.
 Coleta em três partes, cada uma com o seu commit: 1923-1964 (fonte principal: Wikipédia), 1965-1997 e 1998-2026 (fonte
-principal: Ultimate NZ Soccer, com data, estádio e autores da RSSSF e da Wikipédia).
+principal: Ultimate NZ Soccer, com data, estádio e autores da RSSSF e da Wikipédia). Parte 1 no GitHub em 16/12 (e5a7c3af);
+parte 2 (1965-1997) pronta em 16/12; as finais de ida e volta (1986-1988) entram como os dois jogos (o Ultimate NZ Soccer
+dá o agregado numa linha só, que sai).
 ```
 
 ## 3. Conferência
@@ -34,7 +36,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 
 - **Edições em que todas as tabelas fecham com os jogos:** 0.
 - **Edições com alguma tabela divergente** (8; motivo no relatório, na edição): 1923, 1925, 1930, 1931, 1934, 1935, 1936, 1964.
-- **Edições sem tabela para conferir** (29): 1924, 1926, 1927, 1928, 1929, 1932, 1933, 1938, 1939, 1940, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963.
+- **Edições sem tabela para conferir** (62): 1924, 1926, 1927, 1928, 1929, 1932, 1933, 1938, 1939, 1940, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -47,7 +49,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 9 | 93 | 100% | 0% | 0% | 100% | 92% | 6% | 84% | 0.0 |
 | 1940s | 6 | 74 | 97% | 0% | 0% | 95% | 66% | 4% | 41% | 0.0 |
 | 1950s | 10 | 74 | 99% | 0% | 0% | 97% | 62% | 4% | 34% | 0.0 |
-| 1960s | 5 | 142 | 98% | 0% | 0% | 75% | 23% | 4% | 56% | 0.0 |
+| 1960s | 10 | 620 | 23% | 0% | 0% | 18% | 5% | 1% | 14% | 0.0 |
+| 1970s | 10 | 1199 | 1% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
+| 1980s | 10 | 1373 | 1% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
+| 1990s | 8 | 1149 | 0% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -84,18 +89,50 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1962: 25 clubes
 - 1963: 24 clubes
 - 1964: 57 clubes
+- 1965: 102 clubes
+- 1966: 91 clubes
+- 1967: 94 clubes
+- 1968 a 1969: 88 clubes
+- 1970: 104 clubes
+- 1971: 96 clubes
+- 1972: 95 clubes
+- 1973: 102 clubes
+- 1974: 114 clubes
+- 1975: 122 clubes
+- 1976: 145 clubes
+- 1977: 142 clubes
+- 1978: 144 clubes
+- 1979: 130 clubes
+- 1980: 136 clubes
+- 1981: 123 clubes
+- 1982: 126 clubes
+- 1983: 139 clubes
+- 1984: 127 clubes
+- 1985: 141 clubes
+- 1986: 143 clubes
+- 1987: 141 clubes
+- 1988: 147 clubes
+- 1989: 153 clubes
+- 1990: 147 clubes
+- 1991: 173 clubes
+- 1992: 142 clubes
+- 1993: 153 clubes
+- 1994: 142 clubes
+- 1995: 141 clubes
+- 1996: 127 clubes
+- 1997: 135 clubes
 
 **Pontos por vitória:**
 
-- 1923 a 1964: 
+- 1923 a 1997: 
 
 **Nome oficial:**
 
-- 1923 a 1964: Chatham Cup <ano>
+- 1923 a 1997: Chatham Cup <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1923 a 1964: mata-mata
+- 1923 a 1997: mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -136,10 +173,43 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1962: 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1963: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); Fase de 32 (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1964: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1965: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1966: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1967: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1968: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1969: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1970: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); 6ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1971: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1972: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1973: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1974: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1975: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1976: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1977: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1978: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1979: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1980: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1981: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1982: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1983: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1984: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1985: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1986: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1987: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1988: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1989: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1990: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1991: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1992: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1993: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1994: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1995: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1996: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1997: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 36 edições
+- calculada: 69 edições
 
 **Observações das edições:**
 
@@ -180,20 +250,59 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1962: jogos das fases regionais incompletos (só os que a Wikipédia tem)
 - 1963: jogos das fases regionais incompletos (só os que a Wikipédia tem)
 - 1964: jogos das fases regionais incompletos (só os que a Wikipédia tem)
+- 1965: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1966: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1967: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1968: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1969: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1970: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1971: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1972: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1973: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1974: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1975: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1976: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1977: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1978: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1979: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1980: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1981: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1982: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1983: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1984: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1985: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1986: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1987: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1988: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1989: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1990: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1991: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1992: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1993: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1994: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1995: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1996: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1997: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
 **Títulos:**
 
+- Christchurch United: 6
+- Eastern Suburbs: 5
+- North Shore United: 5
+- Mount Wellington: 5
 - Waterside: 4
 - Petone: 3
 - Western AFC: 3
+- Waitakere City: 3
 - Ponsonby: 2
 - Wellington Marist: 2
-- Eastern Suburbs: 2
 - Seatoun: 2
 - Northern AFC: 2
-- North Shore United: 2
+- Miramar Rangers: 2
+- Manurewa: 2
+- Napier City Rovers: 2
 - Seacliff: 1
 - Auckland Harbour Board: 1
 - Wellington YMCA: 1
@@ -208,6 +317,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Stop Out: 1
 - Hamilton Technical Old Boys: 1
 - Mount Roskill: 1
+- Blockhouse Bay: 1
+- Western Suburbs: 1
+- Nelson United: 1
+- Dunedin City: 1
+- Gisborne City: 1
+- Waikato United: 1
+- Central United: 1
 - Sem campeão: 1952
 
 **Campeão e vice de cada edição:**
@@ -251,6 +367,39 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1962 | Hamilton Technical Old Boys | Northern AFC |
 | 1963 | North Shore United | Nomads United |
 | 1964 | Mount Roskill | Dunedin Technical |
+| 1965 | Eastern Suburbs | St Kilda |
+| 1966 | Miramar Rangers | Western AFC |
+| 1967 | North Shore United | Christchurch City AFC |
+| 1968 | Eastern Suburbs | Christchurch Technical |
+| 1969 | Eastern Suburbs | New Brighton |
+| 1970 | Blockhouse Bay | Western Suburbs |
+| 1971 | Western Suburbs | Wellington City |
+| 1972 | Christchurch United | Mount Wellington |
+| 1973 | Mount Wellington | North Shore United |
+| 1974 | Christchurch United | Wellington United |
+| 1975 | Christchurch United | Blockhouse Bay |
+| 1976 | Christchurch United | Eastern Suburbs |
+| 1977 | Nelson United | Mount Wellington |
+| 1978 | Manurewa | Nelson United |
+| 1979 | North Shore United | Mount Wellington |
+| 1980 | Mount Wellington | Dunedin City |
+| 1981 | Dunedin City | Mount Wellington |
+| 1982 | Mount Wellington | Miramar Rangers |
+| 1983 | Mount Wellington | Gisborne City |
+| 1984 | Manurewa | Gisborne City |
+| 1985 | Napier City Rovers | North Shore United |
+| 1986 | North Shore United | Mount Maunganui |
+| 1987 | Gisborne City | Christchurch United |
+| 1988 | Waikato United | Christchurch United |
+| 1989 | Christchurch United | Rotorua City |
+| 1990 | Mount Wellington | Christchurch United |
+| 1991 | Christchurch United | Wellington United |
+| 1992 | Miramar Rangers | Waikato United |
+| 1993 | Napier City Rovers | Christchurch Rangers |
+| 1994 | Waitakere City | Wellington Olympic |
+| 1995 | Waitakere City | North Shore United |
+| 1996 | Waitakere City | Mount Wellington |
+| 1997 | Central United | Napier City Rovers |
 
 **Rebaixados marcados na classificação:** 0 em 0 edições (só onde a tabela publicada marca a queda).
 
@@ -262,7 +411,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 34)
 
 - **wikipedia:1925:491:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
 - **wikipedia:1925:571:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
@@ -272,6 +421,32 @@ Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no rel
 - **wikipedia:1949:148:** ({'grupo': 'Wellington', 'nota': 'jogo repetido (de novo 1-1)'}, 'a RSSSF dá dois empates em 1-1 entre Petone e Waterside na eliminatória de Wellington e o Petone passando nos escanteios (1-0) no segundo; a Wikipédia só tem um dos jogos')
 - **wikipedia:1952:75:** ({'fase': 'Quartas de final', 'grupo': ''}, 'a página põe todos os jogos em "Results", sem a fase; o Mangakino (Bay of Plenty) contra o North Shore (Auckland) uma semana antes da final da ilha Norte é o jogo entre as zonas (quartas de final); a página dá o Mangakino como representante da federação da Bay of Plenty')
 - **wikipedia:1963:384:** ({'gm': 3, 'nota': ''}, 'a Wikipédia dá 4-1, mas lista só 3 autores do North Shore; o Ultimate NZ Soccer e a RSSSF dão 3-1')
+- **unzs:1986:78:1:** None
+- **unzs:1987:79:1:** None
+- **unzs:1988:80:1:** None
+- **wikipedia:1965:407:** ({'especial': 'anulado', 'nota': ''}, 'o primeiro jogo (3-2 para o Nelson Suburbs) foi anulado e jogado de novo (4-2), como diz o Ultimate NZ Soccer ("replayed after Nelson won first game 3-2")')
+- **rsssf:nz66:554:** ({'mandante': 'Dunedin Technical', 'visitante': 'Otago University'}, '"Technical OB 2-0 University" na eliminatória de Otago é o King Edward Tech. OB (Dunedin Technical) contra o Otago University, como no Ultimate NZ Soccer')
+- **rsssf:nz77:90:** ({'mandante': 'Tauranga City'}, 'a RSSSF dá "Takapuna"; o Ultimate NZ Soccer dá Tauranga City 1-5 Rotorua City, na eliminatória do Norte')
+- **rsssf:nz79:121:** ({'especial': 'wo_m', 'fase_certa': '2ª fase', 'nota': 'placar em campo 1-3; o Ellerslie foi desclassificado'}, '"Ellerslie disqualified": passou o Cornwall (que joga a 3ª fase no Ultimate NZ Soccer, que não tem este jogo)')
+- **rsssf:nz79:136:** ({'especial': 'wo_v', 'fase_certa': '2ª fase', 'nota': 'placar em campo 2-0; o Petone foi desclassificado'}, '"Petone disqualified": passou o Seatoun (3ª fase no Ultimate NZ Soccer, que não tem este jogo)')
+- **rsssf:nz79:176:** ({'especial': 'wo_m', 'fase_certa': '3ª fase', 'nota': 'placar em campo 2-3; o Wellington City foi desclassificado'}, '"City disqualified": passou o Porirua United (4ª fase no Ultimate NZ Soccer, que não tem este jogo)')
+- **rsssf:nz79:181:** ({'especial': 'wo_v', 'fase_certa': '3ª fase', 'nota': 'placar em campo 4-2 depois da prorrogação; o Halswell United foi desclassificado'}, '"Halswell disqualified": passou o Christchurch Technical (4ª fase no Ultimate NZ Soccer, que não tem este jogo)')
+- **wikipedia:1979:63:** None
+- **wikipedia:1979:183:** None
+- **rsssf:nz79:216:** ({'visitante': 'Manawatu United'}, 'a RSSSF dá "Manurewa"; o Ultimate NZ Soccer dá Wellington Diamond United 4-3 Manawatu United (o Manurewa joga outro jogo na mesma fase)')
+- **rsssf:nz82:163:** ({'mandante': 'North Wellington'}, 'o "Northern" da eliminatória Central é o North Wellington do Ultimate NZ Soccer (North Wellington 1-0 Island Bay United)')
+- **rsssf:nz82:191:** ({'especial': 'wo_m', 'fase_certa': '4ª fase', 'nota': 'placar em campo 1-1 depois da prorrogação, 7-8 nos pênaltis; resultado invertido pela federação (o Gisborne City usou jogador irregular)'}, '"Result reversed after NZFA upheld Stop Out protests": passou o Stop Out (5ª fase no Ultimate NZ Soccer, que não tem este jogo)')
+- **wikipedia:1982:400:** None
+- **rsssf:nz83:152:** ({'visitante': 'Woolston'}, 'o "Wellington WMC" da eliminatória do Sul é o Woolston WMC (Ultimate NZ Soccer: New Brighton 2-3 Woolston WMC)')
+- **rsssf:nz84:135:** ({'especial': 'wo_m', 'fase_certa': '2ª fase', 'nota': 'placar em campo 1-4; o Dunedin Technical foi desclassificado (jogador irregular)'}, '"Technical disqualified for playing an ineligible player": passou o Green Island (3ª fase no Ultimate NZ Soccer, que não tem este jogo)')
+- **rsssf:nz85:142:** ({'especial': 'wo_v', 'fase_certa': '2ª fase', 'nota': 'placar em campo 2-1; o Island Bay United foi desclassificado (jogador irregular)'}, '"Island Bay disqualified for playing an ineligible player": passou o Tawa (3ª fase no Ultimate NZ Soccer, que não tem este jogo)')
+- **wikipedia:1991:99:** ({'mandante': 'Roslyn-Wakari'}, 'a Wikipédia dá "Dunedin City"; o Ultimate NZ Soccer dá Roslyn-Wakari 1-0 Halswell United')
+- **wikipedia:1991:439:** ({'mandante': 'Roslyn-Wakari'}, 'a Wikipédia dá "Dunedin City"; o Ultimate NZ Soccer dá Roslyn-Wakari 0-2 Green Island')
+- **wikipedia:1991:291:** ({'visitante': "St Patrick's Athletic"}, "a Wikipédia dá o St Patrick's College; o Ultimate NZ Soccer, que tem os dois clubes em 1991, dá o St Patrick's Athletic")
+- **wikipedia:1995:280:** ({'especial': 'wo_m'}, 'W.O. sem o vencedor na página: o Otahuhu United jogou a 4ª fase')
+- **rsssf:nz77:66:** None
+- **rsssf:nz80:125:** ({'gm': 2, 'gv': 2, 'prorrogacao': True}, 'a RSSSF dá 7-6, a soma do 2-2 com os pênaltis (5-4, como no Ultimate NZ Soccer)')
+- **wikipedia:1988:336:** None
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 5)
 
@@ -313,7 +488,8 @@ Decisões (1923-1964):
   Settlers = Wanganui Settlers; Wanganui Athletic = Whanganui Athletic; Brigadiers = Invercargill Boys Brigade Old Boys
   = Invercargill Brigadiers; Navy = Royal Navy (Auckland); Pukemiro Junction Athletic = Pukemiro Junction;
 - separados: Tramways, Manurewa e Tramurewa (a fusão dos dois, 1931-1932); Ponsonby e Mt Albert-Ponsonby (fusão de
-  1970); Hospital e Western Suburbs; Swifts e Waterside Karori; Diamond e Wellington United; Brooklyn e Institute Old Boys;
+  1970); Hospital e Western Suburbs; Swifts (= Karori Swifts) e
+  Waterside Karori (a fusão de 1988); Diamond e Wellington United; Brooklyn e Institute Old Boys;
   Pukemiro e Pukemiro Junction; Millerton All Blacks e Millerton Thistle; Oamaru e Oamaru Rangers; Cobden e
   Cobden-Greymouth; Belmont e North Shore United; Waterside (Wellington) e Waterside Canterbury; Huntly e Huntly Thistle
   (jogam um contra o outro em 1928; o finalista da ilha Norte de 1923 é o Huntly pela Wikipédia, que cita os jornais, e
@@ -324,6 +500,12 @@ Decisões (1923-1964):
   Wanganui; "Rovers" (1961) é o de Invercargill; "Rangers (Auckland)", "Celtic (Auckland)", "Corinthians (Auckland)";
 - homônimos de clubes de outros países ganham a cidade: "Scottish Wanderers (Wellington)" e "Tramways (Auckland)"
   (há os do Brasil), "Shamrock (Christchurch)" (há o de Trinidad e Tobago);
+- partes 2 e 3 (1965 em diante): a base é o Ultimate NZ Soccer; o nome que nenhuma regra resolve vira um clube automático
+  (limpo: sem a nota grudada, sem o erro de digitação, abreviações por extenso, "Mt." -> "Mount"; clubes_copa.AUTO), sem
+  cidade nem região; os da nzl-1 com o nome de lá (_nzl.clube); o link da Wikipédia só junta o nome curto com o artigo
+  ("[[Central United|Central]]"); "Johnsonville" da RSSSF = North Wellington; "Old Boys" = Invercargill Old Boys;
+  "Celtic" dos anos 1960 = Celtic (Christchurch); homônimos de outros países com a região ("Malvern (Canterbury)",
+  "Northern United (Northland)", "Western United (Auckland)");
 - times B e reservas são clubes separados (Wellington YMCA B, Nomads B, Hamilton AFC B, Christchurch Technical B).
 
 Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo do link da Wikipédia (desfaz "Northern").
@@ -332,13 +514,14 @@ Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo 
 ## 8. O que não deu para coletar
 
 - **Edições sem jogos** (0): nenhuma.
-- **Décadas com menos da metade dos gols com autor:** 1940s, 1950s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1920s, 1930s, 1940s, 1950s, 1960s.
+- **Décadas com menos da metade dos gols com autor:** 1940s, 1950s, 1960s, 1970s, 1980s, 1990s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1920s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
 
-- Por enquanto só a parte 1 (1923-1964); 1965-1997 e 1998-2026 entram nas partes 2 e 3 (o Ultimate NZ Soccer tem todas as fases dessas edições).
+- Por enquanto as partes 1 (1923-1964) e 2 (1965-1997); 1998-2026 entra na parte 3.
+- 1965-1997: data, estádio e autores só nos jogos que a Wikipédia tem; 13 placares divergentes entre as fontes (regra: duas fontes; sem isso a RSSSF; sem ela a Wikipédia; e o vencedor que joga a fase seguinte); 254 clubes sem cidade nem região (os automáticos, que não estão na nzl-1 nem na parte 1).
 - 1923-1964: as eliminatórias regionais quase todas faltam (só as que a Wikipédia traz; em vários anos só o caminho de um finalista); jogos sem placar na Wikipédia ficam de fora.
 - Finais das ilhas (semifinais) com placar diferente entre a Wikipédia e o Ultimate NZ Soccer em 1923, 1925, 1930, 1931, 1934, 1935, 1936 e 1964: vale a Wikipédia (cita os jornais da época); a RSSSF não tem esses jogos.
 - 1952 sem campeão (taça dividida, D-31). Clubes que a Wikipédia liga a um clube atual (fusão ou troca de nome) ficaram separados quando não há prova de que é o mesmo clube.
@@ -358,6 +541,7 @@ Código em `coleta/nzl-copa/`:
 | `explicacoes.py` | Correções e decisões da coleta da Chatham Cup (nzl-copa), sempre com o motivo. |
 | `importar.py` | Junta as fontes da Chatham Cup e grava o pacote em data/coleta/nzl-copa/pacote/ e o relatório em docs/coleta/nzl-copa.md. |
 | `ler.py` | Jogos de cada edição da Chatham Cup, das fontes juntas. |
+| `ler_moderno.py` | Jogos da Chatham Cup de 1965 em diante (partes 2 e 3): as três fontes juntas. |
 | `unzs.py` | Leitor das páginas do Ultimate New Zealand Soccer (data/coleta/nzl-copa/unzs/, baixadas por baixar_unzs.py). |
 | `wikipedia_cc.py` | Jogos das páginas da Wikipédia em inglês da Chatham Cup (data/coleta/nzl-copa/wikipedia/<ano>.wiki), um por |
 

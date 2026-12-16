@@ -570,3 +570,35 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
    - Huntly x Huntly Thistle em 1923 (a Wikipédia dá o Huntly como finalista da ilha Norte; o Ultimate NZ Soccer, o
      Huntly Thistle).
 8. **Próxima competição:** a parte 2 da Chatham Cup (1965-1997), com o Ultimate NZ Soccer como fonte principal.
+
+## Recado de fim de coleta — nzl-copa, parte 2 (1965-1997) — 16/12/2026
+
+1. **O que foi feito:** Chatham Cup (`nzl-copa`), parte 2: 33 edições (1965 a 1997), todas as fases; 4199 jogos, 17636
+   gols, 152 com autor. O pacote agora tem 70 edições (1923-1997), 4776 jogos e 474 clubes. Fontes: Ultimate NZ Soccer (a
+   base: todas as fases, times e placar), RSSSF (o mesmo jogo em 2649 deles, com a região da eliminatória, a prorrogação e
+   os pênaltis) e Wikipédia (1849 jogos, com estádio e autores; data só em 37). 27 jogos só na RSSSF ou na Wikipédia:
+   empates antes do jogo repetido, as finais de ida e volta (1986-1988), desclassificações e um W.O. Conferência: a final
+   bate nas três fontes em todos os anos; 13 placares divergem entre as fontes (lista e regra no relatório).
+2. **Commit:** o deste recado ("Coleta Oceania: Chatham Cup, parte 2 (nzl-copa)").
+3. **Teste de carga:** `nzl-copa: 70 edições, 4776 jogos, 261 clubes novos -> OK` (e "1 clube sem jogo apagado": o
+   "Swifts (Wellington)" da parte 1, que agora se chama "Karori Swifts").
+4. **Pedidos ao banco e ao painel:**
+   - **recarregar `nzl-copa`** (a parte 1 já estava no banco): entram 1965-1997;
+   - o "Swifts (Wellington)" vira "Karori Swifts" (o mesmo clube);
+   - 254 clubes sem cidade nem região (os que só jogam a copa e que nenhuma fonte localiza); homônimos com a região:
+     "Malvern (Canterbury)", "Northern United (Northland)", "Western United (Auckland)";
+   - finais de ida e volta em 1986, 1987 e 1988 (dois jogos na fase Final; o campeão pelo agregado, e em 1988 pelos gols
+     fora); 8 W.O. (desclassificações e resultado invertido, com o placar de campo na observação), 1 jogo anulado.
+5. **Decisões:** as do escopo de 16/12 (todas as fases; jogos repetidos separados; clubes pelo critério da nzl-1). Novas, do
+   agente, no código e no relatório: o clube que nenhuma regra resolve vira um nome automático (limpo: sem a nota grudada,
+   com as abreviações por extenso); placar que troca o vencedor do Ultimate NZ Soccer fica o dele quando só o vencedor
+   dele joga a fase seguinte (1968, 1986). Nada esperando o Guilherme.
+6. **O que não deu para coletar:** a data de quase todos os jogos (37 de 4199); autores fora das finais e de alguns jogos
+   da Wikipédia; cidade e região de 254 clubes; minuto dos gols e cartões.
+7. **Onde a revisão deve olhar primeiro:**
+   - os 13 placares divergentes (relatório, "Parte 2"), sobretudo os em que só duas fontes têm o jogo e cada uma dá um;
+   - a identidade de clubes automáticos parecidos (Massey, Massey Rovers, Massey University; Central City e Central
+     United; Brooklyn Northern United, Northern (Wellington) e North Wellington);
+   - os 54 nomes da RSSSF e da Wikipédia que não casaram (o relatório só conta): pode haver jogo que ficou sem a segunda
+     fonte por grafia.
+8. **Próxima competição:** a parte 3 da Chatham Cup (1998-2026).

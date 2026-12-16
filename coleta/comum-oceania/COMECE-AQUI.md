@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Chatham Cup, `nzl-copa`, parte 1: 1923-1964).
+Última atualização: 16/12/2026 (Chatham Cup, `nzl-copa`, parte 2: 1965-1997).
 
 ## 1. Escopo e regras
 
@@ -42,7 +42,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `sam-1` Samoano | 36 (1979–2026, sem 1986-96; 23 com jogos) | 1451 | 41 | "Campeonato Samoano (sam-1)" | não |
 | `asa-1` Samoano-Americano | 30 (1976–2025, só anos com campeão conhecido; 20 com jogos) | 958 | 39 | "Campeonato Samoano-Americano (asa-1)", no GitHub (5bcde1eb) | não |
 | `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
-| `nzl-copa` Chatham Cup (copa) | 37 (parte 1: 1923–1964; partes 2 e 3, 1965–2026, por fazer) | 577 | 173 | "Chatham Cup, parte 1 (nzl-copa)" | não |
+| `nzl-copa` Chatham Cup (copa) | 70 (partes 1 e 2: 1923–1997; parte 3, 1998–2026, por fazer) | 4.776 | 474 | parte 1 e5a7c3af; parte 2 "Chatham Cup, parte 2 (nzl-copa)" | parte 1 |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -76,7 +76,7 @@ Kiribati para o fim e passar às copas):
 
 | OFC | Seleção | Copa | Slug | Estado |
 |---|---|---|---|---|
-| 1 | Nova Zelândia | Chatham Cup | `nzl-copa` | **em andamento:** parte 1 (1923-1964) pronta em 16/12; partes 2 (1965-1997) e 3 (1998-2026) por fazer |
+| 1 | Nova Zelândia | Chatham Cup | `nzl-copa` | **em andamento:** parte 1 (1923-1964) no GitHub (e5a7c3af); parte 2 (1965-1997) pronta em 16/12; parte 3 (1998-2026) por fazer |
 | 2-11 | Ilhas Salomão ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
 
 ### Estado de cada competição
@@ -144,9 +144,13 @@ Kiribati para o fim e passar às copas):
 17. **Chatham Cup (`nzl-copa`), fase 2: parte 1 (1923-1964) pronta em 16/12** (escopo aprovado; decisões abaixo, em
    "Chatham Cup: escopo"); 37 edições, 577 jogos; teste de carga OK; final e semifinais (finais das ilhas) conferidas
    com o Ultimate NZ Soccer e a RSSSF (`coleta/nzl-copa/conferir.py`); as divergências que ficam estão em
-   `explicacoes.EXPLICACOES`; recado no fim de `docs/coleta/pedidos-oceania.md`. **Próximo: parte 2 (1965-1997)**, com o
-   Ultimate NZ Soccer como fonte principal (todas as fases; `unzs.ano(a)` ainda por escrever) e a data, o estádio e os
-   autores da Wikipédia e da RSSSF.
+   `explicacoes.EXPLICACOES`; recado no fim de `docs/coleta/pedidos-oceania.md`. No GitHub (e5a7c3af), e o agente 1 já
+   carregou. **Parte 2 (1965-1997) pronta em 16/12:** 33 edições, 4199 jogos, todas as fases (`unzs.ano` + `ler_moderno.py`:
+   cada jogo do Ultimate NZ Soccer casado com o da RSSSF e o da Wikipédia); 13 placares divergentes, decididos pela regra
+   (em `docs/coleta/nzl-copa.md`); finais das três fontes iguais; teste de carga OK; recado no fim de
+   `docs/coleta/pedidos-oceania.md`. **Próximo: parte 3 (1998-2026)**, com o mesmo `ler_moderno` (a RSSSF tem todas as
+   fases de 1998 a 2023; a Wikipédia, de 2009 em diante; 2021 com a final em 2022; a final de 2026 do Ultimate NZ Soccer
+   está errada na página do ano: vale a de `finais.htm`).
 
 ### Decisões do Guilherme (23/11)
 
@@ -312,6 +316,9 @@ Kiribati para o fim e passar às copas):
 - Clubes: o critério da nzl-1; os que estão na nzl-1 com o nome de lá; o link da Wikipédia não decide (muitas vezes aponta
   para o clube que nasceu de uma fusão anos depois). Homônimos com a cidade ("Tramways (Auckland)").
 - Três partes, cada uma com o seu commit: 1923-1964, 1965-1997, 1998-2026.
+- De 1965 em diante, o nome que nenhuma regra resolve vira um clube automático (limpo, sem cidade nem região;
+  `clubes_copa.AUTO`); "Swifts (Wellington)" da parte 1 virou "Karori Swifts" (o mesmo clube, com o nome do Ultimate NZ
+  Soccer).
 
 ### Como a NZ foi feita (modelo para as próximas)
 
@@ -402,6 +409,18 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
   - no Ultimate NZ Soccer, o nome do finalista é genérico ("Thistle", "Technical"): use a província da coluna ao lado;
   - `clubes_nzl` (nzl-1) carregado pelo caminho do arquivo (`importlib`): pôr `coleta/nzl-1` no `sys.path` faz o
     `import edicoes` pegar o da liga.
+- **Chatham Cup, parte 2 (16/12):**
+  - Ultimate NZ Soccer: dois jogos por linha da tabela; a nota vem grudada no nome ("won 2-1 on corners", "3-1 on pens",
+    "replay following 3-3 draw": o empate não tem linha própria e entra como jogo a mais); as finais de 1986-1988 vêm com o
+    agregado ("4-2@"): a linha sai (`CORRIGE` None) e entram os dois jogos da RSSSF e da Wikipédia;
+  - RSSSF: a seção da copa acaba no título da próxima competição ("Air New Zealand Tournament", "Challenge Trophy 1987",
+    "1991 Winfield Provincial Championship"); a RSSSF soma os pênaltis ao placar às vezes ("7-6" = 2-2 e 5-4) e erra nomes
+    ("Takapuna" por Tauranga City, "Manurewa" por Manawatu United): correções em `CORRIGE`, antes de casar;
+  - o mesmo nome é clube diferente conforme a região ("Central" da RSSSF na região Central é o Central City; "Technical OB"
+    em Otago é o Dunedin Technical): por isso o casamento é pelo jogo (`ler_moderno._compat`), não pelo nome sozinho;
+  - desclassificações (1979, 1984, 1985) e resultado invertido (1982): só a RSSSF tem o jogo; entram como W.O. com o
+    placar de campo na observação e a fase pelo Ultimate NZ Soccer (`fase_certa`);
+  - placar que troca o vencedor do Ultimate NZ Soccer: se só o vencedor dele joga a fase seguinte, fica o dele.
 - **Revisão de 03/12 (09/12), vale para todas as ligas:**
   - data com "?" ("[May 18?]") era descartada e o jogo de baixo herdava a data do anterior (o "?" ia até para os autores):
     o leitor comum aceita e põe "data aproximada (RSSSF)" na observação; o ano da data não passa de `ano_fim`;

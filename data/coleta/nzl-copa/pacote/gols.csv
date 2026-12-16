@@ -102,8 +102,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1924-0011,Institute Old Boys,Reid,,,normal,Wikipédia
 1924-0011,Institute Old Boys,Barnes,,,normal,Wikipédia
 1924-0011,Institute Old Boys,N. Smith,,,normal,Wikipédia
-1924-0011,Swifts (Wellington),Elliott,,,normal,Wikipédia
-1924-0011,Swifts (Wellington),Thomas,,,normal,Wikipédia
+1924-0011,Karori Swifts,Elliott,,,normal,Wikipédia
+1924-0011,Karori Swifts,Thomas,,,normal,Wikipédia
 1924-0012,Wellington YMCA,Barity,,,normal,Wikipédia
 1924-0012,Wellington YMCA,Hindmarsh,,,normal,Wikipédia
 1924-0012,Wellington Marist,Barton,,,normal,Wikipédia
@@ -785,10 +785,10 @@ Stretton",,,penalti,Wikipédia
 1932-0012,Wellington Marist,E. Barton,,,normal,Wikipédia
 1932-0012,Wellington Marist,S. Marshment,,,normal,Wikipédia
 1932-0012,Wellington Marist,J. Kershaw,,,normal,Wikipédia
-1933-0001,Swifts (Wellington),Shankie,,,normal,Wikipédia
-1933-0001,Swifts (Wellington),Shankie,,,normal,Wikipédia
-1933-0001,Swifts (Wellington),Shankie,,,normal,Wikipédia
-1933-0001,Swifts (Wellington),Hawken,,,normal,Wikipédia
+1933-0001,Karori Swifts,Shankie,,,normal,Wikipédia
+1933-0001,Karori Swifts,Shankie,,,normal,Wikipédia
+1933-0001,Karori Swifts,Shankie,,,normal,Wikipédia
+1933-0001,Karori Swifts,Hawken,,,normal,Wikipédia
 1933-0001,N.A.D.A.,J. Cullen,,,normal,Wikipédia
 1933-0001,N.A.D.A.,R. Cullen,,,penalti,Wikipédia
 1933-0002,Waterside,McLeod,,,normal,Wikipédia
@@ -1772,3 +1772,155 @@ Stretton",,,penalti,Wikipédia
 1964-0053,Mount Roskill,Darby,,,normal,Wikipédia
 1964-0053,Mount Roskill,Darby,,,normal,Wikipédia
 1964-0053,Dunedin Technical,Porteous,,,normal,Wikipédia
+1965-0110,Eastern Suburbs,T. Pugh,,,normal,Wikipédia
+1965-0110,Eastern Suburbs,T. Pugh,,,normal,Wikipédia
+1965-0110,Eastern Suburbs,Legg,,,normal,Wikipédia
+1965-0110,Eastern Suburbs,Legg,,,normal,Wikipédia
+1965-0110,St Kilda,Slinn,,,normal,Wikipédia
+1966-0093,Miramar Rangers,L. Taylor,,,normal,Wikipédia
+1967-0095,Christchurch City AFC,Haydon,,,normal,Wikipédia
+1967-0095,North Shore United,Rimmer,,,normal,Wikipédia
+1967-0095,North Shore United,Campbell,,,normal,Wikipédia
+1968-0091,Eastern Suburbs,Wrathall,,,normal,Wikipédia
+1968-0091,Eastern Suburbs,Wrathall,,,normal,Wikipédia
+1969-0088,Eastern Suburbs,Wrathall,,,normal,Wikipédia
+1969-0088,Eastern Suburbs,de Graaf,,,normal,Wikipédia
+1970-0104,Blockhouse Bay,Shaw,,,penalti,Wikipédia
+1970-0104,Blockhouse Bay,Shaw,,,penalti,Wikipédia
+1970-0104,Western Suburbs,Huntley,,,normal,Wikipédia
+1970-0104,Western Suburbs,Huntley,,,normal,Wikipédia
+1970-0105,Blockhouse Bay,Campbell,,,normal,Wikipédia
+1970-0105,Blockhouse Bay,Ormond,,,normal,Wikipédia
+1970-0105,Blockhouse Bay,Shaw,,,normal,Wikipédia
+1970-0105,Western Suburbs,Baker,,,normal,Wikipédia
+1970-0105,Western Suburbs,Humphreys,,,normal,Wikipédia
+1971-0096,Wellington City,Cameron,,,normal,Wikipédia
+1971-0096,Wellington City,Beck,,,normal,Wikipédia
+1971-0096,Western Suburbs,Wallace,,,normal,Wikipédia
+1971-0096,Western Suburbs,Jeffery,,,normal,Wikipédia
+1971-0096,Western Suburbs,Humphreys,,,normal,Wikipédia
+1972-0096,Christchurch United,Dacombe,,,normal,Wikipédia
+1972-0096,Christchurch United,Dacombe,,,normal,Wikipédia
+1972-0096,Christchurch United,Dacombe,,,normal,Wikipédia
+1972-0096,Christchurch United,Dacombe,,,normal,Wikipédia
+1972-0096,Mount Wellington,R. Armstrong,,,normal,Wikipédia
+1972-0096,Mount Wellington,R. Armstrong,,,normal,Wikipédia
+1972-0096,Mount Wellington,Turner,,,normal,Wikipédia
+1972-0096,Mount Wellington,Thomas,,,normal,Wikipédia
+1972-0097,Christchurch United,I. Park,,,normal,Wikipédia
+1972-0097,Mount Wellington,Tindall,,,normal,Wikipédia
+1972-0098,Christchurch United,A. Park,,,normal,Wikipédia
+1972-0098,Christchurch United,Marley,,,normal,Wikipédia
+1972-0098,Mount Wellington,Armstrong,,,penalti,Wikipédia
+1973-0102,Mount Wellington,Taylor,,,normal,Wikipédia
+1973-0102,Mount Wellington,Taylor,,,normal,Wikipédia
+1973-0102,Mount Wellington,Houghton,,,normal,Wikipédia
+1974-0115,Christchurch United,Park,,,normal,Wikipédia
+1974-0115,Christchurch United,Hardman,,,normal,Wikipédia
+1975-0122,Blockhouse Bay,Farac,,,normal,Wikipédia
+1975-0122,Blockhouse Bay,Shaw,,,normal,Wikipédia
+1975-0122,Christchurch United,Moran,,,normal,Wikipédia
+1975-0122,Christchurch United,Lake,,,contra,Wikipédia
+1975-0122,Christchurch United,Mulgrew,,,normal,Wikipédia
+1975-0122,Christchurch United,McNaughton,,,normal,Wikipédia
+1976-0146,Christchurch United,Moran,,,normal,Wikipédia
+1976-0146,Christchurch United,Moran,,,normal,Wikipédia
+1976-0146,Christchurch United,Bell,,,contra,Wikipédia
+1976-0146,Christchurch United,McNaughton,,,normal,Wikipédia
+1977-0141,Nelson United,Enoka,,,penalti,Wikipédia
+1978-0144,Manurewa,Foster,,,normal,Wikipédia
+1979-0130,Mount Wellington,Leijh,,,normal,Wikipédia
+1979-0130,North Shore United,Hobbs,,,normal,Wikipédia
+1979-0130,North Shore United,I. Ormond,,,normal,Wikipédia
+1980-0136,Mount Wellington,Carruthers,,,normal,Wikipédia
+1980-0136,Mount Wellington,McClure,,,normal,Wikipédia
+1981-0123,Dunedin City,Glubb,,,normal,Wikipédia
+1981-0123,Dunedin City,Glubb,,,normal,Wikipédia
+1981-0123,Dunedin City,Wilson,,,normal,Wikipédia
+1981-0123,Mount Wellington,McClure,,,penalti,Wikipédia
+1982-0125,Mount Wellington,Nelson,,,normal,Wikipédia
+1983-0138,Gisborne City,Walker,,,normal,Wikipédia
+1983-0138,Gisborne City,Walker,,,normal,Wikipédia
+1983-0138,Mount Wellington,de Jong,,,normal,Wikipédia
+1983-0138,Mount Wellington,Nelson,,,normal,Wikipédia
+1983-0139,Mount Wellington,Price,,,normal,Wikipédia
+1983-0139,Mount Wellington,Nelson,,,normal,Wikipédia
+1984-0127,Gisborne City,Cresswell,,,normal,Wikipédia
+1984-0127,Manurewa,Sumner,,,normal,Wikipédia
+1984-0127,Manurewa,Sumner,,,normal,Wikipédia
+1985-0140,Napier City Rovers,Clarke,,,normal,Wikipédia
+1985-0140,Napier City Rovers,Halford,,,normal,Wikipédia
+1985-0140,Napier City Rovers,Brown,,,normal,Wikipédia
+1985-0140,North Shore United,Weymouth,,,normal,Wikipédia
+1986-0143,Mount Maunganui,Proudman,,,normal,Wikipédia
+1986-0143,North Shore United,Hagan,,,normal,Wikipédia
+1986-0143,North Shore United,McClennan,,,normal,Wikipédia
+1986-0143,North Shore United,Wright,,,normal,Wikipédia
+1986-0143,North Shore United,McKeown,,,normal,Wikipédia
+1987-0140,Gisborne City,Morell,,,normal,Wikipédia
+1987-0140,Gisborne City,Morell,,,normal,Wikipédia
+1987-0140,Gisborne City,Nixon,,,normal,Wikipédia
+1987-0140,Gisborne City,Birch,,,normal,Wikipédia
+1987-0140,Gisborne City,Sumner,,,normal,Wikipédia
+1987-0140,Christchurch United,Verweij,,,normal,Wikipédia
+1987-0141,Christchurch United,Nicholls,,,normal,Wikipédia
+1987-0141,Christchurch United,Carville,,,normal,Wikipédia
+1987-0141,Gisborne City,Byrne,,,normal,Wikipédia
+1987-0141,Gisborne City,Strutt,,,penalti,Wikipédia
+1988-0146,Christchurch United,Hanson,,,normal,Wikipédia
+1988-0146,Christchurch United,Verweij,,,normal,Wikipédia
+1988-0146,Waikato United,Tate,,,normal,Wikipédia
+1988-0146,Waikato United,Bauerfeind,,,normal,Wikipédia
+1988-0147,Waikato United,Tate,,,normal,Wikipédia
+1988-0147,Christchurch United,Braithwaite,,,penalti,Wikipédia
+1989-0152,Christchurch United,McGarry,,,normal,Wikipédia
+1989-0152,Christchurch United,McGarry,,,normal,Wikipédia
+1989-0152,Christchurch United,McGarry,,,normal,Wikipédia
+1989-0152,Christchurch United,Braithwaite,,,normal,Wikipédia
+1989-0152,Christchurch United,Verweij,,,normal,Wikipédia
+1989-0152,Christchurch United,Fitzpatrick,,,normal,Wikipédia
+1989-0152,Christchurch United,Sumner,,,normal,Wikipédia
+1989-0152,Rotorua City,Zohs,,,penalti,Wikipédia
+1990-0146,Christchurch United,Carville,,,normal,Wikipédia
+1990-0146,Christchurch United,Carville,,,normal,Wikipédia
+1990-0146,Christchurch United,McGarry,,,normal,Wikipédia
+1990-0146,Mount Wellington,Verweij,,,contra,Wikipédia
+1990-0146,Mount Wellington,Barkley,,,normal,Wikipédia
+1990-0146,Mount Wellington,Armstrong,,,normal,Wikipédia
+1991-0170,Christchurch United,Evans,,,normal,Wikipédia
+1991-0170,Christchurch United,Evans,,,normal,Wikipédia
+1991-0170,Wellington United,Fullen,,,contra,Wikipédia
+1992-0127,North Shore United,Stevens,,,normal,Wikipédia
+1992-0127,North Shore United,Lawler,,,penalti,Wikipédia
+1992-0127,North Shore United,Lawler,,,penalti,Wikipédia
+1992-0127,Mount Wellington,Worsley,,,normal,Wikipédia
+1992-0127,Mount Wellington,Elrick,,,normal,Wikipédia
+1992-0127,Mount Wellington,Witteveen,,,penalti,Wikipédia
+1992-0141,Miramar Rangers,Wright,,,penalti,Wikipédia
+1992-0141,Miramar Rangers,Wright,,,penalti,Wikipédia
+1992-0141,Miramar Rangers,Coveny,,,normal,Wikipédia
+1992-0141,Waikato United,Fellows,,,normal,Wikipédia
+1994-0141,Waitakere City,Barkley,,,normal,Wikipédia
+1996-0126,Mount Wellington,Hyde,,,normal,Wikipédia
+1996-0126,Waitakere City,McClennan,,,normal,Wikipédia
+1996-0126,Waitakere City,Woodhams,,,normal,Wikipédia
+1996-0126,Waitakere City,Mulrooney,,,normal,Wikipédia
+1997-0119,Blockhouse Bay,Carmody,,,normal,Wikipédia
+1997-0119,Blockhouse Bay,Carmody,,,normal,Wikipédia
+1997-0119,Blockhouse Bay,Dixon,,,normal,Wikipédia
+1997-0119,Blockhouse Bay,Lynch,,,normal,Wikipédia
+1997-0119,Central United,M. Urlovic,,,penalti,Wikipédia
+1997-0119,Central United,M. Urlovic,,,penalti,Wikipédia
+1997-0119,Central United,M. Urlovic,,,penalti,Wikipédia
+1997-0119,Central United,Harris,,,normal,Wikipédia
+1997-0119,Central United,Harris,,,normal,Wikipédia
+1997-0131,Mount Wellington,Armstrong,,,normal,Wikipédia
+1997-0131,Central United,Loftus,,,normal,Wikipédia
+1997-0131,Central United,Loftus,,,normal,Wikipédia
+1997-0131,Central United,Torrens,,,normal,Wikipédia
+1997-0131,Central United,Fowler,,,penalti,Wikipédia
+1997-0133,Central United,P. Urlovic,,,normal,Wikipédia
+1997-0133,Central United,P. Urlovic,,,normal,Wikipédia
+1997-0133,Central United,Rufer,,,normal,Wikipédia
+1997-0133,Napier City Rovers,Akers,,,normal,Wikipédia
+1997-0133,Napier City Rovers,Oliver,,,normal,Wikipédia

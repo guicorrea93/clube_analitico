@@ -26,8 +26,8 @@ import wikipedia_cc  # noqa: E402
 from clubes_copa import clube  # noqa: E402
 
 REGIONAL = "Fase regional"
-FASES = [REGIONAL, "1ª fase", "2ª fase", "3ª fase", "4ª fase", "5ª fase", "Fase de 32", "Oitavas de final", "Quartas de final",
-         "Semifinal", "Final"]
+FASES = [REGIONAL, "Fase preliminar", "1ª fase", "2ª fase", "3ª fase", "4ª fase", "5ª fase", "6ª fase", "Fase de 32",
+         "Oitavas de final", "Quartas de final", "Semifinal", "Final"]
 ORDINAIS = {"first": "1ª fase", "second": "2ª fase", "third": "3ª fase", "fourth": "4ª fase", "fifth": "5ª fase"}
 
 
@@ -153,8 +153,12 @@ def nomes(js: list[J], ano: int) -> set[str]:
 
 def ler(ano: int) -> tuple[list[J], set[str]]:
     from explicacoes import CORRIGE, EXTRAS
-    js = ler_wikipedia(ano)
-    falta = nomes(js, ano)
+    if ano >= 1965:   # partes 2 e 3: as três fontes juntas (ler_moderno.py)
+        import ler_moderno
+        js, falta = ler_moderno.juntar(ano)
+    else:
+        js = ler_wikipedia(ano)
+        falta = nomes(js, ano)
     out = []
     for j in js:
         c = CORRIGE.get(j.ref, ...)

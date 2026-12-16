@@ -14,7 +14,8 @@ Decisões (1923-1964):
   Settlers = Wanganui Settlers; Wanganui Athletic = Whanganui Athletic; Brigadiers = Invercargill Boys Brigade Old Boys
   = Invercargill Brigadiers; Navy = Royal Navy (Auckland); Pukemiro Junction Athletic = Pukemiro Junction;
 - separados: Tramways, Manurewa e Tramurewa (a fusão dos dois, 1931-1932); Ponsonby e Mt Albert-Ponsonby (fusão de
-  1970); Hospital e Western Suburbs; Swifts e Waterside Karori; Diamond e Wellington United; Brooklyn e Institute Old Boys;
+  1970); Hospital e Western Suburbs; Swifts (= Karori Swifts) e
+  Waterside Karori (a fusão de 1988); Diamond e Wellington United; Brooklyn e Institute Old Boys;
   Pukemiro e Pukemiro Junction; Millerton All Blacks e Millerton Thistle; Oamaru e Oamaru Rangers; Cobden e
   Cobden-Greymouth; Belmont e North Shore United; Waterside (Wellington) e Waterside Canterbury; Huntly e Huntly Thistle
   (jogam um contra o outro em 1928; o finalista da ilha Norte de 1923 é o Huntly pela Wikipédia, que cita os jornais, e
@@ -25,12 +26,19 @@ Decisões (1923-1964):
   Wanganui; "Rovers" (1961) é o de Invercargill; "Rangers (Auckland)", "Celtic (Auckland)", "Corinthians (Auckland)";
 - homônimos de clubes de outros países ganham a cidade: "Scottish Wanderers (Wellington)" e "Tramways (Auckland)"
   (há os do Brasil), "Shamrock (Christchurch)" (há o de Trinidad e Tobago);
+- partes 2 e 3 (1965 em diante): a base é o Ultimate NZ Soccer; o nome que nenhuma regra resolve vira um clube automático
+  (limpo: sem a nota grudada, sem o erro de digitação, abreviações por extenso, "Mt." -> "Mount"; clubes_copa.AUTO), sem
+  cidade nem região; os da nzl-1 com o nome de lá (_nzl.clube); o link da Wikipédia só junta o nome curto com o artigo
+  ("[[Central United|Central]]"); "Johnsonville" da RSSSF = North Wellington; "Old Boys" = Invercargill Old Boys;
+  "Celtic" dos anos 1960 = Celtic (Christchurch); homônimos de outros países com a região ("Malvern (Canterbury)",
+  "Northern United (Northland)", "Western United (Auckland)");
 - times B e reservas são clubes separados (Wellington YMCA B, Nomads B, Hamilton AFC B, Christchurch Technical B).
 
 Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo do link da Wikipédia (desfaz "Northern").
 """
 from __future__ import annotations
 
+import importlib.util
 import re
 import sys
 from pathlib import Path
@@ -48,7 +56,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Belmont": ("Auckland", AK), "Blockhouse Bay": ("Auckland", AK), "Bon Accord": ("Auckland", AK),
     "Invercargill Brigadiers": ("Invercargill", SL), "Brooklyn (Wellington)": ("Wellington", WN),
     "University of Canterbury": ("Christchurch", CH), "Cashmere Wanderers": ("Christchurch", CH), "Caversham": ("Dunedin", OT),
-    "Celtic (Auckland)": ("Auckland", AK), "Chelsea (Auckland)": ("Auckland", AK), "Christchurch City AFC": ("Christchurch", CH),
+    "Celtic (Auckland)": ("Auckland", AK), "Celtic (Christchurch)": ("Christchurch", CH), "Malvern (Canterbury)": ("", CH), "Northern United (Northland)": ("", NO), "Western United (Auckland)": ("Auckland", AK), "Shamrock (Hawke's Bay)": ("", HB), "Chelsea (Auckland)": ("Auckland", AK), "Christchurch City AFC": ("Christchurch", CH),
     "Christchurch High School Old Boys": ("Christchurch", CH), "Christchurch Rangers": ("Christchurch", CH),
     "Christchurch Technical": ("Christchurch", CH), "Christchurch Technical B": ("Christchurch", CH),
     "Christchurch Thistle": ("Christchurch", CH), "Claudelands Rovers": ("Hamilton", WK), "Cobden": ("Cobden", WE),
@@ -91,7 +99,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Scottish Wanderers (Wellington)": ("Wellington", WN), "Seacliff": ("Seacliff", OT), "Seatoun": ("Wellington", WN),
     "Shamrock (Christchurch)": ("Christchurch", CH), "South Wellington": ("Wellington", WN), "St Albans": ("Christchurch", CH),
     "Starr-Town": ("Huntly", WK), "Stockton": ("Stockton", BU), "Stop Out": ("Lower Hutt", WN), "Sunnyside": ("Christchurch", CH),
-    "Swifts (Wellington)": ("Wellington", WN), "Taylorville": ("Taylorville", WE), "Timaru Thistle": ("Timaru", SC),
+    "Karori Swifts": ("Wellington", WN), "Taylorville": ("Taylorville", WE), "Timaru Thistle": ("Timaru", SC),
     "Tokoroa": ("Tokoroa", WK), "Tramurewa": ("Auckland", AK), "Tramways (Auckland)": ("Auckland", AK),
     "Victoria University": ("Wellington", WN), "Waihopai": ("Invercargill", SL), "Waingawa": ("Masterton", WR),
     "Whanganui Athletic": ("Wanganui", "Wanganui"), "Wanganui Settlers": ("Wanganui", "Wanganui"),
@@ -136,7 +144,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^huntly thistle$", "Huntly Thistle"),
     (r"^(lower )?hutt$", "Lower Hutt"),
     (r"^(institute old boys|wellington institute)( wellington)?$", "Institute Old Boys"),
-    (r"^king edward t ?c ?o ?b$|^dunedin technical$", "Dunedin Technical"),
+    (r"^king edward t ?c ?o ?b$|^dunedin technical$|^king edward tech(nical)?( old boys| ob)$", "Dunedin Technical"),
     (r"^(wellington )?marist( old boys)?( wellington)?$|^marist wellington$", "Wellington Marist"),
     (r"^metro( college)?$", "Metro FC"),
     (r"^mosgiel( afc)?$", "Mosgiel"),
@@ -172,7 +180,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^tramways$", "Tramways (Auckland)"),
     (r"^(saint|st) albans$", "St Albans"),
     (r"^stop out( sports club)?$", "Stop Out"),
-    (r"^swifts$", "Swifts (Wellington)"),
+    (r"^(karori )?swifts$", "Karori Swifts"),
     (r"^wanganui (new )?settlers$", "Wanganui Settlers"),
     (r"^wanganui athletic$|^whanganui athletic$", "Whanganui Athletic"),
     (r"^waterside( wellington)?$", "Waterside"),
@@ -195,16 +203,106 @@ POR_ALVO: dict[tuple[str, str], str] = {
 }
 _NOMES_CHAVE = {chave(n): n for n in CLUBES}
 
+# 1965 em diante (partes 2 e 3): grafias do Ultimate NZ Soccer e da Wikipédia
+REGRAS_ANO: list[tuple[str, str, int, int]] = [   # (regex sobre a chave, nome, ano inicial, ano final); antes das de cima
+    (r"^northern (well|wellington)$", "Northern (Wellington)", 1923, 2100),
+    (r"^shamrock (hb|hawke ?s bay)$", "Shamrock (Hawke's Bay)", 1923, 2100),
+    (r"^shamrock (chch|christchurch)$", "Shamrock (Christchurch)", 1923, 2100),
+    (r"^christchurch city$", "Christchurch City AFC", 1923, 1999),
+    (r"^central$", "Central United", 1962, 2100),   # o Central United (Auckland) nasceu como "Central" em 1962
+    (r"^old boys$", "Invercargill Old Boys", 1965, 2100),   # Ultimate NZ Soccer: sempre contra clubes de Southland
+    (r"^johnsonville$", "North Wellington", 1972, 2100),   # RSSSF "Johnsonville" = Ultimate NZ Soccer "North Wellington"
+    # homônimos de clubes de outros países: com a região (pelos adversários no Ultimate NZ Soccer)
+    (r"^malvern$", "Malvern (Canterbury)", 1965, 2100),
+    (r"^northern united$", "Northern United (Northland)", 1965, 2100),
+    (r"^western united$", "Western United (Auckland)", 1965, 2100),
+    (r"^celtic$", "Celtic (Christchurch)", 1965, 2100),     # 1967: contra Northern Hearts, Canterbury University, Western
+]
+ERROS = {   # erros de digitação das fontes -> a grafia certa
+    "invercargill untied": "Invercargill United", "linton amry": "Linton Army", "miarmar rangers": "Miramar Rangers",
+    "ngaruwahia united": "Ngaruawahia United", "grants braes": "Grant Braes", "albany wairau utd": "Albany Wairau United",
+    "otahuhu u": "Otahuhu United", "havelock north w": "Havelock North Wanderers", "wanganui east ath": "Wanganui East Athletic",
+    # RSSSF
+    "cyfc": "Christian Youth", "kaipoi": "Kaiapoi Town", "kawaerau": "Kawerau Town", "island bay": "Island Bay United",
+    "queen s park": "Queens Park", "queens park": "Queens Park", "palmerston north marist": "Marist Palmerston North",
+    "columbus waterside": "Waterside", "col waterside": "Waterside",   # o Waterside (Wellington) com o patrocinador
+    "wellington waterside": "Waterside", "wainui": "Wainuiomata", "wainouiomata": "Wainuiomata", "manakau city": "Manukau City",
+    "havelock north wand": "Havelock North Wanderers", "south canterbury": "South Canterbury United",
+    "south canterbury utd": "South Canterbury United", "south auckland ranger": "South Auckland Rangers",
+    "st albans shirley": "St Albans Shirley", "shirley st albans": "St Albans Shirley", "invercargill marist": "Marist Invercargill",
+    "te atatau": "Te Atatu", "ta atatu": "Te Atatu", "roturua suburbs": "Rotorua Suburbs", "rororua suburbs": "Rotorua Suburbs",
+    "onehungara mangere": "Onehunga-Mangere United", "onehunga mangere": "Onehunga-Mangere United", "nongotaha": "Ngongotaha",
+    "ngongataha": "Ngongotaha", "mirama rangers": "Miramar Rangers", "waihopi": "Waihopai", "st kilda mornington": "St Kilda-Mornington",
+    "new plymouth utd": "New Plymouth United", "napier tech": "Napier Technical", "n p city": "New Plymouth City",
+    "techinical": "Technical", "wellington diamond": "Wellington Diamond United", "claudlands rovers": "Claudelands Rovers",
+    "hertz whangarei": "Whangarei City", "hertz whangarei city": "Whangarei City",   # o Whangarei City com o patrocinador
+    "bnu": "Brooklyn Northern United", "i cargill thistle": "Invercargill Thistle", "for hill milford": "Forrest Hill-Milford United",
+    "burndale utd": "Burndale United", "canterbury uni": "University of Canterbury", "queens s park": "Queens Park",
+    "southland s hsob": "Southland High School Old Boys", "napier tech": "Napier Technical", "cyfa": "Christian Youth",
+}
+_ABREV = [(r"\bHSOB\b", "High School Old Boys"), (r"\bBHS\b", "Boys High School"), (r"\bCOB\b", "College Old Boys"),
+          (r"\bOB\b", "Old Boys"), (r"\bHS\b", "High School"), (r"\bTech\.", "Technical"), (r"\bMt\.?\s", "Mount "),
+          (r"\bSt\.\s", "St "), (r"\bUtd\b", "United"), (r"\(Well\.?\)", "(Wellington)"), (r"\(Chch\)", "(Christchurch)"),
+          (r"\(HB\)", "(Hawke's Bay)"), (r"^Chch\b", "Christchurch"), (r"^Sth\.?\s", "South "), (r"\bSaint\s", "St "), (r"^N\.? Plymouth\b", "New Plymouth"),
+          (r"^S\.? Auckland\b", "South Auckland"), (r"^Wellington D\.? (United|Utd)$", "Wellington Diamond United")]
 
-def clube(nome: str, ano: int, alvo: str | None = None) -> str | None:
+
+def limpa(nome: str) -> str:
+    """O nome sem a nota grudada ("AFC Waikato * fielded ineligible player", "Christchurch United drew first leg 2-2"),
+    sem o erro de digitação e com as abreviações por extenso ("Napier Boys HSOB" -> "Napier Boys High School Old Boys")."""
+    n = re.sub(r"\s*\*.*$|\s+drew (first|second) leg.*$", "", nome).strip()
+    n = ERROS.get(chave(n), n)
+    for rx, por in _ABREV:
+        n = re.sub(rx, por, n)
+    n = re.sub(r"\s+", " ", n).strip()
+    return ERROS.get(chave(n), n)   # de novo depois das abreviações ("Sth Canterbury" -> "South Canterbury" -> ...)
+
+
+_esp = importlib.util.spec_from_file_location("clubes_nzl_liga", Path(__file__).resolve().parent.parent / "nzl-1" / "clubes_nzl.py")
+_nzl = importlib.util.module_from_spec(_esp)   # os nomes da nzl-1 (1970 em diante)
+_esp.loader.exec_module(_nzl)
+AUTO: dict[str, str] = {}   # chave -> nome de exibição dos clubes que não estão nas regras (o 1º nome visto, limpo)
+
+
+def _por_alvo(nome: str, alvo: str | None) -> str | None:
+    """O link da Wikipédia só decide quando o nome é o começo do título do artigo ("[[Central United|Central]]"): é o
+    mesmo clube com o nome curto, não uma fusão."""
+    if not alvo:
+        return None
+    t = re.sub(r"\s*\((soccer|.*football.*)\)\s*$|\s+(a\.?f\.?c\.?|f\.?c\.?|afc)$", "", alvo, flags=re.I).strip()
+    if chave(t).startswith(chave(nome)) and chave(t) != chave(nome):
+        return _NOMES_CHAVE.get(chave(t)) or (_nzl.CLUBES and next((n for n in _nzl.CLUBES if chave(n) == chave(t)), None))
+    return None
+
+
+def clube(nome: str, ano: int, alvo: str | None = None, auto: bool = False) -> str | None:
+    """Nome de exibição. auto=True cria o nome (limpo) quando nenhuma regra resolve (partes 2 e 3)."""
     k = chave(nome)
     if (k, alvo or "") in POR_ALVO:
         return POR_ALVO[(k, alvo)]
-    sem_cidade = chave(re.sub(r"\s*\([^)]*\)\s*$", "", nome))   # "Eden (Auckland)", "King Edward TCOB (Dunedin)"
-    for kk in dict.fromkeys((k, re.sub(r" (a ?f ?c|f ?c|football club|soccer club|sc)$", "", k), sem_cidade)):
+    nome_l = limpa(nome) if ano >= 1965 else nome
+    k = chave(nome_l)
+    sem_cidade = chave(re.sub(r"\s*\([^)]*\)\s*$", "", nome_l))   # "Eden (Auckland)", "King Edward TCOB (Dunedin)"
+    candidatas = list(dict.fromkeys((k, re.sub(r" (a ?f ?c|f ?c|football club|soccer club|sc)$", "", k), sem_cidade)))
+    for kk in candidatas:
+        for rx, nome_ex, a0, a1 in REGRAS_ANO:
+            if a0 <= ano <= a1 and re.match(rx, kk):
+                return nome_ex
+    for kk in candidatas[:2]:
         for rx, nome_ex in REGRAS:
             if re.match(rx, kk):
                 return nome_ex
         if kk in _NOMES_CHAVE:
             return _NOMES_CHAVE[kk]
+    if ano >= 1965 and (n := _nzl.clube(nome_l, max(ano, 1970)) or _nzl.clube(nome, max(ano, 1970))):
+        return n
+    if (n := _por_alvo(nome_l, alvo)):
+        return n
+    for rx, nome_ex in REGRAS:   # sem a cidade entre parênteses só depois da nzl-1 ("Western Suburbs (Well.)")
+        if re.match(rx, sem_cidade):
+            return nome_ex
+    if sem_cidade in _NOMES_CHAVE:
+        return _NOMES_CHAVE[sem_cidade]
+    if auto:
+        return AUTO.setdefault(k, nome_l)
     return None

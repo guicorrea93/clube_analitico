@@ -29,7 +29,7 @@ def _linhas(arq: str) -> list[list[str]]:
 
 def _clube_autores(cel: str) -> tuple[str, list[str]]:
     """"Seacliff W. Hooper (2), R. Baxter" -> ("Seacliff", ["W. Hooper", "W. Hooper", "R. Baxter"]); '"oggie"' = gol contra."""
-    m = re.search(r"\s(?=[A-Z]\.\s?[A-Z][a-z'A-Z]|\"oggie\")", cel)
+    m = re.search(r"\s(?=[A-Z]\.\s?(?:(?:de|van|van der|du|da|le)\s)?[A-Z][a-z'A-Z]|\"oggie\")", cel)   # "F. de Jong"
     if not m:
         return cel.strip(), []
     autores = []
@@ -60,6 +60,41 @@ def finais() -> dict[int, list[dict]]:
                                         "gm": int(m.group(1)) if m else None, "gv": int(m.group(2)) if m else None,
                                         "vice": vi, "autores_vice": avi, "prov_vice": c[7], "cidade": c[2],
                                         "replay": replay, "rotulo": c[1]})
+    return out
+
+
+def ano(a: int) -> list[dict]:
+    """Jogos da página do ano (1965 em diante): cada linha da tabela tem a fase (só na primeira linha dela) e dois jogos
+    (colunas 1-3 e 5-7). A nota vem dentro do nome do time ("won 2-1 on corners", "3-1 on pens", "replay following 3-3
+    draw", "won on toss of coin"): sai para o campo nota, e o nome fica limpo. "bye" fica de fora."""
+    out, fase = [], ""
+    for k, c in enumerate(_linhas(f"{a}.htm")):
+        if len(c) < 4:
+            continue
+        if c[0].strip():
+            fase = c[0].strip()
+        for col in (1, 5):
+            if len(c) < col + 3:
+                continue
+            m, p, v = c[col].strip(), c[col + 1].strip(), c[col + 2].strip()
+            if not m or not p or p.lower() == "bye" or not v:
+                continue
+            notas = []
+            for lado in ("m", "v"):
+                t = m if lado == "m" else v
+                mn = re.search(r"\s+((?:won|replay|replayed|result|disqualified|awarded|withdrew|scratched|\d+-\d+ on|on pen|"
+                               r"after|w/o|walkover|by default|conceded|forfeit|defaulted|\(?aet).*)$", t, re.I)
+                if mn:
+                    notas.append((lado, mn.group(1).strip()))
+                    t = t[:mn.start()].strip()
+                if lado == "m":
+                    m = t
+                else:
+                    v = t
+            g = re.match(r"^(\d+)\s*-\s*(\d+)", p)
+            out.append({"fase": fase, "linha": k, "col": col, "mandante": m, "visitante": v,
+                        "gm": int(g.group(1)) if g else None, "gv": int(g.group(2)) if g else None, "placar": p,
+                        "notas": notas})
     return out
 
 

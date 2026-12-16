@@ -25,6 +25,65 @@ CORRIGE: dict[str, tuple[dict, str] | None] = {
                           "página dá o Mangakino como representante da federação da Bay of Plenty"),
     "wikipedia:1963:384": ({"gm": 3, "nota": ""},
                            "a Wikipédia dá 4-1, mas lista só 3 autores do North Shore; o Ultimate NZ Soccer e a RSSSF dão 3-1"),
+    # finais de ida e volta (1986-1988): o Ultimate NZ Soccer dá o agregado numa linha só; entram os dois jogos da RSSSF e
+    # da Wikipédia
+    "unzs:1986:78:1": None, "unzs:1987:79:1": None, "unzs:1988:80:1": None,
+    # parte 2: jogos da RSSSF e da Wikipédia corrigidos antes de casar com o Ultimate NZ Soccer
+    "wikipedia:1965:407": ({"especial": "anulado", "nota": ""},
+                           "o primeiro jogo (3-2 para o Nelson Suburbs) foi anulado e jogado de novo (4-2), como diz o Ultimate "
+                           "NZ Soccer (\"replayed after Nelson won first game 3-2\")"),
+    "rsssf:nz66:554": ({"mandante": "Dunedin Technical", "visitante": "Otago University"},
+                       "\"Technical OB 2-0 University\" na eliminatória de Otago é o King Edward Tech. OB (Dunedin Technical) "
+                       "contra o Otago University, como no Ultimate NZ Soccer"),
+    "rsssf:nz77:90": ({"mandante": "Tauranga City"}, "a RSSSF dá \"Takapuna\"; o Ultimate NZ Soccer dá Tauranga City 1-5 Rotorua "
+                                                    "City, na eliminatória do Norte"),
+    "rsssf:nz79:121": ({"especial": "wo_m", "fase_certa": "2ª fase", "nota": "placar em campo 1-3; o Ellerslie foi desclassificado"},
+                       "\"Ellerslie disqualified\": passou o Cornwall (que joga a 3ª fase no Ultimate NZ Soccer, que não tem "
+                       "este jogo)"),
+    "rsssf:nz79:136": ({"especial": "wo_v", "fase_certa": "2ª fase", "nota": "placar em campo 2-0; o Petone foi desclassificado"},
+                       "\"Petone disqualified\": passou o Seatoun (3ª fase no Ultimate NZ Soccer, que não tem este jogo)"),
+    "rsssf:nz79:176": ({"especial": "wo_m", "fase_certa": "3ª fase", "nota": "placar em campo 2-3; o Wellington City foi "
+                                                                          "desclassificado"},
+                       "\"City disqualified\": passou o Porirua United (4ª fase no Ultimate NZ Soccer, que não tem este jogo)"),
+    "rsssf:nz79:181": ({"especial": "wo_v", "fase_certa": "3ª fase", "nota": "placar em campo 4-2 depois da prorrogação; o "
+                                                                          "Halswell United foi desclassificado"},
+                       "\"Halswell disqualified\": passou o Christchurch Technical (4ª fase no Ultimate NZ Soccer, que não "
+                       "tem este jogo)"),
+    "wikipedia:1979:63": None,    # o mesmo jogo da RSSSF (rsssf:nz79:181), sem placar
+    "wikipedia:1979:183": None,   # o mesmo jogo da RSSSF (rsssf:nz79:176), sem placar
+    "rsssf:nz79:216": ({"visitante": "Manawatu United"}, "a RSSSF dá \"Manurewa\"; o Ultimate NZ Soccer dá Wellington Diamond "
+                                                         "United 4-3 Manawatu United (o Manurewa joga outro jogo na mesma fase)"),
+    "rsssf:nz82:163": ({"mandante": "North Wellington"}, "o \"Northern\" da eliminatória Central é o North Wellington do "
+                                                         "Ultimate NZ Soccer (North Wellington 1-0 Island Bay United)"),
+    "rsssf:nz82:191": ({"especial": "wo_m", "fase_certa": "4ª fase",
+                        "nota": "placar em campo 1-1 depois da prorrogação, 7-8 nos pênaltis; resultado invertido pela "
+                                "federação (o Gisborne City usou jogador irregular)"},
+                       "\"Result reversed after NZFA upheld Stop Out protests\": passou o Stop Out (5ª fase no Ultimate NZ "
+                       "Soccer, que não tem este jogo)"),
+    "wikipedia:1982:400": None,   # o mesmo jogo da RSSSF (rsssf:nz82:191), sem placar
+    "rsssf:nz83:152": ({"visitante": "Woolston"}, "o \"Wellington WMC\" da eliminatória do Sul é o Woolston WMC (Ultimate NZ "
+                                                  "Soccer: New Brighton 2-3 Woolston WMC)"),
+    "rsssf:nz84:135": ({"especial": "wo_m", "fase_certa": "2ª fase", "nota": "placar em campo 1-4; o Dunedin Technical foi "
+                                                                          "desclassificado (jogador irregular)"},
+                       "\"Technical disqualified for playing an ineligible player\": passou o Green Island (3ª fase no "
+                       "Ultimate NZ Soccer, que não tem este jogo)"),
+    "rsssf:nz85:142": ({"especial": "wo_v", "fase_certa": "2ª fase", "nota": "placar em campo 2-1; o Island Bay United foi "
+                                                                          "desclassificado (jogador irregular)"},
+                       "\"Island Bay disqualified for playing an ineligible player\": passou o Tawa (3ª fase no Ultimate NZ "
+                       "Soccer, que não tem este jogo)"),
+    "wikipedia:1991:99": ({"mandante": "Roslyn-Wakari"}, "a Wikipédia dá \"Dunedin City\"; o Ultimate NZ Soccer dá Roslyn-Wakari "
+                                                         "1-0 Halswell United"),
+    "wikipedia:1991:439": ({"mandante": "Roslyn-Wakari"}, "a Wikipédia dá \"Dunedin City\"; o Ultimate NZ Soccer dá Roslyn-Wakari "
+                                                          "0-2 Green Island"),
+    "wikipedia:1991:291": ({"visitante": "St Patrick's Athletic"},
+                           "a Wikipédia dá o St Patrick's College; o Ultimate NZ Soccer, que tem os dois clubes em 1991, dá o "
+                           "St Patrick's Athletic"),
+    "wikipedia:1995:280": ({"especial": "wo_m"}, "W.O. sem o vencedor na página: o Otahuhu United jogou a 4ª fase"),
+    "rsssf:nz77:66": None,   # "Waitemata City 1-1 East Coast Bays [sic]": a própria RSSSF duvida; fica o 0-1 do Ultimate NZ Soccer
+    "rsssf:nz80:125": ({"gm": 2, "gv": 2, "prorrogacao": True},
+                       "a RSSSF dá 7-6, a soma do 2-2 com os pênaltis (5-4, como no Ultimate NZ Soccer)"),
+    "wikipedia:1988:336": None,   # Wikipédia: Tawa 0-3 Lower Hutt City; o Ultimate NZ Soccer dá 2-1 e o Tawa na 3ª fase
+                                  # (onde perdeu de 0-3 para o Nelson United): a Wikipédia trocou os jogos
 }
 
 # jogos que a Wikipédia não tem; cada um com a fonte, a ref e o motivo

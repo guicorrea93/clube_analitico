@@ -7,7 +7,9 @@
 - jogo desempatado nos escanteios ou no cara ou coroa: empate, com quem passou na observação; os jogos repetidos e as finais
   de ida e volta (1986-1988) são jogos separados.
 Coleta em três partes, cada uma com o seu commit: 1923-1964 (fonte principal: Wikipédia), 1965-1997 e 1998-2026 (fonte
-principal: Ultimate NZ Soccer, com data, estádio e autores da RSSSF e da Wikipédia).
+principal: Ultimate NZ Soccer, com data, estádio e autores da RSSSF e da Wikipédia). Parte 1 no GitHub em 16/12 (e5a7c3af);
+parte 2 (1965-1997) pronta em 16/12; as finais de ida e volta (1986-1988) entram como os dois jogos (o Ultimate NZ Soccer
+dá o agregado numa linha só, que sai).
 """
 from __future__ import annotations
 
@@ -21,6 +23,7 @@ RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
 SEM_EDICAO = {1937: "poucos inscritos (12)", 1941: "guerra", 1942: "guerra", 1943: "guerra", 1944: "guerra", 2020: "covid-19"}
 PARTE_1 = range(1923, 1965)
-ANOS = [a for a in PARTE_1 if a not in SEM_EDICAO]   # as edições já coletadas (a parte 1); as partes 2 e 3 entram aqui
+PARTE_2 = range(1965, 1998)
+ANOS = [a for a in (*PARTE_1, *PARTE_2) if a not in SEM_EDICAO]   # as edições já coletadas; a parte 3 entra aqui
 SEM_CAMPEAO = {1952: "taça dividida entre North Shore United e Western (1-1 depois da prorrogação, que contava gols e "
                      "escanteios; empatado também nos escanteios): a edição fica sem campeão (D-31)"}

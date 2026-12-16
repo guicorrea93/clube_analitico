@@ -44,7 +44,7 @@ def finais_rsssf() -> dict[int, list[tuple[str, str, int, int, str]]]:
 
 
 def _par(a: str, b: str, ano: int) -> tuple[str | None, str | None]:
-    return clube(a, ano), clube(b, ano)
+    return clube(a, ano, auto=True), clube(b, ano, auto=True)
 
 
 def _tem(jogos, x, y, gx, gy) -> bool:
@@ -60,8 +60,11 @@ def conferir(ano: int, jogos) -> list[str]:
     fin = [j for j in jogos if j.fase == "Final"]
     sf = [j for j in jogos if j.fase == "Semifinal"]
     for f in unzs.finais().get(ano, []):
+        if re.search(r"[@#]", f["placar"]):
+            continue   # o agregado da final de ida e volta (1986-1988): os dois jogos vêm da RSSSF e da Wikipédia
         # com a província ("Thistle (Auckland)", "Technical (Waikato)"): desfaz os nomes genéricos
-        v, vi = _par(f"{f['vencedor']} ({f['prov_v']})", f"{f['vice']} ({f['prov_vice']})", ano)
+        v = clube(f"{f['vencedor']} ({f['prov_v']})", ano) or clube(f["vencedor"], ano, auto=True)
+        vi = clube(f"{f['vice']} ({f['prov_vice']})", ano) or clube(f["vice"], ano, auto=True)
         if None in (v, vi):
             difs.append(f"UNZS final: nome sem clube ({f['vencedor']} / {f['vice']})")
         elif f["gm"] is not None and not _tem(fin, v, vi, f["gm"], f["gv"]):
