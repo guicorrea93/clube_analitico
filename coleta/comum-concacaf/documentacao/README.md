@@ -22,7 +22,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Nicaraguense | 94 (1933–2026 Clausura) | 46 | 4678 | 3389 | 0 | 48 | 37 / 0 | sim | da9789de | 0 | [nca-1](nca-1.md) |
 | Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1623 | 397 | 0 | 45 | 16 / 1 | sim | da9789de | 18 | [dom-1](dom-1.md) |
 | Campeonato Guianense | 22 (1977/78–2025) | 4 | 1036 | 469 | 0 | 45 | 11 / 0 | sim | 055f5f73 | 0 | [guy-1](guy-1.md) |
-| Campeonato São-Cristovense | 50 (1951/52–2025/26) | 23 | 2295 | 906 | 0 | 34 | 17 / 0 | não | — | 0 | [skn-1](skn-1.md) |
+| Campeonato São-Cristovense | 50 (1951/52–2025/26) | 23 | 2295 | 906 | 0 | 34 | 17 / 0 | não | c9c0d3b4 | 0 | [skn-1](skn-1.md) |
 
 ## Pendências de todas as competições
 

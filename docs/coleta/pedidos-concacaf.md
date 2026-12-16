@@ -1149,3 +1149,19 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    ficam um da página (2006/07: o Cayon em dois jogos em 28/03/2007, um abandonado) e os esperados (24 edições só com o
    campeão; 1996, 1997, 1999 e 2001/02 com parte dos jogos).
 8. **Próxima competição:** Porto Rico (`pur-1`), com o escopo antes.
+
+## Conserto do grupo falso nos jogos — 16/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão. Com o ok do Guilherme (16/12), o achado do recado da `skn-1`
+foi consertado em todas as ligas que usam o leitor copiado do `hon-1`: o subtítulo da tabela ("Final Table:", "Table:",
+"Aggregate Table:", "Halfway Table:") e as linhas de nota antes da tabela ("[date?]", "for the Mid-Season Final.", "[End of
+Oct]") não viram mais nome de grupo.
+
+- **O que mudou:** só a coluna `grupo` de `partidas.csv` e de `tabelas_publicadas.csv`, em `crc-1` (492 jogos), `hon-1`
+  (465), `gua-1` (90), `slv-1` (444), `pan-1` (325), `jam-1` (1.530), `cuw-1` (858), `tri-1` (711), `nca-1` (450), `dom-1`
+  (441) e `guy-1` (390); a `skn-1` já saiu consertada. Classificação, conferência, edições, fases e relatórios iguais
+  (comparado arquivo a arquivo antes e depois).
+- **Pedido ao banco:** recarregar esses 11 pacotes (no banco, por exemplo, o `hon-1` tem 465 jogos com grupo "Final Table"
+  ou "Table").
+- **Ficaram** só os grupos de verdade: A/B/C (Guatemala, El Salvador), Zona Oriente/Centro/Occidente (El Salvador), Circuito
+  Norte/Sur e Zona Norte/Sur (República Dominicana).

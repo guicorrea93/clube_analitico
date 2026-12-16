@@ -301,6 +301,10 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
                 if len(st) < 45 and not re.search(r"\d", st):
                     # "Grupo A" (elsal2023): o grupo é "A" (o painel escreve "Grupo A"; SLV1-008)
                     grupo = re.sub(r"^(Grupo|Group)\s+(?=\S{1,2}$)", "", re.sub(r"\s*:$", "", st))
+                    # "Final Table:", "Halfway Table:", "Aggregate Table:" não são nome de grupo (os jogos herdavam o "grupo"
+                    # Final Table quando a fase tem duas tabelas; achado na skn-1 em 16/12/2026); nem nota ("[date?]", "for the Mid-Season Final.")
+                    if re.search(r"\bTables?\b", grupo, re.I) or re.match(r"^[\[a-z]", grupo) or grupo.endswith(".") or re.search(r"[\],;]|\s(bt|lt|drw)\s", grupo):
+                        grupo = ""
             continue
         nums = [int(x) for x in m.group(2).split()]
         cs = cols

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2295 (2282 com placar); **gols:** 7208; **gols com autor:** 906 (13%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 50 edições; **tabelas publicadas guardadas para conferência:** 328 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** c9c0d3b4.
 - **Observação da competição:** 1ª divisão de São Cristóvão e Névis (a liga de São Cristóvão, da SKNFA) de 1951/52 a 2025/26, uma edição por título, como a lista de campeões da RSSSF (50 títulos): até 1998 quase só o campeão (os anos sem campeão conhecido sem edição); de 1999 em diante a temporada com a fase final e a final em dois ou três jogos. A liga regional de Névis fica de fora.
 
 ## 2. Edições, fontes e regras

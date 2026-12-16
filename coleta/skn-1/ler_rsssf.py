@@ -359,8 +359,8 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
                 if len(st) < 45 and not re.search(r"\d", st):
                     grupo = re.sub(r"\s*:$", "", st)
                     # "Final Table:", "Halfway Table:", "First Round Table:" não são nome de grupo (os jogos herdavam o
-                    # "grupo" Final Table quando a fase tem duas tabelas; vinha do hon-1)
-                    if re.search(r"\bTables?\b", grupo, re.I):
+                    # "grupo" Final Table quando a fase tem duas tabelas; vinha do hon-1); nem nota ("[date?]", "for the ...")
+                    if re.search(r"\bTables?\b", grupo, re.I) or re.match(r"^[\[a-z]", grupo) or grupo.endswith(".") or re.search(r"[\],;]|\s(bt|lt|drw)\s", grupo):
                         grupo = ""
             continue
         nums = [int(x) for x in m.group(2).split()]
