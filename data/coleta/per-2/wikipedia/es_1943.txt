@@ -1,0 +1,192 @@
+{{Ficha de campeonato
+|nombre        = Segunda División Peruana 1943
+|tipo = I Campeonato Nacional de Fútbol de la Segunda División de Perú 1943
+|ubicación     = {{PER}}
+|organizador   = Asociación No Amateur
+|fecha de inicio = {{fecha|23|4|1944}}
+|fecha de cierre = {{fecha|28|5|1944}}
+|edición       = 1°
+|participantes = 4
+|partidos      = 12
+|est_nombre1   = Goles
+|est1          = 52
+|campeón       = '''[[Archivo:Blu Con Striscia Bianca.svg|20px]] [[Club Atlético Telmo Carbajo|Telmo Carbajo]]'''
+|subcampeón    = [[Archivo:600px Giallo e Viola (Strisce).png|20px]] [[Club Social Progresista Apurímac|Progresista Apurímac]]
+|actual        = 1943
+|siguiente     = [[Segunda División Peruana 1944|1944]] 
+}}
+
+La '''[[Segunda División del Perú|Segunda División Peruana]] 1943''' fue disputada por cuatro clubes, los 2 clubes que descendieron de la 1.ª División de la Asociación No Amateur de 1942 y los 2 Clubes que ocuparon los primeros lugares en la 1.ª División de la Liga Regional de Futbol de Lima y Callao de 1942.
+
+El torneo se inició el 23 de abril de 1944 y culminó el 28 de mayo de 1944, disputándose los encuentros en el Antiguo Estadio Nacional y en el Estadio Modelo de Bellavista y fue organizada por la Asociación No Amateur.
+
+Fue la primera ocasión desde el año 1926 en que el segundo nivel del fútbol peruano era denominado '''Segunda División''' (antes era  [[División Intermedia (Perú)|División Intermedia]], Primera División B o Primera División de las Ligas Provinciales de Lima y del Callao.
+
+El Campeón del torneo, [[Club Atlético Telmo Carbajo|Atlético Telmo Carbajo]] del Callao, fue promovido a disputar la Rueda de Promoción a la 1.ª División de la ANA de 1944 vs el Centro Iqueño de Deportes club ubicado en último lugar en el torneo de la [[Campeonato Peruano de Fútbol de 1943|Primera División de la ANA de 1943]], con el cual perdió los 2 encuentros y no logrando obtener el ascenso a la máxima categoría del futbol peruano.
+
+ILa FPF dispuso que no hubiera descenso de la 2.ª división a la 1.ª División de la Liga Regional de Futbol de Lima y Callao, en razón de aumento de clubes en la Categoría de Ascenso.
+
+== Ascensos y descensos ==
+{|
+|- style="vertical-align: top;"
+|
+
+{| class="wikitable"
+! style="background: #FFD9C9;" width=40|Posición
+! style="background: #FFD9C9;" width=290|{{salió}} Descendidos de [[Campeonato Peruano de Fútbol de 1942|Primera División 1942]]
+|-
+|align=center|'''9º'''
+|[[Club Atlético Telmo Carbajo|Atlético Telmo Carbajo]]
+|-
+|align=center|'''10º'''
+|[[Club Social Cultural Deportivo Santiago Barranco|Santiago Barranco]]
+|}
+
+</td><td valign=top>
+
+{| class="wikitable"
+! style="background: #CCFFCC;" width=40|Posición
+! style="background: #CCFFCC;" width=290|{{entró}} Ascendidos de [[Liga Regional de Lima y Callao#Liga Regional de Lima y Callao 1942|Liga Regional 1942]]
+|- 
+|align=center|'''1º'''
+|[[Club Ciclista Lima Association|Ciclista Lima Association]]
+|-
+|align=center|'''2º'''
+|[[Club Social Progresista Apurímac|Progresista Apurímac]]
+|}
+|}
+
+== Equipos participantes ==
+{| class="wikitable sortable"
+! width=168|Club
+! width=75|Ciudad
+|-
+|[[Archivo:600px Nero e Bianco (Strisce)2.png|20px]] [[Club Ciclista Lima Association|Ciclista Lima]] 
+|[[Lima]]
+|-
+|[[Archivo:600px Giallo e Viola (Strisce).png|20px]] [[Club Social Progresista Apurímac|Progresista Apurímac]]
+|[[Callao]]
+|-
+|[[Archivo:600px Nero e Bianco (Strisce).png|20px]] [[Club Social Cultural Deportivo Santiago Barranco|Santiago Barranco]]
+|[[Distrito de Barranco|Barranco]]
+|-
+|[[Archivo:Blu Con Striscia Bianca.svg|20px]] [[Club Atlético Telmo Carbajo|Telmo Carbajo]]
+|[[Callao]]
+|}
+
+== Tabla de posiciones ==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|puntos_ganado=2
+
+|team1=TEL|name_TEL=[[Atlético Telmo Carbajo|Telmo Carbajo]]
+|team2=PAP|name_PAP=[[Progresista Apurímac]]
+|team3=CIC|name_CIC=[[Ciclista Lima]]
+|team4=BAR|name_BAR=[[Santiago Barranco]]
+|win_TEL=4|draw_TEL=1|loss_TEL=1|gf_TEL=20|ga_TEL=14 |status_TEL=C
+|win_PAP=2|draw_PAP=3|loss_PAP=1|gf_PAP=13|ga_PAP=11
+|win_CIC=2|draw_CIC=1|loss_CIC=3|gf_CIC=13|ga_CIC=13
+|win_BAR=1|draw_BAR=1|loss_BAR=4|gf_BAR=6|ga_BAR=14
+|col_P=green1|text_P=[[#Rueda de promoción|Rueda de promoción]]
+|result1=P
+|update=complete|source=Diario La Crónica
+}}
+
+== Resultados ==
+<center>{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CIC |team2=PRO |team3=SAN |team4=TEL 
+
+|name_CIC=[[Ciclista Lima]]
+|match_CIC_PRO=2—3
+|match_CIC_SAN=2—0
+|match_CIC_TEL=5—3
+
+|name_PRO=[[Progresista Apurímac]]
+|match_PRO_CIC=1—1
+|match_PRO_SAN=1—1
+|match_PRO_TEL=2—3
+
+|name_SAN=[[Santiago Barranco]]
+|match_SAN_CIC=2—1
+|match_SAN_PRO=1—3
+|match_SAN_TEL=1—2
+
+|name_TEL=[[Atlético Telmo Carbajo|Telmo Carbajo]]
+|match_TEL_CIC=4—2
+|match_TEL_PRO=3—3
+|match_TEL_SAN=5—1
+
+|update=1943
+|source=Diario El Comercio, La Prensa and Crónica.
+ }}</center>
+===Fecha 1 ===
+Se jugó el día domingo 23 de abril de 1944.
+{{OneLegStart}}
+|-
+{{OneLegResult| [[Progresista Apurímac]]  || 1–1 | [[Ciclista Lima]] }}
+{{OneLegResult| '''[[Atlético Telmo Carbajo|Telmo Carbajo]]'''  || 5–1 | [[Santiago Barranco]] }}
+|-
+|}
+
+===Fecha 2 ===
+{{OneLegStart}}
+|-
+{{OneLegResult| '''[[Ciclista Lima]]'''  || 2–0 | [[Santiago Barranco]] }}
+{{OneLegResult| [[Atlético Telmo Carbajo|Telmo Carbajo]]  || 3–3 | [[Progresista Apurímac]] }}
+|-
+|}
+
+===Fecha 3 ===
+{{OneLegStart}}
+|-
+{{OneLegResult|  '''[[Atlético Telmo Carbajo|Telmo Carbajo]]''' || 4–2 | [[Ciclista Lima]] }}
+{{OneLegResult| [[Progresista Apurímac]]  || 1–1 | [[Santiago Barranco]] }}
+|-
+|}
+
+===Fecha 4 ===
+{{OneLegStart}}
+|-
+{{OneLegResult| [[Ciclista Lima]] || 2–3 | '''[[Progresista Apurímac]]''' }}
+{{OneLegResult| [[Santiago Barranco]]  || 1–2 | '''[[Atlético Telmo Carbajo|Telmo Carbajo]]''' }}
+|-
+|}
+
+===Fecha 5 ===
+{{OneLegStart}}
+|-
+{{OneLegResult| '''[[Santiago Barranco]]'''  || 2–1 | [[Ciclista Lima]]  }}
+{{OneLegResult| [[Progresista Apurímac]]  || 2–3 | '''[[Atlético Telmo Carbajo|Telmo Carbajo]]''' }}
+|-
+|}
+
+===Fecha 6 ===
+{{OneLegStart}}
+|-
+{{OneLegResult| [[Santiago Barranco]]  || 1–3 | '''[[Progresista Apurímac]]'''  }}
+{{OneLegResult| '''[[Ciclista Lima]]'''  || 5–3 | [[Atlético Telmo Carbajo|Telmo Carbajo]] }}
+|-
+|}
+
+== Rueda de promoción ==
+{{Partidos | fecha = 4 de junio de 1944
+|local = [[Atlético Telmo Carbajo|Telmo Carbajo]] |resultado = 1–4 |reporte= |visita= [[Centro Iqueño]] |goleslocal= |golesvisita= |estadio = }}
+{{Partidos | fecha = 11 de junio de 1944
+|local = [[Centro Iqueño]] |resultado = 4–0 |reporte= |visita= [[Atlético Telmo Carbajo|Telmo Carbajo]] |goleslocal= |golesvisita= |estadio = }}
+
+== Enlaces externos ==
+*[https://www.segunda-peru.com/2009/10/la-historia-de-la-segunda-el-primer.html La Historia de la Segunda: El primer campeonato]
+*[http://dechalaca.com/segunda-division/torneo-2014/siete-decadas-segundas Siete décadas segundas]
+
+{{ sucesión
+| predecesor = No hubo
+| título = [[Segunda División del Perú]]
+| período = '''1943'''
+| sucesor = [[Segunda División Peruana 1944|1944]]
+}}
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Segunda División de Perú|1943]]
+[[Categoría:Fútbol en 1943]]
+[[Categoría:Perú en 1943]]
+[[Categoría:Fútbol en Perú en 1943]]

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 14187 (14181 com placar); **gols:** 39538; **gols com autor:** 6407 (16%); **cartões:** 0.
 - **Clubes:** 80; **artilheiros:** 10 edições com artilheiro (11 linhas, com empates).
 - **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 1416 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 7b851971.
 - **Observação da competição:** 2ª divisão chilena de 1935 a 2026, com o torneio de cada época: Serie B (1935-1941, a divisão de baixo da liga profissional), División de Honor Amateur (1943-1949), Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025 em diante). Uma edição por título da lista de campeões (RSSSF até 2020, Wikipédia em espanhol de 2021 em diante); 1997 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Jogos de 1952 a 1983 e de 1996 a 2026 (2012 e 2013/14 só as fases finais); de 1984 a 1995, as tabelas e as liguillas; antes de 1952, só o campeão.
 
 ## 2. Edições, fontes e regras

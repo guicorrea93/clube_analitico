@@ -2209,3 +2209,36 @@ ven-1.
    de 1962, 1996 e 1998; Deportes Talcahuano = Naval (5 dos 23 links da Wikipédia vão a um artigo à parte); 2015/16 (o
    jogo repetido da RSSSF que sai pela comparação com a Wikipédia); 2018 (fase regular incompleta).
 8. **Próxima competição:** `per-2` (2ª divisão do Peru), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — per-2 — 16/12/2026
+
+1. **O que foi feito:** 2ª divisão peruana (`per-2`), o 2º nível de cada época de 1912 a 2026 (escopo A, ok do Guilherme
+   em 16/12): as ligas de Lima (Segunda División 1912-1925, División Intermedia 1926-1934, Primera División B 1936-1940,
+   Segunda División 1943-1972), a Segunda División de 1983-1987 e as Intermedias de 1984 e 1985, a Segunda Profesional
+   (1988-2018) e a Liga2 (2019-2026). 103 edições, uma por título da lista da RSSSF (`peru2champ.html`); os anos com dois
+   campeões (1949, 1986, 1987) em duas edições (decisão do Guilherme, como a col-2 em 2025). 4.525 jogos (1998-2026), 148
+   clubes, 2.484 gols com autor. Fontes: RSSSF (seção da 2ª divisão das páginas anuais da per-1; tabelas de 1983 e
+   1993-1997; lista de campeões) e Wikipédia em espanhol (ficha de cada temporada: 2ª fonte do campeão e do vice).
+2. **Commit:** o deste recado (`Coleta 2ª divisão peruana (per-2): 103 edições, 4.525 jogos`).
+3. **Teste de carga:** OK nos dois testes (50 clubes novos: os que só jogaram a 2ª divisão, como Santos FC (Peru),
+   Cultural Santa Rosa, ADA Jaén, Willy Serrato, Hijos de Acosvinchos, Universidad San Marcos, Olímpico Somos Perú,
+   Deportivo Aviación, e os times B). 10 clubes sem cidade (os de 1983-1999 sem fonte).
+4. **Pedidos ao banco/painel (agente 1):** carregar `per-2` (`tipo` liga, `nivel` 2). Nenhum outro pacote mudou. 74
+   edições sem jogos (68 só com o campeão, e o vice até 1934; 1983 e 1993-1997 com as tabelas). Atenção: o carregador põe
+   campeão e vice na classificação das edições sem tabela; se o vice da ficha for o próprio campeão, a chave repete (foi o
+   caso de 1949 I, resolvido no pacote).
+5. **Decisões:** escopo A. Fora: a Copa Perú (torneio amador nacional, à parte) e a Región IX de 1973-1983 (fase
+   regional da Copa Perú); as ligas regionais das páginas de 2006, 2009 e 2020. Onde a Wikipédia diverge da RSSSF fica a
+   RSSSF (1929 Sportivo Uruguay x Lawn Tennis; 1936 e 1940 Telmo Carbajo); os campeões que só a Wikipédia dá (1937, 1938,
+   1941, 1942, 1973) não entram. Identidade pela per-1 e pelas notas da RSSSF: Olímpico Somos Perú = Olímpico Aurora
+   Miraflores; Aviación FAP = Deportivo Aviación; Yurimaguas = Hijos de Yurimaguas; Meteor-Lawn Tennis = Lawn Tennis;
+   Willy Serrato = Serrato Pacasmayo (mudou de Olmos para Pacasmayo); "U" de América = Universitario de América (a regra
+   da per-1 o juntava ao Universitario de Deportes); ADO = Atlético Olímpico; Gonzáles Prada = Unión Gonzales Prada.
+6. **O que não deu (limite de fonte):** sem jogos de 1912 a 1997; artilheiros só em 4 edições (ficha da Wikipédia); sem
+   vice depois de 1934, salvo onde a ficha da Wikipédia traz. Conferência: 17 edições fecham, 12 com divergência
+   explicada (W.O. contados de outro jeito, liguillas somadas na tabela, 1 gol), 74 sem tabela. Fonte que resolveria:
+   jornais de Lima (El Comercio) e a FPF.
+7. **Onde a revisão deve olhar primeiro:** os anos com dois campeões (1949, 1986, 1987) e as Intermedias de 1984 e 1985
+   (a lista da Región IX); as divergências de campeão com a Wikipédia (1929, 1936, 1940); os cortes de 2006, 2009 e 2020;
+   o Willy Serrato (mudança de cidade tratada como o mesmo clube).
+8. **Próxima competição:** `bol-2` (2ª divisão da Bolívia), pelo ranking FIFA; escopo antes.

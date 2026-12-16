@@ -1,0 +1,207 @@
+{{Ficha de campeonato
+|nombre        = Segunda División Peruana 1945
+|tipo = III Campeonato Nacional de Fútbol de la Segunda División de Perú 1945
+|ubicación     = {{PER}}
+|organizador   = Asociación No Amateur
+|fecha de inicio = {{fecha|23|12|1945}}
+|fecha de cierre = {{fecha|13|1|1946}}
+|edición       = 3°
+|participantes = 6
+|partidos = 15
+|campeón       = '''[[Archivo:600px Nero e Bianco (Strisce).png|20px]] [[Club Social Cultural Deportivo Santiago Barranco|Santiago Barranco]]'''
+|subcampeón    = [[Archivo:600px_Blu_e_Bianco_(Strisce)2.png|20px]][[Atlético Lusitania]]
+|anterior      = [[Segunda División Peruana 1944|1944]] 
+|actual        = 1945
+|siguiente     = [[Segunda División Peruana 1946|1946]] 
+}}
+
+La '''[[Segunda División del Perú|Segunda División Peruana]] 1945''', tercera edición del torneo, fue jugada por seis equipos. Se disputó desde finales de 1945 hasta inicios de 1946 y fue organizada por la Asociación No Amateur.
+
+Respecto al torneo anterior, ningún equipo fue promovido o relegado en la [[Campeonato Peruano de Fútbol de 1944#Rueda de promoción|Rueda de Promoción de 1944]] y [[Atlético Lusitania]] ascendió de la [[Liga Regional de Lima y Callao#Liga Regional de Lima y Callao 1944|Liga Regional de 1944]].
+
+El ganador del torneo, [[Club Social Cultural Deportivo Santiago Barranco|Santiago Barranco]], fue promovido al Playoff de Promoción contra el último de la [[Campeonato Peruano de Fútbol de 1945|Primera División de 1945]], [[Sport Boys Association|Sport Boys]], con el cual perdió y no logró ascender. No hubo descenso.
+
+== Ascensos y descensos ==
+{|
+|- style="vertical-align: top;"
+|
+{| class="wikitable"
+! style="background: #CCFFCC;" width=40|Posición
+! style="background: #CCFFCC;" width=290|{{entró}} Ascendido de [[Liga Regional de Lima y Callao#Liga Regional de Lima y Callao 1944|Liga Regional de 1944]]
+|- 
+|align=center|'''1º'''
+|[[Archivo:600px_Blu_e_Bianco_(Strisce)2.png|20px]] [[Atlético Lusitania]]
+|}
+|}
+
+== Equipos participantes ==
+{| class="wikitable sortable"
+! width=168|Club
+! width=75|Ciudad
+|-
+|[[Archivo:600px_Blu_e_Bianco_(Strisce)2.png|20px]] [[Atlético Lusitania]]
+|[[Lima]]
+|-
+|[[Archivo:600px Nero e Bianco (Strisce)2.png|20px]] [[Club Ciclista Lima Association|Ciclista Lima]]
+|[[Lima]]
+|-
+|[[Archivo:600px Rosso e Bianco.png|20px]] [[Club Sportivo Jorge Chávez|Jorge Chávez]]
+|[[Callao]]
+|-
+|[[Archivo:600px Giallo e Viola (Strisce).png|20px]] [[Club Social Progresista Apurímac|Progresista Apurímac]]
+|[[Callao]]
+|-
+|[[Archivo:600px Nero e Bianco (Strisce).png|20px]] [[Club Social Cultural Deportivo Santiago Barranco|Santiago Barranco]]
+|[[Distrito de Barranco|Barranco]]
+|-
+|[[Archivo:Blu Con Striscia Bianca.svg|20px]] [[Club Atlético Telmo Carbajo|Telmo Carbajo]]
+|[[Callao]]
+|}
+
+== Tabla de posiciones ==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|puntos_ganado=2
+
+|team1=BAR|name_BAR=[[Santiago Barranco]]
+|team2=LUS|name_LUS=[[Atlético Lusitania]]
+|team3=CIC|name_CIC=[[Ciclista Lima]]
+|team4=TEL|name_TEL=[[Atlético Telmo Carbajo|Telmo Carbajo]]
+|team5=JCC|name_JCC=[[Jorge Chávez (Callao)|Jorge Chávez]]
+|team6=PAP|name_PAP=[[Progresista Apurímac]]
+
+|win_BAR=4|draw_BAR=0|loss_BAR=1|gf_BAR=11|ga_BAR=4 |status_BAR=C
+|win_LUS=3|draw_LUS=0|loss_LUS=2|gf_LUS=10|ga_LUS=4
+|win_CIC=2|draw_CIC=2|loss_CIC=1|gf_CIC=10|ga_CIC=8
+|win_TEL=1|draw_TEL=2|loss_TEL=2|gf_TEL=6|ga_TEL=7
+|win_JCC=1|draw_JCC=1|loss_JCC=3|gf_JCC=6|ga_JCC=13
+|win_PAP=0|draw_PAP=3|loss_PAP=2|gf_PAP=2|ga_PAP=9
+
+|col_P=green1 |text_P=[[#Rueda de promoción|Rueda de promoción]] 
+|result1=P
+|update=complete|source=Diario La Crónica
+}}
+
+== Resultados ==
+<center>{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=LUS |team2=CIC |team3=JCC |team4=PRO |team5=SAN |team6=TEL 
+
+|name_LUS=[[Atlético Lusitania]]
+|match_LUS_CIC=null
+|match_LUS_JCC=null
+|match_LUS_PRO=3—0
+|match_LUS_SAN=null
+|match_LUS_TEL=2—1
+
+|name_CIC=[[Ciclista Lima]]
+|match_CIC_LUS=1—0
+|match_CIC_JCC=null
+|match_CIC_PRO=0—0
+|match_CIC_SAN=2—3
+|match_CIC_TEL=null
+
+|name_JCC=[[Jorge Chávez (Callao)|Jorge Chávez]]
+|match_JCC_LUS=1—5
+|match_JCC_CIC=2—4
+|match_JCC_PRO=null
+|match_JCC_SAN=null
+|match_JCC_TEL=1—0
+
+|name_PRO=[[Progresista Apurímac]]
+|match_PRO_LUS=null
+|match_PRO_CIC=null
+|match_PRO_JCC=2—2
+|match_PRO_SAN=0—4
+|match_PRO_TEL=null
+
+|name_SAN=[[Santiago Barranco]]
+|match_SAN_LUS=1—0
+|match_SAN_CIC=null
+|match_SAN_JCC=2—0
+|match_SAN_PRO=null
+|match_SAN_TEL=null
+
+|name_TEL=[[Atlético Telmo Carbajo|Telmo Carbajo]]
+|match_TEL_LUS=null
+|match_TEL_CIC=3—3
+|match_TEL_JCC=null
+|match_TEL_PRO=0—0
+|match_TEL_SAN=2—1
+
+|update=
+|source=Diario El Comercio, La Prensa and Crónica.
+ }}</center>
+===Fecha 1 ===
+Se jugó el día 23 de diciembre de 1945. 
+{{OneLegStart}}
+|-
+{{OneLegResult| [[Ciclista Lima]] || 2–3 | '''[[Santiago Barranco]]''' }}
+{{OneLegResult| '''[[Atlético Lusitania]]''' || 2–1 | [[Atlético Telmo Carbajo|Telmo Carbajo]] }}
+{{OneLegResult| [[Progresista Apurímac]] || 2–2 | [[Jorge Chávez (Callao)|Jorge Chávez]] }}
+|-
+|}
+===Fecha 2 ===
+Se jugó el día 30 de diciembre de 1945.
+{{OneLegStart}}
+|-
+{{OneLegResult| '''[[Atlético Telmo Carbajo|Telmo Carbajo]]''' || 2–1 | [[Santiago Barranco]] }}
+{{OneLegResult| [[Jorge Chávez (Callao)|Jorge Chávez]] || 2–4 | '''[[Ciclista Lima]]''' }}
+{{OneLegResult| '''[[Atlético Lusitania]]''' || 3–0 | [[Progresista Apurímac]] }}
+|-
+|}
+
+===Fecha 3 ===
+Se jugó el día 1 de enero de 1946.
+{{OneLegStart}}
+|-
+{{OneLegResult| [[Ciclista Lima]]  || 0–0 | [[Progresista Apurímac]] }}
+{{OneLegResult| '''[[Jorge Chávez (Callao)|Jorge Chávez]]''' || 1–0 | [[Atlético Telmo Carbajo|Telmo Carbajo]]  }}
+{{OneLegResult| '''[[Santiago Barranco]]'''  || 1–0 | [[Atlético Lusitania]] }}
+|-
+|}
+
+===Fecha 4 ===
+Se jugó el día 6 de enero de 1946.
+{{OneLegStart}}
+|-
+{{OneLegResult| [[Jorge Chávez (Callao)|Jorge Chávez]]|| 1–5 |  '''[[Atlético Lusitania]]'''  }}
+{{OneLegResult| [[Progresista Apurímac]] || 0–4 | '''[[Santiago Barranco]]''' }}
+{{OneLegResult|  [[Atlético Telmo Carbajo|Telmo Carbajo]] || 3–3 |[[Ciclista Lima]]  }}
+|-
+|}
+
+===Fecha 5 ===
+Se jugó el día 13 de enero de 1946.
+{{OneLegStart}}
+|-
+{{OneLegResult|'''[[Santiago Barranco]]''' || 2–0 | [[Jorge Chávez (Callao)|Jorge Chávez]] }}
+{{OneLegResult|  [[Atlético Telmo Carbajo|Telmo Carbajo]] || 0–0 | [[Progresista Apurímac]] }}
+{{OneLegResult| '''[[Ciclista Lima]]''' || 1–0 |  [[Atlético Lusitania]]  }}
+|-
+|}
+
+== Rueda de promoción ==
+{{Partido | fecha = 20 de enero de 1946
+|local = [[Santiago Barranco]] |resultado = 1-3 |reporte= |visita= [[Sport Boys Association|Sport Boys]] |goleslocal= Netto {{gol|66}}|golesvisita=[[Guillermo Valdivieso|G. Valdivieso]] {{gol|12}}<br />[[Guillermo Arias|Arias]] {{gol|17}}<br />[[Guillermo Barbadillo|Barbadillo]] {{gol|40}}|estadio = [[Estadio Nacional de Lima|Estadio Nacional]]|ciudad   = [[Lima]] ([[Perú]]) 
+|árbitro = Manuel Ruiz}}
+----
+{{Partido | fecha = 27 de enero de 1946
+|local = [[Sport Boys Association|Sport Boys]] |resultado = 2-0 |reporte= |visita= [[Santiago Barranco]] |goleslocal= [[Manuel Drago|Drago]] {{gol|20}}{{gol|38}}|golesvisita= |estadio = [[Estadio Nacional de Lima|Estadio Nacional]]|ciudad   = [[Lima]] ([[Perú]])
+|árbitro = Félix Salazar}}
+
+==Referencias==
+*[https://www.segunda-peru.com/2009/11/la-historia-de-la-segunda-anos-1944-y.html La historia de la segunda: Los años 1944 y 1945 ]
+
+{{ sucesión
+| predecesor = [[Segunda División Peruana 1944|1944]]
+| título = [[Segunda División del Perú]]
+| período = '''1945'''
+| sucesor = [[Segunda División Peruana 1946|1946]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Segunda División de Perú|1945]]
+[[Categoría:Fútbol en 1945]]
+[[Categoría:Perú en 1945]]
+[[Categoría:Fútbol en Perú en 1945]]

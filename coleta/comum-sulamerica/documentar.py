@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
         "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2",
-        "ven-2": "ven2", "chi-2": "chi2"}
+        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -223,6 +223,16 @@ PENDENCIAS: dict[str, list[str]] = {
         "da fase regular na Wikipédia). Fonte que resolveria: o ogol (zerozero) para 1984-1995 e 2012-2014, não baixado.",
         "Artilheiros só onde a ficha da Wikipédia traz (11 edições); as listas \"Topscorers\" da RSSSF não entraram.",
         "Sem autores dos gols nas edições da Wikipédia (2012 em diante); a ESPN não entra.",
+    ],
+    "per-2": [
+        "Coletada em 16/12/2026 (fase 3 do plano único, 2ª divisão do Peru; escopo A: o 2º nível de cada época, 1912-2026; "
+        "anos com dois campeões em duas edições). Ainda não está no banco.",
+        "Sem jogos: 1912-1997 (o campeão, e o vice até 1934; 1983 e 1993-1997 com as tabelas da RSSSF). Jogos de 1998 a "
+        "2026. Fonte que resolveria os anos antigos: jornais de Lima (El Comercio) e a FPF.",
+        "Divergências de campeão com a Wikipédia em espanhol (1929, 1936, 1940; campeões em 1937, 1938, 1941, 1942 e 1973, "
+        "sem torneio na RSSSF): ficam a RSSSF; terceira fonte pedida.",
+        "Artilheiros só onde a ficha da Wikipédia traz (4 edições); as listas da RSSSF não entraram.",
+        "A Copa Perú fica de fora (competição à parte; pode entrar depois como per-copa ou como 2º nível da época).",
     ],
 }
 

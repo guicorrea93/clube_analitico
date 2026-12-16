@@ -1,0 +1,2485 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2000-0001,Coopsol,Antonio Reynoso,28,,penalti,RSSSF
+2000-0001,Coopsol,Guillermo Vázquez,66,,normal,RSSSF
+2000-0001,Coopsol,Luis Becerra,41,,normal,RSSSF
+2000-0002,Alcides Vigo,Duber Zapata,8,,normal,RSSSF
+2000-0002,Hijos de Yurimaguas,Christian Heirisman,65,,normal,RSSSF
+2000-0002,Hijos de Yurimaguas,Christian Heirisman,67,,normal,RSSSF
+2000-0005,Sporting Cristal (reservas),Gustavo Vasallo,,,normal,RSSSF
+2000-0005,Sporting Cristal (reservas),Gustavo Vasallo,,,normal,RSSSF
+2000-0005,Sporting Cristal (reservas),Gustavo Vasallo,,,normal,RSSSF
+2000-0005,Sporting Cristal (reservas),Gustavo Vasallo,,,normal,RSSSF
+2000-0005,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2000-0005,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2000-0005,Sporting Cristal (reservas),Guillermo Sacovertiz,,,normal,RSSSF
+2000-0005,Sporting Cristal (reservas),Guillermo Sacovertiz,,,normal,RSSSF
+2000-0005,Sporting Cristal (reservas),Diego Santillana,,,normal,RSSSF
+2000-0005,Sporting Cristal (reservas),Marco Ruiz,,,normal,RSSSF
+2000-0005,Bella Esperanza,Harold Ruiz,,,normal,RSSSF
+2000-0006,Virgen de Chapi,Diego Bustamante,,,normal,RSSSF
+2000-0006,Lawn Tennis,José Arévalo,,,normal,RSSSF
+2000-0006,Lawn Tennis,José Arévalo,,,normal,RSSSF
+2000-0006,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
+2000-0008,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2000-0008,Sporting Cristal (reservas),Gustavo Vasallo,,,normal,RSSSF
+2000-0009,Coopsol,Carlos Laurie,,,normal,RSSSF
+2000-0009,Coopsol,Carlos Laurie,,,normal,RSSSF
+2000-0009,Coopsol,Luis Becerra,,,normal,RSSSF
+2000-0009,Coopsol,Carlos Laurie,,,normal,RSSSF
+2000-0009,Coopsol,Guillermo Vazquez,,,normal,RSSSF
+2000-0009,Bella Esperanza,Rolando Ramirez,,,normal,RSSSF
+2000-0010,Hijos de Yurimaguas,Enrique Caldas,,,normal,RSSSF
+2000-0010,Universitario de América,Carlos Ramos,,,normal,RSSSF
+2000-0011,Olímpico Somos Perú,Javier Espejo,,,normal,RSSSF
+2000-0011,Guardia Republicana,Luis Vegas,,,normal,RSSSF
+2000-0012,Deportivo Aviación,Jerry Tamashiro,,,normal,RSSSF
+2000-0012,AELU,Cesar Goya,,,normal,RSSSF
+2000-0013,Lawn Tennis,Christian Menacho,,,normal,RSSSF
+2000-0014,Deportivo Aviación,Walter Prados,,,normal,RSSSF
+2000-0014,Deportivo Aviación,Jerry Tamashiro,,,normal,RSSSF
+2000-0015,Virgen de Chapi,Diego Bustamante,,,normal,RSSSF
+2000-0015,Virgen de Chapi,Mauricio Bazalar,,,normal,RSSSF
+2000-0015,Virgen de Chapi,Pierre Espinoza,,,penalti,RSSSF
+2000-0015,Bella Esperanza,Paul Valderrama,,,normal,RSSSF
+2000-0015,Bella Esperanza,Alfonso Cossio,,,normal,RSSSF
+2000-0015,Bella Esperanza,Victor Arias,,,normal,RSSSF
+2000-0016,Coopsol,Carlos Soto,,,normal,RSSSF
+2000-0016,Coopsol,Carlos Laurie,,,normal,RSSSF
+2000-0018,AELU,Cesar Goya,,,normal,RSSSF
+2000-0018,Sporting Cristal (reservas),Diego Santillana,,,normal,RSSSF
+2000-0018,Sporting Cristal (reservas),Gustavo Vasallo,,,normal,RSSSF
+2000-0020,Sporting Cristal (reservas),Gustavo Vasallo,,,normal,RSSSF
+2000-0020,Sporting Cristal (reservas),Guillermo Saco Vertiz,,,normal,RSSSF
+2000-0020,Sporting Cristal (reservas),Diego Santillana,,,normal,RSSSF
+2000-0020,Sporting Cristal (reservas),Diego Santillana,,,normal,RSSSF
+2000-0020,Guardia Republicana,Luis Vegas,,,normal,RSSSF
+2000-0020,Guardia Republicana,Luis Vegas,,,normal,RSSSF
+2000-0021,Coopsol,Carlos Soto,,,normal,RSSSF
+2000-0021,AELU,Cesar Doig,,,normal,RSSSF
+2000-0021,AELU,Jose Ahojaya,,,normal,RSSSF
+2000-0022,Universitario de América,Osvaldo Carrion,,,normal,RSSSF
+2000-0024,Hijos de Yurimaguas,Paolo Rojas,,,normal,RSSSF
+2000-0024,Hijos de Yurimaguas,Enrique Caldas,,,normal,RSSSF
+2000-0024,Unión Huaral,Alexander Infanson,,,normal,RSSSF
+2000-0025,Guardia Republicana,Christian Cavero,,,normal,RSSSF
+2000-0026,Hijos de Yurimaguas,Hugo Castillo,,,normal,RSSSF
+2000-0028,AELU,Rafael Eda,,,normal,RSSSF
+2000-0029,Alcides Vigo,Fernando Ramirez,,,normal,RSSSF
+2000-0029,Alcides Vigo,Fernando Ramirez,,,normal,RSSSF
+2000-0029,Sporting Cristal (reservas),Gustavo Vasallo,,,normal,RSSSF
+2000-0031,Virgen de Chapi,Diego Bustamante,,,normal,RSSSF
+2000-0031,Virgen de Chapi,Cesar Diaz,,,normal,RSSSF
+2000-0031,Virgen de Chapi,Walter Moran,,,normal,RSSSF
+2000-0031,Guardia Republicana,Luis Vega,,,normal,RSSSF
+2000-0031,Guardia Republicana,Cesar del Rio,,,normal,RSSSF
+2000-0032,Deportivo Aviación,Jerry Tamashiro,,,normal,RSSSF
+2000-0032,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
+2000-0033,Olímpico Somos Perú,Luis Hernandez,,,normal,RSSSF
+2000-0033,Olímpico Somos Perú,Juan Hurtado,,,normal,RSSSF
+2000-0033,Olímpico Somos Perú,Javier Espejo,,,normal,RSSSF
+2000-0033,Unión Huaral,Frank Hinostroza,,,normal,RSSSF
+2000-0034,Coopsol,Carlos Soto,,,normal,RSSSF
+2000-0034,Alcides Vigo,Aldo Mora,,,normal,RSSSF
+2000-0034,Alcides Vigo,Jose Ramirez,,,normal,RSSSF
+2000-0035,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
+2000-0036,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2000-0036,Universitario de América,Jorge Leyva,,,normal,RSSSF
+2000-0037,Bella Esperanza,Luis Taboada,,,normal,RSSSF
+2000-0037,Bella Esperanza,Luis Taboada,,,normal,RSSSF
+2000-0037,Bella Esperanza,Alfonso Cossio,,,normal,RSSSF
+2000-0037,Olímpico Somos Perú,Jorge Torrico,,,normal,RSSSF
+2000-0037,Olímpico Somos Perú,Hilder Huaman,,,normal,RSSSF
+2000-0037,Olímpico Somos Perú,Oscar Queirolo,,,normal,RSSSF
+2000-0038,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
+2000-0038,Deportivo Aviación,Jerry Tamashiro,,,normal,RSSSF
+2000-0039,Universitario de América,Milton Marquillo,,,normal,RSSSF
+2000-0040,AELU,Cesar Goya,,,normal,RSSSF
+2000-0040,AELU,Rafael Eda,,,normal,RSSSF
+2000-0040,Hijos de Yurimaguas,Carlos Flores,,,normal,RSSSF
+2000-0041,Lawn Tennis,Luis Ipinze,,,normal,RSSSF
+2000-0042,Virgen de Chapi,Walter Moran,,,normal,RSSSF
+2000-0042,Coopsol,Victor Vivanco,,,normal,RSSSF
+2000-0043,Unión Huaral,Luis Montalban,,,normal,RSSSF
+2000-0043,Unión Huaral,Luis Caldas,,,normal,RSSSF
+2000-0044,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
+2000-0044,Coopsol,Luis Gutierrez,,,normal,RSSSF
+2000-0045,Universitario de América,Milton Marquillo,,,normal,RSSSF
+2000-0045,Universitario de América,Milton Marquillo,,,normal,RSSSF
+2000-0045,Universitario de América,Milton Marquillo,,,normal,RSSSF
+2000-0045,Universitario de América,Milton Marquillo,,,normal,RSSSF
+2000-0045,Universitario de América,Raul Vera,,,normal,RSSSF
+2000-0045,Bella Esperanza,Mario Gaviria,,,normal,RSSSF
+2000-0046,AELU,Cesar Goya,,,normal,RSSSF
+2000-0046,AELU,Roberto Cespedes,,,normal,RSSSF
+2000-0046,Guardia Republicana,Paul Mariño,,,normal,RSSSF
+2000-0047,Alcides Vigo,Jose Ramirez,,,normal,RSSSF
+2000-0048,Hijos de Yurimaguas,Joel Herrera,,,normal,RSSSF
+2000-0048,Hijos de Yurimaguas,Paolo Rojas,,,normal,RSSSF
+2000-0048,Sporting Cristal (reservas),Julio Garbay,,,normal,RSSSF
+2000-0049,Unión Huaral,Luis Caldas,,,normal,RSSSF
+2000-0049,Unión Huaral,Erick Ruiz,,,normal,RSSSF
+2000-0050,Lawn Tennis,Luis Ipinze,,,normal,RSSSF
+2000-0050,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
+2000-0051,Deportivo Aviación,Jerry Tamashiro,,,normal,RSSSF
+2000-0051,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
+2000-0051,Deportivo Aviación,Oscar Luque,,,normal,RSSSF
+2000-0052,Virgen de Chapi,Daniel Maldonado,,,normal,RSSSF
+2000-0052,Universitario de América,Paul Reyes,,,normal,RSSSF
+2000-0052,Universitario de América,Juan Iriarte,,,normal,RSSSF
+2000-0053,Coopsol,Cesar Leon,,,normal,RSSSF
+2000-0053,Hijos de Yurimaguas,Joel Herrera,,,normal,RSSSF
+2000-0053,Hijos de Yurimaguas,Joel Herrera,,,normal,RSSSF
+2000-0054,Bella Esperanza,Edilberto Herrera,,,normal,RSSSF
+2000-0055,Alcides Vigo,Martin Ojeda,,,normal,RSSSF
+2000-0055,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
+2000-0055,Guardia Republicana,Christian Cavero,,,normal,RSSSF
+2000-0057,América Cochahuayco,Osvaldo Carrion,,,normal,RSSSF
+2000-0058,Virgen de Chapi,Walter Moran,,,normal,RSSSF
+2000-0059,Sporting Cristal (reservas),Giancarlo Zambrano,,,normal,RSSSF
+2000-0060,Unión Huaral,Oscar Cavero,,,normal,RSSSF
+2000-0060,Unión Huaral,Erick Ruiz,,,normal,RSSSF
+2000-0061,Sporting Cristal (reservas),Carlos León,,,normal,RSSSF
+2000-0061,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2000-0061,Deportivo Aviación,Eddy Carazas,,,normal,RSSSF
+2000-0061,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
+2000-0061,Deportivo Aviación,Fernando Rivara,,,normal,RSSSF
+2000-0062,Coopsol,Cesar Aguilar,,,normal,RSSSF
+2000-0062,Coopsol,Julio Quinteros,,,normal,RSSSF
+2000-0062,Coopsol,Carlos Soto,,,normal,RSSSF
+2000-0062,Olímpico Somos Perú,Nilton Valdelomar,,,normal,RSSSF
+2000-0062,Olímpico Somos Perú,Jorge Ramirez,,,normal,RSSSF
+2000-0064,América Cochahuayco,Juan Iriarte,,,normal,RSSSF
+2000-0065,Alcides Vigo,Duber Zapata,,,normal,RSSSF
+2000-0065,Alcides Vigo,Jose Fernando Ramirez,,,normal,RSSSF
+2000-0067,Alcides Vigo,Martin Ojeda,,,normal,RSSSF
+2000-0067,Alcides Vigo,Jose Ovidio,,,normal,RSSSF
+2000-0068,Coopsol,Carlos Soto,,,normal,RSSSF
+2000-0068,Lawn Tennis,Freddy Hurtado,,,normal,RSSSF
+2000-0069,Bella Esperanza,Juan Céspedes,,,normal,RSSSF
+2000-0069,Deportivo Aviación,Iván Yarmas,,,normal,RSSSF
+2000-0069,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
+2000-0069,Deportivo Aviación,Oscar Luque,,,normal,RSSSF
+2000-0070,Hijos de Yurimaguas,Harrison Romer,,,contra,RSSSF
+2000-0070,Hijos de Yurimaguas,Carlos Correa,,,normal,RSSSF
+2000-0071,AELU,César Goya,,,normal,RSSSF
+2000-0071,AELU,César Goya,,,normal,RSSSF
+2000-0071,AELU,Rafael Eda,,,normal,RSSSF
+2001-0001,Deportivo Aviación,Ricardo Loayza,,,normal,RSSSF
+2001-0001,Unión Huaral,Alonso Rey,,,normal,RSSSF
+2001-0002,Guardia Republicana,James Zapata,,,normal,RSSSF
+2001-0002,Guardia Republicana,Francisco Ocoró,,,normal,RSSSF
+2001-0003,AELU,Eli Sánchez,,,normal,RSSSF
+2001-0003,AELU,César Doig,,,normal,RSSSF
+2001-0004,Coopsol,Juan Carlos Santamaría,,,normal,RSSSF
+2001-0004,Sporting Cristal (reservas),Marlon Massa,,,normal,RSSSF
+2001-0006,Deportivo Yurimaguas,Manuel Caldas,,,normal,RSSSF
+2001-0006,Deportivo Municipal,Germán Pinillos,,,normal,RSSSF
+2001-0006,Deportivo Municipal,Paulo Hurtado,,,normal,RSSSF
+2001-0008,Aurora Chancayllo,Felix Sifuentes,,,normal,RSSSF
+2001-0008,Aurora Chancayllo,Jose Herrera,,,normal,RSSSF
+2001-0008,Aurora Chancayllo,Wilmer Valencia,,,normal,RSSSF
+2001-0008,América Cochahuayco,Juan Cominges,,,normal,RSSSF
+2001-0008,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2001-0009,Virgen de Chapi,Jorge Lozano,,,normal,RSSSF
+2001-0010,Deportivo Municipal,Pavel Villavicencio,,,normal,RSSSF
+2001-0010,Deportivo Municipal,Jerry Tamashiro,,,normal,RSSSF
+2001-0011,Alcides Vigo,Nana,,,normal,RSSSF
+2001-0011,Alcides Vigo,Flavio,,,normal,RSSSF
+2001-0011,Unión Huaral,Julio Melgar,,,normal,RSSSF
+2001-0011,Unión Huaral,Luis Hoyos,,,normal,RSSSF
+2001-0013,Olímpico Somos Perú,Juan Montero,,,normal,RSSSF
+2001-0014,Deportivo Aviación,José Pássara,,,normal,RSSSF
+2001-0015,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2001-0016,Aurora Chancayllo,Wilmar Valencia,,,normal,RSSSF
+2001-0016,Aurora Chancayllo,Luis Hernández,,,normal,RSSSF
+2001-0016,Hijos de Yurimaguas,Victor Urbina,,,normal,RSSSF
+2001-0016,Hijos de Yurimaguas,Paolo Rojas,,,normal,RSSSF
+2001-0017,Deportivo Municipal,Jerry Tamashiro,,,normal,RSSSF
+2001-0017,Deportivo Municipal,Paul Hurtado,,,normal,RSSSF
+2001-0018,Deportivo Aviación,Ricardo Loayza,,,normal,RSSSF
+2001-0018,Deportivo Aviación,Paulo Cesar Silva,,,normal,RSSSF
+2001-0018,Deportivo Aviación,Paulo Cesar Silva,,,normal,RSSSF
+2001-0018,Lawn Tennis,Oscar Calvo,,,normal,RSSSF
+2001-0019,Guardia Republicana,Harrison Romero,,,normal,RSSSF
+2001-0019,Virgen de Chapi,Antonio Meza Cuadra,,,normal,RSSSF
+2001-0020,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
+2001-0020,Alcides Vigo,Italo Flores,,,normal,RSSSF
+2001-0021,Coopsol,Johnny Brañez,,,normal,RSSSF
+2001-0022,Hijos de Yurimaguas,Paolo Rojas,,,normal,RSSSF
+2001-0022,América Cochahuayco,Juan Zegarra,,,normal,RSSSF
+2001-0023,Bella Esperanza,Javier Lovera,,,normal,RSSSF
+2001-0023,Bella Esperanza,Javier Lovera,,,normal,RSSSF
+2001-0023,Bella Esperanza,Luis Caldas,,,normal,RSSSF
+2001-0023,Bella Esperanza,Mauricio Montes,,,normal,RSSSF
+2001-0023,Bella Esperanza,Gerardo Bravo,,,normal,RSSSF
+2001-0023,Bella Esperanza,Benavides,,,normal,RSSSF
+2001-0023,Olímpico Somos Perú,Rodrigo Cáceres,,,normal,RSSSF
+2001-0025,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2001-0025,Guardia Republicana,César Romero,,,normal,RSSSF
+2001-0026,Virgen de Chapi,Walter Moran,,,normal,RSSSF
+2001-0026,Bella Esperanza,Javier Lovera,,,normal,RSSSF
+2001-0026,Bella Esperanza,Renzo Benavides,,,normal,RSSSF
+2001-0027,Unión Huaral,David Solari,,,normal,RSSSF
+2001-0028,Olímpico Somos Perú,Juan Montero,,,normal,RSSSF
+2001-0031,Sporting Cristal (reservas),Marlon Massa,,,normal,RSSSF
+2001-0031,AELU,Antonio Zubiate,,,normal,RSSSF
+2001-0031,AELU,Roberto Salazar,,,normal,RSSSF
+2001-0033,Alcides Vigo,Italo Flores,,,normal,RSSSF
+2001-0034,Coopsol,Carlos Tapia,,,normal,RSSSF
+2001-0034,América Cochahuayco,Carlos Ramos,,,normal,RSSSF
+2001-0035,Guardia Republicana,Edwin Vilca,,,normal,RSSSF
+2001-0036,Sporting Cristal (reservas),Victor Montreuill,,,normal,RSSSF
+2001-0036,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
+2001-0036,Lawn Tennis,Oscar Calvo,,,normal,RSSSF
+2001-0036,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2001-0039,Deportivo Aviación,Victor Fanarraga,,,normal,RSSSF
+2001-0039,Virgen de Chapi,Diego Monsalve,,,normal,RSSSF
+2001-0041,Deportivo Municipal,Paulo Hurtado,,,normal,RSSSF
+2001-0042,Coopsol,Juan Santamaría,,,normal,RSSSF
+2001-0042,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2001-0043,Deportivo Aviación,Alejandro Hernández,,,normal,RSSSF
+2001-0046,Alcides Vigo,Paul Reyes,,,normal,RSSSF
+2001-0047,Sporting Cristal (reservas),Alejandro Fajardo,,,normal,RSSSF
+2001-0050,Universidad San Marcos,Javier Loredo,,,normal,RSSSF
+2001-0050,América Cochahuayco,Juan Cominges,,,normal,RSSSF
+2001-0052,Lawn Tennis,Oscar Calvo,,,normal,RSSSF
+2001-0052,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2001-0052,Aurora Chancayllo,Richard Palomares,,,normal,RSSSF
+2001-0053,Sporting Cristal (reservas),Joel Herrera,,,normal,RSSSF
+2001-0053,Sporting Cristal (reservas),Marlon Maza,,,normal,RSSSF
+2001-0053,Sporting Cristal (reservas),Jesus Reyes,,,normal,RSSSF
+2001-0053,Sporting Cristal (reservas),Victor Montreuill,,,normal,RSSSF
+2001-0054,Deportivo Aviación,Cesar Barrueto,,,normal,RSSSF
+2001-0054,Bella Esperanza,Jose Carranza,,,normal,RSSSF
+2001-0054,Bella Esperanza,Mauricio Montes,,,normal,RSSSF
+2001-0058,América Cochahuayco,Juan Cominges,,,normal,RSSSF
+2001-0059,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2001-0059,Universidad San Marcos,Angel Flores,,,normal,RSSSF
+2001-0060,Bella Esperanza,Luis Montalbán,,,normal,RSSSF
+2001-0060,Alcides Vigo,Paul Reyes,,,normal,RSSSF
+2001-0061,Hijos de Yurimaguas,Carlos Thompson,,,normal,RSSSF
+2001-0061,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2001-0062,Guardia Republicana,James Zapata,,,normal,RSSSF
+2001-0062,Guardia Republicana,José Blanco,,,normal,RSSSF
+2001-0062,Guardia Republicana,Alfredo Saavedra,,,normal,RSSSF
+2001-0062,Sporting Cristal (reservas),Víctor Montreuill,,,normal,RSSSF
+2001-0062,Sporting Cristal (reservas),Edgar Villamarín,,,normal,RSSSF
+2001-0065,Sporting Cristal (reservas),Joel Herrera,,,normal,RSSSF
+2001-0065,Bella Esperanza,Luis Caldas,,,normal,RSSSF
+2001-0065,Bella Esperanza,Jonathan Ormeño,,,normal,RSSSF
+2001-0066,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
+2001-0067,Olímpico Somos Perú,Javier Espejo,,,normal,RSSSF
+2001-0068,Lawn Tennis,Roberto Holguin,,,normal,RSSSF
+2001-0068,Coopsol,Freddy Chacaliaza,,,normal,RSSSF
+2001-0069,Guardia Republicana,James Zapata,,,normal,RSSSF
+2001-0069,Guardia Republicana,Alfredo Saavedra,,,normal,RSSSF
+2001-0073,Deportivo Municipal,Jerry Tamashiro,,,normal,RSSSF
+2001-0076,Guardia Republicana,Juan Carrillo,,,normal,RSSSF
+2001-0076,Guardia Republicana,Freddy Vilca,,,normal,RSSSF
+2001-0076,Aurora Chancayllo,Loreto,,,normal,RSSSF
+2001-0081,Deportivo Municipal,Juan Ricketts,,,normal,RSSSF
+2001-0081,Deportivo Aviación,Roberto Reyna,,,normal,RSSSF
+2001-0082,Olímpico Somos Perú,Gonzales,,,normal,RSSSF
+2001-0082,Universidad San Marcos,Nicolás Nieri,,,normal,RSSSF
+2001-0082,Universidad San Marcos,Angel Flores,,,normal,RSSSF
+2001-0084,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
+2001-0089,Alcides Vigo,Juan Hurtado,,,normal,RSSSF
+2001-0090,Coopsol,Juan Santamaría,,,normal,RSSSF
+2001-0090,Guardia Republicana,James Zapata,,,normal,RSSSF
+2001-0092,Deportivo Aviación,Edison Fagundez,,,normal,RSSSF
+2001-0092,Aurora Chancayllo,Richard Palomares,,,normal,RSSSF
+2001-0093,Universidad San Marcos,Jesús García,,,normal,RSSSF
+2001-0097,AELU,Walter Pereira,,,normal,RSSSF
+2001-0097,AELU,Carlos Neuhaus,,,normal,RSSSF
+2001-0097,AELU,Roberto Salazar,,,normal,RSSSF
+2001-0098,Guardia Republicana,Gerardo Carrillo,,,normal,RSSSF
+2001-0098,Universidad San Marcos,Angel Flores,,,normal,RSSSF
+2001-0099,Lawn Tennis,Percy Peralta,,,normal,RSSSF
+2001-0100,Hijos de Yurimaguas,Víctor Miyahira,,,normal,RSSSF
+2001-0100,Deportivo Aviación,Ricardo Loayza,,,normal,RSSSF
+2001-0101,Bella Esperanza,Carlos Lurita,,,normal,RSSSF
+2001-0102,Virgen de Chapi,Oscar Condori,,,normal,RSSSF
+2001-0102,Virgen de Chapi,Antonio Meza Cuadra,,,normal,RSSSF
+2001-0102,Virgen de Chapi,Hernan Renguifo,,,normal,RSSSF
+2001-0102,Unión Huaral,Alonso Rey,,,normal,RSSSF
+2001-0103,Deportivo Municipal,Jerry Tamashiro,,,normal,RSSSF
+2001-0103,Sporting Cristal (reservas),Marlon Maza,,,normal,RSSSF
+2001-0107,América Cochahuayco,Manuel Corrales,,,normal,RSSSF
+2001-0107,Deportivo Municipal,Jerry Tamashiro,,,normal,RSSSF
+2001-0107,Deportivo Municipal,Paulo Hurtado,,,normal,RSSSF
+2001-0108,Sporting Cristal (reservas),Julio Garbay,,,normal,RSSSF
+2001-0108,Sporting Cristal (reservas),Joel Herrera,,,normal,RSSSF
+2001-0108,Aurora Chancayllo,Jorge Herrera,,,normal,RSSSF
+2001-0109,Deportivo Aviación,Ricardo Cano,,,normal,RSSSF
+2001-0109,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2001-0109,Coopsol,Jorge Alegría,,,normal,RSSSF
+2001-0110,Lawn Tennis,Luiggi Flores,,,normal,RSSSF
+2001-0111,Bella Esperanza,Carlos Lurita,,,normal,RSSSF
+2001-0113,Alcides Vigo,Gegé,,,normal,RSSSF
+2001-0114,Guardia Republicana,Carlos Luperdi,,,normal,RSSSF
+2001-0114,Guardia Republicana,Alfredo Saavedra,,,normal,RSSSF
+2001-0114,AELU,César Romero,,,contra,RSSSF
+2001-0115,Olímpico San Luis,Javier Espejo,,,normal,RSSSF
+2001-0115,Olímpico San Luis,Johnny Herrera,,,normal,RSSSF
+2001-0115,América Cochahuayco,Manuel Corrales,,,normal,RSSSF
+2001-0115,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2001-0117,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
+2001-0118,Bella Esperanza,Paolo Cruzado,,,normal,RSSSF
+2001-0118,Unión Huaral,Ronny Díaz,,,normal,RSSSF
+2001-0118,Unión Huaral,Alonso Rey,,,normal,RSSSF
+2001-0118,Unión Huaral,Dennis Reátegui,,,normal,RSSSF
+2001-0118,Unión Huaral,Gino Pérez,,,normal,RSSSF
+2001-0119,Sporting Cristal (reservas),Jesús Reyes,,,normal,RSSSF
+2001-0119,Sporting Cristal (reservas),Marlon Maza,,,normal,RSSSF
+2001-0121,Alcides Vigo,Alex Díaz,,,normal,RSSSF
+2001-0123,Olímpico San Luis,Javier Espejo,,,normal,RSSSF
+2001-0123,Olímpico San Luis,Rodrigo Cáceres,,,normal,RSSSF
+2001-0123,Olímpico San Luis,Jorge Soriano,,,normal,RSSSF
+2001-0123,Virgen de Chapi,Hernán Renguifo,,,normal,RSSSF
+2001-0124,Lawn Tennis,Percy Peralta,,,normal,RSSSF
+2001-0124,Guardia Republicana,Edwin Vilca,,,normal,RSSSF
+2001-0125,Sporting Cristal (reservas),John Dulanto,,,normal,RSSSF
+2001-0125,Sporting Cristal (reservas),Marlon Maza,,,normal,RSSSF
+2001-0125,Sporting Cristal (reservas),Guillermo Saco Vertiz,,,normal,RSSSF
+2001-0126,América Cochahuayco,Manuel Corrales,,,normal,RSSSF
+2001-0126,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2001-0126,Aurora Chancayllo,Felix Sifuentes,,,normal,RSSSF
+2001-0126,Aurora Chancayllo,Miguel Ronceros,,,normal,RSSSF
+2001-0130,Hijos de Yurimaguas,Paolo Rojas,,,normal,RSSSF
+2001-0130,Hijos de Yurimaguas,Manuel Caldas,,,normal,RSSSF
+2001-0130,Hijos de Yurimaguas,Francisco Melgar,,,normal,RSSSF
+2001-0131,Bella Esperanza,Ronald Llauca,,,normal,RSSSF
+2001-0132,AELU,Roberto Salazar,,,normal,RSSSF
+2001-0132,AELU,Eli Sánchez,,,normal,RSSSF
+2001-0133,Universidad San Marcos,Luis Baylón,,,normal,RSSSF
+2001-0133,Sporting Cristal (reservas),Julio Garbay,,,normal,RSSSF
+2001-0133,Sporting Cristal (reservas),Joel Herrera,,,normal,RSSSF
+2001-0134,Coopsol,Marco Agapito,,,normal,RSSSF
+2001-0137,Bella Esperanza,Renzo Benavides,,,normal,RSSSF
+2001-0137,Bella Esperanza,Javier Lovera,,,normal,RSSSF
+2001-0138,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
+2001-0138,Hijos de Yurimaguas,Christian Sáenz,,,normal,RSSSF
+2001-0138,Hijos de Yurimaguas,Víctor Miyahira,,,normal,RSSSF
+2001-0139,AELU,Roberto Salazar,,,normal,RSSSF
+2001-0140,Universidad San Marcos,Nestor Cambindo,,,normal,RSSSF
+2001-0141,Virgen de Chapi,Antonio Meza Cuadra,,,normal,RSSSF
+2001-0141,Guardia Republicana,James Zapata,,,normal,RSSSF
+2001-0142,Sporting Cristal (reservas),Jorge Reyes,,,normal,RSSSF
+2001-0142,Unión Huaral,Walter Machaca,,,normal,RSSSF
+2001-0144,Aurora Chancayllo,Richard Palomares,,,normal,RSSSF
+2001-0144,Coopsol,Julio Quinteros,,,normal,RSSSF
+2001-0145,Sporting Cristal (reservas),Víctor Montreuill,,,normal,RSSSF
+2001-0146,Alcides Vigo,Nana,,,normal,RSSSF
+2001-0146,Lawn Tennis,Percy Peralta,,,normal,RSSSF
+2001-0149,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2001-0149,Olímpico San Luis,Franco Silvestri,,,normal,RSSSF
+2001-0149,Olímpico San Luis,Javier Espejo,,,normal,RSSSF
+2001-0152,Unión Huaral,Luis Hoyos,,,normal,RSSSF
+2001-0152,Deportivo Municipal,Germán Pinillos,,,normal,RSSSF
+2001-0153,Alcides Vigo,Juan Hurtado,,,normal,RSSSF
+2001-0155,Lawn Tennis,Percy Peralta,,,normal,RSSSF
+2001-0155,Lawn Tennis,Marco Rodriguez,,,normal,RSSSF
+2001-0155,Lawn Tennis,Oscar Calvo,,,normal,RSSSF
+2001-0158,Virgen de Chapi,Antonio Meza Cuadra,,,normal,RSSSF
+2001-0158,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2001-0161,Alcides Vigo,Paul Reyes,,,normal,RSSSF
+2001-0161,Alcides Vigo,Gerónimo Severino 'Gegé',,,normal,RSSSF
+2001-0161,Virgen de Chapi,Wilder Galliquio,,,normal,RSSSF
+2001-0162,AELU,Eli Sánchez,,,normal,RSSSF
+2001-0162,AELU,Oscar Luque,,,normal,RSSSF
+2001-0162,Aurora Chancayllo,Humberto Farías,,,normal,RSSSF
+2001-0162,Aurora Chancayllo,Miguel Ronceros,,,normal,RSSSF
+2001-0163,Lawn Tennis,Gilberto Cruz,,,normal,RSSSF
+2001-0163,Lawn Tennis,Oscar Calvo,,,normal,RSSSF
+2001-0163,Deportivo Municipal,Juan Guzmán,,,normal,RSSSF
+2001-0165,Bella Esperanza,Carlos García,,,normal,RSSSF
+2001-0165,América Cochahuayco,Ronny Pérez,,,normal,RSSSF
+2001-0166,Olímpico Somos Perú,Nilton Valdelomar,,,normal,RSSSF
+2001-0171,Unión Huaral,David Solari,,,normal,RSSSF
+2001-0172,Hijos de Yurimaguas,Enrique Caldas,,,normal,RSSSF
+2001-0172,AELU,Oscar Luque,,,normal,RSSSF
+2001-0172,AELU,Walter Pereyra,,,normal,RSSSF
+2001-0173,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2001-0173,América Cochahuayco,Manuel Corrales,,,normal,RSSSF
+2001-0173,América Cochahuayco,Juan Cominges,,,normal,RSSSF
+2001-0174,Virgen de Chapi,Antonio Meza Cuadra,,,normal,RSSSF
+2001-0174,Sporting Cristal (reservas),Jesus Reyes,,,normal,RSSSF
+2001-0174,Sporting Cristal (reservas),Joel Herrera,,,normal,RSSSF
+2001-0175,Olímpico Somos Perú,Miguel Perez Reyes,,,normal,RSSSF
+2001-0175,Deportivo Municipal,Pavel Villavicencio,,,normal,RSSSF
+2001-0175,Deportivo Municipal,Alfredo Carmona,,,normal,RSSSF
+2001-0175,Deportivo Municipal,Paulo Hurtado,,,normal,RSSSF
+2001-0175,Deportivo Municipal,Jerry Tamashiro,,,normal,RSSSF
+2001-0176,Aurora Chancayllo,Humberto Farías,,,normal,RSSSF
+2001-0176,Aurora Chancayllo,Richard Palomares,,,normal,RSSSF
+2001-0176,Lawn Tennis,Oscar Calvo,,,normal,RSSSF
+2001-0176,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2001-0178,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2001-0182,Virgen de Chapi,Edwin Solano,,,normal,RSSSF
+2001-0185,Deportivo Aviación,Roberto Reyna,,,normal,RSSSF
+2001-0185,Alcides Vigo,Jackson Limo,,,normal,RSSSF
+2001-0186,Coopsol,Carlos Soto,,,normal,RSSSF
+2001-0187,Bella Esperanza,Renzo Benavides,,,normal,RSSSF
+2001-0187,Sporting Cristal (reservas),Alejandro Fajardo,,,normal,RSSSF
+2001-0190,Virgen de Chapi,Wilder Galliquio,,,normal,RSSSF
+2001-0190,Virgen de Chapi,Omar Cuya,,,normal,RSSSF
+2001-0190,Virgen de Chapi,Antonio Meza Cuadra,,,normal,RSSSF
+2001-0190,Aurora Chancayllo,Felix Sifuentes,,,normal,RSSSF
+2001-0190,Aurora Chancayllo,Richard Palomares,,,normal,RSSSF
+2001-0193,Deportivo Municipal,Elías Drago,,,normal,RSSSF
+2001-0193,Bella Esperanza,Mauricio Montes,,,normal,RSSSF
+2001-0194,AELU,César Doig,,,normal,RSSSF
+2001-0195,Alcides Vigo,Christian Caloggero,,,normal,RSSSF
+2001-0197,Lawn Tennis,Héctor Castro,,,normal,RSSSF
+2001-0197,Universidad San Marcos,Humberto Bolívar,,,normal,RSSSF
+2001-0200,Aurora Chancayllo,Miguel Ronceros,,,normal,RSSSF
+2001-0200,Guardia Republicana,Luis Becerra,,,normal,RSSSF
+2001-0201,Hijos de Yurimaguas,Francisco Melgar,,,normal,RSSSF
+2001-0202,Coopsol,Juan Pérez,,,normal,RSSSF
+2001-0203,Universidad San Marcos,Jesus Garcia,,,normal,RSSSF
+2001-0203,Universidad San Marcos,Ronald Garay,,,normal,RSSSF
+2001-0203,Olímpico Somos Perú,Jorge Ramirez,,,normal,RSSSF
+2001-0206,América Cochahuayco,Manuel Corrales,,,normal,RSSSF
+2001-0206,AELU,Oscar Luque,,,normal,RSSSF
+2001-0207,Lawn Tennis,Luiggi Flores,,,normal,RSSSF
+2001-0208,Alcides Vigo,Juan Hurtado,,,normal,RSSSF
+2001-0208,Alcides Vigo,Geronimo Severino 'Gegé',,,normal,RSSSF
+2001-0208,Alcides Vigo,Fabio Policarpio,,,normal,RSSSF
+2001-0209,Olímpico Somos Perú,Edwin Gordon,,,normal,RSSSF
+2001-0209,Unión Huaral,Walter Machaca,,,normal,RSSSF
+2001-0210,AELU,Oscar Luque,,,normal,RSSSF
+2001-0211,América Cochahuayco,Juan Cominges,,,normal,RSSSF
+2001-0213,Bella Esperanza,Javier Lovera,,,normal,RSSSF
+2001-0215,Virgen de Chapi,Hernán Renguifo,,,normal,RSSSF
+2001-0215,Universidad San Marcos,Ronald Garay,,,normal,RSSSF
+2001-0215,Universidad San Marcos,Angel Flores,,,normal,RSSSF
+2001-0216,Aurora Chancayllo,Daniel Buleje,,,normal,RSSSF
+2001-0216,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2001-0216,Deportivo Aviación,Ricardo Loayza,,,normal,RSSSF
+2001-0217,Deportivo Aviación,Roberto Reyna,,,normal,RSSSF
+2001-0217,Hijos de Yurimaguas,Paolo Rojas,,,normal,RSSSF
+2001-0219,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
+2001-0219,Alcides Vigo,Italo Flores,,,normal,RSSSF
+2001-0220,Universidad San Marcos,Nicolas Nieri,,,normal,RSSSF
+2001-0220,Universidad San Marcos,Jesus Garcia,,,normal,RSSSF
+2001-0220,Guardia Republicana,Juan Carrillo,,,normal,RSSSF
+2001-0220,Guardia Republicana,Carlos Luperdi,,,normal,RSSSF
+2001-0220,Guardia Republicana,Luis Becerra,,,normal,RSSSF
+2001-0220,Guardia Republicana,Luis Vega,,,normal,RSSSF
+2001-0222,América Cochahuayco,Diego Bustamante,,,normal,RSSSF
+2001-0222,Lawn Tennis,Marco Rodriguez,,,normal,RSSSF
+2001-0223,Coopsol,Julio Quinteros,,,normal,RSSSF
+2001-0224,Unión Huaral,Julio Melgar,,,normal,RSSSF
+2001-0224,Unión Huaral,Walter Machaca,,,normal,RSSSF
+2001-0224,Unión Huaral,Jair Fernández,,,normal,RSSSF
+2001-0224,Virgen de Chapi,Antonio Meza Cuadra,,,normal,RSSSF
+2001-0225,Olímpico Somos Perú,Roger Quijandría,,,normal,RSSSF
+2001-0225,Lawn Tennis,Christian Burga,,,normal,RSSSF
+2001-0225,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2001-0226,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2001-0226,Deportivo Aviación,Alejandro Fajardo,,,normal,RSSSF
+2001-0228,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
+2001-0228,Alcides Vigo,Juan Hurtado,,,normal,RSSSF
+2001-0228,Alcides Vigo,Paul Reyes,,,normal,RSSSF
+2001-0229,Virgen de Chapi,David Mauricio,,,normal,RSSSF
+2001-0229,AELU,Oscar Luque,,,normal,RSSSF
+2001-0230,Unión Huaral,Robert León,,,normal,RSSSF
+2001-0231,Deportivo Municipal,Edson Arguedas,,,normal,RSSSF
+2001-0231,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2001-0231,América Cochahuayco,Percy Lozada,,,normal,RSSSF
+2001-0231,América Cochahuayco,Luis Bernal,,,normal,RSSSF
+2001-0235,Deportivo Municipal,Joel Jabiles,,,normal,RSSSF
+2001-0235,Aurora Chancayllo,Felix Sifuentes,,,normal,RSSSF
+2001-0236,América Cochahuayco,Daniel Maldonado,,,normal,RSSSF
+2001-0236,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2001-0236,Olímpico Somos Perú,Julio Montes,,,normal,RSSSF
+2001-0237,Coopsol,Victor Vivanco,,,normal,RSSSF
+2001-0238,Guardia Republicana,Ismael Pellegrini,,,normal,RSSSF
+2001-0239,Bella Esperanza,Luis Montalbán,,,normal,RSSSF
+2001-0239,Bella Esperanza,Luis Caldas,,,normal,RSSSF
+2001-0241,Deportivo Wanka,Jorge Ramirez,99,,normal,RSSSF
+2002-0001,Guardia Republicana,Luis Becerra,,,normal,RSSSF
+2002-0001,Guardia Republicana,Luis Becerra,,,normal,RSSSF
+2002-0001,Guardia Republicana,Clifford Seminario,,,normal,RSSSF
+2002-0001,Guardia Republicana,Clifford Seminario,,,normal,RSSSF
+2002-0001,Guardia Republicana,Clifford Seminario,,,normal,RSSSF
+2002-0001,Guardia Republicana,Clifford Seminario,,,normal,RSSSF
+2002-0001,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
+2002-0001,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
+2002-0001,Lawn Tennis,Juan Pablo Hurtado,,,normal,RSSSF
+2002-0002,Sporting Cristal (reservas),Jesús Sota,,,normal,RSSSF
+2002-0002,Sporting Cristal (reservas),Carlo Calcina,,,normal,RSSSF
+2002-0003,Deportivo Aviación,Wilkin Cavero,,,normal,RSSSF
+2002-0003,Deportivo Municipal,Nilson Alvarez,,,normal,RSSSF
+2002-0004,Unión Huaral,Aldo Reyes,,,normal,RSSSF
+2002-0004,Unión Huaral,César Doig,,,normal,RSSSF
+2002-0004,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0004,Unión Huaral,Julio Melgar,,,normal,RSSSF
+2002-0004,Unión Huaral,Julio Melgar,,,normal,RSSSF
+2002-0005,América Cochahuayco,Manuel Corrales,,,normal,RSSSF
+2002-0005,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
+2002-0005,Universidad San Marcos,Javier Cueto,,,normal,RSSSF
+2002-0005,Universidad San Marcos,Ronald Garay,,,normal,RSSSF
+2002-0006,Alcides Vigo,César Riega,,,normal,RSSSF
+2002-0007,Somos Aduanas,Jaime Mosquera,,,normal,RSSSF
+2002-0007,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
+2002-0007,Defensor Villa del Mar,Héctor Gallardo,,,normal,RSSSF
+2002-0007,Defensor Villa del Mar,José Luque,,,normal,RSSSF
+2002-0008,AELU,Danfer Doig,,,normal,RSSSF
+2002-0008,AELU,Daniel Oyakawa,,,normal,RSSSF
+2002-0008,Virgen de Chapi,Edwin Solano,,,normal,RSSSF
+2002-0008,Virgen de Chapi,Julio Chang,,,normal,RSSSF
+2002-0009,Deportivo Aviación,Héctor Flores,,,normal,RSSSF
+2002-0009,Deportivo Aviación,José Pássara,,,normal,RSSSF
+2002-0009,Alcides Vigo,César Riega,,,normal,RSSSF
+2002-0010,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
+2002-0010,Olímpico Somos Perú,Frank Vega,,,normal,RSSSF
+2002-0010,Sporting Cristal (reservas),Alexander Fajardo,,,normal,RSSSF
+2002-0010,Sporting Cristal (reservas),Carlo Calcina,,,normal,RSSSF
+2002-0011,Somos Aduanas,Pedro Yarmas,,,normal,RSSSF
+2002-0011,Somos Aduanas,Víctor Grados,,,normal,RSSSF
+2002-0015,Defensor Villa del Mar,Luis Canelo,,,normal,RSSSF
+2002-0015,Defensor Villa del Mar,José Luque,,,normal,RSSSF
+2002-0016,Unión Huaral,Julio Melgar,,,normal,RSSSF
+2002-0016,Unión Huaral,Robert León,,,normal,RSSSF
+2002-0017,Alcides Vigo,Gerardo Bravo,,,normal,RSSSF
+2002-0017,Deportivo Municipal,Víctor Reyes,,,normal,RSSSF
+2002-0017,Deportivo Municipal,Rodrigo Cáceres,,,normal,RSSSF
+2002-0027,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2002-0033,AELU,Guillermo La Rosa,,,normal,RSSSF
+2002-0033,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0033,Unión Huaral,Aldo Reyes,,,normal,RSSSF
+2002-0042,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
+2002-0042,Olímpico Somos Perú,Luis Ulloa,,,contra,RSSSF
+2002-0042,Lawn Tennis,Jorge Menéndez,,,normal,RSSSF
+2002-0044,Sporting Cristal (reservas),Manuel Gutiérrez,,,normal,RSSSF
+2002-0044,Somos Aduanas,Paulo Santolalla,,,normal,RSSSF
+2002-0047,Coopsol,Carlos Tapia,,,normal,RSSSF
+2002-0048,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0048,Unión Huaral,Aldo Reyes,,,normal,RSSSF
+2002-0048,Unión Huaral,Oscar Luque,,,normal,RSSSF
+2002-0048,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2002-0048,Defensor Villa del Mar,Ricardo Ronceros,,,normal,RSSSF
+2002-0049,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2002-0049,Lawn Tennis,Percy Peralta,,,normal,RSSSF
+2002-0049,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
+2002-0049,Deportivo Aviación,Wilkin Cavero,,,normal,RSSSF
+2002-0049,Deportivo Aviación,Andy Salinas,,,normal,RSSSF
+2002-0049,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2002-0050,Universidad San Marcos,Luis Altamirano,,,normal,RSSSF
+2002-0050,Alcides Vigo,Renzo Benavides,,,normal,RSSSF
+2002-0051,Unión Huaral,Oscar Luque,,,normal,RSSSF
+2002-0051,Unión Huaral,Aldo Reyes,,,normal,RSSSF
+2002-0056,Defensor Villa del Mar,Hernán Alemán,,,normal,RSSSF
+2002-0056,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
+2002-0056,Defensor Villa del Mar,Ricardo Ronceros,,,normal,RSSSF
+2002-0056,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2002-0058,Guardia Republicana,Luis Becerra,,,normal,RSSSF
+2002-0059,Somos Aduanas,Víctor Cárdenas,,,normal,RSSSF
+2002-0059,Somos Aduanas,César Hurtado,,,normal,RSSSF
+2002-0059,Virgen de Chapi,Edwin Solano,,,normal,RSSSF
+2002-0060,Alcides Vigo,Javier Lovera,,,normal,RSSSF
+2002-0060,Alcides Vigo,José Ovidio,,,normal,RSSSF
+2002-0060,Alcides Vigo,Renzo Benavides,,,normal,RSSSF
+2002-0062,Sporting Cristal (reservas),Percy Manchego,,,normal,RSSSF
+2002-0062,Sporting Cristal (reservas),Guillermo Saco Vértiz,,,normal,RSSSF
+2002-0062,Sporting Cristal (reservas),Oscar del Portal,,,normal,RSSSF
+2002-0062,Sporting Cristal (reservas),Jesús Sota,,,normal,RSSSF
+2002-0062,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2002-0062,Universidad San Marcos,Luis Altamirano,,,normal,RSSSF
+2002-0063,Defensor Villa del Mar,José Luque,,,normal,RSSSF
+2002-0064,Unión Huaral,Paulo Ramos,,,normal,RSSSF
+2002-0068,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0068,Unión Huaral,David Solari,,,normal,RSSSF
+2002-0069,Bella Esperanza,Juan Cárdenas,,,normal,RSSSF
+2002-0069,Alcides Vigo,Fernando Campos,,,normal,RSSSF
+2002-0069,Alcides Vigo,Juan La Rosa,,,normal,RSSSF
+2002-0069,Alcides Vigo,Javier Lovera,,,normal,RSSSF
+2002-0069,Alcides Vigo,Carlos García,,,normal,RSSSF
+2002-0070,Deportivo Municipal,John Colán,,,normal,RSSSF
+2002-0071,Coopsol,Nilton Valdelomar,,,normal,RSSSF
+2002-0071,América Cochahuayco,Walter Morán,,,normal,RSSSF
+2002-0072,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2002-0072,Defensor Villa del Mar,Héctor Gallardo,,,normal,RSSSF
+2002-0072,Defensor Villa del Mar,Richard Chacón,,,normal,RSSSF
+2002-0072,Defensor Villa del Mar,José Luque,,,normal,RSSSF
+2002-0072,AELU,Danfer Doig,,,normal,RSSSF
+2002-0072,AELU,Luis Vegas,,,normal,RSSSF
+2002-0074,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2002-0075,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
+2002-0075,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2002-0076,Somos Aduanas,Hugo Balarezo,,,normal,RSSSF
+2002-0076,Somos Aduanas,Víctor Cárdenas,,,normal,RSSSF
+2002-0076,Somos Aduanas,J. Alvarez,,,normal,RSSSF
+2002-0076,Somos Aduanas,J. Alarcón,,,normal,RSSSF
+2002-0076,Lawn Tennis,Miguel Portocarrero,,,normal,RSSSF
+2002-0077,Deportivo Municipal,Walter Pereyra,,,normal,RSSSF
+2002-0077,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
+2002-0077,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2002-0081,Deportivo Aviación,Juan Carrillo,,,normal,RSSSF
+2002-0081,Deportivo Aviación,Roberto Reyna,,,normal,RSSSF
+2002-0081,Deportivo Aviación,Wilkin Cavero,,,normal,RSSSF
+2002-0081,América Cochahuayco,Eder Villavicencio,,,normal,RSSSF
+2002-0081,América Cochahuayco,Ronald Quintana,,,normal,RSSSF
+2002-0081,América Cochahuayco,Percy Lozada,,,normal,RSSSF
+2002-0081,América Cochahuayco,José Mendoza,,,normal,RSSSF
+2002-0082,AELU,Danfer Doig,,,normal,RSSSF
+2002-0086,Sporting Cristal (reservas),Oscar del Portal,,,normal,RSSSF
+2002-0087,Lawn Tennis,Diego Morales,,,normal,RSSSF
+2002-0087,Virgen de Chapi,Wilder Galliquio,,,normal,RSSSF
+2002-0087,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
+2002-0088,Alcides Vigo,Mauricio Bazalar,,,normal,RSSSF
+2002-0088,Alcides Vigo,Guillermo Guizasola,,,normal,RSSSF
+2002-0088,Alcides Vigo,Javier Lovera,,,normal,RSSSF
+2002-0088,Guardia Republicana,Harrison Romero,,,normal,RSSSF
+2002-0088,Guardia Republicana,Luis Becerra,,,normal,RSSSF
+2002-0089,Universidad San Marcos,Nicolás Nieri,,,normal,RSSSF
+2002-0089,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2002-0089,Lawn Tennis,Fredy Hurtado,,,normal,RSSSF
+2002-0090,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
+2002-0090,Virgen de Chapi,Carlos Baldo,,,normal,RSSSF
+2002-0091,Alcides Vigo,Javier Lovera,,,normal,RSSSF
+2002-0092,Sporting Cristal (reservas),Guillermo Saco Vértiz,,,normal,RSSSF
+2002-0093,Deportivo Municipal,Rodrigo Cáceres,,,normal,RSSSF
+2002-0094,AELU,Roberto Céspedes,,,normal,RSSSF
+2002-0094,AELU,Ricardo Rivera,,,normal,RSSSF
+2002-0094,AELU,Antonio Zubiate,,,normal,RSSSF
+2002-0094,Deportivo Aviación,Germán Pinillos,,,normal,RSSSF
+2002-0095,Unión Huaral,Alex Salinas,,,normal,RSSSF
+2002-0095,Unión Huaral,Juan Kanashiro,,,normal,RSSSF
+2002-0096,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2002-0097,Olímpico Somos Perú,Frank Vega,,,normal,RSSSF
+2002-0097,Coopsol,Ronald García,,,normal,RSSSF
+2002-0098,Guardia Republicana,James Zapata,,,normal,RSSSF
+2002-0098,Guardia Republicana,Harrinson Romero,,,normal,RSSSF
+2002-0098,Somos Aduanas,Dennis Reátegui,,,normal,RSSSF
+2002-0098,Somos Aduanas,Víctor Cárdenas,,,normal,RSSSF
+2002-0099,Sporting Cristal (reservas),Jeanpierre Moreno,,,normal,RSSSF
+2002-0100,Deportivo Aviación,Germán Pinillos,,,normal,RSSSF
+2002-0100,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2002-0100,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
+2002-0101,Bella Esperanza,James Ruiz,,,normal,RSSSF
+2002-0102,Alcides Vigo,Javier Lovera,,,normal,RSSSF
+2002-0105,Coopsol,Carlos Tapia,,,normal,RSSSF
+2002-0105,Coopsol,Ernesto Noriega,,,normal,RSSSF
+2002-0105,Coopsol,Ricardo Alvarado,,,normal,RSSSF
+2002-0105,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2002-0105,Deportivo Aviación,Alejandro Fajardo,,,normal,RSSSF
+2002-0106,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
+2002-0106,Virgen de Chapi,Wilder Galliquio,,,normal,RSSSF
+2002-0106,Virgen de Chapi,Edwin Solano,,,normal,RSSSF
+2002-0106,Virgen de Chapi,Joaquín Castrillón,,,normal,RSSSF
+2002-0106,Guardia Republicana,Julio Lurita,,,normal,RSSSF
+2002-0108,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2002-0108,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
+2002-0109,Deportivo Municipal,Nilson Alvarez,,,normal,RSSSF
+2002-0109,Olímpico Somos Perú,Miguel Pérez Reyes,,,normal,RSSSF
+2002-0109,Olímpico Somos Perú,Frank Vega,,,normal,RSSSF
+2002-0110,AELU,Antonio Zubiate,,,normal,RSSSF
+2002-0110,Sporting Cristal (reservas),Alexander Fajardo,,,normal,RSSSF
+2002-0110,Sporting Cristal (reservas),César Balbín,,,normal,RSSSF
+2002-0111,Defensor Villa del Mar,Víctor Arias,,,normal,RSSSF
+2002-0111,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2002-0111,Alcides Vigo,César Riega,,,normal,RSSSF
+2002-0113,Universidad San Marcos,Luis Altamirano,,,normal,RSSSF
+2002-0113,Universidad San Marcos,Guido Monteverde,,,normal,RSSSF
+2002-0115,Alcides Vigo,Javier Lovera,,,normal,RSSSF
+2002-0115,Coopsol,Ricardo Alvarado,,,normal,RSSSF
+2002-0115,Coopsol,Christian Sáenz,,,normal,RSSSF
+2002-0117,Deportivo Municipal,Edson Arguedas,,,normal,RSSSF
+2002-0119,Sporting Cristal (reservas),Guillermo Saco Vértiz,,,normal,RSSSF
+2002-0119,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
+2002-0119,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
+2002-0120,Unión Huaral,Alex Salinas,,,normal,RSSSF
+2002-0120,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0120,Unión Huaral,Oscar Luque,,,normal,RSSSF
+2002-0120,Lawn Tennis,Humberto Bolívar,,,normal,RSSSF
+2002-0120,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2002-0122,Alcides Vigo,Javier Lovera,,,normal,RSSSF
+2002-0122,Alcides Vigo,Carlos García,,,normal,RSSSF
+2002-0122,Alcides Vigo,Fredy Uribe,,,normal,RSSSF
+2002-0123,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2002-0124,Coopsol,Ricardo Talledo,,,normal,RSSSF
+2002-0124,Coopsol,Johny Bráñez,,,normal,RSSSF
+2002-0124,Sporting Cristal (reservas),César Balbín,,,normal,RSSSF
+2002-0124,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
+2002-0124,Sporting Cristal (reservas),Charlie Vicente,,,normal,RSSSF
+2002-0125,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2002-0125,América Cochahuayco,Daniel Maldonado,,,normal,RSSSF
+2002-0126,Bella Esperanza,Héctor Salazar,,,normal,RSSSF
+2002-0126,Unión Huaral,Richard Palomares,,,normal,RSSSF
+2002-0127,Deportivo Municipal,Efeayie Okorie,,,normal,RSSSF
+2002-0127,Deportivo Municipal,Rivelino Carassa,,,normal,RSSSF
+2002-0127,Deportivo Municipal,Maximiliano Montero,,,normal,RSSSF
+2002-0127,Deportivo Aviación,Juan Carrillo,,,normal,RSSSF
+2002-0129,Guardia Republicana,Carlos Luperdi,,,normal,RSSSF
+2002-0130,Somos Aduanas,Dennis Reátegui,,,normal,RSSSF
+2002-0131,Alcides Vigo,Juan Carrillo,,,normal,RSSSF
+2002-0133,Sporting Cristal (reservas),Jeanpierre Moreno,,,normal,RSSSF
+2002-0133,Sporting Cristal (reservas),Charlie Vicente,,,normal,RSSSF
+2002-0133,Sporting Cristal (reservas),César Balbín,,,normal,RSSSF
+2002-0133,Sporting Cristal (reservas),Bryan Bellini,,,normal,RSSSF
+2002-0134,América Cochahuayco,Daniel Maldonado,,,normal,RSSSF
+2002-0135,Defensor Villa del Mar,Roberto Rengifo,,,normal,RSSSF
+2002-0135,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
+2002-0135,Defensor Villa del Mar,José Luque,,,normal,RSSSF
+2002-0136,Unión Huaral,Aldo Reyes,,,normal,RSSSF
+2002-0136,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0136,Deportivo Municipal,Nilson Alvarez,,,normal,RSSSF
+2002-0137,Virgen de Chapi,Bruno Salas,,,normal,RSSSF
+2002-0138,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2002-0138,Sporting Cristal (reservas),César Balbín,,,normal,RSSSF
+2002-0138,Sporting Cristal (reservas),Charlie Vicente,,,normal,RSSSF
+2002-0138,Sporting Cristal (reservas),Gianmarco Loncharich,,,normal,RSSSF
+2002-0141,Lawn Tennis,Luis Portilla,,,normal,RSSSF
+2002-0141,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2002-0141,AELU,Humberto Arita,,,normal,RSSSF
+2002-0144,Unión Huaral,Paulo Ramos,,,normal,RSSSF
+2002-0145,Guardia Republicana,Christian Burga,,,normal,RSSSF
+2002-0145,Deportivo Municipal,Efeayie Okorie,,,normal,RSSSF
+2002-0145,Deportivo Municipal,John Colán,,,normal,RSSSF
+2002-0146,Virgen de Chapi,Julio Chau,,,normal,RSSSF
+2002-0146,Olímpico Somos Perú,Ricardo Barayvar,,,normal,RSSSF
+2002-0146,Olímpico Somos Perú,Miguel Pérez Reyes,,,normal,RSSSF
+2002-0147,América Cochahuayco,José Mendoza,,,normal,RSSSF
+2002-0147,América Cochahuayco,Daniel Maldonado,,,normal,RSSSF
+2002-0147,Unión Huaral,Paulo Ramos,,,normal,RSSSF
+2002-0153,Lawn Tennis,Percy Peralta,,,normal,RSSSF
+2002-0153,Coopsol,Ricardo Alvarado,,,normal,RSSSF
+2002-0154,Guardia Republicana,Carlos Soto,,,normal,RSSSF
+2002-0154,Guardia Republicana,José Sevillano,,,normal,RSSSF
+2002-0154,América Cochahuayco,César Díaz,,,normal,RSSSF
+2002-0154,América Cochahuayco,Raúl Robles,,,normal,RSSSF
+2002-0156,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2002-0158,Deportivo Municipal,Rivelino Carassa,,,normal,RSSSF
+2002-0159,Defensor Villa del Mar,Freddy Espinoza,,,normal,RSSSF
+2002-0159,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
+2002-0159,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
+2002-0160,AELU,Sergio Sifuentes,,,normal,RSSSF
+2002-0162,Universidad San Marcos,Tomás Reyes,,,normal,RSSSF
+2002-0162,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2002-0162,Deportivo Aviación,Juan Carrillo,,,normal,RSSSF
+2002-0162,Deportivo Aviación,Juan Sandy,,,normal,RSSSF
+2002-0164,Coopsol,Ricardo Alvarado,,,normal,RSSSF
+2002-0164,Coopsol,Jimmy Cuadros,,,normal,RSSSF
+2002-0164,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2002-0164,Bella Esperanza,Juan Cárdenas,,,normal,RSSSF
+2002-0164,Bella Esperanza,Martín García,,,normal,RSSSF
+2002-0165,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
+2002-0166,Deportivo Municipal,Pavel Villavicencio,,,normal,RSSSF
+2002-0167,Somos Aduanas,Alexander Alarcón,,,normal,RSSSF
+2002-0167,Sporting Cristal (reservas),César Balbín,,,normal,RSSSF
+2002-0167,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
+2002-0168,Defensor Villa del Mar,Ricardo Ronceros,,,normal,RSSSF
+2002-0168,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
+2002-0168,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0170,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2002-0170,Lawn Tennis,José Morales,,,normal,RSSSF
+2002-0170,Deportivo Aviación,Juan Sandy,,,normal,RSSSF
+2002-0170,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2002-0170,Deportivo Aviación,Juan Carrillo,,,normal,RSSSF
+2002-0171,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
+2002-0172,Alcides Vigo,Renzo Benavides,,,normal,RSSSF
+2002-0173,Deportivo Municipal,Carlos Neuhaus,,,normal,RSSSF
+2002-0173,Somos Aduanas,Moisés Chumpitaz,,,normal,RSSSF
+2002-0174,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
+2002-0174,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
+2002-0174,Virgen de Chapi,Félix Orellana,,,normal,RSSSF
+2002-0175,América Cochahuayco,Daniel Maldonado,,,normal,RSSSF
+2002-0175,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2002-0175,AELU,Antonio Zubiate,,,normal,RSSSF
+2002-0175,AELU,Roberto Céspedes,,,normal,RSSSF
+2002-0175,AELU,Eli Sánchez,,,normal,RSSSF
+2002-0176,Unión Huaral,Oscar Luque,,,normal,RSSSF
+2002-0176,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0176,Coopsol,Jimmy Cuadros,,,normal,RSSSF
+2002-0178,Bella Esperanza,Luis Canales,,,normal,RSSSF
+2002-0178,Deportivo Aviación,Ricardo Cano,,,normal,RSSSF
+2002-0179,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0182,Alcides Vigo,José Carranza,,,normal,RSSSF
+2002-0182,Alcides Vigo,Renzo Benavides,,,normal,RSSSF
+2002-0187,Sporting Cristal (reservas),Charlie Vicente,,,normal,RSSSF
+2002-0187,Sporting Cristal (reservas),Oscar del Portal,,,normal,RSSSF
+2002-0188,Coopsol,Miguel Pérez Reyes,,,normal,RSSSF
+2002-0190,AELU,Rivelino Muñoz,,,normal,RSSSF
+2002-0190,AELU,Roberto Céspedes,,,normal,RSSSF
+2002-0190,AELU,Eli Sánchez,,,normal,RSSSF
+2002-0190,AELU,Danfer Doig,,,normal,RSSSF
+2002-0191,Somos Aduanas,Juan Saavedra,,,normal,RSSSF
+2002-0191,Universidad San Marcos,Néstor Cambindo,,,normal,RSSSF
+2002-0192,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0193,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2002-0193,Somos Aduanas,Dennis Reátegui,,,normal,RSSSF
+2002-0196,Guardia Republicana,Angel Guerrero,,,normal,RSSSF
+2002-0197,Olímpico Somos Perú,Miguel Pérez Reyes,,,normal,RSSSF
+2002-0197,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
+2002-0198,Sporting Cristal (reservas),Héctor Salazar,,,contra,RSSSF
+2002-0198,Sporting Cristal (reservas),César Balbín,,,normal,RSSSF
+2002-0198,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
+2002-0198,Sporting Cristal (reservas),Charlie Vicente,,,normal,RSSSF
+2002-0198,Sporting Cristal (reservas),Oscar del Portal,,,normal,RSSSF
+2002-0198,Sporting Cristal (reservas),Jeanpierre Moreno,,,normal,RSSSF
+2002-0198,Bella Esperanza,Juan Cárdenas,,,normal,RSSSF
+2002-0199,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
+2002-0199,Deportivo Municipal,Rivelino Carassa,,,normal,RSSSF
+2002-0200,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0200,Unión Huaral,Ronny Díaz,,,normal,RSSSF
+2002-0200,Alcides Vigo,José Carranza,,,normal,RSSSF
+2002-0202,Somos Aduanas,Juan Saavedra,,,normal,RSSSF
+2002-0202,Somos Aduanas,Ismael Regalado,,,normal,RSSSF
+2002-0202,Somos Aduanas,Carlos Arana,,,normal,RSSSF
+2002-0202,Somos Aduanas,Néstor Morales,,,normal,RSSSF
+2002-0203,Sporting Cristal (reservas),Norbill Romero,,,normal,RSSSF
+2002-0203,Sporting Cristal (reservas),Eduardo Liza,,,normal,RSSSF
+2002-0203,Unión Huaral,Paulo Ramos,,,normal,RSSSF
+2002-0203,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0203,Unión Huaral,Richard Palomares,,,normal,RSSSF
+2002-0204,AELU,César Bellido,,,normal,RSSSF
+2002-0204,AELU,Juan Nakaya,,,normal,RSSSF
+2002-0204,Olímpico Somos Perú,Jorge Muchotrigo,,,normal,RSSSF
+2002-0204,Olímpico Somos Perú,Rodrigo Farfán,,,normal,RSSSF
+2002-0205,Virgen de Chapi,Christian Aranda,,,normal,RSSSF
+2002-0205,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
+2002-0205,Lawn Tennis,Miguel Pellny,,,normal,RSSSF
+2002-0206,América Cochahuayco,Daniel Maldonado,,,normal,RSSSF
+2002-0207,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
+2002-0207,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2002-0207,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2002-0209,Guardia Republicana,Carlos Soto,,,normal,RSSSF
+2002-0209,Guardia Republicana,Ismael Pellegrini,,,normal,RSSSF
+2002-0209,Guardia Republicana,Hugo Castillo,,,normal,RSSSF
+2002-0209,Sporting Cristal (reservas),Jeanpierre Moreno,,,normal,RSSSF
+2002-0209,Sporting Cristal (reservas),Charly Vicente,,,normal,RSSSF
+2002-0211,Lawn Tennis,Oscar Calvo,,,normal,RSSSF
+2002-0215,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
+2002-0216,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0216,Unión Huaral,Robert León,,,normal,RSSSF
+2002-0218,Coopsol,Marcelo Joao,,,normal,RSSSF
+2002-0218,Coopsol,Christian Sáenz,,,normal,RSSSF
+2002-0218,Olímpico Somos Perú,Ricardo Barayvar,,,normal,RSSSF
+2002-0219,Deportivo Municipal,Maximiliano Montero,,,normal,RSSSF
+2002-0219,Deportivo Municipal,Nilson Alvarez,,,normal,RSSSF
+2002-0219,Lawn Tennis,Diego Valdivia,,,normal,RSSSF
+2002-0219,Lawn Tennis,Fredy Hurtado,,,normal,RSSSF
+2002-0220,Somos Aduanas,Juan Saavedra,,,normal,RSSSF
+2002-0222,América Cochahuayco,Daniel Maldonado,,,normal,RSSSF
+2002-0223,Virgen de Chapi,Percy Chuquisengo,,,normal,RSSSF
+2002-0223,Unión Huaral,Oscar Luque,,,normal,RSSSF
+2002-0223,Unión Huaral,Ronny Díaz,,,normal,RSSSF
+2002-0224,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
+2002-0224,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
+2002-0224,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
+2002-0224,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2002-0226,Deportivo Aviación,Ricardo Cano,,,normal,RSSSF
+2002-0226,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2002-0226,Coopsol,Ricardo Talledo,,,normal,RSSSF
+2002-0226,Coopsol,Marcelo Joao,,,normal,RSSSF
+2002-0227,América Cochahuayco,Giancarlo Casas,,,normal,RSSSF
+2002-0227,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2002-0229,Olímpico Somos Perú,Jorge Muchotrigo,,,normal,RSSSF
+2002-0230,Sporting Cristal (reservas),Charly Vicente,,,normal,RSSSF
+2002-0230,Sporting Cristal (reservas),Guillermo Saco Vertiz,,,normal,RSSSF
+2002-0231,Alcides Vigo,Renzo Benavides,,,normal,RSSSF
+2002-0231,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
+2002-0232,Unión Huaral,Juan Aponte,,,normal,RSSSF
+2002-0233,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
+2002-0233,Deportivo Aviación,Paolo Joya,,,normal,RSSSF
+2002-0236,Lawn Tennis,Fredy Hurtado,,,normal,RSSSF
+2002-0236,Unión Huaral,César Goya,,,normal,RSSSF
+2002-0236,Unión Huaral,Ronald Saldaña,,,contra,RSSSF
+2002-0236,Unión Huaral,Julio Melgar,,,normal,RSSSF
+2002-0238,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
+2002-0239,Universidad San Marcos,Nicolás Nieri,,,normal,RSSSF
+2002-0239,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2002-0239,Guardia Republicana,Clifford Seminario,,,normal,RSSSF
+2002-0239,Guardia Republicana,Alfredo Saavedra,,,normal,RSSSF
+2002-0239,Guardia Republicana,Guillermo Cruzate,,,normal,RSSSF
+2002-0239,Guardia Republicana,Carlos Lupperdi,,,normal,RSSSF
+2002-0240,AELU,Danfer Doy,,,normal,RSSSF
+2002-0240,Somos Aduanas,Naoto Muramatsu,,,normal,RSSSF
+2002-0240,Somos Aduanas,Dennis Reátegui,,,normal,RSSSF
+2003-0001,Somos Aduanas,Juan Hurtado,,,normal,RSSSF
+2003-0001,Somos Aduanas,Pedro Yarmas,,,normal,RSSSF
+2003-0001,Somos Aduanas,Jesús Sayán,,,normal,RSSSF
+2003-0001,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0001,Deportivo Aviación,Roberto Barberena,,,normal,RSSSF
+2003-0002,Coopsol,Juan Coronado,,,normal,RSSSF
+2003-0002,Coopsol,Juan Coronado,,,normal,RSSSF
+2003-0002,Coopsol,Roberto Drago,,,normal,RSSSF
+2003-0002,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2003-0002,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2003-0003,Virgen de Chapi,Willy Ríos,,,normal,RSSSF
+2003-0003,Alcides Vigo,Carlos Zegarra,,,normal,RSSSF
+2003-0004,Sporting Cristal (reservas),Percy Manchego,,,normal,RSSSF
+2003-0005,AELU,Rivelino Muñoz,,,normal,RSSSF
+2003-0005,AELU,Juan Kanashiro,,,normal,RSSSF
+2003-0005,AELU,Juan Kanashiro,,,normal,RSSSF
+2003-0005,Olímpico Somos Perú,Eli Sánchez,,,normal,RSSSF
+2003-0006,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
+2003-0007,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
+2003-0007,La Peña Sporting,Juan Luna,,,normal,RSSSF
+2003-0008,AELU,Juan Carlos Kanashiro,,,normal,RSSSF
+2003-0010,América Cochahuayco,Danny Rojas,,,normal,RSSSF
+2003-0010,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
+2003-0011,Deportivo Aviación,Jonathan Urquía,,,normal,RSSSF
+2003-0011,Deportivo Aviación,Jonathan Urquía,,,normal,RSSSF
+2003-0011,Deportivo Municipal,Carlos Lupperdi,,,normal,RSSSF
+2003-0011,Deportivo Municipal,Juan Sandy,,,normal,RSSSF
+2003-0012,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
+2003-0012,Defensor Villa del Mar,Willy Ríos,,,contra,RSSSF
+2003-0012,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2003-0013,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0013,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0014,La Peña Sporting,Juan Luna,,,normal,RSSSF
+2003-0014,La Peña Sporting,Hernán Alemán,,,normal,RSSSF
+2003-0014,Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0015,Deportivo Municipal,Jair Vásquez,,,normal,RSSSF
+2003-0015,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2003-0017,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
+2003-0017,Defensor Villa del Mar,César Goya,,,normal,RSSSF
+2003-0017,Defensor Villa del Mar,César Goya,,,normal,RSSSF
+2003-0017,Defensor Villa del Mar,Rafael Farfán,,,normal,RSSSF
+2003-0018,Sporting Cristal (reservas),Percy Manchego,,,normal,RSSSF
+2003-0018,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
+2003-0018,Sporting Cristal (reservas),Norbill Romero,,,normal,RSSSF
+2003-0018,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2003-0019,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0019,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
+2003-0019,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
+2003-0020,Coopsol,Wilmer Carrillo,,,normal,RSSSF
+2003-0020,Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2003-0020,Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0021,La Peña Sporting,Juan Luna,,,normal,RSSSF
+2003-0021,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0023,Defensor Villa del Mar,José Luque,,,normal,RSSSF
+2003-0023,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
+2003-0024,AELU,Humberto Ortiz,,,normal,RSSSF
+2003-0024,Deportivo Municipal,Luis Montalbán,,,normal,RSSSF
+2003-0027,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2003-0028,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
+2003-0028,Sporting Cristal (reservas),Gianmarco Loncharich,,,normal,RSSSF
+2003-0028,AELU,Jacobo Eskenazi,,,normal,RSSSF
+2003-0028,AELU,Danfer Doy,,,normal,RSSSF
+2003-0028,AELU,José Reyes,,,normal,RSSSF
+2003-0029,América Cochahuayco,Rully García,,,normal,RSSSF
+2003-0029,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
+2003-0029,Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2003-0029,Coopsol,Wilmer Carrillo,,,normal,RSSSF
+2003-0029,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0030,Olímpico Somos Perú,Eli Sánchez,,,normal,RSSSF
+2003-0032,AELU,Juan Kanashiro,,,normal,RSSSF
+2003-0036,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2003-0037,Sporting Cristal (reservas),Enrique Ismodes,,,normal,RSSSF
+2003-0037,Sporting Cristal (reservas),Percy Manchego,,,normal,RSSSF
+2003-0038,AELU,Sergio Sifuentes,,,normal,RSSSF
+2003-0039,Deportivo Municipal,Victor Illescas,,,normal,RSSSF
+2003-0039,Deportivo Municipal,Manuel Davila,,,normal,RSSSF
+2003-0039,Deportivo Municipal,Pavel Villavicencio,,,normal,RSSSF
+2003-0039,Deportivo Municipal,Juan Sandy,,,normal,RSSSF
+2003-0039,Deportivo Municipal,Carlos Lupperdi,,,normal,RSSSF
+2003-0040,La Peña Sporting,José Carranza,,,normal,RSSSF
+2003-0042,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0042,Coopsol,Eddy Carazas,,,normal,RSSSF
+2003-0043,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2003-0043,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
+2003-0043,Sporting Cristal (reservas),Jesús Sota,,,normal,RSSSF
+2003-0044,Olímpico Somos Perú,Giovanni Asencios,,,normal,RSSSF
+2003-0044,Olímpico Somos Perú,Giovanni Asencios,,,normal,RSSSF
+2003-0044,Olímpico Somos Perú,Giovanni Asencios,,,normal,RSSSF
+2003-0044,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0045,Defensor Villa del Mar,César Goya,,,normal,RSSSF
+2003-0046,La Peña Sporting,William Cámere,,,normal,RSSSF
+2003-0046,La Peña Sporting,Ismael Pereda,,,normal,RSSSF
+2003-0046,La Peña Sporting,Ricardo Pérez,,,normal,RSSSF
+2003-0049,Olímpico Somos Perú,Luis Ojeda,,,normal,RSSSF
+2003-0049,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
+2003-0049,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
+2003-0049,Somos Aduanas,Iván Yarmas,,,normal,RSSSF
+2003-0049,Somos Aduanas,Jesús Sayán,,,normal,RSSSF
+2003-0050,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2003-0050,Sporting Cristal (reservas),Jonathan Casas,,,normal,RSSSF
+2003-0050,Alcides Vigo,Oscar Queirolo,,,normal,RSSSF
+2003-0051,Deportivo Aviación,Alejandro Fajardo,,,normal,RSSSF
+2003-0051,Deportivo Aviación,Alejandro Fajardo,,,normal,RSSSF
+2003-0051,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
+2003-0053,AELU,Juan Kanashiro,,,normal,RSSSF
+2003-0053,AELU,César Bellido,,,normal,RSSSF
+2003-0053,AELU,Juan Nakaya,,,normal,RSSSF
+2003-0053,La Peña Sporting,Jorge Chávez,,,normal,RSSSF
+2003-0053,La Peña Sporting,Miguel Chui,,,normal,RSSSF
+2003-0054,Deportivo Municipal,Aldo Reyes,,,normal,RSSSF
+2003-0055,Somos Aduanas,Jesús Sayán,,,normal,RSSSF
+2003-0055,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0055,Coopsol,Víctor Anchante,,,normal,RSSSF
+2003-0055,Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0055,Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0056,Deportivo Municipal,Víctor Illescas,,,normal,RSSSF
+2003-0056,Deportivo Municipal,Juan Carlos Sandy,,,normal,RSSSF
+2003-0056,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0058,Universidad San Marcos,Andy Pando,,,normal,RSSSF
+2003-0059,Virgen de Chapi,Max Turque,,,normal,RSSSF
+2003-0059,AELU,Danfer Doy,,,normal,RSSSF
+2003-0059,AELU,Juan Kanashiro,,,normal,RSSSF
+2003-0060,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2003-0060,Sporting Cristal (reservas),Norbill Romero,,,normal,RSSSF
+2003-0061,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0061,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0062,Sporting Cristal (reservas),Jose Moisela,,,normal,RSSSF
+2003-0062,Sporting Cristal (reservas),Isaac Ponte,,,normal,RSSSF
+2003-0062,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0062,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0062,Olímpico Somos Perú,Dither Mori,,,normal,RSSSF
+2003-0063,La Peña Sporting,Ismael Pereda,,,normal,RSSSF
+2003-0063,La Peña Sporting,Javier Lovera,,,normal,RSSSF
+2003-0063,Virgen de Chapi,Humberto Arizaga,,,normal,RSSSF
+2003-0064,Universidad San Marcos,Carlos García,,,normal,RSSSF
+2003-0065,AELU,Jacobo Eskenazi,,,normal,RSSSF
+2003-0065,AELU,Juan Kanashiro,,,normal,RSSSF
+2003-0065,AELU,Danfer Doy,,,normal,RSSSF
+2003-0066,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2003-0067,Sporting Cristal (reservas),Percy Manchego,,,normal,RSSSF
+2003-0067,Coopsol,Wilmer Carrillo,,,normal,RSSSF
+2003-0068,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0068,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0068,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0068,Olímpico Somos Perú,Hugo Castillo,,,normal,RSSSF
+2003-0068,Deportivo Aviación,Bruno Muñoz,,,normal,RSSSF
+2003-0069,AELU,Danfer Doy,,,normal,RSSSF
+2003-0070,Deportivo Municipal,Jonathan Ormeño,,,normal,RSSSF
+2003-0070,Deportivo Municipal,Carlos Lupperdi,,,normal,RSSSF
+2003-0070,Deportivo Municipal,Aldo Reyes,,,normal,RSSSF
+2003-0071,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
+2003-0071,La Peña Sporting,Jorge Chavez,,,normal,RSSSF
+2003-0071,La Peña Sporting,Raul Penalillo,,,normal,RSSSF
+2003-0071,La Peña Sporting,Raul Otero,,,normal,RSSSF
+2003-0071,La Peña Sporting,Ricardo Perez,,,normal,RSSSF
+2003-0072,Defensor Villa del Mar,Richard Chacón,,,normal,RSSSF
+2003-0072,Universidad San Marcos,Nicolás Nieri,,,normal,RSSSF
+2003-0073,Somos Aduanas,Víctor Cárdenas,,,normal,RSSSF
+2003-0073,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2003-0073,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2003-0074,La Peña Sporting,Ricardo Pérez,,,normal,RSSSF
+2003-0074,Alcides Vigo,Ricardo Loayza,,,normal,RSSSF
+2003-0074,Alcides Vigo,Ricardo Loayza,,,normal,RSSSF
+2003-0075,Coopsol,Eddy Carazas,,,normal,RSSSF
+2003-0075,Coopsol,Luis Bello,,,normal,RSSSF
+2003-0075,Coopsol,Wilmer Carrillo,,,normal,RSSSF
+2003-0076,América Cochahuayco,Willy Rivas,,,normal,RSSSF
+2003-0077,Universidad San Marcos,Carlos García,,,normal,RSSSF
+2003-0077,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0077,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0079,Alcides Vigo,Fredy Uribe,,,normal,RSSSF
+2003-0079,Alcides Vigo,José Vela,,,normal,RSSSF
+2003-0079,Virgen de Chapi,Max Turque,,,normal,RSSSF
+2003-0079,Virgen de Chapi,Roger Medina,,,normal,RSSSF
+2003-0080,Deportivo Aviación,Percy Montoya,,,normal,RSSSF
+2003-0080,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0080,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0080,Somos Aduanas,Iván Yarmas,,,normal,RSSSF
+2003-0081,Coopsol,Víctor Anchante,,,normal,RSSSF
+2003-0081,Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2003-0081,Coopsol,Luis Bello,,,normal,RSSSF
+2003-0082,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0082,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0082,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0082,AELU,Humberto Ortiz,,,normal,RSSSF
+2003-0083,Sporting Cristal (reservas),Enrique Ismodes,,,normal,RSSSF
+2003-0083,Sporting Cristal (reservas),Enrique Ismodes,,,normal,RSSSF
+2003-0083,Sporting Cristal (reservas),Charly Vicente,,,normal,RSSSF
+2003-0083,Sporting Cristal (reservas),Isaac Pontes,,,normal,RSSSF
+2003-0084,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
+2003-0084,Defensor Villa del Mar,César Goya,,,normal,RSSSF
+2003-0085,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0085,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0085,Somos Aduanas,Víctor Cárdenas,,,normal,RSSSF
+2003-0085,Universidad San Marcos,Jorge Lozano,,,normal,RSSSF
+2003-0086,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
+2003-0088,Alcides Vigo,Edgar Palma,,,normal,RSSSF
+2003-0089,AELU,Rivelino Muñoz,,,normal,RSSSF
+2003-0089,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0089,Coopsol,Jimmy Cuadros,,,normal,RSSSF
+2003-0090,Defensor Villa del Mar,César Goya,,,normal,RSSSF
+2003-0091,Coopsol,Eddy Carazas,,,normal,RSSSF
+2003-0092,Deportivo Aviación,Bruno Muñoz,,,normal,RSSSF
+2003-0093,Virgen de Chapi,Guillermo Contreras,,,normal,RSSSF
+2003-0094,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2003-0095,AELU,Carlos León,,,normal,RSSSF
+2003-0096,Defensor Villa del Mar,Rafael Farfán,,,normal,RSSSF
+2003-0096,Defensor Villa del Mar,César Goya,,,normal,RSSSF
+2003-0096,Defensor Villa del Mar,Carlos Flores,,,normal,RSSSF
+2003-0096,Defensor Villa del Mar,Ricardo Ronceros,,,normal,RSSSF
+2003-0096,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
+2003-0097,La Peña Sporting,José Carranza,,,normal,RSSSF
+2003-0097,La Peña Sporting,Ismael Pereda,,,normal,RSSSF
+2003-0098,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
+2003-0098,Sporting Cristal (reservas),Paolo Benfenatti,,,normal,RSSSF
+2003-0100,AELU,Roberto Céspedes,,,normal,RSSSF
+2003-0101,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
+2003-0101,América Cochahuayco,Willy Ríos,,,normal,RSSSF
+2003-0101,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0102,Alcides Vigo,Ricardo Loayza,,,normal,RSSSF
+2003-0102,Alcides Vigo,José Vela,,,normal,RSSSF
+2003-0103,Virgen de Chapi,Omar Cuya,,,normal,RSSSF
+2003-0104,Universidad San Marcos,Jorge Lozano,,,normal,RSSSF
+2003-0105,Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0105,Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2003-0107,La Peña Sporting,Raúl Otero,,,normal,RSSSF
+2003-0107,La Peña Sporting,Jorge Chávez,,,normal,RSSSF
+2003-0107,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2003-0107,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2003-0107,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2003-0107,Deportivo Municipal,Franco Silvestri,,,normal,RSSSF
+2003-0109,Sporting Cristal (reservas),Martín Gutiérrez,,,normal,RSSSF
+2003-0109,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2003-0110,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2003-0112,América Cochahuayco,Orlando Contreras,,,normal,RSSSF
+2003-0113,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0114,Coopsol,Jose Fernandez,,,normal,RSSSF
+2003-0114,Coopsol,Víctor Anchante,,,normal,RSSSF
+2003-0115,Somos Aduanas,Augusto Yufra,,,normal,RSSSF
+2003-0115,Somos Aduanas,Augusto Yufra,,,normal,RSSSF
+2003-0115,Somos Aduanas,Pedro Yarmas,,,normal,RSSSF
+2003-0115,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0115,Alcides Vigo,Víctor Cotito,,,normal,RSSSF
+2003-0115,Alcides Vigo,José Vela,,,normal,RSSSF
+2003-0116,Sporting Cristal (reservas),Norbill Romero,,,normal,RSSSF
+2003-0116,Sporting Cristal (reservas),Diego Martínez,,,normal,RSSSF
+2003-0117,AELU,José Reyes,,,normal,RSSSF
+2003-0117,AELU,Ricardo Agena,,,normal,RSSSF
+2003-0117,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2003-0117,Universidad San Marcos,Israel Hidalgo,,,normal,RSSSF
+2003-0118,La Peña Sporting,Michael Garay,,,normal,RSSSF
+2003-0118,La Peña Sporting,Miguel Chui,,,normal,RSSSF
+2003-0119,América Cochahuayco,José Pujada,,,normal,RSSSF
+2003-0119,Deportivo Municipal,Franco Silvestri,,,normal,RSSSF
+2003-0119,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2003-0119,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2003-0120,Defensor Villa del Mar,Cesar Goya,,,normal,RSSSF
+2003-0121,Olímpico Somos Perú,Juan Saavedra,,,normal,RSSSF
+2003-0121,Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0121,Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2003-0122,Deportivo Aviación,Christopher Buitrón,,,normal,RSSSF
+2003-0123,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
+2003-0123,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2003-0124,Deportivo Municipal,Franco Silvestri,,,normal,RSSSF
+2003-0124,Deportivo Municipal,Jonathan Ormeño,,,normal,RSSSF
+2003-0125,Sporting Cristal (reservas),Diego Martínez,,,normal,RSSSF
+2003-0125,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2003-0125,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
+2003-0125,Sporting Cristal (reservas),Paolo Benfenatti,,,normal,RSSSF
+2003-0125,Sporting Cristal (reservas),Paolo Benfenatti,,,normal,RSSSF
+2003-0125,Sporting Cristal (reservas),Isaac Pontes,,,normal,RSSSF
+2003-0126,Defensor Villa del Mar,Rafael Farfán,,,normal,RSSSF
+2003-0126,Defensor Villa del Mar,César Goya,,,normal,RSSSF
+2003-0126,Defensor Villa del Mar,Carlos Neuhaus,,,normal,RSSSF
+2003-0126,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0127,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
+2003-0127,América Cochahuayco,Christian Carrión,,,normal,RSSSF
+2003-0127,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2003-0127,Deportivo Aviación,José Fairclough,,,normal,RSSSF
+2003-0130,Alcides Vigo,Jonathan Camacho,,,normal,RSSSF
+2003-0130,Alcides Vigo,Victor Cotito,,,normal,RSSSF
+2003-0130,Alcides Vigo,Charly Figari,,,normal,RSSSF
+2003-0130,Alcides Vigo,Edgar Palma,,,normal,RSSSF
+2003-0130,Sporting Cristal (reservas),Isaac Pontes,,,normal,RSSSF
+2003-0131,Universidad San Marcos,Mauricio Joya,,,normal,RSSSF
+2003-0131,Universidad San Marcos,Ysrael Hidalgo,,,normal,RSSSF
+2003-0132,Deportivo Municipal,Giancarlo Soto,,,normal,RSSSF
+2003-0132,Deportivo Municipal,Víctor Illescas,,,normal,RSSSF
+2003-0132,Deportivo Municipal,Carlos Lupperdi,,,normal,RSSSF
+2003-0132,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
+2003-0132,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
+2003-0133,Deportivo Aviación,Alexander Fajardo,,,normal,RSSSF
+2003-0133,Alcides Vigo,Ricardo Loayza,,,normal,RSSSF
+2003-0134,Universidad San Marcos,Javier Cueto,,,normal,RSSSF
+2003-0134,Universidad San Marcos,Nicolás Nieri,,,normal,RSSSF
+2003-0134,América Cochahuayco,Hardy Ríos,,,normal,RSSSF
+2003-0136,Sporting Cristal (reservas),Percy Manchego,,,normal,RSSSF
+2003-0137,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0137,Coopsol,Paulo Zabárbulo,,,normal,RSSSF
+2003-0137,Somos Aduanas,Marco Jáuregui,,,normal,RSSSF
+2003-0138,AELU,Roberto Céspedes,,,normal,RSSSF
+2003-0138,Virgen de Chapi,Omar Cuya,,,normal,RSSSF
+2003-0140,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2003-0140,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2003-0141,Alcides Vigo,Ysrael Hidalgo,,,normal,RSSSF
+2003-0141,Alcides Vigo,Mauricio Joya,,,normal,RSSSF
+2003-0142,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
+2003-0143,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
+2003-0143,Deportivo Aviación,Paolo Joya,,,normal,RSSSF
+2003-0143,Deportivo Aviación,Herlen Solís,,,normal,RSSSF
+2003-0144,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
+2003-0144,La Peña Sporting,Jorge Chavez,,,normal,RSSSF
+2003-0144,La Peña Sporting,Jorge Chavez,,,normal,RSSSF
+2003-0145,Universidad San Marcos,Mauricio Joya,,,normal,RSSSF
+2003-0145,Defensor Villa del Mar,Luis Salhuana,,,normal,RSSSF
+2003-0145,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
+2003-0146,Deportivo Aviación,Alexander Fajardo,,,normal,RSSSF
+2003-0146,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
+2003-0146,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
+2003-0147,La Peña Sporting,José Sosa,,,normal,RSSSF
+2003-0148,AELU,Rafael Villanueva,,,normal,RSSSF
+2003-0148,Alcides Vigo,Charly Figari,,,normal,RSSSF
+2003-0148,Alcides Vigo,Edgar Palma,,,normal,RSSSF
+2003-0149,Somos Aduanas,Henry Colán,,,normal,RSSSF
+2003-0150,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0151,Coopsol,José Sevillano,,,normal,RSSSF
+2003-0151,Coopsol,Ismael Habrahamshon,,,normal,RSSSF
+2003-0151,Coopsol,Daniel Franco,,,normal,RSSSF
+2003-0151,Coopsol,Guillermo Vásquez,,,normal,RSSSF
+2003-0151,Coopsol,Rubén Paucar,,,normal,RSSSF
+2003-0155,Virgen de Chapi,Edwin Solano,,,normal,RSSSF
+2003-0156,Sporting Cristal (reservas),Bryan Belline,,,normal,RSSSF
+2003-0156,Sporting Cristal (reservas),Charlie Vicente,,,normal,RSSSF
+2003-0156,Somos Aduanas,José Ortiz,,,normal,RSSSF
+2004-0001,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2004-0001,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
+2004-0002,Unión de Campeones,Jaime La Torre,,,normal,RSSSF
+2004-0003,Sporting Cristal (reservas),Isaac Ponte,,,normal,RSSSF
+2004-0003,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0004,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
+2004-0004,Virgen de Chapi,Jean Subauste,,,normal,RSSSF
+2004-0005,Alcides Vigo,Charly Figari,,,normal,RSSSF
+2004-0005,La Peña Sporting,Manuel Caldas,,,normal,RSSSF
+2004-0005,La Peña Sporting,Manuel Caldas,,,normal,RSSSF
+2004-0006,Deportivo Municipal,Danny Lozano,,,normal,RSSSF
+2004-0006,Deportivo Municipal,Raúl Vera,,,normal,RSSSF
+2004-0007,Universidad San Marcos,Andy Pando,,,normal,RSSSF
+2004-0007,Universidad San Marcos,Javier Cueto,,,normal,RSSSF
+2004-0007,Universidad San Marcos,Carlos García,,,normal,RSSSF
+2004-0007,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
+2004-0007,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0007,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0008,Unión de Campeones,Víctor Balta,,,normal,RSSSF
+2004-0008,Unión de Campeones,Juan Vergara,,,normal,RSSSF
+2004-0008,Unión de Campeones,Jesús Rabanal,,,normal,RSSSF
+2004-0008,Unión de Campeones,Juan Collantes,,,normal,RSSSF
+2004-0008,Alcides Vigo,César Meneses,,,normal,RSSSF
+2004-0009,Somos Aduanas,Marco Saavedra,,,normal,RSSSF
+2004-0009,Somos Aduanas,Carlos Arana,,,normal,RSSSF
+2004-0009,Virgen de Chapi,Giancarlos Gómez,,,normal,RSSSF
+2004-0010,La Peña Sporting,Jair Fernández,,,normal,RSSSF
+2004-0010,La Peña Sporting,Juan Kanashiro,,,normal,RSSSF
+2004-0010,Sporting Cristal (reservas),Piero Casella,,,normal,RSSSF
+2004-0012,Olímpico Somos Perú,Jacinto Céspedes,,,normal,RSSSF
+2004-0012,Olímpico Somos Perú,Juan Saavedra,,,normal,RSSSF
+2004-0013,Sporting Cristal (reservas),Isaac Ponte,,,normal,RSSSF
+2004-0013,Sporting Cristal (reservas),Isaac Ponte,,,normal,RSSSF
+2004-0013,Unión de Campeones,Jesús Rabanal,,,normal,RSSSF
+2004-0013,Unión de Campeones,Francesco Carrasco,,,normal,RSSSF
+2004-0014,Deportivo Municipal,Manuel Davila,,,normal,RSSSF
+2004-0014,Deportivo Municipal,Joao Luperdi,,,normal,RSSSF
+2004-0014,Deportivo Municipal,Raul Vera,,,normal,RSSSF
+2004-0015,Universidad San Marcos,Andy Pando,,,normal,RSSSF
+2004-0016,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0016,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0016,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0016,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0016,Deportivo Aviación,Dagoberto Goyzueta,,,normal,RSSSF
+2004-0017,AELU,José Reyes,,,normal,RSSSF
+2004-0017,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
+2004-0019,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
+2004-0019,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
+2004-0019,Olímpico Somos Perú,Rodolfo Ojeda,,,normal,RSSSF
+2004-0019,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
+2004-0019,Somos Aduanas,Marco Saavedra,,,normal,RSSSF
+2004-0019,Somos Aduanas,Edwin Solano,,,normal,RSSSF
+2004-0020,Virgen de Chapi,Oscar Salinas,,,normal,RSSSF
+2004-0020,Virgen de Chapi,Oscar Salinas,,,normal,RSSSF
+2004-0021,AELU,José Reyes,,,normal,RSSSF
+2004-0022,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2004-0023,Unión de Campeones,Juan Vergara,,,normal,RSSSF
+2004-0024,Sporting Cristal (reservas),Enio Novoa,,,normal,RSSSF
+2004-0025,Somos Aduanas,Augusto Giufra,,,normal,RSSSF
+2004-0025,Somos Aduanas,Arnold Zuloaga,,,normal,RSSSF
+2004-0026,Sporting Cristal (reservas),Jonathan Casas,,,normal,RSSSF
+2004-0027,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
+2004-0027,Universidad San Marcos,Atilio Muente,,,normal,RSSSF
+2004-0027,Olímpico Somos Perú,Eli Sánchez,,,normal,RSSSF
+2004-0027,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0028,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0028,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0028,Unión de Campeones,Víctor Balta,,,normal,RSSSF
+2004-0028,Unión de Campeones,Jossue Pujada,,,normal,RSSSF
+2004-0029,La Peña Sporting,Manuel Caldas,,,normal,RSSSF
+2004-0029,La Peña Sporting,Manuel Caldas,,,normal,RSSSF
+2004-0029,Defensor Villa del Mar,Héctor Gallardo,,,normal,RSSSF
+2004-0029,Defensor Villa del Mar,Diego Acosta,,,normal,RSSSF
+2004-0030,Deportivo Municipal,Jacobo Eskenazi,,,normal,RSSSF
+2004-0030,Deportivo Municipal,Wilmer Ricardi,,,normal,RSSSF
+2004-0030,Deportivo Municipal,Juan Ricketts,,,normal,RSSSF
+2004-0031,Somos Aduanas,Miguel Llanfranco,,,normal,RSSSF
+2004-0031,Sporting Cristal (reservas),Jonathan Bravo,,,normal,RSSSF
+2004-0031,Sporting Cristal (reservas),Alberto Monar,,,normal,RSSSF
+2004-0032,AELU,Giancarlo Salinas,,,normal,RSSSF
+2004-0032,AELU,Giancarlo Salinas,,,normal,RSSSF
+2004-0032,AELU,Christian Cavero,,,normal,RSSSF
+2004-0032,La Peña Sporting,Manuel Caldas,,,normal,RSSSF
+2004-0033,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2004-0033,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0033,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0035,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
+2004-0035,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0035,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0036,Defensor Villa del Mar,Richard Chacón,,,normal,RSSSF
+2004-0036,Unión de Campeones,Pablo Oré,,,normal,RSSSF
+2004-0036,Unión de Campeones,Francesco Carrasco,,,normal,RSSSF
+2004-0037,La Peña Sporting,Roberto Ruiz,,,normal,RSSSF
+2004-0038,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0038,Defensor Villa del Mar,Jaime Rozeznic,,,normal,RSSSF
+2004-0039,Virgen de Chapi,Pedro Román,,,normal,RSSSF
+2004-0041,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
+2004-0041,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
+2004-0041,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
+2004-0042,Unión de Campeones,Jesús Rabanal,,,normal,RSSSF
+2004-0042,AELU,Isaac Juárez,,,normal,RSSSF
+2004-0043,Somos Aduanas,Luis Johnson,,,normal,RSSSF
+2004-0043,Unión de Campeones,Atilio Francia,,,normal,RSSSF
+2004-0043,Unión de Campeones,Atilio Francia,,,normal,RSSSF
+2004-0043,Unión de Campeones,Francesco Carrasco,,,normal,RSSSF
+2004-0044,AELU,Rivelino Muñoz,,,normal,RSSSF
+2004-0044,Defensor Villa del Mar,Christian Delgado,,,normal,RSSSF
+2004-0045,Virgen de Chapi,Willy Ríos,,,normal,RSSSF
+2004-0046,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
+2004-0046,Olímpico Somos Perú,Román Ojeda,,,normal,RSSSF
+2004-0046,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0048,Alcides Vigo,Fredy Uribe,,,normal,RSSSF
+2004-0048,Deportivo Municipal,Wilmer Ricardi,,,normal,RSSSF
+2004-0050,Deportivo Municipal,Joao Luperdi,,,normal,RSSSF
+2004-0051,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
+2004-0051,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
+2004-0051,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0051,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
+2004-0052,Unión de Campeones,Jossue Pujada,,,normal,RSSSF
+2004-0052,Universidad San Marcos,Luis Baylón,,,normal,RSSSF
+2004-0052,Universidad San Marcos,Carlos García,,,normal,RSSSF
+2004-0052,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2004-0053,Defensor Villa del Mar,Richard Chacón,,,normal,RSSSF
+2004-0053,Somos Aduanas,Augusto Giufra,,,normal,RSSSF
+2004-0053,Somos Aduanas,Miguel Llanfranco,,,normal,RSSSF
+2004-0054,La Peña Sporting,Miguel Chui,,,normal,RSSSF
+2004-0054,Virgen de Chapi,Giancarlos Gómez,,,normal,RSSSF
+2004-0055,Unión de Campeones,Juan Vergara,,,normal,RSSSF
+2004-0055,Unión de Campeones,Willy Rivas,,,normal,RSSSF
+2004-0055,Unión de Campeones,Pablo Oré,,,normal,RSSSF
+2004-0055,Unión de Campeones,Francesco Carrasco,,,normal,RSSSF
+2004-0055,Unión de Campeones,Jaime La Torre,,,normal,RSSSF
+2004-0056,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
+2004-0056,Defensor Villa del Mar,Julio Zamora,,,normal,RSSSF
+2004-0056,Defensor Villa del Mar,Jaime Rozeznic,,,normal,RSSSF
+2004-0057,Somos Aduanas,Miguel Llanfranco,,,normal,RSSSF
+2004-0057,Somos Aduanas,Arnold Zuloaga,,,normal,RSSSF
+2004-0059,Sporting Cristal (reservas),Erick Ramírez,,,normal,RSSSF
+2004-0059,Sporting Cristal (reservas),Nelinho Quina,,,normal,RSSSF
+2004-0059,Sporting Cristal (reservas),Isaac Ponte,,,normal,RSSSF
+2004-0059,Olímpico Somos Perú,Rodolfo Ojeda,,,normal,RSSSF
+2004-0059,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
+2004-0060,Alcides Vigo,Ronnie Piña,,,normal,RSSSF
+2004-0060,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0060,Deportivo Aviación,Ricardo Pérez,,,normal,RSSSF
+2004-0061,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0061,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0061,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0061,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0062,Sporting Cristal (reservas),Isaac Ponte,,,normal,RSSSF
+2004-0063,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0063,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0063,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0063,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
+2004-0063,La Peña Sporting,Joao Pereira,,,normal,RSSSF
+2004-0064,Defensor Villa del Mar,Jaime Rozeznic,,,normal,RSSSF
+2004-0064,Defensor Villa del Mar,Jorge Lozano,,,normal,RSSSF
+2004-0065,AELU,Hugo Balarezo,,,normal,RSSSF
+2004-0065,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
+2004-0065,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2004-0065,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
+2004-0066,Deportivo Municipal,Víctor Yllescas,,,normal,RSSSF
+2004-0066,Deportivo Municipal,Jair Céspedes,,,normal,RSSSF
+2004-0066,Unión de Campeones,Juan Vergara,,,normal,RSSSF
+2004-0067,La Peña Sporting,Roberto Ruiz,,,normal,RSSSF
+2004-0067,Alcides Vigo,Cesar Araujo,,,normal,RSSSF
+2004-0068,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
+2004-0068,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2004-0068,Somos Aduanas,César Moreyra,,,normal,RSSSF
+2004-0069,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0069,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0069,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0069,Deportivo Aviación,Félix Gonzales,,,normal,RSSSF
+2004-0069,Sporting Cristal (reservas),Alberto Monar,,,normal,RSSSF
+2004-0070,Deportivo Municipal,Joao Luperdi,,,normal,RSSSF
+2004-0070,Deportivo Municipal,Joao Luperdi,,,normal,RSSSF
+2004-0070,Deportivo Municipal,Jacobo Eskenazi,,,normal,RSSSF
+2004-0070,Deportivo Municipal,Eduardo Uribe,,,normal,RSSSF
+2004-0070,Deportivo Municipal,Juan Pablo Farfán,,,normal,RSSSF
+2004-0070,Defensor Villa del Mar,Jaime Rozeznic,,,normal,RSSSF
+2004-0071,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
+2004-0071,AELU,Isaac Juárez,,,normal,RSSSF
+2004-0072,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
+2004-0072,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
+2004-0072,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
+2004-0073,Somos Aduanas,Arnold Zuluoaga,,,normal,RSSSF
+2004-0073,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
+2004-0073,Virgen de Chapi,Willy Ríos,,,normal,RSSSF
+2004-0074,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0074,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
+2004-0074,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
+2004-0075,Deportivo Municipal,Jacobo Eskenazi,,,normal,RSSSF
+2004-0075,Deportivo Municipal,Jair Céspedes,,,normal,RSSSF
+2004-0076,Sporting Cristal (reservas),Alberto Monar,,,normal,RSSSF
+2004-0076,Sporting Cristal (reservas),Norbil Romero,,,normal,RSSSF
+2004-0076,Sporting Cristal (reservas),Norbil Romero,,,normal,RSSSF
+2004-0076,Sporting Cristal (reservas),Jersson Vásquez,,,normal,RSSSF
+2004-0077,Defensor Villa del Mar,Diego Santillana,,,normal,RSSSF
+2004-0078,Unión de Campeones,Jaime La Torre,,,normal,RSSSF
+2004-0078,Unión de Campeones,Jaime La Torre,,,normal,RSSSF
+2004-0078,Unión de Campeones,Juan Seminario,,,normal,RSSSF
+2004-0079,La Peña Sporting,Carlos Corzano,,,normal,RSSSF
+2004-0079,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0079,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0080,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
+2004-0080,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0081,Universidad San Marcos,Carlos García,,,normal,RSSSF
+2004-0082,Deportivo Municipal,Juan Pablo Farfán,,,normal,RSSSF
+2004-0083,Defensor Villa del Mar,Richard Chacón,,,normal,RSSSF
+2004-0083,Alcides Vigo,José Cano,,,normal,RSSSF
+2004-0084,Unión de Campeones,Vladimir Araujo,,,normal,RSSSF
+2004-0084,Unión de Campeones,Vladimir Araujo,,,normal,RSSSF
+2004-0085,Unión de Campeones,Juan Vergara,,,normal,RSSSF
+2004-0086,Deportivo Municipal,Víctor Illescas,,,normal,RSSSF
+2004-0087,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
+2004-0087,Olímpico Somos Perú,Hugo Castillo,,,normal,RSSSF
+2004-0087,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0087,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0088,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0088,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0088,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0088,Virgen de Chapi,Oscar Salinas,,,normal,RSSSF
+2004-0088,Virgen de Chapi,Javier Huapaya,,,normal,RSSSF
+2004-0089,Alcides Vigo,Fredy Uribe,,,normal,RSSSF
+2004-0089,AELU,César Romero,,,normal,RSSSF
+2004-0089,AELU,Barnaby Lozada,,,normal,RSSSF
+2004-0089,AELU,Hugo Balarezo,,,normal,RSSSF
+2004-0090,Defensor Villa del Mar,Christian Delgado,,,normal,RSSSF
+2004-0091,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0091,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0091,Olímpico Somos Perú,Hugo Castillo,,,normal,RSSSF
+2004-0091,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
+2004-0091,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
+2004-0091,Olímpico Somos Perú,Román Ojeda,,,normal,RSSSF
+2004-0091,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2004-0091,Universidad San Marcos,Juan Muro,,,normal,RSSSF
+2004-0092,AELU,Julio Flores,,,normal,RSSSF
+2004-0092,Sporting Cristal (reservas),Fredy Barrios,,,normal,RSSSF
+2004-0093,Deportivo Municipal,Víctor Illescas,,,normal,RSSSF
+2004-0093,Virgen de Chapi,Jesús Porras,,,normal,RSSSF
+2004-0094,Unión de Campeones,Juan Vergara,,,normal,RSSSF
+2004-0094,Unión de Campeones,Jesús Rabanal,,,normal,RSSSF
+2004-0094,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0095,Defensor Villa del Mar,Christian Delgado,,,normal,RSSSF
+2004-0095,Defensor Villa del Mar,Jaime Rozeznic,,,normal,RSSSF
+2004-0095,La Peña Sporting,Juan Campos,,,normal,RSSSF
+2004-0096,Alcides Vigo,Christian Sáenz,,,normal,RSSSF
+2004-0097,Sporting Cristal (reservas),Norbil Romero,,,normal,RSSSF
+2004-0097,Sporting Cristal (reservas),Oscar Ruiz,,,normal,RSSSF
+2004-0097,Sporting Cristal (reservas),Jonathan Francis,,,normal,RSSSF
+2004-0097,Somos Aduanas,Arnold Zuloaga,,,normal,RSSSF
+2004-0097,Somos Aduanas,Renato Gonzáles,,,normal,RSSSF
+2004-0098,Unión de Campeones,Oscar Godoy,,,normal,RSSSF
+2004-0098,Unión de Campeones,Juan Vergara,,,normal,RSSSF
+2004-0098,Unión de Campeones,Juan Vergara,,,normal,RSSSF
+2004-0098,Unión de Campeones,Atilio Francia,,,normal,RSSSF
+2004-0098,Unión de Campeones,Atilio Francia,,,normal,RSSSF
+2004-0098,Unión de Campeones,Vladimir Araujo,,,normal,RSSSF
+2004-0099,Deportivo Aviación,Juan Almeyda,,,normal,RSSSF
+2004-0100,Virgen de Chapi,Pedro Román,,,normal,RSSSF
+2004-0100,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
+2004-0100,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
+2004-0101,La Peña Sporting,Miguel Chui,,,normal,RSSSF
+2004-0101,La Peña Sporting,Roberto Ruiz,,,normal,RSSSF
+2004-0102,Universidad San Marcos,Carlos García,,,normal,RSSSF
+2004-0102,Universidad San Marcos,Carlos García,,,normal,RSSSF
+2004-0102,Universidad San Marcos,Juan Pérez,,,normal,RSSSF
+2004-0102,Alcides Vigo,Christian Sáenz,,,normal,RSSSF
+2004-0103,Sporting Cristal (reservas),Fabio Buenaño,,,normal,RSSSF
+2004-0103,Universidad San Marcos,Carlos García,,,normal,RSSSF
+2004-0104,Unión de Campeones,Francesco Carrasco,,,normal,RSSSF
+2004-0105,Somos Aduanas,Arnold Zuluoaga,,,normal,RSSSF
+2004-0105,La Peña Sporting,Ernesto Noriega,,,normal,RSSSF
+2004-0106,Alcides Vigo,César Meneses,,,normal,RSSSF
+2004-0106,Alcides Vigo,César Meneses,,,normal,RSSSF
+2004-0106,Alcides Vigo,César Meneses,,,normal,RSSSF
+2004-0106,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
+2004-0106,Virgen de Chapi,Pedro Román,,,normal,RSSSF
+2004-0106,Virgen de Chapi,Pedro Román,,,normal,RSSSF
+2004-0106,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
+2004-0106,Virgen de Chapi,Juan de la Haza,,,normal,RSSSF
+2004-0107,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
+2004-0107,Deportivo Municipal,Juan Hurtado,,,normal,RSSSF
+2004-0108,Defensor Villa del Mar,Richard Chacón,,,normal,RSSSF
+2004-0108,Deportivo Aviación,Santiago Prieto,,,normal,RSSSF
+2004-0108,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0109,Unión de Campeones,Atilio Francia,,,normal,RSSSF
+2004-0109,Unión de Campeones,Atilio Francia,,,normal,RSSSF
+2004-0110,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2004-0111,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0111,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0111,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0112,Deportivo Municipal,Jair Céspedes,,,normal,RSSSF
+2004-0112,Deportivo Municipal,Jair Céspedes,,,normal,RSSSF
+2004-0113,Virgen de Chapi,Pedro Román,,,normal,RSSSF
+2004-0114,Defensor Villa del Mar,Jaime Rozeznik or Alexander Castillo,,,normal,RSSSF
+2004-0115,Alcides Vigo,Christian Salinas,,,normal,RSSSF
+2004-0115,Olímpico Somos Perú,Román Ojeda,,,normal,RSSSF
+2004-0115,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0115,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0115,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0115,Olímpico Somos Perú,Hugo Castillo,,,normal,RSSSF
+2004-0115,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
+2004-0116,Somos Aduanas,Edwin Solano,,,normal,RSSSF
+2004-0116,Somos Aduanas,César Moreyra,,,normal,RSSSF
+2004-0116,Defensor Villa del Mar,Richard Chacón,,,normal,RSSSF
+2004-0118,Virgen de Chapi,Pedro Román,,,normal,RSSSF
+2004-0118,La Peña Sporting,Carlos Corzano,,,normal,RSSSF
+2004-0119,Sporting Cristal (reservas),Alberto Monar,,,normal,RSSSF
+2004-0119,Deportivo Municipal,Víctor Illescas,,,normal,RSSSF
+2004-0119,Deportivo Municipal,Joao Lupperdi,,,normal,RSSSF
+2004-0119,Deportivo Municipal,Joao Lupperdi,,,normal,RSSSF
+2004-0120,AELU,Julio Flores,,,normal,RSSSF
+2004-0120,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0121,Olímpico Somos Perú,Rodolfo Ojeda,,,normal,RSSSF
+2004-0121,Olímpico Somos Perú,Giovanni Ascensio,,,normal,RSSSF
+2004-0121,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2004-0121,Sporting Cristal (reservas),Enzo Castillo,,,normal,RSSSF
+2004-0121,Sporting Cristal (reservas),Enzo Castillo,,,normal,RSSSF
+2004-0121,Sporting Cristal (reservas),Jorge Gracey,,,normal,RSSSF
+2004-0122,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
+2004-0123,Deportivo Municipal,Juan Farfán,,,normal,RSSSF
+2004-0123,Deportivo Municipal,Rubén Almanza,,,normal,RSSSF
+2004-0123,Deportivo Municipal,Jacobo Eskenazi,,,normal,RSSSF
+2004-0123,La Peña Sporting,Miguel Chui,,,normal,RSSSF
+2004-0124,AELU,Michael Toribio,,,normal,RSSSF
+2004-0124,AELU,Julio Flores,,,normal,RSSSF
+2004-0124,AELU,José Jallime,,,normal,RSSSF
+2004-0124,Somos Aduanas,Edwin Solano,,,normal,RSSSF
+2004-0125,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0125,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0125,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0125,Alcides Vigo,Claudio Centurión,,,normal,RSSSF
+2004-0126,Defensor Villa del Mar,Franklin Castillo,,,normal,RSSSF
+2004-0126,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2004-0126,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
+2004-0126,Universidad San Marcos,Juan Pérez,,,normal,RSSSF
+2004-0129,Unión de Campeones,Juan Seminario,,,normal,RSSSF
+2004-0129,Unión de Campeones,Luis Collantes,,,normal,RSSSF
+2004-0129,Deportivo Municipal,Joao Lupperdi,,,normal,RSSSF
+2004-0129,Deportivo Municipal,Joao Lupperdi,,,normal,RSSSF
+2005-0001,Sporting Cristal (reservas),Nelinho Quina,,,normal,RSSSF
+2005-0001,Sporting Cristal (reservas),Erick Rámirez,,,normal,RSSSF
+2005-0002,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
+2005-0002,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
+2005-0002,Deportivo Municipal,José Sosa,,,normal,RSSSF
+2005-0002,Deportivo Municipal,Juan Iriarte,,,normal,RSSSF
+2005-0002,Virgen de Chapi,Jaime Cuadros,,,normal,RSSSF
+2005-0002,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
+2005-0003,Universidad San Marcos,Atilio Muente,,,normal,RSSSF
+2005-0004,Deportivo Aviación,Wilfredo Begazo,,,normal,RSSSF
+2005-0004,Olímpico Somos Perú,Carlos Barrena,,,normal,RSSSF
+2005-0004,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0004,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0004,Olímpico Somos Perú,Gino Pérez,,,normal,RSSSF
+2005-0005,Defensor Villa del Mar,Christian Salinas,,,normal,RSSSF
+2005-0005,Defensor Villa del Mar,Christian Delgado,,,normal,RSSSF
+2005-0005,Somos Aduanas,Moisés Fernández,,,normal,RSSSF
+2005-0006,América Cochahuayco,Jorge Lozada,,,normal,RSSSF
+2005-0006,La Peña Sporting,Jorge Alegría,,,normal,RSSSF
+2005-0006,La Peña Sporting,Roberto Dolorier,,,normal,RSSSF
+2005-0007,La Peña Sporting,Jorge Alegría,,,normal,RSSSF
+2005-0007,La Peña Sporting,Jorge Alegría,,,normal,RSSSF
+2005-0007,Sporting Cristal (reservas),Alberto Monar,,,normal,RSSSF
+2005-0008,América Cochahuayco,Juan Vergara,,,normal,RSSSF
+2005-0008,América Cochahuayco,Juan Vergara,,,normal,RSSSF
+2005-0009,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0009,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0009,Olímpico Somos Perú,Carlos Barrena,,,normal,RSSSF
+2005-0009,Olímpico Somos Perú,Gino Pérez,,,normal,RSSSF
+2005-0009,Olímpico Somos Perú,Gino Pérez,,,normal,RSSSF
+2005-0009,Olímpico Somos Perú,Gino Pérez,,,normal,RSSSF
+2005-0009,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
+2005-0010,Universidad San Marcos,Giancarlo Carmona,,,normal,RSSSF
+2005-0011,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
+2005-0011,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
+2005-0011,Defensor Villa del Mar,Guillermo Cruzate,,,normal,RSSSF
+2005-0011,Defensor Villa del Mar,Walter Muñoz,,,normal,RSSSF
+2005-0012,Deportivo Aviación,Félix Otoya,,,normal,RSSSF
+2005-0012,Deportivo Aviación,Carlos Alvarez,,,normal,RSSSF
+2005-0012,Deportivo Aviación,Guillermo Saco Vértiz,,,normal,RSSSF
+2005-0014,La Peña Sporting,Carlos Neuhaus,,,normal,RSSSF
+2005-0014,La Peña Sporting,Roberto Ruiz,,,normal,RSSSF
+2005-0014,Somos Aduanas,Javier Manyari,,,normal,RSSSF
+2005-0014,Somos Aduanas,Renzo Ferretti,,,normal,RSSSF
+2005-0016,América Cochahuayco,Jorge Lozada,,,normal,RSSSF
+2005-0016,América Cochahuayco,Juan Vergara,,,normal,RSSSF
+2005-0017,AELU,Alejandro Mantary,,,normal,RSSSF
+2005-0018,Defensor Villa del Mar,José Luque,,,normal,RSSSF
+2005-0018,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2005-0019,La Peña Sporting,Jimmy Barranzuela,,,normal,RSSSF
+2005-0019,La Peña Sporting,Roberto Dolorier,,,normal,RSSSF
+2005-0020,Deportivo Municipal,Juan Iriarte,,,normal,RSSSF
+2005-0020,Unión de Campeones,Kelvin Rojas,,,normal,RSSSF
+2005-0022,Sporting Cristal (reservas),Erick Ramírez,,,normal,RSSSF
+2005-0022,Sporting Cristal (reservas),Erick Ramírez,,,normal,RSSSF
+2005-0023,Olímpico Somos Perú,Jacinto Céspedes,,,normal,RSSSF
+2005-0023,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0023,Universidad San Marcos,Juan Alayo,,,normal,RSSSF
+2005-0024,Defensor Villa del Mar,José Cano,,,normal,RSSSF
+2005-0024,AELU,Alejandro Mantary,,,normal,RSSSF
+2005-0025,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0025,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
+2005-0026,Virgen de Chapi,Víctor Illescas,,,normal,RSSSF
+2005-0026,Virgen de Chapi,Angelo Gonzales,,,normal,RSSSF
+2005-0026,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
+2005-0027,Universidad San Marcos,Christopher Butrón,,,normal,RSSSF
+2005-0027,Deportivo Municipal,Roberto Barquero,,,normal,RSSSF
+2005-0028,La Peña Sporting,Jimmy Barranzuela,,,normal,RSSSF
+2005-0028,La Peña Sporting,Roberto Dolorier,,,normal,RSSSF
+2005-0028,La Peña Sporting,Roberto Dolorier,,,normal,RSSSF
+2005-0029,Unión de Campeones,Jaime Rozeznic,,,normal,RSSSF
+2005-0029,Defensor Villa del Mar,José Luque,,,normal,RSSSF
+2005-0029,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
+2005-0029,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
+2005-0031,Sporting Cristal (reservas),Jonathan Casas,,,normal,RSSSF
+2005-0032,Deportivo Aviación,Dagoberto Goyzueta,,,normal,RSSSF
+2005-0032,Deportivo Aviación,Eddie Carazas,,,normal,RSSSF
+2005-0032,Deportivo Aviación,Wilfredo Begazo,,,normal,RSSSF
+2005-0032,Deportivo Aviación,Wilfredo Begazo,,,normal,RSSSF
+2005-0033,Olímpico Somos Perú,Gino Pérez,,,normal,RSSSF
+2005-0033,Olímpico Somos Perú,Román Ojeda,,,normal,RSSSF
+2005-0033,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0033,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0034,La Peña Sporting,Jimmy Barranzuela,,,normal,RSSSF
+2005-0034,La Peña Sporting,Jimmy Barranzuela,,,normal,RSSSF
+2005-0035,Defensor Villa del Mar,Félis Stewart,,,normal,RSSSF
+2005-0035,Universidad San Marcos,Roberto Rodríguez,,,normal,RSSSF
+2005-0035,Universidad San Marcos,Andy Pando,,,normal,RSSSF
+2005-0036,América Cochahuayco,Juan Vergara,,,normal,RSSSF
+2005-0036,Unión de Campeones,Jaime Rozeznic,,,normal,RSSSF
+2005-0037,Deportivo Municipal,José Sosa,,,normal,RSSSF
+2005-0037,Deportivo Municipal,José Sosa,,,normal,RSSSF
+2005-0037,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
+2005-0038,Virgen de Chapi,Pierre Orozco,,,normal,RSSSF
+2005-0038,Deportivo Aviación,Eddie Carazas,,,normal,RSSSF
+2005-0038,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
+2005-0039,Somos Aduanas,Wilson Córdova,,,normal,RSSSF
+2005-0039,Somos Aduanas,José Johnson,,,normal,RSSSF
+2005-0042,Olímpico Somos Perú,Willy Ríos,,,contra,RSSSF
+2005-0042,Olímpico Somos Perú,Gino Pérez,,,normal,RSSSF
+2005-0042,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0042,Olímpico Somos Perú,Lenin Alcántara,,,normal,RSSSF
+2005-0042,Defensor Villa del Mar,José Reyes,,,normal,RSSSF
+2005-0043,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
+2005-0043,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
+2005-0043,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
+2005-0043,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2005-0043,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2005-0043,Sporting Cristal (reservas),Nelinho Quina,,,normal,RSSSF
+2005-0043,Sporting Cristal (reservas),Juan Quiñónez,,,normal,RSSSF
+2005-0043,Sporting Cristal (reservas),Luis Laguna,,,normal,RSSSF
+2005-0044,AELU,Julio Flores,,,normal,RSSSF
+2005-0045,Unión de Campeones,Gary Castillo,,,normal,RSSSF
+2005-0046,La Peña Sporting,Roberto Dolorier,,,normal,RSSSF
+2005-0046,La Peña Sporting,Jorge Alegría,,,normal,RSSSF
+2005-0046,La Peña Sporting,Javier Oliva,,,normal,RSSSF
+2005-0046,Universidad San Marcos,Nicolás Nieri,,,normal,RSSSF
+2005-0046,Universidad San Marcos,Andy Pando,,,normal,RSSSF
+2005-0046,Universidad San Marcos,Andy Pando,,,normal,RSSSF
+2005-0047,América Cochahuayco,Atilio Francia,,,normal,RSSSF
+2005-0047,Olímpico Somos Perú,Joseph Vargas,,,normal,RSSSF
+2005-0048,Defensor Villa del Mar,Richard Chacón,,,normal,RSSSF
+2005-0048,Deportivo Municipal,Aldo Cavero,,,normal,RSSSF
+2005-0048,Deportivo Municipal,Aldo Cavero,,,normal,RSSSF
+2005-0048,Deportivo Municipal,Italo Flores,,,normal,RSSSF
+2005-0048,Deportivo Municipal,Italo Flores,,,normal,RSSSF
+2005-0048,Deportivo Municipal,Ismael Pereda,,,normal,RSSSF
+2005-0049,Sporting Cristal (reservas),Juan Quiñónez,,,normal,RSSSF
+2005-0049,Sporting Cristal (reservas),Minzún Quina,,,normal,RSSSF
+2005-0049,Sporting Cristal (reservas),Erick Ramírez,,,normal,RSSSF
+2005-0050,Deportivo Aviación,Eddie Carazas,,,normal,RSSSF
+2005-0050,AELU,Ricardo Rivera,,,normal,RSSSF
+2005-0051,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
+2005-0051,América Cochahuayco,Atilio Francia,,,normal,RSSSF
+2005-0052,Virgen de Chapi,Eduardo Grieve,,,normal,RSSSF
+2005-0052,Virgen de Chapi,Eduardo Grieve,,,normal,RSSSF
+2005-0052,Virgen de Chapi,Víctor Yllescas,,,normal,RSSSF
+2005-0053,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0053,Olímpico Somos Perú,Gino Pérez,,,normal,RSSSF
+2005-0054,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2005-0054,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2005-0054,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
+2005-0054,Universidad San Marcos,Atilio Muente,,,normal,RSSSF
+2005-0055,La Peña Sporting,César Riega,,,normal,RSSSF
+2005-0055,Deportivo Municipal,José Sosa,,,normal,RSSSF
+2005-0055,Deportivo Municipal,Ismael Pereda,,,normal,RSSSF
+2005-0056,Universidad San Marcos,Roberto Rodríguez,,,normal,RSSSF
+2005-0057,Somos Aduanas,Michael Flores,,,normal,RSSSF
+2005-0057,Olímpico Somos Perú,Ricardo Baraybar,,,normal,RSSSF
+2005-0057,Olímpico Somos Perú,Hugo Castillo,,,normal,RSSSF
+2005-0057,Olímpico Somos Perú,Lenin Alcántara,,,normal,RSSSF
+2005-0057,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0057,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
+2005-0059,Unión de Campeones,Andy Barrueto,,,normal,RSSSF
+2005-0059,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0060,América Cochahuayco,Atilio Francia,,,normal,RSSSF
+2005-0060,América Cochahuayco,Víctor Balta,,,normal,RSSSF
+2005-0060,América Cochahuayco,Juan Vergara,,,normal,RSSSF
+2005-0060,América Cochahuayco,Juan Vergara,,,normal,RSSSF
+2005-0060,América Cochahuayco,José Mohring,,,normal,RSSSF
+2005-0060,Defensor Villa del Mar,José Reyes,,,normal,RSSSF
+2005-0061,Sporting Cristal (reservas),Alberto Monar,,,normal,RSSSF
+2005-0061,Sporting Cristal (reservas),Piero Casella,,,normal,RSSSF
+2005-0061,América Cochahuayco,Manuel Dávila,,,normal,RSSSF
+2005-0061,América Cochahuayco,Manuel Dávila,,,normal,RSSSF
+2005-0062,Deportivo Municipal,Aldo Cavero,,,normal,RSSSF
+2005-0062,Deportivo Municipal,Aldo Cavero,,,normal,RSSSF
+2005-0062,Deportivo Municipal,Aldo Cavero,,,normal,RSSSF
+2005-0062,Deportivo Municipal,José Sosa,,,normal,RSSSF
+2005-0062,Deportivo Municipal,Ronald Quinteros,,,normal,RSSSF
+2005-0062,Deportivo Municipal,Aldo Mora,,,normal,RSSSF
+2005-0063,Deportivo Aviación,Eddie Carazas,,,normal,RSSSF
+2005-0063,Universidad San Marcos,Andy Pando,,,normal,RSSSF
+2005-0064,Virgen de Chapi,Carlos Baldo,,,normal,RSSSF
+2005-0064,Virgen de Chapi,Bryan Belline,,,normal,RSSSF
+2005-0064,Virgen de Chapi,Omar Cuya,,,normal,RSSSF
+2005-0064,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0064,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0064,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
+2005-0064,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
+2005-0065,Unión de Campeones,Pablo Oré,,,normal,RSSSF
+2005-0065,Unión de Campeones,Pritsker Herrera,,,normal,RSSSF
+2005-0066,La Peña Sporting,Ronald Llauca,,,normal,RSSSF
+2005-0067,Somos Aduanas,Michael Flores,,,normal,RSSSF
+2005-0067,Somos Aduanas,Jesús Rojas,,,normal,RSSSF
+2005-0067,Defensor Villa del Mar,Guillermo Cruzate,,,normal,RSSSF
+2005-0067,Defensor Villa del Mar,Christian Salinas,,,normal,RSSSF
+2005-0067,Defensor Villa del Mar,Félix Stewart,,,normal,RSSSF
+2005-0067,Defensor Villa del Mar,José Reyes,,,normal,RSSSF
+2005-0068,La Peña Sporting,Mario González,,,normal,RSSSF
+2005-0069,Sporting Cristal (reservas),Juan Quiñónez,,,normal,RSSSF
+2005-0069,Sporting Cristal (reservas),Jersson Vásquez,,,normal,RSSSF
+2005-0069,Sporting Cristal (reservas),Piero Casella,,,normal,RSSSF
+2005-0069,Unión de Campeones,Francesco Carrasco,,,normal,RSSSF
+2005-0070,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
+2005-0071,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0071,Deportivo Aviación,Eddie Carazas,,,normal,RSSSF
+2005-0071,Deportivo Aviación,Elvis Quijandría,,,normal,RSSSF
+2005-0071,Deportivo Aviación,Elvis Quijandría,,,normal,RSSSF
+2005-0071,Deportivo Aviación,Carlos Alvarez,,,normal,RSSSF
+2005-0072,Virgen de Chapi,Bryan Belline,,,normal,RSSSF
+2005-0073,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0073,Deportivo Municipal,Rafael Arnao,,,normal,RSSSF
+2005-0074,Sporting Cristal (reservas),Edson Mejía,,,normal,RSSSF
+2005-0075,Universidad San Marcos,Andy Pando,,,normal,RSSSF
+2005-0077,América Cochahuayco,Manuel Dávila,,,normal,RSSSF
+2005-0077,América Cochahuayco,Juan Vergara,,,normal,RSSSF
+2005-0077,América Cochahuayco,Robert Alvarado,,,normal,RSSSF
+2005-0078,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
+2005-0079,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0080,La Peña Sporting,César Riega,,,normal,RSSSF
+2005-0081,Olímpico Somos Perú,Eli Sánchez,,,normal,RSSSF
+2005-0081,Olímpico Somos Perú,Carlos Barrena,,,normal,RSSSF
+2005-0081,Olímpico Somos Perú,Gino Pérez,,,normal,RSSSF
+2005-0081,Unión de Campeones,Andy Barrueto,,,normal,RSSSF
+2005-0082,Universidad San Marcos,Luis Bocangel,,,normal,RSSSF
+2005-0083,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
+2005-0083,AELU,Christian Mickle,,,normal,RSSSF
+2005-0084,Virgen de Chapi,Jaime Cuadros,,,normal,RSSSF
+2005-0084,Virgen de Chapi,Bryan Bellini,,,normal,RSSSF
+2005-0084,Virgen de Chapi,Bryan Bellini,,,normal,RSSSF
+2005-0084,América Cochahuayco,Atilio Francia,,,normal,RSSSF
+2005-0085,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
+2005-0085,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
+2005-0085,Universidad San Marcos,Andy Pando,,,normal,RSSSF
+2005-0085,Universidad San Marcos,Javier Cueto,,,normal,RSSSF
+2005-0085,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0085,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
+2005-0085,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
+2005-0085,Olímpico Somos Perú,Carlos Barrena,,,normal,RSSSF
+2005-0086,Sporting Cristal (reservas),Juan Quiñónez,,,normal,RSSSF
+2005-0087,La Peña Sporting,Raúl Penalillo,,,normal,RSSSF
+2005-0087,La Peña Sporting,Arnold Zuloaga,,,normal,RSSSF
+2005-0087,Virgen de Chapi,Juan Ricketts,,,normal,RSSSF
+2005-0088,América Cochahuayco,Juan Vergara,,,normal,RSSSF
+2005-0088,Deportivo Aviación,Wilfredo Begazo,,,normal,RSSSF
+2005-0090,Unión de Campeones,Andy Barrueto,,,normal,RSSSF
+2005-0090,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
+2005-0090,Deportivo Municipal,Italo Flores,,,normal,RSSSF
+2005-0090,Deportivo Municipal,Italo Flores,,,normal,RSSSF
+2005-0090,Deportivo Municipal,Kelvin Rojas,,,contra,RSSSF
+2005-0090,Deportivo Municipal,Aldo Mora,,,normal,RSSSF
+2005-0090,Deportivo Municipal,Giuseppi Ramos,,,normal,RSSSF
+2005-0092,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0092,Sporting Cristal (reservas),Erick Ramírez,,,normal,RSSSF
+2005-0093,Virgen de Chapi,Eduardo Grieve,,,normal,RSSSF
+2005-0094,Deportivo Municipal,Juan Iriarte,,,normal,RSSSF
+2005-0095,AELU,César Romero,,,normal,RSSSF
+2005-0095,AELU,José Jallime,,,normal,RSSSF
+2005-0095,AELU,Walter Pereyra,,,normal,RSSSF
+2005-0095,América Cochahuayco,Jaime La Torre,,,normal,RSSSF
+2005-0096,Defensor Villa del Mar,Edson Arguedas,,,normal,RSSSF
+2005-0096,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
+2005-0097,Deportivo Aviación,Jair Céspedes,,,normal,RSSSF
+2005-0097,Deportivo Aviación,Jair Céspedes,,,normal,RSSSF
+2005-0097,Deportivo Aviación,Wilfredo Begazo,,,normal,RSSSF
+2005-0097,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0097,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0099,Universidad San Marcos,Jackson Bautista,,,normal,RSSSF
+2005-0099,Defensor Villa del Mar,Danny Lozano,,,normal,RSSSF
+2005-0099,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
+2005-0100,Deportivo Municipal,Miguel Ortega,,,normal,RSSSF
+2005-0101,Unión de Campeones,Andy Barrueto,,,normal,RSSSF
+2005-0101,América Cochahuayco,Juan Vergara,,,normal,RSSSF
+2005-0103,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2005-0104,La Peña Sporting,Jimmy Barrenzuela,,,normal,RSSSF
+2005-0105,América Cochahuayco,Romel Alvarado,,,normal,RSSSF
+2005-0105,América Cochahuayco,Javier Huapaya,,,normal,RSSSF
+2005-0109,Olímpico Somos Perú,Jacinto Céspedes,,,normal,RSSSF
+2005-0110,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2005-0110,Universidad San Marcos,Cristopher Buitrón,,,normal,RSSSF
+2005-0111,Virgen de Chapi,Bryan Belline,,,normal,RSSSF
+2005-0111,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
+2005-0111,AELU,Alejandro Mantarí,,,normal,RSSSF
+2005-0111,AELU,Walter Pereyra,,,normal,RSSSF
+2005-0112,Deportivo Aviación,Dagoberto Goyzueta,,,normal,RSSSF
+2005-0113,Somos Aduanas,Wilson Córdoba,,,normal,RSSSF
+2005-0113,Unión de Campeones,Danger Gavilán,,,normal,RSSSF
+2005-0113,Unión de Campeones,Danger Gavilán,,,normal,RSSSF
+2005-0114,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
+2005-0114,Deportivo Municipal,Ismael Pereda,,,normal,RSSSF
+2005-0114,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
+2005-0115,Deportivo Aviación,Jair Céspedes,,,normal,RSSSF
+2005-0115,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
+2005-0115,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
+2005-0115,Deportivo Aviación,Sydney Faiffer,,,normal,RSSSF
+2005-0116,Unión de Campeones,Bryan Belline,,,normal,RSSSF
+2005-0116,Unión de Campeones,Angelo Gonzáles,,,normal,RSSSF
+2005-0117,Universidad San Marcos,Javier Cueto,,,normal,RSSSF
+2005-0118,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
+2005-0118,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
+2005-0118,Sporting Cristal (reservas),Jersson Vásquez,,,normal,RSSSF
+2005-0118,Sporting Cristal (reservas),Jersson Vásquez,,,normal,RSSSF
+2005-0118,Sporting Cristal (reservas),Juan Quiñones,,,normal,RSSSF
+2005-0119,América Cochahuayco,Atilio Francia,,,normal,RSSSF
+2005-0119,América Cochahuayco,Juan Pablo Vergara,,,normal,RSSSF
+2005-0119,América Cochahuayco,Juan Pablo Vergara,,,normal,RSSSF
+2005-0119,América Cochahuayco,Raúl Maguiña,,,normal,RSSSF
+2005-0119,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
+2005-0120,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0120,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
+2005-0121,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0121,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0121,Unión de Campeones,Andy Barrueto,,,normal,RSSSF
+2005-0121,Unión de Campeones,Pritsker Herrera,,,normal,RSSSF
+2005-0122,Sporting Cristal (reservas),Edson Mejía,,,normal,RSSSF
+2005-0122,Sporting Cristal (reservas),Alberto Monar,,,normal,RSSSF
+2005-0122,Sporting Cristal (reservas),Enzo Castillo,,,normal,RSSSF
+2005-0123,Deportivo Municipal,Juan Iriarte,,,normal,RSSSF
+2005-0124,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
+2005-0124,Universidad San Marcos,Carlos García,,,normal,RSSSF
+2005-0124,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
+2005-0124,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
+2005-0125,Olímpico Somos Perú,Hugo Castillo,,,normal,RSSSF
+2005-0125,Olímpico Somos Perú,Eli Sánchez,,,normal,RSSSF
+2005-0127,La Peña Sporting,César Riega,,,normal,RSSSF
+2005-0127,La Peña Sporting,Jimmy Barrenzuela,,,normal,RSSSF
+2005-0127,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
+2005-0127,Defensor Villa del Mar,Edson Arguedas,,,normal,RSSSF
+2005-0128,AELU,César Romero,,,normal,RSSSF
+2005-0128,AELU,Julio Flores,,,normal,RSSSF
+2005-0129,Olímpico Somos Perú,Ronnie Piña,,,normal,RSSSF
+2005-0129,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
+2005-0129,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
+2005-0129,Virgen de Chapi,Diego Veliz,,,normal,RSSSF
+2005-0129,Virgen de Chapi,Diego Veliz,,,normal,RSSSF
+2005-0129,Virgen de Chapi,Eduardo Grieve,,,normal,RSSSF
+2005-0130,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
+2005-0130,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
+2005-0130,Deportivo Municipal,Juan Iriarte,,,normal,RSSSF
+2005-0130,Deportivo Municipal,Juan Otero,,,normal,RSSSF
+2005-0130,Deportivo Municipal,Renzo Reaños,,,normal,RSSSF
+2005-0130,Deportivo Municipal,Juan Sandy,,,normal,RSSSF
+2005-0132,Sporting Cristal (reservas),Edson Mejía,,,normal,RSSSF
+2006-0001,Atlético Minero,Wilkin Cavero,54,,normal,RSSSF
+2006-0001,Atlético Minero,Wilkin Cavero,60,,normal,RSSSF
+2006-0002,La Peña Sporting,Jimmy Barranzuela,39,,normal,RSSSF
+2006-0002,UTC,Martín Coba,21,,normal,RSSSF
+2006-0002,UTC,Martín Coba,61,,normal,RSSSF
+2006-0002,UTC,Mario Gonzáles,,,normal,RSSSF
+2006-0003,Deportivo Municipal,Marco Portilla,17,,normal,RSSSF
+2006-0003,Deportivo Municipal,Marco Portilla,59,,normal,RSSSF
+2006-0003,Deportivo Municipal,Marco Portilla,62,,normal,RSSSF
+2006-0003,Deportivo Municipal,Juan Iriarte,43,,normal,RSSSF
+2006-0003,Deportivo Municipal,Roberto Farfán,93,,penalti,RSSSF
+2006-0004,César Vallejo,Anghelo Vera,85,,normal,RSSSF
+2006-0004,Olímpico Somos Perú,Rodolfo Ojeda,22,,normal,RSSSF
+2006-0004,Olímpico Somos Perú,Jorge Ramos,79,,normal,RSSSF
+2006-0005,Alfonso Ugarte,Alejandro Vasconzuelos,5,,normal,RSSSF
+2006-0007,Olímpico Somos Perú,Christian Salazar,91,,normal,RSSSF
+2006-0007,Deportivo Aviación,Gino Pérez,48,,normal,RSSSF
+2006-0008,Universidad San Marcos,Andy Pando,16,,normal,RSSSF
+2006-0008,Universidad San Marcos,Andy Pando,54,,normal,RSSSF
+2006-0008,Universidad San Marcos,Christopher Butrón,56,,normal,RSSSF
+2006-0008,Universidad San Marcos,Pedro Román,81,,normal,RSSSF
+2006-0009,César Vallejo,Martín Dall'Orso,7,,normal,RSSSF
+2006-0009,César Vallejo,Martín Dall'Orso,85,,normal,RSSSF
+2006-0009,César Vallejo,Nelinho Quina,30,,normal,RSSSF
+2006-0009,César Vallejo,Angelo Manucci,68,,normal,RSSSF
+2006-0010,UTC,Martín Coba,66,,normal,RSSSF
+2006-0010,Deportivo Municipal,Roberto Farfán,85,,normal,RSSSF
+2006-0011,Atlético Minero,Julio Melgar,30,,normal,RSSSF
+2006-0011,La Peña Sporting,Christian Burga,65,,normal,RSSSF
+2006-0012,América Cochahuayco,Pierre Orozco,68,,normal,RSSSF
+2006-0013,Deportivo Municipal,Juan Iriarte,30,,normal,RSSSF
+2006-0013,Deportivo Municipal,Roberto Farfán,72,,normal,RSSSF
+2006-0014,América Cochahuayco,Bruno Salas,92,,normal,RSSSF
+2006-0014,Universidad San Marcos,Andy Pando,19,,normal,RSSSF
+2006-0015,Deportivo Aviación,Giancarlo Ghichizola,14,,normal,RSSSF
+2006-0015,Deportivo Aviación,Eddie Carazas,77,,normal,RSSSF
+2006-0016,Alfonso Ugarte,Cupper Titto,21,,normal,RSSSF
+2006-0016,Alfonso Ugarte,Cupper Titto,46,,normal,RSSSF
+2006-0016,Alfonso Ugarte,Giancarlo Crovetto,71,,normal,RSSSF
+2006-0018,César Vallejo,Martín Dallorso,35,,normal,RSSSF
+2006-0018,César Vallejo,Martín Dallorso,45,,normal,RSSSF
+2006-0018,César Vallejo,Martín Dallorso,80,,normal,RSSSF
+2006-0018,Atlético Minero,Wilkin Cavero,25,,normal,RSSSF
+2006-0018,Atlético Minero,Carlos Vásquez,68,,normal,RSSSF
+2006-0020,César Vallejo,Jorge Alegría,62,,normal,RSSSF
+2006-0021,Olímpico Somos Perú,Rodolfo Ojeda,33,,normal,RSSSF
+2006-0022,UTC,Clemente Franco,2,,normal,RSSSF
+2006-0022,Alfonso Ugarte,Alejandro Vasconzuelos,39,,normal,RSSSF
+2006-0023,Deportivo Curibamba,Víctor Illescas,50,,normal,RSSSF
+2006-0023,Deportivo Curibamba,Enio Novoa,66,,normal,RSSSF
+2006-0024,Deportivo Municipal,César Bellido,12,,normal,RSSSF
+2006-0025,América Cochahuayco,Pierre Orozco,36,,normal,RSSSF
+2006-0025,América Cochahuayco,Jorge Lozada,73,,normal,RSSSF
+2006-0026,Deportivo Aviación,Guillermo Sacovertiz,27,,normal,RSSSF
+2006-0026,Deportivo Aviación,Bratzo Gil,40,,normal,RSSSF
+2006-0026,La Peña Sporting,Carlos Neuhaus,55,,normal,RSSSF
+2006-0026,La Peña Sporting,Carlos Neuhaus,83,,normal,RSSSF
+2006-0027,Universidad San Marcos,Andy Pando,32,,normal,RSSSF
+2006-0027,Universidad San Marcos,Carlos García,41,,normal,RSSSF
+2006-0028,Deportivo Curibamba,Pedro Prado,53,,normal,RSSSF
+2006-0028,UTC,Roberto Dolorier,17,,normal,RSSSF
+2006-0028,UTC,Roberto Dolorier,32,,normal,RSSSF
+2006-0029,Alfonso Ugarte,Guillermo Cruzate,22,,normal,RSSSF
+2006-0029,Alfonso Ugarte,Giancarlo Crovetto,85,,normal,RSSSF
+2006-0029,Atlético Minero,Julio Melgar,59,,normal,RSSSF
+2006-0031,Deportivo Municipal,Juan Iriarte,70,,normal,RSSSF
+2006-0031,Deportivo Aviación,Juan Luna,95,,normal,RSSSF
+2006-0032,La Peña Sporting,Jimmy Barrenzuela,14,,normal,RSSSF
+2006-0032,La Peña Sporting,Jimmy Barrenzuela,76,,normal,RSSSF
+2006-0032,La Peña Sporting,Miguel Chui,55,,normal,RSSSF
+2006-0032,La Peña Sporting,Enrique Caldas,73,,normal,RSSSF
+2006-0032,Deportivo Curibamba,Tomás Reyes,7,,normal,RSSSF
+2006-0032,Deportivo Curibamba,Pedro Prado,25,,normal,RSSSF
+2006-0032,Deportivo Curibamba,Enio Novoa,87,,normal,RSSSF
+2006-0033,Olímpico Somos Perú,Miguel Reyes,51,,normal,RSSSF
+2006-0033,Alfonso Ugarte,Wilber Ramírez,92,,normal,RSSSF
+2006-0034,Defensor Villa del Mar,Cristhian Salinas,85,,normal,RSSSF
+2006-0034,Universidad San Marcos,Javier Cueto,48,,normal,RSSSF
+2006-0034,Universidad San Marcos,Andy Pando,52,,normal,RSSSF
+2006-0035,UTC,Michael Finke,15,,normal,RSSSF
+2006-0036,Atlético Minero,Wilkin Cavero,,,normal,RSSSF
+2006-0036,Atlético Minero,Wilkin Cavero,,,normal,RSSSF
+2006-0036,Atlético Minero,Jacinto Céspedes,,,normal,RSSSF
+2006-0036,América Cochahuayco,Pierre Orozco,,,normal,RSSSF
+2006-0036,América Cochahuayco,Jorge Lozada,,,normal,RSSSF
+2006-0036,América Cochahuayco,José Balarezo,,,normal,RSSSF
+2006-0037,Deportivo Aviación,Juan Luna,37,,normal,RSSSF
+2006-0037,Deportivo Aviación,Giancarlo Chichizola,60,,normal,RSSSF
+2006-0037,Deportivo Aviación,Gino Pérez,88,,normal,RSSSF
+2006-0038,Atlético Minero,Wilkin Cavero,80,,normal,RSSSF
+2006-0039,La Peña Sporting,Enrique Caldas,55,,normal,RSSSF
+2006-0039,La Peña Sporting,Enrique Ruiz,86,,normal,RSSSF
+2006-0040,Olímpico Somos Perú,Víctor Villafuerte,40,,normal,RSSSF
+2006-0040,Olímpico Somos Perú,Rodolfo Ojeda,64,,normal,RSSSF
+2006-0041,América Cochahuayco,Jorge Lozada,5,,normal,RSSSF
+2006-0041,América Cochahuayco,Bruno Salas,60,,normal,RSSSF
+2006-0041,UTC,Roberto Dolorier,28,,normal,RSSSF
+2006-0041,UTC,Carlos Zegarra,63,,contra,RSSSF
+2006-0042,Deportivo Curibamba,Tomás Reyes,11,,normal,RSSSF
+2006-0042,Deportivo Curibamba,Pedro Prado,56,,normal,RSSSF
+2006-0042,Deportivo Municipal,Alexis del Pozo,18,,normal,RSSSF
+2006-0042,Deportivo Municipal,Marco Portilla,62,,normal,RSSSF
+2006-0043,América Cochahuayco,Bruno Salas,8,,normal,RSSSF
+2006-0043,América Cochahuayco,Oswaldo Carrión,30,,penalti,RSSSF
+2006-0044,Atlético Minero,Wilkin Cavero,65,,normal,RSSSF
+2006-0044,Atlético Minero,Wilkin Cavero,91,,normal,RSSSF
+2006-0044,Atlético Minero,Amador Monteverde,89,,normal,RSSSF
+2006-0045,Deportivo Municipal,Roberto Farfán,26,,normal,RSSSF
+2006-0045,Deportivo Municipal,Roberto Farfán,49,,normal,RSSSF
+2006-0045,Deportivo Municipal,Roberto Farfán,54,,normal,RSSSF
+2006-0045,Alfonso Ugarte,Alejandro Vasconzuelos,36,,normal,RSSSF
+2006-0046,César Vallejo,Nelinho Quina,79,,normal,RSSSF
+2006-0046,César Vallejo,Juan Colchado,85,,normal,RSSSF
+2006-0046,Deportivo Curibamba,Christian Sánchez,66,,normal,RSSSF
+2006-0047,UTC,Luis Salhuana,27,,normal,RSSSF
+2006-0047,Universidad San Marcos,Andy Pando,13,,normal,RSSSF
+2006-0048,Deportivo Aviación,Juan Luna,15,,normal,RSSSF
+2006-0048,Deportivo Aviación,Roberto Cornejo,72,,normal,RSSSF
+2006-0049,Universidad San Marcos,Raúl Navarrete,,,normal,RSSSF
+2006-0049,Universidad San Marcos,Nicolás Nieri,,,normal,RSSSF
+2006-0049,La Peña Sporting,Enrique Caldas,,,normal,RSSSF
+2006-0050,Deportivo Municipal,Ricardo Pérez,57,,normal,RSSSF
+2006-0051,Olímpico Somos Perú,Pedro Sanguinetti,46,,normal,RSSSF
+2006-0051,Olímpico Somos Perú,Luiggi Flores,55,,normal,RSSSF
+2006-0052,Alfonso Ugarte,Johny Sandoval,54,,normal,RSSSF
+2006-0053,Deportivo Aviación,Giancarlo Chichizola,70,,normal,RSSSF
+2006-0053,Deportivo Aviación,Juan Luna,82,,normal,RSSSF
+2006-0053,Deportivo Aviación,José Galiquio,92,,contra,RSSSF
+2006-0054,Defensor Villa del Mar,Cristhian Salinas,32,,normal,RSSSF
+2006-0054,Atlético Minero,Wilkin Cavero,9,,normal,RSSSF
+2006-0055,La Peña Sporting,Enrique Caldas,31,,normal,RSSSF
+2006-0055,Olímpico Somos Perú,Jorge Ramos,53,,normal,RSSSF
+2006-0056,Deportivo Aviación,Félix Otoya,21,,normal,RSSSF
+2006-0056,Alfonso Ugarte,Alejandro Vasconzuelos,78,,normal,RSSSF
+2006-0057,UTC,Cristhian Carrión,65,,normal,RSSSF
+2006-0057,UTC,Roberto Dolorier,80,,normal,RSSSF
+2006-0058,Deportivo Municipal,Juan Saavedra,4,,normal,RSSSF
+2006-0059,Atlético Minero,Wilkin Cavero,60,,normal,RSSSF
+2006-0059,Atlético Minero,Julio Melgar,71,,normal,RSSSF
+2006-0060,César Vallejo,Pierre Espinoza,44,,normal,RSSSF
+2006-0060,América Cochahuayco,Jorge Lozada,69,,normal,RSSSF
+2006-0061,Universidad San Marcos,Atilio Muente,19,,normal,RSSSF
+2006-0062,Deportivo Aviación,Giancarlo Chichizola,8,,normal,RSSSF
+2006-0062,Deportivo Aviación,Giancarlo Chichizola,75,,normal,RSSSF
+2006-0063,Olímpico Somos Perú,Pedro Sanguinetti,91,,normal,RSSSF
+2006-0063,Deportivo Municipal,Marco Portilla,57,,normal,RSSSF
+2006-0064,Alfonso Ugarte,Johny Sandoval,13,,normal,RSSSF
+2006-0064,Alfonso Ugarte,Cupper Tito,71,,normal,RSSSF
+2006-0065,UTC,Aldo Mora,54,,normal,RSSSF
+2006-0065,UTC,Clemente Franco,80,,normal,RSSSF
+2006-0066,Defensor Villa del Mar,Willy Rios,35,,normal,RSSSF
+2006-0067,Universidad San Marcos,Luis Bocangel,2,,normal,RSSSF
+2006-0067,Universidad San Marcos,Nicolás Nieri,46,,normal,RSSSF
+2006-0067,Universidad San Marcos,Andy Pando,61,,normal,RSSSF
+2006-0067,Universidad San Marcos,Atilio Muente,70,,normal,RSSSF
+2006-0068,Atlético Minero,Wilkin Cavero,,,normal,RSSSF
+2006-0068,Deportivo Aviación,Gary Silva,,,normal,RSSSF
+2006-0068,Deportivo Aviación,Juan Luna,,,normal,RSSSF
+2006-0068,Deportivo Aviación,Giancarlo Chichizola,,,normal,RSSSF
+2006-0069,América Cochahuayco,Sergio Kanashiro,9,,normal,RSSSF
+2006-0069,Alfonso Ugarte,Johny Sandoval,48,,normal,RSSSF
+2006-0069,Alfonso Ugarte,Guillermo Cruzate,67,,normal,RSSSF
+2006-0069,Alfonso Ugarte,Henry Cruz,80,,normal,RSSSF
+2006-0070,UTC,Roberto Dolorier,10,,normal,RSSSF
+2006-0070,UTC,Roberto Dolorier,20,,normal,RSSSF
+2006-0070,UTC,Aldo Mora,84,,normal,RSSSF
+2006-0070,La Peña Sporting,Luis Espinoza,80,,normal,RSSSF
+2006-0070,La Peña Sporting,Javier Oliva,83,,normal,RSSSF
+2006-0071,Olímpico Somos Perú,Jorge Ramos,32,,normal,RSSSF
+2006-0071,César Vallejo,Juan Colchado,76,,normal,RSSSF
+2006-0072,Deportivo Municipal,Juan Saavedra,39,,normal,RSSSF
+2006-0072,Deportivo Municipal,Ricardo Pérez,43,,normal,RSSSF
+2006-0073,La Peña Sporting,Enrique Caldas,50,,normal,RSSSF
+2006-0073,La Peña Sporting,Carlos Neuhaus,56,,normal,RSSSF
+2006-0073,La Peña Sporting,Roy Espinoza,65,,normal,RSSSF
+2006-0073,Atlético Minero,Wilkin Cavero,21,,normal,RSSSF
+2006-0073,Atlético Minero,Julio Melgar,46,,normal,RSSSF
+2006-0073,Atlético Minero,Julio Tataje,53,,normal,RSSSF
+2006-0073,Atlético Minero,Julio Tataje,72,,normal,RSSSF
+2006-0074,Olímpico Somos Perú,Jorge Ramos,65,,normal,RSSSF
+2006-0076,Deportivo Municipal,Ricardo Pérez,31,,normal,RSSSF
+2006-0076,Deportivo Municipal,Roberto Farfán,57,,normal,RSSSF
+2006-0076,Deportivo Municipal,Roberto Farfán,77,,normal,RSSSF
+2006-0076,UTC,Roberto Dolorier,45,,normal,RSSSF
+2006-0076,UTC,Roberto Dolorier,90,,normal,RSSSF
+2006-0077,Alfonso Ugarte,Guillermo Cruzate,70,,normal,RSSSF
+2006-0077,Universidad San Marcos,Pedro Román,24,,normal,RSSSF
+2006-0079,Universidad San Marcos,Pedro Román,35,,normal,RSSSF
+2006-0079,América Cochahuayco,Jorge Lozada,29,,normal,RSSSF
+2006-0079,América Cochahuayco,Jaime Rozeznik,81,,normal,RSSSF
+2006-0080,Atlético Minero,Javier Lovera,,,normal,RSSSF
+2006-0080,Atlético Minero,Julio Tataje,,,normal,RSSSF
+2006-0080,Atlético Minero,Paul Reyes,,,normal,RSSSF
+2006-0080,Atlético Minero,Edwin Retamozo,,,normal,RSSSF
+2006-0081,UTC,Wilmer Vásquez,69,,normal,RSSSF
+2006-0081,Deportivo Aviación,Juan Luna,78,,normal,RSSSF
+2006-0082,La Peña Sporting,Jimmy Barrenzuela,22,,normal,RSSSF
+2006-0082,Deportivo Municipal,Roberto Farfán,93,,normal,RSSSF
+2006-0083,Olímpico Somos Perú,Jorge Ramos,53,,normal,RSSSF
+2006-0084,Defensor Villa del Mar,Nelsinho Saldaña,49,,normal,RSSSF
+2006-0086,América Cochahuayco,Sergio Kanashiro,53,,normal,RSSSF
+2006-0086,Olímpico Somos Perú,Cristhian Salazar,75,,normal,RSSSF
+2006-0087,César Vallejo,Martín Dallorso,,,normal,RSSSF
+2006-0087,César Vallejo,Paul Ramos,,,normal,RSSSF
+2006-0087,César Vallejo,Edson Mejía,,,normal,RSSSF
+2006-0087,César Vallejo,Jesús Reyes,,,normal,RSSSF
+2006-0087,César Vallejo,Jorge Chávez,,,normal,RSSSF
+2006-0087,La Peña Sporting,Jimmy Barrenzuela,,,normal,RSSSF
+2006-0088,Deportivo Municipal,Roberto Farfán,41,,normal,RSSSF
+2006-0088,Deportivo Municipal,Joao Luperdi,47,,penalti,RSSSF
+2006-0089,Alfonso Ugarte,Cupper Titto,14,,normal,RSSSF
+2006-0089,Alfonso Ugarte,Alejandro Vasconzuelos,57,,normal,RSSSF
+2006-0089,Alfonso Ugarte,Wilber Ramírez,77,,penalti,RSSSF
+2006-0090,Deportivo Curibamba,Cristian Sánchez,25,,normal,RSSSF
+2006-0091,Deportivo Aviación,Bratzo Gil,25,,normal,RSSSF
+2006-0092,Atlético Minero,Wilkin Cavero,24,,normal,RSSSF
+2006-0092,Atlético Minero,Giovanni Ascensio,48,,normal,RSSSF
+2006-0092,Atlético Minero,Paul Reyes,69,,normal,RSSSF
+2006-0092,Alfonso Ugarte,Cupper Titto,37,,normal,RSSSF
+2006-0092,Alfonso Ugarte,Martín Reátegui,83,,contra,RSSSF
+2006-0093,Universidad San Marcos,Luis Bocangel,34,,normal,RSSSF
+2006-0094,UTC,Martín Coba,58,,normal,RSSSF
+2006-0095,Defensor Villa del Mar,Carlos Ramos,,,normal,RSSSF
+2006-0095,Defensor Villa del Mar,Carlos Ramos,,,normal,RSSSF
+2006-0095,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2006-0095,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2006-0095,América Cochahuayco,Víctor Balta,,,normal,RSSSF
+2006-0096,Deportivo Municipal,Marco Portilla,62,,normal,RSSSF
+2006-0096,César Vallejo,Paul Ramos,30,,normal,RSSSF
+2006-0097,Deportivo Aviación,Giancarlo Chichizola,44,,normal,RSSSF
+2006-0097,Deportivo Municipal,Juan Iriarte,17,,normal,RSSSF
+2006-0097,Deportivo Municipal,Ricardo Pérez,90,,normal,RSSSF
+2006-0098,Universidad San Marcos,Atilio Muente,35,,normal,RSSSF
+2006-0098,Universidad San Marcos,Andy Pando,60,,normal,RSSSF
+2006-0100,Deportivo Curibamba,Víctor Illescas,7,,normal,RSSSF
+2006-0100,Deportivo Curibamba,Marcelo Joao,73,,normal,RSSSF
+2006-0101,César Vallejo,Edson Mejía,55,,normal,RSSSF
+2006-0101,César Vallejo,Edson Mejía,68,,normal,RSSSF
+2006-0101,César Vallejo,Gary Arias,75,,normal,RSSSF
+2006-0101,César Vallejo,Jorge Chávez,,,normal,RSSSF
+2006-0101,UTC,Martín Coba,42,,normal,RSSSF
+2006-0101,UTC,Aldo Mora,93,,normal,RSSSF
+2006-0102,América Cochahuayco,Karl Fernández ?,,,normal,RSSSF
+2006-0102,América Cochahuayco,Carlo Baldo,77,,normal,RSSSF
+2006-0102,Atlético Minero,Wilkin Cavero ?,,,normal,RSSSF
+2006-0102,Atlético Minero,Wilkin Cavero ?,66,,penalti,RSSSF
+2006-0103,La Peña Sporting,Enrique Caldas,,,normal,RSSSF
+2006-0103,La Peña Sporting,Enrique Caldas,,,normal,RSSSF
+2006-0103,La Peña Sporting,Enrique Caldas,,,normal,RSSSF
+2006-0103,La Peña Sporting,Nil Ruiz,,,normal,RSSSF
+2006-0103,La Peña Sporting,Miguel Chuy,,,normal,RSSSF
+2006-0103,La Peña Sporting,Carlos Neuhaus,,,normal,RSSSF
+2006-0104,César Vallejo,Paul Ramos,,,normal,RSSSF
+2006-0104,Deportivo Aviación,Gino Pèrez,,,normal,RSSSF
+2006-0104,Deportivo Aviación,Gino Pèrez,,,normal,RSSSF
+2006-0105,Deportivo Municipal,Roberto Farfán,8,,normal,RSSSF
+2006-0105,Deportivo Municipal,Juan Iriarte,31,,normal,RSSSF
+2006-0105,Deportivo Municipal,Ricardo Pérez,58,,normal,RSSSF
+2006-0105,Deportivo Curibamba,Pedro Prado,61,,normal,RSSSF
+2006-0106,UTC,Ronald Abanto,,,normal,RSSSF
+2006-0107,Atlético Minero,Elí Sánchez,,,normal,RSSSF
+2006-0107,Universidad San Marcos,Atilio Muente,,,normal,RSSSF
+2006-0107,Universidad San Marcos,William Rivera,,,normal,RSSSF
+2006-0108,Defensor Villa del Mar,Carlos Ramos,,,normal,RSSSF
+2006-0108,Defensor Villa del Mar,Jairzinho Saldaña,,,normal,RSSSF
+2006-0108,Olímpico Somos Perú,Omar Cuya,,,normal,RSSSF
+2006-0109,Deportivo Aviación,Bratzo Gil,70,,normal,RSSSF
+2006-0110,Universidad San Marcos,Andy Pando,10,,normal,RSSSF
+2006-0110,UTC,Roberto Dolorier,77,,normal,RSSSF
+2006-0111,Olímpico Somos Perú,Jorge Ramos,92,,normal,RSSSF
+2006-0111,Atlético Minero,Wilkin Cavero,61,,normal,RSSSF
+2006-0111,Atlético Minero,Javier Lovera,84,,normal,RSSSF
+2006-0112,América Cochahuayco,Miguel Chávez,84,,normal,RSSSF
+2006-0112,La Peña Sporting,Manuel Caldas,10,,normal,RSSSF
+2006-0112,La Peña Sporting,Manuel Caldas,75,,normal,RSSSF
+2006-0112,La Peña Sporting,Manuel Caldas,81,,normal,RSSSF
+2006-0113,Alfonso Ugarte,Wilmer Ramirez,63,,normal,RSSSF
+2006-0113,Alfonso Ugarte,Wilmer Ramirez,70,,normal,RSSSF
+2006-0113,Deportivo Municipal,Marco Portilla,93,,normal,RSSSF
+2006-0114,Deportivo Curibamba,Cristian Sánchez,19,,normal,RSSSF
+2006-0114,Deportivo Curibamba,Víctor Illescas,58,,normal,RSSSF
+2006-0114,César Vallejo,Carlos Otero,81,,normal,RSSSF
+2006-0115,César Vallejo,Diego Santana,,,normal,RSSSF
+2006-0115,César Vallejo,Carlos Otero,,,normal,RSSSF
+2006-0115,César Vallejo,Paul Ramos,,,normal,RSSSF
+2006-0115,César Vallejo,Jesús Reyes,,,normal,RSSSF
+2006-0115,Alfonso Ugarte,Jojjansi Bustos,,,normal,RSSSF
+2006-0115,Alfonso Ugarte,Jojjansi Bustos,,,normal,RSSSF
+2006-0116,UTC,Juan Aponte,60,,normal,RSSSF
+2006-0117,Deportivo Municipal,Marco Portilla,92,,normal,RSSSF
+2006-0118,Deportivo Aviación,Juan Luna,9,,normal,RSSSF
+2006-0119,Universidad San Marcos,Jorge Aguirre,15,,normal,RSSSF
+2006-0122,Alfonso Ugarte,Cupper Titto,,,normal,RSSSF
+2006-0122,Alfonso Ugarte,Cupper Titto,,,normal,RSSSF
+2006-0122,Alfonso Ugarte,Luis Sánchez,,,normal,RSSSF
+2006-0122,Alfonso Ugarte,Wilmer Ramírez,,,normal,RSSSF
+2006-0122,Deportivo Aviación,Juan Luna,,,normal,RSSSF
+2006-0122,Deportivo Aviación,Gino Pérez,,,normal,RSSSF
+2006-0124,Atlético Minero,Julio Melgar,,,normal,RSSSF
+2006-0124,Atlético Minero,Julio Melgar,,,normal,RSSSF
+2006-0124,Atlético Minero,Wilkin Cavero,,,normal,RSSSF
+2006-0125,UTC,Roberto Dolorier,,,normal,RSSSF
+2006-0125,UTC,Wilmer Vásquez,,,normal,RSSSF
+2006-0126,América Cochahuayco,Bruno Salas,8,,normal,RSSSF
+2006-0126,América Cochahuayco,Bruno Salas,31,,normal,RSSSF
+2006-0126,América Cochahuayco,Robert Ardiles,53,,normal,RSSSF
+2006-0127,Deportivo Municipal,Danfer Doy,82,,normal,RSSSF
+2006-0127,Olímpico Somos Perú,Jorge Ramos,14,,normal,RSSSF
+2006-0128,Universidad San Marcos,Javier Cueto,,,normal,RSSSF
+2006-0128,Universidad San Marcos,Exar Rosales,,,normal,RSSSF
+2006-0129,América Cochahuayco,Bruno Salas,19,,normal,RSSSF
+2006-0129,América Cochahuayco,Bruno Salas,29,,normal,RSSSF
+2006-0130,Atlético Minero,Giovanni Ascensio,,,normal,RSSSF
+2006-0131,La Peña Sporting,Rubén Almanza,89,,normal,RSSSF
+2006-0132,Deportivo Curibamba,Cristian Sánchez,,,normal,RSSSF
+2006-0132,Deportivo Curibamba,Cristian Sánchez,,,normal,RSSSF
+2006-0132,Deportivo Curibamba,Carlos Narrea,,,normal,RSSSF
+2006-0132,Deportivo Curibamba,Carlos Narrea,,,normal,RSSSF
+2006-0132,Alfonso Ugarte,Jhonny Sandoval,,,normal,RSSSF
+2007-0001,César Vallejo,Juan Pérez,,,normal,RSSSF
+2007-0001,César Vallejo,Ricardo Caldas,,,normal,RSSSF
+2007-0003,La Peña Sporting,Mario Gonzales,,,normal,RSSSF
+2007-0003,La Peña Sporting,Orcuya,,,normal,RSSSF
+2007-0004,Alfonso Ugarte,Martín Morales,,,normal,RSSSF
+2007-0004,Unión Huaral,Gustavo Vásquez,,,normal,RSSSF
+2007-0006,Deportivo Aviación,Moisés Condori,33,,normal,RSSSF
+2007-0006,Deportivo Aviación,Wilbert Ramírez,87,,normal,RSSSF
+2007-0007,Atlético Minero,Víctor Illescas,,,normal,RSSSF
+2007-0007,Atlético Minero,Javier Lovera,,,normal,RSSSF
+2007-0007,Atlético Minero,Juan Vergara,,,normal,RSSSF
+2007-0007,Olímpico Somos Perú,Julio Chong,,,normal,RSSSF
+2007-0008,La Peña Sporting,Vladimir Araujo,45,,normal,RSSSF
+2007-0009,César Vallejo,Lee Andonayre,10,,normal,RSSSF
+2007-0009,César Vallejo,Joseph Padilla,82,,normal,RSSSF
+2007-0010,UTC,Wilkin Cavero,18,,normal,RSSSF
+2007-0011,Universidad San Marcos,Óscar del Portal,,,normal,RSSSF
+2007-0011,Universidad San Marcos,Óscar del Portal,,,normal,RSSSF
+2007-0011,Universidad San Marcos,John Villalobos,,,normal,RSSSF
+2007-0012,Olímpico Somos Perú,Hugo Castillo,,,normal,RSSSF
+2007-0012,UTC,Julio Chong,,,contra,RSSSF
+2007-0014,Atlético Minero,Alexander Fajardo,37,,normal,RSSSF
+2007-0014,Atlético Minero,José Córdova,70,,normal,RSSSF
+2007-0014,Atlético Minero,José Córdova,79,,normal,RSSSF
+2007-0014,Atlético Minero,José Córdova,81,,normal,RSSSF
+2007-0014,Atlético Minero,Franco Mendoza,75,,normal,RSSSF
+2007-0015,América Cochahuayco,Pierre Orozco,32,,normal,RSSSF
+2007-0015,César Vallejo,Héctor Rojas,6,,normal,RSSSF
+2007-0015,César Vallejo,Jorge Eurasquín,68,,normal,RSSSF
+2007-0016,César Vallejo,Martín Dall'Orso,55,,normal,RSSSF
+2007-0017,Deportivo Aviación,Félix Otoya,40,,normal,RSSSF
+2007-0017,Deportivo Aviación,Giancarlo Chichizola,46,,normal,RSSSF
+2007-0017,América Cochahuayco,Brian Belline,12,,normal,RSSSF
+2007-0018,Hijos de Acosvinchos,Jacinto Céspedes,29,,normal,RSSSF
+2007-0018,Hijos de Acosvinchos,Jean Paul Ratto,57,,normal,RSSSF
+2007-0018,Olímpico Somos Perú,Giovanni Ascensio,41,,normal,RSSSF
+2007-0018,Olímpico Somos Perú,Carlos Barrena,49,,normal,RSSSF
+2007-0019,Atlético Minero,Julio Tataje,34,,normal,RSSSF
+2007-0019,Atlético Minero,Julio Melgar,80,,normal,RSSSF
+2007-0019,La Peña Sporting,Edgar Tapara,48,,normal,RSSSF
+2007-0019,La Peña Sporting,Aldo Mora,78,,normal,RSSSF
+2007-0020,UTC,Gary Silva,37,,normal,RSSSF
+2007-0020,Universidad San Marcos,Renzo Gonzales,47,,penalti,RSSSF
+2007-0021,Atlético Minero,Edwin Retamozo,23,,normal,RSSSF
+2007-0021,Atlético Minero,José Córdova,77,,normal,RSSSF
+2007-0022,América Cochahuayco,Francesco Carrasco,86,,normal,RSSSF
+2007-0023,La Peña Sporting,Vladimir Araujo,24,,normal,RSSSF
+2007-0023,César Vallejo,Ricardo Caldas,82,,normal,RSSSF
+2007-0024,UTC,Pedro Miranda,65,,normal,RSSSF
+2007-0024,UTC,Pedro Miranda,85,,normal,RSSSF
+2007-0025,Olímpico Somos Perú,Carlos Barrena,80,,penalti,RSSSF
+2007-0025,Olímpico Somos Perú,Richard Chacón,89,,normal,RSSSF
+2007-0026,Universidad San Marcos,Jorge Aguirre,17,,normal,RSSSF
+2007-0026,América Cochahuayco,Brian Belline,25,,normal,RSSSF
+2007-0026,América Cochahuayco,Sergio Kanashiro,51,,normal,RSSSF
+2007-0027,Atlético Minero,Franco Mendoza,,,normal,RSSSF
+2007-0028,Hijos de Acosvinchos,Ángel Guerrero,,,normal,RSSSF
+2007-0029,UTC,Erick Silva,6,,normal,RSSSF
+2007-0029,UTC,Pedro Miranda,63,,normal,RSSSF
+2007-0029,UTC,Roberto Dolorier,76,,normal,RSSSF
+2007-0029,Unión Huaral,Jaime La Torre,22,,penalti,RSSSF
+2007-0030,César Vallejo,Spencer Alcántara,,,normal,RSSSF
+2007-0030,César Vallejo,Spencer Alcántara,,,normal,RSSSF
+2007-0032,Hijos de Acosvinchos,Eduardo Santistéban,37,,normal,RSSSF
+2007-0032,Hijos de Acosvinchos,Ángel Guerrero,45,,normal,RSSSF
+2007-0033,César Vallejo,Spéncer Alcántara,70,,normal,RSSSF
+2007-0034,La Peña Sporting,Mario Gonzales,65,,normal,RSSSF
+2007-0034,Universidad San Marcos,Renzo Gonzales,22,,normal,RSSSF
+2007-0036,Universidad San Marcos,Renzo Gonzales,9,,normal,RSSSF
+2007-0036,Universidad San Marcos,Jorge Aguirre,34,,penalti,RSSSF
+2007-0036,Universidad San Marcos,Juan Quiñones,70,,normal,RSSSF
+2007-0036,Alfonso Ugarte,Juan Cahuas,54,,normal,RSSSF
+2007-0037,Deportivo Aviación,Alexis Aguirre,90,,normal,RSSSF
+2007-0038,Olímpico Somos Perú,Michael Flores,64,,normal,RSSSF
+2007-0038,La Peña Sporting,Jefferson Urbina,85,,normal,RSSSF
+2007-0039,Atlético Minero,José Córdova,19,,normal,RSSSF
+2007-0039,Atlético Minero,Jaime Chumpitaz,51,,normal,RSSSF
+2007-0039,Atlético Minero,Julio Tataje,65,,normal,RSSSF
+2007-0039,América Cochahuayco,Miguel Sifuentes,49,,normal,RSSSF
+2007-0040,Hijos de Acosvinchos,Ángel Guerrero,,,normal,RSSSF
+2007-0040,Hijos de Acosvinchos,Junior Ardián,,,normal,RSSSF
+2007-0041,Olímpico Somos Perú,Hugo Castillo,,,normal,RSSSF
+2007-0041,Olímpico Somos Perú,Michael Flores,,,normal,RSSSF
+2007-0041,Olímpico Somos Perú,Carlos Barrena,,,normal,RSSSF
+2007-0041,Olímpico Somos Perú,Giancarlo Chirinos,,,normal,RSSSF
+2007-0043,Atlético Minero,Luis Flores,,,normal,RSSSF
+2007-0044,Universidad San Marcos,Javier Cueto,,,normal,RSSSF
+2007-0044,Universidad San Marcos,Roberto Rengifo,,,normal,RSSSF
+2007-0044,Universidad San Marcos,Juan Quiñonez,,,normal,RSSSF
+2007-0044,Universidad San Marcos,Renzo Gonzales,,,normal,RSSSF
+2007-0045,Deportivo Aviación,Félix Otoya,,,normal,RSSSF
+2007-0045,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2007-0045,Hijos de Acosvinchos,Angel Guerrero,,,normal,RSSSF
+2007-0046,Olímpico Somos Perú,Carlos García,55,,normal,RSSSF
+2007-0046,Olímpico Somos Perú,Julio Chion,57,,normal,RSSSF
+2007-0046,Olímpico Somos Perú,Michael Flores,62,,normal,RSSSF
+2007-0046,Olímpico Somos Perú,Richard Chacón,78,,normal,RSSSF
+2007-0046,Unión Huaral,José Reyes,28,,normal,RSSSF
+2007-0047,Universidad San Marcos,Jorge Aguirre,,,normal,RSSSF
+2007-0047,Universidad San Marcos,Carlos Vela,,,normal,RSSSF
+2007-0047,Deportivo Aviación,Giancarlo Chichizola,,,normal,RSSSF
+2007-0047,Deportivo Aviación,Félix Otoya,,,normal,RSSSF
+2007-0048,América Cochahuayco,Robert Ardiles,79,,penalti,RSSSF
+2007-0048,América Cochahuayco,Robert Ardiles,92,,normal,RSSSF
+2007-0049,César Vallejo,Spencer Alcántara,,,normal,RSSSF
+2007-0049,César Vallejo,Luis Cordero,,,penalti,RSSSF
+2007-0049,Atlético Minero,Duber Zapata,,,normal,RSSSF
+2007-0050,UTC,Roberto Dolorier,34,,normal,RSSSF
+2007-0050,UTC,Roberto Dolorier,79,,normal,RSSSF
+2007-0050,UTC,Roberto Dolorier,83,,normal,RSSSF
+2007-0051,Atlético Minero,Freddy Medina,,,normal,RSSSF
+2007-0051,Atlético Minero,Jorge Leyva,,,normal,RSSSF
+2007-0052,Alfonso Ugarte,Miguel Ortega,45,,normal,RSSSF
+2007-0052,Alfonso Ugarte,Miguel Ortega,79,,normal,RSSSF
+2007-0053,UTC,Ismael Pereda,,,normal,RSSSF
+2007-0053,UTC,Pedro Miranda,,,normal,RSSSF
+2007-0053,César Vallejo,Luis Cordero,,,penalti,RSSSF
+2007-0054,Unión Huaral,Gustavo Vásquez,12,,normal,RSSSF
+2007-0054,América Cochahuayco,Adhemir Villavicencio,18,,normal,RSSSF
+2007-0054,América Cochahuayco,Adhemir Villavicencio,75,,normal,RSSSF
+2007-0054,América Cochahuayco,Pierre Orozco,57,,normal,RSSSF
+2007-0054,América Cochahuayco,Luis Galliquio,82,,normal,RSSSF
+2007-0055,Deportivo Aviación,Bruno Salas,83,,normal,RSSSF
+2007-0055,Deportivo Aviación,Jaime Huertas,87,,normal,RSSSF
+2007-0055,Olímpico Somos Perú,Carlos Barrena,4,,normal,RSSSF
+2007-0056,Deportivo Aviación,Giancarlo Chichizola,29,,normal,RSSSF
+2007-0056,Deportivo Aviación,Alexis Aguirre,72,,normal,RSSSF
+2007-0056,Deportivo Aviación,Crifford Seminario,82,,normal,RSSSF
+2007-0057,Atlético Minero,Víctor Illescas,,,normal,RSSSF
+2007-0057,Atlético Minero,Franco Mendoza,,,penalti,RSSSF
+2007-0057,Atlético Minero,Luis Ojeda,,,normal,RSSSF
+2007-0058,UTC,Ismael Pereda,71,,normal,RSSSF
+2007-0058,América Cochahuayco,Robert Ardiles,38,,normal,RSSSF
+2007-0058,América Cochahuayco,Brian Belline,73,,normal,RSSSF
+2007-0059,Unión Huaral,Eduardo Kahn,57,,normal,RSSSF
+2007-0059,Alfonso Ugarte,Nilton Altamirano,5,,normal,RSSSF
+2007-0059,Alfonso Ugarte,Juan Cahuaz,85,,normal,RSSSF
+2007-0060,César Vallejo,Lee Andonayre,36,,normal,RSSSF
+2007-0060,César Vallejo,Ricardo Caldas,61,,normal,RSSSF
+2007-0061,Unión Huaral,Pedro Díaz,30,,normal,RSSSF
+2007-0061,Unión Huaral,Eduardo Khan,,,normal,RSSSF
+2007-0062,Alfonso Ugarte,Miguel Ortega,15,,normal,RSSSF
+2007-0062,Deportivo Aviación,Carlo Baldo,25,,normal,RSSSF
+2007-0062,Deportivo Aviación,Moisés Condori,28,,normal,RSSSF
+2007-0062,Deportivo Aviación,Alexis Aguirre,67,,normal,RSSSF
+2007-0062,Deportivo Aviación,Wilber Ramírez,90,,normal,RSSSF
+2007-0063,Universidad San Marcos,Pedro Román,50,,normal,RSSSF
+2007-0063,Universidad San Marcos,Juan Quiñónez,92,,normal,RSSSF
+2007-0065,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
+2007-0065,Atlético Minero,Luis Vílchez,,,normal,RSSSF
+2007-0066,Deportivo Aviación,Moisés Condori,45,,normal,RSSSF
+2007-0066,Deportivo Aviación,Giancarlo Chichizola,75,,normal,RSSSF
+2007-0066,Deportivo Aviación,Aldo Cavero,80,,normal,RSSSF
+2007-0066,Unión Huaral,Angello Gonzales,59,,normal,RSSSF
+2007-0067,Atlético Minero,Franco Mendoza,6,,normal,RSSSF
+2007-0067,Atlético Minero,Franco Mendoza,11,,normal,RSSSF
+2007-0067,Atlético Minero,Jorge Leyva,69,,normal,RSSSF
+2007-0067,Atlético Minero,Javier Lovera,77,,normal,RSSSF
+2007-0067,Alfonso Ugarte,Guillermo Cruzate,3,,normal,RSSSF
+2007-0069,César Vallejo,Héctor Rojas,,,normal,RSSSF
+2007-0070,UTC,Wilkin Cavero,73,,normal,RSSSF
+2007-0071,UTC,Ismael Pereda,69,,normal,RSSSF
+2007-0073,César Vallejo,Héctor Rojas,31,,normal,RSSSF
+2007-0073,César Vallejo,Luis Arizaga,37,,contra,RSSSF
+2007-0073,César Vallejo,Ricardo Caldas,54,,normal,RSSSF
+2007-0073,César Vallejo,Víctor Carvajal,56,,normal,RSSSF
+2007-0073,César Vallejo,Lee Andonayre,75,,normal,RSSSF
+2007-0074,Atlético Minero,Román Ojeda,61,,normal,RSSSF
+2007-0075,Deportivo Aviación,Félix Otoya,24,,normal,RSSSF
+2007-0076,Atlético Minero,Jorge Leyva,19,,normal,RSSSF
+2007-0076,Atlético Minero,Jorge Leyva,78,,normal,RSSSF
+2007-0076,Atlético Minero,Edwin Retamozo,55,,normal,RSSSF
+2007-0076,Atlético Minero,Julio Melgar,80,,normal,RSSSF
+2007-0077,Universidad San Marcos,Óscar del Portal,28,,normal,RSSSF
+2007-0077,Universidad San Marcos,Juan Quiñónez,69,,normal,RSSSF
+2007-0077,Olímpico Somos Perú,Pedro Sanguinetti,88,,normal,RSSSF
+2007-0078,Hijos de Acosvinchos,Juan Luna,27,,normal,RSSSF
+2007-0078,América Cochahuayco,Adhemir Villavicencio,49,,normal,RSSSF
+2007-0078,América Cochahuayco,Brian Belline,54,,normal,RSSSF
+2007-0078,América Cochahuayco,Pierre Orozco,84,,normal,RSSSF
+2007-0079,César Vallejo,Lee Andonayre,8,,normal,RSSSF
+2007-0079,La Peña Sporting,Roberto Ruiz,34,,normal,RSSSF
+2007-0080,UTC,Raúl Penalillo,13,,normal,RSSSF
+2007-0080,UTC,Pedro Miranda,46,,normal,RSSSF
+2007-0081,La Peña Sporting,Guillermo Vásquez,22,,normal,RSSSF
+2007-0081,La Peña Sporting,Guillermo Vásquez,90,,normal,RSSSF
+2007-0081,Hijos de Acosvinchos,Juan Luna,10,,normal,RSSSF
+2007-0082,Universidad San Marcos,Óscar del Portal,51,,normal,RSSSF
+2007-0083,Deportivo Aviación,Jaime Huertas,92,,normal,RSSSF
+2007-0083,Atlético Minero,Franco Mendoza,67,,penalti,RSSSF
+2007-0085,Olímpico Somos Perú,Jankarlo Chirinos,16,,normal,RSSSF
+2007-0085,César Vallejo,Héctor Rojas,42,,normal,RSSSF
+2007-0085,César Vallejo,Ricardo Caldas,75,,normal,RSSSF
+2007-0085,César Vallejo,Jorge Erausquin,92,,normal,RSSSF
+2007-0086,Universidad San Marcos,Mauro Vilca,,,normal,RSSSF
+2007-0086,Universidad San Marcos,Juan Quiñónez,,,normal,RSSSF
+2007-0086,La Peña Sporting,Willy Ríos,,,normal,RSSSF
+2007-0086,La Peña Sporting,Mario Gonzales,,,normal,RSSSF
+2007-0087,Olímpico Somos Perú,Jankarlo Chirinos,62,,normal,RSSSF
+2007-0087,América Cochahuayco,Luis Galliquio,38,,normal,RSSSF
+2007-0088,César Vallejo,Ricardo Caldas,,,normal,RSSSF
+2007-0088,César Vallejo,Ricardo Caldas,,,normal,RSSSF
+2007-0088,César Vallejo,Ricardo Caldas,,,normal,RSSSF
+2007-0088,César Vallejo,Joseph Padilla,,,normal,RSSSF
+2007-0088,César Vallejo,Lee Andonayre,,,normal,RSSSF
+2007-0088,César Vallejo,Duber Zapata,,,normal,RSSSF
+2007-0089,UTC,Ismael Pereda,17,,normal,RSSSF
+2007-0089,UTC,Wilkin Cavero,81,,normal,RSSSF
+2007-0091,Deportivo Aviación,Alexis Aguirre,37,,normal,RSSSF
+2007-0091,César Vallejo,Lee Andonayre,67,,penalti,RSSSF
+2007-0091,César Vallejo,Jhouseph Padilla,93,,normal,RSSSF
+2007-0092,La Peña Sporting,Roberto Ruiz,24,,normal,RSSSF
+2007-0093,Atlético Minero,Jorge Leyva,27,,normal,RSSSF
+2007-0093,Atlético Minero,Víctor Illescas,50,,normal,RSSSF
+2007-0093,Atlético Minero,Franco Mendoza,61,,normal,RSSSF
+2007-0093,Atlético Minero,Walter Sifuentes,73,,contra,RSSSF
+2007-0094,Unión Huaral,Richard Palomares,,,normal,RSSSF
+2007-0094,Unión Huaral,Israel Kahn,,,normal,RSSSF
+2007-0094,Unión Huaral,Jonathan Casas,,,normal,RSSSF
+2007-0096,Universidad San Marcos,Juan Quiñónez,,,normal,RSSSF
+2007-0096,Universidad San Marcos,Juan Quiñónez,,,normal,RSSSF
+2007-0096,Unión Huaral,Jersson Vásquez,,,normal,RSSSF
+2007-0096,Unión Huaral,Jersson Vásquez,,,normal,RSSSF
+2007-0096,Unión Huaral,Jersson Vásquez,,,normal,RSSSF
+2007-0096,Unión Huaral,Richard Palomares,,,normal,RSSSF
+2007-0097,Hijos de Acosvinchos,Gino Pérez,18,,normal,RSSSF
+2007-0097,Deportivo Aviación,Alexis Aguirre,25,,normal,RSSSF
+2007-0097,Deportivo Aviación,Carlos Mogollón,28,,normal,RSSSF
+2007-0097,Deportivo Aviación,Crifford Seminario,75,,normal,RSSSF
+2007-0099,La Peña Sporting,Wladimir Araujo,73,,penalti,RSSSF
+2007-0102,Atlético Minero,Jorge Leyva,14,,normal,RSSSF
+2007-0102,César Vallejo,Ricardo Caldas,69,,normal,RSSSF
+2007-0103,La Peña Sporting,Mario Gonzales,,,normal,RSSSF
+2007-0103,La Peña Sporting,Mario Gonzales,,,normal,RSSSF
+2007-0103,UTC,Wilkin Cavero,,,normal,RSSSF
+2007-0103,UTC,Wilkin Cavero,,,normal,RSSSF
+2007-0103,UTC,Wilkin Cavero,,,normal,RSSSF
+2007-0104,Universidad San Marcos,Juan Pérez,,,normal,RSSSF
+2007-0104,Universidad San Marcos,Pedro Román,,,normal,RSSSF
+2007-0105,Unión Huaral,Jersson Vásquez,,,normal,RSSSF
+2007-0105,Unión Huaral,Jersson Vásquez,,,normal,RSSSF
+2007-0105,Unión Huaral,José Reyes,,,normal,RSSSF
+2007-0105,Olímpico Somos Perú,Luther Campos,,,normal,RSSSF
+2007-0105,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
+2007-0105,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
+2007-0105,Olímpico Somos Perú,Carlos García,,,normal,RSSSF
+2007-0106,América Cochahuayco,Robert Ardiles,,,normal,RSSSF
+2007-0106,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
+2007-0106,América Cochahuayco,Pierre Orozco,,,normal,RSSSF
+2007-0106,América Cochahuayco,Pierre Orozco,,,normal,RSSSF
+2007-0106,Unión Huaral,Dávila,,,normal,RSSSF
+2007-0108,César Vallejo,Ricardo Caldas 45 +,,,normal,RSSSF
+2007-0108,César Vallejo,Ricardo Caldas 45 +,72,,normal,RSSSF
+2007-0108,César Vallejo,Ricardo Caldas 45 +,88,,normal,RSSSF
+2007-0108,César Vallejo,Víctor Carvajal,51,,normal,RSSSF
+2007-0108,César Vallejo,Víctor Carvajal,70,,normal,RSSSF
+2007-0108,César Vallejo,Luis Cordero,74,,normal,RSSSF

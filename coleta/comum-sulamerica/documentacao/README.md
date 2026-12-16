@@ -21,7 +21,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Segunda Divisão Equatoriana | 76 (1967 Costa–2026) | 44 | 5403 | 0 | 0 | 88 | 14 / 14 | sim | 8c2778dd | 2 | [ecu-2](ecu-2.md) |
 | Segunda Divisão Paraguaia | 108 (1910–2026) | 79 | 4879 | 1530 | 0 | 78 | 9 / 15 | sim | 558f0bc7 | 3 | [par-2](par-2.md) |
 | Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4259 | 2670 | 0 | 147 | 16 / 9 | sim | 1cc43352 | 0 | [ven-2](ven-2.md) |
-| Segunda Divisão Chilena | 89 (1935–2026) | 19 | 14187 | 6407 | 0 | 80 | 37 / 30 | não | — | 0 | [chi-2](chi-2.md) |
+| Segunda Divisão Chilena | 89 (1935–2026) | 19 | 14187 | 6407 | 0 | 80 | 37 / 30 | não | 7b851971 | 0 | [chi-2](chi-2.md) |
+| Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4525 | 2484 | 0 | 148 | 17 / 12 | não | — | 0 | [per-2](per-2.md) |
 
 ## Pendências de todas as competições
 
@@ -94,6 +95,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **chi-2:** Sem jogos: 1935-1949 (Serie B e DIVHA, só o campeão), 1984-1986 e 1993-1995 (só as tabelas da RSSSF) e 1992 (só o campeão). Jogos parciais: 1987-1991 (só as liguillas), 2012 e 2013/14 (só as fases finais), 2018 (143 dos 240 jogos da fase regular na Wikipédia). Fonte que resolveria: o ogol (zerozero) para 1984-1995 e 2012-2014, não baixado.
 - **chi-2:** Artilheiros só onde a ficha da Wikipédia traz (11 edições); as listas "Topscorers" da RSSSF não entraram.
 - **chi-2:** Sem autores dos gols nas edições da Wikipédia (2012 em diante); a ESPN não entra.
+- **per-2:** Coletada em 16/12/2026 (fase 3 do plano único, 2ª divisão do Peru; escopo A: o 2º nível de cada época, 1912-2026; anos com dois campeões em duas edições). Ainda não está no banco.
+- **per-2:** Sem jogos: 1912-1997 (o campeão, e o vice até 1934; 1983 e 1993-1997 com as tabelas da RSSSF). Jogos de 1998 a 2026. Fonte que resolveria os anos antigos: jornais de Lima (El Comercio) e a FPF.
+- **per-2:** Divergências de campeão com a Wikipédia em espanhol (1929, 1936, 1940; campeões em 1937, 1938, 1941, 1942 e 1973, sem torneio na RSSSF): ficam a RSSSF; terceira fonte pedida.
+- **per-2:** Artilheiros só onde a ficha da Wikipédia traz (4 edições); as listas da RSSSF não entraram.
+- **per-2:** A Copa Perú fica de fora (competição à parte; pode entrar depois como per-copa ou como 2º nível da época).
 
 ## Próximas competições
 
