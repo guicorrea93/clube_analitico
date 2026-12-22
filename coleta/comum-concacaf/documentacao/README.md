@@ -31,7 +31,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Granadino | 35 (1962–2025) | 10 | 1635 | 0 | 0 | 35 | 14 / 2 | não | cce1f03a | 0 | [grn-1](grn-1.md) |
 | Campeonato Bermudense | 63 (1963/64–2025/26) | 29 | 2323 | 1008 | 0 | 34 | 21 / 5 | não | ef539371 | 0 | [ber-1](ber-1.md) |
 | Campeonato Barbadiano | 67 (1937/38–2026) | 38 | 2250 | 1752 | 0 | 51 | 19 / 1 | não | 8f665af3 | 0 | [brb-1](brb-1.md) |
-| Campeonato Montserratense | 9 (1974–2016) | 7 | 3 | 0 | 0 | 7 | 0 / 0 | não | — | 0 | [msr-1](msr-1.md) |
+| Campeonato Montserratense | 9 (1974–2016) | 7 | 3 | 0 | 0 | 7 | 0 / 0 | não | d7f51b4d | 0 | [msr-1](msr-1.md) |
+| Campeonato Belizenho | 55 (1991–2026 Apertura) | 4 | 2908 | 2098 | 0 | 63 | 41 / 4 | não | — | 0 | [blz-1](blz-1.md) |
 
 ## Pendências de todas as competições
 
@@ -153,9 +154,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **msr-1:** Só 8 títulos conhecidos (1974 a 2016) e 1996/97 abandonado; 2000 e 2001 com a tabela final, 2002/03 com um jogo e o topo da tabela, o resto só com o campeão. Fonte que resolveria: a MFA (Montserrat Football Association) ou o Montserrat Reporter da época.
 - **msr-1:** Identidades como a RSSSF: o Police de 1974 separado do Royal Montserrat Police Force; Ideal SC = Ideal Boys = Ideal Printers.
 - **msr-1:** A ESPN não cobre a liga; o ogol não tem a liga (sem escudos pelo ogol).
+- **blz-1:** 1991/92 a 1994/95 só o campeão (e o vice); 1991 e 1995/96 a 1997/98 com parte dos jogos; 2012 Clausura só com as tabelas das zonas e os playoffs. Fonte que resolveria: a FFB (Football Federation of Belize) ou o Amandala / The Reporter da época (a RSSSF usa o Amandala e o Belize Times).
+- **blz-1:** Tabelas da página que não fecham com os jogos, explicadas no relatório: 1998/99 (um "drw" sem placar e os gols, como a própria página avisa), 2000/01 e 2005/06 (uma linha com o número de jogos errado) e 2003 (um gol para três clubes).
+- **blz-1:** Identidades das notas da RSSSF: Verdes = Real Verdes = Hankook Verdes; Belmopan Bandits = Internacional FC = Belmopan FC; Griga United = Dangriga Jaguars = Grigamandala; San Pedro Sea Hawks = Ambergris Turquoise = San Pedro FC (de 2001/02); La Victoria Dolphins (1998/99) = San Pedro Dolphins. Separados por falta de fonte: Placencia Pirates e Placencia Assassins, Toledo Ambassadors e Freedom Fighters, Benque Viejo United e Benque Viejo DC United.
+- **blz-1:** Fora: a liga de Belize City (1919/20 a 1978/79) e a Inter-District (1952 a 1979/80), que podem virar competições próprias (só os campeões na lista); o torneio "A" da federação (2002/03 e 2003/04); o Clausura 2026/27, em andamento. A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-blz-1/, só o Opening).
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Belize (`blz-1`); depois Aruba... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Aruba (`aru-1`); depois Dominica... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).

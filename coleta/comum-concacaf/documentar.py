@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["mex-1", "usa-1", "crc-1", "hon-1", "gua-1", "slv-1", "pan-1", "can-1", "jam-1", "cuw-1", "hai-1", "tri-1", "sur-1", "nca-1", "dom-1", "guy-1", "skn-1", "pur-1", "cub-1", "lca-1", "atg-1", "vin-1", "grn-1", "ber-1", "brb-1", "msr-1"]   # slugs prontos, na ordem da coleta (mex-1, usa-1, ...)
-PAIS: dict[str, str] = {"mex-1": "mex", "usa-1": "usa", "crc-1": "crc", "hon-1": "hon", "gua-1": "gua", "slv-1": "slv", "pan-1": "pan", "can-1": "can", "jam-1": "jam", "cuw-1": "cuw", "hai-1": "hai", "tri-1": "tri", "sur-1": "sur", "nca-1": "nca", "dom-1": "dom", "guy-1": "guy", "skn-1": "skn", "pur-1": "pur", "cub-1": "cub", "lca-1": "lca", "atg-1": "atg", "vin-1": "vin", "grn-1": "grn", "ber-1": "ber", "brb-1": "brb", "msr-1": "msr"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["mex-1", "usa-1", "crc-1", "hon-1", "gua-1", "slv-1", "pan-1", "can-1", "jam-1", "cuw-1", "hai-1", "tri-1", "sur-1", "nca-1", "dom-1", "guy-1", "skn-1", "pur-1", "cub-1", "lca-1", "atg-1", "vin-1", "grn-1", "ber-1", "brb-1", "msr-1", "blz-1"]   # slugs prontos, na ordem da coleta (mex-1, usa-1, ...)
+PAIS: dict[str, str] = {"mex-1": "mex", "usa-1": "usa", "crc-1": "crc", "hon-1": "hon", "gua-1": "gua", "slv-1": "slv", "pan-1": "pan", "can-1": "can", "jam-1": "jam", "cuw-1": "cuw", "hai-1": "hai", "tri-1": "tri", "sur-1": "sur", "nca-1": "nca", "dom-1": "dom", "guy-1": "guy", "skn-1": "skn", "pur-1": "pur", "cub-1": "cub", "lca-1": "lca", "atg-1": "atg", "vin-1": "vin", "grn-1": "grn", "ber-1": "ber", "brb-1": "brb", "msr-1": "msr", "blz-1": "blz"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -287,6 +287,21 @@ PENDENCIAS: dict[str, list[str]] = {
         "Identidades como a RSSSF: o Police de 1974 separado do Royal Montserrat Police Force; Ideal SC = Ideal Boys = Ideal "
         "Printers.",
         "A ESPN não cobre a liga; o ogol não tem a liga (sem escudos pelo ogol).",
+    ],
+    "blz-1": [
+        "1991/92 a 1994/95 só o campeão (e o vice); 1991 e 1995/96 a 1997/98 com parte dos jogos; 2012 Clausura só com as "
+        "tabelas das zonas e os playoffs. Fonte que resolveria: a FFB (Football Federation of Belize) ou o Amandala / The "
+        "Reporter da época (a RSSSF usa o Amandala e o Belize Times).",
+        "Tabelas da página que não fecham com os jogos, explicadas no relatório: 1998/99 (um \"drw\" sem placar e os gols, "
+        "como a própria página avisa), 2000/01 e 2005/06 (uma linha com o número de jogos errado) e 2003 (um gol para três "
+        "clubes).",
+        "Identidades das notas da RSSSF: Verdes = Real Verdes = Hankook Verdes; Belmopan Bandits = Internacional FC = Belmopan "
+        "FC; Griga United = Dangriga Jaguars = Grigamandala; San Pedro Sea Hawks = Ambergris Turquoise = San Pedro FC (de "
+        "2001/02); La Victoria Dolphins (1998/99) = San Pedro Dolphins. Separados por falta de fonte: Placencia Pirates e "
+        "Placencia Assassins, Toledo Ambassadors e Freedom Fighters, Benque Viejo United e Benque Viejo DC United.",
+        "Fora: a liga de Belize City (1919/20 a 1978/79) e a Inter-District (1952 a 1979/80), que podem virar competições "
+        "próprias (só os campeões na lista); o torneio \"A\" da federação (2002/03 e 2003/04); o Clausura 2026/27, em "
+        "andamento. A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-blz-1/, só o Opening).",
     ],
 }
 
@@ -620,8 +635,8 @@ def main() -> None:
             idx.append(f"- **{slug}:** {p}")
     idx += ["", "## Próximas competições", "",
             "- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da "
-            "CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Belize "
-            "(`blz-1`); depois Aruba... Antes de cada uma, o escopo ao Guilherme.",
+            "CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Aruba "
+            "(`aru-1`); depois Dominica... Antes de cada uma, o escopo ao Guilherme.",
             "- Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.",
             "- A MLS 2026 entra na `usa-1` depois da final (18/12/2026).", ""]
     (SAIDA / "README.md").write_text("\n".join(idx), encoding="utf-8")

@@ -69,6 +69,7 @@ APELIDOS = {
     "ber-1": {"Paget Lions CC": "Paget Lions", "Wanderers Bermuda": "BAA Wanderers"},   # 2018/19: o BAA Wanderers
     "brb-1": {"Empire Club": "Empire", "Kick Start FC": "Kickstart Rush", "Pinelands United": "Pinelands",
               "Porey Springs United": "Porey Springs", "S. Johns Sonnets": "St John Sonnets", "St. Andrews Lions": "St. Andrew Lions"},
+    "blz-1": {"Belize Def. Force": "Belize Defence Force", "Paradise/Freed. Fighters": "Freedom Fighters"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

@@ -48,6 +48,8 @@ EDICAO_ATUAL = {
     "grn-1": "/edicao/liga-grenada-2026/227082",   # 16/12/2026 (pela página do FC Camerhogne: o ogol não acha a liga pela busca)
     "ber-1": "/edicao/digicel-premier-division-2026-27/225027",   # 22/12/2026 (da página da liga, /competicao/liga-bermuda)
     "brb-1": "/edicao/liga-barbados-2026/211640",   # 22/12/2026 (da página da liga, /competicao/liga-barbados)
+    "blz-1": "/edicao/belize-league-opening-2026-27/222521",   # 22/12/2026 (da página do país, /pais/belize; o Closing é
+    # outra competição no ogol, /competicao/belize-league-closing/4940: os escudos saem do Opening)
     "usa-1": "/edicao/major-league-soccer-2026/210285",   # USA1-015 (10/12/2026; só a MLS: a NASL e a ASL não estão no ogol)
 }
 ULTIMO = 2026   # ano em que termina a última temporada terminada (2025/26; a CPL de 2026)

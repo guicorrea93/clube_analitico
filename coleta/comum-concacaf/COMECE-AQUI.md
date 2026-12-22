@@ -68,7 +68,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `grn-1` Granadino | 35 (1962–2025, os 30 títulos da lista + 5 sem campeão) | 1.635 | 35 | cce1f03a (22/12) | não |
 | `ber-1` Bermudense | 63 (1963/64–2025/26, liga unificada: os 62 títulos + 2020/21 abandonado) | 2.323 | 34 | ef539371 (22/12) | não |
 | `brb-1` Barbadiano | 67 (1937/38–2026, os 66 títulos da lista + 2020 abandonado) | 2.250 | 51 | 8f665af3 (22/12) | não |
-| `msr-1` Montserratense | 9 (1974–2016, os 8 títulos da lista + 1996/97 abandonado) | 3 | 7 | sem commit (22/12, espera o ok) | não |
+| `msr-1` Montserratense | 9 (1974–2016, os 8 títulos da lista + 1996/97 abandonado) | 3 | 7 | d7f51b4d (22/12) | não |
+| `blz-1` Belizenho | 55 (1991–2026 Apertura, liga nacional: os 53 títulos + 2011 e 2020 Clausura abandonados) | 2.908 | 63 | sem commit | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -114,8 +115,8 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 23 | Granada (168) | `grn-1` | no GitHub cce1f03a (22/12) |
 | 24 | Bermudas (171) | `ber-1` | no GitHub ef539371 (22/12) |
 | 25 | Barbados (174) | `brb-1` | no GitHub 8f665af3 (22/12) |
-| 26 | Montserrat (175) | `msr-1` | pronto, sem commit (22/12; espera o ok do Guilherme) |
-| 27 | Belize (181) | `blz-1` | |
+| 26 | Montserrat (175) | `msr-1` | no GitHub d7f51b4d (22/12) |
+| 27 | Belize (181) | `blz-1` | pronta, sem commit (22/12) |
 | 28 | Aruba (183) | `aru-1` | |
 | 29 | Dominica (184) | `dma-1` | |
 | 30 | Ilhas Cayman (201) | `cay-1` | |
@@ -178,8 +179,11 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    2020 abandonado; fora a liga da Challenge Cup de antes de 1937), no GitHub 8f665af3 (22/12). Recado de fim de coleta no fim de
    `docs/coleta/pedidos-concacaf.md`.
    **Montserrat (`msr-1`):** pronta em 22/12 (escopo A aprovado nesse dia: os 8 títulos da lista da RSSSF, 1974 a 2016, e
-   1996/97 abandonado), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo
-   ranking: Belize (`blz-1`)**, com o escopo antes.
+   1996/97 abandonado), no GitHub d7f51b4d (22/12). Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Belize (`blz-1`):** pronta em 22/12 (escopo A aprovado nesse dia: a liga nacional de 1991 ao Apertura 2026, os 53 títulos
+   da lista da RSSSF, e 2011 e 2020 Clausura abandonados; dois torneios por temporada de 2009 em diante, "AAAA Apertura" e
+   "AAAA Clausura"), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking:
+   Aruba (`aru-1`)**, com o escopo antes.
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -590,6 +594,17 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   Real Iberia inclui o Iberia FBC; La Habana FC (1916) = "La Habana"/"Habana" dos anos 1960 (como a RSSSF conta). 2 pontos
   por vitória até 1998; 1999/00 a 2002/03 com os pênaltis nos empates (3-2-1-0). Homônimos com o país: Olimpia SC,
   Deportivo Español, Cerro, Racing e Azucareros (Cuba).
+- **Belize (22/12, opção A, escolhida pelo Guilherme):** a liga nacional de 1991 (a 1ª temporada semiprofissional) ao Apertura
+  2026, os 53 títulos da lista da RSSSF (`belizechamp.html`, com o vice), e 2011 e 2020 Clausura, abandonados sem campeão.
+  2002/03 a 2004 a BPFL (a liga dissidente, com os clubes da liga nacional; fora o torneio "A" da federação); 2021 Apertura e
+  2022 Clausura o FFB Top League, que substituiu a Premier League (a RSSSF soma os títulos). De 2009 em diante o Fall/Opening
+  é "AAAA Apertura" (o ano em que começa) e o Spring/Closing "AAAA Clausura", como Honduras e Nicarágua; o "2006" da BPFL
+  (agosto a dezembro) é "2006/07", como a página, para não repetir o "2006" da National League. Fora a liga de Belize City
+  (1919/20 a 1978/79), a Inter-District (1952 a 1979/80), o torneio "A" e o Clausura 2026/27 (em andamento). Identidades
+  pelas notas da RSSSF: Verdes = Real Verdes = Hankook Verdes; Belmopan Bandits = Internacional FC = Belmopan FC; La Victoria
+  Dolphins (1998/99) = San Pedro Dolphins; "Santel's" e "Nairi's" perdem o apóstrofo na leitura (o leitor comum descarta o
+  mandante terminado em "'s"). Homônimos com o país: Juventus, Lazio, Southern United, Police United e Boca FC (Belize). O
+  ogol tem só o Opening (escudos).
 - **Montserrat (22/12, opção A, escolhida pelo Guilherme):** os 8 títulos conhecidos da lista da RSSSF (`montserratchamp.html`,
   1974 a 2016) e 1996/97 (a Carib Football League, abandonada depois da erupção do vulcão, 2 jogos, sem campeão). 2000 e 2001
   com a tabela final; 2002/03 com um jogo e o topo da tabela; o resto só com o campeão. O Police de 1974 separado do Royal

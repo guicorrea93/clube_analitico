@@ -1479,3 +1479,41 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    clube). Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 8 achados, todos esperados
    (edições só com o campeão ou só com a tabela; 1996/97 sem classificação).
 8. **Próxima competição:** Belize (`blz-1`), com o escopo antes.
+
+## Recado de fim de coleta — blz-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Belizenho (`blz-1`), 55 edições: a liga nacional de Belize de 1991 (a 1ª temporada
+   semiprofissional) ao Apertura 2026, os 53 títulos da lista de campeões da RSSSF (`belizechamp.html`, com o vice), e 2011
+   e 2020 Clausura, abandonados sem campeão. 2.908 jogos, 63 clubes, 2.098 gols com autor. Fonte: RSSSF (a ESPN não cobre a
+   liga). Campeão batendo com a lista em todas as edições.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Belizenho (blz-1), 55 edições`).
+3. **Teste de carga:** `blz-1: 55 edições, 2908 jogos, 63 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/blz-1/pacote/`;
+   - **país novo: Belize (`BLZ`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos pelo ogol: rodar `baixar_escudos.py --ogol` para a `blz-1` (calendários em `data/cache/ogol-blz-1/`, só o
+     Opening: o Closing é outra competição no ogol; 16 clubes com nome no ogol);
+   - dois torneios por temporada de 2009 em diante ("AAAA Apertura" e "AAAA Clausura", como Honduras e Nicarágua): o painel
+     conta a participação uma vez por ano (EC-019).
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme): de 2002/03 a 2004 a BPFL (a liga dissidente, com os
+   clubes da liga nacional; fora o torneio "A" da federação); 2021 Apertura e 2022 Clausura o FFB Top League, que substituiu
+   a Premier League; o "2006" da BPFL (agosto a dezembro) é "2006/07", como a página, para não repetir o "2006" da National
+   League; fora a liga de Belize City (1919/20 a 1978/79), a Inter-District (1952 a 1979/80) e o Clausura 2026/27 (em
+   andamento). Identidades pelas notas da RSSSF: Verdes = Real Verdes = Hankook Verdes; Belmopan Bandits = Internacional FC
+   = Belmopan FC; Griga United = Dangriga Jaguars = Grigamandala = Griga Tropical; San Pedro Sea Hawks = Ambergris Turquoise
+   = San Pedro FC (de 2001/02); La Victoria Dolphins (1998/99) = San Pedro Dolphins; Sagitún = Midsouth FC; Altitude =
+   Altitude Assassins (separado do Placencia Assassins). Homônimos com o país: Juventus, Lazio, Southern United, Police United
+   e Boca FC (Belize).
+6. **O que não deu para coletar:** os jogos de 1991/92 a 1994/95 (só o campeão e o vice) e parte de 1991 e 1995/96 a
+   1997/98; a fase regular de 2012 Clausura (só as tabelas das zonas); hora, estádio e cartões. Fonte que resolveria: a FFB
+   ou o Amandala / The Reporter da época.
+7. **Onde a revisão deve olhar primeiro:** as identidades que a RSSSF não liga (Placencia Pirates x Placencia Assassins,
+   Toledo Ambassadors x Freedom Fighters, Benque Viejo United x Benque Viejo DC United, Acros Lake x Pickstock Lake); o
+   Corozal FC dos anos 1990 (a página de 1998/99 diz que virou o Sagitún, a de 1999/00 que virou o La Victoria: fica o La
+   Victoria); 2018 Clausura (a final anulada e a final que vale na mesma fase). Varreduras do revisor (`varredura.py` e
+   `datas_repetidas.py`, numa cópia do banco): 29 achados; 13 viraram consertos (as datas do quadrangular de 1999/00 e
+   2000/01, o FC Belize excluído em 2015 Apertura); os 16 que ficam são esperados (edições só com o campeão ou com parte dos
+   jogos, jogos anulados de quem desistiu, 2011 Clausura abandonado antes da final, as duas datas repetidas da página).
+8. **Próxima competição:** Aruba (`aru-1`), com o escopo antes.
