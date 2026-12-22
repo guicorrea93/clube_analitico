@@ -1,0 +1,228 @@
+{
+ "jogos_registrados": "24",
+ "jogos_com_resultado": "22",
+ "gols": "107",
+ "completude": "59.39",
+ "artilheiro": "Mascote (Sampaio Corrêa) 21 gols",
+ "observacoes": "Pesquisa: Gerson Rodrigues (competição), Manoel Raimundo do Amaral (Torneio Início) Fonte: Jornal \"O Combate\" entre 1935 e 1936",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1935-08-04",
+   "mandante": "Montevidéu",
+   "placar": "0-0",
+   "visitante": "Automóvel",
+   "code": "D43AA80DE3B8A2C207238FA421BBA437",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-08-18",
+   "mandante": "Sampaio Corrêa",
+   "placar": "5-0",
+   "visitante": "América",
+   "code": "526D8F73AC77F6A301D1F21D4529A5AF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-08-18",
+   "mandante": "Montevidéu",
+   "placar": "2-5",
+   "visitante": "Tupan SC",
+   "code": "7EF159F1E80356431F10BE0F467CAB00",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-09-01",
+   "mandante": "Montevidéu",
+   "placar": "2-3",
+   "visitante": "América",
+   "code": "9933F1EBF3E78446F204196B78754E14",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-09-01",
+   "mandante": "Sampaio Corrêa",
+   "placar": "5-2",
+   "visitante": "Recife",
+   "code": "CB3E682008DB0AD3023C82D1CEC24B34",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-09-22",
+   "mandante": "Montevidéu",
+   "placar": "1-6",
+   "visitante": "Itararé",
+   "code": "95DB0DD27C928E24E8340C0F5AB4A769",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-10-06",
+   "mandante": "Montevidéu",
+   "placar": "0-2",
+   "visitante": "Recife",
+   "code": "FAEA6C786CE23440EC52F54ED04D120E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-10-13",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-2",
+   "visitante": "Maranhão",
+   "code": "9843774601928DEFAE147567C0D78753",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-11-10",
+   "mandante": "Syrio Brasileiro",
+   "placar": "0-3",
+   "visitante": "América",
+   "code": "38ED3841E6C77B6FE884F6B325EAD7B7",
+   "nota": "[Dúvida] [América ou Tupan?]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-11-10",
+   "mandante": "Recife",
+   "placar": "-",
+   "visitante": "Itararé",
+   "code": "4DD3FF63C6099342FEA490FDE6202B6A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-11-17",
+   "mandante": "Montevidéu",
+   "placar": "0-0",
+   "visitante": "Syrio Brasileiro",
+   "code": "0D3DBC757377979F217055BA8DE79524",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-11-24",
+   "mandante": "Maranhão",
+   "placar": "5-2",
+   "visitante": "América",
+   "code": "0F409F2BFDFB0CD17C26B1B06C904ADB",
+   "nota": "[Dúvida] [Talvez esta partida tenha sido apenas um amistoso. Jogo dos 2º Teams foi 3-1 mas há dúvidas se o veículo de comunicação trocou o resultado com o do 1º Team]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-12-01",
+   "mandante": "Sampaio Corrêa",
+   "placar": "4-1",
+   "visitante": "Itararé",
+   "code": "AC829C41FFB3867CA6050D090AD3F2F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-12-08",
+   "mandante": "Maranhão",
+   "placar": "10-0",
+   "visitante": "Montevidéu",
+   "code": "FD7B1FC23C277931084AF1FE485E6FF0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-12-15",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-3",
+   "visitante": "Tupan SC",
+   "code": "3073C658DDBF00CE90504F4D5474F885",
+   "nota": "[Mascote 11, Vadico 20 | Belfort 1T, Badico 2Tp]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1935-12-22",
+   "mandante": "Sampaio Corrêa",
+   "placar": "10-0",
+   "visitante": "Montevidéu",
+   "code": "BE903E544E155DC498479D8C82A469F2",
+   "nota": "[Vadico (5), Mascote (2), Manoelzinho (2), Elvite]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1936-01-05",
+   "mandante": "Syrio Brasileiro",
+   "placar": "0-4",
+   "visitante": "Tupan SC",
+   "code": "9472B8AEFCF3FBD775CF8329C573DDE5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1936-01-05",
+   "mandante": "Sampaio Corrêa",
+   "placar": "5-3",
+   "visitante": "Automóvel",
+   "code": "C520DA09CAA75AFCCCA7D9AB76785995",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1936-01-12",
+   "mandante": "Automóvel",
+   "placar": "3-1",
+   "visitante": "Tupan SC",
+   "code": "34A3034E3E9396A94CD2521BBBC3142F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1936-01-12",
+   "mandante": "Sampaio Corrêa",
+   "placar": "5-1",
+   "visitante": "Syrio Brasileiro",
+   "code": "B1B13673A82F2FCC70D8BB495494567B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1936-01-19",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Tupan SC",
+   "code": "CA766BF031EAB58786E56EC266CEFDED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1936-01-26",
+   "mandante": "Itararé",
+   "placar": "-",
+   "visitante": "Tupan SC",
+   "code": "AFDA935F0531E8F603D21DBAA0C4188B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1936-01-26",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Automóvel",
+   "code": "938595306DBDACF6E0B8BF4824C80F76",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1936-02-02",
+   "mandante": "Maranhão",
+   "placar": "5-1",
+   "visitante": "Automóvel",
+   "code": "3B1123FD7B968C7BE02C79248F1F6AFE",
+   "nota": "[Dúvida] [Talvez esta partida tenha sido apenas um amistoso. Jogo dos 2º Teams foi 3-1 mas há dúvidas se o veículo de comunicação trocou o resultado com o do 1º Team]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=303607449F37A1EBDA25CA68C3153268&lang=pt-br",
+ "campeao": "Tupan SC"
+}

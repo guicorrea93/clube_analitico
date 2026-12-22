@@ -1,0 +1,327 @@
+{
+ "jogos_registrados": "35",
+ "jogos_com_resultado": "34",
+ "gols": "84",
+ "completude": "61.66",
+ "artilheiro": "Zé Branco (Moto Club) 8 gols",
+ "observacoes": "Pesquisa: Gerson Rodrigues, Manoel Raimundo do Amaral (Torneio Início) Fonte: Revista Placar, Diário de Natal(RN), Jornal dos Sports(RJ), Jornal do Brasil(RJ), Diário de Notícias(RJ)",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1972-05-24",
+   "mandante": "Maranhão",
+   "placar": "4-0",
+   "visitante": "Vitória do Mar",
+   "code": "5112BC3001F1D4F3E6727CBF4C382E02",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-05-24",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "EC São José",
+   "code": "5D23823742CA2AE0EB5EFCFFF988DDCB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-05-28",
+   "mandante": "Moto Club",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "code": "1586B57D9812D6DBFE88DAFB387A642A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-04",
+   "mandante": "Moto Club",
+   "placar": "5-1",
+   "visitante": "Vitória do Mar",
+   "code": "93ABC94BFD593F6F9D826ACB0EA0DB68",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-04",
+   "mandante": "Maranhão",
+   "placar": "4-2",
+   "visitante": "EC São José",
+   "code": "838205E1807DE0A60B91F5A9F6B6369E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-08",
+   "mandante": "Moto Club",
+   "placar": "0-1",
+   "visitante": "EC São José",
+   "code": "18E4E06892CD49DF5CFA654603842777",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-08",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Vitória do Mar",
+   "code": "E369C71023A065D9E54D4D4BB1ADD04F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-11",
+   "mandante": "EC São José",
+   "placar": "2-1",
+   "visitante": "Vitória do Mar",
+   "code": "DE03D7AACEFC03A40B4DF9FC3C9BBC2E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-14",
+   "mandante": "Ferroviário",
+   "placar": "4-1",
+   "visitante": "EC São José",
+   "code": "5CE1FC7C9A55B20F894F498E77B8D0B3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-14",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-0",
+   "visitante": "Vitória do Mar",
+   "code": "CE9549F4A1876E09AC630C5310DE0A03",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-18",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "0907517D5EFC6A43BE1EF12669D0926C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-21",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Maranhão",
+   "code": "F5B1E543F5DD3253259A5487D47D28E4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-25",
+   "mandante": "Moto Club",
+   "placar": "3-2",
+   "visitante": "Maranhão",
+   "code": "23502CA5D18C86D07988649C6272C44F",
+   "nota": "[Zé Branco (2), Luís Carlos (contra) | Ribas, Barros]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-06-29",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-0",
+   "visitante": "Moto Club",
+   "code": "7D241214A755430E55C6793D729E3346",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-07-02",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-0",
+   "visitante": "Maranhão",
+   "code": "C1BF07D2B751E25E0A8DE845C21C7705",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1972-09-03",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-0",
+   "visitante": "Maranhão",
+   "code": "29C208B5B28C8D27BB74E94D6FEAC1FB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-07-05",
+   "mandante": "Maranhão",
+   "placar": "1-0",
+   "visitante": "EC São José",
+   "code": "00AD0556037C5A5881DA513EE84EE4CE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-07-09",
+   "mandante": "Moto Club",
+   "placar": "3-0",
+   "visitante": "Ferroviário",
+   "code": "5024DBB1BE0FDB3A5F4EEF3796D7225F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-07-13",
+   "mandante": "Moto Club",
+   "placar": "2-1",
+   "visitante": "Maranhão",
+   "code": "1EAAD0B525DDCDFD69D5C44087D67B53",
+   "nota": "[Roberto 12, Zé Branco 40 | Almir 21]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-07-16",
+   "mandante": "Maranhão",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "C864C6660E94F6F62926C7C131F2AC27",
+   "nota": "[Alexandre 20 | Lima 07]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-07-16",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "EC São José",
+   "code": "70675DE7564DA126DF763E789EB8F6B5",
+   "nota": "[Carlos Alberto 29]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-07-19",
+   "mandante": "Sampaio Corrêa",
+   "placar": "4-1",
+   "visitante": "EC São José",
+   "code": "2D7ED8400FCA12163F2F85BBA199877D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-07-22",
+   "mandante": "Moto Club",
+   "placar": "2-0",
+   "visitante": "EC São José",
+   "code": "FAABA6248BB6071B572D8C5869139B65",
+   "nota": "[Marcos, Batistinha]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-07-23",
+   "mandante": "Maranhão",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "code": "E449414A056F95F65B2F0CF7A799C928",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-07-26",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "code": "1C63EBF6D72358EF8056C1F7F503842F",
+   "nota": "[Vevé 31 | Ademir 25, Sarará 72] [ Moto Clube conquistou a fase ou turno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1972-07-30",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "Moto Club",
+   "code": "B99D95E04AA0895FAB534CE04FE4CD62",
+   "nota": "[Neguinho 17p]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-13",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-1",
+   "visitante": "Maranhão",
+   "code": "C50079748E63129F18D9858A0CA89912",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-16",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "code": "6DC6ED4905C012560D2BC505BA3E7730",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-16",
+   "mandante": "Maranhão",
+   "placar": "3-1",
+   "visitante": "Moto Club",
+   "code": "F604F672D88A923B18F48889CC0BD111",
+   "nota": "[Riba (2), Euzébio | Marcos]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-20",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "Moto Club",
+   "code": "23DB7C3252D7A9ACE9A3190B2DCC5FD8",
+   "nota": "[Roberto 48]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-23",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Maranhão",
+   "code": "47D334D2EC35043663710DA6B6B3ECD4",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1972-08-27",
+   "mandante": "Ferroviário",
+   "placar": "4-0",
+   "visitante": "Moto Club",
+   "code": "DD2FEFB43E96C84526E8935E01932574",
+   "nota": ""
+  },
+  {
+   "fase": "Turno Extra",
+   "data": "1972-12-15",
+   "mandante": "Moto Club",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "code": "75980B7DF5C89A20A02722EB347242FA",
+   "nota": ""
+  },
+  {
+   "fase": "Turno Extra",
+   "data": "1972-12-18",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "code": "6086469653686A1F2D7FAFEC05AB1357",
+   "nota": ""
+  },
+  {
+   "fase": "Turno Extra",
+   "data": "1972-12-23",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-1",
+   "visitante": "Moto Club",
+   "code": "3255F9D25BAA52EDDFB3B913AB7BD34B",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3F5E6F5B6E942D89F1C30BAB9E79B1AB&lang=pt-br",
+ "campeao": "Sampaio Corrêa"
+}

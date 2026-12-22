@@ -29,7 +29,7 @@ RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
 COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "bra-sp-2", "bra-rj-1", "bra-mg-1", "bra-rs-1",
                "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1", "bra-mt-1", "bra-am-1",
-               "bra-rn-1", "bra-pb-1"]
+               "bra-rn-1", "bra-pb-1", "bra-ma-1"]
 
 # o que falta em cada competição (manter à mão; a ordem geral está em COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
@@ -337,6 +337,21 @@ PENDENCIAS: dict[str, list[str]] = {
         "num dia só. 33 casos de clube com 2 jogos no mesmo dia; 18 jogos sem data.",
         "Tabelas divergentes a explicar (142, contra 278 que batem; mais em 1982, 1983, 1988 e 1994). Autores dos gols: 11%. "
         "O ogol tem jogos de 2001 em diante. Cartões: só jogo a jogo, pela ficha do ogol.",
+    ],
+    "bra-ma-1": [
+        "Escopo de 16/12/2026: 1918 a 2026, 105 edições (fora 1929, 1936 e 1939, não disputados; 1931, suspenso; e 2027). 38 "
+        "edições sem jogos, só com campeão e vice (importar.PODIO_SEM_JOGOS; 1926 e 1976 entraram aí na coleta: a página de "
+        "1926 só traz a tabela e a de 1976 não existe). Futebol Nacional em 1920, 1933 (8 jogos, ok do Guilherme), 1934, "
+        "1935, 1947 e 1967 (D-60).",
+        "Vice por duas das três fontes (Wikipédia, Futebol Nacional e a tabela da página da RSSSF); 1935 e 1953 sem vice "
+        "(o Futebol Nacional o dá dividido) e mais 11 edições sem jogos sem acordo entre as fontes (OBS_EDICAO).",
+        "Identidade: o Boa Vontade é o Lago Verde do ogol; o Americano é de Bacabal (a ficha do ogol dava São Luís: "
+        "registro.FICHA_COMUM); o São José de São Luís (1972-1985) e o Nacional de São Luís (1962-1964) à parte dos de mesmo "
+        "nome do ogol; Tupan/Tupan SC e Fênix/Fênix FC juntos; o Caxias (1978) não é a Caxiense.",
+        "A revisar: 287 jogos sem data (1973, 1989 e 1990, sem Futebol Nacional); 13 casos de clube com 2 jogos no mesmo dia; "
+        "a página de 1993, que quebra as palavras em linhas (corrigida à mão em rsssf_ma1._POR_PAGINA).",
+        "Tabelas divergentes a explicar (145, contra 226 que batem; mais em 1989, 1993, 1999 e 2009). Autores dos gols: 26%. "
+        "O ogol tem jogos de 2000 em diante. Cartões: só jogo a jogo, pela ficha do ogol.",
     ],
 }
 

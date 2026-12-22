@@ -1,0 +1,282 @@
+{
+ "jogos_registrados": "30",
+ "jogos_com_resultado": "7",
+ "gols": "45",
+ "completude": "42.06",
+ "artilheiro": "Mascote (Sampaio Corrêa) 26 gols",
+ "observacoes": "Pesquisa: Sérgio Mello, Maioba, Denison Costa",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1934-06-03",
+   "mandante": "Sampaio Corrêa",
+   "placar": "4-0",
+   "visitante": "Tupan SC",
+   "code": "712E8C29000B073451B8FEE0E82A0B1F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-05",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-1",
+   "visitante": "Maranhão",
+   "code": "DE27687EF64960F73A72777DDB824F0C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-12",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Santos Dumont",
+   "code": "5A626F9F9C5B3C707B3FA207F32FD738",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-12",
+   "mandante": "Tupan SC",
+   "placar": "-",
+   "visitante": "Recife",
+   "code": "C8BEDD74AC4B9DB22BDE4B5CAD3CCCCD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-19",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-1",
+   "visitante": "Syrio Brasileiro",
+   "code": "94DCFAE7802944C22C9FAA5624DE004C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-19",
+   "mandante": "Maranhão",
+   "placar": "-",
+   "visitante": "Itararé",
+   "code": "969530C457EE4D5778BB1294968EEA4F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-02",
+   "mandante": "Syrio Brasileiro",
+   "placar": "-",
+   "visitante": "América",
+   "code": "F968E76486054E2939C78E0B82F08BB7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-02",
+   "mandante": "Sampaio Corrêa",
+   "placar": "20-0",
+   "visitante": "Santos Dumont",
+   "code": "B8B4CE2D864F020E307232C90468DC1E",
+   "nota": "[Mascote (13)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-07",
+   "mandante": "Itararé",
+   "placar": "-",
+   "visitante": "Recife",
+   "code": "291921502A3182ACAC38A807B395D172",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-07",
+   "mandante": "Maranhão",
+   "placar": "-",
+   "visitante": "Tupan SC",
+   "code": "0088C304848ABC56D58B7C86BFE0A263",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-09",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-2",
+   "visitante": "América",
+   "code": "F07AE7A90DF758D591BA54B4D810442F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-09",
+   "mandante": "Santos Dumont",
+   "placar": "-",
+   "visitante": "Recife",
+   "code": "80F77F8AC736B331C01F9578A69CD134",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-16",
+   "mandante": "Maranhão",
+   "placar": "-",
+   "visitante": "Santos Dumont",
+   "code": "73F9F8ADB67C1C9F73D33C8C184F498E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-16",
+   "mandante": "Syrio Brasileiro",
+   "placar": "-",
+   "visitante": "Itararé",
+   "code": "9F8F4B9CCD31B34DDF8C87EE6F3E9F8D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-30",
+   "mandante": "Itararé",
+   "placar": "-",
+   "visitante": "Tupan SC",
+   "code": "C1E7F98E6807F4B2362083434A705FB3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-30",
+   "mandante": "Syrio Brasileiro",
+   "placar": "-",
+   "visitante": "Recife",
+   "code": "B850C6357DF6888783F4E1B8726C0F1B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-07",
+   "mandante": "Itararé",
+   "placar": "-",
+   "visitante": "América",
+   "code": "AF94A2EF5192D5F0A23CC2B74E163673",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-07",
+   "mandante": "Tupan SC",
+   "placar": "-",
+   "visitante": "Santos Dumont",
+   "code": "ADE2DF2CCAD76221152C51239F3B2003",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-14",
+   "mandante": "Maranhão",
+   "placar": "-",
+   "visitante": "América",
+   "code": "63A313A11E73DF88117DBBF4AD876C32",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-14",
+   "mandante": "Sampaio Corrêa",
+   "placar": "-",
+   "visitante": "Recife",
+   "code": "020CF5CD70743544DFC3782311CA8695",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-21",
+   "mandante": "Sampaio Corrêa",
+   "placar": "-",
+   "visitante": "Itararé",
+   "code": "A623679C8D1E01A4BE6C34D868CCA495",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-21",
+   "mandante": "Recife",
+   "placar": "-",
+   "visitante": "Maranhão",
+   "code": "BEC4299AFAA41015204244F8233FEFC0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-28",
+   "mandante": "Tupan SC",
+   "placar": "-",
+   "visitante": "América",
+   "code": "DB059CECD7A065A477BDEF6570842DB2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-28",
+   "mandante": "Syrio Brasileiro",
+   "placar": "-",
+   "visitante": "Santos Dumont",
+   "code": "53E3E23EEB1AEBEE89E6AB034A99F717",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-11-11",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-0",
+   "visitante": "Recife",
+   "code": "1C1F62A139F3B8457ABBE046F687C834",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-11-25",
+   "mandante": "Sampaio Corrêa",
+   "placar": "5-1",
+   "visitante": "Itararé",
+   "code": "A8B5652EBD46C6846B19437C7271CC2E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Itararé",
+   "placar": "-",
+   "visitante": "Santos Dumont",
+   "code": "B305AEEF222EFA1155C4CE6A89CB9C4D",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Recife",
+   "code": "546E6D1B1A6F748126F3D5894B597C60",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Maranhão",
+   "placar": "-",
+   "visitante": "Syrio Brasileiro",
+   "code": "9E60145F99C3AF7B0DEBC0DD78A4EA09",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Syrio Brasileiro",
+   "placar": "-",
+   "visitante": "Tupan SC",
+   "code": "4780541F428D8EF580D0F339FE54461D",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2C2974E0490F455EC073819EE2A65835&lang=pt-br",
+ "campeao": "Sampaio Corrêa"
+}

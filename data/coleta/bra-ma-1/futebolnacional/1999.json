@@ -1,0 +1,1326 @@
+{
+ "jogos_registrados": "146",
+ "jogos_com_resultado": "146",
+ "gols": "403",
+ "completude": "54.89",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-07",
+   "mandante": "Açailândia",
+   "placar": "2-1",
+   "visitante": "Viana",
+   "code": "47F1B3EE36F93BB01F5411F6832E9F38",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-07",
+   "mandante": "Boa Vontade",
+   "placar": "0-1",
+   "visitante": "Pindaré",
+   "code": "5459CCB83AFAEE1275AAA88C84C3EBD9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-07",
+   "mandante": "Maranhão",
+   "placar": "4-1",
+   "visitante": "Caxiense",
+   "code": "4771EECFD5C1F146A93B101FE8CF3605",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-10",
+   "mandante": "Açailândia",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "code": "100C27B669D750D38E2450062CD81B12",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-10",
+   "mandante": "Boa Vontade",
+   "placar": "0-3",
+   "visitante": "Moto Club",
+   "code": "20524D4538B181F16B9757161568E5BD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-10",
+   "mandante": "Caxiense",
+   "placar": "1-2",
+   "visitante": "Bacabal",
+   "code": "5406D76283D3883A77961D58F39770E0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-11",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-1",
+   "visitante": "SA Imperatriz",
+   "code": "4B9D86C4E029D1FF281BF21A008B4A2B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-13",
+   "mandante": "Americano",
+   "placar": "1-1",
+   "visitante": "SA Imperatriz",
+   "code": "D1B6C1AD7E2A947766BC525CB8068226",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-17",
+   "mandante": "Americano",
+   "placar": "1-4",
+   "visitante": "Sampaio Corrêa",
+   "code": "FAE0DF514C94FFEA50877221392411B4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-18",
+   "mandante": "Bacabal",
+   "placar": "2-2",
+   "visitante": "Maranhão",
+   "code": "ABFC5C9DBE483A9B1C09DE6440C1979F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-18",
+   "mandante": "Pindaré",
+   "placar": "1-0",
+   "visitante": "Moto Club",
+   "code": "4897666E35F5E3DAF33B7C5C5E67C9F4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-18",
+   "mandante": "Viana",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "code": "03ED73867A6524EE89986967390B644B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-21",
+   "mandante": "Ferroviário",
+   "placar": "3-5",
+   "visitante": "Viana",
+   "code": "65EFCA658E2F35FA0B5F63BD1F858E63",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-21",
+   "mandante": "Moto Club",
+   "placar": "4-3",
+   "visitante": "Pindaré",
+   "code": "73230681165D8DA44DB55D2A32F15D81",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-21",
+   "mandante": "SA Imperatriz",
+   "placar": "0-2",
+   "visitante": "Sampaio Corrêa",
+   "code": "E773032A41FE1F51D408B40C2C7F1319",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-21",
+   "mandante": "Bacabal",
+   "placar": "4-0",
+   "visitante": "Caxiense",
+   "code": "6B3FA063BE1AFF043678F4F49901F320",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-23",
+   "mandante": "SA Imperatriz",
+   "placar": "0-1",
+   "visitante": "Americano",
+   "code": "3CC3AD698FEDE93E8675C996C78676C6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-24",
+   "mandante": "Caxiense",
+   "placar": "0-1",
+   "visitante": "Maranhão",
+   "code": "8154321DCC73CC31F3D7CD9500493B1B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-24",
+   "mandante": "Pindaré",
+   "placar": "2-1",
+   "visitante": "Boa Vontade",
+   "code": "FD799BD4DD6F9C9F5030244F143C0B93",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-25",
+   "mandante": "Ferroviário",
+   "placar": "5-0",
+   "visitante": "Açailândia",
+   "code": "714BD51E867D430F42F32D605D4DBE1F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-28",
+   "mandante": "Maranhão",
+   "placar": "1-0",
+   "visitante": "Bacabal",
+   "code": "52666917DD9F921008CE68D8ED422CE5",
+   "nota": "[O Bacabal perdeu os pontos deste jogo (Terminou 0x2)]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-28",
+   "mandante": "Viana",
+   "placar": "4-1",
+   "visitante": "Açailândia",
+   "code": "213AF61157DC474398B70A16725156C1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-28",
+   "mandante": "Moto Club",
+   "placar": "2-1",
+   "visitante": "Boa Vontade",
+   "code": "C1FC81497C8C6A60701299FCF8CD7BB6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1999-02-28",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-1",
+   "visitante": "Americano",
+   "code": "1E657363E4D72B95E1FE5015D3813ABC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-07",
+   "mandante": "Boa Vontade",
+   "placar": "0-3",
+   "visitante": "Americano",
+   "code": "CC0702CA8922E5C7C1A8C0C2855D993D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-07",
+   "mandante": "Pindaré",
+   "placar": "2-0",
+   "visitante": "Açailândia",
+   "code": "456F449CB95F85A9B0E38AFE68D2FC0B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-07",
+   "mandante": "SA Imperatriz",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "code": "BBAEA3349F3D20AD617CB6FA3D729FA1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-10",
+   "mandante": "Bacabal",
+   "placar": "0-0",
+   "visitante": "Caxiense",
+   "code": "C214548114000EB9BF26F77FD51D5962",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-14",
+   "mandante": "Caxiense",
+   "placar": "3-1",
+   "visitante": "Boa Vontade",
+   "code": "E15D22D35121B6C1A0A96E1CACB73E77",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-14",
+   "mandante": "Americano",
+   "placar": "1-1",
+   "visitante": "Bacabal",
+   "code": "FF1C774828888F22B7EC4DDB739DACCB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-14",
+   "mandante": "Pindaré",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "code": "E7CA8FD09C47D0390E96D665355E3179",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-14",
+   "mandante": "Açailândia",
+   "placar": "3-2",
+   "visitante": "SA Imperatriz",
+   "code": "4436B440382836D1D72C739CF670F558",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-20",
+   "mandante": "Boa Vontade",
+   "placar": "1-3",
+   "visitante": "Bacabal",
+   "code": "D45B9FB2E9DDACC639EF27ADBFBDFC18",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-21",
+   "mandante": "Americano",
+   "placar": "4-2",
+   "visitante": "Caxiense",
+   "code": "857C8C9CBB315A9BFDF85F1999DAA1BF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-21",
+   "mandante": "SA Imperatriz",
+   "placar": "0-0",
+   "visitante": "Pindaré",
+   "code": "8CA093E348C49B7785010DCA9D6B65E6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-24",
+   "mandante": "Ferroviário",
+   "placar": "3-0",
+   "visitante": "Açailândia",
+   "code": "BCF9AECA6B7F73BABEEB8C0B2170E0B1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-28",
+   "mandante": "Americano",
+   "placar": "0-1",
+   "visitante": "Boa Vontade",
+   "code": "5202F9C5D3291E0D62DEAE270CFA5E7D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-28",
+   "mandante": "Caxiense",
+   "placar": "0-3",
+   "visitante": "Bacabal",
+   "code": "EEB45CCCA45D3AFE78B6AD4806A86FBB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-03-28",
+   "mandante": "Açailândia",
+   "placar": "0-0",
+   "visitante": "Pindaré",
+   "code": "642701A21F2E9DE30C14AC7F31B51BBB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-04-01",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "SA Imperatriz",
+   "code": "28393CE6BD016C6F52AE1C2F7CF6B03C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-04-04",
+   "mandante": "Bacabal",
+   "placar": "2-0",
+   "visitante": "Americano",
+   "code": "31253C496FC6C46CC55C3F121D3069B6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-04-04",
+   "mandante": "SA Imperatriz",
+   "placar": "2-0",
+   "visitante": "Açailândia",
+   "code": "8D963874219B3DF8D2F6AEFF9E4DE23D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-04-11",
+   "mandante": "Caxiense",
+   "placar": "0-2",
+   "visitante": "Americano",
+   "code": "EEE188F82C483ED42B9691EB2231E665",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-04-11",
+   "mandante": "Bacabal",
+   "placar": "1-2",
+   "visitante": "Boa Vontade",
+   "code": "A614427187732AEEA42A138731ABE3D9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-04-11",
+   "mandante": "Açailândia",
+   "placar": "1-5",
+   "visitante": "Ferroviário",
+   "code": "3CAD593DC92326A15A9CD7EBE03269B8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-04-18",
+   "mandante": "Ferroviário",
+   "placar": "4-1",
+   "visitante": "Pindaré",
+   "code": "AF79831021E253C48F72C9E06073052F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-04-21",
+   "mandante": "Boa Vontade",
+   "placar": "1-1",
+   "visitante": "Caxiense",
+   "code": "BD7256FD24D5E9C375FDCD47D777D1E2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem",
+   "data": "1999-04-21",
+   "mandante": "Pindaré",
+   "placar": "3-0",
+   "visitante": "SA Imperatriz",
+   "code": "A44B6CDEDFF90A5C89420CBFC92C7B31",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Moto Club",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "code": "FB5C729920D9AABF0397497FE2898B3A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-03-17",
+   "mandante": "Viana",
+   "placar": "1-2",
+   "visitante": "Sampaio Corrêa",
+   "code": "BAFDA24FA6E912A06580F7071F39CECC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-03-20",
+   "mandante": "Moto Club",
+   "placar": "4-0",
+   "visitante": "Viana",
+   "code": "F4A9BB1751B6F84B395D067819740AEA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-03-24",
+   "mandante": "Maranhão",
+   "placar": "1-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "06F5A4038F4C5C56B38D3E5F53F7E4BC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-03-29",
+   "mandante": "Maranhão",
+   "placar": "1-0",
+   "visitante": "Viana",
+   "code": "B1CFC36B456127F9D74E8CAB34C67084",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-04-08",
+   "mandante": "Moto Club",
+   "placar": "2-4",
+   "visitante": "Sampaio Corrêa",
+   "code": "83DB33F72861611C70C2AC5C5543D705",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Maranhão",
+   "placar": "1-3",
+   "visitante": "Moto Club",
+   "code": "B085ECDA86544E4B6C948766B5218468",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-04-12",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-1",
+   "visitante": "Viana",
+   "code": "F7654255773AD6A17B1B4756665FCDF7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-04-15",
+   "mandante": "Sampaio Corrêa",
+   "placar": "4-1",
+   "visitante": "Maranhão",
+   "code": "3DDA426B7624D029F703FD9BE0C3120F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-04-18",
+   "mandante": "Viana",
+   "placar": "1-1",
+   "visitante": "Moto Club",
+   "code": "78A44F21BFF466B3597AE791F0FAC91B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-04-21",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-1",
+   "visitante": "Moto Club",
+   "code": "A16913FFAA02DC8FDF7B6D2AFA416223",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1999-04-21",
+   "mandante": "Viana",
+   "placar": "1-2",
+   "visitante": "Maranhão",
+   "code": "144BC1B23C849D514E29F97FDB089999",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem - Final",
+   "data": "1999-04-24",
+   "mandante": "Ferroviário",
+   "placar": "0-2",
+   "visitante": "Pindaré",
+   "code": "2034374A3C4F98E5030AF5874AE52F87",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem - Final",
+   "data": "1999-04-25",
+   "mandante": "Boa Vontade",
+   "placar": "1-1",
+   "visitante": "Americano",
+   "code": "C469241AA9E04905F689BF4A6F58FB86",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem - Final",
+   "data": "1999-04-28",
+   "mandante": "Americano",
+   "placar": "2-3",
+   "visitante": "Boa Vontade",
+   "code": "4330DD84CF49162085A162715425D7B3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem - Final",
+   "data": "1999-04-28",
+   "mandante": "Pindaré",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "code": "290B56E9E435FDE8736F04A778B7F2A0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem - Final",
+   "data": "1999-05-02",
+   "mandante": "Americano",
+   "placar": "0-0",
+   "visitante": "Boa Vontade",
+   "code": "EACECCB15A4F1774D22603B17B145052",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Repescagem - Final",
+   "data": "1999-05-02",
+   "mandante": "Pindaré",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "code": "7244EBDC4B4BF4F116CE01CE9B176156",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1999-04-25",
+   "mandante": "Maranhão",
+   "placar": "2-1",
+   "visitante": "Moto Club",
+   "code": "E039811F1B7485B0509A904645AA7F55",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1999-04-29",
+   "mandante": "Moto Club",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "code": "11E67E48A7BE17083B09A171788C8881",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1999-05-02",
+   "mandante": "Moto Club",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "code": "5BE3FB40AD2A0BF0335D046785AB638A",
+   "nota": "[O Maranhão sagrou-se campeão do 1º Turno.]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-08",
+   "mandante": "Caxiense",
+   "placar": "3-1",
+   "visitante": "Bacabal",
+   "code": "C225206C6E02770EB013D9D3D5417730",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "Boa Vontade",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "code": "7EDB5F0065974D678DD10A31A9DFB327",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "SA Imperatriz",
+   "placar": "3-0",
+   "visitante": "Açailândia",
+   "code": "F03AF92C71DDF4573FD1AF3E1276458B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "Pindaré",
+   "code": "58E025E38AE04078BA98A0FC7338552D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-10",
+   "mandante": "Moto Club",
+   "placar": "1-0",
+   "visitante": "Viana",
+   "code": "CB071402D29A7276A23DD9F5135E3395",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-10",
+   "mandante": "Maranhão",
+   "placar": "1-2",
+   "visitante": "Americano",
+   "code": "DA2A0B2D5CAC276E243F108E7C5A9F1C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-13",
+   "mandante": "Americano",
+   "placar": "2-1",
+   "visitante": "Moto Club",
+   "code": "EAE6AB8BED1ABE93B09B79D0AE5A48BC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-13",
+   "mandante": "Bacabal",
+   "placar": "1-0",
+   "visitante": "Açailândia",
+   "code": "A058E337A1D56ABCE2D4B8C2C28D8736",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-13",
+   "mandante": "Ferroviário",
+   "placar": "1-5",
+   "visitante": "Caxiense",
+   "code": "8A87C47DDF77CB667800C9CD81CC7182",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-13",
+   "mandante": "Pindaré",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "code": "EF2DC74DE13120A0C3E9EF8142966AC5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-13",
+   "mandante": "SA Imperatriz",
+   "placar": "3-1",
+   "visitante": "Boa Vontade",
+   "code": "E166544EDD73BE89CEC0D37317993C4B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-13",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-1",
+   "visitante": "Viana",
+   "code": "5769CFCFCB5D807FD63E16986834033C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Açailândia",
+   "placar": "1-3",
+   "visitante": "Caxiense",
+   "code": "6F6F9415D0BBC8C6F0A8648FC03FDBA0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Boa Vontade",
+   "placar": "1-2",
+   "visitante": "Bacabal",
+   "code": "407F48337866E4F0C7D93609C5C21392",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "SA Imperatriz",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "code": "58507BC043F4DC9F87B552DD907F382A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "Maranhão",
+   "code": "E8F5636C4A0A7F91C523EACB460A71F4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Viana",
+   "placar": "0-1",
+   "visitante": "Americano",
+   "code": "67AB0A5AF2E152C519DBD3A53A20EEC6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-18",
+   "mandante": "Moto Club",
+   "placar": "3-1",
+   "visitante": "Pindaré",
+   "code": "5055C108800B2CAC0D41203EF644AD57",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Caxiense",
+   "placar": "0-0",
+   "visitante": "Boa Vontade",
+   "code": "D5C8CFAD0CADE3AB9E28B922C05DE53F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Viana",
+   "placar": "2-0",
+   "visitante": "Pindaré",
+   "code": "686FE796EFE0E851BF92C8CC7A72CBA0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Americano",
+   "placar": "0-2",
+   "visitante": "Sampaio Corrêa",
+   "code": "3CD7A2B29E5B3D78DFFE667C547E37D4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-19",
+   "mandante": "Bacabal",
+   "placar": "3-2",
+   "visitante": "SA Imperatriz",
+   "code": "2EF406CA60FC5E1AEEECDAD7ED1774DF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-20",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Açailândia",
+   "code": "6A1463E5107B430A5C1E8A85EC8E46D7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-20",
+   "mandante": "Moto Club",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "code": "0DF3A6F7C1A1B6B102526C7BFBAE1773",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Açailândia",
+   "placar": "2-1",
+   "visitante": "Boa Vontade",
+   "code": "23CFD787344270076253F05E95087565",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Bacabal",
+   "placar": "5-1",
+   "visitante": "Ferroviário",
+   "code": "AB651D9C9B686F558DE4878062E414BF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Maranhão",
+   "placar": "1-0",
+   "visitante": "Viana",
+   "code": "486B164D305188C7031B1411B31FF185",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Pindaré",
+   "placar": "2-2",
+   "visitante": "Americano",
+   "code": "D6416FC3B7E9D147EF48DDEB39F3AC1B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "SA Imperatriz",
+   "placar": "1-0",
+   "visitante": "Caxiense",
+   "code": "89DAEEA0DA286BB011C24388C5ADA5F7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-2",
+   "visitante": "Moto Club",
+   "code": "2A420B409DFB77BB6192A2325D43448F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-27",
+   "mandante": "Moto Club",
+   "placar": "3-1",
+   "visitante": "Americano",
+   "code": "28F8346C0BB44413D6E525348B31A08B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-27",
+   "mandante": "Viana",
+   "placar": "1-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "D7A52166088D99E8E5F6CFB56AF7A896",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-27",
+   "mandante": "Açailândia",
+   "placar": "3-2",
+   "visitante": "SA Imperatriz",
+   "code": "F0A6C149B8EAE5F8131B942A86E093AC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-27",
+   "mandante": "Bacabal",
+   "placar": "3-2",
+   "visitante": "Caxiense",
+   "code": "4219D325A6C5FB13A6DCBC69FF060321",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-27",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Boa Vontade",
+   "code": "83883B84924D5B6B8E7292FEDEBD1CF2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-27",
+   "mandante": "Maranhão",
+   "placar": "0-2",
+   "visitante": "Pindaré",
+   "code": "828C2B838DAE869516BE59678B6B6DA3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Açailândia",
+   "placar": "1-2",
+   "visitante": "Bacabal",
+   "code": "8E514F903922802AF2F66AF2768A19E8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Boa Vontade",
+   "placar": "1-0",
+   "visitante": "SA Imperatriz",
+   "code": "EE1DB9EC1F568ACD4EAD2EB15F21B8E8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Caxiense",
+   "placar": "2-1",
+   "visitante": "Ferroviário",
+   "code": "776467D57E15F831CF11463E12CC06B3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Maranhão",
+   "placar": "1-1",
+   "visitante": "Moto Club",
+   "code": "80E0E7971615D42A84310D13CD51A964",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Pindaré",
+   "placar": "2-3",
+   "visitante": "Viana",
+   "code": "20F916FB610A3AC044E29C59BB467BFA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-05-31",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-0",
+   "visitante": "Americano",
+   "code": "50061AC9642EB0A00FFA4D468A8A263D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Americano",
+   "placar": "0-1",
+   "visitante": "Maranhão",
+   "code": "C5A269A06F0735B17EB8CFBC56CCC40E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Bacabal",
+   "placar": "3-1",
+   "visitante": "Boa Vontade",
+   "code": "D4470998F5008DA09B55B298275F7D88",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Caxiense",
+   "placar": "1-0",
+   "visitante": "Açailândia",
+   "code": "53FE625FBE96F33385F85F39037FC9A1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Ferroviário",
+   "placar": "3-0",
+   "visitante": "SA Imperatriz",
+   "code": "E9487F0A75F1ABB53FC750BEACE35967",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Pindaré",
+   "placar": "0-4",
+   "visitante": "Sampaio Corrêa",
+   "code": "AA557FF83A95E89CED8378664E41CB6D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Viana",
+   "placar": "0-0",
+   "visitante": "Moto Club",
+   "code": "958BE60CB7A0D720761E0191825D3729",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Açailândia",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "CF5F84F64C2024D282F30EA4CB37BB98",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Americano",
+   "placar": "0-1",
+   "visitante": "Viana",
+   "code": "301E8ABE5676E1126134029F0AD962D1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Boa Vontade",
+   "placar": "1-1",
+   "visitante": "Caxiense",
+   "code": "3A4EDF409622DA6D6A4017680D3F0474",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Maranhão",
+   "placar": "3-2",
+   "visitante": "Sampaio Corrêa",
+   "code": "F214D856FDE9C1BB73EC9F528F7BCF2A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Pindaré",
+   "placar": "2-3",
+   "visitante": "Moto Club",
+   "code": "46E653C21AE3112743FD77BAB0472AF9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "SA Imperatriz",
+   "placar": "0-0",
+   "visitante": "Bacabal",
+   "code": "2477BDD0447A76364F2A00F838C751B7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-08",
+   "mandante": "Boa Vontade",
+   "placar": "2-1",
+   "visitante": "Açailândia",
+   "code": "8B2D78BA47FDB962078EB54B645DD259",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-09",
+   "mandante": "Americano",
+   "placar": "1-0",
+   "visitante": "Pindaré",
+   "code": "B5AD4A271FAC3A53592BBDD430498A13",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-09",
+   "mandante": "Caxiense",
+   "placar": "4-1",
+   "visitante": "SA Imperatriz",
+   "code": "7601ED7449A18DBA059F3C967E6EB720",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-09",
+   "mandante": "Ferroviário",
+   "placar": "0-3",
+   "visitante": "Bacabal",
+   "code": "24D442BBE5616EB04A103E07414E9DF0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-09",
+   "mandante": "Moto Club",
+   "placar": "2-2",
+   "visitante": "Sampaio Corrêa",
+   "code": "B7645D888E271BA5F5F6AC52234B3DE3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1999-06-09",
+   "mandante": "Viana",
+   "placar": "0-3",
+   "visitante": "Maranhão",
+   "code": "625A9EFA15E4ED428C608FCB509A45CD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1999-06-14",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-0",
+   "visitante": "Maranhão",
+   "code": "779F68DB544409EF128612354E195968",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1999-06-17",
+   "mandante": "Maranhão",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "F78762CC0A31BD6552C33596C7764BF3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1999-06-23",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-0",
+   "visitante": "Maranhão",
+   "code": "00D7140DE3805B11462BDC59196E150B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-06-27",
+   "mandante": "Bacabal",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "7E2234922846C6557DC04CFF2FA7B53A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-06-27",
+   "mandante": "Moto Club",
+   "placar": "2-2",
+   "visitante": "Maranhão",
+   "code": "C0F55C8CE638EA60450D06D6204D6CDB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-07-01",
+   "mandante": "Bacabal",
+   "placar": "1-2",
+   "visitante": "Moto Club",
+   "code": "D5A539E6A33CAC949EF1D8CD43304CF5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-07-01",
+   "mandante": "Maranhão",
+   "placar": "1-3",
+   "visitante": "Sampaio Corrêa",
+   "code": "2E653EA0152B857F528CC552627B2AF6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-07-04",
+   "mandante": "Bacabal",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "code": "7CCC0E0A45AC06FF58D44A272803973E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-07-04",
+   "mandante": "Moto Club",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "D6376217B8DC0B7ED9A4B63468FF6820",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-07-07",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "Bacabal",
+   "code": "82504DAA37CC7B2447A2B2AF44C6E612",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-07-08",
+   "mandante": "Moto Club",
+   "placar": "1-3",
+   "visitante": "Maranhão",
+   "code": "453959641E5B557F9666B79D4F8A144D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-07-10",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "code": "B6A2184B26A556631B4C1B8B4BF07D75",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-07-12",
+   "mandante": "Moto Club",
+   "placar": "3-0",
+   "visitante": "Bacabal",
+   "code": "178024D6D0751789F6BFF6D562EB1C22",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-07-15",
+   "mandante": "Maranhão",
+   "placar": "3-0",
+   "visitante": "Bacabal",
+   "code": "2676EAEF2774618C1210D6810031613D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1999-07-15",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-1",
+   "visitante": "Moto Club",
+   "code": "CEC40562CA4519F375FC53BF152F8412",
+   "nota": "[O Sampaio sagrou-se campeao do 2º Turno.]"
+  },
+  {
+   "fase": "Final",
+   "data": "1999-07-19",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-2",
+   "visitante": "Maranhão",
+   "code": "D35A29E384CF5D4CAF011CD2ED5C9F9A",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1999-07-22",
+   "mandante": "Maranhão",
+   "placar": "2-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "99F761EBAF9226A372AE714A7D243B17",
+   "nota": "[O Maranhao sagrou-se campeao maranhense]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=CFF78AEEB6AC6CBDC1C9C7313354C3B5&lang=pt-br",
+ "campeao": "Maranhão"
+}

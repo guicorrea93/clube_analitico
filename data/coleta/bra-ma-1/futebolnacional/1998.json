@@ -1,0 +1,1065 @@
+{
+ "jogos_registrados": "117",
+ "jogos_com_resultado": "117",
+ "gols": "338",
+ "completude": "54.96",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Americano",
+   "placar": "0-0",
+   "visitante": "Moto Club",
+   "code": "630B44190FAB88E77A9B52BD374C29CE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Bacabal",
+   "placar": "5-1",
+   "visitante": "Boa Vontade",
+   "code": "4E44E32F03F8370D222DB18AE91AF832",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Pindaré",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "799A68E02C4724B0E181030484B64604",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-0",
+   "visitante": "Maranhão",
+   "code": "9559B31EFBF7DF24237031DE6EC09011",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Viana",
+   "placar": "1-2",
+   "visitante": "SA Imperatriz",
+   "code": "32AD839B835B9919DD97E86551A4A9F3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Americano",
+   "placar": "1-1",
+   "visitante": "SA Imperatriz",
+   "code": "BBAA14FE7392BFFC10FA5238E7DDAB6D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Boa Vontade",
+   "code": "167F2385CBD224981975BB9B6B946440",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Pindaré",
+   "placar": "2-0",
+   "visitante": "Maranhão",
+   "code": "9F02B1E45C7CEE38C1B5CB278ACB32B5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-0",
+   "visitante": "Bacabal",
+   "code": "7D9A7B546B75C0594AA5B6C102BA2B82",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Viana",
+   "placar": "0-4",
+   "visitante": "Moto Club",
+   "code": "CEEABB623A1F1A00586FD35513B67A3D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Pindaré",
+   "placar": "2-1",
+   "visitante": "Americano",
+   "code": "0AB7553A7B12938BF00CB620E04BA98C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "SA Imperatriz",
+   "placar": "3-1",
+   "visitante": "Boa Vontade",
+   "code": "13AF15BE3176785413D4307EC7802821",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-23",
+   "mandante": "Maranhão",
+   "placar": "1-2",
+   "visitante": "Bacabal",
+   "code": "762E8D1199CC70F1D78C8D98562BEE5B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-23",
+   "mandante": "Moto Club",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "code": "46BA19881F1ABBFBDE11660AE8B0675E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-24",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-1",
+   "visitante": "Viana",
+   "code": "B40ED1FE85C67A893915D28984ED991D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Bacabal",
+   "placar": "1-0",
+   "visitante": "Americano",
+   "code": "F13838829D7574215F9E687F3421BB8E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Moto Club",
+   "placar": "4-1",
+   "visitante": "Boa Vontade",
+   "code": "1F2BCCA9940BE3B6F1B6F7360F2DA1AA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Pindaré",
+   "placar": "4-3",
+   "visitante": "Sampaio Corrêa",
+   "code": "2CC3CBBFDB437F091D1E78EE9C9495CF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Viana",
+   "placar": "1-0",
+   "visitante": "Maranhão",
+   "code": "B3CEE7C2B235DF6463565D553A71D3D1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "SA Imperatriz",
+   "code": "1D7B01C4083DBA0273A76A37ADA3E821",
+   "nota": "[Suspenso aos 77min devido Ã s chuvas]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-30",
+   "mandante": "Americano",
+   "placar": "0-2",
+   "visitante": "Viana",
+   "code": "6025EA1D0343995523F9391FB5889ADB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-30",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Maranhão",
+   "code": "32A5A4FB24976DF8EA0F24B7B9394068",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-30",
+   "mandante": "Pindaré",
+   "placar": "3-0",
+   "visitante": "Bacabal",
+   "code": "56108EE34FBBF2E9738E65647F4DD1BE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-30",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-1",
+   "visitante": "Boa Vontade",
+   "code": "A23A72815B94B6EA8A7556758683AE38",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-04-30",
+   "mandante": "SA Imperatriz",
+   "placar": "2-2",
+   "visitante": "Moto Club",
+   "code": "81F8E9A7991A024D158FA7CB05AEA1BD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-02",
+   "mandante": "Boa Vontade",
+   "placar": "2-3",
+   "visitante": "Americano",
+   "code": "D5E9FD142DB2215679862EAB8A4039F6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-02",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "code": "96C12C0BA86EDC7D3C60D36E03F0C010",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Bacabal",
+   "placar": "5-0",
+   "visitante": "SA Imperatriz",
+   "code": "A6180C6F460B40F7E3CEFF3FA5B2C353",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Maranhão",
+   "placar": "1-0",
+   "visitante": "Moto Club",
+   "code": "FFF9BE839BAF159F486BDF2FD5EDEE56",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Viana",
+   "placar": "4-2",
+   "visitante": "Pindaré",
+   "code": "615EECC303085A470B75D20C6BD9B229",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-06",
+   "mandante": "Bacabal",
+   "placar": "4-2",
+   "visitante": "Viana",
+   "code": "E4F3AEAA723543886874F6DB5B7B48B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-06",
+   "mandante": "Moto Club",
+   "placar": "0-0",
+   "visitante": "Pindaré",
+   "code": "1D5AFFDBFEBDA2C3F58E6266EB1AF863",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-06",
+   "mandante": "SA Imperatriz",
+   "placar": "0-2",
+   "visitante": "Sampaio Corrêa",
+   "code": "9A7620B2335BBD5654C1F28A652F7388",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-07",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Americano",
+   "code": "F8B4F9B6C51E275BED0CD27E6DAE3756",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-07",
+   "mandante": "Maranhão",
+   "placar": "2-1",
+   "visitante": "Boa Vontade",
+   "code": "AA3B4ECF304F3D70B1784380301E2BFE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-09",
+   "mandante": "Maranhão",
+   "placar": "5-1",
+   "visitante": "Americano",
+   "code": "7D31224E4CCA2F1AE44B57C950AEAA36",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-10",
+   "mandante": "Bacabal",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "code": "8D1017045F334259687E08087C185D9F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-11",
+   "mandante": "Boa Vontade",
+   "placar": "1-2",
+   "visitante": "Viana",
+   "code": "5C75CC53A3A723DE8874B7B1E11CAC24",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-11",
+   "mandante": "Moto Club",
+   "placar": "3-4",
+   "visitante": "Sampaio Corrêa",
+   "code": "5166B01447375D01FABC65762AE88F02",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-11",
+   "mandante": "SA Imperatriz",
+   "placar": "1-3",
+   "visitante": "Pindaré",
+   "code": "3A68063940D4F323B592226C595BB342",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-13",
+   "mandante": "Maranhão",
+   "placar": "4-0",
+   "visitante": "SA Imperatriz",
+   "code": "48CD957F1E6F817BF7B4629C17B8E126",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-14",
+   "mandante": "Americano",
+   "placar": "2-2",
+   "visitante": "Sampaio Corrêa",
+   "code": "910B54BF84A4816BC89C07FA7CDFB201",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-14",
+   "mandante": "Boa Vontade",
+   "placar": "2-1",
+   "visitante": "Pindaré",
+   "code": "71B43360B0381F412C0FD6E4F3B567D2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-14",
+   "mandante": "Moto Club",
+   "placar": "1-1",
+   "visitante": "Bacabal",
+   "code": "DFE0B9A62113B5C8C8CC33EB4C8147B8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1998-05-14",
+   "mandante": "Viana",
+   "placar": "5-2",
+   "visitante": "Ferroviário",
+   "code": "46ABBE4ADD38AE530B5DC53E73C66242",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-05-17",
+   "mandante": "Pindaré",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "1A4CD558CC78BEDF67AC7B5EA54A0121",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-05-17",
+   "mandante": "Viana",
+   "placar": "0-0",
+   "visitante": "Bacabal",
+   "code": "B720FE9CEBF7E1B0098AA92497E75D92",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-05-20",
+   "mandante": "Pindaré",
+   "placar": "3-1",
+   "visitante": "Bacabal",
+   "code": "FF5242EF3AD1FE2BE594EE2D0BB5B3B6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-05-20",
+   "mandante": "Viana",
+   "placar": "1-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "55A8D2BF23FAF1B5228D2ACB17A69B2A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-05-24",
+   "mandante": "Viana",
+   "placar": "2-1",
+   "visitante": "Pindaré",
+   "code": "1ED01B32A858C7923E61CA300949DBDF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-05-24",
+   "mandante": "Sampaio Corrêa",
+   "placar": "4-0",
+   "visitante": "Bacabal",
+   "code": "6FBBEFEB5840342DD1659C3213E3CB84",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-05-27",
+   "mandante": "Bacabal",
+   "placar": "1-0",
+   "visitante": "Viana",
+   "code": "CC9B1E1AED34B9FA72CBF712C486D36F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-05-27",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-1",
+   "visitante": "Pindaré",
+   "code": "5FD34F13818DA644898498D3E51B86A0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-05-31",
+   "mandante": "Bacabal",
+   "placar": "3-0",
+   "visitante": "Pindaré",
+   "code": "492AD2DDD1DD94ED5E5082148D3C5A4E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-05-31",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-0",
+   "visitante": "Viana",
+   "code": "8622BBAEA6720109598891BBCD78320F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-06-03",
+   "mandante": "Bacabal",
+   "placar": "2-3",
+   "visitante": "Sampaio Corrêa",
+   "code": "A2964D3C69AC3BCDF26A6FCD59F1934E",
+   "nota": "[O Sampaio Correa sagrou-se campeão do 1º Turno.]"
+  },
+  {
+   "fase": "1º Turno - Quadrangular",
+   "data": "1998-06-03",
+   "mandante": "Pindaré",
+   "placar": "2-2",
+   "visitante": "Viana",
+   "code": "1B5535A227646664D4CC195231102DC7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-06",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Boa Vontade",
+   "code": "80A65E6E840EEA446BB845E004636257",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "Bacabal",
+   "placar": "1-3",
+   "visitante": "Sampaio Corrêa",
+   "code": "D24AD4E43379AAAA2F609202B6F6529C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "Maranhão",
+   "placar": "0-1",
+   "visitante": "Pindaré",
+   "code": "2B302543D3EF756BDA7E3300D11F8132",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "Moto Club",
+   "placar": "1-0",
+   "visitante": "Viana",
+   "code": "54EA1A7AF950B767F5DC31B51DB91F3B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "SA Imperatriz",
+   "placar": "4-2",
+   "visitante": "Americano",
+   "code": "1BED239653C35E6C7944DB587B41CAB6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-09",
+   "mandante": "Americano",
+   "placar": "1-3",
+   "visitante": "Ferroviário",
+   "code": "0C8694330E9F30CCD14A3EC2DC4F7B8B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-09",
+   "mandante": "Boa Vontade",
+   "placar": "0-1",
+   "visitante": "Maranhão",
+   "code": "33618FFE152E427C7D21FCACA8CA26AA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-09",
+   "mandante": "Pindaré",
+   "placar": "0-1",
+   "visitante": "Moto Club",
+   "code": "9CA58F3D6AF24072B147644A1E002AF4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-09",
+   "mandante": "Sampaio Corrêa",
+   "placar": "5-2",
+   "visitante": "SA Imperatriz",
+   "code": "075E08752B361B6AEA82091A0818EC59",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-09",
+   "mandante": "Viana",
+   "placar": "3-1",
+   "visitante": "Bacabal",
+   "code": "E085507DE6E03F9ED40C4832CB8F97F0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-11",
+   "mandante": "Bacabal",
+   "placar": "2-1",
+   "visitante": "Moto Club",
+   "code": "EF59EB4E633789D8626AAFBAECED8364",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-11",
+   "mandante": "Ferroviário",
+   "placar": "3-2",
+   "visitante": "Viana",
+   "code": "1C09F5CD7320E20344A82AAFBDE9666E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-11",
+   "mandante": "Pindaré",
+   "placar": "1-2",
+   "visitante": "Boa Vontade",
+   "code": "A94B3FCD2CEF1C7AAC3615FFD5D1EBDF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-11",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-1",
+   "visitante": "Americano",
+   "code": "EF750B6E056BFC1470B597CAF3BB5B95",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-14",
+   "mandante": "Americano",
+   "placar": "1-1",
+   "visitante": "Pindaré",
+   "code": "BCC1BB64508D21C9B5FFF802D4830AA2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-14",
+   "mandante": "Bacabal",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "code": "6F4FCA47C1A900C5B3F70C9FEB8FF1E4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-14",
+   "mandante": "Boa Vontade",
+   "placar": "1-2",
+   "visitante": "SA Imperatriz",
+   "code": "E0CDA105DA1A01A42758368CFF660F95",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-14",
+   "mandante": "Ferroviário",
+   "placar": "2-3",
+   "visitante": "Moto Club",
+   "code": "0800EA7F07C572E4A7684B3ACBA9AD31",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-14",
+   "mandante": "Viana",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "CB3C37EEE1C2927E4C9CBAB83110E61C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-17",
+   "mandante": "Americano",
+   "placar": "3-0",
+   "visitante": "Bacabal",
+   "code": "860CCAD2DBB8135942BC2BF5CBE23A2C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-17",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "Pindaré",
+   "code": "9813717396363FAF56F8E146FED976F1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-17",
+   "mandante": "SA Imperatriz",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "code": "726A5B612CBBF1110E390CB0D45B3EE7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-18",
+   "mandante": "Boa Vontade",
+   "placar": "0-4",
+   "visitante": "Moto Club",
+   "code": "B0545136F1F912E2AAEAA48434031E3D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-19",
+   "mandante": "Maranhão",
+   "placar": "1-2",
+   "visitante": "Viana",
+   "code": "714784CD42A89B1B4BEA6221060AF748",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-20",
+   "mandante": "Ferroviário",
+   "placar": "0-4",
+   "visitante": "Sampaio Corrêa",
+   "code": "5ACD511DCF9C26B7C3D2EBB4F908B93C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-21",
+   "mandante": "Americano",
+   "placar": "1-0",
+   "visitante": "Boa Vontade",
+   "code": "EDF33B624BB6DD5D63A375E43CDF48D2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-21",
+   "mandante": "Moto Club",
+   "placar": "2-3",
+   "visitante": "Maranhão",
+   "code": "A8CDF0F861F40A8FE1D08A600017340A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-21",
+   "mandante": "Pindaré",
+   "placar": "2-3",
+   "visitante": "Viana",
+   "code": "10EBDC08277FD6BC3AAED366BF78FF66",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-21",
+   "mandante": "SA Imperatriz",
+   "placar": "1-2",
+   "visitante": "Bacabal",
+   "code": "C2E80A39FF499CDC930D71977686F45C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-24",
+   "mandante": "Boa Vontade",
+   "placar": "0-7",
+   "visitante": "Sampaio Corrêa",
+   "code": "3F2C5F07B64688C24EDDABB194E65BA1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-25",
+   "mandante": "Bacabal",
+   "placar": "2-3",
+   "visitante": "Pindaré",
+   "code": "ED363828AB40143913DD3609383D24C8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-25",
+   "mandante": "Maranhão",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "code": "27CA235EFD7866F004CC399CEC5E970A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-25",
+   "mandante": "Moto Club",
+   "placar": "5-0",
+   "visitante": "SA Imperatriz",
+   "code": "C041D771B3D71D37A7179FCC0AC5C13E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-25",
+   "mandante": "Viana",
+   "placar": "2-1",
+   "visitante": "Americano",
+   "code": "769139C9C48A092694A9B90C598A1212",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-27",
+   "mandante": "Americano",
+   "placar": "1-2",
+   "visitante": "Maranhão",
+   "code": "C38DAC4B741A982CB64BA571CB5B2ABA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-27",
+   "mandante": "Pindaré",
+   "placar": "4-1",
+   "visitante": "SA Imperatriz",
+   "code": "6D6D075AA5E6BC8EEDE7245B666C1948",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-28",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Bacabal",
+   "code": "81DE0B91B6E20C1E93E145E4ACC2CA92",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-28",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-2",
+   "visitante": "Moto Club",
+   "code": "8DEC3F61E90AE73D514C257ACB801B53",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-28",
+   "mandante": "Viana",
+   "placar": "1-2",
+   "visitante": "Boa Vontade",
+   "code": "32C3AA09A57488226A3CBAEDFCBE7B4D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-06-29",
+   "mandante": "SA Imperatriz",
+   "placar": "0-1",
+   "visitante": "Maranhão",
+   "code": "F15F19EA01C71F0B25A99A8042FAA380",
+   "nota": "[Houve um jogo em 11/06 que terminou 3x2. Entretanto o Imperatriz utilizou um jogador irregular e a partida foi jogada novamente.]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-07-01",
+   "mandante": "Moto Club",
+   "placar": "1-0",
+   "visitante": "Americano",
+   "code": "D1EDF8339AD546A98273095A67963D66",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-07-01",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Pindaré",
+   "code": "23CEB3DF75C44F2C7E2D3B63003A399A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-07-02",
+   "mandante": "Boa Vontade",
+   "placar": "0-1",
+   "visitante": "Bacabal",
+   "code": "C78CC14236718674BC3CD398FA6112CC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-07-02",
+   "mandante": "Maranhão",
+   "placar": "2-3",
+   "visitante": "Sampaio Corrêa",
+   "code": "1F43502E12344830587502C28EF83EBD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1998-07-02",
+   "mandante": "SA Imperatriz",
+   "placar": "1-4",
+   "visitante": "Viana",
+   "code": "0BA25BDE9B69F15A67D7BEA62AA56048",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-05",
+   "mandante": "Maranhão",
+   "placar": "2-0",
+   "visitante": "Moto Club",
+   "code": "F598A002AB5422D9C2F66145E3424DF3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-05",
+   "mandante": "Viana",
+   "placar": "0-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "E57D1542C3AF1FBB75BADE3E57DCED61",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-12",
+   "mandante": "Maranhão",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "B5B779503ED07097E515CBEA35DAC0C3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-12",
+   "mandante": "Viana",
+   "placar": "2-0",
+   "visitante": "Moto Club",
+   "code": "BAF9B577101816923B367BA2AEE7EB6F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-19",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-0",
+   "visitante": "Moto Club",
+   "code": "DD8D47ECA16E46DE82FEA5DC83567B31",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-19",
+   "mandante": "Maranhão",
+   "placar": "2-0",
+   "visitante": "Viana",
+   "code": "EDC4B31C0E2BBF2C10485FAFD00074E0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-23",
+   "mandante": "Moto Club",
+   "placar": "0-1",
+   "visitante": "Maranhão",
+   "code": "43B0137C06D230887D17396FAABED092",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-23",
+   "mandante": "Sampaio Corrêa",
+   "placar": "4-0",
+   "visitante": "Viana",
+   "code": "FA99CF8594DFFAA8C00A0CE5F3AE0508",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-26",
+   "mandante": "Moto Club",
+   "placar": "2-0",
+   "visitante": "Viana",
+   "code": "E4D9028D068945CF32735BC41F83B6CA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-26",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-1",
+   "visitante": "Maranhão",
+   "code": "8B0DF423268CB8C97323FF89C4123635",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-29",
+   "mandante": "Viana",
+   "placar": "0-1",
+   "visitante": "Maranhão",
+   "code": "D9D67ED6651F6D225B3A0642C582147C",
+   "nota": "[O Maranhão sagrou-se campeão do 2º Turno.]"
+  },
+  {
+   "fase": "2º Turno - Quadrangular",
+   "data": "1998-07-29",
+   "mandante": "Moto Club",
+   "placar": "3-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "9A96516AD1B95D33ACF47F17B22997AE",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1998-08-13",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-2",
+   "visitante": "Maranhão",
+   "code": "BC34ADF2C9B6700B88230FDCB1C0FA80",
+   "nota": "[Adãozinho 69, Cal 90 | Vitor (2) 22, 71]"
+  },
+  {
+   "fase": "Final",
+   "data": "1998-08-25",
+   "mandante": "Maranhão",
+   "placar": "1-2",
+   "visitante": "Sampaio Corrêa",
+   "code": "B925E0A1903F3C321159CBC922F0A183",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1998-08-27",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "code": "92009607EC83D700754640DA1726530B",
+   "nota": "[Remerson 49 | Mairan 83] [Sampaio Correa bi-campeão Maranhense (97/98)]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3C38EE6597D77ECDEEDD9F59D2117A31&lang=pt-br",
+ "campeao": "Sampaio Corrêa"
+}

@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; seção 3, item 1).
+Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -127,7 +127,7 @@ As 27 posições foram conferidas no PDF.
 | 14 | AM | 6.688 | `bra-am-1` Amazonense | **pronto** (02/12; falta o agente 1 carregar) |
 | 15 | RN | 6.131 | `bra-rn-1` Potiguar | **pronto** (16/12; falta o agente 1 carregar) |
 | 16 | PB | 5.507 | `bra-pb-1` Paraibano | **pronto** (16/12; falta o agente 1 carregar) |
-| 17 | MA | 5.451 | `bra-ma-1` Maranhense | falta |
+| 17 | MA | 5.451 | `bra-ma-1` Maranhense | **pronto** (16/12; falta o agente 1 carregar) |
 | 18 | SE | 5.082 | `bra-se-1` Sergipano | falta |
 | 19 | DF | 3.633 | `bra-df-1` Brasiliense | falta |
 | 20 | PI | 3.545 | `bra-pi-1` Piauiense | falta |
@@ -175,8 +175,24 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    fim de `pedidos.md`: as separações de 08/12 já estavam resolvidas pela RC5-102 e pela D-60; o Operário de Cambará
    separado do de Ponta Grossa em 1961-1962). **Falta:** o Independente-PR (espera 3ª fonte). **Potiguar (`bra-rn-1`, 15º do
    RNF) feito em 16/12** (o Guilherme deu o ok e aprovou o escopo; registro "Potiguar" no fim de `pedidos.md`). **Paraibano
-   (`bra-pb-1`, 16º) feito em 16/12** (registro "Paraibano" no fim de `pedidos.md`). Próximo estadual: o Maranhense
-   (`bra-ma-1`, 17º), só com o ok do Guilherme, com pesquisa e escopo antes.
+   (`bra-pb-1`, 16º) feito em 16/12** (registro "Paraibano" no fim de `pedidos.md`). **Maranhense
+   (`bra-ma-1`, 17º) feito em 16/12** (registro "Maranhense" no fim de `pedidos.md`). Próximo estadual: o Sergipano
+   (`bra-se-1`, 18º), só com o ok do Guilherme, com pesquisa e escopo antes.
+   **Escopo do Maranhense (`bra-ma-1`, 17º do RNF), aprovado pelo Guilherme em 16/12:**
+   - 1918 a 2026, 105 edições. Ficam de fora 1929, 1936 e 1939 (não disputados), 1931 (suspenso) e 2027 (as três
+     fontes concordam).
+   - Campeão: RSSSF (`tablesfq/macamp.htm`), Wikipédia e Futebol Nacional concordam em todos os anos; 2025 (Maranhão) e
+     2026 (IAPE) pela Wikipédia e pelo Futebol Nacional (a lista da RSSSF vai até 2024). Vice por duas das três fontes
+     (Wikipédia, Futebol Nacional e a tabela da página da RSSSF); sem acordo e sem página, vice indefinido.
+   - Jogos: RSSSF (`tablesfq/ma{ano}.htm`: 1919, 1921, 1924-1926, 1934, 1947, 1948, 1962, 1964, 1972-2024 e 2026); ogol
+     de 2000 a 2026 (2025 sem página da RSSSF); Futebol Nacional em 1920, 1933 (só 8 jogos, decisão do Guilherme), 1935 e
+     1967 e onde a RSSSF tiver menos de 90% dos jogos dele (D-60: 1934 e 1947 entraram na coleta). Sem jogos (só pódio):
+     38 edições (1918, 1922, 1923, 1926, 1927, 1928, 1930, 1932, 1937, 1938, 1940-1946, 1949-1961, 1963, 1965, 1966,
+     1968-1971 e 1976; 1926 e 1976 entraram na coleta: a página de 1926 só traz a tabela e a de 1976, ligada na lista, não
+     existe).
+   - Clubes: o Boa Vontade (1980-1999) é o Lago Verde do ogol; o Americano é de Bacabal (`registro.FICHA_COMUM`); o São
+     José de São Luís (1972-1985) e o Nacional de São Luís (1962-1964) à parte dos de mesmo nome do ogol.
+   - Ficam para a etapa 4: a 2ª divisão, o Torneio Início e as taças.
    **Escopo do Paraibano (`bra-pb-1`, 16º do RNF), aprovado pelo Guilherme em 16/12:**
    - 1919 a 2026, 104 edições. Ficam de fora 1908-1918 (não oficiais pela RSSSF), 1922 (Torneio Centenário da
      Independência, vencido pelo Pytaguares: a RSSSF diz que não houve campeonato e a Wikipédia diz que não há consenso;

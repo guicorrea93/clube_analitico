@@ -1,0 +1,15 @@
+{
+ "slug": "bra-ma-1",
+ "nome": "Campeonato Maranhense",
+ "nome_curto": "Maranhense",
+ "tipo": "estadual",
+ "nivel": 1,
+ "pais": "BRA",
+ "regiao": "MA",
+ "confederacao": "CONMEBOL",
+ "observacao": "1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.",
+ "rotulo_painel": "Maranhense",
+ "menu_painel": "Maranhense",
+ "do_painel": "do Maranhense",
+ "o_painel": "o Maranhense"
+}

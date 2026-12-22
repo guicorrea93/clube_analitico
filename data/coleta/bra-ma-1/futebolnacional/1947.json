@@ -1,0 +1,282 @@
+{
+ "jogos_registrados": "30",
+ "jogos_com_resultado": "30",
+ "gols": "111",
+ "completude": "57.83",
+ "artilheiro": "Batistão (Sampaio Corrêa) 11 gols",
+ "observacoes": "Pesquisa: Alexandre Lima Fonte: Jornal \"Diário de São Luís\"",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1947-09-14",
+   "mandante": "Maranhão",
+   "placar": "4-3",
+   "visitante": "Tupan SC",
+   "code": "70455C20E524055FFD883B0A25F1313B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-09-20",
+   "mandante": "Moto Club",
+   "placar": "2-2",
+   "visitante": "Santa Izabel",
+   "code": "D7C329FEA0B1D7E7D0E4A436E5631EC8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-09-21",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-1",
+   "visitante": "Tupan SC",
+   "code": "50F3427B68CED930DCE4BC866CE81DD3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-10-04",
+   "mandante": "Maranhão",
+   "placar": "3-1",
+   "visitante": "Santa Izabel",
+   "code": "A530F29CFBDAD03CCE869A88E6F591CD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-10-05",
+   "mandante": "Moto Club",
+   "placar": "1-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "A5840860ADC52B8AB2AB94BFB11E3210",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-10-11",
+   "mandante": "Moto Club",
+   "placar": "2-2",
+   "visitante": "Tupan SC",
+   "code": "C4AC54538E2998527415811164A7BFD5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-10-12",
+   "mandante": "Maranhão",
+   "placar": "2-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "A628B26886BBF49E51CA5C955B77A666",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-10-18",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-0",
+   "visitante": "Santa Izabel",
+   "code": "834C96A89D6C42A187E64C2059CEB8B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-10-19",
+   "mandante": "Moto Club",
+   "placar": "3-1",
+   "visitante": "Maranhão",
+   "code": "9A3B67B4E2856AE7CC0E3D5599416755",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-10-28",
+   "mandante": "Tupan SC",
+   "placar": "3-2",
+   "visitante": "Santa Izabel",
+   "code": "E0AEC78C60EC2B0B00CE99E05423A6A6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-11-01",
+   "mandante": "Tupan SC",
+   "placar": "5-2",
+   "visitante": "Maranhão",
+   "code": "DA709E2FF2E8B267F7C3A919EA089128",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-11-04",
+   "mandante": "Maranhão",
+   "placar": "2-2",
+   "visitante": "Santa Izabel",
+   "code": "07AC38658A351443AAD9D09C3FA5782E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-11-08",
+   "mandante": "Moto Club",
+   "placar": "4-0",
+   "visitante": "Santa Izabel",
+   "code": "E98A4BDFD0953E7DD851F4AA5CE487DE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-11-09",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-1",
+   "visitante": "Tupan SC",
+   "code": "A190CB2F5E2631174A65C4603EB918E5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-11-15",
+   "mandante": "Maranhão",
+   "placar": "3-2",
+   "visitante": "Moto Club",
+   "code": "77FA17122F9245A05D9207A427E94252",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-11-19",
+   "mandante": "Tupan SC",
+   "placar": "2-2",
+   "visitante": "Santa Izabel",
+   "code": "432632BF824DEED9F263828F5287E5F2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-11-23",
+   "mandante": "Moto Club",
+   "placar": "3-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "298EDE20092B16275ACB3449D92F2C42",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-11-29",
+   "mandante": "Moto Club",
+   "placar": "2-1",
+   "visitante": "Tupan SC",
+   "code": "C8E144E9C02ABAD0AE214960397E8EFA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-11-30",
+   "mandante": "Sampaio Corrêa",
+   "placar": "4-1",
+   "visitante": "Maranhão",
+   "code": "35BA5147E5ACF5A59C552C9DEFA093AB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-12-03",
+   "mandante": "Santa Izabel",
+   "placar": "2-2",
+   "visitante": "Maranhão",
+   "code": "F71EAA4CA60EF8ABE65E60DDD37224F5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-12-07",
+   "mandante": "Maranhão",
+   "placar": "WO-0",
+   "visitante": "Tupan SC",
+   "code": "3E4090E0F306C175ECDAC9FEF972435B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-12-07",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-0",
+   "visitante": "Santa Izabel",
+   "code": "473E01ADC4663EF0F8262F1834A7880D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-12-13",
+   "mandante": "Santa Izabel",
+   "placar": "1-5",
+   "visitante": "Moto Club",
+   "code": "C2764287F2FCAEBFA9FA5D3D6C868691",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-12-14",
+   "mandante": "Tupan SC",
+   "placar": "2-4",
+   "visitante": "Sampaio Corrêa",
+   "code": "DA41BB15F65A65267B3E6A00538AEEB4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-12-20",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-2",
+   "visitante": "Moto Club",
+   "code": "D2B05787851C6AEBD0B455FDE96029B8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-12-21",
+   "mandante": "Santa Izabel",
+   "placar": "0-3",
+   "visitante": "Tupan SC",
+   "code": "FA3C7AFEE6449EFD5DC30BC111FC5713",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-12-27",
+   "mandante": "Moto Club",
+   "placar": "1-1",
+   "visitante": "Maranhão",
+   "code": "7A8830AF05FF30932B30F26C3119928C",
+   "nota": "[Moto Club campeão]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1947-12-28",
+   "mandante": "Santa Izabel",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "C076453C035A5AF15A9DEB977B52A575",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1948-01-03",
+   "mandante": "Tupan SC",
+   "placar": "2-0",
+   "visitante": "Moto Club",
+   "code": "145F700A8DDA662446C4D0B66471A498",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1948-01-04",
+   "mandante": "Sampaio Corrêa",
+   "placar": "4-2",
+   "visitante": "Maranhão",
+   "code": "46AF21667C7136B4211CB1462B0713F0",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=30C7C588060F705518AA8039C37C8068&lang=pt-br",
+ "campeao": "Moto Club"
+}

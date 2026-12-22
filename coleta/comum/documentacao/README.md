@@ -25,7 +25,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Mato-Grossense | 88 (1936–2026) | 4019 | 2288 | 0 | 71 | 187 / 74 | sim (88 edições, 4019 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
 | Campeonato Amazonense | 110 (1914–2026) | 3755 | 2787 | 0 | 47 | 177 / 66 | sim (110 edições, 3755 jogos) | 5 | [bra-am-1](bra-am-1.md) |
 | Campeonato Potiguar | 107 (1919–2026) | 5725 | 2443 | 0 | 51 | 229 / 131 | sim (107 edições, 5725 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
-| Campeonato Paraibano | 104 (1919–2026) | 7779 | 2599 | 0 | 76 | 278 / 142 | não | 5 | [bra-pb-1](bra-pb-1.md) |
+| Campeonato Paraibano | 104 (1919–2026) | 7779 | 2599 | 0 | 76 | 278 / 142 | sim (104 edições, 7779 jogos) | 5 | [bra-pb-1](bra-pb-1.md) |
+| Campeonato Maranhense | 105 (1918–2026) | 4580 | 3238 | 0 | 70 | 226 / 145 | não | 5 | [bra-ma-1](bra-ma-1.md) |
 
 Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 1937-2025, pedido do agente 1; `coleta/bra-serie-a-artilheiros/montar.py`, relatório `docs/coleta/bra-serie-a-artilheiros.md`). A Série A e a Série B são do agente 1 (`serie_b/`).
 
@@ -128,6 +129,11 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 - **bra-pb-1:** Identidade: os América, Santa Cruz e Internacional de João Pessoa dos anos 1920-1930 são clubes à parte dos de mesmo nome do ogol (Caaporã, 1944; Santa Rita, 1939 e 1959); dois Nacionais (Patos e Cabedelo) e dois Atléticos (Cajazeiras e Sousa); o Botafogo de Cajazeiras (1974) e o América de Esperança (1975-1979) à parte.
 - **bra-pb-1:** A revisar: 1929 (Futebol Nacional): Vasco x Palmeiras de 21/07 com um 2-2 e dois W.O., um para cada lado; 1986: as datas da página se repetem entre os turnos (sem 2ª fonte); 1933 e 1937: os W.O. depois do abandono de clubes, todos num dia só. 33 casos de clube com 2 jogos no mesmo dia; 18 jogos sem data.
 - **bra-pb-1:** Tabelas divergentes a explicar (142, contra 278 que batem; mais em 1982, 1983, 1988 e 1994). Autores dos gols: 11%. O ogol tem jogos de 2001 em diante. Cartões: só jogo a jogo, pela ficha do ogol.
+- **bra-ma-1:** Escopo de 16/12/2026: 1918 a 2026, 105 edições (fora 1929, 1936 e 1939, não disputados; 1931, suspenso; e 2027). 38 edições sem jogos, só com campeão e vice (importar.PODIO_SEM_JOGOS; 1926 e 1976 entraram aí na coleta: a página de 1926 só traz a tabela e a de 1976 não existe). Futebol Nacional em 1920, 1933 (8 jogos, ok do Guilherme), 1934, 1935, 1947 e 1967 (D-60).
+- **bra-ma-1:** Vice por duas das três fontes (Wikipédia, Futebol Nacional e a tabela da página da RSSSF); 1935 e 1953 sem vice (o Futebol Nacional o dá dividido) e mais 11 edições sem jogos sem acordo entre as fontes (OBS_EDICAO).
+- **bra-ma-1:** Identidade: o Boa Vontade é o Lago Verde do ogol; o Americano é de Bacabal (a ficha do ogol dava São Luís: registro.FICHA_COMUM); o São José de São Luís (1972-1985) e o Nacional de São Luís (1962-1964) à parte dos de mesmo nome do ogol; Tupan/Tupan SC e Fênix/Fênix FC juntos; o Caxias (1978) não é a Caxiense.
+- **bra-ma-1:** A revisar: 287 jogos sem data (1973, 1989 e 1990, sem Futebol Nacional); 13 casos de clube com 2 jogos no mesmo dia; a página de 1993, que quebra as palavras em linhas (corrigida à mão em rsssf_ma1._POR_PAGINA).
+- **bra-ma-1:** Tabelas divergentes a explicar (145, contra 226 que batem; mais em 1989, 1993, 1999 e 2009). Autores dos gols: 26%. O ogol tem jogos de 2000 em diante. Cartões: só jogo a jogo, pela ficha do ogol.
 
 ## Próximas competições
 

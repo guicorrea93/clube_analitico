@@ -1,0 +1,309 @@
+{
+ "jogos_registrados": "33",
+ "jogos_com_resultado": "32",
+ "gols": "89",
+ "completude": "67.85",
+ "artilheiro": "Ferreirinha (Graça Aranha) 9 gols",
+ "observacoes": "Pesquisa: Julio Bovi Diogo, Manoel Raimundo do Amaral, Gerson Rodrigues Fontes: Livro \"História do Campeonato Maranhense 1918-2018\" de Julio Bovi Diogo e Manoel Raimundo do Amaral, Hemeroteca da Biblioteca Nacional, Jornal do Maranhão(MA)",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1967-07-30",
+   "mandante": "Graça Aranha",
+   "placar": "1-0",
+   "visitante": "Vitória do Mar",
+   "code": "78320DD7B934C6ADE3BBBAF1CE1C8C81",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-08-13",
+   "mandante": "Ferroviário",
+   "placar": "1-2",
+   "visitante": "Sampaio Corrêa",
+   "code": "709F3891C254FB3BFC417BA56FEB0CD8",
+   "nota": "[Cancelado] [Nabor, Tutinha]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-08-15",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-2",
+   "visitante": "Graça Aranha",
+   "code": "F7FBD7AED4FFB38D7A9F34FDA2A95C43",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-08-20",
+   "mandante": "Vitória do Mar",
+   "placar": "0-2",
+   "visitante": "Ferroviário",
+   "code": "8C9780E2663B10C8B7AA1D0261C9FC5D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-08-27",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Moto Club",
+   "code": "27063F092CDF7CE0BB3009243723704B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-08-30",
+   "mandante": "Vitória do Mar",
+   "placar": "1-0",
+   "visitante": "Maranhão",
+   "code": "4A01FA942A0437B063A8EE457986EBFD",
+   "nota": "[Roxo]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-09-03",
+   "mandante": "Graça Aranha",
+   "placar": "1-4",
+   "visitante": "Moto Club",
+   "code": "4B0A5881A33EC2EF3E647590F293B130",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-09-07",
+   "mandante": "Maranhão",
+   "placar": "2-1",
+   "visitante": "Ferroviário",
+   "code": "5DAEDEB219AD4FF61AA8C4122BF8F2A7",
+   "nota": "[Ailton, Barrão]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-09-10",
+   "mandante": "Sampaio Corrêa",
+   "placar": "1-2",
+   "visitante": "Moto Club",
+   "code": "589132F3D55A72A45FD0F4FDDE297C48",
+   "nota": "[Laixinha | Ribamar, Paulo 87p] [Sampaio retirou-se de campos aos 88m em protesto]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-09-13",
+   "mandante": "Vitória do Mar",
+   "placar": "0-0",
+   "visitante": "Moto Club",
+   "code": "FF3C6FB67892FF90EA965967142E9365",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-09-17",
+   "mandante": "Maranhão",
+   "placar": "2-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "F8C91D2FED30468FE8564F114486C398",
+   "nota": "[Coelho 44, Toca 75p]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-09-20",
+   "mandante": "Ferroviário",
+   "placar": "3-3",
+   "visitante": "Graça Aranha",
+   "code": "22A7D11855807FDAE8E305287BA07215",
+   "nota": "[Juvenal 1T (contra), Neto 62, Garrinchinha 73 | Ferreirinha (3) 56, 59p, 83]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-09-24",
+   "mandante": "Vitória do Mar",
+   "placar": "0-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "9891FD37B4046D63DE843C0D4C17185F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-10-01",
+   "mandante": "Maranhão",
+   "placar": "0-4",
+   "visitante": "Graça Aranha",
+   "code": "0A13ED90EFA7E983E544D8150BDC2A1D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-10-08",
+   "mandante": "Moto Club",
+   "placar": "4-0",
+   "visitante": "Maranhão",
+   "code": "7AADC20E21D68926646167C27010B5EE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1967-11-22",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Sampaio Corrêa",
+   "code": "687B6F715937783929C4CCFB1DA5E87C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Desempate",
+   "data": "1967-10-15",
+   "mandante": "Moto Club",
+   "placar": "0-0",
+   "visitante": "Graça Aranha",
+   "code": "B4CCE916E0563EF9924D0F6FCB5BC8DD",
+   "nota": "[Moto conquistou o 1º Turno (gol average era o critério de desempate)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-10-22",
+   "mandante": "Sampaio Corrêa",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "code": "37D118EB55E571B92B16E1BE192B119E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-10-25",
+   "mandante": "Maranhão",
+   "placar": "1-2",
+   "visitante": "Vitória do Mar",
+   "code": "39E01B42DD271F8FC6E6218E5945378B",
+   "nota": "[Dario 80 | Diomar (2) 82, 89]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-10-29",
+   "mandante": "Sampaio Corrêa",
+   "placar": "2-2",
+   "visitante": "Maranhão",
+   "code": "2EB7696F6F3C37E1E3A59E34237E82FB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-11-04",
+   "mandante": "Vitória do Mar",
+   "placar": "1-2",
+   "visitante": "Graça Aranha",
+   "code": "DB628B6E22756EC0F1FE0F63E1192677",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-11-08",
+   "mandante": "Graça Aranha",
+   "placar": "0-3",
+   "visitante": "Ferroviário",
+   "code": "20729146D64EF0F7FD6DD56F5E952A35",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-11-12",
+   "mandante": "Moto Club",
+   "placar": "2-0",
+   "visitante": "Graça Aranha",
+   "code": "3EAA69B8AD1D960A1691D8518DF09CD0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-11-15",
+   "mandante": "Ferroviário",
+   "placar": "4-0",
+   "visitante": "Vitória do Mar",
+   "code": "0C37EFE3344A26C0106C584A2CDA47CF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-11-19",
+   "mandante": "Maranhão",
+   "placar": "2-3",
+   "visitante": "Moto Club",
+   "code": "14FEAEBFC85A0F723DA7626E792AD8A3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-11-26",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Maranhão",
+   "code": "14BAE1B10C1060D1636B6B1604958D3E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-11-29",
+   "mandante": "Moto Club",
+   "placar": "5-1",
+   "visitante": "Vitória do Mar",
+   "code": "3390974D4FDA28BA98E125960AC2A56C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-12-03",
+   "mandante": "Moto Club",
+   "placar": "2-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "C16FB8C588345F7FB1EA98D521E21434",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-12-06",
+   "mandante": "Sampaio Corrêa",
+   "placar": "3-1",
+   "visitante": "Vitória do Mar",
+   "code": "BAD94D8E3EF6E81DFF74B4FFD5B4FDD4",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-12-10",
+   "mandante": "Graça Aranha",
+   "placar": "4-2",
+   "visitante": "Maranhão",
+   "code": "3C55867EAB06B883625B48F827C1771C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-12-13",
+   "mandante": "Graça Aranha",
+   "placar": "1-0",
+   "visitante": "Sampaio Corrêa",
+   "code": "9E9A7657A325F939C7DB52C8F97F5CE8",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1967-12-17",
+   "mandante": "Moto Club",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "23F52D72A2E0C561D8B9B52A72E16016",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Desempate",
+   "data": "1967-12-20",
+   "mandante": "Moto Club",
+   "placar": "3-0",
+   "visitante": "Ferroviário",
+   "code": "49FB87E2C518A8E14CEBB03E1B12F63E",
+   "nota": "[Moto conquistou o 2º Turno e sagrou-se campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EA481CF1652EA7891F13C7EF6FBF96CE&lang=pt-br",
+ "campeao": "Moto Club"
+}

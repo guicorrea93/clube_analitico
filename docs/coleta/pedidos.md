@@ -2439,3 +2439,54 @@ Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pel
    - 18 jogos sem data;
    - 2001: o Treze ganhou os dois turnos, sem vice.
 8. **Próximo campeonato:** o Maranhense (`bra-ma-1`, 17º do RNF), só com o ok do Guilherme, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — bra-ma-1 (Maranhense) — 16/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 16/12.
+
+1. **O que foi feito:**
+   - **Números:** 105 edições (1918 a 2026, sem 1929, 1931, 1936, 1939 e 2027), 67 com jogos e 38 só com campeão e
+     vice; 4.580 jogos; 70 clubes (51 novos no banco); gols com autor: 26% (3.238 de 12.254); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesfq/ma{ano}.htm`, 63 páginas de 1919 a 2026); ogol (jogos de 2000 a 2026; 2025 sem
+     página da RSSSF); Futebol Nacional (1920, 1933, 1934, 1935, 1947 e 1967, D-60; as datas que faltam em 1972, 1998 e
+     1999; o resumo da competição como 3ª lista de campeão e vice); Wikipédia pt (campeão e vice, 2ª fonte).
+   - **Código:** `coleta/bra-ma-1/`, copiado do Paraibano. A tabela da Wikipédia volta a ter a coluna da edição (como no
+     Potiguar) e os clubes em `{{Tooltip|...}}`; a página de 1993 quebra as palavras em linhas ("Moto" / "Club", "First" /
+     "Stage") e as de 1996-2002 perderam os acentos (correções em `rsssf_ma1`).
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 105 edições, 4.580 jogos, 51 clubes novos, nenhuma trava (aviso: 9 clubes sem cidade).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-ma-1` (competição nova: nome curto "Maranhense", região MA);
+   - 1935 e 1953 sem vice (o Futebol Nacional o dá dividido), e mais 11 edições sem jogos sem vice (as fontes divergem);
+   - os W.O. vêm como "awd" sem gols (D-59 A), 19 jogos;
+   - o Americano (3103) muda de cidade no cadastro comum: Bacabal, no lugar de São Luís.
+5. **Decisões:**
+   - **Escopo (Guilherme, 16/12):** 1933 entra com os 8 jogos do Futebol Nacional (completude de 55%).
+   - **Mudou na coleta:** 1926 (a página só traz a tabela final) e 1976 (a lista de campeões liga a página, que não existe)
+     ficam só com o pódio; 1934 (1 de 7 jogos) e 1947 (26 de 29) passam ao Futebol Nacional pela D-60.
+   - **Campeão:** pelas três listas, que concordam em todos os anos; 2025 (Maranhão) e 2026 (IAPE) à mão.
+   - **Vice:** por duas das três fontes: VICE_PELA_WIKI (1973, 1977, 1978, 1981, 1982, 1987, 1988, 1992, 1994, 2004),
+     VICE_PELA_TABELA (2010: o "Santa Quitéria" das listas é o Luminense) e VICES_MANUAIS (1934, Tupan).
+   - **Identidade dos clubes:**
+     - o "Esporte Clube Boa Vontade" (1980-1999) é o Lago Verde do ogol (3149, fundado em 1957), que o ogol já casa com o
+       Boa Vontade da RSSSF em 2000-2004;
+     - o Americano é de Bacabal (todos os cabeçalhos de 1986 a 2017); a ficha do ogol dava São Luís (`registro.FICHA_COMUM`);
+     - o São José de São Luís (1972-1985) e o Nacional de São Luís (1962-1964) à parte do São José de Ribamar (2007) e do
+       Nacional de Santa Inês; o Caxias (1978) não é a Caxiense;
+     - mesmo clube: Tupan / Tupan SC, Fênix / Fênix FC, e os nomes partidos da página de 1993;
+     - cidades de 23 clubes que só a RSSSF tem, pelos cabeçalhos e pela lista de campeões (`cidades_rsssf.csv`).
+   - **Datas corrigidas** (`datas_corrigidas.csv`): 1980 e 1998 (dois jogos do confronto no mesmo dia; Futebol Nacional),
+     2002 (dois jogos da 1ª fase com a data dos jogos da fase final, pela junção com o ogol; a página dá 04/07 e 21/07) e
+     2022 (Futebol Nacional).
+6. **O que não deu e pendências:**
+   - **287 jogos sem data:** 1973, 1989 e 1990 (o Futebol Nacional não tem esses anos).
+   - **Vice sem acordo:** 1927, 1928, 1930, 1938, 1940, 1941, 1944, 1946, 1953, 1955 e 1959 (edições sem jogos), e 1935.
+   - **Sem cidade:** Automóvel, Commercial, Itararé, Montevidéu, Nacional FC, Syrio Brasileiro e União (só no Futebol
+     Nacional de 1920-1935), Codó e Porto Franco.
+   - **Sírio (1930) e Syrio Brasileiro (1933-1935):** ficam separados, sem fonte que os junte.
+   - **2ª divisão, Torneio Início e taças:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:**
+   - as tabelas que não batem (145, contra 226 que batem), mais em 1989, 1993, 1999 e 2009;
+   - 13 casos de clube com 2 jogos no mesmo dia (2008: 5);
+   - a página de 1993, que precisou de três correções para juntar títulos, grupos e nomes partidos.
+8. **Próximo campeonato:** o Sergipano (`bra-se-1`, 18º do RNF), só com o ok do Guilherme, com pesquisa e escopo antes.

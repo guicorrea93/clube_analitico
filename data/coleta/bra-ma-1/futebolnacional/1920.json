@@ -1,0 +1,165 @@
+{
+ "jogos_registrados": "17",
+ "jogos_com_resultado": "15",
+ "gols": "71",
+ "completude": "56.50",
+ "artilheiro": null,
+ "observacoes": "Obs: Luso, Fênix, Paulistano, Cruz Vermelha abandonaram a Liga antes do início da competição. Obs: Segundo o historiador Manuel Raimundo do Amaral o campeão foi o Luso, mas sabe-se que o mesmo saiu da liga para fundar a UDM (União Desportiva Maranhense) Fonte: Livro \"História do Campeonato Maranhense 1918-2018\" de Manoel Raimundo do Amaral Julio Bovi Diogo",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1920-06-06",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "Nacional FC",
+   "code": "7FFF99E20F99AFB70846FDF4903F388C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-06-13",
+   "mandante": "FAC",
+   "placar": "3-0",
+   "visitante": "Anilense",
+   "code": "C6CA61BD2DDCA57D286E51039A58A966",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-06-13",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "code": "BD8C415F6E3CCC47AF964A428E011E34",
+   "nota": "[Cancelado] [Internacional desistiu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-06-20",
+   "mandante": "Anilense",
+   "placar": "2-1",
+   "visitante": "São Cristóvão",
+   "code": "42CD15076E1F151910D7AF30E0249A7A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-06-27",
+   "mandante": "FAC",
+   "placar": "24-0",
+   "visitante": "Nacional FC",
+   "code": "8680B82F949616A09F29AF80DDF25FD5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-07-04",
+   "mandante": "Vasco da Gama",
+   "placar": "3-2",
+   "visitante": "Internacional",
+   "code": "670261B2F86C6D65ABC1C7FE66BD8E7C",
+   "nota": "[Cancelado] [Internacional desistiu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-07-11",
+   "mandante": "Anilense",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "F4E018F65DC59BC3DB07C8A41E09E137",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-07-14",
+   "mandante": "FAC",
+   "placar": "3-0",
+   "visitante": "São Cristóvão",
+   "code": "D4F93F510AD677BB9950C9ADC687F8B2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-07-25",
+   "mandante": "Vasco da Gama",
+   "placar": "5-2",
+   "visitante": "Brasil",
+   "code": "59188632A78BF2B085159838F97BBB72",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-08-08",
+   "mandante": "Nacional FC",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "B75CCF8106BDABD5B60BA3A3BFDBA8C6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-08-15",
+   "mandante": "FAC",
+   "placar": "3-1",
+   "visitante": "Vasco da Gama",
+   "code": "AF2F3FF64E70237DEA715497AB7BA814",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-08-29",
+   "mandante": "São Cristóvão",
+   "placar": "2-0",
+   "visitante": "Nacional FC",
+   "code": "39FAB089105FE6DDEC9774CF5A9E8F51",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-09-03",
+   "mandante": "FAC",
+   "placar": "4-0",
+   "visitante": "Brasil",
+   "code": "2AB66E73E3A64DA30A92AAF462A0DC35",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-09-07",
+   "mandante": "Anilense",
+   "placar": "3-2",
+   "visitante": "Vasco da Gama",
+   "code": "6F423D49AD5CAB0CC3E7FE390C0E6484",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-09-19",
+   "mandante": "São Cristóvão",
+   "placar": "2-2",
+   "visitante": "Brasil",
+   "code": "352C4D9AE2A0566838F113E747572671",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-09-26",
+   "mandante": "Anilense",
+   "placar": "3-0",
+   "visitante": "Nacional FC",
+   "code": "99E7F9B846AFD1FB0B737453897C77C6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-10-03",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "São Cristóvão",
+   "code": "DF749227D4DBCEF785CF2312E9196C5E",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A4AD47889E5BF0B870F9AB5DF81D6477&lang=pt-br",
+ "campeao": "FAC"
+}

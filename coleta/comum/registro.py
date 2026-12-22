@@ -37,6 +37,8 @@ FICHA_COMUM: dict[str, tuple[dict, str]] = {
               "Grêmio Ludopédio Calafate, de Belo Horizonte (Mineiro 1932 AMEG); a ficha do ogol é a do Grêmio Calafate de "
               "Rio Branco (AC)"),
     "39780": ({"cidade": "Curitiba"}, "EC Água Verde: a ficha do ogol escreve a cidade \"Curitiba. PR\""),
+    "3103": ({"cidade": "Bacabal"}, "Americano FC (Maranhense): a ficha do ogol dá São Luís; os cabeçalhos da RSSSF de 1986 a "
+                                   "2017 dão \"Americano Futebol Clube (Bacabal)\", também nos anos em que o ogol tem os jogos"),
     "35176": ({"cidade": "Anchieta"}, "Espírito Santo FC: fundado em Anchieta (ES) em 2006 e lá na Série D de 2016-2018; a "
                                       "ficha do ogol dá Alegre, a cidade do Rive AC, que comprou o clube em 2026 (Wikipédia pt, "
                                       "Rive Atlético Clube; RC5-091)"),

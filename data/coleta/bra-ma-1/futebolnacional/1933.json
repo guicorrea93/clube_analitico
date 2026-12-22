@@ -1,0 +1,84 @@
+{
+ "jogos_registrados": "8",
+ "jogos_com_resultado": "8",
+ "gols": "59",
+ "completude": "54.75",
+ "artilheiro": "Mundiquinho (Sampaio Corrêa) 18 gols",
+ "observacoes": "Pesquisa: Julio Bovi Diogo, Manoel Raimundo do Amaral Fontes: Livro \"História do Campeonato Maranhense 1918-2018\" de Julio Bovi Diogo e Manoel Raimundo do Amaral, Hemeroteca da Biblioteca Nacional",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1933-06-04",
+   "mandante": "Sampaio Corrêa",
+   "placar": "5-4",
+   "visitante": "Tupan SC",
+   "code": "230767690BA4B1C367B3A687D2C0E0A1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-07-16",
+   "mandante": "Sampaio Corrêa",
+   "placar": "5-2",
+   "visitante": "Recife",
+   "code": "D11FC565B7E04E8635562CB5B864A216",
+   "nota": "[Dúvida] [5-2 ou 9-2?]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-07-30",
+   "mandante": "Sampaio Corrêa",
+   "placar": "7-0",
+   "visitante": "Syrio Brasileiro",
+   "code": "67B93885A5A95E6D5702EBD02C84FA8C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-08-20",
+   "mandante": "Sampaio Corrêa",
+   "placar": "5-0",
+   "visitante": "Maranhão",
+   "code": "5E91456446D5094EE4855AE0E1A77F49",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-08-27",
+   "mandante": "Sampaio Corrêa",
+   "placar": "5-1",
+   "visitante": "Commercial",
+   "code": "73117A785AEFF7214945151BB9111B5C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-09-17",
+   "mandante": "Sampaio Corrêa",
+   "placar": "4-2",
+   "visitante": "América",
+   "code": "B1C7E3DF7AF78E76280E4FC1278C4776",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-10-15",
+   "mandante": "Sampaio Corrêa",
+   "placar": "15-0",
+   "visitante": "União",
+   "code": "8795D1CE98BA891531DB320225088F0B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sampaio Corrêa",
+   "placar": "4-0",
+   "visitante": "Santos Dumont",
+   "code": "0B454B6AA7F36F57E3202F72867A965F",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=73A438E08388506095253AB2A75A2E7D&lang=pt-br",
+ "campeao": "Sampaio Corrêa"
+}

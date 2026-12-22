@@ -1,0 +1,907 @@
+temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
+1974,Terceira fase,1,Ferroviário-MA,1,2,1,1,0,0,1,0,meio
+1974,Terceira fase,1,Maranhão,2,2,1,1,0,0,1,0,meio
+1974,Terceira fase,1,Moto Club,3,0,1,0,0,1,0,1,meio
+1974,Terceira fase,1,Sampaio Corrêa,4,0,1,0,0,1,0,1,meio
+1974,Terceira fase,2,Maranhão,1,4,2,2,0,0,2,0,meio
+1974,Terceira fase,2,Ferroviário-MA,2,2,2,1,0,1,1,1,meio
+1974,Terceira fase,2,Moto Club,3,1,2,0,1,1,0,1,meio
+1974,Terceira fase,2,Sampaio Corrêa,4,1,2,0,1,1,0,1,meio
+1974,Terceira fase,3,Maranhão,1,4,3,2,0,1,3,2,meio
+1974,Terceira fase,3,Moto Club,2,3,3,1,1,1,2,2,meio
+1974,Terceira fase,3,Sampaio Corrêa,3,3,3,1,1,1,2,2,meio
+1974,Terceira fase,3,Ferroviário-MA,4,2,3,1,0,2,2,3,meio
+1980,1º Turno - Fase final,1,Moto Club,1,2,1,1,0,0,4,0,meio
+1980,1º Turno - Fase final,1,Expressinho,2,1,1,0,1,0,2,2,meio
+1980,1º Turno - Fase final,1,Sampaio Corrêa,3,1,1,0,1,0,2,2,meio
+1980,1º Turno - Fase final,1,Imperatriz,4,0,1,0,0,1,0,4,meio
+1980,1º Turno - Fase final,2,Moto Club,1,3,2,1,1,0,4,0,meio
+1980,1º Turno - Fase final,2,Sampaio Corrêa,2,3,2,1,1,0,6,3,meio
+1980,1º Turno - Fase final,2,Expressinho,3,2,2,0,2,0,2,2,meio
+1980,1º Turno - Fase final,2,Imperatriz,4,0,2,0,0,2,1,8,meio
+1980,1º Turno - Fase final,3,Moto Club,1,5,3,2,1,0,6,1,meio
+1980,1º Turno - Fase final,3,Sampaio Corrêa,2,3,3,1,1,1,7,5,meio
+1980,1º Turno - Fase final,3,Expressinho,3,3,3,0,3,0,3,3,meio
+1980,1º Turno - Fase final,3,Imperatriz,4,1,3,0,1,2,2,9,meio
+1998,Primeira fase,1,Bacabal,1,3,1,1,0,0,5,1,meio
+1998,Primeira fase,1,Sampaio Corrêa,2,3,1,1,0,0,2,0,meio
+1998,Primeira fase,1,Imperatriz,3,3,1,1,0,0,2,1,meio
+1998,Primeira fase,1,Ferroviário-MA,4,1,1,0,1,0,1,1,meio
+1998,Primeira fase,1,Pindaré,5,1,1,0,1,0,1,1,meio
+1998,Primeira fase,1,Americano-MA,6,1,1,0,1,0,0,0,meio
+1998,Primeira fase,1,Moto Club,7,1,1,0,1,0,0,0,meio
+1998,Primeira fase,1,Viana,8,0,1,0,0,1,1,2,meio
+1998,Primeira fase,1,Maranhão,9,0,1,0,0,1,0,2,meio
+1998,Primeira fase,1,Lago Verde,10,0,1,0,0,1,1,5,meio
+1998,Primeira fase,2,Bacabal,1,4,2,1,1,0,5,1,meio
+1998,Primeira fase,2,Moto Club,2,4,2,1,1,0,4,0,meio
+1998,Primeira fase,2,Pindaré,3,4,2,1,1,0,3,1,meio
+1998,Primeira fase,2,Sampaio Corrêa,4,4,2,1,1,0,2,0,meio
+1998,Primeira fase,2,Ferroviário-MA,5,4,2,1,1,0,3,2,meio
+1998,Primeira fase,2,Imperatriz,6,4,2,1,1,0,3,2,meio
+1998,Primeira fase,2,Americano-MA,7,2,2,0,2,0,1,1,meio
+1998,Primeira fase,2,Maranhão,8,0,2,0,0,2,0,4,meio
+1998,Primeira fase,2,Lago Verde,9,0,2,0,0,2,2,7,meio
+1998,Primeira fase,2,Viana,10,0,2,0,0,2,1,6,meio
+1998,Primeira fase,3,Bacabal,1,7,3,2,1,0,7,2,meio
+1998,Primeira fase,3,Imperatriz,2,7,3,2,1,0,6,3,meio
+1998,Primeira fase,3,Pindaré,3,7,3,2,1,0,5,2,meio
+1998,Primeira fase,3,Sampaio Corrêa,4,7,3,2,1,0,4,1,meio
+1998,Primeira fase,3,Moto Club,5,5,3,1,2,0,4,0,meio
+1998,Primeira fase,3,Ferroviário-MA,6,5,3,1,2,0,3,2,meio
+1998,Primeira fase,3,Americano-MA,7,2,3,0,2,1,2,3,meio
+1998,Primeira fase,3,Maranhão,8,0,3,0,0,3,1,6,meio
+1998,Primeira fase,3,Viana,9,0,3,0,0,3,2,8,meio
+1998,Primeira fase,3,Lago Verde,10,0,3,0,0,3,3,10,meio
+1998,Primeira fase,4,Bacabal,1,10,4,3,1,0,8,2,meio
+1998,Primeira fase,4,Pindaré,2,10,4,3,1,0,9,5,meio
+1998,Primeira fase,4,Moto Club,3,8,4,2,2,0,8,1,meio
+1998,Primeira fase,4,Imperatriz,4,7,3,2,1,0,6,3,meio
+1998,Primeira fase,4,Sampaio Corrêa,5,7,4,2,1,1,7,5,meio
+1998,Primeira fase,4,Ferroviário-MA,6,5,3,1,2,0,3,2,meio
+1998,Primeira fase,4,Viana,7,3,4,1,0,3,3,8,meio
+1998,Primeira fase,4,Americano-MA,8,2,4,0,2,2,2,4,meio
+1998,Primeira fase,4,Maranhão,9,0,4,0,0,4,1,7,meio
+1998,Primeira fase,4,Lago Verde,10,0,4,0,0,4,4,14,meio
+1998,Primeira fase,5,Pindaré,1,13,5,4,1,0,12,5,meio
+1998,Primeira fase,5,Bacabal,2,10,5,3,1,1,8,5,meio
+1998,Primeira fase,5,Moto Club,3,9,5,2,3,0,10,3,meio
+1998,Primeira fase,5,Imperatriz,4,8,4,2,2,0,8,5,meio
+1998,Primeira fase,5,Sampaio Corrêa,5,8,5,2,2,1,8,6,meio
+1998,Primeira fase,5,Ferroviário-MA,6,8,4,2,2,0,5,3,meio
+1998,Primeira fase,5,Viana,7,6,5,2,0,3,5,8,meio
+1998,Primeira fase,5,Americano-MA,8,2,5,0,2,3,2,6,meio
+1998,Primeira fase,5,Lago Verde,9,1,5,0,1,4,5,15,meio
+1998,Primeira fase,5,Maranhão,10,0,5,0,0,5,2,9,meio
+1998,Primeira fase,6,Bacabal,1,13,6,4,1,1,13,5,meio
+1998,Primeira fase,6,Pindaré,2,13,6,4,1,1,14,9,meio
+1998,Primeira fase,6,Sampaio Corrêa,3,11,6,3,2,1,10,6,meio
+1998,Primeira fase,6,Viana,4,9,6,3,0,3,9,10,meio
+1998,Primeira fase,6,Moto Club,5,9,6,2,3,1,10,4,meio
+1998,Primeira fase,6,Ferroviário-MA,6,8,5,2,2,1,5,5,meio
+1998,Primeira fase,6,Imperatriz,7,8,5,2,2,1,8,10,meio
+1998,Primeira fase,6,Americano-MA,8,5,6,1,2,3,5,8,meio
+1998,Primeira fase,6,Maranhão,9,3,6,1,0,5,3,9,meio
+1998,Primeira fase,6,Lago Verde,10,1,6,0,1,5,7,18,meio
+1998,Primeira fase,7,Bacabal,1,16,7,5,1,1,17,7,meio
+1998,Primeira fase,7,Sampaio Corrêa,2,14,7,4,2,1,12,6,meio
+1998,Primeira fase,7,Pindaré,3,14,7,4,2,1,14,9,meio
+1998,Primeira fase,7,Ferroviário-MA,4,11,6,3,2,1,6,5,meio
+1998,Primeira fase,7,Moto Club,5,10,7,2,4,1,10,4,meio
+1998,Primeira fase,7,Viana,6,9,7,3,0,4,11,14,meio
+1998,Primeira fase,7,Imperatriz,7,8,6,2,2,2,8,12,meio
+1998,Primeira fase,7,Maranhão,8,6,7,2,0,5,5,10,meio
+1998,Primeira fase,7,Americano-MA,9,5,7,1,2,4,5,9,meio
+1998,Primeira fase,7,Lago Verde,10,1,7,0,1,6,8,20,meio
+1998,Primeira fase,8,Bacabal,1,19,8,6,1,1,19,7,meio
+1998,Primeira fase,8,Pindaré,2,17,8,5,2,1,17,10,meio
+1998,Primeira fase,8,Sampaio Corrêa,3,17,8,5,2,1,16,9,meio
+1998,Primeira fase,8,Viana,4,12,8,4,0,4,13,15,meio
+1998,Primeira fase,8,Ferroviário-MA,5,11,7,3,2,2,6,7,meio
+1998,Primeira fase,8,Moto Club,6,10,8,2,4,2,13,8,meio
+1998,Primeira fase,8,Maranhão,7,9,8,3,0,5,10,11,meio
+1998,Primeira fase,8,Imperatriz,8,8,7,2,2,3,9,15,meio
+1998,Primeira fase,8,Americano-MA,9,5,8,1,2,5,6,14,meio
+1998,Primeira fase,8,Lago Verde,10,1,8,0,1,7,9,22,meio
+1998,Primeira fase,9,Bacabal,1,20,9,6,2,1,20,8,meio
+1998,Primeira fase,9,Sampaio Corrêa,2,18,9,5,3,1,18,11,meio
+1998,Primeira fase,9,Pindaré,3,17,9,5,2,2,18,12,meio
+1998,Primeira fase,9,Viana,4,15,9,5,0,4,18,17,meio
+1998,Primeira fase,9,Maranhão,5,12,9,4,0,5,14,11,meio
+1998,Primeira fase,9,Ferroviário-MA,6,11,8,3,2,3,8,12,meio
+1998,Primeira fase,9,Moto Club,7,11,9,2,5,2,14,9,meio
+1998,Primeira fase,9,Imperatriz,8,8,8,2,2,4,9,19,meio
+1998,Primeira fase,9,Americano-MA,9,6,9,1,3,5,8,16,meio
+1998,Primeira fase,9,Lago Verde,10,4,9,1,1,7,11,23,meio
+2003,Torneio de rebaixamento,1,Lago Verde,1,3,1,1,0,0,2,1,meio
+2003,Torneio de rebaixamento,1,Bacabal,2,1,1,0,1,0,2,2,meio
+2003,Torneio de rebaixamento,1,Chapadinha,3,1,1,0,1,0,2,2,meio
+2003,Torneio de rebaixamento,1,Falcão,4,0,1,0,0,1,1,2,meio
+2003,Torneio de rebaixamento,2,Chapadinha,1,4,2,1,1,0,6,3,meio
+2003,Torneio de rebaixamento,2,Bacabal,2,4,2,1,1,0,4,3,meio
+2003,Torneio de rebaixamento,2,Lago Verde,3,3,2,1,0,1,3,3,meio
+2003,Torneio de rebaixamento,2,Falcão,4,0,2,0,0,2,2,6,meio
+2003,Torneio de rebaixamento,3,Chapadinha,1,7,3,2,1,0,9,3,meio
+2003,Torneio de rebaixamento,3,Bacabal,2,4,3,1,1,1,5,5,meio
+2003,Torneio de rebaixamento,3,Falcão,3,3,3,1,0,2,4,7,meio
+2003,Torneio de rebaixamento,3,Lago Verde,4,3,3,1,0,2,3,6,meio
+2003,Torneio de rebaixamento,4,Chapadinha,1,10,4,3,1,0,11,3,meio
+2003,Torneio de rebaixamento,4,Bacabal,2,5,4,1,2,1,6,6,meio
+2003,Torneio de rebaixamento,4,Falcão,3,4,4,1,1,2,5,8,meio
+2003,Torneio de rebaixamento,4,Lago Verde,4,3,4,1,0,3,3,8,meio
+2003,Torneio de rebaixamento,5,Chapadinha,1,11,5,3,2,0,11,3,meio
+2003,Torneio de rebaixamento,5,Bacabal,2,8,5,2,2,1,9,7,meio
+2003,Torneio de rebaixamento,5,Falcão,3,5,5,1,2,2,5,8,meio
+2003,Torneio de rebaixamento,5,Lago Verde,4,3,5,1,0,4,4,11,meio
+2003,Torneio de rebaixamento,6,Chapadinha,1,14,6,4,2,0,15,5,meio
+2003,Torneio de rebaixamento,6,Bacabal,2,8,6,2,2,2,11,11,meio
+2003,Torneio de rebaixamento,6,Lago Verde,3,6,6,2,0,4,5,11,meio
+2003,Torneio de rebaixamento,6,Falcão,4,5,6,1,2,3,5,9,meio
+2007,1º Turno,1,Chapadinha,1,3,1,1,0,0,3,1,meio
+2007,1º Turno,1,Bacabal,2,3,1,1,0,0,1,0,meio
+2007,1º Turno,1,Maranhão,3,3,1,1,0,0,1,0,meio
+2007,1º Turno,1,Comerciário,4,1,1,0,1,0,1,1,meio
+2007,1º Turno,1,Luminense,5,1,1,0,1,0,1,1,meio
+2007,1º Turno,1,Moto Club,6,1,1,0,1,0,1,1,meio
+2007,1º Turno,1,Nacional-MA,7,1,1,0,1,0,1,1,meio
+2007,1º Turno,1,Imperatriz,8,0,1,0,0,1,0,1,meio
+2007,1º Turno,1,Sampaio Corrêa,9,0,1,0,0,1,0,1,meio
+2007,1º Turno,1,Americano-MA,10,0,1,0,0,1,1,3,meio
+2007,1º Turno,2,Luminense,1,4,2,1,1,0,4,2,meio
+2007,1º Turno,2,Moto Club,2,4,2,1,1,0,4,2,meio
+2007,1º Turno,2,Maranhão,3,4,2,1,1,0,2,1,meio
+2007,1º Turno,2,Chapadinha,4,3,2,1,0,1,3,2,meio
+2007,1º Turno,2,Bacabal,5,3,2,1,0,1,1,1,meio
+2007,1º Turno,2,Imperatriz,6,3,2,1,0,1,1,1,meio
+2007,1º Turno,2,Sampaio Corrêa,7,3,2,1,0,1,1,1,meio
+2007,1º Turno,2,Nacional-MA,8,2,2,0,2,0,2,2,meio
+2007,1º Turno,2,Comerciário,9,1,2,0,1,1,2,4,meio
+2007,1º Turno,2,Americano-MA,10,0,2,0,0,2,2,6,meio
+2007,1º Turno,3,Luminense,1,7,3,2,1,0,5,2,meio
+2007,1º Turno,3,Sampaio Corrêa,2,6,3,2,0,1,3,1,meio
+2007,1º Turno,3,Bacabal,3,6,3,2,0,1,4,3,meio
+2007,1º Turno,3,Moto Club,4,5,3,1,2,0,5,3,meio
+2007,1º Turno,3,Maranhão,5,5,3,1,2,0,3,2,meio
+2007,1º Turno,3,Imperatriz,6,4,3,1,1,1,1,1,meio
+2007,1º Turno,3,Chapadinha,7,3,3,1,0,2,3,3,meio
+2007,1º Turno,3,Nacional-MA,8,2,3,0,2,1,4,5,meio
+2007,1º Turno,3,Comerciário,9,2,3,0,2,1,2,4,meio
+2007,1º Turno,3,Americano-MA,10,0,3,0,0,3,2,8,meio
+2007,1º Turno,4,Sampaio Corrêa,1,9,4,3,0,1,5,2,meio
+2007,1º Turno,4,Moto Club,2,8,4,2,2,0,7,3,meio
+2007,1º Turno,4,Maranhão,3,8,4,2,2,0,5,2,meio
+2007,1º Turno,4,Luminense,4,7,4,2,1,1,6,4,meio
+2007,1º Turno,4,Chapadinha,5,6,4,2,0,2,5,3,meio
+2007,1º Turno,4,Bacabal,6,6,4,2,0,2,4,5,meio
+2007,1º Turno,4,Imperatriz,7,4,4,1,1,2,1,3,meio
+2007,1º Turno,4,Nacional-MA,8,3,4,0,3,1,4,5,meio
+2007,1º Turno,4,Comerciário,9,2,4,0,2,2,2,6,meio
+2007,1º Turno,4,Americano-MA,10,1,4,0,1,3,2,8,meio
+2007,1º Turno,5,Maranhão,1,11,5,3,2,0,7,3,meio
+2007,1º Turno,5,Luminense,2,10,5,3,1,1,8,5,meio
+2007,1º Turno,5,Sampaio Corrêa,3,10,5,3,1,1,7,4,meio
+2007,1º Turno,5,Moto Club,4,9,5,2,3,0,9,5,meio
+2007,1º Turno,5,Imperatriz,5,7,5,2,1,2,5,4,meio
+2007,1º Turno,5,Chapadinha,6,6,5,2,0,3,6,7,meio
+2007,1º Turno,5,Bacabal,7,6,5,2,0,3,5,7,meio
+2007,1º Turno,5,Nacional-MA,8,6,5,1,3,1,6,5,meio
+2007,1º Turno,5,Comerciário,9,2,5,0,2,3,2,8,meio
+2007,1º Turno,5,Americano-MA,10,1,5,0,1,4,3,10,meio
+2007,1º Turno,6,Maranhão,1,11,6,3,2,1,9,6,meio
+2007,1º Turno,6,Sampaio Corrêa,2,11,6,3,2,1,9,6,meio
+2007,1º Turno,6,Imperatriz,3,10,6,3,1,2,8,5,meio
+2007,1º Turno,6,Luminense,4,10,6,3,1,2,9,8,meio
+2007,1º Turno,6,Chapadinha,5,9,6,3,0,3,9,9,meio
+2007,1º Turno,6,Bacabal,6,9,6,3,0,3,6,7,meio
+2007,1º Turno,6,Moto Club,7,9,6,2,3,1,9,6,meio
+2007,1º Turno,6,Nacional-MA,8,7,6,1,4,1,8,7,meio
+2007,1º Turno,6,Americano-MA,9,4,6,1,1,4,6,12,meio
+2007,1º Turno,6,Comerciário,10,2,6,0,2,4,4,11,meio
+2007,1º Turno,7,Maranhão,1,14,7,4,2,1,12,6,meio
+2007,1º Turno,7,Bacabal,2,12,7,4,0,3,9,8,meio
+2007,1º Turno,7,Moto Club,3,12,7,3,3,1,12,7,meio
+2007,1º Turno,7,Sampaio Corrêa,4,12,7,3,3,1,12,9,meio
+2007,1º Turno,7,Imperatriz,5,11,7,3,2,2,9,6,meio
+2007,1º Turno,7,Luminense,6,10,7,3,1,3,10,11,meio
+2007,1º Turno,7,Chapadinha,7,9,7,3,0,4,10,12,meio
+2007,1º Turno,7,Nacional-MA,8,8,7,1,5,1,9,8,meio
+2007,1º Turno,7,Americano-MA,9,4,7,1,1,5,6,15,meio
+2007,1º Turno,7,Comerciário,10,3,7,0,3,4,7,14,meio
+2007,1º Turno,8,Sampaio Corrêa,1,15,8,4,3,1,13,9,meio
+2007,1º Turno,8,Maranhão,2,14,8,4,2,2,12,7,meio
+2007,1º Turno,8,Imperatriz,3,14,8,4,2,2,10,6,meio
+2007,1º Turno,8,Bacabal,4,13,8,4,1,3,9,8,meio
+2007,1º Turno,8,Moto Club,5,13,8,3,4,1,13,8,meio
+2007,1º Turno,8,Luminense,6,11,8,3,2,3,11,12,meio
+2007,1º Turno,8,Chapadinha,7,10,8,3,1,4,12,14,meio
+2007,1º Turno,8,Nacional-MA,8,9,8,1,6,1,11,10,meio
+2007,1º Turno,8,Americano-MA,9,4,8,1,1,6,6,16,meio
+2007,1º Turno,8,Comerciário,10,4,8,0,4,4,7,14,meio
+2007,1º Turno,9,Maranhão,1,17,9,5,2,2,15,7,meio
+2007,1º Turno,9,Imperatriz,2,17,9,5,2,2,13,7,meio
+2007,1º Turno,9,Bacabal,3,16,9,5,1,3,12,9,meio
+2007,1º Turno,9,Moto Club,4,16,9,4,4,1,14,8,meio
+2007,1º Turno,9,Sampaio Corrêa,5,15,9,4,3,2,14,12,meio
+2007,1º Turno,9,Chapadinha,6,13,9,4,1,4,14,14,meio
+2007,1º Turno,9,Luminense,7,11,9,3,2,4,11,15,meio
+2007,1º Turno,9,Nacional-MA,8,9,9,1,6,2,11,11,meio
+2007,1º Turno,9,Americano-MA,9,4,9,1,1,7,7,19,meio
+2007,1º Turno,9,Comerciário,10,4,9,0,4,5,7,16,meio
+2007,2º Turno,1,Chapadinha,1,3,1,1,0,0,3,1,meio
+2007,2º Turno,1,Moto Club,2,3,1,1,0,0,2,0,meio
+2007,2º Turno,1,Maranhão,3,3,1,1,0,0,2,1,meio
+2007,2º Turno,1,Luminense,4,3,1,1,0,0,1,0,meio
+2007,2º Turno,1,Bacabal,5,1,1,0,1,0,2,2,meio
+2007,2º Turno,1,Sampaio Corrêa,6,1,1,0,1,0,2,2,meio
+2007,2º Turno,1,Imperatriz,7,0,1,0,0,1,1,2,meio
+2007,2º Turno,1,Nacional-MA,8,0,1,0,0,1,0,1,meio
+2007,2º Turno,1,Americano-MA,9,0,1,0,0,1,1,3,meio
+2007,2º Turno,1,Comerciário,10,0,1,0,0,1,0,2,meio
+2007,2º Turno,2,Moto Club,1,6,2,2,0,0,6,3,meio
+2007,2º Turno,2,Chapadinha,2,6,2,2,0,0,5,2,meio
+2007,2º Turno,2,Maranhão,3,6,2,2,0,0,4,2,meio
+2007,2º Turno,2,Luminense,4,4,2,1,1,0,2,1,meio
+2007,2º Turno,2,Bacabal,5,2,2,0,2,0,5,5,meio
+2007,2º Turno,2,Imperatriz,6,1,2,0,1,1,4,5,meio
+2007,2º Turno,2,Sampaio Corrêa,7,1,2,0,1,1,3,4,meio
+2007,2º Turno,2,Comerciário,8,1,2,0,1,1,1,3,meio
+2007,2º Turno,2,Nacional-MA,9,0,2,0,0,2,1,3,meio
+2007,2º Turno,2,Americano-MA,10,0,2,0,0,2,4,7,meio
+2007,2º Turno,3,Chapadinha,1,9,3,3,0,0,8,3,meio
+2007,2º Turno,3,Moto Club,2,9,3,3,0,0,8,3,meio
+2007,2º Turno,3,Maranhão,3,6,3,2,0,1,4,4,meio
+2007,2º Turno,3,Sampaio Corrêa,4,4,3,1,1,1,4,4,meio
+2007,2º Turno,3,Luminense,5,4,3,1,1,1,3,4,meio
+2007,2º Turno,3,Bacabal,6,3,3,0,3,0,6,6,meio
+2007,2º Turno,3,Imperatriz,7,2,3,0,2,1,5,6,meio
+2007,2º Turno,3,Comerciário,8,2,3,0,2,1,2,4,meio
+2007,2º Turno,3,Nacional-MA,9,1,3,0,1,2,2,4,meio
+2007,2º Turno,3,Americano-MA,10,0,3,0,0,3,4,8,meio
+2007,2º Turno,4,Chapadinha,1,9,4,3,0,1,9,5,meio
+2007,2º Turno,4,Maranhão,2,9,4,3,0,1,9,5,meio
+2007,2º Turno,4,Moto Club,3,9,4,3,0,1,9,5,meio
+2007,2º Turno,4,Bacabal,4,6,4,1,3,0,8,7,meio
+2007,2º Turno,4,Imperatriz,5,5,4,1,2,1,7,7,meio
+2007,2º Turno,4,Sampaio Corrêa,6,5,4,1,2,1,5,5,meio
+2007,2º Turno,4,Luminense,7,5,4,1,2,1,4,5,meio
+2007,2º Turno,4,Americano-MA,8,3,4,1,0,3,5,8,meio
+2007,2º Turno,4,Comerciário,9,2,4,0,2,2,3,9,meio
+2007,2º Turno,4,Nacional-MA,10,1,4,0,1,3,2,5,meio
+2007,2º Turno,5,Chapadinha,1,10,5,3,1,1,10,6,meio
+2007,2º Turno,5,Maranhão,2,10,5,3,1,1,10,6,meio
+2007,2º Turno,5,Moto Club,3,9,5,3,0,2,9,6,meio
+2007,2º Turno,5,Sampaio Corrêa,4,8,5,2,2,1,6,5,meio
+2007,2º Turno,5,Bacabal,5,7,5,1,4,0,9,8,meio
+2007,2º Turno,5,Americano-MA,6,6,5,2,0,3,10,12,meio
+2007,2º Turno,5,Imperatriz,7,6,5,1,3,1,8,8,meio
+2007,2º Turno,5,Luminense,8,5,5,1,2,2,8,10,meio
+2007,2º Turno,5,Nacional-MA,9,4,5,1,1,3,5,6,meio
+2007,2º Turno,5,Comerciário,10,2,5,0,2,3,4,12,meio
+2007,2º Turno,6,Chapadinha,1,13,6,4,1,1,13,6,meio
+2007,2º Turno,6,Moto Club,2,10,6,3,1,2,9,6,meio
+2007,2º Turno,6,Maranhão,3,10,6,3,1,2,10,9,meio
+2007,2º Turno,6,Americano-MA,4,9,6,3,0,3,12,12,meio
+2007,2º Turno,6,Sampaio Corrêa,5,9,6,2,3,1,7,6,meio
+2007,2º Turno,6,Bacabal,6,8,6,1,5,0,9,8,meio
+2007,2º Turno,6,Imperatriz,7,7,6,1,4,1,8,8,meio
+2007,2º Turno,6,Luminense,8,6,6,1,3,2,8,10,meio
+2007,2º Turno,6,Nacional-MA,9,5,6,1,2,3,6,7,meio
+2007,2º Turno,6,Comerciário,10,2,6,0,2,4,4,14,meio
+2007,2º Turno,7,Chapadinha,1,16,7,5,1,1,16,7,meio
+2007,2º Turno,7,Maranhão,2,13,7,4,1,2,14,10,meio
+2007,2º Turno,7,Sampaio Corrêa,3,12,7,3,3,1,12,6,meio
+2007,2º Turno,7,Moto Club,4,10,7,3,1,3,10,9,meio
+2007,2º Turno,7,Imperatriz,5,10,7,2,4,1,11,9,meio
+2007,2º Turno,7,Americano-MA,6,9,7,3,0,4,13,16,meio
+2007,2º Turno,7,Bacabal,7,9,7,1,6,0,9,8,meio
+2007,2º Turno,7,Luminense,8,7,7,1,4,2,8,10,meio
+2007,2º Turno,7,Nacional-MA,9,5,7,1,2,4,7,10,meio
+2007,2º Turno,7,Comerciário,10,2,7,0,2,5,4,19,meio
+2007,2º Turno,8,Chapadinha,1,17,8,5,2,1,19,10,meio
+2007,2º Turno,8,Maranhão,2,14,8,4,2,2,14,10,meio
+2007,2º Turno,8,Sampaio Corrêa,3,13,8,3,4,1,12,6,meio
+2007,2º Turno,8,Imperatriz,4,13,8,3,4,1,16,11,meio
+2007,2º Turno,8,Bacabal,5,12,8,2,6,0,12,8,meio
+2007,2º Turno,8,Moto Club,6,10,8,3,1,4,10,13,meio
+2007,2º Turno,8,Luminense,7,10,8,2,4,2,12,10,meio
+2007,2º Turno,8,Americano-MA,8,9,8,3,0,5,15,21,meio
+2007,2º Turno,8,Nacional-MA,9,6,8,1,3,4,10,13,meio
+2007,2º Turno,8,Comerciário,10,2,8,0,2,6,4,22,meio
+2007,2º Turno,9,Chapadinha,1,20,9,6,2,1,22,10,meio
+2007,2º Turno,9,Sampaio Corrêa,2,16,9,4,4,1,13,6,meio
+2007,2º Turno,9,Bacabal,3,15,9,3,6,0,13,8,meio
+2007,2º Turno,9,Maranhão,4,14,9,4,2,3,14,12,meio
+2007,2º Turno,9,Imperatriz,5,13,9,3,4,2,16,12,meio
+2007,2º Turno,9,Luminense,6,13,9,3,4,2,14,10,meio
+2007,2º Turno,9,Moto Club,7,10,9,3,1,5,11,15,meio
+2007,2º Turno,9,Americano-MA,8,9,9,3,0,6,15,22,meio
+2007,2º Turno,9,Nacional-MA,9,9,9,2,3,4,12,14,meio
+2007,2º Turno,9,Comerciário,10,2,9,0,2,7,4,25,meio
+2008,Primeira fase,1,Imperatriz,1,3,1,1,0,0,3,1,meio
+2008,Primeira fase,1,Sampaio Corrêa,2,3,1,1,0,0,2,0,meio
+2008,Primeira fase,1,Itinga,3,3,1,1,0,0,1,0,meio
+2008,Primeira fase,1,Luminense,4,3,1,1,0,0,1,0,meio
+2008,Primeira fase,1,Moto Club,5,3,1,1,0,0,1,0,meio
+2008,Primeira fase,1,Maranhão,6,0,1,0,0,1,0,1,meio
+2008,Primeira fase,1,Nacional-MA,7,0,1,0,0,1,0,1,meio
+2008,Primeira fase,1,São José-MA,8,0,1,0,0,1,0,1,meio
+2008,Primeira fase,1,Bacabal,9,0,1,0,0,1,1,3,rebaixamento
+2008,Primeira fase,1,Chapadinha,10,0,1,0,0,1,0,2,rebaixamento
+2008,Primeira fase,2,Moto Club,1,6,2,2,0,0,4,0,meio
+2008,Primeira fase,2,Sampaio Corrêa,2,6,2,2,0,0,4,0,meio
+2008,Primeira fase,2,Imperatriz,3,4,2,1,1,0,4,2,meio
+2008,Primeira fase,2,Itinga,4,4,2,1,1,0,2,1,meio
+2008,Primeira fase,2,Bacabal,5,3,2,1,0,1,4,4,meio
+2008,Primeira fase,2,Luminense,6,3,2,1,0,1,2,2,meio
+2008,Primeira fase,2,Maranhão,7,3,2,1,0,1,2,2,meio
+2008,Primeira fase,2,Nacional-MA,8,0,2,0,0,2,0,3,meio
+2008,Primeira fase,2,Chapadinha,9,0,2,0,0,2,1,5,rebaixamento
+2008,Primeira fase,2,São José-MA,10,0,2,0,0,2,0,4,rebaixamento
+2008,Primeira fase,3,Moto Club,1,9,3,3,0,0,8,1,meio
+2008,Primeira fase,3,Sampaio Corrêa,2,7,3,2,1,0,5,1,meio
+2008,Primeira fase,3,Bacabal,3,6,3,2,0,1,7,5,meio
+2008,Primeira fase,3,Maranhão,4,6,3,2,0,1,4,2,meio
+2008,Primeira fase,3,Imperatriz,5,5,3,1,2,0,5,3,meio
+2008,Primeira fase,3,Itinga,6,4,3,1,1,1,2,2,meio
+2008,Primeira fase,3,Luminense,7,3,3,1,0,2,3,6,meio
+2008,Primeira fase,3,Chapadinha,8,3,3,1,0,2,2,5,meio
+2008,Primeira fase,3,Nacional-MA,9,0,3,0,0,3,0,5,rebaixamento
+2008,Primeira fase,3,São José-MA,10,0,3,0,0,3,1,7,rebaixamento
+2008,Primeira fase,4,Moto Club,1,10,4,3,1,0,8,1,meio
+2008,Primeira fase,4,Sampaio Corrêa,2,10,4,3,1,0,8,2,meio
+2008,Primeira fase,4,Maranhão,3,7,4,2,1,1,6,4,meio
+2008,Primeira fase,4,Bacabal,4,6,4,2,0,2,8,8,meio
+2008,Primeira fase,4,Luminense,5,6,4,2,0,2,4,6,meio
+2008,Primeira fase,4,Imperatriz,6,6,4,1,3,0,7,5,meio
+2008,Primeira fase,4,Itinga,7,4,4,1,1,2,2,3,meio
+2008,Primeira fase,4,Chapadinha,8,4,4,1,1,2,2,5,meio
+2008,Primeira fase,4,Nacional-MA,9,3,4,1,0,3,2,6,rebaixamento
+2008,Primeira fase,4,São José-MA,10,0,4,0,0,4,2,9,rebaixamento
+2008,Primeira fase,5,Moto Club,1,13,5,4,1,0,10,1,meio
+2008,Primeira fase,5,Sampaio Corrêa,2,11,5,3,2,0,9,3,meio
+2008,Primeira fase,5,Maranhão,3,7,5,2,1,2,6,6,meio
+2008,Primeira fase,5,Itinga,4,7,5,2,1,2,3,3,meio
+2008,Primeira fase,5,Luminense,5,7,5,2,1,2,5,7,meio
+2008,Primeira fase,5,Bacabal,6,6,5,2,0,3,8,9,meio
+2008,Primeira fase,5,Imperatriz,7,6,5,1,3,1,7,7,meio
+2008,Primeira fase,5,Chapadinha,8,5,5,1,2,2,2,5,meio
+2008,Primeira fase,5,Nacional-MA,9,4,5,1,1,3,2,6,rebaixamento
+2008,Primeira fase,5,São José-MA,10,3,5,1,0,4,4,9,rebaixamento
+2008,Primeira fase,6,Moto Club,1,16,6,5,1,0,13,2,meio
+2008,Primeira fase,6,Sampaio Corrêa,2,14,6,4,2,0,12,4,meio
+2008,Primeira fase,6,Maranhão,3,10,6,3,1,2,8,6,meio
+2008,Primeira fase,6,Imperatriz,4,9,6,2,3,1,12,9,meio
+2008,Primeira fase,6,Itinga,5,8,6,2,2,2,3,3,meio
+2008,Primeira fase,6,Luminense,6,7,6,2,1,3,7,12,meio
+2008,Primeira fase,6,Bacabal,7,6,6,2,0,4,9,12,meio
+2008,Primeira fase,6,Nacional-MA,8,5,6,1,2,3,2,6,meio
+2008,Primeira fase,6,Chapadinha,9,5,6,1,2,3,2,7,rebaixamento
+2008,Primeira fase,6,São José-MA,10,3,6,1,0,5,5,12,rebaixamento
+2008,Primeira fase,7,Moto Club,1,19,7,6,1,0,16,3,meio
+2008,Primeira fase,7,Sampaio Corrêa,2,14,7,4,2,1,13,7,meio
+2008,Primeira fase,7,Maranhão,3,13,7,4,1,2,11,7,meio
+2008,Primeira fase,7,Imperatriz,4,10,7,2,4,1,13,10,meio
+2008,Primeira fase,7,Bacabal,5,9,7,3,0,4,10,12,meio
+2008,Primeira fase,7,Itinga,6,8,7,2,2,3,4,6,meio
+2008,Primeira fase,7,Luminense,7,7,7,2,1,4,7,13,meio
+2008,Primeira fase,7,São José-MA,8,6,7,2,0,5,8,13,meio
+2008,Primeira fase,7,Nacional-MA,9,6,7,1,3,3,3,7,rebaixamento
+2008,Primeira fase,7,Chapadinha,10,5,7,1,2,4,3,10,rebaixamento
+2008,Primeira fase,8,Moto Club,1,20,8,6,2,0,17,4,meio
+2008,Primeira fase,8,Sampaio Corrêa,2,17,8,5,2,1,15,8,meio
+2008,Primeira fase,8,Maranhão,3,14,8,4,2,2,12,8,meio
+2008,Primeira fase,8,Imperatriz,4,13,8,3,4,1,16,12,meio
+2008,Primeira fase,8,Bacabal,5,12,8,4,0,4,11,12,meio
+2008,Primeira fase,8,Luminense,6,10,8,3,1,4,9,14,meio
+2008,Primeira fase,8,Itinga,7,8,8,2,2,4,5,8,meio
+2008,Primeira fase,8,São José-MA,8,6,8,2,0,6,10,16,meio
+2008,Primeira fase,8,Nacional-MA,9,6,8,1,3,4,3,8,rebaixamento
+2008,Primeira fase,8,Chapadinha,10,5,8,1,2,5,4,12,rebaixamento
+2008,Primeira fase,9,Moto Club,1,21,9,6,3,0,18,5,meio
+2008,Primeira fase,9,Sampaio Corrêa,2,18,9,5,3,1,16,9,meio
+2008,Primeira fase,9,Imperatriz,3,16,9,4,4,1,20,13,meio
+2008,Primeira fase,9,Bacabal,4,15,9,5,0,4,14,14,meio
+2008,Primeira fase,9,Maranhão,5,14,9,4,2,3,14,11,meio
+2008,Primeira fase,9,Luminense,6,10,9,3,1,5,9,15,meio
+2008,Primeira fase,9,Itinga,7,9,9,2,3,4,5,8,meio
+2008,Primeira fase,9,Nacional-MA,8,9,9,2,3,4,4,8,meio
+2008,Primeira fase,9,São José-MA,9,7,9,2,1,6,10,16,rebaixamento
+2008,Primeira fase,9,Chapadinha,10,5,9,1,2,6,5,16,rebaixamento
+2011,Fase única,1,São José-MA,1,3,1,1,0,0,5,2,titulo
+2011,Fase única,1,Imperatriz,2,3,1,1,0,0,3,1,meio
+2011,Fase única,1,Luminense,3,3,1,1,0,0,2,0,meio
+2011,Fase única,1,Cordino,4,3,1,1,0,0,3,2,meio
+2011,Fase única,1,Sampaio Corrêa,5,3,1,1,0,0,1,0,meio
+2011,Fase única,1,Bacabal,6,0,1,0,0,1,2,3,meio
+2011,Fase única,1,IAPE,7,0,1,0,0,1,0,1,meio
+2011,Fase única,1,Maranhão,8,0,1,0,0,1,1,3,meio
+2011,Fase única,1,Moto Club,9,0,1,0,0,1,0,2,meio
+2011,Fase única,1,Nacional-MA,10,0,1,0,0,1,2,5,meio
+2011,Fase única,2,Imperatriz,1,6,2,2,0,0,4,1,titulo
+2011,Fase única,2,Sampaio Corrêa,2,6,2,2,0,0,4,1,meio
+2011,Fase única,2,São José-MA,3,4,2,1,1,0,6,3,meio
+2011,Fase única,2,Luminense,4,4,2,1,1,0,3,1,meio
+2011,Fase única,2,Maranhão,5,3,2,1,0,1,9,3,meio
+2011,Fase única,2,Cordino,6,3,2,1,0,1,6,6,meio
+2011,Fase única,2,IAPE,7,3,2,1,0,1,4,4,meio
+2011,Fase única,2,Bacabal,8,0,2,0,0,2,3,6,meio
+2011,Fase única,2,Moto Club,9,0,2,0,0,2,0,3,meio
+2011,Fase única,2,Nacional-MA,10,0,2,0,0,2,2,13,meio
+2011,Fase única,3,Sampaio Corrêa,1,9,3,3,0,0,5,1,titulo
+2011,Fase única,3,Imperatriz,2,7,3,2,1,0,5,2,meio
+2011,Fase única,3,Maranhão,3,6,3,2,0,1,13,5,meio
+2011,Fase única,3,Luminense,4,5,3,1,2,0,5,3,meio
+2011,Fase única,3,São José-MA,5,4,3,1,1,1,6,4,meio
+2011,Fase única,3,IAPE,6,4,3,1,1,1,6,6,meio
+2011,Fase única,3,Moto Club,7,3,3,1,0,2,2,3,meio
+2011,Fase única,3,Cordino,8,3,3,1,0,2,8,10,meio
+2011,Fase única,3,Bacabal,9,1,3,0,1,2,4,7,meio
+2011,Fase única,3,Nacional-MA,10,0,3,0,0,3,2,15,meio
+2011,Fase única,4,Sampaio Corrêa,1,12,4,4,0,0,8,3,titulo
+2011,Fase única,4,Maranhão,2,9,4,3,0,1,17,5,meio
+2011,Fase única,4,Luminense,3,8,4,2,2,0,8,5,meio
+2011,Fase única,4,Imperatriz,4,7,4,2,1,1,5,3,meio
+2011,Fase única,4,IAPE,5,7,4,2,1,1,7,6,meio
+2011,Fase única,4,Moto Club,6,6,4,2,0,2,3,3,meio
+2011,Fase única,4,São José-MA,7,4,4,1,1,2,6,5,meio
+2011,Fase única,4,Cordino,8,3,4,1,0,3,10,13,meio
+2011,Fase única,4,Bacabal,9,1,4,0,1,3,4,11,meio
+2011,Fase única,4,Nacional-MA,10,0,4,0,0,4,4,18,meio
+2011,Fase única,5,Sampaio Corrêa,1,13,5,4,1,0,8,3,titulo
+2011,Fase única,5,Maranhão,2,10,5,3,1,1,19,7,meio
+2011,Fase única,5,IAPE,3,10,5,3,1,1,18,7,meio
+2011,Fase única,5,Luminense,4,9,5,2,3,0,8,5,meio
+2011,Fase única,5,Imperatriz,5,8,5,2,2,1,7,5,meio
+2011,Fase única,5,São José-MA,6,7,5,2,1,2,7,5,meio
+2011,Fase única,5,Moto Club,7,7,5,2,1,2,5,5,meio
+2011,Fase única,5,Cordino,8,4,5,1,1,3,12,15,meio
+2011,Fase única,5,Bacabal,9,1,5,0,1,4,4,12,meio
+2011,Fase única,5,Nacional-MA,10,0,5,0,0,5,5,29,meio
+2011,Fase única,6,Sampaio Corrêa,1,13,6,4,1,1,9,5,titulo
+2011,Fase única,6,Maranhão,2,11,6,3,2,1,20,8,meio
+2011,Fase única,6,IAPE,3,11,6,3,2,1,19,8,meio
+2011,Fase única,6,Imperatriz,4,11,6,3,2,1,9,6,meio
+2011,Fase única,6,Luminense,5,10,6,2,4,0,10,7,meio
+2011,Fase única,6,São José-MA,6,8,6,2,2,2,10,8,meio
+2011,Fase única,6,Moto Club,7,8,6,2,2,2,6,6,meio
+2011,Fase única,6,Cordino,8,5,6,1,2,3,15,18,meio
+2011,Fase única,6,Bacabal,9,2,6,0,2,4,5,13,meio
+2011,Fase única,6,Nacional-MA,10,1,6,0,1,5,7,31,meio
+2011,Fase única,7,Sampaio Corrêa,1,16,7,5,1,1,10,5,titulo
+2011,Fase única,7,IAPE,2,14,7,4,2,1,21,8,meio
+2011,Fase única,7,Luminense,3,13,7,3,4,0,13,9,meio
+2011,Fase única,7,Maranhão,4,11,7,3,2,2,20,9,meio
+2011,Fase única,7,Imperatriz,5,11,7,3,2,2,11,9,meio
+2011,Fase única,7,Moto Club,6,11,7,3,2,2,9,7,meio
+2011,Fase única,7,São José-MA,7,8,7,2,2,3,10,10,meio
+2011,Fase única,7,Cordino,8,5,7,1,2,4,16,21,meio
+2011,Fase única,7,Bacabal,9,5,7,1,2,4,9,14,meio
+2011,Fase única,7,Nacional-MA,10,1,7,0,1,6,8,35,meio
+2011,Fase única,8,Sampaio Corrêa,1,17,8,5,2,1,11,6,titulo
+2011,Fase única,8,IAPE,2,15,8,4,3,1,22,9,meio
+2011,Fase única,8,Luminense,3,14,8,3,5,0,14,10,meio
+2011,Fase única,8,Maranhão,4,12,8,3,3,2,21,10,meio
+2011,Fase única,8,Moto Club,5,12,8,3,3,2,10,8,meio
+2011,Fase única,8,Imperatriz,6,11,8,3,2,3,11,10,meio
+2011,Fase única,8,São José-MA,7,11,8,3,2,3,11,10,meio
+2011,Fase única,8,Cordino,8,8,8,2,2,4,19,21,meio
+2011,Fase única,8,Bacabal,9,6,8,1,3,4,10,15,meio
+2011,Fase única,8,Nacional-MA,10,1,8,0,1,7,8,38,meio
+2011,Fase única,9,Sampaio Corrêa,1,20,9,6,2,1,14,7,titulo
+2011,Fase única,9,IAPE,2,18,9,5,3,1,24,10,meio
+2011,Fase única,9,Maranhão,3,15,9,4,3,2,22,10,meio
+2011,Fase única,9,Luminense,4,15,9,3,6,0,17,13,meio
+2011,Fase única,9,Imperatriz,5,14,9,4,2,3,14,10,meio
+2011,Fase única,9,Moto Club,6,12,9,3,3,3,11,10,meio
+2011,Fase única,9,São José-MA,7,11,9,3,2,4,11,11,meio
+2011,Fase única,9,Cordino,8,8,9,2,2,5,20,24,meio
+2011,Fase única,9,Bacabal,9,7,9,1,4,4,13,18,meio
+2011,Fase única,9,Nacional-MA,10,1,9,0,1,8,8,41,meio
+2011,Fase única,10,Sampaio Corrêa,1,23,10,7,2,1,18,8,titulo
+2011,Fase única,10,IAPE,2,18,9,5,3,1,24,10,meio
+2011,Fase única,10,Luminense,3,18,10,4,6,0,19,13,meio
+2011,Fase única,10,Maranhão,4,15,10,4,3,3,23,14,meio
+2011,Fase única,10,Moto Club,5,15,10,4,3,3,13,10,meio
+2011,Fase única,10,Imperatriz,6,14,10,4,2,4,14,12,meio
+2011,Fase única,10,São José-MA,7,11,10,3,2,5,11,13,meio
+2011,Fase única,10,Cordino,8,9,10,2,3,5,22,26,meio
+2011,Fase única,10,Bacabal,9,8,10,1,5,4,15,20,meio
+2011,Fase única,10,Nacional-MA,10,1,9,0,1,8,8,41,meio
+2011,Fase única,11,Sampaio Corrêa,1,26,11,8,2,1,20,8,titulo
+2011,Fase única,11,IAPE,2,18,9,5,3,1,24,10,meio
+2011,Fase única,11,Maranhão,3,18,11,5,3,3,25,15,meio
+2011,Fase única,11,Luminense,4,18,11,4,6,1,19,15,meio
+2011,Fase única,11,Moto Club,5,15,11,4,3,4,13,12,meio
+2011,Fase única,11,Imperatriz,6,14,11,4,2,5,15,14,meio
+2011,Fase única,11,Cordino,7,12,11,3,3,5,23,26,meio
+2011,Fase única,11,São José-MA,8,11,11,3,2,6,11,14,meio
+2011,Fase única,11,Bacabal,9,11,11,2,5,4,17,20,meio
+2011,Fase única,11,Nacional-MA,10,1,9,0,1,8,8,41,meio
+2011,Fase única,12,Sampaio Corrêa,1,27,12,8,3,1,21,9,titulo
+2011,Fase única,12,Maranhão,2,21,12,6,3,3,29,16,meio
+2011,Fase única,12,IAPE,3,18,9,5,3,1,24,10,meio
+2011,Fase única,12,Luminense,4,18,12,4,6,2,20,17,meio
+2011,Fase única,12,Imperatriz,5,17,12,5,2,5,19,14,meio
+2011,Fase única,12,Cordino,6,15,12,4,3,5,25,27,meio
+2011,Fase única,12,Moto Club,7,15,12,4,3,5,14,16,meio
+2011,Fase única,12,São José-MA,8,12,12,3,3,6,12,15,meio
+2011,Fase única,12,Bacabal,9,11,12,2,5,5,17,24,meio
+2011,Fase única,12,Nacional-MA,10,1,9,0,1,8,8,41,meio
+2011,Fase única,13,Sampaio Corrêa,1,30,13,9,3,1,24,9,titulo
+2011,Fase única,13,Maranhão,2,24,13,7,3,3,33,19,meio
+2011,Fase única,13,Luminense,3,21,13,5,6,2,23,18,meio
+2011,Fase única,13,IAPE,4,18,9,5,3,1,24,10,meio
+2011,Fase única,13,Imperatriz,5,17,13,5,2,6,19,17,meio
+2011,Fase única,13,Moto Club,6,16,13,4,4,5,15,17,meio
+2011,Fase única,13,Cordino,7,15,13,4,3,6,28,31,meio
+2011,Fase única,13,São José-MA,8,13,13,3,4,6,13,16,meio
+2011,Fase única,13,Bacabal,9,11,13,2,5,6,18,27,meio
+2011,Fase única,13,Nacional-MA,10,1,9,0,1,8,8,41,meio
+2011,Fase única,14,Sampaio Corrêa,1,33,14,10,3,1,28,12,titulo
+2011,Fase única,14,Maranhão,2,25,14,7,4,3,35,21,meio
+2011,Fase única,14,Luminense,3,21,14,5,6,3,25,21,meio
+2011,Fase única,14,Moto Club,4,19,14,5,4,5,18,19,meio
+2011,Fase única,14,IAPE,5,18,9,5,3,1,24,10,meio
+2011,Fase única,14,Imperatriz,6,18,14,5,3,6,19,17,meio
+2011,Fase única,14,Cordino,7,15,14,4,3,7,31,35,meio
+2011,Fase única,14,São José-MA,8,14,14,3,5,6,13,16,meio
+2011,Fase única,14,Bacabal,9,12,14,2,6,6,20,29,meio
+2011,Fase única,14,Nacional-MA,10,1,9,0,1,8,8,41,meio
+2011,Fase única,15,Sampaio Corrêa,1,36,15,11,3,1,32,13,titulo
+2011,Fase única,15,Maranhão,2,28,15,8,4,3,37,21,meio
+2011,Fase única,15,Imperatriz,3,21,15,6,3,6,22,17,meio
+2011,Fase única,15,Luminense,4,21,15,5,6,4,25,24,meio
+2011,Fase única,15,Moto Club,5,19,15,5,4,6,20,22,meio
+2011,Fase única,15,IAPE,6,18,9,5,3,1,24,10,meio
+2011,Fase única,15,Cordino,7,18,15,5,3,7,34,37,meio
+2011,Fase única,15,São José-MA,8,14,15,3,5,7,13,18,meio
+2011,Fase única,15,Bacabal,9,12,15,2,6,7,21,33,meio
+2011,Fase única,15,Nacional-MA,10,1,9,0,1,8,8,41,meio
+2011,Fase única,16,Sampaio Corrêa,1,39,16,12,3,1,37,13,titulo
+2011,Fase única,16,Maranhão,2,31,16,9,4,3,39,22,meio
+2011,Fase única,16,Imperatriz,3,22,16,6,4,6,24,19,meio
+2011,Fase única,16,Luminense,4,21,16,5,6,5,26,26,meio
+2011,Fase única,16,Cordino,5,19,16,5,4,7,36,39,meio
+2011,Fase única,16,Moto Club,6,19,16,5,4,7,20,27,meio
+2011,Fase única,16,IAPE,7,18,9,5,3,1,24,10,meio
+2011,Fase única,16,São José-MA,8,17,16,4,5,7,17,19,meio
+2011,Fase única,16,Bacabal,9,12,16,2,6,8,22,37,meio
+2011,Fase única,16,Nacional-MA,10,1,9,0,1,8,8,41,meio
+2014,1º Turno,1,Sampaio Corrêa,1,3,1,1,0,0,3,0,meio
+2014,1º Turno,1,Cordino,2,3,1,1,0,0,3,2,meio
+2014,1º Turno,1,Luminense,3,3,1,1,0,0,3,2,meio
+2014,1º Turno,1,Moto Club,4,3,1,1,0,0,3,2,meio
+2014,1º Turno,1,SE Balsas FC,5,0,0,0,0,0,0,0,meio
+2014,1º Turno,1,São José-MA,6,0,0,0,0,0,0,0,meio
+2014,1º Turno,1,Imperatriz,7,0,1,0,0,1,2,3,meio
+2014,1º Turno,1,Maranhão,8,0,1,0,0,1,2,3,meio
+2014,1º Turno,1,Olímpia-MA,9,0,1,0,0,1,2,3,meio
+2014,1º Turno,1,Bacabal,10,0,1,0,0,1,0,3,meio
+2014,1º Turno,2,Moto Club,1,6,2,2,0,0,8,2,meio
+2014,1º Turno,2,Luminense,2,6,2,2,0,0,4,2,meio
+2014,1º Turno,2,Sampaio Corrêa,3,3,1,1,0,0,3,0,meio
+2014,1º Turno,2,Imperatriz,4,3,2,1,0,1,5,4,meio
+2014,1º Turno,2,Maranhão,5,3,2,1,0,1,4,3,meio
+2014,1º Turno,2,Cordino,6,3,1,1,0,0,3,2,meio
+2014,1º Turno,2,SE Balsas FC,7,0,1,0,0,1,0,1,meio
+2014,1º Turno,2,Olímpia-MA,8,0,2,0,0,2,3,6,meio
+2014,1º Turno,2,Bacabal,9,0,2,0,0,2,0,5,meio
+2014,1º Turno,2,São José-MA,10,0,1,0,0,1,0,5,meio
+2014,1º Turno,3,Moto Club,1,6,2,2,0,0,8,2,meio
+2014,1º Turno,3,Imperatriz,2,6,3,2,0,1,7,5,meio
+2014,1º Turno,3,Luminense,3,6,2,2,0,0,4,2,meio
+2014,1º Turno,3,Sampaio Corrêa,4,4,2,1,1,0,4,1,meio
+2014,1º Turno,3,Maranhão,5,4,3,1,1,1,5,4,meio
+2014,1º Turno,3,Cordino,6,3,2,1,0,1,4,4,meio
+2014,1º Turno,3,SE Balsas FC,7,3,2,1,0,1,1,1,meio
+2014,1º Turno,3,Olímpia-MA,8,3,3,1,0,2,5,6,meio
+2014,1º Turno,3,Bacabal,9,0,3,0,0,3,0,6,meio
+2014,1º Turno,3,São José-MA,10,0,2,0,0,2,0,7,meio
+2014,1º Turno,4,Luminense,1,9,3,3,0,0,5,2,meio
+2014,1º Turno,4,Sampaio Corrêa,2,7,3,2,1,0,5,1,meio
+2014,1º Turno,4,Olímpia-MA,3,6,4,2,0,2,9,6,meio
+2014,1º Turno,4,Moto Club,4,6,3,2,0,1,8,6,meio
+2014,1º Turno,4,Imperatriz,5,6,3,2,0,1,7,5,meio
+2014,1º Turno,4,Cordino,6,6,3,2,0,1,6,5,meio
+2014,1º Turno,4,Maranhão,7,4,3,1,1,1,5,4,meio
+2014,1º Turno,4,SE Balsas FC,8,3,3,1,0,2,1,2,meio
+2014,1º Turno,4,Bacabal,9,0,4,0,0,4,0,7,meio
+2014,1º Turno,4,São José-MA,10,0,3,0,0,3,1,9,meio
+2014,1º Turno,5,Sampaio Corrêa,1,10,4,3,1,0,8,1,meio
+2014,1º Turno,5,Moto Club,2,9,4,3,0,1,9,6,meio
+2014,1º Turno,5,Luminense,3,9,4,3,0,1,5,5,meio
+2014,1º Turno,5,Olímpia-MA,4,6,4,2,0,2,9,6,meio
+2014,1º Turno,5,Imperatriz,5,6,4,2,0,2,7,6,meio
+2014,1º Turno,5,Cordino,6,6,4,2,0,2,6,6,meio
+2014,1º Turno,5,Maranhão,7,5,4,1,2,1,6,5,meio
+2014,1º Turno,5,SE Balsas FC,8,4,4,1,1,2,2,3,meio
+2014,1º Turno,5,São José-MA,9,3,4,1,0,3,2,9,meio
+2014,1º Turno,5,Bacabal,10,0,4,0,0,4,0,7,meio
+2017,2º Turno,1,São José-MA,1,3,1,1,0,0,3,0,meio
+2017,2º Turno,1,Luminense,2,3,1,1,0,0,2,1,meio
+2017,2º Turno,1,Imperatriz,3,3,1,1,0,0,1,0,meio
+2017,2º Turno,1,Cordino,4,1,1,0,1,0,1,1,meio
+2017,2º Turno,1,Sampaio Corrêa,5,1,1,0,1,0,1,1,meio
+2017,2º Turno,1,Maranhão,6,0,1,0,0,1,1,2,meio
+2017,2º Turno,1,Americano-MA,7,0,1,0,0,1,0,1,meio
+2017,2º Turno,1,Moto Club,8,0,1,0,0,1,0,3,meio
+2017,2º Turno,2,Sampaio Corrêa,1,4,2,1,1,0,4,1,meio
+2017,2º Turno,2,Cordino,2,4,2,1,1,0,2,1,meio
+2017,2º Turno,2,Imperatriz,3,4,2,1,1,0,2,1,meio
+2017,2º Turno,2,São José-MA,4,3,2,1,0,1,3,1,meio
+2017,2º Turno,2,Moto Club,5,3,2,1,0,1,3,3,meio
+2017,2º Turno,2,Luminense,6,3,2,1,0,1,2,4,meio
+2017,2º Turno,2,Maranhão,7,1,2,0,1,1,2,3,meio
+2017,2º Turno,2,Americano-MA,8,0,2,0,0,2,0,4,meio
+2017,2º Turno,3,São José-MA,1,6,3,2,0,1,6,2,meio
+2017,2º Turno,3,Moto Club,2,6,3,2,0,1,5,4,meio
+2017,2º Turno,3,Luminense,3,6,3,2,0,1,4,5,meio
+2017,2º Turno,3,Sampaio Corrêa,4,5,3,1,2,0,5,2,meio
+2017,2º Turno,3,Cordino,5,4,3,1,1,1,3,3,meio
+2017,2º Turno,3,Imperatriz,6,4,3,1,1,1,3,3,meio
+2017,2º Turno,3,Maranhão,7,2,3,0,2,1,3,4,meio
+2017,2º Turno,3,Americano-MA,8,0,3,0,0,3,1,7,meio
+2017,2º Turno,4,Luminense,1,9,4,3,0,1,6,6,meio
+2017,2º Turno,4,Sampaio Corrêa,2,8,4,2,2,0,6,2,meio
+2017,2º Turno,4,São José-MA,3,7,4,2,1,1,7,3,meio
+2017,2º Turno,4,Imperatriz,4,7,4,2,1,1,6,4,meio
+2017,2º Turno,4,Moto Club,5,6,4,2,0,2,5,5,meio
+2017,2º Turno,4,Cordino,6,4,4,1,1,2,4,6,meio
+2017,2º Turno,4,Maranhão,7,3,4,0,3,1,4,5,meio
+2017,2º Turno,4,Americano-MA,8,0,4,0,0,4,2,9,meio
+2020,Primeira fase,1,Sampaio Corrêa,1,3,1,1,0,0,7,1,meio
+2020,Primeira fase,1,Pinheiro-MA,2,3,1,1,0,0,4,1,meio
+2020,Primeira fase,1,Moto Club,3,3,1,1,0,0,2,0,meio
+2020,Primeira fase,1,Maranhão,4,3,1,1,0,0,1,0,meio
+2020,Primeira fase,1,Imperatriz,5,0,1,0,0,1,0,1,meio
+2020,Primeira fase,1,Juventude-MA,6,0,1,0,0,1,0,2,meio
+2020,Primeira fase,1,Cordino,7,0,1,0,0,1,1,4,meio
+2020,Primeira fase,1,São José-MA,8,0,1,0,0,1,1,7,meio
+2020,Primeira fase,2,Moto Club,1,6,2,2,0,0,5,1,meio
+2020,Primeira fase,2,Sampaio Corrêa,2,4,2,1,1,0,8,2,meio
+2020,Primeira fase,2,Maranhão,3,4,2,1,1,0,2,1,meio
+2020,Primeira fase,2,Pinheiro-MA,4,3,2,1,0,1,5,4,meio
+2020,Primeira fase,2,Juventude-MA,5,3,2,1,0,1,3,2,meio
+2020,Primeira fase,2,Imperatriz,6,3,2,1,0,1,1,1,meio
+2020,Primeira fase,2,Cordino,7,0,2,0,0,2,1,5,meio
+2020,Primeira fase,2,São José-MA,8,0,2,0,0,2,1,10,meio
+2020,Primeira fase,3,Sampaio Corrêa,1,7,3,2,1,0,10,3,meio
+2020,Primeira fase,3,Moto Club,2,7,3,2,1,0,5,1,meio
+2020,Primeira fase,3,Imperatriz,3,6,3,2,0,1,3,2,meio
+2020,Primeira fase,3,Maranhão,4,5,3,1,2,0,3,2,meio
+2020,Primeira fase,3,Pinheiro-MA,5,3,3,1,0,2,6,6,meio
+2020,Primeira fase,3,Juventude-MA,6,3,3,1,0,2,4,4,meio
+2020,Primeira fase,3,Cordino,7,1,3,0,1,2,2,6,meio
+2020,Primeira fase,3,São José-MA,8,1,3,0,1,2,1,10,meio
+2020,Primeira fase,4,Sampaio Corrêa,1,10,4,3,1,0,11,3,meio
+2020,Primeira fase,4,Moto Club,2,10,4,3,1,0,8,1,meio
+2020,Primeira fase,4,Juventude-MA,3,6,4,2,0,2,6,5,meio
+2020,Primeira fase,4,Imperatriz,4,6,4,2,0,2,3,3,meio
+2020,Primeira fase,4,Maranhão,5,5,4,1,2,1,4,4,meio
+2020,Primeira fase,4,São José-MA,6,4,4,1,1,2,3,11,meio
+2020,Primeira fase,4,Pinheiro-MA,7,3,4,1,0,3,7,8,meio
+2020,Primeira fase,4,Cordino,8,1,4,0,1,3,2,9,meio
+2020,Primeira fase,5,Moto Club,1,13,5,4,1,0,9,1,meio
+2020,Primeira fase,5,Sampaio Corrêa,2,10,5,3,1,1,11,4,meio
+2020,Primeira fase,5,Juventude-MA,3,9,5,3,0,2,7,5,meio
+2020,Primeira fase,5,Imperatriz,4,9,5,3,0,2,4,3,meio
+2020,Primeira fase,5,Pinheiro-MA,5,6,5,2,0,3,10,10,meio
+2020,Primeira fase,5,Maranhão,6,5,5,1,2,2,6,7,meio
+2020,Primeira fase,5,São José-MA,7,4,5,1,1,3,3,12,meio
+2020,Primeira fase,5,Cordino,8,1,5,0,1,4,2,10,meio
+2020,Primeira fase,6,Moto Club,1,16,6,5,1,0,10,1,meio
+2020,Primeira fase,6,Sampaio Corrêa,2,13,6,4,1,1,14,4,meio
+2020,Primeira fase,6,Juventude-MA,3,12,6,4,0,2,9,5,meio
+2020,Primeira fase,6,Pinheiro-MA,4,9,6,3,0,3,15,11,meio
+2020,Primeira fase,6,Imperatriz,5,9,6,3,0,3,4,4,meio
+2020,Primeira fase,6,Maranhão,6,5,6,1,2,3,6,9,meio
+2020,Primeira fase,6,São José-MA,7,4,6,1,1,4,4,17,meio
+2020,Primeira fase,6,Cordino,8,1,6,0,1,5,2,13,meio
+2020,Primeira fase,7,Moto Club,1,19,7,6,1,0,12,2,meio
+2020,Primeira fase,7,Sampaio Corrêa,2,16,7,5,1,1,19,5,meio
+2020,Primeira fase,7,Imperatriz,3,12,7,4,0,3,7,5,meio
+2020,Primeira fase,7,Juventude-MA,4,12,7,4,0,3,10,10,meio
+2020,Primeira fase,7,Pinheiro-MA,5,9,7,3,0,4,16,14,meio
+2020,Primeira fase,7,São José-MA,6,7,7,2,1,4,7,17,meio
+2020,Primeira fase,7,Maranhão,7,5,7,1,2,4,7,11,meio
+2020,Primeira fase,7,Cordino,8,1,7,0,1,6,2,16,meio
+2021,Primeira fase,1,Sampaio Corrêa,1,3,1,1,0,0,4,0,meio
+2021,Primeira fase,1,Juventude-MA,2,3,1,1,0,0,3,0,meio
+2021,Primeira fase,1,Moto Club,3,3,1,1,0,0,2,0,meio
+2021,Primeira fase,1,Pinheiro-MA,4,3,1,1,0,0,1,0,meio
+2021,Primeira fase,1,São José-MA,5,0,1,0,0,1,0,1,meio
+2021,Primeira fase,1,Imperatriz,6,0,1,0,0,1,0,2,meio
+2021,Primeira fase,1,IAPE,7,0,1,0,0,1,0,3,rebaixamento
+2021,Primeira fase,1,Bacabal,8,0,1,0,0,1,0,4,rebaixamento
+2021,Primeira fase,2,Sampaio Corrêa,1,6,2,2,0,0,8,0,meio
+2021,Primeira fase,2,Pinheiro-MA,2,6,2,2,0,0,5,0,meio
+2021,Primeira fase,2,Moto Club,3,6,2,2,0,0,3,0,meio
+2021,Primeira fase,2,Juventude-MA,4,3,2,1,0,1,3,1,meio
+2021,Primeira fase,2,IAPE,5,3,2,1,0,1,2,4,meio
+2021,Primeira fase,2,Imperatriz,6,0,2,0,0,2,1,4,meio
+2021,Primeira fase,2,São José-MA,7,0,2,0,0,2,0,5,rebaixamento
+2021,Primeira fase,2,Bacabal,8,0,2,0,0,2,0,8,rebaixamento
+2021,Primeira fase,3,Moto Club,1,9,3,3,0,0,5,0,meio
+2021,Primeira fase,3,Sampaio Corrêa,2,7,3,2,1,0,8,0,meio
+2021,Primeira fase,3,Pinheiro-MA,3,7,3,2,1,0,5,0,meio
+2021,Primeira fase,3,Juventude-MA,4,4,3,1,1,1,3,1,meio
+2021,Primeira fase,3,IAPE,5,3,3,1,0,2,2,6,meio
+2021,Primeira fase,3,Bacabal,6,3,3,1,0,2,2,9,meio
+2021,Primeira fase,3,Imperatriz,7,1,3,0,1,2,1,4,rebaixamento
+2021,Primeira fase,3,São José-MA,8,0,3,0,0,3,1,7,rebaixamento
+2021,Primeira fase,4,Moto Club,1,12,4,4,0,0,9,2,meio
+2021,Primeira fase,4,Sampaio Corrêa,2,10,4,3,1,0,10,0,meio
+2021,Primeira fase,4,Juventude-MA,3,7,4,2,1,1,5,1,meio
+2021,Primeira fase,4,Pinheiro-MA,4,7,4,2,1,1,5,2,meio
+2021,Primeira fase,4,IAPE,5,4,4,1,1,2,2,6,meio
+2021,Primeira fase,4,Bacabal,6,3,4,1,0,3,4,13,meio
+2021,Primeira fase,4,Imperatriz,7,1,4,0,1,3,1,6,rebaixamento
+2021,Primeira fase,4,São José-MA,8,1,4,0,1,3,1,7,rebaixamento
+2021,Primeira fase,5,Moto Club,1,15,5,5,0,0,11,3,meio
+2021,Primeira fase,5,Sampaio Corrêa,2,10,5,3,1,1,11,2,meio
+2021,Primeira fase,5,Pinheiro-MA,3,8,5,2,2,1,7,4,meio
+2021,Primeira fase,5,Juventude-MA,4,7,5,2,1,2,6,3,meio
+2021,Primeira fase,5,Bacabal,5,6,5,2,0,3,6,14,meio
+2021,Primeira fase,5,IAPE,6,5,5,1,2,2,4,8,meio
+2021,Primeira fase,5,São José-MA,7,4,5,1,1,3,3,8,rebaixamento
+2021,Primeira fase,5,Imperatriz,8,1,5,0,1,4,2,8,rebaixamento
+2021,Primeira fase,6,Moto Club,1,15,6,5,0,1,11,4,meio
+2021,Primeira fase,6,Sampaio Corrêa,2,13,6,4,1,1,12,2,meio
+2021,Primeira fase,6,Juventude-MA,3,8,6,2,2,2,6,3,meio
+2021,Primeira fase,6,IAPE,4,8,6,2,2,2,10,8,meio
+2021,Primeira fase,6,Pinheiro-MA,5,8,6,2,2,2,7,5,meio
+2021,Primeira fase,6,São José-MA,6,7,6,2,1,3,4,8,meio
+2021,Primeira fase,6,Bacabal,7,6,6,2,0,4,6,20,rebaixamento
+2021,Primeira fase,6,Imperatriz,8,2,6,0,2,4,2,8,rebaixamento
+2021,Primeira fase,7,Moto Club,1,15,7,5,0,2,11,6,meio
+2021,Primeira fase,7,Sampaio Corrêa,2,13,7,4,1,2,12,3,meio
+2021,Primeira fase,7,Pinheiro-MA,3,11,7,3,2,2,9,5,meio
+2021,Primeira fase,7,IAPE,4,11,7,3,2,2,11,8,meio
+2021,Primeira fase,7,Juventude-MA,5,9,7,2,3,2,7,4,meio
+2021,Primeira fase,7,São José-MA,6,8,7,2,2,3,5,9,meio
+2021,Primeira fase,7,Bacabal,7,6,7,2,0,5,6,21,rebaixamento
+2021,Primeira fase,7,Imperatriz,8,5,7,1,2,4,3,8,rebaixamento
+2022,Segunda fase,1,Moto Club,1,3,1,1,0,0,3,1,meio
+2022,Segunda fase,1,São José-MA,2,3,1,1,0,0,2,0,meio
+2022,Segunda fase,1,Cordino,3,1,1,0,1,0,2,2,meio
+2022,Segunda fase,1,Sampaio Corrêa,4,1,1,0,1,0,2,2,meio
+2022,Segunda fase,1,Pinheiro-MA,5,1,1,0,1,0,0,0,meio
+2022,Segunda fase,1,Tuntum,6,1,1,0,1,0,0,0,meio
+2022,Segunda fase,1,Juventude-MA,7,0,1,0,0,1,1,3,meio
+2022,Segunda fase,1,IAPE,8,0,1,0,0,1,0,2,meio
+2022,Segunda fase,2,São José-MA,1,6,2,2,0,0,9,3,meio
+2022,Segunda fase,2,Moto Club,2,4,2,1,1,0,4,2,meio
+2022,Segunda fase,2,IAPE,3,3,2,1,0,1,1,2,meio
+2022,Segunda fase,2,Sampaio Corrêa,4,2,2,0,2,0,5,5,meio
+2022,Segunda fase,2,Tuntum,5,2,2,0,2,0,3,3,meio
+2022,Segunda fase,2,Pinheiro-MA,6,2,2,0,2,0,1,1,meio
+2022,Segunda fase,2,Cordino,7,1,2,0,1,1,2,3,meio
+2022,Segunda fase,2,Juventude-MA,8,0,2,0,0,2,4,10,meio
+2022,Segunda fase,3,São José-MA,1,6,3,2,0,1,10,6,meio
+2022,Segunda fase,3,Sampaio Corrêa,2,5,3,1,2,0,8,6,meio
+2022,Segunda fase,3,Pinheiro-MA,3,5,3,1,2,0,4,2,meio
+2022,Segunda fase,3,Cordino,4,4,3,1,1,1,7,3,meio
+2022,Segunda fase,3,Moto Club,5,4,3,1,1,1,5,5,meio
+2022,Segunda fase,3,IAPE,6,4,3,1,1,1,2,3,meio
+2022,Segunda fase,3,Tuntum,7,3,3,0,3,0,4,4,meio
+2022,Segunda fase,3,Juventude-MA,8,0,3,0,0,3,4,15,meio
+2022,Segunda fase,4,Cordino,1,7,4,2,1,1,10,5,meio
+2022,Segunda fase,4,São José-MA,2,7,4,2,1,1,10,6,meio
+2022,Segunda fase,4,IAPE,3,7,4,2,1,1,3,3,meio
+2022,Segunda fase,4,Sampaio Corrêa,4,6,4,1,3,0,8,6,meio
+2022,Segunda fase,4,Pinheiro-MA,5,5,4,1,2,1,6,5,meio
+2022,Segunda fase,4,Moto Club,6,4,4,1,1,2,5,6,meio
+2022,Segunda fase,4,Juventude-MA,7,3,4,1,0,3,6,15,meio
+2022,Segunda fase,4,Tuntum,8,3,4,0,3,1,4,6,meio
+2023,Fase única,1,Maranhão,1,3,1,1,0,0,7,0,meio
+2023,Fase única,1,Chapadinha,2,3,1,1,0,0,3,2,meio
+2023,Fase única,1,Sampaio Corrêa,3,3,1,1,0,0,1,0,meio
+2023,Fase única,1,Cordino,4,1,1,0,1,0,0,0,meio
+2023,Fase única,1,Moto Club,5,1,1,0,1,0,0,0,meio
+2023,Fase única,1,Pinheiro-MA,6,0,1,0,0,1,2,3,meio
+2023,Fase única,1,IAPE,7,0,1,0,0,1,0,1,meio
+2023,Fase única,1,São José-MA,8,0,1,0,0,1,0,7,meio
+2023,Fase única,2,Maranhão,1,6,2,2,0,0,8,0,meio
+2023,Fase única,2,Sampaio Corrêa,2,6,2,2,0,0,3,0,meio
+2023,Fase única,2,Moto Club,3,4,2,1,1,0,1,0,meio
+2023,Fase única,2,Pinheiro-MA,4,3,2,1,0,1,3,3,meio
+2023,Fase única,2,Chapadinha,5,3,2,1,0,1,3,4,meio
+2023,Fase única,2,Cordino,6,1,2,0,1,1,0,1,meio
+2023,Fase única,2,IAPE,7,0,2,0,0,2,0,2,meio
+2023,Fase única,2,São José-MA,8,0,2,0,0,2,0,8,meio
+2023,Fase única,3,Sampaio Corrêa,1,9,3,3,0,0,5,0,meio
+2023,Fase única,3,Maranhão,2,7,3,2,1,0,9,1,meio
+2023,Fase única,3,Moto Club,3,5,3,1,2,0,2,1,meio
+2023,Fase única,3,Cordino,4,4,3,1,1,1,5,4,meio
+2023,Fase única,3,IAPE,5,3,3,1,0,2,2,3,meio
+2023,Fase única,3,Chapadinha,6,3,3,1,0,2,4,6,meio
+2023,Fase única,3,Pinheiro-MA,7,3,3,1,0,2,3,5,meio
+2023,Fase única,3,São José-MA,8,0,3,0,0,3,3,13,meio
+2023,Primeira fase,1,IAPE,1,3,1,1,0,0,4,0,meio
+2023,Primeira fase,1,Sampaio Corrêa,2,3,1,1,0,0,4,1,meio
+2023,Primeira fase,1,Maranhão,3,3,1,1,0,0,3,1,meio
+2023,Primeira fase,1,Pinheiro-MA,4,3,1,1,0,0,2,0,meio
+2023,Primeira fase,1,Chapadinha,5,0,1,0,0,1,1,3,meio
+2023,Primeira fase,1,Moto Club,6,0,1,0,0,1,0,2,meio
+2023,Primeira fase,1,Cordino,7,0,1,0,0,1,1,4,meio
+2023,Primeira fase,1,São José-MA,8,0,1,0,0,1,0,4,meio
+2023,Primeira fase,2,Sampaio Corrêa,1,6,2,2,0,0,9,1,meio
+2023,Primeira fase,2,Maranhão,2,6,2,2,0,0,6,1,meio
+2023,Primeira fase,2,IAPE,3,3,2,1,0,1,4,3,meio
+2023,Primeira fase,2,Moto Club,4,3,2,1,0,1,2,2,meio
+2023,Primeira fase,2,Pinheiro-MA,5,3,2,1,0,1,2,2,meio
+2023,Primeira fase,2,Cordino,6,3,2,1,0,1,3,4,meio
+2023,Primeira fase,2,Chapadinha,7,0,2,0,0,2,1,5,meio
+2023,Primeira fase,2,São José-MA,8,0,2,0,0,2,0,9,meio
+2023,Primeira fase,3,Sampaio Corrêa,1,9,3,3,0,0,12,1,meio
+2023,Primeira fase,3,Maranhão,2,7,3,2,1,0,6,1,meio
+2023,Primeira fase,3,IAPE,3,4,3,1,1,1,5,4,meio
+2023,Primeira fase,3,Pinheiro-MA,4,4,3,1,1,1,2,2,meio
+2023,Primeira fase,3,Cordino,5,4,3,1,1,1,4,5,meio
+2023,Primeira fase,3,Chapadinha,6,3,3,1,0,2,7,7,meio
+2023,Primeira fase,3,Moto Club,7,3,3,1,0,2,2,5,meio
+2023,Primeira fase,3,São José-MA,8,0,3,0,0,3,2,15,meio
+2023,Primeira fase,4,Sampaio Corrêa,1,10,4,3,1,0,14,3,meio
+2023,Primeira fase,4,Maranhão,2,8,4,2,2,0,8,3,meio
+2023,Primeira fase,4,Pinheiro-MA,3,7,4,2,1,1,12,4,meio
+2023,Primeira fase,4,Moto Club,4,6,4,2,0,2,5,5,meio
+2023,Primeira fase,4,Cordino,5,5,4,1,2,1,5,6,meio
+2023,Primeira fase,4,Chapadinha,6,4,4,1,1,2,8,8,meio
+2023,Primeira fase,4,IAPE,7,4,4,1,1,2,5,7,meio
+2023,Primeira fase,4,São José-MA,8,0,4,0,0,4,4,25,meio
+2026,Primeira fase,1,Luminense,1,3,1,1,0,0,2,0,meio
+2026,Primeira fase,1,IAPE,2,3,1,1,0,0,1,0,meio
+2026,Primeira fase,1,Imperatriz,3,1,1,0,1,0,1,1,meio
+2026,Primeira fase,1,Maranhão,4,1,1,0,1,0,1,1,meio
+2026,Primeira fase,1,Moto Club,5,1,1,0,1,0,1,1,meio
+2026,Primeira fase,1,Sampaio Corrêa,6,1,1,0,1,0,1,1,meio
+2026,Primeira fase,1,ITZ Sport,7,0,1,0,0,1,0,1,meio
+2026,Primeira fase,1,Tuntum,8,0,1,0,0,1,0,2,meio
+2026,Primeira fase,2,Luminense,1,6,2,2,0,0,3,0,meio
+2026,Primeira fase,2,Maranhão,2,4,2,1,1,0,4,2,meio
+2026,Primeira fase,2,IAPE,3,4,2,1,1,0,1,0,meio
+2026,Primeira fase,2,Moto Club,4,2,2,0,2,0,2,2,meio
+2026,Primeira fase,2,Sampaio Corrêa,5,2,2,0,2,0,1,1,meio
+2026,Primeira fase,2,ITZ Sport,6,1,2,0,1,1,1,2,meio
+2026,Primeira fase,2,Imperatriz,7,1,2,0,1,1,1,2,meio
+2026,Primeira fase,2,Tuntum,8,0,2,0,0,2,1,5,meio
+2026,Primeira fase,3,Luminense,1,6,3,2,0,1,3,3,meio
+2026,Primeira fase,3,Moto Club,2,5,3,1,2,0,5,2,meio
+2026,Primeira fase,3,Sampaio Corrêa,3,5,3,1,2,0,5,3,meio
+2026,Primeira fase,3,Maranhão,4,4,3,1,1,1,6,6,meio
+2026,Primeira fase,3,IAPE,5,4,3,1,1,1,2,2,meio
+2026,Primeira fase,3,Imperatriz,6,4,3,1,1,1,2,2,meio
+2026,Primeira fase,3,Tuntum,7,3,3,1,0,2,3,6,meio
+2026,Primeira fase,3,ITZ Sport,8,1,3,0,1,2,1,3,meio
+2026,Primeira fase,4,Maranhão,1,7,4,2,1,1,7,6,meio
+2026,Primeira fase,4,IAPE,2,7,4,2,1,1,3,2,meio
+2026,Primeira fase,4,Luminense,3,6,4,2,0,2,3,4,meio
+2026,Primeira fase,4,Moto Club,4,6,4,1,3,0,5,2,meio
+2026,Primeira fase,4,Sampaio Corrêa,5,6,4,1,3,0,5,3,meio
+2026,Primeira fase,4,Imperatriz,6,5,4,1,2,1,2,2,meio
+2026,Primeira fase,4,Tuntum,7,4,4,1,1,2,3,6,meio
+2026,Primeira fase,4,ITZ Sport,8,1,4,0,1,3,1,4,meio
+2026,Primeira fase,5,Maranhão,1,10,5,3,1,1,8,6,meio
+2026,Primeira fase,5,Moto Club,2,9,5,2,3,0,6,2,meio
+2026,Primeira fase,5,IAPE,3,7,5,2,1,2,3,3,meio
+2026,Primeira fase,5,Tuntum,4,7,5,2,1,2,5,6,meio
+2026,Primeira fase,5,Luminense,5,7,5,2,1,2,4,5,meio
+2026,Primeira fase,5,Sampaio Corrêa,6,7,5,1,4,0,6,4,meio
+2026,Primeira fase,5,Imperatriz,7,5,5,1,2,2,2,3,meio
+2026,Primeira fase,5,ITZ Sport,8,1,5,0,1,4,1,6,meio
+2026,Primeira fase,6,Moto Club,1,12,6,3,3,0,8,2,meio
+2026,Primeira fase,6,Maranhão,2,10,6,3,1,2,8,7,meio
+2026,Primeira fase,6,Luminense,3,10,6,3,1,2,6,5,meio
+2026,Primeira fase,6,IAPE,4,10,6,3,1,2,4,3,meio
+2026,Primeira fase,6,Tuntum,5,8,6,2,2,2,6,7,meio
+2026,Primeira fase,6,Sampaio Corrêa,6,8,6,1,5,0,7,5,meio
+2026,Primeira fase,6,Imperatriz,7,5,6,1,2,3,2,5,meio
+2026,Primeira fase,6,ITZ Sport,8,1,6,0,1,5,1,8,meio
+2026,Primeira fase,7,Maranhão,1,13,7,4,1,2,9,7,meio
+2026,Primeira fase,7,Moto Club,2,13,7,3,4,0,10,4,meio
+2026,Primeira fase,7,IAPE,3,11,7,3,2,2,4,3,meio
+2026,Primeira fase,7,Sampaio Corrêa,4,11,7,2,5,0,13,5,meio
+2026,Primeira fase,7,Luminense,5,10,7,3,1,3,6,6,meio
+2026,Primeira fase,7,Tuntum,6,9,7,2,3,2,8,9,meio
+2026,Primeira fase,7,Imperatriz,7,6,7,1,3,3,2,5,meio
+2026,Primeira fase,7,ITZ Sport,8,1,7,0,1,6,1,14,meio
