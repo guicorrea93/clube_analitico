@@ -1,0 +1,15 @@
+{
+ "slug": "bra-df-1",
+ "nome": "Campeonato Brasiliense",
+ "nome_curto": "Brasiliense",
+ "tipo": "estadual",
+ "nivel": 1,
+ "pais": "BRA",
+ "regiao": "DF",
+ "confederacao": "CONMEBOL",
+ "observacao": "1ª divisão do Distrito Federal, de 1959 a 2026. Em 1964, 1965 e 1966 houve um campeonato amador e um profissional: o amador é a edição \"<ano> Amador\", só com campeão e vice. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.",
+ "rotulo_painel": "Brasiliense",
+ "menu_painel": "Brasiliense",
+ "do_painel": "do Brasiliense",
+ "o_painel": "o Brasiliense"
+}

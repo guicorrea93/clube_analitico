@@ -1,0 +1,1515 @@
+{
+ "jogos_registrados": "167",
+ "jogos_com_resultado": "165",
+ "gols": "475",
+ "completude": "54.24",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "Taveirópolis",
+   "placar": "-",
+   "visitante": "Operário",
+   "code": "8B38BE9412BA75685009F7F2EC386E8C",
+   "nota": "[Cancelado] [O Operário desistiu da competição.]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-22",
+   "mandante": "Independente",
+   "placar": "0-0",
+   "visitante": "Taveirópolis",
+   "code": "66BB895DE2AAB6765EB7AAE4805C6868",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-22",
+   "mandante": "União",
+   "placar": "3-0",
+   "visitante": "Rio Pardo",
+   "code": "6991155FEBE348E21BEF2C17C6604441",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Taveirópolis",
+   "placar": "2-2",
+   "visitante": "União",
+   "code": "68EEEF68CE776A285A0B36E5CF932BEE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Comercial(J)",
+   "placar": "2-6",
+   "visitante": "Corumbaense",
+   "code": "7907FDB720F29F7B19D14A83DFB5BCDE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Marítimos",
+   "placar": "1-1",
+   "visitante": "Ladário",
+   "code": "9913BC5BC86E55B2A7BDDB5EDF3B1FBC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Moreninhas",
+   "placar": "0-3",
+   "visitante": "Independente",
+   "code": "B0B881C39D95225D34BD5302FCBAC7A5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Nova Andradina",
+   "placar": "1-0",
+   "visitante": "ARBA",
+   "code": "0C24E7D871D9D5010EE084A89D6B75C6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Operário AC",
+   "placar": "2-0",
+   "visitante": "Maracaju",
+   "code": "9ED00C744B0FF43483E494C42281549B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Ponta Porã",
+   "placar": "1-1",
+   "visitante": "Ivinhema EC",
+   "code": "B143F1EC3F9D231C036F116247F0986A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-06",
+   "mandante": "ARBA",
+   "placar": "0-1",
+   "visitante": "Operário AC",
+   "code": "96578930E2FA6CDCF9BB1DDB2B7D1D0D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-06",
+   "mandante": "Comercial(J)",
+   "placar": "1-3",
+   "visitante": "Botafogo",
+   "code": "8BDF56BC50E5AAF7CA9C8349DC7447D9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-06",
+   "mandante": "Costa Rica",
+   "placar": "1-1",
+   "visitante": "Cassilandense",
+   "code": "DF85293FD1C90D78885D40A175DE380F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-06",
+   "mandante": "Ladário",
+   "placar": "2-2",
+   "visitante": "Corumbaense",
+   "code": "EB29BC6B06DF3FEE7C2CC49E265297D7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-06",
+   "mandante": "Maracaju",
+   "placar": "1-1",
+   "visitante": "Ponta Porã",
+   "code": "0D03C430B4F38D643D99C4BA1F0CB020",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-06",
+   "mandante": "Taveirópolis",
+   "placar": "1-0",
+   "visitante": "Moreninhas",
+   "code": "D026978B4FC8AD807921FEDF2475AFC6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-06",
+   "mandante": "União",
+   "placar": "3-3",
+   "visitante": "Independente",
+   "code": "BB5CAB9713F0AC18D8E69AB7896891B1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-06",
+   "mandante": "Ivinhema EC",
+   "placar": "1-0",
+   "visitante": "Nova Andradina",
+   "code": "B6CCC07471815A8AFAFBE4F8E10A9377",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-13",
+   "mandante": "Ubiratan",
+   "placar": "0-1",
+   "visitante": "Nova Andradina",
+   "code": "88A8F8773358263D4FB87613B94B99A9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-13",
+   "mandante": "Corumbaense",
+   "placar": "3-3",
+   "visitante": "Marítimos",
+   "code": "942423BE7EE1471C40740B1144ADE860",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-13",
+   "mandante": "Ponta Porã",
+   "placar": "0-0",
+   "visitante": "ARBA",
+   "code": "FEB351F3D9C5CEAB2EF014AB9B63475F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-13",
+   "mandante": "Rio Pardo",
+   "placar": "4-0",
+   "visitante": "Moreninhas",
+   "code": "12D9B57A49B581995CB9D5F95EF5D2B0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-13",
+   "mandante": "Taveirópolis",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "5A7E2FEAE004E2D90F06545E57085463",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-13",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Ladário",
+   "code": "01161BFF1B3B4321F472C1BCA3E4598B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-13",
+   "mandante": "Cassilandense",
+   "placar": "1-0",
+   "visitante": "Chapadão",
+   "code": "465932A2EC31736BC921A3663A42AF47",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-13",
+   "mandante": "Maracaju",
+   "placar": "0-3",
+   "visitante": "Ivinhema EC",
+   "code": "A450B16363C9E8307CE0A752F69A3E9C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-15",
+   "mandante": "Comercial",
+   "placar": "4-2",
+   "visitante": "Rio Pardo",
+   "code": "74DD9C9BE8E4DEE957BADC223D6A0798",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-15",
+   "mandante": "Ubiratan",
+   "placar": "3-1",
+   "visitante": "Maracaju",
+   "code": "30D41ECA1BB9E1584455FF367806AFDF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Chapadão",
+   "placar": "1-0",
+   "visitante": "Costa Rica",
+   "code": "46D5B6CFA62C92648601564935351178",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Ladário",
+   "placar": "1-1",
+   "visitante": "Comercial(J)",
+   "code": "CA8852683BCD1D0BCE2D202638F4C549",
+   "nota": "[Dúvida] [1x1 ou 0x1 (?)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Marítimos",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "EACC86518E3643C7B69C63823CA9759B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Moreninhas",
+   "placar": "2-3",
+   "visitante": "Comercial",
+   "code": "3781866C4D9C5AEB19D20E7E07AC8C72",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Nova Andradina",
+   "placar": "6-0",
+   "visitante": "Maracaju",
+   "code": "7795961559A610E7842C050594DAC048",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Operário AC",
+   "placar": "4-0",
+   "visitante": "Ponta Porã",
+   "code": "DDD1A656609457D2C118660A9DED3646",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Rio Pardo",
+   "placar": "1-2",
+   "visitante": "Taveirópolis",
+   "code": "FF141BAF92EE6F2C84347DA1938093D9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Ivinhema EC",
+   "placar": "0-3",
+   "visitante": "Ubiratan",
+   "code": "7C8DC11A1C3F4FC09F5ABA5A2759DD29",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Comercial",
+   "placar": "2-4",
+   "visitante": "União",
+   "code": "49CB4311E3C7EAE2ACAA953FE55FBF8D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Costa Rica",
+   "placar": "1-3",
+   "visitante": "Chapadão",
+   "code": "2276D35C4F451B1678A4A1AA471373F7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Independente",
+   "placar": "1-0",
+   "visitante": "Rio Pardo",
+   "code": "A10CBD4F63A04DA468FE57BA6836D508",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Nova Andradina",
+   "placar": "1-1",
+   "visitante": "Operário AC",
+   "code": "DAE4D8BE7055CF31C5573BA3566D7AE1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Ponta Porã",
+   "placar": "0-2",
+   "visitante": "Ubiratan",
+   "code": "84F461AFA3027E5B33D498D51D2F275F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "ARBA",
+   "placar": "0-4",
+   "visitante": "Ivinhema EC",
+   "code": "18083FF79EBDF3C182969255B2DB9513",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Cassilandense",
+   "placar": "0-1",
+   "visitante": "Costa Rica",
+   "code": "44B257068EAD98D0C138D261B9A32408",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Comercial(J)",
+   "placar": "2-0",
+   "visitante": "Marítimos",
+   "code": "4626BD7D46D918779E0323D96DC63BAF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Corumbaense",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "9900176AB32A45B3BE8C3A9922DF8192",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Maracaju",
+   "placar": "4-2",
+   "visitante": "ARBA",
+   "code": "E00E7FCAA64586E8DAAE8A8C63B655D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Ponta Porã",
+   "placar": "1-1",
+   "visitante": "Nova Andradina",
+   "code": "F9E185459F1BFAC05818AEFACECB29E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "União",
+   "placar": "2-0",
+   "visitante": "Moreninhas",
+   "code": "DA52B02D0450444DEC8D2AF43638CDEC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Ivinhema EC",
+   "placar": "3-1",
+   "visitante": "Operário AC",
+   "code": "5F2170771C78C8802FDBE01EC37B9322",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-28",
+   "mandante": "Ubiratan",
+   "placar": "3-2",
+   "visitante": "ARBA",
+   "code": "9A201D8A589603B59B5E1B6641EB53F6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-01",
+   "mandante": "Chapadão",
+   "placar": "2-1",
+   "visitante": "Cassilandense",
+   "code": "2112F3516321DEC2ACE6434DCA101921",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-01",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Independente",
+   "code": "B5962DDCC2E3106D3F3905834052A317",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-01",
+   "mandante": "Corumbaense",
+   "placar": "3-1",
+   "visitante": "Comercial(J)",
+   "code": "558116458E0B8F5268CD50C86D9F5276",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-01",
+   "mandante": "Operário AC",
+   "placar": "1-0",
+   "visitante": "Ubiratan",
+   "code": "A8C81FB34D9C8251398DBAD9024CD822",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-01",
+   "mandante": "Ivinhema EC",
+   "placar": "3-1",
+   "visitante": "Ponta Porã",
+   "code": "4F123B7E15A76A3477EB32451680DB14",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-02",
+   "mandante": "Ladário",
+   "placar": "0-1",
+   "visitante": "Marítimos",
+   "code": "B999BBBC0196980C991E8ADE8406B723",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "ARBA",
+   "placar": "0-0",
+   "visitante": "Nova Andradina",
+   "code": "930A401EEEDC9974466E6C17C2462D20",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Costa Rica",
+   "placar": "0-3",
+   "visitante": "Chapadão",
+   "code": "2A2708033B6552C516CB890FED3D4F08",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Maracaju",
+   "placar": "0-1",
+   "visitante": "Operário AC",
+   "code": "2BD2226C446FD7E6ECC865D5E171E963",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Rio Pardo",
+   "placar": "1-2",
+   "visitante": "União",
+   "code": "4BE3873271E0AC3B8F1C0EC3799B49B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Taveirópolis",
+   "placar": "1-1",
+   "visitante": "Independente",
+   "code": "3557C2DB2C25B5A2119004D3A1B930BE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-09",
+   "mandante": "Maracaju",
+   "placar": "0-3",
+   "visitante": "Nova Andradina",
+   "code": "BBEBE59554B62859078921C7A6D9D899",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-09",
+   "mandante": "Ponta Porã",
+   "placar": "1-0",
+   "visitante": "Operário AC",
+   "code": "B524C5E36313AF5F9FB999C727070C15",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-09",
+   "mandante": "Rio Pardo",
+   "placar": "3-0",
+   "visitante": "Independente",
+   "code": "06694CB3631B06685BF18D79267258D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-09",
+   "mandante": "Corumbaense",
+   "placar": "0-0",
+   "visitante": "Ladário",
+   "code": "C5439FC0F727FA9CCC2E335F86CEA21E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-09",
+   "mandante": "União",
+   "placar": "1-3",
+   "visitante": "Taveirópolis",
+   "code": "334593CE257A74858DEC6AD941381C34",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-09",
+   "mandante": "Ubiratan",
+   "placar": "1-0",
+   "visitante": "Ivinhema EC",
+   "code": "9B94A6DAF9F5AEA36F8814D004D8FFB4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-10",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Comercial(J)",
+   "code": "7223941A0041CBC0589C903EB933EB64",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-10",
+   "mandante": "Chapadão",
+   "placar": "1-2",
+   "visitante": "Cassilandense",
+   "code": "DECB6AC1773CFC642B55C7C800548271",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-10",
+   "mandante": "Comercial",
+   "placar": "2-0",
+   "visitante": "Moreninhas",
+   "code": "E9F22D994E9D2C46D8D3C78613A0D4C4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-12",
+   "mandante": "Costa Rica",
+   "placar": "0-1",
+   "visitante": "Cassilandense",
+   "code": "536149A6212BFAA5DEDE48A92ED34779",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-13",
+   "mandante": "Operário AC",
+   "placar": "3-0",
+   "visitante": "ARBA",
+   "code": "23FB8D37778FD41CBD812E499B032C02",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-16",
+   "mandante": "Ladário",
+   "placar": "2-3",
+   "visitante": "Botafogo",
+   "code": "C81E3A96E8B004EB6583BE2A8B57C44E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-16",
+   "mandante": "Operário AC",
+   "placar": "2-0",
+   "visitante": "Nova Andradina",
+   "code": "96ED3673691A34B474583CEFFBDC4965",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Independente",
+   "placar": "0-0",
+   "visitante": "Comercial",
+   "code": "639E1F8369199ADC4DA719FA244D7B7E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Marítimos",
+   "placar": "1-1",
+   "visitante": "Corumbaense",
+   "code": "A2713D3F377C007E5506F6ADAE9E4802",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Moreninhas",
+   "placar": "0-2",
+   "visitante": "União",
+   "code": "07D649EE31A03540D59F02021796D231",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Taveirópolis",
+   "placar": "2-3",
+   "visitante": "Rio Pardo",
+   "code": "8A46C6FD609B1B8E2027A148051722F5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Ubiratan",
+   "placar": "1-1",
+   "visitante": "Ponta Porã",
+   "code": "A046875142EE438131D1755264C8FDCF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Cassilandense",
+   "placar": "3-0",
+   "visitante": "Costa Rica",
+   "code": "4DFE78B862F78CA529200E5F4F30F914",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Ivinhema EC",
+   "placar": "4-1",
+   "visitante": "ARBA",
+   "code": "9483362B48C01AF4451163D7A95CDBB6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-20",
+   "mandante": "Maracaju",
+   "placar": "0-5",
+   "visitante": "Ubiratan",
+   "code": "7A6751B9593C3C7D865580E29B696A2A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-24",
+   "mandante": "ARBA",
+   "placar": "3-4",
+   "visitante": "Maracaju",
+   "code": "52067AC6FB4DF2863AC72B20713F9EBD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-24",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "Marítimos",
+   "code": "991346B0F72AAAB3692B9A24E6F382DE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-24",
+   "mandante": "Chapadão",
+   "placar": "1-2",
+   "visitante": "Costa Rica",
+   "code": "C86AAC9EE51EC076F77411AB754B7014",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-24",
+   "mandante": "Comercial(J)",
+   "placar": "2-0",
+   "visitante": "Ladário",
+   "code": "B7F4B8328A7A2E6CB84F08B494A0275A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-24",
+   "mandante": "Moreninhas",
+   "placar": "2-4",
+   "visitante": "Taveirópolis",
+   "code": "32C0A5C920916BA2C505C9F6B77A3C44",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-24",
+   "mandante": "Nova Andradina",
+   "placar": "0-1",
+   "visitante": "Ponta Porã",
+   "code": "18A467DDF7D18D93A730389644E68C22",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-24",
+   "mandante": "Rio Pardo",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "DEEE970B08599DD27AD52D64AC79F297",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-24",
+   "mandante": "Operário AC",
+   "placar": "1-1",
+   "visitante": "Ivinhema EC",
+   "code": "4BD31BCF140B4C3AA5BEE2A923A478FF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-27",
+   "mandante": "ARBA",
+   "placar": "2-1",
+   "visitante": "Ubiratan",
+   "code": "7A7AF5191D18AAD07A8222AED37C3A37",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-31",
+   "mandante": "ARBA",
+   "placar": "1-6",
+   "visitante": "Ponta Porã",
+   "code": "1ECEA8E0E05E647C1DE23089A90A64C0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-31",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Corumbaense",
+   "code": "3712AD0435BEC2F0F3EE80704A825B08",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-31",
+   "mandante": "Independente",
+   "placar": "3-0",
+   "visitante": "Moreninhas",
+   "code": "61AA5E2B5C157915E92538D9C89F2107",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-31",
+   "mandante": "Marítimos",
+   "placar": "2-2",
+   "visitante": "Comercial(J)",
+   "code": "337DBA31DE28056AD2249D3915A5581B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-31",
+   "mandante": "Nova Andradina",
+   "placar": "1-2",
+   "visitante": "Ubiratan",
+   "code": "A0E377946CCDFD5F597264DC46B1E08B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-31",
+   "mandante": "União",
+   "placar": "1-5",
+   "visitante": "Comercial",
+   "code": "4F8562A2806A4AF696EFECB2B993F9D2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-31",
+   "mandante": "Ivinhema EC",
+   "placar": "2-0",
+   "visitante": "Maracaju",
+   "code": "252C0D9C3CD6D5AB5D066ACCCEF240BA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "Ponta Porã",
+   "placar": "1-0",
+   "visitante": "Maracaju",
+   "code": "D810F8DF3FF457905975E9BB411FFD92",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "Ubiratan",
+   "placar": "2-1",
+   "visitante": "Operário AC",
+   "code": "7A7D13704C81261FADA528FC38555E1A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "Cassilandense",
+   "placar": "2-2",
+   "visitante": "Chapadão",
+   "code": "E7AE2821886AC6E586CD8AF714B71CF8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "Comercial",
+   "placar": "3-0",
+   "visitante": "Taveirópolis",
+   "code": "895D37EC425F8EB9B7A32B74F7428471",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "Independente",
+   "placar": "2-1",
+   "visitante": "União",
+   "code": "6C48698B6D9A0514E5E254B26195E801",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "Moreninhas",
+   "placar": "1-2",
+   "visitante": "Rio Pardo",
+   "code": "63127DF6E7BAFF54AE3255057F76DA12",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-06-07",
+   "mandante": "Nova Andradina",
+   "placar": "1-2",
+   "visitante": "Ivinhema EC",
+   "code": "DD4FB9B3BA46AE127770093B3277AF2E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-11",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Marítimos",
+   "code": "2F4B02C0F5C8624BCBB6612DF55AB579",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-11",
+   "mandante": "Ubiratan",
+   "placar": "1-1",
+   "visitante": "Comercial",
+   "code": "5514E00087E5556F51620F9D65EF86B7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-11",
+   "mandante": "Cassilandense",
+   "placar": "2-2",
+   "visitante": "Independente",
+   "code": "0169AE7F83591B3D803CB1B9518EDF76",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-11",
+   "mandante": "Corumbaense",
+   "placar": "0-1",
+   "visitante": "União",
+   "code": "C29D02112BAE8B7FEDAF00873D050DA3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-11",
+   "mandante": "Taveirópolis",
+   "placar": "2-2",
+   "visitante": "Chapadão",
+   "code": "8BBB6E7A40E4349F07B53675CE20A253",
+   "nota": "[Dúvida] [2x2 ou 0x2(?)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-11",
+   "mandante": "Ivinhema EC",
+   "placar": "1-0",
+   "visitante": "Operário AC",
+   "code": "3DB883818CEEA78B58652C0236938897",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-14",
+   "mandante": "Operário AC",
+   "placar": "1-1",
+   "visitante": "Corumbaense",
+   "code": "7B8527FDB3C6CCA8A8CBA8255F663995",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-14",
+   "mandante": "Chapadão",
+   "placar": "2-3",
+   "visitante": "Cassilandense",
+   "code": "E81F0914A8BE7AFFDC7179644E6E3B8B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-14",
+   "mandante": "Independente",
+   "placar": "2-1",
+   "visitante": "Taveirópolis",
+   "code": "22B3715650AB0B91387C5B08ED1974EA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-14",
+   "mandante": "Marítimos",
+   "placar": "0-4",
+   "visitante": "Ubiratan",
+   "code": "4FF3375254CF77E8395592F7F1EB3EAB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-14",
+   "mandante": "Ponta Porã",
+   "placar": "0-1",
+   "visitante": "Comercial",
+   "code": "44B089F54E8BBAB70B17CA3CFA229679",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-14",
+   "mandante": "União",
+   "placar": "1-0",
+   "visitante": "Ivinhema EC",
+   "code": "CDE8A7B49F06DFB9A67CF3542D357AA9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-17",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "38F8B77F8301C2991DB315D2CEF135D5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-17",
+   "mandante": "Ubiratan",
+   "placar": "3-0",
+   "visitante": "Ponta Porã",
+   "code": "CC4C774870C0DFF22D6D2DA53C224ABE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-21",
+   "mandante": "Cassilandense",
+   "placar": "2-1",
+   "visitante": "Taveirópolis",
+   "code": "ECD062B5532FDEB7E3AD6FED6190CA58",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-21",
+   "mandante": "Comercial",
+   "placar": "2-2",
+   "visitante": "Marítimos",
+   "code": "468BFFC2DC163DFCE6F5E501C3B71A2C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-21",
+   "mandante": "Independente",
+   "placar": "1-7",
+   "visitante": "Chapadão",
+   "code": "2594106F520D5A7B52F713B49427EB42",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-21",
+   "mandante": "Ponta Porã",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "28850CDB907A5231C55A6942740F7369",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-21",
+   "mandante": "União",
+   "placar": "1-1",
+   "visitante": "Operário AC",
+   "code": "D9BC25FB2B7801423EA23062E3BB15E3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-21",
+   "mandante": "Corumbaense",
+   "placar": "1-2",
+   "visitante": "Ivinhema EC",
+   "code": "1ED5DB1EDCEB41719EC1B9A50F37DC54",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-28",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Ubiratan",
+   "code": "E9B54CCBBA1A944B5C0FC7657BFFE596",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-28",
+   "mandante": "Chapadão",
+   "placar": "3-0",
+   "visitante": "Independente",
+   "code": "4CD48B5DAA66237993B120CBB779D64F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-28",
+   "mandante": "Marítimos",
+   "placar": "2-0",
+   "visitante": "Ponta Porã",
+   "code": "AE6FCC431C3418CD26F8EC1BDDA59BE5",
+   "nota": "[Dúvida] [2x0 ou 1x1 (?)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-28",
+   "mandante": "Operário AC",
+   "placar": "2-1",
+   "visitante": "União",
+   "code": "4226B5A86B2B6FB2722F7EA5154B89D7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-28",
+   "mandante": "Taveirópolis",
+   "placar": "1-3",
+   "visitante": "Cassilandense",
+   "code": "87C65F6B6E02B516DB3F3A7FAA4477D9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-06-28",
+   "mandante": "Ivinhema EC",
+   "placar": "1-0",
+   "visitante": "Corumbaense",
+   "code": "E1AB20A3D63FFBACFCE572634E3E94E9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-05",
+   "mandante": "Chapadão",
+   "placar": "1-0",
+   "visitante": "Taveirópolis",
+   "code": "B6E37C0E738D0521D67C6EAE14BD1BC6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-05",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Ubiratan",
+   "code": "8563F5FA8D0B32FBAC444F8129705C96",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-05",
+   "mandante": "Independente",
+   "placar": "2-2",
+   "visitante": "Cassilandense",
+   "code": "8D9675F75110A6A7D014833083D909CF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-05",
+   "mandante": "Marítimos",
+   "placar": "1-4",
+   "visitante": "Botafogo",
+   "code": "4DB686B0BA382043A543D5339C563E86",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-05",
+   "mandante": "União",
+   "placar": "3-1",
+   "visitante": "Corumbaense",
+   "code": "B43E3046F9778B37D919416222E32B39",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-05",
+   "mandante": "Operário AC",
+   "placar": "1-0",
+   "visitante": "Ivinhema EC",
+   "code": "D3F8B813923C8C69E130D3D3376E9437",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-08",
+   "mandante": "Ubiratan",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "6439AF06554D7FE540A661A87D02F327",
+   "nota": "[Paulo Cesar 39, Marco Antonio 63]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-10",
+   "mandante": "Ponta Porã",
+   "placar": "3-0",
+   "visitante": "Marítimos",
+   "code": "0F099DDC780001F0AC6599803A9F034A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-12",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Comercial",
+   "code": "3440CFA3A889FE2A4238F5C8A42337D8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-12",
+   "mandante": "Cassilandense",
+   "placar": "0-1",
+   "visitante": "Chapadão",
+   "code": "16FE2F90D5AFA32C8A3538DDEBCE74BC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-12",
+   "mandante": "Independente",
+   "placar": "-",
+   "visitante": "Taveirópolis",
+   "code": "CC0D03B3B82E3DC2D28BA61E0D9F9DB3",
+   "nota": "[Cancelado] [Cancelado pela Federação.]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-12",
+   "mandante": "Ponta Porã",
+   "placar": "1-0",
+   "visitante": "Ubiratan",
+   "code": "5063B500E5A2D59E5BD8A26469856A27",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-12",
+   "mandante": "Ivinhema EC",
+   "placar": "6-0",
+   "visitante": "União",
+   "code": "F2EA2B0263B6C72141AE59583714AEAD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-15",
+   "mandante": "Botafogo",
+   "placar": "3-0",
+   "visitante": "Ponta Porã",
+   "code": "660481B905F7375FC3F4FDC1BB39310B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-15",
+   "mandante": "Marítimos",
+   "placar": "1-3",
+   "visitante": "Comercial",
+   "code": "F252D827D87D0F278A447A05893433D6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-19",
+   "mandante": "Comercial",
+   "placar": "7-0",
+   "visitante": "Ponta Porã",
+   "code": "11C78CD71522D6D58A285AFF285AFE8D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-19",
+   "mandante": "Ubiratan",
+   "placar": "1-0",
+   "visitante": "Marítimos",
+   "code": "A93C5BBE4814011CB0AB6B39A69C43D0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1998-07-25",
+   "mandante": "Operário AC",
+   "placar": "1-0",
+   "visitante": "Corumbaense",
+   "code": "4889C0DBD0017A31DDF9509CB53EFDD0",
+   "nota": "[O Operario venceu por WO]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-07-26",
+   "mandante": "Ubiratan",
+   "placar": "3-2",
+   "visitante": "Cassilandense",
+   "code": "A46C69382E5B9A73C4C1C3B682911B59",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-07-26",
+   "mandante": "Chapadão",
+   "placar": "0-0",
+   "visitante": "Ivinhema EC",
+   "code": "60AEECAEC14721197E5B8B23A5C1503C",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-07-29",
+   "mandante": "Cassilandense",
+   "placar": "2-1",
+   "visitante": "Operário AC",
+   "code": "30715532B4423B7339957987203B844F",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-07-29",
+   "mandante": "Ivinhema EC",
+   "placar": "0-0",
+   "visitante": "Comercial",
+   "code": "339A00034766EBA7798E379A10F4FABD",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-08-02",
+   "mandante": "Comercial",
+   "placar": "1-3",
+   "visitante": "Chapadão",
+   "code": "4E2649DA9E51FF5D30B8A3D1EC02E5CC",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-08-02",
+   "mandante": "Ubiratan",
+   "placar": "3-1",
+   "visitante": "Operário AC",
+   "code": "BA06E2A04453EE3BCEFDEBCBAF3BC8C5",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-08-05",
+   "mandante": "Operário AC",
+   "placar": "3-0",
+   "visitante": "Cassilandense",
+   "code": "A0C7B9FF8EBB1A91BB2D330A0037EF05",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-08-05",
+   "mandante": "Comercial",
+   "placar": "2-3",
+   "visitante": "Ivinhema EC",
+   "code": "A955C33EBEB536B5F68865FD5511BE78",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-08-09",
+   "mandante": "Cassilandense",
+   "placar": "1-2",
+   "visitante": "Ubiratan",
+   "code": "F66945D72BAD94EC123557A0E18D325E",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-08-09",
+   "mandante": "Ivinhema EC",
+   "placar": "0-1",
+   "visitante": "Chapadão",
+   "code": "A3DE93D23493E9106C79764F9516ADB2",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-08-12",
+   "mandante": "Chapadão",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "9601E0A1863389CE6A51F34903FB0ACA",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1998-08-12",
+   "mandante": "Operário AC",
+   "placar": "1-3",
+   "visitante": "Ubiratan",
+   "code": "98F9D095411EEDCF315F75B5E037CFFA",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1998-08-16",
+   "mandante": "Operário AC",
+   "placar": "4-2",
+   "visitante": "Chapadão",
+   "code": "E06B8224B8EF1DFE719B5F40EFF6AB0A",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1998-08-21",
+   "mandante": "Ivinhema EC",
+   "placar": "3-3",
+   "visitante": "Ubiratan",
+   "code": "A3179D44877B1DF705DC0B2E65C0514D",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1998-08-23",
+   "mandante": "Chapadão",
+   "placar": "5-0",
+   "visitante": "Operário AC",
+   "code": "197B457E13F981B9EF95F7B57BBB2C87",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1998-08-26",
+   "mandante": "Ubiratan",
+   "placar": "1-0",
+   "visitante": "Ivinhema EC",
+   "code": "73EC0D7A743061DB5E059E60EEEC3E43",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1998-09-02",
+   "mandante": "Chapadão",
+   "placar": "1-0",
+   "visitante": "Ubiratan",
+   "code": "C352C63EA41B3E9F60E101AEBF70E85E",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1998-09-06",
+   "mandante": "Ubiratan",
+   "placar": "3-0",
+   "visitante": "Chapadão",
+   "code": "6F0DE6A8ECE17C54E464D1D4481F85B2",
+   "nota": "[Ubiratan campeão Sul-Matogrossense]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=190B9BC542334A89093F4C7E6BCCB551&lang=pt-br",
+ "campeao": "Ubiratan"
+}

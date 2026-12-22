@@ -1,0 +1,3880 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1959-0023,Grêmio Brasiliense,Carlinhos,71,,normal,RSSSF
+1963-0001,Rabello-DF,Sabará,,,normal,RSSSF
+1963-0001,Rabello-DF,Sabará,,,normal,RSSSF
+1963-0001,Rabello-DF,Arnaldo,,,normal,RSSSF
+1963-0001,Guará,Lúcio,,,normal,RSSSF
+1963-0001,Guará,Índio,,,normal,RSSSF
+1963-0002,Nacional-DF,Manoel,,,normal,RSSSF
+1963-0002,Nacional-DF,Zezão,,,normal,RSSSF
+1963-0002,Guanabara-DF,Lula,,,normal,RSSSF
+1963-0002,Guanabara-DF,Walfredo,,,normal,RSSSF
+1963-0004,Grêmio Brasiliense,Zé Olindo,,,normal,RSSSF
+1963-0004,Grêmio Brasiliense,Sérgio,,,normal,RSSSF
+1963-0004,Grêmio Brasiliense,Alemão,,,normal,RSSSF
+1963-0004,Colombo,Tião I,,,normal,RSSSF
+1963-0004,Colombo,Cid,,,normal,RSSSF
+1963-0004,Colombo,Cid,,,normal,RSSSF
+1963-0007,Colombo,Cid,,,normal,RSSSF
+1963-0008,Grêmio Brasiliense,Sérgio,,,normal,RSSSF
+1963-0008,Grêmio Brasiliense,João,,,normal,RSSSF
+1963-0008,Alvorada-DF,Delém,,,normal,RSSSF
+1970-0001,Civilsan,Baiano,,,normal,RSSSF
+1970-0001,Civilsan,Da Silva,,,normal,RSSSF
+1970-0003,Coenge,Oscar,,,normal,RSSSF
+1970-0004,Planalto,Zoca,,,normal,RSSSF
+1970-0005,Colombo,Zequinha,,,normal,RSSSF
+1970-0005,Colombo,Paulinho,,,normal,RSSSF
+1970-0006,Colombo,Joãozinho,,,normal,RSSSF
+1970-0006,Civilsan,Gentil,,,normal,RSSSF
+1970-0007,Grêmio Brasiliense,Paulinho,,,normal,RSSSF
+1970-0007,Grêmio Brasiliense,Paulinho,,,normal,RSSSF
+1970-0007,Grêmio Brasiliense,Ademir,,,normal,RSSSF
+1970-0007,Piloto,Zé Grilo,,,normal,RSSSF
+1970-0007,Piloto,Nenê,,,normal,RSSSF
+1970-0007,Piloto,Paulinho,,,normal,RSSSF
+1970-0008,Coenge,Oscar,,,normal,RSSSF
+1970-0008,Coenge,Toinho,,,normal,RSSSF
+1970-0009,Serviço Gráfico,Walmir,,,normal,RSSSF
+1970-0009,Serviço Gráfico,Carlos Gomes,,,normal,RSSSF
+1970-0009,Defelê-DF,Solon,,,normal,RSSSF
+1970-0010,Jaguar-DF,Ventura,,,normal,RSSSF
+1970-0011,Civilsan,Eduardo,,,normal,RSSSF
+1970-0011,Civilsan,Eduardo,,,normal,RSSSF
+1970-0011,Civilsan,Da Silva,,,normal,RSSSF
+1970-0011,Defelê-DF,Portela,,,normal,RSSSF
+1970-0012,Piloto,Sabino,,,normal,RSSSF
+1970-0012,Piloto,Paulinho,,,normal,RSSSF
+1970-0012,Planalto,Zoca,,,normal,RSSSF
+1970-0013,Serviço Gráfico,Carlos Gomes,,,normal,RSSSF
+1970-0014,Jaguar-DF,Ireide,,,normal,RSSSF
+1970-0014,Jaguar-DF,Ventura,,,normal,RSSSF
+1970-0014,Civilsan,Baiano,,,normal,RSSSF
+1970-0015,Grêmio Brasiliense,Wanderley,,,normal,RSSSF
+1970-0016,Coenge,Oscar,,,normal,RSSSF
+1970-0016,Coenge,Divino,,,normal,RSSSF
+1970-0016,Colombo,Moisés,,,normal,RSSSF
+1970-0016,Colombo,Joãozinho,,,normal,RSSSF
+1970-0017,Serviço Gráfico,Dazinho,,,normal,RSSSF
+1970-0018,Defelê-DF,Boni,,,normal,RSSSF
+1970-0018,Planalto,Deija,,,normal,RSSSF
+1970-0018,Planalto,Murilo,,,contra,RSSSF
+1970-0019,Grêmio Brasiliense,Pedrinho,,,normal,RSSSF
+1970-0019,Grêmio Brasiliense,Sinval,,,normal,RSSSF
+1970-0020,Colombo,Joãozinho,,,normal,RSSSF
+1970-0020,Colombo,Diogo,,,normal,RSSSF
+1970-0021,Jaguar-DF,Oliveira,,,normal,RSSSF
+1970-0021,Jaguar-DF,Oliveira,,,normal,RSSSF
+1970-0021,Jaguar-DF,Carlos,,,normal,RSSSF
+1970-0021,Piloto,Jackson,,,normal,RSSSF
+1970-0022,Coenge,Oscar,,,normal,RSSSF
+1970-0022,Coenge,Renê,,,normal,RSSSF
+1970-0022,Planalto,Zoca,,,normal,RSSSF
+1970-0022,Planalto,Wesley,,,normal,RSSSF
+1970-0023,Piloto,Ivan,,,normal,RSSSF
+1970-0023,Civilsan,Manoelzinho,,,normal,RSSSF
+1970-0024,Grêmio Brasiliense,Noé,,,normal,RSSSF
+1970-0024,Grêmio Brasiliense,Ademir,,,normal,RSSSF
+1970-0025,Serviço Gráfico,Guairacá,,,normal,RSSSF
+1970-0025,Serviço Gráfico,Carlos Gomes,,,normal,RSSSF
+1970-0025,Serviço Gráfico,Walmir,,,normal,RSSSF
+1970-0025,Serviço Gráfico,Dazinho,,,normal,RSSSF
+1970-0025,Serviço Gráfico,Tião,,,normal,RSSSF
+1970-0026,Defelê-DF,Portela,,,normal,RSSSF
+1970-0026,Colombo,Joãozinho,,,normal,RSSSF
+1970-0026,Colombo,Moisés,,,normal,RSSSF
+1970-0026,Colombo,Diogo,,,normal,RSSSF
+1970-0027,Jaguar-DF,Felipe,,,normal,RSSSF
+1970-0027,Jaguar-DF,Carlos,,,normal,RSSSF
+1970-0027,Jaguar-DF,Ventura,,,normal,RSSSF
+1970-0028,Colombo,Diogo,,,normal,RSSSF
+1970-0029,Planalto,Deija,,,normal,RSSSF
+1970-0029,Planalto,Didi,,,contra,RSSSF
+1970-0029,Civilsan,Arnaldo,,,normal,RSSSF
+1970-0029,Civilsan,Arnaldo,,,normal,RSSSF
+1970-0030,Grêmio Brasiliense,Nemias,,,normal,RSSSF
+1970-0030,Grêmio Brasiliense,Nemias,,,normal,RSSSF
+1970-0031,Carioca-DF,Miluir,,,normal,RSSSF
+1970-0031,Carioca-DF,Miluir,,,normal,RSSSF
+1970-0031,Carioca-DF,Carlinhos,,,normal,RSSSF
+1970-0031,Carioca-DF,Nico,,,normal,RSSSF
+1970-0031,Carioca-DF,Maurílio,,,normal,RSSSF
+1970-0031,Carioca-DF,Gisélio,,,normal,RSSSF
+1970-0031,Jaguar-DF,Oliveira,,,normal,RSSSF
+1970-0032,Defelê-DF,Vitinho,,,normal,RSSSF
+1970-0032,Piloto,Paulinho,,,normal,RSSSF
+1970-0032,Piloto,Paulinho,,,normal,RSSSF
+1970-0032,Piloto,Lula,,,normal,RSSSF
+1970-0032,Piloto,Carneiro,,,normal,RSSSF
+1970-0033,Serviço Gráfico,Cid,,,normal,RSSSF
+1970-0033,Serviço Gráfico,Cid,,,normal,RSSSF
+1970-0033,Serviço Gráfico,Guairacá,,,normal,RSSSF
+1970-0033,Serviço Gráfico,Guairacá,,,normal,RSSSF
+1970-0033,Coenge,Paulinho,,,normal,RSSSF
+1970-0033,Coenge,Oscar,,,normal,RSSSF
+1970-0034,Civilsan,Manoelzinho,,,normal,RSSSF
+1970-0035,Serviço Gráfico,Carlos Gomes,,,normal,RSSSF
+1970-0036,Planalto,Zoca,,,normal,RSSSF
+1970-0036,Planalto,Parada,,,normal,RSSSF
+1970-0037,Colombo,Moisés,,,normal,RSSSF
+1970-0037,Piloto,Nenê,,,normal,RSSSF
+1970-0037,Piloto,Paulinho,,,normal,RSSSF
+1970-0038,Defelê-DF,Vitinho,,,normal,RSSSF
+1970-0038,Jaguar-DF,Geraldo,,,normal,RSSSF
+1970-0038,Jaguar-DF,Geraldo,,,normal,RSSSF
+1970-0038,Jaguar-DF,Oliveira,,,normal,RSSSF
+1970-0038,Jaguar-DF,Ventura,,,normal,RSSSF
+1970-0038,Jaguar-DF,Felipe,,,normal,RSSSF
+1970-0039,Serviço Gráfico,César,,,normal,RSSSF
+1970-0039,Civilsan,Manoelzinho,,,normal,RSSSF
+1970-0040,Jaguar-DF,Oliveira,,,normal,RSSSF
+1970-0040,Jaguar-DF,Gilson,,,normal,RSSSF
+1970-0040,Grêmio Brasiliense,Marcos,,,normal,RSSSF
+1970-0040,Grêmio Brasiliense,Paulinho,,,normal,RSSSF
+1970-0041,Carioca-DF,Miluir,,,normal,RSSSF
+1970-0042,Planalto,Reco,,,normal,RSSSF
+1970-0042,Planalto,Reco,,,normal,RSSSF
+1970-0043,Coenge,Toinho,,,normal,RSSSF
+1970-0045,Serviço Gráfico,Tião,,,normal,RSSSF
+1970-0045,Serviço Gráfico,Tião,,,normal,RSSSF
+1970-0045,Serviço Gráfico,Artur,,,normal,RSSSF
+1970-0047,Jaguar-DF,Gildo,,,normal,RSSSF
+1970-0047,Planalto,Roberto,,,normal,RSSSF
+1970-0048,Serviço Gráfico,Cid,,,normal,RSSSF
+1970-0048,Serviço Gráfico,Cid,,,normal,RSSSF
+1970-0048,Serviço Gráfico,Artur,,,normal,RSSSF
+1970-0048,Serviço Gráfico,Carlos Gomes,,,normal,RSSSF
+1970-0049,Civilsan,Invasão,,,normal,RSSSF
+1970-0049,Civilsan,Invasão,,,normal,RSSSF
+1970-0049,Civilsan,Invasão,,,normal,RSSSF
+1970-0049,Civilsan,Nenê,,,normal,RSSSF
+1970-0049,Jaguar-DF,Cascorel,,,normal,RSSSF
+1970-0050,Grêmio Brasiliense,Osvaldinho,,,normal,RSSSF
+1970-0051,Grêmio Brasiliense,Noé,,,normal,RSSSF
+1970-0051,Grêmio Brasiliense,Noé,,,normal,RSSSF
+1970-0051,Grêmio Brasiliense,Santos,,,normal,RSSSF
+1970-0051,Serviço Gráfico,Cid,,,normal,RSSSF
+1970-0052,Civilsan,Invasão,,,normal,RSSSF
+1970-0052,Civilsan,Invasão,,,normal,RSSSF
+1970-0052,Civilsan,Invasão,,,normal,RSSSF
+1970-0052,Planalto,Roberto,,,normal,RSSSF
+1970-0053,Colombo,João Dutra,,,normal,RSSSF
+1970-0054,Serviço Gráfico,Carlos Gomes,,,normal,RSSSF
+1970-0055,Grêmio Brasiliense,Noé,,,normal,RSSSF
+1970-0056,Civilsan,Aldo,,,normal,RSSSF
+1970-0056,Civilsan,Arnaldo,,,normal,RSSSF
+1970-0056,Civilsan,Procópio,,,normal,RSSSF
+1970-0057,Civilsan,Nazo,,,normal,RSSSF
+1970-0058,Grêmio Brasiliense,Sérgio,,,normal,RSSSF
+1970-0058,Grêmio Brasiliense,Osvaldinho,,,normal,RSSSF
+1970-0059,Planalto,Reco,,,normal,RSSSF
+1970-0059,Planalto,Reco,,,normal,RSSSF
+1970-0059,Planalto,Pedrinho,,,normal,RSSSF
+1970-0059,Planalto,Paulo,,,contra,RSSSF
+1970-0059,Colombo,Nêgo,,,normal,RSSSF
+1970-0060,Civilsan,Arnaldo,,,normal,RSSSF
+1970-0060,Civilsan,Arnaldo,,,normal,RSSSF
+1970-0060,Civilsan,Arnaldo,,,normal,RSSSF
+1970-0060,Civilsan,Arnaldo,,,normal,RSSSF
+1970-0060,Civilsan,Manoelzinho,,,normal,RSSSF
+1970-0060,Civilsan,Eduardo,,,normal,RSSSF
+1970-0060,Grêmio Brasiliense,Paulinho,,,normal,RSSSF
+1970-0060,Grêmio Brasiliense,Nemias,,,normal,RSSSF
+1970-0061,Grêmio Brasiliense,Noé,,,normal,RSSSF
+1970-0061,Grêmio Brasiliense,Cardoso,,,normal,RSSSF
+1970-0061,Civilsan,Procópio,,,normal,RSSSF
+1970-0062,Grêmio Brasiliense,Pedrinho,,,normal,RSSSF
+1970-0062,Grêmio Brasiliense,Cardoso,,,normal,RSSSF
+1970-0062,Civilsan,Baiano,,,normal,RSSSF
+1971-0001,CEUB,Dinarte,,,normal,RSSSF
+1971-0002,Serviço Gráfico,Walmir,,,normal,RSSSF
+1971-0003,Colombo,Zé Carlos,,,normal,RSSSF
+1971-0004,CEUB,Dinarte,,,normal,RSSSF
+1971-0004,CEUB,Wilfrido,,,normal,RSSSF
+1971-0004,Serviço Gráfico,Walmir,,,normal,RSSSF
+1971-0005,Grêmio Brasiliense,Santos,,,normal,RSSSF
+1971-0005,Colombo,Paulinho,,,normal,RSSSF
+1971-0006,Serviço Gráfico,Walmir,,,normal,RSSSF
+1971-0006,Serviço Gráfico,Walmir,,,normal,RSSSF
+1971-0006,Serviço Gráfico,Walmir,,,normal,RSSSF
+1971-0006,Serviço Gráfico,Bazan,,,normal,RSSSF
+1971-0006,Jaguar-DF,Gildo,,,normal,RSSSF
+1971-0007,Grêmio Brasiliense,Invasão,,,normal,RSSSF
+1971-0007,Grêmio Brasiliense,Marcos,,,normal,RSSSF
+1971-0007,Grêmio Brasiliense,Eduardo,,,normal,RSSSF
+1971-0007,CEUB,Dinarte,,,normal,RSSSF
+1971-0007,CEUB,Dinarte,,,normal,RSSSF
+1971-0009,Colombo,Zé Carlos,,,normal,RSSSF
+1971-0009,Colombo,Zé Carlos,,,normal,RSSSF
+1971-0009,Colombo,Macalé,,,normal,RSSSF
+1971-0009,Colombo,Procópio,,,normal,RSSSF
+1971-0009,Colombo,Hermes,,,normal,RSSSF
+1971-0009,CEUB,Paulinho,,,normal,RSSSF
+1971-0010,Grêmio Brasiliense,Eduardo,,,normal,RSSSF
+1971-0010,Grêmio Brasiliense,Eduardo,,,normal,RSSSF
+1971-0010,Grêmio Brasiliense,Dão,,,normal,RSSSF
+1971-0010,Jaguar-DF,Magno,,,normal,RSSSF
+1971-0010,Jaguar-DF,Jorge,,,normal,RSSSF
+1971-0011,Jaguar-DF,Magno,,,normal,RSSSF
+1971-0011,Jaguar-DF,Lúcio,,,contra,RSSSF
+1971-0011,CEUB,Dinarte,,,normal,RSSSF
+1971-0012,Serviço Gráfico,Melinho,,,normal,RSSSF
+1971-0012,Grêmio Brasiliense,Santos,,,normal,RSSSF
+1971-0013,Colombo,Zé Carlos,,,normal,RSSSF
+1971-0013,Colombo,Pedro Léo,,,normal,RSSSF
+1971-0014,CEUB,Paulinho,,,normal,RSSSF
+1971-0014,Serviço Gráfico,Carlos Gomes,,,normal,RSSSF
+1971-0015,Serviço Gráfico,Guairacá,,,normal,RSSSF
+1971-0015,Serviço Gráfico,Guairacá,,,normal,RSSSF
+1971-0015,Serviço Gráfico,Guairacá,,,normal,RSSSF
+1971-0016,Colombo,Zoca,,,normal,RSSSF
+1971-0017,CEUB,Dinarte,,,normal,RSSSF
+1971-0017,CEUB,Dinarte,,,normal,RSSSF
+1971-0017,CEUB,Dinarte,,,normal,RSSSF
+1971-0017,CEUB,Paulinho -,,,normal,RSSSF
+1971-0018,Colombo,Pedro Léo,,,normal,RSSSF
+1971-0018,Colombo,Zé Carlos,,,normal,RSSSF
+1971-0018,Serviço Gráfico,Walmir,,,normal,RSSSF
+1972-0001,Serviço Social,Merlo,,,normal,RSSSF
+1972-0001,Serviço Social,Merlo,,,normal,RSSSF
+1972-0001,Serviço Social,Manoel,,,normal,RSSSF
+1972-0001,Serviço Social,Pereira,,,normal,RSSSF
+1972-0001,Piloto,Célio,,,normal,RSSSF
+1972-0002,Grêmio Brasiliense,Orlando,,,normal,RSSSF
+1972-0002,Grêmio Brasiliense,Marcos,,,normal,RSSSF
+1972-0004,Serviço Gráfico,Tião,,,normal,RSSSF
+1972-0005,Piloto,Tião,,,normal,RSSSF
+1972-0006,Colombo,Roque,,,normal,RSSSF
+1972-0007,CEUB,Marco Antônio,,,normal,RSSSF
+1972-0007,CEUB,Marco Antônio,,,normal,RSSSF
+1972-0007,CEUB,Valter,,,normal,RSSSF
+1972-0007,CEUB,Carlos Alberto,,,normal,RSSSF
+1972-0007,Grêmio Brasiliense,Batista,,,normal,RSSSF
+1972-0007,Grêmio Brasiliense,Arnaldo,,,normal,RSSSF
+1972-0008,Colombo,Roque,,,normal,RSSSF
+1972-0008,Colombo,Joãozinho,,,normal,RSSSF
+1972-0009,Serviço Gráfico,Marcos,,,normal,RSSSF
+1972-0009,Serviço Gráfico,Celino,,,normal,RSSSF
+1972-0009,Colombo,Jorge,,,normal,RSSSF
+1972-0010,CEUB,Rogério Macedo,,,normal,RSSSF
+1972-0010,CEUB,Marco Antônio,,,normal,RSSSF
+1972-0010,CEUB,Paulinho,,,normal,RSSSF
+1972-0010,Carioca-DF,Ivan,,,normal,RSSSF
+1972-0011,Grêmio Brasiliense,Batista,,,normal,RSSSF
+1972-0011,Piloto,Tião,,,normal,RSSSF
+1972-0012,Serviço Social,Merlo,,,normal,RSSSF
+1972-0014,Serviço Gráfico,Dazinho,,,normal,RSSSF
+1972-0014,Piloto,Melinho,,,contra,RSSSF
+1972-0015,Carioca-DF,Chenco,,,normal,RSSSF
+1972-0015,Carioca-DF,Joãozinho,,,normal,RSSSF
+1972-0015,Serviço Gráfico,Carlos Gomes,,,normal,RSSSF
+1972-0015,Serviço Gráfico,Celino,,,normal,RSSSF
+1972-0017,Grêmio Brasiliense,Osvaldinho,,,normal,RSSSF
+1972-0017,Colombo,Roque,,,normal,RSSSF
+1972-0018,Piloto,Péricles,,,normal,RSSSF
+1972-0018,Piloto,Péricles,,,normal,RSSSF
+1972-0018,Carioca-DF,Chenco,,,normal,RSSSF
+1972-0019,Serviço Gráfico,Celino,,,normal,RSSSF
+1972-0019,Serviço Gráfico,Celino,,,normal,RSSSF
+1972-0019,Serviço Gráfico,Walmir,,,normal,RSSSF
+1972-0019,Serviço Gráfico,Marcos,,,normal,RSSSF
+1972-0020,CEUB,Carlos Alberto,,,normal,RSSSF
+1972-0020,CEUB,Paulinho,,,normal,RSSSF
+1972-0020,Colombo,Zé Carlos,,,normal,RSSSF
+1972-0021,Serviço Social,Zinho,,,normal,RSSSF
+1972-0022,CEUB,Noel,,,normal,RSSSF
+1972-0023,Piloto,Péricles,,,normal,RSSSF
+1972-0023,Piloto,Paiva,,,normal,RSSSF
+1972-0023,Piloto,Valdecy,,,normal,RSSSF
+1972-0023,Serviço Social,Oscar,,,normal,RSSSF
+1972-0024,Grêmio Brasiliense,Eduardo,,,normal,RSSSF
+1972-0024,Grêmio Brasiliense,Eduardo,,,normal,RSSSF
+1972-0024,Grêmio Brasiliense,Marcos,,,normal,RSSSF
+1972-0024,Grêmio Brasiliense,Raimundo,,,contra,RSSSF
+1972-0024,Carioca-DF,Chenco,,,normal,RSSSF
+1972-0024,Carioca-DF,Edson,,,normal,RSSSF
+1972-0025,Serviço Gráfico,Celino,,,normal,RSSSF
+1972-0025,Serviço Gráfico,Celino,,,normal,RSSSF
+1972-0025,Serviço Gráfico,Celino,,,normal,RSSSF
+1972-0025,Serviço Gráfico,Celino,,,normal,RSSSF
+1972-0025,Serviço Gráfico,Walmir,,,normal,RSSSF
+1972-0025,Serviço Gráfico,Arthur,,,normal,RSSSF
+1972-0025,Serviço Gráfico,Marcos,,,normal,RSSSF
+1972-0026,Colombo,Joãozinho,,,normal,RSSSF
+1972-0026,Colombo,Joãozinho,,,normal,RSSSF
+1972-0027,CEUB,Marco Antônio,,,normal,RSSSF
+1972-0027,CEUB,Marco Antônio,,,normal,RSSSF
+1972-0028,Carioca-DF,Edson,,,normal,RSSSF
+1972-0028,Carioca-DF,Edson,,,normal,RSSSF
+1972-0028,Carioca-DF,Baltazar,,,normal,RSSSF
+1972-0028,Carioca-DF,Baltazar,,,normal,RSSSF
+1972-0028,Carioca-DF,Raimundo,,,normal,RSSSF
+1972-0028,Carioca-DF,Joãozinho,,,normal,RSSSF
+1972-0028,Serviço Social,Ari,,,normal,RSSSF
+1972-0028,Serviço Social,Oscar,,,normal,RSSSF
+1972-0029,Colombo,Cid,,,normal,RSSSF
+1972-0029,Colombo,Joãozinho,,,normal,RSSSF
+1972-0029,Colombo,Miguel,,,normal,RSSSF
+1972-0029,Piloto,Valdecy,,,normal,RSSSF
+1972-0029,Piloto,Péricles,,,normal,RSSSF
+1972-0030,CEUB,Carlos Alberto,,,normal,RSSSF
+1972-0031,Colombo,Eraldo,,,contra,RSSSF
+1972-0031,Serviço Gráfico,Melinho,,,normal,RSSSF
+1972-0033,CEUB,Carlos Alberto,,,normal,RSSSF
+1972-0033,CEUB,Marco Antônio,,,normal,RSSSF
+1972-0033,CEUB,Rogério Macedo,,,normal,RSSSF
+1972-0033,Carioca-DF,Chenco,,,normal,RSSSF
+1972-0034,Serviço Social,Ari,,,normal,RSSSF
+1972-0034,Serviço Social,Ari,,,normal,RSSSF
+1972-0034,Serviço Social,Valmir,,,normal,RSSSF
+1972-0034,Grêmio Brasiliense,Eduardo,,,normal,RSSSF
+1972-0034,Grêmio Brasiliense,Eduardo,,,normal,RSSSF
+1972-0034,Grêmio Brasiliense,Batista,,,normal,RSSSF
+1972-0035,Piloto,Zequinha,,,normal,RSSSF
+1972-0035,Piloto,Manoelzinho,,,normal,RSSSF
+1972-0035,Serviço Gráfico,Tião,,,normal,RSSSF
+1972-0036,Colombo,Pedro Léo,,,normal,RSSSF
+1972-0036,Carioca-DF,Newton,,,normal,RSSSF
+1972-0037,Serviço Gráfico,Marcos,,,normal,RSSSF
+1972-0037,Carioca-DF,Newton,,,normal,RSSSF
+1972-0038,CEUB,Marco Antônio,,,normal,RSSSF
+1972-0038,CEUB,Zacarias,,,contra,RSSSF
+1972-0039,Colombo,Gonçalves,,,normal,RSSSF
+1972-0039,Colombo,Gonçalves,,,normal,RSSSF
+1972-0039,Colombo,Gonçalves,,,normal,RSSSF
+1972-0039,Colombo,Cid,,,normal,RSSSF
+1972-0039,Grêmio Brasiliense,Marcos,,,normal,RSSSF
+1972-0039,Grêmio Brasiliense,Rio Grande,,,normal,RSSSF
+1972-0042,CEUB,Vanderlei,,,contra,RSSSF
+1972-0042,Colombo,Sérgio,,,contra,RSSSF
+1972-0044,Serviço Gráfico,Jairo Bueno,,,normal,RSSSF
+1972-0044,Serviço Gráfico,Arthur,,,normal,RSSSF
+1972-0044,CEUB,Rogério Macedo,,,normal,RSSSF
+1973-0001,Serviço Gráfico,Bazan,,,normal,RSSSF
+1973-0001,Serviço Gráfico,Melinho,,,normal,RSSSF
+1973-0002,Humaitá (Guará),Vavá,,,normal,RSSSF
+1973-0002,Humaitá (Guará),Moisés,,,normal,RSSSF
+1973-0002,Carioca-DF,João Dias,,,normal,RSSSF
+1973-0003,Carioca-DF,Peba,,,normal,RSSSF
+1973-0003,Carioca-DF,Raimundinho,,,normal,RSSSF
+1973-0004,Relações Exteriores,Zequinha,,,normal,RSSSF
+1973-0004,Relações Exteriores,Redi,,,normal,RSSSF
+1973-0004,Jaguar-DF,Ariston,,,normal,RSSSF
+1973-0005,CEUB,Dinarte,,,normal,RSSSF
+1973-0005,CEUB,Wanderley,,,normal,RSSSF
+1973-0006,Humaitá (Guará),Moisés,,,normal,RSSSF
+1973-0006,Humaitá (Guará),Moisés,,,normal,RSSSF
+1973-0006,Humaitá (Guará),Vavá,,,normal,RSSSF
+1973-0006,Humaitá (Guará),China,,,normal,RSSSF
+1973-0006,América (Sobradinho),Ronaldo,,,normal,RSSSF
+1973-0007,Atlético (Brazlândia),Pirombá,,,normal,RSSSF
+1973-0007,Atlético (Brazlândia),Toninho,,,normal,RSSSF
+1973-0008,Luziânia,Hermes,,,normal,RSSSF
+1973-0009,Carioca-DF,Chenco,,,normal,RSSSF
+1973-0010,Luziânia,Baiê,,,normal,RSSSF
+1973-0010,Serviço Gráfico,Tião,,,normal,RSSSF
+1973-0011,Atlético (Brazlândia),Joãozinho,,,normal,RSSSF
+1973-0011,Atlético (Brazlândia),Duda,,,normal,RSSSF
+1973-0012,Jaguar-DF,Orlando,,,contra,RSSSF
+1973-0013,Unidos de Sobradinho,Sabará,,,normal,RSSSF
+1973-0013,Unidos de Sobradinho,Santos,,,normal,RSSSF
+1973-0013,Unidos de Sobradinho,Rinaldo,,,normal,RSSSF
+1973-0014,CEUB,Rominho,,,normal,RSSSF
+1973-0014,CEUB,Rominho,,,normal,RSSSF
+1973-0014,CEUB,Renatinho,,,normal,RSSSF
+1973-0014,CEUB,Fernando,,,normal,RSSSF
+1973-0014,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0014,Relações Exteriores,Zequinha,,,normal,RSSSF
+1973-0015,Atlético (Brazlândia),Dutra,,,normal,RSSSF
+1973-0015,Serviço Gráfico,Celino,,,normal,RSSSF
+1973-0016,Unidos de Sobradinho,Santos,,,normal,RSSSF
+1973-0016,Unidos de Sobradinho,Santos,,,normal,RSSSF
+1973-0016,Unidos de Sobradinho,Santos,,,normal,RSSSF
+1973-0016,Unidos de Sobradinho,Litinho,,,normal,RSSSF
+1973-0016,Unidos de Sobradinho,Carlinhos,,,normal,RSSSF
+1973-0017,CEUB,Carlinhos,,,normal,RSSSF
+1973-0017,CEUB,Carlinhos,,,normal,RSSSF
+1973-0017,CEUB,Dinarte,,,normal,RSSSF
+1973-0017,CEUB,Renatinho,,,normal,RSSSF
+1973-0017,América (Sobradinho),Silvinho,,,normal,RSSSF
+1973-0018,Humaitá (Guará),Moisés,,,normal,RSSSF
+1973-0019,Serviço Gráfico,Celino,,,normal,RSSSF
+1973-0019,Serviço Gráfico,Tião,,,normal,RSSSF
+1973-0019,Jaguar-DF,Tita,,,normal,RSSSF
+1973-0020,Luziânia,Toninho,,,normal,RSSSF
+1973-0020,Luziânia,Palhares,,,normal,RSSSF
+1973-0020,América (Sobradinho),Nunes,,,normal,RSSSF
+1973-0020,América (Sobradinho),Silvinho,,,normal,RSSSF
+1973-0021,América (Sobradinho),Silvinho,,,normal,RSSSF
+1973-0021,América (Sobradinho),Silvinho,,,normal,RSSSF
+1973-0021,Unidos de Sobradinho,Paulinho,,,normal,RSSSF
+1973-0022,Atlético (Brazlândia),Fischer,,,normal,RSSSF
+1973-0022,Atlético (Brazlândia),Fischer,,,normal,RSSSF
+1973-0022,CEUB,Hamilton,,,normal,RSSSF
+1973-0023,Humaitá (Guará),Arleno,,,normal,RSSSF
+1973-0023,Humaitá (Guará),Júlio,,,normal,RSSSF
+1973-0023,Luziânia,Toninho,,,normal,RSSSF
+1973-0023,Luziânia,Toninho,,,normal,RSSSF
+1973-0024,Jaguar-DF,Lula,,,normal,RSSSF
+1973-0025,CEUB,Dinarte,,,normal,RSSSF
+1973-0025,CEUB,Hamilton,,,normal,RSSSF
+1973-0025,Serviço Gráfico,Lucas,,,normal,RSSSF
+1973-0026,Jaguar-DF,Lula,,,normal,RSSSF
+1973-0026,Jaguar-DF,Carlos Alberto,,,normal,RSSSF
+1973-0026,Humaitá (Guará),Vavá,,,normal,RSSSF
+1973-0026,Humaitá (Guará),Vavá,,,normal,RSSSF
+1973-0027,Atlético (Brazlândia),Luiz Félix,,,normal,RSSSF
+1973-0027,Carioca-DF,Divino,,,normal,RSSSF
+1973-0028,Relações Exteriores,Lula,,,normal,RSSSF
+1973-0029,Atlético (Brazlândia),Toninho,,,normal,RSSSF
+1973-0029,Atlético (Brazlândia),Ozias,,,normal,RSSSF
+1973-0030,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0030,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0030,Relações Exteriores,Lula,,,normal,RSSSF
+1973-0030,Carioca-DF,Chenco,,,normal,RSSSF
+1973-0031,Serviço Gráfico,Bazan,,,normal,RSSSF
+1973-0031,Humaitá (Guará),Júlio,,,normal,RSSSF
+1973-0032,Unidos de Sobradinho,Paulinho,,,normal,RSSSF
+1973-0032,Unidos de Sobradinho,Sidney,,,normal,RSSSF
+1973-0032,Unidos de Sobradinho,Maurílio,,,contra,RSSSF
+1973-0032,Unidos de Sobradinho,Wesley,,,normal,RSSSF
+1973-0032,Carioca-DF,Ronaldo,,,normal,RSSSF
+1973-0033,Jaguar-DF,Tita,,,normal,RSSSF
+1973-0033,Jaguar-DF,Tita,,,normal,RSSSF
+1973-0033,Jaguar-DF,Djalma,,,normal,RSSSF
+1973-0033,América (Sobradinho),Messias,,,normal,RSSSF
+1973-0033,América (Sobradinho),Zé Pereira,,,normal,RSSSF
+1973-0034,Luziânia,Baiê,,,normal,RSSSF
+1973-0034,Luziânia,Baiê,,,normal,RSSSF
+1973-0034,Atlético (Brazlândia),Pirombá,,,normal,RSSSF
+1973-0034,Atlético (Brazlândia),Fischer,,,normal,RSSSF
+1973-0034,Atlético (Brazlândia),Toinho,,,normal,RSSSF
+1973-0035,Serviço Gráfico,Lucas,,,normal,RSSSF
+1973-0035,Serviço Gráfico,Lucas,,,normal,RSSSF
+1973-0035,Serviço Gráfico,Bazan,,,normal,RSSSF
+1973-0035,Serviço Gráfico,Bazan,,,normal,RSSSF
+1973-0035,Serviço Gráfico,César,,,normal,RSSSF
+1973-0035,Serviço Gráfico,Fernando,,,normal,RSSSF
+1973-0036,CEUB,Paulinho,,,normal,RSSSF
+1973-0036,CEUB,Paulinho,,,normal,RSSSF
+1973-0036,CEUB,Dinarte,,,normal,RSSSF
+1973-0036,CEUB,Cid,,,normal,RSSSF
+1973-0036,CEUB,Renatinho,,,normal,RSSSF
+1973-0036,CEUB,Pedro Léo,,,normal,RSSSF
+1973-0036,Carioca-DF,Chenco,,,normal,RSSSF
+1973-0036,Carioca-DF,Baltazar,,,normal,RSSSF
+1973-0037,Humaitá (Guará),Moisés,,,normal,RSSSF
+1973-0037,Humaitá (Guará),China,,,normal,RSSSF
+1973-0037,Atlético (Brazlândia),Fischer,,,normal,RSSSF
+1973-0038,Luziânia,Ziza,,,normal,RSSSF
+1973-0038,Jaguar-DF,Ceará,,,normal,RSSSF
+1973-0038,Jaguar-DF,Tita,,,normal,RSSSF
+1973-0038,Jaguar-DF,Lula,,,normal,RSSSF
+1973-0039,Unidos de Sobradinho,Wesley,,,normal,RSSSF
+1973-0039,Unidos de Sobradinho,Carlinhos,,,normal,RSSSF
+1973-0039,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0040,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1973-0040,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0041,Serviço Gráfico,Lucas,,,normal,RSSSF
+1973-0041,Serviço Gráfico,Lucas,,,normal,RSSSF
+1973-0041,Serviço Gráfico,Melinho,,,normal,RSSSF
+1973-0041,Serviço Gráfico,Bazan,,,normal,RSSSF
+1973-0042,Luziânia,Edmar,,,normal,RSSSF
+1973-0042,Unidos de Sobradinho,Carlinhos,,,normal,RSSSF
+1973-0042,Unidos de Sobradinho,Carlinhos,,,normal,RSSSF
+1973-0042,Unidos de Sobradinho,Newton,,,normal,RSSSF
+1973-0043,CEUB,Pedro Léo,,,normal,RSSSF
+1973-0043,CEUB,Paulinho,,,normal,RSSSF
+1973-0044,CEUB,Cid,,,normal,RSSSF
+1973-0044,Humaitá (Guará),Moisés,,,normal,RSSSF
+1973-0046,Jaguar-DF,Ariston,,,normal,RSSSF
+1973-0046,Jaguar-DF,Ariston,,,normal,RSSSF
+1973-0046,Jaguar-DF,Tita,,,normal,RSSSF
+1973-0046,Jaguar-DF,Tita,,,normal,RSSSF
+1973-0046,América (Sobradinho),Evandro,,,normal,RSSSF
+1973-0047,CEUB,Renatinho,,,normal,RSSSF
+1973-0047,CEUB,Renatinho,,,normal,RSSSF
+1973-0047,CEUB,Pedro Léo,,,normal,RSSSF
+1973-0047,CEUB,Pedro Léo,,,normal,RSSSF
+1973-0047,CEUB,Cid,,,normal,RSSSF
+1973-0048,Luziânia,Hermes,,,normal,RSSSF
+1973-0049,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0050,Relações Exteriores,Lula,,,normal,RSSSF
+1973-0051,Atlético (Brazlândia),Osias,,,normal,RSSSF
+1973-0051,Atlético (Brazlândia),Dutra,,,normal,RSSSF
+1973-0053,Carioca-DF,Maurício,,,normal,RSSSF
+1973-0053,Carioca-DF,Ari,,,normal,RSSSF
+1973-0053,Carioca-DF,Ronaldo,,,normal,RSSSF
+1973-0053,Humaitá (Guará),Osvaldo,,,normal,RSSSF
+1973-0053,Humaitá (Guará),Júlio,,,normal,RSSSF
+1973-0053,Humaitá (Guará),Lord,,,normal,RSSSF
+1973-0054,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1973-0054,Relações Exteriores,Paulo César,,,normal,RSSSF
+1973-0055,Unidos de Sobradinho,Carlinhos,,,normal,RSSSF
+1973-0055,Unidos de Sobradinho,Santos,,,normal,RSSSF
+1973-0055,Humaitá (Guará),Júlio,,,normal,RSSSF
+1973-0055,Humaitá (Guará),Lord,,,normal,RSSSF
+1973-0056,Atlético (Brazlândia),Pirombá,,,normal,RSSSF
+1973-0056,Atlético (Brazlândia),Pirombá,,,normal,RSSSF
+1973-0056,Atlético (Brazlândia),Pirombá,,,normal,RSSSF
+1973-0056,Atlético (Brazlândia),Pirombá,,,normal,RSSSF
+1973-0056,América (Sobradinho),Joãozinho,,,normal,RSSSF
+1973-0058,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1973-0058,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1973-0058,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0058,Relações Exteriores,Bispo,,,normal,RSSSF
+1973-0059,Jaguar-DF,Ariston,,,normal,RSSSF
+1973-0059,Jaguar-DF,Tita,,,normal,RSSSF
+1973-0060,Carioca-DF,Newton,,,normal,RSSSF
+1973-0060,Luziânia,Toinho de Laiza,,,normal,RSSSF
+1973-0061,CEUB,Lucas,,,normal,RSSSF
+1973-0061,CEUB,Dinarte,,,normal,RSSSF
+1973-0061,CEUB,Renatinho,,,normal,RSSSF
+1973-0061,Humaitá (Guará),Lord,,,normal,RSSSF
+1973-0062,CEUB,Dinarte,,,normal,RSSSF
+1973-0062,CEUB,Paulinho,,,normal,RSSSF
+1973-0063,Luziânia,Pirombá,,,contra,RSSSF
+1973-0063,Luziânia,Hermes,,,normal,RSSSF
+1973-0063,Luziânia,Baiê,,,normal,RSSSF
+1973-0063,Atlético (Brazlândia),Toinho,,,normal,RSSSF
+1973-0064,Unidos de Sobradinho,Santos,,,normal,RSSSF
+1973-0064,Unidos de Sobradinho,Wesley,,,normal,RSSSF
+1973-0064,Unidos de Sobradinho,Litinho,,,normal,RSSSF
+1973-0065,América (Sobradinho),Zé Pereira,,,normal,RSSSF
+1973-0065,América (Sobradinho),Ferreti,,,normal,RSSSF
+1973-0065,América (Sobradinho),Messias,,,normal,RSSSF
+1973-0065,Unidos de Sobradinho,Renilson,,,normal,RSSSF
+1973-0066,Relações Exteriores,Bispo,,,normal,RSSSF
+1973-0066,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0067,Humaitá (Guará),China,,,normal,RSSSF
+1973-0067,Humaitá (Guará),China,,,normal,RSSSF
+1973-0067,Humaitá (Guará),Vavá,,,normal,RSSSF
+1973-0067,Atlético (Brazlândia),Toinho,,,normal,RSSSF
+1973-0067,Atlético (Brazlândia),Pirombá,,,normal,RSSSF
+1973-0068,América (Sobradinho),Zé Pereira,,,normal,RSSSF
+1973-0068,América (Sobradinho),Evandro,,,normal,RSSSF
+1973-0068,América (Sobradinho),Silvinho,,,normal,RSSSF
+1973-0068,Luziânia,Baiê,,,normal,RSSSF
+1973-0069,CEUB,Lucas,,,normal,RSSSF
+1973-0069,CEUB,Paulinho,,,normal,RSSSF
+1973-0069,Atlético (Brazlândia),Tio,,,normal,RSSSF
+1973-0070,Relações Exteriores,Zequinha,,,normal,RSSSF
+1973-0070,Relações Exteriores,Zequinha,,,normal,RSSSF
+1973-0070,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0070,Humaitá (Guará),China,,,normal,RSSSF
+1973-0070,Humaitá (Guará),Vavá,,,normal,RSSSF
+1973-0071,CEUB,Renatinho,,,normal,RSSSF
+1973-0071,CEUB,Lucas,,,normal,RSSSF
+1973-0072,Relações Exteriores,Zequinha,,,normal,RSSSF
+1973-0072,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0072,Relações Exteriores,Régis,,,normal,RSSSF
+1973-0072,Luziânia,Hermes,,,normal,RSSSF
+1973-0073,Humaitá (Guará),Vavá,,,normal,RSSSF
+1973-0073,América (Sobradinho),Evandro,,,normal,RSSSF
+1973-0074,Relações Exteriores,Lula,,,normal,RSSSF
+1973-0074,Unidos de Sobradinho,Carlinhos,,,normal,RSSSF
+1973-0075,Atlético (Brazlândia),Duda,,,normal,RSSSF
+1973-0075,Unidos de Sobradinho,Renilson,,,normal,RSSSF
+1973-0076,CEUB,Dinarte,,,normal,RSSSF
+1973-0076,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0077,Relações Exteriores,Humberto,,,normal,RSSSF
+1973-0077,CEUB,Paulinho,,,normal,RSSSF
+1973-0078,CEUB,Lucas,,,normal,RSSSF
+1974-0001,Humaitá (Guará),Lord,,,normal,RSSSF
+1974-0001,Humaitá (Guará),Lord,,,normal,RSSSF
+1974-0001,Humaitá (Guará),Vavá,,,normal,RSSSF
+1974-0001,Humaitá (Guará),Aderbal,,,normal,RSSSF
+1974-0001,Jaguar-DF,Jorge Luiz,,,normal,RSSSF
+1974-0002,Taguatinga,Peixoto,,,normal,RSSSF
+1974-0002,Taguatinga,Borges,,,normal,RSSSF
+1974-0003,CEUB,Dinarte,,,normal,RSSSF
+1974-0004,CEUB,Nivaldo,,,normal,RSSSF
+1974-0004,CEUB,Junior Brasília,,,normal,RSSSF
+1974-0006,Luziânia,Evaldo,,,normal,RSSSF
+1974-0006,Luziânia,Rui,,,normal,RSSSF
+1974-0006,Relações Exteriores,Maninho,,,normal,RSSSF
+1974-0006,Relações Exteriores,Valdecir,,,contra,RSSSF
+1974-0007,Humaitá (Guará),Lord,,,normal,RSSSF
+1974-0007,Humaitá (Guará),Ari,,,normal,RSSSF
+1974-0007,CEUB,Dinarte,,,normal,RSSSF
+1974-0009,CEUB,Dinarte,,,normal,RSSSF
+1974-0009,Taguatinga,Peixoto,,,normal,RSSSF
+1974-0010,Unidos de Sobradinho,Zezão,,,normal,RSSSF
+1974-0010,Unidos de Sobradinho,Nunes,,,normal,RSSSF
+1974-0010,Unidos de Sobradinho,Vino,,,normal,RSSSF
+1974-0010,Humaitá (Guará),Lord,,,normal,RSSSF
+1974-0011,Jaguar-DF,Wellington,,,normal,RSSSF
+1974-0011,Jaguar-DF,Ariston,,,normal,RSSSF
+1974-0011,Jaguar-DF,Jorge Luiz,,,normal,RSSSF
+1974-0011,Jaguar-DF,Nonoca,,,normal,RSSSF
+1974-0012,CEUB,Junior Brasília,,,normal,RSSSF
+1974-0012,CEUB,Fernando,,,normal,RSSSF
+1974-0012,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1974-0013,Jaguar-DF,Djalma,,,normal,RSSSF
+1974-0014,Humaitá (Guará),Vavá,,,normal,RSSSF
+1974-0014,Relações Exteriores,Roberto Pinto,,,normal,RSSSF
+1974-0015,Jaguar-DF,Ariston,,,normal,RSSSF
+1974-0016,Jaguar-DF,Djalma,,,normal,RSSSF
+1974-0016,Jaguar-DF,Claudinho,,,normal,RSSSF
+1974-0016,Jaguar-DF,Ariston,,,normal,RSSSF
+1974-0016,Jaguar-DF,Wellington,,,normal,RSSSF
+1974-0017,Unidos de Sobradinho,Vino,,,normal,RSSSF
+1974-0018,Unidos de Sobradinho,Nunes,,,normal,RSSSF
+1974-0018,Unidos de Sobradinho,Nunes,,,normal,RSSSF
+1974-0018,Unidos de Sobradinho,Dázio,,,normal,RSSSF
+1974-0018,Unidos de Sobradinho,Dázio,,,normal,RSSSF
+1974-0018,Unidos de Sobradinho,Marcos,,,normal,RSSSF
+1974-0018,Unidos de Sobradinho,Carlinhos,,,normal,RSSSF
+1974-0018,Unidos de Sobradinho,Vino,,,normal,RSSSF
+1974-0018,Unidos de Sobradinho,Ari,,,normal,RSSSF
+1974-0019,Jaguar-DF,Djalma,,,normal,RSSSF
+1974-0019,Jaguar-DF,Djalma,,,normal,RSSSF
+1974-0019,Jaguar-DF,Kidão,,,normal,RSSSF
+1974-0019,Jaguar-DF,Ramos,,,normal,RSSSF
+1974-0020,Taguatinga,Nemias,,,normal,RSSSF
+1974-0020,Taguatinga,Nemias,,,normal,RSSSF
+1974-0021,Taguatinga,Boy,,,normal,RSSSF
+1974-0021,Taguatinga,Boy,,,normal,RSSSF
+1974-0022,Jaguar-DF,Ariston,,,normal,RSSSF
+1974-0023,CEUB,Capela,,,normal,RSSSF
+1974-0023,CEUB,Capela,,,normal,RSSSF
+1974-0023,CEUB,Valdemar,,,normal,RSSSF
+1974-0023,CEUB,Lucas,,,normal,RSSSF
+1974-0023,CEUB,Junior Brasília,,,normal,RSSSF
+1974-0024,Jaguar-DF,Ramos,,,normal,RSSSF
+1974-0024,Jaguar-DF,Fernando,,,normal,RSSSF
+1974-0024,Jaguar-DF,Tita,,,normal,RSSSF
+1974-0025,Humaitá (Guará),Nazo,,,normal,RSSSF
+1974-0025,Humaitá (Guará),Vavá,,,normal,RSSSF
+1974-0025,Humaitá (Guará),Pedrinho,,,normal,RSSSF
+1974-0025,Humaitá (Guará),Moisés,,,normal,RSSSF
+1974-0026,CEUB,Fernando José,,,normal,RSSSF
+1974-0027,Taguatinga,Nemias,,,normal,RSSSF
+1974-0027,Taguatinga,Nemias,,,normal,RSSSF
+1974-0027,Taguatinga,Nemias,,,normal,RSSSF
+1974-0027,Taguatinga,Boy,,,normal,RSSSF
+1974-0027,Taguatinga,Boy,,,normal,RSSSF
+1974-0027,Taguatinga,Maurício,,,normal,RSSSF
+1974-0027,Relações Exteriores,Roberto Pinto,,,normal,RSSSF
+1974-0027,Relações Exteriores,Roberto Pinto,,,normal,RSSSF
+1974-0027,Relações Exteriores,Waldir,,,normal,RSSSF
+1974-0028,CEUB,Valdemar,,,normal,RSSSF
+1974-0028,CEUB,Valdemar,,,normal,RSSSF
+1974-0028,CEUB,Nenê,,,normal,RSSSF
+1974-0028,CEUB,Capela,,,normal,RSSSF
+1974-0029,Taguatinga,Nemias,,,normal,RSSSF
+1974-0029,Taguatinga,China,,,normal,RSSSF
+1974-0029,Taguatinga,Vital,,,normal,RSSSF
+1974-0030,Taguatinga,Boy,,,normal,RSSSF
+1974-0030,Taguatinga,Boy,,,normal,RSSSF
+1975-0002,Canarinho,Peba,,,normal,RSSSF
+1975-0003,CEUB,Lucas,,,normal,RSSSF
+1975-0003,CEUB,Lucas,,,normal,RSSSF
+1975-0004,Relações Exteriores,Redi,,,normal,RSSSF
+1975-0004,Relações Exteriores,Redi,,,normal,RSSSF
+1975-0004,Relações Exteriores,João Luiz,,,normal,RSSSF
+1975-0004,Humaitá (Guará),Pedrinho,,,normal,RSSSF
+1975-0005,CSU,Gizélio,,,normal,RSSSF
+1975-0005,CSU,Gizélio,,,normal,RSSSF
+1975-0006,Sobradinho,Vino,,,normal,RSSSF
+1975-0006,Sobradinho,Vino,,,normal,RSSSF
+1975-0006,Sobradinho,Litinho,,,normal,RSSSF
+1975-0006,Sobradinho,Zé Afonso,,,normal,RSSSF
+1975-0006,Canarinho,Juvêncio,,,normal,RSSSF
+1975-0006,Canarinho,Paulemiro,,,normal,RSSSF
+1975-0007,CEUB,Lucas,,,normal,RSSSF
+1975-0007,CEUB,Lucas,,,normal,RSSSF
+1975-0007,CEUB,Dinarte,,,normal,RSSSF
+1975-0007,CEUB,Cláudio,,,normal,RSSSF
+1975-0009,Brasília,Wellington,,,normal,RSSSF
+1975-0009,Brasília,Wellington,,,normal,RSSSF
+1975-0010,Sobradinho,Roberto,,,normal,RSSSF
+1975-0010,CSU,Flavinho,,,normal,RSSSF
+1975-0010,CSU,Sérgio,,,normal,RSSSF
+1975-0011,Relações Exteriores,Redi,,,normal,RSSSF
+1975-0011,Relações Exteriores,Zequinha,,,normal,RSSSF
+1975-0011,CEUB,Lucas,,,normal,RSSSF
+1975-0012,CSU,Gizélio,,,normal,RSSSF
+1975-0012,CSU,Gizélio,,,normal,RSSSF
+1975-0012,CSU,Gizélio,,,normal,RSSSF
+1975-0012,CSU,Valdecir,,,normal,RSSSF
+1975-0012,CSU,Carlos Alberto,,,normal,RSSSF
+1975-0013,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1975-0013,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1975-0013,Relações Exteriores,Balzani,,,normal,RSSSF
+1975-0013,Relações Exteriores,Jorge Luiz,,,normal,RSSSF
+1975-0013,Relações Exteriores,Zequinha,,,normal,RSSSF
+1975-0013,Canarinho,Belo,,,normal,RSSSF
+1975-0014,Sobradinho,Geraldino,,,normal,RSSSF
+1975-0014,Sobradinho,Geraldino,,,normal,RSSSF
+1975-0014,Guadalajara-DF,Messias,,,normal,RSSSF
+1975-0015,Humaitá (Guará),Elson,,,normal,RSSSF
+1975-0015,Guadalajara-DF,Durval,,,normal,RSSSF
+1975-0016,Sobradinho,Luiz Lélio,,,normal,RSSSF
+1975-0017,Canarinho,Belo,,,normal,RSSSF
+1975-0018,CSU,Gizélio,,,normal,RSSSF
+1975-0018,CSU,Carlos Alberto,,,normal,RSSSF
+1975-0018,CSU,Valdecir,,,normal,RSSSF
+1975-0018,Relações Exteriores,Jorge Luiz,,,normal,RSSSF
+1975-0018,Relações Exteriores,Murilo,,,normal,RSSSF
+1975-0019,Sobradinho,Roberto,,,normal,RSSSF
+1975-0019,Sobradinho,Tote,,,normal,RSSSF
+1975-0019,Sobradinho,Augusto,,,normal,RSSSF
+1975-0019,Sobradinho,Pebinha,,,normal,RSSSF
+1975-0019,Humaitá (Guará),Elson,,,normal,RSSSF
+1975-0019,Humaitá (Guará),Mauro César,,,normal,RSSSF
+1975-0019,Humaitá (Guará),Aloísio,,,normal,RSSSF
+1975-0019,Humaitá (Guará),Pereira,,,normal,RSSSF
+1975-0020,Guadalajara-DF,Messias,,,normal,RSSSF
+1975-0020,Relações Exteriores,Redi,,,normal,RSSSF
+1975-0021,Brasília,Toninho,,,normal,RSSSF
+1975-0021,Canarinho,Ivã,,,normal,RSSSF
+1975-0022,CEUB,Lucas,,,normal,RSSSF
+1975-0022,CSU,Carlos Alberto,,,normal,RSSSF
+1975-0023,Brasília,Vilmar,,,normal,RSSSF
+1975-0023,Brasília,Jacy,,,normal,RSSSF
+1975-0023,Humaitá (Guará),Pedrinho,,,normal,RSSSF
+1975-0023,Humaitá (Guará),Aloísio,,,normal,RSSSF
+1975-0024,CEUB,Lucas,,,normal,RSSSF
+1975-0024,CEUB,Lucas,,,normal,RSSSF
+1975-0024,CEUB,Lucas,,,normal,RSSSF
+1975-0024,CEUB,Lucas,,,normal,RSSSF
+1975-0024,CEUB,Lucas,,,normal,RSSSF
+1975-0024,CEUB,Wilson,,,normal,RSSSF
+1975-0024,CEUB,Wilson,,,normal,RSSSF
+1975-0024,Guadalajara-DF,Freitas,,,normal,RSSSF
+1975-0025,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1975-0025,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1975-0025,Relações Exteriores,Jorge Luiz,,,normal,RSSSF
+1975-0025,Sobradinho,Zé Afonso,,,normal,RSSSF
+1975-0025,Sobradinho,Zé Afonso,,,normal,RSSSF
+1975-0026,CSU,Chamas,,,normal,RSSSF
+1975-0026,CSU,Chamas,,,normal,RSSSF
+1975-0026,Canarinho,Peba,,,normal,RSSSF
+1975-0027,CSU,Chamas,,,normal,RSSSF
+1975-0027,CSU,Valdecir,,,normal,RSSSF
+1975-0027,Brasília,Robson,,,normal,RSSSF
+1975-0027,Brasília,Lindário,,,normal,RSSSF
+1975-0028,Canarinho,Antônio João,,,normal,RSSSF
+1975-0029,Sobradinho,Litinho,,,normal,RSSSF
+1975-0030,Relações Exteriores,Balzani,,,normal,RSSSF
+1975-0030,Relações Exteriores,Jorge Luiz,,,normal,RSSSF
+1975-0030,Relações Exteriores,Zequinha,,,normal,RSSSF
+1975-0030,Humaitá (Guará),Elson,,,normal,RSSSF
+1975-0031,CEUB,Lino,,,normal,RSSSF
+1975-0031,Humaitá (Guará),Júlio César,,,normal,RSSSF
+1975-0032,CSU,Chamas,,,normal,RSSSF
+1975-0032,CSU,Chamas,,,normal,RSSSF
+1975-0032,CSU,Chamas,,,normal,RSSSF
+1975-0032,CSU,Gizélio,,,normal,RSSSF
+1975-0032,CSU,Gizélio,,,normal,RSSSF
+1975-0033,Brasília,Toninho,,,normal,RSSSF
+1975-0034,Sobradinho,Tote,,,normal,RSSSF
+1975-0034,Sobradinho,Marco Antônio,,,normal,RSSSF
+1975-0034,Canarinho,Belo,,,normal,RSSSF
+1975-0035,Brasília,Jorge Luiz,,,normal,RSSSF
+1975-0035,Brasília,Capella,,,normal,RSSSF
+1975-0035,Brasília,Vilmar,,,normal,RSSSF
+1975-0035,Brasília,Bernardino,,,normal,RSSSF
+1975-0035,Brasília,Joseorge,,,normal,RSSSF
+1975-0035,Guadalajara-DF,Messias,,,normal,RSSSF
+1975-0036,Relações Exteriores,João Luiz,,,normal,RSSSF
+1975-0036,Relações Exteriores,João Luiz,,,normal,RSSSF
+1975-0036,CEUB,Dinarte,,,normal,RSSSF
+1975-0037,Humaitá (Guará),Elson,,,normal,RSSSF
+1975-0037,Humaitá (Guará),Elson,,,normal,RSSSF
+1975-0037,Canarinho,Roberto,,,normal,RSSSF
+1975-0038,CSU,Carlos Alberto,,,normal,RSSSF
+1975-0038,CSU,Carlos Alberto,,,normal,RSSSF
+1975-0038,CSU,Chamas,,,normal,RSSSF
+1975-0038,CSU,Valdecir,,,normal,RSSSF
+1975-0039,CEUB,Lino,,,normal,RSSSF
+1975-0039,Brasília,Toninho,,,normal,RSSSF
+1975-0040,Relações Exteriores,Maninho,,,normal,RSSSF
+1975-0040,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1975-0040,Relações Exteriores,Carlos Alberto,,,normal,RSSSF
+1975-0040,Canarinho,Cruzeiro,,,normal,RSSSF
+1975-0040,Canarinho,Roberto,,,normal,RSSSF
+1975-0041,Sobradinho,Zé Afonso,,,normal,RSSSF
+1975-0041,Sobradinho,Zé Afonso,,,normal,RSSSF
+1975-0041,Sobradinho,Nunes,,,normal,RSSSF
+1975-0041,Sobradinho,Nunes,,,normal,RSSSF
+1975-0041,Sobradinho,Dázio,,,normal,RSSSF
+1975-0041,Sobradinho,Dázio,,,normal,RSSSF
+1975-0041,Sobradinho,Zé Vieira,,,normal,RSSSF
+1975-0042,Relações Exteriores,Balzani,,,normal,RSSSF
+1975-0042,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1975-0042,Relações Exteriores,Maninho,,,normal,RSSSF
+1975-0042,CSU,Gizélio,,,normal,RSSSF
+1975-0043,Canarinho,Flavinho,,,normal,RSSSF
+1975-0043,Canarinho,Cruzeiro,,,normal,RSSSF
+1975-0044,Guadalajara-DF,Chiquinho,,,normal,RSSSF
+1975-0044,Guadalajara-DF,Chiquinho,,,normal,RSSSF
+1975-0044,Humaitá (Guará),Arnor,,,normal,RSSSF
+1975-0045,Sobradinho,Litinho,,,normal,RSSSF
+1975-0046,Sobradinho,Santos,,,normal,RSSSF
+1975-0047,CSU,Portela,,,normal,RSSSF
+1975-0047,CEUB,Cláudio,,,normal,RSSSF
+1975-0048,Brasília,Wellington,,,normal,RSSSF
+1975-0048,Brasília,Jovanes,,,normal,RSSSF
+1975-0048,Brasília,Bernardino,,,normal,RSSSF
+1975-0049,Relações Exteriores,Jorge Luiz,,,normal,RSSSF
+1975-0050,CSU,Carlos Alberto,,,normal,RSSSF
+1975-0050,Canarinho,Cruzeiro,,,normal,RSSSF
+1975-0051,CEUB,Fernando,,,normal,RSSSF
+1975-0051,CEUB,Fernando,,,normal,RSSSF
+1975-0051,CEUB,Fernando,,,normal,RSSSF
+1975-0051,CEUB,Fernando,,,normal,RSSSF
+1975-0051,Guadalajara-DF,Chiquinho,,,normal,RSSSF
+1975-0051,Guadalajara-DF,Chiquinho,,,normal,RSSSF
+1975-0052,Brasília,Wellington,,,normal,RSSSF
+1975-0052,Brasília,Wellington,,,normal,RSSSF
+1975-0052,Brasília,Eduardo,,,normal,RSSSF
+1975-0052,Brasília,Robson,,,normal,RSSSF
+1975-0052,Brasília,Elias,,,normal,RSSSF
+1975-0052,Brasília,Bernardino,,,normal,RSSSF
+1975-0053,Relações Exteriores,Arnaldo,,,normal,RSSSF
+1975-0053,Sobradinho,Pebinha,,,normal,RSSSF
+1976-0001,Taguatinga,Maurício,,,normal,RSSSF
+1976-0001,Taguatinga,Maurício,,,normal,RSSSF
+1976-0001,Taguatinga,Nemias,,,normal,RSSSF
+1976-0002,CEUB,Lucas,,,normal,RSSSF
+1976-0002,CEUB,Lucas,,,normal,RSSSF
+1976-0002,CEUB,Lucas,,,normal,RSSSF
+1976-0002,CEUB,Xisté,,,normal,RSSSF
+1976-0002,CEUB,Eduardo,,,normal,RSSSF
+1976-0002,CEUB,Moreirinha,,,normal,RSSSF
+1976-0003,Humaitá (Guará),Ronildo,,,normal,RSSSF
+1976-0003,Humaitá (Guará),Moisés,,,normal,RSSSF
+1976-0004,CEUB,Xisté,,,normal,RSSSF
+1976-0004,CEUB,Alencar,,,normal,RSSSF
+1976-0005,Brasília,Lindário,,,normal,RSSSF
+1976-0005,Canarinho,Peba,,,normal,RSSSF
+1976-0006,Grêmio Brasiliense,Dionísio,,,normal,RSSSF
+1976-0006,Grêmio Brasiliense,Dionísio,,,normal,RSSSF
+1976-0006,Grêmio Brasiliense,Marquinhos,,,normal,RSSSF
+1976-0006,Grêmio Brasiliense,Marquinhos,,,normal,RSSSF
+1976-0006,Grêmio Brasiliense,Luiz Carlos,,,normal,RSSSF
+1976-0006,Gama,Carlos Alberto,,,normal,RSSSF
+1976-0007,Grêmio Brasiliense,Marquinhos,,,normal,RSSSF
+1976-0007,Grêmio Brasiliense,Dionísio,,,normal,RSSSF
+1976-0008,Taguatinga,Bira,,,normal,RSSSF
+1976-0009,CEUB,Lucas,,,normal,RSSSF
+1976-0009,CEUB,Xisté,,,normal,RSSSF
+1976-0009,CEUB,Alencar,,,normal,RSSSF
+1976-0009,CEUB,Nonoca,,,normal,RSSSF
+1976-0010,Taguatinga,Bira,,,normal,RSSSF
+1976-0010,Taguatinga,Bira,,,normal,RSSSF
+1976-0010,Taguatinga,Dinarte,,,normal,RSSSF
+1976-0010,Taguatinga,Dinarte,,,normal,RSSSF
+1976-0010,Taguatinga,Douradinho,,,normal,RSSSF
+1976-0010,Canarinho,Peba,,,normal,RSSSF
+1976-0010,Canarinho,Peba,,,normal,RSSSF
+1976-0010,Canarinho,Chiquinho,,,normal,RSSSF
+1976-0011,Brasília,Renê,,,normal,RSSSF
+1976-0011,Humaitá (Guará),Moisés,,,normal,RSSSF
+1976-0011,Humaitá (Guará),Aderbal,,,normal,RSSSF
+1976-0011,Humaitá (Guará),China,,,normal,RSSSF
+1976-0012,Taguatinga,Bira,,,normal,RSSSF
+1976-0012,CEUB,Xisté,,,normal,RSSSF
+1976-0012,CEUB,Eduardo,,,normal,RSSSF
+1976-0013,Brasília,Humberto,,,normal,RSSSF
+1976-0013,Brasília,Humberto,,,normal,RSSSF
+1976-0013,Brasília,Ramalho,,,normal,RSSSF
+1976-0013,Brasília,Duda,,,normal,RSSSF
+1976-0013,Gama,Carlão,,,normal,RSSSF
+1976-0016,Brasília,Rogério,,,normal,RSSSF
+1976-0016,Grêmio Brasiliense,Léo,,,normal,RSSSF
+1976-0017,Humaitá (Guará),Aderbal,,,normal,RSSSF
+1976-0018,Grêmio Brasiliense,Dionísio,,,normal,RSSSF
+1976-0018,CEUB,Lucas,,,normal,RSSSF
+1976-0019,Flamengo (Cruzeiro),Itamar,,,normal,RSSSF
+1976-0019,Flamengo (Cruzeiro),Itamar,,,normal,RSSSF
+1976-0020,Brasília,Rogério,,,normal,RSSSF
+1976-0020,Brasília,Raimundinho,,,normal,RSSSF
+1976-0020,Brasília,Mauro,,,contra,RSSSF
+1976-0021,Flamengo (Cruzeiro),Itamar,,,normal,RSSSF
+1976-0021,Canarinho,Belo,,,normal,RSSSF
+1976-0022,CEUB,Lucas,,,normal,RSSSF
+1976-0022,CEUB,Gilbertinho,,,normal,RSSSF
+1976-0022,Humaitá (Guará),Aderbal,,,normal,RSSSF
+1976-0023,Brasília,Rogério,,,normal,RSSSF
+1976-0023,Brasília,Rogério,,,normal,RSSSF
+1976-0023,Brasília,Rogério,,,normal,RSSSF
+1976-0023,Brasília,Roberto,,,normal,RSSSF
+1976-0023,Brasília,Roberto,,,normal,RSSSF
+1976-0023,Brasília,Duda,,,normal,RSSSF
+1976-0023,Brasília,Miltão,,,contra,RSSSF
+1976-0024,Grêmio Brasiliense,Léo,,,normal,RSSSF
+1976-0024,Taguatinga,Banana,,,normal,RSSSF
+1976-0025,Grêmio Brasiliense,Dionísio,,,normal,RSSSF
+1976-0026,Humaitá (Guará),Zequinha,,,normal,RSSSF
+1976-0026,Humaitá (Guará),Aderbal -,,,normal,RSSSF
+1976-0027,Canarinho,Belo,,,normal,RSSSF
+1976-0028,CEUB,Lucas,,,normal,RSSSF
+1976-0028,CEUB,Xisté,,,normal,RSSSF
+1976-0028,Brasília,Roberto,,,normal,RSSSF
+1976-0029,Brasília,Tereso,,,normal,RSSSF
+1976-0030,Humaitá (Guará),Moisés,,,normal,RSSSF
+1976-0030,Humaitá (Guará),Moisés,,,normal,RSSSF
+1976-0030,Humaitá (Guará),Zequinha,,,normal,RSSSF
+1976-0030,Humaitá (Guará),Aderbal,,,normal,RSSSF
+1976-0030,Grêmio Brasiliense,Hamilton,,,normal,RSSSF
+1976-0030,Grêmio Brasiliense,Léo,,,normal,RSSSF
+1976-0031,CEUB,Lucas,,,normal,RSSSF
+1976-0031,CEUB,Lucas,,,normal,RSSSF
+1976-0031,CEUB,Jorge Mariano,,,normal,RSSSF
+1976-0031,CEUB,Eduardo,,,normal,RSSSF
+1976-0031,Gama,Dequinha,,,normal,RSSSF
+1976-0032,Grêmio Brasiliense,Léo,,,normal,RSSSF
+1976-0033,CEUB,Juarez,,,normal,RSSSF
+1976-0033,CEUB,Eduardo,,,normal,RSSSF
+1976-0034,Humaitá (Guará),Aderbal,,,normal,RSSSF
+1976-0034,Canarinho,Peba,,,normal,RSSSF
+1976-0034,Canarinho,Celino,,,normal,RSSSF
+1976-0035,Brasília,João Ribeiro,,,normal,RSSSF
+1976-0035,Brasília,João Ribeiro,,,normal,RSSSF
+1976-0035,Brasília,Roberto,,,normal,RSSSF
+1976-0037,Gama,Almir,,,normal,RSSSF
+1976-0038,Grêmio Brasiliense,Gonçalves,,,normal,RSSSF
+1976-0038,Grêmio Brasiliense,Pedro Léo,,,normal,RSSSF
+1976-0039,Taguatinga,Nemias,,,normal,RSSSF
+1976-0039,Taguatinga,Nemias,,,normal,RSSSF
+1976-0039,Taguatinga,Eli,,,normal,RSSSF
+1976-0039,Taguatinga,Banana,,,normal,RSSSF
+1976-0039,Canarinho,Peba,,,normal,RSSSF
+1976-0039,Canarinho,Ivã,,,normal,RSSSF
+1976-0040,CEUB,Juarez,,,normal,RSSSF
+1976-0040,CEUB,Lino,,,normal,RSSSF
+1976-0041,CEUB,Eduardo,,,normal,RSSSF
+1976-0041,CEUB,Xisté,,,normal,RSSSF
+1976-0041,Grêmio Brasiliense,Gonçalves,,,normal,RSSSF
+1976-0042,Taguatinga,Júlio César,,,normal,RSSSF
+1976-0042,Taguatinga,Nelson Martins,,,normal,RSSSF
+1976-0042,Flamengo (Cruzeiro),Alex,,,normal,RSSSF
+1976-0043,Brasília,Duda,,,normal,RSSSF
+1976-0043,Brasília,Odair,,,normal,RSSSF
+1976-0043,Humaitá (Guará),Zequinha,,,normal,RSSSF
+1976-0044,CEUB,Nicácio,,,normal,RSSSF
+1976-0044,CEUB,Nicácio,,,normal,RSSSF
+1976-0044,CEUB,Lucas,,,normal,RSSSF
+1976-0044,CEUB,Paulo Roberto,,,normal,RSSSF
+1976-0045,Grêmio Brasiliense,Marquinhos,,,normal,RSSSF
+1976-0046,Brasília,Duda,,,normal,RSSSF
+1976-0046,Brasília,Humberto,,,normal,RSSSF
+1976-0047,Humaitá (Guará),Moisés,,,normal,RSSSF
+1976-0048,Grêmio Brasiliense,Léo,,,normal,RSSSF
+1976-0048,Grêmio Brasiliense,Marquinhos,,,normal,RSSSF
+1976-0048,Gama,Jackson,,,contra,RSSSF
+1976-0048,Gama,Carlinhos,,,normal,RSSSF
+1976-0048,Gama,Carlinhos,,,normal,RSSSF
+1976-0049,Taguatinga,Maurício,,,normal,RSSSF
+1976-0050,Humaitá (Guará),Moisés,,,normal,RSSSF
+1976-0050,Humaitá (Guará),Zequinha,,,normal,RSSSF
+1976-0050,Flamengo (Cruzeiro),Júlio César,,,normal,RSSSF
+1976-0051,Taguatinga,Rui,,,normal,RSSSF
+1976-0051,Taguatinga,Rui,,,normal,RSSSF
+1976-0051,Taguatinga,Nelson Martins,,,normal,RSSSF
+1976-0051,Gama,Carlos Alberto,,,normal,RSSSF
+1976-0051,Gama,Carlos Alberto,,,normal,RSSSF
+1976-0052,Brasília,Humberto,,,normal,RSSSF
+1976-0053,Grêmio Brasiliense,Dionísio,,,normal,RSSSF
+1976-0053,Grêmio Brasiliense,Gonçalves,,,normal,RSSSF
+1976-0053,Flamengo (Cruzeiro),Zé Carlos,,,normal,RSSSF
+1976-0054,Canarinho,Toinho,,,normal,RSSSF
+1976-0054,Gama,Santana,,,normal,RSSSF
+1976-0055,Brasília,Rogério,,,normal,RSSSF
+1976-0055,Brasília,Humberto,,,normal,RSSSF
+1976-0056,Taguatinga,Maurício,,,normal,RSSSF
+1976-0057,Canarinho,Belo,,,normal,RSSSF
+1976-0057,Canarinho,Belo,,,normal,RSSSF
+1976-0057,Canarinho,Wilton,,,normal,RSSSF
+1976-0058,Canarinho,Osias,,,normal,RSSSF
+1976-0058,Humaitá (Guará),Moisés,,,normal,RSSSF
+1976-0060,Gama,Carlos Alberto,,,normal,RSSSF
+1976-0060,Flamengo (Cruzeiro),Chiquinho,,,normal,RSSSF
+1976-0061,Gama,Gabriel,,,normal,RSSSF
+1976-0061,Humaitá (Guará),Heitor,,,normal,RSSSF
+1976-0062,Taguatinga,Bira,,,normal,RSSSF
+1976-0062,Taguatinga,Elmo,,,normal,RSSSF
+1976-0062,Grêmio Brasiliense,Léo,,,normal,RSSSF
+1976-0063,Brasília,Rogério,,,normal,RSSSF
+1976-0064,Brasília,Humberto,,,normal,RSSSF
+1976-0065,Humaitá (Guará),Renildo,,,normal,RSSSF
+1976-0065,Grêmio Brasiliense,Léo,,,normal,RSSSF
+1976-0066,Brasília,Duda,,,normal,RSSSF
+1976-0066,Brasília,Rogério,,,normal,RSSSF
+1976-0066,Grêmio Brasiliense,Léo,,,normal,RSSSF
+1976-0067,Brasília,Humberto,,,normal,RSSSF
+1976-0067,Brasília,Duda,,,normal,RSSSF
+1976-0067,Brasília,Rogério,,,normal,RSSSF
+1977-0001,Canarinho,Maninho,,,normal,RSSSF
+1977-0001,Canarinho,Peba,,,normal,RSSSF
+1977-0002,Brasília,Julinho,,,normal,RSSSF
+1977-0002,Brasília,Julinho,,,normal,RSSSF
+1977-0002,Brasília,Moreirinha,,,normal,RSSSF
+1977-0002,Brasília,Assis,,,contra,RSSSF
+1977-0003,Brasília,Julinho,,,normal,RSSSF
+1977-0003,Brasília,Julinho,,,normal,RSSSF
+1977-0003,Brasília,Léo,,,normal,RSSSF
+1977-0003,Canarinho,Peba,,,normal,RSSSF
+1977-0003,Canarinho,Maninho,,,normal,RSSSF
+1977-0004,Taguatinga,Wellington,,,normal,RSSSF
+1977-0005,Bandeirante-DF,Nemias,,,normal,RSSSF
+1977-0007,Grêmio Brasiliense,Aluísio,,,normal,RSSSF
+1977-0007,Grêmio Brasiliense,Carlão,,,contra,RSSSF
+1977-0007,Gama,Gisélio,,,normal,RSSSF
+1977-0007,Gama,Zé Vieira,,,normal,RSSSF
+1977-0008,Brasília,Julinho,,,normal,RSSSF
+1977-0008,Brasília,Ney,,,normal,RSSSF
+1977-0008,Brasília,Banana,,,normal,RSSSF
+1977-0008,Brasília,Uel,,,normal,RSSSF
+1977-0009,Bandeirante-DF,Messias,,,normal,RSSSF
+1977-0009,Bandeirante-DF,Messias,,,normal,RSSSF
+1977-0009,Bandeirante-DF,Geraldo,,,normal,RSSSF
+1977-0010,Brasília,Julinho,,,normal,RSSSF
+1977-0010,Brasília,Banana,,,normal,RSSSF
+1977-0011,Canarinho,Jackson,,,normal,RSSSF
+1977-0011,Taguatinga,Elmo,,,normal,RSSSF
+1977-0012,Bandeirante-DF,Anapolino,,,normal,RSSSF
+1977-0013,Brasília,Banana,,,normal,RSSSF
+1977-0013,Brasília,Banana,,,normal,RSSSF
+1977-0013,Brasília,Banana,,,normal,RSSSF
+1977-0013,Brasília,Julinho,,,normal,RSSSF
+1977-0015,Gama,João da Mata,,,normal,RSSSF
+1977-0015,Gama,Zé Vieira,,,normal,RSSSF
+1977-0015,Gama,Adilson,,,normal,RSSSF
+1977-0015,Canarinho,Maninho,,,normal,RSSSF
+1977-0015,Canarinho,Maninho,,,normal,RSSSF
+1977-0016,Taguatinga,Piau,,,normal,RSSSF
+1977-0016,Taguatinga,Maurício,,,normal,RSSSF
+1977-0016,Taguatinga,Bira,,,normal,RSSSF
+1977-0016,Grêmio Brasiliense,Cleiton,,,normal,RSSSF
+1977-0017,Brasília,Edmar,,,normal,RSSSF
+1977-0017,Brasília,Bira,,,normal,RSSSF
+1977-0017,Brasília,Julinho,,,normal,RSSSF
+1977-0018,Canarinho,Zé Newton,,,normal,RSSSF
+1977-0018,Canarinho,Cláudio,,,normal,RSSSF
+1977-0019,Brasília,Banana,,,normal,RSSSF
+1977-0020,Gama,Lelé,,,normal,RSSSF
+1977-0021,Taguatinga,Jackson,,,normal,RSSSF
+1977-0021,Canarinho,Belo,,,normal,RSSSF
+1977-0022,Taguatinga,Jackson,,,normal,RSSSF
+1977-0022,Taguatinga,Aderbal,,,normal,RSSSF
+1977-0022,Bandeirante-DF,Esquerdinha,,,normal,RSSSF
+1977-0023,Brasília,Banana,,,normal,RSSSF
+1977-0023,Brasília,Julinho,,,normal,RSSSF
+1977-0023,Brasília,Robério,,,normal,RSSSF
+1977-0023,Canarinho,Belo,,,normal,RSSSF
+1977-0024,Grêmio Brasiliense,Edinho,,,normal,RSSSF
+1977-0026,Brasília,Moisés,,,normal,RSSSF
+1977-0026,Brasília,Zé Wilson,,,contra,RSSSF
+1977-0026,Brasília,Bira,,,normal,RSSSF
+1977-0026,Brasília,Julinho,,,normal,RSSSF
+1977-0027,Canarinho,Belo,,,normal,RSSSF
+1977-0027,Canarinho,Belo,,,normal,RSSSF
+1977-0027,Canarinho,Jackson,,,normal,RSSSF
+1977-0027,Canarinho,Maninho,,,normal,RSSSF
+1977-0027,Gama,Lelé,,,normal,RSSSF
+1977-0028,Grêmio Brasiliense,Kidão,,,normal,RSSSF
+1977-0028,Grêmio Brasiliense,Aloísio,,,normal,RSSSF
+1977-0028,Bandeirante-DF,Jorginho,,,normal,RSSSF
+1977-0029,Canarinho,Peba,,,normal,RSSSF
+1977-0029,Canarinho,Bolinha,,,normal,RSSSF
+1977-0029,Canarinho,Belo,,,normal,RSSSF
+1977-0029,Grêmio Brasiliense,Edu,,,normal,RSSSF
+1977-0030,Brasília,Julinho,,,normal,RSSSF
+1977-0030,Brasília,Julinho,,,normal,RSSSF
+1977-0030,Brasília,Banana,,,normal,RSSSF
+1977-0031,Bandeirante-DF,Mundinho,,,normal,RSSSF
+1977-0031,Bandeirante-DF,Paraibinha,,,normal,RSSSF
+1977-0031,Canarinho,Maninho,,,normal,RSSSF
+1977-0032,Brasília,Moreirinha,,,normal,RSSSF
+1977-0032,Brasília,Bira,,,normal,RSSSF
+1977-0032,Brasília,Banana,,,normal,RSSSF
+1977-0032,Taguatinga,Wellington,,,normal,RSSSF
+1977-0033,Bandeirante-DF,Zecão,,,normal,RSSSF
+1977-0033,Taguatinga,Vala,,,normal,RSSSF
+1977-0034,Brasília,Julinho,,,normal,RSSSF
+1977-0034,Brasília,Julinho,,,normal,RSSSF
+1977-0034,Brasília,Banana,,,normal,RSSSF
+1977-0036,Brasília,Julinho,,,normal,RSSSF
+1977-0036,Bandeirante-DF,Zecão,,,normal,RSSSF
+1978-0002,Taguatinga,Elmo,,,normal,RSSSF
+1978-0002,Sobradinho,Marco Antônio,,,normal,RSSSF
+1978-0003,Brasília,Edmar,28,,normal,RSSSF
+1978-0004,Guará,Wellington,,,normal,RSSSF
+1978-0004,Guará,Boni,,,normal,RSSSF
+1978-0004,Guará,Wilson,,,normal,RSSSF
+1978-0005,Gama,Santana,,,normal,RSSSF
+1978-0006,Brasília,Péricles,,,normal,RSSSF
+1978-0006,Brasília,Péricles,,,normal,RSSSF
+1978-0006,Brasília,Albeneir,,,normal,RSSSF
+1978-0006,Brasília,Banana,,,normal,RSSSF
+1978-0006,Brasília,Raimundinho,,,normal,RSSSF
+1978-0006,Brasília,Nei,,,normal,RSSSF
+1978-0007,Gama,Manoel Silva,88,,normal,RSSSF
+1978-0008,Grêmio Brasiliense,Cláudio,21,,normal,RSSSF
+1978-0008,Bandeirante-DF,Aloysio,27,,normal,RSSSF
+1978-0011,Gama,Cláudio,,,normal,RSSSF
+1978-0011,Brasília,Albeneir,,,normal,RSSSF
+1978-0012,Taguatinga,Maurício,,,normal,RSSSF
+1978-0012,Grêmio Brasiliense,Coutinho,,,normal,RSSSF
+1978-0015,Bandeirante-DF,China,,,normal,RSSSF
+1978-0015,Sobradinho,Aderbal,,,normal,RSSSF
+1978-0015,Sobradinho,Tote,,,normal,RSSSF
+1978-0016,Brasília,Péricles,,,normal,RSSSF
+1978-0016,Brasília,Péricles,,,normal,RSSSF
+1978-0016,Brasília,Albeneir,,,normal,RSSSF
+1978-0016,Brasília,Nei,,,normal,RSSSF
+1978-0017,Brasília,Banana,47,,normal,RSSSF
+1978-0017,Brasília,Edmar,61,,normal,RSSSF
+1978-0018,Gama,Careca,,,normal,RSSSF
+1978-0018,Gama,Alves,,,normal,RSSSF
+1978-0018,Grêmio Brasiliense,Cláudio,,,normal,RSSSF
+1978-0019,Taguatinga,Paulo Hermes,81,,normal,RSSSF
+1978-0019,Taguatinga,Hilton,89,,normal,RSSSF
+1978-0020,Brasília,Edmar,,,normal,RSSSF
+1978-0020,Brasília,Edmar,,,normal,RSSSF
+1978-0020,Brasília,Edmar,,,normal,RSSSF
+1978-0021,Gama,Santana,,,normal,RSSSF
+1978-0021,Taguatinga,Marquinhos,,,normal,RSSSF
+1978-0022,Sobradinho,Aderbal,,,normal,RSSSF
+1978-0022,Taguatinga,Peba,,,normal,RSSSF
+1978-0022,Taguatinga,Hilton,,,normal,RSSSF
+1978-0023,Gama,Niltinho,,,normal,RSSSF
+1978-0024,Brasília,Emerson,,,normal,RSSSF
+1978-0024,Brasília,Emerson,,,normal,RSSSF
+1978-0024,Bandeirante-DF,Vanderlei,,,normal,RSSSF
+1978-0025,Guará,Guilherme,,,normal,RSSSF
+1978-0025,Guará,Wellington,,,normal,RSSSF
+1978-0026,Sobradinho,Zé Afonso,,,normal,RSSSF
+1978-0026,Brasília,Péricles,,,normal,RSSSF
+1978-0026,Brasília,Péricles,,,normal,RSSSF
+1978-0026,Brasília,Edmar,,,normal,RSSSF
+1978-0026,Brasília,Edmar,,,normal,RSSSF
+1978-0026,Brasília,Banana,,,normal,RSSSF
+1978-0026,Brasília,Nei,,,normal,RSSSF
+1978-0028,Grêmio Brasiliense,Cláudio,,,normal,RSSSF
+1978-0028,Grêmio Brasiliense,Cláudio,,,normal,RSSSF
+1978-0028,Bandeirante-DF,Capella,,,normal,RSSSF
+1978-0029,Gama,Niltinho,,,normal,RSSSF
+1978-0029,Gama,Niltinho,,,normal,RSSSF
+1978-0030,Brasília,Banana,,,normal,RSSSF
+1978-0030,Brasília,Raimundinho,,,normal,RSSSF
+1978-0031,Grêmio Brasiliense,Luiz Carlos,,,normal,RSSSF
+1978-0031,Grêmio Brasiliense,Jackson,,,normal,RSSSF
+1978-0031,Sobradinho,Aderbal,,,normal,RSSSF
+1978-0031,Sobradinho,Marco Antônio,,,normal,RSSSF
+1978-0032,Bandeirante-DF,Carlos,,,normal,RSSSF
+1978-0032,Bandeirante-DF,Carlos,,,normal,RSSSF
+1978-0032,Bandeirante-DF,Aloysio,,,normal,RSSSF
+1978-0032,Bandeirante-DF,China,,,normal,RSSSF
+1978-0033,Gama,Manoel Ferreira,,,normal,RSSSF
+1978-0033,Gama,Uel,,,normal,RSSSF
+1978-0033,Gama,Niltinho,,,normal,RSSSF
+1978-0033,Taguatinga,Lindário,,,normal,RSSSF
+1978-0034,Sobradinho,Marco Antônio,,,normal,RSSSF
+1978-0035,Gama,Roldão,,,normal,RSSSF
+1978-0035,Brasília,Péricles,,,normal,RSSSF
+1978-0035,Brasília,Banana,,,normal,RSSSF
+1978-0036,Taguatinga,Zé Vieira,,,normal,RSSSF
+1978-0036,Grêmio Brasiliense,Jackson,,,normal,RSSSF
+1978-0037,Sobradinho,Baduca,,,normal,RSSSF
+1978-0037,Bandeirante-DF,Messias,,,normal,RSSSF
+1978-0037,Bandeirante-DF,Messias,,,normal,RSSSF
+1978-0037,Bandeirante-DF,Vanderlei,,,normal,RSSSF
+1978-0037,Bandeirante-DF,Vanderlei,,,normal,RSSSF
+1978-0039,Brasília,Edmar,,,normal,RSSSF
+1978-0039,Brasília,Nei,,,normal,RSSSF
+1978-0039,Grêmio Brasiliense,Cláudio,,,normal,RSSSF
+1978-0039,Grêmio Brasiliense,Cláudio,,,normal,RSSSF
+1978-0040,Brasília,Péricles,,,normal,RSSSF
+1978-0040,Brasília,Albeneir,,,normal,RSSSF
+1978-0041,Gama,Júlio,,,normal,RSSSF
+1978-0041,Grêmio Brasiliense,Chiquinho,,,normal,RSSSF
+1978-0042,Bandeirante-DF,Capella,,,normal,RSSSF
+1978-0042,Bandeirante-DF,Vanderlei,,,normal,RSSSF
+1978-0042,Taguatinga,Warlan,,,normal,RSSSF
+1978-0043,Taguatinga,Peba,,,normal,RSSSF
+1978-0044,Brasília,Edmar,,,normal,RSSSF
+1978-0044,Brasília,Nei,,,normal,RSSSF
+1978-0044,Brasília,Luizinho,,,normal,RSSSF
+1978-0045,Gama,Roldão,,,normal,RSSSF
+1978-0045,Gama,Carlão,,,normal,RSSSF
+1978-0045,Guará,Wellington,,,normal,RSSSF
+1978-0045,Guará,Guilherme,,,normal,RSSSF
+1978-0047,Brasília,Nei,,,normal,RSSSF
+1978-0048,Guará,Rafael,,,normal,RSSSF
+1979-0001,Guará,Ivonildo,,,normal,RSSSF
+1979-0002,Brasília,Banana,,,normal,RSSSF
+1979-0002,Brasília,Banana,,,normal,RSSSF
+1979-0002,Brasília,Julinho,,,normal,RSSSF
+1979-0003,Sobradinho,Rafael,,,normal,RSSSF
+1979-0003,Sobradinho,Maurício,,,normal,RSSSF
+1979-0003,Sobradinho,Careca,,,normal,RSSSF
+1979-0004,Bandeirante-DF,Aguinaldo,,,normal,RSSSF
+1979-0005,Gama,Péricles,,,normal,RSSSF
+1979-0005,Gama,Péricles,,,normal,RSSSF
+1979-0005,Brasília,Edmar,,,normal,RSSSF
+1979-0006,Taguatinga,Moreirinha,,,normal,RSSSF
+1979-0006,Taguatinga,Moreirinha,,,normal,RSSSF
+1979-0006,Taguatinga,Léo,,,normal,RSSSF
+1979-0006,Sobradinho,Pebinha,,,normal,RSSSF
+1979-0007,Brasília,Julinho,,,normal,RSSSF
+1979-0008,Gama,Péricles,,,normal,RSSSF
+1979-0008,Taguatinga,Zé Vieira,,,normal,RSSSF
+1979-0008,Taguatinga,Zé Vieira,,,normal,RSSSF
+1979-0010,Gama,Careca,,,normal,RSSSF
+1979-0010,Bandeirante-DF,Aloísio,,,normal,RSSSF
+1979-0010,Bandeirante-DF,Aloísio,,,normal,RSSSF
+1979-0010,Bandeirante-DF,Aloísio,,,normal,RSSSF
+1979-0011,Sobradinho,Eduir,,,normal,RSSSF
+1979-0011,Guará,Belo,,,normal,RSSSF
+1979-0011,Guará,Belo,,,normal,RSSSF
+1979-0012,Brasília,Edmar,,,normal,RSSSF
+1979-0012,Brasília,Banana,,,normal,RSSSF
+1979-0013,Guará,Remo,,,normal,RSSSF
+1979-0014,Brasília,Luisinho,,,normal,RSSSF
+1979-0015,Taguatinga,Moreirinha,,,normal,RSSSF
+1979-0015,Bandeirante-DF,Cláudio,,,normal,RSSSF
+1979-0015,Bandeirante-DF,Gilberto,,,normal,RSSSF
+1979-0016,Brasília,Luiz Carlos,,,normal,RSSSF
+1979-0017,Gama,Péricles,,,normal,RSSSF
+1979-0019,Guará,Piau,,,normal,RSSSF
+1979-0019,Bandeirante-DF,Mundinho,,,normal,RSSSF
+1979-0020,Gama,Péricles,,,normal,RSSSF
+1979-0020,Gama,Péricles,,,normal,RSSSF
+1979-0020,Gama,Niltinho,,,normal,RSSSF
+1979-0020,Gama,Robertinho,,,normal,RSSSF
+1979-0020,Brasília,Edmar,,,normal,RSSSF
+1979-0020,Brasília,Julinho,,,normal,RSSSF
+1979-0021,Taguatinga,Léo,,,normal,RSSSF
+1979-0021,Taguatinga,Zé Vieira,,,normal,RSSSF
+1979-0022,Guará,Xavier,,,normal,RSSSF
+1979-0022,Guará,Jânio,,,normal,RSSSF
+1979-0022,Brasília,Julinho,,,normal,RSSSF
+1979-0022,Brasília,Ney,,,normal,RSSSF
+1979-0022,Brasília,Banana,,,normal,RSSSF
+1979-0023,Gama,Santana,,,normal,RSSSF
+1979-0023,Gama,Robertinho,,,normal,RSSSF
+1979-0024,Sobradinho,Zé Afonso,,,normal,RSSSF
+1979-0024,Bandeirante-DF,Moisés,,,normal,RSSSF
+1979-0024,Bandeirante-DF,Aloísio,,,normal,RSSSF
+1979-0025,Guará,Ricardo,,,normal,RSSSF
+1979-0025,Sobradinho,Careca,,,normal,RSSSF
+1979-0025,Sobradinho,Rafael,,,normal,RSSSF
+1979-0026,Gama,Fantato,,,normal,RSSSF
+1979-0026,Gama,Roldão,,,normal,RSSSF
+1979-0027,Brasília,Ney,,,normal,RSSSF
+1979-0027,Brasília,Ney,,,normal,RSSSF
+1979-0027,Brasília,Julinho,,,normal,RSSSF
+1979-0028,Gama,Fantato,,,normal,RSSSF
+1979-0028,Gama,Fantato,,,normal,RSSSF
+1979-0028,Guará,Belo,,,normal,RSSSF
+1979-0028,Guará,Boni,,,normal,RSSSF
+1979-0029,Brasília,Luiz Carlos,,,normal,RSSSF
+1979-0029,Brasília,Ney,,,normal,RSSSF
+1979-0030,Taguatinga,Nilson,,,normal,RSSSF
+1979-0030,Taguatinga,Warlan,,,normal,RSSSF
+1979-0031,Sobradinho,Baduca,,,normal,RSSSF
+1979-0031,Sobradinho,Zé Afonso,,,normal,RSSSF
+1979-0031,Bandeirante-DF,Messias,,,normal,RSSSF
+1979-0032,Brasília,Julinho,,,normal,RSSSF
+1979-0032,Brasília,Julinho,,,normal,RSSSF
+1979-0032,Brasília,Banana,,,normal,RSSSF
+1979-0033,Gama,Fantato,,,normal,RSSSF
+1979-0033,Taguatinga,Wilton,,,normal,RSSSF
+1979-0034,Gama,Fantato,,,normal,RSSSF
+1979-0034,Gama,Péricles,,,normal,RSSSF
+1979-0034,Gama,Roldão,,,normal,RSSSF
+1979-0034,Gama,Robertinho,,,normal,RSSSF
+1979-0034,Guará,Piau,,,normal,RSSSF
+1979-0035,Sobradinho,Zé Afonso,,,normal,RSSSF
+1979-0035,Brasília,Banana,,,normal,RSSSF
+1979-0036,Taguatinga,Dario,,,normal,RSSSF
+1979-0036,Taguatinga,Warlan,,,normal,RSSSF
+1979-0036,Bandeirante-DF,Messias,,,normal,RSSSF
+1979-0036,Bandeirante-DF,Wanner/OG,,,normal,RSSSF
+1979-0037,Guará,Rafael,,,normal,RSSSF
+1979-0037,Guará,Rafael,,,normal,RSSSF
+1979-0037,Guará,Antônio Carlos,,,normal,RSSSF
+1979-0037,Taguatinga,Elmo,,,normal,RSSSF
+1979-0038,Gama,Fantato,,,normal,RSSSF
+1979-0038,Gama,Péricles,,,normal,RSSSF
+1979-0038,Sobradinho,Gaúcho,,,normal,RSSSF
+1979-0040,Guará,Antônio Carlos,,,normal,RSSSF
+1979-0041,Gama,Fantato,,,normal,RSSSF
+1979-0041,Gama,Fantato,,,normal,RSSSF
+1979-0041,Gama,Santana,,,normal,RSSSF
+1979-0041,Gama,Manoel Ferreira,,,normal,RSSSF
+1979-0041,Bandeirante-DF,Aloísio,,,normal,RSSSF
+1979-0042,Brasília,Edmar,,,normal,RSSSF
+1979-0043,Guará,Dionísio,,,normal,RSSSF
+1979-0043,Guará,Dionísio,,,normal,RSSSF
+1979-0043,Bandeirante-DF,Vanderlei,,,normal,RSSSF
+1979-0044,Sobradinho,Zé Afonso,,,normal,RSSSF
+1979-0046,Gama,Robertinho,,,normal,RSSSF
+1979-0047,Brasília,William,,,normal,RSSSF
+1979-0047,Gama,Péricles,,,normal,RSSSF
+1979-0047,Gama,Péricles,,,normal,RSSSF
+1980-0001,Sobradinho,Júlio,,,normal,RSSSF
+1980-0001,Bandeirante-DF,China,,,normal,RSSSF
+1980-0002,Brasília,Albeneir,,,normal,RSSSF
+1980-0002,Brasília,Aloísio,,,normal,RSSSF
+1980-0003,Taguatinga,Careca,,,normal,RSSSF
+1980-0003,Taguatinga,Peba,,,normal,RSSSF
+1980-0003,Taguatinga,Piau,,,normal,RSSSF
+1980-0004,Gama,Fantato,,,normal,RSSSF
+1980-0004,Gama,Fantato,,,normal,RSSSF
+1980-0004,Gama,Roldão,,,normal,RSSSF
+1980-0005,Brasília,William,,,normal,RSSSF
+1980-0007,Comercial (Planaltina),Nicácio,,,normal,RSSSF
+1980-0007,Tiradentes-DF,Vicente Biônico,,,normal,RSSSF
+1980-0008,Guará,Ivonildo,,,normal,RSSSF
+1980-0008,Ceilândia,Risadinha,,,normal,RSSSF
+1980-0009,Gama,Manoel Ferreira,,,normal,RSSSF
+1980-0009,Gama,Fantato,,,normal,RSSSF
+1980-0009,Gama,Lino,,,normal,RSSSF
+1980-0010,Comercial (Planaltina),Nicácio,,,normal,RSSSF
+1980-0010,Brasília,Albeneir,,,normal,RSSSF
+1980-0011,Ceilândia,Zé Carlos,,,normal,RSSSF
+1980-0011,Ceilândia,Messias,,,normal,RSSSF
+1980-0011,Bandeirante-DF,China,,,normal,RSSSF
+1980-0012,Guará,Ivonildo,,,normal,RSSSF
+1980-0012,Guará,Ivonildo,,,normal,RSSSF
+1980-0013,Ceilândia,Messias,,,normal,RSSSF
+1980-0014,Brasília,Albeneir,,,normal,RSSSF
+1980-0014,Brasília,Albeneir,,,normal,RSSSF
+1980-0015,Comercial (Planaltina),Nidion,,,normal,RSSSF
+1980-0015,Comercial (Planaltina),Nicácio,,,normal,RSSSF
+1980-0015,Comercial (Planaltina),Dionísio,,,normal,RSSSF
+1980-0015,Comercial (Planaltina),Dionísio,,,normal,RSSSF
+1980-0015,Bandeirante-DF,Cláudio,,,normal,RSSSF
+1980-0016,Guará,Sérgio Santos,,,normal,RSSSF
+1980-0016,Guará,Paulo Frederico,,,contra,RSSSF
+1980-0016,Gama,Fantato,,,normal,RSSSF
+1980-0016,Gama,Fantato,,,normal,RSSSF
+1980-0017,Tiradentes-DF,Vicente Biônico,,,normal,RSSSF
+1980-0017,Tiradentes-DF,Renato César,,,normal,RSSSF
+1980-0017,Tiradentes-DF,Edmar,,,normal,RSSSF
+1980-0017,Tiradentes-DF,Dedinho,,,normal,RSSSF
+1980-0017,Taguatinga,Carlos Euzébio,,,normal,RSSSF
+1980-0017,Taguatinga,Careca,,,normal,RSSSF
+1980-0018,Brasília,Sídnei,,,normal,RSSSF
+1980-0018,Brasília,Rogério Macedo,,,normal,RSSSF
+1980-0018,Brasília,Wander,,,normal,RSSSF
+1980-0019,Guará,Gilberto,,,normal,RSSSF
+1980-0019,Guará,Gilberto,,,normal,RSSSF
+1980-0019,Guará,Éder,,,normal,RSSSF
+1980-0019,Comercial (Planaltina),Nicácio,,,normal,RSSSF
+1980-0020,Gama,Lino,,,normal,RSSSF
+1980-0020,Gama,Lino,,,normal,RSSSF
+1980-0020,Gama,Fantato,,,normal,RSSSF
+1980-0021,Sobradinho,Roberto,,,normal,RSSSF
+1980-0021,Tiradentes-DF,Renato César,,,normal,RSSSF
+1980-0022,Taguatinga,Careca,,,normal,RSSSF
+1980-0022,Taguatinga,Gilberto,,,normal,RSSSF
+1980-0023,Guará,Éder,,,normal,RSSSF
+1980-0023,Brasília,Marquinhos,,,normal,RSSSF
+1980-0024,Ceilândia,Marquinhos,,,normal,RSSSF
+1980-0024,Ceilândia,Zé Carlos,,,normal,RSSSF
+1980-0024,Comercial (Planaltina),Nidion,,,normal,RSSSF
+1980-0025,Tiradentes-DF,Léo,,,normal,RSSSF
+1980-0025,Tiradentes-DF,Vicente,,,normal,RSSSF
+1980-0025,Bandeirante-DF,China,,,normal,RSSSF
+1980-0026,Brasília,William,,,normal,RSSSF
+1980-0026,Brasília,William,,,normal,RSSSF
+1980-0026,Brasília,Wander,,,normal,RSSSF
+1980-0026,Brasília,Luisinho,,,normal,RSSSF
+1980-0026,Brasília,Rogério Macedo,,,normal,RSSSF
+1980-0026,Brasília,Aloísio,,,normal,RSSSF
+1980-0028,Sobradinho,Dino,,,normal,RSSSF
+1980-0028,Guará,Gilberto,,,normal,RSSSF
+1980-0029,Gama,Boni,,,normal,RSSSF
+1980-0029,Gama,Boni,,,normal,RSSSF
+1980-0029,Gama,Boni,,,normal,RSSSF
+1980-0029,Gama,Lino,,,normal,RSSSF
+1980-0029,Gama,Fantato,,,normal,RSSSF
+1980-0029,Bandeirante-DF,Esquerdinha,,,normal,RSSSF
+1980-0030,Ceilândia,Messias,,,normal,RSSSF
+1980-0030,Sobradinho,Júlio,,,normal,RSSSF
+1980-0031,Guará,Éder,,,normal,RSSSF
+1980-0031,Guará,Éder,,,normal,RSSSF
+1980-0031,Guará,Barão,,,normal,RSSSF
+1980-0031,Guará,Maurício Pradera,,,normal,RSSSF
+1980-0031,Tiradentes-DF,Vicente Biônico,,,normal,RSSSF
+1980-0031,Tiradentes-DF,Vicente Biônico,,,normal,RSSSF
+1980-0031,Tiradentes-DF,Edmar,,,normal,RSSSF
+1980-0032,Comercial (Planaltina),Eduir,,,normal,RSSSF
+1980-0033,Brasília,Wander,,,normal,RSSSF
+1980-0033,Brasília,Wander,,,normal,RSSSF
+1980-0034,Comercial (Planaltina),Nicácio,,,normal,RSSSF
+1980-0034,Comercial (Planaltina),Magela,,,normal,RSSSF
+1980-0034,Sobradinho,Arildo,,,normal,RSSSF
+1980-0034,Sobradinho,Dino,,,normal,RSSSF
+1980-0035,Gama,Lino,,,normal,RSSSF
+1980-0035,Gama,Lino,,,normal,RSSSF
+1980-0035,Gama,Fantato,,,normal,RSSSF
+1980-0036,Guará,Cleiton,,,normal,RSSSF
+1980-0037,Brasília,Vieira,,,contra,RSSSF
+1980-0037,Brasília,Marquinhos,,,normal,RSSSF
+1980-0037,Brasília,Rogério Macedo,,,normal,RSSSF
+1980-0037,Brasília,Wander,,,normal,RSSSF
+1980-0037,Brasília,Aloísio,,,normal,RSSSF
+1980-0038,Gama,Fantato,,,normal,RSSSF
+1980-0038,Taguatinga,Wilton,,,normal,RSSSF
+1980-0039,Guará,Ivonildo,,,normal,RSSSF
+1980-0039,Guará,Ivonildo,,,normal,RSSSF
+1980-0039,Guará,Clayton,,,normal,RSSSF
+1980-0039,Comercial (Planaltina),Nicácio,,,normal,RSSSF
+1980-0040,Sobradinho,Renê,,,normal,RSSSF
+1980-0041,Guará,Jânio,,,normal,RSSSF
+1980-0041,Guará,Sérgio Santos,,,normal,RSSSF
+1980-0042,Gama,Lino,,,normal,RSSSF
+1980-0042,Gama,Lino,,,normal,RSSSF
+1980-0042,Gama,Nêgo,,,normal,RSSSF
+1980-0042,Gama,Nêgo,,,normal,RSSSF
+1980-0042,Gama,Fantato,,,normal,RSSSF
+1980-0042,Gama,Fantato,,,normal,RSSSF
+1980-0042,Gama,Manoel Ferreira,,,normal,RSSSF
+1980-0043,Sobradinho,Jansen,,,normal,RSSSF
+1980-0043,Sobradinho,Arildo,,,normal,RSSSF
+1980-0045,Ceilândia,Zé Vieira,,,normal,RSSSF
+1980-0045,Ceilândia,Zé Vieira,,,normal,RSSSF
+1980-0046,Comercial (Planaltina),Paulo,,,normal,RSSSF
+1980-0046,Gama,Fantato,,,normal,RSSSF
+1980-0048,Sobradinho,Serginho,,,normal,RSSSF
+1980-0049,Brasília,Marquinhos,,,normal,RSSSF
+1980-0049,Brasília,Rogério Macedo,,,normal,RSSSF
+1980-0049,Brasília,Wander,,,normal,RSSSF
+1980-0049,Brasília,Albeneir,,,normal,RSSSF
+1980-0049,Brasília,Aloísio,,,normal,RSSSF
+1980-0050,Guará,Éder,,,normal,RSSSF
+1980-0051,Gama,Fantato,,,normal,RSSSF
+1980-0051,Gama,Fantato,,,normal,RSSSF
+1980-0051,Gama,Fantato,,,normal,RSSSF
+1980-0051,Tiradentes-DF,Renato César,,,normal,RSSSF
+1980-0053,Tiradentes-DF,Vicente Biônico,,,normal,RSSSF
+1980-0055,Ceilândia,Messias,,,normal,RSSSF
+1980-0055,Ceilândia,Adilson,,,normal,RSSSF
+1980-0055,Bandeirante-DF,Osmar,,,normal,RSSSF
+1980-0055,Bandeirante-DF,Mota,,,normal,RSSSF
+1980-0056,Sobradinho,Júlio,,,normal,RSSSF
+1980-0056,Comercial (Planaltina),Nicácio,,,normal,RSSSF
+1980-0057,Brasília,Aloísio,,,normal,RSSSF
+1980-0057,Brasília,Alencar,,,normal,RSSSF
+1980-0057,Brasília,Albeneir,,,normal,RSSSF
+1980-0057,Ceilândia,Adilson,,,normal,RSSSF
+1980-0058,Gama,Luís Carlos,,,normal,RSSSF
+1980-0059,Taguatinga,Paulo Souza,,,normal,RSSSF
+1980-0059,Taguatinga,Paulo Souza,,,normal,RSSSF
+1980-0059,Taguatinga,Paulo Souza,,,normal,RSSSF
+1980-0060,Tiradentes-DF,Vicente Biônico,,,normal,RSSSF
+1980-0061,Brasília,William,,,normal,RSSSF
+1980-0061,Brasília,Rogério Macedo,,,normal,RSSSF
+1980-0061,Brasília,Nando,,,normal,RSSSF
+1980-0061,Tiradentes-DF,Renato César,,,normal,RSSSF
+1980-0062,Gama,Lino,,,normal,RSSSF
+1980-0063,Comercial (Planaltina),Paulo,,,normal,RSSSF
+1980-0065,Gama,Lino,,,normal,RSSSF
+1980-0065,Gama,Lino,,,normal,RSSSF
+1980-0065,Gama,Lino,,,normal,RSSSF
+1980-0065,Sobradinho,Júlio,,,normal,RSSSF
+1980-0066,Taguatinga,Wilton,,,normal,RSSSF
+1980-0066,Taguatinga,Peba,,,normal,RSSSF
+1980-0066,Taguatinga,Passarela,,,contra,RSSSF
+1980-0066,Bandeirante-DF,Mota,,,normal,RSSSF
+1980-0066,Bandeirante-DF,Edmundo,,,normal,RSSSF
+1980-0067,Comercial (Planaltina),Eduir,,,normal,RSSSF
+1980-0067,Brasília,Albeneir,,,normal,RSSSF
+1980-0067,Brasília,Albeneir,,,normal,RSSSF
+1980-0067,Brasília,Luizinho,,,normal,RSSSF
+1980-0068,Tiradentes-DF,Renato César,,,normal,RSSSF
+1980-0069,Comercial (Planaltina),Paulo,,,normal,RSSSF
+1980-0069,Comercial (Planaltina),Mário Cesar,,,normal,RSSSF
+1980-0069,Tiradentes-DF,Renato César,,,normal,RSSSF
+1980-0071,Bandeirante-DF,Mota,,,normal,RSSSF
+1980-0073,Brasília,Aloísio,,,normal,RSSSF
+1980-0073,Brasília,Albeneir,,,normal,RSSSF
+1980-0074,Brasília,Afonso,,,normal,RSSSF
+1980-0074,Brasília,Afonso,,,normal,RSSSF
+1980-0074,Brasília,Afonso,,,normal,RSSSF
+1980-0074,Brasília,Afonso,,,normal,RSSSF
+1980-0074,Brasília,Wander,,,normal,RSSSF
+1980-0074,Tiradentes-DF,Vicente Biônico,,,normal,RSSSF
+1980-0075,Gama,Manoel Ferreira,,,normal,RSSSF
+1980-0075,Gama,Manoel Ferreira,,,normal,RSSSF
+1980-0075,Gama,Lino,,,normal,RSSSF
+1980-0076,Taguatinga,Wilton,,,normal,RSSSF
+1980-0077,Sobradinho,Morais,,,normal,RSSSF
+1980-0077,Sobradinho,Morais,,,normal,RSSSF
+1980-0077,Sobradinho,Tico,,,normal,RSSSF
+1980-0077,Sobradinho,Serginho,,,normal,RSSSF
+1980-0077,Sobradinho,Quincas,,,normal,RSSSF
+1980-0078,Brasília,William,,,normal,RSSSF
+1980-0078,Brasília,William,,,normal,RSSSF
+1980-0078,Brasília,Wander,,,normal,RSSSF
+1980-0078,Brasília,Albeneir,,,normal,RSSSF
+1980-0078,Brasília,Aloísio,,,normal,RSSSF
+1980-0079,Gama,Lino,,,normal,RSSSF
+1980-0079,Gama,Lino,,,normal,RSSSF
+1980-0079,Gama,Fantato,,,normal,RSSSF
+1980-0079,Gama,Fantato,,,normal,RSSSF
+1980-0079,Gama,Boni,,,normal,RSSSF
+1980-0080,Comercial (Planaltina),Edu,,,normal,RSSSF
+1980-0080,Taguatinga,Gilberto,,,contra,RSSSF
+1980-0080,Taguatinga,Aldair,,,normal,RSSSF
+1980-0081,Guará,Luiz Fernando,,,normal,RSSSF
+1980-0082,Brasília,William,,,normal,RSSSF
+1980-0083,Guará,Ivonildo,,,normal,RSSSF
+1980-0083,Guará,Jânio,,,normal,RSSSF
+1980-0083,Tiradentes-DF,Maurício,,,normal,RSSSF
+1980-0084,Sobradinho,Jansen,,,normal,RSSSF
+1980-0085,Gama,Lino,,,normal,RSSSF
+1980-0086,Gama,Fantato,,,normal,RSSSF
+1980-0086,Gama,Fantato,,,normal,RSSSF
+1980-0086,Gama,Marcelo,,,normal,RSSSF
+1980-0087,Guará,Gilberto,,,normal,RSSSF
+1980-0089,Comercial (Planaltina),Paulo,,,normal,RSSSF
+1980-0089,Comercial (Planaltina),Paulo,,,normal,RSSSF
+1980-0089,Comercial (Planaltina),Eduir,,,normal,RSSSF
+1980-0089,Comercial (Planaltina),Eduir,,,normal,RSSSF
+1980-0089,Comercial (Planaltina),Nicácio,,,normal,RSSSF
+1980-0089,Comercial (Planaltina),Nidion,,,normal,RSSSF
+1980-0089,Tiradentes-DF,Maurício,,,normal,RSSSF
+1980-0089,Tiradentes-DF,Dedinho,,,normal,RSSSF
+1980-0090,Brasília,Albeneir,,,normal,RSSSF
+1980-0090,Brasília,Albeneir,,,normal,RSSSF
+1980-0090,Brasília,Luisinho,,,normal,RSSSF
+1980-0090,Brasília,Wander,,,normal,RSSSF
+1980-0091,Guará,Luiz Fernando,,,normal,RSSSF
+1980-0091,Guará,Ivonildo,,,normal,RSSSF
+1980-0091,Sobradinho,Jansen,,,normal,RSSSF
+1980-0091,Sobradinho,Marcos,,,normal,RSSSF
+1980-0093,Ceilândia,Messias,,,normal,RSSSF
+1980-0094,Bandeirante-DF,Mota,,,normal,RSSSF
+1980-0094,Bandeirante-DF,Mota,,,normal,RSSSF
+1980-0094,Ceilândia,Messias,,,normal,RSSSF
+1980-0095,Gama,Fantato,,,normal,RSSSF
+1980-0095,Gama,Fantato,,,normal,RSSSF
+1980-0095,Gama,Dácio,,,normal,RSSSF
+1980-0095,Gama,Dácio,,,normal,RSSSF
+1980-0095,Gama,Lino,,,normal,RSSSF
+1980-0095,Gama,Décio,,,normal,RSSSF
+1980-0096,Brasília,William,,,normal,RSSSF
+1980-0096,Brasília,Wander,,,normal,RSSSF
+1980-0096,Brasília,Rogério Macedo,,,normal,RSSSF
+1980-0097,Taguatinga,Warlan,,,normal,RSSSF
+1980-0098,Brasília,William,,,normal,RSSSF
+1980-0098,Brasília,William,,,normal,RSSSF
+1980-0098,Brasília,Albeneir,,,normal,RSSSF
+1980-0098,Brasília,Luizinho,,,normal,RSSSF
+1980-0099,Gama,Fantato,,,normal,RSSSF
+1980-0099,Guará,Ivonildo,,,normal,RSSSF
+1980-0100,Sobradinho,Morais,,,normal,RSSSF
+1980-0101,Taguatinga,Warlan,,,normal,RSSSF
+1980-0102,Brasília,Albeneir,,,normal,RSSSF
+1980-0102,Brasília,Albeneir,,,normal,RSSSF
+1980-0103,Tiradentes-DF,Vicente Biônico,,,normal,RSSSF
+1980-0103,Bandeirante-DF,Mota,,,normal,RSSSF
+1980-0103,Bandeirante-DF,Mota,,,normal,RSSSF
+1980-0105,Gama,Fantato,,,normal,RSSSF
+1980-0105,Gama,Banana,,,normal,RSSSF
+1980-0105,Sobradinho,Arildo,,,normal,RSSSF
+1980-0105,Sobradinho,Tico,,,normal,RSSSF
+1980-0106,Brasília,Rogério Macedo,,,normal,RSSSF
+1980-0106,Gama,Kidão,,,normal,RSSSF
+1980-0107,Taguatinga,Wilton,,,normal,RSSSF
+1980-0107,Taguatinga,Wilton,,,normal,RSSSF
+1980-0107,Taguatinga,Geraldo Galvão,,,normal,RSSSF
+1980-0107,Taguatinga,Cleomar,,,normal,RSSSF
+1980-0108,Sobradinho,Arildo,,,normal,RSSSF
+1980-0108,Sobradinho,Morais,,,normal,RSSSF
+1980-0108,Sobradinho,Zezinho,,,normal,RSSSF
+1980-0109,Comercial (Planaltina),Eduir,,,normal,RSSSF
+1981-0001,Gama,Cleiton,,,normal,RSSSF
+1981-0001,Gama,Manoel Ferreira,,,normal,RSSSF
+1981-0001,Taguatinga,Décio,,,normal,RSSSF
+1981-0001,Taguatinga,Paulo Hermes,,,normal,RSSSF
+1981-0002,Sobradinho,Gaúcho,,,normal,RSSSF
+1981-0002,Brasília,Luisinho,,,normal,RSSSF
+1981-0002,Brasília,Foca,,,normal,RSSSF
+1981-0003,Guará,Jânio,,,normal,RSSSF
+1981-0005,Sobradinho,Belini,,,normal,RSSSF
+1981-0005,Taguatinga,Serginho,,,normal,RSSSF
+1981-0005,Taguatinga,Péricles,,,normal,RSSSF
+1981-0006,Brasília,Jussiê,,,normal,RSSSF
+1981-0006,Brasília,Wander -,,,normal,RSSSF
+1981-0008,Taguatinga,Paulo Hermes,,,normal,RSSSF
+1981-0008,Taguatinga,Péricles,,,normal,RSSSF
+1981-0008,Brasília,Wander,,,normal,RSSSF
+1981-0009,Guará,Edvaldo,,,normal,RSSSF
+1981-0010,Taguatinga,Péricles,,,normal,RSSSF
+1981-0010,Taguatinga,Serginho,,,normal,RSSSF
+1981-0010,Tiradentes-DF,Tico,,,normal,RSSSF
+1981-0011,Gama,Guilherme,,,normal,RSSSF
+1981-0011,Gama,Guilherme,,,normal,RSSSF
+1981-0011,Sobradinho,Belini,,,normal,RSSSF
+1981-0013,Guará,Barão,,,normal,RSSSF
+1981-0014,Brasília,Marco Antônio,,,normal,RSSSF
+1981-0015,Sobradinho,Belini,,,normal,RSSSF
+1981-0015,Sobradinho,Belini,,,normal,RSSSF
+1981-0015,Sobradinho,Belini,,,normal,RSSSF
+1981-0015,Sobradinho,Iranil,,,normal,RSSSF
+1981-0015,Tiradentes-DF,Messias,,,normal,RSSSF
+1981-0016,Taguatinga,Zé Vieira,,,normal,RSSSF
+1981-0016,Taguatinga,Zé Vieira,,,normal,RSSSF
+1981-0017,Taguatinga,Décio,,,normal,RSSSF
+1981-0019,Brasília,Luisinho,,,normal,RSSSF
+1981-0020,Guará,Éder,,,normal,RSSSF
+1981-0020,Tiradentes-DF,Messias,,,normal,RSSSF
+1981-0020,Tiradentes-DF,Maurício Pradera,,,normal,RSSSF
+1981-0021,Gama,Vicente,,,normal,RSSSF
+1981-0022,Brasília,Wander,,,normal,RSSSF
+1981-0023,Guará,Toninho,,,normal,RSSSF
+1981-0023,Guará,Jânio,,,normal,RSSSF
+1981-0023,Gama,Manoel Ferreira,,,normal,RSSSF
+1981-0024,Taguatinga,Duda,,,normal,RSSSF
+1981-0024,Taguatinga,Péricles,,,normal,RSSSF
+1981-0024,Sobradinho,Irã,,,normal,RSSSF
+1981-0024,Sobradinho,Gaúcho,,,normal,RSSSF
+1981-0025,Tiradentes-DF,Maurício Pradera,,,normal,RSSSF
+1981-0026,Taguatinga,Raimundinho,,,normal,RSSSF
+1981-0027,Guará,Cidão,,,normal,RSSSF
+1981-0027,Guará,Carioca,,,normal,RSSSF
+1981-0027,Guará,Ivonildo,,,normal,RSSSF
+1981-0028,Guará,Edvaldo,,,normal,RSSSF
+1981-0028,Brasília,William,,,normal,RSSSF
+1981-0028,Brasília,Décio,,,normal,RSSSF
+1981-0029,Taguatinga,Heraldo,,,normal,RSSSF
+1981-0029,Taguatinga,Serginho,,,normal,RSSSF
+1981-0031,Taguatinga,Eraldo,,,normal,RSSSF
+1981-0031,Taguatinga,Paulo Hermes,,,normal,RSSSF
+1981-0034,Taguatinga,Péricles,,,normal,RSSSF
+1981-0034,Brasília,Santos,,,normal,RSSSF
+1981-0035,Taguatinga,Paulo Hermes,,,normal,RSSSF
+1981-0035,Brasília,Jussiê,,,normal,RSSSF
+1981-0036,Brasília,Alencar,,,normal,RSSSF
+1981-0036,Brasília,Jussiê,,,normal,RSSSF
+1981-0037,Guará,Jesus,,,normal,RSSSF
+1981-0037,Guará,Moreira,,,normal,RSSSF
+1981-0038,Tiradentes-DF,Messias,,,normal,RSSSF
+1981-0039,Taguatinga,Raimundinho,,,normal,RSSSF
+1981-0039,Taguatinga,Caiaba,,,normal,RSSSF
+1981-0039,Gama,Mazinho,,,normal,RSSSF
+1981-0040,Guará,Ivonildo,,,normal,RSSSF
+1981-0040,Guará,Jânio,,,normal,RSSSF
+1981-0043,Brasília,Ricardo,,,normal,RSSSF
+1981-0043,Gama,Moreirinha,,,normal,RSSSF
+1981-0043,Gama,Clayton,,,normal,RSSSF
+1981-0044,Tiradentes-DF,Ciso,,,normal,RSSSF
+1981-0044,Tiradentes-DF,Ciso,,,normal,RSSSF
+1981-0044,Tiradentes-DF,Messias,,,normal,RSSSF
+1981-0044,Sobradinho,Renê,,,normal,RSSSF
+1981-0046,Guará,Ivonildo,,,normal,RSSSF
+1981-0046,Guará,Cidão,,,normal,RSSSF
+1981-0046,Tiradentes-DF,Ciso,,,normal,RSSSF
+1981-0047,Taguatinga,Péricles,,,normal,RSSSF
+1981-0048,Gama,Mazinho,,,normal,RSSSF
+1981-0048,Gama,Mazinho,,,normal,RSSSF
+1981-0048,Gama,Manoel Ferreira,,,normal,RSSSF
+1981-0048,Gama,Clayton,,,normal,RSSSF
+1981-0049,Taguatinga,Caiaba,,,normal,RSSSF
+1981-0049,Taguatinga,Péricles,,,normal,RSSSF
+1981-0049,Taguatinga,Paulo Hermes,,,normal,RSSSF
+1981-0050,Brasília,Aloísio,,,normal,RSSSF
+1981-0050,Guará,Ivonildo,,,normal,RSSSF
+1981-0053,Taguatinga,Paulo Hermes,,,normal,RSSSF
+1981-0053,Taguatinga,Péricles,,,normal,RSSSF
+1981-0054,Guará,Dionísio,,,normal,RSSSF
+1981-0054,Guará,Dionísio,,,normal,RSSSF
+1981-0055,Taguatinga,Caiaba,,,normal,RSSSF
+1981-0055,Taguatinga,Raimundinho,,,normal,RSSSF
+1981-0056,Taguatinga,Péricles,,,normal,RSSSF
+1981-0057,Guará,Edvaldo,,,normal,RSSSF
+1981-0057,Guará,Éder,,,normal,RSSSF
+1981-0057,Brasília,Jussiê,,,normal,RSSSF
+1981-0058,Taguatinga,Serginho,,,normal,RSSSF
+1981-0059,Taguatinga,Caiaba,,,normal,RSSSF
+2012-0079,Ceilândia,Dimba,8,,normal,RSSSF
+2012-0080,Luziânia,Chefe,43,,normal,RSSSF
+2013-0031,Brasília,Giba,52,,normal,RSSSF
+2013-0032,Ceilândia,Rodrigo Melo,68,,contra,RSSSF
+2013-0032,Botafogo-DF,Pezao,12,,normal,RSSSF
+2013-0033,Capital CF,Formiga,29,,normal,RSSSF
+2013-0033,Capital CF,Formiga,78,,normal,RSSSF
+2013-0034,Braz FC,Lucão,75,,normal,RSSSF
+2013-0034,Sobradinho,Hildo,8,,normal,RSSSF
+2013-0034,Sobradinho,Hildo,74,,normal,RSSSF
+2013-0034,Sobradinho,Edicarlos,44,,normal,RSSSF
+2013-0035,Brasiliense,Washington,67,,normal,RSSSF
+2013-0036,Gama,Luiz Carlos,5,,normal,RSSSF
+2013-0037,Brasília,Giba,30,,normal,RSSSF
+2013-0037,Brasília,Paulinho,82,,normal,RSSSF
+2013-0037,Sobradinho,Edicarlos,9,,normal,RSSSF
+2013-0037,Sobradinho,Laécio,25,,normal,RSSSF
+2013-0039,Brasiliense,Baiano,61,,normal,RSSSF
+2013-0039,Brasília,Giba,8,,normal,RSSSF
+2013-0039,Brasília,Daniel,42,,normal,RSSSF
+2013-0039,Brasília,Valdeir,87,,normal,RSSSF
+2013-0041,Sobradinho,Laécio,23,,normal,RSSSF
+2013-0041,Sobradinho,Fabão,27,,normal,RSSSF
+2013-0041,Unaí EC,Renatinho,22,,normal,RSSSF
+2013-0042,Botafogo-DF,William,88,,normal,RSSSF
+2013-0043,Brasiliense,Baiano,60,,normal,RSSSF
+2013-0043,Brasiliense,Peninha,86,,normal,RSSSF
+2013-0044,Brasiliense,Washington,43,,normal,RSSSF
+2013-0044,Brasiliense,Washington,53,,normal,RSSSF
+2013-0044,Brasiliense,Romarinho,71,,normal,RSSSF
+2013-0045,Sobradinho,Laécio,40,,normal,RSSSF
+2013-0046,Luziânia,Têti,7,,normal,RSSSF
+2013-0047,Legião,Emerson,62,,normal,RSSSF
+2013-0047,Legião,Jocelmo,83,,normal,RSSSF
+2013-0047,Luziânia,Perivaldo,8,,normal,RSSSF
+2013-0048,Unaí EC,Filhão,81,,normal,RSSSF
+2013-0048,Unaí EC,Filhão,90,2,normal,RSSSF
+2013-0048,Botafogo-DF,Quarentinha,50,,normal,RSSSF
+2013-0048,Botafogo-DF,Quarentinha,72,,normal,RSSSF
+2013-0049,Brasiliense,Washington,84,,penalti,RSSSF
+2013-0050,Botafogo-DF,Quarentinha,21,,normal,RSSSF
+2013-0050,Botafogo-DF,Quarentinha,62,,normal,RSSSF
+2013-0050,Legião,Julen,34,,normal,RSSSF
+2013-0050,Legião,Emerson,48,,normal,RSSSF
+2013-0051,Luziânia,Matias,69,,normal,RSSSF
+2013-0051,Sobradinho,Zé Carlos,29,,normal,RSSSF
+2013-0051,Sobradinho,Túlio,88,,normal,RSSSF
+2013-0052,Brasiliense,Gilvan,66,,normal,RSSSF
+2013-0053,Sobradinho,Hildo,15,,normal,RSSSF
+2013-0053,Sobradinho,Hildo,29,,normal,RSSSF
+2013-0053,Sobradinho,Hildo,82,,normal,RSSSF
+2013-0053,Sobradinho,Laécio,63,,normal,RSSSF
+2013-0053,Sobradinho,Laécio,72,,normal,RSSSF
+2013-0053,Botafogo-DF,Batata,3,,normal,RSSSF
+2013-0054,Unaí EC,Sandro Goiano,57,,normal,RSSSF
+2013-0055,Brasiliense,Rodrigo Tiuí,57,,normal,RSSSF
+2013-0056,Brasília,Paulinho,14,,normal,RSSSF
+2013-0056,Brasília,Paulinho,27,,normal,RSSSF
+2013-0056,Brasília,Giba,24,,normal,RSSSF
+2013-0056,Brasília,Giba,72,,normal,RSSSF
+2013-0056,Brasília,Valdeir,85,,normal,RSSSF
+2013-0057,Ceilândia,Dimba,4,,normal,RSSSF
+2013-0057,Ceilândia,Willian,26,,normal,RSSSF
+2013-0057,Ceilândia,Rodriguinho,53,,normal,RSSSF
+2013-0057,Capital CF,Rafael Toledo,44,,normal,RSSSF
+2013-0057,Capital CF,Rafael Toledo,49,,normal,RSSSF
+2013-0057,Capital CF,Jeffinho,80,,normal,RSSSF
+2013-0058,Ceilandense,Evair,29,,normal,RSSSF
+2013-0058,Ceilandense,Amauri,39,,normal,RSSSF
+2013-0058,Gama,Aloísio,34,,normal,RSSSF
+2013-0058,Gama,Alan Delon,88,,normal,RSSSF
+2013-0059,Capital CF,Igor Rafael,32,,normal,RSSSF
+2013-0059,Capital CF,Rochinha,45,,normal,RSSSF
+2013-0059,Capital CF,Formiga,51,,normal,RSSSF
+2013-0059,Braz FC,Bigu,60,,normal,RSSSF
+2013-0059,Braz FC,Bocão,69,,normal,RSSSF
+2013-0060,Gama,Moisés,4,,normal,RSSSF
+2013-0060,Gama,Aloísio Chulapa,69,,normal,RSSSF
+2013-0060,Gama,Aloísio Chulapa,73,,normal,RSSSF
+2013-0060,Ceilândia,Badhuga,12,,normal,RSSSF
+2013-0061,Ceilandense,Igor,59,,normal,RSSSF
+2013-0061,Ceilandense,Mailson,88,,normal,RSSSF
+2013-0062,Capital CF,Léo Borges,12,,normal,RSSSF
+2013-0062,Capital CF,Rafael Toledo,71,,penalti,RSSSF
+2013-0062,Capital CF,Fernando Veiga,86,,normal,RSSSF
+2013-0062,Gama,Diego Goes,24,,normal,RSSSF
+2013-0062,Gama,Gilmar Uerê,76,,penalti,RSSSF
+2013-0062,Gama,Gilmar Uerê,82,,normal,RSSSF
+2013-0063,Brasília,Giba,38,,normal,RSSSF
+2013-0063,Ceilândia,Dimba,16,,normal,RSSSF
+2013-0063,Ceilândia,Dimba,52,,normal,RSSSF
+2013-0063,Ceilândia,Rodriguinho,71,,normal,RSSSF
+2013-0064,Ceilandense,Amauri,50,,normal,RSSSF
+2013-0064,Ceilandense,Amauri,64,,normal,RSSSF
+2013-0065,Ceilandense,Ismaile,67,,normal,RSSSF
+2013-0066,Brasília,Luquinhas,68,,normal,RSSSF
+2013-0066,Brasília,Breno,77,,normal,RSSSF
+2013-0068,Gama,Nem,75,,normal,RSSSF
+2013-0069,Brasília,Matozinho,45,2,normal,RSSSF
+2013-0070,Ceilândia,Cassius,10,,normal,RSSSF
+2013-0070,Ceilândia,Dimba,74,,normal,RSSSF
+2013-0073,Ceilândia,Cléssio,79,,normal,RSSSF
+2013-0073,Brasiliense,Rodrigo Tiuí,68,,normal,RSSSF
+2013-0074,Brasiliense,Washington,34,,normal,RSSSF
+2013-0074,Brasiliense,Baiano,68,,normal,RSSSF
+2013-0075,Brasiliense,Baiano,67,,normal,RSSSF
+2013-0076,Brasiliense,Bocão,49,,normal,RSSSF
+2013-0076,Brasiliense,Washington,79,,normal,RSSSF
+2013-0076,Brasiliense,Romarinho,90,2,normal,RSSSF
+2014-0001,Ceilândia,Cassius Loquingen,27,,normal,RSSSF
+2014-0001,Legião,Diego,37,,normal,RSSSF
+2014-0001,Legião,Bruninho,79,,normal,RSSSF
+2014-0002,Brasiliense,Laécio,37,,normal,RSSSF
+2014-0002,Brasiliense,Éverton,78,,normal,RSSSF
+2014-0002,Santa Maria-DF,Lucas,64,,normal,RSSSF
+2014-0003,Capital CF,Rafael Toledo,44,,normal,RSSSF
+2014-0004,Sobradinho,Dimba,55,,normal,RSSSF
+2014-0004,Sobradinho,Dimba,70,,normal,RSSSF
+2014-0004,Sobradinho,Rodrigo Melo,66,,normal,RSSSF
+2014-0004,Sobradinho,Marcelinho,86,,normal,RSSSF
+2014-0004,Unaí EC,William César,21,,normal,RSSSF
+2014-0004,Unaí EC,Reinaldo,33,,normal,RSSSF
+2014-0005,Luziânia,Chefe,31,,normal,RSSSF
+2014-0006,Santa Maria-DF,Lucas,9,,normal,RSSSF
+2014-0006,Santa Maria-DF,Olavo,63,,normal,RSSSF
+2014-0006,Ceilândia,Allan Delon,53,,normal,RSSSF
+2014-0007,Sobradinho,Patrick,12,,normal,RSSSF
+2014-0007,Sobradinho,Rodrigo,51,,normal,RSSSF
+2014-0008,Brasiliense,Cauê,30,,normal,RSSSF
+2014-0008,Brasiliense,Laécio,39,,normal,RSSSF
+2014-0008,Brasiliense,Thomaz,52,,normal,RSSSF
+2014-0008,Brasiliense,William,85,,normal,RSSSF
+2014-0009,Legião,Tinga,81,,normal,RSSSF
+2014-0009,Brasília,Mateuzinho,31,,normal,RSSSF
+2014-0009,Brasília,Igor José,53,,normal,RSSSF
+2014-0010,Unaí EC,Reinaldo,13,,normal,RSSSF
+2014-0011,Ceilandense,Rayllan,52,,normal,RSSSF
+2014-0011,Luziânia,Rodriguinho,20,,normal,RSSSF
+2014-0011,Luziânia,Rodriguinho,73,,normal,RSSSF
+2014-0012,Santa Maria-DF,Wallace,74,,normal,RSSSF
+2014-0013,Formosa,Éder,47,,normal,RSSSF
+2014-0013,Formosa,Éder,89,,normal,RSSSF
+2014-0013,Ceilândia,Tavares,60,,normal,RSSSF
+2014-0014,Brasiliense,Baiano,87,,normal,RSSSF
+2014-0014,Brasília,Alekito,59,,normal,RSSSF
+2014-0016,Luziânia,Aldo,87,,normal,RSSSF
+2014-0017,Gama,Fábio Saci,82,,normal,RSSSF
+2014-0019,Brasília,Kaká,85,,normal,RSSSF
+2014-0019,Ceilândia,Elvis,49,,normal,RSSSF
+2014-0020,Ceilândia,Cassius Loquingen,33,,normal,RSSSF
+2014-0021,Sobradinho,Didão,45,3,normal,RSSSF
+2014-0021,Brasiliense,Luiz Carlos,2,,normal,RSSSF
+2014-0021,Brasiliense,Luquinhas,31,,normal,RSSSF
+2014-0022,Brasília,Igor José,6,,normal,RSSSF
+2014-0022,Brasília,Claudecir,10,,normal,RSSSF
+2014-0022,Gama,Ronaldo Trevizan,37,,normal,RSSSF
+2014-0022,Gama,Fábio Saci,43,,normal,RSSSF
+2014-0023,Luziânia,Malaquias,82,,contra,RSSSF
+2014-0023,Luziânia,Max Pardalzinho,54,,normal,RSSSF
+2014-0024,Capital CF,Anjinho,23,,normal,RSSSF
+2014-0024,Santa Maria-DF,Olavo,53,,normal,RSSSF
+2014-0025,Ceilandense,Weslley,79,,normal,RSSSF
+2014-0025,Ceilandense,Weslley,89,,normal,RSSSF
+2014-0025,Ceilandense,Luis André,90,4,normal,RSSSF
+2014-0025,Formosa,Marcelo,53,,normal,RSSSF
+2014-0025,Formosa,Éder,90,1,normal,RSSSF
+2014-0026,Formosa,Marcelo,45,2,normal,RSSSF
+2014-0026,Formosa,Nick,81,,normal,RSSSF
+2014-0026,Santa Maria-DF,Lucas,23,,normal,RSSSF
+2014-0026,Santa Maria-DF,Olavo,66,,normal,RSSSF
+2014-0026,Santa Maria-DF,Olavo,68,,normal,RSSSF
+2014-0027,Sobradinho,Miltão,20,,normal,RSSSF
+2014-0027,Sobradinho,Galego,35,,normal,RSSSF
+2014-0027,Sobradinho,Kabrine,39,,normal,RSSSF
+2014-0027,Sobradinho,Émerson,79,,normal,RSSSF
+2014-0028,Luziânia,Chefe,17,,normal,RSSSF
+2014-0028,Luziânia,Rodriguinho,65,,normal,RSSSF
+2014-0028,Unaí EC,Marquinhos,13,,normal,RSSSF
+2014-0029,Gama,Fábio Saci,12,,normal,RSSSF
+2014-0029,Gama,Thyago Fernandes,34,,normal,RSSSF
+2014-0029,Gama,Jhon,45,,normal,RSSSF
+2014-0031,Ceilândia,Cassius Loquingen,13,,normal,RSSSF
+2014-0031,Ceilândia,Elvis,40,,normal,RSSSF
+2014-0031,Ceilândia,Allan Delon,84,,normal,RSSSF
+2014-0032,Brasília,Kaká,13,,normal,RSSSF
+2014-0034,Legião,Tinga,7,,normal,RSSSF
+2014-0034,Capital CF,Rafael Toledo,83,,normal,RSSSF
+2014-0035,Unaí EC,Douglas Alemão,22,,normal,RSSSF
+2014-0035,Formosa,Éder,70,,normal,RSSSF
+2014-0035,Formosa,Éder,72,,normal,RSSSF
+2014-0036,Ceilândia,Gilson,47,,normal,RSSSF
+2014-0037,Capital CF,Igor,11,,normal,RSSSF
+2014-0037,Formosa,Éder,45,1,normal,RSSSF
+2014-0037,Formosa,Éder,58,,normal,RSSSF
+2014-0040,Sobradinho,Dimba,9,,normal,RSSSF
+2014-0040,Sobradinho,Galego,45,4,normal,RSSSF
+2014-0040,Sobradinho,Émerson,63,,normal,RSSSF
+2014-0040,Sobradinho,Juninho,89,,normal,RSSSF
+2014-0040,Sobradinho,Willian Saroá,90,1,normal,RSSSF
+2014-0040,Legião,Tinga,34,,normal,RSSSF
+2014-0041,Gama,Pimenta,90,1,normal,RSSSF
+2014-0042,Santa Maria-DF,Allan,83,,normal,RSSSF
+2014-0043,Ceilândia,Allan Delon,65,,normal,RSSSF
+2014-0044,Formosa,Felipe da Mata,16,,normal,RSSSF
+2014-0044,Sobradinho,Maciel,38,,normal,RSSSF
+2014-0044,Sobradinho,Marcelinho,69,,normal,RSSSF
+2014-0045,Legião,Jefferson,33,,normal,RSSSF
+2014-0045,Ceilandense,Marquinhos,58,,normal,RSSSF
+2014-0045,Ceilandense,Hugo Daleste,79,,normal,RSSSF
+2014-0047,Unaí EC,Dede,28,,normal,RSSSF
+2014-0048,Luziânia,Rodriguinho,34,,penalti,RSSSF
+2014-0048,Luziânia,Carlão,45,1,normal,RSSSF
+2014-0048,Sobradinho,Kabrine,4,,normal,RSSSF
+2014-0049,Brasília,Gilmar,37,,normal,RSSSF
+2014-0049,Brasília,Gilmar,62,,penalti,RSSSF
+2014-0050,Formosa,Romarinho,80,,normal,RSSSF
+2014-0050,Legião,Wudson,79,,normal,RSSSF
+2014-0051,Gama,Rodrigo,45,1,normal,RSSSF
+2014-0051,Gama,Douglas Pará,75,,normal,RSSSF
+2014-0051,Ceilandense,Marquinhos,19,,penalti,RSSSF
+2014-0052,Brasília,David,5,,contra,RSSSF
+2014-0052,Brasília,Victor Hugo,,,normal,RSSSF
+2014-0052,Capital CF,Rafael Toledo,14,,normal,RSSSF
+2014-0053,Ceilandense,China,80,,normal,RSSSF
+2014-0054,Sobradinho,Dimba,14,,normal,RSSSF
+2014-0054,Sobradinho,Dimba,55,,normal,RSSSF
+2014-0054,Ceilândia,Cassius Loquingen,36,,normal,RSSSF
+2014-0054,Ceilândia,Cláudio Luis,76,,normal,RSSSF
+2014-0055,Unaí EC,Fabrício,25,,penalti,RSSSF
+2014-0055,Unaí EC,Marquinhos,28,,normal,RSSSF
+2014-0055,Unaí EC,Marquinhos,33,,normal,RSSSF
+2014-0055,Legião,Tinga,42,,penalti,RSSSF
+2014-0055,Legião,Tinga,48,,normal,RSSSF
+2014-0056,Brasiliense,Luiz Carlos,59,,normal,RSSSF
+2014-0057,Gama,Maicon Carioca,78,,normal,RSSSF
+2014-0057,Formosa,Preto Marabá,29,,normal,RSSSF
+2014-0057,Formosa,Éder,76,,normal,RSSSF
+2014-0059,Brasiliense,Luiz Carlos,21,,normal,RSSSF
+2014-0060,Sobradinho,Willian Saroá,,,normal,RSSSF
+2014-0061,Luziânia,Lúcio Bala,68,,normal,RSSSF
+2014-0062,Unaí EC,Douglas Alemão,12,,normal,RSSSF
+2014-0063,Legião,Acerola,30,,normal,RSSSF
+2014-0063,Gama,Fábio Saci,56,,normal,RSSSF
+2014-0064,Brasiliense,Luquinhas,10,,normal,RSSSF
+2014-0064,Brasiliense,Luquinhas,48,,normal,RSSSF
+2014-0064,Brasiliense,Peninha,47,,normal,RSSSF
+2014-0064,Ceilandense,China,90,3,normal,RSSSF
+2014-0065,Ceilândia,Allan Delon,40,,normal,RSSSF
+2014-0065,Capital CF,Igor,24,,normal,RSSSF
+2014-0065,Capital CF,Rafael Toledo,32,,normal,RSSSF
+2014-0065,Capital CF,Rafael Toledo,53,,normal,RSSSF
+2014-0066,Luziânia,Gustavo,87,,contra,RSSSF
+2014-0066,Luziânia,Rodriguinho,23,,normal,RSSSF
+2014-0066,Luziânia,Aldo,34,,normal,RSSSF
+2014-0067,Gama,Pimenta,27,,normal,RSSSF
+2014-0067,Gama,Fábio Saci,34,,normal,RSSSF
+2014-0067,Sobradinho,Willian Saroá,90,,normal,RSSSF
+2014-0068,Ceilândia,Gilmar Herê,48,,normal,RSSSF
+2014-0068,Brasília,Alekito,6,,normal,RSSSF
+2014-0068,Brasília,Daniel,70,,normal,RSSSF
+2014-0070,Sobradinho,Dimba,53,,normal,RSSSF
+2014-0070,Sobradinho,Willian Saroá,83,,normal,RSSSF
+2014-0071,Brasília,Mateuzinho,86,,normal,RSSSF
+2014-0075,Brasília,Kaká,28,,normal,RSSSF
+2014-0076,Luziânia,Chefe,34,,normal,RSSSF
+2014-0076,Sobradinho,Carlão,90,1,normal,RSSSF
+2014-0077,Brasiliense,Luquinhas,69,,normal,RSSSF
+2014-0077,Brasiliense,Ramon,84,,penalti,RSSSF
+2014-0077,Brasília,Mateuzinho,76,,normal,RSSSF
+2014-0077,Brasília,Clécio,90,6,normal,RSSSF
+2014-0078,Brasília,Alekito,11,,normal,RSSSF
+2014-0078,Brasília,André Nunes,90,4,normal,RSSSF
+2014-0078,Luziânia,Chefe,7,,normal,RSSSF
+2014-0078,Luziânia,Max Pardalzinho,22,,normal,RSSSF
+2014-0078,Luziânia,Rodriguinho,32,,normal,RSSSF
+2014-0079,Brasília,Igor,88,,normal,RSSSF
+2015-0001,Luziânia,Éder,44,,normal,RSSSF
+2015-0003,Formosa,Fred,38,,normal,RSSSF
+2015-0004,Gama,Thiago Miracema,57,,normal,RSSSF
+2015-0004,Gama,Thiago Miracema,73,,normal,RSSSF
+2015-0004,Santa Maria-DF,Raylan,25,,normal,RSSSF
+2015-0005,Brasiliense,Luiz Carlos,35,,penalti,RSSSF
+2015-0005,Brasiliense,Leandro Chaves,45,,normal,RSSSF
+2015-0005,Brasiliense,Ederson,90,,normal,RSSSF
+2015-0005,Ceilandense,Hugo Rangel,9,,normal,RSSSF
+2015-0005,Ceilandense,Batata,24,,normal,RSSSF
+2015-0005,Ceilandense,Caco,82,,normal,RSSSF
+2015-0006,Brasília,Anjinho,79,,normal,RSSSF
+2015-0006,Brasília,Anjinho,83,,penalti,RSSSF
+2015-0007,Sobradinho,Luan,10,,normal,RSSSF
+2015-0007,Sobradinho,Dimba,38,,normal,RSSSF
+2015-0008,Unaí EC,Paulinho,23,,normal,RSSSF
+2015-0009,Formosa,Romário,70,,normal,RSSSF
+2015-0009,Ceilândia,Edicarlos,68,,normal,RSSSF
+2015-0010,Cruzeiro-DF,Victor Santana,6,,normal,RSSSF
+2015-0010,Brasiliense,Gilmar,12,,normal,RSSSF
+2015-0010,Brasiliense,Luiz Carlos,16,,normal,RSSSF
+2015-0010,Brasiliense,Matheuzinho,90,2,normal,RSSSF
+2015-0011,Formosa,Leandro,41,,normal,RSSSF
+2015-0011,Formosa,Alex Nunes,90,,normal,RSSSF
+2015-0013,Santa Maria-DF,Allanzinho,17,,normal,RSSSF
+2015-0013,Ceilândia,Cassius,21,,normal,RSSSF
+2015-0013,Ceilândia,Felipe,31,,normal,RSSSF
+2015-0013,Ceilândia,Gato,45,2,normal,RSSSF
+2015-0014,Cruzeiro-DF,Juninho,61,,normal,RSSSF
+2015-0015,Gama,Tiago,1,,normal,RSSSF
+2015-0015,Gama,Rafael Grampola,81,,penalti,RSSSF
+2015-0016,Formosa,Romário,40,,normal,RSSSF
+2015-0017,Brasiliense,Luiz Carlos,39,,normal,RSSSF
+2015-0018,Gama,Tiago,71,,normal,RSSSF
+2015-0019,Brasília,Bruno Morais,42,,falta,RSSSF
+2015-0020,Unaí EC,Alisson,18,,normal,RSSSF
+2015-0021,Formosa,Fred,6,,normal,RSSSF
+2015-0021,Santa Maria-DF,Allanzinho,82,,normal,RSSSF
+2015-0022,Gama,Grahl,90,,normal,RSSSF
+2015-0023,Sobradinho,Luan,22,,normal,RSSSF
+2015-0023,Sobradinho,Laécio,36,,normal,RSSSF
+2015-0023,Sobradinho,Laécio,75,,normal,RSSSF
+2015-0023,Unaí EC,Brinquinho,22,,normal,RSSSF
+2015-0023,Unaí EC,Marquinhos,28,,normal,RSSSF
+2015-0023,Unaí EC,Diogo Nogueira,85,,normal,RSSSF
+2015-0024,Brasília,Anjinho,11,,normal,RSSSF
+2015-0024,Brasiliense,Kaká,55,,normal,RSSSF
+2015-0025,Luziânia,Dan,,,normal,RSSSF
+2015-0025,Luziânia,Dan,,,normal,RSSSF
+2015-0025,Luziânia,Éder,,,normal,RSSSF
+2015-0025,Luziânia,Aldo,,,normal,RSSSF
+2015-0026,Cruzeiro-DF,Thiago Silva,84,,normal,RSSSF
+2015-0026,Formosa,Fred,55,,normal,RSSSF
+2015-0027,Luziânia,Marllon,80,,normal,RSSSF
+2015-0027,Luziânia,Chefe,86,,normal,RSSSF
+2015-0027,Sobradinho,Cauê,40,,normal,RSSSF
+2015-0027,Sobradinho,Laécio,47,,normal,RSSSF
+2015-0028,Ceilandense,Caio,59,,normal,RSSSF
+2015-0028,Unaí EC,Marquinhos,31,,normal,RSSSF
+2015-0029,Brasiliense,Luquinhas,9,,normal,RSSSF
+2015-0029,Brasiliense,Matheuzinho,33,,normal,RSSSF
+2015-0029,Brasiliense,Lopes,90,4,normal,RSSSF
+2015-0029,Ceilândia,Vitor,47,,normal,RSSSF
+2015-0030,Gama,Lenilson,85,,normal,RSSSF
+2015-0031,Ceilândia,Cassius,78,,normal,RSSSF
+2015-0031,Brasília,Éverton,66,,normal,RSSSF
+2015-0033,Gama,Lenilson,28,,normal,RSSSF
+2015-0033,Ceilandense,Daniel,50,,normal,RSSSF
+2015-0034,Santa Maria-DF,Raylan,84,,normal,RSSSF
+2015-0034,Luziânia,Moacri,27,,normal,RSSSF
+2015-0034,Luziânia,China,80,,normal,RSSSF
+2015-0034,Luziânia,Aldo,86,,normal,RSSSF
+2015-0035,Formosa,Fred,10,,normal,RSSSF
+2015-0035,Brasiliense,Luiz Carlos,88,,normal,RSSSF
+2015-0036,Brasília,Héverton,74,,penalti,RSSSF
+2015-0037,Ceilândia,Vitor,45,1,normal,RSSSF
+2015-0037,Ceilândia,Edicarlos,61,,normal,RSSSF
+2015-0039,Luziânia,Éder,18,,normal,RSSSF
+2015-0039,Luziânia,Éder,25,,normal,RSSSF
+2015-0039,Luziânia,Éder,35,,normal,RSSSF
+2015-0040,Sobradinho,Laécio,28,,normal,RSSSF
+2015-0041,Unaí EC,Paulinho,47,,normal,RSSSF
+2015-0041,Santa Maria-DF,Bruno,81,,normal,RSSSF
+2015-0042,Formosa,Jonas,48,,normal,RSSSF
+2015-0042,Gama,Pedrão,42,,normal,RSSSF
+2015-0042,Gama,Baiano,,,normal,RSSSF
+2015-0043,Brasiliense,Luiz Carlos,64,,normal,RSSSF
+2015-0044,Cruzeiro-DF,Victor Santana,2,,normal,RSSSF
+2015-0044,Cruzeiro-DF,Victor Santana,9,,normal,RSSSF
+2015-0044,Brasília,Héverton,7,,normal,RSSSF
+2015-0044,Brasília,Michel Platini,30,,normal,RSSSF
+2015-0044,Brasília,Michel Platini,36,,normal,RSSSF
+2015-0046,Ceilândia,Badhuga,16,,normal,RSSSF
+2015-0046,Cruzeiro-DF,Gabriel,27,,normal,RSSSF
+2015-0047,Brasília,Héverton,73,,normal,RSSSF
+2015-0047,Brasília,Bruno Morais,81,,normal,RSSSF
+2015-0047,Brasília,Makeka,90,2,normal,RSSSF
+2015-0049,Unaí EC,Léo,21,,normal,RSSSF
+2015-0049,Unaí EC,Léo,72,,normal,RSSSF
+2015-0049,Unaí EC,Diogo Nogueira,90,3,normal,RSSSF
+2015-0049,Luziânia,Marllon,24,,penalti,RSSSF
+2015-0050,Santa Maria-DF,Messias,49,,normal,RSSSF
+2015-0050,Ceilandense,Rodrigo,56,,normal,RSSSF
+2015-0051,Sobradinho,Laécio,40,,normal,RSSSF
+2015-0051,Sobradinho,Luan,43,,normal,RSSSF
+2015-0051,Sobradinho,Rodrigo Melo,65,,normal,RSSSF
+2015-0052,Brasília,Santos,46,,normal,RSSSF
+2015-0052,Brasília,Morais,74,,normal,RSSSF
+2015-0052,Santa Maria-DF,Raylan,42,,normal,RSSSF
+2015-0053,Cruzeiro-DF,Leandro,40,,normal,RSSSF
+2015-0054,Brasiliense,Guerão,9,,contra,RSSSF
+2015-0054,Brasiliense,Ângelo,85,,normal,RSSSF
+2015-0054,Unaí EC,Fabrício,16,,normal,RSSSF
+2015-0055,Ceilândia,Mário Henrique,62,,normal,RSSSF
+2015-0055,Ceilândia,Chulapa,79,,normal,RSSSF
+2015-0056,Sobradinho,Laécio,28,,normal,RSSSF
+2015-0056,Brasiliense,Kiros,31,,normal,RSSSF
+2015-0057,Formosa,João Carlos,63,,normal,RSSSF
+2015-0058,Luziânia,Éder,,,normal,RSSSF
+2015-0058,Luziânia,Chefe,65,,normal,RSSSF
+2015-0058,Ceilândia,Tartá,,,normal,RSSSF
+2015-0059,Unaí EC,Léo Catarinense,,,normal,RSSSF
+2015-0059,Brasília,William,15,,normal,RSSSF
+2015-0059,Brasília,Giba,,,normal,RSSSF
+2015-0059,Brasília,Índio,32,,normal,RSSSF
+2015-0060,Ceilândia,Felipe,27,,normal,RSSSF
+2015-0060,Luziânia,Marllon,41,,penalti,RSSSF
+2015-0061,Gama,Grahl,45,2,normal,RSSSF
+2015-0061,Gama,Tiago,81,,normal,RSSSF
+2015-0061,Formosa,Fred,28,,normal,RSSSF
+2015-0063,Brasília,Héverton,51,,normal,RSSSF
+2015-0063,Brasília,Héverton,70,,normal,RSSSF
+2015-0064,Luziânia,Marllon,78,,normal,RSSSF
+2015-0064,Brasília,Santos,51,,normal,RSSSF
+2015-0065,Gama,Rafael Grampola,59,,normal,RSSSF
+2015-0065,Gama,Daniel,86,,normal,RSSSF
+2015-0066,Brasiliense,Luiz Carlos,54,,normal,RSSSF
+2015-0067,Brasília,Gizo,68,,normal,RSSSF
+2015-0067,Luziânia,Chefe,1,,normal,RSSSF
+2015-0068,Gama,Rafael Grampola,66,,normal,RSSSF
+2015-0068,Gama,Hericles,74,,normal,RSSSF
+2015-0068,Gama,Daniel,84,,normal,RSSSF
+2015-0069,Gama,Rafael Grampola,90,2,normal,RSSSF
+2016-0001,Ceilândia,Filipe Cirne,18,,normal,RSSSF
+2016-0001,Ceilândia,Filipe Cirne,57,,normal,RSSSF
+2016-0001,Ceilândia,Chefe,76,,normal,RSSSF
+2016-0003,Brasília,Anjinho,76,,normal,RSSSF
+2016-0003,CA Taguatinga,Maicon,90,2,normal,RSSSF
+2016-0004,Gama,Rafael Grampola,56,,normal,RSSSF
+2016-0004,Gama,Dodo,81,,normal,RSSSF
+2016-0004,Gama,Fabio Gama,86,,normal,RSSSF
+2016-0004,SESP Brasília,Julio Cesar,39,,normal,RSSSF
+2016-0005,Luziânia,Aldo,8,,normal,RSSSF
+2016-0006,Brasiliense,Kaká,22,,normal,RSSSF
+2016-0006,Brasiliense,Caio,45,1,normal,RSSSF
+2016-0006,Brasiliense,Caio,52,,normal,RSSSF
+2016-0006,Brasiliense,Gilvan,79,,normal,RSSSF
+2016-0006,Brasiliense,Gilvan,86,,normal,RSSSF
+2016-0006,Santa Maria-DF,Maicon,62,,normal,RSSSF
+2016-0006,Santa Maria-DF,Maycon Paixão,71,,normal,RSSSF
+2016-0008,Sobradinho,Edicarlos,10,,normal,RSSSF
+2016-0008,Sobradinho,Dadinho,56,,normal,RSSSF
+2016-0009,Brasília,Baiano,27,,normal,RSSSF
+2016-0010,CA Taguatinga,Wallace,69,,normal,RSSSF
+2016-0010,Luziânia,Willian Sarôa,44,,normal,RSSSF
+2016-0010,Luziânia,Alcione,47,,normal,RSSSF
+2016-0011,Gama,Rafael Grampola,13,,normal,RSSSF
+2016-0011,Gama,Rafael Grampola,19,,normal,RSSSF
+2016-0012,Brasiliense,Matheuzinho,61,,normal,RSSSF
+2016-0013,Sobradinho,Edicarlos,50,,penalti,RSSSF
+2016-0013,Unaí EC,Marquinhos,89,,penalti,RSSSF
+2016-0014,Luziânia,Aldo,74,,normal,RSSSF
+2016-0014,Luziânia,Tatuí,87,,normal,RSSSF
+2016-0014,Formosa,Amaral,79,,penalti,RSSSF
+2016-0015,Ceilândia,Filipe Cirne,48,,penalti,RSSSF
+2016-0015,SESP Brasília,Quarentinha,83,,normal,RSSSF
+2016-0016,Brasília,Giba,42,,normal,RSSSF
+2016-0016,Santa Maria-DF,Maicon,39,,normal,RSSSF
+2016-0018,Brasiliense,Felipe Assis,12,,normal,RSSSF
+2016-0018,Brasiliense,Matheuzinho,77,,normal,RSSSF
+2016-0018,CA Taguatinga,Adauto,34,,normal,RSSSF
+2016-0018,CA Taguatinga,Lucas,79,,normal,RSSSF
+2016-0019,Luziânia,Tatuí,50,,normal,RSSSF
+2016-0019,Luziânia,Dan,55,,normal,RSSSF
+2016-0019,Luziânia,Dan,65,,normal,RSSSF
+2016-0019,Luziânia,Allanzinho,61,,normal,RSSSF
+2016-0020,Ceilândia,Mário Henrique,33,,normal,RSSSF
+2016-0020,Ceilândia,Filipe Cirne,39,,normal,RSSSF
+2016-0021,Cruzeiro-DF,Handerson,43,,normal,RSSSF
+2016-0021,Santa Maria-DF,Ismar,29,,normal,RSSSF
+2016-0021,Santa Maria-DF,Ismar,36,,normal,RSSSF
+2016-0022,Formosa,Amaral,41,,normal,RSSSF
+2016-0022,Formosa,Franklin,53,,normal,RSSSF
+2016-0022,Unaí EC,Marquinhos,45,,normal,RSSSF
+2016-0022,Unaí EC,Diogenis,72,,normal,RSSSF
+2016-0023,Gama,Dudu Gago,19,,normal,RSSSF
+2016-0024,CA Taguatinga,Rodrigo Marajó,30,,normal,RSSSF
+2016-0024,CA Taguatinga,Romário,70,,normal,RSSSF
+2016-0026,Sobradinho,Lucas Victor,78,,normal,RSSSF
+2016-0026,Cruzeiro-DF,Thiago Silva,40,,normal,RSSSF
+2016-0027,Unaí EC,Léo Catarina,18,,penalti,RSSSF
+2016-0028,Brasília,Giba,51,,normal,RSSSF
+2016-0028,Brasiliense,Caio,79,,normal,RSSSF
+2016-0029,SESP Brasília,Jacaré,49,,normal,RSSSF
+2016-0029,Formosa,Roger,20,,normal,RSSSF
+2016-0029,Formosa,Caicedo,64,,normal,RSSSF
+2016-0029,Formosa,Eraldo,82,,normal,RSSSF
+2016-0030,Santa Maria-DF,Reis,45,,normal,RSSSF
+2016-0030,Luziânia,Cauê,12,,normal,RSSSF
+2016-0030,Luziânia,Perivaldo,75,,normal,RSSSF
+2016-0032,Brasiliense,Gilvan,86,,normal,RSSSF
+2016-0033,Luziânia,Rodrigo Barros,27,,normal,RSSSF
+2016-0033,Luziânia,Aldo,90,1,normal,RSSSF
+2016-0034,Cruzeiro-DF,Rodrigo,17,,normal,RSSSF
+2016-0034,Unaí EC,Luizinho,15,,normal,RSSSF
+2016-0034,Unaí EC,Elimar,68,,normal,RSSSF
+2016-0036,Brasília,Glauber,17,,normal,RSSSF
+2016-0036,Ceilândia,Chefe,30,,normal,RSSSF
+2016-0036,Ceilândia,Liel,40,,normal,RSSSF
+2016-0037,Cruzeiro-DF,Rodrigo,51,,normal,RSSSF
+2016-0037,Cruzeiro-DF,Handerson,90,,normal,RSSSF
+2016-0037,Brasília,Santos,20,,normal,RSSSF
+2016-0037,Brasília,Nelinho,53,,normal,RSSSF
+2016-0037,Brasília,Giba,61,,normal,RSSSF
+2016-0037,Brasília,André,88,,normal,RSSSF
+2016-0038,SESP Brasília,Klysman,52,,normal,RSSSF
+2016-0038,SESP Brasília,Jacaré,86,,normal,RSSSF
+2016-0038,Santa Maria-DF,Maycon Paixão,10,,normal,RSSSF
+2016-0038,Santa Maria-DF,Maycon Paixão,45,,normal,RSSSF
+2016-0038,Santa Maria-DF,Maycon Paixão,69,,normal,RSSSF
+2016-0038,Santa Maria-DF,Gordo,73,,normal,RSSSF
+2016-0039,Sobradinho,Dadinho,21,,normal,RSSSF
+2016-0039,Sobradinho,Betinho,67,,normal,RSSSF
+2016-0039,Brasiliense,Weldon,8,,normal,RSSSF
+2016-0042,Formosa,Caicedo,19,,normal,RSSSF
+2016-0042,CA Taguatinga,Rodrigo Marajó,61,,normal,RSSSF
+2016-0043,SESP Brasília,Jacaré,36,,normal,RSSSF
+2016-0043,SESP Brasília,Márcio,52,,normal,RSSSF
+2016-0043,SESP Brasília,Sérgio,56,,normal,RSSSF
+2016-0043,Cruzeiro-DF,Thiago Silva,20,,normal,RSSSF
+2016-0043,Cruzeiro-DF,Thiago Silva,33,,normal,RSSSF
+2016-0044,Ceilândia,Alex,11,,normal,RSSSF
+2016-0044,Ceilândia,Wisman,77,,normal,RSSSF
+2016-0044,Sobradinho,Lucas Fernandes,79,,normal,RSSSF
+2016-0045,CA Taguatinga,Abmael,35,,normal,RSSSF
+2016-0045,CA Taguatinga,Adauto,45,3,normal,RSSSF
+2016-0045,Santa Maria-DF,Maicon,63,,normal,RSSSF
+2016-0046,Brasiliense,Matheuzinho,35,,normal,RSSSF
+2016-0046,Brasiliense,Peninha,41,,normal,RSSSF
+2016-0047,Unaí EC,Diogenis,74,,normal,RSSSF
+2016-0048,Sobradinho,Betinho,81,,normal,RSSSF
+2016-0050,Formosa,Juninho,8,,normal,RSSSF
+2016-0052,Gama,Eduardo,8,,normal,RSSSF
+2016-0053,Brasília,Santos,52,,normal,RSSSF
+2016-0053,Luziânia,Dan,50,,normal,RSSSF
+2016-0055,Santa Maria-DF,Bruno,59,,normal,RSSSF
+2016-0056,Brasiliense,Gilvan,60,,normal,RSSSF
+2016-0056,Brasiliense,Caio,67,,normal,RSSSF
+2016-0057,Ceilândia,Badhuga,8,,normal,RSSSF
+2016-0057,Ceilândia,Maninho,90,1,normal,RSSSF
+2016-0057,Luziânia,Rodriguinho,20,,normal,RSSSF
+2016-0057,Luziânia,Daniel,76,,normal,RSSSF
+2016-0059,Brasília,Willian,25,,normal,RSSSF
+2016-0060,Gama,Dodo,45,2,penalti,RSSSF
+2016-0060,Gama,Thiago Gaúcho,66,,normal,RSSSF
+2016-0060,Unaí EC,Yago,31,,normal,RSSSF
+2016-0060,Unaí EC,Luizinho,47,,normal,RSSSF
+2016-0060,Unaí EC,Diogenis,77,,normal,RSSSF
+2016-0062,Santa Maria-DF,Alex,89,,contra,RSSSF
+2016-0063,Luziânia,Alcione,9,,normal,RSSSF
+2016-0063,Luziânia,Daniel,14,,normal,RSSSF
+2016-0065,Brasília,Gilmar,34,,normal,RSSSF
+2016-0065,Brasília,Thiago,56,,contra,RSSSF
+2016-0065,Brasília,Pedrinho,76,,normal,RSSSF
+2016-0065,SESP Brasília,Arthur,32,,normal,RSSSF
+2016-0066,Brasiliense,Laécio,42,,normal,RSSSF
+2016-0066,Brasiliense,Peninha,87,,normal,RSSSF
+2016-0067,Unaí EC,Marcinho,82,,normal,RSSSF
+2016-0067,Brasiliense,Peninha,42,,normal,RSSSF
+2016-0069,Sobradinho,Betinho,65,,normal,RSSSF
+2016-0069,Luziânia,Aldo,34,,normal,RSSSF
+2016-0072,Luziânia,Marquinhos,42,,normal,RSSSF
+2016-0072,Luziânia,Willian Sarôa,52,,normal,RSSSF
+2016-0072,Sobradinho,Douglas Santos,59,,normal,RSSSF
+2016-0073,Brasiliense,Peninha,10,,normal,RSSSF
+2016-0073,Unaí EC,Diogenis,48,,normal,RSSSF
+2016-0074,Gama,Roberto,14,,normal,RSSSF
+2016-0074,Gama,Fabio Gama,53,,normal,RSSSF
+2016-0075,Luziânia,Aldo,8,,normal,RSSSF
+2016-0075,Gama,Thiago Gaúcho,35,,normal,RSSSF
+2016-0076,Ceilândia,Clécio,61,,normal,RSSSF
+2016-0077,Brasiliense,Kaká,11,,normal,RSSSF
+2016-0077,Brasiliense,Ramon,61,,normal,RSSSF
+2016-0077,Ceilândia,Clécio,23,,normal,RSSSF
+2016-0078,Gama,Rafael Grampola,10,,normal,RSSSF
+2016-0078,Luziânia,Aldo,32,,normal,RSSSF
+2016-0079,Luziânia,Tatuí,72,,normal,RSSSF
+2016-0079,Luziânia,Thiago Mariano,79,,normal,RSSSF
+2016-0080,Luziânia,Tatuí,85,,normal,RSSSF
+2017-0001,Real Brasília,Glauber,3,,normal,RSSSF
+2017-0002,Luziânia,Almir,9,,normal,RSSSF
+2017-0002,Paranoá,Emerick,90,5,penalti,RSSSF
+2017-0003,Brasília,Sadan,38,,normal,RSSSF
+2017-0003,Brasília,Wallace,57,,normal,RSSSF
+2017-0003,Sobradinho,Heltinho,33,,contra,RSSSF
+2017-0003,Sobradinho,Betinho,75,,normal,RSSSF
+2017-0003,Sobradinho,Betinho,85,,normal,RSSSF
+2017-0004,Gama,Eduardo,42,,normal,RSSSF
+2017-0004,Gama,Roberto Pitio,63,,normal,RSSSF
+2017-0006,Brasiliense,Elcarlos,81,,normal,RSSSF
+2017-0007,Santa Maria-DF,Lucas Bocão,51,,normal,RSSSF
+2017-0007,Gama,Jeferson,10,,normal,RSSSF
+2017-0007,Gama,Gaúcho,59,,normal,RSSSF
+2017-0008,Sobradinho,João de Deus,43,,normal,RSSSF
+2017-0008,Sobradinho,João de Deus,66,,normal,RSSSF
+2017-0008,Unaí EC,Magal,17,,normal,RSSSF
+2017-0008,Unaí EC,Humberto,55,,normal,RSSSF
+2017-0010,Brasília,Wallace,4,,normal,RSSSF
+2017-0010,Brasília,João Artur,38,,normal,RSSSF
+2017-0010,Brasília,Heltinho,84,,normal,RSSSF
+2017-0011,CA Taguatinga,Hebert,81,,normal,RSSSF
+2017-0011,Brasiliense,Nunes,46,,normal,RSSSF
+2017-0012,Real Brasília,Willian,38,,normal,RSSSF
+2017-0012,Real Brasília,Raphael Andrade,51,,normal,RSSSF
+2017-0012,Formosa,Michel Paulista,71,,normal,RSSSF
+2017-0013,Unaí EC,João Lucas,11,,normal,RSSSF
+2017-0013,Unaí EC,Dim,67,,normal,RSSSF
+2017-0013,Unaí EC,Dim,82,,normal,RSSSF
+2017-0013,Paranoá,Emerick,83,,normal,RSSSF
+2017-0014,Gama,Potita,19,,normal,RSSSF
+2017-0015,Luziânia,Rodrigo Barros,9,,normal,RSSSF
+2017-0016,Brasiliense,Luquinhas,74,,normal,RSSSF
+2017-0016,Brasiliense,Luquinhas,90,,normal,RSSSF
+2017-0016,Brasiliense,Aldo,76,,normal,RSSSF
+2017-0016,Sobradinho,Lucas,30,,normal,RSSSF
+2017-0017,CA Taguatinga,Diego,51,,normal,RSSSF
+2017-0017,Unaí EC,Cabecinha,47,,normal,RSSSF
+2017-0017,Unaí EC,João Lucas,76,,normal,RSSSF
+2017-0018,Brasília,João Artur,55,,normal,RSSSF
+2017-0018,Santa Maria-DF,Adenísio,69,,contra,RSSSF
+2017-0018,Santa Maria-DF,Fábio Silva,65,,normal,RSSSF
+2017-0018,Santa Maria-DF,Fábio Silva,86,,normal,RSSSF
+2017-0018,Santa Maria-DF,Glenisson,90,1,normal,RSSSF
+2017-0019,Paranoá,Paulo,51,,normal,RSSSF
+2017-0019,Sobradinho,João de Deus,90,1,normal,RSSSF
+2017-0020,Luziânia,Caué,76,,normal,RSSSF
+2017-0020,Ceilândia,Gilmar Herê,31,,normal,RSSSF
+2017-0020,Ceilândia,Romarinho,50,,normal,RSSSF
+2017-0020,Ceilândia,Badhiuga,90,3,normal,RSSSF
+2017-0022,Brasiliense,Welton Felipe,10,,normal,RSSSF
+2017-0022,Brasiliense,Souza,85,,normal,RSSSF
+2017-0023,Formosa,Lincoln,60,,normal,RSSSF
+2017-0023,Ceilândia,Romarinho,39,,normal,RSSSF
+2017-0023,Ceilândia,Alcione,63,,normal,RSSSF
+2017-0024,Paranoá,Guto,15,,normal,RSSSF
+2017-0025,Unaí EC,Diego Nogueira,3,,normal,RSSSF
+2017-0025,Unaí EC,Breno,14,,normal,RSSSF
+2017-0025,Unaí EC,Flávio Mineiro,55,,normal,RSSSF
+2017-0025,Brasília,Wallace,28,,normal,RSSSF
+2017-0025,Brasília,Igor Kopke,83,,normal,RSSSF
+2017-0026,Santa Maria-DF,Fábio Silva,64,,normal,RSSSF
+2017-0026,Brasiliense,Mário,41,,normal,RSSSF
+2017-0026,Brasiliense,Nunes,90,1,normal,RSSSF
+2017-0027,Ceilândia,Romarinho,21,,normal,RSSSF
+2017-0027,Ceilândia,Elivelto,80,,normal,RSSSF
+2017-0027,Ceilândia,Michel Platini,90,2,normal,RSSSF
+2017-0027,CA Taguatinga,Bruno,9,,normal,RSSSF
+2017-0027,CA Taguatinga,Sena,47,,normal,RSSSF
+2017-0028,Formosa,Pedro Felipe,87,,normal,RSSSF
+2017-0029,Ceilândia,Formiga,8,,normal,RSSSF
+2017-0029,Ceilândia,Romarinho,81,,normal,RSSSF
+2017-0029,Ceilândia,Michel Platini,87,,normal,RSSSF
+2017-0030,Sobradinho,Léo Torres,41,,normal,RSSSF
+2017-0030,Sobradinho,Betinho,72,,normal,RSSSF
+2017-0030,Luziânia,Renatinho,18,,normal,RSSSF
+2017-0030,Luziânia,Robinho,60,,normal,RSSSF
+2017-0031,Brasiliense,Welton Felipe,83,,normal,RSSSF
+2017-0032,Real Brasília,Giba,10,,normal,RSSSF
+2017-0032,Santa Maria-DF,Werick,26,,contra,RSSSF
+2017-0033,Gama,Eduardo,13,,normal,RSSSF
+2017-0033,Gama,Roberto Pitio,44,,normal,RSSSF
+2017-0033,Gama,Roberto Pitio,74,,normal,RSSSF
+2017-0033,Gama,Roberto Pitio,80,,normal,RSSSF
+2017-0033,Gama,Dudu Gago,89,,normal,RSSSF
+2017-0034,Real Brasília,André,56,,normal,RSSSF
+2017-0034,Real Brasília,Sandi,72,,normal,RSSSF
+2017-0035,CA Taguatinga,Falcão,76,,contra,RSSSF
+2017-0035,Santa Maria-DF,Romário,13,,normal,RSSSF
+2017-0035,Santa Maria-DF,Romário,21,,normal,RSSSF
+2017-0036,Brasiliense,Reinaldo,78,,normal,RSSSF
+2017-0036,Brasiliense,Luquinhas,85,,normal,RSSSF
+2017-0037,Formosa,Michel Paulista,24,,penalti,RSSSF
+2017-0037,Formosa,Michel Paulista,74,,normal,RSSSF
+2017-0037,Formosa,Pedro Felipe,29,,normal,RSSSF
+2017-0037,Sobradinho,Betinho,20,,normal,RSSSF
+2017-0037,Sobradinho,João de Deus,57,,normal,RSSSF
+2017-0037,Sobradinho,Ranyelle,71,,normal,RSSSF
+2017-0037,Sobradinho,Kelvin,76,,normal,RSSSF
+2017-0038,Gama,Alvinho,30,,normal,RSSSF
+2017-0040,Brasília,Daniel Vargas,11,,normal,RSSSF
+2017-0040,Formosa,Michel Paulista,31,,normal,RSSSF
+2017-0040,Formosa,Michel Paulista,59,,normal,RSSSF
+2017-0042,Unaí EC,Zé Wilson,37,,normal,RSSSF
+2017-0042,Unaí EC,Diogenis,81,,normal,RSSSF
+2017-0042,Real Brasília,Hyago,60,,normal,RSSSF
+2017-0043,Paranoá,Guto,83,,normal,RSSSF
+2017-0044,Ceilândia,Emerson Martins,70,,normal,RSSSF
+2017-0045,Luziânia,Thompson,20,,normal,RSSSF
+2017-0045,Luziânia,Alex,53,,normal,RSSSF
+2017-0045,Luziânia,Alex,89,,normal,RSSSF
+2017-0045,Luziânia,Rodrigo Barros,69,,normal,RSSSF
+2017-0045,Luziânia,Renatinho,82,,normal,RSSSF
+2017-0046,Gama,Pedrão,49,,normal,RSSSF
+2017-0046,Brasiliense,Reinaldo,53,,normal,RSSSF
+2017-0047,Real Brasília,Jorginho,16,,normal,RSSSF
+2017-0047,Sobradinho,Kelvin,65,,normal,RSSSF
+2017-0048,Santa Maria-DF,Dedé,10,,normal,RSSSF
+2017-0048,Santa Maria-DF,Chulapa,62,,normal,RSSSF
+2017-0049,Paranoá,Emerick,55,,normal,RSSSF
+2017-0049,CA Taguatinga,Diego,45,,normal,RSSSF
+2017-0049,CA Taguatinga,Diego,83,,normal,RSSSF
+2017-0050,Ceilândia,Romarinho,73,,normal,RSSSF
+2017-0051,Luziânia,Dan,81,,normal,RSSSF
+2017-0052,Brasiliense,Luquinhas,27,,normal,RSSSF
+2017-0052,Brasília,Waitthman,59,,normal,RSSSF
+2017-0052,Brasília,Waitthman,79,,normal,RSSSF
+2017-0052,Brasília,Waitthman,85,,normal,RSSSF
+2017-0053,Gama,Baiano,72,,falta,RSSSF
+2017-0054,CA Taguatinga,Sena,34,,normal,RSSSF
+2017-0054,Real Brasília,Dudu,44,,penalti,RSSSF
+2017-0055,Paranoá,Zumba,58,,normal,RSSSF
+2017-0056,Sobradinho,Kelvin,22,,normal,RSSSF
+2017-0056,Sobradinho,China,31,,normal,RSSSF
+2017-0056,Sobradinho,Betinho,80,,normal,RSSSF
+2017-0056,Gama,Alvinho,25,,normal,RSSSF
+2017-0057,Santa Maria-DF,Chulapa,10,,normal,RSSSF
+2017-0058,Ceilândia,Felipe Cirne,76,,falta,RSSSF
+2017-0058,Gama,Potita,42,,normal,RSSSF
+2017-0059,CA Taguatinga,Emerson,30,,normal,RSSSF
+2017-0059,CA Taguatinga,Batata,38,,normal,RSSSF
+2017-0059,CA Taguatinga,Diego,90,2,normal,RSSSF
+2017-0059,Formosa,Daniel Marques,51,,normal,RSSSF
+2017-0059,Formosa,Mandágua,60,,normal,RSSSF
+2017-0059,Formosa,Pedro Felipe,73,,normal,RSSSF
+2017-0059,Formosa,Michel Paulista,78,,normal,RSSSF
+2017-0060,Sobradinho,Kelvin,21,,normal,RSSSF
+2017-0060,Ceilândia,Badhiuga,90,2,normal,RSSSF
+2017-0061,Brasília,Daniel,52,,normal,RSSSF
+2017-0061,Brasília,Higor,75,,normal,RSSSF
+2017-0061,CA Taguatinga,Diego,73,,normal,RSSSF
+2017-0061,CA Taguatinga,Diego,79,,normal,RSSSF
+2017-0062,Santa Maria-DF,Jeferson Carioca,71,,normal,RSSSF
+2017-0062,Sobradinho,Pedro Gabriel,73,,normal,RSSSF
+2017-0063,Ceilândia,Romarinho,1,,normal,RSSSF
+2017-0063,Ceilândia,Didão,11,,normal,RSSSF
+2017-0063,Ceilândia,Michel Platini,48,,normal,RSSSF
+2017-0064,Brasiliense,Márcio Diogo,39,,normal,RSSSF
+2017-0064,Brasiliense,Reinaldo,80,,normal,RSSSF
+2017-0065,Unaí EC,Diego Brito,2,,contra,RSSSF
+2017-0065,Unaí EC,Caio,68,,normal,RSSSF
+2017-0065,Formosa,Edson,31,,normal,RSSSF
+2017-0065,Formosa,Ratinho,39,,normal,RSSSF
+2017-0066,Gama,Gordo,1,,normal,RSSSF
+2017-0066,Gama,Gordo,34,,normal,RSSSF
+2017-0066,Real Brasília,Santos,18,,normal,RSSSF
+2017-0066,Real Brasília,Léo Santos,39,,normal,RSSSF
+2017-0067,Unaí EC,Dim,35,,normal,RSSSF
+2017-0068,Santa Maria-DF,Fábio Silva,12,,normal,RSSSF
+2017-0069,Brasiliense,Nunes,62,,normal,RSSSF
+2017-0069,Brasiliense,Aldo,65,,normal,RSSSF
+2017-0069,Brasiliense,Aldo,89,,normal,RSSSF
+2017-0070,Luziânia,Dan,36,,normal,RSSSF
+2017-0070,Ceilândia,Formiga,22,,normal,RSSSF
+2017-0070,Ceilândia,Badhiuga,58,,normal,RSSSF
+2017-0070,Ceilândia,Romarinho,61,,normal,RSSSF
+2017-0070,Ceilândia,Romarinho,69,,normal,RSSSF
+2017-0070,Ceilândia,Romarinho,80,,normal,RSSSF
+2017-0071,Ceilândia,Wallinson,7,,normal,RSSSF
+2017-0072,Brasiliense,Márcio Diogo,80,,normal,RSSSF
+2017-0072,Real Brasília,Vitor Hugo,8,,normal,RSSSF
+2017-0072,Real Brasília,Giba,77,,normal,RSSSF
+2017-0073,Sobradinho,Betinho,42,,normal,RSSSF
+2017-0074,Gama,Roberto Pitio,20,,normal,RSSSF
+2017-0074,Gama,Alvinho,70,,normal,RSSSF
+2017-0074,Unaí EC,Cleiton Júlio,34,,normal,RSSSF
+2017-0075,Unaí EC,Breno,69,,normal,RSSSF
+2017-0075,Ceilândia,Badhiuga,56,,normal,RSSSF
+2017-0076,Sobradinho,Péricles,58,,normal,RSSSF
+2017-0076,Brasiliense,Reinaldo,,,normal,RSSSF
+2017-0076,Brasiliense,Souza,90,3,normal,RSSSF
+2017-0077,Brasiliense,Nunes,10,,normal,RSSSF
+2017-0077,Brasiliense,Nunes,63,,penalti,RSSSF
+2017-0077,Brasiliense,Preto Costa,40,,normal,RSSSF
+2017-0077,Brasiliense,Patrick,90,3,normal,RSSSF
+2017-0077,Sobradinho,China,45,,normal,RSSSF
+2017-0078,Ceilândia,Romarinho,62,,normal,RSSSF
+2017-0078,Ceilândia,Romarinho,67,,normal,RSSSF
+2017-0078,Unaí EC,Carlos Henrique,53,,normal,RSSSF
+2017-0079,Ceilândia,Michel Platini,8,,normal,RSSSF
+2017-0079,Ceilândia,Badhiuga,,,normal,RSSSF
+2017-0079,Brasiliense,Reinaldo,34,,normal,RSSSF
+2017-0079,Brasiliense,Aldo,72,,normal,RSSSF
+2017-0080,Brasiliense,Reinaldo,47,,normal,RSSSF
+2017-0080,Brasiliense,Nunes,71,,normal,RSSSF
+2017-0080,Brasiliense,Souza,80,,falta,RSSSF
+2017-0080,Ceilândia,Romarinho,33,,normal,RSSSF
+2017-0080,Ceilândia,Romarinho,89,,normal,RSSSF
+2018-0001,Santa Maria-DF,Rafael,40,,normal,RSSSF
+2018-0001,Santa Maria-DF,Marcelo Passos,82,,penalti,RSSSF
+2018-0001,Luziânia,Índio,33,,normal,RSSSF
+2018-0001,Luziânia,China,90,2,normal,RSSSF
+2018-0002,Unaí EC,Paulo Renê,2,,normal,RSSSF
+2018-0003,Sobradinho,Geovane,45,3,normal,RSSSF
+2018-0003,Sobradinho,Platini,59,,normal,RSSSF
+2018-0003,Formosa,Daniel Costa,85,,normal,RSSSF
+2018-0004,Brasiliense,Souza,36,,normal,RSSSF
+2018-0004,Real Brasília,Vitor Hugo,5,,normal,RSSSF
+2018-0004,Real Brasília,Pedrinho,90,3,normal,RSSSF
+2018-0005,Gama,Fernandinho,26,,normal,RSSSF
+2018-0005,Riacho City,Bigu,4,,normal,RSSSF
+2018-0005,Riacho City,Maiqui,72,,falta,RSSSF
+2018-0006,Paranoá,Imperador,16,,normal,RSSSF
+2018-0007,Real Brasília,Kaio,9,,normal,RSSSF
+2018-0007,Real Brasília,Baiano,26,,penalti,RSSSF
+2018-0007,Unaí EC,Paulo Renê,3,,normal,RSSSF
+2018-0007,Unaí EC,Paulo Renê,24,,penalti,RSSSF
+2018-0008,Samambaia,Felipe,35,,normal,RSSSF
+2018-0008,Brasiliense,Romarinho,34,,normal,RSSSF
+2018-0008,Brasiliense,Reinaldo,63,,normal,RSSSF
+2018-0010,Sobradinho,Platini,88,,normal,RSSSF
+2018-0011,Gama,Robston,39,,penalti,RSSSF
+2018-0011,Gama,Felipe,47,,normal,RSSSF
+2018-0012,Real Brasília,Vitor Hugo,11,,normal,RSSSF
+2018-0012,Real Brasília,Daniel,47,,normal,RSSSF
+2018-0013,Ceilândia,Didão,51,,normal,RSSSF
+2018-0013,Ceilândia,Formiga,67,,normal,RSSSF
+2018-0013,Ceilândia,Gago,84,,normal,RSSSF
+2018-0014,Sobradinho,Mirandinha,45,,normal,RSSSF
+2018-0014,Samambaia,Amoroso,52,,normal,RSSSF
+2018-0015,Gama,Murilo,29,,normal,RSSSF
+2018-0015,Gama,Fernandinho,41,,normal,RSSSF
+2018-0015,Paranoá,Lucas Vitor,69,,normal,RSSSF
+2018-0016,Luziânia,Paranaguá,90,3,penalti,RSSSF
+2018-0016,Brasiliense,Nunes,81,,normal,RSSSF
+2018-0017,Paranoá,Rafael,90,1,penalti,RSSSF
+2018-0017,Sobradinho,Platini,72,,normal,RSSSF
+2018-0017,Sobradinho,Rambo,86,,normal,RSSSF
+2018-0018,Unaí EC,Paulo Renê,81,,normal,RSSSF
+2018-0019,Real Brasília,Baiano,34,,penalti,RSSSF
+2018-0019,Ceilândia,Elivelto,12,,penalti,RSSSF
+2018-0019,Ceilândia,Formiga,56,,normal,RSSSF
+2018-0020,Formosa,Cardoso,65,,normal,RSSSF
+2018-0021,Gama,Fábio Saci,3,,normal,RSSSF
+2018-0021,Gama,Murilo,80,,normal,RSSSF
+2018-0021,Gama,Rafinha,90,1,normal,RSSSF
+2018-0023,Real Brasília,Jorginho,70,,normal,RSSSF
+2018-0023,Riacho City,Zé Augusto,25,,penalti,RSSSF
+2018-0023,Riacho City,Igor,39,,normal,RSSSF
+2018-0024,Formosa,Cardoso,83,,normal,RSSSF
+2018-0025,Brasiliense,Nunes,41,,normal,RSSSF
+2018-0025,Brasiliense,Filipe Cirne,79,,normal,RSSSF
+2018-0025,Gama,Gordo,7,,normal,RSSSF
+2018-0026,Unaí EC,Paulo Renê,8,,normal,RSSSF
+2018-0026,Sobradinho,Geovane,44,,normal,RSSSF
+2018-0026,Sobradinho,Platini,54,,normal,RSSSF
+2018-0027,Unaí EC,Paulo Renê,16,,normal,RSSSF
+2018-0028,Real Brasília,Baiano,14,,penalti,RSSSF
+2018-0029,Samambaia,Amoroso,79,,penalti,RSSSF
+2018-0030,Luziânia,Rodrigo,87,,normal,RSSSF
+2018-0030,Luziânia,China,89,,normal,RSSSF
+2018-0031,Gama,Everton,90,,contra,RSSSF
+2018-0031,Gama,Fábio Saci,26,,normal,RSSSF
+2018-0031,Gama,Lúcio,36,,normal,RSSSF
+2018-0031,Gama,Robston,41,,normal,RSSSF
+2018-0031,Gama,Robston,65,,normal,RSSSF
+2018-0031,Santa Maria-DF,Junior Bala,15,,normal,RSSSF
+2018-0031,Santa Maria-DF,Amaral,18,,normal,RSSSF
+2018-0032,Sobradinho,Geovane,31,,normal,RSSSF
+2018-0032,Sobradinho,Igor,60,,normal,RSSSF
+2018-0032,Gama,Tarta,52,,normal,RSSSF
+2018-0032,Gama,Jacó,65,,normal,RSSSF
+2018-0033,Luziânia,Anjinho,63,,normal,RSSSF
+2018-0033,Luziânia,China,75,,normal,RSSSF
+2018-0034,Riacho City,Elivelto,33,,penalti,RSSSF
+2018-0034,Ceilândia,Allann Delon,36,,falta,RSSSF
+2018-0034,Ceilândia,Cauê,39,,normal,RSSSF
+2018-0035,Unaí EC,Paulo Renê,31,,normal,RSSSF
+2018-0035,Unaí EC,David,68,,normal,RSSSF
+2018-0035,Unaí EC,Igor Pato,84,,normal,RSSSF
+2018-0035,Santa Maria-DF,Marcelo Passos,50,,penalti,RSSSF
+2018-0036,Brasiliense,Nunes,3,,normal,RSSSF
+2018-0036,Brasiliense,Romarinho,53,,normal,RSSSF
+2018-0036,Brasiliense,Romarinho,60,,normal,RSSSF
+2018-0037,Real Brasília,Kaio,21,,normal,RSSSF
+2018-0037,Real Brasília,Baiano,88,,penalti,RSSSF
+2018-0037,Formosa,Weslley Brasília,26,,normal,RSSSF
+2018-0037,Formosa,Marcos Paullo,67,,normal,RSSSF
+2018-0038,Unaí EC,Paulo Renê,66,,normal,RSSSF
+2018-0038,Luziânia,China,45,1,normal,RSSSF
+2018-0039,Ceilândia,Cauê,11,,normal,RSSSF
+2018-0039,Ceilândia,Wallace,16,,normal,RSSSF
+2018-0039,Ceilândia,Wallace,47,,normal,RSSSF
+2018-0039,Ceilândia,Vavá,68,,normal,RSSSF
+2018-0039,Paranoá,Weverton,50,,normal,RSSSF
+2018-0040,Brasiliense,Nunes,64,,normal,RSSSF
+2018-0041,Unaí EC,Zé Wilson,11,,falta,RSSSF
+2018-0041,Unaí EC,Zé Wilson,65,,normal,RSSSF
+2018-0041,Gama,Robston,32,,normal,RSSSF
+2018-0041,Gama,Tarta,51,,normal,RSSSF
+2018-0041,Gama,Tarta,73,,normal,RSSSF
+2018-0041,Gama,Tarta,81,,normal,RSSSF
+2018-0042,Paranoá,Igor Moura,49,,normal,RSSSF
+2018-0042,Formosa,Cardoso,35,,normal,RSSSF
+2018-0043,Brasiliense,Nunes,23,,normal,RSSSF
+2018-0043,Brasiliense,Aldo,72,,normal,RSSSF
+2018-0043,Brasiliense,Aldo,81,,normal,RSSSF
+2018-0043,Brasiliense,Mário,88,,normal,RSSSF
+2018-0044,Riacho City,Pedrinho,12,,normal,RSSSF
+2018-0045,Luziânia,Índio,17,,normal,RSSSF
+2018-0045,Luziânia,Júlio,29,,normal,RSSSF
+2018-0045,Luziânia,Pedro,72,,normal,RSSSF
+2018-0045,Real Brasília,Dedê,45,2,normal,RSSSF
+2018-0045,Real Brasília,Vitor Hugo,90,2,normal,RSSSF
+2018-0045,Real Brasília,Daniel,90,3,normal,RSSSF
+2018-0046,Ceilândia,Didão,88,,normal,RSSSF
+2018-0047,Real Brasília,Daniel,58,,normal,RSSSF
+2018-0049,Formosa,Weslley Brasília,29,,normal,RSSSF
+2018-0049,Formosa,Weslley Brasília,62,,normal,RSSSF
+2018-0049,Luziânia,Índio,70,,normal,RSSSF
+2018-0049,Luziânia,Catatau,75,,normal,RSSSF
+2018-0050,Riacho City,Willian Amendoim,11,,normal,RSSSF
+2018-0050,Riacho City,Igor,89,,normal,RSSSF
+2018-0050,Paranoá,Lucas Vitor,45,1,normal,RSSSF
+2018-0050,Paranoá,Weverton,67,,normal,RSSSF
+2018-0051,Gama,Fabio Gama,63,,normal,RSSSF
+2018-0052,Santa Maria-DF,Ericsson,6,,normal,RSSSF
+2018-0052,Sobradinho,Luan,3,,normal,RSSSF
+2018-0052,Sobradinho,Platini,68,,normal,RSSSF
+2018-0053,Real Brasília,Daniel,3,,normal,RSSSF
+2018-0053,Real Brasília,Willian,11,,normal,RSSSF
+2018-0054,Samambaia,Amoroso,4,,penalti,RSSSF
+2018-0054,Samambaia,Neiva,19,,normal,RSSSF
+2018-0054,Santa Maria-DF,Gil,38,,normal,RSSSF
+2018-0054,Santa Maria-DF,Gil,49,,normal,RSSSF
+2018-0055,Ceilândia,Formiga,30,,normal,RSSSF
+2018-0055,Ceilândia,Elivelto,36,,normal,RSSSF
+2018-0055,Ceilândia,Emerson Martins,40,,normal,RSSSF
+2018-0056,Formosa,Cardoso,1,,normal,RSSSF
+2018-0057,Sobradinho,Platini,34,,normal,RSSSF
+2018-0057,Brasiliense,Romarinho,4,,normal,RSSSF
+2018-0057,Brasiliense,Nunes,15,,penalti,RSSSF
+2018-0058,Santa Maria-DF,Thompson,46,,normal,RSSSF
+2018-0060,Ceilândia,Gago,31,,normal,RSSSF
+2018-0061,Santa Maria-DF,Juninho,14,,normal,RSSSF
+2018-0061,Santa Maria-DF,Junior Bala,38,,normal,RSSSF
+2018-0061,Santa Maria-DF,Gil,75,,normal,RSSSF
+2018-0061,Santa Maria-DF,Romário,88,,normal,RSSSF
+2018-0062,Ceilândia,Formiga,13,,normal,RSSSF
+2018-0062,Ceilândia,Formiga,90,1,normal,RSSSF
+2018-0062,Ceilândia,Elivelto,45,1,normal,RSSSF
+2018-0062,Ceilândia,Ronan,70,,normal,RSSSF
+2018-0062,Ceilândia,Cauê,81,,normal,RSSSF
+2018-0062,Samambaia,Amoroso,38,,normal,RSSSF
+2018-0062,Samambaia,Amoroso,43,,normal,RSSSF
+2018-0063,Sobradinho,Luan,84,,normal,RSSSF
+2018-0064,Unaí EC,Dim,39,,normal,RSSSF
+2018-0064,Unaí EC,Taison,59,,normal,RSSSF
+2018-0065,Brasiliense,Reinaldo,27,,normal,RSSSF
+2018-0065,Brasiliense,Reinaldo,62,,normal,RSSSF
+2018-0065,Formosa,Cardoso,20,,normal,RSSSF
+2018-0065,Formosa,Marcos Paullo,45,5,normal,RSSSF
+2018-0066,Gama,Fabio Gama,35,,normal,RSSSF
+2018-0067,Luziânia,Gilmar,7,,penalti,RSSSF
+2018-0067,Gama,Pitio,45,2,normal,RSSSF
+2018-0068,Brasiliense,Luquinhas,33,,normal,RSSSF
+2018-0068,Brasiliense,Filipe Cirne,73,,normal,RSSSF
+2018-0069,Real Brasília,Baiano,43,,normal,RSSSF
+2018-0069,Real Brasília,Baiano,88,,penalti,RSSSF
+2018-0069,Sobradinho,Vitor Hugo,6,,contra,RSSSF
+2018-0069,Sobradinho,Platini,35,,normal,RSSSF
+2018-0069,Sobradinho,Platini,77,,normal,RSSSF
+2018-0069,Sobradinho,Platini,90,1,normal,RSSSF
+2018-0070,Ceilândia,Didão,46,,normal,RSSSF
+2018-0070,Ceilândia,Ronan,79,,normal,RSSSF
+2018-0071,Brasiliense,Nunes,54,,normal,RSSSF
+2018-0071,Brasiliense,Zizu,60,,normal,RSSSF
+2018-0072,Luziânia,China,73,,normal,RSSSF
+2018-0073,Ceilândia,Julio Ferrari,62,,normal,RSSSF
+2018-0073,Formosa,Cardoso,12,,normal,RSSSF
+2018-0074,Sobradinho,Platini,29,,normal,RSSSF
+2018-0074,Sobradinho,Mirandinha,67,,normal,RSSSF
+2018-0074,Real Brasília,Kaká,82,,normal,RSSSF
+2018-0075,Sobradinho,Mirandinha,4,,normal,RSSSF
+2018-0075,Sobradinho,Platini,77,,normal,RSSSF
+2018-0075,Sobradinho,Everton,90,4,normal,RSSSF
+2018-0075,Ceilândia,Emerson Martins,36,,normal,RSSSF
+2018-0076,Luziânia,China,33,,normal,RSSSF
+2018-0077,Brasiliense,Rodrigo,40,,contra,RSSSF
+2018-0077,Brasiliense,Nunes,51,,normal,RSSSF
+2018-0077,Luziânia,Índio,47,,normal,RSSSF
+2018-0079,Brasiliense,Reinaldo,25,,normal,RSSSF
+2019-0001,Brasiliense,Peninha,19,,penalti,RSSSF
+2019-0001,Brasiliense,Almir,59,,normal,RSSSF
+2019-0001,Brasiliense,Romarinho,74,,penalti,RSSSF
+2019-0002,Unaí EC,Richely,53,,normal,RSSSF
+2019-0003,Gama,Tarta,11,,normal,RSSSF
+2019-0003,Gama,Tarta,17,,normal,RSSSF
+2019-0003,Gama,Jefferson Maranhão,24,,normal,RSSSF
+2019-0003,Gama,Jefferson Maranhão,27,,normal,RSSSF
+2019-0003,Gama,Jefferson Maranhão,32,,normal,RSSSF
+2019-0004,Ceilândia,Gabriel,75,,normal,RSSSF
+2019-0004,Real Brasília,Eduardo,57,,normal,RSSSF
+2019-0005,Sobradinho,Vaninho,17,,normal,RSSSF
+2019-0005,Sobradinho,Luiz Felipe,73,,normal,RSSSF
+2019-0005,Sobradinho,Lucas Victor,85,,normal,RSSSF
+2019-0006,Formosa,Elton,8,,normal,RSSSF
+2019-0007,Real Brasília,Roger Gaúcho,30,,normal,RSSSF
+2019-0007,Real Brasília,Filipe Cirne,70,,normal,RSSSF
+2019-0008,Gama,Gilsinho,45,1,normal,RSSSF
+2019-0009,Brasiliense,Almir,30,,normal,RSSSF
+2019-0009,Brasiliense,Badhuga,63,,normal,RSSSF
+2019-0009,Brasiliense,Luquinhas,77,,normal,RSSSF
+2019-0010,Santa Maria-DF,Rael,90,,normal,RSSSF
+2019-0010,Formosa,Foguinho,52,,normal,RSSSF
+2019-0011,Luziânia,Allanzinho,23,,normal,RSSSF
+2019-0011,Luziânia,Allanzinho,75,,normal,RSSSF
+2019-0011,Luziânia,Felipe,46,,normal,RSSSF
+2019-0013,Luziânia,Felipe,23,,normal,RSSSF
+2019-0013,Luziânia,Felipe,54,,normal,RSSSF
+2019-0013,Luziânia,Rodrigo Barros,32,,normal,RSSSF
+2019-0014,Sobradinho,Natan,39,,normal,RSSSF
+2019-0014,Taguatinga,Jonatas,58,,normal,RSSSF
+2019-0015,Ceilândia,Wallace,10,,normal,RSSSF
+2019-0015,Ceilândia,Dener,45,,normal,RSSSF
+2019-0015,Ceilândia,Kabrine,75,,normal,RSSSF
+2019-0015,Ceilândia,Gabriel,90,1,normal,RSSSF
+2019-0016,Formosa,Jean,15,,normal,RSSSF
+2019-0016,Unaí EC,Carlos Henrique,57,,normal,RSSSF
+2019-0017,Gama,Jefferson Maranhão,33,,normal,RSSSF
+2019-0017,Gama,Victor Xavier,87,,normal,RSSSF
+2019-0018,Capital CF,Daniel Felipe,31,,normal,RSSSF
+2019-0019,Luziânia,Felipe,60,,normal,RSSSF
+2019-0020,Brasiliense,Badhuga,90,2,normal,RSSSF
+2019-0021,Gama,Wisman,21,,normal,RSSSF
+2019-0021,Gama,Tarta,23,,normal,RSSSF
+2019-0021,Gama,Victor Xavier,25,,normal,RSSSF
+2019-0024,Riacho City,Vitinho,61,,normal,RSSSF
+2019-0024,Riacho City,Alessandro,69,,normal,RSSSF
+2019-0024,Sobradinho,Marlon,20,,normal,RSSSF
+2019-0024,Sobradinho,Rafael Fontes,69,,normal,RSSSF
+2019-0024,Sobradinho,João de Deus,87,,normal,RSSSF
+2019-0025,Unaí EC,David,6,,normal,RSSSF
+2019-0025,Unaí EC,Danilo Itaporanga,86,,penalti,RSSSF
+2019-0025,Riacho City,Alisson,77,,normal,RSSSF
+2019-0026,Capital CF,Maycon Douglas,86,,normal,RSSSF
+2019-0027,Gama,Victor Xavier,12,,normal,RSSSF
+2019-0027,Gama,Tarta,82,,normal,RSSSF
+2019-0027,Luziânia,Willian,34,,normal,RSSSF
+2019-0027,Luziânia,Marllon,86,,normal,RSSSF
+2019-0028,Brasiliense,Geovane,41,,normal,RSSSF
+2019-0028,Brasiliense,Gleicinho,58,,normal,RSSSF
+2019-0029,Sobradinho,João Manoel,7,,normal,RSSSF
+2019-0029,Sobradinho,João Manoel,16,,normal,RSSSF
+2019-0029,Formosa,Jessuí,49,,normal,RSSSF
+2019-0030,Real Brasília,Filipe Cirne,35,,normal,RSSSF
+2019-0030,Real Brasília,Caíque,48,,normal,RSSSF
+2019-0030,Real Brasília,Kaká,88,,normal,RSSSF
+2019-0030,Real Brasília,Nerison,90,,normal,RSSSF
+2019-0030,Santa Maria-DF,Cristiano,63,,normal,RSSSF
+2019-0031,Luziânia,Dedé,24,,normal,RSSSF
+2019-0031,Luziânia,Dan,63,,normal,RSSSF
+2019-0031,Luziânia,Willian,80,,normal,RSSSF
+2019-0032,Santa Maria-DF,Walace,87,,normal,RSSSF
+2019-0032,Ceilândia,Kabrine,41,,normal,RSSSF
+2019-0032,Ceilândia,Gago,46,,normal,RSSSF
+2019-0032,Ceilândia,Romarinho,49,,normal,RSSSF
+2019-0032,Ceilândia,Sami,85,,normal,RSSSF
+2019-0033,Brasiliense,Reinaldo,11,,normal,RSSSF
+2019-0033,Brasiliense,Geovane,70,,normal,RSSSF
+2019-0034,Taguatinga,Sandro,24,,normal,RSSSF
+2019-0034,Taguatinga,Jô Baiano,45,,normal,RSSSF
+2019-0034,Taguatinga,Marquinhos,48,,normal,RSSSF
+2019-0034,Taguatinga,Marquinhos,65,,normal,RSSSF
+2019-0035,Real Brasília,Igor Balotelli,16,,normal,RSSSF
+2019-0035,Unaí EC,David,90,,normal,RSSSF
+2019-0036,Formosa,Jessuí,6,,normal,RSSSF
+2019-0036,Gama,Jefferson Maranhão,33,,normal,RSSSF
+2019-0036,Gama,Nunes,86,,normal,RSSSF
+2019-0038,Real Brasília,Lucas Rangel,6,,normal,RSSSF
+2019-0038,Real Brasília,Lucas,44,,normal,RSSSF
+2019-0039,Brasiliense,Almir,39,,normal,RSSSF
+2019-0040,Gama,Nunes,57,,normal,RSSSF
+2019-0041,Sobradinho,Ewertton,20,,normal,RSSSF
+2019-0042,Capital CF,Thiago Thomaz,33,,normal,RSSSF
+2019-0042,Capital CF,Jobson,60,,normal,RSSSF
+2019-0043,Real Brasília,Roberto Pitio,26,,normal,RSSSF
+2019-0043,Real Brasília,Roberto Pitio,54,,normal,RSSSF
+2019-0044,Formosa,Jessuí,44,,normal,RSSSF
+2019-0045,Unaí EC,Danilo Itaporanga,4,,normal,RSSSF
+2019-0045,Unaí EC,Leandro Aguiar,57,,normal,RSSSF
+2019-0046,Brasiliense,Emerson Martins,8,,normal,RSSSF
+2019-0046,Brasiliense,Morais,51,,penalti,RSSSF
+2019-0047,Gama,Tarta,32,,normal,RSSSF
+2019-0047,Gama,Nunes,39,,penalti,RSSSF
+2019-0047,Gama,Nunes,55,,normal,RSSSF
+2019-0047,Gama,Thiago Gaúcho,53,,normal,RSSSF
+2019-0047,Sobradinho,Rafael Fontes,14,,normal,RSSSF
+2019-0048,Riacho City,Luizinho,12,,normal,RSSSF
+2019-0048,Capital CF,Daniel Felipe,14,,normal,RSSSF
+2019-0048,Capital CF,Anjinho,29,,normal,RSSSF
+2019-0048,Capital CF,Jobson,88,,normal,RSSSF
+2019-0048,Capital CF,Thiago Thomaz,90,,normal,RSSSF
+2019-0049,Unaí EC,David,32,,normal,RSSSF
+2019-0049,Unaí EC,Danilo Itaporanga,41,,normal,RSSSF
+2019-0051,Formosa,Jessuí,24,,normal,RSSSF
+2019-0051,Formosa,Aelson,68,,normal,RSSSF
+2019-0051,Luziânia,Matheus,45,,normal,RSSSF
+2019-0051,Luziânia,Dan,78,,normal,RSSSF
+2019-0053,Capital CF,Mateus Rogério,82,,normal,RSSSF
+2019-0053,Real Brasília,Filipe Cirne,45,1,normal,RSSSF
+2019-0054,Gama,Nunes,20,,penalti,RSSSF
+2019-0055,Gama,Gusttavo,80,,normal,RSSSF
+2019-0057,Brasiliense,Maikon Leite,16,,normal,RSSSF
+2019-0058,Luziânia,Dan,27,,normal,RSSSF
+2019-0058,Luziânia,Perivaldo,55,,normal,RSSSF
+2019-0058,Luziânia,Renatinho,90,4,normal,RSSSF
+2019-0058,Ceilândia,David,1,,normal,RSSSF
+2019-0060,Formosa,Jessuí,3,,normal,RSSSF
+2019-0060,Formosa,Jessuí,10,,normal,RSSSF
+2019-0060,Formosa,Jessuí,45,,normal,RSSSF
+2019-0060,Formosa,Jean,76,,normal,RSSSF
+2019-0060,Formosa,Jean,90,,normal,RSSSF
+2019-0061,Sobradinho,João Manoel,18,,normal,RSSSF
+2019-0061,Sobradinho,João Manoel,41,,normal,RSSSF
+2019-0061,Sobradinho,Paulão,60,,normal,RSSSF
+2019-0061,Sobradinho,Luiz Felipe,78,,normal,RSSSF
+2019-0061,Sobradinho,Lucas Victor,90,,normal,RSSSF
+2019-0061,Santa Maria-DF,Maiqui,29,,normal,RSSSF
+2019-0061,Santa Maria-DF,Biro,75,,normal,RSSSF
+2019-0061,Santa Maria-DF,Marreta,84,,normal,RSSSF
+2019-0062,Formosa,Jessuí,1,,normal,RSSSF
+2019-0062,Capital CF,Jobson,79,,normal,RSSSF
+2019-0063,Gama,Wisman,57,,normal,RSSSF
+2019-0064,Luziânia,Felipe Tanque,11,,normal,RSSSF
+2019-0064,Real Brasília,Andrei Alba,67,,normal,RSSSF
+2019-0065,Brasiliense,Vitor Mariano,24,,normal,RSSSF
+2019-0065,Brasiliense,Vitor Mariano,32,,normal,RSSSF
+2019-0065,Brasiliense,Vitor Mariano,68,,normal,RSSSF
+2019-0065,Brasiliense,Walace,41,,normal,RSSSF
+2019-0065,Brasiliense,Welton Felipe,64,,normal,RSSSF
+2019-0065,Brasiliense,Mirandinha,80,,normal,RSSSF
+2019-0066,Ceilândia,Wilker,38,,normal,RSSSF
+2019-0069,Capital CF,Alysson Ferreira,43,,normal,RSSSF
+2019-0069,Capital CF,Matheus Lacerda,90,4,normal,RSSSF
+2019-0069,Brasiliense,Romarinho,67,,normal,RSSSF
+2019-0069,Brasiliense,Alex Murici,73,,normal,RSSSF
+2019-0070,Gama,Mário Henrique,35,,normal,RSSSF
+2019-0070,Gama,Wisman,86,,normal,RSSSF
+2019-0071,Luziânia,Allanzinho,56,,normal,RSSSF
+2019-0071,Unaí EC,Richely,18,,normal,RSSSF
+2019-0072,Gama,Felipe,43,,normal,RSSSF
+2019-0072,Formosa,Baganeli,7,,normal,RSSSF
+2019-0073,Brasiliense,Romarinho,50,,normal,RSSSF
+2019-0073,Brasiliense,Maikon Leite,54,,normal,RSSSF
+2019-0074,Real Brasília,Filipe Cirne,32,,normal,RSSSF
+2019-0074,Real Brasília,Paulinho,50,,normal,RSSSF
+2019-0074,Real Brasília,Rangel,67,,normal,RSSSF
+2019-0074,Sobradinho,João Manoel,60,,normal,RSSSF
+2019-0075,Unaí EC,Leandro Aguiar,44,,normal,RSSSF
+2019-0076,Real Brasília,Andrei Alba,40,,normal,RSSSF
+2019-0076,Gama,Mário Henrique,18,,normal,RSSSF
+2019-0076,Gama,Emerson,73,,normal,RSSSF
+2019-0077,Brasiliense,Romarinho,45,,normal,RSSSF
+2019-0077,Brasiliense,Badhuga,45,4,normal,RSSSF
+2019-0077,Brasiliense,Lúcio,90,3,normal,RSSSF
+2019-0077,Unaí EC,Richely,4,,normal,RSSSF
+2019-0077,Unaí EC,Danilo Itaporanga,88,,normal,RSSSF
+2019-0078,Gama,Tarta,39,,normal,RSSSF
+2019-0079,Gama,Victor Xavier,15,,normal,RSSSF
+2019-0079,Gama,Jefferson Maranhão,36,,normal,RSSSF
+2019-0079,Gama,Emerson,66,,normal,RSSSF
+2019-0079,Brasiliense,Badhuga,19,,normal,RSSSF
+2019-0080,Brasiliense,Michel Platini,57,,normal,RSSSF
+2019-0080,Brasiliense,Maikon Leite,77,,normal,RSSSF
+2019-0080,Gama,Tarta,18,,normal,RSSSF
+2019-0080,Gama,Gilsinho,56,,normal,RSSSF
+2020-0001,Real Brasília,Anderson,3,,normal,RSSSF
+2020-0001,Real Brasília,Davi Ceará,10,,normal,RSSSF
+2020-0001,Real Brasília,Davi Ceará,62,,normal,RSSSF
+2020-0001,Real Brasília,Gilvan,17,,normal,RSSSF
+2020-0002,Brasiliense,Marcos Aurélio,5,,normal,RSSSF
+2020-0002,Brasiliense,Marcos Aurélio,70,,normal,RSSSF
+2020-0003,Gama,Tarta,9,,normal,RSSSF
+2020-0003,Gama,Tarta,56,,normal,RSSSF
+2020-0003,Gama,Nunes,22,,penalti,RSSSF
+2020-0003,Gama,Emerson,78,,normal,RSSSF
+2020-0003,Gama,Norton,83,,normal,RSSSF
+2020-0003,Taguatinga,Acosta,71,,normal,RSSSF
+2020-0003,Taguatinga,Acosta,76,,normal,RSSSF
+2020-0004,Capital CF,Vitão,7,,normal,RSSSF
+2020-0005,Unaí EC,Hugo,50,,normal,RSSSF
+2020-0005,Unaí EC,Guibson,90,1,normal,RSSSF
+2020-0006,Luziânia,Kelvin,35,,normal,RSSSF
+2020-0007,Real Brasília,Pedrão,3,,normal,RSSSF
+2020-0007,Real Brasília,Wisman,52,,normal,RSSSF
+2020-0008,Paranoá,Neves,45,2,normal,RSSSF
+2020-0008,Capital CF,Azul,12,,normal,RSSSF
+2020-0008,Capital CF,Azul,36,,normal,RSSSF
+2020-0008,Capital CF,Vitão,65,,normal,RSSSF
+2020-0008,Capital CF,Americo,90,,normal,RSSSF
+2020-0009,Luziânia,Juninho,65,,normal,RSSSF
+2020-0010,Taguatinga,Martinely,64,,normal,RSSSF
+2020-0010,Brasiliense,Zé Love,85,,normal,RSSSF
+2020-0011,Sobradinho,Felipe Erthal,64,,normal,RSSSF
+2020-0011,Gama,Luquinhas,8,,normal,RSSSF
+2020-0011,Gama,Emerson,57,,normal,RSSSF
+2020-0011,Gama,Nunes,90,,normal,RSSSF
+2020-0012,Formosa,Wesley Brasília,68,,normal,RSSSF
+2020-0013,Real Brasília,Gilvan,27,,penalti,RSSSF
+2020-0013,Real Brasília,Gilvan,39,,penalti,RSSSF
+2020-0013,Real Brasília,Gilvan,53,,normal,RSSSF
+2020-0013,Real Brasília,Davi Ceará,44,,normal,RSSSF
+2020-0013,Real Brasília,Davi Ceará,74,,normal,RSSSF
+2020-0014,Luziânia,Titico,90,,normal,RSSSF
+2020-0014,Taguatinga,Rato,14,,normal,RSSSF
+2020-0014,Taguatinga,Vitor,38,,normal,RSSSF
+2020-0015,Unaí EC,Hugo,16,,normal,RSSSF
+2020-0015,Unaí EC,Felipe,30,,normal,RSSSF
+2020-0015,Unaí EC,Elber Carvalho,61,,normal,RSSSF
+2020-0015,Unaí EC,Nonato,90,4,normal,RSSSF
+2020-0015,Paranoá,Vitor,10,,normal,RSSSF
+2020-0015,Paranoá,Gabriel,23,,normal,RSSSF
+2020-0015,Paranoá,Alan,50,,normal,RSSSF
+2020-0015,Paranoá,Reis,74,,normal,RSSSF
+2020-0016,Gama,Luquinhas,1,,normal,RSSSF
+2020-0016,Gama,Luquinhas,37,,normal,RSSSF
+2020-0016,Gama,Jefferson Maranhão,40,,normal,RSSSF
+2020-0016,Gama,Jefferson Maranhão,66,,normal,RSSSF
+2020-0016,Gama,Nunes,58,,normal,RSSSF
+2020-0017,Formosa,João de Deus,45,1,normal,RSSSF
+2020-0017,Formosa,Mário Neto,80,,normal,RSSSF
+2020-0017,Formosa,Allan Paulista,88,,normal,RSSSF
+2020-0018,Real Brasília,Gilvan,21,,normal,RSSSF
+2020-0018,Real Brasília,Gilvan,37,,normal,RSSSF
+2020-0018,Real Brasília,Davi Ceará,65,,normal,RSSSF
+2020-0018,Real Brasília,Davi Ceará,72,,normal,RSSSF
+2020-0019,Gama,Michel Platini,18,,normal,RSSSF
+2020-0019,Gama,Michel Platini,27,,penalti,RSSSF
+2020-0019,Gama,Esquerdinha,30,,normal,RSSSF
+2020-0019,Gama,Wallace,53,,normal,RSSSF
+2020-0019,Gama,Júlio Lima,54,,normal,RSSSF
+2020-0019,Gama,Andrei Alba,67,,penalti,RSSSF
+2020-0020,Sobradinho,Douglas,79,,penalti,RSSSF
+2020-0020,Sobradinho,Felipe,90,2,normal,RSSSF
+2020-0020,Unaí EC,Vandal,62,,normal,RSSSF
+2020-0021,Brasiliense,Romarinho,1,,normal,RSSSF
+2020-0021,Brasiliense,Romarinho,4,,normal,RSSSF
+2020-0021,Brasiliense,Romarinho,31,,normal,RSSSF
+2020-0021,Brasiliense,Romarinho,40,,normal,RSSSF
+2020-0021,Brasiliense,Romarinho,83,,normal,RSSSF
+2020-0021,Brasiliense,Estevão,9,,contra,RSSSF
+2020-0021,Brasiliense,Peninha,12,,normal,RSSSF
+2020-0021,Brasiliense,Edno,90,,normal,RSSSF
+2020-0023,Luziânia,Juninho,21,,normal,RSSSF
+2020-0023,Luziânia,Rodrigo Menezes,25,,normal,RSSSF
+2020-0023,Formosa,Allan Paulista,20,,normal,RSSSF
+2020-0023,Formosa,Caio Carioca,28,,normal,RSSSF
+2020-0023,Formosa,Maiqui,60,,normal,RSSSF
+2020-0024,Brasiliense,Bruno Oliveira,28,,normal,RSSSF
+2020-0024,Brasiliense,Manoel,50,,normal,RSSSF
+2020-0024,Brasiliense,Manoel,57,,normal,RSSSF
+2020-0024,Brasiliense,Marcos Aurélio,70,,penalti,RSSSF
+2020-0024,Brasiliense,Neto Baiano,80,,normal,RSSSF
+2020-0025,Ceilândia,Felipe,33,,normal,RSSSF
+2020-0025,Ceilândia,Murilo,36,,normal,RSSSF
+2020-0025,Ceilândia,Vini,76,,normal,RSSSF
+2020-0026,Brasiliense,Manoel,45,1,normal,RSSSF
+2020-0026,Gama,Luquinhas,43,,normal,RSSSF
+2020-0026,Gama,Tarta,86,,falta,RSSSF
+2020-0028,Sobradinho,Felipe Marcelino,29,,normal,RSSSF
+2020-0028,Sobradinho,Matheus Alves,90,7,normal,RSSSF
+2020-0029,Formosa,Ronan,49,,normal,RSSSF
+2020-0029,Formosa,Wesley Brasília,72,,normal,RSSSF
+2020-0030,Unaí EC,Enzo,6,,normal,RSSSF
+2020-0030,Unaí EC,Felipe,13,,normal,RSSSF
+2020-0030,Unaí EC,Jackson,31,,normal,RSSSF
+2020-0030,Luziânia,Ivailson,22,,normal,RSSSF
+2020-0030,Luziânia,Allan,37,,normal,RSSSF
+2020-0031,Ceilandense,Anderson,44,,normal,RSSSF
+2020-0031,Real Brasília,Wisman,4,,normal,RSSSF
+2020-0031,Real Brasília,Gilvan,16,,normal,RSSSF
+2020-0032,Luziânia,Kelven,18,,normal,RSSSF
+2020-0032,Luziânia,Ferrugem,84,,normal,RSSSF
+2020-0032,Brasiliense,Zé Love,1,,normal,RSSSF
+2020-0032,Brasiliense,Zé Love,27,,normal,RSSSF
+2020-0032,Brasiliense,Rafael Donato,76,,normal,RSSSF
+2020-0033,Gama,Gustavo,68,,normal,RSSSF
+2020-0033,Gama,Michel Platini,75,,normal,RSSSF
+2020-0033,Gama,Nunes,85,,normal,RSSSF
+2020-0034,Sobradinho,Douglas,41,,penalti,RSSSF
+2020-0035,Taguatinga,Regino,,,normal,RSSSF
+2020-0035,Taguatinga,Lucas,55,,normal,RSSSF
+2020-0035,Taguatinga,Douglas Rato,85,,normal,RSSSF
+2020-0038,Gama,Nunes,18,,normal,RSSSF
+2020-0038,Gama,Gabriel,60,,normal,RSSSF
+2020-0038,Gama,Malaquias,63,,normal,RSSSF
+2020-0038,Gama,David Souza,69,,normal,RSSSF
+2020-0038,Gama,Balotelli,90,,normal,RSSSF
+2020-0039,Unaí EC,Vandal,11,,normal,RSSSF
+2020-0039,Taguatinga,Dan,69,,normal,RSSSF
+2020-0039,Taguatinga,Daniel Felipe,85,,normal,RSSSF
+2020-0040,Capital CF,Americo,20,,normal,RSSSF
+2020-0040,Capital CF,Mateus Rogério,90,5,normal,RSSSF
+2020-0040,Luziânia,Ducho,40,,normal,RSSSF
+2020-0040,Luziânia,Titico,74,,normal,RSSSF
+2020-0041,Sobradinho,Douglas,7,,normal,RSSSF
+2020-0041,Sobradinho,Danilo,22,,normal,RSSSF
+2020-0041,Formosa,Caio Carioca,41,,normal,RSSSF
+2020-0041,Formosa,João de Deus,66,,normal,RSSSF
+2020-0042,Brasiliense,Zé Love,45,6,normal,RSSSF
+2020-0043,Real Brasília,Mateus,3,,normal,RSSSF
+2020-0043,Real Brasília,Wisman,66,,normal,RSSSF
+2020-0043,Luziânia,Hebert,1,,normal,RSSSF
+2020-0043,Luziânia,Ueverton,36,,normal,RSSSF
+2020-0044,Brasiliense,Esquerdinha,11,,normal,RSSSF
+2020-0044,Brasiliense,Badhuga,27,,normal,RSSSF
+2020-0044,Brasiliense,Manoel,32,,normal,RSSSF
+2020-0044,Brasiliense,Neto Baiano,81,,penalti,RSSSF
+2020-0044,Unaí EC,Hugo,45,2,normal,RSSSF
+2020-0045,Gama,Michel Platini,75,,normal,RSSSF
+2020-0045,Gama,Michel Platini,89,,normal,RSSSF
+2020-0045,Capital CF,Americo,31,,normal,RSSSF
+2020-0045,Capital CF,PC,90,1,normal,RSSSF
+2020-0046,Formosa,Elton,9,,normal,RSSSF
+2020-0046,Formosa,Caio Carioca,16,,normal,RSSSF
+2020-0046,Formosa,Maiqui,62,,normal,RSSSF
+2020-0046,Formosa,Fábio,80,,contra,RSSSF
+2020-0046,Paranoá,Fábio,21,,normal,RSSSF
+2020-0046,Paranoá,Ivan,83,,normal,RSSSF
+2020-0048,Sobradinho,Mateus,84,,normal,RSSSF
+2020-0048,Ceilândia,Braian,46,,normal,RSSSF
+2020-0048,Ceilândia,Murilo,58,,penalti,RSSSF
+2020-0048,Ceilândia,Daniel,72,,normal,RSSSF
+2020-0049,Brasiliense,Manoel,49,,normal,RSSSF
+2020-0049,Brasiliense,Neto Baiano,58,,normal,RSSSF
+2020-0049,Brasiliense,Sandy,90,3,normal,RSSSF
+2020-0049,Capital CF,Americo,51,,normal,RSSSF
+2020-0050,Luziânia,Luquinhas,48,,contra,RSSSF
+2020-0050,Gama,David Souza,25,,normal,RSSSF
+2020-0050,Gama,Nunes,36,,normal,RSSSF
+2020-0050,Gama,Nunes,88,,normal,RSSSF
+2020-0050,Gama,Emerson,65,,normal,RSSSF
+2020-0050,Gama,Júlio Lima,67,,normal,RSSSF
+2020-0051,Sobradinho,Danilo,2,,normal,RSSSF
+2020-0051,Sobradinho,Luiz Felipe,19,,normal,RSSSF
+2020-0051,Sobradinho,Gabriel,90,,normal,RSSSF
+2020-0052,Paranoá,Guilherme,23,,normal,RSSSF
+2020-0052,Taguatinga,Lucas Vitor,12,,penalti,RSSSF
+2020-0052,Taguatinga,Dougão,29,,normal,RSSSF
+2020-0052,Taguatinga,Everton,88,,normal,RSSSF
+2020-0053,Unaí EC,Jackson,54,,normal,RSSSF
+2020-0053,Real Brasília,Mateus,21,,normal,RSSSF
+2020-0053,Real Brasília,Castro Júnior,45,1,normal,RSSSF
+2020-0053,Real Brasília,Sandi,90,,normal,RSSSF
+2020-0054,Ceilândia,Cassiano,48,,normal,RSSSF
+2020-0054,Formosa,João de Deus,3,,normal,RSSSF
+2020-0054,Formosa,João de Deus,90,4,normal,RSSSF
+2020-0054,Formosa,Caio Carioca,83,,normal,RSSSF
+2020-0055,Sobradinho,Caio,60,,normal,RSSSF
+2020-0055,Luziânia,Lucas Silva,30,,normal,RSSSF
+2020-0055,Luziânia,Lucas Silva,36,,normal,RSSSF
+2020-0055,Luziânia,Ferrugem,58,,normal,RSSSF
+2020-0055,Luziânia,Anjinho,78,,penalti,RSSSF
+2020-0057,Capital CF,Willian,82,,normal,RSSSF
+2020-0057,Unaí EC,Elber Carvalho,72,,normal,RSSSF
+2020-0058,Taguatinga,Júnior Alves,44,,normal,RSSSF
+2020-0058,Taguatinga,Daniel Felipe,47,,normal,RSSSF
+2020-0058,Taguatinga,Marquinhos,53,,normal,RSSSF
+2020-0058,Ceilândia,Piá,37,,normal,RSSSF
+2020-0059,Brasiliense,Neto Baiano,2,,normal,RSSSF
+2020-0059,Brasiliense,Peninha,75,,normal,RSSSF
+2020-0060,Unaí EC,Rendel,15,,normal,RSSSF
+2020-0060,Unaí EC,Elber Carvalho,19,,normal,RSSSF
+2020-0060,Unaí EC,Nonato,80,,normal,RSSSF
+2020-0060,Unaí EC,Brendon Silva,86,,normal,RSSSF
+2020-0060,Unaí EC,Felipe,88,,normal,RSSSF
+2020-0061,Luziânia,Titico,44,,normal,RSSSF
+2020-0061,Luziânia,Allanzinho,70,,normal,RSSSF
+2020-0061,Luziânia,Lucas Silva,78,,normal,RSSSF
+2020-0061,Luziânia,Lucas Silva,84,,normal,RSSSF
+2020-0062,Brasiliense,Peninha,2,,normal,RSSSF
+2020-0062,Brasiliense,Romário,41,,normal,RSSSF
+2020-0062,Brasiliense,Zé Love,45,,normal,RSSSF
+2020-0062,Brasiliense,Zé Love,65,,normal,RSSSF
+2020-0062,Brasiliense,Zé Love,73,,normal,RSSSF
+2020-0062,Brasiliense,Neto Baiano,63,,normal,RSSSF
+2020-0062,Brasiliense,Esquerdinha,82,,normal,RSSSF
+2020-0062,Brasiliense,Renatinho,90,,normal,RSSSF
+2020-0063,Gama,Luquinhas,43,,normal,RSSSF
+2020-0063,Gama,Emerson,45,,normal,RSSSF
+2020-0063,Gama,Esquerdinha,88,,normal,RSSSF
+2020-0063,Formosa,João de Deus,13,,normal,RSSSF
+2020-0064,Capital CF,Américo,31,,normal,RSSSF
+2020-0064,Capital CF,Vitão,58,,normal,RSSSF
+2020-0064,Capital CF,Romário,66,,normal,RSSSF
+2020-0064,Capital CF,Romário,80,,normal,RSSSF
+2020-0065,Real Brasília,William Crispim,10,,normal,RSSSF
+2020-0065,Real Brasília,William Crispim,46,,normal,RSSSF
+2020-0065,Real Brasília,Davi Ceará,17,,normal,RSSSF
+2020-0065,Taguatinga,Julio César,6,,normal,RSSSF
+2020-0065,Taguatinga,Marquinhos,39,,normal,RSSSF
+2020-0066,Gama,Everton,36,,normal,RSSSF
+2020-0066,Gama,Michel Platini,90,2,normal,RSSSF
+2020-0067,Formosa,Daniel,78,,contra,RSSSF
+2020-0068,Capital CF,Américo,54,,normal,RSSSF
+2020-0068,Real Brasília,Gilvan,45,,normal,RSSSF
+2020-0069,Gama,Nunes,22,,penalti,RSSSF
+2020-0069,Gama,Nunes,35,,penalti,RSSSF
+2020-0069,Gama,David Souza,44,,normal,RSSSF
+2020-0069,Gama,Vitor Xavier,63,,penalti,RSSSF
+2020-0069,Gama,Acácio,75,,contra,RSSSF
+2020-0071,Gama,Vitor Xavier,19,,normal,RSSSF
+2020-0071,Gama,Malaquias,90,2,normal,RSSSF
+2020-0071,Sobradinho,Blaise,39,,normal,RSSSF
+2020-0072,Brasiliense,Badhuga,21,,normal,RSSSF
+2020-0072,Brasiliense,Marcos Aurélio,85,,normal,RSSSF
+2020-0072,Luziânia,Titico,45,,normal,RSSSF
+2020-0073,Real Brasília,Gabriel,82,,penalti,RSSSF
+2020-0074,Taguatinga,Daniel Henrique,47,,normal,RSSSF
+2020-0075,Brasiliense,Zé Love,88,,penalti,RSSSF
+2020-0076,Formosa,Cardoso,40,,normal,RSSSF
+2020-0076,Gama,Nunes,26,,penalti,RSSSF
+2020-0076,Gama,Vitor Xavier,59,,normal,RSSSF
+2020-0076,Gama,Vitor Xavier,79,,normal,RSSSF
+2020-0077,Brasiliense,Zé Love,72,,penalti,RSSSF
+2020-0077,Real Brasília,Márcio,90,3,normal,RSSSF
+2020-0077,Real Brasília,Júnior Chicão,90,,penalti,RSSSF
+2020-0078,Gama,Wallace,23,,normal,RSSSF
+2020-0078,Gama,Nunes,36,,normal,RSSSF
+2020-0078,Gama,Michel Platini,88,,penalti,RSSSF
+2020-0078,Formosa,Mario Paiva,65,,normal,RSSSF
+2020-0079,Brasiliense,Marcos Aurélio,48,,falta,RSSSF
+2020-0079,Brasiliense,Zé Love,53,,normal,RSSSF
+2020-0079,Brasiliense,Aldo,61,,normal,RSSSF
+2020-0079,Gama,Nunes,64,,penalti,RSSSF
+2020-0080,Gama,Everton,56,,normal,RSSSF
+2020-0080,Gama,Nunes,77,,penalti,RSSSF
+2021-0001,Real Brasília,Erik Gabriel,7,,normal,RSSSF
+2021-0001,Ceilândia,Mirandinha,44,,normal,RSSSF
+2021-0001,Ceilândia,Willian Lima,45,4,penalti,RSSSF
+2021-0002,Capital CF,Romarinho,14,,normal,RSSSF
+2021-0003,Unaí EC,Hiwry,48,,normal,RSSSF
+2021-0003,Unaí EC,Brendon,60,,normal,RSSSF
+2021-0003,Unaí EC,Felipe Hulk,70,,normal,RSSSF
+2021-0003,Unaí EC,Gabriel Henrique,86,,penalti,RSSSF
+2021-0003,Formosa,Erik Mamadeira,83,,normal,RSSSF
+2021-0003,Formosa,Lucas Augusto,90,2,normal,RSSSF
+2021-0003,Formosa,Danilo,90,3,normal,RSSSF
+2021-0004,Samambaia,Kauê,21,,normal,RSSSF
+2021-0004,Samambaia,Kauê,52,,normal,RSSSF
+2021-0004,Sobradinho,Juninho,38,,normal,RSSSF
+2021-0004,Sobradinho,Felipe,46,,normal,RSSSF
+2021-0005,Taguatinga,Itamar,49,,normal,RSSSF
+2021-0006,Capital CF,Roberto Pítio,8,,normal,RSSSF
+2021-0006,Capital CF,David Souza,45,,normal,RSSSF
+2021-0006,Capital CF,Douglas Candango,88,,normal,RSSSF
+2021-0007,Gama,Daniel,17,,normal,RSSSF
+2021-0007,Gama,Caique,29,,normal,RSSSF
+2021-0008,Formosa,João Paulo,14,,normal,RSSSF
+2021-0008,Formosa,Daniel Xavier,68,,normal,RSSSF
+2021-0008,Taguatinga,Itamar,30,,normal,RSSSF
+2021-0008,Taguatinga,Itamar,49,,normal,RSSSF
+2021-0008,Taguatinga,Itamar,55,,normal,RSSSF
+2021-0008,Taguatinga,Vandinho,61,,normal,RSSSF
+2021-0008,Taguatinga,Daniel Felipe,63,,normal,RSSSF
+2021-0009,Unaí EC,Felipe Hulk,70,,normal,RSSSF
+2021-0010,Brasiliense,Romarinho,9,,normal,RSSSF
+2021-0010,Brasiliense,Bruno Nunes,21,,normal,RSSSF
+2021-0010,Brasiliense,Robinho,31,,contra,RSSSF
+2021-0010,Brasiliense,Carlos Eduardo,90,,normal,RSSSF
+2021-0011,Luziânia,João Pedro,73,,normal,RSSSF
+2021-0012,Ceilândia,Clécio,82,,normal,RSSSF
+2021-0013,Brasiliense,Peninha,45,1,normal,RSSSF
+2021-0013,Brasiliense,Zé Love,65,,penalti,RSSSF
+2021-0013,Brasiliense,Milton Júnior,73,,normal,RSSSF
+2021-0013,Brasiliense,Rodrigo Fumaça,79,,normal,RSSSF
+2021-0013,Samambaia,Chris,44,,normal,RSSSF
+2021-0013,Samambaia,Lucas Sales,56,,normal,RSSSF
+2021-0014,Luziânia,Romário Luz,36,,normal,RSSSF
+2021-0014,Luziânia,Romário Luz,44,,normal,RSSSF
+2021-0014,Formosa,Erik Mamadeira,68,,normal,RSSSF
+2021-0015,Taguatinga,Vandinho,28,,normal,RSSSF
+2021-0015,Taguatinga,Daniel Guerreiro,62,,normal,RSSSF
+2021-0016,Capital CF,Cleison,49,,contra,RSSSF
+2021-0017,Real Brasília,Tarta,40,,normal,RSSSF
+2021-0017,Santa Maria-DF,João Carlos,54,,normal,RSSSF
+2021-0018,Gama,Caíque,88,,penalti,RSSSF
+2021-0018,Brasiliense,Zé Love,64,,normal,RSSSF
+2021-0018,Brasiliense,Sandy,66,,normal,RSSSF
+2021-0019,Formosa,João Paulo,84,,penalti,RSSSF
+2021-0019,Samambaia,Djordje Susnjar,9,,penalti,RSSSF
+2021-0019,Samambaia,Djordje Susnjar,54,,normal,RSSSF
+2021-0019,Samambaia,Djordje Susnjar,57,,penalti,RSSSF
+2021-0019,Samambaia,João Pedro,18,,normal,RSSSF
+2021-0019,Samambaia,Jairo Balotelli,48,,penalti,RSSSF
+2021-0019,Samambaia,Hukerlysson,69,,normal,RSSSF
+2021-0020,Capital CF,David Souza,3,,normal,RSSSF
+2021-0021,Brasiliense,Peninha,22,,normal,RSSSF
+2021-0021,Brasiliense,Zé Love,59,,normal,RSSSF
+2021-0021,Brasiliense,Luquinhas,80,,normal,RSSSF
+2021-0022,Ceilândia,Gabriel,90,3,normal,RSSSF
+2021-0022,Taguatinga,Itamar,28,,normal,RSSSF
+2021-0022,Taguatinga,Daniel Guerreiro,45,1,penalti,RSSSF
+2021-0024,Sobradinho,Luccas Matheus,8,,normal,RSSSF
+2021-0024,Unaí EC,Diego Clementino,16,,normal,RSSSF
+2021-0024,Unaí EC,Gabriel Henrique,69,,normal,RSSSF
+2021-0024,Unaí EC,Brendon,72,,normal,RSSSF
+2021-0024,Unaí EC,Brendon,83,,normal,RSSSF
+2021-0024,Unaí EC,Hiwry,86,,normal,RSSSF
+2021-0025,Gama,Ueslei,30,,normal,RSSSF
+2021-0025,Gama,Gustavo Belusci,77,,normal,RSSSF
+2021-0026,Taguatinga,Matheus Rogério,14,,normal,RSSSF
+2021-0026,Brasiliense,Michel Platini,83,,normal,RSSSF
+2021-0026,Brasiliense,Zé Love,87,,penalti,RSSSF
+2021-0027,Luziânia,Romário Luz,1,,normal,RSSSF
+2021-0027,Ceilândia,Gabriel,14,,normal,RSSSF
+2021-0027,Ceilândia,Mirandinha,26,,normal,RSSSF
+2021-0028,Real Brasília,Wallace Marques,2,,normal,RSSSF
+2021-0028,Real Brasília,Tarta,17,,normal,RSSSF
+2021-0028,Sobradinho,Wesley,62,,normal,RSSSF
+2021-0029,Santa Maria-DF,Paulinho Correria,62,,normal,RSSSF
+2021-0029,Santa Maria-DF,João Carlos,64,,normal,RSSSF
+2021-0029,Santa Maria-DF,Lukinha,83,,normal,RSSSF
+2021-0030,Unaí EC,Akin,1,,normal,RSSSF
+2021-0030,Unaí EC,Hiwry,25,,normal,RSSSF
+2021-0030,Capital CF,Romarinho,63,,normal,RSSSF
+2021-0030,Capital CF,Douglas Candango,72,,penalti,RSSSF
+2021-0031,Capital CF,Romarinho,10,,normal,RSSSF
+2021-0031,Capital CF,Romarinho,90,3,normal,RSSSF
+2021-0031,Capital CF,David Souza,89,,normal,RSSSF
+2021-0032,Real Brasília,Pedrinho,46,,normal,RSSSF
+2021-0032,Real Brasília,Pedrinho,67,,normal,RSSSF
+2021-0033,Brasiliense,Badhuga,24,,normal,RSSSF
+2021-0033,Brasiliense,Bruno Nunes,39,,normal,RSSSF
+2021-0033,Brasiliense,Bruno Nunes,88,,normal,RSSSF
+2021-0033,Unaí EC,Hiwry,59,,normal,RSSSF
+2021-0034,Ceilândia,Matheus Vieira,2,,normal,RSSSF
+2021-0034,Ceilândia,Willian Lima,6,,penalti,RSSSF
+2021-0034,Ceilândia,João Victor,19,,normal,RSSSF
+2021-0034,Ceilândia,João Victor,61,,normal,RSSSF
+2021-0034,Ceilândia,Gabriel,29,,normal,RSSSF
+2021-0034,Ceilândia,Felipe Goiano,64,,normal,RSSSF
+2021-0034,Ceilândia,Felipe Goiano,74,,normal,RSSSF
+2021-0034,Ceilândia,Clécio,67,,normal,RSSSF
+2021-0034,Samambaia,Jairo Balotelli,75,,penalti,RSSSF
+2021-0035,Santa Maria-DF,Naylan,10,,normal,RSSSF
+2021-0035,Luziânia,Peri,7,,normal,RSSSF
+2021-0035,Luziânia,Alexandre Balotelli,71,,normal,RSSSF
+2021-0035,Luziânia,Weberthi Catatau,87,,normal,RSSSF
+2021-0036,Sobradinho,Luigi,33,,normal,RSSSF
+2021-0036,Gama,Wesley,37,,contra,RSSSF
+2021-0036,Gama,João Victor,48,,normal,RSSSF
+2021-0036,Gama,Fernandinho,83,,normal,RSSSF
+2021-0036,Gama,Kasado,90,3,normal,RSSSF
+2021-0038,Gama,Daniel,8,,normal,RSSSF
+2021-0038,Luziânia,Weberthi Catatau,39,,normal,RSSSF
+2021-0040,Unaí EC,Romário,81,,penalti,RSSSF
+2021-0041,Gama,Ueslei,40,,normal,RSSSF
+2021-0042,Luziânia,Gustavo Ferrugem,90,,normal,RSSSF
+2021-0043,Capital CF,Cabralzinho,48,,normal,RSSSF
+2021-0043,Capital CF,Roberto Pítio,83,,normal,RSSSF
+2021-0044,Brasiliense,Carlos Eduardo,5,,normal,RSSSF
+2021-0045,Capital CF,Romarinho,45,,penalti,RSSSF
+2021-0045,Capital CF,Leozinho,63,,normal,RSSSF
+2021-0045,Ceilândia,Wisman,84,,penalti,RSSSF
+2021-0045,Ceilândia,Lucas Frank,90,5,normal,RSSSF
+2021-0046,Brasiliense,Luquinhas,19,,normal,RSSSF
+2021-0046,Brasiliense,Zé Love,29,,normal,RSSSF
+2021-0046,Brasiliense,Zé Love,81,,normal,RSSSF
+2021-0046,Brasiliense,Tobinha,89,,normal,RSSSF
+2021-0047,Brasiliense,Zé Love,52,,normal,RSSSF
+2021-0048,Ceilândia,Clécio,71,,normal,RSSSF
+2021-0048,Ceilândia,Matheus Vieira,88,,normal,RSSSF
+2021-0048,Ceilândia,Matheus Vieira,90,4,normal,RSSSF
+2021-0049,Ceilândia,Igor Pato,84,,normal,RSSSF
+2021-0049,Luziânia,Romário Luz,39,,normal,RSSSF
+2021-0050,Brasiliense,Zé Love,42,,normal,RSSSF
+2021-0050,Brasiliense,Maicon Assis,45,2,normal,RSSSF
+2021-0050,Brasiliense,Maicon Assis,64,,normal,RSSSF
+2021-0051,Brasiliense,Sandy,53,,normal,RSSSF
+2021-0051,Brasiliense,Zé Love,90,5,penalti,RSSSF
+2021-0052,Luziânia,Weberthy Catatau,56,,normal,RSSSF
+2021-0052,Gama,Vinícius Machado,23,,normal,RSSSF
+2021-0052,Gama,Daniel,45,1,normal,RSSSF
+2021-0053,Ceilândia,Gabriel,22,,normal,RSSSF
+2021-0054,Brasiliense,Zé Love,29,,normal,RSSSF
+2021-0054,Brasiliense,Tobinha,67,,normal,RSSSF
+2021-0054,Luziânia,Romário Luz,39,,normal,RSSSF
+2021-0055,Ceilândia,Liel,83,,normal,RSSSF
+2021-0055,Ceilândia,Liel,90,2,normal,RSSSF
+2021-0055,Gama,Kasado,2,,normal,RSSSF
+2021-0056,Brasiliense,Peu,16,,penalti,RSSSF
+2021-0056,Brasiliense,Bruno Nunes,19,,penalti,RSSSF
+2021-0056,Brasiliense,Didira,45,1,normal,RSSSF
+2021-0056,Brasiliense,Tobinha,45,2,normal,RSSSF
+2021-0056,Brasiliense,Jorge Henrique,68,,normal,RSSSF
+2021-0057,Ceilândia,Liel,72,,normal,RSSSF
+2021-0057,Brasiliense,Zé Love,50,,normal,RSSSF
+2021-0058,Gama,Mirrai,56,,normal,RSSSF
+2021-0058,Gama,Caíque,61,,penalti,RSSSF
+2021-0058,Gama,Caíque,69,,penalti,RSSSF
+2021-0058,Luziânia,Dadinho,76,,normal,RSSSF
+2021-0059,Brasiliense,Didira,27,,normal,RSSSF
+2021-0059,Brasiliense,Luquinhas,43,,normal,RSSSF
+2021-0059,Brasiliense,Luquinhas,51,,normal,RSSSF
+2021-0059,Brasiliense,Carlos Eduardo,79,,normal,RSSSF
+2021-0060,Luziânia,Weverton,14,,normal,RSSSF
+2021-0060,Luziânia,Índio,76,,normal,RSSSF
+2021-0060,Ceilândia,Felipe Goiano,4,,normal,RSSSF
+2021-0060,Ceilândia,Willian Lima,5,,normal,RSSSF
+2021-0060,Ceilândia,Gabriel,33,,normal,RSSSF
+2021-0060,Ceilândia,Gabriel,56,,normal,RSSSF
+2021-0061,Brasiliense,Keynan,20,,normal,RSSSF
+2022-0001,Ceilândia,Gabriel Henrique,41,,normal,RSSSF
+2022-0001,Ceilândia,Hyuri,65,,normal,RSSSF
+2022-0001,Ceilândia,Gabriel Pedra,78,,normal,RSSSF
+2022-0002,Capital CF,Roberto Pítio,51,,normal,RSSSF
+2022-0002,Taguatinga,Luan,31,,normal,RSSSF
+2022-0003,Brasília,Cristiano,1,,contra,RSSSF
+2022-0003,Brasília,Ian Carlos,71,,normal,RSSSF
+2022-0004,Unaí EC,Breno,47,,normal,RSSSF
+2022-0004,Santa Maria-DF,Watthimen,36,,normal,RSSSF
+2022-0004,Santa Maria-DF,Watthimen,37,,normal,RSSSF
+2022-0005,Brasiliense,Peu,4,,normal,RSSSF
+2022-0005,Brasiliense,Ferrugem,87,,normal,RSSSF
+2022-0005,Paranoá,Daniel Guerreiro,83,,normal,RSSSF
+2022-0006,Brasília,Johnson,45,4,normal,RSSSF
+2022-0006,Brasília,Júlio,54,,contra,RSSSF
+2022-0006,Unaí EC,Matheus Farelo,4,,normal,RSSSF
+2022-0006,Unaí EC,Marcos Vinícius,8,,normal,RSSSF
+2022-0007,Paranoá,Daniel Guerreiro,37,,normal,RSSSF
+2022-0007,Paranoá,Paulinho,84,,normal,RSSSF
+2022-0007,Capital CF,Clemente,9,,normal,RSSSF
+2022-0008,Santa Maria-DF,Da Silva,11,,normal,RSSSF
+2022-0008,Santa Maria-DF,Watthimen,67,,normal,RSSSF
+2022-0008,Ceilândia,Romarinho,25,,normal,RSSSF
+2022-0008,Ceilândia,Romarinho,43,,normal,RSSSF
+2022-0008,Ceilândia,Romarinho,54,,normal,RSSSF
+2022-0009,Gama,Iacovelli,3,,normal,RSSSF
+2022-0009,Gama,Milla,37,,normal,RSSSF
+2022-0009,Gama,Espeto,87,,normal,RSSSF
+2022-0009,Brasiliense,Marcão,5,,normal,RSSSF
+2022-0009,Brasiliense,Aloísio,90,4,normal,RSSSF
+2022-0010,Taguatinga,Felipe,3,,normal,RSSSF
+2022-0010,Taguatinga,Wisman,7,,normal,RSSSF
+2022-0010,Taguatinga,Wisman,63,,normal,RSSSF
+2022-0010,Luziânia,Pelezinho,25,,normal,RSSSF
+2022-0010,Luziânia,Lila,47,,normal,RSSSF
+2022-0011,Ceilândia,Romário,19,,normal,RSSSF
+2022-0011,Ceilândia,Hyuri,78,,normal,RSSSF
+2022-0011,Brasília,Weberthy Catatau,90,,normal,RSSSF
+2022-0013,Paranoá,Klécio,29,,normal,RSSSF
+2022-0013,Paranoá,Michel Platini,41,,normal,RSSSF
+2022-0013,Paranoá,Michel Platini,62,,normal,RSSSF
+2022-0013,Paranoá,Daniel Guerreiro,52,,normal,RSSSF
+2022-0013,Taguatinga,Itamar,66,,normal,RSSSF
+2022-0013,Taguatinga,Henrique,90,1,normal,RSSSF
+2022-0014,Brasiliense,Aldo,15,,normal,RSSSF
+2022-0014,Brasiliense,Marcão,75,,normal,RSSSF
+2022-0014,Santa Maria-DF,Watthimen,20,,normal,RSSSF
+2022-0016,Taguatinga,Evanilson,49,,normal,RSSSF
+2022-0016,Unaí EC,Wagner Iguatu,83,,normal,RSSSF
+2022-0017,Santa Maria-DF,Fagner,26,,normal,RSSSF
+2022-0017,Capital CF,Romarinho,15,,normal,RSSSF
+2022-0017,Capital CF,Rafael Grampola,28,,normal,RSSSF
+2022-0017,Capital CF,Wallace,64,,normal,RSSSF
+2022-0017,Capital CF,Émerson,87,,normal,RSSSF
+2022-0018,Brasília,Leandro Aguiar,45,3,normal,RSSSF
+2022-0018,Brasília,Ian Carlos,69,,normal,RSSSF
+2022-0018,Brasiliense,Kesley,63,,normal,RSSSF
+2022-0019,Paranoá,Klécio,3,,normal,RSSSF
+2022-0019,Paranoá,Regino,19,,normal,RSSSF
+2022-0019,Paranoá,Michel Platini,58,,normal,RSSSF
+2022-0019,Paranoá,Rodolfo,80,,contra,RSSSF
+2022-0020,Luziânia,Everton,72,,normal,RSSSF
+2022-0020,Ceilândia,Tarta,40,,normal,RSSSF
+2022-0020,Ceilândia,Mirandinha,46,,normal,RSSSF
+2022-0020,Ceilândia,Cabralzinho,86,,normal,RSSSF
+2022-0021,Capital CF,Rafael Grampola,66,,normal,RSSSF
+2022-0021,Capital CF,Wallace Marques,75,,normal,RSSSF
+2022-0021,Capital CF,Pedrinho,78,,normal,RSSSF
+2022-0021,Capital CF,Romarinho,89,,normal,RSSSF
+2022-0021,Brasília,Vinicius Machado,46,,normal,RSSSF
+2022-0022,Brasiliense,Marcão,19,,normal,RSSSF
+2022-0022,Brasiliense,Marcão,52,,normal,RSSSF
+2022-0022,Brasiliense,Luquinhas,22,,normal,RSSSF
+2022-0022,Brasiliense,Aloísio,40,,normal,RSSSF
+2022-0022,Luziânia,Badhuga,86,,contra,RSSSF
+2022-0025,Ceilândia,Cabralzinho,30,,normal,RSSSF
+2022-0026,Unaí EC,Akin,32,,normal,RSSSF
+2022-0026,Unaí EC,Matheus Guarujá,47,,normal,RSSSF
+2022-0026,Unaí EC,Matheus Guarujá,58,,normal,RSSSF
+2022-0026,Brasiliense,Aldo,78,,normal,RSSSF
+2022-0026,Brasiliense,Badhuga,90,2,normal,RSSSF
+2022-0027,Capital CF,Wallace,35,,normal,RSSSF
+2022-0027,Capital CF,Judson,45,,normal,RSSSF
+2022-0027,Capital CF,Charles,56,,normal,RSSSF
+2022-0027,Capital CF,Felipe Clemente,90,1,normal,RSSSF
+2022-0028,Brasília,Titico,21,,normal,RSSSF
+2022-0030,Santa Maria-DF,Thiago Magno,2,,normal,RSSSF
+2022-0030,Santa Maria-DF,Thiago Magno,16,,normal,RSSSF
+2022-0030,Gama,Ferrugem,43,,normal,RSSSF
+2022-0030,Gama,Iacovelli,57,,normal,RSSSF
+2022-0031,Paranoá,Michel Platini,81,,normal,RSSSF
+2022-0031,Luziânia,Rodrigo Pelé,70,,normal,RSSSF
+2022-0032,Capital CF,Clemente,12,,normal,RSSSF
+2022-0032,Capital CF,Clemente,33,,normal,RSSSF
+2022-0032,Capital CF,Clemente,54,,normal,RSSSF
+2022-0032,Unaí EC,Paulo Renê,75,,normal,RSSSF
+2022-0033,Santa Maria-DF,Fagner,45,,normal,RSSSF
+2022-0033,Santa Maria-DF,Capixaba,75,,normal,RSSSF
+2022-0033,Taguatinga,Wisman,65,,normal,RSSSF
+2022-0034,Gama,Iacovelli,1,,normal,RSSSF
+2022-0034,Gama,Espeto,20,,normal,RSSSF
+2022-0034,Gama,Milla,54,,normal,RSSSF
+2022-0034,Gama,Milla,80,,normal,RSSSF
+2022-0035,Brasiliense,Marcão,21,,normal,RSSSF
+2022-0035,Brasiliense,Luquinhas,31,,normal,RSSSF
+2022-0035,Brasiliense,Romário,44,,contra,RSSSF
+2022-0035,Brasiliense,Aloísio,70,,normal,RSSSF
+2022-0035,Brasiliense,Goduxo,77,,normal,RSSSF
+2022-0035,Ceilândia,Romário,81,,normal,RSSSF
+2022-0036,Brasiliense,Aldo,1,,normal,RSSSF
+2022-0036,Brasiliense,Aldo,79,,normal,RSSSF
+2022-0036,Brasiliense,Badhuga,27,,normal,RSSSF
+2022-0036,Brasiliense,Luquinhas,45,2,normal,RSSSF
+2022-0036,Brasiliense,Bernardo,74,,normal,RSSSF
+2022-0037,Gama,Milla,35,,normal,RSSSF
+2022-0037,Gama,Adriano,40,,normal,RSSSF
+2022-0037,Gama,Gustavo Mesquita,51,,normal,RSSSF
+2022-0037,Gama,Carlos Magno,55,,normal,RSSSF
+2022-0038,Brasília,João Agrella,80,,normal,RSSSF
+2022-0038,Santa Maria-DF,Léo Bahia,67,,normal,RSSSF
+2022-0039,Ceilândia,Tarta,43,,normal,RSSSF
+2022-0039,Ceilândia,Cabralzinho,45,1,normal,RSSSF
+2022-0039,Capital CF,Clemente,21,,normal,RSSSF
+2022-0039,Capital CF,Romarinho,69,,normal,RSSSF
+2022-0039,Capital CF,Wallace,82,,normal,RSSSF
+2022-0040,Unaí EC,Paulo Renê,45,1,normal,RSSSF
+2022-0040,Unaí EC,Paulo Renê,90,1,normal,RSSSF
+2022-0040,Paranoá,Michel Platini,26,,normal,RSSSF
+2022-0041,Luziânia,Lucas Lima,54,,normal,RSSSF
+2022-0041,Luziânia,Luiz Felipe,90,,normal,RSSSF
+2022-0041,Santa Maria-DF,Thiago Magno,46,,normal,RSSSF
+2022-0041,Santa Maria-DF,Paulinho,48,,normal,RSSSF
+2022-0041,Santa Maria-DF,Douglas Candango,63,,normal,RSSSF
+2022-0041,Santa Maria-DF,Rondon,81,,normal,RSSSF
+2022-0042,Ceilândia,Cabralzinho,18,,normal,RSSSF
+2022-0042,Ceilândia,Cabralzinho,45,1,normal,RSSSF
+2022-0042,Ceilândia,Romarinho,26,,normal,RSSSF
+2022-0042,Ceilândia,Glessinho,49,,normal,RSSSF
+2022-0042,Ceilândia,João Afonso,68,,normal,RSSSF
+2022-0044,Gama,Milla,50,,normal,RSSSF
+2022-0044,Gama,Mesquita,56,,normal,RSSSF
+2022-0044,Gama,Hicaro,87,,normal,RSSSF
+2022-0044,Unaí EC,Matheus Faleiro,3,,normal,RSSSF
+2022-0044,Unaí EC,Lucas Arinos,73,,normal,RSSSF
+2022-0045,Taguatinga,Wesley,40,,normal,RSSSF
+2022-0045,Taguatinga,Wesley,49,,normal,RSSSF
+2022-0045,Taguatinga,Kantê,86,,normal,RSSSF
+2022-0045,Brasília,Titico,17,,normal,RSSSF
+2022-0045,Brasília,Dadinho,60,,normal,RSSSF
+2022-0046,Gama,Caio,66,,normal,RSSSF
+2022-0046,Capital CF,Roberto Pítio,10,,normal,RSSSF
+2022-0046,Capital CF,Julen,86,,normal,RSSSF
+2022-0048,Capital CF,Émerson,90,7,normal,RSSSF
+2022-0048,Brasiliense,Marcão,61,,normal,RSSSF
+2022-0048,Brasiliense,Daniel Alagoano,90,2,normal,RSSSF
+2022-0049,Ceilândia,Mirandinha,77,,normal,RSSSF
+2022-0050,Ceilândia,Romarinho,40,,normal,RSSSF
+2022-0050,Ceilândia,Romarinho,56,,normal,RSSSF
+2022-0051,Brasiliense,Marcão,4,,normal,RSSSF
+2022-0051,Brasiliense,Marcão,64,,normal,RSSSF
+2022-0051,Brasiliense,Gustavo Henrique,45,2,normal,RSSSF
+2022-0051,Brasiliense,Badhuga,45,9,normal,RSSSF
+2022-0052,Ceilândia,Romarinho,7,,normal,RSSSF
+2022-0052,Ceilândia,Romarinho,65,,normal,RSSSF
+2022-0052,Capital CF,Leozynho,33,,normal,RSSSF
+2022-0053,Brasiliense,Luquinhas,53,,normal,RSSSF
+2022-0054,Ceilândia,Gabriel Pedra,69,,normal,RSSSF
+2022-0055,Capital CF,Leozynho,28,,normal,RSSSF
+2022-0056,Capital CF,Judson,4,,normal,RSSSF
+2022-0056,Capital CF,Rafael Grampola,17,,normal,RSSSF
+2022-0056,Capital CF,Roberto Pítio,74,,normal,RSSSF
+2022-0056,Gama,Iago,67,,normal,RSSSF
+2022-0057,Brasiliense,Bruno Nunes,6,,normal,RSSSF
+2022-0058,Brasiliense,Marcão,26,,normal,RSSSF
+2022-0058,Brasiliense,Aldo,47,,normal,RSSSF
+2022-0058,Ceilândia,Tarta,52,,normal,RSSSF
+2022-0059,Ceilândia,Gabriel Pedra,29,,normal,RSSSF
+2022-0059,Brasiliense,Aldo,67,,normal,RSSSF
+2023-0001,Santa Maria-DF,Anderson,64,,normal,RSSSF
+2023-0001,Paranoá,Paulo Rangel,24,,normal,RSSSF
+2023-0001,Paranoá,Lucas Victor,77,,normal,RSSSF
+2023-0002,Capital CF,Deivid,44,,normal,RSSSF
+2023-0002,Samambaia,Cabralzinho,50,,penalti,RSSSF
+2023-0002,Samambaia,Caju,82,,normal,RSSSF
+2023-0003,Brasília,Hiwry,60,,normal,RSSSF
+2023-0003,Brasília,Titico,71,,normal,RSSSF
+2023-0003,Real Brasília,Uederson,30,,penalti,RSSSF
+2023-0004,Gama,Michel Platini,20,,normal,RSSSF
+2023-0004,Gama,Paolo,42,,normal,RSSSF
+2023-0005,Brasiliense,Aldo,28,,normal,RSSSF
+2023-0005,Brasiliense,Hernane Brocador,63,,normal,RSSSF
+2023-0005,Brasiliense,China,79,,contra,RSSSF
+2023-0007,Brasiliense,Yuri Mamute,90,8,normal,RSSSF
+2023-0007,Gama,Emerson,25,,normal,RSSSF
+2023-0007,Gama,Rafael Lima,42,,normal,RSSSF
+2023-0008,Paranoá,Paulo Rangel,54,,normal,RSSSF
+2023-0008,Paranoá,Daniel Guerreiro,86,,normal,RSSSF
+2023-0008,Brasília,Ricardo Oliveira,44,,penalti,RSSSF
+2023-0009,Samambaia,Wallace Marques,16,,normal,RSSSF
+2023-0009,Samambaia,Matheus Barboza,75,,normal,RSSSF
+2023-0009,Santa Maria-DF,Watthimem,54,,normal,RSSSF
+2023-0009,Santa Maria-DF,Watthimem,72,,normal,RSSSF
+2023-0009,Santa Maria-DF,Wandinho,80,,normal,RSSSF
+2023-0010,Capital CF,Wisman,71,,normal,RSSSF
+2023-0011,Real Brasília,Maxwell,71,,normal,RSSSF
+2023-0013,Ceilândia,Doglão,13,,normal,RSSSF
+2023-0013,Ceilândia,João Afonso,66,,normal,RSSSF
+2023-0013,Ceilândia,Felipe Clemente,78,,normal,RSSSF
+2023-0014,Santa Maria-DF,Thiago Magno,89,,penalti,RSSSF
+2023-0015,Taguatinga,Henrique,2,,normal,RSSSF
+2023-0015,Taguatinga,Marlon Maranhão,25,,normal,RSSSF
+2023-0015,Taguatinga,Marlon Maranhão,49,,normal,RSSSF
+2023-0015,Taguatinga,Marlon Maranhão,52,,normal,RSSSF
+2023-0015,Taguatinga,Marlon Maranhão,83,,normal,RSSSF
+2023-0015,Samambaia,Matheus Barboza,61,,normal,RSSSF
+2023-0016,Real Brasília,Itallo,48,,contra,RSSSF
+2023-0016,Real Brasília,Gabriel Lima,57,,normal,RSSSF
+2023-0016,Capital CF,Manoel,6,,normal,RSSSF
+2023-0017,Ceilândia,Milla,22,,normal,RSSSF
+2023-0018,Samambaia,Matheus Barboza,34,,normal,RSSSF
+2023-0018,Samambaia,Giovanny,55,,normal,RSSSF
+2023-0018,Samambaia,Joãozinho,69,,normal,RSSSF
+2023-0019,Paranoá,João Carlos,45,1,normal,RSSSF
+2023-0019,Gama,Welton Heleno,41,,normal,RSSSF
+2023-0020,Brasiliense,Tarta,9,,normal,RSSSF
+2023-0020,Brasiliense,Tarta,17,,normal,RSSSF
+2023-0020,Brasiliense,Tarta,20,,normal,RSSSF
+2023-0020,Brasiliense,Yuri Mamute,30,,penalti,RSSSF
+2023-0020,Brasiliense,Yuri Mamute,35,,normal,RSSSF
+2023-0021,Ceilândia,Gabriel Guimarães,46,,normal,RSSSF
+2023-0021,Ceilândia,Eduardo,54,,normal,RSSSF
+2023-0021,Ceilândia,Filipe Cirne,64,,penalti,RSSSF
+2023-0021,Brasília,Ricardo Oliveira,16,,normal,RSSSF
+2023-0021,Brasília,Borges,29,,normal,RSSSF
+2023-0021,Brasília,Careca,60,,normal,RSSSF
+2023-0022,Gama,Diogo Oliveira,2,,normal,RSSSF
+2023-0023,Taguatinga,Gilson Somália,69,,normal,RSSSF
+2023-0023,Real Brasília,Guilherme,2,,penalti,RSSSF
+2023-0023,Real Brasília,Juan Azevedo,45,1,normal,RSSSF
+2023-0023,Real Brasília,Matheus Dias,55,,normal,RSSSF
+2023-0024,Brasiliense,Yuri Mamute,18,,penalti,RSSSF
+2023-0024,Brasiliense,Yuri Mamute,62,,normal,RSSSF
+2023-0024,Samambaia,Matheus Barboza,31,,penalti,RSSSF
+2023-0024,Samambaia,Matheus Barboza,67,,normal,RSSSF
+2023-0025,Capital CF,Fagner,13,,normal,RSSSF
+2023-0025,Paranoá,Lucas Victor,52,,normal,RSSSF
+2023-0026,Santa Maria-DF,Américo,2,,normal,RSSSF
+2023-0026,Santa Maria-DF,Américo,11,,normal,RSSSF
+2023-0026,Capital CF,Jordan Kaíque,38,,normal,RSSSF
+2023-0026,Capital CF,Leozynho,79,,normal,RSSSF
+2023-0026,Capital CF,Leozynho,84,,normal,RSSSF
+2023-0027,Real Brasília,Uederson,57,,normal,RSSSF
+2023-0027,Brasiliense,Alvinho,84,,normal,RSSSF
+2023-0028,Gama,Júlio César,28,,normal,RSSSF
+2023-0028,Gama,Lucas Duarte,90,4,normal,RSSSF
+2023-0029,Samambaia,Matheus Barboza,2,,normal,RSSSF
+2023-0029,Samambaia,Matheus Barboza,10,,normal,RSSSF
+2023-0029,Samambaia,Badhuga,87,,normal,RSSSF
+2023-0030,Paranoá,Artur Dedé,65,,normal,RSSSF
+2023-0030,Paranoá,Jayme,85,,normal,RSSSF
+2023-0030,Taguatinga,Leozinho,37,,normal,RSSSF
+2023-0030,Taguatinga,Artur Dedé,59,,contra,RSSSF
+2023-0031,Real Brasília,Luquinha,77,,penalti,RSSSF
+2023-0031,Real Brasília,João Eric,90,4,normal,RSSSF
+2023-0032,Taguatinga,Marlon Maranhão,58,,penalti,RSSSF
+2023-0032,Taguatinga,Marlon Maranhão,70,,normal,RSSSF
+2023-0032,Taguatinga,Matheus Nolasco,90,,normal,RSSSF
+2023-0032,Santa Maria-DF,Wandinho,90,2,penalti,RSSSF
+2023-0033,Ceilândia,Clemente,16,,normal,RSSSF
+2023-0033,Ceilândia,Gabriel Guimarães,57,,normal,RSSSF
+2023-0034,Capital CF,Manoel,6,,normal,RSSSF
+2023-0034,Capital CF,Leozynho,52,,normal,RSSSF
+2023-0034,Capital CF,Roger Gaúcho,73,,normal,RSSSF
+2023-0034,Brasília,Mirandinha,75,,normal,RSSSF
+2023-0035,Brasiliense,Yuri Mamute,30,,normal,RSSSF
+2023-0035,Paranoá,Lucas Victor,45,1,normal,RSSSF
+2023-0035,Paranoá,João Carlos,90,3,normal,RSSSF
+2023-0036,Brasília,Júlio Carioca,72,,normal,RSSSF
+2023-0037,Paranoá,Daniel Guerreiro,39,,normal,RSSSF
+2023-0037,Real Brasília,Gabriel Lima,33,,normal,RSSSF
+2023-0037,Real Brasília,Uederson,56,,penalti,RSSSF
+2023-0037,Real Brasília,Igor Dutra,90,,normal,RSSSF
+2023-0038,Santa Maria-DF,Watthimem,36,,penalti,RSSSF
+2023-0038,Brasiliense,Tobinha,2,,normal,RSSSF
+2023-0038,Brasiliense,Tarta,50,,normal,RSSSF
+2023-0039,Capital CF,Roger Gaúcho,34,,normal,RSSSF
+2023-0040,Samambaia,Lila,36,,normal,RSSSF
+2023-0041,Brasiliense,Yuri Mamute,10,,normal,RSSSF
+2023-0041,Brasiliense,Goduxo,12,,normal,RSSSF
+2023-0041,Brasiliense,Tobinha,14,,normal,RSSSF
+2023-0041,Brasília,Matheus Henrique,82,,normal,RSSSF
+2023-0043,Samambaia,Giovanny,3,,normal,RSSSF
+2023-0043,Samambaia,Giovanny,48,,penalti,RSSSF
+2023-0043,Paranoá,João Carlos,37,,normal,RSSSF
+2023-0043,Paranoá,Lucas Victor,71,,normal,RSSSF
+2023-0043,Paranoá,Lucas Victor,78,,normal,RSSSF
+2023-0044,Ceilândia,Gabriel Guimarães,58,,normal,RSSSF
+2023-0044,Ceilândia,Clemente,82,,normal,RSSSF
+2023-0044,Ceilândia,Clemente,89,,normal,RSSSF
+2023-0044,Taguatinga,Marlon Maranhão,42,,normal,RSSSF
+2023-0046,Paranoá,Artur Dedé,90,7,normal,RSSSF
+2023-0046,Real Brasília,Luquinha,43,,normal,RSSSF
+2023-0047,Brasiliense,Tobinha,41,,normal,RSSSF
+2023-0047,Brasiliense,Hernane Brocador,82,,normal,RSSSF
+2023-0048,Real Brasília,Luquinha,90,4,penalti,RSSSF
+2023-0048,Paranoá,Lucas Victor,81,,normal,RSSSF
+2023-0049,Brasiliense,Yuri Mamute,33,,normal,RSSSF
+2023-0050,Brasiliense,Tobinha,16,,normal,RSSSF
+2023-0050,Brasiliense,Tobinha,44,,normal,RSSSF
+2023-0050,Brasiliense,Igor Mateus,54,,normal,RSSSF
+2023-0050,Real Brasília,Juan Azevedo,53,,normal,RSSSF
+2023-0050,Real Brasília,Juan Azevedo,80,,normal,RSSSF
+2023-0051,Real Brasília,Matheus Jesus,79,,normal,RSSSF
+2024-0001,Ceilândia,Romarinho,28,,normal,RSSSF
+2024-0002,Gama,Patrick,26,,normal,RSSSF
+2024-0002,Gama,Dieguinho,28,,normal,RSSSF
+2024-0003,Brasiliense,Wallace,25,,normal,RSSSF
+2024-0003,Brasiliense,Joãozinho,43,,normal,RSSSF
+2024-0003,Brasiliense,Joãozinho,63,,normal,RSSSF
+2024-0003,Brasiliense,Tobinha,58,,normal,RSSSF
+2024-0003,Brasiliense,Aldo,86,,normal,RSSSF
+2024-0003,Ceilandense,Gabriel Pedra,50,,normal,RSSSF
+2024-0005,Santa Maria-DF,Caetano,45,,normal,RSSSF
+2024-0005,Santa Maria-DF,Caetano,53,,normal,RSSSF
+2024-0005,Samambaia,Gabriel Guimarães,47,,penalti,RSSSF
+2024-0006,Samambaia,Gabriel Guimarães,22,,normal,RSSSF
+2024-0006,Paranoá,Wisman,5,,normal,RSSSF
+2024-0006,Paranoá,Gabriel Costa,90,4,normal,RSSSF
+2024-0007,Ceilândia,Felipe Clemente,47,,normal,RSSSF
+2024-0007,Ceilândia,Romarinho,65,,normal,RSSSF
+2024-0007,Brasiliense,Gustavão,90,1,normal,RSSSF
+2024-0008,Planaltina,Davy Dias,65,,contra,RSSSF
+2024-0008,Real Brasília,Michal Douglas,31,,normal,RSSSF
+2024-0009,Ceilandense,Eduardo Elias,52,,normal,RSSSF
+2024-0009,Ceilandense,Gabriel Pedra,77,,normal,RSSSF
+2024-0010,Capital CF,Deivão,65,,normal,RSSSF
+2024-0011,Paranoá,Wisman,81,,normal,RSSSF
+2024-0011,Paranoá,Daniel Guerreiro,83,,normal,RSSSF
+2024-0011,Paranoá,Daniel Guerreiro,90,2,penalti,RSSSF
+2024-0011,Paranoá,Willian Júnior,90,4,normal,RSSSF
+2024-0011,Ceilandense,Gabriel Pedra,10,,normal,RSSSF
+2024-0011,Ceilandense,Eduardo Elias,14,,normal,RSSSF
+2024-0011,Ceilandense,Caio Pirata,63,,normal,RSSSF
+2024-0012,Gama,Pedro Romano,46,,normal,RSSSF
+2024-0012,Gama,Ramon,47,,normal,RSSSF
+2024-0012,Samambaia,Gabriel Guimarães,34,,normal,RSSSF
+2024-0013,Capital CF,Wallace Pernambucano,32,,normal,RSSSF
+2024-0013,Capital CF,Leozynho,72,,normal,RSSSF
+2024-0013,Capital CF,Kadu Barone,77,,normal,RSSSF
+2024-0014,Ceilândia,Julio César,10,,normal,RSSSF
+2024-0014,Ceilândia,Felipe Clemente,11,,normal,RSSSF
+2024-0014,Ceilândia,Romarinho,88,,normal,RSSSF
+2024-0015,Brasiliense,Tarta,80,,penalti,RSSSF
+2024-0016,Gama,Pablo Félix,49,,normal,RSSSF
+2024-0018,Ceilândia,Felipe Clemente,31,,normal,RSSSF
+2024-0018,Ceilândia,Felipe Clemente,54,,normal,RSSSF
+2024-0018,Ceilândia,Cabralzinho,42,,normal,RSSSF
+2024-0018,Ceilândia,Romarinho,64,,normal,RSSSF
+2024-0018,Ceilândia,Romarinho,79,,normal,RSSSF
+2024-0018,Ceilândia,Alexandre,89,,contra,RSSSF
+2024-0019,Capital CF,Deyzinho,6,,normal,RSSSF
+2024-0019,Capital CF,Jaílson,14,,normal,RSSSF
+2024-0019,Capital CF,Jaílson,16,,normal,RSSSF
+2024-0019,Capital CF,Renan Mota,49,,normal,RSSSF
+2024-0020,Samambaia,Vitor Xavier,44,,normal,RSSSF
+2024-0020,Samambaia,Dandan,49,,normal,RSSSF
+2024-0020,Samambaia,Gabriel Guimarães,87,,normal,RSSSF
+2024-0021,Gama,Nunes,74,,normal,RSSSF
+2024-0021,Gama,Nunes,80,,normal,RSSSF
+2024-0022,Paranoá,Daniel Guerreiro,36,,normal,RSSSF
+2024-0023,Capital CF,Romarinho,1,,normal,RSSSF
+2024-0023,Capital CF,Romarinho,73,,normal,RSSSF
+2024-0023,Capital CF,Marconi,25,,normal,RSSSF
+2024-0023,Capital CF,Maycon Lucas,52,,normal,RSSSF
+2024-0023,Capital CF,Wallace Pernambucano,64,,normal,RSSSF
+2024-0023,Ceilândia,Romarinho,47,,normal,RSSSF
+2024-0024,Samambaia,Vitor Xavier,28,,normal,RSSSF
+2024-0025,Real Brasília,Felipe Mendes,2,,normal,RSSSF
+2024-0025,Real Brasília,Guilherme,12,,normal,RSSSF
+2024-0025,Real Brasília,Gabriel Lima,37,,normal,RSSSF
+2024-0025,Real Brasília,Michel Douglas,81,,normal,RSSSF
+2024-0025,Ceilandense,Gabriel Pedra,61,,normal,RSSSF
+2024-0026,Brasiliense,Tarta,71,,penalti,RSSSF
+2024-0027,Capital CF,Romarinho,6,,normal,RSSSF
+2024-0028,Ceilândia,Felipe Clemente,50,,normal,RSSSF
+2024-0028,Paranoá,Luiz Fernando,67,,normal,RSSSF
+2024-0029,Gama,Nunes,27,,penalti,RSSSF
+2024-0029,Gama,Nunes,85,,normal,RSSSF
+2024-0029,Gama,Gui Mendes,39,,normal,RSSSF
+2024-0029,Gama,Adenílson,77,,normal,RSSSF
+2024-0029,Gama,Patrick,81,,normal,RSSSF
+2024-0030,Ceilandense,Maycon Alagoano,17,,normal,RSSSF
+2024-0030,Ceilandense,Gabriel Pedra,72,,normal,RSSSF
+2024-0031,Ceilândia,Cabralzinho,19,,normal,RSSSF
+2024-0031,Ceilândia,Felipe Clemente,66,,normal,RSSSF
+2024-0031,Ceilândia,Romarinho,90,,normal,RSSSF
+2024-0032,Gama,Artur Dedé,43,,contra,RSSSF
+2024-0032,Gama,Gui Mendes,71,,normal,RSSSF
+2024-0033,Capital CF,Wallace Pernambucano,41,,penalti,RSSSF
+2024-0033,Capital CF,Wallace Pernambucano,68,,normal,RSSSF
+2024-0033,Capital CF,Kadu Barone,83,,normal,RSSSF
+2024-0034,Real Brasília,Guilherme,5,,normal,RSSSF
+2024-0035,Brasiliense,Joãozinho,41,,normal,RSSSF
+2024-0035,Brasiliense,Tarta,57,,normal,RSSSF
+2024-0035,Brasiliense,Tobinha,90,5,normal,RSSSF
+2024-0036,Paranoá,Rafinha Basso,45,1,normal,RSSSF
+2024-0036,Paranoá,Wisman,59,,normal,RSSSF
+2024-0036,Real Brasília,Válter Bala,82,,contra,RSSSF
+2024-0038,Gama,Gui Mendes,40,,normal,RSSSF
+2024-0038,Ceilândia,Romarinho,53,,normal,RSSSF
+2024-0039,Planaltina,Franklin,26,,penalti,RSSSF
+2024-0039,Planaltina,Franklin,28,,normal,RSSSF
+2024-0039,Planaltina,Netinho,74,,normal,RSSSF
+2024-0039,Planaltina,Netinho,80,,normal,RSSSF
+2024-0040,Brasiliense,Júlio Lima,50,,normal,RSSSF
+2024-0041,Ceilândia,Bosco,15,,normal,RSSSF
+2024-0041,Ceilândia,Elbinho,49,,normal,RSSSF
+2024-0042,Paranoá,Daniel Guerreiro,40,,normal,RSSSF
+2024-0042,Paranoá,Daniel Guerreiro,78,,normal,RSSSF
+2024-0042,Paranoá,Rafinha Basso,49,,normal,RSSSF
+2024-0043,Brasiliense,Gabriel,37,,normal,RSSSF
+2024-0043,Brasiliense,Netinho,66,,normal,RSSSF
+2024-0043,Brasiliense,Gustavão,83,,normal,RSSSF
+2024-0043,Samambaia,Kersul,14,,normal,RSSSF
+2024-0044,Capital CF,Wallace Pernambucano,25,,normal,RSSSF
+2024-0044,Capital CF,Wallace Pernambucano,45,4,normal,RSSSF
+2024-0044,Capital CF,Wallace Pernambucano,67,,normal,RSSSF
+2024-0044,Capital CF,Marconi,28,,normal,RSSSF
+2024-0044,Capital CF,Leozynho,53,,normal,RSSSF
+2024-0044,Capital CF,Leozynho,70,,normal,RSSSF
+2024-0044,Capital CF,Renan Mota,89,,normal,RSSSF
+2024-0044,Santa Maria-DF,Willian,56,,normal,RSSSF
+2024-0045,Real Brasília,Pedrinho,64,,normal,RSSSF
+2024-0045,Real Brasília,Uederson,75,,normal,RSSSF
+2024-0045,Gama,Patrick,28,,normal,RSSSF
+2024-0045,Gama,Ramon,36,,normal,RSSSF
+2024-0047,Brasiliense,João Santos,45,3,normal,RSSSF
+2024-0047,Capital CF,Éder Lima,23,,normal,RSSSF
+2024-0047,Capital CF,Lucas Oliveira,48,,normal,RSSSF
+2024-0047,Capital CF,Kadu Barone,85,,normal,RSSSF
+2024-0048,Ceilândia,Kennedy,2,,normal,RSSSF
+2024-0048,Ceilândia,Romarinho,14,,normal,RSSSF
+2024-0048,Ceilândia,Felipe Clemente,24,,normal,RSSSF
+2024-0048,Ceilândia,Badhuga,45,11,normal,RSSSF
+2024-0048,Gama,Nunes,46,,normal,RSSSF
+2024-0048,Gama,Émerson Silva,54,,normal,RSSSF
+2024-0048,Gama,Ramon,84,,normal,RSSSF
+2024-0049,Capital CF,Romarinho,7,,falta,RSSSF
+2024-0049,Capital CF,Deysinho,17,,normal,RSSSF
+2024-0049,Capital CF,Felipe Guedes,34,,normal,RSSSF
+2024-0049,Brasiliense,João Santos,23,,normal,RSSSF
+2024-0049,Brasiliense,Romário,82,,normal,RSSSF
+2024-0050,Ceilândia,Kennedy,51,,normal,RSSSF
+2024-0050,Capital CF,Kadu Barone,31,,normal,RSSSF
+2026-0001,ARUC,Everton,38,,normal,RSSSF
+2026-0002,Brasiliense,Wallace Pernambucano,19,,normal,RSSSF
+2026-0002,Brasiliense,Jackson,48,,normal,RSSSF
+2026-0002,Brasiliense,Julio Vitor,57,,normal,RSSSF
+2026-0002,Brasiliense,Anderson Magrão,76,,normal,RSSSF
+2026-0003,Ceilândia,Cabralzinho,47,,normal,RSSSF
+2026-0003,Sobradinho,Pedrinho,40,,normal,RSSSF
+2026-0004,Gama,Felipe Clemente,54,,normal,RSSSF
+2026-0005,Capital CF,Deysinho,39,,normal,RSSSF
+2026-0005,Capital CF,Moisés,46,,normal,RSSSF
+2026-0005,Samambaia,Romário,54,,normal,RSSSF
+2026-0005,Samambaia,Vitor Xavier,76,,normal,RSSSF
+2026-0006,Capital CF,Matheusinho,45,2,normal,RSSSF
+2026-0006,Capital CF,Matheusinho,56,,normal,RSSSF
+2026-0006,Capital CF,Arango,90,4,normal,RSSSF
+2026-0007,Sobradinho,Aldo,83,,normal,RSSSF
+2026-0009,Gama,Felipe Clemente,70,,normal,RSSSF
+2026-0009,Gama,Kennedy,90,1,normal,RSSSF
+2026-0010,Samambaia,Diego Xavier,45,3,normal,RSSSF
+2026-0010,Samambaia,Vitor Xavier,53,,normal,RSSSF
+2026-0010,Ceilândia,Patrikão,56,,normal,RSSSF
+2026-0011,Paranoá,Renê Silva,85,,normal,RSSSF
+2026-0013,Ceilândia,Magdiel,9,,normal,RSSSF
+2026-0013,Ceilândia,Patrikão,46,,normal,RSSSF
+2026-0013,Ceilândia,Patrikão,59,,normal,RSSSF
+2026-0014,Real Brasília,Davi Araújo,10,,normal,RSSSF
+2026-0016,Samambaia,Diego Xavier,30,,normal,RSSSF
+2026-0017,Capital CF,Deysinho,1,,normal,RSSSF
+2026-0017,Capital CF,Wilmer Lima,49,,normal,RSSSF
+2026-0017,Capital CF,Matheusinho,60,,normal,RSSSF
+2026-0018,Sobradinho,Thiago André,13,,normal,RSSSF
+2026-0018,Sobradinho,Mirandinha,78,,normal,RSSSF
+2026-0018,ARUC,Dharllyson,70,,normal,RSSSF
+2026-0019,Brasiliense,Wallace Pernambucano,66,,normal,RSSSF
+2026-0019,Gama,Renato Soares,1,,normal,RSSSF
+2026-0019,Gama,Felipe Clemente,21,,normal,RSSSF
+2026-0020,Brasília,Milla,22,,normal,RSSSF
+2026-0020,Ceilândia,Fabinho,17,,normal,RSSSF
+2026-0020,Ceilândia,Cleyton,74,,normal,RSSSF
+2026-0021,Brasiliense,Montanha,3,,normal,RSSSF
+2026-0022,Brasília,Milla,10,,normal,RSSSF
+2026-0023,Capital CF,Matheusinho,29,,normal,RSSSF
+2026-0023,Capital CF,Deysinho,42,,normal,RSSSF
+2026-0023,Sobradinho,Pedrinho,84,,normal,RSSSF
+2026-0023,Sobradinho,Geovane,89,,normal,RSSSF
+2026-0023,Sobradinho,Roniel,90,7,normal,RSSSF
+2026-0024,Ceilândia,Patrikão,19,,normal,RSSSF
+2026-0024,Ceilândia,Henrique Vigia,90,2,normal,RSSSF
+2026-0025,Gama,Felipe Clemente,70,,normal,RSSSF
+2026-0025,Gama,Lucas Piauí,83,,normal,RSSSF
+2026-0025,Gama,Ramon,88,,normal,RSSSF
+2026-0025,Gama,Luan,90,4,normal,RSSSF
+2026-0025,Paranoá,Lopeu,29,,normal,RSSSF
+2026-0026,Real Brasília,PV,19,,normal,RSSSF
+2026-0026,Real Brasília,Davi Araújo,45,6,normal,RSSSF
+2026-0026,Real Brasília,Davi Araújo,64,,normal,RSSSF
+2026-0026,Real Brasília,Ian,47,,normal,RSSSF
+2026-0026,Paranoá,Renê Silva,21,,normal,RSSSF
+2026-0026,Paranoá,Renê Silva,82,,normal,RSSSF
+2026-0026,Paranoá,Jobson,42,,normal,RSSSF
+2026-0026,Paranoá,Lopeu,75,,normal,RSSSF
+2026-0026,Paranoá,Lopeu,83,,normal,RSSSF
+2026-0027,Gama,Felipe Clemente,50,,normal,RSSSF
+2026-0028,Capital CF,Moisés,35,,normal,RSSSF
+2026-0028,Capital CF,Deysinho,52,,normal,RSSSF
+2026-0028,Capital CF,Alison Mira,56,,normal,RSSSF
+2026-0029,Samambaia,Vitor Xavier,19,,normal,RSSSF
+2026-0029,Samambaia,Vitor Xavier,29,,normal,RSSSF
+2026-0029,Samambaia,Vitor Xavier,80,,normal,RSSSF
+2026-0029,Samambaia,Matheus Nolasco,59,,normal,RSSSF
+2026-0029,Brasília,Victor Lima,68,,normal,RSSSF
+2026-0030,Brasiliense,Tarta,33,,normal,RSSSF
+2026-0030,Brasiliense,Tarta,69,,normal,RSSSF
+2026-0031,Brasiliense,Tarta,90,,normal,RSSSF
+2026-0032,Sobradinho,Geovane,52,,normal,RSSSF
+2026-0032,Sobradinho,Roniel,88,,normal,RSSSF
+2026-0032,Sobradinho,Roniel,90,5,normal,RSSSF
+2026-0033,Gama,Felipe Clemente,44,,normal,RSSSF
+2026-0033,Gama,Felipe Clemente,45,4,normal,RSSSF
+2026-0033,Ceilândia,Cleyton,67,,normal,RSSSF
+2026-0034,Brasília,Kauã,60,,normal,RSSSF
+2026-0034,Capital CF,Rodriguinho,11,,normal,RSSSF
+2026-0034,Capital CF,Alison Mira,46,,normal,RSSSF
+2026-0034,Capital CF,Balotelli,89,,normal,RSSSF
+2026-0035,Samambaia,Vitor Xavier,45,1,normal,RSSSF
+2026-0035,Samambaia,João Torres,72,,normal,RSSSF
+2026-0035,Samambaia,Ian,84,,normal,RSSSF
+2026-0036,Ceilândia,Cabralzinho,3,,normal,RSSSF
+2026-0036,Ceilândia,Patrickão,14,,normal,RSSSF
+2026-0036,Ceilândia,Marquinhos,76,,normal,RSSSF
+2026-0036,Ceilândia,Marquinhos,90,,normal,RSSSF
+2026-0036,Paranoá,Renê Silva,39,,normal,RSSSF
+2026-0037,Capital CF,Matheusinho,62,,normal,RSSSF
+2026-0037,Capital CF,João Villela,90,7,normal,RSSSF
+2026-0037,Brasiliense,Erick Luis,18,,normal,RSSSF
+2026-0037,Brasiliense,Vitor Marinho,90,2,normal,RSSSF
+2026-0038,Gama,Lucas Lourenço,9,,normal,RSSSF
+2026-0038,Gama,Daniel Guerreiro,86,,normal,RSSSF
+2026-0039,Real Brasília,Mosquera,16,,normal,RSSSF
+2026-0039,Real Brasília,Mosquera,90,3,normal,RSSSF
+2026-0040,Samambaia,Romário,23,,normal,RSSSF
+2026-0040,Samambaia,Medeiros,61,,contra,RSSSF
+2026-0040,Samambaia,Júnior Timbó,88,,normal,RSSSF
+2026-0041,ARUC,Daniel Bocão,21,,normal,RSSSF
+2026-0041,Real Brasília,Gabriel Shinaider,10,,contra,RSSSF
+2026-0041,Real Brasília,Mosquera,24,,normal,RSSSF
+2026-0041,Real Brasília,Gustavo Henrique,29,,normal,RSSSF
+2026-0041,Real Brasília,Romo,74,,normal,RSSSF
+2026-0042,Samambaia,Nolasco,37,,normal,RSSSF
+2026-0042,Samambaia,Ian Carlos,39,,normal,RSSSF
+2026-0042,Samambaia,Ian Carlos,55,,normal,RSSSF
+2026-0042,Samambaia,Vitor Xavier,41,,normal,RSSSF
+2026-0042,Samambaia,Wisman,80,,normal,RSSSF
+2026-0042,Samambaia,Alex Augusto,84,,contra,RSSSF
+2026-0043,Sobradinho,Roniel,52,,normal,RSSSF
+2026-0044,Capital CF,Éder Lima,90,1,normal,RSSSF
+2026-0044,Gama,Michel,86,,normal,RSSSF
+2026-0045,Brasiliense,Jean Pyerre,2,,normal,RSSSF
+2026-0045,Brasiliense,Tarta,31,,normal,RSSSF
+2026-0045,Ceilândia,Cardoso,85,,normal,RSSSF
+2026-0045,Ceilândia,Cardoso,87,,normal,RSSSF
+2026-0045,Ceilândia,Cardoso,90,3,normal,RSSSF
+2026-0047,Ceilândia,Cardoso,79,,normal,RSSSF
+2026-0047,Gama,Felipe Clemente,55,,normal,RSSSF
+2026-0048,Gama,Felipe Clemente,35,,normal,RSSSF
+2026-0048,Gama,Ramon,53,,normal,RSSSF
+2026-0048,Ceilândia,Sandy,22,,normal,RSSSF
+2026-0049,Sobradinho,Thiago André,64,,normal,RSSSF

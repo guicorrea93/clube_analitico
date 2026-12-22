@@ -1,0 +1,507 @@
+{
+ "jogos_registrados": "55",
+ "jogos_com_resultado": "55",
+ "gols": "146",
+ "completude": "81.53",
+ "artilheiro": "Alex Choco (Bataguassu) 15 gols",
+ "observacoes": "Operário campeão e Bataguassu vice-campeão Costa Rica e Água Negra foram rebaixados",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-18",
+   "mandante": "Operário",
+   "placar": "3-0",
+   "visitante": "Pantanal",
+   "code": "DD2D247D013BCA56E207F2343F5DCC3A",
+   "nota": "[Jonas 27, Luisinho 39, Léo Fenga 90+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-24",
+   "mandante": "Aquidauana",
+   "placar": "1-1",
+   "visitante": "Costa Rica",
+   "code": "3E97B79E04EC20EBA35ADA147448C042",
+   "nota": "[Nicolas 75 | Bruninho 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-24",
+   "mandante": "Pantanal",
+   "placar": "1-2",
+   "visitante": "Águia Negra",
+   "code": "FCA952B70B7B3D5929E9C57AEB5EB51A",
+   "nota": "[Luizão 15 | Eto'o 57, Vitor Ramos 63]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-24",
+   "mandante": "Corumbaense",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "5611ABD885A8E4A75E522F0BCA33DFBC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-24",
+   "mandante": "Bataguassu",
+   "placar": "2-0",
+   "visitante": "Naviraiense",
+   "code": "EC8F2847B276BD9BE914BA9E6536A955",
+   "nota": "[Alex Choco 16, Felipe 58]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-24",
+   "mandante": "Ivinhema",
+   "placar": "1-1",
+   "visitante": "Dourados",
+   "code": "330584BF5DC5641923B682964AC1B858",
+   "nota": "[Pedrinho 59 | Júlio 06]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-28",
+   "mandante": "Dourados",
+   "placar": "0-1",
+   "visitante": "Pantanal",
+   "code": "DA39BC7DFDAB378A67101E48A3A6C096",
+   "nota": "[Coruja 16]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-28",
+   "mandante": "Costa Rica",
+   "placar": "1-0",
+   "visitante": "Ivinhema",
+   "code": "6598E7ABC5CDD8BEA06AFE0A5FBD7BF0",
+   "nota": "[Rogério 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-28",
+   "mandante": "Naviraiense",
+   "placar": "1-0",
+   "visitante": "Corumbaense",
+   "code": "4572919E0EB1C52FA68D72C20CB9958C",
+   "nota": "[Jefferson 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-28",
+   "mandante": "Águia Negra",
+   "placar": "1-1",
+   "visitante": "Bataguassu",
+   "code": "F4777E20A8F64F7B5C15D74BCD4A7CD6",
+   "nota": "[Vitor Ramos 66 | Felipe 19]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-28",
+   "mandante": "Operário",
+   "placar": "3-0",
+   "visitante": "Aquidauana",
+   "code": "ADD7C4BB71B89E52B270FE5D67B68010",
+   "nota": "[Robinho (2) 19, 55, Eduardo Tanque 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-31",
+   "mandante": "Dourados",
+   "placar": "1-0",
+   "visitante": "Águia Negra",
+   "code": "530E86CB3EB59433177E88826CFD9F2F",
+   "nota": "[Luis Fernando 51]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-31",
+   "mandante": "Aquidauana",
+   "placar": "1-2",
+   "visitante": "Naviraiense",
+   "code": "D2A69488D675493C64CB4E9F7D8B0DA0",
+   "nota": "[Geandro 23 | João Carlos 51, Porto 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-31",
+   "mandante": "Corumbaense",
+   "placar": "2-3",
+   "visitante": "Bataguassu",
+   "code": "8F8D534AFB7A8F92944FEB001307218C",
+   "nota": "[Gabriel Lima 24, Charles 33 | Alex Choco (2) 48, 88, Chileno 90+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-01",
+   "mandante": "Pantanal",
+   "placar": "2-1",
+   "visitante": "Costa Rica",
+   "code": "EFC890FEE074FDC2550478711850C29C",
+   "nota": "[Coruja 31, Corona 51 | Fernando 69]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-01",
+   "mandante": "Ivinhema",
+   "placar": "1-3",
+   "visitante": "Operário",
+   "code": "5FA3340A5660756BFBC1CD7858AA37FB",
+   "nota": "[Pedrinho 16 | Luisinho (2) 25, 32, Eduardo Tanque 35]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-04",
+   "mandante": "Bataguassu",
+   "placar": "1-1",
+   "visitante": "Aquidauana",
+   "code": "F65EA5E37129639078C1A24488AC37B1",
+   "nota": "[Chileno 90+4 | Rômulo 68]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-04",
+   "mandante": "Costa Rica",
+   "placar": "1-1",
+   "visitante": "Dourados",
+   "code": "99E4CB89482C2426A9A84F58FE27435D",
+   "nota": "[Valber 02 | Luisinho 90+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-04",
+   "mandante": "Naviraiense",
+   "placar": "1-1",
+   "visitante": "Ivinhema",
+   "code": "7125C6341FB86606E1ED2C356DF810D0",
+   "nota": "[João Carlos 18 | Tuninho 90+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-04",
+   "mandante": "Pantanal",
+   "placar": "1-1",
+   "visitante": "Corumbaense",
+   "code": "CC30F0B508F58BD4550C54BBDA18F964",
+   "nota": "[Coruja 01 | Gustavo Clarindo 63]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-05",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Águia Negra",
+   "code": "15F6BEE8390D217F7E0D1153328CEB6E",
+   "nota": "[Lauder 89 | Vitor Ramos 24]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-07",
+   "mandante": "Aquidauana",
+   "placar": "1-1",
+   "visitante": "Corumbaense",
+   "code": "EE35BB5B6D42DF75399542ADFCA65A4C",
+   "nota": "[Wesley Pacheco 58 | Vinícius Silva 90+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-07",
+   "mandante": "Pantanal",
+   "placar": "2-3",
+   "visitante": "Naviraiense",
+   "code": "E885C00CAF53949E46344831A5426EBD",
+   "nota": "[João Lucas 49, Max Eduardo 87 | João Carlos 03, Augusto 25, Eduardo Brito 90]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-08",
+   "mandante": "Costa Rica",
+   "placar": "1-1",
+   "visitante": "Águia Negra",
+   "code": "320F435133C458A6A4C1013FD9A4FE9A",
+   "nota": "[Valber 57 | Lucas Formiga 90+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-08",
+   "mandante": "Dourados",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "EF10C7D7010E8BB668B719AD9326E8E6",
+   "nota": "[Denilton 90+9 | Danilinho 42]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-08",
+   "mandante": "Ivinhema",
+   "placar": "2-1",
+   "visitante": "Bataguassu",
+   "code": "34A0E4F460F75B9E6B23C95682AC9AB9",
+   "nota": "[Tuninho 31, Jonatas 37 | Alex Choco 45+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-11",
+   "mandante": "Bataguassu",
+   "placar": "1-1",
+   "visitante": "Pantanal",
+   "code": "E8925E75AB212726C162800CF1A6CC94",
+   "nota": "[Alex Choco 27 | Corona 39]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-11",
+   "mandante": "Naviraiense",
+   "placar": "3-1",
+   "visitante": "Dourados",
+   "code": "777A6C2E701187C0A713C876BC417EA4",
+   "nota": "[Porto 12, João Carlos 38, João Paulo 90+6 | Jean Roberto 45+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-11",
+   "mandante": "Corumbaense",
+   "placar": "1-0",
+   "visitante": "Ivinhema",
+   "code": "FBB9737C3F58A11D1197EE0EA350D5CB",
+   "nota": "[Rincón 17]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-11",
+   "mandante": "Águia Negra",
+   "placar": "1-3",
+   "visitante": "Aquidauana",
+   "code": "FD80C5C8F2678DB928D25865955F16F8",
+   "nota": "[Jo 47 | Rômulo 06, Wesley Pacheco 43, Marcão 90+7]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-11",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Costa Rica",
+   "code": "7652697B5D58D185CF9C8E0B820DDD86",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-15",
+   "mandante": "Costa Rica",
+   "placar": "1-1",
+   "visitante": "Naviraiense",
+   "code": "414EA7A6E17C1CAD7765605A7F127301",
+   "nota": "[Tcharles 46 | Perea 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-15",
+   "mandante": "Dourados",
+   "placar": "7-2",
+   "visitante": "Bataguassu",
+   "code": "EBA74CB6A69FBA29034815DDF24D41C7",
+   "nota": "[Luisinho (2) 07, 80, Flaviano 30, Jean Lucca 45+4, Dudu Arroz (2) 84, 87, Yoel 90+3 | Antônio 54, Raul Sudati 63]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-15",
+   "mandante": "Ivinhema",
+   "placar": "1-0",
+   "visitante": "Aquidauana",
+   "code": "FA2B8E1E067051F82552B3FFFBD26025",
+   "nota": "[Tuninho 45+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-15",
+   "mandante": "Águia Negra",
+   "placar": "1-1",
+   "visitante": "Corumbaense",
+   "code": "06559880B004749A1B2435DC39D33106",
+   "nota": "[Vitor Ramos 84 | Rincón 51]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-21",
+   "mandante": "Corumbaense",
+   "placar": "2-0",
+   "visitante": "Dourados",
+   "code": "BE80051C72A63BD8CD92E13BB45B4A02",
+   "nota": "[Charles 52, Rincón 75]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-21",
+   "mandante": "Bataguassu",
+   "placar": "2-0",
+   "visitante": "Costa Rica",
+   "code": "B284FA9EC79FF80C52E820F13BBD9473",
+   "nota": "[Alex Choco (2) 09, 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-22",
+   "mandante": "Aquidauana",
+   "placar": "2-0",
+   "visitante": "Pantanal",
+   "code": "97502B9766C0E444837032038ABB9730",
+   "nota": "[Murilo Xavier (2) 61, 90+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-22",
+   "mandante": "Naviraiense",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "D25A4D254AC34D6C6F5FD64D0857D850",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-22",
+   "mandante": "Ivinhema",
+   "placar": "2-1",
+   "visitante": "Águia Negra",
+   "code": "D240F8CCF017E687FFB6E33B7DBB93C6",
+   "nota": "[Wendel 48, Tuninho 90+5 | Vitão 71]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-28",
+   "mandante": "Operário",
+   "placar": "3-2",
+   "visitante": "Bataguassu",
+   "code": "F5A3C33C5EAB50D5F3313CCBFD11D74C",
+   "nota": "[Léo Fenga 40, Jonas 44, Leylon 90+7 | Alex Choco 30, Marcos Vinícius 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-01",
+   "mandante": "Dourados",
+   "placar": "3-3",
+   "visitante": "Aquidauana",
+   "code": "F2CDD7409CDEE5C76AF0A4BDF05FFC3D",
+   "nota": "[Luisinho (2) 10, 83, Jeffinho 90+7 | Gabriel Ataliba 19, Wesley Pacheco 45+4, Murilo Xavier 58]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-01",
+   "mandante": "Pantanal",
+   "placar": "2-2",
+   "visitante": "Ivinhema",
+   "code": "5CEE99F92C09F1DD24492A868EE0A058",
+   "nota": "[Maicon 63, Pedro Neto 70 | Wendel 02, Filipe Alves 45+4 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-01",
+   "mandante": "Águia Negra",
+   "placar": "1-2",
+   "visitante": "Naviraiense",
+   "code": "6308BDFE2254B6C28DA7C4106BF29495",
+   "nota": "[Vitão 69 | Augusto 21, Formigão 67]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-01",
+   "mandante": "Costa Rica",
+   "placar": "0-2",
+   "visitante": "Corumbaense",
+   "code": "E60DF59710C7BDAF1FD8070FD8EA0D12",
+   "nota": "[Robinho 45+4, Fábio 90]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2026-03-08",
+   "mandante": "Bataguassu",
+   "placar": "2-1",
+   "visitante": "Ivinhema",
+   "code": "F1E410D6C3663B5237CAA5A6BB7E2740",
+   "nota": "[Luizão 34, Alex Choco 56 | Tiuí 76]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2026-03-08",
+   "mandante": "Dourados",
+   "placar": "1-1",
+   "visitante": "Corumbaense",
+   "code": "D50745D3CB6536ED62BCB0BE59260891",
+   "nota": "[Flaviano 25 | Rincon 17]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2026-03-11",
+   "mandante": "Corumbaense",
+   "placar": "2-0",
+   "visitante": "Dourados",
+   "code": "CFCA75F2A714B9322E68018BF9B53DDE",
+   "nota": "[Cauã Andrade 68, Lucas Schmidt 83]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2026-03-11",
+   "mandante": "Ivinhema",
+   "placar": "4-3",
+   "visitante": "Bataguassu",
+   "code": "5195FD8EC6C756642B760649959A3999",
+   "nota": "[Pen 2-4] [Jonatas (2) 03, 38, Tuninho 50, Luan 68 | Alex Choco (3) 45+3, 55, 74]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2026-03-15",
+   "mandante": "Corumbaense",
+   "placar": "1-2",
+   "visitante": "Operário",
+   "code": "06BABB3B0039EA9DF3F21DCD5D77D9A3",
+   "nota": "[Cauã Andrade 90+12p | Robinho 69p, Gabriel Biteco 79]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2026-03-15",
+   "mandante": "Bataguassu",
+   "placar": "0-1",
+   "visitante": "Naviraiense",
+   "code": "BC1609B3A680598A83A6FC17106C0AC2",
+   "nota": "[Negueba 18]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2026-03-18",
+   "mandante": "Naviraiense",
+   "placar": "0-4",
+   "visitante": "Bataguassu",
+   "code": "FDF9E2CC546CC6908AA384B74CCEBF9C",
+   "nota": "[Alex Choco (3) 13, 19, 90, Breno 38]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2026-03-18",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Corumbaense",
+   "code": "7892CB2DDDCAD26D42424FCD603428B9",
+   "nota": "[Gabriel Biteco 29]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2026-03-21",
+   "mandante": "Bataguassu",
+   "placar": "1-3",
+   "visitante": "Operário",
+   "code": "FC2D98234E02717276F26AAC3D64557D",
+   "nota": "[Marquinhos Murici 90+4 | Eduardo Tanque 39, Arthur Silva (2) 54, 62]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2026-04-02",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Bataguassu",
+   "code": "399874CFACA863A7F27BF46FFACBE950",
+   "nota": "[Robinho 58, Léo Fenga 78 | Pato 54]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2E0AC538DCBD14696A436DF5DF4B16E3&lang=pt-br",
+ "campeao": "Operário"
+}

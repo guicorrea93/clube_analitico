@@ -1,0 +1,220 @@
+{
+ "jogos_registrados": "23",
+ "jogos_com_resultado": "23",
+ "gols": "106",
+ "completude": "54.66",
+ "artilheiro": null,
+ "observacoes": "O mesmo foi dividido em 2 Zonas (Norte e Sul). A 1ª Fase foi disputada em 2 turnos e o vencedor de cada uma das Zonas (Grêmio e Planalto) decidiram o título. Obs: alguns clubes desistiram da competição após algumas rodadas. Pesquisa: José Ricardo Caldas e Almeida, Gerson Rodrigues Fonte: RSSSF Brasil e blog http://historiafutebolbrasiliense.blogspot.com.br, Correio Brasiliense",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1959-05-31",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "3-0",
+   "visitante": "AE Taguatinga",
+   "code": "9872F41C637F57AF6DF169CC09552588",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-06-06",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "2-2",
+   "visitante": "IPASE",
+   "code": "890CA7A7FCEB296FAA93510A5BBA369C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-06-14",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "0-0",
+   "visitante": "EBE",
+   "code": "1076BAED7858061BC90885FEFF1E9FCC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-06-21",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "4-2",
+   "visitante": "Expansão",
+   "code": "48A4A4C9B81AE185B6DCCA7ED097E021",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-07-05",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "2-1",
+   "visitante": "Bancária",
+   "code": "DAF60FC1DDAADC22641978284FDDD92F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-07-19",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "4-1",
+   "visitante": "Guará",
+   "code": "70E0CFC6FFCAF510CD3F8A61874E0B59",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-07-26",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "8-2",
+   "visitante": "Brasil",
+   "code": "D9581B84C92A1CBD1741A2AC27DFE0C9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-08-09",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "3-2",
+   "visitante": "Brasil Central",
+   "code": "FFF24490441C08297DF09DFB2C092765",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-09-06",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "4-1",
+   "visitante": "EBE",
+   "code": "48465F732A201DA4AA502C216D55F126",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-09-13",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "3-1",
+   "visitante": "Expansão",
+   "code": "EDB2DBF4B167932ACDC24879311FE6C1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-10-11",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "2-2",
+   "visitante": "Guará",
+   "code": "D56218A9DCE0D9849B2EAFBB8B08FA7B",
+   "nota": "[Roberto 1T, Amauri 1T | Severo (2) 1T, 2T]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-10-25",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "WO-0",
+   "visitante": "Brasil Central",
+   "code": "14314884385CB251083E96E065A74AF1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-10-25",
+   "mandante": "Brasília Palace",
+   "placar": "0-4",
+   "visitante": "Planalto",
+   "code": "E79EC19F6561FA424341AAA615F129BF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1959-10-25",
+   "mandante": "Guará",
+   "placar": "2-2",
+   "visitante": "EBE",
+   "code": "3013B75826CB7DE3C1AEA3A0EADDD6D2",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Brasil Central",
+   "placar": "3-2",
+   "visitante": "Expansão",
+   "code": "6F9090F948F6512A0C3DEBBC015C560A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Brasil Central",
+   "placar": "6-1",
+   "visitante": "Brasília(T)",
+   "code": "BFA2D3E06302960ED3F349A11BA474C9",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Brasil Central",
+   "placar": "6-0",
+   "visitante": "Brasil",
+   "code": "5E70BC6DF1F747906470B31CB9615974",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Brasil Central",
+   "placar": "4-2",
+   "visitante": "AE Taguatinga",
+   "code": "C392EEAB9F33D25EA413BD82B33F5371",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Brasil Central",
+   "placar": "1-1",
+   "visitante": "EBE",
+   "code": "9BED21AAAB2E4994E74045E8C52775F7",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Guará",
+   "placar": "7-3",
+   "visitante": "Brasil Central",
+   "code": "DB2B73D11B452EF941FEFF170BDA918C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1959-11-08",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "4-2",
+   "visitante": "Planalto",
+   "code": "02727F5F8CC783FB51B4180E4B100DA9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1959-11-15",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "3-3",
+   "visitante": "Planalto",
+   "code": "9483B89D457A77AD76B94A541AFD5691",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1959-11-22",
+   "mandante": "Grêmio Brasiliense",
+   "placar": "1-0",
+   "visitante": "Planalto",
+   "code": "E9365570D810FB5C33A163B0889A9039",
+   "nota": "[Carlinhos 71]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D7A7625796FEAF159C7069D96B12F558&lang=pt-br",
+ "campeao": "Grêmio Brasiliense",
+ "vice": "Planalto"
+}

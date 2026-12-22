@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; seção 3, item 1).
+Última atualização: 22/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -129,14 +129,14 @@ As 27 posições foram conferidas no PDF.
 | 16 | PB | 5.507 | `bra-pb-1` Paraibano | **pronto** (16/12; falta o agente 1 carregar) |
 | 17 | MA | 5.451 | `bra-ma-1` Maranhense | **pronto** (16/12; falta o agente 1 carregar) |
 | 18 | SE | 5.082 | `bra-se-1` Sergipano | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
-| 19 | DF | 3.633 | `bra-df-1` Brasiliense | falta |
+| 19 | DF | 3.633 | `bra-df-1` Brasiliense | **pronto** (22/12; falta o agente 1 carregar) |
 | 20 | PI | 3.545 | `bra-pi-1` Piauiense | falta |
 | 21 | ES | 2.623 | `bra-es-1` Capixaba | falta |
 | 22 | TO | 2.435 | `bra-to-1` Tocantinense | falta |
 | 23 | AC | 2.306 | `bra-ac-1` Acreano | falta |
 | 24 | RO | 1.648 | `bra-ro-1` Rondoniense | falta |
 | 25 | RR | 1.598 | `bra-rr-1` Roraimense | falta |
-| 26 | MS | 1.450 | `bra-ms-1` Sul-Mato-Grossense | falta |
+| 26 | MS | 1.450 | `bra-ms-1` Sul-Mato-Grossense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
 | 27 | AP | 1.375 | `bra-ap-1` Amapaense | falta |
 
 Já prontos fora dos estaduais de 1ª divisão: Séries C e D, Copa do Brasil e Paulista A2 (`bra-sp-2`, que pela ordem nova
@@ -180,7 +180,43 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    (`bra-se-1`, 18º) feito em 22/12** (registro "Sergipano" no fim de `pedidos.md`; as páginas da RSSSF vieram do
    Internet Archive, com o site fora do ar). Os outros 9 estaduais (DF, PI, ES, TO, AC, RO, RR, MS, AP): propostas de
    escopo feitas em paralelo em 22/12 (uma por agente, no scratchpad da sessão), esperando o Guilherme; a construção em
-   lotes de 2-3, cada um numa cópia separada, e só com a RSSSF de volta.
+   lotes de 2-3, cada um numa cópia separada, e só com a RSSSF de volta. **Sul-Mato-Grossense (`bra-ms-1`, 26º) feito em
+   22/12** numa cópia separada (registro "Sul-Mato-Grossense" no fim de `pedidos.md`; as páginas da RSSSF vieram do
+   Internet Archive, com o site fora do ar).
+   **Escopo do Sul-Mato-Grossense (`bra-ms-1`, 26º do RNF), aprovado pelo Guilherme em 22/12:**
+   - 1979 a 2026, 48 edições (o campeonato começa com a divisão do estado, em 1º/1/1979; antes, os clubes de MS jogavam o
+     Mato-Grossense, `bra-mt-1`). Fica de fora 2027. Nenhum título dividido.
+   - Campeão: RSSSF (`tablesfq/mscamp.htm`), Wikipédia e Futebol Nacional concordam em 1979-2024; 2025 e 2026 (Operário)
+     pela Wikipédia e pelo Futebol Nacional. Vice por duas das três fontes; 1987: Corumbaense (a final da página; a
+     Wikipédia dá o Operário; decisão do Guilherme); 1986, 1989, 1990 e 1991 só pela Wikipédia, com nota (decisão do
+     Guilherme).
+   - Jogos: RSSSF (`tablesfq/ms{ano}.htm`: 1979-1983, 1985, 1987, 1988 e 1994-2024); ogol de 2008 a 2026; Futebol Nacional
+     em 1998, 2020 e 2023 (D-60) e em 2025-2026 (sem página). Sem jogos (só pódio): 1984 (só a campanha do campeão e a final
+     jogada de novo em 1985, com nota; decisão do Guilherme), 1986, 1989-1991 (sem página), 1992 e 1993 (só a
+     classificação final).
+   - Clubes: o Operário de Campo Grande (3374) e o Operário Atlético Clube, de Dourados (o "Operário de Dourados" do
+     Mato-Grossense; jogou 2023 em Caarapó: o ogol 110995 vai para o código do cadastro, `CORRIGE_OGOL`); os Comerciais de
+     Campo Grande, de Ponta Porã e de Jardim; Novo FC = Novoperário; clubes antigos à parte dos de hoje pela fundação da
+     ficha do ogol (EC Aquidauana, Dourados EC, SE Nova Andradina, Naviraiense 1994, os Ivinhemas, Costa Rica 1998).
+   - Ficam para a etapa 4: a Série B, o Torneio Início e as taças.
+   **Brasiliense (`bra-df-1`, 19º) feito em 22/12** numa cópia separada (registro "Brasiliense" no fim de
+   `pedidos.md`; as páginas vieram do site da RSSSF, que voltou no meio da construção).
+   **Escopo do Brasiliense (`bra-df-1`, 19º do RNF), aprovado pelo Guilherme em 22/12:**
+   - 1959 a 2026, 68 anos e 71 edições: em 1964, 1965 e 1966 houve um campeonato amador e um profissional (as três
+     fontes dão os dois campeões); o amador é a edição "<ano> Amador", só com campeão e vice (como as duas ligas do
+     Paulista de 1913-1926). Fica de fora 2027.
+   - Campeão: RSSSF (`tablesae/dfcamp.htm`), Wikipédia e Futebol Nacional concordam em todos os anos; 2025 e 2026 (Gama)
+     pela Wikipédia e pelo Futebol Nacional (a lista da RSSSF vai até 2024). Vice por duas das três fontes (Wikipédia,
+     Futebol Nacional e a tabela da página); 1976: Grêmio Brasiliense (Futebol Nacional e a página); 1964 amador: Dínamo,
+     com nota (o Futebol Nacional divide o vice com o Nacional); 1960: vice dividido entre Guará e Planalto (sem vice
+     na coluna, com nota).
+   - Jogos: RSSSF (`tablesae/df{ano}.htm`: 1960-1963, 1966, 1967, 1970-1982, 1984, 1986-1989, 1994-2012, 2014, 2015,
+     2017-2021, 2023, 2024 e 2026); ogol de 2001 a 2026 (2025 sem página da RSSSF); Futebol Nacional em 1959, 2013, 2016
+     e 2022 (D-60). Sem jogos (só pódio): 1964, 1965, 1968, 1969, 1983, 1985, 1990-1993 e os três amadores.
+   - Clubes: o Grêmio Esportivo Brasiliense (1959-1977) não é o Brasiliense FC; Pioneira = Taguatinga EC; Campineira =
+     Sobradinho EC; o CFZ de Brasília é o "Candango EC" do cadastro comum (3191); o Dom Pedro (3228) e o Real Brasília
+     (115301) ficam separados, como no ogol.
+   - Ficam para a etapa 4: a 2ª divisão, o Torneio Início e as taças.
    **Escopo do Sergipano (`bra-se-1`, 18º do RNF), aprovado pelo Guilherme em 22/12:**
    - 1918 a 2026, 103 edições. Ficam de fora 1919, 1925, 1926, 1930, 1931 e 1938 (não disputados; as três fontes
      concordam) e 2027.

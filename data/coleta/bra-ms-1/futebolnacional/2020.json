@@ -1,0 +1,552 @@
+{
+ "jogos_registrados": "60",
+ "jogos_com_resultado": "59",
+ "gols": null,
+ "completude": "78.88",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2020-01-22",
+   "mandante": "Águia Negra",
+   "placar": "2-0",
+   "visitante": "Pontaporanense",
+   "code": "CD61C7DEDD1468B690C706A82DF59CA8",
+   "nota": "[Kareca 23, Salomão 45+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-01-26",
+   "mandante": "Corumbaense",
+   "placar": "0-1",
+   "visitante": "Maracaju",
+   "code": "0C1A73627ED09F520C81E3B840A555C9",
+   "nota": "[Alexandre 14]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-01",
+   "mandante": "Comercial",
+   "placar": "1-2",
+   "visitante": "Águia Negra",
+   "code": "7BE7AFE2F2AB1931CAD038DD0CE0A5D0",
+   "nota": "[Wallace 13 | Salomão 22p, Erick Bahia 52]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-01",
+   "mandante": "Aquidauanense",
+   "placar": "3-1",
+   "visitante": "Chapadão",
+   "code": "2EA62A78743DA41DFC4B590F922C4016",
+   "nota": "[Keverson (2) 71, 75, Diego 83 | Alex Faria 62]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-01",
+   "mandante": "Costa Rica",
+   "placar": "2-0",
+   "visitante": "CENA",
+   "code": "E5FE20D7E785845E113FB0288F1C3215",
+   "nota": "[Sandrinho 41, Firmino 78]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-02",
+   "mandante": "Operário",
+   "placar": "4-1",
+   "visitante": "Pontaporanense",
+   "code": "354467D46BF1B2855350B4DEBF50334F",
+   "nota": "[Maycon Alagoano 34, Patrick 77, Ávine 86, Rhuan 89 | Leonardo 27]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-05",
+   "mandante": "Chapadão",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "4D6692794831588DD2A41DC11C3A8199",
+   "nota": "[Mailson (2) 45+1, 73 | Jonatas Obina 62]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-05",
+   "mandante": "Pontaporanense",
+   "placar": "0-2",
+   "visitante": "Costa Rica",
+   "code": "C3FE2356CDAC5164F50928877BBFED6A",
+   "nota": "[Marcus Vinícius 59, Gugu 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-05",
+   "mandante": "CENA",
+   "placar": "1-1",
+   "visitante": "Corumbaense",
+   "code": "A6ADA9DB1896669636E480EEDBB78DEB",
+   "nota": "[Hikaro 18 | Jefferson Paulista 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-05",
+   "mandante": "Comercial",
+   "placar": "3-2",
+   "visitante": "Maracaju",
+   "code": "2AB34D2C6236A944E40D2CBE164B8CF9",
+   "nota": "[Marcelinho 19, Eduardo Sapinho (2) 49, 90+1 | Marcos Túlio 39, Maycon 42]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-08",
+   "mandante": "CENA",
+   "placar": "0-0",
+   "visitante": "Pontaporanense",
+   "code": "585E89099B3400FFAF999B3A1BD2D8AF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-09",
+   "mandante": "Chapadão",
+   "placar": "1-1",
+   "visitante": "Comercial",
+   "code": "D290A23B2913B4C019293B7CC84ABD08",
+   "nota": "[Ian 11 | Thiago 32]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-09",
+   "mandante": "Operário",
+   "placar": "2-2",
+   "visitante": "Aquidauanense",
+   "code": "25066AFFEDB50A5F947BE01CFF62B01E",
+   "nota": "[Borges 81c, Richely 90+2 | Keverson 49, Agnaldo 66]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-09",
+   "mandante": "Costa Rica",
+   "placar": "4-4",
+   "visitante": "Maracaju",
+   "code": "0C32BE77CFCCAFECD7C20787787F955A",
+   "nota": "[Mohamed 30, Firmino (2) 38, 41, Felipe 45+2 | Marcos Túlio 24, Douglas Candango (3) 32, 52, 89p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-09",
+   "mandante": "Águia Negra",
+   "placar": "2-1",
+   "visitante": "Corumbaense",
+   "code": "1073596569BE2A88BB229DD69AADC69D",
+   "nota": "[Preto (2) 78, 83 | Jefferson Tanque 54]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-15",
+   "mandante": "CENA",
+   "placar": "1-3",
+   "visitante": "Operário",
+   "code": "5B7A5955C4CBC939EC82A21866834855",
+   "nota": "[Ivamar 03 | Patrick 27c, Jonatas Obina 51, Maycon Alagoano 69]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-15",
+   "mandante": "Corumbaense",
+   "placar": "2-1",
+   "visitante": "Chapadão",
+   "code": "8F6A6F8D03E26331423DA05CF25324F4",
+   "nota": "[Jefferson Paulista 74, Vandinho 85 | Sílvio 22]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-16",
+   "mandante": "Aquidauanense",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "1952D4DDB50FB7F1D6A9ACF5D207DB92",
+   "nota": "[Keverson 39p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-16",
+   "mandante": "Pontaporanense",
+   "placar": "2-0",
+   "visitante": "Maracaju",
+   "code": "09296DBDA2058EC61BDF7CB002B88835",
+   "nota": "[Leleu (2) 85, 90]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-16",
+   "mandante": "Costa Rica",
+   "placar": "2-2",
+   "visitante": "Águia Negra",
+   "code": "B17E5D916E6917BF1CA16EE65B9B9AD7",
+   "nota": "[Marcus Vinícius (2) 45p, 68 | Jorginho 43, Preto 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-19",
+   "mandante": "Águia Negra",
+   "placar": "2-1",
+   "visitante": "Aquidauanense",
+   "code": "89FD92B914365F6E929C6404093A7499",
+   "nota": "[Preto 46, Erick Bahia 79 | Keverson 65p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-22",
+   "mandante": "Chapadão",
+   "placar": "2-0",
+   "visitante": "Costa Rica",
+   "code": "F678C4F7CD208D91CBE91F229BFE3174",
+   "nota": "[Gabriel 66, Edmar Goiano 90+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-22",
+   "mandante": "Comercial",
+   "placar": "2-0",
+   "visitante": "Operário",
+   "code": "EB4335AF434C7BF0A9163435E18D3AD9",
+   "nota": "[Noturno 84, Rhuan 88]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-22",
+   "mandante": "Maracaju",
+   "placar": "1-0",
+   "visitante": "CENA",
+   "code": "6BBA8D102C6D7ED7D55CDF20E7565735",
+   "nota": "[Douglas Candango 69]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-22",
+   "mandante": "Aquidauanense",
+   "placar": "0-0",
+   "visitante": "Corumbaense",
+   "code": "548BE0C3B4C523E5D6EBF804E6D61EEA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-29",
+   "mandante": "Maracaju",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "7793E5C06EDA158702BB3B9E035A1F00",
+   "nota": "[Igor Vilela 42]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-02-29",
+   "mandante": "CENA",
+   "placar": "0-2",
+   "visitante": "Águia Negra",
+   "code": "602F960DBE55531149D40B5CC9D06F4B",
+   "nota": "[Pedro 47, Cleiton 80]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-01",
+   "mandante": "Corumbaense",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "C28E3D51CFACE6D954B6771F3C68C284",
+   "nota": "[Willian 90+1p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-01",
+   "mandante": "Pontaporanense",
+   "placar": "0-2",
+   "visitante": "Chapadão",
+   "code": "517B79FF029F6D48D86396EFBAA5BA16",
+   "nota": "[Kanu 54c, Gabriel Rosseto 63]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-01",
+   "mandante": "Costa Rica",
+   "placar": "1-3",
+   "visitante": "Aquidauanense",
+   "code": "4391DF38B1B2F8BFA2E1BE21299ABDC7",
+   "nota": "[Mohamed 18 | Mauro Viana 29, Agnaldo 60, Beleu 83p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-04",
+   "mandante": "Chapadão",
+   "placar": "4-1",
+   "visitante": "CENA",
+   "code": "D441A9C4C6E65D9EB693AAC238AF4F0E",
+   "nota": "[Gabriel 17c, Kanu 35, Luciano 55p, David 67 | Guilherme Alves 60]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-04",
+   "mandante": "Maracaju",
+   "placar": "2-2",
+   "visitante": "Águia Negra",
+   "code": "F383E9C16C5E2565F769EC097C417819",
+   "nota": "[Edilson 45'28, Douglas Candango 85 | Maceió 45+4, Salomão 64p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-04",
+   "mandante": "Aquidauanense",
+   "placar": "2-1",
+   "visitante": "Pontaporanense",
+   "code": "DA4E0A8D3796B857287C4C81D950852E",
+   "nota": "[Otacílio Neto (2) 02, 17 | Leleu 90+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-04",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Corumbaense",
+   "code": "6635F505BFC711BE04FA305B2A50B66B",
+   "nota": "[Vinícius 46]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-05",
+   "mandante": "Comercial",
+   "placar": "1-0",
+   "visitante": "Costa Rica",
+   "code": "B3EF956545CE961C59FCA8E2713C071D",
+   "nota": "[Gabriel Ventura 49p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-07",
+   "mandante": "Maracaju",
+   "placar": "2-2",
+   "visitante": "Chapadão",
+   "code": "A7A1D46938E550FF6E4C5EF371F15490",
+   "nota": "[Sidney 50, Douglas Candango 61 | Kanu 57, David 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-07",
+   "mandante": "CENA",
+   "placar": "2-6",
+   "visitante": "Aquidauanense",
+   "code": "02770ED34C276C0F658F4A971DE5DB1E",
+   "nota": "[Thiaguinho 56, Adyson Pombo 73 | Jefferson Magé 26, Dieguinho 32, Beleu 43, Otacílio Neto (3) 45+5, 65, 71]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-08",
+   "mandante": "Pontaporanense",
+   "placar": "1-3",
+   "visitante": "Comercial",
+   "code": "AB0118A1A0B246689F2B00637DEA8D58",
+   "nota": "[Leleu 61p | Bruninho 16, Marcelinho 40, Lucas Paulista 59p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-08",
+   "mandante": "Águia Negra",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "5D581D57C31F99CA8F2813D54C1A2FA5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-08",
+   "mandante": "Costa Rica",
+   "placar": "1-0",
+   "visitante": "Corumbaense",
+   "code": "1DADAC4BA5FF81405EDE4BCBDC0D5239",
+   "nota": "[Bruno Campo 14]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-14",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Costa Rica",
+   "code": "243A1A2C50080AA4D271E76028894581",
+   "nota": "[Pretinho 20, Ravel 85 | Jhoninha 56]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-14",
+   "mandante": "Aquidauanense",
+   "placar": "0-0",
+   "visitante": "Maracaju",
+   "code": "0C3A18BF6FB4230EEBFDF43849ABF7C5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-14",
+   "mandante": "Corumbaense",
+   "placar": "2-1",
+   "visitante": "Pontaporanense",
+   "code": "0A99906EABE42C6A4DE1708C45F65336",
+   "nota": "[Fabinho (2) 19, 52p | Léo 34c]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-15",
+   "mandante": "Comercial",
+   "placar": "3-0",
+   "visitante": "CENA",
+   "code": "F2721E584FE54C823B4983BF6748FE1E",
+   "nota": "[Wallace 65, João Paulo 88, Lucas Lorenzi 90+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2020-03-15",
+   "mandante": "Chapadão",
+   "placar": "1-0",
+   "visitante": "Águia Negra",
+   "code": "FCE9E0B4D0078CE769AA8ABCB0AABF58",
+   "nota": "[Kanu 61p]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2020-11-28",
+   "mandante": "Maracaju",
+   "placar": "0-WO",
+   "visitante": "Águia Negra",
+   "code": "5E74D8F1BE220A384EC94EAC92BA1EBE",
+   "nota": "[Maracaju desistiu]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2020-11-28",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "E3F0886C7F28721C4FAE234404D0FB1A",
+   "nota": "[Jonatas Obina 72] [O jogador Emerson do Operário foi escalado de maneira irregular. Decisão do STJ em 09/12/2020]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2020-11-29",
+   "mandante": "Corumbaense",
+   "placar": "0-WO",
+   "visitante": "Aquidauanense",
+   "code": "E5E7A03451211B67BCB6F3B64A37BB50",
+   "nota": "[Corumbaense desistiu]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2020-11-29",
+   "mandante": "Costa Rica",
+   "placar": "2-1",
+   "visitante": "Chapadão",
+   "code": "729D5C94D8E013B3B3F049E80B2B504C",
+   "nota": "[Frontini 15, Alexandre Firmino 88 | Cristiano Lopes 57]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2020-12-02",
+   "mandante": "Aquidauanense",
+   "placar": "WO-0",
+   "visitante": "Corumbaense",
+   "code": "8ACC789BA86309B2EA58EAF678ED4DE6",
+   "nota": "[Corumbaense desistiu]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2020-12-02",
+   "mandante": "Águia Negra",
+   "placar": "WO-0",
+   "visitante": "Maracaju",
+   "code": "59410E609F3F6E8855FECBBEE15F33BC",
+   "nota": "[Maracaju desistiu]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2020-12-02",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Comercial",
+   "code": "7DC0B65B3E75C23194B7A5F708808CAF",
+   "nota": "[Jonatas Obina 21 | Lucas Paulista 31]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2020-12-03",
+   "mandante": "Chapadão",
+   "placar": "4-0",
+   "visitante": "Costa Rica",
+   "code": "69B8DEE1935A026EEECB86B72479D0BD",
+   "nota": "[Kanu (2) 44p, 84p, Wellington 45+3, Cristiano Lopes 50]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2020-12-06",
+   "mandante": "Chapadão",
+   "placar": "1-0",
+   "visitante": "Águia Negra",
+   "code": "2E00628FEDF3CC6028B06448F9075EF7",
+   "nota": "[Kanu 77]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2020-12-06",
+   "mandante": "Operário",
+   "placar": "-",
+   "visitante": "Aquidauanense",
+   "code": "7DA1435D827D67CA6297337527623EA5",
+   "nota": "[Cancelado] [O Operário foi eliminado por utilizar um jogador irregular]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2020-12-09",
+   "mandante": "Águia Negra",
+   "placar": "3-0",
+   "visitante": "Chapadão",
+   "code": "68068BA3621D0C658038BD470507DC2D",
+   "nota": "[Kareca 17, Virgulino 43, Guilherme 59]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2020-12-13",
+   "mandante": "Comercial",
+   "placar": "0-0",
+   "visitante": "Aquidauanense",
+   "code": "A6FE9A5448E6AFA2D101B6D49936E54D",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2020-12-16",
+   "mandante": "Aquidauanense",
+   "placar": "3-2",
+   "visitante": "Comercial",
+   "code": "EEA9418EEA8563E787AA964B3456B6E4",
+   "nota": "[Léo Mineiro (2) 35, 88, Mauro 53 | Anderson 03, João Paulo 61]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2020-12-20",
+   "mandante": "Águia Negra",
+   "placar": "0-0",
+   "visitante": "Aquidauanense",
+   "code": "ED9D2484ECBCB0B4701C90910395CFD5",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2020-12-23",
+   "mandante": "Aquidauanense",
+   "placar": "0-1",
+   "visitante": "Águia Negra",
+   "code": "253B802B7BE9B5CB8BC03ED17C494DEB",
+   "nota": "[Virgulino 45] [Águia Negra campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=26ADADC72480133EF2F0258B996FD51A&lang=pt-br",
+ "campeao": "Águia Negra"
+}

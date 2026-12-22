@@ -2542,3 +2542,154 @@ Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pel
    18 casos de clube com 2 jogos no mesmo dia (2006: 8).
 8. **Próximos campeonatos:** os 9 estaduais que faltam (DF, PI, ES, TO, AC, RO, RR, MS, AP) têm propostas de escopo
    feitas em 22/12, esperando o Guilherme; a construção só com a RSSSF de volta.
+
+## Recado de fim de coleta — bra-ms-1 (Sul-Mato-Grossense) — 22/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 22/12.
+
+1. **O que foi feito:**
+   - **Números:** 48 edições (1979 a 2026), 41 com jogos e 7 só com campeão e vice; 3.515 jogos; 66 clubes (43 novos no
+     banco); gols com autor: 25% (2.435 de 9.860); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesfq/ms{ano}.htm`; o site estava fora do ar em 22/12 e as 41 páginas vieram do Internet
+     Archive, `rsssfbrasil/origem.json`; só a `mscamp.htm` veio do site); ogol (jogos de 2008 a 2026; as edições de
+     1979-2007 do ogol estão vazias); Futebol Nacional (1998, 2020 e 2023, D-60; 2025 e 2026, sem página; as datas que
+     faltam em 1980; o resumo da competição como 3ª lista); Wikipédia pt (campeão e vice).
+   - **Código:** `coleta/bra-ms-1/`, copiado do Sergipano. A tabela da Wikipédia vem numa linha só ("|1979||1.ª||...") com
+     a edição na 2ª coluna; as páginas de 1979-2003 perderam as letras acentuadas (o caractere de substituição gravado na
+     página: 88 palavras em `rsssf_ms1._ACENTOS_PERDIDOS`); os turnos com fases dentro só em 1980-1988
+     (`rsssf_ms1.ANOS_TURNOS`).
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 48 edições, 3.515 jogos, 43 clubes novos, nenhuma trava (aviso: 6 clubes sem cidade).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-ms-1` (competição nova: nome curto "Sul-Mato-Grossense", região MS);
+   - nenhum título dividido; 1987 com vice pela decisão do Guilherme (Corumbaense);
+   - os W.O. e as vitórias sem placar vêm como "awd" sem gols (D-59 A), 17 jogos; 7 jogos "n/p";
+   - o Operário de Dourados (`rs-mt1-operario-de-dourados`, do Mato-Grossense) e o XXI de Abril (`rs-mt1-xxi-de-abril`)
+     ganham jogos de 1979 em diante.
+5. **Decisões:**
+   - **Escopo (Guilherme, 22/12):** vice de 1987 o Corumbaense (a final da página da RSSSF; a Wikipédia dá o Operário);
+     vices de 1986 (Comercial), 1989 (Douradense), 1990 e 1991 (Sociedade Esportiva Naviraiense) só pela Wikipédia, com
+     nota; 1984 só com o pódio (Corumbaense e Douradense), com nota sobre as finais anuladas pelo CND e jogadas de novo em
+     julho de 1985.
+   - **Mudou na coleta:** 2013 — o mata-mata da página está embaralhado (confrontos trocados, linhas coladas) e sai; as
+     quartas, as semifinais e a final vêm do ogol, que bate com o Futebol Nacional nos 14 jogos.
+   - **Campeão:** pelas três listas, que concordam em todos os anos; 2025 e 2026 (Operário) à mão.
+   - **Vice:** por duas das três fontes; VICES_MANUAIS (1987), VICE_PELA_TABELA (2004: o "Chapadão" da Wikipédia é o SERC).
+   - **Identidade dos clubes:**
+     - os Operários: o de Campo Grande (3374; "Operário" sozinho, "Operário/CG") e o Operário Atlético Clube de Dourados
+       ("Operário/D", "Operário(D)", "Operário AC" no Futebol Nacional), o mesmo "Operário de Dourados" do Mato-Grossense;
+       ele jogou 2023 em Caarapó ("Operário/CRP", Operário Caarapoense: o clube mudou-se para Caarapó em 2021 e volta a
+       Dourados em 2025, campograndenews.com.br); o ogol o tem como 110995, que vai para o código do cadastro
+       (`CORRIGE_OGOL`, 2018, 2019 e 2023). Em 1999, "Sena 0-2 Operário" é o de Dourados (Futebol Nacional);
+     - os Comerciais: o de Campo Grande (3200), o Clube Comercial de Ponta Porã (1982-1988) e o EC Comercial MS de Jardim
+       (1998, Futebol Nacional);
+     - mesmo clube: Novo = Novoperário; Nova Esperança (Jardim, 2000-2001) = CENE; Ladário FC = Ladário Pantanal =
+       Pantanal FC (15593); Clube Atlético Mundo Novo (2004-2010) = URSO (3354); União = União ABC (3510); CENA = Clube
+       Esportivo Nova Andradina (23002); "21 de Abril" = XXI de Abril; "Aquidauanense" de 1980 = EC Aquidauana;
+     - clubes antigos à parte dos de hoje (ficha do ogol mais nova que os jogos): EC Aquidauana (1979-1988; o
+       Aquidauanense é de 2001), Dourados EC (1979-1994; o Dourados AC é de 2020), SE Nova Andradina (1992-2001; o CENA é de
+       2008), Mundo Novo EC (2000-2003; o URSO é de 2004), Naviraiense 1994 (o Naviraiense é de 2005), Ivinhema FC 1994,
+       Ivinhema EC (1998) e Ivinhema AC (2001-2003) (o Ivinhema é de 2006), Costa Rica 1998 (o Costa Rica EC é de 2004);
+     - cidades de 24 clubes, pelos cabeçalhos das páginas (`cidades_rsssf.csv`; o Três Lagoas, cuja ficha do ogol não dá a
+       cidade, também).
+   - **Correções nas páginas** (`rsssf_ms1.py`): 1979 (o placar invertido Atlântico 0-2 Aquidauana, pela tabela e pelo
+     Futebol Nacional; duas datas quebradas); 1987-1988 (vitórias sem placar "bt", "won", "lost" como "awd"; os empates sem
+     placar e os resultados com dúvida da página saem); 1996 (os jogos do Ubiratan na 2ª fase, cancelados pelo abandono do
+     torneio, saem); 1999 (as datas "April 3rd:"); 2003 (o grupo de rebaixamento como torneio de rebaixamento).
+   - **Datas corrigidas** (`datas_corrigidas.csv`, 3): 2018 (Novoperário x Comercial, 24/01) e 2022 (Operário x SERC e
+     União ABC x Costa Rica, 16/02), pelo Futebol Nacional.
+6. **O que não deu e pendências:**
+   - **RSSSF fora do ar:** reconferir todas as páginas com o site; baixar as de 2025 e 2026 (a `current.htm` liga a de
+     2026) e, se existirem, as de 1986 e 1989-1991.
+   - **8 jogos sem data** (1988: 6; 1997: 2), sem Futebol Nacional nesses anos.
+   - **1987:** Operário x Aquidauana (vitória do Operário sem placar) no mesmo dia de Aquidauana x Douradense (a página põe
+     os dois em 03/05).
+   - **1988:** os empates sem placar e os 2 resultados com dúvida da página ficaram fora (a tabela da página não serve de
+     conferência: outro formato).
+   - **Os Ivinhemas antigos** (FC de 1994, EC de 1998, AC de 2001-2003): separados pelo nome de cada fonte, sem fonte que os
+     junte ou separe com certeza.
+   - **Sem cidade:** Costa Rica 1998, EASA e Giannini (1988), Ivinhema EC, Rio Pardo-MS e SE Naviraiense.
+   - **Série B, Torneio Início e taças:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:**
+   - as tabelas que não batem (28, contra 185 que batem), mais em 2001 e 2012 (4 cada) e 2007 (3);
+   - 1983: a fase final do 1º turno (a tabela dá ao Operário 12-4 nos gols e os jogos, 14-2; ao Taveirópolis 3-14 e 1-16);
+   - 1988 (vitórias sem placar) e a 1ª fase de 1999 (sem tabela; as datas por extenso);
+   - 1 caso de clube com 2 jogos no mesmo dia (1987).
+8. **Próximos campeonatos:** os outros estaduais que faltam (DF, PI, ES, TO, AC, RO, RR, AP), na construção em lotes do
+   Guilherme; a reconferência das páginas do Internet Archive quando a RSSSF voltar.
+
+## Recado de fim de coleta — bra-df-1 (Brasiliense) — 22/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 22/12.
+
+1. **O que foi feito:**
+   - **Números:** 71 edições (1959 a 2026, 68 anos; em 1964, 1965 e 1966 o campeonato amador é a edição "<ano> Amador"),
+     58 com jogos e 13 só com campeão e vice; 4.090 jogos; 75 clubes (50 novos no banco); gols com autor: 36% (3.879 de
+     10.673); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesae/df{ano}.htm`, 57 páginas, mais `dfcamp.htm` e `dftops.htm`; o site voltou no
+     meio da construção e todas as páginas vieram dele, iguais às cópias do Internet Archive da pesquisa, mais a de 2026);
+     ogol (jogos de 2001 a 2026; antes disso o ogol lista as edições, sem jogos); Futebol Nacional (1959, 2013, 2016 e
+     2022, D-60; datas de 1999 e 2007; o resumo como 3ª lista de campeão e vice); Wikipédia pt (campeão e vice).
+   - **Código:** `coleta/bra-df-1/`, copiado do Sergipano. Novidades: as edições amadoras (`edicoes.AMADORES`, temporada
+     "<ano> Amador"; a lista da RSSSF marca "[amateur]"/"[professional]" e a Wikipédia, `{{efn|Amador}}`); o formato das
+     páginas de 1970-1981 ("Data: 20 de julho de 1974", "Local:", "Gols: A (2) e B - C" embaixo de cada jogo,
+     `rsssf_df1._ficha_pt`, com a súmula do "JOGO QUE DECIDIU O CAMPEONATO" fora); os nomes em caixa alta dessas páginas
+     em caixa normal (`_sem_caixa_alta`); o título do calendário do ogol muda ("Campeonato Candango" até 2007,
+     `baixar_ogol.py`).
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 71 edições, 4.090 jogos, 50 clubes novos, nenhuma trava (aviso: 6 clubes sem cidade).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-df-1` (competição nova: nome curto "Brasiliense", região DF);
+   - as edições "1964 Amador", "1965 Amador" e "1966 Amador" (nome oficial "Campeonato Brasiliense (Amador)"), só com
+     campeão e vice, ao lado das profissionais do mesmo ano (como a "1937 FMD" do Carioca);
+   - 1960 sem vice (vice dividido entre Guará e Planalto, na observação);
+   - os W.O. vêm como "awd" sem gols (D-59 A), 6 jogos.
+5. **Decisões:**
+   - **Escopo (Guilherme, 22/12):** os amadores de 1964-1966 como edições à parte, só com o pódio; vice do amador de 1964:
+     Dínamo, com nota (o Futebol Nacional divide com o Nacional); 1976: Grêmio Brasiliense (Futebol Nacional e a
+     classificação final da página; a Wikipédia dá o Guará); 1960: vice dividido.
+   - **Mudou na construção:** 2026 pela página da RSSSF (o site voltou; o escopo previa ogol e Futebol Nacional); 2012
+     inclui a Taça João Saldanha e a Taça Doutor Sócrates (decisão do 5º lugar de cada turno), que a classificação final
+     da página e o Futebol Nacional contam; o artilheiro de 1964 da lista (Lula, do Guanabara, e Zezito, do Nacional) fica
+     fora (`pacote.ARTILHEIRO_FORA`: são clubes do amador, e a lista não diz de qual campeonato é).
+   - **Campeão:** pelas três listas; à mão 1959 (Grêmio Brasiliense: o nome da lista casava com o Brasil), 1975 (o
+     Campineira, hoje Sobradinho EC), 2002 (CFZ-DF) e 2025-2026 (a lista vai até 2024).
+   - **Vice:** VICE_PELA_WIKI (1975, 1977, 1978, 1984 e 1988: Wikipédia e Futebol Nacional), VICE_PELA_TABELA (2007: o
+     Esportivo é o Botafogo-DF do ogol), VICES_MANUAIS (1976) e SEM_VICE (1960).
+   - **Identidade dos clubes:**
+     - o Grêmio Esportivo Brasiliense (Núcleo Bandeirante, 1959-1977) à parte do Brasiliense FC (2617, de 2000);
+     - o Pioneira FC (1974) é o Taguatinga EC (17769); o Campineira (1975) é o Sobradinho EC (3481, de 1975); o Sobradinho
+       EC de 1961 e o "AE Taguatinga" do Futebol Nacional de 1959 são outros clubes;
+     - a Associação Desportiva Bandeirante (3136, de 1975) é a "Desportiva Bandeirante" de 1977-1980, o "Comercial" (AD
+       Comercial, Núcleo Bandeirante) de 1994-1997 e o "Bandeirante" de 2000-2005; o Comercial de Planaltina (1980) à
+       parte;
+     - o GE Tiradentes é o Tiradentes-DF do cadastro (20112, Séries B e C; `DE_OUTRAS_COLETAS`), com o "Flamengo" de 1996
+       (Flamengo Esportivo Tiradentes);
+     - 1976: o Humaitá virou Guará EC e o Flamengo (Cruzeiro) virou Cruzeiro no 3º turno (página); os dois à parte do CR
+       Guará e do Cruzeiro FC (36589); o Flamengo de Taguatinga (1966-1967) também à parte;
+     - o Botafogo Sobradinho (1996-1998) à parte do Botafogo-DF (3272, de 2004), que é o "Esportivo" de 2007-2008;
+     - o ogol tem o Unaí EC duas vezes (3508 "Paracatu" = 64527, as duas fichas de 05/06/1966; `CORRIGE_OGOL`): Unaí EC,
+       Paracatu FC (2015-2019) e Unaí de novo são um clube só, como dizem as páginas de 2014 e 2020;
+     - o CFZ de Brasília é o "Candango EC" do cadastro comum (3191: a ficha do ogol já tem o nome novo);
+     - 1995: a página dá o mesmo clube dos dois lados em dois jogos; o adversário é o Guará nos dois (`rsssf_df1._POR_PAGINA`);
+     - cidades de 27 clubes que só a RSSSF (ou o Futebol Nacional) tem, pelos cabeçalhos das páginas (`cidades_rsssf.csv`).
+   - **Datas corrigidas** (`datas_corrigidas.csv`, 9): 1999 (duas rodadas com a mesma data na página; Futebol Nacional) e
+     2007 (o ogol dá a data da rodada anterior; a página e o Futebol Nacional dão 21/04).
+6. **O que não deu e pendências:**
+   - **2001:** o ogol tem o "AD Guará" (73490, ficha sem fundação) no lugar do CR Guará; a página não traz a lista de
+     participantes. Ficou o do ogol; a conferir.
+   - **Ceilandense:** o ogol junta o "Atlético Ceilandense" (Sociedade Atlético Ceilandense, 2012-2015) e o Ceilandense
+     (SE Ceilandense, 1994-1999, 2020 e 2024) no mesmo código (3184); ficou junto, a conferir.
+   - **Unaí:** o SE Unaí Itapuã (2003-2008) e o Unaí EC (2014-2022) ficaram no mesmo código do ogol (64527); o Itapuã de
+     1998 à parte, sem fonte que o junte.
+   - **2015:** Ceilândia 3-0 Unaí EC (25/01) só no ogol; o Futebol Nacional dá W.O. (o Paracatu ficou com menos jogadores
+     aos 2 minutos). Ficou o 3-0 do ogol.
+   - **12 jogos sem data:** 1959 (6, também sem data no Futebol Nacional) e 1997 (6; o Futebol Nacional não tem o ano).
+   - **Sem cidade:** Brasil-DF, Brasília (T) e Brasília Palace (só no Futebol Nacional de 1959), Dínamo-DF e Vila Matias
+     (só no pódio dos amadores) e Itapuã.
+   - **2ª divisão, Torneio Início e taças:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:** as tabelas que não batem (48, contra 139 que batem), mais em 1982, 1984, 1989 e
+   2012; as fases das páginas de 1975-1981 (os turnos e a decisão do campeonato, `rsssf_df1.FIM_DOS_TURNOS`); 1974 e
+   1976, em que a federação tirou pontos do CEUB (1976: o CEUB vai para o fim da classificação, `NO_FIM`).
+8. **Próximos campeonatos:** o Piauiense (`bra-pi-1`, 20º do RNF) e os outros estaduais que faltam, com o escopo de cada
+   um esperando o Guilherme.

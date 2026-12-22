@@ -182,7 +182,8 @@
   "cidade": "Núcleo Bandeirante",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "115862": {
@@ -365,7 +366,8 @@
   "uf": "DF",
   "cidade": "Brasília",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-df-1"
   ]
  },
  "13689": {
@@ -676,7 +678,8 @@
   "cidade": "Dourados",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "15590": {
@@ -685,7 +688,8 @@
   "cidade": "Aquidauana",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "15591": {
@@ -695,7 +699,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "15592": {
@@ -704,7 +709,16 @@
   "cidade": "Naviraí",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
+  ]
+ },
+ "15593": {
+  "clube": "Pantanal",
+  "uf": "MS",
+  "cidade": "Ladário",
+  "competicoes": [
+   "bra-ms-1"
   ]
  },
  "15594": {
@@ -713,7 +727,8 @@
   "cidade": "Costa Rica",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "15595": {
@@ -721,7 +736,8 @@
   "uf": "MS",
   "cidade": "Três Lagoas",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "15640": {
@@ -1106,7 +1122,8 @@
   "cidade": "Taguatinga",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "18516": {
@@ -1206,7 +1223,8 @@
   "cidade": "Ceilândia do Sul",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "20113": {
@@ -1243,7 +1261,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-copa-do-brasil",
-   "bra-mt-1"
+   "bra-mt-1",
+   "bra-ms-1"
   ]
  },
  "20128": {
@@ -1268,7 +1287,8 @@
   "uf": "MS",
   "cidade": "Ponta Porã",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "20700": {
@@ -1703,12 +1723,21 @@
    "bra-copa-do-brasil"
   ]
  },
+ "23002": {
+  "clube": "Nova Andradina",
+  "uf": "MS",
+  "cidade": "Nova Andradina",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
  "23003": {
   "clube": "Itaporã",
   "uf": "MS",
   "cidade": "Itaporã",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-ms-1"
   ]
  },
  "230364": {
@@ -2474,7 +2503,24 @@
   "uf": "MS",
   "cidade": "Dourados",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
+  ]
+ },
+ "259276": {
+  "clube": "Três Lagoas-MS",
+  "uf": "MS",
+  "cidade": "Três Lagoas",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "260207": {
+  "clube": "Náutico-MS",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "competicoes": [
+   "bra-ms-1"
   ]
  },
  "260816": {
@@ -2532,7 +2578,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "261710": {
@@ -2986,7 +3033,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "3089": {
@@ -3040,7 +3088,8 @@
   "uf": "MS",
   "cidade": "Dourados",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-ms-1"
   ]
  },
  "3100": {
@@ -3157,6 +3206,14 @@
    "bra-serie-c",
    "bra-serie-d",
    "bra-copa-do-brasil"
+  ]
+ },
+ "3115": {
+  "clube": "ARUC",
+  "uf": "DF",
+  "cidade": "Cruzeiro",
+  "competicoes": [
+   "bra-df-1"
   ]
  },
  "3116": {
@@ -3282,7 +3339,8 @@
   "uf": "DF",
   "cidade": "Núcleo Bandeirante",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "3137": {
@@ -3448,7 +3506,16 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
+  ]
+ },
+ "3159": {
+  "clube": "Braz FC",
+  "uf": "DF",
+  "cidade": "Brazlândia",
+  "competicoes": [
+   "bra-df-1"
   ]
  },
  "3160": {
@@ -3633,7 +3700,8 @@
   "uf": "DF",
   "cidade": "Ceilândia",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-df-1"
   ]
  },
  "3185": {
@@ -3643,7 +3711,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "3186": {
@@ -3653,7 +3722,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "3187": {
@@ -3691,7 +3761,8 @@
   "cidade": "Brasília",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "3192": {
@@ -3708,7 +3779,8 @@
   "cidade": "Chapadão do Sul",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "3194": {
@@ -3777,7 +3849,8 @@
    "bra-serie-c",
    "bra-serie-d",
    "bra-copa-do-brasil",
-   "bra-mt-1"
+   "bra-mt-1",
+   "bra-ms-1"
   ]
  },
  "3201": {
@@ -3866,7 +3939,8 @@
   "cidade": "Coxim",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "3211": {
@@ -4020,7 +4094,8 @@
   "cidade": "Núcleo Bandeirante",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "3229": {
@@ -4174,7 +4249,8 @@
   "uf": "GO",
   "cidade": "Formosa",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-df-1"
   ]
  },
  "3250": {
@@ -4223,7 +4299,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "3255": {
@@ -4330,7 +4407,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "3273": {
@@ -4669,7 +4747,8 @@
   "cidade": "Ivinhema",
   "competicoes": [
    "bra-copa-do-brasil",
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-ms-1"
   ]
  },
  "3310": {
@@ -4828,7 +4907,8 @@
    "bra-serie-c",
    "bra-serie-d",
    "bra-copa-do-brasil",
-   "bra-go-1"
+   "bra-go-1",
+   "bra-df-1"
   ]
  },
  "3331": {
@@ -4870,6 +4950,14 @@
   "competicoes": [
    "bra-serie-c",
    "bra-mg-1"
+  ]
+ },
+ "3335": {
+  "clube": "Maracaju",
+  "uf": "MS",
+  "cidade": "Maracaju",
+  "competicoes": [
+   "bra-ms-1"
   ]
  },
  "3336": {
@@ -5002,6 +5090,14 @@
    "bra-serie-d",
    "bra-copa-do-brasil",
    "bra-ma-1"
+  ]
+ },
+ "3354": {
+  "clube": "URSO Mundo Novo",
+  "uf": "MS",
+  "cidade": "Mundo Novo",
+  "competicoes": [
+   "bra-ms-1"
   ]
  },
  "3355": {
@@ -5183,7 +5279,8 @@
    "bra-serie-c",
    "bra-serie-d",
    "bra-copa-do-brasil",
-   "bra-mt-1"
+   "bra-mt-1",
+   "bra-ms-1"
   ]
  },
  "3377": {
@@ -5246,7 +5343,8 @@
   "uf": "DF",
   "cidade": "Paranoá, Brasília",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-df-1"
   ]
  },
  "33835": {
@@ -5408,7 +5506,8 @@
   "uf": "DF",
   "cidade": "Planaltina",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-df-1"
   ]
  },
  "3402": {
@@ -5655,6 +5754,14 @@
    "bra-sp-2"
   ]
  },
+ "3435": {
+  "clube": "Rio Verde-MS",
+  "uf": "MS",
+  "cidade": "Rio Verde de Mato Grosso",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
  "3436": {
   "clube": "Rioverdense",
   "uf": "GO",
@@ -5690,6 +5797,14 @@
   "cidade": "Alvorada",
   "competicoes": [
    "bra-serie-c"
+  ]
+ },
+ "3443": {
+  "clube": "Samambaia",
+  "uf": "DF",
+  "cidade": "Samambaia",
+  "competicoes": [
+   "bra-df-1"
   ]
  },
  "3444": {
@@ -5736,6 +5851,14 @@
   "competicoes": [
    "bra-serie-c",
    "bra-ma-1"
+  ]
+ },
+ "3448": {
+  "clube": "Santa Maria-DF",
+  "uf": "DF",
+  "cidade": "Santa Maria",
+  "competicoes": [
+   "bra-df-1"
   ]
  },
  "3450": {
@@ -5982,7 +6105,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "3482": {
@@ -6025,7 +6149,8 @@
   "uf": "MS",
   "cidade": "Campo Grande",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-ms-1"
   ]
  },
  "3490": {
@@ -6206,6 +6331,14 @@
    "bra-go-1"
   ]
  },
+ "3510": {
+  "clube": "União-MS",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
  "3512": {
   "clube": "União Bandeirante",
   "uf": "PR",
@@ -6241,7 +6374,8 @@
   "cidade": "Brasília",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "3517": {
@@ -6455,6 +6589,22 @@
    "bra-rs-1"
   ]
  },
+ "359716": {
+  "clube": "Bataguassu",
+  "uf": "MS",
+  "cidade": "Bataguassu",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "359717": {
+  "clube": "CR Aquidauana",
+  "uf": "MS",
+  "cidade": "Aquidauana",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
  "36312": {
   "clube": "Morrinhos",
   "uf": "GO",
@@ -6489,12 +6639,37 @@
    "bra-am-1"
   ]
  },
+ "36589": {
+  "clube": "Cruzeiro-DF",
+  "uf": "DF",
+  "cidade": "Cruzeiro",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
  "36598": {
   "clube": "FC Pantanal",
   "uf": "MS",
   "cidade": "Campo Grande",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
+  ]
+ },
+ "36599": {
+  "clube": "Guaicurus",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "36601": {
+  "clube": "MS Saad",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "competicoes": [
+   "bra-ms-1"
   ]
  },
  "36602": {
@@ -6820,7 +6995,8 @@
   "cidade": "Guará",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-df-1"
   ]
  },
  "4237": {
@@ -6841,6 +7017,14 @@
    "bra-pe-1"
   ]
  },
+ "43171": {
+  "clube": "Ponta Porã",
+  "uf": "MS",
+  "cidade": "Ponta Porã",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
  "43195": {
   "clube": "FC Cascavel",
   "uf": "PR",
@@ -6849,6 +7033,14 @@
    "bra-serie-d",
    "bra-copa-do-brasil",
    "bra-pr-1"
+  ]
+ },
+ "43243": {
+  "clube": "Colorado-MS",
+  "uf": "MS",
+  "cidade": "Caarapó",
+  "competicoes": [
+   "bra-ms-1"
   ]
  },
  "43250": {
@@ -7437,6 +7629,38 @@
    "bra-copa-do-brasil"
   ]
  },
+ "64527": {
+  "clube": "Unaí EC",
+  "uf": "MG",
+  "cidade": "Unaí",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "64631": {
+  "clube": "Riacho City",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "64632": {
+  "clube": "SESP Brasília",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "64634": {
+  "clube": "CA Taguatinga",
+  "uf": "DF",
+  "cidade": "Taguatinga",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
  "65955": {
   "clube": "CEO",
   "uf": "AL",
@@ -7519,7 +7743,8 @@
   "cidade": "Sidrolândia",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ms-1"
   ]
  },
  "68501": {
@@ -7696,6 +7921,14 @@
   "cidade": "Cabedelo",
   "competicoes": [
    "bra-pb-1"
+  ]
+ },
+ "73490": {
+  "clube": "AD Guará",
+  "uf": "DF",
+  "cidade": "Guará",
+  "competicoes": [
+   "bra-df-1"
   ]
  },
  "7402": {
@@ -10041,6 +10274,366 @@
    "bra-sp-2"
   ]
  },
+ "rs-df1-ae-taguatinga": {
+  "clube": "AE Taguatinga",
+  "uf": "DF",
+  "cidade": "Taguatinga",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-alvorada": {
+  "clube": "Alvorada-DF",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-america-sobradinho": {
+  "clube": "América (Sobradinho)",
+  "uf": "DF",
+  "cidade": "Sobradinho",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-atletico-brazlandia": {
+  "clube": "Atlético (Brazlândia)",
+  "uf": "DF",
+  "cidade": "Brazlândia",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-bancaria": {
+  "clube": "Bancária",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-botafogo-sobradinho": {
+  "clube": "Botafogo Sobradinho",
+  "uf": "DF",
+  "cidade": "Sobradinho",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-brasil": {
+  "clube": "Brasil-DF",
+  "uf": "DF",
+  "cidade": null,
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-brasil-central": {
+  "clube": "Brasil Central",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-brasilia-palace": {
+  "clube": "Brasília Palace",
+  "uf": "DF",
+  "cidade": null,
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-brasilia-t": {
+  "clube": "Brasília (T)",
+  "uf": "DF",
+  "cidade": null,
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-canarinho": {
+  "clube": "Canarinho",
+  "uf": "DF",
+  "cidade": "Taguatinga",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-carioca": {
+  "clube": "Carioca-DF",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-ceub": {
+  "clube": "CEUB",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-civilsan": {
+  "clube": "Civilsan",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-coenge": {
+  "clube": "Coenge",
+  "uf": "DF",
+  "cidade": "Gama",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-colombo": {
+  "clube": "Colombo",
+  "uf": "DF",
+  "cidade": "Núcleo Bandeirante",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-comercial-planaltina": {
+  "clube": "Comercial (Planaltina)",
+  "uf": "DF",
+  "cidade": "Planaltina",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-cruzeiro-do-sul": {
+  "clube": "Cruzeiro do Sul-DF",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-csu": {
+  "clube": "CSU",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-defele": {
+  "clube": "Defelê-DF",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-dinamo": {
+  "clube": "Dínamo-DF",
+  "uf": "DF",
+  "cidade": null,
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-ebe": {
+  "clube": "EBE",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-expansao": {
+  "clube": "Expansão",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-flamengo-cruzeiro": {
+  "clube": "Flamengo (Cruzeiro)",
+  "uf": "DF",
+  "cidade": "Cruzeiro",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-flamengo-taguatinga": {
+  "clube": "Flamengo (Taguatinga)",
+  "uf": "DF",
+  "cidade": "Taguatinga",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-gremio-brasiliense": {
+  "clube": "Grêmio Brasiliense",
+  "uf": "DF",
+  "cidade": "Núcleo Bandeirante",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-guadalajara": {
+  "clube": "Guadalajara-DF",
+  "uf": "DF",
+  "cidade": "Ceilândia",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-guanabara": {
+  "clube": "Guanabara-DF",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-humaita-guara": {
+  "clube": "Humaitá (Guará)",
+  "uf": "DF",
+  "cidade": "Guará",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-ipase": {
+  "clube": "IPASE",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-itapua": {
+  "clube": "Itapuã",
+  "uf": "DF",
+  "cidade": null,
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-jaguar": {
+  "clube": "Jaguar-DF",
+  "uf": "DF",
+  "cidade": "Núcleo Bandeirante",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-nacional": {
+  "clube": "Nacional-DF",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-pederneiras": {
+  "clube": "Pederneiras",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-piloto": {
+  "clube": "Piloto",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-planalto": {
+  "clube": "Planalto",
+  "uf": "DF",
+  "cidade": "Gama",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-presidencia": {
+  "clube": "Presidência",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-rabello": {
+  "clube": "Rabello-DF",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-relacoes-exteriores": {
+  "clube": "Relações Exteriores",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-servico-grafico": {
+  "clube": "Serviço Gráfico",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-servico-social": {
+  "clube": "Serviço Social",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-sobradinho-ec-sobradinho": {
+  "clube": "Sobradinho EC (Sobradinho)",
+  "uf": "DF",
+  "cidade": "Sobradinho",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-unidos-de-sobradinho": {
+  "clube": "Unidos de Sobradinho",
+  "uf": "DF",
+  "cidade": "Sobradinho",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-vasco-da-gama": {
+  "clube": "Vasco da Gama-DF",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
+ "rs-df1-vila-matias": {
+  "clube": "Vila Matias",
+  "uf": "DF",
+  "cidade": null,
+  "competicoes": [
+   "bra-df-1"
+  ]
+ },
  "rs-dracena": {
   "clube": "Dracena",
   "uf": "SP",
@@ -10874,6 +11467,238 @@
    "bra-sp-2"
   ]
  },
+ "rs-ms1-arba": {
+  "clube": "ARBA",
+  "uf": "MS",
+  "cidade": "Rio Brilhante",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-atlantico-campo-grande": {
+  "clube": "Atlântico (Campo Grande)",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-botafogo-aquidauana": {
+  "clube": "Botafogo (Aquidauana)",
+  "uf": "MS",
+  "cidade": "Aquidauana",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-cassilandense": {
+  "clube": "Cassilandense",
+  "uf": "MS",
+  "cidade": "Cassilândia",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-comercial-jardim": {
+  "clube": "Comercial (Jardim)",
+  "uf": "MS",
+  "cidade": "Jardim",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-comercial-ponta-pora": {
+  "clube": "Comercial (Ponta Porã)",
+  "uf": "MS",
+  "cidade": "Ponta Porã",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-corinthians-bataguassu": {
+  "clube": "Corinthians (Bataguassu)",
+  "uf": "MS",
+  "cidade": "Bataguassu",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-costa-rica-1998": {
+  "clube": "Costa Rica 1998",
+  "uf": "MS",
+  "cidade": null,
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-dom-bosco-tres-lagoas": {
+  "clube": "Dom Bosco (Três Lagoas)",
+  "uf": "MS",
+  "cidade": "Três Lagoas",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-dourados-ec": {
+  "clube": "Dourados EC",
+  "uf": "MS",
+  "cidade": "Dourados",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-easa": {
+  "clube": "EASA",
+  "uf": "MS",
+  "cidade": null,
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-ec-aquidauana": {
+  "clube": "EC Aquidauana",
+  "uf": "MS",
+  "cidade": "Aquidauana",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-giannini": {
+  "clube": "Giannini",
+  "uf": "MS",
+  "cidade": null,
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-iguatemiense": {
+  "clube": "Iguatemiense",
+  "uf": "MS",
+  "cidade": "Iguatemi",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-independente-sidrolandia": {
+  "clube": "Independente (Sidrolândia)",
+  "uf": "MS",
+  "cidade": "Sidrolândia",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-ivinhema-ac": {
+  "clube": "Ivinhema AC",
+  "uf": "MS",
+  "cidade": "Ivinhema",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-ivinhema-ec": {
+  "clube": "Ivinhema EC",
+  "uf": "MS",
+  "cidade": null,
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-ivinhema-fc-1994": {
+  "clube": "Ivinhema FC 1994",
+  "uf": "MS",
+  "cidade": "Ivinhema",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-maritimos": {
+  "clube": "Marítimos",
+  "uf": "MS",
+  "cidade": "Corumbá",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-moreninhas": {
+  "clube": "Moreninhas",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-mundo-novo-ec": {
+  "clube": "Mundo Novo EC",
+  "uf": "MS",
+  "cidade": "Mundo Novo",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-naviraiense-1994": {
+  "clube": "Naviraiense 1994",
+  "uf": "MS",
+  "cidade": "Naviraí",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-paranaibense": {
+  "clube": "Paranaibense",
+  "uf": "MS",
+  "cidade": "Paranaíba",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-riachuelo-corumba": {
+  "clube": "Riachuelo (Corumbá)",
+  "uf": "MS",
+  "cidade": "Corumbá",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-rio-pardo": {
+  "clube": "Rio Pardo-MS",
+  "uf": "MS",
+  "cidade": null,
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-se-naviraiense": {
+  "clube": "SE Naviraiense",
+  "uf": "MS",
+  "cidade": null,
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-se-nova-andradina": {
+  "clube": "SE Nova Andradina",
+  "uf": "MS",
+  "cidade": "Nova Andradina",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-treslagoense": {
+  "clube": "Treslagoense",
+  "uf": "MS",
+  "cidade": "Três Lagoas",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
+ "rs-ms1-umjec": {
+  "clube": "UMJEC",
+  "uf": "MS",
+  "cidade": "Bonito",
+  "competicoes": [
+   "bra-ms-1"
+  ]
+ },
  "rs-mt1-abc": {
   "clube": "ABC-MT",
   "uf": "MT",
@@ -11047,7 +11872,8 @@
   "uf": "MS",
   "cidade": "Dourados",
   "competicoes": [
-   "bra-mt-1"
+   "bra-mt-1",
+   "bra-ms-1"
   ]
  },
  "rs-mt1-paulistano": {
@@ -11119,7 +11945,8 @@
   "uf": "MS",
   "cidade": "Fátima do Sul",
   "competicoes": [
-   "bra-mt-1"
+   "bra-mt-1",
+   "bra-ms-1"
   ]
  },
  "rs-nevense-neves-paulista": {

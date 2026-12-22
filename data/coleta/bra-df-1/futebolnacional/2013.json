@@ -1,0 +1,697 @@
+{
+ "jogos_registrados": "76",
+ "jogos_com_resultado": "76",
+ "gols": "194",
+ "completude": "73.40",
+ "artilheiro": "Laércio (Sobradinho) 11 gols",
+ "observacoes": "1o Turno: Taça JK 2o Turno: Taça Mané Garrincha",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-19",
+   "mandante": "Sobradinho",
+   "placar": "2-3",
+   "visitante": "Capital",
+   "code": "FD30E33B71558D734FEE5946816067E1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-19",
+   "mandante": "Botafogo",
+   "placar": "1-4",
+   "visitante": "Gama",
+   "code": "7F381D71E72DC28736967FF9E8E41B46",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-19",
+   "mandante": "Brasiliense",
+   "placar": "0-2",
+   "visitante": "Brasília",
+   "code": "FD048100B15BBC8EEAC553677FC8D674",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-20",
+   "mandante": "Atlético Ceilandense",
+   "placar": "2-0",
+   "visitante": "Unaí",
+   "code": "AEA49B1298FD8A16DAA0274ED8EADB9C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-20",
+   "mandante": "Legião",
+   "placar": "1-2",
+   "visitante": "Ceilândia",
+   "code": "88019F5B8314F46205B96370A7FB7CE9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-20",
+   "mandante": "Luziânia",
+   "placar": "1-1",
+   "visitante": "SE Brazlândia",
+   "code": "AD209210A75FE09E0951622CFEC958F2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-26",
+   "mandante": "Brasília",
+   "placar": "1-1",
+   "visitante": "Legião",
+   "code": "EFB3A36E246FA03BA3C232C6B4DCA2D4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-26",
+   "mandante": "Capital",
+   "placar": "0-0",
+   "visitante": "Unaí",
+   "code": "81C9EF6A15B36D2E0093D3EE28685C00",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-26",
+   "mandante": "Ceilândia",
+   "placar": "1-0",
+   "visitante": "Luziânia",
+   "code": "78199D6F5920592E35F7B5807A558C88",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-27",
+   "mandante": "Gama",
+   "placar": "3-2",
+   "visitante": "Sobradinho",
+   "code": "6F148EED3DAB0AB077462A214B6573AE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-27",
+   "mandante": "SE Brazlândia",
+   "placar": "0-2",
+   "visitante": "Brasiliense",
+   "code": "5D4D6735A16C7010EFC8415FC81E1E46",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-01-27",
+   "mandante": "Atlético Ceilandense",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "code": "CA81FEACF17FF05F27806E76C3DD573B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-02",
+   "mandante": "Unaí",
+   "placar": "2-4",
+   "visitante": "Ceilândia",
+   "code": "CE79A29CE2A8F58EC8E83521CBD92AE6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-02",
+   "mandante": "Sobradinho",
+   "placar": "2-4",
+   "visitante": "Brasília",
+   "code": "0EDBB5E9931D3963AD505B84BF34A30C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-02",
+   "mandante": "Brasiliense",
+   "placar": "1-0",
+   "visitante": "Capital",
+   "code": "BEE19B7263D52C88CC71C87C315815DE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-03",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "SE Brazlândia",
+   "code": "97951AA489277D77524DF0CA59F3A75C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-03",
+   "mandante": "Legião",
+   "placar": "1-1",
+   "visitante": "Gama",
+   "code": "2719446742846CC26EAD00AEBCE13A89",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-03",
+   "mandante": "Luziânia",
+   "placar": "2-2",
+   "visitante": "Atlético Ceilandense",
+   "code": "4B3739A3FD30E0D8B4DA1534C63FA60D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-06",
+   "mandante": "Brasília",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "620083B33C6EB92DED68827E4C7FC0DB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-07",
+   "mandante": "Capital",
+   "placar": "0-1",
+   "visitante": "Luziânia",
+   "code": "F696BD89787974EDD10B1ABB415B6ED6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-07",
+   "mandante": "Atlético Ceilandense",
+   "placar": "2-2",
+   "visitante": "Legião",
+   "code": "92B1176AADDBF06AA340D5ED6100DC99",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-07",
+   "mandante": "Gama",
+   "placar": "1-1",
+   "visitante": "Brasiliense",
+   "code": "471A11CE8C63882248675172EA7FDF3E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-09",
+   "mandante": "Ceilândia",
+   "placar": "1-1",
+   "visitante": "Sobradinho",
+   "code": "22E8C7E11137FE462692AA6F6E21A1A1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-10",
+   "mandante": "SE Brazlândia",
+   "placar": "1-3",
+   "visitante": "Unaí",
+   "code": "EFED6E6549C8A1F72A19336E4FD182D3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-16",
+   "mandante": "Botafogo",
+   "placar": "1-3",
+   "visitante": "Capital",
+   "code": "499E0CD2A5C34001777435347A0DC39D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-16",
+   "mandante": "Sobradinho",
+   "placar": "3-2",
+   "visitante": "Atlético Ceilandense",
+   "code": "051F065B5B11E621A01ED1319207E110",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-16",
+   "mandante": "Brasiliense",
+   "placar": "0-0",
+   "visitante": "Ceilândia",
+   "code": "F5CE826059E1F3D83DC76D63042F6ED7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-17",
+   "mandante": "Legião",
+   "placar": "0-0",
+   "visitante": "SE Brazlândia",
+   "code": "179DCCB1FDEC2BED635B6CC6C7934CE3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-17",
+   "mandante": "Unaí",
+   "placar": "2-2",
+   "visitante": "Gama",
+   "code": "6DBF390E575608C32A046819CA66E33E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-17",
+   "mandante": "Luziânia",
+   "placar": "1-2",
+   "visitante": "Brasília",
+   "code": "6884005D80612A084871957B79DA6305",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-23",
+   "mandante": "Brasília",
+   "placar": "1-0",
+   "visitante": "Unaí",
+   "code": "3E92587907D5A81A8491CA710EB36E00",
+   "nota": "[Giba 52]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-23",
+   "mandante": "Ceilândia",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "2225A6EEC85CA3145CD40DAC69085277",
+   "nota": "[Rodrigo Melo 68 (contra) | Pezao 12]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-23",
+   "mandante": "Capital",
+   "placar": "2-0",
+   "visitante": "Legião",
+   "code": "065F89C1872958EE8D72375A8A3E1BDF",
+   "nota": "[Formiga (2) 29, 78]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-23",
+   "mandante": "SE Brazlândia",
+   "placar": "1-3",
+   "visitante": "Sobradinho",
+   "code": "156238461F111A2C72F0F83EDE5595D3",
+   "nota": "[Lucão 75 | Hildo (2) 08, 74, Edicarlos 44]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-23",
+   "mandante": "Brasiliense",
+   "placar": "1-0",
+   "visitante": "Atlético Ceilandense",
+   "code": "A6EEEBEC92F1C0B604CB638A9EF73CE0",
+   "nota": "[Washington 67]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2013-02-23",
+   "mandante": "Gama",
+   "placar": "1-0",
+   "visitante": "Luziânia",
+   "code": "479B563EC605ADE589600FC5324F8C45",
+   "nota": "[Luiz Carlos 05]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2013-03-02",
+   "mandante": "Brasília",
+   "placar": "2-2",
+   "visitante": "Sobradinho",
+   "code": "58367E47ABC1F90AD5FAA2CB4D3B8653",
+   "nota": "[Giba 30, Paulinho 82 | Edicarlos 09, Laécio 25]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2013-03-03",
+   "mandante": "Brasiliense",
+   "placar": "0-0",
+   "visitante": "Gama",
+   "code": "22BAA19B4CD2081D595CEA813AE9353C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "2013-03-09",
+   "mandante": "Brasiliense",
+   "placar": "1-3",
+   "visitante": "Brasília",
+   "code": "F502AB072536025F58A3E0BF53212F96",
+   "nota": "[Baiano 61 | Giba 08, Daniel 42, Valdeir 87]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "2013-03-16",
+   "mandante": "Brasília",
+   "placar": "0-1",
+   "visitante": "Brasiliense",
+   "code": "408922C58ACF9346EAD4470C62709601",
+   "nota": "[Brasília campeão do 1º Turno]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-23",
+   "mandante": "Sobradinho",
+   "placar": "2-1",
+   "visitante": "Unaí",
+   "code": "FB31430589CC7900B3FC1F6242C5A937",
+   "nota": "[Laécio 23, Fabão 27 | Renatinho 22]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-23",
+   "mandante": "Brasília",
+   "placar": "5-0",
+   "visitante": "SE Brazlândia",
+   "code": "0BB32F9B0E9220409D75A080F78FA816",
+   "nota": "[Paulinho (2) 14, 27, Giba (2) 24, 72, Valdeir 85]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-23",
+   "mandante": "Ceilândia",
+   "placar": "3-3",
+   "visitante": "Capital",
+   "code": "8F760521C7E57D87FF60C9DCBEE04DC5",
+   "nota": "[Dimba 04, Willian 26, Rodriguinho 53 | Rafael Toledo (2) 44, 49, Jeffinho 80]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-23",
+   "mandante": "Luziânia",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "51C876E9AE11894CAB001E51E24159C3",
+   "nota": "[William 88]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-24",
+   "mandante": "Legião",
+   "placar": "0-2",
+   "visitante": "Brasiliense",
+   "code": "7CC52A8781D7C38DE2C5491900C22D89",
+   "nota": "[Baiano 60, Peninha 86]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-24",
+   "mandante": "Atlético Ceilandense",
+   "placar": "2-2",
+   "visitante": "Gama",
+   "code": "DF7AAA7058602FF783F6E9EDF0920612",
+   "nota": "[Evair 29, Amauri 39 | Aloísio 34, Alan Delon 88]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-27",
+   "mandante": "Botafogo",
+   "placar": "0-3",
+   "visitante": "Brasiliense",
+   "code": "90D8BFF9451A257509800691A7EB1136",
+   "nota": "[Washington (2) 43, 53, Romarinho 71]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-28",
+   "mandante": "Capital",
+   "placar": "3-2",
+   "visitante": "SE Brazlândia",
+   "code": "EADDBB7E992E7929790F72D669FA67D0",
+   "nota": "[Igor Rafael 32, Rochinha 45, Formiga 51 | Bigu 60, Bocão 69]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-30",
+   "mandante": "Sobradinho",
+   "placar": "1-0",
+   "visitante": "Legião",
+   "code": "EDFD9CCCE19199A1019AE733F4196B5A",
+   "nota": "[Laécio 40]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-30",
+   "mandante": "Gama",
+   "placar": "3-1",
+   "visitante": "Ceilândia",
+   "code": "D94578789EAA8D43D13966634B3F37B4",
+   "nota": "[Moisés 04, Aloísio Chulapa (2) 69, 73 | Badhuga 12]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-31",
+   "mandante": "Unaí",
+   "placar": "0-1",
+   "visitante": "Luziânia",
+   "code": "1640FDDF354928F49AD5276A9EEE29F9",
+   "nota": "[Têti 07]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-03-31",
+   "mandante": "Atlético Ceilandense",
+   "placar": "2-0",
+   "visitante": "Brasília",
+   "code": "61CAC06CDD14372D2AF9F71A77F45105",
+   "nota": "[Igor 59, Mailson 88]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-06",
+   "mandante": "Legião",
+   "placar": "2-1",
+   "visitante": "Luziânia",
+   "code": "D2AF861DC286D7824F26478D6FA352D6",
+   "nota": "[Emerson 62, Jocelmo 83 | Perivaldo 08]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-06",
+   "mandante": "Capital",
+   "placar": "3-3",
+   "visitante": "Gama",
+   "code": "CBDA0FFFCEC225AD0B258E65E04484AA",
+   "nota": "[Léo Borges 12, Rafael Toledo 71p, Fernando Veiga 86 | Diego Goes 24, Gilmar Uerê (2) 76p, 82]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-06",
+   "mandante": "Brasília",
+   "placar": "1-3",
+   "visitante": "Ceilândia",
+   "code": "5A86357B8A3A7FED900806FAA5E5E9B4",
+   "nota": "[Giba 38 | Dimba (2) 16, 52, Rodriguinho 71]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-07",
+   "mandante": "Unaí",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "code": "8382B400FE7ED83DFE1FD0D4C96918AA",
+   "nota": "[Filhão (2) 81, 90+2 | Quarentinha (2) 50, 72]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-07",
+   "mandante": "SE Brazlândia",
+   "placar": "0-2",
+   "visitante": "Atlético Ceilandense",
+   "code": "E5AF126ED3E72CCD3E10F778E70A2733",
+   "nota": "[Amauri (2) 50, 64]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-07",
+   "mandante": "Brasiliense",
+   "placar": "1-0",
+   "visitante": "Sobradinho",
+   "code": "877A80FD8E6863EADBF21F93D7F4DB02",
+   "nota": "[Washington 84p]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-13",
+   "mandante": "Atlético Ceilandense",
+   "placar": "1-0",
+   "visitante": "Capital",
+   "code": "44B2DD5F2C8E624B2299C941E63F89E3",
+   "nota": "[Ismaile 67]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-13",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Legião",
+   "code": "97951225B2025CA372B82612E5560353",
+   "nota": "[Quarentinha (2) 21, 62 | Julen 34, Emerson 48]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-14",
+   "mandante": "Luziânia",
+   "placar": "1-2",
+   "visitante": "Sobradinho",
+   "code": "979A16A65B6FC10601C492CE175A13C6",
+   "nota": "[Matias 69 | Zé Carlos 29, Túlio 88]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-14",
+   "mandante": "Gama",
+   "placar": "0-2",
+   "visitante": "Brasília",
+   "code": "AABA95CF3EC168B3126678AEDF096406",
+   "nota": "[Luquinhas 68, Breno 77]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-14",
+   "mandante": "Brasiliense",
+   "placar": "1-0",
+   "visitante": "Unaí",
+   "code": "9EC243E6A3CE985248C6C346682392A2",
+   "nota": "[Gilvan 66]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-15",
+   "mandante": "Ceilândia",
+   "placar": "3-0",
+   "visitante": "SE Brazlândia",
+   "code": "5755383344BD97601D5CDA08C8078BD8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-20",
+   "mandante": "SE Brazlândia",
+   "placar": "0-1",
+   "visitante": "Gama",
+   "code": "26D9D51E958C9CF1B42D2B937162465E",
+   "nota": "[Nem 75c]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-20",
+   "mandante": "Capital",
+   "placar": "0-1",
+   "visitante": "Brasília",
+   "code": "E7A5546E4F6CBD54F1C27183DFCCFA3B",
+   "nota": "[Matozinho 45+2]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-20",
+   "mandante": "Ceilândia",
+   "placar": "2-0",
+   "visitante": "Atlético Ceilandense",
+   "code": "00EDD86A4C60CCE2C6D6BCBE56581F05",
+   "nota": "[Cassius 10, Dimba 74]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-20",
+   "mandante": "Sobradinho",
+   "placar": "5-1",
+   "visitante": "Botafogo",
+   "code": "294C8266AE892DEF9434BD409A9DBDEF",
+   "nota": "[Hildo (3) 15, 29, 82, Laécio (2) 63, 72 | Batata 03]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-20",
+   "mandante": "Unaí",
+   "placar": "1-0",
+   "visitante": "Legião",
+   "code": "8AF9EBCEB25DC659CE7AB51455823873",
+   "nota": "[Sandro Goiano 57]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2013-04-21",
+   "mandante": "Luziânia",
+   "placar": "0-1",
+   "visitante": "Brasiliense",
+   "code": "9EA237B3832E5C857F75B5926758FA7B",
+   "nota": "[Rodrigo Tiuí 57]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2013-04-27",
+   "mandante": "Brasiliense",
+   "placar": "0-0",
+   "visitante": "Atlético Ceilandense",
+   "code": "F3C3CD9F6911FBAB78A22EB53CAF03B4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2013-04-28",
+   "mandante": "Ceilândia",
+   "placar": "0-0",
+   "visitante": "Sobradinho",
+   "code": "19351D4DAB156903FD87A43C6A5BB88C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2013-05-01",
+   "mandante": "Ceilândia",
+   "placar": "1-1",
+   "visitante": "Brasiliense",
+   "code": "7B2073A3FF68D571A2B8D2A7195C57A2",
+   "nota": "[Cléssio 79 | Rodrigo Tiuí 68]"
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2013-05-04",
+   "mandante": "Brasiliense",
+   "placar": "2-0",
+   "visitante": "Ceilândia",
+   "code": "D6AA8BA232C552A6CDEAC05839120E72",
+   "nota": "[Washington 34, Baiano 68] [Brasiliense campeão do 2º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "2013-05-11",
+   "mandante": "Brasília",
+   "placar": "0-1",
+   "visitante": "Brasiliense",
+   "code": "B153AF3A1DDC9BD3256E594264960E4C",
+   "nota": "[Baiano 67c]"
+  },
+  {
+   "fase": "Final",
+   "data": "2013-05-18",
+   "mandante": "Brasiliense",
+   "placar": "3-0",
+   "visitante": "Brasília",
+   "code": "529B4256E7DEB889464E2DA17AE3FEDD",
+   "nota": "[Bocão 49, Washington 79, Romarinho 90+2] [Brasiliense campeão brasiliense]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=E8876BB3620AA10B230C87B2FF6DB9A7&lang=pt-br",
+ "campeao": "Brasiliense",
+ "vice": "Brasília"
+}

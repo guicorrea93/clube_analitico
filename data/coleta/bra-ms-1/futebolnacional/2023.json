@@ -1,0 +1,498 @@
+{
+ "jogos_registrados": "54",
+ "jogos_com_resultado": "54",
+ "gols": "135",
+ "completude": "78.15",
+ "artilheiro": "Cristiano (Costa Rica), Tony Junior (Operário) 7 gols",
+ "observacoes": "Costa Rica campeão e Operário vice. Operário AC e Comercial foram rebaixados Naviraiense desistiu e o Ivinhema entrou em seu lugar (3º lugar nda Série B de 2022)",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2023-01-22",
+   "mandante": "Dourados",
+   "placar": "1-0",
+   "visitante": "Aquidauanense",
+   "code": "B50B3DC55DE10E76F6F2C77AF014D339",
+   "nota": "[Jair 25]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-01-22",
+   "mandante": "Costa Rica",
+   "placar": "2-0",
+   "visitante": "Chapadão",
+   "code": "7B853C129E98B8A92C4B136E31F9729E",
+   "nota": "[Cristiano 52]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-01-28",
+   "mandante": "Aquidauanense",
+   "placar": "1-0",
+   "visitante": "Novo",
+   "code": "693B40CF59C427351D96F4F5921FA8AD",
+   "nota": "[Bruninho 80]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-01-29",
+   "mandante": "Operário AC",
+   "placar": "0-3",
+   "visitante": "Ivinhema",
+   "code": "71D50F962C0D3485236B1512F3F35DE9",
+   "nota": "[Douglas 15, Bruno 23, Diego Pontes 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-01-29",
+   "mandante": "Comercial",
+   "placar": "1-3",
+   "visitante": "Operário",
+   "code": "7CDC8319DA963894D9EC457491BFD63F",
+   "nota": "[Gustavo 45 | Márcio Luiz 01, Felipe Chaves 45+6, Kaíque Maciel 90+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-01",
+   "mandante": "Novo",
+   "placar": "1-0",
+   "visitante": "Operário AC",
+   "code": "FF6D856958ECB0FB9C32255E8B80BC4E",
+   "nota": "[Luan 60]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-01",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "Coxim",
+   "code": "1C19BCE611EE6FC55EAFCA4E01BB7364",
+   "nota": "[Tales 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-05",
+   "mandante": "Ivinhema",
+   "placar": "1-0",
+   "visitante": "Dourados",
+   "code": "C5E1C7895408F351359C9CCE18643251",
+   "nota": "[Douglas 45+6]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-05",
+   "mandante": "Operário AC",
+   "placar": "2-1",
+   "visitante": "Aquidauanense",
+   "code": "77B945DA3D37E00DCD95C252915BA0A3",
+   "nota": "[Rodrigo Melo 32, Rian 90+3 | Renê Silva 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-05",
+   "mandante": "Coxim",
+   "placar": "0-2",
+   "visitante": "Chapadão",
+   "code": "DD591757716F2515A1EF229E34E50536",
+   "nota": "[Macedo 52, Mailson 73]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-05",
+   "mandante": "Operário",
+   "placar": "0-1",
+   "visitante": "Costa Rica",
+   "code": "432B12C9DE995002538F09B9350CE05C",
+   "nota": "[Fábio Augusto 45]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-08",
+   "mandante": "Coxim",
+   "placar": "1-4",
+   "visitante": "Operário",
+   "code": "BE9511A77C07A01C1AC3C3A0DF8E25CF",
+   "nota": "[Kim 37 | Tony Junior (2) 02, 45+3, Irapuan 80, Alfredo 88]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-12",
+   "mandante": "Chapadão",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "86DD5EE4918F5172A195CCE45EB599CB",
+   "nota": "[Vinícius 02]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-12",
+   "mandante": "Aquidauanense",
+   "placar": "3-1",
+   "visitante": "Ivinhema",
+   "code": "2956F109D7690C12B6031637347337A0",
+   "nota": "[Júlio César 45+1p, Matheus Cabañas 84, Renê 90+7 | Douglas 27]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-12",
+   "mandante": "Dourados",
+   "placar": "2-0",
+   "visitante": "Novo",
+   "code": "E87330868C42F31B2D3E1D23F31078F0",
+   "nota": "[Pedro Isidoro 24, Robinho 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-12",
+   "mandante": "Costa Rica",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "code": "8A19CBA5953A2105886A4631C66A07B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-18",
+   "mandante": "Chapadão",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "927517E15B194E3D3E5FF04808835F08",
+   "nota": "[João Pedro 06, Joaninha 15 | Pedro Henrique 39]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-18",
+   "mandante": "Costa Rica",
+   "placar": "1-0",
+   "visitante": "Coxim",
+   "code": "3E4D02390B5D42036E253DF13C722262",
+   "nota": "[Cristiano 90+11]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-18",
+   "mandante": "Dourados",
+   "placar": "1-0",
+   "visitante": "Operário AC",
+   "code": "F3AD000E97842F9DDD0097EE04D7FE6E",
+   "nota": "[Dandan 40]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-18",
+   "mandante": "Novo",
+   "placar": "2-1",
+   "visitante": "Ivinhema",
+   "code": "04FEFD2F962817AFD02E8BBB281E77D2",
+   "nota": "[Rodriguinho 15, Luan 26 | Bruno 49]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-25",
+   "mandante": "Aquidauanense",
+   "placar": "2-2",
+   "visitante": "Dourados",
+   "code": "9A2142139E3945631CD2A510B8A61745",
+   "nota": "[Matheus Cabañas 18, João Victor 59 | Mateus Bastos 25, Jair 28]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-26",
+   "mandante": "Chapadão",
+   "placar": "3-4",
+   "visitante": "Costa Rica",
+   "code": "6DAECCA187DE9413DDC49931EFCBF1B0",
+   "nota": "[João Pedro Santos 50, Luiz Alceu 58, Mailson 90+2 | João Victor 25, Cristiano (3) 57, 80, 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-26",
+   "mandante": "Operário AC",
+   "placar": "4-4",
+   "visitante": "Novo",
+   "code": "56CCE98B5ED9CBDF7456288A05A9FA68",
+   "nota": "[Rodrigo Melo (3) 07, 23, 54, Thomas 46 | Geraldo 31, Rodriguinho 48, Cássio (2) 78, 82]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-26",
+   "mandante": "Coxim",
+   "placar": "0-0",
+   "visitante": "Comercial",
+   "code": "24937FD62875C25E3237AE2983DEEDAE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-01",
+   "mandante": "Ivinhema",
+   "placar": "1-1",
+   "visitante": "Operário AC",
+   "code": "8E776FF113BB4A34F5C7514404E836D7",
+   "nota": "[Vitão 01 | Rodrigo Melo 45+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-01",
+   "mandante": "Novo",
+   "placar": "3-0",
+   "visitante": "Aquidauanense",
+   "code": "621EB0423F24C3988EE237FCFC35DF8B",
+   "nota": "[Rodriguinho 14, Lucas Pezão 41, Luan 90+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-02",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "Chapadão",
+   "code": "F1979D91008968365D88D2B371FEBAF5",
+   "nota": "[Léo Chrispim 69]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-04",
+   "mandante": "Aquidauanense",
+   "placar": "2-1",
+   "visitante": "Operário AC",
+   "code": "D3BA61DC0820CA3A124DB6CA00E4E5B8",
+   "nota": "[Neto 58, Matheus Cabañas 70 | Andrey 49]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-04",
+   "mandante": "Dourados",
+   "placar": "2-1",
+   "visitante": "Ivinhema",
+   "code": "9FD7EAA28539D382DAC714902972A28A",
+   "nota": "[Flaviano 21, Felipe 75 | Marquinhos 34]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-05",
+   "mandante": "Chapadão",
+   "placar": "1-1",
+   "visitante": "Coxim",
+   "code": "D61C040CA2D33D1293F4A82477624AEA",
+   "nota": "[Eliakim 44 (contra) | Braian 41]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-05",
+   "mandante": "Costa Rica",
+   "placar": "3-0",
+   "visitante": "Operário",
+   "code": "FF8BAFA65889ACE901E55EE40D78A6C0",
+   "nota": "[Fabinho 23, Cristiano 64, Guilherme 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-08",
+   "mandante": "Operário",
+   "placar": "3-0",
+   "visitante": "Coxim",
+   "code": "0DB349EEA4648A2DB747AF8D36FBE6C8",
+   "nota": "[Tony Junior (2) 77, 82, Marcio Kaique 88]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-11",
+   "mandante": "Comercial",
+   "placar": "2-2",
+   "visitante": "Costa Rica",
+   "code": "00118951C75DE08A7FC3BA3886DE7218",
+   "nota": "[Breno Cruz 77, Henrique Mumu 90+4 | Luizão 45, Léo Júnior 73]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-11",
+   "mandante": "Novo",
+   "placar": "0-1",
+   "visitante": "Dourados",
+   "code": "E8F10060CB7CABA5A61A261392BE533C",
+   "nota": "[Mateus Bastos 74]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-12",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Chapadão",
+   "code": "60603332D879EEF012FCD1D183A2D1C5",
+   "nota": "[Lucão 45+6, Fernandinho 90+3 | Alan 35]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-12",
+   "mandante": "Ivinhema",
+   "placar": "5-0",
+   "visitante": "Aquidauanense",
+   "code": "DD0025F081E16D20ECFDD408E65FAE3B",
+   "nota": "[Douglas 42, Vitão 45+4, Thiago 73, Bruno (2) 76, 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-19",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "3FFE24D3289F5D2776F7ABFBE7037432",
+   "nota": "[Kaíque Maciel 74]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-19",
+   "mandante": "Coxim",
+   "placar": "1-0",
+   "visitante": "Costa Rica",
+   "code": "B07C229FBA9C854BC94F16213ED6FE8E",
+   "nota": "[Elber 08]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-19",
+   "mandante": "Ivinhema",
+   "placar": "1-1",
+   "visitante": "Novo",
+   "code": "F1CF736B0D2ABB2B99F96CCBAB39EC95",
+   "nota": "[Marquinhos 11 | Luan 37]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-19",
+   "mandante": "Operário AC",
+   "placar": "1-2",
+   "visitante": "Dourados",
+   "code": "2E03F3D5567B9D48A58022EFEA6932D8",
+   "nota": "[Rodrigo Melo 90+1 | Firmino 26, Guilherme Olavo 37]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2023-03-25",
+   "mandante": "Aquidauanense",
+   "placar": "1-0",
+   "visitante": "Costa Rica",
+   "code": "6B85F49741934753ADE51E20EF7A6645",
+   "nota": "[Matheus Cabañas 88]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2023-03-25",
+   "mandante": "Novo",
+   "placar": "2-0",
+   "visitante": "Operário",
+   "code": "CC58ECC9544DFEA6C7FDFA94D46CF126",
+   "nota": "[Luan 17, Lisandro 90+3]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2023-03-26",
+   "mandante": "Chapadão",
+   "placar": "0-3",
+   "visitante": "Ivinhema",
+   "code": "3A3EA4A27C85AFB9ECE76921D82A01B4",
+   "nota": "[Tiaguinho 20, Marcus Vinicius 47, Bruno 90+2]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2023-03-26",
+   "mandante": "Coxim",
+   "placar": "0-2",
+   "visitante": "Dourados",
+   "code": "9575FCC2E4296BF91BA0F051EB089F56",
+   "nota": "[Firmino 45+11, Douglas Guedes 56]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2023-04-02",
+   "mandante": "Costa Rica",
+   "placar": "2-0",
+   "visitante": "Aquidauanense",
+   "code": "E7AABB7E43156AFBF6536C14D6BC0E48",
+   "nota": "[João Victor 62, Luan Macaé 90+3]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2023-04-02",
+   "mandante": "Ivinhema",
+   "placar": "2-4",
+   "visitante": "Chapadão",
+   "code": "32D0D8F32C3A8C5E7099A6A38C4E5A8F",
+   "nota": "[Douglas (2) 09, 15 | Kanu 07, Joaninha (2) 38, 45+2, Dudu 81]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2023-04-02",
+   "mandante": "Dourados",
+   "placar": "6-0",
+   "visitante": "Coxim",
+   "code": "9FE54F454810F2F101B4350E9B6B3E88",
+   "nota": "[Firmino 01, Mateus Bastos (2) 51, 80, Eduardo Porto 79, Felipe Jesus (2) 84, 87]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2023-04-02",
+   "mandante": "Operário",
+   "placar": "4-1",
+   "visitante": "Novo",
+   "code": "FAD7C06D27AC45C2F291039BC1A8B70A",
+   "nota": "[Tony Junior (3) 05, 26, 39, Johnny 18 | Luan 46]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2023-04-08",
+   "mandante": "Ivinhema",
+   "placar": "0-1",
+   "visitante": "Costa Rica",
+   "code": "DF6CBCE0039AD5FA48E63E6C4B876C36",
+   "nota": "[João Victor 48]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2023-04-08",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Dourados",
+   "code": "41E343F5AAB4A4538F85400D5031A0E2",
+   "nota": "[Kaique 22, Johnny 24 | Alemão 83]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2023-04-16",
+   "mandante": "Costa Rica",
+   "placar": "0-1",
+   "visitante": "Ivinhema",
+   "code": "CDD474E2C6004092E9D12F03971344E2",
+   "nota": "[Vitão 78]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2023-04-16",
+   "mandante": "Dourados",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "39F7E2F3D001832521561623D22363AC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2023-04-23",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Costa Rica",
+   "code": "FA61DA697521C058D52AA2CBEF9F7AF2",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2023-04-30",
+   "mandante": "Costa Rica",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "98926F5CF7297345E60B4C500D19ACE4",
+   "nota": "[Bruninho 44 | Irapuan 90+3]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=CCD36E0A91B06CA369CFA51994170C99&lang=pt-br",
+ "campeao": "Costa Rica"
+}

@@ -1,0 +1,877 @@
+{
+ "jogos_registrados": "96",
+ "jogos_com_resultado": "96",
+ "gols": "260",
+ "completude": "54.83",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-13",
+   "mandante": "Guará",
+   "placar": "1-0",
+   "visitante": "Ceilândia",
+   "code": "3FA7AAE37CE07A9473C007962C4431F9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-13",
+   "mandante": "Dom Pedro II",
+   "placar": "0-0",
+   "visitante": "Sobradinho",
+   "code": "803C760F576A5A4AF5B41FAACEEC885A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Brasília EC",
+   "placar": "0-1",
+   "visitante": "Ceilandense",
+   "code": "51C1F361CB48B5FB6DAFF7AEE79AC6D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Gama",
+   "placar": "2-1",
+   "visitante": "SE Brazlândia",
+   "code": "AD56E6257F68FFD9B00D97A85A675C26",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-14",
+   "mandante": "Taguatinga EC",
+   "placar": "0-3",
+   "visitante": "Luziânia",
+   "code": "9F38AB135CF8C263979273964DF1910B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-19",
+   "mandante": "Brasília EC",
+   "placar": "2-4",
+   "visitante": "Dom Pedro II",
+   "code": "18BB1B5F80212495E67300B0252CD939",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-20",
+   "mandante": "Ceilândia",
+   "placar": "2-2",
+   "visitante": "Ceilandense",
+   "code": "A241AADF9200D4A670B7E8D3581AB931",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Luziânia",
+   "placar": "1-2",
+   "visitante": "SE Brazlândia",
+   "code": "BF26BBD6906DE69B6E079BAFB481D581",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Sobradinho",
+   "placar": "2-1",
+   "visitante": "Guará",
+   "code": "5CA9CBD1B7F65BBC9935E85DDB5DAACB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Taguatinga EC",
+   "placar": "1-2",
+   "visitante": "Gama",
+   "code": "9696B6744B70AC42A28DD01EE13D7DA6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-24",
+   "mandante": "Gama",
+   "placar": "3-1",
+   "visitante": "Luziânia",
+   "code": "8E24E676E776572162D61AFAC5C0DE22",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-24",
+   "mandante": "Sobradinho",
+   "placar": "2-0",
+   "visitante": "Taguatinga EC",
+   "code": "27301663B7DF0A30B4BB6A421538CCBE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-24",
+   "mandante": "Guará",
+   "placar": "2-1",
+   "visitante": "Brasília EC",
+   "code": "1C5160524B087A081AF50DBC5AB8AE29",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-24",
+   "mandante": "Ceilandense",
+   "placar": "1-0",
+   "visitante": "Dom Pedro II",
+   "code": "92549AD3FDC6A29CC0A7CD6278E0DD28",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-24",
+   "mandante": "SE Brazlândia",
+   "placar": "1-2",
+   "visitante": "Ceilândia",
+   "code": "B361AE73187E0ABDED98C021D87D08B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-27",
+   "mandante": "Ceilândia",
+   "placar": "3-3",
+   "visitante": "Sobradinho",
+   "code": "3463CA7BFD70351AF3968C0290F571BC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "SE Brazlândia",
+   "placar": "3-1",
+   "visitante": "Guará",
+   "code": "9B2D48E0F4E9A9A72BCDFC30656D9F17",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Luziânia",
+   "placar": "1-0",
+   "visitante": "Ceilandense",
+   "code": "C11C19486F0C0C873B80481237780DB4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Taguatinga EC",
+   "placar": "0-1",
+   "visitante": "Dom Pedro II",
+   "code": "5B81B08A1A920F9FDFD5542AC6712036",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-28",
+   "mandante": "Brasília EC",
+   "placar": "1-1",
+   "visitante": "Gama",
+   "code": "66749D626BED811F37211C7465AF0509",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-03",
+   "mandante": "Ceilandense",
+   "placar": "0-1",
+   "visitante": "SE Brazlândia",
+   "code": "78780C1076EF90D44FFE4C5ABD007251",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-03",
+   "mandante": "Dom Pedro II",
+   "placar": "0-1",
+   "visitante": "Guará",
+   "code": "DFD4EA1C86722692B4DD91B6AA325AFC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-04",
+   "mandante": "Gama",
+   "placar": "1-1",
+   "visitante": "Sobradinho",
+   "code": "20F6C1AA568EE221B8B85294D76E7ED3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-04",
+   "mandante": "Taguatinga EC",
+   "placar": "1-3",
+   "visitante": "Ceilândia",
+   "code": "B2D5512A1BF38FC7E3DB333C5216A334",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-04",
+   "mandante": "Brasília EC",
+   "placar": "1-3",
+   "visitante": "Luziânia",
+   "code": "891FB726D95207ADC7EB7AC1E19BEC01",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-08",
+   "mandante": "Guará",
+   "placar": "2-1",
+   "visitante": "Ceilandense",
+   "code": "F9C11940B728F5CE70053D18F2BB1406",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Brasília EC",
+   "placar": "0-1",
+   "visitante": "Ceilândia",
+   "code": "BF964184946D5B153245C1F519FC26AF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Ceilandense",
+   "placar": "1-0",
+   "visitante": "Taguatinga EC",
+   "code": "258551A1F92936A0F64131BEF5FE6E94",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Dom Pedro II",
+   "placar": "3-0",
+   "visitante": "Luziânia",
+   "code": "868965AE3405E54C4320B19B139D77AA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Gama",
+   "placar": "4-1",
+   "visitante": "Guará",
+   "code": "8CE8B3C7EDD577414A21CB7584BA4692",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Sobradinho",
+   "placar": "3-2",
+   "visitante": "SE Brazlândia",
+   "code": "949E9DE0318D0F80FE3C51CC5FE2E3C5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-14",
+   "mandante": "Dom Pedro II",
+   "placar": "0-1",
+   "visitante": "Gama",
+   "code": "627D4221056A42C908EEDF51AC630663",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-14",
+   "mandante": "Sobradinho",
+   "placar": "5-1",
+   "visitante": "Brasília EC",
+   "code": "C8F67560AE2DDD5794392454A4B95CCB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-14",
+   "mandante": "SE Brazlândia",
+   "placar": "4-2",
+   "visitante": "Taguatinga EC",
+   "code": "5696B6BB160DA34292EDF5FC0006AEBE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-15",
+   "mandante": "Ceilândia",
+   "placar": "3-3",
+   "visitante": "Luziânia",
+   "code": "F641971554ACE7E78002FAB469B076C5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "SE Brazlândia",
+   "placar": "2-1",
+   "visitante": "Brasília EC",
+   "code": "A8F22E8F8C83608CCADD23B9600DFEA6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "Luziânia",
+   "placar": "2-0",
+   "visitante": "Sobradinho",
+   "code": "E3EEE2DAF31C9A71580603520032A2EF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "Guará",
+   "placar": "1-1",
+   "visitante": "Taguatinga EC",
+   "code": "C62FC45517A4CCA45621DC664A930B14",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "Ceilândia",
+   "placar": "0-0",
+   "visitante": "Dom Pedro II",
+   "code": "47A34C3D4E93A75D81FCDCED4AD96D58",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "Ceilandense",
+   "placar": "1-3",
+   "visitante": "Gama",
+   "code": "20BBAD98E80B0A3EF7B58744D433A03B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-21",
+   "mandante": "Sobradinho",
+   "placar": "0-1",
+   "visitante": "Ceilandense",
+   "code": "F1D0F92E3BEE744F3784F6D3807E62E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-21",
+   "mandante": "Taguatinga EC",
+   "placar": "1-2",
+   "visitante": "Brasília EC",
+   "code": "1BFB91057DC3E354E7FF3B42CFCF8C2C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-21",
+   "mandante": "Ceilândia",
+   "placar": "1-1",
+   "visitante": "Gama",
+   "code": "24CABA1B3F881ECD8CBF9FC37FC0EE7C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-21",
+   "mandante": "Dom Pedro II",
+   "placar": "4-3",
+   "visitante": "SE Brazlândia",
+   "code": "50D3ACAFA6D010FABF04DF52399795AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "Sobradinho",
+   "placar": "1-1",
+   "visitante": "Dom Pedro II",
+   "code": "9D83C3E669C59C33A356460942EDD686",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "Luziânia",
+   "placar": "0-0",
+   "visitante": "Taguatinga EC",
+   "code": "0135E1E30D4A9D2DCBDDB9CB8CAC6010",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "Ceilandense",
+   "placar": "0-2",
+   "visitante": "Brasília EC",
+   "code": "14C4AAC4D07FFE7C4583B4932E528E79",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "SE Brazlândia",
+   "placar": "0-3",
+   "visitante": "Gama",
+   "code": "FA1341C3A8634E55FB1F07482555C9B6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "Ceilândia",
+   "placar": "1-1",
+   "visitante": "Guará",
+   "code": "738A061F91D9EE7B9316AF06FD2BED92",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-28",
+   "mandante": "Luziânia",
+   "placar": "4-2",
+   "visitante": "Guará",
+   "code": "FF539D638EC6737388741DE25E33856E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-01",
+   "mandante": "Ceilandense",
+   "placar": "1-1",
+   "visitante": "Ceilândia",
+   "code": "7CADE9CF68836BC064627CEC1796FC30",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-02",
+   "mandante": "SE Brazlândia",
+   "placar": "0-1",
+   "visitante": "Luziânia",
+   "code": "14AE77159EB00B71D625F5E60485E269",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-02",
+   "mandante": "Dom Pedro II",
+   "placar": "1-1",
+   "visitante": "Brasília EC",
+   "code": "08973863F9401B700040B22C937AFE3F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-02",
+   "mandante": "Gama",
+   "placar": "0-0",
+   "visitante": "Taguatinga EC",
+   "code": "C70D2AF8C12326F122877EACE5A09976",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-02",
+   "mandante": "Guará",
+   "placar": "1-1",
+   "visitante": "Sobradinho",
+   "code": "D2AB7C202184E45E37184666AE786AD8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-05",
+   "mandante": "Brasília EC",
+   "placar": "1-2",
+   "visitante": "Guará",
+   "code": "6A7EBB1963314177487919976D1B01E2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-05",
+   "mandante": "Dom Pedro II",
+   "placar": "4-1",
+   "visitante": "Ceilandense",
+   "code": "E13DAC5561CEF09A5546375E0A21C462",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-05",
+   "mandante": "Luziânia",
+   "placar": "1-1",
+   "visitante": "Gama",
+   "code": "A38A173E29E67FB2592841038D7FA5D6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-05",
+   "mandante": "Taguatinga EC",
+   "placar": "1-0",
+   "visitante": "Sobradinho",
+   "code": "7CBF74BCBBF9076DB921C695E50630DF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-06",
+   "mandante": "Ceilândia",
+   "placar": "4-3",
+   "visitante": "SE Brazlândia",
+   "code": "CD8428DC7A2057B9A9FAEABAE31572FA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-08",
+   "mandante": "Ceilandense",
+   "placar": "1-2",
+   "visitante": "Luziânia",
+   "code": "9CAB9A042ADED97CE48D9EA5181847E6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-08",
+   "mandante": "Dom Pedro II",
+   "placar": "4-2",
+   "visitante": "Taguatinga EC",
+   "code": "624B78444DE3B9F29791F1E863C1BF52",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "Gama",
+   "placar": "0-0",
+   "visitante": "Brasília EC",
+   "code": "881652740FDB777D6B888A9B8D1F51B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "Guará",
+   "placar": "1-2",
+   "visitante": "SE Brazlândia",
+   "code": "12F5A7C15D00C7C9B523D1B70B92B9DD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "Sobradinho",
+   "placar": "1-1",
+   "visitante": "Ceilândia",
+   "code": "DFFE633407D3695A4C2D0255264C136F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-15",
+   "mandante": "Luziânia",
+   "placar": "0-1",
+   "visitante": "Brasília EC",
+   "code": "5F580892C0397E6808DF2C4910BF14AE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-15",
+   "mandante": "Sobradinho",
+   "placar": "0-1",
+   "visitante": "Gama",
+   "code": "0B6F03C04F990A68A1867CCF72273D86",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "SE Brazlândia",
+   "placar": "1-1",
+   "visitante": "Ceilandense",
+   "code": "3431A4ECCFC1B0BB699956FBF73B2163",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Ceilândia",
+   "placar": "0-0",
+   "visitante": "Taguatinga EC",
+   "code": "4245E5B17BD86A94B8B603D4626FEB5D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Guará",
+   "placar": "5-1",
+   "visitante": "Dom Pedro II",
+   "code": "704C93B8F322F9E4CADD62023FA6E88C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-22",
+   "mandante": "Ceilandense",
+   "placar": "1-1",
+   "visitante": "Guará",
+   "code": "71E7EF2AAF1D52693769E76C1EC19F5D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Brasília EC",
+   "placar": "2-2",
+   "visitante": "Sobradinho",
+   "code": "9BFC8EA2E7E5A04B6F44742D3F0A0E77",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Taguatinga EC",
+   "placar": "0-1",
+   "visitante": "SE Brazlândia",
+   "code": "0F8EEA6EA25507B0EB475B205E39E275",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Gama",
+   "placar": "4-0",
+   "visitante": "Dom Pedro II",
+   "code": "75609B9CADC2CE00550EB83740AA9DFA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Luziânia",
+   "placar": "1-0",
+   "visitante": "Ceilândia",
+   "code": "B1D7361550F430924DFCD7FA3830588B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-29",
+   "mandante": "Ceilândia",
+   "placar": "1-2",
+   "visitante": "Brasília EC",
+   "code": "1D435EC96C767AFB10A1EA0019EC3A11",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Guará",
+   "placar": "1-2",
+   "visitante": "Gama",
+   "code": "9CB307ECE3F1444510F83E0AC24FD407",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-30",
+   "mandante": "SE Brazlândia",
+   "placar": "1-2",
+   "visitante": "Sobradinho",
+   "code": "77454803B61BF475541EFB439D228D49",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Luziânia",
+   "placar": "1-2",
+   "visitante": "Dom Pedro II",
+   "code": "086E2A6332CE00543116C3DB11E736A0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-30",
+   "mandante": "Taguatinga EC",
+   "placar": "1-0",
+   "visitante": "Ceilandense",
+   "code": "35476FA38315B42A640DA09B22178EA4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Taguatinga EC",
+   "placar": "1-3",
+   "visitante": "Guará",
+   "code": "F06E10EB8F986E7F3C99619E4494DE11",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Sobradinho",
+   "placar": "0-0",
+   "visitante": "Luziânia",
+   "code": "84BE84AEAF87361E6AEDBD765A6C8BB7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Gama",
+   "placar": "5-1",
+   "visitante": "Ceilandense",
+   "code": "42850373DF21A245CF60C15554EBBD73",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Dom Pedro II",
+   "placar": "2-1",
+   "visitante": "Ceilândia",
+   "code": "79C9247146AFFAA1078062A8110D4380",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-06-03",
+   "mandante": "Brasília EC",
+   "placar": "1-0",
+   "visitante": "SE Brazlândia",
+   "code": "B7BDEC2B6F02A875B097278116A67C1A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Brasília EC",
+   "placar": "3-3",
+   "visitante": "Taguatinga EC",
+   "code": "34012005F23FF232E9F23760A1C52E31",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "SE Brazlândia",
+   "placar": "0-3",
+   "visitante": "Dom Pedro II",
+   "code": "D35A6AE9E2F79FDF27F1E456705C0A93",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Ceilandense",
+   "placar": "2-1",
+   "visitante": "Sobradinho",
+   "code": "64EF21C1272C1D02D78820D05E3BFA7A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Gama",
+   "placar": "4-0",
+   "visitante": "Ceilândia",
+   "code": "9A15CCD3F10868A6A22942CA2654F30E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-06-06",
+   "mandante": "Guará",
+   "placar": "0-0",
+   "visitante": "Luziânia",
+   "code": "EA3F6AFD1EFF2CD5EC5239E88D58B29C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-06-10",
+   "mandante": "Guará",
+   "placar": "1-1",
+   "visitante": "Gama",
+   "code": "B9604BE6BFE6CC4CDD57CC04D49A6EB0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-06-10",
+   "mandante": "Luziânia",
+   "placar": "0-1",
+   "visitante": "Dom Pedro II",
+   "code": "FAA325E577BD31AEC6F2EAE4E5BB8ED4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-06-13",
+   "mandante": "Dom Pedro II",
+   "placar": "3-2",
+   "visitante": "Luziânia",
+   "code": "A8E5E6B704AE89230EBEA1F0BE28E1A9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-06-13",
+   "mandante": "Gama",
+   "placar": "2-0",
+   "visitante": "Guará",
+   "code": "8CBFDD5D03651578464847DCE663E044",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1999-06-20",
+   "mandante": "Dom Pedro II",
+   "placar": "0-1",
+   "visitante": "Gama",
+   "code": "5D2C6E5B30642110791BBC49B508A167",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1999-06-27",
+   "mandante": "Gama",
+   "placar": "2-1",
+   "visitante": "Dom Pedro II",
+   "code": "52BEB92237EDBBA5E04C7F7E54ECADD1",
+   "nota": "[O Gama sagrou-se campeão Brasiliense.]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D98B28BE9E0DCAC0D49D94A86D43D799&lang=pt-br",
+ "campeao": "Gama",
+ "vice": "Dom Pedro II"
+}

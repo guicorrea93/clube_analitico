@@ -1,0 +1,733 @@
+{
+ "jogos_registrados": "80",
+ "jogos_com_resultado": "80",
+ "gols": "158",
+ "completude": "78.07",
+ "artilheiro": "Aldo (Luziânia), Rafael Grampola (Gama) 6 gols",
+ "observacoes": "Os 12 clubes se enfrentam em turno único na primeira fase com todos jogando contra todos. Classificam-se os oito melhores para as quartas de final e os dois últimos são rebaixados. Quartas, Semifinal e Final são disputadas em jogos de ida e volta e, em caso de igualdade nos pontos e também no saldo de gols, os classificados e o campeão serão definidos nas cobranças de pênalti.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2016-01-30",
+   "mandante": "Ceilândia",
+   "placar": "3-0",
+   "visitante": "Cruzeiro",
+   "code": "715DBC4CA0A2409CEC6523BB846F1BD7",
+   "nota": "[Filipe Cirne (2) 18, 57, Chefe 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-01-30",
+   "mandante": "Sobradinho",
+   "placar": "0-0",
+   "visitante": "Bosque Formosa",
+   "code": "747AB9182F9CC22FC5838B4ECEB6D2CF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-01-30",
+   "mandante": "Brasília",
+   "placar": "1-1",
+   "visitante": "Atlético Taguatinga",
+   "code": "1C1591A0FC4F311165F4FA0BFEFE5086",
+   "nota": "[Anjinho 76 | Maicon 90+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-01-31",
+   "mandante": "Gama",
+   "placar": "3-1",
+   "visitante": "SE Planaltina",
+   "code": "789AE96C9BCA0A5D0AF63D57C22E1B4E",
+   "nota": "[Rafael Grampola 56, Dodo 81, Fabio Gama 86 | Julio Cesar 39]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-01-31",
+   "mandante": "Luziânia",
+   "placar": "1-0",
+   "visitante": "Paracatu FC",
+   "code": "B256A71EF6CA3A8962549173AE8704D5",
+   "nota": "[Aldo 08]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-01-31",
+   "mandante": "Brasiliense",
+   "placar": "5-2",
+   "visitante": "Santa Maria",
+   "code": "6DDCDBD2399387FEF2D1D7315010ED16",
+   "nota": "[Kaká 22, Caio (2) 45+1, 52, Gilvan (2) 79, 86 | Maicon 62, Maycon Paixão 71]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-06",
+   "mandante": "Santa Maria",
+   "placar": "0-0",
+   "visitante": "Ceilândia",
+   "code": "F26E262F2DFD025C1AADB7929016ABD4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-06",
+   "mandante": "SE Planaltina",
+   "placar": "0-2",
+   "visitante": "Sobradinho",
+   "code": "A2560CF24172D863039FE02196297F5F",
+   "nota": "[Edicarlos 10, Dadinho 56]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-06",
+   "mandante": "Paracatu FC",
+   "placar": "0-1",
+   "visitante": "Brasília",
+   "code": "109505376BED3C7F956A949C4065597B",
+   "nota": "[Baiano 27]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-07",
+   "mandante": "Atlético Taguatinga",
+   "placar": "1-2",
+   "visitante": "Luziânia",
+   "code": "0995CA4FD5D76462B7DB9520A067805D",
+   "nota": "[Wallace 69 | Willian Sarôa 44, Alcione 47]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-07",
+   "mandante": "Bosque Formosa",
+   "placar": "0-2",
+   "visitante": "Gama",
+   "code": "B27A09B92C5952431B9FA58DE853AEA4",
+   "nota": "[Rafael Grampola (2) 13, 19]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-07",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Brasiliense",
+   "code": "0043538794F8A7D012DB636D9E9BC318",
+   "nota": "[Matheuzinho 61]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-13",
+   "mandante": "Sobradinho",
+   "placar": "1-1",
+   "visitante": "Paracatu FC",
+   "code": "75E2C7FBDF9292C05407C1D0DB1ADEEA",
+   "nota": "[Edicarlos 50p | Marquinhos 89p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-13",
+   "mandante": "Luziânia",
+   "placar": "2-1",
+   "visitante": "Bosque Formosa",
+   "code": "EA5A36535D4C8C27CC3732F03DDF7E3F",
+   "nota": "[Aldo 74, Tatuí 87 | Amaral 79p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-13",
+   "mandante": "Ceilândia",
+   "placar": "1-1",
+   "visitante": "SE Planaltina",
+   "code": "0321ECC8EDF1B1441BF1D7387490D73E",
+   "nota": "[Filipe Cirne 48p | Quarentinha 83]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-14",
+   "mandante": "Brasília",
+   "placar": "1-1",
+   "visitante": "Santa Maria",
+   "code": "978DCB6CB4D49564FF764D1A17C00E58",
+   "nota": "[Giba 42 | Maicon 39]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-14",
+   "mandante": "Gama",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "EBFB9AB07D4F7212382E2152AF5EBAE3",
+   "nota": "[Rafael Grampola (2) 37, 45'20]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-14",
+   "mandante": "Brasiliense",
+   "placar": "2-2",
+   "visitante": "Atlético Taguatinga",
+   "code": "001F40E62EA37B1D0C0E072FB2418402",
+   "nota": "[Felipe Assis 12, Matheuzinho 77 | Adauto 34, Lucas 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-20",
+   "mandante": "Luziânia",
+   "placar": "4-0",
+   "visitante": "Sobradinho",
+   "code": "91A1B1E6F0BC0BA97F961275E29D2E51",
+   "nota": "[Tatuí 50, Dan (2) 55, 65, Allanzinho 61]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-20",
+   "mandante": "Brasiliense",
+   "placar": "0-2",
+   "visitante": "Ceilândia",
+   "code": "794E74BB1960D7A0C56B5C51053D3FBE",
+   "nota": "[Mário Henrique 33, Filipe Cirne 39]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-20",
+   "mandante": "Cruzeiro",
+   "placar": "1-2",
+   "visitante": "Santa Maria",
+   "code": "09176CA5C2C7A798F46D6FB5B14C9836",
+   "nota": "[Handerson 43 | Ismar (2) 29, 36]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-21",
+   "mandante": "Bosque Formosa",
+   "placar": "2-2",
+   "visitante": "Paracatu FC",
+   "code": "65C4A16F6DE9D80C6502F7D157829932",
+   "nota": "[Amaral 41, Franklin 53 | Marquinhos 45, Diogenis 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-21",
+   "mandante": "Gama",
+   "placar": "1-0",
+   "visitante": "Brasília",
+   "code": "263183B617362DA1D6E3AD0A52B1AB2E",
+   "nota": "[Dudu Gago 19]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-21",
+   "mandante": "Atlético Taguatinga",
+   "placar": "2-0",
+   "visitante": "SE Planaltina",
+   "code": "4597F526A9900A581EBBB68C881148E2",
+   "nota": "[Rodrigo Marajó 30, Romário 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-27",
+   "mandante": "Ceilândia",
+   "placar": "0-0",
+   "visitante": "Gama",
+   "code": "F5F8CC8FA6EF34675C3C566DFA7ABEE5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-27",
+   "mandante": "Sobradinho",
+   "placar": "1-1",
+   "visitante": "Cruzeiro",
+   "code": "CB8DA17BD63AC6B9BA173DCF84A533F3",
+   "nota": "[Lucas Victor 78 | Thiago Silva 40]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-27",
+   "mandante": "Paracatu FC",
+   "placar": "1-0",
+   "visitante": "Atlético Taguatinga",
+   "code": "8FBA11349AC539CEBF180025EE0043BE",
+   "nota": "[Léo Catarina 18p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-28",
+   "mandante": "Brasília",
+   "placar": "1-1",
+   "visitante": "Brasiliense",
+   "code": "EDBE24230F069A291CC506F696129303",
+   "nota": "[Giba 51 | Caio 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-28",
+   "mandante": "SE Planaltina",
+   "placar": "1-3",
+   "visitante": "Bosque Formosa",
+   "code": "3FD88FCF6FE7B15DC8C219EBF4C537D1",
+   "nota": "[Jacaré 49 | Roger 20, Caicedo 64, Eraldo 82]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-02-28",
+   "mandante": "Santa Maria",
+   "placar": "1-2",
+   "visitante": "Luziânia",
+   "code": "5049026CB8418CF3B659F8D31A3083C4",
+   "nota": "[Reis 45 | Cauê 12, Perivaldo 75]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-05",
+   "mandante": "Santa Maria",
+   "placar": "0-0",
+   "visitante": "Bosque Formosa",
+   "code": "65B8B7EDC9C3356728ED3C1974CFFBE6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-05",
+   "mandante": "Brasiliense",
+   "placar": "1-0",
+   "visitante": "Gama",
+   "code": "B40063E7DE7F61E998883F9ECB9282F6",
+   "nota": "[Gilvan 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-05",
+   "mandante": "Luziânia",
+   "placar": "2-0",
+   "visitante": "SE Planaltina",
+   "code": "8688C9296FD277F740B3AB94ACC86800",
+   "nota": "[Rodrigo Barros 27, Aldo 90+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-06",
+   "mandante": "Cruzeiro",
+   "placar": "1-2",
+   "visitante": "Paracatu FC",
+   "code": "D34C5076FA001967172CABBAACA90D49",
+   "nota": "[Rodrigo 17 | Luizinho 15, Elimar 68]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-06",
+   "mandante": "Atlético Taguatinga",
+   "placar": "0-0",
+   "visitante": "Sobradinho",
+   "code": "164679348B7EB6EFB62B01665C9712D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-06",
+   "mandante": "Brasília",
+   "placar": "1-2",
+   "visitante": "Ceilândia",
+   "code": "D9CF8D94B2AC8525CED4B2F192C4500E",
+   "nota": "[Glauber 17 | Chefe 30, Liel 40]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-11",
+   "mandante": "Cruzeiro",
+   "placar": "2-4",
+   "visitante": "Brasília",
+   "code": "820ECE0439C412B172FE7D332972637F",
+   "nota": "[Rodrigo 51, Handerson 90 | Santos 20, Nelinho 53, Giba 61, André 88]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-11",
+   "mandante": "SE Planaltina",
+   "placar": "2-4",
+   "visitante": "Santa Maria",
+   "code": "9FA7A5785329D95B359D53FB70AD9AF9",
+   "nota": "[Klysman 52, Jacaré 86 | Maycon Paixão (3) 10, 45, 69, Gordo 73]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-12",
+   "mandante": "Sobradinho",
+   "placar": "2-1",
+   "visitante": "Brasiliense",
+   "code": "4C1F21210207941AEFBBC9EF012BBB01",
+   "nota": "[Dadinho 21, Betinho 67 | Weldon 08]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-12",
+   "mandante": "Paracatu FC",
+   "placar": "0-0",
+   "visitante": "Ceilândia",
+   "code": "1AAD279CED76F211D20ED012735E4325",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-12",
+   "mandante": "Gama",
+   "placar": "0-0",
+   "visitante": "Luziânia",
+   "code": "5A097F40B2AD09FA21787E2EB50EC269",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-13",
+   "mandante": "Bosque Formosa",
+   "placar": "1-1",
+   "visitante": "Atlético Taguatinga",
+   "code": "DE7534D98BD58E17D62EB7F42140790B",
+   "nota": "[Caicedo 19 | Rodrigo Marajó 61]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-16",
+   "mandante": "SE Planaltina",
+   "placar": "3-2",
+   "visitante": "Cruzeiro",
+   "code": "D38E495F0F1C5980B5BDEF5DC469CBBA",
+   "nota": "[Jacaré 36, Márcio 52, Sérgio 56 | Thiago Silva (2) 20, 33]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-16",
+   "mandante": "Ceilândia",
+   "placar": "2-1",
+   "visitante": "Sobradinho",
+   "code": "08BE290ADE3DE320A0D933B5B2DAAE96",
+   "nota": "[Alex 11, Wisman 77 | Lucas Fernandes 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-17",
+   "mandante": "Atlético Taguatinga",
+   "placar": "2-1",
+   "visitante": "Santa Maria",
+   "code": "4742B91EE223F51DC9836A55B32EB702",
+   "nota": "[Abmael 35, Adauto 45+3 | Maicon 63]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-17",
+   "mandante": "Brasiliense",
+   "placar": "2-0",
+   "visitante": "Bosque Formosa",
+   "code": "8D76B718E805AF382BB827546395720F",
+   "nota": "[Matheuzinho 35, Peninha 41]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-19",
+   "mandante": "Paracatu FC",
+   "placar": "1-0",
+   "visitante": "SE Planaltina",
+   "code": "8F8472ABAFF5D0F12853B4D95A83AE52",
+   "nota": "[Diogenis 74]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-19",
+   "mandante": "Sobradinho",
+   "placar": "1-0",
+   "visitante": "Brasília",
+   "code": "5A53800AD8E5F32637E20CE5A67C0BE8",
+   "nota": "[Betinho 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-20",
+   "mandante": "Atlético Taguatinga",
+   "placar": "0-0",
+   "visitante": "Ceilândia",
+   "code": "3BD0F6C2FA5AA547BD042B9E898C8764",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-20",
+   "mandante": "Bosque Formosa",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "BE7873FD62FAB48CD13F8D2F7BB6B99F",
+   "nota": "[Juninho 08]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-20",
+   "mandante": "Luziânia",
+   "placar": "0-0",
+   "visitante": "Brasiliense",
+   "code": "44C63C318ED2DFB766F4DA0BA6B2E7F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-20",
+   "mandante": "Santa Maria",
+   "placar": "0-1",
+   "visitante": "Gama",
+   "code": "FDB112F460044A9AE1083BCAAFC3CC2C",
+   "nota": "[Eduardo 08]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-23",
+   "mandante": "Brasília",
+   "placar": "1-1",
+   "visitante": "Luziânia",
+   "code": "521A060031BB14B6840720FEB0D42133",
+   "nota": "[Santos 52 | Dan 50]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-24",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Atlético Taguatinga",
+   "code": "DF991C714BF56093673557F4E766A8E2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-26",
+   "mandante": "Paracatu FC",
+   "placar": "0-1",
+   "visitante": "Santa Maria",
+   "code": "D2B81827B7B60AFFA0A88A91C2D92B89",
+   "nota": "[Bruno 59]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-26",
+   "mandante": "SE Planaltina",
+   "placar": "0-2",
+   "visitante": "Brasiliense",
+   "code": "B3D80A1505ABEA618E4A136745404C34",
+   "nota": "[Gilvan 60, Caio 67]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-26",
+   "mandante": "Ceilândia",
+   "placar": "2-2",
+   "visitante": "Luziânia",
+   "code": "67A27FEB6A15EC36B18CA449AF240A64",
+   "nota": "[Badhuga 08, Maninho 90+1 | Rodriguinho 20, Daniel 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-27",
+   "mandante": "Sobradinho",
+   "placar": "0-0",
+   "visitante": "Gama",
+   "code": "B5B53959DDE1174ABCEA999EA19BF49C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-27",
+   "mandante": "Bosque Formosa",
+   "placar": "0-1",
+   "visitante": "Brasília",
+   "code": "6D1BB73FF409EDBA17C018C5CB49D12D",
+   "nota": "[Willian 25]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-03-30",
+   "mandante": "Gama",
+   "placar": "2-3",
+   "visitante": "Paracatu FC",
+   "code": "6D2C9092FE7E8A312A2D17FF536BE0EB",
+   "nota": "[Dodo 45+2p, Thiago Gaúcho 66 | Yago 31, Luizinho 47, Diogenis 77]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-04-02",
+   "mandante": "Gama",
+   "placar": "0-0",
+   "visitante": "Atlético Taguatinga",
+   "code": "F92AFAD0F2564E58DCD405984BD45E27",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-04-02",
+   "mandante": "Santa Maria",
+   "placar": "1-0",
+   "visitante": "Sobradinho",
+   "code": "FDA884F1073AD1B574340C8D31BDD98D",
+   "nota": "[Alex 89 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-04-02",
+   "mandante": "Luziânia",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "5E6218F18E7E19FED9DCED4F63E79D11",
+   "nota": "[Alcione 09, Daniel 14]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-04-02",
+   "mandante": "Ceilândia",
+   "placar": "0-0",
+   "visitante": "Bosque Formosa",
+   "code": "509BBB35FDAE90868C80A8B3E82E8BB1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-04-02",
+   "mandante": "Brasília",
+   "placar": "3-1",
+   "visitante": "SE Planaltina",
+   "code": "DD508A707F775A2ABC957211FD5AD339",
+   "nota": "[Gilmar 34, Thiago 56 (contra), Pedrinho 76 | Arthur 32]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2016-04-02",
+   "mandante": "Brasiliense",
+   "placar": "2-0",
+   "visitante": "Paracatu FC",
+   "code": "D7FCADEF0558CEF95BB273A297F8A035",
+   "nota": "[Laécio 42, Peninha 87]"
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "2016-04-09",
+   "mandante": "Paracatu FC",
+   "placar": "1-1",
+   "visitante": "Brasiliense",
+   "code": "B42F9049C16FA28CD20EF9EA1D779D0C",
+   "nota": "[Marcinho 82 | Peninha 42]"
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "2016-04-09",
+   "mandante": "Brasília",
+   "placar": "0-0",
+   "visitante": "Ceilândia",
+   "code": "937A98D7A4C377205BFC42C905A09FB2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "2016-04-10",
+   "mandante": "Sobradinho",
+   "placar": "1-1",
+   "visitante": "Luziânia",
+   "code": "501B6FC1966021711F91D1FBEE82D416",
+   "nota": "[Betinho 65 | Aldo 34]"
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "2016-04-10",
+   "mandante": "Santa Maria",
+   "placar": "0-0",
+   "visitante": "Gama",
+   "code": "C7118EE8DEB8F017CADCB2561986B86B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "2016-04-13",
+   "mandante": "Ceilândia",
+   "placar": "0-0",
+   "visitante": "Brasília",
+   "code": "42FA257FDFEDED28FDEA1360B5E4383D",
+   "nota": "[Pen 4-1]"
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "2016-04-13",
+   "mandante": "Luziânia",
+   "placar": "2-1",
+   "visitante": "Sobradinho",
+   "code": "B9012897D32E5C553F9449C24F6C6BF3",
+   "nota": "[Marquinhos 42, Willian Sarôa 52 | Douglas Santos 59]"
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "2016-04-14",
+   "mandante": "Brasiliense",
+   "placar": "1-1",
+   "visitante": "Paracatu FC",
+   "code": "9914F64A95EC76E8D9B952F214596B04",
+   "nota": "[Pen 4-2] [Peninha 10 | Diogenis 48]"
+  },
+  {
+   "fase": "2ª Fase - Quartas-de-Final",
+   "data": "2016-04-14",
+   "mandante": "Gama",
+   "placar": "2-0",
+   "visitante": "Santa Maria",
+   "code": "3DBD75733375F004F9797903BB0C1CF5",
+   "nota": "[Roberto 14, Fabio Gama 53]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2016-04-17",
+   "mandante": "Luziânia",
+   "placar": "1-1",
+   "visitante": "Gama",
+   "code": "5F9F261FA1D1C7D894DE8F3F75B35C8E",
+   "nota": "[Aldo 08 | Thiago Gaúcho 35]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2016-04-20",
+   "mandante": "Ceilândia",
+   "placar": "1-0",
+   "visitante": "Brasiliense",
+   "code": "136E03004691B657135164CFA74ADA32",
+   "nota": "[Clécio 61]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2016-04-24",
+   "mandante": "Brasiliense",
+   "placar": "2-1",
+   "visitante": "Ceilândia",
+   "code": "803B06D8ED573794D326F529A115BA05",
+   "nota": "[Pen 2-4] [Kaká 11, Ramon 61 | Clécio 23]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2016-04-27",
+   "mandante": "Gama",
+   "placar": "1-1",
+   "visitante": "Luziânia",
+   "code": "1D73C70344D216AAEBB482F3287973E7",
+   "nota": "[Pen 4-5] [Rafael Grampola 10 | Aldo 32]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2016-04-30",
+   "mandante": "Luziânia",
+   "placar": "2-0",
+   "visitante": "Ceilândia",
+   "code": "EBB73FEC43EAC8B425EB556469105F1E",
+   "nota": "[Tatuí 72, Thiago Mariano 79]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2016-05-07",
+   "mandante": "Ceilândia",
+   "placar": "0-1",
+   "visitante": "Luziânia",
+   "code": "68ED566A1EF860546CDA219835D12C14",
+   "nota": "[Tatuí 85] [Luziânia campeão brasiliense]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DDC9685936865EF12BDDDEAE660F5850&lang=pt-br",
+ "campeao": "Luziânia",
+ "vice": "Ceilândia"
+}

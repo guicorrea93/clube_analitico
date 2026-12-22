@@ -29,7 +29,7 @@ RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
 COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "bra-sp-2", "bra-rj-1", "bra-mg-1", "bra-rs-1",
                "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1", "bra-mt-1", "bra-am-1",
-               "bra-rn-1", "bra-pb-1", "bra-ma-1", "bra-se-1"]
+               "bra-rn-1", "bra-pb-1", "bra-ma-1", "bra-se-1", "bra-ms-1", "bra-df-1"]
 
 # o que falta em cada competição (manter à mão; a ordem geral está em COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
@@ -365,6 +365,41 @@ PENDENCIAS: dict[str, list[str]] = {
         "Cristóvão de Carmópolis (até 2003) à parte do de 2006; 1994-1995: Olímpico sem cidade na página (a revisar).",
         "Tabelas divergentes a explicar (123, contra 147 que batem; mais em 1978, 1989, 2004 e 2011). 136 jogos sem data "
         "(1972: 83). 18 casos de clube com 2 jogos no mesmo dia. Autores dos gols: 14%. O ogol tem jogos de 2001 em diante.",
+    ],
+    "bra-df-1": [
+        "Escopo de 22/12/2026: 1959 a 2026, 71 edições (68 anos; em 1964, 1965 e 1966 o campeonato amador é a edição "
+        "\"<ano> Amador\", só com campeão e vice, decisão do Guilherme). 13 edições sem jogos (1964, 1965, 1968, 1969, 1983, "
+        "1985, 1990-1993 e os três amadores). Futebol Nacional em 1959, 2013, 2016 e 2022 (D-60); 2025 pelo ogol (sem página "
+        "da RSSSF); 2026 pela página da RSSSF (o site voltou em 22/12).",
+        "Vice por duas das três fontes (Wikipédia, Futebol Nacional e a tabela da página); 1976 Grêmio Brasiliense (Futebol "
+        "Nacional e a página); 1964 amador Dínamo, com nota (o Futebol Nacional divide com o Nacional); 1960 sem vice (vice "
+        "dividido entre Guará e Planalto nas três fontes).",
+        "Identidade: o Grêmio Brasiliense (1959-1977) à parte do Brasiliense FC (2000); o Pioneira é o Taguatinga EC e o "
+        "Campineira é o Sobradinho EC; a AD Bandeirante (3136) é a Desportiva Bandeirante de 1977-1980, o Comercial de "
+        "1994-1997 e o Bandeirante de 2000-2005; o GE Tiradentes é o Tiradentes-DF (20112; \"Flamengo\" em 1996); o Unaí EC "
+        "duplicado no ogol (3508 = 64527, CORRIGE_OGOL); o CFZ de Brasília é o \"Candango EC\" do cadastro comum; o Sobradinho "
+        "de 1961, o Botafogo Sobradinho (1996-1998) e os dois Flamengos (Taguatinga e Cruzeiro) à parte.",
+        "A revisar: o AD Guará do ogol em 2001 (a página dá só \"Guará\"); o Ceilandense e o Atlético Ceilandense, que o ogol "
+        "junta (3184); o Itapuã de 1998 e o SE Unaí Itapuã de 2003-2008; 12 jogos sem data (1959 e 1997, sem data no Futebol "
+        "Nacional). Tabelas divergentes a explicar (48, contra 139 que batem; mais em 1984 e 1989). Autores dos gols: 36%. O "
+        "ogol tem jogos de 2001 em diante.",
+    ],
+    "bra-ms-1": [
+        "Escopo de 22/12/2026: 1979 a 2026, 48 edições (o campeonato começa com a divisão do estado; antes, os clubes jogavam o "
+        "Mato-Grossense). 7 edições sem jogos (1984, 1986, 1989-1993). Vice de 1987: Corumbaense (decisão do Guilherme); "
+        "vices de 1986, 1989, 1990 e 1991 só pela Wikipédia, com nota; 1984 só com o pódio, com nota (final jogada de novo em "
+        "1985). Futebol Nacional em 1998, 2020 e 2023 (D-60) e em 2025-2026 (sem página).",
+        "Todas as páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12): conferir com o site quando "
+        "ele voltar e baixar as de 2025 e 2026 (ligadas na current.htm).",
+        "Identidade: os Operários de Campo Grande (3374) e de Dourados (o Operário Atlético Clube, rs-mt1-operario-de-dourados "
+        "do Mato-Grossense; jogou 2023 em Caarapó como Operário Caarapoense; o ogol o tem como 110995: CORRIGE_OGOL); "
+        "Comercial de Campo Grande, de Ponta Porã (1982-1988) e de Jardim (1998); Ladário FC = Ladário Pantanal = Pantanal FC "
+        "(15593); Mundo Novo EC (2000-2003) à parte do URSO (2004); clubes antigos à parte dos de hoje pela fundação do ogol: "
+        "EC Aquidauana, Dourados EC, SE Nova Andradina, Naviraiense 1994, Ivinhema FC 1994 / EC / AC, Costa Rica 1998.",
+        "Tabelas divergentes a explicar (28, contra 185 que batem). 8 jogos sem data (1988 e 1997, sem Futebol Nacional). "
+        "1987: Operário x Aquidauana sem placar (\"bt\", vitória do Operário) no mesmo dia de outro jogo do Aquidauana. "
+        "1988: 5 vitórias sem placar (\"won\"/\"lost\") e os empates sem placar fora. Autores dos gols: 25%. O ogol tem jogos de "
+        "2008 em diante.",
     ],
 }
 

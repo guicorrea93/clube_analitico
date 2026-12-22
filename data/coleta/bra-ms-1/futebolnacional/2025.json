@@ -1,0 +1,507 @@
+{
+ "jogos_registrados": "55",
+ "jogos_com_resultado": "55",
+ "gols": "158",
+ "completude": "78.69",
+ "artilheiro": "Gabriel Barcos (Dourados) 8 gols",
+ "observacoes": "Operário campeão e Ivinhema vice-campeão. Coxim e Aquidauanense foram rebaixados.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-18",
+   "mandante": "Aquidauanense",
+   "placar": "2-2",
+   "visitante": "Ivinhema",
+   "code": "12F484F1D9C14E29C3269E74A66F5CB6",
+   "nota": "[Lyncon Filipe 25, Fernandinho 45+2 | Thiaguinho 45+6, Elieser 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-18",
+   "mandante": "Operário",
+   "placar": "2-0",
+   "visitante": "Águia Negra",
+   "code": "92C9B2372560B3D34FDC10C3073A53C0",
+   "nota": "[Mauri 23, Matheus Bidick 27]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-18",
+   "mandante": "Pantanal",
+   "placar": "1-1",
+   "visitante": "Dourados",
+   "code": "A12BB1F5D980BD2BF71E63333F851750",
+   "nota": "[Jean 42 | Bahia 16]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-19",
+   "mandante": "Naviraiense",
+   "placar": "0-0",
+   "visitante": "Corumbaense",
+   "code": "537D302605B53E4DB31794D25D414FB9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-19",
+   "mandante": "Costa Rica",
+   "placar": "1-0",
+   "visitante": "Coxim",
+   "code": "BEDF80A0A8DCFA8E32DB2FF786CB2F53",
+   "nota": "[Matheus Cabañas 74]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-22",
+   "mandante": "Ivinhema",
+   "placar": "0-1",
+   "visitante": "Pantanal",
+   "code": "3C8C2E1B19A364C708E548D3A2E51B3E",
+   "nota": "[Flávio 82]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-22",
+   "mandante": "Corumbaense",
+   "placar": "0-0",
+   "visitante": "Costa Rica",
+   "code": "EA5CC6463FBC14A50BE55B72D2E44D3D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-22",
+   "mandante": "Águia Negra",
+   "placar": "3-2",
+   "visitante": "Naviraiense",
+   "code": "0DE3A5A427342F86A7E7B418984581E6",
+   "nota": "[Major 43, Washington 90, Pablo 90+5 | Walace 64, Darlysson 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-23",
+   "mandante": "Coxim",
+   "placar": "0-4",
+   "visitante": "Aquidauanense",
+   "code": "A9D01B245DD049246C6316FF44855565",
+   "nota": "[Fernandinho 20, Lyncon Filipe 34, Taygor (2) 42, 50]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-25",
+   "mandante": "Aquidauanense",
+   "placar": "0-2",
+   "visitante": "Corumbaense",
+   "code": "90F0BA628B763EA9CDE76C324A8AE9AA",
+   "nota": "[Ataliba 11, Romário 90+5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-25",
+   "mandante": "Pantanal",
+   "placar": "4-1",
+   "visitante": "Coxim",
+   "code": "71A2241A04A773512445DEDDC6EDB6CA",
+   "nota": "[Flávio (2) 45+4, 51, Robinho 73, Léo Itaperuna 76 | Rian 26]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-26",
+   "mandante": "Dourados",
+   "placar": "3-0",
+   "visitante": "Águia Negra",
+   "code": "CB6293A72A683F3F51B1F4C6625E1FD3",
+   "nota": "[Júnior Prego 16, Túlio Renan 65, Gabriel Barcos 83]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-26",
+   "mandante": "Operário",
+   "placar": "0-4",
+   "visitante": "Ivinhema",
+   "code": "0FE1B8A744367DF90DEA1A0037BE2648",
+   "nota": "[Wendel 40, Michel 56, Bacural 84, Tiuí 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-26",
+   "mandante": "Costa Rica",
+   "placar": "2-2",
+   "visitante": "Naviraiense",
+   "code": "AFD42CA5D3F311ADB681B5FB07186A3E",
+   "nota": "[Bruninho 55, Alex Pernambucano 58 | Kosinski (2) 49, 61]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-29",
+   "mandante": "Dourados",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "4EAB94CD9667E0D5B3F912138CEFD27E",
+   "nota": "[Júnior Prego 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-01",
+   "mandante": "Corumbaense",
+   "placar": "1-0",
+   "visitante": "Pantanal",
+   "code": "61427E68931061C1DA76DCACF9B2379E",
+   "nota": "[Noturno 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-02",
+   "mandante": "Ivinhema",
+   "placar": "1-0",
+   "visitante": "Dourados",
+   "code": "DC76F6E42151A15F77AAA7E58324F782",
+   "nota": "[Wellerson Uberaba 62]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-02",
+   "mandante": "Naviraiense",
+   "placar": "4-1",
+   "visitante": "Aquidauanense",
+   "code": "6DDD72E8042AC8690FB17B984BE63914",
+   "nota": "[Kosinski (2) 22, 49, Wallace 27, Gustavo 51 | Lyncon Filipe 31]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-02",
+   "mandante": "Coxim",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "01C48E1E7987102DF8339609CAC01D9A",
+   "nota": "[Matheus Bidick 60]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-02",
+   "mandante": "Águia Negra",
+   "placar": "1-1",
+   "visitante": "Costa Rica",
+   "code": "4ED689CDEB5FA4767C3B59E7B4D86177",
+   "nota": "[Washington 53 | Bruninho 10]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-05",
+   "mandante": "Dourados",
+   "placar": "2-2",
+   "visitante": "Coxim",
+   "code": "6DF367BC7D9692E7F91C52DF5A98CF81",
+   "nota": "[Gabriel Barcos 82, Flaviano 90+7 | Lucas Simon 68, Tchê Tchê 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-05",
+   "mandante": "Aquidauanense",
+   "placar": "1-4",
+   "visitante": "Costa Rica",
+   "code": "E7097DAFCDD0E363CCAB79E26605F6F5",
+   "nota": "[Gustavo Silva 43 | Taygor 03 (contra), Bruninho (2) 20, 78, Valber 37]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-05",
+   "mandante": "Ivinhema",
+   "placar": "2-0",
+   "visitante": "Águia Negra",
+   "code": "1D22DC4C15E8E2115D01E56C6A6D4C9B",
+   "nota": "[Thiaguinho 65, Elieser 90+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-05",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Corumbaense",
+   "code": "441456185845D2DD21D1E3E6B2193F7C",
+   "nota": "[Douglas 48, Cezar 63 | Romário 45+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-06",
+   "mandante": "Pantanal",
+   "placar": "3-0",
+   "visitante": "Naviraiense",
+   "code": "7C43C98F8DBFE3E5D265965BC23E64C3",
+   "nota": "[Pedro Neto 58, Flavio 66, Alisson 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-08",
+   "mandante": "Corumbaense",
+   "placar": "0-1",
+   "visitante": "Dourados",
+   "code": "923FFF2D0A0BD0FC01C9CEC78BA840F3",
+   "nota": "[João Mariano 27]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Coxim",
+   "placar": "0-2",
+   "visitante": "Ivinhema",
+   "code": "03EE74E89627379F186A61FDA1C2F260",
+   "nota": "[Elieser 52, Douglas 90]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Naviraiense",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "1A3B86A36C203BB859DFB111016A95CC",
+   "nota": "[Gustavo Henrique 54 | Sampaio 65]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Costa Rica",
+   "placar": "1-1",
+   "visitante": "Pantanal",
+   "code": "7C2EE0C8F17EE083E77083B0850320FB",
+   "nota": "[Cleiton 45+3 | Júnior 23]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Águia Negra",
+   "placar": "6-0",
+   "visitante": "Aquidauanense",
+   "code": "802B7A57F360E9B7D75C55FA73E31EFE",
+   "nota": "[Jô 13, Igor Eto’o (2) 41, 89, Dudu 57, Washington 72, Washington Douglas 72, Léo Mineiro 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "Dourados",
+   "placar": "2-0",
+   "visitante": "Naviraiense",
+   "code": "627187E218CDD4C5C5FCCC1F5191ABF6",
+   "nota": "[Diogo Fogliato 24, Roger Henrique 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Costa Rica",
+   "code": "CCC7ED02BA6862308F13DEAEF04CA6B9",
+   "nota": "[Sampaio 57]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-16",
+   "mandante": "Coxim",
+   "placar": "2-1",
+   "visitante": "Águia Negra",
+   "code": "D7DECCD964E6F45250B4C7D7F4F8D19E",
+   "nota": "[Tchê Tchê 26, Alessandro 75 | Washington 78]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-16",
+   "mandante": "Pantanal",
+   "placar": "3-2",
+   "visitante": "Aquidauanense",
+   "code": "46762EF9B99E388D2D90F6481BAD4288",
+   "nota": "[Júnior Henrique 15, Tássio (2) 81, 83 | Fernandinho 52, Lyncon Filipe 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-16",
+   "mandante": "Ivinhema",
+   "placar": "6-1",
+   "visitante": "Corumbaense",
+   "code": "CDAC53F0ABC9AAB46D83133FA1F3D99F",
+   "nota": "[Thiaguinho 09, Elieser 25, Wendel (2) 47, 48, Jonas Tiuí 74, Gean Carlo 85 | Matheus Rodrigues 34]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-22",
+   "mandante": "Aquidauanense",
+   "placar": "1-3",
+   "visitante": "Operário",
+   "code": "9D005B071780D5B97380193F18334BF9",
+   "nota": "[Arthur Macaé 37 | Everton Kanela 04, João Villela 42, Mauri 54]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-22",
+   "mandante": "Corumbaense",
+   "placar": "1-2",
+   "visitante": "Coxim",
+   "code": "EBC360C6A886526E5CD386844A02D53C",
+   "nota": "[Donato 82 | Rian 45, Luis Fernando 59]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-23",
+   "mandante": "Pantanal",
+   "placar": "0-0",
+   "visitante": "Águia Negra",
+   "code": "0A9C0710C7A95912AA651BD84D708C09",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-23",
+   "mandante": "Naviraiense",
+   "placar": "0-2",
+   "visitante": "Ivinhema",
+   "code": "4326FF8E9B0E2F019D456773D6FB3A4A",
+   "nota": "[Thiaguinho 07, Dodô 90+12]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-23",
+   "mandante": "Costa Rica",
+   "placar": "2-2",
+   "visitante": "Dourados",
+   "code": "1B2A73281181A2D97C5A4CB25EEFA204",
+   "nota": "[Bruninho 40, Cristiano 90+5 | Gabriel Barcos 71, Sapeka 83]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-02",
+   "mandante": "Operário",
+   "placar": "1-4",
+   "visitante": "Pantanal",
+   "code": "32954CEADB8B4EAECC39789EE81C2A92",
+   "nota": "[Rafinha 49 | Tássio 36, Léo Itaperuna 44, Michael 55, Jonatan Silva 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-02",
+   "mandante": "Coxim",
+   "placar": "0-2",
+   "visitante": "Naviraiense",
+   "code": "AA4B45E478A33136FE7C14C2E5B91648",
+   "nota": "[Marquinhos 59, Gustavo Henrique 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-02",
+   "mandante": "Dourados",
+   "placar": "5-1",
+   "visitante": "Aquidauanense",
+   "code": "9E40E68322FA3A7AAC1D98CE50529637",
+   "nota": "[Gabriel Barcos (3) 06, 48, 51, Flaviano 86, Túlio Renan 90+2 | Igor Wolfart 56]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-02",
+   "mandante": "Águia Negra",
+   "placar": "3-2",
+   "visitante": "Corumbaense",
+   "code": "07D9409ED53DBED5BB58491747A389F5",
+   "nota": "[Igor Caldeira 09, Jô 58, Léo Mineiro 90+2 | Romário (2) 22, 64]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-02",
+   "mandante": "Ivinhema",
+   "placar": "2-3",
+   "visitante": "Costa Rica",
+   "code": "3B2A3D53D7235DDD739B02A0AAA9C752",
+   "nota": "[Fabinho 06, Elieser 56 | Cristiano 29, Cleiton 35, Vandinho 45]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2025-03-05",
+   "mandante": "Águia Negra",
+   "placar": "2-1",
+   "visitante": "Dourados",
+   "code": "D21860B09BEDCF256173123EBA5DB4DB",
+   "nota": "[Jô 30, Lucas Paulista 53 | Gabriel Barcos 35]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2025-03-05",
+   "mandante": "Costa Rica",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "D4041A1D37E3059462F9A4240CA89D52",
+   "nota": "[Matheus Bidick 80]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2025-03-09",
+   "mandante": "Dourados",
+   "placar": "2-1",
+   "visitante": "Águia Negra",
+   "code": "DF695B856953855AED9442DB051DEDE7",
+   "nota": "[Pen 1-3] [Gabriel Barcos 40, Thiago Moura 55 | Júlio 66]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de final",
+   "data": "2025-03-09",
+   "mandante": "Operário",
+   "placar": "3-1",
+   "visitante": "Costa Rica",
+   "code": "929B71D26EC8CC086234538C35DB10E1",
+   "nota": "[Rafinha 02, Kaio César 73, Theo Lanza 78 | Cristiano 06]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2025-03-16",
+   "mandante": "Operário",
+   "placar": "2-2",
+   "visitante": "Pantanal",
+   "code": "1588F62B193F799293361452B1EA4B3B",
+   "nota": "[Bambelo 05, Rafinha 40 | Tássio 02, Léo Itaperuna 56]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2025-03-16",
+   "mandante": "Águia Negra",
+   "placar": "0-1",
+   "visitante": "Ivinhema",
+   "code": "B23DAB55FA54D1E3FA85C283966CB483",
+   "nota": "[Wendel 56]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2025-03-22",
+   "mandante": "Pantanal",
+   "placar": "1-2",
+   "visitante": "Operário",
+   "code": "57BCC31EF1AFDC870CFB1BDC5A417252",
+   "nota": "[Tássio 90+5 | Everton Kanela 57, Igor Santos 89]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2025-03-23",
+   "mandante": "Ivinhema",
+   "placar": "4-1",
+   "visitante": "Águia Negra",
+   "code": "1F226340CB305278F2681CC492574D2B",
+   "nota": "[Elieser 02, Michel (3) 49, 68, 82 | Jô 13]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2025-03-29",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Ivinhema",
+   "code": "C0A411766F2DC3C791FD26D82E0446DF",
+   "nota": "[Matheus Bidick 90+3]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2025-04-06",
+   "mandante": "Ivinhema",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "EAB11B4313BCBD9B2F79D9A9FD9DE8B9",
+   "nota": "[João Villela 11]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3FFD0BD122083C47E4AFF36D1110593F&lang=pt-br",
+ "campeao": "Operário"
+}

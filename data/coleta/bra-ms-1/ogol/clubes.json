@@ -1,0 +1,445 @@
+{
+ "110995": {
+  "id": "110995",
+  "nome_completo": "Operário Atlético Clube",
+  "cidade": "Caarapó",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "1952-05-01",
+  "titulo": "Operário AC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Operário AC"
+  ]
+ },
+ "15589": {
+  "id": "15589",
+  "nome_completo": "Clube Desportivo 7 de Setembro",
+  "cidade": "Dourados",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "1994-09-07",
+  "titulo": "7 de Setembro-MS - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "7 de Setembro-MS"
+  ]
+ },
+ "15590": {
+  "id": "15590",
+  "nome_completo": "Aquidauanense Futebol Clube",
+  "cidade": "Aquidauana",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "2001-12-10",
+  "titulo": "Aquidauanense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Aquidauanense"
+  ]
+ },
+ "15591": {
+  "id": "15591",
+  "nome_completo": "Corumbaense Futebol Clube",
+  "cidade": "Corumbá",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "1914-01-01",
+  "titulo": "Corumbaense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Corumbaense"
+  ]
+ },
+ "15592": {
+  "id": "15592",
+  "nome_completo": "Clube Esportivo Naviraiense",
+  "cidade": "Naviraí",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "2005-11-25",
+  "titulo": "Naviraiense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Naviraiense"
+  ]
+ },
+ "15593": {
+  "id": "15593",
+  "nome_completo": "Pantanal Futebol Clube",
+  "cidade": "Ladário",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "1987-12-13",
+  "titulo": "Pantanal - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Pantanal"
+  ]
+ },
+ "15594": {
+  "id": "15594",
+  "nome_completo": "Costa Rica Esporte Clube",
+  "cidade": "Costa Rica",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "2004-12-02",
+  "titulo": "Costa Rica EC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Costa Rica EC"
+  ]
+ },
+ "15595": {
+  "id": "15595",
+  "nome_completo": "Misto Esporte Clube",
+  "cidade": "Três Lagoas",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "1987-05-01",
+  "titulo": "Misto - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Misto"
+  ]
+ },
+ "20123": {
+  "id": "20123",
+  "nome_completo": "Ubiratan Esporte Clube",
+  "cidade": "Dourados",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "1947-02-05",
+  "titulo": "Ubiratan-MS - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Ubiratan-MS"
+  ]
+ },
+ "20699": {
+  "id": "20699",
+  "nome_completo": "Sociedade Esportiva Pontaporanense",
+  "cidade": "Ponta Porã",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "1953-10-08",
+  "titulo": "Pontaporanense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Pontaporanense"
+  ]
+ },
+ "23002": {
+  "id": "23002",
+  "nome_completo": "Clube Esportivo Nova Andradina",
+  "cidade": "Nova Andradina",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "2008-00-00",
+  "titulo": "Nova Andradina - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Nova Andradina"
+  ]
+ },
+ "23003": {
+  "id": "23003",
+  "nome_completo": "Itaporã Futebol Clube",
+  "cidade": "Itaporã",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "2008-09-25",
+  "titulo": "Itaporã - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Itaporã"
+  ]
+ },
+ "259275": {
+  "id": "259275",
+  "nome_completo": "Dourados Atlético Clube",
+  "cidade": "Dourados",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "2020-12-20",
+  "titulo": "Dourados AC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Dourados AC"
+  ]
+ },
+ "259276": {
+  "id": "259276",
+  "nome_completo": "Três Lagoas Sport Club",
+  "cidade": null,
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "2019-12-15",
+  "titulo": "Três Lagoas-MS - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Três Lagoas-MS"
+  ]
+ },
+ "260207": {
+  "id": "260207",
+  "nome_completo": "Náutico Futebol Clube",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "0000-00-00",
+  "titulo": "Náutico-MS - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Náutico-MS"
+  ]
+ },
+ "3088": {
+  "id": "3088",
+  "nome_completo": "Esporte Clube Águia Negra",
+  "cidade": "Rio Brilhante",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "1971-05-30",
+  "titulo": "Águia Negra - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Águia Negra"
+  ]
+ },
+ "3186": {
+  "id": "3186",
+  "nome_completo": "Centro Esportivo Nova Esperança",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "1999-12-13",
+  "titulo": "CENE - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "CENE"
+  ]
+ },
+ "3193": {
+  "id": "3193",
+  "nome_completo": "Sociedade Esportiva Recreativa Chapadão",
+  "cidade": "Chapadão do Sul",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "1981-08-28",
+  "titulo": "SERC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "SERC"
+  ]
+ },
+ "3200": {
+  "id": "3200",
+  "nome_completo": "Esporte Clube Comercial",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "1943-03-15",
+  "titulo": "Comercial-MS - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Comercial-MS"
+  ]
+ },
+ "3210": {
+  "id": "3210",
+  "nome_completo": "Coxim Atlético Clube",
+  "cidade": "Coxim",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "2002-01-10",
+  "titulo": "Coxim - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Coxim"
+  ]
+ },
+ "3309": {
+  "id": "3309",
+  "nome_completo": "Ivinhema Futebol Clube",
+  "cidade": "Ivinhema",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "2006-00-00",
+  "titulo": "Ivinhema - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Ivinhema"
+  ]
+ },
+ "3335": {
+  "id": "3335",
+  "nome_completo": "Maracaju Atlético Clube",
+  "cidade": "Maracaju",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "1925-07-27",
+  "titulo": "Maracaju - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Maracaju"
+  ]
+ },
+ "3354": {
+  "id": "3354",
+  "nome_completo": "União Recreativo Social Olímpico",
+  "cidade": "Mundo Novo",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "2004-02-13",
+  "titulo": "URSO Mundo Novo - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "URSO Mundo Novo"
+  ]
+ },
+ "3374": {
+  "id": "3374",
+  "nome_completo": "Operário Futebol Clube SAF",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "1938-08-21",
+  "titulo": "Operário-MS - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Operário-MS"
+  ]
+ },
+ "3435": {
+  "id": "3435",
+  "nome_completo": "Rio Verde Esporte Clube",
+  "cidade": "Rio Verde de Mato Grosso",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "1956-01-01",
+  "titulo": "Rio Verde - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Rio Verde"
+  ]
+ },
+ "3510": {
+  "id": "3510",
+  "nome_completo": "Clube de Esportes União",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "1998-01-19",
+  "titulo": "União-MS - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "União-MS"
+  ]
+ },
+ "359716": {
+  "id": "359716",
+  "nome_completo": "Asociação Atlética Bataguassu",
+  "cidade": "Bataguassu",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "2006-01-26",
+  "titulo": "Bataguassu - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Bataguassu"
+  ]
+ },
+ "359717": {
+  "id": "359717",
+  "nome_completo": "Clube de Regatas Aquidauana",
+  "cidade": "Aquidauana",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "1999-00-00",
+  "titulo": "CR Aquidauana - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "CR Aquidauana"
+  ]
+ },
+ "36598": {
+  "id": "36598",
+  "nome_completo": "Futebol Clube Pantanal SAF",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": null,
+  "fundacao": "2004-01-03",
+  "titulo": "FC Pantanal - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "FC Pantanal",
+   "Portuguesa-MS"
+  ]
+ },
+ "36599": {
+  "id": "36599",
+  "nome_completo": "Clube Esportivo Guaicurus",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "2002-03-04",
+  "titulo": "Guaicurus - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Guaicurus"
+  ]
+ },
+ "36601": {
+  "id": "36601",
+  "nome_completo": "Saad Esporte Clube MS",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "1961-04-28",
+  "titulo": "MS Saad - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "MS Saad"
+  ]
+ },
+ "43171": {
+  "id": "43171",
+  "nome_completo": "Ponta Porã Sociedade Esportiva",
+  "cidade": "Ponta Porã",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "1998-03-02",
+  "titulo": "Ponta Porã - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Ponta Porã"
+  ]
+ },
+ "43243": {
+  "id": "43243",
+  "nome_completo": "Associação Atlética Colorado",
+  "cidade": "Caarapó",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "0000-00-00",
+  "titulo": "Colorado-MS - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Colorado-MS"
+  ]
+ },
+ "68401": {
+  "id": "68401",
+  "nome_completo": "Novoperário Futebol Clube",
+  "cidade": "Sidrolândia",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "pais": "Brasil",
+  "fundacao": "2010-10-11",
+  "titulo": "Novoperário - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Novoperário"
+  ]
+ }
+}

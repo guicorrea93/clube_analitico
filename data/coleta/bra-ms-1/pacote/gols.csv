@@ -1,0 +1,2436 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1979-0045,Operário-MS,Arthur,75,,normal,RSSSF
+1979-0045,Comercial-MS,Sérgio Américo,88,,normal,RSSSF
+1983-0032,Comercial-MS,unknown date,,,normal,RSSSF
+1983-0080,Comercial-MS,Toninho,61,,normal,RSSSF
+1983-0081,Operário-MS,Zé Guimarães,37,,normal,RSSSF
+1983-0081,Operário-MS,André,41,,normal,RSSSF
+1983-0081,Comercial-MS,Luís Carlos,15,,normal,RSSSF
+1998-0117,Ubiratan,Paulo Cesar,39,,normal,RSSSF
+1998-0117,Ubiratan,Marco Antonio,63,,normal,RSSSF
+2004-0002,Pantanal,Bolão,,,normal,RSSSF
+2004-0002,Pantanal,Anderson,,,normal,RSSSF
+2004-0002,CENE,Castilho,,,normal,RSSSF
+2004-0002,CENE,Castilho,,,normal,RSSSF
+2004-0002,CENE,Castilho,,,normal,RSSSF
+2004-0002,CENE,Jorge,,,normal,RSSSF
+2004-0002,CENE,Jorge,,,normal,RSSSF
+2004-0002,CENE,Jorge,,,normal,RSSSF
+2004-0002,CENE,Carlinhos,,,normal,RSSSF
+2004-0002,CENE,Carlinhos,,,normal,RSSSF
+2004-0002,CENE,Carlinhos,,,normal,RSSSF
+2004-0002,CENE,Vinícius,,,normal,RSSSF
+2004-0003,Coxim,Alziro,,,normal,RSSSF
+2004-0003,Águia Negra,Sérgio,,,normal,RSSSF
+2004-0004,Operário-MS,Marco Antonio,,,normal,RSSSF
+2004-0004,Operário-MS,Marco Antonio,,,normal,RSSSF
+2004-0004,Operário-MS,Marcelo Mota,,,normal,RSSSF
+2004-0004,Operário-MS,Marcelo Mota,,,normal,RSSSF
+2004-0004,Operário-MS,Delei,,,normal,RSSSF
+2004-0004,Operário-MS,Delei,,,normal,RSSSF
+2004-0004,Operário-MS,Lucas,,,normal,RSSSF
+2004-0004,Operário-MS,Luis Rafael,,,normal,RSSSF
+2004-0004,União-MS,Lucas,,,normal,RSSSF
+2004-0005,Comercial-MS,Hodirlei,89,,normal,RSSSF
+2004-0006,CENE,Alex Fabiano,,,normal,RSSSF
+2004-0006,CENE,Erick,,,normal,RSSSF
+2004-0006,CENE,Edmílson,,,normal,RSSSF
+2004-0007,Águia Negra,César,11,,normal,RSSSF
+2004-0007,Comercial-MS,Hodirlei,47,,normal,RSSSF
+2004-0007,Comercial-MS,Samuel,89,,normal,RSSSF
+2004-0008,Pantanal,Lúcio,,,normal,RSSSF
+2004-0008,Pantanal,Arlindo,,,normal,RSSSF
+2004-0009,União-MS,Jerry,27,,normal,RSSSF
+2004-0009,União-MS,Xixico,41,,normal,RSSSF
+2004-0009,SERC,Digão,14,,normal,RSSSF
+2004-0009,SERC,Digão,36,,normal,RSSSF
+2004-0009,SERC,Buti,28,,normal,RSSSF
+2004-0009,SERC,Buti,83,,normal,RSSSF
+2004-0010,Taveirópolis,Aguinaldo,3,,normal,RSSSF
+2004-0010,Taveirópolis,César,19,,penalti,RSSSF
+2004-0010,Taveirópolis,Dionei,28,,normal,RSSSF
+2004-0010,URSO Mundo Novo,Jandaia,34,,penalti,RSSSF
+2004-0010,URSO Mundo Novo,Zé Carlos,51,,normal,RSSSF
+2004-0011,Comercial-MS,Rodrigo,20,,normal,RSSSF
+2004-0011,Comercial-MS,Joãozinho,87,,normal,RSSSF
+2004-0012,SERC,André Luís,42,,normal,RSSSF
+2004-0012,SERC,Pena,59,,normal,RSSSF
+2004-0012,Operário-MS,Marco Antônio,17,,normal,RSSSF
+2004-0012,Operário-MS,Delei,48,,normal,RSSSF
+2004-0013,União-MS,Chuaua,57,,normal,RSSSF
+2004-0014,Taveirópolis,Aguinaldo,,,normal,RSSSF
+2004-0014,Taveirópolis,Dionei,,,normal,RSSSF
+2004-0014,Taveirópolis,Marcinho,,,normal,RSSSF
+2004-0015,URSO Mundo Novo,Zé Carlos,85,,normal,RSSSF
+2004-0015,Águia Negra,Chuchu,53,,normal,RSSSF
+2004-0016,SERC,Edinho,1,,normal,RSSSF
+2004-0016,SERC,Buti,42,,normal,RSSSF
+2004-0017,Pantanal,Tico,81,,normal,RSSSF
+2004-0017,Pantanal,Amauri,84,,normal,RSSSF
+2004-0017,Pantanal,Bolão,87,,normal,RSSSF
+2004-0017,Comercial-MS,Zé Maria,20,,penalti,RSSSF
+2004-0017,Comercial-MS,Éverton,37,,normal,RSSSF
+2004-0018,CENE,Carlinhos,15,,normal,RSSSF
+2004-0018,CENE,Evaldo,76,,normal,RSSSF
+2004-0018,CENE,Halison,85,,normal,RSSSF
+2004-0019,Operário-MS,Michel,,,normal,RSSSF
+2004-0019,Operário-MS,Marco Antônio,,,normal,RSSSF
+2004-0019,Operário-MS,Serginho,,,normal,RSSSF
+2004-0019,Coxim,Ronaldo,,,normal,RSSSF
+2004-0020,Comercial-MS,??,52,,normal,RSSSF
+2004-0020,SERC,William,13,,normal,RSSSF
+2004-0020,SERC,Edinho,25,,normal,RSSSF
+2004-0021,Operário-MS,Aguiar,,,normal,RSSSF
+2004-0021,Operário-MS,Marco Antônio,,,normal,RSSSF
+2004-0021,Operário-MS,Júnior,,,normal,RSSSF
+2004-0021,Pantanal,Amauri,,,normal,RSSSF
+2004-0022,União-MS,Ronaldo,,,normal,RSSSF
+2004-0022,Águia Negra,Índio,,,normal,RSSSF
+2004-0022,Águia Negra,Chuchu,,,normal,RSSSF
+2004-0023,Coxim,Ronaldo,,,normal,RSSSF
+2004-0023,Coxim,Ademir,,,normal,RSSSF
+2004-0023,URSO Mundo Novo,Jandaia,,,normal,RSSSF
+2004-0023,URSO Mundo Novo,Jandaia,,,normal,RSSSF
+2004-0023,URSO Mundo Novo,Marcão,,,normal,RSSSF
+2004-0024,Taveirópolis,Lara,10,,normal,RSSSF
+2004-0024,CENE,Alex Fabiano,23,,normal,RSSSF
+2004-0024,CENE,Jorge,35,,normal,RSSSF
+2004-0024,CENE,Erick,49,,normal,RSSSF
+2004-0024,CENE,Erick,55,,normal,RSSSF
+2004-0025,Comercial-MS,Hodirlei,15,,normal,RSSSF
+2004-0025,Comercial-MS,Zé Maria,57,,normal,RSSSF
+2004-0025,Operário-MS,Marco Antônio,1,,normal,RSSSF
+2004-0025,Operário-MS,??',,,normal,RSSSF
+2004-0025,Operário-MS,Serginho,41,,normal,RSSSF
+2004-0025,Operário-MS,Serginho,58,,normal,RSSSF
+2004-0026,Águia Negra,André Silva,,,normal,RSSSF
+2004-0026,Taveirópolis,Gilmar,,,normal,RSSSF
+2004-0026,Taveirópolis,Gilmar,,,normal,RSSSF
+2004-0026,Taveirópolis,César,,,normal,RSSSF
+2004-0026,Taveirópolis,Alex,,,normal,RSSSF
+2004-0026,Taveirópolis,Dorival,,,normal,RSSSF
+2004-0027,URSO Mundo Novo,Éder,,,normal,RSSSF
+2004-0028,SERC,Cafu,16,,penalti,RSSSF
+2004-0028,SERC,Buti,20,,normal,RSSSF
+2004-0028,CENE,Carlinhos,46,,normal,RSSSF
+2004-0029,União-MS,Gaúcho,,,normal,RSSSF
+2004-0029,Coxim,Ronam,,,normal,RSSSF
+2004-0030,Taveirópolis,Dionei,,,normal,RSSSF
+2004-0030,Taveirópolis,Dionei,,,normal,RSSSF
+2004-0030,Taveirópolis,Dionei,,,normal,RSSSF
+2004-0031,CENE,Jorge,7,,normal,RSSSF
+2004-0031,CENE,Jorge,90,,normal,RSSSF
+2004-0031,CENE,Carlinhos,30,,normal,RSSSF
+2004-0031,CENE,Evaldo,89,,normal,RSSSF
+2004-0032,Pantanal,Dico,42,,normal,RSSSF
+2004-0032,SERC,Buiú,8,,normal,RSSSF
+2004-0032,SERC,Cafu,18,,normal,RSSSF
+2004-0032,SERC,Cafu,71,,normal,RSSSF
+2004-0032,SERC,Buti,28,,normal,RSSSF
+2004-0032,SERC,Buti,56,,normal,RSSSF
+2004-0032,SERC,Buti,58,,normal,RSSSF
+2004-0033,Comercial-MS,Éverton,43,,normal,RSSSF
+2004-0035,Águia Negra,Cezinha,,,penalti,RSSSF
+2004-0035,Águia Negra,Emerson Xuxu,83,,normal,RSSSF
+2004-0035,CENE,Alex Fabiano,37,,normal,RSSSF
+2004-0035,CENE,Alex Fabiano,70,,normal,RSSSF
+2004-0035,CENE,Edenílson,72,,normal,RSSSF
+2004-0037,CENE,Evaldo,5,,normal,RSSSF
+2004-0037,CENE,Edenílson,30,,normal,RSSSF
+2004-0037,CENE,Jorge,36,,normal,RSSSF
+2004-0037,CENE,Erick,85,,normal,RSSSF
+2004-0037,Coxim,Alziro,6,,normal,RSSSF
+2004-0038,Taveirópolis,Foss,,,normal,RSSSF
+2004-0038,Taveirópolis,Adriano Luís,,,normal,RSSSF
+2004-0039,SERC,William,,,normal,RSSSF
+2004-0039,SERC,William,,,normal,RSSSF
+2004-0039,SERC,Edinho,,,normal,RSSSF
+2004-0039,SERC,Cafu,,,normal,RSSSF
+2004-0041,Águia Negra,William,,,normal,RSSSF
+2004-0041,Águia Negra,Marco Antônio,,,normal,RSSSF
+2004-0041,Pantanal,Amauri,,,normal,RSSSF
+2004-0043,Operário-MS,Michel,28,,normal,RSSSF
+2004-0043,Operário-MS,Biro-Biro,90,3,normal,RSSSF
+2004-0043,Taveirópolis,Arlei,80,,normal,RSSSF
+2004-0044,CENE,Kim,23,,normal,RSSSF
+2004-0044,CENE,Evaldo,44,,normal,RSSSF
+2004-0044,CENE,Evaldo,71,,normal,RSSSF
+2004-0046,CENE,Halisson,10,,normal,RSSSF
+2004-0046,CENE,Halisson,90,1,normal,RSSSF
+2004-0046,CENE,Alex Fabiano,21,,normal,RSSSF
+2004-0046,CENE,Alex Fabiano,27,,normal,RSSSF
+2004-0046,CENE,Alex Fabiano,36,,normal,RSSSF
+2004-0046,CENE,Edenílson,32,,normal,RSSSF
+2004-0046,CENE,Edenílson,42,,normal,RSSSF
+2004-0046,CENE,Jorge,34,,normal,RSSSF
+2004-0046,CENE,Marcelo Uberaba,41,,normal,RSSSF
+2004-0046,CENE,Marcelo Uberaba,70,,normal,RSSSF
+2004-0046,Pantanal,Thompson,45,,normal,RSSSF
+2004-0047,Taveirópolis,Adriano,80,,normal,RSSSF
+2004-0047,Comercial-MS,Marck,22,,normal,RSSSF
+2004-0048,Operário-MS,Marco Antônio,,,normal,RSSSF
+2004-0048,Operário-MS,Marco Antônio,,,normal,RSSSF
+2004-0048,Operário-MS,Michel,,,normal,RSSSF
+2004-0048,Operário-MS,Biro-Biro,,,normal,RSSSF
+2004-0048,Operário-MS,Aguiar,,,normal,RSSSF
+2004-0049,SERC,Buti,4,,normal,RSSSF
+2004-0049,SERC,Anderlei,,,normal,RSSSF
+2004-0049,SERC,Bocão,,,normal,RSSSF
+2004-0049,URSO Mundo Novo,Jandaia,,,normal,RSSSF
+2004-0049,URSO Mundo Novo,José Carlos,,,normal,RSSSF
+2004-0050,Águia Negra,Marquinhos Piaia,45,,normal,RSSSF
+2004-0050,Coxim,Alziro,,,normal,RSSSF
+2004-0051,Comercial-MS,Zé Maria,,,normal,RSSSF
+2004-0051,Comercial-MS,Zé Maria,,,normal,RSSSF
+2004-0051,Comercial-MS,Hodirlei,,,normal,RSSSF
+2004-0051,Comercial-MS,Samuel,,,normal,RSSSF
+2004-0051,Águia Negra,William,4,,normal,RSSSF
+2004-0052,SERC,Lucas,10,,normal,RSSSF
+2004-0052,SERC,Cafú,19,,normal,RSSSF
+2004-0055,Operário-MS,Marco Antônio,45,2,penalti,RSSSF
+2004-0055,CENE,Ednílson,31,,normal,RSSSF
+2004-0055,CENE,Alex Fabiano,74,,normal,RSSSF
+2004-0056,SERC,Buti,65,,normal,RSSSF
+2004-0060,CENE,Alex Fabiano,25,,normal,RSSSF
+2004-0060,CENE,??',,,normal,RSSSF
+2004-0060,CENE,Kim,31,,normal,RSSSF
+2004-0060,CENE,Kim,48,,normal,RSSSF
+2004-0060,CENE,Castilho,60,,penalti,RSSSF
+2004-0060,CENE,Júlio César,76,,normal,RSSSF
+2004-0060,Águia Negra,Fino,46,,normal,RSSSF
+2004-0061,Comercial-MS,Jean,3,,normal,RSSSF
+2004-0061,Pantanal,Glédson,38,,normal,RSSSF
+2004-0061,Pantanal,Paulão,67,,normal,RSSSF
+2004-0062,Coxim,Ronam,,,normal,RSSSF
+2004-0062,Coxim,Alziro,,,normal,RSSSF
+2004-0062,Coxim,Márcio Vieira,,,normal,RSSSF
+2004-0062,Operário-MS,Marco Antônio,,,normal,RSSSF
+2004-0062,Operário-MS,Marco Antônio,,,normal,RSSSF
+2004-0062,Operário-MS,Marco Antônio,,,normal,RSSSF
+2004-0062,Operário-MS,Nei,,,normal,RSSSF
+2004-0066,CENE,Castilho,35,,normal,RSSSF
+2004-0066,CENE,Marlon,42,,normal,RSSSF
+2004-0066,CENE,Alisson,,,normal,RSSSF
+2004-0066,Taveirópolis,Jonei,,,normal,RSSSF
+2004-0067,Operário-MS,Aguiar,40,,normal,RSSSF
+2004-0069,SERC,William,4,,normal,RSSSF
+2004-0069,SERC,??,,,normal,RSSSF
+2004-0069,SERC,Zincon,,,normal,RSSSF
+2004-0069,Comercial-MS,Edinho/OG,,,normal,RSSSF
+2004-0070,Águia Negra,Wilian,,,normal,RSSSF
+2004-0070,Águia Negra,Wilian,,,normal,RSSSF
+2004-0070,Águia Negra,Wilian,,,normal,RSSSF
+2004-0070,Águia Negra,Wilian,,,normal,RSSSF
+2004-0070,Águia Negra,Gugu,,,normal,RSSSF
+2004-0070,Águia Negra,Marcelo Leite,,,normal,RSSSF
+2004-0070,União-MS,Ronaldo,,,normal,RSSSF
+2004-0070,União-MS,Serginho,,,normal,RSSSF
+2004-0071,Operário-MS,Marco Antônio,,,normal,RSSSF
+2004-0071,Comercial-MS,?,,,normal,RSSSF
+2004-0072,CENE,Alex Fabiano,21,,normal,RSSSF
+2004-0072,CENE,Amaral,41,,normal,RSSSF
+2004-0072,SERC,Cafu,38,,normal,RSSSF
+2004-0072,SERC,Buti,54,,normal,RSSSF
+2004-0072,SERC,Rincón,64,,normal,RSSSF
+2004-0075,Pantanal,Lúcio,,,normal,RSSSF
+2004-0075,Pantanal,Chiquita,,,normal,RSSSF
+2004-0075,URSO Mundo Novo,Jandaia,,,normal,RSSSF
+2004-0075,URSO Mundo Novo,Tiolinha,,,normal,RSSSF
+2004-0075,URSO Mundo Novo,Cigarrinha,,,normal,RSSSF
+2004-0082,União-MS,Daguinha,44,,normal,RSSSF
+2004-0082,União-MS,Tiego,,,normal,RSSSF
+2004-0082,Comercial-MS,Hodirlei,65,,normal,RSSSF
+2004-0082,Comercial-MS,Samuel,88,,normal,RSSSF
+2005-0001,CENE,Carlinhos,,,normal,RSSSF
+2005-0001,CENE,Carlinhos,,,normal,RSSSF
+2005-0001,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0001,CENE,Edmilson Dubinha,,,normal,RSSSF
+2005-0001,CENE,Evaldo,,,normal,RSSSF
+2005-0001,CENE,Júlio César,,,normal,RSSSF
+2005-0003,SERC,Wilian,,,normal,RSSSF
+2005-0003,SERC,Wilian,,,normal,RSSSF
+2005-0003,SERC,Testinha,,,normal,RSSSF
+2005-0003,SERC,Pio,,,normal,RSSSF
+2005-0003,SERC,Pio,,,normal,RSSSF
+2005-0003,SERC,Cafu,,,normal,RSSSF
+2005-0004,URSO Mundo Novo,Cigarrinha,,,normal,RSSSF
+2005-0004,URSO Mundo Novo,Marcão,,,normal,RSSSF
+2005-0004,URSO Mundo Novo,Bruno,,,normal,RSSSF
+2005-0004,Operário-MS,Breno,,,normal,RSSSF
+2005-0004,Operário-MS,Aguiar,,,normal,RSSSF
+2005-0005,Operário-MS,Procópio,17,,normal,RSSSF
+2005-0005,Operário-MS,Elton,45,3,normal,RSSSF
+2005-0006,CENE,Evaldo,56,,normal,RSSSF
+2005-0006,CENE,Edmilson Dubinha,85,,normal,RSSSF
+2005-0007,SERC,Zé Maria,46,,normal,RSSSF
+2005-0007,SERC,Turbeto,61,,normal,RSSSF
+2005-0008,Pantanal,Joelton,67,,normal,RSSSF
+2005-0008,Pantanal,Tompsom,80,,normal,RSSSF
+2005-0008,URSO Mundo Novo,Petróleo,54,,normal,RSSSF
+2005-0009,CENE,Jorge,30,,normal,RSSSF
+2005-0009,CENE,Carlinhos,34,,normal,RSSSF
+2005-0009,CENE,Carlinhos,61,,normal,RSSSF
+2005-0009,CENE,??,,,normal,RSSSF
+2005-0009,CENE,??,,,normal,RSSSF
+2005-0009,CENE,Rodrigo Aires,35,,normal,RSSSF
+2005-0009,CENE,Julio César,70,,normal,RSSSF
+2005-0010,Maracaju,Rochinha,,,normal,RSSSF
+2005-0010,Maracaju,Esquerdinha,,,normal,RSSSF
+2005-0010,Maracaju,Alex,,,normal,RSSSF
+2005-0010,Pantanal,Gonçalo,,,normal,RSSSF
+2005-0010,Pantanal,Rob,,,normal,RSSSF
+2005-0011,URSO Mundo Novo,Marcão,,,normal,RSSSF
+2005-0011,URSO Mundo Novo,Marcão,,,normal,RSSSF
+2005-0012,SERC,Wiliam,10,,normal,RSSSF
+2005-0012,SERC,Beto,85,,normal,RSSSF
+2005-0012,Operário-MS,Evandro,45,5,normal,RSSSF
+2005-0013,Operário-MS,Serginho,,,normal,RSSSF
+2005-0013,Operário-MS,Serginho,,,normal,RSSSF
+2005-0013,Operário-MS,Michel,,,normal,RSSSF
+2005-0014,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0014,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0014,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0014,CENE,Dubinha,,,normal,RSSSF
+2005-0014,CENE,Carlinhos,,,normal,RSSSF
+2005-0014,CENE,Halisson,,,normal,RSSSF
+2005-0015,Águia Negra,Marco Antônio,,,normal,RSSSF
+2005-0015,Águia Negra,Marcelo,,,normal,RSSSF
+2005-0016,Rio Verde-MS,Gílson,42,,normal,RSSSF
+2005-0016,Rio Verde-MS,Dái,48,,normal,RSSSF
+2005-0016,Rio Verde-MS,Wagner,60,,normal,RSSSF
+2005-0016,SERC,Wilian,3,,normal,RSSSF
+2005-0016,SERC,Wilian,36,,normal,RSSSF
+2005-0016,SERC,Wilian,59,,normal,RSSSF
+2005-0016,SERC,Leandro,51,,normal,RSSSF
+2005-0017,CENE,Jorge,,,normal,RSSSF
+2005-0017,CENE,Itamar,,,normal,RSSSF
+2005-0018,Rio Verde-MS,Vagner,,,normal,RSSSF
+2005-0018,Operário-MS,Breno,,,normal,RSSSF
+2005-0018,Operário-MS,Rodrigão,,,normal,RSSSF
+2005-0025,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0025,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0025,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0025,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0025,CENE,Carlinhos,,,normal,RSSSF
+2005-0025,CENE,Dubinha,,,normal,RSSSF
+2005-0026,Operário-MS,Rodrigo,,,normal,RSSSF
+2005-0026,Operário-MS,Rodrigo,,,normal,RSSSF
+2005-0026,Operário-MS,Mauá,,,normal,RSSSF
+2005-0027,Águia Negra,Marcelo,,,normal,RSSSF
+2005-0027,SERC,Altair,,,normal,RSSSF
+2005-0027,SERC,Chico Chapecó,,,normal,RSSSF
+2005-0027,SERC,Cafu,,,normal,RSSSF
+2005-0041,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0041,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0041,CENE,Rodrigo Aires,,,normal,RSSSF
+2005-0041,CENE,Fabiano,,,normal,RSSSF
+2005-0041,CENE,Fabiano,,,normal,RSSSF
+2005-0041,CENE,Fabiano,,,normal,RSSSF
+2005-0041,Pantanal,Jacaré,,,normal,RSSSF
+2005-0045,Operário-MS,Biro,,,normal,RSSSF
+2005-0045,Operário-MS,Rodrigo Mauá,,,normal,RSSSF
+2005-0045,Rio Verde-MS,Gílson,,,normal,RSSSF
+2005-0046,SERC,Chico Chapecó,,,penalti,RSSSF
+2005-0046,SERC,Marquinhos,,,normal,RSSSF
+2005-0046,CENE,Carlinhos,,,normal,RSSSF
+2005-0046,CENE,Carlinhos,,,normal,RSSSF
+2005-0046,CENE,Carlinhos,,,normal,RSSSF
+2005-0046,CENE,Carlinhos,,,normal,RSSSF
+2005-0046,CENE,Carlinhos,,,normal,RSSSF
+2005-0046,CENE,Jorge,,,normal,RSSSF
+2005-0046,CENE,Eric,,,normal,RSSSF
+2005-0046,CENE,Fabiano,,,normal,RSSSF
+2009-0001,Águia Negra,Jorginho,75,,normal,RSSSF
+2009-0001,Águia Negra,Magno,81,,normal,RSSSF
+2009-0001,Águia Negra,Jéferson,90,,normal,RSSSF
+2009-0001,Comercial-MS,Júlio César,,,normal,RSSSF
+2009-0002,Corumbaense,Tuia,,,normal,RSSSF
+2009-0002,Corumbaense,Cacalo,,,normal,RSSSF
+2009-0002,Corumbaense,Cacalo,,,normal,RSSSF
+2009-0002,Pantanal,Rodrigo,,,normal,RSSSF
+2009-0002,Pantanal,Silva,,,normal,RSSSF
+2009-0007,Naviraiense,Júnior,46,,normal,RSSSF
+2009-0009,CENE,Vanderson,,,normal,RSSSF
+2009-0009,CENE,Bruno Aquino,,,normal,RSSSF
+2009-0010,Costa Rica EC,Diógenes,36,,normal,RSSSF
+2009-0010,Costa Rica EC,Léo,48,,normal,RSSSF
+2009-0010,Nova Andradina,Lucas,83,,normal,RSSSF
+2009-0011,Naviraiense,Cristiano,11,,normal,RSSSF
+2009-0011,Naviraiense,Cristiano,13,,normal,RSSSF
+2009-0011,Naviraiense,Cristiano,53,,normal,RSSSF
+2009-0011,Naviraiense,Tático,23,,normal,RSSSF
+2009-0011,Naviraiense,Ilton,60,,normal,RSSSF
+2009-0011,Naviraiense,Juninho,84,,normal,RSSSF
+2009-0012,Rio Verde-MS,Camapuã,,,normal,RSSSF
+2009-0012,Rio Verde-MS,Sabiá,,,normal,RSSSF
+2009-0012,União-MS,Beto,,,normal,RSSSF
+2009-0012,União-MS,Jonathan,,,normal,RSSSF
+2009-0013,Itaporã,Oliveira,5,,normal,RSSSF
+2009-0013,Itaporã,Telson,75,,normal,RSSSF
+2009-0014,Ivinhema,Dioney,18,,normal,RSSSF
+2009-0014,Ivinhema,Joari,49,,normal,RSSSF
+2009-0014,Ivinhema,Joari,60,,normal,RSSSF
+2009-0014,7 de Setembro-MS,Magno,31,,normal,RSSSF
+2009-0015,Maracaju,Carlinhos,69,,normal,RSSSF
+2009-0015,Águia Negra,Dininho,52,,normal,RSSSF
+2009-0015,Águia Negra,Jéferson Santos,76,,normal,RSSSF
+2009-0016,Aquidauanense,Alex,,,normal,RSSSF
+2009-0016,Aquidauanense,Alex,,,normal,RSSSF
+2009-0016,Aquidauanense,Baiano,,,normal,RSSSF
+2009-0016,Corumbaense,Cacalo,,,normal,RSSSF
+2009-0019,União-MS,Beto,78,,penalti,RSSSF
+2009-0019,União-MS,Leandro,81,,normal,RSSSF
+2009-0019,Nova Andradina,Bruno,17,,normal,RSSSF
+2009-0019,Nova Andradina,Lucas,73,,penalti,RSSSF
+2009-0019,Nova Andradina,Leandrinho,88,,normal,RSSSF
+2009-0022,CENE,Henrique,,,normal,RSSSF
+2009-0022,CENE,Vanderson,,,normal,RSSSF
+2009-0022,CENE,Rodrigo,,,normal,RSSSF
+2009-0022,CENE,Gabriel,,,normal,RSSSF
+2009-0023,Águia Negra,Hudson,,,normal,RSSSF
+2009-0024,Comercial-MS,Tainha,54,,normal,RSSSF
+2009-0024,Comercial-MS,Júlho César,88,,normal,RSSSF
+2009-0025,Ivinhema,Maílson,29,,normal,RSSSF
+2009-0025,Ivinhema,Iwata,39,,normal,RSSSF
+2009-0025,Ivinhema,Alex Cruz,49,,normal,RSSSF
+2009-0040,Itaporã,Massei,45,2,normal,RSSSF
+2009-0040,Itaporã,Dário,78,,normal,RSSSF
+2009-0040,Itaporã,Feijão,88,,normal,RSSSF
+2009-0040,Nova Andradina,Welligton,86,,normal,RSSSF
+2009-0050,Nova Andradina,Lucas,18,,normal,RSSSF
+2009-0050,CENE,Éder Santos,33,,normal,RSSSF
+2009-0050,CENE,Éder Santos,54,,normal,RSSSF
+2009-0050,CENE,Éder Santos,82,,normal,RSSSF
+2009-0056,Itaporã,Dario,71,,normal,RSSSF
+2009-0057,CENE,Éder Santos,1,,normal,RSSSF
+2009-0057,CENE,Éder Santos,62,,normal,RSSSF
+2009-0057,CENE,Eric,7,,normal,RSSSF
+2009-0057,CENE,Eric,42,,normal,RSSSF
+2009-0057,CENE,Jean Luca,60,,normal,RSSSF
+2009-0057,Rio Verde-MS,Aguiar,72,,normal,RSSSF
+2009-0057,Rio Verde-MS,Magno,84,,normal,RSSSF
+2009-0058,Comercial-MS,Marcão,42,,normal,RSSSF
+2009-0058,Pantanal,Diego,90,,normal,RSSSF
+2009-0058,Pantanal,Roger,90,2,normal,RSSSF
+2009-0059,Coxim,Amarildo,10,,normal,RSSSF
+2009-0059,União-MS,André,77,,normal,RSSSF
+2009-0060,Costa Rica EC,Diógenes,,,normal,RSSSF
+2009-0060,Costa Rica EC,Sandrinho ?,,,normal,RSSSF
+2009-0060,Costa Rica EC,?p,,,normal,RSSSF
+2009-0062,7 de Setembro-MS,Elivelton,,,normal,RSSSF
+2009-0062,7 de Setembro-MS,Fabrício,,,normal,RSSSF
+2009-0062,7 de Setembro-MS,Vágner,,,normal,RSSSF
+2009-0062,7 de Setembro-MS,Ednilson,87,,normal,RSSSF
+2009-0063,Ivinhema,Alex Cruz,,,normal,RSSSF
+2009-0063,Ivinhema,Nelsinho,,,normal,RSSSF
+2009-0072,Misto,Adriano,10,,normal,RSSSF
+2009-0072,Nova Andradina,Leandrinho,53,,normal,RSSSF
+2009-0073,Águia Negra,Murilo,23,,normal,RSSSF
+2009-0073,Águia Negra,Jeferson,43,,normal,RSSSF
+2009-0075,CENE,Gabriel,60,,normal,RSSSF
+2009-0075,CENE,Peterson,83,,normal,RSSSF
+2009-0075,CENE,Wanderson,90,,normal,RSSSF
+2009-0075,União-MS,Beto,25,,normal,RSSSF
+2009-0075,União-MS,Paulo Henrique,50,,normal,RSSSF
+2009-0076,Rio Verde-MS,Ivo,,,normal,RSSSF
+2009-0076,Rio Verde-MS,Vagner,53,,normal,RSSSF
+2009-0077,Ivinhema,Alex Cruz,,,normal,RSSSF
+2009-0077,Naviraiense,Souza,79,,normal,RSSSF
+2009-0078,Maracaju,Esquerdinha,,,normal,RSSSF
+2009-0079,Costa Rica EC,Sandro,,,normal,RSSSF
+2009-0079,Costa Rica EC,Buiu,,,normal,RSSSF
+2009-0079,Itaporã,Oliveira,,,normal,RSSSF
+2009-0079,Itaporã,Dário,,,normal,RSSSF
+2009-0079,Itaporã,Kena,,,normal,RSSSF
+2009-0080,União-MS,Paulo Henrique,,,normal,RSSSF
+2009-0080,Itaporã,Telson,,,normal,RSSSF
+2009-0082,Itaporã,Oliveira,6,,normal,RSSSF
+2009-0082,Itaporã,Oliveira,83,,normal,RSSSF
+2009-0082,Itaporã,Luis Fernando,38,,normal,RSSSF
+2009-0082,Itaporã,Kena,70,,normal,RSSSF
+2009-0082,Itaporã,Feijão,81,,normal,RSSSF
+2009-0083,Pantanal,Israel,82,,normal,RSSSF
+2009-0083,Naviraiense,Andrade,49,,normal,RSSSF
+2009-0084,Nova Andradina,Marcelo,13,,normal,RSSSF
+2009-0085,Coxim,Amarildo,45,1,normal,RSSSF
+2009-0086,União-MS,Diego Puff,14,,normal,RSSSF
+2009-0086,União-MS,Diego Puff,57,,normal,RSSSF
+2009-0086,União-MS,Alex,79,,normal,RSSSF
+2009-0086,Rio Verde-MS,Aguiar,15,,normal,RSSSF
+2009-0089,Aquidauanense,Bruno,20,,falta,RSSSF
+2009-0089,Aquidauanense,Bahiano,64,,penalti,RSSSF
+2009-0089,Naviraiense,Campanário,25,,normal,RSSSF
+2009-0089,Naviraiense,Campanário,70,,normal,RSSSF
+2009-0089,Naviraiense,Tático,43,,normal,RSSSF
+2009-0090,7 de Setembro-MS,Magno,90,2,normal,RSSSF
+2009-0091,Corumbaense,Cacalo,13,,normal,RSSSF
+2009-0091,Águia Negra,Jorginho,,,normal,RSSSF
+2009-0091,Águia Negra,Jefferson,24,,penalti,RSSSF
+2009-0093,Itaporã,Oliveira,45,,normal,RSSSF
+2009-0093,Itaporã,Oliveira,87,,normal,RSSSF
+2009-0093,Itaporã,Massei,82,,normal,RSSSF
+2009-0094,Nova Andradina,Leandrinho,9,,normal,RSSSF
+2009-0094,Nova Andradina,Wellington,72,,normal,RSSSF
+2009-0095,CENE,Wanderson,3,,normal,RSSSF
+2009-0095,CENE,Wanderson,55,,normal,RSSSF
+2009-0095,CENE,Gabriel,72,,normal,RSSSF
+2009-0095,Operário-MS,Leo,28,,normal,RSSSF
+2009-0105,Corumbaense,Chiquinho,58,,normal,RSSSF
+2009-0105,Corumbaense,Maciel,73,,normal,RSSSF
+2009-0109,Nova Andradina,Lucas,6,,normal,RSSSF
+2009-0109,Nova Andradina,Lucas,53,,normal,RSSSF
+2009-0109,Nova Andradina,Lucas,87,,normal,RSSSF
+2009-0109,Nova Andradina,Lucas,89,,normal,RSSSF
+2009-0109,Nova Andradina,Thiago Martins,64,,normal,RSSSF
+2009-0109,Rio Verde-MS,Everton,8,,normal,RSSSF
+2009-0109,Rio Verde-MS,Nilmar,26,,normal,RSSSF
+2009-0111,Costa Rica EC,Amaralzinho,10,,normal,RSSSF
+2009-0111,Costa Rica EC,Léo Maranhão,36,,normal,RSSSF
+2009-0111,Costa Rica EC,Dioghenes,70,,normal,RSSSF
+2009-0111,Coxim,Ronan,11,,normal,RSSSF
+2009-0111,Coxim,Henrique,73,,normal,RSSSF
+2009-0112,Águia Negra,Jorginho,14,,normal,RSSSF
+2009-0112,Águia Negra,Rafael Leite,57,,normal,RSSSF
+2009-0112,7 de Setembro-MS,Totô,21,,penalti,RSSSF
+2009-0113,Operário-MS,Adriano,25,,normal,RSSSF
+2009-0113,Operário-MS,Adriano Luiz,31,,normal,RSSSF
+2009-0114,Nova Andradina,Bruno,9,,normal,RSSSF
+2009-0117,Costa Rica EC,Diogenes,13,,normal,RSSSF
+2009-0124,Pantanal,Rodrigo Tanque,,,normal,RSSSF
+2009-0124,Águia Negra,Jeferson ?p,,,normal,RSSSF
+2009-0125,Naviraiense,Cristiano,38,,normal,RSSSF
+2009-0126,Costa Rica EC,André Ceará,2,,normal,RSSSF
+2009-0126,Rio Verde-MS,Magno,15,,normal,RSSSF
+2009-0128,União-MS,Diego,76,,normal,RSSSF
+2009-0128,União-MS,Vaninho,90,,normal,RSSSF
+2009-0129,Corumbaense,César,34,,penalti,RSSSF
+2009-0129,Corumbaense,Edinho,36,,normal,RSSSF
+2009-0129,Corumbaense,Niel,48,,normal,RSSSF
+2009-0129,Corumbaense,Cacalo,69,,normal,RSSSF
+2009-0129,7 de Setembro-MS,Elivelton,67,,normal,RSSSF
+2009-0131,União-MS,Paulo Henrique,60,,normal,RSSSF
+2009-0131,União-MS,Caio,80,,normal,RSSSF
+2009-0136,Corumbaense,Edinho,34,,normal,RSSSF
+2009-0136,Corumbaense,Edinho,90,,normal,RSSSF
+2009-0136,Corumbaense,Maciel,90,1,normal,RSSSF
+2009-0136,Ivinhema,Fabinho,79,,normal,RSSSF
+2009-0143,Operário-MS,Nel,25,,normal,RSSSF
+2009-0143,Operário-MS,Adrianinho,35,,normal,RSSSF
+2009-0143,Nova Andradina,Bruno,14,,normal,RSSSF
+2009-0143,Nova Andradina,Lucas,74,,normal,RSSSF
+2009-0143,Nova Andradina,Lucas,83,,normal,RSSSF
+2009-0145,Aquidauanense,Baiano,19,,normal,RSSSF
+2009-0145,Aquidauanense,Baiano,31,,normal,RSSSF
+2009-0145,Nova Andradina,Jeferson,90,1,normal,RSSSF
+2009-0147,7 de Setembro-MS,Cleberson,90,,normal,RSSSF
+2009-0147,CENE,Erik,34,,normal,RSSSF
+2009-0147,CENE,Wanderson,43,,normal,RSSSF
+2009-0149,Naviraiense,Tático,16,,normal,RSSSF
+2009-0159,Nova Andradina,Adriano,74,,contra,RSSSF
+2009-0159,Naviraiense,Cleumer,47,,normal,RSSSF
+2009-0161,Nova Andradina,Gilvan,,,normal,RSSSF
+2009-0161,Ivinhema,Wésley,,,normal,RSSSF
+2009-0161,Ivinhema,Joel,,,normal,RSSSF
+2009-0161,Ivinhema,Dionei,,,normal,RSSSF
+2009-0164,Naviraiense,Serginho,17,,normal,RSSSF
+2009-0164,Naviraiense,Campanário,58,,normal,RSSSF
+2009-0164,Naviraiense,Quintino,65,,normal,RSSSF
+2009-0164,Costa Rica EC,Diógenes,33,,penalti,RSSSF
+2009-0164,Costa Rica EC,Diógenes,45,5,penalti,RSSSF
+2009-0165,Águia Negra,Gilberto,5,,normal,RSSSF
+2009-0165,Águia Negra,Jefferson,54,,normal,RSSSF
+2009-0165,CENE,Paulão,57,,normal,RSSSF
+2009-0196,Águia Negra,Marcelinho,11,,normal,RSSSF
+2009-0196,Naviraiense,Campanario,22,,normal,RSSSF
+2009-0196,Naviraiense,Júnior Camaçari,47,,normal,RSSSF
+2009-0197,Naviraiense,Campanário,38,,penalti,RSSSF
+2009-0197,Itaporã,Massei,24,,normal,RSSSF
+2009-0198,Ivinhema,Buguinho,40,,normal,RSSSF
+2009-0198,Ivinhema,Dionei,60,,normal,RSSSF
+2009-0198,Ivinhema,Augusto,90,,normal,RSSSF
+2009-0198,Águia Negra,Carlão,11,,normal,RSSSF
+2009-0199,Itaporã,Kena,46,,normal,RSSSF
+2009-0199,Itaporã,Feijão,58,,falta,RSSSF
+2009-0200,Naviraiense,Fabão,7,,normal,RSSSF
+2009-0200,Naviraiense,Cristiano,57,,normal,RSSSF
+2009-0200,Naviraiense,Cristiano,77,,normal,RSSSF
+2009-0200,Ivinhema,Joari,36,,normal,RSSSF
+2009-0202,Águia Negra,Jorginho,90,3,normal,RSSSF
+2009-0202,Itaporã,Jéferson Feijão,79,,normal,RSSSF
+2009-0204,Ivinhema,Augusto Cesar,55,,normal,RSSSF
+2009-0204,Ivinhema,Juari,83,,normal,RSSSF
+2009-0205,Naviraiense,Camaçari,,,normal,RSSSF
+2009-0205,Águia Negra,Vanderson,,,normal,RSSSF
+2009-0206,Ivinhema,Buguinho,,,normal,RSSSF
+2009-0206,Ivinhema,Mailson,,,normal,RSSSF
+2009-0206,Itaporã,Léo,,,normal,RSSSF
+2009-0208,Ivinhema,Marquinhos,,,normal,RSSSF
+2009-0208,Naviraiense,Campanário,12,,normal,RSSSF
+2009-0208,Naviraiense,Andrade,72,,normal,RSSSF
+2010-0157,Naviraiense,Biro,39,,penalti,RSSSF
+2010-0157,Comercial-MS,Marcos Timóteo,48,,normal,RSSSF
+2010-0157,Comercial-MS,Gustavo Bianchini,53,,normal,RSSSF
+2010-0158,Comercial-MS,Memé,80,,normal,RSSSF
+2014-0001,Comercial-MS,Kaio,23,,normal,RSSSF
+2014-0001,Comercial-MS,Zé Lucas,79,,normal,RSSSF
+2014-0001,Misto,Paulo Tocantins,62,,normal,RSSSF
+2014-0002,Ivinhema,Jackson,30,,normal,RSSSF
+2014-0002,Naviraiense,Rafael Santos,19,,normal,RSSSF
+2014-0002,Naviraiense,Bruno,33,,normal,RSSSF
+2014-0002,Naviraiense,Yuri,69,,normal,RSSSF
+2014-0003,Águia Negra,Julian,,,normal,RSSSF
+2014-0004,CENE,Erick,63,,normal,RSSSF
+2014-0004,Novoperário,Agnaldo,45,1,normal,RSSSF
+2014-0005,Ubiratan,Ferreirinha,83,,normal,RSSSF
+2014-0005,7 de Setembro-MS,João,70,,normal,RSSSF
+2014-0006,Aquidauanense,Yuri,42,,normal,RSSSF
+2014-0006,Costa Rica EC,Fagner,68,,normal,RSSSF
+2014-0006,Costa Rica EC,Nino,90,,normal,RSSSF
+2014-0007,CENE,Guilherme,72,,normal,RSSSF
+2014-0008,Novoperário,Michel,83,,normal,RSSSF
+2014-0009,CENE,Naka,90,,normal,RSSSF
+2014-0010,Maracaju,Ednilson,49,,normal,RSSSF
+2014-0010,Aquidauanense,Zé Carlos,10,,normal,RSSSF
+2014-0011,URSO Mundo Novo,Léo Silva,70,,normal,RSSSF
+2014-0011,URSO Mundo Novo,Léo Silva,81,,normal,RSSSF
+2014-0011,Itaporã,Marcelo Andrade,29,,normal,RSSSF
+2014-0011,Itaporã,Marcelo Pereira,48,,normal,RSSSF
+2014-0012,Ubiratan,Rodrigo,9,,normal,RSSSF
+2014-0012,Ubiratan,Alex Cruz,19,,normal,RSSSF
+2014-0012,Ubiratan,Léo,53,,normal,RSSSF
+2014-0013,Águia Negra,Vitor Hugo,28,,normal,RSSSF
+2014-0013,Águia Negra,Julian,65,,normal,RSSSF
+2014-0013,Águia Negra,Leandro Branco,69,,normal,RSSSF
+2014-0016,Comercial-MS,Kaio,37,,normal,RSSSF
+2014-0016,Comercial-MS,Dudu Lima,58,,normal,RSSSF
+2014-0016,Comercial-MS,Dudu Lima,72,,normal,RSSSF
+2014-0016,Comercial-MS,Biro Biro,88,,normal,RSSSF
+2014-0017,Ivinhema,Tarcisio,35,,normal,RSSSF
+2014-0017,Ivinhema,Luis Miguel,60,,penalti,RSSSF
+2014-0017,Ivinhema,Luis Miguel,70,,normal,RSSSF
+2014-0017,URSO Mundo Novo,Mandagua,20,,normal,RSSSF
+2014-0018,CENE,Dubinha,6,,normal,RSSSF
+2014-0018,CENE,Júlio César,26,,normal,RSSSF
+2014-0018,CENE,Cafu,63,,normal,RSSSF
+2014-0018,CENE,Guilherme,77,,normal,RSSSF
+2014-0018,Maracaju,Maílson,90,2,normal,RSSSF
+2014-0019,7 de Setembro-MS,João Leonardo,45,,normal,RSSSF
+2014-0019,7 de Setembro-MS,João Leonardo,88,,normal,RSSSF
+2014-0019,7 de Setembro-MS,Wesley,53,,normal,RSSSF
+2014-0019,Águia Negra,Willian Leal,3,,normal,RSSSF
+2014-0019,Águia Negra,Tiago Moura,71,,normal,RSSSF
+2014-0019,Águia Negra,Prates,90,2,normal,RSSSF
+2014-0020,Aquidauanense,Zé Carlos,55,,normal,RSSSF
+2014-0020,CENE,Eduardo Sapinho,66,,normal,RSSSF
+2014-0021,Maracaju,Maílson,35,,normal,RSSSF
+2014-0021,Maracaju,Andrinho,90,8,normal,RSSSF
+2014-0021,Comercial-MS,Willians,75,,normal,RSSSF
+2014-0022,Ubiratan,Léo,5,,normal,RSSSF
+2014-0022,Ubiratan,Motta,30,,normal,RSSSF
+2014-0022,Ubiratan,Joel,52,,normal,RSSSF
+2014-0022,Ubiratan,Rincón,79,,normal,RSSSF
+2014-0023,7 de Setembro-MS,João Leonardo,47,,normal,RSSSF
+2014-0024,Costa Rica EC,Thales,33,,normal,RSSSF
+2014-0024,Costa Rica EC,Buiu,44,,normal,RSSSF
+2014-0024,Costa Rica EC,Fabinho,59,,normal,RSSSF
+2014-0024,Costa Rica EC,Fabinho,87,,normal,RSSSF
+2014-0024,Misto,Valdir,68,,normal,RSSSF
+2014-0025,Itaporã,Leno,11,,normal,RSSSF
+2014-0025,Naviraiense,Kéverson,42,,normal,RSSSF
+2014-0025,Naviraiense,Thiaguinho,45,,normal,RSSSF
+2014-0025,Naviraiense,Pablo,81,,normal,RSSSF
+2014-0027,Misto,Edinho,25,,normal,RSSSF
+2014-0027,Misto,Valdir,88,,normal,RSSSF
+2014-0028,Ubiratan,Alê,62,,normal,RSSSF
+2014-0028,Ubiratan,Alê,90,3,normal,RSSSF
+2014-0029,Comercial-MS,Rincón,25,,normal,RSSSF
+2014-0029,Comercial-MS,Dudu Lima,50,,normal,RSSSF
+2014-0029,Aquidauanense,Rafinha,90,2,normal,RSSSF
+2014-0030,Novoperário,Jeferson,3,,normal,RSSSF
+2014-0030,Novoperário,Jaime,78,,normal,RSSSF
+2014-0030,Costa Rica EC,Buiu,41,,normal,RSSSF
+2014-0030,Costa Rica EC,Sandrinho,61,,normal,RSSSF
+2014-0031,7 de Setembro-MS,Jô,41,,normal,RSSSF
+2014-0031,7 de Setembro-MS,Rocha,57,,normal,RSSSF
+2014-0031,Itaporã,Sadan,38,,normal,RSSSF
+2014-0031,Itaporã,Tom,72,,normal,RSSSF
+2014-0031,Itaporã,Leno,90,1,normal,RSSSF
+2014-0032,Novoperário,Adrian,60,,normal,RSSSF
+2014-0033,Costa Rica EC,Anderson,18,,normal,RSSSF
+2014-0033,Costa Rica EC,Thales,43,,normal,RSSSF
+2014-0034,Naviraiense,Thiaguinho,10,,normal,RSSSF
+2014-0034,Naviraiense,Renan,42,,normal,RSSSF
+2014-0034,Naviraiense,Renan,81,,normal,RSSSF
+2014-0035,Misto,Bruno,67,,normal,RSSSF
+2014-0035,Misto,Tatico,81,,normal,RSSSF
+2014-0035,CENE,Guilherme,29,,normal,RSSSF
+2014-0035,CENE,Guilherme,84,,normal,RSSSF
+2014-0036,7 de Setembro-MS,Joad,89,,normal,RSSSF
+2014-0036,Ivinhema,Luis Miguel,11,,normal,RSSSF
+2014-0036,Ivinhema,Jackson,53,,normal,RSSSF
+2014-0037,Itaporã,Leno,24,,normal,RSSSF
+2014-0037,Itaporã,Índio,86,,normal,RSSSF
+2014-0037,Águia Negra,Vitor Hugo,15,,normal,RSSSF
+2014-0037,Águia Negra,Marcelo Braz,45,,normal,RSSSF
+2014-0038,Maracaju,Maílson,40,,normal,RSSSF
+2014-0038,Novoperário,Agnaldo,26,,normal,RSSSF
+2014-0040,Águia Negra,Julian,68,,normal,RSSSF
+2014-0041,Aquidauanense,Robson,55,,normal,RSSSF
+2014-0041,Misto,Tatico,28,,normal,RSSSF
+2014-0042,Ivinhema,Luiz,4,,normal,RSSSF
+2014-0042,Ivinhema,Luiz,33,,normal,RSSSF
+2014-0042,Itaporã,Leno,90,1,normal,RSSSF
+2014-0043,Misto,Tatico,48,,normal,RSSSF
+2014-0043,Comercial-MS,Miller,7,,normal,RSSSF
+2014-0044,Costa Rica EC,Sandrinho,65,,normal,RSSSF
+2014-0044,Costa Rica EC,Sandrinho,74,,normal,RSSSF
+2014-0045,Ubiratan,Buru,17,,normal,RSSSF
+2014-0045,Ubiratan,Rodrigo,55,,normal,RSSSF
+2014-0045,Ubiratan,Rincón,62,,normal,RSSSF
+2014-0045,Ubiratan,Juninho,77,,normal,RSSSF
+2014-0045,Ubiratan,Juninho,88,,normal,RSSSF
+2014-0047,Naviraiense,Rafael Tufa,55,,normal,RSSSF
+2014-0047,Naviraiense,Bruno,76,,normal,RSSSF
+2014-0048,Águia Negra,Leandro Branco,46,,normal,RSSSF
+2014-0048,Águia Negra,Jefinho,53,,normal,RSSSF
+2014-0049,CENE,Dubinha,20,,normal,RSSSF
+2014-0049,Costa Rica EC,Aílton,26,,normal,RSSSF
+2014-0049,Costa Rica EC,Thales,30,,normal,RSSSF
+2014-0050,Ivinhema,Luis Miguel,48,,normal,RSSSF
+2014-0050,Ivinhema,Igor Pimentel,53,,normal,RSSSF
+2014-0052,Aquidauanense,José Carlos,31,,normal,RSSSF
+2014-0052,Aquidauanense,Rafinha,51,,normal,RSSSF
+2014-0052,Aquidauanense,Bruno,57,,normal,RSSSF
+2014-0052,Aquidauanense,Bruno,63,,normal,RSSSF
+2014-0052,Maracaju,Marco Aurélio,58,,normal,RSSSF
+2014-0053,Ubiratan,Rodrigo,46,,normal,RSSSF
+2014-0053,Naviraiense,Elcinho,29,,normal,RSSSF
+2014-0053,Naviraiense,Renan Carioca,76,,normal,RSSSF
+2014-0054,Novoperário,Jeferson,4,,normal,RSSSF
+2014-0054,Novoperário,Michel,28,,normal,RSSSF
+2014-0054,Novoperário,Michel,71,,normal,RSSSF
+2014-0054,Novoperário,Agnaldo,48,,normal,RSSSF
+2014-0055,Ubiratan,Eltinho,2,,normal,RSSSF
+2014-0055,Ubiratan,Eltinho,80,,normal,RSSSF
+2014-0055,Ubiratan,Juninho,37,,normal,RSSSF
+2014-0056,CENE,Guilherme,62,,normal,RSSSF
+2014-0057,URSO Mundo Novo,Carlos Henrique,26,,normal,RSSSF
+2014-0057,URSO Mundo Novo,Léo Silva,55,,normal,RSSSF
+2014-0057,Ivinhema,Rafinha,73,,normal,RSSSF
+2014-0058,Novoperário,Pedro,50,,normal,RSSSF
+2014-0058,Novoperário,Tom,82,,normal,RSSSF
+2014-0058,Misto,Clemio,67,,normal,RSSSF
+2014-0058,Misto,Caio,85,,normal,RSSSF
+2014-0059,Costa Rica EC,Thales,37,,normal,RSSSF
+2014-0059,Comercial-MS,Anderson,87,,normal,RSSSF
+2014-0061,CENE,Eduardo,37,,normal,RSSSF
+2014-0061,CENE,Dubinha,61,,normal,RSSSF
+2014-0061,CENE,Cafu,90,1,normal,RSSSF
+2014-0061,Aquidauanense,Michel,13,,normal,RSSSF
+2014-0062,Costa Rica EC,Thales,50,,normal,RSSSF
+2014-0063,Comercial-MS,Biro Biro,34,,normal,RSSSF
+2014-0063,Comercial-MS,Willians,90,4,normal,RSSSF
+2014-0063,Maracaju,Andrinho,28,,normal,RSSSF
+2014-0063,Maracaju,Rafael,54,,normal,RSSSF
+2014-0064,7 de Setembro-MS,Willians,17,,normal,RSSSF
+2014-0064,7 de Setembro-MS,Willians,89,,normal,RSSSF
+2014-0064,URSO Mundo Novo,Léo Silva,39,,normal,RSSSF
+2014-0064,URSO Mundo Novo,Batata,70,,normal,RSSSF
+2014-0065,Naviraiense,Rafael,49,,normal,RSSSF
+2014-0066,Ivinhema,Renato Silva,68,,normal,RSSSF
+2014-0066,Ubiratan,Esteves,28,,contra,RSSSF
+2014-0067,Aquidauanense,Claudio,17,,normal,RSSSF
+2014-0067,Aquidauanense,Bruno,50,,normal,RSSSF
+2014-0067,Aquidauanense,José Carlos,88,,penalti,RSSSF
+2014-0067,Comercial-MS,Biro Biro,37,,normal,RSSSF
+2014-0068,7 de Setembro-MS,Willians,19,,normal,RSSSF
+2014-0068,7 de Setembro-MS,Jô,45,,normal,RSSSF
+2014-0069,URSO Mundo Novo,Léo Silva,81,,normal,RSSSF
+2014-0069,Ubiratan,Alê,20,,normal,RSSSF
+2014-0069,Ubiratan,Alê,59,,normal,RSSSF
+2014-0070,Maracaju,Rafael,41,,normal,RSSSF
+2014-0070,Maracaju,Deivid,50,,normal,RSSSF
+2014-0070,Maracaju,Maílson,90,,normal,RSSSF
+2014-0070,Misto,Nilton,25,,normal,RSSSF
+2014-0070,Misto,Kaue,65,,normal,RSSSF
+2014-0071,Costa Rica EC,Jhonny,26,,normal,RSSSF
+2014-0071,Costa Rica EC,Thales,45,,normal,RSSSF
+2014-0071,Costa Rica EC,Thales,47,,normal,RSSSF
+2014-0071,Costa Rica EC,Lino,90,1,normal,RSSSF
+2014-0072,Naviraiense,Thiaguinho,38,,normal,RSSSF
+2014-0072,Naviraiense,Thiaguinho,54,,normal,RSSSF
+2014-0072,Águia Negra,Abimael,7,,normal,RSSSF
+2014-0072,Águia Negra,Abimael,50,,normal,RSSSF
+2014-0072,Águia Negra,Valdinei,88,,normal,RSSSF
+2014-0073,Maracaju,Deivid,7,,normal,RSSSF
+2014-0073,Maracaju,Rafael,9,,normal,RSSSF
+2014-0073,Costa Rica EC,Felipe,1,,normal,RSSSF
+2014-0073,Costa Rica EC,Willian Costa,43,,normal,RSSSF
+2014-0074,Naviraiense,Rafael Tufa,26,,normal,RSSSF
+2014-0074,Naviraiense,Uélison Santana,35,,normal,RSSSF
+2014-0074,Naviraiense,Thomas,47,,normal,RSSSF
+2014-0074,Naviraiense,Paulo Sérgio,80,,normal,RSSSF
+2014-0075,Águia Negra,Leandro Branco,14,,normal,RSSSF
+2014-0075,Águia Negra,Vit,53,,normal,RSSSF
+2014-0076,CENE,Guilherme,36,,normal,RSSSF
+2014-0076,CENE,Guilherme,80,,normal,RSSSF
+2014-0076,CENE,Dubinha,74,,normal,RSSSF
+2014-0076,Misto,Bruno,75,,normal,RSSSF
+2014-0077,Novoperário,Michel,83,,normal,RSSSF
+2014-0077,Novoperário,Fabrício,89,,normal,RSSSF
+2014-0078,Ivinhema,Neto,81,,normal,RSSSF
+2014-0078,7 de Setembro-MS,Felipe,69,,normal,RSSSF
+2014-0078,7 de Setembro-MS,William,90,4,normal,RSSSF
+2014-0079,Novoperário,Michel,3,,normal,RSSSF
+2014-0079,Novoperário,Rafael Ricardo,36,,normal,RSSSF
+2014-0079,Novoperário,Cláudio,56,,normal,RSSSF
+2014-0079,Novoperário,Adrian,62,,normal,RSSSF
+2014-0079,Novoperário,Pedro,75,,normal,RSSSF
+2014-0079,Novoperário,Pedro,84,,normal,RSSSF
+2014-0080,Águia Negra,Rafael Costa,24,,normal,RSSSF
+2014-0081,Comercial-MS,Biro Biro,79,,normal,RSSSF
+2014-0081,CENE,Naka,39,,normal,RSSSF
+2014-0082,Misto,Nilton,51,,normal,RSSSF
+2014-0082,Misto,Nilton,68,,normal,RSSSF
+2014-0082,Misto,Nilton,86,,normal,RSSSF
+2014-0082,Aquidauanense,Zé Carlos,34,,normal,RSSSF
+2014-0083,7 de Setembro-MS,William,30,,normal,RSSSF
+2014-0083,7 de Setembro-MS,Marcelo,90,,normal,RSSSF
+2014-0083,Naviraiense,Thiaguinho,4,,normal,RSSSF
+2014-0083,Naviraiense,Thiaguinho,88,,normal,RSSSF
+2014-0083,Naviraiense,Thiaguinho,90,1,normal,RSSSF
+2014-0084,Ivinhema,Edu Sales,9,,normal,RSSSF
+2014-0084,Ivinhema,Edu Sales,30,,normal,RSSSF
+2014-0084,Ivinhema,Edu Sales,86,,normal,RSSSF
+2014-0084,Ivinhema,Luis Miguel,23,,normal,RSSSF
+2014-0084,Ivinhema,Agnaldo,24,,normal,RSSSF
+2014-0084,Ivinhema,Agnaldo,29,,normal,RSSSF
+2014-0084,Ivinhema,Ribeiro,34,,normal,RSSSF
+2014-0084,Ivinhema,Ribeiro,79,,normal,RSSSF
+2014-0084,Ivinhema,Luiz,89,,normal,RSSSF
+2014-0085,Misto,Andradina,33,,normal,RSSSF
+2014-0085,Naviraiense,Elcinho,84,,normal,RSSSF
+2014-0086,Águia Negra,Leandro Branco,43,,normal,RSSSF
+2014-0086,Águia Negra,Marcelo Braz,45,,normal,RSSSF
+2014-0087,CENE,Marcelo Tevez,4,,normal,RSSSF
+2014-0087,CENE,Dubinha,45,1,normal,RSSSF
+2014-0087,CENE,Guilherme,70,,normal,RSSSF
+2014-0088,Ivinhema,Renato Oliveira,19,,normal,RSSSF
+2014-0088,Ivinhema,Edu Sales,49,,normal,RSSSF
+2014-0088,Costa Rica EC,Fabinho,31,,normal,RSSSF
+2014-0089,CENE,Guilherme,18,,normal,RSSSF
+2014-0089,CENE,Baiano,30,,normal,RSSSF
+2014-0090,Ivinhema,Edu Sales,4,,normal,RSSSF
+2014-0091,Naviraiense,Renan,45,1,normal,RSSSF
+2014-0091,Naviraiense,Elcinho,49,,normal,RSSSF
+2014-0091,Misto,Bruno,81,,normal,RSSSF
+2014-0091,Misto,Bruno,85,,normal,RSSSF
+2014-0092,Águia Negra,Alex,13,,normal,RSSSF
+2014-0092,Águia Negra,Alex,15,,normal,RSSSF
+2014-0094,CENE,Dubinha,55,,normal,RSSSF
+2014-0095,CENE,Cafu,23,,normal,RSSSF
+2014-0095,CENE,Michael,68,,normal,RSSSF
+2014-0095,CENE,Guilherme,78,,normal,RSSSF
+2014-0095,Naviraiense,Thiaguinho,40,,penalti,RSSSF
+2014-0095,Naviraiense,Bruno,90,,normal,RSSSF
+2014-0097,Águia Negra,Tiago Moura,10,,normal,RSSSF
+2014-0097,Águia Negra,Leandro Branco,59,,normal,RSSSF
+2014-0097,CENE,Baiano,75,,normal,RSSSF
+2014-0098,CENE,Maycon,31,,normal,RSSSF
+2014-0098,CENE,Maycon,53,,normal,RSSSF
+2015-0001,Ubiratan,Ferreirinha,1,,normal,RSSSF
+2015-0001,Ubiratan,Thiago Felipe,54,,normal,RSSSF
+2015-0001,7 de Setembro-MS,Daniel Oliveira,60,,normal,RSSSF
+2015-0001,7 de Setembro-MS,Mineiro,66,,normal,RSSSF
+2015-0002,Corumbaense,Jackson,48,,normal,RSSSF
+2015-0003,Águia Negra,Junior Borracha,84,,normal,RSSSF
+2015-0003,7 de Setembro-MS,Matozinho,2,,normal,RSSSF
+2015-0003,7 de Setembro-MS,João Leandro,69,,penalti,RSSSF
+2015-0003,7 de Setembro-MS,Fabryzzio,82,,normal,RSSSF
+2015-0003,7 de Setembro-MS,Mineiro,87,,normal,RSSSF
+2015-0004,Naviraiense,Thales,29,,normal,RSSSF
+2015-0004,Naviraiense,Thales,54,,penalti,RSSSF
+2015-0006,Ubiratan,Pavão,87,,normal,RSSSF
+2015-0007,7 de Setembro-MS,Artur,80,,normal,RSSSF
+2015-0008,7 de Setembro-MS,Artur,54,,normal,RSSSF
+2015-0008,Águia Negra,Alex Faria,57,,normal,RSSSF
+2015-0009,7 de Setembro-MS,Júlio César,14,,normal,RSSSF
+2015-0009,7 de Setembro-MS,Daniel Oliveira,65,,normal,RSSSF
+2015-0009,Naviraiense,Sadan,74,,normal,RSSSF
+2015-0009,Naviraiense,Jhonatan,79,,normal,RSSSF
+2015-0010,Ivinhema,Carlos Junior,22,,normal,RSSSF
+2015-0010,Ivinhema,Carlos Junior,39,,normal,RSSSF
+2015-0010,Ivinhema,Natan,24,,normal,RSSSF
+2015-0010,Ivinhema,Aguinaldo,48,,normal,RSSSF
+2015-0010,7 de Setembro-MS,Mineiro,57,,normal,RSSSF
+2015-0012,Misto,Éder Paulista,83,,normal,RSSSF
+2015-0014,Novoperário,Edil,48,,normal,RSSSF
+2015-0014,SERC,Michel,65,,normal,RSSSF
+2015-0015,Costa Rica EC,Wesley,18,,normal,RSSSF
+2015-0015,Costa Rica EC,Wesley,85,,normal,RSSSF
+2015-0015,Costa Rica EC,Elton,49,,normal,RSSSF
+2015-0015,Costa Rica EC,Elton,71,,normal,RSSSF
+2015-0015,Costa Rica EC,Valtinho,67,,normal,RSSSF
+2015-0016,CENE,Lenon,9,,normal,RSSSF
+2015-0016,Comercial-MS,Rodolfo,19,,normal,RSSSF
+2015-0016,Comercial-MS,Erick,42,,normal,RSSSF
+2015-0017,Comercial-MS,Jeferson Tanque,61,,normal,RSSSF
+2015-0017,Comercial-MS,Erick,79,,normal,RSSSF
+2015-0018,Costa Rica EC,Fabão/OG,,,normal,RSSSF
+2015-0018,Costa Rica EC,Índio,18,,normal,RSSSF
+2015-0018,Costa Rica EC,Elton,59,,normal,RSSSF
+2015-0018,Costa Rica EC,Marcelinho,74,,normal,RSSSF
+2015-0018,Costa Rica EC,Anderson,80,,normal,RSSSF
+2015-0018,SERC,Michel,1,,normal,RSSSF
+2015-0018,SERC,Michel,26,,normal,RSSSF
+2015-0018,SERC,Gustavo,43,,normal,RSSSF
+2015-0018,SERC,Rafinha,65,,normal,RSSSF
+2015-0019,Novoperário,Tom,10,,normal,RSSSF
+2015-0019,Novoperário,Ricardo,25,,normal,RSSSF
+2015-0019,Novoperário,Jonathan,53,,normal,RSSSF
+2015-0019,Novoperário,Jonathan,66,,normal,RSSSF
+2015-0019,Novoperário,Serginho,87,,normal,RSSSF
+2015-0019,CENE,Coruja,32,,normal,RSSSF
+2015-0020,Misto,Éder Paulista,28,,penalti,RSSSF
+2015-0020,Misto,Pacaembu,57,,normal,RSSSF
+2015-0020,CENE,Andrade,15,,normal,RSSSF
+2015-0021,SERC,Leonel,32,,normal,RSSSF
+2015-0021,SERC,Aguiar,57,,normal,RSSSF
+2015-0022,Costa Rica EC,Wesley,28,,normal,RSSSF
+2015-0022,Costa Rica EC,Valtinho,40,,normal,RSSSF
+2015-0023,CENE,Coruja,67,,normal,RSSSF
+2015-0023,CENE,Saulo,81,,normal,RSSSF
+2015-0023,SERC,Michel,59,,normal,RSSSF
+2015-0023,SERC,Michel,90,1,normal,RSSSF
+2015-0024,Novoperário,Cláudio Pelé,29,,normal,RSSSF
+2015-0024,Novoperário,Ricardo,58,,normal,RSSSF
+2015-0024,Novoperário,Andrinho,67,,normal,RSSSF
+2015-0025,Comercial-MS,Jeferson Tanque,24,,normal,RSSSF
+2015-0025,Costa Rica EC,Danilo,14,,normal,RSSSF
+2015-0025,Costa Rica EC,Elton,68,,normal,RSSSF
+2015-0026,CENE,Igor,38,,normal,RSSSF
+2015-0026,CENE,Coruja,64,,normal,RSSSF
+2015-0026,Costa Rica EC,Wesley,21,,normal,RSSSF
+2015-0026,Costa Rica EC,Adaílton,90,3,normal,RSSSF
+2015-0027,SERC,Wellington,46,,normal,RSSSF
+2015-0027,SERC,Trindade,73,,normal,RSSSF
+2015-0027,SERC,Kanu,90,1,normal,RSSSF
+2015-0028,Novoperário,Wallace,14,,normal,RSSSF
+2015-0028,Novoperário,Jonathan,29,,normal,RSSSF
+2015-0028,Novoperário,Jonathan,49,,normal,RSSSF
+2015-0028,Novoperário,Serginho,87,,normal,RSSSF
+2015-0029,SERC,Michel,7,,normal,RSSSF
+2015-0029,SERC,Michel,33,,normal,RSSSF
+2015-0029,Novoperário,Joãozinho,19,,normal,RSSSF
+2015-0029,Novoperário,Edil,61,,normal,RSSSF
+2015-0030,Comercial-MS,Rodolfo,18,,normal,RSSSF
+2015-0030,Comercial-MS,Rodolfo,85,,normal,RSSSF
+2015-0030,CENE,Tévez,6,,normal,RSSSF
+2015-0031,Costa Rica EC,Maicon,35,,normal,RSSSF
+2015-0031,Misto,Marquinhos,51,,normal,RSSSF
+2015-0032,CENE,Igor,14,,normal,RSSSF
+2015-0033,Misto,Tatico,18,,normal,RSSSF
+2015-0033,Misto,Alan,76,,normal,RSSSF
+2015-0034,SERC,Pantaleão,55,,normal,RSSSF
+2015-0034,SERC,Leonel,70,,normal,RSSSF
+2015-0034,SERC,Rafinha,85,,normal,RSSSF
+2015-0036,SERC,Léo,40,,normal,RSSSF
+2015-0036,SERC,Kanu,64,,normal,RSSSF
+2015-0037,Novoperário,Jonathan,55,,normal,RSSSF
+2015-0037,Costa Rica EC,Léo Fernandes,9,,normal,RSSSF
+2015-0037,Costa Rica EC,Elton,40,,normal,RSSSF
+2015-0038,SERC,Rafinha,21,,normal,RSSSF
+2015-0038,SERC,Gustavo,90,2,penalti,RSSSF
+2015-0038,SERC,Rafael,90,4,normal,RSSSF
+2015-0038,CENE,Tévez,3,,penalti,RSSSF
+2015-0038,CENE,Tévez,58,,penalti,RSSSF
+2015-0039,Costa Rica EC,Buiu,65,,normal,RSSSF
+2015-0039,Comercial-MS,Danilo,45,1,normal,RSSSF
+2015-0039,Comercial-MS,Jeferson Tanque,68,,normal,RSSSF
+2015-0040,Novoperário,Tom,63,,normal,RSSSF
+2015-0040,Novoperário,João Luiz,79,,normal,RSSSF
+2015-0041,Corumbaense,Jackson,83,,normal,RSSSF
+2015-0041,Águia Negra,Preto,21,,normal,RSSSF
+2015-0041,Águia Negra,Alex Faria,90,4,normal,RSSSF
+2015-0042,Naviraiense,Peu,61,,normal,RSSSF
+2015-0042,Ivinhema,Carlos Junior,4,,normal,RSSSF
+2015-0043,Ivinhema,Carlos Junior,52,,normal,RSSSF
+2015-0043,Ivinhema,Jaime,55,,normal,RSSSF
+2015-0043,Ivinhema,Lucas Tocantins,90,,normal,RSSSF
+2015-0044,Águia Negra,Tite,34,,normal,RSSSF
+2015-0044,Naviraiense,Gilmar,42,,normal,RSSSF
+2015-0044,Naviraiense,Jhonatan,45,2,normal,RSSSF
+2015-0044,Naviraiense,Thales,45,4,normal,RSSSF
+2015-0045,Corumbaense,Vitor,90,2,normal,RSSSF
+2015-0045,Ivinhema,Carlos Junior,42,,normal,RSSSF
+2015-0046,Naviraiense,Dinho,2,,normal,RSSSF
+2015-0046,Naviraiense,Thales,31,,normal,RSSSF
+2015-0047,Ubiratan,Thiaguinho,32,,normal,RSSSF
+2015-0047,Ubiratan,Oliveira,67,,normal,RSSSF
+2015-0047,Corumbaense,Amarildo,9,,normal,RSSSF
+2015-0047,Corumbaense,Amarildo,35,,normal,RSSSF
+2015-0048,Ivinhema,Carlos Junior,22,,normal,RSSSF
+2015-0048,Ivinhema,Jaime,44,,normal,RSSSF
+2015-0048,Águia Negra,Thiago Moura,33,,normal,RSSSF
+2015-0048,Águia Negra,Renan,49,,normal,RSSSF
+2015-0048,Águia Negra,Preto,58,,normal,RSSSF
+2015-0048,Águia Negra,Jhony,77,,normal,RSSSF
+2015-0049,Corumbaense,Amarildo,1,,normal,RSSSF
+2015-0050,Águia Negra,Preto,46,,normal,RSSSF
+2015-0050,Águia Negra,Preto,75,,normal,RSSSF
+2015-0050,Águia Negra,Preto,90,,normal,RSSSF
+2015-0050,Ubiratan,Thiaguinho,5,,normal,RSSSF
+2015-0050,Ubiratan,Pavão,73,,normal,RSSSF
+2015-0051,Águia Negra,Jhony,52,,normal,RSSSF
+2015-0051,Águia Negra,Renan,90,1,normal,RSSSF
+2015-0051,Corumbaense,Amarildo,6,,normal,RSSSF
+2015-0053,Águia Negra,Thiago Moura,16,,normal,RSSSF
+2015-0053,Águia Negra,Leandro Branco,50,,normal,RSSSF
+2015-0054,Ivinhema,Aguinaldo,49,,normal,RSSSF
+2015-0054,Ivinhema,Carlos Junior,67,,normal,RSSSF
+2015-0054,Ivinhema,Lucas Tocantins,70,,normal,RSSSF
+2015-0055,Naviraiense,Jhonatan,42,,normal,RSSSF
+2015-0055,Naviraiense,Sadan,49,,normal,RSSSF
+2015-0055,Ubiratan,Thiaguinho,28,,penalti,RSSSF
+2015-0055,Ubiratan,Thiaguinho,33,,normal,RSSSF
+2015-0055,Ubiratan,Thiago Felipe,87,,normal,RSSSF
+2015-0057,Corumbaense,Keverson,61,,normal,RSSSF
+2015-0057,Corumbaense,Tuia,90,2,normal,RSSSF
+2015-0058,Águia Negra,Leandro Branco,10,,normal,RSSSF
+2015-0058,Ivinhema,Igor Pimentel,6,,normal,RSSSF
+2015-0059,Águia Negra,Preto,74,,normal,RSSSF
+2015-0059,Águia Negra,Preto,80,,normal,RSSSF
+2015-0060,Naviraiense,Vitor,9,,normal,RSSSF
+2015-0060,Naviraiense,Vitor,48,,normal,RSSSF
+2015-0060,Naviraiense,Sadan,18,,normal,RSSSF
+2015-0060,Corumbaense,Amarildo,84,,normal,RSSSF
+2015-0060,Corumbaense,Neto,87,,normal,RSSSF
+2015-0060,Corumbaense,Keverson,90,3,normal,RSSSF
+2015-0061,Comercial-MS,Rodolfo,39,,normal,RSSSF
+2015-0061,Comercial-MS,Rodolfo,72,,normal,RSSSF
+2015-0062,Corumbaense,Keverson,62,,normal,RSSSF
+2015-0062,Corumbaense,Tuia,65,,normal,RSSSF
+2015-0062,SERC,Kanu,73,,normal,RSSSF
+2015-0063,Naviraiense,Peu,57,,normal,RSSSF
+2015-0063,Costa Rica EC,Elton,64,,normal,RSSSF
+2015-0064,Ivinhema,Aguinaldo,26,,normal,RSSSF
+2015-0064,Ivinhema,Diego,59,,normal,RSSSF
+2015-0065,Ivinhema,Lucas,44,,contra,RSSSF
+2015-0065,Ivinhema,Diego,42,,normal,RSSSF
+2015-0065,Ivinhema,Natan,61,,normal,RSSSF
+2015-0066,SERC,Pantaleão,7,,normal,RSSSF
+2015-0066,SERC,Kanu,79,,normal,RSSSF
+2015-0066,Corumbaense,Hugo,4,,normal,RSSSF
+2015-0066,Corumbaense,Jullyan,29,,normal,RSSSF
+2015-0066,Corumbaense,Jullyan,51,,normal,RSSSF
+2015-0067,Naviraiense,Técio,79,,normal,RSSSF
+2015-0068,Águia Negra,Preto,39,,normal,RSSSF
+2015-0068,Águia Negra,Alex Faria,54,,normal,RSSSF
+2015-0068,Águia Negra,Renan,90,2,normal,RSSSF
+2015-0068,Comercial-MS,Vambaste,61,,normal,RSSSF
+2015-0068,Comercial-MS,Jeferson Tanque,90,,penalti,RSSSF
+2015-0069,Corumbaense,Amarildo,29,,normal,RSSSF
+2015-0069,Ivinhema,Igor Pimentel,6,,normal,RSSSF
+2015-0070,Comercial-MS,Rafael,90,3,normal,RSSSF
+2015-0070,Naviraiense,Jhonatan,69,,normal,RSSSF
+2015-0071,Ivinhema,Igor Pimentel,21,,normal,RSSSF
+2015-0071,Ivinhema,Jaime,27,,normal,RSSSF
+2015-0072,Naviraiense,Sadan,13,,normal,RSSSF
+2015-0072,Naviraiense,Sadan,73,,penalti,RSSSF
+2015-0072,Comercial-MS,Jhonatan,20,,contra,RSSSF
+2015-0072,Comercial-MS,Jeferson Tanque,54,,normal,RSSSF
+2015-0072,Comercial-MS,Erick,59,,normal,RSSSF
+2015-0074,Ivinhema,Carlos Junior,45,,penalti,RSSSF
+2015-0074,Ivinhema,Aguinaldo,65,,normal,RSSSF
+2015-0074,Comercial-MS,Jeferson Tanque,28,,normal,RSSSF
+2015-0074,Comercial-MS,Jeferson Paulista,57,,normal,RSSSF
+2015-0074,Comercial-MS,Rodolfo,90,2,penalti,RSSSF
+2016-0001,Comercial-MS,Matheus Dulcídio,26,,normal,RSSSF
+2016-0001,Novoperário,Tocantins,75,,normal,RSSSF
+2016-0002,Operário-MS,Willian,18,,normal,RSSSF
+2016-0002,Operário-MS,Luberto,73,,normal,RSSSF
+2016-0003,Costa Rica EC,Samir,15,,normal,RSSSF
+2016-0003,Costa Rica EC,Vinícius,57,,normal,RSSSF
+2016-0003,Costa Rica EC,Vinícius,81,,normal,RSSSF
+2016-0003,Costa Rica EC,Sadan,84,,normal,RSSSF
+2016-0004,Misto,Régis,73,,normal,RSSSF
+2016-0004,Costa Rica EC,Casimiro,58,,normal,RSSSF
+2016-0004,Costa Rica EC,Sadan,90,1,normal,RSSSF
+2016-0005,Novoperário,João Paulo,40,,normal,RSSSF
+2016-0005,Novoperário,Rodrigo Marcelino,56,,normal,RSSSF
+2016-0005,Operário-MS,Rodrigo Gral,20,,normal,RSSSF
+2016-0005,Operário-MS,Araújo,80,,normal,RSSSF
+2016-0007,Comercial-MS,Aloísio Chulapa,29,,normal,RSSSF
+2016-0007,Comercial-MS,Matheus Dulcídio,68,,normal,RSSSF
+2016-0008,Operário-MS,Rodrigo Gral,26,,normal,RSSSF
+2016-0009,Novoperário,Wagner,10,,normal,RSSSF
+2016-0009,Novoperário,Soares,18,,normal,RSSSF
+2016-0009,Novoperário,Rodrigo Marcelino,66,,normal,RSSSF
+2016-0009,SERC,Bismaque,49,,normal,RSSSF
+2016-0010,Misto,Romário,21,,normal,RSSSF
+2016-0010,SERC,Mailson,7,,normal,RSSSF
+2016-0011,Operário-MS,Rodrigo Gral,71,,normal,RSSSF
+2016-0011,Comercial-MS,Aloísio Chulapa,14,,normal,RSSSF
+2016-0012,Costa Rica EC,Edilsinho,5,,normal,RSSSF
+2016-0012,Novoperário,Lucas Alves,64,,normal,RSSSF
+2016-0013,Misto,Maílson,13,,normal,RSSSF
+2016-0013,Misto,Augusto,23,,normal,RSSSF
+2016-0014,SERC,Guilherme,24,,normal,RSSSF
+2016-0014,Operário-MS,Caíque,79,,normal,RSSSF
+2016-0014,Operário-MS,Luís Jorge,82,,normal,RSSSF
+2016-0015,Comercial-MS,Watthimen,3,,normal,RSSSF
+2016-0015,Costa Rica EC,Sadan,65,,normal,RSSSF
+2016-0015,Costa Rica EC,Michel,71,,normal,RSSSF
+2016-0016,SERC,Aguiar,33,,normal,RSSSF
+2016-0016,SERC,Maílson,64,,normal,RSSSF
+2016-0016,Costa Rica EC,Sadan,18,,normal,RSSSF
+2016-0017,Comercial-MS,Lucas Guma,17,,normal,RSSSF
+2016-0017,Comercial-MS,Cristiano,42,,normal,RSSSF
+2016-0018,Operário-MS,Rodrigo Gral,45,12,normal,RSSSF
+2016-0018,Operário-MS,Lima,71,,normal,RSSSF
+2016-0019,Costa Rica EC,Thales,28,,normal,RSSSF
+2016-0019,Costa Rica EC,Casimiro,45,1,normal,RSSSF
+2016-0020,Comercial-MS,Uelisson Santana,9,,normal,RSSSF
+2016-0020,Comercial-MS,Lucas Guma,43,,normal,RSSSF
+2016-0020,Comercial-MS,Jefferson Gibran,75,,normal,RSSSF
+2016-0021,Operário-MS,Luiz Jorge,16,,normal,RSSSF
+2016-0021,Operário-MS,Rodrigo Gral,54,,normal,RSSSF
+2016-0021,Costa Rica EC,Valtinho,29,,normal,RSSSF
+2016-0024,Comercial-MS,Matheus Dulcídio,13,,normal,RSSSF
+2016-0024,Comercial-MS,Lucas Guma,45,,normal,RSSSF
+2016-0024,Comercial-MS,Lucas Guma,78,,normal,RSSSF
+2016-0024,SERC,Kanu,33,,normal,RSSSF
+2016-0025,Novoperário,Jonatan,29,,normal,RSSSF
+2016-0025,Novoperário,Ramer,32,,normal,RSSSF
+2016-0025,Costa Rica EC,Edilsinho,26,,normal,RSSSF
+2016-0025,Costa Rica EC,Alisson,59,,normal,RSSSF
+2016-0025,Costa Rica EC,Baiano,86,,normal,RSSSF
+2016-0026,SERC,Maílson,65,,normal,RSSSF
+2016-0026,SERC,Maílson,67,,normal,RSSSF
+2016-0026,Misto,Bruno Rafael,43,,normal,RSSSF
+2016-0026,Misto,Pedro Henrique,45,2,normal,RSSSF
+2016-0027,Comercial-MS,Matheus Dulcídio,57,,normal,RSSSF
+2016-0027,Operário-MS,Renan,2,,normal,RSSSF
+2016-0028,SERC,Wagner,2,,normal,RSSSF
+2016-0028,SERC,Kanu,30,,normal,RSSSF
+2016-0030,Comercial-MS,Uelisson Santana,28,,normal,RSSSF
+2016-0031,Águia Negra,Thiago,73,,normal,RSSSF
+2016-0033,Corumbaense,Keverson,71,,normal,RSSSF
+2016-0033,Corumbaense,Johnny,74,,normal,RSSSF
+2016-0034,Águia Negra,Jefferson Tanque,51,,normal,RSSSF
+2016-0035,Ivinhema,Dinho,44,,normal,RSSSF
+2016-0035,Aquidauanense,Diego,61,,normal,RSSSF
+2016-0036,Corumbaense,Keverson,12,,normal,RSSSF
+2016-0036,Corumbaense,Elton,30,,normal,RSSSF
+2016-0036,Ivinhema,Dinho,3,,normal,RSSSF
+2016-0036,Ivinhema,Dinho,47,,normal,RSSSF
+2016-0037,Aquidauanense,Willian,11,,normal,RSSSF
+2016-0037,Naviraiense,Fernando,18,,normal,RSSSF
+2016-0037,Naviraiense,João Leandro,20,,normal,RSSSF
+2016-0037,Naviraiense,João Leandro,58,,normal,RSSSF
+2016-0038,7 de Setembro-MS,Guilherme,63,,normal,RSSSF
+2016-0038,7 de Setembro-MS,Maranhão,69,,normal,RSSSF
+2016-0039,Naviraiense,Rai,84,,normal,RSSSF
+2016-0039,7 de Setembro-MS,Guilherme,61,,normal,RSSSF
+2016-0039,7 de Setembro-MS,Guilherme,88,,normal,RSSSF
+2016-0039,7 de Setembro-MS,Dio,76,,normal,RSSSF
+2016-0040,Ivinhema,Agnaldo,23,,normal,RSSSF
+2016-0040,Ivinhema,Igor Pimentel,90,3,normal,RSSSF
+2016-0040,Águia Negra,Thiago Moura,16,,normal,RSSSF
+2016-0041,7 de Setembro-MS,Thiago Mattos,55,,normal,RSSSF
+2016-0041,7 de Setembro-MS,Thiago Mattos,74,,normal,RSSSF
+2016-0042,Águia Negra,Willian,59,,normal,RSSSF
+2016-0042,Aquidauanense,Thiago Moura,89,,normal,RSSSF
+2016-0043,Corumbaense,Keverson,21,,normal,RSSSF
+2016-0043,Naviraiense,Carlos Henrique,75,,normal,RSSSF
+2016-0044,7 de Setembro-MS,Guilherme,61,,normal,RSSSF
+2016-0044,Ivinhema,Agnaldo,83,,normal,RSSSF
+2016-0045,Aquidauanense,Diego Pinhé,11,,normal,RSSSF
+2016-0045,Corumbaense,Adriano Chuva,61,,normal,RSSSF
+2016-0046,7 de Setembro-MS,Guilherme,2,,normal,RSSSF
+2016-0046,7 de Setembro-MS,Dio,32,,normal,RSSSF
+2016-0047,Águia Negra,Thiago Moura,70,,normal,RSSSF
+2016-0048,Ivinhema,Igor Pimentel,29,,normal,RSSSF
+2016-0049,Corumbaense,Wesley,15,,normal,RSSSF
+2016-0049,Corumbaense,Johnny,90,13,normal,RSSSF
+2016-0050,Aquidauanense,Diego Pinhé,90,1,normal,RSSSF
+2016-0050,Ivinhema,Felipinho,90,3,normal,RSSSF
+2016-0051,7 de Setembro-MS,Jaime,29,,normal,RSSSF
+2016-0051,7 de Setembro-MS,Guilherme,35,,normal,RSSSF
+2016-0052,Naviraiense,Rodolfo,6,,normal,RSSSF
+2016-0052,Aquidauanense,Edson,90,2,normal,RSSSF
+2016-0054,Naviraiense,Dime,65,,normal,RSSSF
+2016-0055,Corumbaense,Keverson,20,,normal,RSSSF
+2016-0055,Corumbaense,Keverson,25,,normal,RSSSF
+2016-0055,Corumbaense,Tuia,33,,normal,RSSSF
+2016-0055,Corumbaense,Tuia,53,,normal,RSSSF
+2016-0055,Corumbaense,Johnny,87,,normal,RSSSF
+2016-0055,Aquidauanense,Rodolfo Duque,40,,normal,RSSSF
+2016-0056,Águia Negra,Dô,20,,normal,RSSSF
+2016-0056,Águia Negra,Rafael Costa,48,,normal,RSSSF
+2016-0056,Ivinhema,Valdinei,42,,normal,RSSSF
+2016-0056,Ivinhema,Aldir,90,1,normal,RSSSF
+2016-0058,Corumbaense,Tuia,20,,normal,RSSSF
+2016-0058,Corumbaense,Felipe,90,,normal,RSSSF
+2016-0059,Ivinhema,Coruja,9,,normal,RSSSF
+2016-0059,Ivinhema,Coruja,61,,normal,RSSSF
+2016-0059,Ivinhema,Natan,44,,normal,RSSSF
+2016-0059,Ivinhema,Igor Pimentel,52,,normal,RSSSF
+2016-0059,Ivinhema,Eduardo Prestes,65,,normal,RSSSF
+2016-0059,7 de Setembro-MS,Dudu Lima,53,,normal,RSSSF
+2016-0060,Águia Negra,Ildemar,77,,normal,RSSSF
+2016-0061,7 de Setembro-MS,Jaime,79,,normal,RSSSF
+2016-0062,Costa Rica EC,Thales,14,,normal,RSSSF
+2016-0062,Corumbaense,Rafael Augusto,9,,normal,RSSSF
+2016-0062,Corumbaense,Tuia,72,,normal,RSSSF
+2016-0062,Corumbaense,Johnny,90,4,normal,RSSSF
+2016-0063,Corumbaense,Keverson,14,,normal,RSSSF
+2016-0063,Corumbaense,Johnny,90,2,normal,RSSSF
+2016-0063,Costa Rica EC,Thales,47,,normal,RSSSF
+2016-0063,Costa Rica EC,Sadan,79,,normal,RSSSF
+2016-0064,Águia Negra,Thiago Moura,8,,normal,RSSSF
+2016-0064,Comercial-MS,Guma,4,,normal,RSSSF
+2016-0064,Comercial-MS,Andrinho,28,,normal,RSSSF
+2016-0064,Comercial-MS,Léo Colman,87,,normal,RSSSF
+2016-0065,Ivinhema,Agnaldo,3,,normal,RSSSF
+2016-0065,Operário-MS,Luiz Jorge,9,,normal,RSSSF
+2016-0065,Operário-MS,Vitor,28,,contra,RSSSF
+2016-0065,Operário-MS,Pretinho,89,,normal,RSSSF
+2016-0066,7 de Setembro-MS,Altino,18,,normal,RSSSF
+2016-0066,7 de Setembro-MS,Vagner,34,,normal,RSSSF
+2016-0066,SERC,Maílson,45,,normal,RSSSF
+2016-0067,Operário-MS,Marcelo,16,,normal,RSSSF
+2016-0067,Ivinhema,Agnaldo,32,,normal,RSSSF
+2016-0067,Ivinhema,Mutuka,34,,normal,RSSSF
+2016-0067,Ivinhema,Tiziu,48,,normal,RSSSF
+2016-0068,Comercial-MS,Lucas Guma,54,,normal,RSSSF
+2016-0068,Comercial-MS,Lucas Guma,57,,normal,RSSSF
+2016-0073,7 de Setembro-MS,Peu,7,,normal,RSSSF
+2016-0073,7 de Setembro-MS,Tity,52,,normal,RSSSF
+2016-0073,Comercial-MS,Aloísio Chulapa,90,3,normal,RSSSF
+2016-0074,7 de Setembro-MS,Márcio Lúcio,87,,normal,RSSSF
+2016-0074,7 de Setembro-MS,Halef,90,1,normal,RSSSF
+2017-0001,7 de Setembro-MS,Jeferson,61,,normal,RSSSF
+2017-0001,Naviraiense,Marcelo Andrade,48,,normal,RSSSF
+2017-0002,Águia Negra,Tity,64,,normal,RSSSF
+2017-0002,Águia Negra,Peu,90,3,normal,RSSSF
+2017-0002,7 de Setembro-MS,Primo,86,,normal,RSSSF
+2017-0003,URSO Mundo Novo,Juvenil,23,,normal,RSSSF
+2017-0003,7 de Setembro-MS,Primo,82,,normal,RSSSF
+2017-0004,7 de Setembro-MS,Gustavo,70,,normal,RSSSF
+2017-0005,7 de Setembro-MS,Gustavo,2,,normal,RSSSF
+2017-0005,7 de Setembro-MS,Pablo,27,,normal,RSSSF
+2017-0005,7 de Setembro-MS,Jeferson,75,,normal,RSSSF
+2017-0006,Corumbaense,Rafael,45,3,normal,RSSSF
+2017-0006,7 de Setembro-MS,Pablo,55,,normal,RSSSF
+2017-0007,Águia Negra,Leandro Branco,79,,normal,RSSSF
+2017-0008,7 de Setembro-MS,Jô,53,,normal,RSSSF
+2017-0008,7 de Setembro-MS,Jô,74,,normal,RSSSF
+2017-0008,7 de Setembro-MS,Gustavo,57,,normal,RSSSF
+2017-0008,URSO Mundo Novo,Juvenil,64,,penalti,RSSSF
+2017-0009,Ivinhema,Biriba,54,,normal,RSSSF
+2017-0009,7 de Setembro-MS,Tarracha,69,,normal,RSSSF
+2017-0010,7 de Setembro-MS,Leandrinho,41,,normal,RSSSF
+2017-0010,7 de Setembro-MS,Leandrinho,81,,normal,RSSSF
+2017-0010,Corumbaense,Mutuca,13,,normal,RSSSF
+2017-0010,Corumbaense,Maranhão,68,,normal,RSSSF
+2017-0011,Operário-MS,Agnaldo,24,,normal,RSSSF
+2017-0011,Operário-MS,Agnaldo,76,,normal,RSSSF
+2017-0011,Operário-MS,Wilson,38,,normal,RSSSF
+2017-0011,Operário-MS,Rodrigo Gral,44,,normal,RSSSF
+2017-0012,Comercial-MS,Rodrigo Ost,27,,normal,RSSSF
+2017-0012,Comercial-MS,Roger,45,4,normal,RSSSF
+2017-0012,Novoperário,Jeferson,39,,normal,RSSSF
+2017-0013,Costa Rica EC,Maílson,9,,normal,RSSSF
+2017-0013,SERC,Tiago,57,,normal,RSSSF
+2017-0014,SERC,Soares,55,,normal,RSSSF
+2017-0014,SERC,Anderson,69,,normal,RSSSF
+2017-0014,SERC,Tiago,84,,normal,RSSSF
+2017-0014,Comercial-MS,Roger,25,,normal,RSSSF
+2017-0014,Comercial-MS,Júlio César,73,,normal,RSSSF
+2017-0015,União-MS,Luquinha,68,,normal,RSSSF
+2017-0015,União-MS,Luquinha,86,,normal,RSSSF
+2017-0015,União-MS,Marcelinho,80,,normal,RSSSF
+2017-0015,União-MS,Marcelo,88,,normal,RSSSF
+2017-0015,Costa Rica EC,Cadu,7,,normal,RSSSF
+2017-0015,Costa Rica EC,Cadu,40,,normal,RSSSF
+2017-0015,Costa Rica EC,Wellington,77,,normal,RSSSF
+2017-0016,Novoperário,Michel,11,,normal,RSSSF
+2017-0016,Operário-MS,Rodrigo Gral,16,,normal,RSSSF
+2017-0016,Operário-MS,Igor,18,,normal,RSSSF
+2017-0016,Operário-MS,Wilson,80,,normal,RSSSF
+2017-0017,Novoperário,Edy Costa,86,,normal,RSSSF
+2017-0017,SERC,Robinho,50,,normal,RSSSF
+2017-0018,Comercial-MS,Júlio César,82,,normal,RSSSF
+2017-0018,União-MS,Andrade,58,,normal,RSSSF
+2017-0019,Costa Rica EC,Carlinhos,56,,normal,RSSSF
+2017-0020,União-MS,Marcelo,5,,normal,RSSSF
+2017-0020,União-MS,Sandrinho,70,,normal,RSSSF
+2017-0020,SERC,Robinho,42,,normal,RSSSF
+2017-0020,SERC,Fabão,45,1,normal,RSSSF
+2017-0021,Operário-MS,Leandro Diniz,46,,normal,RSSSF
+2017-0021,Operário-MS,Wilson,56,,normal,RSSSF
+2017-0021,Operário-MS,Wilson,68,,normal,RSSSF
+2017-0021,Comercial-MS,Rodrigo Ost,70,,normal,RSSSF
+2017-0022,Costa Rica EC,Natã,32,,normal,RSSSF
+2017-0022,Novoperário,Jeferson,68,,normal,RSSSF
+2017-0022,Novoperário,Jeferson,90,2,normal,RSSSF
+2017-0023,União-MS,Marcelinho,13,,normal,RSSSF
+2017-0023,União-MS,Sandrinho,69,,normal,RSSSF
+2017-0024,SERC,Robinho,43,,normal,RSSSF
+2017-0024,SERC,Biro Love,64,,normal,RSSSF
+2017-0024,Operário-MS,Wilson,6,,normal,RSSSF
+2017-0024,Operário-MS,Rodrigo Gral,60,,normal,RSSSF
+2017-0025,Comercial-MS,Danielzinho,1,,normal,RSSSF
+2017-0025,Comercial-MS,Rodrigo Ost,60,,normal,RSSSF
+2017-0025,Costa Rica EC,Wellington,72,,normal,RSSSF
+2017-0026,Novoperário,Vandinho,77,,normal,RSSSF
+2017-0028,União-MS,Marcelo,90,3,normal,RSSSF
+2017-0028,Operário-MS,Wilson,15,,normal,RSSSF
+2017-0028,Operário-MS,Bruno,60,,normal,RSSSF
+2017-0030,Operário-MS,Igor,10,,normal,RSSSF
+2017-0030,Operário-MS,Igor,14,,normal,RSSSF
+2017-0030,Novoperário,Wesley,84,,normal,RSSSF
+2017-0030,Novoperário,Jeferson,90,1,normal,RSSSF
+2017-0031,Costa Rica EC,Baiano,40,,normal,RSSSF
+2017-0031,Costa Rica EC,Cadu,77,,normal,RSSSF
+2017-0031,União-MS,Marquinhos,45,,normal,RSSSF
+2017-0032,SERC,Robinho,86,,normal,RSSSF
+2017-0032,Novoperário,Diogo Rincón,9,,normal,RSSSF
+2017-0032,Novoperário,Kiko,45,,normal,RSSSF
+2017-0033,União-MS,Marcelo,76,,normal,RSSSF
+2017-0033,Comercial-MS,Jorge Henrique,2,,normal,RSSSF
+2017-0033,Comercial-MS,Rafael Ricardo,73,,penalti,RSSSF
+2017-0034,Operário-MS,Rodrigo Gral,16,,penalti,RSSSF
+2017-0034,Operário-MS,Dieguinho,87,,normal,RSSSF
+2017-0035,Novoperário,Andrinho,87,,normal,RSSSF
+2017-0035,Novoperário,Andrinho,90,3,normal,RSSSF
+2017-0035,Costa Rica EC,Digão,58,,normal,RSSSF
+2017-0035,Costa Rica EC,Maílson,80,,normal,RSSSF
+2017-0036,SERC,Taboca,16,,normal,RSSSF
+2017-0036,União-MS,Anderson,12,,contra,RSSSF
+2017-0036,União-MS,Éverton,18,,normal,RSSSF
+2017-0036,União-MS,Marcelo,20,,normal,RSSSF
+2017-0036,União-MS,Marcelo,73,,normal,RSSSF
+2017-0037,Comercial-MS,Jorge Henrique,14,,normal,RSSSF
+2017-0038,União-MS,Marcelo,90,,normal,RSSSF
+2017-0039,Costa Rica EC,Cadu,60,,normal,RSSSF
+2017-0039,Comercial-MS,David,39,,normal,RSSSF
+2017-0040,Operário-MS,Wilson,14,,penalti,RSSSF
+2017-0040,Operário-MS,Wilson,64,,normal,RSSSF
+2017-0041,Ivinhema,Douglas Santos,21,,normal,RSSSF
+2017-0041,Corumbaense,Rafael Augusto,16,,normal,RSSSF
+2017-0041,Corumbaense,William,68,,normal,RSSSF
+2017-0042,Corumbaense,Juninho,45,3,normal,RSSSF
+2017-0043,Ivinhema,Douglas,38,,normal,RSSSF
+2017-0044,Naviraiense,Ícaro,42,,penalti,RSSSF
+2017-0044,URSO Mundo Novo,Juvenil,48,,normal,RSSSF
+2017-0044,URSO Mundo Novo,Davi,88,,normal,RSSSF
+2017-0045,Corumbaense,Juninho,49,,penalti,RSSSF
+2017-0045,Naviraiense,Jean,72,,normal,RSSSF
+2017-0046,Águia Negra,Guilherme,30,,normal,RSSSF
+2017-0046,Águia Negra,Leandro Branco,48,,normal,RSSSF
+2017-0048,Naviraiense,Ícaro,25,,normal,RSSSF
+2017-0048,Águia Negra,Leandro Branco,42,,normal,RSSSF
+2017-0048,Águia Negra,Peu,85,,normal,RSSSF
+2017-0049,Ivinhema,Douglas,68,,normal,RSSSF
+2017-0049,Naviraiense,Jeferson,57,,normal,RSSSF
+2017-0050,Águia Negra,Xipote,7,,normal,RSSSF
+2017-0050,Águia Negra,Guilherme,14,,normal,RSSSF
+2017-0050,Águia Negra,Coruja,88,,normal,RSSSF
+2017-0050,Águia Negra,Ci,90,,normal,RSSSF
+2017-0051,URSO Mundo Novo,Batata,64,,normal,RSSSF
+2017-0051,URSO Mundo Novo,Rancharia,67,,normal,RSSSF
+2017-0052,Águia Negra,Jonatan,45,4,normal,RSSSF
+2017-0052,Águia Negra,André,50,,normal,RSSSF
+2017-0052,Corumbaense,Careca,27,,normal,RSSSF
+2017-0052,Corumbaense,Careca,70,,normal,RSSSF
+2017-0053,Corumbaense,William,49,,normal,RSSSF
+2017-0053,Ivinhema,Douglas,75,,normal,RSSSF
+2017-0054,URSO Mundo Novo,Juvenil,12,,normal,RSSSF
+2017-0054,URSO Mundo Novo,Aílton,86,,normal,RSSSF
+2017-0054,Naviraiense,Davi,57,,normal,RSSSF
+2017-0055,Naviraiense,Jean,58,,normal,RSSSF
+2017-0055,Naviraiense,Jeferson,76,,normal,RSSSF
+2017-0055,Corumbaense,Kareca,9,,normal,RSSSF
+2017-0055,Corumbaense,Juninho,17,,penalti,RSSSF
+2017-0055,Corumbaense,Juninho,50,,normal,RSSSF
+2017-0055,Corumbaense,Juninho,71,,normal,RSSSF
+2017-0056,Ivinhema,Lucas Tocantins,33,,normal,RSSSF
+2017-0056,Ivinhema,Daniel,41,,normal,RSSSF
+2017-0056,Águia Negra,Dieguinho,8,,normal,RSSSF
+2017-0056,Águia Negra,Gomes,66,,normal,RSSSF
+2017-0056,Águia Negra,Ci,70,,normal,RSSSF
+2017-0057,Corumbaense,Juninho,6,,normal,RSSSF
+2017-0057,Corumbaense,Tosta,45,1,normal,RSSSF
+2017-0057,Corumbaense,Romarinho,49,,normal,RSSSF
+2017-0057,Corumbaense,Maicon,67,,normal,RSSSF
+2017-0057,Corumbaense,Mutuca,79,,normal,RSSSF
+2017-0057,URSO Mundo Novo,Batata,44,,normal,RSSSF
+2017-0058,Águia Negra,Tity,72,,normal,RSSSF
+2017-0058,Naviraiense,Xandão,70,,normal,RSSSF
+2017-0058,Naviraiense,Davi,89,,normal,RSSSF
+2017-0059,Águia Negra,Leandro Branco,21,,normal,RSSSF
+2017-0059,Águia Negra,Luciano,48,,normal,RSSSF
+2017-0060,Naviraiense,Xandão,35,,normal,RSSSF
+2017-0060,Naviraiense,Júnior Carvalho,58,,normal,RSSSF
+2017-0060,Naviraiense,Davi,90,3,normal,RSSSF
+2017-0060,Ivinhema,Biriba,78,,normal,RSSSF
+2017-0061,União-MS,Cristian,37,,normal,RSSSF
+2017-0061,Corumbaense,Careca,14,,normal,RSSSF
+2017-0062,Operário-MS,Igor,58,,normal,RSSSF
+2017-0062,Operário-MS,Da Silva,68,,normal,RSSSF
+2017-0062,Operário-MS,Rodrigo Gral,72,,normal,RSSSF
+2017-0063,7 de Setembro-MS,Pavão,55,,normal,RSSSF
+2017-0064,Novoperário,Luan,55,,normal,RSSSF
+2017-0064,Novoperário,Luan,82,,normal,RSSSF
+2017-0065,Operário-MS,Rodrigo Gral,24,,normal,RSSSF
+2017-0065,Operário-MS,Rodrigo Gral,56,,normal,RSSSF
+2017-0065,Operário-MS,Kahuan,76,,normal,RSSSF
+2017-0065,Operário-MS,Dieguinho,86,,normal,RSSSF
+2017-0065,URSO Mundo Novo,Falcão,5,,normal,RSSSF
+2017-0066,Corumbaense,Careca,76,,normal,RSSSF
+2017-0066,Corumbaense,Sandrinho,90,2,normal,RSSSF
+2017-0066,União-MS,Éverton,74,,normal,RSSSF
+2017-0067,Comercial-MS,Roger,34,,normal,RSSSF
+2017-0067,Comercial-MS,Luiz Ricardo,82,,normal,RSSSF
+2017-0067,7 de Setembro-MS,Thiago Matos,40,,normal,RSSSF
+2017-0067,7 de Setembro-MS,Jeferson,57,,normal,RSSSF
+2017-0067,7 de Setembro-MS,Jeferson,90,5,normal,RSSSF
+2017-0068,Águia Negra,Salomão,79,,penalti,RSSSF
+2017-0069,Operário-MS,Eduardo Arroz,40,,normal,RSSSF
+2017-0070,Novoperário,Vilmar,38,,normal,RSSSF
+2017-0071,Operário-MS,Rodrigo Gral,41,,normal,RSSSF
+2017-0071,Corumbaense,Rodrigo,35,,normal,RSSSF
+2017-0071,Corumbaense,William,38,,normal,RSSSF
+2017-0071,Corumbaense,Juninho,42,,normal,RSSSF
+2017-0073,7 de Setembro-MS,Pablo,46,,normal,RSSSF
+2017-0073,7 de Setembro-MS,Pablo,58,,normal,RSSSF
+2017-0073,7 de Setembro-MS,Mitu,72,,normal,RSSSF
+2017-0073,Operário-MS,Rodrigo Gral,3,,normal,RSSSF
+2017-0073,Operário-MS,Fabinho,40,,normal,RSSSF
+2017-0075,Novoperário,Matheus,47,,penalti,RSSSF
+2017-0075,Corumbaense,William,43,,normal,RSSSF
+2017-0076,Corumbaense,William,42,,normal,RSSSF
+2017-0076,Corumbaense,Juninho,78,,normal,RSSSF
+2017-0076,Novoperário,Andrinho,54,,normal,RSSSF
+2018-0001,7 de Setembro-MS,Peu,20,,normal,RSSSF
+2018-0001,7 de Setembro-MS,Gustavo Rosolem,31,,normal,RSSSF
+2018-0001,7 de Setembro-MS,Gustavo Rosolem,49,,normal,RSSSF
+2018-0001,7 de Setembro-MS,Leandrinho,90,2,normal,RSSSF
+2018-0002,7 de Setembro-MS,Juvenil,15,,normal,RSSSF
+2018-0002,Águia Negra,Branco,19,,penalti,RSSSF
+2018-0003,7 de Setembro-MS,Kéverson,43,,penalti,RSSSF
+2018-0004,7 de Setembro-MS,Rafael Primo,60,,normal,RSSSF
+2018-0005,URSO Mundo Novo,Dijalma,55,,normal,RSSSF
+2018-0005,7 de Setembro-MS,Peu,15,,normal,RSSSF
+2018-0008,7 de Setembro-MS,Willians,13,,normal,RSSSF
+2018-0008,7 de Setembro-MS,Willians,17,,normal,RSSSF
+2018-0008,7 de Setembro-MS,Willians,59,,normal,RSSSF
+2018-0008,7 de Setembro-MS,Willians,69,,normal,RSSSF
+2018-0009,União-MS,Marcelinho,6,,normal,RSSSF
+2018-0009,Operário-MS,Jullyan,39,,normal,RSSSF
+2018-0010,Novoperário,Jeferson Gibran,5,,normal,RSSSF
+2018-0010,Novoperário,Wilson Sadan,18,,normal,RSSSF
+2018-0010,Comercial-MS,Lenon,36,,normal,RSSSF
+2018-0010,Comercial-MS,Italo,65,,normal,RSSSF
+2018-0011,União-MS,Bruno,41,,normal,RSSSF
+2018-0011,União-MS,Éverton,90,1,normal,RSSSF
+2018-0011,União-MS,Dougão,90,9,normal,RSSSF
+2018-0011,Costa Rica EC,Douglas,61,,normal,RSSSF
+2018-0011,Costa Rica EC,Sandrinho,83,,penalti,RSSSF
+2018-0012,Operário-MS,Giovani,22,,normal,RSSSF
+2018-0012,Operário-MS,Jeferson Reis,72,,normal,RSSSF
+2018-0013,Comercial-MS,Adrianinho,88,,normal,RSSSF
+2018-0013,Costa Rica EC,Lucas Poli,56,,normal,RSSSF
+2018-0013,Costa Rica EC,Sandrinho,90,1,normal,RSSSF
+2018-0014,Costa Rica EC,Douglas,2,,normal,RSSSF
+2018-0014,Novoperário,Gibran,71,,normal,RSSSF
+2018-0015,Operário-MS,Jeferson Reis,10,,normal,RSSSF
+2018-0015,Operário-MS,Rodrigo Gral,71,,normal,RSSSF
+2018-0015,Operário-MS,Rodrigo Gral,83,,normal,RSSSF
+2018-0015,Operário-MS,Rodrigo Gral,90,2,normal,RSSSF
+2018-0015,Comercial-MS,Jô,57,,normal,RSSSF
+2018-0017,Comercial-MS,China,15,,normal,RSSSF
+2018-0018,Comercial-MS,Jô,90,,normal,RSSSF
+2018-0020,Operário-MS,Juninho,26,,normal,RSSSF
+2018-0020,Operário-MS,Igor Vilela,52,,normal,RSSSF
+2018-0020,Costa Rica EC,Mauricio,54,,normal,RSSSF
+2018-0020,Costa Rica EC,Mauricio,74,,normal,RSSSF
+2018-0020,Costa Rica EC,Mailson,70,,normal,RSSSF
+2018-0021,União-MS,Dougão,47,,normal,RSSSF
+2018-0021,União-MS,Guilherme,71,,normal,RSSSF
+2018-0021,Novoperário,Jonatan,36,,normal,RSSSF
+2018-0021,Novoperário,Cristian,70,,normal,RSSSF
+2018-0022,Comercial-MS,Jô,52,,penalti,RSSSF
+2018-0022,União-MS,Everton,85,,penalti,RSSSF
+2018-0023,Novoperário,Wesley,88,,normal,RSSSF
+2018-0023,Operário-MS,Rodrigo Arroz,43,,normal,RSSSF
+2018-0023,Operário-MS,Igor Vilela,79,,normal,RSSSF
+2018-0024,Novoperário,Danilo,8,,normal,RSSSF
+2018-0025,União-MS,Erick,57,,normal,RSSSF
+2018-0025,Comercial-MS,Hyago,12,,normal,RSSSF
+2018-0026,Comercial-MS,Jô,47,,normal,RSSSF
+2018-0026,Comercial-MS,Jô,60,,normal,RSSSF
+2018-0026,Comercial-MS,França,66,,normal,RSSSF
+2018-0028,Operário-MS,Firmino,14,,normal,RSSSF
+2018-0029,Corumbaense,Igor Pimentel,42,,normal,RSSSF
+2018-0029,Corumbaense,Guilherme,56,,normal,RSSSF
+2018-0029,Corumbaense,Geraldo,87,,normal,RSSSF
+2018-0030,Águia Negra,Willian,5,,normal,RSSSF
+2018-0030,Águia Negra,Jonatan,47,,normal,RSSSF
+2018-0030,Águia Negra,Preto,84,,normal,RSSSF
+2018-0031,Operário de Dourados,Natan,4,,penalti,RSSSF
+2018-0031,Operário de Dourados,Igor,29,,normal,RSSSF
+2018-0031,Águia Negra,Alex Faria,9,,normal,RSSSF
+2018-0031,Águia Negra,Gugu,25,,falta,RSSSF
+2018-0032,Corumbaense,Da Mata,43,,normal,RSSSF
+2018-0033,URSO Mundo Novo,Renan,90,2,normal,RSSSF
+2018-0034,Águia Negra,Jonatan,45,1,normal,RSSSF
+2018-0034,Águia Negra,Willian Leal,86,,normal,RSSSF
+2018-0034,Águia Negra,Yago,90,2,normal,RSSSF
+2018-0035,Águia Negra,Leandro Branco,5,,normal,RSSSF
+2018-0035,Águia Negra,Thiaguinho,50,,normal,RSSSF
+2018-0035,Águia Negra,Preto,65,,normal,RSSSF
+2018-0035,Águia Negra,Preto,83,,normal,RSSSF
+2018-0035,Águia Negra,Preto,85,,normal,RSSSF
+2018-0035,Operário de Dourados,Natan,71,,normal,RSSSF
+2018-0036,Águia Negra,Farnei,25,,contra,RSSSF
+2018-0037,Corumbaense,Willian,19,,normal,RSSSF
+2018-0037,Corumbaense,Guilherme,37,,normal,RSSSF
+2018-0037,Corumbaense,Guilherme,44,,normal,RSSSF
+2018-0037,Corumbaense,Vandinei,42,,normal,RSSSF
+2018-0037,Corumbaense,Neto,88,,normal,RSSSF
+2018-0039,Corumbaense,Igor,60,,normal,RSSSF
+2018-0039,Corumbaense,Jaime,76,,normal,RSSSF
+2018-0039,Corumbaense,Guilherme,81,,normal,RSSSF
+2018-0039,Corumbaense,Jorginho,88,,normal,RSSSF
+2018-0039,URSO Mundo Novo,Felipe,83,,penalti,RSSSF
+2018-0039,URSO Mundo Novo,Ubirajara,85,,normal,RSSSF
+2018-0040,Corumbaense,Guilherme,34,,normal,RSSSF
+2018-0040,Águia Negra,Pedrinho,51,,normal,RSSSF
+2018-0040,Águia Negra,Rilber,60,,normal,RSSSF
+2018-0041,URSO Mundo Novo,Peixinho,31,,normal,RSSSF
+2018-0041,Operário-MS,Jullyan,36,,normal,RSSSF
+2018-0042,Corumbaense,Willian,45,2,normal,RSSSF
+2018-0042,Comercial-MS,Yago,39,,penalti,RSSSF
+2018-0043,Comercial-MS,Jô,90,1,penalti,RSSSF
+2018-0043,Corumbaense,Jaime,68,,normal,RSSSF
+2018-0044,Novoperário,Matheus,37,,normal,RSSSF
+2018-0044,Águia Negra,Jorginho,33,,normal,RSSSF
+2018-0045,União-MS,Raylan,88,,normal,RSSSF
+2018-0045,7 de Setembro-MS,Leandrinho,17,,normal,RSSSF
+2018-0045,7 de Setembro-MS,Rodrigo Ost,45,2,normal,RSSSF
+2018-0045,7 de Setembro-MS,Cy,71,,normal,RSSSF
+2018-0046,Operário-MS,André Paulino,90,3,normal,RSSSF
+2018-0046,URSO Mundo Novo,Renan,17,,normal,RSSSF
+2018-0048,Águia Negra,Leandro Branco,21,,penalti,RSSSF
+2018-0048,Novoperário,Enrico,3,,normal,RSSSF
+2018-0048,Novoperário,Mathes,42,,penalti,RSSSF
+2018-0049,Operário-MS,Juninho,89,,normal,RSSSF
+2018-0050,Novoperário,Léo Colman,73,,normal,RSSSF
+2018-0050,Corumbaense,Agnaldo,28,,normal,RSSSF
+2018-0051,7 de Setembro-MS,Lucão,85,,normal,RSSSF
+2018-0051,Operário-MS,Luiz Miguel,39,,normal,RSSSF
+2018-0051,Operário-MS,Fernandinho,90,4,normal,RSSSF
+2018-0053,Corumbaense,Mutuca,16,,normal,RSSSF
+2018-0054,Operário-MS,André Paulino,68,,normal,RSSSF
+2019-0001,Aquidauanense,Rodrigo,18,,normal,RSSSF
+2019-0001,Aquidauanense,Rodrigo,77,,normal,RSSSF
+2019-0001,Aquidauanense,Uélison Santana,32,,penalti,RSSSF
+2019-0001,Operário de Dourados,Agostinho,10,,normal,RSSSF
+2019-0001,Operário de Dourados,Agostinho,50,,normal,RSSSF
+2019-0002,Comercial-MS,Danilo,9,,normal,RSSSF
+2019-0002,Comercial-MS,Léo Mineiro,44,,normal,RSSSF
+2019-0003,União-MS,Éverton,19,,normal,RSSSF
+2019-0004,URSO Mundo Novo,Mário Sérgio,4,,normal,RSSSF
+2019-0005,Operário-MS,Daniel,30,,normal,RSSSF
+2019-0005,Operário-MS,Fernandinho,71,,normal,RSSSF
+2019-0006,Águia Negra,Salomão,20,,normal,RSSSF
+2019-0006,Águia Negra,Salomão,59,,normal,RSSSF
+2019-0006,Águia Negra,Salomão,82,,normal,RSSSF
+2019-0006,Águia Negra,Teteu,84,,normal,RSSSF
+2019-0007,Operário de Dourados,Agostinho,73,,normal,RSSSF
+2019-0007,SERC,Billy,28,,normal,RSSSF
+2019-0007,SERC,Billy,65,,normal,RSSSF
+2019-0007,SERC,Billy,88,,normal,RSSSF
+2019-0008,Aquidauanense,Agnaldo,24,,normal,RSSSF
+2019-0008,URSO Mundo Novo,Felipe,22,,normal,RSSSF
+2019-0009,Costa Rica EC,Müller,88,,normal,RSSSF
+2019-0010,Águia Negra,Pedro,5,,normal,RSSSF
+2019-0010,Águia Negra,Guilherme,40,,normal,RSSSF
+2019-0010,Águia Negra,Gugu,88,,normal,RSSSF
+2019-0011,União-MS,Éverton,77,,normal,RSSSF
+2019-0011,Comercial-MS,Léo Mineiro,30,,penalti,RSSSF
+2019-0012,SERC,Billy,75,,normal,RSSSF
+2019-0012,Costa Rica EC,Müller,45,2,penalti,RSSSF
+2019-0012,Costa Rica EC,Patric,67,,normal,RSSSF
+2019-0013,Aquidauanense,André Bahia,33,,contra,RSSSF
+2019-0014,Águia Negra,Guilherme,43,,normal,RSSSF
+2019-0014,Águia Negra,Eduardo Sapinho,51,,normal,RSSSF
+2019-0014,Corumbaense,Franklin,12,,normal,RSSSF
+2019-0016,Corumbaense,Alexsandro,18,,normal,RSSSF
+2019-0016,Corumbaense,Franklin,21,,normal,RSSSF
+2019-0016,Corumbaense,Rafael,52,,normal,RSSSF
+2019-0016,Corumbaense,Rafael,90,1,normal,RSSSF
+2019-0016,Costa Rica EC,Firmino,27,,normal,RSSSF
+2019-0017,Águia Negra,Jonathan,26,,normal,RSSSF
+2019-0017,Águia Negra,Salomão,31,,normal,RSSSF
+2019-0017,Águia Negra,Salomão,76,,normal,RSSSF
+2019-0017,Águia Negra,Guilherme,45,1,normal,RSSSF
+2019-0017,Águia Negra,Guilherme,58,,normal,RSSSF
+2019-0017,Águia Negra,Kareca,73,,normal,RSSSF
+2019-0017,Operário de Dourados,Bala,90,,normal,RSSSF
+2019-0018,Comercial-MS,Maceió,69,,normal,RSSSF
+2019-0019,Novoperário,Lucas,39,,normal,RSSSF
+2019-0019,Novoperário,João Pedro,45,2,normal,RSSSF
+2019-0019,União-MS,Luan,52,,normal,RSSSF
+2019-0019,União-MS,Éverton,62,,normal,RSSSF
+2019-0020,7 de Setembro-MS,Otacílio Neto,42,,normal,RSSSF
+2019-0020,7 de Setembro-MS,Otacílio Neto,90,2,penalti,RSSSF
+2019-0021,Corumbaense,Jairo Paraíba,13,,normal,RSSSF
+2019-0021,Corumbaense,Marlon,79,,normal,RSSSF
+2019-0022,SERC,Mailson,2,,normal,RSSSF
+2019-0023,Costa Rica EC,Matheus Lucena,24,,normal,RSSSF
+2019-0023,Costa Rica EC,Patric,48,,normal,RSSSF
+2019-0023,Novoperário,Márcio Rodrigues,56,,normal,RSSSF
+2019-0024,URSO Mundo Novo,Rilber,42,,penalti,RSSSF
+2019-0024,URSO Mundo Novo,Bruno César,45,1,normal,RSSSF
+2019-0024,Águia Negra,Salomão,36,,falta,RSSSF
+2019-0024,Águia Negra,Guilherme,90,3,normal,RSSSF
+2019-0025,Operário-MS,Jorginho,45,4,normal,RSSSF
+2019-0025,Operário-MS,Thiago Miracema,46,,normal,RSSSF
+2019-0025,Operário-MS,Alberto,52,,penalti,RSSSF
+2019-0025,Comercial-MS,Renato Maceió,33,,normal,RSSSF
+2019-0026,Comercial-MS,Vandinho,63,,normal,RSSSF
+2019-0027,Aquidauanense,Tiziu,5,,normal,RSSSF
+2019-0027,Aquidauanense,Agnaldo,21,,normal,RSSSF
+2019-0027,Aquidauanense,Baiano,55,,penalti,RSSSF
+2019-0027,Aquidauanense,Baiano,84,,normal,RSSSF
+2019-0027,Aquidauanense,Uélison Santana,76,,normal,RSSSF
+2019-0027,Novoperário,Marcelo,42,,normal,RSSSF
+2019-0029,7 de Setembro-MS,Otacílio Neto,20,,normal,RSSSF
+2019-0030,Operário-MS,Fernandinho,28,,normal,RSSSF
+2019-0030,Operário-MS,Jean Carlo,53,,normal,RSSSF
+2019-0030,Operário-MS,Pedro Hulk,90,3,normal,RSSSF
+2019-0031,Costa Rica EC,Patric,59,,normal,RSSSF
+2019-0031,Operário de Dourados,Vinicius,88,,normal,RSSSF
+2019-0032,7 de Setembro-MS,Regis,90,4,normal,RSSSF
+2019-0033,Corumbaense,Vitor,11,,normal,RSSSF
+2019-0033,Corumbaense,Romarinho,67,,normal,RSSSF
+2019-0034,Comercial-MS,Gilmar,62,,normal,RSSSF
+2019-0034,Comercial-MS,Matheus,68,,normal,RSSSF
+2019-0035,Corumbaense,Romarinho,35,,normal,RSSSF
+2019-0035,Corumbaense,Romarinho,87,,normal,RSSSF
+2019-0035,Corumbaense,Pato,90,,normal,RSSSF
+2019-0035,Aquidauanense,Agnaldo,81,,normal,RSSSF
+2019-0036,Operário de Dourados,Dogão,17,,normal,RSSSF
+2019-0036,União-MS,Marcelinho,90,2,penalti,RSSSF
+2019-0038,Operário-MS,Emerson Santos,29,,normal,RSSSF
+2019-0038,Operário-MS,Jorginho,87,,normal,RSSSF
+2019-0039,Águia Negra,Guilherme,47,,normal,RSSSF
+2019-0039,Águia Negra,Guilherme,84,,normal,RSSSF
+2019-0039,Costa Rica EC,Müller,28,,normal,RSSSF
+2019-0040,7 de Setembro-MS,Otacílio Neto,41,,normal,RSSSF
+2019-0040,7 de Setembro-MS,Mohamed,65,,normal,RSSSF
+2019-0040,Operário-MS,Bruno Centeno,13,,normal,RSSSF
+2019-0040,Operário-MS,Bruno Centeno,70,,normal,RSSSF
+2019-0041,Novoperário,Guilherme,6,,normal,RSSSF
+2019-0041,Novoperário,Guilherme,38,,normal,RSSSF
+2019-0041,Novoperário,Matheus Negrão,21,,penalti,RSSSF
+2019-0041,Novoperário,Felipe Bezerra,45,3,normal,RSSSF
+2019-0042,Costa Rica EC,Eberson,14,,normal,RSSSF
+2019-0042,Costa Rica EC,Firmino,17,,normal,RSSSF
+2019-0043,Corumbaense,Cléber Viana,90,5,normal,RSSSF
+2019-0043,SERC,Billy,90,,falta,RSSSF
+2019-0044,7 de Setembro-MS,Ribeiro,18,,normal,RSSSF
+2019-0044,7 de Setembro-MS,Cafu,36,,normal,RSSSF
+2019-0044,7 de Setembro-MS,Otacílio Neto,54,,normal,RSSSF
+2019-0044,7 de Setembro-MS,Regis,68,,normal,RSSSF
+2019-0044,7 de Setembro-MS,Regis,74,,normal,RSSSF
+2019-0045,URSO Mundo Novo,Guilherme,44,,normal,RSSSF
+2019-0045,URSO Mundo Novo,Paranhos,55,,normal,RSSSF
+2019-0045,União-MS,Alemão,46,,normal,RSSSF
+2019-0045,União-MS,Lucas,78,,normal,RSSSF
+2019-0046,Operário-MS,Thiago Miracema,23,,normal,RSSSF
+2019-0046,Aquidauanense,Baiano,45,,penalti,RSSSF
+2019-0047,Águia Negra,Marinho,15,,normal,RSSSF
+2019-0047,Águia Negra,Salomão,24,,falta,RSSSF
+2019-0047,Águia Negra,Cleiton,69,,normal,RSSSF
+2019-0047,Novoperário,Marcinho,45,3,normal,RSSSF
+2019-0048,Águia Negra,Salomão,66,,penalti,RSSSF
+2019-0049,7 de Setembro-MS,Gugu,31,,normal,RSSSF
+2019-0049,7 de Setembro-MS,Otacílio Neto,42,,normal,RSSSF
+2019-0049,7 de Setembro-MS,Otacílio Neto,87,,penalti,RSSSF
+2019-0050,Novoperário,Matheus Humberto,76,,penalti,RSSSF
+2019-0050,Novoperário,Igor,90,4,normal,RSSSF
+2019-0050,Comercial-MS,Gilmar,8,,normal,RSSSF
+2019-0051,Operário de Dourados,Gabriel Húngaro,36,,normal,RSSSF
+2019-0051,Operário de Dourados,Gabriel Húngaro,63,,normal,RSSSF
+2019-0051,Operário-MS,Jones,5,,normal,RSSSF
+2019-0051,Operário-MS,Alberto,25,,penalti,RSSSF
+2019-0052,Costa Rica EC,Müller,74,,normal,RSSSF
+2019-0053,Corumbaense,Romarinho,36,,normal,RSSSF
+2019-0053,Corumbaense,Romarinho,41,,normal,RSSSF
+2019-0053,Corumbaense,Romarinho,85,,normal,RSSSF
+2019-0053,Corumbaense,Franklin,64,,normal,RSSSF
+2019-0053,URSO Mundo Novo,Rilber,76,,penalti,RSSSF
+2019-0054,Aquidauanense,Baiano,73,,penalti,RSSSF
+2019-0054,Aquidauanense,Rodrigo Jesus,90,,normal,RSSSF
+2019-0055,Operário-MS,Thiago de Sousa,9,,normal,RSSSF
+2019-0055,Operário-MS,Luís Fernando,82,,normal,RSSSF
+2019-0055,Costa Rica EC,Eberson,37,,normal,RSSSF
+2019-0056,URSO Mundo Novo,Mancuzo,53,,normal,RSSSF
+2019-0056,URSO Mundo Novo,Mário Sérgio,64,,normal,RSSSF
+2019-0056,URSO Mundo Novo,Renan,69,,normal,RSSSF
+2019-0057,Comercial-MS,França,54,,normal,RSSSF
+2019-0058,SERC,Mailson,15,,normal,RSSSF
+2019-0058,Águia Negra,Salomão,60,,penalti,RSSSF
+2019-0059,7 de Setembro-MS,Fábio,36,,normal,RSSSF
+2019-0059,7 de Setembro-MS,Mohamed,45,3,penalti,RSSSF
+2019-0059,7 de Setembro-MS,Mohamed,57,,normal,RSSSF
+2019-0059,7 de Setembro-MS,Otacílio Neto,89,,penalti,RSSSF
+2019-0059,Novoperário,Matheus Negrão,45,,penalti,RSSSF
+2019-0059,Novoperário,Marcinho,74,,normal,RSSSF
+2019-0060,URSO Mundo Novo,Renan,64,,normal,RSSSF
+2019-0060,Operário-MS,Bruno Centeno,9,,normal,RSSSF
+2019-0060,Operário-MS,Thiago Miracema,33,,normal,RSSSF
+2019-0060,Operário-MS,Emerson Santos,82,,penalti,RSSSF
+2019-0061,Costa Rica EC,Emerson,15,,normal,RSSSF
+2019-0061,URSO Mundo Novo,Renan,22,,normal,RSSSF
+2019-0062,Novoperário,Marcinho,39,,normal,RSSSF
+2019-0062,Novoperário,Lucas,87,,normal,RSSSF
+2019-0062,SERC,PC,26,,normal,RSSSF
+2019-0062,SERC,Kanu,31,,penalti,RSSSF
+2019-0062,SERC,Billy,75,,normal,RSSSF
+2019-0063,Águia Negra,Cleiton,62,,normal,RSSSF
+2019-0063,Aquidauanense,Peterson,58,,normal,RSSSF
+2019-0063,Aquidauanense,Tiziu,90,1,normal,RSSSF
+2019-0064,União-MS,João Victor,67,,normal,RSSSF
+2019-0064,Operário-MS,Jones,51,,normal,RSSSF
+2019-0064,Operário-MS,Jones,81,,penalti,RSSSF
+2019-0064,Operário-MS,Alberto,55,,penalti,RSSSF
+2019-0065,Corumbaense,Bruno Santos,40,,normal,RSSSF
+2019-0065,Corumbaense,Romarinho,83,,normal,RSSSF
+2019-0065,7 de Setembro-MS,Otacílio Neto,45,1,falta,RSSSF
+2019-0065,7 de Setembro-MS,Gugu,80,,penalti,RSSSF
+2019-0066,Operário de Dourados,Altino,64,,falta,RSSSF
+2019-0066,Comercial-MS,Gilmar,7,,normal,RSSSF
+2019-0066,Comercial-MS,Gilmar,12,,normal,RSSSF
+2019-0066,Comercial-MS,Gilmar,32,,normal,RSSSF
+2019-0066,Comercial-MS,Gilson,11,,normal,RSSSF
+2019-0066,Comercial-MS,Lucas,16,,normal,RSSSF
+2019-0066,Comercial-MS,Lucas,45,2,normal,RSSSF
+2019-0066,Comercial-MS,Hiago,24,,normal,RSSSF
+2019-0066,Comercial-MS,Hiago,29,,penalti,RSSSF
+2019-0067,Aquidauanense,Agnaldo,37,,normal,RSSSF
+2019-0068,Corumbaense,Romarinho,7,,penalti,RSSSF
+2019-0068,Corumbaense,Bruno Santos,86,,normal,RSSSF
+2019-0068,Comercial-MS,André Bahia,5,,normal,RSSSF
+2019-0069,SERC,Billy,1,,normal,RSSSF
+2019-0070,7 de Setembro-MS,Ribeiro,8,,normal,RSSSF
+2019-0070,7 de Setembro-MS,Sena,25,,normal,RSSSF
+2019-0071,Operário-MS,Bruno Centeno,90,4,normal,RSSSF
+2019-0071,Aquidauanense,Baiano,83,,normal,RSSSF
+2019-0072,7 de Setembro-MS,Sena,87,,normal,RSSSF
+2019-0072,Costa Rica EC,Matheus Lucena,42,,normal,RSSSF
+2019-0073,Comercial-MS,Juninho Pavi,46,,normal,RSSSF
+2019-0074,Águia Negra,Guilherme,31,,normal,RSSSF
+2019-0074,Águia Negra,Kareca,72,,normal,RSSSF
+2019-0076,7 de Setembro-MS,Luiz Miguel,83,,normal,RSSSF
+2019-0076,Águia Negra,Kareca,47,,normal,RSSSF
+2019-0076,Águia Negra,Kareca,88,,normal,RSSSF
+2019-0076,Águia Negra,Salomão,76,,normal,RSSSF
+2019-0077,Comercial-MS,André Bahia,44,,normal,RSSSF
+2019-0077,Aquidauanense,Rodrigo Jesus,36,,normal,RSSSF
+2019-0077,Aquidauanense,Gilson,51,,contra,RSSSF
+2019-0078,Águia Negra,Kareca,63,,normal,RSSSF
+2019-0078,Águia Negra,Jorginho,84,,normal,RSSSF
+2019-0078,7 de Setembro-MS,Giovani,13,,normal,RSSSF
+2019-0079,Aquidauanense,Rodrigo Jesus,34,,normal,RSSSF
+2019-0079,Águia Negra,Cleiton,51,,normal,RSSSF
+2019-0079,Águia Negra,Kareca,62,,normal,RSSSF
+2019-0080,Aquidauanense,Agnaldo,46,,normal,RSSSF
+2020-0001,Águia Negra,Kareca,23,,normal,RSSSF
+2020-0001,Águia Negra,Salomão,45,1,normal,RSSSF
+2020-0002,Maracaju,Alexandre,14,,normal,RSSSF
+2020-0003,Comercial-MS,Wallace,13,,normal,RSSSF
+2020-0003,Águia Negra,Salomão,22,,penalti,RSSSF
+2020-0003,Águia Negra,Erick Bahia,52,,normal,RSSSF
+2020-0004,Aquidauanense,Keverson,71,,normal,RSSSF
+2020-0004,Aquidauanense,Keverson,75,,normal,RSSSF
+2020-0004,Aquidauanense,Diego,83,,normal,RSSSF
+2020-0004,SERC,Alex Faria,62,,normal,RSSSF
+2020-0005,Costa Rica EC,Sandrinho,41,,normal,RSSSF
+2020-0005,Costa Rica EC,Firmino,78,,normal,RSSSF
+2020-0006,Operário-MS,Maycon Alagoano,34,,normal,RSSSF
+2020-0006,Operário-MS,Patrick,77,,normal,RSSSF
+2020-0006,Operário-MS,Ávine,86,,normal,RSSSF
+2020-0006,Operário-MS,Rhuan,89,,normal,RSSSF
+2020-0006,Pontaporanense,Leonardo,27,,normal,RSSSF
+2020-0007,SERC,Mailson,45,1,normal,RSSSF
+2020-0007,SERC,Mailson,73,,normal,RSSSF
+2020-0007,Operário-MS,Jonatas Obina,62,,normal,RSSSF
+2020-0008,Costa Rica EC,Marcus Vinícius,59,,normal,RSSSF
+2020-0008,Costa Rica EC,Gugu,76,,normal,RSSSF
+2020-0009,Nova Andradina,Hikaro,18,,normal,RSSSF
+2020-0009,Corumbaense,Jefferson Paulista,84,,normal,RSSSF
+2020-0010,Comercial-MS,Marcelinho,19,,normal,RSSSF
+2020-0010,Comercial-MS,Eduardo Sapinho,49,,normal,RSSSF
+2020-0010,Comercial-MS,Eduardo Sapinho,90,1,normal,RSSSF
+2020-0010,Maracaju,Marcos Túlio,39,,normal,RSSSF
+2020-0010,Maracaju,Maycon,42,,normal,RSSSF
+2020-0012,SERC,Ian,11,,normal,RSSSF
+2020-0012,Comercial-MS,Thiago,32,,normal,RSSSF
+2020-0013,Operário-MS,Borges,81,,normal,RSSSF
+2020-0013,Operário-MS,Richely,90,2,normal,RSSSF
+2020-0013,Aquidauanense,Keverson,49,,normal,RSSSF
+2020-0013,Aquidauanense,Agnaldo,66,,normal,RSSSF
+2020-0014,Costa Rica EC,Mohamed,30,,normal,RSSSF
+2020-0014,Costa Rica EC,Firmino,38,,normal,RSSSF
+2020-0014,Costa Rica EC,Firmino,41,,normal,RSSSF
+2020-0014,Costa Rica EC,Felipe,45,2,normal,RSSSF
+2020-0014,Maracaju,Marcos Túlio,24,,normal,RSSSF
+2020-0014,Maracaju,Douglas Candango,32,,normal,RSSSF
+2020-0014,Maracaju,Douglas Candango,52,,normal,RSSSF
+2020-0014,Maracaju,Douglas Candango,89,,penalti,RSSSF
+2020-0015,Águia Negra,Preto,78,,normal,RSSSF
+2020-0015,Águia Negra,Preto,83,,normal,RSSSF
+2020-0015,Corumbaense,Jefferson Tanque,54,,normal,RSSSF
+2020-0016,Nova Andradina,Ivamar,3,,normal,RSSSF
+2020-0016,Operário-MS,Patrick,27,,normal,RSSSF
+2020-0016,Operário-MS,Jonatas Obina,51,,normal,RSSSF
+2020-0016,Operário-MS,Maycon Alagoano,69,,normal,RSSSF
+2020-0017,Corumbaense,Jefferson Paulista,74,,normal,RSSSF
+2020-0017,Corumbaense,Vandinho,85,,normal,RSSSF
+2020-0017,SERC,Sílvio,22,,normal,RSSSF
+2020-0018,Aquidauanense,Keverson,39,,penalti,RSSSF
+2020-0019,Pontaporanense,Leleu,85,,normal,RSSSF
+2020-0019,Pontaporanense,Leleu,90,,normal,RSSSF
+2020-0020,Costa Rica EC,Marcus Vinícius,45,,penalti,RSSSF
+2020-0020,Costa Rica EC,Marcus Vinícius,68,,normal,RSSSF
+2020-0020,Águia Negra,Jorginho,43,,normal,RSSSF
+2020-0020,Águia Negra,Preto,55,,normal,RSSSF
+2020-0021,Águia Negra,Preto,46,,normal,RSSSF
+2020-0021,Águia Negra,Erick Bahia,79,,normal,RSSSF
+2020-0021,Aquidauanense,Keverson,65,,penalti,RSSSF
+2020-0022,SERC,Gabriel,66,,normal,RSSSF
+2020-0022,SERC,Edmar Goiano,90,2,normal,RSSSF
+2020-0023,Comercial-MS,Noturno,84,,normal,RSSSF
+2020-0023,Comercial-MS,Rhuan,88,,normal,RSSSF
+2020-0024,Maracaju,Douglas Candango,69,,normal,RSSSF
+2020-0026,Operário-MS,Igor Vilela,42,,normal,RSSSF
+2020-0027,Águia Negra,Pedro,47,,normal,RSSSF
+2020-0027,Águia Negra,Cleiton,80,,normal,RSSSF
+2020-0028,Corumbaense,Willian,90,1,penalti,RSSSF
+2020-0029,SERC,Kanu,54,,normal,RSSSF
+2020-0029,SERC,Gabriel Rosseto,63,,normal,RSSSF
+2020-0030,Costa Rica EC,Mohamed,18,,normal,RSSSF
+2020-0030,Aquidauanense,Mauro Viana,29,,normal,RSSSF
+2020-0030,Aquidauanense,Agnaldo,60,,normal,RSSSF
+2020-0030,Aquidauanense,Beleu,83,,penalti,RSSSF
+2020-0031,SERC,Gabriel,17,,normal,RSSSF
+2020-0031,SERC,Kanu,35,,normal,RSSSF
+2020-0031,SERC,Luciano,55,,penalti,RSSSF
+2020-0031,SERC,David,67,,normal,RSSSF
+2020-0031,Nova Andradina,Guilherme Alves,60,,normal,RSSSF
+2020-0033,Aquidauanense,Otacílio Neto,2,,normal,RSSSF
+2020-0033,Aquidauanense,Otacílio Neto,17,,normal,RSSSF
+2020-0033,Pontaporanense,Leleu,90,1,normal,RSSSF
+2020-0034,Operário-MS,Vinícius,46,,normal,RSSSF
+2020-0035,Comercial-MS,Gabriel Ventura,49,,penalti,RSSSF
+2020-0036,Maracaju,Sidney,50,,normal,RSSSF
+2020-0036,Maracaju,Douglas Candango,61,,normal,RSSSF
+2020-0036,SERC,Kanu,57,,normal,RSSSF
+2020-0036,SERC,David,89,,normal,RSSSF
+2020-0037,Nova Andradina,Thiaguinho,56,,normal,RSSSF
+2020-0037,Nova Andradina,Adyson Pombo,73,,normal,RSSSF
+2020-0037,Aquidauanense,Jefferson Magé,26,,normal,RSSSF
+2020-0037,Aquidauanense,Dieguinho,32,,normal,RSSSF
+2020-0037,Aquidauanense,Beleu,43,,normal,RSSSF
+2020-0037,Aquidauanense,Otacílio Neto,45,5,normal,RSSSF
+2020-0037,Aquidauanense,Otacílio Neto,65,,normal,RSSSF
+2020-0037,Aquidauanense,Otacílio Neto,71,,normal,RSSSF
+2020-0038,Pontaporanense,Leleu,61,,penalti,RSSSF
+2020-0038,Comercial-MS,Bruninho,16,,normal,RSSSF
+2020-0038,Comercial-MS,Marcelinho,40,,normal,RSSSF
+2020-0038,Comercial-MS,Lucas Paulista,59,,penalti,RSSSF
+2020-0041,Operário-MS,Pretinho,20,,normal,RSSSF
+2020-0041,Operário-MS,Ravel,85,,normal,RSSSF
+2020-0041,Costa Rica EC,Jhoninha,56,,normal,RSSSF
+2020-0043,Corumbaense,Fabinho,19,,normal,RSSSF
+2020-0043,Corumbaense,Fabinho,52,,penalti,RSSSF
+2020-0043,Pontaporanense,Léo,34,,normal,RSSSF
+2020-0044,Comercial-MS,Wallace,65,,normal,RSSSF
+2020-0044,Comercial-MS,João Paulo,88,,normal,RSSSF
+2020-0044,Comercial-MS,Lucas Lorenzi,90,4,normal,RSSSF
+2020-0045,SERC,Kanu,61,,penalti,RSSSF
+2020-0047,Operário-MS,Jonatas Obina,72,,normal,RSSSF
+2020-0049,Costa Rica EC,Frontini,15,,normal,RSSSF
+2020-0049,Costa Rica EC,Alexandre Firmino,88,,normal,RSSSF
+2020-0049,SERC,Cristiano Lopes,57,,normal,RSSSF
+2020-0052,Operário-MS,Jonatas Obina,21,,normal,RSSSF
+2020-0052,Comercial-MS,Lucas Paulista,31,,normal,RSSSF
+2020-0053,SERC,Kanu,44,,penalti,RSSSF
+2020-0053,SERC,Kanu,84,,penalti,RSSSF
+2020-0053,SERC,Wellington,45,3,normal,RSSSF
+2020-0053,SERC,Cristiano Lopes,50,,normal,RSSSF
+2020-0054,SERC,Kanu,77,,normal,RSSSF
+2020-0055,Águia Negra,Kareca,17,,normal,RSSSF
+2020-0055,Águia Negra,Virgulino,43,,normal,RSSSF
+2020-0055,Águia Negra,Guilherme,59,,normal,RSSSF
+2020-0057,Aquidauanense,Léo Mineiro,35,,normal,RSSSF
+2020-0057,Aquidauanense,Léo Mineiro,88,,normal,RSSSF
+2020-0057,Aquidauanense,Mauro,53,,normal,RSSSF
+2020-0057,Comercial-MS,Anderson,3,,normal,RSSSF
+2020-0057,Comercial-MS,João Paulo,61,,normal,RSSSF
+2020-0059,Águia Negra,Virgulino,45,,normal,RSSSF
+2023-0001,Dourados AC,Jair,25,,normal,RSSSF
+2023-0002,Aquidauanense,Bruninho,80,,normal,RSSSF
+2023-0003,Ivinhema,Douglas,15,,normal,RSSSF
+2023-0003,Ivinhema,Bruno,23,,normal,RSSSF
+2023-0003,Ivinhema,Diego Pontes,76,,normal,RSSSF
+2023-0004,Novoperário,Luan,60,,normal,RSSSF
+2023-0005,Ivinhema,Douglas,45,6,normal,RSSSF
+2023-0006,Operário de Dourados,Rodrigo Melo,32,,normal,RSSSF
+2023-0006,Operário de Dourados,Rian,90,3,normal,RSSSF
+2023-0006,Aquidauanense,Renê Silva,87,,normal,RSSSF
+2023-0007,Aquidauanense,Júlio César,45,1,penalti,RSSSF
+2023-0007,Aquidauanense,Matheus Cabañas,84,,normal,RSSSF
+2023-0007,Aquidauanense,Renê,90,7,normal,RSSSF
+2023-0007,Ivinhema,Douglas,27,,normal,RSSSF
+2023-0008,Dourados AC,Pedro Isidoro,24,,normal,RSSSF
+2023-0008,Dourados AC,Robinho,72,,normal,RSSSF
+2023-0009,Dourados AC,Dandan,40,,normal,RSSSF
+2023-0010,Novoperário,Rodriguinho,15,,normal,RSSSF
+2023-0010,Novoperário,Luan,26,,normal,RSSSF
+2023-0010,Ivinhema,Bruno,49,,normal,RSSSF
+2023-0011,Aquidauanense,Matheus Cabañas,18,,normal,RSSSF
+2023-0011,Aquidauanense,João Victor,59,,normal,RSSSF
+2023-0011,Dourados AC,Mateus Bastos,25,,normal,RSSSF
+2023-0011,Dourados AC,Jair,28,,normal,RSSSF
+2023-0012,Operário de Dourados,Rodrigo Melo,7,,normal,RSSSF
+2023-0012,Operário de Dourados,Rodrigo Melo,23,,normal,RSSSF
+2023-0012,Operário de Dourados,Rodrigo Melo,54,,normal,RSSSF
+2023-0012,Operário de Dourados,Thomas,46,,normal,RSSSF
+2023-0012,Novoperário,Geraldo,31,,normal,RSSSF
+2023-0012,Novoperário,Rodriguinho,48,,normal,RSSSF
+2023-0012,Novoperário,Cássio,78,,normal,RSSSF
+2023-0012,Novoperário,Cássio,82,,normal,RSSSF
+2023-0013,Ivinhema,Vitão,1,,normal,RSSSF
+2023-0013,Operário de Dourados,Rodrigo Melo,45,4,normal,RSSSF
+2023-0014,Novoperário,Rodriguinho,14,,normal,RSSSF
+2023-0014,Novoperário,Lucas Pezão,41,,normal,RSSSF
+2023-0014,Novoperário,Luan,90,3,normal,RSSSF
+2023-0015,Aquidauanense,Neto,58,,normal,RSSSF
+2023-0015,Aquidauanense,Matheus Cabañas,70,,normal,RSSSF
+2023-0015,Operário de Dourados,Andrey,49,,normal,RSSSF
+2023-0016,Dourados AC,Flaviano,21,,normal,RSSSF
+2023-0016,Dourados AC,Felipe,75,,normal,RSSSF
+2023-0016,Ivinhema,Marquinhos,34,,normal,RSSSF
+2023-0017,Dourados AC,Mateus Bastos,74,,normal,RSSSF
+2023-0018,Ivinhema,Douglas,42,,normal,RSSSF
+2023-0018,Ivinhema,Vitão,45,4,normal,RSSSF
+2023-0018,Ivinhema,Thiago,73,,normal,RSSSF
+2023-0018,Ivinhema,Bruno,76,,normal,RSSSF
+2023-0018,Ivinhema,Bruno,85,,normal,RSSSF
+2023-0019,Ivinhema,Marquinhos,11,,normal,RSSSF
+2023-0019,Novoperário,Luan,37,,normal,RSSSF
+2023-0020,Operário de Dourados,Rodrigo Melo,90,1,normal,RSSSF
+2023-0020,Dourados AC,Firmino,26,,normal,RSSSF
+2023-0020,Dourados AC,Guilherme Olavo,37,,normal,RSSSF
+2023-0022,Comercial-MS,Gustavo,45,,normal,RSSSF
+2023-0022,Operário-MS,Márcio Luiz,1,,normal,RSSSF
+2023-0022,Operário-MS,Felipe Chaves,45,6,normal,RSSSF
+2023-0022,Operário-MS,Kaíque Maciel,90,2,normal,RSSSF
+2023-0023,Coxim,Tales,70,,normal,RSSSF
+2023-0024,SERC,Macedo,52,,normal,RSSSF
+2023-0024,SERC,Mailson,73,,normal,RSSSF
+2023-0025,Costa Rica EC,Fábio Augusto,45,,normal,RSSSF
+2023-0026,Coxim,Kim,37,,normal,RSSSF
+2023-0026,Operário-MS,Tony Junior,2,,normal,RSSSF
+2023-0026,Operário-MS,Tony Junior,45,3,normal,RSSSF
+2023-0026,Operário-MS,Irapuan,80,,normal,RSSSF
+2023-0026,Operário-MS,Alfredo,88,,normal,RSSSF
+2023-0027,SERC,Vinícius,2,,normal,RSSSF
+2023-0029,SERC,João Pedro,6,,normal,RSSSF
+2023-0029,SERC,Joaninha,15,,normal,RSSSF
+2023-0029,Comercial-MS,Pedro Henrique,39,,normal,RSSSF
+2023-0030,Costa Rica EC,Cristiano,90,11,normal,RSSSF
+2023-0031,SERC,João Pedro Santos,50,,normal,RSSSF
+2023-0031,SERC,Luiz Alceu,58,,normal,RSSSF
+2023-0031,SERC,Mailson,90,2,normal,RSSSF
+2023-0031,Costa Rica EC,João Victor,25,,normal,RSSSF
+2023-0031,Costa Rica EC,Cristiano,57,,normal,RSSSF
+2023-0031,Costa Rica EC,Cristiano,80,,normal,RSSSF
+2023-0031,Costa Rica EC,Cristiano,89,,normal,RSSSF
+2023-0033,SERC,Léo Chrispim,69,,normal,RSSSF
+2023-0034,SERC,Eliakim,44,,contra,RSSSF
+2023-0034,Coxim,Braian,41,,normal,RSSSF
+2023-0035,Costa Rica EC,Fabinho,23,,normal,RSSSF
+2023-0035,Costa Rica EC,Cristiano,64,,normal,RSSSF
+2023-0035,Costa Rica EC,Guilherme,87,,normal,RSSSF
+2023-0036,Operário-MS,Tony Junior,77,,normal,RSSSF
+2023-0036,Operário-MS,Tony Junior,82,,normal,RSSSF
+2023-0036,Operário-MS,Marcio Kaique,88,,normal,RSSSF
+2023-0037,Comercial-MS,Breno Cruz,77,,normal,RSSSF
+2023-0037,Comercial-MS,Henrique Mumu,90,4,normal,RSSSF
+2023-0037,Costa Rica EC,Luizão,45,,normal,RSSSF
+2023-0037,Costa Rica EC,Léo Júnior,73,,normal,RSSSF
+2023-0038,Operário-MS,Lucão,45,6,normal,RSSSF
+2023-0038,Operário-MS,Fernandinho,90,3,normal,RSSSF
+2023-0038,SERC,Alan,35,,normal,RSSSF
+2023-0039,Operário-MS,Kaíque Maciel,74,,normal,RSSSF
+2023-0040,Coxim,Elber,8,,normal,RSSSF
+2023-0041,Aquidauanense,Matheus Cabañas,88,,normal,RSSSF
+2023-0042,Novoperário,Luan,17,,normal,RSSSF
+2023-0042,Novoperário,Lisandro,90,3,normal,RSSSF
+2023-0043,Ivinhema,Tiaguinho,20,,normal,RSSSF
+2023-0043,Ivinhema,Marcus Vinicius,47,,normal,RSSSF
+2023-0043,Ivinhema,Bruno,90,2,normal,RSSSF
+2023-0044,Dourados AC,Firmino,45,11,normal,RSSSF
+2023-0044,Dourados AC,Douglas Guedes,56,,normal,RSSSF
+2023-0045,Costa Rica EC,João Victor,62,,normal,RSSSF
+2023-0045,Costa Rica EC,Luan Macaé,90,3,normal,RSSSF
+2023-0046,Ivinhema,Douglas,9,,normal,RSSSF
+2023-0046,Ivinhema,Douglas,15,,normal,RSSSF
+2023-0046,SERC,Kanu,7,,normal,RSSSF
+2023-0046,SERC,Joaninha,38,,normal,RSSSF
+2023-0046,SERC,Joaninha,45,2,normal,RSSSF
+2023-0046,SERC,Dudu,81,,normal,RSSSF
+2023-0047,Dourados AC,Firmino,1,,normal,RSSSF
+2023-0047,Dourados AC,Mateus Bastos,51,,normal,RSSSF
+2023-0047,Dourados AC,Mateus Bastos,80,,normal,RSSSF
+2023-0047,Dourados AC,Eduardo Porto,79,,normal,RSSSF
+2023-0047,Dourados AC,Felipe Jesus,84,,normal,RSSSF
+2023-0047,Dourados AC,Felipe Jesus,87,,normal,RSSSF
+2023-0048,Operário-MS,Tony Junior,5,,normal,RSSSF
+2023-0048,Operário-MS,Tony Junior,26,,normal,RSSSF
+2023-0048,Operário-MS,Tony Junior,39,,normal,RSSSF
+2023-0048,Operário-MS,Johnny,18,,normal,RSSSF
+2023-0048,Novoperário,Luan,46,,normal,RSSSF
+2023-0049,Costa Rica EC,João Victor,48,,normal,RSSSF
+2023-0050,Operário-MS,Kaique,22,,normal,RSSSF
+2023-0050,Operário-MS,Johnny,24,,normal,RSSSF
+2023-0050,Dourados AC,Alemão,83,,normal,RSSSF
+2023-0051,Ivinhema,Vitão,78,,normal,RSSSF
+2023-0054,Costa Rica EC,Bruninho,44,,normal,RSSSF
+2023-0054,Operário-MS,Irapuan,90,3,normal,RSSSF
+2024-0001,Coxim,Cleiton,36,,normal,RSSSF
+2024-0001,FC Pantanal,Machado,15,,normal,RSSSF
+2024-0002,Náutico-MS,Lucas Caetano,5,,normal,RSSSF
+2024-0002,Costa Rica EC,Caio,43,,normal,RSSSF
+2024-0002,Costa Rica EC,Diego,45,6,normal,RSSSF
+2024-0002,Costa Rica EC,Leandro,65,,normal,RSSSF
+2024-0003,Operário-MS,Bruno Boca,28,,normal,RSSSF
+2024-0003,Operário-MS,Fell,83,,normal,RSSSF
+2024-0004,FC Pantanal,Kelvin,3,,contra,RSSSF
+2024-0004,FC Pantanal,Gabriel Vieira,89,,normal,RSSSF
+2024-0005,Operário-MS,Fernandinho,45,4,normal,RSSSF
+2024-0005,Operário-MS,Matheus Bidick,63,,normal,RSSSF
+2024-0006,Costa Rica EC,Diego,31,,normal,RSSSF
+2024-0006,Costa Rica EC,Marquinho Bala,78,,normal,RSSSF
+2024-0007,Coxim,Zambrano,9,,normal,RSSSF
+2024-0007,Coxim,João Baesso,17,,normal,RSSSF
+2024-0007,Coxim,João Baesso,58,,normal,RSSSF
+2024-0007,Náutico-MS,Rômulo,62,,normal,RSSSF
+2024-0008,Operário-MS,Bambelo,41,,normal,RSSSF
+2024-0009,Coxim,Gustavo Henrique,20,,normal,RSSSF
+2024-0010,FC Pantanal,Adriano Ferreira,10,,normal,RSSSF
+2024-0010,Operário-MS,Maurinho,30,,normal,RSSSF
+2024-0011,Operário-MS,Bambelo,40,,normal,RSSSF
+2024-0011,Operário-MS,Johnny,80,,normal,RSSSF
+2024-0012,Costa Rica EC,Tony Love,55,,normal,RSSSF
+2024-0012,Costa Rica EC,Felipe Jesus,73,,normal,RSSSF
+2024-0013,FC Pantanal,David Souza,23,,normal,RSSSF
+2024-0013,FC Pantanal,Raylan,45,2,normal,RSSSF
+2024-0013,Coxim,Caio Vidal,41,,normal,RSSSF
+2024-0014,Coxim,Cleiton,9,,normal,RSSSF
+2024-0014,Coxim,Caio Vidal,48,,normal,RSSSF
+2024-0014,Operário-MS,Fell,75,,normal,RSSSF
+2024-0014,Operário-MS,Leandro,90,3,normal,RSSSF
+2024-0016,Náutico-MS,Rômulo,18,,normal,RSSSF
+2024-0016,Náutico-MS,Lucas Caetano,44,,normal,RSSSF
+2024-0016,Náutico-MS,Lucas Caetano,46,,normal,RSSSF
+2024-0016,FC Pantanal,Raylan,41,,normal,RSSSF
+2024-0016,FC Pantanal,David Souza,45,,normal,RSSSF
+2024-0016,FC Pantanal,Dudu,62,,normal,RSSSF
+2024-0016,FC Pantanal,Dudu,66,,normal,RSSSF
+2024-0017,Operário-MS,Matheus Bidick,60,,normal,RSSSF
+2024-0017,Operário-MS,Fernandinho,63,,normal,RSSSF
+2024-0017,Operário-MS,Fell,80,,normal,RSSSF
+2024-0018,Náutico-MS,Rômulo,44,,normal,RSSSF
+2024-0018,Coxim,Caio Vidal,3,,normal,RSSSF
+2024-0018,Coxim,Caio Vidal,53,,normal,RSSSF
+2024-0018,Coxim,Caio Vidal,90,5,normal,RSSSF
+2024-0019,Coxim,Rui Charles,16,,normal,RSSSF
+2024-0019,Costa Rica EC,Joelson,62,,normal,RSSSF
+2024-0020,Operário-MS,Pedrinho,31,,normal,RSSSF
+2024-0021,Ivinhema,Gustavo Ribeiro,61,,normal,RSSSF
+2024-0021,Ivinhema,Vitor Hugo,75,,normal,RSSSF
+2024-0021,Ivinhema,Thiago,85,,normal,RSSSF
+2024-0022,Dourados AC,Thiago Moura,7,,normal,RSSSF
+2024-0022,Dourados AC,Flaviano,28,,normal,RSSSF
+2024-0022,Dourados AC,Aleff,73,,normal,RSSSF
+2024-0023,Aquidauanense,Bruno Chaves,27,,normal,RSSSF
+2024-0024,Corumbaense,Robson,40,,normal,RSSSF
+2024-0024,Corumbaense,Matheus,86,,normal,RSSSF
+2024-0024,Novoperário,Léo Gomes,16,,normal,RSSSF
+2024-0025,Ivinhema,Michel,38,,normal,RSSSF
+2024-0025,Ivinhema,João Vitor,66,,normal,RSSSF
+2024-0025,Corumbaense,Elieser,45,,normal,RSSSF
+2024-0025,Corumbaense,Alan Junior,88,,normal,RSSSF
+2024-0026,Novoperário,Jeferson Gibran,44,,normal,RSSSF
+2024-0026,Aquidauanense,Luiz Paulo,90,5,normal,RSSSF
+2024-0027,Aquidauanense,Willian,31,,normal,RSSSF
+2024-0027,Aquidauanense,Clayvert,46,,normal,RSSSF
+2024-0028,Dourados AC,Nonato,16,,normal,RSSSF
+2024-0028,Dourados AC,Thiago Moura,90,2,normal,RSSSF
+2024-0028,Novoperário,Kayque,69,,normal,RSSSF
+2024-0029,Ivinhema,Thiaguinho,54,,normal,RSSSF
+2024-0029,Dourados AC,Alan Abdala,80,,normal,RSSSF
+2024-0029,Dourados AC,Túlio Renan,82,,normal,RSSSF
+2024-0030,Corumbaense,Bruninho,56,,normal,RSSSF
+2024-0030,Aquidauanense,Willian,35,,normal,RSSSF
+2024-0031,Novoperário,Henrique Santos,23,,normal,RSSSF
+2024-0031,Novoperário,Henrique Santos,36,,normal,RSSSF
+2024-0031,Novoperário,Mateus Soler,75,,normal,RSSSF
+2024-0031,Ivinhema,Thiaguinho,8,,normal,RSSSF
+2024-0031,Ivinhema,Thiaguinho,13,,normal,RSSSF
+2024-0032,Dourados AC,Thiago Moura,49,,normal,RSSSF
+2024-0033,Dourados AC,Flaviano,55,,normal,RSSSF
+2024-0033,Aquidauanense,Elvis,90,2,normal,RSSSF
+2024-0034,Novoperário,Leandro Love,20,,normal,RSSSF
+2024-0034,Corumbaense,Leandro Love,27,,contra,RSSSF
+2024-0035,Aquidauanense,Willian,4,,normal,RSSSF
+2024-0035,Aquidauanense,Mikael,48,,normal,RSSSF
+2024-0036,Corumbaense,Pedrinho,35,,normal,RSSSF
+2024-0036,Corumbaense,Bruninho,38,,normal,RSSSF
+2024-0036,Corumbaense,Thiaguinho,44,,normal,RSSSF
+2024-0036,Corumbaense,Rincon,90,5,normal,RSSSF
+2024-0036,Ivinhema,Vitão,41,,normal,RSSSF
+2024-0038,Ivinhema,Dodô,9,,normal,RSSSF
+2024-0038,Ivinhema,Gustavo Corona,30,,normal,RSSSF
+2024-0038,Ivinhema,João Castello,46,,normal,RSSSF
+2024-0038,Aquidauanense,Pedro Neto,44,,normal,RSSSF
+2024-0038,Aquidauanense,Paulão,61,,normal,RSSSF
+2024-0039,Aquidauanense,Ataliba,17,,normal,RSSSF
+2024-0039,Aquidauanense,Rogério,86,,normal,RSSSF
+2024-0039,Aquidauanense,Bruno Chaves,90,2,normal,RSSSF
+2024-0039,Corumbaense,Matheus Leite,25,,normal,RSSSF
+2024-0039,Corumbaense,Cristian Paulo,40,,normal,RSSSF
+2024-0040,Dourados AC,Mateus Canhota,73,,normal,RSSSF
+2024-0042,Operário-MS,Fell,26,,normal,RSSSF
+2024-0044,FC Pantanal,David Souza,13,,normal,RSSSF
+2024-0044,FC Pantanal,Dudu,81,,normal,RSSSF
+2024-0044,Aquidauanense,Paulão,19,,normal,RSSSF
+2024-0044,Aquidauanense,Serginho,34,,normal,RSSSF
+2024-0045,Coxim,Caio Vidal,80,,normal,RSSSF
+2024-0045,Corumbaense,Rincon,60,,normal,RSSSF
+2024-0045,Corumbaense,Noturno,90,2,normal,RSSSF
+2024-0046,FC Pantanal,Everton Tiziu,90,1,normal,RSSSF
+2024-0047,Dourados AC,Túlio Renan,32,,normal,RSSSF
+2024-0047,Costa Rica EC,Felipe Sales,64,,normal,RSSSF
+2024-0048,Ivinhema,Lukas,35,,normal,RSSSF
+2024-0052,Dourados AC,Pepeto,28,,normal,RSSSF
+2024-0052,Dourados AC,Luan Rodrigues,90,7,normal,RSSSF
+2024-0053,Dourados AC,Dandan,75,,normal,RSSSF
+2024-0054,Operário-MS,Matheus Bidick,30,,normal,RSSSF
+2024-0054,Operário-MS,Pedrinho,39,,normal,RSSSF
+2024-0054,Operário-MS,Matheus Freire,81,,normal,RSSSF
+2024-0054,Dourados AC,Nonato,90,14,normal,RSSSF
+2025-0001,Aquidauanense,Lyncon Filipe,25,,normal,RSSSF
+2025-0001,Aquidauanense,Fernandinho,45,2,normal,RSSSF
+2025-0001,Ivinhema,Thiaguinho,45,6,normal,RSSSF
+2025-0001,Ivinhema,Elieser,81,,normal,RSSSF
+2025-0002,Operário-MS,Mauri,23,,normal,RSSSF
+2025-0002,Operário-MS,Matheus Bidick,27,,normal,RSSSF
+2025-0003,FC Pantanal,Jean,42,,normal,RSSSF
+2025-0003,Dourados AC,Bahia,16,,normal,RSSSF
+2025-0005,Costa Rica EC,Matheus Cabañas,74,,normal,RSSSF
+2025-0006,FC Pantanal,Flávio,82,,normal,RSSSF
+2025-0008,Águia Negra,Major,43,,normal,RSSSF
+2025-0008,Águia Negra,Washington,90,,normal,RSSSF
+2025-0008,Águia Negra,Pablo,90,5,normal,RSSSF
+2025-0008,Naviraiense,Walace,64,,normal,RSSSF
+2025-0008,Naviraiense,Darlysson,79,,normal,RSSSF
+2025-0009,Aquidauanense,Fernandinho,20,,normal,RSSSF
+2025-0009,Aquidauanense,Lyncon Filipe,34,,normal,RSSSF
+2025-0009,Aquidauanense,Taygor,42,,normal,RSSSF
+2025-0009,Aquidauanense,Taygor,50,,normal,RSSSF
+2025-0010,Corumbaense,Ataliba,11,,normal,RSSSF
+2025-0010,Corumbaense,Romário,90,5,normal,RSSSF
+2025-0011,FC Pantanal,Flávio,45,4,normal,RSSSF
+2025-0011,FC Pantanal,Flávio,51,,normal,RSSSF
+2025-0011,FC Pantanal,Robinho,73,,normal,RSSSF
+2025-0011,FC Pantanal,Léo Itaperuna,76,,normal,RSSSF
+2025-0011,Coxim,Rian,26,,normal,RSSSF
+2025-0012,Dourados AC,Júnior Prego,16,,normal,RSSSF
+2025-0012,Dourados AC,Túlio Renan,65,,normal,RSSSF
+2025-0012,Dourados AC,Gabriel Barcos,83,,normal,RSSSF
+2025-0013,Ivinhema,Wendel,40,,normal,RSSSF
+2025-0013,Ivinhema,Michel,56,,normal,RSSSF
+2025-0013,Ivinhema,Bacural,84,,normal,RSSSF
+2025-0013,Ivinhema,Tiuí,87,,normal,RSSSF
+2025-0014,Costa Rica EC,Bruninho,55,,normal,RSSSF
+2025-0014,Costa Rica EC,Alex Pernambucano,58,,normal,RSSSF
+2025-0014,Naviraiense,Kosinski,49,,normal,RSSSF
+2025-0014,Naviraiense,Kosinski,61,,normal,RSSSF
+2025-0015,Dourados AC,Júnior Prego,86,,normal,RSSSF
+2025-0016,Corumbaense,Noturno,79,,normal,RSSSF
+2025-0017,Ivinhema,Wellerson Uberaba,62,,normal,RSSSF
+2025-0018,Naviraiense,Kosinski,22,,normal,RSSSF
+2025-0018,Naviraiense,Kosinski,49,,normal,RSSSF
+2025-0018,Naviraiense,Wallace,27,,normal,RSSSF
+2025-0018,Naviraiense,Gustavo,51,,normal,RSSSF
+2025-0018,Aquidauanense,Lyncon Filipe,31,,normal,RSSSF
+2025-0019,Operário-MS,Matheus Bidick,60,,normal,RSSSF
+2025-0020,Águia Negra,Washington,53,,normal,RSSSF
+2025-0020,Costa Rica EC,Bruninho,10,,normal,RSSSF
+2025-0021,Dourados AC,Gabriel Barcos,82,,normal,RSSSF
+2025-0021,Dourados AC,Flaviano,90,7,normal,RSSSF
+2025-0021,Coxim,Lucas Simon,68,,normal,RSSSF
+2025-0021,Coxim,Tchê Tchê,72,,normal,RSSSF
+2025-0022,Aquidauanense,Gustavo Silva,43,,normal,RSSSF
+2025-0022,Costa Rica EC,Taygor,3,,contra,RSSSF
+2025-0022,Costa Rica EC,Bruninho,20,,normal,RSSSF
+2025-0022,Costa Rica EC,Bruninho,78,,normal,RSSSF
+2025-0022,Costa Rica EC,Valber,37,,normal,RSSSF
+2025-0023,Ivinhema,Thiaguinho,65,,normal,RSSSF
+2025-0023,Ivinhema,Elieser,90,2,normal,RSSSF
+2025-0024,Operário-MS,Douglas,48,,normal,RSSSF
+2025-0024,Operário-MS,Cezar,63,,normal,RSSSF
+2025-0024,Corumbaense,Romário,45,2,normal,RSSSF
+2025-0025,FC Pantanal,Pedro Neto,58,,normal,RSSSF
+2025-0025,FC Pantanal,Flavio,66,,normal,RSSSF
+2025-0025,FC Pantanal,Alisson,89,,normal,RSSSF
+2025-0026,Dourados AC,João Mariano,27,,normal,RSSSF
+2025-0027,Ivinhema,Elieser,52,,normal,RSSSF
+2025-0027,Ivinhema,Douglas,90,,normal,RSSSF
+2025-0028,Naviraiense,Gustavo Henrique,54,,normal,RSSSF
+2025-0028,Operário-MS,Sampaio,65,,normal,RSSSF
+2025-0029,Costa Rica EC,Cleiton,45,3,normal,RSSSF
+2025-0029,FC Pantanal,Júnior,23,,normal,RSSSF
+2025-0031,Dourados AC,Diogo Fogliato,24,,normal,RSSSF
+2025-0031,Dourados AC,Roger Henrique,85,,normal,RSSSF
+2025-0032,Operário-MS,Sampaio,57,,normal,RSSSF
+2025-0033,Coxim,Tchê Tchê,26,,normal,RSSSF
+2025-0033,Coxim,Alessandro,75,,normal,RSSSF
+2025-0033,Águia Negra,Washington,78,,normal,RSSSF
+2025-0034,FC Pantanal,Júnior Henrique,15,,normal,RSSSF
+2025-0034,FC Pantanal,Tássio,81,,normal,RSSSF
+2025-0034,FC Pantanal,Tássio,83,,normal,RSSSF
+2025-0034,Aquidauanense,Fernandinho,52,,normal,RSSSF
+2025-0034,Aquidauanense,Lyncon Filipe,76,,normal,RSSSF
+2025-0035,Ivinhema,Thiaguinho,9,,normal,RSSSF
+2025-0035,Ivinhema,Elieser,25,,normal,RSSSF
+2025-0035,Ivinhema,Wendel,47,,normal,RSSSF
+2025-0035,Ivinhema,Wendel,48,,normal,RSSSF
+2025-0035,Ivinhema,Jonas Tiuí,74,,normal,RSSSF
+2025-0035,Ivinhema,Gean Carlo,85,,normal,RSSSF
+2025-0035,Corumbaense,Matheus Rodrigues,34,,normal,RSSSF
+2025-0036,Aquidauanense,Arthur Macaé,37,,normal,RSSSF
+2025-0036,Operário-MS,Everton Kanela,4,,normal,RSSSF
+2025-0036,Operário-MS,João Villela,42,,normal,RSSSF
+2025-0036,Operário-MS,Mauri,54,,normal,RSSSF
+2025-0037,Corumbaense,Donato,82,,normal,RSSSF
+2025-0037,Coxim,Rian,45,,normal,RSSSF
+2025-0037,Coxim,Luis Fernando,59,,normal,RSSSF
+2025-0039,Ivinhema,Thiaguinho,7,,normal,RSSSF
+2025-0039,Ivinhema,Dodô,90,12,normal,RSSSF
+2025-0040,Costa Rica EC,Bruninho,40,,normal,RSSSF
+2025-0040,Costa Rica EC,Cristiano,90,5,normal,RSSSF
+2025-0040,Dourados AC,Gabriel Barcos,71,,normal,RSSSF
+2025-0040,Dourados AC,Sapeka,83,,normal,RSSSF
+2025-0041,Operário-MS,Rafinha,49,,normal,RSSSF
+2025-0041,FC Pantanal,Tássio,36,,normal,RSSSF
+2025-0041,FC Pantanal,Léo Itaperuna,44,,normal,RSSSF
+2025-0041,FC Pantanal,Michael,55,,normal,RSSSF
+2025-0041,FC Pantanal,Jonatan Silva,79,,normal,RSSSF
+2025-0042,Naviraiense,Marquinhos,59,,normal,RSSSF
+2025-0042,Naviraiense,Gustavo Henrique,86,,normal,RSSSF
+2025-0043,Dourados AC,Gabriel Barcos,6,,normal,RSSSF
+2025-0043,Dourados AC,Gabriel Barcos,48,,normal,RSSSF
+2025-0043,Dourados AC,Gabriel Barcos,51,,normal,RSSSF
+2025-0043,Dourados AC,Flaviano,86,,normal,RSSSF
+2025-0043,Dourados AC,Túlio Renan,90,2,normal,RSSSF
+2025-0043,Aquidauanense,Igor Wolfart,56,,normal,RSSSF
+2025-0044,Águia Negra,Igor Caldeira,9,,normal,RSSSF
+2025-0044,Águia Negra,Jô,58,,normal,RSSSF
+2025-0044,Águia Negra,Léo Mineiro,90,2,normal,RSSSF
+2025-0044,Corumbaense,Romário,22,,normal,RSSSF
+2025-0044,Corumbaense,Romário,64,,normal,RSSSF
+2025-0045,Ivinhema,Fabinho,6,,normal,RSSSF
+2025-0045,Ivinhema,Elieser,56,,normal,RSSSF
+2025-0045,Costa Rica EC,Cristiano,29,,normal,RSSSF
+2025-0045,Costa Rica EC,Cleiton,35,,normal,RSSSF
+2025-0045,Costa Rica EC,Vandinho,45,,normal,RSSSF
+2025-0046,Águia Negra,Jô,30,,normal,RSSSF
+2025-0046,Águia Negra,Lucas Paulista,53,,normal,RSSSF
+2025-0046,Dourados AC,Gabriel Barcos,35,,normal,RSSSF
+2025-0047,Operário-MS,Matheus Bidick,80,,normal,RSSSF
+2025-0048,Dourados AC,Gabriel Barcos,40,,normal,RSSSF
+2025-0048,Dourados AC,Thiago Moura,55,,normal,RSSSF
+2025-0048,Águia Negra,Júlio,66,,normal,RSSSF
+2025-0049,Operário-MS,Rafinha,2,,normal,RSSSF
+2025-0049,Operário-MS,Kaio César,73,,normal,RSSSF
+2025-0049,Operário-MS,Theo Lanza,78,,normal,RSSSF
+2025-0049,Costa Rica EC,Cristiano,6,,normal,RSSSF
+2025-0050,Operário-MS,Bambelo,5,,normal,RSSSF
+2025-0050,Operário-MS,Rafinha,40,,normal,RSSSF
+2025-0050,FC Pantanal,Tássio,2,,normal,RSSSF
+2025-0050,FC Pantanal,Léo Itaperuna,56,,normal,RSSSF
+2025-0051,Ivinhema,Wendel,56,,normal,RSSSF
+2025-0052,FC Pantanal,Tássio,90,5,normal,RSSSF
+2025-0052,Operário-MS,Everton Kanela,57,,normal,RSSSF
+2025-0052,Operário-MS,Igor Santos,89,,normal,RSSSF
+2025-0053,Ivinhema,Elieser,2,,normal,RSSSF
+2025-0053,Ivinhema,Michel,49,,normal,RSSSF
+2025-0053,Ivinhema,Michel,68,,normal,RSSSF
+2025-0053,Ivinhema,Michel,82,,normal,RSSSF
+2025-0053,Águia Negra,Jô,13,,normal,RSSSF
+2025-0054,Operário-MS,Matheus Bidick,90,3,normal,RSSSF
+2025-0055,Operário-MS,João Villela,11,,normal,RSSSF
+2026-0001,Operário-MS,Jonas,27,,normal,RSSSF
+2026-0001,Operário-MS,Luisinho,39,,normal,RSSSF
+2026-0001,Operário-MS,Léo Fenga,90,2,normal,RSSSF
+2026-0002,CR Aquidauana,Nicolas,75,,normal,RSSSF
+2026-0002,Costa Rica EC,Bruninho,84,,normal,RSSSF
+2026-0003,FC Pantanal,Luizão,15,,normal,RSSSF
+2026-0003,Águia Negra,Eto'o,57,,normal,RSSSF
+2026-0003,Águia Negra,Vitor Ramos,63,,normal,RSSSF
+2026-0005,Bataguassu,Alex Choco,16,,normal,RSSSF
+2026-0005,Bataguassu,Felipe,58,,normal,RSSSF
+2026-0006,Ivinhema,Pedrinho,59,,normal,RSSSF
+2026-0006,Dourados AC,Júlio,6,,normal,RSSSF
+2026-0007,FC Pantanal,Coruja,16,,normal,RSSSF
+2026-0008,Costa Rica EC,Rogério,76,,normal,RSSSF
+2026-0009,Naviraiense,Jefferson,72,,normal,RSSSF
+2026-0010,Águia Negra,Vitor Ramos,66,,normal,RSSSF
+2026-0010,Bataguassu,Felipe,19,,normal,RSSSF
+2026-0011,Operário-MS,Robinho,19,,normal,RSSSF
+2026-0011,Operário-MS,Robinho,55,,normal,RSSSF
+2026-0011,Operário-MS,Eduardo Tanque,79,,normal,RSSSF
+2026-0012,Dourados AC,Luis Fernando,51,,normal,RSSSF
+2026-0013,CR Aquidauana,Geandro,23,,normal,RSSSF
+2026-0013,Naviraiense,João Carlos,51,,normal,RSSSF
+2026-0013,Naviraiense,Porto,86,,normal,RSSSF
+2026-0014,Corumbaense,Gabriel Lima,24,,normal,RSSSF
+2026-0014,Corumbaense,Charles,33,,normal,RSSSF
+2026-0014,Bataguassu,Alex Choco,48,,normal,RSSSF
+2026-0014,Bataguassu,Alex Choco,88,,normal,RSSSF
+2026-0014,Bataguassu,Chileno,90,4,normal,RSSSF
+2026-0015,FC Pantanal,Coruja,31,,normal,RSSSF
+2026-0015,FC Pantanal,Corona,51,,normal,RSSSF
+2026-0015,Costa Rica EC,Fernando,69,,normal,RSSSF
+2026-0016,Ivinhema,Pedrinho,16,,normal,RSSSF
+2026-0016,Operário-MS,Luisinho,25,,normal,RSSSF
+2026-0016,Operário-MS,Luisinho,32,,normal,RSSSF
+2026-0016,Operário-MS,Eduardo Tanque,35,,normal,RSSSF
+2026-0017,Bataguassu,Chileno,90,4,normal,RSSSF
+2026-0017,CR Aquidauana,Rômulo,68,,normal,RSSSF
+2026-0018,Costa Rica EC,Valber,2,,normal,RSSSF
+2026-0018,Dourados AC,Luisinho,90,4,normal,RSSSF
+2026-0019,Naviraiense,João Carlos,18,,normal,RSSSF
+2026-0019,Ivinhema,Tuninho,90,1,normal,RSSSF
+2026-0020,FC Pantanal,Coruja,1,,normal,RSSSF
+2026-0020,Corumbaense,Gustavo Clarindo,63,,normal,RSSSF
+2026-0021,Operário-MS,Lauder,89,,normal,RSSSF
+2026-0021,Águia Negra,Vitor Ramos,24,,normal,RSSSF
+2026-0022,CR Aquidauana,Wesley Pacheco,58,,normal,RSSSF
+2026-0022,Corumbaense,Vinícius Silva,90,1,normal,RSSSF
+2026-0023,FC Pantanal,João Lucas,49,,normal,RSSSF
+2026-0023,FC Pantanal,Max Eduardo,87,,normal,RSSSF
+2026-0023,Naviraiense,João Carlos,3,,normal,RSSSF
+2026-0023,Naviraiense,Augusto,25,,normal,RSSSF
+2026-0023,Naviraiense,Eduardo Brito,90,,normal,RSSSF
+2026-0024,Costa Rica EC,Valber,57,,normal,RSSSF
+2026-0024,Águia Negra,Lucas Formiga,90,3,normal,RSSSF
+2026-0025,Dourados AC,Denilton,90,9,normal,RSSSF
+2026-0025,Operário-MS,Danilinho,42,,normal,RSSSF
+2026-0026,Ivinhema,Tuninho,31,,normal,RSSSF
+2026-0026,Ivinhema,Jonatas,37,,normal,RSSSF
+2026-0026,Bataguassu,Alex Choco,45,2,normal,RSSSF
+2026-0027,Bataguassu,Alex Choco,27,,normal,RSSSF
+2026-0027,FC Pantanal,Corona,39,,normal,RSSSF
+2026-0028,Naviraiense,Porto,12,,normal,RSSSF
+2026-0028,Naviraiense,João Carlos,38,,normal,RSSSF
+2026-0028,Naviraiense,João Paulo,90,6,normal,RSSSF
+2026-0028,Dourados AC,Jean Roberto,45,2,normal,RSSSF
+2026-0029,Corumbaense,Rincón,17,,normal,RSSSF
+2026-0030,Águia Negra,Jo,47,,normal,RSSSF
+2026-0030,CR Aquidauana,Rômulo,6,,normal,RSSSF
+2026-0030,CR Aquidauana,Wesley Pacheco,43,,normal,RSSSF
+2026-0030,CR Aquidauana,Marcão,90,7,normal,RSSSF
+2026-0032,Costa Rica EC,Tcharles,46,,normal,RSSSF
+2026-0032,Naviraiense,Perea,86,,normal,RSSSF
+2026-0033,Dourados AC,Luisinho,7,,normal,RSSSF
+2026-0033,Dourados AC,Luisinho,80,,normal,RSSSF
+2026-0033,Dourados AC,Flaviano,30,,normal,RSSSF
+2026-0033,Dourados AC,Jean Lucca,45,4,normal,RSSSF
+2026-0033,Dourados AC,Dudu Arroz,84,,normal,RSSSF
+2026-0033,Dourados AC,Dudu Arroz,87,,normal,RSSSF
+2026-0033,Dourados AC,Yoel,90,3,normal,RSSSF
+2026-0033,Bataguassu,Antônio,54,,normal,RSSSF
+2026-0033,Bataguassu,Raul Sudati,63,,normal,RSSSF
+2026-0034,Ivinhema,Tuninho,45,3,normal,RSSSF
+2026-0035,Águia Negra,Vitor Ramos,84,,normal,RSSSF
+2026-0035,Corumbaense,Rincón,51,,normal,RSSSF
+2026-0036,Corumbaense,Charles,52,,normal,RSSSF
+2026-0036,Corumbaense,Rincón,75,,normal,RSSSF
+2026-0037,Bataguassu,Alex Choco,9,,normal,RSSSF
+2026-0037,Bataguassu,Alex Choco,72,,normal,RSSSF
+2026-0038,CR Aquidauana,Murilo Xavier,61,,normal,RSSSF
+2026-0038,CR Aquidauana,Murilo Xavier,90,4,normal,RSSSF
+2026-0040,Ivinhema,Wendel,48,,normal,RSSSF
+2026-0040,Ivinhema,Tuninho,90,5,normal,RSSSF
+2026-0040,Águia Negra,Vitão,71,,normal,RSSSF
+2026-0041,Operário-MS,Léo Fenga,40,,normal,RSSSF
+2026-0041,Operário-MS,Jonas,44,,normal,RSSSF
+2026-0041,Operário-MS,Leylon,90,7,normal,RSSSF
+2026-0041,Bataguassu,Alex Choco,30,,normal,RSSSF
+2026-0041,Bataguassu,Marcos Vinícius,89,,normal,RSSSF
+2026-0042,Dourados AC,Luisinho,10,,normal,RSSSF
+2026-0042,Dourados AC,Luisinho,83,,normal,RSSSF
+2026-0042,Dourados AC,Jeffinho,90,7,normal,RSSSF
+2026-0042,CR Aquidauana,Gabriel Ataliba,19,,normal,RSSSF
+2026-0042,CR Aquidauana,Wesley Pacheco,45,4,normal,RSSSF
+2026-0042,CR Aquidauana,Murilo Xavier,58,,normal,RSSSF
+2026-0043,FC Pantanal,Maicon,63,,normal,RSSSF
+2026-0043,FC Pantanal,Pedro Neto,70,,normal,RSSSF
+2026-0043,Ivinhema,Wendel,2,,normal,RSSSF
+2026-0043,Ivinhema,Filipe Alves,45,4,contra,RSSSF
+2026-0044,Águia Negra,Vitão,69,,normal,RSSSF
+2026-0044,Naviraiense,Augusto,21,,normal,RSSSF
+2026-0044,Naviraiense,Formigão,67,,normal,RSSSF
+2026-0045,Corumbaense,Robinho,45,4,normal,RSSSF
+2026-0045,Corumbaense,Fábio,90,,normal,RSSSF
+2026-0046,Bataguassu,Luizão,34,,normal,RSSSF
+2026-0046,Bataguassu,Alex Choco,56,,normal,RSSSF
+2026-0046,Ivinhema,Tiuí,76,,normal,RSSSF
+2026-0047,Dourados AC,Flaviano,25,,normal,RSSSF
+2026-0047,Corumbaense,Rincon,17,,normal,RSSSF
+2026-0048,Corumbaense,Cauã Andrade,68,,normal,RSSSF
+2026-0048,Corumbaense,Lucas Schmidt,83,,normal,RSSSF
+2026-0049,Ivinhema,Jonatas,3,,normal,RSSSF
+2026-0049,Ivinhema,Jonatas,38,,normal,RSSSF
+2026-0049,Ivinhema,Tuninho,50,,normal,RSSSF
+2026-0049,Ivinhema,Luan,68,,normal,RSSSF
+2026-0049,Bataguassu,Alex Choco,45,3,normal,RSSSF
+2026-0049,Bataguassu,Alex Choco,55,,normal,RSSSF
+2026-0049,Bataguassu,Alex Choco,74,,normal,RSSSF
+2026-0050,Corumbaense,Cauã Andrade,90,12,penalti,RSSSF
+2026-0050,Operário-MS,Robinho,69,,penalti,RSSSF
+2026-0050,Operário-MS,Gabriel Biteco,79,,normal,RSSSF
+2026-0051,Naviraiense,Negueba,18,,normal,RSSSF
+2026-0052,Bataguassu,Alex Choco,13,,normal,RSSSF
+2026-0052,Bataguassu,Alex Choco,19,,normal,RSSSF
+2026-0052,Bataguassu,Alex Choco,90,,normal,RSSSF
+2026-0052,Bataguassu,Breno,38,,normal,RSSSF
+2026-0054,Bataguassu,Marquinhos Murici,90,4,normal,RSSSF
+2026-0054,Operário-MS,Eduardo Tanque,39,,normal,RSSSF
+2026-0054,Operário-MS,Arthur Silva,54,,normal,RSSSF
+2026-0054,Operário-MS,Arthur Silva,62,,normal,RSSSF
+2026-0055,Operário-MS,Robinho,58,,normal,RSSSF
+2026-0055,Operário-MS,Léo Fenga,78,,normal,RSSSF
+2026-0055,Bataguassu,Pato,54,,normal,RSSSF

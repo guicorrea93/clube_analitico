@@ -1,0 +1,394 @@
+{
+ "115301": {
+  "id": "115301",
+  "nome_completo": "Real Brasília Futebol Clube",
+  "cidade": "Núcleo Bandeirante",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "2016-11-01",
+  "titulo": "Real Brasília - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Real Brasília",
+   "Real FC"
+  ]
+ },
+ "13688": {
+  "id": "13688",
+  "nome_completo": "Legião Futebol Clube",
+  "cidade": "Brasília",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "2001-05-11",
+  "titulo": "Legião - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Legião"
+  ]
+ },
+ "17769": {
+  "id": "17769",
+  "nome_completo": "Taguatinga Esporte Clube",
+  "cidade": "Taguatinga",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "1964-01-27",
+  "titulo": "Taguatinga - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Taguatinga"
+  ]
+ },
+ "2617": {
+  "id": "2617",
+  "nome_completo": "Brasiliense Futebol Clube",
+  "cidade": "Taguatinga",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "2000-08-01",
+  "titulo": "Brasiliense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Brasiliense"
+  ]
+ },
+ "3115": {
+  "id": "3115",
+  "nome_completo": "Associação Recreativa Cultural Unidos do Cruzeiro",
+  "cidade": "Cruzeiro",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "1961-10-21",
+  "titulo": "ARUC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "ARUC"
+  ]
+ },
+ "3136": {
+  "id": "3136",
+  "nome_completo": "Associação Desportiva Bandeirante",
+  "cidade": "Núcleo Bandeirante",
+  "uf": "DF",
+  "estado": null,
+  "pais": "Brasil",
+  "fundacao": "1975-11-08",
+  "titulo": "Bandeirante-DF - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Bandeirante-DF"
+  ]
+ },
+ "3158": {
+  "id": "3158",
+  "nome_completo": "Brasília Futebol Clube",
+  "cidade": "Brasília",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "1975-06-02",
+  "titulo": "Brasília - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Brasília"
+  ]
+ },
+ "3159": {
+  "id": "3159",
+  "nome_completo": "Grêmio Esportivo Brazlândia",
+  "cidade": "Brazlândia",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "1996-02-22",
+  "titulo": "Braz FC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Brazlândia"
+  ]
+ },
+ "3184": {
+  "id": "3184",
+  "nome_completo": "Sociedade Atlético Ceilandense",
+  "cidade": "Ceilândia",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "1977-07-08",
+  "titulo": "Ceilandense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Ceilandense"
+  ]
+ },
+ "3185": {
+  "id": "3185",
+  "nome_completo": "Ceilândia Esporte Clube",
+  "cidade": "Ceilândia",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "1978-03-27",
+  "titulo": "Ceilândia - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Ceilândia"
+  ]
+ },
+ "3191": {
+  "id": "3191",
+  "nome_completo": "Candango Esporte Clube",
+  "cidade": "Brasília",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "2001-07-05",
+  "titulo": "Candango EC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "CFZ-DF"
+  ]
+ },
+ "3228": {
+  "id": "3228",
+  "nome_completo": "Esporte Clube Dom Pedro Bandeirante",
+  "cidade": "Núcleo Bandeirante",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "1996-02-22",
+  "titulo": "Dom Pedro - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Dom Pedro"
+  ]
+ },
+ "3249": {
+  "id": "3249",
+  "nome_completo": "Bosque Formosa Esporte Clube",
+  "cidade": "Formosa",
+  "uf": "GO",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "1978-09-21",
+  "titulo": "Formosa - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Formosa"
+  ]
+ },
+ "3254": {
+  "id": "3254",
+  "nome_completo": "Sociedade Esportiva do Gama",
+  "cidade": "Gama",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "1975-11-15",
+  "titulo": "Gama - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Gama"
+  ]
+ },
+ "3272": {
+  "id": "3272",
+  "nome_completo": "Botafogo de Futebol e Regatas do Distrito Federal",
+  "cidade": "Novo Gama",
+  "uf": "GO",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "2004-07-14",
+  "titulo": "Botafogo-DF - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Botafogo-DF"
+  ]
+ },
+ "3330": {
+  "id": "3330",
+  "nome_completo": "Associação Atlética Luziânia",
+  "cidade": "Luziânia",
+  "uf": "GO",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "1926-12-13",
+  "titulo": "Luziânia - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Luziânia"
+  ]
+ },
+ "3383": {
+  "id": "3383",
+  "nome_completo": "Paranoá Esporte Clube",
+  "cidade": "Paranoá, Brasília",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "2000-04-30",
+  "titulo": "Paranoá - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Paranoá"
+  ]
+ },
+ "3399": {
+  "id": "3399",
+  "nome_completo": "Planaltina Esporte Clube",
+  "cidade": "Planaltina",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "1963-05-30",
+  "titulo": "Planaltina - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Planaltina"
+  ]
+ },
+ "3443": {
+  "id": "3443",
+  "nome_completo": "Samambaia Futebol Clube",
+  "cidade": "Samambaia",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "1993-01-29",
+  "titulo": "Samambaia - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Samambaia"
+  ]
+ },
+ "3448": {
+  "id": "3448",
+  "nome_completo": "Sociedade Esportiva Santa Maria",
+  "cidade": "Santa Maria",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "2000-07-05",
+  "titulo": "Santa Maria-DF - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Santa Maria-DF"
+  ]
+ },
+ "3481": {
+  "id": "3481",
+  "nome_completo": "Sobradinho Esporte Clube",
+  "cidade": "Sobradinho",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "1975-01-01",
+  "titulo": "Sobradinho - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Sobradinho"
+  ]
+ },
+ "3508": {
+  "id": "3508",
+  "nome_completo": "Paracatu Futebol Clube",
+  "cidade": "Paracatu",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "1966-06-05",
+  "titulo": "Paracatu - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Paracatu",
+   "Unaí"
+  ]
+ },
+ "35142": {
+  "id": "35142",
+  "nome_completo": "Capital Clube de Futebol",
+  "cidade": "Brasília",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": null,
+  "fundacao": "2005-07-05",
+  "titulo": "Capital CF - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Capital CF"
+  ]
+ },
+ "36589": {
+  "id": "36589",
+  "nome_completo": "Cruzeiro Futebol Clube",
+  "cidade": "Cruzeiro",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "2000-05-10",
+  "titulo": "Cruzeiro-DF - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Cruzeiro-DF"
+  ]
+ },
+ "42260": {
+  "id": "42260",
+  "nome_completo": "Clube de Regatas Guará",
+  "cidade": "Guará",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "1957-01-09",
+  "titulo": "CR Guará - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "CR Guará"
+  ]
+ },
+ "64527": {
+  "id": "64527",
+  "nome_completo": "Unaí Esporte Clube",
+  "cidade": "Unaí",
+  "uf": "MG",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "1966-06-05",
+  "titulo": "Unaí EC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Unaí EC"
+  ]
+ },
+ "64631": {
+  "id": "64631",
+  "nome_completo": "Riacho City",
+  "cidade": "Brasília",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "2003-06-27",
+  "titulo": "Riacho City - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Bolamense"
+  ]
+ },
+ "64632": {
+  "id": "64632",
+  "nome_completo": "SESP Brasília",
+  "cidade": "Brasília",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "2000-03-30",
+  "titulo": "SESP Brasília - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "SE Planaltina"
+  ]
+ },
+ "64634": {
+  "id": "64634",
+  "nome_completo": "Clube Atlético Taguatinga",
+  "cidade": "Taguatinga",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "1994-10-15",
+  "titulo": "CA Taguatinga - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "CA Taguatinga"
+  ]
+ },
+ "73490": {
+  "id": "73490",
+  "nome_completo": "Associação Desportiva Guará",
+  "cidade": "Guará",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "pais": "Brasil",
+  "fundacao": "0000-00-00",
+  "titulo": "AD Guará - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "AD Guará"
+  ]
+ }
+}

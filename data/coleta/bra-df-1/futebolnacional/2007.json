@@ -1,0 +1,517 @@
+{
+ "jogos_registrados": "56",
+ "jogos_com_resultado": "56",
+ "gols": "169",
+ "completude": "76.97",
+ "artilheiro": "Thiago Silva (Dom Pedro II) 10 gols",
+ "observacoes": "O Campeonato será disputado em 01 (uma) Fase, dividido em turno e returno. Com as 08 (oito) Associações participantes, jogando entre si (todas contra todas), pelo sistema de pontos corridos, num total de 14 (quatorze) rodadas, ao final dos 14 jogos a equipe que obtiver o maior número de pontos ganho sagrar-se-á Campeã do 32º Campeonato Brasiliense da 1ª Divisão de 2007, enquanto que as 02 ( duas ) últimas colocadas ou seja 7ª e 8ª, com pior índice técnico cairão para a 2ª Divisão de 2008",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "2007-01-21",
+   "mandante": "Luziânia",
+   "placar": "1-2",
+   "visitante": "Ceilândia",
+   "code": "09CF699EA5CDD1882510A21DFB76B367",
+   "nota": "[Serjão 22 | Gino 20, Giovani 59]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-01-21",
+   "mandante": "Dom Pedro II",
+   "placar": "2-4",
+   "visitante": "Unaí Itapuã",
+   "code": "FB179D1E916B3C465A7358F814C7C64E",
+   "nota": "[Thiago (2) 49, 57 | Paulão (2) 33, 89, Rogerinho (2) 38, 57]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-01-21",
+   "mandante": "Paranoá",
+   "placar": "0-1",
+   "visitante": "Brasiliense",
+   "code": "81EB57BC3AE3CD40484D4DE273385D32",
+   "nota": "[Aílson 55]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-01-21",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Gama",
+   "code": "424E7717F8766512270928781E7D194B",
+   "nota": "[Bruno de Jesus 71 | Alexandre Fávaro 54]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-01-28",
+   "mandante": "Ceilândia",
+   "placar": "3-2",
+   "visitante": "Dom Pedro II",
+   "code": "0610A8D0CECC05172FA1F2D985A73187",
+   "nota": "[Didão 04, Gino 27, Giovani 53p | Zinho 55, Michel 58]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-01-28",
+   "mandante": "Unaí Itapuã",
+   "placar": "1-0",
+   "visitante": "Luziânia",
+   "code": "4067400E56A808D89344F58A7D9B392D",
+   "nota": "[Rogerinho 82]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-01-28",
+   "mandante": "Brasiliense",
+   "placar": "3-3",
+   "visitante": "Esportivo",
+   "code": "4BC35CFD807588DDF27951795A6FDED4",
+   "nota": "[Warley 38, Allan Delon 45+1, Dimba 77 | Mariozan 04, Alcione (2) 22, 67]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-01-28",
+   "mandante": "Gama",
+   "placar": "3-2",
+   "visitante": "Paranoá",
+   "code": "6BD5B0B29B8DE808FB9D593446AC5744",
+   "nota": "[Neto Potiguar 05, Éder 49, André Borges 65 | Léo Guerreiro 07, Fabinho 90+3]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-04",
+   "mandante": "Unaí Itapuã",
+   "placar": "2-1",
+   "visitante": "Paranoá",
+   "code": "FD53C48424BB129A98C8E82849491592",
+   "nota": "[Fabrício 28, Paulão 45+2 | Leandrinho 63]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-04",
+   "mandante": "Dom Pedro II",
+   "placar": "2-3",
+   "visitante": "Brasiliense",
+   "code": "83C4C76A48373C680A269DFF9E7A81F8",
+   "nota": "[Zinho 29, Michel 90+2p | Dimba 31, Padovani 64, Allan Delon 72]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-04",
+   "mandante": "Luziânia",
+   "placar": "2-4",
+   "visitante": "Gama",
+   "code": "008207B0E3567A55069CC0E999B3F2C3",
+   "nota": "[Cléber (2) 46, 88 | Alexandre Fávaro (2) 06, 27, Éder 62, Neto Potiguar 68]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-04",
+   "mandante": "Ceilândia",
+   "placar": "3-1",
+   "visitante": "Esportivo",
+   "code": "75AE139A19B54155862901247DEE398D",
+   "nota": "[Giovani 58, Abimael (2) 63, 82 | Moura 67]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-09",
+   "mandante": "Gama",
+   "placar": "1-1",
+   "visitante": "Unaí Itapuã",
+   "code": "355B380AB66F7964F04FBF2A01207BFC",
+   "nota": "[André Borges 12 | Anderson 45+4]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-10",
+   "mandante": "Esportivo",
+   "placar": "2-2",
+   "visitante": "Dom Pedro II",
+   "code": "A67E49C0A3602FFE53BF2DF5DEDD0233",
+   "nota": "[Maninho 50, Alcione 66c | Michel (2) 15, 76]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-11",
+   "mandante": "Brasiliense",
+   "placar": "3-2",
+   "visitante": "Ceilândia",
+   "code": "D4E6D82BB4B96115CE38C46E19D29C91",
+   "nota": "[Dimba 21, Maia 65, Allan Delon 81 | Berg 51, Luiz Fernando 74]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-11",
+   "mandante": "Paranoá",
+   "placar": "2-1",
+   "visitante": "Luziânia",
+   "code": "A9354FFE9AC249D26F2D41095D8C1911",
+   "nota": "[Laércio 11, Léo Guerreiro 71 | Jean Carioca 13]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-25",
+   "mandante": "Paranoá",
+   "placar": "0-2",
+   "visitante": "Esportivo",
+   "code": "4050E43B53A56F32FE7E0FCD176D9C2D",
+   "nota": "[Marcelo Braz (2) 71, 73]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-25",
+   "mandante": "Luziânia",
+   "placar": "2-1",
+   "visitante": "Dom Pedro II",
+   "code": "411CE0A4CE77F596C377E4DF9775F446",
+   "nota": "[Dinda 59, Cléber 79 | Thiago 86]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-25",
+   "mandante": "Brasiliense",
+   "placar": "2-0",
+   "visitante": "Unaí Itapuã",
+   "code": "66C2DA3A43570504CC80C5931DD5A72E",
+   "nota": "[Warley (2) 39, 44]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-02-25",
+   "mandante": "Ceilândia",
+   "placar": "2-1",
+   "visitante": "Gama",
+   "code": "FC721E834219500589FB326ED8DD7946",
+   "nota": "[Berg 49, Luiz Henrique 61 | Marcelo Uberaba 42]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-03",
+   "mandante": "Dom Pedro II",
+   "placar": "3-2",
+   "visitante": "Paranoá",
+   "code": "8FA249CDB2D15C2C3E3F84A8814B1E47",
+   "nota": "[Zinho (2) 30, 64, Thiago 60 | Léo Guerreiro 35, Edcarlos 90+5]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-03",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Luziânia",
+   "code": "F6497463067F0FE85ECE2CA76553991D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-04",
+   "mandante": "Unaí Itapuã",
+   "placar": "1-2",
+   "visitante": "Ceilândia",
+   "code": "E81EBEF735D343F212F4EF24C04C9C03",
+   "nota": "[Rogerinho 43p | Sérgio Manoel 69p, Robinho 84]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-04",
+   "mandante": "Gama",
+   "placar": "0-0",
+   "visitante": "Brasiliense",
+   "code": "414AB15805AE7D7E8309C555C41F89BD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-10",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Unaí Itapuã",
+   "code": "3B83AC818BD786FEA63B8C9B6318B59B",
+   "nota": "[Leandro Porto 28, Rafael 76]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-10",
+   "mandante": "Dom Pedro II",
+   "placar": "2-2",
+   "visitante": "Gama",
+   "code": "32906E9810C4434D402A6804739017C4",
+   "nota": "[Thiago 02, Zinho 15 | André Borges, Marcelo Uberaba]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-11",
+   "mandante": "Luziânia",
+   "placar": "0-1",
+   "visitante": "Brasiliense",
+   "code": "4DFC487E815242E49446762DD94AB81F",
+   "nota": "[Warley 34]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-11",
+   "mandante": "Paranoá",
+   "placar": "0-0",
+   "visitante": "Ceilândia",
+   "code": "270027E063298EB9D347FE6D74B856D0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-16",
+   "mandante": "Gama",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "4D4CA0769D0C98598C0BE5257091E192",
+   "nota": "[Bruno de Jesus 85]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-17",
+   "mandante": "Brasiliense",
+   "placar": "5-0",
+   "visitante": "Paranoá",
+   "code": "B9AE031307C04C54D3AA1EC1B3B81035",
+   "nota": "[Adrianinho 45+3, Dimba (3) 46, 60p, 80, Kaká 55 (contra)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-17",
+   "mandante": "Ceilândia",
+   "placar": "0-0",
+   "visitante": "Luziânia",
+   "code": "4AF75579BCF958264F8C96E685181E2F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-18",
+   "mandante": "Unaí Itapuã",
+   "placar": "0-3",
+   "visitante": "Dom Pedro II",
+   "code": "E86DA26C0F8F337CE752503768A937F7",
+   "nota": "[Juninho 16, Rodrigo 73, Genílson 75]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-24",
+   "mandante": "Paranoá",
+   "placar": "0-1",
+   "visitante": "Gama",
+   "code": "E50BDE737928F3BF09F0A8ABA021B0AE",
+   "nota": "[André Borges 45+1]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-24",
+   "mandante": "Esportivo",
+   "placar": "0-1",
+   "visitante": "Brasiliense",
+   "code": "0429939FD31C803462AA91F738BD3135",
+   "nota": "[Adrianinho 17]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-24",
+   "mandante": "Dom Pedro II",
+   "placar": "2-1",
+   "visitante": "Ceilândia",
+   "code": "A9B8379334956CD74990DFDF611E0E6B",
+   "nota": "[Thiago 37p, Rodrigo 56 | Abimael 57]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-25",
+   "mandante": "Luziânia",
+   "placar": "1-1",
+   "visitante": "Unaí Itapuã",
+   "code": "A9DD49925DBA0FF6A9278F6773379923",
+   "nota": "[Valdo 37p | Carlão 27]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-30",
+   "mandante": "Gama",
+   "placar": "2-1",
+   "visitante": "Luziânia",
+   "code": "E9A17DBBCE7963F2048E6F05F4E54042",
+   "nota": "[Neto Potiguar 01, Valdir Tubarão 42 | Duda 74]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-31",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Ceilândia",
+   "code": "5AD94EAF3245804BFF0892EBE5278CD5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-31",
+   "mandante": "Paranoá",
+   "placar": "2-1",
+   "visitante": "Unaí Itapuã",
+   "code": "E9FEC81D8685C7403BE28FC663C874DD",
+   "nota": "[Alisson (2) 48, 72 | Marco Túlio 81]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-03-31",
+   "mandante": "Brasiliense",
+   "placar": "4-1",
+   "visitante": "Dom Pedro II",
+   "code": "4A9326257B0942E5349F4EDCDBB5575F",
+   "nota": "[Allan Delon 25, Dimba 45, Warley 62, Adrianinho 89 | Thiago 14p]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-07",
+   "mandante": "Luziânia",
+   "placar": "2-2",
+   "visitante": "Paranoá",
+   "code": "330DA0048F03EC48B781F562EA655A4A",
+   "nota": "[Valdo (2) 81, 90+3 | Léo Guerreiro (2) 59p, 72]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-07",
+   "mandante": "Unaí Itapuã",
+   "placar": "0-0",
+   "visitante": "Gama",
+   "code": "B24E68CA9BF42D90E556031B23622BC1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-07",
+   "mandante": "Ceilândia",
+   "placar": "3-3",
+   "visitante": "Brasiliense",
+   "code": "D43B97ADA15DE7C45043E95B70579807",
+   "nota": "[Reinaldo 02, Bruno 43, Didão 67 | Warley (3) 15, 30, 89]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-07",
+   "mandante": "Dom Pedro II",
+   "placar": "1-2",
+   "visitante": "Esportivo",
+   "code": "B6C8BAE448B4BD4A8066DA61CBF1EC0C",
+   "nota": "[Michel 34 | Leandro Porto (2) 02, 43c]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-13",
+   "mandante": "Gama",
+   "placar": "3-2",
+   "visitante": "Ceilândia",
+   "code": "0ED67F26DEFAA990FC73B6AF395759A0",
+   "nota": "[André Borges (2) 60p, 75, Rodrigo Ninja 70 | Sérgio Manoel 04f, Berg 53]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-14",
+   "mandante": "Esportivo",
+   "placar": "4-2",
+   "visitante": "Paranoá",
+   "code": "CF7B4C73B0DA11A9F39E9E3B1D69B86B",
+   "nota": "[Leandro Porto (2) 23, 61, Rafael 56, Welton 69 | Kaká 41, Alisson 86]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-14",
+   "mandante": "Unaí Itapuã",
+   "placar": "0-3",
+   "visitante": "Brasiliense",
+   "code": "58826B7EB24521E8E861222A65AF353C",
+   "nota": "[Adrianinho (2) 32, 74f, Rafael Toledo 54] [Brasiliense campeão]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-14",
+   "mandante": "Dom Pedro II",
+   "placar": "2-1",
+   "visitante": "Luziânia",
+   "code": "94325039BB000D4400ED7270C02B24F9",
+   "nota": "[Thiago 80p, Michel 84f | Duda 56]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-21",
+   "mandante": "Paranoá",
+   "placar": "2-0",
+   "visitante": "Dom Pedro II",
+   "code": "BC6544EB8F43FA8CD0A153E366CFA9F8",
+   "nota": "[Japão 57f, Alisson 87]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-21",
+   "mandante": "Luziânia",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "EA716DD731C432A2F11AED2587E1B6D5",
+   "nota": "[Marcelo Braz 16]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-21",
+   "mandante": "Brasiliense",
+   "placar": "2-2",
+   "visitante": "Gama",
+   "code": "3AE34FCC9D00EE74F90034482628EAAB",
+   "nota": "[Rodriguinho 23, Maia 44 | André Borges 62p, Luciano 79]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-21",
+   "mandante": "Ceilândia",
+   "placar": "0-1",
+   "visitante": "Unaí Itapuã",
+   "code": "1D5BEB5CF870F28A2AE7215945DF1E70",
+   "nota": "[Fabrício 69]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-28",
+   "mandante": "Unaí Itapuã",
+   "placar": "4-1",
+   "visitante": "Esportivo",
+   "code": "12E5DBA6A77D7791F1FF84234DDCDFD4",
+   "nota": "[Danilo 29p, Douglas 34, Bispo 68, Roberto 89 | Marcelo Braz 32]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-28",
+   "mandante": "Ceilândia",
+   "placar": "4-2",
+   "visitante": "Paranoá",
+   "code": "7D48E34AAF81BCBD87B64C70856EA178",
+   "nota": "[Luiz Fernando 32, Ânderson (2) 63, 68, Didão 82p | Val 45+16, Alisson 85p]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-28",
+   "mandante": "Gama",
+   "placar": "1-2",
+   "visitante": "Dom Pedro II",
+   "code": "1145D6DDE991C844094322AD9DD9C128",
+   "nota": "[Alexandre Fávaro 85 | Thiago (2) 07, 65]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "2007-04-28",
+   "mandante": "Brasiliense",
+   "placar": "1-3",
+   "visitante": "Luziânia",
+   "code": "1599BB6D972A91BCE493A5C85E368F77",
+   "nota": "[Warley 87 | Valdo (3), Cléber]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BA4C35FFB0C75C63794E0DEADCBEC121&lang=pt-br",
+ "campeao": "Brasiliense",
+ "vice": "Esportivo"
+}

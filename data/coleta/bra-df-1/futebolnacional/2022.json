@@ -1,0 +1,544 @@
+{
+ "jogos_registrados": "59",
+ "jogos_com_resultado": "59",
+ "gols": "178",
+ "completude": "78.43",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-22",
+   "mandante": "Ceilândia",
+   "placar": "3-0",
+   "visitante": "Gama",
+   "code": "53F7BCC4916AECD4D49F6AE958A553D8",
+   "nota": "[Gabriel Henrique 41, Hyuri 65, Gabriel Pedra 78]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-22",
+   "mandante": "Capital",
+   "placar": "1-1",
+   "visitante": "Taguatinga",
+   "code": "B361139A1A8FD6E86A39B554743F4AFD",
+   "nota": "[Roberto Pítio 51 | Luan 31]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-23",
+   "mandante": "Luziânia",
+   "placar": "0-2",
+   "visitante": "Brasília",
+   "code": "AD47C8F0F7E553259D0EA87940EFD045",
+   "nota": "[Cristiano 01 (contra), Ian Carlos 71]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-23",
+   "mandante": "Unaí",
+   "placar": "1-2",
+   "visitante": "Santa Maria",
+   "code": "36831031577EE1E8AA9404245C557B38",
+   "nota": "[Breno 47 | Watthimen (2) 36, 37]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-23",
+   "mandante": "Brasiliense",
+   "placar": "2-1",
+   "visitante": "Paranoá",
+   "code": "4A045BB5D7A453BB768F7E09BE6E6012",
+   "nota": "[Peu 04, Ferrugem 87 | Daniel Guerreiro 83]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-26",
+   "mandante": "Brasília",
+   "placar": "2-2",
+   "visitante": "Unaí",
+   "code": "22551377D896F96C231FC8381A2D7605",
+   "nota": "[Johnson 45+4, Júlio 54 (contra) | Matheus Farelo 04, Marcos Vinícius 08]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-26",
+   "mandante": "Paranoá",
+   "placar": "2-1",
+   "visitante": "Capital",
+   "code": "5C27620315440F9D176186F902DBD88A",
+   "nota": "[Daniel Guerreiro 37, Paulinho 84 | Clemente 09]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-26",
+   "mandante": "Santa Maria",
+   "placar": "2-3",
+   "visitante": "Ceilândia",
+   "code": "F4CA73BDD4464189230F0FCEFA924B24",
+   "nota": "[Da Silva 11, Watthimen 67 | Romarinho (3) 25, 43, 54]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-26",
+   "mandante": "Gama",
+   "placar": "3-2",
+   "visitante": "Brasiliense",
+   "code": "3F6A439B8B59D41C5FEAB0C69136FB87",
+   "nota": "[Iacovelli 03, Milla 37, Espeto 87 | Marcão 05, Aloísio 90+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-27",
+   "mandante": "Taguatinga",
+   "placar": "3-2",
+   "visitante": "Luziânia",
+   "code": "549BD33F1391795C05015E7ED641DB0F",
+   "nota": "[Felipe 03, Wisman (2) 07, 63 | Pelezinho 25, Lila 47]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-29",
+   "mandante": "Ceilândia",
+   "placar": "2-1",
+   "visitante": "Brasília",
+   "code": "0AC8EAB4F5A4770A52888054A9AEC14B",
+   "nota": "[Romário 19, Hyuri 78 | Weberthy Catatau 90]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-29",
+   "mandante": "Capital",
+   "placar": "0-0",
+   "visitante": "Gama",
+   "code": "DFC382F81218CBDAB5957A56F6208075",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-30",
+   "mandante": "Paranoá",
+   "placar": "4-2",
+   "visitante": "Taguatinga",
+   "code": "0D6151CA87B59D68BB4AE341118DDEAB",
+   "nota": "[Klécio 29, Michel Platini (2) 41, 62, Daniel Guerreiro 52 | Itamar 66, Henrique 90+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-30",
+   "mandante": "Brasiliense",
+   "placar": "2-1",
+   "visitante": "Santa Maria",
+   "code": "6544DE2F021DA09FDF6432BD80ED6367",
+   "nota": "[Aldo 15, Marcão 75 | Watthimen 20]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-30",
+   "mandante": "Unaí",
+   "placar": "0-0",
+   "visitante": "Luziânia",
+   "code": "08523B9F110385F819BEFEBA0A737E6E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-02",
+   "mandante": "Taguatinga",
+   "placar": "1-1",
+   "visitante": "Unaí",
+   "code": "D76E9DCC50639A0D50B5B859687805A9",
+   "nota": "[Evanilson 49 | Wagner Iguatu 83]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-02",
+   "mandante": "Santa Maria",
+   "placar": "1-4",
+   "visitante": "Capital",
+   "code": "350EECBDA799304ECCD26D6AE4B5D0F5",
+   "nota": "[Fagner 26 | Romarinho 15, Rafael Grampola 28, Wallace 64, Émerson 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-02",
+   "mandante": "Brasília",
+   "placar": "2-1",
+   "visitante": "Brasiliense",
+   "code": "98F1E20017A934EA6AD73FE5897C2E86",
+   "nota": "[Leandro Aguiar 45+3, Ian Carlos 69 | Kesley 63]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-03",
+   "mandante": "Gama",
+   "placar": "0-4",
+   "visitante": "Paranoá",
+   "code": "DC4C420CBCC63CDB951ED56DED8338F0",
+   "nota": "[Klécio 03, Regino 19, Michel Platini 58, Rodolfo 80 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-03",
+   "mandante": "Luziânia",
+   "placar": "1-3",
+   "visitante": "Ceilândia",
+   "code": "2EA6C685FC000B3F41ABFEED281B33EA",
+   "nota": "[Everton 72 | Tarta 40, Mirandinha 46, Cabralzinho 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-05",
+   "mandante": "Capital",
+   "placar": "4-1",
+   "visitante": "Brasília",
+   "code": "E683D4CA1E82E5C89BAE0EDA9E57D27B",
+   "nota": "[Rafael Grampola 66, Wallace Marques 75, Pedrinho 78, Romarinho 89 | Vinicius Machado 46]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-06",
+   "mandante": "Brasiliense",
+   "placar": "4-1",
+   "visitante": "Luziânia",
+   "code": "8736E5A8439F30C300BD43B177BD1B45",
+   "nota": "[Marcão (2) 19, 52, Luquinhas 22, Aloísio 40 | Badhuga 86 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-06",
+   "mandante": "Paranoá",
+   "placar": "0-0",
+   "visitante": "Santa Maria",
+   "code": "890F507D7FE95E3B2CAEC53B6F554CFF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-06",
+   "mandante": "Gama",
+   "placar": "0-0",
+   "visitante": "Taguatinga",
+   "code": "086BF25B155DF09F6D229A75213A25FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-06",
+   "mandante": "Ceilândia",
+   "placar": "1-0",
+   "visitante": "Unaí",
+   "code": "5FE1C09DAE32EB48D48014C61BA5677C",
+   "nota": "[Cabralzinho 30]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-09",
+   "mandante": "Unaí",
+   "placar": "3-2",
+   "visitante": "Brasiliense",
+   "code": "3A5AA8AFAE04D56B9A562D0C49B7D05A",
+   "nota": "[Akin 32, Matheus Guarujá (2) 47, 58 | Aldo 78, Badhuga 90+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-09",
+   "mandante": "Luziânia",
+   "placar": "0-4",
+   "visitante": "Capital",
+   "code": "0CFF1B619F4D50C8BF25719E7448433A",
+   "nota": "[Wallace 35, Judson 45, Charles 56, Felipe Clemente 90+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-09",
+   "mandante": "Brasília",
+   "placar": "1-0",
+   "visitante": "Paranoá",
+   "code": "0917E068A10D7EC20012B788C1755AA4",
+   "nota": "[Titico 21]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-09",
+   "mandante": "Taguatinga",
+   "placar": "0-0",
+   "visitante": "Ceilândia",
+   "code": "620F95701C30E6723ED7758821B3ECE1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-10",
+   "mandante": "Santa Maria",
+   "placar": "2-2",
+   "visitante": "Gama",
+   "code": "21FDBB9648E350DF3EFBD61FF63D8A5C",
+   "nota": "[Thiago Magno (2) 02, 16 | Ferrugem 43, Iacovelli 57]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-12",
+   "mandante": "Paranoá",
+   "placar": "1-1",
+   "visitante": "Luziânia",
+   "code": "9D01743D93336B1B37A24A4A845F5DD3",
+   "nota": "[Michel Platini 81 | Rodrigo Pelé 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-12",
+   "mandante": "Capital",
+   "placar": "3-1",
+   "visitante": "Unaí",
+   "code": "021614503AA31D3EF6C6F912D6985E24",
+   "nota": "[Clemente (3) 12, 33, 54 | Paulo Renê 75]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-13",
+   "mandante": "Santa Maria",
+   "placar": "2-1",
+   "visitante": "Taguatinga",
+   "code": "7985AE98AFF0DE674321741A754A5102",
+   "nota": "[Fagner 45, Capixaba 75 | Wisman 65]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-13",
+   "mandante": "Gama",
+   "placar": "4-0",
+   "visitante": "Brasília",
+   "code": "7AC85EF36019EB2E5F101F17581F4CB3",
+   "nota": "[Iacovelli 01, Espeto 20, Milla (2) 54, 80]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-13",
+   "mandante": "Brasiliense",
+   "placar": "5-1",
+   "visitante": "Ceilândia",
+   "code": "912C839F5F9D17C82ACAED52C4FF6F46",
+   "nota": "[Marcão 21, Luquinhas 31, Romário 44 (contra), Aloísio 70, Goduxo 77 | Romário 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-16",
+   "mandante": "Brasiliense",
+   "placar": "5-0",
+   "visitante": "Taguatinga",
+   "code": "B023B966753BBBE1B621D12BCE3B3C3F",
+   "nota": "[Aldo (2) 01, 79, Badhuga 27, Luquinhas 45+2, Bernardo 74]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-16",
+   "mandante": "Luziânia",
+   "placar": "0-4",
+   "visitante": "Gama",
+   "code": "CD5FCE8094051AAD5E9F19E516798D74",
+   "nota": "[Milla 35, Adriano 40, Gustavo Mesquita 51, Carlos Magno 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-16",
+   "mandante": "Brasília",
+   "placar": "1-1",
+   "visitante": "Santa Maria",
+   "code": "D90392BCC481987C634CA56CA5364B2A",
+   "nota": "[João Agrella 80 | Léo Bahia 67]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-16",
+   "mandante": "Ceilândia",
+   "placar": "2-3",
+   "visitante": "Capital",
+   "code": "FC3C3D02EEC6F7EC9CFEDBACFA271F61",
+   "nota": "[Tarta 43, Cabralzinho 45+1 | Clemente 21, Romarinho 69, Wallace 82]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-16",
+   "mandante": "Unaí",
+   "placar": "2-1",
+   "visitante": "Paranoá",
+   "code": "00FCC10FFDD201F7036696D5503F2984",
+   "nota": "[Paulo Renê (2) 45+1, 90+1 | Michel Platini 26]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-19",
+   "mandante": "Luziânia",
+   "placar": "2-4",
+   "visitante": "Santa Maria",
+   "code": "998FC7D4A71D075628668C492699E53A",
+   "nota": "[Lucas Lima 54, Luiz Felipe 90 | Thiago Magno 46, Paulinho 48, Douglas Candango 63, Rondon 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-19",
+   "mandante": "Ceilândia",
+   "placar": "5-0",
+   "visitante": "Paranoá",
+   "code": "03E01E9B7FC1C297BF2C243A5E88FE32",
+   "nota": "[Cabralzinho (2) 18, 45+1, Romarinho 26, Glessinho 49, João Afonso 68]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-19",
+   "mandante": "Capital",
+   "placar": "0-0",
+   "visitante": "Brasiliense",
+   "code": "BD56E3B2982173D6AD0CA0F047769E5C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-19",
+   "mandante": "Gama",
+   "placar": "3-2",
+   "visitante": "Unaí",
+   "code": "70644B88A34F54EC505A9E2A34673D88",
+   "nota": "[Milla 50, Mesquita 56, Hicaro 87 | Matheus Faleiro 03, Lucas Arinos 73]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-19",
+   "mandante": "Taguatinga",
+   "placar": "3-2",
+   "visitante": "Brasília",
+   "code": "EED2E4E2631E16D755EDB848FE0FC73B",
+   "nota": "[Wesley (2) 40, 49, Kantê 86 | Titico 17, Dadinho 60]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-05",
+   "mandante": "Gama",
+   "placar": "1-2",
+   "visitante": "Capital",
+   "code": "1E9202B87D5D8F3057E4D46F7292E458",
+   "nota": "[Caio 66c | Roberto Pítio 10, Julen 86]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-05",
+   "mandante": "Brasiliense",
+   "placar": "0-0",
+   "visitante": "Ceilândia",
+   "code": "B08E4CD35475409F678025A625705D9B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-12",
+   "mandante": "Capital",
+   "placar": "1-2",
+   "visitante": "Brasiliense",
+   "code": "D7191B348D2241EF7BA2423D82889652",
+   "nota": "[Émerson 90+7c | Marcão 61, Daniel Alagoano 90+2]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-14",
+   "mandante": "Ceilândia",
+   "placar": "1-0",
+   "visitante": "Gama",
+   "code": "327BBE650D97EA29045C17C84CE4885A",
+   "nota": "[Mirandinha 77]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-19",
+   "mandante": "Capital",
+   "placar": "0-2",
+   "visitante": "Ceilândia",
+   "code": "B147E807EBFAB3266EB4761217929DE7",
+   "nota": "[Romarinho (2) 40, 56]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-20",
+   "mandante": "Gama",
+   "placar": "0-4",
+   "visitante": "Brasiliense",
+   "code": "86852686135C18FCA20CD166664E44D4",
+   "nota": "[Marcão (2) 04, 64, Gustavo Henrique 45+2, Badhuga 45+9]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-23",
+   "mandante": "Ceilândia",
+   "placar": "2-1",
+   "visitante": "Capital",
+   "code": "A3519530611E4F02F65FD89BDED67F0E",
+   "nota": "[Romarinho (2) 07, 65 | Leozynho 33]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-24",
+   "mandante": "Brasiliense",
+   "placar": "1-0",
+   "visitante": "Gama",
+   "code": "8BC633C59B821CC506E3907839F8FEF1",
+   "nota": "[Luquinhas 53]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-27",
+   "mandante": "Gama",
+   "placar": "0-1",
+   "visitante": "Ceilândia",
+   "code": "44C22053ED11090B6CB36697CAA9DAAA",
+   "nota": "[Gabriel Pedra 69]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-27",
+   "mandante": "Brasiliense",
+   "placar": "0-1",
+   "visitante": "Capital",
+   "code": "69449D19B0B7E01FAF8E221497141491",
+   "nota": "[Leozynho 28]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-30",
+   "mandante": "Capital",
+   "placar": "3-1",
+   "visitante": "Gama",
+   "code": "C456DB0F0BAFD0EEA1109BFB7196F914",
+   "nota": "[Judson 04, Rafael Grampola 17, Roberto Pítio 74 | Iago 67]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2022-03-30",
+   "mandante": "Ceilândia",
+   "placar": "0-1",
+   "visitante": "Brasiliense",
+   "code": "97EBA3F8DAF01471ABE860E33EE7B2FD",
+   "nota": "[Bruno Nunes 06]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2022-04-02",
+   "mandante": "Brasiliense",
+   "placar": "2-1",
+   "visitante": "Ceilândia",
+   "code": "DAA134C762F089A82DB20E47432C5FF9",
+   "nota": "[Marcão 26, Aldo 47 | Tarta 52]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2022-04-09",
+   "mandante": "Ceilândia",
+   "placar": "1-1",
+   "visitante": "Brasiliense",
+   "code": "7145F89ECFDEC60C52B89B8067D6BD5C",
+   "nota": "[Gabriel Pedra 29 | Aldo 67]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=62E1CC0656BDBB87703C33ADB3EC27A8&lang=pt-br",
+ "campeao": "Brasiliense",
+ "vice": "Ceilândia"
+}
