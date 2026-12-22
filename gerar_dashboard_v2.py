@@ -1176,28 +1176,21 @@ body.sem-rolar{overflow:hidden}
 .cpn-fechar{font:inherit;font-weight:900;color:#9bb6a7;background:transparent;border:1px solid #2e4d39;border-radius:10px;padding:0 14px;cursor:pointer}
 .cpn-corpo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);min-height:0;flex:1}
 /* o mapa do seletor: mundo > continente > país > estado */
-.cpn-lado-mapa{position:relative;display:flex;flex-direction:column;min-width:0;min-height:0;background:#08150e;border-right:1px solid #2e4d39}
+.cpn-lado-mapa{position:relative;display:flex;flex-direction:column;min-width:0;min-height:0;background:radial-gradient(ellipse at 50% 55%,#0e2238 0%,#060d18 72%);border-right:1px solid #2e4d39}
 .cpn-trilha{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 14px;font-size:13px;color:#9bb6a7;border-bottom:1px solid #1d3527}
 .cpn-trilha button{font:inherit;font-weight:800;color:#32d57f;background:none;border:0;padding:2px 0;cursor:pointer}
 .cpn-trilha button:hover{text-decoration:underline}
 .cpn-trilha b{font-weight:900;color:#eafff2}
 .cpn-trilha span{color:#4d6b5a}
-.cpn-mapa{position:relative;display:flex;flex:1;min-height:0}
-.cpn-svg{display:block;width:100%;height:100%}
-.cpn-svg path,.cpn-svg circle{fill:#1a2c22;stroke:#08150e;stroke-width:.7px;vector-effect:non-scaling-stroke;transition:fill .15s,opacity .25s}
-.cpn-svg .tem{fill:#2f7a52;cursor:pointer}
-.cpn-svg .tem:hover,.cpn-svg.nv-mundo .realce.tem{fill:#1ecb74}
-.cpn-svg.nv-mundo [data-c]:not([data-c=""]){cursor:pointer}
-.cpn-svg.nv-mundo .realce{fill:#24513a}
-.cpn-svg .fora{opacity:.4}
-.cpn-svg .sel,.cpn-svg .sel:hover{fill:#fbbf24}
-.cpn-svg circle{stroke:#eafff2;stroke-width:1px}
-.cpn-svg .cm-uf{display:none}
-.cpn-svg.com-uf .cm-uf{display:inline}
-.cpn-svg .cm-uf path{fill:#1d3a2a;stroke:#08150e;stroke-width:1px}
-.cpn-svg .cm-uf path.tem{fill:#2f7a52}
-.cpn-svg .cm-uf path.tem:hover{fill:#1ecb74}
-.cpn-svg .cm-uf path.sel{fill:#fbbf24}
+.cpn-mapa{position:relative;display:flex;flex:1;min-height:0;overflow:hidden}
+.cpn-globo{position:absolute;inset:0;display:block;touch-action:none;cursor:grab}
+.cpn-globo:active{cursor:grabbing}
+.cpn-zoom{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:6px}
+.cpn-zoom button{width:34px;height:34px;font:inherit;font-size:18px;font-weight:900;line-height:1;color:#eafff2;background:rgba(6,13,24,.82);border:1px solid #2e4d39;border-radius:10px;cursor:pointer}
+.cpn-zoom button:hover{border-color:var(--accent)}
+.cpn-ajuda{position:absolute;left:14px;bottom:10px;margin:0;font-size:11.5px;font-weight:700;color:#b6cad8;text-shadow:0 1px 3px #000,0 0 6px #000;pointer-events:none}
+.cpn-cor{width:12px;height:12px;flex:none;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.14)}
+.cpn-dica{margin:-4px 4px 10px;font-size:12.5px;color:#9bb6a7}
 .cpn-mapa-dica{position:absolute;z-index:2;pointer-events:none;font-size:12.5px;font-weight:800;color:#eafff2;white-space:nowrap;
   background:#0c1d14;border:1px solid #2e4d39;border-radius:8px;padding:5px 9px;box-shadow:0 6px 16px rgba(0,0,0,.4)}
 .cpn-carregando{margin:auto;padding:40px 16px;text-align:center;color:#9bb6a7}
@@ -1223,7 +1216,7 @@ body.sem-rolar{overflow:hidden}
   .cpn-caixa{max-height:100vh;height:100%;border-radius:0}
   .cpn-corpo{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}
   .cpn-lado-mapa{border-right:0;border-bottom:1px solid #2e4d39}
-  .cpn-mapa{flex:none;height:34vh}
+  .cpn-mapa{flex:none;height:44vh}
   .comp-band{width:48px;height:33px}
   .comp-cab{gap:12px}
 }
@@ -2784,8 +2777,10 @@ escolha(document.getElementById('cpj-sel'));
 escolha(document.getElementById('cl-sel'), { busca: 'Buscar clube', icone: o => ESCUDOS[o.text] ? '<img class="esc-ico" alt="" src="' + ESCUDOS[o.text] + '">' : '' });
 escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
 // ---- competição: trocar recarrega a página com ?c= (mesma aba e sub-aba)
-// painel de competições: o mapa (mundo > continente > país > estado do Brasil) à esquerda e, à direita, as opções do nível
-// aberto (continentes, países, competições); busca por nome no topo. O mapa (mapa.js) só carrega quando a janela abre.
+// painel de competições: o globo (mundo > continente > país > estado do Brasil) à esquerda e, à direita, as opções do
+// nível aberto (continentes, países, competições); busca por nome no topo. Arrastar gira o globo; a roda do mouse, a pinça
+// e os botões + e − dão zoom. O globo (d3-geo.js e mapa.js) só carrega quando a janela abre. Sem ?c= no endereço
+// (a entrada no site), a janela já abre no globo inteiro.
 (() => {
   const btn = document.getElementById('comp-btn'), painel = document.getElementById('comp-painel');
   const busca = document.getElementById('comp-busca'), lista = document.getElementById('comp-lista');
@@ -2800,6 +2795,10 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
   const contDe = p => (paises.find(x => x.pais === p) || {}).cont;
   const doPais = p => COMPS.filter(c => c.pais === p);
   const conta = (n, um, varios) => n + ' ' + (n === 1 ? um : varios);
+  // uma cor por continente (confederação): no globo, na lista e na trilha
+  const COR = { CONMEBOL: '#22c55e', CONCACAF: '#fb923c', UEFA: '#818cf8', CAF: '#facc15', AFC: '#f43f5e', OFC: '#22d3ee' };
+  const corDe = nome => COR[confDe(nome)] || '#64748b';
+  const bola = nome => '<i class="cpn-cor" style="background:' + corDe(nome) + '"></i>';
   const UF_NOME = {}, nomeUf = u => UF_NOME[u] || u;
   const unidadeDoPais = {};   // código do banco -> unidade do mapa (GER e GDR -> Alemanha; CZE e TCH -> Tchéquia)
   const codsDe = p => unidadeDoPais[p] ? unidadeDoPais[p].f.filter(f => comDados.has(f)) : [p];
@@ -2818,12 +2817,12 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
       return;
     }
     if (nivel === 'mundo') {
-      lista.innerHTML = '<div class="cpn-titulo">Escolha um continente</div>' + conts.map(ct =>
-        opcao('data-cont="' + esc(ct) + '"', ct, conta(paises.filter(p => p.cont === ct).length, 'país', 'países'))).join('');
+      lista.innerHTML = '<div class="cpn-titulo">Escolha um continente</div><p class="cpn-dica">Ou gire o globo e clique num país com bandeira.</p>' +
+        conts.map(ct => opcao('data-cont="' + esc(ct) + '"', ct, conta(paises.filter(p => p.cont === ct).length, 'país', 'países'), bola(ct))).join('');
       return;
     }
     if (nivel === 'cont') {
-      lista.innerHTML = '<div class="cpn-titulo">' + esc(cont) + '</div>' + paises.filter(p => p.cont === cont).map(p =>
+      lista.innerHTML = '<div class="cpn-titulo">' + bola(cont) + esc(cont) + '</div>' + paises.filter(p => p.cont === cont).map(p =>
         opcao('data-p="' + p.pais + '"', p.pn, doPais(p.pais).length, band(p))).join('');
       return;
     }
@@ -2833,7 +2832,7 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
     lista.innerHTML = '<div class="cpn-titulo">' + band(doPais(pais)[0]) + esc(nivel === 'uf' ? nomeUf(uf) : doPais(pais)[0].pn) + '</div>' +
       grupos.map(g => {
         const cs = mostrar.filter(c => c.grupo === g);
-        if (g === 'Estaduais' && nivel === 'pais') {   // Brasil: os estaduais pelo estado (no mapa ou nesta lista)
+        if (g === 'Estaduais' && nivel === 'pais') {   // Brasil: os estaduais pelo estado (no globo ou nesta lista)
           const ufs = [...new Set(cs.map(ufDe))].sort((a, b) => nomeUf(a).localeCompare(nomeUf(b)));
           return '<div class="cpn-grupo">Estaduais · escolha o estado</div>' + ufs.map(u => opcao('data-uf="' + u + '"', nomeUf(u), cs.filter(c => ufDe(c) === u).length)).join('');
         }
@@ -2848,116 +2847,257 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
     trilha.innerHTML = partes.map(([n, t], i) => i < partes.length - 1
       ? '<button type="button" data-nivel="' + n + '">' + esc(t) + '</button><span aria-hidden="true">›</span>' : '<b>' + esc(t) + '</b>').join('');
   }
-  // ---- o mapa ----
-  let svg = null, porId = {}, vbAtual = null, anima = 0, carregando = false, realcado = '';
-  function montarMapa() {
+  // ---- o globo ----
+  const RAD = Math.PI / 180, calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let tela = null, ctx = null, proj = null, caminho = null, larg = 0, alt = 0, raio0 = 1;
+  let rot = [45, -12], k = 1, girando = !calmo, voo = 0, quadro = 0, carregando = false;
+  let sob = null, realce = '', arrasto = null;   // sob: o que está debaixo do ponteiro ({u} ou {uf})
+  const ufsCom = new Set(COMPS.map(ufDe).filter(Boolean)), bandeiras = {};
+  const decod = g => g.map(p => p.map(r => { const o = []; let x = 0, y = 0;
+    for (let i = 0; i < r.length; i += 2) { x += r[i]; y += r[i + 1]; o.push([x / 100, y / 100]); } return o; }));
+  function prepararMapa() {
     const M = window.MAPA;
-    if (!M || svg) return;
-    M.uf.forEach(u => { UF_NOME[u.id] = u.n; });
-    const ufsCom = new Set(COMPS.map(ufDe).filter(Boolean)), pontos = [];
-    let h = '<svg class="cpn-svg" preserveAspectRatio="xMidYMid meet" viewBox="' + M.vb.join(' ') + '" role="img" aria-label="Mapa das competições"><g>';
-    const area = b => (b[2] - b[0]) * (b[3] - b[1]);
+    M.uf.forEach(u => { UF_NOME[u.id] = u.n; const g = decod(u.g); u.forma = { type: 'MultiPolygon', coordinates: g }; });
     M.mundo.forEach(u => {   // a unidade de cada país é a maior (Portugal, não a Madeira)
+      const g = decod(u.g);
+      u.forma = { type: 'MultiPolygon', coordinates: g };
+      u.partes = g.map(p => ({ type: 'Polygon', coordinates: p }));
       u.cod = u.f.find(f => comDados.has(f)) || '';
-      u.f.forEach(f => { if (comDados.has(f) && (!unidadeDoPais[f] || area(u.bp) > area(unidadeDoPais[f].bp))) unidadeDoPais[f] = u; });
-    });
-    M.mundo.forEach(u => {
-      h += '<path d="' + u.d + '" data-u="' + u.id + '" data-c="' + (u.c || '') + '"' + (u.cod ? ' class="tem"' : '') + '/>';
-      if (u.cod && unidadeDoPais[u.cod] === u && area(u.bp) < 8) pontos.push(u);   // ilha pequena: bolinha para dar para clicar
-    });
-    h += '</g><g class="cm-uf">' + M.uf.map(u => '<path d="' + u.d + '" data-uf="' + u.id + '"' + (ufsCom.has(u.id) ? ' class="tem"' : '') + '/>').join('') + '</g><g>' +
-      pontos.map(u => '<circle cx="' + u.p[0] + '" cy="' + u.p[1] + '" r="3" data-u="' + u.id + '" data-c="' + u.c + '" class="tem"/>').join('') + '</g></svg>';
-    caixaMapa.innerHTML = h;
-    svg = caixaMapa.querySelector('svg');
-    porId = Object.fromEntries(M.mundo.map(u => [u.id, u]));
-    svg.addEventListener('click', ev => {
-      const e = ev.target.closest('[data-u],[data-uf]');
-      if (!e) return;
-      if (e.dataset.uf) { if (e.classList.contains('tem')) { nivel = 'uf'; uf = e.dataset.uf; mudou(); } return; }
-      const u = porId[e.dataset.u];
-      if (nivel === 'mundo') { if (conts.includes(CONT_NOME[u.c])) { nivel = 'cont'; cont = CONT_NOME[u.c]; mudou(); } return; }
-      if (!u.cod) return;
-      pais = u.cod; cont = contDe(u.cod); uf = ''; nivel = 'pais'; mudou();
-    });
-    svg.addEventListener('pointermove', ev => {
-      const e = ev.target.closest('[data-u],[data-uf]');
-      const conf = e && nivel === 'mundo' && e.dataset.u ? porId[e.dataset.u].c || '' : '';
-      if (conf !== realcado) { realcado = conf; svg.querySelectorAll('[data-c]').forEach(x => x.classList.toggle('realce', !!conf && x.dataset.c === conf)); }
-      if (!e || ev.pointerType === 'touch') { dica.hidden = true; return; }
-      let txt;
-      if (e.dataset.uf) {
-        const n = COMPS.filter(c => ufDe(c) === e.dataset.uf).length;
-        txt = nomeUf(e.dataset.uf) + ' · ' + (n ? conta(n, 'competição', 'competições') : 'em breve');
-      } else if (nivel === 'mundo') {
-        const ct = CONT_NOME[conf];
-        txt = conts.includes(ct) ? ct + ' · ' + conta(paises.filter(p => p.cont === ct).length, 'país', 'países') : porId[e.dataset.u].n;
-      } else {
-        const u = porId[e.dataset.u], n = u.cod ? codsDe(u.cod).flatMap(doPais).length : 0;
-        txt = u.n + ' · ' + (n ? conta(n, 'competição', 'competições') : 'em breve');
+      u.f.forEach(f => { if (comDados.has(f) && (!unidadeDoPais[f] || u.r > unidadeDoPais[f].r)) unidadeDoPais[f] = u; });
+      const b = u.cod && (doPais(u.cod)[0] || {}).band;
+      if (b) {
+        if (!bandeiras[b]) { const im = new Image(); im.onload = pedirQuadro; im.src = b; bandeiras[b] = im; }
+        u.band = bandeiras[b];
       }
-      dica.textContent = txt; dica.hidden = false;
-      const r = dica.parentNode.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
-      dica.style.left = Math.max(6, Math.min(x + 14, r.width - dica.offsetWidth - 6)) + 'px';
-      dica.style.top = (y + 18 + dica.offsetHeight > r.height ? y - dica.offsetHeight - 10 : y + 18) + 'px';
     });
-    svg.addEventListener('pointerleave', () => { dica.hidden = true; realcado = ''; svg.querySelectorAll('.realce').forEach(x => x.classList.remove('realce')); });
-    pintar(); vbAtual = null; zoom(false);
   }
-  function pintar() {
-    if (!svg) return;
-    const conf = confDe(cont), sel = nivel === 'mundo' ? null : unidadeDoPais[pais];
-    svg.classList.toggle('nv-mundo', nivel === 'mundo');
-    svg.querySelectorAll('[data-u]').forEach(e => {
-      e.classList.toggle('fora', nivel !== 'mundo' && e.dataset.c !== conf);
-      e.classList.toggle('sel', (nivel === 'pais' || nivel === 'uf') && !!sel && e.dataset.u === sel.id);
-    });
-    svg.classList.toggle('com-uf', (nivel === 'pais' || nivel === 'uf') && pais === 'BRA');
-    svg.querySelectorAll('[data-uf]').forEach(e => e.classList.toggle('sel', nivel === 'uf' && e.dataset.uf === uf));
+  function montarMapa() {
+    if (!window.MAPA || !window.d3 || tela) return;
+    prepararMapa();
+    caixaMapa.innerHTML = '<canvas class="cpn-globo" role="img" aria-label="Globo das competições: arraste para girar"></canvas>' +
+      '<div class="cpn-zoom"><button type="button" data-z="1.6" aria-label="Aproximar">+</button><button type="button" data-z="0.625" aria-label="Afastar">−</button></div>' +
+      '<p class="cpn-ajuda">Arraste para girar · roda ou pinça para aproximar</p>';
+    tela = caixaMapa.querySelector('canvas'); ctx = tela.getContext('2d');
+    proj = d3.geoOrthographic().clipAngle(90).precision(0.4);
+    caminho = d3.geoPath(proj, ctx);
+    medir();
+    new ResizeObserver(() => { medir(); pedirQuadro(); }).observe(caixaMapa);
+    ligarGestos();
+    voar(alvo(), false);
+    if (girando) requestAnimationFrame(girar);
   }
-  function alvo() {   // caixa (x, y, largura, altura) que o mapa mostra no nível aberto, na proporção da área do mapa
-    const M = window.MAPA, prop = svg.clientWidth / Math.max(svg.clientHeight, 1) || 1.6;
-    const u = nivel === 'pais' || nivel === 'uf' ? unidadeDoPais[pais] : null;
-    let b, folga;
-    if (nivel === 'mundo' || (!u && nivel !== 'cont' && !confDe(cont))) { b = [M.vb[0], M.vb[1], M.vb[0] + M.vb[2], M.vb[1] + M.vb[3]]; folga = 0; }
-    else if (!u) { const c = M.cont[confDe(cont)] || M.vb; b = [c[0], c[1], c[0] + c[2], c[1] + c[3]]; folga = 0.02; }
-    else { b = u.bp || u.b; folga = u.id === 'BRA' ? 0.06 : 0.9; }
-    let w = Math.max(b[2] - b[0], 12), h = Math.max(b[3] - b[1], 8);
-    if (w / h > prop) h = w / prop; else w = h * prop;
-    w *= 1 + 2 * folga; h *= 1 + 2 * folga;
-    return [(b[0] + b[2]) / 2 - w / 2, (b[1] + b[3]) / 2 - h / 2, w, h];
+  function medir() {
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    larg = caixaMapa.clientWidth; alt = caixaMapa.clientHeight;
+    tela.width = Math.round(larg * dpr); tela.height = Math.round(alt * dpr);
+    tela.style.width = larg + 'px'; tela.style.height = alt + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    raio0 = Math.max(40, Math.min(larg, alt) / 2 - 14);
   }
-  function zoom(animar = true) {
-    if (!svg || !svg.clientWidth) return;
-    const fim = alvo(), ini = vbAtual || fim, t0 = performance.now();
-    const dur = animar && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 450 : 0;
-    cancelAnimationFrame(anima);
+  const centro = () => [-rot[0], -rot[1]];
+  const visivel = (p, folga) => d3.geoDistance(p, centro()) < Math.PI / 2 + (folga || 0);
+  function alvo() {   // [lon, lat, zoom] do nível aberto
+    const M = window.MAPA, ajusta = (r, f) => Math.max(1, Math.min(60, 1 / (f * Math.sin(Math.min(r, 80) * RAD))));
+    if (nivel === 'uf') { const u = M.uf.find(x => x.id === uf); if (u) return [u.p[0], u.p[1], ajusta(Math.max(u.r, 2.2), 3.2)]; }
+    if (nivel === 'pais' || nivel === 'uf') {
+      const u = unidadeDoPais[pais];
+      if (u) return [u.p[0], u.p[1], ajusta(Math.max(u.r, 1.6), u.id === 'BRA' ? 1.08 : 1.6)];
+    }
+    if (nivel === 'cont' || nivel === 'pais') { const c = M.cont[confDe(cont)]; if (c) return [c[0], c[1], ajusta(c[2], 1.05)]; }
+    return [-rot[0], 12, 1];
+  }
+  function voar(a, animar = true) {   // gira e aproxima até o alvo (pelo menor caminho no globo)
+    cancelAnimationFrame(voo);
+    const de = centro(), k0 = k, interp = d3.geoInterpolate(de, [a[0], a[1]]);
+    const dur = animar && !calmo ? Math.min(1400, 500 + d3.geoDistance(de, [a[0], a[1]]) * 450) : 0, t0 = performance.now();
     const passo = agora => {
-      const k = dur ? Math.min(1, (agora - t0) / dur) : 1, e = 1 - Math.pow(1 - k, 3);
-      vbAtual = ini.map((v, i) => v + (fim[i] - v) * e);
-      svg.setAttribute('viewBox', vbAtual.join(' '));
-      const r = 5 * vbAtual[2] / svg.clientWidth;   // bolinhas com 5 px na tela em qualquer zoom
-      svg.querySelectorAll('circle').forEach(c => c.setAttribute('r', r));
-      if (k < 1) anima = requestAnimationFrame(passo);
+      const t = dur ? Math.min(1, (agora - t0) / dur) : 1, e = t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      const c = interp(e); rot = [-c[0], -c[1]]; k = Math.exp(Math.log(k0) + (Math.log(a[2]) - Math.log(k0)) * e);
+      desenhar();
+      if (t < 1) voo = requestAnimationFrame(passo); else voo = 0;
     };
-    anima = requestAnimationFrame(passo);
+    voo = requestAnimationFrame(passo);
   }
-  function mudou() { busca.value = ''; desenharTrilha(); desenharLista(); pintar(); zoom(); }
-  const abrir = () => {
-    pais = atual.pais; cont = atual.cont; uf = ufDe(atual); nivel = uf ? 'uf' : 'pais';
+  function girar() {   // no globo inteiro, gira devagar até a pessoa mexer
+    if (!girando) return;
+    if (!painel.hidden && nivel === 'mundo' && !voo && !arrasto) { rot = [rot[0] + 0.12, rot[1]]; desenhar(); }
+    requestAnimationFrame(girar);
+  }
+  const parar = () => { girando = false; };
+  function pedirQuadro() { if (!quadro && tela) quadro = requestAnimationFrame(() => { quadro = 0; desenhar(); }); }
+  function cobrir(im, b) {   // a bandeira cobrindo a caixa b, sem deformar
+    const w = b[1][0] - b[0][0], h = b[1][1] - b[0][1], e = Math.max(w / im.naturalWidth, h / im.naturalHeight);
+    const iw = im.naturalWidth * e, ih = im.naturalHeight * e;
+    ctx.drawImage(im, b[0][0] + (w - iw) / 2, b[0][1] + (h - ih) / 2, iw, ih);
+  }
+  function desenhar() {
+    if (!tela || !larg) return;
+    const M = window.MAPA, r = raio0 * k, cx = larg / 2, cy = alt / 2;
+    proj.translate([cx, cy]).scale(r).rotate(rot);
+    ctx.clearRect(0, 0, larg, alt);
+    const halo = ctx.createRadialGradient(cx, cy, r * 0.96, cx, cy, r * 1.12);   // atmosfera
+    halo.addColorStop(0, 'rgba(56,189,248,.38)'); halo.addColorStop(1, 'rgba(56,189,248,0)');
+    ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(cx, cy, r * 1.12, 0, 2 * Math.PI); ctx.fill();
+    const mar = ctx.createRadialGradient(cx - r * .35, cy - r * .4, r * .05, cx, cy, r);
+    mar.addColorStop(0, '#1f5f9e'); mar.addColorStop(1, '#071a33');
+    ctx.fillStyle = mar; ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.fill();
+    ctx.beginPath(); caminho(d3.geoGraticule10()); ctx.strokeStyle = 'rgba(255,255,255,.07)'; ctx.lineWidth = .6; ctx.stroke();
+    const confAberto = nivel === 'mundo' ? '' : confDe(cont), sel = nivel === 'pais' || nivel === 'uf' ? unidadeDoPais[pais] : null;
+    const comUf = (nivel === 'pais' || nivel === 'uf') && pais === 'BRA', marcas = [];
+    for (const u of M.mundo) {
+      if (!visivel(u.p, u.r * RAD + 0.6)) continue;
+      const cor = COR[u.c] || '#64748b', apagado = confAberto && u.c !== confAberto, aceso = realce && u.c === realce;
+      ctx.globalAlpha = apagado ? .35 : 1;
+      ctx.beginPath(); caminho(u.forma);
+      if (u.cod) {
+        ctx.fillStyle = cor; ctx.fill();
+        if (u.band && u.band.complete && u.band.naturalWidth && !(comUf && u.id === 'BRA'))
+          for (const parte of u.partes) {
+            const b = caminho.bounds(parte);
+            if (!isFinite(b[0][0]) || (b[1][0] - b[0][0]) * (b[1][1] - b[0][1]) < 6) continue;
+            ctx.save(); ctx.beginPath(); caminho(parte); ctx.clip(); cobrir(u.band, b); ctx.restore();
+          }
+        ctx.beginPath(); caminho(u.forma);
+        ctx.strokeStyle = sob && sob.u === u ? '#ffffff' : 'rgba(255,255,255,.6)'; ctx.lineWidth = sob && sob.u === u ? 2.2 : .8; ctx.stroke();
+        if (unidadeDoPais[u.cod] === u && r * Math.sin(Math.max(u.r, .05) * RAD) < 7 && visivel(u.p)) marcas.push(u);
+      } else {
+        ctx.fillStyle = cor; ctx.globalAlpha *= aceso ? .7 : .38; ctx.fill();
+        ctx.globalAlpha = apagado ? .35 : 1;
+        ctx.strokeStyle = 'rgba(4,14,28,.55)'; ctx.lineWidth = .5; ctx.stroke();
+      }
+    }
+    ctx.globalAlpha = 1;
+    if (sel && visivel(sel.p, sel.r * RAD + .35) && !comUf) {
+      ctx.beginPath(); caminho(sel.forma); ctx.strokeStyle = '#fbbf24'; ctx.lineWidth = 2.6; ctx.stroke();
+    }
+    if (comUf) {   // Brasil aberto: os estados por cima (os que têm estadual em verde; o aberto em amarelo)
+      for (const u of M.uf) {
+        ctx.beginPath(); caminho(u.forma);
+        ctx.fillStyle = nivel === 'uf' && u.id === uf ? '#fbbf24' : sob && sob.uf === u ? '#4ade80' : ufsCom.has(u.id) ? '#16a34a' : '#1e3a2b';
+        ctx.fill(); ctx.strokeStyle = 'rgba(255,255,255,.75)'; ctx.lineWidth = .8; ctx.stroke();
+      }
+      if (k > 2.2) {
+        ctx.font = '900 ' + (k > 5 ? 13 : 11) + 'px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        for (const u of M.uf) {
+          const p = proj(u.p); if (!p || !visivel(u.p)) continue;
+          ctx.fillStyle = nivel === 'uf' && u.id === uf ? '#1c1300' : ufsCom.has(u.id) ? '#f0fff4' : 'rgba(240,255,244,.45)';
+          ctx.fillText(u.id, p[0], p[1]);
+        }
+      }
+    }
+    for (const u of marcas) {   // países pequenos: uma bolinha com a bandeira, para dar para clicar
+      const p = proj(u.p), apagado = confAberto && u.c !== confAberto, rr = sob && sob.u === u ? 9 : 7;
+      u.marca = [p[0], p[1]];
+      ctx.globalAlpha = apagado ? .35 : 1;
+      ctx.save(); ctx.beginPath(); ctx.arc(p[0], p[1], rr, 0, 2 * Math.PI); ctx.fillStyle = COR[u.c]; ctx.fill(); ctx.clip();
+      if (u.band && u.band.complete && u.band.naturalWidth) cobrir(u.band, [[p[0] - rr, p[1] - rr], [p[0] + rr, p[1] + rr]]);
+      ctx.restore();
+      ctx.beginPath(); ctx.arc(p[0], p[1], rr, 0, 2 * Math.PI);
+      ctx.strokeStyle = sel === u ? '#fbbf24' : '#ffffff'; ctx.lineWidth = sel === u ? 2.4 : 1.5; ctx.stroke();
+    }
+    M.mundo.forEach(u => { if (!marcas.includes(u)) u.marca = null; });
+    ctx.globalAlpha = 1;
+    const brilho = ctx.createRadialGradient(cx - r * .45, cy - r * .5, 0, cx - r * .45, cy - r * .5, r * 1.1);   // luz
+    brilho.addColorStop(0, 'rgba(255,255,255,.13)'); brilho.addColorStop(.5, 'rgba(255,255,255,0)'); brilho.addColorStop(1, 'rgba(0,0,0,.28)');
+    ctx.fillStyle = brilho; ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.fill();
+  }
+  function achar(x, y) {   // o que há no ponto (x, y) da tela
+    const M = window.MAPA;
+    for (const u of M.mundo) if (u.marca && Math.hypot(u.marca[0] - x, u.marca[1] - y) < 10) return { u };
+    const r = raio0 * k;
+    if (Math.hypot(x - larg / 2, y - alt / 2) > r) return null;
+    const g = proj.invert([x, y]);
+    if (!g || !isFinite(g[0])) return null;
+    if ((nivel === 'pais' || nivel === 'uf') && pais === 'BRA')
+      for (const u of M.uf) if (d3.geoContains(u.forma, g)) return { uf: u };
+    for (const u of M.mundo) if (d3.geoContains(u.forma, g)) return { u };
+    return null;
+  }
+  function clicar(o) {
+    if (!o) return;
+    if (o.uf) { if (ufsCom.has(o.uf.id)) { nivel = 'uf'; uf = o.uf.id; mudou(); } return; }
+    const u = o.u;
+    if (u.cod) { pais = u.cod; cont = contDe(u.cod); uf = ''; nivel = 'pais'; return mudou(); }
+    const ct = CONT_NOME[u.c];
+    if (conts.includes(ct) && (nivel === 'mundo' || ct !== cont)) { nivel = 'cont'; cont = ct; mudou(); }
+  }
+  function mostrarDica(o, ev) {
+    if (!o || ev.pointerType === 'touch') { dica.hidden = true; return; }
+    let txt;
+    if (o.uf) {
+      const n = COMPS.filter(c => ufDe(c) === o.uf.id).length;
+      txt = o.uf.n + ' · ' + (n ? conta(n, 'competição', 'competições') : 'em breve');
+    } else {
+      const u = o.u, n = u.cod ? codsDe(u.cod).flatMap(doPais).length : 0, ct = CONT_NOME[u.c];
+      txt = u.n + ' · ' + (n ? conta(n, 'competição', 'competições') : 'em breve') + (ct ? ' · ' + ct : '');
+    }
+    dica.textContent = txt; dica.hidden = false;
+    const r = dica.parentNode.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
+    dica.style.left = Math.max(6, Math.min(x + 14, r.width - dica.offsetWidth - 6)) + 'px';
+    dica.style.top = (y + 18 + dica.offsetHeight > r.height ? y - dica.offsetHeight - 10 : y + 18) + 'px';
+  }
+  function ligarGestos() {
+    const toques = new Map();
+    const ponto = ev => { const b = tela.getBoundingClientRect(); return [ev.clientX - b.left, ev.clientY - b.top]; };
+    const zoomPara = z => { k = Math.max(.8, Math.min(60, z)); pedirQuadro(); };
+    tela.addEventListener('pointerdown', ev => {
+      toques.set(ev.pointerId, ponto(ev)); tela.setPointerCapture(ev.pointerId); parar(); cancelAnimationFrame(voo); voo = 0;
+      if (toques.size === 1) arrasto = { ini: ponto(ev), rot: rot.slice(), moveu: false };
+      else { const [a, b] = [...toques.values()]; arrasto = { pinca: Math.hypot(a[0] - b[0], a[1] - b[1]), k, moveu: true }; }
+    });
+    tela.addEventListener('pointermove', ev => {
+      const p = ponto(ev);
+      if (toques.has(ev.pointerId)) toques.set(ev.pointerId, p);
+      if (arrasto && arrasto.pinca && toques.size > 1) {
+        const [a, b] = [...toques.values()]; zoomPara(arrasto.k * Math.hypot(a[0] - b[0], a[1] - b[1]) / arrasto.pinca); return;
+      }
+      if (arrasto && toques.size === 1) {
+        const dx = p[0] - arrasto.ini[0], dy = p[1] - arrasto.ini[1];
+        if (Math.hypot(dx, dy) > 4) arrasto.moveu = true;
+        if (arrasto.moveu) {
+          const grau = 180 / (Math.PI * raio0 * k);   // o ponto debaixo do dedo acompanha o dedo
+          rot = [arrasto.rot[0] + dx * grau, Math.max(-85, Math.min(85, arrasto.rot[1] - dy * grau))];
+          dica.hidden = true; pedirQuadro(); return;
+        }
+      }
+      const o = achar(p[0], p[1]), conf = o && o.u && nivel === 'mundo' ? o.u.c : '';
+      tela.style.cursor = o && (o.uf ? ufsCom.has(o.uf.id) : o.u.cod || conts.includes(CONT_NOME[o.u.c])) ? 'pointer' : 'grab';
+      if ((o && (o.u || o.uf)) !== (sob && (sob.u || sob.uf)) || conf !== realce) { sob = o; realce = conf; pedirQuadro(); }
+      mostrarDica(o, ev);
+    });
+    const soltar = ev => {
+      if (!toques.has(ev.pointerId)) return;
+      toques.delete(ev.pointerId);
+      const a = arrasto;
+      if (!toques.size) { arrasto = null; if (a && !a.moveu && ev.type === 'pointerup') { const p = ponto(ev); clicar(achar(p[0], p[1])); } }
+      else if (a && a.pinca) arrasto = null;
+    };
+    tela.addEventListener('pointerup', soltar);
+    tela.addEventListener('pointercancel', soltar);
+    tela.addEventListener('pointerleave', () => { dica.hidden = true; if (sob || realce) { sob = null; realce = ''; pedirQuadro(); } });
+    tela.addEventListener('wheel', ev => { ev.preventDefault(); parar(); cancelAnimationFrame(voo); voo = 0; zoomPara(k * Math.exp(-ev.deltaY * .0015)); }, { passive: false });
+    caixaMapa.querySelector('.cpn-zoom').addEventListener('click', ev => {
+      const b = ev.target.closest('[data-z]'); if (!b) return;
+      parar(); voar([-rot[0], -rot[1], Math.max(.8, Math.min(60, k * +b.dataset.z))]);
+    });
+  }
+  function mudou() { busca.value = ''; sob = null; realce = ''; desenharTrilha(); desenharLista(); if (tela) voar(alvo()); }
+  const carregar = src => new Promise((ok, erro) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = erro; document.head.appendChild(s); });
+  const abrir = (entrada = false) => {
+    pais = atual.pais; cont = atual.cont; uf = ufDe(atual); nivel = entrada ? 'mundo' : uf ? 'uf' : 'pais';
+    if (entrada) { const u0 = window.MAPA && unidadeDoPais[pais]; rot = [u0 ? -u0.p[0] - 25 : 45, -12]; }
     busca.value = ''; desenharTrilha(); desenharLista(); painel.hidden = false; document.body.classList.add('sem-rolar');
-    if (window.MAPA) { montarMapa(); pintar(); vbAtual = null; zoom(false); }
+    if (tela) { medir(); voar(alvo(), false); }
     else if (!carregando) {
       carregando = true;
-      const s = document.createElement('script');
-      s.src = 'mapa.js?v=' + VERSAO;
-      s.onload = () => { montarMapa(); desenharTrilha(); desenharLista(); };
-      s.onerror = () => { caixaMapa.innerHTML = '<p class="cpn-carregando">Não deu para carregar o mapa. A lista ao lado tem tudo.</p>'; };
-      document.head.appendChild(s);
+      (window.d3 ? Promise.resolve() : carregar('d3-geo.js?v=' + VERSAO)).then(() => window.MAPA ? 0 : carregar('mapa.js?v=' + VERSAO))
+        .then(() => { montarMapa(); desenharTrilha(); desenharLista(); })
+        .catch(() => { caixaMapa.innerHTML = '<p class="cpn-carregando">Não deu para carregar o globo. A lista ao lado tem tudo.</p>'; });
     }
-    if (matchMedia('(min-width:901px)').matches) busca.focus();
+    if (!entrada && matchMedia('(min-width:901px)').matches) busca.focus();
   };
-  const fechar = () => { painel.hidden = true; document.body.classList.remove('sem-rolar'); };
-  btn.addEventListener('click', abrir);
+  const fechar = () => { painel.hidden = true; document.body.classList.remove('sem-rolar'); dica.hidden = true; };
+  btn.addEventListener('click', () => abrir());
   painel.addEventListener('click', ev => {
     if (ev.target === painel || ev.target.closest('.cpn-fechar')) return fechar();
     const n = ev.target.closest('[data-nivel]'); if (n) { nivel = n.dataset.nivel; if (nivel !== 'uf') uf = ''; return mudou(); }
@@ -2967,8 +3107,8 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
     const c = ev.target.closest('.cpn-comp'); if (c) { if (c.dataset.s === COMP) fechar(); else ir(c.dataset.s); }
   });
   busca.addEventListener('input', desenharLista);
-  addEventListener('resize', () => { if (!painel.hidden) zoom(false); });
   document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !painel.hidden) fechar(); });
+  if (!new URLSearchParams(location.search).get('c')) abrir(true);   // entrada no site: já abre no globo
 })();
 // ---- abas (barra lateral) e sub-abas (História): guardadas no endereço (#historia/podio, #clube...) ----
 (() => {
@@ -3169,7 +3309,7 @@ def main() -> None:
         '<div class="cpn-topo"><input id="comp-busca" type="search" placeholder="Buscar competição ou país" aria-label="Buscar competição ou país">'
         '<button type="button" class="cpn-fechar" aria-label="Fechar">✕</button></div>'
         '<div class="cpn-corpo"><div class="cpn-lado-mapa"><nav class="cpn-trilha" id="comp-trilha" aria-label="Onde você está"></nav>'
-        '<div class="cpn-mapa" id="comp-mapa"><p class="cpn-carregando">Carregando o mapa…</p></div><div class="cpn-mapa-dica" id="comp-mapa-dica" hidden></div></div>'
+        '<div class="cpn-mapa" id="comp-mapa"><p class="cpn-carregando">Carregando o globo…</p></div><div class="cpn-mapa-dica" id="comp-mapa-dica" hidden></div></div>'
         '<div class="cpn-lista" id="comp-lista"></div></div></div></div>'
         f"<script>const CORES = {json.dumps({**cores_auto(todos_clubes), **{k: list(v) for k, v in CORES.items()}}, ensure_ascii=False)};\n"
         f"const ESCUDOS = {json.dumps(escudos(todos_clubes))};\n"

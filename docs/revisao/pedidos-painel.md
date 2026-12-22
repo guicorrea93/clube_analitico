@@ -787,3 +787,14 @@ iguais às da recarga da manhã.
   5.1.2 (map units 1:50m) e malha das UFs do IBGE, projetados uma vez por futebol/montar_mapa.py em painel/mapa.js
   (327 KB, carregado só quando a janela abre). GER+GDR no contorno da Alemanha, CZE+TCH no da Tchéquia; ilhas pequenas
   como bolinha. testar_telas 292 telas, 0 com erro.
+
+## Agente 1 (22/12/2026): seletor vira globo
+
+Pedido do Guilherme: no lugar do mapa plano, um globo que gira, colorido por continente, com a bandeira dentro de cada país, aberto já na entrada do site.
+
+- **Globo** (canvas + d3-geo 3.1.1, copiado em `painel/d3-geo.js`): arrastar gira, roda do mouse/pinça/botões + e − dão zoom; no globo inteiro ele gira devagar até a pessoa mexer (parado com "reduzir movimento").
+- **Cores por continente** (confederação): América do Sul verde, CONCACAF laranja, Europa lilás, África amarelo, Ásia vermelho, Oceania azul-claro; as mesmas bolinhas na lista. País com dados leva a bandeira (as de `painel/bandeiras/`); sem bandeira no acervo (Tonga, Samoa Americana...), a cor do continente. País sem dados: a cor do continente apagada, "em breve".
+- **Países pequenos**: bolinha com a bandeira, para dar para clicar. **Brasil**: os estados por cima, com a sigla; verde os que têm estadual.
+- **Entrada**: sem `?c=` no endereço, a janela já abre no globo inteiro; com `?c=` (depois de escolher), abre a competição como antes.
+- `futebol/montar_mapa.py` agora grava os contornos em graus (centésimos, diferença do ponto anterior), anel de fora no sentido horário; 10 territórios minúsculos sem dados (Vaticano, Mônaco, Nauru...) ficam de fora. `painel/mapa.js` 261 KB.
+- Conferido: fotos no computador e no celular (entrada, girar, Europa, clique, Brasil com estados, Oceania, CONCACAF, botão no Paulista), 0 erro de JS; testar_telas 292 telas, 0 erro.
