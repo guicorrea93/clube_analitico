@@ -1,0 +1,48 @@
+{
+ "jogos_registrados": "4",
+ "jogos_com_resultado": "4",
+ "gols": "18",
+ "completude": "60.13",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vítor Dias, Julio Bovi Diogo Fonte: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1953-04-12",
+   "mandante": "Cotinguiba",
+   "placar": "3-2",
+   "visitante": "Passagem",
+   "code": "0C7192336AC31D8D07E94EB5187A9DFC",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1953-04-19",
+   "mandante": "Cotinguiba",
+   "placar": "1-1",
+   "visitante": "Passagem",
+   "code": "A417DE8E878C447EE447241B38E346FF",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1953-04-26",
+   "mandante": "Cotinguiba",
+   "placar": "2-3",
+   "visitante": "Passagem",
+   "code": "95E59D9CD7FD689D52A8ADCAC0367CD9",
+   "nota": ""
+  },
+  {
+   "fase": "Desempate",
+   "data": "1953-05-03",
+   "mandante": "Cotinguiba",
+   "placar": "5-1",
+   "visitante": "Passagem",
+   "code": "CC6E9021C8228D5B810ACA86C0E06450",
+   "nota": "[Nicinho, Charuto (2), Wedmo (2) | Ilhéus]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DF7B5D4B84775978CCAA01D36D75E5F0&lang=pt-br",
+ "campeao": "Cotinguiba"
+}

@@ -1,0 +1,39 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "10",
+ "completude": "55.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vítor Dias Fontes: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1958-01-12",
+   "mandante": "Cotinguiba",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "76C298669D0B4E77C8468596EC5A847C",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1958-01-19",
+   "mandante": "Cotinguiba",
+   "placar": "0-4",
+   "visitante": "Santa Cruz",
+   "code": "B4AB80CE1A64F3156F150DCD70466B75",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1958-01-26",
+   "mandante": "Cotinguiba",
+   "placar": "0-4",
+   "visitante": "Santa Cruz",
+   "code": "D8BB13D42F2940D9966D3649ADAA0841",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B8C1608FBB005E5885A04721E66447B2&lang=pt-br",
+ "campeao": "Santa Cruz"
+}

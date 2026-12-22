@@ -1,0 +1,48 @@
+{
+ "jogos_registrados": "4",
+ "jogos_com_resultado": "4",
+ "gols": "11",
+ "completude": "65.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vítor Dias Fontes: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1948-02-15",
+   "mandante": "Olímpico",
+   "placar": "1-4",
+   "visitante": "Riachuelo",
+   "code": "6CB446A21B6D7FEA5D519BEB151F19EC",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1948-02-29",
+   "mandante": "Riachuelo",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "code": "CE99B186BE0606233EC4E45131121D58",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1948-03-07",
+   "mandante": "Olímpico",
+   "placar": "3-0",
+   "visitante": "Riachuelo",
+   "code": "3D57A362A49C7902E67214595F694846",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1948-03-21",
+   "mandante": "Olímpico",
+   "placar": "1-0",
+   "visitante": "Riachuelo",
+   "code": "4534BDEE8ABF1943A82A3A37C8A0F4EE",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=032FB9BC1E4BD5BBEF9118BEA50DF261&lang=pt-br",
+ "campeao": "Olímpico"
+}

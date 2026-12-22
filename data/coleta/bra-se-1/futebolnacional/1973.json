@@ -1,0 +1,786 @@
+{
+ "jogos_registrados": "86",
+ "jogos_com_resultado": "86",
+ "gols": "198",
+ "completude": "61.65",
+ "artilheiro": "Duda (Itabaiana) 17 gols",
+ "observacoes": "Pesquisa: Gerson Rodrigues Fonte: Revista Placar",
+ "jogos": [
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-18",
+   "mandante": "Estanciano",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "1186D106DA599A0DFD5133E1CEAE5BF7",
+   "nota": "[Moscou 13 | Heraldo 75]"
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-18",
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "América",
+   "code": "7233F51D0CE9140C9863F5C9C169965D",
+   "nota": "[Totoca 70]"
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-18",
+   "mandante": "Propriá",
+   "placar": "2-3",
+   "visitante": "Lagarto EC",
+   "code": "1564B5E2EC037F7A96CD13C5B5A5E3AD",
+   "nota": "[Zé Maria 61, Vavá 69 | Piranha (2) 09, 86p, Belo 79]"
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-18",
+   "mandante": "Confiança",
+   "placar": "3-1",
+   "visitante": "Maruinense",
+   "code": "EB46651B8862C1E66D5632BD9370779D",
+   "nota": "[Robertinho 09, Naninho 20p, Ginaldo 51 | Jolindo 89]"
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-21",
+   "mandante": "Vasco",
+   "placar": "2-1",
+   "visitante": "Olímpico",
+   "code": "ABAF2F257AE91A014765F268496718E1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-25",
+   "mandante": "Sergipe",
+   "placar": "0-0",
+   "visitante": "Vasco",
+   "code": "67700D42E7EAC8C1F72FF92C31A7A317",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-25",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Lagarto EC",
+   "code": "285C2E44E7BB5161DAD7B176257E8999",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-25",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Propriá",
+   "code": "919F12B585F54744C69619FEB993BCC3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-25",
+   "mandante": "Itabaiana",
+   "placar": "7-1",
+   "visitante": "Estanciano",
+   "code": "61A5A4FAA2CA4785507AC9916A5EA970",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-28",
+   "mandante": "Olímpico",
+   "placar": "1-2",
+   "visitante": "Maruinense",
+   "code": "22B45198C6441F01BB0317047007AFBC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-03-31",
+   "mandante": "Sergipe",
+   "placar": "3-1",
+   "visitante": "Olímpico",
+   "code": "24B93F5197A204854EF591C64DBFA66F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-01",
+   "mandante": "Lagarto EC",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "8C622F64F5B8E07A8311F3509431B2B1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-01",
+   "mandante": "Estanciano",
+   "placar": "0-0",
+   "visitante": "América",
+   "code": "72BDE6FEB4E6FD8268D52EBB72D0697C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-01",
+   "mandante": "Propriá",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "3000582F67C18ECA8EF190B929001A01",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-04",
+   "mandante": "Vasco",
+   "placar": "0-2",
+   "visitante": "Confiança",
+   "code": "D46F1AE84FDB1AC055C49FE088951150",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-08",
+   "mandante": "Olímpico",
+   "placar": "3-1",
+   "visitante": "Confiança",
+   "code": "DEB680809B76F07F58C3DFD927E34AE4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-08",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "América",
+   "code": "89FF0F31F1048E209A78E86946F52E8D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-08",
+   "mandante": "Lagarto EC",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "28524D364BE9B6312D0BB8CF7ADE206C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-08",
+   "mandante": "Propriá",
+   "placar": "3-4",
+   "visitante": "Estanciano",
+   "code": "A399BD09F9FE5E79AD0D3B4EBAA99BE6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-11",
+   "mandante": "Maruinense",
+   "placar": "1-2",
+   "visitante": "Sergipe",
+   "code": "B65FD764A7AF4DD134D474CE88CADFE3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-15",
+   "mandante": "Itabaiana",
+   "placar": "3-2",
+   "visitante": "Santa Cruz",
+   "code": "204A92A95D6D2CF2ECD6B89E51520385",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-15",
+   "mandante": "Estanciano",
+   "placar": "1-0",
+   "visitante": "Lagarto EC",
+   "code": "A17872FD837424BF60E939849BE1877B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-15",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Propriá",
+   "code": "93FB2AAF4C9FC18D5D413BC5460633BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-15",
+   "mandante": "Maruinense",
+   "placar": "0-2",
+   "visitante": "Vasco",
+   "code": "A91752087EE5DE4F9B060225A7BD2929",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-18",
+   "mandante": "Confiança",
+   "placar": "2-1",
+   "visitante": "Sergipe",
+   "code": "9A377F385BAEEE4B99BDEF9EE46C2358",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-18",
+   "mandante": "Olímpico",
+   "placar": "1-3",
+   "visitante": "Vasco",
+   "code": "E0F6E24F500B87ED8589176EC43569DA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-22",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Itabaiana",
+   "code": "58163419D94D50C34AB16A6EC3F2D617",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-22",
+   "mandante": "Lagarto EC",
+   "placar": "3-0",
+   "visitante": "Propriá",
+   "code": "4D0ED58D5EA551EDE9F7220A05EBE145",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-22",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Estanciano",
+   "code": "22219B6B5A1CCB224ED8F3105A563272",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-25",
+   "mandante": "Maruinense",
+   "placar": "1-1",
+   "visitante": "Confiança",
+   "code": "FF77856E20CF80F82A2AC4320894568B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-29",
+   "mandante": "Estanciano",
+   "placar": "1-0",
+   "visitante": "Itabaiana",
+   "code": "0E4C3641FD5A1B19A5E93A216E959228",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-29",
+   "mandante": "Lagarto EC",
+   "placar": "1-0",
+   "visitante": "América",
+   "code": "FC5533B40914E2E6417C2E7CFA83FFF1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-29",
+   "mandante": "Propriá",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "BC6D687A7A002653D0E9553DB697E746",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-04-29",
+   "mandante": "Maruinense",
+   "placar": "1-3",
+   "visitante": "Olímpico",
+   "code": "43022C360557B02C859D5844C157266B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-01",
+   "mandante": "Vasco",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "68E26E137ECC677C5968BE30B3DECDBD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-06",
+   "mandante": "Olímpico",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "45A520CF58BCA74B50C5B4B72AA80DD4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-06",
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "Propriá",
+   "code": "D20B1DBB2E2347EDA353CB3CC37CA89A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-06",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Lagarto EC",
+   "code": "B168F1E3D3CF85F58828B4664EA4224F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-06",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Estanciano",
+   "code": "5A4450B98714B2DA6E67C17E6DEF9518",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-09",
+   "mandante": "Confiança",
+   "placar": "2-2",
+   "visitante": "Vasco",
+   "code": "5CFC2025A45D1EED6FA5792C24F37540",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-13",
+   "mandante": "Itabaiana",
+   "placar": "0-1",
+   "visitante": "Lagarto EC",
+   "code": "AA8C89ED3AEEA84E91D0E2AA6389C09E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-13",
+   "mandante": "Estanciano",
+   "placar": "2-1",
+   "visitante": "Propriá",
+   "code": "82840D9EA2BAEC0A830EF19F478DF605",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-13",
+   "mandante": "Sergipe",
+   "placar": "4-0",
+   "visitante": "Maruinense",
+   "code": "A75F55247245A7F77B045A227140387B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-13",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "FEBE805B383CC874E0F36BEFB442AADD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-17",
+   "mandante": "Confiança",
+   "placar": "2-0",
+   "visitante": "Olímpico",
+   "code": "48375EFB32950B120E57D7196F8A1BA1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-20",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "E9BC8F6C1A5E5254E5D51EA2F44EE7AE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-20",
+   "mandante": "Vasco",
+   "placar": "5-0",
+   "visitante": "Maruinense",
+   "code": "7EC17C5DF7E5DE0980A97442E0CD1DD8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-20",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Itabaiana",
+   "code": "FD2C583AE024E8CC959C434EB032A401",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-20",
+   "mandante": "Lagarto EC",
+   "placar": "3-1",
+   "visitante": "Estanciano",
+   "code": "A49ED84FA154CC7F2BE8E9541E3E93AB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação",
+   "data": "1973-05-20",
+   "mandante": "Propriá",
+   "placar": "0-2",
+   "visitante": "América",
+   "code": "B8BBD949BC584DE0B81278544BC30B6D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase de Classificação - Final",
+   "data": "1973-05-26",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Itabaiana",
+   "code": "AEA39EF218164E89557E1C8BF9DBD703",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-03",
+   "mandante": "Vasco",
+   "placar": "3-1",
+   "visitante": "América",
+   "code": "232A57ABC1E2FB91C3D80EACA6AB7629",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-03",
+   "mandante": "Lagarto EC",
+   "placar": "1-4",
+   "visitante": "Itabaiana",
+   "code": "195966E222DD6A52F1598AD4E6E6AE67",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-10",
+   "mandante": "Confiança",
+   "placar": "0-3",
+   "visitante": "Lagarto EC",
+   "code": "CB72F8D7F5ED0064CB893A3C4310C3E2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-10",
+   "mandante": "Itabaiana",
+   "placar": "2-1",
+   "visitante": "Vasco",
+   "code": "6E239090E79A5380DE2263F9A63421C7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-10",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Sergipe",
+   "code": "9F05E608FE074EFDDAA21FFE503A39B0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-17",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "613F757976088D644D33CE8D0D4514E1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-17",
+   "mandante": "Lagarto EC",
+   "placar": "0-0",
+   "visitante": "Sergipe",
+   "code": "1ADBFBE4332314664272D25A60E4FF5E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-17",
+   "mandante": "Confiança",
+   "placar": "3-4",
+   "visitante": "Vasco",
+   "code": "F0FC84F52729C38C4E08A75C9EB025DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-20",
+   "mandante": "Sergipe",
+   "placar": "0-0",
+   "visitante": "Itabaiana",
+   "code": "AD4499D9DACFDE4F434BC5B3D84DDCF9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-24",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Vasco",
+   "code": "22EE0AE98C474497F7E6E075069AAE90",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-24",
+   "mandante": "Itabaiana",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "0647FCA1EB1B306918696258050B0EE9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-27",
+   "mandante": "Confiança",
+   "placar": "2-2",
+   "visitante": "América",
+   "code": "EA1A813496D89B8C047A3279A562524B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-06-29",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Lagarto EC",
+   "code": "FEE3EDF1A2D96C43C604D9B9FC1DE6C1",
+   "nota": "[Adiado do dia 24/06 devido ao mau tempo]"
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-07-01",
+   "mandante": "Sergipe",
+   "placar": "2-1",
+   "visitante": "Confiança",
+   "code": "CD6E3D1B4AAF2F6577BEAA3842FAD88E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 1º Turno",
+   "data": "1973-07-01",
+   "mandante": "Lagarto EC",
+   "placar": "2-1",
+   "visitante": "Vasco",
+   "code": "8E48FC0E2784BB193C758441F8ABC33D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-04",
+   "mandante": "Sergipe",
+   "placar": "1-0",
+   "visitante": "América",
+   "code": "120EBD486ED827CE53709132D4C5749B",
+   "nota": "[Evangelista 59p]"
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-08",
+   "mandante": "Vasco",
+   "placar": "1-1",
+   "visitante": "Confiança",
+   "code": "6B8D3943ACCF446AE5156772731AFCE1",
+   "nota": "[Maromba 17 | Nenê 15]"
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-08",
+   "mandante": "Lagarto EC",
+   "placar": "0-2",
+   "visitante": "América",
+   "code": "808C942750D952BA89E679F3B45B88C2",
+   "nota": "[Santana 29, Gileno 60]"
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-08",
+   "mandante": "Itabaiana",
+   "placar": "0-0",
+   "visitante": "Sergipe",
+   "code": "5E097841E96CC840C42114FD042C7FA7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-11",
+   "mandante": "Vasco",
+   "placar": "1-0",
+   "visitante": "Lagarto EC",
+   "code": "44F0371EAEB045895A397677690B0A5A",
+   "nota": "[Paranhos 32]"
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-15",
+   "mandante": "Confiança",
+   "placar": "1-0",
+   "visitante": "Itabaiana",
+   "code": "2766BC805548EA7FA984EDC0287FF0ED",
+   "nota": "[Paulinho 16]"
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-15",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Vasco",
+   "code": "68112C55AFA03A61DE1733775DD96240",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-22",
+   "mandante": "Sergipe",
+   "placar": "3-0",
+   "visitante": "Lagarto EC",
+   "code": "5AD8591B32071BB93EE99543AEA25976",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-22",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Confiança",
+   "code": "CD74F0871B40153C6C8005A6B89AEF50",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-25",
+   "mandante": "Vasco",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "1F10894BC0757CF91FA3A9130B5E874B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-29",
+   "mandante": "Itabaiana",
+   "placar": "3-1",
+   "visitante": "América",
+   "code": "3E26A5280EC85E507C5D65B130D5BC1B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-29",
+   "mandante": "Lagarto EC",
+   "placar": "1-0",
+   "visitante": "Confiança",
+   "code": "4CBCF652AF195A52F7CFC6B4FDAD0CC7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-07-29",
+   "mandante": "Vasco",
+   "placar": "1-0",
+   "visitante": "Sergipe",
+   "code": "DB82BD306AD7710A41FB0F86174C4E6E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-08-05",
+   "mandante": "Itabaiana",
+   "placar": "3-0",
+   "visitante": "Lagarto EC",
+   "code": "42B6DFC604E9CD35DBE50788AF1A6C1F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno",
+   "data": "1973-08-05",
+   "mandante": "Confiança",
+   "placar": "1-2",
+   "visitante": "Sergipe",
+   "code": "0CCE27D5F51B59DE3BEA06DF87D003BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final - 2º Turno - Desempate",
+   "data": "1973-08-08",
+   "mandante": "Vasco",
+   "placar": "0-0",
+   "visitante": "Sergipe",
+   "code": "4461EF8CA9DF2EC049876669B6559A94",
+   "nota": "[Pen 3-2]"
+  },
+  {
+   "fase": "Fase Final - Decisão",
+   "data": "1973-08-12",
+   "mandante": "Vasco",
+   "placar": "0-0",
+   "visitante": "Itabaiana",
+   "code": "B3524949E61F81B47D7AFE5E66B704EA",
+   "nota": "[Pro 0-1] [Duda 113]"
+  },
+  {
+   "fase": "Final",
+   "data": "1973-08-15",
+   "mandante": "Sergipe",
+   "placar": "1-0",
+   "visitante": "Itabaiana",
+   "code": "1FCE7CC40E98C9345E1B5807F12ECB56",
+   "nota": "[Cipó 50]"
+  },
+  {
+   "fase": "Final",
+   "data": "1973-08-19",
+   "mandante": "Itabaiana",
+   "placar": "2-1",
+   "visitante": "Sergipe",
+   "code": "2CD7073F5C55EAA3AFAA29A2EB3FC578",
+   "nota": "[Tatica 64, Duda 73 | Cipó 11]"
+  },
+  {
+   "fase": "Final",
+   "data": "1973-08-22",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "FF745A59A43D21B36DFD3C7CF9196463",
+   "nota": "[Pro 0-0] [Pen 0-4] [Rinaldo 51 | Assis 62]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=566E7D0BB3FF7A02CFAB4639FB9159E5&lang=pt-br",
+ "campeao": "Itabaiana"
+}

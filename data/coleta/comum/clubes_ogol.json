@@ -156,7 +156,16 @@
   "cidade": "Frei Paulo",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
+  ]
+ },
+ "113195": {
+  "clube": "Botafogo-SE",
+  "uf": "SE",
+  "cidade": "Cristinápolis",
+  "competicoes": [
+   "bra-se-1"
   ]
  },
  "114721": {
@@ -827,12 +836,29 @@
    "bra-sc-1"
   ]
  },
+ "15725": {
+  "clube": "São Cristóvão-SE",
+  "uf": "SE",
+  "cidade": "São Cristóvão",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "15726": {
+  "clube": "Boca Júnior-SE",
+  "uf": "SE",
+  "cidade": "Cristinapólis",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
  "15727": {
   "clube": "São Domingos-SE",
   "uf": "SE",
   "cidade": "São Domingos",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "15728": {
@@ -841,7 +867,8 @@
   "cidade": "Pirambu",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "15737": {
@@ -1497,6 +1524,22 @@
    "bra-rs-1"
   ]
  },
+ "22466": {
+  "clube": "Canindé",
+  "uf": "SE",
+  "cidade": "Canindé do São Francisco",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "22467": {
+  "clube": "Sete de Junho",
+  "uf": "SE",
+  "cidade": "Tobias Barreto",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
  "2247": {
   "clube": "Náutico",
   "uf": "PE",
@@ -1631,6 +1674,14 @@
    "bra-rs-1"
   ]
  },
+ "227762": {
+  "clube": "Barra-SE",
+  "uf": "SE",
+  "cidade": "Barra dos Coqueiros",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
  "22838": {
   "clube": "Red Bull Bragantino II",
   "uf": "SP",
@@ -1726,6 +1777,14 @@
   "cidade": "Fortaleza",
   "competicoes": [
    "bra-ce-1"
+  ]
+ },
+ "232905": {
+  "clube": "Gararu",
+  "uf": "SE",
+  "cidade": "Gararu",
+  "competicoes": [
+   "bra-se-1"
   ]
  },
  "233398": {
@@ -1965,7 +2024,8 @@
   "uf": "SE",
   "cidade": "Lagarto",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-se-1"
   ]
  },
  "241325": {
@@ -2079,6 +2139,14 @@
   "cidade": "Bragança",
   "competicoes": [
    "bra-pa-1"
+  ]
+ },
+ "244338": {
+  "clube": "América de Pedrinhas",
+  "uf": "SE",
+  "cidade": "Pedrinhas",
+  "competicoes": [
+   "bra-se-1"
   ]
  },
  "244652": {
@@ -2519,7 +2587,8 @@
   "cidade": "Barra dos Coqueiros",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "264165": {
@@ -2688,6 +2757,14 @@
   "cidade": "São Paulo",
   "competicoes": [
    "bra-sp-1"
+  ]
+ },
+ "276288": {
+  "clube": "AD Carmópolis",
+  "uf": "SE",
+  "cidade": "Carmópolis",
+  "competicoes": [
+   "bra-se-1"
   ]
  },
  "27647": {
@@ -2945,7 +3022,8 @@
   "uf": "SE",
   "cidade": "Tobias Barreto",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "3096": {
@@ -3738,7 +3816,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "3205": {
@@ -3942,6 +4021,14 @@
   "competicoes": [
    "bra-serie-c",
    "bra-copa-do-brasil"
+  ]
+ },
+ "3229": {
+  "clube": "Dorense",
+  "uf": "SE",
+  "cidade": "Nossa Senhora das Dores",
+  "competicoes": [
+   "bra-se-1"
   ]
  },
  "3231": {
@@ -4295,6 +4382,22 @@
    "bra-ce-1"
   ]
  },
+ "3279": {
+  "clube": "Guarany-SE",
+  "uf": "SE",
+  "cidade": "Porto da Folha",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "327940": {
+  "clube": "Desportiva Aracaju",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
  "3280": {
   "clube": "Guarany de Bagé",
   "uf": "RS",
@@ -4474,6 +4577,14 @@
    "bra-serie-d"
   ]
  },
+ "3300": {
+  "clube": "Coritiba-SE",
+  "uf": "SE",
+  "cidade": "Itabaiana",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
  "3301": {
   "clube": "Itabaiana",
   "uf": "SE",
@@ -4481,7 +4592,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "3302": {
@@ -4665,7 +4777,8 @@
   "cidade": "Lagarto",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "3324": {
@@ -4806,7 +4919,8 @@
   "uf": "SE",
   "cidade": "Maruim",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-se-1"
   ]
  },
  "3342": {
@@ -5041,6 +5155,14 @@
   "cidade": "Barbacena",
   "competicoes": [
    "bra-mg-1"
+  ]
+ },
+ "3372": {
+  "clube": "Olímpico-SE",
+  "uf": "SE",
+  "cidade": "Itabaianinha",
+  "competicoes": [
+   "bra-se-1"
   ]
  },
  "3373": {
@@ -5391,6 +5513,14 @@
   "cidade": "Petrolina",
   "competicoes": [
    "bra-pe-1"
+  ]
+ },
+ "3415": {
+  "clube": "Propriá",
+  "uf": "SE",
+  "cidade": "Propriá",
+  "competicoes": [
+   "bra-se-1"
   ]
  },
  "3416": {
@@ -5793,7 +5923,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "3474": {
@@ -6473,7 +6604,8 @@
   "cidade": "Estância",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "39060": {
@@ -6483,7 +6615,32 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
+  ]
+ },
+ "39061": {
+  "clube": "Boquinhense",
+  "uf": "SE",
+  "cidade": "Boquim",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "39065": {
+  "clube": "Atlético Gloriense",
+  "uf": "SE",
+  "cidade": "Nossa Senhora da Glória",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "39066": {
+  "clube": "Riachuelo-SE",
+  "uf": "SE",
+  "cidade": "Riachuelo",
+  "competicoes": [
+   "bra-se-1"
   ]
  },
  "39067": {
@@ -6492,7 +6649,8 @@
   "cidade": "Carmópolis",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "39069": {
@@ -6884,6 +7042,14 @@
   "cidade": "São Miguel dos Campos",
   "competicoes": [
    "bra-al-1"
+  ]
+ },
+ "48667": {
+  "clube": "Socorrense-SE",
+  "uf": "SE",
+  "cidade": "Nossa Senhora do Socorro",
+  "competicoes": [
+   "bra-se-1"
   ]
  },
  "4940": {
@@ -8395,7 +8561,8 @@
   "cidade": "Propriá",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-se-1"
   ]
  },
  "9783": {
@@ -14401,6 +14568,174 @@
   "cidade": "São Francisco do Sul",
   "competicoes": [
    "bra-sc-1"
+  ]
+ },
+ "rs-se1-41o-batalhao": {
+  "clube": "41º Batalhão",
+  "uf": "SE",
+  "cidade": null,
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-adm": {
+  "clube": "ADM",
+  "uf": "SE",
+  "cidade": null,
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-araua": {
+  "clube": "Arauá",
+  "uf": "SE",
+  "cidade": null,
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-atlantico": {
+  "clube": "Atlântico-SE",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-atletico": {
+  "clube": "Atlético-SE",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-brasiliense": {
+  "clube": "Brasiliense-SE",
+  "uf": "SE",
+  "cidade": null,
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-cantagalo": {
+  "clube": "Cantagalo",
+  "uf": "SE",
+  "cidade": null,
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-cotinguiba": {
+  "clube": "Cotinguiba",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-industrial": {
+  "clube": "Industrial-SE",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-ipiranga-maruim": {
+  "clube": "Ipiranga (Maruim)",
+  "uf": "SE",
+  "cidade": "Maruim",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-laranjeiras-ac": {
+  "clube": "Laranjeiras AC",
+  "uf": "SE",
+  "cidade": "Laranjeiras",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-madureira": {
+  "clube": "Madureira-SE",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-palestra": {
+  "clube": "Palestra-SE",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-passagem": {
+  "clube": "Passagem",
+  "uf": "SE",
+  "cidade": "Neópolis",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-paulistano": {
+  "clube": "Paulistano-SE",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-rio-branco": {
+  "clube": "Rio Branco-SE",
+  "uf": "SE",
+  "cidade": null,
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-santa-cruz-estancia": {
+  "clube": "Santa Cruz (Estância)",
+  "uf": "SE",
+  "cidade": "Estância",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-sao-cristovao-carmopolis": {
+  "clube": "São Cristóvão (Carmópolis)",
+  "uf": "SE",
+  "cidade": "Carmópolis",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-socialista": {
+  "clube": "Socialista",
+  "uf": "SE",
+  "cidade": "Maruim",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-uniao": {
+  "clube": "União-SE",
+  "uf": "SE",
+  "cidade": "Propriá",
+  "competicoes": [
+   "bra-se-1"
+  ]
+ },
+ "rs-se1-vasco": {
+  "clube": "Vasco-SE",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "competicoes": [
+   "bra-se-1"
   ]
  },
  "rs-socorrense-socorro": {

@@ -27,6 +27,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Potiguar | 107 (1919–2026) | 5725 | 2443 | 0 | 51 | 229 / 131 | sim (107 edições, 5725 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
 | Campeonato Paraibano | 104 (1919–2026) | 7779 | 2599 | 0 | 76 | 278 / 142 | sim (104 edições, 7779 jogos) | 5 | [bra-pb-1](bra-pb-1.md) |
 | Campeonato Maranhense | 105 (1918–2026) | 4580 | 3238 | 0 | 70 | 226 / 145 | não | 5 | [bra-ma-1](bra-ma-1.md) |
+| Campeonato Sergipano | 103 (1918–2026) | 6752 | 2604 | 0 | 55 | 147 / 123 | não | 4 | [bra-se-1](bra-se-1.md) |
 
 Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 1937-2025, pedido do agente 1; `coleta/bra-serie-a-artilheiros/montar.py`, relatório `docs/coleta/bra-serie-a-artilheiros.md`). A Série A e a Série B são do agente 1 (`serie_b/`).
 
@@ -134,6 +135,10 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 - **bra-ma-1:** Identidade: o Boa Vontade é o Lago Verde do ogol; o Americano é de Bacabal (a ficha do ogol dava São Luís: registro.FICHA_COMUM); o São José de São Luís (1972-1985) e o Nacional de São Luís (1962-1964) à parte dos de mesmo nome do ogol; Tupan/Tupan SC e Fênix/Fênix FC juntos; o Caxias (1978) não é a Caxiense.
 - **bra-ma-1:** A revisar: 287 jogos sem data (1973, 1989 e 1990, sem Futebol Nacional); 13 casos de clube com 2 jogos no mesmo dia; a página de 1993, que quebra as palavras em linhas (corrigida à mão em rsssf_ma1._POR_PAGINA).
 - **bra-ma-1:** Tabelas divergentes a explicar (145, contra 226 que batem; mais em 1989, 1993, 1999 e 2009). Autores dos gols: 26%. O ogol tem jogos de 2000 em diante. Cartões: só jogo a jogo, pela ficha do ogol.
+- **bra-se-1:** Escopo de 22/12/2026: 1918 a 2026, 103 edições (fora 1919, 1925, 1926, 1930, 1931 e 1938, não disputados, e 2027). 28 edições sem jogos (25 do escopo e 1990, 1991 e 1997, cujas páginas não vieram com a RSSSF fora do ar: baixar de novo). 1982 dividido entre Itabaiana e Sergipe; 2000: Sergipe com nota (sub judice). Futebol Nacional em 1918 e 1968-1971 (D-60).
+- **bra-se-1:** Todas as páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12): conferir com o site quando ele voltar; faltam também 2005, 2007, 2010 e 2022 (cobertos pelo ogol).
+- **bra-se-1:** Identidade: três Olímpicos (o de Aracaju, hoje Pirambu, 15728; o de Itabaianinha, 3372; os dois em 1996); o "Olimpico Lagartense" de 1998 é o Atlético Lagartense; o Lagarto EC (até 1998) não é o Lagarto FC (2009); o São Cristóvão de Carmópolis (até 2003) à parte do de 2006; 1994-1995: Olímpico sem cidade na página (a revisar).
+- **bra-se-1:** Tabelas divergentes a explicar (123, contra 147 que batem; mais em 1978, 1989, 2004 e 2011). 136 jogos sem data (1972: 83). 18 casos de clube com 2 jogos no mesmo dia. Autores dos gols: 14%. O ogol tem jogos de 2001 em diante.
 
 ## Próximas competições
 

@@ -1,0 +1,39 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "7",
+ "completude": "79.17",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Julio Bovi Diogo, Vítor Dias Fontes: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1957-03-17",
+   "mandante": "Paulistano",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "E355122992AED1655A8F5CB819A1FFE8",
+   "nota": "[Braz | João Cego]"
+  },
+  {
+   "fase": "Final",
+   "data": "1957-03-24",
+   "mandante": "Paulistano",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "B0F7F1B3618A17B2E19FD74B07A2FF77",
+   "nota": "[Regis, Gilberto | Valdomiro]"
+  },
+  {
+   "fase": "Final",
+   "data": "1957-03-31",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Paulistano",
+   "code": "30CD5D80CD628354FB3AFDFD9F43FD92",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DF61E2DEA2942A62177B045A20148646&lang=pt-br",
+ "campeao": "Santa Cruz"
+}

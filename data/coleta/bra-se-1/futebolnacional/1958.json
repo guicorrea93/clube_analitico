@@ -1,0 +1,39 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "8",
+ "completude": "55.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vítor Dias Fontes: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1959-02-01",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Confiança",
+   "code": "2E48EC0A266735BF4CAD70D65EABD2EA",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1959-02-15",
+   "mandante": "Confiança",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "code": "44CF1CD31A3337C01FB7AFBDE8F8CA71",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1959-02-22",
+   "mandante": "Confiança",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "code": "A0EAA5EE89CCD192C99F4010FAAF8A42",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C7476974B69379F5EBE17E895EF83983&lang=pt-br",
+ "campeao": "Santa Cruz"
+}

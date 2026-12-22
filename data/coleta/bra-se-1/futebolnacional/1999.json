@@ -1,0 +1,777 @@
+{
+ "jogos_registrados": "85",
+ "jogos_com_resultado": "85",
+ "gols": "228",
+ "completude": "55.18",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-02-28",
+   "mandante": "Itabaiana",
+   "placar": "3-3",
+   "visitante": "Propriá",
+   "code": "CFE770230FF87D2A27EA8E911894652F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-02-28",
+   "mandante": "Estanciano",
+   "placar": "0-1",
+   "visitante": "Vasco",
+   "code": "C27DB896528890D9F64EEFA95E19D033",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-02-28",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Confiança",
+   "code": "9D1886ECE45495107E0274A5B797A35E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-02-28",
+   "mandante": "Lagartense",
+   "placar": "0-1",
+   "visitante": "Itabaiana Coritiba",
+   "code": "5F96A2B531D9135BFE2193E0F18C4CCF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-07",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "0-0",
+   "visitante": "Estanciano",
+   "code": "9AEB4E78DCF9F585D5DC59DAF095B42D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-07",
+   "mandante": "Vasco",
+   "placar": "0-4",
+   "visitante": "Confiança",
+   "code": "3E0AF94FEDDE9CA3555DA72ACBED3A51",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-07",
+   "mandante": "Propriá",
+   "placar": "0-2",
+   "visitante": "Sergipe",
+   "code": "EA246230A85715CCE1C368BF9B854A7D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-07",
+   "mandante": "Lagartense",
+   "placar": "3-0",
+   "visitante": "Itabaiana",
+   "code": "E6FDF2A61EEA8FE8525BA5113C9FA55F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-13",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "1-1",
+   "visitante": "Confiança",
+   "code": "EA267E3230CED6602AF793CEAC513004",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-13",
+   "mandante": "Vasco",
+   "placar": "4-1",
+   "visitante": "Propriá",
+   "code": "777A260714C4513E83187793732F6BC8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-14",
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "Estanciano",
+   "code": "816A448F46482317C1ABDEA7455E5A0E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-14",
+   "mandante": "Sergipe",
+   "placar": "3-4",
+   "visitante": "Lagartense",
+   "code": "FD773318F6A84EB5C022251D0E62B859",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-20",
+   "mandante": "Vasco",
+   "placar": "3-1",
+   "visitante": "Lagartense",
+   "code": "8333082C4B63CBE64849F386644FA82C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-21",
+   "mandante": "Confiança",
+   "placar": "2-0",
+   "visitante": "Itabaiana",
+   "code": "E4D5F800B031FA4682782AA02BC19D2F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-21",
+   "mandante": "Estanciano",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "298174A1778142AFA9E5EAB169C068DB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1999-03-21",
+   "mandante": "Propriá",
+   "placar": "0-0",
+   "visitante": "Itabaiana Coritiba",
+   "code": "767E67E69696FE82DB27D9FBDF49AC04",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno - Semifinal",
+   "data": "1999-03-27",
+   "mandante": "Vasco",
+   "placar": "0-3",
+   "visitante": "Itabaiana Coritiba",
+   "code": "3FD26A2ACFE98D4A5AB96878AAC7C7D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno - Semifinal",
+   "data": "1999-03-28",
+   "mandante": "Confiança",
+   "placar": "0-2",
+   "visitante": "Lagartense",
+   "code": "C32A31B26B5D5CDE74A6F440DF3D1FDC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno - Final",
+   "data": "1999-04-04",
+   "mandante": "Lagartense",
+   "placar": "1-1",
+   "visitante": "Itabaiana Coritiba",
+   "code": "3F642A70C9A157DEBDC8CFB39CB38A5B",
+   "nota": "[O Coritiba sagrou-se campeão do 1º Turno da 1º Fase. Pois o jogo foi suspendo devido a violência da torcida local.]"
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-10",
+   "mandante": "Itabaiana",
+   "placar": "2-2",
+   "visitante": "Vasco",
+   "code": "DDE4ED7BC716BB8C13F8294D87D252FD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-11",
+   "mandante": "Estanciano",
+   "placar": "0-0",
+   "visitante": "Lagartense",
+   "code": "15FF5D2322213BAE85A0E7614F7E1C4D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-11",
+   "mandante": "Confiança",
+   "placar": "5-0",
+   "visitante": "Propriá",
+   "code": "E2498E122B6220FBFE45B1C1A00EAF4A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-11",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "1-0",
+   "visitante": "Sergipe",
+   "code": "DB3E47DC5F738D194731D878232D7BD2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-17",
+   "mandante": "Lagartense",
+   "placar": "2-2",
+   "visitante": "Propriá",
+   "code": "6A374FF2BBDDE32BB64963F35BB6411A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-18",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "1-1",
+   "visitante": "Vasco",
+   "code": "2CDBF025B33361909EC97BCEB5C5E163",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-18",
+   "mandante": "Estanciano",
+   "placar": "0-1",
+   "visitante": "Confiança",
+   "code": "0EAF519D0A5233F48EC59DE559807491",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-18",
+   "mandante": "Sergipe",
+   "placar": "5-1",
+   "visitante": "Itabaiana",
+   "code": "D5B4A138F2C117F4C716ED533F9B7B35",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-21",
+   "mandante": "Itabaiana",
+   "placar": "0-3",
+   "visitante": "Itabaiana Coritiba",
+   "code": "1FCC8BD44FC6394D91C901DC9E4A1D56",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-21",
+   "mandante": "Propriá",
+   "placar": "1-0",
+   "visitante": "Estanciano",
+   "code": "71A23AE32837A3A9DF24A520BA6F09A2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-21",
+   "mandante": "Sergipe",
+   "placar": "4-1",
+   "visitante": "Vasco",
+   "code": "8E8C13360F0F0A7637A0C6E62817EDAE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno",
+   "data": "1999-04-22",
+   "mandante": "Lagartense",
+   "placar": "1-0",
+   "visitante": "Confiança",
+   "code": "32F11EB8E6A223669122CFBB4FA6ABD0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno - Semifinal",
+   "data": "1999-04-25",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "1-1",
+   "visitante": "Lagartense",
+   "code": "DAB7EDDBC33638A5DDD024F5D9EC1B4A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno - Semifinal",
+   "data": "1999-04-25",
+   "mandante": "Sergipe",
+   "placar": "3-0",
+   "visitante": "Confiança",
+   "code": "35CE2EF5C0CF80C151DE4EEC6C6C168B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2º Turno - Final",
+   "data": "1999-05-01",
+   "mandante": "Sergipe",
+   "placar": "1-0",
+   "visitante": "Itabaiana Coritiba",
+   "code": "198EA67C7F14A2D302711CD4F8EA18CC",
+   "nota": "[O Sergipe sagrou-se campeão do 2º Turno da 1º Fase.]"
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1999-05-09",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Itabaiana Coritiba",
+   "code": "65AE155DBD33AFA602FAEBBE679B7D65",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1999-05-11",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "0-3",
+   "visitante": "Sergipe",
+   "code": "EBC1AF554A2F3C4CC660615E2454958C",
+   "nota": "[O Sergipe sagrou-se campeão da 1º Fase.]"
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-17",
+   "mandante": "Lagartense",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "722C3FD870392E6E7AF4317958BE901A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-18",
+   "mandante": "Itabaiana",
+   "placar": "3-3",
+   "visitante": "Confiança",
+   "code": "B4C2FCCCC38AE5FFD97DA6A84F937F23",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-19",
+   "mandante": "Vasco",
+   "placar": "0-0",
+   "visitante": "Estanciano",
+   "code": "97C79B5FC3A7BA2461C2312CB21677C1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-20",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "1-1",
+   "visitante": "Propriá",
+   "code": "98ABBBB82F1C2A6F168CF363AC38ABC0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-22",
+   "mandante": "Sergipe",
+   "placar": "4-0",
+   "visitante": "Estanciano",
+   "code": "52522D0C8FA9D089194BBEFB59479994",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-23",
+   "mandante": "Itabaiana",
+   "placar": "0-0",
+   "visitante": "Lagartense",
+   "code": "2518EA4B3EEA09B706C7BBF36173595D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-23",
+   "mandante": "Confiança",
+   "placar": "1-2",
+   "visitante": "Itabaiana Coritiba",
+   "code": "9DF4384B74DACB2D488B8FD684CBFC3A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-26",
+   "mandante": "Propriá",
+   "placar": "1-1",
+   "visitante": "Vasco",
+   "code": "FD4D142B4146AB07EBBA98AD385B4872",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-29",
+   "mandante": "Lagartense",
+   "placar": "3-1",
+   "visitante": "Vasco",
+   "code": "886FEEA49F57B5C8A808208DDDE33DBA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-30",
+   "mandante": "Confiança",
+   "placar": "0-0",
+   "visitante": "Sergipe",
+   "code": "E4891BECB86FCD9F0031B1A721AA8BDF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-30",
+   "mandante": "Estanciano",
+   "placar": "2-3",
+   "visitante": "Itabaiana Coritiba",
+   "code": "C695494CFE95BD624B312ABD33AAD552",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-05-30",
+   "mandante": "Propriá",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "146D2E96023478E55FE39423F72AE824",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-06-06",
+   "mandante": "Confiança",
+   "placar": "3-1",
+   "visitante": "Vasco",
+   "code": "5362CC760896605C11609DE1B060E602",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-06-06",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "2-1",
+   "visitante": "Lagartense",
+   "code": "DE15442C360CFC629FB4CA86D1A5B2A7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-06-06",
+   "mandante": "Estanciano",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "081615A426642A7D95084D65BD1E7CC1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1999-06-06",
+   "mandante": "Sergipe",
+   "placar": "5-1",
+   "visitante": "Propriá",
+   "code": "858DD40EEF17F4FC95A00C285CC0159E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno - Semifinal",
+   "data": "1999-06-10",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "1-2",
+   "visitante": "Sergipe",
+   "code": "486D45A6ED6628AA21E3ED9365E5401E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno - Semifinal",
+   "data": "1999-06-10",
+   "mandante": "Confiança",
+   "placar": "1-2",
+   "visitante": "Lagartense",
+   "code": "2DF03AE5A9EB3DABBFE2949274924AD4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno - Final",
+   "data": "1999-06-13",
+   "mandante": "Sergipe",
+   "placar": "4-0",
+   "visitante": "Lagartense",
+   "code": "F368162786D3F662BF65B7C7C9F8315A",
+   "nota": "[O Sergipe sagrou-se campeão do 1º Turno da 2º Fase.]"
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-16",
+   "mandante": "Propriá",
+   "placar": "0-0",
+   "visitante": "Lagartense",
+   "code": "176E5313BBAB4FD31D9FD436AEFE4B2C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-16",
+   "mandante": "Vasco",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "E89BDEE10FA2083FEE862809E2958EAF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-17",
+   "mandante": "Confiança",
+   "placar": "4-1",
+   "visitante": "Estanciano",
+   "code": "C8313C6D79DF7B3B3C485322E3222245",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-17",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "3-1",
+   "visitante": "Itabaiana",
+   "code": "1E26D6F098F9F7D381E17A5AB6B98E68",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-20",
+   "mandante": "Itabaiana",
+   "placar": "0-4",
+   "visitante": "Sergipe",
+   "code": "C64D0D769293C031E11399CB2FACBD0F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-20",
+   "mandante": "Vasco",
+   "placar": "2-1",
+   "visitante": "Itabaiana Coritiba",
+   "code": "C6560D471ACB24CA17B164FF2B357A70",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-20",
+   "mandante": "Estanciano",
+   "placar": "0-1",
+   "visitante": "Propriá",
+   "code": "6C0AC51FA5B01098D2416EA1CCE7B761",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-24",
+   "mandante": "Confiança",
+   "placar": "2-2",
+   "visitante": "Lagartense",
+   "code": "84C280820419DF8330774E784F3E6177",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-26",
+   "mandante": "Vasco",
+   "placar": "4-4",
+   "visitante": "Itabaiana",
+   "code": "317BB225B01FA39F444AB65E2DEDFC0C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-27",
+   "mandante": "Propriá",
+   "placar": "1-2",
+   "visitante": "Confiança",
+   "code": "24C94015782AA7E99D8E78E91F3C42ED",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-27",
+   "mandante": "Lagartense",
+   "placar": "2-2",
+   "visitante": "Estanciano",
+   "code": "E8C1E848D0530FF1FF26B609E2F04E1A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1999-06-29",
+   "mandante": "Sergipe",
+   "placar": "1-0",
+   "visitante": "Itabaiana Coritiba",
+   "code": "913DDDE221D264428EAB917296738C34",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno - Semifinal",
+   "data": "1999-07-01",
+   "mandante": "Confiança",
+   "placar": "1-0",
+   "visitante": "Vasco",
+   "code": "386B66E9027ACDAFABE77E814BE5FC60",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno - Semifinal",
+   "data": "1999-07-01",
+   "mandante": "Sergipe",
+   "placar": "5-0",
+   "visitante": "Propriá",
+   "code": "DA9C2A63DF7A10208E5AB6BBB8286E44",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno - Final",
+   "data": "1999-07-04",
+   "mandante": "Confiança",
+   "placar": "0-0",
+   "visitante": "Sergipe",
+   "code": "F025A18C8746A0EF86E40FE9E232A02A",
+   "nota": "[Pen 4-3] [O Confiança sagrou-se campeão da 2º Fase do 2º Turno.]"
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1999-07-08",
+   "mandante": "Confiança",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "B9ED48D08DD3BDDD17EC7FD22B80AD17",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1999-07-13",
+   "mandante": "Sergipe",
+   "placar": "0-0",
+   "visitante": "Confiança",
+   "code": "8BC9EA44D66D5C5178FE174673EF849E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1999-07-15",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "BC20C65F928CBA52C398195205521F71",
+   "nota": "[O Sergipe sagrou-se campeão da 2º Fase.]"
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-07-18",
+   "mandante": "Sergipe",
+   "placar": "2-2",
+   "visitante": "Lagartense",
+   "code": "C67A9F85E9AFB8030B70FA59D816F4E4",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-07-18",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "1-0",
+   "visitante": "Confiança",
+   "code": "495CA4CA3AFDC9DBB6A2728B20086FD7",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-07-21",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "0-0",
+   "visitante": "Sergipe",
+   "code": "2AE5C58AD3B6252C0680B39A52E24AE6",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-07-21",
+   "mandante": "Lagartense",
+   "placar": "1-0",
+   "visitante": "Confiança",
+   "code": "4650E34C5CC696C0C3E6512FEF27CF05",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-07-25",
+   "mandante": "Lagartense",
+   "placar": "2-2",
+   "visitante": "Itabaiana Coritiba",
+   "code": "8E4BCCC4A712293A2B2D2405A312E33B",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-07-25",
+   "mandante": "Sergipe",
+   "placar": "3-1",
+   "visitante": "Confiança",
+   "code": "0376790B95BC35DA81B7C48BB47E4D80",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-07-28",
+   "mandante": "Confiança",
+   "placar": "3-2",
+   "visitante": "Itabaiana Coritiba",
+   "code": "849612F282DDDD4B47ECBDA7688C87F3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-07-28",
+   "mandante": "Lagartense",
+   "placar": "1-0",
+   "visitante": "Sergipe",
+   "code": "C0D52A3D7BCA422D2E6B9D009420712F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-08-01",
+   "mandante": "Confiança",
+   "placar": "1-1",
+   "visitante": "Lagartense",
+   "code": "AC5B5D72F4075750072FDA6CAC17A7C0",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-08-01",
+   "mandante": "Sergipe",
+   "placar": "3-0",
+   "visitante": "Itabaiana Coritiba",
+   "code": "AA36461D535C7E46D1BDB178C663506F",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-08-04",
+   "mandante": "Confiança",
+   "placar": "1-4",
+   "visitante": "Sergipe",
+   "code": "D31D97B50425F1428C29D86400729893",
+   "nota": "[O Sergipe sagrou-se campeão sergipano.]"
+  },
+  {
+   "fase": "3ª Fase - Quadrangular",
+   "data": "1999-08-04",
+   "mandante": "Itabaiana Coritiba",
+   "placar": "1-1",
+   "visitante": "Lagartense",
+   "code": "35D8D0F2D49236A5F51C34E1BC3AE5D2",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=953E88D674927E436D64F1C33F5E08C8&lang=pt-br",
+ "campeao": "Sergipe"
+}

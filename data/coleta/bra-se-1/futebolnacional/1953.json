@@ -1,0 +1,39 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "6",
+ "completude": "68.83",
+ "artilheiro": null,
+ "observacoes": "Regulamento: - O campeão citadino da capital (Aracaju) se classifica diretamente para a final. - Os campeões zonais do interior jogam entre si em mata-mata. - O campeão do interior se classifica para as finais contra o campeão da capital. Pesquisa: Vítor Dias (RSSSF Brasil) Fontes: Blog do Marcão, Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1954-03-14",
+   "mandante": "Vasco",
+   "placar": "3-2",
+   "visitante": "Riachuelo",
+   "code": "D0AED2A9652AC82B10C774B61A3AD808",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1954-03-21",
+   "mandante": "Vasco",
+   "placar": "0-0",
+   "visitante": "Riachuelo",
+   "code": "5D95C10E2C3D866466064B01E9116D73",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1954-03-28",
+   "mandante": "Vasco",
+   "placar": "1-0",
+   "visitante": "Riachuelo",
+   "code": "63C218A0F8E61DFA8B91467F3DAA5DAA",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=87BA539772562DA68E7FA7D7B64BE2D4&lang=pt-br",
+ "campeao": "Vasco"
+}

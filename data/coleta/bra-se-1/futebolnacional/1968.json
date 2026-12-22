@@ -1,0 +1,849 @@
+{
+ "jogos_registrados": "93",
+ "jogos_com_resultado": "91",
+ "gols": "261",
+ "completude": "57.62",
+ "artilheiro": null,
+ "observacoes": "Confiança campeão e Sergipe vice-campeão",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-24",
+   "mandante": "Sergipe",
+   "placar": "4-2",
+   "visitante": "Vasco",
+   "code": "2651C948516F36B0A4C52D7B92621938",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-24",
+   "mandante": "Confiança",
+   "placar": "2-1",
+   "visitante": "Olímpico",
+   "code": "83DD0BCC70F9880A9D88B75D42F9F03B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-24",
+   "mandante": "Estanciano",
+   "placar": "2-1",
+   "visitante": "Itabaiana",
+   "code": "AEDF53D9A37F1BA86DB4D7B88D625BC6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-24",
+   "mandante": "Propriá",
+   "placar": "2-2",
+   "visitante": "América",
+   "code": "152CBDC6606A2ED34B49A6D57DE5C584",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-31",
+   "mandante": "Cotinguiba",
+   "placar": "3-3",
+   "visitante": "Socialista",
+   "code": "381B0D32D20045A6206D5066A13F36B1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-31",
+   "mandante": "América",
+   "placar": "5-1",
+   "visitante": "Estanciano",
+   "code": "61D64769A8C5DEF7631A0AEC7C5075C7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-31",
+   "mandante": "Confiança",
+   "placar": "0-0",
+   "visitante": "Vasco",
+   "code": "E8F9BF5C9F33999CDE6F7AB9964F303E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-31",
+   "mandante": "Lagarto EC",
+   "placar": "3-3",
+   "visitante": "Itabaiana",
+   "code": "AFF9C9799B9228B8962DF1CD5BB1C299",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-04-14",
+   "mandante": "Propriá",
+   "placar": "1-0",
+   "visitante": "Lagarto EC",
+   "code": "C4D6BCE10988F90E6AA330764D950DC7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-04-14",
+   "mandante": "Itabaiana",
+   "placar": "0-0",
+   "visitante": "América",
+   "code": "A188A54FC3E12AE5EABC4C9911F5E25C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-04-28",
+   "mandante": "Lagarto EC",
+   "placar": "1-2",
+   "visitante": "América",
+   "code": "803E6D4316864DE55C5DB9B7084CC6E3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-04-28",
+   "mandante": "Propriá",
+   "placar": "1-1",
+   "visitante": "Estanciano",
+   "code": "378444DF7307F34B43AA71502599371C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-05-05",
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "Propriá",
+   "code": "2009895463C269C1B747C502EE59663E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-05-26",
+   "mandante": "Estanciano",
+   "placar": "3-0",
+   "visitante": "Lagarto EC",
+   "code": "3A92CC3D8BFE2BE030D85A74E5CD900D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-09",
+   "mandante": "Vasco",
+   "placar": "2-1",
+   "visitante": "Olímpico",
+   "code": "FBB2C9F253426F12379DFC3F3193E628",
+   "nota": "[Vasco escalou 4 jogadores amadores] [Olímpico ganhou os pontos da partida]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-09",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Socialista",
+   "code": "70FCD67CB4D36FDB296D60DDDD9B86C0",
+   "nota": "[Cancelado] [Partida cancelada por falta de energia]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-12",
+   "mandante": "Confiança",
+   "placar": "2-0",
+   "visitante": "Socialista",
+   "code": "0F331291BDBD3ED5120298D36C30A09F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-12",
+   "mandante": "Sergipe",
+   "placar": "1-2",
+   "visitante": "Cotinguiba",
+   "code": "0D1F77393DB4E827F54415D199993B7D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-16",
+   "mandante": "Socialista",
+   "placar": "3-1",
+   "visitante": "Olímpico",
+   "code": "D8BD4DA69D0D623607281886DC8E2F20",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-16",
+   "mandante": "Cotinguiba",
+   "placar": "2-2",
+   "visitante": "Vasco",
+   "code": "423076D9E041ADACF251ADE9060244AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-23",
+   "mandante": "Confiança",
+   "placar": "5-0",
+   "visitante": "Cotinguiba",
+   "code": "55006A11235F296EBB77DCDD19860864",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-23",
+   "mandante": "Sergipe",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "code": "8F23A45A0B3322ABB1F55D636A1C5617",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-30",
+   "mandante": "Cotinguiba",
+   "placar": "2-1",
+   "visitante": "Olímpico",
+   "code": "16FCA09B63737CB52DFD135A96F38483",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-30",
+   "mandante": "Socialista",
+   "placar": "1-2",
+   "visitante": "Vasco",
+   "code": "E01DE4E36F1589C8EE0D63D1B5C2CE00",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-07",
+   "mandante": "Itabaiana",
+   "placar": "3-0",
+   "visitante": "Estanciano",
+   "code": "A81FCC2635618FAC9FBF3C9F55A2482B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-07",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Propriá",
+   "code": "73A1B8BB0F10CB3881D072BBDA50F7A6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-07",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Confiança",
+   "code": "67579E856EF53B4F7CB7D5A1EF5E9223",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-14",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Socialista",
+   "code": "AC9A5EB226C173D99CBE88FD97613E47",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-14",
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "Lagarto EC",
+   "code": "B9F3A7EF78342769F58FA9EDFB2A16CE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-14",
+   "mandante": "Estanciano",
+   "placar": "1-1",
+   "visitante": "América",
+   "code": "86D64917C7743749E9EBAD73F380030B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-21",
+   "mandante": "Olímpico",
+   "placar": "2-3",
+   "visitante": "Confiança",
+   "code": "CDA9CBE65247491B39C873F47DB6093B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-21",
+   "mandante": "Vasco",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "43BBE285AE0F5D3B5C5015DABD35E3F0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-21",
+   "mandante": "Lagarto EC",
+   "placar": "2-3",
+   "visitante": "Propriá",
+   "code": "C53E2A9F1BB652974A01F3D0A5186EE3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-21",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Itabaiana",
+   "code": "96FF2153CC2F5D1D6BE5946C004436D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-28",
+   "mandante": "Propriá",
+   "placar": "2-1",
+   "visitante": "Itabaiana",
+   "code": "7919D898514870CEDD27AA9A2D34F7E3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-28",
+   "mandante": "Lagarto EC",
+   "placar": "0-1",
+   "visitante": "Estanciano",
+   "code": "708D24BEA666F2236E5C94A1EB02506E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-28",
+   "mandante": "Vasco",
+   "placar": "1-1",
+   "visitante": "Cotinguiba",
+   "code": "173056421D387594DD181343DE0B160F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-07-28",
+   "mandante": "Olímpico",
+   "placar": "0-2",
+   "visitante": "Socialista",
+   "code": "D488080324F2B25EED4F36619BA3919C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-08-04",
+   "mandante": "Socialista",
+   "placar": "2-1",
+   "visitante": "Cotinguiba",
+   "code": "4CDF92C13FA1831EFC995A2FD239DD49",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-08-04",
+   "mandante": "Vasco",
+   "placar": "1-2",
+   "visitante": "Confiança",
+   "code": "C462A9603F6879B688B8C77FB3ACC428",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-08-04",
+   "mandante": "América",
+   "placar": "5-0",
+   "visitante": "Lagarto EC",
+   "code": "2A40D5D84A83ACE6F9A04E63B86F56A9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-08-04",
+   "mandante": "Estanciano",
+   "placar": "1-1",
+   "visitante": "Propriá",
+   "code": "73A98C6119E918819CFA00DC4F6C4685",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-08-25",
+   "mandante": "Olímpico",
+   "placar": "2-3",
+   "visitante": "Cotinguiba",
+   "code": "9B439824281E179511E48270F6D2A744",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-08-25",
+   "mandante": "Vasco",
+   "placar": "1-2",
+   "visitante": "Socialista",
+   "code": "6257C133C49EB1A1A7FD47F2BD1C8379",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-09-01",
+   "mandante": "Cotinguiba",
+   "placar": "1-3",
+   "visitante": "Confiança",
+   "code": "21671E36D11F046BA55E77C448157586",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-09-01",
+   "mandante": "Olímpico",
+   "placar": "1-0",
+   "visitante": "Sergipe",
+   "code": "D215B4A0E38E6C9FD2DB985F29BA9852",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-09-08",
+   "mandante": "Olímpico",
+   "placar": "2-2",
+   "visitante": "Vasco",
+   "code": "37EE52FBD3589DF4E343EA4891F1E898",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-09-08",
+   "mandante": "Socialista",
+   "placar": "1-2",
+   "visitante": "Sergipe",
+   "code": "735EE4B1BA778B49A8047361D0810F38",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-09-15",
+   "mandante": "Cotinguiba",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "EB596AE4B38DACE1DD48EA9C8027211C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-09-15",
+   "mandante": "Socialista",
+   "placar": "0-3",
+   "visitante": "Confiança",
+   "code": "EE64CA17F78B645D3B639BC9442B3D28",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-09-22",
+   "mandante": "Confiança",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "1F04E52485796AF16DECCBA3890D7AA4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-09-29",
+   "mandante": "Estanciano",
+   "placar": "0-2",
+   "visitante": "Propriá",
+   "code": "FF768A0CF44E79C22E0D5AD59F86B8CB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-09-29",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Itabaiana",
+   "code": "2B9C6B709AD58DAD510E310DBE17285A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-06",
+   "mandante": "Itabaiana",
+   "placar": "0-0",
+   "visitante": "Propriá",
+   "code": "D428D9FE6F94A90738EBC25A15EA552B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-06",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Estanciano",
+   "code": "D7D65E1FC16813BE56E1EBE6746C56B9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-09",
+   "mandante": "Cotinguiba",
+   "placar": "2-2",
+   "visitante": "América",
+   "code": "59654A69B647957EA277DE6A12FE28F5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-13",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Propriá",
+   "code": "921363DCD18DA52DCA1A2A68A5403685",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-20",
+   "mandante": "América",
+   "placar": "1-2",
+   "visitante": "Socialista",
+   "code": "59A4C69B1D0FB096880A697991D65D22",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-20",
+   "mandante": "Estanciano",
+   "placar": "1-2",
+   "visitante": "Cotinguiba",
+   "code": "20881520E2855FFCC266A3CC8803485E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-23",
+   "mandante": "Socialista",
+   "placar": "5-0",
+   "visitante": "Estanciano",
+   "code": "F9E3EF12CFE64D14E338521A66822C62",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-23",
+   "mandante": "Cotinguiba",
+   "placar": "2-2",
+   "visitante": "Itabaiana",
+   "code": "9AB5251681290CF76EDDED295B4DE391",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-27",
+   "mandante": "Propriá",
+   "placar": "2-3",
+   "visitante": "Cotinguiba",
+   "code": "EAB193ABF528CAB7CCD172A06878445E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-27",
+   "mandante": "Itabaiana",
+   "placar": "3-1",
+   "visitante": "Socialista",
+   "code": "6FC10A6C12AE452F9D37B06143CE54E6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-10-30",
+   "mandante": "Socialista",
+   "placar": "0-1",
+   "visitante": "Propriá",
+   "code": "36619EF9BC11F8D1ABA53F93DCFB05D9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-11-03",
+   "mandante": "Socialista",
+   "placar": "0-2",
+   "visitante": "Cotinguiba",
+   "code": "A6D0B34B3159E27A1DAD2246A30043FF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-11-03",
+   "mandante": "Itabaiana",
+   "placar": "2-1",
+   "visitante": "Estanciano",
+   "code": "1FEE79BF5D6DFB5495C6F220666ABBEB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-11-10",
+   "mandante": "Itabaiana",
+   "placar": "2-1",
+   "visitante": "América",
+   "code": "C22321B545B07C9F2C23F75105766CE5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-11-10",
+   "mandante": "Propriá",
+   "placar": "1-0",
+   "visitante": "Estanciano",
+   "code": "5F11670C88E31FAD1C8EFA9A633D4410",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-11-13",
+   "mandante": "Cotinguiba",
+   "placar": "2-1",
+   "visitante": "Estanciano",
+   "code": "3A576639815E919C24D360C88E4A3199",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-11-17",
+   "mandante": "Estanciano",
+   "placar": "1-1",
+   "visitante": "Socialista",
+   "code": "1E4A59F5C97C6CFE63009F64300CFD0D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-11-17",
+   "mandante": "Propriá",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "F09092A465D466F2B81DEF40B80BE53E",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-11-24",
+   "mandante": "Itabaiana",
+   "placar": "3-2",
+   "visitante": "Cotinguiba",
+   "code": "B1D2A39A00FAACD5BD61D8BF53E65D16",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-11-24",
+   "mandante": "Propriá",
+   "placar": "2-1",
+   "visitante": "Socialista",
+   "code": "FF96EA5153FFB7FFACB6B49D196BE125",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-11-24",
+   "mandante": "Estanciano",
+   "placar": "0-0",
+   "visitante": "América",
+   "code": "4AC0949FB2669B06A8A055C6B3C442E1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-12-01",
+   "mandante": "Itabaiana",
+   "placar": "1-2",
+   "visitante": "Socialista",
+   "code": "385CA630EB78CF43F88D44F61ED383CA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-12-01",
+   "mandante": "Cotinguiba",
+   "placar": "1-1",
+   "visitante": "Propriá",
+   "code": "A83B808F4D1A65F6BC90379FCA5870F4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-12-05",
+   "mandante": "Socialista",
+   "placar": "-",
+   "visitante": "América",
+   "code": "EE74EABE1A0730ECF8AC2F46504839C0",
+   "nota": "[Dúvida] [Socialista ganhou a partida]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-12-08",
+   "mandante": "Cotinguiba",
+   "placar": "3-1",
+   "visitante": "Socialista",
+   "code": "0D730A7314B57E6FFF98AFC488F953C0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-12-08",
+   "mandante": "Propriá",
+   "placar": "0-1",
+   "visitante": "América",
+   "code": "9B3696A74AC8C924DE21FFEC6781AF22",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-12-15",
+   "mandante": "Estanciano",
+   "placar": "0-1",
+   "visitante": "Itabaiana",
+   "code": "9EEC450312CDC4DFC8AAE01D32596C89",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1968-12-15",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Cotinguiba",
+   "code": "6B1F1B101767F7A1229183D7B713333E",
+   "nota": "[América utilizou 4 jogadores amadores] [Cotinguiba ganhou os pontos da partida]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-01-19",
+   "mandante": "Itabaiana",
+   "placar": "0-1",
+   "visitante": "Confiança",
+   "code": "01C503BB9937E306D8D03747036DE620",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-01-19",
+   "mandante": "Sergipe",
+   "placar": "4-1",
+   "visitante": "Cotinguiba",
+   "code": "CDB4144BFE06A77211665ACF4F491964",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-01-23",
+   "mandante": "Sergipe",
+   "placar": "2-1",
+   "visitante": "Itabaiana",
+   "code": "82127C9D0839304309C84158AB86EA90",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-01-26",
+   "mandante": "Confiança",
+   "placar": "2-1",
+   "visitante": "Cotinguiba",
+   "code": "293CD22C444F264F5909BCD8806FE423",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-02-02",
+   "mandante": "Itabaiana",
+   "placar": "1-1",
+   "visitante": "Cotinguiba",
+   "code": "27ABC70DBE24ED452209CD79B83D6BF7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-02-02",
+   "mandante": "Confiança",
+   "placar": "4-2",
+   "visitante": "Sergipe",
+   "code": "C3E82079D24CBB9AD937ED5E056741EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-02-09",
+   "mandante": "Cotinguiba",
+   "placar": "2-5",
+   "visitante": "Sergipe",
+   "code": "E8C0502D2BA309D65B0E6D24E865D166",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-02-12",
+   "mandante": "Confiança",
+   "placar": "0-0",
+   "visitante": "Itabaiana",
+   "code": "C3ED624A1DB5BFCA4313A5ACD9EBB15F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-02-23",
+   "mandante": "Cotinguiba",
+   "placar": "2-4",
+   "visitante": "Confiança",
+   "code": "477FF5A2E8882E1B3EE7DD0A9A24F054",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-02-23",
+   "mandante": "Itabaiana",
+   "placar": "0-2",
+   "visitante": "Sergipe",
+   "code": "929D4B6174CFEDC27D304F9F103420E7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-03-02",
+   "mandante": "Itabaiana",
+   "placar": "1-1",
+   "visitante": "Cotinguiba",
+   "code": "E6E6D83FED1AC4AD70A42D1ADC3A37C5",
+   "nota": "[Ambas equipes utilizaram jogadores irregulares] [Ambos perderam os pontos da partida]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-03-02",
+   "mandante": "Confiança",
+   "placar": "2-1",
+   "visitante": "Sergipe",
+   "code": "D0448C27D1D85AB6B13ED389C94EEB8E",
+   "nota": "[Vevé (2) 19, 22 | Valmir 50]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=847E5E7C2E50962D85735589D6EF92B9&lang=pt-br",
+ "campeao": "Confiança"
+}

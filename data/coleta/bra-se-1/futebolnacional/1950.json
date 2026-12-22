@@ -1,0 +1,30 @@
+{
+ "jogos_registrados": "2",
+ "jogos_com_resultado": "2",
+ "gols": null,
+ "completude": "55.50",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1951-03-04",
+   "mandante": "Paulistano",
+   "placar": "1-3",
+   "visitante": "Passagem",
+   "code": "7F08D5C589C8FF5D3568006B7FDD4ECF",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1951-03-11",
+   "mandante": "Paulistano",
+   "placar": "1-5",
+   "visitante": "Passagem",
+   "code": "4A9F96083D42F103AB0928BD760B65C0",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C4397994A7D035DEF38E96B51F4DE1FD&lang=pt-br",
+ "campeao": "Passagem"
+}

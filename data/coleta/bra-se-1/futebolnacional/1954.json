@@ -1,0 +1,30 @@
+{
+ "jogos_registrados": "2",
+ "jogos_com_resultado": "2",
+ "gols": "6",
+ "completude": "63.59",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Gerson Rodrigues Fonte: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1955-03-13",
+   "mandante": "Passagem",
+   "placar": "1-4",
+   "visitante": "Confiança",
+   "code": "8AA14A97508BF1B5F52D173C2CA3A4D5",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1955-03-27",
+   "mandante": "Confiança",
+   "placar": "1-0",
+   "visitante": "Passagem",
+   "code": "818AA8DE13659404EE152EF94DE99DD5",
+   "nota": "[Bia 65p]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7BA606ECABABD4EACFD8D1CD832630CE&lang=pt-br",
+ "campeao": "Confiança"
+}

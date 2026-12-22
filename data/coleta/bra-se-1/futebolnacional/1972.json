@@ -1,0 +1,759 @@
+{
+ "jogos_registrados": "83",
+ "jogos_com_resultado": "83",
+ "gols": "271",
+ "completude": "42.24",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Marcelo Leme de Arruda, Marcos Lacerda Queiroz Fonte: Revista Placar",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "1-1",
+   "visitante": "Vasco",
+   "code": "A5E4FCF7F3D3B3DEA6DC5F2698969045",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Confiança",
+   "placar": "2-2",
+   "visitante": "Olímpico",
+   "code": "426EA30A3E0ACC4C80D39F17B6351D13",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Propriá",
+   "placar": "1-1",
+   "visitante": "Maruinense",
+   "code": "39DE5B2CA6BCFA457B395C7E2793F437",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Lagarto EC",
+   "placar": "5-3",
+   "visitante": "Santa Cruz",
+   "code": "C99A6CE1843FD82257F0D4F2340B85F0",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Estanciano",
+   "placar": "3-3",
+   "visitante": "Cotinguiba",
+   "code": "E5670527DDCBF99951F2A1737352457B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Propriá",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "code": "B9E60600022EB2ACE89B2139815A0447",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Vasco",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "20FCB4B5DD90C4BC418DA18735F9AC4F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cotinguiba",
+   "placar": "3-2",
+   "visitante": "América",
+   "code": "FC29EC3C1A6ACFF4BF64A1D3030C5161",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Itabaiana",
+   "code": "885ACC8B5F56D17FE7F4598586CB0113",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Lagarto EC",
+   "placar": "6-0",
+   "visitante": "Estanciano",
+   "code": "7D947FA5C4D30885F4C7DD935EC4128E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "América",
+   "placar": "3-1",
+   "visitante": "Maruinense",
+   "code": "7BD1F754787B76A29EDCC2CE01F28701",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Confiança",
+   "code": "1FB5E6472AE13926C5F558D95F4E9CBF",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "Estanciano",
+   "code": "B6DAE5DA188473B41C39928C458CD4AB",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Maruinense",
+   "placar": "1-1",
+   "visitante": "Cotinguiba",
+   "code": "7E314BBB8EED69475835FF785DC72471",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "1-3",
+   "visitante": "Sergipe",
+   "code": "6E3BDF58E91F5D05E2ADAFD02BD8E289",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "0-1",
+   "visitante": "Lagarto EC",
+   "code": "57583364FD6EA6C98B4766E1ED77A208",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sergipe",
+   "placar": "3-0",
+   "visitante": "Propriá",
+   "code": "35B5424A54961DC583E75A7EE122C565",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cotinguiba",
+   "placar": "1-2",
+   "visitante": "Vasco",
+   "code": "2CFB40A849BA9946AA01B860BB780E0F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Maruinense",
+   "placar": "0-1",
+   "visitante": "Olímpico",
+   "code": "E0F1D580F7AF2E46ACD127BFAE08CE4F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Propriá",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "code": "2C877199413D81CE39A24100C7D328EF",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Estanciano",
+   "placar": "0-2",
+   "visitante": "Sergipe",
+   "code": "C1F4B5E29BB533D480B98908AE5A627E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Confiança",
+   "placar": "1-2",
+   "visitante": "Itabaiana",
+   "code": "531AF037FCC2B88E80B3C87992649EEC",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Lagarto EC",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "038666735EDBB0B90F8EDDF4CC4BF87B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "América",
+   "placar": "1-2",
+   "visitante": "Propriá",
+   "code": "C5A3984CFB77D5D263D7ED95E0B04810",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Estanciano",
+   "code": "193C8EC12B005AC197D01453CCB5AC78",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Estanciano",
+   "placar": "5-3",
+   "visitante": "América",
+   "code": "2946E7B66B8EB1B36082BC1856FBCF69",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Propriá",
+   "placar": "1-2",
+   "visitante": "Vasco",
+   "code": "D064D91931396788E260231857A61735",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Vasco",
+   "placar": "0-1",
+   "visitante": "Itabaiana",
+   "code": "7A507DB42FBF4D5990263F88D58F5DF1",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Confiança",
+   "placar": "3-1",
+   "visitante": "Sergipe",
+   "code": "422223D71F0AD0279B3455551060E797",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Lagarto EC",
+   "placar": "2-0",
+   "visitante": "Itabaiana",
+   "code": "14BF0FFF35F69E73EF7F2382B0BAFDC2",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Cotinguiba",
+   "code": "DC3E23B0F2536A35AE1CBB7E0BA49088",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Maruinense",
+   "placar": "2-0",
+   "visitante": "Lagarto EC",
+   "code": "98A1D0B874B8853089E900B79C72B9E3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Vasco",
+   "placar": "3-3",
+   "visitante": "América",
+   "code": "43E099522D4335603ECE21784DD78BC4",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cotinguiba",
+   "placar": "1-3",
+   "visitante": "Olímpico",
+   "code": "7C8C771F1FE9F08E85743118DA668337",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Vasco",
+   "placar": "1-1",
+   "visitante": "Maruinense",
+   "code": "8459A400AA1563C710BF15E2D6371983",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "C63C9AEB1FD9C08D84B5B9A39DB6566E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Itabaiana",
+   "placar": "4-0",
+   "visitante": "Propriá",
+   "code": "96653B5E4C83ED7A989A945689088B62",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Estanciano",
+   "placar": "1-1",
+   "visitante": "Confiança",
+   "code": "AFF3DE00067224E4BEEF364EBD8594FE",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Maruinense",
+   "placar": "0-1",
+   "visitante": "Estanciano",
+   "code": "08F7DAD69FA740DE2F4FE8F0E60D1B5F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cotinguiba",
+   "placar": "0-4",
+   "visitante": "Confiança",
+   "code": "DD10C786BC80CDCE530644CDD203CF6E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Confiança",
+   "placar": "2-2",
+   "visitante": "Vasco",
+   "code": "CEAFEE70F8E3659FDE2FB6579CBA1D3F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Itabaiana",
+   "placar": "4-0",
+   "visitante": "Maruinense",
+   "code": "4179BACD6BB59230085E32DACC9CFA14",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sergipe",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "3758D61C0B4B801B10FC36407F02EDB5",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Propriá",
+   "placar": "2-1",
+   "visitante": "Estanciano",
+   "code": "26AB646509D3359CE7C672B29672562B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Lagarto EC",
+   "placar": "2-2",
+   "visitante": "América",
+   "code": "3C03ADCAB8804209D041D92EB5BC3D9A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "3-2",
+   "visitante": "América",
+   "code": "66127DD4FC8193CCB7449F31D95FC411",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Vasco",
+   "placar": "4-1",
+   "visitante": "Estanciano",
+   "code": "6C09EA7692ACC36209B6C063DC00AB10",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Maruinense",
+   "placar": "2-1",
+   "visitante": "Confiança",
+   "code": "8E3CEA63C28D8C726278DFF09E8CA025",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Confiança",
+   "placar": "0-3",
+   "visitante": "Lagarto EC",
+   "code": "EF6F3D75C8A39133B55A0D8AD469CC0C",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Itabaiana",
+   "placar": "7-1",
+   "visitante": "Cotinguiba",
+   "code": "3F8FB7878606AB3D5B4A6605ECC86168",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Itabaiana",
+   "code": "FF61FC9E76A5F95A72F46A5DA74D4C45",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Vasco",
+   "placar": "2-2",
+   "visitante": "Lagarto EC",
+   "code": "F78F215A6477684B14276A50E2AF7D30",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cotinguiba",
+   "placar": "3-2",
+   "visitante": "Propriá",
+   "code": "3C939D7127863190FB6475A129223EA5",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Olímpico",
+   "code": "886B118972A16BCD112827A11747A01F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "C4C08619C5FEA683016A65C21F852834",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "4-0",
+   "visitante": "Estanciano",
+   "code": "D2ADCFE1886D7F1B96D7F562DC8C7072",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Confiança",
+   "placar": "6-0",
+   "visitante": "Propriá",
+   "code": "629748D6D5B99B2C40176534C145ECA2",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Vasco",
+   "code": "3C1CDE5F3F34F73A6D073FC964791842",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sergipe",
+   "placar": "1-0",
+   "visitante": "Cotinguiba",
+   "code": "94E5E0EC4C880B035CFC1C835A97DE3A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Lagarto EC",
+   "placar": "7-1",
+   "visitante": "Propriá",
+   "code": "7B8F0DDA7A42CA38464B26E5BE4134A7",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sergipe",
+   "placar": "1-0",
+   "visitante": "Itabaiana",
+   "code": "58A127FB69851DC9266163AB8AB37BBB",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Confiança",
+   "code": "1FF31DFD3EAC7C54A4ED064020BE93D4",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cotinguiba",
+   "placar": "1-3",
+   "visitante": "Lagarto EC",
+   "code": "CAA94AAEF9854D71AEA37AB65F71A010",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Maruinense",
+   "placar": "3-2",
+   "visitante": "Santa Cruz",
+   "code": "A1B99D3DB332DE3035C661EC4F4AF586",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Maruinense",
+   "placar": "0-5",
+   "visitante": "Sergipe",
+   "code": "D0F79571241168D241B5CDA7300BDA49",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Sergipe",
+   "code": "B4F17373704F2FEC52912B67D1F39CC9",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Lagarto EC",
+   "placar": "2-2",
+   "visitante": "Confiança",
+   "code": "13F305B4D42EBB7E2BCBD1EF448309CD",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Maruinense",
+   "placar": "1-6",
+   "visitante": "Itabaiana",
+   "code": "A7D1C8F3A93F35C23E01F24723023092",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Confiança",
+   "placar": "1-0",
+   "visitante": "Maruinense",
+   "code": "6663CE545D5C0477776B2E03D86CE8E5",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "65FF8EDBFD1BCE54FD32559D03060AB0",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Itabaiana",
+   "placar": "1-2",
+   "visitante": "Lagarto EC",
+   "code": "A3ECF9014956DD2BD971590C8EE28E90",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Maruinense",
+   "code": "676B0CD52DEE49B236B396A6EC77F07D",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "0-4",
+   "visitante": "Lagarto EC",
+   "code": "DC117E1D74B7653E2D05719E4639F3C7",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Itabaiana",
+   "placar": "3-2",
+   "visitante": "Confiança",
+   "code": "E60EE29AF65C6370CFFD4201C34F9736",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Maruinense",
+   "placar": "1-6",
+   "visitante": "Sergipe",
+   "code": "646BB0FC44060AED7922BBA7DBE285E6",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Confiança",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "3172DFA0F2CDFB8FE724C3E450DEA7E8",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Itabaiana",
+   "placar": "2-0",
+   "visitante": "Sergipe",
+   "code": "36335AD580BDBF0AEE51B5F844C77194",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Lagarto EC",
+   "placar": "4-2",
+   "visitante": "Maruinense",
+   "code": "7620EB6B409E077A350BF4F24825CE3B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sergipe",
+   "placar": "0-1",
+   "visitante": "Lagarto EC",
+   "code": "3FD5355136518003CAA8BFB7B187C1EA",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Itabaiana",
+   "placar": "4-1",
+   "visitante": "Santa Cruz",
+   "code": "F3523B3FC09516CD772F8FD4D53A83F3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sergipe",
+   "placar": "1-0",
+   "visitante": "Lagarto EC",
+   "code": "DA01F9DF466E9CE8D3E40FAC76CC79A8",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Lagarto EC",
+   "placar": "2-1",
+   "visitante": "Sergipe",
+   "code": "ED0ED344D930B2B3C1A1FEA2717F04C3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sergipe",
+   "placar": "4-2",
+   "visitante": "Lagarto EC",
+   "code": "B699A1E09EF08B4B9862D8B982A1955B",
+   "nota": "[Sergipe campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7B0AE216329A27BF227B6DB57FFD698E&lang=pt-br",
+ "campeao": "Sergipe"
+}

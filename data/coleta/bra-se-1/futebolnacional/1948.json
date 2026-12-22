@@ -1,0 +1,39 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "16",
+ "completude": "65.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vítor Dias Fontes: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1949-05-29",
+   "mandante": "Vasco",
+   "placar": "3-4",
+   "visitante": "Ipiranga",
+   "code": "835986EA9FA323A1779745F84CF27947",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1949-06-05",
+   "mandante": "Ipiranga",
+   "placar": "1-4",
+   "visitante": "Vasco",
+   "code": "A81CA9E70B0CFD393AE2E45DDB90A9FF",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1949-06-12",
+   "mandante": "Vasco",
+   "placar": "2-2",
+   "visitante": "Ipiranga",
+   "code": "DA1E70693E9DAA5B114AEDFF76206FDA",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5B503CE7EE08FB78029ADA862EE4F895&lang=pt-br",
+ "campeao": "Vasco"
+}

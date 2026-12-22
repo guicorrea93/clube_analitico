@@ -1,0 +1,2605 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1918-0002,Sergipe,Bizuca,,,normal,RSSSF
+1918-0002,Sergipe,Britto,,,normal,RSSSF
+1918-0002,Sergipe,Roque,,,normal,RSSSF
+1918-0002,Sergipe,Roque,,,normal,RSSSF
+1918-0002,Industrial-SE,Lulu,,,normal,RSSSF
+1918-0007,Cotinguiba,Renato,7,,normal,RSSSF
+1918-0007,Cotinguiba,Conceição,22,,normal,RSSSF
+1918-0007,Industrial-SE,Lulu,,,normal,RSSSF
+1918-0007,Industrial-SE,Aloysio,,,normal,RSSSF
+1918-0007,Industrial-SE,Osvaldo ?p,,,normal,RSSSF
+1954-0001,Palestra-SE,Antoninho,33,,penalti,RSSSF
+1954-0001,Palestra-SE,Vasquinho,53,,normal,RSSSF
+1954-0001,Cotinguiba,Charuto,10,,normal,RSSSF
+1954-0001,Cotinguiba,Charuto,54,,penalti,RSSSF
+1954-0001,Cotinguiba,Joel,58,,normal,RSSSF
+1954-0001,Cotinguiba,Jorge,,,normal,RSSSF
+1954-0002,Sergipe,Carnaval,11,,normal,RSSSF
+1954-0002,Paulistano-SE,Leopoldo,37,,normal,RSSSF
+1954-0002,Paulistano-SE,Damião,60,,normal,RSSSF
+1954-0002,Paulistano-SE,Raimundinho,64,,penalti,RSSSF
+1954-0007,Sergipe,Carnaval,4,,normal,RSSSF
+1954-0007,Sergipe,Geraldo,23,,normal,RSSSF
+1954-0007,Sergipe,Nêgo,35,,normal,RSSSF
+1954-0009,Palestra-SE,Carrinho,73,,normal,RSSSF
+1954-0009,Confiança,Zominho,16,,normal,RSSSF
+1954-0009,Confiança,Zominho,44,,normal,RSSSF
+1954-0009,Confiança,Zominho,67,,normal,RSSSF
+1954-0009,Confiança,Paulo,71,,normal,RSSSF
+1954-0009,Confiança,Bidu,75,,normal,RSSSF
+1968-0091,Confiança,Vevé,19,,normal,RSSSF
+1968-0091,Confiança,Vevé,22,,normal,RSSSF
+1968-0091,Sergipe,Valmir,50,,normal,RSSSF
+1971-0002,Lagarto EC,Carlos,,,normal,RSSSF
+1971-0002,Lagarto EC,Carlos,,,normal,RSSSF
+1971-0003,Itabaiana,Edmilson,40,,normal,RSSSF
+1971-0003,Itabaiana,Edmilson,58,,normal,RSSSF
+1971-0003,Itabaiana,Horácio,79,,normal,RSSSF
+1971-0004,Sergipe,Rocha,4,,normal,RSSSF
+1971-0004,Sergipe,Rocha,87,,normal,RSSSF
+1971-0004,Socialista,Vitinha,3,,normal,RSSSF
+1971-0006,Pirambu,Pereira,,,normal,RSSSF
+1971-0006,Pirambu,Pereira,,,normal,RSSSF
+1971-0006,Pirambu,Pereira,,,normal,RSSSF
+1971-0006,Pirambu,Pereira,,,normal,RSSSF
+1971-0006,Pirambu,Demarzinho,,,normal,RSSSF
+1971-0006,Pirambu,Evangelista,,,normal,RSSSF
+1971-0006,Estanciano,Caiacó,,,normal,RSSSF
+1971-0008,Sergipe,Zé Pequeno,55,,normal,RSSSF
+1971-0008,Sergipe,Rocha,56,,normal,RSSSF
+1971-0008,Sergipe,Rocha,73,,normal,RSSSF
+1971-0008,Sergipe,Rocha,85,,normal,RSSSF
+1971-0009,Vasco-SE,Liosmar,77,,penalti,RSSSF
+1971-0009,Vasco-SE,Manuel,,,normal,RSSSF
+1971-0009,Itabaiana,Bené,32,,normal,RSSSF
+1971-0009,Itabaiana,Horácio,66,,normal,RSSSF
+1971-0009,Itabaiana,Edmilson,84,,normal,RSSSF
+1971-0009,Itabaiana,Tatica,88,,normal,RSSSF
+1971-0010,Propriá,Afonso,,,normal,RSSSF
+1971-0010,Propriá,Afonso,,,normal,RSSSF
+1971-0012,Estanciano,Gaiacol,40,,normal,RSSSF
+1971-0012,Lagarto EC,Carlos,68,,normal,RSSSF
+1971-0012,Lagarto EC,Carlos,79,,normal,RSSSF
+1971-0013,Sergipe,Vidal,52,,normal,RSSSF
+1971-0013,Pirambu,Demarzinho,,,normal,RSSSF
+1971-0014,Itabaiana,Bené,,,normal,RSSSF
+1971-0014,Itabaiana,Tiquinho,,,normal,RSSSF
+1971-0014,Itabaiana,Tiquinho,,,normal,RSSSF
+1971-0014,Itabaiana,Horácio,,,normal,RSSSF
+1971-0014,Itabaiana,Edmilson,,,normal,RSSSF
+1971-0017,Santa Cruz (Estância),Valmir II,60,,normal,RSSSF
+1971-0017,Confiança,Mica,,,normal,RSSSF
+1971-0019,América-SE,Leonardo,,,normal,RSSSF
+1971-0019,América-SE,Leonardo,,,normal,RSSSF
+1971-0019,Socialista,Dão,,,normal,RSSSF
+1971-0020,Itabaiana,Horácio,30,,normal,RSSSF
+1971-0020,Itabaiana,Horácio,57,,normal,RSSSF
+1971-0020,Itabaiana,Tatica,38,,normal,RSSSF
+1971-0021,Itabaiana,Augusto,55,,normal,RSSSF
+1971-0021,Itabaiana,Aurino,74,,normal,RSSSF
+1971-0021,Itabaiana,Edmilson,87,,normal,RSSSF
+1971-0022,Sergipe,Zé Pequeno,,,normal,RSSSF
+1971-0022,Confiança,Coqueiro,5,,normal,RSSSF
+1971-0023,Itabaiana,Zequinha,30,,normal,RSSSF
+1971-0023,Itabaiana,Horácio,31,,normal,RSSSF
+1971-0023,Itabaiana,Horácio,38,,normal,RSSSF
+1971-0023,Itabaiana,Bené,,,normal,RSSSF
+1971-0023,Itabaiana,Tatica,,,normal,RSSSF
+1971-0026,Vasco-SE,Veneno,,,normal,RSSSF
+1971-0026,Vasco-SE,Liosmar,,,normal,RSSSF
+1971-0026,Vasco-SE,Liosmar,,,normal,RSSSF
+1971-0026,Vasco-SE,Liosmar,,,normal,RSSSF
+1971-0026,Vasco-SE,Liosmar,,,normal,RSSSF
+1971-0026,Vasco-SE,Marcelo,,,normal,RSSSF
+1971-0026,Vasco-SE,Marcelo,,,normal,RSSSF
+1971-0026,Vasco-SE,Manuel,,,normal,RSSSF
+1971-0026,Vasco-SE,Paulo Leão,,,normal,RSSSF
+1971-0028,Lagarto EC,Piranha,,,normal,RSSSF
+1971-0028,Lagarto EC,Piranha,,,normal,RSSSF
+1971-0028,Lagarto EC,Piranha,,,normal,RSSSF
+1971-0029,Sergipe,Naninho,21,,normal,RSSSF
+1971-0029,Sergipe,Cipó,29,,normal,RSSSF
+1971-0029,Sergipe,Cipó,42,,normal,RSSSF
+1971-0029,Vasco-SE,Veneno,33,,normal,RSSSF
+1971-0032,Vasco-SE,Marcelo,,,normal,RSSSF
+1971-0032,Vasco-SE,Marcelo,,,normal,RSSSF
+1971-0032,Vasco-SE,Marcelo,,,normal,RSSSF
+1971-0032,Vasco-SE,Veneno,,,normal,RSSSF
+1971-0032,Vasco-SE,Liosmar ?p,,,normal,RSSSF
+1971-0033,Lagarto EC,Piranha,3,,normal,RSSSF
+1971-0033,Lagarto EC,Piranha,26,,normal,RSSSF
+1971-0033,Lagarto EC,Carlos,5,,normal,RSSSF
+1971-0035,Itabaiana,Bené,,,normal,RSSSF
+1971-0035,Itabaiana,Bené,,,normal,RSSSF
+1971-0035,Itabaiana,Tatica,,,normal,RSSSF
+1971-0035,Itabaiana,Tatica,,,normal,RSSSF
+1971-0035,Itabaiana,Horácio,,,normal,RSSSF
+1971-0036,Confiança,Durvalino,,,normal,RSSSF
+1971-0036,Confiança,Afonsinho,79,,penalti,RSSSF
+1971-0036,Lagarto EC,Duda,,,normal,RSSSF
+1971-0036,Lagarto EC,Duda,,,normal,RSSSF
+1971-0037,Confiança,Dodó,63,,normal,RSSSF
+1971-0037,Vasco-SE,Liosmar,15,,normal,RSSSF
+1971-0037,Vasco-SE,Lauro,61,,normal,RSSSF
+1971-0038,Lagarto EC,Duda,89,,normal,RSSSF
+1971-0041,Sergipe,Fernando,,,normal,RSSSF
+1971-0041,Sergipe,Fernando,,,normal,RSSSF
+1971-0041,Sergipe,Duda,,,normal,RSSSF
+1971-0041,Sergipe,Cipó,,,normal,RSSSF
+1971-0041,Sergipe,Naninho,,,normal,RSSSF
+1971-0041,Sergipe,Rocha,,,normal,RSSSF
+1971-0042,Lagarto EC,Zé Paulo,6,,normal,RSSSF
+1971-0042,Lagarto EC,Piranha,8,,normal,RSSSF
+1971-0042,Pirambu,Demarzinho,55,,normal,RSSSF
+1971-0043,Sergipe,Cipó,20,,normal,RSSSF
+1971-0043,Sergipe,Naninho,23,,normal,RSSSF
+1971-0044,Itabaiana,Bené,,,normal,RSSSF
+1971-0044,Itabaiana,Tatica,,,normal,RSSSF
+1971-0044,Itabaiana,Zequinha,6,,normal,RSSSF
+1971-0044,Itabaiana,Horácio,10,,normal,RSSSF
+1971-0044,Itabaiana,?,,,normal,RSSSF
+1971-0046,Pirambu,Pereira,10,,normal,RSSSF
+1971-0046,Pirambu,Demarzinho,50,,normal,RSSSF
+1971-0046,Pirambu,Beto,57,,normal,RSSSF
+1971-0046,Pirambu,Izinho,90,,normal,RSSSF
+1971-0047,Confiança,Coqueiro,,,normal,RSSSF
+1971-0047,Confiança,Mica,54,,normal,RSSSF
+1971-0047,Pirambu,Beto,65,,normal,RSSSF
+1971-0049,Estanciano,Arauá,62,,penalti,RSSSF
+1971-0049,Estanciano,Rica,72,,normal,RSSSF
+1971-0049,Estanciano,Valmir,73,,normal,RSSSF
+1971-0049,Socialista,Dodoca,17,,normal,RSSSF
+1971-0050,Confiança,Coqueiro,59,,normal,RSSSF
+1971-0050,Confiança,Paulinho,66,,normal,RSSSF
+1971-0050,Confiança,Paulinho,84,,normal,RSSSF
+1971-0050,Socialista,Dodoca,,,normal,RSSSF
+1971-0051,Confiança,Mica,55,,normal,RSSSF
+1971-0051,Confiança,Coqueiro,83,,normal,RSSSF
+1971-0052,Pirambu,Beto,10,,normal,RSSSF
+1971-0052,Pirambu,Pereira,24,,normal,RSSSF
+1971-0052,América-SE,Torres,5,,normal,RSSSF
+1971-0052,América-SE,Airton,50,,contra,RSSSF
+1971-0053,Propriá,Vavá,,,normal,RSSSF
+1971-0053,Propriá,Vavá,,,normal,RSSSF
+1971-0053,Vasco-SE,Liosmar,22,,normal,RSSSF
+1971-0053,Vasco-SE,?,,,normal,RSSSF
+1971-0053,Vasco-SE,Veneno,83,,normal,RSSSF
+1971-0055,Sergipe,Cipó,,,normal,RSSSF
+1971-0055,Sergipe,Rocha,55,,normal,RSSSF
+1971-0055,Itabaiana,Bené,,,normal,RSSSF
+1971-0057,Pirambu,Zé Perequito,81,,normal,RSSSF
+1971-0057,Pirambu,Pereira,87,,normal,RSSSF
+1971-0058,Sergipe,Cipó,,,normal,RSSSF
+1971-0058,Sergipe,Cipó,,,normal,RSSSF
+1971-0058,Sergipe,Cipó,,,normal,RSSSF
+1971-0058,Sergipe,Cipó,,,normal,RSSSF
+1971-0058,Sergipe,Zé Pequeno,,,normal,RSSSF
+1971-0058,Sergipe,Zé Pequeno,,,normal,RSSSF
+1971-0058,Sergipe,Fernando,,,normal,RSSSF
+1971-0058,Sergipe,Naninho,,,normal,RSSSF
+1971-0058,Sergipe,Hélio,,,normal,RSSSF
+1971-0058,Estanciano,Narbal,,,normal,RSSSF
+1971-0058,Estanciano,Rica,,,normal,RSSSF
+1971-0059,Confiança,Paulinho,18,,normal,RSSSF
+1971-0059,Confiança,Coqueiro,25,,normal,RSSSF
+1971-0063,Lagarto EC,Piranha,,,normal,RSSSF
+1971-0063,Lagarto EC,Duda,,,normal,RSSSF
+1971-0063,Lagarto EC,Duda,,,normal,RSSSF
+1971-0065,Lagarto EC,Marcelo,71,,normal,RSSSF
+1971-0093,Itabaiana,Horácio,,,normal,RSSSF
+1971-0093,Itabaiana,Horácio,,,normal,RSSSF
+1971-0093,Itabaiana,Horácio,,,normal,RSSSF
+1971-0093,Itabaiana,Joel,,,contra,RSSSF
+1971-0102,Itabaiana,Paulo Preto,77,,normal,RSSSF
+1971-0104,Itabaiana,Horácio,7,,normal,RSSSF
+1971-0104,Itabaiana,Aurino,18,,normal,RSSSF
+1971-0104,Itabaiana,Aurino,59,,normal,RSSSF
+1971-0104,Itabaiana,Bené,80,,normal,RSSSF
+1971-0118,Propriá,Vavá,,,normal,RSSSF
+1971-0118,Sergipe,Nininho,10,,contra,RSSSF
+1971-0118,Sergipe,Zé Pequeno,,,normal,RSSSF
+1971-0119,Itabaiana,Gustinho,21,,normal,RSSSF
+1971-0119,Itabaiana,Zé Carlos,54,,normal,RSSSF
+1971-0119,Itabaiana,Tatica,78,,normal,RSSSF
+1971-0120,Sergipe,Duda,51,,normal,RSSSF
+1971-0120,Sergipe,Duda,74,,normal,RSSSF
+1971-0120,Sergipe,Zé Pequeno,80,,normal,RSSSF
+1971-0121,Propriá,Vavá,5,,normal,RSSSF
+1971-0121,Propriá,Waldir,25,,normal,RSSSF
+1971-0121,Propriá,Waldir,35,,normal,RSSSF
+1971-0121,Itabaiana,Bené,13,,normal,RSSSF
+1971-0121,Itabaiana,Bené,29,,penalti,RSSSF
+1971-0121,Itabaiana,Gutinho,90,1,normal,RSSSF
+1971-0122,Confiança,Coqueiro,29,,normal,RSSSF
+1971-0122,Confiança,Mica,48,,normal,RSSSF
+1971-0122,Confiança,Mica,66,,normal,RSSSF
+1971-0122,Confiança,Paulinho,54,,normal,RSSSF
+1971-0122,Confiança,Florisvaldo,55,,normal,RSSSF
+1971-0122,Confiança,Florisvaldo,60,,normal,RSSSF
+1971-0122,Confiança,Florisvaldo,87,,normal,RSSSF
+1971-0122,Confiança,Simas,61,,contra,RSSSF
+1971-0122,Confiança,Vevé,89,,normal,RSSSF
+1971-0123,Sergipe,Cipó,14,,normal,RSSSF
+1971-0124,Sergipe,Rocha,17,,normal,RSSSF
+1971-0125,Confiança,Debinha,19,,normal,RSSSF
+1971-0125,Itabaiana,Paulo,15,,normal,RSSSF
+1971-0126,Itabaiana,Carlos Alberto,,,normal,RSSSF
+1971-0126,Itabaiana,Carlos Alberto,,,normal,RSSSF
+1971-0126,Itabaiana,Gustinho,,,normal,RSSSF
+1971-0127,Propriá,Vavá,82,,normal,RSSSF
+1971-0128,Sergipe,Naninho,46,,normal,RSSSF
+1971-0128,Sergipe,Rocha,51,,normal,RSSSF
+1971-0129,Sergipe,Gustinho,,,contra,RSSSF
+1971-0129,Itabaiana,Tatica,57,,normal,RSSSF
+1971-0130,Itabaiana,Zé Carlos,23,,normal,RSSSF
+1971-0130,Sergipe,Fernando,81,,normal,RSSSF
+1971-0131,Sergipe,Rocha,57,,normal,RSSSF
+1971-0131,Sergipe,Rocha,69,,normal,RSSSF
+2003-0016,Confiança,Ailton,,,normal,RSSSF
+2003-0016,Confiança,Jéferson,,,normal,RSSSF
+2003-0016,Confiança,Luciano,,,normal,RSSSF
+2003-0016,São Cristóvão (Carmópolis),Novinho,,,normal,RSSSF
+2003-0028,Confiança,Jéferson,,,normal,RSSSF
+2003-0028,Confiança,Mica,,,normal,RSSSF
+2003-0028,Estanciano,Santa Rosa,,,normal,RSSSF
+2003-0028,Estanciano,Nau,,,normal,RSSSF
+2003-0044,Dorense,Zé Roberto,42,,normal,RSSSF
+2003-0044,Dorense,Gena,45,,normal,RSSSF
+2003-0045,Propriá,Popó,,,normal,RSSSF
+2003-0045,São Cristóvão (Carmópolis),Hilton,,,normal,RSSSF
+2003-0045,São Cristóvão (Carmópolis),Ruzinho,,,normal,RSSSF
+2003-0046,Maruinense,Anderson,,,normal,RSSSF
+2003-0046,Maruinense,Nei,,,normal,RSSSF
+2003-0047,Olímpico-SE,Josmar,,,normal,RSSSF
+2003-0047,Olímpico-SE,Césinha,,,normal,RSSSF
+2003-0048,Confiança,Mica/PEN,,,normal,RSSSF
+2003-0048,Confiança,Jadson,,,normal,RSSSF
+2003-0058,Sergipe,Lima,58,,normal,RSSSF
+2003-0060,Guarany-SE,Edílson,48,,penalti,RSSSF
+2003-0060,Guarany-SE,Fábio Baiano,88,,normal,RSSSF
+2003-0061,Lagartense,Jesiel,42,,normal,RSSSF
+2003-0070,Confiança,Luciano,,,normal,RSSSF
+2003-0070,Confiança,Luciano,,,normal,RSSSF
+2003-0070,Confiança,Luciano,,,normal,RSSSF
+2003-0070,Confiança,Cristiano,,,normal,RSSSF
+2003-0070,Propriá,Nego,,,normal,RSSSF
+2003-0070,Propriá,Carlinhos,,,normal,RSSSF
+2003-0088,Confiança,Carlos Henrique,,,normal,RSSSF
+2003-0088,Confiança,Gil,,,normal,RSSSF
+2003-0122,Confiança,Mica,,,normal,RSSSF
+2003-0122,Confiança,Valtinho,,,normal,RSSSF
+2003-0122,Confiança,Lendo,,,normal,RSSSF
+2003-0122,Confiança,Jeferson,,,normal,RSSSF
+2003-0122,Confiança,Jeferson,,,normal,RSSSF
+2003-0122,Confiança,Yanes,,,normal,RSSSF
+2003-0124,Sergipe,Mazinho,,,normal,RSSSF
+2003-0124,Sergipe,Nilson,,,normal,RSSSF
+2003-0124,Sergipe,Nilson,,,normal,RSSSF
+2003-0124,Sergipe,Jorginho,,,normal,RSSSF
+2003-0124,Sergipe,Jorginho,,,normal,RSSSF
+2003-0124,Propriá,Marcel,,,normal,RSSSF
+2003-0124,Propriá,Marcel,,,normal,RSSSF
+2003-0141,Itabaiana,Wilson,,,normal,RSSSF
+2003-0141,Itabaiana,Wilson,,,normal,RSSSF
+2003-0141,Itabaiana,Orlando,,,normal,RSSSF
+2003-0141,Lagartense,Rivelino,,,normal,RSSSF
+2003-0141,Lagartense,Rivelino,,,normal,RSSSF
+2003-0148,Itabaiana,?,,,normal,RSSSF
+2003-0148,Sergipe,Mazinho,,,normal,RSSSF
+2003-0148,Sergipe,Nílson,,,normal,RSSSF
+2003-0148,Sergipe,Nílson,,,normal,RSSSF
+2003-0149,Maruinense,Robinho,10,,penalti,RSSSF
+2003-0149,Dorense,Dagil,72,,normal,RSSSF
+2003-0151,Olímpico-SE,Val,19,,normal,RSSSF
+2003-0151,Olímpico-SE,Cidreira,26,,normal,RSSSF
+2003-0151,Olímpico-SE,Fio,75,,normal,RSSSF
+2003-0152,Confiança,Jéferson,27,,normal,RSSSF
+2003-0152,Confiança,Jéferson,53,,normal,RSSSF
+2003-0152,Confiança,Jéferson,60,,normal,RSSSF
+2003-0153,Riachuelo-SE,Télio,,,normal,RSSSF
+2003-0153,Riachuelo-SE,Télio,,,normal,RSSSF
+2003-0153,Riachuelo-SE,Eduardo,,,normal,RSSSF
+2003-0153,Guarany-SE,Guidon,,,normal,RSSSF
+2003-0153,Guarany-SE,Edílson,,,normal,RSSSF
+2003-0154,Lagartense,Rivelino,14,,normal,RSSSF
+2003-0155,Itabaiana,Bruno,,,normal,RSSSF
+2003-0155,Itabaiana,Audison,,,normal,RSSSF
+2003-0155,Itabaiana,Audison,,,normal,RSSSF
+2003-0155,Itabaiana,Ronald,,,normal,RSSSF
+2003-0155,Itabaiana,Derivan,,,normal,RSSSF
+2003-0155,Itabaiana,Tosca,,,normal,RSSSF
+2003-0155,Itabaiana,Tosca,,,normal,RSSSF
+2003-0162,Lagartense,Rominho,,,normal,RSSSF
+2003-0162,Sergipe,Vicente,,,normal,RSSSF
+2003-0162,Sergipe,Nilson,,,normal,RSSSF
+2003-0162,Sergipe,Lima,,,normal,RSSSF
+2004-0001,Itabaiana,Luciano Baiano,80,,normal,RSSSF
+2004-0002,Riachuelo-SE,Jadilson,,,normal,RSSSF
+2004-0002,Riachuelo-SE,Paulo,,,normal,RSSSF
+2004-0002,Riachuelo-SE,André,,,normal,RSSSF
+2004-0002,Amadense,Fábio,,,normal,RSSSF
+2004-0003,Guarany-SE,André Vieira,,,normal,RSSSF
+2004-0003,Olímpico-SE,Adalberto,,,normal,RSSSF
+2004-0005,Lagartense,Baiano,,,normal,RSSSF
+2004-0005,Lagartense,Marcinho,,,normal,RSSSF
+2004-0005,Sergipe,Lima,,,normal,RSSSF
+2004-0006,Maruinense,Aldemir,,,normal,RSSSF
+2004-0007,Olímpico-SE,Cleidinaldo,,,normal,RSSSF
+2004-0007,Olímpico-SE,Baito,,,normal,RSSSF
+2004-0007,Dorense,Geovane,,,normal,RSSSF
+2004-0007,Dorense,Vilson,,,normal,RSSSF
+2004-0008,Amadense,José Cléber,,,normal,RSSSF
+2004-0008,Guarany-SE,Carlos Felipe,,,normal,RSSSF
+2004-0009,Confiança,Jeferson,,,normal,RSSSF
+2004-0009,Confiança,Adagilton,,,normal,RSSSF
+2004-0010,Sergipe,Fernando,,,normal,RSSSF
+2004-0011,Itabaiana,Serginho,,,normal,RSSSF
+2004-0011,Itabaiana,Marcel,,,normal,RSSSF
+2004-0011,Itabaiana,Matheus,,,normal,RSSSF
+2004-0011,Olímpico-SE,Baito,,,normal,RSSSF
+2004-0012,Guarany-SE,Ailton,,,normal,RSSSF
+2004-0013,Amadense,José Cleber,,,normal,RSSSF
+2004-0014,Lagartense,Marcinho,,,normal,RSSSF
+2004-0014,Lagartense,Baiano,,,normal,RSSSF
+2004-0014,Lagartense,Pereira,,,normal,RSSSF
+2004-0015,Confiança,Jéferson,,,normal,RSSSF
+2004-0015,Confiança,Bruno,,,normal,RSSSF
+2004-0015,Dorense,Vilson,,,normal,RSSSF
+2004-0015,Dorense,Hercílio,,,normal,RSSSF
+2004-0016,Sergipe,Fio,,,normal,RSSSF
+2004-0018,Itabaiana,Luciano Baiano,53,,normal,RSSSF
+2004-0019,Riachuelo-SE,Nilson,,,normal,RSSSF
+2004-0020,Riachuelo-SE,"Jean ""Catuba""",60,,normal,RSSSF
+2004-0020,Riachuelo-SE,André,89,,normal,RSSSF
+2004-0021,Lagartense,Baiano,3,,normal,RSSSF
+2004-0021,Lagartense,Camilo,21,,normal,RSSSF
+2004-0022,Maruinense,Gerson,65,,normal,RSSSF
+2004-0023,Sergipe,Fernando,5,,normal,RSSSF
+2004-0023,Sergipe,Maurício,27,,normal,RSSSF
+2004-0023,Sergipe,Vicente,62,,normal,RSSSF
+2004-0023,Sergipe,Adrianinho,71,,normal,RSSSF
+2004-0023,Sergipe,Charles,84,,normal,RSSSF
+2004-0024,Confiança,Franklin,39,,normal,RSSSF
+2004-0024,Confiança,Rodrigo Hoffman,90,2,normal,RSSSF
+2004-0026,Maruinense,Hélio,42,,normal,RSSSF
+2004-0027,Confiança,Guga,,,normal,RSSSF
+2004-0028,Riachuelo-SE,André,15,,normal,RSSSF
+2004-0028,Riachuelo-SE,Orlando,87,,normal,RSSSF
+2004-0028,Itabaiana,Luciano,36,,normal,RSSSF
+2004-0028,Itabaiana,Luciano,63,,normal,RSSSF
+2004-0029,Guarany-SE,André Vieira,75,,normal,RSSSF
+2004-0029,Dorense,Geovani,25,,normal,RSSSF
+2004-0030,Sergipe,"Washington ""Fio""",,,normal,RSSSF
+2004-0030,Dorense,José Vilson,,,normal,RSSSF
+2004-0031,Itabaiana,Rivaldo,44,,normal,RSSSF
+2004-0031,Itabaiana,Luciano,46,,normal,RSSSF
+2004-0031,Itabaiana,Luciano,47,,normal,RSSSF
+2004-0031,Itabaiana,Luciano,66,,normal,RSSSF
+2004-0031,Itabaiana,Matheus,74,,normal,RSSSF
+2004-0031,Guarany-SE,"Róbson ""Robinho""",8,,normal,RSSSF
+2004-0032,Lagartense,"Hebert ""Baiano""",74,,normal,RSSSF
+2004-0033,Confiança,Adagílton,68,,normal,RSSSF
+2004-0034,Olímpico-SE,Jilmazinho,42,,normal,RSSSF
+2004-0034,Olímpico-SE,Leão,85,,normal,RSSSF
+2004-0035,Amadense,Márcio,36,,normal,RSSSF
+2004-0035,Amadense,Márcio,70,,normal,RSSSF
+2004-0035,Amadense,José Cleber,40,,normal,RSSSF
+2004-0035,Sergipe,Jocimar,17,,contra,RSSSF
+2004-0035,Sergipe,"Washington ""Fio""",27,,normal,RSSSF
+2004-0035,Sergipe,Pedro Costa,90,3,normal,RSSSF
+2004-0036,Confiança,Dagil,41,,normal,RSSSF
+2004-0036,Confiança,Silvestre,90,3,normal,RSSSF
+2004-0037,Riachuelo-SE,"Jean ""Catuba""",38,,normal,RSSSF
+2004-0037,Riachuelo-SE,Jádson,74,,normal,RSSSF
+2004-0037,Maruinense,Jadiel,14,,normal,RSSSF
+2004-0037,Maruinense,Adriano,70,,normal,RSSSF
+2004-0038,Guarany-SE,"Luiz Gonzaga ""Luizinho""",1,,normal,RSSSF
+2004-0038,Guarany-SE,"Luiz Gonzaga ""Luizinho""",45,,normal,RSSSF
+2004-0038,Guarany-SE,André Vieira,55,,normal,RSSSF
+2004-0038,Guarany-SE,André Vieira,70,,normal,RSSSF
+2004-0038,Lagartense,Marcinho,26,,normal,RSSSF
+2004-0038,Lagartense,Roberto Braz,29,,normal,RSSSF
+2004-0039,Dorense,"Jorcival ""Boguito""",9,,normal,RSSSF
+2004-0039,Itabaiana,"Fábio ""Tosca""",31,,normal,RSSSF
+2004-0039,Itabaiana,Luciano,72,,normal,RSSSF
+2004-0040,Sergipe,Lima,,,normal,RSSSF
+2004-0040,Confiança,Luciano,,,normal,RSSSF
+2004-0041,Sergipe,"Josualdo ""Kiko""",59,,normal,RSSSF
+2004-0041,Itabaiana,"Diogo ""Paulistinha""",84,,normal,RSSSF
+2004-0042,Lagartense,Roberto,2,,normal,RSSSF
+2004-0042,Dorense,"Genailson ""Jena""",19,,normal,RSSSF
+2004-0043,Maruinense,Daniel,24,,normal,RSSSF
+2004-0044,Olímpico-SE,João Domingos,81,,normal,RSSSF
+2004-0045,Amadense,Márcio,61,,normal,RSSSF
+2004-0045,Confiança,Gilson,8,,normal,RSSSF
+2004-0045,Confiança,"Adagilton ""Dagil""",22,,normal,RSSSF
+2004-0045,Confiança,Silvestre,88,,normal,RSSSF
+2004-0048,Itabaiana,Fábio,3,,normal,RSSSF
+2004-0048,Sergipe,Pedro Costa,11,,normal,RSSSF
+2004-0048,Sergipe,Pedro Costa,22,,normal,RSSSF
+2004-0049,Dorense,Valdson,78,,normal,RSSSF
+2004-0049,Lagartense,Hebert,9,,normal,RSSSF
+2004-0050,Guarany-SE,André,21,,normal,RSSSF
+2004-0050,Guarany-SE,Aílton,56,,normal,RSSSF
+2004-0050,Maruinense,Paulo Augusto,78,,normal,RSSSF
+2004-0051,Riachuelo-SE,Marcos Antônio,47,,normal,RSSSF
+2004-0051,Riachuelo-SE,Valdenilson,66,,normal,RSSSF
+2004-0051,Olímpico-SE,"Genival ""Val""",7,,normal,RSSSF
+2004-0051,Olímpico-SE,"José Denílson ""Lego""",61,,normal,RSSSF
+2004-0052,Confiança,Rivelino,60,,normal,RSSSF
+2004-0052,Confiança,Bruno,89,,normal,RSSSF
+2004-0053,Sergipe,Glauber,52,,normal,RSSSF
+2004-0053,Sergipe,"José Luiz ""Lima""",62,,normal,RSSSF
+2004-0053,Sergipe,Pedro Costa,89,,normal,RSSSF
+2004-0053,Amadense,Marcio Silva,16,,normal,RSSSF
+2004-0053,Amadense,Cleber,47,,normal,RSSSF
+2004-0054,Itabaiana,Luciano,44,,normal,RSSSF
+2004-0054,Itabaiana,Luciano,81,,normal,RSSSF
+2004-0054,Dorense,"Genailson ""Jena""",42,,normal,RSSSF
+2004-0055,Maruinense,Hélio,75,,normal,RSSSF
+2004-0055,Riachuelo-SE,Claudemir,72,,normal,RSSSF
+2004-0055,Riachuelo-SE,Valdenilson,78,,normal,RSSSF
+2004-0056,Lagartense,Arley,20,,normal,RSSSF
+2004-0056,Lagartense,Arley,48,,normal,RSSSF
+2004-0056,Lagartense,Arley,89,,normal,RSSSF
+2004-0056,Lagartense,Márcio,59,,normal,RSSSF
+2004-0056,Lagartense,Hebert,76,,normal,RSSSF
+2004-0057,Confiança,"Edilvan ""Til""",44,,contra,RSSSF
+2004-0058,Confiança,Jefferson,25,,normal,RSSSF
+2004-0058,Confiança,Rodrigo Hoffman,43,,normal,RSSSF
+2004-0058,Confiança,Luciano,65,,normal,RSSSF
+2004-0058,Maruinense,Rogério,31,,normal,RSSSF
+2004-0059,Amadense,Márcio,75,,normal,RSSSF
+2004-0059,Olímpico-SE,"José Denílson ""Lego""",25,,normal,RSSSF
+2004-0060,Sergipe,Gilmar,46,,normal,RSSSF
+2004-0060,Sergipe,Anderson,72,,normal,RSSSF
+2004-0060,Sergipe,Anderson,82,,normal,RSSSF
+2004-0060,Sergipe,"José Luiz ""Lima""",89,,normal,RSSSF
+2004-0061,Itabaiana,Matheus,90,,normal,RSSSF
+2004-0062,Riachuelo-SE,André,24,,normal,RSSSF
+2004-0063,Sergipe,Anderson,11,,normal,RSSSF
+2004-0063,Sergipe,"José Luiz ""Lima""",44,,normal,RSSSF
+2004-0063,Sergipe,Adrianinho,45,,normal,RSSSF
+2004-0063,Olímpico-SE,Marcelo Sergipano,38,,normal,RSSSF
+2004-0063,Olímpico-SE,Marcelo Sergipano,76,,normal,RSSSF
+2004-0063,Olímpico-SE,Josmar,78,,normal,RSSSF
+2004-0064,Itabaiana,Luciano,63,,normal,RSSSF
+2004-0064,Riachuelo-SE,"Jean ""Catuba""",16,,normal,RSSSF
+2004-0064,Riachuelo-SE,André,44,,normal,RSSSF
+2004-0064,Riachuelo-SE,"Valdenílson ""Nilson""",90,1,normal,RSSSF
+2004-0065,Maruinense,Rogério,19,,normal,RSSSF
+2004-0065,Maruinense,"Paulo Augusto ""Guga""",44,,normal,RSSSF
+2004-0065,Maruinense,Rafael,75,,normal,RSSSF
+2004-0065,Amadense,Osvaldo,24,,normal,RSSSF
+2004-0066,Lagartense,Camilo,86,,normal,RSSSF
+2004-0066,Confiança,Dagil,1,,normal,RSSSF
+2004-0067,Dorense,"Genailson ""Jena""",10,,normal,RSSSF
+2004-0067,Dorense,"Meia ""Paulista""",75,,normal,RSSSF
+2004-0067,Guarany-SE,André Vieira,45,,normal,RSSSF
+2004-0067,Guarany-SE,Melk,73,,normal,RSSSF
+2004-0067,Guarany-SE,Guidon,83,,normal,RSSSF
+2006-0001,Confiança,Fábio Silva,3,,normal,RSSSF
+2006-0001,Confiança,Michel,66,,normal,RSSSF
+2006-0001,Olímpico-SE,Alessandro,86,,normal,RSSSF
+2006-0002,Riachuelo-SE,Fabão,28,,normal,RSSSF
+2006-0002,Sergipe,Alex Paulista,48,,normal,RSSSF
+2006-0002,Sergipe,Alex Paulista,66,,normal,RSSSF
+2006-0003,Lagartense,Robinho,57,,normal,RSSSF
+2006-0003,Amadense,Lego,25,,normal,RSSSF
+2006-0004,Itabaiana,Tinho,43,,normal,RSSSF
+2006-0004,Itabaiana,Hailton,50,,normal,RSSSF
+2006-0004,Itabaiana,Gil,79,,normal,RSSSF
+2006-0004,Guarany-SE,Alex Olinda,25,,normal,RSSSF
+2006-0005,Pirambu,Fabian,17,,normal,RSSSF
+2006-0005,Pirambu,Hilton,41,,normal,RSSSF
+2006-0005,Boca Júnior-SE,Fred,18,,normal,RSSSF
+2006-0006,Confiança,Belo,19,,normal,RSSSF
+2006-0006,Confiança,Belo,33,,normal,RSSSF
+2006-0006,Confiança,Lima,48,,normal,RSSSF
+2006-0006,Confiança,Osmar,60,,normal,RSSSF
+2006-0006,Confiança,Ramon,66,,normal,RSSSF
+2006-0008,Amadense,Dargil,47,,normal,RSSSF
+2006-0008,Itabaiana,Jonga,10,,normal,RSSSF
+2006-0008,Itabaiana,Jonga,78,,normal,RSSSF
+2006-0009,Sergipe,Alex Paulista,30,,normal,RSSSF
+2006-0009,Sergipe,Alex Paulista,87,,normal,RSSSF
+2006-0009,Lagartense,Nem,45,,normal,RSSSF
+2006-0009,Lagartense,Nem,90,,normal,RSSSF
+2006-0010,Olímpico-SE,Bimba,18,,normal,RSSSF
+2006-0010,Riachuelo-SE,Zé Roberto,37,,normal,RSSSF
+2006-0011,Confiança,Ramon,34,,normal,RSSSF
+2006-0011,Confiança,Edvan,60,,normal,RSSSF
+2006-0012,Pirambu,Marcel,53,,normal,RSSSF
+2006-0012,Pirambu,Luciano,80,,normal,RSSSF
+2006-0013,Riachuelo-SE,Batista,30,,normal,RSSSF
+2006-0013,Riachuelo-SE,Batista,43,,normal,RSSSF
+2006-0013,Boca Júnior-SE,Gilmar,12,,normal,RSSSF
+2006-0013,Boca Júnior-SE,Denis,89,,normal,RSSSF
+2006-0014,Olímpico-SE,Bimba,58,,normal,RSSSF
+2006-0015,Amadense,Audinho,83,,normal,RSSSF
+2006-0015,Sergipe,Marcelo SE,27,,normal,RSSSF
+2006-0015,Sergipe,Marcelo SE,35,,normal,RSSSF
+2006-0015,Sergipe,Alex Paulista,58,,normal,RSSSF
+2006-0015,Sergipe,Alex Paulista,61,,normal,RSSSF
+2006-0016,Guarany-SE,Marcelo Soares,35,,normal,RSSSF
+2006-0016,Guarany-SE,Nilson,74,,normal,RSSSF
+2006-0016,Guarany-SE,Walison,82,,normal,RSSSF
+2006-0016,Confiança,Lima,88,,normal,RSSSF
+2006-0018,Sergipe,Toninho,64,,normal,RSSSF
+2006-0018,Sergipe,Toninho,89,,normal,RSSSF
+2006-0018,Pirambu,Marcel,2,,normal,RSSSF
+2006-0018,Pirambu,Ednaldo,44,,normal,RSSSF
+2006-0018,Pirambu,Adocica,63,,normal,RSSSF
+2006-0019,Itabaiana,Victor,27,,normal,RSSSF
+2006-0019,Itabaiana,Hailton,65,,normal,RSSSF
+2006-0020,Lagartense,Dero,18,,normal,RSSSF
+2006-0020,Lagartense,Dero,79,,normal,RSSSF
+2006-0021,Olímpico-SE,Bimba,18,,normal,RSSSF
+2006-0021,Lagartense,Robinho,15,,normal,RSSSF
+2006-0021,Lagartense,Nem,52,,normal,RSSSF
+2006-0022,Itabaiana,Victor,21,,normal,RSSSF
+2006-0022,Sergipe,Alex Paulista,68,,normal,RSSSF
+2006-0022,Sergipe,Daniel,79,,normal,RSSSF
+2006-0023,Pirambu,Hilton,38,,normal,RSSSF
+2006-0023,Amadense,Gilsinho,22,,normal,RSSSF
+2006-0023,Amadense,Gilsinho,29,,normal,RSSSF
+2006-0024,Boca Júnior-SE,Jeanderson,38,,normal,RSSSF
+2006-0024,Boca Júnior-SE,Jackson,90,,normal,RSSSF
+2006-0024,Guarany-SE,André Veiga,10,,normal,RSSSF
+2006-0024,Guarany-SE,Nilson,84,,normal,RSSSF
+2006-0026,Confiança,Edvan,28,,normal,RSSSF
+2006-0026,Confiança,Lima,77,,normal,RSSSF
+2006-0026,Amadense,Ramón,42,,normal,RSSSF
+2006-0027,Sergipe,Harley,41,,normal,RSSSF
+2006-0027,Sergipe,Chicão,62,,normal,RSSSF
+2006-0027,Sergipe,Alex Paulista,93,,normal,RSSSF
+2006-0028,Olímpico-SE,Hamilcar,58,,normal,RSSSF
+2006-0029,Riachuelo-SE,Kebinho,47,,normal,RSSSF
+2006-0029,Pirambu,Marcel,31,,normal,RSSSF
+2006-0029,Pirambu,Gil,59,,normal,RSSSF
+2006-0030,Itabaiana,Marcos Neves,6,,normal,RSSSF
+2006-0030,Itabaiana,Tinho,84,,normal,RSSSF
+2006-0030,Itabaiana,Cley,85,,normal,RSSSF
+2006-0031,Guarany-SE,Kiko,78,,normal,RSSSF
+2006-0031,Itabaiana,Hailton,45,,normal,RSSSF
+2006-0031,Itabaiana,Hailton,69,,normal,RSSSF
+2006-0033,Itabaiana,Hailton,5,,normal,RSSSF
+2006-0033,Itabaiana,Marcos Neves,30,,normal,RSSSF
+2006-0033,Itabaiana,Marcos Neves,48,,normal,RSSSF
+2006-0033,Riachuelo-SE,Esquerdinha,26,,normal,RSSSF
+2006-0033,Riachuelo-SE,Nailton,69,,normal,RSSSF
+2006-0034,Pirambu,Marcel,29,,normal,RSSSF
+2006-0034,Pirambu,Adeoçica,48,,normal,RSSSF
+2006-0034,Pirambu,Marcel,62,,normal,RSSSF
+2006-0034,Olímpico-SE,Hamilcar,52,,normal,RSSSF
+2006-0034,Olímpico-SE,Rogério,65,,normal,RSSSF
+2006-0036,Guarany-SE,Marcelo Soares,88,,normal,RSSSF
+2006-0036,Amadense,Ercílio,87,,normal,RSSSF
+2006-0038,Confiança,Nenem,45,,normal,RSSSF
+2006-0038,Confiança,Lima,83,,normal,RSSSF
+2006-0039,Sergipe,Alex Paulista,60,,normal,RSSSF
+2006-0039,Guarany-SE,André,23,,normal,RSSSF
+2006-0040,Olímpico-SE,Bimba,32,,normal,RSSSF
+2006-0040,Olímpico-SE,Bimba,35,,normal,RSSSF
+2006-0040,Olímpico-SE,Bimba,60,,normal,RSSSF
+2006-0040,Olímpico-SE,Guto,68,,normal,RSSSF
+2006-0040,Olímpico-SE,Guto,80,,normal,RSSSF
+2006-0041,Pirambu,Saci,7,,normal,RSSSF
+2006-0041,Pirambu,Luciano,14,,normal,RSSSF
+2006-0041,Pirambu,Luciano,21,,normal,RSSSF
+2006-0041,Pirambu,Luciano,26,,normal,RSSSF
+2006-0041,Pirambu,Luciano,53,,normal,RSSSF
+2006-0041,Pirambu,Marcos Bala,37,,normal,RSSSF
+2006-0041,Pirambu,Marcos Bala,50,,normal,RSSSF
+2006-0041,Riachuelo-SE,Didi,81,,normal,RSSSF
+2006-0044,Lagartense,Eduardo,42,,normal,RSSSF
+2006-0046,Confiança,Marcelinho,13,,normal,RSSSF
+2006-0047,Boca Júnior-SE,Glaucio,42,,normal,RSSSF
+2006-0047,Boca Júnior-SE,Claudio,84,,normal,RSSSF
+2006-0047,Itabaiana,Clai,90,,normal,RSSSF
+2006-0048,Guarany-SE,Cleber,13,,normal,RSSSF
+2006-0048,Guarany-SE,André,67,,normal,RSSSF
+2006-0048,Guarany-SE,André,81,,normal,RSSSF
+2006-0048,Lagartense,Givanildo,36,,normal,RSSSF
+2006-0049,Amadense,Boguito,90,,normal,RSSSF
+2006-0049,Riachuelo-SE,Kebinho,17,,normal,RSSSF
+2006-0050,Sergipe,Marcelo Se,20,,normal,RSSSF
+2006-0050,Sergipe,Alex Paulista,28,,normal,RSSSF
+2006-0050,Sergipe,Alex Paulista,44,,normal,RSSSF
+2006-0050,Sergipe,Alex Paulista,52,,normal,RSSSF
+2006-0050,Olímpico-SE,Bimba,50,,normal,RSSSF
+2006-0050,Olímpico-SE,Guto,69,,normal,RSSSF
+2009-0001,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0001,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0001,Confiança,Ivison,,,normal,RSSSF
+2009-0001,Confiança,Alisson,,,normal,RSSSF
+2009-0001,São Domingos-SE,André Saúde,,,normal,RSSSF
+2009-0001,São Domingos-SE,Diego,,,normal,RSSSF
+2009-0001,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2009-0003,Sete de Junho,Mazinho,,,normal,RSSSF
+2009-0003,Sete de Junho,Pelezinho,,,normal,RSSSF
+2009-0004,Olímpico-SE,Rogerinho,,,normal,RSSSF
+2009-0005,Itabaiana,João Santos,,,normal,RSSSF
+2009-0007,São Cristóvão-SE,Jajá,,,normal,RSSSF
+2009-0007,São Cristóvão-SE,Geovane,,,normal,RSSSF
+2009-0007,São Cristóvão-SE,Geovane,,,normal,RSSSF
+2009-0007,Olímpico-SE,Ismael,,,normal,RSSSF
+2009-0007,Olímpico-SE,Romildo,,,normal,RSSSF
+2009-0008,Sergipe,Chicão,,,normal,RSSSF
+2009-0008,Sergipe,Diego Renato,,,normal,RSSSF
+2009-0009,Itabaiana,Nem,,,normal,RSSSF
+2009-0010,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2009-0010,Canindé,Jean,,,normal,RSSSF
+2009-0010,Canindé,Jean,,,normal,RSSSF
+2009-0011,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0011,Confiança,Alisson,,,normal,RSSSF
+2009-0012,Sete de Junho,Kléber,,,normal,RSSSF
+2009-0012,Sete de Junho,Binho,,,normal,RSSSF
+2009-0013,Canindé,Stênio,,,normal,RSSSF
+2009-0013,Canindé,Michel,,,normal,RSSSF
+2009-0013,Canindé,Murrá,,,normal,RSSSF
+2009-0013,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0013,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0013,Sergipe,Chicão,,,normal,RSSSF
+2009-0015,Itabaiana,Berg,,,normal,RSSSF
+2009-0015,Itabaiana,Nem,,,normal,RSSSF
+2009-0015,Itabaiana,Gil Bala,,,normal,RSSSF
+2009-0017,São Domingos-SE,Queninho,,,normal,RSSSF
+2009-0017,São Domingos-SE,Diego,,,normal,RSSSF
+2009-0018,São Cristóvão-SE,Luiz Cláudio,,,normal,RSSSF
+2009-0018,Canindé,Araújo,,,normal,RSSSF
+2009-0019,América-SE,Adriano,,,normal,RSSSF
+2009-0019,Itabaiana,João Santos,,,normal,RSSSF
+2009-0020,Olímpico-SE,David,,,normal,RSSSF
+2009-0020,Olímpico-SE,Aldir,,,normal,RSSSF
+2009-0020,Sete de Junho,Johnes,,,normal,RSSSF
+2009-0020,Sete de Junho,João,,,normal,RSSSF
+2009-0021,Confiança,Bira,,,normal,RSSSF
+2009-0021,São Cristóvão-SE,Geovane,,,normal,RSSSF
+2009-0022,América-SE,Adriano,,,normal,RSSSF
+2009-0022,América-SE,Uilton,,,normal,RSSSF
+2009-0022,América-SE,Waldir,,,normal,RSSSF
+2009-0022,América-SE,Waldir,,,normal,RSSSF
+2009-0022,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0022,Sergipe,Diego Renato,,,normal,RSSSF
+2009-0023,Olímpico-SE,Rogério Capela,,,normal,RSSSF
+2009-0023,Olímpico-SE,Madson,,,normal,RSSSF
+2009-0023,Olímpico-SE,David,,,normal,RSSSF
+2009-0024,Sete de Junho,Fio,,,normal,RSSSF
+2009-0024,Sete de Junho,Fio,,,normal,RSSSF
+2009-0024,Sete de Junho,Kléber,,,normal,RSSSF
+2009-0024,Sete de Junho,Vágner,,,normal,RSSSF
+2009-0024,São Domingos-SE,Alex,,,normal,RSSSF
+2009-0024,São Domingos-SE,Romário,,,normal,RSSSF
+2009-0024,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2009-0025,Itabaiana,Nem,,,normal,RSSSF
+2009-0025,Itabaiana,Nem,,,normal,RSSSF
+2009-0026,Canindé,Jean,,,normal,RSSSF
+2009-0026,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0026,Confiança,Juninho Cearense,,,normal,RSSSF
+2009-0026,Confiança,Juninho Cearense,,,normal,RSSSF
+2009-0026,Confiança,Isac,,,normal,RSSSF
+2009-0027,São Domingos-SE,Diego,,,normal,RSSSF
+2009-0027,São Domingos-SE,Esquerdinha,,,normal,RSSSF
+2009-0027,Itabaiana,Nem,,,normal,RSSSF
+2009-0027,Itabaiana,Ratinho,,,normal,RSSSF
+2009-0028,Guarany-SE,André,,,normal,RSSSF
+2009-0028,Sete de Junho,Fio,,,normal,RSSSF
+2009-0029,Sergipe,Mateus,,,normal,RSSSF
+2009-0029,Sergipe,Viola,,,normal,RSSSF
+2009-0029,Olímpico-SE,Madson,,,normal,RSSSF
+2009-0030,São Cristóvão-SE,Geovane,,,normal,RSSSF
+2009-0030,São Cristóvão-SE,Luís Cláudio,,,normal,RSSSF
+2009-0031,Sete de Junho,Kléber,,,normal,RSSSF
+2009-0032,Olímpico-SE,Goia,,,normal,RSSSF
+2009-0032,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2009-0032,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2009-0033,América-SE,Waldir,,,normal,RSSSF
+2009-0033,América-SE,Adriano,,,normal,RSSSF
+2009-0033,Guarany-SE,Luciano,,,normal,RSSSF
+2009-0034,São Cristóvão-SE,Edvan,,,normal,RSSSF
+2009-0034,Sergipe,Viola,,,normal,RSSSF
+2009-0035,Confiança,Bira,,,normal,RSSSF
+2009-0035,Itabaiana,Luciano Pirambu,,,normal,RSSSF
+2009-0037,São Domingos-SE,Artur,,,normal,RSSSF
+2009-0037,São Domingos-SE,Esquerdinha,,,normal,RSSSF
+2009-0038,Canindé,Jean,,,normal,RSSSF
+2009-0038,Canindé,Júnior Barrocão,,,normal,RSSSF
+2009-0038,Olímpico-SE,Robério Capela,,,normal,RSSSF
+2009-0038,Olímpico-SE,Valdo,,,normal,RSSSF
+2009-0040,Itabaiana,Nem,,,normal,RSSSF
+2009-0040,Itabaiana,Eri,,,normal,RSSSF
+2009-0040,Sete de Junho,Kléber,,,normal,RSSSF
+2009-0040,Sete de Junho,Mazinho,,,normal,RSSSF
+2009-0041,América-SE,Waldir,,,normal,RSSSF
+2009-0041,América-SE,Araújo/OG,,,normal,RSSSF
+2009-0041,América-SE,Edinho,,,normal,RSSSF
+2009-0041,Canindé,Gil,,,normal,RSSSF
+2009-0041,Canindé,Marcos Vinícius/OG,,,normal,RSSSF
+2009-0043,Guarany-SE,Romão,,,normal,RSSSF
+2009-0043,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0044,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0045,Olímpico-SE,Romildo,,,normal,RSSSF
+2009-0045,Olímpico-SE,Rogerinho,,,normal,RSSSF
+2009-0045,Itabaiana,João Santos,,,normal,RSSSF
+2009-0046,São Domingos-SE,Romário,,,normal,RSSSF
+2009-0047,Guarany-SE,Marcos Bala,,,normal,RSSSF
+2009-0047,Guarany-SE,Marcos Bala,,,normal,RSSSF
+2009-0047,Guarany-SE,Curel,,,normal,RSSSF
+2009-0047,Guarany-SE,Curel,,,normal,RSSSF
+2009-0047,Guarany-SE,Fernandinho,,,normal,RSSSF
+2009-0047,Guarany-SE,Franco,,,normal,RSSSF
+2009-0047,Canindé,Júnior Barrocão,,,normal,RSSSF
+2009-0047,Canindé,Murrá,,,normal,RSSSF
+2009-0048,São Cristóvão-SE,Rafael,,,normal,RSSSF
+2009-0048,Sete de Junho,Fio,,,normal,RSSSF
+2009-0048,Sete de Junho,Fio,,,normal,RSSSF
+2009-0049,América-SE,Tito,,,normal,RSSSF
+2009-0049,Olímpico-SE,Cláudio Baiano,,,normal,RSSSF
+2009-0049,Olímpico-SE,Rogerinho,,,normal,RSSSF
+2009-0050,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0050,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0050,Itabaiana,Tinho,,,normal,RSSSF
+2009-0051,Olímpico-SE,Goia,,,normal,RSSSF
+2009-0053,Canindé,Éverton,,,normal,RSSSF
+2009-0053,Canindé,Stênio,,,normal,RSSSF
+2009-0053,Canindé,Gil,,,normal,RSSSF
+2009-0053,São Domingos-SE,André,,,normal,RSSSF
+2009-0054,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0054,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0054,América-SE,Franklin,,,normal,RSSSF
+2009-0055,Itabaiana,David,,,normal,RSSSF
+2009-0056,Olímpico-SE,Jorge Alberto,,,normal,RSSSF
+2009-0056,Confiança,Da Silva,,,normal,RSSSF
+2009-0057,América-SE,Valdir Bahia,,,normal,RSSSF
+2009-0058,São Cristóvão-SE,Everaldo,,,normal,RSSSF
+2009-0059,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
+2009-0059,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
+2009-0059,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
+2009-0059,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0059,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0059,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0059,Canindé,Jean,,,normal,RSSSF
+2009-0060,Guarany-SE,Romão,,,normal,RSSSF
+2009-0060,Guarany-SE,Curel,,,normal,RSSSF
+2009-0060,Guarany-SE,Eliomar,,,normal,RSSSF
+2009-0060,São Domingos-SE,Romário,,,normal,RSSSF
+2009-0061,São Domingos-SE,Val,,,normal,RSSSF
+2009-0061,Sergipe,Vinícius,,,normal,RSSSF
+2009-0061,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
+2009-0062,Canindé,Everton,,,normal,RSSSF
+2009-0062,Canindé,Júlio,,,normal,RSSSF
+2009-0062,Canindé,Marcelo,,,normal,RSSSF
+2009-0063,Sete de Junho,Cléber,,,normal,RSSSF
+2009-0063,Olímpico-SE,Rogerinho,,,normal,RSSSF
+2009-0063,Olímpico-SE,Romildo,,,normal,RSSSF
+2009-0064,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0064,Confiança,Da Silva,,,normal,RSSSF
+2009-0064,Confiança,Bira,,,normal,RSSSF
+2009-0064,Confiança,Juninho Cearense,,,normal,RSSSF
+2009-0065,Itabaiana,Nem,,,normal,RSSSF
+2009-0065,América-SE,Waldir,,,normal,RSSSF
+2009-0065,América-SE,Marcos Vinícius,,,normal,RSSSF
+2009-0066,Confiança,Bira,,,normal,RSSSF
+2009-0066,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0067,Guarany-SE,André,,,normal,RSSSF
+2009-0067,Guarany-SE,Curel,,,normal,RSSSF
+2009-0068,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2009-0068,Sete de Junho,Glauber,,,normal,RSSSF
+2009-0068,Sete de Junho,Mazinho,,,normal,RSSSF
+2009-0069,Canindé,Michel,,,normal,RSSSF
+2009-0069,Itabaiana,Nem,,,normal,RSSSF
+2009-0069,Itabaiana,David,,,normal,RSSSF
+2009-0070,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0070,América-SE,Waldir,,,normal,RSSSF
+2009-0071,Sete de Junho,Vágner,,,normal,RSSSF
+2009-0072,Sergipe,Amauri,,,normal,RSSSF
+2009-0073,São Cristóvão-SE,Rafael,,,normal,RSSSF
+2009-0074,Itabaiana,Lelê,,,normal,RSSSF
+2009-0074,Itabaiana,Lelê,,,normal,RSSSF
+2009-0074,Itabaiana,Nem,,,normal,RSSSF
+2009-0074,São Domingos-SE,André Saúde,,,normal,RSSSF
+2009-0074,São Domingos-SE,Galvan,,,normal,RSSSF
+2009-0074,São Domingos-SE,Kemps/OG,,,normal,RSSSF
+2009-0075,Canindé,Fiel,,,normal,RSSSF
+2009-0075,Sete de Junho,Seninha,,,normal,RSSSF
+2009-0076,São Domingos-SE,Silvânio,,,normal,RSSSF
+2009-0076,Olímpico-SE,Aldir,,,normal,RSSSF
+2009-0078,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0078,Sergipe,Marcelinho,,,normal,RSSSF
+2009-0078,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
+2009-0078,Sergipe,Amauri,,,normal,RSSSF
+2009-0078,Sergipe,Amauri,,,normal,RSSSF
+2009-0078,Sergipe,Alex Fumaça,,,normal,RSSSF
+2009-0079,Confiança,Da Silva,,,normal,RSSSF
+2009-0080,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0080,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0080,Canindé,Jean,,,normal,RSSSF
+2009-0081,São Cristóvão-SE,Jajá,,,normal,RSSSF
+2009-0081,São Cristóvão-SE,Jajá,,,normal,RSSSF
+2009-0081,São Cristóvão-SE,Jajá,,,normal,RSSSF
+2009-0081,Guarany-SE,Jesiel,,,normal,RSSSF
+2009-0081,Guarany-SE,André,,,normal,RSSSF
+2009-0081,Guarany-SE,André,,,normal,RSSSF
+2009-0081,Guarany-SE,Marcos Bala,,,normal,RSSSF
+2009-0082,América-SE,Marcos Vinícius,,,normal,RSSSF
+2009-0082,São Domingos-SE,Diego,,,normal,RSSSF
+2009-0083,Olímpico-SE,Luciano Baiano,,,normal,RSSSF
+2009-0083,Olímpico-SE,Rogerinho,,,normal,RSSSF
+2009-0087,Itabaiana,Alisson,,,normal,RSSSF
+2009-0087,Itabaiana,Alisson,,,normal,RSSSF
+2009-0087,Itabaiana,Alisson,,,normal,RSSSF
+2009-0087,Itabaiana,David,,,normal,RSSSF
+2009-0087,Olímpico-SE,Romildo,,,normal,RSSSF
+2009-0087,Olímpico-SE,Luciano Baiano,,,normal,RSSSF
+2009-0087,Olímpico-SE,Luciano Baiano,,,normal,RSSSF
+2009-0088,Canindé,Júnior Barrocão,,,normal,RSSSF
+2009-0088,América-SE,Alberto Conceição,,,normal,RSSSF
+2009-0089,São Domingos-SE,Diego,,,normal,RSSSF
+2009-0089,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2009-0089,São Cristóvão-SE,Jajá,,,normal,RSSSF
+2009-0090,Sergipe,Amauri,,,normal,RSSSF
+2009-0090,Guarany-SE,Jesiel,,,normal,RSSSF
+2009-0090,Guarany-SE,André,,,normal,RSSSF
+2009-0090,Guarany-SE,Eliomar,,,normal,RSSSF
+2009-0091,Sete de Junho,Mazinho,,,normal,RSSSF
+2009-0091,Sete de Junho,Kléber,,,normal,RSSSF
+2009-0092,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0093,Sete de Junho,Fio,,,normal,RSSSF
+2009-0093,Sete de Junho,Fio,,,normal,RSSSF
+2009-0094,Sergipe,Amauri,,,normal,RSSSF
+2009-0094,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0094,Confiança,Cristiano Alagoano,,,normal,RSSSF
+2009-0094,Confiança,Fabiano,,,normal,RSSSF
+2009-0095,Sete de Junho,Antônio Carlos,,,normal,RSSSF
+2009-0095,Sete de Junho,Antônio Carlos,,,normal,RSSSF
+2009-0095,Sete de Junho,Kléber,,,normal,RSSSF
+2009-0095,Confiança,Fabiano,,,normal,RSSSF
+2009-0095,Confiança,Baggio,,,normal,RSSSF
+2009-0096,Sergipe,Amauri,,,normal,RSSSF
+2009-0097,Confiança,Théo,,,normal,RSSSF
+2009-0097,Confiança,Mário,,,normal,RSSSF
+2009-0098,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
+2009-0100,Confiança,Mário,,,normal,RSSSF
+2009-0100,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0100,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0100,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
+2009-0101,Itabaiana,Luciano Pirambu,,,normal,RSSSF
+2009-0101,Itabaiana,Kiko,,,normal,RSSSF
+2009-0101,Confiança,Théo,,,normal,RSSSF
+2009-0101,Confiança,Zé Paulo,,,normal,RSSSF
+2009-0101,Confiança,Juninho Cearense,,,normal,RSSSF
+2009-0102,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
+2009-0102,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0102,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0102,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0102,Sete de Junho,Gláuber,,,normal,RSSSF
+2009-0103,Sergipe,Hugo Henrique,,,normal,RSSSF
+2009-0103,Sergipe,Cleiton,,,normal,RSSSF
+2009-0103,Confiança,Bira,,,normal,RSSSF
+2009-0104,Confiança,Théo,,,normal,RSSSF
+2009-0104,Confiança,Zé Paulo,,,normal,RSSSF
+2011-0001,Olímpico-SE,João Santos,,,normal,RSSSF
+2011-0001,Olímpico-SE,Stênio,,,normal,RSSSF
+2011-0001,Olímpico-SE,Alex,,,normal,RSSSF
+2011-0002,Guarany-SE,Peba,,,normal,RSSSF
+2011-0003,São Domingos-SE,Tito,,,normal,RSSSF
+2011-0003,Socorrense-SE,Seninha,,,normal,RSSSF
+2011-0004,River Plate-SE,Claudinei,,,normal,RSSSF
+2011-0004,River Plate-SE,Lucas,,,normal,RSSSF
+2011-0005,Confiança,Tazinho,,,normal,RSSSF
+2011-0005,Confiança,Jadílson,,,normal,RSSSF
+2011-0005,Sergipe,Flávio,,,normal,RSSSF
+2011-0005,Sergipe,Thiago,,,normal,RSSSF
+2011-0006,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2011-0007,Socorrense-SE,Danilo,,,normal,RSSSF
+2011-0007,Itabaiana,Mazinho Sergipano,,,normal,RSSSF
+2011-0007,Itabaiana,Capela,,,normal,RSSSF
+2011-0007,Itabaiana,Jorginho,,,normal,RSSSF
+2011-0007,Itabaiana,Cristiano Tiririca,,,normal,RSSSF
+2011-0008,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0009,Estanciano,Alan Dinamite,,,normal,RSSSF
+2011-0009,Confiança,Nílson Sergipano,,,normal,RSSSF
+2011-0009,Confiança,Jadílson,,,normal,RSSSF
+2011-0010,River Plate-SE,Bebeto Oliveira,,,normal,RSSSF
+2011-0010,River Plate-SE,Bebeto Oliveira,,,normal,RSSSF
+2011-0010,Guarany-SE,Eliomar,,,normal,RSSSF
+2011-0010,Guarany-SE,David,,,normal,RSSSF
+2011-0011,São Domingos-SE,Shalon,,,normal,RSSSF
+2011-0011,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2011-0011,São Domingos-SE,André Saúde,,,normal,RSSSF
+2011-0013,Estanciano,Alan Dinamite,,,normal,RSSSF
+2011-0013,Estanciano,Rael,,,normal,RSSSF
+2011-0013,Estanciano,Rael,,,normal,RSSSF
+2011-0013,América-SE,Fernando Baiano,,,normal,RSSSF
+2011-0013,América-SE,Neto Baiano,,,normal,RSSSF
+2011-0013,América-SE,Renato,,,normal,RSSSF
+2011-0013,América-SE,Roger,,,normal,RSSSF
+2011-0014,Socorrense-SE,Júnior,,,normal,RSSSF
+2011-0014,Guarany-SE,Daniel,,,normal,RSSSF
+2011-0015,River Plate-SE,Bibi,,,normal,RSSSF
+2011-0015,River Plate-SE,Fábio Júnior,,,normal,RSSSF
+2011-0016,Confiança,Jadílson,,,normal,RSSSF
+2011-0016,Confiança,Ciro,,,normal,RSSSF
+2011-0016,Socorrense-SE,Seninha,,,normal,RSSSF
+2011-0017,América-SE,Fernando Baiano,,,normal,RSSSF
+2011-0017,River Plate-SE,Fábio Júnior,,,normal,RSSSF
+2011-0017,River Plate-SE,Raphael Freitas,,,normal,RSSSF
+2011-0018,Guarany-SE,Eliomar,,,normal,RSSSF
+2011-0018,Guarany-SE,Daniel,,,normal,RSSSF
+2011-0019,Estanciano,Viola,,,normal,RSSSF
+2011-0020,Itabaiana,Denílson,,,normal,RSSSF
+2011-0021,Socorrense-SE,Guarilha,,,normal,RSSSF
+2011-0021,Socorrense-SE,Júnior,,,normal,RSSSF
+2011-0021,Socorrense-SE,Seninha,,,normal,RSSSF
+2011-0022,Estanciano,Cibi,,,normal,RSSSF
+2011-0022,Itabaiana,Jorginho,,,normal,RSSSF
+2011-0023,Olímpico-SE,Fio,,,normal,RSSSF
+2011-0023,Confiança,Ciro,,,normal,RSSSF
+2011-0024,River Plate-SE,Ricley,,,normal,RSSSF
+2011-0024,River Plate-SE,Fernando Pilar,,,normal,RSSSF
+2011-0025,Sergipe,Thiago,,,normal,RSSSF
+2011-0025,Sergipe,Thiago,,,normal,RSSSF
+2011-0026,América-SE,Carlinhos,,,normal,RSSSF
+2011-0026,América-SE,Fernando Baiano,,,normal,RSSSF
+2011-0026,América-SE,Fernando Baiano,,,normal,RSSSF
+2011-0026,América-SE,Roger,,,normal,RSSSF
+2011-0026,Socorrense-SE,Joabio,,,normal,RSSSF
+2011-0027,Guarany-SE,Eliomar,,,normal,RSSSF
+2011-0027,Sergipe,Eanes,,,normal,RSSSF
+2011-0028,Confiança,Bira,,,normal,RSSSF
+2011-0028,Confiança,Róbson Saci,,,normal,RSSSF
+2011-0028,Confiança,Ciro,,,normal,RSSSF
+2011-0028,Confiança,Da Silva,,,normal,RSSSF
+2011-0030,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0030,Itabaiana,Capela,,,normal,RSSSF
+2011-0031,Olímpico-SE,Clériston,,,normal,RSSSF
+2011-0031,Olímpico-SE,Fio,,,normal,RSSSF
+2011-0031,Olímpico-SE,Alex,,,normal,RSSSF
+2011-0031,Olímpico-SE,Vágner,,,normal,RSSSF
+2011-0032,Estanciano,Viola,,,normal,RSSSF
+2011-0032,São Domingos-SE,Shalon,,,normal,RSSSF
+2011-0033,River Plate-SE,Raphael Freitas,,,normal,RSSSF
+2011-0033,América-SE,Rivan,,,normal,RSSSF
+2011-0033,América-SE,Roger,,,normal,RSSSF
+2011-0034,Confiança,Joabio,,,normal,RSSSF
+2011-0035,Confiança,Raulino,,,normal,RSSSF
+2011-0035,River Plate-SE,Éder,,,normal,RSSSF
+2011-0036,América-SE,Roger,,,normal,RSSSF
+2011-0036,Estanciano,Rodrigo,,,normal,RSSSF
+2011-0036,Estanciano,Rael,,,normal,RSSSF
+2011-0036,Estanciano,Rael,,,normal,RSSSF
+2011-0037,Guarany-SE,Eliomar,,,normal,RSSSF
+2011-0037,Guarany-SE,Curel,,,normal,RSSSF
+2011-0037,Guarany-SE,Curel,,,normal,RSSSF
+2011-0037,Socorrense-SE,Seninha,,,normal,RSSSF
+2011-0037,Socorrense-SE,Vando,,,normal,RSSSF
+2011-0038,São Domingos-SE,Romão,,,normal,RSSSF
+2011-0041,Guarany-SE,David,,,normal,RSSSF
+2011-0041,River Plate-SE,Max,,,normal,RSSSF
+2011-0042,São Domingos-SE,Lelê,,,normal,RSSSF
+2011-0042,São Domingos-SE,Lelê,,,normal,RSSSF
+2011-0043,Itabaiana,Mica,,,normal,RSSSF
+2011-0043,Socorrense-SE,Joabio,,,normal,RSSSF
+2011-0043,Socorrense-SE,Guarilha,,,normal,RSSSF
+2011-0045,São Domingos-SE,Lelê,,,normal,RSSSF
+2011-0045,São Domingos-SE,Lelê,,,normal,RSSSF
+2011-0045,São Domingos-SE,Marquinhos,,,normal,RSSSF
+2011-0045,River Plate-SE,Wallace,,,normal,RSSSF
+2011-0046,River Plate-SE,Raphael Freitas,,,normal,RSSSF
+2011-0046,Itabaiana,Tiago Santos,,,normal,RSSSF
+2011-0047,Olímpico-SE,Carlinhos,,,normal,RSSSF
+2011-0048,Guarany-SE,Eliomar,,,normal,RSSSF
+2011-0048,Guarany-SE,Eliomar,,,normal,RSSSF
+2011-0049,Socorrense-SE,Seninha,,,normal,RSSSF
+2011-0050,Sergipe,Maurício,,,normal,RSSSF
+2011-0050,Sergipe,Willian,,,normal,RSSSF
+2011-0050,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0050,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0050,Confiança,Da Silva,,,normal,RSSSF
+2011-0050,Confiança,Da Silva,,,normal,RSSSF
+2011-0050,Confiança,Flamel,,,normal,RSSSF
+2011-0050,Confiança,Tony Maraial,,,normal,RSSSF
+2011-0051,Itabaiana,Denílson,,,normal,RSSSF
+2011-0051,Guarany-SE,David,,,normal,RSSSF
+2011-0052,São Domingos-SE,Shalon,,,normal,RSSSF
+2011-0052,São Domingos-SE,Shalon,,,normal,RSSSF
+2011-0053,Confiança,Júnior Mineiro,,,normal,RSSSF
+2011-0053,Confiança,Diogo,,,normal,RSSSF
+2011-0053,Itabaiana,Capela,,,normal,RSSSF
+2011-0053,Itabaiana,Denílson,,,normal,RSSSF
+2011-0055,São Domingos-SE,Tito,,,normal,RSSSF
+2011-0055,São Domingos-SE,Lelê,,,normal,RSSSF
+2011-0055,Confiança,Júnior Mineiro,,,normal,RSSSF
+2011-0055,Confiança,Leandro Branco,,,normal,RSSSF
+2011-0056,América-SE,Carlinhos,,,normal,RSSSF
+2011-0056,América-SE,Tiago Neiva,,,normal,RSSSF
+2011-0056,América-SE,Cléber,,,normal,RSSSF
+2011-0056,América-SE,Lima,,,normal,RSSSF
+2011-0057,Confiança,Bira,,,normal,RSSSF
+2011-0057,Confiança,Da Silva,,,normal,RSSSF
+2011-0057,América-SE,Cléber,,,normal,RSSSF
+2011-0060,Guarany-SE,Curel,,,normal,RSSSF
+2011-0060,Guarany-SE,Anderson,,,normal,RSSSF
+2011-0060,Confiança,Thiago Dias,,,normal,RSSSF
+2011-0060,Confiança,Eduardo Silva,,,normal,RSSSF
+2011-0061,Guarany-SE,Wilians,,,normal,RSSSF
+2011-0062,América-SE,Luís Cláudio,,,normal,RSSSF
+2011-0062,São Domingos-SE,Tito,,,normal,RSSSF
+2011-0063,São Domingos-SE,Alex,,,normal,RSSSF
+2011-0063,São Domingos-SE,Tito,,,normal,RSSSF
+2011-0063,São Domingos-SE,Lelê,,,normal,RSSSF
+2011-0063,São Domingos-SE,Shalon,,,normal,RSSSF
+2011-0063,Guarany-SE,Bruno,,,normal,RSSSF
+2011-0065,Guarany-SE,Curel,,,normal,RSSSF
+2011-0067,América-SE,Geovane,,,normal,RSSSF
+2011-0067,Confiança,Da Silva,,,normal,RSSSF
+2011-0067,Confiança,Jadílson,,,normal,RSSSF
+2011-0069,Itabaiana,Emerson,,,normal,RSSSF
+2011-0069,Itabaiana,Denilson,,,normal,RSSSF
+2011-0069,Itabaiana,Diego Silva,,,normal,RSSSF
+2011-0069,Itabaiana,Diego Silva,,,normal,RSSSF
+2011-0069,Itabaiana,Diego Silva,,,normal,RSSSF
+2011-0069,Itabaiana,Dinda,,,normal,RSSSF
+2011-0069,América-SE,Luiz Cláudio,,,normal,RSSSF
+2011-0070,Confiança,Júnior Mineiro,,,normal,RSSSF
+2011-0070,Confiança,Da Silva,,,normal,RSSSF
+2011-0070,Confiança,Da Silva,,,normal,RSSSF
+2011-0070,Confiança,Flamel,,,normal,RSSSF
+2011-0070,Confiança,Flamel,,,normal,RSSSF
+2011-0072,Sergipe,Thiago,,,normal,RSSSF
+2011-0072,River Plate-SE,Lucas,,,normal,RSSSF
+2011-0072,River Plate-SE,Wallace,,,normal,RSSSF
+2011-0072,River Plate-SE,Fernando Pilar,,,normal,RSSSF
+2011-0072,River Plate-SE,Raphael Freitas,,,normal,RSSSF
+2011-0072,River Plate-SE,Raphael Freitas,,,normal,RSSSF
+2011-0072,River Plate-SE,Fábio Júnior,,,normal,RSSSF
+2011-0073,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0074,Socorrense-SE,João Alex,,,normal,RSSSF
+2011-0074,Estanciano,Rael,,,normal,RSSSF
+2011-0075,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0075,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0075,Sergipe,Thiago,,,normal,RSSSF
+2011-0076,River Plate-SE,Fábio Júnior,,,normal,RSSSF
+2011-0076,River Plate-SE,Claudinei,,,normal,RSSSF
+2011-0076,River Plate-SE,Da Silva,,,normal,RSSSF
+2011-0076,Olímpico-SE,Marcinho,,,normal,RSSSF
+2011-0077,River Plate-SE,Bibi,,,normal,RSSSF
+2011-0077,River Plate-SE,Claudinei,,,normal,RSSSF
+2011-0078,Estanciano,Romário,,,normal,RSSSF
+2011-0078,Sergipe,Thiago,,,normal,RSSSF
+2011-0079,Olímpico-SE,Marcinho,,,normal,RSSSF
+2011-0080,River Plate-SE,Cristiano Alagoano,,,normal,RSSSF
+2011-0080,Estanciano,Rael,,,normal,RSSSF
+2011-0081,River Plate-SE,Lucas,,,normal,RSSSF
+2011-0081,River Plate-SE,Lucas,,,normal,RSSSF
+2011-0081,River Plate-SE,Raphael Freitas,,,normal,RSSSF
+2011-0081,River Plate-SE,Claudinei,,,normal,RSSSF
+2011-0082,Olímpico-SE,Binho,,,normal,RSSSF
+2011-0082,Olímpico-SE,Fio,,,normal,RSSSF
+2011-0082,Olímpico-SE,Fio,,,normal,RSSSF
+2011-0082,Estanciano,Thiago,,,normal,RSSSF
+2011-0082,Estanciano,Rodrigo,,,normal,RSSSF
+2011-0083,Estanciano,Rodrigo,,,normal,RSSSF
+2011-0083,Estanciano,Rodrigo,,,normal,RSSSF
+2011-0083,Socorrense-SE,Seninha,,,normal,RSSSF
+2011-0084,Sergipe,Thiago,,,normal,RSSSF
+2011-0084,Sergipe,Clériston/OG,,,normal,RSSSF
+2011-0085,Olímpico-SE,João Santos,,,normal,RSSSF
+2011-0085,Olímpico-SE,Binho,,,normal,RSSSF
+2011-0085,River Plate-SE,Bibi,,,normal,RSSSF
+2011-0088,Socorrense-SE,Seninha,,,normal,RSSSF
+2011-0088,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0089,River Plate-SE,Claudinei,,,normal,RSSSF
+2011-0089,River Plate-SE,Claudinei,,,normal,RSSSF
+2011-0089,River Plate-SE,Claudinei,,,normal,RSSSF
+2011-0089,River Plate-SE,Éder,,,normal,RSSSF
+2011-0089,River Plate-SE,Éder,,,normal,RSSSF
+2011-0089,River Plate-SE,Pedrinho,,,normal,RSSSF
+2011-0090,Socorrense-SE,Seninha,,,normal,RSSSF
+2011-0090,Socorrense-SE,Alex Júnior,,,normal,RSSSF
+2011-0090,Socorrense-SE,Elielton,,,normal,RSSSF
+2011-0090,Olímpico-SE,Fio,,,normal,RSSSF
+2011-0091,Guarany-SE,Curel,,,normal,RSSSF
+2011-0091,River Plate-SE,Bebeto Oliveira,,,normal,RSSSF
+2011-0092,Socorrense-SE,Alex Júnior,,,normal,RSSSF
+2011-0093,River Plate-SE,Raphael Freitas,,,normal,RSSSF
+2011-0095,São Domingos-SE,Shalon,,,normal,RSSSF
+2011-0096,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0096,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0096,Sergipe,Thiago,,,normal,RSSSF
+2011-0096,Confiança,Roberto,,,normal,RSSSF
+2011-0096,Confiança,Roberto,,,normal,RSSSF
+2011-0097,Confiança,Júnior Mineiro,,,normal,RSSSF
+2011-0097,Sergipe,Rafael Grampola,,,normal,RSSSF
+2011-0097,Sergipe,Thiago,,,normal,RSSSF
+2011-0098,River Plate-SE,Almir Sergipe,,,normal,RSSSF
+2011-0098,São Domingos-SE,Lelê,,,normal,RSSSF
+2011-0099,River Plate-SE,Raphael Freitas,,,normal,RSSSF
+2011-0099,River Plate-SE,Bibi,,,normal,RSSSF
+2011-0099,São Domingos-SE,Ivan,,,normal,RSSSF
+2011-0099,São Domingos-SE,Tito,,,normal,RSSSF
+2011-0100,São Domingos-SE,Lelê,,,normal,RSSSF
+2011-0100,River Plate-SE,Bebeto Oliveira,,,normal,RSSSF
+2011-0101,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2011-0101,São Domingos-SE,Tito,,,normal,RSSSF
+2011-0102,Sergipe,Thiago,,,normal,RSSSF
+2011-0102,São Domingos-SE,André Saúde,,,normal,RSSSF
+2011-0102,São Domingos-SE,André Saúde,,,normal,RSSSF
+2011-0102,São Domingos-SE,Fernandinho,,,normal,RSSSF
+2011-0103,River Plate-SE,Fábio Júnior,,,normal,RSSSF
+2011-0103,River Plate-SE,Fábio Júnior,,,normal,RSSSF
+2011-0103,River Plate-SE,Cristiano Alagoano,,,normal,RSSSF
+2011-0104,São Domingos-SE,Nivaldo,,,normal,RSSSF
+2011-0104,River Plate-SE,Argus,,,normal,RSSSF
+2013-0084,River Plate-SE,Pedrinho,15,,normal,RSSSF
+2013-0084,Socorrense-SE,Vando,36,,normal,RSSSF
+2013-0084,Socorrense-SE,Vando,80,,normal,RSSSF
+2013-0085,Boca Júnior-SE,Mano,44,,normal,RSSSF
+2013-0085,Boca Júnior-SE,Osvaldo,83,,normal,RSSSF
+2013-0085,Boca Júnior-SE,Douglas,90,,normal,RSSSF
+2013-0086,Estanciano,Clóvis,13,,normal,RSSSF
+2013-0086,Estanciano,Tiago,53,,normal,RSSSF
+2013-0086,Estanciano,Marcel,87,,normal,RSSSF
+2013-0087,Sergipe,Deivid,5,,normal,RSSSF
+2013-0088,Itabaiana,Wilson Júnior,55,,normal,RSSSF
+2013-0089,Confiança,Wallace,7,,normal,RSSSF
+2013-0090,Olímpico-SE,Danilo,71,,normal,RSSSF
+2013-0090,Olímpico-SE,Eydson,83,,normal,RSSSF
+2013-0090,River Plate-SE,Leandro Kivel,66,,normal,RSSSF
+2013-0090,River Plate-SE,Leandro Kivel,80,,normal,RSSSF
+2013-0090,River Plate-SE,Mizael,66,,normal,RSSSF
+2013-0090,River Plate-SE,Marcelinho,90,2,normal,RSSSF
+2013-0091,Itabaiana,Gilmar Alagoano,62,,normal,RSSSF
+2013-0091,Lagarto,Wellington,28,,normal,RSSSF
+2013-0092,Estanciano,Clóvis,22,,normal,RSSSF
+2013-0092,Estanciano,Brasinha,29,,normal,RSSSF
+2013-0092,América-SE,Magal,45,,normal,RSSSF
+2013-0093,Sergipe,Lucão,14,,normal,RSSSF
+2013-0093,Sergipe,Rafael,19,,normal,RSSSF
+2013-0093,Sergipe,Deicid,38,,penalti,RSSSF
+2013-0093,Sergipe,Fabinho Cambalhota,87,,normal,RSSSF
+2013-0093,Boca Júnior-SE,Osvaldo,48,,normal,RSSSF
+2013-0094,Itabaiana,Júnior Santos,39,,normal,RSSSF
+2013-0094,Itabaiana,Carlos Alberto,43,,penalti,RSSSF
+2013-0094,Estanciano,Shalon,16,,normal,RSSSF
+2013-0094,Estanciano,Tiago,28,,normal,RSSSF
+2013-0094,Estanciano,Clóvis,44,,normal,RSSSF
+2013-0095,América-SE,Felipe,13,,normal,RSSSF
+2013-0095,Itabaiana,Carlos Alberto,44,,penalti,RSSSF
+2013-0095,Itabaiana,Carlos Alberto,55,,penalti,RSSSF
+2013-0095,Itabaiana,Deivid,85,,penalti,RSSSF
+2013-0096,River Plate-SE,Bibi,68,,penalti,RSSSF
+2013-0096,River Plate-SE,Leandro Kivel,90,2,normal,RSSSF
+2013-0096,Boca Júnior-SE,Osvaldo,63,,normal,RSSSF
+2013-0097,Confiança,Augusto,90,4,normal,RSSSF
+2013-0099,Estanciano,Renan,66,,normal,RSSSF
+2013-0102,Sergipe,Lucão,36,,normal,RSSSF
+2013-0102,Sergipe,Lucão,67,,normal,RSSSF
+2013-0102,River Plate-SE,Lelê,24,,normal,RSSSF
+2013-0102,River Plate-SE,Bibi,39,,normal,RSSSF
+2013-0104,River Plate-SE,Augusto,49,,normal,RSSSF
+2013-0104,Confiança,Oliveira,2,,normal,RSSSF
+2013-0104,Confiança,Leandro Kivel,64,,normal,RSSSF
+2013-0105,Itabaiana,Wilson Júnior,5,,normal,RSSSF
+2013-0105,Sergipe,Rafael,25,,normal,RSSSF
+2013-0106,Lagarto,André Cabeça,30,,normal,RSSSF
+2013-0109,Boca Júnior-SE,Osvaldo,2,,normal,RSSSF
+2013-0109,Boca Júnior-SE,Anderson,17,,normal,RSSSF
+2013-0109,Boca Júnior-SE,Jeferson,65,,normal,RSSSF
+2013-0109,Boca Júnior-SE,Douglas,67,,normal,RSSSF
+2013-0109,América-SE,Magal,41,,normal,RSSSF
+2013-0109,América-SE,Magal,80,,normal,RSSSF
+2013-0109,América-SE,Magal,85,,normal,RSSSF
+2013-0111,Sergipe,Rafael,56,,normal,RSSSF
+2013-0112,River Plate-SE,Éverton,45,,falta,RSSSF
+2013-0112,River Plate-SE,Leandro Kivel,52,,normal,RSSSF
+2013-0112,Lagarto,Wellington,81,,normal,RSSSF
+2013-0113,Socorrense-SE,Saci,20,,normal,RSSSF
+2013-0113,Socorrense-SE,Pedro Miguel,30,,normal,RSSSF
+2013-0113,Socorrense-SE,Luciano Baiano,35,,normal,RSSSF
+2013-0113,Itabaiana,André Nunes,44,,normal,RSSSF
+2013-0114,Estanciano,Gabriel Apolo,90,1,normal,RSSSF
+2013-0115,América-SE,Magal,80,,normal,RSSSF
+2013-0115,River Plate-SE,Bibi,16,,normal,RSSSF
+2013-0115,River Plate-SE,Bira,25,,normal,RSSSF
+2013-0115,River Plate-SE,Leandro Kivel,43,,normal,RSSSF
+2013-0115,River Plate-SE,Leandro Kivel,58,,normal,RSSSF
+2013-0115,River Plate-SE,Éverton,65,,normal,RSSSF
+2013-0115,River Plate-SE,Gabriel Apolo,90,1,normal,RSSSF
+2013-0116,Olímpico-SE,Carlinhos,55,,normal,RSSSF
+2013-0117,Sergipe,Pirambu,88,,normal,RSSSF
+2013-0117,Sergipe,Pirambu,90,,normal,RSSSF
+2013-0118,Lagarto,Elton,85,,normal,RSSSF
+2013-0119,Confiança,Angelo,23,,normal,RSSSF
+2013-0119,Confiança,Da Silva,35,,normal,RSSSF
+2013-0119,River Plate-SE,Bibi,58,,penalti,RSSSF
+2013-0120,Estanciano,Clóvis,38,,normal,RSSSF
+2013-0120,Sergipe,Rafael,48,,normal,RSSSF
+2013-0120,Sergipe,Fernando Pillar,55,,normal,RSSSF
+2013-0121,River Plate-SE,Lelê,6,,normal,RSSSF
+2013-0121,River Plate-SE,Claudinei,48,,normal,RSSSF
+2013-0121,Confiança,Diego Neves,37,,normal,RSSSF
+2013-0122,Sergipe,Lucão,51,,normal,RSSSF
+2013-0124,Sergipe,Lucão,1,,normal,RSSSF
+2013-0124,Sergipe,Fabinho Cambalhota,26,,normal,RSSSF
+2013-0124,Sergipe,Carlinhos,90,1,normal,RSSSF
+2013-0124,River Plate-SE,Leandro Kivel,49,,normal,RSSSF
+2013-0124,River Plate-SE,Leandro Kivel,77,,normal,RSSSF
+2014-0001,Canindé,Jean,71,,normal,RSSSF
+2014-0003,Estanciano,Cristiano Alagoano,12,,normal,RSSSF
+2014-0003,Estanciano,Cristiano Alagoano,65,,normal,RSSSF
+2014-0003,Amadense,Diguinho,63,,normal,RSSSF
+2014-0004,Itabaiana,Jajá,18,,normal,RSSSF
+2014-0004,Coritiba-SE,Diego Lima,74,,contra,RSSSF
+2014-0004,Coritiba-SE,Curel,24,,normal,RSSSF
+2014-0004,Coritiba-SE,Batata,61,,normal,RSSSF
+2014-0005,Socorrense-SE,Diego Padilha,21,,contra,RSSSF
+2014-0006,Coritiba-SE,Naldinho,,,normal,RSSSF
+2014-0007,Amadense,Adílson,90,1,normal,RSSSF
+2014-0007,Lagarto,Nadson,80,,normal,RSSSF
+2014-0010,Estanciano,Cristiano Alagoano,79,,normal,RSSSF
+2014-0011,Coritiba-SE,Curel,54,,normal,RSSSF
+2014-0011,Socorrense-SE,Carlos Alberto,70,,contra,RSSSF
+2014-0011,Socorrense-SE,Saci,31,,normal,RSSSF
+2014-0012,Canindé,Eto,19,,normal,RSSSF
+2014-0012,Itabaiana,Jajá,3,,normal,RSSSF
+2014-0012,Itabaiana,Marquinhos,31,,normal,RSSSF
+2014-0012,Itabaiana,Da Silva,52,,normal,RSSSF
+2014-0013,Socorrense-SE,Sandro Miguel,,,normal,RSSSF
+2014-0013,Coritiba-SE,Agnaldo,,,normal,RSSSF
+2014-0014,Estanciano,Danyel,25,,normal,RSSSF
+2014-0014,Estanciano,Vitor,50,,normal,RSSSF
+2014-0014,Lagarto,Nadson,26,,normal,RSSSF
+2014-0015,Itabaiana,Igor,21,,normal,RSSSF
+2014-0015,Itabaiana,Igor,34,,normal,RSSSF
+2014-0015,Itabaiana,Jajá,64,,normal,RSSSF
+2014-0015,Canindé,Jean,65,,normal,RSSSF
+2014-0019,Lagarto,Anderson,58,,normal,RSSSF
+2014-0019,Amadense,Breno,90,,normal,RSSSF
+2014-0020,Canindé,Noah,,,normal,RSSSF
+2014-0020,Canindé,Gil,,,normal,RSSSF
+2014-0020,Coritiba-SE,Curel,,,normal,RSSSF
+2014-0020,Coritiba-SE,Wesley,,,normal,RSSSF
+2014-0020,Coritiba-SE,Josimar,,,normal,RSSSF
+2014-0023,Itabaiana,Fabinho Recife,14,,normal,RSSSF
+2014-0023,Itabaiana,Jajá,40,,normal,RSSSF
+2014-0023,Itabaiana,Roni,46,,normal,RSSSF
+2014-0023,Itabaiana,Igor,88,,normal,RSSSF
+2014-0025,Amadense,Carlinhos,37,,normal,RSSSF
+2014-0025,Amadense,Luan,69,,normal,RSSSF
+2014-0026,Itabaiana,Fabinho Recife,1,,normal,RSSSF
+2014-0026,Itabaiana,Almir Sergipe,65,,normal,RSSSF
+2014-0026,Itabaiana,Jajá,89,,normal,RSSSF
+2014-0027,Amadense,Diego,65,,normal,RSSSF
+2014-0028,Amadense,Breno,69,,normal,RSSSF
+2014-0028,Amadense,Luan,77,,normal,RSSSF
+2014-0028,Itabaiana,Da Silva,8,,normal,RSSSF
+2014-0028,Itabaiana,Da Silva,74,,normal,RSSSF
+2014-0029,Sergipe,Clóves,45,4,normal,RSSSF
+2014-0030,Itabaiana,Lelê,32,,normal,RSSSF
+2014-0030,Itabaiana,Da Silva,35,,normal,RSSSF
+2014-0031,Estanciano,Cristiano Alagoano,44,,normal,RSSSF
+2014-0031,Estanciano,Arlei,57,,normal,RSSSF
+2014-0031,Amadense,Adílson,76,,normal,RSSSF
+2014-0032,Coritiba-SE,Diogo,10,,normal,RSSSF
+2014-0032,Coritiba-SE,Leandro,21,,normal,RSSSF
+2014-0032,Lagarto,Nadson,71,,normal,RSSSF
+2014-0032,Lagarto,Nadson,84,,normal,RSSSF
+2014-0034,Coritiba-SE,Carlos,20,,normal,RSSSF
+2014-0035,Confiança,Leandro Kivel,38,,normal,RSSSF
+2014-0037,Lagarto,Nilson Sergipano,47,,normal,RSSSF
+2014-0037,Canindé,Jean,51,,normal,RSSSF
+2014-0037,Canindé,Noah,59,,normal,RSSSF
+2014-0038,Itabaiana,Alex Júnior,90,,normal,RSSSF
+2014-0038,Sergipe,Leozinho,64,,normal,RSSSF
+2014-0038,Sergipe,Leozinho,88,,normal,RSSSF
+2014-0038,Sergipe,João Paulo,72,,normal,RSSSF
+2014-0038,Sergipe,Rafael,90,1,normal,RSSSF
+2014-0039,Sergipe,Clóves,65,,normal,RSSSF
+2014-0039,Sergipe,Pirambu,75,,normal,RSSSF
+2014-0040,Estanciano,Cristiano Alagoano,,,normal,RSSSF
+2014-0041,Lagarto,Nadson,13,,normal,RSSSF
+2014-0042,Confiança,Leandro Kivel,2,,normal,RSSSF
+2014-0044,Itabaiana,Carlos Henrique,23,,normal,RSSSF
+2014-0044,Itabaiana,Carlos Henrique,65,,normal,RSSSF
+2014-0044,Coritiba-SE,Maicon,81,,normal,RSSSF
+2014-0045,Confiança,Bibi,34,,penalti,RSSSF
+2014-0045,Confiança,Leandro Kivel,70,,normal,RSSSF
+2014-0045,Lagarto,Nadson,10,,normal,RSSSF
+2014-0045,Lagarto,Nilson Sergipano,59,,normal,RSSSF
+2014-0046,Canindé,Jean,40,,penalti,RSSSF
+2014-0046,Canindé,Jean,90,,penalti,RSSSF
+2014-0046,Estanciano,Deivid,45,,normal,RSSSF
+2014-0046,Estanciano,Ismar,85,,normal,RSSSF
+2014-0046,Estanciano,Cristiano Alagoano,88,,normal,RSSSF
+2014-0048,Amadense,Luan,33,,normal,RSSSF
+2014-0049,Socorrense-SE,Saci,44,,normal,RSSSF
+2014-0050,Estanciano,Johnny,14,,normal,RSSSF
+2014-0050,Itabaiana,Laio,90,,normal,RSSSF
+2014-0051,Sergipe,Pirambu,5,,normal,RSSSF
+2014-0051,Sergipe,João Paulo,24,,normal,RSSSF
+2014-0051,Sergipe,João Paulo,51,,normal,RSSSF
+2014-0051,Sergipe,Rodrigo,65,,normal,RSSSF
+2014-0051,Sergipe,Rodrigo,88,,normal,RSSSF
+2014-0051,Sergipe,Rafael,73,,normal,RSSSF
+2014-0051,Sergipe,Naôh,87,,normal,RSSSF
+2014-0053,Socorrense-SE,Jorginho,21,,normal,RSSSF
+2014-0053,Amadense,Anselmo,8,,normal,RSSSF
+2014-0054,Itabaiana,Laio,19,,normal,RSSSF
+2014-0054,Itabaiana,Nílton,64,,normal,RSSSF
+2014-0055,Estanciano,Cristiano Alagoano,12,,normal,RSSSF
+2014-0055,Estanciano,Cristiano Alagoano,62,,normal,RSSSF
+2014-0055,Estanciano,Cristiano Alagoano,77,,normal,RSSSF
+2014-0055,Coritiba-SE,Leandro,13,,normal,RSSSF
+2014-0056,Canindé,Leandro,45,,normal,RSSSF
+2014-0056,Canindé,Jean,71,,normal,RSSSF
+2014-0056,Socorrense-SE,Binho,59,,normal,RSSSF
+2014-0056,Socorrense-SE,Jorginho,90,3,normal,RSSSF
+2014-0058,Sergipe,Jônatas,57,,normal,RSSSF
+2014-0058,Confiança,Leandro Kivel,29,,normal,RSSSF
+2014-0058,Confiança,Leandro Kivel,61,,normal,RSSSF
+2014-0058,Confiança,Leandro Kivel,82,,normal,RSSSF
+2014-0059,Socorrense-SE,Denisson,62,,normal,RSSSF
+2014-0061,Lagarto,Nilson Sergipano,39,,normal,RSSSF
+2014-0061,Estanciano,Alex Santos,68,,normal,RSSSF
+2014-0061,Estanciano,Ismar,90,3,normal,RSSSF
+2014-0062,Amadense,Janderson,27,,normal,RSSSF
+2014-0062,Sergipe,Naôh,60,,normal,RSSSF
+2014-0063,Confiança,Vinícius,8,,normal,RSSSF
+2014-0063,Confiança,Leandro Kivel,39,,normal,RSSSF
+2014-0063,Confiança,Bibi,51,,normal,RSSSF
+2014-0063,Confiança,Fábio Junior,88,,normal,RSSSF
+2014-0063,Canindé,Bruno,29,,normal,RSSSF
+2014-0064,Itabaiana,Samuel,23,,normal,RSSSF
+2014-0064,Itabaiana,Laio,65,,normal,RSSSF
+2014-0065,Sergipe,Magno,45,2,normal,RSSSF
+2014-0065,Estanciano,Cristiano Alagoano,60,,normal,RSSSF
+2014-0066,Socorrense-SE,Orobó,22,,normal,RSSSF
+2014-0066,Socorrense-SE,Orobó,77,,normal,RSSSF
+2014-0066,Socorrense-SE,Cleiton,79,,normal,RSSSF
+2014-0066,Socorrense-SE,Alex,82,,normal,RSSSF
+2014-0066,Confiança,Marcelinho,62,,normal,RSSSF
+2014-0066,Confiança,Fábio Junior,86,,normal,RSSSF
+2014-0069,Confiança,Raulino,26,,normal,RSSSF
+2014-0069,Confiança,Leandro Kivel,74,,normal,RSSSF
+2014-0070,Lagarto,Nadson,34,,normal,RSSSF
+2014-0072,Amadense,Luan,13,,normal,RSSSF
+2014-0072,Amadense,Diego,15,,normal,RSSSF
+2014-0072,Amadense,Diego,64,,normal,RSSSF
+2014-0072,Canindé,Jean,78,,normal,RSSSF
+2014-0073,Sergipe,Naôh,18,,normal,RSSSF
+2014-0073,Sergipe,Rafinha,72,,normal,RSSSF
+2014-0073,Sergipe,Jônatas,90,1,normal,RSSSF
+2014-0075,Coritiba-SE,Curel,,,normal,RSSSF
+2014-0076,Amadense,Ilsinho,,,normal,RSSSF
+2014-0076,Estanciano,Cristiano Alagoano,,,normal,RSSSF
+2014-0076,Estanciano,Oliveira,,,normal,RSSSF
+2014-0077,Socorrense-SE,Denisson,7,,normal,RSSSF
+2014-0077,Sergipe,João Paulo,2,,penalti,RSSSF
+2014-0077,Sergipe,?,,,normal,RSSSF
+2014-0077,Sergipe,Jônatas,53,,normal,RSSSF
+2014-0078,Itabaiana,Jajá,52,,normal,RSSSF
+2014-0078,Canindé,Jean,45,1,penalti,RSSSF
+2014-0078,Canindé,Jean,70,,normal,RSSSF
+2014-0079,Canindé,Jean,40,,normal,RSSSF
+2014-0079,Lagarto,Índio,50,,normal,RSSSF
+2014-0080,Coritiba-SE,Curel,,,normal,RSSSF
+2014-0080,Coritiba-SE,Curel,,,normal,RSSSF
+2014-0080,Coritiba-SE,Carlos André,,,normal,RSSSF
+2014-0080,Amadense,Adílson,42,,normal,RSSSF
+2014-0081,Estanciano,Cristiano Alagoano,51,,normal,RSSSF
+2014-0081,Estanciano,Alex Abreu,73,,normal,RSSSF
+2014-0081,Confiança,Wallace Pernambucano,67,,normal,RSSSF
+2014-0081,Confiança,Thiago Santos,81,,normal,RSSSF
+2014-0081,Confiança,Thiago Santos,90,1,normal,RSSSF
+2014-0083,Sergipe,Rafinha,67,,normal,RSSSF
+2014-0083,Sergipe,Edinho,75,,normal,RSSSF
+2014-0083,Itabaiana,Lelê,7,,normal,RSSSF
+2014-0084,Confiança,Everton,4,,normal,RSSSF
+2014-0084,Confiança,Geraldo,7,,penalti,RSSSF
+2014-0084,Confiança,Leandro Kivel,83,,normal,RSSSF
+2014-0086,Sergipe,Clóves,86,,normal,RSSSF
+2014-0087,Socorrense-SE,Denisson,,,normal,RSSSF
+2014-0087,Socorrense-SE,Adan,,,normal,RSSSF
+2014-0087,Socorrense-SE,Orobó,,,normal,RSSSF
+2014-0087,Estanciano,Vovô,,,normal,RSSSF
+2014-0088,Amadense,Luan,,,normal,RSSSF
+2014-0088,Amadense,Ilsinho,,,normal,RSSSF
+2014-0088,Lagarto,Kucimar,,,normal,RSSSF
+2014-0088,Lagarto,Dedeco,,,normal,RSSSF
+2014-0090,Lagarto,Rony,25,,normal,RSSSF
+2014-0090,Confiança,Glauber,18,,normal,RSSSF
+2014-0091,Estanciano,Neidson,12,,normal,RSSSF
+2014-0091,Estanciano,Cristiano Alagoano,21,,normal,RSSSF
+2014-0091,Estanciano,?,,,normal,RSSSF
+2014-0091,Estanciano,Marcel,81,,normal,RSSSF
+2014-0091,Canindé,Souza,2,,normal,RSSSF
+2014-0091,Canindé,Jean,65,,normal,RSSSF
+2014-0091,Canindé,Noah,70,,normal,RSSSF
+2014-0093,Itabaiana,Jajá,9,,normal,RSSSF
+2014-0093,Itabaiana,Lelê,73,,normal,RSSSF
+2014-0094,Confiança,Wallace Pernambucano,46,,normal,RSSSF
+2014-0094,Confiança,Geraldo,54,,normal,RSSSF
+2014-0094,Confiança,Alvinho,81,,normal,RSSSF
+2014-0094,Amadense,Chiquinho,83,,normal,RSSSF
+2014-0095,Estanciano,Marcel,13,,normal,RSSSF
+2014-0095,Estanciano,Luis Paulo,80,,normal,RSSSF
+2014-0097,Socorrense-SE,Binho,25,,normal,RSSSF
+2014-0097,Socorrense-SE,Henrique,42,,normal,RSSSF
+2014-0097,Socorrense-SE,Jorginho,63,,penalti,RSSSF
+2014-0097,Coritiba-SE,Curel,,,normal,RSSSF
+2014-0098,Sergipe,João Paulo,20,,normal,RSSSF
+2014-0098,Sergipe,Ebinho,46,,normal,RSSSF
+2014-0098,Sergipe,Jônatas,58,,normal,RSSSF
+2014-0098,Lagarto,Nilson Sergipano,18,,normal,RSSSF
+2014-0098,Lagarto,Nilson Sergipano,63,,normal,RSSSF
+2014-0098,Lagarto,Jussimar,37,,normal,RSSSF
+2014-0099,Estanciano,Cristiano Alagoano,1,,normal,RSSSF
+2014-0100,Lagarto,Walter,20,,normal,RSSSF
+2014-0102,Confiança,Everton,32,,normal,RSSSF
+2014-0102,Confiança,Everton,70,,normal,RSSSF
+2014-0102,Sergipe,Rafael,,,normal,RSSSF
+2014-0104,Itabaiana,Jajá,28,,normal,RSSSF
+2014-0104,Itabaiana,Jajá,87,,normal,RSSSF
+2014-0105,Sergipe,Lelo,15,,normal,RSSSF
+2014-0105,Sergipe,Jônatas,35,,normal,RSSSF
+2014-0105,Sergipe,Rodrigo,39,,normal,RSSSF
+2014-0105,Sergipe,Rafael,67,,normal,RSSSF
+2014-0106,Estanciano,Vitor,,,normal,RSSSF
+2014-0106,Estanciano,Cristiano Alagoano,37,,normal,RSSSF
+2014-0106,Lagarto,Pedrinho,84,,normal,RSSSF
+2014-0107,Canindé,Jean,,,normal,RSSSF
+2014-0107,Canindé,Noah,,,normal,RSSSF
+2014-0107,Confiança,Leandro Kivel,19,,normal,RSSSF
+2014-0107,Confiança,Leandro Kivel,90,,normal,RSSSF
+2014-0107,Confiança,Henrique,45,,normal,RSSSF
+2014-0107,Confiança,Wallace Pernambucano,59,,normal,RSSSF
+2014-0107,Confiança,Everton,69,,normal,RSSSF
+2014-0107,Confiança,Joelton,88,,normal,RSSSF
+2014-0109,Coritiba-SE,Leandro,29,,normal,RSSSF
+2014-0109,Coritiba-SE,Leandro,50,,normal,RSSSF
+2014-0109,Coritiba-SE,Carlos André,75,,normal,RSSSF
+2014-0111,Amadense,Welton,7,,normal,RSSSF
+2014-0111,Amadense,Rhuan,12,,normal,RSSSF
+2014-0111,Itabaiana,Daniel Tavares,56,,normal,RSSSF
+2014-0112,Sergipe,João Paulo,27,,normal,RSSSF
+2014-0112,Sergipe,Ebinho,60,,normal,RSSSF
+2014-0112,Sergipe,Rafinha,70,,normal,RSSSF
+2014-0112,Sergipe,Rafael,82,,normal,RSSSF
+2014-0113,Confiança,Wallace Pernambucano,66,,normal,RSSSF
+2014-0113,Confiança,Bibi,87,,normal,RSSSF
+2014-0115,Sergipe,Rafael,48,,normal,RSSSF
+2014-0115,Sergipe,Rafinha,58,,normal,RSSSF
+2014-0116,Canindé,Jean,40,,normal,RSSSF
+2014-0116,Canindé,Jean,65,,normal,RSSSF
+2014-0116,Canindé,Jean,82,,normal,RSSSF
+2014-0117,Socorrense-SE,Jorginho,12,,normal,RSSSF
+2014-0117,Socorrense-SE,Orobó,52,,normal,RSSSF
+2014-0117,Lagarto,Cleiton,8,,normal,RSSSF
+2014-0118,Itabaiana,Celso,20,,normal,RSSSF
+2014-0118,Itabaiana,Daniel Tavares,62,,normal,RSSSF
+2014-0118,Confiança,Alvinho,3,,normal,RSSSF
+2014-0119,Estanciano,Luis Paulo,71,,normal,RSSSF
+2014-0119,Estanciano,Marcel,85,,normal,RSSSF
+2014-0120,Socorrense-SE,Saci,82,,normal,RSSSF
+2014-0120,Sergipe,Edinho,46,,normal,RSSSF
+2014-0121,Confiança,Leandro Kivel,7,,normal,RSSSF
+2014-0121,Confiança,Leandro Kivel,90,,normal,RSSSF
+2014-0121,Confiança,Thiago Santos,76,,normal,RSSSF
+2014-0121,Estanciano,Marcel,16,,normal,RSSSF
+2014-0122,Sergipe,Rafael,18,,normal,RSSSF
+2014-0122,Socorrense-SE,Orobó,6,,normal,RSSSF
+2014-0122,Socorrense-SE,Binho,82,,normal,RSSSF
+2014-0123,Confiança,Geraldo,5,,normal,RSSSF
+2014-0123,Confiança,Leandro Kivel,90,3,normal,RSSSF
+2014-0124,Confiança,Leandro Kivel,26,,normal,RSSSF
+2014-0124,Confiança,Geraldo,36,,normal,RSSSF
+2014-0124,Socorrense-SE,Orobó,79,,normal,RSSSF
+2015-0001,Estanciano,"Murilo ""Caça-Rato""",,,normal,RSSSF
+2015-0001,Estanciano,Makelelê,,,normal,RSSSF
+2015-0001,Coritiba-SE,Agnaldo,,,normal,RSSSF
+2015-0002,Sergipe,Diego Neves,,,normal,RSSSF
+2015-0003,Confiança,Leandro Kível,,,normal,RSSSF
+2015-0004,Boca Júnior-SE,Osvaldo,,,normal,RSSSF
+2015-0004,Boca Júnior-SE,Warley,,,normal,RSSSF
+2015-0004,Estanciano,Leandrinho,,,normal,RSSSF
+2015-0004,Estanciano,Damião,,,normal,RSSSF
+2015-0005,Confiança,Heverton,,,normal,RSSSF
+2015-0007,Socorrense-SE,Orobó,,,normal,RSSSF
+2015-0007,Socorrense-SE,Júnior Bahia,,,normal,RSSSF
+2015-0009,Confiança,Bibi,,,normal,RSSSF
+2015-0009,Confiança,Arouca-og,,,normal,RSSSF
+2015-0009,Confiança,Jean,,,normal,RSSSF
+2015-0009,Confiança,Renan Pimenta,,,normal,RSSSF
+2015-0010,Lagarto,Anselmo,,,normal,RSSSF
+2015-0011,Coritiba-SE,Agnaldo,,,normal,RSSSF
+2015-0011,Itabaiana,Alexandre,,,normal,RSSSF
+2015-0011,Itabaiana,Kako,,,normal,RSSSF
+2015-0011,Itabaiana,"Patrick ""Branco""",,,normal,RSSSF
+2015-0012,Sergipe,Diego Neves,,,normal,RSSSF
+2015-0012,Confiança,Bibi,,,normal,RSSSF
+2015-0013,Coritiba-SE,Pavio,,,normal,RSSSF
+2015-0013,Boquinhense,Diego Renato,,,normal,RSSSF
+2015-0013,Boquinhense,Diego Renato,,,normal,RSSSF
+2015-0013,Boquinhense,Nilson Júnior,,,normal,RSSSF
+2015-0013,Boquinhense,Adriano,,,normal,RSSSF
+2015-0014,Boquinhense,Gil,,,normal,RSSSF
+2015-0014,Lagarto,Nivaldo,,,normal,RSSSF
+2015-0015,Estanciano,Rodrigues,,,normal,RSSSF
+2015-0015,Sergipe,Diego Neves,,,normal,RSSSF
+2015-0016,Itabaiana,"Patrick ""Branco""",,,normal,RSSSF
+2015-0016,Itabaiana,Kako,,,normal,RSSSF
+2015-0016,Boca Júnior-SE,Warley,,,normal,RSSSF
+2015-0017,Confiança,Rafael Magalhães,,,normal,RSSSF
+2015-0017,Socorrense-SE,Dácio,,,normal,RSSSF
+2015-0018,Socorrense-SE,Cláudio Baiano,,,normal,RSSSF
+2015-0019,Boca Júnior-SE,João,,,normal,RSSSF
+2015-0019,Confiança,Rafael Magalhães,,,normal,RSSSF
+2015-0019,Confiança,Bibi,,,normal,RSSSF
+2015-0019,Confiança,Jean,,,normal,RSSSF
+2015-0020,Socorrense-SE,Orobó,,,normal,RSSSF
+2015-0021,Sergipe,Diego Neves,,,normal,RSSSF
+2015-0021,Itabaiana,Renan Dias,,,normal,RSSSF
+2015-0022,Estanciano,Rodrigues,,,normal,RSSSF
+2015-0022,Estanciano,Da Silva,,,normal,RSSSF
+2015-0023,Boquinhense,Diego Renato,,,normal,RSSSF
+2015-0023,Boquinhense,Mateus,,,normal,RSSSF
+2015-0023,Sergipe,Bruno Santos,,,normal,RSSSF
+2015-0024,Boquinhense,Nilson Júnior,,,normal,RSSSF
+2015-0025,Estanciano,Da Silva,,,normal,RSSSF
+2015-0025,Estanciano,Da Silva,,,normal,RSSSF
+2015-0025,Estanciano,Damião,,,normal,RSSSF
+2015-0025,Estanciano,Marcelo,,,normal,RSSSF
+2015-0025,Boca Júnior-SE,Erasmo,,,normal,RSSSF
+2015-0025,Boca Júnior-SE,Arouca,,,normal,RSSSF
+2015-0026,Lagarto,Leno,,,normal,RSSSF
+2015-0027,Itabaiana,Kako,,,normal,RSSSF
+2015-0027,Itabaiana,"Patrick ""Branco""",,,normal,RSSSF
+2015-0028,Boca Júnior-SE,Warlei,,,normal,RSSSF
+2015-0028,Boca Júnior-SE,João Willian,,,normal,RSSSF
+2015-0028,Boquinhense,Nilson Júnior,,,normal,RSSSF
+2015-0029,Lagarto,Xande,,,normal,RSSSF
+2015-0030,Sergipe,Diego Neves,,,normal,RSSSF
+2015-0030,Sergipe,Jonathan,,,normal,RSSSF
+2015-0030,Boquinhense,Diego Renato,,,normal,RSSSF
+2015-0030,Boquinhense,Matheus,,,normal,RSSSF
+2015-0031,Estanciano,Bacó,,,normal,RSSSF
+2015-0031,Estanciano,Rodrigues,,,normal,RSSSF
+2015-0031,Estanciano,Da Silva,,,normal,RSSSF
+2015-0032,Coritiba-SE,Agnaldo,,,normal,RSSSF
+2015-0032,Confiança,Leandro Kível,,,normal,RSSSF
+2015-0032,Confiança,Leandro Kível,,,normal,RSSSF
+2015-0034,Estanciano,Da Silva,,,normal,RSSSF
+2015-0034,Lagarto,Xande,,,normal,RSSSF
+2015-0035,Itabaiana,Carlos Henrique,,,normal,RSSSF
+2015-0035,Itabaiana,Kako,,,normal,RSSSF
+2015-0035,Itabaiana,Renan,,,normal,RSSSF
+2015-0035,Itabaiana,"Patrick ""Branco""",,,normal,RSSSF
+2015-0036,Confiança,Wallace Pernambucano,,,normal,RSSSF
+2015-0036,Confiança,Everton,,,normal,RSSSF
+2015-0036,Sergipe,Rafinha,,,normal,RSSSF
+2015-0036,Sergipe,Diego Neves,,,normal,RSSSF
+2015-0037,Amadense,Marabá,,,normal,RSSSF
+2015-0037,Lagarto,Alex,,,normal,RSSSF
+2015-0037,Lagarto,Carlinhos,,,normal,RSSSF
+2015-0038,Sergipe,Diego Neves,,,normal,RSSSF
+2015-0038,Sergipe,Rafinha,,,normal,RSSSF
+2015-0038,Amadense,Marcos Bahia,,,normal,RSSSF
+2015-0039,Amadense,Paulo Henrique,,,normal,RSSSF
+2015-0040,Socorrense-SE,Ailton,,,normal,RSSSF
+2015-0040,Socorrense-SE,Joelton,,,normal,RSSSF
+2015-0041,Amadense,Mikimba,,,normal,RSSSF
+2015-0041,Amadense,Rafael Franciscatti,,,normal,RSSSF
+2015-0041,Amadense,Rafael Franciscatti,,,normal,RSSSF
+2015-0041,Amadense,Igor,,,normal,RSSSF
+2015-0041,Amadense,Tiquinho,,,normal,RSSSF
+2015-0041,Coritiba-SE,Pezão,,,normal,RSSSF
+2015-0042,Amadense,Mikimba,,,normal,RSSSF
+2015-0042,Amadense,Diego Mânfio,,,normal,RSSSF
+2015-0043,Sergipe,Muribeca,,,normal,RSSSF
+2015-0044,Boca Júnior-SE,Erasmo,,,normal,RSSSF
+2015-0044,Boca Júnior-SE,Oswaldo,,,normal,RSSSF
+2015-0044,Boca Júnior-SE,Oswaldo,,,normal,RSSSF
+2015-0044,Amadense,Souza,,,normal,RSSSF
+2015-0045,Amadense,Chulapa,,,normal,RSSSF
+2015-0045,Amadense,Igor,,,normal,RSSSF
+2015-0045,Amadense,Neto Brasão,,,normal,RSSSF
+2015-0046,Amadense,Diego Manfio,,,normal,RSSSF
+2015-0046,Amadense,Chulapa,,,normal,RSSSF
+2015-0046,Amadense,Igor,,,normal,RSSSF
+2015-0046,Amadense,Igor,,,normal,RSSSF
+2015-0046,Amadense,Igor,,,normal,RSSSF
+2015-0046,Amadense,Igor,,,normal,RSSSF
+2015-0046,Amadense,Mailson,,,normal,RSSSF
+2015-0046,Amadense,Mailson,,,normal,RSSSF
+2015-0048,Lagarto,Nivaldo,,,normal,RSSSF
+2015-0048,Boquinhense,Ézio,,,normal,RSSSF
+2015-0049,Sergipe,Rafinha,,,normal,RSSSF
+2015-0049,Sergipe,Lucão,,,normal,RSSSF
+2015-0049,Estanciano,Da Silva,,,normal,RSSSF
+2015-0049,Estanciano,Baco,,,normal,RSSSF
+2015-0049,Estanciano,Damião,,,normal,RSSSF
+2015-0050,Socorrense-SE,Pantico,,,normal,RSSSF
+2015-0050,Confiança,Amaral,,,normal,RSSSF
+2015-0051,Estanciano,Da Silva,,,normal,RSSSF
+2015-0051,Estanciano,Da Silva,,,normal,RSSSF
+2015-0052,Confiança,Flávio,,,normal,RSSSF
+2016-0001,Dorense,Valdson,37,,normal,RSSSF
+2016-0001,Dorense,Jailton,58,,normal,RSSSF
+2016-0001,Dorense,Jorge,73,,normal,RSSSF
+2016-0001,Lagarto,Binho,90,5,penalti,RSSSF
+2016-0002,Sergipe,"Victor ""Palito""",45,2,normal,RSSSF
+2016-0005,Confiança,Caíque,17,,normal,RSSSF
+2016-0005,Confiança,Wallace Pernambucano,42,,normal,RSSSF
+2016-0005,Confiança,Warley,76,,normal,RSSSF
+2016-0006,Boca Júnior-SE,Max,36,,normal,RSSSF
+2016-0006,Boca Júnior-SE,Márcio Carioca,37,,normal,RSSSF
+2016-0006,Dorense,"Alexandre ""Caça Rato""",55,,normal,RSSSF
+2016-0007,Amadense,Wesley,24,,normal,RSSSF
+2016-0008,Estanciano,Rodrigão,78,,normal,RSSSF
+2016-0010,Boca Júnior-SE,Carlinhos Arauá,68,,normal,RSSSF
+2016-0012,Confiança,Leandro Kível,45,3,normal,RSSSF
+2016-0012,Sergipe,"Marcinho ""Beija Flor""",45,,penalti,RSSSF
+2016-0013,Lagarto,Fabinho,44,,normal,RSSSF
+2016-0013,Itabaiana,Igor,71,,normal,RSSSF
+2016-0013,Itabaiana,Leonardo,90,2,normal,RSSSF
+2016-0014,Confiança,Leandro Kível,5,,normal,RSSSF
+2016-0014,Confiança,Leandro Kível,45,1,normal,RSSSF
+2016-0014,Boca Júnior-SE,Thalis,79,,normal,RSSSF
+2016-0015,Itabaiana,Ceará,8,,normal,RSSSF
+2016-0015,Itabaiana,Paulinho Macaíba,32,,normal,RSSSF
+2016-0015,Itabaiana,Hildebrando,57,,normal,RSSSF
+2016-0016,Socorrense-SE,André Vieira,71,,normal,RSSSF
+2016-0016,Lagarto,Vladimir,49,,normal,RSSSF
+2016-0017,Dorense,Dagil,29,,normal,RSSSF
+2016-0017,Dorense,Paito,47,,normal,RSSSF
+2016-0017,Dorense,Paito,74,,normal,RSSSF
+2016-0018,Guarany-SE,Cascureba,33,,normal,RSSSF
+2016-0018,Sergipe,Bruno Iotti,27,,normal,RSSSF
+2016-0018,Sergipe,Carlos Henrique,30,,normal,RSSSF
+2016-0018,Sergipe,"Marcinho ""Beija Flor""",47,,normal,RSSSF
+2016-0018,Sergipe,"Victor ""Palito""",56,,normal,RSSSF
+2016-0018,Sergipe,Yannick,68,,normal,RSSSF
+2016-0018,Sergipe,Lulinha,73,,normal,RSSSF
+2016-0019,Amadense,Cássio,55,,normal,RSSSF
+2016-0019,Confiança,Ney Maruim,56,,normal,RSSSF
+2016-0019,Confiança,Leandro Kível,61,,normal,RSSSF
+2016-0019,Confiança,Diego Ceará,88,,normal,RSSSF
+2016-0020,Dorense,Paito,32,,normal,RSSSF
+2016-0020,Dorense,Dagil,70,,normal,RSSSF
+2016-0020,Itabaiana,Renan,10,,normal,RSSSF
+2016-0021,Estanciano,Gil Paraíba,8,,normal,RSSSF
+2016-0021,Estanciano,Oliveira,80,,normal,RSSSF
+2016-0021,Estanciano,Gabriel,83,,normal,RSSSF
+2016-0021,Socorrense-SE,Índio,40,,normal,RSSSF
+2016-0022,Sergipe,"Marcinho ""Beija Flor""",87,,penalti,RSSSF
+2016-0022,Estanciano,Júnior Mandacaru,27,,normal,RSSSF
+2016-0022,Estanciano,Júnior Mandacaru,64,,normal,RSSSF
+2016-0023,Lagarto,Pirambu,1,,normal,RSSSF
+2016-0023,Amadense,Igor Baiano,64,,normal,RSSSF
+2016-0024,Boca Júnior-SE,Márcio Carioca,40,,normal,RSSSF
+2016-0025,Socorrense-SE,André Vieira,80,,normal,RSSSF
+2016-0025,Dorense,Bruno,49,,normal,RSSSF
+2016-0026,Confiança,Everton,46,,normal,RSSSF
+2016-0026,Itabaiana,Ribinha,65,,normal,RSSSF
+2016-0026,Itabaiana,Carlos,90,1,normal,RSSSF
+2016-0028,Guarany-SE,Wegno,9,,normal,RSSSF
+2016-0028,Amadense,Uiliam,67,,normal,RSSSF
+2016-0029,Lagarto,Jônatas,15,,normal,RSSSF
+2016-0029,Lagarto,Matheuzinho,74,,normal,RSSSF
+2016-0029,Guarany-SE,Maykinho,89,,normal,RSSSF
+2016-0030,Boca Júnior-SE,Fred,10,,normal,RSSSF
+2016-0030,Sergipe,Márcio Santos,10,,normal,RSSSF
+2016-0030,Sergipe,Maykon,76,,normal,RSSSF
+2016-0031,Confiança,Bibi,79,,penalti,RSSSF
+2016-0032,Amadense,Uiliam,38,,normal,RSSSF
+2016-0032,Boca Júnior-SE,Carlinhos Arauá,22,,normal,RSSSF
+2016-0032,Boca Júnior-SE,Thalis,81,,normal,RSSSF
+2016-0033,Sergipe,"Marcinho ""Beija Flor""",14,,normal,RSSSF
+2016-0033,Sergipe,"Marcinho ""Beija Flor""",26,,normal,RSSSF
+2016-0033,Lagarto,Gabriel,60,,normal,RSSSF
+2016-0034,Itabaiana,Leonardo,33,,normal,RSSSF
+2016-0034,Itabaiana,Leonardo,47,,normal,RSSSF
+2016-0034,Itabaiana,Leonardo,51,,normal,RSSSF
+2016-0036,Estanciano,Júnior Mandacaru,57,,normal,RSSSF
+2016-0036,Guarany-SE,Curel,90,1,normal,RSSSF
+2016-0037,Socorrense-SE,Marcos Vinícius,6,,normal,RSSSF
+2016-0038,Boca Júnior-SE,Márcio Carioca,38,,normal,RSSSF
+2016-0038,Boca Júnior-SE,Márcio Carioca,55,,normal,RSSSF
+2016-0038,Lagarto,Pirambu,61,,normal,RSSSF
+2016-0039,Confiança,Lucas Rocha,30,,normal,RSSSF
+2016-0039,Confiança,Valdo,42,,normal,RSSSF
+2016-0039,Confiança,Leandro Kível,90,,normal,RSSSF
+2016-0039,Confiança,Danilo Bala,90,3,normal,RSSSF
+2016-0039,Dorense,Gegê,44,,normal,RSSSF
+2016-0040,Itabaiana,Paulinho Macaíba,81,,normal,RSSSF
+2017-0001,Sergipe,Erick,25,,normal,RSSSF
+2017-0001,Sergipe,Fabiano Tanque,45,2,normal,RSSSF
+2017-0001,Sergipe,Fabiano Tanque,60,,normal,RSSSF
+2017-0001,Sergipe,Hiago,63,,normal,RSSSF
+2017-0001,Sergipe,Hiago,82,,normal,RSSSF
+2017-0002,Estanciano,Jajá,80,,normal,RSSSF
+2017-0002,Boca Júnior-SE,Alexandre,78,,normal,RSSSF
+2017-0003,Itabaiana,Geovane,24,,normal,RSSSF
+2017-0004,Confiança,Thiago Silvy,6,,normal,RSSSF
+2017-0004,Confiança,Tito,79,,normal,RSSSF
+2017-0004,Confiança,Tito,80,,normal,RSSSF
+2017-0005,Frei Paulistano,Carlinhos Bala,21,,penalti,RSSSF
+2017-0005,Frei Paulistano,Márcio,67,,normal,RSSSF
+2017-0005,Amadense,Baco,11,,normal,RSSSF
+2017-0005,Amadense,Chulapa,56,,normal,RSSSF
+2017-0006,Botafogo-SE,Rodrigo,75,,normal,RSSSF
+2017-0006,Estanciano,Mano,18,,normal,RSSSF
+2017-0006,Estanciano,Mano,38,,normal,RSSSF
+2017-0006,Estanciano,Wberlan,23,,normal,RSSSF
+2017-0008,Amadense,Baco,45,3,normal,RSSSF
+2017-0008,Sergipe,Lelê,63,,normal,RSSSF
+2017-0009,Confiança,Éverton Santos,67,,normal,RSSSF
+2017-0010,Itabaiana,Hércules,45,1,normal,RSSSF
+2017-0010,Itabaiana,Paulinho Macaíba,81,,normal,RSSSF
+2017-0010,Frei Paulistano,Acácio,55,,normal,RSSSF
+2017-0011,Dorense,Fábio Júnior,13,,normal,RSSSF
+2017-0011,Dorense,Juninho,85,,normal,RSSSF
+2017-0012,Boca Júnior-SE,Jojô,43,,contra,RSSSF
+2017-0013,Lagarto,Messias,4,,normal,RSSSF
+2017-0013,Sergipe,Cris,14,,normal,RSSSF
+2017-0013,Sergipe,Lelê,35,,normal,RSSSF
+2017-0013,Sergipe,Fabiano Tanque,78,,normal,RSSSF
+2017-0015,Lagarto,Mateusinho,78,,penalti,RSSSF
+2017-0015,Botafogo-SE,Julio Cruz,11,,normal,RSSSF
+2017-0015,Botafogo-SE,Thauan,64,,normal,RSSSF
+2017-0016,Sergipe,Wallace Pernambucano,13,,normal,RSSSF
+2017-0016,Sergipe,Cajano,46,,normal,RSSSF
+2017-0016,Sergipe,Cajano,64,,normal,RSSSF
+2017-0016,Sergipe,Lelê,90,1,normal,RSSSF
+2017-0016,Estanciano,Missinho,36,,normal,RSSSF
+2017-0017,Itabaiana,Alisson Baby,42,,contra,RSSSF
+2017-0017,Itabaiana,André Beleza,4,,normal,RSSSF
+2017-0017,Itabaiana,Igor Alves,15,,falta,RSSSF
+2017-0017,Itabaiana,Thomaz Anderson,63,,normal,RSSSF
+2017-0019,Botafogo-SE,Nigéria,62,,normal,RSSSF
+2017-0019,Boca Júnior-SE,Warley,11,,normal,RSSSF
+2017-0019,Boca Júnior-SE,Netinho,24,,normal,RSSSF
+2017-0019,Boca Júnior-SE,Andinho,86,,normal,RSSSF
+2017-0020,Estanciano,Paraíba,79,,normal,RSSSF
+2017-0020,Frei Paulistano,Telê,1,,normal,RSSSF
+2017-0020,Frei Paulistano,Acácio,68,,normal,RSSSF
+2017-0022,Dorense,Lelo,59,,normal,RSSSF
+2017-0022,Botafogo-SE,Rodrigo,23,,normal,RSSSF
+2017-0022,Botafogo-SE,João Pedro,75,,normal,RSSSF
+2017-0023,Frei Paulistano,Acácio,23,,normal,RSSSF
+2017-0024,Amadense,Tiquinho,32,,normal,RSSSF
+2017-0025,Confiança,Tito,31,,normal,RSSSF
+2017-0025,Confiança,Tito,68,,penalti,RSSSF
+2017-0025,Confiança,Álvaro,68,,normal,RSSSF
+2017-0025,Confiança,Rony,80,,normal,RSSSF
+2017-0025,Lagarto,Magno,57,,normal,RSSSF
+2017-0026,Dorense,Fábio Júnior,17,,normal,RSSSF
+2017-0026,Estanciano,Jajá,80,,penalti,RSSSF
+2017-0027,Lagarto,Piriã,66,,normal,RSSSF
+2017-0027,Amadense,Baco,1,,normal,RSSSF
+2017-0027,Amadense,Igor,80,,normal,RSSSF
+2017-0028,Frei Paulistano,Carlinhos Bala,90,6,normal,RSSSF
+2017-0029,Sergipe,Felipe,90,2,normal,RSSSF
+2017-0029,Confiança,Tito,10,,penalti,RSSSF
+2017-0029,Confiança,Rafael Vila,56,,normal,RSSSF
+2017-0030,Lagarto,Nilson Sergipano,89,,normal,RSSSF
+2017-0031,Itabaiana,Pires,73,,normal,RSSSF
+2017-0031,Itabaiana,Igor,90,2,normal,RSSSF
+2017-0032,Sergipe,Felipe Ribeiro,22,,normal,RSSSF
+2017-0032,Sergipe,Felipe Ribeiro,63,,normal,RSSSF
+2017-0033,Confiança,Rafael Vila,16,,normal,RSSSF
+2017-0034,Sergipe,Davi Ceará,4,,normal,RSSSF
+2017-0034,Sergipe,Lulinha,71,,normal,RSSSF
+2017-0034,Sergipe,Lulinha,76,,normal,RSSSF
+2017-0034,Sergipe,Fabiano Tanque,81,,normal,RSSSF
+2017-0035,Amadense,Lopeu,25,,normal,RSSSF
+2017-0035,Amadense,Lopeu,90,,normal,RSSSF
+2017-0036,Estanciano,Jajá,26,,normal,RSSSF
+2017-0037,Boca Júnior-SE,Netinho,78,,normal,RSSSF
+2017-0039,Boca Júnior-SE,Vitor,16,,normal,RSSSF
+2017-0039,Boca Júnior-SE,Mano,75,,penalti,RSSSF
+2017-0040,Estanciano,Breno,90,1,normal,RSSSF
+2017-0040,Confiança,Éverton Santos,50,,normal,RSSSF
+2017-0040,Confiança,Éverton Santos,81,,normal,RSSSF
+2017-0041,Dorense,Dagil,26,,penalti,RSSSF
+2017-0041,Itabaiana,Fabinho Cambalhota,49,,normal,RSSSF
+2017-0041,Itabaiana,Thomaz Anderson,51,,normal,RSSSF
+2017-0042,Amadense,Rhuan,45,11,normal,RSSSF
+2017-0043,Itabaiana,Fabinho Cambalhota,66,,normal,RSSSF
+2017-0044,Sergipe,Quirino,4,,normal,RSSSF
+2017-0044,Sergipe,Thales,74,,normal,RSSSF
+2017-0045,Confiança,Thiago Silvy,46,,normal,RSSSF
+2017-0045,Confiança,Thiago Silvy,82,,normal,RSSSF
+2017-0045,Confiança,Diogo,61,,falta,RSSSF
+2017-0045,Amadense,Baco,30,,normal,RSSSF
+2017-0046,Amadense,Tiquinho,23,,normal,RSSSF
+2017-0046,Amadense,Tiquinho,81,,normal,RSSSF
+2017-0047,Dorense,Jaiminho,6,,normal,RSSSF
+2017-0047,Dorense,Lelo,15,,normal,RSSSF
+2017-0047,Dorense,Dagil,65,,normal,RSSSF
+2017-0047,Dorense,Juninho,72,,normal,RSSSF
+2017-0048,Frei Paulistano,Gaibu,4,,normal,RSSSF
+2017-0048,Confiança,Tito,6,,normal,RSSSF
+2017-0049,Estanciano,Peu,19,,normal,RSSSF
+2017-0049,Estanciano,Manu,26,,normal,RSSSF
+2017-0049,Lagarto,Nilson Sergipano,83,,normal,RSSSF
+2017-0050,Itabaiana,Paulinho Macaíba,15,,normal,RSSSF
+2017-0051,Amadense,Baco,36,,normal,RSSSF
+2017-0051,Amadense,Alisson Baby,56,,normal,RSSSF
+2017-0051,Frei Paulistano,Renato Galego,49,,normal,RSSSF
+2017-0051,Frei Paulistano,Carlinhos Bala,68,,normal,RSSSF
+2017-0052,Boca Júnior-SE,Warley,62,,normal,RSSSF
+2017-0052,Sergipe,Calysson,21,,normal,RSSSF
+2017-0052,Sergipe,Fabiano,64,,normal,RSSSF
+2017-0053,Estanciano,Elias,66,,normal,RSSSF
+2017-0053,Estanciano,Elias,66,,normal,RSSSF
+2017-0055,Frei Paulistano,Walace Sergipano,90,1,normal,RSSSF
+2017-0055,Itabaiana,Thomaz Anderson,52,,normal,RSSSF
+2017-0055,Itabaiana,Thomaz Anderson,80,,normal,RSSSF
+2017-0057,Sergipe,Felipe Ribeiro,20,,normal,RSSSF
+2017-0057,Sergipe,Fabiano Tanque,34,,penalti,RSSSF
+2017-0057,Confiança,Tito,24,,penalti,RSSSF
+2017-0057,Confiança,Iago,82,,normal,RSSSF
+2017-0058,Dorense,Jaiminho,49,,normal,RSSSF
+2017-0058,Dorense,Tata,74,,normal,RSSSF
+2017-0058,Dorense,Tata,79,,normal,RSSSF
+2017-0059,Amadense,Igor,35,,normal,RSSSF
+2017-0059,Confiança,Tito,4,,penalti,RSSSF
+2017-0059,Confiança,Tito,56,,penalti,RSSSF
+2017-0060,Botafogo-SE,Rodrigo,1,,normal,RSSSF
+2017-0060,Lagarto,Robertinho,10,,falta,RSSSF
+2017-0060,Lagarto,Kessy,29,,normal,RSSSF
+2017-0060,Lagarto,Misso,60,,normal,RSSSF
+2017-0060,Lagarto,Afonso,71,,normal,RSSSF
+2017-0060,Lagarto,Bruno,85,,penalti,RSSSF
+2017-0062,Boca Júnior-SE,Alex Tanque,22,,normal,RSSSF
+2017-0062,Boca Júnior-SE,Alex Tanque,48,,normal,RSSSF
+2017-0062,Boca Júnior-SE,Rafael,80,,normal,RSSSF
+2017-0065,Amadense,Chulapa,44,,normal,RSSSF
+2017-0065,Itabaiana,Daniel Tavares,33,,normal,RSSSF
+2017-0065,Itabaiana,Thomaz Anderson,36,,normal,RSSSF
+2017-0065,Itabaiana,Diego Neves,49,,normal,RSSSF
+2017-0065,Itabaiana,Pedro Pires,52,,normal,RSSSF
+2017-0065,Itabaiana,Pedro Oldoni,82,,normal,RSSSF
+2017-0066,Sergipe,Élton,47,,normal,RSSSF
+2017-0066,Sergipe,Fabiano Tanque,52,,normal,RSSSF
+2017-0066,Frei Paulistano,Jacó,68,,normal,RSSSF
+2017-0067,Confiança,Jardel,16,,normal,RSSSF
+2017-0067,Confiança,Tito,44,,normal,RSSSF
+2017-0067,Boca Júnior-SE,Joelton,71,,normal,RSSSF
+2017-0071,Itabaiana,Diego Neves,6,,normal,RSSSF
+2017-0071,Itabaiana,Diego Neves,25,,normal,RSSSF
+2017-0071,Itabaiana,Diego Neves,72,,normal,RSSSF
+2017-0071,Itabaiana,Thomaz Anderson,47,,normal,RSSSF
+2017-0071,Itabaiana,André Beleza,75,,normal,RSSSF
+2017-0071,Amadense,Tiquinho,90,1,normal,RSSSF
+2017-0071,Amadense,Tiquinho,90,14,normal,RSSSF
+2017-0072,Boca Júnior-SE,Joelton,51,,normal,RSSSF
+2017-0072,Boca Júnior-SE,Netinho,82,,normal,RSSSF
+2017-0072,Confiança,Iago,13,,normal,RSSSF
+2017-0072,Confiança,Tito,44,,penalti,RSSSF
+2017-0072,Confiança,Tito,47,,normal,RSSSF
+2017-0072,Confiança,Rony,87,,normal,RSSSF
+2017-0073,Boca Júnior-SE,Alex Tanque,21,,normal,RSSSF
+2017-0073,Boca Júnior-SE,Alex Tanque,27,,normal,RSSSF
+2017-0073,Boca Júnior-SE,Alex Tanque,37,,normal,RSSSF
+2017-0073,Boca Júnior-SE,Netinho,23,,normal,RSSSF
+2017-0073,Boca Júnior-SE,Netinho,40,,normal,RSSSF
+2017-0073,Boca Júnior-SE,Joelton,45,2,normal,RSSSF
+2017-0073,Boca Júnior-SE,Mano,70,,normal,RSSSF
+2017-0073,Frei Paulistano,Aguinaldo,85,,normal,RSSSF
+2017-0074,Sergipe,Frontini,56,,normal,RSSSF
+2017-0074,Itabaiana,Diego Neves,22,,normal,RSSSF
+2017-0074,Itabaiana,Diego Neves,34,,normal,RSSSF
+2017-0075,Amadense,Lopeu,16,,normal,RSSSF
+2017-0076,Itabaiana,Daniel Tavares,22,,normal,RSSSF
+2017-0076,Itabaiana,Thomaz Anderson,28,,penalti,RSSSF
+2017-0076,Itabaiana,Pedro Pires,62,,normal,RSSSF
+2017-0076,Itabaiana,Diego Neves,76,,normal,RSSSF
+2017-0077,Dorense,Lelo,36,,normal,RSSSF
+2017-0077,Dorense,Valdson,40,,normal,RSSSF
+2017-0077,Dorense,Dagil,82,,normal,RSSSF
+2017-0078,Lagarto,Bruno,90,7,penalti,RSSSF
+2017-0078,Estanciano,Elias,90,3,normal,RSSSF
+2017-0079,Confiança,Tito,33,,normal,RSSSF
+2017-0079,Confiança,Jardel,66,,normal,RSSSF
+2017-0079,Confiança,Thiago Silvy,90,5,penalti,RSSSF
+2017-0079,Sergipe,Hiago,73,,normal,RSSSF
+2017-0079,Sergipe,Jonas,81,,normal,RSSSF
+2017-0080,Itabaiana,Janilson,48,,normal,RSSSF
+2017-0080,Confiança,Anderson,10,,normal,RSSSF
+2017-0080,Confiança,Tito,76,,normal,RSSSF
+2017-0081,Frei Paulistano,Acácio,72,,normal,RSSSF
+2017-0081,Frei Paulistano,Acácio,76,,normal,RSSSF
+2017-0081,Frei Paulistano,Júnior,82,,normal,RSSSF
+2017-0081,Amadense,Buiu,85,,normal,RSSSF
+2017-0082,Sergipe,Hiago,49,,normal,RSSSF
+2017-0082,Sergipe,Jonas,53,,normal,RSSSF
+2017-0082,Sergipe,Frontini,65,,normal,RSSSF
+2017-0082,Boca Júnior-SE,Warlei,5,,normal,RSSSF
+2017-0083,Amadense,Diogo,70,,normal,RSSSF
+2017-0084,Amadense,Marinho,70,,normal,RSSSF
+2017-0084,Sergipe,Hiago,58,,normal,RSSSF
+2017-0084,Sergipe,Welton Heleno,90,1,normal,RSSSF
+2017-0085,Boca Júnior-SE,Mano,4,,normal,RSSSF
+2017-0085,Boca Júnior-SE,Netinho,90,1,normal,RSSSF
+2017-0085,Itabaiana,Chapinha,11,,normal,RSSSF
+2017-0085,Itabaiana,Paulinho Macaíba,78,,normal,RSSSF
+2017-0085,Itabaiana,Paulinho Macaíba,89,,normal,RSSSF
+2017-0087,Confiança,Éverton Santos,60,,normal,RSSSF
+2017-0087,Itabaiana,André Beleza,48,,normal,RSSSF
+2017-0088,Confiança,Thiago Silvy,71,,penalti,RSSSF
+2018-0001,Confiança,Léo Ceara,,,normal,RSSSF
+2018-0001,Confiança,Rai,,,normal,RSSSF
+2018-0001,Olímpico-SE,Eduardo,,,normal,RSSSF
+2018-0001,Olímpico-SE,Eduardo,,,normal,RSSSF
+2018-0002,Sergipe,Rodney,,,normal,RSSSF
+2018-0002,Sergipe,Cirilo/OG,,,normal,RSSSF
+2018-0002,Sergipe,Ruan,,,normal,RSSSF
+2018-0003,Lagarto,Wellington,,,normal,RSSSF
+2018-0006,Sergipe,Marinho Donizete,,,normal,RSSSF
+2018-0006,Sergipe,Lucas Dantas,,,normal,RSSSF
+2018-0006,Socorrense-SE,Bruninho,,,normal,RSSSF
+2018-0007,Lagarto,Rodrigo Dantas,,,normal,RSSSF
+2018-0007,Itabaiana,Douglas,,,normal,RSSSF
+2018-0007,Itabaiana,Paulinho Macaíba,,,normal,RSSSF
+2018-0008,Boca Júnior-SE,Matheus,,,normal,RSSSF
+2018-0009,Dorense,Capela,,,normal,RSSSF
+2018-0010,Olímpico-SE,Alisson,,,normal,RSSSF
+2018-0010,Olímpico-SE,Francisco,,,normal,RSSSF
+2018-0010,Olímpico-SE,Júnior Pirambu,,,normal,RSSSF
+2018-0010,Olímpico-SE,Júnior Pirambu,,,normal,RSSSF
+2018-0010,Olímpico-SE,Júnior Pirambu,,,normal,RSSSF
+2018-0010,Olímpico-SE,Walber,,,normal,RSSSF
+2018-0010,Amadense,Cristiano Alagoano,,,normal,RSSSF
+2018-0010,Amadense,Lelê,,,normal,RSSSF
+2018-0011,Olímpico-SE,Júnior Pirambu,,,normal,RSSSF
+2018-0011,Olímpico-SE,Válber,,,normal,RSSSF
+2018-0011,Lagarto,Rodrigo Dantas,,,normal,RSSSF
+2018-0011,Lagarto,Osias,,,normal,RSSSF
+2018-0012,Frei Paulistano,Dagil,,,normal,RSSSF
+2018-0013,Confiança,Rai,,,normal,RSSSF
+2018-0013,Dorense,Tatá,,,normal,RSSSF
+2018-0014,Itabaiana,Genildo,,,normal,RSSSF
+2018-0014,Itabaiana,Salatiel,,,normal,RSSSF
+2018-0015,Sergipe,Rhuan,,,normal,RSSSF
+2018-0015,Sergipe,Cláudio Baiano,,,normal,RSSSF
+2018-0015,Sergipe,Léo,,,normal,RSSSF
+2018-0017,Dorense,Jailton,,,normal,RSSSF
+2018-0017,Dorense,Rodrigues,,,normal,RSSSF
+2018-0018,Olímpico-SE,Lelo,,,normal,RSSSF
+2018-0018,Olímpico-SE,Fabinho Cambalhota,,,normal,RSSSF
+2018-0019,Socorrense-SE,Joelton,,,normal,RSSSF
+2018-0019,Amadense,Ezio,,,normal,RSSSF
+2018-0020,Itabaiana,Paulinho Macaíba,,,normal,RSSSF
+2018-0022,Olímpico-SE,Fabinho Cambalhota,,,normal,RSSSF
+2018-0022,Dorense,Jailton,,,normal,RSSSF
+2018-0023,Lagarto,Moacir,,,normal,RSSSF
+2018-0024,Sergipe,Diogo,,,normal,RSSSF
+2018-0024,Sergipe,Wberlan/OG,,,normal,RSSSF
+2018-0024,Sergipe,Nino Guerreiro,,,normal,RSSSF
+2018-0024,Sergipe,Léo,,,normal,RSSSF
+2018-0024,Amadense,Cristiano Alagoano,,,normal,RSSSF
+2019-0001,Guarany-SE,Thiago Rangel,16,,normal,RSSSF
+2019-0001,Itabaiana,Branco,34,,normal,RSSSF
+2019-0001,Itabaiana,Jonas Joaninha,47,,normal,RSSSF
+2019-0001,Itabaiana,Gaúcho,90,,normal,RSSSF
+2019-0002,Lagarto,Thiago Costa,25,,normal,RSSSF
+2019-0002,Lagarto,Ila,64,,normal,RSSSF
+2019-0003,Dorense,Gegê,90,3,normal,RSSSF
+2019-0004,Confiança,Gustavinho,46,,normal,RSSSF
+2019-0006,Sergipe,Élton,22,,normal,RSSSF
+2019-0006,Sergipe,Leandro Love,28,,normal,RSSSF
+2019-0006,Sergipe,Leandro Love,72,,penalti,RSSSF
+2019-0006,Sergipe,Igor Trindade,90,2,normal,RSSSF
+2019-0007,Confiança,Felipe Lima,41,,normal,RSSSF
+2019-0007,Confiança,Vinícius Simon,67,,normal,RSSSF
+2019-0008,Itabaiana,João Pedro,72,,normal,RSSSF
+2019-0008,Lagarto,Thiago Santos,63,,normal,RSSSF
+2019-0010,Sergipe,Brendon,90,3,normal,RSSSF
+2019-0011,Olímpico-SE,Fabinho Cambalhota,36,,normal,RSSSF
+2019-0011,Boca Júnior-SE,Geovane,29,,normal,RSSSF
+2019-0011,Boca Júnior-SE,Mano,65,,normal,RSSSF
+2019-0013,Sergipe,Junior Batata,4,,normal,RSSSF
+2019-0013,Dorense,Batata,41,,normal,RSSSF
+2019-0013,Dorense,Batata,81,,normal,RSSSF
+2019-0013,Dorense,Tata,50,,normal,RSSSF
+2019-0014,Confiança,Leandro Kível,8,,normal,RSSSF
+2019-0014,Confiança,Leandro Kível,16,,normal,RSSSF
+2019-0014,Confiança,Leandro Kível,61,,normal,RSSSF
+2019-0014,Confiança,Marcelinho,28,,normal,RSSSF
+2019-0014,Confiança,Jonatas,50,,normal,RSSSF
+2019-0015,Boca Júnior-SE,Mano,63,,normal,RSSSF
+2019-0015,Frei Paulistano,Acássio,41,,normal,RSSSF
+2019-0015,Frei Paulistano,Luan,67,,normal,RSSSF
+2019-0015,Frei Paulistano,Luan,89,,normal,RSSSF
+2019-0016,Itabaiana,Gaúcho,2,,normal,RSSSF
+2019-0018,Guarany-SE,Eliomar,2,,normal,RSSSF
+2019-0018,Boca Júnior-SE,Gustavo,13,,normal,RSSSF
+2019-0020,Itabaiana,João Pedro,90,2,normal,RSSSF
+2019-0020,Confiança,Jardel,79,,normal,RSSSF
+2019-0021,Boca Júnior-SE,Vitor,16,,normal,RSSSF
+2019-0022,Olímpico-SE,Amauri,40,,normal,RSSSF
+2019-0022,Olímpico-SE,Amauri,76,,normal,RSSSF
+2019-0022,Guarany-SE,Jean,31,,normal,RSSSF
+2019-0022,Guarany-SE,Daniel,69,,normal,RSSSF
+2019-0022,Guarany-SE,Rayanderson,74,,normal,RSSSF
+2019-0023,Lagarto,Ila,15,,normal,RSSSF
+2019-0023,Lagarto,Da Silva,18,,normal,RSSSF
+2019-0023,Sergipe,Élton,13,,falta,RSSSF
+2019-0024,Confiança,Ítalo,27,,normal,RSSSF
+2019-0025,Guarany-SE,Daniel Henrique,46,,penalti,RSSSF
+2019-0025,Guarany-SE,Eliomar,72,,normal,RSSSF
+2019-0025,Lagarto,Joshua,5,,normal,RSSSF
+2019-0025,Lagarto,Edilson,89,,normal,RSSSF
+2019-0026,Dorense,Adriano,87,,normal,RSSSF
+2019-0026,Dorense,Tata,89,,penalti,RSSSF
+2019-0027,Confiança,Jonatas,45,1,normal,RSSSF
+2019-0027,Confiança,Tito,57,,normal,RSSSF
+2019-0027,Confiança,Ítalo,62,,normal,RSSSF
+2019-0027,Confiança,Gustavinho,83,,normal,RSSSF
+2019-0028,Sergipe,Leandro Love,60,,normal,RSSSF
+2019-0028,Itabaiana,Paulinho Macaíba,73,,normal,RSSSF
+2019-0029,Sergipe,Leandro Love,90,3,normal,RSSSF
+2019-0030,Confiança,Rafael,48,,normal,RSSSF
+2019-0030,Lagarto,Diego Souza,6,,normal,RSSSF
+2019-0030,Lagarto,Felipe,20,,normal,RSSSF
+2019-0030,Lagarto,Rodrigo Dantas,45,,normal,RSSSF
+2019-0030,Lagarto,Jô,69,,normal,RSSSF
+2019-0031,Olímpico-SE,Neto Oliveira,25,,normal,RSSSF
+2019-0031,Olímpico-SE,Wesley,45,1,normal,RSSSF
+2019-0031,Olímpico-SE,Amauri,90,2,normal,RSSSF
+2019-0031,Dorense,Moreno,22,,normal,RSSSF
+2019-0032,Frei Paulistano,Baco,15,,penalti,RSSSF
+2019-0032,Frei Paulistano,Tiquinho,44,,normal,RSSSF
+2019-0032,Guarany-SE,Diego,21,,penalti,RSSSF
+2019-0033,Frei Paulistano,Luan,47,,penalti,RSSSF
+2019-0035,Lagarto,Thiago Santos,17,,normal,RSSSF
+2019-0035,Lagarto,Thiago Santos,21,,penalti,RSSSF
+2019-0035,Lagarto,Edilson,44,,normal,RSSSF
+2019-0036,Dorense,Tata,79,,normal,RSSSF
+2019-0037,Lagarto,Jô,11,,normal,RSSSF
+2019-0038,Dorense,Rodrigues,53,,normal,RSSSF
+2019-0039,Confiança,Gustavinho,45,,normal,RSSSF
+2019-0039,Confiança,Rafael Villa,50,,normal,RSSSF
+2019-0039,Frei Paulistano,Luan,60,,normal,RSSSF
+2019-0039,Frei Paulistano,Matheus,79,,normal,RSSSF
+2019-0041,Dorense,Tata,51,,normal,RSSSF
+2019-0041,Frei Paulistano,Luan,75,,normal,RSSSF
+2019-0042,Itabaiana,Gaúcho,76,,normal,RSSSF
+2019-0042,Sergipe,Cláudio Baiano,81,,normal,RSSSF
+2019-0044,Confiança,Flávio,27,,normal,RSSSF
+2019-0044,Confiança,Jussimar,53,,normal,RSSSF
+2019-0044,Confiança,Betinho,61,,normal,RSSSF
+2019-0044,Dorense,Tata,5,,penalti,RSSSF
+2019-0044,Dorense,Tata,33,,penalti,RSSSF
+2019-0046,Lagarto,Luiz Paulo,14,,normal,RSSSF
+2019-0046,Frei Paulistano,Luan,28,,normal,RSSSF
+2019-0046,Frei Paulistano,Luan,57,,normal,RSSSF
+2019-0047,Itabaiana,Igor Alves,43,,normal,RSSSF
+2019-0047,Itabaiana,Robério,51,,normal,RSSSF
+2019-0047,Itabaiana,Gaúcho,82,,normal,RSSSF
+2019-0047,Dorense,Moreno,45,1,normal,RSSSF
+2019-0047,Dorense,Caíque,71,,falta,RSSSF
+2019-0048,Sergipe,Élton,49,,normal,RSSSF
+2019-0048,Confiança,Rafael Villa,17,,normal,RSSSF
+2019-0048,Confiança,Jonatas,85,,normal,RSSSF
+2019-0049,Confiança,Rafael Villa,15,,normal,RSSSF
+2019-0049,Itabaiana,João Pedro,53,,normal,RSSSF
+2019-0049,Itabaiana,Paulinho Macaíba,77,,normal,RSSSF
+2019-0049,Itabaiana,Paulinho Macaíba,86,,normal,RSSSF
+2019-0050,Frei Paulistano,Luan,27,,normal,RSSSF
+2019-0051,Dorense,Edjostemis,45,2,falta,RSSSF
+2019-0051,Dorense,Hudson,70,,normal,RSSSF
+2019-0051,Dorense,Tata,83,,normal,RSSSF
+2019-0051,Lagarto,Thiago Santos,54,,normal,RSSSF
+2019-0051,Lagarto,Luiz Paulo,89,,normal,RSSSF
+2019-0052,Itabaiana,Gaúcho,33,,normal,RSSSF
+2019-0052,Frei Paulistano,Acássio,43,,normal,RSSSF
+2019-0052,Frei Paulistano,Luan,69,,normal,RSSSF
+2019-0053,Frei Paulistano,Tiquinho,17,,normal,RSSSF
+2019-0053,Frei Paulistano,Acássio,30,,normal,RSSSF
+2019-0053,Frei Paulistano,Igor,87,,normal,RSSSF
+2019-0053,Itabaiana,Paulinho Macaíba,44,,normal,RSSSF
+2020-0001,Boca Júnior-SE,Fabiano,26,,normal,RSSSF
+2020-0001,Frei Paulistano,Neto Oliveira,9,,normal,RSSSF
+2020-0001,Frei Paulistano,Acássio,56,,normal,RSSSF
+2020-0001,Frei Paulistano,João Grilo,85,,normal,RSSSF
+2020-0003,América de Pedrinhas,Valber,15,,normal,RSSSF
+2020-0003,América de Pedrinhas,Amauri,90,3,normal,RSSSF
+2020-0003,Itabaiana,Lucas Carioca,17,,contra,RSSSF
+2020-0003,Itabaiana,Alex Galo,20,,penalti,RSSSF
+2020-0003,Itabaiana,Fabinho,28,,normal,RSSSF
+2020-0003,Itabaiana,Fabinho,53,,normal,RSSSF
+2020-0004,Confiança,Nirley,24,,normal,RSSSF
+2020-0004,Confiança,Ítalo,90,3,normal,RSSSF
+2020-0004,Sergipe,Anselmo Tadeu,43,,normal,RSSSF
+2020-0005,Lagarto,Sapé,60,,normal,RSSSF
+2020-0006,Confiança,Renan Gorne,77,,penalti,RSSSF
+2020-0007,Sergipe,Renato Camilo,74,,normal,RSSSF
+2020-0007,Boca Júnior-SE,Mano,72,,normal,RSSSF
+2020-0008,Itabaiana,Alex Galo,90,,penalti,RSSSF
+2020-0010,Dorense,Rodney,90,,normal,RSSSF
+2020-0010,Frei Paulistano,Acássio,14,,normal,RSSSF
+2020-0010,Frei Paulistano,Luan,49,,normal,RSSSF
+2020-0010,Frei Paulistano,Luan,90,3,normal,RSSSF
+2020-0010,Frei Paulistano,Neto Oliveira,61,,normal,RSSSF
+2020-0011,Boca Júnior-SE,Diego Neves,26,,normal,RSSSF
+2020-0011,Boca Júnior-SE,Diego Neves,47,,normal,RSSSF
+2020-0011,Itabaiana,Otávio,4,,normal,RSSSF
+2020-0012,Sergipe,Max Pardalzinho,25,,normal,RSSSF
+2020-0012,Sergipe,Igor Alves,75,,normal,RSSSF
+2020-0012,Sergipe,Rafael,78,,normal,RSSSF
+2020-0013,Confiança,Renan Gorne,8,,normal,RSSSF
+2020-0014,América de Pedrinhas,Gil,36,,normal,RSSSF
+2020-0014,América de Pedrinhas,Gil,55,,normal,RSSSF
+2020-0014,América de Pedrinhas,Gil,64,,normal,RSSSF
+2020-0014,Frei Paulistano,Luan,78,,penalti,RSSSF
+2020-0014,Frei Paulistano,Luan,90,2,normal,RSSSF
+2020-0015,Boca Júnior-SE,Lucas,71,,normal,RSSSF
+2020-0016,Sergipe,Anselmo Tadeu,5,,normal,RSSSF
+2020-0017,Confiança,Thiago Ennes,17,,normal,RSSSF
+2020-0017,Confiança,Ítalo,76,,normal,RSSSF
+2020-0017,Confiança,Marcelinho,78,,normal,RSSSF
+2020-0018,Frei Paulistano,Tiquinho,45,,normal,RSSSF
+2020-0018,Frei Paulistano,Diogo,70,,normal,RSSSF
+2020-0018,Itabaiana,Savyo,30,,normal,RSSSF
+2020-0019,Lagarto,Anderson,7,,normal,RSSSF
+2020-0019,Sergipe,Anselmo Tadeu,74,,normal,RSSSF
+2020-0019,Sergipe,Anselmo Tadeu,90,5,normal,RSSSF
+2020-0019,Sergipe,Cleber,83,,normal,RSSSF
+2020-0020,Dorense,Luan,30,,normal,RSSSF
+2020-0020,Dorense,Luis Fernando,88,,normal,RSSSF
+2020-0020,Boca Júnior-SE,Diego,14,,normal,RSSSF
+2020-0021,Boca Júnior-SE,Diego Neves,48,,normal,RSSSF
+2020-0021,Boca Júnior-SE,Renan,58,,normal,RSSSF
+2020-0021,América de Pedrinhas,Gil,18,,normal,RSSSF
+2020-0021,América de Pedrinhas,Gil,65,,normal,RSSSF
+2020-0022,Sergipe,Anselmo,66,,normal,RSSSF
+2020-0023,Dorense,Robério Capela,49,,penalti,RSSSF
+2020-0023,Confiança,Reis,90,8,penalti,RSSSF
+2020-0024,Lagarto,Pedro Maicon,56,,normal,RSSSF
+2020-0024,Frei Paulistano,Luan,44,,normal,RSSSF
+2020-0025,Itabaiana,Otávio,18,,normal,RSSSF
+2020-0026,Frei Paulistano,Acássio,71,,normal,RSSSF
+2020-0026,Sergipe,Cléber,27,,normal,RSSSF
+2020-0026,Sergipe,Ewerton Ageu,62,,normal,RSSSF
+2020-0027,Confiança,Leidson,27,,contra,RSSSF
+2020-0027,Confiança,Mikael,32,,normal,RSSSF
+2020-0027,Confiança,Reis,51,,penalti,RSSSF
+2020-0027,Boca Júnior-SE,Vinícius,39,,normal,RSSSF
+2020-0027,Boca Júnior-SE,Diego Costa,54,,normal,RSSSF
+2020-0028,Dorense,Caranguejo,11,,normal,RSSSF
+2020-0028,Dorense,Caranguejo,70,,normal,RSSSF
+2020-0029,Confiança,Everton,58,,normal,RSSSF
+2020-0030,Sergipe,Renato Camilo,36,,normal,RSSSF
+2020-0030,Frei Paulistano,Ramalho,31,,normal,RSSSF
+2020-0031,Frei Paulistano,Luan,47,,normal,RSSSF
+2020-0031,Frei Paulistano,Lopeu,90,,normal,RSSSF
+2020-0031,Itabaiana,David Coió,74,,penalti,RSSSF
+2020-0032,Confiança,Mikael,69,,normal,RSSSF
+2020-0032,Confiança,Rafael Villa,,,normal,RSSSF
+2020-0032,Sergipe,Dinda,80,,normal,RSSSF
+2020-0032,Sergipe,Abner,85,,normal,RSSSF
+2020-0033,Sergipe,Geovani,57,,contra,RSSSF
+2020-0033,Sergipe,Ewerton Ageu,65,,normal,RSSSF
+2020-0033,Itabaiana,Thiago Santos,40,,normal,RSSSF
+2020-0034,Confiança,Mikael,7,,normal,RSSSF
+2020-0035,Itabaiana,Thiago Santos,36,,normal,RSSSF
+2020-0035,Sergipe,Daniel,21,,normal,RSSSF
+2020-0035,Sergipe,Daniel,63,,normal,RSSSF
+2020-0035,Sergipe,Pedrinho,22,,normal,RSSSF
+2020-0035,Sergipe,Abner,49,,normal,RSSSF
+2020-0036,Confiança,Reis,18,,normal,RSSSF
+2020-0036,Confiança,Reis,55,,normal,RSSSF
+2020-0036,Confiança,Danilo Pires,45,,normal,RSSSF
+2020-0036,Confiança,Mikael,69,,normal,RSSSF
+2020-0037,Itabaiana,Thiago Santos,49,,normal,RSSSF
+2020-0037,Itabaiana,Pedro Henrique,83,,normal,RSSSF
+2020-0038,Sergipe,Ewerton Ageu,78,,penalti,RSSSF
+2020-0040,Confiança,Reis,60,,penalti,RSSSF
+2020-0040,Itabaiana,David Coió,64,,penalti,RSSSF
+2021-0001,Confiança,Willians Santana,,,normal,RSSSF
+2021-0001,Confiança,Lucas Barcelos,,,normal,RSSSF
+2021-0001,Atlético Gloriense,Gustavo,,,normal,RSSSF
+2021-0002,Lagarto,Felipe Alves,,,normal,RSSSF
+2021-0002,Lagarto,Júnior Mandacaru,,,normal,RSSSF
+2021-0002,Lagarto,Charles,,,normal,RSSSF
+2021-0003,Maruinense,Luiz Fernando,,,normal,RSSSF
+2021-0003,Sergipe,Paulinho,,,normal,RSSSF
+2021-0005,Sergipe,Doda,,,normal,RSSSF
+2021-0005,Lagarto,Christian Aguada,,,normal,RSSSF
+2021-0005,Lagarto,Charles,,,normal,RSSSF
+2021-0005,Lagarto,Felipe Alves,,,normal,RSSSF
+2021-0006,Boca Júnior-SE,Felipe Augusto,,,normal,RSSSF
+2021-0006,Boca Júnior-SE,Igor,,,normal,RSSSF
+2021-0006,Boca Júnior-SE,Mano,,,normal,RSSSF
+2021-0008,Confiança,Lucas Barcelos,,,normal,RSSSF
+2021-0008,Confiança,Lucas Barcelos,,,normal,RSSSF
+2021-0008,Confiança,Cristiano,,,normal,RSSSF
+2021-0008,Confiança,Cristiano,,,normal,RSSSF
+2021-0008,Confiança,Robinho,,,normal,RSSSF
+2021-0008,Confiança,Caíque Sá,,,normal,RSSSF
+2021-0010,Itabaiana,Rafael,,,normal,RSSSF
+2021-0011,Sergipe,Hiago,,,normal,RSSSF
+2021-0011,Sergipe,Paulinho,,,normal,RSSSF
+2021-0011,Sergipe,Erick Bahia,,,normal,RSSSF
+2021-0012,Lagarto,Charles,,,normal,RSSSF
+2021-0012,Lagarto,Felipe Alves,,,normal,RSSSF
+2021-0012,Lagarto,Felipe Alves,,,normal,RSSSF
+2021-0012,Lagarto,Candinho,,,normal,RSSSF
+2021-0012,Frei Paulistano,Wayni Henrique,,,normal,RSSSF
+2021-0013,Boca Júnior-SE,Guilherme Nicolodi,,,normal,RSSSF
+2021-0013,Boca Júnior-SE,Mano,,,normal,RSSSF
+2021-0013,Atlético Gloriense,Lucas,,,normal,RSSSF
+2021-0014,Maruinense,Luiz Fernando,,,normal,RSSSF
+2021-0014,Maruinense,Luiz Fernando,,,normal,RSSSF
+2021-0014,Maruinense,José Lucas,,,normal,RSSSF
+2021-0014,Maruinense,José Lucas,,,normal,RSSSF
+2021-0014,Maruinense,Valdeir,,,normal,RSSSF
+2021-0014,Maruinense,Valdeir,,,normal,RSSSF
+2021-0014,Maruinense,Aderlan,,,normal,RSSSF
+2021-0014,América de Pedrinhas,Augusto César,,,normal,RSSSF
+2021-0014,América de Pedrinhas,Erany Bispo,,,normal,RSSSF
+2024-0001,Falcon FC,Kaique Silva,57,,normal,RSSSF
+2024-0001,Falcon FC,Capone,72,,normal,RSSSF
+2024-0001,Dorense,HUdson,70,,normal,RSSSF
+2024-0001,Dorense,HUdson,83,,normal,RSSSF
+2024-0001,Dorense,Cristiano Sergipano,75,,normal,RSSSF
+2024-0002,Atlético Gloriense,Fábio Júnior,33,,normal,RSSSF
+2024-0002,Sergipe,Obina,40,,normal,RSSSF
+2024-0002,Sergipe,Obina,73,,normal,RSSSF
+2024-0002,Sergipe,Mardley,42,,normal,RSSSF
+2024-0002,Sergipe,Arthur Santos,81,,normal,RSSSF
+2024-0003,Confiança,Ricardo Bueno,11,,normal,RSSSF
+2024-0003,Confiança,Ricardo Bueno,76,,normal,RSSSF
+2024-0003,Confiança,Luizinho,14,,normal,RSSSF
+2024-0003,Olímpico-SE,Guilherme Bastos,31,,normal,RSSSF
+2024-0004,América-SE,Luan,69,,normal,RSSSF
+2024-0004,Lagarto,Thiaguinho,33,,normal,RSSSF
+2024-0004,Lagarto,Nael,42,,normal,RSSSF
+2024-0005,AD Carmópolis,Rafhael,4,,normal,RSSSF
+2024-0005,AD Carmópolis,Pablo Henrique,79,,normal,RSSSF
+2024-0006,AD Carmópolis,Everton,43,,normal,RSSSF
+2024-0007,Lagarto,Cássio,90,4,normal,RSSSF
+2024-0007,Falcon FC,Gabriel Venâncio,82,,penalti,RSSSF
+2024-0009,Confiança,Raphael,12,,normal,RSSSF
+2024-0010,Sergipe,Arthur Santos,49,,normal,RSSSF
+2024-0010,América-SE,Polinho,69,,normal,RSSSF
+2024-0011,Falcon FC,Gabriel Venâncio,35,,normal,RSSSF
+2024-0011,Falcon FC,Davi,88,,normal,RSSSF
+2024-0011,Olímpico-SE,Papel,25,,normal,RSSSF
+2024-0012,América-SE,Mano,75,,normal,RSSSF
+2024-0012,América-SE,Mano,90,5,normal,RSSSF
+2024-0013,Confiança,Ricardo Bueno,28,,normal,RSSSF
+2024-0013,Confiança,Rafael Furtado,79,,normal,RSSSF
+2024-0013,AD Carmópolis,Caique Sá,34,,normal,RSSSF
+2024-0014,Sergipe,Tony,30,,normal,RSSSF
+2024-0014,Sergipe,Erik Gabriel,62,,normal,RSSSF
+2024-0015,Lagarto,Miller Dias,21,,normal,RSSSF
+2024-0015,Lagarto,Thiaguinho,57,,penalti,RSSSF
+2024-0015,Atlético Gloriense,Artur,22,,normal,RSSSF
+2024-0016,Confiança,Lucas Rian,90,2,normal,RSSSF
+2024-0017,Olímpico-SE,Rafael,89,,normal,RSSSF
+2024-0017,Dorense,Reny,18,,normal,RSSSF
+2024-0017,Dorense,Reny,84,,normal,RSSSF
+2024-0018,Atlético Gloriense,Fábio Júnior,47,,normal,RSSSF
+2024-0018,Atlético Gloriense,Fábio Júnior,64,,normal,RSSSF
+2024-0018,Itabaiana,Schutz,12,,normal,RSSSF
+2024-0018,Itabaiana,Matheus,77,,penalti,RSSSF
+2024-0018,Itabaiana,Léo Carvalho,88,,normal,RSSSF
+2024-0020,América-SE,Jerfesson,49,,normal,RSSSF
+2024-0020,América-SE,Iuri,81,,normal,RSSSF
+2024-0021,Lagarto,Felipe Alves,31,,normal,RSSSF
+2024-0021,Lagarto,Felipe Alves,57,,normal,RSSSF
+2024-0021,Lagarto,Felipe Alves,59,,normal,RSSSF
+2024-0021,Dorense,Reny,73,,penalti,RSSSF
+2024-0023,Sergipe,Diego Aragão,32,,normal,RSSSF
+2024-0023,Sergipe,Diego Aragão,89,,normal,RSSSF
+2024-0023,Confiança,Lucas Rian,12,,normal,RSSSF
+2024-0024,Falcon FC,Gabriel Venâncio,70,,normal,RSSSF
+2024-0024,Falcon FC,Jonatan Guerreiro,90,3,normal,RSSSF
+2024-0024,Falcon FC,Lucas Zanatelli,90,9,normal,RSSSF
+2024-0024,Atlético Gloriense,Pedrinho,21,,normal,RSSSF
+2024-0025,Itabaiana,Schutz,78,,normal,RSSSF
+2024-0025,Itabaiana,Schutz,90,5,normal,RSSSF
+2024-0027,Olímpico-SE,Tiquinho,61,,normal,RSSSF
+2024-0027,Lagarto,Miller Dias,17,,normal,RSSSF
+2024-0027,Lagarto,Nael,39,,normal,RSSSF
+2024-0027,Lagarto,Thiaguinho,73,,penalti,RSSSF
+2024-0028,Sergipe,Tony,37,,normal,RSSSF
+2024-0029,Dorense,Hudson,90,,normal,RSSSF
+2024-0030,Sergipe,Tony,21,,normal,RSSSF
+2024-0031,Lagarto,Felipe Alves,3,,normal,RSSSF
+2024-0031,Lagarto,Thiaguinho,35,,normal,RSSSF
+2024-0032,Atlético Gloriense,Thiaguinho,37,,normal,RSSSF
+2024-0033,Itabaiana,Schutz,39,,normal,RSSSF
+2024-0033,Itabaiana,Schutz,71,,normal,RSSSF
+2024-0033,Itabaiana,Tiago Souza,82,,normal,RSSSF
+2024-0033,Itabaiana,Tiago Souza,90,,normal,RSSSF
+2024-0035,Confiança,Alisson,37,,contra,RSSSF
+2024-0035,Confiança,Alisson,68,,contra,RSSSF
+2024-0035,Confiança,Alisson,81,,contra,RSSSF
+2024-0035,Confiança,Alisson,86,,contra,RSSSF
+2024-0036,Falcon FC,Gabriel Venâncio,48,,normal,RSSSF
+2024-0037,Olímpico-SE,Guilherme Bastos,57,,normal,RSSSF
+2024-0039,América-SE,Ítalo,40,,normal,RSSSF
+2024-0039,América-SE,Ítalo,57,,normal,RSSSF
+2024-0039,América-SE,Ítalo,88,,normal,RSSSF
+2024-0039,América-SE,Ítalo,90,,normal,RSSSF
+2024-0041,Itabaiana,Matheus,90,2,normal,RSSSF
+2024-0044,Confiança,Leonardo David,19,,normal,RSSSF
+2024-0044,Confiança,Leonardo David,90,2,normal,RSSSF
+2024-0045,Sergipe,Erik Gabriel,57,,normal,RSSSF
+2024-0049,Olímpico-SE,Pingo,4,,normal,RSSSF
+2025-0001,Falcon FC,Vitor Alagoano,45,3,normal,RSSSF
+2025-0001,Falcon FC,Arthur Caculé,52,,normal,RSSSF
+2025-0002,Sergipe,Lucas Straub,85,,normal,RSSSF
+2025-0002,Barra-SE,Thauã,30,,normal,RSSSF
+2025-0003,Lagarto,Ronan,45,1,normal,RSSSF
+2025-0003,Lagarto,Miller Dias,62,,normal,RSSSF
+2025-0003,América-SE,Elimar,76,,normal,RSSSF
+2025-0004,Itabaiana,Matheus,4,,penalti,RSSSF
+2025-0004,Itabaiana,Romarinho,30,,normal,RSSSF
+2025-0004,AD Carmópolis,Everton,43,,normal,RSSSF
+2025-0005,Confiança,André Lima,13,,penalti,RSSSF
+2025-0005,Confiança,Rodriguinho,21,,normal,RSSSF
+2025-0005,Confiança,Breiner Camilo,63,,normal,RSSSF
+2025-0005,Confiança,Ronald Camarão,84,,normal,RSSSF
+2025-0005,Confiança,Luiz Otávio,90,,normal,RSSSF
+2025-0005,Guarany-SE,Ryan Antoni,71,,penalti,RSSSF
+2025-0006,América-SE,Jonathan,68,,penalti,RSSSF
+2025-0007,AD Carmópolis,Dudu,44,,normal,RSSSF
+2025-0007,Sergipe,Bambam,33,,normal,RSSSF
+2025-0007,Sergipe,Léo Fernandes,43,,normal,RSSSF
+2025-0008,Falcon FC,Dandan,30,,normal,RSSSF
+2025-0008,Confiança,Rodriguinho,12,,normal,RSSSF
+2025-0008,Confiança,Fábio Silva,23,,normal,RSSSF
+2025-0008,Confiança,Thiago Santos,59,,normal,RSSSF
+2025-0010,Lagarto,Rhuan,37,,normal,RSSSF
+2025-0010,Lagarto,Ronan,55,,normal,RSSSF
+2025-0010,Lagarto,João Marcos,74,,normal,RSSSF
+2025-0010,Lagarto,Nael,79,,normal,RSSSF
+2025-0011,Itabaiana,Wendel,29,,normal,RSSSF
+2025-0011,Sergipe,Reny,57,,normal,RSSSF
+2025-0012,Falcon FC,Everson,2,,normal,RSSSF
+2025-0012,Falcon FC,Palominha,49,,normal,RSSSF
+2025-0012,Falcon FC,Palominha,60,,normal,RSSSF
+2025-0012,Falcon FC,David,87,,normal,RSSSF
+2025-0013,Guarany-SE,João Marcos,24,,normal,RSSSF
+2025-0013,Itabaiana,Wendel,7,,normal,RSSSF
+2025-0014,Lagarto,Índio,14,,normal,RSSSF
+2025-0014,Lagarto,Miller Dias,28,,normal,RSSSF
+2025-0014,Lagarto,Rhuan,38,,normal,RSSSF
+2025-0014,Lagarto,Ronan,40,,normal,RSSSF
+2025-0014,Lagarto,Nael,85,,normal,RSSSF
+2025-0015,América-SE,Aldair Berimbau,11,,normal,RSSSF
+2025-0015,Itabaiana,João Vitor,55,,normal,RSSSF
+2025-0016,Falcon FC,Lucas Lopes,29,,normal,RSSSF
+2025-0017,Guarany-SE,Palhinha,66,,normal,RSSSF
+2025-0018,Lagarto,Bruno Gonçalves,70,,normal,RSSSF
+2025-0018,Dorense,Jeferson,64,,normal,RSSSF
+2025-0019,AD Carmópolis,Nixon,22,,penalti,RSSSF
+2025-0019,Confiança,Neto Oliveira,72,,normal,RSSSF
+2025-0019,Confiança,Fábio Silva,77,,normal,RSSSF
+2025-0020,América-SE,Aldair Berimbau,80,,normal,RSSSF
+2025-0020,Confiança,Valdir Júnior,86,,normal,RSSSF
+2025-0021,Sergipe,Adriano Jr,90,3,normal,RSSSF
+2025-0022,Itabaiana,João Vitor,16,,normal,RSSSF
+2025-0022,Itabaiana,Gabriel Henrique,53,,normal,RSSSF
+2025-0022,Itabaiana,Neném,64,,normal,RSSSF
+2025-0022,Itabaiana,Wendel,71,,normal,RSSSF
+2025-0023,América-SE,Aldair Berimbau,56,,normal,RSSSF
+2025-0023,América-SE,Aldair Berimbau,69,,normal,RSSSF
+2025-0023,América-SE,Jonathan,64,,penalti,RSSSF
+2025-0024,Confiança,André Lima,6,,normal,RSSSF
+2025-0024,Confiança,Rodriguinho,42,,normal,RSSSF
+2025-0024,Confiança,Breiner Camilo,69,,normal,RSSSF
+2025-0024,Confiança,Neto Oliveira,90,,normal,RSSSF
+2025-0025,Barra-SE,Ronaldo,61,,normal,RSSSF
+2025-0025,Barra-SE,Helber Silva,75,,normal,RSSSF
+2025-0025,Barra-SE,Ismael,82,,normal,RSSSF
+2025-0025,AD Carmópolis,Felipe,46,,normal,RSSSF
+2025-0025,AD Carmópolis,Felipe,70,,normal,RSSSF
+2025-0026,Dorense,Lucas Santana,69,,normal,RSSSF
+2025-0026,Guarany-SE,Jerfesson,1,,normal,RSSSF
+2025-0026,Guarany-SE,Pedrinho,69,,normal,RSSSF
+2025-0027,Itabaiana,João Vitor,55,,normal,RSSSF
+2025-0028,Barra-SE,Andrey,7,,normal,RSSSF
+2025-0029,Confiança,Ronald Camarão,73,,normal,RSSSF
+2025-0029,Confiança,Neto Oliveira,81,,normal,RSSSF
+2025-0029,Sergipe,Reny,25,,normal,RSSSF
+2025-0030,Falcon FC,Arthur Caculé,10,,normal,RSSSF
+2025-0030,Falcon FC,Lucas Lopes,87,,normal,RSSSF
+2025-0030,Falcon FC,Lucas Lopes,90,1,normal,RSSSF
+2025-0030,AD Carmópolis,Thierry,50,,normal,RSSSF
+2025-0030,AD Carmópolis,Sorriso,62,,normal,RSSSF
+2025-0031,Guarany-SE,Rayamersson,73,,normal,RSSSF
+2025-0031,Guarany-SE,Paulo Henrique,90,3,normal,RSSSF
+2025-0032,AD Carmópolis,Sorriso,90,,normal,RSSSF
+2025-0032,América-SE,Michel,45,,normal,RSSSF
+2025-0033,Confiança,Adryan,25,,normal,RSSSF
+2025-0033,Confiança,Rodriguinho,42,,normal,RSSSF
+2025-0033,Confiança,Breiner Camilo,57,,normal,RSSSF
+2025-0033,Confiança,Fábio Silva,60,,penalti,RSSSF
+2025-0033,Confiança,Ronald Camarão,64,,normal,RSSSF
+2025-0033,Confiança,Ronald Camarão,85,,normal,RSSSF
+2025-0033,Confiança,Neto Oliveira,72,,normal,RSSSF
+2025-0033,Confiança,Neto Oliveira,88,,normal,RSSSF
+2025-0033,Barra-SE,Caio Miranda,17,,penalti,RSSSF
+2025-0034,Lagarto,Rhuan,15,,normal,RSSSF
+2025-0034,Lagarto,Nael,20,,normal,RSSSF
+2025-0034,Lagarto,Nael,48,,normal,RSSSF
+2025-0034,Lagarto,Rômulo,84,,normal,RSSSF
+2025-0035,Itabaiana,Jackson,46,,normal,RSSSF
+2025-0035,Itabaiana,Jackson,55,,normal,RSSSF
+2025-0035,Itabaiana,Gabriel Santiago,88,,normal,RSSSF
+2025-0035,Itabaiana,Wendel,90,4,normal,RSSSF
+2025-0035,Dorense,Vaninho,63,,normal,RSSSF
+2025-0036,Dorense,Jeferson,27,,normal,RSSSF
+2025-0036,Dorense,Everton,81,,normal,RSSSF
+2025-0037,AD Carmópolis,Felipinho,70,,normal,RSSSF
+2025-0037,Lagarto,Ronan,4,,normal,RSSSF
+2025-0038,Sergipe,Pedro Henrique,1,,normal,RSSSF
+2025-0038,Sergipe,Pedro Henrique,55,,normal,RSSSF
+2025-0038,Sergipe,Léo Fernandes,31,,penalti,RSSSF
+2025-0038,Sergipe,Reny,74,,penalti,RSSSF
+2025-0040,América-SE,Renato,4,,normal,RSSSF
+2025-0041,Guarany-SE,João Marcos,34,,normal,RSSSF
+2025-0041,Guarany-SE,Alanderson,51,,normal,RSSSF
+2025-0041,AD Carmópolis,Brendon Pereira,85,,normal,RSSSF
+2025-0042,América-SE,Carlos Henrique,46,,normal,RSSSF
+2025-0043,Lagarto,Ronan,2,,normal,RSSSF
+2025-0043,Lagarto,Rômulo,16,,normal,RSSSF
+2025-0043,Lagarto,Naylhor,21,,normal,RSSSF
+2025-0044,Dorense,Mano,21,,penalti,RSSSF
+2025-0044,Dorense,Lucas Santana,37,,normal,RSSSF
+2025-0044,Confiança,Neto Oliveira,13,,normal,RSSSF
+2025-0045,Itabaiana,Jackson,10,,normal,RSSSF
+2025-0045,Itabaiana,Luis Fernando,59,,normal,RSSSF
+2025-0045,Itabaiana,Carlos Coppetti,72,,normal,RSSSF
+2025-0045,Itabaiana,Kesley,81,,penalti,RSSSF
+2025-0045,Barra-SE,Ronaldo,42,,normal,RSSSF
+2025-0045,Barra-SE,Ronaldo,46,,normal,RSSSF
+2025-0046,América-SE,Danilo Itaporanga,38,,normal,RSSSF
+2025-0048,Itabaiana,Gabriel Santiago,24,,normal,RSSSF
+2025-0048,Itabaiana,Leílson,32,,normal,RSSSF
+2025-0049,Falcon FC,Uéslei,43,,normal,RSSSF
+2025-0049,Confiança,André Lima,18,,penalti,RSSSF
+2025-0049,Confiança,Ronald Camarão,46,,normal,RSSSF
+2025-0050,América-SE,Michel,45,,normal,RSSSF
+2025-0050,Itabaiana,Wendel,41,,normal,RSSSF
+2025-0051,Itabaiana,Jackson,88,,normal,RSSSF
+2025-0052,Confiança,Ronald Camarão,17,,normal,RSSSF
+2025-0052,Confiança,Luiz Otávio,29,,normal,RSSSF
+2025-0052,Confiança,Neto Oliveira,88,,normal,RSSSF
+2025-0053,Itabaiana,Wendel,22,,normal,RSSSF
+2025-0053,Confiança,Neto Oliveira,3,,normal,RSSSF
+2025-0053,Confiança,Matheus Blade,68,,normal,RSSSF
+2025-0054,Confiança,Fábio Silva,47,,penalti,RSSSF
+2025-0054,Itabaiana,Carlos Coppetti,19,,normal,RSSSF
+2026-0001,Confiança,Wendel,29,,normal,RSSSF
+2026-0001,Confiança,Lorran,53,,normal,RSSSF
+2026-0001,Confiança,Danielzinho,90,1,normal,RSSSF
+2026-0002,Lagarto,Jefferson Baiano,45,,normal,RSSSF
+2026-0002,Lagarto,Lucas Bessa,52,,normal,RSSSF
+2026-0002,Falcon FC,Railson,33,,normal,RSSSF
+2026-0002,Falcon FC,Patrick Torelli,57,,normal,RSSSF
+2026-0003,Guarany-SE,Felinto,1,,normal,RSSSF
+2026-0003,Guarany-SE,Kaio Henrique,64,,normal,RSSSF
+2026-0003,Guarany-SE,João Guilherme,76,,normal,RSSSF
+2026-0003,Dorense,Aldair,8,,normal,RSSSF
+2026-0004,América-SE,Wesley Ceifador,49,,normal,RSSSF
+2026-0004,América-SE,Índio,90,2,normal,RSSSF
+2026-0004,Sergipe,Juliano Fabro,71,,falta,RSSSF
+2026-0004,Sergipe,Lucas Mineiro,79,,normal,RSSSF
+2026-0005,Itabaiana,Isaque,56,,normal,RSSSF
+2026-0006,Itabaiana,Luan Silva,49,,penalti,RSSSF
+2026-0006,Itabaiana,Yago Henrique,64,,normal,RSSSF
+2026-0007,Dorense,Diego Marcos,68,,normal,RSSSF
+2026-0007,Dorense,Vaninho,75,,normal,RSSSF
+2026-0007,América-SE,Obina,48,,falta,RSSSF
+2026-0007,América-SE,Tiquinho,60,,normal,RSSSF
+2026-0008,Sergipe,Marlon Martins,5,,normal,RSSSF
+2026-0008,Guarany-SE,Everton,40,,normal,RSSSF
+2026-0009,Atlético Gloriense,Geovani,21,,normal,RSSSF
+2026-0009,Desportiva Aracaju,Eder Batista,45,3,normal,RSSSF
+2026-0010,Confiança,Iago Silva,1,,normal,RSSSF
+2026-0010,Confiança,Wendel,14,,normal,RSSSF
+2026-0010,Lagarto,Bruninho,38,,normal,RSSSF
+2026-0010,Lagarto,Rodriguinho,90,3,normal,RSSSF
+2026-0011,América-SE,Dudu,4,,normal,RSSSF
+2026-0011,América-SE,Yuri Mamute,42,,falta,RSSSF
+2026-0012,Lagarto,Bruninho,20,,normal,RSSSF
+2026-0012,Lagarto,Soares,35,,normal,RSSSF
+2026-0014,Sergipe,Matheus Neris,37,,normal,RSSSF
+2026-0015,Desportiva Aracaju,David,62,,normal,RSSSF
+2026-0015,Dorense,Jussimar,47,,penalti,RSSSF
+2026-0015,Dorense,Pedro Bahia,90,2,normal,RSSSF
+2026-0016,Atlético Gloriense,Fábio Júnior,14,,normal,RSSSF
+2026-0016,Atlético Gloriense,Gean,45,3,normal,RSSSF
+2026-0016,Confiança,Ícaro,78,,normal,RSSSF
+2026-0017,Sergipe,Lucas Mineiro,30,,normal,RSSSF
+2026-0017,Sergipe,Juliano Fabro,37,,falta,RSSSF
+2026-0018,Dorense,Aldair,61,,normal,RSSSF
+2026-0018,Lagarto,Lucas Bessa,10,,falta,RSSSF
+2026-0018,Lagarto,Erik Gabriel,35,,normal,RSSSF
+2026-0018,Lagarto,Rodriguinho,73,,normal,RSSSF
+2026-0018,Lagarto,Guilherme Vieira,88,,normal,RSSSF
+2026-0018,Lagarto,Gionnotti,90,1,normal,RSSSF
+2026-0020,Itabaiana,Jonata Bastos,77,,normal,RSSSF
+2026-0020,Itabaiana,Jonata Bastos,85,,normal,RSSSF
+2026-0020,Desportiva Aracaju,Pedro Santos,49,,normal,RSSSF
+2026-0021,Guarany-SE,Luiz Henrique,17,,normal,RSSSF
+2026-0021,Guarany-SE,Luiz Henrique,51,,normal,RSSSF
+2026-0021,Guarany-SE,Igor Reis,64,,penalti,RSSSF
+2026-0021,Atlético Gloriense,Fábio Júnior,63,,penalti,RSSSF
+2026-0021,Atlético Gloriense,Geovani,90,5,normal,RSSSF
+2026-0023,Dorense,Cleriston,4,,normal,RSSSF
+2026-0025,Sergipe,Juliano Fabro,81,,normal,RSSSF
+2026-0026,Falcon FC,Uéslei,67,,penalti,RSSSF
+2026-0026,Falcon FC,Patrick Torelli,74,,normal,RSSSF
+2026-0026,Atlético Gloriense,Beto,45,2,normal,RSSSF
+2026-0027,Sergipe,Andrey Dias,54,,normal,RSSSF
+2026-0027,Sergipe,Paulo Henrique,60,,normal,RSSSF
+2026-0028,Itabaiana,Yago Henrique,60,,penalti,RSSSF
+2026-0028,Itabaiana,Leílson,79,,normal,RSSSF
+2026-0028,Itabaiana,Jair,83,,normal,RSSSF
+2026-0030,Confiança,Maikon Aquino,89,,normal,RSSSF
+2026-0031,América-SE,Obina,38,,falta,RSSSF
+2026-0031,América-SE,Biro Biro,90,3,normal,RSSSF
+2026-0031,Falcon FC,Davi Santos,21,,normal,RSSSF
+2026-0032,Atlético Gloriense,Diogo,57,,normal,RSSSF
+2026-0032,Atlético Gloriense,Beto,87,,normal,RSSSF
+2026-0032,Lagarto,Rodriguinho,79,,normal,RSSSF
+2026-0033,Sergipe,Zé Artur,36,,penalti,RSSSF
+2026-0033,Sergipe,Andrey Dias,70,,normal,RSSSF
+2026-0033,Dorense,Jussimar,15,,penalti,RSSSF
+2026-0034,Guarany-SE,Kaio Henrique,45,3,normal,RSSSF
+2026-0034,Guarany-SE,Gabriel Cardoso,60,,normal,RSSSF
+2026-0034,Desportiva Aracaju,Luiz Fernando,28,,normal,RSSSF
+2026-0035,Confiança,Lorran,73,,normal,RSSSF
+2026-0036,Sergipe,Thierry,58,,normal,RSSSF
+2026-0036,Sergipe,Marlon Martins,70,,normal,RSSSF
+2026-0036,Atlético Gloriense,Beto,45,,normal,RSSSF
+2026-0037,Falcon FC,André Castro,82,,penalti,RSSSF
+2026-0038,Itabaiana,Isaque,11,,normal,RSSSF
+2026-0038,Itabaiana,Luan Silva,21,,normal,RSSSF
+2026-0038,Itabaiana,Werison,43,,normal,RSSSF
+2026-0039,Dorense,Jussimar,19,,normal,RSSSF
+2026-0039,Confiança,Guilherme Nunes,50,,normal,RSSSF
+2026-0039,Confiança,Wendel,83,,normal,RSSSF
+2026-0040,Desportiva Aracaju,Marcolino Neto,86,,normal,RSSSF
+2026-0040,Lagarto,Soares,36,,normal,RSSSF
+2026-0040,Lagarto,Gionnotti,82,,normal,RSSSF
+2026-0040,Lagarto,Rodriguinho,89,,normal,RSSSF
+2026-0041,Atlético Gloriense,Fábio Júnior,2,,normal,RSSSF
+2026-0041,Atlético Gloriense,Fábio Júnior,34,,normal,RSSSF
+2026-0041,Atlético Gloriense,Fábio Júnior,78,,normal,RSSSF
+2026-0041,Atlético Gloriense,Diogo,70,,normal,RSSSF
+2026-0041,Atlético Gloriense,Nino Mipibu,87,,normal,RSSSF
+2026-0042,Falcon FC,André Castro,57,,normal,RSSSF
+2026-0042,Falcon FC,Railson,60,,normal,RSSSF
+2026-0043,Itabaiana,Dione,90,2,penalti,RSSSF
+2026-0043,Guarany-SE,João Guilherme,85,,normal,RSSSF
+2026-0045,Lagarto,Bruninho,4,,normal,RSSSF
+2026-0046,Itabaiana,Dione,17,,normal,RSSSF
+2026-0048,América-SE,Piauí,21,,normal,RSSSF
+2026-0048,América-SE,Danielzinho,23,,normal,RSSSF
+2026-0048,América-SE,Danielzinho,70,,normal,RSSSF
+2026-0049,Confiança,Sassá,69,,normal,RSSSF
+2026-0049,Itabaiana,Gustavo Crecci,65,,normal,RSSSF
+2026-0049,Itabaiana,Lucão,75,,normal,RSSSF
+2026-0050,América-SE,Obina,45,5,penalti,RSSSF
+2026-0050,Sergipe,Juliano Fabro,56,,penalti,RSSSF
+2026-0051,Confiança,Guilherme Nunes,17,,normal,RSSSF
+2026-0051,Confiança,Andrey Quintino,45,3,normal,RSSSF
+2026-0052,Sergipe,Lucas Mineiro,11,,normal,RSSSF
+2026-0052,América-SE,Danielzinho,65,,normal,RSSSF
+2026-0053,Itabaiana,Pedro Igor,82,,normal,RSSSF
+2026-0054,Confiança,Valdir Júnior,46,,normal,RSSSF
+2026-0054,Sergipe,Zé Artur,52,,normal,RSSSF
+2026-0055,Sergipe,Paulo Henrique,51,,normal,RSSSF

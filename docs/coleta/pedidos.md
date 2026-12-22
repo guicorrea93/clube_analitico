@@ -2490,3 +2490,55 @@ Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pel
    - 13 casos de clube com 2 jogos no mesmo dia (2008: 5);
    - a página de 1993, que precisou de três correções para juntar títulos, grupos e nomes partidos.
 8. **Próximo campeonato:** o Sergipano (`bra-se-1`, 18º do RNF), só com o ok do Guilherme, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — bra-se-1 (Sergipano) — 22/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 22/12.
+
+1. **O que foi feito:**
+   - **Números:** 103 edições (1918 a 2026, sem 1919, 1925, 1926, 1930, 1931, 1938 e 2027), 75 com jogos e 28 só com
+     campeão e vice; 6.752 jogos; 55 clubes (40 novos no banco); gols com autor: 14% (2.604 de 17.967); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablessz/se{ano}.htm`; o site estava fora do ar em 22/12 e as 73 páginas vieram do
+     Internet Archive, `rsssfbrasil/origem.json`); ogol (jogos de 2001 a 2026); Futebol Nacional (1918 e 1968-1971, D-60;
+     as datas que faltam em 23 anos; o resumo da competição como 3ª lista); Wikipédia pt (campeão e vice).
+   - **Código:** `coleta/bra-se-1/`, copiado do Maranhense. A tabela da Wikipédia tem a coluna "Final" entre o campeão e
+     o vice; os anos 1943-1958 têm a divisão da capital e a do interior à parte ("Fase regional") e as finais estaduais
+     ("Final"), como no Gaúcho e no Catarinense.
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 103 edições, 6.752 jogos, 40 clubes novos, nenhuma trava (aviso: 6 clubes sem cidade).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-se-1` (competição nova: nome curto "Sergipano", região SE);
+   - 1982 tem título dividido (`co_campeao` = Sergipe); 2000: Sergipe campeão, com nota, e sem vice;
+   - os W.O. vêm como "awd" sem gols (D-59 A), 66 jogos.
+5. **Decisões:**
+   - **Escopo (Guilherme, 22/12):** 2000 fica com o Sergipe, com nota (a Wikipédia dá o título "sub judice" e conta
+     também o Confiança).
+   - **Mudou na coleta:** 1918 passa ao Futebol Nacional (D-60: 6 de 8 jogos); 1990, 1991 e 1997 ficam só com o pódio
+     porque as páginas não vieram (o site fora do ar e o Internet Archive sem cópia): **baixar de novo e reimportar
+     quando a RSSSF voltar**; também faltam 2005, 2007, 2010 e 2022, que o ogol cobre.
+   - **Campeão:** pelas três listas; 2019 à mão (o nome da lista, "Associação Desportiva Freipaulistano", casava com a
+     Associação Desportiva Confiança); 2025 (Confiança) e 2026 (Sergipe) à mão.
+   - **Vice:** por duas das três fontes: VICE_PELA_WIKI (14 anos), VICE_PELA_TABELA (1969, 1999, 2001); sem vice em
+     1983 (sem acordo) e 2000.
+   - **Identidade dos clubes:**
+     - três Olímpicos: o FC de Aracaju (1943-1992 e 2000; hoje Olímpico Pirambu, 15728, fundado em 1931), o EC de
+       Itabaianinha (3372, fundado em 1958; 1993-1995 e 2002 em diante) e os dois em 1996;
+     - o "Olimpico Lagartense", campeão de 1998, é o Atlético Clube Lagartense (3323);
+     - o Lagarto EC (241324) até 1998 não é o Lagarto FC do ogol (39060, de 2009);
+     - o São Cristóvão de Carmópolis (até 2003) à parte do São Cristóvão do ogol (15725, de 2006);
+     - o ogol tem o Riachuelo FC duas vezes (3424 = 39066: CORRIGE_OGOL);
+     - mesmo clube: Itabaiana Coritiba = Coritiba-SE, Boca Junior = Boca Júnior-SE, Guarani (1998) = Guarany;
+     - cidades de 12 clubes que só a RSSSF tem (`cidades_rsssf.csv`).
+   - **Datas corrigidas** (`datas_corrigidas.csv`, 15): as finais de 1949, jogadas em 1950; jogos de 2015, 2017 e 2018 com a
+     data de outro jogo do confronto (Futebol Nacional).
+6. **O que não deu e pendências:**
+   - **RSSSF fora do ar:** reconferir todas as páginas com o site; baixar 1990, 1991, 1997, 2005, 2007, 2010 e 2022.
+   - **136 jogos sem data** (1972: 83, que o Futebol Nacional tem mas não casou pelos nomes).
+   - **Olímpico de 1994-1995:** o cabeçalho de 1995 não dá a cidade; ficou com o de Itabaianinha (o de 1993).
+   - **1954:** a página junta a final estadual (Passagem x Confiança) à final do interior.
+   - **Sem cidade:** 41º Batalhão, ADM, Arauá, Brasiliense, Cantagalo e Rio Branco.
+   - **2ª divisão, Torneio Início e taças:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:** as tabelas que não batem (123, contra 147), mais em 1978, 1989, 2004 e 2011;
+   18 casos de clube com 2 jogos no mesmo dia (2006: 8).
+8. **Próximos campeonatos:** os 9 estaduais que faltam (DF, PI, ES, TO, AC, RO, RR, MS, AP) têm propostas de escopo
+   feitas em 22/12, esperando o Guilherme; a construção só com a RSSSF de volta.

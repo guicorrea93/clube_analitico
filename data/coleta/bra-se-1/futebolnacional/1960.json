@@ -1,0 +1,858 @@
+{
+ "jogos_registrados": "94",
+ "jogos_com_resultado": "86",
+ "gols": "306",
+ "completude": "53.59",
+ "artilheiro": null,
+ "observacoes": "Em 1960 foi instituído o regime misto-profissional, sendo realizado o primeiro campeonato de profissionais Pesquisa: Vítor Dias Fontes: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1960-08-21",
+   "mandante": "Vasco",
+   "placar": "2-2",
+   "visitante": "Olímpico",
+   "code": "00DA6BDAA4E24C5B89BCDE9A1F8F1BF5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-08-21",
+   "mandante": "Itabaiana",
+   "placar": "0-2",
+   "visitante": "Propriá",
+   "code": "B9A54E9C73CD97C2954C88D75F147B4B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-08-27",
+   "mandante": "Sergipe",
+   "placar": "3-3",
+   "visitante": "Cotinguiba",
+   "code": "F2C7A8C99FC0D4D8E99C1A3EFF4D5C42",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-08-28",
+   "mandante": "Confiança",
+   "placar": "4-1",
+   "visitante": "Itabaiana",
+   "code": "4FE6CF8F6471B284441FECDEE6812E0E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-08-28",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Paulistano",
+   "code": "3CD4D013FDBCADC5A9F24044360C36D9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-03",
+   "mandante": "Cotinguiba",
+   "placar": "4-0",
+   "visitante": "Olímpico",
+   "code": "4D68B92BF8AEDF868D34F411A5EA369A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-04",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "4F118E00FF53B67734070A81E35E7DAF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-04",
+   "mandante": "Sergipe",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "9BAEAFB3F52BE649F67F085A0687690B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-10",
+   "mandante": "Paulistano",
+   "placar": "1-1",
+   "visitante": "Vasco",
+   "code": "99D0C341D8755F9DA61E0C4F0CB754F5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-11",
+   "mandante": "Confiança",
+   "placar": "5-2",
+   "visitante": "Cotinguiba",
+   "code": "D65ADDD8D77F2932EBB8AB1F82B0304B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-11",
+   "mandante": "Itabaiana",
+   "placar": "0-5",
+   "visitante": "Sergipe",
+   "code": "3BD658F023CC930F8E69D848B4BF7055",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-11",
+   "mandante": "Propriá",
+   "placar": "0-3",
+   "visitante": "América",
+   "code": "556432DDB3B4E02746891A0A2562939C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-17",
+   "mandante": "Vasco",
+   "placar": "3-5",
+   "visitante": "Itabaiana",
+   "code": "DC0313C4C500FA48A8D326D72FCD1622",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-18",
+   "mandante": "Olímpico",
+   "placar": "2-2",
+   "visitante": "Santa Cruz",
+   "code": "ED4235A960CF92E854E8CD2FB2DC9FDF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-18",
+   "mandante": "Propriá",
+   "placar": "2-1",
+   "visitante": "Paulistano",
+   "code": "1C50F446BC5517CEB9060E6E9C6EFED4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-24",
+   "mandante": "Olímpico",
+   "placar": "0-0",
+   "visitante": "Confiança",
+   "code": "093A2C7EA3177ABBF9F397A9DC860392",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-25",
+   "mandante": "Cotinguiba",
+   "placar": "0-4",
+   "visitante": "Paulistano",
+   "code": "0E893A2AE7400982FD7295BA4421CA2F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-09-25",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Vasco",
+   "code": "F326CBE7D834E4D59D3E1EBD0038DC96",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-01",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "2870C3DAEF30303A203E41DE6DAC48A7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-02",
+   "mandante": "Paulistano",
+   "placar": "-",
+   "visitante": "América",
+   "code": "27E56638FC7F872F6DF1D8A16E31AC99",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-02",
+   "mandante": "Propriá",
+   "placar": "2-0",
+   "visitante": "Cotinguiba",
+   "code": "3CFCE4484AE7037A252B9334DD464507",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-08",
+   "mandante": "Paulistano",
+   "placar": "2-3",
+   "visitante": "Olímpico",
+   "code": "8EFAC908C8199239AB6F4B654E44E0D1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-09",
+   "mandante": "Confiança",
+   "placar": "2-1",
+   "visitante": "Propriá",
+   "code": "EAD4E981179AF9A81AC0303AFBE458EE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-09",
+   "mandante": "Itabaiana",
+   "placar": "2-1",
+   "visitante": "Cotinguiba",
+   "code": "C2B230B8D66F0F7CFFB3F9D7A4EFFB5B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-09",
+   "mandante": "Santa Cruz",
+   "placar": "4-1",
+   "visitante": "América",
+   "code": "B0187BCBDFDD8EEF3B46498B676DA16C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-15",
+   "mandante": "Paulistano",
+   "placar": "-",
+   "visitante": "Itabaiana",
+   "code": "14E97AE9864E2E54B8BB1B3666BD495B",
+   "nota": "[Adiado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-16",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Olímpico",
+   "code": "2F7755969F4F3DC92CB6A438CDABC572",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-22",
+   "mandante": "Vasco",
+   "placar": "2-1",
+   "visitante": "Confiança",
+   "code": "2E651925607A0BB30EE566D351B7EFDF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-23",
+   "mandante": "Cotinguiba",
+   "placar": "2-1",
+   "visitante": "América",
+   "code": "199E2F596D201069CCAB58A08946E368",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-23",
+   "mandante": "Propriá",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "B8ADD14E78B46DF7EFD94FDA98B6DC68",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-30",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Olímpico",
+   "code": "F39C4762DF0B1CDED754EA288AA9057F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-30",
+   "mandante": "Paulistano",
+   "placar": "1-4",
+   "visitante": "Sergipe",
+   "code": "AC5F07C96BA6B42C927E85C728C20E97",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-30",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Itabaiana",
+   "code": "8761AB62B8812902CDAC6A9FA934558B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-01",
+   "mandante": "Vasco",
+   "placar": "2-4",
+   "visitante": "Propriá",
+   "code": "94BA42FDCAA878F929D68ECCA2D7F3B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-05",
+   "mandante": "Cotinguiba",
+   "placar": "0-3",
+   "visitante": "Santa Cruz",
+   "code": "21D89C6694D5631098093D79E08F4710",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-06",
+   "mandante": "Confiança",
+   "placar": "3-0",
+   "visitante": "Paulistano",
+   "code": "D522AD68D1D5057489F34F0510353DF6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-06",
+   "mandante": "Itabaiana",
+   "placar": "1-2",
+   "visitante": "Olímpico",
+   "code": "297DBBF181BDC789148D700D64C50803",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-06",
+   "mandante": "Propriá",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "E804867576C4ABBC357C78E57373AF80",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-12",
+   "mandante": "Sergipe",
+   "placar": "4-2",
+   "visitante": "América",
+   "code": "90C5444BD3D43A58C34370AB817E95DD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-13",
+   "mandante": "Cotinguiba",
+   "placar": "1-3",
+   "visitante": "Vasco",
+   "code": "D655558DA0174BD76780C92426C136C2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-13",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "98787C81109FC428783E753F93DCDA8A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-15",
+   "mandante": "Olímpico",
+   "placar": "2-1",
+   "visitante": "Propriá",
+   "code": "1EA8B6A6482ECF9DDADD63EE031FAD46",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-20",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Itabaiana",
+   "code": "B4BE93E9CF6C2B8350FADE08503272FF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-20",
+   "mandante": "Sergipe",
+   "placar": "0-1",
+   "visitante": "Vasco",
+   "code": "84351043D6958CAB301E09936515F711",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-11-27",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Vasco",
+   "code": "57F0FB7CAC707BE70B82C106134D89E3",
+   "nota": "[Adiado do dia 16/10]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-12-04",
+   "mandante": "América",
+   "placar": "4-3",
+   "visitante": "Paulistano",
+   "code": "1CA41D091903ACA0A251DAA2C52C9ACF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-12-04",
+   "mandante": "Confiança",
+   "placar": "-",
+   "visitante": "Vasco",
+   "code": "B0A321FABFD218827FAE6D51C5502F48",
+   "nota": "[Dúvida] [Confiança venceu]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-12-11",
+   "mandante": "Cotinguiba",
+   "placar": "3-2",
+   "visitante": "Sergipe",
+   "code": "D63A3CD9FD22DC328ED537714AAFBA74",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-12-11",
+   "mandante": "Propriá",
+   "placar": "4-1",
+   "visitante": "Itabaiana",
+   "code": "48B07393149148D808A922540E040295",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-12-18",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Propriá",
+   "code": "FD6AA3EEB8DD63C64C6C37D0613D9040",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-12-18",
+   "mandante": "Olímpico",
+   "placar": "7-2",
+   "visitante": "Paulistano",
+   "code": "676FAA821E6B4722BCD7ED2C1522C89C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-12-18",
+   "mandante": "Itabaiana",
+   "placar": "0-6",
+   "visitante": "Confiança",
+   "code": "EAD69CCF658F725F34628729817B05A1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-01-14",
+   "mandante": "Cotinguiba",
+   "placar": "0-6",
+   "visitante": "Confiança",
+   "code": "318D26C6AD4CBD572C10FDEF18DD60AB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-01-15",
+   "mandante": "Itabaiana",
+   "placar": "3-1",
+   "visitante": "Paulistano",
+   "code": "509FA6F5BBE8D4AFDC744E35DEBA0317",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-01-15",
+   "mandante": "Olímpico",
+   "placar": "1-2",
+   "visitante": "América",
+   "code": "7F6D052E72627D41F8BCC1120E9F01A8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-01-18",
+   "mandante": "Sergipe",
+   "placar": "7-1",
+   "visitante": "Itabaiana",
+   "code": "7D5FE90E9ECA72A94B309BA4A2B82BBD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-01-21",
+   "mandante": "Vasco",
+   "placar": "2-0",
+   "visitante": "Cotinguiba",
+   "code": "E55C55CE33E128452F8879EC10F9E116",
+   "nota": "[Interrompido aos 70'] [Jogo concluído em 25/01/1961]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-01-22",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "801FD6AC20DC179BEEBAF86044934A87",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-01-22",
+   "mandante": "Propriá",
+   "placar": "1-0",
+   "visitante": "Confiança",
+   "code": "280B334BA627DBDE2647232CE14742F5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-01-27",
+   "mandante": "Olímpico",
+   "placar": "2-6",
+   "visitante": "Cotinguiba",
+   "code": "CB4D4298825D51DAE78647380C74B698",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-01-28",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Paulistano",
+   "code": "8E09DE2DA5CBD492912B21EC0C71479E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-02-04",
+   "mandante": "Cotinguiba",
+   "placar": "3-0",
+   "visitante": "Itabaiana",
+   "code": "9B9754465CFBA04C447E50645F50006E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-02-05",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Sergipe",
+   "code": "B6DA2B7EC4AF72C74499D18BB151F944",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-02-05",
+   "mandante": "Confiança",
+   "placar": "3-1",
+   "visitante": "Olímpico",
+   "code": "C861CB53DB99C7E2300C06799B409FB5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-02-18",
+   "mandante": "Paulistano",
+   "placar": "0-2",
+   "visitante": "Confiança",
+   "code": "F57A652870BE6A5A16EC310595CCBC2D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-02-19",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Propriá",
+   "code": "9BDF482FE3C213F3379D23E4E5A76F73",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-02-19",
+   "mandante": "Vasco",
+   "placar": "2-0",
+   "visitante": "América",
+   "code": "92CE33C78820DB1FE47BCFE777206957",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-02-25",
+   "mandante": "Olímpico",
+   "placar": "0-7",
+   "visitante": "Sergipe",
+   "code": "53858FE3822872E58D54950D8DC89A15",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-02-26",
+   "mandante": "Cotinguiba",
+   "placar": "0-1",
+   "visitante": "Propriá",
+   "code": "A4EA6CA782D8F90B50EFB652E9547298",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-02-26",
+   "mandante": "Itabaiana",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "code": "CEC284CC9F340879DE116DD91BC5A99B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-04",
+   "mandante": "Olímpico",
+   "placar": "0-3",
+   "visitante": "Vasco",
+   "code": "852AD49A61759E8520CB691C5B55DB34",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-05",
+   "mandante": "América",
+   "placar": "3-2",
+   "visitante": "Cotinguiba",
+   "code": "B8C51F035C2171846B1CFA8DD052C969",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-05",
+   "mandante": "Confiança",
+   "placar": "2-1",
+   "visitante": "Sergipe",
+   "code": "1FF7A7C1845BFD9421BE642E44FC7180",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-11",
+   "mandante": "Paulistano",
+   "placar": "1-1",
+   "visitante": "Propriá",
+   "code": "16C182D684188AD9879F04B8C728A2B0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-12",
+   "mandante": "Itabaiana",
+   "placar": "0-2",
+   "visitante": "América",
+   "code": "2489DE9011F19C07CB3652800DE7E7BC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-12",
+   "mandante": "Vasco",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "1BB336F027C95C8652775867D0523F75",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-18",
+   "mandante": "Paulistano",
+   "placar": "0-2",
+   "visitante": "Cotinguiba",
+   "code": "E231D54577CFF2127B6FD88C199B6EC5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-19",
+   "mandante": "Confiança",
+   "placar": "2-2",
+   "visitante": "América",
+   "code": "6AAFBF335197D418D181453D946954DC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-19",
+   "mandante": "Santa Cruz",
+   "placar": "5-0",
+   "visitante": "Sergipe",
+   "code": "4EC76F325974DA2D1B2A2960DA686DBC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-25",
+   "mandante": "Vasco",
+   "placar": "1-0",
+   "visitante": "Sergipe",
+   "code": "FF8A039D6D64507548C2AAA2C901B0D1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-26",
+   "mandante": "Confiança",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "code": "C0ACF2220FFF58FAD2B43AE347DCBE3F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-03-26",
+   "mandante": "Propriá",
+   "placar": "6-2",
+   "visitante": "Olímpico",
+   "code": "4012C6140010EE4FFC11F8789FA370DB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-04-01",
+   "mandante": "Olímpico",
+   "placar": "3-2",
+   "visitante": "Itabaiana",
+   "code": "9D96C201D6EEFC485DFDE7CF99A56235",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-04-02",
+   "mandante": "Sergipe",
+   "placar": "-",
+   "visitante": "Propriá",
+   "code": "E57C2DFF95B4FE6F6FFD7BF29A1FBBC0",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-04-09",
+   "mandante": "América",
+   "placar": "1-3",
+   "visitante": "Santa Cruz",
+   "code": "9AFDE02459EF511B90B3B41A12D597C6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1961-04-09",
+   "mandante": "Vasco",
+   "placar": "2-0",
+   "visitante": "Paulistano",
+   "code": "041CEF76CB1FBF9A7E2EBC16BC5C930D",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Itabaiana",
+   "placar": "4-1",
+   "visitante": "Vasco",
+   "code": "9D4DFE71E4B4C7E922E18D45034C61C3",
+   "nota": "[Adiado do dia 28/01/1961]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Propriá",
+   "placar": "-",
+   "visitante": "Vasco",
+   "code": "25D6C15D4360C9FCA574ADE4649A9973",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "-",
+   "visitante": "Cotinguiba",
+   "code": "248A86E1F151F7C5317A4F3BE9C23606",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "-",
+   "visitante": "Olímpico",
+   "code": "71E7769388EB1D3698CB00D33CF239E3",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Final",
+   "data": "1961-04-30",
+   "mandante": "Sergipe",
+   "placar": "2-2",
+   "visitante": "Santa Cruz",
+   "code": "AF1BA5C2996C11473C8372F498FC809C",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1961-05-07",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Sergipe",
+   "code": "A697EF701BA4E236129095C0532A6FFD",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1961-05-14",
+   "mandante": "Sergipe",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "6C9E9C294467BECC00BB0A63CC7ACE48",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1961-05-21",
+   "mandante": "Sergipe",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "code": "C64A586E0CDBAD4DF22A7A400F129A0C",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=20ED3C791250BF85B07912DC6CB753D9&lang=pt-br",
+ "campeao": "Santa Cruz"
+}

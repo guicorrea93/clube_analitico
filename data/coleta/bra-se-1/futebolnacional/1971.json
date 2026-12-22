@@ -1,0 +1,1299 @@
+{
+ "jogos_registrados": "143",
+ "jogos_com_resultado": "131",
+ "gols": "397",
+ "completude": "59.27",
+ "artilheiro": null,
+ "observacoes": "Sergipe campeão e Itabaiana vice-campeã. Regulamento: - Campeonato de 2 turnos, todos contra todos. Os 6 melhores na soma dos pontos dos 1º e 2º turnos, avançam para a disputa dos 3º e 4º turnos. - Hexagonal em dois turnos, se o mesmo clube vencer todos os turnos será declarado Campeão Sergipano de 1971. - Se houver mais de um vencedor, haverá uma decisão em melhor de três partidas. Essa decisão pode ser uma decisão simples, um triangular ou um quadrangular. Observação: Cotinguiba desistiu da disputa do Campeonato antes do início da competição.",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-21",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Confiança",
+   "code": "FE1CE931950E868890BDD77427B1FB2A",
+   "nota": "[Zé Lima 75] [No dia 20 de junho o STJD encaminhou um telegrama a FSD anulando a decisão do TJD de Sergipe e dando os pontos da partida a favor do América, aplicando também uma multa de Cr$ 40,00 no Confiança pela inclusão de maneira irregular do jogador Jailson na partida] [América ganhou os pontos da partida]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-21",
+   "mandante": "Lagarto EC",
+   "placar": "2-0",
+   "visitante": "Propriá",
+   "code": "4D13CFE67D326568B2028B3926561B6F",
+   "nota": "[Carlos (2)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-21",
+   "mandante": "Itabaiana",
+   "placar": "3-0",
+   "visitante": "Olímpico",
+   "code": "BA8BBE422201DD179E19E263142B0468",
+   "nota": "[Edmilson (2) 40, 58, Horácio 79]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-21",
+   "mandante": "Sergipe",
+   "placar": "2-1",
+   "visitante": "Socialista",
+   "code": "3F0F26D17EAB6F16224DD4BCE9A1C95A",
+   "nota": "[Rocha (2) 04, 87 | Vitinha 03]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-21",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Vasco",
+   "code": "774ECC535E7EA20087165CA23B5DEC6B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-24",
+   "mandante": "Olímpico",
+   "placar": "6-1",
+   "visitante": "Estanciano",
+   "code": "BEA6FB0B9978A0CC6F527715C499E7B2",
+   "nota": "[Pereira (4), Demarzinho, Evangelista | Caiacó]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-28",
+   "mandante": "Lagarto EC",
+   "placar": "3-1",
+   "visitante": "Santa Cruz",
+   "code": "E7DFF27A0D33CBA8529591BDECFE51EF",
+   "nota": "[Duda, Dácio, Israel | Geovan]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-28",
+   "mandante": "Estanciano",
+   "placar": "0-4",
+   "visitante": "Sergipe",
+   "code": "3BBF187CF15B8BFB28A8610097B5A691",
+   "nota": "[Zé Pequeno 55, Rocha (3) 56, 73, 85]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-28",
+   "mandante": "Vasco",
+   "placar": "2-4",
+   "visitante": "Itabaiana",
+   "code": "89BBB65E77FCE6ADB8F8FAD110E89075",
+   "nota": "[Liosmar 77p, Manuel | Bené 32, Horácio 66, Edmilson 84, Tatica 88]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-28",
+   "mandante": "Propriá",
+   "placar": "2-0",
+   "visitante": "Socialista",
+   "code": "29E1DDA39C8C083F33AB139324763BF8",
+   "nota": "[Afonso (2)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-03-31",
+   "mandante": "Confiança",
+   "placar": "1-2",
+   "visitante": "Propriá",
+   "code": "486E17AB7B9CE6FC4AB95CE968D23A2F",
+   "nota": "[Arlindo | Afonso (2) ?, 85]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-04",
+   "mandante": "Estanciano",
+   "placar": "1-2",
+   "visitante": "Lagarto EC",
+   "code": "9AECDC162520719D24101B6BB53D22F5",
+   "nota": "[Gaiacol 40 | Carlos (2) 68, 79]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-04",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "code": "420A63933F295454ECC5A0E5A1B2772B",
+   "nota": "[Vidal 52 | Demarzinho]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-04",
+   "mandante": "Itabaiana",
+   "placar": "5-0",
+   "visitante": "Santa Cruz",
+   "code": "B01D3F76ECE38778BCF13D64FA2C4720",
+   "nota": "[Bené, Tiquinho (2), Horácio, Edmilson]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-04",
+   "mandante": "Propriá",
+   "placar": "0-2",
+   "visitante": "América",
+   "code": "CC61C91EA7AD343464EC3C977F57A722",
+   "nota": "[Gildo ?p, Hunaldo]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-07",
+   "mandante": "Sergipe",
+   "placar": "5-0",
+   "visitante": "Lagarto EC",
+   "code": "4A0B925C3BD3549470449E36BD0FB80A",
+   "nota": "[Duda 23, Cipó 32, Rocha (3) 43]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-11",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Confiança",
+   "code": "AA3639712AD53ACA4F344FB34445A513",
+   "nota": "[Valmir II 60 | Mica]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-11",
+   "mandante": "Olímpico",
+   "placar": "0-0",
+   "visitante": "Vasco",
+   "code": "31C8472C7F30742E82B479CBEB1A02DB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-11",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Socialista",
+   "code": "C926093ABAA470D1192ED7FC6BA2BE2A",
+   "nota": "[Leonardo (2) | Dão]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-11",
+   "mandante": "Itabaiana",
+   "placar": "3-0",
+   "visitante": "Propriá",
+   "code": "D636F75B43D5EF6D23051A9F09D6DA56",
+   "nota": "[Horácio (2) 30, 57, Tatica 38]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-14",
+   "mandante": "Socialista",
+   "placar": "0-3",
+   "visitante": "Itabaiana",
+   "code": "0953E7A4CE470A70B1FF9F2EFFECA63A",
+   "nota": "[Augusto 55, Aurino 74, Edmilson 87]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-18",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Confiança",
+   "code": "AA5397FC98A45DA099AE70AC63C93FEE",
+   "nota": "[Zé Pequeno | Coqueiro 05]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-18",
+   "mandante": "Lagarto EC",
+   "placar": "0-5",
+   "visitante": "Itabaiana",
+   "code": "29BB97D858A5FFB8F8CF37FB6224767E",
+   "nota": "[Zequinha 30, Horácio (2) 31, 38, Bené, Tatica]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-18",
+   "mandante": "Propriá",
+   "placar": "0-0",
+   "visitante": "Olímpico",
+   "code": "894E0C21667C6569AE0C250F06BE12C1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-18",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Estanciano",
+   "code": "7CFE44686E620969235D648D2D464749",
+   "nota": "[Benedito]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-21",
+   "mandante": "Vasco",
+   "placar": "9-0",
+   "visitante": "América",
+   "code": "64009FEA556608A5C5B8835AAC9BDEBA",
+   "nota": "[Veneno, Liosmar (4), Marcelo (2), Manuel, Paulo Leão]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-25",
+   "mandante": "Itabaiana",
+   "placar": "2-1",
+   "visitante": "Confiança",
+   "code": "0DC4E3BEECED805E694F4EEADBB64B53",
+   "nota": "[Tatica, Bené ?p | L.O]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-25",
+   "mandante": "Lagarto EC",
+   "placar": "3-0",
+   "visitante": "Socialista",
+   "code": "403AD4A88E5420AC6378C6BD67B07342",
+   "nota": "[Piranha (3)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-25",
+   "mandante": "Sergipe",
+   "placar": "3-1",
+   "visitante": "Vasco",
+   "code": "BFC81394427C3533D4E741AA99034DF7",
+   "nota": "[Naninho 21, Cipó (2) 29, 42 | Veneno 33]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-25",
+   "mandante": "Propriá",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "375F72A64E6B590D97FB227B87911486",
+   "nota": "[Paulistano | Moacir]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-25",
+   "mandante": "Estanciano",
+   "placar": "2-0",
+   "visitante": "América",
+   "code": "E91DA88DC3DFEE5C65BC5E900404D3BD",
+   "nota": "[Joel, Rica]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-28",
+   "mandante": "Vasco",
+   "placar": "5-0",
+   "visitante": "Socialista",
+   "code": "E3D0F499F2D3ED42670622ABF8D72949",
+   "nota": "[Marcelo (3), Veneno, Liosmar ?p]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-02",
+   "mandante": "Lagarto EC",
+   "placar": "3-0",
+   "visitante": "Vasco",
+   "code": "E0007CB447D17D5A61CE1E38E3D97EE1",
+   "nota": "[Piranha (2) 03, 26, Carlos 05]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-02",
+   "mandante": "Propriá",
+   "placar": "0-0",
+   "visitante": "Sergipe",
+   "code": "3DD864A9FD919F9F1962FDE3FC19B957",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-02",
+   "mandante": "Itabaiana",
+   "placar": "5-0",
+   "visitante": "Estanciano",
+   "code": "611FD858B005E205AE74AF5239F37C1C",
+   "nota": "[Bené (2), Tatica (2), Horácio]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-05",
+   "mandante": "Confiança",
+   "placar": "2-2",
+   "visitante": "Lagarto EC",
+   "code": "5BFA71593FE6DF479C1BC556F929EA1C",
+   "nota": "[Durvalino, Afonsinho 79 p | Duda (2)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-09",
+   "mandante": "Confiança",
+   "placar": "1-2",
+   "visitante": "Vasco",
+   "code": "C75FB54A371A7775278354BC14E205E0",
+   "nota": "[Dodó 63 | Liosmar 15, Lauro 61]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-09",
+   "mandante": "Lagarto EC",
+   "placar": "1-0",
+   "visitante": "América",
+   "code": "44AB02E22EBB61BE1BDCB7C7D8F24F78",
+   "nota": "[Duda 89]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-09",
+   "mandante": "Propriá",
+   "placar": "0-0",
+   "visitante": "Estanciano",
+   "code": "F43A654F93062AC3A5613D4F192A6253",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-09",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Olímpico",
+   "code": "8397F90C98E0FE41BF7C4662F844D382",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-12",
+   "mandante": "Sergipe",
+   "placar": "6-0",
+   "visitante": "América",
+   "code": "9EB8476C51CEAAA9788991F987C153EB",
+   "nota": "[Fernando (2), Duda, Cipó, Naninho, Rocha]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-16",
+   "mandante": "Lagarto EC",
+   "placar": "2-1",
+   "visitante": "Olímpico",
+   "code": "2876AE04AB2986C365C3783C8D1EC144",
+   "nota": "[Zé Paulo 06, Piranha 08 | Demarzinho 55]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-16",
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "Sergipe",
+   "code": "581EC05115A88BBEC7B9A7E8C8182604",
+   "nota": "[Cipó 20, Naninho 23]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-16",
+   "mandante": "América",
+   "placar": "0-5",
+   "visitante": "Itabaiana",
+   "code": "46AF6C56B1F2321F88D5989E54985CE6",
+   "nota": "[Bené, Tatica, Zequinha 06, Horácio (2) 10, ?]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-16",
+   "mandante": "Vasco",
+   "placar": "0-0",
+   "visitante": "Estanciano",
+   "code": "F07D119ACB2D2F98A98C4B7C157E9F2E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-19",
+   "mandante": "Socialista",
+   "placar": "0-4",
+   "visitante": "Olímpico",
+   "code": "E4555400C3420236D3495D54D0CE68F2",
+   "nota": "[Pereira 10, Demarzinho 50, Beto 57, Izinho 90]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-23",
+   "mandante": "Confiança",
+   "placar": "2-1",
+   "visitante": "Olímpico",
+   "code": "10B92ED7B633D8858625CA149B006B11",
+   "nota": "[Coqueiro, Mica 54 | Beto 65]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-23",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "1519B2DD9C5DAA411E15A2C6CF82D746",
+   "nota": "[Gileno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-23",
+   "mandante": "Estanciano",
+   "placar": "3-1",
+   "visitante": "Socialista",
+   "code": "A9F56BBD13FDACD485D899F48B67E6C5",
+   "nota": "[Arauá 62p, Rica 72, Valmir 73 | Dodoca 17]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-26",
+   "mandante": "Confiança",
+   "placar": "3-1",
+   "visitante": "Socialista",
+   "code": "E568E0CC057563FB5DEFFEDDA2B4B8B6",
+   "nota": "[Coqueiro 59, Paulinho (2) 66, 84 | Dodoca]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-30",
+   "mandante": "Estanciano",
+   "placar": "0-2",
+   "visitante": "Confiança",
+   "code": "CA4C37CC979DDC8A89C25C47670139DE",
+   "nota": "[Mica 55, Coqueiro 83]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-30",
+   "mandante": "Olímpico",
+   "placar": "2-2",
+   "visitante": "América",
+   "code": "1522BA9166D613346C501F08B3F4E89F",
+   "nota": "[Beto 10, Pereira 24 | Torres 05, Airton 50 (contra)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-30",
+   "mandante": "Propriá",
+   "placar": "2-3",
+   "visitante": "Vasco",
+   "code": "6A89CBAB1ED727B186BC3D086FE3AA15",
+   "nota": "[Vavá (2) | Liosmar (2) 22, ?, Veneno 83]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-06-06",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Socialista",
+   "code": "897C50F5DBDA3859FD66969F50CD1FA2",
+   "nota": "[Moacir 13]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-06-06",
+   "mandante": "Sergipe",
+   "placar": "2-1",
+   "visitante": "Itabaiana",
+   "code": "1A2436B5B3E0A6538D8B7BC6E9946FB0",
+   "nota": "[Cipó, Rocha 55 | Bené]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-14",
+   "mandante": "Estanciano",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "1E917A01492E1310DBB83737D0AF4AB0",
+   "nota": "[Gaiacol]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-14",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Olímpico",
+   "code": "2A5E2A0A347FB0F1C9AF0AC3601211C5",
+   "nota": "[Zé Perequito 81, Pereira 87]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-20",
+   "mandante": "Sergipe",
+   "placar": "9-2",
+   "visitante": "Estanciano",
+   "code": "FBBA171109FC0D700355DC2B55828E6A",
+   "nota": "[Cipó (4), Zé Pequeno (2), Fernando, Naninho, Hélio | Narbal, Rica]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-20",
+   "mandante": "Propriá",
+   "placar": "0-2",
+   "visitante": "Confiança",
+   "code": "59563595217B104B21EA31FA1D6DB01B",
+   "nota": "[Paulinho 18, Coqueiro 25]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-20",
+   "mandante": "Itabaiana",
+   "placar": "9-0",
+   "visitante": "Socialista",
+   "code": "3C7538060BA4521D8E351F80C12CAA0E",
+   "nota": "[Bené (3) 12, 19, 88p, Edmilson, Tatica (2) ?, 83, Tiquinho (2) 70, 75, Horácio 78]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-20",
+   "mandante": "Vasco",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "CD49A1457C9223A09CF72F7FB9CCAF97",
+   "nota": "[Bené | Eraldo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-22",
+   "mandante": "Confiança",
+   "placar": "5-0",
+   "visitante": "América",
+   "code": "FE48B68B7D3AA2FF7961E15ECFC21456",
+   "nota": "[Paulinho, Bertinho, Mica, Coqueiro, Afonsinho]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-22",
+   "mandante": "Socialista",
+   "placar": "0-3",
+   "visitante": "Lagarto EC",
+   "code": "CCA6316BED8D4CFA5A9C5EF68EB3449E",
+   "nota": "[Piranha, Duda (2)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-27",
+   "mandante": "Confiança",
+   "placar": "3-1",
+   "visitante": "Sergipe",
+   "code": "CB93667294E1A95B8A13883868069B5C",
+   "nota": "[Paulinho (2) 13, Coqueiro 24 | Rocha]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-27",
+   "mandante": "Itabaiana",
+   "placar": "0-1",
+   "visitante": "Lagarto EC",
+   "code": "276BEE149ED534E166C6F542597F4382",
+   "nota": "[Marcelo 71]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-27",
+   "mandante": "América",
+   "placar": "2-4",
+   "visitante": "Vasco",
+   "code": "2C406831563DF964A9C5ABAB1E6086A2",
+   "nota": "[Gildo 53p | Veneno 44, Bené (3) ?, 08, 23]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-30",
+   "mandante": "Confiança",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "C449D09EC8374B127690E0D706E4F04C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-30",
+   "mandante": "Socialista",
+   "placar": "-",
+   "visitante": "Estanciano",
+   "code": "B38880F91694B31B6BC572AEBA3DC654",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-04",
+   "mandante": "Olímpico",
+   "placar": "1-3",
+   "visitante": "Sergipe",
+   "code": "C3E1644479F10E7430ECB27CD42BC63A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-04",
+   "mandante": "Lagarto EC",
+   "placar": "3-0",
+   "visitante": "Estanciano",
+   "code": "1175B5E542A119A380FC243B2E182D78",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-04",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Itabaiana",
+   "code": "BB5C809FD3DA3B1C98CC8F7426179A57",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-04",
+   "mandante": "Vasco",
+   "placar": "2-1",
+   "visitante": "Socialista",
+   "code": "92EB603871475F00F0CBEFFA6FD56296",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-04",
+   "mandante": "Propriá",
+   "placar": "3-0",
+   "visitante": "América",
+   "code": "E5D7384037868F2D67662E7B07ECA9AA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-07",
+   "mandante": "Vasco",
+   "placar": "1-2",
+   "visitante": "Lagarto EC",
+   "code": "82CD165F27960CFC9AD8B2AAD4279BA4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-07",
+   "mandante": "Sergipe",
+   "placar": "6-1",
+   "visitante": "Santa Cruz",
+   "code": "A8785E9B2B19035887D6434E37A8308F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-11",
+   "mandante": "Lagarto EC",
+   "placar": "0-2",
+   "visitante": "Sergipe",
+   "code": "E89E7AA6B0D6628FAA5F587AB20D5E72",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-11",
+   "mandante": "Socialista",
+   "placar": "1-2",
+   "visitante": "Confiança",
+   "code": "D2EB9211D3ABB5FF11A159E36132051A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-11",
+   "mandante": "Itabaiana",
+   "placar": "8-0",
+   "visitante": "América",
+   "code": "99C50CC1206B73FC1BC3EB0D1B489AF8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-11",
+   "mandante": "Vasco",
+   "placar": "0-1",
+   "visitante": "Olímpico",
+   "code": "A124B519C17E04C198192FC2B8E14E4C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-11",
+   "mandante": "Estanciano",
+   "placar": "2-2",
+   "visitante": "Propriá",
+   "code": "5BB5EA7183C615E0E47013C9E22297CD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-14",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Propriá",
+   "code": "4CB3F82CE07DE909ADB07D52BF10D398",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-18",
+   "mandante": "Itabaiana",
+   "placar": "2-2",
+   "visitante": "Vasco",
+   "code": "A61F88738B9D81AA4EF7C03CB8023A26",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-18",
+   "mandante": "Lagarto EC",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "41C4AE1F8E2AF9F48292003818F68CD7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-18",
+   "mandante": "Olímpico",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "CB1A59DC25855A5B87D09CA199EB2280",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-18",
+   "mandante": "Socialista",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "8289DD55C917CF0C109D973DF891A653",
+   "nota": "[Jogo interrompido aos 77 devido Ã s fortes chuvas]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-22",
+   "mandante": "Confiança",
+   "placar": "4-1",
+   "visitante": "Olímpico",
+   "code": "026C2148E4F97CAF171D847BDA2F60C4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-22",
+   "mandante": "Sergipe",
+   "placar": "4-0",
+   "visitante": "Vasco",
+   "code": "2C291F4D2007374DC2C1EFA2FF494531",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-25",
+   "mandante": "Vasco",
+   "placar": "1-2",
+   "visitante": "Propriá",
+   "code": "94376BA8E8A9273E64E4327008959E70",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-25",
+   "mandante": "Confiança",
+   "placar": "0-1",
+   "visitante": "Itabaiana",
+   "code": "C4AB6F90A7B6862E58491CD84160FBB9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-25",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "FDF4314357228C6F6EB3DA279553B21B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-25",
+   "mandante": "Estanciano",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "code": "61309F4E016F0C8EB56B4BC4A485D35A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-28",
+   "mandante": "Confiança",
+   "placar": "3-1",
+   "visitante": "Estanciano",
+   "code": "F45C770DCE69C861C52CB0911B5495F7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-07-28",
+   "mandante": "Olímpico",
+   "placar": "5-2",
+   "visitante": "Propriá",
+   "code": "54A106729620993501E2193C206B265D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-08-01",
+   "mandante": "Itabaiana",
+   "placar": "4-0",
+   "visitante": "Sergipe",
+   "code": "73FEA1F40C95734B9E610BDF839D10D1",
+   "nota": "[Horácio (3), Joel (contra)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-08-01",
+   "mandante": "Confiança",
+   "placar": "2-0",
+   "visitante": "Vasco",
+   "code": "B843E35CA61472B4BD3A53423467B365",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-08-01",
+   "mandante": "Olímpico",
+   "placar": "1-0",
+   "visitante": "Lagarto EC",
+   "code": "01B8F2F1ADB1ADB589F9505116D74629",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-08-01",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "América",
+   "code": "E466860E5B52B12D2E1DF9AA35119D9D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-08-08",
+   "mandante": "Olímpico",
+   "placar": "3-0",
+   "visitante": "Socialista",
+   "code": "A388FF027B621956AF54C32091E0CE75",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-08-08",
+   "mandante": "Estanciano",
+   "placar": "0-2",
+   "visitante": "Vasco",
+   "code": "4D86929FE80C7EAE52D8E3CE29F42B5F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-08-15",
+   "mandante": "Propriá",
+   "placar": "0-0",
+   "visitante": "Lagarto EC",
+   "code": "15283CE0AC3A4F6D26A39AA8E9982777",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-08-18",
+   "mandante": "Socialista",
+   "placar": "-",
+   "visitante": "Propriá",
+   "code": "2296BDC6AF0AB489AEEF4D3081AF4190",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-08-22",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Lagarto EC",
+   "code": "84233592F50CCDF2C21CABCEDD6EDD35",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-08-29",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Lagarto EC",
+   "code": "1E194B6BB826379156038BC24798F301",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-09-01",
+   "mandante": "Olímpico",
+   "placar": "0-1",
+   "visitante": "Itabaiana",
+   "code": "A0D546BEFD1240A996A246264209089B",
+   "nota": "[Paulo Preto 77]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-09-05",
+   "mandante": "Propriá",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "391B3D1AC459C5551B569558CBD691F9",
+   "nota": "[Vavá | Edmilson]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-09-12",
+   "mandante": "Estanciano",
+   "placar": "0-4",
+   "visitante": "Itabaiana",
+   "code": "24584623659ADEA49702E1691F7445BA",
+   "nota": "[Horácio 07, Aurino (2) 18, 59, Bené 80]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Estanciano",
+   "placar": "-",
+   "visitante": "América",
+   "code": "DBE13AA40CF8212A8BCF9B79E82525A7",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santa Cruz",
+   "placar": "-",
+   "visitante": "Propriá",
+   "code": "7C7B73D0C146D51580807F9EC29F3AA2",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Socialista",
+   "placar": "-",
+   "visitante": "América",
+   "code": "CAD4D948E580DA5CD94FE5B4B87BABC0",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Socialista",
+   "placar": "-",
+   "visitante": "Santa Cruz",
+   "code": "DDA22EE2B3074A115B2E326BAF6EBC01",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-09-19",
+   "mandante": "Propriá",
+   "placar": "1-2",
+   "visitante": "Confiança",
+   "code": "867BFDA7A08E76BB49FCA5A586025E9E",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-09-19",
+   "mandante": "Lagarto EC",
+   "placar": "3-0",
+   "visitante": "Olímpico",
+   "code": "627DDA9BC2D05451D7F62EFCAC322763",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-09-22",
+   "mandante": "Olímpico",
+   "placar": "1-1",
+   "visitante": "Confiança",
+   "code": "2BF5B1F16EEB0027565494500AAF63BA",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-09-26",
+   "mandante": "Sergipe",
+   "placar": "2-3",
+   "visitante": "Lagarto EC",
+   "code": "5498B3C07D31EED9FEE9B257641C8D87",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-10-03",
+   "mandante": "Lagarto EC",
+   "placar": "2-2",
+   "visitante": "Confiança",
+   "code": "148692B7CC8CBEECA446EA4A007E65E9",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-10-10",
+   "mandante": "Lagarto EC",
+   "placar": "2-1",
+   "visitante": "Propriá",
+   "code": "158763B8BB1D5F8407F5FEBEBB6BE92D",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-10-10",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "6BEC362D03EF6932E7EFEFFB5A2FB39A",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-10-31",
+   "mandante": "Itabaiana",
+   "placar": "5-2",
+   "visitante": "Olímpico",
+   "code": "E4B186065A19EB6CA46306B173DE340C",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-11-28",
+   "mandante": "Lagarto EC",
+   "placar": "1-2",
+   "visitante": "Itabaiana",
+   "code": "B6D07F8556D8B02A5C09207D2EAE7C02",
+   "nota": "[Elísio (contra) | Bené, Edmilson]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-12-12",
+   "mandante": "Itabaiana",
+   "placar": "4-0",
+   "visitante": "Propriá",
+   "code": "1AA8C74F9DEE8C6982945FC1C2C82D1D",
+   "nota": "[Bené, Zequinha, Messias, Horácio]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-12-15",
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "Sergipe",
+   "code": "D7FC2C791FB68EC3C2A87308DC421450",
+   "nota": "[Carlos Alberto]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-12-19",
+   "mandante": "Itabaiana",
+   "placar": "2-3",
+   "visitante": "Confiança",
+   "code": "B30DBC61A6484E1847A3FB9FA06C32EA",
+   "nota": "[Zé Carlos, Tatica | Florisvaldo, Vevé, Coqueiro]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "-",
+   "visitante": "Propriá",
+   "code": "AA1AA53AC2C729DA7100ADB2FD879D3B",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "-",
+   "visitante": "Sergipe",
+   "code": "B91F07A67990F70AD44AA7790294BD6B",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Propriá",
+   "placar": "-",
+   "visitante": "Sergipe",
+   "code": "DD4908A7BE29AD664713BFD0163DD237",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-01-16",
+   "mandante": "Confiança",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "code": "427DC42240E8E2447D61ADE791BAF318",
+   "nota": "[Fernando 83 | Pereira 00'30]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-01-16",
+   "mandante": "Propriá",
+   "placar": "1-2",
+   "visitante": "Sergipe",
+   "code": "B1BA7894D3EDB4804709FF8F2664AC52",
+   "nota": "[Vavá | Nininho 10 (contra), Zé Pequeno]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-01-16",
+   "mandante": "Itabaiana",
+   "placar": "3-0",
+   "visitante": "Lagarto EC",
+   "code": "B569F406A9D7F5916064BEA50EBDA896",
+   "nota": "[Gustinho 21, Zé Carlos 54, Tatica 78]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-01-23",
+   "mandante": "Sergipe",
+   "placar": "3-0",
+   "visitante": "Olímpico",
+   "code": "F0CBAC7EFFD2F55E621E54B346B5D7F9",
+   "nota": "[Duda (2) 51, 74, Zé Pequeno 80]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-01-23",
+   "mandante": "Propriá",
+   "placar": "3-3",
+   "visitante": "Itabaiana",
+   "code": "F807DE7438AFB01702FB5A664F307D8C",
+   "nota": "[Vavá 05, Waldir (2) 25, 35 | Bené (2) 13, 29p, Gutinho 90+1]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-01-30",
+   "mandante": "Confiança",
+   "placar": "9-0",
+   "visitante": "Propriá",
+   "code": "37F54998A3B53088D60CFDFD5A28AECE",
+   "nota": "[Coqueiro 29, Mica (2) 48, 66, Paulinho 54, Florisvaldo (3) 55, 60, 87, Simas 61 (contra), Vevé 89]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-01-30",
+   "mandante": "Itabaiana",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "BE3E4E9021C4DDDC0201D31B0580C6AE",
+   "nota": "[Cipó 14]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-02-06",
+   "mandante": "Lagarto EC",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "A425E70AC4C5879DD7DD22CC112F0B7A",
+   "nota": "[Rocha 17]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-02-06",
+   "mandante": "Confiança",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "22EAEC3403868D82AC12FC5189ED2224",
+   "nota": "[Debinha 19 | Paulo 15]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-02-20",
+   "mandante": "Olímpico",
+   "placar": "0-3",
+   "visitante": "Itabaiana",
+   "code": "12158236E5D043D03C79347BF3F8F980",
+   "nota": "[Carlos Alberto (2), Gustinho]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-02-20",
+   "mandante": "Propriá",
+   "placar": "1-0",
+   "visitante": "Lagarto EC",
+   "code": "0737152232C84645CCA0B582C9B4B7CA",
+   "nota": "[Vavá 82]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-02-27",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "DB2F76990953E9946CF241D9EBEFD2B5",
+   "nota": "[Naninho 46, Rocha 51]"
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-02-27",
+   "mandante": "Propriá",
+   "placar": "-",
+   "visitante": "Olímpico",
+   "code": "32EB1A771868539029132D7991134B13",
+   "nota": ""
+  },
+  {
+   "fase": "4º Turno",
+   "data": "1972-03-02",
+   "mandante": "Confiança",
+   "placar": "-",
+   "visitante": "Lagarto EC",
+   "code": "43B060FE811D5CDCF18793F7AC52CC71",
+   "nota": "[Cancelado] [Partida cancelada pela FSD]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "-",
+   "visitante": "Lagarto EC",
+   "code": "3D9B454F1BA5C668D757E1E4687BFBA7",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Final",
+   "data": "1972-03-05",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "F0AC92388B02BF1C76C3DF77D8FFD991",
+   "nota": "[Gustinho (contra) | Tatica 57]"
+  },
+  {
+   "fase": "Final",
+   "data": "1972-03-12",
+   "mandante": "Itabaiana",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "97719179BAF61278B840F7193F5AF042",
+   "nota": "[Zé Carlos 23 | Fernando 81]"
+  },
+  {
+   "fase": "Final",
+   "data": "1972-03-19",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Itabaiana",
+   "code": "10253E9ED3DF816BB22A598ABF7E1B9A",
+   "nota": "[Rocha (2) 57, 69]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9682E05D523CE2FC3CE1BA29311A25FC&lang=pt-br",
+ "campeao": "Sergipe"
+}

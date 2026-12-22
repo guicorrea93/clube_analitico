@@ -29,7 +29,7 @@ RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
 COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "bra-sp-2", "bra-rj-1", "bra-mg-1", "bra-rs-1",
                "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1", "bra-mt-1", "bra-am-1",
-               "bra-rn-1", "bra-pb-1", "bra-ma-1"]
+               "bra-rn-1", "bra-pb-1", "bra-ma-1", "bra-se-1"]
 
 # o que falta em cada competição (manter à mão; a ordem geral está em COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
@@ -352,6 +352,19 @@ PENDENCIAS: dict[str, list[str]] = {
         "a página de 1993, que quebra as palavras em linhas (corrigida à mão em rsssf_ma1._POR_PAGINA).",
         "Tabelas divergentes a explicar (145, contra 226 que batem; mais em 1989, 1993, 1999 e 2009). Autores dos gols: 26%. "
         "O ogol tem jogos de 2000 em diante. Cartões: só jogo a jogo, pela ficha do ogol.",
+    ],
+    "bra-se-1": [
+        "Escopo de 22/12/2026: 1918 a 2026, 103 edições (fora 1919, 1925, 1926, 1930, 1931 e 1938, não disputados, e 2027). "
+        "28 edições sem jogos (25 do escopo e 1990, 1991 e 1997, cujas páginas não vieram com a RSSSF fora do ar: baixar de "
+        "novo). 1982 dividido entre Itabaiana e Sergipe; 2000: Sergipe com nota (sub judice). Futebol Nacional em 1918 e "
+        "1968-1971 (D-60).",
+        "Todas as páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12): conferir com o site quando "
+        "ele voltar; faltam também 2005, 2007, 2010 e 2022 (cobertos pelo ogol).",
+        "Identidade: três Olímpicos (o de Aracaju, hoje Pirambu, 15728; o de Itabaianinha, 3372; os dois em 1996); o "
+        "\"Olimpico Lagartense\" de 1998 é o Atlético Lagartense; o Lagarto EC (até 1998) não é o Lagarto FC (2009); o São "
+        "Cristóvão de Carmópolis (até 2003) à parte do de 2006; 1994-1995: Olímpico sem cidade na página (a revisar).",
+        "Tabelas divergentes a explicar (123, contra 147 que batem; mais em 1978, 1989, 2004 e 2011). 136 jogos sem data "
+        "(1972: 83). 18 casos de clube com 2 jogos no mesmo dia. Autores dos gols: 14%. O ogol tem jogos de 2001 em diante.",
     ],
 }
 

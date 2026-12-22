@@ -1,0 +1,48 @@
+{
+ "jogos_registrados": "4",
+ "jogos_com_resultado": "4",
+ "gols": "17",
+ "completude": "55.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vítor Dias Fontes: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1950-05-07",
+   "mandante": "Palestra",
+   "placar": "4-1",
+   "visitante": "Passagem",
+   "code": "C88CE379F30A5B891FC530A59183E833",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1950-05-14",
+   "mandante": "Passagem",
+   "placar": "3-0",
+   "visitante": "Palestra",
+   "code": "695DF99D6267F304D170B0590123BF74",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1950-05-21",
+   "mandante": "Palestra",
+   "placar": "1-1",
+   "visitante": "Passagem",
+   "code": "E0AEF307741B8DFD1A8F5FC5D0061605",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1950-05-28",
+   "mandante": "Palestra",
+   "placar": "3-3",
+   "visitante": "Passagem",
+   "code": "D46C8AC6C76FE36A2BAE0F48EAA18C36",
+   "nota": "[Pro 1-0] [A partida foi decidida na terceira prorrogação (regulamento previa quantas prorrogações fossem necessárias)]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=493AC4CBC27F898F3F52E3B22E260E1F&lang=pt-br",
+ "campeao": "Palestra"
+}

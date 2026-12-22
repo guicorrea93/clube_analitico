@@ -1,0 +1,30 @@
+{
+ "jogos_registrados": "2",
+ "jogos_com_resultado": "2",
+ "gols": "15",
+ "completude": "65.50",
+ "artilheiro": null,
+ "observacoes": "Disputado entre o campeão da capital e o campeão do interior. Pesquisa: Julio Diogo, Vítor Dias",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1947-01-26",
+   "mandante": "Olímpico",
+   "placar": "5-3",
+   "visitante": "Ipiranga",
+   "code": "4D96E17F9D097ACFD5A3E86C555EF605",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1947-02-02",
+   "mandante": "Ipiranga",
+   "placar": "3-4",
+   "visitante": "Olímpico",
+   "code": "C2D9BF153E3944719958B5B7CC39BAE8",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8F68A04ACB1B76384A3603E2CB2C30E8&lang=pt-br",
+ "campeao": "Olímpico"
+}

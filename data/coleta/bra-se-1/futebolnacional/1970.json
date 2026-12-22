@@ -1,0 +1,660 @@
+{
+ "jogos_registrados": "72",
+ "jogos_com_resultado": "63",
+ "gols": "165",
+ "completude": "54.62",
+ "artilheiro": null,
+ "observacoes": "Sergipe campeão e Itabaiana vice-campeã. FSD optou por cancelar os jogos que faltavam para completar o campeonato em face do Sergipe tê-lo conquistado antecipadamente e do início da Copa Norte-Nordeste. O Socialista e Vasco desistiram de disputar a competição",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-05",
+   "mandante": "Estanciano",
+   "placar": "1-0",
+   "visitante": "América",
+   "code": "8E8C198A25C968EF53E783B65B8DC94A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-05",
+   "mandante": "Propriá",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "D53B6445D1923FAA9C452390A1A5F257",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-12",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Itabaiana",
+   "code": "668E060826B60C691E969FE31BB2D02C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-12",
+   "mandante": "Santa Cruz",
+   "placar": "1-2",
+   "visitante": "Lagarto EC",
+   "code": "1A951CD3FCA384FAD164AF46B3C80202",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-12",
+   "mandante": "Cotinguiba",
+   "placar": "0-0",
+   "visitante": "Sergipe",
+   "code": "D0403A074497CD0CCB6D24EE3F7EBCDD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-19",
+   "mandante": "Olímpico",
+   "placar": "0-4",
+   "visitante": "Confiança",
+   "code": "01C7CA7C4E3CEF58D971DCB27450E4E2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-19",
+   "mandante": "Propriá",
+   "placar": "0-1",
+   "visitante": "América",
+   "code": "C58688462D169FF2949795F2E3A37944",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-19",
+   "mandante": "Estanciano",
+   "placar": "0-3",
+   "visitante": "Santa Cruz",
+   "code": "47A36D47C4E95D5A70DF3534BE461941",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-19",
+   "mandante": "Lagarto EC",
+   "placar": "0-1",
+   "visitante": "Itabaiana",
+   "code": "558C34345171AA40BBCDE1ACF6F7F5B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-26",
+   "mandante": "Cotinguiba",
+   "placar": "2-3",
+   "visitante": "Confiança",
+   "code": "7137BE1673C513044D7BAF79A91BAEB4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-26",
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "475F0D39E67E7C0BAEB6A1B073B9E0F3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-26",
+   "mandante": "Propriá",
+   "placar": "0-0",
+   "visitante": "Estanciano",
+   "code": "D78CA8F3B354776258ECAC506754AC57",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-04-26",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Lagarto EC",
+   "code": "D25ED0D6B5FA341DD2872548F527B618",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-06",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "code": "BB9D98BF54D964FDB6A7F6B4F15C134A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-06",
+   "mandante": "Itabaiana",
+   "placar": "3-1",
+   "visitante": "Estanciano",
+   "code": "B126CFC1C2C7AFD0A673D17273407C18",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-06",
+   "mandante": "Propriá",
+   "placar": "1-2",
+   "visitante": "Lagarto EC",
+   "code": "59AE3CBC57B8A56EE9611E20D98BA6ED",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-09",
+   "mandante": "Estanciano",
+   "placar": "3-1",
+   "visitante": "Lagarto EC",
+   "code": "9473228778B150ADC9BDE452B2477F17",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-09",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "code": "5E0BB0B83FA3A91DBCD466629E13874F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-09",
+   "mandante": "Olímpico",
+   "placar": "2-3",
+   "visitante": "Cotinguiba",
+   "code": "2B2706917D21B78007F9CE1AB630654D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-09",
+   "mandante": "Itabaiana",
+   "placar": "4-2",
+   "visitante": "Propriá",
+   "code": "8F8CDA1E5216396E7F1E191DB1C1C221",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-17",
+   "mandante": "Confiança",
+   "placar": "1-0",
+   "visitante": "Sergipe",
+   "code": "F462313C86B5C05AEBC4F2F528132E8C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-17",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Propriá",
+   "code": "DA3658B22341739FD9B95F732B43CD0A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-17",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Estanciano",
+   "code": "34BFBBE5B307A02FB5931A9F89E48335",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-17",
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "Lagarto EC",
+   "code": "D32E742228CA44B1C707E45496EBD412",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-24",
+   "mandante": "Itabaiana",
+   "placar": "4-0",
+   "visitante": "América",
+   "code": "842E84E8D2F73FCA21E1F1A2F7E75B6F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-24",
+   "mandante": "Lagarto EC",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "3D931B97E2655BD7474144141D273726",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-31",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Estanciano",
+   "code": "676EB0C2F4E105065FD99559FDC46C04",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-31",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Propriá",
+   "code": "C8BF7A981DB6E06684FB8AFDBB6544BA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-05-31",
+   "mandante": "Sergipe",
+   "placar": "3-1",
+   "visitante": "Cotinguiba",
+   "code": "FBBC353945C0EEFF73733AE6D48AE96F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-06",
+   "mandante": "Confiança",
+   "placar": "3-0",
+   "visitante": "Olímpico",
+   "code": "803D291D4439832C1AAFA809FEF3E3C1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-07",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "B232564E93A19D5DA04FF0957E5238B5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-07",
+   "mandante": "Propriá",
+   "placar": "2-3",
+   "visitante": "Estanciano",
+   "code": "8D52ED4FC4BEC8A4C1BDA90A5D41D128",
+   "nota": "[Estanciano utilizou o atleta Pedro Touro de maneira irregular] [Propriá ganhou os pontos da partida]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-07",
+   "mandante": "Lagarto EC",
+   "placar": "1-0",
+   "visitante": "América",
+   "code": "E62332DE1F6794DE9D361BC0A2D8FEDB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-13",
+   "mandante": "Cotinguiba",
+   "placar": "4-2",
+   "visitante": "Confiança",
+   "code": "DDCC6ABA1C3AD72378343C0EC543F80F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-14",
+   "mandante": "Estanciano",
+   "placar": "1-1",
+   "visitante": "Itabaiana",
+   "code": "E0BB35EDD94ADB5937E1C102FB87B2AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-14",
+   "mandante": "Lagarto EC",
+   "placar": "-",
+   "visitante": "Propriá",
+   "code": "003402419544CE3A649E61ED8ADBFFD6",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-20",
+   "mandante": "Olímpico",
+   "placar": "0-3",
+   "visitante": "Sergipe",
+   "code": "D9A1F638A8DF9FD8C3594EDA69A2B7CE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-21",
+   "mandante": "Estanciano",
+   "placar": "-",
+   "visitante": "Lagarto EC",
+   "code": "B7258121B156DAD8D9896E3ECA013446",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-06-28",
+   "mandante": "Cotinguiba",
+   "placar": "0-1",
+   "visitante": "Olímpico",
+   "code": "F150D04F8323E52A97474A7B15B0D41A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-05",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "84C223190D711C8B5AAD271201720E3C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-05",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "América",
+   "code": "92698B445E79403A2EA8408CBC01DE76",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1970-07-05",
+   "mandante": "Itabaiana",
+   "placar": "6-1",
+   "visitante": "Propriá",
+   "code": "4AAFF7836BFC2BAC4F9BA5EB5CC186BB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-19",
+   "mandante": "Lagarto EC",
+   "placar": "2-3",
+   "visitante": "Sergipe",
+   "code": "E74592A0CFE9122DEBCF04237F75C6DB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-19",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Itabaiana",
+   "code": "ED30F4D78CC9709D3807460013BA1411",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-07-19",
+   "mandante": "Confiança",
+   "placar": "2-2",
+   "visitante": "Cotinguiba",
+   "code": "1D6E5B9D186C99B7236E8C6D5B5884F5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Sergipe",
+   "placar": "4-1",
+   "visitante": "América",
+   "code": "EBE0584EFC979096AB841A55E1BE4232",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Lagarto EC",
+   "placar": "0-1",
+   "visitante": "Confiança",
+   "code": "1586A5112486B25515CCB87D231960F6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-02",
+   "mandante": "Itabaiana",
+   "placar": "3-0",
+   "visitante": "Cotinguiba",
+   "code": "172738517B77753B3E8DB2660838D416",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-09",
+   "mandante": "América",
+   "placar": "1-4",
+   "visitante": "Confiança",
+   "code": "92BF85EFAFC60CC31F2FE053360EA0C1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-09",
+   "mandante": "Itabaiana",
+   "placar": "2-2",
+   "visitante": "Sergipe",
+   "code": "CCA87EF5A4BFD3100AC3A26CC92951F5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-09",
+   "mandante": "Cotinguiba",
+   "placar": "3-2",
+   "visitante": "Lagarto EC",
+   "code": "5422DDB6E77B4A4F7822859C518D900F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-16",
+   "mandante": "Confiança",
+   "placar": "0-2",
+   "visitante": "Itabaiana",
+   "code": "790ECDD3CA0800BCF65E82AE8ADC18D6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-16",
+   "mandante": "Lagarto EC",
+   "placar": "2-0",
+   "visitante": "América",
+   "code": "2A894FF09BA728D665063552F676F67D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-23",
+   "mandante": "Itabaiana",
+   "placar": "1-1",
+   "visitante": "Lagarto EC",
+   "code": "418D6347C7A77841F05D03DBE72623E3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-23",
+   "mandante": "Sergipe",
+   "placar": "2-0",
+   "visitante": "Cotinguiba",
+   "code": "67A279BB159E720DE0A6A2FEB58C384D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-30",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Cotinguiba",
+   "code": "C37A82CA8976198985E45F7C37350E52",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-08-30",
+   "mandante": "Confiança",
+   "placar": "1-3",
+   "visitante": "Sergipe",
+   "code": "DC6B84FEE6BA17252FA5F8E4D20EE285",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-06",
+   "mandante": "Sergipe",
+   "placar": "3-1",
+   "visitante": "Lagarto EC",
+   "code": "C4A4DA38C65C54BC8DB2B9545A2CB110",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-06",
+   "mandante": "Itabaiana",
+   "placar": "7-0",
+   "visitante": "América",
+   "code": "3E01CAC2D9B42958C00B65C1C4D42A48",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-06",
+   "mandante": "Cotinguiba",
+   "placar": "0-0",
+   "visitante": "Confiança",
+   "code": "18DA9ABB26175094AF89890832C3EA62",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-13",
+   "mandante": "América",
+   "placar": "0-3",
+   "visitante": "Sergipe",
+   "code": "2DDDE343BCB5FEEB02B4A25307BBAEDE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-13",
+   "mandante": "Cotinguiba",
+   "placar": "1-0",
+   "visitante": "Itabaiana",
+   "code": "8D8C826AB0DA91F82E777CC6C9F32AA9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-16",
+   "mandante": "Confiança",
+   "placar": "2-0",
+   "visitante": "Lagarto EC",
+   "code": "6A483086DB1CBC0D946C544D13F66831",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-20",
+   "mandante": "Sergipe",
+   "placar": "2-1",
+   "visitante": "Itabaiana",
+   "code": "7AAB0BE18176AF602CE17F3CEE06BB7C",
+   "nota": "[Rocha, Cipó | Horácio]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-20",
+   "mandante": "Lagarto EC",
+   "placar": "1-0",
+   "visitante": "Cotinguiba",
+   "code": "E79C4F0FE406DAA42469C73EF76FB762",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-23",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Cotinguiba",
+   "code": "0DCDE90A0FF2A65215BF69E4AE7C80EA",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-27",
+   "mandante": "Confiança",
+   "placar": "-",
+   "visitante": "América",
+   "code": "759212A1A3374733B92A173AAD6D8C33",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-09-27",
+   "mandante": "Lagarto EC",
+   "placar": "-",
+   "visitante": "Itabaiana",
+   "code": "C62DF79FAAA543156CD6C8CDDD353DF8",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-10-04",
+   "mandante": "Itabaiana",
+   "placar": "-",
+   "visitante": "Confiança",
+   "code": "F0ABBFAB651B145DCFBB4D9F71BCA9B1",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-10-04",
+   "mandante": "Cotinguiba",
+   "placar": "-",
+   "visitante": "Sergipe",
+   "code": "22B42306FA60C5D6CA1749E25B523F7C",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-10-11",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Lagarto EC",
+   "code": "8B13C59EF7350E4C6B8931C519682647",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1970-10-11",
+   "mandante": "Sergipe",
+   "placar": "-",
+   "visitante": "Confiança",
+   "code": "182921F894A44E438974958828E65A24",
+   "nota": "[Cancelado]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=4F58B0CA1420A4D465BE3877C0513CC4&lang=pt-br",
+ "campeao": "Sergipe"
+}

@@ -1,0 +1,606 @@
+{
+ "jogos_registrados": "66",
+ "jogos_com_resultado": "66",
+ "gols": "164",
+ "completude": "54.91",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Guarany",
+   "placar": "3-3",
+   "visitante": "Maruinense",
+   "code": "7306B8436287B1E3E5E31EAF3EBFDBAE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Confiança",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "C683E182FBA821A4F7D505D05065A087",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Itabaiana",
+   "placar": "2-0",
+   "visitante": "Lagartense",
+   "code": "06EFC96FAD63DEC869CCAAEF6E40C06A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-02-15",
+   "mandante": "Vasco",
+   "placar": "WO-0",
+   "visitante": "Estanciano",
+   "code": "9B54EB8A85237198CD1E1110BD56531C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Estanciano",
+   "placar": "1-1",
+   "visitante": "Confiança",
+   "code": "D74B12F8EDEDA97203AEC0993D551842",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "Vasco",
+   "code": "30A3550BAC6A8577AFDE576BE9781CAC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Maruinense",
+   "placar": "0-0",
+   "visitante": "Lagartense",
+   "code": "B82E9812DD6BF92BE800F26B4931020C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-01",
+   "mandante": "Sergipe",
+   "placar": "5-0",
+   "visitante": "Guarany",
+   "code": "46FA71CA2578FA2E2C47B46626AFD6D2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Lagartense",
+   "placar": "0-2",
+   "visitante": "Sergipe",
+   "code": "78B46F4F09F8A57C22C54DC61A6F5C80",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Confiança",
+   "placar": "1-1",
+   "visitante": "Maruinense",
+   "code": "6778A837B045DAE409724343712AB5CA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-08",
+   "mandante": "Estanciano",
+   "placar": "0-0",
+   "visitante": "Itabaiana",
+   "code": "015CDEEFA870AC0F2FFD65F0EA541C6A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "Guarany",
+   "placar": "1-0",
+   "visitante": "Confiança",
+   "code": "93C1A195E94B0781375E922CB5767CD1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "Itabaiana",
+   "placar": "2-1",
+   "visitante": "Maruinense",
+   "code": "03D73E1670FBA1DAC1412CEC731425F6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "Lagartense",
+   "placar": "1-0",
+   "visitante": "Estanciano",
+   "code": "4210D7D3139D574BCB443FA8A8007678",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-15",
+   "mandante": "Sergipe",
+   "placar": "0-1",
+   "visitante": "Vasco",
+   "code": "278ED9BAD1E43DA69D282BE8B0FBD1F3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-22",
+   "mandante": "Confiança",
+   "placar": "1-2",
+   "visitante": "Itabaiana",
+   "code": "A546B45D0E51EF9F5A745C4BA52AE557",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-22",
+   "mandante": "Vasco",
+   "placar": "1-0",
+   "visitante": "Lagartense",
+   "code": "C54DD679AAC8B5BC996C7467F41F6D87",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-22",
+   "mandante": "Estanciano",
+   "placar": "1-0",
+   "visitante": "Guarany",
+   "code": "8A095F34F9120BD54DF131743E31FA78",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-22",
+   "mandante": "Maruinense",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "A0978285DC0C185055034C4974797B8D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-26",
+   "mandante": "Vasco",
+   "placar": "3-1",
+   "visitante": "Guarany",
+   "code": "93791613188EA12102D53C9CEEBFDC5B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Guarany",
+   "placar": "2-5",
+   "visitante": "Itabaiana",
+   "code": "E62952446884B9D0CC11B7EF4AC1C098",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Lagartense",
+   "placar": "3-0",
+   "visitante": "Confiança",
+   "code": "0C231A2CD39FE815D50B9FD60E135F16",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Sergipe",
+   "placar": "1-0",
+   "visitante": "Estanciano",
+   "code": "596CBAFFED59EA024F24B01852581BA0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-29",
+   "mandante": "Vasco",
+   "placar": "0-1",
+   "visitante": "Maruinense",
+   "code": "C38C165BB7FB35B59DFAF3391C4C9888",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Guarany",
+   "placar": "2-4",
+   "visitante": "Lagartense",
+   "code": "DCFA9870AF3B376EBEB458FEDDE91E86",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Maruinense",
+   "placar": "2-2",
+   "visitante": "Estanciano",
+   "code": "DF2E4BAFE2F659C9C0EAEFA784C459F5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Itabaiana",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "FF5DC4FC6650935661771040E8784392",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-05",
+   "mandante": "Confiança",
+   "placar": "2-4",
+   "visitante": "Vasco",
+   "code": "238E785818EB430F0A38837DD8E1063C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Confiança",
+   "placar": "3-2",
+   "visitante": "Estanciano",
+   "code": "D6F9D8F9251049BD4E2FC1BE732F988C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Guarany",
+   "placar": "0-1",
+   "visitante": "Sergipe",
+   "code": "7811220CB7B6FCEF4214DCCDFB9A8F5D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Lagartense",
+   "placar": "3-1",
+   "visitante": "Maruinense",
+   "code": "33DD46953BB207911641AD55E0DE0F18",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-12",
+   "mandante": "Vasco",
+   "placar": "1-0",
+   "visitante": "Itabaiana",
+   "code": "BB67EE0BB35C694C57E3A614B8D20DB0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Sergipe",
+   "placar": "2-3",
+   "visitante": "Lagartense",
+   "code": "CBB0A2662920045860EFF710870D2AA3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Itabaiana",
+   "placar": "0-0",
+   "visitante": "Estanciano",
+   "code": "48EC28DCEF8EA6E89961F9A6B65D962E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Guarany",
+   "placar": "2-3",
+   "visitante": "Vasco",
+   "code": "8B2358F71D3FBCB7E84580B4BD64C4B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-19",
+   "mandante": "Maruinense",
+   "placar": "0-0",
+   "visitante": "Confiança",
+   "code": "B0985C73B674AF7137F4257E58F95BD2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Itabaiana",
+   "placar": "2-0",
+   "visitante": "Guarany",
+   "code": "302C8FB1523375913AFF94287C44A6B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Maruinense",
+   "placar": "2-2",
+   "visitante": "Vasco",
+   "code": "A43E6394F944C40CAE75AA0D6B6211EB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Estanciano",
+   "placar": "1-2",
+   "visitante": "Sergipe",
+   "code": "6A159951D04116C826E1FC6DC39CA03E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-21",
+   "mandante": "Confiança",
+   "placar": "1-4",
+   "visitante": "Lagartense",
+   "code": "B3FAAF1538C1932577CD28F284D0CBF9",
+   "nota": "[Interrompido aos 83min]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Estanciano",
+   "placar": "2-0",
+   "visitante": "Maruinense",
+   "code": "9897E2FB9EC82E84AFB2EEDAE27848F7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Lagartense",
+   "placar": "1-0",
+   "visitante": "Guarany",
+   "code": "E9F1D4B0002486D94098C72DB8CF3833",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Sergipe",
+   "placar": "3-0",
+   "visitante": "Itabaiana",
+   "code": "3E359D34D5C6BE14A735AAC398CF18E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-26",
+   "mandante": "Vasco",
+   "placar": "1-0",
+   "visitante": "Confiança",
+   "code": "9F95A87C697F3162799963FF5593AD26",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-01",
+   "mandante": "Confiança",
+   "placar": "2-0",
+   "visitante": "Guarany",
+   "code": "7CD8C9116976E39C12BBF7AA0A66717A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Estanciano",
+   "placar": "0-2",
+   "visitante": "Lagartense",
+   "code": "086569496B2CFA3AA6075213AAB5E2AD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Maruinense",
+   "placar": "0-0",
+   "visitante": "Itabaiana",
+   "code": "373DA7802493051C1CDD6E81C9CF1385",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-03",
+   "mandante": "Vasco",
+   "placar": "2-1",
+   "visitante": "Sergipe",
+   "code": "0A274B7C3AE8A8DB88D8F547AEBFDE99",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-10",
+   "mandante": "Lagartense",
+   "placar": "3-0",
+   "visitante": "Vasco",
+   "code": "AE1BE30C59E3A62B7D344EE49EC7190D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-10",
+   "mandante": "Sergipe",
+   "placar": "3-1",
+   "visitante": "Maruinense",
+   "code": "E23DE2E78BF4A749536E735993815B52",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-10",
+   "mandante": "Itabaiana",
+   "placar": "2-0",
+   "visitante": "Confiança",
+   "code": "716828790DF3A1FEFCC0778EEDEDE99D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-10",
+   "mandante": "Guarany",
+   "placar": "1-0",
+   "visitante": "Estanciano",
+   "code": "1B7843BCD8FBB181F5EB7A212D96E4B5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Estanciano",
+   "placar": "3-0",
+   "visitante": "Vasco",
+   "code": "109FE3AB6F9AE598013EB316EF3E3CD7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Lagartense",
+   "placar": "1-0",
+   "visitante": "Itabaiana",
+   "code": "A5C527767B08FB21712D55814CA547C1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Maruinense",
+   "placar": "3-2",
+   "visitante": "Guarany",
+   "code": "F4CAA1F1009D85FC41E8A22F4760A754",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-17",
+   "mandante": "Sergipe",
+   "placar": "0-2",
+   "visitante": "Confiança",
+   "code": "BCDEEFF9AED93FF262FA9CA3B0580871",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-05-20",
+   "mandante": "Lagartense",
+   "placar": "3-1",
+   "visitante": "Itabaiana",
+   "code": "800D01144AE61CDA37E5B8DD22A8D75D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-05-20",
+   "mandante": "Sergipe",
+   "placar": "5-0",
+   "visitante": "Vasco",
+   "code": "B3FBAE9D9F3D0D11755C003FAE5E3CE7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-05-24",
+   "mandante": "Itabaiana",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "4F536EA4383907DD9ACDF6E78AF2ADE7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-05-24",
+   "mandante": "Vasco",
+   "placar": "1-1",
+   "visitante": "Lagartense",
+   "code": "D5712455A733E34FFA84F2AE5371EEFC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-05-27",
+   "mandante": "Sergipe",
+   "placar": "0-1",
+   "visitante": "Lagartense",
+   "code": "4BE38DF007EB0BA22533ABDE86AE5707",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-05-27",
+   "mandante": "Vasco",
+   "placar": "2-1",
+   "visitante": "Itabaiana",
+   "code": "8C1DFD2FF5CD4A1A06AE64B80227E983",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-06-03",
+   "mandante": "Itabaiana",
+   "placar": "0-1",
+   "visitante": "Vasco",
+   "code": "0790D88572D741FA0AD602E28CAF8822",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-06-03",
+   "mandante": "Lagartense",
+   "placar": "1-1",
+   "visitante": "Sergipe",
+   "code": "BEA6B6EC4288BD27A04F332A41AD4429",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-06-07",
+   "mandante": "Lagartense",
+   "placar": "2-1",
+   "visitante": "Vasco",
+   "code": "7CEEB8FAC0B2959F4D5E87E4F14AD8F8",
+   "nota": "[O Lagartense sagrou-se campeão Sergipano de 1998.]"
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-06-07",
+   "mandante": "Sergipe",
+   "placar": "2-1",
+   "visitante": "Itabaiana",
+   "code": "B7178AD2119AA4EA393BA5B602BC916E",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=56845295C07335ABDDD84EB045B8F3CF&lang=pt-br",
+ "campeao": "Lagartense"
+}

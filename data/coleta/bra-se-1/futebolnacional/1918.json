@@ -1,0 +1,93 @@
+{
+ "jogos_registrados": "9",
+ "jogos_com_resultado": "9",
+ "gols": "28",
+ "completude": "80.43",
+ "artilheiro": "Conceição (Cotinguiba)",
+ "observacoes": "O 41º Batalhão desistiu do campeonato após jogar o turno. Fonte: Blog do Marcão (http://brfut.blogspot.com.br/search/label/Campeonato%20Sergipano)",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1918-07-21",
+   "mandante": "41º Batalhão",
+   "placar": "0-7",
+   "visitante": "Cotinguiba",
+   "code": "008E28B6166BB6E758A960A555C06B7B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1918-07-28",
+   "mandante": "Sergipe",
+   "placar": "4-1",
+   "visitante": "Industrial",
+   "code": "CB5846D9B7F84219031DF3DDF78E8551",
+   "nota": "[Bizuca, Britto, Roque (2) | Lulu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1918-08-04",
+   "mandante": "Industrial",
+   "placar": "2-0",
+   "visitante": "41º Batalhão",
+   "code": "22B9F6944B63439D22BB5B066653979A",
+   "nota": "[Ziza]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1918-08-11",
+   "mandante": "Cotinguiba",
+   "placar": "2-1",
+   "visitante": "Sergipe",
+   "code": "0AE0AA212F7B094C58D25462073F5DDE",
+   "nota": "[Tosta, Conceição | Roque ?p]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1918-08-18",
+   "mandante": "Sergipe",
+   "placar": "WO-0",
+   "visitante": "41º Batalhão",
+   "code": "7A92A9CCE335B4DC087CA4F223E9FEFE",
+   "nota": "[O 41º Batalhão não compareceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1918-08-25",
+   "mandante": "Industrial",
+   "placar": "0-4",
+   "visitante": "Cotinguiba",
+   "code": "649454CA1A9E71AF7EB6D89154C9BC61",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1918-09-01",
+   "mandante": "Cotinguiba",
+   "placar": "2-3",
+   "visitante": "Industrial",
+   "code": "A3DFAF9358D618C45F1559CC13DBA4CB",
+   "nota": "[Renato 07, Conceição 22 | Lulu, Aloysio, Osvaldo ?p]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1918-09-15",
+   "mandante": "Sergipe",
+   "placar": "0-2",
+   "visitante": "Cotinguiba",
+   "code": "4A1F99E81486620128E2050FEBF193FA",
+   "nota": "[Conceição, Tosta] [Contiguiba campeão. Escalação provável]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1918-09-22",
+   "mandante": "Industrial",
+   "placar": "0-0",
+   "visitante": "Sergipe",
+   "code": "965691E9E34D7181AD0B58180C44FA24",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9BA917065ACF933D68CCA52A72183131&lang=pt-br",
+ "campeao": "Cotinguiba"
+}

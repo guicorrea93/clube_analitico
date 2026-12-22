@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; seção 3, item 1).
+Última atualização: 22/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -128,7 +128,7 @@ As 27 posições foram conferidas no PDF.
 | 15 | RN | 6.131 | `bra-rn-1` Potiguar | **pronto** (16/12; falta o agente 1 carregar) |
 | 16 | PB | 5.507 | `bra-pb-1` Paraibano | **pronto** (16/12; falta o agente 1 carregar) |
 | 17 | MA | 5.451 | `bra-ma-1` Maranhense | **pronto** (16/12; falta o agente 1 carregar) |
-| 18 | SE | 5.082 | `bra-se-1` Sergipano | falta |
+| 18 | SE | 5.082 | `bra-se-1` Sergipano | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
 | 19 | DF | 3.633 | `bra-df-1` Brasiliense | falta |
 | 20 | PI | 3.545 | `bra-pi-1` Piauiense | falta |
 | 21 | ES | 2.623 | `bra-es-1` Capixaba | falta |
@@ -176,8 +176,26 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    separado do de Ponta Grossa em 1961-1962). **Falta:** o Independente-PR (espera 3ª fonte). **Potiguar (`bra-rn-1`, 15º do
    RNF) feito em 16/12** (o Guilherme deu o ok e aprovou o escopo; registro "Potiguar" no fim de `pedidos.md`). **Paraibano
    (`bra-pb-1`, 16º) feito em 16/12** (registro "Paraibano" no fim de `pedidos.md`). **Maranhense
-   (`bra-ma-1`, 17º) feito em 16/12** (registro "Maranhense" no fim de `pedidos.md`). Próximo estadual: o Sergipano
-   (`bra-se-1`, 18º), só com o ok do Guilherme, com pesquisa e escopo antes.
+   (`bra-ma-1`, 17º) feito em 16/12** (registro "Maranhense" no fim de `pedidos.md`). **Sergipano
+   (`bra-se-1`, 18º) feito em 22/12** (registro "Sergipano" no fim de `pedidos.md`; as páginas da RSSSF vieram do
+   Internet Archive, com o site fora do ar). Os outros 9 estaduais (DF, PI, ES, TO, AC, RO, RR, MS, AP): propostas de
+   escopo feitas em paralelo em 22/12 (uma por agente, no scratchpad da sessão), esperando o Guilherme; a construção em
+   lotes de 2-3, cada um numa cópia separada, e só com a RSSSF de volta.
+   **Escopo do Sergipano (`bra-se-1`, 18º do RNF), aprovado pelo Guilherme em 22/12:**
+   - 1918 a 2026, 103 edições. Ficam de fora 1919, 1925, 1926, 1930, 1931 e 1938 (não disputados; as três fontes
+     concordam) e 2027.
+   - Campeão: RSSSF (`tablessz/secamp.htm`), Wikipédia e Futebol Nacional concordam; 1982 dividido entre Itabaiana e
+     Sergipe (as três); 2000: Sergipe, com nota (a Wikipédia dá o título "sub judice" e conta também o Confiança, que o
+     pede na Justiça; o Futebol Nacional não dá campeão; decisão do Guilherme). 2025 e 2026 pela Wikipédia e pelo Futebol
+     Nacional. Vice por duas das três fontes (Wikipédia, Futebol Nacional e a tabela da página); sem acordo e sem página,
+     indefinido (1969).
+   - Jogos: RSSSF (`tablessz/se{ano}.htm`: 1918, 1943-1954, 1956-1961, 1972-2026); ogol de 2001 a 2026; Futebol Nacional
+     em 1968-1971 (sem página) e onde a RSSSF tiver menos de 90% dos jogos dele (D-60: 1918 entrou na coleta). Sem jogos
+     (só pódio): 25 edições do escopo (1920-1924, 1927-1929, 1932-1937, 1939-1942, 1955, 1962-1967) e 1990, 1991 e 1997
+     (páginas que não vieram com o site fora do ar; baixar de novo).
+   - Clubes: três Olímpicos (Aracaju/Pirambu 15728, Itabaianinha 3372); Lagarto EC (241324) até 1998 x Lagarto FC (2009);
+     São Cristóvão de Carmópolis até 2003 x o do ogol (2006); o Riachuelo duplicado no ogol (3424 = 39066).
+   - Ficam para a etapa 4: a 2ª divisão, o Torneio Início e as taças.
    **Escopo do Maranhense (`bra-ma-1`, 17º do RNF), aprovado pelo Guilherme em 16/12:**
    - 1918 a 2026, 105 edições. Ficam de fora 1929, 1936 e 1939 (não disputados), 1931 (suspenso) e 2027 (as três
      fontes concordam).

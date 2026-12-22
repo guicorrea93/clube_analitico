@@ -1,0 +1,39 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "15",
+ "completude": "65.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vítor Dias, Davi Tenório Fonte: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1944-02-27",
+   "mandante": "Sergipe",
+   "placar": "3-2",
+   "visitante": "Riachuelo",
+   "code": "B5C8A66A9B0C08EBA070EB3550FE8F56",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1944-03-05",
+   "mandante": "Riachuelo",
+   "placar": "4-2",
+   "visitante": "Sergipe",
+   "code": "CE30187906B7BAC41790C7F0714E12D0",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1944-03-12",
+   "mandante": "Sergipe",
+   "placar": "4-0",
+   "visitante": "Riachuelo",
+   "code": "2102E209C5BF511336040E3523008A8D",
+   "nota": "[Sergipe campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=AB0DD338B3B4D6E5472EAB4FA92125CB&lang=pt-br",
+ "campeao": "Sergipe"
+}

@@ -1,0 +1,39 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "12",
+ "completude": "58.83",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vítor Dias, Felipe Leite Fontes: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1951-11-25",
+   "mandante": "Confiança",
+   "placar": "2-2",
+   "visitante": "Passagem",
+   "code": "07326D551BC36FB6F2EE4C3533D9E821",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1951-12-02",
+   "mandante": "Confiança",
+   "placar": "7-1",
+   "visitante": "Passagem",
+   "code": "6677CE0E0C12DE8766B2098D0E8D0EC4",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1951-12-09",
+   "mandante": "Confiança",
+   "placar": "WO-0",
+   "visitante": "Passagem",
+   "code": "1044F06944EE7BDE072764FBF0B9C045",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=60CE7CF716DFFBBF1153664DED14B393&lang=pt-br",
+ "campeao": "Confiança"
+}

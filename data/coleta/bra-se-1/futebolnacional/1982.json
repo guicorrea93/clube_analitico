@@ -1,0 +1,30 @@
+{
+ "jogos_registrados": "2",
+ "jogos_com_resultado": "2",
+ "gols": "6",
+ "completude": "54.00",
+ "artilheiro": "Valença (Sergipe) 26 gols",
+ "observacoes": "Título dividido",
+ "jogos": [
+  {
+   "fase": "2º Turno",
+   "data": "1982-07-18",
+   "mandante": "Cotinguiba",
+   "placar": "1-4",
+   "visitante": "Sergipe",
+   "code": "27346FA0440403F75CC6359016B4A9E9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1982-07-18",
+   "mandante": "Itabaiana",
+   "placar": "1-0",
+   "visitante": "Confiança",
+   "code": "F070ED49EE373EF1E3D5C4DEC0FD7387",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1564F16710A1D3F9626CB99F5D7559B9&lang=pt-br",
+ "campeao": "Itabaiana Sergipe (*) Dividido"
+}

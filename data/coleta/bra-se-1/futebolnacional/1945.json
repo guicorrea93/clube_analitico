@@ -1,0 +1,39 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "16",
+ "completude": "55.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vítor Dias, Davi Tenório Fontes: Jornais de Sergipe",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1945-11-18",
+   "mandante": "Sergipe",
+   "placar": "3-5",
+   "visitante": "Ipiranga",
+   "code": "A1A716EF9AAEC87AB6C7CB10545B1479",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1945-11-25",
+   "mandante": "Sergipe",
+   "placar": "1-1",
+   "visitante": "Ipiranga",
+   "code": "E51C92DFFD3FB338C4CB57C3762B54AA",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1945-12-16",
+   "mandante": "Sergipe",
+   "placar": "2-4",
+   "visitante": "Ipiranga",
+   "code": "270BB79BCB42C6A07B5B6B828BD3CFFA",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1337DBDF3B651FAED23A3C181286D640&lang=pt-br",
+ "campeao": "Ipiranga"
+}
