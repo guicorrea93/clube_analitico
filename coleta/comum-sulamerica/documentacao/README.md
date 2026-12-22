@@ -30,7 +30,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Terceira Divisão Equatoriana | 49 (1971–2026) | 24 | 3602 | 0 | 0 | 350 | 13 / 4 | não | 5bf45d00 | 0 | [ecu-3](ecu-3.md) |
 | Terceira Divisão Paraguaia | 83 (1939–2026) | 59 | 4024 | 0 | 0 | 61 | 7 / 10 | não | 492d2db3 | 0 | [par-3](par-3.md) |
 | Terceira Divisão Venezuelana | 24 (1999/00–2026) | 7 | 2865 | 0 | 0 | 242 | 7 / 8 | não | ba650736 | 0 | [ven-3](ven-3.md) |
-| Terceira Divisão Chilena | 48 (1981–2026) | 12 | 7515 | 6 | 0 | 170 | 26 / 12 | não | — | 0 | [chi-3](chi-3.md) |
+| Terceira Divisão Chilena | 48 (1981–2026) | 12 | 7515 | 6 | 0 | 170 | 26 / 12 | não | b6c216b1 | 0 | [chi-3](chi-3.md) |
+| Terceira Divisão Peruana | 20 (2006–2026) | 0 | 1459 | 3 | 0 | 260 | 6 / 2 | não | — | 0 | [per-3](per-3.md) |
 
 ## Pendências de todas as competições
 
@@ -152,6 +153,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **chi-3:** Divergências jogos x tabela em 12 edições, quase todas de 1 ou 2 gols na fonte (explicadas no relatório).
 - **chi-3:** Identidade a conferir: o Atlético Caupolicán como o Deportes Rengo (nota da RSSSF); "Unión Comercio" (1981-1982) como o Deportes Santa Cruz e "Deportes Los Náuticos" (1991) como o Naval (links da Wikipédia); o Green Cross da Tercera (1990-2010) como o UDE Temuco (RSSSF: "aka Green Cross"), e não o Deportes Temuco da chi-2; os times da 1ª sem o "B" na Tercera como reservas.
 - **chi-3:** 11 clubes sem cidade.
+- **per-3:** Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível do Peru; escopo A: o 3º nível de cada época, 2006-2026: Copa Perú até 2024, Liga 3 de 2025 em diante). Ainda não está no banco.
+- **per-3:** Da Copa Perú, só o mata-mata da Etapa Nacional (opção B, ok do Guilherme em 22/12): a Etapa Regional, a primeira fase nacional de 50 clubes e as etapas distrital, provincial e departamental ficam de fora (centenas de clubes amadores por ano), e podem entrar depois numa competição à parte, com a Copa Perú de 1967 a 2005 e a de 2025 em diante (4º nível).
+- **per-3:** 2023, 2024 e os play-offs da Liga 3 2026 vêm da Wikipédia em espanhol (a RSSSF não os tem ou tem incompletos).
+- **per-3:** Divergências jogos x tabela só na Liga 3 (2025: o Rauker FC desistiu e a página não lista os jogos dados 3-0; 2026: jogos que faltam nas duas fontes), explicadas no relatório.
+- **per-3:** Identidade a conferir: UD Ascensión como um clube só (Huancavelica; a RSSSF põe "(Abancay)" em 2018 e 2019); "Centro Social" (2024) como o Centro Social Pariacoto; os Maristas de Huacho (CSD, "Maristas Huacho", Deportivo) juntos; as mudanças de nome de 2026 (Construcción Civil -> Ucayali FC, Juventud Alfa -> Valle Sagrado FC, Alto Rendimiento JVM -> Corazón de León, FCR San Antonio -> Sporting Company) como um clube só; Deportivo Volante e Cultural Volante (Bambamarca) separados.
+- **per-3:** 40 clubes sem cidade.
 
 ## Próximas competições
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 7515 (7506 com placar); **gols:** 23864; **gols com autor:** 6 (0%); **cartões:** 0.
 - **Clubes:** 170; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 1313 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** b6c216b1.
 - **Observação da competição:** 3º nível chileno de cada época, de 1981 a 2026: a Tercera División (1981-2011; Tercera A de 2009 em diante) e a Segunda División Profesional (2012 em diante; Liga de Segunda em 2026). Uma edição por título (lista da RSSSF até 2011; historial da Wikipédia em espanhol de 2012 em diante); 1985 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 1981-1982, 1997 e 1999-2026 (1983-1996 quase só as tabelas; 2012 e 2026 só as tabelas e a promoção).
 
 ## 2. Edições, fontes e regras
@@ -387,14 +387,14 @@ Código em `coleta/chi-3/`:
 | `baixar_wikipedia.py` | Baixa da Wikipédia em espanhol o texto-fonte das páginas do 3º nível chileno para data/coleta/chi-3/wikipedia/ |
 | `campeoes_wiki.py` | Segunda fonte do campeão e do vice da chi-3 (Wikipédia em espanhol): |
 | `clubes_chi3.py` | Clubes do 3º nível chileno (chi-3): os da chi-2 (coleta/chi-2/clubes_chi2.py, que já inclui a chi-copa e a chi-1) mais os |
-| `conferir.py` | Conferência de cada edição da chi-2: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
+| `conferir.py` | Conferência de cada edição da chi-3: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
 | `edicoes.py` | Edições do 3º nível chileno (chi-3): o 3º nível de cada época (escopo A, aprovado pelo Guilherme em 22/12/2026), 48 edições |
 | `explicacoes.py` | Correções e explicações da coleta do 3º nível chileno (chi-3), edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes do 3º nível chileno (Tercera División, Segunda División Profesional) e grava o pacote em |
 | `ler_rsssf.py` | Lê os jogos de cada edição da chi-3: trechos da seção do 3º nível ("Third Division", "Third Level", "Tercera División A") |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas de classificação das páginas da Wikipédia em espanhol da chi-2 (data/coleta/chi-3/wikipedia/es_<chave>.txt), para |
-| `wikipedia_jogos.py` | Jogos da Wikipédia em espanhol (data/coleta/chi-3/wikipedia/es_<chave>.txt): cópia do leitor da ven-2 (2ª divisão chilena: "Local / Resultado / Visita", data sem ano em temporada de dois |
+| `wiki_tabelas.py` | Tabelas de classificação das páginas da Wikipédia em espanhol da chi-3 (data/coleta/chi-3/wikipedia/es_<chave>.txt), para |
+| `wikipedia_jogos.py` | Jogos da Wikipédia em espanhol (data/coleta/chi-3/wikipedia/es_<chave>.txt): cópia do leitor da chi-2 (que veio da ven-2; 3º nível chileno: "Local / Resultado / Visita", data sem ano em temporada de dois |
 
 - Fontes baixadas: `data/coleta/chi-3/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-sulamerica/`.
 - Pacote: `data/coleta/chi-3/pacote/`; relatório: `docs/coleta/chi-3.md`.

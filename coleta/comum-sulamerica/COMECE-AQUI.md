@@ -170,7 +170,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **22/12: `ecu-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Segunda Categoría nos anos em que ela foi o 3º nível, 1971-1972, 1974-1982 e 1989-2026; só a etapa nacional).** No GitHub (5bf45d00). Recado no fim de `pedidos-sulamerica.md`. Próxima: `par-3` (Paraguai, 3º nível; escopo antes).
 - **22/12: `par-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Primera B da região de Assunção, 1939-2026; o torneio do interior fica de fora).** No GitHub (492d2db3). Recado no fim de `pedidos-sulamerica.md`. Próxima: `ven-3` (Venezuela, 3º nível; escopo antes).
 - **22/12: `ven-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: o 3º nível de cada época, 1999/00-2026: Aspirantes, Segunda B, Tercera).** No GitHub (ba650736). Recado no fim de `pedidos-sulamerica.md`. Próxima: `chi-3` (Chile, 3º nível; escopo antes).
-- **22/12: `chi-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: o 3º nível de cada época, 1981-2026: Tercera División até 2011, Segunda División Profesional de 2012 em diante).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: `per-3` (Peru, 3º nível; escopo antes).
+- **22/12: `chi-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: o 3º nível de cada época, 1981-2026: Tercera División até 2011, Segunda División Profesional de 2012 em diante).** No GitHub (b6c216b1). Recado no fim de `pedidos-sulamerica.md`. Próxima: `per-3` (Peru, 3º nível; escopo antes).
+- **22/12: `per-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: o 3º nível de cada época, 2006-2026: Copa Perú até 2024, Liga 3 de 2025 em diante; opção B: da Copa Perú, só o mata-mata da Etapa Nacional).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: `bol-3` (Bolívia, 3º nível; escopo antes).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -196,7 +197,7 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | pronta `bol-2` (16/12) |
 
 **Fase 4 (decisão de 16/12):** a letra a (3ª divisão e abaixo) na região inteira, pelo ranking, antes das letras b
-(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). Equador: `ecu-3` pronta (22/12). Paraguai: `par-3` pronta (22/12). Venezuela: `ven-3` pronta (22/12). Chile: `chi-3` pronta (22/12). A Copa de la Liga Profesional (2020-2024) e
+(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). Equador: `ecu-3` pronta (22/12). Paraguai: `par-3` pronta (22/12). Venezuela: `ven-3` pronta (22/12). Chile: `chi-3` pronta (22/12). Peru: `per-3` pronta (22/12). A Copa de la Liga Profesional (2020-2024) e
 a Supercopa Argentina ficam para a letra b.
 
 Fases 1 e 2 terminadas na região. Antes da fase 3: fechar a D5b (abaixo) no que tiver fonte acessível; o que depender de
@@ -523,6 +524,19 @@ abaixo são o histórico; o que está em aberto é esta lista.
       `coleta/chi-3/`: copiado da chi-2; `clubes_chi3.py` encadeia o da chi-2 pelo caminho do arquivo e põe as abreviações
       da RSSSF por extenso (`_expande`); o leitor da RSSSF lê "A - B   1-1", "A  2-1 1-4  B" e "A - B (1-0  0-1  4-2 pen.)"
       (ida e volta). Pendências na ficha (`documentacao/chi-3.md`).
+    - **`per-3` PRONTA (22/12/2026; fase 4 letra a; escopo A e opção B, ok do Guilherme em 22/12).** O 3º nível de cada
+      época: a Copa Perú (2006-2024; 2020 sem torneio), uma edição por título da lista `perucuphist.html`, e a Liga 3
+      (2025 e 2026). Da Copa Perú, só o mata-mata da Etapa Nacional (`ler_rsssf.MATA_MATA`): a Etapa Regional, a
+      primeira fase nacional de 50 clubes e as etapas distrital, provincial e departamental ficam de fora; a Copa Perú
+      inteira (com 1967-2005 e a de 2025 em diante, 4º nível) pode virar uma competição à parte. Jogos: RSSSF (páginas
+      `copaperu06` a `copaperu09` em `data/coleta/per-3/rsssf/`; seção da Copa Perú e da Liga 3 das páginas da per-1 de
+      2010 a 2022, 2025 e 2026) e Wikipédia em espanhol (2023, 2024 e a segunda fase e os play-offs da Liga 3 2026). A
+      "Tradición Copera 2026" (LINFA), no fim da página de 2026, fica de fora. Números: 20 edições, 1.459 jogos, 193
+      clubes novos. Código em `coleta/per-3/`: copiado da per-2; `clubes_per3.py` encadeia o da per-2 pelo caminho do
+      arquivo (decisões de identidade no começo); o leitor da RSSSF lê o jogo com a data antes ("Oct 22  A - B  1-1",
+      "Nov 04/12  A - B  1-0 / 0-1 (3-1 penalty shootout)", "Oct 28/Nov 4", "09 Dec  Arequipa  A - B  2-0"), os pênaltis
+      "2-4p" e "[Awd 3-0]", e tira os pontos de sigla no começo do nome ('A.D.T. "B"', que virava título). Pendências na
+      ficha (`documentacao/per-3.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

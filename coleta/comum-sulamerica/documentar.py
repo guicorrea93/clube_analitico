@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3", "ecu-3", "par-3", "ven-3", "chi-3"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3", "ecu-3", "par-3", "ven-3", "chi-3", "per-3"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
         "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2",
-        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3", "ecu-3": "ecu3", "par-3": "par3", "ven-3": "ven3", "chi-3": "chi3"}
+        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3", "ecu-3": "ecu3", "par-3": "par3", "ven-3": "ven3", "chi-3": "chi3", "per-3": "per3"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -334,6 +334,23 @@ PENDENCIAS: dict[str, list[str]] = {
         "Tercera (1990-2010) como o UDE Temuco (RSSSF: \"aka Green Cross\"), e não o Deportes Temuco da chi-2; os times da "
         "1ª sem o \"B\" na Tercera como reservas.",
         "11 clubes sem cidade.",
+    ],
+    "per-3": [
+        "Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível do Peru; escopo A: o 3º nível de cada época, "
+        "2006-2026: Copa Perú até 2024, Liga 3 de 2025 em diante). Ainda não está no banco.",
+        "Da Copa Perú, só o mata-mata da Etapa Nacional (opção B, ok do Guilherme em 22/12): a Etapa Regional, a primeira "
+        "fase nacional de 50 clubes e as etapas distrital, provincial e departamental ficam de fora (centenas de clubes "
+        "amadores por ano), e podem entrar depois numa competição à parte, com a Copa Perú de 1967 a 2005 e a de 2025 em "
+        "diante (4º nível).",
+        "2023, 2024 e os play-offs da Liga 3 2026 vêm da Wikipédia em espanhol (a RSSSF não os tem ou tem incompletos).",
+        "Divergências jogos x tabela só na Liga 3 (2025: o Rauker FC desistiu e a página não lista os jogos dados 3-0; "
+        "2026: jogos que faltam nas duas fontes), explicadas no relatório.",
+        "Identidade a conferir: UD Ascensión como um clube só (Huancavelica; a RSSSF põe \"(Abancay)\" em 2018 e 2019); "
+        "\"Centro Social\" (2024) como o Centro Social Pariacoto; os Maristas de Huacho (CSD, \"Maristas Huacho\", Deportivo) juntos; as "
+        "mudanças de nome de 2026 (Construcción Civil -> Ucayali FC, Juventud Alfa -> Valle Sagrado FC, Alto Rendimiento "
+        "JVM -> Corazón de León, FCR San Antonio -> Sporting Company) como um clube só; Deportivo Volante e Cultural "
+        "Volante (Bambamarca) separados.",
+        "40 clubes sem cidade.",
     ],
 }
 

@@ -1,0 +1,16 @@
+{
+ "slug": "per-3",
+ "nome": "Terceira Divisão Peruana",
+ "nome_curto": "Peruano 3ª div.",
+ "tipo": "liga",
+ "nivel": 3,
+ "pais": "PER",
+ "pais_nome": "Peru",
+ "regiao": null,
+ "confederacao": "CONMEBOL",
+ "rotulo_painel": "Peruano 3ª divisão",
+ "menu_painel": "Peru · 3ª divisão",
+ "do_painel": "da 3ª divisão peruana",
+ "o_painel": "a 3ª divisão peruana",
+ "observacao": "3º nível peruano de 2006 a 2026: a Copa Perú (2006-2024; 2020 sem torneio), torneio amador nacional cujo campeão sobe à 1ª divisão e o vice à 2ª, e a Liga 3 (2025 em diante). Da Copa Perú, só o mata-mata da Etapa Nacional (repescagem ou dezesseis avos até a final ou a fase final); as etapas distrital, provincial, departamental e regional e a primeira fase nacional ficam de fora. A Liga 3 inteira. Times B dos clubes da 1ª entram como clube à parte (\"<clube> (reservas)\")."
+}

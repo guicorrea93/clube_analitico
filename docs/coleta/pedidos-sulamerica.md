@@ -2476,3 +2476,36 @@ ven-1.
    Cross da Tercera (1990-2010) como o UDE Temuco (RSSSF: "aka Green Cross"), e não o Deportes Temuco; a chi-2 tem o
    General Velásquez em Puchuncaví, mas as tabelas da RSSSF de 1981 dão San Vicente de Tagua Tagua (não mexi na chi-2).
 8. **Próxima competição:** `per-3` (3º nível do Peru), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — per-3 — 22/12/2026
+
+1. **O que foi feito:** 3º nível peruano (`per-3`), fase 4 do plano, letra a (escopo A e opção B, ok do Guilherme em
+   22/12): o 3º nível de cada época, 20 edições de 2006 a 2026: a Copa Perú (2006-2024; 2020 sem torneio), uma edição por
+   título da lista da RSSSF `perucuphist.html`, e a Liga 3 (2025 e 2026). Da Copa Perú, só o mata-mata da Etapa
+   Nacional (da repescagem ou dos dezesseis avos até a final ou a fase final; em 2021, da segunda fase à final). A Liga 3
+   inteira. 1.459 jogos: RSSSF (páginas da Copa Perú de 2006 a 2009 e seção da Copa Perú e da Liga 3 das páginas da per-1)
+   e Wikipédia em espanhol (2023, 2024 e a segunda fase e os play-offs da Liga 3 2026). 193 clubes novos.
+2. **Commit:** o deste recado (`Coleta 3º nível peruano (per-3): 20 edições, 1.459 jogos`).
+3. **Teste de carga:** OK nos dois testes (193 clubes novos; aviso: 40 sem cidade).
+4. **Pedidos ao banco/painel (agente 1):** carregar `per-3` (`tipo` liga, `nivel` 3). Nenhum outro pacote mudou.
+5. **Decisões:** escopo A (o 3º nível desde 2006, quando a Segunda virou nacional); opção B: da Copa Perú ficam de fora
+   as etapas distrital, provincial, departamental e regional e a primeira fase nacional de 50 clubes (centenas de clubes
+   amadores por ano); a Copa Perú inteira, com 1967-2005 e a de 2025 em diante (4º nível), pode virar uma competição à
+   parte. Fora também: a liguilla da promoção de 2018 e 2019 (contra clubes da Liga 2) e a "Tradición Copera 2026"
+   (torneio da LINFA, no fim da página de 2026). O desempate pela vaga na Liga 2 de 2025 (Estudiantil CNI x ANBA Perú) é
+   "Desempate do acesso" (fora da campanha). Ida e volta numa linha só na RSSSF: o mando da volta é presumido. Nomes
+   únicos: "Deportivo Maldonado de Puerto Maldonado" (o curto já é do Uruguai); "Miguel Grau (Abancay)", "Diablos Rojos
+   de Huancavelica" e os "Deportivo Municipal <cidade>" separados dos clubes de Piura, Juliaca e Lima.
+6. **O que não deu (limite de fonte):** a RSSSF ainda não tem os play-offs da Liga 3 2026 ("?  -  ?") e tem 44 dos jogos
+   da segunda fase (a Wikipédia, 47): vieram da Wikipédia. Na Liga 3 2025 o Rauker FC desistiu e a página não lista os
+   jogos dados 3-0 aos adversários (as diferenças da tabela do grupo C vêm daí). Autores de gol só em 3 gols (2008).
+   Conferência: 6 edições fecham (as fases finais em grupo de 2016 a 2022), 2 divergem em parte (Liga 3 2025 e 2026), 12
+   sem tabela (mata-mata).
+7. **Onde a revisão deve olhar primeiro:** UD Ascensión como um clube só (Huancavelica; a RSSSF põe "(Abancay)" em 2018
+   e 2019); "Centro Social" (2024) como o Centro Social Pariacoto; os Maristas de Huacho (CSD, "Maristas Huacho",
+   Deportivo) juntos; as mudanças de nome de 2026 (Construcción Civil -> Ucayali FC, Juventud Alfa -> Valle Sagrado FC,
+   Alto Rendimiento JVM -> Corazón de León, FCR San Antonio -> Sporting Company) como um clube só, com o nome de 2026;
+   "U.N.A.P." de 2009 (Iquitos) separado do Universitario UNAP (Puno); "Credicoop" de 2012 como o Deportivo Credicoop
+   (Tacna); os dois "Deportivo Municipal" de 2024 na Wikipédia (Vice e Pangoa, pelo link de cada jogo); Deportivo Volante e
+   Cultural Volante (Bambamarca) separados.
+8. **Próxima competição:** `bol-3` (3º nível da Bolívia), pelo ranking FIFA; escopo antes.
