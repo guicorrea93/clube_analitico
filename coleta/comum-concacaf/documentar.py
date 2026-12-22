@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["mex-1", "usa-1", "crc-1", "hon-1", "gua-1", "slv-1", "pan-1", "can-1", "jam-1", "cuw-1", "hai-1", "tri-1", "sur-1", "nca-1", "dom-1", "guy-1", "skn-1", "pur-1", "cub-1", "lca-1", "atg-1", "vin-1", "grn-1"]   # slugs prontos, na ordem da coleta (mex-1, usa-1, ...)
-PAIS: dict[str, str] = {"mex-1": "mex", "usa-1": "usa", "crc-1": "crc", "hon-1": "hon", "gua-1": "gua", "slv-1": "slv", "pan-1": "pan", "can-1": "can", "jam-1": "jam", "cuw-1": "cuw", "hai-1": "hai", "tri-1": "tri", "sur-1": "sur", "nca-1": "nca", "dom-1": "dom", "guy-1": "guy", "skn-1": "skn", "pur-1": "pur", "cub-1": "cub", "lca-1": "lca", "atg-1": "atg", "vin-1": "vin", "grn-1": "grn"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["mex-1", "usa-1", "crc-1", "hon-1", "gua-1", "slv-1", "pan-1", "can-1", "jam-1", "cuw-1", "hai-1", "tri-1", "sur-1", "nca-1", "dom-1", "guy-1", "skn-1", "pur-1", "cub-1", "lca-1", "atg-1", "vin-1", "grn-1", "ber-1"]   # slugs prontos, na ordem da coleta (mex-1, usa-1, ...)
+PAIS: dict[str, str] = {"mex-1": "mex", "usa-1": "usa", "crc-1": "crc", "hon-1": "hon", "gua-1": "gua", "slv-1": "slv", "pan-1": "pan", "can-1": "can", "jam-1": "jam", "cuw-1": "cuw", "hai-1": "hai", "tri-1": "tri", "sur-1": "sur", "nca-1": "nca", "dom-1": "dom", "guy-1": "guy", "skn-1": "skn", "pur-1": "pur", "cub-1": "cub", "lca-1": "lca", "atg-1": "atg", "vin-1": "vin", "grn-1": "grn", "ber-1": "ber"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -258,6 +258,17 @@ PENDENCIAS: dict[str, list[str]] = {
         "Grenada Boys Secondary School.",
         "Fora a GFA Club Championship de 2020 e 2026 (em andamento). A ESPN não cobre a liga; o ogol só para os escudos "
         "(data/cache/ogol-grn-1/).",
+    ],
+    "ber-1": [
+        "1977/78 a 1994/95 só o campeão e o vice; 1963/64 a 1976/77 e 1997/98 a 1999/00 com parte dos jogos (ou só a tabela); "
+        "2010/11 com parte dos jogos. Fonte que resolveria: a Royal Gazette e o Bermuda Sun da época (a RSSSF já usa o Royal "
+        "Gazette pela Bermuda National Library).",
+        "1995/96, 2000/01, 2001/02 e 2007/08: tabelas que divergem dos jogos (placares da página que não fecham; empates sem "
+        "placar), explicadas. 2020/21: abandonado, sem campeão.",
+        "Identidades pela lista: PHC Zebras = Pembroke Hamilton Club; Somerset Trojans = Somerset Cricket Club; North Village "
+        "Community Club = Red Devils = Rams; Boulevard Blazers = Boulevard Community Club; Devonshire Colts e Cougars separados.",
+        "As ligas separadas de antes de 1963 (B.F.A., B.F.C., B.F.L.) ficam para depois, como competições próprias (as páginas "
+        "já estão em data/coleta/ber-1/rsssf/). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-ber-1/).",
     ],
 }
 
@@ -591,8 +602,8 @@ def main() -> None:
             idx.append(f"- **{slug}:** {p}")
     idx += ["", "## Próximas competições", "",
             "- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da "
-            "CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Bermudas "
-            "(`ber-1`); depois Barbados... Antes de cada uma, o escopo ao Guilherme.",
+            "CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Barbados "
+            "(`brb-1`); depois Montserrat... Antes de cada uma, o escopo ao Guilherme.",
             "- Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.",
             "- A MLS 2026 entra na `usa-1` depois da final (18/12/2026).", ""]
     (SAIDA / "README.md").write_text("\n".join(idx), encoding="utf-8")

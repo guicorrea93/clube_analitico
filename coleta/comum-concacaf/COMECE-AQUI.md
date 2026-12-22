@@ -65,7 +65,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `lca-1` Santa-Lucense | 26 (1997–2023, os 25 títulos da lista + 2020 abandonado) | 538 | 52 | d131a004 (16/12) | não |
 | `atg-1` Antiguano | 53 (1961–2025/26, os 52 títulos da lista + 2019/20 abandonado) | 2.328 | 48 | a73b43a4 (16/12) | não |
 | `vin-1` Vicentino | 19 (1961–2026, os 17 títulos da lista + 2007/08 e 2020/21 abandonados) | 768 | 34 | b4f244c8 (16/12) | não |
-| `grn-1` Granadino | 35 (1962–2025, os 30 títulos da lista + 5 sem campeão) | 1.635 | 35 | sem commit (16/12, espera o ok) | não |
+| `grn-1` Granadino | 35 (1962–2025, os 30 títulos da lista + 5 sem campeão) | 1.635 | 35 | cce1f03a (22/12) | não |
+| `ber-1` Bermudense | 63 (1963/64–2025/26, liga unificada: os 62 títulos + 2020/21 abandonado) | 2.323 | 34 | sem commit (22/12, espera o ok) | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -108,8 +109,8 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 20 | Santa Lúcia (163) | `lca-1` | no GitHub d131a004 (16/12) |
 | 21 | Antígua e Barbuda (164) | `atg-1` | no GitHub a73b43a4 (16/12) |
 | 22 | São Vicente e Granadinas (165) | `vin-1` | no GitHub b4f244c8 (16/12) |
-| 23 | Granada (168) | `grn-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
-| 24 | Bermudas (171) | `ber-1` | |
+| 23 | Granada (168) | `grn-1` | no GitHub cce1f03a (22/12) |
+| 24 | Bermudas (171) | `ber-1` | pronto, sem commit (22/12; espera o ok do Guilherme) |
 | 25 | Barbados (174) | `brb-1` | |
 | 26 | Montserrat (175) | `msr-1` | |
 | 27 | Belize (181) | `blz-1` | |
@@ -166,8 +167,11 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    da lista da RSSSF, 1961 a 2026, e 2007/08 e 2020/21 abandonados; os regionais fora), no GitHub b4f244c8 (16/12). Recado de fim de coleta
    no fim de `docs/coleta/pedidos-concacaf.md`.
    **Granada (`grn-1`):** pronta em 16/12 (escopo A aprovado nesse dia: os 30 títulos da lista da RSSSF, 1962 a 2025, e as 5
-   edições sem campeão com página; fora a GFA Club Championship de 2020 e 2026, em andamento), sem commit. Recado de fim de
-   coleta no fim de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Bermudas (`ber-1`)**, com o escopo antes.
+   edições sem campeão com página; fora a GFA Club Championship de 2020 e 2026, em andamento), no GitHub cce1f03a (22/12). Recado de fim de
+   coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Bermudas (`ber-1`):** pronta em 22/12 (escopo A: a liga unificada, 1963/64 a 2025/26, 62 títulos e 2020/21 abandonado;
+   as ligas separadas de antes de 1963 ficam para depois), sem commit. Recado de fim de coleta no fim de
+   `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Barbados (`brb-1`)**, com o escopo antes.
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -578,6 +582,14 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   Real Iberia inclui o Iberia FBC; La Habana FC (1916) = "La Habana"/"Habana" dos anos 1960 (como a RSSSF conta). 2 pontos
   por vitória até 1998; 1999/00 a 2002/03 com os pênaltis nos empates (3-2-1-0). Homônimos com o país: Olimpia SC,
   Deportivo Español, Cerro, Racing e Azucareros (Cuba).
+- **Bermudas (opção A, escolhida pelo Guilherme; coleta em 22/12):** a liga unificada (Bermuda Football Union de 1963/64,
+  depois Premier Division) até 2025/26, uma edição por título da lista da RSSSF (`bermchamp.html`, 62 títulos com o vice), e
+  2020/21, abandonado sem campeão. 1977/78 a 1994/95 só o campeão e o vice; jogos e tabelas das páginas de 1963/64 a 1976/77
+  (em parte) e de 1995/96 em diante. De cada página só a 1ª divisão (fora copas, divisões de baixo, a ISL League e a Dudley
+  Eve Cup). As ligas separadas de antes de 1963 (B.F.A. 1927-1948, B.F.C. 1948-1957, B.F.L. 1936-1963) ficam para depois,
+  como competições próprias (as páginas já estão em `data/coleta/ber-1/rsssf/`). Identidades pela lista (PHC Zebras =
+  Pembroke Hamilton Club; Somerset Trojans = Somerset Cricket Club; North Village = Red Devils = Rams). Homônimo com o país:
+  Vasco da Gama (Bermudas).
 - **Granada (16/12, opção A, escolhida pelo Guilherme):** os 30 títulos da lista da RSSSF (`grenadachamp.html`, 1962 a 2025) e
   as 5 edições sem campeão que têm página (2004, 2009 e 2010 abandonadas, 2016 sem final, 2019/20 abandonada depois de um
   jogo). Até 1997 quase só o campeão (1986 com a tabela, 2 pontos por vitória; 1998 com a final). De cada página só a 1ª

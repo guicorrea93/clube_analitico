@@ -1,0 +1,16 @@
+{
+ "slug": "ber-1",
+ "nome": "Campeonato Bermudense",
+ "nome_curto": "Bermudense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "BER",
+ "pais_nome": "Bermudas",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Bermudense",
+ "menu_painel": "Bermudas · 1ª divisão",
+ "do_painel": "do Campeonato Bermudense",
+ "o_painel": "o Campeonato Bermudense",
+ "observacao": "Liga unificada de Bermudas (Bermuda Football Union, depois Premier Division) de 1963/64 a 2025/26, uma edição por título da lista de campeões da RSSSF (62 títulos, com o vice), e 2020/21, abandonado sem campeão. As ligas separadas de antes de 1963 (B.F.A., B.F.C., B.F.L.) ficam de fora."
+}

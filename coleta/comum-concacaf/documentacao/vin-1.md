@@ -276,6 +276,23 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades: sem os nomes de patrocinador; BESCO Pastures = Pastures United (o ogol também); North Leeward Predators = Predators of Fitz Hughes = North Leeward; a seleção sub-20 do país ("SVG Under-20") jogou o campeonato.
 - Os campeonatos regionais da lista ficam de fora. A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-vin-1/).
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/vin-1.md`):
+
+- VIN1-001 (alta) A títulos 2003/04 a 2005/06 — 2003/04; 2004/05; 2005/06: As três edições são UM campeonato só, a 1ª National League (Premiership), de nov/2004 a 2005, e o título de 2004 é de outro torneio. Searchlight 30/04/2004 e 07/05/2004: a "2004 Guinness National Club Championship" (28 c
+- VIN1-002 (alta) B rebaixados — 2016: A "Final Table" da stvin2016 tem as linhas "11.Toni's Store Jugglers Relegated" e "12.Prospect United Relegated" (sem números), com Parkside e Dove, e "NB: top level reduced to 12 clubs for 2016/17". O Searchlight de 29/
+- VIN1-003 (media) B classificação — 2016: Searchlight 29/04/2016 dá a ordem final dos 13 jogos: "Je Belle 5th; Sion Hill 6th, Avenues 7th, Pastures 8th, Greiggs 9th and SV United 9th" (o 2º "9th" é o 10º). Os 4 primeiros (System 3 32, Bequia 28, Hope 26, Camdoni
+- VIN1-004 (media) B classificação e jogos — 2013/14: Searchlight 21/01/2014: Pastures campeão com 16 pts no Super 8, Avenues 2º ("had to settle for second"), "System 3 placed third with 13 points", "Campdonia Chelsea finished fourth with 12 points, as they laced Layou 8-2 
+- VIN1-005 (media) C jogos (fonte nova) — 2014/15: O cache do ogol que a coleta baixou (data/cache/ogol-vin-1/78880.json, edição "2014/15") tem 77 jogos de 13/09 a 05/12/2014: as zonas (7 rodadas, 49 jogos) e o Super 8 completo (28 jogos, de 02/11 a 05/12/2014). A soma d
+- VIN1-006 (media) A dados de edições só com o campeão — 2010/11; 2012: 2012: Searchlight 21/12/2012: Avenues e BESCO Pastures terminam com 16 pts e o Avenues fica com o título pelo saldo; "Layou closed out the top three with 15 points from their eight matches". 2010/11: Searchlight 12/04/20
+- VIN1-007 (media) D artilheiros — 2010/11: A página só tem 10 jogos da temporada (de 66) e nenhuma lista de artilheiros; a contagem de 10 jogos não é o artilheiro da liga (LCA1-003, ZAM1-012) e é uma fonte só (D-75). Nenhuma temporada da vin-1 tem duas fontes que
+- VIN1-008 (media) C jogos fora do pacote — 2018/19: A stvin2018, em "Moved Matches", tem "[Mar 9] Camdonia Chelsea drw Bequia United": empate sem placar, que ficou fora (defeito comum ATG1-006: os "drw" não entram, e os "bt/lt" entram). É um dos 5 jogos que faltam para os
+- VIN1-009 (baixa) C W.O. que são vitórias sem placar — 2013/14; 2018/19: A página escreve "bt"/"lt" (venceu/perdeu, placar não conhecido), não W.O.: é o CIV1-014/LCA1-007 herdado. O de 2014 tem placar no Searchlight (0-3, VIN1-004). Dois têm o placar provável na página ("[2-1?]" e "[2-4?]"). 
+- VIN1-010 (baixa) C observação de jogo — 2024/25: Na stvin2025 a nota do SV United x Avenues continua em duas linhas à direita dos jogos de baixo: "[awarded 0-3; originally 4-2, SV United fielded ineligible player]". O fim da nota foi para o jogo do Jebelle, e "player]"
+- VIN1-011 (baixa) C datas — 2009/10; 2013/14; 2017: A página dá intervalos: "[Nov 14,15]" (stvin2010) e "[Jul 22-23?]" (stvin2017); o leitor guardou o 1º dia (ATG1-013 herdado). O replay de 2013/14 tem "[Jan 12?]". | SUGESTÃO: nesses 7 jogos, data vazia ou o 1º dia com a 
+- VIN1-012 (baixa) B fases — 1998/99: A stvin98 chama de "Semifinals (?)": é mata-mata de jogo único, como a final. É o "mata-mata lido como liga" (GUY1-006, PUR1-012). A classificação já segue a "Final Ranking" da página. | SUGESTÃO: fase "Semifinal" (mata_
+- VIN1-013 (baixa) E clubes (fonte) — 1961: O título de 1961 vem da RSSSF (stvin61: "St Vincent championship 1961 (Verall Shield): Eagles", e stvinchamp); a lista da Wikipédia en começa em 1998-99 (como o ATG1-015). | SUGESTÃO: "rsssf:Eagles:1961"; fonte: https://
+- VIN1-014 (baixa) F textos da ficha — : O banco local já tem a vin-1 igual ao pacote (revisao/VIN1/pacote_banco_site.txt) e o commit é b4f244c8. A Wikipédia en dá Samba em 2003-04 (o pacote dá Hope): a conferência com ela não foi feita. 9 edições têm parte dos
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/vin-1/`:

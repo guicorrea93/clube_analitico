@@ -27,8 +27,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Cubano | 107 (1912–2025) | 69 | 3724 | 3459 | 0 | 48 | 26 / 0 | sim | 1c8d53b2 | 20 | [cub-1](cub-1.md) |
 | Campeonato Santa-Lucense | 26 (1997–2023) | 5 | 538 | 155 | 0 | 52 | 5 / 0 | sim | d131a004 | 15 | [lca-1](lca-1.md) |
 | Campeonato Antiguano | 53 (1961–2025/26) | 27 | 2328 | 1360 | 0 | 48 | 17 / 4 | sim | a73b43a4 | 19 | [atg-1](atg-1.md) |
-| Campeonato Vicentino | 19 (1961–2026) | 3 | 768 | 228 | 0 | 34 | 7 / 0 | sim | b4f244c8 | 0 | [vin-1](vin-1.md) |
-| Campeonato Granadino | 35 (1962–2025) | 10 | 1635 | 0 | 0 | 35 | 14 / 2 | não | — | 0 | [grn-1](grn-1.md) |
+| Campeonato Vicentino | 19 (1961–2026) | 3 | 768 | 228 | 0 | 34 | 7 / 0 | sim | b4f244c8 | 14 | [vin-1](vin-1.md) |
+| Campeonato Granadino | 35 (1962–2025) | 10 | 1635 | 0 | 0 | 35 | 14 / 2 | não | cce1f03a | 0 | [grn-1](grn-1.md) |
+| Campeonato Bermudense | 63 (1963/64–2025/26) | 29 | 2323 | 1008 | 0 | 34 | 21 / 5 | não | — | 0 | [ber-1](ber-1.md) |
 
 ## Pendências de todas as competições
 
@@ -139,9 +140,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **grn-1:** 2004, 2009, 2010, 2016 e 2019/20 sem campeão (abandonados ou sem final). 2005 e 2018/19: tabelas que divergem dos jogos (empate sem placar; derrota 0-0 para os dois), explicadas. 2021/22: vale a tabela de depois da punição ao Chantimelle.
 - **grn-1:** Identidades: sem os nomes de patrocinador; SAFL = St. Andrew's Football League (o campeão de 1999 da lista); GBSS = Grenada Boys Secondary School.
 - **grn-1:** Fora a GFA Club Championship de 2020 e 2026 (em andamento). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-grn-1/).
+- **ber-1:** 1977/78 a 1994/95 só o campeão e o vice; 1963/64 a 1976/77 e 1997/98 a 1999/00 com parte dos jogos (ou só a tabela); 2010/11 com parte dos jogos. Fonte que resolveria: a Royal Gazette e o Bermuda Sun da época (a RSSSF já usa o Royal Gazette pela Bermuda National Library).
+- **ber-1:** 1995/96, 2000/01, 2001/02 e 2007/08: tabelas que divergem dos jogos (placares da página que não fecham; empates sem placar), explicadas. 2020/21: abandonado, sem campeão.
+- **ber-1:** Identidades pela lista: PHC Zebras = Pembroke Hamilton Club; Somerset Trojans = Somerset Cricket Club; North Village Community Club = Red Devils = Rams; Boulevard Blazers = Boulevard Community Club; Devonshire Colts e Cougars separados.
+- **ber-1:** As ligas separadas de antes de 1963 (B.F.A., B.F.C., B.F.L.) ficam para depois, como competições próprias (as páginas já estão em data/coleta/ber-1/rsssf/). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-ber-1/).
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Bermudas (`ber-1`); depois Barbados... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Barbados (`brb-1`); depois Montserrat... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).

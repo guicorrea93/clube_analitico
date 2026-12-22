@@ -66,6 +66,7 @@ APELIDOS = {
     "atg-1": {"Aston Villa Lions": "Aston Villa", "Bluejay FC": "Blue Jays", "Goldsmitty Celtic": "Smitty",
               "Pigotts Bullets": "Bullets", "Urlings Golden Stars": "Urlings"},
     "grn-1": {"Boca Juniors St. Patrick": "Boca Juniors", "QPR Grenada": "Queens Park Rangers", "St. Johns": "St. John's Sports"},
+    "ber-1": {"Paget Lions CC": "Paget Lions", "Wanderers Bermuda": "BAA Wanderers"},   # 2018/19: o BAA Wanderers
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

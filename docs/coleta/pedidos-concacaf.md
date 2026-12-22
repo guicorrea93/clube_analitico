@@ -1386,3 +1386,38 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    e de 2021/22); os 13 que ficam são esperados (edições só com o campeão ou a tabela; 2002 com uma rodada; 2009 sem
    tabela).
 8. **Próxima competição:** Bermudas (`ber-1`), com o escopo antes.
+
+## Recado de fim de coleta — ber-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Bermudense (`ber-1`), 63 edições: os 62 títulos da liga unificada da lista de campeões
+   da RSSSF (`bermchamp.html`: Bermuda Football Union de 1963/64, depois Premier Division, até 2025/26, com o vice de cada
+   um) e 2020/21, abandonado sem campeão. 2.323 jogos, 34 clubes, 8.229 gols (1.008 com autor), sem cartões. Fonte: RSSSF (a
+   ESPN não cobre a liga; o ogol só para os escudos, em `data/cache/ogol-ber-1/`). Campeão e vice batendo com a lista; as
+   tabelas de 2002/03 em diante fecham com os jogos, menos as explicadas.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Bermudense (ber-1), 63 edições`).
+3. **Teste de carga:** `ber-1: 63 edições, 2323 jogos, 34 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/ber-1/pacote/`;
+   - **país novo: Bermudas (`BER`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos: 20 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 22 edições sem jogos (1977/78 a 1994/95 e outras dos anos 1960 e 1970: só o campeão e o vice) e 14 com parte dos
+     jogos; 2 pontos por vitória nas tabelas dos anos 1960 e 1970; 2020/21 sem campeão.
+5. **Decisões** (opção A do escopo, escolhida pelo Guilherme): só a liga unificada; de cada página só a 1ª divisão (fora
+   copas, divisões de baixo, a liga profissional ISL League e a Dudley Eve Cup de 1996/97); as ligas separadas de antes de
+   1963 (B.F.A., B.F.C., B.F.L.) ficam para depois, como competições próprias (as páginas já estão baixadas em
+   `data/coleta/ber-1/rsssf/`). Tabelas: 1997/98 (depois da 9ª rodada) fora da classificação; 1974/75 pela ordem das "Final
+   Standings" (jogos e pontos). Identidades pela lista: PHC Zebras = Pembroke Hamilton Club; Dandy Town Hornets = Dandy Town
+   SC; North Village Community Club = Red Devils = Rams; Somerset Trojans = Somerset Cricket Club; Boulevard Blazers =
+   Boulevard Community Club; Devonshire Colts e Devonshire Cougars separados. Homônimo com o país: Vasco da Gama
+   (Bermudas).
+6. **O que não deu para coletar:** os jogos de 1977/78 a 1994/95 e parte dos de 1963/64 a 1976/77 e 1997/98 a 1999/00;
+   hora, estádio e cartões. Fonte que resolveria: a Royal Gazette e o Bermuda Sun da época.
+7. **Onde a revisão deve olhar primeiro:** os nomes curtos das rodadas ("Colts" = Devonshire Colts; "Rangers" =
+   Southampton Rangers; "Devonshire" em 1995/96 = Devonshire Colts); 2000/01 (o "Relegated" do Devonshire Colts da 2ª
+   divisão desfeito no da 1ª); as divergências explicadas de 1995/96, 2000/01, 2001/02 e 2007/08. Varreduras do revisor
+   (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 35 achados; 3 viraram consertos (a data do desempate de
+   2000/01); os 32 que ficam são esperados (edições só com a tabela ou só com o campeão e o vice).
+8. **Próxima competição:** Barbados (`brb-1`), com o escopo antes. As ligas antigas de Bermudas ficam na lista do que falta
+   (fase 4).

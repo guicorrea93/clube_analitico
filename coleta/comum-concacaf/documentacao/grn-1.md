@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1635 (1602 com placar); **gols:** 5196; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 239 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** cce1f03a.
 - **Observação da competição:** 1ª divisão de Granada (Premier League / Premier Division) de 1962 a 2025, uma edição por título da lista de campeões da RSSSF (30 títulos), e as 5 edições sem campeão que têm página (2004, 2009, 2010, 2016 e 2019/20). Até 1997 quase só o campeão; de 1998 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
