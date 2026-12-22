@@ -1,0 +1,4 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+1996-97-0001,1996/97,Fase única,,1,1996-11-14,,MVO Tremors,Royal Montserrat Police Force,3,2,,,,,,,RSSSF,rsssf:montserrat97:35,,
+1996-97-0002,1996/97,Fase única,,1,1996-11-14,,Ideal SC,SDA Trendsetters,4,3,,,,,,,RSSSF,rsssf:montserrat97:38,,
+2002-03-0001,2002/03,Fase final,,,,,Royal Montserrat Police Force,Ideal SC,1,1,,,,,,,RSSSF,rsssf:montserrat02:23,,

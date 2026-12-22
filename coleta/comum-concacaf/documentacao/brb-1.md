@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2250 (2228 com placar); **gols:** 7662; **gols com autor:** 1752 (23%); **cartões:** 0.
 - **Clubes:** 51; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 67 edições; **tabelas publicadas guardadas para conferência:** 292 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 8f665af3.
 - **Observação da competição:** 1ª divisão de Barbados (Premier League / Premier Division) de 1937/38 a 2026, uma edição por título da lista de campeões da RSSSF (66 títulos), e 2020, abandonado sem campeão. Até 1997 quase só o campeão; de 1998 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras

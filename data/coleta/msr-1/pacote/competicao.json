@@ -1,0 +1,16 @@
+{
+ "slug": "msr-1",
+ "nome": "Campeonato Montserratense",
+ "nome_curto": "Montserratense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MSR",
+ "pais_nome": "Montserrat",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Montserratense",
+ "menu_painel": "Montserrat · 1ª divisão",
+ "do_painel": "do Campeonato Montserratense",
+ "o_painel": "o Campeonato Montserratense",
+ "observacao": "1ª divisão de Montserrat, uma edição por título conhecido da lista de campeões da RSSSF (8 títulos de 1974 a 2016), e 1996/97, abandonado depois da erupção do vulcão Soufrière Hills. Só 2000 e 2001 têm a tabela final; os outros anos quase só o campeão."
+}

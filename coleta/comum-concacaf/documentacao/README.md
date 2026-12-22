@@ -30,7 +30,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Vicentino | 19 (1961–2026) | 3 | 768 | 228 | 0 | 34 | 7 / 0 | sim | b4f244c8 | 14 | [vin-1](vin-1.md) |
 | Campeonato Granadino | 35 (1962–2025) | 10 | 1635 | 0 | 0 | 35 | 14 / 2 | não | cce1f03a | 0 | [grn-1](grn-1.md) |
 | Campeonato Bermudense | 63 (1963/64–2025/26) | 29 | 2323 | 1008 | 0 | 34 | 21 / 5 | não | ef539371 | 0 | [ber-1](ber-1.md) |
-| Campeonato Barbadiano | 67 (1937/38–2026) | 38 | 2250 | 1752 | 0 | 51 | 19 / 1 | não | — | 0 | [brb-1](brb-1.md) |
+| Campeonato Barbadiano | 67 (1937/38–2026) | 38 | 2250 | 1752 | 0 | 51 | 19 / 1 | não | 8f665af3 | 0 | [brb-1](brb-1.md) |
+| Campeonato Montserratense | 9 (1974–2016) | 7 | 3 | 0 | 0 | 7 | 0 / 0 | não | — | 0 | [msr-1](msr-1.md) |
 
 ## Pendências de todas as competições
 
@@ -149,9 +150,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **brb-1:** 2019: um jogo a mais na página (Weymouth Wales x Empire, 07/05), explicado. 2020: abandonado, sem campeão.
 - **brb-1:** Identidades: Weymouth Wales = New South Wales = Pan-Am Wales (como a RSSSF conta); BDF = Barbados Defence Force; a seleção sub-21 jogou em 2001 e 2002 ("Barbados U-21").
 - **brb-1:** Fora a liga da Challenge Cup de antes de 1937. A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-brb-1/).
+- **msr-1:** Só 8 títulos conhecidos (1974 a 2016) e 1996/97 abandonado; 2000 e 2001 com a tabela final, 2002/03 com um jogo e o topo da tabela, o resto só com o campeão. Fonte que resolveria: a MFA (Montserrat Football Association) ou o Montserrat Reporter da época.
+- **msr-1:** Identidades como a RSSSF: o Police de 1974 separado do Royal Montserrat Police Force; Ideal SC = Ideal Boys = Ideal Printers.
+- **msr-1:** A ESPN não cobre a liga; o ogol não tem a liga (sem escudos pelo ogol).
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Montserrat (`msr-1`); depois Belize... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Belize (`blz-1`); depois Aruba... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).

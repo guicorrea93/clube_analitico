@@ -1452,3 +1452,30 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    numa cópia do banco): 52 achados; 9 viraram consertos (as datas de 2000 e 2004); os 43 que ficam são esperados (edições
    só com o campeão; 2001 sem tabela; 3º lugar no dia da final em 2003 e 2018).
 8. **Próxima competição:** Montserrat (`msr-1`), com o escopo antes.
+
+## Recado de fim de coleta — msr-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Montserratense (`msr-1`), 9 edições: os 8 títulos conhecidos da lista de campeões da
+   RSSSF (`montserratchamp.html`), de 1974 a 2016, e 1996/97 (a Carib Football League, abandonada depois da erupção do
+   vulcão Soufrière Hills, sem campeão). 3 jogos, 7 clubes, 2 artilheiros (Ottley Laborde, Police: 21 em 2001 e 8 em 2002/03).
+   Fonte: RSSSF (a ESPN e o ogol não têm a liga). Campeão batendo com a lista em todas as edições.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Montserratense (msr-1), 9 edições`).
+3. **Teste de carga:** `msr-1: 9 edições, 3 jogos, 7 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/msr-1/pacote/`;
+   - **país novo: Montserrat (`MSR`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - sem escudos pelo ogol (a liga não está lá);
+   - liga de dado mínimo: 2000 e 2001 com a tabela final, 2002/03 com o campeão e o vice, o resto só o campeão; 1996/97 sem
+     campeão (só 2 jogos). Talvez não valha mostrar no site antes de ter mais dado (decisão do Guilherme).
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme): os 8 títulos e 1996/97; fora 2018 ("not contested")
+   e o torneio de 1º de setembro de 1996 (da mesma página, outro). Identidades como a RSSSF: o Police de 1974 separado do
+   Royal Montserrat Police Force; Ideal SC = Ideal Boys SC = Ideal Printers; MVO Tremors; SDA Trendsetters. Homônimo com o
+   país: Police (Montserrat).
+6. **O que não deu para coletar:** os jogos de quase todas as edições; os anos "not known" (1976 a 1995, 2017, 2019); hora,
+   estádio e cartões. Fonte que resolveria: a MFA ou o Montserrat Reporter da época.
+7. **Onde a revisão deve olhar primeiro:** Police (1974) x Royal Montserrat Police Force (a RSSSF separa; podem ser o mesmo
+   clube). Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 8 achados, todos esperados
+   (edições só com o campeão ou só com a tabela; 1996/97 sem classificação).
+8. **Próxima competição:** Belize (`blz-1`), com o escopo antes.
