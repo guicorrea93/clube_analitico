@@ -169,7 +169,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **16/12: `col-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: a Primera C, 1991-2010 pela RSSSF e 2021-2026 pela ficha da Wikipédia, quase só campeão e vice).** No GitHub (30414096). Recado no fim de `pedidos-sulamerica.md`. Próxima: `ecu-3` (Equador, 3º nível; escopo antes).
 - **22/12: `ecu-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Segunda Categoría nos anos em que ela foi o 3º nível, 1971-1972, 1974-1982 e 1989-2026; só a etapa nacional).** No GitHub (5bf45d00). Recado no fim de `pedidos-sulamerica.md`. Próxima: `par-3` (Paraguai, 3º nível; escopo antes).
 - **22/12: `par-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Primera B da região de Assunção, 1939-2026; o torneio do interior fica de fora).** No GitHub (492d2db3). Recado no fim de `pedidos-sulamerica.md`. Próxima: `ven-3` (Venezuela, 3º nível; escopo antes).
-- **22/12: `ven-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: o 3º nível de cada época, 1999/00-2026: Aspirantes, Segunda B, Tercera).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: `chi-3` (Chile, 3º nível; escopo antes).
+- **22/12: `ven-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: o 3º nível de cada época, 1999/00-2026: Aspirantes, Segunda B, Tercera).** No GitHub (ba650736). Recado no fim de `pedidos-sulamerica.md`. Próxima: `chi-3` (Chile, 3º nível; escopo antes).
+- **22/12: `chi-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: o 3º nível de cada época, 1981-2026: Tercera División até 2011, Segunda División Profesional de 2012 em diante).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: `per-3` (Peru, 3º nível; escopo antes).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -195,7 +196,7 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | pronta `bol-2` (16/12) |
 
 **Fase 4 (decisão de 16/12):** a letra a (3ª divisão e abaixo) na região inteira, pelo ranking, antes das letras b
-(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). Equador: `ecu-3` pronta (22/12). Paraguai: `par-3` pronta (22/12). Venezuela: `ven-3` pronta (22/12). A Copa de la Liga Profesional (2020-2024) e
+(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). Equador: `ecu-3` pronta (22/12). Paraguai: `par-3` pronta (22/12). Venezuela: `ven-3` pronta (22/12). Chile: `chi-3` pronta (22/12). A Copa de la Liga Profesional (2020-2024) e
 a Supercopa Argentina ficam para a letra b.
 
 Fases 1 e 2 terminadas na região. Antes da fase 3: fechar a D5b (abaixo) no que tiver fonte acessível; o que depender de
@@ -514,6 +515,14 @@ abaixo são o histórico; o que está em aberto é esta lista.
       `Edicao.sem_campeao` e `importar.SEM_CLASSIF` (2016-2018) deixam a edição sem classificação; times principais
       escritos sem o "B" no ano em que jogavam a 1ª ou a 2ª entram como reservas (`edicoes._RESERVAS`). Pendências na
       ficha (`documentacao/ven-3.md`).
+    - **`chi-3` PRONTA (22/12/2026; fase 4 letra a; escopo A, ok do Guilherme em 22/12).** O 3º nível de cada época:
+      Tercera División (1981-2011, pela lista `chile3champ.html`; 1985 com Apertura e Clausura; a "Tercera" de 2012 da
+      lista já era o 4º nível) e Segunda División Profesional (2012-2026, pelo historial do artigo "Liga de Segunda" da
+      Wikipédia; Transición de 2013 e 2017 à parte). Jogos: RSSSF 1981, 1982 e 1994-2011 (páginas da chi-1) e Wikipédia em
+      espanhol (`data/coleta/chi-3/wikipedia/`). Números: 48 edições, 7.515 jogos, 98 clubes novos. Código em
+      `coleta/chi-3/`: copiado da chi-2; `clubes_chi3.py` encadeia o da chi-2 pelo caminho do arquivo e põe as abreviações
+      da RSSSF por extenso (`_expande`); o leitor da RSSSF lê "A - B   1-1", "A  2-1 1-4  B" e "A - B (1-0  0-1  4-2 pen.)"
+      (ida e volta). Pendências na ficha (`documentacao/chi-3.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

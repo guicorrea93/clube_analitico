@@ -1,0 +1,61 @@
+"""Correções e explicações da coleta do 3º nível chileno (chi-3), edição a edição (entram no relatório).
+
+- EXTRAS: jogos que a página traz em texto corrido (o leitor não pega) e entram à mão, com a fonte.
+- CONSERTA_TEXTO: erros de digitação da página da RSSSF: (página, linha) -> (trecho, troca, motivo).
+- CORRIGE: jogo lido -> correção, com o motivo. Chave: (temporada, "página:linha").
+- TABELAS_FORA: tabelas da página que não são da edição: (temporada, "página:linha") -> motivo.
+- EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões).
+"""
+from __future__ import annotations
+
+_F01 = "RSSSF chile01:1677 (\"Lota Schwager 2-1 1-3 2-0 Deportes Copiapó S.A.\", final de três jogos numa linha só)"
+EXTRAS: dict[str, list[dict]] = {
+    "2001": [{"mandante": "Deportes Copiapó", "visitante": "Lota Schwager", "gm": 3, "gv": 1, "fase": "Final", "data": "2001-12-18",
+              "fonte_id": "rsssf:chile01:1677:2", "obs": "2º jogo da final; " + _F01},
+             {"mandante": "Lota Schwager", "visitante": "Deportes Copiapó", "gm": 2, "gv": 0, "fase": "Final", "data": "2001-12-22",
+              "fonte_id": "rsssf:chile01:1677:3", "obs": "3º jogo da final (o mando é o da ordem da linha); " + _F01}],
+}
+_I = "índice da seção (links para as fases), não é título de fase"
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("chile2010", 2220): ("Playoff Tercera A |", "", _I), ("chile2010", 2221): ("North Group | South Group |", "", _I),
+    ("chile2010", 2222): ("Championship Group | Relegation Group", "", _I),
+    ("chile2011", 1517): ("North Group | South Group |", "", _I),
+    # final de três jogos numa linha só: fica o 1º jogo; o 2º e o 3º entram em EXTRAS
+    ("chile01", 1677): ("2-1 1-3 2-0 Deportes Copiapó S.A.", "2-1 Deportes Copiapó S.A.   [1-3, 2-0: os outros dois jogos]",
+                        "final de três jogos numa linha só (o leitor não lê); o 2º e o 3º jogos entram em EXTRAS"),
+    ("chile99", 1984): ("(not played, awarded 0-0 to Temuco)", "[not played; win awarded to UDE Temuco]",
+                        "jogo não disputado com os pontos para o UDE Temuco: a nota vira a forma que o leitor entende"),
+}
+CORRIGE: dict[tuple[str, str], dict] = {
+    ("2014/15", "wiki-es_2014-15:2908"): {"descartar": True, "motivo": "a seção \"Partido decisivo\" repete o jogo da última "
+                                          "rodada (Deportes Puerto Montt 4-0 San Antonio Unido, já na rodada 32)"},
+}
+TABELAS_FORA: dict[tuple[str, str], str] = {}
+_G = "a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos)"
+_TAB = "Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas."
+EXPLICACOES: dict[str, list[str]] = {
+    "1981": ["Grand Prix e General Velásquez: " + _G + "."],
+    **{t: [_TAB] for t in ("1983", "1987", "1988", "1989", "1990", "1991", "1992", "1993", "1994", "1995", "1996")},
+    "1997": ["Só as séries da primeira fase (ida e volta numa linha só) e a liguilla final (RSSSF); a primeira e a segunda "
+             "fase só com as tabelas."],
+    "1998": ["Só a final (RSSSF): as tabelas da página só dão jogos e pontos."],
+    "1999": ["A tabela da segunda fase do grupo Sul (RSSSF) é só de duas rodadas; os jogos dela entram inteiros."],
+    "2001": ["As tabelas da segunda fase (RSSSF) têm jogos que a página não dá (ela traz só parte dos resultados). A final "
+             "teve três jogos numa linha só (\"2-1 1-3 2-0\"): o 2º e o 3º entram à mão (EXTRAS)."],
+    "2003": ["Iberia e Malleco Unido: " + _G + "."], "2006": ["Deportes Valdivia: " + _G + "."],
+    "2007": ["Deportes Santa Cruz e Graneros Unido: " + _G + "."],
+    "2008": ["Deportes Valdivia, Iberia e o grupo 2 (Juventud Puente Alto, Municipal Ñuñoa, Peñalolén, Graneros Unido): " + _G +
+             "; a tabela do grupo 2 tem um ou dois jogos que a página não dá."],
+    "2009": ["O \"Playoff Tercera A\" do começo (clubes da Tercera B pela vaga que sobrou) e o playoff contra a Tercera B do "
+             "fim são desempates (fora da campanha)."],
+    "2010": ["O \"Playoff Tercera A\" do começo (Provincial Talagante x Deportes Santa Cruz, da Tercera B, pela vaga) é "
+             "desempate (fora da campanha)."],
+    "2012": ["A página da Wikipédia em espanhol traz os jogos numa matriz que o leitor não lê (comentários no meio das "
+             "células): ficam as tabelas da Fase Nacional e dos pentagonais."],
+    "2013 Transición": ["Cinco clubes: " + _G + "; a tabela da página dá um ou dois jogos a mais que a página traz."],
+    "2014/15": ["Deportes Puerto Montt e San Antonio Unido: a seção \"Partido decisivo\" repetia o jogo da última rodada "
+                "(sai)."],
+    "2021": ["Lautaro de Buin e General Velásquez: " + _G + "."], "2022": ["General Velásquez e Deportes Limache: " + _G + "."],
+    "2024": ["Deportes Melipilla: " + _G + "."], "2025": ["Provincial Osorno, Trasandino e Deportes Rengo: " + _G + "."],
+    "2026": ["A página da Liga de Segunda 2026 traz as tabelas das zonas e das liguillas e só os jogos da promoção."],
+}

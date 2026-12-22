@@ -1,0 +1,410 @@
+# Terceira Divisão Chilena (`chi-3`) — documentação
+
+Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `data/coleta/chi-3/pacote/`, do código `coleta/chi-3/` e do relatório `docs/coleta/chi-3.md` (que tem o detalhe edição a edição).
+
+## 1. O que temos
+
+- **Edições:** 48, de 1981 a 2026; 12 sem jogos.
+- **Jogos:** 7515 (7506 com placar); **gols:** 23864; **gols com autor:** 6 (0%); **cartões:** 0.
+- **Clubes:** 170; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 1313 linhas.
+- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Observação da competição:** 3º nível chileno de cada época, de 1981 a 2026: a Tercera División (1981-2011; Tercera A de 2009 em diante) e a Segunda División Profesional (2012 em diante; Liga de Segunda em 2026). Uma edição por título (lista da RSSSF até 2011; historial da Wikipédia em espanhol de 2012 em diante); 1985 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 1981-1982, 1997 e 1999-2026 (1983-1996 quase só as tabelas; 2012 e 2026 só as tabelas e a promoção).
+
+## 2. Edições, fontes e regras
+
+**Como as edições foram definidas** (docstring de `edicoes.py`):
+
+```
+Edições do 3º nível chileno (chi-3): o 3º nível de cada época (escopo A, aprovado pelo Guilherme em 22/12/2026), 48 edições
+de 1981 a 2026.
+
+- Tercera División (1981-2011; Tercera A de 2009 em diante): uma edição por título da lista da RSSSF (chile3champ.html);
+  1985 teve dois torneios com campeão (Apertura e Clausura). A "Tercera" de 2012 da lista (Trasandino) já era o 4º nível
+  (a Segunda División Profesional foi criada em fevereiro de 2012) e fica de fora;
+- Segunda División Profesional (2012 em diante; "Liga de Segunda" em 2026): uma edição por título do historial do artigo
+  "Liga de Segunda" da Wikipédia em espanhol, com os torneios de Transición de 2013 e 2017 à parte.
+
+Fontes dos jogos por edição:
+- trechos: [(página da RSSSF, linha inicial, linha final)] na seção do 3º nível das páginas anuais da chi-1
+  (data/coleta/chi-1/rsssf/, só leitura): 1981, 1982, 1994-2011;
+- wiki: chave da página da Wikipédia em espanhol (data/coleta/chi-3/wikipedia/es_<chave>.txt): a base de 1983-1993 (quase
+  só as tabelas) e de 2012 em diante; com trechos, wiki_fases=set(): da Wikipédia só a ficha (campeão, vice).
+```
+
+**Fontes:** RSSSF (seção do 3º nível das páginas anuais em `data/coleta/chi-1/rsssf/`): jogos e tabelas de 1981, 1982 e 1994 a 2011. Wikipédia em espanhol (`data/coleta/chi-3/wikipedia/`): tabelas de 1983 a 1993 e jogos e tabelas da Segunda División Profesional; o historial dos artigos é a fonte do vice.
+
+**Clubes:** a identidade segue a chi-1, a chi-copa e a chi-2 (`coleta/chi-2/clubes_chi2.py`), com as regras da chi-3 antes (`coleta/chi-3/clubes_chi3.py`) e as abreviações da RSSSF por extenso ("Dep.", "Mun.", "G.", "U" de Unido); cidade e região pelas tabelas da RSSSF e pelas tabelas de participantes da Wikipédia. Times B dos clubes da 1ª como "<clube> (reservas)" (também "Colo Colo Junior", "Stgo. Wanderers", "U. Católica" e "O'Higgins" sem o "B" na Tercera de 1981 a 2011).
+
+**Regras:** o placar é o da RSSSF (ou da Wikipédia, nos anos dela). Os playoffs pela vaga na Tercera A (2009, 2010) e contra a Tercera B são desempates: não contam na tabela. A classificação é a tabela publicada que fecha com todos os clubes, ou a calculada pela fase alcançada e pelos pontos; o campeão e o vice ficam em 1º e 2º. Pontos por vitória: 2 até 1994 e 3 a partir de 1995.
+
+## 3. Conferência
+
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+
+- **Edições em que todas as tabelas fecham com os jogos:** 26.
+- **Edições com alguma tabela divergente** (12; motivo no relatório, na edição): 1981, 1999, 2001, 2003, 2006, 2007, 2008, 2013 Transición, 2021, 2022, 2024, 2025.
+- **Edições sem tabela para conferir** (10): 1984, 1985 Apertura, 1985 Clausura, 1998, 2013/14, 2015/16, 2016/17, 2017 Transición, 2020, 2026.
+- **Edições com menos jogos que o esperado:** 2013 Transición (129 de 132).
+- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
+
+## 4. Cobertura de cada campo, por década
+
+Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos gols). Década pelo ano de início da edição.
+
+| Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1980s | 10 | 591 | 1% | 0% | 96% | 1% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 419 | 99% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 4180 | 97% | 0% | 96% | 1% | 0% | 0% | 0% | 0.0 |
+| 2010s | 11 | 1407 | 100% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 918 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+
+Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
+
+## 5. Formato do campeonato ao longo do tempo
+
+**Número de clubes:**
+
+- 1981 a 1982: 24 clubes
+- 1983: 18 clubes
+- 1984: 4 clubes
+- 1985 Apertura: 2 clubes
+- 1985 Clausura a 1986: 4 clubes
+- 1987: 20 clubes
+- 1988: 24 clubes
+- 1989 a 1990: 27 clubes
+- 1991: 28 clubes
+- 1992 a 1993: 31 clubes
+- 1994: 30 clubes
+- 1995: 28 clubes
+- 1996: 31 clubes
+- 1997: 4 clubes
+- 1998: 2 clubes
+- 1999: 29 clubes
+- 2000: 31 clubes
+- 2001: 27 clubes
+- 2002: 24 clubes
+- 2003: 27 clubes
+- 2004: 36 clubes
+- 2005: 31 clubes
+- 2006 a 2007: 44 clubes
+- 2008: 38 clubes
+- 2009: 16 clubes
+- 2010: 15 clubes
+- 2011: 16 clubes
+- 2012: 11 clubes
+- 2013 Transición a 2014/15: 12 clubes
+- 2015/16: 13 clubes
+- 2016/17: 12 clubes
+- 2017 Transición: 11 clubes
+- 2018: 10 clubes
+- 2019: 11 clubes
+- 2020 a 2022: 12 clubes
+- 2023 a 2024: 14 clubes
+- 2025: 13 clubes
+- 2026: 2 clubes
+
+**Pontos por vitória:**
+
+- 1981 a 1994: 2
+- 1995 a 2026: 3
+
+**Nome oficial:**
+
+- 1981 a 1984: Tercera División <ano>
+- 1985 Apertura: Tercera División <ano> (Torneo Apertura)
+- 1985 Clausura: Tercera División <ano> (Torneo Clausura)
+- 1986 a 2008: Tercera División <ano>
+- 2009 a 2011: Tercera División A <ano>
+- 2012: Segunda División Profesional <ano>
+- 2013 Transición: Segunda División Profesional <ano> (Torneo de Transición)
+- 2013/14 a 2016/17: Segunda División Profesional <ano>
+- 2017 Transición: Segunda División Profesional <ano> (Torneo de Transición)
+- 2018 a 2025: Segunda División Profesional <ano>
+- 2026: Liga de Segunda <ano>
+
+**Formato** (fases na ordem, do edicoes.csv):
+
+- 1981: pontos corridos + desempate
+- 1982: pontos corridos
+- 1983: mata-mata
+- 1984 a 1985 Clausura: pontos corridos
+- 1986: 2 grupos
+- 1987 a 1996: mata-mata
+- 1997: pontos corridos
+- 1998: mata-mata
+- 1999 a 2000: pontos corridos
+- 2001: 2 grupos + mata-mata
+- 2002: 2 grupos + pontos corridos + desempate
+- 2003: pontos corridos + mata-mata + pontos corridos
+- 2004: pontos corridos + 4 grupos + pontos corridos + mata-mata + pontos corridos + desempate
+- 2005: pontos corridos + 2 grupos + pontos corridos + desempate
+- 2006: 8 grupos + 6 grupos + pontos corridos + mata-mata + pontos corridos
+- 2007: 2 grupos + mata-mata
+- 2008: 4 grupos + 2 grupos + pontos corridos
+- 2009 a 2010: 2 grupos + pontos corridos + desempate
+- 2011: 2 grupos
+- 2012: mata-mata
+- 2013 Transición a 2016/17: pontos corridos
+- 2017 Transición: pontos corridos + mata-mata
+- 2018 a 2026: pontos corridos
+
+**Fases e grupos de cada edição com mais de uma fase:**
+
+- 1981: Primeira fase (liga); Segunda fase (liga); Desempate do título (mata_mata, jogo_unico)
+- 1982: Primeira fase (liga); Segunda fase (liga)
+- 1997: Primeira fase (liga); Fase final (liga)
+- 1999: Primeira fase (liga); Segunda fase (liga)
+- 2001: Primeira fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2002: Primeira fase (grupos, 2 grupos); Segunda fase (liga); Fase final (liga); Desempate do título (mata_mata, jogo_unico)
+- 2003: Apertura (liga); Clausura (liga); Apertura: Semifinal (mata_mata, ida_volta); Apertura: Final (mata_mata, ida_volta); Clausura: Fase final (liga)
+- 2004: Apertura (liga); Apertura: Terceira fase (liga); Primeira fase (grupos, 4 grupos); Apertura: Segunda fase (liga); Segunda fase (liga); Apertura: Final (mata_mata, jogo_unico); Fase final (liga); Desempate do título (mata_mata, jogo_unico)
+- 2005: Apertura (liga); Primeira fase (grupos, 2 grupos); Apertura: Segunda fase (liga); Segunda fase (liga); Apertura: Fase final (liga); Fase final (liga); Desempate do rebaixamento (mata_mata, ida_volta)
+- 2006: Apertura (grupos, 8 grupos); Clausura (grupos, 6 grupos); Clausura: Terceira fase (liga); Clausura: Segunda fase (liga); Apertura: Quartas de final (mata_mata, jogo_unico); Apertura: Final (mata_mata, ida_volta); Apertura: Semifinal (mata_mata, jogo_unico); Clausura: Fase final (liga)
+- 2007: Primeira fase (grupos, 2 grupos); Terceira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2008: Primeira fase (grupos, 4 grupos); Grupo do rebaixamento (grupos, 2 grupos); Segunda fase (liga); Fase final (liga)
+- 2009: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga); Desempate da vaga (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, ida_volta)
+- 2010: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga); Desempate da vaga (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2017 Transición: Primeira fase (liga); Final (mata_mata, ida_volta)
+
+**Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
+
+- calculada: 43 edições
+- RSSSF: 5 edições
+
+**Observações das edições:**
+
+- 1983: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 1984: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 1986: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 1987: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 1988: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 1989: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 1990: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 1991: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 1992: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 1993: sem os jogos nas fontes (a Wikipédia em espanhol só tem as tabelas)
+- 2026: a temporada terminou (campeão Trasandino, vice Colchagua; historial e ficha da Wikipédia em espanhol)
+
+## 6. Campeões, rebaixados e ajustes de pontos
+
+**Títulos:**
+
+- Ñublense: 3
+- San Marcos de Arica: 3
+- Iberia: 3
+- Fernández Vial: 2
+- Deportes Laja: 2
+- Santiago Morning: 2
+- Colchagua: 2
+- Unión La Calera: 2
+- Magallanes: 2
+- Naval de Talcahuano: 2
+- Deportes Barnechea: 2
+- Deportes Puerto Montt: 2
+- Super Lo Miranda: 1
+- General Velásquez: 1
+- Soinca Bata: 1
+- Lozapenco: 1
+- Unión Santa Cruz: 1
+- Deportes Ovalle: 1
+- Deportes Linares: 1
+- Universidad de Concepción: 1
+- Lota Schwager: 1
+- Deportes Copiapó: 1
+- San Luis de Quillota: 1
+- Curicó Unido: 1
+- Deportes Iquique: 1
+- Unión Temuco: 1
+- Deportes Valdivia: 1
+- Deportes Vallenar: 1
+- Deportes Santa Cruz: 1
+- Deportes Recoleta: 1
+- Deportes Limache: 1
+- Deportes Concepción: 1
+- Trasandino: 1
+
+**Campeão e vice de cada edição:**
+
+| Edição | Campeão | Vice |
+|---|---|---|
+| 1981 | Fernández Vial | Deportes Laja |
+| 1982 | Deportes Laja | Lautaro de Buin |
+| 1983 | Super Lo Miranda | Iván Mayo |
+| 1984 | Santiago Morning | Ñublense |
+| 1985 Apertura | Deportes Laja | Deportivo Peumo |
+| 1985 Clausura | Ñublense | Soinca Bata |
+| 1986 | General Velásquez | Iván Mayo |
+| 1987 | Colchagua | Juventud Ferro |
+| 1988 | Soinca Bata | Deportes Laja |
+| 1989 | Lozapenco | Unión Santa Cruz |
+| 1990 | Unión La Calera | Unión Santa Cruz |
+| 1991 | Unión Santa Cruz | San Luis de Quillota |
+| 1992 | Ñublense | Deportes Ovalle |
+| 1993 | Deportes Ovalle | Curicó Unido |
+| 1994 | Deportes Linares | Santiago Morning |
+| 1995 | Magallanes | General Velásquez |
+| 1996 | Santiago Morning | Universidad de Concepción |
+| 1997 | Universidad de Concepción | Deportes Barnechea |
+| 1998 | Colchagua | Deportes Barnechea |
+| 1999 | Naval de Talcahuano | Unión La Calera |
+| 2000 | Unión La Calera | Deportes Copiapó |
+| 2001 | Lota Schwager | Deportes Copiapó |
+| 2002 | Deportes Copiapó | Malleco Unido |
+| 2003 | San Luis de Quillota | Deportes Linares |
+| 2004 | Ñublense | Curicó Unido |
+| 2005 | Curicó Unido | Trasandino |
+| 2006 | Deportes Iquique | Iberia |
+| 2007 | San Marcos de Arica | Colchagua |
+| 2008 | Naval de Talcahuano | Deportes Temuco |
+| 2009 | Unión Temuco | Iberia |
+| 2010 | Magallanes | Trasandino |
+| 2011 | Deportes Barnechea | Fernández Vial |
+| 2012 | Iberia | Deportes Temuco |
+| 2013 Transición | Iberia | Trasandino |
+| 2013/14 | Iberia | San Antonio Unido |
+| 2014/15 | Deportes Puerto Montt | San Antonio Unido |
+| 2015/16 | Deportes Valdivia | Deportes Santa Cruz |
+| 2016/17 | Deportes Barnechea | Deportes Melipilla |
+| 2017 Transición | Deportes Vallenar | Naval de Talcahuano |
+| 2018 | Deportes Santa Cruz | General Velásquez |
+| 2019 | San Marcos de Arica | Colchagua |
+| 2020 | Fernández Vial | Lautaro de Buin |
+| 2021 | Deportes Recoleta | Iberia |
+| 2022 | San Marcos de Arica | General Velásquez |
+| 2023 | Deportes Limache | Deportes Melipilla |
+| 2024 | Deportes Concepción | Deportes Melipilla |
+| 2025 | Deportes Puerto Montt | Deportes Linares |
+| 2026 | Trasandino | General Velásquez |
+
+**Rebaixados marcados na classificação:** 2 em 1 edições (só onde a tabela publicada marca a queda); quem mais caiu: Deportes Valdivia (1), Peñalolén (1).
+
+**Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
+
+- 2014/15: Naval de Talcahuano -3
+- 2018: Independiente de Cauquenes -3
+- 2019: Deportes Vallenar -9
+- 2019: San Antonio Unido -3
+- 2019: Fernández Vial -3
+- 2019: Independiente de Cauquenes -3
+- 2019: Lautaro de Buin -3
+- 2023: Real San Joaquín -6
+- 2023: Iberia -10
+- 2023: Deportes Valdivia -9
+
+## 7. Correções e decisões (com o motivo)
+
+Registradas em `coleta/chi-3/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
+
+- **chile2010 · 2220:** «Playoff Tercera A |» → «»: índice da seção (links para as fases), não é título de fase
+- **chile2010 · 2221:** «North Group | South Group |» → «»: índice da seção (links para as fases), não é título de fase
+- **chile2010 · 2222:** «Championship Group | Relegation Group» → «»: índice da seção (links para as fases), não é título de fase
+- **chile2011 · 1517:** «North Group | South Group |» → «»: índice da seção (links para as fases), não é título de fase
+- **chile01 · 1677:** «2-1 1-3 2-0 Deportes Copiapó S.A.» → «2-1 Deportes Copiapó S.A.   [1-3, 2-0: os outros dois jogos]»: final de três jogos numa linha só (o leitor não lê); o 2º e o 3º jogos entram em EXTRAS
+- **chile99 · 1984:** «(not played, awarded 0-0 to Temuco)» → «[not played; win awarded to UDE Temuco]»: jogo não disputado com os pontos para o UDE Temuco: a nota vira a forma que o leitor entende
+
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+
+- **2014/15 · wiki-es_2014-15:2908:** [descartado] a seção "Partido decisivo" repete o jogo da última rodada (Deportes Puerto Montt 4-0 San Antonio Unido, já na rodada 32)
+
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 2)
+
+- **2001:** Deportes Copiapó 3-1 Lota Schwager (Final, rsssf:chile01:1677:2) 2º jogo da final; RSSSF chile01:1677 ("Lota Schwager 2-1 1-3 2-0 Deportes Copiapó S.A.", final de três jogos numa linha só)
+- **2001:** Lota Schwager 2-0 Deportes Copiapó (Final, rsssf:chile01:1677:3) 3º jogo da final (o mando é o da ordem da linha); RSSSF chile01:1677 ("Lota Schwager 2-1 1-3 2-0 Deportes Copiapó S.A.", final de três jogos numa linha só)
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 30)
+
+- **1981:** Grand Prix e General Velásquez: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **1983:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1987:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1988:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1989:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1990:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1991:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1992:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1993:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1994:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1995:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1996:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1997:** Só as séries da primeira fase (ida e volta numa linha só) e a liguilla final (RSSSF); a primeira e a segunda fase só com as tabelas.
+- **1998:** Só a final (RSSSF): as tabelas da página só dão jogos e pontos.
+- **1999:** A tabela da segunda fase do grupo Sul (RSSSF) é só de duas rodadas; os jogos dela entram inteiros.
+- **2001:** As tabelas da segunda fase (RSSSF) têm jogos que a página não dá (ela traz só parte dos resultados). A final teve três jogos numa linha só ("2-1 1-3 2-0"): o 2º e o 3º entram à mão (EXTRAS).
+- **2003:** Iberia e Malleco Unido: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **2006:** Deportes Valdivia: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **2007:** Deportes Santa Cruz e Graneros Unido: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **2008:** Deportes Valdivia, Iberia e o grupo 2 (Juventud Puente Alto, Municipal Ñuñoa, Peñalolén, Graneros Unido): a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos); a tabela do grupo 2 tem um ou dois jogos que a página não dá.
+- **2009:** O "Playoff Tercera A" do começo (clubes da Tercera B pela vaga que sobrou) e o playoff contra a Tercera B do fim são desempates (fora da campanha).
+- **2010:** O "Playoff Tercera A" do começo (Provincial Talagante x Deportes Santa Cruz, da Tercera B, pela vaga) é desempate (fora da campanha).
+- **2012:** A página da Wikipédia em espanhol traz os jogos numa matriz que o leitor não lê (comentários no meio das células): ficam as tabelas da Fase Nacional e dos pentagonais.
+- **2013 Transición:** Cinco clubes: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos); a tabela da página dá um ou dois jogos a mais que a página traz.
+- **2014/15:** Deportes Puerto Montt e San Antonio Unido: a seção "Partido decisivo" repetia o jogo da última rodada (sai).
+- **2021:** Lautaro de Buin e General Velásquez: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **2022:** General Velásquez e Deportes Limache: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **2024:** Deportes Melipilla: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **2025:** Provincial Osorno, Trasandino e Deportes Rengo: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **2026:** A página da Liga de Segunda 2026 traz as tabelas das zonas e das liguillas e só os jogos da promoção.
+
+### Identidade dos clubes
+
+Regras em `coleta/chi-3/clubes_chi3.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+
+```
+Clubes do 3º nível chileno (chi-3): os da chi-2 (coleta/chi-2/clubes_chi2.py, que já inclui a chi-copa e a chi-1) mais os
+que só jogaram o 3º nível (Tercera División, Segunda División Profesional). As regras daqui vêm antes e casam o nome
+inteiro, por faixa de anos.
+
+Times reservas de clubes da 1ª ("Colo-Colo B") entram como clube à parte, "<clube> (reservas)", como na chi-2. Nome único no
+mundo (plano de coleta): cidade antes; sem cidade, "(Chile)"; conferido com todos os pacotes e o banco.
+```
+
+## 8. O que não deu para coletar
+
+- **Edições sem jogos (0):** nenhuma sem tabela ou campeão: de 1983 a 1996 a Wikipédia e a RSSSF dão quase só as tabelas (e o campeão e o vice do historial).
+- **Edições sem jogos** (12): 1983, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 2012.
+- **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
+- Árbitro e estatísticas de jogo: nenhuma fonte em lote.
+
+## 9. Pendências e próximos passos
+
+- Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível do Chile; escopo A: o 3º nível de cada época, 1981-2026: Tercera División até 2011, Segunda División Profesional de 2012 em diante). Ainda não está no banco.
+- De 1983 a 1996 quase só as tabelas (Wikipédia e RSSSF); 1997 e 1998 só parte dos jogos; 2012 e 2026 só as tabelas e a promoção (a matriz de 2012 não é lida).
+- Divergências jogos x tabela em 12 edições, quase todas de 1 ou 2 gols na fonte (explicadas no relatório).
+- Identidade a conferir: o Atlético Caupolicán como o Deportes Rengo (nota da RSSSF); "Unión Comercio" (1981-1982) como o Deportes Santa Cruz e "Deportes Los Náuticos" (1991) como o Naval (links da Wikipédia); o Green Cross da Tercera (1990-2010) como o UDE Temuco (RSSSF: "aka Green Cross"), e não o Deportes Temuco da chi-2; os times da 1ª sem o "B" na Tercera como reservas.
+- 11 clubes sem cidade.
+
+## 10. Arquivos e comandos
+
+Código em `coleta/chi-3/`:
+
+| Arquivo | O que faz |
+|---|---|
+| `autores.py` | Autores dos gols como a RSSSF escreve -> lista de gols por lado. |
+| `baixar_wikipedia.py` | Baixa da Wikipédia em espanhol o texto-fonte das páginas do 3º nível chileno para data/coleta/chi-3/wikipedia/ |
+| `campeoes_wiki.py` | Segunda fonte do campeão e do vice da chi-3 (Wikipédia em espanhol): |
+| `clubes_chi3.py` | Clubes do 3º nível chileno (chi-3): os da chi-2 (coleta/chi-2/clubes_chi2.py, que já inclui a chi-copa e a chi-1) mais os |
+| `conferir.py` | Conferência de cada edição da chi-2: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
+| `edicoes.py` | Edições do 3º nível chileno (chi-3): o 3º nível de cada época (escopo A, aprovado pelo Guilherme em 22/12/2026), 48 edições |
+| `explicacoes.py` | Correções e explicações da coleta do 3º nível chileno (chi-3), edição a edição (entram no relatório). |
+| `importar.py` | Junta as fontes do 3º nível chileno (Tercera División, Segunda División Profesional) e grava o pacote em |
+| `ler_rsssf.py` | Lê os jogos de cada edição da chi-3: trechos da seção do 3º nível ("Third Division", "Third Level", "Tercera División A") |
+| `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
+| `wiki_tabelas.py` | Tabelas de classificação das páginas da Wikipédia em espanhol da chi-2 (data/coleta/chi-3/wikipedia/es_<chave>.txt), para |
+| `wikipedia_jogos.py` | Jogos da Wikipédia em espanhol (data/coleta/chi-3/wikipedia/es_<chave>.txt): cópia do leitor da ven-2 (2ª divisão chilena: "Local / Resultado / Visita", data sem ano em temporada de dois |
+
+- Fontes baixadas: `data/coleta/chi-3/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-sulamerica/`.
+- Pacote: `data/coleta/chi-3/pacote/`; relatório: `docs/coleta/chi-3.md`.
+- Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
+
+```
+python coleta/chi-3/baixar_wikipedia.py
+python coleta/chi-3/importar.py
+python coleta/chi-3/conferir.py [-v temporada]   # divergências
+python coleta/comum-sulamerica/testar_carga.py chi-3 <scratchpad>
+python coleta/comum-sulamerica/documentar.py
+```
+

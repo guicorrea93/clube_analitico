@@ -2449,3 +2449,30 @@ ven-1.
    Orinoco FC e Orinoco SC separados; o "San Cristóbal FC" de 2004/05 como o FA San Cristóbal; 2019: campeão Fundación
    Lara Deportiva (RSSSF e página da temporada) e não a Academia Rey (lista da Wikipédia).
 8. **Próxima competição:** `chi-3` (3º nível do Chile), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — chi-3 — 22/12/2026
+
+1. **O que foi feito:** 3º nível chileno (`chi-3`), fase 4 do plano, letra a (escopo A, ok do Guilherme em 22/12): o 3º
+   nível de cada época, 48 edições de 1981 a 2026: a Tercera División (1981-2011, Tercera A de 2009 em diante), pela
+   lista da RSSSF `chile3champ.html` (1985 com Apertura e Clausura), e a Segunda División Profesional (2012-2026, Liga de
+   Segunda em 2026), pelo historial do artigo "Liga de Segunda" da Wikipédia em espanhol (Transición de 2013 e 2017 à
+   parte). Vice pelo historial dos artigos da Wikipédia. 7.515 jogos: RSSSF 1981, 1982 e 1994-2011; Wikipédia 2012-2026.
+   98 clubes novos.
+2. **Commit:** o deste recado (`Coleta 3º nível chileno (chi-3): 48 edições, 7.515 jogos`).
+3. **Teste de carga:** OK nos dois testes (98 clubes novos; aviso: 11 sem cidade).
+4. **Pedidos ao banco/painel (agente 1):** carregar `chi-3` (`tipo` liga, `nivel` 3). Nenhum outro pacote mudou.
+5. **Decisões:** escopo A; 1985 em duas edições (Apertura e Clausura, cada uma com campeão); os torneios de Transición de
+   2013 e 2017 à parte, como na chi-2. A "Tercera" de 2012 da lista da RSSSF (Trasandino) já era o 4º nível e fica de
+   fora. Os playoffs pela vaga na Tercera A (2009, 2010) e contra a Tercera B são desempates (fora da campanha). Times da
+   1ª divisão sem o "B" na Tercera (Colo Colo Junior, Stgo. Wanderers, U. Católica, O'Higgins, 1999-2001) entram como
+   "(reservas)". Nomes únicos: "Hosanna de La Pintana" e "Unión San Vicente de Tagua Tagua" (os nomes curtos já são de
+   Samoa e da Argentina).
+6. **O que não deu (limite de fonte):** de 1983 a 1996 quase só as tabelas; 1997 e 1998 só parte dos jogos; 2012 e 2026
+   só as tabelas e a promoção (a matriz de 2012 tem comentários no meio das células e não é lida). Sem autores de gol.
+   Conferência: 26 edições fecham, 12 divergem (quase todas por 1 ou 2 gols na fonte; 1999 e 2001 por tabelas parciais
+   da RSSSF), 10 sem tabela.
+7. **Onde a revisão deve olhar primeiro:** o Atlético Caupolicán como o Deportes Rengo (nota da RSSSF); "Unión Comercio"
+   (1981-1982) como o Deportes Santa Cruz e "Deportes Los Náuticos" (1991) como o Naval (links da Wikipédia); o Green
+   Cross da Tercera (1990-2010) como o UDE Temuco (RSSSF: "aka Green Cross"), e não o Deportes Temuco; a chi-2 tem o
+   General Velásquez em Puchuncaví, mas as tabelas da RSSSF de 1981 dão San Vicente de Tagua Tagua (não mexi na chi-2).
+8. **Próxima competição:** `per-3` (3º nível do Peru), pelo ranking FIFA; escopo antes.

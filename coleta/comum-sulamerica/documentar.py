@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3", "ecu-3", "par-3", "ven-3"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3", "ecu-3", "par-3", "ven-3", "chi-3"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
         "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2",
-        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3", "ecu-3": "ecu3", "par-3": "par3", "ven-3": "ven3"}
+        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3", "ecu-3": "ecu3", "par-3": "par3", "ven-3": "ven3", "chi-3": "chi3"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -322,6 +322,18 @@ PENDENCIAS: dict[str, list[str]] = {
         "Tercera junto da Unión Deportiva Lara; os dois Hermandad Gallega (Valencia e Caracas) separados; Orinoco FC e "
         "Orinoco SC separados; 2019: campeão Fundación Lara Deportiva (RSSSF) e não a Academia Rey (lista da Wikipédia).",
         "43 clubes sem cidade.",
+    ],
+    "chi-3": [
+        "Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível do Chile; escopo A: o 3º nível de cada época, "
+        "1981-2026: Tercera División até 2011, Segunda División Profesional de 2012 em diante). Ainda não está no banco.",
+        "De 1983 a 1996 quase só as tabelas (Wikipédia e RSSSF); 1997 e 1998 só parte dos jogos; 2012 e 2026 só as tabelas e a "
+        "promoção (a matriz de 2012 não é lida).",
+        "Divergências jogos x tabela em 12 edições, quase todas de 1 ou 2 gols na fonte (explicadas no relatório).",
+        "Identidade a conferir: o Atlético Caupolicán como o Deportes Rengo (nota da RSSSF); \"Unión Comercio\" (1981-1982) "
+        "como o Deportes Santa Cruz e \"Deportes Los Náuticos\" (1991) como o Naval (links da Wikipédia); o Green Cross da "
+        "Tercera (1990-2010) como o UDE Temuco (RSSSF: \"aka Green Cross\"), e não o Deportes Temuco da chi-2; os times da "
+        "1ª sem o \"B\" na Tercera como reservas.",
+        "11 clubes sem cidade.",
     ],
 }
 

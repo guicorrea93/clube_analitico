@@ -29,7 +29,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Terceira Divisão Colombiana | 23 (1991–2026) | 21 | 4 | 0 | 0 | 35 | 1 / 0 | não | 30414096 | 0 | [col-3](col-3.md) |
 | Terceira Divisão Equatoriana | 49 (1971–2026) | 24 | 3602 | 0 | 0 | 350 | 13 / 4 | não | 5bf45d00 | 0 | [ecu-3](ecu-3.md) |
 | Terceira Divisão Paraguaia | 83 (1939–2026) | 59 | 4024 | 0 | 0 | 61 | 7 / 10 | não | 492d2db3 | 0 | [par-3](par-3.md) |
-| Terceira Divisão Venezuelana | 24 (1999/00–2026) | 7 | 2865 | 0 | 0 | 242 | 7 / 8 | não | — | 0 | [ven-3](ven-3.md) |
+| Terceira Divisão Venezuelana | 24 (1999/00–2026) | 7 | 2865 | 0 | 0 | 242 | 7 / 8 | não | ba650736 | 0 | [ven-3](ven-3.md) |
+| Terceira Divisão Chilena | 48 (1981–2026) | 12 | 7515 | 6 | 0 | 170 | 26 / 12 | não | — | 0 | [chi-3](chi-3.md) |
 
 ## Pendências de todas as competições
 
@@ -146,6 +147,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **ven-3:** Tercera de 2019, 2023 e 2024: só a fase nacional (RSSSF); a 1ª fase de ligas estaduais fica de fora.
 - **ven-3:** Identidade a conferir: a Unión Deportiva Valera de 1980 (ven-2) junto do Deportivo Valera de 2005-2007; o UD Lara da Tercera junto da Unión Deportiva Lara; os dois Hermandad Gallega (Valencia e Caracas) separados; Orinoco FC e Orinoco SC separados; 2019: campeão Fundación Lara Deportiva (RSSSF) e não a Academia Rey (lista da Wikipédia).
 - **ven-3:** 43 clubes sem cidade.
+- **chi-3:** Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível do Chile; escopo A: o 3º nível de cada época, 1981-2026: Tercera División até 2011, Segunda División Profesional de 2012 em diante). Ainda não está no banco.
+- **chi-3:** De 1983 a 1996 quase só as tabelas (Wikipédia e RSSSF); 1997 e 1998 só parte dos jogos; 2012 e 2026 só as tabelas e a promoção (a matriz de 2012 não é lida).
+- **chi-3:** Divergências jogos x tabela em 12 edições, quase todas de 1 ou 2 gols na fonte (explicadas no relatório).
+- **chi-3:** Identidade a conferir: o Atlético Caupolicán como o Deportes Rengo (nota da RSSSF); "Unión Comercio" (1981-1982) como o Deportes Santa Cruz e "Deportes Los Náuticos" (1991) como o Naval (links da Wikipédia); o Green Cross da Tercera (1990-2010) como o UDE Temuco (RSSSF: "aka Green Cross"), e não o Deportes Temuco da chi-2; os times da 1ª sem o "B" na Tercera como reservas.
+- **chi-3:** 11 clubes sem cidade.
 
 ## Próximas competições
 
