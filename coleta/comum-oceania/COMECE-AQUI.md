@@ -44,7 +44,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
 | `tuv-1` Tuvaluano | 35 (1980–1990, 2001–2023, 2026; 12 com jogos ou tabela) | 183 | 13 | 47bf8c84 | não |
 | `kir-1` Kiribatiano (Te Runga) | 17 (1984–2025, só anos com campeão conhecido; 9 com jogos) | 431 | 50 | 823027d5 | não |
-| `nzl-2` Ligas regionais da NZ (2º nível) | 23 (1970–1992, parte 1 de 4; campeão só em 1970-1975) | 6.904 | 121 | "Ligas regionais da Nova Zelândia (nzl-2), parte 1" | não |
+| `nzl-2` Ligas regionais da NZ (2º nível) | 23 (1970–1992, parte 1 de 4; campeão só em 1970-1975) | 6.904 | 121 | 0403fba9 | não |
 | `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 14a3c3a7 | parte 1 |
 | `sol-copa` Knockout Championship (copa) | 2 (2011 e 2012) | 24 | 8 (os da sol-1) | "Knockout Championship das Ilhas Salomão (sol-copa)" | não |
 | `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | 8212d77b | não |
@@ -107,7 +107,7 @@ Fase 3 (2ªs divisões, `<pais>-2`), na mesma ordem, começada em 22/12, com pes
 
 | OFC | Seleção | 2º nível | Slug | Estado |
 |---|---|---|---|---|
-| 1 | Nova Zelândia | ligas regionais em paralelo (Northern, Central e Southern League), como grupos | `nzl-2` | parte 1 (1970-1992) pronta em 22/12 (commit "Ligas regionais da Nova Zelândia (nzl-2), parte 1"); partes 2 a 4 a decidir |
+| 1 | Nova Zelândia | ligas regionais em paralelo (Northern, Central e Southern League), como grupos | `nzl-2` | parte 1 (1970-1992) pronta em 22/12 (0403fba9); partes 2 a 4 a decidir |
 
 Próximo: decidir com o Guilherme as partes 2 a 4 da `nzl-2` (1993-2003, 2004/05-2020/21, 2021-2026; ver "Nova Zelândia:
 escopo da 2ª divisão") ou passar ao 2º nível das Ilhas Salomão (`sol-2`), com pesquisa e escopo antes.
@@ -218,8 +218,11 @@ escopo da 2ª divisão") ou passar ao 2º nível das Ilhas Salomão (`sol-2`), c
    times; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 1 concluída.** No GitHub (823027d5).
 30. **Nova Zelândia, 2º nível (`nzl-2`), parte 1 (1970-1992): pronta em 22/12** (escopo aprovado; ver "Nova Zelândia:
    escopo da 2ª divisão"); 23 edições, 6.904 jogos, 121 clubes (8 times B de clubes da NSL); campeão só de 1970 a 1975;
-   teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 3 começada.** Achado para a nzl-1 e a
-   nzl-copa (corrigir só com ordem do Guilherme): o "Courier Rangers" de Auckland está junto com o Christchurch Rangers.
+   teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 3 começada.** No GitHub (0403fba9).
+31. **Correção do Courier Rangers (22/12, por ordem do Guilherme):** o "Courier Rangers" de Auckland (Otahuhu) passa a ser
+   um clube à parte na nzl-1 (NSL 1978-1979: regra em `coleta/nzl-1/clubes_nzl.py`) e, por herança, na nzl-copa (1968,
+   1972-1981: antes o "Christchurch Rangers" somava os jogos dos dois na mesma copa). Pacotes refeitos, carga OK nas duas
+   (1 clube novo cada); falta o agente 1 recarregar.
 
 ### Decisões do Guilherme (23/11)
 
@@ -387,7 +390,7 @@ escopo da 2ª divisão") ou passar ao 2º nível das Ilhas Salomão (`sol-2`), c
 - Fontes: Ultimate NZ Soccer (ultimatenzsoccer.com, Jeremy Ruane: matriz e tabela de cada liga e ano, notas de rodapé,
   finais da Southern League, quadro de honra; `coleta/nzl-2/baixar_unzs.py` e `unzs.py`) e RSSSF (`data/coleta/nzl-1/
   rsssf/`, os playoffs nacionais). Clubes pela nzl-copa (`coleta/nzl-2/clubes_nzl2.py`): times B dos clubes da NSL à
-  parte; "Courier Rangers" (Auckland) separado do Christchurch Rangers.
+  parte; "Courier Rangers" (Auckland) separado do Christchurch Rangers (também na nzl-1 e na nzl-copa desde 22/12).
 - Fora: as divisões de baixo (Div Two em diante), os playoffs pós-temporada da Northern (1984-1992) e da Central (Top Four,
   1988-1989), que não davam o título nem o acesso, e o playoff da Div Two da Southern.
 
@@ -795,4 +798,4 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
     RSSSF escreve o "B"); a tabela pode trocar nomes (Central 1989: Wellington Olympic x Wellington United B), confira na
     RSSSF quando a tabela não fecha com os jogos de dois times ao mesmo tempo;
   - o quadro de honra tem mais de uma tabela na página: vale a 1ª;
-  - a nzl-1 e a nzl-copa juntam o "Courier Rangers" (Auckland) e o Christchurch Rangers: não use o nome delas para esse clube.
+  - o "Courier Rangers" (Auckland) e o Christchurch Rangers são dois clubes (corrigido na nzl-1 e na nzl-copa em 22/12).

@@ -888,7 +888,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1968,14,Queens Park (Invercargill),2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1968,15,Timaru City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1968,16,Grosvenor Rovers,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1968,17,Christchurch Rangers,6,4,0,2,18,7,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1968,17,Christchurch Rangers,4,3,0,1,11,5,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1968,18,Ellerslie,3,2,0,1,10,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1968,19,Whangarei,3,2,0,1,8,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1968,20,St Kilda,2,1,0,1,5,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
@@ -947,19 +947,20 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1968,73,Raumati Hearts,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1968,74,Gisborne Thistle,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1968,75,Tokoroa,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1968,76,Eden,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1968,77,Birkenhead United,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1968,78,Otago University,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1968,79,Glenfield Rovers,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1968,80,East Coast Bays,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1968,81,Shirley-Nomads,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1968,82,Waterside Canterbury,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1968,83,University of Canterbury,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1968,84,Riccarton,1,0,0,1,1,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1968,85,North Shore United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1968,86,Blockhouse Bay,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1968,87,Onehunga-Mangere United,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1968,88,Lynndale,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1968,76,Courier Rangers,2,1,0,1,7,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,77,Eden,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,78,Birkenhead United,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,79,Otago University,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,80,Glenfield Rovers,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,81,East Coast Bays,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,82,Shirley-Nomads,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,83,Waterside Canterbury,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,84,University of Canterbury,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,85,Riccarton,1,0,0,1,1,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,86,North Shore United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1968,87,Blockhouse Bay,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1968,88,Onehunga-Mangere United,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1968,89,Lynndale,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
 1969,1,Eastern Suburbs,7,7,0,0,29,2,21,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1969,2,New Brighton,6,5,0,1,19,7,15,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1969,3,Miramar Rangers,7,6,0,1,25,9,18,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -1264,9 +1265,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1972,14,Claudelands Rovers,3,2,0,1,7,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1972,15,Mt Albert-Ponsonby,3,1,0,2,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1972,16,New Brighton,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1972,17,Christchurch Rangers,6,3,1,2,10,9,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1972,18,Metro FC,4,3,0,1,10,8,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1972,19,Timaru City,4,2,1,1,7,4,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1972,17,Metro FC,4,3,0,1,10,8,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1972,18,Timaru City,4,2,1,1,7,4,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1972,19,Christchurch Rangers,4,2,1,1,8,7,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1972,20,Western Suburbs,3,2,0,1,12,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1972,21,Birkenhead United,3,2,0,1,7,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1972,22,Northern AFC,3,2,0,1,8,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
@@ -1289,60 +1290,61 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1972,39,East Coast Bays,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1972,40,Petone,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1972,41,Napier City Rovers,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1972,42,Ellerslie,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1972,43,Mosgiel,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1972,44,New Plymouth Old Boys,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1972,45,University of Canterbury,2,1,0,1,1,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1972,46,Cambridge,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1972,47,Dunedin City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1972,48,Palmerston City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1972,49,Grosvenor Rovers,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1972,50,Huntly Thistle,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1972,51,Newlands Paparangi,2,1,1,0,8,0,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,52,Invercargill Thistle,2,1,0,1,9,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,53,Riccarton,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,54,Western AFC,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,55,Manurewa,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,56,Wellington United,2,1,0,1,1,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,57,Grey Lynn,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,58,Henderson,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,59,Adriatic,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,60,Havelock North Wanderers,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,61,Oamaru,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,62,Wellington WMC,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,63,Green Island,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,64,Halswell United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,65,Stratford,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,66,Woolston,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,67,Napier Rovers,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,68,Mount Roskill,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,69,Hungaria,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,70,Manukau City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,71,Miramar Rangers,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,72,Southland Boys High School,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,73,Auckland University,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,74,Stokes Valley,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,75,Sparta Newmarket,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,76,Tokoroa,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,77,Wainuiomata,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,78,Dunedin Technical,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,79,Spotswood United,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1972,80,Christchurch High School Old Boys,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,81,Glenfield Rovers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,82,Victoria University,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,83,Cashmere Wanderers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,84,Te Atatu,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,85,Christchurch Technical,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,86,Papatoetoe,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,87,Upper Hutt United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,88,Burndale United,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,89,Christchurch City AFC,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,90,North Wellington,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,91,Christian Youth,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,92,Eden,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,93,Waihopai,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,94,Wellington Marist,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1972,95,Tawa,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,42,Courier Rangers,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1972,43,Ellerslie,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1972,44,Mosgiel,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1972,45,New Plymouth Old Boys,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1972,46,University of Canterbury,2,1,0,1,1,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1972,47,Cambridge,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1972,48,Dunedin City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1972,49,Palmerston City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1972,50,Grosvenor Rovers,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1972,51,Huntly Thistle,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1972,52,Newlands Paparangi,2,1,1,0,8,0,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,53,Invercargill Thistle,2,1,0,1,9,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,54,Riccarton,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,55,Western AFC,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,56,Manurewa,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,57,Wellington United,2,1,0,1,1,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,58,Grey Lynn,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,59,Henderson,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,60,Adriatic,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,61,Havelock North Wanderers,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,62,Oamaru,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,63,Wellington WMC,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,64,Green Island,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,65,Halswell United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,66,Stratford,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,67,Woolston,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,68,Napier Rovers,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,69,Mount Roskill,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,70,Hungaria,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,71,Manukau City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,72,Miramar Rangers,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,73,Southland Boys High School,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,74,Auckland University,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,75,Stokes Valley,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,76,Sparta Newmarket,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,77,Tokoroa,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,78,Wainuiomata,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,79,Dunedin Technical,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,80,Spotswood United,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1972,81,Christchurch High School Old Boys,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,82,Glenfield Rovers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,83,Victoria University,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,84,Cashmere Wanderers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,85,Te Atatu,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,86,Christchurch Technical,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,87,Papatoetoe,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,88,Upper Hutt United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,89,Burndale United,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,90,Christchurch City AFC,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,91,North Wellington,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,92,Christian Youth,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,93,Eden,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,94,Waihopai,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,95,Wellington Marist,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1972,96,Tawa,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1973,1,Mount Wellington,5,5,0,0,11,2,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1973,2,North Shore United,7,6,0,1,21,6,18,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1973,3,Gisborne City,4,3,0,1,19,6,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -1359,10 +1361,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1973,14,New Brighton,2,1,0,1,5,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1973,15,Stop Out,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1973,16,Wellington City,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1973,17,Christchurch Rangers,6,3,2,1,14,10,11,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1973,18,Porirua United,4,3,0,1,11,5,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1973,19,Waterside,4,3,0,1,12,9,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1973,20,Birkenhead United,4,2,1,1,15,8,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1973,17,Porirua United,4,3,0,1,11,5,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1973,18,Waterside,4,3,0,1,12,9,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1973,19,Birkenhead United,4,2,1,1,15,8,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1973,20,Christchurch Rangers,4,2,1,1,6,7,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1973,21,Hamilton AFC,3,2,0,1,16,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1973,22,Upper Hutt United,3,2,0,1,10,1,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1973,23,Dunedin City,3,2,0,1,9,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
@@ -1377,74 +1379,75 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1973,32,Eastern Suburbs,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1973,33,Christchurch Technical,3,2,0,1,8,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1973,34,New Plymouth Old Boys,3,2,0,1,7,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,35,Western AFC,2,1,1,0,5,2,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,36,Roslyn-Wakari,2,1,1,0,4,1,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,37,Papakura City,3,1,1,1,6,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,38,Petone,2,1,0,1,8,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,39,Turangi Wanderers,2,1,0,1,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,40,Karori Swifts,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,41,Hastings United,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,42,Victoria University,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,43,Lower Hutt City,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,44,Lynndale,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,45,Tauranga City,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,46,Invercargill United,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,47,Mount Roskill,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,48,Pakuranga Town,2,1,0,1,5,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,49,Affco Rangers,2,1,0,1,3,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,50,Wellington WMC,2,1,0,1,2,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,51,Masterton United,2,0,1,1,2,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,52,Te Atatu,2,0,1,1,3,7,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,53,Queens Park (Invercargill),1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1973,54,Wainuiomata,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,55,Naenae,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,56,East Coast Bays,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,57,Douglas Villa,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,58,Shamrock (Christchurch),2,0,1,1,3,6,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,59,Dunedin Technical,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,60,Henderson,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,61,Howick,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,62,Papatoetoe,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,63,Seatoun,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,64,Wanganui City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,65,Cambridge,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,66,Grey Lynn,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,67,Mosgiel,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,68,Whangarei City,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,69,Mt Albert-Ponsonby,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,70,Tokoroa,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,71,Whakatane Town,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,72,Adriatic,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,73,Brooklyn Northern United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,74,Massey University,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,75,Newlands Paparangi,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,76,Pukekohe Ramblers,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,77,Waihopai,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,78,Christchurch High School Old Boys,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,79,Tawa,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,80,Warkworth,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,81,Central City,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,82,Green Island,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,83,Havelock North Wanderers,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,84,Timaru City,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,85,Wellington Marist,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,86,Manukau City,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,87,Metro FC,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,88,Taupo,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,89,Point Chevalier,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,90,North Wellington,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,91,Putaruru Rangers,1,0,0,1,1,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,92,Taradale,1,0,0,1,0,13,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1973,93,Woolston,1,1,0,0,2,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1973,94,Halswell United,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1973,95,Christian Youth,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1973,96,Riccarton,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1973,97,Miramar Rangers,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1973,98,Burndale United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1973,99,Moturoa,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1973,100,Island Bay United,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1973,101,University of Canterbury,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1973,102,Stokes Valley,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1973,35,Courier Rangers,2,1,1,0,8,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,36,Western AFC,2,1,1,0,5,2,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,37,Roslyn-Wakari,2,1,1,0,4,1,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,38,Papakura City,3,1,1,1,6,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,39,Petone,2,1,0,1,8,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,40,Turangi Wanderers,2,1,0,1,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,41,Karori Swifts,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,42,Hastings United,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,43,Victoria University,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,44,Lower Hutt City,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,45,Lynndale,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,46,Tauranga City,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,47,Invercargill United,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,48,Mount Roskill,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,49,Pakuranga Town,2,1,0,1,5,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,50,Affco Rangers,2,1,0,1,3,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,51,Wellington WMC,2,1,0,1,2,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,52,Masterton United,2,0,1,1,2,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,53,Te Atatu,2,0,1,1,3,7,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,54,Queens Park (Invercargill),1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1973,55,Wainuiomata,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,56,Naenae,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,57,East Coast Bays,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,58,Douglas Villa,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,59,Shamrock (Christchurch),2,0,1,1,3,6,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,60,Dunedin Technical,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,61,Henderson,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,62,Howick,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,63,Papatoetoe,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,64,Seatoun,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,65,Wanganui City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,66,Cambridge,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,67,Grey Lynn,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,68,Mosgiel,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,69,Whangarei City,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,70,Mt Albert-Ponsonby,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,71,Tokoroa,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,72,Whakatane Town,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,73,Adriatic,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,74,Brooklyn Northern United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,75,Massey University,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,76,Newlands Paparangi,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,77,Pukekohe Ramblers,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,78,Waihopai,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,79,Christchurch High School Old Boys,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,80,Tawa,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,81,Warkworth,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,82,Central City,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,83,Green Island,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,84,Havelock North Wanderers,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,85,Timaru City,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,86,Wellington Marist,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,87,Manukau City,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,88,Metro FC,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,89,Taupo,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,90,Point Chevalier,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,91,North Wellington,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,92,Putaruru Rangers,1,0,0,1,1,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,93,Taradale,1,0,0,1,0,13,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1973,94,Woolston,1,1,0,0,2,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1973,95,Halswell United,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1973,96,Christian Youth,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1973,97,Riccarton,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1973,98,Miramar Rangers,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1973,99,Burndale United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1973,100,Moturoa,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1973,101,Island Bay United,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1973,102,University of Canterbury,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1973,103,Stokes Valley,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1974,1,Christchurch United,5,5,0,0,14,3,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1974,2,Wellington United,6,4,1,1,12,6,13,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1974,3,Gisborne City,5,3,1,1,9,7,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -1479,7 +1482,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1974,32,Wellington City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1974,33,Mount Roskill,3,2,0,1,11,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1974,34,Nelson United,3,2,0,1,10,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1974,35,Christchurch Rangers,4,2,0,2,10,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1974,35,Courier Rangers,3,2,0,1,10,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1974,36,Masterton United,2,2,0,0,4,1,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1974,37,Adriatic,3,2,0,1,5,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1974,38,Metro FC,3,1,1,1,5,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
@@ -1547,18 +1550,19 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1974,100,Te Puke United,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1974,101,Papatoetoe,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1974,102,Tauranga City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,103,Miramar Rangers,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,104,Affco Rangers,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,105,Tawa,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,106,Hastings United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,107,Police - Air,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,108,Otara Rangers,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,109,Pukekohe Ramblers,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,110,Stokes Valley,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,111,Tokoroa,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,112,Cornwall,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,113,Glen Carron,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1974,114,Nelson Suburbs,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,103,Christchurch Rangers,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,104,Miramar Rangers,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,105,Affco Rangers,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,106,Tawa,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,107,Hastings United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,108,Police - Air,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,109,Otara Rangers,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,110,Pukekohe Ramblers,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,111,Stokes Valley,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,112,Tokoroa,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,113,Cornwall,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,114,Glen Carron,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1974,115,Nelson Suburbs,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1975,1,Christchurch United,5,5,0,0,15,6,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1975,2,Blockhouse Bay,5,4,0,1,15,7,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1975,3,Mount Wellington,4,3,0,1,9,3,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -1592,7 +1596,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1975,31,Wellington City,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1975,32,Eastern Suburbs,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1975,33,Woolston,3,2,0,1,14,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1975,34,Christchurch Rangers,4,2,0,2,13,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1975,34,Courier Rangers,3,2,0,1,13,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1975,35,Christchurch Technical,3,2,0,1,10,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1975,36,Central City,3,2,0,1,6,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1975,37,Masterton,3,2,0,1,4,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
@@ -1630,57 +1634,58 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1975,69,North End United,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1975,70,Hibiscus Coast,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1975,71,Lynndale,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,72,Howick,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,73,Waihopai,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,74,Wellington Marist,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,75,Wellington WMC,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,76,Dunedin Technical,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,77,Tawa,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,78,Timaru City,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,79,Douglas Villa,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,80,Wainuiomata,1,0,0,1,3,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,81,Nelson Metro,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,82,Victoria University,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,83,Adriatic,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,84,Island Bay United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,85,Seatoun,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,86,Mt Albert-Ponsonby,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,87,Christian Youth,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,88,Blenheim United,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,89,Sparta Newmarket,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,90,Burnham Camp,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,91,Onehunga-Mangere United,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,92,Green Island,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,93,Thames,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,94,Avondale United,1,0,0,1,0,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,95,Turangi Wanderers,1,0,0,1,1,12,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,96,Nelson City,1,0,0,1,0,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,97,Cameron,1,0,0,1,0,13,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1975,98,Gisborne Thistle,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,99,Whakatane Town,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,100,Papatoetoe,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,101,Affco Rangers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,102,Brooklyn Northern United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,103,Kiwi United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,104,Mount Roskill,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,105,Point Chevalier,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,106,Taupo,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,107,Carterton,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,108,Kelston West,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,109,Rotorua Suburbs,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,110,Pakuranga Town,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,111,Tokoroa,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,112,Invercargill Old Boys,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,113,Halswell United,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,114,Hamilton Wanderers,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,115,Stratford,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,116,Franklin High School Old Boys,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,117,Manukau City,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,118,Riccarton,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,119,Christchurch High School Old Boys,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,120,Marton United,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,121,Nomads United,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1975,122,Western AFC,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,72,Christchurch Rangers,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,73,Howick,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,74,Waihopai,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,75,Wellington Marist,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,76,Wellington WMC,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,77,Dunedin Technical,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,78,Tawa,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,79,Timaru City,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,80,Douglas Villa,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,81,Wainuiomata,1,0,0,1,3,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,82,Nelson Metro,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,83,Victoria University,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,84,Adriatic,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,85,Island Bay United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,86,Seatoun,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,87,Mt Albert-Ponsonby,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,88,Christian Youth,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,89,Blenheim United,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,90,Sparta Newmarket,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,91,Burnham Camp,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,92,Onehunga-Mangere United,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,93,Green Island,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,94,Thames,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,95,Avondale United,1,0,0,1,0,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,96,Turangi Wanderers,1,0,0,1,1,12,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,97,Nelson City,1,0,0,1,0,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,98,Cameron,1,0,0,1,0,13,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1975,99,Gisborne Thistle,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,100,Whakatane Town,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,101,Papatoetoe,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,102,Affco Rangers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,103,Brooklyn Northern United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,104,Kiwi United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,105,Mount Roskill,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,106,Point Chevalier,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,107,Taupo,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,108,Carterton,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,109,Kelston West,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,110,Rotorua Suburbs,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,111,Pakuranga Town,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,112,Tokoroa,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,113,Invercargill Old Boys,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,114,Halswell United,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,115,Hamilton Wanderers,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,116,Stratford,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,117,Franklin High School Old Boys,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,118,Manukau City,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,119,Riccarton,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,120,Christchurch High School Old Boys,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,121,Marton United,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,122,Nomads United,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1975,123,Western AFC,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1976,1,Christchurch United,6,5,1,0,15,5,16,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1976,2,Eastern Suburbs,5,4,0,1,12,10,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1976,3,Blockhouse Bay,5,2,2,1,8,7,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -1689,10 +1694,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976,6,Nelson United,5,4,0,1,16,3,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 1976,7,Gisborne City,3,2,0,1,4,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 1976,8,North Shore United,3,1,1,1,4,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
-1976,9,Christchurch Rangers,7,5,0,2,19,7,15,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1976,10,Rotorua City,5,4,1,0,23,1,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1976,11,Dunedin City,5,4,1,0,17,3,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1976,12,Cornwall,5,4,0,1,25,4,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1976,9,Rotorua City,5,4,1,0,23,1,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1976,10,Dunedin City,5,4,1,0,17,3,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1976,11,Cornwall,5,4,0,1,25,4,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1976,12,Christchurch Rangers,5,4,0,1,17,4,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1976,13,Waterside,5,4,0,1,15,8,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1976,14,Stop Out,2,1,0,1,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1976,15,Wellington United,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
@@ -1752,87 +1757,88 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976,69,Ellerslie,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1976,70,Roslyn-Wakari,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1976,71,University of Canterbury,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,72,Onehunga-Mangere United,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,73,Birkenhead United,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,74,New Plymouth Old Boys,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,75,Teachers/Varsity,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,76,Tokoroa,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,77,Richmond Athletic,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,78,Victoria University,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,79,Wanganui City,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,80,Green Island,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,81,Nelson Suburbs,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,82,Tawa,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,83,Upper Hutt United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,84,Cameron,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,85,Gisborne Thistle,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,86,Naenae,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,87,Gore Wanderers,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,88,Hungaria,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,89,Linton Army,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,90,Oratia United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,91,Stokes Valley,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,92,Wellington WMC,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,93,Waihopai,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,94,Hargest High School,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,95,Whakatane Town,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,96,Marist Invercargill,1,0,0,1,1,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,97,Melville United,1,0,0,1,0,12,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1976,98,Adriatic,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,99,Green Bay-Titirangi,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,100,Raumati Hearts,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,101,Central City,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,102,Pakuranga Town,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,103,Te Atatu,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,104,Miramar Rangers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,105,North End United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,106,Papakura City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,107,Teachers United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,108,Karori Swifts,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,109,Levin United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,110,Metro FC,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,111,Mosgiel,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,112,Otara Rangers,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,113,Western AFC,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,114,Feilding United,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,115,Affco Rangers,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,116,Avondale United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,117,Grey Lynn,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,118,Rangiora,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,119,Te Puke United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,120,Viard Old Boys,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,121,Waitemata City,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,122,Christchurch Technical,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,123,Hornby United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,124,Kelston West,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,125,Halswell United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,126,Wellington Marist,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,127,Douglas Villa,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,128,Massey University,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,129,Burndale United,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,130,Lynndale,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,131,Whangarei Rovers,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,132,Christian Youth,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,133,Franklin High School Old Boys,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,134,Hibiscus Coast,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,135,Kawerau Town,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,136,Mt Albert-Ponsonby,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,137,Riccarton,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,138,Moturoa,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,139,Picton United,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,140,Thames,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,141,Tikipunga,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,142,Waimarino United,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,143,Marton United,1,0,0,1,0,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,144,Carterton,1,0,0,1,0,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1976,145,Warkworth,1,0,0,1,0,14,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,72,Courier Rangers,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,73,Onehunga-Mangere United,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,74,Birkenhead United,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,75,New Plymouth Old Boys,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,76,Teachers/Varsity,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,77,Tokoroa,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,78,Richmond Athletic,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,79,Victoria University,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,80,Wanganui City,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,81,Green Island,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,82,Nelson Suburbs,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,83,Tawa,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,84,Upper Hutt United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,85,Cameron,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,86,Gisborne Thistle,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,87,Naenae,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,88,Gore Wanderers,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,89,Hungaria,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,90,Linton Army,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,91,Oratia United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,92,Stokes Valley,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,93,Wellington WMC,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,94,Waihopai,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,95,Hargest High School,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,96,Whakatane Town,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,97,Marist Invercargill,1,0,0,1,1,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,98,Melville United,1,0,0,1,0,12,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1976,99,Adriatic,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,100,Green Bay-Titirangi,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,101,Raumati Hearts,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,102,Central City,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,103,Pakuranga Town,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,104,Te Atatu,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,105,Miramar Rangers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,106,North End United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,107,Papakura City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,108,Teachers United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,109,Karori Swifts,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,110,Levin United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,111,Metro FC,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,112,Mosgiel,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,113,Otara Rangers,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,114,Western AFC,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,115,Feilding United,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,116,Affco Rangers,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,117,Avondale United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,118,Grey Lynn,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,119,Rangiora,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,120,Te Puke United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,121,Viard Old Boys,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,122,Waitemata City,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,123,Christchurch Technical,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,124,Hornby United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,125,Kelston West,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,126,Halswell United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,127,Wellington Marist,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,128,Douglas Villa,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,129,Massey University,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,130,Burndale United,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,131,Lynndale,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,132,Whangarei Rovers,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,133,Christian Youth,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,134,Franklin High School Old Boys,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,135,Hibiscus Coast,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,136,Kawerau Town,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,137,Mt Albert-Ponsonby,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,138,Riccarton,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,139,Moturoa,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,140,Picton United,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,141,Thames,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,142,Tikipunga,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,143,Waimarino United,1,0,0,1,0,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,144,Marton United,1,0,0,1,0,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,145,Carterton,1,0,0,1,0,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1976,146,Warkworth,1,0,0,1,0,14,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1977,1,Nelson United,5,4,1,0,15,4,13,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1977,2,Mount Wellington,5,4,0,1,20,2,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1977,3,Christchurch Technical,7,5,1,1,32,8,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
 1977,4,North Shore United,4,2,1,1,4,2,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
-1977,5,Christchurch Rangers,8,5,1,2,29,13,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
-1977,6,Woolston,6,5,0,1,20,2,15,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
-1977,7,Gisborne City,5,3,1,1,16,7,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1977,5,Woolston,6,5,0,1,20,2,15,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1977,6,Gisborne City,5,3,1,1,16,7,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+1977,7,Courier Rangers,5,3,1,1,15,9,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 1977,8,Waterside,5,3,1,1,11,5,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 1977,9,Miramar Rangers,5,4,0,1,9,4,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1977,10,Mount Roskill,5,4,0,1,19,16,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
@@ -1860,114 +1866,115 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1977,32,New Brighton,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1977,33,Taranaki United,3,2,1,0,12,3,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1977,34,Petone,3,2,1,0,9,3,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,35,Whangarei City,3,2,0,1,8,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,36,Metro FC,3,2,0,1,10,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,37,Manurewa,3,2,0,1,6,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,38,Levin United,3,2,0,1,8,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,39,Ellerslie,3,2,0,1,6,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,40,Masterton,3,2,0,1,6,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,41,Lower Hutt City,3,2,0,1,5,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,42,East Coast Bays,3,2,0,1,5,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,43,Queens Park (Invercargill),2,1,0,1,9,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,44,Nelson Suburbs,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,45,Wellington WMC,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,46,Napier City Rovers,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,47,Brooklyn Northern United,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,48,Western AFC,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,49,Rotorua Suburbs,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,50,Northern Hearts,2,1,0,1,2,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,51,Ngaruawahia United,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1977,52,Claudelands Rovers,2,1,1,0,6,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,53,Hungaria,2,1,0,1,8,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,54,Invercargill Thistle,2,1,0,1,7,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,55,North Wellington,2,1,0,1,7,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,56,Point Chevalier,2,1,0,1,5,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,57,Wellington City,2,1,0,1,5,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,58,Christian Youth,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,59,Eden,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,60,Karori Swifts,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,61,Nomads United,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,62,Papanui Suburbs,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,63,Auckland University,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,64,Papakura City,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,65,Shamrock (Christchurch),2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,66,Tauranga City,2,1,0,1,7,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,67,Taupo,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,68,Howick,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,69,Gisborne United,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,70,Kiwi United,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,71,New Plymouth Old Boys,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,72,Linton Army,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,73,Wainuiomata,2,1,0,1,1,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,74,Green Bay-Titirangi,2,1,0,1,2,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,75,Hornby United,2,1,0,1,3,11,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,76,Ngaruawahia Affco United,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,77,Hamilton Wanderers,2,0,1,1,1,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,78,Teachers United,2,0,1,1,3,6,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,79,Opunake,2,0,1,1,3,11,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,80,Dunedin Technical,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,81,Motueka,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,82,Mana United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,83,Blenheim United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,84,Papatoetoe,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,85,Avondale United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,86,Victoria University,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,87,Wellington Marist,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,88,Cashmere Wanderers,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,89,Tikipunga,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,90,Invercargill United,1,0,0,1,1,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,91,Gisborne High School Old Boys,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,92,Adriatic,1,0,0,1,0,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1977,93,Birkenhead United,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,94,Moturoa,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,95,Fraser,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,96,Palmerston North End,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,97,Grey Lynn,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,98,Kaiapoi Town,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,99,Onehunga-Mangere United,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,100,Roslyn-Wakari,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,101,Turangi Wanderers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,102,Glen Carron,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,103,Green Island,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,104,Halswell United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,105,Viard Old Boys,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,106,Waitara,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,107,Central City,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,108,Gisborne Thistle,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,109,Hibiscus Coast,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,110,Island Bay United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,111,Massey University,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,112,Northern United (Northland),1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,113,Te Atatu,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,114,Waitemata City,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,115,Douglas Villa,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,116,Mt Albert-Ponsonby,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,117,Manukau City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,118,Otara Rangers,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,119,Tokoroa,1,0,0,1,3,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,120,Whakatane Town,1,0,0,1,3,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,121,Burndale United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,122,Matamata,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,123,Porirua City,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,124,Tawa,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,125,Upper Hutt United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,126,Cornwall,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,127,Lynndale,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,128,Massey,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,129,Oratia United,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,130,Rangiora,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,131,Hospital United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,132,Raumati Hearts,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,133,Newlands Paparangi,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,134,Invercargill Old Boys,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,135,Kelston West,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,136,Tararua United,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,137,Riccarton,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,138,University of Canterbury,1,0,0,1,1,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,139,Inglewood,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,140,Marton United,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,141,Naenae,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1977,142,Christchurch High School Old Boys,1,0,0,1,0,14,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,35,Christchurch Rangers,3,2,0,1,14,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,36,Whangarei City,3,2,0,1,8,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,37,Metro FC,3,2,0,1,10,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,38,Manurewa,3,2,0,1,6,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,39,Levin United,3,2,0,1,8,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,40,Ellerslie,3,2,0,1,6,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,41,Masterton,3,2,0,1,6,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,42,Lower Hutt City,3,2,0,1,5,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,43,East Coast Bays,3,2,0,1,5,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,44,Queens Park (Invercargill),2,1,0,1,9,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,45,Nelson Suburbs,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,46,Wellington WMC,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,47,Napier City Rovers,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,48,Brooklyn Northern United,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,49,Western AFC,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,50,Rotorua Suburbs,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,51,Northern Hearts,2,1,0,1,2,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,52,Ngaruawahia United,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1977,53,Claudelands Rovers,2,1,1,0,6,3,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,54,Hungaria,2,1,0,1,8,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,55,Invercargill Thistle,2,1,0,1,7,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,56,North Wellington,2,1,0,1,7,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,57,Point Chevalier,2,1,0,1,5,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,58,Wellington City,2,1,0,1,5,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,59,Christian Youth,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,60,Eden,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,61,Karori Swifts,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,62,Nomads United,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,63,Papanui Suburbs,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,64,Auckland University,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,65,Papakura City,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,66,Shamrock (Christchurch),2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,67,Tauranga City,2,1,0,1,7,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,68,Taupo,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,69,Howick,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,70,Gisborne United,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,71,Kiwi United,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,72,New Plymouth Old Boys,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,73,Linton Army,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,74,Wainuiomata,2,1,0,1,1,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,75,Green Bay-Titirangi,2,1,0,1,2,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,76,Hornby United,2,1,0,1,3,11,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,77,Ngaruawahia Affco United,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,78,Hamilton Wanderers,2,0,1,1,1,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,79,Teachers United,2,0,1,1,3,6,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,80,Opunake,2,0,1,1,3,11,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,81,Dunedin Technical,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,82,Motueka,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,83,Mana United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,84,Blenheim United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,85,Papatoetoe,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,86,Avondale United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,87,Victoria University,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,88,Wellington Marist,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,89,Cashmere Wanderers,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,90,Tikipunga,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,91,Invercargill United,1,0,0,1,1,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,92,Gisborne High School Old Boys,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,93,Adriatic,1,0,0,1,0,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1977,94,Birkenhead United,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,95,Moturoa,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,96,Fraser,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,97,Palmerston North End,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,98,Grey Lynn,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,99,Kaiapoi Town,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,100,Onehunga-Mangere United,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,101,Roslyn-Wakari,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,102,Turangi Wanderers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,103,Glen Carron,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,104,Green Island,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,105,Halswell United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,106,Viard Old Boys,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,107,Waitara,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,108,Central City,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,109,Gisborne Thistle,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,110,Hibiscus Coast,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,111,Island Bay United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,112,Massey University,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,113,Northern United (Northland),1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,114,Te Atatu,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,115,Waitemata City,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,116,Douglas Villa,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,117,Mt Albert-Ponsonby,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,118,Manukau City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,119,Otara Rangers,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,120,Tokoroa,1,0,0,1,3,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,121,Whakatane Town,1,0,0,1,3,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,122,Burndale United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,123,Matamata,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,124,Porirua City,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,125,Tawa,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,126,Upper Hutt United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,127,Cornwall,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,128,Lynndale,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,129,Massey,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,130,Oratia United,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,131,Rangiora,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,132,Hospital United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,133,Raumati Hearts,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,134,Newlands Paparangi,1,0,0,1,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,135,Invercargill Old Boys,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,136,Kelston West,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,137,Tararua United,1,0,0,1,1,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,138,Riccarton,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,139,University of Canterbury,1,0,0,1,1,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,140,Inglewood,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,141,Marton United,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,142,Naenae,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1977,143,Christchurch High School Old Boys,1,0,0,1,0,14,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1978,1,Manurewa,7,7,0,0,24,3,21,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1978,2,Nelson United,5,4,0,1,17,5,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1978,3,Christchurch United,4,3,0,1,11,5,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -1977,9 +1984,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1978,7,Wellington United,3,2,0,1,8,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 1978,8,Stop Out,3,2,0,1,7,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 1978,9,Masterton,5,4,0,1,10,3,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1978,10,Christchurch Rangers,5,4,0,1,9,6,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1978,11,Caversham,4,3,0,1,12,6,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1978,12,Whangarei City,4,3,0,1,14,9,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1978,10,Caversham,4,3,0,1,12,6,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1978,11,Whangarei City,4,3,0,1,14,9,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1978,12,Christchurch Rangers,4,3,0,1,9,6,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1978,13,Lynndale,4,3,0,1,7,8,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1978,14,Nelson Suburbs,5,2,2,1,6,9,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1978,15,Porirua United,4,2,1,1,16,4,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
@@ -1995,123 +2002,124 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1978,25,New Brighton,3,2,0,1,4,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1978,26,Christchurch Technical,3,2,0,1,5,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1978,27,Papakura City,3,2,0,1,7,10,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1978,28,Hamilton AFC,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1978,29,Woolston,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1978,30,North Shore United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1978,31,Waterside,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1978,32,East Coast Bays,4,3,1,0,14,5,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,33,Tawa,3,2,1,0,9,3,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,34,Moturoa,3,2,0,1,10,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,35,Invercargill Thistle,3,2,0,1,11,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,36,Rotorua Suburbs,3,2,0,1,9,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,37,Claudelands Rovers,3,2,0,1,7,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,38,Napier City Rovers,3,2,0,1,8,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,39,Viard Old Boys,3,2,0,1,5,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,40,Miramar Rangers,2,1,1,0,8,0,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,41,Manawatu United,2,1,0,1,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,42,Papanui Suburbs,2,1,0,1,6,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,43,Shamrock (Christchurch),2,1,0,1,6,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,44,Mosgiel,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,45,Takapuna,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,46,Christian Youth,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,47,Mount Roskill,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,48,Northern Hearts,2,1,0,1,1,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,49,Cashmere Wanderers,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,50,Seatoun,2,0,1,1,1,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,51,Eden,2,0,1,1,1,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1978,52,Waitemata City,3,2,0,1,7,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,53,Huntly Thistle,3,2,0,1,10,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,54,Taupo,3,2,0,1,5,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,55,Papatoetoe,3,2,0,1,5,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,56,Auckland University,3,1,1,1,10,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,57,New Plymouth Old Boys,2,1,0,1,10,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,58,Karori Swifts,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,59,Brooklyn Northern United,2,1,0,1,6,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,60,Nomads United,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,61,Douglas Villa,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,62,Tokoroa,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,63,Richmond Athletic,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,64,Tauranga City,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,65,Roslyn-Wakari,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,66,Levin United,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,67,Upper Hutt United,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,68,Point Chevalier,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,69,Central City,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,70,Glen Carron,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,71,Royal George,2,1,0,1,1,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,72,Massey University,2,1,0,1,4,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,73,Avonhead Tavern,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,74,Oratia United,2,1,0,1,1,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,75,Kaikohe Rangers,2,1,0,1,4,10,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,76,Island Bay United,2,1,0,1,5,12,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,77,Porirua City,2,1,0,1,2,11,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,78,Lower Hutt City,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,79,Glenfield Rovers,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,80,Havelock North Wanderers,2,0,1,1,3,5,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,81,Adriatic,2,0,1,1,2,14,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,82,Ellerslie,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,83,Wellington City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,84,Western AFC,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,85,North End United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,86,Queens Park (Invercargill),1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,87,Burndale United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,88,Invercargill Old Boys,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,89,University of Canterbury,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,90,Dunedin Technical,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,91,Hornby United,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1978,92,Cornwall,2,1,0,1,17,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,93,Teachers United,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,94,Manukau City,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,95,Birkenhead United,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,96,Wellington Marist,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,97,Taradale,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,98,Massey,2,0,1,1,2,5,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,99,Raumati Hearts,1,0,0,1,4,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,100,North Wellington,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,101,Dannevirke United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,102,Riccarton,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,103,Tararua United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,104,Marlin Carpets,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,105,Ngaruawahia Affco United,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,106,Feilding United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,107,Gisborne Thistle,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,108,Palmerston North End,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,109,ATG,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,110,Carterton,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,111,Kelston West,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,112,Linton Army,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,113,Newlands Paparangi,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,114,Wellington WMC,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,115,Motueka,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,116,Naenae,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,117,Victoria University,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,118,Christchurch High School Old Boys,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,119,Green Island,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,120,Inglewood,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,121,Northern United (Northland),1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,122,Hungaria,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,123,Mana United,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,124,Wainuiomata,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,125,Fraser,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,126,Green Bay-Titirangi,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,127,Kawerau Town,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,128,Matamata,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,129,Waitara,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,130,Ngongotaha,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,131,Invercargill United,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,132,Eltham,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,133,Opunake,1,0,0,1,0,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1978,134,Howick,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1978,135,Hamilton Wanderers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1978,136,Otara Rangers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1978,137,Thames,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1978,138,Turangi Wanderers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1978,139,Pakuranga Town,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1978,140,Grey Lynn,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1978,141,Hibiscus Coast,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1978,142,Te Atatu,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1978,143,Onehunga-Mangere United,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1978,144,Avondale United,1,0,0,1,0,15,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,28,Courier Rangers,1,1,0,0,0,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1978,29,Hamilton AFC,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1978,30,Woolston,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1978,31,North Shore United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1978,32,Waterside,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1978,33,East Coast Bays,4,3,1,0,14,5,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,34,Tawa,3,2,1,0,9,3,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,35,Moturoa,3,2,0,1,10,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,36,Invercargill Thistle,3,2,0,1,11,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,37,Rotorua Suburbs,3,2,0,1,9,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,38,Claudelands Rovers,3,2,0,1,7,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,39,Napier City Rovers,3,2,0,1,8,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,40,Viard Old Boys,3,2,0,1,5,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,41,Miramar Rangers,2,1,1,0,8,0,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,42,Manawatu United,2,1,0,1,7,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,43,Papanui Suburbs,2,1,0,1,6,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,44,Shamrock (Christchurch),2,1,0,1,6,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,45,Mosgiel,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,46,Takapuna,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,47,Christian Youth,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,48,Mount Roskill,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,49,Northern Hearts,2,1,0,1,1,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,50,Cashmere Wanderers,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,51,Seatoun,2,0,1,1,1,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,52,Eden,2,0,1,1,1,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1978,53,Waitemata City,3,2,0,1,7,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,54,Huntly Thistle,3,2,0,1,10,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,55,Taupo,3,2,0,1,5,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,56,Papatoetoe,3,2,0,1,5,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,57,Auckland University,3,1,1,1,10,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,58,New Plymouth Old Boys,2,1,0,1,10,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,59,Karori Swifts,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,60,Brooklyn Northern United,2,1,0,1,6,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,61,Nomads United,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,62,Douglas Villa,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,63,Tokoroa,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,64,Richmond Athletic,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,65,Tauranga City,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,66,Roslyn-Wakari,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,67,Levin United,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,68,Upper Hutt United,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,69,Point Chevalier,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,70,Central City,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,71,Glen Carron,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,72,Royal George,2,1,0,1,1,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,73,Massey University,2,1,0,1,4,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,74,Avonhead Tavern,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,75,Oratia United,2,1,0,1,1,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,76,Kaikohe Rangers,2,1,0,1,4,10,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,77,Island Bay United,2,1,0,1,5,12,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,78,Porirua City,2,1,0,1,2,11,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,79,Lower Hutt City,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,80,Glenfield Rovers,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,81,Havelock North Wanderers,2,0,1,1,3,5,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,82,Adriatic,2,0,1,1,2,14,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,83,Ellerslie,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,84,Wellington City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,85,Western AFC,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,86,North End United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,87,Queens Park (Invercargill),1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,88,Burndale United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,89,Invercargill Old Boys,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,90,University of Canterbury,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,91,Dunedin Technical,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,92,Hornby United,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1978,93,Cornwall,2,1,0,1,17,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,94,Teachers United,2,1,0,1,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,95,Manukau City,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,96,Birkenhead United,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,97,Wellington Marist,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,98,Taradale,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,99,Massey,2,0,1,1,2,5,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,100,Raumati Hearts,1,0,0,1,4,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,101,North Wellington,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,102,Dannevirke United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,103,Riccarton,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,104,Tararua United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,105,Marlin Carpets,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,106,Ngaruawahia Affco United,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,107,Feilding United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,108,Gisborne Thistle,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,109,Palmerston North End,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,110,ATG,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,111,Carterton,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,112,Kelston West,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,113,Linton Army,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,114,Newlands Paparangi,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,115,Wellington WMC,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,116,Motueka,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,117,Naenae,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,118,Victoria University,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,119,Christchurch High School Old Boys,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,120,Green Island,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,121,Inglewood,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,122,Northern United (Northland),1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,123,Hungaria,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,124,Mana United,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,125,Wainuiomata,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,126,Fraser,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,127,Green Bay-Titirangi,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,128,Kawerau Town,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,129,Matamata,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,130,Waitara,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,131,Ngongotaha,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,132,Invercargill United,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,133,Eltham,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,134,Opunake,1,0,0,1,0,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1978,135,Howick,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,136,Hamilton Wanderers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,137,Otara Rangers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,138,Thames,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,139,Turangi Wanderers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,140,Pakuranga Town,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,141,Grey Lynn,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,142,Hibiscus Coast,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,143,Te Atatu,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,144,Onehunga-Mangere United,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1978,145,Avondale United,1,0,0,1,0,15,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
 1979,1,North Shore United,5,5,0,0,21,7,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1979,2,Mount Wellington,5,4,0,1,14,5,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1979,3,Woolston,6,4,1,1,11,5,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -2138,110 +2146,111 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1979,24,Invercargill Thistle,3,2,0,1,7,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1979,25,Rotorua City,3,2,0,1,7,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1979,26,Hamilton AFC,3,2,0,1,6,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1979,27,Christchurch Rangers,4,2,0,2,3,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1979,27,Christchurch Rangers,3,2,0,1,2,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1979,28,Christchurch Technical,3,2,0,1,5,11,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1979,29,Porirua United,4,2,0,2,3,18,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1979,30,Nelson United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1979,31,Eastern Suburbs,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1979,32,Waitemata City,3,2,1,0,5,1,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,33,Wanganui East Athletic,3,2,0,1,9,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,34,Auckland University,3,2,0,1,9,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,35,North Wellington,3,2,0,1,6,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,36,New Plymouth Old Boys,3,2,0,1,7,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,37,Karori Swifts,3,2,0,1,6,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,38,Ngongotaha,3,2,0,1,5,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,39,Cornwall,3,2,0,1,4,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,40,Naenae,3,2,0,1,2,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,41,Mt Albert-Ponsonby,3,2,0,1,3,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,42,Gisborne City,2,1,1,0,3,1,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,43,Roslyn-Wakari,3,1,1,1,5,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,44,Northern Hearts,3,1,1,1,12,15,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,45,Whangarei City,2,1,0,1,9,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,46,Halswell United,2,1,0,1,4,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,47,Wellington City,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,48,Western AFC,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,49,Papanui Suburbs,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,50,Invercargill Old Boys,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,51,Seatoun,2,1,0,1,1,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1979,52,Burndale United,2,1,1,0,6,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,53,Otara Rangers,2,1,0,1,6,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,54,Douglas Villa,2,1,0,1,10,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,55,Wainuiomata,2,1,0,1,7,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,56,Moturoa,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,57,New Brighton,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,58,Tawa,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,59,Pakuranga Town,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,60,Kiwi United,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,61,Mana United,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,62,Birkenhead United,2,1,0,1,1,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,63,Matamata,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,64,Raumati Hearts,2,1,0,1,1,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,65,Gladstone United,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,66,Waitara,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,67,Invercargill United,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,68,Mount Maunganui,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,69,Richmond Athletic,2,1,0,1,3,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,70,North End United,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,71,Cambridge,2,0,1,1,5,6,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,72,Tararua United,2,0,1,1,3,5,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,73,Ellerslie,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,74,Petone,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,75,Queens Park (Invercargill),1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,76,Brooklyn Northern United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,77,Cashmere Wanderers,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,78,Nomads United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,79,Takapuna,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,80,Metro FC,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,81,Rangiora,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,82,Green Island,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,83,Hastings City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,84,Papakura City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,85,Waterside,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,86,Havelock North Wanderers,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,87,Shamrock (Christchurch),1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,88,Timaru City,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,89,Glenfield Rovers,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,90,Feilding United,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,91,Northern United (Northland),1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1979,92,Feilding United A,1,1,0,0,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,93,Tokoroa,1,0,1,0,4,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,94,Viard Old Boys,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,95,Hornby United,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,96,Inglewood,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,97,Christchurch High School Old Boys,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,98,Dunedin Technical,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,99,Gore Wanderers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,100,Hungaria,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,101,Taupo,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,102,Christian Youth,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,103,Kelston West,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,104,Lower Hutt City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,105,Rotorua Suburbs,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,106,Wellington Marist,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,107,Newlands Paparangi,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,108,Ngaruawahia Affco United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,109,Te Atatu,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,110,Upper Hutt United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,111,Eltham,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,112,Feilding United B,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,113,Green Bay-Titirangi,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,114,Palmerston North End,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,115,Howick,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,116,Dannevirke United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,117,Massey,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,118,Wellington WMC,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,119,Avonhead Tavern,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,120,Central City,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,121,Island Bay United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,122,Clendon United,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,123,Point Chevalier,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,124,Gonville United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,125,Hibiscus Coast,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,126,Grey Lynn,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,127,Arakura,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,128,Ashburton,1,0,0,1,1,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,129,Carterton,1,0,0,1,1,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1979,130,Massey University,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1979,30,Courier Rangers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1979,31,Nelson United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1979,32,Eastern Suburbs,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1979,33,Waitemata City,3,2,1,0,5,1,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,34,Wanganui East Athletic,3,2,0,1,9,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,35,Auckland University,3,2,0,1,9,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,36,North Wellington,3,2,0,1,6,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,37,New Plymouth Old Boys,3,2,0,1,7,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,38,Karori Swifts,3,2,0,1,6,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,39,Ngongotaha,3,2,0,1,5,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,40,Cornwall,3,2,0,1,4,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,41,Naenae,3,2,0,1,2,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,42,Mt Albert-Ponsonby,3,2,0,1,3,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,43,Gisborne City,2,1,1,0,3,1,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,44,Roslyn-Wakari,3,1,1,1,5,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,45,Northern Hearts,3,1,1,1,12,15,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,46,Whangarei City,2,1,0,1,9,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,47,Halswell United,2,1,0,1,4,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,48,Wellington City,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,49,Western AFC,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,50,Papanui Suburbs,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,51,Invercargill Old Boys,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,52,Seatoun,2,1,0,1,1,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1979,53,Burndale United,2,1,1,0,6,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,54,Otara Rangers,2,1,0,1,6,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,55,Douglas Villa,2,1,0,1,10,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,56,Wainuiomata,2,1,0,1,7,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,57,Moturoa,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,58,New Brighton,2,1,0,1,5,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,59,Tawa,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,60,Pakuranga Town,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,61,Kiwi United,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,62,Mana United,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,63,Birkenhead United,2,1,0,1,1,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,64,Matamata,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,65,Raumati Hearts,2,1,0,1,1,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,66,Gladstone United,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,67,Waitara,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,68,Invercargill United,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,69,Mount Maunganui,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,70,Richmond Athletic,2,1,0,1,3,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,71,North End United,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,72,Cambridge,2,0,1,1,5,6,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,73,Tararua United,2,0,1,1,3,5,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,74,Ellerslie,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,75,Petone,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,76,Queens Park (Invercargill),1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,77,Brooklyn Northern United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,78,Cashmere Wanderers,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,79,Nomads United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,80,Takapuna,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,81,Metro FC,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,82,Rangiora,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,83,Green Island,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,84,Hastings City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,85,Papakura City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,86,Waterside,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,87,Havelock North Wanderers,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,88,Shamrock (Christchurch),1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,89,Timaru City,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,90,Glenfield Rovers,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,91,Feilding United,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,92,Northern United (Northland),1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1979,93,Feilding United A,1,1,0,0,4,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,94,Tokoroa,1,0,1,0,4,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,95,Viard Old Boys,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,96,Hornby United,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,97,Inglewood,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,98,Christchurch High School Old Boys,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,99,Dunedin Technical,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,100,Gore Wanderers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,101,Hungaria,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,102,Taupo,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,103,Christian Youth,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,104,Kelston West,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,105,Lower Hutt City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,106,Rotorua Suburbs,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,107,Wellington Marist,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,108,Newlands Paparangi,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,109,Ngaruawahia Affco United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,110,Te Atatu,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,111,Upper Hutt United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,112,Eltham,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,113,Feilding United B,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,114,Green Bay-Titirangi,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,115,Palmerston North End,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,116,Howick,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,117,Dannevirke United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,118,Massey,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,119,Wellington WMC,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,120,Avonhead Tavern,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,121,Central City,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,122,Island Bay United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,123,Clendon United,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,124,Point Chevalier,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,125,Gonville United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,126,Hibiscus Coast,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,127,Grey Lynn,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,128,Arakura,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,129,Ashburton,1,0,0,1,1,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,130,Carterton,1,0,0,1,1,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1979,131,Massey University,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
 1980,1,Mount Wellington,5,5,0,0,12,1,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1980,2,Dunedin City,5,4,0,1,17,5,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1980,3,Takapuna,6,5,0,1,15,3,15,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -2270,114 +2279,115 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1980,26,Woolston,3,2,0,1,6,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1980,27,Stokes Valley,3,2,0,1,7,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1980,28,Mount Roskill,3,2,0,1,5,2,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1980,29,Christchurch Rangers,4,2,0,2,6,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1980,29,Courier Rangers,3,2,0,1,5,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1980,30,Wanganui East Athletic,3,1,1,1,6,7,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1980,31,North Shore United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1980,32,Rotorua City,3,2,1,0,7,2,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,33,Clendon United,3,2,0,1,12,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,34,Kiwi United,3,2,0,1,11,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,35,Viard Old Boys,3,2,0,1,11,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,36,Queens Park (Invercargill),3,2,0,1,9,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,37,Green Bay-Titirangi,3,2,0,1,5,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,38,Glenfield Rovers,3,2,0,1,7,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,39,Waitara,3,2,0,1,5,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,40,Tawa,2,1,1,0,5,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,41,Mt Albert-Ponsonby,3,1,1,1,5,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,42,Napier City Rovers,2,1,0,1,10,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,43,Shamrock (Christchurch),2,1,0,1,7,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,44,Halswell United,2,1,0,1,3,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,45,Miramar Rangers,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,46,Christchurch Technical,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,47,Ellerslie,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,48,North End United,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,49,East Coast Bays,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,50,Waterside,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,51,Wellington WMC,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1980,52,Glen Carron,2,1,0,1,8,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,53,Auckland University,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,54,Seatoun,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,55,Oamaru,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,56,Kelston West,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,57,North Wellington,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,58,Nomads United,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,59,Pakuranga Town,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,60,Brooklyn Northern United,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,61,Tikipunga,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,62,Victoria University,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,63,Invercargill United,2,1,0,1,1,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,64,Rotorua Suburbs,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,65,Lower Hutt City,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,66,Raumati Hearts,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,67,Huntly Thistle,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,68,Manukau City,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,69,Eden,2,1,0,1,1,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,70,Christchurch High School Old Boys,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,71,Mangere Town,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,72,Wainuiomata,2,1,0,1,5,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,73,Havelock North Wanderers,2,1,0,1,2,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,74,Whangarei Wanderers,2,1,0,1,2,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,75,University of Canterbury,2,1,0,1,3,13,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,76,Carterton,2,1,0,1,2,13,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,77,Waitemata City,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,78,Mosgiel,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,79,Petone,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,80,Caversham,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,81,Massey University,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,82,Metro FC,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,83,Papakura City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,84,New Plymouth Old Boys,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,85,Green Island,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,86,Central City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,87,Feilding United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,88,Eastern Suburbs,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,89,New Brighton,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,90,Western AFC,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,91,Palmerston North End,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1980,92,Burndale United,2,1,1,0,5,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,93,Kawerau Town,2,1,0,1,8,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,94,Franklin High School Old Boys,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,95,Porirua City,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,96,Island Bay United,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,97,Albany Wairau United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,98,Burnham Camp,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,99,Douglas Villa,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,100,Kaikohe Rangers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,101,Karori Swifts,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,102,Lynndale,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,103,Matamata,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,104,Mount Maunganui,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,105,Newlands Paparangi,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,106,Papatoetoe,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,107,Te Atatu,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,108,Waikato Unicol,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,109,Birkenhead United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,110,Gisborne Thistle,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,111,Massey,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,112,Northern United (Northland),1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,113,Waihopai,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,114,Grey Lynn,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,115,Naenae,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,116,Avonhead Tavern,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,117,Hornby United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,118,New Plymouth United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,119,Arakura,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,120,Temuka United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,121,Waiuku Steel,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,122,Christian Youth,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,123,Roslyn-Wakari,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,124,Timaru City,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,125,Invercargill Old Boys,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,126,Howick,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,127,Thames,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,128,Dannevirke United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,129,Gore Wanderers,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,130,Hibiscus Coast,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,131,Tararua United,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,132,Marton United,1,0,0,1,2,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,133,Wellington Marist,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1980,134,Riccarton,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1980,135,Marist Whangarei,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1980,136,Taupo,1,0,0,1,3,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1980,32,Christchurch Rangers,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1980,33,Rotorua City,3,2,1,0,7,2,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,34,Clendon United,3,2,0,1,12,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,35,Kiwi United,3,2,0,1,11,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,36,Viard Old Boys,3,2,0,1,11,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,37,Queens Park (Invercargill),3,2,0,1,9,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,38,Green Bay-Titirangi,3,2,0,1,5,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,39,Glenfield Rovers,3,2,0,1,7,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,40,Waitara,3,2,0,1,5,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,41,Tawa,2,1,1,0,5,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,42,Mt Albert-Ponsonby,3,1,1,1,5,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,43,Napier City Rovers,2,1,0,1,10,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,44,Shamrock (Christchurch),2,1,0,1,7,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,45,Halswell United,2,1,0,1,3,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,46,Miramar Rangers,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,47,Christchurch Technical,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,48,Ellerslie,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,49,North End United,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,50,East Coast Bays,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,51,Waterside,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,52,Wellington WMC,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1980,53,Glen Carron,2,1,0,1,8,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,54,Auckland University,2,1,0,1,7,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,55,Seatoun,2,1,0,1,6,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,56,Oamaru,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,57,Kelston West,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,58,North Wellington,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,59,Nomads United,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,60,Pakuranga Town,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,61,Brooklyn Northern United,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,62,Tikipunga,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,63,Victoria University,2,1,0,1,2,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,64,Invercargill United,2,1,0,1,1,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,65,Rotorua Suburbs,2,1,0,1,5,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,66,Lower Hutt City,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,67,Raumati Hearts,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,68,Huntly Thistle,2,1,0,1,3,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,69,Manukau City,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,70,Eden,2,1,0,1,1,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,71,Christchurch High School Old Boys,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,72,Mangere Town,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,73,Wainuiomata,2,1,0,1,5,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,74,Havelock North Wanderers,2,1,0,1,2,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,75,Whangarei Wanderers,2,1,0,1,2,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,76,University of Canterbury,2,1,0,1,3,13,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,77,Carterton,2,1,0,1,2,13,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,78,Waitemata City,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,79,Mosgiel,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,80,Petone,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,81,Caversham,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,82,Massey University,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,83,Metro FC,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,84,Papakura City,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,85,New Plymouth Old Boys,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,86,Green Island,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,87,Central City,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,88,Feilding United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,89,Eastern Suburbs,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,90,New Brighton,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,91,Western AFC,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,92,Palmerston North End,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1980,93,Burndale United,2,1,1,0,5,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,94,Kawerau Town,2,1,0,1,8,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,95,Franklin High School Old Boys,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,96,Porirua City,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,97,Island Bay United,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,98,Albany Wairau United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,99,Burnham Camp,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,100,Douglas Villa,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,101,Kaikohe Rangers,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,102,Karori Swifts,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,103,Lynndale,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,104,Matamata,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,105,Mount Maunganui,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,106,Newlands Paparangi,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,107,Papatoetoe,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,108,Te Atatu,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,109,Waikato Unicol,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,110,Birkenhead United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,111,Gisborne Thistle,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,112,Massey,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,113,Northern United (Northland),1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,114,Waihopai,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,115,Grey Lynn,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,116,Naenae,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,117,Avonhead Tavern,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,118,Hornby United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,119,New Plymouth United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,120,Arakura,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,121,Temuka United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,122,Waiuku Steel,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,123,Christian Youth,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,124,Roslyn-Wakari,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,125,Timaru City,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,126,Invercargill Old Boys,1,0,0,1,2,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,127,Howick,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,128,Thames,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,129,Dannevirke United,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,130,Gore Wanderers,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,131,Hibiscus Coast,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,132,Tararua United,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,133,Marton United,1,0,0,1,2,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,134,Wellington Marist,1,0,0,1,0,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1980,135,Riccarton,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1980,136,Marist Whangarei,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1980,137,Taupo,1,0,0,1,3,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
 1981,1,Dunedin City,5,5,0,0,15,3,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1981,2,Mount Wellington,5,4,0,1,13,8,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1981,3,Stop Out,6,4,1,1,13,7,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -2391,9 +2401,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1981,11,Ellerslie,4,3,0,1,13,5,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1981,12,Manawatu United,4,3,0,1,9,4,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1981,13,Wellington City,4,3,0,1,8,4,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1981,14,Christchurch Rangers,4,1,1,2,4,14,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1981,15,Woolston,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
-1981,16,Manurewa,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1981,14,Woolston,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1981,15,Manurewa,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
+1981,16,Christchurch Rangers,2,0,1,1,0,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 5ª fase
 1981,17,Green Island,5,4,1,0,13,2,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1981,18,Lower Hutt City,4,3,0,1,9,5,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1981,19,Birkenhead United,4,3,0,1,8,4,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
@@ -2428,79 +2438,80 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1981,48,Tawa,2,1,0,1,1,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1981,49,Taradale,2,1,0,1,9,12,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1981,50,Thames,2,1,0,1,2,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1981,51,Newlands Paparangi,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1981,52,Nomads United,3,2,0,1,9,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,53,Christchurch High School Old Boys,3,2,0,1,9,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,54,Huntly Thistle,2,1,0,1,7,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,55,Naenae,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,56,Rotorua Suburbs,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,57,Mana United,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,58,Invercargill Old Boys,2,1,0,1,7,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,59,Raumati Hearts,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,60,Manukau City,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,61,Otara Rangers,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,62,Te Atatu,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,63,Viard Old Boys,2,1,0,1,6,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,64,Claudelands Rovers,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,65,Glenfield Rovers,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,66,Cornwall,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,67,Point Chevalier,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,68,Eden,2,1,0,1,1,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,69,Wellington Marist,2,1,0,1,5,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,70,Waihopai,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,71,Albany Wairau United,2,1,0,1,3,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,72,Massey University,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,73,Taupo,2,0,1,1,3,9,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,74,Petone,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,75,Christian Youth,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,76,Brooklyn Northern United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,77,Halswell United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,78,Kiwi United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,79,Victoria University,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,80,Dannevirke United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,81,Eastern Suburbs,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,82,North End United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,83,Christchurch Technical,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,84,Douglas Villa,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,85,Mosgiel,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,86,Gisborne Thistle,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,87,Palmerston North End,1,0,0,1,4,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,88,Feilding United,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,89,Metro FC,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,90,Central Hawkes Bay,1,0,0,1,2,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1981,91,Burndale United,2,1,0,1,6,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,92,Mount Maunganui,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,93,Seatoun,1,0,0,1,4,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,94,Queens Park (Invercargill),1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,95,Gore Wanderers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,96,Teachers United,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,97,Clendon United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,98,Green Bay-Titirangi,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,99,Hibiscus Coast,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,100,Lynndale,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,101,North Wellington,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,102,Onehunga-Mangere United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,103,Oratia United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,104,Red Sox,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,105,Tararua United,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,106,Wainuiomata,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,107,Kawerau Town,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,108,Pakuranga Town,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,109,Tokoroa,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,110,Upper Hutt United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,111,Wellington WMC,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,112,Invercargill United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,113,Matamata,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,114,Porirua City,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,115,Waiuku Steel,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,116,Cambridge,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,117,Rangiora,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,118,Oamaru,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,119,Karori Swifts,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1981,120,Kaiapoi Town,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1981,121,Hornby United,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1981,122,Roslyn-Wakari,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
-1981,123,Riccarton,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1981,51,Courier Rangers,2,1,0,1,4,10,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1981,52,Newlands Paparangi,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1981,53,Nomads United,3,2,0,1,9,4,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,54,Christchurch High School Old Boys,3,2,0,1,9,7,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,55,Huntly Thistle,2,1,0,1,7,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,56,Naenae,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,57,Rotorua Suburbs,2,1,0,1,4,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,58,Mana United,2,1,0,1,3,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,59,Invercargill Old Boys,2,1,0,1,7,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,60,Raumati Hearts,2,1,0,1,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,61,Manukau City,2,1,0,1,5,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,62,Otara Rangers,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,63,Te Atatu,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,64,Viard Old Boys,2,1,0,1,6,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,65,Claudelands Rovers,2,1,0,1,2,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,66,Glenfield Rovers,2,1,0,1,3,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,67,Cornwall,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,68,Point Chevalier,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,69,Eden,2,1,0,1,1,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,70,Wellington Marist,2,1,0,1,5,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,71,Waihopai,2,1,0,1,3,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,72,Albany Wairau United,2,1,0,1,3,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,73,Massey University,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,74,Taupo,2,0,1,1,3,9,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,75,Petone,1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,76,Christian Youth,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,77,Brooklyn Northern United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,78,Halswell United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,79,Kiwi United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,80,Victoria University,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,81,Dannevirke United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,82,Eastern Suburbs,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,83,North End United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,84,Christchurch Technical,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,85,Douglas Villa,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,86,Mosgiel,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,87,Gisborne Thistle,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,88,Palmerston North End,1,0,0,1,4,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,89,Feilding United,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,90,Metro FC,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,91,Central Hawkes Bay,1,0,0,1,2,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1981,92,Burndale United,2,1,0,1,6,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,93,Mount Maunganui,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,94,Seatoun,1,0,0,1,4,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,95,Queens Park (Invercargill),1,0,0,1,3,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,96,Gore Wanderers,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,97,Teachers United,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,98,Clendon United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,99,Green Bay-Titirangi,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,100,Hibiscus Coast,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,101,Lynndale,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,102,North Wellington,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,103,Onehunga-Mangere United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,104,Oratia United,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,105,Red Sox,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,106,Tararua United,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,107,Wainuiomata,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,108,Kawerau Town,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,109,Pakuranga Town,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,110,Tokoroa,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,111,Upper Hutt United,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,112,Wellington WMC,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,113,Invercargill United,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,114,Matamata,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,115,Porirua City,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,116,Waiuku Steel,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,117,Cambridge,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,118,Rangiora,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,119,Oamaru,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,120,Karori Swifts,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1981,121,Kaiapoi Town,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1981,122,Hornby United,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1981,123,Roslyn-Wakari,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
+1981,124,Riccarton,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar
 1982,1,Mount Wellington,5,5,0,0,10,3,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1982,2,Miramar Rangers,5,4,0,1,7,4,12,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1982,3,Christchurch United,4,3,0,1,18,4,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal

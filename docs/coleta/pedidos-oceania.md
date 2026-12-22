@@ -902,3 +902,12 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
    do quadro de honra); o Courier Rangers na nzl-1 e na nzl-copa.
 8. **Próxima competição:** decidir com o Guilherme as partes 2 a 4 da `nzl-2` (1993-2003, 2004/05-2020/21, 2021-2026), ou
    passar ao 2º nível das Ilhas Salomão (`sol-2`), com pesquisa e escopo antes.
+
+## Correção — Courier Rangers (nzl-1 e nzl-copa) — 22/12/2026
+
+Por ordem do Guilherme: o "Courier Rangers" de Auckland (Otahuhu; campeão da Northern League de 1977, NSL de 1978 e
+1979) deixa de ser o Christchurch Rangers e vira um clube à parte, "Courier Rangers" (Auckland). Muda na `nzl-1` (os jogos
+da NSL de 1978-1979) e na `nzl-copa` (1968 e 1972-1981, quando os dois jogaram a mesma copa e o "Christchurch Rangers"
+somava os jogos dos dois). Regra em `coleta/nzl-1/clubes_nzl.py`. Testes de carga: `nzl-1: 55 edições, 7481 jogos, 1
+clubes novos -> OK`; `nzl-copa: 98 edições, 8360 jogos, 1 clubes novos -> OK`. **Pedido ao agente 1:** recarregar a
+`nzl-1` e a `nzl-copa` (o Christchurch Rangers perde os jogos de 1978-1979 na NSL e os do Courier Rangers na copa).

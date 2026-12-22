@@ -15,7 +15,8 @@ Decisões (1923-1964):
   = Invercargill Brigadiers; Navy = Royal Navy (Auckland); Pukemiro Junction Athletic = Pukemiro Junction;
 - separados: Tramways, Manurewa e Tramurewa (a fusão dos dois, 1931-1932); Ponsonby e Mt Albert-Ponsonby (fusão de
   1970); Hospital e Western Suburbs; Swifts (= Karori Swifts) e
-  Waterside Karori (a fusão de 1988); Diamond e Wellington United; Brooklyn e Institute Old Boys;
+  Waterside Karori (a fusão de 1988); Diamond e Wellington United; Courier Rangers (Auckland, Northern League) e
+  Christchurch Rangers (Southern League: jogam a mesma copa nos mesmos anos; pela regra da nzl-1, corrigida em 22/12/2026); Brooklyn e Institute Old Boys;
   Pukemiro e Pukemiro Junction; Millerton All Blacks e Millerton Thistle; Oamaru e Oamaru Rangers; Cobden e
   Cobden-Greymouth; Belmont e North Shore United; Waterside (Wellington) e Waterside Canterbury; Huntly e Huntly Thistle
   (jogam um contra o outro em 1928; o finalista da ilha Norte de 1923 é o Huntly pela Wikipédia, que cita os jornais, e

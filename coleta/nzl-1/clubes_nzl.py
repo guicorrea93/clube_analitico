@@ -7,8 +7,11 @@ Decisões (critério: o mesmo clube com outro nome é um clube só; fusão ou fr
   contagem de títulos da RSSSF ("Wellington United 3", com 1976 e 1981);
 - University-Mount Wellington (fusão do Mount Wellington com a Auckland University em 2000) entra como Mount Wellington, como
   na contagem da RSSSF ("Uni - Mt Wellington 6, includes Mt Wellington");
-- Trans Tours United (1977) é o Christchurch United com nome de patrocinador; Courier Rangers (1978-1979) é o Rangers de
-  Christchurch ("Christchurch Rangers", porque "Rangers" é o da Escócia);
+- Trans Tours United (1977) é o Christchurch United com nome de patrocinador; o "Rangers" da RSSSF é o de Christchurch
+  ("Christchurch Rangers", porque "Rangers" é o da Escócia); o Courier Rangers (1978-1979) é outro clube, o de Auckland
+  (Otahuhu; campeão da Northern League de 1977, "Courier Rangers [aka Otahuhu Courier]" na RSSSF de 1979), que jogava
+  a Northern League enquanto o Christchurch Rangers jogava a Southern (corrigido em 22/12/2026, por ordem do Guilherme;
+  antes os dois eram um clube só);
 - Otago United (2004-2012) mudou de nome para Southern United em 2013: um clube só, "Southern United";
 - Waikato FC (2004-2013), WaiBOP United (2014-2015) e Hamilton Wanderers (2016 em diante) são franquias diferentes, uma no
   lugar da outra: três clubes;
@@ -50,6 +53,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Central United": ("Auckland", "Auckland"),
     "Christchurch City": ("Christchurch", "Canterbury"),
     "Christchurch Rangers": ("Christchurch", "Canterbury"),
+    "Courier Rangers": ("Auckland", "Auckland"),
     "Christchurch Technical": ("Christchurch", "Canterbury"),
     "Christchurch United": ("Christchurch", "Canterbury"),
     "Coastal Spirit": ("Christchurch", "Canterbury"),
@@ -152,7 +156,8 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"^christchurch( c| city)?$", "Christchurch City", 2000, 2001),
     (r"^christchurch t(ech(nical)?)?$", "Christchurch Technical", 1990, 2013),
     (r"^(christchurch (utd|united|u)|tt christchurch u|trans tours united)$", "Christchurch United", 1970, 2100),
-    (r"^(courier rangers|rangers)$", "Christchurch Rangers", 1970, 1999),
+    (r"^courier rangers$", "Courier Rangers", 1970, 1999),   # o de Auckland (Otahuhu), não o de Christchurch
+    (r"^rangers$", "Christchurch Rangers", 1970, 1999),
     (r"^dunedin( t| tech| technical)?$", "Dunedin Technical", 1990, 2019),
     (r"^dunedin technical$", "Dunedin Technical", 1970, 2100),
     (r"^dunedin city$", "Dunedin City", 1970, 2019),
