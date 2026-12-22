@@ -1,0 +1,16 @@
+{
+ "slug": "irq-1",
+ "nome": "Campeonato Iraquiano",
+ "nome_curto": "Iraquiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "IRQ",
+ "pais_nome": "Iraque",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Iraquiano",
+ "menu_painel": "Iraque · 1ª divisão",
+ "do_painel": "do Campeonato Iraquiano",
+ "o_painel": "o Campeonato Iraquiano",
+ "observacao": "liga nacional desde 1974/75 (Iraqi National League, Iraqi Premier League e, desde 2023/24, Iraq Stars League); a liga de Bagdá (1948 a 1973) não entra"
+}

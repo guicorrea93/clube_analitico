@@ -1,0 +1,106 @@
+"""Escreve o relatório da coleta (docs/coleta/irq-1.md) a partir do pacote e de data/coleta/irq-1/conferencia_detalhe.json.
+
+Uso: python coleta/irq-1/relatorio.py   (rode depois do importar.py)
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+RAIZ = AQUI.parent.parent
+PACOTE = RAIZ / "data" / "coleta" / "irq-1" / "pacote"
+ARQ = RAIZ / "docs" / "coleta" / "irq-1.md"
+
+CABECALHO = """# Campeonato Iraquiano (1ª divisão) — coleta de dados
+
+Gerado por `python coleta/irq-1/relatorio.py` depois do `importar.py`. Pacote em `data/coleta/irq-1/pacote/`.
+
+**Edições:** {n_ed}. Parte 1 do escopo aprovado pelo Guilherme em 22/12/2026 (opção A: a liga nacional, de 1974/75 a
+2025/26, criada em 18/08/1974, em duas partes): as temporadas de tabela única. A parte 2 traz as 12 temporadas em fases
+(grupos regionais e fase final): 1988/89, 2000/01, 2003/04 a 2010/11, 2014/15 e 2015/16. Campeão: a lista da RSSSF
+(`iraqchamp.html`); vice: o 2º da tabela. Sem campeão (abandonadas): 1984/85, 2002/03, 2013/14, 2019/20 e "2020" (a
+temporada curta de janeiro a junho de 2020), com a tabela no momento do abandono. Títulos (parte 1): {titulos}.
+
+**Fora do pacote:** a liga de Bagdá (1948 a 1973) e a liga dos institutos de 1973/74, a copa, a supercopa, o Umm
+Al-Maarik e os torneios, a 2ª divisão, as ligas do Curdistão e a repescagem.
+
+**Fontes:** RSSSF (`data/coleta/irq-1/rsssf/`, pasta `tablesi/`: uma página por temporada, com a tabela, as rodadas e,
+em muitos anos, a tabela de confrontos, a matriz de resultados lida em `ler_rsssf._cruzada`, por coluna; autores dos gols
+em parte); ogol (competição "liga-iraquiana", jogos de 2018/19 em diante, `data/coleta/irq-1/ogol/` e
+`data/cache/ogol-irq-1/`); Wikipédia em inglês (artigos das temporadas, quase todos com a tabela e a matriz de
+resultados, e os artigos dos clubes, em `data/coleta/irq-1/wikipedia/`).
+
+**Clubes:** {n_cl}, todos do Iraque. Nome atual (ou o último), na grafia da Wikipédia em inglês, sem "SC"/"FC".
+Identidade pela regra D-29 a, pelos artigos dos clubes e pelas notas da RSSSF (motivos no `coleta/irq-1/clubes_irq.py`):
+Al-Quwa Al-Jawiya = Al-Tayaran; Al-Talaba = Al-Jami'a; Amanat Baghdad = Al-Amana = Al-Baladiyat = o "Nadi Baghdad" da
+RSSSF; Al-Tijara = Al-Iktisad; Kirkuk = Wahid Huzairan; separados: Al-Rasheed (1983-1990) ≠ Al-Karkh (ficou com a vaga),
+Al-Kahrabaa ≠ Al-Sina'at Al-Kahrabaiya, Naft Maysan ≠ Maysan, Babil ≠ Al-Hilla. Homônimos com a cidade: Al-Shabab de
+Baghdad e Al-Ittihad de Basra (há os da Arábia Saudita).
+
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora. Jogos: a
+RSSSF quando tem todos (as rodadas, com a data, e a tabela de confrontos, sem a data, juntas: o mesmo mando e o mesmo
+placar é o mesmo jogo; o mando e o placar invertidos corrigem o mando da lista; o resto da tabela de confrontos entra sem a
+data); o ogol em 2025/26; a matriz da Wikipédia em 1979/80, 1989/90 e 2011/12 (sem jogos na RSSSF nem no ogol), sem a
+data. Onde a lista da RSSSF não diz o mando (1974/75, 1975/76, 1981/82...), o mando pela matriz da Wikipédia. A data do
+ogol quando a da RSSSF põe um clube em dois jogos no dia. Correções com prova em `coleta/irq-1/explicacoes.py`.
+Classificação: a tabela final da RSSSF, com o campeão em cima; os excluídos no meio da temporada (1990/91) no fim.
+Pontos por vitória tirados da tabela (2 até 1993/94, menos 1984/85; 3 depois; 1994/95 com bônus). Rebaixado: o marcado na
+tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+
+**Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares da
+RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia (fora 1986/87 e 1992/93, com mais de dois jogos por
+par).
+
+**Edições sem jogos:** {sem_jogos}.
+
+**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+"""
+
+
+def ler(nome: str) -> list[dict]:
+    with (PACOTE / f"{nome}.csv").open(encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    ed, part, gols, clubes, conf, art = (ler(n) for n in ("edicoes", "partidas", "gols", "clubes", "conferencia", "artilheiros"))
+    det = {x["temporada"]: x for x in json.loads((PACOTE.parent / "conferencia_detalhe.json").read_text(encoding="utf-8"))}
+    por = Counter(p["temporada"] for p in part)
+    sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
+    tit = Counter(e["campeao"] for e in ed if e["campeao"])
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+                            titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
+                            sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
+           "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]
+    cf = {c["temporada"]: c for c in conf}
+    for e in ed:
+        t = e["temporada"]
+        out.append(f"| {t} | {e['num_clubes']} | {cf[t]['jogos']} | {cf[t]['gols']} | {cf[t]['gols_com_autor']} | "
+                   f"{det[t]['fonte_jogos']} | {e['campeao'] or '—'}{' e ' + e['co_campeao'] if e.get('co_campeao') else ''} | {e['vice'] or '—'} |")
+    out += ["", "## Conferência e observações, edição a edição", ""]
+    arts = {}
+    for a in art:
+        arts.setdefault(a["temporada"], []).append(a)
+    for e in ed:
+        t = e["temporada"]
+        d = det[t]
+        linhas = [f"### {t}", "", f"- Formato: {d['formato']}.", f"- Jogos: {d['fonte_jogos']}."]
+        linhas += [f"- {o.rstrip('.')}." for o in d["obs"]]
+        for fonte, (ok, dif) in d["conf"].items():
+            linhas.append(f"- {fonte}: {ok} placares iguais, {dif} diferentes.")
+        if d["difs"]:
+            linhas.append("- Diferenças: " + "; ".join(d["difs"]) + ".")
+        if t in arts:
+            linhas.append("- Artilheiro: " + "; ".join(f"{a['jogador']} ({a['clube']}), {a['gols']}" for a in arts[t]) + ".")
+        out += linhas + [""]
+    ARQ.write_text("\n".join(out), encoding="utf-8")
+    print("relatório:", ARQ)
+
+
+if __name__ == "__main__":
+    main()

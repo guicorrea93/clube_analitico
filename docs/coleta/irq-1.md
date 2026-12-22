@@ -1,0 +1,437 @@
+# Campeonato Iraquiano (1ª divisão) — coleta de dados
+
+Gerado por `python coleta/irq-1/relatorio.py` depois do `importar.py`. Pacote em `data/coleta/irq-1/pacote/`.
+
+**Edições:** 41. Parte 1 do escopo aprovado pelo Guilherme em 22/12/2026 (opção A: a liga nacional, de 1974/75 a
+2025/26, criada em 18/08/1974, em duas partes): as temporadas de tabela única. A parte 2 traz as 12 temporadas em fases
+(grupos regionais e fase final): 1988/89, 2000/01, 2003/04 a 2010/11, 2014/15 e 2015/16. Campeão: a lista da RSSSF
+(`iraqchamp.html`); vice: o 2º da tabela. Sem campeão (abandonadas): 1984/85, 2002/03, 2013/14, 2019/20 e "2020" (a
+temporada curta de janeiro a junho de 2020), com a tabela no momento do abandono. Títulos (parte 1): Al-Zawraa 10, Al-Shorta 8, Al-Quwa Al-Jawiya 7, Al-Talaba 5, Al-Rasheed 2, Al-Minaa 1, Salahaddin 1, Al-Jaish 1, Erbil 1.
+
+**Fora do pacote:** a liga de Bagdá (1948 a 1973) e a liga dos institutos de 1973/74, a copa, a supercopa, o Umm
+Al-Maarik e os torneios, a 2ª divisão, as ligas do Curdistão e a repescagem.
+
+**Fontes:** RSSSF (`data/coleta/irq-1/rsssf/`, pasta `tablesi/`: uma página por temporada, com a tabela, as rodadas e,
+em muitos anos, a tabela de confrontos, a matriz de resultados lida em `ler_rsssf._cruzada`, por coluna; autores dos gols
+em parte); ogol (competição "liga-iraquiana", jogos de 2018/19 em diante, `data/coleta/irq-1/ogol/` e
+`data/cache/ogol-irq-1/`); Wikipédia em inglês (artigos das temporadas, quase todos com a tabela e a matriz de
+resultados, e os artigos dos clubes, em `data/coleta/irq-1/wikipedia/`).
+
+**Clubes:** 64, todos do Iraque. Nome atual (ou o último), na grafia da Wikipédia em inglês, sem "SC"/"FC".
+Identidade pela regra D-29 a, pelos artigos dos clubes e pelas notas da RSSSF (motivos no `coleta/irq-1/clubes_irq.py`):
+Al-Quwa Al-Jawiya = Al-Tayaran; Al-Talaba = Al-Jami'a; Amanat Baghdad = Al-Amana = Al-Baladiyat = o "Nadi Baghdad" da
+RSSSF; Al-Tijara = Al-Iktisad; Kirkuk = Wahid Huzairan; separados: Al-Rasheed (1983-1990) ≠ Al-Karkh (ficou com a vaga),
+Al-Kahrabaa ≠ Al-Sina'at Al-Kahrabaiya, Naft Maysan ≠ Maysan, Babil ≠ Al-Hilla. Homônimos com a cidade: Al-Shabab de
+Baghdad e Al-Ittihad de Basra (há os da Arábia Saudita).
+
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora. Jogos: a
+RSSSF quando tem todos (as rodadas, com a data, e a tabela de confrontos, sem a data, juntas: o mesmo mando e o mesmo
+placar é o mesmo jogo; o mando e o placar invertidos corrigem o mando da lista; o resto da tabela de confrontos entra sem a
+data); o ogol em 2025/26; a matriz da Wikipédia em 1979/80, 1989/90 e 2011/12 (sem jogos na RSSSF nem no ogol), sem a
+data. Onde a lista da RSSSF não diz o mando (1974/75, 1975/76, 1981/82...), o mando pela matriz da Wikipédia. A data do
+ogol quando a da RSSSF põe um clube em dois jogos no dia. Correções com prova em `coleta/irq-1/explicacoes.py`.
+Classificação: a tabela final da RSSSF, com o campeão em cima; os excluídos no meio da temporada (1990/91) no fim.
+Pontos por vitória tirados da tabela (2 até 1993/94, menos 1984/85; 3 depois; 1994/95 com bônus). Rebaixado: o marcado na
+tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+
+**Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares da
+RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia (fora 1986/87 e 1992/93, com mais de dois jogos por
+par).
+
+**Edições sem jogos:** 0 ().
+
+**Resumo:** 11053 jogos, 1514 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+
+| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
+|---|---|---|---|---|---|---|---|
+| 1974/75 | 10 | 90 | 242 | 0 | RSSSF | Al-Quwa Al-Jawiya | Al-Naqil |
+| 1975/76 | 13 | 156 | 337 | 0 | RSSSF | Al-Zawraa | Al-Quwa Al-Jawiya |
+| 1976/77 | 12 | 66 | 133 | 0 | RSSSF | Al-Zawraa | Al-Talaba |
+| 1977/78 | 14 | 90 | 191 | 0 | RSSSF | Al-Minaa | Al-Zawraa |
+| 1978/79 | 13 | 78 | 172 | 0 | RSSSF | Al-Zawraa | Al-Shorta |
+| 1979/80 | 12 | 118 | 247 | 0 | Wikipédia | Al-Shorta | Al-Zawraa |
+| 1980/81 | 12 | 66 | 144 | 0 | RSSSF | Al-Talaba | Al-Shorta |
+| 1981/82 | 12 | 132 | 297 | 4 | RSSSF | Al-Talaba | Al-Quwa Al-Jawiya |
+| 1982/83 | 12 | 132 | 269 | 13 | RSSSF | Salahaddin | Al-Talaba |
+| 1983/84 | 13 | 156 | 322 | 0 | RSSSF | Al-Jaish | Al-Talaba |
+| 1984/85 | 14 | 120 | 262 | 0 | RSSSF | — | — |
+| 1985/86 | 16 | 120 | 250 | 0 | RSSSF | Al-Talaba | Al-Rasheed |
+| 1986/87 | 12 | 264 | 479 | 9 | RSSSF | Al-Rasheed | Al-Jaish |
+| 1987/88 | 16 | 240 | 467 | 0 | RSSSF | Al-Rasheed | Al-Jaish |
+| 1989/90 | 14 | 170 | 353 | 0 | Wikipédia | Al-Quwa Al-Jawiya | Al-Rasheed |
+| 1990/91 | 17 | 211 | 437 | 0 | RSSSF | Al-Zawraa | Al-Talaba |
+| 1991/92 | 20 | 380 | 751 | 25 | RSSSF | Al-Quwa Al-Jawiya | Al-Zawraa |
+| 1992/93 | 24 | 828 | 1841 | 0 | RSSSF | Al-Talaba | Al-Zawraa |
+| 1993/94 | 26 | 650 | 1559 | 0 | RSSSF | Al-Zawraa | Al-Quwa Al-Jawiya |
+| 1994/95 | 24 | 551 | 1528 | 0 | RSSSF | Al-Zawraa | Al-Quwa Al-Jawiya |
+| 1995/96 | 12 | 132 | 310 | 0 | RSSSF | Al-Zawraa | Al-Najaf |
+| 1996/97 | 16 | 240 | 596 | 0 | RSSSF | Al-Quwa Al-Jawiya | Al-Zawraa |
+| 1997/98 | 16 | 240 | 647 | 0 | RSSSF | Al-Shorta | Al-Quwa Al-Jawiya |
+| 1998/99 | 16 | 240 | 677 | 0 | RSSSF | Al-Zawraa | Al-Talaba |
+| 1999/00 | 26 | 650 | 1619 | 0 | RSSSF | Al-Zawraa | Al-Quwa Al-Jawiya |
+| 2001/02 | 20 | 378 | 971 | 862 | RSSSF | Al-Talaba | Al-Quwa Al-Jawiya |
+| 2002/03 | 20 | 269 | 667 | 601 | RSSSF | — | — |
+| 2011/12 | 20 | 366 | 808 | 0 | Wikipédia | Erbil | Duhok |
+| 2012/13 | 18 | 305 | 775 | 0 | RSSSF | Al-Shorta | Erbil |
+| 2013/14 | 16 | 177 | 400 | 0 | RSSSF | — | — |
+| 2016/17 | 19 | 342 | 725 | 0 | RSSSF | Al-Quwa Al-Jawiya | Al-Naft |
+| 2017/18 | 20 | 380 | 858 | 0 | RSSSF | Al-Zawraa | Al-Quwa Al-Jawiya |
+| 2018/19 | 20 | 380 | 848 | 0 | RSSSF | Al-Shorta | Al-Quwa Al-Jawiya |
+| 2019/20 | 20 | 32 | 79 | 0 | RSSSF | — | — |
+| 2020 | 15 | 33 | 63 | 0 | RSSSF | — | — |
+| 2020/21 | 20 | 380 | 773 | 0 | RSSSF | Al-Quwa Al-Jawiya | Al-Zawraa |
+| 2021/22 | 20 | 380 | 766 | 0 | RSSSF | Al-Shorta | Al-Quwa Al-Jawiya |
+| 2022/23 | 20 | 380 | 828 | 0 | RSSSF | Al-Shorta | Al-Quwa Al-Jawiya |
+| 2023/24 | 20 | 380 | 872 | 0 | RSSSF | Al-Shorta | Al-Quwa Al-Jawiya |
+| 2024/25 | 20 | 380 | 866 | 0 | RSSSF | Al-Shorta | Al-Zawraa |
+| 2025/26 | 20 | 371 | 904 | 0 | ogol | Al-Quwa Al-Jawiya | Al-Shorta |
+
+## Conferência e observações, edição a edição
+
+### 1974/75
+
+- Formato: pontos corridos, 10 clubes.
+- Jogos: RSSSF.
+- primeira temporada da liga nacional de clubes (criada em 18/08/1974); a RSSSF não dá as datas dos jogos.
+- 33 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- Wikipédia: 86 placares iguais, 2 diferentes.
+- Diferenças: None Al-Shorta 3-0 Al-Jaish (Wikipédia 3-1); None Al-Shorta 4-1 Al-Jaish (Wikipédia 3-1); tabela RSSSF x Wikipédia, Al-Shorta: 18 8-3-7 29-32 x 18 8-3-7 29-33; tabela RSSSF x Wikipédia, Al-Jaish: 18 3-4-11 12-30 x 18 3-4-11 13-30.
+
+### 1975/76
+
+- Formato: pontos corridos, 13 clubes.
+- Jogos: RSSSF.
+- 33 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- Wikipédia: 140 placares iguais, 2 diferentes.
+- Diferenças: None Al-Tijara 1-0 Babil (Wikipédia 0-1); 1976-02-23 Al-Tijara 2-0 Babil (Wikipédia 0-1); tabela RSSSF x Wikipédia, Al-Tijara: 24 9-7-8 25-27 x 24 8-7-9 24-28; tabela RSSSF x Wikipédia, Babil: 24 4-7-13 16-37 x 24 5-7-12 17-36.
+
+### 1976/77
+
+- Formato: pontos corridos, 12 clubes.
+- Jogos: RSSSF.
+- Wikipédia: 55 placares iguais, 0 diferentes.
+
+### 1977/78
+
+- Formato: pontos corridos, 14 clubes (jogos incompletos).
+- Jogos: RSSSF.
+- a RSSSF põe dois jogos do Salahaddin no mesmo dia (25/10/1977, rodada 4); sem outra fonte, fica assim.
+- Wikipédia: 45 placares iguais, 2 diferentes.
+- Diferenças: 1977-10-22 Al-Tijara 0-0 Al-Thawra (Wikipédia 1-0); 1978-02-09 Al-Tijara 2-1 Al-Hilla (Wikipédia 3-1); tabela RSSSF x Wikipédia, Al-Tijara: 13 3-4-6 11-17 x 13 4-3-6 13-17; tabela RSSSF x Wikipédia, Al-Thawra: 13 3-4-6 9-16 x 13 3-3-7 9-17; tabela RSSSF x Wikipédia, Al-Hilla: 13 1-2-10 4-29 x 13 1-2-10 4-30.
+
+### 1978/79
+
+- Formato: pontos corridos, 13 clubes.
+- Jogos: RSSSF.
+- Wikipédia: 70 placares iguais, 0 diferentes.
+
+### 1979/80
+
+- Formato: pontos corridos, 12 clubes (jogos incompletos).
+- Jogos: Wikipédia.
+- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data.
+- Diferenças: tabela RSSSF x Wikipédia, Al-Talaba: 22 11-5-6 27-13 x 22 11-5-6 28-14; tabela RSSSF x Wikipédia, Al-Sinaa: 22 6-10-6 16-27 x 22 7-8-7 16-27; tabela RSSSF x Wikipédia, Al-Bahri: 22 0-4-18 13-45 x 22 0-4-18 14-46.
+
+### 1980/81
+
+- Formato: pontos corridos, 12 clubes.
+- Jogos: RSSSF.
+- 66 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 47 placares iguais, 0 diferentes.
+
+### 1981/82
+
+- Formato: pontos corridos, 12 clubes.
+- Jogos: RSSSF.
+- 52 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- Wikipédia: 113 placares iguais, 2 diferentes.
+- Diferenças: None Al-Shabab de Baghdad 2-2 Al-Jaish (Wikipédia 1-0); None Al-Jaish 0-1 Al-Shabab de Baghdad (Wikipédia 1-0); tabela RSSSF x Wikipédia, Al-Jaish: 22 7-7-8 16-19 x 22 8-6-8 15-17; tabela RSSSF x Wikipédia, Al-Shabab de Baghdad: 22 3-10-9 18-26 x 22 3-9-10 16-25.
+
+### 1982/83
+
+- Formato: pontos corridos, 12 clubes.
+- Jogos: RSSSF.
+- 119 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 112 placares iguais, 6 diferentes.
+- Diferenças: 1983-02-23 Al-Mosul 0-0 Al-Shorta (Wikipédia 1-2); 1983-02-23 Al-Minaa 1-1 Al-Sinaa (Wikipédia 1-2); 1983-04-16 Amanat Baghdad 1-1 Al-Shorta (Wikipédia 2-0); None Al-Sinaa 2-1 Al-Minaa (Wikipédia 1-1); None Al-Shorta 2-1 Al-Mosul (Wikipédia 0-0); None Al-Shorta 0-2 Amanat Baghdad (Wikipédia 1-1).
+
+### 1983/84
+
+- Formato: pontos corridos, 13 clubes.
+- Jogos: RSSSF.
+- 156 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 142 placares iguais, 0 diferentes.
+
+### 1984/85
+
+- Formato: pontos corridos, 14 clubes (abandonada).
+- Jogos: RSSSF.
+- 120 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- sem campeão: campeonato abandonado (RSSSF: "abandoned"; "no official champions were declared"); a classificação é a tabela no momento do abandono.
+- Wikipédia: 111 placares iguais, 0 diferentes.
+
+### 1985/86
+
+- Formato: pontos corridos, 16 clubes.
+- Jogos: RSSSF.
+- 46 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 83 placares iguais, 0 diferentes.
+
+### 1986/87
+
+- Formato: pontos corridos, 12 clubes.
+- Jogos: RSSSF.
+- 263 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+
+### 1987/88
+
+- Formato: pontos corridos, 16 clubes.
+- Jogos: RSSSF.
+- 240 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 226 placares iguais, 0 diferentes.
+
+### 1989/90
+
+- Formato: pontos corridos, 14 clubes (jogos incompletos).
+- Jogos: Wikipédia.
+- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data.
+- Diferenças: tabela RSSSF x Wikipédia, Al-Shorta: 26 15-6-5 31-13 x 26 15-6-5 32-14; tabela RSSSF x Wikipédia, Samarra: 26 4-6-16 16-38 x 26 4-6-16 17-39.
+
+### 1990/91
+
+- Formato: pontos corridos, 17 clubes.
+- Jogos: RSSSF.
+- no meio da temporada, os três clubes do Ministério da Defesa (Al-Tayaran, Al-Jaish e Al-Bahri) foram dissolvidos depois da Guerra do Golfo (o Al-Tayaran voltou como Al-Quwa Al-Jawiya) e o Erbil desistiu pelas revoltas de 1991 (os 4 jogos que faltavam do primeiro turno dados 0-3); a seleção sub-19 entrou no segundo turno; os excluídos ficam no fim da classificação (RSSSF: sem posição).
+- 210 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 192 placares iguais, 0 diferentes.
+
+### 1991/92
+
+- Formato: pontos corridos, 20 clubes.
+- Jogos: RSSSF.
+- a RSSSF avisa que na lista de jogos o mando nem sempre segue a ordem dos times; os jogos da lista ficam a 22 pontos de erro da tabela da RSSSF (8 clubes) e a matriz de resultados da Wikipédia, a 96: ficam os da lista.
+- 2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- Wikipédia: 306 placares iguais, 30 diferentes.
+- Diferenças: 1991-10-03 Al-Minaa 2-2 Al-Quwa Al-Jawiya (Wikipédia 0-1); 1992-02-20 Al-Quwa Al-Jawiya 1-1 Al-Minaa (Wikipédia 0-0); 1991-10-10 Al-Karkh 2-3 Al-Quwa Al-Jawiya (Wikipédia 1-0); 1992-02-27 Al-Quwa Al-Jawiya 0-1 Al-Karkh (Wikipédia 1-3); 1991-10-17 Al-Sulaikh 1-0 Al-Quwa Al-Jawiya (Wikipédia 0-0); 1992-03-05 Al-Quwa Al-Jawiya 0-1 Al-Sulaikh (Wikipédia 2-1); 1991-10-24 Al-Quwa Al-Jawiya 3-0 Samarra (Wikipédia 2-2); 1992-03-19 Al-Quwa Al-Jawiya 3-2 Al-Salam (Wikipédia 0-0); 1992-03-26 Al-Quwa Al-Jawiya 1-0 Al-Shorta (Wikipédia 0-0); 1992-04-02 Al-Shabab de Baghdad 0-2 Al-Kut (Wikipédia 2-0); 1991-11-14 Amanat Baghdad 1-2 Al-Quwa Al-Jawiya (Wikipédia 0-0); 1992-04-02 Al-Quwa Al-Jawiya 1-0 Amanat Baghdad (Wikipédia 0-0); 1991-11-21 Al-Quwa Al-Jawiya 1-0 Salahaddin (Wikipédia 2-1); 1992-04-09 Salahaddin 1-0 Al-Quwa Al-Jawiya (Wikipédia 0-0); 1991-11-28 Al-Quwa Al-Jawiya 3-1 Erbil (Wikipédia 5-1); 1992-04-16 Erbil 0-3 Al-Quwa Al-Jawiya (Wikipédia 2-1); 1991-12-05 Al-Quwa Al-Jawiya 2-0 Al-Talaba (Wikipédia 1-1); 1992-04-23 Al-Talaba 0-2 Al-Quwa Al-Jawiya (Wikipédia 1-0); 1991-12-12 Al-Quwa Al-Jawiya 2-0 Al-Sinaa (Wikipédia 1-2); 1992-04-30 Al-Sinaa 0-3 Al-Quwa Al-Jawiya (Wikipédia 1-2); 1992-05-14 Al-Talaba 1-0 Al-Karkh (Wikipédia 0-1); 1991-12-26 Al-Quwa Al-Jawiya 1-0 Al-Tijara (Wikipédia 0-0); 1992-05-14 Al-Tijara 1-1 Al-Quwa Al-Jawiya (Wikipédia 0-1); 1992-01-09 Al-Quwa Al-Jawiya 3-1 Al-Kut (Wikipédia 0-0); 1992-02-06 Al-Quwa Al-Jawiya 2-1 Al-Naft (Wikipédia 0-4); 1992-01-23 Al-Quwa Al-Jawiya 0-0 Al-Shabab de Baghdad (Wikipédia 1-1); 1992-06-11 Al-Shabab de Baghdad 0-1 Al-Quwa Al-Jawiya (Wikipédia 1-0); 1992-06-18 Al-Mosul 0-1 Al-Quwa Al-Jawiya (Wikipédia 1-1); 1992-06-25 Al-Minaa 0-1 Al-Salam (Wikipédia 1-0); 1992-06-25 Al-Zawraa 0-1 Al-Quwa Al-Jawiya (Wikipédia 3-1); tabela, Al-Quwa Al-Jawiya: RSSSF {'jogos': 38, 'vitorias': 27, 'empates': 9, 'derrotas': 2, 'gols_pro': 56, 'gols_contra': 17}, jogos {'jogos': 38, 'vitorias': 25, 'empates': 9, 'derrotas': 4, 'gols_pro': 54, 'gols_contra': 19}; tabela, Al-Karkh: RSSSF {'jogos': 38, 'vitorias': 26, 'empates': 8, 'derrotas': 4, 'gols_pro': 70, 'gols_contra': 29}, jogos {'jogos': 38, 'vitorias': 25, 'empates': 8, 'derrotas': 5, 'gols_pro': 69, 'gols_contra': 30}; tabela, Al-Talaba: RSSSF {'jogos': 38, 'vitorias': 24, 'empates': 7, 'derrotas': 7, 'gols_pro': 66, 'gols_contra': 29}, jogos {'jogos': 38, 'vitorias': 25, 'empates': 7, 'derrotas': 6, 'gols_pro': 67, 'gols_contra': 28}; tabela, Al-Minaa: RSSSF {'jogos': 38, 'vitorias': 12, 'empates': 13, 'derrotas': 13, 'gols_pro': 39, 'gols_contra': 42}, jogos {'jogos': 38, 'vitorias': 11, 'empates': 13, 'derrotas': 14, 'gols_pro': 38, 'gols_contra': 43}; tabela, Al-Salam: RSSSF {'jogos': 38, 'vitorias': 10, 'empates': 13, 'derrotas': 15, 'gols_pro': 32, 'gols_contra': 34}, jogos {'jogos': 38, 'vitorias': 11, 'empates': 13, 'derrotas': 14, 'gols_pro': 33, 'gols_contra': 33}; tabela, Al-Shabab de Baghdad: RSSSF {'jogos': 38, 'vitorias': 6, 'empates': 21, 'derrotas': 11, 'gols_pro': 28, 'gols_contra': 39}, jogos {'jogos': 38, 'vitorias': 5, 'empates': 21, 'derrotas': 12, 'gols_pro': 26, 'gols_contra': 41}; tabela, Al-Kut: RSSSF {'jogos': 38, 'vitorias': 6, 'empates': 15, 'derrotas': 17, 'gols_pro': 22, 'gols_contra': 48}, jogos {'jogos': 38, 'vitorias': 7, 'empates': 15, 'derrotas': 16, 'gols_pro': 24, 'gols_contra': 46}; tabela, Al-Sulaikh: RSSSF {'jogos': 38, 'vitorias': 3, 'empates': 13, 'derrotas': 22, 'gols_pro': 12, 'gols_contra': 51}, jogos {'jogos': 38, 'vitorias': 5, 'empates': 13, 'derrotas': 20, 'gols_pro': 14, 'gols_contra': 49}; tabela RSSSF x Wikipédia, Al-Quwa Al-Jawiya: 38 27-9-2 56-17 x 38 11-18-9 32-31.
+
+### 1992/93
+
+- Formato: pontos corridos, 24 clubes.
+- Jogos: RSSSF.
+- três turnos (69 rodadas); depois da rodada 46, Al-Tijara, Al-Amana, Al-Shabab, Al-Salam e Al-Dawr Al-Ahli deram a vaga a Al-Umal, Nasiriya, Diyala, Karbala e Sulaymaniya, que ficaram com a campanha deles (RSSSF: "includes record"); os cinco que saíram não têm linha na classificação.
+- 828 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Diferenças: tabela, Al-Jaish: RSSSF {'jogos': 69, 'vitorias': 29, 'empates': 29, 'derrotas': 11, 'gols_pro': 83, 'gols_contra': 48}, jogos {'jogos': 69, 'vitorias': 29, 'empates': 29, 'derrotas': 11, 'gols_pro': 84, 'gols_contra': 48}; tabela, Samarra: RSSSF {'jogos': 69, 'vitorias': 24, 'empates': 24, 'derrotas': 21, 'gols_pro': 83, 'gols_contra': 81}, jogos {'jogos': 69, 'vitorias': 24, 'empates': 24, 'derrotas': 21, 'gols_pro': 83, 'gols_contra': 82}; tabela, Al-Khutoot: RSSSF {'jogos': 69, 'vitorias': 23, 'empates': 22, 'derrotas': 24, 'gols_pro': 59, 'gols_contra': 62}, jogos {'jogos': 69, 'vitorias': 23, 'empates': 22, 'derrotas': 24, 'gols_pro': 60, 'gols_contra': 62}; tabela, Al-Umal: RSSSF {'jogos': 69, 'vitorias': 16, 'empates': 27, 'derrotas': 26, 'gols_pro': 55, 'gols_contra': 83}, jogos {'jogos': 23, 'vitorias': 6, 'empates': 9, 'derrotas': 8, 'gols_pro': 16, 'gols_contra': 28}; tabela, Al-Nasiriya: RSSSF {'jogos': 69, 'vitorias': 17, 'empates': 25, 'derrotas': 27, 'gols_pro': 61, 'gols_contra': 94}, jogos {'jogos': 23, 'vitorias': 8, 'empates': 5, 'derrotas': 10, 'gols_pro': 24, 'gols_contra': 35}; tabela, Diyala: RSSSF {'jogos': 69, 'vitorias': 14, 'empates': 25, 'derrotas': 30, 'gols_pro': 63, 'gols_contra': 96}, jogos {'jogos': 23, 'vitorias': 10, 'empates': 9, 'derrotas': 4, 'gols_pro': 29, 'gols_contra': 21}; tabela, Karbalaa: RSSSF {'jogos': 69, 'vitorias': 11, 'empates': 24, 'derrotas': 34, 'gols_pro': 36, 'gols_contra': 88}, jogos {'jogos': 23, 'vitorias': 5, 'empates': 6, 'derrotas': 12, 'gols_pro': 16, 'gols_contra': 29}; tabela, Kirkuk: RSSSF {'jogos': 69, 'vitorias': 7, 'empates': 24, 'derrotas': 38, 'gols_pro': 49, 'gols_contra': 114}, jogos {'jogos': 69, 'vitorias': 7, 'empates': 24, 'derrotas': 38, 'gols_pro': 49, 'gols_contra': 115}; tabela, Sulaymaniya: RSSSF {'jogos': 69, 'vitorias': 7, 'empates': 11, 'derrotas': 51, 'gols_pro': 45, 'gols_contra': 161}, jogos {'jogos': 23, 'vitorias': 1, 'empates': 2, 'derrotas': 20, 'gols_pro': 8, 'gols_contra': 64}.
+
+### 1993/94
+
+- Formato: pontos corridos, 26 clubes.
+- Jogos: RSSSF.
+- a seleção sub-19 do Iraque jogou no lugar do Babil numa parte da temporada (RSSSF: os jogos com "*").
+- a tabela da RSSSF junta o Babil e a seleção sub-19 numa linha só ("Babil/Iraq U-19"); os jogos separam os dois.
+- 650 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 609 placares iguais, 0 diferentes.
+- Diferenças: tabela, Babil: RSSSF {'jogos': 50, 'vitorias': 9, 'empates': 10, 'derrotas': 31, 'gols_pro': 44, 'gols_contra': 85}, jogos {'jogos': 25, 'vitorias': 1, 'empates': 2, 'derrotas': 22, 'gols_pro': 11, 'gols_contra': 56}.
+
+### 1994/95
+
+- Formato: pontos corridos, 24 clubes (jogos incompletos).
+- Jogos: RSSSF.
+- bônus de pontos por vitória por 3 gols ou mais de diferença (RSSSF: entre colchetes; fica como ajuste de pontos); a liga reduzida a 12 clubes: os 12 de baixo rebaixados, sem promovidos.
+- 551 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Al-Zawraa: +16 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Quwa Al-Jawiya: +12 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Najaf: +14 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Talaba: +8 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Naft: +11 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Shorta: +8 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Karkh: +6 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Jaish: +8 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Sinaa: +9 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Samarra: +5 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Minaa: +3 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Ramadi: +6 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Diyala: +3 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Kut: +4 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Karbalaa: +5 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Mosul: +2 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Babil: +5 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Nasiriya: +3 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Salahaddin: +1 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Al-Umal: +4 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Wikipédia: 533 placares iguais, 1 diferentes.
+- Diferenças: None Al-Ramadi 1-0 Kirkuk (Wikipédia 11-0).
+
+### 1995/96
+
+- Formato: pontos corridos, 12 clubes.
+- Jogos: RSSSF.
+- 132 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 117 placares iguais, 1 diferentes.
+- Diferenças: None Samarra 2-0 Al-Sinaa (Wikipédia 2-1); tabela RSSSF x Wikipédia, Samarra: 22 6-5-11 21-34 x 22 6-5-11 21-35; tabela RSSSF x Wikipédia, Al-Sinaa: 22 3-5-14 19-38 x 22 3-5-14 20-38.
+
+### 1996/97
+
+- Formato: pontos corridos, 16 clubes.
+- Jogos: RSSSF.
+- 191 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 223 placares iguais, 2 diferentes.
+- Diferenças: None Al-Shorta 2-0 Samarra (Wikipédia 5-0); None Al-Mosul 2-1 Al-Sinaa (Wikipédia 1-0); tabela, Al-Shorta: RSSSF {'jogos': 30, 'vitorias': 12, 'empates': 10, 'derrotas': 8, 'gols_pro': 48, 'gols_contra': 33}, jogos {'jogos': 30, 'vitorias': 12, 'empates': 10, 'derrotas': 8, 'gols_pro': 45, 'gols_contra': 33}; tabela, Al-Mosul: RSSSF {'jogos': 30, 'vitorias': 12, 'empates': 7, 'derrotas': 11, 'gols_pro': 38, 'gols_contra': 48}, jogos {'jogos': 30, 'vitorias': 12, 'empates': 7, 'derrotas': 11, 'gols_pro': 39, 'gols_contra': 49}; tabela, Samarra: RSSSF {'jogos': 30, 'vitorias': 10, 'empates': 9, 'derrotas': 11, 'gols_pro': 36, 'gols_contra': 45}, jogos {'jogos': 30, 'vitorias': 10, 'empates': 9, 'derrotas': 11, 'gols_pro': 36, 'gols_contra': 42}; tabela, Al-Sinaa: RSSSF {'jogos': 30, 'vitorias': 7, 'empates': 8, 'derrotas': 15, 'gols_pro': 21, 'gols_contra': 42}, jogos {'jogos': 30, 'vitorias': 7, 'empates': 8, 'derrotas': 15, 'gols_pro': 22, 'gols_contra': 43}.
+
+### 1997/98
+
+- Formato: pontos corridos, 16 clubes.
+- Jogos: RSSSF.
+- 240 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 226 placares iguais, 0 diferentes.
+
+### 1998/99
+
+- Formato: pontos corridos, 16 clubes.
+- Jogos: RSSSF.
+- 240 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 226 placares iguais, 0 diferentes.
+
+### 1999/00
+
+- Formato: pontos corridos, 26 clubes.
+- Jogos: RSSSF.
+- 447 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Wikipédia: 622 placares iguais, 13 diferentes.
+- Diferenças: 1999-10-15 Haifa 1-0 Al-Diwaniya (Wikipédia 2-0); 1999-11-05 Al-Talaba 2-2 Haifa (Wikipédia 2-0); None Haifa 0-0 Al-Nasiriya (Wikipédia 1-1); None Salahaddin 2-0 Al-Kadhimiya (Wikipédia 2-1); None Al-Zawraa 3-2 Diyala (Wikipédia 3-0); None Al-Zawraa 2-0 Samarra (Wikipédia 2-1); None Al-Nasiriya 0-0 Al-Difaa Al-Jawi (Wikipédia 0-1); None Diyala 0-0 Al-Kut (Wikipédia 0-1); None Erbil 0-2 Al-Zawraa (Wikipédia 1-2); None Diyala 2-1 Maysan (Wikipédia 0-0); None Salahaddin 3-1 Al-Samawa (Wikipédia 2-1); None Al-Kut 2-0 Maysan (Wikipédia 3-0); None Al-Difaa Al-Jawi 3-0 Haifa (Wikipédia 2-1); tabela, Al-Talaba: RSSSF {'jogos': 50, 'vitorias': 30, 'empates': 10, 'derrotas': 10, 'gols_pro': 116, 'gols_contra': 56}, jogos {'jogos': 50, 'vitorias': 29, 'empates': 11, 'derrotas': 10, 'gols_pro': 116, 'gols_contra': 58}; tabela, Salahaddin: RSSSF {'jogos': 50, 'vitorias': 22, 'empates': 19, 'derrotas': 9, 'gols_pro': 61, 'gols_contra': 39}, jogos {'jogos': 50, 'vitorias': 22, 'empates': 19, 'derrotas': 9, 'gols_pro': 62, 'gols_contra': 38}; tabela, Erbil: RSSSF {'jogos': 50, 'vitorias': 20, 'empates': 10, 'derrotas': 20, 'gols_pro': 69, 'gols_contra': 66}, jogos {'jogos': 50, 'vitorias': 20, 'empates': 10, 'derrotas': 20, 'gols_pro': 68, 'gols_contra': 66}; tabela, Al-Difaa Al-Jawi: RSSSF {'jogos': 50, 'vitorias': 19, 'empates': 13, 'derrotas': 18, 'gols_pro': 58, 'gols_contra': 57}, jogos {'jogos': 50, 'vitorias': 18, 'empates': 14, 'derrotas': 18, 'gols_pro': 58, 'gols_contra': 56}; tabela, Diyala: RSSSF {'jogos': 50, 'vitorias': 17, 'empates': 14, 'derrotas': 19, 'gols_pro': 56, 'gols_contra': 63}, jogos {'jogos': 50, 'vitorias': 18, 'empates': 14, 'derrotas': 18, 'gols_pro': 60, 'gols_contra': 63}; tabela, Samarra: RSSSF {'jogos': 50, 'vitorias': 17, 'empates': 12, 'derrotas': 21, 'gols_pro': 49, 'gols_contra': 67}, jogos {'jogos': 50, 'vitorias': 17, 'empates': 12, 'derrotas': 21, 'gols_pro': 48, 'gols_contra': 67}; tabela, Al-Nasiriya: RSSSF {'jogos': 50, 'vitorias': 14, 'empates': 10, 'derrotas': 26, 'gols_pro': 62, 'gols_contra': 81}, jogos {'jogos': 50, 'vitorias': 14, 'empates': 11, 'derrotas': 25, 'gols_pro': 61, 'gols_contra': 79}; tabela, Al-Diwaniya: RSSSF {'jogos': 50, 'vitorias': 11, 'empates': 18, 'derrotas': 21, 'gols_pro': 41, 'gols_contra': 60}, jogos {'jogos': 50, 'vitorias': 11, 'empates': 18, 'derrotas': 21, 'gols_pro': 41, 'gols_contra': 59}; tabela, Al-Samawa: RSSSF {'jogos': 50, 'vitorias': 13, 'empates': 11, 'derrotas': 26, 'gols_pro': 56, 'gols_contra': 90}, jogos {'jogos': 50, 'vitorias': 13, 'empates': 11, 'derrotas': 26, 'gols_pro': 56, 'gols_contra': 91}; tabela, Al-Kadhimiya: RSSSF {'jogos': 50, 'vitorias': 13, 'empates': 11, 'derrotas': 26, 'gols_pro': 47, 'gols_contra': 84}, jogos {'jogos': 50, 'vitorias': 13, 'empates': 11, 'derrotas': 26, 'gols_pro': 46, 'gols_contra': 84}; tabela, Al-Kut: RSSSF {'jogos': 50, 'vitorias': 11, 'empates': 15, 'derrotas': 24, 'gols_pro': 45, 'gols_contra': 78}, jogos {'jogos': 50, 'vitorias': 10, 'empates': 16, 'derrotas': 24, 'gols_pro': 43, 'gols_contra': 78}; tabela, Maysan: RSSSF {'jogos': 50, 'vitorias': 8, 'empates': 14, 'derrotas': 28, 'gols_pro': 34, 'gols_contra': 83}, jogos {'jogos': 50, 'vitorias': 8, 'empates': 13, 'derrotas': 29, 'gols_pro': 35, 'gols_contra': 84}; tabela, Haifa: RSSSF {'jogos': 50, 'vitorias': 3, 'empates': 9, 'derrotas': 38, 'gols_pro': 27, 'gols_contra': 114}, jogos {'jogos': 50, 'vitorias': 3, 'empates': 10, 'derrotas': 37, 'gols_pro': 26, 'gols_contra': 114}.
+
+### 2001/02
+
+- Formato: pontos corridos, 20 clubes (jogos incompletos).
+- Jogos: RSSSF.
+- 38 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- Wikipédia: 362 placares iguais, 2 diferentes.
+- Diferenças: 2001-09-22 Al-Minaa 0-1 Al-Shorta (Wikipédia 1-2); 2002-02-13 Al-Minaa 2-1 Al-Shorta (Wikipédia 1-2); tabela RSSSF x Wikipédia, Al-Shorta: 38 24-8-6 87-37 x 38 24-8-6 86-36; tabela RSSSF x Wikipédia, Duhok: 38 19-12-7 60-38 x 38 19-13-6 61-38; tabela RSSSF x Wikipédia, Al-Minaa: 38 14-10-14 42-44 x 38 13-10-15 39-45; tabela RSSSF x Wikipédia, Kirkuk: 38 7-11-20 27-61 x 38 7-11-20 27-60; tabela RSSSF x Wikipédia, Al-Ramadi: 38 8-4-26 27-73 x 38 8-4-26 26-73; tabela RSSSF x Wikipédia, Al-Diwaniya: 38 7-7-24 30-80 x 38 6-8-24 31-80; tabela RSSSF x Wikipédia, Al-Kadhimiya: 38 5-12-21 28-65 x 38 6-12-20 29-64.
+
+### 2002/03
+
+- Formato: pontos corridos, 20 clubes (abandonada) (jogos incompletos).
+- Jogos: RSSSF.
+- a RSSSF põe dois jogos do Al-Zawraa no mesmo dia (21/03/2003, rodadas 28 e 29); sem outra fonte, fica assim.
+- 14 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- sem campeão: campeonato abandonado pela guerra de 2003 (RSSSF: "abandoned"); a classificação é a tabela no momento do abandono.
+- Wikipédia: 252 placares iguais, 0 diferentes.
+- Diferenças: tabela RSSSF x Wikipédia, Al-Zawraa: 29 18-9-2 63-17 x 27 17-8-2 59-16; tabela RSSSF x Wikipédia, Al-Najaf: 27 19-5-3 44-13 x 26 19-5-2 44-12; tabela RSSSF x Wikipédia, Al-Quwa Al-Jawiya: 28 18-4-6 50-30 x 27 17-4-6 49-30; tabela RSSSF x Wikipédia, Samarra: 27 7-7-13 26-41 x 26 7-7-12 26-38; tabela RSSSF x Wikipédia, Basra: 28 3-6-19 15-46 x 27 3-5-19 14-45.
+
+### 2011/12
+
+- Formato: pontos corridos, 20 clubes (jogos incompletos).
+- Jogos: Wikipédia.
+- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data.
+- Diferenças: tabela RSSSF x Wikipédia, Duhok: 38 21-13-4 56-21 x 38 21-13-4 57-21; tabela RSSSF x Wikipédia, Al-Sinaa: 38 10-17-11 29-32 x 38 10-17-11 29-33.
+
+### 2012/13
+
+- Formato: pontos corridos, 18 clubes.
+- Jogos: RSSSF.
+- Wikipédia: 282 placares iguais, 1 diferentes.
+- Diferenças: 2012-09-04 Zakho 5-2 Al-Kahrabaa (Wikipédia 6-2); tabela RSSSF x Wikipédia, Zakho: 34 14-10-10 47-41 x 34 14-10-10 48-41; tabela RSSSF x Wikipédia, Al-Kahrabaa: 33 9-7-17 30-48 x 33 9-7-17 30-49.
+
+### 2013/14
+
+- Formato: pontos corridos, 16 clubes (abandonada).
+- Jogos: RSSSF.
+- sem campeão: campeonato abandonado (RSSSF: "abandoned"); a classificação é a tabela no momento do abandono.
+- Wikipédia: 164 placares iguais, 0 diferentes.
+
+### 2016/17
+
+- Formato: pontos corridos, 19 clubes.
+- Jogos: RSSSF.
+- 5 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- Wikipédia: 325 placares iguais, 0 diferentes.
+
+### 2017/18
+
+- Formato: pontos corridos, 20 clubes.
+- Jogos: RSSSF.
+- Zakho: -3 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Wikipédia: 357 placares iguais, 0 diferentes.
+- Diferenças: tabela RSSSF x Wikipédia, Al-Najaf: 38 13-16-9 50-40 x 38 13-16-9 51-40; tabela RSSSF x Wikipédia, Naft Maysan: 38 13-10-15 45-36 x 38 13-10-15 45-37.
+
+### 2018/19
+
+- Formato: pontos corridos, 20 clubes.
+- Jogos: RSSSF.
+- jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- ogol: 364 placares iguais, 2 diferentes.
+- Wikipédia: 364 placares iguais, 0 diferentes.
+- Diferenças: 2019-02-01 Al-Talaba 4-1 Naft Al-Basra (ogol 4-0); 2019-06-15 Al-Zawraa 2-1 Naft Al-Basra (ogol 1-1).
+
+### 2019/20
+
+- Formato: pontos corridos, 20 clubes (abandonada).
+- Jogos: RSSSF.
+- sem campeão: campeonato abandonado depois de cinco semanas (RSSSF: "league abandoned after five weeks"); a classificação é a tabela no momento do abandono.
+- Wikipédia: 30 placares iguais, 0 diferentes.
+
+### 2020
+
+- Formato: pontos corridos, 15 clubes (abandonada).
+- Jogos: RSSSF.
+- sem campeão: campeonato curto de 2020, suspenso pela covid e abandonado em 3 de junho (RSSSF: "season suspended due to Covid-19 pandemic and abandoned on Jun 3"); a classificação é a tabela no momento do abandono.
+
+### 2020/21
+
+- Formato: pontos corridos, 20 clubes.
+- Jogos: RSSSF.
+- jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- ogol: 357 placares iguais, 0 diferentes.
+- Wikipédia: 362 placares iguais, 1 diferentes.
+- Diferenças: 2020-12-12 Al-Naft 3-1 Al-Samawa (Wikipédia 3-3).
+
+### 2021/22
+
+- Formato: pontos corridos, 20 clubes.
+- Jogos: RSSSF.
+- jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- 2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- ogol: 373 placares iguais, 1 diferentes.
+- Wikipédia: 358 placares iguais, 1 diferentes.
+- Diferenças: 2022-01-01 Al-Qasim 3-2 Naft Al-Basra (ogol 3-1); 2022-01-10 Erbil 4-2 Newroz (Wikipédia 4-0).
+
+### 2022/23
+
+- Formato: pontos corridos, 20 clubes.
+- Jogos: RSSSF.
+- jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- ogol: 377 placares iguais, 1 diferentes.
+- Wikipédia: 364 placares iguais, 2 diferentes.
+- Diferenças: 2023-06-24 Naft Maysan 2-2 Al-Kahrabaa (ogol 1-1); 2023-06-24 Al-Qasim 0-0 Duhok (Wikipédia 0-3); 2023-07-21 Zakho 2-2 Naft Al-Basra (Wikipédia 3-0); tabela RSSSF x Wikipédia, Duhok: 38 11-17-10 34-39 x 38 12-16-10 37-39; tabela RSSSF x Wikipédia, Naft Al-Basra: 38 9-16-13 34-40 x 38 9-15-14 32-41; tabela RSSSF x Wikipédia, Zakho: 38 9-15-14 39-42 x 38 10-14-14 40-40; tabela RSSSF x Wikipédia, Al-Qasim: 38 9-13-16 31-40 x 38 9-12-17 31-43.
+
+### 2023/24
+
+- Formato: pontos corridos, 20 clubes.
+- Jogos: RSSSF.
+- jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- Al-Qasim: -3 ponto(s) na tabela (RSSSF; punição ou bônus).
+- ogol: 373 placares iguais, 4 diferentes.
+- Wikipédia: 360 placares iguais, 1 diferentes.
+- Diferenças: 2023-12-30 Naft Al-Basra 0-1 Al-Shorta (ogol 1-2); 2024-04-01 Naft Al-Basra 0-1 Al-Minaa (ogol 0-0); 2024-04-01 Al-Shorta 2-0 Al-Hudood (ogol 0-0); 2024-05-08 Naft Al-Basra 1-0 Naft Al-Wasat (ogol 0-2); 2024-07-04 Al-Naft 1-3 Al-Zawraa (Wikipédia 0-2).
+
+### 2024/25
+
+- Formato: pontos corridos, 20 clubes.
+- Jogos: RSSSF.
+- jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- 11 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- Al-Zawraa x Al-Minaa: data do ogol (2025-06-25; a RSSSF dá 2025-06-21).
+- ogol: 371 placares iguais, 1 diferentes.
+- Wikipédia: 356 placares iguais, 5 diferentes.
+- Diferenças: 2025-05-01 Naft Al-Basra 0-1 Duhok (ogol 0-3); 2025-01-07 Karbalaa 1-2 Duhok (Wikipédia 0-3); 2025-02-08 Diyala 1-3 Al-Karkh (Wikipédia 2-1); 2025-04-16 Diyala 2-1 Al-Quwa Al-Jawiya (Wikipédia 1-0); 2025-06-14 Diyala 2-0 Al-Karkh (Wikipédia 2-1); 2025-06-19 Al-Qasim 0-1 Diyala (Wikipédia 1-0); tabela, Al-Najaf: RSSSF {'jogos': 38, 'vitorias': 12, 'empates': 12, 'derrotas': 14, 'gols_pro': 40, 'gols_contra': 36}, jogos {'jogos': 38, 'vitorias': 13, 'empates': 11, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 36}; tabela, Naft Al-Basra: RSSSF {'jogos': 38, 'vitorias': 8, 'empates': 8, 'derrotas': 22, 'gols_pro': 32, 'gols_contra': 58}, jogos {'jogos': 38, 'vitorias': 8, 'empates': 7, 'derrotas': 23, 'gols_pro': 32, 'gols_contra': 61}.
+
+### 2025/26
+
+- Formato: pontos corridos, 20 clubes (jogos incompletos).
+- Jogos: ogol.
+- Diyala x Al-Minaa: placar da Wikipédia (o ogol dá 0-0).
+- Al-Kahrabaa x Al-Qasim: placar da Wikipédia (o ogol dá 2-0).
+- Al-Shorta x Diyala: placar da Wikipédia (o ogol dá 2-1).
+- Al-Shorta x Al-Naft: placar da Wikipédia (o ogol dá 1-1).
+- Al-Naft x Al-Qasim: placar da Wikipédia (o ogol dá 0-2).
+- Wikipédia: 351 placares iguais, 6 diferentes.
+- Diferenças: 2025-09-20 Newroz 1-2 Naft Maysan (Wikipédia 2-0); 2026-01-28 Al-Kahrabaa 0-2 Al-Quwa Al-Jawiya (Wikipédia 2-3); 2026-02-22 Al-Kahrabaa 5-0 Amanat Baghdad (Wikipédia 1-0); 2026-04-09 Al-Quwa Al-Jawiya 5-0 Al-Qasim (Wikipédia 2-0); 2026-04-26 Naft Maysan 2-2 Al-Shorta (Wikipédia 0-3); 2026-05-15 Amanat Baghdad 0-1 Al-Kahrabaa (Wikipédia 0-5).

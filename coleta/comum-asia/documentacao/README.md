@@ -16,7 +16,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Malaio | 44 (1982–2025/26) | 13 | 3880 | 1596 | 0 | 44 | 26 / 1 | sim | f3bef587 | 21 | [mas-1](mas-1.md) |
 | Campeonato Australiano | 49 (1977–2025/26) | 3 | 6121 | 280 | 0 | 55 | 34 / 2 | sim | 480d940d | 28 | [aus-1](aus-1.md) |
 | Campeonato Uzbeque | 35 (1992–2026) | 0 | 7813 | 10030 | 0 | 41 | 26 / 4 | sim | 8f85e2e7 | 24 | [uzb-1](uzb-1.md) |
-| Campeonato Chinês | 67 (1951–2026) | 30 | 6944 | 4930 | 0 | 135 | 32 / 0 | não | eaf5088a | 0 | [chn-1](chn-1.md) |
+| Campeonato Chinês | 67 (1951–2026) | 30 | 6944 | 4930 | 0 | 135 | 32 / 0 | não | b5f8cb16 | 18 | [chn-1](chn-1.md) |
+| Campeonato Iraquiano | 41 (1974/75–2025/26) | 0 | 11053 | 1514 | 0 | 64 | 27 / 6 | não | — | 0 | [irq-1](irq-1.md) |
 
 ## Pendências de todas as competições
 
@@ -70,6 +71,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **chn-1:** Diferenças de placar RSSSF x ogol que nenhuma terceira fonte resolve (2005, 2007: a ida e a volta trocadas numa das duas; 1999: Chongqing x Shandong, 0-0 no ogol e 0-1 na RSSSF, sem data), listadas em cada edição; 2002 com 209 dos 210 jogos (só a RSSSF).
 - **chn-1:** 2020: a classificação sai das disputas de colocação (a RSSSF não dá a tabela final); 2021: o Dalian Pro e o Qingdao FC foram para a repescagem (fora do pacote) e ficam sem a marca de rebaixado.
 - **chn-1:** Autores dos gols só de 2001 a 2010 (a RSSSF de 1994 a 2000 e de 2011 em diante não tem); sem cartões e estádio. Fonte que resolveria: o site da CSL (csl-china.com), o sina.com.cn ou o FBref.
+- **irq-1:** Parte 1 (as 41 temporadas de tabela única) pronta; a parte 2 (as 12 em fases: 1988/89, 2000/01, 2003/04 a 2010/11, 2014/15 e 2015/16) fica para depois, no mesmo pacote.
+- **irq-1:** Muitos jogos sem data (os que só a tabela de confrontos da RSSSF tem, de 1980/81 a 1999/00; os da matriz da Wikipédia em 1979/80, 1989/90 e 2011/12); 1974/75 sem as datas na RSSSF. Fonte que resolveria: o arquivo da IFA ou o kooora.com.
+- **irq-1:** 1991/92: os jogos da lista da RSSSF não fecham a tabela dela (22 pontos de erro em 8 clubes; a própria RSSSF avisa que o mando nem sempre segue a ordem); 1992/93: cinco clubes saíram depois da rodada 46 e os que entraram ficaram com a campanha deles (sem linha na classificação para os que saíram).
+- **irq-1:** Autores dos gols só nos jogos da RSSSF que os têm (poucos); sem cartões e estádio.
 
 ## Próximas competições
 

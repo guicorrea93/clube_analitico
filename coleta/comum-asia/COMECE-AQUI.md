@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (chn-1 parte 1 no GitHub, eaf5088a; parte 2, 1951 a 1993, pronta, sem commit: espera o ok).
+Última atualização: 22/12/2026 (chn-1 completa no GitHub, b5f8cb16; irq-1 parte 1 pronta, sem commit: espera o ok).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -59,7 +59,8 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `mas-1` Malaio | 44 (1982–2025/26) | 3.880 | 44 | f3bef587 (no GitHub) | não |
 | `aus-1` Australiano | 49 (1977–2025/26) | 6.121 | 55 | 480d940d (no GitHub) | não |
 | `uzb-1` Uzbeque | 35 (1992–2026) | 7.813 | 41 | 8f85e2e7 (no GitHub) | não |
-| `chn-1` Chinês | 67 (1951–2026) | 6.944 | 135 | parte 1 eaf5088a (no GitHub); parte 2 sem commit (espera o ok) | não |
+| `chn-1` Chinês | 67 (1951–2026) | 6.944 | 135 | eaf5088a + b5f8cb16 (no GitHub) | não |
+| `irq-1` Iraquiano (parte 1) | 41 (1974/75–2025/26, de tabela única) | 11.053 | 64 | sem commit (espera o ok) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -84,8 +85,8 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 8 | Malásia | 45,642 | `mas-1` | pronto (f3bef587) |
 | 9 | Austrália | 46,078 | `aus-1` | pronto (480d940d) |
 | 10 | Uzbequistão | 45,349 | `uzb-1` | pronto (8f85e2e7) |
-| 11 | China | 43,897 | `chn-1` | parte 1 (eaf5088a); parte 2 (1951-1993) pronta (16/12), **sem commit** |
-| 12 | Iraque | 42,846 | `irq-1` | |
+| 11 | China | 43,897 | `chn-1` | pronto (eaf5088a + b5f8cb16) |
+| 12 | Iraque | 42,846 | `irq-1` | parte 1 pronta (22/12), **sem commit**; parte 2 (temporadas em fases) a fazer |
 | 13 | Jordânia | 40,880 | `jor-1` | |
 | 14 | Vietnã | 37,241 | `vie-1` | |
 | 15 | Singapura | 38,088 | `sgp-1` | |
@@ -244,13 +245,29 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
    - 1992 com título dividido (Pakhtakor campeão, Neftchi co-campeão, vice vazio; D-07; coluna `co_campeao`);
    - o ogol inverte o mando de 4 jogos (2017 e 2019, `JOGO_CORRIGE`); os autores e o público da RSSSF entram também nos
      jogos do ogol com o mesmo placar; o gol contra vem com o clube entre parênteses ("Nizometdinov(Q) 30 og").
-9. **China (`chn-1`): parte 1 (1994 a 2026) no GitHub (eaf5088a); parte 2 (1951 a 1993) pronta em 16/12**, sem commit
+9. **China (`chn-1`): parte 1 (1994 a 2026) no GitHub (eaf5088a); parte 2 (1951 a 1993) no GitHub (b5f8cb16)**
    (teste de carga OK com as duas: 67 edições, 6.944 jogos, 135 clubes). A parte 2 é do `historico.py` (classificação
    pela configuração `CLASSIFICACAO`: as tabelas de colocação de cada ano; tabelas publicadas, todas as do campeonato) e
    do `ler_hist.py` (seção do ano no `chinahist.html` e as páginas `china90` a `china93`; para nas outras competições do
    ano, `OUTRAS`; formatos de tabela de cada época: sem empates de 1981 a 1985, sem gols em 1981, saldo em 1985, pênaltis
    à parte em 1993, meio ponto em 1988, "-." para quem não concorria); identidade antiga em `clubes_chn.ANTIGAS`
    (`NOMES_ANTIGOS` para os sem clube herdeiro). Escopo na seção 7 (opção C, de 1951 a 2026, em duas partes; a parte 2, 1951 a 1993, vem depois, no mesmo
+10. **Iraque (`irq-1`): parte 1 pronta em 22/12**, sem commit (teste de carga OK: 41 edições, 11.053 jogos, 64 clubes).
+   Escopo na seção 7 (opção A, 1974/75 a 2025/26, em duas partes: a 1 com as 41 temporadas de tabela única, a 2 com as
+   12 em fases, `importar.PARTE_2`). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesi/`
+   (`iraq75.html` a `iraq09.html`, `iraq2010.html` em diante; `ARQUIVO` no `ler_rsssf.py`, com "2020" na página de
+   2019/20), ogol "liga-iraquiana" (2018/19 em diante), Wikipédia (temporadas com tabela e matriz). Modelo: `uzb-1`. O que
+   a liga tem de diferente:
+   - a tabela de confrontos ("Cross-Table"), lida por coluna (`_cruzada`; "3a0" jogo dado, "2*1" jogo da seleção
+     sub-19 em 1993/94; turno único com só a metade de cima) e juntada às rodadas em `fontes.rsssf_jogos` (quatro passos:
+     mesmo mando e placar; mando e placar invertidos; mesmo par com outro placar; o resto sem data);
+   - a lista das rodadas nem sempre diz o mando: nos pares de dois jogos, o mando pela matriz da Wikipédia (`importar`);
+     1991/92 com ida e volta na mesma linha (`JOGO_2`) e duas datas no cabeçalho;
+   - a RSSSF é a base quando tem todos os jogos (de 2018/19 a 2024/25 ela fecha a tabela e o ogol não); a matriz da
+     Wikipédia dá os jogos de 1979/80, 1989/90 e 2011/12;
+   - "-." na tabela para o excluído no meio da temporada (1990/91); a posição repetida sem número (1980/81);
+   - Amanat Baghdad = "Nadi Baghdad Al-Riyadhi" (Baghdad SC, 2009-2014); Al-Shabab de Baghdad e Al-Ittihad de Basra (há
+     os da Arábia Saudita).
    pacote). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: ogol "china-super-league" (id 117; o seletor das
    edições só está na página de uma edição, `temporadas_china-super-league.html` é a de 2022; 2002 e 2003 sem jogos;
    1998 e 1999 sem datas; de 2022 em diante a fase única é "1F"), RSSSF em `tablesc/` (`china90.html` a `china09.html`,
@@ -477,6 +494,11 @@ pacotes não mudaram.
   2025/26), opção A, recomendada pelo agente: 1982 é o ano do troféu da liga e o começo das listas de campeões da RSSSF
   e da Wikipédia. Fora: 1979 a 1981 (a liga era só a fase de classificação da Malaysia Cup, sem campeão) e a Malaysia
   Cup (fase das copas). Singapura (até 1994; Lions XII, 2012-2015) e o Brunei (DPMM) entram com o país deles.
+- 22/12, Iraque: **de 1974/75 a 2025/26** (opção A, recomendada pelo agente): a liga nacional, criada em 18/08/1974, como a
+  contagem de títulos da RSSSF e da Wikipédia (Al-Zawraa 14, Al-Shorta 8, Al-Quwa Al-Jawiya 8...). Fora a liga de Bagdá
+  (1948 a 1973), a liga dos institutos de 1973/74, a copa e a repescagem. As abandonadas (1984/85, 2002/03, 2003/04,
+  2013/14, 2019/20 e 2020) sem campeão, com a tabela do abandono. Do agente: em duas partes (a 2 com as temporadas em
+  fases).
 - 16/12, China: **de 1951 a 2026** (opção C, recomendada pelo agente: a história inteira da 1ª divisão, como a lista
   de campeões da Wikipédia; o mesmo critério do Japão e da Arábia Saudita), em duas partes: a parte 1, de 1994 a 2026 (a
   era profissional, com todos os jogos), e a parte 2, de 1951 a 1993 (amadora e semiprofissional: tabela, campeão e os

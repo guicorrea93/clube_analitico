@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1", "aus-1", "uzb-1", "chn-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
-PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas", "aus-1": "aus", "uzb-1": "uzb", "chn-1": "chn"}  # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1", "aus-1", "uzb-1", "chn-1", "irq-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
+PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas", "aus-1": "aus", "uzb-1": "uzb", "chn-1": "chn", "irq-1": "irq"}  # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -188,6 +188,17 @@ PENDENCIAS: dict[str, list[str]] = {
         "FC foram para a repescagem (fora do pacote) e ficam sem a marca de rebaixado.",
         "Autores dos gols só de 2001 a 2010 (a RSSSF de 1994 a 2000 e de 2011 em diante não tem); sem cartões e estádio. Fonte "
         "que resolveria: o site da CSL (csl-china.com), o sina.com.cn ou o FBref.",
+    ],
+    "irq-1": [
+        "Parte 1 (as 41 temporadas de tabela única) pronta; a parte 2 (as 12 em fases: 1988/89, 2000/01, 2003/04 a 2010/11, "
+        "2014/15 e 2015/16) fica para depois, no mesmo pacote.",
+        "Muitos jogos sem data (os que só a tabela de confrontos da RSSSF tem, de 1980/81 a 1999/00; os da matriz da "
+        "Wikipédia em 1979/80, 1989/90 e 2011/12); 1974/75 sem as datas na RSSSF. Fonte que resolveria: o arquivo da IFA "
+        "ou o kooora.com.",
+        "1991/92: os jogos da lista da RSSSF não fecham a tabela dela (22 pontos de erro em 8 clubes; a própria RSSSF avisa "
+        "que o mando nem sempre segue a ordem); 1992/93: cinco clubes saíram depois da rodada 46 e os que entraram ficaram "
+        "com a campanha deles (sem linha na classificação para os que saíram).",
+        "Autores dos gols só nos jogos da RSSSF que os têm (poucos); sem cartões e estádio.",
     ],
 }
 

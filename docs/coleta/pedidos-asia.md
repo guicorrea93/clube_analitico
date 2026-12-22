@@ -635,7 +635,7 @@ abaixo).
    semiprofissional), no mesmo pacote da parte 1. O pacote fica com 67 edições, 6.944 jogos (53 da parte 2), 135 clubes.
    Fontes: RSSSF (`chinahist.html`, as tabelas de 1951 a 1989, e as páginas de 1990 a 1993), Wikipédia en (lista de
    campeões com vice e 3º). Relatório em `docs/coleta/chn-1.md`.
-2. **Commit:** sem commit (espera o ok do Guilherme).
+2. **Commit:** b5f8cb16 (22/12, no GitHub).
 3. **Teste de carga:** `testar_carga.py chn-1` -> OK (67 edições, 6.944 jogos, 135 clubes novos), depois de dar a cidade
    a "Air Force" e "Navy" (o teste recusou: já existem na Nova Zelândia e na Tailândia). Varreduras: "na classificação
    sem jogar" de 1951 a 1992 (a RSSSF só tem as tabelas; esperado) e o Railways de 1953 (jogou a disputa do 4º lugar; a
@@ -656,3 +656,30 @@ abaixo).
    Hebei separados dos clubes de hoje); a configuração da classificação dos torneios (`historico.CLASSIFICACAO`); 1988 (a
    classificação agregada e o meio ponto).
 8. **Próximo:** Iraque (`irq-1`), com o escopo antes.
+
+## Recado de fim de coleta — `irq-1` (parte 1: as temporadas de tabela única) — 22/12/2026
+
+1. **Feito:** Campeonato Iraquiano, parte 1 do escopo de 22/12 (opção A, 1974/75 a 2025/26): as 41 temporadas de tabela
+   única. 11.053 jogos, 64 clubes, 1.514 gols com autor, sem cartões. Fontes: RSSSF (`tablesi/`: tabelas, rodadas e
+   tabelas de confrontos), ogol "liga-iraquiana" (2018/19 em diante), Wikipédia en (temporadas com a matriz de resultados,
+   clubes). Relatório em `docs/coleta/irq-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py irq-1` -> OK (41 edições, 11.053 jogos, 64 clubes novos). Varreduras: dois
+   clubes com dois jogos no mesmo dia, como na RSSSF (1977/78, 2002/03; explicados na edição); 1992/93, cinco clubes que
+   saíram depois da rodada 46 e não têm linha na classificação; 1993/94, a seleção sub-19 (na tabela junta com o Babil).
+4. **Ao agente 1:** carregar `irq-1` (país novo: `IRQ`, Iraque, AFC). Parte 1: as temporadas em fases (1988/89,
+   2000/01, 2003/04 a 2010/11, 2014/15, 2015/16) vêm na parte 2, no mesmo pacote. Sem campeão: 1984/85, 2002/03, 2013/14,
+   2019/20 e "2020" (temporada de um ano só, janeiro a junho de 2020). Muitos jogos sem data (tabela de confrontos e
+   matriz da Wikipédia). 1990/91: os excluídos no meio da temporada no fim da classificação.
+5. **Decisões:** campeão pela lista da RSSSF. Do agente (regra D-29 a; motivos no `clubes_irq.py`): Al-Quwa Al-Jawiya =
+   Al-Tayaran; Al-Talaba = Al-Jami'a; Amanat Baghdad = Al-Amana = Al-Baladiyat = Nadi Baghdad (Baghdad SC); Al-Tijara =
+   Al-Iktisad; Kirkuk = Wahid Huzairan; separados: Al-Rasheed ≠ Al-Karkh (vaga transferida em 1990), Al-Kahrabaa ≠
+   Al-Sina'at Al-Kahrabaiya, Naft Maysan ≠ Maysan, Babil ≠ Al-Hilla, Al-Muwasalat (a fusão de 1974/75) ≠ Al-Minaa. Regras
+   de fonte: a RSSSF como base quando tem todos os jogos; a matriz da Wikipédia para o mando dos pares e para os anos sem
+   jogos. **Nada espera o Guilherme.**
+6. **Não deu:** datas de muitos jogos (só a tabela de confrontos); 1974/75 sem as datas; 1991/92 com a lista de jogos a
+   22 pontos de erro da tabela; os autores dos gols, poucos. Fonte que resolveria: o arquivo da IFA ou o kooora.com.
+7. **Onde a revisão deve olhar primeiro:** a junção das rodadas com a tabela de confrontos (`fontes.rsssf_jogos`) e o
+   mando pela matriz da Wikipédia; Amanat Baghdad = Nadi Baghdad; Al-Rasheed x Al-Karkh; 1990/91, 1992/93 e 1993/94.
+8. **Próximo:** a parte 2 do Iraque (as 12 temporadas em fases), sem novo escopo; depois a Jordânia (`jor-1`), com o
+   escopo antes.
