@@ -742,3 +742,23 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
    - as junções e separações de clubes acima;
    - as 6 datas diferentes entre RSSSF e FTF (2016/17 e 2019/20).
 8. **Próxima competição:** a copa de Vanuatu (`van-copa`), 6ª da fase 2 pelo ranking, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — cok-copa — 16/12/2026
+
+1. **O que foi feito:** Cook Islands Cup (`cok-copa`), o Knock-Out Tournament da federação, entre os clubes da 1ª divisão
+   de Rarotonga: as 45 edições com campeão conhecido (1950, 1978-1985, 1991-2026), 104 jogos, 8 clubes (todos da cok-1).
+   Até 1997 só o campeão; 1998-2009 quase só a final; 2010-2026 o mata-mata. Fontes: RSSSF (lista e páginas de
+   temporada) e Wikipédia (campeões: batem todos; a edição de 2025 diverge na 1ª fase, vale a RSSSF).
+   Também nesta etapa: Vanuatu e Papua-Nova Guiné ficaram sem copa (aprovado pelo Guilherme; motivos no COMECE-AQUI).
+2. **Commit:** o deste recado ("Coleta Oceania: Cook Islands Cup (cok-copa); Vanuatu e Papua-Nova Guiné sem copa").
+3. **Teste de carga:** `cok-copa: 45 edições, 104 jogos, 0 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:** carregar `cok-copa` (tipo "copa", país `COK`, menu "Ilhas Cook · Cook Islands Cup");
+   23 edições só com o campeão; a final de 2016 com dois jogos (o primeiro "abd"); "1998/99" como temporada.
+5. **Decisões:** as do escopo de 16/12. Novas, do agente: o "Arorangi B" de 1998/99 é o "Puaikura B" que a cok-1 já tem;
+   o vice de 1984 vem da final da página (a lista só tem o campeão). Nada esperando o Guilherme.
+6. **O que não deu para coletar:** os campeões de 1951-1977 e 1986-1990; o mata-mata antes de 2010 (só a final, e em 2005
+   e 2008 nem ela); autores dos gols, cartões, estádio e público quase sempre.
+7. **Onde a revisão deve olhar primeiro:** 2025 (a Wikipédia tem Puaikura 1-0 Titikaveka e Avatiu 1-2 Matavera na 1ª fase;
+   a RSSSF, Matavera 2-0 Titikaveka e Avatiu 2-1 Puaikura); 1984 (a "Cup" pode ter sido um playoff dos quatro primeiros da
+   liga, segundo o agente de pesquisa).
+8. **Próxima competição:** a copa de Samoa (`sam-copa`), 9ª da fase 2 pelo ranking, com pesquisa e escopo antes.

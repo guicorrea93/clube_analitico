@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa", "tah-copa"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa", "tah-copa": "copa"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa", "tah-copa": "copa", "cok-copa": "cok"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -183,6 +183,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "1999-2026 o mata-mata da RSSSF, com lacunas em 2000-2002, 2011, 2012 e 2015.",
         "2016/17 a 2024/25 conferidos com o calendário da FTF (placar igual; 6 datas diferentes, vale a RSSSF; estádio e "
         "data completados pela FTF). Clubes da tah-1 e 38 só da copa (clubes_copa.py).",
+    ],
+    "cok-copa": [
+        "A Cook Islands Cup (Knock-Out Tournament de Rarotonga): as 45 edições com campeão conhecido (1950, 1978-1985, "
+        "1991-2026); até 1997 só o campeão; 1998-2009 quase só a final; 2010-2026 o mata-mata (5 a 7 jogos por ano).",
+        "2025: a Wikipédia dá outra 1ª fase e uma semifinal diferente; vale a RSSSF. Clubes = os da cok-1 (o Arorangi B "
+        "de 1998/99 é o Puaikura B).",
     ],
 }
 

@@ -21,7 +21,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Knockout Championship (Ilhas Salomão) | 2 (2011–2012) | 0 | 24 | 0 | 0 | 8 | 0 / 0 | sim | fd6bf7f1 | 0 | [sol-copa](sol-copa.md) |
 | Fiji FA Cup Tournament | 35 (1991–2026) | 0 | 518 | 0 | 0 | 14 | 23 / 3 | sim | 8212d77b | 0 | [fij-copa](fij-copa.md) |
 | Coupe de Calédonie | 71 (1954–2026) | 0 | 549 | 0 | 0 | 112 | 0 / 0 | sim | 426942c3 | 0 | [ncl-copa](ncl-copa.md) |
-| Coupe de Polynésie | 82 (1938–2026) | 19 | 612 | 0 | 0 | 71 | 0 / 0 | não | — | 0 | [tah-copa](tah-copa.md) |
+| Coupe de Polynésie | 82 (1938–2026) | 19 | 612 | 0 | 0 | 71 | 0 / 0 | sim | e4c545a8 | 0 | [tah-copa](tah-copa.md) |
+| Cook Islands Cup | 45 (1950–2026) | 17 | 104 | 0 | 0 | 8 | 0 / 0 | não | — | 0 | [cok-copa](cok-copa.md) |
 
 ## Pendências de todas as competições
 
@@ -98,6 +99,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **tah-copa:** A copa da FTF (Coupe de Tahiti / Coupe de Polynésie / Coupe Tahiti Nui), 1938-2026 pela lista principal da RSSSF (sem 1993; 2020 parou nas quartas: sem campeão, D-31); a Coupe de Tahiti paralela de 2001-2006 fica de fora.
 - **tah-copa:** Até 1998: 19 anos só com o campeão, os outros com a final (6 só com o vencedor); 1969/70 e 1970 completos; 1999-2026 o mata-mata da RSSSF, com lacunas em 2000-2002, 2011, 2012 e 2015.
 - **tah-copa:** 2016/17 a 2024/25 conferidos com o calendário da FTF (placar igual; 6 datas diferentes, vale a RSSSF; estádio e data completados pela FTF). Clubes da tah-1 e 38 só da copa (clubes_copa.py).
+- **cok-copa:** A Cook Islands Cup (Knock-Out Tournament de Rarotonga): as 45 edições com campeão conhecido (1950, 1978-1985, 1991-2026); até 1997 só o campeão; 1998-2009 quase só a final; 2010-2026 o mata-mata (5 a 7 jogos por ano).
+- **cok-copa:** 2025: a Wikipédia dá outra 1ª fase e uma semifinal diferente; vale a RSSSF. Clubes = os da cok-1 (o Arorangi B de 1998/99 é o Puaikura B).
 
 ## Próximas competições
 

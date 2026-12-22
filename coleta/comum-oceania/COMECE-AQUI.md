@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Coupe de Polynésie, a copa do Taiti, `tah-copa`).
+Última atualização: 16/12/2026 (Cook Islands Cup, `cok-copa`; Vanuatu e Papua-Nova Guiné sem copa).
 
 ## 1. Escopo e regras
 
@@ -46,7 +46,8 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `sol-copa` Knockout Championship (copa) | 2 (2011 e 2012) | 24 | 8 (os da sol-1) | "Knockout Championship das Ilhas Salomão (sol-copa)" | não |
 | `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | 8212d77b | não |
 | `ncl-copa` Coupe de Calédonie (copa) | 71 (1954–2026, sem 1955 e 2024; 2021 sem campeão) | 549 | 112 (57 só da copa) | 426942c3 | não |
-| `tah-copa` Coupe de Polynésie (copa) | 82 (1938–2026, sem 1993; 2020 sem campeão) | 612 | 71 (38 só da copa) | "Coupe de Polynésie, a copa do Taiti (tah-copa)" | não |
+| `tah-copa` Coupe de Polynésie (copa) | 82 (1938–2026, sem 1993; 2020 sem campeão) | 612 | 71 (38 só da copa) | e4c545a8 | não |
+| `cok-copa` Cook Islands Cup (copa) | 45 (1950, 1978–1985, 1991–2026) | 104 | 8 (os da cok-1) | "Cook Islands Cup (cok-copa)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -84,9 +85,12 @@ Kiribati para o fim e passar às copas):
 | 2 | Ilhas Salomão | Knockout Championship (2011-2012) | `sol-copa` | pronta em 16/12 (fd6bf7f1) |
 | 3 | Fiji | FACT, Fiji FA Cup Tournament (1991-2026) | `fij-copa` | pronta em 16/12 (8212d77b) |
 | 4 | Nova Caledônia | Coupe de Calédonie (1954-2026) | `ncl-copa` | pronta em 16/12 (426942c3) |
-| 5 | Taiti | Coupe de Polynésie / Tahiti Nui (1938-2026) | `tah-copa` | pronta em 16/12 |
-| 6 | Vanuatu | a copa nacional, se houver | `van-copa` | **próxima** (pesquisa e escopo antes) |
-| 7-11 | Papua-Nova Guiné ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
+| 5 | Taiti | Coupe de Polynésie / Tahiti Nui (1938-2026) | `tah-copa` | pronta em 16/12 (e4c545a8) |
+| 6 | Vanuatu | não há copa nacional (decisão de 16/12; ver "Vanuatu: sem copa") | — | pulada |
+| 7 | Papua-Nova Guiné | não há copa nacional de clubes (decisão de 16/12; ver "Papua-Nova Guiné: sem copa") | — | pulada |
+| 8 | Ilhas Cook | Cook Islands Cup (1950-2026) | `cok-copa` | pronta em 16/12 |
+| 9 | Samoa | a copa nacional, se houver | `sam-copa` | **próxima** (pesquisa e escopo antes) |
+| 10-11 | Samoa Americana, Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
 
 ### Estado de cada competição
 
@@ -173,7 +177,14 @@ Kiribati para o fim e passar às copas):
    no fim de `docs/coleta/pedidos-oceania.md`. No GitHub (426942c3).
 21. **Taiti (`tah-copa`): pronta em 16/12** (escopo aprovado; decisões abaixo, em "Taiti: escopo da copa"); a copa da
    FTF, 82 edições (1938-2026), 612 jogos, 71 clubes (38 só da copa); teste de carga OK; recado no fim de
-   `docs/coleta/pedidos-oceania.md`. **Próxima: a copa de Vanuatu (`van-copa`)**, com pesquisa e escopo antes.
+   `docs/coleta/pedidos-oceania.md`. No GitHub (e4c545a8).
+22. **Vanuatu: sem copa** (16/12, depois de pesquisa a fundo; o Guilherme aprovou pular): não há copa nacional em
+   mata-mata.
+23. **Papua-Nova Guiné: sem copa** (16/12, depois de pesquisa a fundo; o Guilherme aprovou pular): não há copa nacional
+   de clubes em mata-mata.
+24. **Ilhas Cook (`cok-copa`): pronta em 16/12** (escopo aprovado; decisões abaixo, em "Ilhas Cook: escopo da copa"); 45
+   edições, 104 jogos, os clubes da cok-1; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`.
+   **Próxima: a copa de Samoa (`sam-copa`)**, com pesquisa e escopo antes.
 
 ### Decisões do Guilherme (23/11)
 
@@ -325,6 +336,40 @@ Kiribati para o fim e passar às copas):
   (Marist nas Ilhas Salomão, Satellite FC na Costa do Marfim). Nomes das edições pelo título da página ("1977/78", não
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
+
+### Ilhas Cook: escopo da copa (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
+
+- `cok-copa` = a Cook Islands Cup (o Knock-Out Tournament da CIFA), só com os clubes da 1ª divisão de Rarotonga (as outras
+  ilhas têm copas próprias): as 45 edições com campeão conhecido na lista da RSSSF (1950, 1978-1985, 1991-2026); os anos
+  só com o campeão entram assim; "bt" como W.O. sem gols; todo o mata-mata das páginas (de 2010 em diante 5 a 7 jogos); a
+  final de 2016 com os dois jogos (o primeiro abandonado pelo mau tempo). Temporada pelo ano da lista ("1998/99" como a
+  RSSSF; a de 1999 teve a final em 29/01/2000).
+- Fora: Air New Zealand Cup (pré-temporada), Charity Shield (supercopa), copa da 2ª divisão, copas das outras ilhas,
+  National Football Championship e Cook Islands Games (seleções de distritos e ilhas).
+- Fontes: RSSSF e Wikipédia ("Cook Islands Cup"; "2025 Cook Islands Cup", que diverge da RSSSF na 1ª fase de 2025).
+  Código: `ler.py` (TRECHOS) e `importar.py` (clubes pela cok-1; o "Arorangi B" = "Puaikura B").
+
+### Papua-Nova Guiné: sem copa (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
+
+- Não há copa nacional de clubes em mata-mata. A PNGFA Cup (1988-2006) e a Besta Cup (2011-2019; 2016 sem campeão
+  conhecido; nada depois de 2019) são entre associações regionais (Lae, Madang, Morobe, PMSA, NCD PSSA...), com
+  eliminatórias por região e torneio final em Lae (grupos e mata-mata), como o IDC de Fiji. O National Club Championship
+  (desde 1976, com intervalos; 2019, 2024-2026: Pascol 2025, Sobou 2026) é um campeonato de clubes em formato de torneio
+  (eliminatórias regionais, grupos, semifinais e final). A FFPNG Champions League Cup (2018) é da federação rebelde.
+- Para a fase 4: a Besta Cup / PNGFA Cup (com o IDC de Fiji, torneios entre associações) e o National Club Championship
+  (torneio nacional de clubes). Fontes: RSSSF (pngcuphist; png2011, png2012a, png2014-png2019), Wikipédia ("Papua New
+  Guinea FA Cup", "Papua New Guinea National Club Championship") e The National (2024-2026).
+
+### Vanuatu: sem copa (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
+
+- Não há copa nacional em mata-mata. A VFF Cup (2005) e a VFF Bred Cup (2006-2010) eram o campeonato nacional antigo
+  (eliminatórias regionais e final, para a vaga na OFC; a Wikipédia as trata como antecessoras da liga); a TVL Cup
+  nacional só teve 2010 (Vaum United, final em ida e volta) e 2011 (Nalkutan, placar desconhecido); as finais de 2017
+  ("VFF TVL Cup"), 2018 e 2019 ("Vanuatu Club Championship") decidiam o título geral entre o campeão nacional e o de Port
+  Vila; Independence Cup, Port Vila Shield, Opening Cup, PVFA Cup, President's Cup e Champions Cup são só de Port Vila.
+- Para a fase 4: as finais de 2017-2019 (decisão do título geral / supercopa), a TVL Cup de 2010-2011, a Bred Cup de
+  2005-2009 (junto com a liga, se for o caso) e as copas de Port Vila (torneios regionais). Fontes: RSSSF (vanuatuchamp,
+  vanuatu05, 08, 09, 2011, 2017-2019) e OFC (archives-4367, archives-15125).
 
 ### Taiti: escopo da copa (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
 
