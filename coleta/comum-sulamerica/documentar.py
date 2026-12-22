@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3", "ecu-3", "par-3", "ven-3", "chi-3", "per-3"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3", "ecu-3", "par-3", "ven-3", "chi-3", "per-3", "bol-3"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
         "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2",
-        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3", "ecu-3": "ecu3", "par-3": "par3", "ven-3": "ven3", "chi-3": "chi3", "per-3": "per3"}
+        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3", "ecu-3": "ecu3", "par-3": "par3", "ven-3": "ven3", "chi-3": "chi3", "per-3": "per3", "bol-3": "bol3"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -351,6 +351,20 @@ PENDENCIAS: dict[str, list[str]] = {
         "JVM -> Corazón de León, FCR San Antonio -> Sporting Company) como um clube só; Deportivo Volante e Cultural "
         "Volante (Bambamarca) separados.",
         "40 clubes sem cidade.",
+    ],
+    "bol-3": [
+        "Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível da Bolívia; escopo A: a Copa Bolivia, 2012-2016, "
+        "o 3º nível nacional da época da Nacional B). Ainda não está no banco.",
+        "2016 só com as tabelas dos grupos (nenhuma fonte tem os jogos); em 2015 e 2016 o 3º lugar e a final foram "
+        "cancelados (campeão pelo saldo ou pela campanha).",
+        "Fora, e podem virar competições à parte: o Torneo Nacional Interprovincial (2011-2019, rota paralela dos clubes de "
+        "província; só a Wikipédia, com jogos em parte dos anos) e as ligas departamentais (Primera A).",
+        "Divergências jogos x tabela de 1 ou 2 gols em 2012, 2014 e 2015 (explicadas no relatório); 2015: placar invertido "
+        "na Wikipédia (Guaraní de Sucre 3-1 Ramiro Castillo, pelas duas tabelas).",
+        "Identidade a conferir: o San Joaquín de 2013 (Guayaramerín) separado do San Joaquín Gota de Oro da bol-2 (a "
+        "Wikipédia tem um artigo para cada); \"Universitario\" pelo grupo (Pando em 2012; Cochabamba e Beni em 2013); "
+        "\"Mariscal Sucre\" (2016) como o de Cobija e \"Stormers\" como o de Sucre.",
+        "1 clube sem cidade (Interfi, de Potosí, como já estava na bol-2).",
     ],
 }
 

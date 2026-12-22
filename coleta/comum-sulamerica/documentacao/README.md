@@ -31,7 +31,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Terceira Divisão Paraguaia | 83 (1939–2026) | 59 | 4024 | 0 | 0 | 61 | 7 / 10 | não | 492d2db3 | 0 | [par-3](par-3.md) |
 | Terceira Divisão Venezuelana | 24 (1999/00–2026) | 7 | 2865 | 0 | 0 | 242 | 7 / 8 | não | ba650736 | 0 | [ven-3](ven-3.md) |
 | Terceira Divisão Chilena | 48 (1981–2026) | 12 | 7515 | 6 | 0 | 170 | 26 / 12 | não | b6c216b1 | 0 | [chi-3](chi-3.md) |
-| Terceira Divisão Peruana | 20 (2006–2026) | 0 | 1459 | 3 | 0 | 260 | 6 / 2 | não | — | 0 | [per-3](per-3.md) |
+| Terceira Divisão Peruana | 20 (2006–2026) | 0 | 1459 | 3 | 0 | 260 | 6 / 2 | não | 811e84e8 | 0 | [per-3](per-3.md) |
+| Terceira Divisão Boliviana | 5 (2012–2016) | 1 | 136 | 2 | 0 | 46 | 2 / 3 | não | — | 0 | [bol-3](bol-3.md) |
 
 ## Pendências de todas as competições
 
@@ -159,6 +160,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **per-3:** Divergências jogos x tabela só na Liga 3 (2025: o Rauker FC desistiu e a página não lista os jogos dados 3-0; 2026: jogos que faltam nas duas fontes), explicadas no relatório.
 - **per-3:** Identidade a conferir: UD Ascensión como um clube só (Huancavelica; a RSSSF põe "(Abancay)" em 2018 e 2019); "Centro Social" (2024) como o Centro Social Pariacoto; os Maristas de Huacho (CSD, "Maristas Huacho", Deportivo) juntos; as mudanças de nome de 2026 (Construcción Civil -> Ucayali FC, Juventud Alfa -> Valle Sagrado FC, Alto Rendimiento JVM -> Corazón de León, FCR San Antonio -> Sporting Company) como um clube só; Deportivo Volante e Cultural Volante (Bambamarca) separados.
 - **per-3:** 40 clubes sem cidade.
+- **bol-3:** Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível da Bolívia; escopo A: a Copa Bolivia, 2012-2016, o 3º nível nacional da época da Nacional B). Ainda não está no banco.
+- **bol-3:** 2016 só com as tabelas dos grupos (nenhuma fonte tem os jogos); em 2015 e 2016 o 3º lugar e a final foram cancelados (campeão pelo saldo ou pela campanha).
+- **bol-3:** Fora, e podem virar competições à parte: o Torneo Nacional Interprovincial (2011-2019, rota paralela dos clubes de província; só a Wikipédia, com jogos em parte dos anos) e as ligas departamentais (Primera A).
+- **bol-3:** Divergências jogos x tabela de 1 ou 2 gols em 2012, 2014 e 2015 (explicadas no relatório); 2015: placar invertido na Wikipédia (Guaraní de Sucre 3-1 Ramiro Castillo, pelas duas tabelas).
+- **bol-3:** Identidade a conferir: o San Joaquín de 2013 (Guayaramerín) separado do San Joaquín Gota de Oro da bol-2 (a Wikipédia tem um artigo para cada); "Universitario" pelo grupo (Pando em 2012; Cochabamba e Beni em 2013); "Mariscal Sucre" (2016) como o de Cobija e "Stormers" como o de Sucre.
+- **bol-3:** 1 clube sem cidade (Interfi, de Potosí, como já estava na bol-2).
 
 ## Próximas competições
 

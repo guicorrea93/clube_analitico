@@ -2509,3 +2509,28 @@ ven-1.
    (Tacna); os dois "Deportivo Municipal" de 2024 na Wikipédia (Vice e Pangoa, pelo link de cada jogo); Deportivo Volante e
    Cultural Volante (Bambamarca) separados.
 8. **Próxima competição:** `bol-3` (3º nível da Bolívia), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — bol-3 — 22/12/2026
+
+1. **O que foi feito:** 3º nível boliviano (`bol-3`), fase 4 do plano, letra a (escopo A, ok do Guilherme em 22/12): a
+   Copa Bolivia, 5 edições de 2012 a 2016, o 3º nível nacional da época da Nacional B (os vices das ligas departamentais,
+   em dois grupos e mata-mata; os primeiros subiam à Nacional B). Uma edição por título da lista da RSSSF
+   `bolcuphist.html`. 136 jogos: RSSSF 2013 e o 3º lugar e a final de 2014 (páginas da bol-1); Wikipédia em espanhol 2012
+   e os grupos de 2014 e 2015; 2016 só com as tabelas. 6 clubes novos. Com ela o 3º nível está pronto nos nove países.
+2. **Commit:** o deste recado (`Coleta 3º nível boliviano (bol-3): 5 edições, 136 jogos`).
+3. **Teste de carga:** OK nos dois testes (6 clubes novos; aviso: 1 sem cidade, o Interfi, como já estava na bol-2).
+4. **Pedidos ao banco/painel (agente 1):** carregar `bol-3` (`tipo` liga, `nivel` 3). Nenhum outro pacote mudou.
+5. **Decisões:** escopo A. Fora, e podem virar competições à parte: o Torneo Nacional Interprovincial (2011-2019, rota
+   paralela dos clubes de província) e as ligas departamentais (Primera A). A "Copa Bolivia" de 1976-2002 da mesma página
+   da RSSSF é a copa da liga da 1ª divisão (depois Copa Aerosur) e também fica de fora. O jogo do 3º lugar é a fase
+   "Disputa do 3º lugar". 2015: o placar Guaraní de Sucre x Ramiro Castillo da Wikipédia (1-3) está invertido: as duas
+   tabelas publicadas só fecham com 3-1 (corrigido, com o motivo).
+6. **O que não deu (limite de fonte):** 2016 sem os jogos (nem a RSSSF nem a Wikipédia os têm: só as tabelas dos
+   grupos); em 2015 e 2016 o 3º lugar e a final foram cancelados (campeão pelo saldo ou pela campanha, nota da RSSSF).
+   Autores de gol só em 2 gols (2013). Conferência: 2 edições fecham (2013 e 2016), 3 divergem por 1 ou 2 gols (2012,
+   2014, 2015; nas de 2014 e 2015 a tabela da Wikipédia tem erros que a da RSSSF não tem).
+7. **Onde a revisão deve olhar primeiro:** o San Joaquín de 2013 (Guayaramerín) separado do San Joaquín Gota de Oro da
+   bol-2 (a Wikipédia tem um artigo para cada); "Universitario" pelo grupo (Pando em 2012; Cochabamba e Beni em 2013);
+   "Mariscal Sucre" (2016) como o de Cobija e "Stormers" como o de Sucre.
+8. **Próxima competição:** a definir com o Guilherme: o 4º nível e abaixo (fase 4, letra a) ou a letra b (supercopas e
+   copas da liga), pelo ranking FIFA; escopo antes.
