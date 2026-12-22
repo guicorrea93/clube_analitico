@@ -1521,3 +1521,55 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** `ken-1` (Quênia), depois da decisão do Guilherme sobre o escopo.
 
 País novo: Senegal (SEN).
+
+## Recado de fim de coleta — ken-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `ken-1` (Campeonato Queniano), 65 edições de 1961 a 2025/26: 62 com campeão, 1961 e 1971
+   (abandonados) e 2021/22 (anulada) sem campeão; 8.789 jogos (todos da RSSSF; 155 decididos fora de campo, 146 não
+   jogados, 47 abandonados, 17 só com o vencedor, 15 empates sem placar); 18.427 gols, 2.288 com autor; 0 cartões; 131
+   clubes, todos novos; artilheiro só em 2008 (o único com duas fontes: a página da RSSSF e a Wikipédia, como no
+   COD1-009). Fontes: RSSSF (lista de campeões, sem vice; páginas de quase todos os anos), ogol ("Kenya Premier League":
+   todos os jogos de 2009 a 2025/26, data e placar para conferir), Wikipédia (a lista de campeões do artigo "Kenyan
+   Premier League", copiada da RSSSF; artigos de temporada em inglês e em francês, 3ª fonte das tabelas).
+2. **Commit:** o deste recado (`Coleta Quênia (ken-1): 65 edições, 8.789 jogos`).
+3. **Teste de carga:** `ken-1: 65 edições, 8789 jogos, 131 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `ken-1`; **país novo: KEN (Quênia, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **três edições sem campeão** ("temporada não terminada"): 1961 e 1971 (sem jogos) e 2021/22 (com os jogos e a
+     tabela; o Tusker FC terminou em 1º, mas a federação anulou a temporada);
+   - **temporadas**: ano civil até 2018 (fora 1970/71 e 2002/03 a 2006/07), duas metades de 2018/19 em diante;
+   - **17 edições "sem jogos"** (7 só com o campeão, 7 só com a tabela final, 3 com a classificação incompleta) e **23 com
+     "jogos incompletos"** (a maior parte de 1965 a 2005/06);
+   - **2003/04:** a classificação abre com o torneio de 8 clubes (Ulinzi Stars campeão, Tusker FC vice) e segue com a
+     liga oficial; vários clubes da liga rebelde só aparecem no torneio;
+   - **2002/03:** o Ulinzi Stars é o campeão e o Coast Stars o vice (a final refeita); o Nzoia Sugar e o Tusker FC, da
+     primeira final (título cassado), ficam pela tabela dos grupos;
+   - clubes excluídos com os jogos anulados ficam no fim, com o motivo (2003/04, 2006/07, 2019/20, 2020/21);
+   - nomes que já existiam no banco levam a cidade ou o ano: "Bandari de Mombasa" (o da Tanzânia está na tan-1),
+     "Caledonians de Nairobi" (arg-1), "Black Stars (1964)" e "Brazil (1965)" (jam-1).
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional, como a lista da RSSSF (aprovado pelo Guilherme em 16/12); fora 1962 (sem
+     campeonato), a liga rebelde de 2003/04, a 2026/27, as copas e as divisões de baixo;
+   - decisões do Guilherme (16/12, opção A nas duas): 1961, 1971 e 2021/22 sem campeão (a Wikipédia dá o Tusker em
+     2021/22: vale a RSSSF); 2003/04 com a liga oficial (KFF/STC) e o torneio de 8 clubes, com o Ulinzi campeão;
+   - pela RSSSF: 1969 (Nakuru All Stars; a Wikipédia: "not held") e 2002/03 (Ulinzi Stars);
+   - identidade pela lista de títulos e pelas notas das páginas: AFC Leopards = Abaluhya; Tusker FC = Kenya Breweries;
+     Re-Union = Luo United (o Luo Union, fundido no Re-Union, separado); Imara FC = Maragoli United; Benham = Gema;
+     Kisumu Telkom = Kisumu Posta; Eldoret FC = Rivatex; Nairobi City Stars = World Hope = Kawangware; Karuturi Sports =
+     Sher Agencies (o ogol: "Vegpro FC"); Ushuru FC = KRA; Mount Kenya United = Nakumatt; Wazito FC = o Muhoroni Youth de
+     2023/24 (o de 2012 a 2022 é outro clube); o "Eldorado" da tabela de agosto de 1987 = Eldoret KCC;
+   - 2006/07: a liga unificada sem os jogos do AFC Leopards e do Shabana da liga paralela; Kangemi United e Mumias Sugar
+     com os jogos anulados;
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** boa parte dos jogos de 1963 a 2005/06 (a RSSSF não tem página de 1966, 1969, 1972 e
+   1988 a 1991; fonte que resolveria: o arquivo da FKF ou a imprensa de Nairóbi, East African Standard e Nation); o vice
+   dos anos sem tabela; parte dos autores dos gols e os cartões.
+7. **Onde a revisão deve olhar primeiro:** 2003/04 e 2002/03 (as ligas paralelas e os títulos decididos fora da liga);
+   2006/07 (a liga unificada e os anulados); 1977 (a tabela "patently absurd"); 1987 (o Eldorado); a identidade dos
+   nomes que mudam de clube com o ano ("Police", "Eldoret", "Kisumu", "Muhoroni Youth"); 2001, 2014 e 2020/21 (diferenças
+   pequenas).
+8. **Próxima competição:** `uga-1` (Uganda), depois da decisão do Guilherme sobre o escopo.
+
+País novo: Quênia (KEN).

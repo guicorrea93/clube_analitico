@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -369,6 +369,23 @@ PENDENCIAS: dict[str, list[str]] = {
         "Touré Kunda de 2010/11 e 2011/12; separados: Espoir de Saint-Louis e ASC La Linguère, Renaissance de Dakar e RS "
         "Yoff, Touré Kunda e Mbour Petite Côte. Nomes com a cidade: AS Douanes de Dakar e ASC Police de Dakar (os da "
         "Mauritânia estão na mtn-1).",
+    ],
+    "ken-1": [
+        "1963 a 1999: jogos incompletos ou só a tabela (a RSSSF não tem página de 1966, 1969, 1972 e 1988 a 1991); 1965, "
+        "1970/71, 1975, 1976, 1978, 1979, 1981 e 1987 com a classificação incompleta; 1968, 1992, 1993 e 1995 só com o "
+        "campeão. Fonte que resolveria: o arquivo da FKF ou o East African Standard e o Nation.",
+        "Jogos que faltam na página de 1998 a 2005/06 (as tabelas contam mais jogos); 1977 com a tabela que a RSSSF "
+        "chama de patently absurd. Divergências pequenas (sem terceira fonte) em 2001, 2006/07, 2014 e 2020/21.",
+        "Decisões do Guilherme (16/12, opção A nas duas): 1961, 1971 (abandonados) e 2021/22 (anulada; o Tusker em 1º) "
+        "sem campeão; 2003/04 com a liga oficial (KFF/STC) e o torneio de 8 clubes (Ulinzi Stars campeão), sem a liga "
+        "rebelde. Pela RSSSF: 1969 (Nakuru All Stars) e 2002/03 (Ulinzi, depois do título cassado do Nzoia).",
+        "A lista de campeões da Wikipédia en copia a da RSSSF (diverge em 1969 e 2021/22). Artilheiros só em 2008 (duas "
+        "fontes, COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.",
+        "Identidade a conferir: AFC Leopards = Abaluhya; Tusker FC = Kenya Breweries; Re-Union = Luo United (o Luo Union "
+        "separado); Kisumu Telkom = Kisumu Posta; Eldoret FC = Rivatex; Nairobi City Stars = World Hope = Kawangware; "
+        "Karuturi Sports = Sher Agencies (Vegpro FC no ogol); Ushuru = KRA; Wazito FC = o Muhoroni Youth de 2023/24 (o de "
+        "2012 a 2022 separado); o Eldorado da tabela de agosto de 1987 = Eldoret KCC. Nomes com a cidade ou o ano: "
+        "Bandari de Mombasa, Caledonians de Nairobi, Black Stars (1964), Brazil (1965).",
     ],
 }
 

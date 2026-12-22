@@ -1,0 +1,859 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1963,1,Nakuru All Stars,9,8,0,1,35,12,16,-8,campeao,"RSSSF (kenya63, linha 18)",punição/bônus de pontos (tabela publicada)
+1963,2,Feisal FC,9,7,0,2,30,16,14,-7,vice,"RSSSF (kenya63, linha 18)",punição/bônus de pontos (tabela publicada)
+1963,3,Mwenge,9,6,1,2,37,19,13,-6,,"RSSSF (kenya63, linha 18)",punição/bônus de pontos (tabela publicada)
+1963,4,Imara FC,9,6,1,2,28,22,13,-6,,"RSSSF (kenya63, linha 18)",punição/bônus de pontos (tabela publicada)
+1963,5,Luo Union,9,5,0,4,33,20,10,-5,,"RSSSF (kenya63, linha 18)",punição/bônus de pontos (tabela publicada)
+1963,6,Kakamega FC,9,4,1,4,20,23,9,-4,,"RSSSF (kenya63, linha 18)",punição/bônus de pontos (tabela publicada)
+1963,7,Nairobi Heroes,9,2,1,6,30,40,5,-2,,"RSSSF (kenya63, linha 18)",punição/bônus de pontos (tabela publicada)
+1963,8,Samia Union,9,2,1,6,29,43,5,-2,,"RSSSF (kenya63, linha 18)",punição/bônus de pontos (tabela publicada)
+1963,9,Marama,9,1,1,7,15,34,3,-1,,"RSSSF (kenya63, linha 18)",punição/bônus de pontos (tabela publicada)
+1963,10,Bunyore,9,0,2,7,13,41,2,0,,"RSSSF (kenya63, linha 18)",
+1964,1,Luo Union,10,9,0,1,56,14,18,-9,campeao,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,2,Mwenge,11,7,1,3,28,15,15,-7,vice,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,3,Feisal FC,11,7,0,4,31,25,14,-7,,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,4,Kisumu (1964),11,5,3,3,22,23,13,-5,,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,5,Nakuru All Stars,11,5,0,6,24,26,10,-5,,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,6,Juventus FC,11,5,0,6,25,30,10,-5,,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,7,Caledonians de Nairobi,9,4,1,4,14,22,9,-4,,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,8,Imara FC,10,3,2,5,18,24,8,-3,,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,9,AFC Leopards,11,2,4,5,16,24,8,-2,,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,10,Black Stars (1964),9,2,4,3,15,29,8,-2,,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,11,Kakamega FC,11,3,1,7,24,21,7,-3,,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1964,12,Nairobi Heroes,9,1,2,6,8,23,4,-1,,"RSSSF (kenya64, linha 16)",punição/bônus de pontos (tabela publicada)
+1965,1,Feisal FC,11,7,3,1,40,19,17,-7,campeao,"RSSSF (kenya65, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1965,2,Luo Union,11,,,,,,17,,vice,"RSSSF (kenya65, classificação incompleta)",
+1965,3,Mwenge,11,,,,,,17,,,"RSSSF (kenya65, classificação incompleta)",
+1965,4,Harambee Maseno,11,,,,,,16,,,"RSSSF (kenya65, classificação incompleta)",
+1965,5,Imara FC,11,,,,,,14,,,"RSSSF (kenya65, classificação incompleta)",
+1965,6,AFC Leopards,11,,,,,,12,,,"RSSSF (kenya65, classificação incompleta)",
+1965,7,Nakuru All Stars,10,,,,,,9,,,"RSSSF (kenya65, classificação incompleta)",
+1965,8,Nairobi Wanderers,11,3,1,7,,,7,-3,,"RSSSF (kenya65, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1965,9,Kakamega FC,9,3,0,6,,,6,-3,,"RSSSF (kenya65, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1965,10,Brazil (1965),10,2,1,7,,,5,-2,,"RSSSF (kenya65, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1965,11,Eldoret (1965),10,2,1,7,,,5,-2,,"RSSSF (kenya65, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1965,12,Black Stars (1964),11,2,1,8,,,5,-2,,"RSSSF (kenya65, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1966,1,AFC Leopards,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1967,1,AFC Leopards,22,18,3,1,84,18,39,-18,campeao,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,2,Kisumu All Stars,22,15,3,4,77,25,33,-15,vice,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,3,Luo Sports Club,22,11,5,6,56,36,27,-11,,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,4,Harambee Maseno,22,11,4,7,44,33,26,-11,,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,5,Feisal FC,22,11,4,7,44,42,26,-11,,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,6,Imara FC,22,9,6,7,35,37,24,-9,,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,7,Lake Warriors,22,9,4,9,52,49,22,-9,,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,8,Nakuru All Stars,22,7,8,7,39,42,22,-7,,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,9,Mwenge,22,8,4,10,34,48,20,-8,,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,10,FC Kitale,22,6,4,12,33,58,16,-6,,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,11,Nairobi Wanderers,22,2,1,19,13,44,5,-2,,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1967,12,Homa Bay Silver Stars,22,2,0,20,21,100,4,-2,,"RSSSF (kenya67, linha 19)",punição/bônus de pontos (tabela publicada)
+1968,1,Gor Mahia,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1969,1,Nakuru All Stars,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1970/71,1,AFC Leopards,19,17,2,0,54,4,36,-17,campeao,"RSSSF (kenya70, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1970/71,2,Tusker FC,,,,,,,,,vice,"RSSSF (kenya70, classificação incompleta)",
+1970/71,3,Gor Mahia,,,,,,,,,,"RSSSF (kenya70, classificação incompleta)",
+1972,1,Tusker FC,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1973,1,AFC Leopards,2,2,0,0,3,1,4,-2,campeao,"RSSSF (kenya73, linha 16)",punição/bônus de pontos (tabela publicada)
+1973,2,Nakuru Wanderers,2,1,0,1,3,2,2,-1,vice,"RSSSF (kenya73, linha 16)",punição/bônus de pontos (tabela publicada)
+1973,3,Gor Mahia,2,0,0,2,2,5,0,0,,"RSSSF (kenya73, linha 16)",
+1974,1,Gor Mahia,30,24,2,4,91,29,50,-24,campeao,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,2,Luo Union,30,22,4,4,74,29,48,-22,vice,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,3,Tusker FC,30,18,8,4,80,31,44,-18,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,4,Mwenge,30,18,7,5,50,38,43,-18,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,5,Kenya Prisons,30,18,5,7,60,33,41,-18,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,6,Champion FC,30,16,4,10,52,43,36,-16,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,7,Bata Bullets,30,11,8,11,43,38,30,-11,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,8,Black Mamba,30,8,10,12,40,37,26,-8,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,9,Nakuru Wanderers,30,6,13,11,38,52,25,-6,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,10,Benham,30,10,4,16,34,46,24,-10,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,11,Kenya Farmers Association,30,11,2,17,46,59,24,-11,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,12,Hakati Sportif,30,9,6,15,38,45,24,-9,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,13,Lake Warriors,30,7,9,14,33,45,23,-7,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,14,Kisumu All Stars,30,7,5,18,37,68,19,-7,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,15,Digo United,30,5,3,22,32,92,13,-5,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1974,16,Feisal FC,30,3,4,23,26,61,10,-3,,"RSSSF (kenya74, linha 18)",punição/bônus de pontos (tabela publicada)
+1975,1,Luo Union,26,20,3,3,74,23,43,-20,campeao,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1975,2,Gor Mahia,26,19,4,3,69,23,42,-19,vice,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1975,3,AFC Leopards,26,15,6,5,56,28,38,-13,,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1975,4,Mwenge,26,15,5,6,52,32,35,-15,,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1975,5,Tusker FC,26,14,4,8,69,35,32,-14,,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1975,6,Imara FC,26,9,8,9,42,41,26,-9,,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1975,7,Bata Bullets,26,10,4,12,38,43,24,-10,,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1975,8,Kenya Farmers Association,,,,,,,26,,,"RSSSF (kenya75, classificação incompleta)",
+1975,9,Kenya Prisons,,,,,,,26,,,"RSSSF (kenya75, classificação incompleta)",
+1975,10,Western Stars,,,,,,,26,,,"RSSSF (kenya75, classificação incompleta)",
+1975,11,Kenya Police,26,7,5,14,47,69,19,-7,,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1975,12,Champion FC,26,4,6,16,30,60,14,-4,,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1975,13,Black Mamba,26,4,4,18,32,70,12,-4,,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1975,14,Kisumu All Stars,26,3,5,18,22,75,11,-3,,"RSSSF (kenya75, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,1,Gor Mahia,22,17,5,0,51,20,39,-17,campeao,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,2,Luo Union,22,13,7,2,41,17,33,-13,vice,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,3,Tusker FC,22,12,7,3,43,22,31,-12,,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,4,Mwenge,22,11,5,6,41,22,27,-11,,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,5,AFC Leopards,22,10,5,7,39,20,27,-8,,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,6,Imara FC,22,9,5,8,46,36,23,-9,,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,7,Nakuru Wanderers,22,9,3,10,31,45,21,-9,,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,8,Kenya Prisons,22,7,4,11,30,39,18,-7,,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,9,Kenya Police,22,6,4,12,29,35,16,-6,,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,10,Bata Bullets,22,,,,17,34,14,,,"RSSSF (kenya76, classificação incompleta)",
+1976,11,MoW Kakamega,22,4,6,12,31,60,14,-4,,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1976,12,Champion FC,22,1,1,20,10,62,3,-1,,"RSSSF (kenya76, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1977,1,Tusker FC,20,12,6,2,48,20,30,-12,campeao,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,2,Gor Mahia,19,11,6,2,25,14,28,-11,vice,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,3,AFC Leopards,19,10,7,2,38,19,27,-10,,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,4,Kenya Farmers Association,21,10,7,4,43,26,27,-10,,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,5,Luo Union,19,8,7,4,28,24,23,-8,,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,6,Mwenge,17,4,7,6,19,27,15,-4,,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,7,Imara FC,17,4,6,7,21,25,14,-4,,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,8,Nakuru Wanderers,20,4,6,10,23,37,14,-4,,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,9,Western Stars,19,3,7,9,21,34,13,-3,,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,10,Kenya Prisons,16,4,4,8,19,25,12,-4,,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,11,Kisumu Black Mamba,22,3,9,10,21,35,15,-3,,"RSSSF (kenya77, linha 243)",punição/bônus de pontos (tabela publicada)
+1977,12,Black Mamba,15,2,5,8,21,33,9,-2,,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1977,13,Black Stars (1964),18,4,0,14,18,40,8,-4,,"RSSSF (kenya77, linha 218)",punição/bônus de pontos (tabela publicada)
+1978,1,Tusker FC,,,,,,,,,campeao,"RSSSF (kenya78, classificação incompleta)",
+1978,2,Gor Mahia,,,,,,,,,vice,"RSSSF (kenya78, classificação incompleta)",
+1978,3,AFC Leopards,,,,,,,,,,"RSSSF (kenya78, classificação incompleta)",
+1979,1,Gor Mahia,,,,,,,,,campeao,"RSSSF (kenya79, classificação incompleta)",
+1979,2,Re-Union,,,,,,,,,vice,"RSSSF (kenya79, classificação incompleta)",
+1979,3,Kenya Farmers Association,,,,,,,,,,"RSSSF (kenya79, classificação incompleta)",
+1980,1,AFC Leopards,24,17,4,3,47,18,38,-17,campeao,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,2,Gor Mahia,24,13,6,5,39,24,32,-13,vice,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,3,MoW Kakamega,24,13,5,6,44,40,31,-13,,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,4,Kenya Farmers Association,24,14,2,8,44,36,30,-14,,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,5,Tusker FC,24,12,4,8,46,26,28,-12,,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,6,Hakati Sportif,24,9,8,7,36,35,28,-7,,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,7,Re-Union,24,9,6,9,50,41,24,-9,,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,8,Lake Warriors,24,9,6,9,38,35,24,-9,,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,9,Nakuru Wanderers,24,8,4,12,38,47,20,-8,,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,10,Kahawa Cannons,24,7,5,12,27,35,19,-7,,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,11,Imara FC,24,6,4,14,38,49,16,-6,,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,12,Kisumu All Stars,24,4,6,14,27,47,14,-4,rebaixado,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1980,13,Benham,24,2,6,16,20,60,10,-2,rebaixado,"RSSSF (kenya80, linha 36)",punição/bônus de pontos (tabela publicada)
+1981,1,AFC Leopards,34,26,4,4,70,23,56,-26,campeao,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,2,Gor Mahia,34,21,5,8,68,32,47,-21,vice,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,3,Kenya Textile Mills,34,16,9,9,,,41,-16,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,4,Tusker FC,34,15,10,9,51,42,40,-15,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,5,MoW Kakamega,34,16,6,12,60,47,38,-16,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,6,Lake Warriors,34,16,6,12,48,46,38,-16,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,7,Re-Union,34,13,9,12,37,45,35,-13,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,8,Nzoia Sugar,34,13,8,13,32,53,34,-13,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,9,Bata Bullets,34,14,6,14,57,61,34,-14,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,10,Feisal FC,34,11,12,11,37,45,34,-11,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,11,Hakati Sportif,34,13,7,14,44,43,33,-13,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,12,Scarlet,34,9,14,11,52,60,32,-9,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,13,Nakuru Wanderers,34,13,6,15,40,47,32,-13,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,14,Kenya Farmers Association,34,10,8,16,38,50,28,-10,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,15,Kisumu Telkom,34,9,10,15,39,54,28,-9,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,16,Kenya Police,34,8,9,17,37,58,25,-8,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,17,Kahawa Cannons,34,5,10,19,36,51,20,-5,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1981,18,Mwangaza,34,3,11,20,31,75,17,-3,,"RSSSF (kenya81, classificação incompleta)",punição/bônus de pontos (tabela publicada)
+1982,1,AFC Leopards,34,24,6,4,56,15,54,-24,campeao,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,2,Gor Mahia,34,20,13,1,59,23,53,-20,vice,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,3,Tusker FC,34,19,10,5,57,34,48,-19,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,4,Scarlet,34,20,7,7,69,38,47,-20,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,5,Bata Bullets,34,16,11,7,54,36,43,-16,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,6,Kenya Textile Mills,34,17,8,9,66,47,42,-17,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,7,MoW Kakamega,34,14,7,13,58,47,35,-14,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,8,Kenatco,34,12,10,12,50,50,34,-12,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,9,Transcom,34,12,9,13,58,56,33,-12,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,10,Re-Union,34,11,11,12,57,53,33,-11,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,11,Nzoia Sugar,34,11,11,12,50,44,33,-11,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,12,Kahawa United,34,10,8,16,45,55,28,-10,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,13,Lake Warriors,34,9,10,15,34,51,28,-9,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,14,Hakati Sportif,34,8,11,15,37,54,27,-8,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,15,Busia United,34,7,10,17,39,53,24,-7,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,16,Kisumu All Stars,34,6,7,21,39,68,19,-6,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,17,Feisal FC,34,7,3,24,31,72,17,-7,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1982,18,Stony Athi,34,5,4,25,24,87,14,-5,,"RSSSF (kenya82, linha 16)",punição/bônus de pontos (tabela publicada)
+1983,1,Gor Mahia,38,27,8,3,84,28,62,-27,campeao,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,2,Scarlet,38,26,8,4,81,36,60,-26,vice,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,3,AFC Leopards,38,21,13,4,66,21,55,-21,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,4,Tusker FC,38,20,10,8,71,44,55,-15,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,5,Bata Bullets,38,19,11,8,73,56,49,-19,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,6,Motcom,38,19,10,9,64,40,48,-19,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,7,Kisumu Telkom,38,19,8,11,62,41,46,-19,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,8,Kenya Textile Mills,38,18,10,10,68,52,46,-18,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,9,Transcom,38,15,9,14,59,51,39,-15,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,10,Nzoia Sugar,38,10,17,11,43,41,37,-10,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,11,Kahawa United,38,10,15,13,46,55,35,-10,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,12,Eldoret FC,38,13,9,16,56,83,35,-13,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,13,Re-Union,38,12,10,16,52,62,34,-12,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,14,Cargo,38,12,10,16,38,51,34,-12,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,15,Nakuru Wanderers,38,10,10,18,47,60,30,-10,rebaixado,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,16,Benham,38,6,16,16,31,49,28,-6,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,17,Imara FC,38,8,8,22,35,70,24,-8,,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,18,Kenatco,38,7,8,23,28,61,22,-7,rebaixado,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,19,Blue Triangle,38,3,9,26,19,76,16,-2,rebaixado,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1983,20,Pan Paper,38,3,5,30,29,75,11,-3,rebaixado,"RSSSF (kenya83, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,1,Gor Mahia,34,25,6,3,86,27,57,-24,campeao,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,2,AFC Leopards,34,22,9,3,73,30,53,-22,vice,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,3,Scarlet,34,22,5,7,58,25,49,-22,,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,4,Tusker FC,34,16,11,7,52,34,43,-16,,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,5,Bata Bullets,34,14,11,9,36,28,39,-14,,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,6,Motcom,34,13,11,10,46,43,37,-13,,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,7,Nzoia Sugar,34,11,14,9,33,36,36,-11,,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,8,Eldoret FC,34,13,9,12,43,41,35,-13,,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,9,Kenya Textile Mills,34,12,10,12,63,48,34,-12,,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,10,Transcom,34,11,11,12,39,40,33,-11,,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,11,Kisumu Telkom,34,12,9,13,41,47,33,-12,,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,12,Re-Union,34,11,9,14,49,53,31,-11,,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,13,Kisumu All Stars,34,11,8,15,38,58,30,-11,rebaixado,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,14,Cargo,34,8,11,15,33,46,27,-8,rebaixado,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,15,Kahawa United,34,8,10,16,34,48,26,-8,rebaixado,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,16,Kahawa Cannons,34,8,8,18,33,58,24,-8,rebaixado,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,17,Benham,34,4,8,22,28,73,16,-4,rebaixado,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1984,18,Mombasa Wanderers,34,1,8,25,20,70,10,-1,rebaixado,"RSSSF (kenya84, linha 37)",punição/bônus de pontos (tabela publicada)
+1985,1,Gor Mahia,33,24,7,2,67,17,55,-24,campeao,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,2,AFC Leopards,32,23,4,5,66,26,50,-23,vice,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,3,Tusker FC,33,19,7,7,49,28,45,-19,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,4,Scarlet,34,17,9,8,48,23,43,-17,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,5,Bata Bullets,34,13,13,8,47,38,39,-13,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,6,Kisumu Telkom,34,13,12,9,37,33,38,-13,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,7,Motcom,34,12,12,10,35,40,36,-12,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,8,Transcom,34,14,7,13,49,49,35,-14,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,9,Re-Union,32,10,13,9,39,33,33,-10,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,10,Shabana,33,10,12,11,39,39,32,-10,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,11,Nzoia Sugar,34,9,12,13,30,34,30,-9,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,12,Kenya Textile Mills,34,8,13,13,30,34,29,-8,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,13,Nakuru Police,34,11,6,17,34,52,28,-11,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,14,Baruti,33,8,9,16,31,44,25,-8,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,15,FC Kitale,32,8,9,15,29,47,25,-8,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,16,Maziwa,33,7,7,19,26,42,21,-7,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,17,Eldoret FC,34,5,10,19,24,47,20,-5,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1985,18,Mombasa Wanderers,30,3,8,19,27,60,14,-3,,"RSSSF (kenya85, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,1,AFC Leopards,38,33,5,0,96,21,71,-33,campeao,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,2,Gor Mahia,38,26,9,3,80,22,61,-26,vice,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,3,Scarlet,38,16,18,4,55,23,50,-16,,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,4,Tusker FC,38,15,18,5,43,25,48,-15,,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,5,Kahawa United,38,16,11,11,53,37,43,-16,,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,6,Shabana,38,18,7,13,55,46,43,-18,,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,7,Motcom,38,14,14,10,37,29,42,-14,,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,8,Bata Bullets,38,16,10,12,54,47,42,-16,,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,9,Kenya Textile Mills,38,17,7,14,45,39,41,-17,,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,10,Re-Union,38,13,14,11,47,38,40,-13,,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,11,Kisumu Telkom,38,13,13,12,35,33,39,-13,rebaixado,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,12,Nzoia Sugar,38,10,16,12,39,37,36,-10,rebaixado,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,13,Mumias Sugar,38,10,12,16,38,43,32,-10,rebaixado,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,14,Transcom,38,11,9,18,40,56,31,-11,rebaixado,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,15,Mombasa Wanderers,38,10,8,20,24,56,28,-10,,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,16,FC Kitale,38,6,14,18,24,52,26,-6,rebaixado,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,17,Black Mamba,38,6,11,21,31,65,23,-6,rebaixado,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,18,Blue Triangle,38,7,9,22,30,81,23,-7,rebaixado,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,19,Nakuru Police,38,6,10,22,25,52,22,-6,rebaixado,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1986,20,Posta Eldoret,38,4,11,23,21,53,19,-4,rebaixado,"RSSSF (kenya86, linha 14)",punição/bônus de pontos (tabela publicada)
+1987,1,Gor Mahia,,,,,,,56,,campeao,"RSSSF (kenya87, classificação incompleta)",
+1987,2,AFC Leopards,,,,,,,54,,vice,"RSSSF (kenya87, classificação incompleta)",
+1987,3,Shabana,,,,,,,50,,,"RSSSF (kenya87, classificação incompleta)",
+1987,4,Tusker FC,,,,,,,46,,,"RSSSF (kenya87, classificação incompleta)",
+1987,5,Kahawa United,,,,,,,46,,,"RSSSF (kenya87, classificação incompleta)",
+1987,6,Motcom,,,,,,,44,,,"RSSSF (kenya87, classificação incompleta)",
+1987,7,Bata Bullets,,,,,,,40,,,"RSSSF (kenya87, classificação incompleta)",
+1987,8,Kenya Textile Mills,,,,,,,40,,,"RSSSF (kenya87, classificação incompleta)",
+1987,9,Scarlet,,,,,,,39,,,"RSSSF (kenya87, classificação incompleta)",
+1987,10,Re-Union,,,,,,,38,,,"RSSSF (kenya87, classificação incompleta)",
+1987,11,Lenana Warriors,,,,,,,35,,,"RSSSF (kenya87, classificação incompleta)",
+1987,12,Volcano,,,,,,,34,,,"RSSSF (kenya87, classificação incompleta)",
+1987,13,Eldoret KCC,,,,,,,33,,,"RSSSF (kenya87, classificação incompleta)",
+1987,14,Kenya Grain Growers,,,,,,,32,,,"RSSSF (kenya87, classificação incompleta)",
+1987,15,Kisumu All Stars,,,,,,,30,,,"RSSSF (kenya87, classificação incompleta)",
+1987,16,Busia Simba,,,,,,,25,,,"RSSSF (kenya87, classificação incompleta)",
+1987,17,Hakati Sportif,,,,,,,15,,,"RSSSF (kenya87, classificação incompleta)",
+1987,18,Feisal FC,,,,,,,13,,,"RSSSF (kenya87, classificação incompleta)",
+1987,19,Kisima Bombers,,,,,,,9,,rebaixado,"RSSSF (kenya87, classificação incompleta)",
+1988,1,AFC Leopards,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1989,1,AFC Leopards,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1990,1,Gor Mahia,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1991,1,Gor Mahia,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1992,1,AFC Leopards,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1993,1,Gor Mahia,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1994,1,Tusker FC,40,26,9,5,70,26,61,-26,campeao,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,2,Gor Mahia,40,23,13,4,48,20,59,-23,vice,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,3,Utalii FC,40,18,18,4,54,33,54,-18,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,4,Eldoret FC,40,17,14,9,53,28,48,-17,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,5,AFC Leopards,40,19,10,11,55,33,48,-19,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,6,Mumias Sugar,40,17,11,12,51,40,45,-17,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,7,Eldoret KCC,40,13,17,10,38,29,43,-13,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,8,Kisumu Telkom,40,15,12,13,49,37,42,-15,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,9,Alaskan FC,40,17,10,13,49,35,42,-19,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,10,Nzoia Sugar,40,16,7,17,40,44,39,-16,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,11,Bandari de Mombasa,40,14,11,15,39,43,39,-14,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,12,Waterworks,40,13,13,14,40,48,39,-13,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,13,Re-Union,40,9,18,13,37,43,36,-9,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,14,Shabana,40,13,9,18,40,45,35,-13,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,15,Scarlet,40,11,12,17,43,54,34,-11,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,16,Sony Sugar,40,11,11,18,31,44,33,-11,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,17,Transcom,40,8,15,17,37,49,31,-8,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,18,Kenya Prisons,40,8,15,17,32,48,31,-8,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,19,Barclays,40,8,15,17,30,52,31,-8,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,20,AFC Kamili,40,9,12,19,33,55,30,-9,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1994,21,Muhoroni,40,4,12,24,22,70,20,-4,,"RSSSF (kenya94, linha 14)",punição/bônus de pontos (tabela publicada)
+1995,1,Gor Mahia,,,,,,,,,campeao,lista de campeões da RSSSF (kenyachamp.html),
+1996,1,Tusker FC,34,20,11,3,48,20,71,0,campeao,"RSSSF (kenya96, linha 14)",
+1996,2,AFC Leopards,34,18,11,5,52,21,65,0,vice,"RSSSF (kenya96, linha 14)",
+1996,3,Eldoret KCC,34,18,9,7,41,23,63,0,,"RSSSF (kenya96, linha 14)",
+1996,4,Mumias Sugar,34,16,6,12,44,20,54,0,,"RSSSF (kenya96, linha 14)",
+1996,5,Shabana,34,14,9,11,29,32,51,0,,"RSSSF (kenya96, linha 14)",
+1996,6,Eldoret FC,34,12,13,9,42,33,49,0,,"RSSSF (kenya96, linha 14)",
+1996,7,Gor Mahia,34,12,13,9,27,21,49,0,,"RSSSF (kenya96, linha 14)",
+1996,8,Kisumu Telkom,34,13,8,13,33,26,47,0,,"RSSSF (kenya96, linha 14)",
+1996,9,Re-Union,34,11,14,9,40,34,47,0,,"RSSSF (kenya96, linha 14)",
+1996,10,Sony Sugar,34,12,11,11,36,30,47,0,,"RSSSF (kenya96, linha 14)",
+1996,11,Ulinzi Stars,34,10,14,10,32,32,44,0,,"RSSSF (kenya96, linha 14)",
+1996,12,Transcom,34,10,9,15,30,34,39,0,,"RSSSF (kenya96, linha 14)",
+1996,13,Bandari de Mombasa,34,10,8,16,28,40,38,0,,"RSSSF (kenya96, linha 14)",
+1996,14,Utalii FC,34,6,18,10,27,33,36,0,,"RSSSF (kenya96, linha 14)",
+1996,15,Nzoia Sugar,34,9,9,16,31,45,36,0,,"RSSSF (kenya96, linha 14)",
+1996,16,Kenya Navy,34,7,14,13,26,38,35,0,rebaixado,"RSSSF (kenya96, linha 14)",
+1996,17,Mafuko Bombers,34,7,11,16,24,44,32,0,rebaixado,"RSSSF (kenya96, linha 14)",
+1996,18,Viatu Sportif,34,4,4,26,20,75,16,0,rebaixado,"RSSSF (kenya96, linha 14)",
+1997,1,Utalii FC,34,18,12,4,45,26,66,0,campeao,"RSSSF (kenya97, linha 58)",
+1997,2,Shabana,34,11,8,15,37,47,41,0,vice,"RSSSF (kenya97, linha 69)",
+1997,3,Gor Mahia,34,18,10,6,42,16,64,0,,"RSSSF (kenya97, linha 58)",
+1997,4,Kisumu Telkom,34,9,12,13,23,33,39,0,,"RSSSF (kenya97, linha 69)",
+1997,5,Mumias Sugar,34,18,8,8,59,29,62,0,,"RSSSF (kenya97, linha 58)",
+1997,6,Re-Union,34,7,15,12,32,42,36,0,,"RSSSF (kenya97, linha 69)",
+1997,7,AFC Leopards,34,17,12,5,48,25,62,-1,,"RSSSF (kenya97, linha 58)",punição/bônus de pontos (tabela publicada)
+1997,8,Tusker FC,34,14,11,9,45,33,53,0,,"RSSSF (kenya97, linha 58)",
+1997,9,Nzoia Sugar,34,13,10,11,35,32,49,0,,"RSSSF (kenya97, linha 58)",
+1997,10,Ulinzi Stars,34,12,10,12,34,34,46,0,,"RSSSF (kenya97, linha 58)",
+1997,11,Chemelil Sugar,34,10,16,8,31,31,46,0,,"RSSSF (kenya97, linha 58)",
+1997,12,Reli FC,34,11,13,10,25,26,46,0,,"RSSSF (kenya97, linha 58)",
+1997,13,Sony Sugar,34,8,11,15,29,40,35,0,,"RSSSF (kenya97, linha 69)",
+1997,14,Bandari de Mombasa,34,8,7,19,25,43,31,0,rebaixado,"RSSSF (kenya97, linha 69)",
+1997,15,Pan Paper,34,6,12,16,22,48,30,0,rebaixado,"RSSSF (kenya97, linha 69)",
+1997,16,Transcom,34,5,11,18,25,45,26,0,rebaixado,"RSSSF (kenya97, linha 69)",
+1997,17,Eldoret FC,1,0,1,0,1,1,1,0,,calculada (fora das tabelas publicadas),
+1998,1,AFC Leopards,34,20,9,5,49,27,69,0,campeao,"RSSSF (kenya98, linha 17)",
+1998,2,Mumias Sugar,34,18,12,4,42,20,66,0,vice,"RSSSF (kenya98, linha 17)",
+1998,3,Gor Mahia,34,17,9,8,50,22,60,0,,"RSSSF (kenya98, linha 17)",
+1998,4,Utalii FC,34,16,10,8,39,29,58,0,,"RSSSF (kenya98, linha 17)",
+1998,5,Eldoret KCC,34,13,13,8,27,19,52,0,,"RSSSF (kenya98, linha 17)",
+1998,6,Sony Sugar,34,12,14,8,38,33,50,0,,"RSSSF (kenya98, linha 17)",
+1998,7,Ulinzi Stars,34,12,14,8,34,30,50,0,,"RSSSF (kenya98, linha 17)",
+1998,8,Nzoia Sugar,34,11,14,9,43,37,47,0,,"RSSSF (kenya98, linha 17)",
+1998,9,Tusker FC,34,12,11,11,41,37,47,0,,"RSSSF (kenya98, linha 17)",
+1998,10,Oserian,34,12,10,12,35,38,46,0,,"RSSSF (kenya98, linha 17)",
+1998,11,Kisumu Telkom,34,8,14,12,27,35,38,0,,"RSSSF (kenya98, linha 17)",
+1998,12,Shabana,34,10,8,16,33,54,38,0,,"RSSSF (kenya98, linha 17)",
+1998,13,Eldoret FC,34,8,13,13,32,34,37,0,,"RSSSF (kenya98, linha 17)",
+1998,14,Chemelil Sugar,34,7,15,12,26,35,36,0,,"RSSSF (kenya98, linha 17)",
+1998,15,Re-Union,33,9,6,18,33,40,33,0,,"RSSSF (kenya98, linha 17)",
+1998,16,Green Berets,34,6,12,16,24,45,30,0,rebaixado,"RSSSF (kenya98, linha 17)",
+1998,17,Reli FC,34,7,8,19,28,51,29,0,rebaixado,"RSSSF (kenya98, linha 17)",
+1998,18,Mafuko Bombers,33,4,14,15,21,38,26,0,rebaixado,"RSSSF (kenya98, linha 17)",
+1998,19,Mathare United,1,1,0,0,2,1,3,0,,calculada (fora das tabelas publicadas),
+1999,1,Tusker FC,25,12,9,4,41,21,45,0,campeao,"RSSSF (kenya99, linha 17)",
+1999,2,Mumias Sugar,26,15,7,4,35,15,52,0,vice,"RSSSF (kenya99, linha 17)",
+1999,3,AFC Leopards,27,14,10,3,31,16,52,0,,"RSSSF (kenya99, linha 17)",
+1999,4,Mathare United,25,14,5,6,32,18,47,0,,"RSSSF (kenya99, linha 17)",
+1999,5,Nzoia Sugar,26,12,8,6,32,24,44,0,,"RSSSF (kenya99, linha 17)",
+1999,6,Gor Mahia,24,13,3,8,32,20,42,0,,"RSSSF (kenya99, linha 17)",
+1999,7,Utalii FC,27,10,11,6,30,27,41,0,,"RSSSF (kenya99, linha 17)",
+1999,8,Oserian,27,11,6,10,26,22,39,0,,"RSSSF (kenya99, linha 17)",
+1999,9,Eldoret KCC,25,10,7,8,32,26,37,0,,"RSSSF (kenya99, linha 17)",
+1999,10,Chemelil Sugar,27,8,12,7,21,21,36,0,,"RSSSF (kenya99, linha 17)",
+1999,11,Coast Stars,25,9,8,8,30,24,35,0,,"RSSSF (kenya99, linha 17)",
+1999,12,Shabana,25,8,10,7,22,18,34,0,,"RSSSF (kenya99, linha 17)",
+1999,13,KCB,33,8,14,11,33,34,38,0,,"RSSSF (kenya99, linha 526)",
+1999,14,Kisumu Telkom,24,7,10,7,22,24,31,0,,"RSSSF (kenya99, linha 30)",
+1999,15,Ulinzi Stars,23,7,8,8,24,24,29,0,,"RSSSF (kenya99, linha 30)",
+1999,16,Re-Union,26,8,5,13,24,31,29,0,,"RSSSF (kenya99, linha 30)",
+1999,17,Sony Sugar,26,6,10,10,21,24,28,0,,"RSSSF (kenya99, linha 30)",
+1999,18,Brooke Bond,26,4,7,15,20,42,19,0,,"RSSSF (kenya99, linha 30)",
+1999,19,Red Berets,29,5,3,21,28,56,18,0,,"RSSSF (kenya99, linha 30)",
+1999,20,Eldoret FC,14,3,6,5,8,11,15,0,,calculada (fora das tabelas publicadas),
+1999,21,Kisumu All Stars,27,0,4,23,7,84,4,0,,calculada (fora das tabelas publicadas),
+2000,1,Tusker FC,21,15,3,3,46,13,48,0,campeao,"RSSSF (kenya00, linha 22)",
+2000,2,Mathare United,21,12,6,3,38,9,42,0,vice,"RSSSF (kenya00, linha 42)",
+2000,3,Chemelil Sugar,22,13,4,5,32,16,43,0,,"RSSSF (kenya00, linha 22)",
+2000,4,Nzoia Sugar,22,12,6,4,28,12,42,0,,"RSSSF (kenya00, linha 42)",
+2000,5,Oserian,22,10,10,2,27,11,40,0,,"RSSSF (kenya00, linha 42)",
+2000,6,Mumias Sugar,22,11,6,5,31,12,39,0,,"RSSSF (kenya00, linha 22)",
+2000,7,Gor Mahia,22,10,8,4,25,15,38,0,,"RSSSF (kenya00, linha 22)",
+2000,8,KCB,21,9,10,2,28,12,37,0,,"RSSSF (kenya00, linha 42)",
+2000,9,AFC Leopards,22,9,6,7,23,17,33,0,,"RSSSF (kenya00, linha 42)",
+2000,10,Utalii FC,22,7,9,6,29,26,30,0,,"RSSSF (kenya00, linha 22)",
+2000,11,Ulinzi Stars,22,6,11,5,20,17,29,0,,"RSSSF (kenya00, linha 22)",
+2000,12,Coast Stars,22,8,4,10,19,19,28,0,,"RSSSF (kenya00, linha 42)",
+2000,13,Kisima Bombers,22,7,8,7,20,24,29,0,,"RSSSF (kenya00, linha 22)",
+2000,14,Shabana,22,8,4,10,22,32,28,0,,"RSSSF (kenya00, linha 42)",
+2000,15,Sony Sugar,21,7,6,8,20,20,27,0,,"RSSSF (kenya00, linha 22)",
+2000,16,Nakuru Police,22,7,3,12,24,28,24,0,,"RSSSF (kenya00, linha 42)",
+2000,17,Pan Paper,22,7,5,10,24,30,26,0,rebaixado,"RSSSF (kenya00, linha 22)",
+2000,18,Brooke Bond,22,6,5,11,25,36,23,0,rebaixado,"RSSSF (kenya00, linha 42)",
+2000,19,Kisumu Telkom,22,6,5,11,12,27,23,0,rebaixado,"RSSSF (kenya00, linha 42)",
+2000,20,Eldoret KCC,22,5,4,13,20,33,19,0,rebaixado,"RSSSF (kenya00, linha 22)",
+2000,21,Administration Police,22,5,7,10,21,31,22,0,rebaixado,"RSSSF (kenya00, linha 42)",
+2000,22,Re-Union,22,4,6,12,18,44,18,0,rebaixado,"RSSSF (kenya00, linha 22)",
+2000,23,Kimbo FC,22,3,2,17,12,47,11,0,rebaixado,"RSSSF (kenya00, linha 22)",
+2001,1,Oserian,37,28,4,5,73,19,88,0,campeao,"RSSSF (kenya01, linha 17)",
+2001,2,Mathare United,37,25,6,6,55,22,81,0,vice,"RSSSF (kenya01, linha 17)",
+2001,3,Mumias Sugar,36,20,8,8,48,27,68,0,,"RSSSF (kenya01, linha 17)",
+2001,4,Tusker FC,38,20,9,9,49,30,69,0,,"RSSSF (kenya01, linha 17)",
+2001,5,AFC Leopards,37,17,14,6,50,25,65,0,,"RSSSF (kenya01, linha 17)",
+2001,6,Nzoia Sugar,34,13,14,7,31,21,53,0,,"RSSSF (kenya01, linha 17)",
+2001,7,Sony Sugar,35,14,10,11,37,30,52,0,,"RSSSF (kenya01, linha 17)",
+2001,8,Utalii FC,34,13,12,9,46,36,51,0,,"RSSSF (kenya01, linha 17)",
+2001,9,Gor Mahia,37,13,9,15,36,34,48,0,,"RSSSF (kenya01, linha 17)",
+2001,10,Kisima Bombers,35,12,9,14,44,45,45,0,,"RSSSF (kenya01, linha 17)",
+2001,11,Ulinzi Stars,34,12,9,13,30,33,45,0,,"RSSSF (kenya01, linha 17)",
+2001,12,KCB,36,10,10,16,34,47,40,0,,"RSSSF (kenya01, linha 17)",
+2001,13,Coast Stars,33,9,12,12,21,29,39,0,,"RSSSF (kenya01, linha 17)",
+2001,14,Red Berets,32,8,11,13,30,36,35,0,,"RSSSF (kenya01, linha 17)",
+2001,15,Shabana,32,7,12,13,22,38,33,0,,"RSSSF (kenya01, linha 17)",
+2001,16,Chemelil Sugar,34,7,10,17,26,50,31,0,,"RSSSF (kenya01, linha 17)",
+2001,17,Mombasa Heroes,34,9,4,21,30,62,31,0,,"RSSSF (kenya01, linha 17)",
+2001,18,Brooke Bond,36,8,6,22,30,55,30,0,,"RSSSF (kenya01, linha 17)",
+2001,19,Kisumu Telkom,34,6,8,20,19,48,26,0,,"RSSSF (kenya01, linha 17)",
+2001,20,Nakuru Police,31,5,7,19,20,46,22,0,,"RSSSF (kenya01, linha 17)",
+2002,1,Oserian,20,15,3,2,51,11,48,0,campeao,"RSSSF (kenya02, linha 17)",
+2002,2,Nzoia Sugar,20,14,3,3,28,12,45,0,vice,"RSSSF (kenya02, linha 32)",
+2002,3,Mumias Sugar,20,14,4,2,30,12,46,0,,"RSSSF (kenya02, linha 17)",
+2002,4,Mathare United,19,13,2,4,34,12,41,0,,"RSSSF (kenya02, linha 32)",
+2002,5,Tusker FC,20,10,8,2,20,9,38,0,,"RSSSF (kenya02, linha 17)",
+2002,6,Kenya Pipeline,20,11,4,5,27,15,35,-2,,"RSSSF (kenya02, linha 32)",punição/bônus de pontos (tabela publicada)
+2002,7,Utalii FC,18,9,5,4,25,15,32,0,,"RSSSF (kenya02, linha 32)",
+2002,8,Chemelil Sugar,20,8,4,8,24,24,28,0,,"RSSSF (kenya02, linha 17)",
+2002,9,Coast Stars,20,9,4,7,27,23,31,0,,"RSSSF (kenya02, linha 32)",
+2002,10,Sony Sugar,20,6,8,6,13,16,26,0,,"RSSSF (kenya02, linha 17)",
+2002,11,AFC Leopards,19,9,3,7,21,16,30,0,,"RSSSF (kenya02, linha 32)",
+2002,12,Ulinzi Stars,20,5,10,5,18,16,25,0,,"RSSSF (kenya02, linha 17)",
+2002,13,Thika United,20,6,5,9,13,12,23,0,,"RSSSF (kenya02, linha 17)",
+2002,14,Brooke Bond,19,6,4,9,19,23,22,0,rebaixado,"RSSSF (kenya02, linha 32)",
+2002,15,Kisima Bombers,20,6,4,10,18,22,22,0,,"RSSSF (kenya02, linha 32)",
+2002,16,Pan Paper,20,5,7,8,17,23,22,0,rebaixado,"RSSSF (kenya02, linha 17)",
+2002,17,KCB,20,4,5,11,19,32,17,0,rebaixado,"RSSSF (kenya02, linha 17)",
+2002,18,Shabana,19,3,6,10,11,26,15,0,rebaixado,"RSSSF (kenya02, linha 32)",
+2002,19,Mombasa Heroes,20,4,2,14,12,37,17,3,rebaixado,"RSSSF (kenya02, linha 17)",punição/bônus de pontos (tabela publicada)
+2002,20,Red Berets,20,2,8,10,10,31,14,0,rebaixado,"RSSSF (kenya02, linha 32)",
+2002,21,Gor Mahia,20,3,4,13,10,35,13,0,rebaixado,"RSSSF (kenya02, linha 17)",
+2002,22,Re-Union,20,2,3,15,10,40,9,0,rebaixado,"RSSSF (kenya02, linha 32)",
+2002/03,1,Ulinzi Stars,19,8,5,6,23,23,29,0,campeao,"RSSSF (kenya03, linha 18)",
+2002/03,2,Coast Stars,20,10,6,4,22,15,36,0,vice,"RSSSF (kenya03, linha 46)",
+2002/03,3,Tusker FC,20,12,5,3,32,14,41,0,,"RSSSF (kenya03, linha 18)",
+2002/03,4,Nzoia Sugar,19,11,5,3,28,13,38,0,,"RSSSF (kenya03, linha 46)",
+2002/03,5,Mumias Sugar,20,13,6,1,35,6,45,0,,"RSSSF (kenya03, linha 46)",
+2002/03,6,Mathare United,20,11,3,6,36,18,36,0,,"RSSSF (kenya03, linha 18)",
+2002/03,7,Utalii FC,20,11,4,5,29,12,37,0,,"RSSSF (kenya03, linha 46)",
+2002/03,8,Thika United,20,9,7,4,25,18,34,0,,"RSSSF (kenya03, linha 18)",
+2002/03,9,Kenya Pipeline,20,10,4,6,18,11,34,0,,"RSSSF (kenya03, linha 46)",
+2002/03,10,Red Berets,20,7,6,7,22,21,27,0,,"RSSSF (kenya03, linha 18)",
+2002/03,11,Gor Mahia,18,7,5,6,18,13,26,0,,"RSSSF (kenya03, linha 46)",
+2002/03,12,KCB,19,5,9,5,22,21,24,0,,"RSSSF (kenya03, linha 18)",
+2002/03,13,Pan Paper,20,5,9,6,18,20,24,0,,"RSSSF (kenya03, linha 18)",
+2002/03,14,AFC Leopards,20,5,7,8,20,22,22,0,,"RSSSF (kenya03, linha 46)",
+2002/03,15,Karuturi Sports,19,7,3,9,15,18,24,0,,"RSSSF (kenya03, linha 46)",
+2002/03,16,Chemelil Sugar,19,5,8,6,21,23,23,0,,"RSSSF (kenya03, linha 18)",
+2002/03,17,Sony Sugar,20,5,7,8,17,19,22,0,,"RSSSF (kenya03, linha 18)",
+2002/03,18,Shabana,18,2,6,10,8,21,12,0,,"RSSSF (kenya03, linha 46)",
+2002/03,19,Mombasa Heroes,20,5,6,9,17,27,21,0,,"RSSSF (kenya03, linha 18)",
+2002/03,20,Re-Union,18,2,3,13,11,37,9,0,,"RSSSF (kenya03, linha 46)",
+2002/03,21,Nairobi City Stars,19,1,5,13,11,40,8,0,,"RSSSF (kenya03, linha 18)",
+2002/03,22,Kisima Bombers,18,1,3,14,4,40,6,0,,"RSSSF (kenya03, linha 46)",
+2002/03,23,Brooke Bond,0,0,0,0,0,0,0,0,,calculada (fora das tabelas publicadas),
+2002/03,24,Oserian,3,0,0,3,0,6,0,0,,calculada (fora das tabelas publicadas),
+2003/04,1,Ulinzi Stars,18,9,7,2,26,10,34,0,campeao,"RSSSF (kenya04, linha 367)",
+2003/04,2,Tusker FC,2,1,1,0,1,0,4,0,vice,"RSSSF (kenya04, linha 688)",
+2003/04,3,Chemelil Sugar,20,11,5,4,26,11,38,0,,"RSSSF (kenya04, linha 367)",
+2003/04,4,Kenya Pipeline,2,1,0,1,3,3,3,0,,"RSSSF (kenya04, linha 703)",
+2003/04,5,Sony Sugar,15,6,5,4,15,12,23,0,,"RSSSF (kenya04, linha 367)",
+2003/04,6,Coast Stars,17,11,2,4,21,14,35,0,,"RSSSF (kenya04, linha 367)",
+2003/04,7,Securicor,19,7,5,7,28,25,26,0,,"RSSSF (kenya04, linha 367)",
+2003/04,8,Pan Paper,18,6,7,5,14,13,25,0,,"RSSSF (kenya04, linha 367)",
+2003/04,9,Kisumu Telkom,16,5,5,6,15,18,20,0,,"RSSSF (kenya04, linha 367)",
+2003/04,10,Red Berets,19,4,7,8,12,15,19,0,,"RSSSF (kenya04, linha 367)",
+2003/04,11,Shabana,14,5,3,6,13,15,18,0,,"RSSSF (kenya04, linha 367)",
+2003/04,12,Kangemi United,18,4,6,8,17,21,18,0,,"RSSSF (kenya04, linha 367)",
+2003/04,13,Re-Union,15,4,6,5,14,25,18,0,,"RSSSF (kenya04, linha 367)",
+2003/04,14,Administration Police,20,4,5,11,12,23,17,0,,"RSSSF (kenya04, linha 367)",
+2003/04,15,AFC Leopards,15,3,6,6,11,14,15,0,,"RSSSF (kenya04, linha 367)",
+2003/04,16,Mombasa Heroes,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,"Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora (""Cook 'N Lite were excluded mid-January""); a tabela da página não conta os jogos dele"
+2003/04,17,Nairobi City Stars,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,"Kawangware excluído em 11 de novembro, sem jogar (""Kawangware were excluded on Nov 11 after failing to play a match"")"
+2004/05,1,Ulinzi Stars,22,14,7,1,30,10,49,0,campeao,"RSSSF (kenya05, linha 17)",
+2004/05,2,Tusker FC,22,12,6,4,28,16,42,0,vice,"RSSSF (kenya05, linha 38)",
+2004/05,3,Mumias Sugar,22,17,5,0,43,7,56,0,,"RSSSF (kenya05, linha 17)",
+2004/05,4,Mathare United,22,12,6,4,29,16,42,0,,"RSSSF (kenya05, linha 38)",
+2004/05,5,Red Berets,22,11,7,4,23,20,40,0,,"RSSSF (kenya05, linha 38)",
+2004/05,6,Dubai Bank,22,12,2,8,35,22,38,0,,"RSSSF (kenya05, linha 17)",
+2004/05,7,Nzoia Sugar,22,11,5,6,25,15,38,0,,"RSSSF (kenya05, linha 17)",
+2004/05,8,Chemelil Sugar,22,10,7,5,24,14,37,0,,"RSSSF (kenya05, linha 38)",
+2004/05,9,Thika United,22,9,5,8,16,15,32,0,,"RSSSF (kenya05, linha 38)",
+2004/05,10,KCB,22,7,7,8,14,18,28,0,,"RSSSF (kenya05, linha 17)",
+2004/05,11,Sony Sugar,22,6,12,4,18,15,30,0,,"RSSSF (kenya05, linha 38)",
+2004/05,12,AFC Leopards,22,7,7,8,18,23,28,0,,"RSSSF (kenya05, linha 17)",
+2004/05,13,Kenya Pipeline,22,7,8,7,22,20,29,0,,"RSSSF (kenya05, linha 38)",
+2004/05,14,Kangemi United,22,6,8,8,19,23,26,0,,"RSSSF (kenya05, linha 17)",
+2004/05,15,Nairobi City Stars,22,7,7,8,22,23,28,0,,"RSSSF (kenya05, linha 38)",
+2004/05,16,Kisumu Telkom,22,6,8,8,17,25,26,0,,"RSSSF (kenya05, linha 17)",
+2004/05,17,Karuturi Sports,22,6,8,8,12,16,26,0,,"RSSSF (kenya05, linha 38)",
+2004/05,18,Shabana,22,7,5,10,14,22,26,0,,"RSSSF (kenya05, linha 17)",
+2004/05,19,Gor Mahia,22,6,7,9,20,16,25,0,rebaixado,"RSSSF (kenya05, linha 17)",
+2004/05,20,Securicor,22,7,4,11,17,23,25,0,rebaixado,"RSSSF (kenya05, linha 38)",
+2004/05,21,Pan Paper,22,3,6,13,17,30,15,0,rebaixado,"RSSSF (kenya05, linha 38)",
+2004/05,22,National Bank of Kenya,22,2,8,12,16,34,14,0,rebaixado,"RSSSF (kenya05, linha 17)",
+2004/05,23,Administration Police,22,0,8,14,12,32,8,0,rebaixado,"RSSSF (kenya05, linha 38)",
+2004/05,24,Re-Union,22,1,3,18,5,41,6,0,rebaixado,"RSSSF (kenya05, linha 17)",
+2005/06,1,Sony Sugar,38,21,12,5,48,17,75,0,campeao,"RSSSF (kenya06, linha 16)",
+2005/06,2,Tusker FC,38,21,11,6,60,28,74,0,vice,"RSSSF (kenya06, linha 16)",
+2005/06,3,Thika United,38,19,10,9,44,27,67,0,,"RSSSF (kenya06, linha 16)",
+2005/06,4,Ulinzi Stars,38,17,13,8,58,32,64,0,,"RSSSF (kenya06, linha 16)",
+2005/06,5,Mumias Sugar,38,17,13,8,39,23,64,0,,"RSSSF (kenya06, linha 16)",
+2005/06,6,Karuturi Sports,38,16,14,8,52,29,62,0,,"RSSSF (kenya06, linha 16)",
+2005/06,7,Nairobi City Stars,38,14,13,11,43,41,55,0,,"RSSSF (kenya06, linha 16)",
+2005/06,8,Mathare United,38,12,18,8,41,27,54,0,,"RSSSF (kenya06, linha 16)",
+2005/06,9,Chemelil Sugar,38,11,17,10,27,22,50,0,,"RSSSF (kenya06, linha 16)",
+2005/06,10,Agro-Chemical,38,12,12,14,42,42,48,0,,"RSSSF (kenya06, linha 16)",
+2005/06,11,Coast Stars,38,12,11,15,40,45,47,0,,"RSSSF (kenya06, linha 16)",
+2005/06,12,Securicor,38,11,14,13,40,45,44,-3,,"RSSSF (kenya06, linha 16)",punição/bônus de pontos (tabela publicada)
+2005/06,13,Mathare Youth,38,9,16,13,31,39,43,0,,"RSSSF (kenya06, linha 16)",
+2005/06,14,KCB,38,10,13,15,37,51,43,0,,"RSSSF (kenya06, linha 16)",
+2005/06,15,Kangemi United,38,10,12,16,35,43,42,0,,"RSSSF (kenya06, linha 16)",
+2005/06,16,Gor Mahia,38,12,9,17,26,46,42,-3,,"RSSSF (kenya06, linha 16)",punição/bônus de pontos (tabela publicada)
+2005/06,17,Red Berets,38,9,14,15,33,44,41,0,,"RSSSF (kenya06, linha 16)",
+2005/06,18,AFC Leopards,38,9,10,19,29,47,37,0,rebaixado,"RSSSF (kenya06, linha 16)",
+2005/06,19,Shabana,38,8,9,21,29,60,33,0,rebaixado,"RSSSF (kenya06, linha 16)",
+2005/06,20,Kisumu Telkom,38,3,13,22,19,65,22,0,rebaixado,"RSSSF (kenya06, linha 16)",
+2006/07,1,Tusker FC,30,16,11,3,43,21,59,0,campeao,"RSSSF (kenya07, linha 14)",
+2006/07,2,Mathare United,30,15,11,4,34,13,56,0,vice,"RSSSF (kenya07, linha 14)",
+2006/07,3,Sony Sugar,30,14,13,3,35,15,55,0,,"RSSSF (kenya07, linha 14)",
+2006/07,4,Red Berets,30,13,7,10,35,35,46,0,,"RSSSF (kenya07, linha 14)",
+2006/07,5,Karuturi Sports,30,12,9,9,34,31,45,0,,"RSSSF (kenya07, linha 14)",
+2006/07,6,Ulinzi Stars,30,11,10,9,31,28,43,0,,"RSSSF (kenya07, linha 14)",
+2006/07,7,Chemelil Sugar,30,12,6,12,30,26,42,0,,"RSSSF (kenya07, linha 14)",
+2006/07,8,Nairobi City Stars,30,11,9,10,32,29,42,0,,"RSSSF (kenya07, linha 14)",
+2006/07,9,Thika United,30,8,15,7,24,21,39,0,,"RSSSF (kenya07, linha 14)",
+2006/07,10,Mathare Youth,30,9,7,14,23,33,34,0,,"RSSSF (kenya07, linha 14)",
+2006/07,11,Gor Mahia,30,9,7,14,24,36,34,0,,"RSSSF (kenya07, linha 14)",
+2006/07,12,Agro-Chemical,30,8,9,13,27,28,33,0,,"RSSSF (kenya07, linha 14)",
+2006/07,13,Mahakama,30,8,7,15,28,43,31,0,,"RSSSF (kenya07, linha 14)",
+2006/07,14,KCB,30,7,9,14,30,33,30,0,,"RSSSF (kenya07, linha 14)",
+2006/07,15,Homegrown,30,8,5,17,24,44,29,0,rebaixado,"RSSSF (kenya07, linha 14)",
+2006/07,16,Coast Stars,30,7,7,16,31,49,28,0,rebaixado,"RSSSF (kenya07, linha 14)",
+2006/07,17,AFC Leopards,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,"os jogos da liga paralela (KFF PL) não entram na liga unificada (""all matches from previous leagues are included in the standings, apart from those involving AFC Leopards and Shabana"")"
+2006/07,18,Kangemi United,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,"desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
+2006/07,19,Mumias Sugar,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,"dissolvido em junho de 2007, com todos os resultados anulados (""disbanded; all results annulled"")"
+2006/07,20,Shabana,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,os jogos da liga paralela (KFF PL) não entram na liga unificada
+2008,1,Mathare United,30,18,9,3,47,22,63,0,campeao,"RSSSF (kenya08, linha 14)",
+2008,2,Sony Sugar,30,17,9,4,34,17,60,0,vice,"RSSSF (kenya08, linha 14)",
+2008,3,Agro-Chemical,30,13,9,8,28,24,48,0,,"RSSSF (kenya08, linha 14)",
+2008,4,Ulinzi Stars,30,12,9,9,30,25,45,0,,"RSSSF (kenya08, linha 14)",
+2008,5,Thika United,30,11,10,9,23,20,43,0,,"RSSSF (kenya08, linha 14)",
+2008,6,Chemelil Sugar,30,10,10,10,28,22,40,0,,"RSSSF (kenya08, linha 14)",
+2008,7,Nairobi City Stars,30,11,7,12,25,31,40,0,,"RSSSF (kenya08, linha 14)",
+2008,8,Tusker FC,30,9,12,9,36,36,39,0,,"RSSSF (kenya08, linha 14)",
+2008,9,Gor Mahia,30,10,9,11,20,23,39,0,,"RSSSF (kenya08, linha 14)",
+2008,10,Karuturi Sports,30,8,14,8,17,19,38,0,,"RSSSF (kenya08, linha 14)",
+2008,11,KCB,30,8,12,10,23,27,36,0,,"RSSSF (kenya08, linha 14)",
+2008,12,Red Berets,30,8,9,13,26,31,33,0,,"RSSSF (kenya08, linha 14)",
+2008,13,Bandari de Mombasa,30,9,6,15,28,36,33,0,,"RSSSF (kenya08, linha 14)",
+2008,14,Western Stima,30,9,6,15,32,41,33,0,,"RSSSF (kenya08, linha 14)",
+2008,15,Mahakama,30,8,8,14,27,34,32,0,rebaixado,"RSSSF (kenya08, linha 14)",
+2008,16,Mathare Youth,30,6,7,17,27,43,25,0,rebaixado,"RSSSF (kenya08, linha 14)",
+2009,1,Sofapaka,30,16,11,3,39,21,59,0,campeao,"RSSSF (kenya09, linha 30)",
+2009,2,Mathare United,30,15,8,7,39,23,53,0,vice,"RSSSF (kenya09, linha 30)",
+2009,3,Thika United,30,13,12,5,31,19,51,0,,"RSSSF (kenya09, linha 30)",
+2009,4,Tusker FC,30,14,6,10,47,30,48,0,,"RSSSF (kenya09, linha 30)",
+2009,5,Gor Mahia,30,15,1,14,39,33,46,0,,"RSSSF (kenya09, linha 30)",
+2009,6,Nairobi City Stars,30,11,10,9,30,29,43,0,,"RSSSF (kenya09, linha 30)",
+2009,7,Karuturi Sports,30,9,13,8,19,17,40,0,,"RSSSF (kenya09, linha 30)",
+2009,8,Chemelil Sugar,30,10,10,10,28,28,40,0,,"RSSSF (kenya09, linha 30)",
+2009,9,Sony Sugar,30,11,7,12,29,31,40,0,,"RSSSF (kenya09, linha 30)",
+2009,10,Ulinzi Stars,30,8,15,7,24,26,39,0,,"RSSSF (kenya09, linha 30)",
+2009,11,Western Stima,30,8,12,10,29,28,36,0,,"RSSSF (kenya09, linha 30)",
+2009,12,KCB,30,8,10,12,32,39,34,0,,"RSSSF (kenya09, linha 30)",
+2009,13,AFC Leopards,30,8,10,12,28,36,34,0,,"RSSSF (kenya09, linha 30)",
+2009,14,Red Berets,30,7,9,14,28,43,30,0,,"RSSSF (kenya09, linha 30)",
+2009,15,Bandari de Mombasa,30,7,8,15,25,41,29,0,rebaixado,"RSSSF (kenya09, linha 30)",
+2009,16,Agro-Chemical,30,5,8,17,20,43,23,0,rebaixado,"RSSSF (kenya09, linha 30)",
+2010,1,Ulinzi Stars,30,16,11,3,37,16,59,0,campeao,"RSSSF (kenya2010, linha 28)",
+2010,2,Gor Mahia,30,15,11,4,33,15,56,0,vice,"RSSSF (kenya2010, linha 28)",
+2010,3,Tusker FC,30,14,11,5,35,19,53,0,,"RSSSF (kenya2010, linha 28)",
+2010,4,Sofapaka,30,11,14,5,39,23,47,0,,"RSSSF (kenya2010, linha 28)",
+2010,5,Sony Sugar,30,11,8,11,26,26,41,0,,"RSSSF (kenya2010, linha 28)",
+2010,6,Mathare United,30,7,18,5,31,28,39,0,,"RSSSF (kenya2010, linha 28)",
+2010,7,Karuturi Sports,30,9,11,10,22,24,38,0,,"RSSSF (kenya2010, linha 28)",
+2010,8,Western Stima,30,9,11,10,28,31,38,0,,"RSSSF (kenya2010, linha 28)",
+2010,9,Chemelil Sugar,30,7,13,10,22,26,34,0,,"RSSSF (kenya2010, linha 28)",
+2010,10,Thika United,30,8,10,12,23,30,34,0,,"RSSSF (kenya2010, linha 28)",
+2010,11,Nairobi City Stars,30,7,13,10,25,34,34,0,,"RSSSF (kenya2010, linha 28)",
+2010,12,AFC Leopards,30,8,10,12,29,41,34,0,,"RSSSF (kenya2010, linha 28)",
+2010,13,Posta Rangers,30,7,12,11,28,37,33,0,,"RSSSF (kenya2010, linha 28)",
+2010,14,KCB,30,9,6,15,29,40,33,0,,"RSSSF (kenya2010, linha 28)",
+2010,15,Red Berets,30,7,10,13,27,32,31,0,rebaixado,"RSSSF (kenya2010, linha 28)",
+2010,16,Mahakama,30,5,11,14,21,33,26,0,rebaixado,"RSSSF (kenya2010, linha 28)",
+2011,1,Tusker FC,30,17,7,6,34,17,58,0,campeao,"RSSSF (kenya2011, linha 32)",
+2011,2,Ulinzi Stars,30,16,9,5,38,20,57,0,vice,"RSSSF (kenya2011, linha 32)",
+2011,3,Sofapaka,30,15,7,8,42,23,52,0,,"RSSSF (kenya2011, linha 32)",
+2011,4,Gor Mahia,30,12,12,6,27,22,48,0,,"RSSSF (kenya2011, linha 32)",
+2011,5,AFC Leopards,30,13,7,10,36,27,46,0,,"RSSSF (kenya2011, linha 32)",
+2011,6,Sony Sugar,30,13,5,12,33,33,44,0,,"RSSSF (kenya2011, linha 32)",
+2011,7,Posta Rangers,30,11,10,9,33,31,43,0,,"RSSSF (kenya2011, linha 32)",
+2011,8,Chemelil Sugar,30,10,11,9,30,27,41,0,,"RSSSF (kenya2011, linha 32)",
+2011,9,KCB,30,11,7,12,38,32,40,0,,"RSSSF (kenya2011, linha 32)",
+2011,10,Thika United,30,11,6,13,36,39,39,0,,"RSSSF (kenya2011, linha 32)",
+2011,11,Western Stima,30,9,10,11,21,28,37,0,,"RSSSF (kenya2011, linha 32)",
+2011,12,Mathare United,30,7,13,10,32,35,34,0,,"RSSSF (kenya2011, linha 32)",
+2011,13,Karuturi Sports,30,8,10,12,20,28,34,0,,"RSSSF (kenya2011, linha 32)",
+2011,14,Nairobi City Stars,30,8,7,15,28,35,31,0,,"RSSSF (kenya2011, linha 32)",
+2011,15,Bandari de Mombasa,30,9,4,17,22,39,31,0,rebaixado,"RSSSF (kenya2011, linha 32)",
+2011,16,Congo United,30,5,5,20,18,52,20,0,rebaixado,"RSSSF (kenya2011, linha 32)",
+2012,1,Tusker FC,30,17,9,4,39,14,60,0,campeao,"RSSSF (kenya2012, linha 30)",
+2012,2,Gor Mahia,30,17,8,5,37,18,59,0,vice,"RSSSF (kenya2012, linha 30)",
+2012,3,AFC Leopards,30,17,6,7,45,27,57,0,,"RSSSF (kenya2012, linha 30)",
+2012,4,Sofapaka,30,13,9,8,34,24,48,0,,"RSSSF (kenya2012, linha 30)",
+2012,5,Thika United,30,12,10,8,36,33,46,0,,"RSSSF (kenya2012, linha 30)",
+2012,6,Ulinzi Stars,30,13,6,11,35,29,45,0,,"RSSSF (kenya2012, linha 30)",
+2012,7,Chemelil Sugar,30,9,14,7,18,17,41,0,,"RSSSF (kenya2012, linha 30)",
+2012,8,Mathare United,30,10,11,9,36,36,41,0,,"RSSSF (kenya2012, linha 30)",
+2012,9,Western Stima,30,11,7,12,27,25,40,0,,"RSSSF (kenya2012, linha 30)",
+2012,10,KCB,30,11,6,13,35,31,39,0,,"RSSSF (kenya2012, linha 30)",
+2012,11,Sony Sugar,30,11,5,14,26,26,38,0,,"RSSSF (kenya2012, linha 30)",
+2012,12,Karuturi Sports,30,7,11,12,18,26,32,0,,"RSSSF (kenya2012, linha 30)",
+2012,13,Nairobi City Stars,30,6,11,13,16,32,29,0,,"RSSSF (kenya2012, linha 30)",
+2012,14,Muhoroni Youth,30,7,6,17,19,34,27,0,,"RSSSF (kenya2012, linha 30)",
+2012,15,Oserian,30,5,9,16,15,33,24,0,rebaixado,"RSSSF (kenya2012, linha 30)",
+2012,16,Posta Rangers,30,4,12,14,22,53,24,0,rebaixado,"RSSSF (kenya2012, linha 30)",
+2013,1,Gor Mahia,30,17,9,4,32,15,60,0,campeao,"RSSSF (kenya2013, linha 30)",
+2013,2,AFC Leopards,30,14,8,8,39,25,50,0,vice,"RSSSF (kenya2013, linha 30)",
+2013,3,Sofapaka,30,13,11,6,35,22,50,0,,"RSSSF (kenya2013, linha 30)",
+2013,4,KCB,30,11,14,5,40,22,47,0,,"RSSSF (kenya2013, linha 30)",
+2013,5,Tusker FC,30,10,12,8,30,23,42,0,,"RSSSF (kenya2013, linha 30)",
+2013,6,Bandari de Mombasa,30,10,12,8,30,28,42,0,,"RSSSF (kenya2013, linha 30)",
+2013,7,Thika United,30,11,9,10,27,31,42,0,,"RSSSF (kenya2013, linha 30)",
+2013,8,Ulinzi Stars,30,10,11,9,22,21,41,0,,"RSSSF (kenya2013, linha 30)",
+2013,9,Chemelil Sugar,30,10,10,10,27,24,40,0,,"RSSSF (kenya2013, linha 30)",
+2013,10,Muhoroni Youth,30,9,8,13,21,40,35,0,,"RSSSF (kenya2013, linha 30)",
+2013,11,Sony Sugar,30,7,13,10,19,28,34,0,,"RSSSF (kenya2013, linha 30)",
+2013,12,Western Stima,30,6,14,10,23,25,32,0,,"RSSSF (kenya2013, linha 30)",
+2013,13,Mathare United,30,5,17,8,24,27,32,0,,"RSSSF (kenya2013, linha 30)",
+2013,14,Nairobi City Stars,30,7,11,12,24,36,32,0,,"RSSSF (kenya2013, linha 30)",
+2013,15,Kakamega Homeboyz,30,6,11,13,22,29,29,0,rebaixado,"RSSSF (kenya2013, linha 30)",
+2013,16,Karuturi Sports,30,4,10,16,17,36,22,0,rebaixado,"RSSSF (kenya2013, linha 30)",
+2014,1,Gor Mahia,30,17,9,4,43,21,60,0,campeao,"RSSSF (kenya2014, linha 30)",
+2014,2,Sofapaka,30,16,9,5,49,27,57,0,vice,"RSSSF (kenya2014, linha 30)",
+2014,3,Tusker FC,30,14,11,5,42,25,53,0,,"RSSSF (kenya2014, linha 30)",
+2014,4,Ulinzi Stars,30,12,15,3,33,20,51,0,,"RSSSF (kenya2014, linha 30)",
+2014,5,Chemelil Sugar,30,12,12,6,24,16,48,0,,"RSSSF (kenya2014, linha 30)",
+2014,6,Sony Sugar,30,9,14,7,27,21,41,0,,"RSSSF (kenya2014, linha 30)",
+2014,7,AFC Leopards,30,10,11,9,30,25,41,0,,"RSSSF (kenya2014, linha 30)",
+2014,8,Muhoroni Youth,30,10,10,10,23,28,40,0,,"RSSSF (kenya2014, linha 30)",
+2014,9,Thika United,30,9,12,9,31,31,39,0,,"RSSSF (kenya2014, linha 30)",
+2014,10,Mathare United,30,10,8,12,19,25,38,0,,"RSSSF (kenya2014, linha 30)",
+2014,11,Western Stima,30,9,9,12,26,33,36,0,,"RSSSF (kenya2014, linha 30)",
+2014,12,Ushuru FC,30,10,3,17,22,40,33,0,,"RSSSF (kenya2014, linha 30)",
+2014,13,Bandari de Mombasa,30,5,15,10,23,29,30,0,,"RSSSF (kenya2014, linha 30)",
+2014,14,KCB,30,7,8,15,30,39,29,0,,"RSSSF (kenya2014, linha 30)",
+2014,15,Nairobi City Stars,30,4,12,14,18,35,24,0,rebaixado,"RSSSF (kenya2014, linha 30)",
+2014,16,Top Fry AllStars,30,3,8,19,13,38,17,0,rebaixado,"RSSSF (kenya2014, linha 30)",
+2015,1,Gor Mahia,30,24,6,0,60,12,78,0,campeao,"RSSSF (kenya2015, linha 32)",
+2015,2,Ulinzi Stars,30,17,7,6,41,25,58,0,vice,"RSSSF (kenya2015, linha 32)",
+2015,3,Sofapaka,30,12,11,7,39,39,47,0,,"RSSSF (kenya2015, linha 32)",
+2015,4,Bandari de Mombasa,30,12,10,8,32,25,46,0,,"RSSSF (kenya2015, linha 32)",
+2015,5,Tusker FC,30,12,8,10,46,28,44,0,,"RSSSF (kenya2015, linha 32)",
+2015,6,Muhoroni Youth,30,11,11,8,31,36,44,0,,"RSSSF (kenya2015, linha 32)",
+2015,7,AFC Leopards,30,11,8,11,33,30,41,0,,"RSSSF (kenya2015, linha 32)",
+2015,8,Ushuru FC,30,9,10,11,22,28,37,0,,"RSSSF (kenya2015, linha 32)",
+2015,9,Mathare United,30,7,15,8,35,34,36,0,,"RSSSF (kenya2015, linha 32)",
+2015,10,Sony Sugar,30,9,8,13,23,26,35,0,,"RSSSF (kenya2015, linha 32)",
+2015,11,Western Stima,30,9,8,13,25,31,35,0,,"RSSSF (kenya2015, linha 32)",
+2015,12,Thika United,30,10,5,15,31,42,35,0,,"RSSSF (kenya2015, linha 32)",
+2015,13,Chemelil Sugar,30,6,14,10,23,35,32,0,,"RSSSF (kenya2015, linha 32)",
+2015,14,Nairobi City Stars,30,6,10,14,25,37,28,0,,"RSSSF (kenya2015, linha 32)",
+2015,15,KCB,30,6,8,16,34,48,26,0,rebaixado,"RSSSF (kenya2015, linha 32)",
+2015,16,Top Fry AllStars,30,4,11,15,34,58,23,0,rebaixado,"RSSSF (kenya2015, linha 32)",
+2016,1,Tusker FC,30,17,10,3,40,25,61,0,campeao,"RSSSF (kenya2016, linha 28)",
+2016,2,Gor Mahia,30,15,12,3,35,14,54,-3,vice,"RSSSF (kenya2016, linha 28)",punição/bônus de pontos (tabela publicada)
+2016,3,Ulinzi Stars,30,11,13,6,35,25,46,0,,"RSSSF (kenya2016, linha 28)",
+2016,4,Posta Rangers,30,10,15,5,22,15,45,0,,"RSSSF (kenya2016, linha 28)",
+2016,5,Chemelil Sugar,30,12,9,9,24,24,45,0,,"RSSSF (kenya2016, linha 28)",
+2016,6,Western Stima,30,10,14,6,32,24,44,0,,"RSSSF (kenya2016, linha 28)",
+2016,7,Mathare United,30,11,11,8,33,29,44,0,,"RSSSF (kenya2016, linha 28)",
+2016,8,Kakamega Homeboyz,30,10,12,8,27,25,42,0,,"RSSSF (kenya2016, linha 28)",
+2016,9,Sony Sugar,30,10,9,11,23,21,39,0,,"RSSSF (kenya2016, linha 28)",
+2016,10,Muhoroni Youth,30,10,8,12,26,32,38,0,,"RSSSF (kenya2016, linha 28)",
+2016,11,Bandari de Mombasa,30,9,10,11,28,31,37,0,,"RSSSF (kenya2016, linha 28)",
+2016,12,Thika United,30,8,10,12,24,32,34,0,,"RSSSF (kenya2016, linha 28)",
+2016,13,AFC Leopards,30,8,9,13,32,38,30,-3,,"RSSSF (kenya2016, linha 28)",punição/bônus de pontos (tabela publicada)
+2016,14,Sofapaka,30,7,5,18,34,40,26,0,,"RSSSF (kenya2016, linha 28)",
+2016,15,Ushuru FC,30,5,11,14,24,42,26,0,rebaixado,"RSSSF (kenya2016, linha 28)",
+2016,16,Nairobi City Stars,30,3,10,17,17,39,19,0,rebaixado,"RSSSF (kenya2016, linha 28)",
+2017,1,Gor Mahia,34,22,8,4,53,22,74,0,campeao,"RSSSF (kenya2017, linha 30)",
+2017,2,Sofapaka,34,15,10,9,48,31,55,0,vice,"RSSSF (kenya2017, linha 30)",
+2017,3,Kariobangi Sharks,34,13,13,8,42,26,52,0,,"RSSSF (kenya2017, linha 30)",
+2017,4,Posta Rangers,34,11,18,5,28,22,51,0,,"RSSSF (kenya2017, linha 30)",
+2017,5,Kakamega Homeboyz,34,12,14,8,30,23,50,0,,"RSSSF (kenya2017, linha 30)",
+2017,6,Tusker FC,34,14,8,12,33,34,50,0,,"RSSSF (kenya2017, linha 30)",
+2017,7,Ulinzi Stars,34,12,12,10,37,29,48,0,,"RSSSF (kenya2017, linha 30)",
+2017,8,AFC Leopards,34,12,9,13,26,28,45,0,,"RSSSF (kenya2017, linha 30)",
+2017,9,Nzoia Sugar,34,11,11,12,41,40,44,0,,"RSSSF (kenya2017, linha 30)",
+2017,10,Bandari de Mombasa,34,12,7,15,34,33,43,0,,"RSSSF (kenya2017, linha 30)",
+2017,11,Sony Sugar,34,10,13,11,31,30,43,0,,"RSSSF (kenya2017, linha 30)",
+2017,12,Zoo FC,34,9,13,12,39,49,40,0,,"RSSSF (kenya2017, linha 30)",
+2017,13,Mathare United,34,8,15,11,32,36,39,0,,"RSSSF (kenya2017, linha 30)",
+2017,14,Chemelil Sugar,34,8,15,11,28,34,39,0,,"RSSSF (kenya2017, linha 30)",
+2017,15,Mount Kenya United,34,10,9,15,33,41,39,0,,"RSSSF (kenya2017, linha 30)",
+2017,16,Thika United,34,8,14,12,27,36,38,0,,"RSSSF (kenya2017, linha 30)",
+2017,17,Western Stima,34,9,11,14,31,41,38,0,rebaixado,"RSSSF (kenya2017, linha 30)",
+2017,18,Muhoroni Youth,34,5,10,19,27,65,25,0,rebaixado,"RSSSF (kenya2017, linha 30)",
+2018,1,Gor Mahia,34,23,6,5,71,31,75,0,campeao,"RSSSF (kenya2018, linha 30)",
+2018,2,Bandari de Mombasa,34,17,11,6,40,20,62,0,vice,"RSSSF (kenya2018, linha 30)",
+2018,3,Tusker FC,34,16,8,10,47,35,56,0,,"RSSSF (kenya2018, linha 30)",
+2018,4,Ulinzi Stars,34,15,9,10,38,26,54,0,,"RSSSF (kenya2018, linha 30)",
+2018,5,Sofapaka,34,15,8,11,45,41,53,0,,"RSSSF (kenya2018, linha 30)",
+2018,6,Kariobangi Sharks,34,13,12,9,48,40,51,0,,"RSSSF (kenya2018, linha 30)",
+2018,7,AFC Leopards,34,14,9,11,47,48,51,0,,"RSSSF (kenya2018, linha 30)",
+2018,8,Mathare United,34,11,15,8,47,45,48,0,,"RSSSF (kenya2018, linha 30)",
+2018,9,Sony Sugar,34,12,9,13,33,30,45,0,,"RSSSF (kenya2018, linha 30)",
+2018,10,Kakamega Homeboyz,34,12,8,14,35,44,44,0,,"RSSSF (kenya2018, linha 30)",
+2018,11,Zoo FC,34,10,12,12,42,48,42,0,,"RSSSF (kenya2018, linha 30)",
+2018,12,Vihiga United,34,10,11,13,29,30,41,0,,"RSSSF (kenya2018, linha 30)",
+2018,13,Nzoia Sugar,34,11,8,15,35,38,41,0,,"RSSSF (kenya2018, linha 30)",
+2018,14,Chemelil Sugar,34,9,12,13,24,28,39,0,,"RSSSF (kenya2018, linha 30)",
+2018,15,Posta Rangers,34,9,11,14,27,37,38,0,,"RSSSF (kenya2018, linha 30)",
+2018,16,Mount Kenya United,34,9,10,15,49,61,37,0,,"RSSSF (kenya2018, linha 30)",
+2018,17,Wazito FC,34,8,7,19,31,53,31,0,rebaixado,"RSSSF (kenya2018, linha 30)",
+2018,18,Thika United,34,5,8,21,23,56,23,0,rebaixado,"RSSSF (kenya2018, linha 30)",
+2018/19,1,Gor Mahia,34,21,9,4,58,25,72,0,campeao,"RSSSF (kenya2019, linha 26)",
+2018/19,2,Bandari de Mombasa,34,18,10,6,45,29,64,0,vice,"RSSSF (kenya2019, linha 26)",
+2018/19,3,Sofapaka,34,16,14,4,50,30,62,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,4,Tusker FC,34,15,11,8,49,33,56,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,5,Sony Sugar,34,16,8,10,41,28,56,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,6,Mathare United,34,14,13,7,48,35,55,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,7,Kakamega Homeboyz,34,14,10,10,48,31,52,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,8,Ulinzi Stars,34,10,15,9,36,32,45,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,9,Kariobangi Sharks,34,10,15,9,40,37,45,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,10,KCB,34,11,12,11,38,36,45,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,11,AFC Leopards,34,11,10,13,33,39,43,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,12,Nzoia Sugar,34,9,12,13,31,36,39,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,13,Western Stima,34,8,15,11,27,37,39,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,14,Chemelil Sugar,34,8,10,16,27,41,34,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,15,Zoo FC,34,7,12,15,30,49,33,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,16,Posta Rangers,34,7,11,16,28,36,32,0,,"RSSSF (kenya2019, linha 26)",
+2018/19,17,Vihiga United,34,4,14,16,27,48,26,0,rebaixado,"RSSSF (kenya2019, linha 26)",
+2018/19,18,Mount Kenya United,34,5,3,26,31,85,18,0,rebaixado,"RSSSF (kenya2019, linha 26)",
+2019/20,1,Gor Mahia,23,17,3,3,47,17,54,0,campeao,"RSSSF (kenya2020, linha 24)",
+2019/20,2,Kakamega Homeboyz,22,14,5,3,45,24,47,0,vice,"RSSSF (kenya2020, linha 24)",
+2019/20,3,Tusker FC,22,13,7,2,41,21,46,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,4,Ulinzi Stars,23,11,10,2,32,15,43,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,5,KCB,23,12,6,5,37,20,42,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,6,AFC Leopards,23,11,7,5,30,17,40,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,7,Western Stima,23,9,9,5,34,27,36,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,8,Mathare United,22,8,9,5,33,26,33,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,9,Bandari de Mombasa,23,9,5,9,29,27,32,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,10,Sofapaka,23,8,7,8,34,29,31,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,11,Posta Rangers,23,7,9,7,28,26,30,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,12,Kariobangi Sharks,22,4,8,10,27,32,20,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,13,Wazito FC,23,4,8,11,24,30,20,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,14,Zoo FC,22,4,4,14,23,41,16,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,15,Nzoia Sugar,22,2,7,13,18,39,13,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,16,Kisumu All Stars,22,2,3,17,13,50,9,0,,"RSSSF (kenya2020, linha 24)",
+2019/20,17,Chemelil Sugar,23,2,3,18,11,65,9,0,rebaixado,"RSSSF (kenya2020, linha 24)",
+2019/20,18,Sony Sugar,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,"expulso por não ir a três jogos, com todos os resultados anulados (""expelled; all results annulled"")"
+2020/21,1,Tusker FC,32,19,8,5,52,26,65,0,campeao,"RSSSF (kenya2021, linha 26)",
+2020/21,2,KCB,32,18,8,6,44,23,62,0,vice,"RSSSF (kenya2021, linha 26)",
+2020/21,3,Bandari de Mombasa,32,14,11,7,47,37,53,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,4,AFC Leopards,32,15,6,11,37,31,48,-3,,"RSSSF (kenya2021, linha 26)",punição/bônus de pontos (tabela publicada)
+2020/21,5,Kariobangi Sharks,32,14,6,12,45,42,48,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,6,Kakamega Homeboyz,32,14,4,14,45,39,46,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,7,Nairobi City Stars,32,12,9,11,34,30,45,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,8,Gor Mahia,32,14,6,12,32,29,45,-3,,"RSSSF (kenya2021, linha 26)",punição/bônus de pontos (tabela publicada)
+2020/21,9,Wazito FC,32,12,9,11,30,33,45,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,10,Ulinzi Stars,32,11,11,10,29,29,44,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,11,Bidco United,32,10,14,8,28,28,44,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,12,Sofapaka,32,9,11,12,34,37,38,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,13,Posta Rangers,32,7,15,10,25,33,36,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,14,Nzoia Sugar,32,7,12,13,33,38,33,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,15,Mathare United,32,8,6,18,33,47,30,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,16,Vihiga United,32,6,8,18,20,43,26,0,,"RSSSF (kenya2021, linha 26)",
+2020/21,17,Western Stima,32,4,10,18,31,58,22,0,rebaixado,"RSSSF (kenya2021, linha 26)",
+2020/21,18,Zoo FC,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,"excluído, com todos os resultados anulados (""excluded; all results annulled"")"
+2021/22,1,Tusker FC,34,19,9,6,42,17,66,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,2,Kakamega Homeboyz,34,18,12,4,54,33,66,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,3,Gor Mahia,34,15,13,6,38,29,58,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,4,Bandari de Mombasa,34,15,12,7,42,26,57,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,5,Nairobi City Stars,34,14,10,10,45,34,52,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,6,AFC Leopards,33,12,13,8,42,35,49,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,7,KCB,34,12,13,9,40,33,49,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,8,Sofapaka,33,12,13,8,32,26,49,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,9,Kenya Police,34,11,14,9,44,35,47,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,10,Kariobangi Sharks,34,12,9,13,44,39,45,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,11,Posta Rangers,34,12,8,14,44,41,44,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,12,FC Talanta,34,11,11,12,39,43,44,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,13,Ulinzi Stars,32,10,13,9,21,22,43,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,14,Nzoia Sugar,34,7,16,11,36,39,37,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,15,Bidco United,34,8,12,14,32,40,36,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,16,Wazito FC,34,9,7,18,34,50,34,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,17,Vihiga Bullets,34,6,9,19,25,58,27,0,,"RSSSF (kenya2022, linha 29)",
+2021/22,18,Mathare United,34,3,2,29,18,72,11,0,,"RSSSF (kenya2022, linha 29)",
+2022/23,1,Gor Mahia,34,20,10,4,53,22,70,0,campeao,"RSSSF (kenya2023, linha 28)",
+2022/23,2,Tusker FC,34,20,9,5,45,23,69,0,vice,"RSSSF (kenya2023, linha 28)",
+2022/23,3,Kenya Police,34,18,10,6,57,22,64,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,4,Nzoia Sugar,34,18,10,6,43,22,64,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,5,KCB,34,18,10,6,37,19,64,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,6,Bandari de Mombasa,34,18,6,10,44,27,60,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,7,Kakamega Homeboyz,34,13,10,11,35,27,49,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,8,Ulinzi Stars,34,12,13,9,35,34,49,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,9,AFC Leopards,34,14,9,11,32,25,48,-3,,"RSSSF (kenya2023, linha 28)",punição/bônus de pontos (tabela publicada)
+2022/23,10,Sofapaka,34,10,12,12,32,37,42,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,11,Kariobangi Sharks,34,10,11,13,46,46,41,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,12,Posta Rangers,34,10,10,14,33,41,40,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,13,Bidco United,34,9,9,16,37,36,36,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,14,FC Talanta,34,8,12,14,35,50,36,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,15,Nairobi City Stars,34,8,10,16,37,49,34,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,16,Wazito FC,34,7,8,19,22,50,29,0,,"RSSSF (kenya2023, linha 28)",
+2022/23,17,Mathare United,34,8,2,24,26,62,26,0,rebaixado,"RSSSF (kenya2023, linha 28)",
+2022/23,18,Vihiga Bullets,34,3,3,28,27,84,12,0,rebaixado,"RSSSF (kenya2023, linha 28)",
+2023/24,1,Gor Mahia,34,21,10,3,48,20,73,0,campeao,"RSSSF (kenya2024, linha 36)",
+2023/24,2,Tusker FC,34,20,5,9,47,26,65,0,vice,"RSSSF (kenya2024, linha 36)",
+2023/24,3,Kenya Police,34,15,12,7,42,28,57,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,4,Bandari de Mombasa,34,14,10,10,31,26,52,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,5,AFC Leopards,34,13,12,9,32,23,51,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,6,Nairobi City Stars,34,13,11,10,42,39,50,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,7,Kariobangi Sharks,34,12,12,10,44,34,48,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,8,Kakamega Homeboyz,34,12,12,10,33,28,48,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,9,Posta Rangers,34,13,9,12,30,31,48,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,10,KCB,34,10,15,9,31,32,45,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,11,Bidco United,34,11,11,12,36,38,44,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,12,Ulinzi Stars,34,10,9,15,24,28,39,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,13,Murang'a SEA,34,9,11,14,28,34,38,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,14,Shabana,34,10,8,16,38,45,38,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,15,FC Talanta,34,8,13,13,35,48,37,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,16,Sofapaka,34,9,9,16,39,53,36,0,,"RSSSF (kenya2024, linha 36)",
+2023/24,17,Wazito FC,34,6,14,14,24,35,32,0,rebaixado,"RSSSF (kenya2024, linha 36)",
+2023/24,18,Nzoia Sugar,34,5,7,22,24,60,22,0,rebaixado,"RSSSF (kenya2024, linha 36)",
+2024/25,1,Kenya Police,34,18,11,5,38,17,65,0,campeao,"RSSSF (kenya2025, linha 26)",
+2024/25,2,Gor Mahia,34,16,11,7,47,24,59,0,vice,"RSSSF (kenya2025, linha 26)",
+2024/25,3,Kakamega Homeboyz,34,15,13,6,39,27,58,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,4,Tusker FC,34,15,12,7,41,36,57,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,5,Shabana,34,14,11,9,41,29,53,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,6,AFC Leopards,34,12,15,7,41,28,51,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,7,Sofapaka,34,11,13,10,37,28,46,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,8,Bandari de Mombasa,34,10,14,10,26,30,44,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,9,KCB,34,10,12,12,36,35,42,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,10,Mathare United,34,10,12,12,26,40,42,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,11,Kariobangi Sharks,34,8,16,10,29,29,40,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,12,Ulinzi Stars,34,8,14,12,29,33,38,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,13,Murang'a SEA,34,9,10,15,25,40,37,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,14,Mara Sugar,34,8,12,14,34,41,36,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,15,Bidco United,34,7,14,13,21,32,35,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,16,Posta Rangers,34,8,11,15,36,49,35,0,,"RSSSF (kenya2025, linha 26)",
+2024/25,17,FC Talanta,34,9,8,17,33,46,35,0,rebaixado,"RSSSF (kenya2025, linha 26)",
+2024/25,18,Nairobi City Stars,34,8,11,15,26,41,35,0,rebaixado,"RSSSF (kenya2025, linha 26)",
+2025/26,1,Gor Mahia,34,20,9,5,50,22,69,0,campeao,"RSSSF (kenya2026, linha 28)",
+2025/26,2,AFC Leopards,34,19,7,8,44,28,64,0,vice,"RSSSF (kenya2026, linha 28)",
+2025/26,3,Kenya Police,34,13,16,5,31,21,55,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,4,Nairobi United,34,14,11,9,44,34,53,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,5,Shabana,34,14,10,10,35,34,52,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,6,Kakamega Homeboyz,34,12,13,9,47,37,49,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,7,KCB,34,13,9,12,36,37,48,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,8,Murang'a SEA,34,13,8,13,42,41,47,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,9,Tusker FC,34,13,6,15,27,32,45,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,10,APS Bomet,34,11,11,12,37,35,44,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,11,Mara Sugar,34,10,14,10,30,30,44,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,12,Bandari de Mombasa,34,9,17,8,26,26,44,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,13,Ulinzi Stars,34,11,8,15,34,37,41,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,14,Mathare United,34,11,8,15,31,35,41,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,15,Posta Rangers,34,9,13,12,31,40,40,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,16,Kariobangi Sharks,34,8,14,12,30,33,38,0,,"RSSSF (kenya2026, linha 28)",
+2025/26,17,Bidco United,34,5,12,17,19,40,27,0,rebaixado,"RSSSF (kenya2026, linha 28)",
+2025/26,18,Sofapaka,34,3,10,21,19,51,19,0,rebaixado,"RSSSF (kenya2026, linha 28)",

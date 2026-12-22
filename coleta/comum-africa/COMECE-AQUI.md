@@ -96,8 +96,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 19 | 18 | 139 | Botsuana (BOT) | `bot-1` | pronto |
 | 20 | 20 |  | Senegal (SEN) | `sen-1` | pronto |
 | 21 | 21 | 42 | Camarões (CMR) | `cmr-1` | pronto |
-| 22 | 21 | 115 | Quênia (KEN) | `ken-1` | **próximo** |
-| 23 | 23 | 89 | Uganda (UGA) | `uga-1` |  |
+| 22 | 21 | 115 | Quênia (KEN) | `ken-1` | pronto |
+| 23 | 23 | 89 | Uganda (UGA) | `uga-1` | **próximo** |
 | 24 | 23 | 98 | Moçambique (MOZ) | `moz-1` |  |
 | 25 | 23 | 113 | Togo (TOG) | `tog-1` |  |
 | 26 | 26 | 114 | Níger (NIG) | `nig-1` |  |
@@ -152,7 +152,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `gui-1` Guineense | 55 (1965–2025/26) | 3.271 | 40 | "Coleta Guiné (gui-1)..." (16/12; teste OK) | sim (16/12) |
 | `mtn-1` Mauritano | 47 (1976–2025/26) | 3.794 | 57 | "Coleta Mauritânia (mtn-1)..." (16/12; teste OK) | sim (16/12) |
 | `bot-1` Botsuanês | 51 (1967–2025/26) | 5.568 | 51 | "Coleta Botswana (bot-1)..." (16/12; teste OK) | sim (16/12) |
-| `sen-1` Senegalês | 64 (1959/60–2025/26) | 6.232 | 62 | pronto em 16/12, sem commit (teste de carga OK) | não |
+| `sen-1` Senegalês | 64 (1959/60–2025/26) | 6.232 | 62 | "Coleta Senegal (sen-1)..." (16/12; teste OK) | sim (16/12) |
+| `ken-1` Queniano | 65 (1961–2025/26) | 8.789 | 131 | pronto em 16/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -205,8 +206,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (1b976e58).
 13h. `sen-1` (Senegal): escopo aprovado pelo Guilherme em 16/12 (1959/60 a 2025/26, 64 edições: 62 campeões e 1965 e
     2019/20 sem campeão; antes da independência fora; 1966 pela RSSSF). Pacote pronto em 16/12 (teste de carga OK; recado
-    no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `ken-1` (Quênia): escopo
-    antes.
+    no fim de `docs/coleta/pedidos-africa.md`); no GitHub (ecd6e9c8).
+13i. `ken-1` (Quênia): escopo aprovado pelo Guilherme em 16/12 (1961 a 2025/26, 65 edições: 62 campeões e 1961, 1971 e
+    2021/22 sem campeão; 2003/04 com a liga oficial e o torneio de 8 clubes). Pacote pronto em 16/12 (teste de carga OK;
+    recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `uga-1` (Uganda):
+    escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -464,6 +468,27 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Quênia (`ken-1`):**
+- **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato nacional (Kenyan National Football League,
+  Super League, Premier League), como a lista da RSSSF (`tablesk/kenyachamp.html`): 62 títulos, de 1963 a 2025/26.
+  Temporadas como as páginas (ano civil até 2018, duas metades depois, e 1970/71 e 2002/03 a 2006/07); a lista usa o ano
+  do fim nesses anos (`ROTULO_LISTA`). Fora: 1962 (sem campeonato), a liga rebelde de 2003/04, a 2026/27, as copas e as
+  divisões de baixo.
+- **Decisões do Guilherme (16/12, opção A nas duas):** 1961 e 1971 (abandonados) e 2021/22 ("declared null and void" em
+  09/11/2023, com o Tusker FC em 1º; a Wikipédia o dá campeão) entram sem campeão; 2003/04 com a liga oficial (KFF/STC) e
+  o torneio de 8 clubes que deu o título ao Ulinzi Stars (dois trechos da página: `Edicao.trechos`), sem a liga rebelde
+  (KNFL). Pela RSSSF: 1969 (Nakuru All Stars) e 2002/03 (o título do Nzoia cassado, a final refeita: `ORDEM_FINAL`).
+- Casos especiais: 2006/07 com a KPL e a KFF PL paralelas e depois a liga unificada (os jogos do AFC Leopards e do
+  Shabana da liga paralela não contam; Kangemi United desclassificado e Mumias Sugar dissolvido: `ANULA_CLUBE`); as
+  linhas "record at disqualification:" (campanha do excluído, sem o nome) saem no `linhas`; 2000 com os grupos
+  "Sportsman Zone" e "Tusker Zone" (patrocinadores; viram Group A e B).
+- Identidade pela lista de títulos e pelas notas das páginas (ver `clubes_ken.py`); vários nomes curtos mudam de clube
+  com o ano ("Police", "Eldoret", "Kisumu", "Muhoroni Youth"). Nomes com a cidade ou o ano: Bandari de Mombasa (tan-1),
+  Caledonians de Nairobi (arg-1), Black Stars (1964) e Brazil (1965) (jam-1).
+- ogol ("Kenya Premier League", `ogol.com.br/pais/quenia`): todos os jogos de 2009 a 2025/26; o ogol dá nomes de hoje a
+  anos antigos ("Vegpro FC" é o Karuturi Sports). Wikipédia: a lista do artigo "Kenyan Premier League" (copiada da
+  RSSSF) e os artigos de temporada, 3ª fonte das tabelas. Artilheiros: só 2008 com duas fontes.
 
 **Senegal (`sen-1`):**
 - **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato nacional desde a independência, como a lista
@@ -844,6 +869,16 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Quênia):**
+- A 1ª divisão começa no título ("Premier League", "Kenya Premier League (KPL)", "Unified League", "Kenya National Soccer
+  League 1963", "First Division"); de 2009 em diante o topo repete os títulos num índice e põe a liga de novo com o ano
+  ("Kenya Premier League 2010"): vale o último dos 40 primeiros (o índice de 2023/24 tem 10 títulos). Acaba nas copas e
+  escudos ("FKF Cup", "GOTV Shield", "SportPesa Shield", "Moi Golden Cup", "Mozzart Bet Cup"), na 2ª divisão
+  ("Nationwide", "National Super League", "Division One"), nas ligas regionais e na repescagem
+  ("Promotion/Relegation Playoff").
+- "Final Ranking" (1987) não é a final (fica no lookahead do FASES). Notas entre o nome e os números das tabelas
+  ("[-16]", "[*2]", 2002/03) saem, senão a tabela se partia.
 
 **RSSSF (Senegal):**
 - A 1ª divisão começa no título ("Championnat National de 1ère Division", "Championnat Professionnel Ligue 1", "Ligue 1";

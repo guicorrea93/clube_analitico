@@ -24,9 +24,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Congolês | 53 (1961–2025) | 21 | 3290 | 300 | 0 | 93 | 14 / 0 | sim | d85d18d2 | 27 | [cgo-1](cgo-1.md) |
 | Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7523 | 12745 | 0 | 72 | 24 / 1 | sim | 882db7c4 | 27 | [zam-1](zam-1.md) |
 | Campeonato Guineense | 55 (1965–2025/26) | 27 | 3271 | 23 | 0 | 40 | 16 / 3 | não | 529901ab | 18 | [gui-1](gui-1.md) |
-| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3794 | 59 | 0 | 59 | 20 / 2 | não | eed56045 | 0 | [mtn-1](mtn-1.md) |
-| Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5568 | 359 | 0 | 51 | 21 / 1 | não | 1b976e58 | 0 | [bot-1](bot-1.md) |
-| Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 326 | 0 | 62 | 20 / 8 | não | — | 0 | [sen-1](sen-1.md) |
+| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3794 | 59 | 0 | 59 | 20 / 2 | não | eed56045 | 20 | [mtn-1](mtn-1.md) |
+| Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5568 | 359 | 0 | 51 | 21 / 1 | não | 1b976e58 | 16 | [bot-1](bot-1.md) |
+| Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 326 | 0 | 62 | 20 / 8 | não | ecd6e9c8 | 0 | [sen-1](sen-1.md) |
+| Campeonato Queniano | 65 (1961–2025/26) | 19 | 8789 | 2288 | 0 | 131 | 19 / 4 | não | — | 0 | [ken-1](ken-1.md) |
 
 ## Pendências de todas as competições
 
@@ -143,6 +144,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **sen-1:** Decisões do Guilherme (16/12, opção A nas duas): antes da independência fora; 1965 (not awarded) e 2019/20 (abandonado) sem campeão. 1966: vale a RSSSF (Saint-Louisienne), a Wikipédia dá o Olympique de Thiès (como a D-44). A lista de campeões da Wikipédia en copia a da RSSSF.
 - **sen-1:** Divergências que ficam (sem terceira fonte): 1995, 1999, 2000, 2005, 2010/11, 2023/24 e 2025/26 (1 a 2 gols); 2006/07: os 9 jogos com 0-2 para os dois (a tabela conta os gols). Artilheiros só nas 4 temporadas com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
 - **sen-1:** Identidade a conferir: ASC Jaraaf = Diaraf = Foyer France; Sonacos = Suneor (o SEIB separado: os dois na liga de 1988/89); Guédiawaye FC = GFC = Grand Yoff FC; US Ouakam = ESO; CSS = Assur; o ogol chama de Mbour Petite Cote o Touré Kunda de 2010/11 e 2011/12; separados: Espoir de Saint-Louis e ASC La Linguère, Renaissance de Dakar e RS Yoff, Touré Kunda e Mbour Petite Côte. Nomes com a cidade: AS Douanes de Dakar e ASC Police de Dakar (os da Mauritânia estão na mtn-1).
+- **ken-1:** 1963 a 1999: jogos incompletos ou só a tabela (a RSSSF não tem página de 1966, 1969, 1972 e 1988 a 1991); 1965, 1970/71, 1975, 1976, 1978, 1979, 1981 e 1987 com a classificação incompleta; 1968, 1992, 1993 e 1995 só com o campeão. Fonte que resolveria: o arquivo da FKF ou o East African Standard e o Nation.
+- **ken-1:** Jogos que faltam na página de 1998 a 2005/06 (as tabelas contam mais jogos); 1977 com a tabela que a RSSSF chama de patently absurd. Divergências pequenas (sem terceira fonte) em 2001, 2006/07, 2014 e 2020/21.
+- **ken-1:** Decisões do Guilherme (16/12, opção A nas duas): 1961, 1971 (abandonados) e 2021/22 (anulada; o Tusker em 1º) sem campeão; 2003/04 com a liga oficial (KFF/STC) e o torneio de 8 clubes (Ulinzi Stars campeão), sem a liga rebelde. Pela RSSSF: 1969 (Nakuru All Stars) e 2002/03 (Ulinzi, depois do título cassado do Nzoia).
+- **ken-1:** A lista de campeões da Wikipédia en copia a da RSSSF (diverge em 1969 e 2021/22). Artilheiros só em 2008 (duas fontes, COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
+- **ken-1:** Identidade a conferir: AFC Leopards = Abaluhya; Tusker FC = Kenya Breweries; Re-Union = Luo United (o Luo Union separado); Kisumu Telkom = Kisumu Posta; Eldoret FC = Rivatex; Nairobi City Stars = World Hope = Kawangware; Karuturi Sports = Sher Agencies (Vegpro FC no ogol); Ushuru = KRA; Wazito FC = o Muhoroni Youth de 2023/24 (o de 2012 a 2022 separado); o Eldorado da tabela de agosto de 1987 = Eldoret KCC. Nomes com a cidade ou o ano: Bandari de Mombasa, Caledonians de Nairobi, Black Stars (1964), Brazil (1965).
 
 ## Próximas competições
 
