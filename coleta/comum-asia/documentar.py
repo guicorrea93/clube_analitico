@@ -218,8 +218,11 @@ PENDENCIAS: dict[str, list[str]] = {
         "com 3-4-5), sem outra fonte.",
     ],
     "vie-1": [
-        "PARTE 1 de 2: só as 26 temporadas de tabela única (1997, 1998 e de 1999/00 a 2025/26, menos 2020, 2021 e "
-        "2023); 1980 a 1996, 2020, 2021 e 2023 (em fases) vêm na parte 2.",
+        "1980 a 1996 com pouco: 1980 a 1985 pela RSSSF (os jogos dos grupos sem data; a tabela agregada dela não fecha "
+        "com os jogos em 1982/83, 1984 e 1985); 1986 a 1996 pela Wikipédia (as tabelas dos grupos, sem os jogos; só o "
+        "mata-mata; 1990 e 1993/94 só com as posições ou a lista; 1992 só a semifinal e a final; 1995 só a ordem e a "
+        "final). Fonte que resolveria: o arquivo da VFF (vff.org.vn/uploads/docs/<ano>.pdf).",
+        "Vice de 1991 pela Wikipédia (Quảng Nam-Đà Nẵng; a lista da RSSSF dá o Công An Hải Phòng): a confirmar.",
         "1998 sem os jogos (nenhuma fonte tem) e 1997 com um jogo só (a RSSSF tem a tabela de junho e um jogo da 22ª "
         "rodada): as duas com a tabela da Wikipédia (fonte VFF). 2011 e 2012 sem os jogos na RSSSF (só a tabela): os do "
         "ogol, conferidos com a matriz da Wikipédia. Fonte que resolveria: o arquivo da VFF (vff.org.vn) ou o "

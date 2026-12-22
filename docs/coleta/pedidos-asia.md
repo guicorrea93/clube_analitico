@@ -763,7 +763,7 @@ abaixo).
    RSSSF (`tablesv/`: tabela e rodadas com as datas de 1999/00 em diante; 2011 e 2012 só a tabela), ogol
    "liga-vietnamita" (de 2009 em diante), Wikipédia en (tabelas, matriz de 2011 em diante, clubes). Relatório em
    `docs/coleta/vie-1.md`.
-2. **Commit:** sem commit (espera o ok do Guilherme).
+2. **Commit:** 9a37b7eb (no GitHub).
 3. **Teste de carga:** `testar_carga.py vie-1` -> OK (26 edições, 3.835 jogos, 39 clubes novos). Varredura: 1997 e 1998
    "na classificação sem jogar" (só a tabela; 1997 com um jogo) e 1998 "fase sem jogos", como esperado; 1999/00, o
    Vĩnh Long na tabela sem jogos (desistiu, jogos anulados) e Đà Nẵng x Công An Hà Nội (1956) com o mesmo mando nos dois
@@ -786,3 +786,34 @@ abaixo).
    Hóa, Hà Nội (1956) em 2012); 2003 e 2012 (1 gol de diferença entre a tabela da RSSSF e os jogos); 2009 (Hải Phòng 0-3
    Bình Dương na RSSSF, 1-2 no ogol); 2007, Cảng Sài Gòn 2-0 Thanh Hóa (abandonado, resultado mantido).
 8. **Próximo:** a parte 2 do Vietnã (1980 a 1996, 2020, 2021, 2023, em fases); depois Singapura (escopo antes).
+
+## Recado de fim de coleta — `vie-1` (Campeonato Vietnamita), parte 2 — 22/12/2026
+
+1. **Feito:** a parte 2 do Vietnã: as 17 temporadas que faltavam (1980 a 1996, 2020, 2021, 2023). O pacote agora tem as
+   43 edições do escopo (1980 a 2025/26): 4.870 jogos, 58 clubes, 1.414 gols com autor. 1980 a 1985 pela RSSSF (grupos,
+   segunda fase e mata-mata, a classificação pela tabela agregada dela); 1986 a 1996 pela Wikipédia (as tabelas dos
+   grupos, quase sempre com a fonte VFF, e os jogos do mata-mata); 2020 e 2023 pela RSSSF (a segunda fase em dois
+   grupos com os pontos da primeira); 2021 abandonada (a tabela do abandono). As 26 da parte 1 ficaram iguais (os
+   mesmos jogos, gols e tabelas). Relatório em `docs/coleta/vie-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py vie-1` -> OK (43 edições, 4.870 jogos, 58 clubes novos). Varredura: "fase sem
+   jogos" e "na classificação sem jogar" nas temporadas de 1986 a 1998 (só as tabelas dos grupos), como esperado;
+   "pontos fora de ordem" nas temporadas em fases (a ordem é pela fase alcançada); 1982/83, "V+E+D != jogos" no Cảng
+   Hải Phòng e no Cảng Sài Gòn (a tabela agregada da RSSSF troca os jogos dos dois).
+4. **Ao agente 1:** recarregar `vie-1` inteiro (substitui a parte 1). 19 clubes novos, dos anos 80 e 90 (Cảng Hải
+   Phòng, Phòng Không, Quân Khu 3, Dệt Nam Định, Điện Hải Phòng, Than Quảng Ninh (1956)...). Fases novas: "Primeira
+   fase", "Segunda fase", "Fase final", "Quartas de final", "Semifinais", "Disputa do 3º lugar", "Final", "Repescagem do
+   rebaixamento". Em 2020 e 2023 a classificação final é a dos dois grupos (1º ao 8º, título; 9º ao 14º, rebaixamento).
+5. **Decisões:** do agente: Than Quảng Ninh (1956, extinto em 1991) ≠ Than Quảng Ninh (refundado em 1994, regra D-29 a);
+   Bình Định = Công Nhân Nghĩa Bình; Khánh Hòa (1976) = Phú Khánh; Nam Định = Công Nghiệp Hà Nam Ninh; Bình Dương = Sông
+   Bé; Thanh Hóa = Công An Thanh Hóa (o artigo da temporada liga ao Thanh Hóa); o vice de 1991 é o Quảng Nam-Đà Nẵng (a
+   final da Wikipédia, com autores e público; a lista da RSSSF dá o Công An Hải Phòng, que caiu na semifinal); em 1989
+   a vitória nos pênaltis da segunda fase conta como vitória e a derrota como empate (os 2 e 1 pontos do artigo).
+   **Nada espera o Guilherme.**
+6. **Não deu:** os jogos dos grupos de 1986 a 1996 (só as tabelas); as datas de 1980 a 1987; os números das fases de
+   1990 e 1993/94 (só as posições ou a lista) e de 1992 e 1995 (só o mata-mata e a ordem). Fonte que resolveria: os PDFs
+   da VFF (vff.org.vn/uploads/docs/<ano>.pdf), que a Wikipédia cita.
+7. **Onde a revisão deve olhar primeiro:** o vice de 1991; as tabelas agregadas da RSSSF que não fecham com os jogos
+   (1982/83, 1984, 1985; notas no `explicacoes.TABELA_RSSSF`); a correção de 1980 (o An Giang no lugar do Phòng Không
+   numa linha do grupo B); a identidade dos clubes dos anos 80 (Công An Thanh Hóa, Than Quảng Ninh (1956)).
+8. **Próximo:** Singapura (`sgp-1`), com o escopo antes.

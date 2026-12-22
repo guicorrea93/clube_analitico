@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ## 1. O que temos
 
-- **Edições:** 26, de 1997 a 2025/26; 1 sem jogos.
-- **Jogos:** 3835 (3835 com placar); **gols:** 10576; **gols com autor:** 1414 (13%); **cartões:** 0.
-- **Clubes:** 39; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
-- **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 341 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Edições:** 43, de 1980 a 2025/26; 1 sem jogos.
+- **Jogos:** 4870 (4870 com placar); **gols:** 13065; **gols com autor:** 1414 (11%); **cartões:** 0.
+- **Clubes:** 58; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
+- **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 702 linhas.
+- **No banco:** ainda não; **último commit do pacote:** 9a37b7eb.
 - **Observação da competição:** liga nacional unificada desde 1980 (National A1 Football Cup, campeonato nacional, V-League e, desde 2013, V.League 1); as ligas do Norte e do Sul (1955-1975) e as regionais de 1976 a 1979 não entram
 
 ## 2. Edições, fontes e regras
@@ -19,22 +19,22 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ```
 
-**Edições:** 26. Escopo aprovado pelo Guilherme em 22/12/2026 (opção A: de 1980 a 2025/26, as 43 edições da lista de campeões da RSSSF, a liga nacional unificada; 2026/27, em andamento, fica de fora), em duas partes. **Parte 1** (este pacote): as 26 temporadas de tabela única, 1997, 1998 e de 1999/00 a 2025/26, menos 2020, 2021 e 2023. A parte 2 (1980 a 1996, 2020, 2021 e 2023, em fases) vem depois. Campeão e vice: a lista da RSSSF (`vietchamp.html`). Títulos nesta parte: Hà Nội 6, Bình Dương 4, Sông Lam Nghệ An 3, Thành phố Hồ Chí Minh 2, Hoàng Anh Gia Lai 2, Long An 2, Đà Nẵng 2, Nam Định 2, Thể Công-Viettel 1, Quảng Nam 1, Công An Hà Nội 1.
+**Edições:** 43. Escopo aprovado pelo Guilherme em 22/12/2026 (opção A: de 1980 a 2025/26, as 43 edições da lista de campeões da RSSSF, a liga nacional unificada; 2026/27, em andamento, fica de fora), completo em duas partes: a 1 com as temporadas de tabela única (1997, 1998 e de 1999/00 a 2025/26, menos 2020 e 2023); a 2 com 2021 (abandonada) e as em fases: 1980 a 1985 pela RSSSF (grupos, segunda fase, mata-mata; a classificação pela tabela agregada da RSSSF), 1986 a 1996 pela Wikipédia (as tabelas dos grupos, quase sempre com a fonte VFF, e os jogos do mata-mata), 2020 e 2023 pela RSSSF (a segunda fase em dois grupos, com os pontos da primeira). Campeão e vice: a lista da RSSSF (`vietchamp.html`; o vice de 1991 pela Wikipédia). Títulos: Thể Công-Viettel 6, Hà Nội 6, Thành phố Hồ Chí Minh 4, Bình Dương 4, Nam Định 3, Đà Nẵng 3, Sông Lam Nghệ An 3, Đồng Tháp 2, Hoàng Anh Gia Lai 2, Long An 2, Công An Hà Nội 2, Hà Nội (1956) 1, Công An Hà Nội (1956) 1, Hải Quan 1, Công An TP Hồ Chí Minh (1979) 1, Quảng Nam 1.
 
 **Fontes:** RSSSF (`data/coleta/vie-1/rsssf/`, pasta `tablesv/`: uma página por temporada, com a tabela e as rodadas com as datas de 1999/00 em diante, e os autores de 2004 a 2007 e de parte de 2009; 2011 e 2012 só com a tabela); ogol (competição "liga-vietnamita", jogos de 2009 em diante, `data/coleta/vie-1/ogol/` e `data/cache/ogol-vie-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, de 2011 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/vie-1/wikipedia/`).
 
-**Clubes:** 39, todos do Vietnã. Nome em vietnamita, com os acentos e sem o patrocinador do ano (os nomes mudam quase todo ano: "TCDK.SLNA", "DPM.Nam Dinh", "XM Vicem Hải Phòng"), com o ano de fundação quando dois clubes têm o mesmo nome. Identidade pela regra D-29 a, pelos artigos dos clubes e pelas tabelas dos artigos das temporadas, casadas com a da RSSSF pelos números (motivos no `coleta/vie-1/clubes_vie.py`): Thành phố Hồ Chí Minh = Cảng Sài Gòn = Công An TP Hồ Chí Minh de 2025/26; Thể Công-Viettel = Quân Đội = Viettel; Hà Nội = Hà Nội T&T; Hà Nội (1956) = Tổng cục Đường sắt = Hà Nội ACB; Thanh Hóa = Halida = Lam Sơn = FLC = Đông Á Thanh Hóa (a confirmar); separados: Công An Hà Nội (1956) ≠ Công An Hà Nội (refundado em 2008; a RSSSF conta juntos), Khánh Hòa (1976) ≠ Khánh Hòa, Công An TP Hồ Chí Minh (1979) ≠ Vissai Ninh Bình ≠ Ninh Bình, Hòa Phát Hà Nội ≠ Hà Nội (1956), Sài Gòn ≠ Hà Nội.
+**Clubes:** 58, todos do Vietnã. Nome em vietnamita, com os acentos e sem o patrocinador do ano (os nomes mudam quase todo ano: "TCDK.SLNA", "DPM.Nam Dinh", "XM Vicem Hải Phòng"), com o ano de fundação quando dois clubes têm o mesmo nome. Identidade pela regra D-29 a, pelos artigos dos clubes e pelas tabelas dos artigos das temporadas, casadas com a da RSSSF pelos números (motivos no `coleta/vie-1/clubes_vie.py`): Thành phố Hồ Chí Minh = Cảng Sài Gòn = Công An TP Hồ Chí Minh de 2025/26; Thể Công-Viettel = Quân Đội = Viettel; Hà Nội = Hà Nội T&T; Hà Nội (1956) = Tổng cục Đường sắt = Hà Nội ACB; Thanh Hóa = Halida = Lam Sơn = FLC = Đông Á Thanh Hóa (a confirmar); separados: Công An Hà Nội (1956) ≠ Công An Hà Nội (refundado em 2008; a RSSSF conta juntos), Khánh Hòa (1976) ≠ Khánh Hòa, Công An TP Hồ Chí Minh (1979) ≠ Vissai Ninh Bình ≠ Ninh Bình, Hòa Phát Hà Nội ≠ Hà Nội (1956), Sài Gòn ≠ Hà Nội, Than Quảng Ninh (1956, extinto em 1991) ≠ Than Quảng Ninh (refundado em 1994). Dos anos 80: Bình Định = Công Nhân Nghĩa Bình; Khánh Hòa (1976) = Phú Khánh; Nam Định = Công Nghiệp Hà Nam Ninh; Bình Dương = Sông Bé; Đà Nẵng = Quảng Nam-Đà Nẵng; Thanh Hóa = Công An Thanh Hóa (o artigo da temporada liga ao Thanh Hóa).
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora; jogos anulados (o clube que desistiu ou foi excluído: 1999/00, 2013, 2014) ficam de fora. Jogos: a RSSSF; o ogol em 2011 e 2012 (a RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF fecha com ele, e para conferir. Correções com prova em `coleta/vie-1/explicacoes.py`. Classificação: a tabela final da RSSSF (a da Wikipédia, com a fonte VFF, em 1997 e 1998), com o campeão em cima. Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora; jogos anulados (o clube que desistiu ou foi excluído: 1999/00, 2013, 2014) ficam de fora. Jogos: a RSSSF; o ogol em 2011 e 2012 (a RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF fecha com ele, e para conferir. Correções com prova em `coleta/vie-1/explicacoes.py`. Classificação: a tabela final da RSSSF (a da Wikipédia, com a fonte VFF, em 1997 e 1998), com o campeão em cima; nas temporadas em fases, a tabela agregada da RSSSF (1980 a 1985), as tabelas finais dos dois grupos da segunda fase (2020 e 2023) ou o mata-mata e depois cada fase, pela posição no grupo (1986 a 1996; 1995, a ordem do artigo). Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 21.
-- **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2003, 2008, 2012.
-- **Edições sem tabela para conferir** (2): 1997, 1998.
-- **Edições com menos jogos que o esperado:** 1997 (1 de 132).
+- **Edições em que todas as tabelas fecham com os jogos:** 27.
+- **Edições com alguma tabela divergente** (5; motivo no relatório, na edição): 1982/83, 1985, 2003, 2008, 2012.
+- **Edições sem tabela para conferir** (11): 1986, 1987, 1989, 1990, 1991, 1992, 1993/94, 1995, 1996, 1997, 1998.
+- **Edições com menos jogos que o esperado:** 1982/83 (155 de 154), 1997 (1 de 132).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -42,10 +42,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 3 | 157 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 8 | 661 | 1% | 0% | 21% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 9 | 179 | 94% | 0% | 88% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 9 | 1278 | 100% | 0% | 100% | 0% | 0% | 0% | 43% | 0.0 |
 | 2010s | 10 | 1698 | 100% | 14% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 4 | 702 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 1054 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
 
@@ -53,7 +54,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1997: 12 clubes
+- 1980 a 1982/83: 17 clubes
+- 1984 a 1985: 18 clubes
+- 1986: 20 clubes
+- 1987: 27 clubes
+- 1989: 32 clubes
+- 1990: 18 clubes
+- 1991: 19 clubes
+- 1992: 4 clubes
+- 1993/94: 15 clubes
+- 1995: 14 clubes
+- 1996 a 1997: 12 clubes
 - 1998 a 1999/00: 14 clubes
 - 2000/01 a 2001/02: 10 clubes
 - 2003 a 2005: 12 clubes
@@ -61,22 +72,39 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2007 a 2012: 14 clubes
 - 2013: 11 clubes
 - 2014: 12 clubes
-- 2015 a 2019: 14 clubes
+- 2015 a 2021: 14 clubes
 - 2022: 13 clubes
-- 2023/24 a 2025/26: 14 clubes
+- 2023 a 2025/26: 14 clubes
 
 **Pontos por vitória:**
 
-- 1997 a 2025/26: 3
+- 1980 a 1989: 2
+- 1990 a 1995: 
+- 1996 a 2025/26: 3
 
 **Nome oficial:**
 
-- 1997 a 1999/00: Giải vô địch quốc gia (Campeonato Nacional) <ano>
+- 1980 a 1989: Giải bóng đá A1 toàn quốc (National A1 Football Cup) <ano>
+- 1990 a 1999/00: Giải vô địch quốc gia (Campeonato Nacional) <ano>
 - 2000/01 a 2012: V-League <ano>
 - 2013 a 2025/26: V.League 1 <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
+- 1980: primeira fase (3 grupos), fase final
+- 1981/82: primeira fase (2 grupos), segunda fase
+- 1982/83: primeira fase (2 grupos), segunda fase (2 grupos), disputa do 3º lugar, final, repescagem do rebaixamento
+- 1984: primeira fase (3 grupos), segunda fase (2 grupos), semifinais, disputa do 3º lugar, final, repescagem do rebaixamento
+- 1985: primeira fase (3 grupos), segunda fase (2 grupos), final, repescagem do rebaixamento
+- 1986: primeira fase (3 grupos), segunda fase
+- 1987: primeira fase (3 grupos), segunda fase (3 grupos), quartas de final, semifinais, disputa do 3º lugar, final
+- 1989: primeira fase (3 grupos), segunda fase (3 grupos), semifinais, disputa do 3º lugar, final
+- 1990: primeira fase (3 grupos), segunda fase (2 grupos), semifinais, final
+- 1991: primeira fase (3 grupos), quartas de final, semifinais, final
+- 1992: semifinais, final
+- 1993/94: primeira fase (2 grupos), segunda fase (2 grupos), semifinais, final
+- 1995: final
+- 1996: primeira fase, fase final (2 grupos), disputa do 3º lugar, final
 - 1997: pontos corridos, 12 clubes (jogos incompletos)
 - 1998: pontos corridos, 14 clubes (sem jogos: só a tabela final)
 - 1999/00: pontos corridos, 14 clubes
@@ -87,20 +115,51 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2013: pontos corridos, 11 clubes
 - 2014: pontos corridos, 12 clubes
 - 2015 a 2019: pontos corridos, 14 clubes
+- 2020: primeira fase em turno único (14 clubes), segunda fase em dois grupos (título, 8 clubes; rebaixamento, 6) com os pontos da primeira
+- 2021: pontos corridos, 14 clubes (abandonada)
 - 2022: pontos corridos, 13 clubes
+- 2023: primeira fase em turno único (14 clubes), segunda fase em dois grupos (título, 8 clubes; rebaixamento, 6) com os pontos da primeira
 - 2023/24 a 2025/26: pontos corridos, 14 clubes
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- nenhuma
+- 1980: Primeira fase (grupos, 3 grupos); Fase final (liga)
+- 1981/82: Primeira fase (grupos, 2 grupos); Segunda fase (liga)
+- 1982/83: Primeira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico); Repescagem do rebaixamento (mata_mata, jogo_unico)
+- 1984: Primeira fase (grupos, 3 grupos); Segunda fase (grupos, 2 grupos); Semifinais (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico); Repescagem do rebaixamento (liga)
+- 1985: Primeira fase (grupos, 3 grupos); Segunda fase (grupos, 2 grupos); Final (mata_mata, jogo_unico); Repescagem do rebaixamento (liga)
+- 1986: Primeira fase (grupos, 3 grupos); Segunda fase (liga)
+- 1987: Primeira fase (grupos, 3 grupos); Segunda fase (grupos, 3 grupos); Quartas de final (mata_mata, jogo_unico); Semifinais (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1989: Primeira fase (grupos, 3 grupos); Segunda fase (grupos, 3 grupos); Semifinais (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1990: Primeira fase (grupos, 3 grupos); Segunda fase (grupos, 2 grupos); Semifinais (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1991: Primeira fase (grupos, 3 grupos); Quartas de final (mata_mata, ida_volta); Semifinais (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1992: Semifinais (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1993/94: Primeira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Semifinais (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1996: Primeira fase (liga); Fase final (grupos, 2 grupos); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2020: Primeira fase (liga); Segunda fase (grupos, 2 grupos)
+- 2023: Primeira fase (liga); Segunda fase (grupos, 2 grupos)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 24 edições
-- Wikipédia: 2 edições
+- RSSSF: 40 edições
+- Wikipédia: 3 edições
 
 **Observações das edições:**
 
+- 1980: 17 clubes em três grupos (a RSSSF fala em 8 do campeonato do Norte e 10 do Sul); os campeões dos grupos no triangular final; classificação: a tabela agregada da RSSSF (todas as fases; o empate decidido nos pênaltis conta como empate, a ordem pela fase alcançada)
+- 1981/82: classificação: a tabela agregada da RSSSF (todas as fases; o empate decidido nos pênaltis conta como empate, a ordem pela fase alcançada)
+- 1982/83: os jogos da RSSSF não fecham as tabelas dela em três pares da primeira fase (Công Nhân Xây Dựng Hà Nội x Quân Khu Thủ Đô, Nam Định x Quân Khu 3, Sở Công nghiệp x Hải Quan: um empate na lista que seria outro placar na tabela); a tabela agregada dá 23 jogos ao Cảng Hải Phòng e 21 ao Cảng Sài Gòn, e os jogos, o contrário; sem outra fonte, ficam os jogos e a ordem da tabela agregada; classificação: a tabela agregada da RSSSF (todas as fases; o empate decidido nos pênaltis conta como empate, a ordem pela fase alcançada)
+- 1984: a tabela agregada da RSSSF diz ignorar os pênaltis, mas conta como vitória e derrota os empates da segunda fase e da repescagem decididos nos pênaltis (11 clubes com 1 a 3 empates a menos que os jogos); ficam os jogos (com os pênaltis) e a ordem da tabela agregada; classificação: a tabela agregada da RSSSF (todas as fases; o empate decidido nos pênaltis conta como empate, a ordem pela fase alcançada); os pontos dos grupos com pênaltis seguem as notas da RSSSF
+- 1985: semifinais por W.O.: o Thể Công (Câu lạc bộ Quân đội) e o Công An Hà Nội (1956) foram desclassificados por terem "arranjado" o último jogo do grupo (RSSSF); empate decidido nos pênaltis nos grupos da segunda fase e na repescagem (2 pontos e 1 gol a mais ao vencedor); os jogos da RSSSF não fecham as tabelas dela em 6 clubes da primeira fase e 4 da repescagem do rebaixamento (gols a mais; na repescagem, o Than Quảng Ninh com 4 vitórias nos jogos e 3 na tabela); sem outra fonte, ficam os jogos e a ordem da tabela agregada; classificação: a tabela agregada da RSSSF (todas as fases; o empate decidido nos pênaltis conta como empate, a ordem pela fase alcançada); os pontos dos grupos com pênaltis seguem as notas da RSSSF
+- 1986: Thể Công-Viettel: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Hải Quan: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Sở Công nghiệp TP Hồ Chí Minh: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Nam Định: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Công An TP Hồ Chí Minh (1979): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Đà Nẵng: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Phòng Không: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Công An Hà Nội (1956): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Cảng Hải Phòng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Khánh Hòa (1976): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Quân Khu Thủ Đô: -4 ponto(s) nas tabelas da RSSSF (punição ou bônus); Lương Thực Thực Phẩm: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata); primeira fase, Grupo A: 0 dos 42 jogos; primeira fase, Grupo B: 0 dos 42 jogos; primeira fase, Grupo C: 0 dos 30 jogos; segunda fase: 5 dos 15 jogos
+- 1987: Thể Công-Viettel: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); An Giang: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Khánh Hòa (1976): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Lâm Đồng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Thành phố Hồ Chí Minh: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Bình Định: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Công An Hà Nội (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Hải Phòng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Nam Định: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Dệt Nam Định: -4 ponto(s) nas tabelas da RSSSF (punição ou bônus); Tiền Giang: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Công An Quảng Nam-Đà Nẵng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Than Quảng Ninh (1956): -4 ponto(s) nas tabelas da RSSSF (punição ou bônus); Thanh Hóa: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Điện Hải Phòng: -4 ponto(s) nas tabelas da RSSSF (punição ou bônus); Quân Khu 3: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Long An: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Phòng Không: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata); primeira fase, Grupo A: 0 dos 72 jogos; primeira fase, Grupo B: 0 dos 72 jogos; primeira fase, Grupo C: 0 dos 72 jogos; segunda fase, Grupo 1: 0 dos 6 jogos; segunda fase, Grupo 2: 0 dos 6 jogos; segunda fase, Grupo 3: 0 dos 6 jogos
+- 1989: classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata); primeira fase, Grupo A: 0 dos 55 jogos; primeira fase, Grupo B: 0 dos 45 jogos; primeira fase, Grupo C: 0 dos 55 jogos; segunda fase, Grupo 1: 0 dos 21 jogos; segunda fase, Grupo 2: 0 dos 15 jogos; segunda fase, Grupo 3: 0 dos 15 jogos
+- 1990: classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+- 1991: Hải Phòng: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Điện Hải Phòng: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); An Giang: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Thể Công-Viettel: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Hà Nội (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Đồng Tháp: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Công An Hà Nội (1956): -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Long An: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Than Quảng Ninh (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Sông Lam Nghệ An: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata); primeira fase, Grupo A: 0 dos 30 jogos; primeira fase, Grupo B: 0 dos 42 jogos; primeira fase, Grupo C: 0 dos 30 jogos; vice: a lista da RSSSF dá a final Hải Quan 2-0 Công an (Hải Phòng), e a página dela de 1991 é confusa ("Quang Nam (?!)", "Winners: Quang Nam" na segunda fase); a Wikipédia dá a final em 9/6/1991, Hải Quan 2-2 Quảng Nam-Đà Nẵng, 3-2 nos pênaltis, com os autores, o público (25.000) e o link do registro, e o Hải Phòng eliminado na semifinal (2-2, 8-9 nos pênaltis pelo Hải Quan): o vice é o Quảng Nam-Đà Nẵng (o Đà Nẵng)
+- 1992: classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+- 1993/94: primeira fase, Grupo A: a Wikipédia só lista os clubes, sem a ordem; primeira fase, Grupo B: a Wikipédia só lista os clubes, sem a ordem; segunda fase, Grupo 1: a Wikipédia só lista os clubes, sem a ordem; segunda fase, Grupo 2: a Wikipédia só lista os clubes, sem a ordem; classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+- 1995: classificação: a da Wikipédia ("Standings", só a ordem)
+- 1996: classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata); primeira fase: 0 dos 132 jogos; fase final, Grupo A: 0 dos 6 jogos; fase final, Grupo B: 0 dos 6 jogos
 - 1997: a tabela final é a da Wikipédia (fonte: VFF); a RSSSF só tem a tabela de junho (7 rodadas) e um jogo da 22ª rodada (Cảng Sài Gòn 0-0 Thể Công)
 - 1998: a tabela final é a da Wikipédia (fonte: VFF), sem os jogos (a RSSSF só tem o campeão, o vice e o 3º); resultados cancelados: Công An Hà Nội x Công An Hải Phòng (15ª rodada, 3 pontos a menos ao Công An Hà Nội) e os dois jogos do Bình Dương com Nam Định e Khánh Hòa (2 pontos a menos ao Bình Dương); Công An Hà Nội (1956): -3 ponto(s) na tabela (Wikipédia; punição ou bônus); Bình Dương: -2 ponto(s) na tabela (Wikipédia; punição ou bônus)
 - 1999/00: o Vĩnh Long desistiu depois de 13 rodadas e os jogos dele foram anulados (RSSSF: "Vinh Long's matches annulled"): fica na tabela sem jogos; a RSSSF dá os dois jogos entre Đà Nẵng e Công An Hà Nội (1956) com o Đà Nẵng em casa (1-1 em 8/12 e 0-3 em 19/3, "earlier erroneously reported 3-0"); os placares fecham a tabela, o mando de um deles deve estar trocado: fica como na RSSSF
@@ -117,7 +176,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2017: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2018: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2019: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2020: classificação: o grupo do título (1º ao 8º) e o do rebaixamento (9º ao 14º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo
+- 2021: campeonato abandonado depois de 12 rodadas, pela pandemia de covid-19 (RSSSF: "league abandoned due to Covid-19 pandemic"); a tabela do abandono; a segunda fase (grupo do título e do rebaixamento) não foi jogada; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; sem campeão: campeonato abandonado (RSSSF: "abandoned"; a pandemia de covid-19); a classificação é a tabela no momento do abandono
 - 2022: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2023: classificação: o grupo do título (1º ao 8º) e o do rebaixamento (9º ao 14º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo
 - 2023/24: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2024/25: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2025/26: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
@@ -126,22 +188,42 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Títulos:**
 
+- Thể Công-Viettel: 6
 - Hà Nội: 6
+- Thành phố Hồ Chí Minh: 4
 - Bình Dương: 4
+- Nam Định: 3
+- Đà Nẵng: 3
 - Sông Lam Nghệ An: 3
-- Thành phố Hồ Chí Minh: 2
+- Đồng Tháp: 2
 - Hoàng Anh Gia Lai: 2
 - Long An: 2
-- Đà Nẵng: 2
-- Nam Định: 2
-- Thể Công-Viettel: 1
+- Công An Hà Nội: 2
+- Hà Nội (1956): 1
+- Công An Hà Nội (1956): 1
+- Hải Quan: 1
+- Công An TP Hồ Chí Minh (1979): 1
 - Quảng Nam: 1
-- Công An Hà Nội: 1
+- Sem campeão: 2021
 
 **Campeão e vice de cada edição:**
 
 | Edição | Campeão | Vice |
 |---|---|---|
+| 1980 | Hà Nội (1956) | Công An Hà Nội (1956) |
+| 1981/82 | Thể Công-Viettel | Quân Khu Thủ Đô |
+| 1982/83 | Thể Công-Viettel | Hải Quan |
+| 1984 | Công An Hà Nội (1956) | Thể Công-Viettel |
+| 1985 | Nam Định | Sở Công nghiệp TP Hồ Chí Minh |
+| 1986 | Thành phố Hồ Chí Minh | Thể Công-Viettel |
+| 1987 | Thể Công-Viettel | Đà Nẵng |
+| 1989 | Đồng Tháp | Thể Công-Viettel |
+| 1990 | Thể Công-Viettel | Đà Nẵng |
+| 1991 | Hải Quan | Đà Nẵng |
+| 1992 | Đà Nẵng | Hải Phòng |
+| 1993/94 | Thành phố Hồ Chí Minh | Công An TP Hồ Chí Minh (1979) |
+| 1995 | Công An TP Hồ Chí Minh (1979) | Huế |
+| 1996 | Đồng Tháp | Công An TP Hồ Chí Minh (1979) |
 | 1997 | Thành phố Hồ Chí Minh | Sông Lam Nghệ An |
 | 1998 | Thể Công-Viettel | Sông Lam Nghệ An |
 | 1999/00 | Sông Lam Nghệ An | Công An TP Hồ Chí Minh (1979) |
@@ -164,15 +246,59 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2017 | Quảng Nam | Thanh Hóa |
 | 2018 | Hà Nội | Thanh Hóa |
 | 2019 | Hà Nội | Thành phố Hồ Chí Minh |
+| 2020 | Thể Công-Viettel | Hà Nội |
+| 2021 | — | — |
 | 2022 | Hà Nội | Hải Phòng |
+| 2023 | Công An Hà Nội | Hà Nội |
 | 2023/24 | Nam Định | Bình Định |
 | 2024/25 | Nam Định | Hà Nội |
 | 2025/26 | Công An Hà Nội | Thể Công-Viettel |
 
-**Rebaixados marcados na classificação:** 35 em 23 edições (só onde a tabela publicada marca a queda); quem mais caiu: Đồng Tháp (4), Long An (3), Hà Nội (1956) (3), Vĩnh Long (2), Bình Dương (2).
+**Rebaixados marcados na classificação:** 53 em 32 edições (só onde a tabela publicada marca a queda); quem mais caiu: Đồng Tháp (5), Hà Nội (1956) (4), An Giang (3), Long An (3), Tiền Giang (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
+- 1982/83: Nam Định +1
+- 1986: Thể Công-Viettel -1
+- 1986: Hải Quan -1
+- 1986: Sở Công nghiệp TP Hồ Chí Minh -2
+- 1986: Nam Định -1
+- 1986: Công An TP Hồ Chí Minh (1979) -1
+- 1986: Đà Nẵng -2
+- 1986: Phòng Không -3
+- 1986: Công An Hà Nội (1956) -1
+- 1986: Cảng Hải Phòng -3
+- 1986: Khánh Hòa (1976) -2
+- 1986: Quân Khu Thủ Đô -4
+- 1986: Lương Thực Thực Phẩm -1
+- 1987: Thể Công-Viettel -2
+- 1987: An Giang -1
+- 1987: Khánh Hòa (1976) -1
+- 1987: Lâm Đồng -3
+- 1987: Thành phố Hồ Chí Minh -2
+- 1987: Bình Định -3
+- 1987: Công An Hà Nội (1956) -2
+- 1987: Hải Phòng -3
+- 1987: Nam Định -1
+- 1987: Dệt Nam Định -4
+- 1987: Tiền Giang -1
+- 1987: Công An Quảng Nam-Đà Nẵng -3
+- 1987: Than Quảng Ninh (1956) -4
+- 1987: Thanh Hóa -1
+- 1987: Điện Hải Phòng -4
+- 1987: Quân Khu 3 -2
+- 1987: Long An -3
+- 1987: Phòng Không -2
+- 1991: Hải Phòng -2
+- 1991: Điện Hải Phòng -2
+- 1991: An Giang -2
+- 1991: Thể Công-Viettel -2
+- 1991: Hà Nội (1956) -2
+- 1991: Đồng Tháp -3
+- 1991: Công An Hà Nội (1956) -3
+- 1991: Long An -1
+- 1991: Than Quảng Ninh (1956) -2
+- 1991: Sông Lam Nghệ An -3
 - 1998: Công An Hà Nội (1956) -3
 - 1998: Bình Dương -2
 - 2008: Sông Lam Nghệ An -1
@@ -181,7 +307,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/vie-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 7)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 9)
 
 - **1999/00 · 1:** «14.Vinh Long (Vinh Long)              13  0  4  9  7-23  4» → «Vinh Long (Vinh Long): 13 jogos, 0-4-9, 7-23, 4 pontos»: o retrospecto do Vĩnh Long antes da anulação ("their playing record was") vem como uma 14ª linha logo depois da tabela final e entrava nela: vira texto
 - **2007 · 1:** «[abandoned at 2-0 in 66'; result 
@@ -192,9 +318,14 @@ Registradas em `coleta/vie-1/explicacoes.py`; cada uma também aparece no relat�
 - **2004 · 3:** «Anh Tu?n» → «Anh Tuấn»: "?" no lugar do "ấ" (Tuấn)
 - **2005 · 1:** «Hu?nh» → «Huỳnh»: "?" no lugar do "ỳ" (Huỳnh)
 - **2006 · 1:** «Hu?nh» → «Huỳnh»: "?" no lugar do "ỳ" (Huỳnh)
+- **1980 · 1:** «Cang Hai Phong  0-0 1-1 Phong khong» → «Cang Hai Phong  0-0 1-1 An Giang»: grupo B, rodadas 2 e 7: o Phòng Không aparece duas vezes nas rodadas (também em "Phong khong 1-0 0-0 So CN TP.HCM") e o An Giang nenhuma; com o An Giang, as tabelas dos dois fecham com a da RSSSF
+- **2023 · 1:** «HHoàng Anh Gia Lai     1-1» → «Hoàng Anh Gia Lai     1-1»: o "H" dobrado no Hoàng Anh Gia Lai
 
-### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 5)
+### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 8)
 
+- **1982/83:** os jogos da RSSSF não fecham as tabelas dela em três pares da primeira fase (Công Nhân Xây Dựng Hà Nội x Quân Khu Thủ Đô, Nam Định x Quân Khu 3, Sở Công nghiệp x Hải Quan: um empate na lista que seria outro placar na tabela); a tabela agregada dá 23 jogos ao Cảng Hải Phòng e 21 ao Cảng Sài Gòn, e os jogos, o contrário; sem outra fonte, ficam os jogos e a ordem da tabela agregada
+- **1984:** a tabela agregada da RSSSF diz ignorar os pênaltis, mas conta como vitória e derrota os empates da segunda fase e da repescagem decididos nos pênaltis (11 clubes com 1 a 3 empates a menos que os jogos); ficam os jogos (com os pênaltis) e a ordem da tabela agregada
+- **1985:** os jogos da RSSSF não fecham as tabelas dela em 6 clubes da primeira fase e 4 da repescagem do rebaixamento (gols a mais; na repescagem, o Than Quảng Ninh com 4 vitórias nos jogos e 3 na tabela); sem outra fonte, ficam os jogos e a ordem da tabela agregada
 - **1999/00:** a RSSSF dá os dois jogos entre Đà Nẵng e Công An Hà Nội (1956) com o Đà Nẵng em casa (1-1 em 8/12 e 0-3 em 19/3, "earlier erroneously reported 3-0"); os placares fecham a tabela, o mando de um deles deve estar trocado: fica como na RSSSF
 - **2003:** os jogos da RSSSF dão ao Ngân hàng Đông Á (o Công An TP Hồ Chí Minh) 23-25 nos gols, e a tabela dela, 22-24 (um empate por 1-1 na lista que seria 0-0 na tabela); sem outra fonte, ficam os jogos
 - **2008:** o Sông Lam Nghệ An perdeu 1 ponto e levou 3 gols a mais na tabela (RSSSF: "1 point deducted and given 3 additional goals against"): os jogos dão 46-35, a tabela 46-38; a tabela da Wikipédia de 2008 tem outros gols em 8 clubes (a da RSSSF fecha com os jogos)
@@ -252,13 +383,14 @@ campeões da RSSSF (rsssf/vietchamp.html):
 - **Fora do pacote:** a copa (Cúp QG), a supercopa, a Dunhill Cup, a 2ª, a 3ª e a 4ª divisão, as repescagens de acesso; as ligas do Norte e do Sul (1955-1975) e as regionais de 1976 a 1979; os anos sem liga (1988 e 1999).
 - **Edições sem jogos:** 1 (1998).
 - **Edições sem jogos** (1): 1998.
-- **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
 - Estatísticas de jogo (chutes, faltas, escanteios): não coletadas.
 
 ## 9. Pendências e próximos passos
 
-- PARTE 1 de 2: só as 26 temporadas de tabela única (1997, 1998 e de 1999/00 a 2025/26, menos 2020, 2021 e 2023); 1980 a 1996, 2020, 2021 e 2023 (em fases) vêm na parte 2.
+- 1980 a 1996 com pouco: 1980 a 1985 pela RSSSF (os jogos dos grupos sem data; a tabela agregada dela não fecha com os jogos em 1982/83, 1984 e 1985); 1986 a 1996 pela Wikipédia (as tabelas dos grupos, sem os jogos; só o mata-mata; 1990 e 1993/94 só com as posições ou a lista; 1992 só a semifinal e a final; 1995 só a ordem e a final). Fonte que resolveria: o arquivo da VFF (vff.org.vn/uploads/docs/<ano>.pdf).
+- Vice de 1991 pela Wikipédia (Quảng Nam-Đà Nẵng; a lista da RSSSF dá o Công An Hải Phòng): a confirmar.
 - 1998 sem os jogos (nenhuma fonte tem) e 1997 com um jogo só (a RSSSF tem a tabela de junho e um jogo da 22ª rodada): as duas com a tabela da Wikipédia (fonte VFF). 2011 e 2012 sem os jogos na RSSSF (só a tabela): os do ogol, conferidos com a matriz da Wikipédia. Fonte que resolveria: o arquivo da VFF (vff.org.vn) ou o bongdaplus/vnexpress.
 - Identidade a confirmar: Thành phố Hồ Chí Minh = Cảng Sài Gòn = Công An TP Hồ Chí Minh de 2025/26; Thanh Hóa = o clube de 1962 (o atual entrou em 2010 na vaga do Viettel); Navibank Sài Gòn = Quân Khu 4; Hà Nội (1956) na vaga do Hòa Phát em 2012. Separados contra a RSSSF: Công An Hà Nội (1956) ≠ Công An Hà Nội (refundado em 2008).
 - Diferenças de 1 gol entre a tabela da RSSSF e os jogos em 2003 (Ngân hàng Đông Á) e 2012 (4 clubes); 2008, o Sông Lam Nghệ An com 3 gols contra a mais na tabela (punição); 1999/00, os dois Đà Nẵng x Công An Hà Nội (1956) com o mesmo mando (como na RSSSF). Autores só de 2004 a 2007 e em parte de 2009.
@@ -281,6 +413,7 @@ Código em `coleta/vie-1/`:
 | `parte2.py` | Temporadas da liga vietnamita em fases (1980 a 1996: grupos, 2ª fase e mata-mata; 2020, 2021 e 2023: o grupo do título |
 | `relatorio.py` | Escreve o relatório da coleta (docs/coleta/vie-1.md) a partir do pacote e de data/coleta/vie-1/conferencia_detalhe.json. |
 | `wiki.py` | Tabela final e matriz de resultados dos artigos de temporada da Wikipédia em inglês |
+| `wiki_fases.py` | Temporadas de 1986 a 1996 pela Wikipédia em inglês (a RSSSF só tem o campeão, a final e pouco mais): as fases do |
 
 - Fontes baixadas: `data/coleta/vie-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-asia/`, do ogol em `data/cache/ogol-vie-1/`.
 - Pacote: `data/coleta/vie-1/pacote/`; relatório: `docs/coleta/vie-1.md`.

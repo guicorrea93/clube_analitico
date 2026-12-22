@@ -36,7 +36,7 @@ JOGO = re.compile(rf"^\s*({NOME})\s+(\d+)\s*-\s*(\d+)\s+({NOME})(?:\s{{2,}}|\s*\
 # ida e volta na mesma linha (1991/92: "Minaa   0-1 0-0 Khutoot"; a volta com o mando invertido)
 JOGO_2 = re.compile(rf"^\s*({NOME})\s+(\d+)\s*-\s*(\d+)\s+(\d+)\s*-\s*(\d+)\s+({NOME})(?:\s{{2,}}|\s*\[|\s*$)(.*)$")
 AWD = re.compile(rf"^\s*({NOME})\s+(?:awd|w/o)\s+({NOME})\s*(\[.*)$")
-NOME_T = rf"(?:{L}|')(?:{L}|['.,&()/ -]|(?<=[\w -])\d)*?(?:{L}|[.)']|(?<=[\w-])\d)"
+NOME_T = rf"(?:{L}|')(?:{L}|['.,&()/ -]|(?<=[\w -])\d)*?(?:{L}|[.)']|(?<=[\w -])\d)"   # "Quan khu 3" (1980)
 # "-." para o time excluído no meio da temporada (1990/91: os do Ministério da Defesa e o Arbil): sem posição
 TABELA = re.compile(rf"^\s*(\d+|-)\.\s*({NOME_T})#?\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
 # o empatado na posição vem sem o número ("   Salahaddin   11  1  6  4   8-12   8", 1980/81): a posição do de cima
@@ -90,6 +90,8 @@ def texto(tp: str) -> str:
         if ano == tp:
             assert antes in t, (tp, antes)
             t = t.replace(antes, depois)
+    # a nota "[*]" entre o nome e os números da tabela (2023: " 1.Công An Hà Nội   [*]  13   7 ...")
+    t = re.sub(r"(?m)^(\s*\d+\.\S.*?\S)\s+\[\*\d*\](?=\s+\d+\s+\d+\s+\d+)", r"\1", t)
     if tp in SEM_HIFEN:   # "Da Nang        43 H.Thanh Hoa" é 4-3 (2007: o hífen falta em parte dos placares)
         t = re.sub(r"(?m)^([^\W\d_][\w'. -]*?\s{2,})(\d)(\d)(\s+[^\W\d_])", r"\1\2-\3\4", t)
     return t
@@ -258,8 +260,11 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
         j = JOGO.match(linha)
         if j and re.match(r"(?i)^\s*(rounds?|till)\b", linha):
             j = None
-        # frase das notas ("matches from the first half of the season were awarded 0-3 losses ...") não é jogo
-        if j and any(sum(1 for w in n.split() if w[:1].islower()) >= 2 for n in (j.group(1), j.group(4))):
+        # frase das notas ("matches from the first half of the season were awarded 0-3 losses ...") não é jogo; pelas
+        # palavras do inglês (os nomes vietnamitas têm palavras minúsculas: "Quan khu Thu do", "L.thuc thuc pham"; sem o
+        # "the", que é o do "The Cong", o Thể Công)
+        if j and any(re.search(r"(?i)\b(were|was|of|from|to|and|in|on|matches|awarded|after|with|by)\b", n)
+                     for n in (j.group(1), j.group(4))):
             j = None
         if j and not re.match(r"^\s*\d+\.", linha):
             d = _data(j.group(5), tp) or data

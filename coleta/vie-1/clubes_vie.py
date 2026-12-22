@@ -79,6 +79,23 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Sở Công nghiệp TP Hồ Chí Minh": ("Thành phố Hồ Chí Minh", "Thành phố Hồ Chí Minh", "VIE"),
     "Sông Lam Nghệ An": ("Vinh", "Nghệ An", "VIE"),
     "Than Quảng Ninh": ("Cẩm Phả", "Quảng Ninh", "VIE"),
+    "Than Quảng Ninh (1956)": ("Hạ Long", "Quảng Ninh", "VIE"),
+    "Cảng Hải Phòng": ("Hải Phòng", "Hải Phòng", "VIE"),
+    "Công Nhân Xây Dựng Hà Nội": ("Hà Nội", "Hà Nội", "VIE"),
+    "Công Nhân Xây Dựng Hải Phòng": ("Hải Phòng", "Hải Phòng", "VIE"),
+    "Dệt Nam Định": ("Nam Định", "Nam Định", "VIE"),
+    "Lương Thực Thực Phẩm": ("Thành phố Hồ Chí Minh", "Thành phố Hồ Chí Minh", "VIE"),
+    "Phòng Không": ("Hà Nội", "Hà Nội", "VIE"),
+    "Quân Khu 3": ("Hải Phòng", "Hải Phòng", "VIE"),
+    "Tây Ninh": ("Tây Ninh", "Tây Ninh", "VIE"),
+    "Điện Hải Phòng": ("Hải Phòng", "Hải Phòng", "VIE"),
+    "Gò Dầu": ("Gò Dầu", "Tây Ninh", "VIE"),
+    "GTVT Hải Hưng": ("Hải Dương", "Hải Hưng", "VIE"),
+    "Quân Khu 7": ("Thành phố Hồ Chí Minh", "Thành phố Hồ Chí Minh", "VIE"),
+    "Công An Hà Bắc": ("Bắc Giang", "Hà Bắc", "VIE"),
+    "Công An Quảng Nam-Đà Nẵng": ("Đà Nẵng", "Quảng Nam-Đà Nẵng", "VIE"),
+    "Công Nghiệp Việt Trì Vĩnh Phú": ("Việt Trì", "Vĩnh Phú", "VIE"),
+    "Thanh Niên Hà Nội": ("Hà Nội", "Hà Nội", "VIE"),
     "Thanh Hóa": ("Thanh Hóa", "Thanh Hóa", "VIE"),
     "Thành phố Hồ Chí Minh": ("Thành phố Hồ Chí Minh", "Thành phố Hồ Chí Minh", "VIE"),
     "Thể Công-Viettel": ("Hà Nội", "Hà Nội", "VIE"),
@@ -102,7 +119,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(dong thap|delta dong thap|td cao su dong thap|tdcs dong thap|cao su dong thap|cs dong thap)$", "Đồng Tháp"),
     (r"^(the cong|the cong v|the cong viettel|viettel|quan doi|cau lac bo quan doi|clbqd)$", "Thể Công-Viettel"),
     (r"^(ha noi t&t|hanoi t&t|t&t ha noi)$", "Hà Nội"),
-    (r"^(tong cuc duong sat|duong sat viet nam|acb|ha noi acb|hn acb|lg acb( ha noi)?|lg (ha noi|hn) acb)$", "Hà Nội (1956)"),
+    (r"^((t|tong) ?cuc duong sat|duong sat viet nam|acb|ha noi acb|hn acb|lg acb( ha noi)?|lg (ha noi|hn) acb)$", "Hà Nội (1956)"),
     (r"^(hang khong viet nam|vietnam airlines)$", "Hàng Không Việt Nam"),
     (r"^(cang sai ?gon|thep mien nam cang sai gon|thep mn csg|tmn csg|tp hcm|thanh pho ho chi minh|ho chi minh city|"
      r"cong an (thanh pho (hcm|ho chi minh)|ho chi minh city))$", "Thành phố Hồ Chí Minh"),
@@ -133,7 +150,38 @@ REGRAS: list[tuple[str, str]] = [
     (r"^lam dong$", "Lâm Đồng"),
     (r"^vinh long$", "Vĩnh Long"),
     (r"^quan khu thu do$", "Quân Khu Thủ Đô"),
-    (r"^so (cong nghiep|cn)( tp hcm)?$", "Sở Công nghiệp TP Hồ Chí Minh"),
+    (r"^so (cong|cang) nghiep( tp hcm)?$|^so cn( tp hcm)?$", "Sở Công nghiệp TP Hồ Chí Minh"),   # "So Cang" (1984)
+    # os dos anos 80 (RSSSF; nomes sem os acentos)
+    (r"^(c ?nhan|cong nhan|cn) nghia b(inh)?$", "Bình Định"),   # o "Nghĩa Bình Workers (1980)" do artigo
+    (r"^cang hai phong$", "Cảng Hải Phòng"),
+    (r"^cn h ?a? nam ninh$", "Nam Định"),   # "CN Hµ Nam Ninh" (1982/83)
+    (r"^(cn|cong nghiep) thuc pham$|^l(uong)? thuc thuc ph(am)?$", "Lương Thực Thực Phẩm"),
+    (r"^(cnxd|cong nhan xay dung|cong nghiep xay dung) ha noi$|^cong nghiep xay dung$", "Công Nhân Xây Dựng Hà Nội"),
+    (r"^(cnxd|cong nhan xay dung) hai phong$", "Công Nhân Xây Dựng Hải Phòng"),
+    (r"^det nam dinh$", "Dệt Nam Định"),
+    (r"^phong khong$", "Phòng Không"),
+    (r"^phu khanh$", "Khánh Hòa (1976)"),   # "founded 1976 as Phú Khánh"
+    (r"^quan khu 3$", "Quân Khu 3"),
+    (r"^tay ninh$", "Tây Ninh"),
+    (r"^tien giang$", "Tiền Giang"),
+    # os de 1986 a 1996 (Wikipédia)
+    (r"^(cong an|ca) thanh hoa$", "Thanh Hóa"),   # o artigo da temporada liga ao Thanh Hóa
+    (r"^cong nghiep tp hcm$", "Sở Công nghiệp TP Hồ Chí Minh"),
+    (r"^cn xay dung ha noi$", "Công Nhân Xây Dựng Hà Nội"),
+    (r"^song lam nghe tinh$", "Sông Lam Nghệ An"),
+    (r"^song be$", "Bình Dương"),   # "founded 1976 as Sông Bé"
+    (r"^quang nam danang$", "Đà Nẵng"),
+    (r"^duong sat vn$", "Hà Nội (1956)"),
+    (r"^ca hai phong$", "Hải Phòng"),
+    (r"^ca tp hcm$", "Công An TP Hồ Chí Minh (1979)"),
+    (r"^dien hai phong$", "Điện Hải Phòng"),
+    (r"^go dau$", "Gò Dầu"),
+    (r"^gtvt hai hung$", "GTVT Hải Hưng"),
+    (r"^quan khu 7$", "Quân Khu 7"),
+    (r"^cong an ha bac$", "Công An Hà Bắc"),
+    (r"^cong an quang nam da nang$", "Công An Quảng Nam-Đà Nẵng"),
+    (r"^cn viet tri vinh phu$", "Công Nghiệp Việt Trì Vĩnh Phú"),
+    (r"^thanh nien ha noi$", "Thanh Niên Hà Nội"),
 ]
 
 
@@ -160,6 +208,8 @@ def _pela_temporada(k: str, tp: str | None) -> str | None:
         return "Hà Nội (1956)" if tp == "2012" else "Sài Gòn" if tp == "2016" else "Hà Nội"
     if re.fullmatch(r"hoa phat( ha noi| hn)?|hp (hn|ha noi)", k):   # 2012: a vaga do Hòa Phát, com o Hà Nội (1956)
         return "Hà Nội (1956)" if tp == "2012" else "Hòa Phát Hà Nội"
+    if re.fullmatch(r"(than |cong nhan )?(quang|qung) ninh", k):   # "Công Nhân Quảng Ninh" (1991): o artigo do Than QN   # o de 1956 (extinto em 1991) e o refundado em 1994
+        return "Than Quảng Ninh (1956)" if tp < "1994" else "Than Quảng Ninh"
     if k == "khanh hoa":   # o de 1976 até 2012; o Sanna (2013) em 2023/24
         return "Khánh Hòa (1976)" if tp < "2013" else "Khánh Hòa"
     if k == "thanh pho hcm":   # 2025/26: o Becamex TP HCM (o ex-Bình Dương) nas rodadas; antes, o Thành phố Hồ Chí Minh

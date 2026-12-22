@@ -1,10 +1,11 @@
 """Monta o pacote do Campeonato Vietnamita (vie-1) em data/coleta/vie-1/pacote/.
 
 - Edições: o escopo aprovado pelo Guilherme em 22/12/2026 (opção A: de 1980 a 2025/26, as 43 da lista de campeões da
-  RSSSF, a liga nacional unificada; 2026/27, em andamento, fica de fora), em duas partes. Esta é a PARTE 1: as 26
-  temporadas de tabela única (1997, 1998 e de 1999/00 a 2025/26, menos 2020, 2021 e 2023); as em fases (1980 a 1996,
-  2020, 2021 e 2023) ficam para a parte 2 (PARTE_2_PENDENTE). Campeão e vice: a lista da RSSSF (campeoes.py). A
-  temporada é a da lista ("2003", "1999/00", "2023/24").
+  RSSSF, a liga nacional unificada; 2026/27, em andamento, fica de fora), em duas partes: a 1 com as 27 de tabela única
+  (1997, 1998, 1999/00 a 2025/26 menos 2020 e 2023; 2021, abandonada, entrou na parte 2); a 2 com as em fases: 1980 a
+  1985 pela RSSSF (parte2.py, a classificação pela tabela agregada), 1986 a 1996 pela Wikipédia (wiki_fases.py), 2020 e
+  2023 pela RSSSF (parte2.edicao_acumulada: a segunda fase com os pontos da primeira). Campeão e vice: a lista da RSSSF
+  (campeoes.py; o vice de 1991 pela Wikipédia, explicacoes.VICE). A temporada é a da lista ("2003", "1999/00").
 - Jogos: da RSSSF (as rodadas, com a data, de 1999/00 em diante; fontes.rsssf_jogos); o ogol confere (de 2009 em
   diante); sem jogos na RSSSF (2011 e 2012), os do ogol, conferidos com a matriz de resultados da Wikipédia; 1998 sem
   jogos (nenhuma fonte tem); 1997 com o único jogo da RSSSF.
@@ -29,9 +30,10 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import parte2  # noqa: E402
+import wiki_fases  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_vie import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -40,11 +42,11 @@ PACOTE = DADOS / "pacote"
 ORDEM_FASE = {"Liga": 0, "Desempate do título": 1}
 # pontos por vitória quando a tabela não deixa ver
 PONTOS_VITORIA: dict[str, int] = {}
-# as temporadas em fases (parte2.py)
-PARTE_2: set = set()
-# as temporadas em fases que ficam para a parte 2 (escopo de 22/12/2026, em duas partes): fora do pacote da parte 1
-PARTE_2_PENDENTE = {"1980", "1981/82", "1982/83", "1984", "1985", "1986", "1987", "1989", "1990", "1991", "1992",
-                    "1993/94", "1995", "1996", "2020", "2021", "2023"}
+# as temporadas em fases pela RSSSF (parte2.py: 1980 a 1985; 2020 e 2023 em parte2.ACUMULADAS) e pela Wikipédia
+# (wiki_fases.py: 1986 a 1996)
+PARTE_2 = {"1980", "1981/82", "1982/83", "1984", "1985"}
+# as que ainda faltam (nenhuma: a parte 2 fecha as 43 edições)
+PARTE_2_PENDENTE: set = set()
 # tabelas da Wikipédia que não servem
 SEM_WIKI: set = set()
 # a classificação que a RSSSF dá só com os jogos e os pontos
@@ -69,6 +71,13 @@ TEXTO_TEMPORADA = {
             "results annulled\"): fica fora da tabela",
     "2014": "o Vissai Ninh Bình desistiu depois de 8 rodadas e os jogos dele foram anulados (RSSSF: \"withdrew; all "
             "results annulled\"): fica fora da tabela",
+    "1980": "17 clubes em três grupos (a RSSSF fala em 8 do campeonato do Norte e 10 do Sul); os campeões dos grupos no "
+            "triangular final",
+    "1985": "semifinais por W.O.: o Thể Công (Câu lạc bộ Quân đội) e o Công An Hà Nội (1956) foram desclassificados por "
+            "terem \"arranjado\" o último jogo do grupo (RSSSF); empate decidido nos pênaltis nos grupos da segunda "
+            "fase e na repescagem (2 pontos e 1 gol a mais ao vencedor)",
+    "2021": "campeonato abandonado depois de 12 rodadas, pela pandemia de covid-19 (RSSSF: \"league abandoned due to "
+            "Covid-19 pandemic\"); a tabela do abandono; a segunda fase (grupo do título e do rebaixamento) não foi jogada",
     "2016": "o Hà Nội mudou para a Cidade de Ho Chi Minh em abril, depois de 4 jogos, com o nome Sài "
             "Gòn (RSSSF: \"Hà Nội were relocated to Thành phố Hồ Chí Minh and renamed Sài Gòn\")",
 }
@@ -570,8 +579,17 @@ def main() -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     so = set(sys.argv[1:])
     titulos: dict[str, str] = {}
-    res = [edicao(o) if o["temporada"] not in PARTE_2 else parte2.edicao(o, sys.modules[__name__])
-           for o in lista() if (not so or o["temporada"] in so) and o["temporada"] not in PARTE_2_PENDENTE]
+    oficiais = lista()
+    for o in oficiais:   # o vice da lista trocado por outra fonte (explicacoes.VICE)
+        if o["temporada"] in VICE:
+            o["vice"], o["vice_motivo"] = VICE[o["temporada"]]
+    res = [wiki_fases.edicao(o, sys.modules[__name__]) if o["temporada"] in wiki_fases.TEMPORADAS else
+           parte2.edicao_acumulada(o, sys.modules[__name__]) if o["temporada"] in parte2.ACUMULADAS else
+           edicao(o) if o["temporada"] not in PARTE_2 else parte2.edicao(o, sys.modules[__name__])
+           for o in oficiais if (not so or o["temporada"] in so) and o["temporada"] not in PARTE_2_PENDENTE]
+    for r in res:
+        if r["of"].get("vice_motivo"):
+            r["obs"].append("vice: " + r["of"]["vice_motivo"])
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:

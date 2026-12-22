@@ -32,6 +32,10 @@ CONSERTA_TEXTO: dict = {
     ("2004", 3): ("Anh Tu?n", "Anh Tuấn", "\"?\" no lugar do \"ấ\" (Tuấn)"),
     ("2005", 1): ("Hu?nh", "Huỳnh", "\"?\" no lugar do \"ỳ\" (Huỳnh)"),
     ("2006", 1): ("Hu?nh", "Huỳnh", "\"?\" no lugar do \"ỳ\" (Huỳnh)"),
+    ("1980", 1): ("Cang Hai Phong  0-0 1-1 Phong khong     ", "Cang Hai Phong  0-0 1-1 An Giang     ",
+                  "grupo B, rodadas 2 e 7: o Phòng Không aparece duas vezes nas rodadas (também em \"Phong khong 1-0 0-0 "
+                  "So CN TP.HCM\") e o An Giang nenhuma; com o An Giang, as tabelas dos dois fecham com a da RSSSF"),
+    ("2023", 1): ("HHoàng Anh Gia Lai     1-1", "Hoàng Anh Gia Lai     1-1", "o \"H\" dobrado no Hoàng Anh Gia Lai"),
 }
 OGOL_CORRIGE: dict = {}
 AWD: dict = {}
@@ -39,7 +43,25 @@ JOGO_CORRIGE: dict = {}
 AWD_SEM_GOLS: set = set()
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
 SEM_DATA_RODADA: dict = {}
+# o vice da lista de campeões da RSSSF trocado por outra fonte: temporada -> (vice, motivo)
+VICE: dict = {
+    "1991": ("Đà Nẵng", "a lista da RSSSF dá a final Hải Quan 2-0 Công an (Hải Phòng), e a página dela de 1991 é confusa "
+                        "(\"Quang Nam (?!)\", \"Winners: Quang Nam\" na segunda fase); a Wikipédia dá a final em 9/6/1991, "
+                        "Hải Quan 2-2 Quảng Nam-Đà Nẵng, 3-2 nos pênaltis, com os autores, o público (25.000) e o link "
+                        "do registro, e o Hải Phòng eliminado na semifinal (2-2, 8-9 nos pênaltis pelo Hải Quan): o "
+                        "vice é o Quảng Nam-Đà Nẵng (o Đà Nẵng)"),
+}
 TABELA_RSSSF: dict = {
+    "1982/83": "os jogos da RSSSF não fecham as tabelas dela em três pares da primeira fase (Công Nhân Xây Dựng Hà Nội x Quân "
+               "Khu Thủ Đô, Nam Định x Quân Khu 3, Sở Công nghiệp x Hải Quan: um empate na lista que seria outro placar na "
+               "tabela); a tabela agregada dá 23 jogos ao Cảng Hải Phòng e 21 ao Cảng Sài Gòn, e os jogos, o contrário; "
+               "sem outra fonte, ficam os jogos e a ordem da tabela agregada",
+    "1984": "a tabela agregada da RSSSF diz ignorar os pênaltis, mas conta como vitória e derrota os empates da segunda fase "
+            "e da repescagem decididos nos pênaltis (11 clubes com 1 a 3 empates a menos que os jogos); ficam os jogos "
+            "(com os pênaltis) e a ordem da tabela agregada",
+    "1985": "os jogos da RSSSF não fecham as tabelas dela em 6 clubes da primeira fase e 4 da repescagem do rebaixamento (gols "
+            "a mais; na repescagem, o Than Quảng Ninh com 4 vitórias nos jogos e 3 na tabela); sem outra fonte, ficam os "
+            "jogos e a ordem da tabela agregada",
     "1999/00": "a RSSSF dá os dois jogos entre Đà Nẵng e Công An Hà Nội (1956) com o Đà Nẵng em casa (1-1 em 8/12 e 0-3 em "
                "19/3, \"earlier erroneously reported 3-0\"); os placares fecham a tabela, o mando de um deles deve estar "
                "trocado: fica como na RSSSF",

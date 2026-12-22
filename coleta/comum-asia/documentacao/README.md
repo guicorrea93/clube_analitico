@@ -19,7 +19,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Chinês | 67 (1951–2026) | 30 | 6944 | 4930 | 0 | 135 | 32 / 0 | não | b5f8cb16 | 18 | [chn-1](chn-1.md) |
 | Campeonato Iraquiano | 53 (1974/75–2025/26) | 0 | 14216 | 5016 | 0 | 80 | 36 / 8 | não | 32fe060c | 0 | [irq-1](irq-1.md) |
 | Campeonato Jordaniano | 74 (1944–2025/26) | 34 | 4016 | 1836 | 0 | 40 | 34 / 2 | não | b7baea5c | 0 | [jor-1](jor-1.md) |
-| Campeonato Vietnamita | 26 (1997–2025/26) | 1 | 3835 | 1414 | 0 | 39 | 21 / 3 | não | — | 0 | [vie-1](vie-1.md) |
+| Campeonato Vietnamita | 43 (1980–2025/26) | 1 | 4870 | 1414 | 0 | 58 | 27 / 5 | não | 9a37b7eb | 0 | [vie-1](vie-1.md) |
 
 ## Pendências de todas as competições
 
@@ -82,7 +82,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **jor-1:** Jogos de 1980 a 1990 sem data (só a tabela de confrontos da RSSSF); 2011/12 da matriz da Wikipédia, sem data e com 2 jogos a menos; 2012/13, a rodada 15 sem data (a RSSSF repete a da 14).
 - **jor-1:** Identidade a confirmar: Shabab Al-Ordon = Al-Qadisiya (o clube é de 2002, "originated from" o Al-Qadisiya; a RSSSF conta os dois títulos sob um só nome); pares com o mesmo mando nos dois jogos em 1998 a 2006/07 (como na RSSSF).
 - **jor-1:** Diferenças da tabela da RSSSF com os jogos dela (1984: Al-Nasr e Ain Karem; 1998: Shabab Al-Hussein, 13 jogos com 3-4-5), sem outra fonte.
-- **vie-1:** PARTE 1 de 2: só as 26 temporadas de tabela única (1997, 1998 e de 1999/00 a 2025/26, menos 2020, 2021 e 2023); 1980 a 1996, 2020, 2021 e 2023 (em fases) vêm na parte 2.
+- **vie-1:** 1980 a 1996 com pouco: 1980 a 1985 pela RSSSF (os jogos dos grupos sem data; a tabela agregada dela não fecha com os jogos em 1982/83, 1984 e 1985); 1986 a 1996 pela Wikipédia (as tabelas dos grupos, sem os jogos; só o mata-mata; 1990 e 1993/94 só com as posições ou a lista; 1992 só a semifinal e a final; 1995 só a ordem e a final). Fonte que resolveria: o arquivo da VFF (vff.org.vn/uploads/docs/<ano>.pdf).
+- **vie-1:** Vice de 1991 pela Wikipédia (Quảng Nam-Đà Nẵng; a lista da RSSSF dá o Công An Hải Phòng): a confirmar.
 - **vie-1:** 1998 sem os jogos (nenhuma fonte tem) e 1997 com um jogo só (a RSSSF tem a tabela de junho e um jogo da 22ª rodada): as duas com a tabela da Wikipédia (fonte VFF). 2011 e 2012 sem os jogos na RSSSF (só a tabela): os do ogol, conferidos com a matriz da Wikipédia. Fonte que resolveria: o arquivo da VFF (vff.org.vn) ou o bongdaplus/vnexpress.
 - **vie-1:** Identidade a confirmar: Thành phố Hồ Chí Minh = Cảng Sài Gòn = Công An TP Hồ Chí Minh de 2025/26; Thanh Hóa = o clube de 1962 (o atual entrou em 2010 na vaga do Viettel); Navibank Sài Gòn = Quân Khu 4; Hà Nội (1956) na vaga do Hòa Phát em 2012. Separados contra a RSSSF: Công An Hà Nội (1956) ≠ Công An Hà Nội (refundado em 2008).
 - **vie-1:** Diferenças de 1 gol entre a tabela da RSSSF e os jogos em 2003 (Ngân hàng Đông Á) e 2012 (4 clubes); 2008, o Sông Lam Nghệ An com 3 gols contra a mais na tabela (punição); 1999/00, os dois Đà Nẵng x Công An Hà Nội (1956) com o mesmo mando (como na RSSSF). Autores só de 2004 a 2007 e em parte de 2009.

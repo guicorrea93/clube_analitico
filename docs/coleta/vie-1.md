@@ -2,11 +2,13 @@
 
 Gerado por `python coleta/vie-1/relatorio.py` depois do `importar.py`. Pacote em `data/coleta/vie-1/pacote/`.
 
-**Edições:** 26. Escopo aprovado pelo Guilherme em 22/12/2026 (opção A: de 1980 a 2025/26, as 43 edições da lista
-de campeões da RSSSF, a liga nacional unificada; 2026/27, em andamento, fica de fora), em duas partes. **Parte 1** (este
-pacote): as 26 temporadas de tabela única, 1997, 1998 e de 1999/00 a 2025/26, menos 2020, 2021 e 2023. A parte 2 (1980
-a 1996, 2020, 2021 e 2023, em fases) vem depois. Campeão e vice: a lista da RSSSF (`vietchamp.html`). Títulos nesta
-parte: Hà Nội 6, Bình Dương 4, Sông Lam Nghệ An 3, Thành phố Hồ Chí Minh 2, Hoàng Anh Gia Lai 2, Long An 2, Đà Nẵng 2, Nam Định 2, Thể Công-Viettel 1, Quảng Nam 1, Công An Hà Nội 1.
+**Edições:** 43. Escopo aprovado pelo Guilherme em 22/12/2026 (opção A: de 1980 a 2025/26, as 43 edições da lista
+de campeões da RSSSF, a liga nacional unificada; 2026/27, em andamento, fica de fora), completo em duas partes: a 1
+com as temporadas de tabela única (1997, 1998 e de 1999/00 a 2025/26, menos 2020 e 2023); a 2 com 2021 (abandonada)
+e as em fases: 1980 a 1985 pela RSSSF (grupos, segunda fase, mata-mata; a classificação pela tabela agregada da
+RSSSF), 1986 a 1996 pela Wikipédia (as tabelas dos grupos, quase sempre com a fonte VFF, e os jogos do mata-mata), 2020
+e 2023 pela RSSSF (a segunda fase em dois grupos, com os pontos da primeira). Campeão e vice: a lista da RSSSF
+(`vietchamp.html`; o vice de 1991 pela Wikipédia). Títulos: Thể Công-Viettel 6, Hà Nội 6, Thành phố Hồ Chí Minh 4, Bình Dương 4, Nam Định 3, Đà Nẵng 3, Sông Lam Nghệ An 3, Đồng Tháp 2, Hoàng Anh Gia Lai 2, Long An 2, Công An Hà Nội 2, Hà Nội (1956) 1, Công An Hà Nội (1956) 1, Hải Quan 1, Công An TP Hồ Chí Minh (1979) 1, Quảng Nam 1.
 
 **Fora do pacote:** a copa (Cúp QG), a supercopa, a Dunhill Cup, a 2ª, a 3ª e a 4ª divisão, as repescagens de acesso;
 as ligas do Norte e do Sul (1955-1975) e as regionais de 1976 a 1979; os anos sem liga (1988 e 1999).
@@ -17,20 +19,25 @@ ogol (competição "liga-vietnamita", jogos de 2009 em diante, `data/coleta/vie-
 Wikipédia em inglês (artigos das temporadas, com a tabela e, de 2011 em diante, a matriz de resultados; os artigos dos
 clubes, em `data/coleta/vie-1/wikipedia/`).
 
-**Clubes:** 39, todos do Vietnã. Nome em vietnamita, com os acentos e sem o patrocinador do ano (os nomes mudam
+**Clubes:** 58, todos do Vietnã. Nome em vietnamita, com os acentos e sem o patrocinador do ano (os nomes mudam
 quase todo ano: "TCDK.SLNA", "DPM.Nam Dinh", "XM Vicem Hải Phòng"), com o ano de fundação quando dois clubes têm o mesmo
 nome. Identidade pela regra D-29 a, pelos artigos dos clubes e pelas tabelas dos artigos das temporadas, casadas com a
 da RSSSF pelos números (motivos no `coleta/vie-1/clubes_vie.py`): Thành phố Hồ Chí Minh = Cảng Sài Gòn = Công An TP Hồ
 Chí Minh de 2025/26; Thể Công-Viettel = Quân Đội = Viettel; Hà Nội = Hà Nội T&T; Hà Nội (1956) = Tổng cục Đường sắt =
 Hà Nội ACB; Thanh Hóa = Halida = Lam Sơn = FLC = Đông Á Thanh Hóa (a confirmar); separados: Công An Hà Nội (1956) ≠
 Công An Hà Nội (refundado em 2008; a RSSSF conta juntos), Khánh Hòa (1976) ≠ Khánh Hòa, Công An TP Hồ Chí Minh (1979)
-≠ Vissai Ninh Bình ≠ Ninh Bình, Hòa Phát Hà Nội ≠ Hà Nội (1956), Sài Gòn ≠ Hà Nội.
+≠ Vissai Ninh Bình ≠ Ninh Bình, Hòa Phát Hà Nội ≠ Hà Nội (1956), Sài Gòn ≠ Hà Nội, Than Quảng Ninh (1956, extinto
+em 1991) ≠ Than Quảng Ninh (refundado em 1994). Dos anos 80: Bình Định = Công Nhân Nghĩa Bình; Khánh Hòa (1976) = Phú
+Khánh; Nam Định = Công Nghiệp Hà Nam Ninh; Bình Dương = Sông Bé; Đà Nẵng = Quảng Nam-Đà Nẵng; Thanh Hóa = Công An
+Thanh Hóa (o artigo da temporada liga ao Thanh Hóa).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora;
 jogos anulados (o clube que desistiu ou foi excluído: 1999/00, 2013, 2014) ficam de fora. Jogos: a RSSSF; o ogol em
 2011 e 2012 (a RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF
 fecha com ele, e para conferir. Correções com prova em `coleta/vie-1/explicacoes.py`. Classificação: a tabela final da
-RSSSF (a da Wikipédia, com a fonte VFF, em 1997 e 1998), com o campeão em cima. Pontos por vitória tirados da tabela.
+RSSSF (a da Wikipédia, com a fonte VFF, em 1997 e 1998), com o campeão em cima; nas temporadas em fases, a tabela
+agregada da RSSSF (1980 a 1985), as tabelas finais dos dois grupos da segunda fase (2020 e 2023) ou o mata-mata e depois
+cada fase, pela posição no grupo (1986 a 1996; 1995, a ordem do artigo). Pontos por vitória tirados da tabela.
 Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
@@ -38,10 +45,24 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** 1 (1998).
 
-**Resumo:** 3835 jogos, 1414 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 4870 jogos, 1414 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
+| 1980 | 17 | 83 | 188 | 0 | RSSSF | Hà Nội (1956) | Công An Hà Nội (1956) |
+| 1981/82 | 17 | 143 | 339 | 0 | RSSSF | Thể Công-Viettel | Quân Khu Thủ Đô |
+| 1982/83 | 17 | 155 | 355 | 0 | RSSSF | Thể Công-Viettel | Hải Quan |
+| 1984 | 18 | 127 | 341 | 0 | RSSSF | Công An Hà Nội (1956) | Thể Công-Viettel |
+| 1985 | 18 | 136 | 313 | 0 | RSSSF | Nam Định | Sở Công nghiệp TP Hồ Chí Minh |
+| 1986 | 20 | 5 | 11 | 0 | Wikipédia e RSSSF | Thành phố Hồ Chí Minh | Thể Công-Viettel |
+| 1987 | 27 | 8 | 21 | 0 | Wikipédia | Thể Công-Viettel | Đà Nẵng |
+| 1989 | 32 | 4 | 5 | 0 | Wikipédia | Đồng Tháp | Thể Công-Viettel |
+| 1990 | 18 | 2 | 6 | 0 | Wikipédia | Thể Công-Viettel | Đà Nẵng |
+| 1991 | 19 | 11 | 30 | 0 | Wikipédia | Hải Quan | Đà Nẵng |
+| 1992 | 4 | 3 | 8 | 0 | Wikipédia | Đà Nẵng | Hải Phòng |
+| 1993/94 | 15 | 3 | 7 | 0 | Wikipédia | Thành phố Hồ Chí Minh | Công An TP Hồ Chí Minh (1979) |
+| 1995 | 14 | 1 | 4 | 0 | Wikipédia | Công An TP Hồ Chí Minh (1979) | Huế |
+| 1996 | 12 | 2 | 4 | 0 | Wikipédia | Đồng Tháp | Công An TP Hồ Chí Minh (1979) |
 | 1997 | 12 | 1 | 0 | 0 | RSSSF | Thành phố Hồ Chí Minh | Sông Lam Nghệ An |
 | 1998 | 14 | 0 | 0 | 0 | nenhuma | Thể Công-Viettel | Sông Lam Nghệ An |
 | 1999/00 | 14 | 156 | 370 | 0 | RSSSF | Sông Lam Nghệ An | Công An TP Hồ Chí Minh (1979) |
@@ -64,12 +85,174 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | 2017 | 14 | 182 | 530 | 0 | RSSSF | Quảng Nam | Thanh Hóa |
 | 2018 | 14 | 182 | 541 | 0 | RSSSF | Hà Nội | Thanh Hóa |
 | 2019 | 14 | 182 | 534 | 0 | RSSSF | Hà Nội | Thành phố Hồ Chí Minh |
+| 2020 | 14 | 134 | 346 | 0 | RSSSF | Thể Công-Viettel | Hà Nội |
+| 2021 | 14 | 84 | 194 | 0 | RSSSF | — | — |
 | 2022 | 13 | 156 | 380 | 0 | RSSSF | Hà Nội | Hải Phòng |
+| 2023 | 14 | 134 | 317 | 0 | RSSSF | Công An Hà Nội | Hà Nội |
 | 2023/24 | 14 | 182 | 491 | 0 | RSSSF | Nam Định | Bình Định |
 | 2024/25 | 14 | 182 | 449 | 0 | RSSSF | Nam Định | Hà Nội |
 | 2025/26 | 14 | 182 | 478 | 0 | RSSSF | Công An Hà Nội | Thể Công-Viettel |
 
 ## Conferência e observações, edição a edição
+
+### 1980
+
+- Formato: primeira fase (3 grupos), fase final.
+- Jogos: RSSSF.
+- 17 clubes em três grupos (a RSSSF fala em 8 do campeonato do Norte e 10 do Sul); os campeões dos grupos no triangular final.
+- classificação: a tabela agregada da RSSSF (todas as fases; o empate decidido nos pênaltis conta como empate, a ordem pela fase alcançada).
+
+### 1981/82
+
+- Formato: primeira fase (2 grupos), segunda fase.
+- Jogos: RSSSF.
+- classificação: a tabela agregada da RSSSF (todas as fases; o empate decidido nos pênaltis conta como empate, a ordem pela fase alcançada).
+
+### 1982/83
+
+- Formato: primeira fase (2 grupos), segunda fase (2 grupos), disputa do 3º lugar, final, repescagem do rebaixamento.
+- Jogos: RSSSF.
+- os jogos da RSSSF não fecham as tabelas dela em três pares da primeira fase (Công Nhân Xây Dựng Hà Nội x Quân Khu Thủ Đô, Nam Định x Quân Khu 3, Sở Công nghiệp x Hải Quan: um empate na lista que seria outro placar na tabela); a tabela agregada dá 23 jogos ao Cảng Hải Phòng e 21 ao Cảng Sài Gòn, e os jogos, o contrário; sem outra fonte, ficam os jogos e a ordem da tabela agregada.
+- classificação: a tabela agregada da RSSSF (todas as fases; o empate decidido nos pênaltis conta como empate, a ordem pela fase alcançada).
+- Diferenças: tabela, Primeira fase Grupo A, Công Nhân Xây Dựng Hà Nội: RSSSF {'jogos': 14, 'vitorias': 5, 'empates': 6, 'derrotas': 3, 'gols_pro': 13, 'gols_contra': 10}, jogos {'jogos': 14, 'vitorias': 5, 'empates': 6, 'derrotas': 3, 'gols_pro': 14, 'gols_contra': 11}; tabela, Primeira fase Grupo A, Quân Khu Thủ Đô: RSSSF {'jogos': 14, 'vitorias': 4, 'empates': 6, 'derrotas': 4, 'gols_pro': 11, 'gols_contra': 12}, jogos {'jogos': 14, 'vitorias': 4, 'empates': 6, 'derrotas': 4, 'gols_pro': 12, 'gols_contra': 13}; tabela, Primeira fase Grupo A, Nam Định: RSSSF {'jogos': 14, 'vitorias': 3, 'empates': 6, 'derrotas': 5, 'gols_pro': 12, 'gols_contra': 13}, jogos {'jogos': 14, 'vitorias': 2, 'empates': 7, 'derrotas': 5, 'gols_pro': 11, 'gols_contra': 13}; tabela, Primeira fase Grupo A, Quân Khu 3: RSSSF {'jogos': 14, 'vitorias': 2, 'empates': 7, 'derrotas': 5, 'gols_pro': 8, 'gols_contra': 13}, jogos {'jogos': 14, 'vitorias': 2, 'empates': 8, 'derrotas': 4, 'gols_pro': 8, 'gols_contra': 12}; tabela, Primeira fase Grupo B, Hải Quan: RSSSF {'jogos': 16, 'vitorias': 7, 'empates': 7, 'derrotas': 2, 'gols_pro': 27, 'gols_contra': 17}, jogos {'jogos': 16, 'vitorias': 7, 'empates': 6, 'derrotas': 3, 'gols_pro': 26, 'gols_contra': 17}; tabela, Primeira fase Grupo B, Sở Công nghiệp TP Hồ Chí Minh: RSSSF {'jogos': 16, 'vitorias': 6, 'empates': 8, 'derrotas': 2, 'gols_pro': 21, 'gols_contra': 14}, jogos {'jogos': 16, 'vitorias': 7, 'empates': 7, 'derrotas': 2, 'gols_pro': 21, 'gols_contra': 13}; tabela agregada, Hải Quan: RSSSF {'jogos': 23, 'vitorias': 10, 'empates': 9, 'derrotas': 4, 'gols_pro': 42, 'gols_contra': 26}, jogos {'jogos': 23, 'vitorias': 10, 'empates': 8, 'derrotas': 5, 'gols_pro': 41, 'gols_contra': 26}; tabela agregada, Cảng Hải Phòng: RSSSF {'jogos': 23, 'vitorias': 9, 'empates': 6, 'derrotas': 6, 'gols_pro': 24, 'gols_contra': 20}, jogos {'jogos': 21, 'vitorias': 9, 'empates': 6, 'derrotas': 6, 'gols_pro': 24, 'gols_contra': 20}; tabela agregada, Thành phố Hồ Chí Minh: RSSSF {'jogos': 21, 'vitorias': 10, 'empates': 9, 'derrotas': 4, 'gols_pro': 32, 'gols_contra': 19}, jogos {'jogos': 23, 'vitorias': 10, 'empates': 9, 'derrotas': 4, 'gols_pro': 32, 'gols_contra': 19}; tabela agregada, Sở Công nghiệp TP Hồ Chí Minh: RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 10, 'derrotas': 5, 'gols_pro': 31, 'gols_contra': 34}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 9, 'derrotas': 5, 'gols_pro': 31, 'gols_contra': 33}; tabela agregada, Công Nhân Xây Dựng Hà Nội: RSSSF {'jogos': 20, 'vitorias': 6, 'empates': 8, 'derrotas': 6, 'gols_pro': 20, 'gols_contra': 22}, jogos {'jogos': 20, 'vitorias': 6, 'empates': 8, 'derrotas': 6, 'gols_pro': 21, 'gols_contra': 23}; tabela agregada, Quân Khu Thủ Đô: RSSSF {'jogos': 14, 'vitorias': 4, 'empates': 6, 'derrotas': 4, 'gols_pro': 11, 'gols_contra': 12}, jogos {'jogos': 14, 'vitorias': 4, 'empates': 6, 'derrotas': 4, 'gols_pro': 12, 'gols_contra': 13}; tabela agregada, Nam Định: RSSSF {'jogos': 14, 'vitorias': 3, 'empates': 6, 'derrotas': 5, 'gols_pro': 12, 'gols_contra': 13}, jogos {'jogos': 14, 'vitorias': 2, 'empates': 7, 'derrotas': 5, 'gols_pro': 11, 'gols_contra': 13}; tabela agregada, Quân Khu 3: RSSSF {'jogos': 15, 'vitorias': 3, 'empates': 7, 'derrotas': 5, 'gols_pro': 11, 'gols_contra': 13}, jogos {'jogos': 15, 'vitorias': 3, 'empates': 8, 'derrotas': 4, 'gols_pro': 11, 'gols_contra': 12}.
+
+### 1984
+
+- Formato: primeira fase (3 grupos), segunda fase (2 grupos), semifinais, disputa do 3º lugar, final, repescagem do rebaixamento.
+- Jogos: RSSSF.
+- a tabela agregada da RSSSF diz ignorar os pênaltis, mas conta como vitória e derrota os empates da segunda fase e da repescagem decididos nos pênaltis (11 clubes com 1 a 3 empates a menos que os jogos); ficam os jogos (com os pênaltis) e a ordem da tabela agregada.
+- classificação: a tabela agregada da RSSSF (todas as fases; o empate decidido nos pênaltis conta como empate, a ordem pela fase alcançada); os pontos dos grupos com pênaltis seguem as notas da RSSSF.
+- Diferenças: tabela agregada, Công An Hà Nội (1956): RSSSF {'jogos': 17, 'vitorias': 9, 'empates': 5, 'derrotas': 3, 'gols_pro': 24, 'gols_contra': 16}, jogos {'jogos': 17, 'vitorias': 8, 'empates': 6, 'derrotas': 3, 'gols_pro': 24, 'gols_contra': 16}; tabela agregada, Sở Công nghiệp TP Hồ Chí Minh: RSSSF {'jogos': 17, 'vitorias': 8, 'empates': 5, 'derrotas': 4, 'gols_pro': 27, 'gols_contra': 20}, jogos {'jogos': 17, 'vitorias': 7, 'empates': 7, 'derrotas': 3, 'gols_pro': 27, 'gols_contra': 20}; tabela agregada, Hà Nội (1956): RSSSF {'jogos': 17, 'vitorias': 7, 'empates': 4, 'derrotas': 6, 'gols_pro': 29, 'gols_contra': 26}, jogos {'jogos': 17, 'vitorias': 6, 'empates': 5, 'derrotas': 6, 'gols_pro': 29, 'gols_contra': 26}; tabela agregada, Nam Định: RSSSF {'jogos': 15, 'vitorias': 8, 'empates': 3, 'derrotas': 4, 'gols_pro': 27, 'gols_contra': 26}, jogos {'jogos': 15, 'vitorias': 6, 'empates': 5, 'derrotas': 4, 'gols_pro': 27, 'gols_contra': 26}; tabela agregada, Hải Quan: RSSSF {'jogos': 15, 'vitorias': 7, 'empates': 2, 'derrotas': 6, 'gols_pro': 26, 'gols_contra': 16}, jogos {'jogos': 15, 'vitorias': 7, 'empates': 3, 'derrotas': 5, 'gols_pro': 26, 'gols_contra': 16}; tabela agregada, Phòng Không: RSSSF {'jogos': 15, 'vitorias': 6, 'empates': 4, 'derrotas': 5, 'gols_pro': 18, 'gols_contra': 23}, jogos {'jogos': 15, 'vitorias': 5, 'empates': 5, 'derrotas': 5, 'gols_pro': 18, 'gols_contra': 23}; tabela agregada, Cảng Hải Phòng: RSSSF {'jogos': 15, 'vitorias': 6, 'empates': 3, 'derrotas': 6, 'gols_pro': 14, 'gols_contra': 14}, jogos {'jogos': 15, 'vitorias': 6, 'empates': 4, 'derrotas': 5, 'gols_pro': 14, 'gols_contra': 14}; tabela agregada, Công Nhân Xây Dựng Hà Nội: RSSSF {'jogos': 15, 'vitorias': 4, 'empates': 7, 'derrotas': 4, 'gols_pro': 20, 'gols_contra': 21}, jogos {'jogos': 15, 'vitorias': 3, 'empates': 9, 'derrotas': 3, 'gols_pro': 20, 'gols_contra': 21}; tabela agregada, Thành phố Hồ Chí Minh: RSSSF {'jogos': 15, 'vitorias': 5, 'empates': 2, 'derrotas': 8, 'gols_pro': 29, 'gols_contra': 25}, jogos {'jogos': 15, 'vitorias': 5, 'empates': 5, 'derrotas': 5, 'gols_pro': 29, 'gols_contra': 25}; tabela agregada, Khánh Hòa (1976): RSSSF {'jogos': 12, 'vitorias': 4, 'empates': 3, 'derrotas': 5, 'gols_pro': 12, 'gols_contra': 18}, jogos {'jogos': 12, 'vitorias': 3, 'empates': 4, 'derrotas': 5, 'gols_pro': 12, 'gols_contra': 18}; tabela agregada, An Giang: RSSSF {'jogos': 12, 'vitorias': 4, 'empates': 2, 'derrotas': 6, 'gols_pro': 16, 'gols_contra': 19}, jogos {'jogos': 12, 'vitorias': 4, 'empates': 3, 'derrotas': 5, 'gols_pro': 16, 'gols_contra': 19}.
+
+### 1985
+
+- Formato: primeira fase (3 grupos), segunda fase (2 grupos), final, repescagem do rebaixamento.
+- Jogos: RSSSF.
+- semifinais por W.O.: o Thể Công (Câu lạc bộ Quân đội) e o Công An Hà Nội (1956) foram desclassificados por terem "arranjado" o último jogo do grupo (RSSSF); empate decidido nos pênaltis nos grupos da segunda fase e na repescagem (2 pontos e 1 gol a mais ao vencedor).
+- os jogos da RSSSF não fecham as tabelas dela em 6 clubes da primeira fase e 4 da repescagem do rebaixamento (gols a mais; na repescagem, o Than Quảng Ninh com 4 vitórias nos jogos e 3 na tabela); sem outra fonte, ficam os jogos e a ordem da tabela agregada.
+- classificação: a tabela agregada da RSSSF (todas as fases; o empate decidido nos pênaltis conta como empate, a ordem pela fase alcançada); os pontos dos grupos com pênaltis seguem as notas da RSSSF.
+- Diferenças: tabela, Primeira fase Grupo A, Nam Định: RSSSF {'jogos': 10, 'vitorias': 5, 'empates': 5, 'derrotas': 0, 'gols_pro': 9, 'gols_contra': 3}, jogos {'jogos': 10, 'vitorias': 5, 'empates': 5, 'derrotas': 0, 'gols_pro': 10, 'gols_contra': 4}; tabela, Primeira fase Grupo A, Hà Nội (1956): RSSSF {'jogos': 10, 'vitorias': 2, 'empates': 4, 'derrotas': 4, 'gols_pro': 9, 'gols_contra': 11}, jogos {'jogos': 10, 'vitorias': 2, 'empates': 4, 'derrotas': 4, 'gols_pro': 10, 'gols_contra': 12}; tabela, Primeira fase Grupo B, Công Nhân Xây Dựng Hà Nội: RSSSF {'jogos': 10, 'vitorias': 1, 'empates': 5, 'derrotas': 4, 'gols_pro': 4, 'gols_contra': 6}, jogos {'jogos': 10, 'vitorias': 1, 'empates': 5, 'derrotas': 4, 'gols_pro': 6, 'gols_contra': 8}; tabela, Primeira fase Grupo C, Lâm Đồng: RSSSF {'jogos': 10, 'vitorias': 3, 'empates': 4, 'derrotas': 3, 'gols_pro': 10, 'gols_contra': 9}, jogos {'jogos': 10, 'vitorias': 3, 'empates': 4, 'derrotas': 3, 'gols_pro': 12, 'gols_contra': 11}; tabela, Primeira fase Grupo C, Lương Thực Thực Phẩm: RSSSF {'jogos': 10, 'vitorias': 2, 'empates': 6, 'derrotas': 2, 'gols_pro': 11, 'gols_contra': 11}, jogos {'jogos': 10, 'vitorias': 2, 'empates': 6, 'derrotas': 2, 'gols_pro': 15, 'gols_contra': 15}; tabela, Primeira fase Grupo C, Khánh Hòa (1976): RSSSF {'jogos': 10, 'vitorias': 1, 'empates': 4, 'derrotas': 5, 'gols_pro': 4, 'gols_contra': 11}, jogos {'jogos': 10, 'vitorias': 1, 'empates': 4, 'derrotas': 5, 'gols_pro': 5, 'gols_contra': 12}; tabela, Repescagem do rebaixamento , Than Quảng Ninh (1956): RSSSF {'jogos': 5, 'vitorias': 3, 'empates': 0, 'derrotas': 2, 'gols_pro': 10, 'gols_contra': 7}, jogos {'jogos': 5, 'vitorias': 4, 'empates': 0, 'derrotas': 1, 'gols_pro': 9, 'gols_contra': 4}; tabela, Repescagem do rebaixamento , Lương Thực Thực Phẩm: RSSSF {'jogos': 5, 'vitorias': 3, 'empates': 0, 'derrotas': 2, 'gols_pro': 9, 'gols_contra': 8}, jogos {'jogos': 5, 'vitorias': 3, 'empates': 0, 'derrotas': 2, 'gols_pro': 10, 'gols_contra': 9}; tabela, Repescagem do rebaixamento , Công Nhân Xây Dựng Hà Nội: RSSSF {'jogos': 5, 'vitorias': 3, 'empates': 0, 'derrotas': 2, 'gols_pro': 7, 'gols_contra': 7}, jogos {'jogos': 5, 'vitorias': 2, 'empates': 0, 'derrotas': 3, 'gols_pro': 4, 'gols_contra': 6}; tabela, Repescagem do rebaixamento , Hà Nội (1956): RSSSF {'jogos': 5, 'vitorias': 0, 'empates': 0, 'derrotas': 5, 'gols_pro': 2, 'gols_contra': 10}, jogos {'jogos': 5, 'vitorias': 0, 'empates': 0, 'derrotas': 5, 'gols_pro': 3, 'gols_contra': 11}; tabela agregada, Nam Định: RSSSF {'jogos': 16, 'vitorias': 8, 'empates': 8, 'derrotas': 0, 'gols_pro': 21, 'gols_contra': 9}, jogos {'jogos': 16, 'vitorias': 8, 'empates': 8, 'derrotas': 0, 'gols_pro': 22, 'gols_contra': 10}; tabela agregada, Lâm Đồng: RSSSF {'jogos': 15, 'vitorias': 4, 'empates': 5, 'derrotas': 6, 'gols_pro': 15, 'gols_contra': 16}, jogos {'jogos': 15, 'vitorias': 4, 'empates': 5, 'derrotas': 6, 'gols_pro': 17, 'gols_contra': 18}; tabela agregada, Lương Thực Thực Phẩm: RSSSF {'jogos': 15, 'vitorias': 5, 'empates': 7, 'derrotas': 3, 'gols_pro': 20, 'gols_contra': 18}, jogos {'jogos': 15, 'vitorias': 5, 'empates': 7, 'derrotas': 3, 'gols_pro': 25, 'gols_contra': 23}; tabela agregada, Than Quảng Ninh (1956): RSSSF {'jogos': 15, 'vitorias': 5, 'empates': 3, 'derrotas': 7, 'gols_pro': 19, 'gols_contra': 20}, jogos {'jogos': 15, 'vitorias': 5, 'empates': 4, 'derrotas': 6, 'gols_pro': 17, 'gols_contra': 17}; tabela agregada, Đà Nẵng: RSSSF {'jogos': 15, 'vitorias': 4, 'empates': 5, 'derrotas': 6, 'gols_pro': 14, 'gols_contra': 20}, jogos {'jogos': 15, 'vitorias': 4, 'empates': 4, 'derrotas': 7, 'gols_pro': 14, 'gols_contra': 21}; tabela agregada, Khánh Hòa (1976): RSSSF {'jogos': 15, 'vitorias': 2, 'empates': 7, 'derrotas': 6, 'gols_pro': 11, 'gols_contra': 17}, jogos {'jogos': 15, 'vitorias': 3, 'empates': 6, 'derrotas': 6, 'gols_pro': 13, 'gols_contra': 18}; tabela agregada, Công Nhân Xây Dựng Hà Nội: RSSSF {'jogos': 15, 'vitorias': 3, 'empates': 6, 'derrotas': 6, 'gols_pro': 10, 'gols_contra': 13}, jogos {'jogos': 15, 'vitorias': 2, 'empates': 7, 'derrotas': 6, 'gols_pro': 9, 'gols_contra': 13}; tabela agregada, Hà Nội (1956): RSSSF {'jogos': 15, 'vitorias': 2, 'empates': 5, 'derrotas': 8, 'gols_pro': 11, 'gols_contra': 20}, jogos {'jogos': 15, 'vitorias': 2, 'empates': 5, 'derrotas': 8, 'gols_pro': 13, 'gols_contra': 22}.
+
+### 1986
+
+- Formato: primeira fase (3 grupos), segunda fase.
+- Jogos: Wikipédia e RSSSF.
+- Thể Công-Viettel: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Hải Quan: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Sở Công nghiệp TP Hồ Chí Minh: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Nam Định: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Công An TP Hồ Chí Minh (1979): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Đà Nẵng: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Phòng Không: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Công An Hà Nội (1956): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Cảng Hải Phòng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Khánh Hòa (1976): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Quân Khu Thủ Đô: -4 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Lương Thực Thực Phẩm: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- primeira fase, Grupo A: 0 dos 42 jogos.
+- primeira fase, Grupo B: 0 dos 42 jogos.
+- primeira fase, Grupo C: 0 dos 30 jogos.
+- segunda fase: 5 dos 15 jogos.
+
+### 1987
+
+- Formato: primeira fase (3 grupos), segunda fase (3 grupos), quartas de final, semifinais, disputa do 3º lugar, final.
+- Jogos: Wikipédia.
+- Thể Công-Viettel: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- An Giang: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Khánh Hòa (1976): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Lâm Đồng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Thành phố Hồ Chí Minh: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Bình Định: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Công An Hà Nội (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Hải Phòng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Nam Định: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Dệt Nam Định: -4 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Tiền Giang: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Công An Quảng Nam-Đà Nẵng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Than Quảng Ninh (1956): -4 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Thanh Hóa: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Điện Hải Phòng: -4 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Quân Khu 3: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Long An: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Phòng Không: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- primeira fase, Grupo A: 0 dos 72 jogos.
+- primeira fase, Grupo B: 0 dos 72 jogos.
+- primeira fase, Grupo C: 0 dos 72 jogos.
+- segunda fase, Grupo 1: 0 dos 6 jogos.
+- segunda fase, Grupo 2: 0 dos 6 jogos.
+- segunda fase, Grupo 3: 0 dos 6 jogos.
+
+### 1989
+
+- Formato: primeira fase (3 grupos), segunda fase (3 grupos), semifinais, disputa do 3º lugar, final.
+- Jogos: Wikipédia.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- primeira fase, Grupo A: 0 dos 55 jogos.
+- primeira fase, Grupo B: 0 dos 45 jogos.
+- primeira fase, Grupo C: 0 dos 55 jogos.
+- segunda fase, Grupo 1: 0 dos 21 jogos.
+- segunda fase, Grupo 2: 0 dos 15 jogos.
+- segunda fase, Grupo 3: 0 dos 15 jogos.
+
+### 1990
+
+- Formato: primeira fase (3 grupos), segunda fase (2 grupos), semifinais, final.
+- Jogos: Wikipédia.
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+
+### 1991
+
+- Formato: primeira fase (3 grupos), quartas de final, semifinais, final.
+- Jogos: Wikipédia.
+- Hải Phòng: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Điện Hải Phòng: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- An Giang: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Thể Công-Viettel: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Hà Nội (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Đồng Tháp: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Công An Hà Nội (1956): -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Long An: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Than Quảng Ninh (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Sông Lam Nghệ An: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- primeira fase, Grupo A: 0 dos 30 jogos.
+- primeira fase, Grupo B: 0 dos 42 jogos.
+- primeira fase, Grupo C: 0 dos 30 jogos.
+- vice: a lista da RSSSF dá a final Hải Quan 2-0 Công an (Hải Phòng), e a página dela de 1991 é confusa ("Quang Nam (?!)", "Winners: Quang Nam" na segunda fase); a Wikipédia dá a final em 9/6/1991, Hải Quan 2-2 Quảng Nam-Đà Nẵng, 3-2 nos pênaltis, com os autores, o público (25.000) e o link do registro, e o Hải Phòng eliminado na semifinal (2-2, 8-9 nos pênaltis pelo Hải Quan): o vice é o Quảng Nam-Đà Nẵng (o Đà Nẵng).
+
+### 1992
+
+- Formato: semifinais, final.
+- Jogos: Wikipédia.
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+
+### 1993/94
+
+- Formato: primeira fase (2 grupos), segunda fase (2 grupos), semifinais, final.
+- Jogos: Wikipédia.
+- primeira fase, Grupo A: a Wikipédia só lista os clubes, sem a ordem.
+- primeira fase, Grupo B: a Wikipédia só lista os clubes, sem a ordem.
+- segunda fase, Grupo 1: a Wikipédia só lista os clubes, sem a ordem.
+- segunda fase, Grupo 2: a Wikipédia só lista os clubes, sem a ordem.
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+
+### 1995
+
+- Formato: final.
+- Jogos: Wikipédia.
+- classificação: a da Wikipédia ("Standings", só a ordem).
+
+### 1996
+
+- Formato: primeira fase, fase final (2 grupos), disputa do 3º lugar, final.
+- Jogos: Wikipédia.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- primeira fase: 0 dos 132 jogos.
+- fase final, Grupo A: 0 dos 6 jogos.
+- fase final, Grupo B: 0 dos 6 jogos.
 
 ### 1997
 
@@ -241,6 +424,24 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - ogol: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
 
+### 2020
+
+- Formato: primeira fase em turno único (14 clubes), segunda fase em dois grupos (título, 8 clubes; rebaixamento, 6) com os pontos da primeira.
+- Jogos: RSSSF.
+- classificação: o grupo do título (1º ao 8º) e o do rebaixamento (9º ao 14º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
+- ogol: 134 placares iguais, 0 diferentes.
+
+### 2021
+
+- Formato: pontos corridos, 14 clubes (abandonada).
+- Jogos: RSSSF.
+- campeonato abandonado depois de 12 rodadas, pela pandemia de covid-19 (RSSSF: "league abandoned due to Covid-19 pandemic"); a tabela do abandono; a segunda fase (grupo do título e do rebaixamento) não foi jogada.
+- jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- sem campeão: campeonato abandonado (RSSSF: "abandoned"; a pandemia de covid-19); a classificação é a tabela no momento do abandono.
+- ogol: 84 placares iguais, 0 diferentes.
+- Wikipédia: 79 placares iguais, 1 diferentes.
+- Diferenças: 2021-01-24 Thanh Hóa 0-0 Thể Công-Viettel (Wikipédia 1-1).
+
 ### 2022
 
 - Formato: pontos corridos, 13 clubes.
@@ -249,6 +450,13 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - ogol: 156 placares iguais, 0 diferentes.
 - Wikipédia: 154 placares iguais, 2 diferentes.
 - Diferenças: 2022-11-19 Bình Định 2-1 Thành phố Hồ Chí Minh (Wikipédia 1-2); 2022-11-19 Hồng Lĩnh Hà Tĩnh 2-1 Thanh Hóa (Wikipédia 1-2).
+
+### 2023
+
+- Formato: primeira fase em turno único (14 clubes), segunda fase em dois grupos (título, 8 clubes; rebaixamento, 6) com os pontos da primeira.
+- Jogos: RSSSF.
+- classificação: o grupo do título (1º ao 8º) e o do rebaixamento (9º ao 14º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
+- ogol: 134 placares iguais, 0 diferentes.
 
 ### 2023/24
 

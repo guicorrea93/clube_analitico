@@ -1,4 +1,18 @@
 temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols_com_autor,observacao
+1980,83,83,1,0,188,0,
+1981/82,143,143,1,0,339,0,
+1982/83,155,154,1,1,355,0,"tabela, Primeira fase Grupo A, Công Nhân Xây Dựng Hà Nội: RSSSF {'jogos': 14, 'vitorias': 5, 'empates': 6, 'derrotas': 3, 'gols_pro': 13, 'gols_contra': 10}, jogos {'jogos': 14, 'vitorias': 5, 'empates': 6, 'derrotas': 3, 'gols_pro': 14, 'gols_contra': 11}; tabela, Primeira fase Grupo A, Quân Khu Thủ Đô: RSSSF {'jogos': 14, 'vitorias': 4, 'empates': 6, 'derrotas': 4, 'gols_pro': 11, 'gols_contra': 12}, jogos {'jogos': 14, 'vitorias': 4, 'empates': 6, 'derrotas': 4, 'gols_pro': 12, 'gols_contra': 13}; tabela, Primeira fase Grupo A, Nam Định: RSSSF {'jogos': 14, 'vitorias': 3, 'empates': 6, 'derrotas': 5, 'gols_pro': 12, 'gols_contra': 13}, jogos {'jogos': 14, 'vitorias': 2, 'empates': 7, 'derrotas': 5, 'gols_pro': 11, 'gols_contra': 13}"
+1984,127,127,1,0,341,0,"tabela agregada, Công An Hà Nội (1956): RSSSF {'jogos': 17, 'vitorias': 9, 'empates': 5, 'derrotas': 3, 'gols_pro': 24, 'gols_contra': 16}, jogos {'jogos': 17, 'vitorias': 8, 'empates': 6, 'derrotas': 3, 'gols_pro': 24, 'gols_contra': 16}; tabela agregada, Sở Công nghiệp TP Hồ Chí Minh: RSSSF {'jogos': 17, 'vitorias': 8, 'empates': 5, 'derrotas': 4, 'gols_pro': 27, 'gols_contra': 20}, jogos {'jogos': 17, 'vitorias': 7, 'empates': 7, 'derrotas': 3, 'gols_pro': 27, 'gols_contra': 20}; tabela agregada, Hà Nội (1956): RSSSF {'jogos': 17, 'vitorias': 7, 'empates': 4, 'derrotas': 6, 'gols_pro': 29, 'gols_contra': 26}, jogos {'jogos': 17, 'vitorias': 6, 'empates': 5, 'derrotas': 6, 'gols_pro': 29, 'gols_contra': 26}"
+1985,136,136,1,1,313,0,"tabela, Primeira fase Grupo A, Nam Định: RSSSF {'jogos': 10, 'vitorias': 5, 'empates': 5, 'derrotas': 0, 'gols_pro': 9, 'gols_contra': 3}, jogos {'jogos': 10, 'vitorias': 5, 'empates': 5, 'derrotas': 0, 'gols_pro': 10, 'gols_contra': 4}; tabela, Primeira fase Grupo A, Hà Nội (1956): RSSSF {'jogos': 10, 'vitorias': 2, 'empates': 4, 'derrotas': 4, 'gols_pro': 9, 'gols_contra': 11}, jogos {'jogos': 10, 'vitorias': 2, 'empates': 4, 'derrotas': 4, 'gols_pro': 10, 'gols_contra': 12}; tabela, Primeira fase Grupo B, Công Nhân Xây Dựng Hà Nội: RSSSF {'jogos': 10, 'vitorias': 1, 'empates': 5, 'derrotas': 4, 'gols_pro': 4, 'gols_contra': 6}, jogos {'jogos': 10, 'vitorias': 1, 'empates': 5, 'derrotas': 4, 'gols_pro': 6, 'gols_contra': 8}"
+1986,5,,0,0,11,0,
+1987,8,,0,0,21,0,
+1989,4,,0,0,5,0,
+1990,2,,0,0,6,0,
+1991,11,,0,0,30,0,
+1992,3,,0,0,8,0,
+1993/94,3,,0,0,7,0,
+1995,1,,0,0,4,0,
+1996,2,,0,0,4,0,
 1997,1,132,0,0,0,0,
 1998,0,,0,0,0,0,
 1999/00,156,156,1,0,370,0,
@@ -21,7 +35,10 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2017,182,182,1,0,530,0,"tabela RSSSF x Wikipédia, Khánh Hòa: 26 11-8-7 38-37 x 26 11-8-7 38-36; tabela RSSSF x Wikipédia, Đà Nẵng: 26 8-9-9 36-34 x 26 8-9-9 36-35"
 2018,182,182,1,0,541,0,"tabela RSSSF x Wikipédia, Sài Gòn: 26 9-4-13 38-42 x 26 9-4-13 36-40; tabela RSSSF x Wikipédia, Thành phố Hồ Chí Minh: 26 7-6-13 37-45 x 26 7-6-13 36-44"
 2019,182,182,1,0,534,0,
+2020,134,134,1,0,346,0,
+2021,84,84,1,0,194,0,2021-01-24 Thanh Hóa 0-0 Thể Công-Viettel (Wikipédia 1-1)
 2022,156,156,1,0,380,0,2022-11-19 Bình Định 2-1 Thành phố Hồ Chí Minh (Wikipédia 1-2); 2022-11-19 Hồng Lĩnh Hà Tĩnh 2-1 Thanh Hóa (Wikipédia 1-2)
+2023,134,134,1,0,317,0,
 2023/24,182,182,1,0,491,0,
 2024/25,182,182,1,0,449,0,
 2025/26,182,182,1,0,478,0,
