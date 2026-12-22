@@ -26,8 +26,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Guineense | 55 (1965–2025/26) | 27 | 3271 | 23 | 0 | 40 | 16 / 3 | não | 529901ab | 18 | [gui-1](gui-1.md) |
 | Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3794 | 59 | 0 | 59 | 20 / 2 | não | eed56045 | 20 | [mtn-1](mtn-1.md) |
 | Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5568 | 359 | 0 | 51 | 21 / 1 | não | 1b976e58 | 16 | [bot-1](bot-1.md) |
-| Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 326 | 0 | 62 | 20 / 8 | não | ecd6e9c8 | 0 | [sen-1](sen-1.md) |
-| Campeonato Queniano | 65 (1961–2025/26) | 19 | 8789 | 2288 | 0 | 131 | 19 / 4 | não | — | 0 | [ken-1](ken-1.md) |
+| Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 326 | 0 | 62 | 20 / 8 | não | ecd6e9c8 | 24 | [sen-1](sen-1.md) |
+| Campeonato Queniano | 65 (1961–2025/26) | 19 | 8789 | 2288 | 0 | 131 | 19 / 4 | não | dfcdbe1c | 0 | [ken-1](ken-1.md) |
+| Campeonato Ugandense | 59 (1968/69–2025/26) | 21 | 5990 | 1456 | 0 | 137 | 12 / 10 | não | — | 0 | [uga-1](uga-1.md) |
 
 ## Pendências de todas as competições
 
@@ -149,6 +150,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **ken-1:** Decisões do Guilherme (16/12, opção A nas duas): 1961, 1971 (abandonados) e 2021/22 (anulada; o Tusker em 1º) sem campeão; 2003/04 com a liga oficial (KFF/STC) e o torneio de 8 clubes (Ulinzi Stars campeão), sem a liga rebelde. Pela RSSSF: 1969 (Nakuru All Stars) e 2002/03 (Ulinzi, depois do título cassado do Nzoia).
 - **ken-1:** A lista de campeões da Wikipédia en copia a da RSSSF (diverge em 1969 e 2021/22). Artilheiros só em 2008 (duas fontes, COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
 - **ken-1:** Identidade a conferir: AFC Leopards = Abaluhya; Tusker FC = Kenya Breweries; Re-Union = Luo United (o Luo Union separado); Kisumu Telkom = Kisumu Posta; Eldoret FC = Rivatex; Nairobi City Stars = World Hope = Kawangware; Karuturi Sports = Sher Agencies (Vegpro FC no ogol); Ushuru = KRA; Wazito FC = o Muhoroni Youth de 2023/24 (o de 2012 a 2022 separado); o Eldorado da tabela de agosto de 1987 = Eldoret KCC. Nomes com a cidade ou o ano: Bandari de Mombasa, Caledonians de Nairobi, Black Stars (1964), Brazil (1965).
+- **uga-1:** 1968/69 a 1991 pela página "Various Data 1925-1991" da RSSSF: quase só a tabela final (1972 e 1973 só com o topo na interrupção; 1978 com duas linhas que não fecham na página; 1988 só com os dois primeiros; 1990 sem a linha de um clube) e alguns jogos; 1992 a 1999 quase só as tabelas (1997 com as rodadas até abril). Fonte que resolveria: o arquivo da FUFA, o New Vision ou o Monitor.
+- **uga-1:** Jogos que faltam na página de 2000 a 2002/03 (as tabelas contam mais jogos; 2000 só com metade); 1 a 3 jogos em 2006, 2006/07 e 2009/10. Divergências pequenas de gols (sem terceira fonte) em 2004, 2014/15, 2017/18, 2019/20, 2021/22, 2022/23 e 2025/26.
+- **uga-1:** Decisões do Guilherme (22/12, opção A nas três): antes de 1968 fora (a liga de Kampala e os títulos não oficiais de 1966 e 1967); 1972 e 1973 (anulados) sem campeão, com o topo na interrupção; 2012/13 só com a FUFA Super League (KCCA campeão), sem a liga da Bell. Pela RSSSF: 1991 (KCC) e 2019/20 (Vipers), parados com mais de 75%.
+- **uga-1:** O palmarès da Wikipédia fr bate com a lista da RSSSF nos 57 anos. Artilheiros com duas fontes em 1998, 1999, 2002, 2002/03, 2005 e 2006 (COD1-009; 2001, 2004 e 2007/08 divergem); autores dos gols em parte dos jogos de 2004 em diante; cartões, nenhum.
+- **uga-1:** Identidade a conferir: SC Villa = Nakivubo Villa; KCCA FC = KCC; Vipers SC = Bunamwaya; Simba FC = Army; Maroons FC = Prisons; Uganda Electricity Board = UCI = Umeme; Mbale Heroes = Dairy Heroes = Kiboga Young; AT Millers = UT Mills = Uganda Grain Milling; Maji FC = Water; SCOUL = Lugazi United; Proline FC = Nalubaale; UPDF FC = The Saints (o UPDF de Bombo de 2000 separado); Tooro United = Soana; Busoga United = Kirinya-Jinja SS; Entebbe UPPC = Gaddafi; Uganda Police FC = Police (Jinja); Kiira Young = Kira Young. Erros de nome do ogol: "Black Angels" (2022/23, o Blacks Power), "Police Jinja" (2023/24, o Busoga United), "Entebbe Young" (2025/26, o Entebbe UPPC). Nomes com a cidade: Pamba de Lira (tan-1) e Uganda Police FC (o Police FC da tri-1).
 
 ## Próximas competições
 

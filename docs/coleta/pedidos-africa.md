@@ -1573,3 +1573,63 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** `uga-1` (Uganda), depois da decisão do Guilherme sobre o escopo.
 
 País novo: Quênia (KEN).
+
+## Recado de fim de coleta — uga-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `uga-1` (Campeonato Ugandense), 59 edições de 1968/69 a 2025/26: 57 com campeão, 1972 e 1973
+   (anulados) sem campeão; 5.990 jogos (todos da RSSSF; 91 decididos fora de campo, 44 não jogados ou anulados, 16
+   abandonados, 7 W.O.); 12.982 gols, 1.456 com autor; 0 cartões; 137 clubes, todos novos; artilheiros em 6 anos (os de
+   duas fontes: a página da RSSSF e a Wikipédia en, como no COD1-009). Fontes: RSSSF (lista de campeões, sem vice; a
+   página "Various Data 1925-1991" com as tabelas finais de 1968/69 a 1991; as páginas de temporada de 1992 em diante),
+   ogol ("Uganda Premier League": todos os jogos de 2016/17 a 2025/26, data e placar para conferir), Wikipédia (o
+   palmarès do artigo fr, que bate com a RSSSF nos 57 anos; a lista de artilheiros do artigo en; artigos de temporada em
+   inglês e em francês, 3ª fonte das tabelas).
+2. **Commit:** o deste recado (`Coleta Uganda (uga-1): 59 edições, 5.990 jogos`).
+3. **Teste de carga:** `uga-1: 59 edições, 5990 jogos, 137 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `uga-1`; **país novo: UGA (Uganda, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **duas edições sem campeão** ("temporada não terminada"): 1972 e 1973, só com o topo da classificação na
+     interrupção (1972: Army, que é o Simba FC, e Lint Marketing Board; 1973: Army);
+   - **temporadas**: ano civil de 1969 a 2006, fora 1968/69 e 2002/03; duas metades de 2006/07 em diante. 2002 e
+     2002/03, 2006 e 2006/07 são edições diferentes (a federação mudou o calendário duas vezes);
+   - **2 pontos por vitória até 1993** (a tabela de 1993 dá 47 pontos ao Express com 20-7-1);
+   - **19 edições "sem jogos"** (17 só com a tabela final, 2 com a classificação incompleta: 1978 e 1988) e **16 com
+     "jogos incompletos"** (a maior parte de 1968/69 a 2002/03);
+   - **1991 e 2019/20**: temporadas paradas com mais de 75% dos jogos; a federação declarou campeão o líder (KCC e
+     Vipers), e a RSSSF conta;
+   - **2005**: 3 grupos de 5, mata-mata do título (Uganda Police FC campeão) e grupo do rebaixamento;
+   - clubes que saíram com os jogos anulados ficam no fim, com o motivo (State House em 2000); os jogos anulados do
+     Akol FC no returno de 2002/03 ficam no pacote com o placar original na observação;
+   - nomes que já existiam no banco levam a cidade: "Pamba de Lira" (o da Tanzânia está na tan-1) e "Uganda Police FC"
+     (o Police FC de Trinidad, tri-1).
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional, como as "official championships" da lista da RSSSF (aprovado pelo Guilherme em
+     22/12); fora a 2026/27, as copas e as divisões de baixo;
+   - decisões do Guilherme (22/12, opção A nas três): antes de 1968 fora (a Kampala and District Football League e os
+     títulos não oficiais de 1966 e 1967); 1972 e 1973 sem campeão, com a classificação da interrupção (algumas fontes dão
+     o Simba); 2012/13 só com a liga oficial (FUFA Super League, KCCA campeão), sem a liga dos patrocinadores (Bell Uganda
+     Super League, Maroons);
+   - identidade pela lista de títulos ("includes ...") e pelas notas das páginas ("renamed", "aka", "formerly"): SC Villa
+     = Nakivubo Boys = Nakivubo Villa; KCCA FC = Kampala City Council; Vipers SC = Bunamwaya; Simba FC = Army; Maroons FC
+     = Prisons; Uganda Electricity Board = UCI = UEB = Umeme; Mbale Heroes = Dairy Heroes = Kiboga Young; AT Millers = UT
+     Mills = Millers = Uganda Grain Milling; Maji FC = Water; SCOUL = Lugazi United; Proline FC = Nalubaale; UPDF FC = The
+     Saints (o UPDF de Bombo de 2000, que jogou com o Simba, separado); Tooro United = Soana; Busoga United =
+     Kirinya-Jinja SS; Entebbe UPPC = Gaddafi; Uganda Police FC = Police (Jinja); Kiira Young = "Kira Young";
+   - o ogol troca nomes em três anos: "Black Angels" (2022/23) é o Blacks Power, "Police Jinja" (2023/24) é o Busoga
+     United, "Entebbe Young" (2025/26) é o Entebbe UPPC (a RSSSF e a Wikipédia confirmam);
+   - 1986: a linha do Buikwe consertada (15 empates para 5: os 21 pontos e os 28 jogos só fecham assim); 1978: as linhas
+     do Nytil FC e do Black Rhino não fecham na página e ficam só com os jogos e os pontos;
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** quase todos os jogos de 1968/69 a 1999 (a RSSSF só tem as tabelas finais e alguns
+   resultados; 1972, 1973 e 1988 nem a tabela inteira) e parte dos de 2000 a 2002/03; fonte que resolveria: o arquivo da
+   FUFA ou a imprensa de Kampala (New Vision, The Monitor); o vice de 1972 e 1973; parte dos autores dos gols e os
+   cartões.
+7. **Onde a revisão deve olhar primeiro:** 1968/69 e 1969 (duas edições no mesmo ano, como na RSSSF); 1972, 1973 e
+   1988 (só o topo); 1978 e 1986 (as linhas que não fecham); 1997 (a tabela final da African Soccer, com 3 vitórias a
+   mais que derrotas); 2000 (o State House) e 2002/03 (o Akol); a identidade dos nomes que mudam de clube com o ano
+   ("Masaka", "Mbarara", "Mbale", "Gulu United", "UPDF", "Lugazi"); 2004 e 2009/10 (gols tirados na tabela).
+8. **Próxima competição:** `moz-1` (Moçambique), depois da decisão do Guilherme sobre o escopo.
+
+País novo: Uganda (UGA).

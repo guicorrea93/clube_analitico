@@ -97,8 +97,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 20 | 20 |  | Senegal (SEN) | `sen-1` | pronto |
 | 21 | 21 | 42 | Camarões (CMR) | `cmr-1` | pronto |
 | 22 | 21 | 115 | Quênia (KEN) | `ken-1` | pronto |
-| 23 | 23 | 89 | Uganda (UGA) | `uga-1` | **próximo** |
-| 24 | 23 | 98 | Moçambique (MOZ) | `moz-1` |  |
+| 23 | 23 | 89 | Uganda (UGA) | `uga-1` | pronto |
+| 24 | 23 | 98 | Moçambique (MOZ) | `moz-1` | **próximo** |
 | 25 | 23 | 113 | Togo (TOG) | `tog-1` |  |
 | 26 | 26 | 114 | Níger (NIG) | `nig-1` |  |
 | 27 | 26 | 166 | Essuatíni (SWZ) | `swz-1` |  |
@@ -153,7 +153,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `mtn-1` Mauritano | 47 (1976–2025/26) | 3.794 | 57 | "Coleta Mauritânia (mtn-1)..." (16/12; teste OK) | sim (16/12) |
 | `bot-1` Botsuanês | 51 (1967–2025/26) | 5.568 | 51 | "Coleta Botswana (bot-1)..." (16/12; teste OK) | sim (16/12) |
 | `sen-1` Senegalês | 64 (1959/60–2025/26) | 6.232 | 62 | "Coleta Senegal (sen-1)..." (16/12; teste OK) | sim (16/12) |
-| `ken-1` Queniano | 65 (1961–2025/26) | 8.789 | 131 | pronto em 16/12, sem commit (teste de carga OK) | não |
+| `ken-1` Queniano | 65 (1961–2025/26) | 8.789 | 131 | "Coleta Quênia (ken-1)..." (22/12; teste OK) | sim (22/12) |
+| `uga-1` Ugandense | 59 (1968/69–2025/26) | 5.990 | 137 | pronto em 22/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -209,7 +210,10 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     no fim de `docs/coleta/pedidos-africa.md`); no GitHub (ecd6e9c8).
 13i. `ken-1` (Quênia): escopo aprovado pelo Guilherme em 16/12 (1961 a 2025/26, 65 edições: 62 campeões e 1961, 1971 e
     2021/22 sem campeão; 2003/04 com a liga oficial e o torneio de 8 clubes). Pacote pronto em 16/12 (teste de carga OK;
-    recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `uga-1` (Uganda):
+    recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (dfcdbe1c).
+13j. `uga-1` (Uganda): escopo aprovado pelo Guilherme em 22/12 (1968/69 a 2025/26, 59 edições: 57 campeões e 1972 e
+    1973 sem campeão; antes de 1968 fora; 2012/13 só com a liga oficial). Pacote pronto em 22/12 (teste de carga OK;
+    recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `moz-1` (Moçambique):
     escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
@@ -468,6 +472,32 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Uganda (`uga-1`):**
+- **Escopo (pesquisa de 22/12; o Guilherme aprovou em 22/12):** o campeonato nacional (National League, Super League,
+  Premier League), como as "official championships" da lista da RSSSF (`tableso/oegchamp.html`, "oeg" de Oeganda): 57
+  títulos, de 1968 a 2025/26. Temporadas como as páginas: o "1968" da lista é a 1968/69 (a 1969 é outra edição), o
+  "2003" a 2002/03 e o "2007" em diante as duas metades (`ROTULO_LISTA`); 2002 e 2002/03, 2006 e 2006/07 são edições
+  diferentes. Fora: a 2026/27, as copas e as divisões de baixo.
+- **Decisões do Guilherme (22/12, opção A nas três):** antes de 1968 (a Kampala and District Football League, 1949 a
+  1964, e os títulos não oficiais de 1966 e 1967) fica de fora; 1972 e 1973 ("annulled"; algumas fontes dão o Simba)
+  entram sem campeão, com o topo da classificação na interrupção (`Edicao.parcial`); 2012/13 só com a FUFA Super League
+  (KCCA campeão; `Edicao.trechos` até a linha 455), sem a Bell Uganda Super League (Maroons). Pela RSSSF: 1991 e 2019/20,
+  parados com mais de 75% dos jogos, com o líder campeão.
+- 1968/69 a 1991 pela página "Various Data 1925-1991" (`oeghist.html`): a tabela final pela seção do ano (`Edicao.hist`)
+  ou, nos anos com alguns jogos, um trecho com as linhas da seção (sem a copa). 1978 como classificação incompleta (as
+  linhas do Nytil e do Black Rhino não fecham na página); 1986 com a linha do Buikwe consertada (`CONSERTA_TEXTO`). 2
+  pontos por vitória até 1993.
+- Casos especiais: 2000 (State House desistiu, resultados cancelados: `ANULA_CLUBE`); 2002/03 (os jogos do Akol no
+  returno, "ann ... [annulled; originally 3-0]", viram anulados com o placar original); 2005 (3 grupos, mata-mata do
+  título e grupo do rebaixamento); 2009/10 (a tabela tira 3 gols por jogo não comparecido); rebaixados que a tabela não
+  marca em 1996, 1997, 2002 e 2023/24 (`SITUACAO_FIXA`).
+- Identidade pela lista de títulos ("includes ...") e pelas notas das páginas ("renamed", "aka", "formerly"; ver
+  `clubes_uga.py`). Nomes com a cidade: Pamba de Lira (tan-1) e Uganda Police FC (o Police FC da tri-1).
+- ogol ("Uganda Premier League", `ogol.com.br/pais/uganda`): os jogos de 2016/17 a 2025/26 (antes, só o campeão, e os
+  rótulos de antes de 2006/07 não batem com o ano civil); troca nomes em três anos (ver `clubes_uga.py`). Wikipédia: o
+  palmarès do artigo fr "Championnat d'Ouganda de football" (2ª fonte do campeão: bate nos 57 anos), a lista "Top scorers"
+  do artigo en (artilheiros com duas fontes em 6 anos) e os artigos de temporada (3ª fonte das tabelas).
 
 **Quênia (`ken-1`):**
 - **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato nacional (Kenyan National Football League,
@@ -869,6 +899,15 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Uganda):**
+- A 1ª divisão começa no título ("Super League", "TOP Radio Super League", "FUFA Super League", "Azam Uganda Premier
+  League", "StarTimes Uganda Premier League", "Nile Special League Serie A (First Level)"); de 2009/10 em diante o topo
+  repete os títulos num índice: vale o último dos 40 primeiros. Sem título (1992 a 2002/03), logo depois do cabeçalho
+  ("Uganda 2000"). Acaba nas copas (Kakungulu Cup, Uganda Cup, Super 8, Masaza Cup, Bika by'Abaganda), na 2ª divisão
+  ("Second Level", "FUFA Big League", "Serie B") e nas mini ligas regionais.
+- "Final Rounds:" (1993) e "Final Rounds included:" (1986) são as últimas rodadas da liga, não uma fase (o FASES não as
+  pega). A linha "last known record:" (2000) sai, como a "record at ..." do Quênia.
 
 **RSSSF (Quênia):**
 - A 1ª divisão começa no título ("Premier League", "Kenya Premier League (KPL)", "Unified League", "Kenya National Soccer
