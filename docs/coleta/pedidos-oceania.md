@@ -802,3 +802,28 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
 7. **Onde a revisão deve olhar primeiro:** a data da final de 2014 (a FFAS diz "sábado, 28/11"; o sábado foi 29/11); se a
    lista de campeões da RSSSF confundiu a final de 2014 com o "Cup Match" da liga do mesmo placar.
 8. **Próxima competição:** a copa de Tonga (`tga-copa`), 11ª e última da fase 2 pelo ranking, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — tga-copa — 22/12/2026
+
+1. **O que foi feito:** a copa de Tonga (`tga-copa`): a série de copas de clubes da federação (clubes de Tongatapu), pela
+   lista de copas da RSSSF: Tonga Chronicle Cup (1981-1989), Coca-Cola Trophy (1994), Cup (1998, 1999), Knock-Out
+   Competition (2002), TFA Cup (2003, 2009) e Challenge Cup (2011, 2020, 2024/25). 18 edições, 55 jogos, 32 clubes (21 da
+   tga-1 e 11 novos). Fontes: RSSSF (lista e páginas de temporada), federação e Sofascore (final de 2024/25). **Com ela a
+   fase 2 (copas) da Oceania está concluída.**
+2. **Commit:** o deste recado ("Coleta Oceania: copa de Tonga (tga-copa); fase 2 concluída").
+3. **Teste de carga:** `tga-copa: 18 edições, 55 jogos, 11 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:** carregar `tga-copa` (tipo "copa", país `TGA`, menu "Tonga · Copa (Tonga Cup)"); 8
+   edições só com o campeão; 2009 sem campeão (D-31); 2011 e 2020 com fase de grupos (rodadas parciais) e mata-mata;
+   "2024/25" como temporada da última.
+5. **Decisões:** as do escopo de 22/12 (1989 e 1999 pelas páginas do ano; em 1998 a final da lista; a Biscuit Cup de
+   1971-72 para a fase 4). Novas, do agente: o 2º time do Ha'amoko United (2009) como "Ha'amoko United B" (como os times B
+   da tga-1); 11 clubes novos com o nome da RSSSF ("Lapaha FC" = Lapaha; "Nui'aunofo" = Niu'aunofo; "Va'epopoa" e "Toa ko
+   Va'epopua" separados, porque jogaram a mesma rodada); 1988 como vitória dada ao Ngele'ia (3-3 em campo). Nada esperando
+   o Guilherme.
+6. **O que não deu para coletar:** os campeões de 1990-1993, 1995-1997, 2000-2001 e 2010-2019; placares das finais de 1985
+   e 2002; quase todos os jogos de grupo de 2020 (rodadas 2-10) e as quartas de 2011; cartões, estádio e público.
+7. **Onde a revisão deve olhar primeiro:** 1989 e 1999 (a lista de copas da RSSSF não os tem); 1998 (duas copas no mesmo
+   ano); 2011 (o 4-3 da final pode incluir pênaltis); 2020 (o Nukuhetulu perde nas oitavas e joga as quartas, pela RSSSF);
+   2024/25 (a RSSSF conta o Nukuhetulu campeão da copa e da liga com o mesmo jogo?).
+8. **Próxima competição:** a fase 2 acabou. Perguntar ao Guilherme: Tuvalu e Kiribati (deixados para o fim da fase 1) ou a
+   fase 3 (2ªs divisões).

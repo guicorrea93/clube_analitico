@@ -24,7 +24,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Coupe de Polynésie | 82 (1938–2026) | 19 | 612 | 0 | 0 | 71 | 0 / 0 | sim | e4c545a8 | 0 | [tah-copa](tah-copa.md) |
 | Cook Islands Cup | 45 (1950–2026) | 17 | 104 | 0 | 0 | 8 | 0 / 0 | não | 960778f4 | 0 | [cok-copa](cok-copa.md) |
 | Copa de Samoa | 9 (1997–2014) | 3 | 58 | 0 | 0 | 22 | 0 / 0 | não | ff23b43e | 0 | [sam-copa](sam-copa.md) |
-| FFAS President's Cup | 4 (2010–2014) | 0 | 17 | 0 | 0 | 16 | 0 / 0 | não | — | 0 | [asa-copa](asa-copa.md) |
+| FFAS President's Cup | 4 (2010–2014) | 0 | 17 | 0 | 0 | 16 | 0 / 0 | não | d230cb0b | 0 | [asa-copa](asa-copa.md) |
+| Copa de Tonga | 18 (1981–2024/25) | 8 | 55 | 0 | 0 | 32 | 0 / 0 | não | — | 0 | [tga-copa](tga-copa.md) |
 
 ## Pendências de todas as competições
 
@@ -106,6 +107,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **sam-copa:** As copas de clubes em mata-mata da federação (Samoa nunca teve uma contínua): Cup 1997-1999, FA Cup 2002, National Cup 2005 (sem campeão conhecido) e Samoa Cup 2009/10, 2010/11, 2012/13 e 2014; o Champ of Champs (2000-2008) fica para a fase 4.
 - **sam-copa:** Quase só finais (1998, 2002 e 2014 só o campeão); 2005 e 2009/10 com mais jogos (2009/10: grupos, semifinais e final; a Plate e a Bowl de consolação fora). Clubes da sam-1 e 2 novos (Mynas Aele, EFKS Sinamoga).
 - **asa-copa:** A FFAS President's Cup: 2010 (completa), 2012 e 2013 (só a final, RSSSF) e 2014 (só a final, pelo site da FFAS; sem data). Não houve em 2011 nem depois de 2014. Clubes = os da asa-1.
+- **tga-copa:** A série de copas de clubes de Tonga (Tongatapu) pela lista de copas da RSSSF: Tonga Chronicle Cup (anos 1980), Coca-Cola Trophy (1994), Knock-Out Competition (2002), TFA Cup (2003, 2009) e Challenge Cup (2011, 2020, 2024/25); 1989 e 1999 pelas páginas do ano (a lista diz "not known"); 2009 sem campeão (D-31).
+- **tga-copa:** Quase só campeões e finais; 2020 com a 1ª e a 11ª rodadas dos grupos e o mata-mata. Clubes da tga-1 e 11 que só jogam a copa. A Friendly Islands Biscuit Cup (1971-72) fica para a fase 4.
 
 ## Próximas competições
 

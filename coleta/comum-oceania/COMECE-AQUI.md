@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (President's Cup da Samoa Americana, `asa-copa`).
+Última atualização: 22/12/2026 (copa de Tonga, `tga-copa`: fase 2 concluída).
 
 ## 1. Escopo e regras
 
@@ -49,7 +49,8 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `tah-copa` Coupe de Polynésie (copa) | 82 (1938–2026, sem 1993; 2020 sem campeão) | 612 | 71 (38 só da copa) | e4c545a8 | não |
 | `cok-copa` Cook Islands Cup (copa) | 45 (1950, 1978–1985, 1991–2026) | 104 | 8 (os da cok-1) | 960778f4 | não |
 | `sam-copa` Copa de Samoa (copa) | 9 (1997–1999, 2002, 2005, 2009/10–2014) | 58 | 22 (2 só da copa) | ff23b43e | não |
-| `asa-copa` President's Cup (copa) | 4 (2010, 2012–2014) | 17 | 16 (os da asa-1) | "FFAS President's Cup (asa-copa)" | não |
+| `asa-copa` President's Cup (copa) | 4 (2010, 2012–2014) | 17 | 16 (os da asa-1) | d230cb0b | não |
+| `tga-copa` Copa de Tonga (copa) | 18 (1981–2024/25, com lacunas) | 55 | 32 (11 só da copa) | "Copa de Tonga (tga-copa)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -92,8 +93,11 @@ Kiribati para o fim e passar às copas):
 | 7 | Papua-Nova Guiné | não há copa nacional de clubes (decisão de 16/12; ver "Papua-Nova Guiné: sem copa") | — | pulada |
 | 8 | Ilhas Cook | Cook Islands Cup (1950-2026) | `cok-copa` | pronta em 16/12 (960778f4) |
 | 9 | Samoa | Cup / FA Cup / National Cup / Samoa Cup (9 edições, 1997-2014) | `sam-copa` | pronta em 22/12 (ff23b43e) |
-| 10 | Samoa Americana | FFAS President's Cup (2010, 2012-2014) | `asa-copa` | pronta em 22/12 |
-| 11 | Tonga | a copa nacional, se houver | `tga-copa` | **próxima** (pesquisa e escopo antes) |
+| 10 | Samoa Americana | FFAS President's Cup (2010, 2012-2014) | `asa-copa` | pronta em 22/12 (d230cb0b) |
+| 11 | Tonga | Tonga Chronicle Cup / Coca-Cola Trophy / TFA Cup / Challenge Cup (18 edições) | `tga-copa` | pronta em 22/12 |
+
+**Fase 2 concluída em 22/12.** Próximo passo: perguntar ao Guilherme se vêm Tuvalu e Kiribati (deixados para o fim da fase
+1) ou a fase 3 (2ªs divisões).
 
 ### Estado de cada competição
 
@@ -191,8 +195,10 @@ Kiribati para o fim e passar às copas):
 25. **Samoa (`sam-copa`): pronta em 22/12** (escopo aprovado; decisões abaixo, em "Samoa: escopo da copa"); 9 edições,
    58 jogos; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. No GitHub (ff23b43e).
 26. **Samoa Americana (`asa-copa`): pronta em 22/12** (escopo aprovado; ver "Samoa Americana: escopo da copa"); 4 edições,
-   17 jogos; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Próxima: a copa de Tonga
-   (`tga-copa`)**, com pesquisa e escopo antes.
+   17 jogos; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. No GitHub (d230cb0b).
+27. **Tonga (`tga-copa`): pronta em 22/12** (escopo aprovado; ver "Tonga: escopo da copa"); 18 edições, 55 jogos, 32
+   clubes (11 só da copa); teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 2 concluída**;
+   próximo passo: perguntar ao Guilherme (Tuvalu e Kiribati, ou a fase 3).
 
 ### Decisões do Guilherme (23/11)
 
@@ -344,6 +350,18 @@ Kiribati para o fim e passar às copas):
   (Marist nas Ilhas Salomão, Satellite FC na Costa do Marfim). Nomes das edições pelo título da página ("1977/78", não
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
+
+### Tonga: escopo da copa (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
+
+- `tga-copa` = a série da lista de copas da RSSSF (tongacuphist; a "Tonga Cup" da Wikipédia copia): Tonga Chronicle Cup
+  (1981-1989; "main (or only) knockout cup for clubs"), Coca-Cola Trophy (1994), Cup 1998 (Veitongo 5-2 Halapili; a
+  "Inter-club Knockout Championship" do Lotoha'apai na observação), Cup 1999 (pela página; a lista diz "not known"),
+  Knock-Out Competition (2002), TFA Cup (2003; 2009 sem campeão, D-31), Challenge Cup (2011; 2020; 2024/25, a final pela
+  federação e pela Sofascore). 1989 pela página (Navutoka; a lista diz "not known"). Só clubes de Tongatapu.
+- Fase 4: a Friendly Islands Biscuit Cup (1971-1972). Fora: BP Cup e Independence Trophy (distritos), His Majesty's Trophy
+  (colégios), femininos, King's Birthday Trophy (um dia), Patron's Cup e pré-temporadas.
+- 2020: a RSSSF tem só a 1ª e a 11ª rodadas dos grupos com placar (as rodadas 2 a 10 só no calendário; as tabelas só com o
+  saldo) e o mata-mata. Código: tudo em `coleta/tga-copa/importar.py`.
 
 ### Samoa Americana: escopo da copa (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
 
