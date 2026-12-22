@@ -1,0 +1,16 @@
+{
+ "slug": "vie-1",
+ "nome": "Campeonato Vietnamita",
+ "nome_curto": "Vietnamita",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "VIE",
+ "pais_nome": "Vietnã",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Vietnamita",
+ "menu_painel": "Vietnã · 1ª divisão",
+ "do_painel": "do Campeonato Vietnamita",
+ "o_painel": "o Campeonato Vietnamita",
+ "observacao": "liga nacional unificada desde 1980 (National A1 Football Cup, campeonato nacional, V-League e, desde 2013, V.League 1); as ligas do Norte e do Sul (1955-1975) e as regionais de 1976 a 1979 não entram"
+}

@@ -1,0 +1,104 @@
+"""Escreve o relatório da coleta (docs/coleta/vie-1.md) a partir do pacote e de data/coleta/vie-1/conferencia_detalhe.json.
+
+Uso: python coleta/vie-1/relatorio.py   (rode depois do importar.py)
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+RAIZ = AQUI.parent.parent
+PACOTE = RAIZ / "data" / "coleta" / "vie-1" / "pacote"
+ARQ = RAIZ / "docs" / "coleta" / "vie-1.md"
+
+CABECALHO = """# Campeonato Vietnamita (1ª divisão) — coleta de dados
+
+Gerado por `python coleta/vie-1/relatorio.py` depois do `importar.py`. Pacote em `data/coleta/vie-1/pacote/`.
+
+**Edições:** {n_ed}. Escopo aprovado pelo Guilherme em 22/12/2026 (opção A: de 1980 a 2025/26, as 43 edições da lista
+de campeões da RSSSF, a liga nacional unificada; 2026/27, em andamento, fica de fora), em duas partes. **Parte 1** (este
+pacote): as 26 temporadas de tabela única, 1997, 1998 e de 1999/00 a 2025/26, menos 2020, 2021 e 2023. A parte 2 (1980
+a 1996, 2020, 2021 e 2023, em fases) vem depois. Campeão e vice: a lista da RSSSF (`vietchamp.html`). Títulos nesta
+parte: {titulos}.
+
+**Fora do pacote:** a copa (Cúp QG), a supercopa, a Dunhill Cup, a 2ª, a 3ª e a 4ª divisão, as repescagens de acesso;
+as ligas do Norte e do Sul (1955-1975) e as regionais de 1976 a 1979; os anos sem liga (1988 e 1999).
+
+**Fontes:** RSSSF (`data/coleta/vie-1/rsssf/`, pasta `tablesv/`: uma página por temporada, com a tabela e as rodadas
+com as datas de 1999/00 em diante, e os autores de 2004 a 2007 e de parte de 2009; 2011 e 2012 só com a tabela);
+ogol (competição "liga-vietnamita", jogos de 2009 em diante, `data/coleta/vie-1/ogol/` e `data/cache/ogol-vie-1/`);
+Wikipédia em inglês (artigos das temporadas, com a tabela e, de 2011 em diante, a matriz de resultados; os artigos dos
+clubes, em `data/coleta/vie-1/wikipedia/`).
+
+**Clubes:** {n_cl}, todos do Vietnã. Nome em vietnamita, com os acentos e sem o patrocinador do ano (os nomes mudam
+quase todo ano: "TCDK.SLNA", "DPM.Nam Dinh", "XM Vicem Hải Phòng"), com o ano de fundação quando dois clubes têm o mesmo
+nome. Identidade pela regra D-29 a, pelos artigos dos clubes e pelas tabelas dos artigos das temporadas, casadas com a
+da RSSSF pelos números (motivos no `coleta/vie-1/clubes_vie.py`): Thành phố Hồ Chí Minh = Cảng Sài Gòn = Công An TP Hồ
+Chí Minh de 2025/26; Thể Công-Viettel = Quân Đội = Viettel; Hà Nội = Hà Nội T&T; Hà Nội (1956) = Tổng cục Đường sắt =
+Hà Nội ACB; Thanh Hóa = Halida = Lam Sơn = FLC = Đông Á Thanh Hóa (a confirmar); separados: Công An Hà Nội (1956) ≠
+Công An Hà Nội (refundado em 2008; a RSSSF conta juntos), Khánh Hòa (1976) ≠ Khánh Hòa, Công An TP Hồ Chí Minh (1979)
+≠ Vissai Ninh Bình ≠ Ninh Bình, Hòa Phát Hà Nội ≠ Hà Nội (1956), Sài Gòn ≠ Hà Nội.
+
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora;
+jogos anulados (o clube que desistiu ou foi excluído: 1999/00, 2013, 2014) ficam de fora. Jogos: a RSSSF; o ogol em
+2011 e 2012 (a RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF
+fecha com ele, e para conferir. Correções com prova em `coleta/vie-1/explicacoes.py`. Classificação: a tabela final da
+RSSSF (a da Wikipédia, com a fonte VFF, em 1997 e 1998), com o campeão em cima. Pontos por vitória tirados da tabela.
+Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+
+**Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
+da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
+
+**Edições sem jogos:** {sem_jogos}.
+
+**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+"""
+
+
+def ler(nome: str) -> list[dict]:
+    with (PACOTE / f"{nome}.csv").open(encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    ed, part, gols, clubes, conf, art = (ler(n) for n in ("edicoes", "partidas", "gols", "clubes", "conferencia", "artilheiros"))
+    det = {x["temporada"]: x for x in json.loads((PACOTE.parent / "conferencia_detalhe.json").read_text(encoding="utf-8"))}
+    por = Counter(p["temporada"] for p in part)
+    sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
+    tit = Counter(e["campeao"] for e in ed if e["campeao"])
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+                            titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
+                            sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
+           "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]
+    cf = {c["temporada"]: c for c in conf}
+    for e in ed:
+        t = e["temporada"]
+        out.append(f"| {t} | {e['num_clubes']} | {cf[t]['jogos']} | {cf[t]['gols']} | {cf[t]['gols_com_autor']} | "
+                   f"{det[t]['fonte_jogos']} | {e['campeao'] or '—'}{' e ' + e['co_campeao'] if e.get('co_campeao') else ''} | {e['vice'] or '—'} |")
+    out += ["", "## Conferência e observações, edição a edição", ""]
+    arts = {}
+    for a in art:
+        arts.setdefault(a["temporada"], []).append(a)
+    for e in ed:
+        t = e["temporada"]
+        d = det[t]
+        linhas = [f"### {t}", "", f"- Formato: {d['formato']}.", f"- Jogos: {d['fonte_jogos']}."]
+        linhas += [f"- {o.rstrip('.')}." for o in d["obs"]]
+        for fonte, (ok, dif) in d["conf"].items():
+            linhas.append(f"- {fonte}: {ok} placares iguais, {dif} diferentes.")
+        if d["difs"]:
+            linhas.append("- Diferenças: " + "; ".join(d["difs"]) + ".")
+        if t in arts:
+            linhas.append("- Artilheiro: " + "; ".join(f"{a['jogador']} ({a['clube']}), {a['gols']}" for a in arts[t]) + ".")
+        out += linhas + [""]
+    ARQ.write_text("\n".join(out), encoding="utf-8")
+    print("relatório:", ARQ)
+
+
+if __name__ == "__main__":
+    main()

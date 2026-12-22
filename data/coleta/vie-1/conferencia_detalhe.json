@@ -1,0 +1,443 @@
+[
+{
+"temporada": "1997",
+"difs": [],
+"obs": [
+"a tabela final é a da Wikipédia (fonte: VFF); a RSSSF só tem a tabela de junho (7 rodadas) e um jogo da 22ª rodada (Cảng Sài Gòn 0-0 Thể Công)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes (jogos incompletos)"
+},
+{
+"temporada": "1998",
+"difs": [],
+"obs": [
+"a tabela final é a da Wikipédia (fonte: VFF), sem os jogos (a RSSSF só tem o campeão, o vice e o 3º); resultados cancelados: Công An Hà Nội x Công An Hải Phòng (15ª rodada, 3 pontos a menos ao Công An Hà Nội) e os dois jogos do Bình Dương com Nam Định e Khánh Hòa (2 pontos a menos ao Bình Dương)",
+"Công An Hà Nội (1956): -3 ponto(s) na tabela (Wikipédia; punição ou bônus)",
+"Bình Dương: -2 ponto(s) na tabela (Wikipédia; punição ou bônus)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 14 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1999/00",
+"difs": [],
+"obs": [
+"o Vĩnh Long desistiu depois de 13 rodadas e os jogos dele foram anulados (RSSSF: \"Vinh Long's matches annulled\"): fica na tabela sem jogos",
+"a RSSSF dá os dois jogos entre Đà Nẵng e Công An Hà Nội (1956) com o Đà Nẵng em casa (1-1 em 8/12 e 0-3 em 19/3, \"earlier erroneously reported 3-0\"); os placares fecham a tabela, o mando de um deles deve estar trocado: fica como na RSSSF"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2000/01",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2001/02",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2003",
+"difs": [
+"tabela, Công An TP Hồ Chí Minh (1979): RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 22, 'gols_contra': 24}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 23, 'gols_contra': 25}"
+],
+"obs": [
+"os jogos da RSSSF dão ao Ngân hàng Đông Á (o Công An TP Hồ Chí Minh) 23-25 nos gols, e a tabela dela, 22-24 (um empate por 1-1 na lista que seria 0-0 na tabela); sem outra fonte, ficam os jogos"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2004",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2005",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2006",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes"
+},
+{
+"temporada": "2007",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2008",
+"difs": [
+"tabela, Sông Lam Nghệ An: RSSSF {'jogos': 26, 'vitorias': 10, 'empates': 7, 'derrotas': 9, 'gols_pro': 46, 'gols_contra': 38}, jogos {'jogos': 26, 'vitorias': 10, 'empates': 7, 'derrotas': 9, 'gols_pro': 46, 'gols_contra': 35}",
+"tabela RSSSF x Wikipédia, Bình Dương: 26 14-5-7 32-18 x 26 14-5-7 31-18",
+"tabela RSSSF x Wikipédia, Long An: 26 13-6-7 51-37 x 26 13-6-7 51-36",
+"tabela RSSSF x Wikipédia, Hải Phòng: 26 12-8-6 47-25 x 26 12-8-6 46-25",
+"tabela RSSSF x Wikipédia, Đà Nẵng: 26 12-6-8 44-34 x 26 12-6-8 43-33",
+"tabela RSSSF x Wikipédia, Hoàng Anh Gia Lai: 26 11-6-9 36-35 x 26 11-6-9 35-33",
+"tabela RSSSF x Wikipédia, Thành phố Hồ Chí Minh: 26 11-6-9 35-35 x 26 11-6-9 34-34",
+"tabela RSSSF x Wikipédia, Sông Lam Nghệ An: 26 10-7-9 46-38 x 26 10-7-9 45-35",
+"tabela RSSSF x Wikipédia, Thanh Hóa: 26 8-9-9 25-32 x 26 8-9-9 35-32",
+"tabela RSSSF x Wikipédia, Hòa Phát Hà Nội: 26 2-9-15 21-44 x 26 2-9-15 26-48"
+],
+"obs": [
+"o Sông Lam Nghệ An perdeu 1 ponto e levou 3 gols a mais na tabela (RSSSF: \"1 point deducted and given 3 additional goals against\"): os jogos dão 46-35, a tabela 46-38; a tabela da Wikipédia de 2008 tem outros gols em 8 clubes (a da RSSSF fecha com os jogos)",
+"Sông Lam Nghệ An: -1 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2009",
+"difs": [
+"2009-06-27 Hải Phòng 0-3 Bình Dương (ogol 1-2)",
+"2009-08-02 Đà Nẵng 2-1 Nam Định (ogol 2-0)",
+"tabela RSSSF x Wikipédia, Đà Nẵng: 26 15-5-6 48-30 x 26 15-5-6 48-29",
+"tabela RSSSF x Wikipédia, Đồng Tháp: 26 10-8-8 43-30 x 26 10-8-8 43-31",
+"tabela RSSSF x Wikipédia, Nam Định: 26 8-7-11 32-36 x 26 8-7-11 31-36",
+"tabela RSSSF x Wikipédia, Thanh Hóa: 26 5-4-17 32-68 x 26 5-4-17 32-69"
+],
+"obs": [
+"o ogol e a tabela da Wikipédia dão Đà Nẵng 2-0 Nam Định (2/8) e a RSSSF, 2-1, que fecha a tabela dela; o ogol dá Hải Phòng 1-2 Bình Dương (18ª rodada) e a RSSSF, 0-3, sem nota (talvez um jogo dado), que também fecha a tabela; ficam os jogos da RSSSF",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+180,
+2
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2010",
+"difs": [],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+156,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2011",
+"difs": [
+"tabela RSSSF x Wikipédia, Vissai Ninh Bình: 26 11-6-9 37-36 x 26 11-6-9 37-35",
+"tabela RSSSF x Wikipédia, Navibank Sài Gòn: 26 9-7-10 37-37 x 26 9-7-10 36-37"
+],
+"obs": [
+"Đồng Tháp x Navibank Sài Gòn: placar da Wikipédia (o ogol dá 0-1)",
+"Vissai Ninh Bình x Bình Dương: placar da Wikipédia (o ogol dá 2-0)",
+"Hà Nội (1956) x Thanh Hóa: placar da Wikipédia (o ogol dá 0-0)",
+"Hà Nội x Hà Nội (1956): placar da Wikipédia (o ogol dá 3-0)"
+],
+"conf": {
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2012",
+"difs": [
+"tabela, Sông Lam Nghệ An: RSSSF {'jogos': 26, 'vitorias': 9, 'empates': 14, 'derrotas': 3, 'gols_pro': 45, 'gols_contra': 31}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 14, 'derrotas': 3, 'gols_pro': 44, 'gols_contra': 30}",
+"tabela, Hà Nội (1956): RSSSF {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 46, 'gols_contra': 47}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 45, 'gols_contra': 46}",
+"tabela, Kiên Giang: RSSSF {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 30, 'gols_contra': 39}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 29, 'gols_contra': 38}",
+"tabela, Khánh Hòa (1976): RSSSF {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 34, 'gols_contra': 35}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 33, 'gols_contra': 34}",
+"tabela RSSSF x Wikipédia, Sông Lam Nghệ An: 26 9-14-3 45-31 x 26 9-14-3 44-30",
+"tabela RSSSF x Wikipédia, Khánh Hòa (1976): 26 9-5-12 34-35 x 26 9-5-12 33-34",
+"tabela RSSSF x Wikipédia, Đồng Tháp: 26 7-9-10 32-37 x 26 7-9-10 32-38"
+],
+"obs": [
+"o Khatoco Khánh Hòa foi extinto em dezembro de 2012, depois da temporada",
+"a RSSSF não tem os jogos; os do ogol (conferidos com a matriz da Wikipédia, que bate em todos) dão 1 gol a menos pró e contra ao Sông Lam Nghệ An, ao Hà Nội (1956), ao Kiên Giang e ao Khánh Hòa (1976) do que a tabela da RSSSF; a tabela da Wikipédia bate com os jogos no Sông Lam Nghệ An e no Khánh Hòa",
+"Đà Nẵng x Khánh Hòa (1976): placar da Wikipédia (o ogol dá 0-0)"
+],
+"conf": {
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2013",
+"difs": [
+"2013-05-04 Đồng Nai 2-2 Hải Phòng (ogol 0-4)",
+"2013-07-28 Hải Phòng 4-0 Đồng Nai (ogol 2-2)",
+"2013-05-10 Long An 1-2 Hải Phòng (Wikipédia 1-0)"
+],
+"obs": [
+"o Xuân Thành Sài Gòn foi excluído depois de 20 rodadas e os jogos dele, anulados (RSSSF: \"excluded; all results annulled\"): fica fora da tabela",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+108,
+2
+],
+"Wikipédia": [
+108,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 11 clubes"
+},
+{
+"temporada": "2014",
+"difs": [
+"2014-02-16 Quảng Nam 3-5 Hoàng Anh Gia Lai (Wikipédia 2-1)",
+"2014-07-19 Hoàng Anh Gia Lai 1-2 Quảng Nam (Wikipédia 3-5)",
+"tabela RSSSF x Wikipédia, Hà Nội: 22 14-5-3 66-40 x 22 14-5-3 66-39",
+"tabela RSSSF x Wikipédia, Thanh Hóa: 22 12-4-6 32-34 x 22 12-4-6 32-49",
+"tabela RSSSF x Wikipédia, Than Quảng Ninh: 22 9-2-11 43-44 x 22 9-2-11 42-44",
+"tabela RSSSF x Wikipédia, Hải Phòng: 22 5-6-11 26-37 x 22 5-6-11 16-27"
+],
+"obs": [
+"o Vissai Ninh Bình desistiu depois de 8 rodadas e os jogos dele foram anulados (RSSSF: \"withdrew; all results annulled\"): fica fora da tabela",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+132,
+0
+],
+"Wikipédia": [
+129,
+2
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2015",
+"difs": [
+"2015-01-31 Đồng Tháp 3-0 Quảng Nam (Wikipédia 1-0)",
+"2015-02-07 Đồng Tháp 0-1 Khánh Hòa (Wikipédia 1-0)",
+"2015-04-12 Đồng Tháp 1-3 Thanh Hóa (Wikipédia 2-0)",
+"2015-04-19 Đồng Tháp 1-3 Sông Lam Nghệ An (Wikipédia 2-2)",
+"2015-05-01 Đồng Tháp 2-0 Hà Nội (Wikipédia 1-2)",
+"2015-07-05 Đồng Tháp 2-1 Than Quảng Ninh (Wikipédia 0-0)",
+"2015-07-23 Đồng Tháp 2-1 Long An (Wikipédia 1-1)"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+],
+"Wikipédia": [
+175,
+7
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2016",
+"difs": [
+"tabela RSSSF x Wikipédia, Than Quảng Ninh: 26 13-5-8 39-31 x 26 13-5-8 39-32"
+],
+"obs": [
+"o Hà Nội mudou para a Cidade de Ho Chi Minh em abril, depois de 4 jogos, com o nome Sài Gòn (RSSSF: \"Hà Nội were relocated to Thành phố Hồ Chí Minh and renamed Sài Gòn\")",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2017",
+"difs": [
+"tabela RSSSF x Wikipédia, Khánh Hòa: 26 11-8-7 38-37 x 26 11-8-7 38-36",
+"tabela RSSSF x Wikipédia, Đà Nẵng: 26 8-9-9 36-34 x 26 8-9-9 36-35"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2018",
+"difs": [
+"tabela RSSSF x Wikipédia, Sài Gòn: 26 9-4-13 38-42 x 26 9-4-13 36-40",
+"tabela RSSSF x Wikipédia, Thành phố Hồ Chí Minh: 26 7-6-13 37-45 x 26 7-6-13 36-44"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2019",
+"difs": [],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2022",
+"difs": [
+"2022-11-19 Bình Định 2-1 Thành phố Hồ Chí Minh (Wikipédia 1-2)",
+"2022-11-19 Hồng Lĩnh Hà Tĩnh 2-1 Thanh Hóa (Wikipédia 1-2)"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+156,
+0
+],
+"Wikipédia": [
+154,
+2
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes"
+},
+{
+"temporada": "2023/24",
+"difs": [],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2024/25",
+"difs": [],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2025/26",
+"difs": [],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+}
+]

@@ -1,0 +1,314 @@
+[
+{
+"id": 5165,
+"nome": "v-league-2009",
+"rotulo": "2009",
+"jogos": 182,
+"primeira": "2009-02-07",
+"ultima": "2009-08-23"
+},
+{
+"id": 14426,
+"nome": "v-league-2010",
+"rotulo": "2010",
+"jogos": 182,
+"primeira": "2010-01-31",
+"ultima": "2010-08-22"
+},
+{
+"id": 20157,
+"nome": "v-league-2011",
+"rotulo": "2011",
+"jogos": 182,
+"primeira": "2011-01-22",
+"ultima": "2011-08-21"
+},
+{
+"id": 42456,
+"nome": "v-league-2012",
+"rotulo": "2012",
+"jogos": 182,
+"primeira": "2011-12-31",
+"ultima": "2012-08-19"
+},
+{
+"id": 44478,
+"nome": "liga-vietname-2008",
+"rotulo": "2008",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 44479,
+"nome": "liga-vietname-2007",
+"rotulo": "2007",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 44480,
+"nome": "v-league-2006",
+"rotulo": "2005/06",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 44481,
+"nome": "v-league-2005",
+"rotulo": "2004/05",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 54187,
+"nome": "v-league-2013",
+"rotulo": "2013",
+"jogos": 110,
+"primeira": "2013-03-02",
+"ultima": "2013-08-31"
+},
+{
+"id": 66571,
+"nome": "v-league-2014",
+"rotulo": "2014",
+"jogos": 142,
+"primeira": "2014-01-11",
+"ultima": "2014-08-24"
+},
+{
+"id": 76968,
+"nome": "v-league-2015",
+"rotulo": "2015",
+"jogos": 182,
+"primeira": "2015-01-04",
+"ultima": "2015-09-20"
+},
+{
+"id": 77731,
+"nome": "liga-vietname-2004",
+"rotulo": "2004",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77732,
+"nome": "liga-vietname-2003",
+"rotulo": "2003",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77733,
+"nome": "liga-vietname-2002",
+"rotulo": "2002",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77734,
+"nome": "liga-vietname-2001",
+"rotulo": "2001",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77735,
+"nome": "liga-vietname-2000",
+"rotulo": "2000",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77736,
+"nome": "liga-vietname-1999",
+"rotulo": "1999",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77737,
+"nome": "liga-vietname-1997",
+"rotulo": "1997",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77738,
+"nome": "liga-vietname-1996",
+"rotulo": "1996",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77739,
+"nome": "liga-vietname-1995",
+"rotulo": "1995",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77740,
+"nome": "liga-vietname-1994",
+"rotulo": "1994",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77741,
+"nome": "liga-vietname-1993",
+"rotulo": "1993",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77742,
+"nome": "liga-vietname-1989",
+"rotulo": "1989",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 81933,
+"nome": "liga-vietname-1987",
+"rotulo": "1987",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 81934,
+"nome": "liga-vietname-1986",
+"rotulo": "1986",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 81935,
+"nome": "liga-vietname-1984",
+"rotulo": "1984",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 81936,
+"nome": "liga-vietname-1981",
+"rotulo": "1981",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91924,
+"nome": "liga-vietname-1991",
+"rotulo": "1991",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 95237,
+"nome": "v-league-2016",
+"rotulo": "2016",
+"jogos": 182,
+"primeira": "2016-02-20",
+"ultima": "2016-09-18"
+},
+{
+"id": 102924,
+"nome": "v-league-2017",
+"rotulo": "2017",
+"jogos": 182,
+"primeira": "2017-01-07",
+"ultima": "2017-11-25"
+},
+{
+"id": 126694,
+"nome": "v-league-2018",
+"rotulo": "2018",
+"jogos": 182,
+"primeira": "2018-03-10",
+"ultima": "2018-10-08"
+},
+{
+"id": 131671,
+"nome": "v-league-2019",
+"rotulo": "2019",
+"jogos": 182,
+"primeira": "2019-02-21",
+"ultima": "2019-10-23"
+},
+{
+"id": 141539,
+"nome": "v-league-2020",
+"rotulo": "2020",
+"jogos": 134,
+"primeira": "2020-03-06",
+"ultima": "2020-11-08"
+},
+{
+"id": 149692,
+"nome": "v-league-2021",
+"rotulo": "2021",
+"jogos": 91,
+"primeira": "2021-01-15",
+"ultima": "2022-02-12"
+},
+{
+"id": 161570,
+"nome": "v-league-2022",
+"rotulo": "2022",
+"jogos": 156,
+"primeira": "2022-02-25",
+"ultima": "2022-11-19"
+},
+{
+"id": 171027,
+"nome": "v-league-2023",
+"rotulo": "2023",
+"jogos": 134,
+"primeira": "2023-02-03",
+"ultima": "2023-08-27"
+},
+{
+"id": 178270,
+"nome": "v-league-2023-24",
+"rotulo": "2023/24",
+"jogos": 182,
+"primeira": "2023-10-20",
+"ultima": "2024-06-30"
+},
+{
+"id": 188942,
+"nome": "v-league-2024-25",
+"rotulo": "2024/25",
+"jogos": 182,
+"primeira": "2024-09-14",
+"ultima": "2025-06-22"
+},
+{
+"id": 202863,
+"nome": "liga-vietname-2025-2026",
+"rotulo": "2025/26",
+"jogos": 182,
+"primeira": "2025-08-15",
+"ultima": "2026-06-07"
+}
+]

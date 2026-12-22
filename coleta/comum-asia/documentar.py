@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1", "aus-1", "uzb-1", "chn-1", "irq-1", "jor-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
-PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas", "aus-1": "aus", "uzb-1": "uzb", "chn-1": "chn", "irq-1": "irq", "jor-1": "jor"}  # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1", "aus-1", "uzb-1", "chn-1", "irq-1", "jor-1", "vie-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
+PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas", "aus-1": "aus", "uzb-1": "uzb", "chn-1": "chn", "irq-1": "irq", "jor-1": "jor", "vie-1": "vie"}  # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -216,6 +216,20 @@ PENDENCIAS: dict[str, list[str]] = {
         "RSSSF).",
         "Diferenças da tabela da RSSSF com os jogos dela (1984: Al-Nasr e Ain Karem; 1998: Shabab Al-Hussein, 13 jogos "
         "com 3-4-5), sem outra fonte.",
+    ],
+    "vie-1": [
+        "PARTE 1 de 2: só as 26 temporadas de tabela única (1997, 1998 e de 1999/00 a 2025/26, menos 2020, 2021 e "
+        "2023); 1980 a 1996, 2020, 2021 e 2023 (em fases) vêm na parte 2.",
+        "1998 sem os jogos (nenhuma fonte tem) e 1997 com um jogo só (a RSSSF tem a tabela de junho e um jogo da 22ª "
+        "rodada): as duas com a tabela da Wikipédia (fonte VFF). 2011 e 2012 sem os jogos na RSSSF (só a tabela): os do "
+        "ogol, conferidos com a matriz da Wikipédia. Fonte que resolveria: o arquivo da VFF (vff.org.vn) ou o "
+        "bongdaplus/vnexpress.",
+        "Identidade a confirmar: Thành phố Hồ Chí Minh = Cảng Sài Gòn = Công An TP Hồ Chí Minh de 2025/26; Thanh Hóa = o "
+        "clube de 1962 (o atual entrou em 2010 na vaga do Viettel); Navibank Sài Gòn = Quân Khu 4; Hà Nội (1956) na vaga "
+        "do Hòa Phát em 2012. Separados contra a RSSSF: Công An Hà Nội (1956) ≠ Công An Hà Nội (refundado em 2008).",
+        "Diferenças de 1 gol entre a tabela da RSSSF e os jogos em 2003 (Ngân hàng Đông Á) e 2012 (4 clubes); 2008, o "
+        "Sông Lam Nghệ An com 3 gols contra a mais na tabela (punição); 1999/00, os dois Đà Nẵng x Công An Hà Nội (1956) "
+        "com o mesmo mando (como na RSSSF). Autores só de 2004 a 2007 e em parte de 2009.",
     ],
 }
 

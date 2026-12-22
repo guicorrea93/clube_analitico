@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (irq-1 completo no GitHub: fd2311c8 + 32fe060c; jor-1 pronta, sem commit: espera o ok).
+Última atualização: 22/12/2026 (irq-1 completo no GitHub: fd2311c8 + 32fe060c; jor-1 no GitHub, b7baea5c; vie-1 parte 1 pronta, sem commit: espera o ok).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -61,7 +61,8 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `uzb-1` Uzbeque | 35 (1992–2026) | 7.813 | 41 | 8f85e2e7 (no GitHub) | não |
 | `chn-1` Chinês | 67 (1951–2026) | 6.944 | 135 | eaf5088a + b5f8cb16 (no GitHub) | não |
 | `irq-1` Iraquiano | 53 (1974/75–2025/26) | 14.216 | 80 | fd2311c8 + 32fe060c (no GitHub) | não |
-| `jor-1` Jordaniano | 74 (1944–2025/26) | 4.016 | 40 | sem commit (espera o ok) | não |
+| `jor-1` Jordaniano | 74 (1944–2025/26) | 4.016 | 40 | b7baea5c (no GitHub) | não |
+| `vie-1` Vietnamita (parte 1) | 26 de 43 (1997–2025/26, tabela única) | 3.835 | 39 | sem commit (espera o ok) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -88,8 +89,8 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 10 | Uzbequistão | 45,349 | `uzb-1` | pronto (8f85e2e7) |
 | 11 | China | 43,897 | `chn-1` | pronto (eaf5088a + b5f8cb16) |
 | 12 | Iraque | 42,846 | `irq-1` | pronto (fd2311c8 + 32fe060c) |
-| 13 | Jordânia | 40,880 | `jor-1` | pronta (22/12), **sem commit** |
-| 14 | Vietnã | 37,241 | `vie-1` | |
+| 13 | Jordânia | 40,880 | `jor-1` | pronta (b7baea5c) |
+| 14 | Vietnã | 37,241 | `vie-1` | parte 1 pronta (22/12), **sem commit**; parte 2 depois |
 | 15 | Singapura | 38,088 | `sgp-1` | |
 | 16 | Indonésia | 32,309 | `idn-1` | |
 | 17 | Camboja | 31,474 | `cam-1` | |
@@ -297,7 +298,7 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      "[Relegated]" entre colchetes (`obs_bruta`); a Wikipédia com várias "sports table" (a primeira com todos os clubes)
      e o rebaixado por "status_X=R" ou "resultN=REL".
 
-11. **Jordânia (`jor-1`): pronta em 22/12**, sem commit (teste de carga OK: 74 edições, 4.016 jogos, 40 clubes).
+11. **Jordânia (`jor-1`): no GitHub (b7baea5c, 22/12)** (teste de carga OK: 74 edições, 4.016 jogos, 40 clubes).
    Escopo na seção 7 (opção A, 1944 a 2025/26, as 74 edições da lista de campeões da RSSSF). Recado no fim de
    `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesj/` (as páginas que a `jordchamp.html` liga; o arquivo de cada
    temporada pelo título, em `rsssf/paginas.json`: `jordsupcup89.html` é a de 1988 e `jordcup91.html` a de 1990), ogol
@@ -314,6 +315,22 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      na Wikipédia (`wiki.tabela_comum`, usada em 1996/97);
    - nomes com a cidade quando já são de clubes de outro país (Al-Faisaly de Amman, Al-Ahli de Amman, Al-Hussein de
      Irbid, Olympic Club de Amman...); Al-Wehdat = Al-Deffatain; Shabab Al-Ordon = Al-Qadisiya (a confirmar).
+
+12. **Vietnã (`vie-1`): parte 1 pronta em 22/12**, sem commit (teste de carga OK: 26 edições, 3.835 jogos, 39 clubes).
+   Escopo na seção 7 (opção A, 1980 a 2025/26, as 43 edições da lista de campeões da RSSSF), em duas partes: a 1 com as
+   26 de tabela única (1997, 1998, 1999/00 a 2025/26 menos 2020, 2021 e 2023); a 2 com 1980 a 1996, 2020, 2021 e 2023
+   (em fases; `importar.PARTE_2_PENDENTE`, `parte2.py` ainda sem as fases). Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes: RSSSF em `tablesv/` (as páginas que a `vietchamp.html` liga; a temporada pelo título, "Vietnam 1999/2000" ->
+   "1999/00"), ogol "liga-vietnamita" (id 534; jogos de 2009 em diante; a temporada pelo rótulo do seletor), Wikipédia
+   (temporadas: tabela e, de 2011 em diante, a matriz; clubes). Modelo: `jor-1` (copiado). O que a liga tem de diferente:
+   - nomes com os acentos do vietnamita (letra pelo `[^\W\d_]` no `ler_rsssf`), páginas em UTF-8, UTF-16 e latin-1 com
+     entidades; o índice das competições no começo das páginas de 2010 em diante; "–" nos placares de 2004 e 2005;
+   - o patrocinador muda o nome quase todo ano: a chave tira os acentos e o "CLB.", e os nomes ambíguos ("Hà Nội",
+     "Thành phố HCM", "Khánh Hòa", "Ninh Bình", "Công An (Hà Nội)") dependem da temporada (`clubes_vie._pela_temporada`);
+     as regras conferidas casando a tabela da RSSSF com os jogos e com a tabela da Wikipédia pelos números;
+   - jogos anulados de quem desistiu ("[annulled]" em 2013 e 2014; `fontes.ANULADOS` em 1999/00, o Vĩnh Long); 1997 e
+     1998 com a tabela da Wikipédia (`importar.TABELA_WIKI`, fonte VFF); 1998 sem jogos da liga na página
+     (`SEM_JOGOS_RSSSF`).
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
@@ -521,6 +538,9 @@ pacotes não mudaram.
   2025/26), opção A, recomendada pelo agente: 1982 é o ano do troféu da liga e o começo das listas de campeões da RSSSF
   e da Wikipédia. Fora: 1979 a 1981 (a liga era só a fase de classificação da Malaysia Cup, sem campeão) e a Malaysia
   Cup (fase das copas). Singapura (até 1994; Lions XII, 2012-2015) e o Brunei (DPMM) entram com o país deles.
+- 22/12, Vietnã: **de 1980 a 2025/26** (opção A, recomendada pelo agente): as 43 edições da lista de campeões da RSSSF,
+  a liga nacional unificada (42 campeões e 2021, abandonada, sem campeão); fora as ligas do Norte e do Sul (1955-1975), as
+  regionais de 1976 a 1979 e 2026/27 (em andamento). Do agente: em duas partes (a 2 com as temporadas em fases).
 - 22/12, Jordânia: **de 1944 a 2025/26** (opção A, recomendada pelo agente): as 74 edições da lista de campeões da
   RSSSF (a contagem oficial: Al-Faisaly 35, Al-Wehdat 17, Al-Ahli 8...), de 1944 a 1966 só com o campeão; 2026/27, em
   andamento, fica de fora; 1998 sem campeão (abandonado).

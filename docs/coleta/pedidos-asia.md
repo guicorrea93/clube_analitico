@@ -729,7 +729,7 @@ abaixo).
    confrontos de 1980 a 1990, rodadas com as datas e os autores de 1998 em diante), ogol "liga-jordania" (2008/09 e de
    2017/18 em diante), Wikipédia en (temporadas com a tabela e, em parte, a matriz; clubes). Relatório em
    `docs/coleta/jor-1.md`.
-2. **Commit:** sem commit (espera o ok do Guilherme).
+2. **Commit:** b7baea5c (22/12, no GitHub).
 3. **Teste de carga:** `testar_carga.py jor-1` -> OK (74 edições, 4.016 jogos, 40 clubes novos). Varreduras: as
    edições só com a tabela ("fase sem jogos", "na classificação sem jogar": 1944, 1970 a 1979, 1991/92, 1993/94,
    1995/96 a 1997, 2010/11), como esperado; 1998, a tabela da RSSSF com 13 jogos e 3-4-5 para o Shabab Al-Hussein;
@@ -754,3 +754,35 @@ abaixo).
    os desempates do título; 2003/04 (fases); a rodada 15 de 2012/13 sem data; os pares com o mesmo mando repetido de
    1998 a 2006/07.
 8. **Próximo:** o Vietnã (`vie-1`), com o escopo antes.
+
+## Recado de fim de coleta — `vie-1` (Campeonato Vietnamita), parte 1 — 22/12/2026
+
+1. **Feito:** Campeonato Vietnamita, escopo de 22/12 (opção A: de 1980 a 2025/26, as 43 edições da lista de campeões da
+   RSSSF), em duas partes. **Parte 1:** as 26 temporadas de tabela única (1997, 1998 e de 1999/00 a 2025/26, menos
+   2020, 2021 e 2023). 3.835 jogos, 39 clubes, 1.414 gols com autor (2004 a 2007 e parte de 2009), sem cartões. Fontes:
+   RSSSF (`tablesv/`: tabela e rodadas com as datas de 1999/00 em diante; 2011 e 2012 só a tabela), ogol
+   "liga-vietnamita" (de 2009 em diante), Wikipédia en (tabelas, matriz de 2011 em diante, clubes). Relatório em
+   `docs/coleta/vie-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py vie-1` -> OK (26 edições, 3.835 jogos, 39 clubes novos). Varredura: 1997 e 1998
+   "na classificação sem jogar" (só a tabela; 1997 com um jogo) e 1998 "fase sem jogos", como esperado; 1999/00, o
+   Vĩnh Long na tabela sem jogos (desistiu, jogos anulados) e Đà Nẵng x Công An Hà Nội (1956) com o mesmo mando nos dois
+   jogos (como na RSSSF); 2012, dois jogos em 31/12/2011 (o ogol: a temporada 2012 começou nesse dia).
+4. **Ao agente 1:** carregar `vie-1` (país novo: `VIE`, Vietnã, AFC). Só a parte 1 (26 de 43 edições); a parte 2 (1980 a
+   1996, 2020, 2021, 2023) vem num commit seguinte, no mesmo pacote. Clubes com o ano no nome para separar homônimos:
+   Công An Hà Nội (1956), Khánh Hòa (1976), Công An TP Hồ Chí Minh (1979), Hà Nội (1956). 1997 e 1998 com a tabela da
+   Wikipédia (fonte VFF).
+5. **Decisões:** do agente (regra D-29 a; motivos no `clubes_vie.py`): Thành phố Hồ Chí Minh = Cảng Sài Gòn = Công An
+   TP Hồ Chí Minh de 2025/26; Thể Công-Viettel = Quân Đội = Viettel (o vendedor da vaga em 2009 continua); Hà Nội = Hà
+   Nội T&T; Hà Nội (1956) = Tổng cục Đường sắt = Hà Nội ACB (e o "Hòa Phát (Hà Nội)" de 2012); Thanh Hóa = o de 1962
+   (a confirmar); Navibank Sài Gòn = Quân Khu 4 (a confirmar); separados: Công An Hà Nội (1956) ≠ Công An Hà Nội
+   (extinto em 2002, refundado em 2008; **contra a RSSSF**, que conta os 3 títulos juntos), Khánh Hòa (1976) ≠ Khánh Hòa,
+   Công An TP Hồ Chí Minh (1979) ≠ Vissai Ninh Bình ≠ Ninh Bình, Hòa Phát Hà Nội ≠ Hà Nội (1956), Sài Gòn ≠ Hà Nội.
+   **Nada espera o Guilherme.**
+6. **Não deu:** os jogos de 1998 e quase todos de 1997; os de 2011 e 2012 da RSSSF (vieram do ogol); os autores fora de
+   2004 a 2007 e de parte de 2009. Fonte que resolveria: o arquivo da VFF ou a imprensa vietnamita (bongdaplus,
+   vnexpress).
+7. **Onde a revisão deve olhar primeiro:** a identidade dos clubes (os dois Công An Hà Nội, Thành phố Hồ Chí Minh, Thanh
+   Hóa, Hà Nội (1956) em 2012); 2003 e 2012 (1 gol de diferença entre a tabela da RSSSF e os jogos); 2009 (Hải Phòng 0-3
+   Bình Dương na RSSSF, 1-2 no ogol); 2007, Cảng Sài Gòn 2-0 Thanh Hóa (abandonado, resultado mantido).
+8. **Próximo:** a parte 2 do Vietnã (1980 a 1996, 2020, 2021, 2023, em fases); depois Singapura (escopo antes).

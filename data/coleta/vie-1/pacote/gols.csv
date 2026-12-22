@@ -1,0 +1,1415 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2004-0001,Hà Nội (1956),Achilefu,82,,normal,RSSSF
+2004-0002,Hoàng Anh Gia Lai,Minh Hai,42,,normal,RSSSF
+2004-0002,Hoàng Anh Gia Lai,Minh Hai,60,,normal,RSSSF
+2004-0002,Hoàng Anh Gia Lai,Quang Truong,55,,normal,RSSSF
+2004-0002,Hoàng Anh Gia Lai,Kiatisuk Senamuang,61,,normal,RSSSF
+2004-0003,Nam Định,Trung Kien,38,,normal,RSSSF
+2004-0003,Nam Định,Amaobi Honest,38,,normal,RSSSF
+2004-0003,Thể Công-Viettel,Bao Khanh,81,,normal,RSSSF
+2004-0004,Long An,Thanh Xuan,28,,normal,RSSSF
+2004-0004,Long An,Carlos,29,,normal,RSSSF
+2004-0004,Đồng Tháp,Ba Hong,68,,normal,RSSSF
+2004-0007,Hải Phòng,uc Cuong,90,4,normal,RSSSF
+2004-0007,Nam Định,Amaobi Honest,23,,normal,RSSSF
+2004-0007,Nam Định,Amaobi Honest,56,,normal,RSSSF
+2004-0007,Nam Định,Trung Kiên,49,,normal,RSSSF
+2004-0007,Nam Định,Nikolai Ikachenko,63,,normal,RSSSF
+2004-0008,Hà Nội (1956),Achilefu,14,,normal,RSSSF
+2004-0008,Hà Nội (1956),Achilefu,47,,normal,RSSSF
+2004-0008,Hà Nội (1956),Thanh Son,79,,normal,RSSSF
+2004-0009,Sông Lam Nghệ An,Van Quyen,47,,normal,RSSSF
+2004-0010,Bình Dương,Park Sung Kwang,43,,normal,RSSSF
+2004-0010,Đà Nẵng,Nuro Amiro,9,,normal,RSSSF
+2004-0011,Bình Định,Phi Hùng,18,,normal,RSSSF
+2004-0011,Bình Định,Phi Hùng,80,,normal,RSSSF
+2004-0011,Bình Định,Thành Loi,59,,normal,RSSSF
+2004-0011,Bình Định,Nguyen Van Tâm,88,,normal,RSSSF
+2004-0011,Long An,Truong Van Tâm,2,,normal,RSSSF
+2004-0012,Hoàng Anh Gia Lai,Minh Hai,49,,normal,RSSSF
+2004-0012,Hoàng Anh Gia Lai,Minh Hai,90,,normal,RSSSF
+2004-0013,Hải Phòng,Ngoc Quang,12,,normal,RSSSF
+2004-0013,Hải Phòng,The Phong,46,,normal,RSSSF
+2004-0013,Hải Phòng,uc Cuong,60,,normal,RSSSF
+2004-0013,Thể Công-Viettel,uc Thang,88,,normal,RSSSF
+2004-0014,Hà Nội (1956),Lê Anh Dúng,21,,normal,RSSSF
+2004-0014,Hà Nội (1956),Achilefu,46,,normal,RSSSF
+2004-0014,Hà Nội (1956),Achilefu,80,,normal,RSSSF
+2004-0014,Nam Định,Trung Kiên,70,,normal,RSSSF
+2004-0015,Công An TP Hồ Chí Minh (1979),Therdsak Chaiman,36,,penalti,RSSSF
+2004-0015,Công An TP Hồ Chí Minh (1979),Pitipong,71,,normal,RSSSF
+2004-0015,Đà Nẵng,N.Amiro,84,,normal,RSSSF
+2004-0016,Sông Lam Nghệ An,Van Quyen,88,,normal,RSSSF
+2004-0016,Bình Dương,Huynh Ðiep,66,,normal,RSSSF
+2004-0017,Đồng Tháp,Thanh Bình,78,,normal,RSSSF
+2004-0017,Bình Định,Minh Mính,18,,normal,RSSSF
+2004-0017,Bình Định,Issawa,60,,normal,RSSSF
+2004-0018,Hoàng Anh Gia Lai,Kiatisuk Senamuang,62,,normal,RSSSF
+2004-0018,Hoàng Anh Gia Lai,Minh Hài,61,,normal,RSSSF
+2004-0018,Long An,R.Martin,77,,normal,RSSSF
+2004-0019,Hoàng Anh Gia Lai,Kiatisuk Senamuang,12,,normal,RSSSF
+2004-0019,Hoàng Anh Gia Lai,Quang Truong,20,,normal,RSSSF
+2004-0019,Hoàng Anh Gia Lai,Minh Hai,29,,penalti,RSSSF
+2004-0019,Hoàng Anh Gia Lai,Minh Hai,44,,normal,RSSSF
+2004-0019,Hoàng Anh Gia Lai,Hai Lâm,37,,normal,RSSSF
+2004-0019,Hoàng Anh Gia Lai,Minh Ninh,88,,normal,RSSSF
+2004-0019,Nam Định,Amaobi Honest,5,,normal,RSSSF
+2004-0022,Bình Dương,Huynh Ðiep,58,,normal,RSSSF
+2004-0022,Bình Dương,Van Du,77,,normal,RSSSF
+2004-0023,Đà Nẵng,Thành Thông,19,,normal,RSSSF
+2004-0023,Đà Nẵng,Rogerio Pereira,31,,normal,RSSSF
+2004-0023,Đà Nẵng,Hong Minh,36,,normal,RSSSF
+2004-0023,Đà Nẵng,Quoc Anh,65,,normal,RSSSF
+2004-0023,Đà Nẵng,Van Hùng,84,,normal,RSSSF
+2004-0023,Long An,Tài Em,76,,normal,RSSSF
+2004-0023,Long An,Santos,81,,normal,RSSSF
+2004-0024,Sông Lam Nghệ An,Thanh Thuong,35,,normal,RSSSF
+2004-0024,Sông Lam Nghệ An,Julien,52,,normal,RSSSF
+2004-0024,Sông Lam Nghệ An,Công Vinh,78,,normal,RSSSF
+2004-0024,Đồng Tháp,Van Ngân,84,,normal,RSSSF
+2004-0025,Công An TP Hồ Chí Minh (1979),Pitipong,20,,normal,RSSSF
+2004-0025,Hải Phòng,Andrew,73,,normal,RSSSF
+2004-0025,Hải Phòng,Van Thành,89,,normal,RSSSF
+2004-0026,Bình Dương,Kim Dae Chun,45,,normal,RSSSF
+2004-0026,Bình Dương,Phi Long,50,,normal,RSSSF
+2004-0026,Hà Nội (1956),Mauricio,51,,normal,RSSSF
+2004-0027,Đà Nẵng,Huỳnh Ðuc,29,,normal,RSSSF
+2004-0027,Đà Nẵng,Nuno,59,,normal,RSSSF
+2004-0027,Đà Nẵng,Nuno,83,,normal,RSSSF
+2004-0027,Đồng Tháp,Duy Quang,69,,normal,RSSSF
+2004-0027,Đồng Tháp,Duy Quang,90,,penalti,RSSSF
+2004-0028,Sông Lam Nghệ An,Van Quyen,41,,normal,RSSSF
+2004-0028,Sông Lam Nghệ An,Van Quyen,79,,normal,RSSSF
+2004-0028,Sông Lam Nghệ An,Abbey,50,,normal,RSSSF
+2004-0028,Sông Lam Nghệ An,Thanh Thuong,59,,normal,RSSSF
+2004-0029,Bình Định,Xuân Hùng,22,,normal,RSSSF
+2004-0029,Nam Định,Amaobi Honest,35,,normal,RSSSF
+2004-0029,Nam Định,Tkacheioko,40,,normal,RSSSF
+2004-0030,Hoàng Anh Gia Lai,Quang Trãi,82,,normal,RSSSF
+2004-0031,Hoàng Anh Gia Lai,Dusit Chalermsan,45,,normal,RSSSF
+2004-0031,Hoàng Anh Gia Lai,Minh Hai,88,,normal,RSSSF
+2004-0032,Hà Nội (1956),Achilefu,45,,penalti,RSSSF
+2004-0032,Hà Nội (1956),Sy Cuong,52,,normal,RSSSF
+2004-0033,Hải Phòng,Hong Truong,82,,normal,RSSSF
+2004-0033,Sông Lam Nghệ An,Abbey,70,,normal,RSSSF
+2004-0034,Bình Dương,Trung Vinh,53,,normal,RSSSF
+2004-0034,Bình Dương,Lee Yoo Sung,79,,normal,RSSSF
+2004-0035,Long An,Van Hùng,25,,normal,RSSSF
+2004-0035,Nam Định,Amaobi Honest,30,,normal,RSSSF
+2004-0035,Nam Định,Amaobi Honest,40,,normal,RSSSF
+2004-0036,Đồng Tháp,Duy Quang,8,,normal,RSSSF
+2004-0036,Đồng Tháp,Van Ngân,90,,normal,RSSSF
+2004-0037,Đà Nẵng,Nuno,43,,normal,RSSSF
+2004-0037,Đà Nẵng,Huynh Ðuc,65,,normal,RSSSF
+2004-0037,Đà Nẵng,Rogerio,78,,normal,RSSSF
+2004-0037,Hải Phòng,Xuân Quyen,80,,normal,RSSSF
+2004-0038,Sông Lam Nghệ An,Ho Thanh Thuong,29,,normal,RSSSF
+2004-0038,Sông Lam Nghệ An,Công Vinh,45,,penalti,RSSSF
+2004-0038,Sông Lam Nghệ An,Julien,58,,normal,RSSSF
+2004-0038,Hà Nội (1956),Mauricio,68,,normal,RSSSF
+2004-0039,Hoàng Anh Gia Lai,Dusit Chalermsan,57,,normal,RSSSF
+2004-0040,Bình Định,Isawa,25,,normal,RSSSF
+2004-0041,Long An,Minh Phuong,90,,normal,RSSSF
+2004-0042,Nam Định,Trung Kien,6,,normal,RSSSF
+2004-0043,Hà Nội (1956),Minh Hieu,4,,normal,RSSSF
+2004-0043,Hà Nội (1956),Mauricio,82,,normal,RSSSF
+2004-0043,Long An,Minh Phuong,32,,normal,RSSSF
+2004-0043,Long An,Bao Tâm,35,,normal,RSSSF
+2004-0044,Hải Phòng,Willy,37,,normal,RSSSF
+2004-0045,Công An TP Hồ Chí Minh (1979),Niweat,32,,normal,RSSSF
+2004-0045,Nam Định,Tkacheioko,11,,normal,RSSSF
+2004-0045,Nam Định,Tkacheioko,19,,normal,RSSSF
+2004-0045,Nam Định,Trong Loc,89,,normal,RSSSF
+2004-0046,Thể Công-Viettel,Quoc Trung,56,,penalti,RSSSF
+2004-0050,Hải Phòng,Henry,73,,normal,RSSSF
+2004-0050,Long An,R.Martin,34,,normal,RSSSF
+2004-0050,Long An,Minh Phuong,43,,normal,RSSSF
+2004-0050,Long An,Tai Em,75,,normal,RSSSF
+2004-0051,Công An TP Hồ Chí Minh (1979),Hoang Hung,81,,normal,RSSSF
+2004-0051,Thể Công-Viettel,Bao Khanh,14,,normal,RSSSF
+2004-0052,Bình Dương,Van Du,49,,normal,RSSSF
+2004-0052,Nam Định,Amaobi Honest,33,,normal,RSSSF
+2004-0052,Nam Định,Van Sy,58,,normal,RSSSF
+2004-0053,Đà Nẵng,Nuno Amiro,80,,normal,RSSSF
+2004-0053,Bình Định,Pipat,40,,normal,RSSSF
+2004-0054,Sông Lam Nghệ An,Van Quyen,2,,normal,RSSSF
+2004-0055,Hoàng Anh Gia Lai,Kiatisuk Senamuang,50,,normal,RSSSF
+2004-0055,Hoàng Anh Gia Lai,Kiatisuk Senamuang,70,,normal,RSSSF
+2004-0055,Hoàng Anh Gia Lai,Quang Trãi,64,,normal,RSSSF
+2004-0056,Bình Định,Minh Mính,25,,normal,RSSSF
+2004-0056,Bình Định,Minh Mính,65,,normal,RSSSF
+2004-0056,Hải Phòng,Andrew,80,,normal,RSSSF
+2004-0057,Nam Định,Amaobi Honest,58,,normal,RSSSF
+2004-0057,Đà Nẵng,Nuno Amiro,10,,normal,RSSSF
+2004-0058,Thể Công-Viettel,Van Ðai,68,,normal,RSSSF
+2004-0058,Sông Lam Nghệ An,Thanh Thuong,23,,normal,RSSSF
+2004-0059,Bình Dương,Trung Vinh,36,,normal,RSSSF
+2004-0059,Bình Dương,Van Du,86,,normal,RSSSF
+2004-0060,Đồng Tháp,Boric,70,,normal,RSSSF
+2004-0060,Đồng Tháp,Công Nham,88,,normal,RSSSF
+2004-0060,Công An TP Hồ Chí Minh (1979),Tieu Ðat,68,,normal,RSSSF
+2004-0061,Hoàng Anh Gia Lai,Dusit Chalermsan,30,,penalti,RSSSF
+2004-0061,Hoàng Anh Gia Lai,Minh Hai,71,,normal,RSSSF
+2004-0061,Hải Phòng,ang Van Thành,42,,normal,RSSSF
+2004-0062,Bình Định,Pipat,61,,penalti,RSSSF
+2004-0062,Hà Nội (1956),Anh Dung,7,,normal,RSSSF
+2004-0062,Hà Nội (1956),Luis,27,,normal,RSSSF
+2004-0062,Hà Nội (1956),Achilefu,35,,normal,RSSSF
+2004-0062,Hà Nội (1956),Thanh Son,60,,normal,RSSSF
+2004-0065,Long An,Martin,30,,normal,RSSSF
+2004-0065,Long An,Thanh Trúc,43,,normal,RSSSF
+2004-0065,Long An,Rodrigues,65,,normal,RSSSF
+2004-0065,Long An,Van Tâm,66,,normal,RSSSF
+2004-0065,Long An,Bao Tâm,82,,normal,RSSSF
+2004-0066,Đồng Tháp,Thanh Tuan,22,,normal,RSSSF
+2004-0066,Bình Dương,Kim Dae Chul,43,,normal,RSSSF
+2004-0068,Bình Định,Xuân Hùng,14,,normal,RSSSF
+2004-0069,Đồng Tháp,Sydorenko,9,,normal,RSSSF
+2004-0069,Long An,Anh Tuan,13,,normal,RSSSF
+2004-0069,Long An,Tài Em,80,,normal,RSSSF
+2004-0069,Long An,Santos,85,,normal,RSSSF
+2004-0070,Bình Dương,Euvaldo Neto,14,,normal,RSSSF
+2004-0070,Bình Dương,Huynh Ðiep,58,,normal,RSSSF
+2004-0071,Nam Định,Amaobi Honest,48,,normal,RSSSF
+2004-0071,Nam Định,Amaobi Honest,86,,normal,RSSSF
+2004-0072,Hà Nội (1956),Minh Hieu,26,,normal,RSSSF
+2004-0073,Hà Nội (1956),Luis,70,,normal,RSSSF
+2004-0073,Hà Nội (1956),Thanh Son,72,,normal,RSSSF
+2004-0074,Nam Định,Amaobi Honest,1,,normal,RSSSF
+2004-0074,Nam Định,Amaobi Honest,14,,normal,RSSSF
+2004-0075,Công An TP Hồ Chí Minh (1979),Liêm Thanh,9,,normal,RSSSF
+2004-0075,Công An TP Hồ Chí Minh (1979),Vuong Tieu Ðat,49,,normal,RSSSF
+2004-0075,Công An TP Hồ Chí Minh (1979),Vuong Tieu Ðat,77,,normal,RSSSF
+2004-0075,Sông Lam Nghệ An,Van Quyen,56,,normal,RSSSF
+2004-0075,Sông Lam Nghệ An,Van Quyen,67,,normal,RSSSF
+2004-0075,Sông Lam Nghệ An,Tân Thinh,88,,normal,RSSSF
+2004-0077,Long An,Anh Tuấn,62,,normal,RSSSF
+2004-0078,Hoàng Anh Gia Lai,Kiatisuk Senamuang,66,,normal,RSSSF
+2004-0078,Hoàng Anh Gia Lai,Hai Lâm,82,,normal,RSSSF
+2004-0078,Hoàng Anh Gia Lai,Van Ðàn,88,,normal,RSSSF
+2004-0078,Đồng Tháp,Quý Suu,47,,normal,RSSSF
+2004-0079,Thể Công-Viettel,uc Manh,7,,normal,RSSSF
+2004-0079,Thể Công-Viettel,uc Manh,39,,normal,RSSSF
+2004-0079,Hải Phòng,Luis,36,,normal,RSSSF
+2004-0080,Nam Định,Tkcheioko,54,,normal,RSSSF
+2004-0080,Nam Định,Trung Kien,64,,normal,RSSSF
+2004-0081,Đà Nẵng,Hong Minh,37,,normal,RSSSF
+2004-0081,Đà Nẵng,Morgan,78,,normal,RSSSF
+2004-0081,Công An TP Hồ Chí Minh (1979),Sakda,45,,normal,RSSSF
+2004-0081,Công An TP Hồ Chí Minh (1979),Sakda,77,,normal,RSSSF
+2004-0083,Bình Định,Phi Hùng,35,,normal,RSSSF
+2004-0083,Đồng Tháp,Oleksandr,70,,normal,RSSSF
+2004-0084,Long An,Tài Em,23,,normal,RSSSF
+2004-0084,Hoàng Anh Gia Lai,Kiatisuk Senamuang,20,,normal,RSSSF
+2004-0084,Hoàng Anh Gia Lai,Minh Hai,28,,normal,RSSSF
+2004-0085,Hà Nội (1956),Achilefu,64,,normal,RSSSF
+2004-0086,Hải Phòng,ang Van Thành,18,,normal,RSSSF
+2004-0086,Hải Phòng,Khánh Hùng,80,,normal,RSSSF
+2004-0086,Hải Phòng,Luis,83,,normal,RSSSF
+2004-0086,Bình Dương,Neto,50,,normal,RSSSF
+2004-0087,Đồng Tháp,Thanh Bình,20,,normal,RSSSF
+2004-0088,Long An,Rodrigues,75,,normal,RSSSF
+2004-0089,Bình Định,Minh Mính,30,,normal,RSSSF
+2004-0090,Nam Định,Amaobi Honest,70,,normal,RSSSF
+2004-0090,Nam Định,Nwachukwu,77,,normal,RSSSF
+2004-0091,Hoàng Anh Gia Lai,Kiatisuk Senamuang,14,,penalti,RSSSF
+2004-0091,Hoàng Anh Gia Lai,Kiatisuk Senamuang,90,,normal,RSSSF
+2004-0092,Hà Nội (1956),Luis,65,,normal,RSSSF
+2004-0092,Hà Nội (1956),Achilefu,75,,normal,RSSSF
+2004-0092,Bình Dương,Van Du,90,2,normal,RSSSF
+2004-0093,Đồng Tháp,Thanh Tuan,37,,normal,RSSSF
+2004-0094,Sông Lam Nghệ An,Julien,61,,normal,RSSSF
+2004-0094,Sông Lam Nghệ An,Công Vinh,85,,normal,RSSSF
+2004-0094,Sông Lam Nghệ An,Công Vinh,90,2,normal,RSSSF
+2004-0096,Hải Phòng,Luis,40,,normal,RSSSF
+2004-0096,Công An TP Hồ Chí Minh (1979),Hoàng Vuong,17,,normal,RSSSF
+2004-0096,Công An TP Hồ Chí Minh (1979),Niweat,71,,normal,RSSSF
+2004-0097,Công An TP Hồ Chí Minh (1979),Silva,6,,normal,RSSSF
+2004-0097,Công An TP Hồ Chí Minh (1979),Niweat,41,,normal,RSSSF
+2004-0097,Hoàng Anh Gia Lai,Dusit Chalermsan,9,,normal,RSSSF
+2004-0097,Hoàng Anh Gia Lai,Minh Hai,45,,normal,RSSSF
+2004-0098,Bình Dương,Neto,49,,normal,RSSSF
+2004-0099,Đà Nẵng,Nuno Amiro,31,,normal,RSSSF
+2004-0099,Đà Nẵng,Huynh Ðuc,38,,normal,RSSSF
+2004-0099,Hà Nội (1956),Achilefu,8,,normal,RSSSF
+2004-0100,Sông Lam Nghệ An,Julien,83,,normal,RSSSF
+2004-0100,Sông Lam Nghệ An,Công Vinh,90,1,normal,RSSSF
+2004-0102,Thể Công-Viettel,Phuong Nam,35,,normal,RSSSF
+2004-0102,Thể Công-Viettel,Quoc Trung,65,,penalti,RSSSF
+2004-0102,Thể Công-Viettel,uc Manh,81,,normal,RSSSF
+2004-0102,Đồng Tháp,Duy Quang,18,,normal,RSSSF
+2004-0103,Hà Nội (1956),Sy Cuong,57,,normal,RSSSF
+2004-0105,Long An,Rodrigues,57,,normal,RSSSF
+2004-0105,Long An,Van Tâm,66,,normal,RSSSF
+2004-0105,Long An,Minh Phuong,80,,normal,RSSSF
+2004-0105,Thể Công-Viettel,Viet Hoàng,37,,normal,RSSSF
+2004-0107,Công An TP Hồ Chí Minh (1979),Ngoc Tho,15,,normal,RSSSF
+2004-0107,Công An TP Hồ Chí Minh (1979),Tieu Ðat,74,,normal,RSSSF
+2004-0107,Công An TP Hồ Chí Minh (1979),Therdsak Chaiman,82,,normal,RSSSF
+2004-0108,Hải Phòng,Van Thành,48,,normal,RSSSF
+2004-0108,Hải Phòng,Willy,82,,normal,RSSSF
+2004-0108,Đà Nẵng,Nuno Amiro,73,,normal,RSSSF
+2004-0109,Thể Công-Viettel,Bao Khanh,16,,normal,RSSSF
+2004-0109,Thể Công-Viettel,uc Manh,38,,normal,RSSSF
+2004-0109,Thể Công-Viettel,uc Manh,49,,normal,RSSSF
+2004-0109,Thể Công-Viettel,uc Manh,85,,normal,RSSSF
+2004-0109,Thể Công-Viettel,Phuong Nam,65,,normal,RSSSF
+2004-0109,Bình Dương,Huu Thang,61,,normal,RSSSF
+2004-0109,Bình Dương,Huu Thang,90,1,normal,RSSSF
+2004-0109,Bình Dương,Phi Long,68,,normal,RSSSF
+2004-0110,Nam Định,Amaobi Honest,90,,normal,RSSSF
+2004-0111,Bình Định,Thanh Phuong,45,,normal,RSSSF
+2004-0111,Bình Định,Pipat,52,,normal,RSSSF
+2004-0111,Bình Định,Ngoc Tuan,65,,normal,RSSSF
+2004-0111,Bình Định,Van Tâm,72,,normal,RSSSF
+2004-0111,Sông Lam Nghệ An,Tân Thinh,12,,normal,RSSSF
+2004-0111,Sông Lam Nghệ An,Công Vinh,22,,normal,RSSSF
+2004-0111,Sông Lam Nghệ An,Sandro,35,,normal,RSSSF
+2004-0111,Sông Lam Nghệ An,Alphonse,69,,normal,RSSSF
+2004-0112,Hoàng Anh Gia Lai,Kiatisuk Senamuang,11,,normal,RSSSF
+2004-0112,Hoàng Anh Gia Lai,Kiatisuk Senamuang,24,,normal,RSSSF
+2004-0112,Hoàng Anh Gia Lai,Kiatisuk Senamuang,73,,normal,RSSSF
+2004-0112,Hoàng Anh Gia Lai,Dusit Chalermsan,88,,normal,RSSSF
+2004-0112,Đà Nẵng,Hùng Dung,80,,normal,RSSSF
+2004-0113,Long An,Minh Phuong,30,,normal,RSSSF
+2004-0113,Long An,Santos,45,,normal,RSSSF
+2004-0113,Long An,Rodrigues,62,,normal,RSSSF
+2004-0113,Hà Nội (1956),uc Tuan,29,,normal,RSSSF
+2004-0114,Đồng Tháp,Yuriy,28,,normal,RSSSF
+2004-0115,Đồng Tháp,Duy Quang,48,,normal,RSSSF
+2004-0115,Đồng Tháp,Quoc Khánh,65,,normal,RSSSF
+2004-0116,Long An,Minh Phuong,10,,normal,RSSSF
+2004-0116,Long An,Minh Phuong,66,,normal,RSSSF
+2004-0116,Long An,Idahor,31,,normal,RSSSF
+2004-0116,Long An,Idahor,58,,normal,RSSSF
+2004-0116,Long An,Tài Em,50,,normal,RSSSF
+2004-0116,Hải Phòng,Miranda,35,,normal,RSSSF
+2004-0117,Thể Công-Viettel,Ngoc Tuan,83,,normal,RSSSF
+2004-0117,Công An TP Hồ Chí Minh (1979),Silva,85,,normal,RSSSF
+2004-0118,Nam Định,Trong Loc,27,,normal,RSSSF
+2004-0118,Nam Định,uc Duong,89,,normal,RSSSF
+2004-0118,Bình Dương,Neto,9,,normal,RSSSF
+2004-0119,Bình Định,Issawa,15,,normal,RSSSF
+2004-0119,Bình Định,Issawa,86,,normal,RSSSF
+2004-0119,Bình Định,Nirut,50,,normal,RSSSF
+2004-0119,Đà Nẵng,Giang Thành Thông,32,,normal,RSSSF
+2004-0119,Đà Nẵng,Huynh Ðuc,77,,normal,RSSSF
+2004-0120,Hoàng Anh Gia Lai,Kiatisuk Senamuang,55,,normal,RSSSF
+2004-0120,Hoàng Anh Gia Lai,Kiatisuk Senamuang,67,,normal,RSSSF
+2004-0121,Hà Nội (1956),Luis,15,,normal,RSSSF
+2004-0121,Hà Nội (1956),Luis,70,,normal,RSSSF
+2004-0121,Hoàng Anh Gia Lai,Minh Hai,8,,normal,RSSSF
+2004-0121,Hoàng Anh Gia Lai,Minh Hai,43,,normal,RSSSF
+2004-0123,Đà Nẵng,Nuno,17,,normal,RSSSF
+2004-0123,Đà Nẵng,Huỳnh Ðuc,75,,normal,RSSSF
+2004-0123,Đà Nẵng,Huỳnh Ðuc,78,,penalti,RSSSF
+2004-0124,Sông Lam Nghệ An,Van Quyen,5,,normal,RSSSF
+2004-0124,Sông Lam Nghệ An,Van Quyen,18,,normal,RSSSF
+2004-0124,Sông Lam Nghệ An,Van Quyen,86,,normal,RSSSF
+2004-0124,Sông Lam Nghệ An,Julien,23,,normal,RSSSF
+2004-0124,Sông Lam Nghệ An,Julien,40,,normal,RSSSF
+2004-0124,Sông Lam Nghệ An,Công Vinh,35,,normal,RSSSF
+2004-0124,Sông Lam Nghệ An,Công Vinh,90,2,normal,RSSSF
+2004-0124,Sông Lam Nghệ An,Abbey,55,,normal,RSSSF
+2004-0124,Thể Công-Viettel,Thach Bao Khanh,58,,normal,RSSSF
+2004-0125,Long An,Hoàng Thuong,17,,normal,RSSSF
+2004-0125,Long An,Minh Phuong,89,,normal,RSSSF
+2004-0126,Đồng Tháp,Van Ngân,30,,normal,RSSSF
+2004-0126,Đồng Tháp,Quoc Khánh,51,,normal,RSSSF
+2004-0127,Hải Phòng,Van Thành,50,,normal,RSSSF
+2004-0128,Hà Nội (1956),Achilefu,86,,normal,RSSSF
+2004-0129,Sông Lam Nghệ An,Công Vinh,37,,normal,RSSSF
+2004-0129,Sông Lam Nghệ An,Công Vinh,86,,normal,RSSSF
+2004-0129,Sông Lam Nghệ An,Van Quyen,75,,normal,RSSSF
+2004-0130,Đà Nẵng,Rogerio,56,,normal,RSSSF
+2004-0130,Thể Công-Viettel,Van Ðai,16,,normal,RSSSF
+2004-0130,Thể Công-Viettel,Phuong Nam,22,,normal,RSSSF
+2004-0131,Công An TP Hồ Chí Minh (1979),Liem Thanh,21,,normal,RSSSF
+2004-0131,Long An,Minh Phuong,37,,normal,RSSSF
+2004-0131,Long An,Ngoc Quang,69,,normal,RSSSF
+2004-0131,Long An,Tài Em,73,,normal,RSSSF
+2004-0131,Long An,Barbosa,83,,normal,RSSSF
+2004-0132,Bình Dương,Neto,22,,normal,RSSSF
+2004-0132,Bình Dương,Neto,48,,normal,RSSSF
+2004-0132,Bình Dương,Huỳnh Ðiep,23,,normal,RSSSF
+2004-0132,Đồng Tháp,Van Ngan,44,,normal,RSSSF
+2004-0132,Đồng Tháp,Sydorenko,59,,normal,RSSSF
+2005-0001,Hòa Phát Hà Nội,Jucelio Da Silva,15,,normal,RSSSF
+2005-0001,Hòa Phát Hà Nội,Jucelio Da Silva,62,,normal,RSSSF
+2005-0001,Hòa Phát Hà Nội,Rogerio Correira,77,,normal,RSSSF
+2005-0001,Nam Định,Nguyen Trung Kiên,44,,normal,RSSSF
+2005-0001,Nam Định,Nikolay Tkachenko,68,,normal,RSSSF
+2005-0003,Hoàng Anh Gia Lai,Kiatisuk Senamuang,40,,normal,RSSSF
+2005-0003,Hoàng Anh Gia Lai,Dusit Chalermsan,77,,normal,RSSSF
+2005-0004,Sông Lam Nghệ An,James Omondi,8,,normal,RSSSF
+2005-0005,Long An,Ishamala Kabanga,39,,normal,RSSSF
+2005-0005,Long An,Phan Van Tài Em,53,,normal,RSSSF
+2005-0006,Thành phố Hồ Chí Minh,Ho Van Loi,83,,normal,RSSSF
+2005-0007,Hoàng Anh Gia Lai,Nguyen Lâm Tan,18,,contra,RSSSF
+2005-0007,Hoàng Anh Gia Lai,Nguyen Minh Hài,29,,normal,RSSSF
+2005-0007,Hoàng Anh Gia Lai,Kiatisuk Senamuang,75,,normal,RSSSF
+2005-0007,Sông Lam Nghệ An,Le Cong Vinh,90,,normal,RSSSF
+2005-0008,Nam Định,Nguyen Trung Kiên,3,,normal,RSSSF
+2005-0008,Nam Định,Ngoc Linh,73,,normal,RSSSF
+2005-0008,Hải Phòng,Julien Nsengiyumva,13,,normal,RSSSF
+2005-0009,Hà Nội (1956),Mauricio Luis,62,,normal,RSSSF
+2005-0009,Hòa Phát Hà Nội,Jucelio Da Silva,13,,normal,RSSSF
+2005-0010,Đà Nẵng,Achilefu Emeka,58,,normal,RSSSF
+2005-0010,Bình Định,Lê Anh,22,,normal,RSSSF
+2005-0011,Đồng Tháp,Phan Thanh Bình,32,,normal,RSSSF
+2005-0011,Bình Dương,Duong Van Pho,19,,contra,RSSSF
+2005-0012,Thành phố Hồ Chí Minh,Yevgen Diachenko,47,,normal,RSSSF
+2005-0012,Thành phố Hồ Chí Minh,Vo Phuong Hài,57,,normal,RSSSF
+2005-0012,Long An,Santos,7,,normal,RSSSF
+2005-0012,Long An,Nguyen Minh Phuong,75,,normal,RSSSF
+2005-0014,Hòa Phát Hà Nội,Jucelio Da Silva,48,,normal,RSSSF
+2005-0014,Hải Phòng,Julien Nsengiyumva,58,,normal,RSSSF
+2005-0015,Bình Định,Van Tâm,48,,normal,RSSSF
+2005-0016,Hoàng Anh Gia Lai,Kiatisuk Senamuang,50,,normal,RSSSF
+2005-0016,Đà Nẵng,Honest Amaobi,73,,normal,RSSSF
+2005-0017,Thành phố Hồ Chí Minh,Balenko,2,,normal,RSSSF
+2005-0017,Thành phố Hồ Chí Minh,A Vy,90,,normal,RSSSF
+2005-0017,Đồng Tháp,Van Nghia,27,,normal,RSSSF
+2005-0017,Đồng Tháp,Duy Quang,45,,normal,RSSSF
+2005-0018,Long An,A. Carlos Rodrigues,7,,normal,RSSSF
+2005-0018,Bình Dương,nh Phóc,90,,normal,RSSSF
+2005-0019,Hải Phòng,Van Thành,17,,normal,RSSSF
+2005-0019,Hải Phòng,Ngoc Thanh,73,,normal,RSSSF
+2005-0019,Hải Phòng,uc Cuong,86,,normal,RSSSF
+2005-0019,Long An,Ishamala Kabanga,63,,normal,RSSSF
+2005-0019,Long An,Carlos Rodrigues,84,,normal,RSSSF
+2005-0020,Hà Nội (1956),Thanh Son,37,,normal,RSSSF
+2005-0020,Hà Nội (1956),Thanh Son,85,,normal,RSSSF
+2005-0021,Sông Lam Nghệ An,Alphonse,4,,normal,RSSSF
+2005-0021,Sông Lam Nghệ An,Công Manh,10,,normal,RSSSF
+2005-0021,Hòa Phát Hà Nội,Rogerio Correira,43,,normal,RSSSF
+2005-0021,Hòa Phát Hà Nội,Jucelio Da Silva,52,,normal,RSSSF
+2005-0021,Hòa Phát Hà Nội,Dos Santos,80,,normal,RSSSF
+2005-0022,Đà Nẵng,Honest Amaobi,1,,normal,RSSSF
+2005-0022,Đà Nẵng,Minh Ðuc,63,,normal,RSSSF
+2005-0023,Bình Dương,Philani,48,,normal,RSSSF
+2005-0026,Bình Dương,Philani,35,,normal,RSSSF
+2005-0026,Bình Dương,Kesley,45,,normal,RSSSF
+2005-0026,Bình Dương,Trung Vinh,82,,normal,RSSSF
+2005-0026,Hoàng Anh Gia Lai,Kiatisuk Senamuang,90,,penalti,RSSSF
+2005-0027,Đồng Tháp,Sydorenko,40,,normal,RSSSF
+2005-0027,Hải Phòng,ang Van Thành,67,,normal,RSSSF
+2005-0028,Hà Nội (1956),Mauricio Luis,16,,normal,RSSSF
+2005-0028,Hà Nội (1956),Hai Nam,82,,normal,RSSSF
+2005-0028,Long An,Carlos Rodrigues,45,,normal,RSSSF
+2005-0028,Long An,Carlos Rodrigues,52,,normal,RSSSF
+2005-0028,Long An,Minh Phuong,65,,normal,RSSSF
+2005-0029,Nam Định,Nikolay Tkachenko,49,,normal,RSSSF
+2005-0029,Sông Lam Nghệ An,Jabulani,65,,normal,RSSSF
+2005-0030,Đà Nẵng,Achilefu,20,,normal,RSSSF
+2005-0030,Đà Nẵng,Honest Amaobi,86,,normal,RSSSF
+2005-0030,Hòa Phát Hà Nội,Dos Santos,12,,normal,RSSSF
+2005-0031,Hoàng Anh Gia Lai,Duong Minh Ninh,73,,normal,RSSSF
+2005-0032,Hòa Phát Hà Nội,Dos Santos,30,,normal,RSSSF
+2005-0032,Bình Dương,Abbey,43,,normal,RSSSF
+2005-0032,Bình Dương,Philani,46,,normal,RSSSF
+2005-0033,Thành phố Hồ Chí Minh,Diachenko,1,,normal,RSSSF
+2005-0033,Thành phố Hồ Chí Minh,Huu Ðúc,6,,normal,RSSSF
+2005-0033,Thành phố Hồ Chí Minh,A Vy,83,,normal,RSSSF
+2005-0033,Nam Định,Trung Kiên,88,,normal,RSSSF
+2005-0036,Long An,Antonio Rodrigues,24,,normal,RSSSF
+2005-0036,Bình Định,Hoàng Lâm,35,,normal,RSSSF
+2005-0037,Hòa Phát Hà Nội,Huỳnh Ðiep,74,,normal,RSSSF
+2005-0037,Thành phố Hồ Chí Minh,Hô Van Loi,24,,normal,RSSSF
+2005-0037,Thành phố Hồ Chí Minh,Chí Tháng,47,,normal,RSSSF
+2005-0037,Thành phố Hồ Chí Minh,Diachenko,90,1,normal,RSSSF
+2005-0038,Nam Định,Alfredo,13,,normal,RSSSF
+2005-0038,Nam Định,Alfredo,90,1,normal,RSSSF
+2005-0038,Nam Định,Tkachenko,80,,penalti,RSSSF
+2005-0038,Bình Dương,Kesley,44,,normal,RSSSF
+2005-0038,Bình Dương,Kesley,50,,normal,RSSSF
+2005-0038,Bình Dương,Kesley,83,,normal,RSSSF
+2005-0040,Hải Phòng,Ngoc Thanh,48,,normal,RSSSF
+2005-0040,Hải Phòng,Francis,64,,normal,RSSSF
+2005-0040,Đà Nẵng,Honest Amaobi,4,,normal,RSSSF
+2005-0040,Đà Nẵng,Honest Amaobi,27,,normal,RSSSF
+2005-0041,Bình Định,Khoa Thanh,17,,normal,RSSSF
+2005-0041,Bình Định,Van Dung,36,,normal,RSSSF
+2005-0041,Đồng Tháp,Duy Quang,41,,normal,RSSSF
+2005-0042,Hoàng Anh Gia Lai,Kiatisuk Senamuang,86,,normal,RSSSF
+2005-0042,Long An,Minh Phuong,10,,normal,RSSSF
+2005-0043,Bình Định,Manit,85,,normal,RSSSF
+2005-0044,Hoàng Anh Gia Lai,Minh Ninh,17,,normal,RSSSF
+2005-0044,Hoàng Anh Gia Lai,Tawan,27,,normal,RSSSF
+2005-0044,Hoàng Anh Gia Lai,Tawan,39,,normal,RSSSF
+2005-0044,Hoàng Anh Gia Lai,Dusit,75,,normal,RSSSF
+2005-0045,Long An,Carlos H. Rodrigues,54,,normal,RSSSF
+2005-0045,Long An,Antonio C. Rodrigues,89,,normal,RSSSF
+2005-0046,Nam Định,Hoàng Ngoc Linh,51,,normal,RSSSF
+2005-0047,Bình Dương,Nguyên Van Linh,32,,normal,RSSSF
+2005-0047,Bình Dương,Kesley Alves,61,,normal,RSSSF
+2005-0047,Bình Dương,Kesley Alves,90,,normal,RSSSF
+2005-0048,Sông Lam Nghệ An,Ngoc Tú,41,,normal,RSSSF
+2005-0048,Sông Lam Nghệ An,Than Thuóng,81,,normal,RSSSF
+2005-0048,Sông Lam Nghệ An,Công Vinh,83,,normal,RSSSF
+2005-0049,Long An,Carlos,43,,normal,RSSSF
+2005-0049,Long An,Carlos,90,,penalti,RSSSF
+2005-0049,Nam Định,Ngoc Linh,26,,normal,RSSSF
+2005-0050,Đồng Tháp,Gnatenko,8,,normal,RSSSF
+2005-0050,Đồng Tháp,Van Nghia,37,,normal,RSSSF
+2005-0050,Hòa Phát Hà Nội,Quang Truóng,58,,normal,RSSSF
+2005-0051,Hải Phòng,Julien,62,,penalti,RSSSF
+2005-0052,Hà Nội (1956),Damian,55,,normal,RSSSF
+2005-0053,Bình Dương,Kesley,14,,normal,RSSSF
+2005-0053,Bình Dương,Kesley,58,,normal,RSSSF
+2005-0053,Bình Dương,Philani,35,,normal,RSSSF
+2005-0053,Sông Lam Nghệ An,Công Minh,90,,normal,RSSSF
+2005-0054,Đà Nẵng,Giang Thành Thông,27,,normal,RSSSF
+2005-0055,Hòa Phát Hà Nội,Dos Santos,12,,normal,RSSSF
+2005-0055,Hòa Phát Hà Nội,Da Silva,81,,normal,RSSSF
+2005-0056,Nam Định,c Duong,13,,normal,RSSSF
+2005-0056,Nam Định,Tkachenko,35,,normal,RSSSF
+2005-0057,Sông Lam Nghệ An,Công Vinh,3,,normal,RSSSF
+2005-0057,Sông Lam Nghệ An,Quoc Vuong,17,,normal,RSSSF
+2005-0058,Đà Nẵng,Achilefu,61,,normal,RSSSF
+2005-0059,Bình Dương,Kesley,10,,normal,RSSSF
+2005-0059,Bình Dương,Kesley,55,,normal,RSSSF
+2005-0059,Bình Dương,Kesley,63,,normal,RSSSF
+2005-0059,Bình Dương,Philani,34,,normal,RSSSF
+2005-0059,Hải Phòng,Jimmy,45,,normal,RSSSF
+2005-0059,Hải Phòng,Jimmy,89,,normal,RSSSF
+2005-0059,Hải Phòng,Abdala,59,,normal,RSSSF
+2005-0060,Hà Nội (1956),Luis,57,,normal,RSSSF
+2005-0061,Bình Định,Minh Mính,40,,normal,RSSSF
+2005-0062,Hoàng Anh Gia Lai,Mauro Santos,74,,contra,RSSSF
+2005-0062,Hoàng Anh Gia Lai,Hái Lâm,78,,normal,RSSSF
+2005-0063,Long An,Santos,41,,normal,RSSSF
+2005-0064,Đồng Tháp,Duy Quang,30,,normal,RSSSF
+2005-0065,Hà Nội (1956),Mauricio,67,,normal,RSSSF
+2005-0065,Bình Dương,Kesley,3,,normal,RSSSF
+2005-0065,Bình Dương,Kesley,65,,penalti,RSSSF
+2005-0066,Hải Phòng,Abdalla,39,,normal,RSSSF
+2005-0066,Hải Phòng,Truòng Giang,90,,normal,RSSSF
+2005-0066,Hải Phòng,Francis,90,2,normal,RSSSF
+2005-0066,Thành phố Hồ Chí Minh,Van Loi,42,,normal,RSSSF
+2005-0066,Thành phố Hồ Chí Minh,A Vy,73,,normal,RSSSF
+2005-0068,Nam Định,Sedlak,84,,normal,RSSSF
+2005-0068,Hòa Phát Hà Nội,Francisco,88,,normal,RSSSF
+2005-0069,Hà Nội (1956),Damian,18,,normal,RSSSF
+2005-0069,Hải Phòng,Julien,42,,normal,RSSSF
+2005-0071,Long An,Viêt Cuòng,28,,contra,RSSSF
+2005-0071,Long An,Antonio Rodrigues,78,,normal,RSSSF
+2005-0071,Long An,Nguyên Nhân,90,2,normal,RSSSF
+2005-0072,Thành phố Hồ Chí Minh,Van Loi,46,,normal,RSSSF
+2005-0072,Bình Dương,Kesley,43,,normal,RSSSF
+2005-0074,Hải Phòng,Jimmy,70,,normal,RSSSF
+2005-0074,Nam Định,Jakus,75,,normal,RSSSF
+2005-0075,Hòa Phát Hà Nội,Da Silva,63,,normal,RSSSF
+2005-0075,Hòa Phát Hà Nội,Da Silva,85,,normal,RSSSF
+2005-0076,Bình Định,Sarayoot,13,,normal,RSSSF
+2005-0076,Đà Nẵng,Nirut,32,,contra,RSSSF
+2005-0077,Bình Dương,Kesley,15,,normal,RSSSF
+2005-0077,Bình Dương,Kesley,70,,normal,RSSSF
+2005-0077,Bình Dương,Nguyên Quang,34,,normal,RSSSF
+2005-0077,Bình Dương,inh Cuòng,72,,normal,RSSSF
+2005-0077,Đồng Tháp,Pipat,90,2,normal,RSSSF
+2005-0078,Long An,Carlos Rodrigues,56,,normal,RSSSF
+2005-0078,Long An,Carlos Rodrigues,63,,normal,RSSSF
+2005-0078,Long An,Carlos Rodrigues,70,,normal,RSSSF
+2005-0078,Long An,Minh Phuong,80,,normal,RSSSF
+2005-0078,Thành phố Hồ Chí Minh,Diachenko,82,,normal,RSSSF
+2005-0079,Sông Lam Nghệ An,Jabulani,46,,normal,RSSSF
+2005-0079,Sông Lam Nghệ An,Omondi,75,,normal,RSSSF
+2005-0079,Bình Định,Tân Thât,73,,normal,RSSSF
+2005-0079,Bình Định,Manit,80,,normal,RSSSF
+2005-0080,Đà Nẵng,Achilefu,7,,normal,RSSSF
+2005-0080,Đà Nẵng,Achilefu,9,,normal,RSSSF
+2005-0080,Đà Nẵng,Achilefu,37,,normal,RSSSF
+2005-0081,Hà Nội (1956),Van Minh,56,,normal,RSSSF
+2005-0081,Nam Định,Van Sy,70,,normal,RSSSF
+2005-0083,Đồng Tháp,Victor,48,,normal,RSSSF
+2005-0083,Thành phố Hồ Chí Minh,Michel,41,,normal,RSSSF
+2005-0084,Bình Dương,Kesley,90,,normal,RSSSF
+2005-0084,Long An,Van Tâm,29,,normal,RSSSF
+2005-0084,Long An,Carlos,78,,normal,RSSSF
+2005-0085,Long An,Fungai Tostao Kwashi,14,,normal,RSSSF
+2005-0085,Long An,Fungai Tostao Kwashi,74,,normal,RSSSF
+2005-0085,Long An,Tài Em,90,1,normal,RSSSF
+2005-0085,Hải Phòng,Julien,90,2,normal,RSSSF
+2005-0086,Đồng Tháp,Thanh Bình,45,,normal,RSSSF
+2005-0087,Hòa Phát Hà Nội,Da Silva,68,,normal,RSSSF
+2005-0087,Sông Lam Nghệ An,James Omondi,56,,normal,RSSSF
+2005-0087,Sông Lam Nghệ An,Nhu Thuât,74,,normal,RSSSF
+2005-0088,Đà Nẵng,Amaobi,40,,normal,RSSSF
+2005-0088,Đà Nẵng,Quoc Anh,45,,normal,RSSSF
+2005-0088,Đà Nẵng,Quoc Anh,63,,normal,RSSSF
+2005-0089,Bình Dương,Kesley,75,,normal,RSSSF
+2005-0090,Thành phố Hồ Chí Minh,Minh Chuyên,16,,normal,RSSSF
+2005-0090,Thành phố Hồ Chí Minh,Minh Chuyên,57,,normal,RSSSF
+2005-0090,Thành phố Hồ Chí Minh,A Vy,34,,normal,RSSSF
+2005-0090,Hoàng Anh Gia Lai,nh Viêt,53,,normal,RSSSF
+2005-0090,Hoàng Anh Gia Lai,Dusit,71,,normal,RSSSF
+2005-0092,Hoàng Anh Gia Lai,Ngoc Canh,8,,normal,RSSSF
+2005-0092,Hoàng Anh Gia Lai,Kiatisuk,55,,normal,RSSSF
+2005-0092,Hoàng Anh Gia Lai,Van Ðàn,70,,normal,RSSSF
+2005-0092,Bình Dương,Trung Vinh,32,,normal,RSSSF
+2005-0092,Bình Dương,Kesley,61,,normal,RSSSF
+2005-0093,Hải Phòng,Abdalla,78,,normal,RSSSF
+2005-0093,Hải Phòng,Francis,86,,normal,RSSSF
+2005-0093,Đồng Tháp,Thanh Bình,39,,normal,RSSSF
+2005-0093,Đồng Tháp,Van Nghia,84,,normal,RSSSF
+2005-0094,Long An,C.Rodriguez,3,,normal,RSSSF
+2005-0094,Long An,Minh Phuong,27,,normal,RSSSF
+2005-0094,Long An,A.Rodriguez,29,,normal,RSSSF
+2005-0094,Long An,Fungai Tostao Kwashi,80,,normal,RSSSF
+2005-0094,Long An,F.Santos,84,,normal,RSSSF
+2005-0095,Sông Lam Nghệ An,Quôc Vuong,50,,normal,RSSSF
+2005-0096,Hòa Phát Hà Nội,Hông Viêt,50,,normal,RSSSF
+2005-0096,Hòa Phát Hà Nội,Công Manh,60,,normal,RSSSF
+2005-0096,Đà Nẵng,Helio da Silva,39,,normal,RSSSF
+2005-0096,Đà Nẵng,Manh Dung,45,,normal,RSSSF
+2005-0096,Đà Nẵng,Hông Minh,83,,normal,RSSSF
+2005-0097,Hoàng Anh Gia Lai,nh Viêt,30,,normal,RSSSF
+2005-0097,Hoàng Anh Gia Lai,nh Viêt,61,,normal,RSSSF
+2005-0097,Hoàng Anh Gia Lai,Van Kiêt,74,,normal,RSSSF
+2005-0098,Hòa Phát Hà Nội,Xuân Thành,21,,normal,RSSSF
+2005-0099,Nam Định,Tkachenko,19,,normal,RSSSF
+2005-0099,Nam Định,Alfredo,41,,normal,RSSSF
+2005-0099,Thành phố Hồ Chí Minh,Diachenko,70,,normal,RSSSF
+2005-0100,Hải Phòng,uc Cuong,45,,normal,RSSSF
+2005-0101,Hà Nội (1956),Luis,73,,normal,RSSSF
+2005-0101,Hà Nội (1956),Phúc Lâm,84,,normal,RSSSF
+2005-0101,Đà Nẵng,Phuoc Vinh,4,,normal,RSSSF
+2005-0101,Đà Nẵng,Thành Thông,63,,normal,RSSSF
+2005-0102,Bình Định,S.Chaikamdee,75,,normal,RSSSF
+2005-0102,Long An,Carlos Rodriguez,38,,normal,RSSSF
+2005-0102,Long An,Tài Em,54,,normal,RSSSF
+2005-0104,Bình Dương,Truòng Giang,5,,normal,RSSSF
+2005-0104,Bình Dương,Kesley,15,,normal,RSSSF
+2005-0104,Bình Dương,Kesley,40,,normal,RSSSF
+2005-0104,Bình Dương,Abey,45,,normal,RSSSF
+2005-0104,Nam Định,Ngoc Linh,3,,normal,RSSSF
+2005-0104,Nam Định,Ngoc Linh,54,,normal,RSSSF
+2005-0105,Hà Nội (1956),Danh Minh,37,,normal,RSSSF
+2005-0105,Hà Nội (1956),Damian,76,,normal,RSSSF
+2005-0105,Hà Nội (1956),Hai Nam,90,,normal,RSSSF
+2005-0105,Sông Lam Nghệ An,James Omondi,90,2,normal,RSSSF
+2005-0106,Đà Nẵng,Amaobi,23,,normal,RSSSF
+2005-0106,Đà Nẵng,Amaobi,60,,normal,RSSSF
+2005-0107,Đồng Tháp,Pipat,27,,normal,RSSSF
+2005-0107,Bình Định,Sarayoot,69,,normal,RSSSF
+2005-0108,Long An,C.Rodrigues,46,,normal,RSSSF
+2005-0108,Long An,Fungai Tostao Kwashi,75,,normal,RSSSF
+2005-0108,Long An,Fungai Tostao Kwashi,89,,normal,RSSSF
+2005-0108,Long An,Minh Phuong,77,,normal,RSSSF
+2005-0108,Hoàng Anh Gia Lai,Vimon,14,,normal,RSSSF
+2005-0108,Hoàng Anh Gia Lai,Vimon,20,,normal,RSSSF
+2005-0108,Hoàng Anh Gia Lai,Kiatisuk Senamuang,45,,normal,RSSSF
+2005-0109,Bình Định,Sarayroot,40,,normal,RSSSF
+2005-0109,Hải Phòng,Julien,31,,normal,RSSSF
+2005-0109,Hải Phòng,Julien,38,,normal,RSSSF
+2005-0110,Hà Nội (1956),Mauricio Luis,10,,normal,RSSSF
+2005-0112,Nam Định,Van Nhiên,6,,normal,RSSSF
+2005-0112,Nam Định,Ngoc Linh,43,,normal,RSSSF
+2005-0112,Nam Định,Ngoc Linh,87,,normal,RSSSF
+2005-0112,Đồng Tháp,Thanh Bình,27,,normal,RSSSF
+2005-0113,Đà Nẵng,Quang Tuan,27,,normal,RSSSF
+2005-0113,Đà Nẵng,Amaobi,34,,normal,RSSSF
+2005-0113,Đà Nẵng,Amaobi,48,,normal,RSSSF
+2005-0113,Đà Nẵng,Rogerio,48,,normal,RSSSF
+2005-0113,Đà Nẵng,Thành Thông,88,,normal,RSSSF
+2005-0114,Sông Lam Nghệ An,Van Quyen,73,,normal,RSSSF
+2005-0114,Sông Lam Nghệ An,Công Vinh,90,,normal,RSSSF
+2005-0115,Hoàng Anh Gia Lai,nh Viêt,86,,normal,RSSSF
+2005-0116,Nam Định,Ngoc Linh,82,,normal,RSSSF
+2005-0117,Hòa Phát Hà Nội,Dos Santos,49,,normal,RSSSF
+2005-0117,Hòa Phát Hà Nội,Da Silva,87,,normal,RSSSF
+2005-0117,Đồng Tháp,Artem,35,,normal,RSSSF
+2005-0118,Bình Định,Van Hiên,7,,normal,RSSSF
+2005-0118,Bình Định,Sarayoot,60,,normal,RSSSF
+2005-0118,Hà Nội (1956),Damian,90,1,normal,RSSSF
+2005-0119,Sông Lam Nghệ An,Van Quyen,78,,normal,RSSSF
+2005-0119,Sông Lam Nghệ An,Van Quyen,85,,normal,RSSSF
+2005-0119,Bình Dương,Rogerio,57,,normal,RSSSF
+2005-0119,Bình Dương,Philani,60,,normal,RSSSF
+2005-0120,Đà Nẵng,Manh Dung,57,,normal,RSSSF
+2005-0120,Thành phố Hồ Chí Minh,Michel,23,,normal,RSSSF
+2005-0120,Thành phố Hồ Chí Minh,Minh Chuyên,84,,normal,RSSSF
+2005-0122,Nam Định,Ngoc Linh,84,,normal,RSSSF
+2005-0123,Long An,De Lima Fonseca,86,,normal,RSSSF
+2005-0123,Sông Lam Nghệ An,Van Quyen,49,,normal,RSSSF
+2005-0123,Sông Lam Nghệ An,Van Quyen,54,,normal,RSSSF
+2005-0124,Đà Nẵng,Huỳnh Quoc Anh,70,,normal,RSSSF
+2005-0125,Hải Phòng,Julien,15,,normal,RSSSF
+2005-0125,Hải Phòng,Truong Giang,85,,normal,RSSSF
+2005-0125,Bình Dương,Abbey,30,,normal,RSSSF
+2005-0126,Hà Nội (1956),Balenko Oleksandr,48,,contra,RSSSF
+2005-0126,Thành phố Hồ Chí Minh,Ng.Phúc Nguyên Chuong,43,,normal,RSSSF
+2005-0127,Nam Định,Alfredo,1,,normal,RSSSF
+2005-0127,Nam Định,Alfredo,19,,normal,RSSSF
+2005-0127,Bình Định,Khoa Thanh,40,,normal,RSSSF
+2005-0127,Bình Định,Van Tam,49,,normal,RSSSF
+2005-0128,Hòa Phát Hà Nội,Das Silva,50,,normal,RSSSF
+2005-0128,Hoàng Anh Gia Lai,Vimon,66,,normal,RSSSF
+2005-0128,Hoàng Anh Gia Lai,Vimon,75,,normal,RSSSF
+2005-0128,Hoàng Anh Gia Lai,Minh Hai,90,4,normal,RSSSF
+2005-0130,Sông Lam Nghệ An,James Omondi,16,,normal,RSSSF
+2005-0130,Sông Lam Nghệ An,Công Vinh,34,,normal,RSSSF
+2005-0130,Sông Lam Nghệ An,Công Vinh,75,,normal,RSSSF
+2005-0130,Sông Lam Nghệ An,Quoc Vuong,56,,normal,RSSSF
+2005-0130,Sông Lam Nghệ An,Quoc Vuong,90,2,normal,RSSSF
+2005-0130,Sông Lam Nghệ An,Tân Thinh,85,,normal,RSSSF
+2005-0130,Đồng Tháp,Ngoc Thành,3,,normal,RSSSF
+2005-0130,Đồng Tháp,Ngoc Thành,38,,normal,RSSSF
+2005-0131,Bình Dương,Trung Vinh,64,,normal,RSSSF
+2006-0001,Bình Dương,Abbey,65,,normal,RSSSF
+2006-0003,Đà Nẵng,Giang Thành Thông,75,,normal,RSSSF
+2006-0004,Bình Định,Sarayoot,18,,normal,RSSSF
+2006-0005,Hòa Phát Hà Nội,D O Santos,37,,normal,RSSSF
+2006-0005,Hòa Phát Hà Nội,Truong Huỳnh Ðiêp,90,1,normal,RSSSF
+2006-0005,Hà Nội (1956),Charles L Mbabazi,50,,normal,RSSSF
+2006-0005,Hà Nội (1956),Charles L Mbabazi,82,,normal,RSSSF
+2006-0006,Hải Phòng,Tostao,27,,normal,RSSSF
+2006-0006,Hải Phòng,Tostao,71,,normal,RSSSF
+2006-0006,Hải Phòng,Julien,66,,normal,RSSSF
+2006-0006,Long An,Antonio Carlos,45,,normal,RSSSF
+2006-0007,Khánh Hòa (1976),Nguyen Quang Hai,48,,normal,RSSSF
+2006-0011,Đà Nẵng,Almeida,30,,normal,RSSSF
+2006-0011,Nam Định,Phan The Hieu,19,,normal,RSSSF
+2006-0011,Nam Định,Tran Trong Loc,89,,normal,RSSSF
+2006-0012,Hoàng Anh Gia Lai,Kiatisuk,1,,normal,RSSSF
+2006-0012,Hoàng Anh Gia Lai,Kesley,85,,normal,RSSSF
+2006-0013,Nam Định,Makaram Kriden,63,,normal,RSSSF
+2006-0013,Hải Phòng,Julien,2,,normal,RSSSF
+2006-0014,Khánh Hòa (1976),o Van Phong,39,,normal,RSSSF
+2006-0015,Tiền Giang,Rubio,25,,normal,RSSSF
+2006-0015,Tiền Giang,Rubio,65,,normal,RSSSF
+2006-0015,Hòa Phát Hà Nội,Antonio F Padilha,54,,normal,RSSSF
+2006-0017,Sông Lam Nghệ An,Lê Công Vinh,71,,normal,RSSSF
+2006-0018,Thành phố Hồ Chí Minh,De Jesus,2,,normal,RSSSF
+2006-0018,Đà Nẵng,Jose,50,,normal,RSSSF
+2006-0018,Đà Nẵng,Jose,87,,normal,RSSSF
+2006-0018,Đà Nẵng,Lê Huynh Ðuc,66,,normal,RSSSF
+2006-0018,Đà Nẵng,Giang Thành Thông,90,1,normal,RSSSF
+2006-0019,Bình Định,Luong Trung Tuán,87,,normal,RSSSF
+2006-0020,Hà Nội (1956),Mauricio,62,,normal,RSSSF
+2006-0020,Hà Nội (1956),Mauricio,83,,normal,RSSSF
+2006-0021,Sông Lam Nghệ An,Lê Công Vinh,13,,normal,RSSSF
+2006-0021,Nam Định,Tràn Trong Lôc,7,,normal,RSSSF
+2006-0022,Long An,Antonio Carlos,46,,normal,RSSSF
+2006-0022,Hòa Phát Hà Nội,Willians Do Santos,63,,normal,RSSSF
+2006-0024,Hoàng Anh Gia Lai,Kiatisuk,74,,normal,RSSSF
+2006-0024,Khánh Hòa (1976),Felix Aboagye,41,,normal,RSSSF
+2006-0025,Tiền Giang,Martin Trinidade,17,,normal,RSSSF
+2006-0026,Khánh Hòa (1976),Jonathan Quartey,83,,normal,RSSSF
+2006-0026,Nam Định,Hoàng Ngoc Linh,57,,normal,RSSSF
+2006-0028,Hòa Phát Hà Nội,William Do Santos,51,,normal,RSSSF
+2006-0028,Hòa Phát Hà Nội,William Do Santos,89,,normal,RSSSF
+2006-0028,Hoàng Anh Gia Lai,Nguyên Ðình Viêt,86,,normal,RSSSF
+2006-0029,Đà Nẵng,Samuel Ayorinde,14,,normal,RSSSF
+2006-0029,Đà Nẵng,Jose Da Almeida,90,3,normal,RSSSF
+2006-0029,Bình Dương,Philani,26,,normal,RSSSF
+2006-0032,Hòa Phát Hà Nội,Nguyên Ðình Quý,44,,normal,RSSSF
+2006-0033,Bình Định,Lê Minh Mính,48,,normal,RSSSF
+2006-0034,Hà Nội (1956),Charles L Mbabazi,64,,normal,RSSSF
+2006-0035,Bình Dương,Nguyên Anh Ðúc,25,,normal,RSSSF
+2006-0035,Bình Dương,Tràn Truòng Giang,4,,normal,RSSSF
+2006-0035,Hải Phòng,Julien,32,,normal,RSSSF
+2006-0035,Hải Phòng,ang Van Thành,33,,normal,RSSSF
+2006-0035,Hải Phòng,Tostao,84,,normal,RSSSF
+2006-0037,Nam Định,Ekaphan,28,,normal,RSSSF
+2006-0038,Sông Lam Nghệ An,Sanya Santos,9,,normal,RSSSF
+2006-0038,Sông Lam Nghệ An,Công Vinh,70,,normal,RSSSF
+2006-0038,Bình Dương,Toledo,62,,penalti,RSSSF
+2006-0040,Hà Nội (1956),Mbabazi,15,,normal,RSSSF
+2006-0041,Hải Phòng,ang Van Thành,60,,normal,RSSSF
+2006-0041,Hải Phòng,Julien,77,,normal,RSSSF
+2006-0041,Đà Nẵng,Samuel Ayorinde,36,,normal,RSSSF
+2006-0041,Đà Nẵng,Lê Hông Minh,49,,normal,RSSSF
+2006-0043,Hoàng Anh Gia Lai,Kiatisuk,43,,normal,RSSSF
+2006-0043,Hoàng Anh Gia Lai,Nguyên Tân Thinh,52,,normal,RSSSF
+2006-0043,Hoàng Anh Gia Lai,Nguyên Tân Thinh,57,,normal,RSSSF
+2006-0044,Đà Nẵng,Lê Huynh Ðúc,73,,normal,RSSSF
+2006-0044,Sông Lam Nghệ An,Lê Công Vinh,60,,normal,RSSSF
+2006-0045,Hà Nội (1956),Mauricio,60,,normal,RSSSF
+2006-0045,Hải Phòng,Julien,72,,normal,RSSSF
+2006-0046,Tiền Giang,Lê Nguyên Quóc Bao Tâm,25,,normal,RSSSF
+2006-0046,Nam Định,Ekaphan,58,,normal,RSSSF
+2006-0046,Nam Định,Hoàng Ngoc Linh,78,,normal,RSSSF
+2006-0047,Bình Dương,Philani,22,,normal,RSSSF
+2006-0049,Thành phố Hồ Chí Minh,Helio Da Silva Assis,33,,normal,RSSSF
+2006-0050,Hà Nội (1956),Mustafa,86,,normal,RSSSF
+2006-0050,Hoàng Anh Gia Lai,Kiatisuk,38,,normal,RSSSF
+2006-0052,Long An,Antonio Carlos,65,,normal,RSSSF
+2006-0052,Long An,Carlos Hendrique,73,,normal,RSSSF
+2006-0052,Long An,Nguyen Hoàng Thuong,84,,normal,RSSSF
+2006-0053,Bình Dương,Nguyen Van Linh,7,,normal,RSSSF
+2006-0053,Bình Dương,Toledo,58,,normal,RSSSF
+2006-0053,Bình Dương,Vuong Tieu Ðat,72,,normal,RSSSF
+2006-0054,Đà Nẵng,Giang Thành Thông,2,,normal,RSSSF
+2006-0054,Đà Nẵng,Jose De Almeida,30,,normal,RSSSF
+2006-0054,Khánh Hòa (1976),Felix Aboagye,11,,normal,RSSSF
+2006-0058,Nam Định,Makram Kriden,8,,normal,RSSSF
+2006-0058,Nam Định,Tran Ðúc Duong,62,,normal,RSSSF
+2006-0059,Sông Lam Nghệ An,Lê Công Vinh,34,,normal,RSSSF
+2006-0059,Sông Lam Nghệ An,Nguyên Công Manh,80,,normal,RSSSF
+2006-0059,Hà Nội (1956),Mauricio,53,,normal,RSSSF
+2006-0061,Khánh Hòa (1976),Felix Aboagye,36,,normal,RSSSF
+2006-0061,Khánh Hòa (1976),Felix Aboagye,48,,normal,RSSSF
+2006-0061,Khánh Hòa (1976),Nguyên Anh Cuong,77,,normal,RSSSF
+2006-0061,Sông Lam Nghệ An,Nguyên Minh Ðúc,50,,normal,RSSSF
+2006-0062,Tiền Giang,Rubio,45,,normal,RSSSF
+2006-0062,Tiền Giang,Rubio,61,,normal,RSSSF
+2006-0062,Tiền Giang,Lê Quang Trãi,57,,normal,RSSSF
+2006-0062,Bình Dương,Nguyên Vu Phong,6,,normal,RSSSF
+2006-0062,Bình Dương,Philani,60,,normal,RSSSF
+2006-0062,Bình Dương,Toledo,82,,normal,RSSSF
+2006-0063,Hải Phòng,Nguyên Khánh Hùng,22,,normal,RSSSF
+2006-0063,Hải Phòng,ang Van Thành,38,,normal,RSSSF
+2006-0063,Hải Phòng,ang Van Thành,71,,normal,RSSSF
+2006-0063,Hải Phòng,Julien,50,,normal,RSSSF
+2006-0063,Hải Phòng,Julien,73,,normal,RSSSF
+2006-0063,Hòa Phát Hà Nội,William Santos,79,,normal,RSSSF
+2006-0065,Hoàng Anh Gia Lai,Kesley Alves,4,,normal,RSSSF
+2006-0066,Hà Nội (1956),Mauricio,76,,normal,RSSSF
+2006-0066,Nam Định,Pham Thanh Nguyên,40,,normal,RSSSF
+2006-0066,Nam Định,Tran Ðuc Duong,61,,normal,RSSSF
+2006-0067,Long An,Minh Phuong,7,,normal,RSSSF
+2006-0067,Long An,Antonio Carlos,87,,normal,RSSSF
+2006-0067,Bình Dương,Abbey,25,,penalti,RSSSF
+2006-0067,Bình Dương,Truong Giang,55,,normal,RSSSF
+2006-0068,Sông Lam Nghệ An,Sanya Santos,29,,normal,RSSSF
+2006-0068,Hòa Phát Hà Nội,William Santos,17,,normal,RSSSF
+2006-0069,Hà Nội (1956),Thanh Luong,40,,normal,RSSSF
+2006-0070,Thành phố Hồ Chí Minh,A Vy,6,,normal,RSSSF
+2006-0070,Thành phố Hồ Chí Minh,Ngu Chí Thang,47,,normal,RSSSF
+2006-0070,Thành phố Hồ Chí Minh,uc Nhat,75,,normal,RSSSF
+2006-0070,Thành phố Hồ Chí Minh,Elenildo De Jesus,85,,normal,RSSSF
+2006-0070,Nam Định,Thanh Nguyên,8,,normal,RSSSF
+2006-0071,Hải Phòng,Julien,20,,penalti,RSSSF
+2006-0071,Hải Phòng,Tostao,55,,normal,RSSSF
+2006-0071,Bình Định,Sarayoot,83,,normal,RSSSF
+2006-0072,Đà Nẵng,Almeida,47,,normal,RSSSF
+2006-0072,Đà Nẵng,Almeida,84,,normal,RSSSF
+2006-0073,Đà Nẵng,Almeida,41,,normal,RSSSF
+2006-0073,Đà Nẵng,Trân Van Hùng,68,,normal,RSSSF
+2006-0073,Đà Nẵng,Trân Van Hùng,79,,normal,RSSSF
+2006-0073,Đà Nẵng,Lê Huynh Ðuc,84,,normal,RSSSF
+2006-0075,Tiền Giang,Francisco,78,,normal,RSSSF
+2006-0075,Hải Phòng,Tostao Kwaski,65,,normal,RSSSF
+2006-0076,Khánh Hòa (1976),Thiên Hao,58,,normal,RSSSF
+2006-0077,Hà Nội (1956),Mustafa Sama,33,,normal,RSSSF
+2006-0077,Hà Nội (1956),Van Minh,89,,normal,RSSSF
+2006-0078,Bình Định,Hoàng Lâm,5,,normal,RSSSF
+2006-0078,Bình Định,Minh Mính,31,,normal,RSSSF
+2006-0078,Bình Định,Van Hiên,49,,normal,RSSSF
+2006-0079,Long An,Nguyen Tuan Phong,2,,normal,RSSSF
+2006-0079,Long An,Antonio Carlos,76,,normal,RSSSF
+2006-0079,Hải Phòng,Julien,90,,normal,RSSSF
+2006-0080,Hoàng Anh Gia Lai,A Huynh,13,,normal,RSSSF
+2006-0080,Hoàng Anh Gia Lai,Kesley,25,,normal,RSSSF
+2006-0080,Hoàng Anh Gia Lai,Minh Nghia,90,1,normal,RSSSF
+2006-0080,Đà Nẵng,Almeida,17,,normal,RSSSF
+2006-0080,Đà Nẵng,Thành Thông,44,,normal,RSSSF
+2006-0081,Sông Lam Nghệ An,W.Olivera,57,,normal,RSSSF
+2006-0082,Khánh Hòa (1976),Quang Hai,35,,normal,RSSSF
+2006-0082,Khánh Hòa (1976),Thien Hao,40,,normal,RSSSF
+2006-0082,Khánh Hòa (1976),Jonathan,77,,normal,RSSSF
+2006-0082,Bình Định,Lino,53,,normal,RSSSF
+2006-0082,Bình Định,Sarayoot,61,,normal,RSSSF
+2006-0082,Bình Định,Viet Hoàng,79,,normal,RSSSF
+2006-0083,Bình Dương,Toledo,18,,normal,RSSSF
+2006-0083,Bình Dương,Amaobi,71,,normal,RSSSF
+2006-0084,Hà Nội (1956),Mbabazi,4,,normal,RSSSF
+2006-0084,Hà Nội (1956),Sy Cuong,89,,normal,RSSSF
+2006-0084,Hòa Phát Hà Nội,Hong Viet,3,,normal,RSSSF
+2006-0085,Khánh Hòa (1976),Felix,21,,normal,RSSSF
+2006-0085,Khánh Hòa (1976),Thien Hao,82,,normal,RSSSF
+2006-0086,Bình Định,Sarayoot,66,,normal,RSSSF
+2006-0086,Hòa Phát Hà Nội,Hong Viet,8,,normal,RSSSF
+2006-0086,Hòa Phát Hà Nội,Da Silva,51,,normal,RSSSF
+2006-0086,Hòa Phát Hà Nội,Da Silva,74,,normal,RSSSF
+2006-0087,Long An,Seidu Ninche Shafiwu,73,,normal,RSSSF
+2006-0087,Long An,Antonio Carlos,80,,normal,RSSSF
+2006-0089,Hoàng Anh Gia Lai,Kesley,11,,normal,RSSSF
+2006-0090,Thành phố Hồ Chí Minh,Ho Van Loi,79,,normal,RSSSF
+2006-0090,Thành phố Hồ Chí Minh,Elenildo De Jesus,85,,normal,RSSSF
+2006-0090,Bình Dương,Truong Giang,9,,normal,RSSSF
+2006-0090,Bình Dương,Philani,51,,normal,RSSSF
+2006-0090,Bình Dương,Philani,66,,normal,RSSSF
+2006-0090,Bình Dương,Abbey,70,,normal,RSSSF
+2006-0091,Đà Nẵng,Samuel,22,,normal,RSSSF
+2006-0091,Thành phố Hồ Chí Minh,Minh Chuyên,71,,normal,RSSSF
+2006-0092,Long An,Minh Phuong,37,,normal,RSSSF
+2006-0092,Long An,Antonio Carlos,57,,normal,RSSSF
+2006-0092,Long An,Santos,81,,normal,RSSSF
+2006-0092,Khánh Hòa (1976),Felix,64,,penalti,RSSSF
+2006-0093,Bình Định,Khoa Thanh,32,,normal,RSSSF
+2006-0093,Bình Định,Sarayoot,35,,normal,RSSSF
+2006-0093,Bình Định,Sarayoot,50,,normal,RSSSF
+2006-0093,Bình Định,Van Hiên,60,,normal,RSSSF
+2006-0093,Hà Nội (1956),Mbabari,83,,normal,RSSSF
+2006-0094,Hoàng Anh Gia Lai,Minh Nghia,69,,normal,RSSSF
+2006-0094,Hoàng Anh Gia Lai,Minh Nghia,73,,normal,RSSSF
+2006-0094,Hoàng Anh Gia Lai,Minh Nghia,75,,normal,RSSSF
+2006-0095,Hòa Phát Hà Nội,Das Silva,39,,normal,RSSSF
+2006-0095,Hòa Phát Hà Nội,Hong Viêt,60,,normal,RSSSF
+2006-0095,Tiền Giang,Bao Tam,86,,normal,RSSSF
+2006-0095,Tiền Giang,Ferreira,87,,normal,RSSSF
+2006-0096,Nam Định,Ngoc Linh,77,,normal,RSSSF
+2006-0097,Hòa Phát Hà Nội,Das Silva,21,,normal,RSSSF
+2006-0097,Hòa Phát Hà Nội,Williams Santos,58,,normal,RSSSF
+2006-0097,Long An,Thanh Sang,41,,normal,RSSSF
+2006-0097,Long An,Tài Em,42,,normal,RSSSF
+2006-0097,Long An,Minh Phuong,47,,normal,RSSSF
+2006-0097,Long An,Carlos Henrique,62,,normal,RSSSF
+2006-0097,Long An,Shafiwu,70,,normal,RSSSF
+2006-0098,Tiền Giang,Martin Trindade,57,,normal,RSSSF
+2006-0099,Khánh Hòa (1976),Felix,30,,normal,RSSSF
+2006-0099,Khánh Hòa (1976),Nouhoum Moutawakiloy,59,,normal,RSSSF
+2006-0099,Khánh Hòa (1976),Tân Tài,69,,normal,RSSSF
+2006-0100,Nam Định,Van Nhiên,46,,normal,RSSSF
+2006-0100,Nam Định,Kriden,63,,normal,RSSSF
+2006-0101,Bình Dương,Trung Vinh,54,,normal,RSSSF
+2006-0101,Bình Dương,Amaobi,77,,normal,RSSSF
+2006-0101,Bình Dương,Toledo,85,,normal,RSSSF
+2006-0101,Hà Nội (1956),Anh Dung,36,,normal,RSSSF
+2006-0102,Thành phố Hồ Chí Minh,De Jesus,62,,normal,RSSSF
+2006-0102,Hải Phòng,Tostao,38,,normal,RSSSF
+2006-0102,Hải Phòng,Khánh Hùng,72,,normal,RSSSF
+2006-0102,Hải Phòng,Khánh Hùng,82,,normal,RSSSF
+2006-0103,Sông Lam Nghệ An,Công Vinh,90,,normal,RSSSF
+2006-0103,Thành phố Hồ Chí Minh,De Jesus,36,,normal,RSSSF
+2006-0104,Hoàng Anh Gia Lai,Kiatisuk,22,,normal,RSSSF
+2006-0105,Hà Nội (1956),Mbabazi,39,,normal,RSSSF
+2006-0105,Hà Nội (1956),Mbabazi,77,,normal,RSSSF
+2006-0105,Tiền Giang,Quoc Khánh,49,,normal,RSSSF
+2006-0106,Bình Dương,Philani,80,,normal,RSSSF
+2006-0106,Bình Dương,Vu Phong,90,2,normal,RSSSF
+2006-0107,Bình Định,Ejife Smart Ozotite,16,,normal,RSSSF
+2006-0107,Bình Định,Ejife Smart Ozotite,47,,normal,RSSSF
+2006-0107,Bình Định,Ejife Smart Ozotite,62,,normal,RSSSF
+2006-0107,Long An,Carlos Henrique,55,,normal,RSSSF
+2006-0108,Nam Định,Xuân Phú,83,,normal,RSSSF
+2006-0109,Hải Phòng,Julien,70,,normal,RSSSF
+2006-0109,Bình Dương,Amaobi,78,,normal,RSSSF
+2006-0110,Thành phố Hồ Chí Minh,A Vy,32,,normal,RSSSF
+2006-0110,Thành phố Hồ Chí Minh,De Jesus,65,,normal,RSSSF
+2006-0111,Hoàng Anh Gia Lai,Kesley,53,,normal,RSSSF
+2006-0111,Bình Định,Ozotite,42,,normal,RSSSF
+2006-0112,Hòa Phát Hà Nội,inh Quý,80,,normal,RSSSF
+2006-0113,Đà Nẵng,Da Silva,71,,normal,RSSSF
+2006-0114,Long An,Antonio,56,,normal,RSSSF
+2006-0114,Long An,Antonio,83,,normal,RSSSF
+2006-0114,Long An,Seidu Ninche,71,,normal,RSSSF
+2006-0115,Bình Định,Van Hiên,16,,normal,RSSSF
+2006-0115,Bình Định,Viêt Hoàng,20,,normal,RSSSF
+2006-0115,Bình Định,Khoa Thanh,24,,normal,RSSSF
+2006-0115,Bình Định,Sarayoot,35,,normal,RSSSF
+2006-0115,Nam Định,Ngoc Linh,90,,normal,RSSSF
+2006-0117,Thành phố Hồ Chí Minh,Helio D.S. Assis,35,,normal,RSSSF
+2006-0117,Thành phố Hồ Chí Minh,Elenildo De Jesus,77,,normal,RSSSF
+2006-0118,Hà Nội (1956),Mbabazi,90,3,normal,RSSSF
+2006-0118,Long An,Antonio Carlos,38,,normal,RSSSF
+2006-0118,Long An,Antonio Carlos,80,,normal,RSSSF
+2006-0118,Long An,Viêt Hùng,85,,normal,RSSSF
+2006-0120,Tiền Giang,Anh Duy,39,,normal,RSSSF
+2006-0120,Tiền Giang,Ferreira,59,,normal,RSSSF
+2006-0121,Hoàng Anh Gia Lai,Kiatisuk,57,,normal,RSSSF
+2006-0122,Sông Lam Nghệ An,Công Vinh,35,,normal,RSSSF
+2006-0122,Sông Lam Nghệ An,Oliveira,90,,normal,RSSSF
+2006-0122,Đà Nẵng,Almeida,21,,normal,RSSSF
+2006-0123,Hải Phòng,Tostao Kwashi,90,2,normal,RSSSF
+2006-0123,Hà Nội (1956),Phúc Lâm,15,,normal,RSSSF
+2006-0125,Bình Dương,Amaobi,54,,normal,RSSSF
+2006-0126,Thành phố Hồ Chí Minh,De Jesus,7,,normal,RSSSF
+2006-0126,Bình Định,Sarayoot,38,,normal,RSSSF
+2006-0127,Nam Định,Thanh Nguyên,81,,normal,RSSSF
+2006-0127,Long An,Carlos Henrique,44,,normal,RSSSF
+2006-0127,Long An,Antonio Carlos,62,,normal,RSSSF
+2006-0128,Khánh Hòa (1976),Mutafa Essuman,18,,normal,RSSSF
+2006-0128,Khánh Hòa (1976),Jonathan Quartey,78,,normal,RSSSF
+2006-0129,Tiền Giang,Van Hiêp,14,,normal,RSSSF
+2006-0129,Thành phố Hồ Chí Minh,Minh Trung,46,,normal,RSSSF
+2006-0130,Hoàng Anh Gia Lai,A Huynh,22,,normal,RSSSF
+2006-0130,Hoàng Anh Gia Lai,A Huynh,26,,normal,RSSSF
+2006-0130,Hoàng Anh Gia Lai,Kiatisuk,70,,normal,RSSSF
+2006-0130,Hà Nội (1956),Mbabazi,19,,normal,RSSSF
+2006-0130,Hà Nội (1956),Mauricio,39,,normal,RSSSF
+2006-0131,Hòa Phát Hà Nội,Da Silva,76,,normal,RSSSF
+2006-0132,Sông Lam Nghệ An,Công Vinh,20,,normal,RSSSF
+2006-0132,Sông Lam Nghệ An,Công Vinh,86,,normal,RSSSF
+2006-0132,Hải Phòng,Tostao Kwashi,84,,normal,RSSSF
+2006-0133,Thành phố Hồ Chí Minh,Minh Trung,47,,normal,RSSSF
+2006-0133,Thành phố Hồ Chí Minh,Elenido De Jesus,90,2,normal,RSSSF
+2006-0133,Long An,Minh Phuong,64,,normal,RSSSF
+2006-0135,Sông Lam Nghệ An,Oliveira,14,,normal,RSSSF
+2006-0135,Sông Lam Nghệ An,Valdinei,58,,normal,RSSSF
+2006-0135,Sông Lam Nghệ An,Huy Hoàng,76,,normal,RSSSF
+2006-0136,Hoàng Anh Gia Lai,A Huynh,23,,normal,RSSSF
+2006-0137,Hải Phòng,Julien,34,,normal,RSSSF
+2006-0137,Khánh Hòa (1976),Essuman,5,,normal,RSSSF
+2006-0137,Khánh Hòa (1976),Moutawakiloy,16,,normal,RSSSF
+2006-0137,Khánh Hòa (1976),Tan Tài,33,,normal,RSSSF
+2006-0138,Bình Dương,Amaobi,60,,normal,RSSSF
+2006-0146,Nam Định,Ngoc Linh,46,,normal,RSSSF
+2006-0146,Nam Định,Ngoc Linh,71,,normal,RSSSF
+2006-0146,Nam Định,Ngoc Linh,89,,normal,RSSSF
+2006-0146,Thành phố Hồ Chí Minh,Helio,14,,normal,RSSSF
+2006-0146,Thành phố Hồ Chí Minh,Helio,90,1,normal,RSSSF
+2006-0147,Hòa Phát Hà Nội,Santos,89,,normal,RSSSF
+2006-0147,Sông Lam Nghệ An,Oliveira,18,,normal,RSSSF
+2006-0147,Sông Lam Nghệ An,Công Vinh,54,,normal,RSSSF
+2006-0147,Sông Lam Nghệ An,Valdinei,87,,normal,RSSSF
+2006-0148,Bình Định,uc Cuong,74,,contra,RSSSF
+2006-0149,Bình Dương,Toledo,64,,normal,RSSSF
+2006-0149,Long An,Tài Em,11,,normal,RSSSF
+2006-0149,Long An,Tuan Phong,32,,normal,RSSSF
+2006-0150,Tiền Giang,Anh Thoai,22,,normal,RSSSF
+2006-0150,Tiền Giang,Pacheco,59,,normal,RSSSF
+2006-0151,Long An,Carlos Henrique,52,,normal,RSSSF
+2006-0151,Long An,Viet Thang,81,,normal,RSSSF
+2006-0151,Đà Nẵng,D.Silva,43,,normal,RSSSF
+2006-0152,Hoàng Anh Gia Lai,Kiatisuk,11,,normal,RSSSF
+2006-0152,Bình Dương,Anh Ðuc,43,,normal,RSSSF
+2006-0152,Bình Dương,Amaobi,55,,normal,RSSSF
+2006-0154,Khánh Hòa (1976),Jonathan Quartey,30,,normal,RSSSF
+2006-0154,Khánh Hòa (1976),Issifu Ansah,79,,normal,RSSSF
+2006-0154,Khánh Hòa (1976),Issifu Ansah,84,,normal,RSSSF
+2006-0154,Hòa Phát Hà Nội,Antonio F Padilha,9,,normal,RSSSF
+2006-0154,Hòa Phát Hà Nội,Antonio F Padilha,63,,normal,RSSSF
+2006-0155,Hà Nội (1956),Xuân Thành,5,,normal,RSSSF
+2006-0155,Hà Nội (1956),uc Tuan,18,,normal,RSSSF
+2006-0155,Hà Nội (1956),Mbabazi,38,,normal,RSSSF
+2006-0155,Hà Nội (1956),Viet Anh,84,,normal,RSSSF
+2006-0155,Thành phố Hồ Chí Minh,Da Silva,25,,normal,RSSSF
+2006-0155,Thành phố Hồ Chí Minh,De Jesus,40,,normal,RSSSF
+2006-0156,Sông Lam Nghệ An,Valdinei,38,,normal,RSSSF
+2006-0156,Sông Lam Nghệ An,Xuân Thang,70,,normal,RSSSF
+2006-0156,Bình Định,Viet Hoàng,5,,normal,RSSSF
+2006-0156,Bình Định,Sarayoot,86,,normal,RSSSF
+2007-0001,Hòa Phát Hà Nội,Hong Viet,90,3,normal,RSSSF
+2007-0002,Long An,Tostao,72,,normal,RSSSF
+2007-0003,Bình Dương,Huynh Quang Thanh,14,,normal,RSSSF
+2007-0004,Khánh Hòa (1976),Jonathan,3,,normal,RSSSF
+2007-0004,Thanh Hóa,Dong Huy Thai,45,,normal,RSSSF
+2007-0005,Đà Nẵng,De Emidio,66,,normal,RSSSF
+2007-0006,Nam Định,Harrison Eric,12,,normal,RSSSF
+2007-0006,Nam Định,Odibe Chukwunwike,15,,normal,RSSSF
+2007-0006,Sông Lam Nghệ An,Nguyen Van Vinh,59,,normal,RSSSF
+2007-0006,Sông Lam Nghệ An,Le Cong Vinh,61,,normal,RSSSF
+2007-0007,Hoàng Anh Gia Lai,Tran Duy Quang,49,,normal,RSSSF
+2007-0007,Hoàng Anh Gia Lai,Nguyen Minh Nghia,87,,normal,RSSSF
+2007-0008,Thanh Hóa,Do Trong Hai,6,,normal,RSSSF
+2007-0008,Đồng Tháp,Viatcheslav,45,,normal,RSSSF
+2007-0010,Nam Định,Muranda,87,,normal,RSSSF
+2007-0011,Sông Lam Nghệ An,Ngo Quang Truong,44,,normal,RSSSF
+2007-0011,Sông Lam Nghệ An,Valdiney,89,,normal,RSSSF
+2007-0011,Thành phố Hồ Chí Minh,Luu Ngoc Hung,80,,normal,RSSSF
+2007-0012,Bình Dương,Philani,57,,normal,RSSSF
+2007-0013,Hòa Phát Hà Nội,Williams Santos,43,,normal,RSSSF
+2007-0013,Bình Định,Le Kim Binh,66,,normal,RSSSF
+2007-0014,Long An,Nguyen Viet Thang,29,,normal,RSSSF
+2007-0014,Long An,Nguyen Minh Phuong,45,,normal,RSSSF
+2007-0014,Long An,Tshamala Kabanga,53,,normal,RSSSF
+2007-0014,Khánh Hòa (1976),Mustapha Essuman,34,,normal,RSSSF
+2007-0015,Nam Định,Trong Loc,73,,normal,RSSSF
+2007-0015,Hòa Phát Hà Nội,Anh Cuong,59,,normal,RSSSF
+2007-0018,Khánh Hòa (1976),Nouhoum,41,,normal,RSSSF
+2007-0018,Khánh Hòa (1976),Van Phong,86,,normal,RSSSF
+2007-0018,Đà Nẵng,Almeida,3,,normal,RSSSF
+2007-0019,Sông Lam Nghệ An,Le Cong Vinh,7,,normal,RSSSF
+2007-0019,Sông Lam Nghệ An,Nguyen Ngoc Anh,89,,normal,RSSSF
+2007-0019,Huế,Andrew Opara,47,,normal,RSSSF
+2007-0019,Huế,Le Do Thang,70,,normal,RSSSF
+2007-0019,Huế,Ho Viet Hai,88,,normal,RSSSF
+2007-0020,Hoàng Anh Gia Lai,Duy Quang,11,,normal,RSSSF
+2007-0020,Hoàng Anh Gia Lai,Tang Tuan,79,,normal,RSSSF
+2007-0021,Bình Định,Bruno,33,,normal,RSSSF
+2007-0021,Bình Định,Sarayoot,60,,normal,RSSSF
+2007-0022,Hà Nội (1956),Doan Thach Bao Hung,42,,normal,RSSSF
+2007-0022,Hà Nội (1956),Mbabazi,59,,normal,RSSSF
+2007-0022,Thanh Hóa,Hoang Dinh Tung,79,,normal,RSSSF
+2007-0022,Thanh Hóa,Kizito Lawrence,90,3,normal,RSSSF
+2007-0024,Đà Nẵng,Nguyen Luong Phuc,18,,normal,RSSSF
+2007-0025,Hoàng Anh Gia Lai,Dusit,80,,normal,RSSSF
+2007-0027,Bình Dương,Amaobi,2,,normal,RSSSF
+2007-0027,Bình Dương,Amaobi,76,,normal,RSSSF
+2007-0027,Bình Dương,Amaobi,83,,normal,RSSSF
+2007-0027,Bình Dương,Kesley,81,,normal,RSSSF
+2007-0027,Long An,Viet Thang,26,,normal,RSSSF
+2007-0027,Long An,Tshamala,51,,normal,RSSSF
+2007-0027,Long An,Tshamala,75,,normal,RSSSF
+2007-0028,Thành phố Hồ Chí Minh,De Jesus,54,,normal,RSSSF
+2007-0028,Thành phố Hồ Chí Minh,De Jesus,64,,normal,RSSSF
+2007-0030,Đồng Tháp,Minh Hung,2,,normal,RSSSF
+2007-0030,Đồng Tháp,Melnikov,24,,normal,RSSSF
+2007-0030,Đồng Tháp,Maxwel,90,4,normal,RSSSF
+2007-0030,Sông Lam Nghệ An,Valdiney,17,,normal,RSSSF
+2007-0030,Sông Lam Nghệ An,Valdiney,45,,normal,RSSSF
+2007-0030,Sông Lam Nghệ An,Cong Vinh,65,,normal,RSSSF
+2007-0031,Hà Nội (1956),Mbabazi,26,,normal,RSSSF
+2007-0032,Thành phố Hồ Chí Minh,D.Santos,43,,normal,RSSSF
+2007-0032,Thành phố Hồ Chí Minh,Helio D.S.Assis,88,,normal,RSSSF
+2007-0032,Bình Định,Duc Nhat,53,,contra,RSSSF
+2007-0032,Bình Định,Minh Minh,79,,normal,RSSSF
+2007-0033,Đà Nẵng,Thanh Thong,20,,normal,RSSSF
+2007-0033,Đà Nẵng,Almeida,34,,normal,RSSSF
+2007-0033,Đà Nẵng,Almeida,47,,normal,RSSSF
+2007-0033,Bình Dương,Philani,37,,normal,RSSSF
+2007-0034,Khánh Hòa (1976),N.Moutawakil,57,,normal,RSSSF
+2007-0034,Khánh Hòa (1976),N.Moutawakil,78,,normal,RSSSF
+2007-0034,Khánh Hòa (1976),Thien Hao,75,,normal,RSSSF
+2007-0035,Thanh Hóa,Wandwasi Rodgers,2,,normal,RSSSF
+2007-0036,Khánh Hòa (1976),Nguyen Ngoc Dieu,12,,normal,RSSSF
+2007-0036,Khánh Hòa (1976),Nouhoum,50,,normal,RSSSF
+2007-0036,Hòa Phát Hà Nội,Santos,33,,normal,RSSSF
+2007-0039,Hoàng Anh Gia Lai,Dusit,10,,normal,RSSSF
+2007-0039,Hoàng Anh Gia Lai,Sakda,72,,normal,RSSSF
+2007-0040,Nam Định,Ajoku,8,,normal,RSSSF
+2007-0040,Nam Định,Tran Trong Loc,75,,normal,RSSSF
+2007-0040,Nam Định,Duc Duong,85,,normal,RSSSF
+2007-0040,Nam Định,Ngoc Linh,90,3,normal,RSSSF
+2007-0040,Thành phố Hồ Chí Minh,Kleber,23,,normal,RSSSF
+2007-0041,Bình Định,Sarayoot,55,,normal,RSSSF
+2007-0041,Bình Định,Kim Binh,85,,normal,RSSSF
+2007-0042,Sông Lam Nghệ An,Valdiney,34,,normal,RSSSF
+2007-0042,Bình Dương,Van Linh,47,,normal,RSSSF
+2007-0042,Bình Dương,Diego,86,,normal,RSSSF
+2007-0042,Bình Dương,Anh Duc,90,2,normal,RSSSF
+2007-0043,Thành phố Hồ Chí Minh,E.De Jesus,80,,normal,RSSSF
+2007-0043,Thành phố Hồ Chí Minh,Ngu Chí Thang,90,,normal,RSSSF
+2007-0043,Hà Nội (1956),Benitez,71,,normal,RSSSF
+2007-0044,Huế,Andrew Opara,82,,normal,RSSSF
+2007-0044,Huế,Andrew Opara,88,,normal,RSSSF
+2007-0044,Huế,Anfe Ponxadaxi,85,,normal,RSSSF
+2007-0044,Nam Định,Trong Loc,18,,normal,RSSSF
+2007-0044,Nam Định,Trong Loc,49,,normal,RSSSF
+2007-0045,Thanh Hóa,Mai Tien Thanh,63,,normal,RSSSF
+2007-0046,Khánh Hòa (1976),Jonathan Quartey,29,,normal,RSSSF
+2007-0047,Bình Dương,Amaobi,70,,normal,RSSSF
+2007-0047,Bình Dương,Amaobi,82,,normal,RSSSF
+2007-0047,Hoàng Anh Gia Lai,Duy Quang,5,,normal,RSSSF
+2007-0048,Hòa Phát Hà Nội,Jucelio Silva,13,,normal,RSSSF
+2007-0048,Hòa Phát Hà Nội,William Santos,67,,normal,RSSSF
+2007-0048,Đồng Tháp,Bosango Albert,15,,normal,RSSSF
+2007-0048,Đồng Tháp,Duoc Em,59,,normal,RSSSF
+2007-0048,Đồng Tháp,Thanh Binh,7,,normal,RSSSF
+2007-0049,Đà Nẵng,Almeida De Emidio,34,,normal,RSSSF
+2007-0049,Đà Nẵng,Almeida De Emidio,61,,normal,RSSSF
+2007-0050,Bình Dương,Anh Duc,83,,normal,RSSSF
+2007-0050,Hòa Phát Hà Nội,D.Silva,43,,normal,RSSSF
+2007-0052,Hà Nội (1956),Thanh Luong,86,,normal,RSSSF
+2007-0052,Đà Nẵng,Van Mao,76,,normal,RSSSF
+2007-0053,Huế,Andrew Opara,50,,normal,RSSSF
+2007-0053,Thành phố Hồ Chí Minh,Chi Thang,83,,normal,RSSSF
+2007-0054,Nam Định,The Hieu,26,,normal,RSSSF
+2007-0054,Nam Định,Harrison Eric,57,,normal,RSSSF
+2007-0054,Khánh Hòa (1976),Jonathan Quartey,69,,normal,RSSSF
+2007-0055,Hoàng Anh Gia Lai,Sakda Joemdee,41,,normal,RSSSF
+2007-0055,Hoàng Anh Gia Lai,Minh Nghia,90,,normal,RSSSF
+2007-0055,Thanh Hóa,Thanh Tung,22,,normal,RSSSF
+2007-0055,Thanh Hóa,Xuan Hop,68,,normal,RSSSF
+2007-0056,Bình Định,Minh Minh,29,,normal,RSSSF
+2007-0056,Bình Định,Washington,74,,normal,RSSSF
+2007-0056,Đồng Tháp,Thanh Binh,26,,normal,RSSSF
+2007-0057,Thành phố Hồ Chí Minh,Ngoc Quang,46,,normal,RSSSF
+2007-0057,Thành phố Hồ Chí Minh,Elenildo De Jesus,75,,normal,RSSSF
+2007-0057,Thành phố Hồ Chí Minh,Elenildo De Jesus,80,,normal,RSSSF
+2007-0057,Khánh Hòa (1976),Jonathan Quartey,84,,normal,RSSSF
+2007-0059,Thanh Hóa,Huy Thai,50,,normal,RSSSF
+2007-0059,Thanh Hóa,Wanwasi Rodgers,68,,normal,RSSSF
+2007-0059,Hòa Phát Hà Nội,D.Silva,14,,normal,RSSSF
+2007-0060,Nam Định,Ngoc Linh,90,3,normal,RSSSF
+2007-0061,Hà Nội (1956),Mbabazi,76,,normal,RSSSF
+2007-0061,Hà Nội (1956),Huynh Diep,89,,normal,RSSSF
+2007-0061,Huế,Canh Lam,73,,normal,RSSSF
+2007-0062,Đà Nẵng,Almeida,29,,normal,RSSSF
+2007-0062,Đà Nẵng,Almeida,38,,normal,RSSSF
+2007-0062,Sông Lam Nghệ An,Cong Vinh,40,,normal,RSSSF
+2007-0062,Sông Lam Nghệ An,Cong Vinh,59,,normal,RSSSF
+2007-0063,Long An,Antonio Carlos,54,,normal,RSSSF
+2007-0063,Long An,Antonio Carlos,71,,normal,RSSSF
+2007-0063,Long An,Hoang Thuong,81,,normal,RSSSF
+2007-0064,Hòa Phát Hà Nội,Jucelio Silva,86,,normal,RSSSF
+2007-0064,Long An,Tshamala Kabanga,9,,normal,RSSSF
+2007-0064,Long An,Antonio Carlos,87,,normal,RSSSF
+2007-0065,Bình Dương,Kesley,8,,normal,RSSSF
+2007-0065,Bình Dương,Amaobi,28,,normal,RSSSF
+2007-0065,Bình Dương,Amaobi,37,,normal,RSSSF
+2007-0065,Nam Định,Trong Loc,47,,normal,RSSSF
+2007-0066,Thanh Hóa,Huy Thai,30,,normal,RSSSF
+2007-0066,Thanh Hóa,Thanh Loi,89,,contra,RSSSF
+2007-0066,Bình Định,Sarayoot,53,,normal,RSSSF
+2007-0068,Sông Lam Nghệ An,Cong Vinh,39,,normal,RSSSF
+2007-0068,Sông Lam Nghệ An,W.Oliveira,54,,normal,RSSSF
+2007-0068,Sông Lam Nghệ An,Van Vinh,71,,normal,RSSSF
+2007-0069,Hoàng Anh Gia Lai,Tang Tuan,90,2,normal,RSSSF
+2007-0071,Hà Nội (1956),Danh Minh,90,,normal,RSSSF
+2007-0072,Hoàng Anh Gia Lai,Minh Nghia,13,,normal,RSSSF
+2007-0072,Hoàng Anh Gia Lai,Dusit,44,,normal,RSSSF
+2007-0072,Sông Lam Nghệ An,Valdiney,56,,normal,RSSSF
+2007-0072,Sông Lam Nghệ An,Valdiney,69,,normal,RSSSF
+2007-0073,Huế,Canh Lam,78,,normal,RSSSF
+2007-0073,Đồng Tháp,Thanh Binh,81,,normal,RSSSF
+2007-0074,Bình Dương,Amaobi,34,,normal,RSSSF
+2007-0074,Bình Dương,Truong Giang,37,,normal,RSSSF
+2007-0074,Bình Dương,Kesley,50,,normal,RSSSF
+2007-0074,Thành phố Hồ Chí Minh,De Jesus,56,,normal,RSSSF
+2007-0076,Đà Nẵng,Luong Phuc,39,,normal,RSSSF
+2007-0076,Hòa Phát Hà Nội,Ngoc Tu,90,3,normal,RSSSF
+2007-0077,Bình Định,Bruno,40,,normal,RSSSF
+2007-0077,Bình Định,Sarayoot,65,,normal,RSSSF
+2007-0077,Long An,Tshamala Kabanga,21,,normal,RSSSF
+2007-0078,Sông Lam Nghệ An,W.Oliveira,42,,normal,RSSSF
+2007-0078,Hòa Phát Hà Nội,Padilha,43,,normal,RSSSF
+2007-0078,Hòa Phát Hà Nội,Santos,50,,normal,RSSSF
+2007-0079,Long An,Viet Thang,2,,normal,RSSSF
+2007-0079,Long An,Antonio Carlos,10,,normal,RSSSF
+2007-0079,Long An,Tshamala,84,,normal,RSSSF
+2007-0079,Nam Định,Ajoku Darlington,4,,normal,RSSSF
+2007-0079,Nam Định,Ajoku Darlington,90,1,normal,RSSSF
+2007-0080,Hà Nội (1956),Charles Mbabazi,28,,normal,RSSSF
+2007-0080,Hà Nội (1956),Benitez,71,,normal,RSSSF
+2007-0080,Hoàng Anh Gia Lai,Douhou Sey,9,,normal,RSSSF
+2007-0081,Bình Dương,Kesley,4,,normal,RSSSF
+2007-0081,Bình Dương,Kesley,65,,normal,RSSSF
+2007-0082,Bình Định,Thanh Phuong,36,,normal,RSSSF
+2007-0082,Bình Định,Kim Bình,78,,normal,RSSSF
+2007-0083,Thành phố Hồ Chí Minh,A Vy,15,,normal,RSSSF
+2007-0083,Thành phố Hồ Chí Minh,Helio,59,,normal,RSSSF
+2007-0084,Đồng Tháp,Thanh Binh,72,,normal,RSSSF
+2007-0084,Đồng Tháp,Van Nghia,79,,normal,RSSSF
+2007-0084,Khánh Hòa (1976),Van Phong,17,,normal,RSSSF
+2007-0086,Thanh Hóa,Thanh Dung,47,,normal,RSSSF
+2007-0087,Đồng Tháp,Viatcheslav Melnikov,79,,normal,RSSSF
+2007-0087,Đồng Tháp,Van Pho,90,1,normal,RSSSF
+2007-0087,Đồng Tháp,Maxwell,90,3,normal,RSSSF
+2007-0087,Hà Nội (1956),Benitez,1,,normal,RSSSF
+2007-0088,Hòa Phát Hà Nội,Das Silva,4,,normal,RSSSF
+2007-0089,Bình Dương,Anh Duc,54,,normal,RSSSF
+2007-0090,Sông Lam Nghệ An,Valdiney,89,,normal,RSSSF
+2007-0091,Long An,Antonio Carlos,27,,normal,RSSSF
+2007-0091,Long An,Antonio Carlos,42,,normal,RSSSF
+2007-0091,Thành phố Hồ Chí Minh,Antonio Carlos,23,,contra,RSSSF
+2007-0091,Thành phố Hồ Chí Minh,A Vi,60,,normal,RSSSF
+2007-0092,Hà Nội (1956),Truong Huynh Diep,66,,normal,RSSSF
+2007-0092,Hà Nội (1956),Truong Huynh Diep,76,,normal,RSSSF
+2007-0092,Hòa Phát Hà Nội,Vu Hong Viet,63,,normal,RSSSF
+2007-0092,Hòa Phát Hà Nội,Getave Anphonse,90,2,normal,RSSSF
+2007-0093,Thanh Hóa,Rogers,13,,normal,RSSSF
+2007-0093,Thanh Hóa,Tien Thanh,53,,normal,RSSSF
+2007-0093,Khánh Hòa (1976),Jonathan Quartey,39,,normal,RSSSF
+2007-0094,Huế,Do Thang,77,,normal,RSSSF
+2007-0094,Long An,Tshamala,30,,normal,RSSSF
+2007-0094,Long An,Tuan Phong,45,,normal,RSSSF
+2007-0094,Long An,Antonio Carlos,84,,normal,RSSSF
+2007-0094,Long An,Antonio Carlos,90,3,normal,RSSSF
+2007-0095,Bình Dương,Anh Duc,23,,normal,RSSSF
+2007-0095,Bình Dương,Anh Duc,79,,normal,RSSSF
+2007-0096,Hoàng Anh Gia Lai,A.Oliveira Filho,17,,normal,RSSSF
+2007-0096,Hoàng Anh Gia Lai,A.Oliveira Filho,90,1,normal,RSSSF
+2007-0096,Hoàng Anh Gia Lai,Thonglao,35,,normal,RSSSF
+2007-0096,Hoàng Anh Gia Lai,Tang Tuan,82,,normal,RSSSF
+2007-0096,Bình Định,Ngoc Bao,86,,normal,RSSSF
+2007-0097,Sông Lam Nghệ An,Rodrigo Toledo,41,,normal,RSSSF
+2007-0098,Thành phố Hồ Chí Minh,Minh Trung,77,,normal,RSSSF
+2007-0098,Đà Nẵng,Hong Minh,18,,normal,RSSSF
+2007-0098,Đà Nẵng,Almeida,86,,normal,RSSSF
+2007-0100,Đà Nẵng,Hong Minh,24,,normal,RSSSF
+2007-0100,Đà Nẵng,Quang Tuan,25,,normal,RSSSF
+2007-0100,Đà Nẵng,Almeida,44,,normal,RSSSF
+2007-0100,Đà Nẵng,Rogerio,87,,normal,RSSSF
+2007-0101,Hà Nội (1956),Mbabazi,21,,normal,RSSSF
+2007-0101,Bình Dương,Amaobi,7,,normal,RSSSF
+2007-0101,Bình Dương,Kesley,90,,normal,RSSSF
+2007-0102,Nam Định,Van Duyet,6,,normal,RSSSF
+2007-0102,Nam Định,Darlinton,71,,normal,RSSSF
+2007-0102,Hoàng Anh Gia Lai,A Huynh,10,,normal,RSSSF
+2007-0102,Hoàng Anh Gia Lai,Oliveira,34,,normal,RSSSF
+2007-0103,Thành phố Hồ Chí Minh,Nguyen Quang,66,,normal,RSSSF
+2007-0104,Bình Định,Sarayoot,27,,normal,RSSSF
+2007-0104,Bình Định,Sarayoot,45,,normal,RSSSF
+2007-0104,Bình Định,Bruno,62,,normal,RSSSF
+2007-0104,Hòa Phát Hà Nội,Da Silva,30,,normal,RSSSF
+2007-0104,Hòa Phát Hà Nội,Sy Cuong,85,,normal,RSSSF
+2007-0105,Khánh Hòa (1976),Van Giau,25,,contra,RSSSF
+2007-0105,Khánh Hòa (1976),Tan Tai,51,,normal,RSSSF
+2007-0105,Long An,Tai Em,28,,normal,RSSSF
+2007-0106,Bình Dương,Minh Duc,39,,normal,RSSSF
+2007-0106,Bình Dương,Amaobi,62,,normal,RSSSF
+2007-0106,Bình Dương,Kesley,90,2,normal,RSSSF
+2007-0106,Thanh Hóa,Tien Thanh,53,,normal,RSSSF
+2007-0107,Thành phố Hồ Chí Minh,Alenido De Jesus,4,,normal,RSSSF
+2007-0107,Thành phố Hồ Chí Minh,Kleber Santos,18,,normal,RSSSF
+2007-0107,Hoàng Anh Gia Lai,Thonglao,32,,normal,RSSSF
+2007-0107,Hoàng Anh Gia Lai,E.B.Quintanllha,53,,normal,RSSSF
+2007-0108,Nam Định,Ajoku Darlington,48,,normal,RSSSF
+2007-0108,Nam Định,Harrison Muranda,83,,normal,RSSSF
+2007-0109,Bình Định,Thanh Phuong,49,,normal,RSSSF
+2007-0109,Bình Định,Kim Binh,90,2,normal,RSSSF
+2007-0110,Long An,Tshamala,19,,normal,RSSSF
+2007-0110,Long An,Tshamala,53,,normal,RSSSF
+2007-0110,Đồng Tháp,Gnatenko,75,,normal,RSSSF
+2007-0110,Đồng Tháp,Bui Tan Truong,90,3,normal,RSSSF
+2007-0111,Khánh Hòa (1976),Emmanuel Bentil,30,,normal,RSSSF
+2007-0112,Huế,Canh Lam,68,,normal,RSSSF
+2007-0112,Sông Lam Nghệ An,Valdiney,57,,normal,RSSSF
+2007-0113,Hà Nội (1956),Mbabazi,34,,normal,RSSSF
+2007-0113,Hà Nội (1956),Benitez Ramon,61,,normal,RSSSF
+2007-0115,Hòa Phát Hà Nội,Nguyen Anh Cuong,6,,normal,RSSSF
+2007-0115,Hòa Phát Hà Nội,Jucelio Da Silva,80,,normal,RSSSF
+2007-0115,Thành phố Hồ Chí Minh,Ngu Chi Thang,27,,normal,RSSSF
+2007-0116,Nam Định,Ajoku Darlinton,16,,normal,RSSSF
+2007-0116,Nam Định,Ajoku Darlinton,88,,normal,RSSSF
+2007-0116,Nam Định,Harison Muranda,43,,normal,RSSSF
+2007-0116,Nam Định,Aniekan,47,,contra,RSSSF
+2007-0117,Hoàng Anh Gia Lai,A Huynh,28,,normal,RSSSF
+2007-0117,Hoàng Anh Gia Lai,Quintanlha,33,,normal,RSSSF
+2007-0117,Huế,Andrew Opara,35,,normal,RSSSF
+2007-0118,Khánh Hòa (1976),Jonathan Quartey,35,,normal,RSSSF
+2007-0118,Sông Lam Nghệ An,Valdiney,34,,normal,RSSSF
+2007-0118,Sông Lam Nghệ An,Le Cong Vinh,63,,normal,RSSSF
+2007-0119,Long An,Phan Van Giau,59,,normal,RSSSF
+2007-0119,Bình Dương,De Lima,21,,normal,RSSSF
+2009-0001,Thể Công-Viettel,Aloys Nyom Nyom,12,,normal,RSSSF
+2009-0001,Hà Nội,Vy Duc Anh,87,,normal,RSSSF
+2009-0002,Đà Nẵng,Almeida Jose De Emidio,10,,normal,RSSSF
+2009-0003,Thanh Hóa,William Olajide Ahmed,38,,normal,RSSSF
+2009-0003,Thanh Hóa,William Olajide Ahmed,48,,normal,RSSSF
+2009-0004,Đồng Tháp,Timothy Anjembe,49,,normal,RSSSF
+2009-0004,Đồng Tháp,Timothy Anjembe,65,,normal,RSSSF
+2009-0004,Đồng Tháp,Timothy Anjembe,77,,normal,RSSSF
+2009-0005,Bình Dương,Philani,14,,normal,RSSSF
+2009-0005,Bình Dương,Kesley Alves,73,,normal,RSSSF
+2009-0005,Bình Dương,Nguyen Duc Thien,90,2,normal,RSSSF
+2009-0006,Khánh Hòa (1976),Phan Van Giau,29,,contra,RSSSF
+2009-0006,Long An,Tshamala Kabanga,82,,normal,RSSSF
+2009-0007,Sông Lam Nghệ An,Pham Van Quyen,48,,normal,RSSSF
+2009-0008,Hà Nội,Le Cong Vinh,60,,normal,RSSSF
+2009-0009,Hải Phòng,Dong Duc Thang,52,,normal,RSSSF
+2009-0009,Hải Phòng,Leandro Oliveira,74,,normal,RSSSF
+2009-0009,Thể Công-Viettel,Nguyen Cong Huy,42,,normal,RSSSF
+2009-0010,Thành phố Hồ Chí Minh,Clayton Bezerra Leite,64,,normal,RSSSF
+2009-0011,Đồng Tháp,Timothy Anjembe,46,,normal,RSSSF
+2009-0012,Nam Định,Honest Amaobi,60,,normal,RSSSF
+2009-0013,Long An,Bolima Cedric Ousman,84,,normal,RSSSF
+2009-0013,Long An,Everton Eriel Rocha,88,,normal,RSSSF
+2009-0015,Thể Công-Viettel,Nguyen Ngoc Duy,52,,normal,RSSSF
+2009-0015,Thể Công-Viettel,Dao Xuan Thanh,80,,normal,RSSSF
+2009-0015,Thể Công-Viettel,Francois Endene,90,4,normal,RSSSF
+2009-0015,Bình Dương,Kesley Alves,69,,normal,RSSSF
+2009-0016,Nam Định,Mai Ngoc Quang,81,,contra,RSSSF
+2009-0016,Nam Định,Honest Amaobi,82,,normal,RSSSF
+2009-0017,Thanh Hóa,Rogelio Andermatten,3,,normal,RSSSF
+2009-0017,Thanh Hóa,William Olajide Ahmed,81,,normal,RSSSF
+2009-0017,Sông Lam Nghệ An,Nguyen Trong Hoang,5,,normal,RSSSF
+2009-0017,Sông Lam Nghệ An,Nguyen Ngoc Anh,22,,normal,RSSSF
+2009-0018,Navibank Sài Gòn,Lazaro,23,,normal,RSSSF
+2009-0019,Thành phố Hồ Chí Minh,Ngu Chi Thang,41,,normal,RSSSF
+2009-0019,Khánh Hòa (1976),Jonathan Quartey,38,,normal,RSSSF
+2009-0019,Khánh Hòa (1976),Jonathan Quartey,66,,normal,RSSSF
+2009-0019,Khánh Hòa (1976),Jonathan Quartey,77,,normal,RSSSF
+2009-0020,Hoàng Anh Gia Lai,Evaldo R.Goncalves,90,1,normal,RSSSF
+2009-0021,Long An,Bolima Cedric Ousman,76,,normal,RSSSF
+2009-0021,Long An,Phan Vai Tai Em,80,,normal,RSSSF
+2009-0021,Hà Nội,Cao Sy Cuong,45,,normal,RSSSF
+2009-0021,Hà Nội,Valdinei G. dos Santos,62,,normal,RSSSF
+2009-0022,Bình Dương,Robson De Lima,12,,normal,RSSSF
+2009-0022,Navibank Sài Gòn,Mota,20,,normal,RSSSF
+2009-0022,Navibank Sài Gòn,Lazaro,76,,normal,RSSSF
+2009-0023,Hà Nội,Laerte Junior,86,,normal,RSSSF
+2009-0024,Đà Nẵng,Vo Hoang Quang,86,,normal,RSSSF
+2009-0025,Hoàng Anh Gia Lai,Thonglao,33,,normal,RSSSF
+2009-0025,Hoàng Anh Gia Lai,Lee Nguyen,60,,normal,RSSSF
+2009-0025,Hoàng Anh Gia Lai,Evaldo R.Goncalves,90,3,normal,RSSSF
+2009-0025,Hải Phòng,Leandro Oliveira,15,,normal,RSSSF
+2009-0025,Hải Phòng,Nguyen Minh Duc,73,,normal,RSSSF
+2009-0026,Nam Định,Honest Amaobi,89,,normal,RSSSF
+2009-0026,Long An,Nguyen Van Khai,87,,normal,RSSSF
+2009-0027,Khánh Hòa (1976),Nguyen Quang Hai,47,,normal,RSSSF
+2009-0027,Khánh Hòa (1976),Jonathan Quartey,61,,normal,RSSSF
+2009-0028,Sông Lam Nghệ An,Nguyen Ngoc Anh,66,,normal,RSSSF
+2009-0028,Thể Công-Viettel,Aloys Nyom Nyom,75,,normal,RSSSF
+2009-0029,Hoàng Anh Gia Lai,Phan Thanh Binh,54,,normal,RSSSF
+2009-0029,Hoàng Anh Gia Lai,Datsakorn Thonglao,56,,normal,RSSSF
+2009-0030,Đà Nẵng,Merlo Gaston,16,,normal,RSSSF
+2009-0030,Đà Nẵng,Merlo Gaston,26,,normal,RSSSF
+2009-0030,Đà Nẵng,Almeida Jose De Emidio,72,,normal,RSSSF
+2009-0030,Đà Nẵng,Almeida Jose De Emidio,84,,normal,RSSSF
+2009-0030,Đà Nẵng,Rafael Marques,86,,normal,RSSSF
+2009-0030,Navibank Sài Gòn,Lazaro,35,,normal,RSSSF
+2009-0030,Navibank Sài Gòn,Lazaro,90,,normal,RSSSF
+2009-0031,Đồng Tháp,Nguyen Minh Phuong,26,,normal,RSSSF
+2009-0031,Long An,Timothy Anjembe,89,,normal,RSSSF
+2009-0032,Nam Định,Le Ngoc Lung,73,,normal,RSSSF
+2009-0033,Khánh Hòa (1976),Nasiru Abdullahi,61,,normal,RSSSF
+2009-0033,Thanh Hóa,Egbo Osita,85,,normal,RSSSF
+2009-0034,Sông Lam Nghệ An,Nguyen Huy Hoang,72,,normal,RSSSF
+2009-0034,Thành phố Hồ Chí Minh,Marcio J.D. Reis,58,,normal,RSSSF
+2009-0035,Thể Công-Viettel,Rafael Olivera,72,,normal,RSSSF
+2009-0037,Hoàng Anh Gia Lai,Doan Van Sakda,25,,normal,RSSSF
+2009-0037,Sông Lam Nghệ An,Doan Van Nirut,74,,contra,RSSSF
+2009-0038,Đà Nẵng,Almeida Jose De Emidio,15,,normal,RSSSF
+2009-0038,Đà Nẵng,Almeida Jose De Emidio,62,,normal,RSSSF
+2009-0038,Đà Nẵng,Almeida Jose De Emidio,75,,normal,RSSSF
+2009-0038,Đà Nẵng,Merlo Gaston,22,,normal,RSSSF
+2009-0038,Đà Nẵng,Phan Thanh Hung,88,,normal,RSSSF
+2009-0039,Thành phố Hồ Chí Minh,Dang Ngoc Tung,29,,normal,RSSSF
+2009-0039,Thành phố Hồ Chí Minh,Huynh Ngoc Quang,40,,normal,RSSSF
+2009-0039,Hà Nội,Le Cong Vinh,89,,normal,RSSSF
+2009-0040,Long An,Nguyen Viet Thang,46,,normal,RSSSF
+2009-0040,Long An,Nguyen Viet Thang,49,,normal,RSSSF
+2009-0040,Bình Dương,Philani,56,,normal,RSSSF
+2009-0040,Bình Dương,Philani,59,,normal,RSSSF
+2009-0041,Navibank Sài Gòn,Lazaro,12,,normal,RSSSF
+2009-0041,Navibank Sài Gòn,Lazaro,25,,normal,RSSSF
+2009-0041,Navibank Sài Gòn,Mota,39,,normal,RSSSF
+2009-0041,Nam Định,Honest Amaobi,87,,normal,RSSSF
+2009-0041,Nam Định,Philip Okoro,90,2,normal,RSSSF
+2009-0042,Bình Dương,Nguyen Vu Phong,49,,normal,RSSSF
+2009-0042,Bình Dương,Nguyen Duc Thien,82,,normal,RSSSF
+2009-0043,Hải Phòng,Elenildo de Jesus,48,,normal,RSSSF
+2009-0043,Hải Phòng,Dang Van Robert,90,1,normal,RSSSF
+2009-0043,Thanh Hóa,Hoang Dinh Tung,11,,normal,RSSSF
+2009-0044,Thể Công-Viettel,Robert Nista,51,,normal,RSSSF
+2009-0044,Thể Công-Viettel,Aloys Nyom Nyom,63,,normal,RSSSF
+2009-0044,Thể Công-Viettel,Francois Endene,81,,normal,RSSSF
+2009-0044,Thành phố Hồ Chí Minh,Luong Trung Tuan,78,,normal,RSSSF
+2009-0045,Đồng Tháp,Samson Kayode Olaleye,29,,normal,RSSSF
+2009-0045,Đồng Tháp,Aniekan,58,,normal,RSSSF
+2009-0045,Đồng Tháp,Timothy Anjembe,90,2,normal,RSSSF
+2009-0045,Hà Nội,Cao Sy Cuong,30,,normal,RSSSF
+2009-0046,Khánh Hòa (1976),Le Tan Tai,12,,normal,RSSSF
+2009-0047,Long An,Tshamala Kabanga,11,,normal,RSSSF
+2009-0047,Đà Nẵng,Merlo Gaston,6,,normal,RSSSF
+2009-0047,Đà Nẵng,Rafael Marques,85,,normal,RSSSF
+2009-0048,Navibank Sài Gòn,Lazaro,9,,normal,RSSSF
+2009-0048,Navibank Sài Gòn,Moses,51,,normal,RSSSF
+2009-0048,Hoàng Anh Gia Lai,A. Huynh,75,,normal,RSSSF
+2009-0049,Bình Dương,Fabiano,53,,normal,RSSSF
+2009-0049,Bình Dương,Nguyen Hoang Vuong,70,,normal,RSSSF
+2009-0049,Hải Phòng,Leandro Oliveira,58,,normal,RSSSF
+2009-0050,Hà Nội,Le Cong Vinh,22,,normal,RSSSF
+2009-0050,Hà Nội,Cao Sy Cuong,42,,normal,RSSSF
+2009-0050,Nam Định,Le Ngoc Lung,27,,normal,RSSSF
+2009-0051,Đà Nẵng,Almeida Jose De Emidio,1,,normal,RSSSF
+2009-0051,Bình Dương,Nguyen Hoang Vuong,27,,normal,RSSSF
+2009-0052,Thanh Hóa,Hoang Dinh Tung,59,,normal,RSSSF
+2009-0052,Long An,Tshamala Kabanga,82,,normal,RSSSF
+2009-0053,Thành phố Hồ Chí Minh,Hunyh Ngoc Quang,46,,normal,RSSSF
+2009-0054,Đồng Tháp,Aniekan Okon,3,,normal,RSSSF
+2009-0054,Đồng Tháp,Samson Kayode Olaleye,19,,normal,RSSSF
+2009-0054,Đồng Tháp,Timothy Anjembe,27,,normal,RSSSF
+2009-0054,Đồng Tháp,Timothy Anjembe,29,,normal,RSSSF
+2009-0054,Đồng Tháp,Vu Anh Tuan,87,,normal,RSSSF
+2009-0055,Khánh Hòa (1976),Mustapha Essuman,8,,normal,RSSSF
+2009-0056,Sông Lam Nghệ An,Tran Dinh Dong,86,,normal,RSSSF
+2009-0058,Navibank Sài Gòn,Lazaro,87,,normal,RSSSF
+2009-0059,Đà Nẵng,Almeida Jose De Emidio,90,3,normal,RSSSF
+2009-0060,Thanh Hóa,Alejandro Insaurrale,7,,normal,RSSSF
+2009-0060,Thanh Hóa,Rogelio Andermatten,27,,normal,RSSSF
+2009-0060,Thể Công-Viettel,Rafael Olivera,2,,normal,RSSSF
+2009-0061,Thành phố Hồ Chí Minh,Clayton Bezerra Leite,11,,normal,RSSSF
+2009-0061,Hải Phòng,Nguyen Viet Kim Long,41,,contra,RSSSF
+2009-0061,Hải Phòng,Nguyen Ngoc Thanh,90,2,normal,RSSSF
+2009-0062,Long An,Nguyen Viet Thang,66,,normal,RSSSF
+2009-0062,Long An,Antonio Carlos,90,2,normal,RSSSF
+2009-0063,Sông Lam Nghệ An,Diego Fabian,12,,normal,RSSSF
+2009-0063,Sông Lam Nghệ An,Nguyen Trong Hiang,18,,normal,RSSSF
+2009-0063,Nam Định,Philip Okoro,56,,normal,RSSSF
