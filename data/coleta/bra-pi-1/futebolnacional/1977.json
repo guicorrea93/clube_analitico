@@ -1,0 +1,913 @@
+{
+ "jogos_registrados": "100",
+ "jogos_com_resultado": "100",
+ "gols": "302",
+ "completude": "55.70",
+ "artilheiro": "Sima (River) 33 gols",
+ "observacoes": "River campeão e Flamengo vice-campeão",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-06",
+   "mandante": "Comercial",
+   "placar": "4-3",
+   "visitante": "Flamengo",
+   "code": "8CFC19FD6E63B5B5A28958BBA572E73E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-06",
+   "mandante": "River",
+   "placar": "3-2",
+   "visitante": "Piauí",
+   "code": "823AE4807CEF5DB13E73B5FFDC0753DD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-06",
+   "mandante": "Parnaíba",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "B03FBEF2AC9886644D3568E09016D26D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-06",
+   "mandante": "Picos",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "code": "993C118B3EECA8620E5ACCA01E4EB17D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-10",
+   "mandante": "Flamengo",
+   "placar": "5-0",
+   "visitante": "Picos",
+   "code": "A62A77EF39A4699957085EDAFF751152",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-13",
+   "mandante": "Picos",
+   "placar": "1-3",
+   "visitante": "River",
+   "code": "26BC96725DB7C2994315E80261880AB9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-13",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "D1DFAFF3FA65C526520F2C4AA71BF34B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-13",
+   "mandante": "Parnaíba",
+   "placar": "2-5",
+   "visitante": "Piauí",
+   "code": "B2E01B3548A9DFD8271522CA8003D9DC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-13",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "code": "42F11784DA9E7D2FD2D6337DED74B47F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-16",
+   "mandante": "River",
+   "placar": "3-1",
+   "visitante": "Parnaíba",
+   "code": "88A609EB44357A665D39E60FCB36BE9F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-20",
+   "mandante": "Piauí",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "code": "4CB5ABD0FF1A0C5C30A28F7D1CFC58F7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-20",
+   "mandante": "Picos",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "6BD9C7E64B7AB90308665806E85ECC41",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-20",
+   "mandante": "Parnaíba",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "20859343C3D399449B717C4E45E1BB7E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-23",
+   "mandante": "Piauí",
+   "placar": "1-1",
+   "visitante": "Comercial",
+   "code": "D8CEA633AEF94459D21450382311A56D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-27",
+   "mandante": "Picos",
+   "placar": "3-1",
+   "visitante": "Piauí",
+   "code": "CE8BC4F98E48CEC7BACD42A28EFB55EB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-27",
+   "mandante": "Parnaíba",
+   "placar": "4-0",
+   "visitante": "Fluminense",
+   "code": "0DDD729B3648D97B57D82D560A4873DE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-27",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "C37B3132D38B3DB72A5F62058291B028",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-27",
+   "mandante": "Comercial",
+   "placar": "0-3",
+   "visitante": "River",
+   "code": "83E5A93B1979E9BB637AB6D24E41556E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-03-30",
+   "mandante": "River",
+   "placar": "5-1",
+   "visitante": "Fluminense",
+   "code": "DCB047C2B1314D0A573FC45B1B72AEB5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-04-03",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "ADC7139AAF80F3ED096D00CCBD392958",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-04-03",
+   "mandante": "Comercial",
+   "placar": "2-3",
+   "visitante": "Parnaíba",
+   "code": "AAC7ABF98DBF172FA50C6679C9BE7458",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-04-06",
+   "mandante": "Flamengo",
+   "placar": "3-1",
+   "visitante": "Piauí",
+   "code": "4680B02311BEB5993CEF9B3153BF8486",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-04-10",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "River",
+   "code": "86D60484671B478BCD8BAA58D13F05D3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-04-10",
+   "mandante": "Comercial",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "code": "FA19243875BD22A942CBC42A5F9C8266",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-04-10",
+   "mandante": "Parnaíba",
+   "placar": "2-1",
+   "visitante": "Picos",
+   "code": "30D2627061A85BF85B37C8D7E53443A9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-04-13",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Piauí",
+   "code": "749E2589F0EAB558AEA15F9B6818DBC5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-04-17",
+   "mandante": "Picos",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "code": "A67D6EE2F2519EB3F40709C163978B68",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1977-04-17",
+   "mandante": "Botafogo",
+   "placar": "3-0",
+   "visitante": "Fluminense",
+   "code": "AE8924F30DFAA479BD52715C2615D6B6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1977-04-21",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "River",
+   "code": "91142550197146E0AAE9B29600D7F4A0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1977-04-21",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "code": "D101B53A8CD15D29F942CA796BFA311B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1977-04-24",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "A212610E9239EEE284B101615103C001",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1977-04-27",
+   "mandante": "Botafogo",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "A6E3113D865274F6A3E227F83AB8D8DA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-08",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "Fluminense",
+   "code": "4F536CD441217B61FFA1124C061B82C4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-08",
+   "mandante": "Picos",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "85C50CB0827A7CA379BA69CBB2CA6CC6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-08",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "Piauí",
+   "code": "F1F2B5241C4363BC0B4FCCEFA163CD71",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-08",
+   "mandante": "Parnaíba",
+   "placar": "1-3",
+   "visitante": "River",
+   "code": "61FE0CDE3F48DC231F43F150D5959084",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-11",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Comercial",
+   "code": "D69F95DBE98E14C20454A5882237F7A7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-11",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "B53A5128C169117F704A83E167B070D9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-15",
+   "mandante": "Piauí",
+   "placar": "3-0",
+   "visitante": "Parnaíba",
+   "code": "1E891300EADB26E628E55FB2AC7AE807",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-15",
+   "mandante": "River",
+   "placar": "7-0",
+   "visitante": "Picos",
+   "code": "278718E77A38EF41D6A2273A9E0FC735",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-18",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Comercial",
+   "code": "0BE9B8B1624C181EA067C12CD136C849",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-18",
+   "mandante": "Piauí",
+   "placar": "3-1",
+   "visitante": "River",
+   "code": "76A4152C4AB64670A0FDA38466144C1B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-22",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Piauí",
+   "code": "699B83D09EE8E039D75286001F745ABA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-22",
+   "mandante": "Flamengo",
+   "placar": "4-0",
+   "visitante": "Fluminense",
+   "code": "D243819BDB2B3AC7882AE1BB453C8458",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-22",
+   "mandante": "Parnaíba",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "75CBB6330C31159FDD25A55D128DEA74",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-25",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Picos",
+   "code": "779BA514D8E186B9BFD21C19FD632E2C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-25",
+   "mandante": "Flamengo",
+   "placar": "4-0",
+   "visitante": "Parnaíba",
+   "code": "2B5AAE383CC69EA9ACC8C0BD675DF9EF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-29",
+   "mandante": "River",
+   "placar": "4-0",
+   "visitante": "Fluminense",
+   "code": "3CFD83B3D172DCB553A985746A294FFD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-29",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "FB3B37F2C6116BE31117F54E35734F73",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-05-29",
+   "mandante": "Comercial",
+   "placar": "3-2",
+   "visitante": "Picos",
+   "code": "6F39713D6B1F0A95EE0669BB965EC0F9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-06-01",
+   "mandante": "Fluminense",
+   "placar": "1-6",
+   "visitante": "Picos",
+   "code": "A616E65303FE0732F84B50CDEFD802F6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-06-01",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "46DE38C21C26AE17684236E561EF4A27",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-06-05",
+   "mandante": "Picos",
+   "placar": "2-2",
+   "visitante": "Parnaíba",
+   "code": "8439D63E291A531BA4CD850120226CAE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-06-09",
+   "mandante": "Piauí",
+   "placar": "1-4",
+   "visitante": "Picos",
+   "code": "2DDA2501D42F58867AB7928C79FDEC21",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-06-11",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "C6D2204093FAD160776664EBFEC69C66",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-06-12",
+   "mandante": "Parnaíba",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "code": "B1038740844D49138323D96F69C89F1B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-06-15",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "5AA2E1826AF7F7BAFA2A01E35BBCB675",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-06-15",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Parnaíba",
+   "code": "7A1A3E1EC969F8F6BA8590FC9E7AAF18",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-06-19",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "89E37460F7C6D69810D27173CDB7F9CC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1977-06-19",
+   "mandante": "River",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "code": "343588909C93CFE2F7E448B3C19CE122",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1977-06-25",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "A61B810EE1760F0A73F0AC2E706928A5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1977-06-25",
+   "mandante": "River",
+   "placar": "4-1",
+   "visitante": "Picos",
+   "code": "78A549BCF48CE49005B601426F60D333",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1977-06-29",
+   "mandante": "River",
+   "placar": "3-3",
+   "visitante": "Flamengo",
+   "code": "050683CFEE4EAFFD389C951CB2A6ABA2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1977-07-03",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "River",
+   "code": "BA48D9831F7AB1FB10F376E516A99D4F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1977-07-10",
+   "mandante": "River",
+   "placar": "3-2",
+   "visitante": "Flamengo",
+   "code": "EA3ECD2E56A79D4FCA25AC23371530C9",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-17",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "8FD802C251596A417BF942E8ED15D248",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-17",
+   "mandante": "Picos",
+   "placar": "1-0",
+   "visitante": "River",
+   "code": "50AA0F7EA38A325F83D4159AAD0AFA8A",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-17",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "code": "0CC4CDFB0D716CD77F1B8ED339239538",
+   "nota": "[Botafogo ganhou os pontos da partida]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-17",
+   "mandante": "Parnaíba",
+   "placar": "4-1",
+   "visitante": "Piauí",
+   "code": "FFDDB015535DA6CFEF166A882FA000DA",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-20",
+   "mandante": "River",
+   "placar": "3-0",
+   "visitante": "Parnaíba",
+   "code": "BBFD1527869162890C5F525287C81FFD",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-24",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "E212439DAC1691D846B1C4BF6DB5367D",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-24",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "code": "50CAD29BEDFB35F17D48572498B993C3",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-24",
+   "mandante": "Picos",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "4900A5B204AC9D10DAEA02E55C953AB6",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-24",
+   "mandante": "Parnaíba",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "E13171B9DDC6547723979F16B8320A82",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-27",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Picos",
+   "code": "3167CC4E535BCFB56271B24B17F74274",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-31",
+   "mandante": "Piauí",
+   "placar": "3-2",
+   "visitante": "Comercial",
+   "code": "00812B482D394C976FE7D7A1EB13E957",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-31",
+   "mandante": "Parnaíba",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "D5A8F733BD3BAB9A5E1FCBE47D9973A8",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-07-31",
+   "mandante": "Picos",
+   "placar": "4-0",
+   "visitante": "Fluminense",
+   "code": "FCDD39ED56647A1679DE1DC1258FF657",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-03",
+   "mandante": "River",
+   "placar": "4-1",
+   "visitante": "Botafogo",
+   "code": "FA30B89A9F9ECD01588AE211AD8AFE05",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-07",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "0E9318CD04807C5CA1FE5498C217C5B1",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-07",
+   "mandante": "Comercial",
+   "placar": "3-3",
+   "visitante": "Botafogo",
+   "code": "92EB8023DF2D0FC02A3A6114300FCC22",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-07",
+   "mandante": "Parnaíba",
+   "placar": "1-0",
+   "visitante": "Picos",
+   "code": "8ED6C6DACB84AE75F01439CA5F62D31C",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-10",
+   "mandante": "Flamengo",
+   "placar": "4-1",
+   "visitante": "Fluminense",
+   "code": "2653DA46202D100CB9DF43A06634CDBB",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-14",
+   "mandante": "Piauí",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "code": "61E0CC7927CE0246DE49E435A070BD5A",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-14",
+   "mandante": "Picos",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "FD8ABAA393557735031F7FAC6C98DC6F",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-17",
+   "mandante": "River",
+   "placar": "9-2",
+   "visitante": "Fluminense",
+   "code": "870C101C3D0C82623B218D2EFE26FF7E",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-21",
+   "mandante": "Piauí",
+   "placar": "3-2",
+   "visitante": "Fluminense",
+   "code": "EFF77DB9D07C10C1DA4622D3A0DE2FC8",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-21",
+   "mandante": "Comercial",
+   "placar": "0-2",
+   "visitante": "Parnaíba",
+   "code": "9438242B4B3D832F1D938AEB20952A47",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-24",
+   "mandante": "Piauí",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "921D85060C57DBB8E7C822D544A679ED",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-28",
+   "mandante": "Flamengo",
+   "placar": "4-1",
+   "visitante": "Botafogo",
+   "code": "D17EDF53184F61C1C588DD47FE9606C7",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-28",
+   "mandante": "Comercial",
+   "placar": "0-5",
+   "visitante": "River",
+   "code": "1C01B063002B766F894B53816F3B40EE",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-28",
+   "mandante": "Picos",
+   "placar": "0-1",
+   "visitante": "Piauí",
+   "code": "86A763718CE46E539337263F113CE37C",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1977-08-28",
+   "mandante": "Parnaíba",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "code": "C279D129F0F2B10CB12D8296DEF97546",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Semifinal",
+   "data": "1977-08-31",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Piauí",
+   "code": "799153AF0E32D318F0783B7873D3647C",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Semifinal",
+   "data": "1977-08-31",
+   "mandante": "River",
+   "placar": "5-1",
+   "visitante": "Parnaíba",
+   "code": "05B82EB354BDB69EFDB9F2A8CE300917",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Final",
+   "data": "1977-09-04",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "DA054EDE4F3C8E69701855B9800A230E",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Final",
+   "data": "1977-09-07",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "River",
+   "code": "B2702029893B35FB8EAE290E553768B0",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1977-09-18",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "16AEBFFDA1A6D769FCCC7AD1C5DC5293",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1977-09-25",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "4CCE5B4D74ADFA3EA542E31663C1F254",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1977-10-02",
+   "mandante": "River",
+   "placar": "3-2",
+   "visitante": "Flamengo",
+   "code": "E96DAFD419524D37B6A81413966A8C56",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=005AFA3D5F29A89664A09D3C968983A7&lang=pt-br",
+ "campeao": "River",
+ "vice": "Flamengo"
+}

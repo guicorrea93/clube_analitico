@@ -1,0 +1,355 @@
+{
+ "jogos_registrados": "38",
+ "jogos_com_resultado": "38",
+ "gols": "94",
+ "completude": "79.22",
+ "artilheiro": "Lucas Reis (Altos) 5 gols",
+ "observacoes": "Piauí campeão e Fluminense vice-campeão 4 de Julho e River foram rebaixados. Os semifinalistas são os 4 com maiores pontos nas duas primeiras fases.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-11",
+   "mandante": "4 de Julho",
+   "placar": "3-4",
+   "visitante": "Piauí",
+   "code": "E950AC5488DBDD4AE4EA5EE676239F49",
+   "nota": "[Kakim (2) 42, 90+27, Aluizio 90+23 | Adílio (2) 55, 90+20, Felipe Alves 62, Nascimento 90+32] [A partida chegou a ser interrompida em função de um ataque de abelhas]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-11",
+   "mandante": "Atlético Piauiense",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "F8FC5C90129F002AF03397DA2C5B66F8",
+   "nota": "[Júlio Ferrari 43, Thiaguinho 64 | Kauê 54]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-12",
+   "mandante": "Altos",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "code": "2208BA97CDD9893FAC9DA09D04E0752D",
+   "nota": "[Lucas Reis 13]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-12",
+   "mandante": "Parnahyba",
+   "placar": "2-1",
+   "visitante": "Oeirense",
+   "code": "1B7460F5F33D46786BB20AD87FEB2FEA",
+   "nota": "[Amilton 25 (contra), Emílio 59 | Emílio 80 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-18",
+   "mandante": "River",
+   "placar": "0-3",
+   "visitante": "Altos",
+   "code": "A6435F891463424D0CC3DFC7F9678162",
+   "nota": "[Lucas Reis (2) 22, 45, Marcos Antônio 38]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-19",
+   "mandante": "Oeirense",
+   "placar": "1-1",
+   "visitante": "4 de Julho",
+   "code": "9CA865A2DF77C65CFE318FE741C51EC9",
+   "nota": "[Caio Cezar 16 | Aluizio 75]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-19",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Atlético Piauiense",
+   "code": "C59B38F31AFA949C68F5E3853C99F0E1",
+   "nota": "[João Sala 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-20",
+   "mandante": "Piauí",
+   "placar": "0-2",
+   "visitante": "Parnahyba",
+   "code": "D890682FE28BAAA3FBC37AFF56E77871",
+   "nota": "[Rafael 45+3, Eric 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-25",
+   "mandante": "Fluminense",
+   "placar": "4-1",
+   "visitante": "River",
+   "code": "F1233F8A966AEBA18D9BCE94029C54B8",
+   "nota": "[Fatel (2) 37, 45+2, Gabriel Vieira (2) 65, 79 | Vinicius Balotelli 58]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-26",
+   "mandante": "Oeirense",
+   "placar": "0-1",
+   "visitante": "Piauí",
+   "code": "FCA014E91B995C8904A3E2BA6546ED06",
+   "nota": "[Luan 46]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-26",
+   "mandante": "Parnahyba",
+   "placar": "0-1",
+   "visitante": "4 de Julho",
+   "code": "FC72584FFF8A1D15A5F3861D6A0BDE06",
+   "nota": "[Lucas Pepeo 49]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-27",
+   "mandante": "Altos",
+   "placar": "1-1",
+   "visitante": "Atlético Piauiense",
+   "code": "6D40F1EA04823EC1DBC38684BF1CB137",
+   "nota": "[Cleiton 87 | Esquerdinha 26]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-31",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Altos",
+   "code": "CD01FA8BEFF538ED28017A01B8B90674",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-01",
+   "mandante": "Piauí",
+   "placar": "1-1",
+   "visitante": "4 de Julho",
+   "code": "344569DCECFE4ED29A66AF4F2C1D03F7",
+   "nota": "[Zizu 40 | Lucas Pepeo 75]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-02",
+   "mandante": "Oeirense",
+   "placar": "1-1",
+   "visitante": "Parnahyba",
+   "code": "8B300E129378334A38C4F67E3CB2BB7B",
+   "nota": "[Rhuann 17 | Emílio 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-03",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Atlético Piauiense",
+   "code": "3A95F0E87BBAA34A7248F2B925BE5A7E",
+   "nota": "[Dija Baiano 11 | Rogério 46]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-08",
+   "mandante": "Altos",
+   "placar": "1-0",
+   "visitante": "River",
+   "code": "44F4DDFE981F19FECA590820B6F5C70D",
+   "nota": "[Leandro Amorim 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "4 de Julho",
+   "placar": "1-2",
+   "visitante": "Oeirense",
+   "code": "E1834618BB82989924BD161D81D82751",
+   "nota": "[Juniel 90+3 | Caio Cézar 48, João Paulo 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Parnahyba",
+   "placar": "0-1",
+   "visitante": "Piauí",
+   "code": "9070A69BA5EB0424A188C1FD0BCEF0C5",
+   "nota": "[Mateusão 21]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Atlético Piauiense",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "code": "FEBC741FB766BE2BA6B5612AB5A180A3",
+   "nota": "[Christianno 81 | Romário 45+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-14",
+   "mandante": "Atlético Piauiense",
+   "placar": "2-2",
+   "visitante": "Altos",
+   "code": "035FA3532034F58174D65789CE45370E",
+   "nota": "[Junior Mandacaru 33, Weslley Smith 61 | Felipe Sales (2) 65, 90+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "Piauí",
+   "placar": "0-0",
+   "visitante": "Oeirense",
+   "code": "AE653C8BE5BF0792C8EDB6D8E20AD835",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-16",
+   "mandante": "4 de Julho",
+   "placar": "2-4",
+   "visitante": "Parnahyba",
+   "code": "806268057D0F6BA29A1FBE27D0FC15A7",
+   "nota": "[Ruan 21, Kakim 79 | Emílio 18, Leandro Sobral 43, Michael (2) 64, 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-17",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "code": "4F222884A9695C9065D7C35BE54C2C3A",
+   "nota": "[Kieza 58 | David 30]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de Final",
+   "data": "2025-02-22",
+   "mandante": "Oeirense",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "code": "2DDF6EEA30E8EC5588FD66E849EC8D9C",
+   "nota": "[Veraldo 90+7]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de Final",
+   "data": "2025-02-22",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "9B98E4F37402CE1C2B912CAF5CE0583A",
+   "nota": "[Waldir 50]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de Final",
+   "data": "2025-02-22",
+   "mandante": "4 de Julho",
+   "placar": "1-0",
+   "visitante": "Altos",
+   "code": "9AB3CDF19256F8BCE2ED453261F59657",
+   "nota": "[Coutinho 73]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de Final",
+   "data": "2025-02-23",
+   "mandante": "Atlético Piauiense",
+   "placar": "1-2",
+   "visitante": "Parnahyba",
+   "code": "2BF67B2E5DF9968EB987845E6FFFD0AD",
+   "nota": "[Adílson Bahia 90+9 | Athyrson 35, Vitão 90]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de Final",
+   "data": "2025-02-28",
+   "mandante": "Fluminense",
+   "placar": "1-3",
+   "visitante": "Oeirense",
+   "code": "371BF28392E852F7F22497CF9C8C3AC5",
+   "nota": "[Rhuan Wallace 45+1 | Rhuann 73, Amilton 85, João Paulo 90]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de Final",
+   "data": "2025-03-01",
+   "mandante": "Piauí",
+   "placar": "2-0",
+   "visitante": "River",
+   "code": "7B1509D3785004975EE6FF094078163F",
+   "nota": "[Caique 61, Mateusão 79]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de Final",
+   "data": "2025-03-02",
+   "mandante": "Parnahyba",
+   "placar": "1-3",
+   "visitante": "Atlético Piauiense",
+   "code": "B064A8CD871D262361C24A67B77A0608",
+   "nota": "[Dedeco 54 | Junior Mandacaru (2) 29, 48, Flávio 46 (contra)]"
+  },
+  {
+   "fase": "2ª Fase - Quartas de Final",
+   "data": "2025-03-02",
+   "mandante": "Altos",
+   "placar": "4-0",
+   "visitante": "4 de Julho",
+   "code": "14FD013882373471936DE9ECCF938E4E",
+   "nota": "[Dieguinho 24, Rodrigão (2) 56, 63, Wesley 79]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2025-03-09",
+   "mandante": "Parnahyba",
+   "placar": "2-1",
+   "visitante": "Piauí",
+   "code": "C09CC0BA7D2E71996FA22672FBFE6C0A",
+   "nota": "[Emílio 26, Wesley 73 | Paulinho 82]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2025-03-09",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Altos",
+   "code": "CBA1A771E06A4CFF9959E58617D7C0C8",
+   "nota": "[Rhuan Wallace 90]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2025-03-15",
+   "mandante": "Piauí",
+   "placar": "2-1",
+   "visitante": "Parnahyba",
+   "code": "F0F5A472FAD1890CB8BA56EB089F80AD",
+   "nota": "[Pen 4-2] [Zizu (2) 50, 57 | Rafael 51]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2025-03-16",
+   "mandante": "Altos",
+   "placar": "3-2",
+   "visitante": "Fluminense",
+   "code": "B7601C8596D4664841C0423E42DAFBC0",
+   "nota": "[Pen 3-4] [Lucas Reis (2) 45+5, 47, Leandro Amorim 90+1 | Veraldo 39, Jocivan 77]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2025-03-22",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "Piauí",
+   "code": "204218002CD54ADFD9158B8BAE3F0712",
+   "nota": "[Matheus Matias 14, David 84 | Nascimento 40, Zizu 90+9]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2025-03-29",
+   "mandante": "Piauí",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "code": "76D27663C08D10841AD928D54ECC607D",
+   "nota": "[Caíque 46, Felipe Pacajus 90+2]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=AF01D9C6579B64C92DBE96EE0426B805&lang=pt-br",
+ "campeao": "Piauí",
+ "vice": "Altos"
+}

@@ -1,0 +1,301 @@
+{
+ "jogos_registrados": "32",
+ "jogos_com_resultado": "32",
+ "gols": "121",
+ "completude": "55.96",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-04",
+   "mandante": "Rio Branco",
+   "placar": "8-1",
+   "visitante": "Andirá",
+   "code": "5AA18B2923AA25486A6EDE6E427D8416",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-04",
+   "mandante": "Independência",
+   "placar": "3-1",
+   "visitante": "Atlético",
+   "code": "CB94EE3FF2788166CB646B4E90082A5A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-08",
+   "mandante": "ADESG",
+   "placar": "1-3",
+   "visitante": "Vasco da Gama",
+   "code": "F364C20B4AFB4A5EF7EF2044ACDF3DA8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-11",
+   "mandante": "ADESG",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "3D9D40C77ED645D45B4396FCA2F6E62D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-11",
+   "mandante": "Andirá",
+   "placar": "0-6",
+   "visitante": "Independência",
+   "code": "D7671679E673E57F864931B939F5AC10",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-11",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "86A3D673ADD64AB39FD5C913831ED456",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-18",
+   "mandante": "Atlético",
+   "placar": "0-2",
+   "visitante": "Rio Branco",
+   "code": "70BE25E8F8FDBA46AEF2C119C4D53882",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-18",
+   "mandante": "Vasco da Gama",
+   "placar": "5-1",
+   "visitante": "Andirá",
+   "code": "3B56BAACB725100C460105809F0F49F7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-22",
+   "mandante": "ADESG",
+   "placar": "2-2",
+   "visitante": "Independência",
+   "code": "4412C37260FA4FE23F6F5D8383FF626F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-25",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Andirá",
+   "code": "14DE0C653EF076F4AFB8C3569DACBD35",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-25",
+   "mandante": "Independência",
+   "placar": "3-2",
+   "visitante": "Vasco da Gama",
+   "code": "25801D66AE74E5EF92850E4E1BE9082C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-05-29",
+   "mandante": "Rio Branco",
+   "placar": "3-0",
+   "visitante": "ADESG",
+   "code": "D91DEAB7718C3F0DC9FEFC5753EBB341",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-06-01",
+   "mandante": "Independência",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "82A954B5ED477EC7E77DBB51F0F8F248",
+   "nota": "[Dênis 34] [O Independencia sagrou-se campeão do 1º Turno.]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-06-01",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "code": "09038E1A788425CC68A5A8D3E747065C",
+   "nota": "[Marquinhos 36, Rol 90+7 | Evilásio 73]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1999-06-05",
+   "mandante": "ADESG",
+   "placar": "8-0",
+   "visitante": "Andirá",
+   "code": "2A68311D1156E977B7EF9682C302A4F9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-10",
+   "mandante": "Vasco da Gama",
+   "placar": "3-0",
+   "visitante": "Atlético",
+   "code": "38B1C474413D9165A4D576FF08DC4452",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-10",
+   "mandante": "Independência",
+   "placar": "3-0",
+   "visitante": "Andirá",
+   "code": "8A7168D8C485E42DA9DB151DD1BA0798",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-15",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "ADESG",
+   "code": "644C7B5D6AF5086E9790B6F9B6BFB61D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-15",
+   "mandante": "Vasco da Gama",
+   "placar": "7-0",
+   "visitante": "Andirá",
+   "code": "3AD44DABFA681C88A7DEE54E1A8E9CE6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-19",
+   "mandante": "ADESG",
+   "placar": "2-0",
+   "visitante": "Andirá",
+   "code": "68755615105B63FB957B86EB782BD5F2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-19",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Independência",
+   "code": "95BD4B9604C8413F3A4FF6D0F0EE52AB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-22",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "D17DDDCBB188DBE5B5E4D5FCD6456C13",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-22",
+   "mandante": "Vasco da Gama",
+   "placar": "3-0",
+   "visitante": "ADESG",
+   "code": "F3B99E12B2E69813EDCFB426C90FF6C5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-25",
+   "mandante": "Atlético",
+   "placar": "5-0",
+   "visitante": "Andirá",
+   "code": "B126662E364121EBFBE42694A6F706B9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-25",
+   "mandante": "Rio Branco",
+   "placar": "3-2",
+   "visitante": "Vasco da Gama",
+   "code": "0355E34034BCD8C0B430C78E2A1D47B8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-29",
+   "mandante": "Independência",
+   "placar": "1-0",
+   "visitante": "ADESG",
+   "code": "3CA7BAA7FFE0E0A40279BF2C87ED2084",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-06-29",
+   "mandante": "Rio Branco",
+   "placar": "8-1",
+   "visitante": "Andirá",
+   "code": "08635099D43FDD3F6E784863EE35DB09",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-07-02",
+   "mandante": "Atlético",
+   "placar": "2-3",
+   "visitante": "ADESG",
+   "code": "836E1DF69578BAFBC011ADB765CD0672",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-07-02",
+   "mandante": "Independência",
+   "placar": "1-2",
+   "visitante": "Vasco da Gama",
+   "code": "BCE234C478A05104F3E2EF689708DD24",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1999-07-08",
+   "mandante": "Independência",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "9EC6778A6ED42B9515852FB9F9730415",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1999-07-13",
+   "mandante": "Independência",
+   "placar": "1-1",
+   "visitante": "Vasco da Gama",
+   "code": "DCF973E02E033F67CA2D423AB8787C01",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1999-07-17",
+   "mandante": "Vasco da Gama",
+   "placar": "1-0",
+   "visitante": "Independência",
+   "code": "F38FB38401DF1F5E83D042FCBED8A423",
+   "nota": "[O Vasco sagrou-se campeão acreano]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A5D3C6C0C6429065FBFE6BE8C9C445B2&lang=pt-br",
+ "campeao": "Vasco da Gama",
+ "vice": "Independência"
+}

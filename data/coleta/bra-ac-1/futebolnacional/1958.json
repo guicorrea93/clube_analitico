@@ -1,0 +1,49 @@
+{
+ "jogos_registrados": "4",
+ "jogos_com_resultado": "4",
+ "gols": "55",
+ "completude": "58.77",
+ "artilheiro": "Feud (Independência) 7 gols",
+ "observacoes": "Pesquisa: Gerson Rodrigues, Julio Bovi Diogo (Torneio Início) Fonte: Jornal O Acre",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "América",
+   "placar": "10-2",
+   "visitante": "Botafogo",
+   "code": "4AB9F46A4D709C07BD1EC180ADE5D7D9",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1958-03-08",
+   "mandante": "Independência",
+   "placar": "20-0",
+   "visitante": "Botafogo",
+   "code": "9B964AFAEB6C97DEB136D1D4D4A4D2D2",
+   "nota": "[Fued (7), Gilito (4), Sidico (4), Mansour (2), Elínio (2), Hugo]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1958-03-13",
+   "mandante": "Vasco da Gama",
+   "placar": "12-0",
+   "visitante": "Botafogo",
+   "code": "9F4E6807C5915F67CE0C3882CCC54285",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1958-06-28",
+   "mandante": "Independência",
+   "placar": "11-0",
+   "visitante": "América",
+   "code": "2CB2B10EF0CB69FE1AF1E1EC9FD386A7",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8AEEA3874DC6602B385BA4DADE085AE7&lang=pt-br",
+ "campeao": "Independência",
+ "vice": "Rio Branco"
+}

@@ -1,0 +1,31 @@
+{
+ "jogos_registrados": "2",
+ "jogos_com_resultado": "2",
+ "gols": "19",
+ "completude": "52.44",
+ "artilheiro": null,
+ "observacoes": "1º Turno: Taça Cidade Rio Branco Há fontes que informam que o Rio Branco foi o campeão Pesquisa: Julio Bovi Diogo (Torneio Início)",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Juventus",
+   "placar": "13-0",
+   "visitante": "Internacional",
+   "code": "159C2BA7A3EC0BF18F5D9A92CDCE3E5E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1978-12-17",
+   "mandante": "Juventus",
+   "placar": "5-1",
+   "visitante": "Rio Branco",
+   "code": "616FDC9FE69D5F18D91AF3E581ABA9F2",
+   "nota": "[Emilson (2), Nunes (2), Mariceudo] [Juventus conquistou do 2º Turno e o campeonato]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=46C301EFC7DC1D6AA61CD5D9DBE68652&lang=pt-br",
+ "campeao": "Juventus",
+ "vice": "Rio Branco"
+}

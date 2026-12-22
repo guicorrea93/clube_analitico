@@ -1,0 +1,337 @@
+{
+ "jogos_registrados": "36",
+ "jogos_com_resultado": "36",
+ "gols": "92",
+ "completude": "77.88",
+ "artilheiro": "Manoel (Altos) 11 gols",
+ "observacoes": "O campeonato será disputado em 3 fases: 1ª Fase - Classificatória (Jogado em turno e returno classificando os 4 melhores), 2ª Fase - Semifinais e 3ª Fase - Final.",
+ "jogos": [
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-01-21",
+   "mandante": "Piauí",
+   "placar": "1-1",
+   "visitante": "Altos",
+   "code": "1E86BCFEC63FFE503DF147627AE7A11B",
+   "nota": "[Erinaldo Júnior 15 | Everton 55]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-01-21",
+   "mandante": "Parnahyba",
+   "placar": "3-2",
+   "visitante": "Flamengo",
+   "code": "69FB792FB857D4286B38667B73F5D336",
+   "nota": "[Juninho Pindaré 18, Marcos Gasolina (2) 39, 76 | Levi 58, Evandro 72]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-01-21",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "4 de Julho",
+   "code": "BF5FC37096B02132856118A785358CBA",
+   "nota": "[Márcio Diogo 51]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-01-27",
+   "mandante": "Altos",
+   "placar": "1-0",
+   "visitante": "River",
+   "code": "8CCD33E799C83541268CEC8B9B2E8BB9",
+   "nota": "[Marconi 56]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-01-27",
+   "mandante": "4 de Julho",
+   "placar": "0-0",
+   "visitante": "Parnahyba",
+   "code": "EDADA3521D91043E9B8F895F967D25CB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-01-28",
+   "mandante": "Flamengo",
+   "placar": "0-2",
+   "visitante": "Piauí",
+   "code": "C82806EE29F2977B625B200500049946",
+   "nota": "[Fábio 13, Dindê 89p]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-02-03",
+   "mandante": "Parnahyba",
+   "placar": "0-2",
+   "visitante": "Piauí",
+   "code": "7912C43661227DB62EC63764CB56D8C7",
+   "nota": "[Breno (2) 52, 79]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-02-03",
+   "mandante": "4 de Julho",
+   "placar": "0-0",
+   "visitante": "Altos",
+   "code": "1C80AB6193CD30FE769E57C028FB78C9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-02-04",
+   "mandante": "River",
+   "placar": "3-1",
+   "visitante": "Flamengo",
+   "code": "65FA6979E99F0AF3D5B0552854CAA6B8",
+   "nota": "[Sharle (2) 06, 88, Lucas Dias 30 | Alessandro 61]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-02-17",
+   "mandante": "Piauí",
+   "placar": "3-2",
+   "visitante": "4 de Julho",
+   "code": "865EE80E77DBE879557BA9DFD49E5CC6",
+   "nota": "[Erinaldo Júnior (3) 05, 12, 54 | Maycon Douglas 51, Raphael Freitas 74p]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-02-18",
+   "mandante": "Parnahyba",
+   "placar": "0-0",
+   "visitante": "River",
+   "code": "0FFE8E35028690B7C755DA252227B729",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-02-24",
+   "mandante": "Flamengo",
+   "placar": "1-3",
+   "visitante": "4 de Julho",
+   "code": "5B5924F6BAFEC10D8B935EC2A3A07FE7",
+   "nota": "[Evandro 43 | Ted Love 32, Raphael Freitas (2) 46, 59]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-02-24",
+   "mandante": "Piauí",
+   "placar": "2-5",
+   "visitante": "River",
+   "code": "E78BBF4E80D57394A0735F6525B33BDD",
+   "nota": "[Erinaldo Júnior (2) 44, 65 | Eduardo (2) 07, 21, Márcio Diogo (2) 18, 75, Marcos Vinícius 53]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-02-25",
+   "mandante": "Altos",
+   "placar": "2-0",
+   "visitante": "Parnahyba",
+   "code": "1B7E27C0D12F891A236B04B20E11D76E",
+   "nota": "[Manoel 35p, Esquerdinha 81]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-02-28",
+   "mandante": "Altos",
+   "placar": "4-0",
+   "visitante": "Flamengo",
+   "code": "F9BF0D2EF8FBB6502FD947AA27583018",
+   "nota": "[Manoel (3) 10, 55, 70, Vagner 85]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-03",
+   "mandante": "Altos",
+   "placar": "4-3",
+   "visitante": "Piauí",
+   "code": "91C6CB5A298E3A14DA76A14095447388",
+   "nota": "[Tote 27, Manoel (2) 60, 76, Esquerdinha 77 | Erinaldo Júnior (2) 07, 82, Jonatas 69]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-03",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Parnahyba",
+   "code": "5840A96996987FF5471070822E1096C7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-04",
+   "mandante": "4 de Julho",
+   "placar": "3-0",
+   "visitante": "River",
+   "code": "F73E596A4EA24E06EA464176C2CC3F01",
+   "nota": "[Rafael Freitas 25p, Paulinho Mossoró 27, Ted Love 63]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-07",
+   "mandante": "Parnahyba",
+   "placar": "2-2",
+   "visitante": "4 de Julho",
+   "code": "2EB559878E0A98B588E3C2BE30B650E0",
+   "nota": "[Thiago Marabá 10, Juninho Pindaré 72 | Ted Love 49, Fabinho Sergipano 80 (contra)]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-07",
+   "mandante": "Piauí",
+   "placar": "1-2",
+   "visitante": "Flamengo",
+   "code": "50B19937EC2D941906A4797D57E31D5B",
+   "nota": "[Matheus Felipe 60 | Rafael Piauí 73, Levi 90+1]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-08",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Altos",
+   "code": "4081A4AFB3AE3FC2F34F0E0F75D71C2F",
+   "nota": "[Eduardo 78]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-10",
+   "mandante": "Piauí",
+   "placar": "2-2",
+   "visitante": "Parnahyba",
+   "code": "6AF9B48E8C60AD2D6E90B75B04885619",
+   "nota": "[Dindê 43p, Erinaldo Júnior 90+4p | Fabinho 33, Ítalo 83]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-11",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "72B2ABE6E2611AE6B244CF86E2F945C9",
+   "nota": "[Marcos Vinícius 80]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-15",
+   "mandante": "Altos",
+   "placar": "4-0",
+   "visitante": "4 de Julho",
+   "code": "984068F5ED59D8E94347240437D7EFCF",
+   "nota": "[Leone 30, Manoel (2) 48, 66, Joelson 72]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-18",
+   "mandante": "4 de Julho",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "5089F94BBED1E8218D0EAFCC275EACF0",
+   "nota": "[Raphael Freitas 43f | Erinaldo Júnior 79]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-18",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Parnahyba",
+   "code": "61380C59AFC239277747D9FB5FB28742",
+   "nota": "[Eduardo 32p]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-03-24",
+   "mandante": "Flamengo",
+   "placar": "1-3",
+   "visitante": "Altos",
+   "code": "6277D39B365FBDE1B18E4F648F537F9F",
+   "nota": "[Levi 31 | Manoel (3) 53, 82, 85]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-04-01",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "7E388987872A267960285BA32FBF508D",
+   "nota": "[Vitor Hugo 90+1]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-04-01",
+   "mandante": "Parnahyba",
+   "placar": "0-1",
+   "visitante": "Altos",
+   "code": "284F902963F0444CBF06D05506AD2242",
+   "nota": "[Alisson 78]"
+  },
+  {
+   "fase": "1ª Fase - Classificatória",
+   "data": "2018-04-01",
+   "mandante": "4 de Julho",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "2F96B98F832DA2D0D05924B613F06B20",
+   "nota": "[Jackson 73 (contra) | Rafael Piauí 30]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2018-04-04",
+   "mandante": "Piauí",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "1D4609BB529038801060422B6343B2C4",
+   "nota": "[Eduardo 47]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2018-04-04",
+   "mandante": "4 de Julho",
+   "placar": "3-1",
+   "visitante": "Altos",
+   "code": "609CF92BEB9F2A33D8B6BCE6306D3FEB",
+   "nota": "[Chapinha 08, Ted Love 45, Raphael Freitas 82 | Marconi]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2018-04-07",
+   "mandante": "Altos",
+   "placar": "3-1",
+   "visitante": "4 de Julho",
+   "code": "13C886B96DB3494BD58FA1DCE85BB427",
+   "nota": "[Américo 48, Joélson (2) 68, 87 | Raphael Freitas 29]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2018-04-07",
+   "mandante": "River",
+   "placar": "0-0",
+   "visitante": "Piauí",
+   "code": "9E767FF0F977AD72803D50EC84372439",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2018-04-11",
+   "mandante": "River",
+   "placar": "0-0",
+   "visitante": "Altos",
+   "code": "2FEF0B4DBD87808A085830995780AC54",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2018-04-15",
+   "mandante": "Altos",
+   "placar": "4-2",
+   "visitante": "River",
+   "code": "8BF4863ED98F997F3A3285E75E346F95",
+   "nota": "[Thiaguinho 01, Joelson 08, Dos Santos 38, Esquerdinha 41 | Fabiano 13, Márcio Diogo 33] [Altos campeão piauiense]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=24003C2D60B3F6E0100D051B68C4B55E&lang=pt-br",
+ "campeao": "Altos",
+ "vice": "River"
+}

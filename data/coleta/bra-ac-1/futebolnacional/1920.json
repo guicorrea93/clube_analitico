@@ -1,0 +1,67 @@
+{
+ "jogos_registrados": "6",
+ "jogos_com_resultado": "6",
+ "gols": "24",
+ "completude": "58.17",
+ "artilheiro": null,
+ "observacoes": "Não é considerada uma competição oficial",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1920-05-30",
+   "mandante": "Rio Branco",
+   "placar": "4-2",
+   "visitante": "Acreano SC",
+   "code": "A3FD37A0701F82E622FC77FDC7ED8B4D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-06-06",
+   "mandante": "Rio Branco",
+   "placar": "3-1",
+   "visitante": "Ypiranga SC",
+   "code": "3DCBC01EB837C1157C97B7B9A312D13C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-08-22",
+   "mandante": "Rio Branco",
+   "placar": "5-0",
+   "visitante": "Catuaba",
+   "code": "8C810A5C25BCAADF0DF60DB667659430",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-09-12",
+   "mandante": "Rio Branco",
+   "placar": "3-0",
+   "visitante": "Acreano SC",
+   "code": "CB5B9DF280961240968F52A57D1FAF4D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-10-05",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Ypiranga SC",
+   "code": "87B000F5A21796DF23A51C2954AE287A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-11-14",
+   "mandante": "Rio Branco",
+   "placar": "1-3",
+   "visitante": "Catuaba",
+   "code": "70176659418C3E407AAAC98F10E01F33",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=FB4CE2AD17C2E5C4169E326787BB2A29&lang=pt-br",
+ "campeao": "Ypiranga SC",
+ "vice": "Rio Branco"
+}

@@ -1,0 +1,103 @@
+{
+ "jogos_registrados": "10",
+ "jogos_com_resultado": "10",
+ "gols": "64",
+ "completude": "65.91",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Carlos Santos, Edinei Santos, Manoel Façanha, Julio Bovi Diogo Fonte: Jornal \"O Acre\" (15/09, 22/09, 06/10, 13/10, 20/10, 03/11, 10/11, 17/11, 24/11/1946), Site Futebol do Norte.",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1946-09-15",
+   "mandante": "Independência",
+   "placar": "0-10",
+   "visitante": "Rio Branco",
+   "code": "E9E5860332EE1F3EBD9D0A626D1AFEE7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1946-09-22",
+   "mandante": "Fortaleza",
+   "placar": "1-1",
+   "visitante": "Vila Ivonete",
+   "code": "25AB2D1C58BDC877C9E0B7EAEFC4C381",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1946-09-29",
+   "mandante": "América",
+   "placar": "7-4",
+   "visitante": "Independência",
+   "code": "CAE4DAF6DF8D76780E9F0B71071BA401",
+   "nota": "[Cleomenes, Edmilson 14]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1946-10-06",
+   "mandante": "Vila Ivonete",
+   "placar": "1-3",
+   "visitante": "Rio Branco",
+   "code": "84659D33F50D22AC81DADD3188211710",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1946-10-13",
+   "mandante": "Fortaleza",
+   "placar": "7-2",
+   "visitante": "América",
+   "code": "0E29370A1583240B5DF3EED2DE79FF51",
+   "nota": "[Mossoró, Zé Moreira, Cholada (2) 63, 68]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1946-10-20",
+   "mandante": "Vila Ivonete",
+   "placar": "4-4",
+   "visitante": "Independência",
+   "code": "61ED772BF71DF0F0B60D37288A7B7C8D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1946-10-27",
+   "mandante": "Rio Branco",
+   "placar": "3-1",
+   "visitante": "América",
+   "code": "35370B7CBC994515703EC26BD4B24212",
+   "nota": "[Dudu (2) 17, 30, Arigó 65 | Erundino 73]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1946-11-03",
+   "mandante": "Fortaleza",
+   "placar": "6-3",
+   "visitante": "Independência",
+   "code": "7AF44451F47B5AF5CD1A9A28FA01D811",
+   "nota": "[Mossoró 15, Matos 18, Cholada (3) 38, Edson 49 | Ribamar, Vital (2) 13]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1946-11-10",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Vila Ivonete",
+   "code": "8D88E0A2A4FE69F14DBA4A6BEAA03B04",
+   "nota": "[Chalub (2) 14, 76 | Luiz 67]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1946-11-17",
+   "mandante": "Rio Branco",
+   "placar": "3-1",
+   "visitante": "Fortaleza",
+   "code": "D6AC24DB475E3BCBE56DE407B9012F88",
+   "nota": "[Elinio 20 | Mossoró]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0A8121BABE75964DB62ED9755934E3DC&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "Fortaleza"
+}

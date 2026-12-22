@@ -1,0 +1,130 @@
+{
+ "jogos_registrados": "13",
+ "jogos_com_resultado": "13",
+ "gols": "78",
+ "completude": "58.50",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1950-06-11",
+   "mandante": "River",
+   "placar": "3-2",
+   "visitante": "Botafogo",
+   "code": "27AB24FEC5A95F83EB93BDFA29FC3273",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1950-07-16",
+   "mandante": "River",
+   "placar": "7-2",
+   "visitante": "Artístico",
+   "code": "9DAB31D6DE61934ED11E134406F35EE2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1950-08-13",
+   "mandante": "River",
+   "placar": "9-1",
+   "visitante": "Cruzeiro",
+   "code": "B329745AFD3F8EBF4B133E6D09E0D32A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1950-09-07",
+   "mandante": "River",
+   "placar": "6-2",
+   "visitante": "Santa Cruz",
+   "code": "99041B5EF1E6F2C9258532B6422B98EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1950-10-01",
+   "mandante": "River",
+   "placar": "5-1",
+   "visitante": "Teresinense",
+   "code": "5DFDE85125EAC34F68BADB88027B498C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1950-10-29",
+   "mandante": "River",
+   "placar": "5-1",
+   "visitante": "Fluminense",
+   "code": "A0319AB8355E195510BB8D82EE841068",
+   "nota": "[River campeão do 1º Turno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1950-12-17",
+   "mandante": "River",
+   "placar": "5-1",
+   "visitante": "Fluminense",
+   "code": "36D64F8E15135C7CE747C9A1F2B9B427",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1950-12-24",
+   "mandante": "River",
+   "placar": "0-1",
+   "visitante": "Artístico",
+   "code": "58AC44B7BCC53F0A1B82839595D9FEBB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1951-01-07",
+   "mandante": "River",
+   "placar": "6-0",
+   "visitante": "Cruzeiro",
+   "code": "5D1A1049102303879CA16DBBA33CB58C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1951-01-21",
+   "mandante": "River",
+   "placar": "8-1",
+   "visitante": "Santa Cruz",
+   "code": "E83FF3575F4266D3271447D6F5006B91",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1951-02-18",
+   "mandante": "River",
+   "placar": "3-1",
+   "visitante": "Botafogo",
+   "code": "0AFCF3F73BC4CE0521F0EC5AE77ABC7D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1951-02-25",
+   "mandante": "River",
+   "placar": "3-1",
+   "visitante": "Teresinense",
+   "code": "7B9472A7D12B0BD96728EFAC44D37B8E",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1951-03-18",
+   "mandante": "River",
+   "placar": "2-2",
+   "visitante": "Teresinense",
+   "code": "6A66AE77E2AB36091409440DE4CB2611",
+   "nota": "[River campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0330D4F8DACF661EE97E275A990F6C84&lang=pt-br",
+ "campeao": "River",
+ "vice": "Teresinense"
+}

@@ -1,0 +1,319 @@
+{
+ "jogos_registrados": "34",
+ "jogos_com_resultado": "34",
+ "gols": "75",
+ "completude": "82.65",
+ "artilheiro": "Manoel (Atlético Piauiense) 6 gols",
+ "observacoes": "Piauí campeão e Atlético Piauiense vice-campeão. Parnahyba foi rebaixado",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-10",
+   "mandante": "Oeirense",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "code": "48F5D835136C0CA1DFD645CF93214E9D",
+   "nota": "[Michael 63 | Ray 09, Leonardo 56]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-10",
+   "mandante": "Piauí",
+   "placar": "0-1",
+   "visitante": "Altos",
+   "code": "5D9891CBF4909BE645091A46E39C644F",
+   "nota": "[Guilherme Pires 53]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-11",
+   "mandante": "Parnahyba",
+   "placar": "2-2",
+   "visitante": "Atlético Piauiense",
+   "code": "C01CDC669083213C35B309764520FA90",
+   "nota": "[Rai Soares 38, Alex Sandre 71 | Esquerdinha 49, Júnior Mandacaru 69p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-11",
+   "mandante": "Corisabbá",
+   "placar": "1-2",
+   "visitante": "Teresina",
+   "code": "6D66FB7E0E16A302295A313D372831EB",
+   "nota": "[Davi Ceará 32, Naelson 41]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-17",
+   "mandante": "Oeirense",
+   "placar": "1-0",
+   "visitante": "Atlético Piauiense",
+   "code": "679E2450FFC05114C0C16B8065E6AEFA",
+   "nota": "[Thiaguinho 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-17",
+   "mandante": "Fluminense",
+   "placar": "1-2",
+   "visitante": "Piauí",
+   "code": "877844815F085BC462B375A1EF772A67",
+   "nota": "[Ray 14 | Kauã Maranhão 18, Gustavo Brandão 88]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-18",
+   "mandante": "Teresina",
+   "placar": "1-1",
+   "visitante": "Altos",
+   "code": "9529A00F5599B896F20EBB33D3DA51F6",
+   "nota": "[Davi Ceará 72 | Allan Thiago 90+7]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-18",
+   "mandante": "Corisabbá",
+   "placar": "2-1",
+   "visitante": "Parnahyba",
+   "code": "89AD52E83E311485636B87DBB39AFDC4",
+   "nota": "[Reina 45+1, Billa 75 | Venâncio Araújo 16]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-23",
+   "mandante": "Teresina",
+   "placar": "1-0",
+   "visitante": "Oeirense",
+   "code": "649189562C2A5E2F498EE98984D4885B",
+   "nota": "[Rafhael 33]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-24",
+   "mandante": "Altos",
+   "placar": "2-2",
+   "visitante": "Fluminense",
+   "code": "0728D1B63F0361B823127D21579C23B9",
+   "nota": "[Betinho (2) 51p, 70 | Léo 05, Pedrinho 27]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-25",
+   "mandante": "Atlético Piauiense",
+   "placar": "3-0",
+   "visitante": "Corisabbá",
+   "code": "39A38587FDDD05C9A2E81928B33E7D90",
+   "nota": "[Manoel (2) 59, 76, Gabriel Vieira 74]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-26",
+   "mandante": "Piauí",
+   "placar": "1-0",
+   "visitante": "Parnahyba",
+   "code": "CC54B6697A831129D1514CBEDC2B454E",
+   "nota": "[Gustavo Brandão 46]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-31",
+   "mandante": "Oeirense",
+   "placar": "3-1",
+   "visitante": "Corisabbá",
+   "code": "36970F9E27E922A074D48478A3B1474F",
+   "nota": "[Rayllan 24, Wesley (2) 37, 40 | Reina 60]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-31",
+   "mandante": "Parnahyba",
+   "placar": "0-0",
+   "visitante": "Altos",
+   "code": "CF1A43BC60B188A5D55876D3503DC3F6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-31",
+   "mandante": "Atlético Piauiense",
+   "placar": "4-1",
+   "visitante": "Piauí",
+   "code": "EBE962C6BCC21418968813604236B0A7",
+   "nota": "[Jonathan 41, Manoel (2) 45+1, 90+4p, Esquerdinha 73 | Eduardo Thuram 52]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-01",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Teresina",
+   "code": "FBC4F35700AC03B9BE089155BE3C7818",
+   "nota": "[Matheus Taumaturgo 19]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-07",
+   "mandante": "Altos",
+   "placar": "0-0",
+   "visitante": "Atlético Piauiense",
+   "code": "CACEC430E4B379FFD300D7C0F9FD700E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-07",
+   "mandante": "Corisabbá",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "code": "A1A789BAEB9E7A571B1FCDEE9EDCDCD9",
+   "nota": "[Billa 43 | Ray 50]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-08",
+   "mandante": "Parnahyba",
+   "placar": "1-2",
+   "visitante": "Oeirense",
+   "code": "2469C9EDF7F91D6623CD783698D0F7E8",
+   "nota": "[Erivelton 06 | Rayllan 14, Bruninho 82]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-08",
+   "mandante": "Teresina",
+   "placar": "0-2",
+   "visitante": "Piauí",
+   "code": "CC72C2F2B573FED95C336941A6165C61",
+   "nota": "[Natan 08, Kauã Maranhão 90]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-11",
+   "mandante": "Atlético Piauiense",
+   "placar": "1-0",
+   "visitante": "Teresina",
+   "code": "08A7E20FF481FE963BB53B5326F7BE37",
+   "nota": "[Felipinho 90]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-12",
+   "mandante": "Altos",
+   "placar": "3-1",
+   "visitante": "Corisabbá",
+   "code": "0E0844421FDBC9585462FE9B9DF87DFB",
+   "nota": "[Guilherme Pires (2) 14, 83, Ronald Barbosa 29 | Sorin 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-13",
+   "mandante": "Piauí",
+   "placar": "2-1",
+   "visitante": "Oeirense",
+   "code": "D324B7E00A5616944A3308DAAD89FAE8",
+   "nota": "[Nathan 29, Kauã Maranhão 40 | Hugo 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-18",
+   "mandante": "Fluminense",
+   "placar": "4-0",
+   "visitante": "Parnahyba",
+   "code": "75E2D8CB5AB2BC898C936880019FD4B3",
+   "nota": "[João Vítor 47, Xexeu 55, Ray 86, Pedrinho 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-22",
+   "mandante": "Oeirense",
+   "placar": "0-0",
+   "visitante": "Altos",
+   "code": "82D659F5CF09B9EBD9E72D44180440B6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-22",
+   "mandante": "Corisabbá",
+   "placar": "0-0",
+   "visitante": "Piauí",
+   "code": "0C98F0BC4CD96EA16E45FEB259EC19C7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-22",
+   "mandante": "Parnahyba",
+   "placar": "1-1",
+   "visitante": "Teresina",
+   "code": "A2D4DDEA9BDB09D881DA8BA61DFCF7F5",
+   "nota": "[Bismarck 86 | Patrick 60, P. Gentil 60]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-22",
+   "mandante": "Fluminense",
+   "placar": "1-3",
+   "visitante": "Atlético Piauiense",
+   "code": "3D2CB7B82CC90D444EC7DA3FD47AED73",
+   "nota": "[Léo 58 | Brown 52, Júnior Mandacaru (2) 61, 77]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2026-02-28",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Piauí",
+   "code": "2050A334BB74A7B7F2474FE3A63162E0",
+   "nota": "[Williams Bahia 38]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2026-03-02",
+   "mandante": "Altos",
+   "placar": "0-2",
+   "visitante": "Atlético Piauiense",
+   "code": "8CA8E0947C5A91D53A027FF4187FA5DC",
+   "nota": "[Arthur 66 (contra), Manoel 85]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2026-03-07",
+   "mandante": "Atlético Piauiense",
+   "placar": "2-1",
+   "visitante": "Altos",
+   "code": "5E26C175ADD618C2C1A2BBAC6BEEB20A",
+   "nota": "[Manoel 36, Luquinhas 75 | Betinho 07]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2026-03-14",
+   "mandante": "Piauí",
+   "placar": "3-1",
+   "visitante": "Fluminense",
+   "code": "902AE58FE628F036E7ECDDEA4A520A7B",
+   "nota": "[Gustavo Brandão 11, Kauã Maranhão 15, Kaua Almeida da Costa 15, Wallace 57 | Léo 47]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2026-03-18",
+   "mandante": "Piauí",
+   "placar": "1-0",
+   "visitante": "Atlético Piauiense",
+   "code": "05D4FB33F833271BC52E9E0EDE153325",
+   "nota": "[Wallace 63]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2026-03-21",
+   "mandante": "Atlético Piauiense",
+   "placar": "0-0",
+   "visitante": "Piauí",
+   "code": "132E3DD28418870FFBE2D0E54A177B1D",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8350D2BF0B6E5D0057F9A644D935CBB6&lang=pt-br",
+ "campeao": "Piauí",
+ "vice": "Atlético Piauiense"
+}

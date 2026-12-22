@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; seção 3, item 1).
+Última atualização: 22/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -130,10 +130,10 @@ As 27 posições foram conferidas no PDF.
 | 17 | MA | 5.451 | `bra-ma-1` Maranhense | **pronto** (16/12; falta o agente 1 carregar) |
 | 18 | SE | 5.082 | `bra-se-1` Sergipano | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
 | 19 | DF | 3.633 | `bra-df-1` Brasiliense | **pronto** (22/12; falta o agente 1 carregar) |
-| 20 | PI | 3.545 | `bra-pi-1` Piauiense | falta |
+| 20 | PI | 3.545 | `bra-pi-1` Piauiense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
 | 21 | ES | 2.623 | `bra-es-1` Capixaba | falta |
 | 22 | TO | 2.435 | `bra-to-1` Tocantinense | falta |
-| 23 | AC | 2.306 | `bra-ac-1` Acreano | falta |
+| 23 | AC | 2.306 | `bra-ac-1` Acreano | **pronto** (22/12; falta o agente 1 carregar; 42 páginas do Internet Archive) |
 | 24 | RO | 1.648 | `bra-ro-1` Rondoniense | **pronto** (22/12; falta o agente 1 carregar) |
 | 25 | RR | 1.598 | `bra-rr-1` Roraimense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
 | 26 | MS | 1.450 | `bra-ms-1` Sul-Mato-Grossense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
@@ -260,6 +260,58 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
      Real Desportivo = Real Ariquemes (62320); Ypiranga = Ipiranga; os clubes de Porto Velho da era amadora pelo nome, com
      "-RO" quando o nome já existe.
    - Ficam para a etapa 4: a 2ª divisão, o Torneio Territorial, o Torneio Início e as taças.
+   **Acreano (`bra-ac-1`, 23º) feito em 22/12** numa cópia separada (registro "Acreano" no fim de `pedidos.md`; o site
+   da RSSSF caiu e voltou várias vezes: a lista de campeões e as páginas de 1921, 1930, 1946-1949, 1951, 1957 e 2026 vieram
+   dele, as de 1973-2024 (42) são as cópias do Internet Archive, `rsssfbrasil/origem.json`).
+   **Escopo do Acreano (`bra-ac-1`, 23º do RNF), aprovado pelo Guilherme em 22/12:**
+   - 1919 a 2026, 98 edições em 96 anos. 1919-1988 é a era amadora (1919 e 1920, o Campeonato Riobranquense; a Liga
+     Acriana de Esportes Terrestres até 1946; a Federação Acriana de Desportos de 1947 a 1988); profissional desde 1989.
+     1962 em duas edições: "1962 Territorial" (o último campeonato do Território, Rio Branco) e "1962 Estadual" (o primeiro
+     do Estado, Atlético Acreano). Ficam de fora 1922-1927 e 1931-1934 (não disputados; as três fontes concordam), 1929 (só
+     a Wikipédia dá o Rio Branco, por um jornal; a RSSSF e o Futebol Nacional dizem que não houve) e 2027. 1919 e 1920
+     entram com nota (o Futebol Nacional não os considera oficiais; a RSSSF e a Wikipédia os contam, pela revista da
+     federação).
+   - Campeão: RSSSF (`tablesae/accamp.htm`), Wikipédia e Futebol Nacional concordam, menos 1930 (A.A. Militar, duas das
+     três; o Futebol Nacional dá a A.A. Acreana) e 1962 (o Futebol Nacional troca os rótulos das duas edições); 1978:
+     Juventus, com nota (as três listas; a página de 1978 da RSSSF, de 2010, dá o Rio Branco por decisão fora de campo);
+     2025 (Independência) e 2026 (Santa Cruz) pela Wikipédia e pelo Futebol Nacional. Vice por duas das três fontes
+     (Wikipédia, Futebol Nacional e a tabela da página): 1946 América, 1951 Independência (o Futebol Nacional divide o
+     vice); 1940, 1941 e 1943-1945 sem vice.
+   - Jogos: RSSSF (`tablesae/ac{ano}.htm`: 1921, 1930, 1946-1949, 1951, 1957, 1973, 1976, 1980, 1984, 1988-1992,
+     1994-2008, 2010-2015, 2017-2021, 2023 e 2026; 1949, 1973, 1980 e 1988 com um jogo só, 1992 e 1994 só a campanha do Rio
+     Branco); ogol de 2002 a 2026 (o calendário de 2001 não é o do campeonato); Futebol Nacional em 1919, 1920 e 1958 (4 a 6
+     jogos, decisão do Guilherme), 1950 e 2025 (sem página) e 1978, 1993, 2009, 2016, 2022 e 2024 (D-60). Sem jogos (só
+     pódio): 42 edições (1928, 1935-1945, 1952-1956, 1959-1972 com as duas de 1962, 1974, 1975, 1977, 1979, 1981-1983 e
+     1985-1987).
+   - Clubes: os de Rio Branco da era amadora só pela RSSSF (`rs-ac1-`, com "-AC" quando o nome já existe): Ypiranga, Acreano
+     SC (1919-1921), AA Acreana e AA Militar (1930), o Militar FBC (vice de 1938) à parte da AA Militar, América, Fortaleza,
+     Comercial, Duque de Caxias, Grêmio Sampaio (1967); o Grêmio Acreano é de Sena Madureira (1994-1996); "Atlético" é o
+     Atlético Acreano (3121) e "S Guiomar"/"Senador Guiomar" é a ADESG (3085); o Santa Cruz (320317, de 2022) entra pelo
+     ogol.
+   - Ficam para a etapa 4: a 2ª divisão, o Torneio Início e as taças/turnos.
+   **Piauiense (`bra-pi-1`, 20º) feito em 22/12** numa cópia separada (registro "Piauiense" no fim de `pedidos.md`; as
+   páginas da RSSSF vieram do Internet Archive, com o site fora do ar; 2025 e 2026 do ogol).
+   **Escopo do Piauiense (`bra-pi-1`, 20º do RNF), aprovado pelo Guilherme em 22/12:**
+   - 1916 a 2026, 128 edições: as 86 da Federação (1941-2026, sem lacuna) e as 42 das ligas de cidade de 1916-1940 (19 de
+     Parnaíba, LSP e LPET; 23 de Teresina, DPET, LST, LPSA, LPST e LTET), uma edição por liga, com a sigla na temporada
+     ("1918 LSP", "1918 DPET"; nome oficial "Campeonato Piauiense (LSP)"), só com o campeão. Ficam de fora 1936 em Parnaíba
+     (o Paysandu, só a Wikipédia; decisão do Guilherme), os outros anos sem campeão conhecido em Parnaíba (1920, 1923,
+     1932-1934), 1916-1917 em Teresina (não houve) e 2027.
+   - Campeão: RSSSF (`tablesfq/picamp.htm`), Wikipédia e Futebol Nacional concordam, menos 1943: Flamengo (RSSSF e
+     Wikipédia; o Futebol Nacional dá o Botafogo, com os jogos de outro torneio, que não entram; decisão do Guilherme).
+     1975: título dividido entre River e Tiradentes (as três). 2025 e 2026 (Piauí) pela Wikipédia e pelo Futebol Nacional.
+     Vice por duas das três fontes (Wikipédia, Futebol Nacional e a tabela ou a final da página); sem vice em 1943, 1945,
+     1947, 1969 (sem acordo), 1975 e nas 42 ligas; 2025: Fluminense (o resumo do Futebol Nacional dá o Altos, por erro).
+   - Jogos: RSSSF (`tablesfq/pi{ano}.htm`: 1955, só os do Ríver, 1960-1965, 1970, 1971, 1973-1977, 1981, 1983, 1984,
+     1986-1991 e 1995-2024, menos 2022); ogol de 2000 a 2026 (2025 e 2026 só nele: sem página da RSSSF); Futebol Nacional
+     em 1950 (sem página) e em 1978, 1980 e 2022 (D-60). Sem jogos (só pódio): 70 edições (as 42 ligas; da Federação,
+     1941-1949, 1951-1954, 1956-1959, 1966-1969, 1972, 1979, 1985, 1992-1994 e 1982, com 3 jogos: decisão do Guilherme).
+   - Clubes: o Parnahyba SC é o Parnaíba do ogol (3384, de 1913); o Paysandu de Parnaíba é o 62016 do ogol
+     ("Paysandu-PI"); os clubes antigos de Teresina (Botafogo, Artístico, Auto Esporte, Militar, Theresinense, Tiradentes AC,
+     Palmeiras, Rio Negro, Santa Cruz, Cruzeiro) e de Parnaíba (Belga, International, Piauhy, e Artístico, Fluminense e
+     Flamengo "(Parnaíba)") só pela RSSSF, à parte dos de mesmo nome de hoje; o "4 de Julho" das páginas é lido como
+     "Quatro de Julho" (o nome que começa por número não era lido nas tabelas).
+   - Ficam para a etapa 4: a 2ª divisão, o Torneio Início, a Copa Piauí e as taças de turno.
    **Escopo do Sergipano (`bra-se-1`, 18º do RNF), aprovado pelo Guilherme em 22/12:**
    - 1918 a 2026, 103 edições. Ficam de fora 1919, 1925, 1926, 1930, 1931 e 1938 (não disputados; as três fontes
      concordam) e 2027.

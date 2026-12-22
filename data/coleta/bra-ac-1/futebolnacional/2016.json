@@ -1,0 +1,418 @@
+{
+ "jogos_registrados": "45",
+ "jogos_com_resultado": "45",
+ "gols": null,
+ "completude": "77.53",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "2016-02-20",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Andirá",
+   "code": "D3795ED440FBDB537FDCB5E2B3129E5E",
+   "nota": "[Lucas Goiano 04, Valério Germano 72]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-02-20",
+   "mandante": "Galvez",
+   "placar": "2-0",
+   "visitante": "Alto Acre",
+   "code": "DF0604464E62EE2D7EA2C88C6FDA7ADC",
+   "nota": "[Tonho Cabañas (2) 45+1, 74]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-02-21",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Vasco da Gama",
+   "code": "C5B8067B51A394EDB4594905FA9AD6D3",
+   "nota": "[Luís Henrique 21]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-02-21",
+   "mandante": "Plácido de Castro",
+   "placar": "2-1",
+   "visitante": "AMAX",
+   "code": "5E2F3A1B8EF0B0C50325C0294B99EF34",
+   "nota": "[Ismael 34p, Wanhallen 82 | Catorze 22]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-02-27",
+   "mandante": "Vasco da Gama",
+   "placar": "0-0",
+   "visitante": "Plácido de Castro",
+   "code": "5D8D45FD9195ED5B63F9A02015EDD087",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-02-27",
+   "mandante": "Alto Acre",
+   "placar": "0-3",
+   "visitante": "Atlético",
+   "code": "0AABB59D1ACBC56031E3CD623C8333C5",
+   "nota": "[Adriano Louzada 19, Eduardo 61, Josy 63]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-02-28",
+   "mandante": "Andirá",
+   "placar": "2-4",
+   "visitante": "Galvez",
+   "code": "232CEF143935E652FA9C4A3790B8F877",
+   "nota": "[Branco 55, Juninho 81 | Tonho Cabañas 16, Douglas Alves (2) 26, 57p, Clecio 63 (contra)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-02-28",
+   "mandante": "AMAX",
+   "placar": "0-4",
+   "visitante": "Rio Branco",
+   "code": "FD17BD4D7F7C609AC32F2ADE79928D78",
+   "nota": "[Romarinho 12, Lucas Goiano 17, Valério Germano 54, Wagner Líbano 63]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-05",
+   "mandante": "Rio Branco",
+   "placar": "3-0",
+   "visitante": "Alto Acre",
+   "code": "54FFA257104506B9C0E92E2027FD700F",
+   "nota": "[Tarta 19, Ley 24p, Romarinho 72]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-05",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "AMAX",
+   "code": "93DF1270143A8BACFA02C5FEFAD57E5B",
+   "nota": "[Josy 69p, Adriano Louzada 70 | Flávio 37]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-06",
+   "mandante": "Plácido de Castro",
+   "placar": "0-0",
+   "visitante": "Andirá",
+   "code": "5CBD6912E9605ABA78C5C63665568B3E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-06",
+   "mandante": "Galvez",
+   "placar": "2-1",
+   "visitante": "Vasco da Gama",
+   "code": "C30EA95989F0A80C761E3546E20BF56E",
+   "nota": "[Careca 76, Tonho Cabañas 80 | Daniego 46p]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-12",
+   "mandante": "Andirá",
+   "placar": "1-4",
+   "visitante": "Atlético",
+   "code": "F2E4CA43796E8EF57D451D7750297F14",
+   "nota": "[Alex 56 | Adriano Louzada 03, Polaco 22, Josy 64, Ailton 85]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-12",
+   "mandante": "AMAX",
+   "placar": "0-3",
+   "visitante": "Galvez",
+   "code": "F80C26F4FDFAAD1A33BA3FDA0594A7F5",
+   "nota": "[Chumbo 09, Kássio 54, Tonho Cabañas 68]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-13",
+   "mandante": "Alto Acre",
+   "placar": "2-0",
+   "visitante": "Plácido de Castro",
+   "code": "03B43D5CD49E2D77402D5CFA01DDC344",
+   "nota": "[Márcio 47, Jô 47]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-13",
+   "mandante": "Vasco da Gama",
+   "placar": "0-5",
+   "visitante": "Rio Branco",
+   "code": "067B9FA61CCBC64CDC6B28CED1A3B65B",
+   "nota": "[Valério Germano (3) 39, 49, 82, Lucas (2) 61, 87]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-19",
+   "mandante": "Plácido de Castro",
+   "placar": "1-5",
+   "visitante": "Atlético",
+   "code": "3AEFDC37520499B83C38DCDA6B746FE8",
+   "nota": "[Túlio 22 (contra) | Ismael 23, Adriano Louzada (3) 56, 81, 85, Psica 90]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-19",
+   "mandante": "AMAX",
+   "placar": "1-4",
+   "visitante": "Vasco da Gama",
+   "code": "8557547C3AB9B473EACD477BFF90E73C",
+   "nota": "[Catorze 57 | Daniego (2) 17, 55, Cairo 51, Josa 90+1]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-19",
+   "mandante": "Galvez",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "4B06B3E50F20D3885104F3D82575D381",
+   "nota": "[Douglas 15 | Valério Germano 10]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-20",
+   "mandante": "Alto Acre",
+   "placar": "2-0",
+   "visitante": "Andirá",
+   "code": "544B31E9261D67FCECCF34A0EAEEDAD1",
+   "nota": "[Igor 63, Elenilson 82]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-26",
+   "mandante": "Atlético",
+   "placar": "4-3",
+   "visitante": "Galvez",
+   "code": "AB413ECD5B09C77A04A83423AE6C2DBC",
+   "nota": "[Adriano Louzada 07, Josy (2) 39, 45, Leandro 90 | Ciel 14p, Tonho Cabañas 65, Careca 80]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-26",
+   "mandante": "Andirá",
+   "placar": "3-5",
+   "visitante": "AMAX",
+   "code": "5BE64D620BB459A561291FC273FF97F7",
+   "nota": "[Lilico 03, Branco 13p, Gilberto 62 | Flávio (3) 05, 68, 71, Alex 30 (contra), Marcelo Brás 45]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-27",
+   "mandante": "Vasco da Gama",
+   "placar": "3-2",
+   "visitante": "Alto Acre",
+   "code": "EB68153BA7F1E8980F1815457C222DD4",
+   "nota": "[Weverton 08, Daniego 26, Cairo 73 | Elenilson 78, Igor 84]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-03-27",
+   "mandante": "Rio Branco",
+   "placar": "3-0",
+   "visitante": "Plácido de Castro",
+   "code": "FD79F81D3254193082AFD6E46BEBDFFF",
+   "nota": "[Rafael Tanque (2) 47, 79, Testinha 68]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-04-02",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "E87692EED0C148610366EA9F67C9FA80",
+   "nota": "[Emerson Martins 66] [Rio Branco campeão do 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-04-02",
+   "mandante": "Vasco da Gama",
+   "placar": "1-3",
+   "visitante": "Andirá",
+   "code": "C51CA8FC20640DF2B3729EEDBC0B1179",
+   "nota": "[Wellington Peteca 59 | Neto 02f, Branco (2) 63p, 78]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-04-02",
+   "mandante": "Alto Acre",
+   "placar": "2-1",
+   "visitante": "AMAX",
+   "code": "1DEDBB5580B40E403E690977B9A03489",
+   "nota": "[Igor (2) 57, 80 | Catorze 22]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2016-04-03",
+   "mandante": "Galvez",
+   "placar": "4-1",
+   "visitante": "Plácido de Castro",
+   "code": "9DE5BFC47642793A1D78E8F60501F1E4",
+   "nota": "[Renan Chumbo 06, Tonho Cabañas 49, Thiago (2) 71, 77 | Emerson 50]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-09",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Vasco da Gama",
+   "code": "6C91623571684B32FF2962BB3FA60FED",
+   "nota": "[Polaco 20c, Psica 22, Ailton 65, Eduardo 76]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-09",
+   "mandante": "Galvez",
+   "placar": "0-0",
+   "visitante": "Alto Acre",
+   "code": "9F1832BC9EB344361EDF6D20ECCA5D56",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-10",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "Plácido de Castro",
+   "code": "EF58CC68BCB35F3C9F552054A7513C99",
+   "nota": "[Zico 26]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-16",
+   "mandante": "Plácido de Castro",
+   "placar": "0-5",
+   "visitante": "Galvez",
+   "code": "8B4863F6C11D0639107F7D429C702D65",
+   "nota": "[Tonho Cabañas 23, Careca 26, Thiago (2) 72, 87, Renan Plácido 90]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-17",
+   "mandante": "Vasco da Gama",
+   "placar": "1-3",
+   "visitante": "Rio Branco",
+   "code": "144C687539FDF12A14E184CC7C003106",
+   "nota": "[Daniego 45+1p | Ley (2) 19, 36, Cácio 27c]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-17",
+   "mandante": "Alto Acre",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "C2AD0E8255CE1BA0E8C8A5E0465DF387",
+   "nota": "[Josy 51, Eduardo 89]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-23",
+   "mandante": "Galvez",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "FBF4A3FBFE3D5E564E6E1198DADAE085",
+   "nota": "[Polaco 54, Adriano Louzada 85]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-23",
+   "mandante": "Vasco da Gama",
+   "placar": "3-1",
+   "visitante": "Plácido de Castro",
+   "code": "C37B29CB77F6B22AB2DC43759F1BAC9F",
+   "nota": "[Cairo 56, Josa 69, Weverton 89 | Ismael 62]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-24",
+   "mandante": "Alto Acre",
+   "placar": "1-7",
+   "visitante": "Rio Branco",
+   "code": "1763215DD180BC01998A0C34A3BF1403",
+   "nota": "[Igor 45+1 | Dênis 07, Neném 31, Testinha 46, Emerson Martins 54, Erick 64, Valério Germano 77, Cácio 90+2]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-30",
+   "mandante": "Galvez",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "829927BD143EBF13834A549CB7F7C32B",
+   "nota": "[Tonho Cabañas 52, Araújo Jordão 56 | Dênis 15]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-04-30",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Plácido de Castro",
+   "code": "E7948B233465C2D1E7AB4A4DFC9A2150",
+   "nota": "[Diego (2) 14c, 59, Psica 38 | Rafael 25]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-05-01",
+   "mandante": "Alto Acre",
+   "placar": "1-3",
+   "visitante": "Vasco da Gama",
+   "code": "9F56D20BD0B52E659825661D537710FE",
+   "nota": "[Marcelo Brás 55p | Weverton 04, Clayton 76, Zé Macaco 85]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-05-07",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "9AB0E33DA8F6D286696A3081C4AF47AC",
+   "nota": "[Romarinho 63]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-05-07",
+   "mandante": "Vasco da Gama",
+   "placar": "0-4",
+   "visitante": "Galvez",
+   "code": "260D4DB435D6D1A28C93C4A366F0B36F",
+   "nota": "[Tonho Cabañas (2) 38, 59, Zagalo 88, Olliver 90+1]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2016-05-07",
+   "mandante": "Plácido de Castro",
+   "placar": "1-2",
+   "visitante": "Alto Acre",
+   "code": "DC8D112FF19D01FD98D19F696F34E78E",
+   "nota": "[Ismael 07 | Marlon Vieira 24, Jô 54]"
+  },
+  {
+   "fase": "Final",
+   "data": "2016-05-14",
+   "mandante": "Rio Branco",
+   "placar": "1-3",
+   "visitante": "Atlético",
+   "code": "0174266C9FB8AF01847D004394F3AFEA",
+   "nota": "[Alfredo 35 (contra) | Polaco 13, Rafael Barros (2) 33, 44]"
+  },
+  {
+   "fase": "Final",
+   "data": "2016-05-21",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "6E9D2D9A7EFEA627B9F0EE881254A320",
+   "nota": "[Polaco 67, Renato 79 | Matheus Malvera 90] [Atlético campeão acreano]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=482D5FBB1F20FC1A1129F40A18155EE9&lang=pt-br",
+ "campeao": "Atlético",
+ "vice": "Rio Branco"
+}

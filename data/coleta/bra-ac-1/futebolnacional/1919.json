@@ -1,0 +1,49 @@
+{
+ "jogos_registrados": "4",
+ "jogos_com_resultado": "4",
+ "gols": "16",
+ "completude": "56.50",
+ "artilheiro": null,
+ "observacoes": "Não é considerada uma competição oficial",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1919-08-01",
+   "mandante": "Rio Branco",
+   "placar": "4-0",
+   "visitante": "Acreano SC",
+   "code": "7F6972569C5B7C9C5C1F758E477C9DA7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-08-17",
+   "mandante": "Rio Branco",
+   "placar": "8-0",
+   "visitante": "Ypiranga SC",
+   "code": "337AA8FADB007ED41B7001B853956072",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-09-21",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Ypiranga SC",
+   "code": "2B7C536F36181CC01888E1C149FC9E56",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-09-28",
+   "mandante": "Rio Branco",
+   "placar": "3-0",
+   "visitante": "Acreano SC",
+   "code": "934C9D429DD665627BCD96DF2CD6D7ED",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F12873FE434DACC87B8FFCC71E84E1B1&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "Ypiranga SC"
+}

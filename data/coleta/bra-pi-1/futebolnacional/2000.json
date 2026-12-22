@@ -1,0 +1,805 @@
+{
+ "jogos_registrados": "88",
+ "jogos_com_resultado": "88",
+ "gols": "285",
+ "completude": "55.23",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-13",
+   "mandante": "Corisabbá",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "9203F862E576B6400834E5DBA750C169",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-13",
+   "mandante": "Caiçara",
+   "placar": "2-1",
+   "visitante": "Oeiras",
+   "code": "0E1789296ED715895B5AF8A208F8F977",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-13",
+   "mandante": "Parnahyba",
+   "placar": "2-2",
+   "visitante": "4 de Julho",
+   "code": "F94E7BEE9BF7F4EBBC029597216DE6E7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-15",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "code": "9DECEEDE9E0644CFD5C755EE53D35372",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-19",
+   "mandante": "Oeiras",
+   "placar": "4-0",
+   "visitante": "Picos",
+   "code": "435872EC141B367158D9D3BFC3D8104D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-19",
+   "mandante": "Parnahyba",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "code": "9E6729717EB7B0685558FAE72728DF45",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-19",
+   "mandante": "4 de Julho",
+   "placar": "1-2",
+   "visitante": "Flamengo",
+   "code": "EA04DDB22B5D6902029F6AB6A225E6CB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-20",
+   "mandante": "Piauí",
+   "placar": "0-0",
+   "visitante": "Caiçara",
+   "code": "52B3F7542859A8C187E99DD3A135D152",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-23",
+   "mandante": "Corisabbá",
+   "placar": "0-1",
+   "visitante": "Oeiras",
+   "code": "B5C231C5B95ABFE3353509DC75C530BA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-23",
+   "mandante": "Flamengo",
+   "placar": "4-1",
+   "visitante": "Parnahyba",
+   "code": "6C0A0975BB32DB0A1F43C2CD1395DDC7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-23",
+   "mandante": "Picos",
+   "placar": "1-1",
+   "visitante": "Caiçara",
+   "code": "638B43500A48C4140D7E916A1C9B5F2B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-25",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "code": "BDCE8944CF3A56562B65B720CCC2FBBB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-27",
+   "mandante": "Piauí",
+   "placar": "1-1",
+   "visitante": "Picos",
+   "code": "6CA71054F0A08C2AED50C16948E0F3DB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-27",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "4 de Julho",
+   "code": "0D4B8A8D70A5805A4C79CB1020F22B0D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-02-27",
+   "mandante": "Caiçara",
+   "placar": "0-2",
+   "visitante": "Corisabbá",
+   "code": "6E4A6697F680015F62A4062F7C023101",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-01",
+   "mandante": "River",
+   "placar": "4-0",
+   "visitante": "Parnahyba",
+   "code": "5F697B8B0489665D915119D2FC1067E7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-02",
+   "mandante": "Picos",
+   "placar": "3-1",
+   "visitante": "Corisabbá",
+   "code": "77172B6BF843AFB36C15178BB34CF8FF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-04",
+   "mandante": "4 de Julho",
+   "placar": "1-0",
+   "visitante": "River",
+   "code": "2C88A90EC92ABCC7C8AB0392018CA664",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-04",
+   "mandante": "Oeiras",
+   "placar": "0-2",
+   "visitante": "Piauí",
+   "code": "0EF88751F8F3018BF9821B2AFCF6D3D7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-12",
+   "mandante": "4 de Julho",
+   "placar": "3-0",
+   "visitante": "Parnahyba",
+   "code": "C5A58051F243E4894140BF5F42418A34",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-12",
+   "mandante": "Corisabbá",
+   "placar": "1-0",
+   "visitante": "Picos",
+   "code": "822A17989746588697CD8B3C9B33C7C8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-12",
+   "mandante": "Oeiras",
+   "placar": "3-0",
+   "visitante": "Caiçara",
+   "code": "B26B7F5CC0FEA344485773ADC3BF6539",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-12",
+   "mandante": "River",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "E06B524F5E228638E00463247B4C6542",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-16",
+   "mandante": "Flamengo",
+   "placar": "2-2",
+   "visitante": "4 de Julho",
+   "code": "A046430F0700233ED5F448C9174ABE15",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-18",
+   "mandante": "Picos",
+   "placar": "2-0",
+   "visitante": "Oeiras",
+   "code": "E626A5D170C70796E7AAB5CE6AFB0F53",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-18",
+   "mandante": "Parnahyba",
+   "placar": "1-4",
+   "visitante": "Flamengo",
+   "code": "0FC34A298EA6BC89661A63C57E3A7345",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-19",
+   "mandante": "Piauí",
+   "placar": "0-0",
+   "visitante": "Corisabbá",
+   "code": "EC5B14AF535F5DB77482739CB14C1C65",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-19",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "4 de Julho",
+   "code": "5B6FA6E838E58E8BAEA8D2FCCF917242",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-26",
+   "mandante": "Caiçara",
+   "placar": "5-1",
+   "visitante": "Picos",
+   "code": "37F0AB2DEF8CC63EC29F0465849B5B0C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-26",
+   "mandante": "Parnahyba",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "5EBD88DC8D597BA61B844D5D89787BD2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-26",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "DC104DB5EED6ACCD57DB61E0A7F4D995",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-26",
+   "mandante": "Piauí",
+   "placar": "0-4",
+   "visitante": "Oeiras",
+   "code": "4B2B478201B3BF85B60D661C089C187C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-28",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "166076843BCA1193D48CE884A1253177",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-02",
+   "mandante": "Corisabbá",
+   "placar": "1-0",
+   "visitante": "Caiçara",
+   "code": "0C8642582C330FEB76C7B9B70D4DD112",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-08",
+   "mandante": "4 de Julho",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "code": "3153BC57547447A804F6D00155428C6D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-08",
+   "mandante": "Picos",
+   "placar": "0-2",
+   "visitante": "Piauí",
+   "code": "6729E25E76162813FDEE91F57FA2A8FA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-09",
+   "mandante": "Oeiras",
+   "placar": "2-1",
+   "visitante": "Corisabbá",
+   "code": "2B07E705A66B2985657EDDADA6F03663",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-15",
+   "mandante": "Parnahyba",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "code": "33160CA9D3C2CC18EB4511AF8E5F888A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-16",
+   "mandante": "Caiçara",
+   "placar": "4-1",
+   "visitante": "Piauí",
+   "code": "943FE03D31CB87AC9B622401225FB01C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-16",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "F6C0B57EE84833FE476F72BEB37882BB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "2000-04-22",
+   "mandante": "Oeiras",
+   "placar": "2-2",
+   "visitante": "Corisabbá",
+   "code": "B66A349CFFAFEA33ADE5C29ACD3CE4BB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "2000-04-23",
+   "mandante": "Flamengo",
+   "placar": "6-3",
+   "visitante": "Caiçara",
+   "code": "BB26F89BE25387C2CE99B73EB1B554E9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "2000-04-24",
+   "mandante": "River",
+   "placar": "4-2",
+   "visitante": "4 de Julho",
+   "code": "715F0120392DBB64D31A11933902C772",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 3ª Fase",
+   "data": "2000-04-30",
+   "mandante": "River",
+   "placar": "4-1",
+   "visitante": "Corisabbá",
+   "code": "D43869CEB304DC7E4B33FDA6C029776C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 3ª Fase",
+   "data": "2000-05-03",
+   "mandante": "Corisabbá",
+   "placar": "1-2",
+   "visitante": "Flamengo",
+   "code": "4874F708952C56C6962228547DCC9EC8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 3ª Fase",
+   "data": "2000-05-07",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "D7CC500BA63370FF4DCE9896DADA9216",
+   "nota": "[River campeão do 1º turno.]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-06",
+   "mandante": "4 de Julho",
+   "placar": "4-0",
+   "visitante": "Piauí",
+   "code": "7A47E81885C14C0DAC1E25B06C52615B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-07",
+   "mandante": "Paysandu",
+   "placar": "2-0",
+   "visitante": "Oeiras",
+   "code": "7DEDF2192B1D91137AAE9E33A2D66144",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-10",
+   "mandante": "Corisabbá",
+   "placar": "3-3",
+   "visitante": "Picos",
+   "code": "9FEAE91098B10A20A42AF0863EC2338A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-10",
+   "mandante": "Piauí",
+   "placar": "1-3",
+   "visitante": "River",
+   "code": "7FB825D90D69458772860BDBABB86877",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-11",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Caiçara",
+   "code": "3736AEE7AF3054D76F4B655DDAA538B0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-14",
+   "mandante": "Caiçara",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "A4412057F2CD7F8F89A66B7AD01252AB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-14",
+   "mandante": "Parnahyba",
+   "placar": "1-1",
+   "visitante": "Corisabbá",
+   "code": "CA9BE84BC2112985846D7029CE15C8D7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-14",
+   "mandante": "Picos",
+   "placar": "1-1",
+   "visitante": "Oeiras",
+   "code": "6B9819FCC1DAC0A3BDCBD1F9F898DDE4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-14",
+   "mandante": "River",
+   "placar": "3-2",
+   "visitante": "4 de Julho",
+   "code": "FCCF02CA45B32A562684436E9CA79818",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-16",
+   "mandante": "Paysandu",
+   "placar": "0-3",
+   "visitante": "Corisabbá",
+   "code": "578682E54E86786A0EB46C0315F62A40",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-17",
+   "mandante": "Flamengo",
+   "placar": "3-1",
+   "visitante": "Piauí",
+   "code": "9942A073BC15931E6E5169F82A2AD71C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-20",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Picos",
+   "code": "9D225B8660F47B57EAC7D60B645AB779",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "4 de Julho",
+   "placar": "2-2",
+   "visitante": "Flamengo",
+   "code": "98F4D442C088821FCCC8E74ADB127DFD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "Oeiras",
+   "placar": "7-1",
+   "visitante": "Corisabbá",
+   "code": "DE23751809C990A639BBA0E238BD561A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "River",
+   "placar": "3-0",
+   "visitante": "Caiçara",
+   "code": "1D7845A956EAEB4E3DC57C9C3851DD49",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-22",
+   "mandante": "Parnahyba",
+   "placar": "0-3",
+   "visitante": "Picos",
+   "code": "9012149EFBBB3037F3E20BE6440CF249",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-28",
+   "mandante": "Caiçara",
+   "placar": "1-2",
+   "visitante": "4 de Julho",
+   "code": "CFF8F02A22D1F163EE6489A6A3A173B0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-28",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "532AD996584E2358A422A4C9C4DDC7AF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-28",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Parnahyba",
+   "code": "B0CF9FB457EFE82E79D805233FFCAEF8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-03",
+   "mandante": "Oeiras",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "code": "2CA820082E49C05728AAEF8EFC5F809E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-03",
+   "mandante": "Picos",
+   "placar": "2-2",
+   "visitante": "Corisabbá",
+   "code": "CD320CDA0639A9FEF0F6EFB086ADD0F2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-03",
+   "mandante": "Piauí",
+   "placar": "0-4",
+   "visitante": "4 de Julho",
+   "code": "58D688A0999B8F880C707CB62AF7A2B3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-03",
+   "mandante": "Caiçara",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "99A6452123A81931AE0DC1EA3F03F677",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-07",
+   "mandante": "Piauí",
+   "placar": "1-2",
+   "visitante": "Flamengo",
+   "code": "FA295198FEDD4D291029355980B2225C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-07",
+   "mandante": "Picos",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "code": "AB8FD1AEFD4D0A055AD14F02EE158F84",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-07",
+   "mandante": "Corisabbá",
+   "placar": "1-0",
+   "visitante": "Oeiras",
+   "code": "F324C5813FDCA71E7C1BDC7D9BD2E121",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-09",
+   "mandante": "Corisabbá",
+   "placar": "1-2",
+   "visitante": "Paysandu",
+   "code": "19562C83E335422B619C7886019DD17D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-10",
+   "mandante": "4 de Julho",
+   "placar": "9-0",
+   "visitante": "Caiçara",
+   "code": "D31CC0BCCD43556BA1F208FC0C20CC09",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-10",
+   "mandante": "Oeiras",
+   "placar": "2-1",
+   "visitante": "Parnahyba",
+   "code": "1A134237364BBED4F782600A3F1B39B7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-12",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Piauí",
+   "code": "AB0D0B508CDBFFC8CBCE4688759FDDD8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-14",
+   "mandante": "Piauí",
+   "placar": "1-1",
+   "visitante": "Caiçara",
+   "code": "AD104BA6EE1C468BCB490AC00AB461FA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-14",
+   "mandante": "Picos",
+   "placar": "2-2",
+   "visitante": "Parnahyba",
+   "code": "F86261E429FB2DD51DD4CDFF1E1ABBD3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-14",
+   "mandante": "Flamengo",
+   "placar": "1-2",
+   "visitante": "4 de Julho",
+   "code": "0A16BAA40B8086FC7B0D8B5C26E85B9D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "4 de Julho",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "F8A944E6184F3476FF311DEC74E75E6B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Caiçara",
+   "placar": "2-4",
+   "visitante": "Flamengo",
+   "code": "AD3C63B051854A9E88FF19D1C7C4693D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Corisabbá",
+   "placar": "0-3",
+   "visitante": "Parnahyba",
+   "code": "516D99A8A9C94BE5327800E73C6E86E9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Oeiras",
+   "placar": "4-2",
+   "visitante": "Picos",
+   "code": "5492A514F3BAF6A004B72DDC71C79A13",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-22",
+   "mandante": "Parnahyba",
+   "placar": "5-3",
+   "visitante": "Paysandu",
+   "code": "4D75F0ADF21549DE4B314A37B2BA2A50",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-22",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "C0AEDE288C4EC698E472D25C90ED9439",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "2000-06-25",
+   "mandante": "4 de Julho",
+   "placar": "7-1",
+   "visitante": "Paysandu",
+   "code": "E87E30630FBCD12783B57FDBA41D0C65",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "2000-06-25",
+   "mandante": "Oeiras",
+   "placar": "1-4",
+   "visitante": "Flamengo",
+   "code": "88DA7A625170432026513C0CC43BA153",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "2000-06-25",
+   "mandante": "River",
+   "placar": "4-1",
+   "visitante": "Picos",
+   "code": "E1566A112D2D70024BFB14EAAD415ABA",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=397270FCECC5D84E4A46DDC5097D58A5&lang=pt-br",
+ "campeao": "River",
+ "vice": "4 de Julho"
+}

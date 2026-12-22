@@ -1,0 +1,445 @@
+{
+ "jogos_registrados": "48",
+ "jogos_com_resultado": "48",
+ "gols": "152",
+ "completude": "56.21",
+ "artilheiro": "Valdinar (River) 12 gols",
+ "observacoes": "Fonte: Livro \"Almanaque do Futebol Piauiense 2003\" de Severino Gomes de Oliveira Filho",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1962-06-10",
+   "mandante": "Piauí",
+   "placar": "0-0",
+   "visitante": "River",
+   "code": "137D98AD5798E85FDE1F30F2B4A903DD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-06-16",
+   "mandante": "Flamengo",
+   "placar": "5-0",
+   "visitante": "Rio Negro",
+   "code": "D4D64053B9D53F01522C968ACD307BCD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-06-17",
+   "mandante": "Auto Esporte",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "code": "8D8F3BE2E2E2B8EC268A6DD98F33B1F0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-06-23",
+   "mandante": "Rio Negro",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "code": "A301F3399F0C8305F2362947F77D70D0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-06-24",
+   "mandante": "Piauí",
+   "placar": "2-2",
+   "visitante": "Auto Esporte",
+   "code": "304304263E5A010AA26158D189776AC2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-06-27",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "E33F36D84780C92CFF4735F18184B882",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-07-01",
+   "mandante": "Auto Esporte",
+   "placar": "0-1",
+   "visitante": "Comercial",
+   "code": "C7E7A2BC23BC7BFC6E7687EB466C3068",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-07-04",
+   "mandante": "Piauí",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "BE7B134F7492465273F38B44AC3F841C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-07-07",
+   "mandante": "Rio Negro",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "45FA7D5614133042D47631FAEE11C031",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-07-08",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "code": "491B07D2E522C11AA4E7B574CBA1BE78",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-07-21",
+   "mandante": "Auto Esporte",
+   "placar": "1-0",
+   "visitante": "Rio Negro",
+   "code": "0928890727282C391C4A8C6C397D5B58",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-07-22",
+   "mandante": "Fluminense",
+   "placar": "1-2",
+   "visitante": "Comercial",
+   "code": "FA9231B606AE050B0668D9780247FBD2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-07-25",
+   "mandante": "River",
+   "placar": "6-2",
+   "visitante": "Fluminense",
+   "code": "C399C5BC4481E9864C7D73B6EB98F948",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-07-28",
+   "mandante": "Auto Esporte",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "49AE6E0A22F10181403746BD5AA74234",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-07-29",
+   "mandante": "Piauí",
+   "placar": "2-2",
+   "visitante": "Comercial",
+   "code": "4549BA4042C905710DA248D0C3F97E72",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-08-01",
+   "mandante": "Piauí",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "code": "38FB53E44CD5B48F96D4384FF948A950",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-08-05",
+   "mandante": "River",
+   "placar": "4-2",
+   "visitante": "Flamengo",
+   "code": "A95DADF70C498ED0AF6B8E3CFA4D3FFA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-08-08",
+   "mandante": "River",
+   "placar": "3-1",
+   "visitante": "Comercial",
+   "code": "21EBDC581A6DD59F6632F6DC9A3B3921",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-08-11",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "Comercial",
+   "code": "847C83717981AC5A1A1A6CB4BD24367C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-08-12",
+   "mandante": "River",
+   "placar": "3-0",
+   "visitante": "Rio Negro",
+   "code": "5ADB8BFED895E717E8AA83DE7320DB58",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-09-12",
+   "mandante": "Piauí",
+   "placar": "1-1",
+   "visitante": "Rio Negro",
+   "code": "F01F18826495D604C9BDDC8980021631",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1962-09-23",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "F07102C4FCD6389878F7E2A1A5F040EE",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Fluminense",
+   "placar": "0-2",
+   "visitante": "Comercial",
+   "code": "28FC1679F6F463F978BE38C07E898F54",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Flamengo",
+   "placar": "7-0",
+   "visitante": "Auto Esporte",
+   "code": "8816DFC11F180420D788E0AF7502741F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-09-29",
+   "mandante": "Auto Esporte",
+   "placar": "0-0",
+   "visitante": "River",
+   "code": "6B228183310F7CF255A3C9F5280B4BFC",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Rio Negro",
+   "code": "CFB798636810AAECEF5A7F39E119C188",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Auto Esporte",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "253F915189CE4A397AE3C01B74083004",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-10-14",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Piauí",
+   "code": "DD6240186E0DD958A125009FD7650308",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-10-20",
+   "mandante": "Piauí",
+   "placar": "5-1",
+   "visitante": "Comercial",
+   "code": "F150F9F1D32655FE0C443864CD8B483D",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-10-21",
+   "mandante": "Auto Esporte",
+   "placar": "2-1",
+   "visitante": "Rio Negro",
+   "code": "228A4372702091F5FE3518F29FE15CF3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio Negro",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "EE15C5F57D763AB3B613EE7618686623",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-11-10",
+   "mandante": "River",
+   "placar": "5-1",
+   "visitante": "Rio Negro",
+   "code": "99BA371C7E1EF92B26F237FBE54446F6",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-11-11",
+   "mandante": "Flamengo",
+   "placar": "5-1",
+   "visitante": "Fluminense",
+   "code": "D0727DF09171BB805F70DB72BDEDA1D7",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-11-15",
+   "mandante": "River",
+   "placar": "11-1",
+   "visitante": "Fluminense",
+   "code": "FDD42B51F3ED92C10A8A4748E5D31162",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-11-18",
+   "mandante": "Flamengo",
+   "placar": "3-4",
+   "visitante": "Piauí",
+   "code": "6CF164D37CE4814E97842ADD9F198DA0",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-11-25",
+   "mandante": "Flamengo",
+   "placar": "3-0",
+   "visitante": "River",
+   "code": "D2F4B9793C120164890B4C922EC25E32",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio Negro",
+   "placar": "0-0",
+   "visitante": "Comercial",
+   "code": "735860D8A996E1F2EB75283F3ABA8434",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio Negro",
+   "placar": "3-1",
+   "visitante": "Fluminense",
+   "code": "39518DDE07F0B9DE13B17C198635CFFB",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Auto Esporte",
+   "placar": "3-1",
+   "visitante": "Fluminense",
+   "code": "166E7FDDCA064789D88EF3343EC98EA5",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Auto Esporte",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "F6E479B0C6839A432DDB20F10F18C60A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Piauí",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "code": "1705E987CD0608FF05C6F08F373EE712",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "9224EFE97DA0BFA0BC89F4BD852F851B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1962-12-01",
+   "mandante": "River",
+   "placar": "4-2",
+   "visitante": "Flamengo",
+   "code": "47B7B1F6CD663A34BB28EDD60E2C3C2A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1962-12-02",
+   "mandante": "Piauí",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "18F2F734DC95BA63B6FA4170EC75C9CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1962-12-08",
+   "mandante": "River",
+   "placar": "2-2",
+   "visitante": "Auto Esporte",
+   "code": "D2316398ACC5810FFD3019276C1BA53D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1962-12-09",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "0A61C9FD529DBD6683F79F993D4010CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1962-12-15",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Auto Esporte",
+   "code": "852BB684E773938D63A68EACDD27E85D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1962-12-16",
+   "mandante": "River",
+   "placar": "3-2",
+   "visitante": "Piauí",
+   "code": "23B0719A3544BE384A11890629458614",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=E3B252903619ADDBFC415C0C65E09FDE&lang=pt-br",
+ "campeao": "River",
+ "vice": "Flamengo"
+}

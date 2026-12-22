@@ -1,0 +1,472 @@
+{
+ "jogos_registrados": "51",
+ "jogos_com_resultado": "51",
+ "gols": "205",
+ "completude": "77.74",
+ "artilheiro": "Josa (Atlético) e Aílton (Vasco) 10 gols; Araújo (Juventus) 10 (9?) gols",
+ "observacoes": "Fuso horário do acre mudou.",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-02-28",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Andirá",
+   "code": "156A47EF2879D5C55A20A05E0034506E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-02-28",
+   "mandante": "Rio Branco",
+   "placar": "3-1",
+   "visitante": "Atlético",
+   "code": "FB42EA07C9BF7C72478B01FB5A6C51D7",
+   "nota": "[Ismael 31, Rodrigão 38, Neném 72 | Neiber 82]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-01",
+   "mandante": "Náuas",
+   "placar": "3-1",
+   "visitante": "São Francisco",
+   "code": "AB473CAFE74D90E6EEBF602FA0634C08",
+   "nota": "[Dony 15, Josimar (2) 55c, 77 | Elias 33]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-01",
+   "mandante": "Plácido de Castro",
+   "placar": "0-1",
+   "visitante": "Vasco da Gama",
+   "code": "A6F9DCBD5962DEE1D8C994B8B21740C3",
+   "nota": "[Aílton 37]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-04",
+   "mandante": "Independência",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "9267011C15002E7F67F5DF644A049789",
+   "nota": "[Gastão 90+2 | Josa 37]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-04",
+   "mandante": "Vasco da Gama",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "08000A144C577A3433CA8E471C422475",
+   "nota": "[Ciro 57f | Juliano César 10, Peri 35]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-04",
+   "mandante": "ADESG",
+   "placar": "0-4",
+   "visitante": "Andirá",
+   "code": "862E916C848EBAB0AAFBBA11E45A2C6C",
+   "nota": "[Artemar, Maurinho, Jinsley, Gê]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-07",
+   "mandante": "Independência",
+   "placar": "0-4",
+   "visitante": "Vasco da Gama",
+   "code": "8A8953CBE5B087BF9E1C62F73CD32026",
+   "nota": "[Rivaldo, Aílton (3) 17, 48, 52]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-08",
+   "mandante": "São Francisco",
+   "placar": "0-3",
+   "visitante": "Juventus",
+   "code": "B20F7CE91D2EA6447BBE6FFA5E3C25CA",
+   "nota": "[Araújo (2) 40c, 80, Muniz 90]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-08",
+   "mandante": "Plácido de Castro",
+   "placar": "2-5",
+   "visitante": "Atlético",
+   "code": "A98B4C148739BD58AD4F9F7F4D51E5B4",
+   "nota": "[Tico 55p, Renan 74 | Leonardo (2) 19, 28, Josa (3) 30c, 37c, 45+1]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-08",
+   "mandante": "ADESG",
+   "placar": "2-1",
+   "visitante": "Náuas",
+   "code": "2C61BA342CAD04981D4E9C94DAC1586A",
+   "nota": "[Pelezinho 35, Fabrício 65 | Huguinho 44c]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-11",
+   "mandante": "Rio Branco",
+   "placar": "3-3",
+   "visitante": "Plácido de Castro",
+   "code": "39766D0BED3B82958AC73DEF5E8C42D2",
+   "nota": "[Rodrigão, Peri, Marquinhos ? (contra) | Renan, Marquinhos 55, Anderson 67]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-11",
+   "mandante": "Atlético",
+   "placar": "4-1",
+   "visitante": "Vasco da Gama",
+   "code": "B21D12A75C00E2746CFF3140EDFDFF09",
+   "nota": "[Leonardo, Neiber 58, Josa (2) ?, 80 | Aílton 68]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-11",
+   "mandante": "ADESG",
+   "placar": "0-3",
+   "visitante": "Juventus",
+   "code": "6D77B150F8B362F43E922F325956E7B5",
+   "nota": "[Jeferson 03c, Araújo (2) 54, 90+2]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-11",
+   "mandante": "Andirá",
+   "placar": "3-2",
+   "visitante": "São Francisco",
+   "code": "B66CDAEB36BE91CB06F25A0CE8D5381B",
+   "nota": "[Timóteo, Luizinho, Ailson | Elias, Rafael]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-15",
+   "mandante": "ADESG",
+   "placar": "0-2",
+   "visitante": "São Francisco",
+   "code": "02A26F8D75D5C981DECD704D9D314A4D",
+   "nota": "[Gerson (2) 33, 80]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-15",
+   "mandante": "Andirá",
+   "placar": "2-3",
+   "visitante": "Náuas",
+   "code": "7A6FEFFC072928F94A8FFB0D54521739",
+   "nota": "[Luizinho 35, Gê 90 | Dinho, Mamude, Calisto 81]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-15",
+   "mandante": "Independência",
+   "placar": "0-3",
+   "visitante": "Rio Branco",
+   "code": "8ABEE88C77A46933F44970AC2375F871",
+   "nota": "[Ismael 31, Rodrigão 45+1c, Peri 72]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-18",
+   "mandante": "Náuas",
+   "placar": "0-1",
+   "visitante": "Juventus",
+   "code": "386A43B23B0EDBF9E96AF02907C16EAE",
+   "nota": "[Araújo 31]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2009-03-18",
+   "mandante": "Plácido de Castro",
+   "placar": "2-1",
+   "visitante": "Independência",
+   "code": "EB03333CC1F8960D51B08DF6B088DC40",
+   "nota": "[Renan, Ismael 10 | Igor 70]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2009-03-22",
+   "mandante": "Rio Branco",
+   "placar": "4-1",
+   "visitante": "Andirá",
+   "code": "E082338E1E7E0D80084C393CA8C99A62",
+   "nota": "[Peri, Rosier, Rogério Tarauacá, Fabio Silva | Testinha]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2009-03-22",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "CEE6DBB56852ED1D105F93FCFE185AF9",
+   "nota": "[Tiago 50]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "2009-03-25",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "code": "7D9E139BF627F2F1EFAD9E91AE124BCF",
+   "nota": "[Pen 3-4] [Cesinha 22c | João Paulo 65] [Juventus campeão do 1º turno]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-02",
+   "mandante": "Rio Branco",
+   "placar": "4-1",
+   "visitante": "ADESG",
+   "code": "DD65A6D377DB3973B2AF8B95D0993A47",
+   "nota": "[Wallace, Rosier, Juliano César (2) 31, ? | Birosca]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-02",
+   "mandante": "Atlético",
+   "placar": "3-2",
+   "visitante": "São Francisco",
+   "code": "6A0FC73AFFBFBD048583E3E43F4791F7",
+   "nota": "[Leonardo, Carlinhos (2) ?, ? | Rafael (2) ?, ?]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-04",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Independência",
+   "code": "C3EFE56F97D255761B725C3B1018460F",
+   "nota": "[Thiago Carioca 38 | Marinho 41]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-05",
+   "mandante": "Náuas",
+   "placar": "3-3",
+   "visitante": "Vasco da Gama",
+   "code": "F3DAD657D455071520267CF9AB6D6152",
+   "nota": "[Dinho, Bruno Souza (2) 36, 42 | Paquito 24, Aílton 32, Lucas ?c]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-05",
+   "mandante": "Andirá",
+   "placar": "3-1",
+   "visitante": "Plácido de Castro",
+   "code": "FD72BD44934ADFF551F6C78F50DC0144",
+   "nota": "[Firmino (3) | Sandro]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-09",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "São Francisco",
+   "code": "A1BFF8005A9440A605B88D2BB1103614",
+   "nota": "[Rogério Tarauacá, Juliano César 09]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-09",
+   "mandante": "Vasco da Gama",
+   "placar": "1-0",
+   "visitante": "Andirá",
+   "code": "CCFB5791350CA587CDB2575CDB420026",
+   "nota": "[Ciro 31f]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-09",
+   "mandante": "ADESG",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "7EFD719F22585ADE4FBB38C0530BAB90",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-09",
+   "mandante": "Independência",
+   "placar": "2-3",
+   "visitante": "Náuas",
+   "code": "307FBF73E493A8F91ABFD02D57AE95FA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-12",
+   "mandante": "Plácido de Castro",
+   "placar": "1-3",
+   "visitante": "Juventus",
+   "code": "86DBCE46B1124653AD80CF18D6EBC386",
+   "nota": "[Renan | Araújo, Marcelo Cabeção, Luís Rômulo]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-12",
+   "mandante": "ADESG",
+   "placar": "2-3",
+   "visitante": "Vasco da Gama",
+   "code": "E472204E0B06AE4F6A9099795ACED840",
+   "nota": "[Birosca 09, Fabrício 84 | Aílton (2) 21p, 49, Ilian 90+2]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-12",
+   "mandante": "Andirá",
+   "placar": "2-2",
+   "visitante": "Independência",
+   "code": "223E1B5BBC701F189640B062973B2C5C",
+   "nota": "[Artemar, Firmino | Cleudo, Vanilson]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-12",
+   "mandante": "Rio Branco",
+   "placar": "5-2",
+   "visitante": "Náuas",
+   "code": "EE511AAC84FA4E0D73C6F932F0D038CE",
+   "nota": "[Juliano César, Neném, Ismael, Rogério, Fábio | Berg, Luís Henrique]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-16",
+   "mandante": "Plácido de Castro",
+   "placar": "1-1",
+   "visitante": "São Francisco",
+   "code": "C200B7AC1F184571308953658EF7A655",
+   "nota": "[Renan 29 | Paulinho 45'36]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-16",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "204482ABCFEDAC5642758D8622103AA9",
+   "nota": "[Van Haley 54 (contra) | Josa 09]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-19",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Náuas",
+   "code": "7D915D02BAB076C4AEFBD78D9FABD168",
+   "nota": "[Leonardo 02, Josa 83f | Bruno 33]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-19",
+   "mandante": "Independência",
+   "placar": "2-4",
+   "visitante": "São Francisco",
+   "code": "A90AF7183D975F6ADFA33346FD8551BD",
+   "nota": "[Patrick 10, Cleudo 55 | Elias, Gerson (3) 53, ?, 81]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-19",
+   "mandante": "Vasco da Gama",
+   "placar": "0-8",
+   "visitante": "Juventus",
+   "code": "272F744C3893B2EA700C592967B75CC3",
+   "nota": "[João Paulo, Muniz, Baiano, Rodriguinho, Marcelo Cabeção (2) 45, 90, Araújo (2) ?, ?]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-19",
+   "mandante": "ADESG",
+   "placar": "4-2",
+   "visitante": "Plácido de Castro",
+   "code": "65E4A753DFCB0BFE59FBC52BD1716D0B",
+   "nota": "[Ziel, Birosca, Marcinho, Badú | Cléo, Alan]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-23",
+   "mandante": "São Francisco",
+   "placar": "2-6",
+   "visitante": "Vasco da Gama",
+   "code": "C4F324CBAB6F604981FD0D7AAD51257A",
+   "nota": "[Rafael, Marquinhos | Moisés (contra), Mandim, Paquito, Lucas, Aílton (2) ?, ?]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-23",
+   "mandante": "Rio Branco",
+   "placar": "4-1",
+   "visitante": "Andirá",
+   "code": "B8479B260267BC325EFF09E18B7F90E1",
+   "nota": "[Fábio, Milton Melgar, Testinha (2) ?, ? | Maclaud]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-25",
+   "mandante": "Plácido de Castro",
+   "placar": "0-2",
+   "visitante": "Náuas",
+   "code": "8537CE7E174175C9F8356CBA3B967B81",
+   "nota": "[Bruno Souza, Ítalo]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-25",
+   "mandante": "ADESG",
+   "placar": "1-2",
+   "visitante": "Independência",
+   "code": "9BF7193C2BD3C2CE821F725A339C0D5E",
+   "nota": "[Jackson 29f | Vila Nova 36, Duane 90+2]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-26",
+   "mandante": "Atlético",
+   "placar": "4-3",
+   "visitante": "Andirá",
+   "code": "0A2D87C9FE0D19CB0D4546A2D1285C5D",
+   "nota": "[Josa, Márcio Nunes, Leonardo (2) ?, ? | Artemar (3) ?, ?, ?]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2009-04-26",
+   "mandante": "Juventus",
+   "placar": "2-5",
+   "visitante": "Rio Branco",
+   "code": "8970C76DC93771B743518CD41F702BBB",
+   "nota": "[Zidane, Marcelo Cabeção | Rodrigão, Rogério Tarauacá, Josy, Juliano César (2) ?, ?]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2009-04-30",
+   "mandante": "Rio Branco",
+   "placar": "3-3",
+   "visitante": "Náuas",
+   "code": "9B82487D5797C810F7F7A4C82A737EE9",
+   "nota": "[Pen 2-3] [Testinha, Milton Melgar (2) ?, ? | Calisto, Mamude, Helinho]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2009-04-30",
+   "mandante": "Juventus",
+   "placar": "5-4",
+   "visitante": "Atlético",
+   "code": "FC468ADFDA88CEDB616A463C874531BD",
+   "nota": "[Araújo 15, Marcelo Cabeção (2) 39, 84, Baiano 82, Thiago Carioca 86 | Leonardo (2) 02, 40, Neib 85, Charles 89]"
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2009-05-03",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Náuas",
+   "code": "5140B5CF132D6D2BC412F0D1A014712F",
+   "nota": "[Pen 3-1] [Luís Rômulo 70 | Jeferson 51 (contra)] [Juventus campeão do 2º turno e Acreano]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=283122D3E29D64BCFE841A730A6AF257&lang=pt-br",
+ "campeao": "Juventus",
+ "vice": "Rio Branco"
+}

@@ -1,0 +1,535 @@
+{
+ "jogos_registrados": "58",
+ "jogos_com_resultado": "58",
+ "gols": "169",
+ "completude": "59.02",
+ "artilheiro": "Mano (Flamengo) 13 gols",
+ "observacoes": "Pesquisa: Severino Gomes de Oliveira Filho (Buim)",
+ "jogos": [
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-07-12",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "6EDCB7201439EFB852BAEB551052E115",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-07-12",
+   "mandante": "Piauí",
+   "placar": "3-3",
+   "visitante": "Caiçara",
+   "code": "E6A06667C11D653AC3B326F70CC83B4B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-07-12",
+   "mandante": "Ferroviário(F)",
+   "placar": "1-2",
+   "visitante": "Flamengo",
+   "code": "3180D1048AF409E1A6C066CC84569EA2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-07-15",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "17AAA5272501576EADAC67E8F50B8F5A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-07-19",
+   "mandante": "Flamengo",
+   "placar": "6-1",
+   "visitante": "Comercial",
+   "code": "9DD1797FDF575999B43744D4706DBF0F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-07-19",
+   "mandante": "Caiçara",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "57A4AFE65088BA89E8CBF3554CD95752",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-07-19",
+   "mandante": "Ferroviário(F)",
+   "placar": "2-2",
+   "visitante": "Piauí",
+   "code": "12BC61813620E0AE0E11C934A7F97D81",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-07-22",
+   "mandante": "River",
+   "placar": "3-0",
+   "visitante": "Piauí",
+   "code": "BB11155BDB8DB22E63C1BC7F244ED668",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-07-29",
+   "mandante": "Auto Esporte",
+   "placar": "5-0",
+   "visitante": "Ferroviário(F)",
+   "code": "F0D60EA79B7B66A90691437A23F6BEBD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-02",
+   "mandante": "Piauí",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "822DD571C0C211380C9D6EEDA7C4BDA6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-02",
+   "mandante": "Caiçara",
+   "placar": "0-3",
+   "visitante": "Flamengo",
+   "code": "B0C7FBEB260854F421E195FD4CFD1C64",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-02",
+   "mandante": "Ferroviário(F)",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "3AC55D12BE8D606AF71330EB4B99A4C3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-08",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Piauí",
+   "code": "2E5CB49D802243389066C0D71841360A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-09",
+   "mandante": "River",
+   "placar": "1-3",
+   "visitante": "Comercial",
+   "code": "5F8B8882D3BB2F135D4FFBC13A2DC755",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-09",
+   "mandante": "Caiçara",
+   "placar": "2-1",
+   "visitante": "Ferroviário(F)",
+   "code": "143866F9A95066146D8582570CF0CA90",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-13",
+   "mandante": "Piauí",
+   "placar": "0-0",
+   "visitante": "Comercial",
+   "code": "D6508DD3F3C15D328999BEA59E7033BF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-16",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "FED29DD2D8FCCD976DAB1357649D30A5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-16",
+   "mandante": "Caiçara",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "FACD6DE5FBBF9D520D8AC59605F3A146",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-19",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Ferroviário(F)",
+   "code": "78710A5BE3AE30A689AA61DEA105BB80",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-23",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "AFB8D9941701A6B40A0DB8BCB8CF84F2",
+   "nota": "[Flamengo campeão do 1º Turno]"
+  },
+  {
+   "fase": "1ª Fase - 1° Turno",
+   "data": "1964-08-23",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Caiçara",
+   "code": "89BA9F43F92B8BFFA3AECA3FBC5588B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-08-30",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "C7971E2E9FCD5CC95341255FE8C754B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-02",
+   "mandante": "River",
+   "placar": "4-2",
+   "visitante": "Caiçara",
+   "code": "4BCF6AC6F7D1EECD057A857AA87A56D7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-06",
+   "mandante": "Auto Esporte",
+   "placar": "0-0",
+   "visitante": "Piauí",
+   "code": "399564806E8624699E737BC9E853C531",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-06",
+   "mandante": "Comercial",
+   "placar": "2-1",
+   "visitante": "Ferroviário(F)",
+   "code": "0EA2FAA7D7AD4399D846B02CB44CC4EB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-09",
+   "mandante": "Flamengo",
+   "placar": "3-2",
+   "visitante": "Ferroviário(F)",
+   "code": "E86B6F31D8F342D208CF8D89D3B4CA10",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-13",
+   "mandante": "Flamengo",
+   "placar": "2-2",
+   "visitante": "Caiçara",
+   "code": "10FF40E459F1229ABCD85C1419F47D37",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-13",
+   "mandante": "Comercial",
+   "placar": "1-2",
+   "visitante": "River",
+   "code": "4D0D31B8AB0919BB1F3814C72901B8C0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-16",
+   "mandante": "Piauí",
+   "placar": "1-1",
+   "visitante": "Ferroviário(F)",
+   "code": "29F9D6E319501DA69B07C47DC23C0BC0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-20",
+   "mandante": "Auto Esporte",
+   "placar": "1-1",
+   "visitante": "Caiçara",
+   "code": "DDC5A90990544A84CF7D1186CC886AF8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-20",
+   "mandante": "Comercial",
+   "placar": "2-2",
+   "visitante": "Flamengo",
+   "code": "F988FCACCA54E11F4F2B1EF5B17D3759",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-23",
+   "mandante": "River",
+   "placar": "5-0",
+   "visitante": "Piauí",
+   "code": "872B98CFAC9C14D49BC0549C1842836C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-27",
+   "mandante": "Auto Esporte",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "BD0D0F1E2060514CA99AF18B4D3AFEA2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-27",
+   "mandante": "Caiçara",
+   "placar": "3-3",
+   "visitante": "Piauí",
+   "code": "79D69D0591C804AAA10E37C3A809D375",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-27",
+   "mandante": "Ferroviário(F)",
+   "placar": "1-4",
+   "visitante": "River",
+   "code": "48244F7413DDEF1C8BC45744C2DAB3A2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-09-30",
+   "mandante": "Flamengo",
+   "placar": "3-0",
+   "visitante": "Auto Esporte",
+   "code": "6B3205193F02CB36300FC15479AEB46E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-10-04",
+   "mandante": "Comercial",
+   "placar": "3-0",
+   "visitante": "Piauí",
+   "code": "D043453B9C77E280195E36DA7E819449",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-10-04",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Auto Esporte",
+   "code": "B56ECA90F0E401D277F3EB07ABBAD5BC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-10-04",
+   "mandante": "Ferroviário(F)",
+   "placar": "2-1",
+   "visitante": "Caiçara",
+   "code": "97D6993957FA8E49BCE72AE49123331C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-10-11",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "River",
+   "code": "7E42B7EB37A6049F4838325687102731",
+   "nota": "[River campeão do 2º Turno]"
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-10-11",
+   "mandante": "Caiçara",
+   "placar": "2-2",
+   "visitante": "Comercial",
+   "code": "DC9FC6445D8E9AC8699F5D316D35AAB6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2° Turno",
+   "data": "1964-10-11",
+   "mandante": "Ferroviário(F)",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "5AA23312F0127578002D3DAC758C4A58",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1964-10-18",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "River",
+   "code": "AF3A654293E14B1FA7457BEDF54BDBA1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1964-10-25",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "8AF3B4CC1A7CF49C3A6D82D422498E5C",
+   "nota": "[Flamengo campeão da 1ª Fase, levando 1 ponto de bonificação para a Final]"
+  },
+  {
+   "fase": "1ª Fase - Jogo Extra - Rebaixamento",
+   "data": "1964-11-06",
+   "mandante": "Auto Esporte",
+   "placar": "0-2",
+   "visitante": "Ferroviário(F)",
+   "code": "A88F9B908A3DE175DC4312E736539D28",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1964-11-01",
+   "mandante": "Piauí",
+   "placar": "1-2",
+   "visitante": "Caiçara",
+   "code": "71A588E995F6D831235B3E3743DB1477",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1964-11-05",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "code": "56C9F6AF3BA06A991E94DEF74EAE6FB6",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1964-11-08",
+   "mandante": "Flamengo",
+   "placar": "1-2",
+   "visitante": "Piauí",
+   "code": "AD679CD4FCC39FC69B3A7218808EB3DD",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1964-11-11",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Caiçara",
+   "code": "B08B64F601EE910A4C54AA6CB6D8BD9E",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1964-11-15",
+   "mandante": "Flamengo",
+   "placar": "3-0",
+   "visitante": "Comercial",
+   "code": "90721FF07EF6E1396F761305C3A8A4D2",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1964-11-18",
+   "mandante": "Piauí",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "0EC0D082D6669D8F576AC395FFA51B05",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1964-11-22",
+   "mandante": "River",
+   "placar": "1-3",
+   "visitante": "Flamengo",
+   "code": "C2EE31ED57B394E2DC0CF09B78607BB4",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1964-11-24",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Caiçara",
+   "code": "DB878659186856F0CA9F08B0D75D2E2F",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1964-11-29",
+   "mandante": "Piauí",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "2165C05F4C9371BDFDA2DB0D10F82EFA",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno",
+   "data": "1964-11-29",
+   "mandante": "Caiçara",
+   "placar": "4-1",
+   "visitante": "Comercial",
+   "code": "2B4AD4399620668A5FBB83809812924F",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Jogo Extra",
+   "data": "1964-12-02",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "33C18FB37644696EA47335FC0EB9F99A",
+   "nota": "[River campeão do 3º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1964-12-13",
+   "mandante": "River",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "2CCB5FE56D0B45EB73C7FA35CA86289D",
+   "nota": "[Flamengo campeão, por ter somado 3 pontos (um de bonificação)]"
+  },
+  {
+   "fase": "Final",
+   "data": "1964-12-16",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "9DE4223430C2EF50B728B0F8018975DB",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=4B7F968CC9A480D004393900BF4BD767&lang=pt-br",
+ "campeao": "Flamengo",
+ "vice": "River"
+}

@@ -1,0 +1,445 @@
+{
+ "jogos_registrados": "48",
+ "jogos_com_resultado": "48",
+ "gols": "120",
+ "completude": "61.98",
+ "artilheiro": "Batistinha (River), César (River) 8 gols",
+ "observacoes": "Pesquisa: Gerson Rodrigues Fonte: Revista Placar",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Parnaíba",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "5CA276FD9B8863901DF242BFA3526C0C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "43381A2DD18428CC065C889FEAE43799",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-23",
+   "mandante": "River",
+   "placar": "3-1",
+   "visitante": "Piauí",
+   "code": "F2C350CF0738B2B13D7D7D9007BED222",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-23",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Parnaíba",
+   "code": "9C2232FED4801897E6A3E7AC46339403",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-26",
+   "mandante": "Tiradentes",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "11722BF235669AB5626461DEA03DB9E1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-26",
+   "mandante": "Parnaíba",
+   "placar": "0-0",
+   "visitante": "River",
+   "code": "EC0A1ECAAEA1853B2505D9F02CFDAD24",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-30",
+   "mandante": "Tiradentes",
+   "placar": "2-0",
+   "visitante": "Piauí",
+   "code": "E67180FB51A296092DEF0F2A076DED04",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-30",
+   "mandante": "Flamengo",
+   "placar": "3-2",
+   "visitante": "Auto Esporte",
+   "code": "5F5F8FF184CC1360216A15C5D03FEF08",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-03",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "River",
+   "code": "E46984BC7C3E6FF1310DBDD71ECC78C9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-03",
+   "mandante": "Parnaíba",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "7E09275155EF65F1D875B63AE506073A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-06",
+   "mandante": "Tiradentes",
+   "placar": "2-0",
+   "visitante": "Parnaíba",
+   "code": "F8887126ADAE7AB7170475DB61478578",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-06",
+   "mandante": "Auto Esporte",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "A2D400335E5A06E429A7F084B3B9A2D3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-10",
+   "mandante": "Tiradentes",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "9C77ED98CF4958B682C18678D0004151",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-13",
+   "mandante": "River",
+   "placar": "4-0",
+   "visitante": "Auto Esporte",
+   "code": "7AE5ECBB5190CDF2EF997F315C059D0C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-17",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Tiradentes",
+   "code": "0943858B15BD5A9A767FB16DEB37E573",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-24",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Piauí",
+   "code": "BB9A5F111BC6F485AF57B692253AC571",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-24",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "198D89DF71EAA1A4BF5420E3E4780AAC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-24",
+   "mandante": "Parnaíba",
+   "placar": "0-0",
+   "visitante": "Tiradentes",
+   "code": "81A9B428205D9F47058A577538AFC55F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-27",
+   "mandante": "Piauí",
+   "placar": "4-2",
+   "visitante": "Parnaíba",
+   "code": "6E9F1A2544E66D751D1AA8B27E04806D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-27",
+   "mandante": "Auto Esporte",
+   "placar": "0-4",
+   "visitante": "Tiradentes",
+   "code": "D95BDDBF22CE2D6955260FECEFFC0BC0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-01",
+   "mandante": "Parnaíba",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "6D9CF1F2306603E3D90A12E09544CD1E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-04",
+   "mandante": "Auto Esporte",
+   "placar": "0-4",
+   "visitante": "River",
+   "code": "8821F57FE874EDFE960597DA28B5C53F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-04",
+   "mandante": "Piauí",
+   "placar": "0-3",
+   "visitante": "Flamengo",
+   "code": "24C541A8B833569FDD56D0C0A42A4514",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-08",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "CBE74929CABACD5C7C0C612B3AA253A3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-08",
+   "mandante": "Parnaíba",
+   "placar": "1-0",
+   "visitante": "Auto Esporte",
+   "code": "FA05B99BCAD63DF1B0B9459C4A5456C2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-12",
+   "mandante": "Tiradentes",
+   "placar": "0-0",
+   "visitante": "Piauí",
+   "code": "C9A4A7B7D9FA5BD24BFB26C8169C5085",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-15",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Tiradentes",
+   "code": "C73C1DFCC2FE91DCA2F82C3F337AADD7",
+   "nota": "[O Flamengo abandonou o campo aos 78 mim em função de um pênatli contra o clube] [Tiradentes ganhou os pontos da partida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-18",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Parnaíba",
+   "code": "3A7DA316638A040C07A0D06B20CC83D3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-18",
+   "mandante": "Piauí",
+   "placar": "1-2",
+   "visitante": "Auto Esporte",
+   "code": "9E38F7C698D72395980C84FE934B2156",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-22",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Tiradentes",
+   "code": "27884E15462513096B549469ABB0138C",
+   "nota": "[Partida suspensa no dia 01/07 por falta de energia elétrica aos 47' e novamente disputada em 22/07]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-07-25",
+   "mandante": "Tiradentes",
+   "placar": "5-1",
+   "visitante": "Auto Esporte",
+   "code": "C601FD9BA1DAAADD9ABD251A0B6983B3",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-07-25",
+   "mandante": "Piauí",
+   "placar": "3-1",
+   "visitante": "Flamengo",
+   "code": "A1B705A1C46B2963E78DDD107B72B858",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-07-29",
+   "mandante": "River",
+   "placar": "0-2",
+   "visitante": "Tiradentes",
+   "code": "DF013E9388F81CF26928799D80833B11",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-07-29",
+   "mandante": "Parnaíba",
+   "placar": "3-2",
+   "visitante": "Auto Esporte",
+   "code": "6EF9B4DF9B8FAB815DDB99696367ABB7",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-01",
+   "mandante": "Auto Esporte",
+   "placar": "3-2",
+   "visitante": "Flamengo",
+   "code": "7E27145764D06726C3230D0D1D722CFA",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-01",
+   "mandante": "Piauí",
+   "placar": "0-0",
+   "visitante": "River",
+   "code": "719F4FB1354604836F30B9073DD28210",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-05",
+   "mandante": "Tiradentes",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "370495035C4F11A70F38F4749B1DC754",
+   "nota": "[Caio Cambalhota 18 | Tião 40]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-05",
+   "mandante": "Auto Esporte",
+   "placar": "0-3",
+   "visitante": "River",
+   "code": "250919DE800E1C2047200AEA4073F061",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-05",
+   "mandante": "Parnaíba",
+   "placar": "2-0",
+   "visitante": "Piauí",
+   "code": "4A84DDC4FF90E20AFF57DE33665D7B8E",
+   "nota": "[Bido, Nonato Pirró 2T]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-08",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Parnaíba",
+   "code": "EF4AC24E69B9D34E92895DA4845500AF",
+   "nota": "[Batisitnha 42, Chumbinho 67]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-08",
+   "mandante": "Tiradentes",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "913E16714DBF940E1A86A6ABB799BCAD",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-12",
+   "mandante": "Tiradentes",
+   "placar": "1-0",
+   "visitante": "Parnaíba",
+   "code": "E2EACA1E8467ABB1A1C368949B2161F8",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-12",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "18CC51BD7CE5819F287681F447B59637",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-15",
+   "mandante": "Piauí",
+   "placar": "4-2",
+   "visitante": "Auto Esporte",
+   "code": "15085B552C748C575DD76ACC6101A15D",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1973-08-15",
+   "mandante": "Flamengo",
+   "placar": "4-4",
+   "visitante": "Parnaíba",
+   "code": "AC105CA0C99EBCBDB454472735960A6C",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1973-08-16",
+   "mandante": "River",
+   "placar": "WO-0",
+   "visitante": "Tiradentes",
+   "code": "CF7DBB0FC500F5D9E144A66811D3D4ED",
+   "nota": "[Tiradentes não compareceu]"
+  },
+  {
+   "fase": "Final",
+   "data": "1973-08-19",
+   "mandante": "River",
+   "placar": "1-2",
+   "visitante": "Tiradentes",
+   "code": "CC2DF1E1140FAE7D190CF59B56F4B519",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1973-08-22",
+   "mandante": "Tiradentes",
+   "placar": "0-0",
+   "visitante": "River",
+   "code": "8676B613E80ECCE9D521A935DCA911FE",
+   "nota": "[Pro 0-0] [Pen 2-3]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=FA0F3CAED06F0C8FD3F1756EE52B8C5B&lang=pt-br",
+ "campeao": "River",
+ "vice": "Tiradentes"
+}

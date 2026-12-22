@@ -1,0 +1,103 @@
+{
+ "jogos_registrados": "10",
+ "jogos_com_resultado": "10",
+ "gols": "50",
+ "completude": "48.50",
+ "artilheiro": "Valdinar (River) 10 gols",
+ "observacoes": "Pesquisa: Guillermo Alexander Rivera Fonte: Livro \"Piauí - 100 Anos de Futebol\" de Severino Gomes Filho",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "River",
+   "placar": "5-1",
+   "visitante": "Cruzeiro",
+   "code": "F83088A15244089BCEE8E4F5B5DA9DC9",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "River",
+   "placar": "3-2",
+   "visitante": "Fluminense",
+   "code": "CE6C1F14613BC0F1A0C11550659D278E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "River",
+   "placar": "7-2",
+   "visitante": "Artístico",
+   "code": "B15DEE886B5369A06DD207681827C146",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "River",
+   "placar": "4-0",
+   "visitante": "Santa Cruz",
+   "code": "7617BBCFC5CA9BA6B5118CA83DC1B911",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "River",
+   "placar": "3-3",
+   "visitante": "Auto Esporte",
+   "code": "507AAA85E568079731AA0DE021A8850E",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "code": "110C2D86433C78CA33D15F64B82ACEAD",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "River",
+   "placar": "4-2",
+   "visitante": "Auto Esporte",
+   "code": "57898B0CB27BA5107C56311DFA92746D",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "River",
+   "placar": "4-0",
+   "visitante": "Artístico",
+   "code": "594CD49753F7E56F0856B27B27E5B46A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "River",
+   "placar": "4-1",
+   "visitante": "Fluminense",
+   "code": "8A57216E789BD66B3DB87EF30E019F36",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "82C81E644822F3D620E09040DE9FF307",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BBCD439EB379682798CE764441E2F498&lang=pt-br",
+ "campeao": "River",
+ "vice": "Botafogo"
+}

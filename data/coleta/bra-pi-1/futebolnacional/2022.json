@@ -1,0 +1,571 @@
+{
+ "jogos_registrados": "62",
+ "jogos_com_resultado": "62",
+ "gols": "160",
+ "completude": "79.39",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-15",
+   "mandante": "Parnahyba",
+   "placar": "0-3",
+   "visitante": "Fluminense",
+   "code": "EF385822C96B5E76308293B9D1AAB898",
+   "nota": "[Mário Sérgio (2) 23, 63, Bismarck 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-15",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "4 de Julho",
+   "code": "66F1AB8BA8ECAE34A4E20988315FE76B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-15",
+   "mandante": "Oeirense",
+   "placar": "1-1",
+   "visitante": "River",
+   "code": "386F336BD30C6354A2A961E1404DC3D5",
+   "nota": "[Sávio 79 | Gleisinho 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-16",
+   "mandante": "Corisabbá",
+   "placar": "2-2",
+   "visitante": "Altos",
+   "code": "90F44C4BFCBF912FF570DE05FFFD1710",
+   "nota": "[Jeferson 50, Erverson 75p | Marconi 16, Betinho 60]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-18",
+   "mandante": "Fluminense",
+   "placar": "4-0",
+   "visitante": "Flamengo",
+   "code": "A9576DF9EDC50524C3E8D92FE09F3295",
+   "nota": "[Janeudo 34p, Mário Sérgio (2) 47, 75, Pio 49]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-19",
+   "mandante": "4 de Julho",
+   "placar": "1-0",
+   "visitante": "Oeirense",
+   "code": "DA3D60A39004E53E85322ABAA37289FF",
+   "nota": "[Wallace 51]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-19",
+   "mandante": "Altos",
+   "placar": "3-0",
+   "visitante": "Parnahyba",
+   "code": "D3E79F4A7AA62A6794C58BF96C782CB4",
+   "nota": "[Betinho (2) 22, 78, Acrizio 31]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-20",
+   "mandante": "River",
+   "placar": "3-0",
+   "visitante": "Corisabbá",
+   "code": "D93ACAD34EB41B5F2790DD5C855B14F9",
+   "nota": "[Gleisinho 10, Juninho Arcanjo 31p, Adeilson 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-22",
+   "mandante": "Oeirense",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "DBCE722311C63F3E59568F6C551B6AB5",
+   "nota": "[Aurélio 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-22",
+   "mandante": "Parnahyba",
+   "placar": "1-1",
+   "visitante": "4 de Julho",
+   "code": "516F368D6B047196C42F387FE10C6646",
+   "nota": "[Isac 87 | Sidney 59]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-23",
+   "mandante": "Corisabbá",
+   "placar": "0-2",
+   "visitante": "Fluminense",
+   "code": "EE26011A00AA59AE66F0DBD5D042AF27",
+   "nota": "[Edu Oliveira 69, Pio 90+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-26",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Altos",
+   "code": "0CB8ED6AFB51CDD198715A9123A47701",
+   "nota": "[Marciano 54, Juninho Arcanjo 58]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-26",
+   "mandante": "Corisabbá",
+   "placar": "0-2",
+   "visitante": "Parnahyba",
+   "code": "BB3B8D1066BE93531445DC38BF7B783A",
+   "nota": "[Kakim 45, Alex Maranhão 58]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-27",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "4 de Julho",
+   "code": "42275F15EEDB0AC4CE33CBDFFBED7E6F",
+   "nota": "[Eduardo 64 | Mário Sérgio 06 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-29",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "1808FB8EE5C66BCFE9BC4EC7E2C5E9D4",
+   "nota": "[Marciano 25]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-01-29",
+   "mandante": "Oeirense",
+   "placar": "1-1",
+   "visitante": "Corisabbá",
+   "code": "D7436E86707A9485C87496C7368B1E38",
+   "nota": "[Muller Fernandes 57 | Éder Guerreiro 47]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-02",
+   "mandante": "Altos",
+   "placar": "1-0",
+   "visitante": "Oeirense",
+   "code": "B0595D90CE63FC39F61533920677778F",
+   "nota": "[Manoel 75]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-03",
+   "mandante": "Flamengo",
+   "placar": "2-3",
+   "visitante": "Corisabbá",
+   "code": "873E0093A8EF085C57B4DF1C35B3407A",
+   "nota": "[Charles 34, Caio 37 | Kary 58, Erverson (2) 66, 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-05",
+   "mandante": "Parnahyba",
+   "placar": "4-1",
+   "visitante": "Oeirense",
+   "code": "72170E84581B13A9DEFA0CC4C7499E84",
+   "nota": "[Isac (2) 13, 45+1, Alex Maranhão 16, Kakim 59 | Rogério Sena 69]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-06",
+   "mandante": "4 de Julho",
+   "placar": "1-0",
+   "visitante": "River",
+   "code": "74DC47015D6A2244E5C26B805CBFA359",
+   "nota": "[Ítalo Pica-Pau 52]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-09",
+   "mandante": "Oeirense",
+   "placar": "2-3",
+   "visitante": "Fluminense",
+   "code": "9DA07B37BD0D3771560EC190B0A28D2F",
+   "nota": "[Muller 35, Rogério Sena 72 | Michel 09, Mário Sérgio 10, Pio 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-09",
+   "mandante": "River",
+   "placar": "2-2",
+   "visitante": "Parnahyba",
+   "code": "EA87A06433B70350B8F5FC8CC02E86BE",
+   "nota": "[Emerson 25, Nilo 60 | Kakim 22, Ângelo 51]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-10",
+   "mandante": "4 de Julho",
+   "placar": "0-0",
+   "visitante": "Altos",
+   "code": "680CD6C02D2AB6CA0DABBB7B0F5204F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-12",
+   "mandante": "Parnahyba",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "118121925F2F932BE3B91423750D4069",
+   "nota": "[Yierin 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-12",
+   "mandante": "River",
+   "placar": "3-5",
+   "visitante": "Fluminense",
+   "code": "71027A794FCCB4C110B49F6209D9CFCA",
+   "nota": "[Jomar 22, Juninho Arcanjo 40, Marciano 46 | Pio 16, Tarcísio 48, Mário Sérgio (2) 58, 90+1, Eduardo 72] [Adiado do dia 01/02/2022 em função de casos de COVID no River]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-13",
+   "mandante": "Oeirense",
+   "placar": "0-4",
+   "visitante": "Altos",
+   "code": "90E67C031869DF3F4A21589FAC671F0D",
+   "nota": "[Manoel 32, Betinho (2) 48, 50, Elielton 64]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-13",
+   "mandante": "Corisabbá",
+   "placar": "2-3",
+   "visitante": "4 de Julho",
+   "code": "B8F1A7F0C53DBE1E464F602ADF24CDCC",
+   "nota": "[Erverson 41, Pedro Santos 86 | Leandro Costa 63, Cinelton 87, Mauro 90+5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-15",
+   "mandante": "Fluminense",
+   "placar": "5-0",
+   "visitante": "Parnahyba",
+   "code": "5EAEC3FFFE37A8590EC7A6BE4832C6AA",
+   "nota": "[Mário Sérgio (3) 02, 72, 78, Michel 33, Alex Maranhão 70 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-16",
+   "mandante": "4 de Julho",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "A6AD47D8CA84FF216FD11B3D576CAE4B",
+   "nota": "[João Pedro 56]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-20",
+   "mandante": "Flamengo",
+   "placar": "0-4",
+   "visitante": "Fluminense",
+   "code": "EE97D749837FF3E7BCF7448B02C1FB71",
+   "nota": "[Mário Sérgio (2) 45+3, 59, Ramon 55, Tarcísio 74]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-20",
+   "mandante": "Corisabbá",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "4D75374CC4ABB4D622DB69ABE4D5BB01",
+   "nota": "[Maxwell 56 (contra), Paulo Júnior 72 | Adeilson 37]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-23",
+   "mandante": "Altos",
+   "placar": "1-0",
+   "visitante": "River",
+   "code": "A63DE9E0B0342FA03037D5DA3E588D50",
+   "nota": "[Betinho 73]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-26",
+   "mandante": "Flamengo",
+   "placar": "1-2",
+   "visitante": "Oeirense",
+   "code": "384260F7DECB7EB21A4E4F13816D3718",
+   "nota": "[Willian Carioca 05 | João Paulo 45, Caio 52]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-02-27",
+   "mandante": "4 de Julho",
+   "placar": "5-0",
+   "visitante": "Parnahyba",
+   "code": "C29F51AA0A95D1DCF9B92E98679AD18C",
+   "nota": "[Wallace 07p, Pedrinho (2) 08, 55, João Pedro 47, Rincon 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-03",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Corisabbá",
+   "code": "38F8DAC6E019200DFCD305FB843D6984",
+   "nota": "[Michel 59]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-05",
+   "mandante": "Oeirense",
+   "placar": "1-1",
+   "visitante": "4 de Julho",
+   "code": "FE83DBA9B25D380A0E86B936B56FE31A",
+   "nota": "[João Paulo 15 | Mauro 45+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-06",
+   "mandante": "River",
+   "placar": "5-1",
+   "visitante": "Flamengo",
+   "code": "C6C2E32F7DD09FD99C0125C07F51FD06",
+   "nota": "[Bruno Gomes 09, Gleisinho 22, Wilson Potiguar 45, Gersinho (2) 67, 74 | Tito 35]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-06",
+   "mandante": "Parnahyba",
+   "placar": "1-0",
+   "visitante": "Corisabbá",
+   "code": "6033FFE3039C04C7120A43124901024C",
+   "nota": "[Isac 28]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-09",
+   "mandante": "Altos",
+   "placar": "2-2",
+   "visitante": "Corisabbá",
+   "code": "B6F777E841D2A6FFE20880625891BA85",
+   "nota": "[Manoel (2) 40, 44 | Vinícius 48, Éder Guerreiro 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-10",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Oeirense",
+   "code": "3BD1AD007C0A3089BF5BABE42C5053C6",
+   "nota": "[Adeilson 01 | Aurélio 17]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-12",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Altos",
+   "code": "A4D17DD0FEF439B6AF4F7B1932F52E70",
+   "nota": "[Elielton 11c]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-13",
+   "mandante": "Corisabbá",
+   "placar": "1-1",
+   "visitante": "Oeirense",
+   "code": "222F8CE3E701789E9F194BA074633627",
+   "nota": "[Netho 40c | Rayro 52c]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-15",
+   "mandante": "Flamengo",
+   "placar": "0-4",
+   "visitante": "Parnahyba",
+   "code": "82F9442DCDE4AE3ED4CDD2282B627D88",
+   "nota": "[Isac 57, Gilmar Bahia 61c, Alan Fabrício 76, Papel 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-16",
+   "mandante": "4 de Julho",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "code": "0FB4CF2CF1E8EE3C988DE290BF3D9653",
+   "nota": "[Rincon 08 | Mário Sérgio 65]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-20",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "107BB505FBC397506977F942DCAAB469",
+   "nota": "[Ju Alagoano 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-22",
+   "mandante": "Altos",
+   "placar": "7-1",
+   "visitante": "Flamengo",
+   "code": "53BF73593D40B189CCBAA402D28179AE",
+   "nota": "[Tibiri (2) 28, 55, Manoel (3) 31, 61, 90, Lucas Sousa 34, Netinho 88 | João Vitor 73]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-25",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "4 de Julho",
+   "code": "DDE39C24B911CCF7FE8812DD55D33A5B",
+   "nota": "[Andrey 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-25",
+   "mandante": "Parnahyba",
+   "placar": "1-1",
+   "visitante": "Altos",
+   "code": "10824443D9C3349E366355BA0C9EEEDD",
+   "nota": "[Lussandro 02 | Manoel 07]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-27",
+   "mandante": "Corisabbá",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "7E583A7B1AD9951D1E65694633860F13",
+   "nota": "[PH 08, Jadson 34]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-28",
+   "mandante": "Altos",
+   "placar": "1-0",
+   "visitante": "4 de Julho",
+   "code": "0AB4C6BBD700A1D950ECB9CDC2E407B9",
+   "nota": "[Wilsinho 08 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-28",
+   "mandante": "Oeirense",
+   "placar": "0-1",
+   "visitante": "Parnahyba",
+   "code": "7C96D495DFD439152C6AA726C565DC58",
+   "nota": "[Isac 37]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-03-31",
+   "mandante": "Altos",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "code": "758BAA037AA88A13D6075B506C3447F6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-04-03",
+   "mandante": "4 de Julho",
+   "placar": "2-0",
+   "visitante": "Corisabbá",
+   "code": "D069AA652F6C6A40EAE5A588AF876D19",
+   "nota": "[Ítalo Pica-Pau 58, Rincon 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-04-03",
+   "mandante": "Parnahyba",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "97CC7C6A2AE27730783376AB24D707FB",
+   "nota": "[Isac 84, Kakim 90+1 | Gleisinho 63]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-04-03",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Oeirense",
+   "code": "5E7DC05764364D65E81090C5087278AB",
+   "nota": "[Janeudo 12, Júnior Quixadá 80 | Júnior Juazeiro 53]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2022-04-03",
+   "mandante": "Flamengo",
+   "placar": "0-6",
+   "visitante": "Altos",
+   "code": "2D0C909E22308F9A23BB9E39E1AFD7C0",
+   "nota": "[Danillo Bala (3) 07p, 19, 38, Willian 09, Lucas Sousa 49, Stuart 56]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2022-04-06",
+   "mandante": "Parnahyba",
+   "placar": "3-0",
+   "visitante": "Altos",
+   "code": "DA9CEA0D15901D5C0D7701D207793F23",
+   "nota": "[Isac 41, Paulinho 45+2, Vinícius Leandro 46 (contra)]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2022-04-09",
+   "mandante": "4 de Julho",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "code": "E021F79A31360C463D5C27A4B5A8A996",
+   "nota": "[Mauro 52 | Mário Sérgio 39]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2022-04-12",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "4 de Julho",
+   "code": "F73689DFD3BC3BE2FF2182B708F1E93B",
+   "nota": "[Mário Sérgio 34]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2022-04-13",
+   "mandante": "Altos",
+   "placar": "2-0",
+   "visitante": "Parnahyba",
+   "code": "77E3CB262132079D874B7893CB390A93",
+   "nota": "[Tibiri 88, Manoel 90+1]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2022-04-21",
+   "mandante": "Parnahyba",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "code": "6F2CC8FFDE033850D10222C89E2DD894",
+   "nota": "[Tiaguinho 81]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2022-04-30",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Parnahyba",
+   "code": "CFBC80E8928E4F34644756F7CD111761",
+   "nota": "[Isac 45+2]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F781D6E7D3EC72C40D2FE5DFEB19A1CA&lang=pt-br",
+ "campeao": "Fluminense",
+ "vice": "Parnahyba"
+}

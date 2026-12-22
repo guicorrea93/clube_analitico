@@ -1,0 +1,373 @@
+{
+ "jogos_registrados": "40",
+ "jogos_com_resultado": "40",
+ "gols": "108",
+ "completude": "78.13",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "2022-02-13",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "ADESG",
+   "code": "C15834C9F448DFC072147BCE80731706",
+   "nota": "[Yarlen 17]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-02-13",
+   "mandante": "Humaitá",
+   "placar": "4-0",
+   "visitante": "Independência",
+   "code": "42BF17B2B7508B3067C007EDC75832BE",
+   "nota": "[Caíque 10, Luiz Fernando 25, Wagnão Balotelli 32, Daniego 74]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-02-16",
+   "mandante": "Galvez",
+   "placar": "4-0",
+   "visitante": "Andirá",
+   "code": "B55295D899843C3FB4D1901F8418D463",
+   "nota": "[Raul 21, Franklin 38, Jeferson (2) 72, 90+2]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-02-16",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Plácido de Castro",
+   "code": "73A27F2CFA8C4ACD7AF8909E3918F5E1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-02-24",
+   "mandante": "Vasco da Gama",
+   "placar": "1-0",
+   "visitante": "Náuas",
+   "code": "F61B73AD63BD425CC85EC689950C3814",
+   "nota": "[JoÃ£o Paulo 42p] [Adiado do dia 20/02 devido Ã s chuvas]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-02-24",
+   "mandante": "Rio Branco",
+   "placar": "2-2",
+   "visitante": "Plácido de Castro",
+   "code": "40C25F024E7D6AED4D2D00CAB3D22D63",
+   "nota": "[Wanderson (2) 10, 75c | Ismael 52p, Adriano 81c] [Adiado do dia 19/02 devido Ã s chuvas]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-02",
+   "mandante": "São Francisco",
+   "placar": "1-1",
+   "visitante": "Humaitá",
+   "code": "432CF050B1AA4FCEBEA4E45C5CF50A9B",
+   "nota": "[GessÃ© 45+2 | Daniego 37] [Adiado do dia 19/02 devido Ã s chuvas]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-03",
+   "mandante": "ADESG",
+   "placar": "0-1",
+   "visitante": "Náuas",
+   "code": "C9DDF41B79F9A2666626B56FC85128CF",
+   "nota": "[Wagner 86p]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-03",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Vasco da Gama",
+   "code": "B147425AE42601579EB63BE94615DEC8",
+   "nota": "[Dan 68, Bebê 85 | João Paulo 31]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-06",
+   "mandante": "Galvez",
+   "placar": "0-1",
+   "visitante": "São Francisco",
+   "code": "732EE453EC3DC9B6EC4C3C1EC18B159E",
+   "nota": "[Chico 68]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-06",
+   "mandante": "Andirá",
+   "placar": "3-3",
+   "visitante": "Independência",
+   "code": "DAEE0FD6AA9A7B1D1BC256C5745DAA82",
+   "nota": "[Marllon 29, Luiz (2) 52, 53 | Victor 06, Ygo 87, Marcos 90+4]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-08",
+   "mandante": "Plácido de Castro",
+   "placar": "2-2",
+   "visitante": "ADESG",
+   "code": "1242B11AA34AC914FDE7C0FBF7AB3671",
+   "nota": "[Ismael 49, Juninho 90+6 | Renner 27, Ciel 40]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-09",
+   "mandante": "Rio Branco",
+   "placar": "4-1",
+   "visitante": "Vasco da Gama",
+   "code": "77316B66B194B5E87F943D88E63ED0B5",
+   "nota": "[Negueba 45+1, Santos 46, Luan 50, Matheus Nego 60 | Lucas Choco 09]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-09",
+   "mandante": "Náuas",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "082A847A5BBD88C8255BB10015C15588",
+   "nota": "[Euller 07 | Bebê 17]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-12",
+   "mandante": "Andirá",
+   "placar": "0-2",
+   "visitante": "Humaitá",
+   "code": "FED7E9BA2BE9C9512DD98F44C0A66A83",
+   "nota": "[Wagner 12, Fabinho 79]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-16",
+   "mandante": "Independência",
+   "placar": "0-4",
+   "visitante": "Galvez",
+   "code": "704437BAA10CE01BE020E039B639C8F8",
+   "nota": "[Mateus Andrade 32, John (2) 39, 90+15, Thalis 52] [Adiado do dia 13/03 por causa das chuvas]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-16",
+   "mandante": "ADESG",
+   "placar": "2-0",
+   "visitante": "Vasco da Gama",
+   "code": "2CFE07D46B02C312BCA133FC0A501DBB",
+   "nota": "[Yarles 39, Renner 67] [Adiado do dia 13/03 por causa das chuvas]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-20",
+   "mandante": "Plácido de Castro",
+   "placar": "0-0",
+   "visitante": "Náuas",
+   "code": "CFFC6B3A42FBA8ADAE40903725B1C6EE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-20",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "DE364FAC876843340AF93A83BC171034",
+   "nota": "[Wanderson 25]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-23",
+   "mandante": "São Francisco",
+   "placar": "2-2",
+   "visitante": "Andirá",
+   "code": "AA794B690C6D07F29EAC13708BCB7036",
+   "nota": "[Vicente 80, Matheus Damasceno 86 | Moeda 60, Luiz 68]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-23",
+   "mandante": "Vasco da Gama",
+   "placar": "2-6",
+   "visitante": "Plácido de Castro",
+   "code": "8D3287B84EE60DCE1A7B8E9C573BFDB9",
+   "nota": "[Erick 03, Paulo 27 | Juninho 08, Ismael (3) 17, 43, 90+1, Adriano 39, Bruno 88]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-27",
+   "mandante": "Náuas",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "78AAB28FC210699A924889445C8BD7F6",
+   "nota": "[André 17]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-27",
+   "mandante": "Humaitá",
+   "placar": "1-1",
+   "visitante": "Galvez",
+   "code": "6CA759183F02058AA7E22BE43EC38F75",
+   "nota": "[Daniego 83 | Thalis 54]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-29",
+   "mandante": "Independência",
+   "placar": "2-0",
+   "visitante": "São Francisco",
+   "code": "DDC14DF19AD47229F5D717E91AA1FBEB",
+   "nota": "[Victor Emanuell (2) 34, 73]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2022-03-29",
+   "mandante": "ADESG",
+   "placar": "3-0",
+   "visitante": "Atlético",
+   "code": "F73F8AEA2D1FAE083B976C83EADB18BC",
+   "nota": "[Chumbinho 59, Ciel 73, Juninho 83]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-02",
+   "mandante": "Náuas",
+   "placar": "0-1",
+   "visitante": "Galvez",
+   "code": "8AE3B58B8950FB2DBA378668F5013EB2",
+   "nota": "[John 73]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-03",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "Humaitá",
+   "code": "382165ABE339D34AC9DE2BFA185CBB42",
+   "nota": "[Fabinho 37p]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-03",
+   "mandante": "São Francisco",
+   "placar": "0-0",
+   "visitante": "ADESG",
+   "code": "3B1830DB72E9C39B7799C01FF5EF3EEC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-06",
+   "mandante": "Galvez",
+   "placar": "1-1",
+   "visitante": "ADESG",
+   "code": "A751275F9CB15E32A3F68B92382689B0",
+   "nota": "[Thalis 45 | Juninho 32]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-06",
+   "mandante": "Náuas",
+   "placar": "1-5",
+   "visitante": "Humaitá",
+   "code": "E1883ABBB327C101E1E252D3258C1B37",
+   "nota": "[Felipe 28 | Fabinho (3) 09, 11, 46, Caíque 35, Mamude 64]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-07",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "São Francisco",
+   "code": "1CD8F4AD8FFDBADEFE447FC6F2293AD4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-09",
+   "mandante": "Humaitá",
+   "placar": "2-1",
+   "visitante": "ADESG",
+   "code": "F0EB4F19A7DD53308AD78FE63B5A080B",
+   "nota": "[Daniego 15, Fabinho 30 | Alifi 71]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-10",
+   "mandante": "Náuas",
+   "placar": "0-3",
+   "visitante": "Rio Branco",
+   "code": "739450C4C30A06944537A0DDA064B13B",
+   "nota": "[Matheus Nego (2) 33, 66p, Wanderson 85]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-10",
+   "mandante": "Galvez",
+   "placar": "1-2",
+   "visitante": "São Francisco",
+   "code": "FA999360899500AA3AF278C1AB31CBDA",
+   "nota": "[Lukinhas 47 | Douglas 27, Matheus Damasceno 69]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-13",
+   "mandante": "Humaitá",
+   "placar": "2-0",
+   "visitante": "Galvez",
+   "code": "AD293E13A1108C54CD836E0F8474BC35",
+   "nota": "[Fabinho 13p, Daniego 55]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-13",
+   "mandante": "ADESG",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "87246CB6172733B45ACC427B596C3B65",
+   "nota": "[Juninho 65, Ciel 73 | Wanderson 30]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-14",
+   "mandante": "São Francisco",
+   "placar": "3-0",
+   "visitante": "Náuas",
+   "code": "AD004186FE2DA5B3CFB524984BECA673",
+   "nota": "[Mateus Ceará 23, Baby 72, Tonho Cabañas 90+4]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-20",
+   "mandante": "Humaitá",
+   "placar": "1-2",
+   "visitante": "São Francisco",
+   "code": "B8F14976499758E56F9ADF3860906CBE",
+   "nota": "[Aldair 25 | Diego 39, Baby 52]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-20",
+   "mandante": "ADESG",
+   "placar": "4-1",
+   "visitante": "Náuas",
+   "code": "9F07915B50720F31C142C94650275419",
+   "nota": "[Ciel 45+2, Juninho 61, Bruno 87, Lelão 90+5 | Otávio 57]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2022-04-21",
+   "mandante": "Rio Branco",
+   "placar": "2-4",
+   "visitante": "Galvez",
+   "code": "FA0AE92B2EF32FB71907DD5D83195698",
+   "nota": "[Matheus Nego 63, Ramon Mineiro 66 | Luís 49, Wanderson Jordão 54, Ryan 77, Lukinhas 82]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1FD3E3F6CE9A5439D28C02A62612B41E&lang=pt-br",
+ "campeao": "Humaitá",
+ "vice": "São Francisco"
+}

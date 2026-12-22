@@ -1,0 +1,382 @@
+{
+ "jogos_registrados": "41",
+ "jogos_com_resultado": "41",
+ "gols": "109",
+ "completude": "84.38",
+ "artilheiro": "Daniego (Vasco da Gama) 8 gols",
+ "observacoes": "Independência campeão e Humaitá vice-campeão. Atlético, Náuas e Andirá foram rebaixados",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "2024-02-17",
+   "mandante": "Andirá",
+   "placar": "0-0",
+   "visitante": "ADESG",
+   "code": "485CDA7DFDCC82AAE9BF1325A210C686",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-02-17",
+   "mandante": "Náuas",
+   "placar": "2-2",
+   "visitante": "Galvez",
+   "code": "642D27A78A7B65523FEE0BAF3F1D066D",
+   "nota": "[Badu 37, Eduardo 89 | Lucas Cassiano 63p, Caio 67]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-02-25",
+   "mandante": "Independência",
+   "placar": "2-1",
+   "visitante": "Vasco da Gama",
+   "code": "F0325EA64E83C14733598E934A97FF3F",
+   "nota": "[Tanque 45, Kaká 87 | Dudu 47]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-02-25",
+   "mandante": "Atlético",
+   "placar": "0-3",
+   "visitante": "Rio Branco",
+   "code": "B8796622D55A4CB8EE326D1C4CD74A11",
+   "nota": "[Tonny 42, Jackson 49, Wellerson Uberaba 77]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-03",
+   "mandante": "Plácido de Castro",
+   "placar": "1-0",
+   "visitante": "Náuas",
+   "code": "448AA0B4B6D7B6D11F714F67DD05FB4F",
+   "nota": "[Chico 11]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-03",
+   "mandante": "São Francisco",
+   "placar": "1-2",
+   "visitante": "Humaitá",
+   "code": "C3C18F1E0CC6A890987B5D7A669A5437",
+   "nota": "[Denilson 72 | Ewerthon 38, André Lima 81]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-06",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Andirá",
+   "code": "A419E462597C6C34D66765D25963823B",
+   "nota": "[Emerson Tubarão 75]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-06",
+   "mandante": "Galvez",
+   "placar": "0-0",
+   "visitante": "São Francisco",
+   "code": "942F1C4BFDDCD537FF26430B8190F116",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-10",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Vasco da Gama",
+   "code": "04F61765E46C8A06887F859427A20149",
+   "nota": "[Tonny 58, Denilson 77p]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-10",
+   "mandante": "ADESG",
+   "placar": "0-0",
+   "visitante": "Independência",
+   "code": "A134B6BFD08BF7E394303DE6C41A1787",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-16",
+   "mandante": "Humaitá",
+   "placar": "4-0",
+   "visitante": "Náuas",
+   "code": "1556B9DB6BAD1E8B76DA183A7F6081FE",
+   "nota": "[Felipe Augusto 58p, André Lima (2) 71, 87, Ewerthon Braga 90+3]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-16",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Andirá",
+   "code": "A9F350DEFD792D2AAD93E3256BEFDAA7",
+   "nota": "[Vytinho 27]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-19",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "ADESG",
+   "code": "6B06CCA39C2FD24476A59EB78DBD2FA5",
+   "nota": "[Dudu 51, Daniego 68 | Patrick 45+2f]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-19",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Independência",
+   "code": "B7A2AE2479416014E133A1F5B94FE1BF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-23",
+   "mandante": "Plácido de Castro",
+   "placar": "1-2",
+   "visitante": "Galvez",
+   "code": "C6EAED7E5B55476E71D204492D22F13B",
+   "nota": "[Chico 34 | Lucas Cassiano (2) 13, 69]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-23",
+   "mandante": "ADESG",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "5EE0DC8F91F157875F2E2875200FB6AA",
+   "nota": "[Felipinho 44 | Alê 37]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-26",
+   "mandante": "Náuas",
+   "placar": "0-2",
+   "visitante": "São Francisco",
+   "code": "8508DDE2F2B517063CE5086E66760C03",
+   "nota": "[Ditho (2) 01c, 86]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-26",
+   "mandante": "Humaitá",
+   "placar": "1-0",
+   "visitante": "Plácido de Castro",
+   "code": "9832D669695AC1C86CC90E6B9A0EBF8A",
+   "nota": "[Ewerthon Braga 45+3]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-30",
+   "mandante": "Vasco da Gama",
+   "placar": "4-0",
+   "visitante": "Atlético",
+   "code": "E911A538A92D66924DD3C88629A4953A",
+   "nota": "[Lucas Capixaba 06, Daniego 17, Jerônimo 79, Korea 89]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-03-30",
+   "mandante": "Andirá",
+   "placar": "1-3",
+   "visitante": "Independência",
+   "code": "76C0B11A2487BF3FDCCD96FA16894387",
+   "nota": "[Fabrício 16 | Kaká 59, Erik 77, Catatau 87]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-04-02",
+   "mandante": "Andirá",
+   "placar": "1-5",
+   "visitante": "Vasco da Gama",
+   "code": "6F26FF12B90CFD8C89CFC4FE4EE5EE04",
+   "nota": "[Breno 32 | Daniego 39, Lucas Capixaba 41, Jerônimo 69, Dudu 76, Ângelo 90]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-04-02",
+   "mandante": "Galvez",
+   "placar": "0-4",
+   "visitante": "Humaitá",
+   "code": "B08E82DD4B0E3B9D3E5D88870A6D6174",
+   "nota": "[Ewerthon (2) 31, 45+2, Thalis 54, André Lima 80]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-04-05",
+   "mandante": "ADESG",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "0F572AC81193858A9ACB35C7C0485FDD",
+   "nota": "[Índio 09, Vinícius 64]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-04-06",
+   "mandante": "São Francisco",
+   "placar": "2-1",
+   "visitante": "Plácido de Castro",
+   "code": "7407D15BB4CBB9DBF90A23612D042AB2",
+   "nota": "[Ditho 41, Aruoture 56 | Leandro Bahia 90+3]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2024-04-06",
+   "mandante": "Independência",
+   "placar": "2-2",
+   "visitante": "Rio Branco",
+   "code": "0092B8871046C2E755E22D849409B964",
+   "nota": "[Félix (2) 35p, 76 | Índio 18, Robert Ribeiro 90+5]"
+  },
+  {
+   "fase": "Decisão do Rebaixamento",
+   "data": "2024-04-10",
+   "mandante": "Atlético",
+   "placar": "0-4",
+   "visitante": "Plácido de Castro",
+   "code": "8AF34110750CCBD64B606907DAE7A141",
+   "nota": "[Pablo 14, Ismael 61, Marllon 82, Layo 85]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-10",
+   "mandante": "São Francisco",
+   "placar": "1-1",
+   "visitante": "Humaitá",
+   "code": "4C24E31CE639A9A2A3DAEF05D6F52C20",
+   "nota": "[Denilson 08 | Aldair 36]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-11",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Galvez",
+   "code": "84446C61CC828A70FA4BC585BE04315D",
+   "nota": "[Fellipe Andrade 79]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-11",
+   "mandante": "Vasco da Gama",
+   "placar": "0-2",
+   "visitante": "Independência",
+   "code": "702379F6FD738EFBBF1C3297C4E45519",
+   "nota": "[Matheus 73, Marquinho 77]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-14",
+   "mandante": "Humaitá",
+   "placar": "2-1",
+   "visitante": "Independência",
+   "code": "6788B8282606D87FCB16F517156738BA",
+   "nota": "[Ewerthon 04, Gabriel 45+5 | Félix 72]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-14",
+   "mandante": "São Francisco",
+   "placar": "1-2",
+   "visitante": "Galvez",
+   "code": "2DB036DE454DDDB45B2FA20AC72A7B16",
+   "nota": "[Caio 58 | Lucas Cassiano (2) 14, 75]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-15",
+   "mandante": "Rio Branco",
+   "placar": "3-3",
+   "visitante": "Vasco da Gama",
+   "code": "F361330B09D0DE4BB1742C26B7F74977",
+   "nota": "[Wellerson Uberaba 21, Carrapeta 51, Vytinho 88 | Daniego 37, Raelison 90+3, Bolacha 90+7]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-17",
+   "mandante": "Galvez",
+   "placar": "1-1",
+   "visitante": "Independência",
+   "code": "53AF26C74959CC15FE4ED4D7D496E3C2",
+   "nota": "[Johnson 19 | Leozinho 78]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-18",
+   "mandante": "São Francisco",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "4AEB6EC74E49C16C0CFB89697C79D429",
+   "nota": "[Vitor 71]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-18",
+   "mandante": "Humaitá",
+   "placar": "1-1",
+   "visitante": "Vasco da Gama",
+   "code": "50F09E4B5BD919F4EAAAFBAEE7C6F42C",
+   "nota": "[Vitinho 07f | Daniego 90+5p]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-21",
+   "mandante": "Galvez",
+   "placar": "2-2",
+   "visitante": "Humaitá",
+   "code": "1118BA2A4900A0720D41826DF123A667",
+   "nota": "[Miranda 64, Lucas Cassiano 78 | Vinícius 04, Jorge Lopes 90+8p]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-21",
+   "mandante": "Independência",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "3925A659E9D7C00BDDC6993AFB2650A7",
+   "nota": "[Matheus 85]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-22",
+   "mandante": "Vasco da Gama",
+   "placar": "4-1",
+   "visitante": "São Francisco",
+   "code": "0651471187F2F548E794F26155A24C24",
+   "nota": "[Daniego (2) 32, 37, Geovani Silva 81, Raelison 90+5 | Carlos Augusto 83]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-25",
+   "mandante": "Rio Branco",
+   "placar": "0-3",
+   "visitante": "Humaitá",
+   "code": "55FDA97829ACBCCD7473BBEFF19F1DAE",
+   "nota": "[Aldair 04, Fabinho 19, Ewerthon Braga 41]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-25",
+   "mandante": "Independência",
+   "placar": "4-1",
+   "visitante": "São Francisco",
+   "code": "886E3695FAE12ED40F15F56BAE2C4F99",
+   "nota": "[Ruan 44, Reginaldo 57, Leozinho 77, Matheus 85 | Keslley 55]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2024-04-26",
+   "mandante": "Galvez",
+   "placar": "2-3",
+   "visitante": "Vasco da Gama",
+   "code": "C8C00EF98FB6563F9B23CBA0DFB1770D",
+   "nota": "[Lucas Cassiano 31, Martony 77 | Weverton 21, Daniego 48, Korea 74]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=26E51BE1176060EDB003592E2CBA3EA3&lang=pt-br",
+ "campeao": "Independência",
+ "vice": "Humaitá"
+}

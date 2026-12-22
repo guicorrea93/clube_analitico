@@ -1,0 +1,643 @@
+{
+ "jogos_registrados": "70",
+ "jogos_com_resultado": "70",
+ "gols": "215",
+ "completude": "55.43",
+ "artilheiro": "Edílson (River) 19 gols Edílson (River)",
+ "observacoes": "River campeão e Tiradentes vice-campeão",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-06",
+   "mandante": "Comercial",
+   "placar": "0-4",
+   "visitante": "Piauí",
+   "code": "EE6F2871E8DE951418ACE3475CE73172",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-06",
+   "mandante": "Picos",
+   "placar": "0-1",
+   "visitante": "Tiradentes",
+   "code": "94822292A2D09E7E22099793970AC21D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-06",
+   "mandante": "Parnaíba",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "7AFBC9CC20AB082D1A1F5D7618EC98E9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-06",
+   "mandante": "River",
+   "placar": "4-0",
+   "visitante": "Auto Esporte",
+   "code": "2299183C28E37ADC1AFF37DCD68F30A9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-13",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "7E081D75D02D7C9C44E4E9AF8DE628AA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-13",
+   "mandante": "Parnaíba",
+   "placar": "2-2",
+   "visitante": "Piauí",
+   "code": "05172896EEDBB3498A675F9C4A5D72E6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-13",
+   "mandante": "Picos",
+   "placar": "1-4",
+   "visitante": "River",
+   "code": "5855F22A3C503B4E7F5962A59304E8CE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-13",
+   "mandante": "Flamengo",
+   "placar": "3-2",
+   "visitante": "Tiradentes",
+   "code": "06EE0641CCBC3BA4913E62F67EF80DC6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-16",
+   "mandante": "Piauí",
+   "placar": "3-2",
+   "visitante": "Auto Esporte",
+   "code": "B596772FD4B1225E6672F2DB939CB009",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-16",
+   "mandante": "River",
+   "placar": "5-2",
+   "visitante": "Parnaíba",
+   "code": "CD853100A584DF27F1E3548D4214BCF3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-20",
+   "mandante": "Picos",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "code": "1B7924BE3EC0EEF4AF9269D8217E26EA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-20",
+   "mandante": "Tiradentes",
+   "placar": "2-2",
+   "visitante": "Piauí",
+   "code": "CD605A8F867159C4DDCF8B200A5C00CD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-23",
+   "mandante": "Tiradentes",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "CEF2CD031DED3739CFE0406EE210F0B6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-23",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Picos",
+   "code": "3E4FB0D90F851CA3D09383E0E501BC2B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-27",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Tiradentes",
+   "code": "CB650F30C1C903635D78255C4001969A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-07-27",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Parnaíba",
+   "code": "7E4B64019A23482C7980F180CFF05900",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-03",
+   "mandante": "Comercial",
+   "placar": "3-4",
+   "visitante": "Tiradentes",
+   "code": "1C4388450C48340B6CBEF306B62418E1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-03",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "3C6618BFED8A38049F2007D6BA4FCA03",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-03",
+   "mandante": "Parnaíba",
+   "placar": "4-0",
+   "visitante": "Picos",
+   "code": "61A70E82087852A6361837AA5B9027E7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-06",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "4D1C97EBB2693731ED8B2DC3EFB82FE0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-06",
+   "mandante": "Auto Esporte",
+   "placar": "0-3",
+   "visitante": "Parnaíba",
+   "code": "4C5F25E4D44DABD7D9EF96887010AD6D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-10",
+   "mandante": "River",
+   "placar": "5-0",
+   "visitante": "Flamengo",
+   "code": "8C28C27A2420E01BF729072946D2BCF9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-14",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Auto Esporte",
+   "code": "8CB628900D6718A348D857924A0625A9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-14",
+   "mandante": "Piauí",
+   "placar": "1-0",
+   "visitante": "Picos",
+   "code": "8E074F03709D1862A3E93EE094C2E638",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-17",
+   "mandante": "Picos",
+   "placar": "1-0",
+   "visitante": "Auto Esporte",
+   "code": "DC80C515BB3759856E09D869919736B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-17",
+   "mandante": "Comercial",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "EA1536A431C5B105A96121CCAC7A6411",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-17",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Piauí",
+   "code": "D88E571C0236FB2AE0D78ECD3F15F140",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-17",
+   "mandante": "Parnaíba",
+   "placar": "1-0",
+   "visitante": "Tiradentes",
+   "code": "036FC9F221AF27D3E83F4869A195415A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1980-08-20",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Parnaíba",
+   "code": "6E346C74A35A7ADDAD829D52DF1CD97D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1980-08-20",
+   "mandante": "River",
+   "placar": "3-1",
+   "visitante": "Piauí",
+   "code": "1E891EC601E18ED5410F5EC0D2340F46",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1980-08-24",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "4B9678AC89905872BD32A0939B52FA88",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1980-08-30",
+   "mandante": "Flamengo",
+   "placar": "0-2",
+   "visitante": "River",
+   "code": "F6B19A44E061F334D2E918B9F80B2016",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-03",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Parnaíba",
+   "code": "FFA967892AA7F479FF38FAF64A28B211",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-07",
+   "mandante": "Parnaíba",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "8249816E4AF80E1944822D0949C5206A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-07",
+   "mandante": "Picos",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "C920446631AD8F06D52AB053310C4ADD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-07",
+   "mandante": "Piauí",
+   "placar": "2-0",
+   "visitante": "Tiradentes",
+   "code": "D1FF5348E23001752CE33B710AFF3519",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-07",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "91853506788FED587DEA7B748E841F84",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-10",
+   "mandante": "Auto Esporte",
+   "placar": "1-2",
+   "visitante": "Flamengo",
+   "code": "462116F9DA80B46B789997FAE02A27F8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-10",
+   "mandante": "Piauí",
+   "placar": "0-0",
+   "visitante": "Parnaíba",
+   "code": "FB8428EEF053864A9D1C4B473820387B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-14",
+   "mandante": "Tiradentes",
+   "placar": "5-1",
+   "visitante": "River",
+   "code": "350C64E192F480FB48ED7029E3F13051",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-14",
+   "mandante": "Auto Esporte",
+   "placar": "1-2",
+   "visitante": "Picos",
+   "code": "A40B3D8A39ECEDFBF0996FC88DB2D462",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-17",
+   "mandante": "River",
+   "placar": "0-1",
+   "visitante": "Picos",
+   "code": "A56B283C5F8DD85EDA06D5367FEB3BB1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-17",
+   "mandante": "Tiradentes",
+   "placar": "3-0",
+   "visitante": "Comercial",
+   "code": "30FF3E1F1819D11DD96621C4B53525F4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-21",
+   "mandante": "Piauí",
+   "placar": "3-1",
+   "visitante": "Flamengo",
+   "code": "B51EED7BC9DD99A6325FA89D472D8C09",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-21",
+   "mandante": "Tiradentes",
+   "placar": "7-0",
+   "visitante": "Auto Esporte",
+   "code": "90C58A770CE24B12E0A81CE85CDD7EE7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-21",
+   "mandante": "Parnaíba",
+   "placar": "3-2",
+   "visitante": "Comercial",
+   "code": "1D6566A3694C86735D802685F3B6B59A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-28",
+   "mandante": "Picos",
+   "placar": "1-0",
+   "visitante": "Parnaíba",
+   "code": "983B7FE18129124B6EABBF3CF47CADE0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-28",
+   "mandante": "Flamengo",
+   "placar": "3-0",
+   "visitante": "Comercial",
+   "code": "0AFD6A5C3959B5412D07D0E23DCC8374",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-09-28",
+   "mandante": "Auto Esporte",
+   "placar": "2-6",
+   "visitante": "Piauí",
+   "code": "0A802859699DEFCE95B1A356053CB231",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-01",
+   "mandante": "Auto Esporte",
+   "placar": "2-12",
+   "visitante": "River",
+   "code": "780B0BF3EFB7F82E37BA51001CA0D428",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-01",
+   "mandante": "Tiradentes",
+   "placar": "4-1",
+   "visitante": "Picos",
+   "code": "8CE919BE2677A093DCD212653C777651",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-05",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "25085BE0ED67AEDB4E47FAB2E9446743",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-08",
+   "mandante": "Tiradentes",
+   "placar": "0-0",
+   "visitante": "Parnaíba",
+   "code": "B5848E51D7B72A832BF34A8AE164A26D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-08",
+   "mandante": "Piauí",
+   "placar": "3-1",
+   "visitante": "Comercial",
+   "code": "E166EC2FA328690B73939927349404A0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-12",
+   "mandante": "Picos",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "8BF31A09980B5BFABA7D1D77FF75E8A8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-12",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "7E339E6008B4F8E95C89D3A3F4FA73A1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-19",
+   "mandante": "Parnaíba",
+   "placar": "1-2",
+   "visitante": "River",
+   "code": "3FC57CDB02354C2ADB795C46B3E3829C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-19",
+   "mandante": "Piauí",
+   "placar": "0-0",
+   "visitante": "Picos",
+   "code": "CC752F94CB5C33A45E1858ADD195B175",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-19",
+   "mandante": "Tiradentes",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "4C7D8C80B40601611BB30FE6F9359061",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-19",
+   "mandante": "Auto Esporte",
+   "placar": "2-3",
+   "visitante": "Comercial",
+   "code": "D62E73B620DD98AF82DF3B888DF0CF8F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1980-10-22",
+   "mandante": "River",
+   "placar": "3-1",
+   "visitante": "Piauí",
+   "code": "CE4598D06752443703F4D4B9C2BF67B4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1980-10-22",
+   "mandante": "Tiradentes",
+   "placar": "3-0",
+   "visitante": "Picos",
+   "code": "1D2D8677806A6BEA0D4F3389D4285192",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1980-10-26",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Tiradentes",
+   "code": "2FC7ECB68D08585C9EF5A1A44620AF39",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1980-10-29",
+   "mandante": "River",
+   "placar": "4-0",
+   "visitante": "Tiradentes",
+   "code": "1213192D2EA5A9853CCF7DCB3FB82DC3",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1980-11-05",
+   "mandante": "Flamengo",
+   "placar": "1-0",
+   "visitante": "Piauí",
+   "code": "D8DDFA3AAA91D67490444747FB046300",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1980-11-09",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Tiradentes",
+   "code": "8561D21A7D3CB0B22AD4558107D395C5",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1980-11-12",
+   "mandante": "Tiradentes",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "B8AF697EEAEECA6412A72D99ACA156ED",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1980-11-12",
+   "mandante": "River",
+   "placar": "6-1",
+   "visitante": "Piauí",
+   "code": "6997634F84F01013AC12A1143A50D0D7",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1980-11-16",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "5BF0BF78DF830B49482EA68B77EDB0F5",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1980-11-19",
+   "mandante": "Tiradentes",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "97535AE2E2FC137E81C4B379DDD7E1FE",
+   "nota": "[ River campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=25C375FA15307F5C6877EECA655CC3B1&lang=pt-br",
+ "campeao": "River",
+ "vice": "Tiradentes"
+}

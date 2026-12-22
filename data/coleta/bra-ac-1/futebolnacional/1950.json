@@ -1,0 +1,283 @@
+{
+ "jogos_registrados": "30",
+ "jogos_com_resultado": "25",
+ "gols": "171",
+ "completude": "75.52",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Julio Bovi Diogo, Gerson Rodrigues Fonte: Revista \"Futebol Acreano em Revista\", Jornal \"O Acre\"",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1950-07-09",
+   "mandante": "Rio Branco",
+   "placar": "13-0",
+   "visitante": "Imperial",
+   "code": "B8E12BE32C89E053D95F3ED65093A1CB",
+   "nota": "[Rabelo (2), Reinaldo (2), Dudu (3), Elinio (3), Edson (2), Hildebrando (contra)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-07-09",
+   "mandante": "Independência",
+   "placar": "5-3",
+   "visitante": "América",
+   "code": "027B39FA7C26C11C671640EADA31E0F9",
+   "nota": "[Martins 1T, Onofre 1T, Amilcar (2) 46, 49, Mourão 80p | Romualdo 1T, Osmede 1T, Erundino 2T]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-07-23",
+   "mandante": "América",
+   "placar": "6-2",
+   "visitante": "Imperial",
+   "code": "F894E4C198822722E2B5A60145746BC6",
+   "nota": "[Osmede (4), Erundino, Romualdo | Valter 2T, Geraldo 50]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-07-23",
+   "mandante": "Fortaleza",
+   "placar": "7-1",
+   "visitante": "Ypiranga",
+   "code": "41AA7226D10F85D96A540B7562390FFF",
+   "nota": "[Mossoró (3) 1T, 1T, 2T, Walker (2) 1T, 2T, Cloter 2T, Andrade 2T | Osvaldo 52]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-07-30",
+   "mandante": "América",
+   "placar": "3-2",
+   "visitante": "Fortaleza",
+   "code": "1BBA25280F39898FA6200DA11282C131",
+   "nota": "[Luiz 22 (contra), Caetano (2) 35, 84p | Diogenes 48, Nonato 85]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-07-30",
+   "mandante": "Rio Branco",
+   "placar": "2-2",
+   "visitante": "Independência",
+   "code": "D6FB301BE85087C52B89B899E6F15630",
+   "nota": "[Dudu (2) 30p, 65p | Onofre (2) 03, 45+2]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-08-06",
+   "mandante": "Independência",
+   "placar": "5-3",
+   "visitante": "Ypiranga",
+   "code": "426D4747349CC5F0F5177EF976B6FF40",
+   "nota": "[Moreira (2), Onofre (2), Bararu ?p | Abreu I, Curitiba (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-08-06",
+   "mandante": "Fortaleza",
+   "placar": "10-2",
+   "visitante": "Imperial",
+   "code": "B5FC08F5C2BAE40705625CA95D3C2E07",
+   "nota": "[Cloter (7), Mossoró (2), Andrade | Andremedes (2) ?p, ?p]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-08-13",
+   "mandante": "Ypiranga",
+   "placar": "2-5",
+   "visitante": "Imperial",
+   "code": "60ED8C0868E736D4909DD09A8C58896B",
+   "nota": "[Passarinho, Osvaldo ?p | Geraldo (2), Osmar, Cesar, Andremedes ?p]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-08-13",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "América",
+   "code": "FD880EE424A5499397D8D751CA854638",
+   "nota": "[Fernando, Arigó]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-08-20",
+   "mandante": "Independência",
+   "placar": "5-2",
+   "visitante": "Fortaleza",
+   "code": "BFD01F367A59B285060E17799FBB1009",
+   "nota": "[Moreira (3), Bararu, Cleomedes | Mossoró (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-08-20",
+   "mandante": "Rio Branco",
+   "placar": "17-0",
+   "visitante": "Ypiranga",
+   "code": "23C9B13405F4AA73A602D4F03C0E8E91",
+   "nota": "[Arigó (7), Fernando (4), Reinaldo (2), Edson (2), Dudu, Elinio]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-08-27",
+   "mandante": "Independência",
+   "placar": "4-2",
+   "visitante": "Imperial",
+   "code": "4878B86BED6FB3DC927D67B37D6354E5",
+   "nota": "[Cleomedes (3), Onofre | Geraldo (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-08-27",
+   "mandante": "Rio Branco",
+   "placar": "7-3",
+   "visitante": "Fortaleza",
+   "code": "8127511DAE72053F873F0493E74ED107",
+   "nota": "[Arigó (3), Elinio, Edson, Fernando (2) | Cloter (2), Rubens]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-09-03",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Ypiranga",
+   "code": "16A7454E60EC476EA2F99082782FE32E",
+   "nota": "[Dúvida] [América venceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-09-24",
+   "mandante": "Rio Branco",
+   "placar": "4-1",
+   "visitante": "Imperial",
+   "code": "EDF74B539E7AB5D9533A5561ABD3E686",
+   "nota": "[Edson (2), Dudu, Arigó | Olavo]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-09-24",
+   "mandante": "América",
+   "placar": "5-4",
+   "visitante": "Independência",
+   "code": "6504860D7301143C93A0321F598C63D5",
+   "nota": "[Osmede (2) 08, 64, José Cláudio (2) 29p, 60p, Caetano 35 | Onofre 12, Cleomedes (2) 13, 80, Oldemar 41]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-10-01",
+   "mandante": "Ypiranga",
+   "placar": "0-WO",
+   "visitante": "Fortaleza",
+   "code": "166AE0E5E6FC36B33381622B9FABB93F",
+   "nota": "[Ypiranga não compareceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-10-01",
+   "mandante": "Imperial",
+   "placar": "3-4",
+   "visitante": "América",
+   "code": "215AF0B172B221CCC27F8917C3FBF034",
+   "nota": "[Júlio Cesar 1T, Olavo 25, Ralid 37 | Osmede 18, Romualdo (2) 60, 2T, Paulo 90]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-10-08",
+   "mandante": "América",
+   "placar": "3-0",
+   "visitante": "Fortaleza",
+   "code": "D4CDFBE576B273C8694C0ADE2A0EE1CB",
+   "nota": "[Romualdo 05, Osmede 63, Paulo 80]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-10-08",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Independência",
+   "code": "E56D77B4868205A39669C223DFE5DE43",
+   "nota": "[Elinio (2) 30, 65]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-10-15",
+   "mandante": "Ypiranga",
+   "placar": "-",
+   "visitante": "Independência",
+   "code": "FAFFED637C77A53896E083539CA91DDF",
+   "nota": "[Dúvida] [Independência venceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-10-15",
+   "mandante": "Imperial",
+   "placar": "-",
+   "visitante": "Fortaleza",
+   "code": "4AAA6C3259F29F9B418DDC0799D47306",
+   "nota": "[Dúvida] [Imperial venceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-10-29",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Imperial",
+   "code": "9640DF25100C780D70F871E08389806A",
+   "nota": "[Abreu I, Abreu II | Ralid]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-10-29",
+   "mandante": "Rio Branco",
+   "placar": "3-1",
+   "visitante": "América",
+   "code": "E0851D3C7ED29F0D4A95A680FDAB2E6C",
+   "nota": "[Fernando 20, Dudu 44, Arigó 80 | Osmede 30]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-11-05",
+   "mandante": "Independência",
+   "placar": "10-0",
+   "visitante": "Fortaleza",
+   "code": "406BEE9657A70FE8E16DCB6920902E19",
+   "nota": "[Cleomedes (2), Durval (2), Xapuri, Moreira, Bararu, Onofre (2), Oldemar]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-11-05",
+   "mandante": "Rio Branco",
+   "placar": "WO-0",
+   "visitante": "Ypiranga",
+   "code": "CEF1B7A577D6920D19324987E879B39E",
+   "nota": "[Ypiranga não compareceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-11-12",
+   "mandante": "Independência",
+   "placar": "-",
+   "visitante": "Imperial",
+   "code": "709A4C2532E835388C60A89F27EBF7BE",
+   "nota": "[Dúvida] [Independência venceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-11-12",
+   "mandante": "Rio Branco",
+   "placar": "13-0",
+   "visitante": "Fortaleza",
+   "code": "BFBF74C0AEAC4352C48E82B6507674D4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1950-11-26",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Ypiranga",
+   "code": "D7417E1011942A7A408BD9DB5D2CE64C",
+   "nota": "[Dúvida] [América venceu]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F7D68144A79C62DBE307B54C9E3CE18F&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "Independência"
+}

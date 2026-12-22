@@ -1,0 +1,292 @@
+{
+ "jogos_registrados": "31",
+ "jogos_com_resultado": "31",
+ "gols": "94",
+ "completude": "78.64",
+ "artilheiro": "Lucas Cassiano (Rio Branco) 8 gols",
+ "observacoes": "Independência campeão e Galvez vice-campeão. São Francisco e Plácido de Castro (que perdeu 3 pontos) foram rebaixados.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-25",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "São Francisco",
+   "code": "B3F8269D56C90A51D25460EE6E102CFB",
+   "nota": "[Lucas Cassiano 15, Kikinha 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-25",
+   "mandante": "Galvez",
+   "placar": "3-2",
+   "visitante": "Plácido de Castro",
+   "code": "3085852533D920FAD3E170260CC9100E",
+   "nota": "[Bruno 26, Caio 45+1, Alifi 85 | Uilliam 11, Uilian 11, Nando 36]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-27",
+   "mandante": "Humaitá",
+   "placar": "1-1",
+   "visitante": "ADESG",
+   "code": "13E7A443E1D31A2AFAE1C17C836BE41A",
+   "nota": "[John 76 | Flávio 11]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-01-27",
+   "mandante": "Independência",
+   "placar": "0-3",
+   "visitante": "Vasco da Gama",
+   "code": "4AB7E30421744E45DF43A771C8F8DC61",
+   "nota": "[Manga (2) 10, 53, Lekinho 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-01",
+   "mandante": "ADESG",
+   "placar": "6-2",
+   "visitante": "Plácido de Castro",
+   "code": "FCF95F537096E2D076E30D549E309D2C",
+   "nota": "[Vinícius 26, Jô 40, João 63, Breno 75, Souza 77, Rodrigo 90+3 | Galvão 45+1, Juninho 59]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-01",
+   "mandante": "Independência",
+   "placar": "3-0",
+   "visitante": "Rio Branco",
+   "code": "491BA80D8A0F67E5C2FA98E5818E5543",
+   "nota": "[Marquinhos (2) 45+1, 87, Allison Pedro 52]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-02",
+   "mandante": "Vasco da Gama",
+   "placar": "1-0",
+   "visitante": "São Francisco",
+   "code": "B5F0CB557B0B9224BBA9ED0CDD23060C",
+   "nota": "[Manga 03]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-02",
+   "mandante": "Galvez",
+   "placar": "2-2",
+   "visitante": "Humaitá",
+   "code": "03B20310F0A46A6DE6BF0D0EC6790CFE",
+   "nota": "[Miranda 27, Daniego 51 | Gustavo 80, Aldair 82]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-08",
+   "mandante": "Vasco da Gama",
+   "placar": "1-0",
+   "visitante": "Galvez",
+   "code": "022B199611EE26161E3B192F094BEAEE",
+   "nota": "[Nathan Sousa 30]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-08",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "ADESG",
+   "code": "BCDEB61E6D20B2F15E69A3CE310968C9",
+   "nota": "[Pedro Careca 45+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Independência",
+   "placar": "5-0",
+   "visitante": "São Francisco",
+   "code": "C7180E22756133BA5953C3A348CAD44A",
+   "nota": "[Anderson (3) 21, 34, 79, Weverton 51, Nicollas 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Humaitá",
+   "placar": "1-1",
+   "visitante": "Plácido de Castro",
+   "code": "FF8FDE929C0B263E423A55D111968BA8",
+   "nota": "[Thalis 73 | Toti 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "Humaitá",
+   "code": "F4C09D79A6830B20A5BB7A283292695F",
+   "nota": "[Andrey 49, Reginaldo Cabeludo 69 | Aldair 90+8]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "Independência",
+   "placar": "1-1",
+   "visitante": "ADESG",
+   "code": "A53353F8C23EA9523FD8653F08CF5B81",
+   "nota": "[Léo Japão 90+6 | Souza 71]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-16",
+   "mandante": "São Francisco",
+   "placar": "3-2",
+   "visitante": "Plácido de Castro",
+   "code": "BDAF16464B160B57AE26CC30A0A3C3C3",
+   "nota": "[Ryan (3) 30, 35, 56 | Juninho 06, Nando 61]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-16",
+   "mandante": "Rio Branco",
+   "placar": "1-6",
+   "visitante": "Galvez",
+   "code": "772AD8DF41076FA6783708FE1C0AA6EF",
+   "nota": "[Lucas Cassiano 45 | Bolacha 02, Daniego (2) 17, 45+7, Lucas Capixaba (2) 52, 60, Mateus Botelho 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-22",
+   "mandante": "Humaitá",
+   "placar": "3-2",
+   "visitante": "Rio Branco",
+   "code": "110F8A5C57976527ED01D063382FD512",
+   "nota": "[Aldair (2) 41, 90+4, Mateus Nego 73 | Paulo Negão 50, Lucas Cassiano 65]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-23",
+   "mandante": "ADESG",
+   "placar": "1-0",
+   "visitante": "São Francisco",
+   "code": "67409CE743386394C65850E5002BA959",
+   "nota": "[Vinícius 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-23",
+   "mandante": "Plácido de Castro",
+   "placar": "1-1",
+   "visitante": "Vasco da Gama",
+   "code": "C0CB21F60BD7B67D35BC1CDDFC5A97A4",
+   "nota": "[Rair 57 | Ruan Patrocínio 65]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-25",
+   "mandante": "Galvez",
+   "placar": "0-0",
+   "visitante": "Independência",
+   "code": "4EE805DAE9CE169F20A6F02C94B74582",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-08",
+   "mandante": "ADESG",
+   "placar": "0-2",
+   "visitante": "Vasco da Gama",
+   "code": "F2BD9805673BC2CFD27FB55B1DA0D845",
+   "nota": "[Joãozinho (2) 05, 41]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-09",
+   "mandante": "Plácido de Castro",
+   "placar": "0-5",
+   "visitante": "Rio Branco",
+   "code": "9301A549217386C77D6C0E642F1DB04D",
+   "nota": "[Lucas Cassiano (3) 12, 38, 44, Matheus Bahia 18, Felipe 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-09",
+   "mandante": "São Francisco",
+   "placar": "0-1",
+   "visitante": "Galvez",
+   "code": "670B173F0106172064CE6F16627A88A6",
+   "nota": "[Daniego 62]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-11",
+   "mandante": "Humaitá",
+   "placar": "0-0",
+   "visitante": "Independência",
+   "code": "3EFD9E88BD7BAE733FAB15E7FD39DB42",
+   "nota": "[Adiado do dia 08/03/2025 devido ao mau tempo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-15",
+   "mandante": "Plácido de Castro",
+   "placar": "0-3",
+   "visitante": "Independência",
+   "code": "79706BA791DABDE9C549AD71ABECEFAF",
+   "nota": "[Fabricio 39, Bê 77, Acará 83]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-15",
+   "mandante": "Vasco da Gama",
+   "placar": "3-3",
+   "visitante": "Rio Branco",
+   "code": "D3B6DF59942371F552BED1D1B8DAE503",
+   "nota": "[João Gabriel (2) 13, 47, Gregory 45 | Lucas Cassiano (2) 38, 58, Bebê 53] [ São Francisco rebaixado]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-16",
+   "mandante": "ADESG",
+   "placar": "3-2",
+   "visitante": "Galvez",
+   "code": "D758AB7B127C779FFA0BF35E028143FA",
+   "nota": "[Pedro Careca 51, João Vitor (2) 62, 67 | Jeferson Júnior 23, Daniego 49]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-16",
+   "mandante": "São Francisco",
+   "placar": "0-4",
+   "visitante": "Humaitá",
+   "code": "4E654B24503BD18EC317F88112E36277",
+   "nota": "[Gabriel 56, Aldair (2) 58, 64, Yoossef 85]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-03-22",
+   "mandante": "Vasco da Gama",
+   "placar": "1-1",
+   "visitante": "Galvez",
+   "code": "04402DE17D70ACB168CB7463718E46B4",
+   "nota": "[Pen 4-5] [Lekinho 13 | Daniego 90+4]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-03-22",
+   "mandante": "ADESG",
+   "placar": "0-0",
+   "visitante": "Independência",
+   "code": "BD1537D2EFADBE8173C6CD6AE7FCADF6",
+   "nota": "[Pen 3-4]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2025-03-29",
+   "mandante": "Galvez",
+   "placar": "1-3",
+   "visitante": "Independência",
+   "code": "E9B4B82FF525A543F95E25CF0B918C3E",
+   "nota": "[Bolacha 32 | Anderson Brito 21, Juan Douglas 30, Bê 83]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=38D32FA8FCB118A88E547874F6A33A51&lang=pt-br",
+ "campeao": "Independência",
+ "vice": "Galvez"
+}

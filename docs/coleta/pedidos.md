@@ -2854,3 +2854,183 @@ Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pel
    - 1991 (as fichas do ogol trocadas pelo CORRIGE_OGOL).
 8. **Próximos campeonatos:** os outros estaduais que faltam (PI, ES, TO, AC, RR, AP), na construção em lotes do
    Guilherme.
+
+## Recado de fim de coleta — bra-ac-1 (Acreano) — 22/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 22/12.
+
+1. **O que foi feito:**
+   - **Números:** 98 edições (1919 a 2026, 96 anos; 1962 em duas edições, "1962 Territorial" e "1962 Estadual"; 1919-1988
+     é a era amadora), 56 com jogos e 42 só com campeão e vice; 1.764 jogos; 38 clubes (26 novos no banco); gols com
+     autor: 40% (2.395 de 6.043); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesae/ac{ano}.htm`, 51 páginas, mais `accamp.htm` e `actops.htm`; o site caiu e voltou
+     várias vezes em 22/12: a lista, os artilheiros e as páginas de 1921, 1930, 1946-1949, 1951, 1957 e 2026 vieram dele,
+     e as de 1973, 1976, 1978, 1980, 1984 e 1988-2024, 42, são as cópias do Internet Archive, `rsssfbrasil/origem.json`; a
+     de 1992 é a captura de 07/12/2023, porque a mais nova é a tela "Bot Verification"); ogol (jogos de 2002 a 2026; o
+     calendário de 2001 não é o do campeonato e fica de fora, `importar.OGOL_FORA`; antes disso as edições do ogol estão
+     vazias); Futebol Nacional (1919, 1920, 1950, 1958 e 2025, sem página; 1978, 1993, 2009, 2016, 2022 e 2024, D-60; as
+     datas que faltam em 1946, 1997 e 1999; o resumo como 3ª lista de campeão e vice); Wikipédia pt (campeão e vice,
+     artigo "Campeonato Acriano de Futebol").
+   - **Código:** `coleta/bra-ac-1/`, copiado do Rondoniense. Novidades: as duas edições de 1962 (`edicoes.DOIS_EM_1962`,
+     só com o pódio; a lista da RSSSF dá o campeão do Estado na linha recuada de baixo e a Wikipédia escreve
+     "1962<br>Território" e "1962<br>Estado"); a tabela da Wikipédia com o placar da final entre o campeão e o vice
+     (`importar.campeoes`); o nome oficial "Campeonato Riobranquense" em 1919 e 1920; a data com a hora na frente do jogo
+     ("07/07/2021  19h00", `rsssf_ac1._data_e_hora`); os turnos com final própria em 1984, 1994, 1995, 1996 e 2006
+     (`rsssf_ac1.ANOS_TURNOS`); os pênaltis do ogol escritos "1-0 (4-2 Pen.)" (2021).
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 98 edições, 1.764 jogos, 26 clubes novos, nenhuma trava (aviso: 3 clubes sem cidade).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-ac-1` (competição nova: nome curto "Acreano", região AC);
+   - as edições "1962 Territorial" e "1962 Estadual" (o mesmo ano, as duas só com campeão e vice), como as duas ligas do
+     Paulista de 1913-1926;
+   - 1919 e 1920 com o nome oficial "Campeonato Riobranquense" (observação: o Futebol Nacional não os considera
+     oficiais);
+   - 42 edições só com campeão e vice (5 delas sem vice: 1940, 1941 e 1943-1945); 1958 com o vice (Rio Branco) fora dos
+     4 jogos;
+   - os W.O. vêm como "awd" sem gols (D-59 A), 4 jogos; 14 jogos "n/p" (1951: o 2º turno cancelado);
+   - 3 clubes novos pelo ogol (Santa Cruz-AC, campeão de 2026; Alto Acre; Amax) e 23 só pela RSSSF (`rs-ac1-`).
+5. **Decisões:**
+   - **Escopo (Guilherme, 22/12, com as recomendações):** 1919 e 1920 entram, com nota; 1929 fica de fora; 1919, 1920 e
+     1958 com os 4 a 6 jogos do Futebol Nacional; 1978 Juventus, com nota; 1962 em duas edições.
+   - **Mudou na construção:** 2026 pela página da RSSSF (o site a deu às 10:47; o escopo previa o Futebol Nacional); 1978
+     pelo Futebol Nacional (D-60: a página tem 1 jogo e ele 2; o escopo dava a página); o 3º lugar de 2026 (Galvez 3-1
+     Humaitá, 21/03) só no ogol entra como "Disputa do 3º lugar"; o calendário do ogol de 2001 fica de fora (11 dos 33
+     placares diferentes da página e do Futebol Nacional e 16 jogos que só ele tem).
+   - **Campeão:** pelas três listas; à mão 2025 (Independência) e 2026 (Santa Cruz) (a lista da RSSSF vai até 2024).
+   - **Vice:** por duas das três fontes; VICE_PELA_WIKI em 1919 (Ypiranga), 1946 (América: Wikipédia e a tabela da página),
+     1957 (Independência), 1992 (Independência) e 2022 (São Francisco); VICES_MANUAIS em 1958 (Rio Branco); 1930 A.A.
+     Acreana (Wikipédia e a página; o Futebol Nacional inverte campeão e vice); 1951 Independência (o Futebol Nacional
+     divide o vice com o Boulevard).
+   - **Placares** (`placares_corrigidos.csv`, 2): 1951 Rio Branco 6-0 Imperial (a página dá 2-0; com o 6-0 do Futebol
+     Nacional a tabela fecha); 1957 Rio Branco 1-0 Independência de 21/07 anulado e os pontos dados ao Independência
+     (vitória sem gols, como o W.O.).
+   - **Datas corrigidas** (`datas_corrigidas.csv`, 2): as 2ªs semifinais de 2010 (23/05, página e Futebol Nacional; o ogol
+     dá 16/05).
+   - **Correções nas páginas** (`rsssf_ac1.py`): 1921 (o Torneio Início e o amistoso saem); 1946 ("[Sep ?]"); 1949, 1978 e
+     1988 (o único jogo, sem data, e o travessão perdido do placar); 1951 (os "n/p" sem data); 1957 (a decisão de 29/09
+     sobre o jogo de 21/07 vira nota; o Independência 1-0 Atlético sem data); 1984 ("[Aug 12" sem o colchete); 1992 (", em
+     Senador Guiomard" no fim do jogo); 1995 (os títulos dos turnos); 1997 (o W.O. do Vasco lido como 0-0); 2005 ("[Jub
+     26]"); 2008 (a tabela do 2º turno antes dos jogos); 2010 (a 2ª final é contra o Náuas, não o Juventus); "Final Table"
+     como título de tabela; as grafias "HUmaitá", "Andriá" e "Nauás" (2010 e 2023); os acentos perdidos das cópias do
+     Internet Archive (nomes de clubes e os jogadores de grafia sem dúvida).
+   - **ogol ignorado** (`importar.OGOL_IGNORAR`): o Rio Branco 1-1 Náuas de 2010 com a data da 1ª final (é o de 06/06).
+   - **Identidade dos clubes:**
+     - os clubes de Rio Branco da era amadora só pela RSSSF (`rs-ac1-`, com "-AC" quando o nome já existe): Ypiranga
+       (1919-1950), Acreano SC (1919-1921), AA Acreana e AA Militar (1930), Militar FBC (vice de 1938, à parte da AA
+       Militar: o Futebol Nacional usa outro nome), América, Comercial, Duque de Caxias (campeão de 1942), Fortaleza, Vila
+       Ivonete, Satélite, Boulevard, Imperial, Botafogo, União, Veteranos, Floresta, Internacional, Alvorada, Amapá, Grêmio
+       Sampaio (campeão de 1967) e Catuaba (1920, só no Futebol Nacional);
+     - o Grêmio Esportivo Acreano, de Sena Madureira ("Grêmio" em 1994-1996);
+     - "Atlético" é o Atlético Acreano (3121, de 1952); "S Guiomar", "Senador Guiomar" e "Adesg" são a ADESG (3085); "P. de
+       Castro" é o Plácido de Castro; o Atlético Clube Juventus (3320) não se mistura com o Atlético Acreano;
+     - as fichas do ogol têm fundação anterior aos primeiros jogos de cada clube (Independência 1946, Vasco 1952, Juventus
+       1966, Andirá 1964, São Francisco 1967, ADESG 1982);
+     - cidades de 20 clubes que só a RSSSF tem, pelas frases "all from Rio Branco" das páginas, pelo cabeçalho de 1994 e
+       1996 e pela lista de campeões (`cidades_rsssf.csv`).
+6. **O que não deu e pendências:**
+   - **RSSSF fora do ar:** reconferir as 42 páginas do Internet Archive com o site (as de 2000-2009 perderam os acentos:
+     ficam, com "?" no lugar da letra perdida, "Piti?", "Tat?", "Bab?", "Van?lson", "Valcl?cio", "M?ssimo", "W?nderson" e
+     "Juscel?neo" nos autores dos gols); 2025 sem página (404).
+   - **1957:** o jogo final de 24/11 (Independência 0-0 Rio Branco), que os jornais contam e a revista da federação não,
+     entra; o título fica com o Rio Branco (as três listas).
+   - **1976:** o Juventus 1-1 Rio Branco de 28/09 ("[awd 1-0?]" na página) a tabela conta como vitória do Juventus; ficou o
+     empate.
+   - **2021:** a 2ª final só pelo ogol (a página escreve "Ida" no lugar do placar), Rio Branco 1-0 Humaitá, 4-2 nos pênaltis.
+   - **32 jogos sem data:** 1951 (os 13 "n/p"), 1994 (10; só a campanha do Rio Branco, sem datas), 1984 (4), 1949, 1957,
+     1958, 1978 e 1988 (1 cada), sem data também no Futebol Nacional.
+   - **Sem cidade:** Catuaba (só no Futebol Nacional de 1920), Comercial-AC e Militar FBC (só no pódio).
+   - **2ª divisão, Torneio Início e taças/turnos:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:** as tabelas que não batem (11, contra 102 que batem): 1976 (3), 2012 (3, erro da
+   tabela), 2004 (2, erro da tabela), 1957, 1996 e 2001; as fases dos anos de turnos (1984, 1994-1996, 2006) e de 2001 (o
+   desempate do 1º turno e a decisão em dois jogos, decidida pela campanha); 1992 e 1994 (só a campanha do Rio Branco).
+8. **Próximos campeonatos:** os outros estaduais que faltam (PI, ES, TO, AP), na construção em lotes do Guilherme; a
+   reconferência das páginas do Internet Archive quando a RSSSF voltar.
+
+## Recado de fim de coleta — bra-pi-1 (Piauiense) — 22/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 22/12 (com as recomendações).
+
+1. **O que foi feito:**
+   - **Números:** 128 edições (1916 a 2026: as 86 da Federação, 1941-2026, e as 42 das ligas de cidade de 1916-1940, uma
+     por liga), 58 com jogos e 70 só com campeão e vice (as 42 ligas e 28 da Federação); 3.649 jogos; 39 clubes (25 novos
+     no banco); gols com autor: 22% (2.198 de 9.995); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesfq/pi{ano}.htm`, 56 páginas, mais `picamp.htm` e `pitops.htm`; o site não respondeu
+     em 22/12 e as páginas de ano são as cópias do Internet Archive que a pesquisa do escopo baixou; a `pitops.htm` veio do
+     Internet Archive na construção; a `picamp.htm` é a do site, baixada pela pesquisa antes da queda;
+     `rsssfbrasil/origem.json`); ogol (jogos de 2000 a 2026; 2025 e 2026 só nele); Futebol Nacional (1950, sem página;
+     1978, 1980 e 2022, D-60; as datas que faltam; o resumo e as listas das ligas como 3ª lista); Wikipédia pt (campeão e
+     vice).
+   - **Código:** `coleta/bra-pi-1/`, copiado do Rondoniense. Novidades: as ligas de cidade (`edicoes.LIGAS`, temporada
+     "<ano> <sigla>", nome oficial "Campeonato Piauiense (<sigla>)", com a liga e a cidade na observação); a lista de
+     campeões em duas colunas até 1940, Parnaíba e Teresina, com a liga pela nota "[1]"-"[7]" (`importar.campeoes`); a
+     tabela da Wikipédia com "rowspan" nos anos de duas ligas, cada linha ligada à liga pelo campeão (`_celulas_wiki`); o
+     "4 de Julho" das páginas lido como "Quatro de Julho" (o nome que começa por número não era lido nas tabelas nem com a
+     data na frente); "[unknown dates]" como data desconhecida; os turnos com fases dentro em 1964, 1965, 1975-2006, 2009 e
+     2011 (`rsssf_pi1.ANOS_TURNOS`; "First Round" também abre turno; "Championship Finals" fecha).
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 128 edições, 3.649 jogos, 25 clubes novos, nenhuma trava (aviso: 2 clubes sem cidade, o
+   Sírio-Brasileiro e o Teresinense, só no pódio de 1952 e no Futebol Nacional de 1950).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-pi-1` (competição nova: nome curto "Piauiense", região PI);
+   - as 42 edições das ligas de 1916-1940 ("1916 LSP" ... "1940 LTET"; nome oficial "Campeonato Piauiense (LSP)" etc.),
+     só com o campeão, duas no mesmo ano em 18 anos (como as ligas do Paulista de 1913-1926 e os amadores do Brasiliense);
+   - 1975: título dividido (Tiradentes em `campeao`, River em `co_campeao`), sem vice;
+   - 47 edições sem vice (as 42 ligas, 1943, 1945, 1947, 1969 e 1975);
+   - os W.O. vêm como "awd" sem gols (D-59 A), 20 jogos (14 do Ferroviário em 2023, que desistiu antes do campeonato: o
+     TJD mandou dar W.O. nos jogos dele); 3 jogos "abd" e 1 "n/p".
+5. **Decisões:**
+   - **Escopo (Guilherme, 22/12, com as recomendações):** as ligas de 1916-1940 entram, uma edição por liga; 1936 de
+     Parnaíba (Paysandu) fora; 1943 Flamengo, com nota, sem os jogos do torneio do Futebol Nacional; 1982, 1918 LSP e 1925
+     LPST só com o pódio.
+   - **Decisão nova, pela recomendação mais conservadora:** a sigla da liga vai em todas as 42 temporadas das ligas, também
+     nos anos de uma liga só (1916, 1917, 1920, 1923, 1932-1934 e 1936): um "1920" sozinho pareceria o estadual da
+     Federação. **O Guilherme pode preferir o ano sozinho nesses anos, como no Paulista.** As siglas são as da lista da
+     RSSSF (1918 de Teresina: "DPET"; o Futebol Nacional escreve "DPST"); 1922 de Parnaíba, sem a nota na lista, é a LSP
+     (Futebol Nacional).
+   - **Mudou na construção:** 2025 e 2026 pelo ogol (o escopo previa baixar as páginas quando o site voltasse; ele não
+     voltou, e o Internet Archive não tem cópia; o Futebol Nacional tem os mesmos 38 e 34 jogos); o Timon (2020) é de
+     Teresina pela ficha do ogol (104536) e pelo cabeçalho da página (o escopo o supunha de Timon-MA); o Paysandu de
+     Parnaíba tem ficha no ogol (62016, de 1928; o escopo o punha fora do cadastro).
+   - **Campeão:** pelas três listas; à mão 2025 e 2026 (Piauí; a lista da RSSSF vai até 2024).
+   - **Vice:** por duas das três fontes; VICE_PELA_WIKI (1960 Piauí, 1974 River e 1976 Parnahyba: Wikipédia e Futebol
+     Nacional; o 2º da soma dos jogos era outro); SEM_VICE (1975); nas edições sem jogos, só onde a Wikipédia e o Futebol
+     Nacional dão o mesmo.
+   - **Identidade dos clubes:**
+     - o Parnahyba SC (1913) é o Parnaíba do ogol (3384): "Parnaíba Sport Club" nas páginas de 1973-2002 e "Parnaíba
+       Esporte Clube" nos cabeçalhos de 1974 e 1975; os títulos de 1916-1940 (LSP e LPET) são dele;
+     - o EC Flamengo de Teresina (campeão de 1939 da LPST) é o Flamengo-PI (3244);
+     - o Paysandu EC de Parnaíba é o 62016 do ogol, com o nome "Paysandu-PI" (`clubes_pi1.MANUAL_NOVO`: o ogol dava
+       "Paysandu EC-PI");
+     - o Ferroviário Atlético Clube de Parnaíba de 1964-1965 é o Ferroviário-PI do ogol (112470, de 1946), o de 2023;
+     - só pela RSSSF (`rs-pi1-`): de Teresina, o Botafogo EC (o de 1934-1977, "Botafogo-PI"), o Artístico FC, o Auto
+       Esporte (o "Auto Esporte-PI" do banco), o Militar, o Theresinense (FC em 1919 e AC em 1922: um clube só, como na
+       contagem de títulos da RSSSF), o Tiradentes AC (1924-1928; não é a SE Tiradentes, de 1959), o Palmeiras
+       ("Palmeiras-PI"), o Rio Negro, o Santa Cruz e o Cruzeiro; de Parnaíba, o Belga, o International, o Piauhy (não é o
+       Piauí EC, de 1948) e o Artístico, o Fluminense e o Flamengo "(Parnaíba)", à parte dos de Teresina; o Sírio-Brasileiro
+       (vice de 1952) e o Teresinense (vice de 1950; não é o Theresinense) só pelo pódio e pelo Futebol Nacional;
+     - cidades de 11 clubes que só a RSSSF tem, pela lista de campeões (as colunas de Parnaíba e de Teresina e a contagem
+       de títulos) e pelos cabeçalhos das páginas (`cidades_rsssf.csv`).
+   - **Correções nas páginas** (`rsssf_pi1.py`): 1955 (os 10 jogos do Ríver sem título de fase); 1988 (vitórias sem placar
+     "won"/"lost" como "awd"; o 2º jogo da final do 2º turno sem placar engolia os títulos do 3º turno); 1989 (dois jogos
+     sem placar, interrompido e adiado, viram nota); 1995 ("Caiçra"); 1997 (a prorrogação da final do 1º turno); 1998 (as
+     datas "February 1st:"; as duas fases são os dois turnos); 2000 (os títulos da 2ª fase com as datas, "[Jul 29" sem
+     fecho, as datas da final); 2011 (as letras acentuadas perdidas na página); 2018 ("[Apr 07}"); as fases de 1970, 2000,
+     2005 e 2018 em `FASE_ANO`.
+   - **Datas corrigidas** (`datas_corrigidas.csv`, 6): 2010 (4 jogos da 4ª rodada: o ogol dava 10/03; a página e o Futebol
+     Nacional, 17/03) e 2018 (2 jogos da 1ª fase que o ogol dava em 07/04, o dia da semifinal; página e Futebol Nacional).
+6. **O que não deu e pendências:**
+   - **RSSSF fora do ar:** reconferir todas as páginas com o site quando ele voltar; baixar a de 2026 (a `current.htm` a
+     liga) e, se existir, a de 2025 (hoje esses anos vêm do ogol).
+   - **24 jogos sem data:** 1962 (11, "[unknown dates]" na página; o Futebol Nacional também não tem a data), 1955 (10, a
+     página e o Futebol Nacional sem datas), 1973, 1998 (o 1º jogo da final) e 2000 (1 cada).
+   - **1 caso de clube com 2 jogos no mesmo dia:** Comercial em 21/03/1964 (edição de 1963; um deles é o Caiçara x
+     Comercial não disputado, "n/p").
+   - **Sem cidade:** Sírio-Brasileiro e Teresinense (só no pódio de 1952 e no Futebol Nacional de 1950).
+   - **A revisar:** o "Belga" de 1917 (a RSSSF diz que pode ser apelido do Parnahyba; ficou à parte); 1943 (o torneio do
+     Futebol Nacional); as fases dos anos de turnos.
+   - **2ª divisão, Torneio Início, Copa Piauí e taças de turno:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:** as tabelas que não batem (52, contra 208 que batem), mais em 1986 (6), 1963 e
+   1990 (5 cada), 1988 e 2001 (4 cada); as fases de 1964, 1984, 1988, 1998, 1999, 2000 e 2009 (turnos com fases dentro);
+   2011 (página sem acentos); 2023 (os W.O. do Ferroviário).
+8. **Próximos campeonatos:** os outros estaduais que faltam (ES, TO, AC, AP), na construção em lotes do Guilherme; a
+   reconferência das páginas do Internet Archive quando a RSSSF voltar.

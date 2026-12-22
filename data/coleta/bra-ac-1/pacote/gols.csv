@@ -1,0 +1,2396 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1930-0001,AA Militar,Mocó,,,normal,RSSSF
+1930-0001,AA Militar,Orlando,,,normal,RSSSF
+1930-0001,AA Militar,Saiú,,,normal,RSSSF
+1930-0001,AA Acreana,Mocosinho,,,normal,RSSSF
+1930-0003,AA Acreana,Julio,,,normal,RSSSF
+1930-0003,AA Acreana,Conde Filho,,,normal,RSSSF
+1930-0003,AA Militar,Leandro,,,normal,RSSSF
+1946-0006,Rio Branco-AC,Dúdú,17,,normal,RSSSF
+1946-0006,Rio Branco-AC,Dúdú,30,,normal,RSSSF
+1946-0006,Rio Branco-AC,Arigó,65,,normal,RSSSF
+1946-0006,América-AC,Erundino,73,,normal,RSSSF
+1946-0007,Fortaleza-AC,Mossoró,15,,normal,RSSSF
+1946-0007,Fortaleza-AC,Matos,18,,normal,RSSSF
+1946-0007,Fortaleza-AC,Cholada,38,,normal,RSSSF
+1946-0007,Fortaleza-AC,Edson,49,,normal,RSSSF
+1946-0007,Fortaleza-AC,Cholada,,,normal,RSSSF
+1946-0007,Fortaleza-AC,Cholada,,,normal,RSSSF
+1946-0007,Independência,Vital,13,,normal,RSSSF
+1946-0007,Independência,Vital,,,normal,RSSSF
+1946-0007,Independência,Ribamar,,,normal,RSSSF
+1946-0008,América-AC,Chalub,14,,normal,RSSSF
+1946-0008,América-AC,Chalub,85,,normal,RSSSF
+1946-0008,Vila Ivonete,Luiz,77,,normal,RSSSF
+1950-0001,Rio Branco-AC,Rabelo,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Rabelo,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Reinaldo,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Reinaldo,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Dudu,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Dudu,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Dudu,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Elinio,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Elinio,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Elinio,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Edson,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Edson,,,normal,RSSSF
+1950-0001,Rio Branco-AC,Hildebrando,,,contra,RSSSF
+1950-0002,Independência,Martins,,,normal,RSSSF
+1950-0002,Independência,Onofre,,,normal,RSSSF
+1950-0002,Independência,Amilcar,46,,normal,RSSSF
+1950-0002,Independência,Amilcar,49,,normal,RSSSF
+1950-0002,Independência,Mourão,80,,penalti,RSSSF
+1950-0002,América-AC,Romualdo,,,normal,RSSSF
+1950-0002,América-AC,Osmede,,,normal,RSSSF
+1950-0002,América-AC,Erundino,,,normal,RSSSF
+1950-0003,América-AC,Osmede,,,normal,RSSSF
+1950-0003,América-AC,Osmede,,,normal,RSSSF
+1950-0003,América-AC,Osmede,,,normal,RSSSF
+1950-0003,América-AC,Osmede,,,normal,RSSSF
+1950-0003,América-AC,Erundino,,,normal,RSSSF
+1950-0003,América-AC,Romualdo,,,normal,RSSSF
+1950-0003,Imperial,Valter,,,normal,RSSSF
+1950-0003,Imperial,Geraldo,50,,normal,RSSSF
+1950-0005,América-AC,Luiz,22,,contra,RSSSF
+1950-0005,América-AC,Caetano,35,,normal,RSSSF
+1950-0005,América-AC,Caetano,84,,penalti,RSSSF
+1950-0005,Fortaleza-AC,Diogenes,48,,normal,RSSSF
+1950-0005,Fortaleza-AC,Nonato,85,,normal,RSSSF
+1950-0006,Rio Branco-AC,Dudu,30,,penalti,RSSSF
+1950-0006,Rio Branco-AC,Dudu,65,,penalti,RSSSF
+1950-0006,Independência,Onofre,3,,normal,RSSSF
+1950-0006,Independência,Onofre,45,2,normal,RSSSF
+1950-0007,Independência,Moreira,,,normal,RSSSF
+1950-0007,Independência,Moreira,,,normal,RSSSF
+1950-0007,Independência,Onofre,,,normal,RSSSF
+1950-0007,Independência,Onofre,,,normal,RSSSF
+1950-0007,Independência,Bararu ?p,,,normal,RSSSF
+1950-0007,Ypiranga-AC,Abreu I,,,normal,RSSSF
+1950-0007,Ypiranga-AC,Curitiba,,,normal,RSSSF
+1950-0007,Ypiranga-AC,Curitiba,,,normal,RSSSF
+1950-0009,Ypiranga-AC,Passarinho,,,normal,RSSSF
+1950-0009,Ypiranga-AC,Osvaldo ?p,,,normal,RSSSF
+1950-0009,Imperial,Geraldo,,,normal,RSSSF
+1950-0009,Imperial,Geraldo,,,normal,RSSSF
+1950-0009,Imperial,Osmar,,,normal,RSSSF
+1950-0009,Imperial,Cesar,,,normal,RSSSF
+1950-0009,Imperial,Andremedes ?p,,,normal,RSSSF
+1950-0011,Independência,Moreira,,,normal,RSSSF
+1950-0011,Independência,Moreira,,,normal,RSSSF
+1950-0011,Independência,Moreira,,,normal,RSSSF
+1950-0011,Independência,Bararu,,,normal,RSSSF
+1950-0011,Independência,Cleomedes,,,normal,RSSSF
+1950-0011,Fortaleza-AC,Mossoró,,,normal,RSSSF
+1950-0011,Fortaleza-AC,Mossoró,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Fernando,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Fernando,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Fernando,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Fernando,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Reinaldo,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Reinaldo,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Edson,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Edson,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Dudu,,,normal,RSSSF
+1950-0012,Rio Branco-AC,Elinio,,,normal,RSSSF
+1950-0013,Independência,Cleomedes,,,normal,RSSSF
+1950-0013,Independência,Cleomedes,,,normal,RSSSF
+1950-0013,Independência,Cleomedes,,,normal,RSSSF
+1950-0013,Independência,Onofre,,,normal,RSSSF
+1950-0013,Imperial,Geraldo,,,normal,RSSSF
+1950-0013,Imperial,Geraldo,,,normal,RSSSF
+1950-0014,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0014,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0014,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0014,Rio Branco-AC,Elinio,,,normal,RSSSF
+1950-0014,Rio Branco-AC,Edson,,,normal,RSSSF
+1950-0014,Rio Branco-AC,Fernando,,,normal,RSSSF
+1950-0014,Rio Branco-AC,Fernando,,,normal,RSSSF
+1950-0014,Fortaleza-AC,Cloter,,,normal,RSSSF
+1950-0014,Fortaleza-AC,Cloter,,,normal,RSSSF
+1950-0014,Fortaleza-AC,Rubens,,,normal,RSSSF
+1950-0015,Rio Branco-AC,Edson,,,normal,RSSSF
+1950-0015,Rio Branco-AC,Edson,,,normal,RSSSF
+1950-0015,Rio Branco-AC,Dudu,,,normal,RSSSF
+1950-0015,Rio Branco-AC,Arigó,,,normal,RSSSF
+1950-0015,Imperial,Olavo,,,normal,RSSSF
+1950-0016,América-AC,Osmede,8,,normal,RSSSF
+1950-0016,América-AC,Osmede,64,,normal,RSSSF
+1950-0016,América-AC,José Cláudio,29,,penalti,RSSSF
+1950-0016,América-AC,José Cláudio,60,,penalti,RSSSF
+1950-0016,América-AC,Caetano,35,,normal,RSSSF
+1950-0016,Independência,Onofre,12,,normal,RSSSF
+1950-0016,Independência,Cleomedes,13,,normal,RSSSF
+1950-0016,Independência,Cleomedes,80,,normal,RSSSF
+1950-0016,Independência,Oldemar,41,,normal,RSSSF
+1950-0018,Imperial,Júlio Cesar,,,normal,RSSSF
+1950-0018,Imperial,Olavo,25,,normal,RSSSF
+1950-0018,Imperial,Ralid,37,,normal,RSSSF
+1950-0018,América-AC,Osmede,18,,normal,RSSSF
+1950-0018,América-AC,Romualdo,60,,normal,RSSSF
+1950-0018,América-AC,Romualdo,,,normal,RSSSF
+1950-0018,América-AC,Paulo,90,,normal,RSSSF
+1950-0019,América-AC,Romualdo,5,,normal,RSSSF
+1950-0019,América-AC,Osmede,63,,normal,RSSSF
+1950-0019,América-AC,Paulo,80,,normal,RSSSF
+1950-0020,Rio Branco-AC,Elinio,30,,normal,RSSSF
+1950-0020,Rio Branco-AC,Elinio,65,,normal,RSSSF
+1950-0022,Rio Branco-AC,Fernando,20,,normal,RSSSF
+1950-0022,Rio Branco-AC,Dudu,44,,normal,RSSSF
+1950-0022,Rio Branco-AC,Arigó,80,,normal,RSSSF
+1950-0022,América-AC,Osmede,30,,normal,RSSSF
+1950-0023,Independência,Cleomedes,,,normal,RSSSF
+1950-0023,Independência,Cleomedes,,,normal,RSSSF
+1950-0023,Independência,Durval,,,normal,RSSSF
+1950-0023,Independência,Durval,,,normal,RSSSF
+1950-0023,Independência,Xapuri,,,normal,RSSSF
+1950-0023,Independência,Moreira,,,normal,RSSSF
+1950-0023,Independência,Bararu,,,normal,RSSSF
+1950-0023,Independência,Onofre,,,normal,RSSSF
+1950-0023,Independência,Onofre,,,normal,RSSSF
+1950-0023,Independência,Oldemar,,,normal,RSSSF
+1957-0002,Atlético-AC,Roberto,,,normal,RSSSF
+1957-0002,Atlético-AC,Roberto,,,normal,RSSSF
+1957-0002,Atlético-AC,Oceano,,,normal,RSSSF
+1957-0002,Atlético-AC,Moiséis,,,normal,RSSSF
+1957-0002,Atlético-AC,Zélito,,,normal,RSSSF
+1957-0002,Atlético-AC,Fernandes,,,normal,RSSSF
+1957-0002,Atlético-AC,Acrinelson/OG,,,normal,RSSSF
+1957-0002,União-AC,?,,,normal,RSSSF
+1957-0002,União-AC,?,,,normal,RSSSF
+1957-0005,Atlético-AC,Roberto,,,normal,RSSSF
+1957-0005,Atlético-AC,Roberto,,,normal,RSSSF
+1957-0005,Atlético-AC,Roberto,,,normal,RSSSF
+1957-0005,Atlético-AC,Roberto,,,normal,RSSSF
+1957-0005,Atlético-AC,Adalberto,,,normal,RSSSF
+1957-0005,Atlético-AC,Adalberto,,,normal,RSSSF
+1957-0005,Atlético-AC,Adalberto,,,normal,RSSSF
+1957-0005,Atlético-AC,Rivaldo,,,normal,RSSSF
+1957-0005,Atlético-AC,Rivaldo,,,normal,RSSSF
+1957-0005,Atlético-AC,Moiséis,,,normal,RSSSF
+1957-0005,Atlético-AC,Moiséis,,,normal,RSSSF
+1957-0005,Atlético-AC,Zélito,,,normal,RSSSF
+1957-0005,Atlético-AC,Oceano,,,normal,RSSSF
+1957-0011,Atlético-AC,Roberto,,,normal,RSSSF
+1957-0011,Atlético-AC,Roberto,,,normal,RSSSF
+1957-0011,Atlético-AC,Roberto,,,normal,RSSSF
+1957-0011,Atlético-AC,Moiséis,,,normal,RSSSF
+1957-0024,Atlético-AC,Moiséis,,,normal,RSSSF
+1958-0001,Independência,Fued,,,normal,RSSSF
+1958-0001,Independência,Fued,,,normal,RSSSF
+1958-0001,Independência,Fued,,,normal,RSSSF
+1958-0001,Independência,Fued,,,normal,RSSSF
+1958-0001,Independência,Fued,,,normal,RSSSF
+1958-0001,Independência,Fued,,,normal,RSSSF
+1958-0001,Independência,Fued,,,normal,RSSSF
+1958-0001,Independência,Gilito,,,normal,RSSSF
+1958-0001,Independência,Gilito,,,normal,RSSSF
+1958-0001,Independência,Gilito,,,normal,RSSSF
+1958-0001,Independência,Gilito,,,normal,RSSSF
+1958-0001,Independência,Sidico,,,normal,RSSSF
+1958-0001,Independência,Sidico,,,normal,RSSSF
+1958-0001,Independência,Sidico,,,normal,RSSSF
+1958-0001,Independência,Sidico,,,normal,RSSSF
+1958-0001,Independência,Mansour,,,normal,RSSSF
+1958-0001,Independência,Mansour,,,normal,RSSSF
+1958-0001,Independência,Elínio,,,normal,RSSSF
+1958-0001,Independência,Elínio,,,normal,RSSSF
+1958-0001,Independência,Hugo,,,normal,RSSSF
+1973-0001,Rio Branco-AC,Fernandinho,43,,penalti,RSSSF
+1973-0001,Rio Branco-AC,Zezinho,70,,normal,RSSSF
+1973-0001,Internacional-AC,Duda,75,,penalti,RSSSF
+1984-0028,Juventus-AC,Antônio Júlio,32,,normal,RSSSF
+2004-0001,Atlético-AC,Zico,90,3,normal,RSSSF
+2004-0001,Independência,Toni,71,,normal,RSSSF
+2004-0002,Vasco da Gama-AC,Tat�,52,,normal,RSSSF
+2004-0002,Andirá-AC,Edilsinho,26,,normal,RSSSF
+2004-0004,Vasco da Gama-AC,Tat�,17,,normal,RSSSF
+2004-0004,Vasco da Gama-AC,Neib,23,,normal,RSSSF
+2004-0004,Vasco da Gama-AC,André,73,,normal,RSSSF
+2004-0004,Independência,Genival,31,,normal,RSSSF
+2004-0004,Independência,Paquito,33,,normal,RSSSF
+2004-0005,Atlético-AC,Davi,16,,normal,RSSSF
+2004-0005,Atlético-AC,Alan Dias,42,,normal,RSSSF
+2004-0005,Atlético-AC,Piti�,64,,normal,RSSSF
+2004-0007,Rio Branco-AC,Doca,82,,normal,RSSSF
+2004-0007,Juventus-AC,Ricardinho,3,,normal,RSSSF
+2004-0007,Juventus-AC,Van�lson,8,,normal,RSSSF
+2004-0008,Atlético-AC,Dirceu,,,normal,RSSSF
+2004-0008,Atlético-AC,Dirceu,,,normal,RSSSF
+2004-0010,Juventus-AC,Ricardinho,2,,normal,RSSSF
+2004-0010,Juventus-AC,Pelezinho,70,,normal,RSSSF
+2004-0010,Juventus-AC,Toninho,83,,normal,RSSSF
+2004-0010,Andirá-AC,Emerson,44,,normal,RSSSF
+2004-0010,Andirá-AC,Paulinho,50,,normal,RSSSF
+2004-0011,Vasco da Gama-AC,Valcl�cio,41,,normal,RSSSF
+2004-0012,ADESG,Birosca,90,4,normal,RSSSF
+2004-0012,Atlético-AC,Piti�,10,,normal,RSSSF
+2004-0012,Atlético-AC,Igor,48,,normal,RSSSF
+2004-0013,Independência,Léo,4,,normal,RSSSF
+2004-0013,Independência,M�ssimo,62,,normal,RSSSF
+2004-0013,Independência,Bigal,69,,normal,RSSSF
+2004-0013,Independência,Evilásio,74,,normal,RSSSF
+2004-0013,Independência,Evilásio,86,,normal,RSSSF
+2004-0014,Vasco da Gama-AC,Neib,60,,penalti,RSSSF
+2004-0014,Juventus-AC,Tom,19,,penalti,RSSSF
+2004-0014,Juventus-AC,Tom,54,,normal,RSSSF
+2004-0014,Juventus-AC,Toninho,42,,normal,RSSSF
+2004-0014,Juventus-AC,Cleudo,90,,normal,RSSSF
+2004-0015,Rio Branco-AC,Bab�,32,,normal,RSSSF
+2004-0015,Rio Branco-AC,Juliano César,40,,normal,RSSSF
+2004-0015,Rio Branco-AC,Juliano César,79,,penalti,RSSSF
+2004-0016,Juventus-AC,Van�lson,46,,normal,RSSSF
+2004-0016,Juventus-AC,Van�lson,90,2,normal,RSSSF
+2004-0016,ADESG,Rogério,32,,penalti,RSSSF
+2004-0017,Vasco da Gama-AC,Wesley,17,,normal,RSSSF
+2004-0017,Vasco da Gama-AC,Neib,34,,normal,RSSSF
+2004-0017,Vasco da Gama-AC,Neib,67,,normal,RSSSF
+2004-0017,Vasco da Gama-AC,Neib,84,,normal,RSSSF
+2004-0018,Rio Branco-AC,Juliano César,14,,normal,RSSSF
+2004-0018,Rio Branco-AC,Juliano César,26,,normal,RSSSF
+2004-0018,Rio Branco-AC,Juliano César,87,,normal,RSSSF
+2004-0018,Rio Branco-AC,Bab�,53,,normal,RSSSF
+2004-0018,Andirá-AC,Gisley,70,,normal,RSSSF
+2004-0018,Andirá-AC,Amarilzon,71,,penalti,RSSSF
+2004-0019,Independência,Leo,23,,normal,RSSSF
+2004-0019,Juventus-AC,Van�lson,21,,normal,RSSSF
+2004-0020,Andirá-AC,Fabiano,59,,normal,RSSSF
+2004-0021,Rio Branco-AC,Bab�,11,,normal,RSSSF
+2004-0021,Rio Branco-AC,Ley,65,,normal,RSSSF
+2004-0021,Rio Branco-AC,Doca,71,,normal,RSSSF
+2004-0021,Rio Branco-AC,Juliano César,90,,normal,RSSSF
+2004-0021,Independência,Vítor,14,,normal,RSSSF
+2004-0022,Vasco da Gama-AC,Neib,61,,normal,RSSSF
+2004-0022,Andirá-AC,Edilsinho,8,,normal,RSSSF
+2004-0022,Andirá-AC,Naílson,,,normal,RSSSF
+2004-0023,Rio Branco-AC,Juliano César,48,,normal,RSSSF
+2004-0024,Juventus-AC,Van�lson,2,,normal,RSSSF
+2004-0024,Juventus-AC,Van�lson,38,,normal,RSSSF
+2004-0025,Andirá-AC,Edilsinho,46,,normal,RSSSF
+2004-0025,Andirá-AC,Edilsinho,57,,normal,RSSSF
+2004-0025,Rio Branco-AC,Juliano César,85,,penalti,RSSSF
+2004-0026,Vasco da Gama-AC,Valcl�cio,,,normal,RSSSF
+2004-0026,Independência,Josué,,,normal,RSSSF
+2004-0027,Rio Branco-AC,César,30,,normal,RSSSF
+2004-0027,Rio Branco-AC,Rozier,68,,normal,RSSSF
+2004-0027,Rio Branco-AC,Juliano César,69,,normal,RSSSF
+2004-0027,Rio Branco-AC,Juliano César,71,,normal,RSSSF
+2004-0027,Rio Branco-AC,Wilsinho,77,,normal,RSSSF
+2004-0028,Juventus-AC,Marinho,22,,normal,RSSSF
+2004-0028,Atlético-AC,Juscelaneo,35,,normal,RSSSF
+2004-0028,Atlético-AC,Davi,40,,normal,RSSSF
+2004-0028,Atlético-AC,Duane,76,,normal,RSSSF
+2004-0029,Atlético-AC,Índio,2,,normal,RSSSF
+2004-0029,Atlético-AC,Índio,75,,normal,RSSSF
+2004-0029,Atlético-AC,Vando,19,,normal,RSSSF
+2004-0029,Atlético-AC,Duane,79,,normal,RSSSF
+2004-0029,Atlético-AC,Dedé,90,3,normal,RSSSF
+2004-0029,ADESG,Birosca,31,,normal,RSSSF
+2004-0029,ADESG,Juscel�neo/OG,40,,normal,RSSSF
+2004-0029,ADESG,Billy,68,,normal,RSSSF
+2004-0029,ADESG,Rogério,88,,penalti,RSSSF
+2004-0030,Independência,Alcione,74,,penalti,RSSSF
+2004-0030,Independência,Evilásio,83,,normal,RSSSF
+2004-0032,Juventus-AC,Leo,39,,penalti,RSSSF
+2004-0032,Juventus-AC,Edglei/OG,71,,normal,RSSSF
+2004-0032,Juventus-AC,Van�lson,83,,normal,RSSSF
+2004-0032,Independência,Edglei,27,,normal,RSSSF
+2004-0032,Independência,Josué,61,,normal,RSSSF
+2004-0032,Independência,Evilásio,79,,normal,RSSSF
+2004-0033,Andirá-AC,Juarez,38,,normal,RSSSF
+2004-0033,Andirá-AC,Fabiano,53,,normal,RSSSF
+2004-0033,Andirá-AC,Miquinha,69,,normal,RSSSF
+2004-0034,Atlético-AC,Índio,37,,normal,RSSSF
+2004-0034,Vasco da Gama-AC,Neib,46,,normal,RSSSF
+2004-0034,Vasco da Gama-AC,André,48,,normal,RSSSF
+2004-0034,Vasco da Gama-AC,Valcl�cio,71,,normal,RSSSF
+2004-0035,Independência,Máximo,42,,normal,RSSSF
+2004-0035,Independência,Josué,63,,normal,RSSSF
+2004-0035,Independência,Evilásio,85,,normal,RSSSF
+2004-0035,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2004-0035,Rio Branco-AC,Ismael,52,,normal,RSSSF
+2004-0035,Rio Branco-AC,César,69,,normal,RSSSF
+2004-0036,Juventus-AC,Ricardinho,67,,normal,RSSSF
+2004-0036,Juventus-AC,Pelezinho,81,,normal,RSSSF
+2004-0037,Independência,Evilásio,45,,normal,RSSSF
+2004-0037,Independência,Tonho,74,,normal,RSSSF
+2004-0037,Atlético-AC,Zico,52,,normal,RSSSF
+2004-0038,Juventus-AC,Léo,37,,normal,RSSSF
+2004-0038,Vasco da Gama-AC,Márcio,77,,normal,RSSSF
+2004-0039,Atlético-AC,Piti�,70,,normal,RSSSF
+2004-0039,Atlético-AC,Duane,74,,normal,RSSSF
+2004-0039,Andirá-AC,Paulinho,40,,normal,RSSSF
+2004-0039,Andirá-AC,Paulinho,61,,normal,RSSSF
+2004-0040,Vasco da Gama-AC,Valcl�cio,58,,normal,RSSSF
+2004-0041,Rio Branco-AC,César,31,,normal,RSSSF
+2004-0041,Rio Branco-AC,César,52,,normal,RSSSF
+2004-0041,Rio Branco-AC,Juliano César,81,,normal,RSSSF
+2005-0001,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2005-0001,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2005-0001,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2005-0001,Rio Branco-AC,Marinho,,,normal,RSSSF
+2005-0001,Rio Branco-AC,Marinho,,,normal,RSSSF
+2005-0001,Rio Branco-AC,Marinho,,,normal,RSSSF
+2005-0001,Rio Branco-AC,Piti�,,,normal,RSSSF
+2005-0002,Juventus-AC,Pelezinho,,,normal,RSSSF
+2005-0002,Juventus-AC,Pelezinho,,,normal,RSSSF
+2005-0002,ADESG,Estevão,,,normal,RSSSF
+2005-0004,ADESG,Amaral,,,normal,RSSSF
+2005-0005,Juventus-AC,Pelezinho,,,normal,RSSSF
+2005-0005,Juventus-AC,Michel,,,normal,RSSSF
+2005-0007,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2005-0007,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2005-0007,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2005-0007,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2005-0007,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2005-0007,Rio Branco-AC,Ananias,,,normal,RSSSF
+2005-0007,Rio Branco-AC,Bazinho,,,normal,RSSSF
+2005-0007,Rio Branco-AC,Ley,,,normal,RSSSF
+2005-0007,Vasco da Gama-AC,J. Maria,,,normal,RSSSF
+2005-0008,Independência,Tiago,48,,penalti,RSSSF
+2005-0008,Independência,Tiago,50,,normal,RSSSF
+2005-0008,Juventus-AC,Pelezinho,,,normal,RSSSF
+2005-0009,ADESG,Junior,18,,normal,RSSSF
+2005-0009,ADESG,Márcio,45,,normal,RSSSF
+2005-0009,ADESG,Bigal,70,,normal,RSSSF
+2005-0009,Atlético-AC,Juscel�neo,58,,normal,RSSSF
+2005-0010,Vasco da Gama-AC,Ailton,33,,normal,RSSSF
+2005-0010,Vasco da Gama-AC,Evaldo,62,,normal,RSSSF
+2005-0010,Independência,Tiago,3,,normal,RSSSF
+2005-0011,Juventus-AC,Alcione,9,,normal,RSSSF
+2005-0011,Rio Branco-AC,Sidney,,,normal,RSSSF
+2005-0011,Rio Branco-AC,Marinho,,,normal,RSSSF
+2005-0011,Rio Branco-AC,Juliano César,90,2,normal,RSSSF
+2005-0012,ADESG,Alysson,,,normal,RSSSF
+2005-0013,Atlético-AC,Alex,,,normal,RSSSF
+2005-0014,ADESG,Márcio,11,,normal,RSSSF
+2005-0014,ADESG,Márcio,37,,normal,RSSSF
+2005-0014,ADESG,Amaral,30,,penalti,RSSSF
+2005-0014,ADESG,Bigal,54,,normal,RSSSF
+2005-0014,ADESG,Estevão,86,,normal,RSSSF
+2005-0014,Vasco da Gama-AC,J. Maria,44,,penalti,RSSSF
+2005-0014,Vasco da Gama-AC,Cleudo,51,,normal,RSSSF
+2005-0015,Independência,Tiago,57,,normal,RSSSF
+2005-0015,Atlético-AC,Miquinha,5,,normal,RSSSF
+2005-0016,ADESG,Marcelinho,40,,normal,RSSSF
+2005-0016,Juventus-AC,Luciano,30,,normal,RSSSF
+2005-0017,Atlético-AC,Alex,59,,normal,RSSSF
+2005-0018,Rio Branco-AC,Dema,42,,normal,RSSSF
+2005-0018,Rio Branco-AC,Zedivan,61,,normal,RSSSF
+2005-0019,Rio Branco-AC,Dudu,18,,normal,RSSSF
+2005-0019,Rio Branco-AC,Bazinho,23,,normal,RSSSF
+2005-0019,Rio Branco-AC,Donizete,54,,normal,RSSSF
+2005-0019,Rio Branco-AC,Juliano César,76,,normal,RSSSF
+2005-0019,Rio Branco-AC,Juliano César,89,,normal,RSSSF
+2005-0019,Atlético-AC,Miquinha,62,,penalti,RSSSF
+2005-0020,ADESG,Marcelinho,6,,normal,RSSSF
+2005-0020,ADESG,Amaral,,,normal,RSSSF
+2005-0020,ADESG,Samuel,90,4,normal,RSSSF
+2005-0021,Juventus-AC,Raí Manaus,20,,normal,RSSSF
+2005-0022,Vasco da Gama-AC,Rivaldo,78,,normal,RSSSF
+2005-0022,Rio Branco-AC,Bazinho,40,,normal,RSSSF
+2005-0022,Rio Branco-AC,Juliano César,57,,normal,RSSSF
+2005-0022,Rio Branco-AC,Juliano César,60,,normal,RSSSF
+2005-0022,Rio Branco-AC,Juliano César,86,,normal,RSSSF
+2005-0022,Rio Branco-AC,Marinho,72,,normal,RSSSF
+2005-0023,Juventus-AC,Ciro,79,,normal,RSSSF
+2005-0023,Juventus-AC,Léo,83,,normal,RSSSF
+2005-0023,Independência,Paulinho Pitbull,35,,normal,RSSSF
+2005-0024,Independência,Paulinho Pitbull,14,,normal,RSSSF
+2005-0024,Independência,Batata,65,,normal,RSSSF
+2005-0024,Vasco da Gama-AC,Fred,,,normal,RSSSF
+2005-0025,Atlético-AC,Ricardinho,,,normal,RSSSF
+2005-0025,ADESG,Zico,,,normal,RSSSF
+2005-0025,ADESG,Zico,,,normal,RSSSF
+2005-0025,ADESG,Birosca,89,,normal,RSSSF
+2005-0026,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2005-0026,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2005-0026,Rio Branco-AC,Donizete,,,normal,RSSSF
+2005-0026,Rio Branco-AC,Marinho,,,normal,RSSSF
+2005-0026,Juventus-AC,Alcino,,,normal,RSSSF
+2005-0027,Rio Branco-AC,Juliano César,7,,normal,RSSSF
+2005-0027,Rio Branco-AC,Juliano César,30,,normal,RSSSF
+2005-0027,Rio Branco-AC,?,,,normal,RSSSF
+2005-0028,Juventus-AC,Pelezinho,28,,normal,RSSSF
+2005-0028,Juventus-AC,Jéferson Castanheira,29,,normal,RSSSF
+2005-0028,Atlético-AC,Nego/OG,49,,normal,RSSSF
+2005-0029,Vasco da Gama-AC,Grafite,20,,normal,RSSSF
+2005-0029,Vasco da Gama-AC,Cleudo,90,1,normal,RSSSF
+2005-0029,ADESG,Birosca,17,,normal,RSSSF
+2005-0029,ADESG,?,,,normal,RSSSF
+2005-0029,ADESG,Eliseo,21,,normal,RSSSF
+2005-0029,ADESG,Alexandre Love,85,,normal,RSSSF
+2005-0030,Atlético-AC,Igor,,,normal,RSSSF
+2005-0030,Atlético-AC,Duarte,80,,normal,RSSSF
+2005-0030,Independência,Bab�,,,normal,RSSSF
+2005-0031,Rio Branco-AC,Zezé,45,1,normal,RSSSF
+2005-0031,Rio Branco-AC,Donizete,57,,normal,RSSSF
+2005-0031,Rio Branco-AC,Neib,60,,normal,RSSSF
+2005-0032,Rio Branco-AC,Val,85,,normal,RSSSF
+2005-0032,ADESG,André,78,,normal,RSSSF
+2006-0001,Vasco da Gama-AC,Valcl�cio,68,,normal,RSSSF
+2006-0001,Vasco da Gama-AC,Neib,69,,normal,RSSSF
+2006-0002,Rio Branco-AC,Juliano César,42,,normal,RSSSF
+2006-0002,Rio Branco-AC,Juliano César,71,,penalti,RSSSF
+2006-0003,Atlético-AC,Cabeça,66,,normal,RSSSF
+2006-0003,Rio Branco-AC,Doca,68,,normal,RSSSF
+2006-0003,Rio Branco-AC,Mauro/OG,75,,normal,RSSSF
+2006-0003,Rio Branco-AC,Gesse,,,normal,RSSSF
+2006-0004,Andirá-AC,Marquinhos Paquito,19,,normal,RSSSF
+2006-0004,Andirá-AC,??,,,normal,RSSSF
+2006-0004,Andirá-AC,Paulinho Pitbull,39,,normal,RSSSF
+2006-0005,Andirá-AC,Moisés,,,normal,RSSSF
+2006-0005,Andirá-AC,Moisés,,,normal,RSSSF
+2006-0005,Andirá-AC,Evaldo,,,normal,RSSSF
+2006-0005,Andirá-AC,Egídio,,,normal,RSSSF
+2006-0005,Andirá-AC,Artemar,,,normal,RSSSF
+2006-0007,Independência,Ciro,55,,normal,RSSSF
+2006-0007,Independência,Piti�,63,,penalti,RSSSF
+2006-0007,Independência,Vítor,89,,penalti,RSSSF
+2006-0008,ADESG,Rogerinho,26,,normal,RSSSF
+2006-0008,ADESG,Samuel,,,normal,RSSSF
+2006-0008,ADESG,Ricardinho,65,,normal,RSSSF
+2006-0008,ADESG,Michel,81,,normal,RSSSF
+2006-0010,Independência,Odinei,1,,normal,RSSSF
+2006-0010,ADESG,Michel,55,,normal,RSSSF
+2006-0011,ADESG,Michel,,,normal,RSSSF
+2006-0013,Rio Branco-AC,Juliano César,72,,normal,RSSSF
+2006-0013,Rio Branco-AC,??',,,normal,RSSSF
+2006-0013,Independência,Marcelo Brás,74,,normal,RSSSF
+2006-0015,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2006-0015,ADESG,Samuel,84,,normal,RSSSF
+2006-0016,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2006-0016,Rio Branco-AC,Juliano César,,,normal,RSSSF
+2006-0016,Rio Branco-AC,Ley,,,penalti,RSSSF
+2006-0016,Rio Branco-AC,Felipe,,,normal,RSSSF
+2006-0016,Rio Branco-AC,Doca,,,normal,RSSSF
+2006-0016,São Francisco FC-AC,W�nderson,,,normal,RSSSF
+2006-0017,Atlético-AC,Pelezinho,,,normal,RSSSF
+2006-0017,ADESG,Alcione,,,normal,RSSSF
+2006-0017,ADESG,Eliseu,,,normal,RSSSF
+2006-0018,Independência,Marcelo Brás,,,normal,RSSSF
+2006-0018,Independência,Igor,,,normal,RSSSF
+2006-0018,Independência,Edilsinho,,,normal,RSSSF
+2006-0018,Vasco da Gama-AC,Léo,,,normal,RSSSF
+2006-0018,Vasco da Gama-AC,João Paulo,,,normal,RSSSF
+2006-0018,Vasco da Gama-AC,Marcão/OG,,,normal,RSSSF
+2006-0019,Juventus-AC,Giliam,,,normal,RSSSF
+2006-0019,Juventus-AC,Giliam,,,normal,RSSSF
+2006-0019,Andirá-AC,Mclaud,,,normal,RSSSF
+2006-0019,Andirá-AC,Mclaud,,,normal,RSSSF
+2006-0019,Andirá-AC,Bruno,,,normal,RSSSF
+2006-0019,Andirá-AC,Tiago,,,normal,RSSSF
+2006-0020,Juventus-AC,Rogério Tarauacá,,,normal,RSSSF
+2006-0020,Juventus-AC,Araújo,,,normal,RSSSF
+2006-0020,Rio Branco-AC,Felipe,,,normal,RSSSF
+2006-0020,Rio Branco-AC,Ananias,,,normal,RSSSF
+2006-0020,Rio Branco-AC,Doca,,,normal,RSSSF
+2006-0024,Rio Branco-AC,Rodrigo,,,normal,RSSSF
+2006-0024,Independência,Marcelo Brás,,,normal,RSSSF
+2006-0024,Independência,Gaúcho,,,normal,RSSSF
+2006-0028,Andirá-AC,Egídio,,,normal,RSSSF
+2006-0028,Andirá-AC,Bruno,,,normal,RSSSF
+2006-0028,Independência,Piti�,,,penalti,RSSSF
+2006-0028,Independência,Higor,,,normal,RSSSF
+2006-0029,Vasco da Gama-AC,João Paulo,,,normal,RSSSF
+2006-0029,Vasco da Gama-AC,Neib,,,normal,RSSSF
+2006-0029,Vasco da Gama-AC,Djailton,,,normal,RSSSF
+2006-0030,ADESG,Mariozan,,,normal,RSSSF
+2006-0030,ADESG,Mariozan,,,normal,RSSSF
+2006-0031,Atlético-AC,Índio,,,normal,RSSSF
+2006-0031,Atlético-AC,Val,,,normal,RSSSF
+2006-0031,Juventus-AC,Rogério Tarauacá,,,normal,RSSSF
+2006-0031,Juventus-AC,Rogério Tarauacá,,,normal,RSSSF
+2006-0031,Juventus-AC,Alex Piolho,,,normal,RSSSF
+2006-0032,ADESG,Alcione,,,normal,RSSSF
+2006-0032,ADESG,Alcione,,,normal,RSSSF
+2006-0032,ADESG,Michel,,,normal,RSSSF
+2006-0032,ADESG,Rogerinho,,,normal,RSSSF
+2006-0033,Independência,Marcelo Brás,,,normal,RSSSF
+2009-0002,Náuas,Dony,15,,normal,RSSSF
+2009-0002,Náuas,Josimar,55,,normal,RSSSF
+2009-0002,Náuas,Josimar,77,,normal,RSSSF
+2009-0002,São Francisco FC-AC,Elias,33,,normal,RSSSF
+2009-0004,Juventus-AC,Araújo,40,,normal,RSSSF
+2009-0004,Juventus-AC,Araújo,80,,normal,RSSSF
+2009-0004,Juventus-AC,Muniz,90,,normal,RSSSF
+2009-0005,ADESG,Pelezinho,35,,normal,RSSSF
+2009-0005,ADESG,Fabrício,65,,normal,RSSSF
+2009-0005,Náuas,Huguinho,44,,normal,RSSSF
+2009-0006,Juventus-AC,Jeferson,3,,normal,RSSSF
+2009-0006,Juventus-AC,Araújo,54,,normal,RSSSF
+2009-0006,Juventus-AC,Araújo,90,2,normal,RSSSF
+2009-0008,São Francisco FC-AC,Gerson,33,,normal,RSSSF
+2009-0008,São Francisco FC-AC,Gerson,80,,normal,RSSSF
+2009-0009,Andirá-AC,Luizinho,35,,normal,RSSSF
+2009-0009,Andirá-AC,Gê,90,,normal,RSSSF
+2009-0009,Náuas,Dinho,,,normal,RSSSF
+2009-0009,Náuas,Mamude,,,normal,RSSSF
+2009-0009,Náuas,Calisto,81,,normal,RSSSF
+2009-0010,Juventus-AC,Araújo,31,,normal,RSSSF
+2009-0011,Rio Branco-AC,Ismael,31,,normal,RSSSF
+2009-0011,Rio Branco-AC,Rodrigão,38,,normal,RSSSF
+2009-0011,Rio Branco-AC,Neném,72,,normal,RSSSF
+2009-0011,Atlético-AC,Neiber,82,,normal,RSSSF
+2009-0012,Vasco da Gama-AC,Aílton,37,,normal,RSSSF
+2009-0013,Independência,Gastão,90,2,normal,RSSSF
+2009-0013,Atlético-AC,Josa,37,,normal,RSSSF
+2009-0014,Vasco da Gama-AC,Ciro,57,,falta,RSSSF
+2009-0014,Rio Branco-AC,Juliano César,10,,normal,RSSSF
+2009-0014,Rio Branco-AC,Peri,35,,normal,RSSSF
+2009-0015,Vasco da Gama-AC,Rivaldo,,,normal,RSSSF
+2009-0015,Vasco da Gama-AC,Aílton,17,,normal,RSSSF
+2009-0015,Vasco da Gama-AC,Aílton,48,,normal,RSSSF
+2009-0015,Vasco da Gama-AC,Aílton,52,,normal,RSSSF
+2009-0016,Plácido de Castro,Tico,55,,penalti,RSSSF
+2009-0016,Plácido de Castro,Renan,74,,normal,RSSSF
+2009-0016,Atlético-AC,Leonardo,19,,normal,RSSSF
+2009-0016,Atlético-AC,Leonardo,28,,normal,RSSSF
+2009-0016,Atlético-AC,Josa,30,,normal,RSSSF
+2009-0016,Atlético-AC,Josa,37,,normal,RSSSF
+2009-0016,Atlético-AC,Josa,45,1,normal,RSSSF
+2009-0017,Rio Branco-AC,Rodrigão,,,normal,RSSSF
+2009-0017,Rio Branco-AC,Peri,,,normal,RSSSF
+2009-0017,Rio Branco-AC,Marquinhos ?,,,contra,RSSSF
+2009-0017,Plácido de Castro,Renan,,,normal,RSSSF
+2009-0017,Plácido de Castro,Marquinhos,55,,normal,RSSSF
+2009-0017,Plácido de Castro,Anderson,67,,normal,RSSSF
+2009-0019,Rio Branco-AC,Ismael,31,,normal,RSSSF
+2009-0019,Rio Branco-AC,Rodrigão,45,1,normal,RSSSF
+2009-0019,Rio Branco-AC,Peri,72,,normal,RSSSF
+2009-0020,Plácido de Castro,Renan,,,normal,RSSSF
+2009-0020,Plácido de Castro,Ismael,10,,normal,RSSSF
+2009-0020,Independência,Igor,70,,normal,RSSSF
+2009-0022,Juventus-AC,Tiago,50,,normal,RSSSF
+2009-0023,Rio Branco-AC,Cesinha,22,,normal,RSSSF
+2009-0023,Juventus-AC,João Paulo,65,,normal,RSSSF
+2009-0024,Rio Branco-AC,Wallace,,,normal,RSSSF
+2009-0024,Rio Branco-AC,Rosier,,,normal,RSSSF
+2009-0024,Rio Branco-AC,Juliano César,31,,normal,RSSSF
+2009-0024,Rio Branco-AC,?,,,normal,RSSSF
+2009-0024,ADESG,Birosca,,,normal,RSSSF
+2009-0026,Juventus-AC,Thiago Carioca,38,,normal,RSSSF
+2009-0026,Independência,Marinho,41,,normal,RSSSF
+2009-0027,Náuas,Dinho,,,normal,RSSSF
+2009-0027,Náuas,Bruno Souza,36,,normal,RSSSF
+2009-0027,Náuas,Bruno Souza,42,,normal,RSSSF
+2009-0027,Vasco da Gama-AC,Paquito,24,,normal,RSSSF
+2009-0027,Vasco da Gama-AC,Aílton,32,,normal,RSSSF
+2009-0027,Vasco da Gama-AC,Lucas ?c,,,normal,RSSSF
+2009-0028,Andirá-AC,Firmino,,,normal,RSSSF
+2009-0028,Andirá-AC,Firmino,,,normal,RSSSF
+2009-0028,Andirá-AC,Firmino,,,normal,RSSSF
+2009-0028,Plácido de Castro,Sandro,,,normal,RSSSF
+2009-0029,Rio Branco-AC,Rogério Tarauacá,,,normal,RSSSF
+2009-0029,Rio Branco-AC,Juliano César,9,,normal,RSSSF
+2009-0030,Vasco da Gama-AC,Ciro,31,,falta,RSSSF
+2009-0034,ADESG,Birosca,9,,normal,RSSSF
+2009-0034,ADESG,Fabrício,84,,normal,RSSSF
+2009-0034,Vasco da Gama-AC,Aílton,21,,penalti,RSSSF
+2009-0034,Vasco da Gama-AC,Aílton,49,,normal,RSSSF
+2009-0034,Vasco da Gama-AC,Ilian,90,2,normal,RSSSF
+2009-0038,Juventus-AC,Van Haley,54,,contra,RSSSF
+2009-0038,Atlético-AC,Josa,9,,normal,RSSSF
+2009-0039,Atlético-AC,Leonardo,2,,normal,RSSSF
+2009-0039,Atlético-AC,Josa,83,,falta,RSSSF
+2009-0039,Náuas,Bruno,33,,normal,RSSSF
+2009-0040,Independência,Patrick,10,,normal,RSSSF
+2009-0040,Independência,Cleudo,55,,normal,RSSSF
+2009-0040,São Francisco FC-AC,Elias,,,normal,RSSSF
+2009-0040,São Francisco FC-AC,Gerson,53,,normal,RSSSF
+2009-0040,São Francisco FC-AC,?,,,normal,RSSSF
+2009-0040,São Francisco FC-AC,?,81,,normal,RSSSF
+2009-0046,ADESG,Jackson,29,,falta,RSSSF
+2009-0046,Independência,Vila Nova,36,,normal,RSSSF
+2009-0046,Independência,Duane,90,2,normal,RSSSF
+2009-0050,Juventus-AC,Araújo,15,,normal,RSSSF
+2009-0050,Juventus-AC,Marcelo Cabeção,39,,normal,RSSSF
+2009-0050,Juventus-AC,Marcelo Cabeção,84,,normal,RSSSF
+2009-0050,Juventus-AC,Baiano,82,,normal,RSSSF
+2009-0050,Juventus-AC,Thiago Carioca,86,,normal,RSSSF
+2009-0050,Atlético-AC,Leonardo,2,,normal,RSSSF
+2009-0050,Atlético-AC,Leonardo,40,,normal,RSSSF
+2009-0050,Atlético-AC,Neib,85,,normal,RSSSF
+2009-0050,Atlético-AC,Charles,89,,normal,RSSSF
+2009-0051,Juventus-AC,Luís Rômulo,70,,normal,RSSSF
+2009-0051,Náuas,Jeferson,51,,contra,RSSSF
+2013-0057,Galvez EC,Geovani,25,,normal,RSSSF
+2013-0057,Rio Branco-AC,Roby,90,,normal,RSSSF
+2013-0058,Plácido de Castro,Renan,73,,normal,RSSSF
+2013-0060,Rio Branco-AC,Testinha,14,,falta,RSSSF
+2013-0060,Rio Branco-AC,Juliano César,30,,normal,RSSSF
+2013-0060,Rio Branco-AC,Araújo,32,,normal,RSSSF
+2013-0060,Rio Branco-AC,Neném,75,,normal,RSSSF
+2013-0060,Rio Branco-AC,Roby,88,,normal,RSSSF
+2013-0060,Galvez EC,Jozi,21,,normal,RSSSF
+2013-0061,Rio Branco-AC,Eric,23,,normal,RSSSF
+2013-0061,Rio Branco-AC,Juliano César,58,,normal,RSSSF
+2013-0062,Plácido de Castro,Renatinho,58,,normal,RSSSF
+2013-0062,Plácido de Castro,Renan,65,,normal,RSSSF
+2013-0062,Plácido de Castro,Joel,77,,normal,RSSSF
+2014-0001,Plácido de Castro,Carnaúba,40,,contra,RSSSF
+2014-0001,Vasco da Gama-AC,Gustavo,20,,normal,RSSSF
+2014-0001,Vasco da Gama-AC,Gustavo,35,,normal,RSSSF
+2014-0001,Vasco da Gama-AC,Gustavo,73,,normal,RSSSF
+2014-0002,Rio Branco-AC,Renato,30,,normal,RSSSF
+2014-0002,Rio Branco-AC,Matheus Cruz,31,,normal,RSSSF
+2014-0002,Rio Branco-AC,Lucas,36,,normal,RSSSF
+2014-0002,Rio Branco-AC,William,76,,normal,RSSSF
+2014-0002,Andirá-AC,Jonathan,34,,normal,RSSSF
+2014-0003,Galvez EC,Careca,46,,normal,RSSSF
+2014-0003,Galvez EC,Paulinho Pitbull,65,,normal,RSSSF
+2014-0003,Náuas,Aslan,64,,penalti,RSSSF
+2014-0003,Náuas,Adriano,88,,normal,RSSSF
+2014-0004,Atlético-AC,Marquinhos Costa,6,,normal,RSSSF
+2014-0004,Atlético-AC,Ciel,24,,normal,RSSSF
+2014-0004,Atlético-AC,Ciel,28,,normal,RSSSF
+2014-0004,Atlético-AC,Mateus Sena,82,,normal,RSSSF
+2014-0004,Alto Acre,Paulista,26,,normal,RSSSF
+2014-0005,Rio Branco-AC,William,12,,normal,RSSSF
+2014-0005,Rio Branco-AC,Thiago,27,,normal,RSSSF
+2014-0005,Galvez EC,Dionine,90,3,normal,RSSSF
+2014-0006,Atlético-AC,Gessé,17,,normal,RSSSF
+2014-0006,Atlético-AC,Ceildo,38,,normal,RSSSF
+2014-0006,Náuas,Adriano,32,,normal,RSSSF
+2014-0007,Andirá-AC,Jonathan,24,,normal,RSSSF
+2014-0007,Plácido de Castro,Renan Plácido,,,normal,RSSSF
+2014-0007,Plácido de Castro,Douglas,,,normal,RSSSF
+2014-0007,Plácido de Castro,Sandro Goiano,33,,normal,RSSSF
+2014-0007,Plácido de Castro,Ismael,50,,normal,RSSSF
+2014-0007,Plácido de Castro,Denis,61,,normal,RSSSF
+2014-0008,Galvez EC,Francês,34,,normal,RSSSF
+2014-0008,Atlético-AC,Vilson,57,,normal,RSSSF
+2014-0009,Rio Branco-AC,Adriano Louzada,3,,normal,RSSSF
+2014-0009,Rio Branco-AC,Adriano Louzada,90,,normal,RSSSF
+2014-0009,Rio Branco-AC,Matheus Cruz,21,,normal,RSSSF
+2014-0009,Náuas,Adriano,11,,normal,RSSSF
+2014-0010,Plácido de Castro,Sandro Goiano,11,,normal,RSSSF
+2014-0010,Plácido de Castro,Gilson,18,,normal,RSSSF
+2014-0010,Plácido de Castro,Joel,22,,normal,RSSSF
+2014-0010,Plácido de Castro,Douglas,29,,normal,RSSSF
+2014-0011,Vasco da Gama-AC,Gustavo,55,,penalti,RSSSF
+2014-0011,Vasco da Gama-AC,Daniego,68,,normal,RSSSF
+2014-0011,Galvez EC,Careca,5,,normal,RSSSF
+2014-0011,Galvez EC,Careca,24,,normal,RSSSF
+2014-0011,Galvez EC,Ferrari,45,1,normal,RSSSF
+2014-0012,Atlético-AC,Ciel,25,,normal,RSSSF
+2014-0014,Rio Branco-AC,William Pacheco,55,,normal,RSSSF
+2014-0014,Rio Branco-AC,Matheus Cruz,70,,normal,RSSSF
+2014-0014,Rio Branco-AC,Giovanni,90,1,normal,RSSSF
+2014-0015,Vasco da Gama-AC,Daniego,31,,normal,RSSSF
+2014-0015,Vasco da Gama-AC,Carnaúba,78,,normal,RSSSF
+2014-0015,Atlético-AC,Marquinhos Costa,39,,normal,RSSSF
+2014-0015,Atlético-AC,Nei,45,1,normal,RSSSF
+2014-0015,Atlético-AC,Gessé,54,,normal,RSSSF
+2014-0016,Galvez EC,Hamílton,17,,normal,RSSSF
+2014-0016,Plácido de Castro,Renatinho,83,,normal,RSSSF
+2014-0016,Plácido de Castro,Belakoy,90,3,normal,RSSSF
+2014-0017,Náuas,Wesley,80,,normal,RSSSF
+2014-0018,Galvez EC,Ferrari,46,,normal,RSSSF
+2014-0018,Galvez EC,Careca,65,,normal,RSSSF
+2014-0018,Andirá-AC,Cleberson,7,,normal,RSSSF
+2014-0018,Andirá-AC,Moisés,19,,normal,RSSSF
+2014-0018,Andirá-AC,Maurício,69,,normal,RSSSF
+2014-0019,Rio Branco-AC,Rodrigo,38,,normal,RSSSF
+2014-0019,Rio Branco-AC,Thiago,46,,normal,RSSSF
+2014-0019,Rio Branco-AC,William,80,,normal,RSSSF
+2014-0020,Atlético-AC,Juliano César,57,,normal,RSSSF
+2014-0021,Náuas,Cássio,53,,normal,RSSSF
+2014-0021,Náuas,Adriano,85,,normal,RSSSF
+2014-0022,Vasco da Gama-AC,Gustavo,20,,normal,RSSSF
+2014-0022,Vasco da Gama-AC,Gustavo,67,,normal,RSSSF
+2014-0022,Vasco da Gama-AC,Gustavo,85,,normal,RSSSF
+2014-0022,Vasco da Gama-AC,Carnaúba,43,,normal,RSSSF
+2014-0022,Vasco da Gama-AC,Daniel,88,,normal,RSSSF
+2014-0022,Náuas,Adriano,70,,penalti,RSSSF
+2014-0022,Náuas,Adriano,75,,penalti,RSSSF
+2014-0023,Alto Acre,Maradona,45,1,normal,RSSSF
+2014-0023,Alto Acre,Márcio,68,,normal,RSSSF
+2014-0023,Galvez EC,Hamílton,15,,normal,RSSSF
+2014-0023,Galvez EC,Ferrari,25,,normal,RSSSF
+2014-0023,Galvez EC,Dudu,52,,normal,RSSSF
+2014-0023,Galvez EC,Careca,66,,normal,RSSSF
+2014-0023,Galvez EC,Weverton,82,,normal,RSSSF
+2014-0023,Galvez EC,Doni,90,,normal,RSSSF
+2014-0024,Atlético-AC,Eduardo,47,,normal,RSSSF
+2014-0024,Atlético-AC,Juliano César,70,,normal,RSSSF
+2014-0024,Atlético-AC,Testinha,83,,normal,RSSSF
+2014-0024,Atlético-AC,Gessé,84,,normal,RSSSF
+2014-0024,Andirá-AC,Wellington Peteca,41,,normal,RSSSF
+2014-0025,Rio Branco-AC,Matheus Cruz,89,,normal,RSSSF
+2014-0026,Andirá-AC,Cleiton,29,,penalti,RSSSF
+2014-0026,Vasco da Gama-AC,Marcelo Cabeção,2,,normal,RSSSF
+2014-0026,Vasco da Gama-AC,Daniego,21,,normal,RSSSF
+2014-0026,Vasco da Gama-AC,Daniego,38,,normal,RSSSF
+2014-0027,Plácido de Castro,Rogério,39,,normal,RSSSF
+2014-0027,Plácido de Castro,Belakoy,72,,normal,RSSSF
+2014-0027,Alto Acre,Paulista,15,,penalti,RSSSF
+2014-0028,Andirá-AC,João Paulo,77,,normal,RSSSF
+2014-0028,Rio Branco-AC,William,24,,normal,RSSSF
+2014-0028,Rio Branco-AC,William,36,,normal,RSSSF
+2014-0028,Rio Branco-AC,Giovanni,73,,normal,RSSSF
+2014-0028,Rio Branco-AC,Giovanni,90,1,normal,RSSSF
+2014-0029,Vasco da Gama-AC,Gustavo,5,,normal,RSSSF
+2014-0029,Vasco da Gama-AC,Arquimedes,45,2,normal,RSSSF
+2014-0029,Alto Acre,Tal,28,,normal,RSSSF
+2014-0029,Alto Acre,Jô,59,,normal,RSSSF
+2014-0030,Náuas,Wesley,39,,normal,RSSSF
+2014-0030,Galvez EC,Pretinho,54,,normal,RSSSF
+2014-0030,Galvez EC,Pretinho,79,,normal,RSSSF
+2014-0031,Plácido de Castro,Renan Plácido,50,,normal,RSSSF
+2014-0031,Plácido de Castro,Douglas,60,,normal,RSSSF
+2014-0031,Atlético-AC,Juliano César,6,,normal,RSSSF
+2014-0031,Atlético-AC,Gilson,36,,normal,RSSSF
+2014-0031,Atlético-AC,Esquerdinha,42,,normal,RSSSF
+2014-0033,Atlético-AC,Eduardo,47,,normal,RSSSF
+2014-0034,Náuas,Castro,75,,normal,RSSSF
+2014-0034,Rio Branco-AC,Lucas,69,,normal,RSSSF
+2014-0035,Plácido de Castro,Sandro Goiano,49,,normal,RSSSF
+2014-0035,Plácido de Castro,Esmael,84,,normal,RSSSF
+2014-0036,Galvez EC,Pretinho,8,,normal,RSSSF
+2014-0036,Galvez EC,Ferrari,13,,normal,RSSSF
+2014-0036,Galvez EC,Ferrari,35,,normal,RSSSF
+2014-0036,Galvez EC,Dudu,80,,normal,RSSSF
+2014-0036,Galvez EC,Careca,85,,normal,RSSSF
+2014-0037,Atlético-AC,Aílton,88,,normal,RSSSF
+2014-0038,Rio Branco-AC,Maradona,90,1,contra,RSSSF
+2014-0038,Rio Branco-AC,Thiago Silva,55,,normal,RSSSF
+2014-0038,Rio Branco-AC,Thiago Silva,60,,normal,RSSSF
+2014-0038,Rio Branco-AC,Thiago Silva,81,,normal,RSSSF
+2014-0039,Vasco da Gama-AC,Zagalo,46,,normal,RSSSF
+2014-0039,Andirá-AC,Jerônimo,28,,normal,RSSSF
+2014-0039,Andirá-AC,Clécio,81,,normal,RSSSF
+2014-0040,Plácido de Castro,Douglas,3,,normal,RSSSF
+2014-0040,Plácido de Castro,Douglas,90,3,normal,RSSSF
+2014-0040,Plácido de Castro,Esmael,55,,normal,RSSSF
+2014-0040,Plácido de Castro,Esmael,58,,normal,RSSSF
+2014-0041,Atlético-AC,Eduardo,78,,normal,RSSSF
+2014-0043,Náuas,Jefferson,43,,normal,RSSSF
+2014-0044,Alto Acre,Pedro,84,,normal,RSSSF
+2014-0044,Vasco da Gama-AC,Gilberto,1,,normal,RSSSF
+2014-0044,Vasco da Gama-AC,Gilberto,65,,normal,RSSSF
+2014-0044,Vasco da Gama-AC,Zagalo,45,1,normal,RSSSF
+2014-0044,Vasco da Gama-AC,Zagalo,52,,normal,RSSSF
+2014-0044,Vasco da Gama-AC,Marcelo Cabeção,69,,normal,RSSSF
+2014-0044,Vasco da Gama-AC,Marcelo Cabeção,83,,normal,RSSSF
+2014-0044,Vasco da Gama-AC,Gustavo,89,,normal,RSSSF
+2014-0045,Andirá-AC,Jonatan,90,3,normal,RSSSF
+2014-0045,Alto Acre,Pedro,76,,normal,RSSSF
+2014-0045,Alto Acre,Paulista,81,,penalti,RSSSF
+2014-0046,Atlético-AC,Juliano,53,,normal,RSSSF
+2014-0046,Galvez EC,Ferrari,54,,normal,RSSSF
+2014-0047,Galvez EC,Hamílton,69,,normal,RSSSF
+2014-0048,Náuas,Adriano,55,,normal,RSSSF
+2014-0048,Náuas,Vianeis,62,,normal,RSSSF
+2014-0048,Náuas,Dodô,85,,normal,RSSSF
+2014-0048,Vasco da Gama-AC,Gilberto,9,,normal,RSSSF
+2014-0048,Vasco da Gama-AC,Gustavo,17,,normal,RSSSF
+2014-0048,Vasco da Gama-AC,Zagalo,37,,normal,RSSSF
+2014-0049,Plácido de Castro,Gílson,75,,normal,RSSSF
+2014-0050,Rio Branco-AC,Thiago Silva,51,,normal,RSSSF
+2014-0050,Rio Branco-AC,Matheus Cruz,74,,normal,RSSSF
+2014-0051,Náuas,Wesley,60,,normal,RSSSF
+2014-0051,Náuas,Jefferson,88,,normal,RSSSF
+2014-0051,Alto Acre,Émerson,3,,normal,RSSSF
+2014-0051,Alto Acre,Bergson,51,,normal,RSSSF
+2014-0051,Alto Acre,Jô,84,,normal,RSSSF
+2014-0052,Atlético-AC,Josi,26,,normal,RSSSF
+2014-0052,Atlético-AC,Gilson,44,,normal,RSSSF
+2014-0052,Atlético-AC,Marquinhos,56,,normal,RSSSF
+2014-0052,Atlético-AC,Vílson,61,,normal,RSSSF
+2014-0052,Atlético-AC,Eduardo,63,,normal,RSSSF
+2014-0052,Atlético-AC,Aílton,73,,normal,RSSSF
+2014-0053,Plácido de Castro,Sandro Goiano,36,,normal,RSSSF
+2014-0053,Plácido de Castro,Douglas,61,,normal,RSSSF
+2014-0053,Plácido de Castro,Renan,81,,normal,RSSSF
+2014-0053,Plácido de Castro,Renatinho,83,,normal,RSSSF
+2014-0055,Náuas,Thaumaturgo,57,,normal,RSSSF
+2014-0055,Náuas,Doutor,80,,normal,RSSSF
+2014-0055,Plácido de Castro,Ismael,85,,normal,RSSSF
+2014-0056,Alto Acre,Jô,39,,normal,RSSSF
+2014-0056,Alto Acre,Ângelo,69,,normal,RSSSF
+2014-0056,Alto Acre,Bergson,80,,normal,RSSSF
+2014-0056,Galvez EC,Marcelo Braz,40,,normal,RSSSF
+2014-0057,Atlético-AC,Vílson,90,,normal,RSSSF
+2014-0058,Rio Branco-AC,Adriano Louzada,49,,normal,RSSSF
+2014-0059,Rio Branco-AC,Adriano Louzada,35,,normal,RSSSF
+2014-0059,Plácido de Castro,Gilson,72,,normal,RSSSF
+2014-0060,Atlético-AC,Ismael,55,,normal,RSSSF
+2014-0060,Galvez EC,Rafael,86,,normal,RSSSF
+2014-0061,Rio Branco-AC,Willian Saroá,75,,normal,RSSSF
+2014-0061,Atlético-AC,Testinha,36,,normal,RSSSF
+2014-0062,Atlético-AC,Ley,13,,normal,RSSSF
+2014-0062,Atlético-AC,Juliano César,35,,normal,RSSSF
+2014-0062,Rio Branco-AC,Adriano Louzada,60,,normal,RSSSF
+2014-0062,Rio Branco-AC,Sander,83,,normal,RSSSF
+2015-0001,Atlético-AC,Eduardo,58,,normal,RSSSF
+2015-0001,Atlético-AC,Ciel,63,,normal,RSSSF
+2015-0001,Atlético-AC,Gustavo Luz,67,,normal,RSSSF
+2015-0002,Vasco da Gama-AC,Daniego,78,,normal,RSSSF
+2015-0002,Vasco da Gama-AC,Renato,89,,contra,RSSSF
+2015-0002,Galvez EC,Nenê,7,,normal,RSSSF
+2015-0002,Galvez EC,Nenê,21,,normal,RSSSF
+2015-0002,Galvez EC,Juliano César,19,,normal,RSSSF
+2015-0002,Galvez EC,Juliano César,61,,normal,RSSSF
+2015-0003,Náuas,Doutor,56,,normal,RSSSF
+2015-0003,Náuas,Vianeis,90,3,normal,RSSSF
+2015-0004,Rio Branco-AC,William,55,,normal,RSSSF
+2015-0004,Amax,Vagner,27,,normal,RSSSF
+2015-0005,Galvez EC,Zagalo,44,,normal,RSSSF
+2015-0005,Galvez EC,Nenê,47,,normal,RSSSF
+2015-0006,Plácido de Castro,Renan Plácido,27,,normal,RSSSF
+2015-0007,Alto Acre,Mauro,,,normal,RSSSF
+2015-0007,Alto Acre,Jô,73,,normal,RSSSF
+2015-0007,Atlético-AC,Ciel,7,,normal,RSSSF
+2015-0007,Atlético-AC,Ciel,44,,normal,RSSSF
+2015-0007,Atlético-AC,Ciel,58,,normal,RSSSF
+2015-0007,Atlético-AC,Eduardo,27,,normal,RSSSF
+2015-0007,Atlético-AC,Eduardo,50,,normal,RSSSF
+2015-0008,Plácido de Castro,Renan Plácido,90,,normal,RSSSF
+2015-0009,Atlético-AC,Geovani,76,,normal,RSSSF
+2015-0009,Galvez EC,Neném,36,,normal,RSSSF
+2015-0009,Galvez EC,Neném,65,,normal,RSSSF
+2015-0009,Galvez EC,Zagalo,42,,normal,RSSSF
+2015-0010,Amax,Marcelo Brás,37,,normal,RSSSF
+2015-0010,Amax,Luiz Henrique,47,,normal,RSSSF
+2015-0010,Amax,Emerson,68,,normal,RSSSF
+2015-0010,Náuas,Adriano,35,,penalti,RSSSF
+2015-0011,Vasco da Gama-AC,Wellington Peteca,16,,normal,RSSSF
+2015-0011,Vasco da Gama-AC,Daniego,79,,penalti,RSSSF
+2015-0011,Rio Branco-AC,Ewandro,18,,normal,RSSSF
+2015-0011,Rio Branco-AC,Kinho,45,,normal,RSSSF
+2015-0011,Rio Branco-AC,Paulinho Pitbull,90,2,normal,RSSSF
+2015-0012,Rio Branco-AC,Ewandro,59,,normal,RSSSF
+2015-0012,Atlético-AC,Testinha,16,,normal,RSSSF
+2015-0013,Alto Acre,Jô,11,,normal,RSSSF
+2015-0013,Alto Acre,Pedro Tarauacá,22,,normal,RSSSF
+2015-0013,Alto Acre,Elenilson,85,,normal,RSSSF
+2015-0013,Vasco da Gama-AC,Daniego,39,,normal,RSSSF
+2015-0013,Vasco da Gama-AC,Daniego,78,,normal,RSSSF
+2015-0013,Vasco da Gama-AC,Psica,58,,normal,RSSSF
+2015-0014,Rio Branco-AC,Jeferson,28,,normal,RSSSF
+2015-0014,Rio Branco-AC,William,50,,normal,RSSSF
+2015-0014,Rio Branco-AC,Tonho Cabañas,81,,normal,RSSSF
+2015-0014,Rio Branco-AC,Marquinhos,90,2,normal,RSSSF
+2015-0015,Galvez EC,Hamilton,23,,normal,RSSSF
+2015-0015,Galvez EC,Neném,43,,normal,RSSSF
+2015-0015,Galvez EC,Neném,85,,normal,RSSSF
+2015-0015,Amax,Marcelo Brás,57,,normal,RSSSF
+2015-0017,Plácido de Castro,Ismael,62,,normal,RSSSF
+2015-0018,Galvez EC,Pretinho,62,,normal,RSSSF
+2015-0019,Atlético-AC,Testinha,53,,normal,RSSSF
+2015-0019,Atlético-AC,Gessé,72,,normal,RSSSF
+2015-0019,Atlético-AC,Wisley,74,,normal,RSSSF
+2015-0020,Rio Branco-AC,Evandro Russo,28,,normal,RSSSF
+2015-0020,Rio Branco-AC,Marquinhos,60,,normal,RSSSF
+2015-0020,Rio Branco-AC,William,79,,normal,RSSSF
+2015-0021,Náuas,Doutor,88,,normal,RSSSF
+2015-0022,Plácido de Castro,Renan Plácido,7,,normal,RSSSF
+2015-0022,Plácido de Castro,Serginho,53,,normal,RSSSF
+2015-0022,Vasco da Gama-AC,Wellington Peteca,10,,normal,RSSSF
+2015-0022,Vasco da Gama-AC,Cairo,67,,normal,RSSSF
+2015-0022,Vasco da Gama-AC,Daniego,90,,normal,RSSSF
+2015-0023,Atlético-AC,Geovani,7,,normal,RSSSF
+2015-0023,Atlético-AC,Geovani,48,,normal,RSSSF
+2015-0023,Atlético-AC,Gessé,76,,normal,RSSSF
+2015-0024,Vasco da Gama-AC,Daniego,55,,normal,RSSSF
+2015-0024,Vasco da Gama-AC,Carnauba,68,,normal,RSSSF
+2015-0024,Amax,Kesio,1,,normal,RSSSF
+2015-0024,Amax,Luiz Henrique,19,,normal,RSSSF
+2015-0024,Amax,Neto,54,,normal,RSSSF
+2015-0025,Atlético-AC,Ciel,78,,normal,RSSSF
+2015-0026,Alto Acre,Jô,9,,normal,RSSSF
+2015-0026,Alto Acre,Cristiano,38,,normal,RSSSF
+2015-0026,Alto Acre,Emerson,68,,normal,RSSSF
+2015-0027,Amax,Luiz Henrique,53,,normal,RSSSF
+2015-0027,Alto Acre,Jô,16,,normal,RSSSF
+2015-0028,Galvez EC,Alcione,7,,normal,RSSSF
+2015-0028,Galvez EC,Zagalo,28,,normal,RSSSF
+2015-0028,Galvez EC,Tiago,65,,normal,RSSSF
+2015-0029,Rio Branco-AC,Alexandre Matão,7,,normal,RSSSF
+2015-0029,Rio Branco-AC,Alexandre Matão,82,,normal,RSSSF
+2015-0029,Rio Branco-AC,Alexandre Matão,87,,normal,RSSSF
+2015-0029,Rio Branco-AC,Martinez,45,10,normal,RSSSF
+2015-0029,Rio Branco-AC,William,65,,normal,RSSSF
+2015-0029,Rio Branco-AC,Jeferson,69,,normal,RSSSF
+2015-0029,Rio Branco-AC,Ewandro,75,,normal,RSSSF
+2015-0029,Rio Branco-AC,Ewandro,79,,normal,RSSSF
+2015-0029,Rio Branco-AC,Evandro Russo,89,,normal,RSSSF
+2015-0030,Amax,Marcelo Brás,38,,normal,RSSSF
+2015-0030,Amax,Marcelo Brás,77,,normal,RSSSF
+2015-0031,Náuas,Tom,87,,normal,RSSSF
+2015-0031,Atlético-AC,Josy,55,,normal,RSSSF
+2015-0031,Atlético-AC,Josy,82,,normal,RSSSF
+2015-0031,Atlético-AC,Josy,90,2,normal,RSSSF
+2015-0031,Atlético-AC,Geovani,76,,normal,RSSSF
+2015-0031,Atlético-AC,Ciel,81,,normal,RSSSF
+2015-0032,Rio Branco-AC,Carciano,5,,normal,RSSSF
+2015-0032,Rio Branco-AC,Kinho,42,,normal,RSSSF
+2015-0032,Rio Branco-AC,Alexandre Matão,52,,normal,RSSSF
+2015-0032,Rio Branco-AC,Alexandre Matão,55,,normal,RSSSF
+2015-0032,Rio Branco-AC,Martinez,77,,normal,RSSSF
+2015-0032,Plácido de Castro,Ismael,59,,normal,RSSSF
+2015-0032,Plácido de Castro,Fabio Junior,67,,normal,RSSSF
+2015-0033,Plácido de Castro,Mikael,18,,normal,RSSSF
+2015-0033,Plácido de Castro,Pé de Ferro,67,,contra,RSSSF
+2015-0033,Plácido de Castro,Renan Plácido,89,,normal,RSSSF
+2015-0034,Rio Branco-AC,Alexandre Matão,15,,normal,RSSSF
+2015-0034,Rio Branco-AC,Alexandre Matão,51,,normal,RSSSF
+2015-0034,Rio Branco-AC,Kinho,36,,normal,RSSSF
+2015-0034,Rio Branco-AC,Robinho,44,,normal,RSSSF
+2015-0034,Rio Branco-AC,Evandro Russo,49,,normal,RSSSF
+2015-0034,Rio Branco-AC,Evandro Russo,86,,normal,RSSSF
+2015-0034,Rio Branco-AC,Tiaguinho,55,,normal,RSSSF
+2015-0035,Atlético-AC,Testinha,45,,normal,RSSSF
+2015-0036,Alto Acre,Renan,33,,penalti,RSSSF
+2015-0036,Alto Acre,Cobran,61,,normal,RSSSF
+2015-0036,Plácido de Castro,João Paulo,6,,normal,RSSSF
+2015-0036,Plácido de Castro,Renan Plácido,7,,normal,RSSSF
+2015-0036,Plácido de Castro,Neto,12,,normal,RSSSF
+2015-0036,Plácido de Castro,Neto,39,,normal,RSSSF
+2015-0037,Galvez EC,Zagalo,36,,normal,RSSSF
+2015-0037,Galvez EC,Zagalo,74,,normal,RSSSF
+2015-0038,Rio Branco-AC,Ewandro,3,,normal,RSSSF
+2015-0038,Rio Branco-AC,Robinho,28,,normal,RSSSF
+2015-0038,Rio Branco-AC,Alexandre Matão,30,,normal,RSSSF
+2015-0038,Rio Branco-AC,Alexandre Matão,50,,normal,RSSSF
+2015-0038,Vasco da Gama-AC,Wellington Peteca,67,,normal,RSSSF
+2015-0040,Amax,Beto,78,,normal,RSSSF
+2015-0040,Amax,Vaca,90,4,normal,RSSSF
+2015-0041,Vasco da Gama-AC,João Vitor,19,,contra,RSSSF
+2015-0041,Vasco da Gama-AC,Mandim,62,,normal,RSSSF
+2015-0041,Vasco da Gama-AC,Carnauba,82,,normal,RSSSF
+2015-0041,Vasco da Gama-AC,Daniego,90,1,normal,RSSSF
+2015-0041,Vasco da Gama-AC,Daniego,90,3,normal,RSSSF
+2015-0041,Alto Acre,Jô,30,,normal,RSSSF
+2015-0041,Alto Acre,Elenilson,32,,normal,RSSSF
+2015-0042,Atlético-AC,Sandro Goiano,20,,normal,RSSSF
+2015-0042,Atlético-AC,Josy,71,,normal,RSSSF
+2015-0043,Amax,Marcelo Brás,23,,normal,RSSSF
+2015-0043,Amax,Marcelo Brás,67,,normal,RSSSF
+2015-0043,Amax,Layol,84,,normal,RSSSF
+2015-0043,Galvez EC,Neném,23,,normal,RSSSF
+2015-0043,Galvez EC,Zagalo,59,,normal,RSSSF
+2015-0044,Plácido de Castro,Renan Plácido,13,,normal,RSSSF
+2015-0044,Plácido de Castro,Renan Plácido,47,,normal,RSSSF
+2015-0044,Plácido de Castro,Renan,53,,normal,RSSSF
+2015-0044,Plácido de Castro,Neto,88,,normal,RSSSF
+2015-0044,Náuas,Thaumaturgo,20,,normal,RSSSF
+2015-0045,Vasco da Gama-AC,Gilberto,28,,normal,RSSSF
+2015-0045,Vasco da Gama-AC,Daniego,50,,penalti,RSSSF
+2015-0045,Vasco da Gama-AC,Wellington Peteca,73,,normal,RSSSF
+2015-0045,Náuas,Manino,8,,normal,RSSSF
+2015-0046,Plácido de Castro,Neto,17,,normal,RSSSF
+2015-0046,Galvez EC,Neném,3,,normal,RSSSF
+2015-0047,Atlético-AC,Aílton,52,,normal,RSSSF
+2015-0047,Atlético-AC,Aílton,85,,normal,RSSSF
+2015-0047,Atlético-AC,Rafael Barros,53,,normal,RSSSF
+2015-0047,Atlético-AC,Rafael Barros,64,,normal,RSSSF
+2015-0047,Atlético-AC,Ciel,88,,penalti,RSSSF
+2015-0048,Amax,Catorze,56,,normal,RSSSF
+2015-0048,Rio Branco-AC,Alexandre Matão,67,,normal,RSSSF
+2015-0049,Vasco da Gama-AC,Coida,59,,normal,RSSSF
+2015-0049,Plácido de Castro,Renan Plácido,4,,normal,RSSSF
+2015-0049,Plácido de Castro,Renan Plácido,64,,normal,RSSSF
+2015-0049,Plácido de Castro,Mikael,31,,normal,RSSSF
+2015-0049,Plácido de Castro,Ismael,60,,normal,RSSSF
+2015-0050,Amax,Marcelo Brás,6,,normal,RSSSF
+2015-0050,Amax,Marcelo Brás,56,,normal,RSSSF
+2015-0050,Atlético-AC,Leandro,41,,normal,RSSSF
+2015-0050,Atlético-AC,Sandro Goiano,67,,normal,RSSSF
+2015-0050,Atlético-AC,Testinha,68,,normal,RSSSF
+2015-0051,Alto Acre,Jô,27,,normal,RSSSF
+2015-0051,Alto Acre,Jô,66,,normal,RSSSF
+2015-0051,Náuas,Doutor,87,,normal,RSSSF
+2015-0052,Rio Branco-AC,Carciano,12,,normal,RSSSF
+2015-0052,Rio Branco-AC,Robinho,26,,normal,RSSSF
+2015-0052,Rio Branco-AC,Alexandre Matão,28,,normal,RSSSF
+2015-0054,Atlético-AC,Sávio,29,,normal,RSSSF
+2015-0054,Atlético-AC,Aílton,70,,normal,RSSSF
+2015-0054,Atlético-AC,Aílton,84,,normal,RSSSF
+2015-0055,Alto Acre,Márcio,47,,normal,RSSSF
+2015-0055,Alto Acre,Renan,49,,normal,RSSSF
+2015-0055,Alto Acre,Rogério Tarauacá,58,,normal,RSSSF
+2015-0055,Galvez EC,Pretinho,34,,normal,RSSSF
+2015-0055,Galvez EC,Vitor,45,1,normal,RSSSF
+2015-0056,Náuas,Doutor,47,,normal,RSSSF
+2015-0056,Rio Branco-AC,Robinho,4,,normal,RSSSF
+2015-0056,Rio Branco-AC,Robinho,64,,normal,RSSSF
+2015-0056,Rio Branco-AC,Robinho,73,,normal,RSSSF
+2015-0056,Rio Branco-AC,Jeferson,21,,normal,RSSSF
+2015-0056,Rio Branco-AC,Tonho Cabañas,58,,normal,RSSSF
+2015-0056,Rio Branco-AC,Evandro Russo,71,,normal,RSSSF
+2015-0056,Rio Branco-AC,Aguinaldo,79,,normal,RSSSF
+2015-0057,Galvez EC,Rafael,78,,normal,RSSSF
+2015-0057,Atlético-AC,Josy,36,,normal,RSSSF
+2015-0058,Rio Branco-AC,Alexandre Matão,23,,normal,RSSSF
+2015-0058,Rio Branco-AC,Dudu Mandai,72,,normal,RSSSF
+2015-0059,Rio Branco-AC,Alexandre Matão,2,,normal,RSSSF
+2015-0059,Rio Branco-AC,Alexandre Matão,23,,normal,RSSSF
+2015-0059,Plácido de Castro,China,16,,falta,RSSSF
+2015-0061,Galvez EC,George,54,,normal,RSSSF
+2015-0061,Rio Branco-AC,Jeferson,37,,normal,RSSSF
+2015-0061,Rio Branco-AC,Carciano,82,,normal,RSSSF
+2015-0062,Rio Branco-AC,Robinho,16,,normal,RSSSF
+2015-0062,Rio Branco-AC,Evandro Russo,38,,normal,RSSSF
+2016-0001,Rio Branco-AC,Lucas Goiano,4,,normal,RSSSF
+2016-0001,Rio Branco-AC,Valério Germano,72,,normal,RSSSF
+2016-0002,Galvez EC,Tonho Cabañas,45,1,normal,RSSSF
+2016-0002,Galvez EC,Tonho Cabañas,74,,normal,RSSSF
+2016-0003,Atlético-AC,Luís Henrique,21,,normal,RSSSF
+2016-0004,Plácido de Castro,Ismael,34,,penalti,RSSSF
+2016-0004,Plácido de Castro,Wanhallen,82,,normal,RSSSF
+2016-0004,Amax,Catorze,22,,normal,RSSSF
+2016-0006,Atlético-AC,Adriano Louzada,19,,normal,RSSSF
+2016-0006,Atlético-AC,Eduardo,61,,normal,RSSSF
+2016-0006,Atlético-AC,Josy,63,,normal,RSSSF
+2016-0007,Andirá-AC,Branco,55,,normal,RSSSF
+2016-0007,Andirá-AC,Juninho,81,,normal,RSSSF
+2016-0007,Galvez EC,Tonho Cabañas,16,,normal,RSSSF
+2016-0007,Galvez EC,Douglas Alves,26,,normal,RSSSF
+2016-0007,Galvez EC,Douglas Alves,57,,penalti,RSSSF
+2016-0007,Galvez EC,Clecio,63,,contra,RSSSF
+2016-0008,Rio Branco-AC,Romarinho,12,,normal,RSSSF
+2016-0008,Rio Branco-AC,Lucas Goiano,17,,normal,RSSSF
+2016-0008,Rio Branco-AC,Valério Germano,54,,normal,RSSSF
+2016-0008,Rio Branco-AC,Wagner Líbano,63,,normal,RSSSF
+2016-0009,Rio Branco-AC,Tarta,19,,normal,RSSSF
+2016-0009,Rio Branco-AC,Ley,24,,penalti,RSSSF
+2016-0009,Rio Branco-AC,Romarinho,72,,normal,RSSSF
+2016-0010,Atlético-AC,Josy,69,,penalti,RSSSF
+2016-0010,Atlético-AC,Adriano Louzada,70,,normal,RSSSF
+2016-0010,Amax,Flávio,37,,normal,RSSSF
+2016-0012,Galvez EC,Careca,76,,normal,RSSSF
+2016-0012,Galvez EC,Tonho Cabañas,80,,normal,RSSSF
+2016-0012,Vasco da Gama-AC,Daniego,46,,penalti,RSSSF
+2016-0013,Andirá-AC,Alex,56,,normal,RSSSF
+2016-0013,Atlético-AC,Adriano Louzada,3,,normal,RSSSF
+2016-0013,Atlético-AC,Polaco,22,,normal,RSSSF
+2016-0013,Atlético-AC,Josy,64,,normal,RSSSF
+2016-0013,Atlético-AC,Ailton,85,,normal,RSSSF
+2016-0014,Galvez EC,Chumbo,9,,normal,RSSSF
+2016-0014,Galvez EC,Kássio,54,,normal,RSSSF
+2016-0014,Galvez EC,Tonho Cabañas,68,,normal,RSSSF
+2016-0015,Alto Acre,Márcio,47,,normal,RSSSF
+2016-0015,Alto Acre,Jô,47,,normal,RSSSF
+2016-0016,Rio Branco-AC,Valério Germano,39,,normal,RSSSF
+2016-0016,Rio Branco-AC,Valério Germano,49,,normal,RSSSF
+2016-0016,Rio Branco-AC,Valério Germano,82,,normal,RSSSF
+2016-0016,Rio Branco-AC,Lucas,61,,normal,RSSSF
+2016-0016,Rio Branco-AC,Lucas,87,,normal,RSSSF
+2016-0017,Plácido de Castro,Túlio,22,,contra,RSSSF
+2016-0017,Atlético-AC,Ismael,23,,normal,RSSSF
+2016-0017,Atlético-AC,Adriano Louzada,56,,normal,RSSSF
+2016-0017,Atlético-AC,Adriano Louzada,81,,normal,RSSSF
+2016-0017,Atlético-AC,Adriano Louzada,85,,normal,RSSSF
+2016-0017,Atlético-AC,Psica,90,,normal,RSSSF
+2016-0018,Amax,Catorze,57,,normal,RSSSF
+2016-0018,Vasco da Gama-AC,Daniego,17,,normal,RSSSF
+2016-0018,Vasco da Gama-AC,Daniego,55,,normal,RSSSF
+2016-0018,Vasco da Gama-AC,Cairo,51,,normal,RSSSF
+2016-0018,Vasco da Gama-AC,Josa,90,1,normal,RSSSF
+2016-0019,Galvez EC,Douglas,15,,normal,RSSSF
+2016-0019,Rio Branco-AC,Valério Germano,10,,normal,RSSSF
+2016-0020,Alto Acre,Igor,63,,normal,RSSSF
+2016-0020,Alto Acre,Elenilson,82,,normal,RSSSF
+2016-0021,Atlético-AC,Adriano Louzada,7,,normal,RSSSF
+2016-0021,Atlético-AC,Josy,39,,normal,RSSSF
+2016-0021,Atlético-AC,Josy,45,,normal,RSSSF
+2016-0021,Atlético-AC,Leandro,90,,normal,RSSSF
+2016-0021,Galvez EC,Ciel,14,,penalti,RSSSF
+2016-0021,Galvez EC,Tonho Cabañas,65,,normal,RSSSF
+2016-0021,Galvez EC,Careca,80,,normal,RSSSF
+2016-0022,Andirá-AC,Lilico,3,,normal,RSSSF
+2016-0022,Andirá-AC,Branco,13,,penalti,RSSSF
+2016-0022,Andirá-AC,Gilberto,62,,normal,RSSSF
+2016-0022,Amax,Flávio,5,,normal,RSSSF
+2016-0022,Amax,Flávio,68,,normal,RSSSF
+2016-0022,Amax,Flávio,71,,normal,RSSSF
+2016-0022,Amax,Alex,30,,contra,RSSSF
+2016-0022,Amax,Marcelo Brás,45,,normal,RSSSF
+2016-0023,Vasco da Gama-AC,Weverton,8,,normal,RSSSF
+2016-0023,Vasco da Gama-AC,Daniego,26,,normal,RSSSF
+2016-0023,Vasco da Gama-AC,Cairo,73,,normal,RSSSF
+2016-0023,Alto Acre,Elenilson,78,,normal,RSSSF
+2016-0023,Alto Acre,Igor,84,,normal,RSSSF
+2016-0024,Rio Branco-AC,Rafael Tanque,47,,normal,RSSSF
+2016-0024,Rio Branco-AC,Rafael Tanque,79,,normal,RSSSF
+2016-0024,Rio Branco-AC,Testinha,68,,normal,RSSSF
+2016-0025,Rio Branco-AC,Emerson Martins,66,,normal,RSSSF
+2016-0026,Vasco da Gama-AC,Wellington Peteca,59,,normal,RSSSF
+2016-0026,Andirá-AC,Neto,2,,falta,RSSSF
+2016-0026,Andirá-AC,Branco,63,,penalti,RSSSF
+2016-0026,Andirá-AC,Branco,78,,normal,RSSSF
+2016-0027,Alto Acre,Igor,57,,normal,RSSSF
+2016-0027,Alto Acre,Igor,80,,normal,RSSSF
+2016-0027,Amax,Catorze,22,,normal,RSSSF
+2016-0028,Galvez EC,Renan Chumbo,6,,normal,RSSSF
+2016-0028,Galvez EC,Tonho Cabañas,49,,normal,RSSSF
+2016-0028,Galvez EC,Thiago,71,,normal,RSSSF
+2016-0028,Galvez EC,Thiago,77,,normal,RSSSF
+2016-0028,Plácido de Castro,Emerson,50,,normal,RSSSF
+2016-0029,Atlético-AC,Polaco,20,,normal,RSSSF
+2016-0029,Atlético-AC,Psica,22,,normal,RSSSF
+2016-0029,Atlético-AC,Ailton,65,,normal,RSSSF
+2016-0029,Atlético-AC,Eduardo,76,,normal,RSSSF
+2016-0031,Plácido de Castro,Zico,26,,normal,RSSSF
+2016-0032,Galvez EC,Tonho Cabañas,23,,normal,RSSSF
+2016-0032,Galvez EC,Careca,26,,normal,RSSSF
+2016-0032,Galvez EC,Thiago,72,,normal,RSSSF
+2016-0032,Galvez EC,Thiago,87,,normal,RSSSF
+2016-0032,Galvez EC,Renan Plácido,90,,normal,RSSSF
+2016-0033,Vasco da Gama-AC,Daniego,45,1,penalti,RSSSF
+2016-0033,Rio Branco-AC,Ley,19,,normal,RSSSF
+2016-0033,Rio Branco-AC,Ley,36,,normal,RSSSF
+2016-0033,Rio Branco-AC,Cácio,27,,normal,RSSSF
+2016-0034,Atlético-AC,Josy,51,,normal,RSSSF
+2016-0034,Atlético-AC,Eduardo,89,,normal,RSSSF
+2016-0035,Atlético-AC,Polaco,54,,normal,RSSSF
+2016-0035,Atlético-AC,Adriano Louzada,85,,normal,RSSSF
+2016-0036,Vasco da Gama-AC,Cairo,56,,normal,RSSSF
+2016-0036,Vasco da Gama-AC,Josa,69,,normal,RSSSF
+2016-0036,Vasco da Gama-AC,Weverton,89,,normal,RSSSF
+2016-0036,Plácido de Castro,Ismael,62,,normal,RSSSF
+2016-0037,Alto Acre,Igor,45,1,normal,RSSSF
+2016-0037,Rio Branco-AC,Dênis,7,,normal,RSSSF
+2016-0037,Rio Branco-AC,Neném,31,,normal,RSSSF
+2016-0037,Rio Branco-AC,Testinha,46,,normal,RSSSF
+2016-0037,Rio Branco-AC,Emerson Martins,54,,normal,RSSSF
+2016-0037,Rio Branco-AC,Erick,64,,normal,RSSSF
+2016-0037,Rio Branco-AC,Valério Germano,77,,normal,RSSSF
+2016-0037,Rio Branco-AC,Cácio,90,2,normal,RSSSF
+2016-0038,Galvez EC,Tonho Cabañas,52,,normal,RSSSF
+2016-0038,Galvez EC,Araújo Jordão,56,,normal,RSSSF
+2016-0038,Rio Branco-AC,Dênis,15,,normal,RSSSF
+2016-0039,Atlético-AC,Diego,14,,normal,RSSSF
+2016-0039,Atlético-AC,Diego,59,,normal,RSSSF
+2016-0039,Atlético-AC,Psica,38,,normal,RSSSF
+2016-0039,Plácido de Castro,Rafael,25,,normal,RSSSF
+2016-0040,Alto Acre,Marcelo Brás,55,,penalti,RSSSF
+2016-0040,Vasco da Gama-AC,Weverton,4,,normal,RSSSF
+2016-0040,Vasco da Gama-AC,Clayton,76,,normal,RSSSF
+2016-0040,Vasco da Gama-AC,Zé Macaco,85,,normal,RSSSF
+2016-0041,Rio Branco-AC,Romarinho,63,,normal,RSSSF
+2016-0042,Galvez EC,Tonho Cabañas,38,,normal,RSSSF
+2016-0042,Galvez EC,Tonho Cabañas,59,,normal,RSSSF
+2016-0042,Galvez EC,Zagalo,88,,normal,RSSSF
+2016-0042,Galvez EC,Olliver,90,1,normal,RSSSF
+2016-0043,Plácido de Castro,Ismael,7,,normal,RSSSF
+2016-0043,Alto Acre,Marlon Vieira,24,,normal,RSSSF
+2016-0043,Alto Acre,Jô,54,,normal,RSSSF
+2016-0044,Rio Branco-AC,Alfredo,35,,contra,RSSSF
+2016-0044,Atlético-AC,Polaco,13,,normal,RSSSF
+2016-0044,Atlético-AC,Rafael Barros,33,,normal,RSSSF
+2016-0044,Atlético-AC,Rafael Barros,44,,normal,RSSSF
+2016-0045,Atlético-AC,Polaco,67,,normal,RSSSF
+2016-0045,Atlético-AC,Renato,79,,normal,RSSSF
+2016-0045,Rio Branco-AC,Matheus Malvera,90,,normal,RSSSF
+2017-0001,Atlético-AC,Jeferson,8,,normal,RSSSF
+2017-0001,Atlético-AC,Jeferson,17,,normal,RSSSF
+2017-0001,Atlético-AC,Jeferson,41,,normal,RSSSF
+2017-0001,Atlético-AC,Careca,54,,normal,RSSSF
+2017-0001,Atlético-AC,Careca,57,,normal,RSSSF
+2017-0001,Atlético-AC,Polaco,65,,normal,RSSSF
+2017-0001,SC Humaitá,Grafite,52,,normal,RSSSF
+2017-0002,Rio Branco-AC,Kássio,10,,normal,RSSSF
+2017-0002,Rio Branco-AC,Araújo Jordão,31,,normal,RSSSF
+2017-0002,Rio Branco-AC,Araújo Jordão,55,,normal,RSSSF
+2017-0002,Rio Branco-AC,Araújo Jordão,78,,normal,RSSSF
+2017-0002,Rio Branco-AC,Geovani,43,,falta,RSSSF
+2017-0002,Rio Branco-AC,Adriano,59,,normal,RSSSF
+2017-0002,Rio Branco-AC,Bruno Caprioli,73,,normal,RSSSF
+2017-0002,Andirá-AC,Gabriel,37,,normal,RSSSF
+2017-0003,Galvez EC,Ciel,42,,normal,RSSSF
+2017-0003,Galvez EC,Tonho Cabanhas,44,,normal,RSSSF
+2017-0003,Plácido de Castro,Ley,50,,normal,RSSSF
+2017-0003,Plácido de Castro,Araújo Goiano,68,,contra,RSSSF
+2017-0003,Plácido de Castro,Marcelo Brás,75,,normal,RSSSF
+2017-0004,Vasco da Gama-AC,Josa,45,,normal,RSSSF
+2017-0004,Vasco da Gama-AC,Daniego,62,,normal,RSSSF
+2017-0004,Alto Acre,Alan,2,,normal,RSSSF
+2017-0005,SC Humaitá,Matheus,47,,normal,RSSSF
+2017-0005,Rio Branco-AC,Araújo Jordão,24,,normal,RSSSF
+2017-0005,Rio Branco-AC,Gabriel,64,,normal,RSSSF
+2017-0005,Rio Branco-AC,Amarildo,83,,normal,RSSSF
+2017-0006,Atlético-AC,Jeferson,21,,normal,RSSSF
+2017-0006,Atlético-AC,Careca,27,,normal,RSSSF
+2017-0006,Atlético-AC,Dentinho,81,,contra,RSSSF
+2017-0007,Alto Acre,Jô,44,,normal,RSSSF
+2017-0007,Galvez EC,Tonho Cabanhas,14,,normal,RSSSF
+2017-0007,Galvez EC,Ferrari,75,,normal,RSSSF
+2017-0008,Plácido de Castro,Ley,10,,normal,RSSSF
+2017-0008,Plácido de Castro,Marcelo Brás,64,,falta,RSSSF
+2017-0008,Plácido de Castro,Mael,90,3,normal,RSSSF
+2017-0008,Vasco da Gama-AC,Josa,61,,normal,RSSSF
+2017-0009,Vasco da Gama-AC,Josa,61,,normal,RSSSF
+2017-0009,SC Humaitá,Piraju,11,,normal,RSSSF
+2017-0009,SC Humaitá,Jojô,52,,normal,RSSSF
+2017-0009,SC Humaitá,Cristiano,69,,normal,RSSSF
+2017-0010,Rio Branco-AC,Araújo Jordão,36,,normal,RSSSF
+2017-0010,Rio Branco-AC,Adriano,53,,normal,RSSSF
+2017-0010,Rio Branco-AC,Amarildo,90,,normal,RSSSF
+2017-0010,Plácido de Castro,Marcelo Brás,6,,normal,RSSSF
+2017-0010,Plácido de Castro,Marcelo Brás,18,,normal,RSSSF
+2017-0010,Plácido de Castro,Paulinho Pitbull,30,,normal,RSSSF
+2017-0011,Andirá-AC,João Paulo,15,,normal,RSSSF
+2017-0011,Galvez EC,Renato,4,,normal,RSSSF
+2017-0011,Galvez EC,Ciel,67,,normal,RSSSF
+2017-0011,Galvez EC,Ferrari,78,,normal,RSSSF
+2017-0012,Alto Acre,Vaca,49,,normal,RSSSF
+2017-0012,Atlético-AC,Luiz Henrique,3,,normal,RSSSF
+2017-0012,Atlético-AC,Polaco,34,,normal,RSSSF
+2017-0012,Atlético-AC,Antônio Marcos,37,,normal,RSSSF
+2017-0013,Galvez EC,Kremer,56,,normal,RSSSF
+2017-0013,Vasco da Gama-AC,Daniego,75,,normal,RSSSF
+2017-0013,Vasco da Gama-AC,Lucas,84,,normal,RSSSF
+2017-0014,Atlético-AC,Tiago,28,,contra,RSSSF
+2017-0014,Atlético-AC,Careca,71,,normal,RSSSF
+2017-0014,Atlético-AC,Polaco,90,3,normal,RSSSF
+2017-0015,SC Humaitá,Grafite,,,normal,RSSSF
+2017-0015,Andirá-AC,Leley,90,1,normal,RSSSF
+2017-0016,Rio Branco-AC,Sandro,2,,normal,RSSSF
+2017-0016,Rio Branco-AC,Sandro,65,,normal,RSSSF
+2017-0016,Rio Branco-AC,Amarildo,11,,normal,RSSSF
+2017-0016,Rio Branco-AC,Ancelmo,46,,normal,RSSSF
+2017-0016,Alto Acre,Jô,90,7,normal,RSSSF
+2017-0017,Andirá-AC,João Paulo,23,,normal,RSSSF
+2017-0017,Andirá-AC,Alex,45,1,normal,RSSSF
+2017-0017,Plácido de Castro,Brener,13,,normal,RSSSF
+2017-0017,Plácido de Castro,Marcelo Brás,22,,normal,RSSSF
+2017-0017,Plácido de Castro,Paulinho Pitbull,66,,normal,RSSSF
+2017-0018,Galvez EC,Tonho Cabanhas,89,,normal,RSSSF
+2017-0018,Rio Branco-AC,Sandro,35,,normal,RSSSF
+2017-0019,SC Humaitá,Sorocaba,19,,normal,RSSSF
+2017-0020,Atlético-AC,Jeferson,31,,normal,RSSSF
+2017-0020,Atlético-AC,Careca,51,,normal,RSSSF
+2017-0020,Vasco da Gama-AC,Daniego,53,,normal,RSSSF
+2017-0021,Plácido de Castro,Marcelo Brás,40,,normal,RSSSF
+2017-0021,SC Humaitá,Carapanã,3,,normal,RSSSF
+2017-0021,SC Humaitá,Adriano,33,,normal,RSSSF
+2017-0021,SC Humaitá,Juan,83,,penalti,RSSSF
+2017-0022,Atlético-AC,Luiz Henrique,2,,normal,RSSSF
+2017-0022,Galvez EC,Renato,26,,normal,RSSSF
+2017-0022,Galvez EC,Tonho Cabanhas,81,,normal,RSSSF
+2017-0023,Alto Acre,Jô,1,,normal,RSSSF
+2017-0023,Alto Acre,Jô,41,,normal,RSSSF
+2017-0023,Andirá-AC,Dentinho,25,,normal,RSSSF
+2017-0023,Andirá-AC,Dentinho,81,,normal,RSSSF
+2017-0023,Andirá-AC,Leley,72,,normal,RSSSF
+2017-0024,Rio Branco-AC,Léo Carioca,36,,normal,RSSSF
+2017-0024,Rio Branco-AC,Ancelmo,82,,normal,RSSSF
+2017-0025,Vasco da Gama-AC,Daniego,60,,normal,RSSSF
+2017-0025,Vasco da Gama-AC,Daniego,77,,normal,RSSSF
+2017-0025,Vasco da Gama-AC,Cleyton,82,,normal,RSSSF
+2017-0025,Vasco da Gama-AC,Gleison,90,,normal,RSSSF
+2017-0026,Rio Branco-AC,Geovani,36,,normal,RSSSF
+2017-0026,Rio Branco-AC,Sandro,48,,normal,RSSSF
+2017-0026,Atlético-AC,Jeferson,64,,normal,RSSSF
+2017-0027,Plácido de Castro,Mael,21,,normal,RSSSF
+2017-0027,Plácido de Castro,Mael,23,,normal,RSSSF
+2017-0027,Plácido de Castro,Mael,57,,normal,RSSSF
+2017-0027,Plácido de Castro,Uilian,43,,normal,RSSSF
+2017-0028,Galvez EC,Santa Maria,19,,normal,RSSSF
+2017-0028,Galvez EC,Lucas,73,,normal,RSSSF
+2017-0028,SC Humaitá,Wisley,44,,normal,RSSSF
+2017-0029,Rio Branco-AC,Matheus Morais,78,,normal,RSSSF
+2017-0029,Rio Branco-AC,Dos Santos,84,,normal,RSSSF
+2017-0030,Atlético-AC,Neto,56,,normal,RSSSF
+2017-0030,Atlético-AC,Neto,74,,normal,RSSSF
+2017-0031,Plácido de Castro,Brener,36,,normal,RSSSF
+2017-0032,Rio Branco-AC,Gustavo Xuxa,20,,normal,RSSSF
+2017-0032,Rio Branco-AC,Gustavo Xuxa,44,,normal,RSSSF
+2017-0032,Rio Branco-AC,Renato,36,,normal,RSSSF
+2017-0032,Rio Branco-AC,Araújo Jordão,47,,normal,RSSSF
+2017-0032,Rio Branco-AC,Sandro,49,,normal,RSSSF
+2017-0032,SC Humaitá,Junior,6,,penalti,RSSSF
+2017-0032,SC Humaitá,Tiririca,86,,normal,RSSSF
+2017-0033,Atlético-AC,Joel,34,,normal,RSSSF
+2017-0033,Atlético-AC,Neto,88,,normal,RSSSF
+2017-0034,Galvez EC,Kremer,19,,normal,RSSSF
+2017-0034,Galvez EC,Ferrari,33,,normal,RSSSF
+2017-0034,Galvez EC,Ciel,37,,normal,RSSSF
+2017-0034,Galvez EC,Ciel,50,,normal,RSSSF
+2017-0034,Galvez EC,Thiago,52,,normal,RSSSF
+2017-0034,Galvez EC,Neném,75,,normal,RSSSF
+2017-0034,Galvez EC,Salgado,85,,normal,RSSSF
+2017-0034,Vasco da Gama-AC,Daniego,62,,normal,RSSSF
+2017-0034,Vasco da Gama-AC,Gleison,89,,normal,RSSSF
+2017-0035,Rio Branco-AC,Lucas,5,,normal,RSSSF
+2017-0035,Rio Branco-AC,Sandro,24,,normal,RSSSF
+2017-0035,Rio Branco-AC,Araújo Jordão,61,,normal,RSSSF
+2017-0035,Rio Branco-AC,Renato,77,,normal,RSSSF
+2017-0035,Plácido de Castro,Marcelo Brás,70,,normal,RSSSF
+2017-0036,Atlético-AC,Careca,41,,normal,RSSSF
+2017-0036,Atlético-AC,Januário,88,,normal,RSSSF
+2017-0037,SC Humaitá,Erik,3,,normal,RSSSF
+2017-0037,SC Humaitá,Junior,45,,normal,RSSSF
+2017-0037,Vasco da Gama-AC,Cleyton,73,,normal,RSSSF
+2017-0038,Rio Branco-AC,Sandro,49,,normal,RSSSF
+2017-0038,Rio Branco-AC,Gustavo Xuxa,65,,normal,RSSSF
+2017-0038,Rio Branco-AC,Adriano,67,,normal,RSSSF
+2017-0038,Rio Branco-AC,Graxa,69,,normal,RSSSF
+2017-0038,Galvez EC,Kremer,36,,normal,RSSSF
+2017-0038,Galvez EC,Ciel,45,2,normal,RSSSF
+2017-0038,Galvez EC,Ciel,59,,normal,RSSSF
+2017-0038,Galvez EC,Santa Maria,51,,normal,RSSSF
+2017-0039,Atlético-AC,Careca,5,,normal,RSSSF
+2017-0039,Atlético-AC,Jeferson,40,,normal,RSSSF
+2017-0039,Atlético-AC,Jeferson,56,,normal,RSSSF
+2017-0039,Atlético-AC,Neto,44,,normal,RSSSF
+2017-0040,Plácido de Castro,Bruno,,,normal,RSSSF
+2017-0040,Plácido de Castro,Marcelo Brás,,,normal,RSSSF
+2017-0040,Plácido de Castro,Marcelo Brás,,,normal,RSSSF
+2017-0040,SC Humaitá,Carapanã,,,normal,RSSSF
+2017-0040,SC Humaitá,Gilberto,,,normal,RSSSF
+2017-0041,Galvez EC,Ferrari,12,,normal,RSSSF
+2017-0041,Galvez EC,Ferrari,39,,normal,RSSSF
+2017-0041,Galvez EC,Ferrari,68,,normal,RSSSF
+2017-0041,Galvez EC,Ferrari,75,,normal,RSSSF
+2017-0041,Galvez EC,Adauto,17,,normal,RSSSF
+2017-0042,Plácido de Castro,Uilian,68,,normal,RSSSF
+2017-0042,Plácido de Castro,Marcelo Brás,77,,normal,RSSSF
+2017-0042,Plácido de Castro,Ley,80,,normal,RSSSF
+2017-0042,Vasco da Gama-AC,Daniego,36,,normal,RSSSF
+2017-0042,Vasco da Gama-AC,Josa,82,,normal,RSSSF
+2017-0043,Atlético-AC,Careca,10,,normal,RSSSF
+2017-0043,Atlético-AC,Joel,65,,normal,RSSSF
+2017-0044,Rio Branco-AC,Romário,90,2,normal,RSSSF
+2017-0045,Atlético-AC,Aílton,56,,normal,RSSSF
+2017-0045,Atlético-AC,Eduardo,79,,normal,RSSSF
+2017-0045,Atlético-AC,Alfredo,82,,normal,RSSSF
+2017-0045,Rio Branco-AC,Gustavo Xuxa,38,,normal,RSSSF
+2018-0001,Atlético-AC,Araújo Jordão,12,,normal,RSSSF
+2018-0001,Atlético-AC,Araújo Jordão,28,,normal,RSSSF
+2018-0001,Atlético-AC,Araújo Jordão,70,,normal,RSSSF
+2018-0001,Atlético-AC,Araújo Jordão,77,,normal,RSSSF
+2018-0001,Atlético-AC,Ancelmo,27,,normal,RSSSF
+2018-0001,Atlético-AC,Ancelmo,34,,normal,RSSSF
+2018-0001,Atlético-AC,Rafael Barros,51,,normal,RSSSF
+2018-0001,Atlético-AC,Neto,88,,normal,RSSSF
+2018-0002,Rio Branco-AC,Welton,30,,normal,RSSSF
+2018-0002,Rio Branco-AC,Mateus Oliveira,38,,normal,RSSSF
+2018-0002,Rio Branco-AC,Sandro,55,,normal,RSSSF
+2018-0003,Plácido de Castro,Renan Plácido,15,,normal,RSSSF
+2018-0003,Plácido de Castro,Mael,19,,normal,RSSSF
+2018-0003,Plácido de Castro,Layo,60,,normal,RSSSF
+2018-0003,Vasco da Gama-AC,Ailton,4,,normal,RSSSF
+2018-0004,Galvez EC,Tafarel,14,,normal,RSSSF
+2018-0004,Galvez EC,Tonho Cabañas,79,,normal,RSSSF
+2018-0004,Galvez EC,Lei,86,,normal,RSSSF
+2018-0004,SC Humaitá,Carlos Alberto,89,,normal,RSSSF
+2018-0005,Atlético-AC,Rafael Barros,9,,normal,RSSSF
+2018-0005,Atlético-AC,Ancelmo,50,,normal,RSSSF
+2018-0006,Rio Branco-AC,Adriano Chuva,3,,normal,RSSSF
+2018-0006,Rio Branco-AC,Patrick,39,,normal,RSSSF
+2018-0006,Rio Branco-AC,Matheus Morais,56,,normal,RSSSF
+2018-0007,São Francisco FC-AC,Lilico,12,,normal,RSSSF
+2018-0007,Plácido de Castro,Juninho,39,,normal,RSSSF
+2018-0007,Plácido de Castro,Paulo Roberto,75,,falta,RSSSF
+2018-0008,Andirá-AC,Mathaus,84,,normal,RSSSF
+2018-0008,Galvez EC,Daniego,29,,normal,RSSSF
+2018-0008,Galvez EC,Ciel,42,,normal,RSSSF
+2018-0008,Galvez EC,Ciel,59,,normal,RSSSF
+2018-0008,Galvez EC,Ciel,60,,normal,RSSSF
+2018-0008,Galvez EC,Tafarel,57,,normal,RSSSF
+2018-0009,SC Humaitá,Carlos Alberto,10,,normal,RSSSF
+2018-0009,SC Humaitá,Pedro,83,,contra,RSSSF
+2018-0009,Vasco da Gama-AC,Cristiano,68,,normal,RSSSF
+2018-0010,Atlético-AC,Polaco,72,,normal,RSSSF
+2018-0011,Andirá-AC,Casio,47,,normal,RSSSF
+2018-0012,Rio Branco-AC,Matheus Alemão,43,,normal,RSSSF
+2018-0012,Plácido de Castro,Juninho,40,,normal,RSSSF
+2018-0012,Plácido de Castro,Juninho,79,,normal,RSSSF
+2018-0013,Vasco da Gama-AC,Erik,33,,normal,RSSSF
+2018-0013,Vasco da Gama-AC,Ailton,39,,normal,RSSSF
+2018-0013,Vasco da Gama-AC,Ailton,80,,normal,RSSSF
+2018-0013,Andirá-AC,Fernando,50,,normal,RSSSF
+2018-0014,SC Humaitá,Diego,22,,normal,RSSSF
+2018-0014,SC Humaitá,Borghetti,25,,normal,RSSSF
+2018-0014,SC Humaitá,Borghetti,30,,normal,RSSSF
+2018-0016,Atlético-AC,Eduardo,73,,normal,RSSSF
+2018-0016,Rio Branco-AC,Cris,87,,normal,RSSSF
+2018-0016,Rio Branco-AC,Welton,90,1,normal,RSSSF
+2018-0017,Rio Branco-AC,Matheus Alemão,90,3,normal,RSSSF
+2018-0017,Galvez EC,Tonho Cabañas,13,,normal,RSSSF
+2018-0017,Galvez EC,Ciel,79,,normal,RSSSF
+2018-0017,Galvez EC,Adriano,88,,normal,RSSSF
+2018-0018,Plácido de Castro,Juninho,90,2,normal,RSSSF
+2018-0018,Atlético-AC,Rafael,57,,normal,RSSSF
+2018-0019,Galvez EC,Adriano,62,,normal,RSSSF
+2018-0019,Atlético-AC,João Marcus,88,,normal,RSSSF
+2018-0020,Atlético-AC,Eduardo,64,,normal,RSSSF
+2018-0020,Atlético-AC,Wilson,90,1,normal,RSSSF
+2018-0020,Andirá-AC,Alex,86,,normal,RSSSF
+2018-0021,SC Humaitá,Rodolfo,36,,normal,RSSSF
+2018-0021,SC Humaitá,Wellington,48,,normal,RSSSF
+2018-0022,Andirá-AC,Kaisson,59,,normal,RSSSF
+2018-0022,Andirá-AC,Jô,67,,penalti,RSSSF
+2018-0022,Andirá-AC,Da Silva,82,,normal,RSSSF
+2018-0022,Plácido de Castro,Mael,11,,normal,RSSSF
+2018-0022,Plácido de Castro,Mael,17,,normal,RSSSF
+2018-0022,Plácido de Castro,Mael,90,,normal,RSSSF
+2018-0022,Plácido de Castro,Uilian,45,,normal,RSSSF
+2018-0023,Atlético-AC,Ancelmo,18,,normal,RSSSF
+2018-0023,Atlético-AC,Neto,82,,normal,RSSSF
+2018-0024,SC Humaitá,Carlos Alberto,6,,normal,RSSSF
+2018-0024,SC Humaitá,Chumbinho,15,,normal,RSSSF
+2018-0024,SC Humaitá,Lucas,72,,normal,RSSSF
+2018-0024,Andirá-AC,Dentinho,76,,normal,RSSSF
+2018-0025,Plácido de Castro,Mael,63,,normal,RSSSF
+2018-0025,Atlético-AC,Diego,16,,normal,RSSSF
+2018-0026,Galvez EC,Ciel,2,,normal,RSSSF
+2018-0026,Galvez EC,Ciel,75,,normal,RSSSF
+2018-0026,Galvez EC,Daniego,37,,normal,RSSSF
+2018-0026,Galvez EC,Daniego,69,,normal,RSSSF
+2018-0026,Galvez EC,Barata,75,,contra,RSSSF
+2018-0026,Vasco da Gama-AC,Ailton,67,,normal,RSSSF
+2018-0027,Rio Branco-AC,Mateus Oliveira,6,,normal,RSSSF
+2018-0027,Rio Branco-AC,Mateus Oliveira,24,,normal,RSSSF
+2018-0027,Rio Branco-AC,Mateus Oliveira,48,,normal,RSSSF
+2018-0027,Rio Branco-AC,Geovani,83,,penalti,RSSSF
+2018-0027,Rio Branco-AC,Souza,90,,penalti,RSSSF
+2018-0028,São Francisco FC-AC,Ocimar,63,,normal,RSSSF
+2018-0028,Galvez EC,Tonho Cabañas,45,2,normal,RSSSF
+2018-0028,Galvez EC,Tonho Cabañas,67,,normal,RSSSF
+2018-0028,Galvez EC,Tonho Cabañas,86,,normal,RSSSF
+2018-0029,Rio Branco-AC,Adriano Chuva,7,,normal,RSSSF
+2018-0029,Rio Branco-AC,Adriano Chuva,90,2,normal,RSSSF
+2018-0029,Rio Branco-AC,Renan,18,,normal,RSSSF
+2018-0029,Rio Branco-AC,Renan,90,,normal,RSSSF
+2018-0030,Vasco da Gama-AC,Ailton,7,,normal,RSSSF
+2018-0030,Vasco da Gama-AC,Ailton,77,,penalti,RSSSF
+2018-0030,Vasco da Gama-AC,Ailton,90,4,normal,RSSSF
+2018-0030,São Francisco FC-AC,Arlison,22,,normal,RSSSF
+2018-0030,São Francisco FC-AC,Arlison,70,,normal,RSSSF
+2018-0030,São Francisco FC-AC,Ocimar,42,,normal,RSSSF
+2018-0031,Rio Branco-AC,Igor,3,,normal,RSSSF
+2018-0031,Rio Branco-AC,Adriano Chuva,26,,penalti,RSSSF
+2018-0031,Rio Branco-AC,Mateus Oliveira,82,,normal,RSSSF
+2018-0031,Galvez EC,Ciel,47,,normal,RSSSF
+2018-0031,Galvez EC,Ciel,80,,normal,RSSSF
+2018-0032,Atlético-AC,Eduardo,76,,normal,RSSSF
+2018-0032,Atlético-AC,Rafael Barros,82,,normal,RSSSF
+2018-0032,Galvez EC,Lei,3,,normal,RSSSF
+2018-0035,Galvez EC,Adriano Chuva,29,,contra,RSSSF
+2018-0035,Galvez EC,Ciel,51,,penalti,RSSSF
+2018-0035,Rio Branco-AC,Mateus Oliveira,75,,normal,RSSSF
+2018-0035,Rio Branco-AC,Matheus Morais,78,,normal,RSSSF
+2018-0036,Rio Branco-AC,Mateus Oliveira,9,,normal,RSSSF
+2018-0036,Rio Branco-AC,Mateus Oliveira,64,,normal,RSSSF
+2018-0036,Rio Branco-AC,Geovani,84,,normal,RSSSF
+2019-0001,Rio Branco-AC,Alex,39,,normal,RSSSF
+2019-0001,Rio Branco-AC,Doka Madureira,90,,normal,RSSSF
+2019-0001,Náuas,Eduardo,58,,falta,RSSSF
+2019-0002,Galvez EC,Rafael Tanque,37,,normal,RSSSF
+2019-0002,Galvez EC,Rafael Tanque,84,,normal,RSSSF
+2019-0003,Atlético-AC,Careca,24,,normal,RSSSF
+2019-0003,Atlético-AC,Careca,50,,normal,RSSSF
+2019-0003,Atlético-AC,Diogo,46,,normal,RSSSF
+2019-0003,Atlético-AC,Diogo,76,,falta,RSSSF
+2019-0003,Atlético-AC,Diogo,90,2,penalti,RSSSF
+2019-0003,Atlético-AC,Jó,66,,normal,RSSSF
+2019-0004,SC Humaitá,Helson,51,,normal,RSSSF
+2019-0004,Vasco da Gama-AC,Renan,62,,normal,RSSSF
+2019-0005,Plácido de Castro,Leandro,45,1,normal,RSSSF
+2019-0005,Andirá-AC,Marcelo Brás,44,,normal,RSSSF
+2019-0006,Rio Branco-AC,Kanu,16,,normal,RSSSF
+2019-0006,Rio Branco-AC,Kanu,63,,normal,RSSSF
+2019-0006,Rio Branco-AC,Chay,65,,normal,RSSSF
+2019-0006,Rio Branco-AC,Laércio,76,,normal,RSSSF
+2019-0007,Independência,Moeda,73,,normal,RSSSF
+2019-0007,Independência,Léo,77,,normal,RSSSF
+2019-0008,Galvez EC,Daniego,6,,normal,RSSSF
+2019-0008,Galvez EC,Adriano,29,,normal,RSSSF
+2019-0008,Galvez EC,Rafael Tanque,40,,normal,RSSSF
+2019-0008,Galvez EC,Balica,87,,normal,RSSSF
+2019-0009,Náuas,Wesley,26,,normal,RSSSF
+2019-0009,Andirá-AC,Marcelo Brás,38,,normal,RSSSF
+2019-0010,Atlético-AC,Diego,90,2,normal,RSSSF
+2019-0011,Vasco da Gama-AC,Jeferson,6,,normal,RSSSF
+2019-0011,Rio Branco-AC,Doka Madureira,24,,normal,RSSSF
+2019-0011,Rio Branco-AC,Laércio,28,,normal,RSSSF
+2019-0011,Rio Branco-AC,Manolo,51,,normal,RSSSF
+2019-0011,Rio Branco-AC,Everton Bocca,77,,normal,RSSSF
+2019-0011,Rio Branco-AC,Alex Alcântara,79,,normal,RSSSF
+2019-0012,Galvez EC,Ciel,4,,normal,RSSSF
+2019-0012,Galvez EC,Daniego,7,,normal,RSSSF
+2019-0012,Galvez EC,Daniego,68,,normal,RSSSF
+2019-0012,Galvez EC,Reginaldo Júnior,34,,normal,RSSSF
+2019-0012,Andirá-AC,Chumbo,42,,normal,RSSSF
+2019-0014,São Francisco FC-AC,Cristiano,51,,normal,RSSSF
+2019-0014,Independência,Léo,20,,normal,RSSSF
+2019-0014,Independência,Ailton,36,,normal,RSSSF
+2019-0014,Independência,Ailton,48,,normal,RSSSF
+2019-0014,Independência,Carnauba,57,,normal,RSSSF
+2019-0015,SC Humaitá,Carlos,67,,normal,RSSSF
+2019-0016,Atlético-AC,Diogo,3,,normal,RSSSF
+2019-0016,Atlético-AC,Diogo,53,,normal,RSSSF
+2019-0016,Atlético-AC,Jó,29,,normal,RSSSF
+2019-0016,Atlético-AC,João Douglas,89,,normal,RSSSF
+2019-0017,Rio Branco-AC,Kanu,21,,normal,RSSSF
+2019-0017,Rio Branco-AC,Laércio,27,,normal,RSSSF
+2019-0017,Galvez EC,Ciel,71,,normal,RSSSF
+2019-0017,Galvez EC,Reginaldo Júnior,87,,normal,RSSSF
+2019-0017,Galvez EC,Jeferson,90,2,normal,RSSSF
+2019-0018,Independência,Carnauba,43,,normal,RSSSF
+2019-0018,Plácido de Castro,Paulista,46,,normal,RSSSF
+2019-0019,Andirá-AC,Raelison,53,,normal,RSSSF
+2019-0019,Andirá-AC,Marcelo Brás,90,2,normal,RSSSF
+2019-0019,Vasco da Gama-AC,Neto,51,,normal,RSSSF
+2019-0020,São Francisco FC-AC,Cristiano,19,,normal,RSSSF
+2019-0020,SC Humaitá,Helson,31,,normal,RSSSF
+2019-0020,SC Humaitá,Carlos,53,,normal,RSSSF
+2019-0021,Atlético-AC,Diogo,57,,normal,RSSSF
+2019-0022,Vasco da Gama-AC,Jhon,4,,normal,RSSSF
+2019-0022,Vasco da Gama-AC,André,66,,normal,RSSSF
+2019-0022,Independência,Carnauba,7,,normal,RSSSF
+2019-0022,Independência,Anderson,34,,normal,RSSSF
+2019-0022,Independência,Moeda,70,,normal,RSSSF
+2019-0022,Independência,Alan,88,,normal,RSSSF
+2019-0023,Plácido de Castro,Ismael,12,,normal,RSSSF
+2019-0023,Plácido de Castro,Ismael,22,,normal,RSSSF
+2019-0023,Plácido de Castro,Leandro,90,2,normal,RSSSF
+2019-0023,Rio Branco-AC,Doka Madureira,67,,normal,RSSSF
+2019-0023,Rio Branco-AC,Laércio,74,,normal,RSSSF
+2019-0024,Andirá-AC,Leandro,34,,normal,RSSSF
+2019-0024,São Francisco FC-AC,Lilico,3,,normal,RSSSF
+2019-0024,São Francisco FC-AC,Henrique,80,,normal,RSSSF
+2019-0024,São Francisco FC-AC,Balotelli,90,,normal,RSSSF
+2019-0025,Náuas,Eduardo,11,,normal,RSSSF
+2019-0027,Galvez EC,Ciel,45,,normal,RSSSF
+2019-0027,Galvez EC,Adriano,45,1,normal,RSSSF
+2019-0027,Galvez EC,Adriano,70,,normal,RSSSF
+2019-0027,Plácido de Castro,Ismael,52,,normal,RSSSF
+2019-0027,Plácido de Castro,Leandro,67,,normal,RSSSF
+2019-0028,Atlético-AC,Careca,75,,normal,RSSSF
+2019-0028,Galvez EC,Jô,9,,normal,RSSSF
+2019-0029,Atlético-AC,Careca,15,,normal,RSSSF
+2019-0029,Atlético-AC,Careca,62,,normal,RSSSF
+2019-0029,Atlético-AC,Stênio,17,,normal,RSSSF
+2019-0029,Atlético-AC,Stênio,41,,normal,RSSSF
+2019-0029,Atlético-AC,Stênio,76,,normal,RSSSF
+2019-0029,Atlético-AC,Felipe,70,,normal,RSSSF
+2019-0030,Independência,Ailton,83,,normal,RSSSF
+2019-0030,Rio Branco-AC,Rafael,11,,normal,RSSSF
+2019-0030,Rio Branco-AC,Doka Madureira,33,,normal,RSSSF
+2019-0030,Rio Branco-AC,Gilson,64,,normal,RSSSF
+2019-0030,Rio Branco-AC,Chay,78,,normal,RSSSF
+2019-0031,Andirá-AC,Marcelo Brás,82,,normal,RSSSF
+2019-0031,Atlético-AC,Stênio,32,,normal,RSSSF
+2019-0031,Atlético-AC,Diogo,67,,normal,RSSSF
+2019-0032,SC Humaitá,Helson,9,,normal,RSSSF
+2019-0032,SC Humaitá,Helson,90,4,normal,RSSSF
+2019-0032,SC Humaitá,Vital,50,,normal,RSSSF
+2019-0032,Rio Branco-AC,Doka Madureira,28,,normal,RSSSF
+2019-0032,Rio Branco-AC,Doka Madureira,68,,normal,RSSSF
+2019-0032,Rio Branco-AC,Chay,78,,normal,RSSSF
+2019-0033,SC Humaitá,Carlos,27,,falta,RSSSF
+2019-0033,Andirá-AC,Da Silva,23,,falta,RSSSF
+2019-0033,Andirá-AC,Ley,63,,penalti,RSSSF
+2019-0034,Atlético-AC,Marcílio,7,,normal,RSSSF
+2019-0034,Atlético-AC,Careca,9,,normal,RSSSF
+2019-0034,Atlético-AC,Careca,18,,normal,RSSSF
+2019-0034,Atlético-AC,Bruno,32,,normal,RSSSF
+2019-0034,Independência,Carnauba,14,,normal,RSSSF
+2019-0035,Rio Branco-AC,Chay,19,,normal,RSSSF
+2019-0035,Rio Branco-AC,Chay,73,,normal,RSSSF
+2019-0035,Rio Branco-AC,Doka Madureira,21,,normal,RSSSF
+2019-0035,Rio Branco-AC,Everton Bocca,26,,normal,RSSSF
+2019-0035,Rio Branco-AC,Ítalo,86,,normal,RSSSF
+2019-0035,Andirá-AC,Testinha,88,,normal,RSSSF
+2019-0036,Independência,Léo,53,,normal,RSSSF
+2019-0036,Independência,Kall,57,,normal,RSSSF
+2019-0036,Independência,Anderson,65,,normal,RSSSF
+2019-0036,Independência,Assis,90,1,normal,RSSSF
+2019-0036,SC Humaitá,Carlos,72,,normal,RSSSF
+2019-0036,SC Humaitá,Carlos,85,,normal,RSSSF
+2019-0036,SC Humaitá,Kaketa,73,,normal,RSSSF
+2019-0036,SC Humaitá,Carapaña,82,,normal,RSSSF
+2019-0037,Atlético-AC,Carorím,83,,normal,RSSSF
+2019-0038,Andirá-AC,Da Silva,37,,normal,RSSSF
+2019-0038,Andirá-AC,Marcelo Brás,76,,penalti,RSSSF
+2019-0038,Independência,Léo,63,,penalti,RSSSF
+2019-0038,Independência,Ailton,82,,normal,RSSSF
+2019-0039,Vasco da Gama-AC,André,57,,normal,RSSSF
+2019-0040,São Francisco FC-AC,Cristiano,77,,normal,RSSSF
+2019-0040,Plácido de Castro,Ismael,4,,normal,RSSSF
+2019-0040,Plácido de Castro,Ismael,89,,normal,RSSSF
+2019-0040,Plácido de Castro,Eder,48,,normal,RSSSF
+2019-0040,Plácido de Castro,Zé Roberto,53,,normal,RSSSF
+2019-0041,Galvez EC,Daniego,7,,normal,RSSSF
+2019-0041,Galvez EC,Daniego,72,,normal,RSSSF
+2019-0041,Galvez EC,Jeferson,45,1,normal,RSSSF
+2019-0041,Galvez EC,Alemão,76,,normal,RSSSF
+2019-0041,Galvez EC,Alemão,87,,normal,RSSSF
+2019-0042,Plácido de Castro,Ismael,52,,normal,RSSSF
+2019-0042,Vasco da Gama-AC,Nael,71,,normal,RSSSF
+2019-0043,Galvez EC,Thiago,10,,normal,RSSSF
+2019-0043,Galvez EC,Adriano,54,,normal,RSSSF
+2019-0043,Galvez EC,Ciel,70,,normal,RSSSF
+2019-0044,Galvez EC,Adriano,4,,normal,RSSSF
+2019-0044,Vasco da Gama-AC,Jhon,1,,normal,RSSSF
+2019-0044,Vasco da Gama-AC,André,37,,normal,RSSSF
+2019-0045,Plácido de Castro,Ismael,8,,normal,RSSSF
+2019-0045,Plácido de Castro,Wesley,52,,contra,RSSSF
+2019-0045,Plácido de Castro,Diulio,56,,normal,RSSSF
+2019-0045,Plácido de Castro,Diulio,67,,normal,RSSSF
+2019-0046,São Francisco FC-AC,Cristiano,38,,normal,RSSSF
+2019-0046,São Francisco FC-AC,Leandro,85,,normal,RSSSF
+2019-0046,São Francisco FC-AC,Rayson,88,,normal,RSSSF
+2019-0047,Vasco da Gama-AC,André,41,,normal,RSSSF
+2019-0047,Vasco da Gama-AC,André,74,,normal,RSSSF
+2019-0047,Vasco da Gama-AC,Neto,56,,falta,RSSSF
+2019-0047,Vasco da Gama-AC,Jhon,63,,normal,RSSSF
+2019-0047,São Francisco FC-AC,Davi,38,,normal,RSSSF
+2019-0047,São Francisco FC-AC,Davi,90,2,normal,RSSSF
+2019-0048,Plácido de Castro,Ismael,71,,penalti,RSSSF
+2019-0048,Galvez EC,Adriano,37,,normal,RSSSF
+2019-0048,Galvez EC,Adriano,75,,normal,RSSSF
+2019-0049,Atlético-AC,Careca,19,,normal,RSSSF
+2019-0050,Rio Branco-AC,Doka Madureira,75,,normal,RSSSF
+2019-0052,Galvez EC,Adriano,83,,normal,RSSSF
+2019-0052,Atlético-AC,Diogo,87,,normal,RSSSF
+2019-0053,Atlético-AC,Careca,39,,normal,RSSSF
+2019-0053,Galvez EC,Ciel,1,,normal,RSSSF
+2020-0001,Atlético-AC,Beto,25,,normal,RSSSF
+2020-0001,Atlético-AC,Beto,78,,normal,RSSSF
+2020-0001,Atlético-AC,Ciel,34,,penalti,RSSSF
+2020-0001,Atlético-AC,Ciel,62,,normal,RSSSF
+2020-0001,Atlético-AC,Ciel,87,,penalti,RSSSF
+2020-0001,Atlético-AC,Guilherme,52,,penalti,RSSSF
+2020-0001,Atlético-AC,Matheus Damasceno,56,,normal,RSSSF
+2020-0002,Rio Branco-AC,Alex Galego,34,,normal,RSSSF
+2020-0002,Rio Branco-AC,Zagalo,45,1,normal,RSSSF
+2020-0002,Rio Branco-AC,Guilherme Campana,69,,normal,RSSSF
+2020-0002,Rio Branco-AC,Cassiano,86,,normal,RSSSF
+2020-0002,Andirá-AC,Leandro,1,,normal,RSSSF
+2020-0002,Andirá-AC,Dianini,75,,normal,RSSSF
+2020-0003,Atlético-AC,Diego,22,,normal,RSSSF
+2020-0003,Atlético-AC,Beto,45,,normal,RSSSF
+2020-0004,Rio Branco-AC,Guilherme Campana,11,,normal,RSSSF
+2020-0004,Rio Branco-AC,Cácio,20,,normal,RSSSF
+2020-0004,Rio Branco-AC,Zagalo,29,,normal,RSSSF
+2020-0004,Rio Branco-AC,Bruce,46,,normal,RSSSF
+2020-0004,São Francisco FC-AC,Davi,9,,penalti,RSSSF
+2020-0004,São Francisco FC-AC,Davi,77,,normal,RSSSF
+2020-0005,São Francisco FC-AC,Davi,71,,penalti,RSSSF
+2020-0005,Plácido de Castro,Raul,6,,normal,RSSSF
+2020-0005,Plácido de Castro,Matheus,31,,penalti,RSSSF
+2020-0005,Plácido de Castro,Matheus,67,,normal,RSSSF
+2020-0005,Plácido de Castro,Ícaro,69,,normal,RSSSF
+2020-0006,Andirá-AC,Marcelo Brás,63,,normal,RSSSF
+2020-0006,Atlético-AC,Ciel,55,,normal,RSSSF
+2020-0006,Atlético-AC,Ciel,90,2,penalti,RSSSF
+2020-0007,Plácido de Castro,Wanderson,14,,penalti,RSSSF
+2020-0007,Plácido de Castro,Juninho,28,,normal,RSSSF
+2020-0007,Plácido de Castro,Matheus,31,,penalti,RSSSF
+2020-0007,Plácido de Castro,Raul,36,,normal,RSSSF
+2020-0007,Plácido de Castro,Luquinhas,48,,normal,RSSSF
+2020-0007,Plácido de Castro,Rodrigo,72,,normal,RSSSF
+2020-0007,Rio Branco-AC,Cassiano,46,,normal,RSSSF
+2020-0007,Rio Branco-AC,Matheus Soldado,88,,normal,RSSSF
+2020-0008,São Francisco FC-AC,Davi,55,,normal,RSSSF
+2020-0008,Andirá-AC,Dentinho,20,,normal,RSSSF
+2020-0008,Andirá-AC,Marllon,64,,normal,RSSSF
+2020-0008,Andirá-AC,Marllon,81,,normal,RSSSF
+2020-0008,Andirá-AC,Kaisson,70,,normal,RSSSF
+2020-0009,Atlético-AC,Beto,69,,normal,RSSSF
+2020-0009,Rio Branco-AC,Zagalo,7,,normal,RSSSF
+2020-0009,Rio Branco-AC,Bruce,39,,normal,RSSSF
+2020-0010,Plácido de Castro,Matheus,28,,penalti,RSSSF
+2020-0010,Plácido de Castro,Matheus,48,,normal,RSSSF
+2020-0011,Galvez EC,Radames,54,,normal,RSSSF
+2020-0011,Galvez EC,Hayllan,68,,normal,RSSSF
+2020-0011,Náuas,Renan,43,,normal,RSSSF
+2020-0012,Vasco da Gama-AC,Marcelinho,61,,normal,RSSSF
+2020-0012,Galvez EC,João Manoel,1,,normal,RSSSF
+2020-0012,Galvez EC,Radames,4,,normal,RSSSF
+2020-0012,Galvez EC,Radames,82,,normal,RSSSF
+2020-0012,Galvez EC,Pablo,22,,normal,RSSSF
+2020-0012,Galvez EC,Hayllan,39,,normal,RSSSF
+2020-0012,Galvez EC,Renato,53,,normal,RSSSF
+2020-0012,Galvez EC,Daniego,72,,normal,RSSSF
+2020-0012,Galvez EC,Daniego,85,,normal,RSSSF
+2020-0013,Náuas,Velomim,16,,normal,RSSSF
+2020-0013,Náuas,Velomim,90,3,normal,RSSSF
+2020-0013,Náuas,Mário,38,,normal,RSSSF
+2020-0013,Náuas,Mário,55,,normal,RSSSF
+2020-0013,Náuas,Renan,79,,normal,RSSSF
+2020-0014,Galvez EC,João Manoel,18,,normal,RSSSF
+2020-0014,Galvez EC,Adriano,28,,normal,RSSSF
+2020-0014,Galvez EC,Adriano,50,,normal,RSSSF
+2020-0014,Galvez EC,Radames,77,,normal,RSSSF
+2020-0015,SC Humaitá,Juninho,85,,normal,RSSSF
+2020-0016,Vasco da Gama-AC,Willian,16,,normal,RSSSF
+2020-0016,SC Humaitá,Cristiano,32,,normal,RSSSF
+2020-0016,SC Humaitá,Cristiano,64,,normal,RSSSF
+2020-0016,SC Humaitá,Cristiano,77,,normal,RSSSF
+2020-0016,SC Humaitá,Babu,42,,normal,RSSSF
+2020-0017,Atlético-AC,Douglas,74,,normal,RSSSF
+2020-0017,Atlético-AC,Ciel,89,,normal,RSSSF
+2020-0018,Galvez EC,Adriano,90,,normal,RSSSF
+2020-0018,Plácido de Castro,Marlon,47,,normal,RSSSF
+2020-0020,São Francisco FC-AC,Kleber,43,,normal,RSSSF
+2020-0020,São Francisco FC-AC,Davi,45,6,normal,RSSSF
+2020-0020,São Francisco FC-AC,Chico,85,,normal,RSSSF
+2020-0020,Vasco da Gama-AC,Arlison,20,,normal,RSSSF
+2020-0022,Vasco da Gama-AC,Arlison,45,1,normal,RSSSF
+2020-0022,Andirá-AC,Gedei,57,,contra,RSSSF
+2020-0022,Andirá-AC,Raelison,90,2,normal,RSSSF
+2020-0023,Rio Branco-AC,Henrique Mumu,45,1,normal,RSSSF
+2020-0023,Rio Branco-AC,Wandinho,61,,normal,RSSSF
+2020-0024,Náuas,Carlos,15,,normal,RSSSF
+2020-0024,Atlético-AC,Diego Costa,6,,normal,RSSSF
+2020-0024,Atlético-AC,Bebê,72,,normal,RSSSF
+2020-0025,Plácido de Castro,Ávila,42,,normal,RSSSF
+2020-0025,Plácido de Castro,Lucas Bala,44,,normal,RSSSF
+2020-0025,Galvez EC,Adriano,15,,normal,RSSSF
+2020-0026,Galvez EC,Felipe,28,,normal,RSSSF
+2020-0026,Galvez EC,Felipe,53,,normal,RSSSF
+2020-0026,Galvez EC,Felipe,75,,normal,RSSSF
+2020-0026,Galvez EC,Daniego,33,,normal,RSSSF
+2020-0026,Galvez EC,Daniego,59,,normal,RSSSF
+2020-0026,Galvez EC,Índio,57,,normal,RSSSF
+2020-0026,Galvez EC,Adriano,86,,normal,RSSSF
+2020-0028,Vasco da Gama-AC,Arlison,53,,normal,RSSSF
+2020-0028,Rio Branco-AC,Cássio,22,,contra,RSSSF
+2020-0028,Rio Branco-AC,Marcos,29,,normal,RSSSF
+2020-0028,Rio Branco-AC,Guilherme Campana,40,,normal,RSSSF
+2020-0028,Rio Branco-AC,Ângelo,50,,normal,RSSSF
+2020-0028,Rio Branco-AC,Lyniker,62,,normal,RSSSF
+2020-0028,Rio Branco-AC,Lyniker,87,,normal,RSSSF
+2020-0028,Rio Branco-AC,Sabela,82,,normal,RSSSF
+2020-0029,Náuas,Carlos,53,,normal,RSSSF
+2020-0029,Plácido de Castro,Daday,16,,normal,RSSSF
+2020-0029,Plácido de Castro,Douglas,61,,normal,RSSSF
+2020-0029,Plácido de Castro,Souza,72,,normal,RSSSF
+2020-0030,Galvez EC,Índio,18,,normal,RSSSF
+2020-0030,Galvez EC,Felipe,43,,normal,RSSSF
+2020-0030,Galvez EC,Felipe,49,,normal,RSSSF
+2020-0030,Galvez EC,Daniego,46,,normal,RSSSF
+2020-0030,Galvez EC,Daniego,57,,normal,RSSSF
+2020-0030,Andirá-AC,Raelison,80,,normal,RSSSF
+2020-0031,Rio Branco-AC,Wallinson,55,,normal,RSSSF
+2020-0031,Rio Branco-AC,Wandinho,73,,normal,RSSSF
+2020-0031,Rio Branco-AC,Wandinho,78,,normal,RSSSF
+2020-0031,SC Humaitá,Neto,49,,normal,RSSSF
+2020-0032,Náuas,Igor,38,,normal,RSSSF
+2020-0032,Náuas,Rodrigo,47,,normal,RSSSF
+2020-0032,Náuas,Carlos,90,2,normal,RSSSF
+2020-0033,Vasco da Gama-AC,Ganso,72,,normal,RSSSF
+2020-0033,Vasco da Gama-AC,Arlison,78,,normal,RSSSF
+2020-0033,Plácido de Castro,Renan,10,,normal,RSSSF
+2020-0033,Plácido de Castro,Ávila,14,,normal,RSSSF
+2020-0033,Plácido de Castro,Souza,21,,normal,RSSSF
+2020-0034,SC Humaitá,Vinícius,16,,normal,RSSSF
+2020-0034,SC Humaitá,Nigéria,44,,normal,RSSSF
+2020-0034,SC Humaitá,Cristiano,50,,normal,RSSSF
+2020-0034,SC Humaitá,Bruninho,63,,normal,RSSSF
+2020-0034,SC Humaitá,Bruninho,64,,normal,RSSSF
+2020-0034,SC Humaitá,Bruninho,69,,normal,RSSSF
+2020-0034,SC Humaitá,Bruninho,77,,normal,RSSSF
+2020-0034,SC Humaitá,Kall,88,,normal,RSSSF
+2020-0035,Atlético-AC,Ciel,67,,penalti,RSSSF
+2020-0035,Atlético-AC,Marcos Vinícius,90,2,normal,RSSSF
+2020-0036,Andirá-AC,Ismael,32,,normal,RSSSF
+2020-0036,Náuas,Carlos,17,,normal,RSSSF
+2020-0036,Náuas,Carlos,48,,normal,RSSSF
+2020-0036,Náuas,Carlos,72,,normal,RSSSF
+2020-0036,Náuas,Bruno,90,3,normal,RSSSF
+2020-0037,Plácido de Castro,Ávila,42,,normal,RSSSF
+2020-0037,Plácido de Castro,Ávila,88,,normal,RSSSF
+2020-0037,Plácido de Castro,Dodô,58,,normal,RSSSF
+2020-0037,Plácido de Castro,Souza,75,,normal,RSSSF
+2020-0037,Plácido de Castro,Maurício,90,2,normal,RSSSF
+2020-0038,Atlético-AC,Ciel,35,,falta,RSSSF
+2020-0038,Atlético-AC,Ciel,40,,normal,RSSSF
+2020-0038,Atlético-AC,Weverton,86,,normal,RSSSF
+2020-0039,Galvez EC,Felipe,72,,normal,RSSSF
+2020-0039,Rio Branco-AC,Guilherme Campana,24,,normal,RSSSF
+2020-0039,Rio Branco-AC,Guilherme Campana,34,,normal,RSSSF
+2020-0040,Rio Branco-AC,Wandinho,1,,normal,RSSSF
+2020-0040,Rio Branco-AC,Cassiano,37,,normal,RSSSF
+2020-0041,Galvez EC,Jô,21,,normal,RSSSF
+2020-0041,Galvez EC,Daniego,64,,normal,RSSSF
+2020-0041,Náuas,Carlos,82,,normal,RSSSF
+2020-0042,Galvez EC,Daniego,52,,normal,RSSSF
+2020-0042,Galvez EC,Índio,75,,normal,RSSSF
+2021-0008,Atlético-AC,Rodrigo,49,,normal,RSSSF
+2021-0010,Náuas,Euller,64,,normal,RSSSF
+2021-0015,SC Humaitá,Ferreira,7,,normal,RSSSF
+2021-0015,SC Humaitá,Gleisson,9,,normal,RSSSF
+2021-0015,SC Humaitá,Gleisson,17,,normal,RSSSF
+2021-0015,SC Humaitá,Gleisson,37,,normal,RSSSF
+2021-0015,SC Humaitá,Eduardo Elias,26,,normal,RSSSF
+2021-0015,SC Humaitá,Dodô,34,,normal,RSSSF
+2021-0015,SC Humaitá,Rômulo,87,,normal,RSSSF
+2021-0020,Atlético-AC,Daniego,1,,normal,RSSSF
+2021-0020,Atlético-AC,Rodrigo,7,,normal,RSSSF
+2021-0020,Atlético-AC,Rodrigo,35,,normal,RSSSF
+2021-0020,Atlético-AC,Thomas,13,,normal,RSSSF
+2021-0020,Atlético-AC,Ciel,32,,normal,RSSSF
+2021-0020,Atlético-AC,Psica,38,,normal,RSSSF
+2021-0020,Atlético-AC,Marcelo Pano,72,,normal,RSSSF
+2021-0020,Atlético-AC,Marcelo Pano,86,,normal,RSSSF
+2021-0026,Rio Branco-AC,Wanderson,63,,normal,RSSSF
+2021-0026,Rio Branco-AC,Wanderson,90,2,normal,RSSSF
+2021-0026,Rio Branco-AC,Zé Roberto,70,,normal,RSSSF
+2021-0026,Rio Branco-AC,Breno,86,,normal,RSSSF
+2021-0029,Vasco da Gama-AC,Alemão,15,,normal,RSSSF
+2021-0029,Vasco da Gama-AC,Victor Brenno,16,,normal,RSSSF
+2021-0029,Vasco da Gama-AC,Gabriel,45,1,normal,RSSSF
+2021-0029,Vasco da Gama-AC,Brener,75,,normal,RSSSF
+2021-0029,Vasco da Gama-AC,Sidão,84,,normal,RSSSF
+2021-0031,SC Humaitá,Marquinhos Acreano,6,,normal,RSSSF
+2021-0031,SC Humaitá,Gleisson,59,,normal,RSSSF
+2021-0031,SC Humaitá,Dodô,64,,normal,RSSSF
+2021-0031,SC Humaitá,Aldair,79,,normal,RSSSF
+2021-0031,SC Humaitá,André Luiz,83,,normal,RSSSF
+2021-0034,Galvez EC,Gordo,25,,normal,RSSSF
+2021-0034,Galvez EC,Gordo,43,,normal,RSSSF
+2021-0034,Galvez EC,Wanderson Martins,86,,normal,RSSSF
+2021-0034,Galvez EC,Geovani Silva,90,1,normal,RSSSF
+2021-0037,Rio Branco-AC,Índio,37,,normal,RSSSF
+2022-0001,ADESG,Yarlen,17,,normal,RSSSF
+2022-0003,Vasco da Gama-AC,JoÃ£o Paulo,42,,penalti,RSSSF
+2022-0004,Rio Branco-AC,Wanderson,10,,normal,RSSSF
+2022-0004,Rio Branco-AC,Wanderson,75,,normal,RSSSF
+2022-0004,Plácido de Castro,Ismael,52,,penalti,RSSSF
+2022-0004,Plácido de Castro,Adriano,81,,normal,RSSSF
+2022-0005,Náuas,Wagner,86,,penalti,RSSSF
+2022-0006,Atlético-AC,Dan,68,,normal,RSSSF
+2022-0006,Atlético-AC,Bebê,85,,normal,RSSSF
+2022-0006,Vasco da Gama-AC,João Paulo,31,,normal,RSSSF
+2022-0007,Plácido de Castro,Ismael,49,,normal,RSSSF
+2022-0007,Plácido de Castro,Juninho,90,6,normal,RSSSF
+2022-0007,ADESG,Renner,27,,normal,RSSSF
+2022-0007,ADESG,Ciel,40,,normal,RSSSF
+2022-0008,Rio Branco-AC,Negueba,45,1,normal,RSSSF
+2022-0008,Rio Branco-AC,Santos,46,,normal,RSSSF
+2022-0008,Rio Branco-AC,Luan,50,,normal,RSSSF
+2022-0008,Rio Branco-AC,Matheus Nego,60,,normal,RSSSF
+2022-0008,Vasco da Gama-AC,Lucas Choco,9,,normal,RSSSF
+2022-0009,Náuas,Euller,7,,normal,RSSSF
+2022-0009,Atlético-AC,Bebê,17,,normal,RSSSF
+2022-0010,ADESG,Yarles,39,,normal,RSSSF
+2022-0010,ADESG,Renner,67,,normal,RSSSF
+2022-0012,Rio Branco-AC,Wanderson,25,,normal,RSSSF
+2022-0013,Vasco da Gama-AC,Erick,3,,normal,RSSSF
+2022-0013,Vasco da Gama-AC,Paulo,27,,normal,RSSSF
+2022-0013,Plácido de Castro,Juninho,8,,normal,RSSSF
+2022-0013,Plácido de Castro,Ismael,17,,normal,RSSSF
+2022-0013,Plácido de Castro,Ismael,43,,normal,RSSSF
+2022-0013,Plácido de Castro,Ismael,90,1,normal,RSSSF
+2022-0013,Plácido de Castro,Adriano,39,,normal,RSSSF
+2022-0013,Plácido de Castro,Bruno,88,,normal,RSSSF
+2022-0014,Náuas,André,17,,normal,RSSSF
+2022-0015,ADESG,Chumbinho,59,,normal,RSSSF
+2022-0015,ADESG,Ciel,73,,normal,RSSSF
+2022-0015,ADESG,Juninho,83,,normal,RSSSF
+2022-0016,SC Humaitá,Caíque,10,,normal,RSSSF
+2022-0016,SC Humaitá,Luiz Fernando,25,,normal,RSSSF
+2022-0016,SC Humaitá,Wagnão Balotelli,32,,normal,RSSSF
+2022-0016,SC Humaitá,Daniego,74,,normal,RSSSF
+2022-0017,Galvez EC,Raul,21,,normal,RSSSF
+2022-0017,Galvez EC,Franklin,38,,normal,RSSSF
+2022-0017,Galvez EC,Jeferson,72,,normal,RSSSF
+2022-0017,Galvez EC,Jeferson,90,2,normal,RSSSF
+2022-0018,São Francisco FC-AC,GessÃ©,45,2,normal,RSSSF
+2022-0018,SC Humaitá,Daniego,37,,normal,RSSSF
+2022-0019,São Francisco FC-AC,Chico,68,,normal,RSSSF
+2022-0020,Andirá-AC,Marllon,29,,normal,RSSSF
+2022-0020,Andirá-AC,Luiz,52,,normal,RSSSF
+2022-0020,Andirá-AC,Luiz,53,,normal,RSSSF
+2022-0020,Independência,Victor,6,,normal,RSSSF
+2022-0020,Independência,Ygo,87,,normal,RSSSF
+2022-0020,Independência,Marcos,90,4,normal,RSSSF
+2022-0021,SC Humaitá,Wagner,12,,normal,RSSSF
+2022-0021,SC Humaitá,Fabinho,79,,normal,RSSSF
+2022-0022,Galvez EC,Mateus Andrade,32,,normal,RSSSF
+2022-0022,Galvez EC,John,39,,normal,RSSSF
+2022-0022,Galvez EC,John,90,15,normal,RSSSF
+2022-0022,Galvez EC,Thalis,52,,normal,RSSSF
+2022-0023,São Francisco FC-AC,Vicente,80,,normal,RSSSF
+2022-0023,São Francisco FC-AC,Matheus Damasceno,86,,normal,RSSSF
+2022-0023,Andirá-AC,Moeda,60,,normal,RSSSF
+2022-0023,Andirá-AC,Luiz,68,,normal,RSSSF
+2022-0024,SC Humaitá,Daniego,83,,normal,RSSSF
+2022-0024,Galvez EC,Thalis,54,,normal,RSSSF
+2022-0025,Independência,Victor Emanuell,34,,normal,RSSSF
+2022-0025,Independência,Victor Emanuell,73,,normal,RSSSF
+2022-0026,Galvez EC,John,73,,normal,RSSSF
+2022-0027,SC Humaitá,Fabinho,37,,penalti,RSSSF
+2022-0029,Galvez EC,Thalis,45,,normal,RSSSF
+2022-0029,ADESG,Juninho,32,,normal,RSSSF
+2022-0030,Náuas,Felipe,28,,normal,RSSSF
+2022-0030,SC Humaitá,Fabinho,9,,normal,RSSSF
+2022-0030,SC Humaitá,Fabinho,11,,normal,RSSSF
+2022-0030,SC Humaitá,Fabinho,46,,normal,RSSSF
+2022-0030,SC Humaitá,Caíque,35,,normal,RSSSF
+2022-0030,SC Humaitá,Mamude,64,,normal,RSSSF
+2022-0032,SC Humaitá,Daniego,15,,normal,RSSSF
+2022-0032,SC Humaitá,Fabinho,30,,normal,RSSSF
+2022-0032,ADESG,Alifi,71,,normal,RSSSF
+2022-0033,Rio Branco-AC,Matheus Nego,33,,normal,RSSSF
+2022-0033,Rio Branco-AC,Matheus Nego,66,,penalti,RSSSF
+2022-0033,Rio Branco-AC,Wanderson,85,,normal,RSSSF
+2022-0034,Galvez EC,Lukinhas,47,,normal,RSSSF
+2022-0034,São Francisco FC-AC,Douglas,27,,normal,RSSSF
+2022-0034,São Francisco FC-AC,Matheus Damasceno,69,,normal,RSSSF
+2022-0035,SC Humaitá,Fabinho,13,,penalti,RSSSF
+2022-0035,SC Humaitá,Daniego,55,,normal,RSSSF
+2022-0036,ADESG,Juninho,65,,normal,RSSSF
+2022-0036,ADESG,Ciel,73,,normal,RSSSF
+2022-0036,Rio Branco-AC,Wanderson,30,,normal,RSSSF
+2022-0037,São Francisco FC-AC,Mateus Ceará,23,,normal,RSSSF
+2022-0037,São Francisco FC-AC,Baby,72,,normal,RSSSF
+2022-0037,São Francisco FC-AC,Tonho Cabañas,90,4,normal,RSSSF
+2022-0038,SC Humaitá,Aldair,25,,normal,RSSSF
+2022-0038,São Francisco FC-AC,Diego,39,,normal,RSSSF
+2022-0038,São Francisco FC-AC,Baby,52,,normal,RSSSF
+2022-0039,ADESG,Ciel,45,2,normal,RSSSF
+2022-0039,ADESG,Juninho,61,,normal,RSSSF
+2022-0039,ADESG,Bruno,87,,normal,RSSSF
+2022-0039,ADESG,Lelão,90,5,normal,RSSSF
+2022-0039,Náuas,Otávio,57,,normal,RSSSF
+2022-0040,Rio Branco-AC,Matheus Nego,63,,normal,RSSSF
+2022-0040,Rio Branco-AC,Ramon Mineiro,66,,normal,RSSSF
+2022-0040,Galvez EC,Luís,49,,normal,RSSSF
+2022-0040,Galvez EC,Wanderson Jordão,54,,normal,RSSSF
+2022-0040,Galvez EC,Ryan,77,,normal,RSSSF
+2022-0040,Galvez EC,Lukinhas,82,,normal,RSSSF
+2023-0001,SC Humaitá,Aldair,11,,normal,RSSSF
+2023-0001,SC Humaitá,Fernandinho,33,,normal,RSSSF
+2023-0001,SC Humaitá,Fernandinho,48,,normal,RSSSF
+2023-0001,SC Humaitá,Marquinhos Acreano,43,,normal,RSSSF
+2023-0001,SC Humaitá,Alesson Henrique,63,,normal,RSSSF
+2023-0001,SC Humaitá,Alesson Henrique,90,3,normal,RSSSF
+2023-0002,Independência,Ruan,10,,normal,RSSSF
+2023-0002,Independência,Ruan,61,,normal,RSSSF
+2023-0002,Independência,Pablo Tanque,45,4,normal,RSSSF
+2023-0002,Independência,Alex Sandro,90,1,normal,RSSSF
+2023-0003,Rio Branco-AC,Matheus Carioca,90,6,normal,RSSSF
+2023-0004,Andirá-AC,Wellyton,90,1,penalti,RSSSF
+2023-0004,ADESG,Arlison,38,,normal,RSSSF
+2023-0004,ADESG,Renner,51,,normal,RSSSF
+2023-0005,SC Humaitá,Fernandinho,37,,normal,RSSSF
+2023-0005,SC Humaitá,Felipinho,38,,normal,RSSSF
+2023-0006,Independência,Ruan,50,,normal,RSSSF
+2023-0007,Plácido de Castro,William Schneider,86,,normal,RSSSF
+2023-0007,SC Humaitá,Yarles,5,,normal,RSSSF
+2023-0007,SC Humaitá,Alesson Henrique,20,,normal,RSSSF
+2023-0007,SC Humaitá,Fernandinho,43,,penalti,RSSSF
+2023-0007,SC Humaitá,Fernandinho,45,1,normal,RSSSF
+2023-0007,SC Humaitá,Aldair,71,,normal,RSSSF
+2023-0007,SC Humaitá,Aldair,84,,normal,RSSSF
+2023-0007,SC Humaitá,Índio,75,,normal,RSSSF
+2023-0008,Andirá-AC,Cristiano,90,1,normal,RSSSF
+2023-0008,Plácido de Castro,Pablo Moreira,49,,penalti,RSSSF
+2023-0008,Plácido de Castro,Pablo Moreira,76,,normal,RSSSF
+2023-0008,Plácido de Castro,Chico,56,,normal,RSSSF
+2023-0008,Plácido de Castro,João Marcos,73,,normal,RSSSF
+2023-0008,Plácido de Castro,Gabriel Oliveira,90,,normal,RSSSF
+2023-0009,ADESG,Jeferson,57,,penalti,RSSSF
+2023-0009,Rio Branco-AC,Joel,28,,normal,RSSSF
+2023-0009,Rio Branco-AC,Marcos Bahia,53,,normal,RSSSF
+2023-0010,Independência,Caike Passos,22,,penalti,RSSSF
+2023-0010,Independência,Pedro Lima,90,4,normal,RSSSF
+2023-0010,Andirá-AC,Israel,40,,normal,RSSSF
+2023-0011,Plácido de Castro,William Schneider,2,,normal,RSSSF
+2023-0011,Plácido de Castro,Felipe Araújo,33,,contra,RSSSF
+2023-0011,Plácido de Castro,João Marcos,54,,normal,RSSSF
+2023-0011,Plácido de Castro,João Marcos,76,,normal,RSSSF
+2023-0011,Plácido de Castro,João Marcos,88,,normal,RSSSF
+2023-0011,Plácido de Castro,Gustavo Luz,67,,normal,RSSSF
+2023-0011,ADESG,Aurélio,83,,normal,RSSSF
+2023-0012,SC Humaitá,Alesson Henrique,49,,normal,RSSSF
+2023-0012,Rio Branco-AC,Marllon,21,,normal,RSSSF
+2023-0012,Rio Branco-AC,Thiago Dunha,62,,normal,RSSSF
+2023-0013,Independência,Pablo Tanque,6,,normal,RSSSF
+2023-0013,Independência,Pablo Tanque,75,,normal,RSSSF
+2023-0013,Independência,Wesley Pereira,34,,normal,RSSSF
+2023-0013,Independência,Pantera,83,,normal,RSSSF
+2023-0014,Andirá-AC,Luan Gadelha,56,,normal,RSSSF
+2023-0014,Andirá-AC,Israel,73,,normal,RSSSF
+2023-0014,Rio Branco-AC,Alifi,10,,normal,RSSSF
+2023-0014,Rio Branco-AC,Marcos Bahia,50,,normal,RSSSF
+2023-0014,Rio Branco-AC,Vitor,90,1,normal,RSSSF
+2023-0015,SC Humaitá,Alesson,65,,normal,RSSSF
+2023-0016,São Francisco FC-AC,Geovani Silva,6,,penalti,RSSSF
+2023-0016,São Francisco FC-AC,Geovani Silva,44,,normal,RSSSF
+2023-0016,São Francisco FC-AC,Gabriel Serpa,26,,normal,RSSSF
+2023-0016,São Francisco FC-AC,Wanderson Martins,41,,normal,RSSSF
+2023-0016,Vasco da Gama-AC,Franklin,75,,normal,RSSSF
+2023-0017,Atlético-AC,Júnior,47,,normal,RSSSF
+2023-0017,Atlético-AC,Júnior,67,,normal,RSSSF
+2023-0017,Atlético-AC,Júnior,71,,normal,RSSSF
+2023-0017,Atlético-AC,Bruno Bolt,77,,normal,RSSSF
+2023-0017,Atlético-AC,Bruno Bolt,82,,normal,RSSSF
+2023-0017,Atlético-AC,Ciel,78,,normal,RSSSF
+2023-0017,Vasco da Gama-AC,Franklin,7,,normal,RSSSF
+2023-0018,Galvez EC,Radamés,8,,normal,RSSSF
+2023-0018,Galvez EC,Radamés,45,1,normal,RSSSF
+2023-0018,Galvez EC,Radamés,90,4,normal,RSSSF
+2023-0018,Galvez EC,Pedro Henrique,57,,normal,RSSSF
+2023-0018,Galvez EC,Pedro Henrique,77,,normal,RSSSF
+2023-0018,Galvez EC,Luis Antônio,58,,normal,RSSSF
+2023-0018,Galvez EC,Hassen,87,,normal,RSSSF
+2023-0018,Náuas,William Araujo,19,,penalti,RSSSF
+2023-0018,Náuas,William Araujo,89,,penalti,RSSSF
+2023-0019,Náuas,André,69,,normal,RSSSF
+2023-0019,São Francisco FC-AC,Wanderson Martins,51,,normal,RSSSF
+2023-0019,São Francisco FC-AC,Brener,56,,normal,RSSSF
+2023-0020,Galvez EC,Pedro Henrique,90,6,normal,RSSSF
+2023-0020,Atlético-AC,Marllon,30,,penalti,RSSSF
+2023-0021,Vasco da Gama-AC,Fernando,25,,normal,RSSSF
+2023-0021,Vasco da Gama-AC,Franklin,90,2,penalti,RSSSF
+2023-0021,Náuas,Daniel Matheus,22,,normal,RSSSF
+2023-0021,Náuas,Sula,27,,normal,RSSSF
+2023-0021,Náuas,Sula,43,,normal,RSSSF
+2023-0023,Galvez EC,Pedro Henrique,7,,normal,RSSSF
+2023-0023,Galvez EC,Pedro Henrique,9,,normal,RSSSF
+2023-0023,Galvez EC,Pedro Henrique,22,,normal,RSSSF
+2023-0023,Galvez EC,Pedro Henrique,76,,normal,RSSSF
+2023-0023,Galvez EC,Luis Antônio,30,,normal,RSSSF
+2023-0023,Galvez EC,Radamés,34,,normal,RSSSF
+2023-0024,Atlético-AC,Júnior,5,,normal,RSSSF
+2023-0024,Atlético-AC,Diogo,90,7,normal,RSSSF
+2023-0025,São Francisco FC-AC,Tonho Cabañas,70,,normal,RSSSF
+2023-0025,São Francisco FC-AC,Geovani Silva,82,,normal,RSSSF
+2023-0025,Galvez EC,Pedro Henrique,48,,normal,RSSSF
+2023-0025,Galvez EC,Pedro Henrique,55,,normal,RSSSF
+2023-0026,Rio Branco-AC,Arthur Augusto,20,,normal,RSSSF
+2023-0026,Rio Branco-AC,João Custódio,56,,normal,RSSSF
+2023-0028,Galvez EC,Radamés,62,,normal,RSSSF
+2023-0028,SC Humaitá,Jomar,90,6,normal,RSSSF
+2023-0029,São Francisco FC-AC,Wanderson Martins,19,,normal,RSSSF
+2023-0029,SC Humaitá,Dudu,2,,normal,RSSSF
+2023-0029,SC Humaitá,Fernandinho,62,,penalti,RSSSF
+2023-0029,SC Humaitá,Felipinho,77,,normal,RSSSF
+2023-0030,Rio Branco-AC,João Custódio,2,,normal,RSSSF
+2023-0031,Independência,Wandinho,78,,normal,RSSSF
+2023-0032,SC Humaitá,Fernandinho,47,,normal,RSSSF
+2023-0033,Rio Branco-AC,Thiago Dutra,22,,normal,RSSSF
+2023-0033,Rio Branco-AC,Murilo,61,,normal,RSSSF
+2023-0034,Galvez EC,Pedro Henrique,20,,normal,RSSSF
+2023-0034,Galvez EC,Pedro Henrique,76,,normal,RSSSF
+2023-0034,Galvez EC,Radamés,44,,penalti,RSSSF
+2023-0034,Galvez EC,Adriano,45,2,normal,RSSSF
+2023-0035,São Francisco FC-AC,Brener,40,,normal,RSSSF
+2023-0035,São Francisco FC-AC,Wanderson Martins,49,,normal,RSSSF
+2023-0035,São Francisco FC-AC,Gabriel Serpa,87,,normal,RSSSF
+2023-0036,SC Humaitá,Alesson,25,,normal,RSSSF
+2023-0036,SC Humaitá,Aldair,61,,normal,RSSSF
+2023-0036,SC Humaitá,Aldair,68,,normal,RSSSF
+2023-0036,SC Humaitá,Índio,90,6,normal,RSSSF
+2023-0036,Independência,Wandinho,16,,normal,RSSSF
+2023-0036,Independência,Alex Sandro,75,,normal,RSSSF
+2023-0038,Galvez EC,Hiago,61,,normal,RSSSF
+2023-0038,Galvez EC,Thalis,90,5,normal,RSSSF
+2023-0039,Rio Branco-AC,Thiago Dunha,67,,normal,RSSSF
+2023-0040,Independência,Wandinho,50,,normal,RSSSF
+2023-0040,Independência,Wandinho,63,,normal,RSSSF
+2023-0040,Independência,Wandinho,73,,normal,RSSSF
+2023-0040,Independência,Dodô,81,,normal,RSSSF
+2023-0040,São Francisco FC-AC,Wanderson Martins,15,,normal,RSSSF
+2023-0040,São Francisco FC-AC,Wanderson Martins,39,,normal,RSSSF
+2024-0002,Independência,Tanque,45,,normal,RSSSF
+2024-0002,Independência,Kaká,87,,normal,RSSSF
+2024-0002,Vasco da Gama-AC,Dudu,47,,normal,RSSSF
+2024-0003,Rio Branco-AC,Tonny,42,,normal,RSSSF
+2024-0003,Rio Branco-AC,Jackson,49,,normal,RSSSF
+2024-0003,Rio Branco-AC,Wellerson Uberaba,77,,normal,RSSSF
+2024-0004,Atlético-AC,Emerson Tubarão,75,,normal,RSSSF
+2024-0005,Rio Branco-AC,Tonny,58,,normal,RSSSF
+2024-0005,Rio Branco-AC,Denilson,77,,penalti,RSSSF
+2024-0007,Rio Branco-AC,Vytinho,27,,normal,RSSSF
+2024-0008,Vasco da Gama-AC,Dudu,51,,normal,RSSSF
+2024-0008,Vasco da Gama-AC,Daniego,68,,normal,RSSSF
+2024-0008,ADESG,Patrick,45,2,falta,RSSSF
+2024-0010,ADESG,Felipinho,44,,normal,RSSSF
+2024-0010,Rio Branco-AC,Alê,37,,normal,RSSSF
+2024-0011,Vasco da Gama-AC,Lucas Capixaba,6,,normal,RSSSF
+2024-0011,Vasco da Gama-AC,Daniego,17,,normal,RSSSF
+2024-0011,Vasco da Gama-AC,Jerônimo,79,,normal,RSSSF
+2024-0011,Vasco da Gama-AC,Korea,89,,normal,RSSSF
+2024-0012,Andirá-AC,Fabrício,16,,normal,RSSSF
+2024-0012,Independência,Kaká,59,,normal,RSSSF
+2024-0012,Independência,Erik,77,,normal,RSSSF
+2024-0012,Independência,Catatau,87,,normal,RSSSF
+2024-0013,Andirá-AC,Breno,32,,normal,RSSSF
+2024-0013,Vasco da Gama-AC,Daniego,39,,normal,RSSSF
+2024-0013,Vasco da Gama-AC,Lucas Capixaba,41,,normal,RSSSF
+2024-0013,Vasco da Gama-AC,Jerônimo,69,,normal,RSSSF
+2024-0013,Vasco da Gama-AC,Dudu,76,,normal,RSSSF
+2024-0013,Vasco da Gama-AC,Ângelo,90,,normal,RSSSF
+2024-0014,ADESG,Índio,9,,normal,RSSSF
+2024-0014,ADESG,Vinícius,64,,normal,RSSSF
+2024-0015,Independência,Félix,35,,penalti,RSSSF
+2024-0015,Independência,Félix,76,,normal,RSSSF
+2024-0015,Rio Branco-AC,Índio,18,,normal,RSSSF
+2024-0015,Rio Branco-AC,Robert Ribeiro,90,5,normal,RSSSF
+2024-0016,Náuas,Badu,37,,normal,RSSSF
+2024-0016,Náuas,Eduardo,89,,normal,RSSSF
+2024-0016,Galvez EC,Lucas Cassiano,63,,penalti,RSSSF
+2024-0016,Galvez EC,Caio,67,,normal,RSSSF
+2024-0017,Plácido de Castro,Chico,11,,normal,RSSSF
+2024-0018,São Francisco FC-AC,Denilson,72,,normal,RSSSF
+2024-0018,SC Humaitá,Ewerthon,38,,normal,RSSSF
+2024-0018,SC Humaitá,André Lima,81,,normal,RSSSF
+2024-0020,SC Humaitá,Felipe Augusto,58,,penalti,RSSSF
+2024-0020,SC Humaitá,André Lima,71,,normal,RSSSF
+2024-0020,SC Humaitá,André Lima,87,,normal,RSSSF
+2024-0020,SC Humaitá,Ewerthon Braga,90,3,normal,RSSSF
+2024-0021,Plácido de Castro,Chico,34,,normal,RSSSF
+2024-0021,Galvez EC,Lucas Cassiano,13,,normal,RSSSF
+2024-0021,Galvez EC,Lucas Cassiano,69,,normal,RSSSF
+2024-0022,São Francisco FC-AC,Ditho,1,,normal,RSSSF
+2024-0022,São Francisco FC-AC,Ditho,86,,normal,RSSSF
+2024-0023,SC Humaitá,Ewerthon Braga,45,3,normal,RSSSF
+2024-0024,SC Humaitá,Ewerthon,31,,normal,RSSSF
+2024-0024,SC Humaitá,Ewerthon,45,2,normal,RSSSF
+2024-0024,SC Humaitá,Thalis,54,,normal,RSSSF
+2024-0024,SC Humaitá,André Lima,80,,normal,RSSSF
+2024-0025,São Francisco FC-AC,Ditho,41,,normal,RSSSF
+2024-0025,São Francisco FC-AC,Aruoture,56,,normal,RSSSF
+2024-0025,Plácido de Castro,Leandro Bahia,90,3,normal,RSSSF
+2024-0026,São Francisco FC-AC,Denilson,8,,normal,RSSSF
+2024-0026,SC Humaitá,Aldair,36,,normal,RSSSF
+2024-0027,Rio Branco-AC,Fellipe Andrade,79,,normal,RSSSF
+2024-0028,Independência,Matheus,73,,normal,RSSSF
+2024-0028,Independência,Marquinho,77,,normal,RSSSF
+2024-0029,SC Humaitá,Ewerthon,4,,normal,RSSSF
+2024-0029,SC Humaitá,Gabriel,45,5,normal,RSSSF
+2024-0029,Independência,Félix,72,,normal,RSSSF
+2024-0030,São Francisco FC-AC,Caio,58,,normal,RSSSF
+2024-0030,Galvez EC,Lucas Cassiano,14,,normal,RSSSF
+2024-0030,Galvez EC,Lucas Cassiano,75,,normal,RSSSF
+2024-0031,Rio Branco-AC,Wellerson Uberaba,21,,normal,RSSSF
+2024-0031,Rio Branco-AC,Carrapeta,51,,normal,RSSSF
+2024-0031,Rio Branco-AC,Vytinho,88,,normal,RSSSF
+2024-0031,Vasco da Gama-AC,Daniego,37,,normal,RSSSF
+2024-0031,Vasco da Gama-AC,Raelison,90,3,normal,RSSSF
+2024-0031,Vasco da Gama-AC,Bolacha,90,7,normal,RSSSF
+2024-0032,Galvez EC,Johnson,19,,normal,RSSSF
+2024-0032,Independência,Leozinho,78,,normal,RSSSF
+2024-0033,Rio Branco-AC,Vitor,71,,normal,RSSSF
+2024-0034,SC Humaitá,Vitinho,7,,falta,RSSSF
+2024-0034,Vasco da Gama-AC,Daniego,90,5,penalti,RSSSF
+2024-0035,Galvez EC,Miranda,64,,normal,RSSSF
+2024-0035,Galvez EC,Lucas Cassiano,78,,normal,RSSSF
+2024-0035,SC Humaitá,Vinícius,4,,normal,RSSSF
+2024-0035,SC Humaitá,Jorge Lopes,90,8,penalti,RSSSF
+2024-0036,Independência,Matheus,85,,normal,RSSSF
+2024-0037,Vasco da Gama-AC,Daniego,32,,normal,RSSSF
+2024-0037,Vasco da Gama-AC,Daniego,37,,normal,RSSSF
+2024-0037,Vasco da Gama-AC,Geovani Silva,81,,normal,RSSSF
+2024-0037,Vasco da Gama-AC,Raelison,90,5,normal,RSSSF
+2024-0037,São Francisco FC-AC,Carlos Augusto,83,,normal,RSSSF
+2024-0038,SC Humaitá,Aldair,4,,normal,RSSSF
+2024-0038,SC Humaitá,Fabinho,19,,normal,RSSSF
+2024-0038,SC Humaitá,Ewerthon Braga,41,,normal,RSSSF
+2024-0039,Independência,Ruan,44,,normal,RSSSF
+2024-0039,Independência,Reginaldo,57,,normal,RSSSF
+2024-0039,Independência,Leozinho,77,,normal,RSSSF
+2024-0039,Independência,Matheus,85,,normal,RSSSF
+2024-0039,São Francisco FC-AC,Keslley,55,,normal,RSSSF
+2024-0040,Galvez EC,Lucas Cassiano,31,,normal,RSSSF
+2024-0040,Galvez EC,Martony,77,,normal,RSSSF
+2024-0040,Vasco da Gama-AC,Weverton,21,,normal,RSSSF
+2024-0040,Vasco da Gama-AC,Daniego,48,,normal,RSSSF
+2024-0040,Vasco da Gama-AC,Korea,74,,normal,RSSSF
+2024-0041,Plácido de Castro,Pablo,14,,normal,RSSSF
+2024-0041,Plácido de Castro,Ismael,61,,normal,RSSSF
+2024-0041,Plácido de Castro,Marllon,82,,normal,RSSSF
+2024-0041,Plácido de Castro,Layo,85,,normal,RSSSF
+2025-0001,Rio Branco-AC,Lucas Cassiano,15,,normal,RSSSF
+2025-0001,Rio Branco-AC,Kikinha,72,,normal,RSSSF
+2025-0003,SC Humaitá,John,76,,normal,RSSSF
+2025-0003,ADESG,Flávio,11,,normal,RSSSF
+2025-0004,Vasco da Gama-AC,Manga,10,,normal,RSSSF
+2025-0004,Vasco da Gama-AC,Manga,53,,normal,RSSSF
+2025-0004,Vasco da Gama-AC,Lekinho,55,,normal,RSSSF
+2025-0005,ADESG,Vinícius,26,,normal,RSSSF
+2025-0005,ADESG,Jô,40,,normal,RSSSF
+2025-0005,ADESG,João,63,,normal,RSSSF
+2025-0005,ADESG,Breno,75,,normal,RSSSF
+2025-0005,ADESG,Souza,77,,normal,RSSSF
+2025-0005,ADESG,Rodrigo,90,3,normal,RSSSF
+2025-0005,Plácido de Castro,Galvão,45,1,normal,RSSSF
+2025-0005,Plácido de Castro,Juninho,59,,normal,RSSSF
+2025-0006,Independência,Marquinhos,45,1,normal,RSSSF
+2025-0006,Independência,Marquinhos,87,,normal,RSSSF
+2025-0006,Independência,Allison Pedro,52,,normal,RSSSF
+2025-0007,Vasco da Gama-AC,Manga,3,,normal,RSSSF
+2025-0008,Galvez EC,Miranda,27,,normal,RSSSF
+2025-0008,Galvez EC,Daniego,51,,normal,RSSSF
+2025-0008,SC Humaitá,Gustavo,80,,normal,RSSSF
+2025-0008,SC Humaitá,Aldair,82,,normal,RSSSF
+2025-0009,Vasco da Gama-AC,Nathan Sousa,30,,normal,RSSSF
+2025-0010,ADESG,Pedro Careca,45,1,normal,RSSSF
+2025-0011,Independência,Anderson,21,,normal,RSSSF
+2025-0011,Independência,Anderson,34,,normal,RSSSF
+2025-0011,Independência,Anderson,79,,normal,RSSSF
+2025-0011,Independência,Weverton,51,,normal,RSSSF
+2025-0011,Independência,Nicollas,85,,normal,RSSSF
+2025-0012,SC Humaitá,Thalis,73,,normal,RSSSF
+2025-0012,Plácido de Castro,Toti,81,,normal,RSSSF
+2025-0013,Vasco da Gama-AC,Andrey,49,,normal,RSSSF
+2025-0013,Vasco da Gama-AC,Reginaldo Cabeludo,69,,normal,RSSSF
+2025-0013,SC Humaitá,Aldair,90,8,normal,RSSSF
+2025-0014,Independência,Léo Japão,90,6,normal,RSSSF
+2025-0014,ADESG,Souza,71,,normal,RSSSF
+2025-0015,São Francisco FC-AC,Ryan,30,,normal,RSSSF
+2025-0015,São Francisco FC-AC,Ryan,35,,normal,RSSSF
+2025-0015,São Francisco FC-AC,Ryan,56,,normal,RSSSF
+2025-0015,Plácido de Castro,Juninho,6,,normal,RSSSF
+2025-0015,Plácido de Castro,Nando,61,,normal,RSSSF
+2025-0016,Rio Branco-AC,Lucas Cassiano,45,,normal,RSSSF
+2025-0016,Galvez EC,Bolacha,2,,normal,RSSSF
+2025-0016,Galvez EC,Daniego,17,,normal,RSSSF
+2025-0016,Galvez EC,Daniego,45,7,normal,RSSSF
+2025-0016,Galvez EC,Lucas Capixaba,52,,normal,RSSSF
+2025-0016,Galvez EC,Lucas Capixaba,60,,normal,RSSSF
+2025-0016,Galvez EC,Mateus Botelho,89,,normal,RSSSF
+2025-0017,SC Humaitá,Aldair,41,,normal,RSSSF
+2025-0017,SC Humaitá,Aldair,90,4,normal,RSSSF
+2025-0017,SC Humaitá,Mateus Nego,73,,normal,RSSSF
+2025-0017,Rio Branco-AC,Paulo Negão,50,,normal,RSSSF
+2025-0017,Rio Branco-AC,Lucas Cassiano,65,,normal,RSSSF
+2025-0018,ADESG,Vinícius,76,,normal,RSSSF
+2025-0019,Plácido de Castro,Rair,57,,normal,RSSSF
+2025-0019,Vasco da Gama-AC,Ruan Patrocínio,65,,normal,RSSSF
+2025-0021,Vasco da Gama-AC,Joãozinho,5,,normal,RSSSF
+2025-0021,Vasco da Gama-AC,Joãozinho,41,,normal,RSSSF
+2025-0022,Rio Branco-AC,Lucas Cassiano,12,,normal,RSSSF
+2025-0022,Rio Branco-AC,Lucas Cassiano,38,,normal,RSSSF
+2025-0022,Rio Branco-AC,Lucas Cassiano,44,,normal,RSSSF
+2025-0022,Rio Branco-AC,Matheus Bahia,18,,normal,RSSSF
+2025-0022,Rio Branco-AC,Felipe,76,,normal,RSSSF
+2025-0023,Galvez EC,Daniego,62,,normal,RSSSF
+2025-0025,Independência,Fabricio,39,,normal,RSSSF
+2025-0025,Independência,Bê,77,,normal,RSSSF
+2025-0025,Independência,Acará,83,,normal,RSSSF
+2025-0026,Vasco da Gama-AC,João Gabriel,13,,normal,RSSSF
+2025-0026,Vasco da Gama-AC,João Gabriel,47,,normal,RSSSF
+2025-0026,Vasco da Gama-AC,Gregory,45,,normal,RSSSF
+2025-0026,Rio Branco-AC,Lucas Cassiano,38,,normal,RSSSF
+2025-0026,Rio Branco-AC,Lucas Cassiano,58,,normal,RSSSF
+2025-0026,Rio Branco-AC,Bebê,53,,normal,RSSSF
+2025-0027,ADESG,Pedro Careca,51,,normal,RSSSF
+2025-0027,ADESG,João Vitor,62,,normal,RSSSF
+2025-0027,ADESG,João Vitor,67,,normal,RSSSF
+2025-0027,Galvez EC,Jeferson Júnior,23,,normal,RSSSF
+2025-0027,Galvez EC,Daniego,49,,normal,RSSSF
+2025-0028,SC Humaitá,Gabriel,56,,normal,RSSSF
+2025-0028,SC Humaitá,Aldair,58,,normal,RSSSF
+2025-0028,SC Humaitá,Aldair,64,,normal,RSSSF
+2025-0028,SC Humaitá,Yoossef,85,,normal,RSSSF
+2025-0029,Vasco da Gama-AC,Lekinho,13,,normal,RSSSF
+2025-0029,Galvez EC,Daniego,90,4,normal,RSSSF
+2025-0031,Galvez EC,Bolacha,32,,normal,RSSSF
+2025-0031,Independência,Anderson Brito,21,,normal,RSSSF
+2025-0031,Independência,Juan Douglas,30,,normal,RSSSF
+2025-0031,Independência,Bê,83,,normal,RSSSF
+2026-0001,Independência,João Bravo,31,,normal,RSSSF
+2026-0001,Independência,Israel,45,1,normal,RSSSF
+2026-0001,Santa Cruz-AC,Marquinho,6,,normal,RSSSF
+2026-0001,Santa Cruz-AC,Alex,12,,normal,RSSSF
+2026-0002,Galvez EC,Gabriel,57,,normal,RSSSF
+2026-0002,Galvez EC,Patrick Gama,62,,normal,RSSSF
+2026-0002,Galvez EC,Hiago,77,,normal,RSSSF
+2026-0002,Galvez EC,Hiago,83,,normal,RSSSF
+2026-0002,São Francisco FC-AC,Adriano,71,,normal,RSSSF
+2026-0003,Vasco da Gama-AC,Leozinho,68,,normal,RSSSF
+2026-0003,Vasco da Gama-AC,Leozinho,89,,normal,RSSSF
+2026-0003,Rio Branco-AC,Marcos Gabriel,46,,normal,RSSSF
+2026-0003,Rio Branco-AC,Marcos Gabriel,58,,normal,RSSSF
+2026-0003,Rio Branco-AC,Matheus Nego,52,,penalti,RSSSF
+2026-0004,ADESG,Eduardo,54,,normal,RSSSF
+2026-0004,SC Humaitá,Aldair,44,,normal,RSSSF
+2026-0005,SC Humaitá,Alex,34,,normal,RSSSF
+2026-0005,SC Humaitá,André Lima,65,,normal,RSSSF
+2026-0005,Santa Cruz-AC,Júlio Bezerra,27,,normal,RSSSF
+2026-0006,Galvez EC,Caíque,50,,normal,RSSSF
+2026-0006,Galvez EC,Marcos Júnior,90,9,normal,RSSSF
+2026-0007,São Francisco FC-AC,Asaf,46,,normal,RSSSF
+2026-0008,Vasco da Gama-AC,Leozinho,9,,normal,RSSSF
+2026-0008,Vasco da Gama-AC,Leozinho,70,,normal,RSSSF
+2026-0008,Vasco da Gama-AC,Derreis,58,,normal,RSSSF
+2026-0008,ADESG,Breno,41,,normal,RSSSF
+2026-0009,SC Humaitá,Coutinho,30,,normal,RSSSF
+2026-0009,SC Humaitá,Diguda,51,,normal,RSSSF
+2026-0009,SC Humaitá,André Lima,68,,normal,RSSSF
+2026-0010,Rio Branco-AC,Dheryke,17,,normal,RSSSF
+2026-0010,Rio Branco-AC,Marllon,22,,normal,RSSSF
+2026-0010,Rio Branco-AC,Marllon,30,,normal,RSSSF
+2026-0010,Rio Branco-AC,Lobinho,84,,normal,RSSSF
+2026-0010,Rio Branco-AC,Diego Pereira,85,,normal,RSSSF
+2026-0010,Rio Branco-AC,Matheus Nego,90,2,normal,RSSSF
+2026-0011,Santa Cruz-AC,JP Bardales,5,,normal,RSSSF
+2026-0012,ADESG,Polaco,7,,normal,RSSSF
+2026-0012,Galvez EC,Juan Patrocínio,53,,normal,RSSSF
+2026-0013,Rio Branco-AC,Marcos Gabriel,78,,normal,RSSSF
+2026-0013,Rio Branco-AC,Matheus Nego,87,,normal,RSSSF
+2026-0013,Independência,João Bravo,59,,normal,RSSSF
+2026-0015,ADESG,Vinicius,5,,normal,RSSSF
+2026-0015,ADESG,Eduardo,75,,normal,RSSSF
+2026-0016,Galvez EC,Bebê,86,,normal,RSSSF
+2026-0017,Vasco da Gama-AC,Leozinho,42,,normal,RSSSF
+2026-0017,Independência,Diogo Correia,8,,normal,RSSSF
+2026-0017,Independência,Caique Gomes,32,,normal,RSSSF
+2026-0017,Independência,Caique Gomes,55,,normal,RSSSF
+2026-0018,Rio Branco-AC,Negueba,30,,normal,RSSSF
+2026-0018,Rio Branco-AC,Leonardo,38,,normal,RSSSF
+2026-0019,Santa Cruz-AC,JP Bardales,3,,normal,RSSSF
+2026-0019,Santa Cruz-AC,JP Bardales,48,,normal,RSSSF
+2026-0019,Santa Cruz-AC,Marquinhos,9,,normal,RSSSF
+2026-0019,Santa Cruz-AC,Marquinhos,55,,normal,RSSSF
+2026-0019,Santa Cruz-AC,Júlio César,63,,normal,RSSSF
+2026-0020,SC Humaitá,André Lima,38,,normal,RSSSF
+2026-0021,Santa Cruz-AC,JP Bardales,40,,normal,RSSSF
+2026-0021,Santa Cruz-AC,Reina,72,,normal,RSSSF
+2026-0021,Santa Cruz-AC,Renan Souza,81,,normal,RSSSF
+2026-0022,SC Humaitá,Ewerthon Braga,8,,normal,RSSSF
+2026-0022,SC Humaitá,Ewerthon Braga,10,,normal,RSSSF
+2026-0022,SC Humaitá,Ewerthon Braga,23,,normal,RSSSF
+2026-0022,SC Humaitá,Ewerthon Braga,76,,normal,RSSSF
+2026-0022,SC Humaitá,Aldair,30,,normal,RSSSF
+2026-0022,SC Humaitá,Aldair,57,,normal,RSSSF
+2026-0022,SC Humaitá,Alexandro,55,,normal,RSSSF
+2026-0023,Galvez EC,Ricardo,14,,normal,RSSSF
+2026-0023,Galvez EC,Marcelinho Júnior,39,,normal,RSSSF
+2026-0023,Galvez EC,Marcelinho Júnior,40,,normal,RSSSF
+2026-0023,Galvez EC,Daniego,82,,normal,RSSSF
+2026-0023,Galvez EC,Luquinhas,90,2,normal,RSSSF
+2026-0023,Vasco da Gama-AC,Leozinho,58,,normal,RSSSF
+2026-0023,Vasco da Gama-AC,Jean,78,,normal,RSSSF
+2026-0024,Independência,Pitel,14,,normal,RSSSF
+2026-0024,Independência,Pitel,20,,normal,RSSSF
+2026-0025,São Francisco FC-AC,Gu,31,,normal,RSSSF
+2026-0025,São Francisco FC-AC,Chico,56,,normal,RSSSF
+2026-0025,Vasco da Gama-AC,Zoeirinha,46,,normal,RSSSF
+2026-0025,Vasco da Gama-AC,Tite,87,,normal,RSSSF
+2026-0026,Independência,Jeferson Baré,82,,normal,RSSSF
+2026-0026,Galvez EC,Diego,19,,normal,RSSSF
+2026-0026,Galvez EC,Luquinhas,75,,normal,RSSSF
+2026-0027,SC Humaitá,Aldair,18,,normal,RSSSF
+2026-0027,Rio Branco-AC,Thiago Dunha,50,,normal,RSSSF
+2026-0028,Santa Cruz-AC,Júlio César,2,,normal,RSSSF
+2026-0028,Santa Cruz-AC,Júlio César,11,,normal,RSSSF
+2026-0028,Santa Cruz-AC,Souza,7,,normal,RSSSF
+2026-0028,ADESG,Douglas,1,,normal,RSSSF
+2026-0028,ADESG,Pedro Careca,14,,normal,RSSSF
+2026-0029,Rio Branco-AC,Saulo,64,,normal,RSSSF
+2026-0029,Galvez EC,Diego Pereira,52,,normal,RSSSF
+2026-0031,Galvez EC,Marcelinho Júnior,45,1,normal,RSSSF
+2026-0031,Rio Branco-AC,Marcelo Guajará,61,,normal,RSSSF
+2026-0031,Rio Branco-AC,Matheus Nego,72,,normal,RSSSF
+2026-0032,Santa Cruz-AC,Lico,90,,normal,RSSSF
+2026-0034,Santa Cruz-AC,Marquinhos,12,,normal,RSSSF

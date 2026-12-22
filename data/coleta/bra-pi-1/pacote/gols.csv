@@ -1,0 +1,2199 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1963-0059,River-PI,Zequinha,85,,normal,RSSSF
+1963-0059,River-PI,Tassu,89,,normal,RSSSF
+1963-0059,River-PI,Waldeck,90,,normal,RSSSF
+1976-0001,Flamengo-PI,Joãozinho,60,,normal,RSSSF
+1976-0001,Flamengo-PI,Décio Costa,82,,normal,RSSSF
+1976-0001,Botafogo-PI,Xavier,76,,normal,RSSSF
+1976-0002,Piauí,Zé Luís,5,,normal,RSSSF
+1976-0002,Botafogo-PI,Ribas I,65,,normal,RSSSF
+1976-0003,Botafogo-PI,Queirós,28,,normal,RSSSF
+1976-0004,Parnaíba,Paulo César,12,,normal,RSSSF
+1976-0004,Parnaíba,Bido,60,,normal,RSSSF
+1976-0004,Parnaíba,Hélio Rocha,77,,penalti,RSSSF
+1976-0004,Fluminense-PI,César,53,,normal,RSSSF
+1976-0004,Fluminense-PI,Mota,89,,penalti,RSSSF
+1976-0005,Tiradentes-PI,Santos,48,,normal,RSSSF
+1976-0005,Tiradentes-PI,Ivã Lopes,56,,normal,RSSSF
+1976-0005,Tiradentes-PI,Derivaldo,73,,normal,RSSSF
+1976-0005,Tiradentes-PI,Jorge Costa,78,,normal,RSSSF
+1976-0005,Tiradentes-PI,Roberval,85,,normal,RSSSF
+1976-0006,Tiradentes-PI,Jorge Costa,5,,normal,RSSSF
+1976-0006,Tiradentes-PI,Jorge Costa,11,,normal,RSSSF
+1976-0006,Tiradentes-PI,Jorge Costa,30,,normal,RSSSF
+1976-0006,Tiradentes-PI,Jorge Costa,47,,normal,RSSSF
+1976-0006,Tiradentes-PI,Jorge Costa,50,,normal,RSSSF
+1976-0006,Tiradentes-PI,Santos,13,,normal,RSSSF
+1976-0006,Tiradentes-PI,Santos,57,,normal,RSSSF
+1976-0006,Tiradentes-PI,Derivaldo,65,,normal,RSSSF
+1976-0006,Tiradentes-PI,Ivã Lopes,75,,normal,RSSSF
+1976-0006,Tiradentes-PI,Ivã Lopes,80,,normal,RSSSF
+1976-0006,Tiradentes-PI,Leal,76,,normal,RSSSF
+1976-0006,Tiradentes-PI,Ubiranir,84,,normal,RSSSF
+1976-0007,Parnaíba,Paulo César,28,,normal,RSSSF
+1976-0007,Parnaíba,Paulo César,70,,normal,RSSSF
+1976-0007,Parnaíba,Hélio Rocha,78,,normal,RSSSF
+1976-0007,Parnaíba,Sousa,86,,normal,RSSSF
+1976-0007,Auto Esporte-PI,Jesus,38,,contra,RSSSF
+1976-0007,Auto Esporte-PI,Irene,21,,normal,RSSSF
+1976-0007,Auto Esporte-PI,Zé Lima,51,,normal,RSSSF
+1976-0008,Parnaíba,Sousa,44,,penalti,RSSSF
+1976-0008,Tiradentes-PI,Jorge Costa,2,,normal,RSSSF
+1976-0008,Tiradentes-PI,Jorge Costa,5,,normal,RSSSF
+1976-0008,Tiradentes-PI,Jorge Costa,12,,normal,RSSSF
+1976-0008,Tiradentes-PI,Derivaldo,60,,normal,RSSSF
+1976-0009,Fluminense-PI,César,90,,normal,RSSSF
+1976-0010,Comercial-PI,Reginaldo,74,,normal,RSSSF
+1976-0010,Piauí,Castro,5,,normal,RSSSF
+1976-0010,Piauí,Rodrigues,69,,normal,RSSSF
+1976-0011,Flamengo-PI,Bié,26,,normal,RSSSF
+1976-0011,Flamengo-PI,Israel,82,,normal,RSSSF
+1976-0011,Flamengo-PI,Joãozinho,85,,normal,RSSSF
+1976-0012,Flamengo-PI,Pilinguiça,81,,normal,RSSSF
+1976-0013,Tiradentes-PI,Sima,25,,normal,RSSSF
+1976-0013,Tiradentes-PI,Deriavaldo,60,,normal,RSSSF
+1976-0013,Tiradentes-PI,Jorge Costa,62,,normal,RSSSF
+1976-0013,Tiradentes-PI,Jorge Costa,72,,penalti,RSSSF
+1976-0013,Piauí,Pila,78,,normal,RSSSF
+1976-0015,Flamengo-PI,Décio Costa,7,,normal,RSSSF
+1976-0016,Tiradentes-PI,Oliveira,84,,normal,RSSSF
+1976-0016,Flamengo-PI,Décio Costa,78,,normal,RSSSF
+1976-0017,Flamengo-PI,Dias,63,,normal,RSSSF
+1976-0017,Flamengo-PI,Israel,71,,normal,RSSSF
+1976-0018,Piauí,Maurício,89,,normal,RSSSF
+1976-0018,Comercial-PI,Deca,16,,normal,RSSSF
+1976-0019,Flamengo-PI,Israel,40,,normal,RSSSF
+1976-0019,Flamengo-PI,Décio Costa,84,,normal,RSSSF
+1976-0019,Auto Esporte-PI,Nabor,32,,normal,RSSSF
+1976-0020,Botafogo-PI,Queirós,3,,normal,RSSSF
+1976-0020,Botafogo-PI,Queirós,57,,normal,RSSSF
+1976-0020,Botafogo-PI,Luís Carlos,8,,normal,RSSSF
+1976-0020,Botafogo-PI,Luís Carlos,12,,normal,RSSSF
+1976-0020,Botafogo-PI,Carlinhos,77,,normal,RSSSF
+1976-0021,Auto Esporte-PI,Esteves,6,,normal,RSSSF
+1976-0021,Auto Esporte-PI,Diomar,71,,normal,RSSSF
+1976-0021,Parnaíba,Neném,30,,normal,RSSSF
+1976-0022,Comercial-PI,Deca,56,,normal,RSSSF
+1976-0022,Tiradentes-PI,Roberval,26,,normal,RSSSF
+1976-0022,Tiradentes-PI,Derivaldo,36,,normal,RSSSF
+1976-0022,Tiradentes-PI,Sima,40,,normal,RSSSF
+1976-0022,Tiradentes-PI,Jorge Costa,63,,normal,RSSSF
+1976-0022,Tiradentes-PI,Jorge Costa,65,,normal,RSSSF
+1976-0022,Tiradentes-PI,Bitonho,85,,normal,RSSSF
+1976-0023,Parnaíba,Paulo César,54,,normal,RSSSF
+1976-0024,Auto Esporte-PI,Diomar,22,,normal,RSSSF
+1976-0024,Auto Esporte-PI,Diomar,69,,normal,RSSSF
+1976-0024,Auto Esporte-PI,Janjão,73,,normal,RSSSF
+1976-0024,Fluminense-PI,Mota,64,,normal,RSSSF
+1976-0025,Parnaíba,Neném,82,,normal,RSSSF
+1976-0026,Tiradentes-PI,Roberval,70,,normal,RSSSF
+1976-0026,Tiradentes-PI,Roberval,78,,normal,RSSSF
+1976-0026,Botafogo-PI,Queirós,38,,normal,RSSSF
+1976-0027,Botafogo-PI,Queirós,41,,normal,RSSSF
+1976-0027,Botafogo-PI,Luís Carlos,80,,normal,RSSSF
+1976-0027,Piauí,Batistinha,15,,normal,RSSSF
+1976-0028,Tiradentes-PI,Sima,6,,normal,RSSSF
+1976-0028,Tiradentes-PI,Sima,29,,normal,RSSSF
+1976-0028,Tiradentes-PI,Erasmo,23,,normal,RSSSF
+1976-0028,Tiradentes-PI,Jorge Costa,61,,normal,RSSSF
+1976-0028,Tiradentes-PI,Bitonho,69,,normal,RSSSF
+1976-0028,Piauí,Fernando,42,,normal,RSSSF
+1976-0029,Tiradentes-PI,Jorge Costa,16,,normal,RSSSF
+1976-0029,Tiradentes-PI,Oliveira,74,,normal,RSSSF
+1976-0030,Flamengo-PI,Bié,8,,normal,RSSSF
+1976-0030,Flamengo-PI,Bié,55,,normal,RSSSF
+1976-0030,Flamengo-PI,Israel,34,,normal,RSSSF
+1976-0030,Botafogo-PI,Luís Carlos,90,,normal,RSSSF
+1976-0032,Tiradentes-PI,Sima,59,,normal,RSSSF
+1976-0032,Flamengo-PI,Jorginho,23,,normal,RSSSF
+1976-0032,Flamengo-PI,Jorginho,90,,normal,RSSSF
+1976-0032,Flamengo-PI,Décio Costa,52,,normal,RSSSF
+1976-0032,Flamengo-PI,Dema,66,,penalti,RSSSF
+1976-0033,Parnaíba,Hélio Alelaf,20,,normal,RSSSF
+1976-0033,Piauí,Brito,35,,normal,RSSSF
+1976-0034,Parnaíba,Neném,35,,normal,RSSSF
+1976-0034,Parnaíba,Hélio Rocha,65,,normal,RSSSF
+1976-0034,Fluminense-PI,Jesus,15,,contra,RSSSF
+1976-0034,Fluminense-PI,Mário,73,,normal,RSSSF
+1976-0037,Parnaíba,Bido,20,,normal,RSSSF
+1976-0038,Tiradentes-PI,Ivã Lopes,69,,normal,RSSSF
+1976-0038,Botafogo-PI,Queirós,37,,normal,RSSSF
+1976-0039,Botafogo-PI,Bola Sete,71,,normal,RSSSF
+1976-0039,Auto Esporte-PI,Nabor,83,,normal,RSSSF
+1976-0041,Flamengo-PI,Bié,36,,normal,RSSSF
+1976-0041,Flamengo-PI,Dodô,66,,normal,RSSSF
+1976-0041,Flamengo-PI,Israel,68,,normal,RSSSF
+1976-0042,Comercial-PI,Deca,71,,normal,RSSSF
+1976-0042,Comercial-PI,Deca,76,,normal,RSSSF
+1976-0042,Comercial-PI,Luís Fernando,82,,normal,RSSSF
+1976-0042,Fluminense-PI,Antônio José,19,,normal,RSSSF
+1976-0043,Comercial-PI,Deca,8,,normal,RSSSF
+1976-0043,Comercial-PI,Reginaldo,22,,normal,RSSSF
+1976-0043,Comercial-PI,Vincentim,36,,normal,RSSSF
+1976-0043,Piauí,Batistinha,85,,normal,RSSSF
+1976-0044,Piauí,Batistinha,55,,normal,RSSSF
+1976-0044,Piauí,Batistinha,60,,normal,RSSSF
+1976-0044,Fluminense-PI,Mário,3,,normal,RSSSF
+1976-0044,Fluminense-PI,Mário,9,,penalti,RSSSF
+1976-0044,Fluminense-PI,Antônio José,85,,normal,RSSSF
+1976-0045,Flamengo-PI,Israel,20,,normal,RSSSF
+1976-0045,Flamengo-PI,Jorginho,36,,normal,RSSSF
+1976-0045,Parnaíba,Hélio Rocha,70,,normal,RSSSF
+1976-0045,Parnaíba,Neném,75,,normal,RSSSF
+1976-0045,Parnaíba,Paulo César,79,,normal,RSSSF
+1976-0046,Comercial-PI,Deca,31,,normal,RSSSF
+1976-0046,Comercial-PI,Deca,68,,normal,RSSSF
+1976-0046,Tiradentes-PI,Sima,90,,normal,RSSSF
+1976-0047,Parnaíba,Paulo César,25,,normal,RSSSF
+1976-0047,Parnaíba,Sousa,57,,penalti,RSSSF
+1976-0047,Parnaíba,Bido,61,,normal,RSSSF
+1976-0048,Comercial-PI,Ismael,21,,normal,RSSSF
+1976-0048,Comercial-PI,Luís Francisco,23,,normal,RSSSF
+1976-0048,Comercial-PI,Luís Francisco,34,,normal,RSSSF
+1976-0048,Comercial-PI,Deca,55,,normal,RSSSF
+1976-0048,Parnaíba,Bido,3,,normal,RSSSF
+1976-0048,Parnaíba,Hélio Rocha,82,,normal,RSSSF
+1976-0049,Parnaíba,Hélio Rocha,9,,normal,RSSSF
+1976-0049,Parnaíba,Paulo César,42,,normal,RSSSF
+1976-0050,Flamengo-PI,Gringo,13,,normal,RSSSF
+1976-0050,Flamengo-PI,Jorginho,25,,normal,RSSSF
+1976-0050,Comercial-PI,Deca,4,,normal,RSSSF
+1976-0051,Comercial-PI,Deca,5,,normal,RSSSF
+1976-0051,Comercial-PI,Deca,25,,normal,RSSSF
+1976-0051,Comercial-PI,Deca,33,,penalti,RSSSF
+1976-0051,Comercial-PI,Luís Francisco,7,,normal,RSSSF
+1976-0051,Comercial-PI,Vincentim,43,,normal,RSSSF
+1976-0051,Parnaíba,Paulo César,10,,normal,RSSSF
+1976-0052,Flamengo-PI,Gringo,14,,normal,RSSSF
+1976-0052,Flamengo-PI,Décio Costa,21,,normal,RSSSF
+1976-0052,Flamengo-PI,Décio Costa,53,,normal,RSSSF
+1976-0052,Flamengo-PI,Zé Roberto,90,,normal,RSSSF
+1976-0053,Botafogo-PI,Marcos,20,,normal,RSSSF
+1976-0053,Botafogo-PI,Piçarra,37,,normal,RSSSF
+1976-0053,Botafogo-PI,Bola Sete,55,,normal,RSSSF
+1976-0054,Fluminense-PI,Mota,46,,normal,RSSSF
+1976-0054,Fluminense-PI,Batista,57,,normal,RSSSF
+1976-0054,Piauí,Serginho,22,,normal,RSSSF
+1976-0054,Piauí,Castro,60,,normal,RSSSF
+1976-0054,Piauí,Gil,62,,normal,RSSSF
+1976-0055,Piauí,Batistinha,48,,normal,RSSSF
+1976-0055,Piauí,Batistinha,86,,normal,RSSSF
+1976-0055,Piauí,Gilmar,54,,penalti,RSSSF
+1976-0055,Auto Esporte-PI,Nonato,40,,contra,RSSSF
+1976-0055,Auto Esporte-PI,Sivuca,4,,normal,RSSSF
+1976-0055,Auto Esporte-PI,Nabor,63,,normal,RSSSF
+1976-0056,Botafogo-PI,Maninho,89,,normal,RSSSF
+1976-0057,Fluminense-PI,Antônio Wílson,38,,normal,RSSSF
+1976-0057,Fluminense-PI,Mário,52,,normal,RSSSF
+1976-0058,Piauí,Batistinha,58,,normal,RSSSF
+1976-0060,Flamengo-PI,Décio Costa,7,,normal,RSSSF
+1976-0060,Flamengo-PI,Jorginho,42,,normal,RSSSF
+1976-0061,Flamengo-PI,Décio Costa,63,,normal,RSSSF
+1976-0061,Flamengo-PI,Zé Roberto,70,,normal,RSSSF
+1976-0061,Flamengo-PI,Zé Roberto,86,,normal,RSSSF
+1976-0061,Flamengo-PI,Jorginho,75,,normal,RSSSF
+1976-0062,Flamengo-PI,Décio Costa,11,,normal,RSSSF
+1976-0062,Flamengo-PI,Décio Costa,50,,normal,RSSSF
+1976-0062,Flamengo-PI,Jorginho,55,,normal,RSSSF
+1976-0063,Flamengo-PI,Israel,40,,normal,RSSSF
+1976-0063,Flamengo-PI,Décio Costa,50,,normal,RSSSF
+1976-0063,Parnaíba,Dema,69,,contra,RSSSF
+1976-0064,Flamengo-PI,Gringo,40,,penalti,RSSSF
+1976-0064,Parnaíba,Hélio Rocha,36,,normal,RSSSF
+1988-0006,Piauí,May,22,,normal,RSSSF
+1988-0006,Tiradentes-PI,victory awarded to Paissandu;May,22,,normal,RSSSF
+1988-0013,Parnaíba,May,21,,normal,RSSSF
+1988-0013,Paysandu-PI,victory awarded to Flamengo,,,normal,RSSSF
+2002-0001,Parnaíba,Marreca,,,normal,RSSSF
+2002-0001,Parnaíba,Marreca,,,normal,RSSSF
+2002-0001,Parnaíba,Totonho,,,normal,RSSSF
+2002-0001,Parnaíba,Luciano,,,normal,RSSSF
+2002-0001,Comercial-PI,Piau,,,normal,RSSSF
+2002-0001,Comercial-PI,Piau,,,normal,RSSSF
+2002-0002,Caiçara,Antônio Carlos,,,normal,RSSSF
+2002-0002,Flamengo-PI,Garrinchinha/PEN,,,normal,RSSSF
+2002-0002,Flamengo-PI,Edgar,,,normal,RSSSF
+2002-0002,Flamengo-PI,Fábio Júnior,,,normal,RSSSF
+2002-0002,Flamengo-PI,Fábio Júnior,,,normal,RSSSF
+2002-0002,Flamengo-PI,Ribamar,,,normal,RSSSF
+2002-0003,Picos,Marquinhos,,,normal,RSSSF
+2002-0004,Piauí,Washington,,,normal,RSSSF
+2002-0004,Piauí,Washington,,,normal,RSSSF
+2002-0004,Piauí,Ínha,,,normal,RSSSF
+2002-0004,Piauí,Zé Ribas,,,normal,RSSSF
+2002-0004,4 de Julho,Nando/PEN,,,normal,RSSSF
+2002-0005,River-PI,Alcimar,,,normal,RSSSF
+2002-0005,Oeiras AC,Osmarildo,,,normal,RSSSF
+2002-0005,Oeiras AC,Dero,,,normal,RSSSF
+2002-0006,Flamengo-PI,Edgar,,,normal,RSSSF
+2002-0006,Flamengo-PI,Ediglêy,,,normal,RSSSF
+2002-0006,Flamengo-PI,Fábio Júnior,,,normal,RSSSF
+2002-0007,4 de Julho,Pretinho,,,normal,RSSSF
+2002-0007,4 de Julho,Nando,,,normal,RSSSF
+2002-0007,4 de Julho,Jesel,,,normal,RSSSF
+2002-0007,4 de Julho,Gelinho,,,normal,RSSSF
+2002-0007,Caiçara,Deri,,,normal,RSSSF
+2002-0007,Caiçara,Antônio Carlos,,,normal,RSSSF
+2002-0008,Picos,Jacó,,,normal,RSSSF
+2002-0008,Picos,Jacó,,,normal,RSSSF
+2002-0008,Piauí,Oclésio,,,normal,RSSSF
+2002-0009,Oeiras AC,Flávio,,,normal,RSSSF
+2002-0009,Corisabbá,Tibério,,,normal,RSSSF
+2002-0010,Comercial-PI,Edson,,,normal,RSSSF
+2002-0010,River-PI,Gerônimo,,,normal,RSSSF
+2002-0010,River-PI,Mairan,,,normal,RSSSF
+2002-0011,Parnaíba,Everaldo,,,normal,RSSSF
+2002-0011,4 de Julho,Nando,,,normal,RSSSF
+2002-0013,Piauí,Zé Ribas,,,normal,RSSSF
+2002-0013,Piauí,Ínha/PEN,,,normal,RSSSF
+2002-0013,Piauí,Luiz Henrique,,,normal,RSSSF
+2002-0013,Flamengo-PI,Vaguinho,,,normal,RSSSF
+2002-0014,Caiçara,Antônio Carlos,,,normal,RSSSF
+2002-0015,River-PI,Mairan,,,normal,RSSSF
+2002-0016,Oeiras AC,Dero,,,normal,RSSSF
+2002-0016,Oeiras AC,Bone,,,normal,RSSSF
+2002-0016,Picos,Roberval/OG,,,normal,RSSSF
+2002-0017,Comercial-PI,Berimbau,,,normal,RSSSF
+2002-0017,Comercial-PI,Piau,,,normal,RSSSF
+2002-0017,Corisabbá,Ferrim,,,normal,RSSSF
+2002-0018,Piauí,Washington,,,normal,RSSSF
+2002-0018,Parnaíba,Toni,,,normal,RSSSF
+2002-0019,4 de Julho,Nando,,,normal,RSSSF
+2002-0019,4 de Julho,Nando,,,normal,RSSSF
+2002-0019,4 de Julho,André Oliveira,,,normal,RSSSF
+2002-0019,Flamengo-PI,Fábio Júnior,,,normal,RSSSF
+2002-0019,Flamengo-PI,Garrinchinha,,,normal,RSSSF
+2002-0019,Flamengo-PI,Acélio,,,normal,RSSSF
+2002-0020,River-PI,Beto,,,normal,RSSSF
+2002-0020,River-PI,Beto,,,normal,RSSSF
+2002-0020,River-PI,Beto,,,normal,RSSSF
+2002-0020,River-PI,Mairan,,,normal,RSSSF
+2002-0021,4 de Julho,Gelinho,,,normal,RSSSF
+2002-0023,Caiçara,Inaldo,,,normal,RSSSF
+2002-0023,Comercial-PI,Edvan,,,normal,RSSSF
+2002-0024,Flamengo-PI,Fábio Júnior,,,normal,RSSSF
+2002-0024,Flamengo-PI,Bambam,,,normal,RSSSF
+2002-0024,Flamengo-PI,Bambam,,,normal,RSSSF
+2002-0024,Oeiras AC,Fernando,,,normal,RSSSF
+2002-0024,Oeiras AC,Dero,,,normal,RSSSF
+2002-0026,Caiçara,Buziga,,,normal,RSSSF
+2002-0026,Caiçara,Deri,,,normal,RSSSF
+2002-0026,Piauí,Luís Henrique,,,normal,RSSSF
+2002-0026,Piauí,Luís Henrique,,,normal,RSSSF
+2002-0026,Piauí,Zé Ribas,,,normal,RSSSF
+2002-0026,Piauí,Washington,,,normal,RSSSF
+2002-0027,Parnaíba,Luciano,,,normal,RSSSF
+2002-0027,Parnaíba,Luciano,,,normal,RSSSF
+2002-0027,Parnaíba,Marreca,,,normal,RSSSF
+2002-0027,Parnaíba,Totonho,,,normal,RSSSF
+2002-0027,Corisabbá,Paulinho,,,normal,RSSSF
+2002-0027,Corisabbá,Jorginho,,,normal,RSSSF
+2002-0028,4 de Julho,Pretinho,,,normal,RSSSF
+2002-0029,Flamengo-PI,Garrinchinha,,,normal,RSSSF
+2002-0029,Flamengo-PI,Ediglêy,,,normal,RSSSF
+2002-0029,Flamengo-PI,Niel,,,normal,RSSSF
+2002-0030,Picos,Sérgio Luís,,,normal,RSSSF
+2002-0030,Picos,Sérgio Luís,,,normal,RSSSF
+2002-0030,River-PI,Esquerdinha,,,normal,RSSSF
+2002-0031,Picos,Pedrinho,,,normal,RSSSF
+2002-0031,Picos,Pedrinho,,,normal,RSSSF
+2002-0031,Comercial-PI,Edson,,,normal,RSSSF
+2002-0031,Comercial-PI,Goiano,,,normal,RSSSF
+2002-0032,Corisabbá,Walberto,,,normal,RSSSF
+2002-0032,Corisabbá,Walberto,,,normal,RSSSF
+2002-0032,Flamengo-PI,Fábio Júnior,,,normal,RSSSF
+2002-0032,Flamengo-PI,Garrinchinha,,,normal,RSSSF
+2002-0033,Oeiras AC,Bone,,,normal,RSSSF
+2002-0033,Piauí,Silvan,,,normal,RSSSF
+2002-0034,Caiçara,Buziga,,,normal,RSSSF
+2002-0034,Caiçara,Buziga,,,normal,RSSSF
+2002-0034,Caiçara,Joãozinho,,,normal,RSSSF
+2002-0034,Parnaíba,Jean,,,normal,RSSSF
+2002-0039,River-PI,Tupan,,,normal,RSSSF
+2002-0040,River-PI,Beto,,,normal,RSSSF
+2002-0041,Piauí,José Ribas,,,normal,RSSSF
+2002-0042,4 de Julho,Nando,,,normal,RSSSF
+2002-0042,4 de Julho,Nando,,,normal,RSSSF
+2002-0042,4 de Julho,Gelinho,,,normal,RSSSF
+2002-0042,4 de Julho,André Oliveira,,,normal,RSSSF
+2002-0042,4 de Julho,Basílio,,,normal,RSSSF
+2002-0042,Comercial-PI,Piau,,,normal,RSSSF
+2002-0043,Picos,Sérgio Luís,,,normal,RSSSF
+2002-0043,Picos,Choro,,,normal,RSSSF
+2002-0043,Flamengo-PI,Edgar,,,normal,RSSSF
+2002-0043,Flamengo-PI,Joniel,,,normal,RSSSF
+2002-0044,Oeiras AC,Fernando,,,normal,RSSSF
+2002-0044,Oeiras AC,Agnaldo,,,normal,RSSSF
+2002-0044,Caiçara,Joãozinho,,,normal,RSSSF
+2002-0045,Parnaíba,Deuzinho,,,normal,RSSSF
+2002-0045,Parnaíba,Marreco,,,normal,RSSSF
+2002-0045,River-PI,Mairan,,,normal,RSSSF
+2002-0045,River-PI,Lira,,,normal,RSSSF
+2002-0046,Piauí,Inha,,,normal,RSSSF
+2002-0046,Flamengo-PI,Niel,,,normal,RSSSF
+2002-0046,Flamengo-PI,Bambam,,,normal,RSSSF
+2002-0047,4 de Julho,Nando/PEN,,,normal,RSSSF
+2002-0047,River-PI,Lira,,,normal,RSSSF
+2002-0047,River-PI,Esquerdinha/PEN,,,normal,RSSSF
+2002-0049,Flamengo-PI,Jó,,,normal,RSSSF
+2002-0050,Picos,Osmarildo,,,normal,RSSSF
+2002-0050,Oeiras AC,Bone,,,normal,RSSSF
+2002-0051,4 de Julho,Nando,,,normal,RSSSF
+2002-0051,4 de Julho,Pretinho,,,normal,RSSSF
+2002-0051,River-PI,Flavinho,,,normal,RSSSF
+2002-0052,Piauí,Oclésio,,,normal,RSSSF
+2002-0053,River-PI,Esquerdinha,,,normal,RSSSF
+2002-0053,Piauí,Zezé,,,normal,RSSSF
+2002-0053,Piauí,Dudu,,,normal,RSSSF
+2002-0054,Oeiras AC,Osmarildo,,,normal,RSSSF
+2002-0056,Flamengo-PI,Bambam,,,normal,RSSSF
+2002-0056,Flamengo-PI,Bambam,,,normal,RSSSF
+2002-0056,Flamengo-PI,Joniel,,,normal,RSSSF
+2002-0056,Picos,Lima,,,normal,RSSSF
+2002-0058,Piauí,Inha,,,normal,RSSSF
+2002-0059,River-PI,Beto,,,normal,RSSSF
+2002-0059,River-PI,Wagner,,,normal,RSSSF
+2002-0059,Picos,Sílvio,,,normal,RSSSF
+2002-0061,4 de Julho,Valdo,,,normal,RSSSF
+2002-0061,Flamengo-PI,Bambam,,,normal,RSSSF
+2002-0061,Flamengo-PI,Fábio Júnior,,,normal,RSSSF
+2002-0062,River-PI,Fábio Magrão,,,normal,RSSSF
+2002-0062,Flamengo-PI,Garrinchinha,,,normal,RSSSF
+2002-0065,Oeiras AC,Dero,,,normal,RSSSF
+2002-0066,River-PI,Wagner,,,normal,RSSSF
+2002-0066,River-PI,Wagner,,,normal,RSSSF
+2002-0067,Oeiras AC,Dero,,,normal,RSSSF
+2002-0067,River-PI,Wagner,,,normal,RSSSF
+2002-0069,River-PI,Alcimar,,,normal,RSSSF
+2002-0069,Flamengo-PI,Ribamar,,,normal,RSSSF
+2002-0069,Flamengo-PI,Garrinchinha,,,normal,RSSSF
+2002-0069,Flamengo-PI,Joniel,,,normal,RSSSF
+2002-0070,Flamengo-PI,Fábio Júnior,15,,normal,RSSSF
+2002-0070,Flamengo-PI,Niel,73,,normal,RSSSF
+2002-0070,River-PI,Fábio Magrão,28,,normal,RSSSF
+2002-0070,River-PI,Robson,46,,normal,RSSSF
+2002-0070,River-PI,Esquerdinha,76,,normal,RSSSF
+2002-0071,River-PI,Esquerdinha,115,,normal,RSSSF
+2003-0001,Caiçara,Zé Ribas,,,penalti,RSSSF
+2003-0001,Caiçara,Piaba,90,,normal,RSSSF
+2003-0002,Piauí,Neném,82,,normal,RSSSF
+2003-0003,Flamengo-PI,Henrique,16,,normal,RSSSF
+2003-0003,Flamengo-PI,Jó,44,,normal,RSSSF
+2003-0003,Picos,Ieiê,30,,normal,RSSSF
+2003-0004,Parnaíba,Laênio,,,normal,RSSSF
+2003-0005,Oeiras AC,Sóstenes,,,normal,RSSSF
+2003-0006,Parnaíba,Marreco,68,,normal,RSSSF
+2003-0006,Parnaíba,Laênio,82,,normal,RSSSF
+2003-0007,Oeiras AC,Astengo,45,,normal,RSSSF
+2003-0007,Oeiras AC,Astengo,66,,normal,RSSSF
+2003-0007,Flamengo-PI,Sílvio,12,,normal,RSSSF
+2003-0007,Flamengo-PI,Henrique,33,,normal,RSSSF
+2003-0007,Flamengo-PI,Niel,92,,normal,RSSSF
+2003-0008,River-PI,Maradona,82,,normal,RSSSF
+2003-0009,Picos,Sérgio Luís,,,normal,RSSSF
+2003-0009,Piauí,Antônio Carlos,,,normal,RSSSF
+2003-0009,Piauí,Neném,,,normal,RSSSF
+2003-0010,Flamengo-PI,Sílvio,,,normal,RSSSF
+2003-0010,Flamengo-PI,Sílvio,,,normal,RSSSF
+2003-0010,Flamengo-PI,Sílvio,,,normal,RSSSF
+2003-0011,Comercial-PI,Piau,,,normal,RSSSF
+2003-0011,Comercial-PI,Berimbau,,,normal,RSSSF
+2003-0011,Comercial-PI,Pery,,,normal,RSSSF
+2003-0011,River-PI,Maradona,,,normal,RSSSF
+2003-0011,River-PI,Horácio,,,normal,RSSSF
+2003-0011,River-PI,Gildázio,,,normal,RSSSF
+2003-0015,4 de Julho,Pretinho,,,normal,RSSSF
+2003-0015,4 de Julho,Nando,,,normal,RSSSF
+2003-0015,4 de Julho,Dacha,,,normal,RSSSF
+2003-0015,4 de Julho,Lira,,,normal,RSSSF
+2003-0015,Comercial-PI,Mário,,,normal,RSSSF
+2003-0015,Comercial-PI,Mário,,,normal,RSSSF
+2003-0017,River-PI,Mairan,62,,normal,RSSSF
+2003-0017,River-PI,Flávio Baiano,92,,normal,RSSSF
+2003-0017,Oeiras AC,Wagner,18,,normal,RSSSF
+2003-0018,Comercial-PI,Perivaldo,,,normal,RSSSF
+2003-0019,Parnaíba,Marreco,,,normal,RSSSF
+2003-0019,Parnaíba,Laênio,,,normal,RSSSF
+2003-0019,Flamengo-PI,Sílvio/PEN,,,normal,RSSSF
+2003-0019,Flamengo-PI,Inha,,,normal,RSSSF
+2003-0019,Flamengo-PI,Henrique,,,normal,RSSSF
+2003-0020,Caiçara,Júnior Baliza,,,normal,RSSSF
+2003-0020,Caiçara,Zé Ribas,,,normal,RSSSF
+2003-0021,Oeiras AC,Wagner,,,normal,RSSSF
+2003-0021,Oeiras AC,Alcimar,,,normal,RSSSF
+2003-0021,Caiçara,Marcos,,,normal,RSSSF
+2003-0022,Corisabbá,Heldinho,,,normal,RSSSF
+2003-0022,River-PI,Maradona,,,normal,RSSSF
+2003-0022,River-PI,Maradona,,,normal,RSSSF
+2003-0022,River-PI,Maradona,,,normal,RSSSF
+2003-0023,Parnaíba,Eridon,,,normal,RSSSF
+2003-0023,Parnaíba,Cipó,,,normal,RSSSF
+2003-0023,Comercial-PI,Mário,,,normal,RSSSF
+2003-0024,Picos,Iêiê,,,normal,RSSSF
+2003-0024,Picos,Aldo,,,normal,RSSSF
+2003-0025,Corisabbá,Helder,,,normal,RSSSF
+2003-0025,Caiçara,Cleurésio,,,normal,RSSSF
+2003-0027,River-PI,Flávio Baiano,33,,normal,RSSSF
+2003-0027,River-PI,Maradona/PEN,85,,normal,RSSSF
+2003-0027,Flamengo-PI,Inha,10,,normal,RSSSF
+2003-0027,Flamengo-PI,Sílvio,62,,normal,RSSSF
+2003-0028,Comercial-PI,Marcelo,,,normal,RSSSF
+2003-0028,Comercial-PI,Marcelo,,,normal,RSSSF
+2003-0028,Comercial-PI,Marcelo,,,normal,RSSSF
+2003-0028,Comercial-PI,Marcelo,,,normal,RSSSF
+2003-0028,Oeiras AC,?,,,normal,RSSSF
+2003-0030,Picos,Gercivan,,,normal,RSSSF
+2003-0030,Corisabbá,Osório,,,normal,RSSSF
+2003-0031,Flamengo-PI,Sílvio,2,,normal,RSSSF
+2003-0031,Flamengo-PI,Eliomar,30,,normal,RSSSF
+2003-0031,Piauí,Neném,57,,normal,RSSSF
+2003-0032,River-PI,Maradona,67,,normal,RSSSF
+2003-0032,Caiçara,Brinquedo,76,,normal,RSSSF
+2003-0033,Flamengo-PI,Sílvio,,,normal,RSSSF
+2003-0034,Piauí,Bugica,63,,normal,RSSSF
+2003-0034,Piauí,Oclésio,74,,normal,RSSSF
+2003-0034,Parnaíba,Dâmison,30,,normal,RSSSF
+2003-0035,Oeiras AC,Beto,,,normal,RSSSF
+2003-0035,Oeiras AC,Alcimar,,,normal,RSSSF
+2003-0035,Oeiras AC,Alcimar,,,normal,RSSSF
+2003-0037,Caiçara,Piaba,,,normal,RSSSF
+2003-0037,Caiçara,Piaba,,,normal,RSSSF
+2003-0038,River-PI,Maradona,,,normal,RSSSF
+2003-0038,River-PI,Edilson,,,normal,RSSSF
+2003-0038,River-PI,Tasso,,,normal,RSSSF
+2003-0047,Comercial-PI,Maurício,1,,normal,RSSSF
+2003-0047,Comercial-PI,Pio,59,,normal,RSSSF
+2003-0047,Flamengo-PI,Sílvio,5,,penalti,RSSSF
+2003-0048,Piauí,Oclésio,90,3,normal,RSSSF
+2003-0048,River-PI,Maradona,,,normal,RSSSF
+2003-0049,Flamengo-PI,Henrique,,,normal,RSSSF
+2003-0049,Flamengo-PI,Henrique,,,normal,RSSSF
+2003-0049,Flamengo-PI,Henrique,,,normal,RSSSF
+2003-0049,Flamengo-PI,Joniel,,,normal,RSSSF
+2003-0049,Comercial-PI,Mota/OG,,,normal,RSSSF
+2003-0050,River-PI,Gildásio,,,normal,RSSSF
+2003-0050,River-PI,Ivair,,,normal,RSSSF
+2003-0050,River-PI,Maradona,,,normal,RSSSF
+2003-0050,River-PI,Flávio Baiano,,,normal,RSSSF
+2003-0050,Piauí,Neném,,,normal,RSSSF
+2003-0050,Piauí,Marcelo/PEN,,,normal,RSSSF
+2003-0050,Piauí,Oclésio,,,normal,RSSSF
+2003-0051,Flamengo-PI,Ivair,46,,contra,RSSSF
+2003-0052,Flamengo-PI,Eliomar,74,,normal,RSSSF
+2003-0052,Flamengo-PI,Mardônio,77,,normal,RSSSF
+2003-0052,River-PI,Maradona,76,,normal,RSSSF
+2003-0053,River-PI,Robson Carioca,,,normal,RSSSF
+2003-0053,River-PI,Maradona/PEN,,,normal,RSSSF
+2003-0053,River-PI,Jessuí,,,normal,RSSSF
+2003-0053,Caiçara,Paulinho,,,normal,RSSSF
+2003-0054,Parnaíba,Gil Bala,,,normal,RSSSF
+2003-0055,Flamengo-PI,Biro-Biro,,,normal,RSSSF
+2003-0055,Flamengo-PI,Henrique,,,normal,RSSSF
+2003-0055,Flamengo-PI,Mauricio/OG,,,normal,RSSSF
+2003-0055,Comercial-PI,Berimbau/PEN,,,normal,RSSSF
+2003-0057,Piauí,Marcelo,,,normal,RSSSF
+2003-0057,Piauí,Antônio Carlos,,,normal,RSSSF
+2003-0057,Flamengo-PI,Sílvio,,,normal,RSSSF
+2003-0059,Parnaíba,Gil Bala,18,,normal,RSSSF
+2003-0060,Piauí,Oclésio,,,normal,RSSSF
+2003-0060,Piauí,Antônio Carlos,,,normal,RSSSF
+2003-0060,Comercial-PI,Perivaldo,,,normal,RSSSF
+2003-0060,Comercial-PI,Piau,,,normal,RSSSF
+2003-0062,Parnaíba,Gil Bala,,,normal,RSSSF
+2003-0063,Comercial-PI,Perivaldo,,,normal,RSSSF
+2003-0063,Caiçara,Piaba,,,normal,RSSSF
+2003-0064,River-PI,Ari,,,normal,RSSSF
+2003-0064,River-PI,Bispo,,,normal,RSSSF
+2003-0064,River-PI,Tarso,,,normal,RSSSF
+2003-0066,Comercial-PI,Maurício,,,normal,RSSSF
+2003-0066,Parnaíba,Marreco,,,normal,RSSSF
+2003-0066,Parnaíba,Gil Bala,,,normal,RSSSF
+2003-0066,Parnaíba,Gil Bala,,,normal,RSSSF
+2003-0067,River-PI,Ditinho,30,,normal,RSSSF
+2003-0067,River-PI,Maradona,85,,normal,RSSSF
+2003-0067,Flamengo-PI,Henrique,10,,normal,RSSSF
+2003-0068,Piauí,Marcelo,52,,normal,RSSSF
+2003-0068,River-PI,Bispo,18,,normal,RSSSF
+2003-0068,River-PI,Tasso,23,,normal,RSSSF
+2003-0068,River-PI,Robson,28,,normal,RSSSF
+2003-0069,Caiçara,Jacinto,,,normal,RSSSF
+2003-0069,Caiçara,Júnior Baliza,,,normal,RSSSF
+2003-0069,Comercial-PI,Berimbau,,,normal,RSSSF
+2003-0069,Comercial-PI,Jorge,,,normal,RSSSF
+2003-0070,Flamengo-PI,Henrique,,,normal,RSSSF
+2003-0070,Flamengo-PI,Sílvio,,,normal,RSSSF
+2003-0070,Parnaíba,Totonho,,,normal,RSSSF
+2003-0070,Parnaíba,Marreco/PEN,,,normal,RSSSF
+2003-0071,Parnaíba,Danilo,,,normal,RSSSF
+2003-0073,River-PI,Ditinho,,,normal,RSSSF
+2003-0073,River-PI,Bispo,,,normal,RSSSF
+2003-0073,River-PI,Bispo,,,normal,RSSSF
+2003-0073,River-PI,Bispo,,,normal,RSSSF
+2003-0073,River-PI,Maradona,,,normal,RSSSF
+2003-0073,River-PI,Robson Carioca,,,normal,RSSSF
+2003-0073,Comercial-PI,Jorge,,,normal,RSSSF
+2003-0073,Comercial-PI,Perivaldo,,,normal,RSSSF
+2003-0074,Parnaíba,Cipó,,,normal,RSSSF
+2003-0074,Parnaíba,Cipó,,,normal,RSSSF
+2003-0074,Parnaíba,Totonho,,,normal,RSSSF
+2003-0074,Caiçara,Silvan,,,normal,RSSSF
+2003-0075,Comercial-PI,Perivaldo,,,normal,RSSSF
+2003-0075,Comercial-PI,Berimbau,,,normal,RSSSF
+2003-0075,Comercial-PI,Rincon,,,normal,RSSSF
+2003-0075,Piauí,Marcelo,,,normal,RSSSF
+2003-0076,Flamengo-PI,Henrique,,,normal,RSSSF
+2003-0076,Flamengo-PI,Henrique,,,normal,RSSSF
+2003-0076,Flamengo-PI,Sílvio,,,normal,RSSSF
+2003-0076,River-PI,Maradona,,,normal,RSSSF
+2003-0077,Flamengo-PI,Sílivio,,,normal,RSSSF
+2003-0077,Flamengo-PI,Sílivio,,,normal,RSSSF
+2003-0077,Flamengo-PI,Sílivio,,,normal,RSSSF
+2003-0078,Piauí,Neném,,,normal,RSSSF
+2003-0078,Caiçara,Jacinto,,,normal,RSSSF
+2003-0078,Caiçara,Jacinto,,,normal,RSSSF
+2003-0079,River-PI,Maradona,,,normal,RSSSF
+2003-0079,River-PI,Maradona,,,normal,RSSSF
+2003-0080,Caiçara,Jacinto,,,normal,RSSSF
+2003-0080,Caiçara,Marcos,,,normal,RSSSF
+2003-0080,Caiçara,Piaba,,,normal,RSSSF
+2003-0080,River-PI,Maradona,,,normal,RSSSF
+2003-0080,River-PI,Ari,,,normal,RSSSF
+2003-0081,Parnaíba,Danilo,,,normal,RSSSF
+2003-0081,Parnaíba,Robert,,,normal,RSSSF
+2003-0081,Parnaíba,Marreco,,,normal,RSSSF
+2003-0081,Comercial-PI,Canindé,,,normal,RSSSF
+2003-0082,Flamengo-PI,Serginho,,,normal,RSSSF
+2003-0082,Flamengo-PI,Tiago,,,normal,RSSSF
+2003-0083,Caiçara,Carlão,70,,normal,RSSSF
+2003-0084,Flamengo-PI,Luciano,,,normal,RSSSF
+2003-0084,Flamengo-PI,Sílvio,,,normal,RSSSF
+2003-0085,Parnaíba,Gilson Maratá,,,normal,RSSSF
+2003-0085,Parnaíba,Totonho,,,normal,RSSSF
+2003-0085,Parnaíba,Pucha,,,normal,RSSSF
+2003-0085,Parnaíba,Gil Bala,,,penalti,RSSSF
+2003-0086,River-PI,Maradona,7,,penalti,RSSSF
+2003-0086,River-PI,Maradona,24,,normal,RSSSF
+2003-0086,River-PI,?,,,normal,RSSSF
+2003-0086,Flamengo-PI,Eliomar,9,,normal,RSSSF
+2003-0086,Flamengo-PI,Sílvio,23,,normal,RSSSF
+2003-0086,Flamengo-PI,Sílvio,55,,normal,RSSSF
+2003-0087,Flamengo-PI,Henrique,,,normal,RSSSF
+2003-0088,Parnaíba,Cipó,65,,normal,RSSSF
+2003-0088,Parnaíba,Danilo,77,,normal,RSSSF
+2003-0089,Flamengo-PI,Niel,36,,normal,RSSSF
+2003-0089,Parnaíba,Jamesson,39,,normal,RSSSF
+2003-0090,Flamengo-PI,Bambam,90,1,normal,RSSSF
+2003-0090,Parnaíba,Gilson Maratá,23,,penalti,RSSSF
+2003-0091,Flamengo-PI,Henrique,3,,normal,RSSSF
+2003-0091,Flamengo-PI,Henrique,51,,normal,RSSSF
+2003-0091,Flamengo-PI,Luciano,26,,normal,RSSSF
+2003-0091,Flamengo-PI,Eliomar,40,,normal,RSSSF
+2003-0091,Parnaíba,Gilson Maratá,60,,normal,RSSSF
+2003-0091,Parnaíba,Cipó,71,,normal,RSSSF
+2004-0001,Comercial-PI,Ailton,,,normal,RSSSF
+2004-0001,Parnaíba,Rocha,,,normal,RSSSF
+2004-0001,Parnaíba,Cipó,,,normal,RSSSF
+2004-0003,Flamengo-PI,Serginho,,,normal,RSSSF
+2004-0003,Piauí,Marcos,73,,normal,RSSSF
+2004-0004,Oeiras AC,Paulinho,57,,normal,RSSSF
+2004-0004,River-PI,Ivair,35,,normal,RSSSF
+2004-0004,River-PI,Anderson,51,,normal,RSSSF
+2004-0005,Comercial-PI,?,,,normal,RSSSF
+2004-0005,Flamengo-PI,Serginho,,,normal,RSSSF
+2004-0006,Caiçara,Jean,,,normal,RSSSF
+2004-0007,4 de Julho,Batata,,,normal,RSSSF
+2004-0007,Parnaíba,Roger,,,normal,RSSSF
+2004-0007,Parnaíba,Roger,,,normal,RSSSF
+2004-0008,Piauí,Marcelo,,,normal,RSSSF
+2004-0008,Piauí,Marcelo,,,normal,RSSSF
+2004-0008,Piauí,Veloso,,,penalti,RSSSF
+2004-0008,Oeiras AC,Paulinho,,,normal,RSSSF
+2004-0009,Caiçara,Peba,,,normal,RSSSF
+2004-0009,Caiçara,Mancuso,,,normal,RSSSF
+2004-0009,Comercial-PI,Chapadinha,,,normal,RSSSF
+2004-0009,Comercial-PI,Chapadinha,,,normal,RSSSF
+2004-0010,River-PI,Wagner,,,normal,RSSSF
+2004-0010,River-PI,Silvio,,,normal,RSSSF
+2004-0010,River-PI,Tasso,,,normal,RSSSF
+2004-0010,River-PI,Júnior Paulista,,,normal,RSSSF
+2004-0010,4 de Julho,Vanvan,,,normal,RSSSF
+2004-0010,4 de Julho,Pretinho,,,normal,RSSSF
+2004-0011,Parnaíba,Franciélio,,,normal,RSSSF
+2004-0011,Piauí,Zé Rodrigues,,,normal,RSSSF
+2004-0011,Piauí,Ricardo,,,normal,RSSSF
+2004-0011,Piauí,Oclésio,,,normal,RSSSF
+2004-0012,Oeiras AC,Alex,,,normal,RSSSF
+2004-0012,Flamengo-PI,Ivan,,,normal,RSSSF
+2004-0014,Parnaíba,Marcelão,4,,normal,RSSSF
+2004-0014,River-PI,Maradona,,,normal,RSSSF
+2004-0014,River-PI,Wagner,80,,normal,RSSSF
+2004-0017,4 de Julho,Marcos Roberto,,,normal,RSSSF
+2004-0017,4 de Julho,Marcos Roberto,,,normal,RSSSF
+2004-0017,4 de Julho,Lira,,,normal,RSSSF
+2004-0017,Comercial-PI,Cipó,,,normal,RSSSF
+2004-0018,Caiçara,Jean,,,normal,RSSSF
+2004-0018,Oeiras AC,Paulinho,,,normal,RSSSF
+2004-0019,Flamengo-PI,Joniel,,,normal,RSSSF
+2004-0019,Flamengo-PI,Joniel,,,normal,RSSSF
+2004-0019,Flamengo-PI,Joniel,,,normal,RSSSF
+2004-0019,Flamengo-PI,Niel,,,normal,RSSSF
+2004-0019,Flamengo-PI,Ivan,,,normal,RSSSF
+2004-0019,Parnaíba,Erivan,,,normal,RSSSF
+2004-0019,Parnaíba,Cipó,,,normal,RSSSF
+2004-0019,Parnaíba,Marreco,,,normal,RSSSF
+2004-0019,Parnaíba,Eridon,,,normal,RSSSF
+2004-0020,River-PI,Maradona,,,normal,RSSSF
+2004-0020,Piauí,Antonio Carlos,,,normal,RSSSF
+2004-0021,Comercial-PI,Ivanzinho,,,normal,RSSSF
+2004-0021,Comercial-PI,Elder,,,normal,RSSSF
+2004-0021,Piauí,Demetrius,,,normal,RSSSF
+2004-0022,Parnaíba,Cleiton,,,normal,RSSSF
+2004-0022,Parnaíba,Marreco,,,normal,RSSSF
+2004-0022,Caiçara,Piau,,,normal,RSSSF
+2004-0023,Oeiras AC,Paulinho,,,normal,RSSSF
+2004-0023,4 de Julho,Alex,,,normal,RSSSF
+2004-0023,4 de Julho,Dacha,,,normal,RSSSF
+2004-0024,River-PI,Wagner,,,normal,RSSSF
+2004-0024,Flamengo-PI,Max,,,normal,RSSSF
+2004-0024,Flamengo-PI,Max,,,normal,RSSSF
+2004-0025,River-PI,Silvio,,,normal,RSSSF
+2004-0025,River-PI,Silvio,,,normal,RSSSF
+2004-0025,River-PI,Wagner,,,normal,RSSSF
+2004-0025,River-PI,Wagner,,,normal,RSSSF
+2004-0025,River-PI,Pará,,,normal,RSSSF
+2004-0025,River-PI,Júnior Paulista,,,normal,RSSSF
+2004-0025,Comercial-PI,Maurício,,,normal,RSSSF
+2004-0026,4 de Julho,Pretinho,,,normal,RSSSF
+2004-0027,Parnaíba,Marreco,,,normal,RSSSF
+2004-0028,Caiçara,Joelson,,,normal,RSSSF
+2004-0028,Caiçara,Brinquedo,,,normal,RSSSF
+2004-0028,Piauí,Oclésio,,,normal,RSSSF
+2004-0028,Piauí,Zé Rodrigues,,,normal,RSSSF
+2004-0035,River-PI,Ivair,,,normal,RSSSF
+2004-0036,Parnaíba,Gleyson,90,1,normal,RSSSF
+2004-0037,Oeiras AC,Robson,,,normal,RSSSF
+2004-0037,Oeiras AC,Paulinho,,,normal,RSSSF
+2004-0037,Oeiras AC,Wanderley,,,normal,RSSSF
+2004-0037,Oeiras AC,Gerailton,,,normal,RSSSF
+2004-0037,Piauí,Veloso,,,normal,RSSSF
+2004-0037,Piauí,Antonio Carlos,,,normal,RSSSF
+2004-0037,Piauí,Ivanildo,,,normal,RSSSF
+2004-0038,Flamengo-PI,Joniel,,,normal,RSSSF
+2004-0038,4 de Julho,Polozi,,,normal,RSSSF
+2004-0038,4 de Julho,Pretinho,,,normal,RSSSF
+2004-0039,Parnaíba,Eridon,38,,normal,RSSSF
+2004-0040,Flamengo-PI,Ivan,,,normal,RSSSF
+2004-0040,Flamengo-PI,Ivan,,,normal,RSSSF
+2004-0040,Flamengo-PI,Luciano,,,normal,RSSSF
+2004-0040,Oeiras AC,Gerailton,,,normal,RSSSF
+2004-0041,Comercial-PI,Evandro,,,normal,RSSSF
+2004-0041,Caiçara,Piaba,,,normal,RSSSF
+2004-0042,4 de Julho,Pretinho,86,,normal,RSSSF
+2004-0043,Flamengo-PI,Sérgio Gaúcho,,,normal,RSSSF
+2004-0043,Comercial-PI,Berimbau,,,normal,RSSSF
+2004-0044,River-PI,Mairan,,,normal,RSSSF
+2004-0045,Oeiras AC,Gerailton,,,normal,RSSSF
+2004-0045,Parnaíba,Eridon,,,normal,RSSSF
+2004-0045,Parnaíba,Tony,,,normal,RSSSF
+2004-0045,Parnaíba,Gleyson,,,normal,RSSSF
+2004-0048,Piauí,Oclésio,,,normal,RSSSF
+2004-0048,Piauí,Zé Rodrigues,,,normal,RSSSF
+2004-0052,4 de Julho,Batata,,,normal,RSSSF
+2004-0052,4 de Julho,Batata,,,normal,RSSSF
+2004-0052,Piauí,Jocel,,,normal,RSSSF
+2004-0053,Comercial-PI,Berimbau,,,normal,RSSSF
+2004-0053,Comercial-PI,Macedo,,,normal,RSSSF
+2004-0053,Oeiras AC,Nevada,,,normal,RSSSF
+2004-0054,River-PI,Evair,15,,normal,RSSSF
+2004-0055,4 de Julho,Esquerdinha [pen],,,normal,RSSSF
+2004-0056,Caiçara,Silvan,,,normal,RSSSF
+2004-0056,Caiçara,Silvan,,,normal,RSSSF
+2004-0057,Piauí,Zé Rodrigues,,,normal,RSSSF
+2004-0058,River-PI,Gilson Maratá,75,,normal,RSSSF
+2004-0058,River-PI,Moisés,77,,normal,RSSSF
+2004-0058,Flamengo-PI,Niel,89,,normal,RSSSF
+2004-0059,Comercial-PI,Chapadinha,,,normal,RSSSF
+2004-0059,River-PI,Ivair,,,normal,RSSSF
+2004-0061,Parnaíba,Marcelão,,,normal,RSSSF
+2004-0061,4 de Julho,Cebolinha,,,normal,RSSSF
+2004-0062,Flamengo-PI,Cleber,,,normal,RSSSF
+2004-0062,Flamengo-PI,Luciano,,,normal,RSSSF
+2004-0062,Piauí,Zé Rodrigues,,,normal,RSSSF
+2005-0004,River-PI,Cipó,,,normal,RSSSF
+2005-0004,River-PI,Paulinho,,,normal,RSSSF
+2005-0004,River-PI,Jean Maranhense,,,normal,RSSSF
+2005-0004,River-PI,Jarbas,,,normal,RSSSF
+2005-0004,Oeiras AC,Cairo,,,normal,RSSSF
+2005-0005,Comercial-PI,Piaba,26,,normal,RSSSF
+2005-0005,Comercial-PI,Jobson,73,,normal,RSSSF
+2005-0007,Piauí,Luciano,45,,normal,RSSSF
+2005-0007,Piauí,Mazinho,90,,normal,RSSSF
+2005-0008,Parnaíba,Serginho,24,,contra,RSSSF
+2005-0008,Parnaíba,Delano,52,,normal,RSSSF
+2005-0010,Piauí,Neném,73,,normal,RSSSF
+2005-0011,4 de Julho,Fredsom,,,normal,RSSSF
+2005-0011,River-PI,Cachico/OG,,,normal,RSSSF
+2005-0012,Flamengo-PI,Delano,7,,normal,RSSSF
+2005-0012,Flamengo-PI,Bambam,33,,penalti,RSSSF
+2005-0012,Comercial-PI,Piaba,29,,normal,RSSSF
+2005-0012,Comercial-PI,Oclésio,48,,penalti,RSSSF
+2005-0012,Comercial-PI,Oclésio,84,,normal,RSSSF
+2005-0012,Comercial-PI,Marcelinho,87,,normal,RSSSF
+2005-0012,Comercial-PI,Marcelinho,90,,normal,RSSSF
+2005-0020,River-PI,Cícero Cézar,28,,normal,RSSSF
+2005-0024,River-PI,Índio,,,normal,RSSSF
+2005-0024,River-PI,Índio,,,normal,RSSSF
+2005-0024,River-PI,Marquinhos,,,normal,RSSSF
+2005-0024,Parnaíba,Danilo,,,normal,RSSSF
+2005-0024,Parnaíba,Pantera,,,normal,RSSSF
+2005-0026,Piauí,Neném,16,,normal,RSSSF
+2005-0026,Piauí,Neném,77,,normal,RSSSF
+2005-0026,Piauí,Antonio Carlos,23,,normal,RSSSF
+2005-0042,River-PI,Paulinho Guerreiro,64,,normal,RSSSF
+2005-0042,River-PI,Salomão,82,,normal,RSSSF
+2005-0042,Comercial-PI,Marcelinho,45,1,normal,RSSSF
+2005-0042,Comercial-PI,Macedo,53,,normal,RSSSF
+2005-0043,River-PI,Júnior Cearense,77,,normal,RSSSF
+2005-0043,River-PI,Marquinhos,78,,penalti,RSSSF
+2005-0043,Caiçara,Fred,1,,normal,RSSSF
+2006-0001,Parnaíba,Júlio César,90,3,normal,RSSSF
+2006-0001,Comercial-PI,Max,80,,normal,RSSSF
+2006-0002,Barras,Didi,30,,normal,RSSSF
+2006-0003,4 de Julho,Tião,43,,normal,RSSSF
+2006-0003,Caiçara,Zé Rodrigues,62,,normal,RSSSF
+2006-0003,Caiçara,Zé Rodrigues,65,,normal,RSSSF
+2006-0003,Caiçara,Anderson,75,,normal,RSSSF
+2006-0004,Barras,Didi,76,,normal,RSSSF
+2006-0011,Princesa do Sul,Paulinho,57,,penalti,RSSSF
+2006-0011,Piauí,Antônio Carlos,1,,normal,RSSSF
+2006-0012,Flamengo-PI,Sílvio,15,,normal,RSSSF
+2006-0012,Flamengo-PI,Henrique,71,,normal,RSSSF
+2006-0013,Piauí,Boiadeiro,90,,normal,RSSSF
+2006-0013,River-PI,Pantico,87,,normal,RSSSF
+2006-0014,Flamengo-PI,Sílvio,63,,normal,RSSSF
+2006-0014,Flamengo-PI,Wildinho,70,,normal,RSSSF
+2006-0034,Barras,Kiko,9,,normal,RSSSF
+2006-0034,Barras,Kiko,30,,normal,RSSSF
+2006-0034,Parnaíba,Nildo,22,,normal,RSSSF
+2006-0034,Parnaíba,Berg,55,,normal,RSSSF
+2010-0008,Flamengo-PI,Leandro Porto,,,normal,RSSSF
+2010-0008,Flamengo-PI,Leandro Porto,,,normal,RSSSF
+2010-0008,Flamengo-PI,Antônio Carlos,,,normal,RSSSF
+2010-0008,Picos,Jean Carlo,,,normal,RSSSF
+2010-0009,Barras,Marquinhos,1,,normal,RSSSF
+2010-0009,Barras,Émerson,14,,normal,RSSSF
+2010-0010,Picos,Arley,13,,normal,RSSSF
+2010-0010,Picos,Cristiano Jesus,34,,normal,RSSSF
+2010-0010,Picos,Cristiano Jesus,43,,normal,RSSSF
+2010-0010,Picos,Cristiano Jesus,59,,normal,RSSSF
+2010-0010,Parnaíba,Silva,3,,normal,RSSSF
+2010-0010,Parnaíba,Gilkley,36,,normal,RSSSF
+2010-0010,Parnaíba,Leto,40,,normal,RSSSF
+2010-0010,Parnaíba,Matos,82,,normal,RSSSF
+2010-0011,Comercial-PI,Barata,47,,normal,RSSSF
+2010-0011,Comercial-PI,Doraílton,82,,normal,RSSSF
+2010-0012,River-PI,Kemps,50,,penalti,RSSSF
+2010-0012,River-PI,Ânderson,77,,normal,RSSSF
+2010-0012,River-PI,Ânderson,86,,normal,RSSSF
+2010-0012,River-PI,Ronielson,80,,normal,RSSSF
+2010-0012,Piauí,Pelé,36,,normal,RSSSF
+2010-0012,Piauí,Índio,67,,normal,RSSSF
+2010-0012,Piauí,Bené,90,2,normal,RSSSF
+2010-0013,Piauí,Índio,,,normal,RSSSF
+2010-0013,Piauí,Jessé,,,normal,RSSSF
+2010-0014,Parnaíba,Da Silva,,,normal,RSSSF
+2010-0014,Barras,Marquinhos,,,normal,RSSSF
+2010-0014,Barras,Isael,,,normal,RSSSF
+2010-0015,4 de Julho,Alex Paraíba,,,normal,RSSSF
+2010-0015,4 de Julho,Juninho,,,normal,RSSSF
+2010-0015,River-PI,Zinho,,,normal,RSSSF
+2010-0016,Flamengo-PI,Roni,,,normal,RSSSF
+2010-0016,Comercial-PI,Toni,,,normal,RSSSF
+2010-0017,Comercial-PI,Jean,80,,normal,RSSSF
+2010-0018,Corisabbá,Jader,,,normal,RSSSF
+2010-0018,Barras,Rigoberto,,,normal,RSSSF
+2010-0018,Barras,Paulo Nunes,,,normal,RSSSF
+2010-0018,Barras,Émerson,,,normal,RSSSF
+2010-0020,Flamengo-PI,Roni,47,,normal,RSSSF
+2010-0020,River-PI,Júnior,66,,normal,RSSSF
+2010-0021,Barras,Emerson,17,,normal,RSSSF
+2010-0021,Comercial-PI,Alisson,90,2,normal,RSSSF
+2010-0022,Parnaíba,Da Silva,,,normal,RSSSF
+2010-0022,Parnaíba,Marreco,,,normal,RSSSF
+2010-0022,Piauí,Jean,,,normal,RSSSF
+2010-0026,Parnaíba,Da Silva,,,normal,RSSSF
+2010-0026,Parnaíba,Da Silva,,,normal,RSSSF
+2010-0026,Flamengo-PI,Antônio Carlos,,,normal,RSSSF
+2010-0027,4 de Julho,Wilsinho,35,,normal,RSSSF
+2010-0027,4 de Julho,Pretinho,42,,normal,RSSSF
+2010-0027,4 de Julho,Pretinho,78,,normal,RSSSF
+2010-0027,Picos,Cristiano Jesus,6,,normal,RSSSF
+2010-0027,Picos,Alcimar,88,,penalti,RSSSF
+2010-0029,Parnaíba,Da Silva,,,normal,RSSSF
+2010-0031,Piauí,Pedro Neto,56,,normal,RSSSF
+2010-0031,Piauí,Bené,63,,normal,RSSSF
+2010-0031,Flamengo-PI,Zuza,81,,normal,RSSSF
+2010-0032,River-PI,Jorginho,47,,normal,RSSSF
+2010-0032,River-PI,Thássio,60,,normal,RSSSF
+2010-0032,Comercial-PI,Cortês,54,,normal,RSSSF
+2010-0033,Comercial-PI,Zé Rodrigues,,,normal,RSSSF
+2010-0033,Comercial-PI,Zé Rodrigues,,,normal,RSSSF
+2010-0033,Parnaíba,Da Silva,,,normal,RSSSF
+2010-0035,Picos,Marcinho,,,normal,RSSSF
+2010-0035,Picos,Nilo,,,normal,RSSSF
+2010-0035,Piauí,Índio,,,normal,RSSSF
+2010-0036,Flamengo-PI,Michel,58,,normal,RSSSF
+2010-0036,Corisabbá,Cléber Sergipano,34,,normal,RSSSF
+2010-0037,Barras,Rigoberto,65,,normal,RSSSF
+2010-0038,4 de Julho,Silvan,21,,normal,RSSSF
+2010-0038,Comercial-PI,Alisson,83,,penalti,RSSSF
+2010-0039,Barras,Julinho,,,normal,RSSSF
+2010-0039,Parnaíba,Chiquinho,,,normal,RSSSF
+2010-0039,Parnaíba,Eridon,,,normal,RSSSF
+2010-0040,Comercial-PI,Toni,30,,normal,RSSSF
+2010-0041,Comercial-PI,Alex Costa,45,,contra,RSSSF
+2010-0041,Comercial-PI,Toni,47,,normal,RSSSF
+2010-0042,Barras,Denis,58,,normal,RSSSF
+2010-0042,Barras,Ringoberto,60,,normal,RSSSF
+2010-0042,Comercial-PI,Zé Rodrigues,4,,normal,RSSSF
+2010-0042,Comercial-PI,Tiaguinho,23,,falta,RSSSF
+2010-0042,Comercial-PI,Alisson,76,,penalti,RSSSF
+2010-0043,Comercial-PI,Toni,,,normal,RSSSF
+2010-0043,Piauí,Toni,,,normal,RSSSF
+2010-0044,Corisabbá,Jader,,,normal,RSSSF
+2010-0044,Corisabbá,Ratinho,,,normal,RSSSF
+2010-0044,Picos,Rafael,,,normal,RSSSF
+2010-0044,Picos,Rafael,,,normal,RSSSF
+2010-0045,River-PI,Itamar,,,normal,RSSSF
+2010-0046,Flamengo-PI,Roni,64,,normal,RSSSF
+2010-0046,Flamengo-PI,Luciano,90,1,normal,RSSSF
+2010-0046,4 de Julho,Alex Paraiba,84,,normal,RSSSF
+2010-0050,Picos,Buiu,,,normal,RSSSF
+2010-0050,Flamengo-PI,Roni,,,normal,RSSSF
+2010-0051,River-PI,Itamar,60,,normal,RSSSF
+2010-0051,River-PI,Jarbas,69,,normal,RSSSF
+2010-0052,Parnaíba,Bruno Maranhense,,,normal,RSSSF
+2010-0052,Parnaíba,Rafa Mar,13,,normal,RSSSF
+2010-0052,Parnaíba,Totonho,71,,normal,RSSSF
+2010-0052,Picos,Rafael,24,,normal,RSSSF
+2010-0053,Flamengo-PI,Michel,40,,normal,RSSSF
+2010-0053,Flamengo-PI,Leandro Porto,49,,normal,RSSSF
+2010-0053,Flamengo-PI,Zuza,86,,normal,RSSSF
+2010-0053,Barras,Toni,90,2,normal,RSSSF
+2010-0054,4 de Julho,Alex Paraiba,43,,normal,RSSSF
+2010-0054,Comercial-PI,Tiaguinho,45,2,normal,RSSSF
+2010-0054,Comercial-PI,Zé Rodrigues,50,,normal,RSSSF
+2010-0054,Comercial-PI,Toni ?p,,,normal,RSSSF
+2010-0055,4 de Julho,Émerson,27,,normal,RSSSF
+2010-0055,4 de Julho,Lira,62,,normal,RSSSF
+2010-0055,4 de Julho,Pretinho,89,,normal,RSSSF
+2010-0056,Corisabbá,Gil Bala,56,,normal,RSSSF
+2010-0056,Piauí,Pedro Neto,22,,normal,RSSSF
+2010-0056,Piauí,Toni,83,,normal,RSSSF
+2010-0056,Piauí,Índio,90,1,penalti,RSSSF
+2010-0057,Comercial-PI,Zé Rodrigues,25,,normal,RSSSF
+2010-0057,Comercial-PI,Tiaguinho,60,,normal,RSSSF
+2010-0057,Flamengo-PI,Leandro Porto,65,,normal,RSSSF
+2010-0059,Piauí,Jessé,59,,normal,RSSSF
+2010-0059,Piauí,Índio,90,3,normal,RSSSF
+2010-0060,Barras,Netinho,4,,normal,RSSSF
+2010-0061,Picos,Rafael Freitas,6,,normal,RSSSF
+2010-0061,Comercial-PI,Toni,27,,penalti,RSSSF
+2010-0061,Comercial-PI,Tiaguinho,69,,normal,RSSSF
+2010-0061,Comercial-PI,Zé Rodrigues,81,,normal,RSSSF
+2010-0062,Flamengo-PI,Serginho,,,normal,RSSSF
+2010-0062,Flamengo-PI,Laércio,21,,normal,RSSSF
+2010-0062,Flamengo-PI,Roni,45,1,normal,RSSSF
+2010-0062,Flamengo-PI,?,,,normal,RSSSF
+2010-0063,Piauí,Índio,27,,normal,RSSSF
+2010-0063,Parnaíba,Da Silva,1,,normal,RSSSF
+2010-0065,4 de Julho,Agnaldo,9,,normal,RSSSF
+2010-0065,4 de Julho,França,59,,normal,RSSSF
+2010-0065,4 de Julho,França,61,,normal,RSSSF
+2010-0065,4 de Julho,França,90,1,normal,RSSSF
+2010-0067,Corisabbá,Addo,22,,normal,RSSSF
+2010-0067,Corisabbá,Ratinho,69,,normal,RSSSF
+2010-0068,Barras,Rigoberto,77,,normal,RSSSF
+2010-0068,Barras,Danilo,83,,normal,RSSSF
+2010-0068,River-PI,Marcelinho,75,,normal,RSSSF
+2010-0069,Picos,Vinicius,34,,normal,RSSSF
+2010-0070,Flamengo-PI,Laércio,39,,normal,RSSSF
+2010-0070,Flamengo-PI,Antônio Carlos,88,,normal,RSSSF
+2010-0070,Parnaíba,Da Silva,51,,normal,RSSSF
+2010-0070,Parnaíba,Gilcley,61,,normal,RSSSF
+2010-0072,Comercial-PI,Rafael,26,,falta,RSSSF
+2010-0072,Comercial-PI,Thiaguinho,30,,normal,RSSSF
+2010-0072,Comercial-PI,Zé Rodrigues,53,,normal,RSSSF
+2010-0072,River-PI,Ronielson,36,,normal,RSSSF
+2010-0074,Picos,Cristiano Jesus,67,,normal,RSSSF
+2010-0075,Corisabbá,Jader,,,normal,RSSSF
+2010-0075,Flamengo-PI,Cléber Sergipano,,,contra,RSSSF
+2010-0075,Flamengo-PI,Luciano,,,normal,RSSSF
+2010-0075,Flamengo-PI,Antônio Carlos,,,normal,RSSSF
+2010-0076,Parnaíba,Eridon,,,normal,RSSSF
+2010-0076,Comercial-PI,Ton,,,normal,RSSSF
+2010-0077,Picos,Rafael Freitas,,,normal,RSSSF
+2010-0078,Barras,Marquinhos,,,normal,RSSSF
+2010-0078,Barras,Rigoberto,,,normal,RSSSF
+2010-0079,Barras,Cipó,90,,normal,RSSSF
+2010-0079,Barras,Flavinho,90,1,normal,RSSSF
+2010-0079,Comercial-PI,Evandro,,,normal,RSSSF
+2010-0079,Comercial-PI,Zé Rodrigues ?p,,,normal,RSSSF
+2010-0080,Picos,Buiu,,,normal,RSSSF
+2010-0080,Picos,Cristiano de Jesus,26,,normal,RSSSF
+2010-0080,Picos,Rafael,35,,normal,RSSSF
+2010-0081,Comercial-PI,Zé Rodrigues,26,,normal,RSSSF
+2010-0081,Comercial-PI,Tiaguinho,55,,falta,RSSSF
+2010-0081,Comercial-PI,Claudinho,83,,normal,RSSSF
+2010-0081,Barras,Cipó,40,,normal,RSSSF
+2010-0081,Barras,Isael,90,4,falta,RSSSF
+2010-0083,Flamengo-PI,Antonio Carlos,38,,penalti,RSSSF
+2010-0083,Flamengo-PI,Antonio Carlos,85,,normal,RSSSF
+2010-0083,Comercial-PI,Alisson,23,,normal,RSSSF
+2010-0083,Comercial-PI,Zé Rodrigues,67,,normal,RSSSF
+2010-0084,Comercial-PI,Zé Rodrigues,57,,normal,RSSSF
+2010-0084,Comercial-PI,Zé Rodrigues,83,,normal,RSSSF
+2010-0084,Flamengo-PI,Laércio,42,,normal,RSSSF
+2014-0001,Flamengo-PI,Augusto,32,,normal,RSSSF
+2014-0001,Flamengo-PI,Joniel,40,,normal,RSSSF
+2014-0003,Barras,Émerson,9,,normal,RSSSF
+2014-0003,Barras,João Paulo,34,,normal,RSSSF
+2014-0003,Barras,João Paulo,85,,normal,RSSSF
+2014-0004,Piauí,Raphael Freitas,17,,normal,RSSSF
+2014-0004,Piauí,Fabiano,70,,normal,RSSSF
+2014-0004,Piauí,Lucas Marques,88,,normal,RSSSF
+2014-0005,4 de Julho,Jó,83,,contra,RSSSF
+2014-0005,Corisabbá,Anderson Kamar,69,,normal,RSSSF
+2014-0005,Corisabbá,Anderson Kamar,78,,normal,RSSSF
+2014-0006,River-PI,Marciano,18,,normal,RSSSF
+2014-0006,River-PI,Marciano,54,,normal,RSSSF
+2014-0006,River-PI,Marciano,78,,normal,RSSSF
+2014-0006,River-PI,Marclei,22,,normal,RSSSF
+2014-0006,River-PI,Gabriel,72,,falta,RSSSF
+2014-0006,River-PI,Thiago Marabá,80,,normal,RSSSF
+2014-0006,River-PI,Thiago Dias,90,2,normal,RSSSF
+2014-0007,Parnaíba,Da Silva,74,,penalti,RSSSF
+2014-0007,Parnaíba,Puxinha,90,1,normal,RSSSF
+2014-0008,Flamengo-PI,Laércio,67,,normal,RSSSF
+2014-0008,Flamengo-PI,Tuta,79,,normal,RSSSF
+2014-0008,Barras,Émerson,37,,normal,RSSSF
+2014-0008,Barras,Leís,77,,normal,RSSSF
+2014-0009,Corisabbá,Anderson Kamar,51,,normal,RSSSF
+2014-0009,Corisabbá,Jader,87,,normal,RSSSF
+2014-0010,Barras,Tadeu,87,,normal,RSSSF
+2014-0011,Piauí,Darley,6,,normal,RSSSF
+2014-0011,Piauí,Raphael Freitas,60,,normal,RSSSF
+2014-0012,River-PI,Marciano,12,,normal,RSSSF
+2014-0012,River-PI,Marciano,21,,normal,RSSSF
+2014-0012,River-PI,Marciano,33,,normal,RSSSF
+2014-0012,River-PI,Igor,80,,normal,RSSSF
+2014-0012,4 de Julho,Gugu,59,,normal,RSSSF
+2014-0013,Caiçara,Jefferson Pipoca,38,,normal,RSSSF
+2014-0013,Caiçara,Lourian,86,,normal,RSSSF
+2014-0013,Corisabbá,Jader,34,,normal,RSSSF
+2014-0015,4 de Julho,Jader,17,,normal,RSSSF
+2014-0015,4 de Julho,Renatinho,52,,normal,RSSSF
+2014-0015,Piauí,Fabiano,27,,normal,RSSSF
+2014-0015,Piauí,Victor Recife,77,,normal,RSSSF
+2014-0016,Parnaíba,Puxinha,73,,normal,RSSSF
+2014-0016,Barras,Osvaldo,4,,normal,RSSSF
+2014-0017,4 de Julho,Marcos Vinicius,11,,normal,RSSSF
+2014-0017,4 de Julho,Marcos Vinicius,36,,normal,RSSSF
+2014-0017,Caiçara,Roberto,38,,normal,RSSSF
+2014-0018,River-PI,Marciano,42,,penalti,RSSSF
+2014-0018,Corisabbá,Cafézinho,55,,normal,RSSSF
+2014-0019,Barras,Osvaldo,17,,normal,RSSSF
+2014-0019,Barras,João Paulo,26,,normal,RSSSF
+2014-0020,Flamengo-PI,Tuta,57,,normal,RSSSF
+2014-0020,Flamengo-PI,Joniel,72,,normal,RSSSF
+2014-0020,Parnaíba,Felipe Rafael,41,,normal,RSSSF
+2014-0021,Piauí,Eridon,5,,falta,RSSSF
+2014-0021,Piauí,Raphael Freitas,20,,normal,RSSSF
+2014-0021,Piauí,Fabiano,90,4,normal,RSSSF
+2014-0021,River-PI,Danilo Goiano,36,,normal,RSSSF
+2014-0021,River-PI,Brasinha,79,,normal,RSSSF
+2014-0021,River-PI,Marciano,90,,normal,RSSSF
+2014-0022,Corisabbá,Anderson Kamar,11,,normal,RSSSF
+2014-0022,Corisabbá,Anderson Kamar,50,,penalti,RSSSF
+2014-0022,Barras,Osvaldo,69,,normal,RSSSF
+2014-0023,Caiçara,Flávio,73,,normal,RSSSF
+2014-0023,Caiçara,Wanderson Costa,82,,normal,RSSSF
+2014-0023,Caiçara,Roberto,90,2,normal,RSSSF
+2014-0023,Flamengo-PI,Tuta,12,,normal,RSSSF
+2014-0023,Flamengo-PI,Alex,44,,normal,RSSSF
+2014-0023,Flamengo-PI,Laércio,56,,normal,RSSSF
+2014-0024,Parnaíba,Juninho Maranhense,33,,contra,RSSSF
+2014-0024,Parnaíba,Puxinha,79,,normal,RSSSF
+2014-0024,Parnaíba,Fabinho,88,,normal,RSSSF
+2014-0025,Piauí,Raphael Freitas,8,,normal,RSSSF
+2014-0025,Piauí,Jorginho,34,,normal,RSSSF
+2014-0025,Piauí,Marcos Gasolina,39,,normal,RSSSF
+2014-0025,Corisabbá,Rubinho,59,,normal,RSSSF
+2014-0025,Corisabbá,Mazinho,88,,normal,RSSSF
+2014-0026,River-PI,Marclei,18,,penalti,RSSSF
+2014-0026,Barras,Igor Pedra,49,,normal,RSSSF
+2014-0027,4 de Julho,Pretinho,90,2,penalti,RSSSF
+2014-0027,Flamengo-PI,Joniel,30,,normal,RSSSF
+2014-0027,Flamengo-PI,Alex,40,,normal,RSSSF
+2014-0028,Caiçara,Douglas,90,,normal,RSSSF
+2014-0028,Parnaíba,Felipe Gabriel,30,,normal,RSSSF
+2014-0028,Parnaíba,Luciano,47,,normal,RSSSF
+2014-0030,Flamengo-PI,Marcinho,44,,normal,RSSSF
+2014-0030,Parnaíba,Léo Araújo,42,,normal,RSSSF
+2014-0030,Parnaíba,Fabinho,62,,normal,RSSSF
+2014-0030,Parnaíba,Puxinha,88,,normal,RSSSF
+2014-0031,Piauí,Fabiano,15,,normal,RSSSF
+2014-0031,Piauí,Fabiano,55,,normal,RSSSF
+2014-0031,Piauí,Fabinho,62,,normal,RSSSF
+2014-0032,Caiçara,Serginho,42,,normal,RSSSF
+2014-0032,Piauí,Pablo,60,,falta,RSSSF
+2014-0033,Barras,Igor Pedra,87,,normal,RSSSF
+2014-0034,Parnaíba,Capela,41,,falta,RSSSF
+2014-0034,Parnaíba,Wesley,83,,normal,RSSSF
+2014-0034,River-PI,Marciano,2,,normal,RSSSF
+2014-0035,Flamengo-PI,Siderval,44,,normal,RSSSF
+2014-0035,Flamengo-PI,Jarbas,82,,normal,RSSSF
+2014-0035,Flamengo-PI,Guilherme,90,3,normal,RSSSF
+2014-0035,Corisabbá,Marcelo Muniz,42,,falta,RSSSF
+2014-0036,Barras,Brown,14,,normal,RSSSF
+2014-0036,Barras,Júnior Bahia,89,,normal,RSSSF
+2014-0037,Piauí,Fabiano,33,,normal,RSSSF
+2014-0037,Piauí,Fabinho,81,,normal,RSSSF
+2014-0037,Parnaíba,Capela,38,,normal,RSSSF
+2014-0037,Parnaíba,Felipe Rafael,45,,normal,RSSSF
+2014-0038,Corisabbá,Anderson Kamar,52,,penalti,RSSSF
+2014-0038,4 de Julho,Mazinho,20,,normal,RSSSF
+2014-0038,4 de Julho,Jader,61,,normal,RSSSF
+2014-0039,River-PI,Marclei,26,,normal,RSSSF
+2014-0039,River-PI,Josué,66,,normal,RSSSF
+2014-0040,Caiçara,Roberto,61,,normal,RSSSF
+2014-0040,Barras,Brown,75,,normal,RSSSF
+2014-0041,4 de Julho,Julinho,7,,normal,RSSSF
+2014-0041,4 de Julho,Pretinho,11,,normal,RSSSF
+2014-0041,River-PI,Marclei,61,,penalti,RSSSF
+2014-0042,Parnaíba,Fabinho,6,,normal,RSSSF
+2014-0042,Parnaíba,Fabinho,10,,normal,RSSSF
+2014-0042,Parnaíba,Felipe Rafael,60,,normal,RSSSF
+2014-0043,Flamengo-PI,Tuta,41,,penalti,RSSSF
+2014-0043,Flamengo-PI,Roni,67,,penalti,RSSSF
+2014-0043,Piauí,Fabiano,31,,normal,RSSSF
+2014-0043,Piauí,Victor Recife,48,,normal,RSSSF
+2014-0043,Piauí,Victor Recife,65,,normal,RSSSF
+2014-0043,Piauí,Binha,70,,normal,RSSSF
+2014-0044,Barras,Brown,37,,normal,RSSSF
+2014-0044,Parnaíba,Felipe Rafael,40,,normal,RSSSF
+2014-0044,Parnaíba,Fabinho,70,,normal,RSSSF
+2014-0044,Parnaíba,Xavier,87,,normal,RSSSF
+2014-0045,Corisabbá,Rubinho,38,,normal,RSSSF
+2014-0046,River-PI,Marciano,33,,penalti,RSSSF
+2014-0046,River-PI,Igor,79,,normal,RSSSF
+2014-0046,River-PI,Marclei,88,,normal,RSSSF
+2014-0047,Piauí,Silas,84,,normal,RSSSF
+2014-0047,4 de Julho,Jader,48,,normal,RSSSF
+2014-0048,4 de Julho,Julinho,13,,normal,RSSSF
+2014-0048,4 de Julho,Mazinho,30,,normal,RSSSF
+2014-0048,4 de Julho,Ítalo Picapau,71,,normal,RSSSF
+2014-0048,4 de Julho,Pretinho,84,,normal,RSSSF
+2014-0049,Piauí,Fabiano,48,,normal,RSSSF
+2014-0049,Barras,Peter,79,,normal,RSSSF
+2014-0050,Corisabbá,Anderson Kamar,23,,normal,RSSSF
+2014-0051,Flamengo-PI,Fabinho,42,,normal,RSSSF
+2014-0052,4 de Julho,Pretinho,53,,normal,RSSSF
+2014-0052,4 de Julho,Wilsinho,85,,falta,RSSSF
+2014-0052,4 de Julho,Ítalo Picapau,90,2,normal,RSSSF
+2014-0053,Flamengo-PI,Ítalo,45,,normal,RSSSF
+2014-0053,Flamengo-PI,Tuta,49,,normal,RSSSF
+2014-0054,Barras,Émerson,82,,penalti,RSSSF
+2014-0054,Corisabbá,Jó,14,,normal,RSSSF
+2014-0054,Corisabbá,Anderson Kamar,32,,normal,RSSSF
+2014-0055,River-PI,Eduardo Junho,35,,contra,RSSSF
+2014-0055,River-PI,Kássio,51,,normal,RSSSF
+2014-0055,River-PI,Brasinha,70,,normal,RSSSF
+2014-0056,Flamengo-PI,Joniel,66,,normal,RSSSF
+2014-0057,Parnaíba,Capela,26,,normal,RSSSF
+2014-0057,Parnaíba,Idelvando,77,,normal,RSSSF
+2014-0057,Parnaíba,Fabinho,82,,normal,RSSSF
+2014-0057,Parnaíba,Da Silva,84,,normal,RSSSF
+2014-0058,Corisabbá,Jó,9,,normal,RSSSF
+2014-0058,Corisabbá,Anderson Kamar,34,,normal,RSSSF
+2014-0058,Piauí,Eridon,13,,normal,RSSSF
+2014-0058,Piauí,Rafinha,77,,normal,RSSSF
+2014-0059,Barras,Humberto,38,,normal,RSSSF
+2014-0059,River-PI,Rodolfo,75,,normal,RSSSF
+2014-0059,River-PI,Thiago Marabá,77,,normal,RSSSF
+2014-0059,River-PI,Esquerdinha,85,,falta,RSSSF
+2014-0061,Parnaíba,Totonho,29,,normal,RSSSF
+2014-0061,River-PI,Thiago Marabá,47,,normal,RSSSF
+2014-0061,River-PI,Esquerdinha,82,,normal,RSSSF
+2014-0062,River-PI,Gabriel,33,,normal,RSSSF
+2014-0062,River-PI,Marclei,87,,normal,RSSSF
+2014-0063,Piauí,Raphael Freitas,37,,normal,RSSSF
+2014-0063,Piauí,Vitor Recife,57,,normal,RSSSF
+2014-0063,River-PI,Esquerdinha,2,,normal,RSSSF
+2014-0063,River-PI,Esquerdinha,45,1,normal,RSSSF
+2015-0002,River-PI,Eduardo,5,,normal,RSSSF
+2015-0002,Caiçara,Rinaldo,2,,normal,RSSSF
+2015-0005,Piauí,Edson Di,66,,normal,RSSSF
+2015-0005,Caiçara,Alan,55,,normal,RSSSF
+2015-0006,Parnaíba,Lekão,25,,normal,RSSSF
+2015-0006,Parnaíba,Lekão,75,,normal,RSSSF
+2015-0006,Parnaíba,Israel,39,,normal,RSSSF
+2015-0007,Flamengo-PI,Joniel,9,,penalti,RSSSF
+2015-0008,River-PI,Fabinho,39,,normal,RSSSF
+2015-0008,River-PI,Esquerdinha,65,,normal,RSSSF
+2015-0008,Parnaíba,Thiago Lima,12,,normal,RSSSF
+2015-0010,Piauí,Emerson,60,,normal,RSSSF
+2015-0011,Parnaíba,Luciano,67,,normal,RSSSF
+2015-0011,Parnaíba,Lekão,89,,normal,RSSSF
+2015-0011,Caiçara,Adelson,3,,normal,RSSSF
+2015-0011,Caiçara,Adelson,74,,normal,RSSSF
+2015-0011,Caiçara,Alanzinho,45,,normal,RSSSF
+2015-0012,River-PI,Thiago Dias,25,,normal,RSSSF
+2015-0012,River-PI,Thiago Marabá,60,,normal,RSSSF
+2015-0012,River-PI,Lucas Bacelar,83,,normal,RSSSF
+2015-0013,Caiçara,Ely,1,,normal,RSSSF
+2015-0013,Caiçara,Rinaldo,58,,normal,RSSSF
+2015-0013,Flamengo-PI,Joniel,36,,normal,RSSSF
+2015-0013,Flamengo-PI,Joniel,69,,normal,RSSSF
+2015-0014,Parnaíba,Thiago Lima,67,,normal,RSSSF
+2015-0014,Parnaíba,Jefferson,87,,normal,RSSSF
+2015-0014,4 de Julho,Lira,71,,normal,RSSSF
+2015-0014,4 de Julho,Lira,83,,normal,RSSSF
+2015-0015,River-PI,Thiago Marabá,90,,normal,RSSSF
+2015-0017,River-PI,Eduardo,13,,normal,RSSSF
+2015-0017,River-PI,Fabinho,41,,normal,RSSSF
+2015-0017,River-PI,Fabinho,46,,normal,RSSSF
+2015-0018,River-PI,Esquerdinha,55,,normal,RSSSF
+2015-0018,River-PI,Eduardo,61,,normal,RSSSF
+2015-0018,River-PI,Fabinho,70,,normal,RSSSF
+2015-0019,River-PI,Fabinho,1,,normal,RSSSF
+2015-0019,River-PI,Eduardo,87,,normal,RSSSF
+2015-0020,Piauí,Fabiano,51,,normal,RSSSF
+2015-0020,Piauí,Fabiano,61,,normal,RSSSF
+2015-0020,Parnaíba,Jefferson,35,,normal,RSSSF
+2015-0020,Parnaíba,Idelvando,44,,normal,RSSSF
+2015-0021,Flamengo-PI,Flavinho,22,,normal,RSSSF
+2015-0021,Flamengo-PI,Augusto,64,,normal,RSSSF
+2015-0022,Caiçara,Rinaldo,32,,normal,RSSSF
+2015-0022,Piauí,Emerson,60,,normal,RSSSF
+2015-0024,River-PI,Amarildo,13,,normal,RSSSF
+2015-0024,River-PI,Tote,27,,normal,RSSSF
+2015-0025,Caiçara,Rinaldo,47,,normal,RSSSF
+2015-0027,Flamengo-PI,Binha,56,,contra,RSSSF
+2015-0027,Flamengo-PI,Augusto,20,,normal,RSSSF
+2015-0027,Flamengo-PI,Roberto Jacaré,45,1,normal,RSSSF
+2015-0028,Piauí,Jorginho,20,,normal,RSSSF
+2015-0028,Piauí,Capela,80,,normal,RSSSF
+2015-0028,4 de Julho,Pretinho,54,,normal,RSSSF
+2015-0028,4 de Julho,Adriano,58,,normal,RSSSF
+2015-0028,4 de Julho,Cinelton,90,1,normal,RSSSF
+2015-0029,Caiçara,Gordo,27,,normal,RSSSF
+2015-0029,Parnaíba,Lekão,46,,normal,RSSSF
+2015-0030,Flamengo-PI,Augusto,76,,normal,RSSSF
+2015-0031,Caiçara,Alanzinho,50,,normal,RSSSF
+2015-0032,Parnaíba,Daniel,30,,normal,RSSSF
+2015-0032,Parnaíba,Ramon,66,,normal,RSSSF
+2015-0033,River-PI,Eduardo,10,,normal,RSSSF
+2015-0033,Piauí,Ítalo,82,,normal,RSSSF
+2015-0035,River-PI,Amarildo,37,,normal,RSSSF
+2015-0035,River-PI,Tote,61,,normal,RSSSF
+2015-0035,River-PI,Rafinha,79,,normal,RSSSF
+2015-0036,River-PI,Eduardo,32,,normal,RSSSF
+2015-0036,Flamengo-PI,Paulo Ricardo,10,,normal,RSSSF
+2016-0001,Piauí,Ely,39,,normal,RSSSF
+2016-0001,Piauí,David,77,,normal,RSSSF
+2016-0001,Picos,Henrique,52,,normal,RSSSF
+2016-0001,Picos,Rafael Freitas,64,,normal,RSSSF
+2016-0002,Altos,Genesis,55,,normal,RSSSF
+2016-0002,Caiçara,Tom,54,,normal,RSSSF
+2016-0003,Flamengo-PI,Marcelo Macedo,14,,normal,RSSSF
+2016-0003,Flamengo-PI,Dudu,79,,normal,RSSSF
+2016-0004,River-PI,Rogério,23,,normal,RSSSF
+2016-0004,Parnaíba,Fabiano,60,,penalti,RSSSF
+2016-0006,Piauí,Naylan,52,,normal,RSSSF
+2016-0008,Picos,Rafael Freitas,20,,normal,RSSSF
+2016-0009,Altos,Thiaguinho,5,,normal,RSSSF
+2016-0009,Altos,Thiaguinho,77,,normal,RSSSF
+2016-0009,Altos,Manoel,34,,normal,RSSSF
+2016-0009,Parnaíba,Fabiano,49,,normal,RSSSF
+2016-0009,Parnaíba,Cassiano,90,,normal,RSSSF
+2016-0009,Parnaíba,Puxinha,90,6,normal,RSSSF
+2016-0010,Picos,Raphael Freitas,14,,normal,RSSSF
+2016-0010,Picos,Raphael Freitas,75,,normal,RSSSF
+2016-0010,Picos,Ricardo,47,,normal,RSSSF
+2016-0010,Picos,Tiago Marabá,79,,normal,RSSSF
+2016-0011,River-PI,Fabinho,47,,normal,RSSSF
+2016-0012,Flamengo-PI,Dudu,24,,normal,RSSSF
+2016-0012,Flamengo-PI,Robertinho,75,,normal,RSSSF
+2016-0013,Flamengo-PI,Augusto,46,,normal,RSSSF
+2016-0013,Flamengo-PI,Augusto,62,,normal,RSSSF
+2016-0013,Caiçara,Tony Bahia,68,,normal,RSSSF
+2016-0014,River-PI,Vanderlei,36,,normal,RSSSF
+2016-0014,River-PI,Fabinho,77,,falta,RSSSF
+2016-0015,Picos,Felipe,45,2,normal,RSSSF
+2016-0015,Altos,Fred,20,,normal,RSSSF
+2016-0016,Parnaíba,Renan,13,,normal,RSSSF
+2016-0016,Parnaíba,Thiago Granja,50,,normal,RSSSF
+2016-0016,Piauí,Robinho,20,,normal,RSSSF
+2016-0017,Altos,Genesis,18,,normal,RSSSF
+2016-0017,Altos,Thiaguinho,45,1,normal,RSSSF
+2016-0018,Picos,Felipe,54,,normal,RSSSF
+2016-0019,Caiçara,Michael,12,,normal,RSSSF
+2016-0019,Caiçara,Nickson,74,,normal,RSSSF
+2016-0019,Corisabbá,Walace,42,,normal,RSSSF
+2016-0020,Parnaíba,Luciano,18,,normal,RSSSF
+2016-0020,Parnaíba,Cassiano,35,,normal,RSSSF
+2016-0020,Parnaíba,Charles,51,,normal,RSSSF
+2016-0020,Parnaíba,Ramon,58,,normal,RSSSF
+2016-0020,Parnaíba,Idelvando,74,,normal,RSSSF
+2016-0022,River-PI,Alex Santos,20,,falta,RSSSF
+2016-0023,Caiçara,Lucas Mendes,23,,normal,RSSSF
+2016-0023,Caiçara,Lucas Gabriel,63,,normal,RSSSF
+2016-0023,Caiçara,Michael,79,,normal,RSSSF
+2016-0023,Picos,Neguinho Paraíba,2,,normal,RSSSF
+2016-0023,Picos,Neguinho Paraíba,61,,normal,RSSSF
+2016-0023,Picos,Raphael Freitas,71,,normal,RSSSF
+2016-0024,Altos,Manoel,36,,normal,RSSSF
+2016-0028,Piauí,SIlas,32,,normal,RSSSF
+2016-0029,Altos,Genesis,90,5,normal,RSSSF
+2016-0029,Picos,Neguinho Paraíba,80,,normal,RSSSF
+2016-0030,Flamengo-PI,Dudu,64,,normal,RSSSF
+2016-0031,Picos,Raphael Freitas,5,,normal,RSSSF
+2016-0031,Altos,Thiaguinho,86,,falta,RSSSF
+2016-0032,River-PI,Vanderlei,10,,normal,RSSSF
+2016-0032,River-PI,Vanderlei,42,,normal,RSSSF
+2016-0033,River-PI,Thiago Dias,26,,normal,RSSSF
+2016-0033,River-PI,Vanderlei,45,,normal,RSSSF
+2016-0034,Picos,Cristiano Alagoano,90,4,normal,RSSSF
+2016-0034,River-PI,Fabinho,65,,normal,RSSSF
+2016-0035,Caiçara,Michel,40,,penalti,RSSSF
+2016-0035,Altos,Genesis,7,,normal,RSSSF
+2016-0035,Altos,Genesis,73,,normal,RSSSF
+2016-0036,Picos,Marlon,25,,normal,RSSSF
+2016-0036,Piauí,Vitor Salvador,24,,normal,RSSSF
+2016-0036,Piauí,Vitor Salvador,34,,normal,RSSSF
+2016-0036,Piauí,Robinho,86,,normal,RSSSF
+2016-0037,Flamengo-PI,Capela,9,,normal,RSSSF
+2016-0037,Flamengo-PI,Calebe,24,,normal,RSSSF
+2016-0037,Flamengo-PI,Daniel Silva,25,,normal,RSSSF
+2016-0037,Flamengo-PI,Kamar,90,1,normal,RSSSF
+2016-0037,Corisabbá,Walace,55,,normal,RSSSF
+2016-0038,Parnaíba,Luciano,39,,normal,RSSSF
+2016-0038,Parnaíba,Charles,63,,normal,RSSSF
+2016-0038,River-PI,Diego Lira,78,,normal,RSSSF
+2016-0039,Piauí,SIlas,81,,normal,RSSSF
+2016-0039,Piauí,Testinha,83,,normal,RSSSF
+2016-0040,Altos,Genesis,15,,normal,RSSSF
+2016-0040,Altos,Pantico,25,,normal,RSSSF
+2016-0040,Altos,Pantico,88,,normal,RSSSF
+2016-0040,Altos,Manoel,45,,normal,RSSSF
+2016-0040,Flamengo-PI,Calebe,30,,normal,RSSSF
+2016-0041,Corisabbá,Luan,21,,normal,RSSSF
+2016-0041,Corisabbá,Cléber,78,,penalti,RSSSF
+2016-0041,Parnaíba,Charles Chenko,2,,normal,RSSSF
+2016-0042,River-PI,Diego Lira,4,,normal,RSSSF
+2016-0042,River-PI,Diego Lira,76,,normal,RSSSF
+2016-0042,River-PI,Fabinho,69,,normal,RSSSF
+2016-0042,River-PI,Lucas Bacelar,83,,normal,RSSSF
+2016-0043,Parnaíba,Fabiano,68,,normal,RSSSF
+2016-0043,Parnaíba,Idelvando,89,,normal,RSSSF
+2016-0044,Picos,Raphael Freitas,19,,normal,RSSSF
+2016-0044,Picos,Neguinho Paraíba,48,,normal,RSSSF
+2016-0044,Corisabbá,Haddo,70,,normal,RSSSF
+2016-0045,Piauí,SIlas,61,,normal,RSSSF
+2016-0045,Piauí,Robinho,85,,normal,RSSSF
+2016-0045,Parnaíba,Marcos Gasolina,55,,normal,RSSSF
+2016-0046,Caiçara,Leandrinho,78,,normal,RSSSF
+2016-0046,Caiçara,Igor,90,,normal,RSSSF
+2016-0046,Flamengo-PI,Geraldo,33,,normal,RSSSF
+2016-0047,Altos,Ricardo Maranhão,16,,normal,RSSSF
+2016-0047,Altos,Esquerdinha,24,,normal,RSSSF
+2016-0048,River-PI,Índio,20,,normal,RSSSF
+2016-0048,River-PI,Rafinha,30,,normal,RSSSF
+2016-0048,River-PI,Vanderlei,59,,normal,RSSSF
+2016-0048,River-PI,Tote,78,,normal,RSSSF
+2016-0048,River-PI,Esquerdinha,84,,normal,RSSSF
+2016-0048,River-PI,Diego Lira,87,,normal,RSSSF
+2016-0049,Corisabbá,Luan,71,,normal,RSSSF
+2016-0049,Caiçara,Charles,90,,normal,RSSSF
+2016-0050,Altos,Ricardo Maranhão,38,,normal,RSSSF
+2016-0051,Picos,Henrique,10,,normal,RSSSF
+2016-0051,Picos,Felipe,63,,normal,RSSSF
+2016-0051,Picos,Escuro,71,,normal,RSSSF
+2016-0052,Parnaíba,Ramon,8,,penalti,RSSSF
+2016-0052,Parnaíba,Ramon,68,,normal,RSSSF
+2016-0052,Parnaíba,Thiago Granja,48,,normal,RSSSF
+2016-0052,Parnaíba,Renan,53,,normal,RSSSF
+2016-0052,Parnaíba,Jessuí,65,,penalti,RSSSF
+2016-0052,Parnaíba,Cassiano,78,,normal,RSSSF
+2016-0052,Parnaíba,Cassiano,88,,normal,RSSSF
+2016-0052,Parnaíba,Idelvando,82,,normal,RSSSF
+2016-0052,Parnaíba,Idelvando,86,,normal,RSSSF
+2016-0054,River-PI,Vanderlei,28,,normal,RSSSF
+2016-0054,Altos,Thiaguinho,51,,normal,RSSSF
+2016-0055,Flamengo-PI,Augusto,28,,normal,RSSSF
+2016-0055,Flamengo-PI,Augusto,33,,normal,RSSSF
+2016-0055,Flamengo-PI,Capela,,,normal,RSSSF
+2016-0055,Piauí,Juninho Pindaré,36,,normal,RSSSF
+2016-0056,Parnaíba,Jessuí,13,,normal,RSSSF
+2016-0056,Parnaíba,Gilmar Bahia,18,,normal,RSSSF
+2016-0057,Piauí,Alisson,10,,normal,RSSSF
+2016-0057,Piauí,SIlas,54,,normal,RSSSF
+2016-0057,Piauí,SIlas,86,,normal,RSSSF
+2016-0057,Piauí,SIlas,88,,normal,RSSSF
+2016-0057,Corisabbá,Cléber,30,,normal,RSSSF
+2016-0060,River-PI,Fabinho,16,,normal,RSSSF
+2016-0060,River-PI,Diego Lira,26,,normal,RSSSF
+2016-0060,River-PI,Diego Lira,90,2,normal,RSSSF
+2016-0061,Parnaíba,Bahia,7,,normal,RSSSF
+2016-0061,Parnaíba,Jessuí,53,,normal,RSSSF
+2016-0062,Altos,Manoel,12,,normal,RSSSF
+2016-0062,Altos,Manoel,89,,normal,RSSSF
+2016-0062,Altos,Genesis,33,,normal,RSSSF
+2016-0062,Altos,Genesis,47,,normal,RSSSF
+2016-0062,Altos,Netinho,82,,normal,RSSSF
+2016-0064,Piauí,Kelve,40,,normal,RSSSF
+2016-0064,Altos,Pantico,16,,normal,RSSSF
+2016-0064,Altos,Esquerdinha,24,,normal,RSSSF
+2016-0064,Altos,Esquerdinha,33,,normal,RSSSF
+2016-0065,Altos,Genesis,38,,normal,RSSSF
+2016-0065,Altos,Genesis,70,,normal,RSSSF
+2016-0065,Altos,Pimentel,44,,normal,RSSSF
+2016-0065,Altos,Manoel,85,,normal,RSSSF
+2016-0065,Piauí,Testinha,34,,normal,RSSSF
+2016-0065,Piauí,Pablo,71,,normal,RSSSF
+2016-0066,River-PI,Kássio,52,,normal,RSSSF
+2016-0067,River-PI,Rafael Araújo,33,,normal,RSSSF
+2016-0068,Altos,Jean,6,,normal,RSSSF
+2016-0068,Altos,Genesis,15,,normal,RSSSF
+2016-0068,Altos,Esquerdinha,35,,normal,RSSSF
+2016-0068,River-PI,Diego Lira,62,,normal,RSSSF
+2017-0001,Picos,Raphael Freitas,61,,normal,RSSSF
+2017-0001,Picos,Raphael Freitas,87,,normal,RSSSF
+2017-0001,River-PI,Viola,13,,normal,RSSSF
+2017-0001,River-PI,Tety,70,,normal,RSSSF
+2017-0002,Piauí,Ricardo Oliveira,22,,normal,RSSSF
+2017-0002,Piauí,Vitor Salvador,78,,normal,RSSSF
+2017-0002,Altos,Esquerdinha,63,,normal,RSSSF
+2017-0002,Altos,Joelson,75,,normal,RSSSF
+2017-0002,Altos,Joelson,84,,normal,RSSSF
+2017-0003,Flamengo-PI,Victor Recife,19,,normal,RSSSF
+2017-0004,4 de Julho,Pindaré,2,,penalti,RSSSF
+2017-0005,Flamengo-PI,Dudu,6,,normal,RSSSF
+2017-0005,Picos,Candinho,79,,normal,RSSSF
+2017-0005,Picos,Felipe,85,,normal,RSSSF
+2017-0006,River-PI,Viola,29,,normal,RSSSF
+2017-0006,River-PI,Tety,43,,normal,RSSSF
+2017-0007,Picos,Raphael Freitas,61,,normal,RSSSF
+2017-0007,Parnaíba,Marcos Gasolina,14,,normal,RSSSF
+2017-0007,Parnaíba,Daniel,51,,normal,RSSSF
+2017-0007,Parnaíba,Thiago Granja,65,,normal,RSSSF
+2017-0008,4 de Julho,Ted Love,71,,penalti,RSSSF
+2017-0008,Altos,Leone,29,,normal,RSSSF
+2017-0008,Altos,Joelson,74,,penalti,RSSSF
+2017-0009,Flamengo-PI,Eduardo,33,,normal,RSSSF
+2017-0009,Flamengo-PI,Eduardo,77,,normal,RSSSF
+2017-0009,Flamengo-PI,Joninha,88,,normal,RSSSF
+2017-0010,River-PI,Viola,23,,normal,RSSSF
+2017-0010,River-PI,Osmar,45,,normal,RSSSF
+2017-0010,4 de Julho,Pindaré,41,,normal,RSSSF
+2017-0010,4 de Julho,Ted Love,53,,normal,RSSSF
+2017-0011,Parnaíba,Yerién,54,,normal,RSSSF
+2017-0011,Parnaíba,Renan,62,,normal,RSSSF
+2017-0011,Parnaíba,Janio Daniel,74,,normal,RSSSF
+2017-0011,Piauí,Sorín,80,,normal,RSSSF
+2017-0012,Altos,Esquerdinha,72,,normal,RSSSF
+2017-0013,Flamengo-PI,William,27,,normal,RSSSF
+2017-0013,River-PI,Humberto,25,,normal,RSSSF
+2017-0014,Picos,Candinho,79,,normal,RSSSF
+2017-0014,4 de Julho,Ted Love,13,,normal,RSSSF
+2017-0014,4 de Julho,Célio,47,,normal,RSSSF
+2017-0014,4 de Julho,Wilsinho,50,,normal,RSSSF
+2017-0016,Flamengo-PI,Thiaguinho,58,,normal,RSSSF
+2017-0017,River-PI,Viola,26,,normal,RSSSF
+2017-0017,River-PI,Viola,36,,normal,RSSSF
+2017-0018,Piauí,Robério,3,,normal,RSSSF
+2017-0018,Picos,Raphael Freitas,63,,normal,RSSSF
+2017-0018,Picos,Candinho,83,,normal,RSSSF
+2017-0019,Parnaíba,Yerién,47,,normal,RSSSF
+2017-0019,Parnaíba,Yerién,53,,normal,RSSSF
+2017-0019,Flamengo-PI,Barata,78,,normal,RSSSF
+2017-0020,4 de Julho,Régis Pitbull,64,,normal,RSSSF
+2017-0020,Piauí,Didi,76,,normal,RSSSF
+2017-0020,Piauí,Vitor Salvador,84,,normal,RSSSF
+2017-0021,Altos,Manoel,19,,normal,RSSSF
+2017-0022,Flamengo-PI,Miltão,26,,normal,RSSSF
+2017-0022,Parnaíba,Dunga,23,,falta,RSSSF
+2017-0022,Parnaíba,Gilmar Bahia,60,,normal,RSSSF
+2017-0024,Altos,Thiaguinho,38,,normal,RSSSF
+2017-0024,Parnaíba,Tininho,45,,normal,RSSSF
+2017-0024,Parnaíba,Janio Daniel,70,,normal,RSSSF
+2017-0025,Flamengo-PI,Barata,83,,normal,RSSSF
+2017-0025,4 de Julho,Andson,59,,contra,RSSSF
+2017-0025,4 de Julho,Juninho,13,,normal,RSSSF
+2017-0025,4 de Julho,Juninho,40,,normal,RSSSF
+2017-0025,4 de Julho,Juninho,69,,normal,RSSSF
+2017-0026,Altos,Joelson,21,,normal,RSSSF
+2017-0026,Altos,Andre,65,,normal,RSSSF
+2017-0026,Piauí,Alisson,22,,normal,RSSSF
+2017-0027,4 de Julho,Pindaré,,,normal,RSSSF
+2017-0027,Parnaíba,Tininho,18,,normal,RSSSF
+2017-0028,Flamengo-PI,Eduardo,69,,normal,RSSSF
+2017-0028,Flamengo-PI,Eduardo,81,,normal,RSSSF
+2017-0029,River-PI,Viola,17,,normal,RSSSF
+2017-0029,River-PI,Viola,78,,normal,RSSSF
+2017-0029,River-PI,Rodrigo Tíui,30,,normal,RSSSF
+2017-0030,Altos,Joelson,,,normal,RSSSF
+2017-0030,Altos,Tavares,26,,normal,RSSSF
+2017-0030,Altos,Manoel,49,,normal,RSSSF
+2017-0031,Parnaíba,Doda Maranhão,68,,normal,RSSSF
+2017-0031,Parnaíba,Denis,90,3,normal,RSSSF
+2017-0032,Flamengo-PI,Thiaguinho,90,2,normal,RSSSF
+2017-0032,Piauí,Gleydson,23,,normal,RSSSF
+2017-0032,Piauí,Gleydson,66,,normal,RSSSF
+2017-0032,Piauí,Niel,45,2,normal,RSSSF
+2017-0033,Piauí,Gleydson,35,,normal,RSSSF
+2017-0034,4 de Julho,Leandro,20,,normal,RSSSF
+2017-0034,4 de Julho,Maycon,45,,normal,RSSSF
+2017-0034,River-PI,Gabriel,79,,normal,RSSSF
+2017-0034,River-PI,Negueba,87,,normal,RSSSF
+2017-0035,Picos,Raphael Freitas,67,,normal,RSSSF
+2017-0035,Altos,Marconi,45,1,normal,RSSSF
+2017-0035,Altos,Thiaguinho,58,,normal,RSSSF
+2017-0035,Altos,Alex Mineiro,87,,normal,RSSSF
+2017-0036,Piauí,Dudu,9,,falta,RSSSF
+2017-0036,River-PI,Viola,18,,penalti,RSSSF
+2017-0037,River-PI,Wilsinho,56,,normal,RSSSF
+2017-0037,River-PI,Pedra Preta,84,,normal,RSSSF
+2017-0037,Flamengo-PI,Sorato,66,,normal,RSSSF
+2017-0038,4 de Julho,Wilsinho,56,,normal,RSSSF
+2017-0038,4 de Julho,Pedra Preta,84,,normal,RSSSF
+2017-0038,Picos,Sorato,66,,normal,RSSSF
+2017-0039,Altos,Joelson,11,,normal,RSSSF
+2017-0039,Altos,Joelson,28,,normal,RSSSF
+2017-0039,Parnaíba,Thiago Granja,44,,normal,RSSSF
+2017-0039,Parnaíba,Yerién,78,,normal,RSSSF
+2017-0040,Picos,Raphael Freitas,20,,normal,RSSSF
+2017-0040,Picos,Raphael Freitas,60,,normal,RSSSF
+2017-0041,River-PI,Negueba,81,,normal,RSSSF
+2017-0043,Altos,Joelson,49,,normal,RSSSF
+2017-0043,River-PI,Viola,80,,normal,RSSSF
+2017-0043,River-PI,Cleber Lucas,89,,normal,RSSSF
+2017-0046,Altos,Manoel,89,,normal,RSSSF
+2017-0047,River-PI,Viola,19,,normal,RSSSF
+2017-0047,River-PI,Gabriel,35,,normal,RSSSF
+2017-0047,Piauí,Marcelo,72,,normal,RSSSF
+2017-0047,Piauí,Gleydson,77,,normal,RSSSF
+2017-0049,Altos,Manoel,82,,penalti,RSSSF
+2017-0049,Altos,Felipe Macena,90,,normal,RSSSF
+2017-0049,Altos,Patrick,90,3,normal,RSSSF
+2017-0050,Altos,Joelson,23,,normal,RSSSF
+2017-0050,Altos,Manoel,88,,normal,RSSSF
+2017-0050,Parnaíba,Janio Daniel,3,,normal,RSSSF
+2017-0050,Parnaíba,Janio Daniel,86,,normal,RSSSF
+2019-0001,Altos,Luisão,59,,normal,RSSSF
+2019-0001,4 de Julho,Célio Carioca,61,,normal,RSSSF
+2019-0003,Flamengo-PI,Batista,73,,normal,RSSSF
+2019-0004,4 de Julho,Célio Carioca,29,,normal,RSSSF
+2019-0004,4 de Julho,Josy,86,,normal,RSSSF
+2019-0004,Piauí,Brendo,36,,normal,RSSSF
+2019-0005,Parnaíba,Renan,25,,normal,RSSSF
+2019-0005,Parnaíba,Tiago,44,,normal,RSSSF
+2019-0006,River-PI,Roney,53,,normal,RSSSF
+2019-0006,Flamengo-PI,Jhonata,81,,normal,RSSSF
+2019-0008,4 de Julho,Ítalo Pica-Pau,86,,normal,RSSSF
+2019-0009,Parnaíba,Nilsinho,55,,normal,RSSSF
+2019-0009,Piauí,Amorim,81,,normal,RSSSF
+2019-0010,Altos,Raphael Freitas,9,,normal,RSSSF
+2019-0010,Altos,Ramon Baiano,56,,normal,RSSSF
+2019-0010,Altos,Éder Guerreiro,71,,normal,RSSSF
+2019-0011,Flamengo-PI,Christian,33,,normal,RSSSF
+2019-0011,4 de Julho,Maycon Douglas,73,,normal,RSSSF
+2019-0011,4 de Julho,Ítalo Pica-Pau,83,,normal,RSSSF
+2019-0012,River-PI,Roney,56,,normal,RSSSF
+2019-0013,River-PI,Eduardo,10,,normal,RSSSF
+2019-0013,River-PI,Eduardo,37,,normal,RSSSF
+2019-0013,River-PI,Gustavo Henrique,12,,normal,RSSSF
+2019-0014,Flamengo-PI,Polho,46,,normal,RSSSF
+2019-0015,4 de Julho,Neguinho Paraíba,36,,normal,RSSSF
+2019-0015,Altos,Raphael Freitas,62,,normal,RSSSF
+2019-0016,Altos,Dos Santos,25,,normal,RSSSF
+2019-0016,River-PI,Roney,8,,normal,RSSSF
+2019-0016,River-PI,Eder,20,,normal,RSSSF
+2019-0017,Parnaíba,Paulo,38,,normal,RSSSF
+2019-0018,Piauí,Nil,26,,normal,RSSSF
+2019-0018,Piauí,Daniel,43,,normal,RSSSF
+2019-0018,Piauí,Lucas Bacelar,77,,normal,RSSSF
+2019-0018,4 de Julho,Josy,54,,normal,RSSSF
+2019-0019,Altos,Raphael Freitas,28,,normal,RSSSF
+2019-0019,Altos,Raphael Freitas,53,,normal,RSSSF
+2019-0019,Altos,Éder Guerreiro,74,,normal,RSSSF
+2019-0019,Piauí,Jorge,90,3,normal,RSSSF
+2019-0020,4 de Julho,Chapinha,81,,normal,RSSSF
+2019-0021,River-PI,Eduardo,24,,normal,RSSSF
+2019-0021,River-PI,Maceió,72,,normal,RSSSF
+2019-0022,Piauí,Lucas Bacelar,40,,normal,RSSSF
+2019-0022,Piauí,Nil,74,,normal,RSSSF
+2019-0022,Altos,Humberto,37,,normal,RSSSF
+2019-0022,Altos,Humberto,55,,normal,RSSSF
+2019-0022,Altos,Wesley,63,,normal,RSSSF
+2019-0022,Altos,Ramon Baiano,82,,normal,RSSSF
+2019-0023,Piauí,Índio,16,,normal,RSSSF
+2019-0023,Piauí,Nil,58,,normal,RSSSF
+2019-0024,Flamengo-PI,Kelvis Silva,8,,normal,RSSSF
+2019-0024,Flamengo-PI,Jhonata,79,,normal,RSSSF
+2019-0024,Altos,Dos Santos,88,,penalti,RSSSF
+2019-0025,River-PI,Eduardo,54,,normal,RSSSF
+2019-0025,River-PI,Erivelton,78,,normal,RSSSF
+2019-0025,River-PI,Bismarck,90,2,penalti,RSSSF
+2019-0028,Parnaíba,Vitinho,49,,normal,RSSSF
+2019-0028,Parnaíba,Vagner,67,,normal,RSSSF
+2019-0030,4 de Julho,Ítalo Pica-Pau,10,,normal,RSSSF
+2019-0030,4 de Julho,Ítalo Pica-Pau,58,,normal,RSSSF
+2019-0030,Flamengo-PI,Danilo,56,,normal,RSSSF
+2019-0031,River-PI,Eduardo,72,,normal,RSSSF
+2019-0032,Altos,Éder Guerreiro,56,,normal,RSSSF
+2019-0032,4 de Julho,Gilmar Bahia,88,,normal,RSSSF
+2019-0033,River-PI,Biro Biro,18,,normal,RSSSF
+2019-0033,River-PI,Carlos Henrique,20,,normal,RSSSF
+2019-0033,River-PI,Eduardo,50,,normal,RSSSF
+2019-0033,River-PI,Roney,61,,normal,RSSSF
+2019-0034,4 de Julho,Ted Love,56,,normal,RSSSF
+2019-0034,Altos,Ancelmo,43,,normal,RSSSF
+2019-0034,Altos,Éder Guerreiro,89,,normal,RSSSF
+2019-0035,Altos,Manoel,6,,falta,RSSSF
+2019-0035,Altos,Ancelmo,39,,normal,RSSSF
+2019-0035,River-PI,Eduardo,10,,penalti,RSSSF
+2019-0035,River-PI,Roney,52,,normal,RSSSF
+2019-0035,River-PI,Rhuann,81,,normal,RSSSF
+2019-0036,River-PI,Cris Maranhense,23,,normal,RSSSF
+2019-0036,River-PI,Bismarck,42,,normal,RSSSF
+2019-0036,River-PI,Eduardo,57,,normal,RSSSF
+2020-0001,Picos,Sassá,30,,normal,RSSSF
+2020-0001,Picos,Pedro Henrique,67,,falta,RSSSF
+2020-0001,River-PI,Eduardo,19,,penalti,RSSSF
+2020-0002,Piauí,Levi,71,,normal,RSSSF
+2020-0002,4 de Julho,Ted Love,66,,penalti,RSSSF
+2020-0003,Altos,Klenisson,52,,normal,RSSSF
+2020-0003,Altos,Leandro Amorim,63,,normal,RSSSF
+2020-0003,Timon-PI,Dênis,6,,normal,RSSSF
+2020-0004,Flamengo-PI,Índio Pernambucano,24,,normal,RSSSF
+2020-0004,Flamengo-PI,Dalton,64,,normal,RSSSF
+2020-0005,4 de Julho,Ted Love,27,,normal,RSSSF
+2020-0005,Parnaíba,Alexandre,45,3,normal,RSSSF
+2020-0006,Timon-PI,Fernandinho,37,,normal,RSSSF
+2020-0006,Picos,Sassá,11,,normal,RSSSF
+2020-0006,Picos,Sassá,30,,normal,RSSSF
+2020-0007,Altos,Alex Mineiro,5,,normal,RSSSF
+2020-0007,Altos,Jânio Daniel,35,,penalti,RSSSF
+2020-0009,River-PI,Bismarck,69,,normal,RSSSF
+2020-0009,Piauí,Pitombeira,68,,normal,RSSSF
+2020-0010,Timon-PI,Matheus,33,,normal,RSSSF
+2020-0010,Timon-PI,Tonhão,52,,normal,RSSSF
+2020-0010,Flamengo-PI,Marcos Gasolina,45,1,normal,RSSSF
+2020-0010,Flamengo-PI,Matheus,90,1,normal,RSSSF
+2020-0011,Altos,Thiaguinho,75,,normal,RSSSF
+2020-0011,Altos,Jânio Daniel,87,,penalti,RSSSF
+2020-0011,Piauí,Matheus Guedes,38,,normal,RSSSF
+2020-0012,Parnaíba,Juninho,35,,penalti,RSSSF
+2020-0014,Parnaíba,Juninho Arcanjo,44,,normal,RSSSF
+2020-0015,Piauí,Matheus Guedes,45,3,normal,RSSSF
+2020-0015,Picos,Sassá,32,,normal,RSSSF
+2020-0015,Picos,Pedro Henrique,38,,normal,RSSSF
+2020-0015,Picos,Eder Guerreiro,57,,normal,RSSSF
+2020-0017,4 de Julho,Ítalo Pica-Pau,4,,normal,RSSSF
+2020-0017,4 de Julho,Ricardo Sena,61,,normal,RSSSF
+2020-0017,4 de Julho,Ted Love,86,,normal,RSSSF
+2020-0018,Timon-PI,Tonhão,77,,normal,RSSSF
+2020-0018,River-PI,Romário Rodrigues,6,,normal,RSSSF
+2020-0018,River-PI,Romário Rodrigues,36,,normal,RSSSF
+2020-0018,River-PI,Jean Natal,43,,normal,RSSSF
+2020-0018,River-PI,Emerson,45,,normal,RSSSF
+2020-0018,River-PI,Cris Maranhense,81,,normal,RSSSF
+2020-0019,Picos,Raphael Freitas,74,,normal,RSSSF
+2020-0020,Altos,Leandro Amorim,27,,normal,RSSSF
+2020-0020,Altos,Jânio Daniel,40,,normal,RSSSF
+2020-0020,Parnaíba,Genildo,11,,normal,RSSSF
+2020-0020,Parnaíba,Leandro Amorim,48,,contra,RSSSF
+2020-0021,Timon-PI,Natan,29,,normal,RSSSF
+2020-0021,Timon-PI,Gleyson,51,,normal,RSSSF
+2020-0021,Timon-PI,Tonhão,57,,penalti,RSSSF
+2020-0021,Piauí,Zezinho,32,,normal,RSSSF
+2020-0022,River-PI,Érico Júnior,32,,normal,RSSSF
+2020-0022,4 de Julho,Daniel,13,,normal,RSSSF
+2020-0022,4 de Julho,Ricardo Sena,20,,normal,RSSSF
+2020-0023,Parnaíba,Genildo,28,,normal,RSSSF
+2020-0023,Parnaíba,Sukita,34,,normal,RSSSF
+2020-0023,Flamengo-PI,Caio Acaraú,47,,normal,RSSSF
+2020-0023,Flamengo-PI,Índio Pernambucano,55,,normal,RSSSF
+2020-0024,Flamengo-PI,Índio Pernambucano,13,,normal,RSSSF
+2020-0024,Flamengo-PI,Lucas Bacelar,90,8,normal,RSSSF
+2020-0024,Piauí,Levi,3,,normal,RSSSF
+2020-0024,Piauí,Zezinho,68,,normal,RSSSF
+2020-0024,Piauí,Zezinho,90,4,normal,RSSSF
+2020-0025,4 de Julho,Ted Love,13,,normal,RSSSF
+2020-0025,4 de Julho,Ted Love,67,,normal,RSSSF
+2020-0025,4 de Julho,Ítalo Pica-Pau,22,,normal,RSSSF
+2020-0025,4 de Julho,Ricardo Sena,44,,normal,RSSSF
+2020-0025,4 de Julho,Diguinho,70,,normal,RSSSF
+2020-0027,4 de Julho,Ítalo Pica-Pau,45,2,normal,RSSSF
+2020-0027,Altos,Thiaguinho,35,,normal,RSSSF
+2020-0028,Parnaíba,Juninho Arcanjo,17,,falta,RSSSF
+2020-0028,Parnaíba,Juninho Arcanjo,61,,normal,RSSSF
+2020-0029,4 de Julho,Ted Love,39,,normal,RSSSF
+2020-0029,4 de Julho,Ted Love,48,,normal,RSSSF
+2020-0030,Timon-PI,Gleyson,10,,normal,RSSSF
+2020-0030,Altos,Betinho,3,,normal,RSSSF
+2020-0030,Altos,Betinho,11,,normal,RSSSF
+2020-0030,Altos,Alex Mineiro,40,,normal,RSSSF
+2020-0030,Altos,Rivaldo,88,,normal,RSSSF
+2020-0031,Altos,Netinho,78,,normal,RSSSF
+2020-0032,Picos,Raphael Freitas,40,,normal,RSSSF
+2020-0032,Picos,Raphael Freitas,58,,normal,RSSSF
+2020-0032,Picos,Raphael Freitas,69,,normal,RSSSF
+2020-0032,Timon-PI,Edinho,47,,normal,RSSSF
+2020-0033,Parnaíba,Genildo,22,,normal,RSSSF
+2020-0033,Parnaíba,Ciro Sena,39,,normal,RSSSF
+2020-0033,4 de Julho,Ted Love,47,,penalti,RSSSF
+2020-0033,4 de Julho,Ted Love,49,,normal,RSSSF
+2020-0034,Altos,Thiaguinho,38,,normal,RSSSF
+2020-0034,Flamengo-PI,Caio Acaraú,53,,normal,RSSSF
+2020-0034,Flamengo-PI,William,57,,normal,RSSSF
+2020-0035,Picos,Rômulo,47,,normal,RSSSF
+2020-0036,Flamengo-PI,Fornazari,4,,normal,RSSSF
+2020-0036,Flamengo-PI,Fornazari,34,,normal,RSSSF
+2020-0036,Flamengo-PI,Índio Pernambucano,72,,normal,RSSSF
+2020-0036,Timon-PI,Juninho,74,,normal,RSSSF
+2020-0037,Altos,Echeverria,39,,normal,RSSSF
+2020-0037,Altos,Thiaguinho,82,,normal,RSSSF
+2020-0038,4 de Julho,Maycon Douglas,11,,normal,RSSSF
+2020-0039,River-PI,Diego Aragão,47,,normal,RSSSF
+2020-0039,River-PI,Erivan,81,,normal,RSSSF
+2020-0039,River-PI,Max,83,,penalti,RSSSF
+2020-0041,River-PI,Weslley Smith,58,,normal,RSSSF
+2020-0042,Parnaíba,Lenilson,49,,normal,RSSSF
+2020-0043,4 de Julho,Ítalo Pica-Pau,17,,penalti,RSSSF
+2020-0043,4 de Julho,Dudu,22,,normal,RSSSF
+2020-0043,4 de Julho,Daniel,64,,normal,RSSSF
+2020-0044,River-PI,André Penalva,7,,normal,RSSSF
+2020-0044,Altos,Manoel,55,,normal,RSSSF
+2020-0048,4 de Julho,Daniel,19,,normal,RSSSF
+2020-0048,4 de Julho,Dudu,72,,normal,RSSSF
+2020-0048,River-PI,Ronald,10,,normal,RSSSF
+2020-0050,Flamengo-PI,Carlos,77,,normal,RSSSF
+2020-0050,Picos,Marquinho,42,,normal,RSSSF
+2020-0050,Picos,Rhuann,66,,normal,RSSSF
+2020-0051,Piauí,Júnior Saudade,63,,penalti,RSSSF
+2020-0051,Timon-PI,Pelezinho,27,,normal,RSSSF
+2020-0051,Timon-PI,Pelezinho,56,,normal,RSSSF
+2020-0052,Piauí,Gustavo,43,,normal,RSSSF
+2020-0052,Piauí,Júnior Saudade,56,,normal,RSSSF
+2020-0052,Piauí,Guilherme,68,,normal,RSSSF
+2020-0052,Piauí,Levi,85,,normal,RSSSF
+2020-0052,Flamengo-PI,Cassiano,16,,normal,RSSSF
+2020-0052,Flamengo-PI,Dudu,40,,normal,RSSSF
+2020-0052,Flamengo-PI,Carlos,88,,normal,RSSSF
+2020-0053,Picos,Rhuann,19,,normal,RSSSF
+2020-0053,Picos,Rhuann,37,,normal,RSSSF
+2020-0053,Picos,Raphael Freitas,45,1,penalti,RSSSF
+2020-0054,River-PI,Giovani,20,,normal,RSSSF
+2020-0054,River-PI,Erivan,53,,normal,RSSSF
+2020-0054,Parnaíba,Rodrigo Mucuri,48,,normal,RSSSF
+2020-0055,Altos,Klenisson,71,,normal,RSSSF
+2020-0055,Altos,Klenisson,76,,normal,RSSSF
+2020-0056,River-PI,João Gabriel,82,,normal,RSSSF
+2020-0056,Timon-PI,Thalyson,79,,normal,RSSSF
+2020-0057,4 de Julho,Dudu,35,,normal,RSSSF
+2020-0057,4 de Julho,Ítalo Pica-Pau,45,1,normal,RSSSF
+2020-0058,Picos,Rhuann,17,,normal,RSSSF
+2020-0058,Picos,Rhuann,90,4,normal,RSSSF
+2020-0058,Picos,Heitor,82,,normal,RSSSF
+2020-0058,4 de Julho,Ted Love,46,,normal,RSSSF
+2021-0001,Parnaíba,Raphael Freitas,37,,contra,RSSSF
+2021-0002,4 de Julho,Dudu Beberibe,63,,normal,RSSSF
+2021-0002,Fluminense-PI,Bismarck,42,,normal,RSSSF
+2021-0002,Fluminense-PI,Alisson Costa,45,6,normal,RSSSF
+2021-0003,Altos,Manoel Cristiano,89,,normal,RSSSF
+2021-0003,Flamengo-PI,Waldir,14,,normal,RSSSF
+2021-0004,Altos,Dos Santos,34,,normal,RSSSF
+2021-0004,Altos,Tiago,76,,normal,RSSSF
+2021-0005,4 de Julho,Diguinho,2,,normal,RSSSF
+2021-0006,River-PI,Wellington,9,,normal,RSSSF
+2021-0007,Flamengo-PI,Fábio Júnior,23,,normal,RSSSF
+2021-0007,Parnaíba,Jânio,20,,normal,RSSSF
+2021-0007,Parnaíba,Luan,90,3,normal,RSSSF
+2021-0008,Flamengo-PI,Wembley,90,3,normal,RSSSF
+2021-0008,Flamengo-PI,Juninho,90,4,normal,RSSSF
+2021-0009,Parnaíba,Jânio,90,5,normal,RSSSF
+2021-0009,Fluminense-PI,Juninho,39,,normal,RSSSF
+2021-0011,River-PI,Wilson,8,,normal,RSSSF
+2021-0011,River-PI,Netho,24,,normal,RSSSF
+2021-0011,4 de Julho,José Toninho,54,,contra,RSSSF
+2021-0011,4 de Julho,Etinho,84,,normal,RSSSF
+2021-0012,Parnaíba,Jânio,90,5,penalti,RSSSF
+2021-0012,Altos,Klenisson,65,,normal,RSSSF
+2021-0013,Fluminense-PI,Alisson Costa,55,,penalti,RSSSF
+2021-0013,River-PI,Jader,51,,normal,RSSSF
+2021-0013,River-PI,Wilson,89,,normal,RSSSF
+2021-0015,Tiradentes-PI,Romarinho,28,,penalti,RSSSF
+2021-0016,Parnaíba,Jânio,90,7,penalti,RSSSF
+2021-0017,Altos,Manoel Cristiano,38,,normal,RSSSF
+2021-0017,Altos,Betinho,42,,normal,RSSSF
+2021-0018,Tiradentes-PI,Audálio,13,,contra,RSSSF
+2021-0018,Tiradentes-PI,Matheus,24,,normal,RSSSF
+2021-0018,Flamengo-PI,Waldir,41,,normal,RSSSF
+2021-0018,Flamengo-PI,Barata,80,,normal,RSSSF
+2021-0019,Picos,Jairo,43,,normal,RSSSF
+2021-0019,Picos,Raphael Freitas,45,3,normal,RSSSF
+2021-0019,Fluminense-PI,Eduardo,30,,penalti,RSSSF
+2021-0019,Fluminense-PI,Bismarck,81,,normal,RSSSF
+2021-0019,Fluminense-PI,Hiago,86,,normal,RSSSF
+2021-0020,River-PI,Allan,38,,normal,RSSSF
+2021-0020,River-PI,Wilson,70,,normal,RSSSF
+2021-0020,River-PI,Jader,70,,normal,RSSSF
+2021-0020,Parnaíba,Danilo,40,,normal,RSSSF
+2021-0020,Parnaíba,Junior,81,,normal,RSSSF
+2021-0021,4 de Julho,Dudu Beberibe,35,,penalti,RSSSF
+2021-0021,4 de Julho,Ted Love,45,,normal,RSSSF
+2021-0021,4 de Julho,João Pedro,68,,normal,RSSSF
+2021-0021,4 de Julho,Esquerdinha,82,,normal,RSSSF
+2021-0022,Fluminense-PI,Júnior Chicão,13,,normal,RSSSF
+2021-0022,Flamengo-PI,Fábio Júnior,21,,penalti,RSSSF
+2021-0023,Parnaíba,Jocivan,23,,normal,RSSSF
+2021-0023,Tiradentes-PI,Danilo,72,,normal,RSSSF
+2021-0025,Tiradentes-PI,Romarinho,37,,normal,RSSSF
+2021-0025,Fluminense-PI,Juninho,3,,normal,RSSSF
+2021-0025,Fluminense-PI,Bismarck,90,5,normal,RSSSF
+2021-0026,Picos,Gabriel,1,,normal,RSSSF
+2021-0026,Altos,Lucas,7,,normal,RSSSF
+2021-0027,Tiradentes-PI,Matheus,58,,normal,RSSSF
+2021-0028,Picos,Gabriel,33,,normal,RSSSF
+2021-0028,Picos,Raphael Freitas,70,,penalti,RSSSF
+2021-0028,Parnaíba,Jânio,50,,normal,RSSSF
+2021-0030,River-PI,Clennyson,4,,normal,RSSSF
+2021-0030,River-PI,Ikson,49,,normal,RSSSF
+2021-0030,River-PI,Kevanylson,87,,normal,RSSSF
+2021-0030,Picos,Gabriel,70,,normal,RSSSF
+2021-0030,Picos,Caíque,85,,normal,RSSSF
+2021-0031,4 de Julho,Ted Love,16,,normal,RSSSF
+2021-0031,4 de Julho,Esquerdinha,54,,normal,RSSSF
+2021-0031,Tiradentes-PI,Davi,6,,normal,RSSSF
+2021-0032,Parnaíba,Jânio,3,,normal,RSSSF
+2021-0032,Parnaíba,Jânio,13,,normal,RSSSF
+2021-0032,Parnaíba,Jânio,61,,penalti,RSSSF
+2021-0032,Flamengo-PI,Diego,54,,normal,RSSSF
+2021-0033,Fluminense-PI,Bismarck,10,,normal,RSSSF
+2021-0033,Fluminense-PI,Bismarck,28,,penalti,RSSSF
+2021-0033,Fluminense-PI,Lopeu,34,,normal,RSSSF
+2021-0033,Fluminense-PI,Alisson Costa,90,4,normal,RSSSF
+2021-0034,Flamengo-PI,Waldir,22,,normal,RSSSF
+2021-0034,Flamengo-PI,Audálio,37,,normal,RSSSF
+2021-0034,Flamengo-PI,João Paulo,90,5,normal,RSSSF
+2021-0034,River-PI,Robinho,62,,normal,RSSSF
+2021-0034,River-PI,Juninho,85,,penalti,RSSSF
+2021-0035,Picos,Raphael Freitas,3,,normal,RSSSF
+2021-0036,4 de Julho,Esquerdinha,12,,normal,RSSSF
+2021-0036,4 de Julho,Etinho,66,,normal,RSSSF
+2021-0036,4 de Julho,Etinho,79,,normal,RSSSF
+2021-0036,Altos,Manoel Cristiano,15,,normal,RSSSF
+2021-0036,Altos,Manoel Cristiano,37,,penalti,RSSSF
+2021-0036,Altos,Manoel Cristiano,57,,normal,RSSSF
+2021-0036,Altos,Manoel Cristiano,63,,normal,RSSSF
+2021-0037,4 de Julho,Vítor Recife,40,,normal,RSSSF
+2021-0037,Picos,Júnior Juazeiro,45,1,normal,RSSSF
+2021-0038,Flamengo-PI,Waldir,1,,normal,RSSSF
+2021-0038,Flamengo-PI,André Beleza,6,,normal,RSSSF
+2021-0038,Flamengo-PI,Palito,79,,normal,RSSSF
+2021-0038,Flamengo-PI,Levi,83,,normal,RSSSF
+2021-0039,Parnaíba,Radamés,75,,normal,RSSSF
+2021-0039,4 de Julho,Esquerdinha,7,,normal,RSSSF
+2021-0040,River-PI,Ikson,1,,normal,RSSSF
+2021-0040,Fluminense-PI,Juninho,15,,normal,RSSSF
+2021-0040,Fluminense-PI,Gleison Ferreira,55,,normal,RSSSF
+2021-0041,Tiradentes-PI,Adaílton,86,,normal,RSSSF
+2021-0041,Altos,Klenisson,9,,normal,RSSSF
+2021-0041,Altos,Manoel Cristiano,64,,penalti,RSSSF
+2021-0041,Altos,Betinho,78,,normal,RSSSF
+2021-0042,Flamengo-PI,Waldir,7,,normal,RSSSF
+2021-0043,4 de Julho,Hiltinho,32,,normal,RSSSF
+2021-0044,Altos,Klenisson,3,,normal,RSSSF
+2021-0044,Altos,Betinho,75,,normal,RSSSF
+2021-0045,Fluminense-PI,Juninho,12,,normal,RSSSF
+2021-0045,Fluminense-PI,Eduardo,15,,normal,RSSSF
+2021-0045,Picos,Edvaine,24,,normal,RSSSF
+2021-0047,Altos,Manoel Cristiano,51,,penalti,RSSSF
+2021-0047,Altos,Manoel Cristiano,72,,normal,RSSSF
+2021-0047,Altos,Betinho,88,,normal,RSSSF
+2021-0047,Parnaíba,Jânio,70,,penalti,RSSSF
+2021-0048,Flamengo-PI,André Beleza,80,,penalti,RSSSF
+2021-0048,Flamengo-PI,Waldir,87,,normal,RSSSF
+2021-0048,Tiradentes-PI,Pederzoli,14,,normal,RSSSF
+2021-0049,4 de Julho,Hiltinho,50,,normal,RSSSF
+2021-0050,Altos,Betinho,19,,normal,RSSSF
+2021-0050,Altos,Manoel Cristiano,70,,normal,RSSSF
+2021-0050,Altos,Juninho,72,,normal,RSSSF
+2021-0051,Tiradentes-PI,Matheus,12,,normal,RSSSF
+2021-0051,Tiradentes-PI,Matheus,69,,penalti,RSSSF
+2021-0051,Tiradentes-PI,Lauro Francisco,54,,normal,RSSSF
+2021-0051,Tiradentes-PI,Pederzoli,59,,penalti,RSSSF
+2021-0051,Parnaíba,Renan,14,,normal,RSSSF
+2021-0052,Fluminense-PI,Gleison Ferreira,19,,normal,RSSSF
+2021-0052,Fluminense-PI,Lopeu,22,,normal,RSSSF
+2021-0052,Fluminense-PI,Lopeu,49,,normal,RSSSF
+2021-0052,Fluminense-PI,Eduardo,38,,penalti,RSSSF
+2021-0053,4 de Julho,Cinélton,32,,normal,RSSSF
+2021-0053,4 de Julho,Hiltinho,50,,normal,RSSSF
+2021-0053,4 de Julho,Dudu Beberibe,57,,normal,RSSSF
+2021-0053,Flamengo-PI,André Beleza,15,,penalti,RSSSF
+2021-0054,Altos,Cesinha,55,,normal,RSSSF
+2021-0054,Picos,Bruno Ocara,59,,normal,RSSSF
+2021-0055,Tiradentes-PI,Pederzoli,40,,normal,RSSSF
+2021-0056,Parnaíba,Radamés,51,,normal,RSSSF
+2021-0056,River-PI,Marcelo,57,,normal,RSSSF
+2022-0001,Fluminense-PI,Mário Sérgio,23,,normal,RSSSF
+2022-0001,Fluminense-PI,Mário Sérgio,63,,normal,RSSSF
+2022-0001,Fluminense-PI,Bismarck,55,,normal,RSSSF
+2022-0003,Oeirense,Sávio,79,,normal,RSSSF
+2022-0003,River-PI,Gleisinho,76,,normal,RSSSF
+2022-0004,Corisabbá,Jeferson,50,,normal,RSSSF
+2022-0004,Corisabbá,Erverson,75,,penalti,RSSSF
+2022-0004,Altos,Marconi,16,,normal,RSSSF
+2022-0004,Altos,Betinho,60,,normal,RSSSF
+2022-0005,Fluminense-PI,Janeudo,34,,penalti,RSSSF
+2022-0005,Fluminense-PI,Mário Sérgio,47,,normal,RSSSF
+2022-0005,Fluminense-PI,Mário Sérgio,75,,normal,RSSSF
+2022-0005,Fluminense-PI,Pio,49,,normal,RSSSF
+2022-0006,4 de Julho,Wallace,51,,normal,RSSSF
+2022-0007,Altos,Betinho,22,,normal,RSSSF
+2022-0007,Altos,Betinho,78,,normal,RSSSF
+2022-0007,Altos,Acrizio,31,,normal,RSSSF
+2022-0008,River-PI,Gleisinho,10,,normal,RSSSF
+2022-0008,River-PI,Juninho Arcanjo,31,,penalti,RSSSF
+2022-0008,River-PI,Adeilson,87,,normal,RSSSF
+2022-0009,Oeirense,Aurélio,72,,normal,RSSSF
+2022-0010,Parnaíba,Isac,87,,normal,RSSSF
+2022-0010,4 de Julho,Sidney,59,,normal,RSSSF
+2022-0011,Fluminense-PI,Edu Oliveira,69,,normal,RSSSF
+2022-0011,Fluminense-PI,Pio,90,2,normal,RSSSF
+2022-0012,River-PI,Marciano,54,,normal,RSSSF
+2022-0012,River-PI,Juninho Arcanjo,58,,normal,RSSSF
+2022-0013,Parnaíba,Kakim,45,,normal,RSSSF
+2022-0013,Parnaíba,Alex Maranhão,58,,normal,RSSSF
+2022-0014,Fluminense-PI,Eduardo,64,,normal,RSSSF
+2022-0014,4 de Julho,Mário Sérgio,6,,contra,RSSSF
+2022-0015,River-PI,Marciano,25,,normal,RSSSF
+2022-0016,Oeirense,Muller Fernandes,57,,normal,RSSSF
+2022-0016,Corisabbá,Éder Guerreiro,47,,normal,RSSSF
+2022-0017,Altos,Manoel,75,,normal,RSSSF
+2022-0018,Flamengo-PI,Charles,34,,normal,RSSSF
+2022-0018,Flamengo-PI,Caio,37,,normal,RSSSF
+2022-0018,Corisabbá,Kary,58,,normal,RSSSF
+2022-0018,Corisabbá,Erverson,66,,normal,RSSSF
+2022-0018,Corisabbá,Erverson,87,,normal,RSSSF
+2022-0019,Parnaíba,Isac,13,,normal,RSSSF
+2022-0019,Parnaíba,Isac,45,1,normal,RSSSF
+2022-0019,Parnaíba,Alex Maranhão,16,,normal,RSSSF
+2022-0019,Parnaíba,Kakim,59,,normal,RSSSF
+2022-0019,Oeirense,Rogério Sena,69,,normal,RSSSF
+2022-0020,4 de Julho,Ítalo Pica-Pau,52,,normal,RSSSF
+2022-0021,Oeirense,Muller,35,,normal,RSSSF
+2022-0021,Oeirense,Rogério Sena,72,,normal,RSSSF
+2022-0021,Fluminense-PI,Michel,9,,normal,RSSSF
+2022-0021,Fluminense-PI,Mário Sérgio,10,,normal,RSSSF
+2022-0021,Fluminense-PI,Pio,70,,normal,RSSSF
+2022-0022,River-PI,Emerson,25,,normal,RSSSF
+2022-0022,River-PI,Nilo,60,,normal,RSSSF
+2022-0022,Parnaíba,Kakim,22,,normal,RSSSF
+2022-0022,Parnaíba,Ângelo,51,,normal,RSSSF
+2022-0024,Parnaíba,Yierin,84,,normal,RSSSF
+2022-0025,River-PI,Jomar,22,,normal,RSSSF
+2022-0025,River-PI,Juninho Arcanjo,40,,normal,RSSSF
+2022-0025,River-PI,Marciano,46,,normal,RSSSF
+2022-0025,Fluminense-PI,Pio,16,,normal,RSSSF
+2022-0025,Fluminense-PI,Tarcísio,48,,normal,RSSSF
+2022-0025,Fluminense-PI,Mário Sérgio,58,,normal,RSSSF
+2022-0025,Fluminense-PI,Mário Sérgio,90,1,normal,RSSSF
+2022-0025,Fluminense-PI,Eduardo,72,,normal,RSSSF
+2022-0026,Altos,Manoel,32,,normal,RSSSF
+2022-0026,Altos,Betinho,48,,normal,RSSSF
+2022-0026,Altos,Betinho,50,,normal,RSSSF
+2022-0026,Altos,Elielton,64,,normal,RSSSF
+2022-0027,Corisabbá,Erverson,41,,normal,RSSSF
+2022-0027,Corisabbá,Pedro Santos,86,,normal,RSSSF
+2022-0027,4 de Julho,Leandro Costa,63,,normal,RSSSF
+2022-0027,4 de Julho,Cinelton,87,,normal,RSSSF
+2022-0027,4 de Julho,Mauro,90,5,normal,RSSSF
+2022-0028,Fluminense-PI,Mário Sérgio,2,,normal,RSSSF
+2022-0028,Fluminense-PI,Mário Sérgio,72,,normal,RSSSF
+2022-0028,Fluminense-PI,Mário Sérgio,78,,normal,RSSSF
+2022-0028,Fluminense-PI,Michel,33,,normal,RSSSF
+2022-0028,Fluminense-PI,Alex Maranhão,70,,contra,RSSSF
+2022-0029,4 de Julho,João Pedro,56,,normal,RSSSF
+2022-0030,Fluminense-PI,Mário Sérgio,45,3,normal,RSSSF
+2022-0030,Fluminense-PI,Mário Sérgio,59,,normal,RSSSF
+2022-0030,Fluminense-PI,Ramon,55,,normal,RSSSF
+2022-0030,Fluminense-PI,Tarcísio,74,,normal,RSSSF
+2022-0031,Corisabbá,Maxwell,56,,contra,RSSSF
+2022-0031,Corisabbá,Paulo Júnior,72,,normal,RSSSF
+2022-0031,River-PI,Adeilson,37,,normal,RSSSF
+2022-0032,Altos,Betinho,73,,normal,RSSSF
+2022-0033,Flamengo-PI,Willian Carioca,5,,normal,RSSSF
+2022-0033,Oeirense,João Paulo,45,,normal,RSSSF
+2022-0033,Oeirense,Caio,52,,normal,RSSSF
+2022-0034,4 de Julho,Wallace,7,,penalti,RSSSF
+2022-0034,4 de Julho,Pedrinho,8,,normal,RSSSF
+2022-0034,4 de Julho,Pedrinho,55,,normal,RSSSF
+2022-0034,4 de Julho,João Pedro,47,,normal,RSSSF
+2022-0034,4 de Julho,Rincon,89,,normal,RSSSF
+2022-0035,Fluminense-PI,Michel,59,,normal,RSSSF
+2022-0036,Oeirense,João Paulo,15,,normal,RSSSF
+2022-0036,4 de Julho,Mauro,45,3,normal,RSSSF
+2022-0037,River-PI,Bruno Gomes,9,,normal,RSSSF
+2022-0037,River-PI,Gleisinho,22,,normal,RSSSF
+2022-0037,River-PI,Wilson Potiguar,45,,normal,RSSSF
+2022-0037,River-PI,Gersinho,67,,normal,RSSSF
+2022-0037,River-PI,Gersinho,74,,normal,RSSSF
+2022-0037,Flamengo-PI,Tito,35,,normal,RSSSF
+2022-0038,Parnaíba,Isac,28,,normal,RSSSF
+2022-0039,Altos,Manoel,40,,normal,RSSSF
+2022-0039,Altos,Manoel,44,,normal,RSSSF
+2022-0039,Corisabbá,Vinícius,48,,normal,RSSSF
+2022-0039,Corisabbá,Éder Guerreiro,87,,normal,RSSSF
+2022-0040,River-PI,Adeilson,1,,normal,RSSSF
+2022-0040,Oeirense,Aurélio,17,,normal,RSSSF
+2022-0041,Altos,Elielton,11,,normal,RSSSF
+2022-0042,Corisabbá,Netho,40,,normal,RSSSF
+2022-0042,Oeirense,Rayro,52,,normal,RSSSF
+2022-0043,Parnaíba,Isac,57,,normal,RSSSF
+2022-0043,Parnaíba,Gilmar Bahia,61,,normal,RSSSF
+2022-0043,Parnaíba,Alan Fabrício,76,,normal,RSSSF
+2022-0043,Parnaíba,Papel,85,,normal,RSSSF
+2022-0044,4 de Julho,Rincon,8,,normal,RSSSF
+2022-0044,Fluminense-PI,Mário Sérgio,65,,normal,RSSSF
+2022-0045,River-PI,Ju Alagoano,87,,normal,RSSSF
+2022-0046,Altos,Tibiri,28,,normal,RSSSF
+2022-0046,Altos,Tibiri,55,,normal,RSSSF
+2022-0046,Altos,Manoel,31,,normal,RSSSF
+2022-0046,Altos,Manoel,61,,normal,RSSSF
+2022-0046,Altos,Manoel,90,,normal,RSSSF
+2022-0046,Altos,Lucas Sousa,34,,normal,RSSSF
+2022-0046,Altos,Netinho,88,,normal,RSSSF
+2022-0046,Flamengo-PI,João Vitor,73,,normal,RSSSF
+2022-0047,River-PI,Andrey,76,,normal,RSSSF
+2022-0048,Parnaíba,Lussandro,2,,normal,RSSSF
+2022-0048,Altos,Manoel,7,,normal,RSSSF
+2022-0049,Corisabbá,PH,8,,normal,RSSSF
+2022-0049,Corisabbá,Jadson,34,,normal,RSSSF
+2022-0050,Altos,Wilsinho,8,,contra,RSSSF
+2022-0051,Parnaíba,Isac,37,,normal,RSSSF
+2022-0053,4 de Julho,Ítalo Pica-Pau,58,,normal,RSSSF
+2022-0053,4 de Julho,Rincon,79,,normal,RSSSF
+2022-0054,Parnaíba,Isac,84,,normal,RSSSF
+2022-0054,Parnaíba,Kakim,90,1,normal,RSSSF
+2022-0054,River-PI,Gleisinho,63,,normal,RSSSF
+2022-0055,Fluminense-PI,Janeudo,12,,normal,RSSSF
+2022-0055,Fluminense-PI,Júnior Quixadá,80,,normal,RSSSF
+2022-0055,Oeirense,Júnior Juazeiro,53,,normal,RSSSF
+2022-0056,Altos,Danillo Bala,7,,penalti,RSSSF
+2022-0056,Altos,Danillo Bala,19,,normal,RSSSF
+2022-0056,Altos,Danillo Bala,38,,normal,RSSSF
+2022-0056,Altos,Willian,9,,normal,RSSSF
+2022-0056,Altos,Lucas Sousa,49,,normal,RSSSF
+2022-0056,Altos,Stuart,56,,normal,RSSSF
+2022-0057,Parnaíba,Isac,41,,normal,RSSSF
+2022-0057,Parnaíba,Paulinho,45,2,normal,RSSSF
+2022-0057,Parnaíba,Vinícius Leandro,46,,contra,RSSSF
+2022-0058,4 de Julho,Mauro,52,,normal,RSSSF
+2022-0058,Fluminense-PI,Mário Sérgio,39,,normal,RSSSF
+2022-0059,Fluminense-PI,Mário Sérgio,34,,normal,RSSSF
+2022-0060,Altos,Tibiri,88,,normal,RSSSF
+2022-0060,Altos,Manoel,90,1,normal,RSSSF
+2022-0061,Fluminense-PI,Tiaguinho,81,,normal,RSSSF
+2022-0062,Parnaíba,Isac,45,2,normal,RSSSF
+2023-0001,Fluminense-PI,Janeudo,45,3,penalti,RSSSF
+2023-0002,Altos,Giovanni,4,,normal,RSSSF
+2023-0002,Altos,Yan,47,,normal,RSSSF
+2023-0002,Altos,Mikael,90,2,normal,RSSSF
+2023-0004,Parnaíba,Kakim,42,,normal,RSSSF
+2023-0004,Parnaíba,Paulinho,67,,normal,RSSSF
+2023-0005,Fluminense-PI,Augusto,26,,normal,RSSSF
+2023-0005,Fluminense-PI,Lucão,80,,normal,RSSSF
+2023-0005,Corisabbá,João Victor,83,,normal,RSSSF
+2023-0006,4 de Julho,Pica-pau,19,,normal,RSSSF
+2023-0006,River-PI,Mateuzinho,90,3,normal,RSSSF
+2023-0009,4 de Julho,Edson Kapa,88,,normal,RSSSF
+2023-0010,River-PI,Hadrian,13,,normal,RSSSF
+2023-0010,River-PI,Hadrian,55,,normal,RSSSF
+2023-0010,River-PI,Maicon,58,,normal,RSSSF
+2023-0010,Altos,Yan,42,,normal,RSSSF
+2023-0012,Parnaíba,Renan,45,2,normal,RSSSF
+2023-0012,Parnaíba,Kakim,45,5,normal,RSSSF
+2023-0012,Fluminense-PI,Denis Macedo,14,,normal,RSSSF
+2023-0012,Fluminense-PI,Mateus Ramos,45,1,normal,RSSSF
+2023-0016,Parnaíba,Kakim,9,,normal,RSSSF
+2023-0016,Parnaíba,Jef Silva,77,,normal,RSSSF
+2023-0016,River-PI,Nininho,37,,normal,RSSSF
+2023-0016,River-PI,João Paulo,45,,normal,RSSSF
+2023-0017,River-PI,Leandro Amaro,23,,normal,RSSSF
+2023-0017,River-PI,Buba,51,,normal,RSSSF
+2023-0017,Fluminense-PI,Denis,21,,normal,RSSSF
+2023-0017,Fluminense-PI,Augusto,89,,normal,RSSSF
+2023-0018,Corisabbá,Bruno Henrique,19,,normal,RSSSF
+2023-0018,Corisabbá,Bruno Henrique,32,,normal,RSSSF
+2023-0018,Corisabbá,Esdras,43,,normal,RSSSF
+2023-0018,Corisabbá,João Victor,80,,normal,RSSSF
+2023-0021,Corisabbá,João Victor,64,,normal,RSSSF
+2023-0021,Parnaíba,Kakin,90,6,normal,RSSSF
+2023-0022,River-PI,Júnior Mandacarú,12,,normal,RSSSF
+2023-0022,River-PI,Nininho,45,2,normal,RSSSF
+2023-0022,River-PI,Lucas Mingoti,50,,normal,RSSSF
+2023-0022,River-PI,Vinícius,55,,normal,RSSSF
+2023-0023,Fluminense-PI,Mateus Ramos,49,,normal,RSSSF
+2023-0023,Fluminense-PI,Mateus Ramos,87,,normal,RSSSF
+2023-0023,Altos,Mikael,65,,normal,RSSSF
+2023-0025,4 de Julho,Wallace,10,,normal,RSSSF
+2023-0025,Fluminense-PI,Xexéu,2,,normal,RSSSF
+2023-0025,Fluminense-PI,Mateus Ramos,20,,normal,RSSSF
+2023-0025,Fluminense-PI,Pio,58,,normal,RSSSF
+2023-0026,River-PI,Jú Alagoano,14,,normal,RSSSF
+2023-0026,River-PI,João Paulo,52,,normal,RSSSF
+2023-0028,Comercial-PI,Lucas Piauí,84,,normal,RSSSF
+2023-0030,Fluminense-PI,Pio,16,,normal,RSSSF
+2023-0030,Fluminense-PI,Janeudo,31,,normal,RSSSF
+2023-0030,Fluminense-PI,Augusto,37,,normal,RSSSF
+2023-0031,Altos,Yan,13,,normal,RSSSF
+2023-0031,Altos,Mikael,54,,normal,RSSSF
+2023-0031,Corisabbá,João Victor,46,,normal,RSSSF
+2023-0034,Parnaíba,Kakin,67,,normal,RSSSF
+2023-0034,Altos,William Fazendinha,28,,normal,RSSSF
+2023-0035,River-PI,Júnior Mandacaru,18,,normal,RSSSF
+2023-0035,River-PI,Daivison,78,,normal,RSSSF
+2023-0035,4 de Julho,Diego,48,,normal,RSSSF
+2023-0037,Corisabbá,João Victor,58,,normal,RSSSF
+2023-0037,Corisabbá,Marcelo Araxá,74,,normal,RSSSF
+2023-0037,4 de Julho,Edson Kapa,87,,normal,RSSSF
+2023-0038,Altos,Diney,12,,normal,RSSSF
+2023-0038,Altos,Dieguinho,55,,normal,RSSSF
+2023-0038,Altos,Yan,90,5,normal,RSSSF
+2023-0038,River-PI,Júnior Mandacarú,3,,normal,RSSSF
+2023-0039,Corisabbá,Anderson,17,,normal,RSSSF
+2023-0039,Fluminense-PI,Batista,22,,normal,RSSSF
+2023-0039,Fluminense-PI,Nathan,72,,normal,RSSSF
+2023-0040,Comercial-PI,Rafael Araújo,47,,normal,RSSSF
+2023-0040,Altos,Mikael,24,,normal,RSSSF
+2023-0040,Altos,Fumaça,73,,normal,RSSSF
+2023-0042,River-PI,Nininho,63,,normal,RSSSF
+2023-0042,River-PI,Júnior Mandacaru,78,,normal,RSSSF
+2023-0043,Comercial-PI,Jairinho,8,,normal,RSSSF
+2023-0043,Comercial-PI,Barata,75,,normal,RSSSF
+2023-0043,Corisabbá,Leandro Amorim,90,6,normal,RSSSF
+2023-0044,4 de Julho,Moisés,90,,normal,RSSSF
+2023-0048,River-PI,Edrean,4,,normal,RSSSF
+2023-0049,4 de Julho,Edmário,5,,normal,RSSSF
+2023-0049,4 de Julho,Yerien,84,,normal,RSSSF
+2023-0049,Comercial-PI,Naylan,8,,normal,RSSSF
+2023-0049,Comercial-PI,Lucas Fernandes,54,,normal,RSSSF
+2023-0049,Comercial-PI,Lenílson,64,,normal,RSSSF
+2023-0050,Parnaíba,Jeorge,2,,normal,RSSSF
+2023-0050,Parnaíba,Jeorge,48,,normal,RSSSF
+2023-0050,Corisabbá,João Victor,13,,normal,RSSSF
+2023-0050,Corisabbá,Bruno Henrique,23,,normal,RSSSF
+2023-0051,River-PI,Leandro Amaro,45,,normal,RSSSF
+2023-0051,River-PI,Jú Alagoano,90,,normal,RSSSF
+2023-0054,Corisabbá,Bruno Henrique,65,,normal,RSSSF
+2023-0054,River-PI,Jú Alagoano,90,4,normal,RSSSF
+2023-0055,Parnaíba,Jeorge,75,,normal,RSSSF
+2023-0056,Fluminense-PI,Mateus Ramos,55,,normal,RSSSF
+2023-0057,Altos,Joelson,63,,normal,RSSSF
+2023-0058,River-PI,Edrean,68,,normal,RSSSF
+2023-0058,River-PI,Moisés,90,6,normal,RSSSF
+2023-0059,Fluminense-PI,Denis,5,,normal,RSSSF
+2023-0059,Fluminense-PI,Ribeiro,17,,normal,RSSSF
+2023-0059,Altos,Joelson,38,,normal,RSSSF
+2023-0061,Fluminense-PI,Lucão,53,,normal,RSSSF
+2023-0062,River-PI,Júnior Mandacaru,28,,normal,RSSSF
+2024-0001,River-PI,Jú Alagoano,40,,normal,RSSSF
+2024-0001,River-PI,Felipe Pará,45,3,normal,RSSSF
+2024-0001,River-PI,Iago Felipe,82,,normal,RSSSF
+2024-0002,Altos,Dhonata,87,,normal,RSSSF
+2024-0003,4 de Julho,Luiz Eduardo,35,,normal,RSSSF
+2024-0004,River-PI,Felipe Pará,5,,normal,RSSSF
+2024-0004,River-PI,Felipe Pará,90,2,normal,RSSSF
+2024-0004,River-PI,Ronald,90,7,normal,RSSSF
+2024-0005,Altos,Rafael Araújo,90,4,contra,RSSSF
+2024-0005,Picos,Alexandre,24,,normal,RSSSF
+2024-0006,River-PI,Lucas Mingoti,80,,normal,RSSSF
+2024-0007,Picos,Raí,72,,normal,RSSSF
+2024-0007,River-PI,Iago Felipe,51,,falta,RSSSF
+2024-0007,River-PI,Felipe Pará,90,2,normal,RSSSF
+2024-0008,Altos,Matheus Taumaturgo,11,,normal,RSSSF
+2024-0008,Altos,Brayann,25,,normal,RSSSF
+2024-0008,4 de Julho,Eddy,43,,normal,RSSSF
+2024-0009,4 de Julho,Edson Marques,2,,normal,RSSSF
+2024-0009,4 de Julho,Eddy,52,,normal,RSSSF
+2024-0009,4 de Julho,Eddy,61,,normal,RSSSF
+2024-0009,Picos,Kaio,45,8,normal,RSSSF
+2024-0009,Picos,Levi,56,,normal,RSSSF
+2024-0010,Altos,Brayann,17,,normal,RSSSF
+2024-0010,Altos,Marcelinho,69,,normal,RSSSF
+2024-0011,Picos,Rafael Araújo,36,,normal,RSSSF
+2024-0011,Altos,Matheus,90,4,normal,RSSSF
+2024-0012,River-PI,Crislan,19,,normal,RSSSF
+2024-0012,4 de Julho,Eddy,28,,normal,RSSSF
+2024-0013,Oeirense,Oscar,6,,contra,RSSSF
+2024-0014,Parnaíba,Mikeias,45,3,normal,RSSSF
+2024-0015,Corisabbá,Bruno Santos,76,,normal,RSSSF
+2024-0015,Fluminense-PI,Henrique,59,,normal,RSSSF
+2024-0015,Fluminense-PI,Jeferson,86,,normal,RSSSF
+2024-0016,Oeirense,Welberty,36,,normal,RSSSF
+2024-0017,Oeirense,Cleberson,23,,normal,RSSSF
+2024-0018,Parnaíba,Leandro Sobral,13,,normal,RSSSF
+2024-0018,Parnaíba,Xexéu,35,,normal,RSSSF
+2024-0018,Parnaíba,Jailton,59,,normal,RSSSF
+2024-0019,Fluminense-PI,Gabriel Vieira,2,,normal,RSSSF
+2024-0019,Parnaíba,Emílio,52,,normal,RSSSF
+2024-0020,Oeirense,Lucão,24,,normal,RSSSF
+2024-0020,Oeirense,Michael,72,,normal,RSSSF
+2024-0021,Fluminense-PI,Jefferson Ferreira,9,,normal,RSSSF
+2024-0021,Fluminense-PI,Henrique Paraíba,42,,normal,RSSSF
+2024-0021,Fluminense-PI,Henrique Paraíba,84,,normal,RSSSF
+2024-0021,Fluminense-PI,Igor Oliveira,62,,normal,RSSSF
+2024-0022,Parnaíba,Mikeias,32,,normal,RSSSF
+2024-0023,Oeirense,Danilo,22,,normal,RSSSF
+2024-0023,Fluminense-PI,Tobias,65,,normal,RSSSF
+2024-0024,Corisabbá,Joelson,14,,normal,RSSSF
+2024-0024,Parnaíba,Emílio,6,,normal,RSSSF
+2024-0026,Picos,Rai,50,,normal,RSSSF
+2024-0026,Oeirense,Welberty,11,,normal,RSSSF
+2024-0026,Oeirense,João Paulo,59,,normal,RSSSF
+2024-0026,Oeirense,João Paulo,77,,normal,RSSSF
+2024-0027,Corisabbá,Vinícius,63,,normal,RSSSF
+2024-0027,River-PI,Felipe Pará,37,,normal,RSSSF
+2024-0027,River-PI,Felipe Pará,88,,normal,RSSSF
+2024-0028,Altos,Leandro Amorim,7,,normal,RSSSF
+2024-0028,Altos,Leandro Amorim,90,,normal,RSSSF
+2024-0028,Altos,Lucas Manga,60,,normal,RSSSF
+2024-0029,Altos,Adriano Napão,2,,normal,RSSSF
+2024-0029,Altos,Digão,17,,normal,RSSSF
+2024-0029,Fluminense-PI,Jeferson Silva,78,,normal,RSSSF
+2024-0030,Oeirense,João Paulo,13,,normal,RSSSF
+2024-0030,Oeirense,João Paulo,39,,normal,RSSSF
+2024-0030,Oeirense,Paulo Júnior,27,,normal,RSSSF
+2024-0030,Oeirense,Juniel,76,,normal,RSSSF
+2024-0030,Picos,Raí,82,,normal,RSSSF
+2024-0031,River-PI,Kakim,1,,normal,RSSSF
+2024-0031,River-PI,Jú Alagoano,62,,normal,RSSSF
+2024-0031,River-PI,Jú Alagoano,83,,normal,RSSSF
+2024-0031,River-PI,Ronald,68,,normal,RSSSF
+2024-0031,River-PI,Guilherme Escuro,81,,normal,RSSSF
+2024-0031,Corisabbá,Joelson,90,1,normal,RSSSF
+2024-0032,Parnaíba,Leandro Sobral,35,,normal,RSSSF
+2024-0032,Parnaíba,Leandro Sobral,67,,normal,RSSSF
+2024-0032,Parnaíba,Henrique Sukita,90,2,normal,RSSSF
+2024-0032,4 de Julho,Eddy,83,,normal,RSSSF
+2024-0033,Parnaíba,Bismark,22,,normal,RSSSF
+2024-0033,River-PI,Iago Felipe,45,4,normal,RSSSF
+2024-0036,River-PI,Yan,25,,contra,RSSSF
+2024-0036,Parnaíba,Yan,76,,normal,RSSSF
+2024-0037,Parnaíba,Jaílton,90,1,normal,RSSSF
+2024-0037,Altos,Brayann,62,,normal,RSSSF

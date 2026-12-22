@@ -48,7 +48,8 @@
   "cidade": "Porto Acre",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ac-1"
   ]
  },
  "102173": {
@@ -75,6 +76,14 @@
    "bra-mt-1"
   ]
  },
+ "104536": {
+  "clube": "Timon-PI",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
  "104537": {
   "clube": "Altos",
   "uf": "PI",
@@ -82,7 +91,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "106161": {
@@ -148,6 +158,14 @@
   "cidade": "Manaus",
   "competicoes": [
    "bra-am-1"
+  ]
+ },
+ "112470": {
+  "clube": "Ferroviário-PI",
+  "uf": "PI",
+  "cidade": "Parnaíba",
+  "competicoes": [
+   "bra-pi-1"
   ]
  },
  "113174": {
@@ -278,7 +296,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "13387": {
@@ -499,7 +518,8 @@
   "uf": "AC",
   "cidade": "Cruzeiro do Sul",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-ac-1"
   ]
  },
  "15291": {
@@ -508,7 +528,8 @@
   "cidade": "Plácido de Castro",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ac-1"
   ]
  },
  "15303": {
@@ -1918,6 +1939,14 @@
    "bra-mg-1"
   ]
  },
+ "23526": {
+  "clube": "Oeiras AC",
+  "uf": "PI",
+  "cidade": "Oeiras",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
  "23607": {
   "clube": "Caravaggio",
   "uf": "SC",
@@ -2051,6 +2080,14 @@
   "competicoes": [
    "bra-serie-c",
    "bra-ma-1"
+  ]
+ },
+ "239379": {
+  "clube": "Oeirense",
+  "uf": "PI",
+  "cidade": "Oeiras",
+  "competicoes": [
+   "bra-pi-1"
   ]
  },
  "239555": {
@@ -2741,6 +2778,14 @@
    "bra-copa-do-brasil"
   ]
  },
+ "270616": {
+  "clube": "Teresina EC",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
  "270888": {
   "clube": "Jacobinense",
   "uf": "BA",
@@ -2934,6 +2979,14 @@
    "bra-rj-1"
   ]
  },
+ "294975": {
+  "clube": "Atlético Piauiense",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
  "30471": {
   "clube": "Fluminense-MG",
   "uf": "MG",
@@ -2994,7 +3047,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "308253": {
@@ -3072,7 +3126,8 @@
   "cidade": "Senador Guiomard",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ac-1"
   ]
  },
  "3086": {
@@ -3253,7 +3308,8 @@
   "uf": "AC",
   "cidade": "Rio Branco",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-ac-1"
   ]
  },
  "3111": {
@@ -3311,7 +3367,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ac-1"
   ]
  },
  "3122": {
@@ -3629,7 +3686,8 @@
   "uf": "PI",
   "cidade": "Campo Maior",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "3165": {
@@ -3930,7 +3988,8 @@
   "cidade": "Campo Maior",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "3202": {
@@ -3951,6 +4010,14 @@
    "bra-serie-d",
    "bra-copa-do-brasil",
    "bra-sc-1"
+  ]
+ },
+ "320317": {
+  "clube": "Santa Cruz-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
   ]
  },
  "3204": {
@@ -3990,7 +4057,8 @@
   "cidade": "Floriano",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "3208": {
@@ -4292,7 +4360,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "3245": {
@@ -4320,7 +4389,8 @@
   "cidade": "Teresina",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "3249": {
@@ -4622,7 +4692,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ac-1"
   ]
  },
  "3288": {
@@ -4918,7 +4989,8 @@
   "uf": "AC",
   "cidade": "Rio Branco",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ac-1"
   ]
  },
  "3321": {
@@ -5458,7 +5530,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "3385": {
@@ -5555,7 +5628,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-copa-do-brasil",
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-pi-1"
   ]
  },
  "3395": {
@@ -5565,7 +5639,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "3396": {
@@ -5698,6 +5773,14 @@
    "bra-pe-1"
   ]
  },
+ "3413": {
+  "clube": "Princesa do Sul",
+  "uf": "PI",
+  "cidade": "Floriano",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
  "3415": {
   "clube": "Propriá",
   "uf": "SE",
@@ -5760,7 +5843,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ac-1"
   ]
  },
  "3426": {
@@ -6028,7 +6112,8 @@
   "cidade": "Rio Branco",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ac-1"
   ]
  },
  "3461": {
@@ -6270,7 +6355,8 @@
   "uf": "PI",
   "cidade": "Teresina",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-pi-1"
   ]
  },
  "3493": {
@@ -6536,7 +6622,8 @@
   "cidade": "Rio Branco",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ac-1"
   ]
  },
  "3526": {
@@ -7051,6 +7138,14 @@
    "bra-serie-d",
    "bra-copa-do-brasil",
    "bra-go-1"
+  ]
+ },
+ "41725": {
+  "clube": "Alto Acre",
+  "uf": "AC",
+  "cidade": "Epitaciolândia",
+  "competicoes": [
+   "bra-ac-1"
   ]
  },
  "41930": {
@@ -7676,13 +7771,22 @@
    "bra-mg-1"
   ]
  },
+ "61129": {
+  "clube": "Amax",
+  "uf": "AC",
+  "cidade": "Xapuri",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
  "61587": {
   "clube": "Galvez EC",
   "uf": "AC",
   "cidade": "Rio Branco",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ac-1"
   ]
  },
  "61591": {
@@ -7691,6 +7795,14 @@
   "cidade": "Garibaldi",
   "competicoes": [
    "bra-rs-1"
+  ]
+ },
+ "62016": {
+  "clube": "Paysandu-PI",
+  "uf": "PI",
+  "cidade": "Parnaíba",
+  "competicoes": [
+   "bra-pi-1"
   ]
  },
  "62058": {
@@ -8699,7 +8811,8 @@
   "cidade": "Barras",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pi-1"
   ]
  },
  "91139": {
@@ -9404,6 +9517,190 @@
    "bra-copa-do-brasil",
    "bra-sp-1",
    "bra-sp-2"
+  ]
+ },
+ "rs-ac1-aa-acreana": {
+  "clube": "AA Acreana",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-aa-militar": {
+  "clube": "AA Militar",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-acreano-sc": {
+  "clube": "Acreano SC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-alvorada": {
+  "clube": "Alvorada-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-amapa": {
+  "clube": "Amapá-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-america": {
+  "clube": "América-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-botafogo": {
+  "clube": "Botafogo-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-boulevard": {
+  "clube": "Boulevard",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-catuaba": {
+  "clube": "Catuaba",
+  "uf": "AC",
+  "cidade": null,
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-comercial": {
+  "clube": "Comercial-AC",
+  "uf": "AC",
+  "cidade": null,
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-duque-de-caxias": {
+  "clube": "Duque de Caxias-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-floresta": {
+  "clube": "Floresta-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-fortaleza": {
+  "clube": "Fortaleza-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-gremio-acreano": {
+  "clube": "Grêmio Acreano",
+  "uf": "AC",
+  "cidade": "Sena Madureira",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-gremio-sampaio": {
+  "clube": "Grêmio Sampaio",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-imperial": {
+  "clube": "Imperial",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-internacional": {
+  "clube": "Internacional-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-militar-fbc": {
+  "clube": "Militar FBC",
+  "uf": "AC",
+  "cidade": null,
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-satelite": {
+  "clube": "Satélite",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-uniao": {
+  "clube": "União-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-veteranos": {
+  "clube": "Veteranos",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-vila-ivonete": {
+  "clube": "Vila Ivonete",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
+  ]
+ },
+ "rs-ac1-ypiranga": {
+  "clube": "Ypiranga-AC",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "competicoes": [
+   "bra-ac-1"
   ]
  },
  "rs-adamantina": {
@@ -13007,6 +13304,150 @@
   "cidade": "Petrópolis",
   "competicoes": [
    "bra-rj-1"
+  ]
+ },
+ "rs-pi1-artistico": {
+  "clube": "Artístico",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-artistico-parnaiba": {
+  "clube": "Artístico (Parnaíba)",
+  "uf": "PI",
+  "cidade": "Parnaíba",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-auto-esporte": {
+  "clube": "Auto Esporte-PI",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-belga": {
+  "clube": "Belga",
+  "uf": "PI",
+  "cidade": "Parnaíba",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-botafogo": {
+  "clube": "Botafogo-PI",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-cruzeiro": {
+  "clube": "Cruzeiro-PI",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-flamengo-parnaiba": {
+  "clube": "Flamengo (Parnaíba)",
+  "uf": "PI",
+  "cidade": "Parnaíba",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-fluminense-parnaiba": {
+  "clube": "Fluminense (Parnaíba)",
+  "uf": "PI",
+  "cidade": "Parnaíba",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-international": {
+  "clube": "International",
+  "uf": "PI",
+  "cidade": "Parnaíba",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-militar": {
+  "clube": "Militar",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-palmeiras": {
+  "clube": "Palmeiras-PI",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-piauhy-parnaiba": {
+  "clube": "Piauhy (Parnaíba)",
+  "uf": "PI",
+  "cidade": "Parnaíba",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-rio-negro": {
+  "clube": "Rio Negro-PI",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-santa-cruz": {
+  "clube": "Santa Cruz-PI",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-sirio-brasileiro": {
+  "clube": "Sírio-Brasileiro",
+  "uf": "PI",
+  "cidade": null,
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-teresinense": {
+  "clube": "Teresinense",
+  "uf": "PI",
+  "cidade": null,
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-theresinense": {
+  "clube": "Theresinense",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
+  ]
+ },
+ "rs-pi1-tiradentes-ac": {
+  "clube": "Tiradentes AC",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "competicoes": [
+   "bra-pi-1"
   ]
  },
  "rs-pindorama": {

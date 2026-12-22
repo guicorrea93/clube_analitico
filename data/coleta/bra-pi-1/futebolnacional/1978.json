@@ -1,0 +1,238 @@
+{
+ "jogos_registrados": "25",
+ "jogos_com_resultado": "25",
+ "gols": "66",
+ "completude": "58.84",
+ "artilheiro": "Sima (River) 24 gols",
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1978-07-23",
+   "mandante": "Parnaíba",
+   "placar": "1-2",
+   "visitante": "River",
+   "code": "C887F12F0611D8A8B668781AC1279F05",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-07-23",
+   "mandante": "Picos",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "DD1547B280B9B244B2C5527936C13CF7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-07-23",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "Piauí",
+   "code": "0AC32DA866708CE15EA82DD073B79E58",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-07-23",
+   "mandante": "Tiradentes",
+   "placar": "6-0",
+   "visitante": "Botafogo",
+   "code": "F67BE05EA55D988C2685EC42129DE3F6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-07-26",
+   "mandante": "Tiradentes",
+   "placar": "3-2",
+   "visitante": "Auto Esporte",
+   "code": "B1A706DDC97163A1124625872D3D2E62",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-07-26",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "Fluminense",
+   "code": "863FD6AF8A51B3433A4D98B37CE1418C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-07-30",
+   "mandante": "Comercial",
+   "placar": "0-5",
+   "visitante": "Tiradentes",
+   "code": "86F6A549E5BA69C8C021D0A21F457F3A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-07-30",
+   "mandante": "Parnaíba",
+   "placar": "1-0",
+   "visitante": "Picos",
+   "code": "C0DEC4D75DD98181935F83F4CCED9FCE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-07-30",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "06FA41F9CF505CA525CCB8DE36D04419",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-07-30",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "5F50B2EFBDFDA65BF8265A4B8BC310B5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-05",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Tiradentes",
+   "code": "8CACD24D22876E18CBFB1E7A5282A0C8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-12",
+   "mandante": "Tiradentes",
+   "placar": "1-2",
+   "visitante": "Piauí",
+   "code": "B65E6B5BA33EE51567E9CF74EE5218F9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-13",
+   "mandante": "Picos",
+   "placar": "0-4",
+   "visitante": "River",
+   "code": "04D419573DEC74501EB2DD0BB402C1E8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-13",
+   "mandante": "Parnaíba",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "A51D3089213FCBEAA842C479BA52A29C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-16",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Parnaíba",
+   "code": "93502D3F97B10CED1FB5003B4865C801",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-20",
+   "mandante": "Parnaíba",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "80EE5FBFBBDDD554663F198C05896B1F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-20",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Tiradentes",
+   "code": "9BD0EF558E9060059132EC366DE0D69E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-23",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Picos",
+   "code": "EB484B7E7F749E77489D34FC46523B70",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-27",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "48C359DFB60A3BD7C0878481486CF4A0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-27",
+   "mandante": "Parnaíba",
+   "placar": "0-1",
+   "visitante": "Tiradentes",
+   "code": "2D051C19B27EE038DB29A73CC1C94220",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-08-27",
+   "mandante": "Picos",
+   "placar": "0-5",
+   "visitante": "Piauí",
+   "code": "60F39A1740CB8E73CE0FDC54BAFFDC8C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-09-03",
+   "mandante": "River",
+   "placar": "0-1",
+   "visitante": "Piauí",
+   "code": "C12CACD202019842EAB5A590DCA3A228",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-09-03",
+   "mandante": "Picos",
+   "placar": "5-0",
+   "visitante": "Parnaíba",
+   "code": "E20E44913DB6F52972C9B9425A80818A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-09-07",
+   "mandante": "Tiradentes",
+   "placar": "0-1",
+   "visitante": "Picos",
+   "code": "886E6F72C82EF45581CC00F5B81E9C1E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1978-09-10",
+   "mandante": "Piauí",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "71DDEBF4BBF9CE4C935F2798CF742D72",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1F66A25E4FF052812B5FF93A8DA91EC5&lang=pt-br",
+ "campeao": "River",
+ "vice": "Piauí"
+}

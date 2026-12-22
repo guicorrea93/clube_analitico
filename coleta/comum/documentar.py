@@ -29,7 +29,8 @@ RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
 COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "bra-sp-2", "bra-rj-1", "bra-mg-1", "bra-rs-1",
                "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1", "bra-mt-1", "bra-am-1",
-               "bra-rn-1", "bra-pb-1", "bra-ma-1", "bra-se-1", "bra-ms-1", "bra-df-1", "bra-rr-1", "bra-ro-1"]
+               "bra-rn-1", "bra-pb-1", "bra-ma-1", "bra-se-1", "bra-ms-1", "bra-df-1", "bra-rr-1", "bra-ro-1",
+               "bra-ac-1", "bra-pi-1"]
 
 # o que falta em cada competição (manter à mão; a ordem geral está em COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
@@ -439,6 +440,55 @@ PENDENCIAS: dict[str, list[str]] = {
         "A revisar: 2000 (rodadas com várias datas: 29 jogos sem data, o Futebol Nacional não tem os placares); 1 caso de "
         "clube com 2 jogos no mesmo dia (Genus, 17/05/2003); 1975 e 1976 (tabelas que não fecham, jogos anulados, W.O.); "
         "tabelas divergentes (42, contra 104 que batem). Autores dos gols: 34%. O ogol tem jogos de 2007 em diante (e 1991).",
+    ],
+    "bra-ac-1": [
+        "Escopo de 22/12/2026: 1919 a 2026, 98 edições em 96 anos (1919-1988 é a era amadora; 1962 em duas edições, \"1962 "
+        "Territorial\" e \"1962 Estadual\"). Fora: 1922-1927 e 1931-1934 (não disputados), 1929 (só a Wikipédia dá um "
+        "campeão) e 2027. 1919 e 1920 (Campeonato Riobranquense) entram com nota (o Futebol Nacional não os considera "
+        "oficiais). 1978: Juventus, com nota (a página da RSSSF de 2010 dá o Rio Branco por decisão fora de campo). 42 "
+        "edições sem jogos (só o pódio). Futebol Nacional em 1919, 1920, 1950, 1958 e 2025 (sem página) e em 1978, 1993, "
+        "2009, 2016, 2022 e 2024 (D-60); 2026 pela página da RSSSF.",
+        "Páginas da RSSSF: o site caiu e voltou várias vezes em 22/12; as de 1973, 1976, 1978, 1980, 1984 e 1988-2024 (42) "
+        "são as cópias do Internet Archive (rsssfbrasil/origem.json; a de 1992 é a de 07/12/2023, a mais nova é a tela "
+        "\"Bot Verification\"): trocar pelas do site quando ele voltar. Nomes de jogadores com o caractere de substituição "
+        "nessas cópias (2000-2009): os de grafia sem dúvida corrigidos (rsssf_ac1._ACENTOS_PERDIDOS), os outros ficam.",
+        "Vice por duas das três fontes (Wikipédia, Futebol Nacional e a tabela da página): VICE_PELA_WIKI em 1919, 1946, "
+        "1957, 1992 e 2022; 1958 Rio Branco (Wikipédia e Futebol Nacional, fora dos 4 jogos); sem vice 1940, 1941 e "
+        "1943-1945 (nenhuma fonte).",
+        "Identidade: os clubes antigos de Rio Branco só pela RSSSF (rs-ac1-, com \"-AC\" quando o nome já existe): Ypiranga, "
+        "Acreano SC, AA Acreana, AA Militar (1930) à parte do Militar FBC (vice de 1938), América, Fortaleza, Comercial, Duque "
+        "de Caxias, Grêmio Sampaio (1967) e o Grêmio Acreano (Sena Madureira, 1994-1996). O calendário do ogol de 2001 não é o "
+        "do campeonato (importar.OGOL_FORA). Sem cidade: Catuaba (1920, só no Futebol Nacional), Comercial e Militar FBC (só "
+        "no pódio).",
+        "A revisar: 1957 (o jogo final de 24/11 que os jornais contam e a federação não); 1976 (Juventus 1-1 Rio Branco, que a "
+        "tabela conta como vitória do Juventus, \"[awd 1-0?]\" na página); o 3º lugar de 2026 (Galvez 3-1 Humaitá) só no "
+        "ogol; tabelas divergentes (11, contra 102 que batem). 32 jogos sem data (1951: os 13 \"n/p\"; 1994: 10, só a "
+        "campanha do Rio Branco). Autores dos gols: 40%. O ogol tem jogos de 2002 em diante.",
+    ],
+    "bra-pi-1": [
+        "Escopo de 22/12/2026: 1916 a 2026, 128 edições: as 86 da Federação (1941-2026) e as 42 das ligas de cidade de "
+        "1916-1940 (19 de Parnaíba e 23 de Teresina), uma edição por liga, com a sigla da liga na temporada (\"1918 LSP\", "
+        "\"1918 DPET\"), só com o campeão (nenhum vice com duas fontes). Fora: 1936 em Parnaíba (o Paysandu, só a "
+        "Wikipédia), os outros anos sem campeão conhecido em Parnaíba e 2027. 70 edições só com o pódio (as 42 das ligas, 27 "
+        "da Federação e 1982, com 3 jogos). 1975: título dividido (River e Tiradentes). 1943: Flamengo (RSSSF e Wikipédia; o "
+        "Futebol Nacional dá o Botafogo). Futebol Nacional em 1950 (sem página), 1978, 1980 e 2022 (D-60); 2025 e 2026 só do "
+        "ogol.",
+        "Todas as páginas de ano da RSSSF vieram do Internet Archive (o site não respondeu em 22/12; origem.json): conferir "
+        "com o site quando ele voltar e baixar as de 2025 e 2026 (a current.htm liga a de 2026; o Internet Archive não tem "
+        "cópia).",
+        "Vice por duas das três fontes; sem vice: 1943, 1945, 1947, 1969 (sem acordo) e 1975 (título dividido); 2025: "
+        "Fluminense (o resumo do Futebol Nacional dá o Altos, por erro); 1960, 1974 e 1976 pela Wikipédia e pelo Futebol "
+        "Nacional (VICE_PELA_WIKI).",
+        "Identidade: o Parnahyba SC é o Parnaíba do ogol (3384, de 1913; \"Parnaíba Sport Club\" nas páginas de 1973-2002); "
+        "o Paysandu de Parnaíba (1928) é o 62016 do ogol (\"Paysandu-PI\"); o Ferroviário de 1964-1965 é o de Parnaíba "
+        "(112470, o mesmo de 2023); os clubes antigos de Teresina (Botafogo, Artístico, Auto Esporte, Rio Negro, Santa Cruz, "
+        "Cruzeiro, Militar, Theresinense, Tiradentes AC, Palmeiras) e de Parnaíba (Belga, International, Piauhy, Artístico, "
+        "Fluminense e Flamengo de Parnaíba) só pela RSSSF; o Timon é de Teresina pela ficha do ogol e pela página de 2020 (o "
+        "escopo supunha Timon-MA).",
+        "A revisar: tabelas divergentes (52, contra 208 que batem; mais em 1986, 1963, 1990, 1988 e 2001); 24 jogos sem "
+        "data (1962: "
+        "11, \"[unknown dates]\" na página; 1955: 10, só os jogos do Ríver); as fases dos anos de turnos (1964, 1965, "
+        "1975-2006, 2009 e 2011). Autores dos gols: 22%. O ogol tem jogos de 2000 em diante.",
     ],
 }
 

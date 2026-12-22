@@ -1,0 +1,301 @@
+{
+ "jogos_registrados": "32",
+ "jogos_com_resultado": "32",
+ "gols": "133",
+ "completude": "55.63",
+ "artilheiro": "Palmiro (Rio Branco) 10 gols",
+ "observacoes": "Pesquisa: Gerson Rodrigues Fonte: Revista Placar",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1997-06-17",
+   "mandante": "Independência",
+   "placar": "7-0",
+   "visitante": "Andirá",
+   "code": "2082EEFC4EDA6D7135B5FA0744008404",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-06-17",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Vasco da Gama",
+   "code": "A08FF5E3FCDAC01CEC2EAEADBC7B7BED",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-06-20",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "ADESG",
+   "code": "737092280638F4207CDDAF79C58901DB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-06-20",
+   "mandante": "Rio Branco",
+   "placar": "7-1",
+   "visitante": "Andirá",
+   "code": "64E2EDCF359A2E047F69835B9A5C0F7F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-06-24",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Vasco da Gama",
+   "code": "0A755DB55B27A2B825573D4155297E7C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-06-24",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Independência",
+   "code": "C6495D1082DC52889E62625CF041F8CC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-06-27",
+   "mandante": "Vasco da Gama",
+   "placar": "2-0",
+   "visitante": "ADESG",
+   "code": "B279A5A6886EE66E5E87D6F3827A22C9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-06-27",
+   "mandante": "Atlético",
+   "placar": "6-0",
+   "visitante": "Andirá",
+   "code": "66509F8B7EB65F04174D329438A92D73",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-07-01",
+   "mandante": "Independência",
+   "placar": "2-0",
+   "visitante": "ADESG",
+   "code": "F5351A8156C8F5EB94208F7737344C47",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-07-01",
+   "mandante": "Rio Branco",
+   "placar": "6-1",
+   "visitante": "Atlético",
+   "code": "A7956AED953560023C424DFC13527BE4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-07-04",
+   "mandante": "Andirá",
+   "placar": "0-WO",
+   "visitante": "Vasco da Gama",
+   "code": "28CE4B0E182E7C4367E5CF13790740D4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-07-04",
+   "mandante": "Atlético",
+   "placar": "3-3",
+   "visitante": "Independência",
+   "code": "2DB2C2F2D8DE9B1A2ECA8BD5E070116E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-07-08",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "ADESG",
+   "code": "9FC7B43B4F27763DF02D15592B288679",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-07-08",
+   "mandante": "Independência",
+   "placar": "5-0",
+   "visitante": "Vasco da Gama",
+   "code": "AA3AF822135CD55AEA1349CFAE689EBE",
+   "nota": "[Independência conquistou o 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1997-07-11",
+   "mandante": "ADESG",
+   "placar": "5-0",
+   "visitante": "Andirá",
+   "code": "7015C3580314B29C9A908B880D2A28DB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-07-18",
+   "mandante": "Rio Branco",
+   "placar": "3-1",
+   "visitante": "ADESG",
+   "code": "155B70000DF7B6FEE2B7D7D1494E9760",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-07-18",
+   "mandante": "Independência",
+   "placar": "5-1",
+   "visitante": "Andirá",
+   "code": "75A5974C975311F5FD25ED05C127FF25",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-07-22",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Vasco da Gama",
+   "code": "1047B6D760A7E111BF3193110501C990",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-07-22",
+   "mandante": "Independência",
+   "placar": "3-1",
+   "visitante": "ADESG",
+   "code": "C5E898FCAA13CAD251CA20D77A66C140",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-07-25",
+   "mandante": "Andirá",
+   "placar": "0-6",
+   "visitante": "Rio Branco",
+   "code": "6454D96697BDA35273B14912303FE1DA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-07-25",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "ADESG",
+   "code": "1BBB30F7EBC94BD2CAB15569806BA9A6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-07-29",
+   "mandante": "ADESG",
+   "placar": "6-1",
+   "visitante": "Andirá",
+   "code": "C3FD9B0677D439978F3F67E3F3F6F127",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-07-29",
+   "mandante": "Independência",
+   "placar": "0-1",
+   "visitante": "Vasco da Gama",
+   "code": "67C27E1CFC834D03049EC49DDABB8B43",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-08-01",
+   "mandante": "Atlético",
+   "placar": "3-4",
+   "visitante": "Andirá",
+   "code": "6A9C433F6EBDE1CFE453B8D8572D2A2A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-08-01",
+   "mandante": "Vasco da Gama",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "EB0CDDD0C2222A0EE533FFB081D924C8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-08-05",
+   "mandante": "ADESG",
+   "placar": "1-4",
+   "visitante": "Vasco da Gama",
+   "code": "2124BC2D8521947DAF33B84A55AEED15",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-08-05",
+   "mandante": "Atlético",
+   "placar": "0-9",
+   "visitante": "Independência",
+   "code": "929E51C059BED0300BAAF0E3A706BD12",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-08-08",
+   "mandante": "Vasco da Gama",
+   "placar": "3-0",
+   "visitante": "Andirá",
+   "code": "BC683522812CB5A7B9FF5F54639F581A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-08-08",
+   "mandante": "Atlético",
+   "placar": "0-9",
+   "visitante": "Rio Branco",
+   "code": "0A07F03FB80CE466C99988957AE6417D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1997-08-12",
+   "mandante": "Rio Branco",
+   "placar": "1-2",
+   "visitante": "Independência",
+   "code": "0ACF3D088B21B30F0B2E4C2E53452925",
+   "nota": "[Rio Branco conquistou o 2º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1997-08-19",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Independência",
+   "code": "A0AB1882874CE5E6B00D8C732332FD6C",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1997-08-22",
+   "mandante": "Rio Branco",
+   "placar": "3-1",
+   "visitante": "Independência",
+   "code": "01D9CC8E7C70BBAEFA0D19E5788294F5",
+   "nota": "[Rio Branco campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F63EF9CE578C9DB7A4E4D7A62DE5B342&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "Independência"
+}

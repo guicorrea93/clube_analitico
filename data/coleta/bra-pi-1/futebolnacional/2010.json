@@ -1,0 +1,769 @@
+{
+ "jogos_registrados": "84",
+ "jogos_com_resultado": "84",
+ "gols": "224",
+ "completude": "76.13",
+ "artilheiro": "Zé Rodrigues (Comercial) 15 gols",
+ "observacoes": "1º turno: Taça Estado do Piauí (Comercial)",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-06",
+   "mandante": "Piauí",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "C81C70A04234319C46E057FC30F3DFE2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-06",
+   "mandante": "Picos",
+   "placar": "1-0",
+   "visitante": "Corisabbá",
+   "code": "D27AABC0E63CC2ABEA01CDDD0288D8C7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-07",
+   "mandante": "4 de Julho",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "80C1F2701B8B1A003CB069C0A30DB01E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-07",
+   "mandante": "River",
+   "placar": "2-2",
+   "visitante": "Parnahyba",
+   "code": "F41442C118E59343CC692179D7071905",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-10",
+   "mandante": "Piauí",
+   "placar": "0-3",
+   "visitante": "Barras",
+   "code": "28B9C379CB2BE6C1E7E87AC6F4CEDF78",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-10",
+   "mandante": "Corisabbá",
+   "placar": "1-2",
+   "visitante": "River",
+   "code": "DB20BC377CE61B160EAF6B4D2B2AE86B",
+   "nota": "[Júnior 45, Alessandro 85]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-10",
+   "mandante": "Parnahyba",
+   "placar": "0-0",
+   "visitante": "4 de Julho",
+   "code": "F95A8B2330610CA1924027482B035788",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-10",
+   "mandante": "Flamengo",
+   "placar": "3-1",
+   "visitante": "Picos",
+   "code": "5E280C19A191C44C3CF42C32C63DAAB0",
+   "nota": "[Leandro Porto (2), Antônio Carlos | Jean Carlo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-13",
+   "mandante": "Picos",
+   "placar": "4-4",
+   "visitante": "Parnahyba",
+   "code": "B17310AD4C1FA35CBA5609C675B4DCD9",
+   "nota": "[Arley 13, Cristiano Jesus (2) 34, 43 59 | Silva 03, Gilkley 36, Leto 40, Matos 82]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-13",
+   "mandante": "Barras",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "B2FBD6195BBF3C7DB6F0A163436908D8",
+   "nota": "[Marquinhos 01, Émerson 14]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-14",
+   "mandante": "Comercial",
+   "placar": "2-0",
+   "visitante": "4 de Julho",
+   "code": "B8AC4755E187A0FE4B05A1001BB69AF9",
+   "nota": "[Barata 47, Doraílton 82]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-14",
+   "mandante": "River",
+   "placar": "4-3",
+   "visitante": "Piauí",
+   "code": "201DE5F9EE430BFB0F9E1425E22F6636",
+   "nota": "[Kemps 50p, Ânderson (2) 77, 86, Ronielson 80 | Pelé 36, Índio 67, Bené 90+2]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-17",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Comercial",
+   "code": "CF1504EE7898A677F3AC9990D8616A4E",
+   "nota": "[Roni | Toni]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-17",
+   "mandante": "4 de Julho",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "D839C19435548DB7320477D47B73F808",
+   "nota": "[Alex Paraíba, Juninho | Zinho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-17",
+   "mandante": "Piauí",
+   "placar": "2-0",
+   "visitante": "Corisabbá",
+   "code": "2C65D065D493DD7C6A15FA08A23313AC",
+   "nota": "[Índio, Jessé]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-17",
+   "mandante": "Parnahyba",
+   "placar": "1-2",
+   "visitante": "Barras",
+   "code": "EA4D45B04C6DEC91121FDEB6419A2B5C",
+   "nota": "[Da Silva | Marquinhos, Isael]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-21",
+   "mandante": "Corisabbá",
+   "placar": "1-3",
+   "visitante": "Barras",
+   "code": "8FF44DE8FDAC87187ED976F550928D33",
+   "nota": "[Jader | Rigoberto, Paulo Nunes, Émerson]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-21",
+   "mandante": "Comercial",
+   "placar": "1-0",
+   "visitante": "Picos",
+   "code": "D3299C091A18EC13FFB8383D9DE3AAB9",
+   "nota": "[Jean 80]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-21",
+   "mandante": "4 de Julho",
+   "placar": "4-2",
+   "visitante": "Piauí",
+   "code": "B922AB34566D06F198C59716E40D307E",
+   "nota": "[Algumas fontes informam que foi 4-3]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-21",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "River",
+   "code": "6E9DE7910886210C09BFFC0952E2F5BD",
+   "nota": "[Roni 47 | Júnior 66]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-24",
+   "mandante": "Corisabbá",
+   "placar": "0-0",
+   "visitante": "4 de Julho",
+   "code": "A972D87F7015338E2FC4906AD874EA3D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-24",
+   "mandante": "Barras",
+   "placar": "1-1",
+   "visitante": "Comercial",
+   "code": "9E64673F179B3081DACEF291CD45E492",
+   "nota": "[Émerson 17 | Alisson 90+2]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-24",
+   "mandante": "Parnahyba",
+   "placar": "2-1",
+   "visitante": "Piauí",
+   "code": "F0243C008D9B3D8A7D7FF292FDF8EB0F",
+   "nota": "[Da Silva, Marreco | Jean]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-24",
+   "mandante": "Picos",
+   "placar": "0-0",
+   "visitante": "River",
+   "code": "3E621C32A87E799F9272A5D9788F65F4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-28",
+   "mandante": "Comercial",
+   "placar": "5-1",
+   "visitante": "Corisabbá",
+   "code": "52D70C621BE255ED6B7EDE850CC08959",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-28",
+   "mandante": "Parnahyba",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "227627E0A8403DC80517829E69644041",
+   "nota": "[Da Silva (2) | Antônio Carlos]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-28",
+   "mandante": "4 de Julho",
+   "placar": "3-2",
+   "visitante": "Picos",
+   "code": "EB0F07FBB02348F671A66F3746A4DBF5",
+   "nota": "[Wilsinho 35, Pretinho (2) 42, 78 | Cristiano Jesus 06, Alcimar 88p]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-28",
+   "mandante": "River",
+   "placar": "0-1",
+   "visitante": "Barras",
+   "code": "3B9C3D0C809932B485B1FAB627C8A289",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-31",
+   "mandante": "Barras",
+   "placar": "0-0",
+   "visitante": "Picos",
+   "code": "67452C88C81877C78F7BB4D664C00D1B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-31",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "74332D9F5868917D22F8B0D2F83226AD",
+   "nota": "[Jorginho 47, Thássio 60 | Cortês 54]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-31",
+   "mandante": "Piauí",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "B3B4150431CA41BCD5B6CB83E002C21C",
+   "nota": "[Pedro Neto 56, Bené 63 | Zuza 81]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-03-31",
+   "mandante": "Corisabbá",
+   "placar": "0-1",
+   "visitante": "Parnahyba",
+   "code": "1B123E6CAED60303BA173BAE121955BA",
+   "nota": "[Da Silva]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-04-04",
+   "mandante": "Comercial",
+   "placar": "2-1",
+   "visitante": "Parnahyba",
+   "code": "7928A7D9537F4BD2761295C24E7C098B",
+   "nota": "[Zé Rodrigues (2) | Da Silva]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-04-04",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Corisabbá",
+   "code": "2BEEF922BA591E9CF366C0654692F727",
+   "nota": "[Michel 58 | Cléber Sergipano 34]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-04-04",
+   "mandante": "Picos",
+   "placar": "2-1",
+   "visitante": "Piauí",
+   "code": "8E22D1B0A791E8DA54A87758A67CC1B0",
+   "nota": "[Marcinho, Nilo | Índio]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2010-04-04",
+   "mandante": "Barras",
+   "placar": "0-0",
+   "visitante": "4 de Julho",
+   "code": "9ABA22F72189BEE32D380875D984DF71",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2010-04-07",
+   "mandante": "4 de Julho",
+   "placar": "1-1",
+   "visitante": "Comercial",
+   "code": "9789509EC10F2382EF72A22B3AF07A0A",
+   "nota": "[Silvan 21 | Alisson 83p]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2010-04-07",
+   "mandante": "Parnahyba",
+   "placar": "0-1",
+   "visitante": "Barras",
+   "code": "3236BA2380D9BA1469FC02461E373E9D",
+   "nota": "[Rigoberto 65]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2010-04-10",
+   "mandante": "Barras",
+   "placar": "1-2",
+   "visitante": "Parnahyba",
+   "code": "B7785345B8F9113A084F434C67CBBA7C",
+   "nota": "[Pro 0-0] [Julinho | Chiquinho, Eridon]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2010-04-12",
+   "mandante": "Comercial",
+   "placar": "1-0",
+   "visitante": "4 de Julho",
+   "code": "FDD35C43F18D0E0BF63ABF0B7A27BD67",
+   "nota": "[Toni 30]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "2010-04-15",
+   "mandante": "Comercial",
+   "placar": "2-0",
+   "visitante": "Barras",
+   "code": "8E516CC6FC0FE2F388109A1BB50AD5B3",
+   "nota": "[Alex Costa 45 (contra), Toni 47]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "2010-04-17",
+   "mandante": "Barras",
+   "placar": "2-3",
+   "visitante": "Comercial",
+   "code": "84FDB8F66EBD51117D031B7224A140BC",
+   "nota": "[Denis 58c, Rigoberto 60 | Zé Rodrigues 04, Tiaguinho 23f, Alisson 76p] [Comercial campeão do 1o. turno]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-04-21",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Piauí",
+   "code": "10BB600C45EC2D25C345E787A521C929",
+   "nota": "[Toni | Toni]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-04-21",
+   "mandante": "Corisabbá",
+   "placar": "2-2",
+   "visitante": "Picos",
+   "code": "C3AD791461B6ACBF336527918BB1C6CA",
+   "nota": "[Jader, Ratinho | Rafael (2)]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-04-25",
+   "mandante": "Parnahyba",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "A93A3E9215B3D88EF840FDDC74C9A254",
+   "nota": "[Itamar]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-04-25",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "4 de Julho",
+   "code": "81D7F4E2FC127D5290D8A093B4BF67A6",
+   "nota": "[Roni 64, Luciano 90+1 | Alex Paraíba 84]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-04-28",
+   "mandante": "Barras",
+   "placar": "0-0",
+   "visitante": "Piauí",
+   "code": "F4DAB17A79B2B9E6B92B6A9F123EA83F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-04-28",
+   "mandante": "4 de Julho",
+   "placar": "0-0",
+   "visitante": "Parnahyba",
+   "code": "6EB387EE992932BC99A1902BFA9A2620",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-04-28",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Corisabbá",
+   "code": "35C033997EFDAD6EC4F3735906CCA618",
+   "nota": "[Itamar Maurício Pantera | Gil Bala]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-04-28",
+   "mandante": "Picos",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "708934CAA454833A5F4EA7F0F6176F9F",
+   "nota": "[Buiu | Roni]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-01",
+   "mandante": "4 de Julho",
+   "placar": "1-3",
+   "visitante": "Comercial",
+   "code": "A5EE8FF37836CE3FB0919E68F70DA1E8",
+   "nota": "[Alex Paraíba 43 | Tiaguinho 45+2, Zé Rodrigues 50, Toni ?p]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-01",
+   "mandante": "Piauí",
+   "placar": "0-2",
+   "visitante": "River",
+   "code": "7E5155293DA14B3CA9A7692668FE4486",
+   "nota": "[Itamar 60, Jarbas 69]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-01",
+   "mandante": "Parnahyba",
+   "placar": "3-1",
+   "visitante": "Picos",
+   "code": "377ABF4F8498BDDF77346C19D49A2532",
+   "nota": "[Bruno Maranhense, Rafa Mar 13, Totonho 71 | Rafael 24]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-01",
+   "mandante": "Flamengo",
+   "placar": "3-1",
+   "visitante": "Barras",
+   "code": "FBFF48016506A05234EE6E9BC41FF91B",
+   "nota": "[Michel 40, Leandro Porto 49, Zuza 86 | Toni 90+2]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-04",
+   "mandante": "River",
+   "placar": "0-3",
+   "visitante": "4 de Julho",
+   "code": "BBF3A598D324D1A2886A51C1BEFB5AB6",
+   "nota": "[Émerson 27, Lira 62, Pretinho 89]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-05",
+   "mandante": "Comercial",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "1E7C3A3D09F3A8A305B935E1C6BEC5A0",
+   "nota": "[Zé Rodrigues 25, Tiaguinho 60 | Leandro Porto 65]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-05",
+   "mandante": "Corisabbá",
+   "placar": "1-3",
+   "visitante": "Piauí",
+   "code": "1632F32A13FD650E74D52DE79F948667",
+   "nota": "[Gil Bala 56 | Pedro Neto 22, Toni 83, Índio 90+1p]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-05",
+   "mandante": "Barras",
+   "placar": "2-0",
+   "visitante": "Parnahyba",
+   "code": "CFCE93F24BEF7202F11FD5C18977D719",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-08",
+   "mandante": "Piauí",
+   "placar": "2-0",
+   "visitante": "4 de Julho",
+   "code": "9FF5DCCDC9820B949A7CCB607BA403F8",
+   "nota": "[Jessé 59, Índio 90+3]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-08",
+   "mandante": "Barras",
+   "placar": "1-0",
+   "visitante": "Corisabbá",
+   "code": "E660EBC31C279E05A6C3BC69A7432808",
+   "nota": "[Netinho 04]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-08",
+   "mandante": "Picos",
+   "placar": "1-3",
+   "visitante": "Comercial",
+   "code": "10537D5496794A826E17AD39B765AD2D",
+   "nota": "[Rafael Freitas 06 | Toni 27p, Tiaguinho 69, Zé Rodrigues 81]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-09",
+   "mandante": "River",
+   "placar": "0-4",
+   "visitante": "Flamengo",
+   "code": "7A963A29069C0F60AF393B606308F8A5",
+   "nota": "[Serginho, Laércio 21, Roni (2) 45+1, ?]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-12",
+   "mandante": "4 de Julho",
+   "placar": "4-0",
+   "visitante": "Corisabbá",
+   "code": "8BE7BD1286B52FBB6AA260D92ED23742",
+   "nota": "[Agnaldo 09, França (3) 59, 61, 90+1]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-12",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Barras",
+   "code": "231CD764619CD89F5E931CFB1F4CC95E",
+   "nota": "[Gildásio]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-12",
+   "mandante": "Piauí",
+   "placar": "1-1",
+   "visitante": "Parnahyba",
+   "code": "B3093B1DD733E2FA07739F07BF4F70CD",
+   "nota": "[Índio 27 | Da Silva 01]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-12",
+   "mandante": "River",
+   "placar": "1-2",
+   "visitante": "Picos",
+   "code": "591425387BB8A0BDF827857CA592EE13",
+   "nota": "[Itamar 86 | Rafael 56]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-15",
+   "mandante": "Corisabbá",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "code": "D8987FCE672A3C3E245F9EEC87876F07",
+   "nota": "[Addo 22, Ratinho 69]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-15",
+   "mandante": "Barras",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "69953292146EA8CC1030A602C314DE6B",
+   "nota": "[Rigoberto 77, Danilo 83 | Marcelinho 75]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-15",
+   "mandante": "Picos",
+   "placar": "1-0",
+   "visitante": "4 de Julho",
+   "code": "64EFB20193F33FE6CE4710B35E90DF96",
+   "nota": "[Vinicius 34]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-16",
+   "mandante": "Flamengo",
+   "placar": "2-2",
+   "visitante": "Parnahyba",
+   "code": "4AC768095BA4F72C51A0B6758552B945",
+   "nota": "[Laércio 39, Antônio Carlos 88 | Da Silva 51, Gilcley 61]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-19",
+   "mandante": "Comercial",
+   "placar": "3-1",
+   "visitante": "River",
+   "code": "7F7B94AB60CE0A477518902C62846723",
+   "nota": "[Rafael 26f, Thiaguinho 30c, Zé Rodrigues 53 | Ronielson 36]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-19",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Piauí",
+   "code": "660A1100CD4C37813CB4B139CFB89F99",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-19",
+   "mandante": "Parnahyba",
+   "placar": "4-0",
+   "visitante": "Corisabbá",
+   "code": "64287D176C293DD580B9171400C2FD01",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-19",
+   "mandante": "Picos",
+   "placar": "1-0",
+   "visitante": "Barras",
+   "code": "33A9482F4543E3A2BB059B6DAAA7EF37",
+   "nota": "[Cristiano Jesus 67]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-23",
+   "mandante": "Piauí",
+   "placar": "0-1",
+   "visitante": "Picos",
+   "code": "E961867111FCD3F2C7EA6AE6D415F87E",
+   "nota": "[Rafael Freitas]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-23",
+   "mandante": "4 de Julho",
+   "placar": "0-2",
+   "visitante": "Barras",
+   "code": "193C372838BB94ACDB8235C24F6C5008",
+   "nota": "[Marquinhos, Rigoberto]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-23",
+   "mandante": "Parnahyba",
+   "placar": "1-1",
+   "visitante": "Comercial",
+   "code": "E37C9A3078498DEDE8DE820B0617BFB7",
+   "nota": "[Eridon | Ton]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2010-05-23",
+   "mandante": "Corisabbá",
+   "placar": "1-3",
+   "visitante": "Flamengo",
+   "code": "86254E06BD3ECD761DFCFAEC82BE6363",
+   "nota": "[Jader | Cléber Sergipano (contra), Luciano, Antônio Carlos]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2010-05-26",
+   "mandante": "Barras",
+   "placar": "2-2",
+   "visitante": "Comercial",
+   "code": "CB03E491658224D335E81B306F8B5C73",
+   "nota": "[Cipó 90, Flavinho 90+1 | Evandro, Zé Rodrigues ?p]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2010-05-26",
+   "mandante": "Picos",
+   "placar": "3-0",
+   "visitante": "Flamengo",
+   "code": "FCBAFA3B368946801A238E6D6526ED3A",
+   "nota": "[Buiu, Cristiano de Jesus 26, Rafael 35]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2010-05-30",
+   "mandante": "Comercial",
+   "placar": "3-2",
+   "visitante": "Barras",
+   "code": "79E5DEFD5EE8208D76F5753246E95C63",
+   "nota": "[Zé Rodrigues 26, Tiaguinho 55f, Claudinho 83 | Cipó 40, Isael 90+4f]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2010-05-30",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Picos",
+   "code": "3B124CEF8113DF07241AD8B3C7248DDF",
+   "nota": "[Pro 2-0] [Zuza 106, Roni 115, Laércio 25c, Eduardo Igor ? | Davi 73f]"
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2010-06-03",
+   "mandante": "Flamengo",
+   "placar": "2-2",
+   "visitante": "Comercial",
+   "code": "7763259B9BE4B1A3B4AEA6EA7B926597",
+   "nota": "[Antônio Carlos (2) 38p, 85 | Alisson 23, Zé Rodrigues 67]"
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2010-06-06",
+   "mandante": "Comercial",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "59C42D8249F17C6F9CD88BD1872809D1",
+   "nota": "[Zé Rodrigues (2) 57c, 83 | Laércio 42] [Comercial campeão do 2o. turno e Piauiense]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=ACF2F2C4E2AD2AFA43BAFCB5A847376A&lang=pt-br",
+ "campeao": "Comercial",
+ "vice": "Barras"
+}
