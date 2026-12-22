@@ -1,0 +1,16 @@
+{
+ "slug": "isr-1",
+ "nome": "Campeonato Israelense",
+ "nome_curto": "Israelense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "ISR",
+ "pais_nome": "Israel",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Israelense",
+ "menu_painel": "Israel · 1ª divisão",
+ "do_painel": "do Campeonato Israelense",
+ "o_painel": "o Campeonato Israelense",
+ "observacao": "A liga do Estado de Israel: a Israeli League (1949/50), a Liga Alef (1951/52 a 1954/55), a Liga Leumit (1955/56 a 1998/99) e a Israeli Premier League (desde 1999/00). Não inclui a Liga da Palestina (1931/32 a 1946/47, no Mandato Britânico), cujos 8 títulos a federação conta."
+}

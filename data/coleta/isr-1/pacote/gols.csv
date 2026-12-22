@@ -1,0 +1,302 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2020-21-0086,Hapoel Be'er Sheva,Mariano Bareiro,69,,normal,ESPN
+2020-21-0086,Hapoel Be'er Sheva,Josué Pesqueira,87,,normal,ESPN
+2020-21-0087,Hapoel Ironi Kiryat Shmona,Idan Nachmias,14,,normal,ESPN
+2020-21-0091,Hapoel Haifa,Raz Stein,45,1,normal,ESPN
+2020-21-0091,Beitar Jerusalem,Adi Tamir,48,,normal,ESPN
+2020-21-0091,Beitar Jerusalem,Eliran Atar,63,,normal,ESPN
+2020-21-0091,Beitar Jerusalem,Yarden Shua,73,,normal,ESPN
+2020-21-0091,Hapoel Haifa,Hanan Maman,77,,normal,ESPN
+2020-21-0091,Hapoel Haifa,Hanan Maman,82,,normal,ESPN
+2020-21-0092,Hapoel Tel Aviv,Osher Davida,22,,normal,ESPN
+2020-21-0092,Hapoel Kfar Saba,Aviv Solomon,25,,normal,ESPN
+2020-21-0093,Maccabi Haifa,Tjaronn Chery,49,,normal,ESPN
+2020-21-0094,Hapoel Be'er Sheva,Josué Pesqueira,7,,normal,ESPN
+2020-21-0097,Hapoel Be'er Sheva,Tomer Yosefi,40,,normal,ESPN
+2020-21-0097,Maccabi Haifa,Loai Taha,74,,contra,ESPN
+2020-21-0098,Hapoel Ironi Kiryat Shmona,Muhamad Shaker,10,,normal,ESPN
+2020-21-0098,Hapoel Ironi Kiryat Shmona,Eugene Ansah,90,6,normal,ESPN
+2020-21-0104,Beitar Jerusalem,Ali Mohamed,2,,normal,ESPN
+2020-21-0104,Beitar Jerusalem,Yarden Shua,50,,normal,ESPN
+2020-21-0105,Hapoel Tel Aviv,Omri Altman,22,,penalti,ESPN
+2020-21-0105,Hapoel Tel Aviv,Omri Altman,33,,penalti,ESPN
+2020-21-0105,Hapoel Haifa,Hanan Maman,42,,penalti,ESPN
+2020-21-0105,Hapoel Haifa,Raz Stein,78,,normal,ESPN
+2020-21-0107,Maccabi Tel Aviv,Yonatan Cohen,25,,normal,ESPN
+2020-21-0107,Maccabi Tel Aviv,Dor Peretz,38,,normal,ESPN
+2020-21-0107,Maccabi Tel Aviv,Eduardo Guerrero,79,,normal,ESPN
+2020-21-0107,Maccabi Netanya,Kevaughn Frater,82,,normal,ESPN
+2020-21-0108,F.C. Ashdod,Sagiv Yehezkal,16,,normal,ESPN
+2020-21-0108,Maccabi Petah Tikva,Armando Cooper,23,,penalti,ESPN
+2020-21-0108,Maccabi Petah Tikva,Liel Abada,90,1,normal,ESPN
+2020-21-0109,Bnei Yehuda Tel Aviv,Mohammad Ghadir,8,,normal,ESPN
+2020-21-0109,Hapoel Kfar Saba,Aviv Solomon,39,,normal,ESPN
+2020-21-0109,Hapoel Kfar Saba,Luwagga Kizito,43,,normal,ESPN
+2020-21-0109,Hapoel Kfar Saba,Amar Fadida,77,,normal,ESPN
+2020-21-0110,Hapoel Be'er Sheva,David Keltjens,75,,normal,ESPN
+2020-21-0111,Hapoel Tel Aviv,Omri Altman,34,,normal,ESPN
+2020-21-0112,Hapoel Haifa,William Agada,23,,normal,ESPN
+2020-21-0112,Maccabi Petah Tikva,Tai Baribo,84,,normal,ESPN
+2020-21-0112,Maccabi Petah Tikva,Liel Abada,90,1,normal,ESPN
+2020-21-0115,Maccabi Haifa,Shahar Piven-Bachtiar,18,,contra,ESPN
+2020-21-0115,Maccabi Tel Aviv,Tal Ben Haim II,21,,normal,ESPN
+2020-21-0115,Maccabi Tel Aviv,Aleksandar Pesic,90,5,penalti,ESPN
+2020-21-0117,Hapoel Ironi Kiryat Shmona,Eugene Ansah,42,,normal,ESPN
+2020-21-0118,Maccabi Netanya,Gavriel Kanichowsky,34,,normal,ESPN
+2020-21-0118,Maccabi Netanya,Karm Jaber,41,,normal,ESPN
+2020-21-0118,Maccabi Netanya,Gavriel Kanichowsky,83,,normal,ESPN
+2020-21-0120,Maccabi Haifa,Dolev Hazizia,35,,normal,ESPN
+2020-21-0120,Maccabi Haifa,Nikita Rukavytsya,53,,normal,ESPN
+2020-21-0120,Maccabi Haifa,Nikita Rukavytsya,62,,normal,ESPN
+2020-21-0121,Hapoel Hadera,Maxim Plakushchenko,38,,normal,ESPN
+2020-21-0121,Hapoel Hadera,Shoval Gozlan,53,,normal,ESPN
+2020-21-0122,Hapoel Haifa,William Agada,36,,normal,ESPN
+2020-21-0122,Hapoel Haifa,Liran Sardal,73,,normal,ESPN
+2020-21-0123,Maccabi Tel Aviv,Tal Ben Haim II,39,,normal,ESPN
+2020-21-0124,F.C. Ashdod,Yakov Brihon,79,,normal,ESPN
+2020-21-0126,Hapoel Be'er Sheva,Marcelo Meli,33,,normal,ESPN
+2020-21-0127,Maccabi Tel Aviv,Dor Peretz,90,5,normal,ESPN
+2020-21-0128,Hapoel Hadera,Gustavo Marmentini,46,,normal,ESPN
+2020-21-0128,Hapoel Tel Aviv,Raz Shlomo,90,7,normal,ESPN
+2020-21-0129,Hapoel Kfar Saba,Tal Machlof,56,,normal,ESPN
+2020-21-0130,F.C. Ashdod,Roei Gordana,4,,penalti,ESPN
+2020-21-0130,F.C. Ashdod,Dean David,50,,normal,ESPN
+2020-21-0130,F.C. Ashdod,Moussa Bagayoko,75,,normal,ESPN
+2020-21-0131,Maccabi Haifa,Sun Menachem,54,,normal,ESPN
+2020-21-0131,Maccabi Haifa,Godsway Donyoh,84,,normal,ESPN
+2020-21-0132,Hapoel Tel Aviv,Lidor Cohen,37,,normal,ESPN
+2020-21-0132,Hapoel Tel Aviv,Omri Altman,75,,penalti,ESPN
+2020-21-0133,Hapoel Hadera,Jonathan Cissé,5,,normal,ESPN
+2020-21-0133,Maccabi Tel Aviv,Avi Rikan,20,,normal,ESPN
+2020-21-0133,Maccabi Tel Aviv,Aleksandar Pesic,23,,normal,ESPN
+2020-21-0133,Maccabi Tel Aviv,Aleksandar Pesic,69,,normal,ESPN
+2020-21-0134,Beitar Jerusalem,Michael Ohana,9,,normal,ESPN
+2020-21-0134,Beitar Jerusalem,Idan Vered,61,,normal,ESPN
+2020-21-0134,Maccabi Netanya,Fernand Gouré,77,,normal,ESPN
+2020-21-0136,Hapoel Be'er Sheva,Tomer Yosefi,23,,normal,ESPN
+2020-21-0136,Hapoel Be'er Sheva,Rotem Hatuel,28,,normal,ESPN
+2020-21-0136,Hapoel Haifa,Nissim Kapiloto,75,,normal,ESPN
+2020-21-0136,Hapoel Haifa,William Agada,81,,normal,ESPN
+2020-21-0137,Maccabi Tel Aviv,Aleksandar Pesic,41,,normal,ESPN
+2020-21-0143,Hapoel Ironi Kiryat Shmona,Abdulla Halaihal,60,,normal,ESPN
+2020-21-0143,Hapoel Ironi Kiryat Shmona,Abdulla Halaihal,62,,normal,ESPN
+2020-21-0143,F.C. Ashdod,Stav Torial,77,,normal,ESPN
+2020-21-0144,Beitar Jerusalem,Idan Vered,45,,normal,ESPN
+2020-21-0145,Bnei Yehuda Tel Aviv,Almog Buzaglo,31,,normal,ESPN
+2020-21-0146,Hapoel Haifa,Hanan Maman,67,,normal,ESPN
+2020-21-0147,Maccabi Petah Tikva,Guy Hadida,4,,normal,ESPN
+2020-21-0148,Hapoel Hadera,Liran Rotman,49,,normal,ESPN
+2020-21-0149,Hapoel Ironi Kiryat Shmona,Lucio Maranhão,8,,normal,ESPN
+2020-21-0149,Maccabi Haifa,Bogdan Planic,10,,normal,ESPN
+2020-21-0149,Maccabi Haifa,Mohammad Abu Fani,24,,normal,ESPN
+2020-21-0149,Maccabi Haifa,Mohammad Abu Fani,53,,normal,ESPN
+2020-21-0149,Maccabi Haifa,Godsway Donyoh,68,,normal,ESPN
+2020-21-0149,Hapoel Ironi Kiryat Shmona,Abdulla Halaihal,87,,normal,ESPN
+2020-21-0151,Beitar Jerusalem,Yarden Shua,46,,normal,ESPN
+2020-21-0151,Hapoel Be'er Sheva,Rotem Hatuel,83,,normal,ESPN
+2020-21-0152,Maccabi Tel Aviv,Eyal Golasa,15,,normal,ESPN
+2020-21-0152,Maccabi Tel Aviv,Matan Hozez,74,,penalti,ESPN
+2020-21-0152,F.C. Ashdod,Roei Gordana,80,,normal,ESPN
+2020-21-0152,Maccabi Tel Aviv,Avi Rikan,90,1,normal,ESPN
+2020-21-0154,Hapoel Be'er Sheva,Sagiv Yehezkal,20,,normal,ESPN
+2020-21-0154,Hapoel Ironi Kiryat Shmona,Roy Kehat,40,,normal,ESPN
+2020-21-0154,Hapoel Ironi Kiryat Shmona,Roy Kehat,78,,normal,ESPN
+2020-21-0154,Hapoel Be'er Sheva,Josué Pesqueira,87,,normal,ESPN
+2020-21-0156,Maccabi Netanya,Yuval Sadeh,15,,normal,ESPN
+2020-21-0156,Maccabi Petah Tikva,Liel Abada,62,,normal,ESPN
+2020-21-0157,Bnei Sakhnin,Biram Kiyal,9,,normal,ESPN
+2020-21-0157,Bnei Sakhnin,Biram Kiyal,30,,normal,ESPN
+2020-21-0157,Bnei Sakhnin,Moti Barshatzki,59,,normal,ESPN
+2020-21-0157,Beitar Jerusalem,Eliran Atar,74,,normal,ESPN
+2020-21-0157,Beitar Jerusalem,Matheuzinho,86,,normal,ESPN
+2020-21-0158,F.C. Ashdod,Dean David,17,,normal,ESPN
+2020-21-0158,F.C. Ashdod,Dean David,44,,normal,ESPN
+2020-21-0159,Maccabi Tel Aviv,Nick Blackman,49,,normal,ESPN
+2020-21-0159,Maccabi Tel Aviv,Dor Peretz,82,,normal,ESPN
+2020-21-0160,Maccabi Petah Tikva,Ayad Habashi,62,,contra,ESPN
+2020-21-0160,Maccabi Petah Tikva,Tai Baribo,81,,normal,ESPN
+2020-21-0161,Maccabi Netanya,Yuval Sadeh,60,,normal,ESPN
+2020-21-0162,Hapoel Ironi Kiryat Shmona,Eugene Ansah,54,,normal,ESPN
+2020-21-0162,Hapoel Ironi Kiryat Shmona,Ofir Mizrachi,87,,normal,ESPN
+2020-21-0163,Hapoel Tel Aviv,Eyad Abu Abaid,44,,normal,ESPN
+2020-21-0165,Hapoel Hadera,Liran Rotman,12,,normal,ESPN
+2020-21-0165,F.C. Ashdod,Fahad Bayo,85,,normal,ESPN
+2020-21-0166,Maccabi Tel Aviv,Etey Shechter,28,,normal,ESPN
+2020-21-0166,Maccabi Tel Aviv,Yarden Shua,48,,contra,ESPN
+2020-21-0166,Maccabi Tel Aviv,Enric Saborit,53,,penalti,ESPN
+2020-21-0166,Beitar Jerusalem,Michael Ohana,70,,normal,ESPN
+2020-21-0166,Maccabi Tel Aviv,Avi Rikan,76,,normal,ESPN
+2020-21-0167,Hapoel Ironi Kiryat Shmona,Eugene Ansah,12,,normal,ESPN
+2020-21-0167,Hapoel Ironi Kiryat Shmona,Eugene Ansah,51,,normal,ESPN
+2020-21-0167,Maccabi Petah Tikva,Liel Abada,58,,normal,ESPN
+2020-21-0168,Beitar Jerusalem,Eliran Atar,57,,normal,ESPN
+2020-21-0168,Bnei Yehuda Tel Aviv,George Fochive,74,,normal,ESPN
+2020-21-0169,F.C. Ashdod,Fahad Bayo,12,,normal,ESPN
+2020-21-0169,F.C. Ashdod,Dean David,15,,normal,ESPN
+2020-21-0169,Hapoel Haifa,Nissim Kapiloto,28,,normal,ESPN
+2020-21-0169,Hapoel Haifa,Itay Boganim,90,1,normal,ESPN
+2020-21-0170,Maccabi Tel Aviv,Dor Peretz,31,,normal,ESPN
+2020-21-0170,Maccabi Tel Aviv,Matan Hozez,82,,penalti,ESPN
+2020-21-0171,Bnei Sakhnin,Ihab Ganaem,22,,normal,ESPN
+2020-21-0172,Hapoel Hadera,Liran Rotman,42,,normal,ESPN
+2020-21-0173,Hapoel Kfar Saba,Timoti Lior Muzi,6,,normal,ESPN
+2020-21-0173,Beitar Jerusalem,Eliran Atar,43,,penalti,ESPN
+2020-21-0173,Beitar Jerusalem,David Teshager Dego,84,,normal,ESPN
+2020-21-0174,Maccabi Haifa,Neta Lavi,53,,normal,ESPN
+2020-21-0174,Maccabi Haifa,Sun Menachem,62,,normal,ESPN
+2020-21-0176,Bnei Sakhnin,Osama Khalaila,54,,normal,ESPN
+2020-21-0177,F.C. Ashdod,Ramzi Safuri,14,,normal,ESPN
+2020-21-0177,F.C. Ashdod,Shlomi Azulay,30,,normal,ESPN
+2020-21-0178,Hapoel Be'er Sheva,Tomer Yosefi,36,,normal,ESPN
+2020-21-0178,Hapoel Be'er Sheva,Tomer Yosefi,65,,normal,ESPN
+2020-21-0179,Hapoel Ironi Kiryat Shmona,Muhamad Shaker,12,,normal,ESPN
+2020-21-0180,Maccabi Haifa,Yosef Raz Meir,7,,normal,ESPN
+2020-21-0180,Maccabi Haifa,Nikita Rukavytsya,62,,normal,ESPN
+2020-21-0181,Hapoel Tel Aviv,Omri Altman,15,,normal,ESPN
+2020-21-0181,Maccabi Tel Aviv,Dor Peretz,52,,normal,ESPN
+2020-21-0183,Hapoel Ironi Kiryat Shmona,Muhamad Shaker,37,,normal,ESPN
+2020-21-0183,F.C. Ashdod,Zakaria Abdul Mugees,63,,normal,ESPN
+2020-21-0184,Maccabi Haifa,Sun Menachem,19,,normal,ESPN
+2020-21-0184,Maccabi Petah Tikva,Liel Abada,51,,normal,ESPN
+2020-21-0185,Maccabi Tel Aviv,Nick Blackman,42,,normal,ESPN
+2020-21-0185,Maccabi Tel Aviv,Nick Blackman,57,,normal,ESPN
+2020-21-0185,Hapoel Be'er Sheva,Sagiv Yehezkal,71,,normal,ESPN
+2020-21-0186,Hapoel Tel Aviv,Shlomi Azulay,54,,normal,ESPN
+2020-21-0187,Hapoel Haifa,Eden Ben Basat,10,,normal,ESPN
+2020-21-0187,Bnei Yehuda Tel Aviv,Mohammad Ghadir,12,,normal,ESPN
+2020-21-0187,Bnei Yehuda Tel Aviv,Mohammad Ghadir,42,,normal,ESPN
+2020-21-0187,Bnei Yehuda Tel Aviv,Amit Zenati,67,,normal,ESPN
+2020-21-0189,Hapoel Kfar Saba,Luwagga Kizito,37,,penalti,ESPN
+2020-21-0189,Beitar Jerusalem,Eliran Atar,49,,normal,ESPN
+2020-21-0189,Beitar Jerusalem,Eliran Atar,66,,normal,ESPN
+2020-21-0189,Beitar Jerusalem,Idan Israel,90,4,normal,ESPN
+2020-21-0192,Maccabi Petah Tikva,Lior Einbrom,23,,normal,ESPN
+2020-21-0192,Maccabi Petah Tikva,Idan Nachmias,45,2,contra,ESPN
+2020-21-0193,Hapoel Ironi Kiryat Shmona,Lucio Maranhão,12,,normal,ESPN
+2020-21-0193,Hapoel Be'er Sheva,Josué Pesqueira,75,,normal,ESPN
+2020-21-0194,Bnei Sakhnin,Hagay Goldenberg,23,,normal,ESPN
+2020-21-0194,Bnei Yehuda Tel Aviv,Almog Buzaglo,90,2,normal,ESPN
+2020-21-0195,Hapoel Haifa,William Agada,42,,normal,ESPN
+2020-21-0195,Hapoel Haifa,Hanan Maman,79,,normal,ESPN
+2020-21-0196,Maccabi Netanya,Gavriel Kanichowsky,2,,normal,ESPN
+2020-21-0197,Maccabi Tel Aviv,Aleksandar Pesic,31,,normal,ESPN
+2020-21-0197,Maccabi Petah Tikva,Liel Abada,66,,normal,ESPN
+2020-21-0197,Maccabi Tel Aviv,Eduardo Guerrero,84,,normal,ESPN
+2020-21-0197,Maccabi Tel Aviv,Eduardo Guerrero,90,6,normal,ESPN
+2020-21-0198,Hapoel Hadera,Gustavo Marmentini,44,,normal,ESPN
+2020-21-0198,Hapoel Hadera,Onori Marshal Odah,71,,normal,ESPN
+2020-21-0198,Hapoel Kfar Saba,Or Dasa,73,,normal,ESPN
+2020-21-0199,Maccabi Haifa,Omer Atzili,4,,normal,ESPN
+2020-21-0199,Maccabi Haifa,Omer Atzili,64,,normal,ESPN
+2020-21-0199,Maccabi Haifa,Yuval Ashkenazi,80,,normal,ESPN
+2020-21-0200,Maccabi Haifa,Godsway Donyoh,8,,normal,ESPN
+2020-21-0200,Maccabi Haifa,Tjaronn Chery,42,,normal,ESPN
+2020-21-0200,Maccabi Haifa,Mohammad Awwad,54,,normal,ESPN
+2020-21-0200,Maccabi Haifa,Omer Atzili,76,,normal,ESPN
+2020-21-0204,F.C. Ashdod,Yakov Brihon,47,,normal,ESPN
+2020-21-0204,Maccabi Tel Aviv,Enric Saborit,71,,normal,ESPN
+2020-21-0205,Hapoel Hadera,Maxim Plakushchenko,44,,normal,ESPN
+2020-21-0205,Hapoel Hadera,Onori Marshal Odah,56,,normal,ESPN
+2020-21-0205,Hapoel Hadera,Maxim Plakushchenko,79,,normal,ESPN
+2020-21-0206,Bnei Yehuda Tel Aviv,Matija Ljujic,21,,normal,ESPN
+2020-21-0206,Bnei Yehuda Tel Aviv,Amit Zenati,45,4,normal,ESPN
+2020-21-0206,Beitar Jerusalem,Marko Jankovic,90,,normal,ESPN
+2020-21-0206,Beitar Jerusalem,Idan Israel,90,4,normal,ESPN
+2020-21-0207,Hapoel Haifa,Gal Arel,40,,penalti,ESPN
+2020-21-0208,Maccabi Netanya,Kevaughn Frater,45,3,normal,ESPN
+2020-21-0211,Hapoel Ironi Kiryat Shmona,Roy Kehat,45,2,normal,ESPN
+2020-21-0211,Hapoel Ironi Kiryat Shmona,Muhamad Shaker,90,3,normal,ESPN
+2020-21-0212,Hapoel Hadera,Shoval Gozlan,35,,normal,ESPN
+2020-21-0212,Bnei Yehuda Tel Aviv,Fatos Beciraj,75,,normal,ESPN
+2020-21-0212,Hapoel Hadera,Gustavo Marmentini,88,,normal,ESPN
+2020-21-0212,Bnei Yehuda Tel Aviv,Fatos Beciraj,90,3,normal,ESPN
+2020-21-0212,Hapoel Hadera,Amir Rustom,90,4,contra,ESPN
+2020-21-0213,Hapoel Be'er Sheva,Sagiv Yehezkal,25,,normal,ESPN
+2020-21-0213,Maccabi Haifa,Tjaronn Chery,55,,normal,ESPN
+2020-21-0214,Hapoel Ironi Kiryat Shmona,Eugene Ansah,37,,normal,ESPN
+2020-21-0214,F.C. Ashdod,Ramzi Safuri,71,,normal,ESPN
+2020-21-0215,Maccabi Haifa,Neta Lavi,18,,normal,ESPN
+2020-21-0215,Maccabi Haifa,Bogdan Planic,49,,normal,ESPN
+2020-21-0215,Maccabi Petah Tikva,Sun Menachem,89,,contra,ESPN
+2020-21-0216,Bnei Yehuda Tel Aviv,Mohammad Ghadir,9,,normal,ESPN
+2020-21-0216,Maccabi Netanya,Gavriel Kanichowsky,73,,normal,ESPN
+2020-21-0216,Maccabi Netanya,Eylon Yerushalmi,88,,normal,ESPN
+2020-21-0217,Hapoel Hadera,Gustavo Marmentini,14,,normal,ESPN
+2020-21-0218,Maccabi Tel Aviv,Yonatan Cohen,28,,penalti,ESPN
+2020-21-0218,Hapoel Be'er Sheva,Marwan Kabha,61,,normal,ESPN
+2020-21-0219,Beitar Jerusalem,Matheuzinho,9,,normal,ESPN
+2020-21-0219,Hapoel Haifa,Alon Turgeman,31,,normal,ESPN
+2020-21-0219,Hapoel Haifa,Nissim Kapiloto,59,,normal,ESPN
+2020-21-0219,Hapoel Haifa,Liran Sardal,77,,normal,ESPN
+2020-21-0220,Hapoel Tel Aviv,Emmanuel Boateng,10,,normal,ESPN
+2020-21-0220,Hapoel Tel Aviv,Dan Einbinder,33,,penalti,ESPN
+2020-21-0220,Hapoel Kfar Saba,Amar Fadida,43,,penalti,ESPN
+2020-21-0220,Hapoel Kfar Saba,Amar Fadida,71,,normal,ESPN
+2020-21-0221,Maccabi Petah Tikva,Liel Abada,22,,normal,ESPN
+2020-21-0221,Maccabi Petah Tikva,Morgan Ferrier,26,,normal,ESPN
+2020-21-0221,Hapoel Ironi Kiryat Shmona,Roy Kehat,61,,normal,ESPN
+2020-21-0222,Beitar Jerusalem,Idan Israel,15,,normal,ESPN
+2020-21-0222,Beitar Jerusalem,Yarden Shua,37,,normal,ESPN
+2020-21-0222,Beitar Jerusalem,Yarden Shua,75,,penalti,ESPN
+2020-21-0222,Bnei Sakhnin,Osama Khalaila,77,,normal,ESPN
+2020-21-0223,Bnei Yehuda Tel Aviv,Amir Rustom,86,,normal,ESPN
+2020-21-0224,Hapoel Haifa,Ruslan Barsky,11,,normal,ESPN
+2020-21-0224,Hapoel Haifa,Alon Turgeman,23,,normal,ESPN
+2020-21-0224,Hapoel Haifa,William Agada,33,,normal,ESPN
+2020-21-0224,Hapoel Kfar Saba,Timoti Lior Muzi,48,,normal,ESPN
+2020-21-0224,Hapoel Kfar Saba,Amar Fadida,72,,normal,ESPN
+2020-21-0225,Maccabi Tel Aviv,Eitan Tibi,6,,normal,ESPN
+2020-21-0225,Maccabi Tel Aviv,Aleksandar Pesic,17,,normal,ESPN
+2020-21-0225,Maccabi Haifa,Godsway Donyoh,36,,normal,ESPN
+2020-21-0225,Maccabi Haifa,Tjaronn Chery,39,,normal,ESPN
+2020-21-0226,Hapoel Hadera,Jonathan Cissé,9,,normal,ESPN
+2020-21-0226,Maccabi Netanya,Lameck Banda,42,,normal,ESPN
+2020-21-0226,Maccabi Netanya,Kellian Van Der Kaap,47,,normal,ESPN
+2020-21-0226,Hapoel Hadera,Liran Rotman,64,,normal,ESPN
+2020-21-0227,Hapoel Hadera,Tal Kahila,26,,normal,ESPN
+2020-21-0227,Hapoel Hadera,Gilad Avramov,65,,normal,ESPN
+2020-21-0227,Hapoel Hadera,Liran Rotman,67,,normal,ESPN
+2020-21-0228,Hapoel Be'er Sheva,Farley Rosa,29,,normal,ESPN
+2020-21-0228,F.C. Ashdod,Ramzi Safuri,45,,normal,ESPN
+2020-21-0228,F.C. Ashdod,Hamza Mawasi,51,,normal,ESPN
+2020-21-0228,Hapoel Be'er Sheva,Sintiyahu Salalik,54,,normal,ESPN
+2020-21-0229,Bnei Yehuda Tel Aviv,Roei Ben Shimon,16,,normal,ESPN
+2020-21-0229,Hapoel Kfar Saba,Timoti Lior Muzi,56,,normal,ESPN
+2020-21-0229,Bnei Yehuda Tel Aviv,Amir Rustom,69,,normal,ESPN
+2020-21-0230,Maccabi Netanya,Aboubacar Doumbia,56,,normal,ESPN
+2020-21-0230,Maccabi Netanya,Hen Ezra,85,,normal,ESPN
+2020-21-0231,Hapoel Be'er Sheva,Elton Acolatse,23,,normal,ESPN
+2020-21-0231,Hapoel Ironi Kiryat Shmona,Roy Kehat,45,2,penalti,ESPN
+2020-21-0231,Hapoel Be'er Sheva,Josué Pesqueira,55,,penalti,ESPN
+2020-21-0231,Hapoel Ironi Kiryat Shmona,Eugene Ansah,78,,normal,ESPN
+2020-21-0231,Hapoel Be'er Sheva,David Keltjens,90,9,normal,ESPN
+2020-21-0232,Maccabi Haifa,Nikita Rukavytsya,39,,normal,ESPN
+2020-21-0232,Maccabi Haifa,Godsway Donyoh,75,,normal,ESPN
+2020-21-0233,Maccabi Tel Aviv,Eduardo Guerrero,62,,normal,ESPN
+2020-21-0233,Maccabi Tel Aviv,Etey Shechter,68,,normal,ESPN
+2020-21-0233,Maccabi Tel Aviv,Dor Peretz,78,,normal,ESPN
+2020-21-0234,Bnei Sakhnin,Mufalah Shlaata,6,,normal,ESPN
+2020-21-0234,Hapoel Tel Aviv,Shlomi Azulay,25,,penalti,ESPN
+2020-21-0234,Hapoel Tel Aviv,Osher Davida,36,,normal,ESPN
+2020-21-0234,Hapoel Tel Aviv,Gil Itzhak,65,,normal,ESPN
+2020-21-0234,Bnei Sakhnin,Mufalah Shlaata,90,1,normal,ESPN
+2020-21-0235,Maccabi Tel Aviv,Eduardo Guerrero,77,,normal,ESPN
+2020-21-0235,Maccabi Tel Aviv,Eylon Haim Almog,88,,normal,ESPN
+2020-21-0235,F.C. Ashdod,Zakaria Mogis,89,,normal,ESPN
+2020-21-0236,Hapoel Be'er Sheva,Rotem Hatuel,73,,normal,ESPN
+2020-21-0236,Hapoel Be'er Sheva,Marcelo Meli,84,,normal,ESPN
+2020-21-0237,Maccabi Haifa,Godsway Donyoh,72,,normal,ESPN
+2020-21-0237,Hapoel Ironi Kiryat Shmona,Mike Ezekiel Amanga,90,3,normal,ESPN
+2020-21-0238,Maccabi Haifa,Omer Atzili,13,,penalti,ESPN
+2020-21-0238,Maccabi Haifa,Nikita Rukavytsya,34,,normal,ESPN
+2020-21-0238,Maccabi Haifa,Tjaronn Chery,45,2,penalti,ESPN
+2020-21-0238,Hapoel Be'er Sheva,Tomer Yosefi,57,,normal,ESPN
+2020-21-0238,Hapoel Be'er Sheva,Farley Rosa,80,,normal,ESPN
+2020-21-0239,F.C. Ashdod,Idan Aharon Dahan,57,,normal,ESPN
+2020-21-0239,Maccabi Petah Tikva,Liel Abada,70,,normal,ESPN
+2020-21-0239,F.C. Ashdod,Dean David,86,,normal,ESPN
+2020-21-0239,F.C. Ashdod,Yakov Brihon,90,,normal,ESPN
+2020-21-0240,Maccabi Tel Aviv,Dan Biton,18,,normal,ESPN
+2020-21-0240,Maccabi Tel Aviv,Dan Biton,39,,normal,ESPN
+2020-21-0240,Hapoel Ironi Kiryat Shmona,Lucio Maranhão,53,,normal,ESPN
+2020-21-0240,Hapoel Ironi Kiryat Shmona,Eugene Ansah,90,2,normal,ESPN

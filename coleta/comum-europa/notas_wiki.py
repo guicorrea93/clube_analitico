@@ -248,6 +248,56 @@ MANUAL: dict[str, str | None] = {
     # Azerbaijão (aze-1)
     'Matches won: Kapaz 8, Gabala 7': 'à frente pelo número de vitórias: Kəpəz 8, Qəbələ 7',
     'Matches won: Turan-Tovuz 17, Neftçi 16': 'à frente pelo número de vitórias: Turan Tovuz 17, Neftçi 16',
+    # Israel (isr-1)
+    "Bnei Sakhnin had 1 point deducted following riot in Hapoel Be'er Sheva match":
+        "1 ponto a menos por tumulto no jogo com o Hapoel Be'er Sheva",
+    "Hapoel Be'er Sheva had 2 points deducted following riot in Bnei Sakhnin match":
+        "2 pontos a menos por tumulto no jogo com o Bnei Sakhnin",
+    'Beitar Jerusalem deducted two points because of racial slurs by their fans':
+        '2 pontos a menos por ofensas racistas da torcida',
+    'Beitar Jerusalem had 1 point deducted following riot in Maccabi Haifa match':
+        '1 ponto a menos por tumulto no jogo com o Maccabi Haifa',
+    'Beitar Jerusalem were deducted two points for racist taunts from the crowd':
+        '2 pontos a menos por ofensas racistas da torcida',
+    'Bnei Sakhnin were deducted two points due to double contracts with players and staff':
+        '2 pontos a menos por contratos duplos com jogadores e comissão técnica',
+    'Deducted 1 point': '1 ponto a menos',
+    'Deducted 2 points': '2 pontos a menos',
+    'F.C. Ashdod received a technical loss of 3–0 to Bnei Yehuda for fielding an ineligible player. The original game '
+    'finished in a 1–1 draw': 'derrota técnica de 0-3 para o Bnei Yehuda por escalar um jogador irregular (o jogo terminou 1-1)',
+    'Four points deducted for violating budget rules': '4 pontos a menos por violar as regras de orçamento',
+    'Hapoel Acre were deducted 2 points; 2 were deducted points due to violations of contract rules (reduced from the '
+    'original 3 point deduction) and another 2 points due fielding 6 foreigners in a match against Maccabi Petah Tikva on '
+    'fixture 10(was returned on the 20th of December)':
+        '2 pontos a menos por violar regras de contratos (eram 3); outros 2, por escalar 6 estrangeiros contra o Maccabi '
+        'Petah Tikva na 10ª rodada, foram devolvidos em 20 de dezembro',
+    'Hapoel Petah Tikva were deducted nine points for entering administration':
+        '9 pontos a menos por entrar em administração judicial',
+    'Hapoel Ramat Gan were docked four points due to double contracts with players and staff in the previous year':
+        '4 pontos a menos por contratos duplos com jogadores e comissão técnica no ano anterior',
+    'Hapoel Tel Aviv deducted one point': '1 ponto a menos',
+    'Hapoel Tel Aviv had 2 points deducted following riot in Maccabi Tel Aviv match':
+        '2 pontos a menos por tumulto no jogo com o Maccabi Tel Aviv',
+    'Hapoel Tel Aviv were deducted nine points for entering administration':
+        '9 pontos a menos por entrar em administração judicial',
+    'Hapoel Tel Aviv were deducted three points due to crowd riots in the match against Maccabi Tel Aviv':
+        '3 pontos a menos por tumulto da torcida no jogo com o Maccabi Tel Aviv',
+    'Maccabi Haifa had 1 point deducted following riot in Maccabi Tel Aviv match':
+        '1 ponto a menos por tumulto no jogo com o Maccabi Tel Aviv',
+    'Maccabi Petah Tikva were deducted three points after the team staff headbutted and kicked Hapoel Haifa player Ali '
+    'El-Khatib after the match': '3 pontos a menos porque a comissão técnica agrediu o jogador Ali El-Khatib, do Hapoel Haifa, depois do jogo',
+    'Maccabi Tel Aviv and Beitar Jerusalem each deducted one point': '1 ponto a menos (como o Beitar Jerusalem)',
+    'Maccabi Tel Aviv and Hapoel Tel Aviv each deducted one point': '1 ponto a menos (os dois de Tel Aviv)',
+    'Maccabi Tel Aviv had 1 point deducted. but after appeal the 1 point was returned':
+        'perdeu 1 ponto, devolvido depois do recurso',
+    'Maccabi Tel Aviv had four points deducted as Kfir Edri tested positive for Ephedrine':
+        '4 pontos a menos pelo doping de Kfir Edri (efedrina)',
+    'One point deducted for violating budget rules': '1 ponto a menos por violar as regras de orçamento',
+    'The result of the match between Hapoel Petah Tikva and Beitar Tel Aviv (2–3) was annulled and no points were awarded':
+        'o jogo Hapoel Petah Tikva 2-3 Beitar Tel Aviv foi anulado, sem pontos para ninguém',
+    'Tie-Breaker: Hapoel Petah Tikva won Beitar Jerusalem 1–0 at home, drew 0–0 away':
+        'desempate: confronto direto com o Beitar Jerusalem (1-0 em casa e 0-0 fora)',
+    'Two points deducted for violating budget rules': '2 pontos a menos por violar as regras de orçamento',
     # Suécia (swe-1)
     'Malmö FF were excluded from Allsvenskan after thirteen rounds for breaking the amateur rules by paying their players. '
     'Their thirteen match results are not included in the table of the other teams':

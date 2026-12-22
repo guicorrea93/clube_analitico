@@ -32,6 +32,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Romeno | 108 (1909/10–2025/26) | 21657 | 30 | 0 | 143 | 215 / 11 | 0 | [rou-1](rou-1.md) |
 | Campeonato Ucraniano | 35 (1992–2025/26) | 7944 | 0 | 0 | 50 | 84 / 4 | 0 | [ukr-1](ukr-1.md) |
 | Campeonato Azerbaijano | 33 (1992–2025/26) | 5937 | 0 | 0 | 55 | 69 / 30 | 0 | [aze-1](aze-1.md) |
+| Campeonato Israelense | 74 (1949/50–2025/26) | 16314 | 301 | 5 | 51 | 170 / 54 | 0 | [isr-1](isr-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -141,6 +142,10 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **aze-1:** 1992 a 2000/01: a matriz da Wikipédia não fecha com as tabelas em vários clubes (gols e W.O.): ficam os números publicados na classificação. W.O. sem placar ("–") com o vencedor pelas tabelas; em 1993/94, 2 sem decidir (n/p).
 - **aze-1:** Rebaixados sem o motivo nas fontes: Fərid Bakı (1996/97) e Xəzər Sumqayıt (1999/00), que não estão na temporada seguinte.
 - **aze-1:** Fora do escopo (decisão do Guilherme, 16/12/2026): 2001/02 (abandonado, resultados anulados), 2002/03 (não houve), os campeonatos da república soviética do Azerbaijão (1928 a 1991), as barragens e 2026/27.
+- **isr-1:** Sem datas de 1949/50 a 1984/85 (o ogol não tem os jogos; a base é a matriz da Wikipédia) e sem autores dos gols e cartões fora de 2020/21 (a ESPN só tem os lances nesse ano).
+- **isr-1:** Temporadas da matriz (1961/62 a 1980/81) com diferenças pequenas entre os jogos e as tabelas: ficam os números publicados na classificação. 2011/12 e 2013/14: um ou dois jogos que nem o ogol nem a matriz dão como as tabelas.
+- **isr-1:** 1949/50: o jogo Hapoel Petah Tikva 2-3 Beitar Tel Aviv foi anulado (nota da Wikipédia), mas está na matriz.
+- **isr-1:** Fora do escopo (decisão do Guilherme, 16/12/2026): a Liga da Palestina (1931/32 a 1946/47, no Mandato Britânico), as barragens com a 2ª divisão e 2026/27.
 
 ## Com o agente de revisão
 
@@ -209,6 +214,10 @@ Decisões da coleta que a revisão confere.
 - **aze-1:** W.O. e jogos decididos fora de campo: "–" na matriz com a nota (vencedor pelas tabelas), "ANU"/"DA"/"SUSP" no ogol (placar da matriz) e o resultado técnico de 2025/26 (İmişli 0-3 Sumqayıt, RSSSF). 2014/15: o Araz-Naxçıvan desistiu, resultados anulados, no fim sem números.
 - **aze-1:** Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: Şamaxı = İnter Bakı = Keşla; FK Bakı = Dinamo Bakı; Kəpəz com o FK Gəncə; o código "Araz FK" do ogol é o MKT-Araz (İmişli) até 2006/07.
 - **aze-1:** Não caiu (D-18): 11 desistências e dissoluções, com o motivo; 1995/96 e 2011/12 sem rebaixamento; 2000/01 pela marca da Wikipédia (a seguinte é 2003/04).
+- **isr-1:** Base: o ogol desde 1985/86 (os jogos "0000-00-00" ficam sem data) e a matriz da Wikipédia antes. As trocas de placar e mando pela matriz só ficam quando melhoram a conferência da temporada inteira (2000/01: a matriz troca o Maccabi Netanya e o Maccabi Petah Tikva; o ogol fecha sozinho).
+- **isr-1:** 2024/25: o ogol repete o jogo da 17ª rodada na 4ª; a 4ª (Beitar 3-2 Maccabi Haifa, 22/10/2024) pela RSSSF.
+- **isr-1:** Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: Hakoah Amidar Ramat Gan, Hapoel Ramat Gan Givatayim, F.C. Ashdod (desde 1999) separado do Maccabi Ironi Ashdod (fundiu-se nele).
+- **isr-1:** Pontos 2-1-0 até 1981/82, 3-1-0 desde 1982/83; artilheiros pela RSSSF (isratops.html).
 
 ## Próximas ligas
 

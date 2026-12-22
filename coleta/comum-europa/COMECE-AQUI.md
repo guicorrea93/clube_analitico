@@ -235,7 +235,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 22 | Romênia | **pronta** `rou-1` (16/12) |
    | 23 | Ucrânia | **pronta** `ukr-1` (16/12) |
    | 24 | Azerbaijão | **pronta** `aze-1` (16/12) |
-   | 25 | Israel |  |
+   | 25 | Israel | **pronta** `isr-1` (16/12) |
    | 26 | Eslovênia |  |
    | 27 | Eslováquia |  |
    | 28 | Bulgária |  |
@@ -365,7 +365,14 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    do ogol muda de clube em 2014). O importador veio do da ukr-1. A RSSSF traz os autores dos gols nas páginas recentes
    (fonte possível para depois). Recado de fim de coleta no fim de `docs/coleta/pedidos-europa.md`.
 
-   **Próxima: Israel** (rank 25). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Israel (`isr-1`), pronta em 16/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** os 74 campeões do
+   Estado de Israel, de 1949/50 a 2025/26 (sem a Liga da Palestina). O ogol ("liga-israelita") tem os jogos desde 1985/86
+   (`OGOL_DESDE`); antes, a matriz da Wikipédia. A RSSSF: `israhist.html` (seções por temporada) até 1987/88, depois uma
+   página por temporada; artilheiros em `isratops.html`. Trava nova no importador: as trocas pela matriz só ficam quando
+   melhoram a conferência da temporada inteira (a matriz israelense de 3 e 4 turnos troca clubes). ESPN de 2016/17 a
+   2024/25 (lances só em 2020/21). O importador veio do da aze-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Próxima: a Eslovênia** (rank 26). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

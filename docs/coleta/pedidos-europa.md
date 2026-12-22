@@ -2588,3 +2588,46 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** os W.O. decididos pelas tabelas (item 5 b), as temporadas da matriz (1992 a
    2000/01), a identidade (item 5 c) e os "não caiu" (item 5 f).
 8. **Próxima tarefa:** Israel (rank 25), com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — isr-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `isr-1`, Campeonato Israelense, de 1949/50 a 2025/26: os 74 campeões do Estado de Israel, da Israeli
+   League (1949/50), da Liga Alef (1951/52 a 1954/55), da Liga Leumit (1955/56 a 1998/99) e da Israeli Premier League (desde
+   1999/00); sem campeonato em 1950/51 e 1952/53; 1966/68, uma edição de duas temporadas (escopo A e identidade 1,
+   aprovados pelo Guilherme em 16/12/2026). Ficam de fora a Liga da Palestina (1931/32 a 1946/47, no Mandato Britânico,
+   cujos 8 títulos a federação conta), as barragens com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Israelense (isr-1), 1949/50 a 2025/26").
+3. **Números:** 74 edições, 16.314 jogos (8.354 com data), 40.668 gols, 301 com autor (2020/21, ESPN), 51 clubes; 170
+   tabelas conferidas e 54 divergentes: 46 temporadas fecham inteiras, 16 com uma das tabelas e 12 com diferenças pequenas
+   nas duas (quase todas da matriz, de 1961/62 a 1980/81, com os números publicados na classificação). 74 campeões iguais
+   aos da RSSSF e da Wikipédia (Maccabi Tel Aviv 21, Maccabi Haifa 15, Hapoel Tel Aviv 8...). Teste de carga "-> OK";
+   varreduras: só a "fase fora de ordem" de 1990/91 (o grupo de rebaixamento começou um dia antes).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `isr-1` (pacote em `data/coleta/isr-1/pacote/`); país: ISR;
+   - 1966/68: edição de duas temporadas (ano_inicio 1966, ano_fim 1968);
+   - desde 2009/10: "Fase regular", "Grupo do título" e "Grupo de rebaixamento" (em 2009/10 e 2010/11, com a metade dos
+     pontos da fase regular, como na tabela da Wikipédia);
+   - nomes da época (D-03) nas entradas `epoca:` (Hakoah Maccabi Ramat Gan, Hapoel Ramat Gan, F.C. Ironi Ashdod...);
+   - escudos: os do ogol (calendários em `data/cache/ogol-isr-1/`, desde 1985/86).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol desde 1985/86 (as edições de antes vêm vazias; os jogos "0000-00-00" ficam sem data), conferido
+     com a matriz da Wikipédia; de 1949/50 a 1984/85, a matriz, sem datas; ESPN de 2016/17 a 2024/25 (estádio, público; os
+     lances só em 2020/21);
+   - (b) **trava nova:** as trocas de placar e mando pela matriz só ficam quando melhoram a conferência da temporada
+     inteira com a tabela da Wikipédia (em 2000/01 a matriz troca o Maccabi Netanya e o Maccabi Petah Tikva, e o ogol
+     fecha sozinho);
+   - (c) **2024/25:** o ogol repete na 4ª rodada o jogo da 17ª; a 4ª (Beitar Jerusalem 3-2 Maccabi Haifa, 22/10/2024)
+     pela RSSSF e pela matriz;
+   - (d) **identidade** (um clube por artigo da Wikipédia, com os redirecionamentos de 16/12/2026): Hakoah Amidar Ramat
+     Gan com o Hakoah Maccabi; Hapoel Ramat Gan Givatayim com o Hapoel Ramat Gan; o Hapoel Katamon do ogol é o Hapoel
+     Jerusalem; o F.C. Ashdod (desde 1999) separado do Maccabi Ironi Ashdod, que se fundiu nele ("não caiu" em 1998/99);
+   - (e) **pontos:** 2-1-0 até 1981/82 e 3-1-0 desde 1982/83; artilheiros pela RSSSF (isratops.html).
+6. **O que não deu para fazer:**
+   - datas de 1949/50 a 1984/85 e autores dos gols e cartões fora de 2020/21;
+   - 1949/50: o jogo anulado Hapoel Petah Tikva 2-3 Beitar Tel Aviv está na matriz (nota da Wikipédia); 2011/12 e 2013/14:
+     um ou dois jogos que nem o ogol nem a matriz dão como as tabelas (sem 3ª fonte).
+7. **Onde a revisão deve olhar primeiro:** as temporadas da matriz (1949/50 a 1984/85), a trava das trocas (item 5 b) e
+   2024/25 (item 5 c).
+8. **Próxima tarefa:** a Eslovênia (rank 26), com o escopo para o Guilherme antes.

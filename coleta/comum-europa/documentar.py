@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1", "isr-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -263,6 +263,15 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 16/12/2026): o torneio de guerra de 1942/43, as fases regionais de 1921/22 a "
         "1931/32, os play-offs pela vaga europeia e as barragens com a 2ª divisão, e 2026/27.",
     ],
+    "isr-1": [
+        "Sem datas de 1949/50 a 1984/85 (o ogol não tem os jogos; a base é a matriz da Wikipédia) e sem autores dos gols e "
+        "cartões fora de 2020/21 (a ESPN só tem os lances nesse ano).",
+        "Temporadas da matriz (1961/62 a 1980/81) com diferenças pequenas entre os jogos e as tabelas: ficam os números "
+        "publicados na classificação. 2011/12 e 2013/14: um ou dois jogos que nem o ogol nem a matriz dão como as tabelas.",
+        "1949/50: o jogo Hapoel Petah Tikva 2-3 Beitar Tel Aviv foi anulado (nota da Wikipédia), mas está na matriz.",
+        "Fora do escopo (decisão do Guilherme, 16/12/2026): a Liga da Palestina (1931/32 a 1946/47, no Mandato Britânico), as "
+        "barragens com a 2ª divisão e 2026/27.",
+    ],
     "aze-1": [
         "Sem datas de 1992 a 2000/01 (o ogol não tem os jogos; só as da fase final de 1993, pelas fichas da Wikipédia) e sem "
         "autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas recentes).",
@@ -459,6 +468,15 @@ REVISAO: dict[str, list[str]] = {
         "Dinamo Brașov com o código do FC Brașov e as edições com o ano seguinte.",
         "W.O. da matriz (3-0) que as tabelas contam sem os gols e derrota para os dois (1936/37, 1940/41) pelas notas da "
         "matriz e da RSSSF; 1989/90: a matriz troca o Petrolul e o Politehnica Timișoara (fica o ogol).",
+    ],
+    "isr-1": [
+        "Base: o ogol desde 1985/86 (os jogos \"0000-00-00\" ficam sem data) e a matriz da Wikipédia antes. As trocas de placar "
+        "e mando pela matriz só ficam quando melhoram a conferência da temporada inteira (2000/01: a matriz troca o Maccabi "
+        "Netanya e o Maccabi Petah Tikva; o ogol fecha sozinho).",
+        "2024/25: o ogol repete o jogo da 17ª rodada na 4ª; a 4ª (Beitar 3-2 Maccabi Haifa, 22/10/2024) pela RSSSF.",
+        "Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: Hakoah Amidar Ramat Gan, "
+        "Hapoel Ramat Gan Givatayim, F.C. Ashdod (desde 1999) separado do Maccabi Ironi Ashdod (fundiu-se nele).",
+        "Pontos 2-1-0 até 1981/82, 3-1-0 desde 1982/83; artilheiros pela RSSSF (isratops.html).",
     ],
     "aze-1": [
         "1992: dois grupos e os grupos finais (com os números da 1ª fase); o Nicat Maştağa, retirado do grupo A, perde por "
