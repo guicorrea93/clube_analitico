@@ -27,7 +27,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Terceira Divisão Argentina | 139 (1900–2026) | 97 | 14339 | 167 | 0 | 107 | 19 / 21 | sim | 5a2fdd07 | 25 | [arg-3](arg-3.md) |
 | Terceira Divisão Uruguaia | 111 (1913–2026) | 82 | 2840 | 7260 | 0 | 71 | 14 / 15 | sim | 04970464 | 21 | [uru-3](uru-3.md) |
 | Terceira Divisão Colombiana | 23 (1991–2026) | 21 | 4 | 0 | 0 | 35 | 1 / 0 | não | 30414096 | 0 | [col-3](col-3.md) |
-| Terceira Divisão Equatoriana | 49 (1971–2026) | 24 | 3602 | 0 | 0 | 350 | 13 / 4 | não | — | 0 | [ecu-3](ecu-3.md) |
+| Terceira Divisão Equatoriana | 49 (1971–2026) | 24 | 3602 | 0 | 0 | 350 | 13 / 4 | não | 5bf45d00 | 0 | [ecu-3](ecu-3.md) |
+| Terceira Divisão Paraguaia | 83 (1939–2026) | 59 | 4024 | 0 | 0 | 61 | 7 / 10 | não | — | 0 | [par-3](par-3.md) |
 
 ## Pendências de todas as competições
 
@@ -132,6 +133,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **ecu-3:** Segunda fonte do campeão só de 2011 em diante (ficha da Wikipédia; bate em todos os anos). 2025 e 2026: campeão e vice só pela Wikipédia.
 - **ecu-3:** Identidade a conferir: "Universidad Técnica de Loja" (2004) e "UTP de Loja" juntos como UT Loja; o Águilas de Sangolquí (2007) junto do de Santo Domingo; "Talleres" de 2011-2017 como o de Santo Domingo (2004); Señor Montúfar (2026) separado do Inter de Quito, que a Wikipédia linka.
 - **ecu-3:** 138 clubes sem cidade (quase todos com a província, pela bandeira da Wikipédia).
+- **par-3:** Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível do Paraguai; escopo A: a Primera B da região de Assunção, 1939-2026). Ainda não está no banco.
+- **par-3:** Fora: o torneio do interior, outro 3º nível paralelo (Copa de Campeones da UFI, 1998-2007; Primera B Nacional, 2011-2026), que pode virar uma competição à parte.
+- **par-3:** Sem jogos de 1939 a 1999 (menos o fim de 1964), em 2001, 2011 e 2014 (só o campeão e o vice; antes de 1951 a lista não tem vice). Parciais: 2000, 2002-2004, 2012 e 2013.
+- **par-3:** Divergências jogos x tabela em 10 edições, todas da fonte (explicadas no relatório); 2017 e 2019 com mais de 10 clubes fora na tabela da Wikipédia (sem outra fonte).
+- **par-3:** Identidade a conferir: os três General Caballero de Assunção separados (Zeballos Cué, Campo Grande, San Felipe); a par-copa junta o de Campo Grande ao de Zeballos Cué ("General Caballero (CG)" e "(Campo Grande)", 2018-2023). 2000: o "Silvio Pettirossi (Encarnación)" da RSSSF ficou como o de Assunção.
+- **par-3:** 8 clubes sem cidade (Atlético Juventud, Pilcomayo, 3 de Noviembre, Sport Colonial, Valois Rivarola e Deportivo Pinozá, como já estavam nos outros pacotes; Peñarol e Sport América, novos).
 
 ## Próximas competições
 

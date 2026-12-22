@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3", "ecu-3"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3", "ecu-3", "par-3"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
         "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2",
-        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3", "ecu-3": "ecu3"}
+        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3", "ecu-3": "ecu3", "par-3": "par3"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -295,6 +295,21 @@ PENDENCIAS: dict[str, list[str]] = {
         "Sangolquí (2007) junto do de Santo Domingo; \"Talleres\" de 2011-2017 como o de Santo Domingo (2004); Señor Montúfar "
         "(2026) separado do Inter de Quito, que a Wikipédia linka.",
         "138 clubes sem cidade (quase todos com a província, pela bandeira da Wikipédia).",
+    ],
+    "par-3": [
+        "Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível do Paraguai; escopo A: a Primera B da região de "
+        "Assunção, 1939-2026). Ainda não está no banco.",
+        "Fora: o torneio do interior, outro 3º nível paralelo (Copa de Campeones da UFI, 1998-2007; Primera B Nacional, "
+        "2011-2026), que pode virar uma competição à parte.",
+        "Sem jogos de 1939 a 1999 (menos o fim de 1964), em 2001, 2011 e 2014 (só o campeão e o vice; antes de 1951 a lista "
+        "não tem vice). Parciais: 2000, 2002-2004, 2012 e 2013.",
+        "Divergências jogos x tabela em 10 edições, todas da fonte (explicadas no relatório); 2017 e 2019 com mais de 10 "
+        "clubes fora na tabela da Wikipédia (sem outra fonte).",
+        "Identidade a conferir: os três General Caballero de Assunção separados (Zeballos Cué, Campo Grande, San Felipe); a "
+        "par-copa junta o de Campo Grande ao de Zeballos Cué (\"General Caballero (CG)\" e \"(Campo Grande)\", 2018-2023). "
+        "2000: o \"Silvio Pettirossi (Encarnación)\" da RSSSF ficou como o de Assunção.",
+        "8 clubes sem cidade (Atlético Juventud, Pilcomayo, 3 de Noviembre, Sport Colonial, Valois Rivarola e Deportivo "
+        "Pinozá, como já estavam nos outros pacotes; Peñarol e Sport América, novos).",
     ],
 }
 

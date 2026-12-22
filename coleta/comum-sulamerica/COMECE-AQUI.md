@@ -167,7 +167,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **16/12: `arg-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA; a letra a da fase 4 vai na região inteira antes das letras b e c).** No GitHub (5a2fdd07). Recado no fim de `pedidos-sulamerica.md`. Próxima: perguntar ao Guilherme se a Argentina segue com a 4ª divisão (Primera C) ou se passa ao 3º nível do Uruguai (ele escolheu o Uruguai).
 - **16/12: `uru-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1913-2026).** No GitHub (04970464). Recado no fim de `pedidos-sulamerica.md`. Ficou para trás a Colômbia (10º, antes do Uruguai no ranking): levantar o 3º nível colombiano (escopo antes) e depois o Equador.
 - **16/12: `col-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: a Primera C, 1991-2010 pela RSSSF e 2021-2026 pela ficha da Wikipédia, quase só campeão e vice).** No GitHub (30414096). Recado no fim de `pedidos-sulamerica.md`. Próxima: `ecu-3` (Equador, 3º nível; escopo antes).
-- **22/12: `ecu-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Segunda Categoría nos anos em que ela foi o 3º nível, 1971-1972, 1974-1982 e 1989-2026; só a etapa nacional).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: `par-3` (Paraguai, 3º nível; escopo antes).
+- **22/12: `ecu-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Segunda Categoría nos anos em que ela foi o 3º nível, 1971-1972, 1974-1982 e 1989-2026; só a etapa nacional).** No GitHub (5bf45d00). Recado no fim de `pedidos-sulamerica.md`. Próxima: `par-3` (Paraguai, 3º nível; escopo antes).
+- **22/12: `par-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Primera B da região de Assunção, 1939-2026; o torneio do interior fica de fora).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: `ven-3` (Venezuela, 3º nível; escopo antes).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -193,7 +194,7 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | pronta `bol-2` (16/12) |
 
 **Fase 4 (decisão de 16/12):** a letra a (3ª divisão e abaixo) na região inteira, pelo ranking, antes das letras b
-(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). Equador: `ecu-3` pronta (22/12). A Copa de la Liga Profesional (2020-2024) e
+(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). Equador: `ecu-3` pronta (22/12). Paraguai: `par-3` pronta (22/12). A Copa de la Liga Profesional (2020-2024) e
 a Supercopa Argentina ficam para a letra b.
 
 Fases 1 e 2 terminadas na região. Antes da fase 3: fechar a D5b (abaixo) no que tiver fonte acessível; o que depender de
@@ -492,6 +493,16 @@ abaixo são o histórico; o que está em aberto é esta lista.
       ..."; a volta vem do lado de quem jogou a ida em casa) e o placar no rótulo do link da súmula (`{{Enlace roto}}`);
       `clubes_ecu3.py` encadeia o da ecu-2 pelo caminho do arquivo (módulos guardados e devolvidos) e usa as regras da
       Copa Ecuador em todos os anos. Pendências na ficha (`documentacao/ecu-3.md`).
+    - **`par-3` PRONTA (22/12/2026; fase 4 letra a; escopo A, ok do Guilherme em 22/12).** A Primera B da região de
+      Assunção (Tercera División 1939-1951, Segunda de Ascenso 1952-1996, Primera de Ascenso 1997-2007, Primera División
+      B 2008-2026): 83 edições pela lista `para3champ.html` (só a parte de Assunção; 2026 pela Wikipédia), vice pela
+      "Lista de campeones" do artigo "Primera División B Metropolitana (Paraguay)". Jogos: RSSSF 1964 (o fim) e 2000-2010
+      (seção do 3º nível das páginas da par-1) e Wikipédia em espanhol 2012-2026 (páginas em `data/coleta/par-3/wikipedia/`;
+      os anexos de resultados não fazem falta). O interior (UFI, Primera B Nacional) fica de fora. Números: 83 edições (59
+      sem jogos), 4.024 jogos, 10 clubes novos. Código em `coleta/par-3/`: copiado da par-2; `clubes_par3.py` encadeia o
+      da par-2 pelo caminho do arquivo e tem regras em todos os anos (os três General Caballero separados; o 3 de Febrero
+      é o de Assunção); 2004 usa a "Final Standing" da RSSSF (`Edicao.ranking`); "points awarded to" vira W.O. com o placar
+      de campo. Pendências na ficha (`documentacao/par-3.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

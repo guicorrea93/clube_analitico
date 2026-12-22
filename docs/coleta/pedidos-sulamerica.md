@@ -2389,3 +2389,34 @@ ven-1.
    2007 (Sangolquí) junto do de Santo Domingo; Talleres de 2011-2017 = o de Santo Domingo; Señor Montúfar (2026), que a
    Wikipédia linka ao Inter de Quito; os nomes com "(Equador)" escolhidos sem cidade.
 8. **Próxima competição:** `par-3` (3º nível do Paraguai), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — par-3 — 22/12/2026
+
+1. **O que foi feito:** 3º nível paraguaio (`par-3`, a Primera B da região de Assunção), fase 4 do plano, letra a (escopo
+   A, ok do Guilherme em 22/12): 83 edições, de 1939 a 2026 (Tercera División 1939-1951, Segunda de Ascenso 1952-1996,
+   Primera de Ascenso 1997-2007, Primera División B 2008-2026), pela lista da RSSSF `para3champ.html` (até 2025; 2026
+   pela Wikipédia). Vice pela "Lista de campeones" do artigo "Primera División B Metropolitana (Paraguay)" da Wikipédia em
+   espanhol. 4.024 jogos: RSSSF 1964 (o fim) e 2000-2010; Wikipédia 2012-2026. 10 clubes novos.
+2. **Commit:** o deste recado (`Coleta 3º nível paraguaio (par-3): 83 edições, 4.024 jogos`).
+3. **Teste de carga:** OK nos dois testes (10 clubes novos; aviso: 8 sem cidade, 6 deles já assim nos outros pacotes).
+4. **Pedidos ao banco/painel (agente 1):** carregar `par-3` (`tipo` liga, `nivel` 3). Nenhum outro pacote mudou. 59
+   edições sem jogos (1939-1999 menos 1964, 2001, 2011, 2014), com campeão e vice em `edicoes.csv` (antes de 1951 sem
+   vice).
+5. **Decisões:** escopo A; o torneio do interior (Copa de Campeones da UFI, 1998-2007; Primera B Nacional, 2011-2026),
+   outro 3º nível paralelo, fica de fora e pode virar uma competição à parte. Os três General Caballero de Assunção são
+   clubes diferentes: Zeballos Cué ("General Caballero", o da par-1), Campo Grande ("General Caballero de Campo Grande",
+   novo) e San Felipe ("General Caballero de San Felipe", novo). O 3 de Febrero da Primera B é o de Assunção (Ricardo
+   Brugada). O 8 de Diciembre campeão de 1989 é o de Caacupé (novo), não o de Caaguazú. Os repechajes contra o
+   interior (2012-2025) entram como "Desempate do acesso"; em 2012 o adversário é a seleção da Liga Concepcionera
+   ("Liga Concepcionera (seleção)"). Protestos ganhos no tribunal ficam com o placar de campo quando a tabela da página
+   também fica. Três jogos com o mandante trocado na fonte foram corrigidos (2008, 2025, com o motivo no relatório).
+6. **O que não deu (limite de fonte):** sem jogos de 1939 a 1999 (só o fim de 1964), em 2001 (a RSSSF só dá os pontos),
+   2011 e 2014 (a tabela da Wikipédia só tem os pontos). Parciais: 2000 (18 jogos), 2002 (semifinais; a final sem
+   placar), 2003 (semifinais e final), 2004 (sem as rodadas 4 a 9; a classificação é a ordem da "Final Standing" da
+   RSSSF), 2012 (5 rodadas) e 2013 (só o repechaje). Sem autores de gol. Conferência: 7 edições fecham, 10 com
+   divergência da fonte (explicadas; 2017 e 2019 com mais de 10 clubes fora na tabela da Wikipédia), 66 sem tabela.
+7. **Onde a revisão deve olhar primeiro:** a `par-copa` junta o General Caballero de Campo Grande ao de Zeballos Cué
+   ("General Caballero (CG)" e "(Campo Grande)", 2018-2023): na par-3 eles estão separados (não mexi na par-copa); 2000:
+   o "Silvio Pettirossi (Encarnación)" da RSSSF ficou como o de Assunção; 2017 e 2019 (tabela da Wikipédia x jogos); o
+   "Independiente" de 2000-2008 como o de Campo Grande.
+8. **Próxima competição:** `ven-3` (3º nível da Venezuela), pelo ranking FIFA; escopo antes.
