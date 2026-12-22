@@ -1,0 +1,1753 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2001-0002,Youth Milan,Paul Lovell,,,normal,RSSSF
+2001-0002,Paradise (Barbados),Kenroy Skinner,,,normal,RSSSF
+2001-0003,Pride of Gall Hill,Dylan Marius,,,normal,RSSSF
+2001-0003,Pride of Gall Hill,Edwin Bereton,,,normal,RSSSF
+2001-0003,Pride of Gall Hill,Julian Mottley,,,normal,RSSSF
+2001-0003,Brittons Hill,Rivierre Williams,,,normal,RSSSF
+2001-0004,Barbados U-21,Romelle Burgess,,,normal,RSSSF
+2001-0006,Pride of Gall Hill,Julian Thorington,,,normal,RSSSF
+2001-0006,Pride of Gall Hill,Richard Dixon,,,normal,RSSSF
+2001-0010,Haynesville United,Troy Jones,,,normal,RSSSF
+2001-0010,Haynesville United,Henderson Jones,,,normal,RSSSF
+2001-0010,Benfica (Barbados),Emmerson Webster,,,normal,RSSSF
+2001-0013,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
+2001-0013,Notre Dame SC,Llewellyn Riley,,,normal,RSSSF
+2001-0013,Pinelands,Anderson Mayers,,,normal,RSSSF
+2001-0015,Pinelands,Anderson Mayers,,,normal,RSSSF
+2001-0015,Pinelands,Michael Harewood,,,normal,RSSSF
+2001-0016,Brittons Hill,Troy Proverbs,,,normal,RSSSF
+2001-0016,Barbados U-21,Shane Cox,,,normal,RSSSF
+2001-0016,Barbados U-21,Neil Harvey,,,normal,RSSSF
+2001-0018,Pinelands,Andrew Tudor,,,normal,RSSSF
+2001-0018,Youth Milan,Michael Forde,,,normal,RSSSF
+2001-0018,Youth Milan,Norman Forde,,,normal,RSSSF
+2001-0018,Youth Milan,Elvin Griffith,,,normal,RSSSF
+2001-0019,Pride of Gall Hill,Dylan Marius,,,normal,RSSSF
+2001-0020,Brittons Hill,Russell Norville,,,normal,RSSSF
+2001-0020,Paradise (Barbados),Peter Stoute,,,normal,RSSSF
+2001-0020,Paradise (Barbados),Dwayne Gale,,,normal,RSSSF
+2001-0023,Paradise (Barbados),Dwayne Gale,,,normal,RSSSF
+2001-0023,Paradise (Barbados),Ryan Brewster,,,normal,RSSSF
+2001-0023,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
+2001-0026,Haynesville United,Chasley Jones,,,normal,RSSSF
+2001-0026,Haynesville United,Troy Charles,,,normal,RSSSF
+2001-0026,Pride of Gall Hill,Dylan Marius,,,normal,RSSSF
+2001-0028,Pinelands,Rohan Hall,,,normal,RSSSF
+2001-0028,Brittons Hill,Albert Mapp,,,normal,RSSSF
+2001-0029,Youth Milan,Wayne Hunte,,,normal,RSSSF
+2001-0031,Paradise (Barbados),Peter Stoute,,,normal,RSSSF
+2001-0031,Paradise (Barbados),Randy Burrowes,,,normal,RSSSF
+2001-0031,Paradise (Barbados),Lesron DeFreitas,,,normal,RSSSF
+2001-0035,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
+2001-0035,Youth Milan,Michael Forde,,,normal,RSSSF
+2002-0001,Notre Dame SC,Llewellyn Riley,19,,normal,RSSSF
+2002-0001,Notre Dame SC,Llewellyn Riley,34,,normal,RSSSF
+2002-0001,Youth Milan,Dwight James,28,,normal,RSSSF
+2002-0002,Brittons Hill,Anthony Cumberbatch,11,,normal,RSSSF
+2002-0002,Brittons Hill,Ian Browne,80,,penalti,RSSSF
+2002-0002,Brittons Hill,Ian Browne,86,,normal,RSSSF
+2002-0002,Barbados Defence Force,Michael Herbert,25,,normal,RSSSF
+2002-0002,Barbados Defence Force,Ricardo Bourne,64,,normal,RSSSF
+2002-0003,Benfica (Barbados),Tristan Norville,84,,normal,RSSSF
+2002-0003,Paradise (Barbados),Michael Brandon,43,,normal,RSSSF
+2002-0003,Paradise (Barbados),Dwayne Gale,63,,normal,RSSSF
+2002-0004,Pride of Gall Hill,Kevin Moore,41,,normal,RSSSF
+2002-0004,Pride of Gall Hill,Sylvanus Doyle,54,,penalti,RSSSF
+2002-0004,Barbados U-21,Shane Cox,7,,normal,RSSSF
+2002-0004,Barbados U-21,Riviere Williams,44,,normal,RSSSF
+2002-0004,Barbados U-21,Riviere Williams,74,,normal,RSSSF
+2002-0005,Notre Dame SC,Ryan Lucas,4,,normal,RSSSF
+2002-0005,Notre Dame SC,John Parris,60,,normal,RSSSF
+2002-0005,Notre Dame SC,Christopher Holmes,84,,normal,RSSSF
+2002-0005,Brittons Hill,Russel Norville,27,,normal,RSSSF
+2002-0006,Youth Milan,Elvin Griffith,5,,normal,RSSSF
+2002-0006,Youth Milan,Chris Graham,9,,normal,RSSSF
+2002-0006,Youth Milan,Chris Graham,25,,normal,RSSSF
+2002-0006,Youth Milan,Kenroy Skinner,23,,normal,RSSSF
+2002-0006,Youth Milan,Kenroy Skinner,49,,normal,RSSSF
+2002-0006,Youth Milan,Kenroy Skinner,80,,normal,RSSSF
+2002-0006,Youth Milan,Norman Forde,64,,normal,RSSSF
+2002-0007,Paradise (Barbados),Kent Hall,11,,normal,RSSSF
+2002-0007,Paradise (Barbados),Peter Stoute,26,,normal,RSSSF
+2002-0007,Paradise (Barbados),Peter Stoute,34,,normal,RSSSF
+2002-0007,Paradise (Barbados),Stuart Hall,31,,normal,RSSSF
+2002-0007,Haynesville United,Terry Odle,81,,normal,RSSSF
+2002-0008,Pride of Gall Hill,Ryan Ashby,60,,normal,RSSSF
+2002-0009,Haynesville United,Malcolm Worrell,6,,normal,RSSSF
+2002-0009,Haynesville United,Wayne Ward,70,,normal,RSSSF
+2002-0009,Haynesville United,Horace Stoute,80,,penalti,RSSSF
+2002-0009,Haynesville United,Shawn Catlyn,83,,normal,RSSSF
+2002-0009,Barbados U-21,Donovan Lavine,8,,normal,RSSSF
+2002-0009,Barbados U-21,Kenny Sealy,38,,normal,RSSSF
+2002-0009,Barbados U-21,Kenny Sealy,62,,normal,RSSSF
+2002-0010,Barbados Defence Force,Chastley Jones,46,,normal,RSSSF
+2002-0010,Barbados Defence Force,Rondell Pollard,57,,normal,RSSSF
+2002-0011,Brittons Hill,Ian Browne,50,,normal,RSSSF
+2002-0011,Pride of Gall Hill,Edwin Brereton,62,,normal,RSSSF
+2002-0012,Benfica (Barbados),Rohan Johnson,4,,normal,RSSSF
+2002-0012,Benfica (Barbados),Rohan Johnson,14,,normal,RSSSF
+2002-0012,Benfica (Barbados),Rohan Johnson,53,,normal,RSSSF
+2002-0012,Notre Dame SC,Rudi Grosvenor,18,,normal,RSSSF
+2002-0012,Notre Dame SC,Rudi Grosvenor,90,,normal,RSSSF
+2002-0012,Notre Dame SC,Kirk Cox,45,1,normal,RSSSF
+2002-0012,Notre Dame SC,Ryan Lucas,74,,normal,RSSSF
+2002-0012,Notre Dame SC,Ryan Lucas,81,,normal,RSSSF
+2002-0012,Notre Dame SC,Ryan Lucas,90,1,normal,RSSSF
+2003-0001,St. John Sonnets,Sergio Clarke,44,,penalti,RSSSF
+2003-0001,Brittons Hill,Alvin Welch,24,,normal,RSSSF
+2003-0002,Pride of Gall Hill,Andrew Tudor,53,,normal,RSSSF
+2003-0002,Pride of Gall Hill,Kevin Moore,73,,normal,RSSSF
+2003-0002,Pride of Gall Hill,Otis Olliviere,77,,normal,RSSSF
+2003-0003,Ellerton,Junior Hayde,65,,normal,RSSSF
+2003-0003,Youth Milan,Kenroy Skinner,27,,normal,RSSSF
+2003-0003,Youth Milan,Kenroy Skinner,86,,normal,RSSSF
+2003-0003,Youth Milan,Wayne Huntre,51,,normal,RSSSF
+2003-0004,Silver Sands,Shane Welch,28,,normal,RSSSF
+2003-0004,Silver Sands,Craig Sargeant,87,,normal,RSSSF
+2003-0005,Ivy Rovers,Errol Weir,71,,normal,RSSSF
+2003-0005,Notre Dame SC,Wayne Sobers,26,,normal,RSSSF
+2003-0005,Notre Dame SC,Llewellyn Riley,33,,normal,RSSSF
+2003-0006,Haynesville United,Richard Dixon,,,normal,RSSSF
+2003-0006,Barbados Defence Force,Adrian Forde,,,normal,RSSSF
+2003-0006,Barbados Defence Force,Adrian Forde,,,normal,RSSSF
+2003-0006,Barbados Defence Force,Adrian Forde,,,normal,RSSSF
+2003-0007,Paradise (Barbados),Lesron Defreitas,15,,normal,RSSSF
+2003-0007,Paradise (Barbados),Lesron Defreitas,85,,normal,RSSSF
+2003-0007,Paradise (Barbados),Randy Burrowes,69,,normal,RSSSF
+2003-0007,Ivy Rovers,Errol Weir,2,,normal,RSSSF
+2003-0008,Benfica (Barbados),Michael Walters,70,,normal,RSSSF
+2003-0008,Benfica (Barbados),Shavar Jones,73,,normal,RSSSF
+2003-0008,Haynesville United,Terry Odle,53,,normal,RSSSF
+2003-0010,St. John Sonnets,Kevin Howell,61,,normal,RSSSF
+2003-0010,St. John Sonnets,Alex Belgrave,75,,normal,RSSSF
+2003-0010,Silver Sands,Peter Stoute,27,,normal,RSSSF
+2003-0010,Silver Sands,Peter Stoute,78,,normal,RSSSF
+2003-0010,Silver Sands,Troy Callender,32,,normal,RSSSF
+2003-0010,Silver Sands,Troy Callender,83,,normal,RSSSF
+2003-0011,Pride of Gall Hill,Otis Olliviere,89,,normal,RSSSF
+2003-0011,Youth Milan,Kenroy Skinner,8,,normal,RSSSF
+2003-0012,Notre Dame SC,Rudi Grosvenor,1,,normal,RSSSF
+2003-0012,Notre Dame SC,Kirk Cox,45,,normal,RSSSF
+2003-0012,Notre Dame SC,John Parris,62,,normal,RSSSF
+2003-0012,Notre Dame SC,John Parris,82,,normal,RSSSF
+2003-0013,Barbados Defence Force,Adrian Forde,,,normal,RSSSF
+2003-0013,Ellerton,Trevor Devonish,,,normal,RSSSF
+2003-0015,Ellerton,Shurland Roberts,43,,normal,RSSSF
+2003-0015,Ellerton,Ricky Barnes,78,,normal,RSSSF
+2003-0015,Haynesville United,Troy Marshall,46,,normal,RSSSF
+2003-0015,Haynesville United,Terry Odle,58,,normal,RSSSF
+2003-0015,Haynesville United,Troy Maynard,77,,normal,RSSSF
+2003-0016,Paradise (Barbados),Ryan Brewster,23,,normal,RSSSF
+2003-0016,Paradise (Barbados),Ryan Brewster,30,,normal,RSSSF
+2003-0016,Paradise (Barbados),Ryan Brewster,81,,normal,RSSSF
+2003-0016,Brittons Hill,Anthony Cumberbatch,45,,normal,RSSSF
+2003-0018,Barbados Defence Force,Adrian Forde,71,,normal,RSSSF
+2003-0020,Barbados Defence Force,Ramuel Miller,11,,normal,RSSSF
+2003-0020,Barbados Defence Force,Adrian Forde,46,,normal,RSSSF
+2003-0020,Barbados Defence Force,Chastley Jones,73,,normal,RSSSF
+2003-0022,Ivy Rovers,Tyrone Davis,30,,normal,RSSSF
+2003-0022,Ivy Rovers,Kerry Lovell,32,,normal,RSSSF
+2003-0022,Ivy Rovers,Kerry Lovell,61,,normal,RSSSF
+2003-0022,Ivy Rovers,Rommell Grant,85,,normal,RSSSF
+2003-0023,Pride of Gall Hill,Otis Olliviere,89,,normal,RSSSF
+2003-0023,Ellerton,Anthony Richards,40,,normal,RSSSF
+2003-0023,Ellerton,Ricky Barnes,64,,normal,RSSSF
+2003-0024,Youth Milan,Kirk Babb,18,,normal,RSSSF
+2003-0024,Youth Milan,Dwight James,75,,normal,RSSSF
+2003-0024,Youth Milan,Dwayne Sandiford,80,,normal,RSSSF
+2003-0024,Youth Milan,Dwayne Sandiford,88,,normal,RSSSF
+2003-0025,Silver Sands,Carlos Ward,85,,normal,RSSSF
+2003-0025,Notre Dame SC,Ryan Lucas,8,,normal,RSSSF
+2003-0025,Notre Dame SC,Ryan Lucas,40,,normal,RSSSF
+2003-0025,Notre Dame SC,Ryan Lucas,43,,normal,RSSSF
+2003-0026,Ellerton,Anthony Richards,41,,normal,RSSSF
+2003-0026,Ellerton,Gregory Goodridge,49,,normal,RSSSF
+2003-0026,Ellerton,Gregory Goodridge,75,,normal,RSSSF
+2003-0026,Ellerton,Gregory Goodridge,88,,normal,RSSSF
+2003-0027,Pride of Gall Hill,Ocsar Nero,5,,normal,RSSSF
+2003-0027,Pride of Gall Hill,Otis Olliviere,20,,normal,RSSSF
+2003-0027,Pride of Gall Hill,Ryan Griffith,25,,normal,RSSSF
+2003-0027,Pride of Gall Hill,Ryan Griffith,38,,normal,RSSSF
+2003-0027,Pride of Gall Hill,Ryan Griffith,61,,normal,RSSSF
+2003-0027,Haynesville United,Troy Maynard,28,,normal,RSSSF
+2003-0028,Youth Milan,Curtis Odle,21,,normal,RSSSF
+2003-0028,Youth Milan,Kenroy Skinner,30,,normal,RSSSF
+2003-0028,Barbados Defence Force,Azaard Weekes,41,,penalti,RSSSF
+2003-0028,Barbados Defence Force,Azaard Weekes,77,,penalti,RSSSF
+2003-0029,Notre Dame SC,Rudy Grosvenor,48,,normal,RSSSF
+2003-0029,Notre Dame SC,Ryan Lucas,89,,normal,RSSSF
+2003-0030,Ivy Rovers,Troy Dixon,21,,normal,RSSSF
+2003-0030,Ivy Rovers,Rufus Boyce,43,,normal,RSSSF
+2003-0030,St. John Sonnets,Ryan Hurdle,,,normal,RSSSF
+2003-0030,St. John Sonnets,Ryan Hurdle,,,normal,RSSSF
+2003-0030,St. John Sonnets,Roger Husbands,,,normal,RSSSF
+2003-0031,Brittons Hill,Anthony Cumberbatch,15,,normal,RSSSF
+2003-0031,Brittons Hill,Anthony Cumberbatch,25,,normal,RSSSF
+2003-0031,Silver Sands,Jarvis Forde,38,,normal,RSSSF
+2003-0031,Silver Sands,Craig Sargeant,89,,normal,RSSSF
+2003-0033,Barbados Defence Force,Ramuel Miller,7,,normal,RSSSF
+2003-0033,Haynesville United,Troy Maynard,42,,normal,RSSSF
+2003-0033,Haynesville United,Dwayne Lynch,86,,normal,RSSSF
+2003-0034,Brittons Hill,Alvin Welch,23,,normal,RSSSF
+2003-0034,Brittons Hill,Alvin Welch,30,,normal,RSSSF
+2003-0034,Brittons Hill,Alvin Welch,67,,normal,RSSSF
+2003-0034,Brittons Hill,Ricardo Gay,42,,normal,RSSSF
+2003-0034,Brittons Hill,Rohan Johnson,82,,normal,RSSSF
+2003-0034,St. John Sonnets,Ryan Hurdle,12,,normal,RSSSF
+2003-0034,St. John Sonnets,Sergio Clarke,16,,normal,RSSSF
+2003-0035,Notre Dame SC,Ryan Lucas,86,,normal,RSSSF
+2003-0035,Ivy Rovers,Tyrone Davis,68,,normal,RSSSF
+2003-0035,Ivy Rovers,Rufus Boyce,89,,normal,RSSSF
+2003-0051,Paradise (Barbados),Dwayne Gale,5,,normal,RSSSF
+2003-0051,Paradise (Barbados),Dwayne Gale,28,,normal,RSSSF
+2003-0051,Paradise (Barbados),Dwayne Gale,62,,normal,RSSSF
+2003-0051,Paradise (Barbados),Lesron Defreitas,16,,normal,RSSSF
+2003-0051,Paradise (Barbados),Lesron Defreitas,38,,normal,RSSSF
+2003-0051,Paradise (Barbados),Kenny Sealy,82,,normal,RSSSF
+2003-0052,Brittons Hill,Anthony Cumberbatch,5,,normal,RSSSF
+2003-0052,Brittons Hill,Adrian Davis,65,,normal,RSSSF
+2003-0053,Ellerton,Gregory Goodridge,39,,normal,RSSSF
+2003-0054,Youth Milan,Michael Forde,23,,normal,RSSSF
+2003-0054,Youth Milan,Michael Forde,30,,normal,RSSSF
+2003-0054,Youth Milan,Michael Forde,39,,normal,RSSSF
+2003-0054,Youth Milan,Curtis Odle,34,,normal,RSSSF
+2003-0054,Youth Milan,Dwayne Sandiford,83,,normal,RSSSF
+2003-0054,Youth Milan,Norman Forde,89,,normal,RSSSF
+2003-0054,Haynesville United,David Henry,,,normal,RSSSF
+2003-0054,Haynesville United,Richard Dixon,,,normal,RSSSF
+2003-0055,Silver Sands,Peter Stoute,88,,normal,RSSSF
+2004-0001,Barbados Defence Force,Adrian Forde,15,,normal,RSSSF
+2004-0002,Eden Stars,Ishmael Primus,18,,normal,RSSSF
+2004-0004,Silver Sands,Victor Ward,23,,normal,RSSSF
+2004-0004,Silver Sands,Carlos Ward,45,,normal,RSSSF
+2004-0005,Paradise (Barbados),Elvis Defreitas,13,,normal,RSSSF
+2004-0005,Paradise (Barbados),Elvis Defreitas,38,,normal,RSSSF
+2004-0005,Ivy Rovers,Jason Sealy,64,,normal,RSSSF
+2004-0006,Notre Dame SC,Llewellyn Riley,13,,normal,RSSSF
+2004-0006,Notre Dame SC,Llewellyn Riley,44,,normal,RSSSF
+2004-0007,Barbados Defence Force,Tyrone Holder,37,,normal,RSSSF
+2004-0007,Barbados Defence Force,Shem Prescod,52,,normal,RSSSF
+2004-0008,St. John Sonnets,Ricky Barnes,44,,normal,RSSSF
+2004-0008,St. John Sonnets,Kelvin Howell,70,,normal,RSSSF
+2004-0008,St. John Sonnets,Andre Blades,82,,normal,RSSSF
+2004-0008,Ellerton,Dane Ellis,46,,normal,RSSSF
+2004-0009,Silver Sands,Ancil Price,4,,normal,RSSSF
+2004-0009,Silver Sands,Dwayne Price,44,,normal,RSSSF
+2004-0009,Silver Sands,Craig Sargeant,50,,normal,RSSSF
+2004-0010,Beverley Hills,Ryan Wickham,28,,normal,RSSSF
+2004-0010,Beverley Hills,Dwayne Standford,40,,normal,RSSSF
+2004-0010,Youth Milan,Michael forde,17,,normal,RSSSF
+2004-0012,Pride of Gall Hill,Quincy Atherley,42,,normal,RSSSF
+2004-0012,Pride of Gall Hill,Quincy Atherley,78,,normal,RSSSF
+2004-0012,Pride of Gall Hill,Andrew “Roberto Carlos” Tudor,45,,normal,RSSSF
+2004-0012,Pride of Gall Hill,Andre Daniel,69,,normal,RSSSF
+2004-0012,Ivy Rovers,Errol Weir,38,,normal,RSSSF
+2004-0012,Ivy Rovers,Errol Weir,63,,penalti,RSSSF
+2004-0013,Haynesville United,David Henry,,,normal,RSSSF
+2004-0013,St. John Sonnets,Ryan Hurdle,,,normal,RSSSF
+2004-0016,Beverley Hills,Dwayne Standford,34,,normal,RSSSF
+2004-0016,Beverley Hills,Dwayne Standford,60,,normal,RSSSF
+2004-0016,Beverley Hills,Sherwin Daisley,53,,normal,RSSSF
+2004-0016,Beverley Hills,Sherwin Daisley,56,,normal,RSSSF
+2004-0016,Beverley Hills,Sherwin Daisley,78,,normal,RSSSF
+2004-0016,Eden Stars,Jeremy Bradshaw,5,,normal,RSSSF
+2004-0017,Notre Dame SC,Ryan Lucas,,,normal,RSSSF
+2004-0017,Notre Dame SC,Dwight James,57,,normal,RSSSF
+2004-0018,Youth Milan,Michael Forde,75,,normal,RSSSF
+2004-0019,Ivy Rovers,Troy Dixon,24,,normal,RSSSF
+2004-0019,Ivy Rovers,Dylan Marius,85,,normal,RSSSF
+2004-0019,St. John Sonnets,Ryan Hurdle,68,,normal,RSSSF
+2004-0021,Barbados Defence Force,Barry Skeete,10,,normal,RSSSF
+2004-0021,Barbados Defence Force,Adrian Forde,59,,normal,RSSSF
+2004-0022,Pride of Gall Hill,Ryan Griffith,75,,normal,RSSSF
+2004-0022,Paradise (Barbados),Henderson Best,56,,normal,RSSSF
+2004-0023,Youth Milan,Erskine Alleyne,87,,normal,RSSSF
+2004-0024,Silver Sands,Aaron Huggins,33,,normal,RSSSF
+2004-0024,Notre Dame SC,Dwight James,39,,normal,RSSSF
+2004-0024,Notre Dame SC,Ryan Lucas,63,,normal,RSSSF
+2004-0024,Notre Dame SC,John Parris,78,,normal,RSSSF
+2006-0008,Paradise (Barbados),Randy Burrowes,68,,normal,RSSSF
+2006-0008,Barbados Defence Force,Azard Weekes,11,,normal,RSSSF
+2006-0008,Barbados Defence Force,Azard Weekes,47,,normal,RSSSF
+2006-0009,Brittons Hill,Omar Archer,69,,normal,RSSSF
+2006-0009,Tudor Bridge,Andre Trotz,32,,normal,RSSSF
+2006-0016,Silver Sands,Shane Welch,74,,normal,RSSSF
+2006-0016,Silver Sands,Shane Welch,88,,normal,RSSSF
+2006-0016,Beverley Hills,Rohan Hewitt,45,,normal,RSSSF
+2006-0016,Beverley Hills,Sherwin Daisley,76,,normal,RSSSF
+2006-0017,Paradise (Barbados),Justin Belgrave,63,,normal,RSSSF
+2006-0017,Youth Milan,Kenroy Skinner,48,,normal,RSSSF
+2006-0017,Youth Milan,Kenroy Skinner,88,,normal,RSSSF
+2006-0018,Eden Stars,Deomaji Samuel,65,,normal,RSSSF
+2006-0018,Notre Dame SC,John Parris,79,,normal,RSSSF
+2006-0019,Pride of Gall Hill,Lionel Paul,42,,normal,RSSSF
+2006-0020,Barbados Defence Force,Jeffrey Williams,12,,normal,RSSSF
+2006-0020,Brittons Hill,Aranties Lawrence,83,,normal,RSSSF
+2006-0021,Notre Dame SC,Gregory Richardson,33,,normal,RSSSF
+2006-0021,Notre Dame SC,Terry Odle,44,,normal,RSSSF
+2006-0021,Notre Dame SC,Terry Odle,56,,normal,RSSSF
+2006-0021,Notre Dame SC,Terry Odle,89,,normal,RSSSF
+2006-0022,Pride of Gall Hill,Andrew Butcher,75,,normal,RSSSF
+2006-0022,Paradise (Barbados),Mario Farrell,66,,normal,RSSSF
+2006-0026,Notre Dame SC,Gregory Richardson,18,,normal,RSSSF
+2006-0026,Notre Dame SC,Gregory Richardson,86,,normal,RSSSF
+2006-0027,Pride of Gall Hill,Quincy Atherley,36,,normal,RSSSF
+2006-0027,Pride of Gall Hill,Lionel Paul,75,,normal,RSSSF
+2006-0028,Silver Sands,Ryan Brewster,21,,normal,RSSSF
+2006-0028,Silver Sands,Ryan Brewster,49,,normal,RSSSF
+2006-0036,Paradise (Barbados),Ricky Barnes,7,,normal,RSSSF
+2006-0036,Paradise (Barbados),Randy Burrowes,41,,normal,RSSSF
+2006-0036,Beverley Hills,Dwayne Stanford,15,,normal,RSSSF
+2006-0036,Beverley Hills,Troy Clarke,51,,normal,RSSSF
+2006-0037,Youth Milan,Angus Doyle,28,,normal,RSSSF
+2006-0037,Youth Milan,Angus Doyle,90,,normal,RSSSF
+2006-0037,Youth Milan,Omar Greaves,69,,normal,RSSSF
+2006-0038,Pride of Gall Hill,Carlos Nicholas,84,,normal,RSSSF
+2006-0038,Silver Sands,Paul Lovell,28,,normal,RSSSF
+2006-0039,Brittons Hill,Travis Coppin,40,,normal,RSSSF
+2006-0039,Brittons Hill,Travis Coppin,69,,normal,RSSSF
+2006-0039,Eden Stars,Deomanji Samuel,74,,normal,RSSSF
+2006-0040,Tudor Bridge,Terrance Lewis,48,,normal,RSSSF
+2006-0040,Tudor Bridge,Renaldo Fenty,75,,normal,RSSSF
+2006-0040,Barbados Defence Force,Jonathan Straker,22,,normal,RSSSF
+2006-0043,Tudor Bridge,Orlando Jilgeous,45,,normal,RSSSF
+2006-0044,Silver Sands,Jason Blackman,24,,normal,RSSSF
+2006-0044,Silver Sands,Ryan Brewster,33,,normal,RSSSF
+2006-0044,Eden Stars,Anthony Jones,76,,normal,RSSSF
+2006-0044,Eden Stars,Nicholas King,90,,normal,RSSSF
+2006-0045,Notre Dame SC,Terry Odle,14,,normal,RSSSF
+2006-0045,Notre Dame SC,Terry Odle,59,,normal,RSSSF
+2006-0045,Notre Dame SC,Dwayne Gayle,30,,normal,RSSSF
+2006-0045,Notre Dame SC,Dwayne Gayle,66,,normal,RSSSF
+2006-0051,Beverley Hills,Dwayne Stanford,30,,normal,RSSSF
+2006-0051,Youth Milan,Kenroy Skinner,32,,normal,RSSSF
+2006-0051,Youth Milan,Michael Forde,66,,normal,RSSSF
+2006-0052,Pride of Gall Hill,Quincy Atherley,4,,penalti,RSSSF
+2006-0052,Pride of Gall Hill,Quincy Atherley,29,,normal,RSSSF
+2006-0052,Pride of Gall Hill,Quincy Atherley,39,,normal,RSSSF
+2006-0052,Pride of Gall Hill,Carlos Nicholas,6,,normal,RSSSF
+2006-0052,Pride of Gall Hill,Andrew Butcher,55,,normal,RSSSF
+2006-0053,Silver Sands,Paul Lovell,81,,normal,RSSSF
+2006-0053,Silver Sands,Jarvis Forde,91,,normal,RSSSF
+2006-0053,Notre Dame SC,Dwayne Gale,75,,normal,RSSSF
+2006-0053,Notre Dame SC,Llewellyn Riley,79,,normal,RSSSF
+2006-0062,Pride of Gall Hill,Quincy Atherley,40,,normal,RSSSF
+2006-0062,Pride of Gall Hill,Lionel Paul,66,,normal,RSSSF
+2006-0066,Notre Dame SC,Dwayne Gale,18,,normal,RSSSF
+2006-0066,Notre Dame SC,Gregory Richardson,36,,normal,RSSSF
+2006-0066,Notre Dame SC,John Parris,70,,normal,RSSSF
+2006-0066,Beverley Hills,Dwayne Stanford,45,,normal,RSSSF
+2006-0068,Brittons Hill,Travis Coppin,42,,normal,RSSSF
+2006-0068,Youth Milan,Kenroy Skinner,6,,normal,RSSSF
+2006-0068,Youth Milan,Kenroy Skinner,16,,normal,RSSSF
+2006-0068,Youth Milan,Norman Forde,54,,normal,RSSSF
+2006-0068,Youth Milan,Michael Forde,69,,normal,RSSSF
+2006-0071,Notre Dame SC,Dwayne Gale,47,,normal,RSSSF
+2006-0072,Brittons Hill,Edwin Brereton,27,,normal,RSSSF
+2006-0072,Brittons Hill,Luther Watcon,60,,normal,RSSSF
+2006-0072,Pride of Gall Hill,Kevin Moore,27,,normal,RSSSF
+2006-0073,Paradise (Barbados),Justin Belgrave,10,,normal,RSSSF
+2006-0073,Silver Sands,Paul Lovell,13,,normal,RSSSF
+2006-0073,Silver Sands,Andrew Stevenson,28,,normal,RSSSF
+2006-0074,Barbados Defence Force,Azard Weekes,44,,normal,RSSSF
+2006-0074,Youth Milan,Michael Forde,16,,normal,RSSSF
+2006-0074,Youth Milan,Michael Forde,28,,normal,RSSSF
+2006-0074,Youth Milan,Troy Johnson,38,,normal,RSSSF
+2006-0076,Beverley Hills,Sherwin Daisley,9,,normal,RSSSF
+2006-0076,Beverley Hills,Rohan Hewitt,46,,normal,RSSSF
+2006-0076,Beverley Hills,Dwayne Stanford,41,,normal,RSSSF
+2006-0076,Beverley Hills,Dwayne Stanford,83,,normal,RSSSF
+2006-0076,Tudor Bridge,Orlando Jilgeous,51,,penalti,RSSSF
+2006-0077,Eden Stars,Jeremy Bradshaw,12,,normal,RSSSF
+2006-0077,Eden Stars,Jeremy Bradshaw,41,,normal,RSSSF
+2006-0077,Eden Stars,Jeremy Bradshaw,82,,normal,RSSSF
+2006-0077,Eden Stars,Deomaji Samuel,90,3,normal,RSSSF
+2006-0077,Paradise (Barbados),Kent Hall,6,,normal,RSSSF
+2006-0078,Youth Milan,Michael Forde,71,,normal,RSSSF
+2006-0078,Youth Milan,Norman Forde,90,,normal,RSSSF
+2006-0079,Pride of Gall Hill,Andre Daniel,45,,normal,RSSSF
+2006-0079,Barbados Defence Force,Kenny Sealy,21,,normal,RSSSF
+2006-0079,Barbados Defence Force,Kevin Padmore,23,,normal,RSSSF
+2006-0080,Brittons Hill,Omar Archer,58,,normal,RSSSF
+2006-0080,Brittons Hill,Troy Dixon,66,,normal,RSSSF
+2006-0080,Notre Dame SC,Gregory Richardson,2,,normal,RSSSF
+2006-0088,Eden Stars,Jeremy Bradshaw,4,,normal,RSSSF
+2006-0088,Eden Stars,Jeremy Bradshaw,40,,normal,RSSSF
+2006-0088,Eden Stars,Omar Primus,19,,normal,RSSSF
+2006-0088,Silver Sands,Tyrone Davis,10,,normal,RSSSF
+2006-0088,Silver Sands,Paul Lovell,67,,normal,RSSSF
+2006-0088,Silver Sands,Victor Warde,89,,normal,RSSSF
+2006-0090,Tudor Bridge,Lennox Crichlow,47,,normal,RSSSF
+2006-0090,Tudor Bridge,Khari Joseph,75,,normal,RSSSF
+2006-0090,Youth Milan,Kenroy Skinner,28,,normal,RSSSF
+2006-0090,Youth Milan,Norman Forde,79,,normal,RSSSF
+2007-0001,Barbados Defence Force,Jamar Watson,76,,normal,RSSSF
+2007-0001,Barbados Defence Force,Rivierre Williams,79,,normal,RSSSF
+2007-0001,Barbados Defence Force,Dwayne McClean,86,,normal,RSSSF
+2007-0002,Youth Milan,Norman Forde,85,,normal,RSSSF
+2007-0003,Eden Stars,Ricky Layne,22,,normal,RSSSF
+2007-0003,Brittons Hill,Adrian Davis,54,,penalti,RSSSF
+2007-0003,Brittons Hill,Dwayne Lynch,80,,normal,RSSSF
+2007-0003,Brittons Hill,Travis Coppin,81,,normal,RSSSF
+2007-0003,Brittons Hill,Travis Coppin,85,,normal,RSSSF
+2007-0004,Pride of Gall Hill,Oscar Nero,65,,normal,RSSSF
+2007-0006,Technico,Jason Smith,14,,normal,RSSSF
+2007-0006,Brittons Hill,Rondell Vaughn,27,,normal,RSSSF
+2007-0006,Brittons Hill,Dwayne Lynch,41,,normal,RSSSF
+2007-0007,Notre Dame SC,John Parris,78,,normal,RSSSF
+2007-0007,Notre Dame SC,Jeffrey Williams,80,,normal,RSSSF
+2007-0008,Silver Sands,Ryan Brewster,38,,normal,RSSSF
+2007-0008,Silver Sands,Ryan Brewster,44,,normal,RSSSF
+2007-0008,Silver Sands,Troy Callender,62,,normal,RSSSF
+2007-0009,Barbados Defence Force,Dwayne McClean,11,,normal,RSSSF
+2007-0009,Barbados Defence Force,Dwayne McClean,55,,normal,RSSSF
+2007-0009,Barbados Defence Force,Dwayne McClean,88,,normal,RSSSF
+2007-0009,Barbados Defence Force,Riviere Williams,45,,normal,RSSSF
+2007-0009,Barbados Defence Force,Riviere Williams,59,,normal,RSSSF
+2007-0009,Barbados Defence Force,Riviere Williams,78,,normal,RSSSF
+2007-0010,Haggatt Hall,Karl Cole,25,,normal,RSSSF
+2007-0010,Haggatt Hall,Karl Cole,80,,normal,RSSSF
+2007-0010,Haggatt Hall,Jason Holder,90,2,normal,RSSSF
+2007-0011,Pride of Gall Hill,Andrew Tudor,52,,normal,RSSSF
+2007-0011,Barbados Defence Force,Dwayne McClean,18,,normal,RSSSF
+2007-0011,Barbados Defence Force,Riviere Williams,92,,normal,RSSSF
+2007-0013,Youth Milan,Bryan Husbands,31,,normal,RSSSF
+2007-0013,Youth Milan,Michael Forde,40,,normal,RSSSF
+2007-0013,Youth Milan,Michael Forde,76,,normal,RSSSF
+2007-0013,Notre Dame SC,John Parris,6,,normal,RSSSF
+2007-0014,Technico,Donovan Lavine,7,,normal,RSSSF
+2007-0014,Technico,Dale Benn,13,,normal,RSSSF
+2007-0015,Tudor Bridge,Shane Welch,15,,penalti,RSSSF
+2007-0015,Tudor Bridge,Jarvis Forde,70,,penalti,RSSSF
+2007-0015,Silver Sands,Peter Stoute,35,,normal,RSSSF
+2007-0015,Silver Sands,Troy Callender,56,,normal,RSSSF
+2007-0016,Youth Milan,Elvin Griffith,80,,normal,RSSSF
+2007-0016,Tudor Bridge,Shane Welch,21,,normal,RSSSF
+2007-0017,Haggatt Hall,Chavez Hescott,17,,normal,RSSSF
+2007-0017,Technico,David Vaughn,60,,penalti,RSSSF
+2007-0018,Notre Dame SC,John Parris,21,,penalti,RSSSF
+2007-0018,Silver Sands,Troy Callender,31,,normal,RSSSF
+2007-0018,Silver Sands,Ryan Brewster,82,,normal,RSSSF
+2007-0019,Brittons Hill,Luther Watson,4,,normal,RSSSF
+2007-0019,Brittons Hill,Aranties Lawrence,90,,normal,RSSSF
+2007-0019,Pride of Gall Hill,Jason Goodridge,,,normal,RSSSF
+2007-0019,Pride of Gall Hill,Quincy Atherley,80,,normal,RSSSF
+2007-0020,Eden Stars,Andre Pinder,5,,normal,RSSSF
+2007-0020,Eden Stars,Ricky Lane,16,,normal,RSSSF
+2007-0020,Barbados Defence Force,Jason Sealy,9,,normal,RSSSF
+2007-0020,Barbados Defence Force,Dwayne McClean,49,,normal,RSSSF
+2007-0020,Barbados Defence Force,Dwayne McClean,80,,normal,RSSSF
+2007-0020,Barbados Defence Force,Riviere Williams,60,,normal,RSSSF
+2007-0021,Youth Milan,Tige McClean,5,,normal,RSSSF
+2007-0021,Youth Milan,Tige McClean,50,,normal,RSSSF
+2007-0021,Youth Milan,Kenroy Skinner,42,,normal,RSSSF
+2007-0021,Youth Milan,Kenroy Skinner,82,,normal,RSSSF
+2007-0021,Youth Milan,Norman Forde,86,,normal,RSSSF
+2007-0021,Youth Milan,Jason Blackman,90,2,normal,RSSSF
+2007-0022,Haggatt Hall,Mustaffa Haq,44,,normal,RSSSF
+2007-0022,Silver Sands,Peter Stoute,,,normal,RSSSF
+2007-0022,Silver Sands,Peter Stoute,,,normal,RSSSF
+2007-0022,Silver Sands,Peter Stoute,,,normal,RSSSF
+2007-0022,Silver Sands,Peter Stoute,,,normal,RSSSF
+2007-0022,Silver Sands,Cilius Fonvig,,,normal,RSSSF
+2007-0023,Technico,Lloyd Wilkinson,5,,normal,RSSSF
+2007-0023,Technico,Patrick Ifill,22,,normal,RSSSF
+2007-0023,Technico,Patrick Ifill,64,,normal,RSSSF
+2007-0024,Notre Dame SC,John Parris,5,,normal,RSSSF
+2007-0024,Notre Dame SC,Terry Odle,17,,normal,RSSSF
+2007-0024,Notre Dame SC,Jeffrey Williams,68,,normal,RSSSF
+2007-0024,Eden Stars,Nicholas King,82,,normal,RSSSF
+2007-0025,Brittons Hill,Gregory Goodridge,14,,penalti,RSSSF
+2007-0025,Brittons Hill,Dwayne Lynch,41,,normal,RSSSF
+2007-0025,Barbados Defence Force,Rohan Hall,7,,normal,RSSSF
+2007-0025,Barbados Defence Force,Rivierre Williams,44,,penalti,RSSSF
+2007-0026,Technico,David Vaughn,45,,penalti,RSSSF
+2007-0026,Technico,Jason Smith,90,1,normal,RSSSF
+2007-0026,Youth Milan,Ramuel Miller,18,,normal,RSSSF
+2007-0026,Youth Milan,Kenroy Skinner,36,,normal,RSSSF
+2007-0026,Youth Milan,Kenroy Skinner,82,,normal,RSSSF
+2007-0026,Youth Milan,Jason Blackman,64,,normal,RSSSF
+2007-0027,Pride of Gall Hill,Andre Butcher,15,,normal,RSSSF
+2007-0027,Pride of Gall Hill,Renaldo Marques,43,,normal,RSSSF
+2007-0027,Pride of Gall Hill,Jason Goodridge,66,,normal,RSSSF
+2007-0027,Pride of Gall Hill,Andrew Tudor,73,,normal,RSSSF
+2007-0028,Tudor Bridge,Shane Welch,63,,normal,RSSSF
+2007-0028,Tudor Bridge,Shane Welch,82,,normal,RSSSF
+2007-0028,Eden Stars,Nicholas King,12,,normal,RSSSF
+2007-0029,Brittons Hill,Aranties Lawrance,78,,normal,RSSSF
+2007-0029,Brittons Hill,Luther Watson,90,,normal,RSSSF
+2007-0030,Barbados Defence Force,Dwayne McClean,31,,normal,RSSSF
+2007-0030,Barbados Defence Force,Jonathan Straker,34,,normal,RSSSF
+2007-0030,Notre Dame SC,Rudi Grosvenor,42,,normal,RSSSF
+2007-0030,Notre Dame SC,Jeffrey Williams,45,3,normal,RSSSF
+2007-0030,Notre Dame SC,Jeffrey Williams,90,2,normal,RSSSF
+2007-0030,Notre Dame SC,Terry Odle,58,,normal,RSSSF
+2007-0030,Notre Dame SC,Terry Odle,67,,normal,RSSSF
+2007-0030,Notre Dame SC,Curtis Odle,65,,normal,RSSSF
+2007-0033,Notre Dame SC,John Hawkesworth,11,,normal,RSSSF
+2007-0033,Notre Dame SC,Rudi Grosvenor,37,,normal,RSSSF
+2007-0033,Notre Dame SC,John Parris,76,,normal,RSSSF
+2007-0034,Silver Sands,Troy Trotman,65,,normal,RSSSF
+2007-0034,Silver Sands,Troy Callender,68,,normal,RSSSF
+2007-0034,Pride of Gall Hill,Andrew Butcher,15,,normal,RSSSF
+2007-0035,Tudor Bridge,Rohan Johnson,12,,normal,RSSSF
+2007-0035,Brittons Hill,Anthony Cumberbatch,48,,normal,RSSSF
+2007-0035,Brittons Hill,Walton Burrowes,84,,normal,RSSSF
+2007-0037,Eden Stars,Deomaji Samuels,44,,normal,RSSSF
+2007-0037,Pride of Gall Hill,Kevin Moore,14,,normal,RSSSF
+2007-0037,Pride of Gall Hill,Kevin Moore,30,,normal,RSSSF
+2007-0038,Notre Dame SC,Terry Odle,53,,normal,RSSSF
+2007-0038,Notre Dame SC,Terry Odle,83,,normal,RSSSF
+2007-0038,Notre Dame SC,John Parris,67,,normal,RSSSF
+2007-0039,Barbados Defence Force,Dwayne McClean,3,,normal,RSSSF
+2007-0039,Barbados Defence Force,Rivierre Williams,53,,normal,RSSSF
+2007-0040,Brittons Hill,Rondell Vaughn,24,,normal,RSSSF
+2007-0040,Youth Milan,Jason Blackman,10,,normal,RSSSF
+2007-0040,Youth Milan,Ramuel Miller,41,,normal,RSSSF
+2007-0040,Youth Milan,Kenroy Skinner,84,,normal,RSSSF
+2007-0041,Haggatt Hall,Ryan Cox,59,,normal,RSSSF
+2007-0041,Eden Stars,Andre Wiltshire,65,,normal,RSSSF
+2007-0041,Eden Stars,Deomaji Samuels,90,3,normal,RSSSF
+2007-0042,Technico,Lloyd Wilkinson,41,,normal,RSSSF
+2007-0042,Technico,Lloyd Wilkinson,75,,normal,RSSSF
+2007-0045,Pride of Gall Hill,Carlos Nicholls,52,,normal,RSSSF
+2007-0045,Pride of Gall Hill,Andrew Tudor,87,,normal,RSSSF
+2007-0045,Pride of Gall Hill,Jason Goodridge,90,2,normal,RSSSF
+2007-0046,Notre Dame SC,John Parris,32,,normal,RSSSF
+2007-0046,Notre Dame SC,John Parris,48,,normal,RSSSF
+2007-0046,Notre Dame SC,Jerry Alexander,74,,normal,RSSSF
+2007-0046,Notre Dame SC,Jerry Alexander,80,,normal,RSSSF
+2007-0046,Notre Dame SC,Terry Odle,88,,normal,RSSSF
+2007-0046,Tudor Bridge,Shane Welch,69,,normal,RSSSF
+2007-0047,Haggatt Hall,Ryan Fung,23,,penalti,RSSSF
+2007-0047,Barbados Defence Force,Rohan Hall,34,,normal,RSSSF
+2007-0047,Barbados Defence Force,Greg Belle,9,,normal,RSSSF
+2007-0047,Barbados Defence Force,Greg Belle,66,,normal,RSSSF
+2007-0047,Barbados Defence Force,Greg Belle,78,,normal,RSSSF
+2007-0048,Technico,Dale Benn,26,,normal,RSSSF
+2007-0048,Pride of Gall Hill,Ryan Griffith,78,,normal,RSSSF
+2007-0048,Pride of Gall Hill,Andrew Tudor,90,2,normal,RSSSF
+2007-0049,Brittons Hill,Troy Dixon,27,,normal,RSSSF
+2007-0049,Eden Stars,Deomaji Samuels,76,,normal,RSSSF
+2007-0050,Silver Sands,Eddington Pilgrim,37,,normal,RSSSF
+2007-0050,Silver Sands,Paul Lovell,71,,normal,RSSSF
+2007-0051,Tudor Bridge,Rodney Seale,80,,normal,RSSSF
+2007-0053,Haggatt Hall,Mustaffa Haq,65,,normal,RSSSF
+2007-0053,Haggatt Hall,Mustaffa Haq,76,,normal,RSSSF
+2007-0053,Youth Milan,Kenroy Skinner,24,,normal,RSSSF
+2007-0053,Youth Milan,Elvin Griffith,84,,normal,RSSSF
+2007-0053,Youth Milan,Norman Forde,89,,normal,RSSSF
+2007-0055,Eden Stars,Deomaji Samuels,58,,normal,RSSSF
+2007-0055,Eden Stars,Deomaji Samuels,62,,normal,RSSSF
+2007-0055,Silver Sands,Paul Lovell,15,,normal,RSSSF
+2007-0055,Silver Sands,Paul Lovell,70,,normal,RSSSF
+2007-0057,Silver Sands,Albert Mapp,48,,normal,RSSSF
+2007-0057,Silver Sands,Dwayne Harris,62,,normal,RSSSF
+2007-0057,Silver Sands,Paul Lovell,75,,normal,RSSSF
+2007-0057,Tudor Bridge,Jarvis Forde,83,,normal,RSSSF
+2007-0058,Barbados Defence Force,Riviere Williams,15,,normal,RSSSF
+2007-0058,Barbados Defence Force,Azard Weekes,55,,normal,RSSSF
+2007-0058,Pride of Gall Hill,Andrew Butcher,30,,normal,RSSSF
+2007-0058,Pride of Gall Hill,Ryan Griffith,39,,normal,RSSSF
+2007-0058,Pride of Gall Hill,Jason Goodridge,71,,normal,RSSSF
+2007-0059,Brittons Hill,Dwayne Lynch,78,,normal,RSSSF
+2007-0059,Haggatt Hall,Aubrey Gibson,35,,normal,RSSSF
+2007-0060,Notre Dame SC,Dwayne Mars,24,,normal,RSSSF
+2007-0060,Notre Dame SC,Jeffrey Williams,32,,normal,RSSSF
+2007-0060,Notre Dame SC,Jeffrey Williams,46,,normal,RSSSF
+2007-0060,Notre Dame SC,Jeffrey Williams,66,,normal,RSSSF
+2007-0060,Notre Dame SC,Jerry Alexander,88,,normal,RSSSF
+2007-0060,Youth Milan,Norman Forde,11,,normal,RSSSF
+2007-0061,Barbados Defence Force,Jason Sealy,16,,normal,RSSSF
+2007-0061,Barbados Defence Force,Dwayne McClean,21,,normal,RSSSF
+2007-0061,Barbados Defence Force,Dwayne McClean,28,,normal,RSSSF
+2007-0061,Barbados Defence Force,Dwayne McClean,86,,normal,RSSSF
+2007-0062,Tudor Bridge,Renel Smith,23,,normal,RSSSF
+2007-0063,Silver Sands,Albert Mapp,21,,normal,RSSSF
+2007-0063,Notre Dame SC,Jeffrey Williams,86,,normal,RSSSF
+2007-0064,Pride of Gall Hill,Kevin Moore,61,,normal,RSSSF
+2007-0065,Technico,Donovan Lavine,46,,normal,RSSSF
+2007-0065,Technico,Shane Small,73,,normal,RSSSF
+2007-0065,Technico,Javon Best,76,,normal,RSSSF
+2007-0065,Haggatt Hall,Aubrey Gibson,27,,normal,RSSSF
+2007-0066,Pride of Gall Hill,Jason Goodridge,48,,normal,RSSSF
+2007-0066,Youth Milan,Angus Doyle,10,,normal,RSSSF
+2007-0066,Youth Milan,Angus Doyle,90,,normal,RSSSF
+2007-0066,Youth Milan,Wyatt Maynard,22,,normal,RSSSF
+2007-0067,Notre Dame SC,John Parris,12,,penalti,RSSSF
+2007-0067,Notre Dame SC,John Parris,85,,normal,RSSSF
+2007-0067,Notre Dame SC,Llewellyn Riley,82,,normal,RSSSF
+2007-0068,Tudor Bridge,Sherwin Cadogan,52,,normal,RSSSF
+2007-0068,Technico,Patrick Ifill,83,,normal,RSSSF
+2007-0069,Silver Sands,Paul Lovell,4,,normal,RSSSF
+2007-0069,Silver Sands,Paul Lovell,79,,normal,RSSSF
+2007-0069,Silver Sands,Paul Lovell,91,,normal,RSSSF
+2007-0069,Silver Sands,Troy Callender,32,,normal,RSSSF
+2007-0069,Silver Sands,Troy Callender,46,,normal,RSSSF
+2007-0070,Brittons Hill,Dwayne Lynch,30,,normal,RSSSF
+2007-0071,Haggatt Hall,Ryan Cox,15,,normal,RSSSF
+2007-0071,Haggatt Hall,Mustaffa Haqq,43,,normal,RSSSF
+2007-0071,Pride of Gall Hill,Ryan Griffith,4,,normal,RSSSF
+2007-0072,Technico,Lloyd Wilkinson,20,,normal,RSSSF
+2007-0072,Technico,Lloyd Wilkinson,92,,normal,RSSSF
+2007-0073,Tudor Bridge,Jason Carter,90,,normal,RSSSF
+2007-0074,Silver Sands,Paul Lovell,70,,normal,RSSSF
+2007-0075,Notre Dame SC,Jerry Alexander,21,,normal,RSSSF
+2007-0075,Barbados Defence Force,Dwayne McClean,6,,normal,RSSSF
+2007-0075,Barbados Defence Force,Kevin Padmore,86,,normal,RSSSF
+2007-0076,Brittons Hill,Edwin Brereton,17,,normal,RSSSF
+2007-0076,Brittons Hill,Edwin Brereton,88,,normal,RSSSF
+2007-0076,Brittons Hill,Dwayne Lynch,67,,normal,RSSSF
+2007-0076,Brittons Hill,Travis Coppin,81,,normal,RSSSF
+2007-0077,Haggatt Hall,Shawn Wharton,87,,normal,RSSSF
+2007-0078,Youth Milan,Kenroy Skinner,7,,normal,RSSSF
+2007-0078,Youth Milan,Kenroy Skinner,78,,normal,RSSSF
+2007-0078,Youth Milan,Norman Forde,21,,normal,RSSSF
+2007-0078,Youth Milan,Jason Blackman,34,,normal,RSSSF
+2007-0078,Youth Milan,Jason Blackman,73,,normal,RSSSF
+2007-0078,Youth Milan,Angus Doyle,55,,normal,RSSSF
+2007-0078,Eden Stars,Dale Collymore,56,,normal,RSSSF
+2007-0078,Eden Stars,Dale Collymore,63,,normal,RSSSF
+2007-0079,Technico,David Vaughn,22,,normal,RSSSF
+2007-0080,Pride of Gall Hill,Jason Goodridge,15,,normal,RSSSF
+2007-0080,Pride of Gall Hill,Jason Goodridge,79,,normal,RSSSF
+2007-0080,Pride of Gall Hill,Andrew Butcher,32,,normal,RSSSF
+2007-0080,Silver Sands,Troy Callender,27,,normal,RSSSF
+2007-0081,Pride of Gall Hill,Carlos Nicholls,81,,normal,RSSSF
+2007-0081,Pride of Gall Hill,Quincy Atherley,90,1,normal,RSSSF
+2007-0081,Eden Stars,Dale Collymore,56,,normal,RSSSF
+2007-0082,Tudor Bridge,Lennox Crichlow,17,,normal,RSSSF
+2007-0082,Tudor Bridge,Lennox Crichlow,43,,normal,RSSSF
+2007-0082,Haggatt Hall,Jason Holder,25,,normal,RSSSF
+2007-0083,Technico,David Vaughn,25,,penalti,RSSSF
+2007-0083,Technico,Donovan Lavine,83,,normal,RSSSF
+2007-0083,Notre Dame SC,John Parris,13,,normal,RSSSF
+2007-0083,Notre Dame SC,John Parris,90,,normal,RSSSF
+2007-0085,Brittons Hill,Dwayne Lynch,19,,normal,RSSSF
+2007-0085,Brittons Hill,Dwayne Lynch,57,,normal,RSSSF
+2007-0085,Brittons Hill,Dwayne Lynch,73,,normal,RSSSF
+2007-0085,Brittons Hill,Walton Burrowes,28,,normal,RSSSF
+2007-0085,Brittons Hill,Walton Burrowes,53,,normal,RSSSF
+2007-0085,Brittons Hill,Walton Burrowes,90,,normal,RSSSF
+2007-0085,Brittons Hill,Anthony Cumberbatch,36,,normal,RSSSF
+2007-0085,Brittons Hill,Rondell Vaughn,42,,normal,RSSSF
+2007-0085,Brittons Hill,Travis Coppin,77,,normal,RSSSF
+2007-0086,Silver Sands,Paul Lovell,4,,normal,RSSSF
+2007-0086,Silver Sands,Adrian Durham,41,,normal,RSSSF
+2007-0086,Silver Sands,Troy Callender,53,,normal,RSSSF
+2007-0086,Technico,Patrick Ifill,45,,normal,RSSSF
+2007-0086,Technico,Patrick Ifill,68,,normal,RSSSF
+2007-0088,Pride of Gall Hill,Andre Phillips,27,,normal,RSSSF
+2007-0088,Pride of Gall Hill,Andre Phillips,47,,normal,RSSSF
+2007-0088,Pride of Gall Hill,Ryan Grifftith,39,,normal,RSSSF
+2007-0088,Pride of Gall Hill,Andrew Tudor,80,,normal,RSSSF
+2007-0089,Brittons Hill,Travis Coppin,31,,normal,RSSSF
+2007-0089,Brittons Hill,Rondelle Vaughn,86,,normal,RSSSF
+2008-0006,Notre Dame SC,Norman Forde,27,,normal,RSSSF
+2008-0006,Notre Dame SC,Norman Forde,89,,penalti,RSSSF
+2008-0006,Notre Dame SC,Jeffrey Williams,90,1,normal,RSSSF
+2008-0007,Maxwell,Shane Cox,40,,penalti,RSSSF
+2008-0007,Maxwell,Shane Cox,90,11,normal,RSSSF
+2008-0008,Youth Milan,Marlon Greaves,30,,normal,RSSSF
+2008-0008,Youth Milan,Troy Johnson,59,,normal,RSSSF
+2008-0008,Brittons Hill,Walton Burrowes,34,,normal,RSSSF
+2008-0009,Technico,Anreco Ramsey,15,,normal,RSSSF
+2008-0009,Technico,Maradona Lavine,37,,penalti,RSSSF
+2008-0009,Technico,Maradona Lavine,82,,penalti,RSSSF
+2008-0010,Barbados Defence Force,Carl Joseph,56,,normal,RSSSF
+2008-0011,Maxwell,Shane Cox,80,,normal,RSSSF
+2008-0013,Notre Dame SC,John Parris,38,,normal,RSSSF
+2008-0013,Barbados Defence Force,Greg Belle,90,,normal,RSSSF
+2008-0014,Paradise (Barbados),Mustaffa Haqq,33,,normal,RSSSF
+2008-0014,Paradise (Barbados),Mustaffa Haqq,40,,normal,RSSSF
+2008-0015,Pride of Gall Hill,Jason Goodridge,67,,normal,RSSSF
+2008-0015,Haggatt Hall,Karl Cole,3,,normal,RSSSF
+2008-0015,Haggatt Hall,Winston Pompey,9,,normal,RSSSF
+2008-0016,Paradise (Barbados),Shane Callender,90,,normal,RSSSF
+2008-0016,Technico,Maradona Lavine,10,,normal,RSSSF
+2008-0017,Brittons Hill,Andre Wiltshire,5,,contra,RSSSF
+2008-0017,Brittons Hill,Luther Watson,39,,normal,RSSSF
+2008-0017,Brittons Hill,Dwayne Lynch,65,,normal,RSSSF
+2008-0017,Maxwell,Randy Barnes,2,,normal,RSSSF
+2008-0017,Maxwell,Shane Cox,87,,penalti,RSSSF
+2008-0018,Silver Sands,Paul Lovell,37,,normal,RSSSF
+2008-0018,Silver Sands,Paul Lovell,51,,normal,RSSSF
+2008-0019,Youth Milan,Kenroy Skinner,63,,normal,RSSSF
+2008-0019,Youth Milan,Jason Blackman,78,,normal,RSSSF
+2008-0019,Haggatt Hall,Winston Pompey,28,,normal,RSSSF
+2008-0019,Haggatt Hall,Karl Cole,29,,normal,RSSSF
+2008-0020,Notre Dame SC,Jeffrey Williams,86,,normal,RSSSF
+2008-0020,Notre Dame SC,Jeffrey Williams,90,,penalti,RSSSF
+2008-0020,Tudor Bridge,Rodney Seale,65,,normal,RSSSF
+2008-0022,Technico,Nicholas King,75,,normal,RSSSF
+2008-0022,Maxwell,Otis Oliverre,28,,normal,RSSSF
+2008-0022,Maxwell,Kenny Sealy,59,,normal,RSSSF
+2008-0024,Pride of Gall Hill,Andrew Butcher,55,,normal,RSSSF
+2008-0024,Barbados Defence Force,Jonathan Straker,68,,penalti,RSSSF
+2008-0025,Notre Dame SC,Dwayne Stanford,46,,normal,RSSSF
+2008-0025,Youth Milan,Ramuel Miller,54,,normal,RSSSF
+2008-0026,Pride of Gall Hill,Andre Phillips,19,,normal,RSSSF
+2008-0026,Pride of Gall Hill,Andre Phillips,72,,penalti,RSSSF
+2008-0026,Pride of Gall Hill,Sherwin Success,74,,normal,RSSSF
+2008-0026,Pride of Gall Hill,Ryan Griffith,87,,penalti,RSSSF
+2008-0027,Haggatt Hall,Aubrey Gibson,8,,normal,RSSSF
+2008-0028,Paradise (Barbados),Jarvis Forde,52,,normal,RSSSF
+2008-0028,Paradise (Barbados),Jarvis Forde,89,,normal,RSSSF
+2008-0028,Maxwell,Shane Cox,35,,normal,RSSSF
+2008-0028,Maxwell,Wendell Farrell,69,,normal,RSSSF
+2008-0029,Barbados Defence Force,Greg Belle,60,,normal,RSSSF
+2008-0029,Barbados Defence Force,Mario Harte,90,4,normal,RSSSF
+2008-0031,Maxwell,Andre Layne,14,,normal,RSSSF
+2008-0031,Maxwell,Rommell Grovesnor,87,,normal,RSSSF
+2008-0031,Maxwell,Ottis Olliverre,90,1,normal,RSSSF
+2008-0033,Paradise (Barbados),Mustaffa Haqq,41,,normal,RSSSF
+2008-0033,Paradise (Barbados),Jamal Chandler,55,,normal,RSSSF
+2008-0033,Paradise (Barbados),Jamal Chandler,65,,normal,RSSSF
+2008-0034,Pride of Gall Hill,Andrew Tudor,11,,normal,RSSSF
+2008-0035,Barbados Defence Force,Corey Barrow,30,,normal,RSSSF
+2008-0035,Barbados Defence Force,Kevin Padmore,72,,normal,RSSSF
+2008-0035,Brittons Hill,Anthony Cumberbatch,8,,normal,RSSSF
+2008-0035,Brittons Hill,Aranties Lawrence,28,,normal,RSSSF
+2008-0036,Technico,Maradonna Lavine,39,,normal,RSSSF
+2008-0037,Brittons Hill,Dwayne Lynch,19,,normal,RSSSF
+2008-0037,Brittons Hill,Dwayne Lynch,65,,normal,RSSSF
+2008-0037,Brittons Hill,Dwayne Lynch,80,,normal,RSSSF
+2008-0037,Brittons Hill,Rondelle Vaughan,83,,normal,RSSSF
+2008-0037,Brittons Hill,Gregory Goodridge,90,4,normal,RSSSF
+2008-0037,Paradise (Barbados),Shane Mark,45,,penalti,RSSSF
+2008-0038,Silver Sands,Troy Callender,51,,normal,RSSSF
+2008-0039,Notre Dame SC,Jeffrey Williams,1,,penalti,RSSSF
+2008-0039,Notre Dame SC,Rudy Grosvenor,26,,normal,RSSSF
+2008-0039,Notre Dame SC,Jerry Alexander,75,,normal,RSSSF
+2008-0040,Haggatt Hall,Wayne St Hill,36,,normal,RSSSF
+2008-0040,Haggatt Hall,Ryan Cox,42,,penalti,RSSSF
+2008-0040,Haggatt Hall,Sherlock Dowden,59,,normal,RSSSF
+2008-0040,Haggatt Hall,Winston Pompey,67,,normal,RSSSF
+2008-0040,Tudor Bridge,Curtis Odle,2,,normal,RSSSF
+2008-0040,Tudor Bridge,Renel Smith,5,,normal,RSSSF
+2008-0040,Tudor Bridge,Luke St John,14,,normal,RSSSF
+2008-0040,Tudor Bridge,Luke St John,36,,normal,RSSSF
+2008-0040,Tudor Bridge,Rico Holder,75,,normal,RSSSF
+2008-0041,Barbados Defence Force,Barry Skeete,5,,normal,RSSSF
+2008-0041,Barbados Defence Force,Carlos Barnett,13,,normal,RSSSF
+2008-0041,Barbados Defence Force,Mario Hunte,67,,normal,RSSSF
+2008-0041,Barbados Defence Force,Kemar Dottin,90,,normal,RSSSF
+2008-0042,Youth Milan,Michael Forde,40,,normal,RSSSF
+2008-0042,Youth Milan,Michael Forde,90,2,normal,RSSSF
+2008-0042,Youth Milan,Ramuel Millar,45,2,penalti,RSSSF
+2008-0042,Silver Sands,Jamar Harewood,11,,normal,RSSSF
+2008-0042,Silver Sands,Konrick Ashton,45,,normal,RSSSF
+2008-0042,Silver Sands,Troy Callender,51,,normal,RSSSF
+2008-0043,Haggatt Hall,Wayne St Hill,26,,normal,RSSSF
+2008-0043,Technico,Jason Johnson,12,,normal,RSSSF
+2008-0045,Brittons Hill,Walton Burrowes,15,,normal,RSSSF
+2008-0045,Brittons Hill,Walton Burrowes,85,,normal,RSSSF
+2008-0045,Notre Dame SC,John Parris,28,,normal,RSSSF
+2008-0046,Barbados Defence Force,Barry Skeete,76,,normal,RSSSF
+2008-0046,Haggatt Hall,Winston Pompey,18,,normal,RSSSF
+2008-0046,Haggatt Hall,Winston Pompey,80,,normal,RSSSF
+2008-0046,Haggatt Hall,Karl Cole,72,,normal,RSSSF
+2008-0046,Haggatt Hall,Karl Cole,89,,normal,RSSSF
+2008-0047,Notre Dame SC,Brian Neblett,8,,normal,RSSSF
+2008-0047,Notre Dame SC,Norman Forde,90,2,normal,RSSSF
+2008-0048,Paradise (Barbados),Jarvis Forde,55,,normal,RSSSF
+2008-0048,Paradise (Barbados),Jarvis Forde,83,,normal,RSSSF
+2008-0048,Paradise (Barbados),Kent Hall,74,,normal,RSSSF
+2008-0048,Tudor Bridge,Jarvis Forde,54,,contra,RSSSF
+2008-0049,Youth Milan,Ramuel Millar,17,,normal,RSSSF
+2008-0049,Pride of Gall Hill,Jason Goodridge,35,,normal,RSSSF
+2008-0051,Notre Dame SC,Norman Forde,33,,normal,RSSSF
+2008-0051,Paradise (Barbados),Kent Hall,12,,normal,RSSSF
+2008-0052,Maxwell,Ricky Barnes,83,,normal,RSSSF
+2008-0053,Pride of Gall Hill,Ryan Griffith,16,,normal,RSSSF
+2008-0054,Tudor Bridge,Rodney Seales,19,,normal,RSSSF
+2008-0054,Tudor Bridge,Rodney Seales,32,,normal,RSSSF
+2008-0054,Youth Milan,Troy Johnson,62,,normal,RSSSF
+2008-0055,Barbados Defence Force,Greg Belle,46,,normal,RSSSF
+2008-0056,Brittons Hill,Imran Matthews,45,,contra,RSSSF
+2008-0056,Brittons Hill,Walton Burrowes,52,,normal,RSSSF
+2008-0056,Brittons Hill,Gregory Goodridge,62,,penalti,RSSSF
+2008-0056,Brittons Hill,Bryan Gay,64,,normal,RSSSF
+2008-0056,Brittons Hill,Arantes Lawrence,77,,normal,RSSSF
+2008-0058,Silver Sands,Paul Lovell,8,,normal,RSSSF
+2008-0058,Silver Sands,Paul Lovell,57,,normal,RSSSF
+2008-0058,Silver Sands,Paul Lovell,60,,normal,RSSSF
+2008-0058,Silver Sands,Paul Lovell,72,,normal,RSSSF
+2008-0058,Silver Sands,Albert Mapp,41,,normal,RSSSF
+2008-0059,Pride of Gall Hill,Ryan Griffith,25,,normal,RSSSF
+2008-0059,Pride of Gall Hill,Ryan Griffith,45,,normal,RSSSF
+2008-0059,Pride of Gall Hill,Oscar Nero,90,2,normal,RSSSF
+2008-0059,Paradise (Barbados),Shane Callender,32,,normal,RSSSF
+2008-0059,Paradise (Barbados),Shane Mark,54,,normal,RSSSF
+2008-0060,Technico,Anreco Ramsay,32,,normal,RSSSF
+2008-0060,Technico,Anreco Ramsay,37,,normal,RSSSF
+2008-0061,Barbados Defence Force,Rohan Hall,22,,normal,RSSSF
+2008-0061,Barbados Defence Force,Rohan Hall,31,,normal,RSSSF
+2008-0061,Barbados Defence Force,Rohan Hall,64,,normal,RSSSF
+2008-0061,Barbados Defence Force,Mario Harte,46,,normal,RSSSF
+2008-0061,Paradise (Barbados),Trevoe Mayers,28,,normal,RSSSF
+2008-0062,Haggatt Hall,Alvin Jack,12,,normal,RSSSF
+2008-0062,Notre Dame SC,Llewellyn Riley,27,,normal,RSSSF
+2008-0062,Notre Dame SC,Norman Forde,40,,normal,RSSSF
+2008-0062,Notre Dame SC,John Parris,90,,penalti,RSSSF
+2008-0063,Technico,Maradonna Lavine,46,,normal,RSSSF
+2008-0063,Technico,Maradonna Lavine,48,,normal,RSSSF
+2008-0063,Technico,Maradonna Lavine,52,,normal,RSSSF
+2008-0064,Silver Sands,Paul Lovell,54,,normal,RSSSF
+2008-0064,Silver Sands,Jason Sealy,90,,normal,RSSSF
+2008-0066,Haggatt Hall,Chavez Hesscott,67,,normal,RSSSF
+2008-0066,Haggatt Hall,Winston Pompey,85,,normal,RSSSF
+2008-0066,Pride of Gall Hill,Jason Goodridge,74,,normal,RSSSF
+2008-0067,Brittons Hill,Travis Coppin,28,,normal,RSSSF
+2008-0068,Barbados Defence Force,Jamar Watson,76,,normal,RSSSF
+2008-0068,Notre Dame SC,Llewellyn Riley,90,1,normal,RSSSF
+2008-0068,Notre Dame SC,Norman Forde,90,4,normal,RSSSF
+2008-0069,Maxwell,Shane Cox,2,,normal,RSSSF
+2008-0069,Maxwell,Shane Cox,9,,normal,RSSSF
+2008-0069,Maxwell,Shane Cox,44,,normal,RSSSF
+2008-0069,Maxwell,Shane Cox,47,,normal,RSSSF
+2008-0069,Maxwell,Shane Cox,85,,normal,RSSSF
+2008-0069,Maxwell,Ottis Ollivierre,8,,normal,RSSSF
+2008-0069,Maxwell,Ottis Ollivierre,34,,normal,RSSSF
+2008-0069,Maxwell,Ottis Ollivierre,61,,normal,RSSSF
+2008-0069,Maxwell,Ottis Ollivierre,72,,normal,RSSSF
+2008-0069,Maxwell,Julian Mottley,16,,normal,RSSSF
+2008-0069,Maxwell,Jamel Pinder,66,,normal,RSSSF
+2008-0070,Youth Milan,Ramuel Millar,26,,normal,RSSSF
+2008-0070,Youth Milan,Jason Blackman,63,,normal,RSSSF
+2008-0070,Youth Milan,Romel Corbin,71,,normal,RSSSF
+2008-0070,Paradise (Barbados),Trevor Mayers,33,,normal,RSSSF
+2008-0070,Paradise (Barbados),Shane Mark,38,,normal,RSSSF
+2008-0071,Tudor Bridge,Curtis Odle,44,,penalti,RSSSF
+2008-0071,Notre Dame SC,Giancarlo Cobham,4,,normal,RSSSF
+2008-0071,Notre Dame SC,Giancarlo Cobham,80,,normal,RSSSF
+2008-0071,Notre Dame SC,Llewelyn Riley,10,,normal,RSSSF
+2008-0071,Notre Dame SC,Norman Forde,12,,normal,RSSSF
+2008-0071,Notre Dame SC,Norman Forde,55,,normal,RSSSF
+2008-0071,Notre Dame SC,Norman Forde,58,,normal,RSSSF
+2008-0071,Notre Dame SC,Norman Forde,68,,normal,RSSSF
+2008-0071,Notre Dame SC,Norman Forde,82,,normal,RSSSF
+2008-0071,Notre Dame SC,Bryan Neblett,16,,normal,RSSSF
+2008-0071,Notre Dame SC,Bryan Neblett,56,,normal,RSSSF
+2008-0071,Notre Dame SC,Rudi Grosvenor,18,,normal,RSSSF
+2008-0071,Notre Dame SC,Rudi Grosvenor,34,,normal,RSSSF
+2008-0071,Notre Dame SC,Rudi Grosvenor,47,,normal,RSSSF
+2008-0071,Notre Dame SC,Rudi Grosvenor,63,,normal,RSSSF
+2008-0071,Notre Dame SC,Rudi Grosvenor,71,,normal,RSSSF
+2008-0071,Notre Dame SC,Rudi Grosvenor,73,,normal,RSSSF
+2008-0071,Notre Dame SC,Rudi Grosvenor,89,,normal,RSSSF
+2008-0071,Notre Dame SC,Leon Todd,75,,normal,RSSSF
+2008-0071,Notre Dame SC,Orville Bobb,90,,normal,RSSSF
+2008-0072,Pride of Gall Hill,Andre Phillips,18,,normal,RSSSF
+2008-0072,Pride of Gall Hill,Ryan Griffith,66,,normal,RSSSF
+2008-0072,Silver Sands,Troy Callender,4,,normal,RSSSF
+2008-0073,Brittons Hill,Walton Burrowes,75,,normal,RSSSF
+2008-0073,Brittons Hill,Gregory Goodridge,87,,normal,RSSSF
+2008-0074,Paradise (Barbados),Kent Hall,57,,normal,RSSSF
+2008-0074,Paradise (Barbados),Randy Burrowes,75,,normal,RSSSF
+2008-0074,Paradise (Barbados),Damian Edwards,81,,normal,RSSSF
+2008-0074,Paradise (Barbados),Damian Edwards,85,,normal,RSSSF
+2008-0074,Technico,Donovan Lavine,24,,normal,RSSSF
+2008-0074,Technico,Donovan Lavine,53,,normal,RSSSF
+2008-0074,Technico,Maradona Lavine,54,,normal,RSSSF
+2008-0075,Haggatt Hall,Wiston Pompey,11,,normal,RSSSF
+2008-0075,Haggatt Hall,Travis Benjamin,32,,normal,RSSSF
+2008-0075,Haggatt Hall,Carl Cole,41,,normal,RSSSF
+2008-0075,Haggatt Hall,Wayne St.Hill,86,,normal,RSSSF
+2008-0075,Youth Milan,Michael Forde,39,,normal,RSSSF
+2008-0075,Youth Milan,Troy Johnson,68,,normal,RSSSF
+2008-0076,Brittons Hill,Travis Coppin,5,,normal,RSSSF
+2008-0076,Brittons Hill,Travis Coppin,56,,normal,RSSSF
+2008-0076,Brittons Hill,Walton Burrowes,18,,normal,RSSSF
+2008-0076,Brittons Hill,Walton Burrowes,37,,normal,RSSSF
+2008-0076,Brittons Hill,Edwin Brereton,21,,normal,RSSSF
+2008-0076,Brittons Hill,Brian Gay,35,,normal,RSSSF
+2008-0076,Brittons Hill,Paul Straughn,90,,normal,RSSSF
+2008-0076,Tudor Bridge,Jamal Batson,85,,normal,RSSSF
+2008-0077,Maxwell,Shane Cox,6,,normal,RSSSF
+2008-0078,Barbados Defence Force,Rohan Hall,34,,normal,RSSSF
+2008-0078,Barbados Defence Force,Riverre Williams,67,,normal,RSSSF
+2008-0078,Pride of Gall Hill,Andrew Butcher,6,,normal,RSSSF
+2008-0079,Paradise (Barbados),Damien Edwards,16,,normal,RSSSF
+2008-0079,Paradise (Barbados),Damien Edwards,60,,normal,RSSSF
+2008-0079,Paradise (Barbados),Shane Mark,34,,normal,RSSSF
+2008-0080,Youth Milan,Angus Doyle,45,,normal,RSSSF
+2008-0080,Youth Milan,Angus Doyle,70,,normal,RSSSF
+2008-0080,Youth Milan,Mario Marshall,85,,normal,RSSSF
+2008-0080,Notre Dame SC,John Parris,59,,penalti,RSSSF
+2008-0081,Pride of Gall Hill,Carlos Nicholls,45,1,normal,RSSSF
+2008-0081,Pride of Gall Hill,Carlos Nicholls,56,,normal,RSSSF
+2008-0081,Pride of Gall Hill,Carlos Nicholls,77,,normal,RSSSF
+2008-0081,Pride of Gall Hill,Sherwin Success,90,1,normal,RSSSF
+2008-0082,Youth Milan,Angus Doyle,10,,normal,RSSSF
+2008-0084,Paradise (Barbados),Randy Burrowes,23,,normal,RSSSF
+2008-0085,Haggatt Hall,Marlon Headly,10,,normal,RSSSF
+2008-0085,Silver Sands,Jamar Harewood,49,,normal,RSSSF
+2008-0085,Silver Sands,Troy Callender,79,,normal,RSSSF
+2008-0085,Silver Sands,Troy Callender,90,,normal,RSSSF
+2008-0086,Paradise (Barbados),Randy Burrowes,57,,normal,RSSSF
+2008-0086,Paradise (Barbados),Jamal Chandler,65,,normal,RSSSF
+2008-0086,Haggatt Hall,Winston Pompey,53,,normal,RSSSF
+2008-0086,Haggatt Hall,Lebert Stephenson,72,,normal,RSSSF
+2008-0086,Haggatt Hall,Aubrey Gibson,90,3,normal,RSSSF
+2008-0087,Notre Dame SC,Norman Forde,14,,normal,RSSSF
+2008-0087,Notre Dame SC,Norman Forde,30,,normal,RSSSF
+2008-0087,Pride of Gall Hill,Carlos Nicholls,22,,normal,RSSSF
+2008-0088,Brittons Hill,Omar Archer,37,,penalti,RSSSF
+2008-0088,Barbados Defence Force,Barry Skeete,28,,normal,RSSSF
+2008-0088,Barbados Defence Force,Mario Hart,33,,normal,RSSSF
+2008-0088,Barbados Defence Force,Jamar Watson,41,,normal,RSSSF
+2008-0089,Youth Milan,Angus Doyle,25,,normal,RSSSF
+2008-0089,Youth Milan,Angus Doyle,41,,normal,RSSSF
+2008-0089,Youth Milan,Romel Corbin,39,,normal,RSSSF
+2008-0089,Youth Milan,Jason Blackman,75,,normal,RSSSF
+2008-0089,Maxwell,Paul Lewis,78,,normal,RSSSF
+2008-0090,Silver Sands,Tyrell Hinkson,25,,normal,RSSSF
+2008-0090,Silver Sands,Ryan Brewster,71,,normal,RSSSF
+2008-0090,Technico,Patrick Ifill,87,,normal,RSSSF
+2008-0091,Brittons Hill,Walton Burrowes,44,,normal,RSSSF
+2008-0092,Pride of Gall Hill,Andrew Butcher,73,,normal,RSSSF
+2008-0092,Technico,Ryan Clarke,53,,normal,RSSSF
+2008-0092,Technico,Jason Johnson,78,,normal,RSSSF
+2008-0092,Technico,Maradonna Lavine,88,,normal,RSSSF
+2008-0094,Barbados Defence Force,Mario Harte,7,,normal,RSSSF
+2008-0094,Barbados Defence Force,Mario Harte,43,,normal,RSSSF
+2008-0094,Barbados Defence Force,Rohan Hall,8,,normal,RSSSF
+2008-0094,Barbados Defence Force,Riviere Williams,85,,normal,RSSSF
+2008-0095,Notre Dame SC,Llewellyn Riley,34,,normal,RSSSF
+2008-0097,Pride of Gall Hill,Ryan Griffith,15,,normal,RSSSF
+2008-0097,Pride of Gall Hill,Ryan Griffith,56,,normal,RSSSF
+2008-0097,Pride of Gall Hill,Sherwin Success,43,,normal,RSSSF
+2008-0097,Pride of Gall Hill,Sherwin Success,59,,normal,RSSSF
+2008-0097,Pride of Gall Hill,Jason Goodridge,74,,normal,RSSSF
+2008-0097,Maxwell,Jamel Pinder,82,,normal,RSSSF
+2008-0098,Notre Dame SC,Jeffrey Williams,39,,normal,RSSSF
+2008-0098,Notre Dame SC,John Parris,47,,normal,RSSSF
+2008-0098,Notre Dame SC,John Parris,60,,normal,RSSSF
+2008-0098,Brittons Hill,Omar Archer,45,,normal,RSSSF
+2008-0101,Notre Dame SC,Llewellyn Riley,6,,normal,RSSSF
+2008-0101,Notre Dame SC,Llewellyn Riley,19,,normal,RSSSF
+2008-0101,Notre Dame SC,Llewellyn Riley,90,,normal,RSSSF
+2008-0101,Notre Dame SC,Rudi Grosvenor,47,,normal,RSSSF
+2008-0102,Barbados Defence Force,Barry Skeete,21,,normal,RSSSF
+2008-0102,Barbados Defence Force,Rohan Hall,74,,normal,RSSSF
+2008-0102,Haggatt Hall,Aubrey Gibson,69,,normal,RSSSF
+2008-0103,Brittons Hill,Walton Burrowes,1,,normal,RSSSF
+2008-0103,Brittons Hill,Walton Burrowes,58,,normal,RSSSF
+2008-0103,Brittons Hill,Rondelle Vaughan,10,,normal,RSSSF
+2008-0103,Brittons Hill,Travis Coppin,30,,normal,RSSSF
+2008-0103,Brittons Hill,Travis Coppin,45,1,penalti,RSSSF
+2008-0103,Brittons Hill,Travis Coppin,49,,normal,RSSSF
+2008-0103,Brittons Hill,Dwayne Lynch,82,,normal,RSSSF
+2008-0104,Pride of Gall Hill,Sherwin Success,22,,normal,RSSSF
+2008-0104,Youth Milan,Rommel Corbin,55,,normal,RSSSF
+2008-0105,Paradise (Barbados),Shane Mark,15,,normal,RSSSF
+2008-0105,Paradise (Barbados),Damien Edwards,30,,normal,RSSSF
+2008-0105,Paradise (Barbados),Jarvis Forde,39,,normal,RSSSF
+2008-0105,Paradise (Barbados),Jarvis Forde,80,,normal,RSSSF
+2008-0105,Paradise (Barbados),Jarvis Forde,81,,normal,RSSSF
+2008-0105,Paradise (Barbados),Randy Burrowes,56,,normal,RSSSF
+2008-0105,Paradise (Barbados),Randy Burrowes,69,,normal,RSSSF
+2008-0105,Paradise (Barbados),Randy Burrowes,83,,normal,RSSSF
+2008-0105,Paradise (Barbados),Shane Callender,59,,normal,RSSSF
+2008-0105,Paradise (Barbados),Shane Callender,61,,normal,RSSSF
+2008-0105,Paradise (Barbados),Jamal Chandler,57,,normal,RSSSF
+2008-0105,Paradise (Barbados),Jamal Chandler,84,,normal,RSSSF
+2008-0105,Paradise (Barbados),one scorer not known,,,normal,RSSSF
+2008-0106,Barbados Defence Force,Mario Harte,5,,normal,RSSSF
+2008-0106,Barbados Defence Force,Mario Harte,6,,normal,RSSSF
+2008-0106,Barbados Defence Force,Mario Harte,28,,normal,RSSSF
+2008-0106,Barbados Defence Force,Mario Harte,39,,normal,RSSSF
+2008-0106,Barbados Defence Force,Dwayne McClean,32,,normal,RSSSF
+2008-0106,Barbados Defence Force,Dwayne McClean,59,,normal,RSSSF
+2008-0106,Barbados Defence Force,Riviere Williams,34,,normal,RSSSF
+2008-0106,Barbados Defence Force,Riviere Williams,52,,normal,RSSSF
+2008-0106,Barbados Defence Force,Barry Skeete,61,,normal,RSSSF
+2008-0106,Maxwell,Jamel Pinder,73,,normal,RSSSF
+2008-0107,Brittons Hill,Dwayne Lynch,37,,normal,RSSSF
+2008-0107,Brittons Hill,Dwayne Lynch,69,,normal,RSSSF
+2008-0107,Haggatt Hall,Marlon Headley,68,,normal,RSSSF
+2008-0107,Haggatt Hall,Winston Pompey,73,,normal,RSSSF
+2008-0108,Paradise (Barbados),Shane Callender,5,,normal,RSSSF
+2008-0108,Paradise (Barbados),Shane Callender,30,,normal,RSSSF
+2008-0108,Paradise (Barbados),Randy Burrows,34,,normal,RSSSF
+2008-0108,Paradise (Barbados),Jamal Chandler,61,,normal,RSSSF
+2008-0108,Pride of Gall Hill,Andre Philips,19,,penalti,RSSSF
+2008-0110,Youth Milan,Angus Doyle,11,,normal,RSSSF
+2008-0110,Youth Milan,Tige McClean,52,,normal,RSSSF
+2008-0110,Technico,Donavan Lavine,32,,normal,RSSSF
+2008-0110,Technico,Donavan Lavine,66,,normal,RSSSF
+2008-0110,Technico,Patrick Ifill,85,,normal,RSSSF
+2008-0111,Youth Milan,Angus Doyle,,,normal,RSSSF
+2008-0111,Youth Milan,Angus Doyle,,,normal,RSSSF
+2008-0111,Youth Milan,Angus Doyle,,,normal,RSSSF
+2008-0111,Youth Milan,Angus Doyle,,,normal,RSSSF
+2008-0111,Youth Milan,Angus Doyle,,,normal,RSSSF
+2008-0111,Youth Milan,Tige McClean,,,normal,RSSSF
+2008-0111,Youth Milan,Tige McClean,,,normal,RSSSF
+2008-0111,Youth Milan,Tige McClean,,,normal,RSSSF
+2008-0112,Maxwell,Jamel Pinder,61,,normal,RSSSF
+2008-0112,Maxwell,Shane Cox,76,,normal,RSSSF
+2008-0113,Paradise (Barbados),Wayne Lovell,64,,contra,RSSSF
+2008-0113,Notre Dame SC,Sheridan Grosvenor,24,,normal,RSSSF
+2008-0113,Notre Dame SC,Sheridan Grosvenor,70,,normal,RSSSF
+2008-0114,Barbados Defence Force,Riviere Williams,65,,normal,RSSSF
+2008-0114,Barbados Defence Force,Riviere Williams,66,,normal,RSSSF
+2008-0114,Barbados Defence Force,Dwayne McClean,72,,normal,RSSSF
+2008-0114,Barbados Defence Force,Dwayne McClean,87,,normal,RSSSF
+2008-0114,Technico,Donovan Lavine,64,,normal,RSSSF
+2008-0115,Brittons Hill,Gregory Goodridge,23,,normal,RSSSF
+2008-0115,Brittons Hill,Gregory Goodridge,65,,normal,RSSSF
+2008-0115,Brittons Hill,Travis Coppin,56,,normal,RSSSF
+2008-0115,Brittons Hill,Rondelle Vaughan,75,,normal,RSSSF
+2008-0115,Brittons Hill,Walton Burrowes,85,,normal,RSSSF
+2008-0115,Pride of Gall Hill,Ryan Griffith,83,,normal,RSSSF
+2009-0002,Weymouth Wales,Terry Odle,39,,normal,RSSSF
+2009-0002,Silver Sands,Dwayne Harris,13,,normal,RSSSF
+2009-0002,Silver Sands,Ryan Brewster,90,2,normal,RSSSF
+2009-0003,Notre Dame SC,Barry Carter,3,,normal,RSSSF
+2009-0003,Notre Dame SC,Barry Carter,53,,normal,RSSSF
+2009-0003,Notre Dame SC,Carl Joseph,39,,normal,RSSSF
+2009-0003,Eden Stars,Kerry Forde,44,,normal,RSSSF
+2009-0003,Eden Stars,Anthony Forde,75,,normal,RSSSF
+2009-0004,Technico,Maradonna Lavine,36,,normal,RSSSF
+2009-0004,Maxwell,Trevor Callender,90,2,normal,RSSSF
+2009-0006,Notre Dame SC,Barry Carter,9,,normal,RSSSF
+2009-0006,Notre Dame SC,Rudy Grosvenor,37,,normal,RSSSF
+2009-0006,Notre Dame SC,John Parris,41,,normal,RSSSF
+2009-0006,Notre Dame SC,Jeffrey Williams,62,,normal,RSSSF
+2009-0006,Notre Dame SC,Carl Joseph,578,,normal,RSSSF
+2009-0007,Maxwell,Wayne Pilgrim,,,normal,RSSSF
+2009-0007,Brittons Hill,Gregory Goodridge,,,normal,RSSSF
+2009-0007,Brittons Hill,Gregory Goodridge,,,normal,RSSSF
+2009-0007,Brittons Hill,Edwin Brereton,,,normal,RSSSF
+2009-0007,Brittons Hill,Henderson Richards,,,normal,RSSSF
+2009-0009,Youth Milan,Damien William,11,,normal,RSSSF
+2009-0009,Youth Milan,Rommell Corbin,58,,normal,RSSSF
+2009-0009,Technico,Donovan Lavine,35,,normal,RSSSF
+2009-0009,Technico,Jason Smith,60,,normal,RSSSF
+2009-0010,Paradise (Barbados),Karl Cole,,,normal,RSSSF
+2009-0010,Barbados Defence Force,Christopher Broomes,,,normal,RSSSF
+2009-0011,Youth Milan,Antonio Griffith,90,5,normal,RSSSF
+2009-0011,Notre Dame SC,John Parris,6,,normal,RSSSF
+2009-0011,Notre Dame SC,John Parris,22,,normal,RSSSF
+2009-0011,Notre Dame SC,Rudi Grosvenor,57,,normal,RSSSF
+2009-0012,Pride of Gall Hill,Sherwin Success,16,,normal,RSSSF
+2009-0012,Pride of Gall Hill,Jamar Pinder,47,,normal,RSSSF
+2009-0012,Pride of Gall Hill,Jamar Pinder,62,,normal,RSSSF
+2009-0012,Pride of Gall Hill,Curtis Odle,71,,normal,RSSSF
+2009-0013,Technico,Dale Benn,4,,normal,RSSSF
+2009-0014,Eden Stars,Anthony Forde,26,,normal,RSSSF
+2009-0014,Eden Stars,Julian Gill,65,,normal,RSSSF
+2009-0014,Weymouth Wales,Corey Griffith,44,,normal,RSSSF
+2009-0014,Weymouth Wales,Shane Welch,49,,normal,RSSSF
+2009-0014,Weymouth Wales,Shane Welch,51,,normal,RSSSF
+2009-0016,Silver Sands,Lloyd Wilkinson,66,,normal,RSSSF
+2009-0017,Pride of Gall Hill,Ryan Griffith,35,,normal,RSSSF
+2009-0017,Barbados Defence Force,Mario Harte,85,,normal,RSSSF
+2009-0018,Paradise (Barbados),Jamal Chandler,,,normal,RSSSF
+2009-0018,Paradise (Barbados),Jamal Chandler,,,normal,RSSSF
+2009-0019,Weymouth Wales,Shane Welch,12,,normal,RSSSF
+2009-0019,Weymouth Wales,Terry Odle,88,,normal,RSSSF
+2009-0019,Maxwell,Corey Brewster,58,,normal,RSSSF
+2009-0021,Technico,Maradona Lavine,89,,normal,RSSSF
+2009-0021,Silver Sands,Paul Lovell,50,,normal,RSSSF
+2009-0021,Silver Sands,Lloyd Wilkinson,56,,normal,RSSSF
+2009-0023,Barbados Defence Force,Mario Harte,73,,normal,RSSSF
+2009-0024,Pride of Gall Hill,Sherwin Success,79,,normal,RSSSF
+2009-0025,Brittons Hill,Henderson Richards,1,,normal,RSSSF
+2009-0025,Brittons Hill,Henderson Richards,90,,normal,RSSSF
+2009-0025,Brittons Hill,Walton Burrowes,18,,normal,RSSSF
+2009-0025,Eden Stars,Michael Forde,20,,normal,RSSSF
+2009-0026,Brittons Hill,Henderson Richards,,,normal,RSSSF
+2009-0027,Technico,Shane Small,,,normal,RSSSF
+2009-0027,Eden Stars,Andre Pinder,,,normal,RSSSF
+2009-0028,Silver Sands,Sherwin Daisley,27,,normal,RSSSF
+2009-0029,Barbados Defence Force,Mario Harte,,,normal,RSSSF
+2009-0029,Barbados Defence Force,Mario Harte,,,normal,RSSSF
+2009-0029,Barbados Defence Force,Mario Harte,,,normal,RSSSF
+2009-0029,Barbados Defence Force,Mario Harte,,,normal,RSSSF
+2009-0029,Barbados Defence Force,Carlos Barnett,,,normal,RSSSF
+2009-0029,Barbados Defence Force,Corey Barrow,,,normal,RSSSF
+2009-0029,Barbados Defence Force,Akeem Browne,,,normal,RSSSF
+2009-0029,Barbados Defence Force,Jamar Watson,,,normal,RSSSF
+2009-0030,Notre Dame SC,John Parris,62,,normal,RSSSF
+2009-0030,Weymouth Wales,Shane Welch,90,,normal,RSSSF
+2009-0031,Silver Sands,Dwayne McClean,13,,normal,RSSSF
+2009-0031,Eden Stars,Andre Pinder,28,,normal,RSSSF
+2009-0031,Eden Stars,Romelle Burgess,31,,normal,RSSSF
+2009-0033,Notre Dame SC,Jeffrey Williams,20,,normal,RSSSF
+2009-0033,Notre Dame SC,Barry Carter,54,,normal,RSSSF
+2009-0033,Notre Dame SC,Ricky Barnes,75,,normal,RSSSF
+2009-0034,Paradise (Barbados),Mustafa Haqq,44,,normal,RSSSF
+2009-0034,Paradise (Barbados),Mustafa Haqq,80,,normal,RSSSF
+2009-0034,Paradise (Barbados),Marcus Marshall,49,,normal,RSSSF
+2009-0035,Barbados Defence Force,Nicholas Best,,,normal,RSSSF
+2009-0035,Barbados Defence Force,Riverrie Williams,,,normal,RSSSF
+2009-0036,Youth Milan,Norman Forde,28,,normal,RSSSF
+2009-0036,Youth Milan,Norman Forde,70,,normal,RSSSF
+2009-0036,Youth Milan,Kenroy Skinner,41,,normal,RSSSF
+2009-0036,Youth Milan,Shawn Hackett,58,,normal,RSSSF
+2009-0037,Paradise (Barbados),Mustafa Haqq,10,,normal,RSSSF
+2009-0037,Paradise (Barbados),Mustafa Haqq,60,,normal,RSSSF
+2009-0037,Paradise (Barbados),Andre Bourne,25,,normal,RSSSF
+2009-0037,Paradise (Barbados),Shane Callender,80,,normal,RSSSF
+2009-0037,Eden Stars,Julius Payne,3,,normal,RSSSF
+2009-0037,Eden Stars,Omar Primus,52,,normal,RSSSF
+2009-0038,Technico,Donovan Lavine,53,,normal,RSSSF
+2009-0038,Technico,Donovan Lavine,81,,normal,RSSSF
+2009-0038,Technico,Ryan Clarke,59,,normal,RSSSF
+2009-0038,Notre Dame SC,Bryan Neblett,27,,normal,RSSSF
+2009-0038,Notre Dame SC,Bryan Neblett,37,,normal,RSSSF
+2009-0038,Notre Dame SC,Jarbarry Carter,28,,normal,RSSSF
+2009-0038,Notre Dame SC,John Parris,90,,normal,RSSSF
+2009-0039,Barbados Defence Force,Riverrie Williams,56,,normal,RSSSF
+2009-0039,Barbados Defence Force,Akeem Browne,58,,normal,RSSSF
+2009-0039,Barbados Defence Force,Mario Harte,87,,normal,RSSSF
+2009-0039,Silver Sands,Jamar Harewood,63,,normal,RSSSF
+2009-0039,Silver Sands,Troy Callender,78,,normal,RSSSF
+2009-0040,Brittons Hill,Gregory Goodridge,88,,normal,RSSSF
+2009-0041,Technico,Shane Small,,,normal,RSSSF
+2009-0042,Silver Sands,Carlos Ward,,,normal,RSSSF
+2009-0043,Eden Stars,Andre Pinder,,,normal,RSSSF
+2009-0043,Eden Stars,Andre Pinder,,,normal,RSSSF
+2009-0043,Eden Stars,Jeremy Bradshaw,,,normal,RSSSF
+2009-0043,Eden Stars,Ishmael Primus,,,normal,RSSSF
+2009-0043,Maxwell,Corey Taitt,,,normal,RSSSF
+2009-0044,Weymouth Wales,Dario Pilgrim,,,normal,RSSSF
+2009-0044,Barbados Defence Force,Riverre Williams,,,normal,RSSSF
+2009-0044,Barbados Defence Force,Riverre Williams,,,normal,RSSSF
+2009-0045,Brittons Hill,Edwin Brereton,,,normal,RSSSF
+2009-0045,Brittons Hill,Edwin Brereton,,,normal,RSSSF
+2009-0046,Weymouth Wales,Dario Pilgrim,,,normal,RSSSF
+2009-0049,Youth Milan,Kenroy Skinner,20,,normal,RSSSF
+2009-0049,Youth Milan,Jermaine Boyce,83,,normal,RSSSF
+2009-0049,Paradise (Barbados),Mustafa Haqq,40,,penalti,RSSSF
+2009-0050,Barbados Defence Force,Riviere Williams,,,normal,RSSSF
+2009-0050,Barbados Defence Force,Riviere Williams,,,normal,RSSSF
+2009-0052,Paradise (Barbados),Mustafa Haqq,24,,normal,RSSSF
+2009-0052,Paradise (Barbados),Shane Callender,44,,normal,RSSSF
+2009-0052,Weymouth Wales,Dario Pilgrim,33,,normal,RSSSF
+2009-0052,Weymouth Wales,Terry Odle,45,,normal,RSSSF
+2009-0052,Weymouth Wales,Randy Brathwaite,86,,normal,RSSSF
+2009-0053,Eden Stars,Andre Pinder,24,,normal,RSSSF
+2009-0053,Eden Stars,Andre Pinder,56,,normal,RSSSF
+2009-0055,Barbados Defence Force,Barry Skeete,56,,normal,RSSSF
+2009-0055,Notre Dame SC,Danny Seals,63,,normal,RSSSF
+2009-0055,Notre Dame SC,Carl Joseph,79,,normal,RSSSF
+2009-0056,Paradise (Barbados),Mustaff Haqq,,,normal,RSSSF
+2009-0056,Paradise (Barbados),Shane Callendar,,,normal,RSSSF
+2009-0056,Brittons Hill,Rondell Vaughn,45,,normal,RSSSF
+2009-0059,Maxwell,Troy Speed,,,normal,RSSSF
+2009-0060,Youth Milan,Kenroy Skinner,,,normal,RSSSF
+2009-0061,Barbados Defence Force,Kevin Padmore,28,,normal,RSSSF
+2009-0061,Barbados Defence Force,Christopher Broomes,86,,normal,RSSSF
+2009-0061,Barbados Defence Force,Mario Harte,91,,normal,RSSSF
+2009-0061,Paradise (Barbados),Mustafa Haqq,20,,normal,RSSSF
+2009-0062,Brittons Hill,Hendy Richards,,,normal,RSSSF
+2009-0062,Brittons Hill,Hendy Richards,58,,normal,RSSSF
+2009-0062,Brittons Hill,Hendy Richards,62,,normal,RSSSF
+2009-0062,Brittons Hill,Hendy Richards,68,,normal,RSSSF
+2009-0062,Brittons Hill,Luther Watson,47,,normal,RSSSF
+2009-0062,Brittons Hill,Walton Burrowes,,,normal,RSSSF
+2009-0062,Brittons Hill,Walton Burrowes,86,,normal,RSSSF
+2009-0063,Youth Milan,Norman Forde,19,,normal,RSSSF
+2009-0063,Youth Milan,Norman Forde,31,,normal,RSSSF
+2009-0063,Youth Milan,Shawn Hackett,57,,normal,RSSSF
+2009-0064,Pride of Gall Hill,Rico Baptiste,45,2,normal,RSSSF
+2009-0064,Pride of Gall Hill,Ryan Griffith,71,,normal,RSSSF
+2009-0064,Eden Stars,Andre Pinder,12,,penalti,RSSSF
+2009-0064,Eden Stars,Ishmael Primus,36,,normal,RSSSF
+2009-0065,Notre Dame SC,Kyle Gibson,4,,normal,RSSSF
+2009-0065,Notre Dame SC,Kyle Gibson,85,,normal,RSSSF
+2009-0065,Notre Dame SC,Barry Carter,9,,normal,RSSSF
+2009-0065,Silver Sands,Dwayne Harris,20,,normal,RSSSF
+2009-0066,Pride of Gall Hill,Andre Phillips,20,,normal,RSSSF
+2009-0066,Pride of Gall Hill,Ryan Griffith,38,,normal,RSSSF
+2009-0066,Pride of Gall Hill,Curtis Odle,66,,normal,RSSSF
+2009-0066,Pride of Gall Hill,Julian Nicholls,85,,normal,RSSSF
+2009-0066,Maxwell,Kirk Corbin,55,,normal,RSSSF
+2009-0067,Paradise (Barbados),Mustafa Haqq,13,,normal,RSSSF
+2009-0067,Paradise (Barbados),Mustafa Haqq,50,,normal,RSSSF
+2009-0067,Paradise (Barbados),Karl Cole,51,,normal,RSSSF
+2009-0068,Youth Milan,Norman Forde,45,,normal,RSSSF
+2009-0070,Brittons Hill,Hendy Richards,33,,normal,RSSSF
+2009-0070,Brittons Hill,Rondelle Vaughan,50,,normal,RSSSF
+2009-0070,Brittons Hill,Adrian Davis,,,normal,RSSSF
+2009-0071,Weymouth Wales,Terry Odle,45,,normal,RSSSF
+2009-0072,Paradise (Barbados),Jemarr Smith,5,,normal,RSSSF
+2009-0072,Paradise (Barbados),Mario Marshall,29,,contra,RSSSF
+2009-0072,Paradise (Barbados),Marcus Marshall,90,,normal,RSSSF
+2009-0074,Silver Sands,Deomaji Samuels,85,,normal,RSSSF
+2009-0076,Pride of Gall Hill,Andre Phillips,44,,normal,RSSSF
+2009-0077,Eden Stars,Andre Pinder,22,,penalti,RSSSF
+2009-0077,Eden Stars,Andre Pinder,39,,penalti,RSSSF
+2009-0077,Eden Stars,Andre Pinder,53,,normal,RSSSF
+2009-0077,Eden Stars,Edwin Brereton,66,,contra,RSSSF
+2009-0077,Brittons Hill,Henderson Richards,19,,penalti,RSSSF
+2009-0077,Brittons Hill,Henderson Richards,27,,normal,RSSSF
+2009-0077,Brittons Hill,Henderson Richards,68,,normal,RSSSF
+2009-0077,Brittons Hill,Henderson Richards,90,4,penalti,RSSSF
+2009-0078,Silver Sands,Jarvis Forde,,,normal,RSSSF
+2009-0078,Silver Sands,Troy Callender,,,normal,RSSSF
+2009-0078,Silver Sands,Wesley Alleyne,,,normal,RSSSF
+2009-0079,Maxwell,Kirk Corbin,,,normal,RSSSF
+2009-0079,Paradise (Barbados),Jamar Smith,26,,normal,RSSSF
+2009-0079,Paradise (Barbados),Marcus Marshall,45,2,normal,RSSSF
+2009-0079,Paradise (Barbados),Ricardo Gay,55,,penalti,RSSSF
+2009-0079,Paradise (Barbados),Karl Cole,74,,normal,RSSSF
+2009-0080,Youth Milan,Ramuel Miller,,,normal,RSSSF
+2009-0080,Youth Milan,Ramuel Miller,,,normal,RSSSF
+2009-0080,Barbados Defence Force,Barry Skeete,,,normal,RSSSF
+2009-0080,Barbados Defence Force,Rohan Hall,,,normal,RSSSF
+2009-0080,Barbados Defence Force,Carlos Barnett,,,normal,RSSSF
+2009-0081,Barbados Defence Force,Reviere Williams,2,,normal,RSSSF
+2009-0081,Barbados Defence Force,Reviere Williams,20,,normal,RSSSF
+2009-0081,Barbados Defence Force,Reviere Williams,61,,normal,RSSSF
+2009-0081,Barbados Defence Force,Kevin Padmore,3,,normal,RSSSF
+2009-0081,Barbados Defence Force,Mario Harte,30,,normal,RSSSF
+2009-0081,Barbados Defence Force,Mario Harte,45,,normal,RSSSF
+2009-0081,Barbados Defence Force,Mario Harte,46,,normal,RSSSF
+2009-0081,Barbados Defence Force,Mario Harte,80,,normal,RSSSF
+2009-0081,Barbados Defence Force,Mario Harte,90,,normal,RSSSF
+2009-0081,Barbados Defence Force,Rohan Hall,42,,normal,RSSSF
+2009-0082,Eden Stars,Ishmael Primus,13,,normal,RSSSF
+2009-0082,Eden Stars,Andre Pinder,42,,normal,RSSSF
+2009-0082,Eden Stars,Anthony Forde,45,,normal,RSSSF
+2009-0083,Youth Milan,Antonio Griffith,45,,normal,RSSSF
+2009-0083,Youth Milan,Norman Forde,62,,normal,RSSSF
+2009-0083,Youth Milan,Norman Forde,71,,normal,RSSSF
+2009-0083,Brittons Hill,Walton Burrowes,28,,normal,RSSSF
+2009-0083,Brittons Hill,Walton Burrowes,73,,normal,RSSSF
+2009-0084,Weymouth Wales,Dwayne Stevens,44,,normal,RSSSF
+2009-0084,Weymouth Wales,Terry Odle,73,,normal,RSSSF
+2009-0085,Silver Sands,Troy Callender,44,,normal,RSSSF
+2009-0085,Pride of Gall Hill,Andrew Tudor,82,,normal,RSSSF
+2009-0087,Barbados Defence Force,Riverre Williams,14,,normal,RSSSF
+2009-0087,Barbados Defence Force,Riverre Williams,57,,normal,RSSSF
+2009-0087,Barbados Defence Force,Kevin Padmore,39,,normal,RSSSF
+2009-0087,Barbados Defence Force,Kevin Padmore,75,,normal,RSSSF
+2009-0087,Barbados Defence Force,Mario Harte,68,,normal,RSSSF
+2009-0087,Barbados Defence Force,Terry Smith,80,,normal,RSSSF
+2009-0087,Barbados Defence Force,Terry Smith,90,,normal,RSSSF
+2009-0088,Pride of Gall Hill,Andre Phillips,33,,penalti,RSSSF
+2009-0089,Eden Stars,Andre Pinder,90,4,penalti,RSSSF
+2009-0089,Silver Sands,Craig Sargeant,68,,normal,RSSSF
+2009-0090,Youth Milan,Ramuel Miller,18,,normal,RSSSF
+2009-0090,Weymouth Wales,Terry Odle,10,,normal,RSSSF
+2009-0090,Weymouth Wales,Shane Welch,59,,normal,RSSSF
+2009-0091,Eden Stars,Michael Forde,17,,normal,RSSSF
+2009-0091,Eden Stars,Andre Pinder,75,,normal,RSSSF
+2009-0091,Paradise (Barbados),Jamal Chandler,23,,normal,RSSSF
+2009-0092,Notre Dame SC,Dwayne Mars,20,,normal,RSSSF
+2009-0092,Notre Dame SC,Dwayne Mars,76,,normal,RSSSF
+2009-0092,Notre Dame SC,Dwayne Mars,86,,normal,RSSSF
+2009-0094,Brittons Hill,Henderson Richards,43,,normal,RSSSF
+2009-0094,Brittons Hill,Rondelle Vaughan,45,1,normal,RSSSF
+2009-0095,Silver Sands,Lloyd Myron Wilkinson,8,,normal,RSSSF
+2009-0095,Barbados Defence Force,Kevin Padmore,12,,normal,RSSSF
+2009-0095,Barbados Defence Force,Kemar Dottin,76,,normal,RSSSF
+2009-0097,Eden Stars,Ishmael Primus,47,,normal,RSSSF
+2009-0097,Eden Stars,Ishmael Primus,69,,normal,RSSSF
+2009-0097,Eden Stars,Andre Pinder,58,,normal,RSSSF
+2009-0097,Eden Stars,Rommell Burgess,63,,normal,RSSSF
+2009-0098,Barbados Defence Force,Barry Skeete,90,,normal,RSSSF
+2009-0098,Weymouth Wales,Shawn Clarke,65,,normal,RSSSF
+2009-0099,Paradise (Barbados),Shane Callender,,,normal,RSSSF
+2009-0099,Silver Sands,Jarvis Forde,,,normal,RSSSF
+2009-0100,Brittons Hill,Henderson Richards,,,normal,RSSSF
+2009-0101,Barbados Defence Force,Kevin Padmore,8,,normal,RSSSF
+2009-0101,Barbados Defence Force,Reviere Williams,26,,normal,RSSSF
+2009-0101,Barbados Defence Force,Reviere Williams,46,,normal,RSSSF
+2009-0101,Barbados Defence Force,Reviere Williams,70,,normal,RSSSF
+2009-0101,Barbados Defence Force,Nicholas Best,50,,normal,RSSSF
+2009-0101,Barbados Defence Force,Chris Broomes,75,,normal,RSSSF
+2009-0101,Eden Stars,David Hood,66,,normal,RSSSF
+2009-0101,Eden Stars,Corey Taitt,89,,normal,RSSSF
+2009-0102,Weymouth Wales,Dario Pilgrim,4,,normal,RSSSF
+2009-0102,Weymouth Wales,Dario Pilgrim,54,,normal,RSSSF
+2009-0102,Weymouth Wales,Dario Pilgrim,78,,normal,RSSSF
+2009-0102,Weymouth Wales,Jabar Green,6,,normal,RSSSF
+2009-0102,Weymouth Wales,Terry Odle,23,,normal,RSSSF
+2009-0102,Weymouth Wales,Terry Odle,82,,normal,RSSSF
+2009-0102,Weymouth Wales,Akil Cumberbatch,88,,normal,RSSSF
+2009-0103,Paradise (Barbados),Andre Bourne,75,,normal,RSSSF
+2009-0103,Youth Milan,Kenroy Skinner,19,,normal,RSSSF
+2009-0103,Youth Milan,Antonio Griffith,35,,normal,RSSSF
+2009-0104,Pride of Gall Hill,Curtis Odle,3,,normal,RSSSF
+2009-0104,Pride of Gall Hill,Ryan Griffith,35,,normal,RSSSF
+2009-0105,Brittons Hill,Rondelle Vaughan,26,,normal,RSSSF
+2009-0105,Brittons Hill,Walton Burrowes,90,,normal,RSSSF
+2009-0106,Youth Milan,Norman Forde,2,,normal,RSSSF
+2009-0106,Youth Milan,Jamaine Boyce,13,,normal,RSSSF
+2009-0106,Youth Milan,Shawn Hackett,49,,normal,RSSSF
+2009-0106,Youth Milan,Ramuel Millar,63,,normal,RSSSF
+2009-0107,Weymouth Wales,Dario Pilgrim,48,,normal,RSSSF
+2009-0107,Paradise (Barbados),Karl Cole,15,,normal,RSSSF
+2009-0107,Paradise (Barbados),Jamal Chandler,40,,penalti,RSSSF
+2009-0108,Silver Sands,Troy Callender,,,normal,RSSSF
+2009-0108,Silver Sands,Troy Callender,,,normal,RSSSF
+2009-0108,Silver Sands,Craig Sargeant,,,normal,RSSSF
+2009-0108,Silver Sands,Craig Sargeant,,,normal,RSSSF
+2009-0108,Silver Sands,Lloyd Myron Wilkinson,,,normal,RSSSF
+2009-0108,Silver Sands,Lloyd Myron Wilkinson,,,normal,RSSSF
+2009-0108,Silver Sands,Victor Ward,,,normal,RSSSF
+2009-0108,Silver Sands,Victor Ward,,,normal,RSSSF
+2009-0108,Silver Sands,Albert Mapp,,,normal,RSSSF
+2009-0108,Silver Sands,Wesley Alleyne,,,normal,RSSSF
+2009-0108,Silver Sands,Jason Carter,,,normal,RSSSF
+2009-0108,Maxwell,Nicholas Jacob,,,normal,RSSSF
+2009-0108,Maxwell,Kirk Corbin,,,normal,RSSSF
+2009-0109,Barbados Defence Force,John Parris,1,,contra,RSSSF
+2009-0109,Barbados Defence Force,Mario Harte,6,,normal,RSSSF
+2009-0109,Barbados Defence Force,Riviere Williams,14,,normal,RSSSF
+2009-0109,Barbados Defence Force,Riviere Williams,26,,normal,RSSSF
+2009-0109,Barbados Defence Force,Riviere Williams,90,,normal,RSSSF
+2009-0109,Barbados Defence Force,Riviere Williams,90,,penalti,RSSSF
+2009-0109,Barbados Defence Force,Barry Skeete,71,,normal,RSSSF
+2009-0110,Brittons Hill,Edwin Brereton,76,,normal,RSSSF
+2010-0002,Pinelands,Devon Browne,25,,normal,RSSSF
+2010-0002,Silver Sands,Jason Sealy,2,,normal,RSSSF
+2010-0002,Silver Sands,Travis McPherson,22,,normal,RSSSF
+2010-0003,Brittons Hill,Reviere Williams,31,,normal,RSSSF
+2010-0003,Brittons Hill,Reviere Williams,40,,normal,RSSSF
+2010-0003,Weymouth Wales,Anthony Forde,80,,normal,RSSSF
+2010-0004,Ellerton,Javon Best,69,,normal,RSSSF
+2010-0004,Barbados Defence Force,Akeem Browne,45,,normal,RSSSF
+2010-0007,Youth Milan,Ramuel Millar,64,,normal,RSSSF
+2010-0009,Barbados Defence Force,Carlos Barnett,30,,normal,RSSSF
+2010-0009,Barbados Defence Force,Tyrone Holder,85,,normal,RSSSF
+2010-0010,Ellerton,Damien Walcott,26,,normal,RSSSF
+2010-0010,Ellerton,Theo Parris,82,,normal,RSSSF
+2010-0012,Notre Dame SC,Sheridan Grosvenor,77,,normal,RSSSF
+2010-0013,Youth Milan,Jamar Watson,29,,normal,RSSSF
+2010-0014,Silver Sands,Dwayne McClean,86,,normal,RSSSF
+2010-0014,Weymouth Wales,Jabar Greene,36,,normal,RSSSF
+2010-0014,Weymouth Wales,Akeem Cumberbatch,90,3,normal,RSSSF
+2010-0015,Ellerton,Alvin Holder,90,4,penalti,RSSSF
+2010-0015,Brittons Hill,Shawn Husbands,5,,normal,RSSSF
+2010-0015,Brittons Hill,Riviere Williams,83,,normal,RSSSF
+2010-0015,Brittons Hill,Walton Burrowes,89,,normal,RSSSF
+2010-0016,Youth Milan,Ramuel Miller,27,,normal,RSSSF
+2010-0016,Youth Milan,Ramon Greaves,45,1,normal,RSSSF
+2010-0016,Youth Milan,Romell Burgess,70,,normal,RSSSF
+2010-0016,Youth Milan,Jason Blackman,89,,normal,RSSSF
+2010-0016,Youth Milan,Dwayne Griffith,90,1,normal,RSSSF
+2010-0016,Ellerton,Javon Best,51,,normal,RSSSF
+2010-0017,Weymouth Wales,Anthony Forde,62,,normal,RSSSF
+2010-0017,Paradise (Barbados),Trevor Mayers,20,,normal,RSSSF
+2010-0018,Notre Dame SC,Rudy Grosvenor,8,,normal,RSSSF
+2010-0018,Notre Dame SC,Maradonna Lavine,28,,normal,RSSSF
+2010-0018,Pinelands,Haldane Payne,31,,normal,RSSSF
+2010-0019,Brittons Hill,Travis Coppin,63,,normal,RSSSF
+2010-0019,Brittons Hill,Walton Burrowes,89,,normal,RSSSF
+2010-0020,Pride of Gall Hill,Renaldo Marquez,26,,normal,RSSSF
+2010-0020,Pride of Gall Hill,Sherwin Success,47,,normal,RSSSF
+2010-0020,Pride of Gall Hill,Curtis Odle,80,,normal,RSSSF
+2010-0021,Pinelands,Damian Welch,49,,normal,RSSSF
+2010-0022,Pride of Gall Hill,Rico Baptiste,90,3,normal,RSSSF
+2010-0024,Silver Sands,Jarvis Forde,6,,normal,RSSSF
+2010-0024,Silver Sands,Jarvis Forde,41,,normal,RSSSF
+2010-0024,Silver Sands,Dwayne McClean,71,,normal,RSSSF
+2010-0024,Ellerton,Chad Parris,14,,normal,RSSSF
+2010-0024,Ellerton,Corey Straker,25,,normal,RSSSF
+2010-0024,Ellerton,Corey Blackman,55,,normal,RSSSF
+2010-0025,Brittons Hill,Gregory Goodridge,66,,penalti,RSSSF
+2010-0026,Ellerton,Trevor Devonish,8,,normal,RSSSF
+2010-0026,Paradise (Barbados),Karl Cole,20,,normal,RSSSF
+2010-0027,Silver Sands,Jarvis Forde,51,,normal,RSSSF
+2010-0027,Silver Sands,Carlos Ward,60,,normal,RSSSF
+2010-0027,Silver Sands,Dwayne Mcclean,69,,normal,RSSSF
+2010-0028,Weymouth Wales,Anthony Forde,5,,normal,RSSSF
+2010-0029,Youth Milan,Jamar Watson,29,,normal,RSSSF
+2010-0029,Notre Dame SC,Kyle Gibson,69,,normal,RSSSF
+2010-0029,Notre Dame SC,Carl Joseph,73,,penalti,RSSSF
+2010-0030,Brittons Hill,Revierre Williams,7,,normal,RSSSF
+2010-0030,Brittons Hill,Travis Coppin,65,,normal,RSSSF
+2010-0030,Pinelands,Haldane Payne,26,,normal,RSSSF
+2010-0031,Notre Dame SC,Rudy Grosvenor,16,,normal,RSSSF
+2010-0031,Notre Dame SC,Kyle Gibson,20,,normal,RSSSF
+2010-0032,Youth Milan,Michael Forde,41,,normal,RSSSF
+2010-0032,Youth Milan,Michael Forde,67,,normal,RSSSF
+2010-0032,Youth Milan,Norman Forde,69,,normal,RSSSF
+2010-0032,Pinelands,Dario Pilgrim,49,,penalti,RSSSF
+2010-0032,Pinelands,Dario Pilgrim,74,,normal,RSSSF
+2010-0034,Ellerton,Chad Parris,29,,normal,RSSSF
+2010-0034,Pride of Gall Hill,Andre Phillips,26,,penalti,RSSSF
+2010-0034,Pride of Gall Hill,Curtis Odle,40,,normal,RSSSF
+2010-0034,Pride of Gall Hill,Jason Goodridge,,,normal,RSSSF
+2010-0035,Brittons Hill,Cleve Boyce,56,,normal,RSSSF
+2010-0035,Brittons Hill,Riviere Williams,65,,penalti,RSSSF
+2010-0035,Brittons Hill,Walton Burrowes,89,,normal,RSSSF
+2010-0037,Notre Dame SC,Kyle Gibson,55,,normal,RSSSF
+2010-0038,Youth Milan,Dwayne Griffith,86,,normal,RSSSF
+2010-0039,Weymouth Wales,Kemar Headley,10,,normal,RSSSF
+2010-0039,Weymouth Wales,Shane Cox,33,,normal,RSSSF
+2010-0039,Weymouth Wales,Jason Ramsay,74,,normal,RSSSF
+2010-0039,Ellerton,Damian Walcott,53,,normal,RSSSF
+2010-0040,Pinelands,Troy Dixon,80,,normal,RSSSF
+2010-0041,Youth Milan,Kenroy Skinner,14,,normal,RSSSF
+2010-0042,Brittons Hill,Walton Burrowes,7,,normal,RSSSF
+2010-0044,Pinelands,Damian Welch,2,,normal,RSSSF
+2010-0044,Ellerton,Alvin Holder,40,,penalti,RSSSF
+2010-0045,Weymouth Wales,Corey Griffith,45,,normal,RSSSF
+2010-0045,Notre Dame SC,Ryan Lucas,36,,normal,RSSSF
+2010-0045,Notre Dame SC,Kyle Gibson,51,,normal,RSSSF
+2010-0046,Silver Sands,Ryan Brewster,7,,normal,RSSSF
+2010-0046,Silver Sands,Dwayne McClean,87,,penalti,RSSSF
+2010-0046,Pinelands,Damien Welch,8,,normal,RSSSF
+2010-0046,Pinelands,Dario Wilson,30,,normal,RSSSF
+2010-0046,Pinelands,Dario Wilson,52,,normal,RSSSF
+2010-0046,Pinelands,Dario Wilson,55,,normal,RSSSF
+2010-0047,Paradise (Barbados),Kadeem Latham,5,,normal,RSSSF
+2010-0047,Paradise (Barbados),Michael Brandon,28,,normal,RSSSF
+2010-0047,Paradise (Barbados),Arantes Lawrence,79,,normal,RSSSF
+2010-0047,Youth Milan,Angus Doyle,68,,normal,RSSSF
+2010-0048,Weymouth Wales,Jason Ramsey,42,,normal,RSSSF
+2010-0048,Weymouth Wales,Ryan Grimes,51,,normal,RSSSF
+2010-0048,Brittons Hill,Riviere Williams,87,,normal,RSSSF
+2010-0049,Notre Dame SC,Maradonna Lavine,53,,normal,RSSSF
+2010-0050,Silver Sands,Dwayne McClean,17,,penalti,RSSSF
+2010-0050,Paradise (Barbados),Arantes Lawrence,87,,normal,RSSSF
+2010-0051,Ellerton,Philip King,,,contra,RSSSF
+2010-0051,Ellerton,Chad Parris,46,,normal,RSSSF
+2010-0051,Notre Dame SC,Kyle Gibson,27,,normal,RSSSF
+2010-0051,Notre Dame SC,Kyle Gibson,80,,normal,RSSSF
+2010-0051,Notre Dame SC,John Parris,45,,penalti,RSSSF
+2010-0053,Weymouth Wales,Kemar Headley,23,,normal,RSSSF
+2010-0053,Weymouth Wales,Kemar Headley,80,,normal,RSSSF
+2010-0054,Brittons Hill,Riviere William,4,,normal,RSSSF
+2010-0054,Brittons Hill,Riviere William,21,,normal,RSSSF
+2010-0054,Brittons Hill,Anthony Cumberbatch,20,,normal,RSSSF
+2010-0054,Brittons Hill,Luther Watson,49,,normal,RSSSF
+2010-0054,Ellerton,Chad Parris,57,,normal,RSSSF
+2010-0055,Weymouth Wales,Duwayne Stephens,15,,normal,RSSSF
+2010-0055,Silver Sands,Dwayne McClean,10,,normal,RSSSF
+2010-0056,Pride of Gall Hill,Ryan Griffith,12,,normal,RSSSF
+2010-0058,Paradise (Barbados),Dwayne Gale,75,,normal,RSSSF
+2010-0058,Weymouth Wales,Aquil Cumberbatch,42,,normal,RSSSF
+2010-0058,Weymouth Wales,Jamar Walters,83,,normal,RSSSF
+2010-0059,Silver Sands,Dwayne McClean,35,,normal,RSSSF
+2010-0059,Pride of Gall Hill,Curtis Odle,21,,normal,RSSSF
+2010-0059,Pride of Gall Hill,Kevin Moore,84,,normal,RSSSF
+2010-0060,Ellerton,Jeffrey Blackman,18,,normal,RSSSF
+2010-0060,Youth Milan,Michael Forde,29,,normal,RSSSF
+2010-0061,Pinelands,Dario Wilson,8,,normal,RSSSF
+2010-0061,Notre Dame SC,Kyle Gibson,25,,normal,RSSSF
+2010-0061,Notre Dame SC,Kyle Gibson,32,,normal,RSSSF
+2010-0061,Notre Dame SC,Kyle Gibson,71,,normal,RSSSF
+2010-0061,Notre Dame SC,Kyle Gibson,89,,normal,RSSSF
+2010-0061,Notre Dame SC,Ricky Barnes,69,,normal,RSSSF
+2010-0062,Ellerton,Chad Parris,47,,normal,RSSSF
+2010-0063,Notre Dame SC,Ricky Barnes,5,,normal,RSSSF
+2010-0063,Notre Dame SC,Kyle Gibson,51,,normal,RSSSF
+2010-0063,Notre Dame SC,Kyle Gibson,52,,normal,RSSSF
+2010-0063,Notre Dame SC,Kyle Gibson,90,2,normal,RSSSF
+2010-0064,Weymouth Wales,Julien Mottley,68,,normal,RSSSF
+2010-0064,Pride of Gall Hill,Jason Goodridge,27,,normal,RSSSF
+2010-0064,Pride of Gall Hill,Ryan Griffith,65,,normal,RSSSF
+2010-0065,Brittons Hill,Luther Watson,53,,normal,RSSSF
+2010-0065,Brittons Hill,Riviere Williams,75,,normal,RSSSF
+2010-0066,Ellerton,Jefferson Blackman,57,,normal,RSSSF
+2010-0067,Paradise (Barbados),Marcus Marshall,85,,normal,RSSSF
+2010-0068,Weymouth Wales,Kumar Headley,3,,normal,RSSSF
+2010-0068,Weymouth Wales,Anthony Forde,9,,normal,RSSSF
+2010-0068,Weymouth Wales,Anthony Forde,77,,normal,RSSSF
+2010-0068,Weymouth Wales,Anthony Forde,79,,normal,RSSSF
+2010-0069,Brittons Hill,Gregory Goodridge,66,,penalti,RSSSF
+2010-0069,Notre Dame SC,Ricky Barnes,79,,normal,RSSSF
+2010-0069,Notre Dame SC,Ryan Lucas,84,,normal,RSSSF
+2010-0070,Pinelands,Dario Wilson,69,,normal,RSSSF
+2010-0070,Pinelands,Dario Wilson,83,,normal,RSSSF
+2010-0070,Youth Milan,Corey Barrow,6,,normal,RSSSF
+2010-0070,Youth Milan,Kenroy Skinner,16,,normal,RSSSF
+2010-0070,Youth Milan,Kenroy Skinner,56,,normal,RSSSF
+2010-0070,Youth Milan,Norman Forde,49,,normal,RSSSF
+2010-0071,Pride of Gall Hill,Renaldo Marquez,11,,normal,RSSSF
+2010-0071,Pride of Gall Hill,Kevin Moore,21,,normal,RSSSF
+2010-0071,Ellerton,Jevon Best,90,1,normal,RSSSF
+2010-0072,Notre Dame SC,Ricky Barnes,,,normal,RSSSF
+2010-0072,Paradise (Barbados),Kadeem Latham,,,normal,RSSSF
+2010-0073,Brittons Hill,Riverre Williams,,,normal,RSSSF
+2010-0073,Brittons Hill,Omar Archer,,,normal,RSSSF
+2010-0073,Brittons Hill,Anthony Cumberbatch,,,normal,RSSSF
+2010-0074,Notre Dame SC,Ricky Barnes,41,,normal,RSSSF
+2010-0074,Notre Dame SC,Ricky Barnes,69,,normal,RSSSF
+2010-0074,Notre Dame SC,Dicarlo Jemmott,,,normal,RSSSF
+2010-0074,Notre Dame SC,Dicarlo Jemmott,,,normal,RSSSF
+2010-0075,Ellerton,Chad Parris,1,,normal,RSSSF
+2010-0075,Weymouth Wales,Ryan Grimes,55,,normal,RSSSF
+2010-0079,Paradise (Barbados),Marcus Marshall,19,,normal,RSSSF
+2010-0079,Brittons Hill,Riviere Williams,50,,normal,RSSSF
+2010-0079,Brittons Hill,Riviere Williams,71,,normal,RSSSF
+2010-0079,Brittons Hill,Damian Winfield,85,,normal,RSSSF
+2011-0002,Brittons Hill,Omar Archer,86,,normal,RSSSF
+2011-0002,St. John Sonnets,Diego Ward,27,,normal,RSSSF
+2011-0002,St. John Sonnets,Bernard Howell,64,,normal,RSSSF
+2011-0004,Pride of Gall Hill,Ryan Griffith,5,,normal,RSSSF
+2011-0004,Pride of Gall Hill,Andre Phillips,34,,normal,RSSSF
+2011-0005,Youth Milan,Ramuel Miller,55,,normal,RSSSF
+2011-0005,Youth Milan,Kenroy Skinner,65,,normal,RSSSF
+2011-0005,Paradise (Barbados),Marcus Marshall,90,1,normal,RSSSF
+2011-0006,Bagatelle,Aranties Lawrence,6,,normal,RSSSF
+2011-0006,Pinelands,Peter Stoute,31,,normal,RSSSF
+2011-0006,Pinelands,Damien Welch,44,,normal,RSSSF
+2011-0007,Youth Milan,Kenroy Skinner,22,,normal,RSSSF
+2011-0007,Youth Milan,Kenroy Skinner,40,,normal,RSSSF
+2011-0007,Youth Milan,Kenroy Skinner,50,,normal,RSSSF
+2011-0007,Youth Milan,Dwayne Griffith,46,,normal,RSSSF
+2011-0007,Youth Milan,Dwayne Griffith,69,,normal,RSSSF
+2011-0007,Youth Milan,Ramuel Miller,88,,normal,RSSSF
+2011-0010,St. John Sonnets,Damien Husbands,66,,normal,RSSSF
+2011-0010,Weymouth Wales,Ryan Grimes,27,,normal,RSSSF
+2011-0010,Weymouth Wales,Julian Mottley,89,,normal,RSSSF
+2011-0011,Notre Dame SC,Maradona Lavine,38,,normal,RSSSF
+2011-0011,Notre Dame SC,David Forde,90,,normal,RSSSF
+2011-0011,Paradise (Barbados),Shawn King,41,,normal,RSSSF
+2011-0011,Paradise (Barbados),Jamal Pinder,80,,normal,RSSSF
+2011-0012,Notre Dame SC,Maradona Lavine,34,,normal,RSSSF
+2011-0012,Notre Dame SC,John Parris,55,,normal,RSSSF
+2011-0013,Brittons Hill,Edwin Brereton,26,,normal,RSSSF
+2011-0013,Brittons Hill,Ricky Barnes,80,,normal,RSSSF
+2011-0013,Brittons Hill,Anthony Cumberbatch,86,,normal,RSSSF
+2011-0015,Paradise (Barbados),Armando Lashley,39,,normal,RSSSF
+2011-0015,Paradise (Barbados),Armando Lashley,77,,normal,RSSSF
+2011-0015,Paradise (Barbados),Armando Lashley,79,,normal,RSSSF
+2011-0015,Paradise (Barbados),Jamal Pinder,65,,normal,RSSSF
+2011-0015,Paradise (Barbados),Jamal Pinder,73,,normal,RSSSF
+2011-0016,Youth Milan,Kenroy Skinner,18,,normal,RSSSF
+2011-0016,Youth Milan,Ramuel Miller,42,,normal,RSSSF
+2011-0017,Paradise (Barbados),Kent Hall,26,,normal,RSSSF
+2011-0017,Paradise (Barbados),Armando Lashley,42,,normal,RSSSF
+2011-0017,Paradise (Barbados),Armando Lashley,57,,normal,RSSSF
+2011-0017,Paradise (Barbados),Armando Lashley,77,,normal,RSSSF
+2011-0017,Paradise (Barbados),Shakir Sargeant,90,1,normal,RSSSF
+2011-0017,Pinelands,Peter Stoute,32,,normal,RSSSF
+2011-0017,Pinelands,Lionel Paul,70,,normal,RSSSF
+2011-0018,Brittons Hill,Walton Burrowes,63,,normal,RSSSF
+2011-0018,Brittons Hill,Henderson Richards,90,,normal,RSSSF
+2011-0019,Pride of Gall Hill,Jamar Chandler,39,,normal,RSSSF
+2011-0019,Pride of Gall Hill,Curtis Odle,45,,normal,RSSSF
+2011-0019,Youth Milan,Norman Forde,12,,normal,RSSSF
+2011-0019,Youth Milan,Kenroy Skinner,63,,normal,RSSSF
+2011-0019,Youth Milan,Ramuel Miller,85,,normal,RSSSF
+2011-0020,St. John Sonnets,Dave Taylor,9,,normal,RSSSF
+2011-0020,Bagatelle,Aranties Lawrence,10,,normal,RSSSF
+2011-0020,Bagatelle,Imroom Ponteem,31,,normal,RSSSF
+2011-0021,Notre Dame SC,Carl Joseph,39,,normal,RSSSF
+2011-0021,Notre Dame SC,Kimoi Sealy,44,,normal,RSSSF
+2011-0021,Notre Dame SC,DeCarlo Jemmott,89,,normal,RSSSF
+2011-0021,Ellerton,Romario Watson,3,,normal,RSSSF
+2011-0022,Weymouth Wales,Anthony Forde,65,,normal,RSSSF
+2011-0023,Youth Milan,Rommel Corbin,,,normal,RSSSF
+2011-0024,Ellerton,Damien Walcott,77,,normal,RSSSF
+2011-0024,Bagatelle,John Ross Benn,24,,normal,RSSSF
+2011-0024,Bagatelle,Aranties Lawrence,56,,normal,RSSSF
+2011-0024,Bagatelle,Imroon Ponteen,90,3,normal,RSSSF
+2011-0025,Paradise (Barbados),Jamal Pinder,4,,normal,RSSSF
+2011-0025,Paradise (Barbados),Marcus Marshall,65,,normal,RSSSF
+2011-0025,Brittons Hill,Henderson Richards,60,,normal,RSSSF
+2011-0026,Pinelands,Lionel Paul,34,,normal,RSSSF
+2011-0026,Notre Dame SC,John Parris,71,,normal,RSSSF
+2011-0027,Bagatelle,Aranties Lawrence,,,normal,RSSSF
+2011-0028,Pride of Gall Hill,Andre Philips,20,,normal,RSSSF
+2011-0028,Pride of Gall Hill,Jamar Smith,29,,normal,RSSSF
+2011-0028,Pride of Gall Hill,Curtis Odle,31,,normal,RSSSF
+2011-0028,Pride of Gall Hill,Ryan Griffith,57,,normal,RSSSF
+2011-0028,Pride of Gall Hill,Jabari Chandler,60,,normal,RSSSF
+2011-0028,St. John Sonnets,Jefferson White,13,,normal,RSSSF
+2011-0029,Notre Dame SC,Maradona Lavine,74,,normal,RSSSF
+2011-0029,Brittons Hill,Walton Burrowes,30,,normal,RSSSF
+2011-0029,Brittons Hill,Walton Burrowes,92,,normal,RSSSF
+2011-0029,Brittons Hill,Jeffrey Williams,77,,normal,RSSSF
+2011-0030,Weymouth Wales,Dwayne McClean,62,,normal,RSSSF
+2011-0030,Weymouth Wales,Paul Lovell,65,,normal,RSSSF
+2011-0030,Ellerton,Corey Straker,40,,normal,RSSSF
+2011-0031,Pinelands,Peter Stoute,9,,normal,RSSSF
+2011-0031,Youth Milan,Rommel Corbin,49,,normal,RSSSF
+2011-0031,Youth Milan,Norman Forde,85,,normal,RSSSF
+2011-0031,Youth Milan,Corey Barrow,90,1,normal,RSSSF
+2011-0032,Youth Milan,Dwayne Griffith,23,,normal,RSSSF
+2011-0032,Youth Milan,Norman Forde,76,,normal,RSSSF
+2011-0033,Pride of Gall Hill,Andre Daniel,48,,normal,RSSSF
+2011-0033,Notre Dame SC,Bryan Neblett,89,,normal,RSSSF
+2011-0034,Paradise (Barbados),Armando Lashley,7,,normal,RSSSF
+2011-0034,Paradise (Barbados),Jamal Pinder,26,,normal,RSSSF
+2011-0034,Paradise (Barbados),Andre Bourne,70,,normal,RSSSF
+2011-0034,St. John Sonnets,Stefan Bowen,60,,normal,RSSSF
+2011-0035,Pinelands,Jarvis Forde,9,,normal,RSSSF
+2011-0035,Pinelands,Lionel Lovell,54,,normal,RSSSF
+2011-0036,Weymouth Wales,Paul Lovell,36,,normal,RSSSF
+2011-0036,Weymouth Wales,Paul Lovell,51,,normal,RSSSF
+2011-0036,Weymouth Wales,Dwayne Stanford,54,,normal,RSSSF
+2011-0036,Weymouth Wales,Kemar Headley,59,,normal,RSSSF
+2011-0036,Weymouth Wales,Kemar Headley,61,,normal,RSSSF
+2011-0036,Bagatelle,Imroon Ponteen,81,,normal,RSSSF
+2011-0036,Bagatelle,Aranties Lawrence,87,,normal,RSSSF
+2011-0037,Bagatelle,Imroon Ponteen,11,,normal,RSSSF
+2011-0038,St. John Sonnets,Sheldon White,81,,normal,RSSSF
+2011-0039,Notre Dame SC,Donovan Lavine,57,,normal,RSSSF
+2011-0039,Notre Dame SC,John Parris,66,,penalti,RSSSF
+2011-0039,Weymouth Wales,Kemar Headley,27,,normal,RSSSF
+2011-0040,Paradise (Barbados),Barry Skeete,2,,normal,RSSSF
+2011-0040,Paradise (Barbados),Trevor Mayers,60,,normal,RSSSF
+2011-0040,Paradise (Barbados),Karl Cole,90,1,normal,RSSSF
+2011-0041,Brittons Hill,Zakidya Samuels,83,,normal,RSSSF
+2011-0041,Brittons Hill,Walton Burrowes,87,,normal,RSSSF
+2011-0042,Ellerton,Anson Barrow,90,2,normal,RSSSF
+2011-0042,St. John Sonnets,Romario Harewood,13,,normal,RSSSF
+2011-0042,St. John Sonnets,Dave Taylor,76,,normal,RSSSF
+2011-0043,Weymouth Wales,Kemar Headley,1,,normal,RSSSF
+2011-0043,Weymouth Wales,Jabar Greene,87,,normal,RSSSF
+2011-0044,Youth Milan,Ramuel Miller,51,,normal,RSSSF
+2011-0044,Youth Milan,Ramon Greaves,79,,normal,RSSSF
+2011-0044,Notre Dame SC,Kimoi Seale,12,,normal,RSSSF
+2011-0045,Brittons Hill,Ricky Barnes,33,,normal,RSSSF
+2011-0045,Brittons Hill,Riverre Williams,39,,normal,RSSSF
+2011-0045,Bagatelle,Zaeehaeus Polius,57,,normal,RSSSF
+2011-0046,Pinelands,Peter Stoute,6,,normal,RSSSF
+2011-0046,Pinelands,Peter Stoute,46,,normal,RSSSF
+2011-0046,Pride of Gall Hill,Jabari Chandler,5,,normal,RSSSF
+2011-0047,Weymouth Wales,Ryan Grimes,45,,normal,RSSSF
+2011-0047,Pinelands,Dario Wilson,38,,normal,RSSSF
+2011-0048,Youth Milan,Dwayne Skinner,30,,normal,RSSSF
+2011-0048,Youth Milan,Kenroy Skinner,75,,normal,RSSSF
+2011-0048,Youth Milan,Antonio Griffith,79,,normal,RSSSF
+2011-0049,Pride of Gall Hill,Curtis Odle,23,,normal,RSSSF
+2011-0049,Pride of Gall Hill,Curtis Odle,34,,normal,RSSSF
+2011-0049,Pride of Gall Hill,Ryan Griffith,55,,normal,RSSSF
+2011-0049,Pride of Gall Hill,Keon Harding,73,,normal,RSSSF
+2011-0049,Pride of Gall Hill,Jabari Chandler,77,,normal,RSSSF
+2011-0049,Ellerton,Jeffrey Blackman,79,,normal,RSSSF
+2011-0050,St. John Sonnets,Romario Harewood,70,,normal,RSSSF
+2011-0050,Brittons Hill,Walton Burrowes,30,,normal,RSSSF
+2011-0050,Brittons Hill,Walton Burrowes,87,,normal,RSSSF
+2011-0051,Notre Dame SC,David Forde,90,,normal,RSSSF
+2011-0051,Bagatelle,Zaeechaeus Polius,37,,normal,RSSSF
+2011-0053,Brittons Hill,Riverre Williams,52,,normal,RSSSF
+2011-0053,Brittons Hill,Riverre Williams,68,,normal,RSSSF
+2011-0054,Paradise (Barbados),Marcus Marshall,19,,normal,RSSSF
+2011-0054,Paradise (Barbados),Marcus Marshall,80,,normal,RSSSF
+2011-0054,Notre Dame SC,Diquan Adamson,22,,normal,RSSSF
+2011-0054,Notre Dame SC,David Forde,79,,normal,RSSSF
+2011-0055,Ellerton,Corey Straker,39,,normal,RSSSF
+2011-0056,Pinelands,Randy Burrowes,8,,normal,RSSSF
+2011-0056,Pinelands,Lionel Paul,90,,normal,RSSSF
+2011-0056,Bagatelle,Nicholas Wilfred,54,,normal,RSSSF
+2011-0057,Notre Dame SC,Carl Joseph,40,,normal,RSSSF
+2011-0057,Notre Dame SC,Decarlo Jemmott,41,,normal,RSSSF
+2011-0057,Notre Dame SC,John Parris,43,,normal,RSSSF
+2011-0057,Notre Dame SC,Maradona Lavine,82,,normal,RSSSF
+2011-0057,Notre Dame SC,Maradona Lavine,86,,normal,RSSSF
+2011-0058,Paradise (Barbados),Marcus Marshall,22,,normal,RSSSF
+2011-0058,Paradise (Barbados),Marcus Marshall,56,,normal,RSSSF
+2011-0058,Paradise (Barbados),Kadeem Latham,82,,normal,RSSSF
+2011-0058,Paradise (Barbados),Mark Cox,90,,normal,RSSSF
+2011-0059,Pride of Gall Hill,Curtis Odle,8,,normal,RSSSF
+2011-0059,Pride of Gall Hill,Curtis Odle,83,,normal,RSSSF
+2011-0059,Pride of Gall Hill,Ryan Griffith,47,,normal,RSSSF
+2011-0059,Pride of Gall Hill,Jamar Chandler,52,,normal,RSSSF
+2011-0059,Pride of Gall Hill,Jamal Hall,76,,normal,RSSSF
+2011-0060,Pinelands,Prince Cooke,82,,normal,RSSSF
+2011-0061,Weymouth Wales,Dwayne McClean,20,,normal,RSSSF
+2011-0061,Youth Milan,Jamar Watson,38,,normal,RSSSF
+2011-0061,Youth Milan,Ramuel Miller,63,,normal,RSSSF
+2011-0063,Pride of Gall Hill,Curtis Odle,52,,penalti,RSSSF
+2011-0064,Brittons Hill,Edwin Brereton,14,,normal,RSSSF
+2011-0064,Brittons Hill,Walton Burrowes,48,,normal,RSSSF
+2011-0065,Bagatelle,Caddius Louie,41,,normal,RSSSF
+2011-0065,St. John Sonnets,Jefferson White,3,,normal,RSSSF
+2011-0065,St. John Sonnets,Jefferson White,55,,normal,RSSSF
+2011-0065,St. John Sonnets,Stefan Bowen,87,,normal,RSSSF
+2011-0066,Notre Dame SC,Donovan Lavine,16,,normal,RSSSF
+2011-0066,Notre Dame SC,John Parris,45,2,normal,RSSSF
+2011-0066,Notre Dame SC,Carl Joseph,47,,normal,RSSSF
+2011-0066,Notre Dame SC,Maradona Lavine,52,,normal,RSSSF
+2011-0066,Notre Dame SC,Maradona Lavine,56,,normal,RSSSF
+2011-0066,Notre Dame SC,Rudy Grosvenor,54,,normal,RSSSF
+2011-0067,Weymouth Wales,Dwayne McClean,37,,normal,RSSSF
+2011-0067,Weymouth Wales,Kemar Headley,65,,normal,RSSSF
+2011-0067,Weymouth Wales,Dwayne Stanford,70,,normal,RSSSF
+2011-0068,Pinelands,Damien Welch,85,,normal,RSSSF
+2011-0069,Brittons Hill,Gregory Goodridge,69,,penalti,RSSSF
+2011-0070,Bagatelle,Andre Pinder,7,,normal,RSSSF
+2011-0071,St. John Sonnets,Romario Harewood,77,,penalti,RSSSF
+2011-0071,Youth Milan,Jamar Watson,22,,normal,RSSSF
+2011-0071,Youth Milan,Norman Forde,31,,normal,RSSSF
+2011-0071,Youth Milan,Rommel Corbin,52,,normal,RSSSF
+2011-0071,Youth Milan,Kenroy Skinner,75,,normal,RSSSF
+2011-0071,Youth Milan,Michael Forde,88,,normal,RSSSF
+2011-0072,Youth Milan,Kenroy Skinner,67,,normal,RSSSF
+2011-0072,Pinelands,Damien Welch,90,,normal,RSSSF
+2011-0073,Brittons Hill,Walton Burrowes,77,,normal,RSSSF
+2011-0073,Notre Dame SC,Bryan Neblett,22,,normal,RSSSF
+2011-0073,Notre Dame SC,Decarlo Jemmott,24,,normal,RSSSF
+2011-0073,Notre Dame SC,John Parris,45,,penalti,RSSSF
+2011-0073,Notre Dame SC,Diquan Adamson,68,,normal,RSSSF
+2011-0074,St. John Sonnets,Romario Harewood,77,,normal,RSSSF
+2011-0074,Pride of Gall Hill,Jason Goodridge,57,,normal,RSSSF
+2011-0074,Pride of Gall Hill,Jason Goodridge,82,,normal,RSSSF
+2011-0075,Ellerton,Raheim Thomas,30,,normal,RSSSF
+2011-0075,Weymouth Wales,Anthony Forde,13,,normal,RSSSF
+2011-0075,Weymouth Wales,Dwayne Stanford,16,,normal,RSSSF
+2011-0076,Bagatelle,Rohan Weekes,57,,normal,RSSSF
+2011-0076,Bagatelle,Rohan Weekes,75,,normal,RSSSF
+2011-0076,Paradise (Barbados),Armando Lashley,23,,normal,RSSSF
+2011-0076,Paradise (Barbados),Armando Lashley,26,,normal,RSSSF
+2011-0076,Paradise (Barbados),Armando Lashley,81,,normal,RSSSF
+2011-0076,Paradise (Barbados),Armando Lashley,88,,normal,RSSSF
+2011-0076,Paradise (Barbados),Armando Lashley,89,,normal,RSSSF
+2011-0077,Weymouth Wales,Dwayne Standford,58,,normal,RSSSF
+2011-0077,Weymouth Wales,Dwayne Standford,82,,normal,RSSSF
+2011-0077,Weymouth Wales,Dwayne Standford,90,,normal,RSSSF
+2011-0078,Notre Dame SC,Decarlo Jemmott,2,,normal,RSSSF
+2011-0078,Notre Dame SC,Diquan Adamson,58,,normal,RSSSF
+2011-0078,Notre Dame SC,Jermaine Best,82,,normal,RSSSF
+2011-0078,Notre Dame SC,John Parris,87,,normal,RSSSF
+2011-0078,Pride of Gall Hill,Jamal Chandler,5,,normal,RSSSF
+2011-0078,Pride of Gall Hill,Jason Goodridge,8,,normal,RSSSF
+2011-0079,Youth Milan,Kenroy Skinner,62,,normal,RSSSF
+2011-0079,Youth Milan,Kenroy Skinner,77,,normal,RSSSF
+2011-0079,Youth Milan,Corey Barrow,88,,normal,RSSSF
+2011-0080,Pinelands,David Welch,44,,normal,RSSSF
+2011-0080,Pinelands,Lionel Paul,45,,normal,RSSSF
+2011-0080,Pinelands,Lionel Paul,69,,normal,RSSSF
+2011-0080,Pinelands,Peter Stoute,55,,normal,RSSSF
+2011-0080,Pinelands,Peter Stoute,72,,normal,RSSSF
+2011-0082,Weymouth Wales,Dwayne Stanford,6,,normal,RSSSF
+2011-0082,Notre Dame SC,Renaldo Gilkes,90,,normal,RSSSF
+2011-0084,Pinelands,Peter Stoute,55,,normal,RSSSF
+2011-0084,Pinelands,Peter Stoute,82,,normal,RSSSF
+2011-0084,St. John Sonnets,Sheldon White,35,,normal,RSSSF
+2011-0084,St. John Sonnets,Romario Harewood,45,,penalti,RSSSF
+2011-0085,Brittons Hill,Rivere Williams,18,,normal,RSSSF
+2011-0085,Brittons Hill,Rondelle Vaughn,90,,normal,RSSSF
+2011-0085,Ellerton,Anson Barrow,28,,normal,RSSSF
+2011-0085,Ellerton,Anson Barrow,42,,normal,RSSSF
+2011-0085,Ellerton,Anson Barrow,47,,normal,RSSSF
+2011-0087,St. John Sonnets,Sheldon White,22,,normal,RSSSF
+2011-0087,St. John Sonnets,Sheldon White,84,,normal,RSSSF
+2011-0087,St. John Sonnets,Romario Harewood,24,,penalti,RSSSF
+2011-0087,Ellerton,Chad Parris,9,,normal,RSSSF
+2011-0087,Ellerton,Jeffrey Blackman,14,,normal,RSSSF
+2011-0087,Ellerton,Raheem Thomas,75,,normal,RSSSF
+2011-0087,Ellerton,Damien Walcott,82,,normal,RSSSF
+2011-0088,Pride of Gall Hill,Curtis Odle,21,,normal,RSSSF
+2011-0088,Pride of Gall Hill,Jason Goodridge,88,,normal,RSSSF
+2011-0088,Pinelands,Damien Welch,4,,normal,RSSSF
+2011-0088,Pinelands,Damien Welch,81,,normal,RSSSF
+2011-0088,Pinelands,Jarvis Forde,44,,normal,RSSSF
+2011-0088,Pinelands,Peter Stoute,58,,normal,RSSSF
+2011-0088,Pinelands,Lionel Paul,66,,normal,RSSSF
+2011-0089,Weymouth Wales,Dwayne Standford,33,,normal,RSSSF
+2011-0089,Weymouth Wales,Dwayne McClean,87,,normal,RSSSF
+2011-0090,Bagatelle,Apoolay Cyrus,82,,normal,RSSSF
+2011-0090,Brittons Hill,Jeffrey Williams,36,,normal,RSSSF
+2011-0090,Brittons Hill,Gregory Goodridge,38,,normal,RSSSF
+2011-0090,Brittons Hill,Gregory Goodridge,70,,normal,RSSSF
+2011-0091,Notre Dame SC,John Parris,79,,penalti,RSSSF
+2011-0091,Notre Dame SC,Rudy Grosvenor,84,,normal,RSSSF
+2018-0098,Weymouth Wales,Romario Harewood,22,,penalti,RSSSF
+2018-0098,Weymouth Wales,Kemar Headley,38,,normal,RSSSF
+2018-0098,Barbados Defence Force,Rashad Jules,31,,normal,RSSSF

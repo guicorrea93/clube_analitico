@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2323 (2303 com placar); **gols:** 8229; **gols com autor:** 1008 (12%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 359 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** ef539371.
 - **Observação da competição:** Liga unificada de Bermudas (Bermuda Football Union, depois Premier Division) de 1963/64 a 2025/26, uma edição por título da lista de campeões da RSSSF (62 títulos, com o vice), e 2020/21, abandonado sem campeão. As ligas separadas de antes de 1963 (B.F.A., B.F.C., B.F.L.) ficam de fora.
 
 ## 2. Edições, fontes e regras

@@ -29,7 +29,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Antiguano | 53 (1961–2025/26) | 27 | 2328 | 1360 | 0 | 48 | 17 / 4 | sim | a73b43a4 | 19 | [atg-1](atg-1.md) |
 | Campeonato Vicentino | 19 (1961–2026) | 3 | 768 | 228 | 0 | 34 | 7 / 0 | sim | b4f244c8 | 14 | [vin-1](vin-1.md) |
 | Campeonato Granadino | 35 (1962–2025) | 10 | 1635 | 0 | 0 | 35 | 14 / 2 | não | cce1f03a | 0 | [grn-1](grn-1.md) |
-| Campeonato Bermudense | 63 (1963/64–2025/26) | 29 | 2323 | 1008 | 0 | 34 | 21 / 5 | não | — | 0 | [ber-1](ber-1.md) |
+| Campeonato Bermudense | 63 (1963/64–2025/26) | 29 | 2323 | 1008 | 0 | 34 | 21 / 5 | não | ef539371 | 0 | [ber-1](ber-1.md) |
+| Campeonato Barbadiano | 67 (1937/38–2026) | 38 | 2250 | 1752 | 0 | 51 | 19 / 1 | não | — | 0 | [brb-1](brb-1.md) |
 
 ## Pendências de todas as competições
 
@@ -144,9 +145,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **ber-1:** 1995/96, 2000/01, 2001/02 e 2007/08: tabelas que divergem dos jogos (placares da página que não fecham; empates sem placar), explicadas. 2020/21: abandonado, sem campeão.
 - **ber-1:** Identidades pela lista: PHC Zebras = Pembroke Hamilton Club; Somerset Trojans = Somerset Cricket Club; North Village Community Club = Red Devils = Rams; Boulevard Blazers = Boulevard Community Club; Devonshire Colts e Cougars separados.
 - **ber-1:** As ligas separadas de antes de 1963 (B.F.A., B.F.C., B.F.L.) ficam para depois, como competições próprias (as páginas já estão em data/coleta/ber-1/rsssf/). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-ber-1/).
+- **brb-1:** Até 1997 quase só o campeão (1950, 1951, 1952, 1961, 1964, 1966 e 1967 com jogos ou a tabela da página); 1998 a 2002 e 2004 com parte dos jogos. Fonte que resolveria: a BFA (Barbados Football Association) ou o Barbados Advocate / Nation da época (a RSSSF usa o Advocate).
+- **brb-1:** 2019: um jogo a mais na página (Weymouth Wales x Empire, 07/05), explicado. 2020: abandonado, sem campeão.
+- **brb-1:** Identidades: Weymouth Wales = New South Wales = Pan-Am Wales (como a RSSSF conta); BDF = Barbados Defence Force; a seleção sub-21 jogou em 2001 e 2002 ("Barbados U-21").
+- **brb-1:** Fora a liga da Challenge Cup de antes de 1937. A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-brb-1/).
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Barbados (`brb-1`); depois Montserrat... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Montserrat (`msr-1`); depois Belize... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).

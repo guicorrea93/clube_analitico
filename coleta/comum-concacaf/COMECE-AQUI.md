@@ -66,7 +66,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `atg-1` Antiguano | 53 (1961–2025/26, os 52 títulos da lista + 2019/20 abandonado) | 2.328 | 48 | a73b43a4 (16/12) | não |
 | `vin-1` Vicentino | 19 (1961–2026, os 17 títulos da lista + 2007/08 e 2020/21 abandonados) | 768 | 34 | b4f244c8 (16/12) | não |
 | `grn-1` Granadino | 35 (1962–2025, os 30 títulos da lista + 5 sem campeão) | 1.635 | 35 | cce1f03a (22/12) | não |
-| `ber-1` Bermudense | 63 (1963/64–2025/26, liga unificada: os 62 títulos + 2020/21 abandonado) | 2.323 | 34 | sem commit (22/12, espera o ok) | não |
+| `ber-1` Bermudense | 63 (1963/64–2025/26, liga unificada: os 62 títulos + 2020/21 abandonado) | 2.323 | 34 | ef539371 (22/12) | não |
+| `brb-1` Barbadiano | 67 (1937/38–2026, os 66 títulos da lista + 2020 abandonado) | 2.250 | 51 | sem commit (22/12, espera o ok) | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -110,8 +111,8 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 21 | Antígua e Barbuda (164) | `atg-1` | no GitHub a73b43a4 (16/12) |
 | 22 | São Vicente e Granadinas (165) | `vin-1` | no GitHub b4f244c8 (16/12) |
 | 23 | Granada (168) | `grn-1` | no GitHub cce1f03a (22/12) |
-| 24 | Bermudas (171) | `ber-1` | pronto, sem commit (22/12; espera o ok do Guilherme) |
-| 25 | Barbados (174) | `brb-1` | |
+| 24 | Bermudas (171) | `ber-1` | no GitHub ef539371 (22/12) |
+| 25 | Barbados (174) | `brb-1` | pronto, sem commit (22/12; espera o ok do Guilherme) |
 | 26 | Montserrat (175) | `msr-1` | |
 | 27 | Belize (181) | `blz-1` | |
 | 28 | Aruba (183) | `aru-1` | |
@@ -170,8 +171,11 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    edições sem campeão com página; fora a GFA Club Championship de 2020 e 2026, em andamento), no GitHub cce1f03a (22/12). Recado de fim de
    coleta no fim de `docs/coleta/pedidos-concacaf.md`.
    **Bermudas (`ber-1`):** pronta em 22/12 (escopo A: a liga unificada, 1963/64 a 2025/26, 62 títulos e 2020/21 abandonado;
-   as ligas separadas de antes de 1963 ficam para depois), sem commit. Recado de fim de coleta no fim de
-   `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Barbados (`brb-1`)**, com o escopo antes.
+   as ligas separadas de antes de 1963 ficam para depois), no GitHub ef539371 (22/12). Recado de fim de coleta no fim de
+   `docs/coleta/pedidos-concacaf.md`.
+   **Barbados (`brb-1`):** pronta em 22/12 (escopo A aprovado nesse dia: os 66 títulos da lista da RSSSF, 1937/38 a 2026, e
+   2020 abandonado; fora a liga da Challenge Cup de antes de 1937), sem commit. Recado de fim de coleta no fim de
+   `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Montserrat (`msr-1`)**, com o escopo antes.
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -582,6 +586,11 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   Real Iberia inclui o Iberia FBC; La Habana FC (1916) = "La Habana"/"Habana" dos anos 1960 (como a RSSSF conta). 2 pontos
   por vitória até 1998; 1999/00 a 2002/03 com os pênaltis nos empates (3-2-1-0). Homônimos com o país: Olimpia SC,
   Deportivo Español, Cerro, Racing e Azucareros (Cuba).
+- **Barbados (22/12, opção A, escolhida pelo Guilherme):** os 66 títulos da lista da RSSSF (`barbchamp.html`, 1937/38 a 2026)
+  e 2020, abandonado sem campeão. Até 1997 quase só o campeão (1950, 1951, 1952, 1961, 1964, 1966 e 1967 com jogos ou a tabela);
+  de cada página só a 1ª divisão (fora copas, divisões de baixo e o Super 8); fora a liga da Challenge Cup de antes de 1937.
+  Weymouth Wales = New South Wales = Pan-Am Wales (a RSSSF); a seleção sub-21 jogou em 2001 e 2002. Homônimos com o país:
+  Benfica, Paradise, Empire, Everton, Rangers, Cosmos e Carlton (Barbados).
 - **Bermudas (opção A, escolhida pelo Guilherme; coleta em 22/12):** a liga unificada (Bermuda Football Union de 1963/64,
   depois Premier Division) até 2025/26, uma edição por título da lista da RSSSF (`bermchamp.html`, 62 títulos com o vice), e
   2020/21, abandonado sem campeão. 1977/78 a 1994/95 só o campeão e o vice; jogos e tabelas das páginas de 1963/64 a 1976/77

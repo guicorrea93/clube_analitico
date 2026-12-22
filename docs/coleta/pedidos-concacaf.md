@@ -1421,3 +1421,34 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    2000/01); os 32 que ficam são esperados (edições só com a tabela ou só com o campeão e o vice).
 8. **Próxima competição:** Barbados (`brb-1`), com o escopo antes. As ligas antigas de Bermudas ficam na lista do que falta
    (fase 4).
+
+## Recado de fim de coleta — brb-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Barbadiano (`brb-1`), 67 edições: os 66 títulos da lista de campeões da RSSSF
+   (`barbchamp.html`), de 1937/38 a 2026, e 2020, abandonado sem campeão. 2.250 jogos, 51 clubes, 7.662 gols (1.752 com
+   autor), sem cartões. Fonte: RSSSF (a ESPN não cobre a liga; o ogol só para os escudos, em `data/cache/ogol-brb-1/`).
+   Campeão batendo com a lista em todas as edições; as tabelas de 2003 em diante fecham com os jogos, menos 2019 (explicado).
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Barbadiano (brb-1), 67 edições`).
+3. **Teste de carga:** `brb-1: 67 edições, 2250 jogos, 51 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/brb-1/pacote/`;
+   - **país novo: Barbados (`BRB`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos: 29 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 33 edições sem jogos (até 1997 só o campeão, menos 1950, 1951, 1952, 1961, 1964, 1966 e 1967) e 13 com parte dos
+     jogos; 2 pontos por vitória nas tabelas antigas; 2020 sem campeão; 2003, 2018 e 2019 com zonas e mata-mata.
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme): os 66 títulos e 2020; de cada página só a 1ª divisão
+   (fora copas, divisões de baixo, o Super 8 e as repescagens); fora a liga da Challenge Cup de antes de 1937 (na lista das
+   copas). Identidades: Weymouth Wales = New South Wales = Pan-Am Wales (como a RSSSF conta); nomes sem o patrocinador
+   (Bayer Pride = Pride of Gall Hill, Budg-Buy = Brittons Hill, CBC Benfica, Spice Paradise...); BDF = Barbados Defence
+   Force; Ivy Rovers separado do Benfica (os dois de Ivy); a seleção sub-21 do país jogou em 2001 e 2002 ("Barbados
+   U-21"). Homônimos com o país: Benfica, Paradise, Empire, Everton, Rangers, Cosmos e Carlton (Barbados).
+6. **O que não deu para coletar:** os jogos de 1937/38 a 1997 (menos parte de 1950 a 1952) e parte de 1998 a 2002 e 2004;
+   hora, estádio e cartões. Fonte que resolveria: a BFA ou o Barbados Advocate / Nation da época.
+7. **Onde a revisão deve olhar primeiro:** 2004 (os "Inferred Results", sem data nem mando certo, e os dois jogos com
+   "Ellerton (or Eden Stars?)"); 2019 (Weymouth Wales x Empire a mais na página); "College" (1966) = Harrison College;
+   Rovers (1937/38, Kensington) separado do Pickwick Rovers. Varreduras do revisor (`varredura.py` e `datas_repetidas.py`,
+   numa cópia do banco): 52 achados; 9 viraram consertos (as datas de 2000 e 2004); os 43 que ficam são esperados (edições
+   só com o campeão; 2001 sem tabela; 3º lugar no dia da final em 2003 e 2018).
+8. **Próxima competição:** Montserrat (`msr-1`), com o escopo antes.

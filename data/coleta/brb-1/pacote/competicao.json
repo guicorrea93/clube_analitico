@@ -1,0 +1,16 @@
+{
+ "slug": "brb-1",
+ "nome": "Campeonato Barbadiano",
+ "nome_curto": "Barbadiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "BRB",
+ "pais_nome": "Barbados",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Barbadiano",
+ "menu_painel": "Barbados · 1ª divisão",
+ "do_painel": "do Campeonato Barbadiano",
+ "o_painel": "o Campeonato Barbadiano",
+ "observacao": "1ª divisão de Barbados (Premier League / Premier Division) de 1937/38 a 2026, uma edição por título da lista de campeões da RSSSF (66 títulos), e 2020, abandonado sem campeão. Até 1997 quase só o campeão; de 1998 em diante os jogos das páginas da RSSSF."
+}

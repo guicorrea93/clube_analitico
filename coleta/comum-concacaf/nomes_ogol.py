@@ -67,6 +67,8 @@ APELIDOS = {
               "Pigotts Bullets": "Bullets", "Urlings Golden Stars": "Urlings"},
     "grn-1": {"Boca Juniors St. Patrick": "Boca Juniors", "QPR Grenada": "Queens Park Rangers", "St. Johns": "St. John's Sports"},
     "ber-1": {"Paget Lions CC": "Paget Lions", "Wanderers Bermuda": "BAA Wanderers"},   # 2018/19: o BAA Wanderers
+    "brb-1": {"Empire Club": "Empire", "Kick Start FC": "Kickstart Rush", "Pinelands United": "Pinelands",
+              "Porey Springs United": "Porey Springs", "S. Johns Sonnets": "St John Sonnets", "St. Andrews Lions": "St. Andrew Lions"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 
