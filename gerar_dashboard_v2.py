@@ -1168,19 +1168,42 @@ body{background-image:repeating-linear-gradient(90deg,transparent 0 90px,rgba(25
 .comp-painel{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-start;justify-content:center;padding:6vh 16px;background:rgba(2,8,5,.72)}
 .comp-painel[hidden]{display:none}
 body.sem-rolar{overflow:hidden}
-.cpn-caixa{width:min(860px,100%);max-height:84vh;display:flex;flex-direction:column;background:#0c1d14;border:1px solid #2e4d39;border-radius:16px;
+.cpn-caixa{width:min(1140px,100%);height:min(86vh,760px);display:flex;flex-direction:column;background:#0c1d14;border:1px solid #2e4d39;border-radius:16px;
   box-shadow:0 24px 60px rgba(0,0,0,.55);overflow:hidden;color:#eafff2}
 .cpn-topo{display:flex;gap:10px;padding:14px;border-bottom:1px solid #2e4d39}
 .cpn-topo input{flex:1;font:inherit;font-size:14px;color:#eafff2;background:rgba(5,11,8,.7);border:1px solid #2e4d39;border-radius:10px;padding:10px 12px}
 .cpn-topo input:focus{outline:none;border-color:var(--accent)}
 .cpn-fechar{font:inherit;font-weight:900;color:#9bb6a7;background:transparent;border:1px solid #2e4d39;border-radius:10px;padding:0 14px;cursor:pointer}
-.cpn-corpo{display:grid;grid-template-columns:240px 1fr;min-height:0;flex:1}
-.cpn-paises{overflow-y:auto;padding:10px;border-right:1px solid #2e4d39}
-.cpn-cont{font-size:10.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#6f8f7d;margin:10px 8px 6px}
-.cpn-cont:first-child{margin-top:2px}
+.cpn-corpo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);min-height:0;flex:1}
+/* o mapa do seletor: mundo > continente > país > estado */
+.cpn-lado-mapa{position:relative;display:flex;flex-direction:column;min-width:0;min-height:0;background:#08150e;border-right:1px solid #2e4d39}
+.cpn-trilha{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 14px;font-size:13px;color:#9bb6a7;border-bottom:1px solid #1d3527}
+.cpn-trilha button{font:inherit;font-weight:800;color:#32d57f;background:none;border:0;padding:2px 0;cursor:pointer}
+.cpn-trilha button:hover{text-decoration:underline}
+.cpn-trilha b{font-weight:900;color:#eafff2}
+.cpn-trilha span{color:#4d6b5a}
+.cpn-mapa{position:relative;display:flex;flex:1;min-height:0}
+.cpn-svg{display:block;width:100%;height:100%}
+.cpn-svg path,.cpn-svg circle{fill:#1a2c22;stroke:#08150e;stroke-width:.7px;vector-effect:non-scaling-stroke;transition:fill .15s,opacity .25s}
+.cpn-svg .tem{fill:#2f7a52;cursor:pointer}
+.cpn-svg .tem:hover,.cpn-svg.nv-mundo .realce.tem{fill:#1ecb74}
+.cpn-svg.nv-mundo [data-c]:not([data-c=""]){cursor:pointer}
+.cpn-svg.nv-mundo .realce{fill:#24513a}
+.cpn-svg .fora{opacity:.4}
+.cpn-svg .sel,.cpn-svg .sel:hover{fill:#fbbf24}
+.cpn-svg circle{stroke:#eafff2;stroke-width:1px}
+.cpn-svg .cm-uf{display:none}
+.cpn-svg.com-uf .cm-uf{display:inline}
+.cpn-svg .cm-uf path{fill:#1d3a2a;stroke:#08150e;stroke-width:1px}
+.cpn-svg .cm-uf path.tem{fill:#2f7a52}
+.cpn-svg .cm-uf path.tem:hover{fill:#1ecb74}
+.cpn-svg .cm-uf path.sel{fill:#fbbf24}
+.cpn-mapa-dica{position:absolute;z-index:2;pointer-events:none;font-size:12.5px;font-weight:800;color:#eafff2;white-space:nowrap;
+  background:#0c1d14;border:1px solid #2e4d39;border-radius:8px;padding:5px 9px;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.cpn-carregando{margin:auto;padding:40px 16px;text-align:center;color:#9bb6a7}
 .cpn-pais{display:flex;align-items:center;gap:10px;width:100%;font:inherit;font-size:13.5px;font-weight:700;color:#cfe4d6;background:transparent;
   border:0;border-radius:9px;padding:8px;cursor:pointer;text-align:left}
-.cpn-pais span{flex:1}
+.cpn-pais>span:not(.cpn-band){flex:1}
 .cpn-pais small{font-size:11px;color:#6f8f7d}
 .cpn-pais:hover{background:rgba(30,203,116,.08)}
 .cpn-pais.ativo{background:rgba(30,203,116,.14);color:#32d57f}
@@ -1198,10 +1221,9 @@ body.sem-rolar{overflow:hidden}
 @media (max-width:700px){
   .comp-painel{padding:0}
   .cpn-caixa{max-height:100vh;height:100%;border-radius:0}
-  .cpn-corpo{grid-template-columns:1fr;grid-template-rows:auto 1fr}
-  .cpn-paises{display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;border-right:0;border-bottom:1px solid #2e4d39;padding:10px}
-  .cpn-cont{display:none}
-  .cpn-pais{width:auto;flex:none;white-space:nowrap;border:1px solid #2e4d39;border-radius:999px;padding:6px 10px}
+  .cpn-corpo{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}
+  .cpn-lado-mapa{border-right:0;border-bottom:1px solid #2e4d39}
+  .cpn-mapa{flex:none;height:34vh}
   .comp-band{width:48px;height:33px}
   .comp-cab{gap:12px}
 }
@@ -2762,46 +2784,190 @@ escolha(document.getElementById('cpj-sel'));
 escolha(document.getElementById('cl-sel'), { busca: 'Buscar clube', icone: o => ESCUDOS[o.text] ? '<img class="esc-ico" alt="" src="' + ESCUDOS[o.text] + '">' : '' });
 escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
 // ---- competição: trocar recarrega a página com ?c= (mesma aba e sub-aba)
-// painel de competições: países por continente à esquerda; as competições do país à direita (Ligas, Copas, Estaduais); busca
+// painel de competições: o mapa (mundo > continente > país > estado do Brasil) à esquerda e, à direita, as opções do nível
+// aberto (continentes, países, competições); busca por nome no topo. O mapa (mapa.js) só carrega quando a janela abre.
 (() => {
   const btn = document.getElementById('comp-btn'), painel = document.getElementById('comp-painel');
-  const busca = document.getElementById('comp-busca'), lPaises = document.getElementById('comp-paises'), lista = document.getElementById('comp-lista');
+  const busca = document.getElementById('comp-busca'), lista = document.getElementById('comp-lista');
+  const trilha = document.getElementById('comp-trilha'), caixaMapa = document.getElementById('comp-mapa'), dica = document.getElementById('comp-mapa-dica');
   const atual = COMPS.find(c => c.s === COMP);
   const band = c => c.band ? '<img class="cpn-band" alt="" src="' + c.band + '">' : '<span class="cpn-band vazio"></span>';
   btn.innerHTML = band(atual) + '<span class="cb-txt"><b>' + esc(atual.curto) + '</b><small>' + esc(atual.pn) + '</small></span><i class="esc-seta">▾</i>';
   const paises = [...new Map(COMPS.map(c => [c.pais, c])).values()];   // na ordem do seletor (Brasil primeiro)
-  const conts = [...new Set(paises.map(c => c.cont))];
-  let pais = atual.pais;
+  const conts = [...new Set(paises.map(c => c.cont))], comDados = new Set(paises.map(p => p.pais));
+  const ufDe = c => c.pais === 'BRA' && c.grupo === 'Estaduais' ? c.s.split('-')[1].toUpperCase() : '';
+  const confDe = nome => Object.keys(CONT_NOME).find(k => CONT_NOME[k] === nome) || '';
+  const contDe = p => (paises.find(x => x.pais === p) || {}).cont;
+  const doPais = p => COMPS.filter(c => c.pais === p);
+  const conta = (n, um, varios) => n + ' ' + (n === 1 ? um : varios);
+  const UF_NOME = {}, nomeUf = u => UF_NOME[u] || u;
+  const unidadeDoPais = {};   // código do banco -> unidade do mapa (GER e GDR -> Alemanha; CZE e TCH -> Tchéquia)
+  const codsDe = p => unidadeDoPais[p] ? unidadeDoPais[p].f.filter(f => comDados.has(f)) : [p];
+  let nivel = 'pais', cont = atual.cont, pais = atual.pais, uf = '';   // nivel: mundo, cont, pais ou uf
   const ir = s => { try { localStorage.setItem('v2-comp', s); } catch (e) {}
     location.href = location.pathname + '?c=' + s + '#' + location.hash.slice(1).split('/').slice(0, 2).join('/'); };
   const item = (c, comPais) => '<button type="button" class="cpn-comp' + (c.s === COMP ? ' ativo' : '') + '" data-s="' + c.s + '">' +
     (comPais ? band(c) : '') + '<span><b>' + esc(comPais ? c.curto + ' · ' + c.pn : c.curto) + '</b><small>' + esc(c.nome) + ' · ' + esc(c.per) + '</small></span></button>';
-  const norm = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  function desenhar() {
+  const opcao = (dado, txt, n, ini) => '<button type="button" class="cpn-pais" ' + dado + '>' + (ini || '') + '<span>' + esc(txt) + '</span><small>' + n + '</small></button>';
+  const norm = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  function desenharLista() {
     const q = norm(busca.value.trim());
-    lPaises.innerHTML = conts.map(ct => '<div class="cpn-cont">' + esc(ct) + '</div>' + paises.filter(p => p.cont === ct).map(p =>
-      '<button type="button" class="cpn-pais' + (p.pais === pais && !q ? ' ativo' : '') + '" data-p="' + p.pais + '">' + band(p) + '<span>' + esc(p.pn) +
-      '</span><small>' + COMPS.filter(c => c.pais === p.pais).length + '</small></button>').join('')).join('');
     if (q) {   // busca: todas as competições cujo nome, rótulo ou país têm o texto
       const achadas = COMPS.filter(c => norm(c.nome + ' ' + c.curto + ' ' + c.pn).includes(q));
       lista.innerHTML = achadas.length ? achadas.map(c => item(c, true)).join('') : '<p class="cpn-nada">Nenhuma competição com esse nome.</p>';
       return;
     }
-    const ORDEM = ['Ligas', 'Copas', 'Estaduais'], doPais = COMPS.filter(c => c.pais === pais);
-    const grupos = [...new Set(doPais.map(c => c.grupo))].sort((a, b) => (ORDEM.indexOf(a) + 1 || 9) - (ORDEM.indexOf(b) + 1 || 9));
-    lista.innerHTML = '<div class="cpn-titulo">' + band(doPais[0]) + esc(doPais[0].pn) + '</div>' +
-      grupos.map(g => '<div class="cpn-grupo">' + esc(g) + '</div>' + doPais.filter(c => c.grupo === g).map(c => item(c, false)).join('')).join('');
+    if (nivel === 'mundo') {
+      lista.innerHTML = '<div class="cpn-titulo">Escolha um continente</div>' + conts.map(ct =>
+        opcao('data-cont="' + esc(ct) + '"', ct, conta(paises.filter(p => p.cont === ct).length, 'país', 'países'))).join('');
+      return;
+    }
+    if (nivel === 'cont') {
+      lista.innerHTML = '<div class="cpn-titulo">' + esc(cont) + '</div>' + paises.filter(p => p.cont === cont).map(p =>
+        opcao('data-p="' + p.pais + '"', p.pn, doPais(p.pais).length, band(p))).join('');
+      return;
+    }
+    const cods = codsDe(pais), todas = cods.flatMap(doPais), mostrar = nivel === 'uf' ? todas.filter(c => ufDe(c) === uf) : todas;
+    const ORDEM = ['Ligas', 'Copas', 'Estaduais'];
+    const grupos = [...new Set(mostrar.map(c => c.grupo))].sort((a, b) => (ORDEM.indexOf(a) + 1 || 9) - (ORDEM.indexOf(b) + 1 || 9));
+    lista.innerHTML = '<div class="cpn-titulo">' + band(doPais(pais)[0]) + esc(nivel === 'uf' ? nomeUf(uf) : doPais(pais)[0].pn) + '</div>' +
+      grupos.map(g => {
+        const cs = mostrar.filter(c => c.grupo === g);
+        if (g === 'Estaduais' && nivel === 'pais') {   // Brasil: os estaduais pelo estado (no mapa ou nesta lista)
+          const ufs = [...new Set(cs.map(ufDe))].sort((a, b) => nomeUf(a).localeCompare(nomeUf(b)));
+          return '<div class="cpn-grupo">Estaduais · escolha o estado</div>' + ufs.map(u => opcao('data-uf="' + u + '"', nomeUf(u), cs.filter(c => ufDe(c) === u).length)).join('');
+        }
+        return '<div class="cpn-grupo">' + esc(g) + '</div>' + cs.map(c => item(c, cods.length > 1)).join('');
+      }).join('');
   }
-  const abrir = () => { pais = atual.pais; busca.value = ''; desenhar(); painel.hidden = false; document.body.classList.add('sem-rolar');
-    if (matchMedia('(min-width:901px)').matches) busca.focus(); };
+  function desenharTrilha() {
+    const partes = [['mundo', 'Mundo']];
+    if (nivel !== 'mundo') partes.push(['cont', cont]);
+    if (nivel === 'pais' || nivel === 'uf') partes.push(['pais', doPais(pais)[0].pn]);
+    if (nivel === 'uf') partes.push(['uf', nomeUf(uf)]);
+    trilha.innerHTML = partes.map(([n, t], i) => i < partes.length - 1
+      ? '<button type="button" data-nivel="' + n + '">' + esc(t) + '</button><span aria-hidden="true">›</span>' : '<b>' + esc(t) + '</b>').join('');
+  }
+  // ---- o mapa ----
+  let svg = null, porId = {}, vbAtual = null, anima = 0, carregando = false, realcado = '';
+  function montarMapa() {
+    const M = window.MAPA;
+    if (!M || svg) return;
+    M.uf.forEach(u => { UF_NOME[u.id] = u.n; });
+    const ufsCom = new Set(COMPS.map(ufDe).filter(Boolean)), pontos = [];
+    let h = '<svg class="cpn-svg" preserveAspectRatio="xMidYMid meet" viewBox="' + M.vb.join(' ') + '" role="img" aria-label="Mapa das competições"><g>';
+    const area = b => (b[2] - b[0]) * (b[3] - b[1]);
+    M.mundo.forEach(u => {   // a unidade de cada país é a maior (Portugal, não a Madeira)
+      u.cod = u.f.find(f => comDados.has(f)) || '';
+      u.f.forEach(f => { if (comDados.has(f) && (!unidadeDoPais[f] || area(u.bp) > area(unidadeDoPais[f].bp))) unidadeDoPais[f] = u; });
+    });
+    M.mundo.forEach(u => {
+      h += '<path d="' + u.d + '" data-u="' + u.id + '" data-c="' + (u.c || '') + '"' + (u.cod ? ' class="tem"' : '') + '/>';
+      if (u.cod && unidadeDoPais[u.cod] === u && area(u.bp) < 8) pontos.push(u);   // ilha pequena: bolinha para dar para clicar
+    });
+    h += '</g><g class="cm-uf">' + M.uf.map(u => '<path d="' + u.d + '" data-uf="' + u.id + '"' + (ufsCom.has(u.id) ? ' class="tem"' : '') + '/>').join('') + '</g><g>' +
+      pontos.map(u => '<circle cx="' + u.p[0] + '" cy="' + u.p[1] + '" r="3" data-u="' + u.id + '" data-c="' + u.c + '" class="tem"/>').join('') + '</g></svg>';
+    caixaMapa.innerHTML = h;
+    svg = caixaMapa.querySelector('svg');
+    porId = Object.fromEntries(M.mundo.map(u => [u.id, u]));
+    svg.addEventListener('click', ev => {
+      const e = ev.target.closest('[data-u],[data-uf]');
+      if (!e) return;
+      if (e.dataset.uf) { if (e.classList.contains('tem')) { nivel = 'uf'; uf = e.dataset.uf; mudou(); } return; }
+      const u = porId[e.dataset.u];
+      if (nivel === 'mundo') { if (conts.includes(CONT_NOME[u.c])) { nivel = 'cont'; cont = CONT_NOME[u.c]; mudou(); } return; }
+      if (!u.cod) return;
+      pais = u.cod; cont = contDe(u.cod); uf = ''; nivel = 'pais'; mudou();
+    });
+    svg.addEventListener('pointermove', ev => {
+      const e = ev.target.closest('[data-u],[data-uf]');
+      const conf = e && nivel === 'mundo' && e.dataset.u ? porId[e.dataset.u].c || '' : '';
+      if (conf !== realcado) { realcado = conf; svg.querySelectorAll('[data-c]').forEach(x => x.classList.toggle('realce', !!conf && x.dataset.c === conf)); }
+      if (!e || ev.pointerType === 'touch') { dica.hidden = true; return; }
+      let txt;
+      if (e.dataset.uf) {
+        const n = COMPS.filter(c => ufDe(c) === e.dataset.uf).length;
+        txt = nomeUf(e.dataset.uf) + ' · ' + (n ? conta(n, 'competição', 'competições') : 'em breve');
+      } else if (nivel === 'mundo') {
+        const ct = CONT_NOME[conf];
+        txt = conts.includes(ct) ? ct + ' · ' + conta(paises.filter(p => p.cont === ct).length, 'país', 'países') : porId[e.dataset.u].n;
+      } else {
+        const u = porId[e.dataset.u], n = u.cod ? codsDe(u.cod).flatMap(doPais).length : 0;
+        txt = u.n + ' · ' + (n ? conta(n, 'competição', 'competições') : 'em breve');
+      }
+      dica.textContent = txt; dica.hidden = false;
+      const r = dica.parentNode.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
+      dica.style.left = Math.max(6, Math.min(x + 14, r.width - dica.offsetWidth - 6)) + 'px';
+      dica.style.top = (y + 18 + dica.offsetHeight > r.height ? y - dica.offsetHeight - 10 : y + 18) + 'px';
+    });
+    svg.addEventListener('pointerleave', () => { dica.hidden = true; realcado = ''; svg.querySelectorAll('.realce').forEach(x => x.classList.remove('realce')); });
+    pintar(); vbAtual = null; zoom(false);
+  }
+  function pintar() {
+    if (!svg) return;
+    const conf = confDe(cont), sel = nivel === 'mundo' ? null : unidadeDoPais[pais];
+    svg.classList.toggle('nv-mundo', nivel === 'mundo');
+    svg.querySelectorAll('[data-u]').forEach(e => {
+      e.classList.toggle('fora', nivel !== 'mundo' && e.dataset.c !== conf);
+      e.classList.toggle('sel', (nivel === 'pais' || nivel === 'uf') && !!sel && e.dataset.u === sel.id);
+    });
+    svg.classList.toggle('com-uf', (nivel === 'pais' || nivel === 'uf') && pais === 'BRA');
+    svg.querySelectorAll('[data-uf]').forEach(e => e.classList.toggle('sel', nivel === 'uf' && e.dataset.uf === uf));
+  }
+  function alvo() {   // caixa (x, y, largura, altura) que o mapa mostra no nível aberto, na proporção da área do mapa
+    const M = window.MAPA, prop = svg.clientWidth / Math.max(svg.clientHeight, 1) || 1.6;
+    const u = nivel === 'pais' || nivel === 'uf' ? unidadeDoPais[pais] : null;
+    let b, folga;
+    if (nivel === 'mundo' || (!u && nivel !== 'cont' && !confDe(cont))) { b = [M.vb[0], M.vb[1], M.vb[0] + M.vb[2], M.vb[1] + M.vb[3]]; folga = 0; }
+    else if (!u) { const c = M.cont[confDe(cont)] || M.vb; b = [c[0], c[1], c[0] + c[2], c[1] + c[3]]; folga = 0.02; }
+    else { b = u.bp || u.b; folga = u.id === 'BRA' ? 0.06 : 0.9; }
+    let w = Math.max(b[2] - b[0], 12), h = Math.max(b[3] - b[1], 8);
+    if (w / h > prop) h = w / prop; else w = h * prop;
+    w *= 1 + 2 * folga; h *= 1 + 2 * folga;
+    return [(b[0] + b[2]) / 2 - w / 2, (b[1] + b[3]) / 2 - h / 2, w, h];
+  }
+  function zoom(animar = true) {
+    if (!svg || !svg.clientWidth) return;
+    const fim = alvo(), ini = vbAtual || fim, t0 = performance.now();
+    const dur = animar && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 450 : 0;
+    cancelAnimationFrame(anima);
+    const passo = agora => {
+      const k = dur ? Math.min(1, (agora - t0) / dur) : 1, e = 1 - Math.pow(1 - k, 3);
+      vbAtual = ini.map((v, i) => v + (fim[i] - v) * e);
+      svg.setAttribute('viewBox', vbAtual.join(' '));
+      const r = 5 * vbAtual[2] / svg.clientWidth;   // bolinhas com 5 px na tela em qualquer zoom
+      svg.querySelectorAll('circle').forEach(c => c.setAttribute('r', r));
+      if (k < 1) anima = requestAnimationFrame(passo);
+    };
+    anima = requestAnimationFrame(passo);
+  }
+  function mudou() { busca.value = ''; desenharTrilha(); desenharLista(); pintar(); zoom(); }
+  const abrir = () => {
+    pais = atual.pais; cont = atual.cont; uf = ufDe(atual); nivel = uf ? 'uf' : 'pais';
+    busca.value = ''; desenharTrilha(); desenharLista(); painel.hidden = false; document.body.classList.add('sem-rolar');
+    if (window.MAPA) { montarMapa(); pintar(); vbAtual = null; zoom(false); }
+    else if (!carregando) {
+      carregando = true;
+      const s = document.createElement('script');
+      s.src = 'mapa.js?v=' + VERSAO;
+      s.onload = () => { montarMapa(); desenharTrilha(); desenharLista(); };
+      s.onerror = () => { caixaMapa.innerHTML = '<p class="cpn-carregando">Não deu para carregar o mapa. A lista ao lado tem tudo.</p>'; };
+      document.head.appendChild(s);
+    }
+    if (matchMedia('(min-width:901px)').matches) busca.focus();
+  };
   const fechar = () => { painel.hidden = true; document.body.classList.remove('sem-rolar'); };
   btn.addEventListener('click', abrir);
   painel.addEventListener('click', ev => {
     if (ev.target === painel || ev.target.closest('.cpn-fechar')) return fechar();
-    const p = ev.target.closest('.cpn-pais'); if (p) { pais = p.dataset.p; busca.value = ''; desenhar(); return; }
+    const n = ev.target.closest('[data-nivel]'); if (n) { nivel = n.dataset.nivel; if (nivel !== 'uf') uf = ''; return mudou(); }
+    const ct = ev.target.closest('.cpn-pais[data-cont]'); if (ct) { nivel = 'cont'; cont = ct.dataset.cont; return mudou(); }
+    const p = ev.target.closest('.cpn-pais[data-p]'); if (p) { pais = p.dataset.p; cont = contDe(pais); uf = ''; nivel = 'pais'; return mudou(); }
+    const u = ev.target.closest('.cpn-pais[data-uf]'); if (u) { uf = u.dataset.uf; nivel = 'uf'; return mudou(); }
     const c = ev.target.closest('.cpn-comp'); if (c) { if (c.dataset.s === COMP) fechar(); else ir(c.dataset.s); }
   });
-  busca.addEventListener('input', desenhar);
+  busca.addEventListener('input', desenharLista);
+  addEventListener('resize', () => { if (!painel.hidden) zoom(false); });
   document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !painel.hidden) fechar(); });
 })();
 // ---- abas (barra lateral) e sub-abas (História): guardadas no endereço (#historia/podio, #clube...) ----
@@ -3002,11 +3168,13 @@ def main() -> None:
         '<div id="comp-painel" class="comp-painel" hidden role="dialog" aria-label="Escolher competição"><div class="cpn-caixa">'
         '<div class="cpn-topo"><input id="comp-busca" type="search" placeholder="Buscar competição ou país" aria-label="Buscar competição ou país">'
         '<button type="button" class="cpn-fechar" aria-label="Fechar">✕</button></div>'
-        '<div class="cpn-corpo"><nav class="cpn-paises" id="comp-paises" aria-label="Países"></nav><div class="cpn-lista" id="comp-lista"></div></div></div></div>'
+        '<div class="cpn-corpo"><div class="cpn-lado-mapa"><nav class="cpn-trilha" id="comp-trilha" aria-label="Onde você está"></nav>'
+        '<div class="cpn-mapa" id="comp-mapa"><p class="cpn-carregando">Carregando o mapa…</p></div><div class="cpn-mapa-dica" id="comp-mapa-dica" hidden></div></div>'
+        '<div class="cpn-lista" id="comp-lista"></div></div></div></div>'
         f"<script>const CORES = {json.dumps({**cores_auto(todos_clubes), **{k: list(v) for k, v in CORES.items()}}, ensure_ascii=False)};\n"
         f"const ESCUDOS = {json.dumps(escudos(todos_clubes))};\n"
         f"const COMPS = {json.dumps(comps, ensure_ascii=False)};\n"
-        f"const VERSAO = '{versao}';\n{ESCOLHA}</script>"
+        f"const VERSAO = '{versao}';\nconst CONT_NOME = {json.dumps(CONTINENTE, ensure_ascii=False)};\n{ESCOLHA}</script>"
         f"<script>{SELECAO}{JS}</script>"
         "</body></html>"
     )

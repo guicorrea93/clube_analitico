@@ -779,3 +779,11 @@ iguais às da recarga da manhã.
   0 com erro; varredura igual; datas repetidas: só entram 11 linhas do bra-pb-1 (liga nova). Sem commit.
 - Esperando: chn-1 (eaf5088a, parte 1), só quando a revisão liberar.
 - Guilherme (16/12): pur-1 na LIBERADAS (1ª revisão feita, 0 altos); 112 competições; sem bandeira de Porto Rico no acervo; 18 escudos. testar_telas 292 telas, 0 com erro.
+
+## Agente 1 (22/12/2026): seletor com mapa-múndi
+
+- Pedido do Guilherme: o seletor de competições vira um mapa (mundo > continente > país > estado do Brasil). Continente =
+  confederação, como a lista de antes. Países sem campeonato no site ficam em cinza ("em breve"). Contornos: Natural Earth
+  5.1.2 (map units 1:50m) e malha das UFs do IBGE, projetados uma vez por futebol/montar_mapa.py em painel/mapa.js
+  (327 KB, carregado só quando a janela abre). GER+GDR no contorno da Alemanha, CZE+TCH no da Tchéquia; ilhas pequenas
+  como bolinha. testar_telas 292 telas, 0 com erro.
