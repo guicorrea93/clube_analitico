@@ -1,65 +1,81 @@
 clube,regiao,cidade,pais,nomes_fonte
+Al-Adala,Baghdad,Baghdad,IRQ,rsssf:Al-Adala (Baghdad):2006-2007
 Al-Adhamiya,Baghdad,Baghdad,IRQ,rsssf:Al-Adhamiya:1980
 Al-Amarah,Maysan,Amarah,IRQ,rsssf:Al-Amarah:1993-1994
 Al-Bahri,Basra,Basra,IRQ,ogol:Al Bahri SC:2018|rsssf:Al-Bahri (Basra):1979-2018|rsssf:Al-Bahri:1986-1990|rsssf:Bahri (Basra):1989
 Al-Dawr Al-Ahli,Baghdad,Baghdad,IRQ,
-Al-Difaa Al-Jawi,Baghdad,Baghdad,IRQ,rsssf:Al-Difaa Al-Jawi:1999|rsssf:Al-Difa'a Al-Jawiya:2001-2002
-Al-Diwaniya,Al-Qadisiyyah,Diwaniya,IRQ,ogol:Al Diwaniya SC:2018-2022|rsssf:Diwaniya:1992-2001|rsssf:Al-Diwaniya (Diwaniya):2017-2022
+Al-Difaa Al-Jawi,Baghdad,Baghdad,IRQ,rsssf:Al-Difaa Al-Jawi:1999-2000|rsssf:Al-Difa'a Al-Jawiya:2001-2002|rsssf:Al-Estiqlal (Baghdad):2003-2004
+Al-Diwaniya,Al-Qadisiyyah,Diwaniya,IRQ,ogol:Al Diwaniya SC:2018-2022|rsssf:Diwaniya:1992-2001|rsssf:Al-Diwaniya (Diwaniya):2009-2022
+Al-Etisalat,Baghdad,Baghdad,IRQ,rsssf:Bareed:2007-2008|rsssf:Al-Itesalat (Baghdad):2009
+Al-Furat,Dhi Qar,Suq al-Shuyukh,IRQ,rsssf:Furat:2006-2007
 Al-Gharraf,Dhi Qar,Al-Gharraf,IRQ,ogol:Al Gharraf:2025|rsssf:Al-Gharraf (Dhi Qar):2025
+Al-Hasanain,Baghdad,Baghdad,IRQ,rsssf:Al-Hassanin (Baghdad):2009-2010
 Al-Hilla,Babil,Hilla,IRQ,rsssf:Al-Hilla:1975-1976|rsssf:Hilla (Hilla):1977
-Al-Hudood,Baghdad,Baghdad,IRQ,ogol:Al-Hedod SC:2018-2024|rsssf:Al-Hudod (Baghdad):2011-2024
+Al-Hindiya,Karbala,Hindiya,IRQ,rsssf:Al-Hindiya (Karbala):2009-2010
+Al-Hudood,Baghdad,Baghdad,IRQ,ogol:Al-Hedod SC:2018-2024|rsssf:Al-Hudod:2008|rsssf:Al-Hudod (Baghdad):2009-2024
 Al-Hussein,Baghdad,Baghdad,IRQ,ogol:Al Hussein SC:2018|rsssf:Al-Hussain (Baghdad):2016-2018
 Al-Ittihad de Basra,Basra,Basra,IRQ,rsssf:Al-Ittihad:1976-1981|rsssf:Al-Ittihad (Basra):1977
-Al-Jaish,Baghdad,Baghdad,IRQ,rsssf:Al-Jaish:1974-2002|rsssf:Al-Jaish (Baghdad):1977-1985|rsssf:Jaish (Baghdad):1989
-Al-Kadhimiya,Baghdad,Baghdad,IRQ,rsssf:Al-Kadhimiya:1996-1999|rsssf:Khadimiya:2001
-Al-Kahrabaa,Baghdad,Baghdad,IRQ,ogol:Al-Kahrabaa:2018-2025|rsssf:Kahrabaa (Baghdad):2011-2025
+Al-Jaish,Baghdad,Baghdad,IRQ,rsssf:Al-Jaish:1974-2002|rsssf:Al-Jaish (Baghdad):1977-2010|rsssf:Jaish (Baghdad):1989
+Al-Jamahir,Karbala,Karbala,IRQ,
+Al-Kadhimiya,Baghdad,Baghdad,IRQ,rsssf:Al-Kadhimiya:1996-1999|rsssf:Khadimiya:2001|rsssf:Al-Khadimiya (Baghdad):2004-2005
+Al-Kahrabaa,Baghdad,Baghdad,IRQ,ogol:Al-Kahrabaa:2018-2025|rsssf:Kahrabaa (Baghdad):2004-2025
 Al-Karkh,Baghdad,Baghdad,IRQ,ogol:Al-Karkh:2018-2025|rsssf:Al-Karkh:1990-2002|rsssf:Al-Karkh (Baghdad):1991-2025
 Al-Karma,Al Anbar,Al-Karmah,IRQ,ogol:Al-Karma:2024-2025|rsssf:Al-Karmah:2024-2025
 Al-Khutoot,Baghdad,Baghdad,IRQ,rsssf:Al-Khutoot (Baghdad):1991|rsssf:Al-Khutoot:1992-1993
-Al-Kut,Wasit,Kut,IRQ,rsssf:Al-Kut:1991-1999
-Al-Minaa,Basra,Basra,IRQ,ogol:Al-Minaa:2018-2025|rsssf:Al-Minaa:1975-1999|rsssf:Al-Minaa (Basra):1977-1991|rsssf:Al-Mina'a:2001-2002|rsssf:Al-Mina'a (Basra):2011-2025
-Al-Mosul,Nineveh,Mosul,IRQ,ogol:Al Mosul:2025|rsssf:Mosul:1982-2025|rsssf:Mosul (Mosul):1985
+Al-Kufa,Najaf,Kufa,IRQ,rsssf:Kufa:2007-2008|rsssf:Kufa (Kufa):2009
+Al-Kut,Wasit,Kut,IRQ,rsssf:Al-Kut:1991-2000|rsssf:Kut (Kut):2004-2005
+Al-Minaa,Basra,Basra,IRQ,ogol:Al-Minaa:2018-2025|rsssf:Al-Minaa:1975-2000|rsssf:Al-Minaa (Basra):1977-1991|rsssf:Al-Mina'a:2001-2002|rsssf:Al-Mina'a (Basra):2003-2025
+Al-Mosul,Nineveh,Mosul,IRQ,ogol:Al Mosul:2025|rsssf:Mosul:1982-2025|rsssf:Mosul (Mosul):1985-2010
 Al-Muwasalat,Baghdad,Baghdad,IRQ,rsssf:Al-Muwasalat:1974
-Al-Naft,Baghdad,Baghdad,IRQ,ogol:Al-Naft:2018-2025|rsssf:Al-Naft (Baghdad):1985-1991|rsssf:Al-Naft:1986-1999|rsssf:Naft (Baghdad):1989|rsssf:Al-Nafat:2001-2002|rsssf:Al-Nafit (Baghdad):2011-2025
-Al-Najaf,Najaf,Najaf,IRQ,ogol:Al-Najaf:2018-2025|rsssf:Najaf:1987-1999|rsssf:Najaf (Najaf):1989|rsssf:Al-Najaf:1991-2002|rsssf:Al-Najaf (Najaf):2011-2025
+Al-Naft,Baghdad,Baghdad,IRQ,ogol:Al-Naft:2018-2025|rsssf:Al-Naft (Baghdad):1985-1991|rsssf:Al-Naft:1986-2000|rsssf:Naft (Baghdad):1989|rsssf:Al-Nafat:2001-2002|rsssf:Al-Nafat (Baghdad):2003|rsssf:Al-Nafit (Baghdad):2004-2025
+Al-Najaf,Najaf,Najaf,IRQ,ogol:Al-Najaf:2018-2025|rsssf:Najaf:1987-2000|rsssf:Najaf (Najaf):1989|rsssf:Al-Najaf:1991-2002|rsssf:Al-Najaf (Najaf):2003-2025
 Al-Naqil,Baghdad,Baghdad,IRQ,rsssf:Al-Naqil:1974
-Al-Nasiriya,Dhi Qar,Nasiriyah,IRQ,rsssf:Nasiriya:1992-1999|rsssf:Nassriya:2001-2002
+Al-Nasiriya,Dhi Qar,Nasiriyah,IRQ,rsssf:Nasiriya:1992-1999|rsssf:Nassriya:2001-2002|rsssf:Al-Nassriya (Nassriya):2003-2010
+Al-Numaniya,Wasit,Numaniyah,IRQ,
 Al-Qasim,Babil,Al-Qasim,IRQ,ogol:Al-Qasim:2020-2025|rsssf:Al-Qasim (Al-Qasim):2019-2025
-Al-Quwa Al-Jawiya,Baghdad,Baghdad,IRQ,ogol:Al-Quwa Al-Jawiya:2018-2025|rsssf:Al-Tayaran:1974-1987|rsssf:Al-Tayaran (Baghdad):1977-1985|rsssf:Tayaran (Baghdad):1989|rsssf:Al-Quwa Al-Jawiya:1990-2002|rsssf:Al-Quwa Al-Jawiya (Baghdad):1991-2025
+Al-Quwa Al-Jawiya,Baghdad,Baghdad,IRQ,ogol:Al-Quwa Al-Jawiya:2018-2025|rsssf:Al-Tayaran:1974-1988|rsssf:Al-Tayaran (Baghdad):1977-1985|rsssf:Tayaran (Baghdad):1989|rsssf:Al-Quwa Al-Jawiya:1990-2002|rsssf:Al-Quwa Al-Jawiya (Baghdad):1991-2025
 Al-Rafidain,Baghdad,Baghdad,IRQ,rsssf:Al-Rafidain:1974
-Al-Ramadi,Al Anbar,Ramadi,IRQ,rsssf:Al-Ramadi:1992-2001
-Al-Rasheed,Baghdad,Baghdad,IRQ,rsssf:Al-Rasheed:1984-1987|rsssf:Al-Rasheed (Baghdad):1985|rsssf:Rasheed (Baghdad):1989
+Al-Ramadi,Al Anbar,Ramadi,IRQ,rsssf:Al-Nasr:1988|rsssf:Al-Ramadi:1992-2001|rsssf:Ramadi (Ramadi):2004-2010
+Al-Rasheed,Baghdad,Baghdad,IRQ,rsssf:Al-Rasheed:1984-1988|rsssf:Al-Rasheed (Baghdad):1985|rsssf:Rasheed (Baghdad):1989
 Al-Salam,Baghdad,Baghdad,IRQ,rsssf:Al-Salam (Baghdad):1991
-Al-Samawa,Al-Muthanna,Samawa,IRQ,ogol:Samawa:2018|ogol:Al Simawa:2020|rsssf:Samawa:1974-1999|rsssf:Al-Samawa:2001-2002|rsssf:Samawa (Samawa):2016-2020
+Al-Samawa,Al-Muthanna,Samawa,IRQ,ogol:Samawa:2018|ogol:Al Simawa:2020|rsssf:Samawa:1974-2000|rsssf:Al-Samawa:2001-2002|rsssf:Samawa (Samawa):2003-2020
 Al-Shabab de Baghdad,Baghdad,Baghdad,IRQ,rsssf:Al-Shabab:1978-1993|rsssf:Al-Shabab (Baghdad):1979-1991|rsssf:Shabab (Baghdad):1989
-Al-Shirqat,Saladin,Shirqat,IRQ,rsssf:Al-Sharqat (Sharqat):2011
+Al-Shatra,Dhi Qar,Shatrah,IRQ,rsssf:Shatra (Dhi Qar):2005-2007
+Al-Shirqat,Saladin,Shirqat,IRQ,rsssf:Al-Sharqat (Sharqat):2009-2011
 Al-Shorta,Baghdad,Baghdad,IRQ,ogol:Al-Shorta Bagdad:2018-2025|rsssf:Al-Shurta:1974-2002|rsssf:Al-Shurta (Baghdad):1977-2025|rsssf:Quwat Al-Emen Al-D.:1983|rsssf:Shurta (Baghdad):1989
-Al-Sinaa,Baghdad,Baghdad,IRQ,ogol:Al-Sinaa:2021-2022|rsssf:Al-Sinaa:1974-1997|rsssf:Al-Sinaa (Baghdad):1977-1991|rsssf:Sinaa (Baghdad):1989|rsssf:Al-Sina'a:2001-2002|rsssf:Al-Sina'a (Baghdad):2011-2022
+Al-Shuala,Baghdad,Baghdad,IRQ,rsssf:Al-Shula (Baghdad):2004-2007
+Al-Sinaa,Baghdad,Baghdad,IRQ,ogol:Al-Sinaa:2021-2022|rsssf:Al-Sinaa:1974-1997|rsssf:Al-Sinaa (Baghdad):1977-1991|rsssf:Sinaa (Baghdad):1989|rsssf:Al-Sina'a:2001-2002|rsssf:Al-Sina'a (Baghdad):2003-2022
 Al-Sinaat Al-Kahrabaiya,Baghdad,Baghdad,IRQ,ogol:Al-Sinaat Al-Kahrabaiya:2018-2020|rsssf:Al-Sina'at Al-Kahrab. (Baghdad):2017-2020
-Al-Sulaikh,Baghdad,Baghdad,IRQ,rsssf:Al-Sulaikh (Baghdad):1985-1991|rsssf:Silaikh (Baghdad):1989|rsssf:Al-Sulaikh:1990-1998
+Al-Sulaikh,Baghdad,Baghdad,IRQ,rsssf:Al-Sulaikh (Baghdad):1985-1991|rsssf:Al-Sulaikh:1988-1998|rsssf:Silaikh (Baghdad):1989|rsssf:Siliakh:2005
 Al-Taji,Baghdad,Taji,IRQ,rsssf:Al-Taji (Taji):2011
 Al-Talaba,Baghdad,Baghdad,IRQ,ogol:Al-Talaba:2018-2025|rsssf:Al-Jami'a:1975-1976|rsssf:Al-Jami'a (Baghdad):1977|rsssf:Al-Talaba:1978-2002|rsssf:Al-Talaba (Baghdad):1979-2025|rsssf:Talaba (Baghdad):1989
 Al-Thawra,Kirkuk,Kirkuk,IRQ,rsssf:Al-Thawra (Kirkuk):1977|rsssf:Al-Thawra:1978
 Al-Tijara,Baghdad,Baghdad,IRQ,rsssf:Al-Iktisad:1975-1976|rsssf:Al-Iktisad (Bagdad):1977|rsssf:Al-Tijara:1978-1990|rsssf:Al-Tijara (Baghdad):1979-1991
 Al-Umal,Baghdad,Baghdad,IRQ,rsssf:Al-Umal:1992-1994
-Al-Zawraa,Baghdad,Baghdad,IRQ,ogol:Al-Zawra´a:2018-2025|rsssf:Al-Zawraa:1975-1999|rsssf:Al-Zawraa (Baghdad):1977-1991|rsssf:Zawraa (Baghdad):1989|rsssf:Zawra'a:2001-2002|rsssf:Al-Zawra'a (Baghdad):2011-2025
-Amanat Baghdad,Baghdad,Baghdad,IRQ,ogol:Al Amana:2018|ogol:Amanat Baghdad:2020-2025|rsssf:Al-Baladiyat:1974-1976|rsssf:Al-Amana (Baghdad):1977-1991|rsssf:Al-Amana:1978-1984|rsssf:Nadi Baghdad Al-Riyadhi:2011-2025
-Babil,Babil,Hilla,IRQ,rsssf:Babil:1974-1994|rsssf:Babil (Hilla):1977
-Basra,Basra,Basra,IRQ,rsssf:Basra:2002
-Diyala,Diyala,Baqubah,IRQ,ogol:Diyala:2024-2025|rsssf:Diyala:1975-1999|rsssf:Diyala (Baquba):2024-2025
-Duhok,Duhok,Duhok,IRQ,ogol:Duhok:2022-2025|rsssf:Duhok:1998-2002|rsssf:Duhok (Duhok):2011-2025
-Erbil,Erbil,Erbil,IRQ,ogol:Erbil:2018-2025|rsssf:Arbil:1987-2002|rsssf:Arbeel (Arbeel):1989|rsssf:Arbil (Arbil):2011-2025
+Al-Zawraa,Baghdad,Baghdad,IRQ,ogol:Al-Zawra´a:2018-2025|rsssf:Al-Zawraa:1975-2000|rsssf:Al-Zawraa (Baghdad):1977-1991|rsssf:Zawraa (Baghdad):1989|rsssf:Zawra'a:2001-2002|rsssf:Al-Zawra'a (Baghdad):2003-2025
+Amanat Baghdad,Baghdad,Baghdad,IRQ,ogol:Al Amana:2018|ogol:Amanat Baghdad:2020-2025|rsssf:Al-Baladiyat:1974-1976|rsssf:Al-Amana (Baghdad):1977-1991|rsssf:Al-Amana:1978-1984|rsssf:Amana:2005-2008|rsssf:Nadi Baghdad Al-Riyadhi:2009-2025
+Ararat de Erbil,Erbil,Erbil,IRQ,rsssf:Ararat:2005
+Babil,Babil,Hilla,IRQ,rsssf:Babil:1974-2004|rsssf:Babil (Hilla):1977
+Balad,Saladin,Balad,IRQ,rsssf:Balad (Balad):2004
+Basra,Basra,Basra,IRQ,rsssf:Basra:2002|rsssf:Basra (Basra):2003-2004
+Diyala,Diyala,Baqubah,IRQ,ogol:Diyala:2024-2025|rsssf:Diyala:1975-1999|rsssf:Diyala (Diyala):2003-2008|rsssf:Diyala (Baquba):2009-2025
+Duhok,Duhok,Duhok,IRQ,ogol:Duhok:2022-2025|rsssf:Duhok:1998-2002|rsssf:Duhok (Duhok):2003-2025
+Erbil,Erbil,Erbil,IRQ,ogol:Erbil:2018-2025|rsssf:Arbil:1987-2002|rsssf:Arbeel (Arbeel):1989|rsssf:Arbil (Arbil):2003-2025
 Haifa,Baghdad,Baghdad,IRQ,rsssf:Al-Haifa:1999
 Iraq U-19,Baghdad,Baghdad,IRQ,rsssf:Iraq U-19:1990
-Karbalaa,Karbala,Karbala,IRQ,ogol:Karbalaa:2022-2024|rsssf:Karbala:1992-1999|rsssf:Karbala (Karbala):2011-2024
-Kirkuk,Kirkuk,Kirkuk,IRQ,rsssf:Wahid Huzairan:1983-1984|rsssf:Wahid Huzairan (Kirkuk):1985|rsssf:Kirkuk:1992-2002|rsssf:Kirkuk (Kirkuk):2011-2012
-Masafi Al-Wasat,Baghdad,Baghdad,IRQ,rsssf:Al-Masafi (Baghdad):2011-2013
-Maysan,Maysan,Amarah,IRQ,rsssf:Maysan:1997-1999
-Naft Al-Basra,Basra,Basra,IRQ,ogol:Naft Al-Basra SC:2018-2024|rsssf:Nafit Al-Janob (Basra):2012-2024
-Naft Al-Wasat,Najaf,Najaf,IRQ,ogol:Naft Al-Wassat SC:2018-2023|rsssf:Nafit Al-Wasat (Najaf):2016-2023
-Naft Maysan,Maysan,Amarah,IRQ,ogol:Naft Maysan:2018-2025|rsssf:Nafit Maysan (Amara):2013-2025
+Karbalaa,Karbala,Karbala,IRQ,ogol:Karbalaa:2022-2024|rsssf:Karbala:1992-2000|rsssf:Karbala (Karbala):2003-2024
+Kirkuk,Kirkuk,Kirkuk,IRQ,rsssf:Wahid Huzairan:1983-1988|rsssf:Wahid Huzairan (Kirkuk):1985|rsssf:Kirkuk:1992-2002|rsssf:Kirkuk (Kirkuk):2003-2012
+Masafi Al-Janoob,Basra,Basra,IRQ,rsssf:Masafi Al-Janob (Basra):2009
+Masafi Al-Wasat,Baghdad,Baghdad,IRQ,rsssf:Al-Masafi (Baghdad):2009-2014
+Maysan,Maysan,Amarah,IRQ,rsssf:Maysan:1997-1999|rsssf:Maysan (Umara):2004-2008|rsssf:Maysan (Amara):2009
+Naft Al-Basra,Basra,Basra,IRQ,ogol:Naft Al-Basra SC:2018-2024|rsssf:Nafit Al-Janob (Basra):2004-2024
+Naft Al-Wasat,Najaf,Najaf,IRQ,ogol:Naft Al-Wassat SC:2018-2023|rsssf:Nafit Al-Wasat (Najaf):2014-2023
+Naft Maysan,Maysan,Amarah,IRQ,ogol:Naft Maysan:2018-2025|rsssf:Nafit Maysan (Amara):2009-2025
 Newroz,Sulaymaniyah,Sulaymaniyah,IRQ,ogol:Newroz:2021-2025|rsssf:Newroz SC (Sulimaniya):2021-2025
-Salahaddin,Saladin,Tikrit,IRQ,rsssf:Salahaddin (Tikrit):1977-1991|rsssf:Salahaddin:1978-1999
-Samarra,Saladin,Samarra,IRQ,ogol:Samarra:2021|rsssf:Samaraa (Samaraa):1989|rsssf:Samarra:1990-1999|rsssf:Samara'a:2001-2002|rsssf:Samara'a (Samara'a):2021
-Sulaymaniya,Sulaymaniyah,Sulaymaniyah,IRQ,rsssf:Sulaymaniya:1992|rsssf:Sulimaniya (Sulimaniya):2012
-Zakho,Duhok,Zakho,IRQ,ogol:Zakho SC:2020-2025|rsssf:Zakho:2002|rsssf:Zakho (Zakho):2011-2025
+Peshmerga Sulaymaniya,Sulaymaniyah,Sulaymaniyah,IRQ,rsssf:Peshmerga (Sulimaniya):2010
+Pires,Duhok,Duhok,IRQ,rsssf:Pires (Duhok):2003-2009|rsssf:Dasinia (Duhok):2004
+Salahaddin,Saladin,Tikrit,IRQ,rsssf:Salahaddin (Tikrit):1977-1991|rsssf:Salahaddin:1978-1999|rsssf:Salah-Al-Deen (Tikrit):2003-2009
+Samarra,Saladin,Samarra,IRQ,ogol:Samarra:2021|rsssf:Samaraa (Samaraa):1989|rsssf:Samarra:1990-2000|rsssf:Samara'a:2001-2002|rsssf:Samara'a (Samara'a):2003-2021
+Sirwan,Sulaymaniyah,Sulaymaniyah,IRQ,rsssf:Sirwan (Sulimaniya):2004-2007
+Sulaymaniya,Sulaymaniyah,Sulaymaniyah,IRQ,rsssf:Sulaymaniya:1992|rsssf:Sulimaniya (Sulimaniya):2003-2012
+Zakho,Duhok,Zakho,IRQ,ogol:Zakho SC:2020-2025|rsssf:Zakho:2002|rsssf:Zakho (Duhok):2003-2007|rsssf:Zakho (Zakho):2009-2025

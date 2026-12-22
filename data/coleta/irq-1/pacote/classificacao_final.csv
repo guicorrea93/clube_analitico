@@ -180,6 +180,35 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987/88,14,Al-Mosul,30,4,12,14,18,34,20,,,RSSSF (com o campeão da lista em cima),
 1987/88,15,Erbil,30,6,8,16,25,45,20,,,RSSSF (com o campeão da lista em cima),
 1987/88,16,Al-Najaf,30,2,9,19,15,47,13,,,RSSSF (com o campeão da lista em cima),
+1988/89,1,Al-Rasheed,24,16,4,4,44,16,42,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+1988/89,2,Al-Talaba,24,14,3,7,39,25,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+1988/89,3,Al-Quwa Al-Jawiya,24,15,4,5,50,31,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+1988/89,4,Al-Zawraa,24,18,3,3,49,24,47,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+1988/89,5,Al-Bahri,4,1,1,2,5,7,3,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase final, 3º no grupo"
+1988/89,6,Erbil,4,1,1,2,2,6,3,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase final, 3º no grupo"
+1988/89,7,Al-Najaf,4,1,1,2,3,9,3,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase final, 4º no grupo"
+1988/89,8,Al-Minaa,4,1,0,3,4,6,2,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase final, 4º no grupo"
+1988/89,9,Al-Ramadi,4,0,1,3,1,8,1,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase final, 5º no grupo"
+1988/89,10,Kirkuk,4,0,1,3,1,8,1,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase final, 5º no grupo"
+1988/89,11,Al-Shorta,20,9,5,6,17,16,21,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase regional, 5º no grupo"
+1988/89,12,Al-Jaish,20,8,6,6,29,26,20,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase regional, 6º no grupo"
+1988/89,13,Al-Shabab de Baghdad,20,5,4,11,19,28,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase regional, 7º no grupo"
+1988/89,14,Al-Sulaikh,20,2,7,11,16,28,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase regional, 8º no grupo"
+1988/89,15,Al-Sinaa,20,5,4,11,12,23,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase regional, 9º no grupo"
+1988/89,16,Al-Naft,20,5,5,10,18,30,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase regional, 10º no grupo"
+1988/89,17,Al-Tijara,20,3,2,15,21,39,7,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase regional, 11º no grupo"
+1988/89,18,Al-Mosul,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Norte; a RSSSF não tem os resultados)
+1988/89,19,Salahaddin,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Norte; a RSSSF não tem os resultados)
+1988/89,20,Duhok,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Norte; a RSSSF não tem os resultados)
+1988/89,21,Sulaymaniya,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Norte; a RSSSF não tem os resultados)
+1988/89,22,Diyala,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Centro; a RSSSF não tem os resultados)
+1988/89,23,Al-Jamahir,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Centro; a RSSSF não tem os resultados)
+1988/89,24,Babil,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Centro; a RSSSF não tem os resultados)
+1988/89,25,Al-Diwaniya,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Centro; a RSSSF não tem os resultados)
+1988/89,26,Al-Nasiriya,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Sul; a RSSSF não tem os resultados)
+1988/89,27,Al-Samawa,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Sul; a RSSSF não tem os resultados)
+1988/89,28,Al-Amarah,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Sul; a RSSSF não tem os resultados)
+1988/89,29,Al-Numaniya,,,,,,,,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase regional (Grupo Sul; a RSSSF não tem os resultados)
 1989/90,1,Al-Quwa Al-Jawiya,26,17,8,1,41,8,42,,campeao,RSSSF (com o campeão da lista em cima),
 1989/90,2,Al-Rasheed,26,14,10,2,44,16,38,,,RSSSF (com o campeão da lista em cima),
 1989/90,3,Al-Shorta,26,15,6,5,31,13,36,,,RSSSF (com o campeão da lista em cima),
@@ -391,6 +420,22 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999/00,24,Maysan,50,8,14,28,34,83,38,,,RSSSF (com o campeão da lista em cima),
 1999/00,25,Kirkuk,50,6,12,32,39,93,30,,,RSSSF (com o campeão da lista em cima),
 1999/00,26,Haifa,50,3,9,38,27,114,18,,,RSSSF (com o campeão da lista em cima),
+2000/01,1,Al-Zawraa,30,23,1,6,80,24,70,,campeao,RSSSF (com o campeão da lista em cima),
+2000/01,2,Al-Quwa Al-Jawiya,30,18,8,4,53,24,62,,,RSSSF (com o campeão da lista em cima),
+2000/01,3,Al-Shorta,30,19,3,8,60,26,60,,,RSSSF (com o campeão da lista em cima),
+2000/01,4,Al-Talaba,30,17,9,4,43,22,60,,,RSSSF (com o campeão da lista em cima),
+2000/01,5,Duhok,30,16,7,7,44,24,55,,,RSSSF (com o campeão da lista em cima),
+2000/01,6,Al-Najaf,30,15,7,8,31,16,52,,,RSSSF (com o campeão da lista em cima),
+2000/01,7,Al-Karkh,30,14,8,8,48,33,50,,,RSSSF (com o campeão da lista em cima),
+2000/01,8,Al-Difaa Al-Jawi,30,13,9,8,33,29,48,,,RSSSF (com o campeão da lista em cima),
+2000/01,9,Al-Minaa,30,10,10,10,24,26,40,,,RSSSF (com o campeão da lista em cima),
+2000/01,10,Samarra,30,10,6,14,34,50,36,,,RSSSF (com o campeão da lista em cima),
+2000/01,11,Al-Naft,30,8,10,12,31,40,34,,,RSSSF (com o campeão da lista em cima),
+2000/01,12,Erbil,30,6,11,13,24,46,29,,,RSSSF (com o campeão da lista em cima),
+2000/01,13,Al-Samawa,30,6,8,16,26,37,26,,,RSSSF (com o campeão da lista em cima),
+2000/01,14,Al-Ramadi,30,6,4,20,31,67,22,,,RSSSF (com o campeão da lista em cima),
+2000/01,15,Al-Kut,30,3,3,24,18,56,12,,rebaixado,RSSSF (com o campeão da lista em cima),
+2000/01,16,Karbalaa,30,3,2,25,16,76,11,,rebaixado,RSSSF (com o campeão da lista em cima),
 2001/02,1,Al-Talaba,38,29,4,5,89,18,91,,campeao,RSSSF (com o campeão da lista em cima),
 2001/02,2,Al-Quwa Al-Jawiya,38,26,7,5,86,29,85,,,RSSSF (com o campeão da lista em cima),
 2001/02,3,Al-Shorta,38,24,8,6,87,37,80,,,RSSSF (com o campeão da lista em cima),
@@ -431,6 +476,237 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002/03,18,Al-Samawa,27,5,7,15,22,52,22,,,RSSSF,
 2002/03,19,Basra,28,3,6,19,15,46,15,,,RSSSF,
 2002/03,20,Kirkuk,27,2,9,16,14,48,15,,,RSSSF,
+2003/04,1,Erbil,10,6,3,1,19,8,21,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 1º no grupo"
+2003/04,2,Al-Quwa Al-Jawiya,6,6,0,0,13,0,18,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 1º no grupo"
+2003/04,3,Al-Najaf,7,6,0,1,13,4,18,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 1º no grupo"
+2003/04,4,Al-Naft,6,3,2,1,3,2,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 1º no grupo"
+2003/04,5,Karbalaa,9,5,2,2,12,7,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 2º no grupo"
+2003/04,6,Al-Shorta,6,5,1,0,19,4,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 2º no grupo"
+2003/04,7,Al-Mosul,8,5,1,2,13,8,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 2º no grupo"
+2003/04,8,Al-Jaish,7,3,1,3,11,11,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 2º no grupo"
+2003/04,9,Zakho,10,4,3,3,11,9,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
+2003/04,10,Al-Samawa,9,4,3,2,12,11,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
+2003/04,11,Al-Karkh,8,4,1,3,12,11,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
+2003/04,12,Al-Talaba,2,2,0,0,5,1,6,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
+2003/04,13,Kirkuk,10,4,3,3,8,10,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2003/04,14,Al-Minaa,7,3,2,2,3,4,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2003/04,15,Al-Difaa Al-Jawi,8,3,1,4,11,15,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2003/04,16,Samarra,5,1,3,1,5,5,6,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2003/04,17,Duhok,7,4,0,3,10,6,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2003/04,18,Diyala,9,2,0,7,7,21,6,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2003/04,19,Al-Sinaa,8,1,2,5,9,15,5,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2003/04,20,Al-Nasiriya,8,1,0,7,8,15,3,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2003/04,21,Sulaymaniya,9,2,0,7,6,17,6,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2003/04,22,Salahaddin,9,1,1,7,5,16,4,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2003/04,23,Al-Zawraa,2,1,0,1,3,2,3,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2003/04,24,Basra,8,0,3,5,6,13,3,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2003/04,25,Pires,8,0,2,6,5,14,2,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2004/05,1,Al-Quwa Al-Jawiya,20,11,7,2,26,9,40,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+2004/05,2,Al-Minaa,18,12,2,4,30,9,38,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+2004/05,3,Al-Talaba,20,10,6,4,29,13,36,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+2004/05,4,Al-Zawraa,20,14,6,0,52,11,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+2004/05,5,Erbil,20,9,6,5,32,23,33,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
+2004/05,6,Al-Najaf,20,13,6,1,37,8,45,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
+2004/05,7,Al-Naft,20,9,7,4,27,17,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
+2004/05,8,Karbalaa,20,9,5,6,30,27,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
+2004/05,9,Duhok,20,9,6,5,25,16,33,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+2004/05,10,Al-Karkh,20,8,4,8,22,17,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+2004/05,11,Al-Shorta,18,7,3,8,26,19,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+2004/05,12,Al-Kut,18,8,2,8,20,28,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+2004/05,13,Al-Kahrabaa,16,8,2,6,35,17,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2004/05,14,Al-Sinaa,16,7,3,6,23,19,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2004/05,15,Zakho,16,6,6,4,14,15,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2004/05,16,Al-Samawa,14,6,3,5,19,12,21,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2004/05,17,Diyala,16,6,7,3,18,16,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2004/05,18,Maysan,14,4,8,2,14,12,20,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2004/05,19,Sirwan,16,4,7,5,13,16,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2004/05,20,Al-Jaish,16,5,3,8,20,24,18,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2004/05,21,Samarra,16,6,5,5,9,13,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2004/05,22,Kirkuk,16,5,5,6,19,19,20,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2004/05,23,Al-Kadhimiya,16,3,7,6,15,24,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2004/05,24,Naft Al-Basra,14,4,4,6,14,24,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2004/05,25,Balad,16,6,3,7,15,19,21,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2004/05,26,Pires,16,4,6,6,15,16,18,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2004/05,27,Al-Difaa Al-Jawi,16,4,4,8,13,25,16,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2004/05,28,Al-Nasiriya,14,2,3,9,15,27,9,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2004/05,29,Al-Ramadi,16,4,4,8,15,23,16,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2004/05,30,Sulaymaniya,16,3,6,7,12,24,15,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2004/05,31,Al-Shuala,16,3,1,12,14,37,10,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2004/05,32,Basra,14,1,5,8,11,30,8,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2004/05,33,Al-Mosul,16,2,4,10,13,24,10,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2004/05,34,Babil,16,2,4,10,13,37,10,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2004/05,35,Salahaddin,16,0,4,12,6,41,4,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2005/06,1,Al-Zawraa,16,12,4,0,37,9,40,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+2005/06,2,Al-Najaf,16,7,4,5,24,12,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+2005/06,3,Erbil,16,6,6,4,17,11,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+2005/06,4,Al-Quwa Al-Jawiya,16,8,5,3,26,13,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+2005/06,5,Al-Talaba,16,9,4,3,29,11,31,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
+2005/06,6,Samarra,16,7,4,5,16,19,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
+2005/06,7,Karbalaa,16,10,2,4,32,23,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
+2005/06,8,Duhok,16,6,6,4,13,10,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
+2005/06,9,Al-Shorta,16,10,4,2,26,9,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+2005/06,10,Al-Minaa,16,9,4,3,26,16,31,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+2005/06,11,Al-Jaish,16,6,3,7,14,18,21,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+2005/06,12,Maysan,16,4,7,5,16,19,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+2005/06,13,Al-Naft,12,4,6,2,14,15,18,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2005/06,14,Sirwan,12,4,5,3,11,13,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2005/06,15,Naft Al-Basra,12,4,2,6,11,13,14,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2005/06,16,Al-Sinaa,12,3,5,4,7,10,14,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2005/06,17,Al-Kahrabaa,12,3,6,3,14,12,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2005/06,18,Al-Shatra,12,3,5,4,9,15,14,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2005/06,19,Diyala,12,3,4,5,5,9,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2005/06,20,Kirkuk,12,4,1,7,10,15,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2005/06,21,Al-Karkh,12,3,3,6,9,14,12,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2005/06,22,Ararat de Erbil,12,2,5,5,6,18,11,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2005/06,23,Al-Samawa,12,1,6,5,11,13,9,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2005/06,24,Al-Kadhimiya,12,0,7,5,6,15,7,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2005/06,25,Zakho,12,2,4,6,6,12,10,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2005/06,26,Al-Kut,12,1,3,8,8,25,6,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2005/06,27,Al-Sulaikh,12,0,4,8,5,21,4,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2005/06,28,Amanat Baghdad,12,0,3,9,3,21,3,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2006/07,1,Erbil,17,12,3,2,31,11,39,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+2006/07,2,Al-Quwa Al-Jawiya,11,7,2,2,20,10,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+2006/07,3,Al-Najaf,17,12,4,1,35,14,40,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+2006/07,4,Al-Talaba,13,5,6,2,10,7,21,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+2006/07,5,Al-Sinaa,11,3,4,4,8,11,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 3º no grupo"
+2006/07,6,Karbalaa,17,7,7,3,25,15,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 3º no grupo"
+2006/07,7,Al-Minaa,17,10,4,3,23,11,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 4º no grupo"
+2006/07,8,Al-Zawraa,13,4,7,2,17,11,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 4º no grupo"
+2006/07,9,Al-Naft,13,3,4,6,11,12,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 5º no grupo"
+2006/07,10,Duhok,17,6,6,5,18,21,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 5º no grupo"
+2006/07,11,Al-Shorta,11,7,1,3,14,8,22,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 6º no grupo"
+2006/07,12,Sirwan,17,5,7,5,14,18,22,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 6º no grupo"
+2006/07,13,Sulaymaniya,12,5,4,3,14,12,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2006/07,14,Naft Al-Basra,12,3,4,5,12,12,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2006/07,15,Al-Kahrabaa,8,2,3,3,6,9,9,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2006/07,16,Al-Jaish,6,0,1,5,1,14,1,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2006/07,17,Samarra,12,2,5,5,11,16,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2006/07,18,Maysan,12,2,3,7,10,20,9,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2006/07,19,Al-Adala,8,1,3,4,1,7,6,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2006/07,20,Al-Mosul,12,1,5,6,7,12,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2006/07,21,Al-Shatra,12,2,2,8,10,19,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2006/07,22,Al-Furat,12,2,1,9,7,26,7,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2006/07,23,Kirkuk,12,1,2,9,6,15,5,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2007/08,1,Erbil,22,13,6,3,30,10,45,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+2007/08,2,Al-Zawraa,28,14,8,6,35,17,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+2007/08,3,Al-Quwa Al-Jawiya,32,19,5,8,54,23,62,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+2007/08,4,Duhok,22,14,6,2,28,9,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+2007/08,5,Al-Najaf,24,13,7,4,32,15,46,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),repescagem das semifinais
+2007/08,6,Karbalaa,26,17,6,3,37,17,57,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),repescagem das semifinais
+2007/08,7,Kirkuk,22,9,4,9,26,26,31,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 3º no grupo"
+2007/08,8,Al-Talaba,30,10,13,7,29,24,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 3º no grupo"
+2007/08,9,Al-Shorta,28,14,10,4,45,23,52,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 3º no grupo"
+2007/08,10,Al-Minaa,24,10,9,5,25,18,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 4º no grupo"
+2007/08,11,Naft Al-Basra,24,7,7,10,22,25,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 4º no grupo"
+2007/08,12,Pires,20,6,7,7,21,22,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 4º no grupo"
+2007/08,13,Al-Sinaa,30,11,11,8,28,23,44,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 5º no grupo"
+2007/08,14,Al-Kahrabaa,30,11,10,9,40,26,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 5º no grupo"
+2007/08,15,Maysan,16,4,7,5,16,17,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2007/08,16,Sulaymaniya,14,4,7,3,16,17,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2007/08,17,Al-Kufa,16,4,5,7,13,15,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2007/08,18,Samarra,14,3,5,6,10,16,14,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2007/08,19,Al-Etisalat,22,8,6,8,25,29,30,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2007/08,20,Al-Samawa,16,3,7,6,11,18,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2007/08,21,Sirwan,14,2,4,8,9,14,10,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2007/08,22,Al-Naft,22,6,9,7,18,24,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2007/08,23,Al-Furat,16,4,2,10,17,33,14,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2007/08,24,Zakho,14,0,4,10,5,24,4,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2007/08,25,Al-Ramadi,22,5,6,11,26,42,21,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2007/08,26,Al-Shatra,16,2,2,12,12,26,8,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2007/08,27,Al-Jaish,22,3,6,13,14,39,15,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º no grupo"
+2007/08,28,Al-Shuala,22,3,4,15,14,44,13,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º no grupo"
+2007/08,29,Al-Adala,22,3,3,16,11,33,12,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º no grupo"
+2008/09,1,Erbil,26,20,4,2,55,17,64,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+2008/09,2,Al-Najaf,24,15,7,2,39,12,52,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+2008/09,3,Duhok,26,18,7,1,47,11,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+2008/09,4,Amanat Baghdad,24,13,11,0,37,15,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+2008/09,5,Al-Talaba,24,14,5,5,32,15,47,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
+2008/09,6,Al-Quwa Al-Jawiya,26,12,6,8,36,25,42,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
+2008/09,7,Al-Naft,26,11,6,9,23,26,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2008/09,8,Al-Zawraa,24,9,9,6,30,24,36,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+2008/09,9,Pires,26,9,10,7,27,26,37,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2008/09,10,Naft Al-Basra,24,9,9,6,27,23,36,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2008/09,11,Al-Ramadi,26,10,7,9,29,30,37,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2008/09,12,Al-Minaa,24,10,6,8,20,24,36,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2008/09,13,Samarra,26,9,7,10,27,23,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2008/09,14,Al-Kufa,24,7,11,6,24,24,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2008/09,15,Al-Shorta,26,8,10,8,29,29,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2008/09,16,Al-Sinaa,24,4,15,5,17,18,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2008/09,17,Salahaddin,26,8,9,9,24,27,33,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2008/09,18,Al-Nasiriya,24,6,7,11,23,28,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2008/09,19,Al-Kahrabaa,26,7,9,10,22,34,30,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º no grupo"
+2008/09,20,Al-Samawa,24,5,9,10,15,25,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º no grupo"
+2008/09,21,Kirkuk,26,6,9,11,18,25,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º no grupo"
+2008/09,22,Karbalaa,24,5,5,14,18,30,20,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º no grupo"
+2008/09,23,Sulaymaniya,26,6,9,11,26,34,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º no grupo"
+2008/09,24,Al-Etisalat,24,3,6,15,11,30,15,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º no grupo"
+2008/09,25,Al-Hudood,26,4,7,15,15,33,19,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º no grupo"
+2008/09,26,Maysan,24,2,8,14,20,45,14,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º no grupo"
+2008/09,27,Diyala,26,1,6,19,9,47,9,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º no grupo"
+2009/10,1,Duhok,39,24,8,7,65,27,80,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+2009/10,2,Al-Talaba,40,22,12,6,52,24,78,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+2009/10,3,Al-Zawraa,39,22,7,10,45,27,73,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+2009/10,4,Erbil,39,29,5,5,76,19,92,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+2009/10,5,Al-Quwa Al-Jawiya,39,24,10,5,67,22,82,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 2º no grupo"
+2009/10,6,Al-Shorta,40,19,14,7,54,38,71,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 2º no grupo"
+2009/10,7,Al-Kahrabaa,39,15,16,8,44,32,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 3º no grupo"
+2009/10,8,Al-Sinaa,40,21,10,9,59,41,73,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 3º no grupo"
+2009/10,9,Karbalaa,40,19,14,7,48,29,71,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 3º no grupo"
+2009/10,10,Amanat Baghdad,39,16,14,9,45,29,62,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 4º no grupo"
+2009/10,11,Al-Najaf,40,19,13,8,56,30,70,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 4º no grupo"
+2009/10,12,Naft Al-Basra,40,17,11,12,41,30,62,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de elite, 4º no grupo"
+2009/10,13,Al-Minaa,34,16,11,7,36,23,59,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2009/10,14,Masafi Al-Wasat,33,12,12,9,40,38,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2009/10,15,Al-Naft,34,14,6,14,39,34,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2009/10,16,Zakho,33,12,9,12,33,31,45,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2009/10,17,Naft Maysan,34,12,11,11,44,37,47,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2009/10,18,Al-Ramadi,33,9,13,11,31,33,40,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2009/10,19,Al-Diwaniya,34,12,7,15,37,44,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º no grupo"
+2009/10,20,Al-Mosul,33,9,11,13,24,32,38,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º no grupo"
+2009/10,21,Al-Karkh,34,9,14,11,31,35,41,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º no grupo"
+2009/10,22,Al-Hindiya,33,7,13,13,33,49,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º no grupo"
+2009/10,23,Al-Nasiriya,34,7,17,10,34,39,38,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º no grupo"
+2009/10,24,Diyala,33,8,8,17,27,49,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º no grupo"
+2009/10,25,Al-Hasanain,34,9,11,14,32,46,38,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º no grupo"
+2009/10,26,Samarra,33,6,13,14,24,37,31,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º no grupo"
+2009/10,27,Al-Kufa,34,8,10,16,32,41,34,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º no grupo"
+2009/10,28,Kirkuk,33,7,8,18,37,56,29,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º no grupo"
+2009/10,29,Al-Hudood,34,6,14,14,19,39,32,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 15º no grupo"
+2009/10,30,Al-Shirqat,33,5,13,15,20,45,28,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 15º no grupo"
+2009/10,31,Salahaddin,33,4,13,16,27,51,25,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 16º no grupo"
+2009/10,32,Al-Samawa,34,6,5,23,30,59,23,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 16º no grupo"
+2009/10,33,Al-Etisalat,34,4,8,22,23,51,20,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 17º no grupo"
+2009/10,34,Masafi Al-Janoob,33,2,8,23,20,76,14,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 17º no grupo"
+2009/10,35,Maysan,34,2,8,24,17,58,14,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 18º no grupo"
+2009/10,36,Pires,17,7,5,5,22,13,26,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
+2010/11,1,Al-Zawraa,26,19,5,2,45,15,62,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+2010/11,2,Erbil,26,17,5,4,54,21,56,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+2010/11,3,Al-Sinaa,26,16,7,3,31,17,55,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+2010/11,4,Al-Quwa Al-Jawiya,26,19,3,4,47,13,60,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+2010/11,5,Zakho,26,16,5,5,38,21,53,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 3º no grupo"
+2010/11,6,Amanat Baghdad,26,13,8,5,32,17,47,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 3º no grupo"
+2010/11,7,Al-Minaa,26,12,9,5,33,21,45,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 4º no grupo"
+2010/11,8,Al-Kahrabaa,26,12,7,7,32,22,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 4º no grupo"
+2010/11,9,Karbalaa,26,13,6,7,23,17,45,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 5º no grupo"
+2010/11,10,Al-Karkh,26,10,11,5,35,27,41,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 5º no grupo"
+2010/11,11,Al-Najaf,26,11,9,6,34,20,42,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 6º no grupo"
+2010/11,12,Duhok,26,12,4,10,36,28,40,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 6º no grupo"
+2010/11,13,Masafi Al-Wasat,26,12,5,9,22,28,41,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 7º no grupo"
+2010/11,14,Al-Naft,26,10,9,7,25,23,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 7º no grupo"
+2010/11,15,Al-Talaba,26,9,11,6,33,25,38,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 8º no grupo"
+2010/11,16,Al-Shorta,26,8,11,7,28,23,35,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 8º no grupo"
+2010/11,17,Naft Al-Basra,26,9,10,7,28,24,37,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 9º no grupo"
+2010/11,18,Al-Mosul,26,8,11,7,29,29,35,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 9º no grupo"
+2010/11,19,Al-Ramadi,26,7,7,12,28,40,28,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 10º no grupo"
+2010/11,20,Naft Maysan,26,6,7,13,20,29,25,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 10º no grupo"
+2010/11,21,Peshmerga Sulaymaniya,26,5,7,14,19,31,22,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 11º no grupo"
+2010/11,22,Al-Diwaniya,26,5,6,15,25,45,21,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 11º no grupo"
+2010/11,23,Diyala,26,3,10,13,15,33,19,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 12º no grupo"
+2010/11,24,Al-Nasiriya,26,3,5,18,13,38,14,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 12º no grupo"
+2010/11,25,Samarra,26,4,6,16,24,44,18,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 13º no grupo"
+2010/11,26,Al-Hasanain,26,3,4,19,7,39,13,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 13º no grupo"
+2010/11,27,Al-Hindiya,26,2,4,20,16,47,10,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 14º no grupo"
+2010/11,28,Al-Jaish,26,1,6,19,12,47,9,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"fase de grupos, 14º no grupo"
 2011/12,1,Erbil,38,23,14,1,65,22,83,,campeao,RSSSF (com o campeão da lista em cima),
 2011/12,2,Duhok,38,21,13,4,56,21,76,,,RSSSF (com o campeão da lista em cima),
 2011/12,3,Al-Quwa Al-Jawiya,38,21,11,6,61,23,74,,,RSSSF (com o campeão da lista em cima),
@@ -485,6 +761,45 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,14,Karbalaa,22,2,10,10,12,27,16,,,RSSSF,
 2013/14,15,Al-Najaf,23,3,7,13,14,31,16,,,RSSSF,
 2013/14,16,Masafi Al-Wasat,22,2,8,12,18,28,14,,,RSSSF,
+2014/15,1,Naft Al-Wasat,24,12,6,6,24,15,42,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+2014/15,2,Al-Quwa Al-Jawiya,24,11,10,3,24,11,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+2014/15,3,Al-Shorta,22,15,5,2,41,12,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+2014/15,4,Al-Minaa,22,9,8,5,28,22,35,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+2014/15,5,Amanat Baghdad,22,7,9,6,22,20,30,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+2014/15,6,Naft Al-Basra,24,10,5,9,23,22,35,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+2014/15,7,Duhok,22,6,8,8,22,28,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+2014/15,8,Al-Zawraa,24,10,5,9,26,29,35,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+2014/15,9,Al-Karkh,18,7,5,6,20,18,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2014/15,10,Al-Talaba,16,4,5,7,18,18,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2014/15,11,Erbil,18,5,10,3,21,17,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2014/15,12,Naft Maysan,16,3,8,5,14,20,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2014/15,13,Zakho,18,5,5,8,14,22,20,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2014/15,14,Al-Hudood,16,3,7,6,14,21,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2014/15,15,Karbalaa,18,4,7,7,12,18,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2014/15,16,Al-Naft,16,3,6,7,15,21,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2014/15,17,Al-Kahrabaa,18,4,4,10,18,23,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2014/15,18,Al-Najaf,16,3,6,7,10,20,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2014/15,19,Masafi Al-Wasat,18,3,5,10,16,25,14,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º no grupo"
+2015/16,1,Al-Zawraa,24,15,9,0,37,15,54,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase final
+2015/16,2,Naft Al-Wasat,24,14,7,3,34,20,49,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase final
+2015/16,3,Al-Talaba,24,10,9,5,28,20,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase final
+2015/16,4,Al-Quwa Al-Jawiya,24,13,3,8,33,18,42,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase final
+2015/16,5,Al-Naft,24,11,8,5,30,19,41,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase final
+2015/16,6,Al-Minaa,25,11,7,7,36,30,40,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase final
+2015/16,7,Al-Shorta,25,10,4,11,26,31,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase final
+2015/16,8,Amanat Baghdad,25,10,4,11,28,31,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),fase final
+2015/16,9,Zakho,18,7,7,4,17,10,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2015/16,10,Naft Maysan,17,6,6,5,16,16,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+2015/16,11,Erbil,17,5,8,4,19,17,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2015/16,12,Naft Al-Basra,17,3,6,8,15,20,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+2015/16,13,Al-Najaf,18,7,2,9,13,22,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2015/16,14,Al-Kahrabaa,17,3,7,7,9,17,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+2015/16,15,Karbalaa,18,5,7,6,17,16,22,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2015/16,16,Al-Samawa,17,2,4,11,14,26,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+2015/16,17,Al-Karkh,17,2,6,9,11,20,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2015/16,18,Al-Hudood,18,2,6,10,11,23,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+2015/16,19,Al-Sinaa,18,1,7,10,8,24,10,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º no grupo"
+2015/16,20,Duhok,9,2,1,6,8,15,7,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
 2016/17,1,Al-Quwa Al-Jawiya,36,23,12,1,59,23,81,,campeao,RSSSF (com o campeão da lista em cima),
 2016/17,2,Al-Naft,36,22,11,3,61,17,77,,,RSSSF (com o campeão da lista em cima),
 2016/17,3,Al-Shorta,36,21,12,3,55,26,75,,,RSSSF (com o campeão da lista em cima),

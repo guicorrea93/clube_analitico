@@ -50,6 +50,201 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199192-0201,Al-Shorta,Nasir Hussain,10,,normal,RSSSF
 199192-0311,Al-Talaba,Saad Kais,89,,normal,RSSSF
 199192-0326,Al-Talaba,Habib Jafar,2,,normal,RSSSF
+200001-0022,Samarra,Ahmed Khalaf,82,,normal,RSSSF
+200001-0022,Duhok,Jassim Mohammed Suliman,54,,normal,RSSSF
+200001-0022,Duhok,Hussein Abdullah,72,,normal,RSSSF
+200001-0023,Al-Minaa,Ghazi Fahad,77,,normal,RSSSF
+200001-0024,Al-Shorta,Ahmed Khudhair,69,,normal,RSSSF
+200001-0025,Duhok,Hussein Mashadi,38,,normal,RSSSF
+200001-0025,Al-Kut,Ahmed Jadih,70,,normal,RSSSF
+200001-0026,Samarra,Aqil Mutaab,28,,normal,RSSSF
+200001-0026,Al-Karkh,Awad Kadhim,30,,normal,RSSSF
+200001-0028,Erbil,Rafid Badraddin,90,3,normal,RSSSF
+200001-0029,Al-Talaba,Alaa Kadhim,82,,normal,RSSSF
+200001-0031,Al-Naft,Mahdi Karim,40,,normal,RSSSF
+200001-0031,Al-Naft,Ali Mohammed Abdullah,45,,normal,RSSSF
+200001-0031,Al-Naft,Ali Mohammed Abdullah,50,,normal,RSSSF
+200001-0033,Al-Ramadi,Amer Hadi,34,,normal,RSSSF
+200001-0033,Al-Ramadi,Nadhal Najib,82,,normal,RSSSF
+200001-0033,Al-Kut,Thair Zuwaid,21,,normal,RSSSF
+200001-0037,Al-Zawraa,Laith Hussein,59,,penalti,RSSSF
+200001-0037,Al-Zawraa,Husham Mohammed,68,,normal,RSSSF
+200001-0038,Samarra,Uday Abdul-Ridha,36,,normal,RSSSF
+200001-0039,Al-Ramadi,Falah Jahid,43,,normal,RSSSF
+200001-0039,Al-Ramadi,Jumaa Jadih,84,,normal,RSSSF
+200001-0039,Al-Samawa,Ahmed Abdul-Razzaq,10,,normal,RSSSF
+200001-0040,Al-Najaf,Abbas Wahoudi,9,,normal,RSSSF
+200001-0041,Al-Quwa Al-Jawiya,Ameer Obaid,3,,normal,RSSSF
+200001-0041,Al-Quwa Al-Jawiya,Uday Abdul-Khaliq,21,,normal,RSSSF
+200001-0041,Al-Quwa Al-Jawiya,Ali Zaghir,33,,normal,RSSSF
+200001-0041,Al-Quwa Al-Jawiya,Dhargham Ali,83,,normal,RSSSF
+200001-0043,Al-Naft,Ahmed Hassan Fadhil,59,,normal,RSSSF
+200001-0043,Al-Naft,Mahdi Karim,63,,normal,RSSSF
+200001-0044,Al-Quwa Al-Jawiya,Hammam Salih,21,,normal,RSSSF
+200001-0044,Al-Quwa Al-Jawiya,Ali Zaghir,61,,normal,RSSSF
+200001-0044,Al-Zawraa,Abbas Rahim,10,,normal,RSSSF
+200001-0044,Al-Zawraa,Husham Mohammed,60,,normal,RSSSF
+200001-0045,Al-Minaa,Asaad Abdul-Razzaq,47,,penalti,RSSSF
+200001-0045,Al-Shorta,Haidar Hamed,50,,normal,RSSSF
+200001-0047,Al-Ramadi,Rasheed Ahmed,16,,normal,RSSSF
+200001-0047,Al-Ramadi,Falah Jahid,88,,normal,RSSSF
+200001-0047,Erbil,Muwafaq Younis,3,,normal,RSSSF
+200001-0047,Erbil,Mohammed Kadhim,67,,normal,RSSSF
+200001-0048,Al-Talaba,Alaa Kadhim,12,,normal,RSSSF
+200001-0048,Al-Talaba,Adil Abdul-Massih,15,,normal,RSSSF
+200001-0048,Al-Talaba,Ahmed Ibrahim,85,,normal,RSSSF
+200001-0048,Al-Kut,Thair Zuweid,80,,normal,RSSSF
+200001-0049,Al-Karkh,Abbas Hassan,25,,normal,RSSSF
+200001-0057,Al-Karkh,Taiseer Abdul-Hussein,46,,normal,RSSSF
+200001-0057,Al-Karkh,Azhar Tahar,90,,normal,RSSSF
+200001-0058,Al-Zawraa,Hussam Fawzi,70,,penalti,RSSSF
+200001-0059,Al-Ramadi,Amer Hadi,90,,normal,RSSSF
+200001-0061,Al-Shorta,Ahmed Khudhair,10,,normal,RSSSF
+200001-0061,Al-Shorta,Ahmed Khudhair,20,,normal,RSSSF
+200001-0061,Al-Shorta,Ahmed Khudhair,52,,normal,RSSSF
+200001-0061,Al-Shorta,Ahmed Khudhair,70,,normal,RSSSF
+200001-0061,Al-Shorta,Ahmed Khudhair,88,,normal,RSSSF
+200001-0061,Al-Kut,Thair Zuwaid,90,,normal,RSSSF
+200001-0063,Al-Minaa,Ghazi Fahad,5,,normal,RSSSF
+200001-0065,Erbil,Mahdi Karim,44,,normal,RSSSF
+200001-0065,Al-Naft,Mohammed Kadhim,25,,normal,RSSSF
+200001-0066,Al-Minaa,Ali Salman,7,,normal,RSSSF
+200001-0066,Al-Minaa,Ali Salman,11,,normal,RSSSF
+200001-0067,Al-Difaa Al-Jawi,Farid Jafar,11,,normal,RSSSF
+200001-0067,Al-Difaa Al-Jawi,Younis Ashour,86,,normal,RSSSF
+200001-0067,Al-Zawraa,Husham Mohammed,12,,normal,RSSSF
+200001-0068,Al-Shorta,Rahim Raboa,17,,normal,RSSSF
+200001-0068,Al-Shorta,Qais Issa,21,,normal,RSSSF
+200001-0068,Al-Shorta,Amer Mushraf,24,,normal,RSSSF
+200001-0068,Al-Shorta,Amer Mushraf,44,,normal,RSSSF
+200001-0068,Al-Shorta,Amer Mushraf,80,,normal,RSSSF
+200001-0068,Al-Shorta,Mahir Ogla,70,,normal,RSSSF
+200001-0068,Al-Shorta,Ayad Abbas,75,,normal,RSSSF
+200001-0069,Samarra,Ahmed Hamed,85,,normal,RSSSF
+200001-0069,Al-Samawa,Muhsin Abdul-Nabhi,69,,normal,RSSSF
+200001-0070,Al-Talaba,Alaa Kadhim,2,,normal,RSSSF
+200001-0070,Al-Talaba,Habib Jafar,12,,normal,RSSSF
+200001-0070,Erbil,Thair Saliwa,42,,normal,RSSSF
+200001-0070,Erbil,Kifah Abdul-Rahman,58,,normal,RSSSF
+200001-0071,Al-Karkh,Azhar Tahar,31,,normal,RSSSF
+200001-0071,Al-Karkh,Ahmed Khalaf,48,,normal,RSSSF
+200001-0071,Al-Quwa Al-Jawiya,Dhargham Ali,50,,normal,RSSSF
+200001-0072,Al-Najaf,Jassib Sultan,41,,penalti,RSSSF
+200001-0072,Al-Najaf,Fuad Jawad,52,,normal,RSSSF
+200001-0072,Al-Najaf,Fuad Jawad,70,,normal,RSSSF
+200001-0072,Al-Najaf,Haidar Najim,75,,normal,RSSSF
+200001-0072,Al-Ramadi,Amer Hadi,80,,normal,RSSSF
+200001-0073,Al-Naft,Ali Hussein Abdullah,52,,normal,RSSSF
+200001-0073,Al-Naft,Mahdi Karim,90,2,normal,RSSSF
+200001-0073,Duhok,Hussein Abdullah,18,,normal,RSSSF
+200001-0090,Al-Zawraa,Ammar Ahmed,36,,normal,RSSSF
+200001-0090,Al-Zawraa,Emad Mohammed,52,,normal,RSSSF
+200001-0090,Al-Zawraa,Laith Hussein,80,,penalti,RSSSF
+200001-0090,Al-Karkh,Abbas Hassan,29,,normal,RSSSF
+200001-0090,Al-Karkh,Abbas Hassan,39,,normal,RSSSF
+200001-0091,Karbalaa,Mahir Jalil,13,,normal,RSSSF
+200001-0091,Karbalaa,Fidaa Kadhim,67,,normal,RSSSF
+200001-0091,Karbalaa,Ahmed Shawat,81,,normal,RSSSF
+200001-0091,Al-Kut,Baha Al-Saghir,65,,normal,RSSSF
+200001-0091,Al-Kut,Ali Ibrahim,78,,normal,RSSSF
+200001-0092,Al-Ramadi,Shaker Shakr,75,,normal,RSSSF
+200001-0092,Al-Naft,Mushtaq Kadhim,34,,penalti,RSSSF
+200001-0093,Al-Difaa Al-Jawi,Abbas Ali,38,,normal,RSSSF
+200001-0097,Al-Shorta,Ahmed Khudhair,15,,normal,RSSSF
+200001-0097,Al-Shorta,Ahmed Khudhair,72,,normal,RSSSF
+200001-0097,Duhok,Hussein Abdullah,87,,normal,RSSSF
+200001-0098,Al-Quwa Al-Jawiya,Akram Emmanuel,70,,normal,RSSSF
+200001-0100,Al-Naft,Ali Mohammed Abdullah,59,,normal,RSSSF
+200001-0100,Al-Karkh,Haidar Hamed,19,,normal,RSSSF
+200001-0101,Al-Samawa,Dhia Abdul-Hakim,29,,normal,RSSSF
+200001-0101,Al-Kut,Thair Zuwaid,5,,normal,RSSSF
+200001-0102,Al-Talaba,Ahmed Ibrahim,25,,normal,RSSSF
+200001-0102,Al-Talaba,Baha Kadhim,44,,normal,RSSSF
+200001-0103,Al-Difaa Al-Jawi,Abbas Ali,35,,normal,RSSSF
+200001-0103,Al-Difaa Al-Jawi,Mohammed Jassim,90,,normal,RSSSF
+200001-0104,Al-Najaf,Ahmed Awaid,90,,normal,RSSSF
+200001-0105,Duhok,Hussein Abdullah,70,,normal,RSSSF
+200001-0105,Duhok,Zirfan Saadallah,86,,normal,RSSSF
+200001-0178,Al-Najaf,Ahmed Awaid,6,,normal,RSSSF
+200001-0179,Al-Naft,Mushtaq Kadhim,32,,normal,RSSSF
+200001-0179,Erbil,Haidar Yahya,48,,normal,RSSSF
+200001-0180,Samarra,Ahmed Khalaf,14,,normal,RSSSF
+200001-0180,Samarra,Alaa Awoj,68,,normal,RSSSF
+200001-0180,Karbalaa,Fidaa Ibrahim,43,,normal,RSSSF
+200001-0182,Al-Quwa Al-Jawiya,Uday Abdul-Khaliq,42,,normal,RSSSF
+200001-0182,Al-Quwa Al-Jawiya,Uday Abdul-Khaliq,71,,normal,RSSSF
+200001-0182,Al-Quwa Al-Jawiya,Dhargham Ali,8,,normal,RSSSF
+200001-0182,Al-Quwa Al-Jawiya,Aqil Karim,55,,normal,RSSSF
+200001-0182,Al-Ramadi,Mohammed Hamed,48,,normal,RSSSF
+200001-0182,Al-Ramadi,Hikmat Arzej,60,,normal,RSSSF
+200001-0182,Al-Ramadi,Jassim Sarhan,70,,normal,RSSSF
+200001-0184,Al-Karkh,Aqil Mutaab,26,,normal,RSSSF
+200001-0184,Duhok,Hussein Abdullah,58,,normal,RSSSF
+200001-0184,Duhok,Hussein Abdullah,90,1,normal,RSSSF
+200001-0184,Duhok,Jassim Mohammed Suliman,83,,normal,RSSSF
+200001-0202,Al-Karkh,Ammar Abdul-Hussein,39,,normal,RSSSF
+200001-0211,Al-Samawa,Basim Thijeel,31,,normal,RSSSF
+200001-0211,Al-Samawa,Basim Thijeel,39,,normal,RSSSF
+200001-0211,Al-Samawa,Ali Mansour,60,,normal,RSSSF
+200001-0212,Al-Shorta,Ahmed Khudhair,16,,normal,RSSSF
+200001-0212,Al-Shorta,Mudar Khalaf,79,,normal,RSSSF
+200001-0214,Al-Ramadi,Falah Jahid,16,,normal,RSSSF
+200001-0214,Samarra,Ahmed Khalaf,76,,normal,RSSSF
+200001-0214,Samarra,Mohammed Jassim,86,,normal,RSSSF
+200001-0215,Al-Talaba,Ali Wahaib,7,,normal,RSSSF
+200001-0215,Al-Karkh,Taiseer Abdul-Hussein,55,,normal,RSSSF
+200001-0216,Duhok,Hussein Abdullah,20,,normal,RSSSF
+200001-0216,Duhok,Nassir Abdul-Amir,90,2,normal,RSSSF
+200001-0217,Al-Quwa Al-Jawiya,Haidar Ahmed,10,,normal,RSSSF
+200001-0217,Al-Quwa Al-Jawiya,Dhargham Ali,47,,normal,RSSSF
+200001-0218,Al-Samawa,Khalid Aoda,58,,normal,RSSSF
+200001-0218,Al-Zawraa,Alaa Abdul-Sattar,17,,normal,RSSSF
+200001-0218,Al-Zawraa,Abbas Rahim,30,,normal,RSSSF
+200001-0218,Al-Zawraa,Ahmed Kadhim,39,,normal,RSSSF
+200001-0219,Al-Najaf,Ali Hashim,67,,normal,RSSSF
+200001-0221,Al-Naft,Mahdi Karim,35,,normal,RSSSF
+200001-0221,Samarra,Ali Hussein,41,,normal,RSSSF
+200001-0222,Al-Ramadi,Amer Hadi,63,,normal,RSSSF
+200001-0222,Al-Minaa,Ali Salman,47,,normal,RSSSF
+200001-0222,Al-Minaa,Ghazi Fahad,50,,normal,RSSSF
+200001-0223,Erbil,Anmar Salam,52,,normal,RSSSF
+200001-0223,Erbil,Mohammed Kadhim,60,,normal,RSSSF
+200001-0223,Erbil,Mohammed Kadhim,70,,penalti,RSSSF
+200001-0223,Al-Samawa,Ahmed Ibrahim,44,,normal,RSSSF
+200001-0223,Al-Samawa,Ahmed Ibrahim,57,,normal,RSSSF
+200001-0224,Duhok,Hussein Abdullah,28,,normal,RSSSF
+200001-0224,Duhok,Hussein Abdullah,61,,normal,RSSSF
+200001-0224,Duhok,Hussein Abdullah,71,,normal,RSSSF
+200001-0224,Duhok,Ahmed Jadih,59,,normal,RSSSF
+200001-0224,Duhok,Zirvan Saadallah,85,,normal,RSSSF
+200001-0224,Karbalaa,Ali Jaber,88,,normal,RSSSF
+200001-0226,Karbalaa,Abbas Shalal,47,,normal,RSSSF
+200001-0226,Al-Quwa Al-Jawiya,Dhargham Ali,4,,normal,RSSSF
+200001-0226,Al-Quwa Al-Jawiya,Dhargham Ali,29,,normal,RSSSF
+200001-0226,Al-Quwa Al-Jawiya,Dhargham Ali,78,,normal,RSSSF
+200001-0226,Al-Quwa Al-Jawiya,Uday Abdul-Khaliq,43,,normal,RSSSF
+200001-0226,Al-Quwa Al-Jawiya,Naem Saddam,53,,normal,RSSSF
+200001-0227,Al-Najaf,Haidar Najim,67,,normal,RSSSF
+200001-0227,Al-Najaf,Haidar Najim,86,,normal,RSSSF
+200001-0229,Al-Difaa Al-Jawi,Abbas Jafar,8,,normal,RSSSF
+200001-0229,Al-Difaa Al-Jawi,Abbas Jafar,12,,normal,RSSSF
+200001-0229,Al-Difaa Al-Jawi,Jumaa Khudhair,28,,penalti,RSSSF
+200001-0230,Al-Talaba,Abdul-Amir Hassan,4,,normal,RSSSF
+200001-0232,Al-Zawraa,Munir Jaber,52,,contra,RSSSF
+200001-0234,Al-Kut,Abbas Alewi,27,,normal,RSSSF
+200001-0234,Al-Kut,Rahim Saeed,80,,normal,RSSSF
+200001-0234,Al-Karkh,Abbas Hassan,31,,penalti,RSSSF
+200001-0235,Al-Quwa Al-Jawiya,Ameer Obaid,14,,normal,RSSSF
+200001-0236,Al-Minaa,Asaad Abdul-Razzaq,9,,normal,RSSSF
+200001-0236,Al-Minaa,Asaad Abdul-Razzaq,78,,penalti,RSSSF
+200001-0236,Al-Minaa,Naif Falah,50,,normal,RSSSF
+200001-0238,Al-Difaa Al-Jawi,Mohammed Jassim,52,,normal,RSSSF
+200001-0239,Al-Zawraa,Husham Mohammed,5,,normal,RSSSF
+200001-0239,Al-Zawraa,Husham Mohammed,85,,normal,RSSSF
+200001-0239,Al-Zawraa,Essam Hamad,69,,normal,RSSSF
+200001-0240,Al-Quwa Al-Jawiya,Uday Abdul-Khaliq,55,,normal,RSSSF
+200001-0240,Al-Quwa Al-Jawiya,Uday Abdul-Khaliq,85,,normal,RSSSF
+200001-0240,Al-Quwa Al-Jawiya,Ali Zaghir,70,,penalti,RSSSF
 200102-0001,Al-Ramadi,Mohamad Hamed,14,,normal,RSSSF
 200102-0001,Al-Ramadi,Mohamad Hamed,30,,normal,RSSSF
 200102-0001,Al-Kadhimiya,Omar Bahjit,14,,normal,RSSSF
@@ -1513,3 +1708,3310 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0265,Al-Quwa Al-Jawiya,Ahmed Khudhair,26,,normal,RSSSF
 200203-0266,Al-Najaf,Qasim Jalout,90,,normal,RSSSF
 200203-0267,Al-Quwa Al-Jawiya,after Mar,21,,normal,RSSSF
+200304-0003,Erbil,Samir Sadiq,65,,normal,RSSSF
+200304-0003,Zakho,Barwaz Jadir,75,,normal,RSSSF
+200304-0005,Zakho,Asaad Abdul Nabi,37,,normal,RSSSF
+200304-0007,Al-Mosul,Atiya Ahmad,13,,normal,RSSSF
+200304-0007,Al-Mosul,Ali Marzok,24,,normal,RSSSF
+200304-0007,Al-Mosul,Ahmad Khalaf,38,,normal,RSSSF
+200304-0008,Kirkuk,Darwan Kadir,4,,normal,RSSSF
+200304-0008,Kirkuk,Ziad Tarik,59,,normal,RSSSF
+200304-0008,Pires,Ghazwan Muhammad,27,,normal,RSSSF
+200304-0009,Erbil,Rafid Badir al-Denn,9,,penalti,RSSSF
+200304-0009,Erbil,Rafid Badir al-Denn,28,,penalti,RSSSF
+200304-0009,Duhok,Khalid Mushir,23,,normal,RSSSF
+200304-0010,Duhok,Herman Salih,30,,normal,RSSSF
+200304-0010,Duhok,Herman Muaid,64,,normal,RSSSF
+200304-0012,Al-Mosul,Hamadallah Ismail,10,,normal,RSSSF
+200304-0012,Al-Mosul,Ahmad Marzok,83,,normal,RSSSF
+200304-0012,Pires,Farhad Siddik,35,,normal,RSSSF
+200304-0013,Kirkuk,Mustafa Kamal,90,,normal,RSSSF
+200304-0019,Kirkuk,Mustafa Kamil,86,,normal,RSSSF
+200304-0025,Erbil,Mukhlis Ahmad,4,,normal,RSSSF
+200304-0025,Erbil,Kifi Abdul Rahman,48,,normal,RSSSF
+200304-0025,Erbil,Muwafak Younis,77,,normal,RSSSF
+200304-0025,Erbil,Hussain Abdullah,81,,normal,RSSSF
+200304-0025,Erbil,Hussain Abdullah,90,,normal,RSSSF
+200304-0027,Kirkuk,Jafaar Yasin,17,,normal,RSSSF
+200304-0028,Zakho,Salim Khanger,77,,normal,RSSSF
+200304-0028,Zakho,Muhammad Hanon,90,,normal,RSSSF
+200304-0030,Al-Mosul,Abdullah Hamada,50,,normal,RSSSF
+200304-0030,Al-Mosul,Hussain Sufian,66,,penalti,RSSSF
+200304-0030,Erbil,Hussain Abdullah,37,,normal,RSSSF
+200304-0031,Erbil,Hussain Abdullah,6,,normal,RSSSF
+200304-0031,Erbil,Hussain Abdullah,32,,normal,RSSSF
+200304-0031,Erbil,Hussain Abdullah,39,,normal,RSSSF
+200304-0031,Erbil,Hussain Abdullah,45,,normal,RSSSF
+200304-0031,Kirkuk,Iyad Hamid,27,,normal,RSSSF
+200304-0032,Al-Shorta,Hashim Ridha,24,,normal,RSSSF
+200304-0032,Al-Shorta,Hashim Ridha,79,,normal,RSSSF
+200304-0032,Al-Shorta,Hashim Ridha,89,,penalti,RSSSF
+200304-0032,Al-Shorta,Mahir Habib,33,,normal,RSSSF
+200304-0032,Al-Shorta,Rasoul Abdul-Muhsin,45,,normal,RSSSF
+200304-0032,Al-Shorta,Rasoul Abdul-Muhsin,54,,normal,RSSSF
+200304-0032,Al-Shorta,Mohanad Mohammed Ali,90,,normal,RSSSF
+200304-0032,Diyala,Ali Mahdi,90,,normal,RSSSF
+200304-0034,Al-Quwa Al-Jawiya,Walid Dhahid,30,,penalti,RSSSF
+200304-0034,Al-Quwa Al-Jawiya,Walid Dhahid,44,,normal,RSSSF
+200304-0034,Al-Quwa Al-Jawiya,Loay Salah,53,,normal,RSSSF
+200304-0034,Al-Quwa Al-Jawiya,Hawar Mulla Mohammed,55,,normal,RSSSF
+200304-0034,Al-Quwa Al-Jawiya,Ala Sattar,62,,normal,RSSSF
+200304-0035,Al-Difaa Al-Jawi,Suhail Naem,25,,normal,RSSSF
+200304-0036,Al-Quwa Al-Jawiya,Ghanim Khudhair,18,,normal,RSSSF
+200304-0036,Al-Quwa Al-Jawiya,Hawar Mulla Mohammed,45,,normal,RSSSF
+200304-0037,Al-Karkh,Wisam Sadoon,35,,normal,RSSSF
+200304-0037,Al-Karkh,Ahmad Hasan,59,,normal,RSSSF
+200304-0038,Al-Quwa Al-Jawiya,Ghanim Khudair,30,,normal,RSSSF
+200304-0038,Al-Quwa Al-Jawiya,Riad Mizhir,71,,normal,RSSSF
+200304-0043,Al-Difaa Al-Jawi,Abbas Ali,30,,penalti,RSSSF
+200304-0045,Salahaddin,Ahmad J. Amin,6,,normal,RSSSF
+200304-0045,Al-Shorta,Hashim Rida,42,,normal,RSSSF
+200304-0045,Al-Shorta,Udai Munthir,85,,contra,RSSSF
+200304-0046,Al-Shorta,Faris Abdul Sattar,24,,normal,RSSSF
+200304-0046,Al-Shorta,Ammar Ahmad,55,,normal,RSSSF
+200304-0048,Al-Difaa Al-Jawi,Akil Mutib,33,,normal,RSSSF
+200304-0048,Al-Difaa Al-Jawi,Abbas Ali,60,,normal,RSSSF
+200304-0048,Al-Difaa Al-Jawi,Mahdi Juma,83,,normal,RSSSF
+200304-0048,Al-Difaa Al-Jawi,Samir Saeed,85,,normal,RSSSF
+200304-0048,Al-Difaa Al-Jawi,Muhammad Jassim,90,,normal,RSSSF
+200304-0048,Al-Karkh,Ahmad Hasan,49,,normal,RSSSF
+200304-0049,Al-Shorta,Hashim Rida,4,,normal,RSSSF
+200304-0049,Salahaddin,Yasir Mawlod,81,,normal,RSSSF
+200304-0050,Al-Difaa Al-Jawi,Amir Ubaid,5,,normal,RSSSF
+200304-0050,Al-Difaa Al-Jawi,Amir Ubaid,30,,normal,RSSSF
+200304-0050,Diyala,Ibrahim Ahmad,16,,normal,RSSSF
+200304-0050,Diyala,Mikdad Talib,20,,normal,RSSSF
+200304-0050,Diyala,Muhanad Irdam,78,,normal,RSSSF
+200304-0050,Diyala,Muhanad Irdam,81,,normal,RSSSF
+200304-0051,Al-Karkh,Hikmat Irzaij,60,,normal,RSSSF
+200304-0051,Al-Karkh,Hikmat Irzaij,63,,normal,RSSSF
+200304-0052,Al-Quwa Al-Jawiya,Walid Dhahid,45,,normal,RSSSF
+200304-0052,Al-Quwa Al-Jawiya,Loay Salah,82,,normal,RSSSF
+200304-0053,Diyala,Mikdad Talid,10,,normal,RSSSF
+200304-0053,Diyala,Ali Mahdi,42,,normal,RSSSF
+200304-0054,Al-Karkh,Salam Shakir,30,,normal,RSSSF
+200304-0054,Al-Karkh,Salam Shakir,45,,normal,RSSSF
+200304-0055,Al-Sinaa,Qahtan Chathir,90,,normal,RSSSF
+200304-0055,Al-Talaba,Basim Abbas,25,,normal,RSSSF
+200304-0055,Al-Talaba,Baha Khadim,74,,normal,RSSSF
+200304-0055,Al-Talaba,Hassan Turki,85,,normal,RSSSF
+200304-0056,Al-Jaish,Ahmed Khalaf,90,1,normal,RSSSF
+200304-0058,Al-Jaish,Abdul-Ameer Hassan,5,,normal,RSSSF
+200304-0058,Al-Jaish,Basim Mahmoud,30,,normal,RSSSF
+200304-0058,Al-Jaish,Basim Mahmoud,52,,normal,RSSSF
+200304-0058,Al-Jaish,Fuad Abbas,84,,normal,RSSSF
+200304-0058,Al-Sinaa,Qahtan Chathir,51,,normal,RSSSF
+200304-0058,Al-Sinaa,Mohanad Yousef,63,,normal,RSSSF
+200304-0060,Al-Jaish,Ali Hussain,17,,contra,RSSSF
+200304-0060,Al-Jaish,Ahmad Rasol,41,,normal,RSSSF
+200304-0060,Samarra,Ali Hussain,20,,normal,RSSSF
+200304-0060,Samarra,Khalid Weli,79,,normal,RSSSF
+200304-0062,Al-Naft,Mushtak Kadim,40,,normal,RSSSF
+200304-0064,Al-Talaba,Basim Ihmud,12,,normal,RSSSF
+200304-0064,Al-Talaba,Ahmad Salah,35,,normal,RSSSF
+200304-0065,Al-Jaish,Ahmad Rasol,89,,normal,RSSSF
+200304-0065,Al-Zawraa,Ghazi Fahad,40,,normal,RSSSF
+200304-0065,Al-Zawraa,Ali Jawad,71,,normal,RSSSF
+200304-0065,Al-Zawraa,Fawzi Abdul Sada,88,,normal,RSSSF
+200304-0067,Al-Sinaa,Qahtan Chathir,39,,normal,RSSSF
+200304-0067,Al-Sinaa,Qahtan Chathir,82,,normal,RSSSF
+200304-0068,Al-Sinaa,Muhanad Yousif,4,,normal,RSSSF
+200304-0068,Al-Sinaa,Adil Abdul Maseeh,25,,normal,RSSSF
+200304-0068,Samarra,Younis Rashid,16,,normal,RSSSF
+200304-0068,Samarra,Khalid Salih,65,,normal,RSSSF
+200304-0077,Al-Najaf,Fuwad Jawad,40,,normal,RSSSF
+200304-0077,Al-Najaf,Kasim Jalut,52,,normal,RSSSF
+200304-0077,Al-Najaf,Kasim Jalut,57,,normal,RSSSF
+200304-0085,Al-Nasiriya,Muhsin Abdul Nabi,10,,normal,RSSSF
+200304-0085,Al-Nasiriya,Muhsin Abdul Nabi,65,,normal,RSSSF
+200304-0085,Karbalaa,Saad Imshawi,71,,normal,RSSSF
+200304-0085,Karbalaa,Maitham Hamza,83,,normal,RSSSF
+200304-0085,Karbalaa,Maitham Hamza,89,,normal,RSSSF
+200304-0088,Al-Samawa,Adil Abid Zaid,83,,normal,RSSSF
+200304-0089,Al-Minaa,Alaa Assi,85,,normal,RSSSF
+200304-0090,Karbalaa,Wisam Sajad,30,,normal,RSSSF
+200304-0090,Basra,Husam Nouri,46,,normal,RSSSF
+200405-0001,Al-Quwa Al-Jawiya,Hussain Ali,14,,normal,RSSSF
+200405-0001,Al-Quwa Al-Jawiya,Salih Khanjar,55,,normal,RSSSF
+200405-0001,Al-Quwa Al-Jawiya,Walid Dahad,90,,penalti,RSSSF
+200405-0004,Duhok,Ali Mansour,78,,normal,RSSSF
+200405-0004,Sirwan,Sulaiman Ussa,18,,normal,RSSSF
+200405-0010,Erbil,Hussain Abdullah,45,,normal,RSSSF
+200405-0010,Erbil,Ali Wahib,47,,normal,RSSSF
+200405-0010,Erbil,Haider Karman,87,,normal,RSSSF
+200405-0016,Erbil,Haider Hamid,56,,normal,RSSSF
+200405-0016,Sirwan,Dalshad Omar,21,,normal,RSSSF
+200405-0017,Duhok,Jassim M. Sulaiman,30,,normal,RSSSF
+200405-0019,Al-Quwa Al-Jawiya,Ali Khudair,3,,normal,RSSSF
+200405-0019,Al-Quwa Al-Jawiya,Walid Dahah,28,,normal,RSSSF
+200405-0022,Al-Quwa Al-Jawiya,Ali Khudair,36,,normal,RSSSF
+200405-0023,Al-Mosul,Ahmad Muhammad,60,,normal,RSSSF
+200405-0023,Erbil,Muwafak Younis,70,,normal,RSSSF
+200405-0025,Sulaymaniya,Kurdistan Tahir,57,,normal,RSSSF
+200405-0025,Sulaymaniya,Yassir Abdul Latif,65,,normal,RSSSF
+200405-0025,Kirkuk,Swash Kadir,50,,normal,RSSSF
+200405-0025,Kirkuk,Swash Kadir,53,,normal,RSSSF
+200405-0031,Duhok,Amad Ismail,3,,normal,RSSSF
+200405-0039,Al-Quwa Al-Jawiya,Ali Khudair,80,,normal,RSSSF
+200405-0039,Al-Quwa Al-Jawiya,Hamad Jebur,90,3,normal,RSSSF
+200405-0043,Kirkuk,Sawash Kadir,20,,normal,RSSSF
+200405-0043,Kirkuk,Jawad Salah al-Deen,46,,normal,RSSSF
+200405-0043,Al-Quwa Al-Jawiya,Muhanad Muhammad Ali,60,,normal,RSSSF
+200405-0043,Al-Quwa Al-Jawiya,Ahmad Hanon,66,,normal,RSSSF
+200405-0045,Duhok,Ihsan Hadi,21,,normal,RSSSF
+200405-0046,Erbil,Hussain Abdullah,78,,normal,RSSSF
+200405-0046,Pires,Amer Mushrif,44,,normal,RSSSF
+200405-0047,Al-Quwa Al-Jawiya,Salim Khanger,27,,normal,RSSSF
+200405-0047,Al-Quwa Al-Jawiya,Hamid Jabur,58,,normal,RSSSF
+200405-0047,Sirwan,Hirm Badran,44,,normal,RSSSF
+200405-0060,Al-Quwa Al-Jawiya,Ali Hussain Ruhaima,90,4,normal,RSSSF
+200405-0063,Erbil,Amin Younis,65,,contra,RSSSF
+200405-0064,Sirwan,Sabah Haseeb,70,,penalti,RSSSF
+200405-0064,Kirkuk,Haider Karim,77,,normal,RSSSF
+200405-0066,Duhok,Khalid Mushir,10,,penalti,RSSSF
+200405-0066,Duhok,Ali Mansour,23,,normal,RSSSF
+200405-0066,Duhok,own goal,37,,normal,RSSSF
+200405-0066,Pires,Amir Mushrif,27,,normal,RSSSF
+200405-0067,Duhok,Ihsan Hadi,40,,normal,RSSSF
+200405-0067,Duhok,Ihsan Hadi,67,,penalti,RSSSF
+200405-0067,Duhok,Ihsan Hadi,76,,penalti,RSSSF
+200405-0068,Sulaymaniya,Kurdistan Tadir,26,,normal,RSSSF
+200405-0068,Sulaymaniya,Hilkurd Muhammad,46,,normal,RSSSF
+200405-0069,Zakho,Ahmad Ijdaia,35,,normal,RSSSF
+200405-0070,Duhok,Ali Mansour,2,,normal,RSSSF
+200405-0070,Duhok,Ali Mansour,25,,normal,RSSSF
+200405-0071,Kirkuk,Hamdallah Ismail,27,,normal,RSSSF
+200405-0072,Al-Quwa Al-Jawiya,Ghanim Khudair,11,,normal,RSSSF
+200405-0073,Al-Sinaa,Muhanad Yousif,3,,penalti,RSSSF
+200405-0074,Al-Zawraa,Hisham Muhammad,34,,normal,RSSSF
+200405-0074,Al-Zawraa,Wisam Zaki,71,,normal,RSSSF
+200405-0074,Al-Zawraa,Ahmad Abdul Jabbar,74,,normal,RSSSF
+200405-0074,Al-Zawraa,Alaa Abdul Sattar,89,,normal,RSSSF
+200405-0076,Karbalaa,Sahib Abbas,43,,normal,RSSSF
+200405-0076,Al-Zawraa,Muslim Mubarak,75,,normal,RSSSF
+200405-0077,Al-Najaf,Muhammad Ali,85,,normal,RSSSF
+200405-0078,Al-Kadhimiya,Ali Kadim,31,,normal,RSSSF
+200405-0078,Al-Sinaa,Muaid Judi,79,,normal,RSSSF
+200405-0080,Al-Jaish,Safaa Adnan,30,,normal,RSSSF
+200405-0080,Al-Jaish,Zaid Yasin,40,,normal,RSSSF
+200405-0080,Al-Shuala,Raid Hamid,26,,normal,RSSSF
+200405-0087,Al-Difaa Al-Jawi,Abbas Ali,90,2,penalti,RSSSF
+200405-0088,Al-Jaish,Muntadir Jamil,72,,normal,RSSSF
+200405-0088,Al-Zawraa,Hisham Muhammad,88,,normal,RSSSF
+200405-0088,Al-Zawraa,Haitham Kadim,90,2,normal,RSSSF
+200405-0089,Karbalaa,Sahib Abbas,55,,normal,RSSSF
+200405-0089,Al-Najaf,Kasim Jaloot,22,,normal,RSSSF
+200405-0089,Al-Najaf,Muhammad Ali,56,,normal,RSSSF
+200405-0089,Al-Najaf,Saeed Muhsin,70,,normal,RSSSF
+200405-0089,Al-Najaf,Zaman Jawad,83,,normal,RSSSF
+200405-0090,Al-Shuala,Omar Khalid,34,,normal,RSSSF
+200405-0090,Al-Shuala,Muhammad Razzak,56,,normal,RSSSF
+200405-0090,Al-Shuala,Amer Naji,75,,normal,RSSSF
+200405-0091,Al-Kadhimiya,Haider Jihad,39,,normal,RSSSF
+200405-0095,Al-Difaa Al-Jawi,Juma Khudair,87,,normal,RSSSF
+200405-0097,Al-Sinaa,Iyad Shalan,13,,normal,RSSSF
+200405-0097,Al-Sinaa,Iyad Shalan,71,,normal,RSSSF
+200405-0097,Al-Sinaa,Iyad Shalan,75,,normal,RSSSF
+200405-0098,Al-Kadhimiya,Ali Kadim,74,,normal,RSSSF
+200405-0098,Babil,Ali Kadim,7,,normal,RSSSF
+200405-0099,Al-Najaf,Chasib Sultan,48,,normal,RSSSF
+200405-0099,Al-Jaish,Safaa Adnad,1,,normal,RSSSF
+200405-0100,Karbalaa,Maitham Hamza,65,,normal,RSSSF
+200405-0100,Karbalaa,Maitham Hamza,87,,normal,RSSSF
+200405-0102,Al-Zawraa,Fawzi Abdul Sada,3,,normal,RSSSF
+200405-0102,Al-Zawraa,Fawzi Abdul Sada,28,,normal,RSSSF
+200405-0102,Al-Zawraa,Haider Mahmoud,23,,normal,RSSSF
+200405-0102,Al-Zawraa,Omar Kadim,32,,normal,RSSSF
+200405-0102,Al-Zawraa,Alaa Abdul Zahra,57,,normal,RSSSF
+200405-0102,Al-Zawraa,Abbas Hasan,85,,normal,RSSSF
+200405-0102,Al-Zawraa,Muhanad Nassir,88,,normal,RSSSF
+200405-0103,Al-Difaa Al-Jawi,Hussain Murshid,75,,normal,RSSSF
+200405-0103,Al-Najaf,Saieed Muhsin,3,,normal,RSSSF
+200405-0103,Al-Najaf,Ali Muhammad,15,,normal,RSSSF
+200405-0103,Al-Najaf,Kasim Jalot,69,,normal,RSSSF
+200405-0103,Al-Najaf,Karrar Jasim,90,2,normal,RSSSF
+200405-0104,Babil,Najah Hamid,55,,normal,RSSSF
+200405-0104,Karbalaa,Sahinb Abbas,6,,normal,RSSSF
+200405-0105,Al-Zawraa,Muslim Mubarak,63,,normal,RSSSF
+200405-0105,Al-Zawraa,Muslim Mubarak,82,,normal,RSSSF
+200405-0107,Al-Difaa Al-Jawi,Juma Khudair,63,,normal,RSSSF
+200405-0107,Al-Jaish,Mustafa Mahmoud,15,,normal,RSSSF
+200405-0107,Al-Jaish,Safaa Adnan,25,,normal,RSSSF
+200405-0108,Al-Najaf,Ali Muhammad,17,,normal,RSSSF
+200405-0108,Al-Najaf,Ali Muhammad,30,,normal,RSSSF
+200405-0108,Al-Najaf,Ali Muhammad,90,,normal,RSSSF
+200405-0108,Al-Najaf,Hatam Sahib,40,,normal,RSSSF
+200405-0110,Al-Difaa Al-Jawi,Jabbir Shakir,30,,normal,RSSSF
+200405-0110,Al-Difaa Al-Jawi,Ali Abbas,65,,normal,RSSSF
+200405-0112,Babil,Ali Kadim Nassir,25,,normal,RSSSF
+200405-0112,Babil,Haider Tali,90,5,normal,RSSSF
+200405-0114,Al-Sinaa,Majid Thamir,12,,contra,RSSSF
+200405-0114,Al-Kadhimiya,Ahmad Ismail,90,3,normal,RSSSF
+200405-0115,Al-Difaa Al-Jawi,Hussain Murshid,30,,normal,RSSSF
+200405-0115,Al-Difaa Al-Jawi,Falah Jahid,85,,normal,RSSSF
+200405-0115,Babil,Haider Tali,13,,normal,RSSSF
+200405-0115,Babil,Maitham Ali,35,,normal,RSSSF
+200405-0116,Al-Zawraa,Haider Mahmoud,27,,normal,RSSSF
+200405-0116,Al-Zawraa,Abbas Hasan,28,,normal,RSSSF
+200405-0116,Al-Zawraa,Haitham Kadim,87,,normal,RSSSF
+200405-0116,Karbalaa,Sahib Abbas,50,,normal,RSSSF
+200405-0117,Al-Najaf,Ali Muhammad,1,,normal,RSSSF
+200405-0117,Al-Najaf,Saeed Muhsin,37,,normal,RSSSF
+200405-0117,Al-Najaf,Hatam Sahib,66,,normal,RSSSF
+200405-0118,Karbalaa,Wisam Abdul Sajjad,26,,normal,RSSSF
+200405-0119,Al-Zawraa,Fawzi Abdul Sada,3,,penalti,RSSSF
+200405-0119,Al-Zawraa,Ali Jawad,58,,normal,RSSSF
+200405-0119,Al-Zawraa,Ali Jawad,85,,normal,RSSSF
+200405-0119,Al-Zawraa,Abbas Hasan,61,,normal,RSSSF
+200405-0119,Al-Zawraa,Abbas Hasan,75,,normal,RSSSF
+200405-0119,Al-Zawraa,Ahmad Abdul Jabbar,90,1,normal,RSSSF
+200405-0120,Al-Sinaa,Muaid Judi,27,,normal,RSSSF
+200405-0120,Al-Sinaa,Hussain Hamudi,40,,normal,RSSSF
+200405-0120,Al-Sinaa,Kahtan Chuthair,50,,normal,RSSSF
+200405-0120,Al-Sinaa,Muhannad Yousif,89,,normal,RSSSF
+200405-0121,Al-Jaish,Muntadir Mujbil,21,,normal,RSSSF
+200405-0121,Al-Jaish,Abdul Amir Hasan,59,,normal,RSSSF
+200405-0121,Al-Jaish,Zaid Yasin,66,,normal,RSSSF
+200405-0121,Al-Jaish,Mustafa Mahmoud,77,,normal,RSSSF
+200405-0121,Al-Jaish,Muhannad Zaidane,85,,normal,RSSSF
+200405-0121,Al-Shuala,Nadim Karin,24,,normal,RSSSF
+200405-0121,Al-Shuala,Hisham Haider,77,,normal,RSSSF
+200405-0122,Babil,Haider Muslim,51,,normal,RSSSF
+200405-0122,Al-Sinaa,Muhannad Yousif,5,,normal,RSSSF
+200405-0122,Al-Sinaa,Muntasir Rahim,20,,normal,RSSSF
+200405-0122,Al-Sinaa,Hussain Hamudi,41,,normal,RSSSF
+200405-0122,Al-Sinaa,Raad Maktof,50,,normal,RSSSF
+200405-0124,Al-Jaish,Safaa Adnan,51,,normal,RSSSF
+200405-0124,Al-Jaish,Muntathir Thijeel,69,,normal,RSSSF
+200405-0124,Al-Najaf,Kasim Jalut,26,,normal,RSSSF
+200405-0125,Babil,Nabil Uda,90,,penalti,RSSSF
+200405-0126,Karbalaa,Hussain Rida,6,,normal,RSSSF
+200405-0126,Karbalaa,Hussain Rida,85,,normal,RSSSF
+200405-0126,Karbalaa,Saad Mushawi,17,,normal,RSSSF
+200405-0126,Al-Kadhimiya,Haider Jihad,57,,normal,RSSSF
+200405-0129,Babil,Abbas Saddawi,20,,normal,RSSSF
+200405-0129,Al-Shuala,Omar Khalid,14,,normal,RSSSF
+200405-0129,Al-Shuala,Omar Khalid,53,,normal,RSSSF
+200405-0129,Al-Shuala,Mubarak Ahmad,62,,normal,RSSSF
+200405-0130,Al-Jaish,Abdul Amir Hasan,76,,normal,RSSSF
+200405-0130,Al-Kadhimiya,Zaid Khalf,72,,normal,RSSSF
+200405-0131,Al-Najaf,Kasim Jalot,50,,normal,RSSSF
+200405-0131,Al-Najaf,own goal,65,,normal,RSSSF
+200405-0131,Al-Najaf,Nabil Abbas,81,,normal,RSSSF
+200405-0131,Al-Najaf,Zaman Jawad,86,,normal,RSSSF
+200405-0134,Karbalaa,Hussain Farhod,46,,normal,RSSSF
+200405-0136,Al-Zawraa,Ahmad A. Jabbar,89,,normal,RSSSF
+200405-0136,Al-Zawraa,Ali jawad,90,2,normal,RSSSF
+200405-0137,Al-Sinaa,Hussain Hamudi,28,,normal,RSSSF
+200405-0137,Al-Sinaa,Muaid Judi,68,,normal,RSSSF
+200405-0137,Al-Sinaa,Iyad Shalan,75,,normal,RSSSF
+200405-0137,Al-Jaish,Abdul Amir Hasan,80,,normal,RSSSF
+200405-0139,Karbalaa,Wisam Sajjad,43,,normal,RSSSF
+200405-0139,Karbalaa,Ali Jabir,46,,normal,RSSSF
+200405-0139,Karbalaa,Ali Jabir,90,,normal,RSSSF
+200405-0141,Al-Shuala,Kais Khaji,67,,contra,RSSSF
+200405-0141,Al-Kadhimiya,Haider Jihad,1,,penalti,RSSSF
+200405-0141,Al-Kadhimiya,Haider Jihad,35,,penalti,RSSSF
+200405-0141,Al-Kadhimiya,Alaa Hamid,48,,normal,RSSSF
+200405-0141,Al-Kadhimiya,Ahmad Ismail,59,,normal,RSSSF
+200405-0142,Al-Difaa Al-Jawi,Majid Hamid,6,,normal,RSSSF
+200405-0142,Al-Difaa Al-Jawi,Jabir Shakir,87,,normal,RSSSF
+200405-0142,Al-Difaa Al-Jawi,Abbas Ali,89,,normal,RSSSF
+200405-0143,Al-Sinaa,Iyad Shalan,14,,penalti,RSSSF
+200405-0143,Al-Zawraa,Ali Jawad,5,,normal,RSSSF
+200405-0143,Al-Zawraa,Mahmoud Majid,10,,normal,RSSSF
+200405-0143,Al-Zawraa,Haitham Kadim,33,,normal,RSSSF
+200405-0143,Al-Zawraa,Haider Sabah,46,,penalti,RSSSF
+200405-0144,Al-Najaf,Falah Hasan,14,,normal,RSSSF
+200405-0148,Al-Karkh,Sinan Fawzi,90,2,normal,RSSSF
+200405-0152,Al-Naft,Alaa Kalaf,48,,normal,RSSSF
+200405-0152,Al-Naft,Ali Salah,69,,normal,RSSSF
+200405-0152,Salahaddin,Muhammad Mahmoud,30,,normal,RSSSF
+200405-0153,Al-Naft,Alaa Kalaf,11,,normal,RSSSF
+200405-0153,Al-Talaba,Alaa Nairoz,25,,normal,RSSSF
+200405-0154,Al-Karkh,Ahmad Abid Ali,25,,normal,RSSSF
+200405-0154,Al-Kahrabaa,Mustafa Karim,65,,normal,RSSSF
+200405-0154,Al-Kahrabaa,Mustafa Karim,90,,normal,RSSSF
+200405-0155,Balad,Falah Hasan,86,,normal,RSSSF
+200405-0158,Al-Naft,Alaa Kalaf,54,,normal,RSSSF
+200405-0158,Al-Naft,Ali Salah,83,,normal,RSSSF
+200405-0159,Diyala,Iyad Ibrahim,90,,normal,RSSSF
+200405-0160,Al-Kahrabaa,Mustafa Basil,77,,normal,RSSSF
+200405-0161,Al-Talaba,Muhammad Nassir,3,,normal,RSSSF
+200405-0161,Al-Talaba,Mahdi Karim,62,,normal,RSSSF
+200405-0162,Al-Karkh,Salam Shakir,15,,normal,RSSSF
+200405-0162,Al-Karkh,Ahmad Abid Ali,20,,normal,RSSSF
+200405-0162,Al-Karkh,Ahmad Hussain,65,,normal,RSSSF
+200405-0163,Al-Naft,Ali Abdul Jabbar,45,,normal,RSSSF
+200405-0166,Al-Kahrabaa,Mustafa Karim,43,,normal,RSSSF
+200405-0167,Diyala,Ali Abdullah,49,,normal,RSSSF
+200405-0167,Diyala,Ali Abdullah,90,,normal,RSSSF
+200405-0167,Al-Naft,Ali Salah,6,,normal,RSSSF
+200405-0167,Al-Naft,Ahmad Jabbar,80,,contra,RSSSF
+200405-0168,Al-Karkh,Udai Abdul Khalik,15,,normal,RSSSF
+200405-0168,Al-Karkh,Udai Abdul Khalik,66,,normal,RSSSF
+200405-0169,Al-Ramadi,Muhammad Mihimid,19,,normal,RSSSF
+200405-0169,Al-Ramadi,Rawad Irzaij,52,,normal,RSSSF
+200405-0169,Al-Kahrabaa,Mustafa Basil,86,,normal,RSSSF
+200405-0170,Al-Talaba,Haider Talib,13,,normal,RSSSF
+200405-0170,Al-Talaba,Bassim Abdul Hasan,90,2,normal,RSSSF
+200405-0170,Diyala,Raad Hamudi,21,,normal,RSSSF
+200405-0170,Diyala,Ali Abdullah,55,,normal,RSSSF
+200405-0172,Al-Kahrabaa,Muhammad Kadim,5,,normal,RSSSF
+200405-0172,Al-Kahrabaa,Mustafa Karim,9,,normal,RSSSF
+200405-0172,Al-Kahrabaa,Mustafa Karim,12,,normal,RSSSF
+200405-0172,Al-Kahrabaa,Mustafa Karim,25,,normal,RSSSF
+200405-0172,Al-Kahrabaa,Mustafa Karim,79,,normal,RSSSF
+200405-0172,Al-Kahrabaa,Mustafa Basil,78,,normal,RSSSF
+200405-0173,Al-Karkh,Hikmat Irzaij,48,,normal,RSSSF
+200405-0174,Al-Talaba,Ali Numan,87,,normal,RSSSF
+200405-0175,Balad,Asad Mahdi,90,,normal,RSSSF
+200405-0176,Diyala,Ali Abdullah,33,,normal,RSSSF
+200405-0176,Al-Kahrabaa,Mustafa Karim,35,,normal,RSSSF
+200405-0177,Al-Karkh,Hikmat Irzaij,64,,normal,RSSSF
+200405-0177,Al-Karkh,Hikmat Irzaij,67,,normal,RSSSF
+200405-0181,Al-Talaba,Alaa Kadim,17,,normal,RSSSF
+200405-0182,Diyala,Ali Abdullah,88,,normal,RSSSF
+200405-0183,Al-Naft,Mushtak Kadim,20,,normal,RSSSF
+200405-0183,Al-Naft,Mushtak Kadim,30,,normal,RSSSF
+200405-0183,Al-Naft,Mushtak Kadim,74,,normal,RSSSF
+200405-0183,Al-Naft,Ali Salah,85,,normal,RSSSF
+200405-0183,Al-Naft,Omar Ibrahim,90,7,normal,RSSSF
+200405-0183,Balad,Raid Abod,57,,normal,RSSSF
+200405-0184,Samarra,Muid Taha,57,,normal,RSSSF
+200405-0185,Al-Talaba,Bassim Abdul Hasan,26,,normal,RSSSF
+200405-0185,Al-Talaba,Alaa Kadim,87,,normal,RSSSF
+200405-0187,Samarra,Ammar Thair,37,,contra,RSSSF
+200405-0189,Samarra,Ashraf Kamil,56,,normal,RSSSF
+200405-0191,Al-Ramadi,Rawab Irzaij,38,,normal,RSSSF
+200405-0192,Al-Kahrabaa,Rasol Abdul Muhsin,27,,normal,RSSSF
+200405-0192,Al-Kahrabaa,Amin Abbas,73,,normal,RSSSF
+200405-0192,Al-Karkh,Mudhir Khalaf,5,,normal,RSSSF
+200405-0192,Al-Karkh,Hikmat Irzaij,34,,normal,RSSSF
+200405-0192,Al-Karkh,Akeel Mutib,68,,normal,RSSSF
+200405-0195,Al-Ramadi,Ali Hasan,6,,penalti,RSSSF
+200405-0200,Al-Ramadi,Muhammad Hamid,20,,normal,RSSSF
+200405-0200,Salahaddin,Firas Khudair,65,,normal,RSSSF
+200405-0201,Al-Naft,Mushtak Kadim,11,,penalti,RSSSF
+200405-0201,Al-Naft,Abbas Nouri,47,,normal,RSSSF
+200405-0203,Al-Karkh,Udai Abdul Khalik,10,,normal,RSSSF
+200405-0203,Al-Karkh,Akeel Mutib,35,,normal,RSSSF
+200405-0203,Al-Karkh,Majeed Hamid,85,,normal,RSSSF
+200405-0205,Diyala,Ali M. Abdullah,70,,normal,RSSSF
+200405-0206,Al-Naft,Amjad Shawki,42,,normal,RSSSF
+200405-0207,Al-Talaba,Muhammad Nassir,39,,penalti,RSSSF
+200405-0207,Al-Talaba,Haider A. Razzak,83,,penalti,RSSSF
+200405-0209,Samarra,Younis Rasheed,78,,normal,RSSSF
+200405-0209,Al-Talaba,Haider A. Razzak,27,,normal,RSSSF
+200405-0212,Al-Ramadi,Wisam Tarki,76,,normal,RSSSF
+200405-0212,Al-Ramadi,Wisam Tarki,77,,normal,RSSSF
+200405-0212,Diyala,Raad Hamudi,52,,normal,RSSSF
+200405-0212,Diyala,Raad Hamudi,56,,normal,RSSSF
+200405-0212,Diyala,Ihab Ibrahim,88,,normal,RSSSF
+200405-0213,Balad,Walid Jawad,40,,normal,RSSSF
+200405-0213,Balad,Walid Jawad,48,,normal,RSSSF
+200405-0213,Balad,Walid Jawad,65,,normal,RSSSF
+200405-0213,Balad,Falah Hasan,79,,normal,RSSSF
+200405-0213,Balad,Ibrahim Ahmad,85,,normal,RSSSF
+200405-0214,Samarra,Ashraf Kamil,9,,normal,RSSSF
+200405-0214,Al-Ramadi,Akil Karim,90,4,normal,RSSSF
+200405-0215,Al-Kahrabaa,Abdul Salam Aboud,4,,normal,RSSSF
+200405-0215,Al-Kahrabaa,Abdul Salam Aboud,60,,normal,RSSSF
+200405-0215,Al-Kahrabaa,Ahmad Hasan,75,,normal,RSSSF
+200405-0215,Diyala,Raad Hamoudi,25,,normal,RSSSF
+200405-0215,Diyala,Ali Muhammad,71,,normal,RSSSF
+200405-0215,Diyala,Iyad Ibrahim,81,,normal,RSSSF
+200405-0216,Al-Karkh,Munthir Khalaf,5,,normal,RSSSF
+200405-0216,Al-Naft,Mushtak Kadim,62,,penalti,RSSSF
+200405-0217,Al-Shorta,Hashim Rida,14,,normal,RSSSF
+200405-0217,Al-Shorta,Hashim Rida,70,,normal,RSSSF
+200405-0217,Al-Shorta,Taysir Abdul Hussain,31,,normal,RSSSF
+200405-0217,Al-Shorta,Ammar Ahmad,45,,normal,RSSSF
+200405-0217,Al-Shorta,Bashar Saad,90,,normal,RSSSF
+200405-0217,Naft Al-Basra,Usama Sattar,51,,normal,RSSSF
+200405-0219,Al-Nasiriya,Khalid Harbi,49,,normal,RSSSF
+200405-0219,Basra,Kadim Saeed,14,,normal,RSSSF
+200405-0222,Al-Minaa,Mukhlis Abdul Sattar,68,,normal,RSSSF
+200405-0224,Al-Shorta,Hamza Hadi,33,,penalti,RSSSF
+200405-0224,Al-Shorta,Taysir Abdul Hussain,58,,normal,RSSSF
+200405-0224,Al-Shorta,Safaa Kadim,60,,normal,RSSSF
+200405-0224,Al-Shorta,Bashar Saad,86,,normal,RSSSF
+200405-0227,Basra,Nori Hussain,43,,normal,RSSSF
+200405-0227,Al-Samawa,Muhsin Tuma,70,,normal,RSSSF
+200405-0229,Al-Samawa,Muthana Jaafar,90,,normal,RSSSF
+200405-0231,Al-Shorta,Safaa Kadim,13,,normal,RSSSF
+200405-0238,Al-Minaa,Alaa Asim,30,,normal,RSSSF
+200405-0238,Al-Minaa,Nawaf Sallal,35,,normal,RSSSF
+200405-0239,Al-Kut,Muhammad Kalaf,51,,normal,RSSSF
+200405-0239,Al-Samawa,Muhsin Tuma,44,,normal,RSSSF
+200405-0240,Al-Shorta,Khalid Saad,9,,normal,RSSSF
+200405-0240,Al-Shorta,Kasim zaidane,26,,normal,RSSSF
+200405-0240,Al-Shorta,Bashar Saad,59,,normal,RSSSF
+200405-0240,Al-Shorta,Bashar Saad,84,,normal,RSSSF
+200405-0242,Al-Kut,Muhammad Rashad,17,,normal,RSSSF
+200405-0242,Al-Kut,Muhammad Khalf,62,,normal,RSSSF
+200405-0243,Naft Al-Basra,Ghaith Majeed,22,,normal,RSSSF
+200405-0245,Al-Kut,Kusai Habib,90,2,normal,RSSSF
+200405-0245,Maysan,Ali Abbas,57,,normal,RSSSF
+200405-0245,Maysan,Ihab Ibrahim,69,,normal,RSSSF
+200405-0249,Al-Minaa,Nassir Talaa,7,,normal,RSSSF
+200405-0249,Al-Minaa,Ahmad Hasan,8,,normal,RSSSF
+200405-0249,Al-Minaa,Ghazi Fahad,20,,normal,RSSSF
+200405-0249,Al-Minaa,Usama Shayal,75,,normal,RSSSF
+200405-0250,Al-Samawa,Muhsin Tuma,1,,normal,RSSSF
+200405-0251,Al-Kut,Muhammad Kalaf,84,,normal,RSSSF
+200405-0252,Al-Minaa,Nasir Talaa,44,,normal,RSSSF
+200405-0253,Naft Al-Basra,Ghaith Abdul Majid,28,,penalti,RSSSF
+200405-0255,Maysan,Hamid Nasir,43,,normal,RSSSF
+200405-0255,Maysan,Uday Ismail,75,,penalti,RSSSF
+200405-0259,Al-Kut,Muhammad Kalaf,28,,normal,RSSSF
+200405-0260,Maysan,Muzhir Rahim,30,,normal,RSSSF
+200405-0261,Basra,Husam Muhammad,72,,normal,RSSSF
+200405-0261,Naft Al-Basra,Adil Maitham,73,,normal,RSSSF
+200405-0262,Al-Minaa,Imad Uda,37,,normal,RSSSF
+200405-0263,Al-Nasiriya,Hussain Jawad,65,,normal,RSSSF
+200405-0263,Maysan,Muzhir Hussain,63,,normal,RSSSF
+200405-0264,Al-Samawa,Muaid Tuma,30,,normal,RSSSF
+200405-0265,Al-Kut,Ajjad A. Hussain,45,,normal,RSSSF
+200405-0265,Al-Kut,Muhamad Kalaf,90,2,normal,RSSSF
+200405-0267,Al-Minaa,Nawaf Falah,16,,normal,RSSSF
+200405-0267,Al-Minaa,Nawaf Falah,83,,normal,RSSSF
+200405-0267,Al-Minaa,Alaa Aasi,29,,normal,RSSSF
+200405-0271,Naft Al-Basra,Diaa Abdul Nabi,14,,normal,RSSSF
+200405-0271,Al-Kut,Imad Umran,68,,normal,RSSSF
+200405-0271,Al-Kut,Muhammad Kalaf,79,,normal,RSSSF
+200405-0272,Al-Shorta,Hashim Rida,5,,normal,RSSSF
+200405-0272,Al-Shorta,Khalid Saad,85,,normal,RSSSF
+200405-0273,Al-Minaa,Nawaf Falah,71,,normal,RSSSF
+200405-0274,Al-Minaa,Ammar Hussein,42,,normal,RSSSF
+200405-0274,Al-Minaa,Muklas Abdul-Sattar,65,,normal,RSSSF
+200405-0275,Karbalaa,Sahib Abbas,38,,normal,RSSSF
+200405-0275,Duhok,Khalid Mushir,6,,penalti,RSSSF
+200405-0276,Duhok,Khalid Mushir,52,,penalti,RSSSF
+200405-0276,Duhok,Ali Mansour,59,,normal,RSSSF
+200405-0276,Duhok,Jasim Muhammad Hajji,82,,normal,RSSSF
+200405-0276,Al-Minaa,Nassir Talaa,85,,penalti,RSSSF
+200405-0277,Al-Minaa,Sajjad Abdul Kadim,10,,penalti,RSSSF
+200405-0277,Al-Minaa,Usama Shyal,12,,normal,RSSSF
+200405-0277,Al-Minaa,Usama Shyal,35,,normal,RSSSF
+200405-0277,Al-Minaa,Alaa Abdul Hussain,57,,normal,RSSSF
+200405-0277,Karbalaa,Mishtak Sallal,72,,normal,RSSSF
+200405-0280,Al-Talaba,Mohammed Nassir,55,,normal,RSSSF
+200405-0281,Al-Naft,Ali Salah,32,,normal,RSSSF
+200405-0282,Al-Talaba,Mahdi Karim,58,,penalti,RSSSF
+200405-0282,Al-Talaba,Mahdi Karim,89,,normal,RSSSF
+200405-0284,Al-Naft,Amjad Shawki,5,,normal,RSSSF
+200405-0284,Al-Naft,Amjad Shawki,8,,normal,RSSSF
+200405-0284,Al-Naft,Alaa Jabbir,90,2,normal,RSSSF
+200405-0284,Al-Karkh,Ahmad Hasan,14,,normal,RSSSF
+200405-0284,Al-Karkh,Munthir Khalaf,32,,normal,RSSSF
+200405-0285,Al-Zawraa,Abbas Hasan,68,,normal,RSSSF
+200405-0285,Al-Zawraa,Hisham Muhammad,81,,penalti,RSSSF
+200405-0286,Al-Zawraa,Ala Abdul-Zahra,14,,normal,RSSSF
+200405-0286,Al-Najaf,Saeed Muhsin,52,,normal,RSSSF
+200405-0287,Al-Najaf,Abdul Abbas Salman,4,,normal,RSSSF
+200405-0287,Al-Najaf,Ali Muhammad,10,,normal,RSSSF
+200405-0288,Al-Shorta,Iyad Abbas,69,,normal,RSSSF
+200405-0288,Al-Zawraa,Ali Jawad,37,,normal,RSSSF
+200405-0288,Al-Zawraa,Alaa Abdul Zahra,46,,normal,RSSSF
+200405-0288,Al-Zawraa,Hisham Muhammad,53,,normal,RSSSF
+200405-0290,Al-Najaf,Karrar Jasim,56,,normal,RSSSF
+200405-0291,Erbil,Ali Wahaib,75,,penalti,RSSSF
+200405-0292,Al-Quwa Al-Jawiya,Hawar Mulla-Mohammed,4,,normal,RSSSF
+200405-0292,Al-Quwa Al-Jawiya,Hawar Mulla-Mohammed,42,,penalti,RSSSF
+200405-0292,Al-Quwa Al-Jawiya,Ghanim Khudhair,51,,normal,RSSSF
+200405-0292,Al-Kut,Aqil Ibrahim,85,,normal,RSSSF
+200405-0294,Al-Quwa Al-Jawiya,Hussain Saddam,8,,normal,RSSSF
+200405-0294,Al-Quwa Al-Jawiya,Luwai Salah,35,,normal,RSSSF
+200405-0294,Al-Quwa Al-Jawiya,Luwai Salah,47,,normal,RSSSF
+200405-0294,Al-Quwa Al-Jawiya,Alaa Abdul Wahid,90,1,normal,RSSSF
+200405-0295,Al-Quwa Al-Jawiya,Farid Majid,24,,normal,RSSSF
+200405-0296,Al-Kut,Akil Ibrahim,68,,normal,RSSSF
+200405-0296,Erbil,Hussain Abdullah,49,,normal,RSSSF
+200405-0296,Erbil,Haider Karman,65,,normal,RSSSF
+200405-0296,Erbil,Muhammad Hadi,72,,normal,RSSSF
+200405-0297,Al-Minaa,Sajjad Abdul Kidim,28,,penalti,RSSSF
+200405-0298,Al-Quwa Al-Jawiya,Hussain Saddam,24,,normal,RSSSF
+200405-0300,Al-Talaba,Muhammad Nassir,65,,normal,RSSSF
+200405-0300,Al-Talaba,Ali Abbas,69,,normal,RSSSF
+200405-0300,Al-Quwa Al-Jawiya,Hawar Muhammad,7,,normal,RSSSF
+200405-0300,Al-Quwa Al-Jawiya,Ali Khudair,63,,normal,RSSSF
+200405-0301,Al-Talaba,Mahdi Karim,57,,normal,RSSSF
+200405-0301,Al-Zawraa,Ahmed Abdul-Jabar,65,,normal,RSSSF
+200405-0302,Al-Quwa Al-Jawiya,Loay Salah,58,,normal,RSSSF
+200405-0302,Al-Quwa Al-Jawiya,Qais Issa,67,,contra,RSSSF
+200506-0001,Al-Shatra,Ali Salman,13,,normal,RSSSF
+200506-0001,Al-Shatra,Ali Salman,29,,normal,RSSSF
+200506-0001,Al-Shatra,Aqil Hussein,78,,penalti,RSSSF
+200506-0001,Al-Kut,Emad Omran,49,,normal,RSSSF
+200506-0001,Al-Kut,Adil Hussam Alwan,77,,penalti,RSSSF
+200506-0002,Naft Al-Basra,Yassir Saadi,30,,normal,RSSSF
+200506-0002,Naft Al-Basra,Basim Salim,73,,normal,RSSSF
+200506-0002,Maysan,Ehab Ibrahim,34,,normal,RSSSF
+200506-0003,Karbalaa,Mushtaq Salal,90,4,normal,RSSSF
+200506-0003,Al-Samawa,Jassim Abdullah,63,,normal,RSSSF
+200506-0005,Al-Minaa,Sajad Abdul-Kadhim,60,,penalti,RSSSF
+200506-0005,Al-Minaa,Sajad Abdul-Kadhim,85,,penalti,RSSSF
+200506-0005,Al-Minaa,Nawaf Salah,60,,normal,RSSSF
+200506-0005,Al-Minaa,Nawaf Falah,75,,normal,RSSSF
+200506-0005,Karbalaa,Suhail Naem,3,,normal,RSSSF
+200506-0005,Karbalaa,Sahib Abbas,48,,normal,RSSSF
+200506-0005,Karbalaa,Yousef Barak,50,,normal,RSSSF
+200506-0006,Al-Kut,Aqil Ibrahim,52,,normal,RSSSF
+200506-0008,Karbalaa,Sahib Abbas,41,,penalti,RSSSF
+200506-0009,Al-Samawa,Ahmed Ali Karim,21,,normal,RSSSF
+200506-0009,Al-Samawa,Ahmed Ali Karim,70,,normal,RSSSF
+200506-0009,Al-Samawa,Qasim Kadhim,63,,normal,RSSSF
+200506-0010,Al-Samawa,Ahmed Ali Karim,66,,normal,RSSSF
+200506-0010,Al-Minaa,Ossama Shiyal,77,,normal,RSSSF
+200506-0010,Al-Minaa,Nawaf Falah,90,2,normal,RSSSF
+200506-0011,Maysan,Haidar Ibrahim,38,,normal,RSSSF
+200506-0011,Maysan,Haidar Ibrahim,50,,normal,RSSSF
+200506-0011,Maysan,Uday Ibrahim,41,,penalti,RSSSF
+200506-0011,Karbalaa,Sahib Abbas,51,,normal,RSSSF
+200506-0013,Naft Al-Basra,Dhia Abdul-Nabhi,80,,normal,RSSSF
+200506-0014,Al-Minaa,Nawaf Salal,39,,normal,RSSSF
+200506-0014,Al-Minaa,Nawaf Falah,53,,normal,RSSSF
+200506-0014,Al-Minaa,Emad Aoda,57,,normal,RSSSF
+200506-0015,Maysan,Mohammed Hashim,55,,normal,RSSSF
+200506-0016,Al-Shatra,Haidar Kamil,52,,normal,RSSSF
+200506-0016,Karbalaa,Sahib Abbas,3,,normal,RSSSF
+200506-0016,Karbalaa,Suhail Naem,14,,normal,RSSSF
+200506-0016,Karbalaa,Suhail Naem,85,,normal,RSSSF
+200506-0018,Al-Samawa,Hussein Jassim,30,,normal,RSSSF
+200506-0018,Maysan,Ahmed Jassim,32,,normal,RSSSF
+200506-0019,Al-Shatra,Ali Zuaiter,56,,normal,RSSSF
+200506-0020,Karbalaa,Sahib Abbas,53,,normal,RSSSF
+200506-0020,Karbalaa,Sahib Abbas,90,,normal,RSSSF
+200506-0020,Karbalaa,Sahib Abbas,90,2,normal,RSSSF
+200506-0020,Karbalaa,Mustak Salal,65,,normal,RSSSF
+200506-0020,Al-Kut,Udai Umran,37,,normal,RSSSF
+200506-0020,Al-Kut,Muhammad Rashad,80,,normal,RSSSF
+200506-0023,Maysan,Hamid Nassir,53,,normal,RSSSF
+200506-0023,Maysan,Ali Abbas,61,,normal,RSSSF
+200506-0024,Al-Samawa,Ahmad Ali,46,,normal,RSSSF
+200506-0024,Al-Samawa,Ahmad Ali,86,,normal,RSSSF
+200506-0024,Karbalaa,Muhsin Tuma,30,,normal,RSSSF
+200506-0024,Karbalaa,Sahib Abbas,30,,normal,RSSSF
+200506-0024,Karbalaa,Sahil Neem,80,,normal,RSSSF
+200506-0025,Karbalaa,Yousid Barrak,35,,normal,RSSSF
+200506-0025,Karbalaa,Sahib Abbas,83,,normal,RSSSF
+200506-0026,Al-Shatra,M. Jabbar,55,,normal,RSSSF
+200506-0026,Maysan,A.Muhsin,32,,normal,RSSSF
+200506-0027,Al-Samawa,Kasim Kadim,30,,normal,RSSSF
+200506-0027,Al-Samawa,Ahmad Ali,83,,normal,RSSSF
+200506-0027,Al-Kut,Hisham Khashan,52,,normal,RSSSF
+200506-0027,Al-Kut,Diaa Hussain,90,,normal,RSSSF
+200506-0028,Al-Shatra,Bakir Hussain,13,,normal,RSSSF
+200506-0028,Al-Minaa,Ghazi Fahad,43,,normal,RSSSF
+200506-0029,Naft Al-Basra,Mahmoud Yasir,39,,normal,RSSSF
+200506-0029,Karbalaa,Sahib Abbas,40,,normal,RSSSF
+200506-0030,Al-Shatra,Ahmad Zughair,75,,normal,RSSSF
+200506-0030,Al-Samawa,Kasim Kadim,80,,normal,RSSSF
+200506-0031,Al-Minaa,Nawaf Salal,45,,normal,RSSSF
+200506-0031,Al-Minaa,Ihsan Hadi,65,,normal,RSSSF
+200506-0031,Al-Minaa,Ihsan Hadi,77,,normal,RSSSF
+200506-0032,Naft Al-Basra,Yasir Saadi,86,,normal,RSSSF
+200506-0032,Al-Minaa,Ihsan Hadi,34,,normal,RSSSF
+200506-0032,Al-Minaa,Ihsan Hadi,53,,normal,RSSSF
+200506-0032,Al-Minaa,Nawaf Falah,48,,normal,RSSSF
+200506-0033,Naft Al-Basra,Ahmad Sabri,7,,normal,RSSSF
+200506-0033,Naft Al-Basra,Alaa Asi,85,,normal,RSSSF
+200506-0034,Karbalaa,Wisam Abdul Sajjad,20,,normal,RSSSF
+200506-0034,Karbalaa,Jassim Muhammad,83,,normal,RSSSF
+200506-0034,Maysan,Rasul Chasib,60,,normal,RSSSF
+200506-0035,Al-Minaa,Sajjad Abdul Kadim,72,,penalti,RSSSF
+200506-0035,Al-Minaa,Nassir Talaa,90,3,normal,RSSSF
+200506-0036,Al-Minaa,Nawaf Falah,79,,normal,RSSSF
+200506-0037,Maysan,Hamid Nassir,38,,normal,RSSSF
+200506-0037,Maysan,Ahmad Jassim,54,,normal,RSSSF
+200506-0037,Al-Kut,Imad Umran,8,,normal,RSSSF
+200506-0039,Karbalaa,Mushtak Sallal,19,,normal,RSSSF
+200506-0041,Al-Shatra,Ali Zaiter,15,,normal,RSSSF
+200506-0042,Karbalaa,Jassim Muhammad,32,,normal,RSSSF
+200506-0042,Karbalaa,Hussain Rida,40,,normal,RSSSF
+200506-0042,Karbalaa,Sahib Abbas,77,,normal,RSSSF
+200506-0042,Karbalaa,Sahib Abbas,90,,normal,RSSSF
+200506-0042,Karbalaa,Sahib Abbas,90,1,normal,RSSSF
+200506-0043,Al-Kahrabaa,Abdul-Salam Aboud,40,,normal,RSSSF
+200506-0043,Al-Najaf,Saeed Muhsin,49,,normal,RSSSF
+200506-0045,Al-Naft,Mushtaq Kadhim,60,,normal,RSSSF
+200506-0045,Al-Zawraa,Khaldoun Ibrahim,3,,normal,RSSSF
+200506-0045,Al-Zawraa,Ahmed Abdul-Jabar,20,,normal,RSSSF
+200506-0045,Al-Zawraa,Ahmed Abdul-Jabar,62,,normal,RSSSF
+200506-0045,Al-Zawraa,Omar Kadhim,80,,normal,RSSSF
+200506-0046,Al-Najaf,Saeed Muhsin,84,,normal,RSSSF
+200506-0046,Al-Zawraa,Alaa Abdul-Zahra,65,,normal,RSSSF
+200506-0047,Al-Kadhimiya,Essam Ajeel,25,,normal,RSSSF
+200506-0047,Al-Kadhimiya,Ali Wajdi,27,,normal,RSSSF
+200506-0047,Al-Kahrabaa,Ahmed Hassan,32,,penalti,RSSSF
+200506-0047,Al-Kahrabaa,Ahmed Hassan,53,,normal,RSSSF
+200506-0048,Samarra,ohanad Hussein,55,,normal,RSSSF
+200506-0048,Samarra,ohanad Hussein,63,,normal,RSSSF
+200506-0048,Al-Naft,Ali Wahaib,46,,normal,RSSSF
+200506-0048,Al-Naft,Assad Abdul-Nabi,53,,normal,RSSSF
+200506-0049,Al-Naft,Muthana Khalid,47,,normal,RSSSF
+200506-0049,Amanat Baghdad,Ayad Abbas,37,,normal,RSSSF
+200506-0050,Samarra,Mohanad Hussein,27,,normal,RSSSF
+200506-0050,Samarra,Mohanad Hussein,39,,penalti,RSSSF
+200506-0050,Samarra,Hamdan Ahmed,81,,normal,RSSSF
+200506-0050,Al-Najaf,Saeed Muhsin,54,,normal,RSSSF
+200506-0051,Al-Kahrabaa,Abdul-Salam Aboud,57,,normal,RSSSF
+200506-0051,Al-Kahrabaa,Abdul-Salam Aboud,90,2,penalti,RSSSF
+200506-0053,Al-Najaf,Falah Hassan,1,,normal,RSSSF
+200506-0053,Al-Najaf,Yassir Abdul-Razzaq,7,,normal,RSSSF
+200506-0053,Al-Najaf,Fuad Jawad,65,,normal,RSSSF
+200506-0053,Al-Najaf,Fuad Jawad,90,,normal,RSSSF
+200506-0053,Al-Naft,Mushtaq Kadhim,27,,normal,RSSSF
+200506-0054,Al-Kahrabaa,Sarmed Ismail,76,,normal,RSSSF
+200506-0054,Samarra,Mohammed Mahmoud,47,,normal,RSSSF
+200506-0055,Samarra,Ali Hussain,14,,normal,RSSSF
+200506-0056,Al-Najaf,Saeed Muhsin,13,,penalti,RSSSF
+200506-0056,Al-Najaf,Yassir Abdul-Razzaq,74,,normal,RSSSF
+200506-0056,Al-Najaf,Fuad Jawad,80,,normal,RSSSF
+200506-0056,Al-Najaf,Fuad Jawad,85,,normal,RSSSF
+200506-0057,Al-Naft,Basim Thijeel,38,,normal,RSSSF
+200506-0057,Al-Kahrabaa,Rawad Arzeij,39,,normal,RSSSF
+200506-0058,Al-Zawraa,Hisham Muhammad,13,,normal,RSSSF
+200506-0058,Al-Zawraa,Hisham Muhammad,23,,normal,RSSSF
+200506-0060,Al-Naft,Asaad Abdul Nabi,4,,normal,RSSSF
+200506-0061,Al-Najaf,Ali Muhammad,18,,normal,RSSSF
+200506-0061,Al-Najaf,Saeed Muhsin,30,,normal,RSSSF
+200506-0061,Al-Najaf,Kais Issa,73,,normal,RSSSF
+200506-0061,Al-Najaf,Yassir Abdul Razzak,83,,normal,RSSSF
+200506-0061,Al-Najaf,Yassir Abdul Razzak,88,,normal,RSSSF
+200506-0062,Al-Zawraa,Fawzi Abdul Sada,22,,penalti,RSSSF
+200506-0062,Al-Zawraa,Hisham Muhammad,67,,normal,RSSSF
+200506-0062,Al-Zawraa,Muhannad Nasir,90,1,normal,RSSSF
+200506-0062,Al-Kahrabaa,Radad Ruzaij,44,,normal,RSSSF
+200506-0063,Al-Zawraa,Haider Mahmoud,53,,normal,RSSSF
+200506-0063,Al-Zawraa,Haitham Kadim,84,,normal,RSSSF
+200506-0063,Al-Kadhimiya,Isam Ajil,43,,normal,RSSSF
+200506-0064,Al-Zawraa,Alaa Abdul Zahra,22,,normal,RSSSF
+200506-0064,Al-Zawraa,Muslim Mubarak,29,,normal,RSSSF
+200506-0064,Al-Naft,Ali Wahib,1,,normal,RSSSF
+200506-0064,Al-Naft,Asaad Abdul Nabi,58,,normal,RSSSF
+200506-0065,Al-Kahrabaa,Abdul Salam Abod,90,3,normal,RSSSF
+200506-0066,Al-Kadhimiya,Razzak Muhammad,43,,normal,RSSSF
+200506-0066,Al-Kadhimiya,Ali Fadil,90,2,normal,RSSSF
+200506-0066,Amanat Baghdad,Iyad Abbas,15,,normal,RSSSF
+200506-0066,Amanat Baghdad,Ammar Ahmad,23,,normal,RSSSF
+200506-0067,Al-Zawraa,Haider Abdul Amir,62,,normal,RSSSF
+200506-0067,Al-Zawraa,Haider Sabah,88,,normal,RSSSF
+200506-0067,Al-Najaf,Fuwad Jawad,70,,normal,RSSSF
+200506-0070,Al-Zawraa,Muslim Mubarak,4,,normal,RSSSF
+200506-0070,Al-Zawraa,Haider Mahmoud,65,,normal,RSSSF
+200506-0071,Al-Kahrabaa,Sarmad Ismail,86,,normal,RSSSF
+200506-0071,Al-Zawraa,Husham Muhamad,5,,normal,RSSSF
+200506-0071,Al-Zawraa,Haider Abdul Amir,7,,normal,RSSSF
+200506-0072,Al-Naft,Muthana Khalid,90,,normal,RSSSF
+200506-0073,Al-Najaf,Fuwad Jawad,64,,normal,RSSSF
+200506-0075,Al-Kahrabaa,Ahmad Hanon,64,,normal,RSSSF
+200506-0075,Al-Kahrabaa,Sarmad Ismail,88,,normal,RSSSF
+200506-0075,Al-Kahrabaa,Ahmad Hasan,90,4,penalti,RSSSF
+200506-0076,Al-Naft,Asaad Abdul Nabi,22,,normal,RSSSF
+200506-0077,Samarra,Humadi Ahmad,54,,normal,RSSSF
+200506-0077,Samarra,Ashraf Kamil,68,,normal,RSSSF
+200506-0077,Al-Kadhimiya,Razzak Muhammad,43,,normal,RSSSF
+200506-0078,Samarra,Hamadi Ahmad,71,,normal,RSSSF
+200506-0078,Al-Zawraa,Ali Yousif,52,,normal,RSSSF
+200506-0078,Al-Zawraa,own goal,60,,normal,RSSSF
+200506-0078,Al-Zawraa,Ahmad Abdul Jabbar,73,,normal,RSSSF
+200506-0078,Al-Zawraa,Haider Abdul Amir,90,,normal,RSSSF
+200506-0079,Samarra,Ashraf Kamil,83,,normal,RSSSF
+200506-0081,Samarra,Aram Ali,23,,normal,RSSSF
+200506-0082,Al-Kahrabaa,Abdul Abbas Salman,13,,normal,RSSSF
+200506-0082,Al-Naft,Ali Kamil,47,,normal,RSSSF
+200506-0083,Al-Naft,Asaad Abdul Nabi,20,,normal,RSSSF
+200506-0083,Al-Naft,Ammar Kadim,78,,normal,RSSSF
+200506-0084,Al-Najaf,Chasib Sultan,38,,penalti,RSSSF
+200506-0085,Al-Shorta,Khalid Saad,55,,normal,RSSSF
+200506-0085,Al-Shorta,Mustafa Karim,61,,normal,RSSSF
+200506-0085,Al-Karkh,Ahmed Abdul-Hussein,37,,normal,RSSSF
+200506-0086,Al-Quwa Al-Jawiya,Loay Salah,37,,normal,RSSSF
+200506-0087,Diyala,Ahmed Ibrahim,73,,normal,RSSSF
+200506-0088,Al-Quwa Al-Jawiya,Muayad Khalid,25,,normal,RSSSF
+200506-0088,Al-Shorta,Mustafa Karim,26,,normal,RSSSF
+200506-0090,Al-Jaish,Ameer Obaid,36,,normal,RSSSF
+200506-0090,Al-Jaish,Ayad Habsh,49,,normal,RSSSF
+200506-0090,Al-Jaish,Mohand Zaidan,74,,penalti,RSSSF
+200506-0090,Al-Sulaikh,Omar Saad,84,,normal,RSSSF
+200506-0091,Al-Shorta,Mustafa Karim,50,,penalti,RSSSF
+200506-0092,Al-Sinaa,Qahtan Chathir,79,,normal,RSSSF
+200506-0093,Al-Jaish,Malik Zuwaid,26,,normal,RSSSF
+200506-0093,Al-Jaish,Ali Nasif,40,,normal,RSSSF
+200506-0094,Diyala,Loay Shaker,90,4,normal,RSSSF
+200506-0096,Al-Quwa Al-Jawiya,Safwan Abdul-Ghani,45,,normal,RSSSF
+200506-0096,Al-Quwa Al-Jawiya,Loay Salah,48,,normal,RSSSF
+200506-0096,Al-Quwa Al-Jawiya,Farid Majid,54,,normal,RSSSF
+200506-0096,Al-Quwa Al-Jawiya,Ahmed Khudhair,88,,normal,RSSSF
+200506-0096,Al-Sulaikh,Amjad Shuqi,47,,normal,RSSSF
+200506-0097,Al-Quwa Al-Jawiya,Ahmed Ayad,35,,normal,RSSSF
+200506-0097,Al-Quwa Al-Jawiya,Ahmed Khudhair,45,,normal,RSSSF
+200506-0097,Al-Quwa Al-Jawiya,Farid Majid,55,,normal,RSSSF
+200506-0097,Al-Quwa Al-Jawiya,Hussein Saddam,62,,normal,RSSSF
+200506-0097,Al-Quwa Al-Jawiya,Hussein Saddam,90,,normal,RSSSF
+200506-0097,Al-Karkh,Sinan Fawzi,23,,normal,RSSSF
+200506-0097,Al-Karkh,Haidar Mohammed,90,2,normal,RSSSF
+200506-0098,Al-Sinaa,Ali Kadhim,85,,normal,RSSSF
+200506-0098,Diyala,Ayad Ibrahim,17,,normal,RSSSF
+200506-0099,Al-Sinaa,Iyad Shalan,52,,penalti,RSSSF
+200506-0099,Al-Sinaa,Omar Khalid,82,,normal,RSSSF
+200506-0100,Al-Shorta,Ali Salah,15,,normal,RSSSF
+200506-0100,Al-Shorta,Ayad Malallah,50,,contra,RSSSF
+200506-0100,Al-Shorta,Mustafa Karim,59,,normal,RSSSF
+200506-0100,Al-Shorta,Mustafa Karim,67,,normal,RSSSF
+200506-0100,Al-Sulaikh,Samir Abdul-Sada,75,,normal,RSSSF
+200506-0102,Al-Shorta,Ali Salah,5,,normal,RSSSF
+200506-0102,Al-Shorta,Mustafa Karim,10,,normal,RSSSF
+200506-0102,Al-Shorta,Mustafa Karim,20,,normal,RSSSF
+200506-0102,Al-Shorta,Muhammad Ali Karim,80,,normal,RSSSF
+200506-0103,Al-Shorta,Omar Abdul Zahra,60,,normal,RSSSF
+200506-0104,Diyala,Ali Abdullah,20,,normal,RSSSF
+200506-0105,Al-Jaish,Iyad Jassim,10,,penalti,RSSSF
+200506-0106,Al-Shorta,Mustafa Karim,3,,normal,RSSSF
+200506-0106,Al-Shorta,Mustafa Karim,52,,normal,RSSSF
+200506-0106,Al-Shorta,Hasan Ali,56,,normal,RSSSF
+200506-0108,Al-Quwa Al-Jawiya,Luwai Salah,72,,normal,RSSSF
+200506-0108,Al-Sinaa,Samih Sabih,68,,normal,RSSSF
+200506-0110,Al-Karkh,Munthir Khalaf,70,,normal,RSSSF
+200506-0110,Al-Karkh,Ahmad Abdul Hussain,73,,normal,RSSSF
+200506-0110,Al-Karkh,Sinan Fawzi,90,,normal,RSSSF
+200506-0112,Al-Quwa Al-Jawiya,Muhammad Abdul Hasan,50,,normal,RSSSF
+200506-0113,Al-Sinaa,Muhammad Yousif,44,,normal,RSSSF
+200506-0113,Al-Sulaikh,Likaa Ahmad,5,,normal,RSSSF
+200506-0114,Al-Jaish,Haider Azzam,30,,normal,RSSSF
+200506-0116,Al-Karkh,Sinan Fawzi,35,,normal,RSSSF
+200506-0117,Al-Sulaikh,Abbas Hatim,90,3,normal,RSSSF
+200506-0117,Al-Quwa Al-Jawiya,Farid Majeed,2,,normal,RSSSF
+200506-0117,Al-Quwa Al-Jawiya,Farid Majeed,22,,normal,RSSSF
+200506-0117,Al-Quwa Al-Jawiya,Safwan Abdul Ghani,57,,normal,RSSSF
+200506-0118,Al-Jaish,Amir ubaid,45,,normal,RSSSF
+200506-0118,Al-Jaish,Amir ubaid,90,,normal,RSSSF
+200506-0118,Diyala,Ahmad Karim,75,,normal,RSSSF
+200506-0119,Al-Quwa Al-Jawiya,Ali Mansour,56,,normal,RSSSF
+200506-0119,Al-Quwa Al-Jawiya,Walid Dahad,90,,normal,RSSSF
+200506-0119,Al-Jaish,Mustafa Mahmoud,22,,normal,RSSSF
+200506-0119,Al-Jaish,Mustafa Mahmoud,69,,normal,RSSSF
+200506-0120,Al-Quwa Al-Jawiya,Ali Mansour,18,,normal,RSSSF
+200506-0121,Al-Shorta,Mustafa Karim,17,,penalti,RSSSF
+200506-0121,Al-Shorta,Mustafa Karim,34,,normal,RSSSF
+200506-0121,Al-Jaish,Ali Nasif,4,,normal,RSSSF
+200506-0122,Al-Sinaa,Muhanad Yousif,26,,normal,RSSSF
+200506-0124,Al-Shorta,Mustafa Karim,1,,normal,RSSSF
+200506-0124,Al-Shorta,Khalid Saad,4,,normal,RSSSF
+200506-0125,Al-Karkh,Aous Ibrahim,39,,normal,RSSSF
+200506-0125,Al-Karkh,Yassir Yahya,75,,normal,RSSSF
+200506-0126,Al-Shorta,Bashar Saad,64,,normal,RSSSF
+200506-0128,Duhok,Khalid Musher,59,,normal,RSSSF
+200506-0128,Duhok,Khalid Musher,60,,normal,RSSSF
+200506-0128,Duhok,Amad Ismail,68,,normal,RSSSF
+200506-0129,Ararat de Erbil,Dhafar Turki,48,,penalti,RSSSF
+200506-0130,Al-Talaba,Ahmed Salah,8,,normal,RSSSF
+200506-0130,Al-Talaba,Ahmed Salah,55,,normal,RSSSF
+200506-0130,Al-Talaba,Ahmed Salah,73,,normal,RSSSF
+200506-0132,Zakho,Marwan Wais,28,,normal,RSSSF
+200506-0132,Ararat de Erbil,Dolar Shino,27,,normal,RSSSF
+200506-0133,Kirkuk,Hussein Abdullah,90,1,normal,RSSSF
+200506-0135,Al-Talaba,Aqil Hussein,40,,normal,RSSSF
+200506-0135,Al-Talaba,Alaa Kadhim,76,,normal,RSSSF
+200506-0135,Al-Talaba,Alaa Kadhim,85,,normal,RSSSF
+200506-0135,Al-Talaba,Alaa Kadhim,90,2,normal,RSSSF
+200506-0136,Erbil,Qusai Abdul-Wahid,45,,normal,RSSSF
+200506-0136,Ararat de Erbil,Shirzad Mohammed,90,,normal,RSSSF
+200506-0138,Kirkuk,Salar Abdul-Jabar,13,,normal,RSSSF
+200506-0138,Sirwan,Samal Kamal,26,,normal,RSSSF
+200506-0139,Erbil,Samir Saeed,52,,normal,RSSSF
+200506-0140,Duhok,Mohammed Yousef,87,,normal,RSSSF
+200506-0141,Sirwan,Salim Khanjer,16,,normal,RSSSF
+200506-0141,Sirwan,Saman Kamal,54,,normal,RSSSF
+200506-0141,Sirwan,Shursh Ali,80,,normal,RSSSF
+200506-0142,Zakho,Jaber Shaker,3,,normal,RSSSF
+200506-0142,Zakho,Barush Jaber,90,,normal,RSSSF
+200506-0143,Duhok,Muhammad Abdul Hamid,15,,normal,RSSSF
+200506-0144,Al-Talaba,Muhammad Judiaa,68,,normal,RSSSF
+200506-0145,Zakho,Masood Salih,12,,normal,RSSSF
+200506-0145,Zakho,Baroz Jadir,32,,normal,RSSSF
+200506-0147,Al-Talaba,Halkurd M. Muhammad,60,,normal,RSSSF
+200506-0147,Al-Talaba,Muhammad Judiaa,65,,normal,RSSSF
+200506-0148,Al-Talaba,Muhammad Judaia,3,,normal,RSSSF
+200506-0148,Al-Talaba,Alaa Kalaf,58,,normal,RSSSF
+200506-0149,Sirwan,Saman Kamal,1,,normal,RSSSF
+200506-0149,Duhok,Munim Yousif,38,,normal,RSSSF
+200506-0150,Kirkuk,Haider Salim,39,,normal,RSSSF
+200506-0150,Kirkuk,Khalid Kadim,45,,normal,RSSSF
+200506-0151,Kirkuk,Ahmad Judaia,65,,normal,RSSSF
+200506-0151,Kirkuk,Basil Mahmoud,87,,normal,RSSSF
+200506-0151,Al-Talaba,Alaa Kadim,55,,normal,RSSSF
+200506-0151,Al-Talaba,Akil Hussain,60,,normal,RSSSF
+200506-0151,Al-Talaba,Alaa Kalaf,89,,normal,RSSSF
+200506-0152,Erbil,Abbas Hasan,12,,normal,RSSSF
+200506-0152,Erbil,Rafid Badir Aldeen,60,,normal,RSSSF
+200506-0152,Erbil,Khalid M. Sabbar,83,,normal,RSSSF
+200506-0152,Erbil,Kusai Abdul Wahid,90,,normal,RSSSF
+200506-0152,Sirwan,Yasir Idan,17,,normal,RSSSF
+200506-0153,Ararat de Erbil,Kifi Najim,80,,normal,RSSSF
+200506-0154,Erbil,Kusai Abdul Wahid,33,,normal,RSSSF
+200506-0156,Sirwan,Yasin Abid Munaf,8,,normal,RSSSF
+200506-0156,Sirwan,Saman Kamal,67,,normal,RSSSF
+200506-0156,Kirkuk,Hussain Abdullah,28,,normal,RSSSF
+200506-0158,Al-Talaba,Alaa Kalaf,14,,normal,RSSSF
+200506-0158,Sirwan,Fuwad Abbas,5,,normal,RSSSF
+200506-0158,Sirwan,Saman Kamal,10,,normal,RSSSF
+200506-0159,Erbil,Kusai Abdul Wahid,30,,normal,RSSSF
+200506-0159,Erbil,Rafid Badir Aldeen,69,,normal,RSSSF
+200506-0161,Kirkuk,Ahmad Judaiaa,90,3,penalti,RSSSF
+200506-0162,Zakho,Adil Abid Zaid,62,,normal,RSSSF
+200506-0162,Kirkuk,Nabil Athil,71,,normal,RSSSF
+200506-0162,Kirkuk,Hussain Abdullah,89,,normal,RSSSF
+200506-0164,Duhok,Muhammad Yousif,44,,normal,RSSSF
+200506-0165,Duhok,Biwar Hasan,15,,normal,RSSSF
+200506-0165,Duhok,Amad Ismail,61,,normal,RSSSF
+200506-0165,Duhok,Ahmad Hanon,74,,normal,RSSSF
+200506-0165,Ararat de Erbil,Karzan Abdullah,71,,normal,RSSSF
+200506-0166,Sirwan,Salim Khanger,38,,normal,RSSSF
+200506-0167,Al-Talaba,Alaa Kalaf,45,,normal,RSSSF
+200506-0167,Al-Talaba,Alaa Kalaf,88,,normal,RSSSF
+200506-0167,Al-Talaba,Alaa Kalaf,90,,normal,RSSSF
+200506-0167,Al-Talaba,Ali Abbas,50,,normal,RSSSF
+200506-0167,Al-Talaba,Alaa Kadim,64,,normal,RSSSF
+200506-0167,Al-Talaba,Muhammad Kalaf,84,,normal,RSSSF
+200506-0169,Erbil,Kusai Abdul Wahid,35,,normal,RSSSF
+200506-0170,Samarra,Muhammad Shakir,47,,normal,RSSSF
+200506-0171,Al-Minaa,Nassir Talaa,2,,normal,RSSSF
+200506-0171,Al-Minaa,Alaa Abdul Hussain,25,,normal,RSSSF
+200506-0171,Erbil,Abbas Hasan,8,,normal,RSSSF
+200506-0171,Erbil,own goal,23,,normal,RSSSF
+200506-0172,Samarra,Muaid Taha,37,,normal,RSSSF
+200506-0172,Samarra,Muaid Taha,80,,normal,RSSSF
+200506-0172,Erbil,Salah Aldeen Siyamend,76,,normal,RSSSF
+200506-0173,Al-Minaa,Alaa Abdul Hussain,35,,normal,RSSSF
+200506-0173,Al-Minaa,Nawaf Falah,41,,normal,RSSSF
+200506-0173,Samarra,Muaid Taha,60,,normal,RSSSF
+200506-0174,Erbil,Mudhir Ahmad,47,,normal,RSSSF
+200506-0174,Erbil,Shwan Mamo,72,,normal,RSSSF
+200506-0174,Erbil,Kifi Abdul Rahman,81,,normal,RSSSF
+200506-0175,Al-Zawraa,Alaa Abdul Zahraa,3,,normal,RSSSF
+200506-0175,Al-Zawraa,Alaa Abdul Zahraa,59,,normal,RSSSF
+200506-0176,Al-Jaish,Mustafa Mahmoud,8,,normal,RSSSF
+200506-0176,Al-Jaish,Mustafa Mahmoud,82,,normal,RSSSF
+200506-0176,Duhok,Khalid Mushir,31,,penalti,RSSSF
+200506-0178,Al-Zawraa,Haider Abdul Amir,39,,normal,RSSSF
+200506-0178,Al-Zawraa,Husham Muhammad,56,,normal,RSSSF
+200506-0178,Al-Zawraa,Husham Muhammad,80,,normal,RSSSF
+200506-0179,Duhok,Zirfan Muhammad,8,,normal,RSSSF
+200506-0179,Duhok,Biwar Hasan,42,,normal,RSSSF
+200506-0181,Al-Shorta,Hashim Rida,23,,normal,RSSSF
+200506-0181,Karbalaa,Sahib Abbas,61,,penalti,RSSSF
+200506-0181,Karbalaa,Sahib Abbas,67,,normal,RSSSF
+200506-0182,Karbalaa,Mazin Jalil,88,,normal,RSSSF
+200506-0183,Al-Najaf,Yassir Abdul Razzak,35,,normal,RSSSF
+200506-0183,Al-Najaf,Ali Muhammad,52,,normal,RSSSF
+200506-0184,Karbalaa,Sahib Abbas,88,,penalti,RSSSF
+200506-0184,Al-Shorta,Ali Salah,18,,normal,RSSSF
+200506-0184,Al-Shorta,Khalid Saad,21,,normal,RSSSF
+200506-0184,Al-Shorta,Mustafa Karim,22,,normal,RSSSF
+200506-0184,Al-Shorta,Mustafa Karim,80,,normal,RSSSF
+200506-0185,Al-Najaf,Karrar Jasim,42,,normal,RSSSF
+200506-0185,Al-Najaf,Karrar Jasim,45,,normal,RSSSF
+200506-0185,Al-Najaf,Karrar Jasim,78,,normal,RSSSF
+200506-0185,Karbalaa,Sahib Abbas,8,,normal,RSSSF
+200506-0187,Al-Talaba,Alaa Kalaf,4,,normal,RSSSF
+200506-0187,Al-Talaba,Ali Jabir,7,,normal,RSSSF
+200506-0187,Al-Talaba,Ali Jabir,90,,normal,RSSSF
+200506-0187,Al-Talaba,Alaa Kadim,53,,normal,RSSSF
+200506-0187,Maysan,Rasul Chasib,43,,normal,RSSSF
+200506-0187,Maysan,Hamid Nassir,50,,normal,RSSSF
+200506-0188,Maysan,Haider Ibrahim,85,,normal,RSSSF
+200506-0188,Al-Quwa Al-Jawiya,Radi Shnaishil,25,,normal,RSSSF
+200506-0189,Al-Talaba,Bassim Abbas,9,,normal,RSSSF
+200506-0190,Maysan,Hamid Nassir,55,,normal,RSSSF
+200506-0190,Al-Talaba,Alaa Kadim,67,,normal,RSSSF
+200506-0191,Al-Quwa Al-Jawiya,Hussain Ali,28,,normal,RSSSF
+200506-0191,Al-Quwa Al-Jawiya,Ali Hussain Ruhima,38,,penalti,RSSSF
+200506-0191,Al-Quwa Al-Jawiya,Walid Dahad,84,,normal,RSSSF
+200506-0192,Al-Talaba,Halkurd Muhammad,72,,normal,RSSSF
+200506-0192,Al-Quwa Al-Jawiya,Ali Mansour,22,,normal,RSSSF
+200506-0192,Al-Quwa Al-Jawiya,own goal,47,,normal,RSSSF
+200506-0192,Al-Quwa Al-Jawiya,Farid Majid,80,,normal,RSSSF
+200506-0193,Al-Najaf,Saeed Muhsin,3,,normal,RSSSF
+200506-0193,Al-Najaf,Yassir Abdul Razzak,12,,normal,RSSSF
+200506-0193,Al-Najaf,Yassir Abdul Razzak,82,,normal,RSSSF
+200506-0193,Al-Najaf,Nabil Abbas,32,,normal,RSSSF
+200506-0193,Erbil,Kusai Abdul Wahid,90,,penalti,RSSSF
+200506-0194,Al-Quwa Al-Jawiya,Ali Mansour,50,,normal,RSSSF
+200506-0194,Al-Zawraa,Hisham Muhammad,3,,normal,RSSSF
+200506-0196,Erbil,Muwafak Younis,89,,normal,RSSSF
+200506-0196,Al-Najaf,Diaa Falih,80,,normal,RSSSF
+200607-0001,Maysan,Ehab Ibrahim,90,,normal,RSSSF
+200607-0002,Karbalaa,Malik Abbas,86,,normal,RSSSF
+200607-0002,Al-Minaa,Hussam Ibrahim,59,,normal,RSSSF
+200607-0003,Al-Najaf,Jassib Sultan,16,,normal,RSSSF
+200607-0003,Al-Najaf,Mohammed Hadi,48,,normal,RSSSF
+200607-0003,Naft Al-Basra,Yousef Barak,10,,normal,RSSSF
+200607-0004,Al-Minaa,Sajjad Abdul Kadim,17,,normal,RSSSF
+200607-0004,Al-Minaa,Ihsan Hadi,19,,normal,RSSSF
+200607-0004,Al-Shatra,Haider Rahim,60,,normal,RSSSF
+200607-0006,Naft Al-Basra,Asaad Kareem,83,,normal,RSSSF
+200607-0007,Al-Minaa,Mukhlis Abdul Sattar,20,,normal,RSSSF
+200607-0008,Karbalaa,Maitham Hamza,19,,normal,RSSSF
+200607-0008,Karbalaa,Maitham Hamza,77,,normal,RSSSF
+200607-0008,Karbalaa,Ali Jabbar,65,,normal,RSSSF
+200607-0008,Karbalaa,Hussain Rida,86,,normal,RSSSF
+200607-0010,Naft Al-Basra,Mahmoud Yassir,8,,normal,RSSSF
+200607-0010,Naft Al-Basra,Alaa Asi,80,,normal,RSSSF
+200607-0010,Maysan,Uday Ismail,89,,penalti,RSSSF
+200607-0011,Al-Najaf,Diaa Falih,90,3,normal,RSSSF
+200607-0012,Al-Shatra,Khalid Harbi,35,,normal,RSSSF
+200607-0013,Naft Al-Basra,Alaa Asi,39,,normal,RSSSF
+200607-0013,Karbalaa,Haider Tali,82,,normal,RSSSF
+200607-0014,Maysan,Thair Majid,44,,normal,RSSSF
+200607-0014,Al-Najaf,Saeed Muhsin,16,,normal,RSSSF
+200607-0014,Al-Najaf,Hatim Sahib,61,,normal,RSSSF
+200607-0015,Al-Minaa,Sajjad Abdul Kadim,40,,normal,RSSSF
+200607-0015,Al-Minaa,Sajjad Abdul Kadim,46,,normal,RSSSF
+200607-0015,Al-Minaa,Husam Ibrahim,73,,normal,RSSSF
+200607-0015,Al-Minaa,Mukhlis Abdul Sattar,88,,normal,RSSSF
+200607-0016,Al-Najaf,Hatim Sahib,14,,normal,RSSSF
+200607-0016,Al-Najaf,Falah Hasan,32,,normal,RSSSF
+200607-0016,Al-Najaf,Fuwad Jawad,80,,penalti,RSSSF
+200607-0016,Al-Najaf,Muhammad Hadi,86,,normal,RSSSF
+200607-0018,Karbalaa,Ali Jabber,33,,normal,RSSSF
+200607-0018,Karbalaa,Sahib Abbas,62,,normal,RSSSF
+200607-0018,Maysan,own goal,44,,normal,RSSSF
+200607-0018,Maysan,Ehab Ibrahim,90,3,normal,RSSSF
+200607-0019,Al-Minaa,Husam Ibrahim,37,,normal,RSSSF
+200607-0019,Al-Minaa,Ihsan Hadi,78,,normal,RSSSF
+200607-0019,Naft Al-Basra,Alaa Asi,46,,normal,RSSSF
+200607-0020,Al-Furat,Muhammad Salih,19,,normal,RSSSF
+200607-0020,Maysan,Raad Muhammad,41,,normal,RSSSF
+200607-0020,Maysan,Ahmad Muhammad,86,,normal,RSSSF
+200607-0020,Maysan,Udai Ismail,90,2,normal,RSSSF
+200607-0021,Karbalaa,Sahib Abbas,11,,normal,RSSSF
+200607-0022,Al-Shatra,Hussain Jawad,42,,normal,RSSSF
+200607-0022,Al-Shatra,Ali Rahim,54,,normal,RSSSF
+200607-0022,Al-Shatra,Khalid Hussain,64,,normal,RSSSF
+200607-0022,Al-Shatra,Jassim Muhammad,78,,normal,RSSSF
+200607-0023,Al-Minaa,Naïf Falah,46,,normal,RSSSF
+200607-0023,Karbalaa,Sahib Abbas,37,,normal,RSSSF
+200607-0024,Al-Shatra,Khalid Harbi,30,,normal,RSSSF
+200607-0024,Al-Minaa,Hussam Ibrahim,70,,normal,RSSSF
+200607-0025,Al-Furat,Sami Aziz,73,,normal,RSSSF
+200607-0025,Al-Furat,Alaa Ubaid,79,,normal,RSSSF
+200607-0025,Naft Al-Basra,Muhammad Hashim,89,,normal,RSSSF
+200607-0027,Al-Minaa,Hussam Ibrahim,61,,normal,RSSSF
+200607-0027,Al-Minaa,Naïf Falah,73,,normal,RSSSF
+200607-0028,Al-Shatra,Khalid Harbi,54,,normal,RSSSF
+200607-0028,Al-Furat,Muhammad Mizhir,74,,normal,RSSSF
+200607-0028,Al-Furat,Hamid Hadi,77,,normal,RSSSF
+200607-0030,Al-Minaa,Hussam Ibrahim,36,,normal,RSSSF
+200607-0031,Karbalaa,Sahib Abbas,53,,normal,RSSSF
+200607-0031,Naft Al-Basra,Yousif Barrak,90,3,normal,RSSSF
+200607-0032,Karbalaa,Sahib Abbas,15,,normal,RSSSF
+200607-0034,Al-Furat,Sami Aziz,87,,normal,RSSSF
+200607-0034,Al-Najaf,Saeed Muhsin,36,,normal,RSSSF
+200607-0034,Al-Najaf,Aqeel Muhammad,77,,normal,RSSSF
+200607-0035,Al-Minaa,Mukhlis Abdul Sattar,40,,normal,RSSSF
+200607-0036,Maysan,Udai Ismail,90,,penalti,RSSSF
+200607-0036,Al-Furat,Sami Aziz,85,,normal,RSSSF
+200607-0037,Karbalaa,Sahib Abbas,31,,penalti,RSSSF
+200607-0037,Karbalaa,Mushtak Sallal,67,,normal,RSSSF
+200607-0040,Al-Najaf,Suhail Naeem,5,,normal,RSSSF
+200607-0043,Samarra,Ashraf Kamil,9,,normal,RSSSF
+200607-0043,Al-Mosul,Ahmed Naiq,7,,normal,RSSSF
+200607-0043,Al-Mosul,Arkan Howas,53,,normal,RSSSF
+200607-0044,Erbil,Mustafa Karim,3,,normal,RSSSF
+200607-0044,Erbil,Mustafa Karim,8,,normal,RSSSF
+200607-0044,Erbil,Ahmed Salah,67,,normal,RSSSF
+200607-0044,Erbil,Ali Hussein Rahema,87,,penalti,RSSSF
+200607-0045,Sirwan,Mudhafar Hussein,23,,normal,RSSSF
+200607-0046,Kirkuk,Nabil Atheel,40,,normal,RSSSF
+200607-0046,Erbil,Mustafa Karim,8,,normal,RSSSF
+200607-0046,Erbil,Shirzad Mohammed,90,5,normal,RSSSF
+200607-0047,Sulaymaniya,Hulgard Mulla-Mohammed,34,,normal,RSSSF
+200607-0047,Sirwan,Mohammed Daleel,64,,normal,RSSSF
+200607-0048,Duhok,Khalid Musher,13,,normal,RSSSF
+200607-0048,Duhok,Khalid Musher,70,,normal,RSSSF
+200607-0048,Samarra,Ashraf Kamil,55,,normal,RSSSF
+200607-0049,Sulaymaniya,Halkurd Mulla Muhammad,22,,penalti,RSSSF
+200607-0049,Erbil,Yassir Raad,5,,normal,RSSSF
+200607-0049,Erbil,Ahmad Salah,90,1,normal,RSSSF
+200607-0050,Duhok,Azad Ahmad,23,,normal,RSSSF
+200607-0051,Sirwan,Haider Hamid,38,,normal,RSSSF
+200607-0051,Sirwan,Ali Usama,79,,normal,RSSSF
+200607-0051,Al-Mosul,Hasan al-Sufyan,41,,normal,RSSSF
+200607-0052,Samarra,Ali Hussain,57,,normal,RSSSF
+200607-0052,Samarra,Ali Hussain,72,,normal,RSSSF
+200607-0053,Sirwan,Haider Hamid,25,,penalti,RSSSF
+200607-0055,Sulaymaniya,Salar Ahmad,90,,normal,RSSSF
+200607-0056,Sulaymaniya,Buran Abdul Kareem,39,,normal,RSSSF
+200607-0056,Sulaymaniya,Halkurd Mulla Muhammad,44,,normal,RSSSF
+200607-0056,Sulaymaniya,Halkurd Mulla Muhammad,85,,penalti,RSSSF
+200607-0056,Samarra,Ashraf Kamil,49,,normal,RSSSF
+200607-0056,Samarra,Muhammad Mahmoud,57,,normal,RSSSF
+200607-0057,Kirkuk,Aiyad Jedaie,56,,normal,RSSSF
+200607-0058,Duhok,Muhammad Yousif,78,,normal,RSSSF
+200607-0058,Sirwan,Fuwad Abbas,55,,normal,RSSSF
+200607-0059,Erbil,Shirazd Muhammad,51,,normal,RSSSF
+200607-0059,Erbil,Ahmad Salah,69,,normal,RSSSF
+200607-0059,Erbil,Ahmad Salah,79,,penalti,RSSSF
+200607-0059,Erbil,Mustafa Kareem,76,,normal,RSSSF
+200607-0060,Sulaymaniya,Rafid Ibrahim,25,,normal,RSSSF
+200607-0060,Sulaymaniya,Halkurd Mulla Muhammad,34,,normal,RSSSF
+200607-0060,Al-Mosul,Mahmoud Nadim,56,,normal,RSSSF
+200607-0061,Sirwan,Yassir Iydan,48,,normal,RSSSF
+200607-0061,Erbil,Ahmad Salah,13,,normal,RSSSF
+200607-0062,Erbil,Rafid Badir al-Deen,48,,normal,RSSSF
+200607-0063,Duhok,Khalid Mushir,44,,penalti,RSSSF
+200607-0064,Kirkuk,Darwan Kadir,30,,normal,RSSSF
+200607-0064,Sirwan,Muhammed Mustafa,35,,normal,RSSSF
+200607-0065,Duhok,Khalid Mushir,77,,normal,RSSSF
+200607-0065,Duhok,Khalid Mushir,85,,normal,RSSSF
+200607-0065,Erbil,Ahmad Salah,61,,normal,RSSSF
+200607-0066,Sirwan,Saman Jamal,85,,normal,RSSSF
+200607-0066,Sulaymaniya,Halkurd Mulla Muhammed,13,,normal,RSSSF
+200607-0066,Sulaymaniya,Halkurd Mulla Muhammed,66,,normal,RSSSF
+200607-0067,Samarra,Hamadi Ahmad,50,,normal,RSSSF
+200607-0067,Duhok,Khalid Mushir,87,,normal,RSSSF
+200607-0068,Duhok,Ali Jawad,35,,normal,RSSSF
+200607-0069,Sirwan,Hasan Ali,30,,normal,RSSSF
+200607-0072,Erbil,Muwafak Younis,14,,normal,RSSSF
+200607-0072,Erbil,Haitham Kadim,44,,normal,RSSSF
+200607-0072,Kirkuk,own goal,65,,normal,RSSSF
+200607-0073,Duhok,Ali Abdullah,28,,normal,RSSSF
+200607-0073,Duhok,Ali Jawad,48,,normal,RSSSF
+200607-0073,Sulaymaniya,Halkurd M. Muhammed,82,,normal,RSSSF
+200607-0074,Al-Mosul,Ali Usama,30,,normal,RSSSF
+200607-0074,Erbil,Mustafa Karim,68,,penalti,RSSSF
+200607-0074,Erbil,Muwafak Younis,85,,normal,RSSSF
+200607-0076,Sulaymaniya,Burhan Abdul Karim,35,,normal,RSSSF
+200607-0078,Erbil,Muhammad Hama Khan,51,,normal,RSSSF
+200607-0079,Samarra,Muhanad Hussain,38,,normal,RSSSF
+200607-0079,Sulaymaniya,Burhan Abdul Karim,90,,normal,RSSSF
+200607-0080,Al-Mosul,Mahmoud Nadim,40,,normal,RSSSF
+200607-0080,Kirkuk,Munim Mishaal,74,,normal,RSSSF
+200607-0082,Samarra,Khalid Salih,37,,normal,RSSSF
+200607-0082,Erbil,Safwan Abdul Ghani,64,,normal,RSSSF
+200607-0083,Al-Mosul,Muhannad Ismail,88,,normal,RSSSF
+200607-0083,Sulaymaniya,Ahmad Salar,55,,normal,RSSSF
+200607-0084,Sirwan,Amir Mushrif,37,,normal,RSSSF
+200607-0084,Sirwan,Falah Jahid,90,4,normal,RSSSF
+200607-0084,Duhok,Ali Jawad,4,,normal,RSSSF
+200607-0085,Al-Shorta,Mustafa Mahmoud,15,,normal,RSSSF
+200607-0085,Al-Shorta,Ali Saad,45,,normal,RSSSF
+200607-0085,Al-Shorta,Kais Tarik,90,,normal,RSSSF
+200607-0086,Al-Quwa Al-Jawiya,Alaa Abdul Wahid,12,,normal,RSSSF
+200607-0086,Al-Quwa Al-Jawiya,Kusai Abdul Wahid,15,,normal,RSSSF
+200607-0086,Al-Quwa Al-Jawiya,Kusai Abdul Wahid,50,,normal,RSSSF
+200607-0086,Al-Quwa Al-Jawiya,Amjad Radi,90,2,normal,RSSSF
+200607-0086,Al-Jaish,Durgham Ali,89,,normal,RSSSF
+200607-0087,Al-Shorta,Bashar Saad,1,,normal,RSSSF
+200607-0088,Al-Sinaa,Muaid Judi,85,,normal,RSSSF
+200607-0089,Al-Shorta,Ali Saad,11,,normal,RSSSF
+200607-0091,Al-Sinaa,Iyad Shalan,28,,normal,RSSSF
+200607-0091,Al-Sinaa,Iyad Shalan,71,,penalti,RSSSF
+200607-0091,Al-Quwa Al-Jawiya,Ali Khudair,25,,normal,RSSSF
+200607-0091,Al-Quwa Al-Jawiya,own goal,69,,normal,RSSSF
+200607-0091,Al-Quwa Al-Jawiya,Muhanad Yousif,80,,normal,RSSSF
+200607-0091,Al-Quwa Al-Jawiya,Muhanad Yousif,90,,normal,RSSSF
+200607-0092,Al-Shorta,Ali Saad,25,,normal,RSSSF
+200607-0092,Al-Shorta,Taysir Abdul Hussain,59,,normal,RSSSF
+200607-0092,Al-Shorta,Amir Sabah,67,,normal,RSSSF
+200607-0093,Al-Quwa Al-Jawiya,Ali Khusiar,15,,normal,RSSSF
+200607-0093,Al-Quwa Al-Jawiya,Ali Khusiar,87,,normal,RSSSF
+200607-0093,Al-Quwa Al-Jawiya,Amjad Radi,40,,normal,RSSSF
+200607-0094,Al-Shorta,Ali Saad,30,,normal,RSSSF
+200607-0094,Al-Shorta,Anmar Salam,71,,normal,RSSSF
+200607-0095,Al-Shorta,Ali Salah,11,,normal,RSSSF
+200607-0095,Al-Shorta,Ali Salah,71,,normal,RSSSF
+200607-0095,Al-Quwa Al-Jawiya,Muhanad Yousif,15,,normal,RSSSF
+200607-0097,Al-Zawraa,Muslim Mubarak,73,,normal,RSSSF
+200607-0097,Al-Naft,Kusai Hashim,72,,normal,RSSSF
+200607-0098,Al-Kahrabaa,Ahmah Hanoon,68,,normal,RSSSF
+200607-0098,Al-Kahrabaa,Muhannad Muhammad Ali,90,,normal,RSSSF
+200607-0100,Al-Zawraa,Muslim Mubarak,34,,normal,RSSSF
+200607-0100,Al-Zawraa,Muslim Mubarak,82,,normal,RSSSF
+200607-0102,Al-Naft,Kusai Hashim,49,,penalti,RSSSF
+200607-0102,Al-Talaba,Husain Ali,40,,normal,RSSSF
+200607-0102,Al-Talaba,Yassir Abdul Muhsin,62,,normal,RSSSF
+200607-0104,Al-Zawraa,Ali Yousif,30,,normal,RSSSF
+200607-0104,Al-Zawraa,Sinan Fawzi,45,,normal,RSSSF
+200607-0105,Al-Naft,Asaad Abdul Nabi,13,,normal,RSSSF
+200607-0105,Al-Naft,Asaad Abdul Nabi,87,,normal,RSSSF
+200607-0107,Al-Naft,Jabil Shakir,9,,normal,RSSSF
+200607-0107,Al-Zawraa,Abdul Salam Abud,60,,normal,RSSSF
+200607-0108,Al-Kahrabaa,Ahmad Hanon,90,,penalti,RSSSF
+200607-0108,Al-Talaba,Hussain Ali,11,,normal,RSSSF
+200607-0108,Al-Talaba,Alaa Ghazi,56,,normal,RSSSF
+200607-0108,Al-Talaba,Yassir Abdul Muhsin,62,,normal,RSSSF
+200607-0110,Al-Kahrabaa,Ahmad Hanon,80,,penalti,RSSSF
+200607-0111,Al-Talaba,Alaa Ghazi,25,,normal,RSSSF
+200607-0111,Al-Talaba,Hussain Ali,75,,normal,RSSSF
+200607-0111,Al-Naft,Raad Hamoudy,58,,normal,RSSSF
+200607-0112,Al-Zawraa,Haider Sabah,4,,normal,RSSSF
+200607-0112,Al-Zawraa,Musa Sattar,43,,normal,RSSSF
+200607-0113,Al-Naft,Asaad Abdul Nabi,66,,normal,RSSSF
+200607-0113,Al-Naft,Asaad Abdul Nabi,90,2,normal,RSSSF
+200607-0113,Al-Naft,Alaa Khalid,74,,normal,RSSSF
+200607-0113,Al-Kahrabaa,Ahmad Hasan Hanash,85,,normal,RSSSF
+200607-0114,Al-Kahrabaa,Hasan Naji,90,,normal,RSSSF
+200607-0114,Al-Zawraa,Wisam Kadim,55,,normal,RSSSF
+200607-0116,Al-Adala,Arshad Hussain,77,,normal,RSSSF
+200607-0119,Erbil,Ahmad Salah,48,,normal,RSSSF
+200607-0119,Erbil,Ahmad Salah,87,,normal,RSSSF
+200607-0119,Karbalaa,Hashim Rida,6,,normal,RSSSF
+200607-0120,Erbil,Mustafa Karim,15,,normal,RSSSF
+200607-0120,Erbil,Salah Aldeen Siyamend,90,1,normal,RSSSF
+200607-0120,Al-Minaa,Mukhlis Abdul Sattar,89,,normal,RSSSF
+200607-0122,Al-Talaba,Alaa Ghazi,25,,normal,RSSSF
+200607-0123,Al-Minaa,Nawaf Sallal,90,,normal,RSSSF
+200607-0124,Erbil,Haider Karman,58,,normal,RSSSF
+200607-0124,Erbil,Ahmad Salah,66,,normal,RSSSF
+200607-0125,Karbalaa,Ali Jabber,11,,normal,RSSSF
+200607-0125,Karbalaa,Sahib Abbas,35,,normal,RSSSF
+200607-0125,Al-Shorta,Taysir Abdul Hussain,78,,normal,RSSSF
+200607-0126,Al-Minaa,Usama Shayal,35,,normal,RSSSF
+200607-0126,Karbalaa,Sahib Abbas,38,,penalti,RSSSF
+200607-0126,Karbalaa,Hashim Rida,72,,normal,RSSSF
+200607-0126,Karbalaa,Haider Tali,90,1,normal,RSSSF
+200607-0127,Al-Talaba,Hussain Ali Hussain,8,,normal,RSSSF
+200607-0129,Al-Minaa,Jihad Madlol,56,,normal,RSSSF
+200607-0130,Al-Talaba,Hussain Ali Hussain,47,,normal,RSSSF
+200607-0130,Karbalaa,Mushtak Sallal,8,,normal,RSSSF
+200607-0131,Erbil,Haider Karman,41,,normal,RSSSF
+200607-0131,Erbil,Haider Karman,57,,normal,RSSSF
+200607-0131,Erbil,Shirzad Muhammed,73,,normal,RSSSF
+200607-0131,Erbil,Mustafa Karim,82,,normal,RSSSF
+200607-0132,Duhok,Jassim M. Sulaiman,73,,normal,RSSSF
+200607-0132,Al-Najaf,Suhail Naeem,9,,normal,RSSSF
+200607-0133,Al-Quwa Al-Jawiya,Ali Mansour,39,,normal,RSSSF
+200607-0134,Al-Sinaa,Alaa Khairi,68,,normal,RSSSF
+200607-0135,Al-Najaf,Chasib Sultan,77,,normal,RSSSF
+200607-0135,Al-Najaf,Saeed Muhsin,85,,normal,RSSSF
+200607-0135,Al-Zawraa,Muhannad Nassir,24,,normal,RSSSF
+200607-0138,Al-Quwa Al-Jawiya,Ali Mansour,15,,normal,RSSSF
+200607-0139,Al-Sinaa,Alaa Khairi,55,,normal,RSSSF
+200607-0139,Al-Najaf,Ali Muhammad,83,,normal,RSSSF
+200607-0141,Duhok,Jassim M. Sulaiman,19,,normal,RSSSF
+200607-0141,Al-Sinaa,Ali Kadim,7,,normal,RSSSF
+200607-0141,Al-Sinaa,Iyad Shalan,68,,normal,RSSSF
+200607-0142,Sirwan,Kamiran Ali,76,,normal,RSSSF
+200607-0142,Sirwan,Ahmad Hamid,82,,contra,RSSSF
+200607-0142,Al-Zawraa,Muhanad Nassir,65,,penalti,RSSSF
+200607-0142,Al-Zawraa,Muhanad Nassir,86,,normal,RSSSF
+200607-0143,Al-Quwa Al-Jawiya,Chasib Sultan,6,,contra,RSSSF
+200607-0143,Al-Quwa Al-Jawiya,Ali Mansour,21,,normal,RSSSF
+200607-0143,Al-Najaf,Kais Issa,30,,normal,RSSSF
+200607-0143,Al-Najaf,Falah Hasan,43,,normal,RSSSF
+200607-0144,Al-Najaf,Ali Muhammed,17,,normal,RSSSF
+200607-0144,Al-Najaf,Suhail Naeem,46,,normal,RSSSF
+200607-0144,Al-Najaf,Iyad Sadir,54,,normal,RSSSF
+200607-0144,Al-Najaf,Aqeel Muhammed,62,,normal,RSSSF
+200607-0144,Al-Najaf,Hadi Jabir,90,,penalti,RSSSF
+200607-0147,Erbil,Kusai Munir,15,,normal,RSSSF
+200607-0147,Erbil,Ahmad Salah,22,,normal,RSSSF
+200607-0148,Al-Quwa Al-Jawiya,Ali Mansour,38,,normal,RSSSF
+200607-0148,Al-Quwa Al-Jawiya,Haider Rahim,54,,normal,RSSSF
+200607-0149,Al-Najaf,Yassir Abdul Razzak,7,,normal,RSSSF
+200607-0149,Al-Najaf,Ali Muhammad,18,,normal,RSSSF
+200607-0149,Al-Talaba,Yassir Abdul Muhsin,52,,normal,RSSSF
+200607-0150,Erbil,Ahmed Salah,2,,normal,RSSSF
+200708-0001,Al-Shatra,Haidar Hamed,2,,normal,RSSSF
+200708-0001,Al-Shatra,Fawaz Aziz,85,,normal,RSSSF
+200708-0001,Al-Samawa,Amjad Ghazi,74,,normal,RSSSF
+200708-0001,Al-Samawa,Ahmed Hussein,90,2,normal,RSSSF
+200708-0002,Karbalaa,Falah Hassan,32,,normal,RSSSF
+200708-0002,Karbalaa,Mushtaq Salal,80,,normal,RSSSF
+200708-0002,Al-Minaa,Alaa Assi,52,,normal,RSSSF
+200708-0003,Maysan,Ahmed Jassim,23,,normal,RSSSF
+200708-0003,Maysan,Ammar Omran,45,,normal,RSSSF
+200708-0003,Al-Najaf,Ammar Abdul-Hussein,36,,penalti,RSSSF
+200708-0004,Al-Kufa,Abbas Jabar,11,,normal,RSSSF
+200708-0005,Al-Minaa,Alaa Assi,38,,normal,RSSSF
+200708-0005,Al-Minaa,Naif Falah,80,,normal,RSSSF
+200708-0007,Al-Najaf,Nabil Abbas,38,,normal,RSSSF
+200708-0007,Al-Najaf,Nawaf Falah,60,,normal,RSSSF
+200708-0008,Karbalaa,Ali Jaber,12,,normal,RSSSF
+200708-0008,Karbalaa,Ali Jaber,42,,normal,RSSSF
+200708-0008,Karbalaa,Ali Jaber,69,,normal,RSSSF
+200708-0008,Karbalaa,Adil Abid Zaid,21,,normal,RSSSF
+200708-0008,Karbalaa,Haitham Hamza,47,,normal,RSSSF
+200708-0073,Samarra,Muayad Taha,25,,normal,RSSSF
+200708-0073,Samarra,Mizher Ahmed,52,,normal,RSSSF
+200708-0073,Samarra,Mohanad Hussein,69,,penalti,RSSSF
+200708-0073,Zakho,Ali Marzouq,9,,normal,RSSSF
+200708-0073,Zakho,Safa Kadhim,54,,normal,RSSSF
+200708-0074,Duhok,Haidar Abdul-Razzaq,5,,normal,RSSSF
+200708-0074,Duhok,Yassir Abdul-Razzaq,33,,normal,RSSSF
+200708-0074,Sirwan,Mahmoud Jalil,90,,normal,RSSSF
+200708-0075,Erbil,Loay Salah,11,,normal,RSSSF
+200708-0075,Erbil,Muslim Mubarak,44,,normal,RSSSF
+200708-0075,Erbil,Muslim Mubarak,64,,normal,RSSSF
+200708-0075,Erbil,Haidar Sabah,70,,normal,RSSSF
+200708-0076,Pires,Mohammed Kelaf,90,,normal,RSSSF
+200708-0076,Kirkuk,Razzaq Mohammed,69,,normal,RSSSF
+200708-0077,Erbil,Muslim Mubarak,46,,normal,RSSSF
+200708-0078,Duhok,Ahmed Mimoun,86,,normal,RSSSF
+200708-0079,Sulaymaniya,Mohammed Hassan Ali,55,,normal,RSSSF
+200708-0080,Samarra,Muayad Taha,4,,normal,RSSSF
+200708-0080,Samarra,Mizher Ahmed,90,,normal,RSSSF
+200708-0082,Erbil,Ahmed Salah,10,,normal,RSSSF
+200708-0082,Erbil,Ahmed Salah,68,,normal,RSSSF
+200708-0082,Erbil,Salam Shaker,51,,normal,RSSSF
+200708-0082,Erbil,Shirzad Mohammed,89,,normal,RSSSF
+200708-0082,Samarra,Amir Obeid,35,,normal,RSSSF
+200708-0129,Al-Kahrabaa,Ali Gamal,47,,normal,RSSSF
+200708-0130,Al-Zawraa,Hassan Mohammed Zaboun,15,,normal,RSSSF
+200708-0130,Al-Zawraa,Moussa Sattar,85,,normal,RSSSF
+200708-0131,Al-Shorta,Taiseer Abdul-Hussein,5,,normal,RSSSF
+200708-0131,Al-Shorta,Hashim Ridha,10,,normal,RSSSF
+200708-0131,Al-Shorta,Amjad Kelaf,46,,normal,RSSSF
+200708-0132,Al-Sinaa,Ali Kadhim,38,,normal,RSSSF
+200708-0134,Al-Ramadi,Gazwan Mohammed,80,,normal,RSSSF
+200708-0134,Al-Jaish,Ali Aoda,50,,normal,RSSSF
+200708-0134,Al-Jaish,Ali Aoda,60,,normal,RSSSF
+200708-0135,Al-Zawraa,Abdul-Salam Aboud,30,,normal,RSSSF
+200708-0135,Al-Shorta,Amjad Kelaf,47,,normal,RSSSF
+200708-0135,Al-Shorta,Taiseer Abdul-Hussein,90,,normal,RSSSF
+200708-0137,Al-Shuala,Younis Ashour,56,,penalti,RSSSF
+200708-0137,Al-Adala,Malik Sabah,24,,normal,RSSSF
+200708-0137,Al-Adala,Hussein Jassim,75,,penalti,RSSSF
+200708-0138,Al-Quwa Al-Jawiya,Mukhlad Ali,33,,penalti,RSSSF
+200708-0138,Al-Quwa Al-Jawiya,Alaa Kelaf,37,,normal,RSSSF
+200708-0139,Al-Zawraa,Abdul-Salam Aboud,7,,normal,RSSSF
+200708-0140,Al-Talaba,Mohammed Shaker,58,,normal,RSSSF
+200708-0140,Al-Quwa Al-Jawiya,Azhar Tahar,11,,normal,RSSSF
+200708-0140,Al-Quwa Al-Jawiya,Yassir Abdul-Muhsin,76,,normal,RSSSF
+200708-0141,Al-Etisalat,Zaidoun Kamil,70,,normal,RSSSF
+200708-0141,Al-Shuala,Haidar Najim,79,,normal,RSSSF
+200708-0142,Al-Shorta,Taiseer Abdul-Hussein,18,,penalti,RSSSF
+200708-0142,Al-Shorta,Abbas Hassan,50,,normal,RSSSF
+200708-0142,Al-Shorta,Abbas Hassan,80,,normal,RSSSF
+200708-0142,Al-Shorta,Ali Saad,61,,normal,RSSSF
+200708-0142,Al-Jaish,Saad Abdul-Hussein,75,,normal,RSSSF
+200708-0145,Al-Ramadi,Omar Hamed,12,,normal,RSSSF
+200708-0145,Al-Ramadi,Mohammed Hamed,55,,normal,RSSSF
+200708-0145,Al-Quwa Al-Jawiya,Yassir Abdul-Muhsin,23,,normal,RSSSF
+200708-0145,Al-Quwa Al-Jawiya,Yassir Abdul-Muhsin,86,,normal,RSSSF
+200708-0145,Al-Quwa Al-Jawiya,Muthanna Khalid,29,,normal,RSSSF
+200708-0145,Al-Quwa Al-Jawiya,Muthanna Khalid,82,,normal,RSSSF
+200708-0145,Al-Quwa Al-Jawiya,Ahmed Ayad,35,,normal,RSSSF
+200708-0145,Al-Quwa Al-Jawiya,Akram Hashim,73,,normal,RSSSF
+200708-0145,Al-Quwa Al-Jawiya,Akram Hashim,90,,normal,RSSSF
+200708-0148,Al-Jaish,Saad Abdul-Hussein,10,,normal,RSSSF
+200708-0148,Al-Jaish,Ali Aoda,18,,normal,RSSSF
+200708-0149,Al-Shuala,Haidar Dahi,3,,normal,RSSSF
+200708-0150,Al-Talaba,Mohanad Ghalib,12,,normal,RSSSF
+200708-0150,Al-Talaba,Mustafa Basil,18,,normal,RSSSF
+200708-0320,Erbil,Ahmed Salah,90,9,normal,RSSSF
+200910-0001,Diyala,Hussein Abdullah,20,,normal,RSSSF
+200910-0001,Pires,Ahmed Hassan,9,,normal,RSSSF
+200910-0002,Al-Shirqat,Rafah Khalaf,88,,normal,RSSSF
+200910-0002,Amanat Baghdad,Ali Mansour,62,,normal,RSSSF
+200910-0003,Al-Quwa Al-Jawiya,Amjad Radhi,9,,normal,RSSSF
+200910-0004,Duhok,Jassim Mohammed Haji,40,,normal,RSSSF
+200910-0005,Samarra,Uday Salih,74,,normal,RSSSF
+200910-0006,Erbil,Muslim Mubarak,76,,normal,RSSSF
+200910-0006,Erbil,Muslim Mubarak,81,,normal,RSSSF
+200910-0006,Erbil,Loay Salah,90,5,normal,RSSSF
+200910-0006,Erbil,Hulgard Mulla Mohammed,90,6,normal,RSSSF
+200910-0007,Al-Kahrabaa,Mustafa Mahmoud,87,,penalti,RSSSF
+200910-0007,Kirkuk,Mohammed Qasim,19,,normal,RSSSF
+200910-0008,Masafi Al-Wasat,Ammar Abdul-Hassan,5,,normal,RSSSF
+200910-0008,Masafi Al-Wasat,Ammar Abdul-Hassan,39,,normal,RSSSF
+200910-0008,Masafi Al-Wasat,Ammar Abdul-Hassan,50,,normal,RSSSF
+200910-0009,Amanat Baghdad,Ahmed Ibrahim,81,,normal,RSSSF
+200910-0010,Al-Quwa Al-Jawiya,Amjad Radhi,90,,normal,RSSSF
+200910-0011,Zakho,Berwash Jadir,46,,penalti,RSSSF
+200910-0011,Zakho,Masoud Hadi,90,,normal,RSSSF
+200910-0012,Erbil,Ismaël Bangoura II,45,,normal,RSSSF
+200910-0012,Erbil,Hulgard Mulla Mohammed,90,,normal,RSSSF
+200910-0013,Al-Kahrabaa,Tai Karim,25,,normal,RSSSF
+200910-0014,Al-Mosul,Yassir Aydan,1,,normal,RSSSF
+200910-0014,Masafi Al-Wasat,Ammar Abdul-Hassan,49,,normal,RSSSF
+200910-0015,Al-Shirqat,Adil Saleem,30,,normal,RSSSF
+200910-0015,Al-Shirqat,Mohanad Salim,85,,normal,RSSSF
+200910-0015,Al-Shirqat,Mohammed Attiya,90,1,normal,RSSSF
+200910-0015,Salahaddin,Mohamed Mahmoud,20,,normal,RSSSF
+200910-0016,Samarra,Arkan Karam,26,,normal,RSSSF
+200910-0016,Samarra,Ali Hussein,60,,normal,RSSSF
+200910-0017,Erbil,Ismaël Bangoura II,24,,normal,RSSSF
+200910-0017,Erbil,Mahdi Karim,90,3,normal,RSSSF
+200910-0018,Duhok,Salar Abdul-Jabar,62,,normal,RSSSF
+200910-0018,Duhok,Adnan Attiya,71,,normal,RSSSF
+200910-0019,Al-Zawraa,Marwan Hussein,15,,normal,RSSSF
+200910-0019,Zakho,Hussein Alaa,35,,normal,RSSSF
+200910-0020,Al-Kahrabaa,Abbas Rahef,54,,normal,RSSSF
+200910-0020,Al-Kahrabaa,Abbas Rahef,58,,normal,RSSSF
+200910-0020,Pires,Hardi Saimand,15,,normal,RSSSF
+200910-0021,Al-Quwa Al-Jawiya,Razzaq Farhan,81,,normal,RSSSF
+200910-0021,Al-Quwa Al-Jawiya,Amjad Radhi,87,,normal,RSSSF
+200910-0021,Amanat Baghdad,Ameer Sabah,26,,normal,RSSSF
+200910-0022,Masafi Al-Janoob,Mustafa Mohammed,20,,normal,RSSSF
+200910-0022,Diyala,Raad Hamed,25,,normal,RSSSF
+200910-0022,Diyala,Murthi Abdul-Karim,69,,normal,RSSSF
+200910-0022,Diyala,Ahmed Nazar,90,1,normal,RSSSF
+200910-0023,Erbil,Mahdi Karim,85,,normal,RSSSF
+200910-0024,Al-Zawraa,Ali Ossama,76,,normal,RSSSF
+200910-0024,Al-Zawraa,Jaber Shaker,90,,normal,RSSSF
+200910-0025,Amanat Baghdad,Ameer Sabah,24,,normal,RSSSF
+200910-0026,Duhok,Mohammed Saad,7,,normal,RSSSF
+200910-0026,Duhok,Khalid Musher,18,,normal,RSSSF
+200910-0027,Al-Kahrabaa,Abbas Rahif,12,,normal,RSSSF
+200910-0027,Al-Kahrabaa,Tai Karim,26,,normal,RSSSF
+200910-0027,Al-Kahrabaa,Ahmed Hassan Hanoush,37,,normal,RSSSF
+200910-0027,Al-Kahrabaa,Ahmed Murad,74,,normal,RSSSF
+200910-0027,Al-Kahrabaa,Nabil Sabah,90,1,normal,RSSSF
+200910-0028,Al-Quwa Al-Jawiya,Amjad Radhi,35,,normal,RSSSF
+200910-0028,Al-Quwa Al-Jawiya,Amjad Radhi,51,,normal,RSSSF
+200910-0028,Al-Quwa Al-Jawiya,Razzaq Farhan,62,,normal,RSSSF
+200910-0028,Al-Quwa Al-Jawiya,Ahmed Khudhair,83,,normal,RSSSF
+200910-0028,Masafi Al-Wasat,Yassir Saadi,57,,normal,RSSSF
+200910-0028,Masafi Al-Wasat,Hammam Salih,90,,normal,RSSSF
+200910-0028,Masafi Al-Wasat,Haidar Rasheed Hassan,90,1,normal,RSSSF
+200910-0029,Pires,Karzan Mohammed,10,,normal,RSSSF
+200910-0029,Pires,Burhan Abdul-Karim,15,,normal,RSSSF
+200910-0029,Pires,Ossama Shayal,72,,normal,RSSSF
+200910-0029,Pires,Ossama Shayal,88,,normal,RSSSF
+200910-0029,Pires,Alaa Kelaf,74,,normal,RSSSF
+200910-0029,Pires,Hawzan Azad,80,,normal,RSSSF
+200910-0029,Pires,Nejarvan Shukri,85,,penalti,RSSSF
+200910-0030,Kirkuk,Ali Hussein,86,,normal,RSSSF
+200910-0030,Al-Shirqat,Farhan Hamad,1,,normal,RSSSF
+200910-0030,Al-Shirqat,Adil Saleem,7,,normal,RSSSF
+200910-0032,Al-Shirqat,Farhan Hamad,81,,normal,RSSSF
+200910-0032,Samarra,Hamadi Ahmed,89,,normal,RSSSF
+200910-0033,Amanat Baghdad,Taiseer Abdul-Hussein,87,,normal,RSSSF
+200910-0033,Salahaddin,Mohammed Mahmoud,73,,normal,RSSSF
+200910-0034,Masafi Al-Wasat,Rafid Ibrahim,29,,normal,RSSSF
+200910-0035,Al-Kahrabaa,Ghassan Mohammed,9,,normal,RSSSF
+200910-0035,Al-Kahrabaa,Tai Karim,32,,normal,RSSSF
+200910-0036,Erbil,Ismaël Bangoura II,30,,normal,RSSSF
+200910-0037,Al-Zawraa,Ali Ossama,24,,normal,RSSSF
+200910-0037,Al-Zawraa,Mustafa Ahmed,35,,normal,RSSSF
+200910-0037,Al-Zawraa,Mustafa Ahmed,87,,normal,RSSSF
+200910-0037,Al-Zawraa,Mohammed Ahmed Abdul-Jabar,57,,normal,RSSSF
+200910-0038,Zakho,Rebar Mohammed,73,,normal,RSSSF
+200910-0039,Diyala,Saad Adnan,14,,normal,RSSSF
+200910-0039,Diyala,Ahmed Nazar,84,,normal,RSSSF
+200910-0039,Diyala,Raad Kadhim,90,4,normal,RSSSF
+200910-0040,Al-Hindiya,Haidar Tali,51,,normal,RSSSF
+200910-0040,Al-Hindiya,Haidar Tali,85,,normal,RSSSF
+200910-0040,Masafi Al-Janoob,Alaa Jowa,45,,normal,RSSSF
+200910-0040,Masafi Al-Janoob,Ammar Hassan,90,1,normal,RSSSF
+200910-0041,Erbil,Loay Salah,38,,normal,RSSSF
+200910-0041,Erbil,Ahmed Salah,54,,penalti,RSSSF
+200910-0041,Erbil,Wisam Zaki,84,,normal,RSSSF
+200910-0042,Kirkuk,Mohammed Qasim,29,,normal,RSSSF
+200910-0044,Pires,Burhan Abdul-Karim,10,,normal,RSSSF
+200910-0044,Pires,Ayoub Ayad,19,,normal,RSSSF
+200910-0045,Al-Hindiya,Salah Aziz,11,,normal,RSSSF
+200910-0045,Al-Hindiya,Sabah Abdul-Hassan,34,,normal,RSSSF
+200910-0045,Al-Ramadi,Ammar Hadi,52,,normal,RSSSF
+200910-0045,Al-Ramadi,Mohammed Turki,83,,normal,RSSSF
+200910-0046,Samarra,Hamadi Ahmed,45,,normal,RSSSF
+200910-0047,Salahaddin,Mohammed Mahmoud,45,,normal,RSSSF
+200910-0048,Al-Quwa Al-Jawiya,Amjad Radhi,57,,normal,RSSSF
+200910-0049,Masafi Al-Wasat,Ammar Abdul-Hassan,42,,normal,RSSSF
+200910-0049,Masafi Al-Wasat,Ammar Abdul-Hassan,82,,normal,RSSSF
+200910-0050,Zakho,Berwash Jadir,5,,normal,RSSSF
+200910-0050,Zakho,Salih Jaber,13,,normal,RSSSF
+200910-0051,Al-Hindiya,Salah Aziz,71,,normal,RSSSF
+200910-0052,Duhok,Ahmed Mimoun,68,,normal,RSSSF
+200910-0052,Duhok,Ahmed Mimoun,84,,normal,RSSSF
+200910-0052,Duhok,Mohammed Saad,69,,normal,RSSSF
+200910-0052,Duhok,Mohammed Saad,78,,normal,RSSSF
+200910-0052,Diyala,Ali Sabah,19,,normal,RSSSF
+200910-0053,Erbil,Ahmed Salah,47,,normal,RSSSF
+200910-0054,Amanat Baghdad,Ali Mansour,17,,normal,RSSSF
+200910-0054,Amanat Baghdad,Ali Mansour,57,,normal,RSSSF
+200910-0054,Amanat Baghdad,Zaid Khalaf,42,,normal,RSSSF
+200910-0056,Al-Zawraa,Husham Mohammed,67,,normal,RSSSF
+200910-0056,Al-Zawraa,Ali Qassim,90,,normal,RSSSF
+200910-0057,Al-Quwa Al-Jawiya,Amjad Radhi,46,,normal,RSSSF
+200910-0058,Al-Kahrabaa,Abbas Rahif,44,,normal,RSSSF
+200910-0058,Al-Kahrabaa,Ahmed Hassan Hanoush,51,,normal,RSSSF
+200910-0060,Al-Zawraa,Husham Mohammed,10,,normal,RSSSF
+200910-0060,Al-Zawraa,Ali Qassim,45,,normal,RSSSF
+200910-0060,Al-Zawraa,Jaber Shaker,88,,normal,RSSSF
+200910-0060,Masafi Al-Janoob,Ali Rahim,90,1,normal,RSSSF
+200910-0061,Erbil,Ahmed Salah,7,,normal,RSSSF
+200910-0062,Salahaddin,Ahmed Jassim,21,,normal,RSSSF
+200910-0062,Salahaddin,Ali Nasaif,85,,normal,RSSSF
+200910-0062,Kirkuk,Ali Hussein,55,,normal,RSSSF
+200910-0063,Duhok,Ahmed Mimoun,33,,normal,RSSSF
+200910-0063,Duhok,Jassim Mohammed Suliman,86,,normal,RSSSF
+200910-0063,Al-Kahrabaa,Mohammed Jamal,67,,normal,RSSSF
+200910-0064,Al-Ramadi,Ghazwan Mahmoud,65,,normal,RSSSF
+200910-0064,Al-Ramadi,Rawad Arzeij,25,,normal,RSSSF
+200910-0064,Al-Ramadi,Rawad Arzeij,75,,normal,RSSSF
+200910-0065,Al-Quwa Al-Jawiya,Yassir Abdul-Muhsin,4,,normal,RSSSF
+200910-0066,Pires,Amer Mushraf,41,,normal,RSSSF
+200910-0067,Masafi Al-Wasat,Ali Numan,47,,normal,RSSSF
+200910-0069,Salahaddin,Hamadi Ahmed,2,,normal,RSSSF
+200910-0069,Salahaddin,Hamadi Ahmed,45,,normal,RSSSF
+200910-0069,Salahaddin,Hamadi Ahmed,77,,normal,RSSSF
+200910-0069,Samarra,Ali Nasaif,56,,normal,RSSSF
+200910-0069,Samarra,Muayad Taha,73,,contra,RSSSF
+200910-0069,Samarra,Mohammed Mahmoud,90,2,normal,RSSSF
+200910-0070,Al-Kahrabaa,Abbas Hassan,11,,normal,RSSSF
+200910-0070,Al-Kahrabaa,Mohammad Jamal,35,,normal,RSSSF
+200910-0070,Diyala,Raad Kadhim,50,,normal,RSSSF
+200910-0070,Diyala,Ammar Thair,80,,normal,RSSSF
+200910-0071,Al-Hindiya,Hussein Farhoud,14,,normal,RSSSF
+200910-0071,Duhok,Mohammed Saad,26,,normal,RSSSF
+200910-0074,Al-Quwa Al-Jawiya,Amjad Radhi,45,,normal,RSSSF
+200910-0075,Zakho,Salih Jaber,63,,normal,RSSSF
+200910-0076,Amanat Baghdad,Mohammed Faisal,52,,normal,RSSSF
+200910-0078,Diyala,Murthi Abdul-Karim,4,,normal,RSSSF
+200910-0079,Erbil,Ismaël Bangoura II,11,,normal,RSSSF
+200910-0080,Pires,Mohammed Kelaf,23,,normal,RSSSF
+200910-0080,Pires,Amer Mushraf,65,,normal,RSSSF
+200910-0080,Salahaddin,Ahmed Mohammed,39,,normal,RSSSF
+200910-0082,Al-Zawraa,Marwan Hussein,40,,normal,RSSSF
+200910-0083,Al-Quwa Al-Jawiya,Amjad Radhi,20,,normal,RSSSF
+200910-0083,Al-Quwa Al-Jawiya,Amjad Radhi,70,,normal,RSSSF
+200910-0083,Al-Kahrabaa,Nabil Sabah,3,,normal,RSSSF
+200910-0083,Al-Kahrabaa,Abbas Hassan,43,,normal,RSSSF
+200910-0084,Masafi Al-Janoob,Salam Ibrahim,32,,normal,RSSSF
+200910-0084,Zakho,Masoud Hadi,56,,normal,RSSSF
+200910-0084,Zakho,Salih Jaber,89,,normal,RSSSF
+200910-0087,Duhok,Ahmed Mimoun,18,,normal,RSSSF
+200910-0087,Duhok,Azad Ahmed,90,3,normal,RSSSF
+200910-0088,Kirkuk,Haidar Hussein,84,,normal,RSSSF
+200910-0088,Pires,Hardi Saimand,90,3,normal,RSSSF
+200910-0089,Erbil,Ismaël Bangoura II,48,,normal,RSSSF
+200910-0089,Erbil,Ahmed Salah,70,,normal,RSSSF
+200910-0089,Erbil,Loay Salah,89,,normal,RSSSF
+200910-0090,Al-Ramadi,Ghazwan Mahmoud,27,,normal,RSSSF
+200910-0091,Amanat Baghdad,Ali Mansour,80,,normal,RSSSF
+200910-0092,Al-Kahrabaa,Ahmed Hussein,13,,normal,RSSSF
+200910-0092,Al-Kahrabaa,Jassim Swadi,17,,normal,RSSSF
+200910-0092,Al-Kahrabaa,Mustafa Mahmoud,23,,normal,RSSSF
+200910-0092,Al-Hindiya,Karim Tehran,61,,normal,RSSSF
+200910-0093,Al-Quwa Al-Jawiya,Amjad Radhi,42,,normal,RSSSF
+200910-0093,Al-Quwa Al-Jawiya,Mohammed Hanoon Mashkour,68,,normal,RSSSF
+200910-0093,Al-Quwa Al-Jawiya,Haitham Kadhim Tahir,90,2,normal,RSSSF
+200910-0094,Al-Hindiya,Karim Tehran,30,,normal,RSSSF
+200910-0094,Al-Hindiya,Arshad Hussein,63,,normal,RSSSF
+200910-0094,Al-Hindiya,Hassan Naji,64,,normal,RSSSF
+200910-0094,Salahaddin,Malik Sabah,6,,normal,RSSSF
+200910-0094,Salahaddin,Salih Tariq,26,,normal,RSSSF
+200910-0096,Al-Ramadi,Rawad Arzeij,42,,normal,RSSSF
+200910-0097,Duhok,Amjad Walid,31,,normal,RSSSF
+200910-0097,Duhok,Amad Ismail,43,,normal,RSSSF
+200910-0097,Duhok,Ali Yousef Issa,67,,normal,RSSSF
+200910-0098,Al-Hindiya,Arshad Hussein,55,,normal,RSSSF
+200910-0098,Al-Hindiya,Hussein Farhoud,58,,normal,RSSSF
+200910-0099,Kirkuk,Mustafa Mohammed,88,,contra,RSSSF
+200910-0099,Kirkuk,Mohammed Qasim,90,4,normal,RSSSF
+200910-0099,Masafi Al-Janoob,Ali Rahim,16,,normal,RSSSF
+200910-0099,Masafi Al-Janoob,Alaa Jawad,42,,normal,RSSSF
+200910-0101,Pires,Karzan Mohammed,13,,normal,RSSSF
+200910-0101,Pires,Karzan Mohammed,23,,normal,RSSSF
+200910-0101,Samarra,Mohammed Abdullah,90,,normal,RSSSF
+200910-0102,Al-Shirqat,Mohammed Mahdi,66,,normal,RSSSF
+200910-0103,Al-Ramadi,Jawad Shaker,5,,normal,RSSSF
+200910-0104,Al-Quwa Al-Jawiya,Amjad Radhi,22,,normal,RSSSF
+200910-0104,Al-Quwa Al-Jawiya,Jassim Mohammed Ghulam,52,,normal,RSSSF
+200910-0104,Al-Hindiya,Arshad Hussein,25,,normal,RSSSF
+200910-0109,Erbil,Muslim Mubarak,9,,normal,RSSSF
+200910-0109,Erbil,Hulgard Mulla Mohammed,88,,normal,RSSSF
+200910-0109,Erbil,Loay Salah,90,,normal,RSSSF
+200910-0111,Kirkuk,Ali Hussein,43,,normal,RSSSF
+200910-0111,Kirkuk,Ibrahim Hassan,76,,normal,RSSSF
+200910-0111,Al-Ramadi,Ghazwan Mahmoud,90,3,normal,RSSSF
+200910-0113,Al-Kahrabaa,Malik Hussam,90,,normal,RSSSF
+200910-0114,Masafi Al-Wasat,Younis Rasheed,13,,normal,RSSSF
+200910-0114,Masafi Al-Wasat,Sarmad Najim,83,,normal,RSSSF
+200910-0116,Amanat Baghdad,Ali Mansour,10,,normal,RSSSF
+200910-0116,Amanat Baghdad,Ahmed Ibrahim,25,,normal,RSSSF
+200910-0116,Amanat Baghdad,Zirvan Mohammed,64,,contra,RSSSF
+200910-0116,Amanat Baghdad,Haidar Aboudi,80,,normal,RSSSF
+200910-0116,Duhok,Khalid Musher,19,,normal,RSSSF
+200910-0116,Duhok,Yadkar Younis,57,,normal,RSSSF
+200910-0117,Al-Ramadi,Ayad Makhalaf,47,,normal,RSSSF
+200910-0119,Duhok,Jassim Mohammed Suliman,75,,normal,RSSSF
+200910-0119,Duhok,Amad Ismail,90,,normal,RSSSF
+200910-0120,Al-Quwa Al-Jawiya,Amjad Radhi,11,,normal,RSSSF
+200910-0121,Al-Hindiya,Ahmed Salim,30,,normal,RSSSF
+200910-0121,Al-Hindiya,Hussein Farhoud,45,,normal,RSSSF
+200910-0121,Al-Hindiya,Arshad Hussein,75,,normal,RSSSF
+200910-0122,Pires,Nejarvan Shukri,30,,normal,RSSSF
+200910-0122,Pires,Ossama Shayal,45,,normal,RSSSF
+200910-0124,Al-Mosul,Yassir Aydan,18,,normal,RSSSF
+200910-0125,Diyala,Saad Adnan,47,,normal,RSSSF
+200910-0125,Amanat Baghdad,Ali Mansour,11,,normal,RSSSF
+200910-0125,Amanat Baghdad,Ali Mansour,34,,normal,RSSSF
+200910-0125,Amanat Baghdad,Taiseer Abdul-Hussein,39,,normal,RSSSF
+200910-0125,Amanat Baghdad,Marwan Abbas,52,,normal,RSSSF
+200910-0127,Samarra,Hamadi Ahmed,29,,normal,RSSSF
+200910-0127,Al-Mosul,Ammar Taha,81,,contra,RSSSF
+200910-0128,Kirkuk,Haidar Abdul-Karim,6,,normal,RSSSF
+200910-0128,Kirkuk,Zana Mohammed,89,,normal,RSSSF
+200910-0128,Masafi Al-Wasat,Ammar Abdul-Hassan,51,,normal,RSSSF
+200910-0128,Masafi Al-Wasat,Younis Rasheed,68,,normal,RSSSF
+200910-0128,Masafi Al-Wasat,Younis Rasheed,90,2,normal,RSSSF
+200910-0129,Al-Shirqat,Mohanad Salim,50,,normal,RSSSF
+200910-0129,Erbil,Mahdi Karim,20,,normal,RSSSF
+200910-0129,Erbil,Ahmed Salah,33,,normal,RSSSF
+200910-0129,Erbil,Muslim Mubarak,45,,normal,RSSSF
+200910-0129,Erbil,Fallou Seni Camara,56,,normal,RSSSF
+200910-0130,Al-Quwa Al-Jawiya,Ahmed Ayad,4,,normal,RSSSF
+200910-0130,Al-Quwa Al-Jawiya,Muayad Khalid,43,,normal,RSSSF
+200910-0130,Al-Quwa Al-Jawiya,Ahmed Hanoon Maskhour,58,,normal,RSSSF
+200910-0130,Al-Quwa Al-Jawiya,Yassir Abdul-Muhsin,72,,normal,RSSSF
+200910-0130,Masafi Al-Janoob,Aqil Qasim,14,,normal,RSSSF
+200910-0131,Al-Zawraa,Jaber Shaker,56,,normal,RSSSF
+200910-0133,Pires,Hardi Saimand,31,,normal,RSSSF
+200910-0133,Al-Ramadi,Jassim Sarhan,5,,normal,RSSSF
+200910-0135,Masafi Al-Wasat,Alaadin Jafar,61,,normal,RSSSF
+200910-0135,Masafi Al-Wasat,Ammar Abdul-Hassan,85,,normal,RSSSF
+200910-0135,Samarra,Uday Salih,90,,normal,RSSSF
+200910-0137,Al-Mosul,Yassir Aydan,86,,normal,RSSSF
+200910-0137,Pires,Burhan Abdul-Karim,36,,normal,RSSSF
+200910-0138,Al-Quwa Al-Jawiya,Manhal Mashal,46,,contra,RSSSF
+200910-0138,Al-Quwa Al-Jawiya,Razzaq Farhan,55,,normal,RSSSF
+200910-0138,Al-Quwa Al-Jawiya,Amjad Radhi,58,,normal,RSSSF
+200910-0138,Al-Quwa Al-Jawiya,Ahmed Hanoon Mashkour,87,,penalti,RSSSF
+200910-0139,Al-Zawraa,Mustafa Ahmed,62,,normal,RSSSF
+200910-0139,Al-Zawraa,Husham Mohammed,65,,normal,RSSSF
+200910-0139,Erbil,Mahdi Karim,90,2,normal,RSSSF
+200910-0140,Masafi Al-Janoob,Aqil Qasim,6,,normal,RSSSF
+200910-0142,Amanat Baghdad,Ali Mansour,72,,normal,RSSSF
+200910-0142,Al-Hindiya,Adil Hussein Farhoud,82,,normal,RSSSF
+200910-0143,Duhok,Jassim Mohammed Suliman,81,,normal,RSSSF
+200910-0145,Diyala,Saad Adnan,85,,normal,RSSSF
+200910-0146,Pires,Ayoub Ayad,19,,normal,RSSSF
+200910-0147,Al-Quwa Al-Jawiya,Amjad Radhi,24,,normal,RSSSF
+200910-0147,Al-Ramadi,Rawad Arzeij,50,,normal,RSSSF
+200910-0149,Erbil,Ismaël Bangoura II,7,,normal,RSSSF
+200910-0149,Erbil,Dildar Ibrahim,45,,normal,RSSSF
+200910-0149,Amanat Baghdad,Ali Mansour,84,,normal,RSSSF
+200910-0151,Salahaddin,Malik Sabah,22,,normal,RSSSF
+200910-0151,Al-Kahrabaa,Mustafa Mahmoud,3,,normal,RSSSF
+200910-0152,Al-Ramadi,Natiq Abdullah,90,2,normal,RSSSF
+200910-0152,Al-Mosul,Rawad Arzeij,23,,normal,RSSSF
+200910-0153,Duhok,Ahmed Mimoun,28,,normal,RSSSF
+200910-0153,Duhok,Jassim Mohammed Suliman,71,,normal,RSSSF
+200910-0153,Duhok,Yadkhar Younis,78,,normal,RSSSF
+200910-0153,Kirkuk,Jabar Nashat,88,,normal,RSSSF
+200910-0153,Kirkuk,Ali Hussein,90,2,normal,RSSSF
+200910-0154,Salahaddin,Mohammed Mahmoud,75,,normal,RSSSF
+200910-0154,Al-Hindiya,Arshad Hussein,72,,normal,RSSSF
+200910-0155,Erbil,Dildar Rahman,77,,normal,RSSSF
+200910-0158,Al-Kahrabaa,Ahmed Hassan Hanoush,12,,normal,RSSSF
+200910-0158,Al-Kahrabaa,Abbas Salman,43,,normal,RSSSF
+200910-0159,Masafi Al-Wasat,Sarmed Najim,28,,normal,RSSSF
+200910-0159,Masafi Al-Janoob,Aqil Qasim,53,,normal,RSSSF
+200910-0160,Al-Quwa Al-Jawiya,Ahmed Ayad,35,,normal,RSSSF
+200910-0160,Al-Quwa Al-Jawiya,Amjad Radhi,44,,normal,RSSSF
+200910-0160,Al-Quwa Al-Jawiya,Amjad Radhi,46,,normal,RSSSF
+200910-0161,Amanat Baghdad,Ahmed Abdul-Jabar,44,,normal,RSSSF
+200910-0161,Amanat Baghdad,Ahmed Abdul-Jabar,88,,normal,RSSSF
+200910-0161,Amanat Baghdad,Hashim Muwafaq,81,,normal,RSSSF
+200910-0164,Al-Ramadi,Rawad Arzeij,41,,penalti,RSSSF
+200910-0164,Masafi Al-Wasat,Ammar Zeinal,35,,normal,RSSSF
+200910-0166,Al-Zawraa,Mustafa Ahmed,25,,normal,RSSSF
+200910-0166,Al-Zawraa,Mohammed Ahmed Abdul-Jabar,71,,normal,RSSSF
+200910-0166,Amanat Baghdad,Ahmed Jadih,31,,normal,RSSSF
+200910-0167,Duhok,Ali Yousef,10,,normal,RSSSF
+200910-0167,Duhok,Jassim Mohammed Suliman,37,,normal,RSSSF
+200910-0167,Duhok,Khalid Musher,80,,normal,RSSSF
+200910-0167,Duhok,Adnan Attiya,90,2,normal,RSSSF
+200910-0168,Al-Hindiya,Sabah Abdul-Hassan,48,,normal,RSSSF
+200910-0168,Kirkuk,Nawaj Qadir,69,,normal,RSSSF
+200910-0170,Masafi Al-Wasat,Younis Rasheed,46,,normal,RSSSF
+200910-0170,Masafi Al-Wasat,Ameer Faiq,70,,normal,RSSSF
+200910-0170,Masafi Al-Wasat,Ameer Faiq,73,,normal,RSSSF
+200910-0170,Al-Mosul,Yassir Aydan,68,,normal,RSSSF
+200910-0171,Kirkuk,Mohammed Qasim,80,,normal,RSSSF
+200910-0171,Erbil,Ahmed Salah,18,,normal,RSSSF
+200910-0172,Salahaddin,Mohammed Muwafaq,18,,normal,RSSSF
+200910-0173,Duhok,Ali Yousef,1,,normal,RSSSF
+200910-0173,Duhok,Jassim Mohammed Suliman,21,,normal,RSSSF
+200910-0173,Al-Ramadi,Marwan Abdullah,87,,normal,RSSSF
+200910-0174,Al-Zawraa,Husham Mohammed,30,,normal,RSSSF
+200910-0175,Amanat Baghdad,Haidar Abdoudi,9,,normal,RSSSF
+200910-0175,Al-Quwa Al-Jawiya,Muayad Khalid,12,,normal,RSSSF
+200910-0176,Diyala,Ali Sabah,47,,normal,RSSSF
+200910-0176,Masafi Al-Janoob,Aqil Qasim,84,,normal,RSSSF
+200910-0177,Samarra,Hamadi Ahmed,12,,normal,RSSSF
+200910-0177,Samarra,Ahmed Kamil,90,2,normal,RSSSF
+200910-0177,Al-Hindiya,Hussein Farhud,30,,normal,RSSSF
+200910-0177,Al-Hindiya,Sabah Abdul-Hassan,80,,normal,RSSSF
+200910-0178,Al-Kahrabaa,Mustafa Hussein,75,,normal,RSSSF
+200910-0179,Al-Shirqat,Manhal Mashal,36,,penalti,RSSSF
+200910-0179,Al-Shirqat,Manhal Mashal,72,,penalti,RSSSF
+200910-0179,Kirkuk,Mohammed Qasim,9,,normal,RSSSF
+200910-0179,Kirkuk,Emad Assad,42,,normal,RSSSF
+200910-0181,Al-Ramadi,Rawad Arzeij,15,,normal,RSSSF
+200910-0181,Al-Ramadi,Rawad Arzeij,25,,normal,RSSSF
+200910-0181,Diyala,Murthi Abdul-Karim,75,,normal,RSSSF
+200910-0182,Erbil,Muslim Mubarak,77,,normal,RSSSF
+200910-0184,Amanat Baghdad,Zaid Khalaf,56,,normal,RSSSF
+200910-0184,Zakho,Berwash Jadir,29,,penalti,RSSSF
+200910-0185,Al-Zawraa,Marwan Hussein,30,,normal,RSSSF
+200910-0185,Al-Zawraa,Mohammed Najim,74,,normal,RSSSF
+200910-0185,Salahaddin,Ahmed Mohammed,45,,normal,RSSSF
+200910-0186,Masafi Al-Janoob,Salam Ibrahim,26,,normal,RSSSF
+200910-0186,Masafi Al-Janoob,Mustafa Mohammed,52,,normal,RSSSF
+200910-0186,Masafi Al-Janoob,Anwar Abdul-Karim,73,,normal,RSSSF
+200910-0186,Al-Hindiya,Sabah Abdul-Hassan,23,,normal,RSSSF
+200910-0186,Al-Hindiya,Sabah Abdul-Hassan,71,,normal,RSSSF
+200910-0186,Al-Hindiya,Hussein Farhud,27,,normal,RSSSF
+200910-0186,Al-Hindiya,Haidar Malik,30,,normal,RSSSF
+200910-0186,Al-Hindiya,Haidar Tali,90,3,normal,RSSSF
+200910-0187,Al-Kahrabaa,Tai Karim,88,,normal,RSSSF
+200910-0188,Diyala,Murthi Abdul-Karim,42,,normal,RSSSF
+200910-0188,Al-Mosul,Qusai Ayad,52,,normal,RSSSF
+200910-0190,Al-Quwa Al-Jawiya,Ahmed Khudhair,45,,penalti,RSSSF
+200910-0190,Al-Quwa Al-Jawiya,Amjad Radhi,76,,normal,RSSSF
+200910-0190,Al-Quwa Al-Jawiya,Amjad Radhi,90,4,normal,RSSSF
+200910-0191,Duhok,Ahmed Mimoun,62,,normal,RSSSF
+200910-0191,Duhok,Ahmed Mimoun,70,,normal,RSSSF
+200910-0191,Duhok,Mohanad Nassir,79,,normal,RSSSF
+200910-0192,Salahaddin,Ali Nassif,65,,normal,RSSSF
+200910-0192,Amanat Baghdad,Ali Mansour,4,,normal,RSSSF
+200910-0192,Amanat Baghdad,Murthi Jawad,74,,normal,RSSSF
+200910-0193,Kirkuk,Ahmed Jassib,54,,contra,RSSSF
+200910-0193,Al-Zawraa,Hassan Turki,17,,normal,RSSSF
+200910-0193,Al-Zawraa,Mizher Ahmed,90,,normal,RSSSF
+200910-0193,Al-Zawraa,Qasim Zaidan,90,2,normal,RSSSF
+200910-0194,Al-Mosul,Ali Zahid,87,,normal,RSSSF
+200910-0195,Erbil,Haidar Qaraman,12,,normal,RSSSF
+200910-0195,Erbil,Hussein Abdul-Wahid,41,,normal,RSSSF
+200910-0195,Erbil,Loay Salah,43,,normal,RSSSF
+200910-0195,Erbil,Loay Salah,83,,normal,RSSSF
+200910-0195,Erbil,Halgurd Mulla Mohammed,60,,normal,RSSSF
+200910-0195,Erbil,Muslim Mubarak,66,,normal,RSSSF
+200910-0196,Al-Hindiya,Haidar Tali,29,,normal,RSSSF
+200910-0197,Zakho,Nirjavan Shukri,30,,normal,RSSSF
+200910-0197,Zakho,Berwash Jadir,38,,normal,RSSSF
+200910-0197,Zakho,Berwash Jadir,61,,normal,RSSSF
+200910-0198,Al-Zawraa,Mustafa Ahmed,30,,normal,RSSSF
+200910-0198,Al-Zawraa,Mustafa Ahmed,45,,normal,RSSSF
+200910-0198,Al-Zawraa,Mustafa Ahmed,72,,normal,RSSSF
+200910-0198,Al-Zawraa,Haidar Abdul-Amir,55,,normal,RSSSF
+200910-0198,Al-Zawraa,Haidar Abdul-Amir,80,,normal,RSSSF
+200910-0199,Duhok,Khalid Musher,20,,normal,RSSSF
+200910-0199,Duhok,Jassim Mohammed Suliman,26,,normal,RSSSF
+200910-0199,Al-Quwa Al-Jawiya,Amjad Radhi,11,,normal,RSSSF
+200910-0200,Amanat Baghdad,Ali Mansour,35,,normal,RSSSF
+200910-0201,Masafi Al-Wasat,Alaadin Jafar,89,,normal,RSSSF
+200910-0201,Masafi Al-Wasat,Younis Rasheed,90,3,normal,RSSSF
+200910-0201,Diyala,Ali Karim,87,,normal,RSSSF
+200910-0204,Al-Ramadi,Ayad Mukhlif,80,,normal,RSSSF
+200910-0204,Erbil,Mahdi Karim,14,,normal,RSSSF
+200910-0204,Erbil,Muslim Mubarak,32,,penalti,RSSSF
+200910-0204,Erbil,Haidar Qaraman,70,,normal,RSSSF
+200910-0204,Erbil,Ismaël Bangoura II,87,,normal,RSSSF
+200910-0205,Kirkuk,Ali Shirwan,30,,normal,RSSSF
+200910-0205,Kirkuk,Ali Shirwan,90,1,normal,RSSSF
+200910-0205,Zakho,Salih Jaber,57,,normal,RSSSF
+200910-0206,Al-Quwa Al-Jawiya,Amjad Radhi,68,,normal,RSSSF
+200910-0206,Al-Quwa Al-Jawiya,Amjad Radhi,88,,normal,RSSSF
+200910-0207,Duhok,Ali Yousef,35,,normal,RSSSF
+200910-0209,Masafi Al-Wasat,Younis Rashid,57,,normal,RSSSF
+200910-0209,Masafi Al-Wasat,Younis Rashid,62,,normal,RSSSF
+200910-0209,Masafi Al-Wasat,Younis Rashid,64,,normal,RSSSF
+200910-0209,Al-Kahrabaa,Mohammed Jamal,17,,normal,RSSSF
+200910-0209,Al-Kahrabaa,Mohammed Jamal,50,,normal,RSSSF
+200910-0211,Al-Mosul,Anmar Akram Ismail,44,,normal,RSSSF
+200910-0212,Al-Zawraa,Mustafa Ahmed,55,,normal,RSSSF
+200910-0213,Al-Kahrabaa,Mohammed Jamal,90,3,normal,RSSSF
+200910-0213,Duhok,Khalid Musher,5,,normal,RSSSF
+200910-0214,Kirkuk,Walid Abdullah,5,,normal,RSSSF
+200910-0214,Kirkuk,Ali Shirwan,40,,normal,RSSSF
+200910-0214,Salahaddin,Ali Nasaif,73,,normal,RSSSF
+200910-0214,Salahaddin,Mohammed Mahmoud,79,,normal,RSSSF
+200910-0215,Al-Hindiya,Haidar Malik,49,,normal,RSSSF
+200910-0215,Masafi Al-Wasat,Ameer Faiq,48,,normal,RSSSF
+200910-0215,Masafi Al-Wasat,Younis Rashid,43,,normal,RSSSF
+200910-0216,Al-Quwa Al-Jawiya,Razzaq Farhan,20,,normal,RSSSF
+200910-0216,Al-Quwa Al-Jawiya,Razzaq Farhan,25,,normal,RSSSF
+200910-0216,Al-Quwa Al-Jawiya,Haitham Kadhim,39,,normal,RSSSF
+200910-0216,Al-Quwa Al-Jawiya,Amjad Radhi,43,,normal,RSSSF
+200910-0216,Al-Quwa Al-Jawiya,Amjad Radhi,78,,normal,RSSSF
+200910-0217,Zakho,Salih Jaber,72,,normal,RSSSF
+200910-0217,Zakho,Berwash Jadir,90,3,normal,RSSSF
+200910-0219,Samarra,Hamadi Ahmed,48,,normal,RSSSF
+200910-0219,Salahaddin,Walid Abbas,51,,normal,RSSSF
+200910-0220,Al-Mosul,Mohammed Mohammed Salih,20,,contra,RSSSF
+200910-0220,Al-Mosul,Ali Ossama Ahmed,41,,normal,RSSSF
+200910-0222,Duhok,Jassim Mohammed Suliman,45,,normal,RSSSF
+200910-0222,Duhok,Jassim Mohammed Suliman,50,,normal,RSSSF
+200910-0222,Duhok,Mohanad Nassir,67,,normal,RSSSF
+200910-0222,Duhok,Nasrat Al-Jamel,72,,normal,RSSSF
+200910-0222,Duhok,Ahmed Manajid,80,,normal,RSSSF
+200910-0223,Amanat Baghdad,Haidar Sabah,10,,normal,RSSSF
+200910-0223,Amanat Baghdad,Marwan Abbas,48,,normal,RSSSF
+200910-0224,Diyala,Haidat Muhi,90,,normal,RSSSF
+200910-0224,Al-Kahrabaa,Ahmed Hassan Hansh,58,,normal,RSSSF
+200910-0224,Al-Kahrabaa,Ghassan Mohammed,64,,normal,RSSSF
+200910-0225,Erbil,Loay Salah,20,,normal,RSSSF
+200910-0225,Erbil,Hulgard Mulla Mohammed,67,,normal,RSSSF
+200910-0226,Al-Hindiya,Haidar Tali,42,,normal,RSSSF
+200910-0226,Al-Hindiya,Hussein Farhud,49,,normal,RSSSF
+200910-0226,Al-Hindiya,Adnan Khairallah,56,,normal,RSSSF
+200910-0227,Zakho,Salih Jaber,14,,normal,RSSSF
+200910-0227,Zakho,Berwish Jadir,40,,normal,RSSSF
+200910-0228,Al-Kahrabaa,Mohammed Shaker,63,,normal,RSSSF
+200910-0228,Al-Quwa Al-Jawiya,Amjad Radhi,20,,penalti,RSSSF
+200910-0228,Al-Quwa Al-Jawiya,Amjad Radhi,29,,normal,RSSSF
+200910-0228,Al-Quwa Al-Jawiya,Amjad Radhi,70,,normal,RSSSF
+200910-0228,Al-Quwa Al-Jawiya,Razzaq Farhan,23,,normal,RSSSF
+200910-0229,Al-Zawraa,Haidar Abdul-Amir,15,,normal,RSSSF
+200910-0230,Amanat Baghdad,Ali Mansour,2,,normal,RSSSF
+200910-0230,Al-Ramadi,Rawad Arzeij,19,,normal,RSSSF
+200910-0231,Masafi Al-Wasat,Rafid Ibrahim,78,,normal,RSSSF
+200910-0231,Masafi Al-Wasat,Malik Kabashi,80,,normal,RSSSF
+200910-0231,Al-Shirqat,Mohanad Salim,46,,normal,RSSSF
+200910-0231,Al-Shirqat,Mohammed Mahdi,43,,normal,RSSSF
+200910-0231,Al-Shirqat,Farhan Hamad,62,,normal,RSSSF
+200910-0232,Kirkuk,Ibrahim Hassan,71,,normal,RSSSF
+200910-0232,Kirkuk,Karzan Abdullah,80,,normal,RSSSF
+200910-0232,Kirkuk,Karzan Abdullah,85,,normal,RSSSF
+200910-0232,Samarra,Muayad Taha,47,,normal,RSSSF
+200910-0233,Duhok,Zirvan Abdullah,15,,normal,RSSSF
+200910-0233,Duhok,Ahmed Manajid,76,,normal,RSSSF
+200910-0233,Erbil,Hussein Abdul-Wahid,29,,normal,RSSSF
+200910-0233,Erbil,Hussein Abdul-Wahid,61,,normal,RSSSF
+200910-0234,Erbil,Muslim Mubarak,5,,normal,RSSSF
+200910-0234,Erbil,Muslim Mubarak,35,,normal,RSSSF
+200910-0234,Erbil,Ismaël Bangoura II,6,,normal,RSSSF
+200910-0234,Erbil,Hulgard Mulla Mohammed,9,,normal,RSSSF
+200910-0234,Erbil,Diyar Rahman,59,,normal,RSSSF
+200910-0236,Al-Quwa Al-Jawiya,Razzaq Farhan,42,,normal,RSSSF
+200910-0237,Al-Mosul,Mahmoud Nadim,16,,normal,RSSSF
+200910-0237,Al-Mosul,Ali Marzouq,85,,normal,RSSSF
+200910-0237,Amanat Baghdad,Ahmed Ibrahim,65,,normal,RSSSF
+200910-0238,Masafi Al-Janoob,Mustafa Mohammed,25,,normal,RSSSF
+200910-0238,Masafi Al-Janoob,Mustafa Mohammed,48,,normal,RSSSF
+200910-0238,Salahaddin,Mohammed Mahmoud,24,,normal,RSSSF
+200910-0238,Salahaddin,Mohammed Mahmoud,60,,normal,RSSSF
+200910-0239,Al-Zawraa,Mustafa Ahmed,43,,normal,RSSSF
+200910-0240,Al-Kahrabaa,Ahmed Hassan Hanoush,50,,normal,RSSSF
+200910-0240,Al-Kahrabaa,Mohammed Jamal,76,,normal,RSSSF
+200910-0241,Al-Ramadi,Marwan Abdullah,36,,normal,RSSSF
+200910-0241,Al-Ramadi,Gazwan Mohammed,38,,normal,RSSSF
+200910-0241,Al-Ramadi,Rawad Arzeij,49,,normal,RSSSF
+200910-0241,Al-Ramadi,Wisam Tarki,85,,normal,RSSSF
+200910-0241,Zakho,Ayoub Ayad,30,,normal,RSSSF
+200910-0242,Al-Zawraa,Mustafa Ahmed,31,,normal,RSSSF
+200910-0243,Diyala,Murthi Abdul-Karim,53,,normal,RSSSF
+200910-0244,Amanat Baghdad,Ali Mansour,4,,normal,RSSSF
+200910-0244,Amanat Baghdad,Abdul-Amir Haidar,90,4,normal,RSSSF
+200910-0245,Al-Hindiya,Sabah Abdul-Hassan,75,,normal,RSSSF
+200910-0245,Al-Quwa Al-Jawiya,Amjad Radhi,67,,normal,RSSSF
+200910-0246,Erbil,Muslim Mubarak,5,,normal,RSSSF
+200910-0246,Erbil,Muslim Mubarak,33,,normal,RSSSF
+200910-0246,Erbil,Hulgard Mulla Mohammed,66,,normal,RSSSF
+200910-0246,Al-Kahrabaa,Abbas Hassan,74,,normal,RSSSF
+200910-0247,Al-Mosul,Mohammed Ibrahim,85,,normal,RSSSF
+200910-0247,Zakho,Salih Jaber,55,,normal,RSSSF
+200910-0247,Zakho,Raibar Mohammed,63,,normal,RSSSF
+200910-0248,Salahaddin,Mohammed Mahmoud,28,,normal,RSSSF
+200910-0248,Al-Ramadi,Rawad Arzeij,25,,normal,RSSSF
+200910-0248,Al-Ramadi,Rawad Arzeij,67,,normal,RSSSF
+200910-0249,Masafi Al-Janoob,Anwar Abdul-Karim,78,,normal,RSSSF
+200910-0249,Kirkuk,Haidar Abdul-Karim,23,,normal,RSSSF
+200910-0249,Kirkuk,Karzan Abdullah,55,,normal,RSSSF
+200910-0249,Kirkuk,Huwaraz Ismail,58,,normal,RSSSF
+200910-0250,Diyala,Ali Sabah,71,,normal,RSSSF
+200910-0251,Amanat Baghdad,Taiseer Abdul-Hussein,6,,normal,RSSSF
+200910-0252,Al-Ramadi,Bilal Mohammed,73,,normal,RSSSF
+200910-0252,Kirkuk,Haidar Abdul-Karim,51,,normal,RSSSF
+200910-0252,Kirkuk,Ali Sirwan,71,,normal,RSSSF
+200910-0253,Erbil,Ahmed Salah,67,,normal,RSSSF
+200910-0253,Erbil,Muslim Mubarak,79,,normal,RSSSF
+200910-0254,Masafi Al-Wasat,Ammar Kiyam Qataa,13,,normal,RSSSF
+200910-0254,Zakho,Hardi Saimand,30,,normal,RSSSF
+200910-0254,Zakho,Ayoub Ayad,81,,normal,RSSSF
+200910-0254,Zakho,Ali Sabbar,90,,normal,RSSSF
+200910-0255,Al-Mosul,Ali Marzouq,4,,normal,RSSSF
+200910-0255,Al-Mosul,Anmar Akram Ismail,17,,normal,RSSSF
+200910-0255,Al-Mosul,Yassir Aydan,22,,normal,RSSSF
+200910-0258,Al-Mosul,Ali Ossama Ahmed,44,,normal,RSSSF
+200910-0258,Al-Mosul,Yassir Aydan,58,,normal,RSSSF
+200910-0259,Al-Zawraa,Mizher Ahmed,55,,normal,RSSSF
+200910-0260,Salahaddin,Mohammed Mahmoud,11,,normal,RSSSF
+200910-0260,Salahaddin,Mohammed Muwafaq,29,,normal,RSSSF
+200910-0260,Masafi Al-Wasat,Younis Rashid,62,,penalti,RSSSF
+200910-0260,Masafi Al-Wasat,Yassir Saadi,90,4,normal,RSSSF
+200910-0262,Erbil,Yassir Raad,42,,normal,RSSSF
+200910-0263,Amanat Baghdad,Haidar Sabah,15,,normal,RSSSF
+200910-0264,Zakho,Hardi Saimand,19,,normal,RSSSF
+200910-0264,Duhok,Ahmed Manajid,90,,normal,RSSSF
+200910-0266,Erbil,Ahmed Salah,38,,normal,RSSSF
+200910-0266,Erbil,Suhail Naiem,40,,normal,RSSSF
+200910-0266,Al-Shirqat,Farhan Hamad,23,,normal,RSSSF
+200910-0267,Masafi Al-Janoob,Salam Ibrahim,36,,normal,RSSSF
+200910-0268,Al-Zawraa,Mohammed Ahmed Abdul-Jabar,90,4,normal,RSSSF
+200910-0269,Al-Kahrabaa,Jassim Swadi,12,,normal,RSSSF
+200910-0269,Amanat Baghdad,Ali Mansour,60,,normal,RSSSF
+200910-0272,Masafi Al-Wasat,Yassir Saadi,32,,normal,RSSSF
+200910-0272,Masafi Al-Wasat,Yassir Saadi,48,,normal,RSSSF
+200910-0272,Masafi Al-Wasat,Yassir Saadi,75,,normal,RSSSF
+200910-0272,Masafi Al-Wasat,Younis Rashid,43,,normal,RSSSF
+200910-0272,Kirkuk,Ali Sirwan,11,,normal,RSSSF
+200910-0272,Kirkuk,Ali Sirwan,15,,normal,RSSSF
+200910-0272,Kirkuk,Mohammed Qasim,22,,normal,RSSSF
+200910-0273,Diyala,Omar Raad,45,,normal,RSSSF
+200910-0273,Zakho,Ayoub Ayad,6,,normal,RSSSF
+200910-0275,Al-Kahrabaa,Alaa Kelaf,75,,normal,RSSSF
+200910-0276,Al-Quwa Al-Jawiya,Mohammed Hanoon Mashkour,7,,normal,RSSSF
+200910-0276,Al-Quwa Al-Jawiya,Muayad Khalid,19,,normal,RSSSF
+200910-0276,Al-Quwa Al-Jawiya,Ahmed Ayad,85,,normal,RSSSF
+200910-0276,Al-Shirqat,Mohammed Mahdi,65,,normal,RSSSF
+200910-0277,Diyala,Murthi Abdul-Karim,35,,normal,RSSSF
+200910-0277,Diyala,Ali Sabah,55,,normal,RSSSF
+200910-0277,Diyala,Haidar Mahi,90,2,normal,RSSSF
+200910-0278,Samarra,Mohammed Kelaf,48,,normal,RSSSF
+200910-0278,Masafi Al-Wasat,Rafid Ibrahim,63,,normal,RSSSF
+200910-0279,Kirkuk,Karzan Abdullah,25,,normal,RSSSF
+200910-0279,Kirkuk,Yassir Mohammed Abdullah,47,,normal,RSSSF
+200910-0279,Duhok,Mohanad Nassir,45,,normal,RSSSF
+200910-0279,Duhok,Ahmed Manajid,71,,normal,RSSSF
+200910-0279,Duhok,Amjad Walid,90,2,normal,RSSSF
+200910-0281,Masafi Al-Janoob,Ali Rahim,90,1,normal,RSSSF
+200910-0281,Al-Ramadi,Wisam Tarki,15,,normal,RSSSF
+200910-0281,Al-Ramadi,Wisam Tarki,22,,normal,RSSSF
+200910-0281,Al-Ramadi,Amer Muklaif,37,,normal,RSSSF
+200910-0281,Al-Ramadi,Amer Muklaif,58,,normal,RSSSF
+200910-0283,Amanat Baghdad,Ali Mansour,7,,normal,RSSSF
+200910-0283,Amanat Baghdad,Ali Mansour,36,,normal,RSSSF
+200910-0283,Erbil,Muslim Mubarak,43,,normal,RSSSF
+200910-0283,Erbil,Ismaël Bangoura II,90,3,penalti,RSSSF
+200910-0285,Al-Hindiya,Ali Subhi,28,,normal,RSSSF
+200910-0285,Zakho,Burhan Abdul-Karim,80,,normal,RSSSF
+200910-0286,Al-Ramadi,Walid Ibrahim,48,,normal,RSSSF
+200910-0286,Al-Quwa Al-Jawiya,Ahmed Hanoon Mashkour,43,,normal,RSSSF
+200910-0287,Kirkuk,Haidar Abdul-Karim,18,,normal,RSSSF
+200910-0287,Kirkuk,Haidar Abdul-Karim,27,,penalti,RSSSF
+200910-0288,Al-Shirqat,Mohammed Mahdi,19,,normal,RSSSF
+200910-0288,Al-Zawraa,Mustafa Ahmed,26,,normal,RSSSF
+200910-0288,Al-Zawraa,Mustafa Ahmed,54,,normal,RSSSF
+200910-0288,Al-Zawraa,Mustafa Ahmed,57,,normal,RSSSF
+200910-0288,Al-Zawraa,Mustafa Ahmed,75,,normal,RSSSF
+200910-0290,Al-Talaba,Mousa Sattar,26,,normal,RSSSF
+200910-0290,Al-Minaa,Faisal Kadhim,90,,normal,RSSSF
+200910-0291,Al-Etisalat,Haitham Mutaab,58,,normal,RSSSF
+200910-0291,Al-Sinaa,Saif Jaber,48,,normal,RSSSF
+200910-0291,Al-Sinaa,Samih Sabih,86,,normal,RSSSF
+200910-0293,Al-Nasiriya,Jassim Mohammed,46,,normal,RSSSF
+200910-0293,Al-Nasiriya,Baqar Hussein,63,,normal,RSSSF
+200910-0293,Al-Karkh,Omar Jabar,28,,normal,RSSSF
+200910-0293,Al-Karkh,Salam Qasim,62,,normal,RSSSF
+200910-0294,Al-Najaf,Faris Hassoun,80,,normal,RSSSF
+200910-0294,Al-Najaf,Qais Tariq,87,,penalti,RSSSF
+200910-0295,Karbalaa,Hashim Ridha,66,,normal,RSSSF
+200910-0296,Al-Hasanain,Ali Mohammed Ali,58,,penalti,RSSSF
+200910-0297,Naft Al-Basra,Munir Hamoud,22,,penalti,RSSSF
+200910-0297,Naft Al-Basra,Nawaf Falah,67,,normal,RSSSF
+200910-0297,Al-Diwaniya,Mohammed Ridha,39,,normal,RSSSF
+200910-0298,Maysan,Hussein Zaghir,28,,normal,RSSSF
+200910-0298,Naft Maysan,Uday Ismail,5,,penalti,RSSSF
+200910-0300,Al-Minaa,Faisal Kadhim,87,,normal,RSSSF
+200910-0301,Karbalaa,Mustafa Joda,7,,normal,RSSSF
+200910-0301,Karbalaa,Mustafa Joda,49,,normal,RSSSF
+200910-0301,Karbalaa,Karim Walim,47,,normal,RSSSF
+200910-0301,Karbalaa,Hashim Ridha,82,,normal,RSSSF
+200910-0301,Al-Samawa,Ali Uday,8,,normal,RSSSF
+200910-0302,Al-Kufa,Samir Abdul-Abbas,81,,normal,RSSSF
+200910-0305,Naft Al-Basra,Hussam Kadhim,57,,normal,RSSSF
+200910-0306,Al-Sinaa,Sahib Abbas,14,,normal,RSSSF
+200910-0306,Al-Sinaa,Sahib Abbas,53,,normal,RSSSF
+200910-0306,Maysan,Mushtaq Mahmoud,24,,normal,RSSSF
+200910-0307,Al-Karkh,Saad Abdul-Amir,45,,penalti,RSSSF
+200910-0307,Al-Karkh,Mohanad Abdul-Rahman,82,,normal,RSSSF
+200910-0307,Al-Shorta,Hussein Karim,26,,normal,RSSSF
+200910-0307,Al-Shorta,Hussein Karim,90,,normal,RSSSF
+200910-0308,Al-Najaf,Jassib Sultan,35,,normal,RSSSF
+200910-0308,Al-Najaf,Jassib Sultan,60,,normal,RSSSF
+200910-0308,Al-Najaf,Faris Hassoun,43,,normal,RSSSF
+200910-0309,Al-Diwaniya,Ahmed Ali Takhat,44,,normal,RSSSF
+200910-0309,Al-Hudood,Mohanad Zaidan,4,,penalti,RSSSF
+200910-0310,Al-Etisalat,Aqil Mutaab,87,,normal,RSSSF
+200910-0311,Al-Nasiriya,Mashari Mutashar,69,,penalti,RSSSF
+200910-0311,Karbalaa,Karim Walim,50,,normal,RSSSF
+200910-0312,Maysan,Haidar Ibrahim,65,,normal,RSSSF
+200910-0314,Al-Shorta,Bashar Saad,69,,normal,RSSSF
+200910-0314,Al-Shorta,Hussein Karim,71,,normal,RSSSF
+200910-0314,Al-Hasanain,Hassan Jabar,18,,normal,RSSSF
+200910-0314,Al-Hasanain,Hassan Jabar,45,,normal,RSSSF
+200910-0315,Naft Al-Basra,Ahmed Hassan,30,,normal,RSSSF
+200910-0316,Al-Talaba,Mohammed Abid Jadih,44,,normal,RSSSF
+200910-0317,Karbalaa,Mohammed Hadi,78,,normal,RSSSF
+200910-0318,Al-Najaf,Alaa Assi,30,,normal,RSSSF
+200910-0318,Al-Najaf,Faris Hassoun,45,,normal,RSSSF
+200910-0318,Al-Nasiriya,Talal Mutashar,57,,penalti,RSSSF
+200910-0319,Al-Naft,Alaa Sattar,13,,normal,RSSSF
+200910-0319,Al-Naft,Ali Aoda,15,,normal,RSSSF
+200910-0321,Al-Samawa,Hussein Abdul-Amir,58,,normal,RSSSF
+200910-0321,Al-Samawa,Hussein Abdul-Amir,88,,normal,RSSSF
+200910-0322,Al-Kufa,Nazar Hakim,41,,normal,RSSSF
+200910-0323,Al-Sinaa,Ayad Shalan,90,4,penalti,RSSSF
+200910-0324,Al-Diwaniya,Amer Sahib,70,,normal,RSSSF
+200910-0325,Al-Talaba,Ayad Khalaf,27,,normal,RSSSF
+200910-0327,Naft Maysan,Rasoul Jassib,38,,normal,RSSSF
+200910-0327,Al-Naft,Ahmed Kadhim,25,,normal,RSSSF
+200910-0327,Al-Naft,Alaa Sattar,56,,normal,RSSSF
+200910-0330,Al-Nasiriya,Jassim Mohammed,35,,normal,RSSSF
+200910-0330,Al-Etisalat,Dhia Abdul-Nabhi,65,,contra,RSSSF
+200910-0331,Al-Diwaniya,Qasim Mohammed,55,,normal,RSSSF
+200910-0331,Al-Diwaniya,Qasim Mohammed,85,,normal,RSSSF
+200910-0331,Al-Hasanain,Ali Mohammed Ali,32,,normal,RSSSF
+200910-0332,Al-Minaa,Mohammed Jabar,38,,normal,RSSSF
+200910-0332,Al-Minaa,Mohammed Jabar,44,,normal,RSSSF
+200910-0332,Al-Karkh,Mohanad Abdul-Rahman,36,,normal,RSSSF
+200910-0333,Al-Talaba,Abdul-Salam Aboud,37,,normal,RSSSF
+200910-0334,Al-Shorta,Hussein Karim,90,5,normal,RSSSF
+200910-0335,Naft Al-Basra,Ahmed Hassan,76,,penalti,RSSSF
+200910-0336,Al-Samawa,Haidar Subhi,90,3,normal,RSSSF
+200910-0336,Naft Maysan,Ali Abid Dhiab,33,,normal,RSSSF
+200910-0336,Naft Maysan,Rasoul Jassib,47,,normal,RSSSF
+200910-0337,Al-Etisalat,Aqil Mutaab,58,,normal,RSSSF
+200910-0337,Al-Shorta,Khaldoun Ibrahim,26,,normal,RSSSF
+200910-0337,Al-Shorta,Bashar Saad,80,,normal,RSSSF
+200910-0338,Al-Naft,Ahmed Kadhim,85,,penalti,RSSSF
+200910-0338,Al-Sinaa,Ali Kadhim,47,,normal,RSSSF
+200910-0338,Al-Sinaa,Najim Hashim,82,,normal,RSSSF
+200910-0339,Al-Najaf,Abdul-Abbas Salman,70,,normal,RSSSF
+200910-0339,Al-Talaba,Nadim Karim,8,,normal,RSSSF
+200910-0340,Al-Diwaniya,Ahmed Sharshab,5,,normal,RSSSF
+200910-0341,Al-Hudood,Mohanad Zaidan,40,,normal,RSSSF
+200910-0342,Al-Hasanain,Abbas Jabara,55,,normal,RSSSF
+200910-0344,Al-Samawa,Ali Abdullah Salal,76,,normal,RSSSF
+200910-0344,Al-Sinaa,Ahmed Karim,43,,normal,RSSSF
+200910-0344,Al-Sinaa,Ayad Shalan,68,,normal,RSSSF
+200910-0345,Naft Al-Basra,Ahmed Hassan,28,,normal,RSSSF
+200910-0345,Naft Al-Basra,Ahmed Hassan,51,,normal,RSSSF
+200910-0345,Naft Al-Basra,Ali Jawad,55,,normal,RSSSF
+200910-0346,Al-Diwaniya,Dhargham Hassan,70,,normal,RSSSF
+200910-0346,Al-Najaf,Alaa Assi,43,,normal,RSSSF
+200910-0347,Al-Kufa,Hassanin Khudhair,16,,normal,RSSSF
+200910-0347,Al-Kufa,Samir Abdul-Abbas,83,,normal,RSSSF
+200910-0347,Al-Naft,Ali Aoda,62,,normal,RSSSF
+200910-0348,Naft Maysan,Hassan Mohammed,40,,normal,RSSSF
+200910-0348,Al-Nasiriya,Jassim Mohammed,7,,normal,RSSSF
+200910-0349,Al-Talaba,Mohammed Abid Jadih,43,,normal,RSSSF
+200910-0349,Al-Talaba,Aqil Mohammed,63,,normal,RSSSF
+200910-0349,Al-Talaba,Haidar Abdul-Kadir,90,3,normal,RSSSF
+200910-0350,Al-Shorta,Hussein Karim,44,,normal,RSSSF
+200910-0350,Al-Shorta,Younis Shakour,89,,normal,RSSSF
+200910-0351,Al-Hudood,Haidar Najim,78,,normal,RSSSF
+200910-0351,Al-Hudood,Abbas Kadhim,83,,normal,RSSSF
+200910-0351,Al-Hasanain,Ahmed Abdul-Hussein,65,,normal,RSSSF
+200910-0351,Al-Hasanain,Murthi Kadhim,87,,normal,RSSSF
+200910-0353,Al-Karkh,Yassir Yahya Alwan,1,,normal,RSSSF
+200910-0353,Al-Karkh,Mohanad Abdul-Rahman,42,,normal,RSSSF
+200910-0353,Al-Karkh,Saad Abdul-Amir,52,,normal,RSSSF
+200910-0353,Al-Karkh,Salam Qassim,90,2,normal,RSSSF
+200910-0353,Al-Hasanain,Haidar Qassim,10,,normal,RSSSF
+200910-0354,Karbalaa,Karim Walim,85,,normal,RSSSF
+200910-0355,Al-Talaba,Ehab Kadhim,90,5,normal,RSSSF
+200910-0356,Al-Samawa,Ali Abdullah,55,,normal,RSSSF
+200910-0357,Al-Sinaa,Riyadh Mizher,10,,normal,RSSSF
+200910-0357,Al-Sinaa,Ahmed Karim,68,,normal,RSSSF
+200910-0357,Al-Nasiriya,Baqir Hussein,58,,normal,RSSSF
+200910-0358,Naft Al-Basra,Nawaf Falah,15,,normal,RSSSF
+200910-0360,Al-Najaf,Ali Assi,31,,normal,RSSSF
+200910-0360,Al-Najaf,Abbas Hussein Rahema,72,,normal,RSSSF
+200910-0361,Al-Naft,Alaa Shamil,75,,normal,RSSSF
+200910-0363,Al-Nasiriya,Baqir Hussein,23,,normal,RSSSF
+200910-0363,Al-Nasiriya,Jassim Mohammed,85,,normal,RSSSF
+200910-0363,Al-Kufa,Hassan Jassim,5,,normal,RSSSF
+200910-0364,Al-Minaa,Mohammed Jabar,36,,normal,RSSSF
+200910-0365,Al-Diwaniya,Samar Abdul-Al,25,,normal,RSSSF
+200910-0365,Al-Diwaniya,Samar Abdul-Al,49,,normal,RSSSF
+200910-0365,Maysan,Basil Hamed,70,,normal,RSSSF
+200910-0366,Al-Talaba,Mohammed Abid Jadih,3,,normal,RSSSF
+200910-0366,Al-Talaba,Aqil Mohammed,8,,normal,RSSSF
+200910-0366,Al-Talaba,Ehab Kadhim,52,,normal,RSSSF
+200910-0366,Al-Talaba,Karrar Tariq,64,,normal,RSSSF
+200910-0367,Al-Shorta,Younis Shakour,40,,normal,RSSSF
+200910-0367,Al-Shorta,Hussein Karim,82,,normal,RSSSF
+200910-0368,Al-Hasanain,Ahmed Abdul-Hussein,36,,normal,RSSSF
+200910-0368,Naft Al-Basra,Nawaf Falah,60,,normal,RSSSF
+200910-0370,Al-Minaa,Ahsan Hadi,61,,normal,RSSSF
+200910-0371,Al-Naft,Alaa Shamil,8,,normal,RSSSF
+200910-0371,Al-Naft,Ali Aoda,61,,normal,RSSSF
+200910-0371,Al-Nasiriya,Adil Sharqat,31,,normal,RSSSF
+200910-0372,Al-Shorta,Younis Shakour,34,,normal,RSSSF
+200910-0373,Al-Najaf,Faris Hassoun,73,,normal,RSSSF
+200910-0373,Al-Karkh,Mohanad Abdul-Rahman,44,,normal,RSSSF
+200910-0374,Naft Al-Basra,Ali Jawad,4,,normal,RSSSF
+200910-0374,Naft Al-Basra,Nawaf Falah,44,,normal,RSSSF
+200910-0374,Al-Samawa,Ahmed Wataan,51,,normal,RSSSF
+200910-0375,Naft Maysan,Ali Abid Dhiab,8,,normal,RSSSF
+200910-0375,Naft Maysan,Rasoul Jassib,84,,normal,RSSSF
+200910-0376,Al-Talaba,Thamir Fuad,23,,normal,RSSSF
+200910-0376,Al-Talaba,Mohammed Abid-Jadih,53,,normal,RSSSF
+200910-0376,Al-Sinaa,Ahmed Hussein,85,,normal,RSSSF
+200910-0378,Karbalaa,Ali Majid,85,,normal,RSSSF
+200910-0379,Al-Naft,Ali Aoda,6,,normal,RSSSF
+200910-0379,Al-Shorta,Younis Shakour,30,,normal,RSSSF
+200910-0379,Al-Shorta,Younis Shakour,71,,normal,RSSSF
+200910-0379,Al-Shorta,Hussein Karim,52,,normal,RSSSF
+200910-0380,Al-Hudood,Alaadin Rahim,87,,normal,RSSSF
+200910-0381,Al-Minaa,Omar Alaa Ahmed,77,,normal,RSSSF
+200910-0382,Al-Nasiriya,Jassim Mohammed,4,,normal,RSSSF
+200910-0382,Al-Nasiriya,Adil Sharqat,31,,normal,RSSSF
+200910-0382,Al-Samawa,Ali Uday,90,,normal,RSSSF
+200910-0383,Al-Sinaa,Ayad Shalan,21,,normal,RSSSF
+200910-0383,Al-Sinaa,Adnan Nassir,33,,normal,RSSSF
+200910-0385,Al-Karkh,Yassir Yahya Alwan,60,,normal,RSSSF
+200910-0385,Al-Etisalat,Abdullah Suhail,90,,normal,RSSSF
+200910-0387,Al-Kufa,Hassanin Khudhair,53,,normal,RSSSF
+200910-0388,Al-Nasiriya,Baqir Hussein,7,,normal,RSSSF
+200910-0389,Al-Nasiriya,Nathir Faisal,90,,normal,RSSSF
+200910-0389,Naft Al-Basra,Ali Jawad,50,,normal,RSSSF
+200910-0390,Al-Hasanain,Ahmed Issa,73,,normal,RSSSF
+200910-0400,Al-Hasanain,Ahmed Abdul-Hussein,41,,normal,RSSSF
+200910-0401,Karbalaa,Karim Walim,12,,normal,RSSSF
+200910-0402,Al-Shorta,Amjad Kelaf,43,,normal,RSSSF
+200910-0403,Karbalaa,Khalid Saad,5,,normal,RSSSF
+200910-0404,Naft Maysan,Uday Ismail,9,,penalti,RSSSF
+200910-0404,Naft Maysan,Rasoul Jassib,33,,normal,RSSSF
+200910-0404,Naft Maysan,Ahmed Nassir,58,,normal,RSSSF
+200910-0404,Naft Maysan,Ahmed Nassir,87,,normal,RSSSF
+200910-0404,Naft Maysan,Ali Abid Ali,82,,normal,RSSSF
+200910-0404,Al-Hasanain,Ahmed Abdul-Hussein,40,,normal,RSSSF
+200910-0404,Al-Hasanain,Abbas Falih,42,,normal,RSSSF
+200910-0405,Al-Shorta,Khaldoun Ibrahim,64,,normal,RSSSF
+200910-0405,Al-Shorta,Hussein Karim,88,,normal,RSSSF
+200910-0405,Naft Al-Basra,Ahmed Hassan,17,,normal,RSSSF
+200910-0405,Naft Al-Basra,Alaa Neruz,62,,penalti,RSSSF
+200910-0407,Al-Sinaa,Adnan Nassir,17,,normal,RSSSF
+200910-0407,Al-Sinaa,Riyadh Mizher,66,,normal,RSSSF
+200910-0407,Al-Karkh,Ahmed Abbas,57,,normal,RSSSF
+200910-0409,Al-Najaf,Faris Hassoun,7,,normal,RSSSF
+200910-0410,Al-Diwaniya,Amer Sahib,70,,normal,RSSSF
+200910-0411,Al-Minaa,Mohammed Jabar,19,,normal,RSSSF
+200910-0412,Al-Najaf,Saeed Muhsin,65,,penalti,RSSSF
+200910-0413,Karbalaa,Karim Walim,2,,normal,RSSSF
+200910-0413,Karbalaa,Ahmed Jassim,75,,normal,RSSSF
+200910-0413,Naft Maysan,Uday Ismail,10,,normal,RSSSF
+200910-0413,Naft Maysan,Rasoul Jassib,30,,normal,RSSSF
+200910-0414,Al-Nasiriya,Talal Mutashar,46,,normal,RSSSF
+200910-0414,Al-Diwaniya,Qasim Mohammed,67,,normal,RSSSF
+200910-0415,Al-Hasanain,Emad Ghali,47,,normal,RSSSF
+200910-0415,Al-Sinaa,Ayad Shalan,75,,normal,RSSSF
+200910-0416,Al-Karkh,Mohanad Abdul-Rahman,25,,normal,RSSSF
+200910-0417,Naft Al-Basra,Ali Jawad,7,,normal,RSSSF
+200910-0417,Naft Al-Basra,Ali Jawad,10,,normal,RSSSF
+200910-0417,Naft Al-Basra,Qais Issa,70,,normal,RSSSF
+200910-0418,Al-Minaa,Hussam Ibrahim,15,,normal,RSSSF
+200910-0418,Al-Minaa,Hussam Ibrahim,52,,normal,RSSSF
+200910-0418,Al-Samawa,Mohanad Saeed,30,,normal,RSSSF
+200910-0419,Al-Naft,Alaa Abdul-Sattar,30,,normal,RSSSF
+200910-0420,Al-Talaba,Abdul-Salam Aboud,73,,normal,RSSSF
+200910-0420,Al-Talaba,Abdul-Salam Aboud,81,,normal,RSSSF
+200910-0420,Al-Shorta,Bashar Saad,10,,normal,RSSSF
+200910-0420,Al-Shorta,Samal Saeed,71,,normal,RSSSF
+200910-0422,Al-Kufa,Yassir Qasim,40,,contra,RSSSF
+200910-0422,Al-Hasanain,Ahmed Abdul-Hussein,11,,normal,RSSSF
+200910-0422,Al-Hasanain,Assad Abdul-Hussein,19,,normal,RSSSF
+200910-0424,Al-Samawa,Saif Salman,63,,normal,RSSSF
+200910-0424,Al-Samawa,Karrar Abbas,73,,normal,RSSSF
+200910-0424,Al-Hudood,Ali Hamid,2,,normal,RSSSF
+200910-0424,Al-Hudood,Alaadin Rahema,5,,normal,RSSSF
+200910-0424,Al-Hudood,Alaadin Rahema,89,,normal,RSSSF
+200910-0425,Al-Talaba,Abdul-Salam Aboud,26,,penalti,RSSSF
+200910-0426,Naft Maysan,Ali Abid Dhiab,74,,normal,RSSSF
+200910-0426,Al-Najaf,Qais Tariq,80,,normal,RSSSF
+200910-0426,Al-Najaf,Haidar Badir,87,,normal,RSSSF
+200910-0428,Al-Diwaniya,Ali Mahmoud,10,,normal,RSSSF
+200910-0428,Al-Diwaniya,Ahmed Sharshab,38,,normal,RSSSF
+200910-0428,Al-Diwaniya,Qasim Mohammed,62,,normal,RSSSF
+200910-0428,Al-Shorta,Saad Attiya,16,,normal,RSSSF
+200910-0428,Al-Shorta,Hussein Karim,28,,normal,RSSSF
+200910-0428,Al-Shorta,Hussein Karim,40,,normal,RSSSF
+200910-0428,Al-Shorta,Younis Shakour,34,,normal,RSSSF
+200910-0428,Al-Shorta,Amjad Kelaf,50,,normal,RSSSF
+200910-0430,Al-Karkh,Saad Abdul-Amir,59,,normal,RSSSF
+200910-0430,Al-Karkh,Mahmoud Jamil,66,,normal,RSSSF
+200910-0431,Al-Diwaniya,Amer Sahib,61,,normal,RSSSF
+200910-0431,Al-Talaba,Mustafa Nadhim,57,,contra,RSSSF
+200910-0431,Al-Talaba,Abdul-Salam Aboud,78,,normal,RSSSF
+200910-0432,Al-Najaf,Riyadh Mizher,57,,contra,RSSSF
+200910-0432,Al-Sinaa,Nabil Abdul-Kadhim,77,,normal,RSSSF
+200910-0434,Al-Shorta,Hussein Karim,47,,normal,RSSSF
+200910-0434,Al-Minaa,Sultan Jassim,76,,normal,RSSSF
+200910-0435,Naft Al-Basra,Ali Jawad,6,,normal,RSSSF
+200910-0435,Naft Al-Basra,Ali Jawad,9,,normal,RSSSF
+200910-0435,Naft Al-Basra,Qais Issa,16,,normal,RSSSF
+200910-0435,Maysan,Hussam Ibrahim,44,,normal,RSSSF
+200910-0436,Naft Maysan,Uday Ismail,81,,penalti,RSSSF
+200910-0437,Al-Hudood,Ali Jabar,30,,normal,RSSSF
+200910-0438,Karbalaa,Mohammed Hadi,67,,normal,RSSSF
+200910-0439,Al-Karkh,Ahmed Abbas,32,,normal,RSSSF
+200910-0439,Al-Karkh,Salam Qasim,34,,normal,RSSSF
+200910-0439,Naft Maysan,Uday Ismail,83,,normal,RSSSF
+200910-0440,Al-Talaba,Nadim Karim,18,,normal,RSSSF
+200910-0443,Naft Maysan,Mohammed Salim,2,,normal,RSSSF
+200910-0443,Naft Maysan,Mohammed Salim,15,,normal,RSSSF
+200910-0443,Naft Maysan,Mohammed Salim,20,,normal,RSSSF
+200910-0443,Naft Maysan,Mohammed Salim,90,,normal,RSSSF
+200910-0443,Naft Maysan,Hamed Nassir,60,,normal,RSSSF
+200910-0444,Al-Diwaniya,Amer Sahib,51,,normal,RSSSF
+200910-0444,Naft Al-Basra,Ali Jawad,87,,penalti,RSSSF
+200910-0446,Al-Karkh,Salam Qasim,65,,normal,RSSSF
+200910-0446,Al-Nasiriya,Aziz Karim,80,,normal,RSSSF
+200910-0447,Al-Sinaa,Sahib Abbas,42,,normal,RSSSF
+200910-0447,Al-Sinaa,Ayad Ibrahim,54,,normal,RSSSF
+200910-0447,Al-Sinaa,Ayad Shalan,73,,normal,RSSSF
+200910-0448,Al-Minaa,Mohammed Jabar,9,,normal,RSSSF
+200910-0449,Al-Najaf,Alaa Assi,36,,normal,RSSSF
+200910-0449,Al-Najaf,Dhia Flaih,58,,normal,RSSSF
+200910-0450,Al-Naft,Ali Kadhim,45,,normal,RSSSF
+200910-0450,Karbalaa,Mustafa Mohammed Jawad,37,,normal,RSSSF
+200910-0450,Karbalaa,Mustafa Mohammed Jawad,65,,normal,RSSSF
+200910-0450,Karbalaa,Hashim Ridha,70,,normal,RSSSF
+200910-0452,Naft Al-Basra,Ali Jawad,40,,penalti,RSSSF
+200910-0452,Naft Al-Basra,Wisam Malik,69,,normal,RSSSF
+200910-0453,Al-Sinaa,Ayad Shalan,46,,normal,RSSSF
+200910-0455,Al-Nasiriya,Baqir Hussein,15,,normal,RSSSF
+200910-0455,Al-Hasanain,Ahmed Issa,32,,normal,RSSSF
+200910-0455,Al-Hasanain,Hassan Jabar,41,,normal,RSSSF
+200910-0455,Al-Hasanain,Hassan Jabar,87,,normal,RSSSF
+200910-0456,Karbalaa,Saad Mashawi,53,,normal,RSSSF
+200910-0456,Karbalaa,Wisam Abdul-Sajad,83,,normal,RSSSF
+200910-0457,Al-Diwaniya,Mustafa Nadhim,25,,normal,RSSSF
+200910-0457,Al-Diwaniya,Qasim Mohammed,90,3,normal,RSSSF
+200910-0457,Al-Minaa,Sultan Jassib,31,,normal,RSSSF
+200910-0458,Al-Talaba,Abdul-Salam Aboud,15,,normal,RSSSF
+200910-0459,Al-Karkh,Salam Qasim,56,,normal,RSSSF
+200910-0460,Al-Etisalat,Ali Abdul-Samad,11,,normal,RSSSF
+200910-0460,Al-Etisalat,Ali Jaber,30,,normal,RSSSF
+200910-0460,Al-Etisalat,Ammar Abdul-Hussein,90,3,normal,RSSSF
+200910-0461,Al-Sinaa,Riyadh Mizher,23,,normal,RSSSF
+200910-0461,Al-Sinaa,Ayad Shalan,70,,normal,RSSSF
+200910-0461,Al-Sinaa,Sahib Abbas,87,,normal,RSSSF
+200910-0461,Naft Maysan,Mohammed Salim,13,,normal,RSSSF
+200910-0462,Al-Karkh,Yassir Yahya Alwan,49,,normal,RSSSF
+200910-0462,Al-Talaba,Ayad Khalaf,59,,normal,RSSSF
+200910-0463,Al-Shorta,Ali Zuwaid,49,,normal,RSSSF
+200910-0466,Karbalaa,Hashim Ridha,85,,normal,RSSSF
+200910-0466,Al-Nasiriya,Aziz Karim,78,,normal,RSSSF
+200910-0467,Al-Hudood,Hussein Hamed,63,,normal,RSSSF
+200910-0467,Al-Diwaniya,Amer Sahib,4,,normal,RSSSF
+200910-0467,Al-Diwaniya,Mohammed Qasim,82,,normal,RSSSF
+200910-0468,Al-Najaf,Saeed Muhsin,4,,normal,RSSSF
+200910-0468,Al-Najaf,Saeed Muhsin,64,,normal,RSSSF
+200910-0468,Al-Najaf,Hatim Sahib,46,,normal,RSSSF
+200910-0468,Al-Samawa,Karrar Abbas,44,,normal,RSSSF
+200910-0469,Al-Naft,Hussein Mahawi,76,,normal,RSSSF
+200910-0469,Al-Etisalat,Salman Sajat,63,,normal,RSSSF
+200910-0470,Al-Diwaniya,Zuhair Wadha,24,,normal,RSSSF
+200910-0470,Al-Diwaniya,Zuhair Wadha,46,,normal,RSSSF
+200910-0470,Al-Diwaniya,Amer Sahib,52,,normal,RSSSF
+200910-0470,Al-Karkh,Mohanad Abdul-Rahman,79,,normal,RSSSF
+200910-0471,Al-Talaba,Karrar Tariq,6,,normal,RSSSF
+200910-0471,Al-Talaba,Nadim Karim,72,,normal,RSSSF
+200910-0471,Al-Hasanain,Hussein Jabar,54,,normal,RSSSF
+200910-0472,Al-Shorta,Ahmed Fadhil,13,,normal,RSSSF
+200910-0472,Al-Shorta,Younis Shakour,16,,normal,RSSSF
+200910-0472,Al-Shorta,Younis Shakour,63,,normal,RSSSF
+200910-0472,Al-Shorta,Hussein Karim,21,,normal,RSSSF
+200910-0472,Al-Shorta,Khaldoun Ibrahim,51,,normal,RSSSF
+200910-0472,Karbalaa,Maitham Hamza,34,,normal,RSSSF
+200910-0472,Karbalaa,Ahmed Jassim,66,,normal,RSSSF
+200910-0473,Naft Maysan,Ali Abid Dhiab,23,,normal,RSSSF
+200910-0473,Naft Maysan,Mundhar Latif,53,,normal,RSSSF
+200910-0473,Al-Kufa,Karrar Adil,90,4,normal,RSSSF
+200910-0474,Al-Etisalat,Aqil Mutaab,10,,normal,RSSSF
+200910-0474,Al-Etisalat,Aqil Mutaab,42,,normal,RSSSF
+200910-0474,Al-Samawa,Hatim Abdul-Karim,53,,normal,RSSSF
+200910-0474,Al-Samawa,Haidar Jassim,90,1,normal,RSSSF
+200910-0475,Al-Nasiriya,Amer Madha,81,,normal,RSSSF
+200910-0476,Naft Al-Basra,Nassir Talaa,58,,normal,RSSSF
+200910-0477,Al-Minaa,Sultan Jassim,25,,normal,RSSSF
+200910-0477,Al-Minaa,Hussam Ibrahim,52,,normal,RSSSF
+200910-0477,Al-Minaa,Hussam Ibrahim,81,,normal,RSSSF
+200910-0477,Al-Hudood,Ahmed Naji,10,,normal,RSSSF
+200910-0478,Maysan,Haidar Ibrahim,18,,normal,RSSSF
+200910-0478,Al-Naft,Mohammed Abdul-Zahra,75,,normal,RSSSF
+200910-0478,Al-Naft,Mahdi Suhail,77,,normal,RSSSF
+200910-0478,Al-Naft,Ahmed Kadhim,79,,normal,RSSSF
+200910-0479,Al-Hasanain,Ahmed Abdul-Hussein,27,,normal,RSSSF
+200910-0479,Al-Diwaniya,Ahmed Sharshab,90,,penalti,RSSSF
+200910-0480,Al-Najaf,Hatim Sahib,26,,normal,RSSSF
+200910-0480,Al-Najaf,Haidar Obaid,65,,normal,RSSSF
+200910-0481,Al-Etisalat,Qusai Munthir,40,,normal,RSSSF
+200910-0481,Al-Nasiriya,Jassim Mohammed,84,,normal,RSSSF
+200910-0484,Al-Kufa,Ahmed Talib,49,,normal,RSSSF
+200910-0484,Al-Kufa,Bashar Awoda,83,,normal,RSSSF
+200910-0484,Al-Sinaa,Sahib Abbas,26,,penalti,RSSSF
+200910-0484,Al-Sinaa,Ayad Shalan,81,,normal,RSSSF
+200910-0485,Al-Samawa,Ali Abdullah Salal,69,,normal,RSSSF
+200910-0485,Al-Samawa,Ali Abdullah Salal,87,,normal,RSSSF
+200910-0485,Al-Samawa,Haidar Subhi,72,,normal,RSSSF
+200910-0486,Al-Naft,Ahmed Kadhim,12,,normal,RSSSF
+200910-0486,Al-Naft,Ahmed Kadhim,37,,normal,RSSSF
+200910-0486,Naft Maysan,Aqil Ajeel,59,,normal,RSSSF
+200910-0487,Naft Al-Basra,Ali Jawad,68,,normal,RSSSF
+200910-0487,Naft Al-Basra,Ali Jawad,78,,normal,RSSSF
+200910-0488,Al-Shorta,Younis Shakour,21,,normal,RSSSF
+200910-0488,Al-Shorta,Hussein Karim,57,,normal,RSSSF
+200910-0489,Al-Minaa,Sultan Jassim,15,,normal,RSSSF
+200910-0489,Al-Minaa,Sajad Abdul-Kadhim,50,,normal,RSSSF
+200910-0492,Al-Sinaa,Ayad Shalan,72,,penalti,RSSSF
+200910-0492,Al-Sinaa,Bassam Qabil,80,,normal,RSSSF
+200910-0492,Al-Naft,Ahmed Kadhim,84,,penalti,RSSSF
+200910-0493,Al-Karkh,Amouri Aydan,6,,normal,RSSSF
+200910-0495,Al-Kufa,Samir Abdul-Abbas,27,,normal,RSSSF
+200910-0495,Al-Kufa,Samir Abdul-Abbas,86,,normal,RSSSF
+200910-0495,Naft Al-Basra,Alaa Neruz,80,,normal,RSSSF
+200910-0496,Maysan,Ahmed Abdul-Zahra,6,,normal,RSSSF
+200910-0496,Al-Nasiriya,Baqir Hussein,20,,normal,RSSSF
+200910-0497,Al-Talaba,Mousa Sattar Hashim,59,,normal,RSSSF
+200910-0499,Al-Najaf,Ossama Shayal,43,,normal,RSSSF
+200910-0499,Al-Najaf,Saeed Muhsin,84,,normal,RSSSF
+200910-0500,Al-Shorta,Hussein Karim,82,,normal,RSSSF
+200910-0501,Al-Hasanain,Ameer Hussein,18,,normal,RSSSF
+200910-0501,Al-Hudood,Amer Qasim,67,,normal,RSSSF
+200910-0502,Al-Naft,Ahmed Kadhim,17,,normal,RSSSF
+200910-0502,Al-Naft,Ali Aoda,87,,normal,RSSSF
+200910-0503,Al-Sinaa,Ayad Shalan,65,,normal,RSSSF
+200910-0504,Al-Karkh,Mohanad Abdul-Rahman,43,,normal,RSSSF
+200910-0504,Al-Karkh,Omar Jabar,69,,normal,RSSSF
+200910-0505,Al-Nasiriya,Jassim Mohammed,75,,normal,RSSSF
+200910-0505,Al-Nasiriya,Baqir Hussein,85,,normal,RSSSF
+200910-0505,Naft Maysan,Rasoul Jassib,13,,normal,RSSSF
+200910-0505,Naft Maysan,Rafid Hamed,65,,normal,RSSSF
+200910-0505,Naft Maysan,Rafid Hamed,78,,normal,RSSSF
+200910-0505,Naft Maysan,Aqil Ajd,72,,normal,RSSSF
+200910-0506,Al-Talaba,Karrar Tariq,8,,normal,RSSSF
+200910-0506,Al-Talaba,Mohammed Abdul-Jadih,65,,normal,RSSSF
+200910-0506,Al-Talaba,Mohammed Abdul-Jadih,87,,normal,RSSSF
+200910-0506,Al-Talaba,Mousa Sattar Hashim,73,,normal,RSSSF
+200910-0507,Karbalaa,Hashim Ridha,84,,normal,RSSSF
+200910-0508,Al-Diwaniya,Amer Sahib,47,,normal,RSSSF
+200910-0508,Al-Etisalat,Aqil Mutab,15,,normal,RSSSF
+200910-0508,Al-Etisalat,Alaa Jaber,31,,normal,RSSSF
+200910-0508,Al-Etisalat,Salman Sajit,66,,normal,RSSSF
+200910-0509,Naft Al-Basra,Ahmed Hassan,3,,normal,RSSSF
+200910-0509,Al-Naft,Ahmed Kadhim,4,,normal,RSSSF
+200910-0509,Al-Naft,Ahmed Kadhim,30,,normal,RSSSF
+200910-0510,Al-Hasanain,Ayad Abdul-Ameer,45,,normal,RSSSF
+200910-0511,Al-Samawa,Hatim Abdul-Karim,21,,normal,RSSSF
+200910-0511,Al-Samawa,Mohanad Saeed,26,,normal,RSSSF
+200910-0511,Al-Kufa,Samir Abdul-Abbas,41,,normal,RSSSF
+200910-0511,Al-Kufa,Zaid Abdul-Hamza,46,,normal,RSSSF
+200910-0512,Al-Minaa,Hussam Ibrahim,46,,normal,RSSSF
+200910-0512,Al-Najaf,Alaa Assi,38,,normal,RSSSF
+200910-0513,Naft Maysan,Ali Abid Dhiab,36,,normal,RSSSF
+200910-0513,Naft Maysan,Aqil Mohammed,64,,normal,RSSSF
+200910-0514,Al-Nasiriya,Baqir Hussein,30,,normal,RSSSF
+200910-0514,Al-Sinaa,Ali Kadhim,51,,normal,RSSSF
+200910-0515,Al-Shorta,Younis Shakour,25,,normal,RSSSF
+200910-0515,Al-Shorta,Ali Zuwaid,73,,normal,RSSSF
+200910-0515,Al-Sinaa,Ali Kadhim,22,,normal,RSSSF
+200910-0515,Al-Sinaa,Bassam Qabil,70,,normal,RSSSF
+200910-0516,Al-Najaf,Alaa Assi,18,,normal,RSSSF
+200910-0516,Al-Najaf,Abdul-Abbas Salman,30,,normal,RSSSF
+200910-0516,Al-Najaf,Ossama Shayal,38,,normal,RSSSF
+200910-0516,Al-Najaf,Faisal Jassim,43,,normal,RSSSF
+200910-0518,Al-Samawa,Haidar Subhi,2,,normal,RSSSF
+200910-0518,Al-Samawa,Ali Latif,14,,normal,RSSSF
+200910-0518,Al-Samawa,Ali Abdullah,36,,normal,RSSSF
+200910-0518,Al-Naft,Walid Bahr,79,,normal,RSSSF
+200910-0519,Al-Diwaniya,Ahmed Sharshab,31,,normal,RSSSF
+200910-0519,Al-Diwaniya,Amer Sahib,90,,normal,RSSSF
+200910-0520,Naft Al-Basra,Ahmed Hussein,49,,normal,RSSSF
+200910-0520,Naft Al-Basra,Wisam Malik,73,,normal,RSSSF
+200910-0521,Al-Minaa,Hussam Ibrahim,3,,normal,RSSSF
+200910-0521,Al-Minaa,Sajad Abdul-Kadhim,45,,normal,RSSSF
+200910-0521,Al-Minaa,Naif Falah,50,,normal,RSSSF
+200910-0522,Al-Kufa,Ahmed Hussein,72,,normal,RSSSF
+200910-0522,Al-Kufa,Zaid Abdul-Hamza,90,,normal,RSSSF
+200910-0522,Al-Nasiriya,Mashari Mutashar,30,,normal,RSSSF
+200910-0522,Al-Nasiriya,Baqir Hussein,41,,normal,RSSSF
+200910-0524,Naft Maysan,Mohammed Salim,81,,normal,RSSSF
+200910-0525,Al-Hasanain,Ali Mohammed Ali,46,,penalti,RSSSF
+200910-0526,Al-Nasiriya,Baqar Hussein,44,,normal,RSSSF
+200910-0526,Al-Nasiriya,Hamid Karim,47,,normal,RSSSF
+200910-0526,Al-Nasiriya,Jassim Mohammed,59,,normal,RSSSF
+200910-0526,Al-Naft,Alaa Shamil,72,,normal,RSSSF
+200910-0527,Al-Kufa,Wael Abdul-Hussein,65,,normal,RSSSF
+200910-0527,Al-Shorta,Ali Zuwaid,9,,normal,RSSSF
+200910-0528,Al-Minaa,Faisal Kadhim,14,,normal,RSSSF
+200910-0528,Maysan,Sattar Shahit,23,,penalti,RSSSF
+200910-0529,Al-Sinaa,Ahmed Hussein,32,,normal,RSSSF
+200910-0529,Al-Talaba,Abdul-Wahab Abu Hail,62,,normal,RSSSF
+200910-0530,Al-Hudood,Abbas Fadhil,88,,normal,RSSSF
+200910-0531,Al-Karkh,Mohanad Abdul-Rahman,30,,normal,RSSSF
+200910-0531,Al-Karkh,Mohanad Abdul-Rahman,64,,normal,RSSSF
+200910-0531,Al-Najaf,Haidar Obaid,32,,normal,RSSSF
+200910-0531,Al-Najaf,Ossama Shayal,75,,normal,RSSSF
+200910-0532,Al-Samawa,Hatim Abdul-Karim,18,,normal,RSSSF
+200910-0532,Naft Al-Basra,Ali Jawad,12,,normal,RSSSF
+200910-0532,Naft Al-Basra,Ahmed Hassan Yousef,81,,normal,RSSSF
+200910-0533,Al-Talaba,Nadim Karim,49,,normal,RSSSF
+200910-0533,Al-Talaba,Mousa Sattar,81,,penalti,RSSSF
+200910-0533,Al-Kufa,Ahmed Hassan,12,,normal,RSSSF
+200910-0534,Al-Minaa,Hussam Ibrahim,14,,normal,RSSSF
+200910-0534,Al-Minaa,Ahsan Hadi,26,,normal,RSSSF
+200910-0535,Maysan,Haidar Ibrahim,85,,normal,RSSSF
+200910-0535,Al-Hudood,Firas Dasher,65,,normal,RSSSF
+200910-0536,Al-Karkh,Salam Qasim,77,,normal,RSSSF
+200910-0537,Al-Najaf,Dhia Falih,46,,normal,RSSSF
+200910-0538,Naft Al-Basra,Ali Jawad,31,,normal,RSSSF
+200910-0538,Karbalaa,Maitham Hamza,45,,normal,RSSSF
+200910-0539,Al-Shorta,Amjad Kelaf,88,,normal,RSSSF
+200910-0539,Al-Shorta,Amjad Kelaf,90,4,normal,RSSSF
+200910-0539,Al-Naft,Ali Aoda,70,,normal,RSSSF
+200910-0540,Al-Nasiriya,Baqar Hussein,45,,normal,RSSSF
+200910-0540,Al-Nasiriya,Hussam Aziz,84,,normal,RSSSF
+200910-0541,Al-Sinaa,Ayad Shalan,42,,normal,RSSSF
+200910-0541,Al-Sinaa,Ayad Shalan,58,,normal,RSSSF
+200910-0541,Al-Diwaniya,Ahmed Sharshab,51,,normal,RSSSF
+200910-0542,Al-Hasanain,Ahmed Issa,70,,normal,RSSSF
+200910-0544,Al-Talaba,Mousa Sattar Hashim,10,,normal,RSSSF
+200910-0544,Al-Talaba,Ayad Khalaf,54,,normal,RSSSF
+200910-0545,Al-Shorta,Hussein Karim,65,,normal,RSSSF
+200910-0545,Al-Samawa,Karrar Abbas,32,,normal,RSSSF
+200910-0546,Al-Diwaniya,Qasim Mohammed,54,,normal,RSSSF
+200910-0546,Al-Diwaniya,Qasim Mohammed,62,,normal,RSSSF
+200910-0546,Al-Diwaniya,Qasim Mohammed,81,,normal,RSSSF
+200910-0546,Al-Kufa,Samir Abdul-Abbas,16,,normal,RSSSF
+200910-0546,Al-Kufa,Bashar Aoda,59,,normal,RSSSF
+200910-0547,Karbalaa,Anis Jassim,27,,normal,RSSSF
+200910-0547,Karbalaa,Mushtaq Salal,84,,normal,RSSSF
+200910-0547,Al-Najaf,Ali Mohammed,70,,normal,RSSSF
+200910-0549,Al-Karkh,Ahmed Abbas,7,,normal,RSSSF
+200910-0549,Al-Karkh,Alaa Shaker,24,,normal,RSSSF
+200910-0549,Maysan,Ahmed Abdul-Zahra,19,,normal,RSSSF
+200910-0550,Al-Minaa,Hussam Ibrahim,23,,normal,RSSSF
+200910-0550,Al-Minaa,Hussam Ibrahim,51,,normal,RSSSF
+200910-0550,Al-Minaa,Ahsan Hadi,33,,penalti,RSSSF
+200910-0550,Al-Minaa,Faisal Kadhim,76,,normal,RSSSF
+200910-0550,Al-Sinaa,Ahmed Hussein,42,,normal,RSSSF
+200910-0552,Al-Shorta,Hussein Karim,42,,normal,RSSSF
+200910-0554,Al-Kufa,Samir Abdul-Abbas,50,,penalti,RSSSF
+200910-0554,Al-Minaa,Ahsan Hadi,26,,normal,RSSSF
+200910-0555,Al-Etisalat,Ammar Abdul-Hussein,36,,normal,RSSSF
+200910-0555,Karbalaa,Karim Walim,1,,normal,RSSSF
+200910-0555,Karbalaa,Mushtaq Salal,71,,normal,RSSSF
+200910-0555,Karbalaa,Mushtaq Salal,90,3,normal,RSSSF
+200910-0556,Al-Sinaa,Nabil Abdul-Kadhim,22,,normal,RSSSF
+200910-0556,Al-Sinaa,Basam Qabil,23,,normal,RSSSF
+200910-0556,Al-Hudood,Mohanad Zaidan,75,,normal,RSSSF
+200910-0557,Al-Talaba,Karrar Tariq,18,,normal,RSSSF
+200910-0557,Al-Talaba,Karrar Tariq,24,,normal,RSSSF
+200910-0557,Al-Talaba,Karrar Tariq,36,,normal,RSSSF
+200910-0557,Al-Talaba,Abdul-Wahab Abu Al-Hail,72,,normal,RSSSF
+200910-0557,Al-Talaba,Aqil Mohammed,75,,normal,RSSSF
+200910-0557,Al-Samawa,Haidar Subhi,90,,normal,RSSSF
+200910-0558,Al-Najaf,Faris Hassoun,61,,normal,RSSSF
+200910-0559,Al-Naft,Ali Aoda,7,,normal,RSSSF
+200910-0559,Al-Naft,Ali Aoda,65,,normal,RSSSF
+200910-0559,Al-Naft,Alaa Abdul-Wahid,33,,normal,RSSSF
+200910-0559,Al-Diwaniya,Qasim Mohammed,2,,normal,RSSSF
+200910-0560,Karbalaa,Maitham Hamza,7,,normal,RSSSF
+200910-0560,Karbalaa,Karim Walim,45,,normal,RSSSF
+200910-0560,Karbalaa,Mushtaq Salal,54,,normal,RSSSF
+200910-0560,Karbalaa,Mushtaq Salal,77,,normal,RSSSF
+200910-0561,Al-Minaa,Hussam Ibrahim,62,,normal,RSSSF
+200910-0563,Al-Talaba,Majid Hamed,32,,normal,RSSSF
+200910-0563,Al-Talaba,Abdul-Wahab Abu Al-Hail,59,,normal,RSSSF
+200910-0563,Al-Talaba,Mohammed Abid Jadaya,61,,normal,RSSSF
+200910-0563,Al-Talaba,Nawaf Salal,76,,normal,RSSSF
+200910-0563,Al-Nasiriya,Baqar Hussein,44,,normal,RSSSF
+200910-0564,Al-Sinaa,Faris Hassan,45,,normal,RSSSF
+200910-0564,Al-Sinaa,Riyadh Mizher,49,,normal,RSSSF
+200910-0565,Al-Hudood,Ali Jabar,30,,normal,RSSSF
+200910-0565,Al-Kufa,Karrar Adil,35,,normal,RSSSF
+200910-0565,Al-Kufa,Ahmed Talib,38,,normal,RSSSF
+200910-0565,Al-Kufa,Nazar Hakim,48,,normal,RSSSF
+200910-0566,Al-Hasanain,Ahmed Abdul-Hussein,69,,normal,RSSSF
+200910-0566,Al-Hasanain,Emad Ghali,90,3,normal,RSSSF
+200910-0566,Naft Maysan,Ahmed Zuhair,25,,penalti,RSSSF
+200910-0566,Naft Maysan,Farqa Waab,61,,penalti,RSSSF
+200910-0566,Naft Maysan,Hassan Hamoud,77,,normal,RSSSF
+200910-0567,Al-Najaf,Ali Mohammed,27,,normal,RSSSF
+200910-0567,Al-Najaf,Hatim Sahib,30,,normal,RSSSF
+200910-0567,Al-Najaf,Ossama Shayal,36,,penalti,RSSSF
+200910-0567,Al-Etisalat,Ali Abdul-Samad,74,,normal,RSSSF
+200910-0568,Naft Al-Basra,Ali Jawad,1,,normal,RSSSF
+200910-0568,Naft Al-Basra,Ali Jawad,83,,normal,RSSSF
+200910-0571,Al-Shorta,Younis Shakour,53,,normal,RSSSF
+200910-0571,Al-Shorta,Hussein Karim,72,,normal,RSSSF
+200910-0571,Al-Talaba,Thamir Fuad,43,,normal,RSSSF
+200910-0572,Al-Diwaniya,Qasim Mohammed,70,,normal,RSSSF
+200910-0573,Al-Minaa,Nawaf Falah,57,,normal,RSSSF
+200910-0573,Al-Minaa,Hussam Ibrahim,87,,normal,RSSSF
+200910-0574,Al-Sinaa,Faris Hassan,15,,normal,RSSSF
+200910-0574,Al-Sinaa,Faris Hassan,79,,normal,RSSSF
+200910-0574,Al-Sinaa,Riyadh Mizher,48,,normal,RSSSF
+200910-0574,Al-Sinaa,Ahmed Hussein,75,,normal,RSSSF
+200910-0574,Al-Hasanain,Ahmed Issa,43,,normal,RSSSF
+200910-0575,Al-Najaf,Hatim Sahib,28,,penalti,RSSSF
+200910-0575,Al-Najaf,Ossama Shayal,44,,normal,RSSSF
+200910-0575,Al-Najaf,Saeed Muhsin,46,,normal,RSSSF
+200910-0576,Al-Naft,Ali Aoda,25,,normal,RSSSF
+200910-0576,Al-Naft,Ali Kadhim,40,,normal,RSSSF
+200910-0576,Al-Naft,Mahdi Suhail,55,,normal,RSSSF
+200910-0577,Naft Al-Basra,Ali Jawad,43,,normal,RSSSF
+200910-0577,Naft Al-Basra,Wisam Malik,90,,normal,RSSSF
+200910-0581,Al-Shorta,Hussein Karim,4,,normal,RSSSF
+200910-0581,Al-Shorta,Younis Shakour,16,,normal,RSSSF
+200910-0581,Al-Diwaniya,Ali Mahmoud,56,,normal,RSSSF
+200910-0582,Al-Etisalat,Razzaq Mohammed,31,,normal,RSSSF
+200910-0582,Al-Etisalat,Razzaq Mohammed,63,,normal,RSSSF
+200910-0582,Al-Etisalat,Mohammed Abdul-Rahman,42,,normal,RSSSF
+200910-0582,Al-Etisalat,Mohammed Abdul-Rahman,45,,normal,RSSSF
+200910-0582,Al-Etisalat,Ahmed Saad,49,,normal,RSSSF
+200910-0582,Maysan,Malik Mohammed,48,,normal,RSSSF
+200910-0582,Maysan,Mohammed Adnan,24,,normal,RSSSF
+200910-0582,Maysan,Mazin Hamed,59,,normal,RSSSF
+200910-0583,Karbalaa,Mohammed Hadi,37,,normal,RSSSF
+200910-0586,Al-Nasiriya,Amer Madha,51,,normal,RSSSF
+200910-0586,Al-Nasiriya,Hussam Aziz,81,,normal,RSSSF
+200910-0586,Al-Minaa,Faisal Kadhim,85,,normal,RSSSF
+200910-0587,Al-Naft,Hussein Mahawi,2,,normal,RSSSF
+200910-0587,Al-Naft,Hussein Mahawi,71,,normal,RSSSF
+200910-0587,Al-Naft,Ali Aoda,6,,normal,RSSSF
+200910-0588,Al-Sinaa,Ayad Shalan,80,,normal,RSSSF
+200910-0588,Al-Najaf,Hatim Sahib,27,,normal,RSSSF
+200910-0588,Al-Najaf,Ali Mohammed,35,,normal,RSSSF
+200910-0588,Al-Najaf,Saeed Muhsin,51,,normal,RSSSF
+200910-0589,Al-Talaba,Nawaf Salah,22,,normal,RSSSF
+200910-0590,Naft Al-Basra,Ali Jawad,23,,normal,RSSSF
+200910-0590,Naft Al-Basra,Nassir Talaa,65,,normal,RSSSF
+200910-0591,Naft Maysan,Uday Ismail,58,,normal,RSSSF
+200910-0591,Naft Maysan,Uday Ismail,70,,penalti,RSSSF
+200910-0591,Naft Maysan,Mohammed Salim,65,,normal,RSSSF
+200910-0591,Al-Etisalat,Mohammed Abdul-Rahman,90,1,normal,RSSSF
+200910-0593,Karbalaa,Ali Majid,60,,normal,RSSSF
+200910-0593,Karbalaa,Ammar Adil,63,,normal,RSSSF
+200910-0595,Al-Minaa,Sajad Abdul-Karim,26,,penalti,RSSSF
+200910-0595,Al-Minaa,Mohammed Jaber,38,,normal,RSSSF
+200910-0597,Al-Sinaa,Ayad Shalan,56,,normal,RSSSF
+200910-0597,Al-Talaba,Mohammed Abid Jadaya,46,,normal,RSSSF
+200910-0597,Al-Talaba,Abdul-Wahab Abu Al-Hail,75,,normal,RSSSF
+200910-0599,Al-Zawraa,Husham Mohammed,19,,normal,RSSSF
+200910-0599,Al-Zawraa,Jaber Shaker,75,,normal,RSSSF
+200910-0599,Al-Zawraa,Mustafa Ahmed,83,,normal,RSSSF
+200910-0599,Al-Sinaa,Bassam Qabil,40,,normal,RSSSF
+200910-0600,Al-Zawraa,Husham Mohammed,41,,normal,RSSSF
+200910-0601,Al-Sinaa,Ahmed Hussein,1,,normal,RSSSF
+200910-0602,Al-Talaba,Abdul-Wahab Abu Al-Hail,20,,penalti,RSSSF
+200910-0602,Al-Sinaa,Ali Kadhim,5,,normal,RSSSF
+200910-0602,Al-Sinaa,Ali Kadhim,85,,normal,RSSSF
+200910-0603,Amanat Baghdad,Mohammed Faisal,50,,normal,RSSSF
+200910-0604,Al-Zawraa,Mizher Ahmed,67,,normal,RSSSF
+200910-0605,Al-Talaba,Mohammed Abid Jadaya,39,,normal,RSSSF
+200910-0606,Al-Talaba,Karrar Tariq,7,,normal,RSSSF
+200910-0606,Al-Talaba,Karrar Tariq,55,,normal,RSSSF
+200910-0606,Al-Zawraa,Husham Mohammed,39,,normal,RSSSF
+200910-0607,Al-Sinaa,Ali Kadhim,45,,normal,RSSSF
+200910-0607,Al-Sinaa,Nabil Kadhim,76,,normal,RSSSF
+200910-0607,Amanat Baghdad,Taiseer Abdul-Hussein,32,,normal,RSSSF
+200910-0607,Amanat Baghdad,Mohammed Faisal,44,,normal,RSSSF
+200910-0608,Al-Kahrabaa,Mustafa Mohammed,60,,penalti,RSSSF
+200910-0608,Al-Kahrabaa,Abbas Hassan,90,3,normal,RSSSF
+200910-0608,Al-Najaf,Alaa Assi,30,,normal,RSSSF
+200910-0609,Al-Shorta,Younis Shakour,56,,normal,RSSSF
+200910-0610,Al-Najaf,Dhia Falih,1,,normal,RSSSF
+200910-0610,Erbil,Haidar Obaid,6,,contra,RSSSF
+200910-0610,Erbil,Haidar Qaraman,90,4,normal,RSSSF
+200910-0611,Al-Shorta,Hussein Karim,9,,penalti,RSSSF
+200910-0611,Al-Kahrabaa,Alaa Kelaf,30,,normal,RSSSF
+200910-0612,Al-Shorta,Hussein Karim,27,,normal,RSSSF
+200910-0613,Erbil,Ahmed Salah,20,,normal,RSSSF
+200910-0613,Erbil,Hulgard Mulla Mohammed,65,,penalti,RSSSF
+200910-0613,Erbil,Mahdi Karim,87,,normal,RSSSF
+200910-0613,Al-Kahrabaa,Alaa Kelaf,37,,normal,RSSSF
+200910-0614,Erbil,Ahmed Salah,17,,normal,RSSSF
+200910-0614,Erbil,Mahdi Karim,68,,normal,RSSSF
+200910-0615,Al-Najaf,Jassib Sultan,15,,normal,RSSSF
+200910-0615,Al-Najaf,Azhar Tahar,62,,normal,RSSSF
+200910-0615,Al-Kahrabaa,Ali Hussein Abid,52,,normal,RSSSF
+200910-0617,Erbil,Wisam Zaki,26,,normal,RSSSF
+200910-0617,Erbil,Hulgard Mulla Mohammed,78,,penalti,RSSSF
+200910-0617,Al-Najaf,Alaa Assi,8,,normal,RSSSF
+200910-0618,Al-Kahrabaa,Nabil Sabah,81,,normal,RSSSF
+200910-0619,Al-Najaf,Hatim Sahib,39,,normal,RSSSF
+200910-0619,Al-Najaf,Faris Hassoun,45,,normal,RSSSF
+200910-0619,Al-Shorta,Amjad Kelaf,8,,normal,RSSSF
+200910-0619,Al-Shorta,Hussein Karim,9,,normal,RSSSF
+200910-0620,Karbalaa,Karim Walim,11,,normal,RSSSF
+200910-0622,Karbalaa,Anis Jassim,44,,normal,RSSSF
+200910-0622,Al-Quwa Al-Jawiya,Amjad Radhi,80,,normal,RSSSF
+200910-0623,Duhok,Hussam Kadhim,69,,contra,RSSSF
+200910-0624,Al-Quwa Al-Jawiya,Ali Khudhair,11,,normal,RSSSF
+200910-0624,Al-Quwa Al-Jawiya,Amjad Radhi,37,,penalti,RSSSF
+200910-0624,Al-Quwa Al-Jawiya,Amjad Radhi,62,,penalti,RSSSF
+200910-0625,Karbalaa,Karim Walim,44,,normal,RSSSF
+200910-0625,Karbalaa,Hashim Ridha,53,,penalti,RSSSF
+200910-0625,Duhok,Nasrat Al-Jamel,18,,normal,RSSSF
+200910-0625,Duhok,Azad Ahmed,46,,normal,RSSSF
+200910-0625,Duhok,Ahmed Manajid,81,,normal,RSSSF
+200910-0626,Karbalaa,Karim Walim,46,,normal,RSSSF
+200910-0626,Karbalaa,Maitham Hamza,31,,normal,RSSSF
+200910-0626,Naft Al-Basra,Ahmed Hussein,55,,normal,RSSSF
+200910-0627,Duhok,Ahmed Manajid,44,,normal,RSSSF
+200910-0627,Duhok,Ahmed Manajid,62,,normal,RSSSF
+200910-0628,Duhok,Khalid Musher,80,,normal,RSSSF
+200910-0631,Duhok,Amad Ismail,2,,normal,RSSSF
+200910-0631,Duhok,Ali Yousef,5,,normal,RSSSF
+200910-0631,Duhok,Ahmed Mamoun,90,1,normal,RSSSF
+200910-0631,Karbalaa,Maitham Hamza,18,,normal,RSSSF
+200910-0631,Karbalaa,Ayad Sadir,90,3,penalti,RSSSF
+200910-0632,Al-Talaba,Aqil Mohammed,20,,normal,RSSSF
+200910-0635,Al-Zawraa,Haidar Abdul-Amir,86,,normal,RSSSF
+200910-0636,Al-Zawraa,Hassan Turki,45,,normal,RSSSF
+200910-0636,Al-Zawraa,Mustafa Ahmed,59,,normal,RSSSF
+200910-0636,Erbil,Ahmed Salah,64,,penalti,RSSSF
+200910-0637,Duhok,Khalid Musher,82,,normal,RSSSF
+201011-0001,Al-Sinaa,Ali Kadhim,31,,normal,RSSSF
+201011-0002,Al-Ramadi,Jassim Sarhan,11,,normal,RSSSF
+201011-0002,Al-Ramadi,Jassim Sarhan,25,,normal,RSSSF
+201011-0002,Al-Ramadi,Ahmed Jadaya,15,,normal,RSSSF
+201011-0002,Al-Ramadi,Ahmed Jadaya,50,,normal,RSSSF
+201011-0002,Al-Ramadi,Ammar Ahmed,90,,normal,RSSSF
+201011-0002,Al-Jaish,Mohammed Daiej,22,,normal,RSSSF
+201011-0003,Diyala,Mustafa Saad,76,,normal,RSSSF
+201011-0005,Al-Mosul,Mahmoud Abdul-Salam,81,,normal,RSSSF
+201011-0005,Al-Naft,Mahdi Suhail,67,,normal,RSSSF
+201011-0006,Peshmerga Sulaymaniya,Samih Rustom,43,,normal,RSSSF
+201011-0007,Samarra,Ghassan Mohammed,47,,normal,RSSSF
+201011-0007,Al-Sinaa,Ali Kadhim,19,,normal,RSSSF
+201011-0007,Al-Sinaa,Aqil Mutab,75,,normal,RSSSF
+201011-0008,Al-Shorta,Ahmed Hanoon,10,,normal,RSSSF
+201011-0008,Al-Shorta,Amjad Kelaf,45,,normal,RSSSF
+201011-0008,Al-Shorta,Amjad Kelaf,83,,normal,RSSSF
+201011-0008,Al-Shorta,Qasim Zaidan,80,,normal,RSSSF
+201011-0009,Zakho,Ahmed Ibrahim,11,,normal,RSSSF
+201011-0009,Zakho,Salih Jaber,65,,normal,RSSSF
+201011-0010,Al-Naft,Alaa Assi,67,,normal,RSSSF
+201011-0010,Diyala,Mustafa Saad,6,,normal,RSSSF
+201011-0012,Duhok,Azad Ismail,18,,normal,RSSSF
+201011-0012,Duhok,Nasrat Al-Jamel,44,,normal,RSSSF
+201011-0013,Erbil,Nabil Sabah,1,,normal,RSSSF
+201011-0013,Erbil,Nabil Sabah,18,,normal,RSSSF
+201011-0013,Erbil,Mustafa Ahmed,38,,normal,RSSSF
+201011-0013,Erbil,Haidar Qaraman,79,,normal,RSSSF
+201011-0013,Erbil,Mahdi Karim,82,,normal,RSSSF
+201011-0015,Zakho,Berwash Jadir,8,,normal,RSSSF
+201011-0015,Al-Shorta,Amjad Kelaf,20,,normal,RSSSF
+201011-0016,Duhok,Zaid Khalaf,46,,normal,RSSSF
+201011-0016,Duhok,Amad Ismail,82,,normal,RSSSF
+201011-0017,Al-Mosul,Mahmoud Abdul-Salam,90,4,normal,RSSSF
+201011-0017,Al-Ramadi,Ahmed Jadaya,1,,normal,RSSSF
+201011-0018,Al-Karkh,Haidar Abdul-Razzaq,69,,normal,RSSSF
+201011-0020,Erbil,Loay Salah,8,,normal,RSSSF
+201011-0020,Peshmerga Sulaymaniya,Samih Rustum,40,,normal,RSSSF
+201011-0021,Al-Ramadi,Jassim Sarhan,41,,normal,RSSSF
+201011-0021,Diyala,Murdhi Abdul-Karim,90,,normal,RSSSF
+201011-0022,Al-Mosul,Yassir Aydan,89,,normal,RSSSF
+201011-0022,Al-Mosul,Mohammed Ibrahim,90,3,normal,RSSSF
+201011-0022,Zakho,Hardi Saimand,65,,normal,RSSSF
+201011-0022,Zakho,Alaa Kelaf,90,2,normal,RSSSF
+201011-0024,Al-Naft,Mohammed Abid Jadaya,12,,normal,RSSSF
+201011-0024,Al-Naft,Hussein Ali Hussein,62,,normal,RSSSF
+201011-0024,Al-Naft,Mahdi Suhail,64,,normal,RSSSF
+201011-0025,Al-Karkh,Salam Qasim,46,,normal,RSSSF
+201011-0025,Al-Sinaa,Ahmed Hussein,48,,normal,RSSSF
+201011-0026,Al-Kahrabaa,Abbas Rahif,45,,normal,RSSSF
+201011-0026,Al-Kahrabaa,Mustafa Mahmoud,69,,normal,RSSSF
+201011-0026,Al-Kahrabaa,Mustafa Mahmoud,72,,normal,RSSSF
+201011-0026,Samarra,Mohammed Mahmoud,49,,normal,RSSSF
+201011-0026,Samarra,Younis Rasheed,74,,normal,RSSSF
+201011-0027,Duhok,Yassir Raad,23,,normal,RSSSF
+201011-0027,Duhok,Khalid Musher,70,,penalti,RSSSF
+201011-0027,Al-Karkh,Ali Sabri,62,,normal,RSSSF
+201011-0028,Zakho,Marius Constantin Vintila,42,,penalti,RSSSF
+201011-0028,Zakho,Alaa Kelaf,45,,normal,RSSSF
+201011-0028,Zakho,Berwash Jadir,90,4,normal,RSSSF
+201011-0028,Diyala,Fadi Khoshaba,32,,penalti,RSSSF
+201011-0029,Al-Sinaa,Bassam Qabil,46,,normal,RSSSF
+201011-0030,Al-Kahrabaa,Malik Zuwaid,80,,normal,RSSSF
+201011-0031,Al-Shorta,Emad Mohammed,68,,normal,RSSSF
+201011-0031,Al-Shorta,Amjad Kelaf,87,,penalti,RSSSF
+201011-0031,Al-Jaish,Mustafa Khalid,90,4,normal,RSSSF
+201011-0032,Samarra,Mohammed Mahmoud,19,,normal,RSSSF
+201011-0032,Samarra,Ghassan Mohammed,43,,normal,RSSSF
+201011-0032,Peshmerga Sulaymaniya,Raad Zaki,18,,normal,RSSSF
+201011-0033,Al-Mosul,Ali Ossama,52,,normal,RSSSF
+201011-0034,Al-Kahrabaa,Ahmed Kadhim,37,,normal,RSSSF
+201011-0034,Al-Karkh,Ali Abid Ali,4,,normal,RSSSF
+201011-0036,Zakho,Ahmed Ibrahim,1,,normal,RSSSF
+201011-0036,Zakho,Marius Constantin Vintila,42,,normal,RSSSF
+201011-0036,Al-Sinaa,Ali Kadhim,17,,normal,RSSSF
+201011-0037,Samarra,Mohammed Mahmoud,32,,normal,RSSSF
+201011-0037,Al-Naft,Mahdi Suhail,64,,normal,RSSSF
+201011-0038,Peshmerga Sulaymaniya,Jutiyar Jaza,25,,normal,RSSSF
+201011-0038,Peshmerga Sulaymaniya,Ahmed Salar,40,,normal,RSSSF
+201011-0038,Al-Shorta,Amjad Kelaf,51,,normal,RSSSF
+201011-0041,Duhok,Khalid Musher,31,,penalti,RSSSF
+201011-0041,Zakho,Hussein Alaa,51,,normal,RSSSF
+201011-0042,Diyala,Mustafa Karim,24,,normal,RSSSF
+201011-0042,Diyala,Mustafa Saad,30,,normal,RSSSF
+201011-0042,Al-Jaish,Mohammed Daiej,35,,normal,RSSSF
+201011-0043,Al-Karkh,Ahmed Abbas,40,,normal,RSSSF
+201011-0043,Al-Karkh,Mustafa Mohammed Jawad,71,,normal,RSSSF
+201011-0043,Al-Karkh,Salam Qasim,77,,normal,RSSSF
+201011-0044,Al-Naft,Mohammed Hamid,7,,normal,RSSSF
+201011-0044,Al-Naft,Hussein Mahawi,71,,normal,RSSSF
+201011-0044,Peshmerga Sulaymaniya,Jutiyar Jaza,75,,normal,RSSSF
+201011-0045,Samarra,Mohanad Hussein,48,,normal,RSSSF
+201011-0045,Samarra,Ghassan Mohammed,55,,normal,RSSSF
+201011-0045,Al-Ramadi,Ammar Ahmed,23,,normal,RSSSF
+201011-0045,Al-Ramadi,Ammar Ahmed,42,,normal,RSSSF
+201011-0046,Al-Karkh,Salam Qasim,6,,normal,RSSSF
+201011-0046,Al-Naft,Alaa Assi,19,,normal,RSSSF
+201011-0047,Al-Shorta,Ahmed Fadhil,28,,normal,RSSSF
+201011-0047,Diyala,Mustafa Karim,61,,normal,RSSSF
+201011-0048,Al-Kahrabaa,Mustafa Mahmoud,79,,normal,RSSSF
+201011-0048,Zakho,Salih Jaber,59,,normal,RSSSF
+201011-0048,Zakho,Ahmed Ibrahim,70,,normal,RSSSF
+201011-0051,Peshmerga Sulaymaniya,Amanj Omar,70,,normal,RSSSF
+201011-0051,Al-Karkh,Ahmed Abbas,43,,normal,RSSSF
+201011-0052,Al-Mosul,Anmar Akram,90,,normal,RSSSF
+201011-0052,Diyala,Mustafa Karim,59,,normal,RSSSF
+201011-0053,Al-Naft,Alaa Assi,13,,normal,RSSSF
+201011-0053,Al-Naft,Munir Hamoud,90,1,normal,RSSSF
+201011-0053,Al-Ramadi,Amer Mushraf,65,,normal,RSSSF
+201011-0055,Zakho,Amir Sabah,4,,normal,RSSSF
+201011-0056,Duhok,Ahmed Manajid,15,,normal,RSSSF
+201011-0056,Al-Jaish,Hussein Ali,70,,normal,RSSSF
+201011-0057,Erbil,Mustafa Ahmed,58,,normal,RSSSF
+201011-0058,Erbil,Mahdi Karim,36,,normal,RSSSF
+201011-0058,Erbil,Loay Salah,80,,normal,RSSSF
+201011-0059,Al-Sinaa,Bassam Qabil,18,,normal,RSSSF
+201011-0060,Zakho,Ahmed Ibrahim,80,,normal,RSSSF
+201011-0060,Zakho,Salih Jaber,86,,normal,RSSSF
+201011-0060,Al-Naft,Alaa Shamil,38,,normal,RSSSF
+201011-0061,Al-Ramadi,Ahmed Jadaya,71,,normal,RSSSF
+201011-0061,Al-Karkh,Jawad Kadhim,89,,normal,RSSSF
+201011-0061,Al-Karkh,Mustafa Mohammed Jawad,84,,normal,RSSSF
+201011-0062,Al-Shorta,Amjad Kelaf,84,,normal,RSSSF
+201011-0063,Diyala,Mustafa Karim,54,,normal,RSSSF
+201011-0064,Al-Kahrabaa,Mustafa Mahmoud,5,,normal,RSSSF
+201011-0065,Al-Shorta,Dhargham Ismail,26,,normal,RSSSF
+201011-0065,Al-Shorta,Amjad Kelaf,42,,normal,RSSSF
+201011-0065,Al-Shorta,Amjad Kelaf,45,,normal,RSSSF
+201011-0065,Erbil,Hussein Abdul-Wahid,1,,normal,RSSSF
+201011-0066,Al-Karkh,Mohanad Abdul-Rahman,16,,normal,RSSSF
+201011-0066,Al-Karkh,Mustafa Mohammed Jawad,30,,normal,RSSSF
+201011-0066,Al-Karkh,Aqil Hussein,61,,normal,RSSSF
+201011-0066,Al-Karkh,Haidar Abdul-Razzaq,90,,penalti,RSSSF
+201011-0066,Zakho,Nejirvan Shukri,33,,normal,RSSSF
+201011-0066,Zakho,Marius Constantin Vintila,47,,penalti,RSSSF
+201011-0067,Al-Sinaa,Aqil Mutab,78,,normal,RSSSF
+201011-0068,Al-Kahrabaa,Ahmed Hassan Hansh,9,,normal,RSSSF
+201011-0068,Al-Kahrabaa,Ahmed Kadhim Abbas,42,,normal,RSSSF
+201011-0068,Al-Kahrabaa,Ahmed Kadhim Abbas,62,,normal,RSSSF
+201011-0069,Erbil,Hussein Abdul-Wahid,28,,normal,RSSSF
+201011-0069,Erbil,Loay Salah,57,,normal,RSSSF
+201011-0070,Duhok,Ahmed Manajid,45,,penalti,RSSSF
+201011-0070,Duhok,Nadim Karim,88,,normal,RSSSF
+201011-0070,Al-Mosul,Rakan Abdul-Qadir,42,,normal,RSSSF
+201011-0071,Peshmerga Sulaymaniya,Sabah Hassib,37,,normal,RSSSF
+201011-0073,Erbil,Mahdi Karim,33,,normal,RSSSF
+201011-0073,Erbil,Younis Shakur,40,,normal,RSSSF
+201011-0073,Erbil,Loay Salah,82,,normal,RSSSF
+201011-0073,Erbil,Muslim Mubarak,88,,normal,RSSSF
+201011-0076,Al-Naft,Hussein Ali Hussein,23,,penalti,RSSSF
+201011-0078,Erbil,Loay Salah,59,,normal,RSSSF
+201011-0078,Erbil,Mahdi Karim,71,,normal,RSSSF
+201011-0078,Erbil,Mahdi Karim,89,,normal,RSSSF
+201011-0078,Al-Karkh,Ali Bahjet,17,,normal,RSSSF
+201011-0079,Al-Sinaa,Ayad Shalan,16,,normal,RSSSF
+201011-0079,Al-Sinaa,Basam Qabil,59,,normal,RSSSF
+201011-0079,Peshmerga Sulaymaniya,Mohammed Bahjet Wahab,75,,normal,RSSSF
+201011-0080,Al-Kahrabaa,Ali Sabah,11,,normal,RSSSF
+201011-0080,Al-Kahrabaa,Ahmed Kadhim Abbas,59,,normal,RSSSF
+201011-0080,Al-Mosul,Mohammed Ibrahim,82,,normal,RSSSF
+201011-0081,Erbil,Mahdi Karim,38,,normal,RSSSF
+201011-0081,Erbil,Mahdi Karim,66,,normal,RSSSF
+201011-0081,Al-Ramadi,Younis Shakur,25,,contra,RSSSF
+201011-0082,Zakho,Amir Sabah,15,,normal,RSSSF
+201011-0082,Zakho,Amir Sabah,90,,normal,RSSSF
+201011-0082,Peshmerga Sulaymaniya,Samih Rustum,20,,normal,RSSSF
+201011-0083,Al-Kahrabaa,Taha Karim,90,4,normal,RSSSF
+201011-0084,Al-Mosul,Rakan Abdul-Qadir,62,,normal,RSSSF
+201011-0084,Al-Mosul,Rakan Abdul-Qadir,63,,normal,RSSSF
+201011-0084,Al-Mosul,Yassir Aydan,70,,normal,RSSSF
+201011-0084,Samarra,Mohammed Mahmoud,50,,normal,RSSSF
+201011-0085,Al-Naft,Hussein Ali Hussein,79,,penalti,RSSSF
+201011-0085,Al-Naft,Alaa Assi,84,,normal,RSSSF
+201011-0086,Al-Karkh,Ahmed Abbas,65,,normal,RSSSF
+201011-0087,Erbil,Aws Ibrahim,37,,penalti,RSSSF
+201011-0087,Erbil,Loay Salah,54,,normal,RSSSF
+201011-0087,Zakho,Amir Sabah,48,,normal,RSSSF
+201011-0088,Duhok,Amad Ismail,14,,normal,RSSSF
+201011-0088,Duhok,Ahmed Manajid,17,,penalti,RSSSF
+201011-0088,Duhok,Azad Ahmed,77,,normal,RSSSF
+201011-0088,Peshmerga Sulaymaniya,Barzan Shirzad,39,,normal,RSSSF
+201011-0088,Peshmerga Sulaymaniya,Samih Rustum,66,,penalti,RSSSF
+201011-0089,Samarra,Ghassan Mohammed,14,,normal,RSSSF
+201011-0089,Samarra,Mohammed Mahmoud,88,,normal,RSSSF
+201011-0089,Diyala,Jalal Adnan,57,,normal,RSSSF
+201011-0090,Al-Kahrabaa,Mohammed Ali Salman,89,,normal,RSSSF
+201011-0090,Al-Sinaa,Ahmed Hussein,62,,normal,RSSSF
+201011-0091,Al-Naft,Mohammed Abid Jadaya,30,,normal,RSSSF
+201011-0091,Al-Mosul,Hatim Zaidan,1,,normal,RSSSF
+201011-0092,Al-Jaish,Sind Raad Salim,40,,normal,RSSSF
+201011-0092,Al-Ramadi,Marwan Abdullah,4,,normal,RSSSF
+201011-0094,Erbil,Saad Abdul-Amir,83,,normal,RSSSF
+201011-0095,Zakho,Mousa Sattar Hashim,28,,normal,RSSSF
+201011-0096,Al-Ramadi,Ammar Ahmed,33,,normal,RSSSF
+201011-0096,Al-Ramadi,Ammar Ahmed,36,,normal,RSSSF
+201011-0096,Al-Shorta,Hashim Ridha,75,,normal,RSSSF
+201011-0097,Al-Kahrabaa,Rawad Arzeij,31,,normal,RSSSF
+201011-0098,Al-Mosul,Yassir Aydan,61,,normal,RSSSF
+201011-0098,Al-Karkh,Ahmed Abbas,9,,normal,RSSSF
+201011-0098,Al-Karkh,Alaa Jawad,65,,normal,RSSSF
+201011-0099,Al-Naft,Ali Kadhim,82,,normal,RSSSF
+201011-0100,Al-Sinaa,Ahmed Hussein,17,,normal,RSSSF
+201011-0100,Al-Sinaa,Ahmed Hussein,69,,normal,RSSSF
+201011-0100,Al-Sinaa,Basam Qabil,80,,normal,RSSSF
+201011-0100,Samarra,Ali Kadhim,85,,normal,RSSSF
+201011-0101,Zakho,Amir Sabah,80,,normal,RSSSF
+201011-0101,Zakho,Amir Sabah,90,,normal,RSSSF
+201011-0103,Al-Karkh,Yassir Yahya Alwan,55,,normal,RSSSF
+201011-0103,Al-Karkh,Ali Sabri,87,,normal,RSSSF
+201011-0103,Al-Karkh,Mohanad Abdul-Rahman,90,1,normal,RSSSF
+201011-0103,Diyala,Mustafa Karim,89,,normal,RSSSF
+201011-0104,Samarra,Mohammed Kelaf,33,,normal,RSSSF
+201011-0104,Duhok,Adnan Attiya,12,,normal,RSSSF
+201011-0104,Duhok,Ahmed Salah,37,,normal,RSSSF
+201011-0105,Al-Ramadi,Samir Falah,66,,normal,RSSSF
+201011-0105,Al-Mosul,Hatim Zaidan,20,,normal,RSSSF
+201011-0105,Al-Mosul,Qusai Ayad,31,,normal,RSSSF
+201011-0105,Al-Mosul,Qusai Ayad,36,,normal,RSSSF
+201011-0107,Erbil,Mahdi Karim,45,,penalti,RSSSF
+201011-0107,Erbil,Mahdi Karim,76,,penalti,RSSSF
+201011-0107,Erbil,Younis Shakur,88,,normal,RSSSF
+201011-0110,Duhok,Ahmed Manajid,2,,penalti,RSSSF
+201011-0110,Al-Naft,Hussein Ali Hussein,4,,penalti,RSSSF
+201011-0110,Al-Naft,Hussein Mahawi,78,,normal,RSSSF
+201011-0111,Al-Kahrabaa,Mustafa Mahmoud,38,,normal,RSSSF
+201011-0111,Al-Kahrabaa,Ali Sabah,52,,normal,RSSSF
+201011-0112,Zakho,Mousa Sattar Hashim,71,,normal,RSSSF
+201011-0112,Al-Mosul,Hatim Zaidan,39,,normal,RSSSF
+201011-0113,Al-Sinaa,Ahmed Hussein,6,,normal,RSSSF
+201011-0113,Al-Sinaa,Ahmed Hussein,65,,normal,RSSSF
+201011-0113,Al-Sinaa,Samih Sabih,13,,normal,RSSSF
+201011-0113,Al-Karkh,Salam Qasim,32,,normal,RSSSF
+201011-0114,Peshmerga Sulaymaniya,Abdul-Ridha,5,,normal,RSSSF
+201011-0114,Peshmerga Sulaymaniya,Abdul-Ridha,90,,normal,RSSSF
+201011-0114,Peshmerga Sulaymaniya,Samih Rustum,22,,normal,RSSSF
+201011-0115,Erbil,Mustafa Ahmed,42,,normal,RSSSF
+201011-0115,Erbil,Loay Salah,74,,normal,RSSSF
+201011-0116,Diyala,Mustafa Karim,38,,normal,RSSSF
+201011-0116,Al-Ramadi,Amer Mushraf,30,,normal,RSSSF
+201011-0116,Al-Ramadi,Mohanad Arzeij,51,,normal,RSSSF
+201011-0119,Zakho,Ahmed Ibrahim,75,,normal,RSSSF
+201011-0120,Al-Ramadi,Walid Ibrahim,21,,normal,RSSSF
+201011-0121,Al-Jaish,Ahmed Hussein,3,,normal,RSSSF
+201011-0121,Al-Jaish,Farid Majeed,85,,contra,RSSSF
+201011-0121,Al-Shorta,Ahmed Hanoon Mashkour,34,,normal,RSSSF
+201011-0121,Al-Shorta,Farid Majeed,90,,penalti,RSSSF
+201011-0122,Al-Naft,Mushtaq Kadhim,7,,normal,RSSSF
+201011-0122,Samarra,Ali Hussein,28,,normal,RSSSF
+201011-0122,Samarra,Uday Salih,37,,normal,RSSSF
+201011-0123,Erbil,Mahdi Karim,1,,normal,RSSSF
+201011-0123,Erbil,Hulgard Mulla Mohammed,5,,normal,RSSSF
+201011-0123,Erbil,Loay Salah,13,,normal,RSSSF
+201011-0123,Erbil,Loay Salah,45,,normal,RSSSF
+201011-0124,Al-Sinaa,Alaa Abdul-Hussein,78,,contra,RSSSF
+201011-0125,Al-Mosul,Rakan Abdul-Qadir,76,,normal,RSSSF
+201011-0126,Duhok,Adnan Attiya,17,,normal,RSSSF
+201011-0126,Duhok,Nasrat Al-Jamel,31,,normal,RSSSF
+201011-0126,Duhok,Amad Ismail,46,,normal,RSSSF
+201011-0126,Duhok,Wisam Zaki,63,,normal,RSSSF
+201011-0127,Al-Shorta,Ali Aoda,57,,normal,RSSSF
+201011-0127,Al-Shorta,Ali Aoda,83,,normal,RSSSF
+201011-0128,Erbil,Aws Ibrahim,1,,normal,RSSSF
+201011-0128,Erbil,Hulgard Mulla Mohammed,32,,normal,RSSSF
+201011-0128,Erbil,Loay Salah,40,,normal,RSSSF
+201011-0128,Al-Sinaa,Ayad Shalan,75,,penalti,RSSSF
+201011-0129,Al-Jaish,Mustafa Khalid,86,,normal,RSSSF
+201011-0129,Al-Jaish,Mustafa Khalid,90,1,normal,RSSSF
+201011-0129,Diyala,Mustafa Karim,26,,normal,RSSSF
+201011-0129,Diyala,Mustafa Karim,69,,normal,RSSSF
+201011-0130,Al-Kahrabaa,Rawad Arzeij,32,,normal,RSSSF
+201011-0130,Al-Kahrabaa,Ali Sabah,37,,normal,RSSSF
+201011-0130,Al-Ramadi,Jassim Sarhan,63,,penalti,RSSSF
+201011-0131,Al-Naft,Mushtaq Kadhim,18,,normal,RSSSF
+201011-0132,Samarra,Ali Hussein,7,,normal,RSSSF
+201011-0132,Samarra,Mohanad Hussein,34,,normal,RSSSF
+201011-0132,Samarra,Mohammed Kelaf,79,,normal,RSSSF
+201011-0132,Al-Karkh,Jawad Kadhim,51,,normal,RSSSF
+201011-0133,Al-Sinaa,Karrar Hussein,25,,normal,RSSSF
+201011-0134,Diyala,Adnan Khairallah,1,,normal,RSSSF
+201011-0134,Al-Shorta,Qasim Zaidan,18,,normal,RSSSF
+201011-0135,Zakho,Ahmed Wali,90,2,normal,RSSSF
+201011-0137,Al-Ramadi,Ammar Ahmed,70,,normal,RSSSF
+201011-0137,Samarra,Mohammed Mahmoud,86,,normal,RSSSF
+201011-0139,Al-Ramadi,Ammar Ahmed,23,,normal,RSSSF
+201011-0139,Al-Ramadi,Ammar Ahmed,72,,normal,RSSSF
+201011-0139,Al-Ramadi,Mohanad Arzeij,89,,normal,RSSSF
+201011-0139,Al-Naft,Ali Mazin,64,,normal,RSSSF
+201011-0139,Al-Naft,Ammar Jabara,70,,normal,RSSSF
+201011-0140,Al-Shorta,Ali Aoda,90,2,normal,RSSSF
+201011-0140,Al-Sinaa,Saif Jabar,55,,normal,RSSSF
+201011-0141,Al-Karkh,Ali Bahjat,17,,normal,RSSSF
+201011-0141,Al-Karkh,Ali Sabri,70,,normal,RSSSF
+201011-0141,Peshmerga Sulaymaniya,Sabah Hassib,50,,normal,RSSSF
+201011-0141,Peshmerga Sulaymaniya,Ako Nouri Mohammed,85,,normal,RSSSF
+201011-0142,Al-Naft,Ali Majid,2,,normal,RSSSF
+201011-0143,Al-Sinaa,Aqil Qasim,47,,normal,RSSSF
+201011-0143,Al-Sinaa,Aqil Mutaab,55,,normal,RSSSF
+201011-0143,Al-Mosul,Rekan Abdul-Qadir,88,,normal,RSSSF
+201011-0144,Al-Jaish,Mustafa Bajai,1,,normal,RSSSF
+201011-0144,Al-Kahrabaa,Tay Karim,41,,normal,RSSSF
+201011-0144,Al-Kahrabaa,Abbas Rahif,51,,normal,RSSSF
+201011-0144,Al-Kahrabaa,Rawad Arzeij,73,,normal,RSSSF
+201011-0145,Peshmerga Sulaymaniya,Bersiyr Abdul-Ridha,52,,normal,RSSSF
+201011-0146,Al-Karkh,Yassir Yahya Alwan,84,,normal,RSSSF
+201011-0147,Erbil,Loay Salah,29,,normal,RSSSF
+201011-0147,Erbil,Younis Shakur,85,,penalti,RSSSF
+201011-0148,Al-Shorta,Ahmed Hanoon,55,,normal,RSSSF
+201011-0148,Al-Mosul,Ahmed Mohammed,23,,normal,RSSSF
+201011-0148,Al-Mosul,Hatim Zaidan,76,,normal,RSSSF
+201011-0149,Al-Karkh,Ali Bahjit,47,,normal,RSSSF
+201011-0149,Al-Karkh,Salam Qasim,62,,normal,RSSSF
+201011-0149,Al-Kahrabaa,Abbas Hassan,83,,normal,RSSSF
+201011-0149,Al-Kahrabaa,Abbas Hassan,90,2,normal,RSSSF
+201011-0150,Al-Sinaa,Ahmed Hussein,5,,normal,RSSSF
+201011-0150,Al-Sinaa,Ayad Shalan,83,,normal,RSSSF
+201011-0150,Erbil,Muslim Mubarak,66,,normal,RSSSF
+201011-0151,Al-Karkh,Jawad Kadhim,10,,normal,RSSSF
+201011-0151,Al-Karkh,Mustafa Mohammed Jawad,15,,normal,RSSSF
+201011-0151,Al-Karkh,Mustafa Mohammed Jawad,35,,normal,RSSSF
+201011-0151,Al-Karkh,Mustafa Mohammed Jawad,44,,normal,RSSSF
+201011-0152,Al-Mosul,Hatim Zaidan,17,,normal,RSSSF
+201011-0153,Al-Kahrabaa,Ali Sabah,19,,normal,RSSSF
+201011-0153,Al-Kahrabaa,Abbas Rahif,90,3,normal,RSSSF
+201011-0153,Erbil,Loay Salah,48,,normal,RSSSF
+201011-0153,Erbil,Mahdi Karim,84,,penalti,RSSSF
+201011-0154,Erbil,Loay Salah,61,,normal,RSSSF
+201011-0154,Erbil,Loay Salah,87,,normal,RSSSF
+201011-0154,Duhok,Ahmed Salah,72,,normal,RSSSF
+201011-0155,Samarra,Mohammed Mahmoud,37,,normal,RSSSF
+201011-0155,Al-Jaish,Mohammed Jassib,34,,normal,RSSSF
+201011-0157,Al-Shorta,Ahmed Hanoon Mashkour,51,,normal,RSSSF
+201011-0157,Al-Shorta,Ahmed Hanoon Mashkour,89,,penalti,RSSSF
+201011-0158,Zakho,Hamed Ismail Binyamin,4,,normal,RSSSF
+201011-0158,Zakho,Amir Sabah,65,,normal,RSSSF
+201011-0159,Al-Ramadi,Ammar Ahmed,47,,normal,RSSSF
+201011-0160,Al-Mosul,Mahmoud Abdul-Salam,74,,normal,RSSSF
+201011-0160,Duhok,Ahmed Salah,33,,normal,RSSSF
+201011-0160,Duhok,Azad Ahmed,40,,normal,RSSSF
+201011-0161,Erbil,Ahmed Ibrahim,25,,normal,RSSSF
+201011-0161,Erbil,Mahdi Karim,37,,penalti,RSSSF
+201011-0161,Erbil,Nabil Sabah,46,,normal,RSSSF
+201011-0162,Al-Sinaa,Bassam Qabil,20,,normal,RSSSF
+201011-0163,Al-Mosul,Fahad Waadallah,23,,normal,RSSSF
+201011-0163,Al-Mosul,Mohammed Ibrahim,83,,normal,RSSSF
+201011-0163,Erbil,Muslim Mubarak,3,,normal,RSSSF
+201011-0163,Erbil,Loay Salah,15,,normal,RSSSF
+201011-0165,Al-Mosul,Ahmed Mohammed,32,,normal,RSSSF
+201011-0166,Al-Naft,Mahdi Suhail,80,,normal,RSSSF
+201011-0167,Al-Sinaa,Aqil Mutaab,89,,normal,RSSSF
+201011-0168,Zakho,Mousa Sattar Hashim,26,,normal,RSSSF
+201011-0168,Zakho,Nejirvan Shukri,42,,normal,RSSSF
+201011-0169,Al-Shorta,Amjad Kelaf,65,,normal,RSSSF
+201011-0169,Al-Shorta,Ali Aoda,85,,normal,RSSSF
+201011-0169,Al-Shorta,Dhargham Ismail,90,4,normal,RSSSF
+201011-0169,Samarra,Mohammed Nassir Noumi,70,,normal,RSSSF
+201011-0170,Zakho,Mousa Sattar Hashim,2,,normal,RSSSF
+201011-0170,Zakho,Hussein Alaa,49,,normal,RSSSF
+201011-0170,Duhok,Jassim Mohammed Suliman,41,,normal,RSSSF
+201011-0171,Al-Karkh,Aqil Hussein,15,,normal,RSSSF
+201011-0173,Duhok,Ahmed Salah,17,,normal,RSSSF
+201011-0173,Duhok,Ahmed Salah,19,,normal,RSSSF
+201011-0173,Duhok,Ahmed Salah,27,,normal,RSSSF
+201011-0173,Duhok,Ahmed Salah,58,,normal,RSSSF
+201011-0173,Duhok,Jassim Mohammed Suliman,83,,normal,RSSSF
+201011-0174,Duhok,Wisam Zaki,40,,normal,RSSSF
+201011-0176,Al-Sinaa,Ayad Shalan,47,,normal,RSSSF
+201011-0176,Al-Sinaa,Ali Faiz,30,,normal,RSSSF
+201011-0176,Al-Sinaa,Aqil Mutab,78,,normal,RSSSF
+201011-0176,Duhok,Khalid Musher,16,,normal,RSSSF
+201011-0176,Duhok,Ali Yousef,90,,normal,RSSSF
+201011-0177,Al-Shorta,Amjad Kelaf,24,,normal,RSSSF
+201011-0177,Al-Shorta,Amjad Kelaf,68,,normal,RSSSF
+201011-0179,Al-Karkh,Yassir Yahya Alwan,68,,normal,RSSSF
+201011-0179,Erbil,Haidar Abdul-Amir,90,,normal,RSSSF
+201011-0180,Al-Ramadi,Samir Falah,30,,normal,RSSSF
+201011-0180,Al-Ramadi,Ahmed Mizher,87,,normal,RSSSF
+201011-0180,Erbil,Loay Salah,7,,normal,RSSSF
+201011-0180,Erbil,Loay Salah,36,,normal,RSSSF
+201011-0180,Erbil,Muslim Mubarak,27,,normal,RSSSF
+201011-0180,Erbil,Saad Abdul-Amir,59,,normal,RSSSF
+201011-0180,Erbil,Saad Abdul-Amir,64,,normal,RSSSF
+201011-0181,Duhok,Mohanad Nassir,9,,normal,RSSSF
+201011-0183,Al-Zawraa,Haidar Sabah,27,,penalti,RSSSF
+201011-0186,Masafi Al-Wasat,Haidar Rasheed Hassan,57,,normal,RSSSF
+201011-0187,Al-Hasanain,Amir Hussein,80,,normal,RSSSF
+201011-0188,Naft Al-Basra,Ali Jawad,4,,penalti,RSSSF
+201011-0188,Naft Al-Basra,Ali Jawad,32,,penalti,RSSSF
+201011-0188,Naft Al-Basra,Hussam Kadhim,47,,normal,RSSSF
+201011-0190,Al-Najaf,Faris Hassoun,24,,normal,RSSSF
+201011-0190,Al-Najaf,Hussein Karim,73,,normal,RSSSF
+201011-0190,Naft Maysan,Rasoul Jassib,55,,normal,RSSSF
+201011-0191,Al-Quwa Al-Jawiya,Mohammed Abdul-Zahra,21,,normal,RSSSF
+201011-0191,Al-Quwa Al-Jawiya,Hamadi Ahmed,89,,normal,RSSSF
+201011-0192,Masafi Al-Wasat,Asaad Abdul-Nahbi,61,,normal,RSSSF
+201011-0193,Amanat Baghdad,Muhaiman Salim Malakh,17,,normal,RSSSF
+201011-0193,Amanat Baghdad,Ossama Shiyal,89,,normal,RSSSF
+201011-0194,Al-Hasanain,Ahmed Khalaf,75,,normal,RSSSF
+201011-0195,Al-Hindiya,Walid Khalid,57,,normal,RSSSF
+201011-0195,Al-Talaba,Karim Walim,82,,normal,RSSSF
+201011-0195,Al-Talaba,Jassim Mohammed,90,1,normal,RSSSF
+201011-0196,Al-Minaa,Ahsan Hadi,38,,normal,RSSSF
+201011-0196,Al-Minaa,Naif Falah,75,,normal,RSSSF
+201011-0196,Al-Quwa Al-Jawiya,Hamadi Ahmed,63,,normal,RSSSF
+201011-0197,Naft Al-Basra,Hussein Mahi,22,,normal,RSSSF
+201011-0197,Naft Al-Basra,Ahmed Hassan Shanshul,76,,normal,RSSSF
+201011-0197,Amanat Baghdad,Haidar Allawi,15,,normal,RSSSF
+201011-0198,Karbalaa,Sabah Abdul-Hassan,46,,normal,RSSSF
+201011-0199,Masafi Al-Wasat,Asaad Abdul-Nahbi,71,,normal,RSSSF
+201011-0200,Al-Talaba,Haidar Aboudi,87,,normal,RSSSF
+201011-0201,Al-Zawraa,Faris Hassan,25,,normal,RSSSF
+201011-0201,Al-Zawraa,Ossama Ali,90,3,normal,RSSSF
+201011-0201,Al-Hindiya,Sajad Abdul-Kadhim,85,,normal,RSSSF
+201011-0202,Al-Hasanain,Murdhi Fadhil,45,,normal,RSSSF
+201011-0202,Al-Najaf,Suhail Naeim,32,,normal,RSSSF
+201011-0202,Al-Najaf,Hussein Karim,79,,normal,RSSSF
+201011-0203,Al-Zawraa,Mubarak Matrud,65,,contra,RSSSF
+201011-0204,Al-Najaf,Suhail Naiem,75,,normal,RSSSF
+201011-0204,Naft Al-Basra,Basim Ali Hassan,78,,normal,RSSSF
+201011-0205,Al-Hindiya,Haidar Malik,23,,normal,RSSSF
+201011-0205,Al-Minaa,Hussam Ibrahim,46,,normal,RSSSF
+201011-0205,Al-Minaa,Naif Falah,60,,normal,RSSSF
+201011-0206,Masafi Al-Wasat,Asaad Abdul-Nahbi,15,,normal,RSSSF
+201011-0207,Al-Quwa Al-Jawiya,Hamadi Ahmed,28,,normal,RSSSF
+201011-0207,Al-Quwa Al-Jawiya,Hamadi Ahmed,42,,normal,RSSSF
+201011-0207,Al-Quwa Al-Jawiya,Mohammed Abdul-Zahra,66,,normal,RSSSF
+201011-0208,Amanat Baghdad,Murdhi Jawad Kadhim,7,,normal,RSSSF
+201011-0208,Karbalaa,Ali Kadhim,55,,normal,RSSSF
+201011-0209,Al-Talaba,Muayad Khalid,22,,normal,RSSSF
+201011-0209,Al-Talaba,Nawaf Salal,28,,normal,RSSSF
+201011-0209,Naft Maysan,Amjad Hamed,7,,normal,RSSSF
+201011-0209,Naft Maysan,Alaa Adhab,72,,normal,RSSSF
+201011-0210,Al-Diwaniya,Ahmed Hassan,29,,normal,RSSSF
+201011-0211,Naft Maysan,Alaa Adhab,78,,normal,RSSSF
+201011-0211,Al-Zawraa,Mohammed Saad,56,,normal,RSSSF
+201011-0212,Al-Minaa,Hussam Ibrahim,70,,normal,RSSSF
+201011-0213,Karbalaa,Sabah Abdul-Hassan,58,,normal,RSSSF
+201011-0213,Karbalaa,Jassim Mohammed,80,,normal,RSSSF
+201011-0213,Karbalaa,Mushtaq Salal,88,,normal,RSSSF
+201011-0213,Naft Al-Basra,Ali Jawad,84,,normal,RSSSF
+201011-0215,Al-Talaba,Hassan Jabar,84,,normal,RSSSF
+201011-0216,Masafi Al-Wasat,Asaad Abdul-Nahbi,13,,normal,RSSSF
+201011-0216,Masafi Al-Wasat,Hikmat Arzeij,35,,normal,RSSSF
+201011-0216,Al-Najaf,Faris Hassoun,4,,normal,RSSSF
+201011-0216,Al-Najaf,Ali Mohammed,65,,normal,RSSSF
+201011-0217,Karbalaa,Mushtaq Salal,77,,penalti,RSSSF
+201011-0218,Al-Najaf,Mustafa Nadhim,5,,normal,RSSSF
+201011-0218,Al-Najaf,Dhia Falih,41,,normal,RSSSF
+201011-0218,Al-Najaf,Hussein Karim,55,,normal,RSSSF
+201011-0218,Al-Najaf,Suhail Naiem,64,,normal,RSSSF
+201011-0218,Al-Talaba,Aqil Mohammed,90,1,normal,RSSSF
+201011-0219,Amanat Baghdad,Muhaiman Salim Malakh,37,,normal,RSSSF
+201011-0220,Al-Zawraa,Faris Hassan,11,,normal,RSSSF
+201011-0220,Al-Zawraa,Azhar Tahir,86,,normal,RSSSF
+201011-0220,Al-Hasanain,Ghalib Mohammed,83,,normal,RSSSF
+201011-0221,Al-Nasiriya,Adil Sharkat,38,,normal,RSSSF
+201011-0221,Al-Nasiriya,Amer Madha,80,,normal,RSSSF
+201011-0221,Al-Nasiriya,Amer Madha,87,,normal,RSSSF
+201011-0221,Al-Diwaniya,Ali Lahmoud,90,4,normal,RSSSF
+201011-0222,Naft Maysan,Alaa Adhab,75,,normal,RSSSF
+201011-0222,Al-Minaa,Uday Ismail,22,,contra,RSSSF
+201011-0222,Al-Minaa,Hussam Ibrahim,23,,normal,RSSSF
+201011-0222,Al-Minaa,Ahsan Hadi,41,,normal,RSSSF
+201011-0223,Masafi Al-Wasat,Asaad Abdul-Nahbi,20,,normal,RSSSF
+201011-0223,Naft Al-Basra,Nassir Talaa,46,,normal,RSSSF
+201011-0223,Naft Al-Basra,Ali Jawad,79,,normal,RSSSF
+201011-0223,Naft Al-Basra,Amer Sahib,86,,normal,RSSSF
+201011-0224,Karbalaa,Sabah Abdul-Hassan,10,,normal,RSSSF
+201011-0224,Karbalaa,Karrar Salih,76,,normal,RSSSF
+201011-0225,Al-Diwaniya,Safa Jabar,89,,normal,RSSSF
+201011-0226,Al-Minaa,Mohammed Jabar Shakoun,25,,normal,RSSSF
+201011-0226,Al-Minaa,Hussam Ibrahim,82,,penalti,RSSSF
+201011-0227,Amanat Baghdad,Ali Mansour,35,,normal,RSSSF
+201011-0227,Amanat Baghdad,Ali Mansour,58,,normal,RSSSF
+201011-0228,Al-Quwa Al-Jawiya,Hamadi Ahmed,56,,normal,RSSSF
+201011-0228,Al-Quwa Al-Jawiya,Haidar Hussein Askar,88,,normal,RSSSF
+201011-0229,Al-Zawraa,Mohammed Saad,39,,normal,RSSSF
+201011-0230,Al-Talaba,Saeed Muhsin,65,,normal,RSSSF
+201011-0230,Masafi Al-Wasat,Asaad Abdul-Nabhi,15,,normal,RSSSF
+201011-0231,Naft Al-Basra,Ali Jawad,39,,normal,RSSSF
+201011-0231,Naft Al-Basra,Ali Jawad,46,,normal,RSSSF
+201011-0231,Naft Al-Basra,Amer Sahib,62,,normal,RSSSF
+201011-0231,Al-Talaba,Abdul-Wahab Abu Al-Hail,50,,normal,RSSSF
+201011-0231,Al-Talaba,Saeed Muhsin,79,,normal,RSSSF
+201011-0231,Al-Talaba,Haidar Aboudi,87,,normal,RSSSF
+201011-0232,Al-Zawraa,Mohammed Saad,49,,normal,RSSSF
+201011-0232,Al-Zawraa,Marwan Hussein,90,1,normal,RSSSF
+201011-0233,Karbalaa,Sabah Abdul-Hassan,5,,normal,RSSSF
+201011-0233,Karbalaa,Karrar Abid Yassir,57,,normal,RSSSF
+201011-0234,Al-Najaf,Hussein Karim,28,,normal,RSSSF
+201011-0235,Amanat Baghdad,Ali Adnan,11,,normal,RSSSF
+201011-0235,Amanat Baghdad,Marwan Abbas,73,,normal,RSSSF
+201011-0235,Naft Maysan,Amjad Hamed,75,,normal,RSSSF
+201011-0237,Al-Hindiya,Raad Mohammed,32,,normal,RSSSF
+201011-0237,Al-Hindiya,Haidar Malik,90,3,normal,RSSSF
+201011-0237,Al-Quwa Al-Jawiya,Razzaq Farhan,34,,normal,RSSSF
+201011-0237,Al-Quwa Al-Jawiya,Ali Abdul-Jabar,68,,normal,RSSSF
+201011-0237,Al-Quwa Al-Jawiya,Amjad Radhi,88,,normal,RSSSF
+201011-0237,Al-Quwa Al-Jawiya,Amjad Radhi,90,1,normal,RSSSF
+201011-0238,Naft Al-Basra,Ali Jawad,60,,normal,RSSSF
+201011-0240,Al-Quwa Al-Jawiya,Amjad Radhi,8,,normal,RSSSF
+201011-0240,Al-Quwa Al-Jawiya,Amjad Radhi,45,,normal,RSSSF
+201011-0240,Al-Nasiriya,Adil Sharkat,18,,normal,RSSSF
+201011-0241,Al-Minaa,Sultan Jassim,10,,normal,RSSSF
+201011-0241,Al-Minaa,Sultan Jassim,72,,normal,RSSSF
+201011-0242,Al-Diwaniya,Ali Lahoud,77,,normal,RSSSF
+201011-0242,Al-Najaf,Hussein Karim,40,,normal,RSSSF
+201011-0243,Amanat Baghdad,Mohammed Faisal,33,,normal,RSSSF
+201011-0243,Amanat Baghdad,Ali Adnan,76,,normal,RSSSF
+201011-0244,Karbalaa,Karrar Abid Yassir,52,,normal,RSSSF
+201011-0245,Al-Nasiriya,Adil Sharkat,52,,normal,RSSSF
+201011-0245,Al-Nasiriya,Amer Madha,85,,normal,RSSSF
+201011-0246,Naft Maysan,Ali Abid Dhiab,82,,normal,RSSSF
+201011-0246,Al-Quwa Al-Jawiya,Amjad Radhi,17,,normal,RSSSF
+201011-0246,Al-Quwa Al-Jawiya,Hamadi Ahmed,45,,normal,RSSSF
+201011-0247,Al-Talaba,Saeed Muhsin,28,,penalti,RSSSF
+201011-0247,Al-Talaba,Abbas Qasim,56,,normal,RSSSF
+201011-0247,Al-Talaba,Hassan Jabar,74,,normal,RSSSF
+201011-0247,Al-Talaba,Abdul-Wahab Abu Al-Hail,86,,normal,RSSSF
+201011-0247,Al-Minaa,Hussam Ibrahim,58,,normal,RSSSF
+201011-0247,Al-Minaa,Hussam Ibrahim,78,,normal,RSSSF
+201011-0248,Al-Zawraa,Mohammed Saad,5,,normal,RSSSF
+201011-0248,Al-Zawraa,Mohammed Ahmed Abdul-Jabar,29,,normal,RSSSF
+201011-0248,Al-Zawraa,Haidar Sabah,45,,penalti,RSSSF
+201011-0248,Al-Zawraa,Husham Mohammed,90,,normal,RSSSF
+201011-0248,Naft Al-Basra,Ali Jawad,2,,normal,RSSSF
+201011-0248,Naft Al-Basra,Hussam Kadhim Jabur,23,,normal,RSSSF
+201011-0249,Amanat Baghdad,Mohammed Faisal,16,,normal,RSSSF
+201011-0249,Amanat Baghdad,Marwan Abbas,84,,normal,RSSSF
+201011-0249,Al-Najaf,Faris Hassoun,30,,normal,RSSSF
+201011-0250,Masafi Al-Wasat,Asaad Abdul-Nabhi,24,,normal,RSSSF
+201011-0251,Al-Minaa,Mohammed Nassir Shakroun,19,,normal,RSSSF
+201011-0251,Al-Minaa,Hussam Ibrahim,45,,normal,RSSSF
+201011-0251,Al-Minaa,Faisal Kadhim,78,,normal,RSSSF
+201011-0251,Al-Zawraa,Ali Saad,54,,normal,RSSSF
+201011-0252,Al-Talaba,Salar Abdul-Jabar,45,,normal,RSSSF
+201011-0253,Naft Maysan,Ahmed Hashim,59,,normal,RSSSF
+201011-0255,Masafi Al-Wasat,Ammar Abdul-Hussein,52,,normal,RSSSF
+201011-0256,Al-Quwa Al-Jawiya,Amjad Radhi,3,,normal,RSSSF
+201011-0257,Al-Najaf,Hussein Karim,39,,normal,RSSSF
+201011-0257,Al-Najaf,Mustafa Nadhim,51,,normal,RSSSF
+201011-0260,Karbalaa,Mushtaq Salal,73,,normal,RSSSF
+201011-0263,Al-Zawraa,Husham Mohammed,13,,normal,RSSSF
+201011-0263,Al-Zawraa,Ali Qasim,20,,normal,RSSSF
+201011-0263,Al-Zawraa,Ali Qasim,45,,normal,RSSSF
+201011-0263,Al-Zawraa,Ossama Ali,25,,normal,RSSSF
+201011-0263,Al-Zawraa,Ali Saad,90,,normal,RSSSF
+201011-0264,Al-Nasiriya,Mubarak Matrud,41,,normal,RSSSF
+201011-0264,Al-Nasiriya,Adil Sharkat,78,,normal,RSSSF
+201011-0264,Naft Maysan,Hussam Hamza,26,,normal,RSSSF
+201011-0264,Naft Maysan,Munthar Khalaf,89,,normal,RSSSF
+201011-0265,Al-Talaba,Abdul-Salam Aboud,7,,penalti,RSSSF
+201011-0265,Al-Talaba,Saeed Muhsin,30,,normal,RSSSF
+201011-0265,Karbalaa,Mohammed Hadi,55,,normal,RSSSF
+201011-0265,Karbalaa,Karrar Abid Yassir,78,,normal,RSSSF
+201011-0266,Al-Najaf,Hussein Karim,16,,normal,RSSSF
+201011-0267,Naft Al-Basra,Nassir Talaa,15,,normal,RSSSF
+201011-0267,Naft Al-Basra,Ali Jawad,55,,penalti,RSSSF
+201011-0268,Al-Diwaniya,Khalid Hamed,20,,normal,RSSSF
+201011-0268,Al-Diwaniya,Safa Jabar,65,,normal,RSSSF
+201011-0268,Al-Minaa,Mohammed Nassir Shakroun,27,,normal,RSSSF
+201011-0268,Al-Minaa,Naif Falah,70,,normal,RSSSF
+201011-0270,Al-Hasanain,Assad Ibrahim,52,,normal,RSSSF
+201011-0271,Al-Quwa Al-Jawiya,Razzaq Farhan,6,,normal,RSSSF
+201011-0271,Al-Quwa Al-Jawiya,Hamadi Ahmed,42,,normal,RSSSF
+201011-0271,Al-Quwa Al-Jawiya,Yassir Abdul-Muhsin,76,,normal,RSSSF
+201011-0272,Naft Maysan,Hussam Hamza,65,,normal,RSSSF
+201011-0273,Al-Quwa Al-Jawiya,Amjad Radhi,41,,normal,RSSSF
+201011-0273,Al-Quwa Al-Jawiya,Razzaq Farhan,78,,normal,RSSSF
+201011-0273,Al-Talaba,Abdul-Salam Aboud,47,,normal,RSSSF
+201011-0274,Karbalaa,Mushtaq Kadhim,41,,normal,RSSSF
+201011-0274,Al-Zawraa,Faris Hassoun,50,,normal,RSSSF
+201011-0274,Al-Zawraa,Mohammed Saad,77,,penalti,RSSSF
+201011-0276,Masafi Al-Wasat,Amir Faiq,37,,normal,RSSSF
+201011-0276,Masafi Al-Wasat,Asaad Abdul-Nabhi,88,,normal,RSSSF
+201011-0276,Al-Hindiya,Walid Khalid,44,,normal,RSSSF
+201011-0277,Amanat Baghdad,Adil Abid Zaid,27,,normal,RSSSF
+201011-0277,Al-Minaa,Sultan Jassim,84,,normal,RSSSF
+201011-0279,Al-Diwaniya,Zuhair Wadha,34,,normal,RSSSF
+201011-0279,Naft Al-Basra,Ali Jawad,1,,normal,RSSSF
+201011-0280,Al-Zawraa,Ali Saad,20,,normal,RSSSF
+201011-0281,Karbalaa,Sabah Abdul-Hassan,73,,normal,RSSSF
+201011-0282,Masafi Al-Wasat,Haidar Alewi,57,,normal,RSSSF
+201011-0282,Masafi Al-Wasat,Amir Faiq,88,,normal,RSSSF
+201011-0283,Naft Maysan,Hassan Humoud,90,1,normal,RSSSF
+201011-0284,Al-Diwaniya,Ali Lahoud,53,,normal,RSSSF
+201011-0284,Al-Diwaniya,Saif Abdul-Hamza,90,,normal,RSSSF
+201011-0284,Amanat Baghdad,Muhaiman Salim Malakh,26,,normal,RSSSF
+201011-0284,Amanat Baghdad,Muhaiman Salim Malakh,42,,penalti,RSSSF
+201011-0284,Amanat Baghdad,Rafid Ibrahim,61,,normal,RSSSF
+201011-0284,Amanat Baghdad,Murdhi Jawad Kadhim,80,,normal,RSSSF
+201011-0286,Al-Talaba,Jassim Mohammed,48,,normal,RSSSF
+201011-0286,Al-Talaba,Nawaf Salal,75,,normal,RSSSF
+201011-0286,Al-Talaba,Karim Walim,78,,normal,RSSSF
+201011-0287,Al-Quwa Al-Jawiya,Hamadi Ahmed,16,,normal,RSSSF
+201011-0287,Al-Quwa Al-Jawiya,Ahmed Khudhair,71,,normal,RSSSF
+201011-0287,Al-Minaa,Omar Alaa Ahmed,47,,normal,RSSSF
+201011-0288,Al-Najaf,Suhail Naiem,49,,normal,RSSSF
+201011-0288,Al-Najaf,Emad Khalaf,64,,normal,RSSSF
+201011-0289,Masafi Al-Wasat,Amir Faiq,70,,normal,RSSSF
+201011-0290,Amanat Baghdad,Haidar Obaid,25,,normal,RSSSF
+201011-0290,Amanat Baghdad,Haidar Obaid,65,,normal,RSSSF
+201011-0290,Naft Al-Basra,Ali Jawad,3,,normal,RSSSF
+201011-0291,Al-Diwaniya,Khalid Hamed,6,,normal,RSSSF
+201011-0291,Al-Diwaniya,Saif Abdul-Hamza,68,,normal,RSSSF
+201011-0293,Al-Zawraa,Ali Saad,51,,normal,RSSSF
+201011-0293,Al-Zawraa,Ali Saad,67,,normal,RSSSF
+201011-0293,Al-Zawraa,Mohammed Saad,61,,normal,RSSSF
+201011-0293,Al-Zawraa,Mohammed Saad,80,,normal,RSSSF
+201011-0294,Al-Hasanain,Karrar Mohammed,6,,normal,RSSSF
+201011-0294,Masafi Al-Wasat,Ammar Abdul-Hussein,27,,normal,RSSSF
+201011-0294,Masafi Al-Wasat,Ammar Abdul-Hussein,77,,normal,RSSSF
+201011-0295,Al-Diwaniya,Hassanin Khudhair,21,,normal,RSSSF
+201011-0295,Al-Quwa Al-Jawiya,Ali Abdul-Jabar,10,,normal,RSSSF
+201011-0295,Al-Quwa Al-Jawiya,Haitham Kadhim Tahir,71,,normal,RSSSF
+201011-0295,Al-Quwa Al-Jawiya,Ahmed Khudhair,90,3,normal,RSSSF
+201011-0297,Al-Minaa,Sajad Abdul-Kadhim,23,,penalti,RSSSF
+201011-0298,Al-Zawraa,Mohammad Saad,5,,normal,RSSSF
+201011-0298,Al-Zawraa,Ali Saad,65,,normal,RSSSF
+201011-0298,Al-Zawraa,Samar Saeed,90,2,normal,RSSSF
+201011-0299,Karbalaa,Sabah Abdul-Hassan,89,,penalti,RSSSF
+201011-0299,Amanat Baghdad,Muhaiman Salim Malakh,11,,normal,RSSSF
+201011-0299,Amanat Baghdad,Marwan Abbas,76,,normal,RSSSF
+201011-0299,Amanat Baghdad,Rafid Ibrahim,86,,normal,RSSSF
+201011-0300,Al-Talaba,Karim Walim,60,,normal,RSSSF
+201011-0300,Al-Talaba,Saeed Muhsin,90,2,normal,RSSSF
+201011-0301,Al-Najaf,Nabil Abbas,5,,normal,RSSSF
+201011-0302,Al-Nasiriya,Hussam Aziz,58,,normal,RSSSF
+201011-0302,Al-Minaa,Mohammed Nassir Shakroun,45,,normal,RSSSF
+201011-0303,Karbalaa,Sabah Abdul-Hassan,90,2,normal,RSSSF
+201011-0304,Al-Hindiya,Hakim Mohammed,34,,normal,RSSSF
+201011-0304,Al-Hindiya,Haidar Malik,72,,normal,RSSSF
+201011-0304,Al-Diwaniya,Safaa Jabar,55,,normal,RSSSF
+201011-0304,Al-Diwaniya,Ahmed Hassan,56,,normal,RSSSF
+201011-0306,Al-Quwa Al-Jawiya,Yassir Abdul-Muhsin,16,,normal,RSSSF
+201011-0306,Al-Quwa Al-Jawiya,Hamadi Ahmed,58,,normal,RSSSF
+201011-0307,Al-Diwaniya,Ahmed Hassan,63,,normal,RSSSF
+201011-0307,Al-Diwaniya,Ahmed Hassan,90,,normal,RSSSF
+201011-0307,Al-Diwaniya,Samar Abdul-Al,68,,normal,RSSSF
+201011-0308,Al-Hindiya,Haidar Tali,86,,normal,RSSSF
+201011-0308,Amanat Baghdad,Ali Mansour,32,,normal,RSSSF
+201011-0309,Al-Quwa Al-Jawiya,Razzaq Farhan,66,,normal,RSSSF
+201011-0309,Al-Quwa Al-Jawiya,Yassir Abdul-Muhsin,84,,normal,RSSSF
+201011-0310,Al-Zawraa,Samar Saeed,35,,normal,RSSSF
+201011-0310,Al-Zawraa,Ali Saad,90,1,normal,RSSSF
+201011-0312,Al-Minaa,Mohammed Nassir Shakroun,77,,normal,RSSSF
+201011-0312,Naft Maysan,Wisam Saadoun,47,,normal,RSSSF
+201011-0314,Naft Al-Basra,Nawaf Falah,72,,normal,RSSSF
+201011-0316,Amanat Baghdad,Hassan Atwan,54,,normal,RSSSF
+201011-0316,Amanat Baghdad,Marwan Hussein,76,,normal,RSSSF
+201011-0316,Amanat Baghdad,Taiseer Abdul-Hussein,88,,normal,RSSSF
+201011-0317,Al-Minaa,Hussam Ibrahim,30,,normal,RSSSF
+201011-0318,Naft Maysan,Ali Abid Dhiab,73,,normal,RSSSF
+201011-0319,Al-Najaf,Karrar Tariq,43,,normal,RSSSF
+201011-0319,Al-Zawraa,Samar Saeed,75,,normal,RSSSF
+201011-0320,Karbalaa,Ali Malik,53,,normal,RSSSF
+201011-0321,Al-Diwaniya,Ahmed Sharshab,15,,penalti,RSSSF
+201011-0321,Al-Diwaniya,Ahmed Sharshab,70,,normal,RSSSF
+201011-0321,Al-Diwaniya,Ahmed Hassan,80,,normal,RSSSF
+201011-0321,Al-Hasanain,Maitham Khalid,55,,normal,RSSSF
+201011-0321,Al-Hasanain,Alaa Shaker,60,,normal,RSSSF
+201011-0322,Amanat Baghdad,Ali Mansour,42,,normal,RSSSF
+201011-0323,Al-Quwa Al-Jawiya,Hamadi Ahmed,2,,normal,RSSSF
+201011-0323,Al-Quwa Al-Jawiya,Hamadi Ahmed,46,,normal,RSSSF
+201011-0323,Al-Quwa Al-Jawiya,Ahmed Abdul-Amir,42,,normal,RSSSF
+201011-0323,Al-Quwa Al-Jawiya,Ahmed Ayad,90,,normal,RSSSF
+201011-0324,Al-Zawraa,Mohammed Saad,5,,normal,RSSSF
+201011-0324,Al-Zawraa,Ali Qasim,40,,normal,RSSSF
+201011-0324,Al-Zawraa,Haidar Sabah,45,,normal,RSSSF
+201011-0327,Al-Quwa Al-Jawiya,Amjad Radhi,58,,normal,RSSSF
+201011-0327,Al-Quwa Al-Jawiya,Ahmed Ayad,80,,normal,RSSSF
+201011-0328,Naft Al-Basra,Hussam Malik,56,,normal,RSSSF
+201011-0329,Amanat Baghdad,Taiseer Abdul-Hussein,45,,normal,RSSSF
+201011-0329,Amanat Baghdad,Marwan Hussein,90,2,normal,RSSSF
+201011-0330,Masafi Al-Wasat,Sarmad Najim,65,,normal,RSSSF
+201011-0330,Al-Minaa,Hussam Ibrahim,15,,normal,RSSSF
+201011-0330,Al-Minaa,Hussam Ibrahim,25,,normal,RSSSF
+201011-0331,Al-Najaf,Faris Hassoun,15,,normal,RSSSF
+201011-0331,Al-Najaf,Hussein Karim,30,,normal,RSSSF
+201011-0331,Al-Najaf,Samal Saeed,58,,normal,RSSSF
+201011-0331,Al-Najaf,Jassib Sultan,68,,normal,RSSSF
+201011-0331,Al-Diwaniya,Haidar Talib,62,,normal,RSSSF
+201011-0332,Naft Al-Basra,Ahmed Hassan Shanshul,52,,normal,RSSSF
+201011-0332,Al-Zawraa,Samar Saeed,14,,normal,RSSSF
+201011-0332,Al-Zawraa,Husham Mohammed,58,,normal,RSSSF
+201011-0333,Al-Hindiya,Walid Khalid,9,,normal,RSSSF
+201011-0333,Al-Hindiya,Karim Tehran,51,,normal,RSSSF
+201011-0333,Al-Nasiriya,Rafid Khalaf,5,,normal,RSSSF
+201011-0334,Al-Quwa Al-Jawiya,Amjad Radhi,30,,normal,RSSSF
+201011-0335,Al-Najaf,Hatim Sahib,90,1,penalti,RSSSF
+201011-0335,Amanat Baghdad,Ali Mansour,20,,normal,RSSSF
+201011-0335,Amanat Baghdad,Adil Abid Zaid,84,,normal,RSSSF
+201011-0336,Al-Diwaniya,Ahmed Hassan,45,,normal,RSSSF
+201011-0336,Masafi Al-Wasat,Amir Faiq,20,,normal,RSSSF
+201011-0336,Masafi Al-Wasat,Wisam Tarki,70,,normal,RSSSF
+201011-0337,Karbalaa,Mushtaq Salal,20,,normal,RSSSF
+201011-0337,Karbalaa,Sabah Abdul-Hassan,23,,normal,RSSSF
+201011-0338,Al-Talaba,Majid Naema,2,,contra,RSSSF
+201011-0338,Al-Talaba,Jassim Mohammed,7,,normal,RSSSF
+201011-0338,Al-Talaba,Hassan Jabar,53,,normal,RSSSF
+201011-0338,Al-Talaba,Salam Muhsin,66,,normal,RSSSF
+201011-0338,Al-Talaba,Saeed Muhsin,68,,normal,RSSSF
+201011-0338,Al-Talaba,Abbas Hussein Rahema,88,,normal,RSSSF
+201011-0339,Masafi Al-Wasat,Hikmat Arzeij,90,3,normal,RSSSF
+201011-0340,Al-Talaba,Abdul-Salam Aboud,24,,normal,RSSSF
+201011-0340,Naft Al-Basra,Wisam Malik,34,,normal,RSSSF
+201011-0341,Al-Zawraa,Faris Hassoun,28,,normal,RSSSF
+201011-0341,Al-Zawraa,Ali Qasim,87,,normal,RSSSF
+201011-0342,Naft Al-Basra,Basim Ali Hassan,3,,normal,RSSSF
+201011-0343,Naft Maysan,Ali Abid Dhiab,27,,normal,RSSSF
+201011-0343,Naft Maysan,Nazar Hakim,71,,normal,RSSSF
+201011-0343,Al-Hindiya,Walid Khalid,14,,normal,RSSSF
+201011-0345,Karbalaa,Sabah Abdul-Hassan,3,,penalti,RSSSF
+201011-0346,Al-Talaba,Abdul-Salam Aboud,80,,normal,RSSSF
+201011-0346,Al-Diwaniya,Ahmed Sharshab,36,,normal,RSSSF
+201011-0347,Al-Zawraa,Husham Mohammed,19,,normal,RSSSF
+201011-0347,Al-Zawraa,Ali Qasim,42,,normal,RSSSF
+201011-0347,Al-Minaa,Hussam Ibrahim,54,,normal,RSSSF
+201011-0348,Al-Minaa,Hussam Ibrahim,6,,normal,RSSSF
+201011-0348,Al-Minaa,Ammar Abdul-Hussein Abdul-Karim,68,,normal,RSSSF
+201011-0351,Al-Diwaniya,Ahmed Sharshab,28,,normal,RSSSF
+201011-0351,Al-Zawraa,Haidar Sabah,12,,normal,RSSSF
+201011-0351,Al-Zawraa,Marwan Abbas,80,,normal,RSSSF
+201011-0353,Al-Hindiya,Karim Tehran,52,,normal,RSSSF
+201011-0353,Al-Hindiya,Walid Khalid,75,,normal,RSSSF
+201011-0353,Al-Hindiya,Tathair Faisal,80,,normal,RSSSF
+201011-0353,Al-Hasanain,Ali Hamid,90,3,normal,RSSSF
+201011-0355,Al-Talaba,Hassan Jabar,90,3,penalti,RSSSF
+201011-0357,Al-Najaf,Karrar Tariq,27,,normal,RSSSF
+201011-0357,Al-Najaf,Mustafa Nadhim,59,,normal,RSSSF
+201011-0357,Al-Najaf,Hussein Karim,68,,normal,RSSSF
+201011-0357,Al-Najaf,Hussein Karim,88,,penalti,RSSSF
+201011-0357,Al-Najaf,Haidar Badir,72,,normal,RSSSF
+201011-0357,Al-Hindiya,Mustafa Hadi,47,,normal,RSSSF
+201011-0358,Karbalaa,Karrar Abid Yassir,62,,normal,RSSSF
+201011-0360,Al-Minaa,Mohammed Nassir Shakroun,22,,normal,RSSSF
+201011-0360,Al-Minaa,Ammar Abdul-Hussein,40,,normal,RSSSF
+201011-0360,Al-Minaa,Hussam Ibrahim,65,,normal,RSSSF
+201011-0360,Al-Diwaniya,Ahmed Hassan,24,,normal,RSSSF
+201011-0361,Al-Quwa Al-Jawiya,Amjad Radhi,12,,normal,RSSSF
+201011-0361,Al-Quwa Al-Jawiya,Hamadi Ahmed,26,,normal,RSSSF
+201011-0362,Masafi Al-Wasat,Hikmat Arzeij,35,,normal,RSSSF
+201011-0362,Al-Quwa Al-Jawiya,Haitham Kadhim Tahir,10,,normal,RSSSF
+201011-0362,Al-Quwa Al-Jawiya,Haitham Kadhim Tahir,20,,normal,RSSSF
+201011-0362,Al-Quwa Al-Jawiya,Ibrahim Kamil,55,,normal,RSSSF
+201011-0362,Al-Quwa Al-Jawiya,Amjad Radhi,80,,normal,RSSSF
+201011-0362,Al-Quwa Al-Jawiya,Amjad Radhi,83,,normal,RSSSF
+201011-0363,Al-Zawraa,Ossama Ali,10,,normal,RSSSF
+201011-0364,Al-Sinaa,Ayad Shalan,79,,normal,RSSSF

@@ -230,6 +230,17 @@
 "formato": "pontos corridos, 16 clubes"
 },
 {
+"temporada": "1988/89",
+"difs": [],
+"obs": [
+"quatro grupos regionais (a RSSSF só tem os resultados do grupo de Bagdá; dos outros, os classificados e os participantes) e uma fase nacional em Bagdá (dois grupos de turno único, semifinais, 3º lugar e final); no grupo de Bagdá, empate ia para a prorrogação e os pênaltis, e a vitória por 2 gols ou mais valia 3 pontos, a por 1 gol ou na prorrogação 2 e a nos pênaltis 1 (a tabela da RSSSF separa as vitórias e os empates: aqui eles vêm somados e os pênaltis ficam no jogo)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "fase regional (4 grupos), fase final (2 grupos), semifinais, disputa do 3º lugar, final"
+},
+{
 "temporada": "1989/90",
 "difs": [
 "tabela RSSSF x Wikipédia, Al-Shorta: 26 15-6-5 31-13 x 26 15-6-5 32-14",
@@ -506,6 +517,22 @@
 "formato": "pontos corridos, 26 clubes"
 },
 {
+"temporada": "2000/01",
+"difs": [],
+"obs": [
+"a liga é a fase final (\"Final Stage\", 16 clubes); a fase de classificação antes dela (\"Qualifying Stage\", aberta a todos os clubes do país, de setembro a dezembro de 2000) fica fora, como a repescagem",
+"15 jogo(s) só na tabela de confrontos da RSSSF (sem a data)"
+],
+"conf": {
+"Wikipédia": [
+226,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
 "temporada": "2001/02",
 "difs": [
 "2001-09-22 Al-Minaa 0-1 Al-Shorta (Wikipédia 1-2)",
@@ -554,6 +581,103 @@
 "formato": "pontos corridos, 20 clubes (abandonada) (jogos incompletos)"
 },
 {
+"temporada": "2003/04",
+"difs": [],
+"obs": [
+"só a primeira fase (4 grupos) foi jogada: o campeonato foi abandonado em maio de 2004 (RSSSF: \"presumably none of the missing matches was played\")",
+"Primeira fase Grupo 4 (Sul): 23 dos 24 jogos na RSSSF",
+"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (4 grupos) (abandonada)"
+},
+{
+"temporada": "2004/05",
+"difs": [
+"tabela, Primeira fase Grupo 2 (Centro 1), Karbalaa: RSSSF {'jogos': 16, 'vitorias': 8, 'empates': 4, 'derrotas': 4, 'gols_pro': 24, 'gols_contra': 19}, jogos {'jogos': 16, 'vitorias': 8, 'empates': 4, 'derrotas': 4, 'gols_pro': 24, 'gols_contra': 18}",
+"tabela, Primeira fase Grupo 2 (Centro 1), Al-Sinaa: RSSSF {'jogos': 16, 'vitorias': 7, 'empates': 3, 'derrotas': 6, 'gols_pro': 23, 'gols_contra': 19}, jogos {'jogos': 16, 'vitorias': 7, 'empates': 3, 'derrotas': 6, 'gols_pro': 23, 'gols_contra': 20}"
+],
+"obs": [
+"primeira fase, grupo 2: os jogos dão ao Karbala 24-18 e ao Al-Sinaa 23-20 de gols, e a tabela da RSSSF, 24-19 e 23-19 (um gol sofrido que muda de clube; os dois jogos entre eles não explicam): ficam os jogos",
+"primeira fase, grupo 2: a RSSSF dá a mesma data (03/03/2005) às rodadas 12 e 16, e o Al-Jaish e o Babil ficam com dois jogos no dia; sem outra fonte, fica assim",
+"primeira fase, grupo 3: o Al-Ramadi aparece como mandante nos dois jogos contra Al-Karkh, Al-Naft e Al-Kahrabaa (jogos em campo neutro, em Bagdá: \"[at Zawraa]\", \"[at Sinaa]\"); fica como na RSSSF",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (4 grupos), segunda fase (4 grupos), semifinais, disputa do 3º lugar, final"
+},
+{
+"temporada": "2005/06",
+"difs": [],
+"obs": [
+"a disputa do 3º lugar (Erbil x Al-Quwa Al-Jawiya) foi cancelada (o Al-Quwa Al-Jawiya foi desclassificado)",
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (4 grupos), segunda fase (4 grupos), semifinais, final"
+},
+{
+"temporada": "2006/07",
+"difs": [],
+"obs": [
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (4 grupos), fase de elite (2 grupos), semifinais, disputa do 3º lugar, final"
+},
+{
+"temporada": "2007/08",
+"difs": [],
+"obs": [
+"o melhor 2º da fase de elite saiu de uma repescagem de três (Al-Quwa Al-Jawiya, Al-Najaf e Karbala), com um jogo de desempate (Al-Quwa Al-Jawiya 1-1 Al-Najaf, 8-7 nos pênaltis), jogado no mesmo dia, logo depois do jogo da 3ª rodada entre os dois (RSSSF: \"extra time match round 3\")",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (3 grupos), fase de elite (3 grupos), repescagem das semifinais, desempate da repescagem, semifinais, disputa do 3º lugar, final"
+},
+{
+"temporada": "2008/09",
+"difs": [],
+"obs": [
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos), disputa do 3º lugar, final"
+},
+{
+"temporada": "2009/10",
+"difs": [],
+"obs": [
+"a rodada de acesso de dezembro de 2009 (seis clubes por duas vagas) fica fora, como a repescagem; na primeira fase, clubes que saíram nas rodadas 12 e 13 voltaram depois (RSSSF)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos), fase de elite (3 grupos), semifinais, disputa do 3º lugar, final"
+},
+{
+"temporada": "2010/11",
+"difs": [
+"tabela, Fase de grupos Grupo Sul, Al-Diwaniya: RSSSF {'jogos': 26, 'vitorias': 5, 'empates': 6, 'derrotas': 15, 'gols_pro': 25, 'gols_contra': 45}, jogos {'jogos': 26, 'vitorias': 5, 'empates': 6, 'derrotas': 15, 'gols_pro': 25, 'gols_contra': 47}",
+"tabela, Fase de grupos Grupo Sul, Al-Hasanain: RSSSF {'jogos': 26, 'vitorias': 3, 'empates': 4, 'derrotas': 19, 'gols_pro': 7, 'gols_contra': 39}, jogos {'jogos': 26, 'vitorias': 3, 'empates': 4, 'derrotas': 19, 'gols_pro': 9, 'gols_contra': 39}"
+],
+"obs": [
+"grupo norte: o Erbil aparece como mandante nos dois jogos contra o Al-Jaish (5-0 em 10/12/2010 e 3-0 em 29/03/2011), sem o jogo na casa do Al-Jaish; fica como na RSSSF. Samarra x Zakho (o returno) não está na RSSSF",
+"grupo sul: o Diwaniya 3-2 Al-Hasanain tem os 5 autores dos gols, mas a tabela da RSSSF dá ao Hasanain 7 gols pró e ao Diwaniya 45 contra (os jogos, 9 e 47): fica o jogo",
+"Fase de grupos Grupo Norte: 181 dos 182 jogos na RSSSF",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "fase de grupos (2 grupos), disputa do 3º lugar, final"
+},
+{
 "temporada": "2011/12",
 "difs": [
 "tabela RSSSF x Wikipédia, Duhok: 38 21-13-4 56-21 x 38 21-13-4 57-21",
@@ -597,6 +721,27 @@
 },
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 16 clubes (abandonada)"
+},
+{
+"temporada": "2014/15",
+"difs": [],
+"obs": [
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos), segunda fase (2 grupos), disputa do 3º lugar, final"
+},
+{
+"temporada": "2015/16",
+"difs": [],
+"obs": [
+"o Duhok desistiu no meio da primeira fase (os dois últimos jogos dele anulados; RSSSF: sem posição)",
+"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos), fase final"
 },
 {
 "temporada": "2016/17",

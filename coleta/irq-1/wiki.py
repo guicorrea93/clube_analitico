@@ -20,6 +20,9 @@ sys.path.insert(0, str(AQUI))
 from clubes_irq import clube  # noqa: E402
 
 PASTA = AQUI.parent.parent / "data" / "coleta" / "irq-1" / "wikipedia" / "temporadas"
+# artigos com tabelas de outras fases antes da liga (2000/01: a fase de classificação, com clubes de fora da liga):
+# a tabela e a matriz são as primeiras só com clubes conhecidos
+VARIAS = {"2000/01"}
 
 
 def _texto(tp: str) -> str:
@@ -44,7 +47,7 @@ def _bloco(t: str, modulo: str, inicio: int = 0) -> str:
     return t[i:]
 
 
-def _nomes(b: str, tp: str) -> dict[str, tuple[str, str]]:
+def _nomes(b: str, tp: str) -> dict[str, tuple[str, str]] | None:
     saida = {}
     for cod, v in re.findall(r"\|\s*name_([^\s=|]+)\s*=\s*((?:\[\[[^\]]*\]\]|\{\{[^}]*\}\}|[^|\n])*)", b):
         nome = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)
@@ -52,6 +55,8 @@ def _nomes(b: str, tp: str) -> dict[str, tuple[str, str]]:
         nome = re.sub(r"<[^>]*>|\{\{[^}]*\}\}|'''?", "", nome).strip()
         nome = re.sub(r"^\d+\.\s*", "", nome)   # "1. Thai Port" (2009)
         c = clube(nome, tp)
+        if c is None and tp in VARIAS:
+            return None
         if c is None:
             raise SystemExit(f"clube sem regra na Wikipédia: {nome!r} ({tp}; acrescente em clubes_irq.REGRAS)")
         saida[cod] = (c, nome)
@@ -73,6 +78,8 @@ def tabela(tp: str) -> list[dict]:
 
 def _tabela(b: str, tp: str) -> list[dict]:
     nomes = _nomes(b, tp)
+    if nomes is None:
+        return []
     m = re.search(r"\|\s*team_order\s*=\s*([^\n|]*)", b)
     ordem = [x.strip() for x in m.group(1).split(",")] if m else \
         [c for _, c in sorted((int(n), c) for n, c in re.findall(r"\|\s*team(\d+)\s*=\s*([^\s|]+)", b))]
@@ -99,10 +106,15 @@ def _tabela(b: str, tp: str) -> list[dict]:
 
 
 def resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
-    b = _bloco(_texto(tp), "sports results")
-    if not b:
-        return {}
-    nomes = _nomes(b, tp)
+    t, inicio = _texto(tp), 0
+    while True:
+        b = _bloco(t, "sports results", inicio)
+        if not b:
+            return {}
+        inicio = t.find(b, inicio) + len(b)
+        nomes = _nomes(b, tp)
+        if nomes is not None:
+            break
     saida = {}
     for a, c, gm, gv in re.findall(r"\|\s*match_([^\s_=|]+)_([^\s_=|]+)\s*=\s*(\d+)\s*[–-]\s*(\d+)", b):
         if a in nomes and c in nomes:

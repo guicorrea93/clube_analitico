@@ -1,9 +1,10 @@
 """Monta o pacote do Campeonato Iraquiano (irq-1) em data/coleta/irq-1/pacote/.
 
-- Edições: parte 1 do escopo aprovado pelo Guilherme em 22/12/2026 (opção A: a liga nacional, de 1974/75 a 2025/26, em
-  duas partes): as 41 temporadas de tabela única (PARTE_2 tem as 12 em fases, que vêm depois). Campeão: a lista da
-  RSSSF (campeoes.py); vice: o 2º da tabela. Sem campeão: as abandonadas (1984/85, 2002/03, 2013/14, 2019/20 e 2020; a
-  de 2003/04 é da parte 2), com a tabela no momento do abandono. A temporada é a escrita ("1974/75"; "2020").
+- Edições: o escopo aprovado pelo Guilherme em 22/12/2026 (opção A: a liga nacional, de 1974/75 a 2025/26), em duas
+  partes: a 1 com as 42 temporadas de tabela única (com a de 2000/01, cuja liga é a fase final), a 2 com as 11 em fases
+  (PARTE_2, montadas pelo parte2.py). Campeão: a lista da RSSSF (campeoes.py); vice: o 2º da tabela (ou o finalista).
+  Sem campeão: as abandonadas (1984/85, 2002/03, 2003/04, 2013/14, 2019/20 e 2020), com a tabela no momento do abandono.
+  A temporada é a escrita ("1974/75"; "2020").
 - Jogos: do ogol de 2018/19 em diante (a RSSSF completa os que faltam, confere os placares, dá a data quando a do ogol é
   a do dia seguinte e os autores dos gols); antes, da RSSSF: as rodadas (com a data) e a tabela de confrontos (sem a data),
   juntas (fontes.rsssf_jogos); sem jogos na RSSSF nem no ogol (1979/80, 1989/90, 2011/12), a matriz de resultados da
@@ -28,6 +29,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
+import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_irq import CLUBES, clube  # noqa: E402
 from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
@@ -40,8 +42,8 @@ ORDEM_FASE = {"Liga": 0}
 # pontos por vitória quando a tabela não deixa ver (1994/95: bônus por vitória por 3 gols ou mais, entre colchetes na
 # tabela da RSSSF: o bônus fica como ajuste de pontos)
 PONTOS_VITORIA = {"1994/95": 3}
-# as temporadas em fases (grupos regionais e fase final): parte 2 da coleta
-PARTE_2 = {"1988/89", "2000/01", "2003/04", "2004/05", "2005/06", "2006/07", "2007/08", "2008/09", "2009/10", "2010/11",
+# as temporadas em fases (grupos regionais e fase final): parte 2 da coleta (parte2.py)
+PARTE_2 = {"1988/89", "2003/04", "2004/05", "2005/06", "2006/07", "2007/08", "2008/09", "2009/10", "2010/11",
            "2014/15", "2015/16"}
 TEXTO_TEMPORADA = {
     "1974/75": "primeira temporada da liga nacional de clubes (criada em 18/08/1974); a RSSSF não dá as datas dos jogos",
@@ -54,6 +56,22 @@ TEXTO_TEMPORADA = {
                "\"includes record\"); os cinco que saíram não têm linha na classificação",
     "1994/95": "bônus de pontos por vitória por 3 gols ou mais de diferença (RSSSF: entre colchetes; fica como ajuste de "
                "pontos); a liga reduzida a 12 clubes: os 12 de baixo rebaixados, sem promovidos",
+    "1988/89": "quatro grupos regionais (a RSSSF só tem os resultados do grupo de Bagdá; dos outros, os classificados e os "
+               "participantes) e uma fase nacional em Bagdá (dois grupos de turno único, semifinais, 3º lugar e final); no "
+               "grupo de Bagdá, empate ia para a prorrogação e os pênaltis, e a vitória por 2 gols ou mais valia 3 pontos, a "
+               "por 1 gol ou na prorrogação 2 e a nos pênaltis 1 (a tabela da RSSSF separa as vitórias e os empates: aqui "
+               "eles vêm somados e os pênaltis ficam no jogo)",
+    "2000/01": "a liga é a fase final (\"Final Stage\", 16 clubes); a fase de classificação antes dela (\"Qualifying "
+               "Stage\", aberta a todos os clubes do país, de setembro a dezembro de 2000) fica fora, como a repescagem",
+    "2003/04": "só a primeira fase (4 grupos) foi jogada: o campeonato foi abandonado em maio de 2004 (RSSSF: \"presumably "
+               "none of the missing matches was played\")",
+    "2005/06": "a disputa do 3º lugar (Erbil x Al-Quwa Al-Jawiya) foi cancelada (o Al-Quwa Al-Jawiya foi desclassificado)",
+    "2007/08": "o melhor 2º da fase de elite saiu de uma repescagem de três (Al-Quwa Al-Jawiya, Al-Najaf e Karbala), com "
+               "um jogo de desempate (Al-Quwa Al-Jawiya 1-1 Al-Najaf, 8-7 nos pênaltis), jogado no mesmo dia, logo depois "
+               "do jogo da 3ª rodada entre os dois (RSSSF: \"extra time match round 3\")",
+    "2009/10": "a rodada de acesso de dezembro de 2009 (seis clubes por duas vagas) fica fora, como a repescagem; na "
+               "primeira fase, clubes que saíram nas rodadas 12 e 13 voltaram depois (RSSSF)",
+    "2015/16": "o Duhok desistiu no meio da primeira fase (os dois últimos jogos dele anulados; RSSSF: sem posição)",
     "1993/94": "a seleção sub-19 do Iraque jogou no lugar do Babil numa parte da temporada (RSSSF: os jogos com \"*\")",
 }
 
@@ -528,7 +546,8 @@ def main() -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     so = set(sys.argv[1:])
     titulos: dict[str, str] = {}
-    res = [edicao(o) for o in lista() if o["temporada"] not in PARTE_2 and (not so or o["temporada"] in so)]
+    res = [edicao(o) if o["temporada"] not in PARTE_2 else parte2.edicao(o, sys.modules[__name__])
+           for o in lista() if not so or o["temporada"] in so]
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -544,9 +563,11 @@ def main() -> None:
                      "observacao": "; ".join(r["obs"])})
         for o, (f, tipo, serie, ng) in enumerate(r["fases"], 1):
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
-                         "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else "prorrogação e pênaltis"})
+                         "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else
+                         "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
-        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["data"] or "", j.get("rodada") or 0))
+        ordem_fase = r.get("ordem_fase") or ORDEM_FASE
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -595,7 +616,7 @@ def main() -> None:
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
-        n_liga = sum(1 for j in jogos if j["fase"] == "Liga")
+        n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",
                      "tabelas_conferidas": 1 if conferida else 0,

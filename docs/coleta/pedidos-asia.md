@@ -663,7 +663,7 @@ abaixo).
    única. 11.053 jogos, 64 clubes, 1.514 gols com autor, sem cartões. Fontes: RSSSF (`tablesi/`: tabelas, rodadas e
    tabelas de confrontos), ogol "liga-iraquiana" (2018/19 em diante), Wikipédia en (temporadas com a matriz de resultados,
    clubes). Relatório em `docs/coleta/irq-1.md`.
-2. **Commit:** sem commit (espera o ok do Guilherme).
+2. **Commit:** fd2311c8 (22/12, no GitHub).
 3. **Teste de carga:** `testar_carga.py irq-1` -> OK (41 edições, 11.053 jogos, 64 clubes novos). Varreduras: dois
    clubes com dois jogos no mesmo dia, como na RSSSF (1977/78, 2002/03; explicados na edição); 1992/93, cinco clubes que
    saíram depois da rodada 46 e não têm linha na classificação; 1993/94, a seleção sub-19 (na tabela junta com o Babil).
@@ -683,3 +683,41 @@ abaixo).
    mando pela matriz da Wikipédia; Amanat Baghdad = Nadi Baghdad; Al-Rasheed x Al-Karkh; 1990/91, 1992/93 e 1993/94.
 8. **Próximo:** a parte 2 do Iraque (as 12 temporadas em fases), sem novo escopo; depois a Jordânia (`jor-1`), com o
    escopo antes.
+
+## Recado de fim de coleta — `irq-1` (parte 2: as temporadas em fases; Iraque completo) — 22/12/2026
+
+1. **Feito:** Campeonato Iraquiano, parte 2 do escopo de 22/12 (opção A, 1974/75 a 2025/26): as 11 temporadas em fases
+   (1988/89, 2003/04 a 2010/11, 2014/15, 2015/16), mais 2000/01, que passou para a parte 1 (a liga é a fase final de 16
+   clubes). Pacote completo: 53 edições, 14.216 jogos (2.923 da parte 2 e 240 de 2000/01), 80 clubes (16 novos), 5.016
+   gols com autor, sem cartões. Fonte: RSSSF (as páginas da temporada, lidas por fase: grupos, rodadas, tabelas de
+   confrontos e mata-mata). Relatório em `docs/coleta/irq-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py irq-1` -> OK (53 edições, 14.216 jogos, 80 clubes novos). A parte 1 continua
+   igual (partidas e classificação conferidas linha a linha com o pacote de fd2311c8). Varreduras: "pontos fora de
+   ordem" nas temporadas em fases (a ordem é pela fase alcançada; falso positivo); 1988/89, pontos do grupo de Bagdá
+   (vitória 3, 2 ou 1) e 12 clubes dos grupos regionais sem resultados (na classificação sem números); 2004/05, Al-Jaish
+   e Babil com dois jogos no mesmo dia (a RSSSF dá a mesma data a duas rodadas); 2007/08, o desempate QJ x Najaf no mesmo
+   dia da 3ª rodada (jogado logo depois); 23 pares com o mesmo mando nos dois jogos (como na RSSSF).
+4. **Ao agente 1:** recarregar `irq-1` (o pacote inteiro: a parte 1 e a parte 2). Fases novas por temporada (Primeira
+   fase, Segunda fase, Fase de elite, Fase regional, Fase final, Repescagem das semifinais, Desempate da repescagem,
+   Semifinais, Disputa do 3º lugar, Final), com os grupos ("Grupo 1 (Norte)", "Grupo Bagdá"...). 2003/04 sem campeão
+   (abandonada). 1988/89: 12 clubes na classificação sem números (grupos regionais sem resultados na RSSSF).
+5. **Decisões:** do agente (regra D-29 a; motivos no `clubes_irq.py`): Al-Difaa Al-Jawi = Al-Estiqlal (o artigo do clube);
+   Al-Etisalat = Al-Bareed (renomeado em 2009; o Al-Bareed de 1974/75 da fusão do Al-Muwasalat fica à parte); Pires =
+   Dasinia; Masafi Al-Wasat = Al-Masafi ("Masafi Baghdad"); 1988/89: Al-Nasr = Al-Ramadi e Al-Hurriya = Al-Amarah (links
+   da Wikipédia); separados: Sirwan ≠ Sirwan Al-Jadid ("new foundation"), Masafi Al-Janoob ≠ Masafi Al-Wasat; "Ararat de
+   Erbil" (há o de Teerã). Fora do pacote: a fase de classificação de 2000/01 e a rodada de acesso de dezembro de 2009
+   (como a repescagem). Classificação das temporadas em fases pela fase alcançada, com os números das fases de grupos
+   somados. Correções de digitação com prova (`explicacoes.CONSERTA_TEXTO`, 11): 2000/01 rodada 6, 2004/05 o jogo dado
+   do Balad, 2005/06 o "Nafit" do grupo sul, 2010/11 "Bersiyr" (Al-Jaish), "Karbaba", o Naft Maysan em três jogos (fecha
+   a tabela dos dois Naft), o Hindiya 2-4 QJ (pelos autores) e o Duhok 2-1 Mosul (pelos autores). **Nada espera o
+   Guilherme.**
+6. **Não deu:** os resultados de três grupos regionais de 1988/89; os jogos que faltam na RSSSF (2003/04; 2010/11 Samarra
+   x Zakho); duas diferenças de gols com a tabela da RSSSF (2004/05 Karbala e Al-Sinaa; 2010/11 Diwaniya x Hasanain); o
+   mando dos 23 pares repetidos e dos grupos de turno único de 1988/89. Fonte que resolveria: o arquivo da IFA ou o
+   kooora.com.
+7. **Onde a revisão deve olhar primeiro:** a classificação das temporadas em fases (ordem pela fase alcançada, números
+   somados); as 11 correções do `CONSERTA_TEXTO`; as identidades novas (Al-Estiqlal, Al-Etisalat, Al-Nasr e Al-Hurriya de
+   1988/89); os pares com o mesmo mando repetido (na parte 1 também há muitos, das temporadas em que a lista da RSSSF não
+   diz o mando).
+8. **Próximo:** a Jordânia (`jor-1`), com o escopo antes.

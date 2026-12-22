@@ -57,16 +57,18 @@ def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
     return j
 
 
-def rsssf_jogos(tp: str) -> list[dict]:
-    p = ler_rsssf.pagina(tp)
+def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dict]:
+    """Com p (um trecho já lido, parte2.py) e todos, sem o corte dos jogos de mata-mata."""
+    p = p or ler_rsssf.pagina(tp)
     fid = ler_rsssf.ARQUIVO[tp][:-5]
     saida = []
     for j in p["jogos"]:
         if j["fora"] or re.search(r"(?i)annulled", j["obs"] + j.get("autores", "")):
             continue
-        if re.search(r"(?i)abandoned", j["obs"]) and not j.get("awd"):
+        # o abandonado fica fora, menos o de resultado mantido ("abandoned at 3-0; result stood", 2008/09)
+        if re.search(r"(?i)abandoned", j["obs"]) and not j.get("awd") and not re.search(r"(?i)result stood", j["obs"]):
             continue
-        if MATA_MATA.match(j["secao"]) or MATA_MATA.match(j["bloco"]):
+        if not todos and (MATA_MATA.match(j["secao"]) or MATA_MATA.match(j["bloco"])):
             continue
         m, v = _c(j["mandante"], tp), _c(j["visitante"], tp)
         publico, autores = _publico(j.get("autores", ""))

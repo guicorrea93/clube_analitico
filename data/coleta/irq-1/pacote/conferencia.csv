@@ -13,6 +13,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1985/86,120,120,1,0,250,0,
 1986/87,264,264,1,0,479,9,
 1987/88,240,240,1,0,467,0,
+1988/89,134,134,1,0,341,0,
 1989/90,170,182,0,0,353,0,"tabela RSSSF x Wikipédia, Al-Shorta: 26 15-6-5 31-13 x 26 15-6-5 32-14; tabela RSSSF x Wikipédia, Samarra: 26 4-6-16 16-38 x 26 4-6-16 17-39"
 1990/91,211,211,1,0,437,0,
 1991/92,380,380,1,1,751,25,1991-10-03 Al-Minaa 2-2 Al-Quwa Al-Jawiya (Wikipédia 0-1); 1992-02-20 Al-Quwa Al-Jawiya 1-1 Al-Minaa (Wikipédia 0-0); 1991-10-10 Al-Karkh 2-3 Al-Quwa Al-Jawiya (Wikipédia 1-0)
@@ -24,11 +25,22 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1997/98,240,240,1,0,647,0,
 1998/99,240,240,1,0,677,0,
 1999/00,650,650,1,1,1619,0,1999-10-15 Haifa 1-0 Al-Diwaniya (Wikipédia 2-0); 1999-11-05 Al-Talaba 2-2 Haifa (Wikipédia 2-0); None Haifa 0-0 Al-Nasiriya (Wikipédia 1-1)
+2000/01,240,240,1,0,596,195,
 2001/02,378,380,0,0,971,862,"2001-09-22 Al-Minaa 0-1 Al-Shorta (Wikipédia 1-2); 2002-02-13 Al-Minaa 2-1 Al-Shorta (Wikipédia 1-2); tabela RSSSF x Wikipédia, Al-Shorta: 38 24-8-6 87-37 x 38 24-8-6 86-36"
 2002/03,269,270,0,0,667,601,"tabela RSSSF x Wikipédia, Al-Zawraa: 29 18-9-2 63-17 x 27 17-8-2 59-16; tabela RSSSF x Wikipédia, Al-Najaf: 27 19-5-3 44-13 x 26 19-5-2 44-12; tabela RSSSF x Wikipédia, Al-Quwa Al-Jawiya: 28 18-4-6 50-30 x 27 17-4-6 49-30"
+2003/04,92,93,0,0,228,123,
+2004/05,302,302,1,1,721,409,"tabela, Primeira fase Grupo 2 (Centro 1), Karbalaa: RSSSF {'jogos': 16, 'vitorias': 8, 'empates': 4, 'derrotas': 4, 'gols_pro': 24, 'gols_contra': 19}, jogos {'jogos': 16, 'vitorias': 8, 'empates': 4, 'derrotas': 4, 'gols_pro': 24, 'gols_contra': 18}; tabela, Primeira fase Grupo 2 (Centro 1), Al-Sinaa: RSSSF {'jogos': 16, 'vitorias': 7, 'empates': 3, 'derrotas': 6, 'gols_pro': 23, 'gols_contra': 19}, jogos {'jogos': 16, 'vitorias': 7, 'empates': 3, 'derrotas': 6, 'gols_pro': 23, 'gols_contra': 20}"
+2005/06,197,197,1,0,423,403,
+2006/07,150,150,1,0,319,273,
+2007/08,320,320,1,0,678,88,
+2008/09,340,340,1,0,701,0,
+2009/10,637,637,1,0,1376,1263,
+2010/11,365,366,0,1,784,748,"tabela, Fase de grupos Grupo Sul, Al-Diwaniya: RSSSF {'jogos': 26, 'vitorias': 5, 'empates': 6, 'derrotas': 15, 'gols_pro': 25, 'gols_contra': 45}, jogos {'jogos': 26, 'vitorias': 5, 'empates': 6, 'derrotas': 15, 'gols_pro': 25, 'gols_contra': 47}; tabela, Fase de grupos Grupo Sul, Al-Hasanain: RSSSF {'jogos': 26, 'vitorias': 3, 'empates': 4, 'derrotas': 19, 'gols_pro': 7, 'gols_contra': 39}, jogos {'jogos': 26, 'vitorias': 3, 'empates': 4, 'derrotas': 19, 'gols_pro': 9, 'gols_contra': 39}"
 2011/12,366,380,0,0,808,0,"tabela RSSSF x Wikipédia, Duhok: 38 21-13-4 56-21 x 38 21-13-4 57-21; tabela RSSSF x Wikipédia, Al-Sinaa: 38 10-17-11 29-32 x 38 10-17-11 29-33"
 2012/13,305,305,1,0,775,0,"2012-09-04 Zakho 5-2 Al-Kahrabaa (Wikipédia 6-2); tabela RSSSF x Wikipédia, Zakho: 34 14-10-10 47-41 x 34 14-10-10 48-41; tabela RSSSF x Wikipédia, Al-Kahrabaa: 33 9-7-17 30-48 x 33 9-7-17 30-49"
 2013/14,177,177,1,0,400,0,
+2014/15,188,188,1,0,385,0,
+2015/16,198,198,1,0,410,0,
 2016/17,342,342,1,0,725,0,
 2017/18,380,380,1,0,858,0,"tabela RSSSF x Wikipédia, Al-Najaf: 38 13-16-9 50-40 x 38 13-16-9 51-40; tabela RSSSF x Wikipédia, Naft Maysan: 38 13-10-15 45-36 x 38 13-10-15 45-37"
 2018/19,380,380,1,0,848,0,2019-02-01 Al-Talaba 4-1 Naft Al-Basra (ogol 4-0); 2019-06-15 Al-Zawraa 2-1 Naft Al-Basra (ogol 1-1)

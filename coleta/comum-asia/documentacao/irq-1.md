@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ## 1. O que temos
 
-- **Edições:** 41, de 1974/75 a 2025/26; 0 sem jogos.
-- **Jogos:** 11053 (11053 com placar); **gols:** 25333; **gols com autor:** 1514 (6%); **cartões:** 0.
-- **Clubes:** 64; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 41 edições; **tabelas publicadas guardadas para conferência:** 700 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Edições:** 53, de 1974/75 a 2025/26; 0 sem jogos.
+- **Jogos:** 14216 (14216 com placar); **gols:** 32295; **gols com autor:** 5016 (16%); **cartões:** 0.
+- **Clubes:** 80; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
+- **Classificação final:** 53 edições; **tabelas publicadas guardadas para conferência:** 1088 linhas.
+- **No banco:** ainda não; **último commit do pacote:** fd2311c8.
 - **Observação da competição:** liga nacional desde 1974/75 (Iraqi National League, Iraqi Premier League e, desde 2023/24, Iraq Stars League); a liga de Bagdá (1948 a 1973) não entra
 
 ## 2. Edições, fontes e regras
@@ -19,22 +19,22 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ```
 
-**Edições:** 41. Parte 1 do escopo aprovado pelo Guilherme em 22/12/2026 (opção A: a liga nacional, de 1974/75 a 2025/26, criada em 18/08/1974, em duas partes): as temporadas de tabela única. A parte 2 traz as 12 temporadas em fases (grupos regionais e fase final): 1988/89, 2000/01, 2003/04 a 2010/11, 2014/15 e 2015/16. Campeão: a lista da RSSSF (`iraqchamp.html`); vice: o 2º da tabela. Sem campeão (abandonadas): 1984/85, 2002/03, 2013/14, 2019/20 e "2020" (a temporada curta de janeiro a junho de 2020), com a tabela no momento do abandono. Títulos (parte 1): Al-Zawraa 10, Al-Shorta 8, Al-Quwa Al-Jawiya 7, Al-Talaba 5, Al-Rasheed 2, Al-Minaa 1, Salahaddin 1, Al-Jaish 1, Erbil 1.
+**Edições:** 53. Escopo aprovado pelo Guilherme em 22/12/2026 (opção A: a liga nacional, de 1974/75 a 2025/26, criada em 18/08/1974), em duas partes: a 1 com as temporadas de tabela única (e a de 2000/01, cuja liga é a fase final de 16 clubes), a 2 com as 11 em fases (`parte2.py`): 1988/89, 2003/04 a 2010/11, 2014/15 e 2015/16. Campeão: a lista da RSSSF (`iraqchamp.html`); vice: o 2º da tabela ou o finalista. Sem campeão (abandonadas): 1984/85, 2002/03, 2003/04, 2013/14, 2019/20 e "2020" (a temporada curta de janeiro a junho de 2020), com a tabela no momento do abandono. Títulos: Al-Zawraa 14, Al-Quwa Al-Jawiya 8, Al-Shorta 8, Al-Talaba 5, Erbil 4, Al-Rasheed 3, Al-Minaa 1, Salahaddin 1, Al-Jaish 1, Duhok 1, Naft Al-Wasat 1.
 
 **Fontes:** RSSSF (`data/coleta/irq-1/rsssf/`, pasta `tablesi/`: uma página por temporada, com a tabela, as rodadas e, em muitos anos, a tabela de confrontos, a matriz de resultados lida em `ler_rsssf._cruzada`, por coluna; autores dos gols em parte); ogol (competição "liga-iraquiana", jogos de 2018/19 em diante, `data/coleta/irq-1/ogol/` e `data/cache/ogol-irq-1/`); Wikipédia em inglês (artigos das temporadas, quase todos com a tabela e a matriz de resultados, e os artigos dos clubes, em `data/coleta/irq-1/wikipedia/`).
 
-**Clubes:** 64, todos do Iraque. Nome atual (ou o último), na grafia da Wikipédia em inglês, sem "SC"/"FC". Identidade pela regra D-29 a, pelos artigos dos clubes e pelas notas da RSSSF (motivos no `coleta/irq-1/clubes_irq.py`): Al-Quwa Al-Jawiya = Al-Tayaran; Al-Talaba = Al-Jami'a; Amanat Baghdad = Al-Amana = Al-Baladiyat = o "Nadi Baghdad" da RSSSF; Al-Tijara = Al-Iktisad; Kirkuk = Wahid Huzairan; separados: Al-Rasheed (1983-1990) ≠ Al-Karkh (ficou com a vaga), Al-Kahrabaa ≠ Al-Sina'at Al-Kahrabaiya, Naft Maysan ≠ Maysan, Babil ≠ Al-Hilla. Homônimos com a cidade: Al-Shabab de Baghdad e Al-Ittihad de Basra (há os da Arábia Saudita).
+**Clubes:** 80, todos do Iraque. Nome atual (ou o último), na grafia da Wikipédia em inglês, sem "SC"/"FC". Identidade pela regra D-29 a, pelos artigos dos clubes e pelas notas da RSSSF (motivos no `coleta/irq-1/clubes_irq.py`): Al-Quwa Al-Jawiya = Al-Tayaran; Al-Talaba = Al-Jami'a; Amanat Baghdad = Al-Amana = Al-Baladiyat = o "Nadi Baghdad" da RSSSF; Al-Tijara = Al-Iktisad; Kirkuk = Wahid Huzairan; Al-Difaa Al-Jawi = Al-Estiqlal; Al-Etisalat = Al-Bareed; Pires = Dasinia; Masafi Al-Wasat = Al-Masafi; 1988/89: Al-Nasr = Al-Ramadi e Al-Hurriya = Al-Amarah (links da Wikipédia); separados: Al-Rasheed (1983-1990) ≠ Al-Karkh (ficou com a vaga), Al-Kahrabaa ≠ Al-Sina'at Al-Kahrabaiya, Naft Maysan ≠ Maysan, Babil ≠ Al-Hilla, Sirwan ≠ Sirwan Al-Jadid, Masafi Al-Janoob ≠ Masafi Al-Wasat. Homônimos com a cidade: Al-Shabab de Baghdad e Al-Ittihad de Basra (há os da Arábia Saudita), Ararat de Erbil (há o de Teerã).
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora. Jogos: a RSSSF quando tem todos (as rodadas, com a data, e a tabela de confrontos, sem a data, juntas: o mesmo mando e o mesmo placar é o mesmo jogo; o mando e o placar invertidos corrigem o mando da lista; o resto da tabela de confrontos entra sem a data); o ogol em 2025/26; a matriz da Wikipédia em 1979/80, 1989/90 e 2011/12 (sem jogos na RSSSF nem no ogol), sem a data. Onde a lista da RSSSF não diz o mando (1974/75, 1975/76, 1981/82...), o mando pela matriz da Wikipédia. A data do ogol quando a da RSSSF põe um clube em dois jogos no dia. Correções com prova em `coleta/irq-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; os excluídos no meio da temporada (1990/91) no fim. Pontos por vitória tirados da tabela (2 até 1993/94, menos 1984/85; 3 depois; 1994/95 com bônus). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora (menos o de resultado mantido, "result stood"). Jogos: a RSSSF quando tem todos (as rodadas, com a data, e a tabela de confrontos, sem a data, juntas: o mesmo mando e o mesmo placar é o mesmo jogo; o mando e o placar invertidos corrigem o mando da lista; o resto da tabela de confrontos entra sem a data); o ogol em 2025/26; a matriz da Wikipédia em 1979/80, 1989/90 e 2011/12 (sem jogos na RSSSF nem no ogol), sem a data. Onde a lista da RSSSF não diz o mando (1974/75, 1975/76, 1981/82...), o mando pela matriz da Wikipédia. A data do ogol quando a da RSSSF põe um clube em dois jogos no dia. Correções com prova em `coleta/irq-1/explicacoes.py`. Classificação: nas de tabela única, a tabela final da RSSSF, com o campeão em cima e os excluídos no meio da temporada (1990/91) no fim; nas em fases, campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou os semifinalistas), depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos, com os números das fases de grupos somados (sem o mata-mata). Pontos por vitória tirados da tabela (2 até 1993/94, menos 1984/85; 3 depois; 1994/95 com bônus; 1988/89, no grupo de Bagdá, 3, 2 e 1). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 27.
-- **Edições com alguma tabela divergente** (6; motivo no relatório, na edição): 1991/92, 1992/93, 1993/94, 1996/97, 1999/00, 2024/25.
-- **Edições sem tabela para conferir** (8): 1977/78, 1979/80, 1989/90, 1994/95, 2001/02, 2002/03, 2011/12, 2025/26.
-- **Edições com menos jogos que o esperado:** 1977/78 (90 de 91), 1979/80 (118 de 132), 1989/90 (170 de 182), 1994/95 (551 de 552), 2001/02 (378 de 380), 2002/03 (269 de 270), 2011/12 (366 de 380), 2025/26 (371 de 380).
+- **Edições em que todas as tabelas fecham com os jogos:** 36.
+- **Edições com alguma tabela divergente** (8; motivo no relatório, na edição): 1991/92, 1992/93, 1993/94, 1996/97, 1999/00, 2004/05, 2010/11, 2024/25.
+- **Edições sem tabela para conferir** (9): 1977/78, 1979/80, 1989/90, 1994/95, 2001/02, 2002/03, 2003/04, 2011/12, 2025/26.
+- **Edições com menos jogos que o esperado:** 1977/78 (90 de 91), 1979/80 (118 de 132), 1989/90 (170 de 182), 1994/95 (551 de 552), 2001/02 (378 de 380), 2002/03 (269 de 270), 2003/04 (92 de 93), 2010/11 (365 de 366), 2011/12 (366 de 380), 2025/26 (371 de 380).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -43,10 +43,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 6 | 598 | 21% | 0% | 80% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 9 | 1400 | 6% | 0% | 15% | 0% | 0% | 0% | 1% | 0.0 |
+| 1980s | 10 | 1534 | 5% | 0% | 13% | 0% | 0% | 0% | 1% | 0.0 |
 | 1990s | 10 | 4122 | 11% | 0% | 15% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2 | 647 | 100% | 0% | 97% | 0% | 0% | 0% | 89% | 0.0 |
-| 2010s | 7 | 1982 | 82% | 0% | 82% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 2925 | 98% | 0% | 98% | 0% | 0% | 0% | 63% | 0.0 |
+| 2010s | 10 | 2733 | 87% | 0% | 86% | 0% | 0% | 0% | 12% | 0.0 |
 | 2020s | 7 | 2304 | 100% | 16% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
@@ -66,6 +66,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1985/86: 16 clubes
 - 1986/87: 12 clubes
 - 1987/88: 16 clubes
+- 1988/89: 29 clubes
 - 1989/90: 14 clubes
 - 1990/91: 17 clubes
 - 1991/92: 20 clubes
@@ -75,9 +76,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995/96: 12 clubes
 - 1996/97 a 1998/99: 16 clubes
 - 1999/00: 26 clubes
-- 2001/02 a 2011/12: 20 clubes
+- 2000/01: 16 clubes
+- 2001/02 a 2002/03: 20 clubes
+- 2003/04: 25 clubes
+- 2004/05: 35 clubes
+- 2005/06: 28 clubes
+- 2006/07: 23 clubes
+- 2007/08: 29 clubes
+- 2008/09: 27 clubes
+- 2009/10: 36 clubes
+- 2010/11: 28 clubes
+- 2011/12: 20 clubes
 - 2012/13: 18 clubes
 - 2013/14: 16 clubes
+- 2014/15: 19 clubes
+- 2015/16: 20 clubes
 - 2016/17: 19 clubes
 - 2017/18 a 2019/20: 20 clubes
 - 2020: 15 clubes
@@ -109,6 +122,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1985/86: pontos corridos, 16 clubes
 - 1986/87: pontos corridos, 12 clubes
 - 1987/88: pontos corridos, 16 clubes
+- 1988/89: fase regional (4 grupos), fase final (2 grupos), semifinais, disputa do 3º lugar, final
 - 1989/90: pontos corridos, 14 clubes (jogos incompletos)
 - 1990/91: pontos corridos, 17 clubes
 - 1991/92: pontos corridos, 20 clubes
@@ -118,11 +132,22 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995/96: pontos corridos, 12 clubes
 - 1996/97 a 1998/99: pontos corridos, 16 clubes
 - 1999/00: pontos corridos, 26 clubes
+- 2000/01: pontos corridos, 16 clubes
 - 2001/02: pontos corridos, 20 clubes (jogos incompletos)
 - 2002/03: pontos corridos, 20 clubes (abandonada) (jogos incompletos)
+- 2003/04: primeira fase (4 grupos) (abandonada)
+- 2004/05: primeira fase (4 grupos), segunda fase (4 grupos), semifinais, disputa do 3º lugar, final
+- 2005/06: primeira fase (4 grupos), segunda fase (4 grupos), semifinais, final
+- 2006/07: primeira fase (4 grupos), fase de elite (2 grupos), semifinais, disputa do 3º lugar, final
+- 2007/08: primeira fase (3 grupos), fase de elite (3 grupos), repescagem das semifinais, desempate da repescagem, semifinais, disputa do 3º lugar, final
+- 2008/09: primeira fase (2 grupos), disputa do 3º lugar, final
+- 2009/10: primeira fase (2 grupos), fase de elite (3 grupos), semifinais, disputa do 3º lugar, final
+- 2010/11: fase de grupos (2 grupos), disputa do 3º lugar, final
 - 2011/12: pontos corridos, 20 clubes (jogos incompletos)
 - 2012/13: pontos corridos, 18 clubes
 - 2013/14: pontos corridos, 16 clubes (abandonada)
+- 2014/15: primeira fase (2 grupos), segunda fase (2 grupos), disputa do 3º lugar, final
+- 2015/16: primeira fase (2 grupos), fase final
 - 2016/17: pontos corridos, 19 clubes
 - 2017/18 a 2018/19: pontos corridos, 20 clubes
 - 2019/20: pontos corridos, 20 clubes (abandonada)
@@ -132,11 +157,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- nenhuma
+- 1988/89: Fase regional (grupos, 4 grupos); Fase final (grupos, 2 grupos); Semifinais (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2004/05: Primeira fase (grupos, 4 grupos); Segunda fase (grupos, 4 grupos); Semifinais (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2005/06: Primeira fase (grupos, 4 grupos); Segunda fase (grupos, 4 grupos); Semifinais (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2006/07: Primeira fase (grupos, 4 grupos); Fase de elite (grupos, 2 grupos); Semifinais (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2007/08: Primeira fase (grupos, 3 grupos); Fase de elite (grupos, 3 grupos); Repescagem das semifinais (liga); Desempate da repescagem (mata_mata, jogo_unico); Semifinais (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2008/09: Primeira fase (grupos, 2 grupos); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2009/10: Primeira fase (grupos, 2 grupos); Fase de elite (grupos, 3 grupos); Semifinais (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2010/11: Fase de grupos (grupos, 2 grupos); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2014/15: Primeira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2015/16: Primeira fase (grupos, 2 grupos); Fase final (liga)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 41 edições
+- RSSSF: 53 edições
 
 **Observações das edições:**
 
@@ -152,6 +186,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1985/86: 46 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
 - 1986/87: 263 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
 - 1987/88: 240 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
+- 1988/89: quatro grupos regionais (a RSSSF só tem os resultados do grupo de Bagdá; dos outros, os classificados e os participantes) e uma fase nacional em Bagdá (dois grupos de turno único, semifinais, 3º lugar e final); no grupo de Bagdá, empate ia para a prorrogação e os pênaltis, e a vitória por 2 gols ou mais valia 3 pontos, a por 1 gol ou na prorrogação 2 e a nos pênaltis 1 (a tabela da RSSSF separa as vitórias e os empates: aqui eles vêm somados e os pênaltis ficam no jogo); classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
 - 1989/90: jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data
 - 1990/91: no meio da temporada, os três clubes do Ministério da Defesa (Al-Tayaran, Al-Jaish e Al-Bahri) foram dissolvidos depois da Guerra do Golfo (o Al-Tayaran voltou como Al-Quwa Al-Jawiya) e o Erbil desistiu pelas revoltas de 1991 (os 4 jogos que faltavam do primeiro turno dados 0-3); a seleção sub-19 entrou no segundo turno; os excluídos ficam no fim da classificação (RSSSF: sem posição); 210 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
 - 1991/92: a RSSSF avisa que na lista de jogos o mando nem sempre segue a ordem dos times; os jogos da lista ficam a 22 pontos de erro da tabela da RSSSF (8 clubes) e a matriz de resultados da Wikipédia, a 96: ficam os da lista; 2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
@@ -163,10 +198,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997/98: 240 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
 - 1998/99: 240 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
 - 1999/00: 447 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
+- 2000/01: a liga é a fase final ("Final Stage", 16 clubes); a fase de classificação antes dela ("Qualifying Stage", aberta a todos os clubes do país, de setembro a dezembro de 2000) fica fora, como a repescagem; 15 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
 - 2001/02: 38 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
 - 2002/03: a RSSSF põe dois jogos do Al-Zawraa no mesmo dia (21/03/2003, rodadas 28 e 29); sem outra fonte, fica assim; 14 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); sem campeão: campeonato abandonado pela guerra de 2003 (RSSSF: "abandoned"); a classificação é a tabela no momento do abandono
+- 2003/04: só a primeira fase (4 grupos) foi jogada: o campeonato foi abandonado em maio de 2004 (RSSSF: "presumably none of the missing matches was played"); Primeira fase Grupo 4 (Sul): 23 dos 24 jogos na RSSSF; classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos
+- 2004/05: primeira fase, grupo 2: os jogos dão ao Karbala 24-18 e ao Al-Sinaa 23-20 de gols, e a tabela da RSSSF, 24-19 e 23-19 (um gol sofrido que muda de clube; os dois jogos entre eles não explicam): ficam os jogos; primeira fase, grupo 2: a RSSSF dá a mesma data (03/03/2005) às rodadas 12 e 16, e o Al-Jaish e o Babil ficam com dois jogos no dia; sem outra fonte, fica assim; primeira fase, grupo 3: o Al-Ramadi aparece como mandante nos dois jogos contra Al-Karkh, Al-Naft e Al-Kahrabaa (jogos em campo neutro, em Bagdá: "[at Zawraa]", "[at Sinaa]"); fica como na RSSSF; classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+- 2005/06: a disputa do 3º lugar (Erbil x Al-Quwa Al-Jawiya) foi cancelada (o Al-Quwa Al-Jawiya foi desclassificado); classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+- 2006/07: classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+- 2007/08: o melhor 2º da fase de elite saiu de uma repescagem de três (Al-Quwa Al-Jawiya, Al-Najaf e Karbala), com um jogo de desempate (Al-Quwa Al-Jawiya 1-1 Al-Najaf, 8-7 nos pênaltis), jogado no mesmo dia, logo depois do jogo da 3ª rodada entre os dois (RSSSF: "extra time match round 3"); classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+- 2008/09: classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+- 2009/10: a rodada de acesso de dezembro de 2009 (seis clubes por duas vagas) fica fora, como a repescagem; na primeira fase, clubes que saíram nas rodadas 12 e 13 voltaram depois (RSSSF); classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+- 2010/11: grupo norte: o Erbil aparece como mandante nos dois jogos contra o Al-Jaish (5-0 em 10/12/2010 e 3-0 em 29/03/2011), sem o jogo na casa do Al-Jaish; fica como na RSSSF. Samarra x Zakho (o returno) não está na RSSSF; grupo sul: o Diwaniya 3-2 Al-Hasanain tem os 5 autores dos gols, mas a tabela da RSSSF dá ao Hasanain 7 gols pró e ao Diwaniya 45 contra (os jogos, 9 e 47): fica o jogo; Fase de grupos Grupo Norte: 181 dos 182 jogos na RSSSF; classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
 - 2011/12: jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data
 - 2013/14: sem campeão: campeonato abandonado (RSSSF: "abandoned"); a classificação é a tabela no momento do abandono
+- 2014/15: classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+- 2015/16: o Duhok desistiu no meio da primeira fase (os dois últimos jogos dele anulados; RSSSF: sem posição); classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
 - 2016/17: 5 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
 - 2017/18: Zakho: -3 ponto(s) na tabela (RSSSF; punição ou bônus)
 - 2018/19: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
@@ -183,16 +229,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Títulos:**
 
-- Al-Zawraa: 10
+- Al-Zawraa: 14
+- Al-Quwa Al-Jawiya: 8
 - Al-Shorta: 8
-- Al-Quwa Al-Jawiya: 7
 - Al-Talaba: 5
-- Al-Rasheed: 2
+- Erbil: 4
+- Al-Rasheed: 3
 - Al-Minaa: 1
 - Salahaddin: 1
 - Al-Jaish: 1
-- Erbil: 1
-- Sem campeão: 1984/85, 2002/03, 2013/14, 2019/20, 2020
+- Duhok: 1
+- Naft Al-Wasat: 1
+- Sem campeão: 1984/85, 2002/03, 2003/04, 2013/14, 2019/20, 2020
 
 **Campeão e vice de cada edição:**
 
@@ -212,6 +260,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1985/86 | Al-Talaba | Al-Rasheed |
 | 1986/87 | Al-Rasheed | Al-Jaish |
 | 1987/88 | Al-Rasheed | Al-Jaish |
+| 1988/89 | Al-Rasheed | Al-Talaba |
 | 1989/90 | Al-Quwa Al-Jawiya | Al-Rasheed |
 | 1990/91 | Al-Zawraa | Al-Talaba |
 | 1991/92 | Al-Quwa Al-Jawiya | Al-Zawraa |
@@ -223,11 +272,22 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1997/98 | Al-Shorta | Al-Quwa Al-Jawiya |
 | 1998/99 | Al-Zawraa | Al-Talaba |
 | 1999/00 | Al-Zawraa | Al-Quwa Al-Jawiya |
+| 2000/01 | Al-Zawraa | Al-Quwa Al-Jawiya |
 | 2001/02 | Al-Talaba | Al-Quwa Al-Jawiya |
 | 2002/03 | — | — |
+| 2003/04 | — | — |
+| 2004/05 | Al-Quwa Al-Jawiya | Al-Minaa |
+| 2005/06 | Al-Zawraa | Al-Najaf |
+| 2006/07 | Erbil | Al-Quwa Al-Jawiya |
+| 2007/08 | Erbil | Al-Zawraa |
+| 2008/09 | Erbil | Al-Najaf |
+| 2009/10 | Duhok | Al-Talaba |
+| 2010/11 | Al-Zawraa | Erbil |
 | 2011/12 | Erbil | Duhok |
 | 2012/13 | Al-Shorta | Erbil |
 | 2013/14 | — | — |
+| 2014/15 | Naft Al-Wasat | Al-Quwa Al-Jawiya |
+| 2015/16 | Al-Zawraa | Naft Al-Wasat |
 | 2016/17 | Al-Quwa Al-Jawiya | Al-Naft |
 | 2017/18 | Al-Zawraa | Al-Quwa Al-Jawiya |
 | 2018/19 | Al-Shorta | Al-Quwa Al-Jawiya |
@@ -240,7 +300,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Al-Shorta | Al-Zawraa |
 | 2025/26 | Al-Quwa Al-Jawiya | Al-Shorta |
 
-**Rebaixados marcados na classificação:** 62 em 26 edições (só onde a tabela publicada marca a queda); quem mais caiu: Karbalaa (3), Al-Diwaniya (3), Al-Karkh (3), Al-Sinaa (3), Al-Hudood (3).
+**Rebaixados marcados na classificação:** 123 em 36 edições (só onde a tabela publicada marca a queda); quem mais caiu: Karbalaa (5), Al-Hudood (5), Diyala (4), Al-Samawa (4), Al-Kut (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -271,11 +331,34 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/irq-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 4)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 11)
+
+- **2000/01 · 1:** «Quwa Jawiya     1-1 Shurta          [played later]» → «Quwa Jawiya     1-1 Difaa Jawi      [played later]»: rodada 6: o Al-Shorta aparece duas vezes (Ramadi 0-2 Shurta) e o Al-Difaa Al-Jawi, nenhuma; a tabela de confrontos da RSSSF dá Quwa Jawiya 1-1 Difaa Jawi e Quwa Jawiya 1-0 Shurta (rodada 3)
+- **2004/05 · 1:** «Balad             awd Kahrabaa        [abandoned at 0-2 in 88' by security
+[Mar 21]                               guards; awarded 0-3]» → «Balad             awd Kahrabaa        [abandoned at 0-2 in 88' by security guards; awarded 0-3]
+[Mar 21]»: o fim da nota do jogo dado ("guards; awarded 0-3]") está na linha da data de baixo
+- **2005/06 · 1:** «Samawa            0-0 Nafit» → «Samawa            0-0 Nafit al-Janob»: grupo 1 (sul): o "Nafit" é o Nafit al-Janob (o Al-Naft de Bagdá não está no grupo; é o único jogo do Samawa em casa contra ele que falta)
+- **2010/11 · 1:** «Peshmerga         3-0 Bersiyr» → «Peshmerga         3-0 Al-Jaish»: "Bersiyr" não é clube da liga: é o único jogo do Peshmerga em casa que falta (contra o Al-Jaish, o único clube do grupo norte fora da rodada)
+- **2010/11 · 2:** «Diwaniya 0-1 Karbaba» → «Diwaniya 0-1 Karbala»: erro de digitação ("Karbaba")
+- **2010/11 · 3:** «Al-Najaf          2-1 Nafat Al-Janoub» → «Al-Najaf          2-1 Naft Maysan»: rodada 2: o Naft Al-Basra joga também em Hasanain; é o jogo do Naft Maysan em Najaf
+- **2010/11 · 4:** «Al-Talaba         2-2 Naft Al-Janoub» → «Al-Talaba         2-2 Naft Maysan»: rodada 4: o Naft Al-Basra joga também em Najaf; é o jogo do Naft Maysan no Talaba
+- **2010/11 · 5:** «Naft Al-Janoub    1-1 Al-Zawraa» → «Naft Maysan       1-1 Al-Zawraa»: rodada 5: o Naft Al-Basra joga também em Karbala; é o jogo do Naft Maysan contra o Zawraa
+- **2010/11 · 6:** «Al-Masafi         0-0 Naft Al-Janoub» → «Naft Al-Janoub    0-0 Al-Masafi»: o Masafi recebe o Naft Al-Basra duas vezes (1-3 na rodada 6, 0-0 no returno) e o Naft Al-Basra não o recebe: o 0-0 do returno é o jogo em Basra (o returno espelha o turno)
+- **2010/11 · 8:** «Mosul             1-2 Duhok
+Ahmed Manajid» → «Duhok             2-1 Mosul
+Ahmed Manajid»: 13/02/2011: o Mosul recebe o Duhok duas vezes (1-2 em fevereiro e em junho) e o Duhok não o recebe; os autores de fevereiro vêm com os do Duhok primeiro ("Ahmed Manajid 45 pen, Nadim Karim 88; Rakan Abdul-Qadir 42"): o jogo é Duhok 2-1 Mosul
+- **2010/11 · 7:** «Al-Hindiya        4-2 Al-Quwa Al-Jawiya» → «Al-Hindiya        2-4 Al-Quwa Al-Jawiya»: placar invertido: os autores são 2 do Hindiya e 4 do Quwa Jawiya ("Raad Mohammed 32, Haidar Malik 93; Razzaq Farhan 34, Ali Abdul-Jabar 68, Amjad Radhi 88, 91"), e 2-4 fecha a tabela da RSSSF dos dois
+
+### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 9)
 
 - **1977/78:** a RSSSF põe dois jogos do Salahaddin no mesmo dia (25/10/1977, rodada 4); sem outra fonte, fica assim
 - **1991/92:** a RSSSF avisa que na lista de jogos o mando nem sempre segue a ordem dos times; os jogos da lista ficam a 22 pontos de erro da tabela da RSSSF (8 clubes) e a matriz de resultados da Wikipédia, a 96: ficam os da lista
 - **1993/94:** a tabela da RSSSF junta o Babil e a seleção sub-19 numa linha só ("Babil/Iraq U-19"); os jogos separam os dois
+- **2004/05:** primeira fase, grupo 2: os jogos dão ao Karbala 24-18 e ao Al-Sinaa 23-20 de gols, e a tabela da RSSSF, 24-19 e 23-19 (um gol sofrido que muda de clube; os dois jogos entre eles não explicam): ficam os jogos
+- **2004/05/datas:** primeira fase, grupo 2: a RSSSF dá a mesma data (03/03/2005) às rodadas 12 e 16, e o Al-Jaish e o Babil ficam com dois jogos no dia; sem outra fonte, fica assim
+- **2004/05/mando:** primeira fase, grupo 3: o Al-Ramadi aparece como mandante nos dois jogos contra Al-Karkh, Al-Naft e Al-Kahrabaa (jogos em campo neutro, em Bagdá: "[at Zawraa]", "[at Sinaa]"); fica como na RSSSF
+- **2010/11/mando:** grupo norte: o Erbil aparece como mandante nos dois jogos contra o Al-Jaish (5-0 em 10/12/2010 e 3-0 em 29/03/2011), sem o jogo na casa do Al-Jaish; fica como na RSSSF. Samarra x Zakho (o returno) não está na RSSSF
+- **2010/11:** grupo sul: o Diwaniya 3-2 Al-Hasanain tem os 5 autores dos gols, mas a tabela da RSSSF dá ao Hasanain 7 gols pró e ao Diwaniya 45 contra (os jogos, 9 e 47): fica o jogo
 - **2002/03:** a RSSSF põe dois jogos do Al-Zawraa no mesmo dia (21/03/2003, rodadas 28 e 29); sem outra fonte, fica assim
 
 ### Identidade dos clubes
@@ -305,13 +388,20 @@ lista de campeões da RSSSF (rsssf/iraqchamp.html, "Some notes on team names"):
   Naft Maysan (2003) ≠ Maysan; Babil (1960) ≠ Al-Hilla (1953); Al-Muwasalat (a fusão de 1974/75 do Al-Minaa com o
   Al-Bareed, desfeita em 1975, com artigo próprio) ≠ Al-Minaa; Salahaddin (Tikrit, 1975) ≠ o Salah-Al-Deen do exército
   de 1973; Al-Difaa Al-Jawi ≠ Al-Quwa Al-Jawiya;
+- parte 2 (temporadas em fases): Al-Difaa Al-Jawi = Al-Estiqlal ("in the last two seasons in the league the name of the
+  club was changed, and it played in the league under the name Al-Estiqlal"); Al-Etisalat = Al-Bareed ("was called
+  Al-Bareed before season 2009/10"; o Al-Bareed de 1974/75 entrou na fusão do Al-Muwasalat, que fica à parte); Pires =
+  Dasinia (RSSSF 2004/05: "Pires changed name to Dasinia"); Masafi Al-Wasat = Al-Masafi = "Masafi Baghdad" da RSSSF
+  ("also known as Al-Masafi Sports Club"); 1988/89, pelos links do artigo da temporada na Wikipédia: Al-Nasr = Al-Ramadi
+  ("[[Ramadi FC|Al-Nasr]]") e Al-Hurriya = Al-Amarah ("[[Al-Amara SC|Al-Hurriya]]"); separados: Sirwan ≠ Sirwan Al-Jadid
+  (RSSSF 2009/10: "new foundation of Sirwan"), Masafi Al-Janoob (Basra, 2005) ≠ Masafi Al-Wasat;
 - 1993/94: a linha "Babil/Iraq U-19" da tabela de confrontos: os jogos marcados com "*" são da seleção sub-19 do Iraque
   (que ocupava a vaga) e os outros, do Babil (fontes.py).
 ```
 
 ## 8. O que não deu para coletar
 
-- **Fora do pacote:** a liga de Bagdá (1948 a 1973) e a liga dos institutos de 1973/74, a copa, a supercopa, o Umm Al-Maarik e os torneios, a 2ª divisão, as ligas do Curdistão e a repescagem.
+- **Fora do pacote:** a liga de Bagdá (1948 a 1973) e a liga dos institutos de 1973/74, a copa, a supercopa, o Umm Al-Maarik e os torneios, a 2ª divisão, as ligas do Curdistão, a repescagem, a fase de classificação de 2000/01 e a rodada de acesso de dezembro de 2009.
 - **Edições sem jogos:** 0 ().
 - **Edições sem jogos** (0): nenhuma.
 - **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s, 2010s, 2020s.
@@ -320,7 +410,8 @@ lista de campeões da RSSSF (rsssf/iraqchamp.html, "Some notes on team names"):
 
 ## 9. Pendências e próximos passos
 
-- Parte 1 (as 41 temporadas de tabela única) pronta; a parte 2 (as 12 em fases: 1988/89, 2000/01, 2003/04 a 2010/11, 2014/15 e 2015/16) fica para depois, no mesmo pacote.
+- Temporadas em fases (parte 2): 1988/89 sem os resultados de três dos quatro grupos regionais (só o de Bagdá; os outros 12 clubes estão na classificação sem números); 2003/04 abandonada na primeira fase; jogos que faltam na RSSSF (2003/04, 2010/11 Samarra x Zakho); pares com o mesmo mando nos dois jogos (23, como na RSSSF: campo neutro ou erro da lista, sem fonte para decidir).
+- Diferenças de gols entre os jogos e a tabela da RSSSF que nenhuma fonte resolve: 2004/05 (Karbala e Al-Sinaa, 1 gol) e 2010/11 (Diwaniya 3-2 Al-Hasanain, com os autores, contra a tabela).
 - Muitos jogos sem data (os que só a tabela de confrontos da RSSSF tem, de 1980/81 a 1999/00; os da matriz da Wikipédia em 1979/80, 1989/90 e 2011/12); 1974/75 sem as datas na RSSSF. Fonte que resolveria: o arquivo da IFA ou o kooora.com.
 - 1991/92: os jogos da lista da RSSSF não fecham a tabela dela (22 pontos de erro em 8 clubes; a própria RSSSF avisa que o mando nem sempre segue a ordem); 1992/93: cinco clubes saíram depois da rodada 46 e os que entraram ficaram com a campanha deles (sem linha na classificação para os que saíram).
 - Autores dos gols só nos jogos da RSSSF que os têm (poucos); sem cartões e estádio.
@@ -340,6 +431,7 @@ Código em `coleta/irq-1/`:
 | `fontes.py` | Jogos e tabelas de cada fonte da liga iraquiana, já com o nome de exibição dos clubes (clubes_irq.py). A temporada é a |
 | `importar.py` | Monta o pacote do Campeonato Iraquiano (irq-1) em data/coleta/irq-1/pacote/. |
 | `ler_rsssf.py` | Lê as páginas da RSSSF da liga iraquiana (data/coleta/irq-1/rsssf/iraqNN.html até 2009 e iraqNNNN.html de 2010 em |
+| `parte2.py` | Parte 2 do irq-1: as temporadas em fases (grupos regionais, fases seguintes e mata-mata), pela página da RSSSF. |
 | `relatorio.py` | Escreve o relatório da coleta (docs/coleta/irq-1.md) a partir do pacote e de data/coleta/irq-1/conferencia_detalhe.json. |
 | `wiki.py` | Tabela final e matriz de resultados dos artigos de temporada da Wikipédia em inglês |
 

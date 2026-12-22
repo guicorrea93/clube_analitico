@@ -190,8 +190,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "que resolveria: o site da CSL (csl-china.com), o sina.com.cn ou o FBref.",
     ],
     "irq-1": [
-        "Parte 1 (as 41 temporadas de tabela única) pronta; a parte 2 (as 12 em fases: 1988/89, 2000/01, 2003/04 a 2010/11, "
-        "2014/15 e 2015/16) fica para depois, no mesmo pacote.",
+        "Temporadas em fases (parte 2): 1988/89 sem os resultados de três dos quatro grupos regionais (só o de Bagdá; os "
+        "outros 12 clubes estão na classificação sem números); 2003/04 abandonada na primeira fase; jogos que faltam na "
+        "RSSSF (2003/04, 2010/11 Samarra x Zakho); pares com o mesmo mando nos dois jogos (23, como na RSSSF: campo neutro "
+        "ou erro da lista, sem fonte para decidir).",
+        "Diferenças de gols entre os jogos e a tabela da RSSSF que nenhuma fonte resolve: 2004/05 (Karbala e Al-Sinaa, 1 "
+        "gol) e 2010/11 (Diwaniya 3-2 Al-Hasanain, com os autores, contra a tabela).",
         "Muitos jogos sem data (os que só a tabela de confrontos da RSSSF tem, de 1980/81 a 1999/00; os da matriz da "
         "Wikipédia em 1979/80, 1989/90 e 2011/12); 1974/75 sem as datas na RSSSF. Fonte que resolveria: o arquivo da IFA "
         "ou o kooora.com.",

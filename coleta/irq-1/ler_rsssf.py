@@ -41,6 +41,9 @@ TABELA_SEM_POS = re.compile(rf"^\s{{2,}}({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d
 FORA_DA_LIGA = re.compile(r"(?i)\bcups?\b|super ?cup|muthabara|umm al-?ma.?arik|perseverance|al-rasheed tournament|"
                           r"armed forces league|first division|premier division|second division|kurdistan|"
                           r"promotion|relegation playoff|club competitions|awards|tournament 19|friendl")
+# "Haidar Sabah 27 pen", "Ali Jawad 4 pen, 32 pen, Hussam Kadhim 47; Mohammed Daiej 22", "Mubarak Matrud (o.g.) 65":
+# a linha dos autores sem colchetes (2010/11)
+AUTORES_SOLTOS = re.compile(r"^[A-Z][A-Za-z'. -]+(?:\s*\(o\.?g\.?\))?\s+\d{1,3}\b[\w\s,;.()'+-]*$")
 SEM_DATA = re.compile(r"^\[\s*(\?|date\s*\?|date unknown)\s*\]", flags=re.I)
 NAO_TITULO = re.compile(r"\s(bye|bt\.?|lt\.?|drw|w/o|o/w|ppd|abd|awd|n/p|\?\?\?)(\s|$)")
 CELULA = re.compile(r"^(xxx|---|n/p|\?-\?|-|\d+-\d+\*?|\d+-\d+\(?\w*\)?)$")
@@ -49,7 +52,8 @@ CELULA = re.compile(r"^(xxx|---|n/p|\?-\?|-|\d+-\d+\*?|\d+-\d+\(?\w*\)?)$")
 ARQUIVO: dict[str, str] = {f"{a - 1}/{a % 100:02d}": f"iraq{a % 100:02d}.html" for a in range(1975, 2010)}
 ARQUIVO.update({f"{a - 1}/{a % 100:02d}": f"iraq{a}.html" for a in range(2010, 2027)})
 ARQUIVO["2020"] = "iraq2020.html"   # a temporada curta de 2020 (janeiro a junho), na página de 2019/20
-JANELA: dict[str, int] = {}   # primeiro mês do primeiro ano, quando não é agosto
+# primeiro mês do primeiro ano, quando não é agosto (as temporadas que acabam em agosto ou setembro)
+JANELA: dict[str, int] = {"2007/08": 9, "2009/10": 10, "2010/11": 9}
 
 
 def anos(tp: str) -> tuple[int, int]:
@@ -124,7 +128,7 @@ def _cruzada(linhas: list[str], i: int) -> tuple[list[dict], int]:
     termina. As colunas têm largura fixa (a posição de cada código); casa em branco é jogo sem resultado conhecido e,
     nos anos de turno único, só a metade de cima vem preenchida. Marcas: "3a0" (jogo dado, 1999/00) e "2*1" (jogo da
     seleção sub-19 do Iraque, que ocupava a vaga antes do Babil, 1993/94)."""
-    cab = linhas[i]
+    cab = re.split(r"\s{2,}(?=[a-z])", linhas[i].rstrip())[0]   # 1988/89: a coluna "penalty shoot-outs" no fim
     pos = [m.start() for m in re.finditer(r"\S+", cab)]
     if len(pos) < 4:
         return [], i + 1
@@ -152,16 +156,20 @@ def _cruzada(linhas: list[str], i: int) -> tuple[list[dict], int]:
     return jogos, k
 
 
-def pagina(tp: str) -> dict:
-    linhas = texto(tp).split("\n")
+def pagina(tp: str, trecho: list[str] | None = None) -> dict:
+    """Tabelas, jogos e tabelas de confrontos da página. Com trecho (as linhas de uma fase; parte2.py), lê só elas, sem
+    o corte das outras competições."""
+    linhas = texto(tp).split("\n") if trecho is None else trecho
     tabelas, jogos, cruzadas = [], [], []
     secao, data, fora, viu_liga, bloco = "", None, False, False, ""
     # a página de 2019/20 tem duas ligas: "Iraqi Premier League 2019/20" e "Iraqi Premier League 2020"
-    so = {"2019/20": r"Iraqi Premier League 2019/20", "2020": r"Iraqi Premier League 2020\s*$"}.get(tp)
+    so = {"2019/20": r"Iraqi Premier League 2019/20", "2020": r"Iraqi Premier League 2020\s*$"}.get(tp) if trecho is None else None
     if so:
         ini = [k for k, l in enumerate(linhas) if re.match(so, l.strip())][-1]
         linhas = linhas[ini:]
-    if tp == "1974/75":   # o começo da página é a história das mudanças de 1974; a liga vai até o "Armed Forces League"
+    if tp == "2000/01" and trecho is None:   # a liga é a "Final Stage" (16 clubes); a "Qualifying Stage" fica fora
+        linhas = linhas[[k for k, l in enumerate(linhas) if l.strip() == "Final Stage"][-1]:]
+    if tp == "1974/75" and trecho is None:   # o começo da página é a história das mudanças de 1974; a liga vai até o "Armed Forces League"
         ini = [k for k, l in enumerate(linhas) if l.strip() == "League 1974/75"][-1]
         fim = [k for k, l in enumerate(linhas) if l.strip() == "Armed Forces League 1974/75"][-1]
         linhas = linhas[ini:fim]
@@ -186,12 +194,15 @@ def pagina(tp: str) -> dict:
                 viu_liga = True
             i = fim
             continue
-        tsp = TABELA_SEM_POS.match(linha) if tabelas and tabelas[-1].get("_linha") == i - 1 else None
+        # o empatado sem número logo abaixo (no trecho da parte 2, também depois da linha de separação "- - -", 2007/08)
+        logo = tabelas and (tabelas[-1].get("_linha") == i - 1 or trecho is not None and
+                            tabelas[-1].get("_linha") == i - 2 and re.fullmatch(r"[\s-]*", linhas[i - 2]))
+        tsp = TABELA_SEM_POS.match(linha) if logo else None
         if tsp:
             g = [int(x) for x in tsp.groups()[1:8]]
             tabelas.append({"secao": secao, "bloco": bloco, "pos": tabelas[-1]["pos"], "nome": tsp.group(1).strip(),
                             "jogos": g[0], "v": g[1], "e": g[2], "d": g[3], "gp": g[4], "gc": g[5], "pontos": g[6],
-                            "obs": tsp.group(9).strip(), "fora": fora, "_linha": i})
+                            "obs": tsp.group(9).strip(), "fora": fora, "_linha": i, "empatado": True})
             continue
         t = TABELA.match(linha)
         if t:
@@ -247,6 +258,10 @@ def pagina(tp: str) -> dict:
                     k += 1
                     aut += " " + linhas[k].strip()
                 i = k + 1
+            elif trecho is not None and AUTORES_SOLTOS.match(prox) and not JOGO.match(linhas[k]) \
+                    and not re.match(r"(?i)^(round|group|week|final|semi|third)\b", prox):
+                # 2010/11: os autores na linha de baixo, sem colchetes ("Nome (o.g.) 65" é gol contra)
+                aut, i = "[" + re.sub(r"\s*\(o\.?g\.?\)\s*(\d+)", r" \1og", prox) + "]", k + 1
             obs = j.group(5).strip()
             awd = bool(re.search(r"(?i)\bawarded\b", aut + " " + obs))
             gm, gv = int(j.group(2)), int(j.group(3))
@@ -267,7 +282,7 @@ def pagina(tp: str) -> dict:
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab and not cab.startswith("["):
                 secao = cab
-                if FORA_DA_LIGA.search(cab) and viu_liga and cab[:1].isupper():
+                if FORA_DA_LIGA.search(cab) and viu_liga and cab[:1].isupper() and trecho is None:
                     fora = True
             continue
         if SEM_DATA.match(s):
@@ -277,13 +292,14 @@ def pagina(tp: str) -> dict:
             continue
         if (len(s) < 70 and not linha[:1].isspace() and not re.search(r"\d+\s*[-:]\s*\d+", s)
                 and not NAO_TITULO.search(s) and not re.search(r"[a-z]{3}[.;]$", s)
+                and not (trecho is not None and AUTORES_SOLTOS.match(s) and not re.match(r"(?i)^(round|group|week)\b", s))
                 and not s.startswith(("NB", "(", "*", "-", "=")) and (s[:1].isupper() or s[:1].isdigit())):
             secao = s
             if re.match(r"(?i)^(round|week|matchday|semi|quarter|final\b|first leg|second leg|playoff)", s):
                 data = None
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|halfway|table at)", s):
                 bloco = s
-            if FORA_DA_LIGA.search(s) and viu_liga:
+            if FORA_DA_LIGA.search(s) and viu_liga and trecho is None:
                 fora = True
     return {"tabelas": tabelas, "jogos": jogos, "cruzadas": cruzadas}
 
