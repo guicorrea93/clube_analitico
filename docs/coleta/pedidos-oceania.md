@@ -784,3 +784,21 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
 7. **Onde a revisão deve olhar primeiro:** se o Champ of Champs (2000-2008) deve entrar nesta copa (a RSSSF o lista como
    copa de 2000 a 2003); 2005 (o W.O. contraditório e a final desconhecida).
 8. **Próxima competição:** a copa da Samoa Americana (`asa-copa`), 10ª da fase 2 pelo ranking, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — asa-copa — 22/12/2026
+
+1. **O que foi feito:** FFAS President's Cup (`asa-copa`), a copa em mata-mata da federação da Samoa Americana: 4 edições
+   (2010, 2012, 2013, 2014), 17 jogos, 16 clubes (todos da asa-1). 2010 completa (RSSSF); 2012 e 2013 só a final (RSSSF);
+   2014 só a final, pelo site da federação (ffas.as). As quatro finais batem com a Wikipédia.
+2. **Commit:** o deste recado ("Coleta Oceania: President's Cup da Samoa Americana (asa-copa)").
+3. **Teste de carga:** `asa-copa: 4 edições, 17 jogos, 0 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:** carregar `asa-copa` (tipo "copa", país `ASA`, menu "Samoa Americana · President's
+   Cup"); a final de 2014 sem data (fonte FFAS).
+5. **Decisões:** as do escopo de 22/12. Novas, do agente: "Lion Heart A" (2012) = Lion Heart; a final de 2014 vem da FFAS
+   porque a página da RSSSF de 2014 não tem a copa (o "Utulei Youth 2-1 Lion Heart" dela é um "Cup Match" da liga). Nada
+   esperando o Guilherme.
+6. **O que não deu para coletar:** os grupos e as semifinais de 2012, 2013 e 2014; a data da final de 2014; autores dos gols
+   (só 2012 e 2014), cartões e público.
+7. **Onde a revisão deve olhar primeiro:** a data da final de 2014 (a FFAS diz "sábado, 28/11"; o sábado foi 29/11); se a
+   lista de campeões da RSSSF confundiu a final de 2014 com o "Cup Match" da liga do mesmo placar.
+8. **Próxima competição:** a copa de Tonga (`tga-copa`), 11ª e última da fase 2 pelo ranking, com pesquisa e escopo antes.

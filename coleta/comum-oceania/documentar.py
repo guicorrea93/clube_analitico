@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa", "tah-copa": "copa", "cok-copa": "cok", "sam-copa": "sam"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa", "tah-copa": "copa", "cok-copa": "cok", "sam-copa": "sam", "asa-copa": "asa"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -196,6 +196,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "para a fase 4.",
         "Quase só finais (1998, 2002 e 2014 só o campeão); 2005 e 2009/10 com mais jogos (2009/10: grupos, semifinais e "
         "final; a Plate e a Bowl de consolação fora). Clubes da sam-1 e 2 novos (Mynas Aele, EFKS Sinamoga).",
+    ],
+    "asa-copa": [
+        "A FFAS President's Cup: 2010 (completa), 2012 e 2013 (só a final, RSSSF) e 2014 (só a final, pelo site da FFAS; "
+        "sem data). Não houve em 2011 nem depois de 2014. Clubes = os da asa-1.",
     ],
 }
 

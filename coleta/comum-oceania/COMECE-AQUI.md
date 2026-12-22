@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (copa de Samoa, `sam-copa`).
+Última atualização: 22/12/2026 (President's Cup da Samoa Americana, `asa-copa`).
 
 ## 1. Escopo e regras
 
@@ -48,7 +48,8 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `ncl-copa` Coupe de Calédonie (copa) | 71 (1954–2026, sem 1955 e 2024; 2021 sem campeão) | 549 | 112 (57 só da copa) | 426942c3 | não |
 | `tah-copa` Coupe de Polynésie (copa) | 82 (1938–2026, sem 1993; 2020 sem campeão) | 612 | 71 (38 só da copa) | e4c545a8 | não |
 | `cok-copa` Cook Islands Cup (copa) | 45 (1950, 1978–1985, 1991–2026) | 104 | 8 (os da cok-1) | 960778f4 | não |
-| `sam-copa` Copa de Samoa (copa) | 9 (1997–1999, 2002, 2005, 2009/10–2014) | 58 | 22 (2 só da copa) | "Copa de Samoa (sam-copa)" | não |
+| `sam-copa` Copa de Samoa (copa) | 9 (1997–1999, 2002, 2005, 2009/10–2014) | 58 | 22 (2 só da copa) | ff23b43e | não |
+| `asa-copa` President's Cup (copa) | 4 (2010, 2012–2014) | 17 | 16 (os da asa-1) | "FFAS President's Cup (asa-copa)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -90,9 +91,9 @@ Kiribati para o fim e passar às copas):
 | 6 | Vanuatu | não há copa nacional (decisão de 16/12; ver "Vanuatu: sem copa") | — | pulada |
 | 7 | Papua-Nova Guiné | não há copa nacional de clubes (decisão de 16/12; ver "Papua-Nova Guiné: sem copa") | — | pulada |
 | 8 | Ilhas Cook | Cook Islands Cup (1950-2026) | `cok-copa` | pronta em 16/12 (960778f4) |
-| 9 | Samoa | Cup / FA Cup / National Cup / Samoa Cup (9 edições, 1997-2014) | `sam-copa` | pronta em 22/12 |
-| 10 | Samoa Americana | a copa nacional, se houver | `asa-copa` | **próxima** (pesquisa e escopo antes) |
-| 11 | Tonga | a copa nacional, se houver | `tga-copa` | pesquisa e escopo antes |
+| 9 | Samoa | Cup / FA Cup / National Cup / Samoa Cup (9 edições, 1997-2014) | `sam-copa` | pronta em 22/12 (ff23b43e) |
+| 10 | Samoa Americana | FFAS President's Cup (2010, 2012-2014) | `asa-copa` | pronta em 22/12 |
+| 11 | Tonga | a copa nacional, se houver | `tga-copa` | **próxima** (pesquisa e escopo antes) |
 
 ### Estado de cada competição
 
@@ -188,8 +189,10 @@ Kiribati para o fim e passar às copas):
    edições, 104 jogos, os clubes da cok-1; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`.
    No GitHub (960778f4).
 25. **Samoa (`sam-copa`): pronta em 22/12** (escopo aprovado; decisões abaixo, em "Samoa: escopo da copa"); 9 edições,
-   58 jogos; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Próxima: a copa da Samoa Americana
-   (`asa-copa`)**, com pesquisa e escopo antes.
+   58 jogos; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. No GitHub (ff23b43e).
+26. **Samoa Americana (`asa-copa`): pronta em 22/12** (escopo aprovado; ver "Samoa Americana: escopo da copa"); 4 edições,
+   17 jogos; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Próxima: a copa de Tonga
+   (`tga-copa`)**, com pesquisa e escopo antes.
 
 ### Decisões do Guilherme (23/11)
 
@@ -341,6 +344,15 @@ Kiribati para o fim e passar às copas):
   (Marist nas Ilhas Salomão, Satellite FC na Costa do Marfim). Nomes das edições pelo título da página ("1977/78", não
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
+
+### Samoa Americana: escopo da copa (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
+
+- `asa-copa` = a FFAS President's Cup ("premier knockout tournament", Wikipédia): 2010 (mata-mata de 15 clubes, completo),
+  2012 e 2013 (só a final, RSSSF), 2014 (só a final, pelo site da FFAS, archives-557; sem data: a FFAS diz "sábado, 28/11",
+  o sábado foi 29/11). Não houve em 2011 nem depois de 2014. O "Utulei Youth 2-1 Lion Heart" da página de 2014 da RSSSF é
+  um "Cup Match" da liga.
+- Fora: o "Shield" / "National Cup" (troféu de desafio dentro da liga, já na asa-1), as Samoa Cups de 2002 e 2004 (convites
+  das duas Samoas) e a President's Cup feminina. Código: tudo em `coleta/asa-copa/importar.py`.
 
 ### Samoa: escopo da copa (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
 

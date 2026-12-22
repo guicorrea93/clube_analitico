@@ -1,0 +1,18 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+2010-0001,2010,1ª fase,,,2010-10-11,,FC SKBC,Ilaoa & To'omata,6,1,,,,,,,RSSSF,rsssf:amsamoa2010:200,,
+2010-0002,2010,1ª fase,,,2010-10-11,,Utulei Youth,Kiwi Soccers,2,3,,,,,,,RSSSF,rsssf:amsamoa2010:201,,
+2010-0003,2010,1ª fase,,,2010-10-11,,Fagasa Youth,Vailoatai Youth,1,4,,,,,,,RSSSF,rsssf:amsamoa2010:202,,
+2010-0004,2010,1ª fase,,,2010-10-11,,Pago Youth,Lion Heart,0,0,3,5,,,,,RSSSF,rsssf:amsamoa2010:203,,depois da prorrogação
+2010-0005,2010,1ª fase,,,2010-10-11,,Lauli'i,Black Roses,1,6,,,,,,,RSSSF,rsssf:amsamoa2010:204,,
+2010-0006,2010,1ª fase,,,2010-10-11,,Tafuna Jets,PanSa,1,2,,,,,,,RSSSF,rsssf:amsamoa2010:205,,
+2010-0007,2010,1ª fase,,,2010-10-11,,Tafuna Jets B,Green Bay,2,7,,,,,,,RSSSF,rsssf:amsamoa2010:206,,
+2010-0008,2010,Quartas de final,,,2010-10-30,,Pago Youth B,Lion Heart,0,3,,,awd,Kananafou,,,RSSSF,rsssf:amsamoa2010:210,,W.O.: o Pago Youth B não compareceu; placar dado 0-3
+2010-0009,2010,Quartas de final,,,2010-10-30,,Green Bay,PanSa,1,4,,,,Kananafou,,,RSSSF,rsssf:amsamoa2010:211,,
+2010-0010,2010,Quartas de final,,,2010-10-30,,Kiwi Soccers,Vailoatai Youth,2,18,,,,Kananafou,,,RSSSF,rsssf:amsamoa2010:212,,
+2010-0011,2010,Quartas de final,,,2010-10-30,,FC SKBC,Black Roses,2,3,,,,Kananafou,,,RSSSF,rsssf:amsamoa2010:213,,
+2010-0012,2010,Semifinal,,,2010-11-11,,Lion Heart,Black Roses,3,0,,,,Kananafou,,,RSSSF,rsssf:amsamoa2010:216,,
+2010-0013,2010,Semifinal,,,2010-11-11,,Vailoatai Youth,PanSa,3,1,,,,Kananafou,,,RSSSF,rsssf:amsamoa2010:217,,
+2010-0014,2010,Final,,,2010-12-07,,Lion Heart,Vailoatai Youth,2,3,,,,Kananafou,,,RSSSF,rsssf:amsamoa2010:220,,depois da prorrogação
+2012-0001,2012,Final,,,2012-12-08,,Taputimu Youth,Lion Heart,1,0,,,,,,,RSSSF,rsssf:amsamoa2012:134,Fred Pepa Meredith 54pen,
+2013-0001,2013,Final,,,2013-12-14,,FC SKBC,Taputimu Youth,3,2,,,,,,,RSSSF,rsssf:amsamoa2013:104,,
+2014-0001,2014,Final,,,,,Utulei Youth,Lion Heart,2,1,,,,Pago Park,Pago Pago,,FFAS (ffas.as),ffas.as/archives-557,Utulei Youth: Samuelu e um gol contra; Lion Heart: Kome,"final pelo site da federação (ffas.as, archives-557); a FFAS dá ""sábado, 28/11"", mas o sábado foi 29/11: a data fica vazia; o Lion Heart foi direto à final pelo sorteio (o melhor dos 3 grupos)"

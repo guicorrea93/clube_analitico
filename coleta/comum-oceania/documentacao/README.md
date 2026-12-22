@@ -23,7 +23,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Coupe de Calédonie | 71 (1954–2026) | 0 | 549 | 0 | 0 | 112 | 0 / 0 | sim | 426942c3 | 0 | [ncl-copa](ncl-copa.md) |
 | Coupe de Polynésie | 82 (1938–2026) | 19 | 612 | 0 | 0 | 71 | 0 / 0 | sim | e4c545a8 | 0 | [tah-copa](tah-copa.md) |
 | Cook Islands Cup | 45 (1950–2026) | 17 | 104 | 0 | 0 | 8 | 0 / 0 | não | 960778f4 | 0 | [cok-copa](cok-copa.md) |
-| Copa de Samoa | 9 (1997–2014) | 3 | 58 | 0 | 0 | 22 | 0 / 0 | não | — | 0 | [sam-copa](sam-copa.md) |
+| Copa de Samoa | 9 (1997–2014) | 3 | 58 | 0 | 0 | 22 | 0 / 0 | não | ff23b43e | 0 | [sam-copa](sam-copa.md) |
+| FFAS President's Cup | 4 (2010–2014) | 0 | 17 | 0 | 0 | 16 | 0 / 0 | não | — | 0 | [asa-copa](asa-copa.md) |
 
 ## Pendências de todas as competições
 
@@ -104,6 +105,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **cok-copa:** 2025: a Wikipédia dá outra 1ª fase e uma semifinal diferente; vale a RSSSF. Clubes = os da cok-1 (o Arorangi B de 1998/99 é o Puaikura B).
 - **sam-copa:** As copas de clubes em mata-mata da federação (Samoa nunca teve uma contínua): Cup 1997-1999, FA Cup 2002, National Cup 2005 (sem campeão conhecido) e Samoa Cup 2009/10, 2010/11, 2012/13 e 2014; o Champ of Champs (2000-2008) fica para a fase 4.
 - **sam-copa:** Quase só finais (1998, 2002 e 2014 só o campeão); 2005 e 2009/10 com mais jogos (2009/10: grupos, semifinais e final; a Plate e a Bowl de consolação fora). Clubes da sam-1 e 2 novos (Mynas Aele, EFKS Sinamoga).
+- **asa-copa:** A FFAS President's Cup: 2010 (completa), 2012 e 2013 (só a final, RSSSF) e 2014 (só a final, pelo site da FFAS; sem data). Não houve em 2011 nem depois de 2014. Clubes = os da asa-1.
 
 ## Próximas competições
 
