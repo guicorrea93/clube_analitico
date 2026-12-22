@@ -298,6 +298,12 @@ MANUAL: dict[str, str | None] = {
     'Tie-Breaker: Hapoel Petah Tikva won Beitar Jerusalem 1–0 at home, drew 0–0 away':
         'desempate: confronto direto com o Beitar Jerusalem (1-0 em casa e 0-0 fora)',
     'Two points deducted for violating budget rules': '2 pontos a menos por violar as regras de orçamento',
+    # Eslovênia (svn-1)
+    'Olimpija have been deducted two points for missing a game in the Slovenian Second League':
+        '2 pontos a menos por faltar a um jogo na 2ª divisão eslovena',
+    'Head-to-head goal difference: Maribor +1, Olimpija −1': 'à frente pelo saldo no confronto direto: Maribor +1, Olimpija -1',
+    'Ranked on head-to-head points: Mura 9, Domžale 3': 'à frente pelos pontos no confronto direto: Mura 9, Domžale 3',
+    'Ranked on head-to-head points: Mura 9, Radomlje 3': 'à frente pelos pontos no confronto direto: Mura 9, Radomlje 3',
     # Suécia (swe-1)
     'Malmö FF were excluded from Allsvenskan after thirteen rounds for breaking the amateur rules by paying their players. '
     'Their thirteen match results are not included in the table of the other teams':

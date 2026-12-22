@@ -33,6 +33,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Ucraniano | 35 (1992–2025/26) | 7944 | 0 | 0 | 50 | 84 / 4 | 0 | [ukr-1](ukr-1.md) |
 | Campeonato Azerbaijano | 33 (1992–2025/26) | 5937 | 0 | 0 | 55 | 69 / 30 | 0 | [aze-1](aze-1.md) |
 | Campeonato Israelense | 74 (1949/50–2025/26) | 16314 | 301 | 5 | 51 | 170 / 54 | 0 | [isr-1](isr-1.md) |
+| Campeonato Esloveno | 35 (1991/92–2025/26) | 6860 | 0 | 0 | 47 | 71 / 5 | 0 | [svn-1](svn-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -146,6 +147,9 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **isr-1:** Temporadas da matriz (1961/62 a 1980/81) com diferenças pequenas entre os jogos e as tabelas: ficam os números publicados na classificação. 2011/12 e 2013/14: um ou dois jogos que nem o ogol nem a matriz dão como as tabelas.
 - **isr-1:** 1949/50: o jogo Hapoel Petah Tikva 2-3 Beitar Tel Aviv foi anulado (nota da Wikipédia), mas está na matriz.
 - **isr-1:** Fora do escopo (decisão do Guilherme, 16/12/2026): a Liga da Palestina (1931/32 a 1946/47, no Mandato Britânico), as barragens com a 2ª divisão e 2026/27.
+- **svn-1:** Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas das temporadas, fonte possível para depois). Sem datas nos jogos de 1995/96 e de metade de 1996/97 (o ogol não as tem) e nos grupos finais de 2004/05 (só a matriz).
+- **svn-1:** 1993/94: o Svoboda Ljubljana não está em 1994/95, sem o motivo nas fontes (fica como rebaixado).
+- **svn-1:** Fora do escopo (decisão do Guilherme, 22/12/2026): a liga da república da Eslovênia na Iugoslávia (1920 a 1991), as barragens com a 2ª divisão e 2026/27.
 
 ## Com o agente de revisão
 
@@ -218,6 +222,9 @@ Decisões da coleta que a revisão confere.
 - **isr-1:** 2024/25: o ogol repete o jogo da 17ª rodada na 4ª; a 4ª (Beitar 3-2 Maccabi Haifa, 22/10/2024) pela RSSSF.
 - **isr-1:** Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: Hakoah Amidar Ramat Gan, Hapoel Ramat Gan Givatayim, F.C. Ashdod (desde 1999) separado do Maccabi Ironi Ashdod (fundiu-se nele).
 - **isr-1:** Pontos 2-1-0 até 1981/82, 3-1-0 desde 1982/83; artilheiros pela RSSSF (isratops.html).
+- **svn-1:** Base: o ogol, conferido com a matriz da Wikipédia (com a trava do isr-1). A matriz de 2025/26 usa "match1_" e "match2_" no mesmo quadro (dois quadros na leitura); a de 1998/99 a 2003/04 lia "1962–2004" (nome de artigo) como placar (filtro de placar impossível).
+- **svn-1:** 2002/03: o Korotan Prevalje excluído, só os jogos até a 11ª rodada valem (os outros n/p). 2004/05: o ogol chama o NK Ljubljana de "IB 1975 Ljubljana" e o Olimpija antigo de "NK Bežigrad"; Olimpija, Mura e Ljubljana dissolvidos no meio da temporada (não caiu).
+- **svn-1:** Identidade 1 (22/12/2026): Olimpija antigo (1945) e novo separados; NK Mura, ND Mura 05 e NŠ Mura separados; Maribor com o Branik; "ND Gorica" (já há um Gorica croata no banco).
 
 ## Próximas ligas
 

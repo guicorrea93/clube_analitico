@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1", "isr-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1", "isr-1", "svn-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -263,6 +263,14 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 16/12/2026): o torneio de guerra de 1942/43, as fases regionais de 1921/22 a "
         "1931/32, os play-offs pela vaga europeia e as barragens com a 2ª divisão, e 2026/27.",
     ],
+    "svn-1": [
+        "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas das "
+        "temporadas, fonte possível para depois). Sem datas nos jogos de 1995/96 e de metade de 1996/97 (o ogol não as tem) "
+        "e nos grupos finais de 2004/05 (só a matriz).",
+        "1993/94: o Svoboda Ljubljana não está em 1994/95, sem o motivo nas fontes (fica como rebaixado).",
+        "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga da república da Eslovênia na Iugoslávia (1920 a 1991), as "
+        "barragens com a 2ª divisão e 2026/27.",
+    ],
     "isr-1": [
         "Sem datas de 1949/50 a 1984/85 (o ogol não tem os jogos; a base é a matriz da Wikipédia) e sem autores dos gols e "
         "cartões fora de 2020/21 (a ESPN só tem os lances nesse ano).",
@@ -468,6 +476,16 @@ REVISAO: dict[str, list[str]] = {
         "Dinamo Brașov com o código do FC Brașov e as edições com o ano seguinte.",
         "W.O. da matriz (3-0) que as tabelas contam sem os gols e derrota para os dois (1936/37, 1940/41) pelas notas da "
         "matriz e da RSSSF; 1989/90: a matriz troca o Petrolul e o Politehnica Timișoara (fica o ogol).",
+    ],
+    "svn-1": [
+        "Base: o ogol, conferido com a matriz da Wikipédia (com a trava do isr-1). A matriz de 2025/26 usa \"match1_\" e "
+        "\"match2_\" no mesmo quadro (dois quadros na leitura); a de 1998/99 a 2003/04 lia \"1962–2004\" (nome de artigo) como "
+        "placar (filtro de placar impossível).",
+        "2002/03: o Korotan Prevalje excluído, só os jogos até a 11ª rodada valem (os outros n/p). 2004/05: o ogol chama o NK "
+        "Ljubljana de \"IB 1975 Ljubljana\" e o Olimpija antigo de \"NK Bežigrad\"; Olimpija, Mura e Ljubljana dissolvidos "
+        "no meio da temporada (não caiu).",
+        "Identidade 1 (22/12/2026): Olimpija antigo (1945) e novo separados; NK Mura, ND Mura 05 e NŠ Mura separados; Maribor "
+        "com o Branik; \"ND Gorica\" (já há um Gorica croata no banco).",
     ],
     "isr-1": [
         "Base: o ogol desde 1985/86 (os jogos \"0000-00-00\" ficam sem data) e a matriz da Wikipédia antes. As trocas de placar "

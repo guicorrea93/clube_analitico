@@ -1,0 +1,16 @@
+{
+ "slug": "svn-1",
+ "nome": "Campeonato Esloveno",
+ "nome_curto": "Esloveno",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "SVN",
+ "pais_nome": "Eslovênia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Esloveno",
+ "menu_painel": "Eslovênia · 1ª divisão",
+ "do_painel": "do Campeonato Esloveno",
+ "o_painel": "o Campeonato Esloveno",
+ "observacao": "A PrvaLiga da Eslovênia independente, desde 1991/92. Não inclui a liga da república da Eslovênia na Iugoslávia (1920 a 1991), regional e abaixo da 1ª divisão iugoslava."
+}

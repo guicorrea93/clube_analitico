@@ -1,0 +1,63 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.prvaliga.si/tekmovanja/default.asp?action=lestvica&id_menu=102&id_sezone=2017 PrvaLiga] {{in lang|sl}}, [https://www.soccerway.com/slovenia/prva-liga-2016-2017/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=MAR |team2=GOR |team3=OLI |team4=DOM |team5=CEL |team6=KOP |team7=RUD |team8=KRS |team9=ALU |team10=RAD
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL2Q |result2=EL1Q |result3=EL1Q |result4=EL1Q |result6=REL1 |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_ALU=9 |draw_ALU=11|loss_ALU=16|gf_ALU=38|ga_ALU=52<!-- Aluminij -->
+|win_CEL=15|draw_CEL=10|loss_CEL=11|gf_CEL=48|ga_CEL=39<!-- Celje -->
+|win_DOM=16|draw_DOM=8 |loss_DOM=12|gf_DOM=63|ga_DOM=45<!-- Domžale -->
+|win_GOR=16|draw_GOR=12|loss_GOR=8 |gf_GOR=48|ga_GOR=39<!-- Gorica -->
+|win_KOP=12|draw_KOP=14|loss_KOP=10|gf_KOP=43|ga_KOP=40<!-- Koper -->
+|win_KRS=8 |draw_KRS=15|loss_KRS=13|gf_KRS=39|ga_KRS=50<!-- Krško -->
+|win_MAR=21|draw_MAR=10|loss_MAR=5 |gf_MAR=63|ga_MAR=30<!-- Maribor -->
+|win_OLI=17|draw_OLI=9 |loss_OLI=10|gf_OLI=49|ga_OLI=35<!-- Olimpija Ljubljana -->
+|win_RAD=1 |draw_RAD=10|loss_RAD=25|gf_RAD=23|ga_RAD=80<!-- Radomlje -->
+|win_RUD=10|draw_RUD=11|loss_RUD=15|gf_RUD=49|ga_RUD=53<!-- Rudar Velenje -->
+
+<!--head-to-head-->
+|hth_GOR=Gorica ahead of Olimpija on head-to-head record: Olimpija–Gorica 1–0, Gorica–Olimpija 1–1, Olimpija–Gorica 1–2, Gorica–Olimpija 1–0
+|hth_OLI=GOR
+
+<!--Status update-->
+|status_MAR=C
+|status_RAD=R
+|status_KOP=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_ALU=[[NK Aluminij|Aluminij]]
+|name_CEL=[[NK Celje|Celje]]
+|name_DOM=[[NK Domžale|Domžale]]
+|name_GOR=[[ND Gorica|Gorica]]
+|name_KOP=[[FC Koper|Koper]]
+|name_KRS=[[NK Krško|Krško]]
+|name_MAR=[[NK Maribor|Maribor]]
+|name_OLI=[[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+|name_RAD=[[NK Radomlje|Radomlje]]
+|name_RUD=[[NK Rudar Velenje|Rudar Velenje]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Head-to-head away goals scored; 5) Goal difference; 6) Goals scored; 7) Away goals scored; 8) Fairplay ranking; 9) Draw.<ref name="Tekmovalni pravilnik">{{cite web |title=Tekmovalni pravilnik NZS (50. člen) |url=https://www.nzs.si/Doc/Arhiv/Predpisi%20NZS/Tekmovalni_pravilnik_NZS_V2.4_istopis.pdf |publisher=[[Football Association of Slovenia]] |date=17 June 2013 |access-date=13 July 2016 |language = sl}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL2Q=green1 |text_CL2Q=Qualification for the [[2017–18 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for the [[2017–18 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_REL1=red1   |text_REL1=Relegation to fourth tier
+|col_REL=red1    |text_REL=Relegation to [[2017–18 Slovenian Second League|Slovenian Second League]]
+
+|note_res_EL1Q=Domžale qualified for [[2017–18 UEFA Europa League#First qualifying round|Europa League first qualifying round]] by winning the [[2016–17 Slovenian Football Cup]].
+|note_res_REL1=Koper did not get a competition licence and was thus relegated to the fourth division.<ref name="licenca">{{cite news|url=https://www.nzs.si/novica/Licencna_komisija_za_pritozbe_sprejela_odlocitev_o_pritozbi_FC_Koper?id=44755&id_objekta=1|title=Licenčna komisija za pritožbe sprejela odločitev o pritožbi FC Koper|language=sl|date=1 June 2017|access-date=1 June 2017|publisher=[[Football Association of Slovenia]]}}</ref>
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Slovenia football standings templates]]
+</noinclude>

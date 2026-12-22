@@ -2631,3 +2631,41 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** as temporadas da matriz (1949/50 a 1984/85), a trava das trocas (item 5 b) e
    2024/25 (item 5 c).
 8. **Próxima tarefa:** a Eslovênia (rank 26), com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — svn-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `svn-1`, Campeonato Esloveno, a PrvaLiga de 1991/92 a 2025/26, as 35 temporadas da Eslovênia
+   independente (escopo A e identidade 1, aprovados pelo Guilherme em 22/12/2026). Ficam de fora a liga da república da
+   Eslovênia na Iugoslávia (1920 a 1991, regional), as barragens com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Esloveno (svn-1), 1991/92 a 2025/26").
+3. **Números:** 35 edições, 6.860 jogos, 47 clubes; 71 tabelas conferidas e 5 divergentes (31 temporadas fecham inteiras e as
+   outras 4 com uma das tabelas). 35 campeões iguais aos da RSSSF e da Wikipédia (Maribor 16, Olimpija antigo 4, Olimpija
+   novo 4, ND Gorica 4, Celje 3, Domžale 2, Koper 1, NŠ Mura 1). Teste de carga "-> OK"; varreduras da revisão sem nada.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `svn-1` (pacote em `data/coleta/svn-1/pacote/`); país: SVN;
+   - o Gorica entra como "ND Gorica" (já existe o HNK Gorica croata);
+   - clubes refundados separados: "Olimpija Ljubljana (1945)" e "Olimpija Ljubljana"; "NK Mura", "ND Mura 05" e "NŠ Mura";
+     "NK Primorje" e "ND Primorje"; "Nafta Lendava" e "Nafta 1903";
+   - 2002/03: jogos do Korotan Prevalje depois da 11ª rodada sem placar (n/p);
+   - nomes da época: o Maribor como Branik (1996/97 a 2002/03);
+   - escudos: os do ogol (calendários em `data/cache/ogol-svn-1/`).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol (todos os jogos desde 1991/92), conferido com a matriz da Wikipédia; as trocas pela matriz só
+     ficam quando melhoram a temporada inteira (trava do isr-1); não entra jogo da matriz quando o ogol já tem todos;
+   - (b) **leitura da matriz:** 2025/26 com dois jogos por par no mesmo quadro ("match1_", "match2_"); a nota de rodapé
+     com citação aninhada (o 0-3 de Maribor x Olimpija, suspenso); placar impossível ("1962–2004", nome de artigo) fora;
+   - (c) **ogol corrigido:** 2004/05, o NK Ljubljana vem como "IB 1975 Ljubljana" e o Mura 2-0 Domžale com a data e o
+     placar de outro jogo (pela RSSSF: 19/03/2005); 2007/08, um jogo repetido com o mando invertido (fora);
+   - (d) **identidade** (um clube por artigo da Wikipédia): os refundados separados (item 4); o Maribor com o Branik;
+   - (e) **não caiu** (D-18; 5 casos): Korotan Prevalje (excluído, 2002/03), Olimpija antigo, Mura e Ljubljana (dissolvidos
+     no meio de 2004/05) e Domžale (desistiu e foi dissolvido, 2025/26);
+   - (f) **artilheiros:** pela RSSSF (slovtops.html).
+6. **O que não deu para fazer:**
+   - autores dos gols e cartões (a RSSSF tem os autores nas páginas das temporadas: fonte para depois);
+   - datas de 1995/96 e de metade de 1996/97 (o ogol não as tem) e dos grupos finais de 2004/05;
+   - 1993/94: o Svoboda Ljubljana sai da liga sem o motivo nas fontes (fica como rebaixado).
+7. **Onde a revisão deve olhar primeiro:** 2004/05 (os dissolvidos e os grupos finais pela matriz), 2002/03 (Korotan) e a
+   identidade dos refundados.
+8. **Próxima tarefa:** a Eslováquia (rank 27), com o escopo para o Guilherme antes.

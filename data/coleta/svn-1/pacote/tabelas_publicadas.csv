@@ -1,0 +1,811 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1991/92,Liga,,1,Olimpija,Olimpija Ljubljana (1945),40,30,6,4,102,18,66,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,2,Maribor,Maribor,40,25,9,6,76,30,59,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,3,Izola,Izola,40,22,12,6,62,26,56,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,4,Gorica,ND Gorica,40,15,16,9,63,40,46,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,5,Ljubljana,Ljubljana,40,17,12,11,59,41,46,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,6,Naklo,Naklo,40,14,18,8,49,39,46,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,7,Mura,NK Mura,40,17,9,14,60,49,43,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,8,Koper,Koper,40,15,13,12,38,33,43,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,9,Celje,Celje,40,14,13,13,43,51,41,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,10,Slovan,Slovan,40,14,12,14,51,40,40,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,11,Svoboda,Svoboda Ljubljana,40,14,12,14,51,55,40,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,12,Rudar Velenje,Rudar Velenje,40,13,12,15,59,65,38,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,13,Beltinci,Beltinci,40,14,10,16,48,60,38,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,14,Zagorje,Zagorje,40,13,10,17,47,44,36,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,15,Nafta Lendava,Nafta Lendava,40,13,10,17,52,63,36,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,16,Steklar,Steklar,40,12,12,16,57,75,36,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,17,Primorje,NK Primorje,40,12,11,17,44,60,35,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,18,Rudar Trbovlje,Rudar Trbovlje,40,12,9,19,47,60,33,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,19,Domžale,Domžale,40,5,14,21,26,59,24,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,20,Medvode,Jezero Medvode,40,9,5,26,26,84,23,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,21,Jadran Dekani,Dekani,40,4,7,29,23,91,15,https://en.wikipedia.org/wiki/1991–92_Slovenian_PrvaLiga
+1991/92,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana (1945),40,30,6,4,102,18,66,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,2,Maribor Branik,Maribor,40,25,9,6,76,30,59,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,3,Belvedur Izola,Izola,40,22,12,6,62,26,56,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,4,SAOP Gorica,ND Gorica,40,15,16,9,63,40,46,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,5,Eurospekter Ljubljana,Ljubljana,40,17,12,11,59,41,46,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,6,Zivila Naklo,Naklo,40,14,18,8,49,39,46,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,7,Mura Murska Sobota,NK Mura,40,17,9,14,60,49,43,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,8,Koper,Koper,40,15,13,12,38,33,43,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,9,Publikum Celje,Celje,40,14,13,13,43,51,41,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,10,Slovan Mavrica Ljubljana,Slovan,40,14,12,14,51,40,40,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,11,Svoboda Liqui Moly Ljubljana,Svoboda Ljubljana,40,14,12,14,51,55,40,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,12,Rudar Velenje,Rudar Velenje,40,13,12,15,59,65,38,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,13,Potrosnik Beltinci,Beltinci,40,14,10,16,48,60,38,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,14,Elektroelement Zagorje,Zagorje,40,13,10,17,47,44,36,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,15,Nafta Lendava,Nafta Lendava,40,13,10,17,52,63,36,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,16,Steklar Rogaska Slatina,Steklar,40,12,12,16,57,75,36,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,17,Primorje Ajdovscina,NK Primorje,40,12,11,17,44,60,35,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,18,Oria Rudar Trbovlje,Rudar Trbovlje,40,12,9,19,47,60,33,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,19,Lek Domzale,Domžale,40,5,14,21,26,59,24,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,20,Loka Medvode,Jezero Medvode,40,9,5,26,26,84,23,https://www.rsssf.org/tabless/slov92.html
+1991/92,Liga,,21,Jadran Lama Dekani,Dekani,40,4,7,29,23,91,15,https://www.rsssf.org/tabless/slov92.html
+1992/93,Liga,,1,Olimpija,Olimpija Ljubljana (1945),34,22,8,4,94,20,52,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,2,Maribor,Maribor,34,18,12,4,50,20,48,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,3,Mura,NK Mura,34,19,8,7,50,28,46,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,4,Ljubljana,Ljubljana,34,16,8,10,44,34,40,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,5,Naklo,Naklo,34,15,10,9,55,47,40,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,6,Svoboda,Svoboda Ljubljana,34,14,10,10,38,33,38,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,7,Krka,Krka,34,13,12,9,35,30,38,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,8,Koper,Koper,34,11,13,10,41,45,35,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,9,Rudar Velenje,Rudar Velenje,34,13,7,14,45,52,33,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,10,Celje,Celje,34,12,8,14,37,47,32,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,11,Slovan,Slovan,34,9,13,12,45,43,31,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,12,Gorica,ND Gorica,34,11,9,14,39,46,31,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,13,Izola,Izola,34,10,10,14,45,46,30,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,14,Beltinci,Beltinci,34,12,5,17,51,62,29,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,15,Zagorje,Zagorje,34,10,8,16,29,40,28,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,16,Steklar,Steklar,34,4,14,16,33,72,22,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,17,Železničar Maribor,Železničar Maribor,34,6,8,20,30,62,20,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1992/93,Liga,,18,Nafta Lendava,Nafta Lendava,34,6,7,21,30,64,19,https://en.wikipedia.org/wiki/1992–93_Slovenian_PrvaLiga
+1993/94,Liga,,1,Olimpija,Olimpija Ljubljana (1945),30,23,5,2,95,20,51,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,2,Mura,NK Mura,30,19,7,4,59,23,45,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,3,Maribor,Maribor,30,16,10,4,55,24,42,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,4,Celje,Celje,30,14,10,6,50,34,38,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,5,Gorica,ND Gorica,30,12,11,7,40,38,35,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,6,Beltinci,Beltinci,30,13,6,11,57,40,32,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,7,Koper,Koper,30,11,10,9,43,38,32,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,8,Naklo,Naklo,30,11,7,12,32,40,29,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,9,Rudar Velenje,Rudar Velenje,30,10,7,13,37,49,27,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,10,Izola,Izola,30,9,8,13,45,51,26,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,11,Ljubljana,Ljubljana,30,8,9,13,29,44,25,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,12,Primorje,NK Primorje,30,8,8,14,46,55,24,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,13,Svoboda,Svoboda Ljubljana,30,9,5,16,31,59,23,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,14,Jadran Dekani,Dekani,30,7,7,16,25,50,21,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,15,Slovan,Slovan,30,5,8,17,35,70,18,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,16,Krka,Krka,30,2,8,20,14,58,12,https://en.wikipedia.org/wiki/1993–94_Slovenian_PrvaLiga
+1993/94,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana (1945),30,23,5,2,95,20,51,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,2,Mura Murska Sobota,NK Mura,30,19,7,4,59,23,45,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,3,Branik Maribor,Maribor,30,16,10,4,55,24,42,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,4,Publikum Celje,Celje,30,14,10,6,50,34,38,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,5,HIT Gorica,ND Gorica,30,12,11,7,40,38,35,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,6,Potrosnik Beltinci,Beltinci,30,13,6,11,57,40,32,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,7,Koper,Koper,30,11,10,9,43,38,32,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,8,Zivila Naklo,Naklo,30,11,7,12,32,40,29,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,9,Rudar Velenje,Rudar Velenje,30,10,7,13,37,49,27,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,10,Belvedur Izola,Izola,30,9,8,13,45,51,26,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,11,Cosmos Ljubljana,Ljubljana,30,8,9,13,29,44,25,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,12,Primorje Ajdovscina,NK Primorje,30,8,8,14,46,55,24,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,13,Optimizem Ljubljana,Svoboda Ljubljana,30,9,5,16,31,59,23,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,14,Istragas Jadran Dekani,Dekani,30,7,7,16,25,50,21,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,15,Slovan Mavrica,Slovan,30,5,8,17,35,70,18,https://www.rsssf.org/tabless/slov94.html
+1993/94,Liga,,16,Novo Mesto,Krka,30,2,8,20,14,58,12,https://www.rsssf.org/tabless/slov94.html
+1994/95,Liga,,1,Olimpija,Olimpija Ljubljana (1945),30,20,4,6,78,30,44,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,2,Maribor,Maribor,30,17,8,5,60,24,42,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,3,Gorica,ND Gorica,30,18,5,7,66,30,41,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,4,Mura,NK Mura,30,17,6,7,46,24,40,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,5,Beltinci,Beltinci,30,15,8,7,74,32,38,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,6,Celje,Celje,30,16,6,8,50,27,38,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,7,Rudar Velenje,Rudar Velenje,30,16,6,8,55,33,38,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,8,Korotan Prevalje,Korotan Prevalje,30,14,4,12,53,36,32,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,9,Primorje,NK Primorje,30,12,8,10,50,45,32,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,10,Železničar Ljubljana,Ljubljana,30,13,4,13,49,43,30,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,11,Koper,Koper,30,9,8,13,24,34,26,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,12,Slavija Vevče,Slavija Vevče,30,8,4,18,36,58,20,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,13,Izola,Izola,30,7,6,17,30,73,20,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,14,Naklo,Naklo,30,5,9,16,34,48,19,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,15,Kočevje,Kočevje,30,4,9,17,24,91,16,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,16,Jadran Dekani,Dekani,30,0,3,27,12,113,3,https://en.wikipedia.org/wiki/1994–95_Slovenian_PrvaLiga
+1994/95,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana (1945),30,20,4,6,78,30,44,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,2,Branik Maribor,Maribor,30,17,8,5,60,24,42,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,3,HIT Nova Gorica,ND Gorica,30,18,5,7,66,30,41,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,4,Mura Murska Sobota,NK Mura,30,17,6,7,46,24,40,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,5,NK Beltinci,Beltinci,30,15,8,7,74,32,38,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,6,Biostart Publikum Celje,Celje,30,16,6,8,50,27,38,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,7,Rudar Velenje,Rudar Velenje,30,16,6,8,55,33,38,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,8,Nova Oprema KS Prevalje,Korotan Prevalje,30,14,4,12,53,36,32,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,9,Primorje Ajdovscina,NK Primorje,30,12,8,10,50,45,32,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,10,Zeleznicar Oskar Ljubljana,Ljubljana,30,13,4,13,49,43,30,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,11,Istrabenz Koper,Koper,30,9,8,13,24,34,26,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,12,Vevce Donit filtri,Slavija Vevče,30,8,4,18,36,59,20,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,13,NK Izola,Izola,30,7,6,17,30,73,20,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,14,Zivila Naklo,Naklo,30,5,9,16,34,48,19,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,15,Gaj Kocevje,Kočevje,30,4,9,17,25,91,16,https://www.rsssf.org/tabless/slov95.html
+1994/95,Liga,,16,Jadran Dekani,Dekani,30,0,3,27,12,113,3,https://www.rsssf.org/tabless/slov95.html
+1995/96,Liga,,1,Gorica,ND Gorica,36,18,13,5,49,22,67,https://en.wikipedia.org/wiki/1995–96_Slovenian_PrvaLiga
+1995/96,Liga,,2,Olimpija,Olimpija Ljubljana (1945),36,19,7,10,79,39,64,https://en.wikipedia.org/wiki/1995–96_Slovenian_PrvaLiga
+1995/96,Liga,,3,Mura,NK Mura,36,15,13,8,43,29,58,https://en.wikipedia.org/wiki/1995–96_Slovenian_PrvaLiga
+1995/96,Liga,,4,Maribor,Maribor,36,14,11,11,47,32,53,https://en.wikipedia.org/wiki/1995–96_Slovenian_PrvaLiga
+1995/96,Liga,,5,Celje,Celje,36,13,12,11,62,47,51,https://en.wikipedia.org/wiki/1995–96_Slovenian_PrvaLiga
+1995/96,Liga,,6,Beltinci,Beltinci,36,13,11,12,41,40,50,https://en.wikipedia.org/wiki/1995–96_Slovenian_PrvaLiga
+1995/96,Liga,,7,Rudar Velenje,Rudar Velenje,36,13,10,13,46,37,49,https://en.wikipedia.org/wiki/1995–96_Slovenian_PrvaLiga
+1995/96,Liga,,8,Primorje,NK Primorje,36,13,9,14,56,48,48,https://en.wikipedia.org/wiki/1995–96_Slovenian_PrvaLiga
+1995/96,Liga,,9,Korotan Prevalje,Korotan Prevalje,36,11,9,16,44,46,42,https://en.wikipedia.org/wiki/1995–96_Slovenian_PrvaLiga
+1995/96,Liga,,10,Izola,Izola,36,1,5,30,13,140,8,https://en.wikipedia.org/wiki/1995–96_Slovenian_PrvaLiga
+1995/96,Liga,,1,HIT Nova Gorica,ND Gorica,36,18,13,5,49,22,67,https://www.rsssf.org/tabless/slov96.html
+1995/96,Liga,,2,Olimpija Ljubljana,Olimpija Ljubljana (1945),36,19,7,10,79,39,64,https://www.rsssf.org/tabless/slov96.html
+1995/96,Liga,,3,Mura Murska Sobota,NK Mura,36,15,13,8,43,29,58,https://www.rsssf.org/tabless/slov96.html
+1995/96,Liga,,4,Maribor Branik,Maribor,36,14,11,11,47,32,53,https://www.rsssf.org/tabless/slov96.html
+1995/96,Liga,,5,Publikum Celje,Celje,36,13,12,11,62,47,51,https://www.rsssf.org/tabless/slov96.html
+1995/96,Liga,,6,NK Beltinci,Beltinci,36,13,11,12,41,40,50,https://www.rsssf.org/tabless/slov96.html
+1995/96,Liga,,7,Rudar Velenje,Rudar Velenje,36,13,10,13,46,37,49,https://www.rsssf.org/tabless/slov96.html
+1995/96,Liga,,8,Primorje Ajdovscina,NK Primorje,36,13,9,14,56,48,48,https://www.rsssf.org/tabless/slov96.html
+1995/96,Liga,,9,Nova Oprema KS Prevalje,Korotan Prevalje,36,11,9,16,44,46,42,https://www.rsssf.org/tabless/slov96.html
+1995/96,Liga,,10,NK Izola,Izola,36,1,5,30,13,140,8,https://www.rsssf.org/tabless/slov96.html
+1996/97,Liga,,1,Maribor,Maribor,36,21,8,7,71,34,71,https://en.wikipedia.org/wiki/1996–97_Slovenian_PrvaLiga
+1996/97,Liga,,2,Primorje,NK Primorje,36,19,9,8,64,25,66,https://en.wikipedia.org/wiki/1996–97_Slovenian_PrvaLiga
+1996/97,Liga,,3,Gorica,ND Gorica,36,18,11,7,52,33,65,https://en.wikipedia.org/wiki/1996–97_Slovenian_PrvaLiga
+1996/97,Liga,,4,Celje,Celje,36,12,11,13,55,61,47,https://en.wikipedia.org/wiki/1996–97_Slovenian_PrvaLiga
+1996/97,Liga,,5,Olimpija,Olimpija Ljubljana (1945),36,11,12,13,54,52,45,https://en.wikipedia.org/wiki/1996–97_Slovenian_PrvaLiga
+1996/97,Liga,,6,Korotan Prevalje,Korotan Prevalje,36,12,9,15,32,39,45,https://en.wikipedia.org/wiki/1996–97_Slovenian_PrvaLiga
+1996/97,Liga,,7,Mura,NK Mura,36,9,16,11,36,45,43,https://en.wikipedia.org/wiki/1996–97_Slovenian_PrvaLiga
+1996/97,Liga,,8,Rudar Velenje,Rudar Velenje,36,10,12,14,43,53,42,https://en.wikipedia.org/wiki/1996–97_Slovenian_PrvaLiga
+1996/97,Liga,,9,Beltinci,Beltinci,36,7,11,18,37,69,32,https://en.wikipedia.org/wiki/1996–97_Slovenian_PrvaLiga
+1996/97,Liga,,10,Koper,Koper,36,8,7,21,28,61,31,https://en.wikipedia.org/wiki/1996–97_Slovenian_PrvaLiga
+1996/97,Liga,,1,Maribor Branik,Maribor,36,21,8,7,71,34,71,https://www.rsssf.org/tabless/slov97.html
+1996/97,Liga,,2,Primorje Ajdovscina,NK Primorje,36,19,9,8,64,25,66,https://www.rsssf.org/tabless/slov97.html
+1996/97,Liga,,3,HIT Nova Gorica,ND Gorica,36,18,11,7,52,33,65,https://www.rsssf.org/tabless/slov97.html
+1996/97,Liga,,4,Publikum Celje,Celje,36,12,11,13,55,61,47,https://www.rsssf.org/tabless/slov97.html
+1996/97,Liga,,5,Olimpija Ljubljana,Olimpija Ljubljana (1945),36,11,12,13,54,52,45,https://www.rsssf.org/tabless/slov97.html
+1996/97,Liga,,6,Nova Oprema KS Prevalje,Korotan Prevalje,36,12,9,15,32,39,45,https://www.rsssf.org/tabless/slov97.html
+1996/97,Liga,,7,Mura Murska Sobota,NK Mura,36,9,16,11,36,45,43,https://www.rsssf.org/tabless/slov97.html
+1996/97,Liga,,8,Rudar Velenje,Rudar Velenje,36,10,12,14,43,53,42,https://www.rsssf.org/tabless/slov97.html
+1996/97,Liga,,9,NK Beltinci,Beltinci,36,7,11,18,37,69,32,https://www.rsssf.org/tabless/slov97.html
+1996/97,Liga,,10,NK Koper,Koper,36,8,7,21,28,61,31,https://www.rsssf.org/tabless/slov97.html
+1997/98,Liga,,1,Maribor,Maribor,36,24,4,8,69,34,76,https://en.wikipedia.org/wiki/1997–98_Slovenian_PrvaLiga
+1997/98,Liga,,2,Mura,NK Mura,36,19,10,7,63,42,67,https://en.wikipedia.org/wiki/1997–98_Slovenian_PrvaLiga
+1997/98,Liga,,3,Gorica,ND Gorica,36,20,5,11,64,36,65,https://en.wikipedia.org/wiki/1997–98_Slovenian_PrvaLiga
+1997/98,Liga,,4,Primorje,NK Primorje,36,17,6,13,63,49,57,https://en.wikipedia.org/wiki/1997–98_Slovenian_PrvaLiga
+1997/98,Liga,,5,Olimpija,Olimpija Ljubljana (1945),36,13,12,11,59,55,51,https://en.wikipedia.org/wiki/1997–98_Slovenian_PrvaLiga
+1997/98,Liga,,6,Celje,Celje,36,14,7,15,57,57,49,https://en.wikipedia.org/wiki/1997–98_Slovenian_PrvaLiga
+1997/98,Liga,,7,Rudar Velenje,Rudar Velenje,36,10,13,13,39,38,43,https://en.wikipedia.org/wiki/1997–98_Slovenian_PrvaLiga
+1997/98,Liga,,8,Korotan Prevalje,Korotan Prevalje,36,10,9,17,31,59,39,https://en.wikipedia.org/wiki/1997–98_Slovenian_PrvaLiga
+1997/98,Liga,,9,Beltinci,Beltinci,36,9,7,20,44,73,34,https://en.wikipedia.org/wiki/1997–98_Slovenian_PrvaLiga
+1997/98,Liga,,10,SET Vevče,Slavija Vevče,36,4,7,25,37,83,19,https://en.wikipedia.org/wiki/1997–98_Slovenian_PrvaLiga
+1997/98,Liga,,1,Maribor Teatanic,Maribor,36,24,4,8,69,34,76,https://www.rsssf.org/tabless/slov98.html
+1997/98,Liga,,2,Mura Murska Sobota,NK Mura,36,19,10,7,63,42,67,https://www.rsssf.org/tabless/slov98.html
+1997/98,Liga,,3,HIT Nova Gorica,ND Gorica,36,20,5,11,64,36,65,https://www.rsssf.org/tabless/slov98.html
+1997/98,Liga,,4,Primorje Ajdovscina,NK Primorje,36,17,6,13,63,49,57,https://www.rsssf.org/tabless/slov98.html
+1997/98,Liga,,5,SCT Olimpija Ljubljana,Olimpija Ljubljana (1945),36,13,12,11,59,55,51,https://www.rsssf.org/tabless/slov98.html
+1997/98,Liga,,6,Protonavto Publikum Celje,Celje,36,14,7,15,57,57,49,https://www.rsssf.org/tabless/slov98.html
+1997/98,Liga,,7,Rudar Velenje,Rudar Velenje,36,10,13,13,39,38,43,https://www.rsssf.org/tabless/slov98.html
+1997/98,Liga,,8,Nova Oprema KS Prevalje,Korotan Prevalje,36,10,9,17,31,59,39,https://www.rsssf.org/tabless/slov98.html
+1997/98,Liga,,9,NK Potrosnik Beltinci,Beltinci,36,9,7,20,44,73,34,https://www.rsssf.org/tabless/slov98.html
+1997/98,Liga,,10,Set Vevce,Slavija Vevče,36,4,7,25,37,83,19,https://www.rsssf.org/tabless/slov98.html
+1998/99,Liga,,1,Maribor,Maribor,33,19,9,5,72,29,66,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,2,Gorica,ND Gorica,33,18,8,7,55,31,62,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,3,Rudar Velenje,Rudar Velenje,33,16,8,9,43,33,56,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,4,Mura,NK Mura,33,16,5,12,53,35,53,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,5,Korotan Prevalje,Korotan Prevalje,33,14,6,13,44,45,48,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,6,Olimpija,Olimpija Ljubljana (1945),33,12,8,13,54,50,44,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,7,Celje,Celje,33,10,12,11,30,35,42,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,8,Domžale,Domžale,33,10,11,12,40,49,41,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,9,Primorje,NK Primorje,33,11,7,15,39,45,40,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,10,Beltinci,Beltinci,33,10,6,17,41,62,36,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,11,Koper,Koper,33,8,8,17,34,61,32,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,12,Triglav Kranj,Triglav Kranj,33,5,10,18,28,58,25,https://en.wikipedia.org/wiki/1998–99_Slovenian_PrvaLiga
+1998/99,Liga,,1,Maribor Teatanic Branik,Maribor,33,19,9,5,72,29,66,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,2,HIT Nova Gorica,ND Gorica,33,18,8,7,55,31,62,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,3,Rudar Velenje,Rudar Velenje,33,16,8,9,43,33,56,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,4,Mura Murska Sobota,NK Mura,33,16,5,12,53,35,53,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,5,Nova Oprema KS Prevalje,Korotan Prevalje,33,14,6,13,44,45,48,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,6,SCT Olimpija Ljubljana,Olimpija Ljubljana (1945),33,12,8,13,54,50,44,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,7,Protonavto Publikum Celje,Celje,33,10,12,11,30,35,42,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,8,BST Domzale,Domžale,33,10,11,12,40,49,41,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,9,Primorje Ajdovscina,NK Primorje,33,11,7,15,39,45,40,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,10,NK Potrosnik Beltinci,Beltinci,33,10,6,17,41,62,36,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,11,NK Koper,Koper,33,8,8,17,34,61,32,https://www.rsssf.org/tabless/slov99.html
+1998/99,Liga,,12,Zivila Triglav Kranj,Triglav Kranj,33,5,10,18,28,58,25,https://www.rsssf.org/tabless/slov99.html
+1999/00,Liga,,1,Maribor,Maribor,33,25,6,2,90,30,81,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,2,Gorica,ND Gorica,33,19,5,9,55,34,62,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,3,Rudar Velenje,Rudar Velenje,33,17,7,9,49,35,58,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,4,Korotan Prevalje,Korotan Prevalje,33,15,7,11,58,43,52,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,5,Primorje,NK Primorje,33,13,11,9,56,49,50,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,6,Celje,Celje,33,11,14,8,53,45,47,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,7,Olimpija,Olimpija Ljubljana (1945),33,14,4,15,64,58,46,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,8,Dravograd,Dravograd,33,11,10,12,44,54,43,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,9,Domžale,Domžale,33,11,8,14,50,51,41,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,10,Mura,NK Mura,33,10,6,17,47,53,36,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,11,Pohorje,Pohorje,33,4,6,23,26,73,18,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,12,Beltinci,Beltinci,33,3,6,24,21,88,15,https://en.wikipedia.org/wiki/1999–2000_Slovenian_PrvaLiga
+1999/00,Liga,,1,Maribor Teatanic Branik,Maribor,33,25,6,2,90,30,81,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,2,HIT Nova Gorica,ND Gorica,33,19,5,9,55,34,62,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,3,Rudar Velenje,Rudar Velenje,33,17,7,9,49,35,58,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,4,Nova Oprema KS Prevalje,Korotan Prevalje,33,15,7,11,58,43,52,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,5,Primorje Ajdovscina,NK Primorje,33,13,11,9,56,49,50,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,6,Protonavto Publikum Celje,Celje,33,11,14,8,53,45,47,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,7,SCT Olimpija Ljubljana,Olimpija Ljubljana (1945),33,14,4,15,64,58,46,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,8,Dravograd,Dravograd,33,11,10,12,44,54,43,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,9,BST Domzale,Domžale,33,11,8,14,50,51,41,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,10,Mura Murska Sobota,NK Mura,33,10,6,17,47,53,36,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,11,Feroterm Pohorje Ruse,Pohorje,33,4,6,23,26,73,18,https://www.rsssf.org/tabless/slov00.html
+1999/00,Liga,,12,NK Potrosnik Beltinci,Beltinci,33,3,6,24,21,88,15,https://www.rsssf.org/tabless/slov00.html
+2000/01,Liga,,1,Maribor,Maribor,33,18,8,7,61,36,62,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,2,Olimpija,Olimpija Ljubljana (1945),33,18,6,9,73,46,60,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,3,Primorje,NK Primorje,33,16,8,9,47,34,56,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,4,Mura,NK Mura,33,14,9,10,43,39,51,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,5,Celje,Celje,33,15,5,13,59,52,50,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,6,Koper,Koper,33,12,10,11,43,43,46,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,7,Gorica,ND Gorica,33,13,4,16,52,46,43,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,8,Rudar Velenje,Rudar Velenje,33,12,7,14,43,44,43,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,9,Korotan Prevalje,Korotan Prevalje,33,12,7,14,44,51,43,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,10,Domžale,Domžale,33,11,4,18,45,64,37,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,11,Dravograd,Dravograd,33,10,5,18,48,62,35,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,12,Tabor Sežana,Tabor Sežana,33,7,7,19,34,75,28,https://en.wikipedia.org/wiki/2000–01_Slovenian_PrvaLiga
+2000/01,Liga,,1,Maribor piv. Lazne,Maribor,33,18,8,7,61,36,62,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,2,SCT Olimpija Ljubljana,Olimpija Ljubljana (1945),33,18,6,9,73,46,60,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,3,Primorje Ajdovscina,NK Primorje,33,16,8,9,47,34,56,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,4,Mura Murska Sobota,NK Mura,33,14,9,10,43,39,51,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,5,Protonavto Publikum Celje,Celje,33,15,5,13,59,52,50,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,6,Koper,Koper,33,12,10,11,43,43,46,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,7,HIT Nova Gorica,ND Gorica,33,13,4,16,52,46,43,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,8,Rudar Velenje,Rudar Velenje,33,12,7,14,43,44,43,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,9,Nova Oprema KS Prevalje,Korotan Prevalje,33,12,7,14,44,51,43,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,10,BST Domzale,Domžale,33,11,4,18,45,64,37,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,11,Dravograd,Dravograd,33,10,5,18,48,62,35,https://www.rsssf.org/tabless/slov01.html
+2000/01,Liga,,12,Tabor Sezana,Tabor Sežana,33,7,7,19,34,75,28,https://www.rsssf.org/tabless/slov01.html
+2001/02,Liga,,1,Maribor,Maribor,33,19,9,5,64,23,66,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,2,Primorje,NK Primorje,33,18,6,9,57,26,60,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,3,Koper,Koper,33,15,11,7,45,26,56,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,4,Gorica,ND Gorica,33,14,9,10,38,40,51,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,5,Olimpija,Olimpija Ljubljana (1945),33,15,6,12,39,42,51,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,6,Celje,Celje,33,14,6,13,50,39,48,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,7,Mura,NK Mura,33,14,6,13,36,35,48,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,8,Rudar Velenje,Rudar Velenje,33,11,9,13,46,52,42,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,9,Šmartno,Šmartno ob Paki,33,9,13,11,41,40,40,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,10,Korotan Prevalje,Korotan Prevalje,33,10,7,16,28,46,37,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,11,Triglav Kranj,Triglav Kranj,33,9,5,19,34,60,32,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,12,Domžale,Domžale,33,3,7,23,26,75,16,https://en.wikipedia.org/wiki/2001–02_Slovenian_PrvaLiga
+2001/02,Liga,,1,Maribor piv. Lasko,Maribor,33,19,9,5,64,23,66,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,2,Primorje Ajdovscina,NK Primorje,33,18,6,9,57,26,60,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,3,Sport Line Koper,Koper,33,15,11,7,45,26,56,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,4,HIT Nova Gorica,ND Gorica,33,14,9,10,38,40,51,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,5,SCT Olimpija Ljubljana,Olimpija Ljubljana (1945),33,15,6,12,39,42,51,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,6,CMC Publikum Celje,Celje,33,14,6,13,50,39,48,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,7,Mura Murska Sobota,NK Mura,33,14,6,13,36,35,48,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,8,Rudar Velenje,Rudar Velenje,33,11,9,13,46,52,42,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,9,Esotech Smartno,Šmartno ob Paki,33,9,13,11,41,40,40,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,10,Korotan Prevalje,Korotan Prevalje,33,10,7,16,28,46,37,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,11,Zivila Triglav Kranj,Triglav Kranj,33,9,5,19,34,60,32,https://www.rsssf.org/tabless/slov02.html
+2001/02,Liga,,12,BST Domzale,Domžale,33,3,7,23,26,75,16,https://www.rsssf.org/tabless/slov02.html
+2002/03,Liga,,1,Maribor,Maribor,31,18,8,5,57,32,62,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,2,Celje,Celje,31,15,10,6,57,38,55,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,3,Olimpija,Olimpija Ljubljana (1945),31,14,12,5,54,32,54,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,4,Šmartno,Šmartno ob Paki,31,12,10,9,46,42,46,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,5,Koper,Koper,31,12,9,10,41,41,45,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,6,Primorje,NK Primorje,31,13,5,13,47,44,44,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,7,Dravograd,Dravograd,31,9,9,13,40,43,36,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,8,Gorica,ND Gorica,31,7,13,11,34,43,34,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,9,Mura,NK Mura,31,9,7,15,38,48,34,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,10,Ljubljana,Ljubljana,31,9,6,16,41,66,30,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,11,Rudar Velenje,Rudar Velenje,31,6,7,18,32,51,25,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,12,Korotan Prevalje,Korotan Prevalje,11,2,4,5,7,14,3,https://en.wikipedia.org/wiki/2002–03_Slovenian_PrvaLiga
+2002/03,Liga,,1,Maribor piv. Lasko,Maribor,31,18,8,5,57,32,62,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,2,CMC Publikum Celje,Celje,31,15,10,6,57,38,55,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,3,SCT Vega Olimpija Ljubljana,Olimpija Ljubljana (1945),31,14,12,5,54,32,54,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,4,Esotech Smartno,Šmartno ob Paki,31,12,10,9,46,42,46,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,5,Sport Line Koper,Koper,31,12,9,10,41,41,45,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,6,Primorje Ajdovscina,NK Primorje,31,13,5,13,47,44,44,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,7,Dravograd,Dravograd,31,9,9,13,40,43,36,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,8,HIT Nova Gorica,ND Gorica,31,7,13,11,34,43,34,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,9,Mura Murska Sobota,NK Mura,31,9,7,15,38,48,34,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,10,Ljubljana V&V,Ljubljana,31,9,6,16,41,66,30,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,11,Rudar Velenje,Rudar Velenje,31,6,7,18,32,51,25,https://www.rsssf.org/tabless/slov03.html
+2002/03,Liga,,12,Relax Korotan Prevalje,Korotan Prevalje,11,2,4,5,7,14,3,https://www.rsssf.org/tabless/slov03.html
+2003/04,Fase regular,,1,Gorica,ND Gorica,22,12,6,4,46,21,42,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,2,Olimpija,Olimpija Ljubljana (1945),22,12,5,5,42,27,41,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,3,Maribor,Maribor,22,12,5,5,29,23,41,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,4,Primorje,NK Primorje,22,10,8,4,49,25,38,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,5,Koper,Koper,22,10,7,5,28,17,37,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,6,Mura,NK Mura,22,10,4,8,41,41,34,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,7,Celje,Celje,22,8,4,10,43,36,28,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,8,Šmartno,Šmartno ob Paki,22,6,8,8,27,35,26,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,9,Domžale,Domžale,22,7,3,12,26,42,24,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,10,Ljubljana,Ljubljana,22,5,4,13,22,44,19,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,11,Dravograd,Dravograd,22,5,4,13,24,47,19,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,12,Drava Ptuj,Drava Ptuj,22,3,6,13,23,42,15,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Fase regular,,1,ND Gorica,ND Gorica,22,12,6,4,46,21,42,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,2,Olimpija Ljubljana,Olimpija Ljubljana (1945),22,12,5,5,42,27,41,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,3,NK Maribor piv. Lasko,Maribor,22,12,5,5,29,23,41,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,4,Primorje Ajdovscina,NK Primorje,22,10,8,4,49,25,38,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,5,FC Koper,Koper,22,10,7,5,28,17,37,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,6,Mura Murska Sobota,NK Mura,22,10,4,8,41,41,34,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,7,CMC Publikum Celje,Celje,22,8,4,10,43,36,28,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,8,Esotech Smartno,Šmartno ob Paki,22,6,8,8,27,35,26,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,9,Domzale,Domžale,22,7,3,12,26,42,24,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,10,Ljubljana V&V,Ljubljana,22,5,4,13,22,44,19,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,11,Dravograd,Dravograd,22,5,4,13,24,47,19,https://www.rsssf.org/tabless/slov04.html
+2003/04,Fase regular,,12,Drava Ptuj,Drava Ptuj,22,3,6,13,23,42,15,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo do título,,1,Gorica,ND Gorica,32,15,11,6,55,29,56,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo do título,,2,Olimpija,Olimpija Ljubljana (1945),32,16,7,9,59,39,55,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo do título,,3,Maribor,Maribor,32,15,9,8,41,34,54,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo do título,,4,Koper,Koper,32,13,11,8,41,32,50,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo do título,,5,Mura,NK Mura,32,14,7,11,53,54,49,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo do título,,6,Primorje,NK Primorje,32,12,12,8,59,36,48,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo do título,,1,ND Gorica,ND Gorica,32,15,11,6,55,29,56,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo do título,,2,Olimpija Ljubljana,Olimpija Ljubljana (1945),32,16,7,9,55,39,55,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo do título,,3,NK Maribor piv. Lasko,Maribor,32,15,9,8,41,34,54,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo do título,,4,FC Koper,Koper,32,13,11,8,41,31,50,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo do título,,5,Mura Murska Sobota,NK Mura,32,14,7,11,53,54,49,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo do título,,6,Primorje Ajdovscina,NK Primorje,32,12,12,8,59,36,48,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo de rebaixamento,,1,Ljubljana,Ljubljana,32,12,6,14,38,53,42,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo de rebaixamento,,2,Domžale,Domžale,32,11,8,13,47,53,41,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo de rebaixamento,,3,Šmartno,Šmartno ob Paki,32,10,10,12,43,48,40,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo de rebaixamento,,4,Celje,Celje,32,11,6,15,61,52,39,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo de rebaixamento,,5,Drava Ptuj,Drava Ptuj,32,7,7,18,34,60,28,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo de rebaixamento,,6,Dravograd,Dravograd,32,7,4,21,35,73,25,https://en.wikipedia.org/wiki/2003–04_Slovenian_PrvaLiga
+2003/04,Grupo de rebaixamento,,7,Domzale,Domžale,32,11,8,13,47,53,41,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo de rebaixamento,,8,Esotech Smartno,Šmartno ob Paki,32,10,10,12,43,48,40,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo de rebaixamento,,9,CMC Publikum Celje,Celje,32,11,6,15,61,52,39,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo de rebaixamento,,10,Ljubljana V&V,Ljubljana,32,12,6,14,38,53,39,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo de rebaixamento,,11,Drava Ptuj,Drava Ptuj,32,7,7,18,34,60,28,https://www.rsssf.org/tabless/slov04.html
+2003/04,Grupo de rebaixamento,,12,Dravograd,Dravograd,32,7,4,21,35,73,24,https://www.rsssf.org/tabless/slov04.html
+2004/05,Fase regular,,1,Gorica,ND Gorica,22,14,5,3,39,20,47,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,2,Celje,Celje,22,11,4,7,33,18,37,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,3,Primorje,NK Primorje,22,10,5,7,28,20,35,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,4,Olimpija,Olimpija Ljubljana (1945),22,10,5,7,28,26,35,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,5,Domžale,Domžale,22,9,6,7,33,27,33,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,6,Drava Ptuj,Drava Ptuj,22,9,5,8,27,27,32,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,7,Maribor,Maribor,22,9,5,8,30,27,32,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,8,Ljubljana,Ljubljana,22,7,8,7,30,32,29,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,9,Mura,NK Mura,22,7,7,8,31,28,28,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,10,Bela Krajina,Bela Krajina,22,5,6,11,20,39,21,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,11,Koper,Koper,22,4,7,11,20,30,19,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,12,Zagorje,Zagorje,22,2,7,13,11,36,13,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Fase regular,,1,ND Gorica,ND Gorica,22,14,5,3,39,20,47,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,2,CMC Publikum Celje,Celje,22,11,4,7,33,18,37,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,3,Primorje Ajdovscina,NK Primorje,22,10,5,7,28,20,35,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,4,Olimpija Ljubljana,Olimpija Ljubljana (1945),22,10,5,7,28,26,35,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,5,Domzale,Domžale,22,9,6,7,33,27,33,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,6,Drava Ptuj,Drava Ptuj,22,9,5,8,27,27,32,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,7,NK Maribor piv. Lasko,Maribor,22,9,5,8,30,27,32,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,8,Ljubljana V&V,Ljubljana,22,7,8,7,30,32,29,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,9,Mura Murska Sobota,NK Mura,22,7,7,8,31,28,28,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,10,Bela Krajina Crnomelj,Bela Krajina,22,5,6,11,20,39,21,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,11,FC Koper,Koper,22,4,7,11,20,30,19,https://www.rsssf.org/tabless/slov05.html
+2004/05,Fase regular,,12,Zagorje,Zagorje,22,2,7,13,11,36,13,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo do título,,1,Gorica,ND Gorica,32,18,11,3,49,23,65,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo do título,,2,Domžale,Domžale,32,14,10,8,48,36,52,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo do título,,3,Celje,Celje,32,16,4,12,47,28,52,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo do título,,4,Primorje,NK Primorje,32,12,10,10,37,30,46,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo do título,,5,Drava Ptuj,Drava Ptuj,32,12,10,10,40,36,46,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo do título,,6,Olimpija,Olimpija Ljubljana (1945),32,10,7,15,34,52,37,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo do título,,1,ND Gorica,ND Gorica,32,18,11,3,49,23,65,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo do título,,2,Domzale,Domžale,32,14,10,8,48,36,52,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo do título,,3,CMC Publikum Celje,Celje,32,16,4,12,47,28,52,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo do título,,4,Primorje Ajdovscina,NK Primorje,32,12,10,10,37,30,46,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo do título,,5,Drava Ptuj,Drava Ptuj,32,12,10,10,40,36,46,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo do título,,6,Olimpija Ljubljana,Olimpija Ljubljana (1945),32,10,7,15,34,52,37,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo de rebaixamento,,1,Maribor,Maribor,32,15,6,11,47,36,51,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo de rebaixamento,,2,Mura,NK Mura,32,11,11,10,43,39,44,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo de rebaixamento,,3,Ljubljana,Ljubljana,32,10,12,10,38,43,42,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo de rebaixamento,,4,Bela Krajina,Bela Krajina,32,9,10,13,31,44,37,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo de rebaixamento,,5,Koper,Koper,32,9,9,14,38,41,36,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo de rebaixamento,,6,Zagorje,Zagorje,32,2,8,22,18,62,14,https://en.wikipedia.org/wiki/2004–05_Slovenian_PrvaLiga
+2004/05,Grupo de rebaixamento,,7,NK Maribor piv. Lasko,Maribor,32,15,6,11,47,36,51,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo de rebaixamento,,8,Mura Murska Sobota,NK Mura,32,11,11,10,43,39,44,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo de rebaixamento,,9,Ljubljana V&V,Ljubljana,32,10,12,10,38,43,42,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo de rebaixamento,,10,Bela Krajina Crnomelj,Bela Krajina,32,9,10,13,31,44,37,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo de rebaixamento,,11,FC Koper,Koper,32,9,9,14,38,41,36,https://www.rsssf.org/tabless/slov05.html
+2004/05,Grupo de rebaixamento,,12,Zagorje,Zagorje,32,2,8,22,18,62,14,https://www.rsssf.org/tabless/slov05.html
+2005/06,Liga,,1,Gorica,ND Gorica,36,21,10,5,75,30,73,https://en.wikipedia.org/wiki/2005–06_Slovenian_PrvaLiga
+2005/06,Liga,,2,Domžale,Domžale,36,20,11,5,69,28,71,https://en.wikipedia.org/wiki/2005–06_Slovenian_PrvaLiga
+2005/06,Liga,,3,Koper,Koper,36,16,9,11,49,39,57,https://en.wikipedia.org/wiki/2005–06_Slovenian_PrvaLiga
+2005/06,Liga,,4,Maribor,Maribor,36,16,6,14,51,42,54,https://en.wikipedia.org/wiki/2005–06_Slovenian_PrvaLiga
+2005/06,Liga,,5,Drava Ptuj,Drava Ptuj,36,15,9,12,50,46,54,https://en.wikipedia.org/wiki/2005–06_Slovenian_PrvaLiga
+2005/06,Liga,,6,Celje,Celje,36,15,4,17,48,59,49,https://en.wikipedia.org/wiki/2005–06_Slovenian_PrvaLiga
+2005/06,Liga,,7,Nafta,Nafta Lendava,36,13,7,16,42,52,46,https://en.wikipedia.org/wiki/2005–06_Slovenian_PrvaLiga
+2005/06,Liga,,8,Primorje,NK Primorje,36,11,10,15,43,50,43,https://en.wikipedia.org/wiki/2005–06_Slovenian_PrvaLiga
+2005/06,Liga,,9,Bela Krajina,Bela Krajina,36,7,13,16,35,61,34,https://en.wikipedia.org/wiki/2005–06_Slovenian_PrvaLiga
+2005/06,Liga,,10,Rudar,Rudar Velenje,36,2,9,25,28,83,15,https://en.wikipedia.org/wiki/2005–06_Slovenian_PrvaLiga
+2005/06,Liga,,1,ND Gorica,ND Gorica,36,21,10,5,75,30,73,https://www.rsssf.org/tabless/slov06.html
+2005/06,Liga,,2,Domale,Domžale,36,20,11,5,69,28,71,https://www.rsssf.org/tabless/slov06.html
+2005/06,Liga,,3,NK Koper,Koper,36,16,9,11,49,39,57,https://www.rsssf.org/tabless/slov06.html
+2005/06,Liga,,4,NK Maribor,Maribor,36,16,6,14,51,42,54,https://www.rsssf.org/tabless/slov06.html
+2005/06,Liga,,5,Drava Ptuj,Drava Ptuj,36,15,9,12,50,46,54,https://www.rsssf.org/tabless/slov06.html
+2005/06,Liga,,6,CMC Publikum Celje,Celje,36,15,4,17,48,59,49,https://www.rsssf.org/tabless/slov06.html
+2005/06,Liga,,7,Nafta Lendava,Nafta Lendava,36,13,7,16,42,52,46,https://www.rsssf.org/tabless/slov06.html
+2005/06,Liga,,8,Primorje Ajdovscina,NK Primorje,36,11,10,15,43,50,43,https://www.rsssf.org/tabless/slov06.html
+2005/06,Liga,,9,Bela Krajina Crnomelj,Bela Krajina,36,7,13,16,35,61,34,https://www.rsssf.org/tabless/slov06.html
+2005/06,Liga,,10,Rudar Velenje,Rudar Velenje,36,2,9,25,28,83,15,https://www.rsssf.org/tabless/slov06.html
+2006/07,Liga,,1,Domžale,Domžale,36,21,12,3,64,29,75,https://en.wikipedia.org/wiki/2006–07_Slovenian_PrvaLiga
+2006/07,Liga,,2,Gorica,ND Gorica,36,17,7,12,66,63,58,https://en.wikipedia.org/wiki/2006–07_Slovenian_PrvaLiga
+2006/07,Liga,,3,Maribor,Maribor,36,15,12,9,64,50,57,https://en.wikipedia.org/wiki/2006–07_Slovenian_PrvaLiga
+2006/07,Liga,,4,Drava Ptuj,Drava Ptuj,36,15,10,11,61,52,55,https://en.wikipedia.org/wiki/2006–07_Slovenian_PrvaLiga
+2006/07,Liga,,5,Primorje,NK Primorje,36,15,10,11,52,47,55,https://en.wikipedia.org/wiki/2006–07_Slovenian_PrvaLiga
+2006/07,Liga,,6,Koper,Koper,36,10,15,11,51,46,45,https://en.wikipedia.org/wiki/2006–07_Slovenian_PrvaLiga
+2006/07,Liga,,7,Celje,Celje,36,11,12,13,54,51,45,https://en.wikipedia.org/wiki/2006–07_Slovenian_PrvaLiga
+2006/07,Liga,,8,Nafta,Nafta Lendava,36,12,9,15,45,59,45,https://en.wikipedia.org/wiki/2006–07_Slovenian_PrvaLiga
+2006/07,Liga,,9,Interblock,IB 1975 Ljubljana,36,5,11,20,34,68,26,https://en.wikipedia.org/wiki/2006–07_Slovenian_PrvaLiga
+2006/07,Liga,,10,Bela Krajina,Bela Krajina,36,5,10,21,38,64,25,https://en.wikipedia.org/wiki/2006–07_Slovenian_PrvaLiga
+2006/07,Liga,,1,Domžale,Domžale,36,21,12,3,64,29,76,https://www.rsssf.org/tabless/slov07.html
+2006/07,Liga,,2,ND Gorica,ND Gorica,36,17,7,12,66,63,58,https://www.rsssf.org/tabless/slov07.html
+2006/07,Liga,,3,NK Maribor,Maribor,36,15,12,9,64,50,57,https://www.rsssf.org/tabless/slov07.html
+2006/07,Liga,,4,Drava (Ptuj),Drava Ptuj,36,15,10,11,61,52,55,https://www.rsssf.org/tabless/slov07.html
+2006/07,Liga,,5,Primorje (Ajdovščina),NK Primorje,36,15,10,11,52,47,55,https://www.rsssf.org/tabless/slov07.html
+2006/07,Liga,,6,FC Koper,Koper,36,10,15,11,51,46,45,https://www.rsssf.org/tabless/slov07.html
+2006/07,Liga,,7,NK Celje,Celje,36,11,12,13,54,51,45,https://www.rsssf.org/tabless/slov07.html
+2006/07,Liga,,8,Nafta (Lendava),Nafta Lendava,36,12,9,15,45,59,45,https://www.rsssf.org/tabless/slov07.html
+2006/07,Liga,,9,Interblock (Ljubljana),IB 1975 Ljubljana,36,5,11,20,34,68,26,https://www.rsssf.org/tabless/slov07.html
+2006/07,Liga,,10,Bela Krajina (Črnomelj),Bela Krajina,36,5,10,21,38,64,25,https://www.rsssf.org/tabless/slov07.html
+2007/08,Liga,,1,Domžale,Domžale,36,22,10,4,69,28,76,https://en.wikipedia.org/wiki/2007–08_Slovenian_PrvaLiga
+2007/08,Liga,,2,Koper,Koper,36,18,10,8,68,50,64,https://en.wikipedia.org/wiki/2007–08_Slovenian_PrvaLiga
+2007/08,Liga,,3,Gorica,ND Gorica,36,16,9,11,61,50,57,https://en.wikipedia.org/wiki/2007–08_Slovenian_PrvaLiga
+2007/08,Liga,,4,Maribor,Maribor,36,14,10,12,55,46,52,https://en.wikipedia.org/wiki/2007–08_Slovenian_PrvaLiga
+2007/08,Liga,,5,Interblock,IB 1975 Ljubljana,36,14,8,14,49,42,50,https://en.wikipedia.org/wiki/2007–08_Slovenian_PrvaLiga
+2007/08,Liga,,6,Primorje,NK Primorje,36,14,6,16,52,41,48,https://en.wikipedia.org/wiki/2007–08_Slovenian_PrvaLiga
+2007/08,Liga,,7,Nafta,Nafta Lendava,36,12,11,13,43,56,47,https://en.wikipedia.org/wiki/2007–08_Slovenian_PrvaLiga
+2007/08,Liga,,8,Celje,Celje,36,13,6,17,42,51,45,https://en.wikipedia.org/wiki/2007–08_Slovenian_PrvaLiga
+2007/08,Liga,,9,Drava Ptuj,Drava Ptuj,36,13,5,18,45,64,44,https://en.wikipedia.org/wiki/2007–08_Slovenian_PrvaLiga
+2007/08,Liga,,10,Livar,Ivančna Gorica,36,4,5,27,39,95,17,https://en.wikipedia.org/wiki/2007–08_Slovenian_PrvaLiga
+2007/08,Liga,,1,Domžale,Domžale,36,22,10,4,69,28,76,https://www.rsssf.org/tabless/slov08.html
+2007/08,Liga,,2,FC Koper,Koper,36,18,10,8,68,50,64,https://www.rsssf.org/tabless/slov08.html
+2007/08,Liga,,3,ND Gorica,ND Gorica,36,16,9,11,61,50,57,https://www.rsssf.org/tabless/slov08.html
+2007/08,Liga,,4,NK Maribor,Maribor,36,14,10,12,55,46,52,https://www.rsssf.org/tabless/slov08.html
+2007/08,Liga,,5,Interblock (Ljubljana),IB 1975 Ljubljana,36,14,8,14,49,42,50,https://www.rsssf.org/tabless/slov08.html
+2007/08,Liga,,6,Primorje (Ajdovščina),NK Primorje,36,14,6,16,52,41,48,https://www.rsssf.org/tabless/slov08.html
+2007/08,Liga,,7,Nafta (Lendava),Nafta Lendava,36,12,11,13,43,56,47,https://www.rsssf.org/tabless/slov08.html
+2007/08,Liga,,8,NK Celje,Celje,36,13,6,17,42,51,45,https://www.rsssf.org/tabless/slov08.html
+2007/08,Liga,,9,Drava (Ptuj),Drava Ptuj,36,13,5,18,45,64,44,https://www.rsssf.org/tabless/slov08.html
+2007/08,Liga,,10,Livar Ivančna Gorica,Ivančna Gorica,36,4,5,27,39,95,17,https://www.rsssf.org/tabless/slov08.html
+2008/09,Liga,,1,Maribor,Maribor,36,17,12,7,62,44,63,https://en.wikipedia.org/wiki/2008–09_Slovenian_PrvaLiga
+2008/09,Liga,,2,Gorica,ND Gorica,36,17,5,14,60,55,56,https://en.wikipedia.org/wiki/2008–09_Slovenian_PrvaLiga
+2008/09,Liga,,3,Rudar,Rudar Velenje,36,16,7,13,44,39,55,https://en.wikipedia.org/wiki/2008–09_Slovenian_PrvaLiga
+2008/09,Liga,,4,Celje,Celje,36,15,8,13,48,39,53,https://en.wikipedia.org/wiki/2008–09_Slovenian_PrvaLiga
+2008/09,Liga,,5,Domžale,Domžale,36,12,14,10,44,40,50,https://en.wikipedia.org/wiki/2008–09_Slovenian_PrvaLiga
+2008/09,Liga,,6,Interblock,IB 1975 Ljubljana,36,13,8,15,52,51,47,https://en.wikipedia.org/wiki/2008–09_Slovenian_PrvaLiga
+2008/09,Liga,,7,Nafta,Nafta Lendava,36,11,10,15,36,52,43,https://en.wikipedia.org/wiki/2008–09_Slovenian_PrvaLiga
+2008/09,Liga,,8,Koper,Koper,36,10,12,14,39,47,42,https://en.wikipedia.org/wiki/2008–09_Slovenian_PrvaLiga
+2008/09,Liga,,9,Drava Ptuj,Drava Ptuj,36,12,6,18,47,53,42,https://en.wikipedia.org/wiki/2008–09_Slovenian_PrvaLiga
+2008/09,Liga,,10,Primorje,NK Primorje,36,9,14,13,36,48,41,https://en.wikipedia.org/wiki/2008–09_Slovenian_PrvaLiga
+2008/09,Liga,,1,NK Maribor,Maribor,36,17,12,7,62,44,63,https://www.rsssf.org/tabless/slov09.html
+2008/09,Liga,,2,ND Gorica,ND Gorica,36,17,5,14,60,55,56,https://www.rsssf.org/tabless/slov09.html
+2008/09,Liga,,3,Rudar Velenje,Rudar Velenje,36,16,7,13,44,39,55,https://www.rsssf.org/tabless/slov09.html
+2008/09,Liga,,4,NK Celje,Celje,36,15,8,13,48,39,53,https://www.rsssf.org/tabless/slov09.html
+2008/09,Liga,,5,Domžale,Domžale,36,12,14,10,44,40,50,https://www.rsssf.org/tabless/slov09.html
+2008/09,Liga,,6,Interblock (Ljubljana),IB 1975 Ljubljana,36,13,8,15,52,51,47,https://www.rsssf.org/tabless/slov09.html
+2008/09,Liga,,7,Nafta (Lendava),Nafta Lendava,36,11,10,15,36,52,43,https://www.rsssf.org/tabless/slov09.html
+2008/09,Liga,,8,FC Koper,Koper,36,10,12,14,39,47,42,https://www.rsssf.org/tabless/slov09.html
+2008/09,Liga,,9,Drava (Ptuj),Drava Ptuj,36,12,6,18,47,53,42,https://www.rsssf.org/tabless/slov09.html
+2008/09,Liga,,10,Primorje (Ajdovščina),NK Primorje,36,9,14,13,36,48,41,https://www.rsssf.org/tabless/slov09.html
+2009/10,Liga,,1,Koper,Koper,36,21,10,5,59,35,73,https://en.wikipedia.org/wiki/2009–10_Slovenian_PrvaLiga
+2009/10,Liga,,2,Maribor,Maribor,36,18,8,10,58,44,62,https://en.wikipedia.org/wiki/2009–10_Slovenian_PrvaLiga
+2009/10,Liga,,3,Gorica,ND Gorica,36,16,7,13,74,60,55,https://en.wikipedia.org/wiki/2009–10_Slovenian_PrvaLiga
+2009/10,Liga,,4,Olimpija,Olimpija Ljubljana,36,16,7,13,51,33,53,https://en.wikipedia.org/wiki/2009–10_Slovenian_PrvaLiga
+2009/10,Liga,,5,Celje,Celje,36,14,9,13,53,56,51,https://en.wikipedia.org/wiki/2009–10_Slovenian_PrvaLiga
+2009/10,Liga,,6,Nafta,Nafta Lendava,36,14,7,15,51,53,49,https://en.wikipedia.org/wiki/2009–10_Slovenian_PrvaLiga
+2009/10,Liga,,7,Rudar,Rudar Velenje,36,15,4,17,46,52,49,https://en.wikipedia.org/wiki/2009–10_Slovenian_PrvaLiga
+2009/10,Liga,,8,Domžale,Domžale,36,12,9,15,51,59,45,https://en.wikipedia.org/wiki/2009–10_Slovenian_PrvaLiga
+2009/10,Liga,,9,Interblock,IB 1975 Ljubljana,36,9,6,21,35,64,33,https://en.wikipedia.org/wiki/2009–10_Slovenian_PrvaLiga
+2009/10,Liga,,10,Drava Ptuj,Drava Ptuj,36,7,9,20,34,56,30,https://en.wikipedia.org/wiki/2009–10_Slovenian_PrvaLiga
+2009/10,Liga,,1,FC Koper,Koper,36,21,10,5,59,35,73,https://www.rsssf.org/tabless/slov2010.html
+2009/10,Liga,,2,NK Maribor,Maribor,36,18,8,10,58,44,62,https://www.rsssf.org/tabless/slov2010.html
+2009/10,Liga,,3,ND Gorica,ND Gorica,36,16,7,13,74,60,55,https://www.rsssf.org/tabless/slov2010.html
+2009/10,Liga,,4,Olimpija Ljubljana,Olimpija Ljubljana,36,16,7,13,51,33,53,https://www.rsssf.org/tabless/slov2010.html
+2009/10,Liga,,5,NK Celje,Celje,36,14,9,13,53,56,51,https://www.rsssf.org/tabless/slov2010.html
+2009/10,Liga,,6,Nafta (Lendava),Nafta Lendava,36,14,7,15,51,53,49,https://www.rsssf.org/tabless/slov2010.html
+2009/10,Liga,,7,Rudar Velenje,Rudar Velenje,36,15,4,17,46,52,49,https://www.rsssf.org/tabless/slov2010.html
+2009/10,Liga,,8,Domžale,Domžale,36,12,9,15,51,59,45,https://www.rsssf.org/tabless/slov2010.html
+2009/10,Liga,,9,Interblock (Ljubljana),IB 1975 Ljubljana,36,9,6,21,35,64,33,https://www.rsssf.org/tabless/slov2010.html
+2009/10,Liga,,10,Drava (Ptuj),Drava Ptuj,36,7,9,20,34,56,30,https://www.rsssf.org/tabless/slov2010.html
+2010/11,Liga,,1,Maribor,Maribor,36,21,12,3,65,25,75,https://en.wikipedia.org/wiki/2010–11_Slovenian_PrvaLiga
+2010/11,Liga,,2,Domžale,Domžale,36,20,7,9,57,35,67,https://en.wikipedia.org/wiki/2010–11_Slovenian_PrvaLiga
+2010/11,Liga,,3,Koper,Koper,36,17,9,10,57,43,60,https://en.wikipedia.org/wiki/2010–11_Slovenian_PrvaLiga
+2010/11,Liga,,4,Olimpija,Olimpija Ljubljana,36,15,10,11,59,43,55,https://en.wikipedia.org/wiki/2010–11_Slovenian_PrvaLiga
+2010/11,Liga,,5,Gorica,ND Gorica,36,13,9,14,42,53,48,https://en.wikipedia.org/wiki/2010–11_Slovenian_PrvaLiga
+2010/11,Liga,,6,Rudar,Rudar Velenje,36,12,10,14,55,47,46,https://en.wikipedia.org/wiki/2010–11_Slovenian_PrvaLiga
+2010/11,Liga,,7,Triglav Kranj,Triglav Kranj,36,10,9,17,38,59,39,https://en.wikipedia.org/wiki/2010–11_Slovenian_PrvaLiga
+2010/11,Liga,,8,Celje,Celje,36,9,10,17,41,55,37,https://en.wikipedia.org/wiki/2010–11_Slovenian_PrvaLiga
+2010/11,Liga,,9,Nafta,Nafta Lendava,36,10,7,19,47,67,37,https://en.wikipedia.org/wiki/2010–11_Slovenian_PrvaLiga
+2010/11,Liga,,10,Primorje,NK Primorje,36,8,7,21,40,74,31,https://en.wikipedia.org/wiki/2010–11_Slovenian_PrvaLiga
+2010/11,Liga,,1,NK Maribor,Maribor,36,21,12,3,65,25,75,https://www.rsssf.org/tabless/slov2011.html
+2010/11,Liga,,2,NK Domžale,Domžale,36,20,7,9,57,35,67,https://www.rsssf.org/tabless/slov2011.html
+2010/11,Liga,,3,FC Koper,Koper,36,17,9,10,57,43,60,https://www.rsssf.org/tabless/slov2011.html
+2010/11,Liga,,4,Olimpija Ljubljana,Olimpija Ljubljana,36,15,10,11,59,43,55,https://www.rsssf.org/tabless/slov2011.html
+2010/11,Liga,,5,ND Gorica,ND Gorica,36,13,9,14,42,53,48,https://www.rsssf.org/tabless/slov2011.html
+2010/11,Liga,,6,Rudar Velenje,Rudar Velenje,36,12,10,14,58,50,46,https://www.rsssf.org/tabless/slov2011.html
+2010/11,Liga,,7,Triglav Kranj,Triglav Kranj,36,10,9,17,38,59,39,https://www.rsssf.org/tabless/slov2011.html
+2010/11,Liga,,8,NK Celje,Celje,36,9,10,17,41,55,37,https://www.rsssf.org/tabless/slov2011.html
+2010/11,Liga,,9,Nafta (Lendava),Nafta Lendava,36,10,7,19,47,67,37,https://www.rsssf.org/tabless/slov2011.html
+2010/11,Liga,,10,Primorje (Ajdovščina),NK Primorje,36,8,7,21,40,74,31,https://www.rsssf.org/tabless/slov2011.html
+2011/12,Liga,,1,Maribor,Maribor,36,26,7,3,88,35,85,https://en.wikipedia.org/wiki/2011–12_Slovenian_PrvaLiga
+2011/12,Liga,,2,Olimpija,Olimpija Ljubljana,36,19,8,9,60,38,65,https://en.wikipedia.org/wiki/2011–12_Slovenian_PrvaLiga
+2011/12,Liga,,3,Mura 05,ND Mura 05,36,18,5,13,52,46,59,https://en.wikipedia.org/wiki/2011–12_Slovenian_PrvaLiga
+2011/12,Liga,,4,Koper,Koper,36,16,10,10,48,35,58,https://en.wikipedia.org/wiki/2011–12_Slovenian_PrvaLiga
+2011/12,Liga,,5,Gorica,ND Gorica,36,14,11,11,49,37,53,https://en.wikipedia.org/wiki/2011–12_Slovenian_PrvaLiga
+2011/12,Liga,,6,Rudar,Rudar Velenje,36,11,10,15,55,54,43,https://en.wikipedia.org/wiki/2011–12_Slovenian_PrvaLiga
+2011/12,Liga,,7,Domžale,Domžale,36,11,7,18,39,52,40,https://en.wikipedia.org/wiki/2011–12_Slovenian_PrvaLiga
+2011/12,Liga,,8,Celje,Celje,36,9,10,17,44,56,37,https://en.wikipedia.org/wiki/2011–12_Slovenian_PrvaLiga
+2011/12,Liga,,9,Triglav Kranj,Triglav Kranj,36,9,6,21,22,67,33,https://en.wikipedia.org/wiki/2011–12_Slovenian_PrvaLiga
+2011/12,Liga,,10,Nafta,Nafta Lendava,36,5,10,21,34,71,25,https://en.wikipedia.org/wiki/2011–12_Slovenian_PrvaLiga
+2011/12,Liga,,1,NK Maribor,Maribor,36,26,7,3,88,35,85,https://www.rsssf.org/tabless/slov2012.html
+2011/12,Liga,,2,Olimpija Ljubljana,Olimpija Ljubljana,36,19,8,9,60,38,65,https://www.rsssf.org/tabless/slov2012.html
+2011/12,Liga,,3,Mura 05 (Murska Sobota),ND Mura 05,36,18,5,13,52,46,59,https://www.rsssf.org/tabless/slov2012.html
+2011/12,Liga,,4,FC Koper,Koper,36,16,10,10,48,35,58,https://www.rsssf.org/tabless/slov2012.html
+2011/12,Liga,,5,ND Gorica,ND Gorica,36,14,11,11,49,37,53,https://www.rsssf.org/tabless/slov2012.html
+2011/12,Liga,,6,Rudar Velenje,Rudar Velenje,36,11,10,15,55,54,43,https://www.rsssf.org/tabless/slov2012.html
+2011/12,Liga,,7,NK Domžale,Domžale,36,11,7,18,39,52,40,https://www.rsssf.org/tabless/slov2012.html
+2011/12,Liga,,8,NK Celje,Celje,36,9,10,17,44,56,37,https://www.rsssf.org/tabless/slov2012.html
+2011/12,Liga,,9,Triglav Kranj,Triglav Kranj,36,9,6,21,22,67,33,https://www.rsssf.org/tabless/slov2012.html
+2011/12,Liga,,10,Nafta (Lendava),Nafta Lendava,36,5,10,21,34,71,25,https://www.rsssf.org/tabless/slov2012.html
+2012/13,Liga,,1,Maribor,Maribor,36,24,6,6,80,35,78,https://en.wikipedia.org/wiki/2012–13_Slovenian_PrvaLiga
+2012/13,Liga,,2,Olimpija,Olimpija Ljubljana,36,21,7,8,73,35,70,https://en.wikipedia.org/wiki/2012–13_Slovenian_PrvaLiga
+2012/13,Liga,,3,Domžale,Domžale,36,17,9,10,42,34,60,https://en.wikipedia.org/wiki/2012–13_Slovenian_PrvaLiga
+2012/13,Liga,,4,Koper,Koper,36,14,13,9,52,42,55,https://en.wikipedia.org/wiki/2012–13_Slovenian_PrvaLiga
+2012/13,Liga,,5,Celje,Celje,36,12,13,11,39,39,49,https://en.wikipedia.org/wiki/2012–13_Slovenian_PrvaLiga
+2012/13,Liga,,6,Gorica,ND Gorica,36,10,11,15,45,60,41,https://en.wikipedia.org/wiki/2012–13_Slovenian_PrvaLiga
+2012/13,Liga,,7,Rudar,Rudar Velenje,36,11,7,18,42,59,40,https://en.wikipedia.org/wiki/2012–13_Slovenian_PrvaLiga
+2012/13,Liga,,8,Triglav Kranj,Triglav Kranj,36,9,11,16,35,50,38,https://en.wikipedia.org/wiki/2012–13_Slovenian_PrvaLiga
+2012/13,Liga,,9,Mura 05,ND Mura 05,36,9,6,21,43,66,33,https://en.wikipedia.org/wiki/2012–13_Slovenian_PrvaLiga
+2012/13,Liga,,10,Aluminij,Aluminij,36,7,9,20,36,67,30,https://en.wikipedia.org/wiki/2012–13_Slovenian_PrvaLiga
+2012/13,Liga,,1,NK Maribor,Maribor,36,24,6,6,80,35,78,https://www.rsssf.org/tabless/slov2013.html
+2012/13,Liga,,2,Olimpija Ljubljana,Olimpija Ljubljana,36,21,7,8,73,35,70,https://www.rsssf.org/tabless/slov2013.html
+2012/13,Liga,,3,NK Domžale,Domžale,36,17,9,10,42,34,60,https://www.rsssf.org/tabless/slov2013.html
+2012/13,Liga,,4,FC Koper,Koper,36,14,13,9,52,42,55,https://www.rsssf.org/tabless/slov2013.html
+2012/13,Liga,,5,NK Celje,Celje,36,12,13,11,39,39,49,https://www.rsssf.org/tabless/slov2013.html
+2012/13,Liga,,6,ND Gorica,ND Gorica,36,10,11,15,45,60,41,https://www.rsssf.org/tabless/slov2013.html
+2012/13,Liga,,7,Rudar Velenje,Rudar Velenje,36,11,7,18,42,59,40,https://www.rsssf.org/tabless/slov2013.html
+2012/13,Liga,,8,Triglav Kranj,Triglav Kranj,36,9,11,16,35,50,38,https://www.rsssf.org/tabless/slov2013.html
+2012/13,Liga,,9,Mura 05 (Murska Sobota),ND Mura 05,36,9,6,21,43,66,33,https://www.rsssf.org/tabless/slov2013.html
+2012/13,Liga,,10,Aluminij (Kidričevo),Aluminij,36,7,9,20,36,67,30,https://www.rsssf.org/tabless/slov2013.html
+2013/14,Liga,,1,Maribor,Maribor,36,24,5,7,78,31,77,https://en.wikipedia.org/wiki/2013–14_Slovenian_PrvaLiga
+2013/14,Liga,,2,Koper,Koper,36,21,6,9,52,36,69,https://en.wikipedia.org/wiki/2013–14_Slovenian_PrvaLiga
+2013/14,Liga,,3,Rudar,Rudar Velenje,36,18,9,9,55,33,63,https://en.wikipedia.org/wiki/2013–14_Slovenian_PrvaLiga
+2013/14,Liga,,4,Gorica,ND Gorica,36,16,10,10,60,32,58,https://en.wikipedia.org/wiki/2013–14_Slovenian_PrvaLiga
+2013/14,Liga,,5,Zavrč,Zavrč,36,16,5,15,58,63,53,https://en.wikipedia.org/wiki/2013–14_Slovenian_PrvaLiga
+2013/14,Liga,,6,Domžale,Domžale,36,10,15,11,47,36,45,https://en.wikipedia.org/wiki/2013–14_Slovenian_PrvaLiga
+2013/14,Liga,,7,Olimpija,Olimpija Ljubljana,36,12,6,18,38,56,42,https://en.wikipedia.org/wiki/2013–14_Slovenian_PrvaLiga
+2013/14,Liga,,8,Celje,Celje,36,10,7,19,30,58,37,https://en.wikipedia.org/wiki/2013–14_Slovenian_PrvaLiga
+2013/14,Liga,,9,Krka,Krka,36,8,7,21,31,64,31,https://en.wikipedia.org/wiki/2013–14_Slovenian_PrvaLiga
+2013/14,Liga,,10,Triglav Kranj,Triglav Kranj,36,6,8,22,34,74,26,https://en.wikipedia.org/wiki/2013–14_Slovenian_PrvaLiga
+2013/14,Liga,,1,NK Maribor,Maribor,36,24,5,7,78,31,77,https://www.rsssf.org/tabless/slov2014.html
+2013/14,Liga,,2,FC Koper,Koper,36,21,6,9,52,36,69,https://www.rsssf.org/tabless/slov2014.html
+2013/14,Liga,,3,Rudar Velenje,Rudar Velenje,36,18,9,9,55,33,63,https://www.rsssf.org/tabless/slov2014.html
+2013/14,Liga,,4,ND Gorica,ND Gorica,36,16,10,10,60,32,58,https://www.rsssf.org/tabless/slov2014.html
+2013/14,Liga,,5,NK Zavrč,Zavrč,36,16,5,15,58,63,53,https://www.rsssf.org/tabless/slov2014.html
+2013/14,Liga,,6,NK Domžale,Domžale,36,10,15,11,47,36,45,https://www.rsssf.org/tabless/slov2014.html
+2013/14,Liga,,7,Olimpija Ljubljana,Olimpija Ljubljana,36,12,6,18,38,56,42,https://www.rsssf.org/tabless/slov2014.html
+2013/14,Liga,,8,NK Celje,Celje,36,10,7,19,30,58,37,https://www.rsssf.org/tabless/slov2014.html
+2013/14,Liga,,9,NK Krka,Krka,36,8,7,21,31,64,31,https://www.rsssf.org/tabless/slov2014.html
+2013/14,Liga,,10,Triglav Kranj,Triglav Kranj,36,6,8,22,34,74,26,https://www.rsssf.org/tabless/slov2014.html
+2014/15,Liga,,1,Maribor,Maribor,36,24,7,5,74,32,79,https://en.wikipedia.org/wiki/2014–15_Slovenian_PrvaLiga
+2014/15,Liga,,2,Celje,Celje,36,20,10,6,58,31,70,https://en.wikipedia.org/wiki/2014–15_Slovenian_PrvaLiga
+2014/15,Liga,,3,Domžale,Domžale,36,21,5,10,52,22,68,https://en.wikipedia.org/wiki/2014–15_Slovenian_PrvaLiga
+2014/15,Liga,,4,Olimpija,Olimpija Ljubljana,36,17,10,9,55,32,61,https://en.wikipedia.org/wiki/2014–15_Slovenian_PrvaLiga
+2014/15,Liga,,5,Zavrč,Zavrč,36,15,4,17,38,52,49,https://en.wikipedia.org/wiki/2014–15_Slovenian_PrvaLiga
+2014/15,Liga,,6,Rudar,Rudar Velenje,36,12,10,14,44,43,46,https://en.wikipedia.org/wiki/2014–15_Slovenian_PrvaLiga
+2014/15,Liga,,7,Krka,Krka,36,11,7,18,38,54,40,https://en.wikipedia.org/wiki/2014–15_Slovenian_PrvaLiga
+2014/15,Liga,,8,Koper,Koper,36,12,4,20,35,58,40,https://en.wikipedia.org/wiki/2014–15_Slovenian_PrvaLiga
+2014/15,Liga,,9,Gorica,ND Gorica,36,10,7,19,40,46,37,https://en.wikipedia.org/wiki/2014–15_Slovenian_PrvaLiga
+2014/15,Liga,,10,Radomlje,Radomlje,36,4,4,28,21,85,16,https://en.wikipedia.org/wiki/2014–15_Slovenian_PrvaLiga
+2014/15,Liga,,1,NK Maribor,Maribor,36,24,7,5,74,32,79,https://www.rsssf.org/tabless/slov2015.html
+2014/15,Liga,,2,NK Celje,Celje,36,20,10,6,58,31,70,https://www.rsssf.org/tabless/slov2015.html
+2014/15,Liga,,3,NK Domžale,Domžale,36,21,5,10,52,22,68,https://www.rsssf.org/tabless/slov2015.html
+2014/15,Liga,,4,Olimpija Ljubljana,Olimpija Ljubljana,36,17,10,9,55,32,61,https://www.rsssf.org/tabless/slov2015.html
+2014/15,Liga,,5,NK Zavrč,Zavrč,36,15,4,17,38,52,49,https://www.rsssf.org/tabless/slov2015.html
+2014/15,Liga,,6,Rudar Velenje,Rudar Velenje,36,12,10,14,44,43,46,https://www.rsssf.org/tabless/slov2015.html
+2014/15,Liga,,7,NK Krka,Krka,36,11,7,18,38,54,40,https://www.rsssf.org/tabless/slov2015.html
+2014/15,Liga,,8,FC Koper,Koper,36,12,4,20,35,58,40,https://www.rsssf.org/tabless/slov2015.html
+2014/15,Liga,,9,ND Gorica,ND Gorica,36,10,7,19,40,46,37,https://www.rsssf.org/tabless/slov2015.html
+2014/15,Liga,,10,NK Radomlje,Radomlje,36,4,4,28,21,85,16,https://www.rsssf.org/tabless/slov2015.html
+2015/16,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana,36,22,8,6,75,25,74,https://en.wikipedia.org/wiki/2015–16_Slovenian_PrvaLiga
+2015/16,Liga,,2,Maribor,Maribor,36,19,11,6,78,37,68,https://en.wikipedia.org/wiki/2015–16_Slovenian_PrvaLiga
+2015/16,Liga,,3,Domžale,Domžale,36,14,13,9,46,31,55,https://en.wikipedia.org/wiki/2015–16_Slovenian_PrvaLiga
+2015/16,Liga,,4,Gorica,ND Gorica,36,15,7,14,48,49,52,https://en.wikipedia.org/wiki/2015–16_Slovenian_PrvaLiga
+2015/16,Liga,,5,Celje,Celje,36,11,12,13,32,46,45,https://en.wikipedia.org/wiki/2015–16_Slovenian_PrvaLiga
+2015/16,Liga,,6,Krško,Krško,36,10,11,15,24,48,41,https://en.wikipedia.org/wiki/2015–16_Slovenian_PrvaLiga
+2015/16,Liga,,7,Rudar Velenje,Rudar Velenje,36,11,8,17,34,52,41,https://en.wikipedia.org/wiki/2015–16_Slovenian_PrvaLiga
+2015/16,Liga,,8,Koper,Koper,36,11,7,18,40,54,40,https://en.wikipedia.org/wiki/2015–16_Slovenian_PrvaLiga
+2015/16,Liga,,9,Zavrč,Zavrč,36,9,13,14,32,41,40,https://en.wikipedia.org/wiki/2015–16_Slovenian_PrvaLiga
+2015/16,Liga,,10,Krka,Krka,36,8,10,18,30,56,34,https://en.wikipedia.org/wiki/2015–16_Slovenian_PrvaLiga
+2015/16,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana,36,22,8,6,75,25,74,https://www.rsssf.org/tabless/slov2016.html
+2015/16,Liga,,2,NK Maribor,Maribor,36,19,11,6,78,37,68,https://www.rsssf.org/tabless/slov2016.html
+2015/16,Liga,,3,NK Domžale,Domžale,36,14,13,9,46,31,55,https://www.rsssf.org/tabless/slov2016.html
+2015/16,Liga,,4,ND Gorica,ND Gorica,36,15,7,14,48,49,52,https://www.rsssf.org/tabless/slov2016.html
+2015/16,Liga,,5,NK Celje,Celje,36,11,12,13,32,46,45,https://www.rsssf.org/tabless/slov2016.html
+2015/16,Liga,,6,NK Krško,Krško,36,10,11,15,24,48,41,https://www.rsssf.org/tabless/slov2016.html
+2015/16,Liga,,7,Rudar Velenje,Rudar Velenje,36,11,8,17,34,52,41,https://www.rsssf.org/tabless/slov2016.html
+2015/16,Liga,,8,FC Koper,Koper,36,11,7,18,40,54,40,https://www.rsssf.org/tabless/slov2016.html
+2015/16,Liga,,9,NK Zavrč,Zavrč,36,9,13,14,32,41,40,https://www.rsssf.org/tabless/slov2016.html
+2015/16,Liga,,10,NK Krka,Krka,36,8,10,18,30,56,34,https://www.rsssf.org/tabless/slov2016.html
+2016/17,Liga,,1,Maribor,Maribor,36,21,10,5,63,30,73,https://en.wikipedia.org/wiki/2016–17_Slovenian_PrvaLiga
+2016/17,Liga,,2,Gorica,ND Gorica,36,16,12,8,48,39,60,https://en.wikipedia.org/wiki/2016–17_Slovenian_PrvaLiga
+2016/17,Liga,,3,Olimpija Ljubljana,Olimpija Ljubljana,36,17,9,10,49,35,60,https://en.wikipedia.org/wiki/2016–17_Slovenian_PrvaLiga
+2016/17,Liga,,4,Domžale,Domžale,36,16,8,12,63,45,56,https://en.wikipedia.org/wiki/2016–17_Slovenian_PrvaLiga
+2016/17,Liga,,5,Celje,Celje,36,15,10,11,48,39,55,https://en.wikipedia.org/wiki/2016–17_Slovenian_PrvaLiga
+2016/17,Liga,,6,Koper,Koper,36,12,14,10,43,40,50,https://en.wikipedia.org/wiki/2016–17_Slovenian_PrvaLiga
+2016/17,Liga,,7,Rudar Velenje,Rudar Velenje,36,10,11,15,49,53,41,https://en.wikipedia.org/wiki/2016–17_Slovenian_PrvaLiga
+2016/17,Liga,,8,Krško,Krško,36,8,15,13,39,50,39,https://en.wikipedia.org/wiki/2016–17_Slovenian_PrvaLiga
+2016/17,Liga,,9,Aluminij,Aluminij,36,9,11,16,38,52,38,https://en.wikipedia.org/wiki/2016–17_Slovenian_PrvaLiga
+2016/17,Liga,,10,Radomlje,Radomlje,36,1,10,25,23,80,13,https://en.wikipedia.org/wiki/2016–17_Slovenian_PrvaLiga
+2016/17,Liga,,1,NK Maribor,Maribor,36,21,10,5,63,30,73,https://www.rsssf.org/tabless/slov2017.html
+2016/17,Liga,,2,Olimpija Ljubljana,Olimpija Ljubljana,36,17,9,10,49,35,60,https://www.rsssf.org/tabless/slov2017.html
+2016/17,Liga,,3,ND Gorica,ND Gorica,36,16,12,8,48,39,60,https://www.rsssf.org/tabless/slov2017.html
+2016/17,Liga,,4,NK Domžale,Domžale,36,16,8,12,63,45,56,https://www.rsssf.org/tabless/slov2017.html
+2016/17,Liga,,5,NK Celje,Celje,36,15,10,11,48,39,55,https://www.rsssf.org/tabless/slov2017.html
+2016/17,Liga,,6,FC Koper,Koper,36,12,14,10,43,40,50,https://www.rsssf.org/tabless/slov2017.html
+2016/17,Liga,,7,Rudar Velenje,Rudar Velenje,36,10,11,15,49,53,41,https://www.rsssf.org/tabless/slov2017.html
+2016/17,Liga,,8,NK Krško,Krško,36,8,15,13,39,50,39,https://www.rsssf.org/tabless/slov2017.html
+2016/17,Liga,,9,Aluminij Kidričevo,Aluminij,36,9,11,16,38,52,38,https://www.rsssf.org/tabless/slov2017.html
+2016/17,Liga,,10,NK Radomlje,Radomlje,36,1,10,25,23,80,13,https://www.rsssf.org/tabless/slov2017.html
+2017/18,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana,36,23,11,2,61,17,80,https://en.wikipedia.org/wiki/2017–18_Slovenian_PrvaLiga
+2017/18,Liga,,2,Maribor,Maribor,36,24,8,4,76,28,80,https://en.wikipedia.org/wiki/2017–18_Slovenian_PrvaLiga
+2017/18,Liga,,3,Domžale,Domžale,36,22,7,7,79,31,73,https://en.wikipedia.org/wiki/2017–18_Slovenian_PrvaLiga
+2017/18,Liga,,4,Rudar Velenje,Rudar Velenje,36,15,5,16,50,49,50,https://en.wikipedia.org/wiki/2017–18_Slovenian_PrvaLiga
+2017/18,Liga,,5,Celje,Celje,36,14,8,14,56,51,50,https://en.wikipedia.org/wiki/2017–18_Slovenian_PrvaLiga
+2017/18,Liga,,6,Gorica,ND Gorica,36,14,5,17,40,48,47,https://en.wikipedia.org/wiki/2017–18_Slovenian_PrvaLiga
+2017/18,Liga,,7,Krško,Krško,36,9,7,20,36,61,34,https://en.wikipedia.org/wiki/2017–18_Slovenian_PrvaLiga
+2017/18,Liga,,8,Aluminij,Aluminij,36,8,9,19,40,63,33,https://en.wikipedia.org/wiki/2017–18_Slovenian_PrvaLiga
+2017/18,Liga,,9,Triglav Kranj,Triglav Kranj,36,7,7,22,29,68,28,https://en.wikipedia.org/wiki/2017–18_Slovenian_PrvaLiga
+2017/18,Liga,,10,Ankaran,Ankaran,36,5,11,20,33,84,26,https://en.wikipedia.org/wiki/2017–18_Slovenian_PrvaLiga
+2017/18,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana,36,23,11,2,61,17,80,https://www.rsssf.org/tabless/slov2018.html
+2017/18,Liga,,2,NK Maribor,Maribor,36,24,8,4,76,28,80,https://www.rsssf.org/tabless/slov2018.html
+2017/18,Liga,,3,NK Domžale,Domžale,36,22,7,7,79,31,73,https://www.rsssf.org/tabless/slov2018.html
+2017/18,Liga,,4,Rudar Velenje,Rudar Velenje,36,15,5,16,50,49,50,https://www.rsssf.org/tabless/slov2018.html
+2017/18,Liga,,5,NK Celje,Celje,36,14,8,14,56,51,50,https://www.rsssf.org/tabless/slov2018.html
+2017/18,Liga,,6,ND Gorica,ND Gorica,36,14,5,17,40,48,47,https://www.rsssf.org/tabless/slov2018.html
+2017/18,Liga,,7,NK Krško,Krško,36,9,7,20,36,61,34,https://www.rsssf.org/tabless/slov2018.html
+2017/18,Liga,,8,NK Aluminij Kidričevo,Aluminij,36,8,9,19,40,63,33,https://www.rsssf.org/tabless/slov2018.html
+2017/18,Liga,,9,NK Triglav Kranj,Triglav Kranj,36,7,7,22,29,68,28,https://www.rsssf.org/tabless/slov2018.html
+2017/18,Liga,,10,NK Ankaran Hrvatini,Ankaran,36,5,11,20,33,84,26,https://www.rsssf.org/tabless/slov2018.html
+2018/19,Liga,,1,Maribor,Maribor,36,23,9,4,82,34,78,https://en.wikipedia.org/wiki/2018–19_Slovenian_PrvaLiga
+2018/19,Liga,,2,Olimpija Ljubljana,Olimpija Ljubljana,36,20,9,7,73,47,69,https://en.wikipedia.org/wiki/2018–19_Slovenian_PrvaLiga
+2018/19,Liga,,3,Domžale,Domžale,36,18,9,9,76,47,63,https://en.wikipedia.org/wiki/2018–19_Slovenian_PrvaLiga
+2018/19,Liga,,4,Mura,NŠ Mura,36,13,13,10,53,37,52,https://en.wikipedia.org/wiki/2018–19_Slovenian_PrvaLiga
+2018/19,Liga,,5,Celje,Celje,36,12,13,11,45,51,49,https://en.wikipedia.org/wiki/2018–19_Slovenian_PrvaLiga
+2018/19,Liga,,6,Aluminij,Aluminij,36,14,6,16,50,53,48,https://en.wikipedia.org/wiki/2018–19_Slovenian_PrvaLiga
+2018/19,Liga,,7,Rudar Velenje,Rudar Velenje,36,12,7,17,50,73,43,https://en.wikipedia.org/wiki/2018–19_Slovenian_PrvaLiga
+2018/19,Liga,,8,Triglav Kranj,Triglav Kranj,36,10,7,19,51,83,37,https://en.wikipedia.org/wiki/2018–19_Slovenian_PrvaLiga
+2018/19,Liga,,9,Gorica,ND Gorica,36,7,10,19,44,63,31,https://en.wikipedia.org/wiki/2018–19_Slovenian_PrvaLiga
+2018/19,Liga,,10,Krško,Krško,36,5,9,22,29,65,24,https://en.wikipedia.org/wiki/2018–19_Slovenian_PrvaLiga
+2018/19,Liga,,1,NK Maribor,Maribor,36,23,9,4,82,34,78,https://www.rsssf.org/tabless/slov2019.html
+2018/19,Liga,,2,Olimpija Ljubljana,Olimpija Ljubljana,36,20,9,7,73,47,69,https://www.rsssf.org/tabless/slov2019.html
+2018/19,Liga,,3,NK Domžale,Domžale,36,18,9,9,76,47,63,https://www.rsssf.org/tabless/slov2019.html
+2018/19,Liga,,4,NŠ Mura (Murska Sobota),NŠ Mura,36,13,13,10,53,37,52,https://www.rsssf.org/tabless/slov2019.html
+2018/19,Liga,,5,NK Celje,Celje,36,12,13,11,45,51,49,https://www.rsssf.org/tabless/slov2019.html
+2018/19,Liga,,6,NK Aluminij Kidričevo,Aluminij,36,14,6,16,50,53,48,https://www.rsssf.org/tabless/slov2019.html
+2018/19,Liga,,7,Rudar Velenje,Rudar Velenje,36,12,7,17,50,73,43,https://www.rsssf.org/tabless/slov2019.html
+2018/19,Liga,,8,NK Triglav Kranj,Triglav Kranj,36,10,7,19,51,83,37,https://www.rsssf.org/tabless/slov2019.html
+2018/19,Liga,,9,ND Gorica,ND Gorica,36,7,10,19,44,63,31,https://www.rsssf.org/tabless/slov2019.html
+2018/19,Liga,,10,NK Krško,Krško,36,5,9,22,29,65,24,https://www.rsssf.org/tabless/slov2019.html
+2019/20,Liga,,1,Celje,Celje,36,19,12,5,74,36,69,https://en.wikipedia.org/wiki/2019–20_Slovenian_PrvaLiga
+2019/20,Liga,,2,Maribor,Maribor,36,20,7,9,66,39,67,https://en.wikipedia.org/wiki/2019–20_Slovenian_PrvaLiga
+2019/20,Liga,,3,Olimpija,Olimpija Ljubljana,36,20,7,9,73,44,67,https://en.wikipedia.org/wiki/2019–20_Slovenian_PrvaLiga
+2019/20,Liga,,4,Mura,NŠ Mura,36,14,14,8,54,42,56,https://en.wikipedia.org/wiki/2019–20_Slovenian_PrvaLiga
+2019/20,Liga,,5,Aluminij,Aluminij,36,16,7,13,58,48,55,https://en.wikipedia.org/wiki/2019–20_Slovenian_PrvaLiga
+2019/20,Liga,,6,Bravo,Bravo,36,13,10,13,50,53,49,https://en.wikipedia.org/wiki/2019–20_Slovenian_PrvaLiga
+2019/20,Liga,,7,Tabor Sežana,Tabor Sežana,36,13,7,16,45,51,46,https://en.wikipedia.org/wiki/2019–20_Slovenian_PrvaLiga
+2019/20,Liga,,8,Domžale,Domžale,36,12,7,17,52,64,43,https://en.wikipedia.org/wiki/2019–20_Slovenian_PrvaLiga
+2019/20,Liga,,9,Triglav Kranj,Triglav Kranj,36,9,5,22,44,87,32,https://en.wikipedia.org/wiki/2019–20_Slovenian_PrvaLiga
+2019/20,Liga,,10,Rudar Velenje,Rudar Velenje,36,0,12,24,28,80,12,https://en.wikipedia.org/wiki/2019–20_Slovenian_PrvaLiga
+2019/20,Liga,,1,NK Celje,Celje,36,19,12,5,74,36,69,https://www.rsssf.org/tabless/slov2020.html
+2019/20,Liga,,2,Olimpija Ljubljana,Olimpija Ljubljana,36,20,7,9,73,44,67,https://www.rsssf.org/tabless/slov2020.html
+2019/20,Liga,,3,NK Maribor,Maribor,36,20,7,9,66,39,67,https://www.rsssf.org/tabless/slov2020.html
+2019/20,Liga,,4,NŠ Mura (Murska Sobota),NŠ Mura,36,14,14,8,54,42,56,https://www.rsssf.org/tabless/slov2020.html
+2019/20,Liga,,5,NK Aluminij Kidričevo,Aluminij,36,16,7,13,58,48,55,https://www.rsssf.org/tabless/slov2020.html
+2019/20,Liga,,6,NK Bravo (Ljubljana),Bravo,36,13,10,13,50,53,49,https://www.rsssf.org/tabless/slov2020.html
+2019/20,Liga,,7,Tabor Sežana,Tabor Sežana,36,13,7,16,45,51,46,https://www.rsssf.org/tabless/slov2020.html
+2019/20,Liga,,8,NK Domžale,Domžale,36,12,7,17,52,64,43,https://www.rsssf.org/tabless/slov2020.html
+2019/20,Liga,,9,NK Triglav Kranj,Triglav Kranj,36,9,5,22,44,87,32,https://www.rsssf.org/tabless/slov2020.html
+2019/20,Liga,,10,Rudar Velenje,Rudar Velenje,36,0,12,24,28,80,12,https://www.rsssf.org/tabless/slov2020.html
+2020/21,Liga,,1,Mura,NŠ Mura,36,17,12,7,50,26,63,https://en.wikipedia.org/wiki/2020–21_Slovenian_PrvaLiga
+2020/21,Liga,,2,Maribor,Maribor,36,17,12,7,64,41,63,https://en.wikipedia.org/wiki/2020–21_Slovenian_PrvaLiga
+2020/21,Liga,,3,Olimpija Ljubljana,Olimpija Ljubljana,36,16,11,9,45,35,59,https://en.wikipedia.org/wiki/2020–21_Slovenian_PrvaLiga
+2020/21,Liga,,4,Domžale,Domžale,36,14,13,9,52,41,55,https://en.wikipedia.org/wiki/2020–21_Slovenian_PrvaLiga
+2020/21,Liga,,5,Bravo,Bravo,36,10,15,11,39,39,45,https://en.wikipedia.org/wiki/2020–21_Slovenian_PrvaLiga
+2020/21,Liga,,6,Tabor Sežana,Tabor Sežana,36,12,8,16,40,44,44,https://en.wikipedia.org/wiki/2020–21_Slovenian_PrvaLiga
+2020/21,Liga,,7,Celje,Celje,36,12,7,17,36,41,43,https://en.wikipedia.org/wiki/2020–21_Slovenian_PrvaLiga
+2020/21,Liga,,8,Aluminij,Aluminij,36,10,13,13,31,41,43,https://en.wikipedia.org/wiki/2020–21_Slovenian_PrvaLiga
+2020/21,Liga,,9,Koper,Koper,36,11,9,16,41,56,42,https://en.wikipedia.org/wiki/2020–21_Slovenian_PrvaLiga
+2020/21,Liga,,10,Gorica,ND Gorica,36,7,8,21,24,58,29,https://en.wikipedia.org/wiki/2020–21_Slovenian_PrvaLiga
+2020/21,Liga,,1,NŠ Mura (Murska Sobota),NŠ Mura,36,17,12,7,50,26,63,https://www.rsssf.org/tabless/slov2021.html
+2020/21,Liga,,2,NK Maribor,Maribor,36,17,12,7,64,41,63,https://www.rsssf.org/tabless/slov2021.html
+2020/21,Liga,,3,Olimpija Ljubljana,Olimpija Ljubljana,36,16,11,9,45,35,59,https://www.rsssf.org/tabless/slov2021.html
+2020/21,Liga,,4,NK Domžale,Domžale,36,14,13,9,52,41,55,https://www.rsssf.org/tabless/slov2021.html
+2020/21,Liga,,5,NK Bravo (Ljubljana),Bravo,36,10,15,11,39,39,45,https://www.rsssf.org/tabless/slov2021.html
+2020/21,Liga,,6,Tabor Sežana,Tabor Sežana,36,12,8,16,40,44,44,https://www.rsssf.org/tabless/slov2021.html
+2020/21,Liga,,7,NK Aluminij Kidričevo,Aluminij,36,10,13,13,31,41,43,https://www.rsssf.org/tabless/slov2021.html
+2020/21,Liga,,8,NK Celje,Celje,36,12,7,17,36,41,43,https://www.rsssf.org/tabless/slov2021.html
+2020/21,Liga,,9,FC Koper,Koper,36,11,9,16,41,56,42,https://www.rsssf.org/tabless/slov2021.html
+2020/21,Liga,,10,ND Gorica,ND Gorica,36,7,8,21,24,58,29,https://www.rsssf.org/tabless/slov2021.html
+2021/22,Liga,,1,Maribor,Maribor,36,21,7,8,57,37,70,https://en.wikipedia.org/wiki/2021–22_Slovenian_PrvaLiga
+2021/22,Liga,,2,Koper,Koper,36,19,10,7,54,38,67,https://en.wikipedia.org/wiki/2021–22_Slovenian_PrvaLiga
+2021/22,Liga,,3,Olimpija Ljubljana,Olimpija Ljubljana,36,18,8,10,53,38,62,https://en.wikipedia.org/wiki/2021–22_Slovenian_PrvaLiga
+2021/22,Liga,,4,Mura,NŠ Mura,36,15,12,9,57,50,57,https://en.wikipedia.org/wiki/2021–22_Slovenian_PrvaLiga
+2021/22,Liga,,5,Bravo,Bravo,36,13,10,13,33,33,49,https://en.wikipedia.org/wiki/2021–22_Slovenian_PrvaLiga
+2021/22,Liga,,6,Radomlje,Radomlje,36,12,10,14,47,52,46,https://en.wikipedia.org/wiki/2021–22_Slovenian_PrvaLiga
+2021/22,Liga,,7,Domžale,Domžale,36,11,12,13,47,46,45,https://en.wikipedia.org/wiki/2021–22_Slovenian_PrvaLiga
+2021/22,Liga,,8,Celje,Celje,36,12,6,18,46,50,42,https://en.wikipedia.org/wiki/2021–22_Slovenian_PrvaLiga
+2021/22,Liga,,9,Tabor Sežana,Tabor Sežana,36,7,9,20,30,41,30,https://en.wikipedia.org/wiki/2021–22_Slovenian_PrvaLiga
+2021/22,Liga,,10,Aluminij,Aluminij,36,4,12,20,33,72,24,https://en.wikipedia.org/wiki/2021–22_Slovenian_PrvaLiga
+2021/22,Liga,,1,NK Maribor,Maribor,36,21,7,8,57,37,70,https://www.rsssf.org/tabless/slov2022.html
+2021/22,Liga,,2,FC Koper,Koper,36,19,10,7,54,38,67,https://www.rsssf.org/tabless/slov2022.html
+2021/22,Liga,,3,Olimpija Ljubljana,Olimpija Ljubljana,36,18,8,10,53,38,62,https://www.rsssf.org/tabless/slov2022.html
+2021/22,Liga,,4,NŠ Mura (Murska Sobota),NŠ Mura,36,15,12,9,57,50,57,https://www.rsssf.org/tabless/slov2022.html
+2021/22,Liga,,5,NK Bravo (Ljubljana),Bravo,36,13,10,13,33,33,49,https://www.rsssf.org/tabless/slov2022.html
+2021/22,Liga,,6,NK Kalcer Radomlje,Radomlje,36,12,10,14,47,52,46,https://www.rsssf.org/tabless/slov2022.html
+2021/22,Liga,,7,NK Domžale,Domžale,36,11,12,13,47,46,45,https://www.rsssf.org/tabless/slov2022.html
+2021/22,Liga,,8,NK Celje,Celje,36,12,6,18,46,50,42,https://www.rsssf.org/tabless/slov2022.html
+2021/22,Liga,,9,Tabor Sežana,Tabor Sežana,36,7,9,20,30,41,30,https://www.rsssf.org/tabless/slov2022.html
+2021/22,Liga,,10,NK Aluminij Kidričevo,Aluminij,36,4,12,20,33,72,24,https://www.rsssf.org/tabless/slov2022.html
+2022/23,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana,36,23,4,9,60,39,73,https://en.wikipedia.org/wiki/2022–23_Slovenian_PrvaLiga
+2022/23,Liga,,2,Celje,Celje,36,19,10,7,53,34,67,https://en.wikipedia.org/wiki/2022–23_Slovenian_PrvaLiga
+2022/23,Liga,,3,Maribor,Maribor,36,18,8,10,70,43,62,https://en.wikipedia.org/wiki/2022–23_Slovenian_PrvaLiga
+2022/23,Liga,,4,Domžale,Domžale,36,13,13,10,50,42,52,https://en.wikipedia.org/wiki/2022–23_Slovenian_PrvaLiga
+2022/23,Liga,,5,Mura,NŠ Mura,36,13,13,10,50,45,52,https://en.wikipedia.org/wiki/2022–23_Slovenian_PrvaLiga
+2022/23,Liga,,6,Koper,Koper,36,14,8,14,46,40,50,https://en.wikipedia.org/wiki/2022–23_Slovenian_PrvaLiga
+2022/23,Liga,,7,Radomlje,Radomlje,36,10,14,12,35,53,44,https://en.wikipedia.org/wiki/2022–23_Slovenian_PrvaLiga
+2022/23,Liga,,8,Bravo,Bravo,36,9,9,18,33,41,36,https://en.wikipedia.org/wiki/2022–23_Slovenian_PrvaLiga
+2022/23,Liga,,9,Gorica,ND Gorica,36,5,12,19,31,57,27,https://en.wikipedia.org/wiki/2022–23_Slovenian_PrvaLiga
+2022/23,Liga,,10,Tabor Sežana,Tabor Sežana,36,3,15,18,29,63,24,https://en.wikipedia.org/wiki/2022–23_Slovenian_PrvaLiga
+2022/23,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana,36,23,4,9,60,39,73,https://www.rsssf.org/tabless/slov2023.html
+2022/23,Liga,,2,NK Celje,Celje,36,19,10,7,53,34,67,https://www.rsssf.org/tabless/slov2023.html
+2022/23,Liga,,3,NK Maribor,Maribor,36,18,8,10,70,43,62,https://www.rsssf.org/tabless/slov2023.html
+2022/23,Liga,,4,NK Domžale,Domžale,36,13,13,10,50,42,52,https://www.rsssf.org/tabless/slov2023.html
+2022/23,Liga,,5,NŠ Mura (Murska Sobota),NŠ Mura,36,13,13,10,50,45,52,https://www.rsssf.org/tabless/slov2023.html
+2022/23,Liga,,6,FC Koper,Koper,36,14,8,14,46,40,50,https://www.rsssf.org/tabless/slov2023.html
+2022/23,Liga,,7,NK Kalcer Radomlje,Radomlje,36,10,14,12,35,53,44,https://www.rsssf.org/tabless/slov2023.html
+2022/23,Liga,,8,NK Bravo (Ljubljana),Bravo,36,9,9,18,33,41,36,https://www.rsssf.org/tabless/slov2023.html
+2022/23,Liga,,9,ND Gorica,ND Gorica,36,5,12,19,31,57,27,https://www.rsssf.org/tabless/slov2023.html
+2022/23,Liga,,10,Tabor Sežana,Tabor Sežana,36,3,15,18,29,63,24,https://www.rsssf.org/tabless/slov2023.html
+2023/24,Liga,,1,Celje,Celje,36,24,7,5,75,34,79,https://en.wikipedia.org/wiki/2023–24_Slovenian_PrvaLiga
+2023/24,Liga,,2,Maribor,Maribor,36,19,10,7,67,35,67,https://en.wikipedia.org/wiki/2023–24_Slovenian_PrvaLiga
+2023/24,Liga,,3,Olimpija Ljubljana,Olimpija Ljubljana,36,18,10,8,69,44,64,https://en.wikipedia.org/wiki/2023–24_Slovenian_PrvaLiga
+2023/24,Liga,,4,Bravo,Bravo,36,12,14,10,42,42,50,https://en.wikipedia.org/wiki/2023–24_Slovenian_PrvaLiga
+2023/24,Liga,,5,Koper,Koper,36,12,12,12,51,49,48,https://en.wikipedia.org/wiki/2023–24_Slovenian_PrvaLiga
+2023/24,Liga,,6,Mura,NŠ Mura,36,11,10,15,42,55,43,https://en.wikipedia.org/wiki/2023–24_Slovenian_PrvaLiga
+2023/24,Liga,,7,Domžale,Domžale,36,13,4,19,52,60,43,https://en.wikipedia.org/wiki/2023–24_Slovenian_PrvaLiga
+2023/24,Liga,,8,Rogaška,Rogaška,36,10,6,20,37,64,36,https://en.wikipedia.org/wiki/2023–24_Slovenian_PrvaLiga
+2023/24,Liga,,9,Radomlje,Radomlje,36,7,12,17,33,51,33,https://en.wikipedia.org/wiki/2023–24_Slovenian_PrvaLiga
+2023/24,Liga,,10,Aluminij,Aluminij,36,8,7,21,37,71,31,https://en.wikipedia.org/wiki/2023–24_Slovenian_PrvaLiga
+2023/24,Liga,,1,NK Celje,Celje,36,24,7,5,75,34,79,https://www.rsssf.org/tabless/slov2024.html
+2023/24,Liga,,2,NK Maribor,Maribor,36,19,10,7,67,35,67,https://www.rsssf.org/tabless/slov2024.html
+2023/24,Liga,,3,Olimpija Ljubljana,Olimpija Ljubljana,36,18,10,8,69,44,64,https://www.rsssf.org/tabless/slov2024.html
+2023/24,Liga,,4,NK Bravo (Ljubljana),Bravo,36,12,14,10,42,42,50,https://www.rsssf.org/tabless/slov2024.html
+2023/24,Liga,,5,FC Koper,Koper,36,12,12,12,51,49,48,https://www.rsssf.org/tabless/slov2024.html
+2023/24,Liga,,6,NŠ Mura (Murska Sobota),NŠ Mura,36,11,10,15,42,55,43,https://www.rsssf.org/tabless/slov2024.html
+2023/24,Liga,,7,NK Domžale,Domžale,36,13,4,19,52,60,43,https://www.rsssf.org/tabless/slov2024.html
+2023/24,Liga,,8,Rogaška (Rogaška Slatina),Rogaška,36,10,6,20,37,64,36,https://www.rsssf.org/tabless/slov2024.html
+2023/24,Liga,,9,NK Kalcer Radomlje,Radomlje,36,7,12,17,33,51,33,https://www.rsssf.org/tabless/slov2024.html
+2023/24,Liga,,10,NK Aluminij Kidričevo,Aluminij,36,8,7,21,37,71,31,https://www.rsssf.org/tabless/slov2024.html
+2024/25,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana,36,21,11,4,63,20,74,https://en.wikipedia.org/wiki/2024–25_Slovenian_PrvaLiga
+2024/25,Liga,,2,Maribor,Maribor,36,19,10,7,64,32,67,https://en.wikipedia.org/wiki/2024–25_Slovenian_PrvaLiga
+2024/25,Liga,,3,Koper,Koper,36,19,9,8,60,35,66,https://en.wikipedia.org/wiki/2024–25_Slovenian_PrvaLiga
+2024/25,Liga,,4,Celje,Celje,36,17,10,9,76,51,61,https://en.wikipedia.org/wiki/2024–25_Slovenian_PrvaLiga
+2024/25,Liga,,5,Bravo,Bravo,36,14,13,9,52,44,55,https://en.wikipedia.org/wiki/2024–25_Slovenian_PrvaLiga
+2024/25,Liga,,6,Primorje,ND Primorje,36,11,10,15,41,61,43,https://en.wikipedia.org/wiki/2024–25_Slovenian_PrvaLiga
+2024/25,Liga,,7,Mura,NŠ Mura,36,9,8,19,37,51,35,https://en.wikipedia.org/wiki/2024–25_Slovenian_PrvaLiga
+2024/25,Liga,,8,Radomlje,Radomlje,36,10,5,21,37,69,35,https://en.wikipedia.org/wiki/2024–25_Slovenian_PrvaLiga
+2024/25,Liga,,9,Domžale,Domžale,36,7,8,21,35,66,29,https://en.wikipedia.org/wiki/2024–25_Slovenian_PrvaLiga
+2024/25,Liga,,10,Nafta 1903,Nafta 1903,36,6,10,20,33,69,28,https://en.wikipedia.org/wiki/2024–25_Slovenian_PrvaLiga
+2024/25,Liga,,1,Olimpija Ljubljana,Olimpija Ljubljana,36,21,11,4,63,20,74,https://www.rsssf.org/tabless/slov2025.html
+2024/25,Liga,,2,NK Maribor,Maribor,36,19,10,7,64,32,67,https://www.rsssf.org/tabless/slov2025.html
+2024/25,Liga,,3,FC Koper,Koper,36,19,9,8,60,35,66,https://www.rsssf.org/tabless/slov2025.html
+2024/25,Liga,,4,NK Celje,Celje,36,17,10,9,76,51,61,https://www.rsssf.org/tabless/slov2025.html
+2024/25,Liga,,5,NK Bravo (Ljubljana),Bravo,36,14,13,9,52,44,55,https://www.rsssf.org/tabless/slov2025.html
+2024/25,Liga,,6,ND Primorje (Ajdovščina),ND Primorje,36,11,10,15,41,61,43,https://www.rsssf.org/tabless/slov2025.html
+2024/25,Liga,,7,NŠ Mura (Murska Sobota),NŠ Mura,36,9,8,19,37,51,35,https://www.rsssf.org/tabless/slov2025.html
+2024/25,Liga,,8,NK Kalcer Radomlje,Radomlje,36,10,5,21,37,69,35,https://www.rsssf.org/tabless/slov2025.html
+2024/25,Liga,,9,NK Domžale,Domžale,36,7,8,21,35,66,29,https://www.rsssf.org/tabless/slov2025.html
+2024/25,Liga,,10,Nafta 1903 (Lendava),Nafta 1903,36,6,10,20,33,69,28,https://www.rsssf.org/tabless/slov2025.html
+2025/26,Liga,,1,Celje,Celje,34,23,5,6,85,32,74,https://en.wikipedia.org/wiki/2025–26_Slovenian_PrvaLiga
+2025/26,Liga,,2,Koper,Koper,34,20,7,7,71,43,67,https://en.wikipedia.org/wiki/2025–26_Slovenian_PrvaLiga
+2025/26,Liga,,3,Bravo,Bravo,34,19,5,10,62,51,62,https://en.wikipedia.org/wiki/2025–26_Slovenian_PrvaLiga
+2025/26,Liga,,4,Olimpija Ljubljana,Olimpija Ljubljana,34,16,7,11,50,40,55,https://en.wikipedia.org/wiki/2025–26_Slovenian_PrvaLiga
+2025/26,Liga,,5,Maribor,Maribor,34,15,8,11,57,43,53,https://en.wikipedia.org/wiki/2025–26_Slovenian_PrvaLiga
+2025/26,Liga,,6,Radomlje,Radomlje,34,13,6,15,50,63,45,https://en.wikipedia.org/wiki/2025–26_Slovenian_PrvaLiga
+2025/26,Liga,,7,Aluminij,Aluminij,34,10,6,18,42,61,36,https://en.wikipedia.org/wiki/2025–26_Slovenian_PrvaLiga
+2025/26,Liga,,8,Mura,NŠ Mura,34,8,7,19,35,55,31,https://en.wikipedia.org/wiki/2025–26_Slovenian_PrvaLiga
+2025/26,Liga,,9,Primorje,ND Primorje,34,6,4,24,31,74,22,https://en.wikipedia.org/wiki/2025–26_Slovenian_PrvaLiga
+2025/26,Liga,,10,Domžale,Domžale,18,3,3,12,17,38,12,https://en.wikipedia.org/wiki/2025–26_Slovenian_PrvaLiga

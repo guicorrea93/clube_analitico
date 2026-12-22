@@ -1,0 +1,62 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://www.prvaliga.si/tekmovanja/default.asp?action=lestvica&id_menu=102&id_sezone=2018 PrvaLiga] {{in lang|sl}}, [https://www.soccerway.com/slovenia/prva-liga-2017-2018/results/ Soccerway], [http://www.uefa.com/memberassociations/association=svn/domesticleague/standings/index.html UEFA.com]
+
+<!--Update team positions here-->
+|team1=OLI |team2=MAR |team3=DOM |team4=RUD |team5=CEL |team6=GOR |team7=KRS |team8=ALU |team9=TRI |team10=ANK
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result4=EL1Q |result9=RPO |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_ALU=8 |draw_ALU=9 |loss_ALU=19|gf_ALU=40|ga_ALU=63 <!-- Aluminij -->
+|win_ANK=5 |draw_ANK=11|loss_ANK=20|gf_ANK=33|ga_ANK=84 <!-- Ankaran -->
+|win_CEL=14|draw_CEL=8 |loss_CEL=14|gf_CEL=56|ga_CEL=51 <!-- Celje-->
+|win_DOM=22|draw_DOM=7 |loss_DOM=7 |gf_DOM=79|ga_DOM=31 <!-- Domžale -->
+|win_GOR=14|draw_GOR=5 |loss_GOR=17|gf_GOR=40|ga_GOR=48 <!-- Gorica -->
+|win_KRS=9 |draw_KRS=7 |loss_KRS=20|gf_KRS=36|ga_KRS=61 <!-- Krško -->
+|win_MAR=24|draw_MAR=8 |loss_MAR=4 |gf_MAR=76|ga_MAR=28 <!-- Maribor -->
+|win_OLI=23|draw_OLI=11|loss_OLI=2 |gf_OLI=61|ga_OLI=17 <!-- Olimpija Ljubljana -->
+|win_RUD=15|draw_RUD=5 |loss_RUD=16|gf_RUD=50|ga_RUD=49 <!-- Rudar Velenje-->
+|win_TRI=7 |draw_TRI=7 |loss_TRI=22|gf_TRI=29|ga_TRI=68 <!-- Triglav Kranj -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_ALU=[[NK Aluminij|Aluminij]]
+|name_ANK=[[NK Ankaran|Ankaran]]
+|name_CEL=[[NK Celje|Celje]]
+|name_DOM=[[NK Domžale|Domžale]]
+|name_GOR=[[ND Gorica|Gorica]]
+|name_KRS=[[NK Krško|Krško]]
+|name_MAR=[[NK Maribor|Maribor]]
+|name_OLI=[[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+|name_RUD=[[NK Rudar Velenje|Rudar Velenje]]
+|name_TRI=[[NK Triglav Kranj|Triglav Kranj]]
+
+<!--Status-->
+|status_OLI=C
+|status_TRI=O
+|status_ANK=R
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Head-to-head away goals scored; 5) Goal difference; 6) Goals scored; 7) Away goals scored; 8) Fair play ranking; 9) Draw.<ref name="Tekmovalni pravilnik">{{cite web|title=Tekmovalni pravilnik NZS (50. člen)|trans-title=Competition policy|url=http://www.nzs.si/Doc/Arhiv/Predpisi%20NZS/Tekmovalni_pravilnik_NZS_V2.4_istopis.pdf|work=[[Football Association of Slovenia]]|date=17 June 2013|access-date=15 July 2017|language=sl}}</ref>
+
+<!--Head-to-head-->
+|hth_OLI=Olimpija Ljubljana were ahead of Maribor on head-to-head away goals scored: Olimpija 3 goals, Maribor 1 goal.
+|hth_MAR=OLI
+|hth_RUD=Rudar Velenje were ahead of Celje on head-to-head points: Rudar 9 pts, Celje 3 pts.
+|hth_CEL=RUD
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for the [[2018–19 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_RPO=red2    |text_RPO=Qualification for the [[2017–18 Slovenian PrvaLiga#PrvaLiga play-off|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2018–19 Slovenian Second League|Slovenian Second League]]
+|note_res_EL1Q=Olimpija Ljubljana qualified for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round]] by winning the [[2017–18 Slovenian Football Cup]]. However, since they already qualified for European competition based on their league position, the spot awarded to them as the cup winners was passed to the fourth-placed team.
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Slovenia football standings templates]]
+</noinclude>

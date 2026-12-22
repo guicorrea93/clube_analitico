@@ -236,7 +236,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 23 | Ucrânia | **pronta** `ukr-1` (16/12) |
    | 24 | Azerbaijão | **pronta** `aze-1` (16/12) |
    | 25 | Israel | **pronta** `isr-1` (16/12) |
-   | 26 | Eslovênia |  |
+   | 26 | Eslovênia | **pronta** `svn-1` (22/12) |
    | 27 | Eslováquia |  |
    | 28 | Bulgária |  |
    | 29 | Sérvia | depois a Iugoslávia |
@@ -372,7 +372,14 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    melhoram a conferência da temporada inteira (a matriz israelense de 3 e 4 turnos troca clubes). ESPN de 2016/17 a
    2024/25 (lances só em 2020/21). O importador veio do da aze-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
 
-   **Próxima: a Eslovênia** (rank 26). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Eslovênia (`svn-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** as 35 temporadas
+   da PrvaLiga, de 1991/92 a 2025/26. Base no ogol ("liga-eslovena", todos os jogos desde 1991/92), conferido com a matriz
+   da Wikipédia. Leitor da matriz: o formato "match1_"/"match2_" de 2025/26 vira dois quadros, e placar impossível
+   ("1962–2004") sai. Clube excluído com os jogos depois de uma rodada anulados (`EXCLUIDO_APOS`, Korotan 2002/03); não
+   entra jogo da matriz quando o ogol já tem todos. Artilheiros pela RSSSF (slovtops.html). O importador veio do da
+   isr-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Próxima: a Eslováquia** (rank 27). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia
