@@ -849,3 +849,25 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
    Laeva); a conversão dos atóis de 2005-2006; 2024 (o Tofaga ganhou a liga na Nova Zelândia: fica de fora).
 8. **Próxima competição:** Kiribati (`kir-1`), a última da fase 1, com pesquisa e escopo antes; depois a fase 3 (2ªs
    divisões).
+
+## Recado de fim de coleta — kir-1 — 22/12/2026
+
+1. **O que foi feito:** Campeonato Kiribatiano (`kir-1`), o Te Runga: o campeonato nacional de Kiribati (desde 1984), torneio
+   entre as seleções das ilhas e dos conselhos de Tarawa, com grupos e mata-mata. 17 edições (uma por título da lista da
+   RSSSF), 431 jogos, 50 times. Jogos completos em 2004, 2006, 2013, 2017, 2023 e 2025; parciais em 2010 e 2019; só o
+   campeão (ou a final de 1984) nos outros anos. **Com ele a fase 1 (1ªs divisões) da Oceania está concluída.**
+2. **Commit:** o deste recado ("Coleta Oceania: Te Runga de Kiribati (kir-1); fase 1 concluída").
+3. **Teste de carga:** `kir-1: 17 edições, 431 jogos, 50 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:** carregar `kir-1` (tipo "liga", nível 1, país `KIR`, menu "Kiribati · Te Runga"); o
+   formato é de torneio (fase de grupos com 4 grupos e mata-mata), como uma copa; 8 edições só com o campeão; em 2025 os
+   times são clubes.
+5. **Decisões:** as do escopo de 22/12 (2014 fora; 2025 com o DJ Joren Trading campeão, não o TUC; os vices da Wikipédia só
+   na observação). Novas, do agente: "Christmas" = Kiritimati; "Buratitari" = Butaritari (erro de digitação); os segundos
+   times à parte ("Tarawa Urban Council 2", "Arorae 2"); em 2025 o "TUC" dos jogos é o "Teinainano Urban Council FC" da
+   tabela, isto é, o Tarawa Urban Council; o jogo anulado de 2004 (Onotoa x Marakei, protesto) como "n/p" e a repetição.
+   Nada esperando o Guilherme.
+6. **O que não deu para coletar:** os jogos de 1987-2002 e 2009 (só o campeão); os grupos de 2019 (sem placar); parte dos
+   gols de 2010; o campeão de 2014; cartões, estádio e público.
+7. **Onde a revisão deve olhar primeiro:** 2025 (DJ Joren Trading x TUC: a RSSSF soma o título ao TUC); 2014 (Christmas pela
+   Wikipédia, sem fonte); os vices da Wikipédia de 1987-2009; se a KIFF Pro League (2026) deve continuar a kir-1.
+8. **Próxima competição:** a fase 1 acabou; a próxima é a fase 3 (2ªs divisões), pelo ranking, com pesquisa e escopo antes.

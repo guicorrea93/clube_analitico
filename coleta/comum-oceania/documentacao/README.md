@@ -26,7 +26,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Copa de Samoa | 9 (1997–2014) | 3 | 58 | 0 | 0 | 22 | 0 / 0 | não | ff23b43e | 0 | [sam-copa](sam-copa.md) |
 | FFAS President's Cup | 4 (2010–2014) | 0 | 17 | 0 | 0 | 16 | 0 / 0 | não | d230cb0b | 0 | [asa-copa](asa-copa.md) |
 | Copa de Tonga | 18 (1981–2024/25) | 8 | 55 | 0 | 0 | 32 | 0 / 0 | não | 5dd5645e | 0 | [tga-copa](tga-copa.md) |
-| Campeonato Tuvaluano | 35 (1980–2026) | 23 | 183 | 0 | 0 | 13 | 9 / 0 | não | — | 0 | [tuv-1](tuv-1.md) |
+| Campeonato Tuvaluano | 35 (1980–2026) | 23 | 183 | 0 | 0 | 13 | 9 / 0 | não | 47bf8c84 | 0 | [tuv-1](tuv-1.md) |
+| Campeonato Kiribatiano | 17 (1984–2025) | 8 | 431 | 0 | 0 | 50 | 7 / 0 | não | — | 0 | [kir-1](kir-1.md) |
 
 ## Pendências de todas as competições
 
@@ -113,6 +114,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **tuv-1:** Uma edição por título da lista da RSSSF: 1980-1990 e 2001-2023 e 2026 (35); fora 1991-97 (não houve), 1998-2000 e 2024-25 (campeão desconhecido; a liga de 2024 da Wikipédia foi jogada na Nova Zelândia).
 - **tuv-1:** Jogos completos em 2011-2014, 2020 e 2023; parciais em 2005, 2006, 2019, 2021, 2022 e 2026 (2026: tabela só com o saldo); só o campeão nos outros anos. 2017 (Manu Laeva) e 2018 (a seleção de Tuvalu) pela RSSSF, com a dúvida.
 - **tuv-1:** Clubes pela ilha; os segundos times da 1ª divisão (Nauti A2, Tofaga A2, Lakena United A2) à parte; Destroyer = Niutao; Nui = Vaoloa; 2005-2006 com os nomes dos atóis.
+- **kir-1:** O Te Runga (campeonato nacional, desde 1984): torneio entre seleções das ilhas e dos conselhos de Tarawa, grupos e mata-mata; uma edição por título da lista da RSSSF (17); fora 2014 (campeão desconhecido; a Wikipédia dá o Christmas).
+- **kir-1:** Jogos completos em 2004, 2006, 2013, 2017, 2023 e 2025; parciais em 2010 e 2019 (grupos sem placar); só o campeão (ou a final de 1984) nos outros anos. 2025 jogado por clubes: campeão o DJ Joren Trading (a RSSSF conta como TUC).
+- **kir-1:** Os vices da Wikipédia de 1987-2009 (sem fonte) só na observação. A KIFF Pro League (2026) fica de fora até ter campeão.
 
 ## Próximas competições
 

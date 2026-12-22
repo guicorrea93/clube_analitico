@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa", "tah-copa": "copa", "cok-copa": "cok", "sam-copa": "sam", "asa-copa": "asa", "tga-copa": "tga", "tuv-1": "tuv"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-1", "kir-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa", "tah-copa": "copa", "cok-copa": "cok", "sam-copa": "sam", "asa-copa": "asa", "tga-copa": "tga", "tuv-1": "tuv", "kir-1": "kir"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -215,6 +215,13 @@ PENDENCIAS: dict[str, list[str]] = {
         "saldo); só o campeão nos outros anos. 2017 (Manu Laeva) e 2018 (a seleção de Tuvalu) pela RSSSF, com a dúvida.",
         "Clubes pela ilha; os segundos times da 1ª divisão (Nauti A2, Tofaga A2, Lakena United A2) à parte; Destroyer = "
         "Niutao; Nui = Vaoloa; 2005-2006 com os nomes dos atóis.",
+    ],
+    "kir-1": [
+        "O Te Runga (campeonato nacional, desde 1984): torneio entre seleções das ilhas e dos conselhos de Tarawa, grupos e "
+        "mata-mata; uma edição por título da lista da RSSSF (17); fora 2014 (campeão desconhecido; a Wikipédia dá o Christmas).",
+        "Jogos completos em 2004, 2006, 2013, 2017, 2023 e 2025; parciais em 2010 e 2019 (grupos sem placar); só o campeão "
+        "(ou a final de 1984) nos outros anos. 2025 jogado por clubes: campeão o DJ Joren Trading (a RSSSF conta como TUC).",
+        "Os vices da Wikipédia de 1987-2009 (sem fonte) só na observação. A KIFF Pro League (2026) fica de fora até ter campeão.",
     ],
 }
 

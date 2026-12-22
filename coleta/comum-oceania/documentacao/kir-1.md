@@ -1,0 +1,200 @@
+# Campeonato Kiribatiano (`kir-1`) — documentação
+
+Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/coleta/kir-1/pacote/`, do código `coleta/kir-1/` e do relatório `docs/coleta/kir-1.md` (que tem o detalhe edição a edição).
+
+## 1. O que temos
+
+- **Edições:** 17, de 1984 a 2025; 8 sem jogos.
+- **Jogos:** 431 (422 com placar); **gols:** 2021; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 137 linhas.
+- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Observação da competição:** O campeonato nacional de Kiribati (Te Runga, desde 1984): torneio entre as seleções das ilhas e dos conselhos de Tarawa, com grupos e mata-mata, parte dos Jogos Nacionais. Uma edição por título da lista da RSSSF (17). Em 2025 jogado por clubes.
+
+## 2. Edições, fontes e regras
+
+**Como as edições foram definidas** (docstring de `edicoes.py`):
+
+```
+
+```
+
+## 3. Conferência
+
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+
+- **Edições em que todas as tabelas fecham com os jogos:** 7.
+- **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
+- **Edições sem tabela para conferir** (10): 1984, 1987, 1995, 1996, 1997, 1999, 2000, 2002, 2009, 2019.
+- **Edições com menos jogos que o esperado:** nenhuma.
+
+## 4. Cobertura de cada campo, por década
+
+Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos gols). Década pelo ano de início da edição.
+
+| Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1980s | 2 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 4 | 0 | — | — | — | — | — | — | — | — |
+| 2000s | 5 | 142 | 100% | 0% | 51% | 0% | 100% | 0% | 0% | 0.0 |
+| 2010s | 4 | 130 | 94% | 0% | 83% | 0% | 100% | 0% | 0% | 0.0 |
+| 2020s | 2 | 158 | 100% | 0% | 0% | 0% | 100% | 0% | 0% | 0.0 |
+
+Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
+
+## 5. Formato do campeonato ao longo do tempo
+
+**Número de clubes:**
+
+- 1984: 2 clubes
+- 1987 a 2002:  clubes
+- 2004 a 2006: 23 clubes
+- 2009:  clubes
+- 2010: 16 clubes
+- 2013: 19 clubes
+- 2017: 20 clubes
+- 2019: 8 clubes
+- 2023: 23 clubes
+- 2025: 26 clubes
+
+**Pontos por vitória:**
+
+- 1984 a 2002: 
+- 2004 a 2006: 3
+- 2009 a 2010: 
+- 2013 a 2017: 3
+- 2019: 
+- 2023 a 2025: 3
+
+**Nome oficial:**
+
+- 1984: Inter-Island Tournament <ano>
+- 1987 a 2025: Te Runga <ano>
+
+**Formato** (fases na ordem, do edicoes.csv):
+
+- 1984: só a final
+- 1987 a 2002: só o campeão (sem jogos nem tabela)
+- 2004 a 2006: grupos e mata-mata
+- 2009: só o campeão (sem jogos nem tabela)
+- 2010: grupos e mata-mata (jogos incompletos)
+- 2013 a 2017: grupos e mata-mata
+- 2019: grupos e mata-mata (jogos incompletos)
+- 2023 a 2025: grupos e mata-mata
+
+**Fases e grupos de cada edição com mais de uma fase:**
+
+- 2004: Fase de grupos (grupos, 4 grupos); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2006: Fase de grupos (grupos, 5 grupos); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2010: Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2013: Fase de grupos (grupos, 4 grupos); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2017: Fase de grupos (grupos, 4 grupos); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2019: Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2023: Fase de grupos (grupos, 4 grupos); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2025: Fase de grupos (grupos, 4 grupos); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+
+**Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
+
+- lista de campeões da RSSSF: 9 edições
+- calculada: 8 edições
+
+**Observações das edições:**
+
+- 1984: o primeiro torneio nacional ("Inter-Island Tournament"); a RSSSF tem só a final
+- 1987: a Wikipédia dá a final contra Abemama 1-0 (sem fonte)
+- 1995: a Wikipédia dá a final contra Marakei 2-1 (sem fonte)
+- 1996: a Wikipédia dá a final contra Banaba 5-1 (sem fonte)
+- 1997: a Wikipédia dá a final contra Christmas 4-3 (sem fonte)
+- 1999: a Wikipédia dá a final contra Kuria 3-0 (sem fonte)
+- 2000: a Wikipédia dá a final contra North Tarawa 1-0 (sem fonte)
+- 2002: a Wikipédia dá a final contra Nikunau 3-2 (sem fonte)
+- 2004: o primeiro desde 2002; 4 grupos, oitavas, quartas, semifinais, 3º lugar e final
+- 2006: 22 conselhos das ilhas; o Tarawa Urban Council mandou dois times (1 = Toyota, 2 = Flying Tigers)
+- 2009: a Wikipédia dá a final contra "Temana Team" 2-1 (sem fonte)
+- 2025: jogado por clubes com nome de patrocinador; a RSSSF conta o DJ Joren Trading como Tarawa Urban Council (TUC) e o SB Rainbow como Betio Town Council (BTC), mas no mesmo torneio há um "Teinainano Urban Council FC" à parte: aqui ficam os clubes como a página escreve
+
+## 6. Campeões, rebaixados e ajustes de pontos
+
+**Títulos:**
+
+- Betio Town Council: 6
+- Makin: 3
+- Tarawa Urban Council: 3
+- South Tarawa: 1
+- Onotoa: 1
+- Arorae: 1
+- Nonouti: 1
+- DJ Joren Trading: 1
+
+**Campeão e vice de cada edição:**
+
+| Edição | Campeão | Vice |
+|---|---|---|
+| 1984 | South Tarawa | Abaiang |
+| 1987 | Makin | — |
+| 1995 | Betio Town Council | — |
+| 1996 | Tarawa Urban Council | — |
+| 1997 | Tarawa Urban Council | — |
+| 1999 | Betio Town Council | — |
+| 2000 | Onotoa | — |
+| 2002 | Arorae | — |
+| 2004 | Tarawa Urban Council | Betio Town Council |
+| 2006 | Betio Town Council | Tarawa Urban Council |
+| 2009 | Betio Town Council | — |
+| 2010 | Makin | Marakei |
+| 2013 | Makin | Butaritari |
+| 2017 | Nonouti | Aranuka |
+| 2019 | Betio Town Council | Tarawa Urban Council |
+| 2023 | Betio Town Council | Nonouti |
+| 2025 | DJ Joren Trading | SB Rainbow |
+
+**Rebaixados marcados na classificação:** 0 em 0 edições (só onde a tabela publicada marca a queda).
+
+**Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
+
+- nenhum
+
+## 7. Correções e decisões (com o motivo)
+
+Registradas em `coleta/kir-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Identidade dos clubes
+
+Regras em `coleta/kir-1/clubes_kir.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+
+```
+
+```
+
+## 8. O que não deu para coletar
+
+- **Edições sem jogos** (8): 1987, 1995, 1996, 1997, 1999, 2000, 2002, 2009.
+- **Décadas com menos da metade dos gols com autor:** 1980s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 2000s, 2010s, 2020s.
+- Árbitro e estatísticas de jogo: nenhuma fonte em lote.
+
+## 9. Pendências e próximos passos
+
+- O Te Runga (campeonato nacional, desde 1984): torneio entre seleções das ilhas e dos conselhos de Tarawa, grupos e mata-mata; uma edição por título da lista da RSSSF (17); fora 2014 (campeão desconhecido; a Wikipédia dá o Christmas).
+- Jogos completos em 2004, 2006, 2013, 2017, 2023 e 2025; parciais em 2010 e 2019 (grupos sem placar); só o campeão (ou a final de 1984) nos outros anos. 2025 jogado por clubes: campeão o DJ Joren Trading (a RSSSF conta como TUC).
+- Os vices da Wikipédia de 1987-2009 (sem fonte) só na observação. A KIFF Pro League (2026) fica de fora até ter campeão.
+
+## 10. Arquivos e comandos
+
+Código em `coleta/kir-1/`:
+
+| Arquivo | O que faz |
+|---|---|
+| `importar.py` | Campeonato Kiribatiano (kir-1): o Te Runga, campeonato nacional de Kiribati (desde 1984), torneio entre as seleções das |
+
+- Fontes baixadas: `data/coleta/kir-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-oceania/`.
+- Pacote: `data/coleta/kir-1/pacote/`; relatório: `docs/coleta/kir-1.md`.
+- Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
+
+```
+python coleta/kir-1/importar.py
+python coleta/kir-1/conferir.py [-v temporada]   # divergências
+python coleta/comum-oceania/testar_carga.py kir-1 <scratchpad>
+python coleta/comum-oceania/documentar.py
+```
+

@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (Campeonato Tuvaluano, `tuv-1`).
+Última atualização: 22/12/2026 (Te Runga de Kiribati, `kir-1`: fase 1 concluída).
 
 ## 1. Escopo e regras
 
@@ -42,7 +42,8 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `sam-1` Samoano | 36 (1979–2026, sem 1986-96; 23 com jogos) | 1451 | 41 | "Campeonato Samoano (sam-1)" | não |
 | `asa-1` Samoano-Americano | 30 (1976–2025, só anos com campeão conhecido; 20 com jogos) | 958 | 39 | "Campeonato Samoano-Americano (asa-1)", no GitHub (5bcde1eb) | não |
 | `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
-| `tuv-1` Tuvaluano | 35 (1980–1990, 2001–2023, 2026; 12 com jogos ou tabela) | 183 | 13 | "Campeonato Tuvaluano (tuv-1)" | não |
+| `tuv-1` Tuvaluano | 35 (1980–1990, 2001–2023, 2026; 12 com jogos ou tabela) | 183 | 13 | 47bf8c84 | não |
+| `kir-1` Kiribatiano (Te Runga) | 17 (1984–2025, só anos com campeão conhecido; 9 com jogos) | 431 | 50 | "Campeonato Kiribatiano (kir-1)" | não |
 | `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 14a3c3a7 | parte 1 |
 | `sol-copa` Knockout Championship (copa) | 2 (2011 e 2012) | 24 | 8 (os da sol-1) | "Knockout Championship das Ilhas Salomão (sol-copa)" | não |
 | `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | 8212d77b | não |
@@ -78,8 +79,8 @@ mais, como manda o plano).
 | 9 | 189 | Samoa | 876,41 | `sam-1` | pronto (02/12, commit "Campeonato Samoano (sam-1)") |
 | 10 | 191 | Samoa Americana | 871,61 | `asa-1` | pronto (15/12, 5bcde1eb) |
 | 11 | 198 | Tonga | 835,64 | `tga-1` | pronto (15/12, e955be10) |
-| — | — | Tuvalu | sem ranking (não é da FIFA) | `tuv-1` | pronto em 22/12 |
-| — | — | Kiribati | sem ranking (não é da FIFA) | `kir-1` | **próximo** (pesquisa e escopo antes) |
+| — | — | Tuvalu | sem ranking (não é da FIFA) | `tuv-1` | pronto em 22/12 (47bf8c84) |
+| — | — | Kiribati | sem ranking (não é da FIFA) | `kir-1` | pronto em 22/12 (**fase 1 concluída**) |
 
 Fase 2 (copas nacionais, `<pais>-copa`), na mesma ordem, começada em 16/12 (o Guilherme concordou em deixar Tuvalu e
 Kiribati para o fim e passar às copas):
@@ -99,7 +100,8 @@ Kiribati para o fim e passar às copas):
 | 11 | Tonga | Tonga Chronicle Cup / Coca-Cola Trophy / TFA Cup / Challenge Cup (18 edições) | `tga-copa` | pronta em 22/12 (5dd5645e) |
 
 **Fase 2 concluída em 22/12.** O Guilherme escolheu fechar a fase 1 primeiro: Tuvalu (`tuv-1`, pronto em 22/12) e Kiribati
-(`kir-1`, próximo); depois a fase 3 (2ªs divisões).
+(`kir-1`, pronto em 22/12): **fase 1 concluída**. Próximo: a fase 3 (2ªs divisões), pelo ranking, com pesquisa e escopo
+antes de cada uma.
 
 ### Estado de cada competição
 
@@ -202,8 +204,10 @@ Kiribati para o fim e passar às copas):
    clubes (11 só da copa); teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 2 concluída**;
    No GitHub (5dd5645e).
 28. **Tuvalu (`tuv-1`): pronto em 22/12** (escopo aprovado; ver "Tuvalu: escopo"); 35 edições, 183 jogos, 13 clubes; teste
-   de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Próximo: Kiribati (`kir-1`)**, com pesquisa e escopo
-   antes; depois a fase 3.
+   de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. No GitHub (47bf8c84).
+29. **Kiribati (`kir-1`): pronto em 22/12** (escopo aprovado; ver "Kiribati: escopo"); o Te Runga, 17 edições, 431 jogos, 50
+   times; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 1 concluída.** Próximo: a fase 3
+   (2ªs divisões), com pesquisa e escopo antes.
 
 ### Decisões do Guilherme (23/11)
 
@@ -355,6 +359,19 @@ Kiribati para o fim e passar às copas):
   (Marist nas Ilhas Salomão, Satellite FC na Costa do Marfim). Nomes das edições pelo título da página ("1977/78", não
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
+
+### Kiribati: escopo (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
+
+- `kir-1` = o Te Runga (campeonato nacional desde 1984, parte dos Jogos Nacionais): torneio entre as seleções das ilhas e
+  dos conselhos de Tarawa (Betio Town Council = BTC, Tarawa/Teinainano Urban Council = TUC, North Tarawa = ETC), com 4 grupos
+  e mata-mata; uma edição por título da lista da RSSSF (`tablesk/kirichamp.html`): 17, de 1984 a 2025. Fora 2014 (campeão
+  desconhecido; a Wikipédia dá o Christmas, sem fonte) e os anos sem torneio.
+- 2025: jogado por clubes (nomes de patrocinador); fica o DJ Joren Trading campeão (a RSSSF o conta como TUC, mas o TUC/
+  "Teinainano Urban Council FC" jogou o mesmo torneio à parte). Os vices e placares da Wikipédia de 1987-2009 (sem fonte)
+  só na observação. "Christmas" = Kiritimati; os segundos times ("Tarawa Urban Council 2", "Arorae 2") à parte.
+- Fora: a KIFF Pro League (a liga de clubes de 2026, ainda sem campeão: entra quando tiver), as copas de clubes de Tarawa
+  (Tarawa Cup, BKL Cup, Tarawa Champions League) e torneios de empresas. Código: tudo em `coleta/kir-1/importar.py` (leitor
+  comum; "Pool" vira "Group"; os nomes curtos e longos de 2025 num mapa).
 
 ### Tuvalu: escopo (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
 

@@ -1,0 +1,16 @@
+{
+ "slug": "kir-1",
+ "nome": "Campeonato Kiribatiano",
+ "nome_curto": "Kiribatiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "KIR",
+ "pais_nome": "Kiribati",
+ "regiao": null,
+ "confederacao": "OFC",
+ "rotulo_painel": "Kiribatiano (Te Runga)",
+ "menu_painel": "Kiribati · Te Runga",
+ "do_painel": "do Te Runga",
+ "o_painel": "o Te Runga",
+ "observacao": "O campeonato nacional de Kiribati (Te Runga, desde 1984): torneio entre as seleções das ilhas e dos conselhos de Tarawa, com grupos e mata-mata, parte dos Jogos Nacionais. Uma edição por título da lista da RSSSF (17). Em 2025 jogado por clubes."
+}

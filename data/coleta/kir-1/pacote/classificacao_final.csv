@@ -1,0 +1,169 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1984,1,South Tarawa,,,,,,,,,campeao,lista de campeões da RSSSF,
+1984,2,Abaiang,,,,,,,,,vice,lista de campeões da RSSSF,
+1987,1,Makin,,,,,,,,,campeao,lista de campeões da RSSSF,
+1995,1,Betio Town Council,,,,,,,,,campeao,lista de campeões da RSSSF,
+1996,1,Tarawa Urban Council,,,,,,,,,campeao,lista de campeões da RSSSF,
+1997,1,Tarawa Urban Council,,,,,,,,,campeao,lista de campeões da RSSSF,
+1999,1,Betio Town Council,,,,,,,,,campeao,lista de campeões da RSSSF,
+2000,1,Onotoa,,,,,,,,,campeao,lista de campeões da RSSSF,
+2002,1,Arorae,,,,,,,,,campeao,lista de campeões da RSSSF,
+2004,1,Tarawa Urban Council,9,7,2,0,30,9,23,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2004,2,Betio Town Council,9,7,0,2,46,10,21,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2004,3,Makin,9,6,2,1,31,10,20,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2004,4,Butaritari,9,4,2,3,16,24,14,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2004,5,Marakei,7,4,2,1,23,14,14,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2004,6,Tabuaeran,7,4,1,2,28,19,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2004,7,Nonouti,7,4,1,2,13,8,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2004,8,Abemama,7,3,2,2,17,13,11,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2004,9,Arorae 2,6,2,2,2,10,11,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004,10,Arorae,5,2,1,2,10,9,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004,11,Aranuka,5,2,1,2,3,4,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004,12,Kiritimati,6,2,0,4,9,19,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004,13,Nikunau,6,2,0,4,8,22,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004,14,North Tarawa,5,1,2,2,4,7,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004,15,Onotoa,5,1,1,3,7,8,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004,16,Banaba,6,1,0,5,6,33,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2004,17,Abaiang,5,4,1,0,23,3,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2004,18,Tabiteuea South,4,1,1,2,4,6,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2004,19,Beru,5,1,1,3,5,8,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2004,20,Tabiteuea North,5,1,1,3,5,12,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2004,21,Kuria,5,0,1,4,6,23,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2004,22,Tamana,5,0,0,5,6,18,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2004,23,Maiana,5,0,0,5,2,22,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2006,1,Betio Town Council,8,7,0,1,37,12,21,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2006,2,Tarawa Urban Council,8,7,0,1,37,11,21,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2006,3,Tarawa Urban Council 2,9,8,0,1,50,13,24,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2006,4,Butaritari,8,5,1,2,20,12,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2006,5,Makin,8,5,0,3,37,15,15,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2006,6,Abemama,7,4,0,3,23,25,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2006,7,Aranuka,7,3,1,3,24,25,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2006,8,North Tarawa,6,2,2,2,10,10,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2006,9,Nonouti,6,4,0,2,21,11,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006,10,Beru,6,3,1,2,18,16,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006,11,Abaiang,6,3,0,3,22,12,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006,12,Onotoa,6,3,0,3,16,14,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006,13,Marakei,6,2,1,3,17,16,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006,14,Tabuaeran,5,1,3,1,11,9,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006,15,Maiana,6,2,0,4,11,30,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006,16,Arorae,5,1,1,3,7,11,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2006,17,Tabiteuea North,4,1,0,3,5,9,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2006,18,Kiritimati,5,1,0,4,13,30,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2006,19,Kuria,5,1,0,4,5,23,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2006,20,Banaba,5,0,1,4,5,19,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2006,21,Tabiteuea South,4,0,1,3,5,23,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2006,22,Teraina,4,0,0,4,4,22,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2006,23,Nikunau,6,0,0,6,9,39,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2009,1,Betio Town Council,,,,,,,,,campeao,lista de campeões da RSSSF,
+2010,1,Makin,4,3,1,0,14,3,10,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2010,2,Marakei,4,3,1,0,11,4,10,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2010,3,Betio Town Council,3,2,0,1,12,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2010,4,Butaritari,3,2,0,1,9,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2010,5,Tabiteuea North,2,1,0,1,5,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2010,6,Aranuka,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2010,7,Kiritimati,2,1,0,1,5,10,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2010,8,Tabuaeran,2,1,0,1,1,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2010,9,Onotoa,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2010,10,Tarawa Urban Council,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2010,11,Beru,1,0,0,1,0,1,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2010,12,Arorae,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2010,13,Nonouti,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2010,14,Maiana,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2010,15,Abemama,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2010,16,North Tarawa,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,1,Makin,8,5,2,1,27,10,17,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2013,2,Butaritari,7,5,0,2,18,10,15,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2013,3,Betio Town Council,8,6,1,1,21,6,19,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2013,4,Arorae,8,4,1,3,12,7,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2013,5,Abemama,5,3,0,2,11,10,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2013,6,Abaiang,6,2,2,2,15,17,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2013,7,Marakei,6,2,2,2,9,11,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2013,8,Maiana,5,2,0,3,13,13,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2013,9,Aranuka,5,3,1,1,11,8,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,10,Nonouti,5,2,2,1,7,8,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,11,Nikunau,5,2,1,2,11,10,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,12,Tabiteuea North,5,2,1,2,9,9,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,13,Beru,4,2,1,1,8,8,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,14,North Tarawa,5,1,1,3,7,15,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,15,Onotoa,5,1,0,4,6,13,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,16,Tarawa Urban Council,4,0,1,3,5,8,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2013,17,Banaba,4,1,0,3,4,10,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2013,18,Tabiteuea South,3,0,0,3,3,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2013,19,Tamana,4,0,0,4,1,17,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2017,1,Nonouti,8,7,1,0,29,7,22,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2017,2,Aranuka,8,6,1,1,19,6,19,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2017,3,Butaritari,8,5,1,2,31,14,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2017,4,Abemama,8,4,1,3,19,8,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2017,5,Banaba,6,4,1,1,21,12,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2017,6,Marakei,6,3,1,2,17,13,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2017,7,North Tarawa,6,2,2,2,18,11,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2017,8,Arorae,6,2,2,2,7,7,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2017,9,Makin,5,2,2,1,21,8,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,10,Tarawa Urban Council,5,2,2,1,13,7,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,11,Abaiang,5,2,1,2,8,8,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,12,Maiana,5,1,1,3,12,17,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,13,Nikunau,5,1,0,4,7,34,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,14,Beru,5,0,2,3,3,19,2,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,15,Kuria,5,0,1,4,6,16,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,16,Tabiteuea South,5,0,1,4,8,19,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2017,17,Betio Town Council,4,2,1,1,11,6,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2017,18,Linnix,4,1,0,3,7,20,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2017,19,Tabiteuea North,4,0,1,3,2,18,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2017,20,Onotoa,4,0,0,4,7,16,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2019,1,Betio Town Council,3,3,0,0,7,2,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2019,2,Tarawa Urban Council,3,2,0,1,9,6,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2019,3,Butaritari,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2019,4,Makin,2,0,1,1,2,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2019,5,Nonouti,1,0,1,0,2,2,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2019,6,Tabiteuea North,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2019,7,Abaiang,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2019,8,Kiritimati,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,1,Betio Town Council,9,8,1,0,43,11,25,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2023,2,Nonouti,9,6,1,2,42,16,19,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2023,3,Tarawa Urban Council,9,8,0,1,38,11,24,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2023,4,Marakei,9,5,0,4,28,25,15,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2023,5,Butaritari,7,5,1,1,34,12,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,6,Abemama,7,4,0,3,20,20,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,7,Maiana,7,3,1,3,18,13,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,8,Tamana,7,3,0,4,24,20,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,9,Makin,5,3,1,1,18,7,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,10,Aranuka,5,3,1,1,17,8,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,11,Abaiang,6,2,2,2,17,16,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,12,Tabiteuea North,6,2,2,2,16,17,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,13,North Tarawa,6,2,1,3,13,12,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,14,Banaba,6,2,1,3,8,22,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,15,Nikunau,5,1,1,3,10,17,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,16,Onotoa,5,0,2,3,5,29,2,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2023,17,Arorae,5,2,0,3,9,21,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2023,18,Beru,5,1,0,4,10,17,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2023,19,Tabiteuea South,5,1,0,4,6,23,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2023,20,Tabuaeran,5,1,0,4,9,28,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2023,21,Teraina,4,0,1,3,4,16,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2023,22,Kiritimati,5,0,0,5,8,15,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2023,23,Kuria,5,0,0,5,6,27,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,1,DJ Joren Trading,10,8,2,0,33,11,26,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2025,2,SB Rainbow,9,8,0,1,37,6,24,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2025,3,Tekinati I,9,7,1,1,37,14,22,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2025,4,Nemat,9,3,2,4,13,22,11,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2025,5,Temanoku I,8,5,2,1,26,8,17,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2025,6,Keangini Makin,7,5,2,0,13,6,17,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2025,7,Nonouti,7,4,1,2,12,9,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2025,8,Waterfront,7,4,1,2,9,8,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2025,9,Borotiam,7,5,1,1,16,4,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,10,Ierutarem Teaoraereke,7,3,1,3,11,11,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,11,Marakei,6,2,2,2,15,12,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,12,Bikenibeu Boys,7,2,2,3,14,12,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,13,Tekinati II,6,2,2,2,12,11,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,14,St. Rabaere,6,2,2,2,11,10,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,15,Kabangaki,7,2,1,4,10,17,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,16,Liema,6,2,0,4,5,8,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,17,Tarawa Urban Council,6,1,2,3,13,11,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,18,Development of Kiribati,6,1,2,3,14,13,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,19,St. John,6,1,2,3,8,12,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,20,Eita Boys,6,1,1,4,8,16,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,21,SB II,5,1,0,4,1,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,22,Bairiki,6,1,0,5,8,30,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,23,M&A Enterprise,6,0,1,5,1,31,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,24,Nooto,5,0,0,5,3,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,25,Kawai ae Boou,5,0,0,5,5,15,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,26,Tarawaitea,5,0,0,5,1,23,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
