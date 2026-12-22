@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Cook Islands Cup, `cok-copa`; Vanuatu e Papua-Nova Guiné sem copa).
+Última atualização: 22/12/2026 (copa de Samoa, `sam-copa`).
 
 ## 1. Escopo e regras
 
@@ -47,7 +47,8 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | 8212d77b | não |
 | `ncl-copa` Coupe de Calédonie (copa) | 71 (1954–2026, sem 1955 e 2024; 2021 sem campeão) | 549 | 112 (57 só da copa) | 426942c3 | não |
 | `tah-copa` Coupe de Polynésie (copa) | 82 (1938–2026, sem 1993; 2020 sem campeão) | 612 | 71 (38 só da copa) | e4c545a8 | não |
-| `cok-copa` Cook Islands Cup (copa) | 45 (1950, 1978–1985, 1991–2026) | 104 | 8 (os da cok-1) | "Cook Islands Cup (cok-copa)" | não |
+| `cok-copa` Cook Islands Cup (copa) | 45 (1950, 1978–1985, 1991–2026) | 104 | 8 (os da cok-1) | 960778f4 | não |
+| `sam-copa` Copa de Samoa (copa) | 9 (1997–1999, 2002, 2005, 2009/10–2014) | 58 | 22 (2 só da copa) | "Copa de Samoa (sam-copa)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -88,9 +89,10 @@ Kiribati para o fim e passar às copas):
 | 5 | Taiti | Coupe de Polynésie / Tahiti Nui (1938-2026) | `tah-copa` | pronta em 16/12 (e4c545a8) |
 | 6 | Vanuatu | não há copa nacional (decisão de 16/12; ver "Vanuatu: sem copa") | — | pulada |
 | 7 | Papua-Nova Guiné | não há copa nacional de clubes (decisão de 16/12; ver "Papua-Nova Guiné: sem copa") | — | pulada |
-| 8 | Ilhas Cook | Cook Islands Cup (1950-2026) | `cok-copa` | pronta em 16/12 |
-| 9 | Samoa | a copa nacional, se houver | `sam-copa` | **próxima** (pesquisa e escopo antes) |
-| 10-11 | Samoa Americana, Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
+| 8 | Ilhas Cook | Cook Islands Cup (1950-2026) | `cok-copa` | pronta em 16/12 (960778f4) |
+| 9 | Samoa | Cup / FA Cup / National Cup / Samoa Cup (9 edições, 1997-2014) | `sam-copa` | pronta em 22/12 |
+| 10 | Samoa Americana | a copa nacional, se houver | `asa-copa` | **próxima** (pesquisa e escopo antes) |
+| 11 | Tonga | a copa nacional, se houver | `tga-copa` | pesquisa e escopo antes |
 
 ### Estado de cada competição
 
@@ -184,7 +186,10 @@ Kiribati para o fim e passar às copas):
    de clubes em mata-mata.
 24. **Ilhas Cook (`cok-copa`): pronta em 16/12** (escopo aprovado; decisões abaixo, em "Ilhas Cook: escopo da copa"); 45
    edições, 104 jogos, os clubes da cok-1; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`.
-   **Próxima: a copa de Samoa (`sam-copa`)**, com pesquisa e escopo antes.
+   No GitHub (960778f4).
+25. **Samoa (`sam-copa`): pronta em 22/12** (escopo aprovado; decisões abaixo, em "Samoa: escopo da copa"); 9 edições,
+   58 jogos; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Próxima: a copa da Samoa Americana
+   (`asa-copa`)**, com pesquisa e escopo antes.
 
 ### Decisões do Guilherme (23/11)
 
@@ -336,6 +341,18 @@ Kiribati para o fim e passar às copas):
   (Marist nas Ilhas Salomão, Satellite FC na Costa do Marfim). Nomes das edições pelo título da página ("1977/78", não
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
+
+### Samoa: escopo da copa (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
+
+- Samoa nunca teve copa contínua. `sam-copa` = as copas de clubes em mata-mata da federação, pela lista de copas da RSSSF
+  (samoacuphist) e as páginas de temporada: Cup 1997 (final abandonada, taça ao Kiwi), 1998 (só o campeão), 1999; FA Cup
+  2002 (só o campeão); National Cup 2005 (sem campeão conhecido, D-31; a final de 24/09 sem resultado); Samoa Cup 2009/10
+  (os 12 da liga em dois grupos, semifinais e final; Plate e Bowl fora), 2010/11, 2012/13 (só a final) e 2014 (só o
+  campeão).
+- Fase 4: o Champ of Champs (2000-2008; grupos e mata-mata, clubes de todos os níveis; a RSSSF o lista como copa de 2000
+  a 2003). Fora: as "Samoa Cup" de seleções de zonas (junho de 2011, 2018), as Samoa Cups de 2002 e 2004 (convites com a
+  Samoa Americana), os escudos e as fases "Top-8" da liga (2020, 2024).
+- Código: tudo em `coleta/sam-copa/importar.py` (as páginas da sam-1 copiadas para `data/coleta/sam-copa/rsssf/`).
 
 ### Ilhas Cook: escopo da copa (aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo)
 

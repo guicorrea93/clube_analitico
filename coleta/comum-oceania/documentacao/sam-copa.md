@@ -1,0 +1,173 @@
+# Copa de Samoa (`sam-copa`) — documentação
+
+Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/coleta/sam-copa/pacote/`, do código `coleta/sam-copa/` e do relatório `docs/coleta/sam-copa.md` (que tem o detalhe edição a edição).
+
+## 1. O que temos
+
+- **Edições:** 9, de 1997 a 2014; 3 sem jogos.
+- **Jogos:** 58 (48 com placar); **gols:** 211; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Clubes:** 22; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 2 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
+- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Observação da competição:** As copas de clubes em mata-mata da federação de Samoa, que nunca teve uma copa contínua: a Cup de 1997 a 1999, a FA Cup de 2002, a National Cup de 2005 (campeão desconhecido) e a Samoa Cup de 2009/10 a 2014. Quase só finais, salvo 2005 e 2009/10.
+
+## 2. Edições, fontes e regras
+
+**Como as edições foram definidas** (docstring de `edicoes.py`):
+
+```
+
+```
+
+## 3. Conferência
+
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+
+- **Edições em que todas as tabelas fecham com os jogos:** 0.
+- **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
+- **Edições sem tabela para conferir** (9): 1997, 1998, 1999, 2002, 2005, 2009/10, 2010/11, 2012/13, 2014.
+- **Edições com menos jogos que o esperado:** nenhuma.
+
+## 4. Cobertura de cada campo, por década
+
+Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos gols). Década pelo ano de início da edição.
+
+| Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1990s | 3 | 9 | 11% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 3 | 47 | 91% | 0% | 60% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 3 | 2 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+
+Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
+
+## 5. Formato do campeonato ao longo do tempo
+
+**Número de clubes:**
+
+- 1997 a 1998:  clubes
+- 1999: 9 clubes
+- 2002:  clubes
+- 2005: 18 clubes
+- 2009/10: 12 clubes
+- 2010/11 a 2014:  clubes
+
+**Pontos por vitória:**
+
+- 1997 a 2005: 
+- 2009/10: 3
+- 2010/11 a 2014: 
+
+**Nome oficial:**
+
+- 1997 a 1999: Cup <ano>
+- 2002: FA Cup <ano>
+- 2005: National Cup <ano>
+- 2009/10 a 2014: Samoa Cup <ano>
+
+**Formato** (fases na ordem, do edicoes.csv):
+
+- 1997: só a final
+- 1998: só o campeão (lista da RSSSF)
+- 1999: mata-mata, a partir de: 1ª fase (jogos incompletos)
+- 2002: só o campeão (lista da RSSSF)
+- 2005: mata-mata, a partir de: 1ª fase (jogos incompletos)
+- 2009/10: grupos e mata-mata, a partir de: fase de grupos
+- 2010/11 a 2012/13: só a final
+- 2014: só o campeão (lista da RSSSF)
+
+**Fases e grupos de cada edição com mais de uma fase:**
+
+- 1999: 1ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2005: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); Fase intermediária (mata_mata, jogo_unico)
+- 2009/10: Fase de grupos (grupos, 2 grupos); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+
+**Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
+
+- calculada: 2 edições
+
+**Observações das edições:**
+
+- 1997: a RSSSF tem só a final (abandonada; taça dada ao Kiwi)
+- 1998: só o campeão (lista da RSSSF)
+- 1999: a RSSSF tem um jogo da 1ª fase ("other results unknown"), as quartas e a final só com o vencedor
+- 2002: a FA Cup de 2002, só o campeão ("FA Cup Winners 2002: Strickland Brothers Lepea")
+- 2005: sem campeão conhecido (D-31): a RSSSF lista os semifinalistas (Konica, Lupe ole Soaga, Fa'atoia, AST Central United) e a "Grand Final" de 24/09 sem resultado
+- 2009/10: dois grupos de 6 (os 12 da liga), semifinais e final; a Plate e a Bowl (consolação) ficam de fora; no grupo B o Central United e o USP foram excluídos depois da 3ª rodada (os resultados valem para os adversários)
+- 2010/11: a RSSSF tem só a final
+- 2012/13: a RSSSF tem só a final (a federação confirma: footballsamoa.ws, archives-383)
+- 2014: só o campeão (lista da RSSSF)
+
+## 6. Campeões, rebaixados e ajustes de pontos
+
+**Títulos:**
+
+- Kiwi: 3
+- Moaula United: 2
+- Togafuafua: 1
+- Lepea: 1
+- Lupe ole Soaga: 1
+- Sem campeão: 2005
+
+**Campeão e vice de cada edição:**
+
+| Edição | Campeão | Vice |
+|---|---|---|
+| 1997 | Kiwi | Vaivase-Tai |
+| 1998 | Togafuafua | — |
+| 1999 | Moaula United | Moata'a |
+| 2002 | Lepea | — |
+| 2005 | — | — |
+| 2009/10 | Kiwi | Moaula United |
+| 2010/11 | Moaula United | Kiwi |
+| 2012/13 | Lupe ole Soaga | Kiwi |
+| 2014 | Kiwi | — |
+
+**Rebaixados marcados na classificação:** 0 em 0 edições (só onde a tabela publicada marca a queda).
+
+**Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
+
+- nenhum
+
+## 7. Correções e decisões (com o motivo)
+
+Registradas em `coleta/sam-copa/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Identidade dos clubes
+
+Regras em `coleta/sam-copa/clubes_sam.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+
+```
+
+```
+
+## 8. O que não deu para coletar
+
+- **Edições sem jogos** (3): 1998, 2002, 2014.
+- **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s.
+- Árbitro e estatísticas de jogo: nenhuma fonte em lote.
+
+## 9. Pendências e próximos passos
+
+- As copas de clubes em mata-mata da federação (Samoa nunca teve uma contínua): Cup 1997-1999, FA Cup 2002, National Cup 2005 (sem campeão conhecido) e Samoa Cup 2009/10, 2010/11, 2012/13 e 2014; o Champ of Champs (2000-2008) fica para a fase 4.
+- Quase só finais (1998, 2002 e 2014 só o campeão); 2005 e 2009/10 com mais jogos (2009/10: grupos, semifinais e final; a Plate e a Bowl de consolação fora). Clubes da sam-1 e 2 novos (Mynas Aele, EFKS Sinamoga).
+
+## 10. Arquivos e comandos
+
+Código em `coleta/sam-copa/`:
+
+| Arquivo | O que faz |
+|---|---|
+| `importar.py` | Copa de Samoa (sam-copa): as copas de clubes em mata-mata da federação de Samoa, que nunca teve uma copa contínua: a Cup |
+
+- Fontes baixadas: `data/coleta/sam-copa/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-oceania/`.
+- Pacote: `data/coleta/sam-copa/pacote/`; relatório: `docs/coleta/sam-copa.md`.
+- Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
+
+```
+python coleta/sam-copa/importar.py
+python coleta/sam-copa/conferir.py [-v temporada]   # divergências
+python coleta/comum-oceania/testar_carga.py sam-copa <scratchpad>
+python coleta/comum-oceania/documentar.py
+```
+

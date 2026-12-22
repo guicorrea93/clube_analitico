@@ -1,0 +1,14 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1997,1,Final,mata_mata,,jogo_unico,jogo único
+1999,1,1ª fase,mata_mata,,jogo_unico,jogo único
+1999,2,Quartas de final,mata_mata,,jogo_unico,jogo único
+1999,3,Semifinal,mata_mata,,jogo_unico,jogo único
+1999,4,Final,mata_mata,,jogo_unico,jogo único
+2005,1,1ª fase,mata_mata,,jogo_unico,jogo único
+2005,2,2ª fase,mata_mata,,jogo_unico,jogo único
+2005,3,Fase intermediária,mata_mata,,jogo_unico,jogo único
+2009/10,1,Fase de grupos,grupos,2,pontos_corridos,turno único; 3 pontos por vitória
+2009/10,2,Semifinal,mata_mata,,jogo_unico,jogo único
+2009/10,3,Final,mata_mata,,jogo_unico,jogo único
+2010/11,1,Final,mata_mata,,jogo_unico,jogo único
+2012/13,1,Final,mata_mata,,jogo_unico,jogo único

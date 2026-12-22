@@ -1,0 +1,59 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+1997-0001,1997,Final,,,,,Kiwi,Vaivase-Tai,,,,,awd,,,,RSSSF,rsssf:samoa97:20,,"abandonado com 3-2, quando um jogador do Vaivase-Tai expulso se recusou a sair de campo; taça dada ao Kiwi"
+1999-0001,1999,1ª fase,,,,,Moata'a,Kiwi,2,0,,,,,,,RSSSF,rsssf:samoa99:87,,
+1999-0002,1999,Quartas de final,,,,,Moata'a,Fa'atoia United,,,,,wo,,,,RSSSF,rsssf:samoa99:91,,vitória do Moata'a sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0003,1999,Quartas de final,,,,,Vaitoloa,Maagao,,,,,wo,,,,RSSSF,rsssf:samoa99:92,,vitória do Maagao sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0004,1999,Quartas de final,,,,,Vaivase-Tai,Sogi,,,,,wo,,,,RSSSF,rsssf:samoa99:93,,vitória do Vaivase-Tai sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0005,1999,Quartas de final,,,,,Togafuafua,Moaula United,,,,,wo,,,,RSSSF,rsssf:samoa99:94,,vitória do Moaula United sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0006,1999,Semifinal,,,,,Moata'a,Maagao,4,2,,,,,,,RSSSF,rsssf:samoa99:97,,
+1999-0007,1999,Semifinal,,,,,Moaula United,Vaivase-Tai,,,,,awd,,,,RSSSF,rsssf:samoa99:98,,"abandonado com 2-0 para o Moaula, que foi à final (""abad at 2-0, Mouala qualified"")"
+1999-0008,1999,Final,,,1999-12-08,,Moata'a,Moaula United,,,,,wo,,,,RSSSF,rsssf:samoa99:101,,vitória do Moaula United sem placar conhecido (a RSSSF diz só quem venceu)
+2005-0001,2005,1ª fase,,,2005-04-18,,Adidas,Kiwi,1,3,,,,,,,RSSSF,rsssf:samoa05:105,,
+2005-0002,2005,1ª fase,,,2005-04-18,,Mynas Aele,Central United (Samoa),0,14,,,,,,,RSSSF,rsssf:samoa05:106,,
+2005-0003,2005,1ª fase,,,2005-04-18,,Vaitoloa,Sinamoga,1,2,,,,,,,RSSSF,rsssf:samoa05:107,,
+2005-0004,2005,1ª fase,,,2005-04-18,,Cruz Azul (Samoa),Sogi,2,2,,,,,,,RSSSF,rsssf:samoa05:108,,o Cruz Azul (Samoa) venceu nos pênaltis (placar dos pênaltis desconhecido)
+2005-0005,2005,1ª fase,,,2005-04-18,,Fa'atoia United,Apia Youth,5,0,,,,,,,RSSSF,rsssf:samoa05:109,,
+2005-0006,2005,1ª fase,,,2005-04-18,,USP,Konica,2,3,,,,,,,RSSSF,rsssf:samoa05:110,,
+2005-0007,2005,1ª fase,,,2005-04-18,,Moamoa,Moata'a,,,,,wo,,,,RSSSF,rsssf:samoa05:111,,W.O. a favor do Moamoa
+2005-0008,2005,1ª fase,,,2005-04-18,,Lupe ole Soaga,Vaivase-Tai,,,,,wo,,,,RSSSF,rsssf:samoa05:112,,"W.O. a favor do Lupe ole Soaga; mas o Vaivase-Tai jogou a 2ª fase (a RSSSF marca ""?!"")"
+2005-0009,2005,1ª fase,,,2005-04-18,,EFKS Sinamoga,Lotopa,,,,,wo,,,,RSSSF,rsssf:samoa05:113,,W.O. a favor do EFKS Sinamoga
+2005-0010,2005,2ª fase,,,2005-05-27,,Konica,Sinamoga,3,0,,,,,,,RSSSF,rsssf:samoa05:117,,
+2005-0011,2005,2ª fase,,,2005-05-27,,Central United (Samoa),Vaivase-Tai,0,0,2,1,,,,,RSSSF,rsssf:samoa05:118,,
+2005-0012,2005,2ª fase,,,2005-05-27,,Cruz Azul (Samoa),Kiwi,1,1,4,3,,,,,RSSSF,rsssf:samoa05:119,,
+2005-0013,2005,2ª fase,,,2005-05-27,,Fa'atoia United,Moamoa,3,1,,,,,,,RSSSF,rsssf:samoa05:120,,
+2005-0014,2005,2ª fase,,,2005-05-27,,Lupe ole Soaga,EFKS Sinamoga,4,1,,,,,,,RSSSF,rsssf:samoa05:121,,
+2005-0015,2005,Fase intermediária,,,2005-06-24,,Konica,Cruz Azul (Samoa),2,2,,,,,,,RSSSF,rsssf:samoa05:124,,"sem pênaltis, pela escuridão; jogado de novo em 16/07"
+2005-0016,2005,Fase intermediária,,,2005-07-16,,Konica,Cruz Azul (Samoa),1,0,,,,,,,RSSSF,rsssf:samoa05:127,,"jogo repetido (o de 24/06 terminou empatado, sem pênaltis pela escuridão)"
+2010-0001,2009/10,Fase de grupos,A,1,2009-09-26,,Kiwi,Lepea,5,1,,,,,,,RSSSF,rsssf:samoa2010:215,,
+2010-0002,2009/10,Fase de grupos,A,1,2009-09-26,,Moata'a,Adidas,4,3,,,,,,,RSSSF,rsssf:samoa2010:216,,
+2010-0003,2009/10,Fase de grupos,A,1,2009-09-26,,Moaula United,Sogi,2,2,,,,,,,RSSSF,rsssf:samoa2010:217,,
+2010-0004,2009/10,Fase de grupos,B,1,2009-09-26,,Central United (Samoa),Vaivase-Tai,1,0,,,,,,,RSSSF,rsssf:samoa2010:255,,
+2010-0005,2009/10,Fase de grupos,B,1,2009-09-26,,Cruz Azul (Samoa),Apia Youth,1,1,,,,,,,RSSSF,rsssf:samoa2010:256,,
+2010-0006,2009/10,Fase de grupos,B,1,2009-09-26,,USP,Togafuafua,0,1,,,,,,,RSSSF,rsssf:samoa2010:257,,
+2010-0007,2009/10,Fase de grupos,A,2,2009-10-31,,Moaula United,Adidas,5,2,,,,,,,RSSSF,rsssf:samoa2010:220,,
+2010-0008,2009/10,Fase de grupos,A,2,2009-10-31,,Sogi,Lepea,3,4,,,,,,,RSSSF,rsssf:samoa2010:221,,
+2010-0009,2009/10,Fase de grupos,A,2,2009-10-31,,Moata'a,Kiwi,1,2,,,,,,,RSSSF,rsssf:samoa2010:222,,
+2010-0010,2009/10,Fase de grupos,B,2,2009-10-31,,Cruz Azul (Samoa),Central United (Samoa),13,0,,,,,,,RSSSF,rsssf:samoa2010:260,,
+2010-0011,2009/10,Fase de grupos,B,2,2009-10-31,,Apia Youth,Togafuafua,4,1,,,,,,,RSSSF,rsssf:samoa2010:261,,
+2010-0012,2009/10,Fase de grupos,B,2,2009-10-31,,Vaivase-Tai,USP,1,3,,,,,,,RSSSF,rsssf:samoa2010:262,,
+2010-0013,2009/10,Fase de grupos,A,3,2009-11-28,,Moaula United,Kiwi,0,2,,,,,,,RSSSF,rsssf:samoa2010:225,"Harry Hoeflick (pen) 0-1, Lionel Taylor 0-2",
+2010-0014,2009/10,Fase de grupos,A,3,2009-11-28,,Sogi,Adidas,3,1,,,,,,,RSSSF,rsssf:samoa2010:227,"Tominiko Tokuma (2), ?; Tavui Ueta Ah Chong",
+2010-0015,2009/10,Fase de grupos,A,3,2009-11-28,,Moata'a,Lepea,2,1,,,,,,,RSSSF,rsssf:samoa2010:229,"John Maika 1-1, Jerrol Maika 70; Pili Fuimaono 0-1",
+2010-0016,2009/10,Fase de grupos,B,3,2009-11-28,,Cruz Azul (Samoa),USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:265,,W.O.: o USP não compareceu; placar dado 3-0
+2010-0017,2009/10,Fase de grupos,B,3,2009-11-28,,Apia Youth,Central United (Samoa),3,0,,,awd,,,,RSSSF,rsssf:samoa2010:266,,W.O.: o Central United (Samoa) não compareceu; placar dado 3-0
+2010-0018,2009/10,Fase de grupos,B,3,2009-11-28,,Vaivase-Tai,Togafuafua,2,2,,,,,,,RSSSF,rsssf:samoa2010:267,,
+2010-0019,2009/10,Fase de grupos,A,4,2010-01-30,,Moaula United,Moata'a,5,1,,,,,,,RSSSF,rsssf:samoa2010:233,,
+2010-0020,2009/10,Fase de grupos,A,4,2010-01-30,,Sogi,Kiwi,1,2,,,,,,,RSSSF,rsssf:samoa2010:234,,
+2010-0021,2009/10,Fase de grupos,A,4,2010-01-30,,Adidas,Lepea,2,0,,,,,,,RSSSF,rsssf:samoa2010:235,"Ray Victor, Ueta Ah Chong",
+2010-0022,2009/10,Fase de grupos,B,4,2010-01-30,,Cruz Azul (Samoa),Vaivase-Tai,1,2,,,,,,,RSSSF,rsssf:samoa2010:270,,
+2010-0023,2009/10,Fase de grupos,B,4,2010-01-30,,Apia Youth,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:271,,W.O.: o USP não compareceu; placar dado 3-0
+2010-0024,2009/10,Fase de grupos,B,4,2010-01-30,,Togafuafua,Central United (Samoa),3,0,,,awd,,,,RSSSF,rsssf:samoa2010:272,,W.O.: o Central United (Samoa) não compareceu; placar dado 3-0
+2010-0025,2009/10,Fase de grupos,A,5,,,Moaula United,Lepea,17,0,,,,,,,RSSSF,rsssf:samoa2010:239,,
+2010-0026,2009/10,Fase de grupos,A,5,,,Adidas,Kiwi,2,2,,,,,,,RSSSF,rsssf:samoa2010:241,,
+2010-0027,2009/10,Fase de grupos,B,5,,,Cruz Azul (Samoa),Togafuafua,5,1,,,,,,,RSSSF,rsssf:samoa2010:275,,
+2010-0028,2009/10,Fase de grupos,B,5,,,Apia Youth,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2010:276,,"placar dado 0-3: abandonado aos 87 minutos com 5-0 para o Apia Youth, depois de os jogadores do Apia Youth agredirem o bandeirinha"
+2010-0029,2009/10,Semifinal,,,2010-03-27,,Kiwi,Apia Youth,2,1,,,,,,,RSSSF,rsssf:samoa2010:292,,
+2010-0030,2009/10,Semifinal,,,2010-03-27,,Cruz Azul (Samoa),Moaula United,1,2,,,,,,,RSSSF,rsssf:samoa2010:293,,
+2010-0031,2009/10,Final,,,2010-05-22,,Kiwi,Moaula United,3,1,,,,,,,RSSSF,rsssf:samoa2010:300,,
+2011-0001,2010/11,Final,,,2011-04-16,,Moaula United,Kiwi,5,2,,,,,,,RSSSF,rsssf:samoa2011:235,,
+2013-0001,2012/13,Final,,,2013-06-15,,Lupe ole Soaga,Kiwi,2,1,,,,,,,RSSSF,rsssf:samoa2013:44,,depois da prorrogação

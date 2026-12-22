@@ -1,0 +1,16 @@
+{
+ "slug": "sam-copa",
+ "nome": "Copa de Samoa",
+ "nome_curto": "Copa de Samoa",
+ "tipo": "copa",
+ "nivel": null,
+ "pais": "SAM",
+ "pais_nome": "Samoa",
+ "regiao": null,
+ "confederacao": "OFC",
+ "rotulo_painel": "Copa de Samoa",
+ "menu_painel": "Samoa · Copa (Samoa Cup)",
+ "do_painel": "da Copa de Samoa",
+ "o_painel": "a Copa de Samoa",
+ "observacao": "As copas de clubes em mata-mata da federação de Samoa, que nunca teve uma copa contínua: a Cup de 1997 a 1999, a FA Cup de 2002, a National Cup de 2005 (campeão desconhecido) e a Samoa Cup de 2009/10 a 2014. Quase só finais, salvo 2005 e 2009/10."
+}

@@ -762,3 +762,25 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
    a RSSSF, Matavera 2-0 Titikaveka e Avatiu 2-1 Puaikura); 1984 (a "Cup" pode ter sido um playoff dos quatro primeiros da
    liga, segundo o agente de pesquisa).
 8. **Próxima competição:** a copa de Samoa (`sam-copa`), 9ª da fase 2 pelo ranking, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — sam-copa — 22/12/2026
+
+1. **O que foi feito:** a copa de Samoa (`sam-copa`): as copas de clubes em mata-mata da federação, que nunca teve uma
+   contínua: Cup 1997-1999, FA Cup 2002, National Cup 2005 e Samoa Cup 2009/10, 2010/11, 2012/13 e 2014. 9 edições, 58
+   jogos, 22 clubes (20 da sam-1 e 2 novos). Fonte: RSSSF (samoacuphist e páginas de temporada); a federação confirma as
+   finais de 2010 e 2013.
+2. **Commit:** o deste recado ("Coleta Oceania: copa de Samoa (sam-copa)").
+3. **Teste de carga:** `sam-copa: 9 edições, 58 jogos, 2 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:** carregar `sam-copa` (tipo "copa", país `SAM`, menu "Samoa · Copa (Samoa Cup)"); 2005
+   sem campeão (D-31; só até a fase intermediária); 1998, 2002 e 2014 só com o campeão; 2009/10 com fase de grupos (2 grupos,
+   3 pontos) e mata-mata.
+5. **Decisões:** as do escopo de 22/12 (o Champ of Champs de 2000-2008 fica para a fase 4; fora as "Samoa Cup" de seleções
+   de zonas e os convites com a Samoa Americana). Novas, do agente: "Mynas Aele" e "EFKS Sinamoga" (2005) como clubes novos
+   (o EFKS e o OSM Sinamoga jogaram a mesma rodada); em 1999 a semifinal abandonada com 2-0 como vitória dada ao Moaula; em
+   2005 o W.O. do Lupe ole Soaga sobre o Vaivase-Tai, que mesmo assim jogou a 2ª fase (a RSSSF marca "?!"). Nada esperando
+   o Guilherme.
+6. **O que não deu para coletar:** a final de 2005; o placar das finais de 1998, 2002 e 2014; quase toda a 1ª fase de 1999;
+   autores dos gols (só alguns de 2009/10), cartões, estádio e público.
+7. **Onde a revisão deve olhar primeiro:** se o Champ of Champs (2000-2008) deve entrar nesta copa (a RSSSF o lista como
+   copa de 2000 a 2003); 2005 (o W.O. contraditório e a final desconhecida).
+8. **Próxima competição:** a copa da Samoa Americana (`asa-copa`), 10ª da fase 2 pelo ranking, com pesquisa e escopo antes.
