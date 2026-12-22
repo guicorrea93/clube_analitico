@@ -98,8 +98,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 21 | 21 | 42 | Camarões (CMR) | `cmr-1` | pronto |
 | 22 | 21 | 115 | Quênia (KEN) | `ken-1` | pronto |
 | 23 | 23 | 89 | Uganda (UGA) | `uga-1` | pronto |
-| 24 | 23 | 98 | Moçambique (MOZ) | `moz-1` | **próximo** |
-| 25 | 23 | 113 | Togo (TOG) | `tog-1` |  |
+| 24 | 23 | 98 | Moçambique (MOZ) | `moz-1` | pronto |
+| 25 | 23 | 113 | Togo (TOG) | `tog-1` | **próximo** |
 | 26 | 26 | 114 | Níger (NIG) | `nig-1` |  |
 | 27 | 26 | 166 | Essuatíni (SWZ) | `swz-1` |  |
 | 28 | — | 59 | Burkina Faso (BFA) | `bfa-1` |  |
@@ -154,7 +154,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `bot-1` Botsuanês | 51 (1967–2025/26) | 5.568 | 51 | "Coleta Botswana (bot-1)..." (16/12; teste OK) | sim (16/12) |
 | `sen-1` Senegalês | 64 (1959/60–2025/26) | 6.232 | 62 | "Coleta Senegal (sen-1)..." (16/12; teste OK) | sim (16/12) |
 | `ken-1` Queniano | 65 (1961–2025/26) | 8.789 | 131 | "Coleta Quênia (ken-1)..." (22/12; teste OK) | sim (22/12) |
-| `uga-1` Ugandense | 59 (1968/69–2025/26) | 5.990 | 137 | pronto em 22/12, sem commit (teste de carga OK) | não |
+| `uga-1` Ugandense | 59 (1968/69–2025/26) | 5.990 | 137 | "Coleta Uganda (uga-1)..." (22/12; teste OK) | sim (22/12) |
+| `moz-1` Moçambicano | 49 (1976–2026) | 5.164 | 89 | pronto em 22/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -213,8 +214,10 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (dfcdbe1c).
 13j. `uga-1` (Uganda): escopo aprovado pelo Guilherme em 22/12 (1968/69 a 2025/26, 59 edições: 57 campeões e 1972 e
     1973 sem campeão; antes de 1968 fora; 2012/13 só com a liga oficial). Pacote pronto em 22/12 (teste de carga OK;
-    recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `moz-1` (Moçambique):
-    escopo antes.
+    recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (7258a226).
+13k. `moz-1` (Moçambique): escopo aprovado pelo Guilherme em 22/12 (1976 a 2026, 49 edições, todas com campeão; a era
+    colonial, 1998 e 2020 fora; de 1976 a 1999 as zonas e a fase final). Pacote pronto em 22/12 (teste de carga OK; recado
+    no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `tog-1` (Togo): escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -472,6 +475,34 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Moçambique (`moz-1`):**
+- **Escopo (pesquisa de 22/12; o Guilherme aprovou em 22/12):** o campeonato nacional desde a independência (Campeonato
+  Nacional, Liga Moçambicana, Moçambola), como a lista da RSSSF (`tablesm/mozchamp.html`, "Championships (49)") e a
+  Wikipédia pt ("49 (1976-2026)"): 49 edições, todas com campeão. Temporadas: ano civil de 1976 a 1997, 1998/99, 1999/00
+  e 2000/01 em duas metades, ano civil de 2002 em diante. Fora: as copas, a 2ª divisão e os campeonatos provinciais.
+- **Decisões do Guilherme (22/12, opção A nas três):** a era colonial (os campeonatos de Lourenço Marques e o "Moçambique
+  Colonial", 1955 a 1974) fica de fora; 1998 (a mini-liga do Costa do Sol, "not an official championship") e 2020
+  (cancelado pela Covid-19 antes da 1ª rodada) ficam de fora; de 1976 a 1999 entram a fase de zonas e a fase final (o
+  "Campeonato Nacional" da página), sem os campeonatos provinciais. Pela mesma regra, ficam fora o "Qualifying
+  Tournament" de 1999/00 (as séries que davam 6 vagas na liga de 12) e o play-off de acesso de 2006.
+- De 1976 a 2000/01 os trechos vêm por linha (`_TRECHOS` em `edicoes.py`), na ordem das fases (1991 e 1993 a 1996 trazem
+  a fase final antes das zonas). As zonas viram grupos N, C e S (`ler_rsssf.linhas`). Anos com só parte dos jogos:
+  `incompleta`; classificação incompleta da página (`parcial`) em 1982, 1983, 1984 e 1997; só o campeão em 1986
+  (`SO_CAMPEAO`); o pódio da página em 1981 e 1989 (`ORDEM_FINAL`) e o vice da página em 1988, 1993 e 1996
+  (`VICE_PAGINA`, no `importar.py`); tabelas depois de poucas rodadas fora (`TABELAS_FORA`, e o `conferir.py` marca como
+  parciais "Table (rd 4)", "Top table" e "Tio Final Table"). 2 pontos por vitória até 1994; 3 de 1995 em diante.
+- Casos especiais: 1981 (o "Palmeiras" da Zona Norte é o de Quelimane: `CONSERTA_TEXTO`); 1984 (a tabela diz "relegated",
+  a nota "no relegations": sai); 1991 e 1992 (jogo mandado repetir e jogo abandonado: `CORRIGE`); 2013 ("to be annulled
+  and replayed", mas valeu: `CORRIGE`); 2021 (o play-off do rebaixamento não foi jogado: `SITUACAO_FIXA`); 2025 (parado
+  em 18/12 com 158 dos 182 jogos).
+- Identidade pelas notas das páginas ("now called", "ex-", "new name of", "formerly"; ver `clubes_moz.py`). O "ex-" dos
+  nomes de 1978 sai na leitura (o leitor comum recusava o mandante em minúscula).
+- ogol ("Liga Moçambicana", `ogol.com.br/competicao/liga-mocambicana`; o menu vem da página da edição 2026): os jogos de
+  1999/00 a 2026, pelo ano civil (o "2000" é a 1999/00, o "2001" a 2000/01). Troca o mando em 28 jogos de 2010 a 2026
+  (`EXPLICACOES`). Wikipédia: a lista de campeões e vices do artigo pt "Campeonato Moçambicano de Futebol" (2ª fonte do
+  campeão: bate em 47 anos; 2004 diverge, 2026 falta) e a lista "Top goalscorers" do artigo en "Moçambola"
+  (artilheiros com duas fontes em 14 anos).
 
 **Uganda (`uga-1`):**
 - **Escopo (pesquisa de 22/12; o Guilherme aprovou em 22/12):** o campeonato nacional (National League, Super League,
@@ -899,6 +930,15 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Moçambique):**
+- A página de 2026 vem em UTF-16 com BOM: o `rsssf_africa.texto` passou a ler esse formato em 22/12 (nenhuma página das
+  outras ligas da África tem BOM: os pacotes não mudam).
+- De 2000/01 a 2006 a 1ª divisão começa em "Campeonato Nacional da 1ª Divisão"; em 2007, 2008 e 2009 no título com
+  "Liga Moçambicana"; de 2010 em diante em "Moçambola" (o último dos 40 primeiros). Acaba na Taça Nacional, na Supertaça,
+  nos torneios de Maputo e de Nampula, na 2ª divisão e nos campeonatos provinciais.
+- "1t" é o "lt" digitado com o número 1 (1990, 1991); a tabela sem os gols traz um traço no lugar ("14  8  5  1 - 21"),
+  que saía como "-21" pontos; em 1999/00 os autores dos gols vêm entre parênteses na linha de baixo.
 
 **RSSSF (Uganda):**
 - A 1ª divisão começa no título ("Super League", "TOP Radio Super League", "FUFA Super League", "Azam Uganda Premier

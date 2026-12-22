@@ -1,0 +1,50 @@
+temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empate,pontos_derrota,formato,campeao,vice,fontes,observacao
+1976,1976,1976,Campeonato Nacional,7,2,,,jogos incompletos (só os resultados que a página traz),Textáfrica,Desportivo de Maputo,RSSSF,"três jogos da fase de zonas ficam de fora: a página não dá o nome do adversário (""Nampula champions"", ""Manica e Sofala runners-up"", ""Inhambane champions"")"
+1977,1977,1977,Campeonato Nacional,10,2,,,3 grupos + fase final,Desportivo de Maputo,Textáfrica,RSSSF,
+1978,1978,1978,Campeonato Nacional,10,2,,,3 grupos + fase final,Desportivo de Maputo,Costa do Sol,RSSSF,
+1979,1979,1979,Campeonato Nacional,16,2,,,2 grupos + fase final,Costa do Sol,Maxaquene,RSSSF,
+1980,1980,1980,Campeonato Nacional,11,2,,,jogos incompletos (só os resultados que a página traz),Costa do Sol,Textáfrica,RSSSF,a página só traz a ordem da Zona Norte (sem jogos nem números) e os jogos da Zona Sul e da fase final
+1981,1981,1981,Campeonato Nacional,19,2,,,jogos incompletos (só os resultados que a página traz),Têxtil do Púnguè,Maxaquene,RSSSF,"a fase final só tem 5 resultados e a classificação só os três primeiros (Têxtil do Púnguè, Maxaquene e Ferroviário de Maputo) e o último (Palmeiras de Quelimane)"
+1982,1982,1982,Campeonato Nacional,8,2,,,jogos incompletos (só os resultados que a página traz),Ferroviário de Maputo,Maxaquene,RSSSF,"a classificação é a tabela final da página, sem os gols"
+1983,1983,1983,Campeonato Nacional,4,2,,,jogos incompletos (só os resultados que a página traz),Desportivo de Maputo,Estrela Vermelha de Maputo,RSSSF,"a página só traz os quatro primeiros da tabela final (Desportivo de Maputo, Estrela Vermelha de Maputo, Ferroviário de Maputo e Maxaquene) e os rebaixados (Têxtil do Púnguè, AD Pemba e Muhaivire)"
+1984,1984,1984,Campeonato Nacional,6,2,,,jogos incompletos (só os resultados que a página traz),Maxaquene,Desportivo de Maputo,RSSSF,"a página só traz o 1º, o 2º e do 9º ao 12º da tabela final; diz ""relegated"" nos três últimos, mas a nota de baixo diz ""no relegations and no promotions"" (a temporada seguinte foi por zonas)"
+1985,1985,1985,Campeonato Nacional,15,2,,,jogos incompletos (só os resultados que a página traz),Maxaquene,Nova Aliança,RSSSF,
+1986,1986,1986,Campeonato Nacional,1,2,,,,Maxaquene,,RSSSF,"a página só traz o campeão (Maxaquene): ""Preliminary stage: No data"""
+1987,1987,1987,Campeonato Nacional,16,2,,,4 grupos + fase final,Matchedje de Maputo,Maxaquene,RSSSF,
+1988,1988,1988,Campeonato Nacional,12,2,,,jogos incompletos (só os resultados que a página traz),Desportivo de Maputo,Costa do Sol,RSSSF,"a página só traz alguns jogos, o campeão (Desportivo de Maputo), o vice (Costa do Sol) e os rebaixados (Maragra, Estrela Vermelha de Pemba e Nova Aliança)"
+1989,1989,1989,Campeonato Nacional,12,2,,,jogos incompletos (só os resultados que a página traz),Ferroviário de Maputo,Desportivo de Maputo,RSSSF,"a página só traz alguns jogos e os três primeiros (""Ferroviário do Maputo won championship. Desportivo do Maputo runners up. Maxaquene third position."")"
+1990,1990,1990,Campeonato Nacional,12,2,,,jogos incompletos (só os resultados que a página traz),Matchedje de Maputo,Costa do Sol,RSSSF,"a página só traz as cinco primeiras rodadas (e a tabela depois delas) de um campeonato de 22, e o campeão (Matchedje de Maputo)"
+1991,1991,1991,Campeonato Nacional,16,2,,,4 grupos + fase final,Costa do Sol,Ferroviário de Maputo,RSSSF,
+1992,1992,1992,Campeonato Nacional,8,2,,,pontos corridos,Costa do Sol,Ferroviário de Maputo,RSSSF,
+1993,1993,1993,Campeonato Nacional,18,2,,,sem jogos (só a tabela final),Costa do Sol,Ferroviário de Maputo,RSSSF,"a RSSSF só traz as tabelas da Zona Norte e da Zona Sul (a Zona Centro: ""No infos"") e o campeão e o vice da fase final (Costa do Sol e Ferroviário de Maputo)"
+1994,1994,1994,Campeonato Nacional,25,2,,,jogos incompletos (só os resultados que a página traz),Costa do Sol,Maxaquene,RSSSF,
+1995,1995,1995,Campeonato Nacional,27,3,,,jogos incompletos (só os resultados que a página traz),Desportivo de Maputo,Ferroviário de Maputo,RSSSF,
+1996,1996,1996,Campeonato Nacional,6,3,,,jogos incompletos (só os resultados que a página traz),Ferroviário de Maputo,Têxtil do Púnguè,RSSSF,"a fase final só tem as duas primeiras rodadas e um jogo da 5ª; o campeão (Ferroviário de Maputo) e o vice (Têxtil do Púnguè) vêm da página; das zonas, só os classificados"
+1997,1997,1997,Campeonato Nacional,4,3,,,jogos incompletos (só os resultados que a página traz),Ferroviário de Maputo,Costa do Sol,RSSSF,"a classificação é a tabela final da fase final, sem os gols; a página não traz as zonas"
+1998/99,1998,1999,Campeonato Nacional,6,3,,,fase final,Ferroviário de Maputo,Costa do Sol,RSSSF,"a fase de zonas (o ""Zonal Qualification Tournament"") só traz os participantes e os classificados, sem jogos"
+1999/00,1999,2000,Campeonato Nacional,12,3,,,pontos corridos,Costa do Sol,Ferroviário de Maputo,RSSSF; ogol,"o ""Qualifying Tournament"" (as séries que davam 6 vagas na liga de 12) fica de fora: é a classificação para a liga; os outros 6 vieram da fase final de 1998/99"
+2000/01,2000,2001,Campeonato Nacional,12,3,,,pontos corridos,Costa do Sol,Ferroviário de Maputo,RSSSF; ogol,
+2002,2002,2002,Liga Moçambicana de Futebol,12,3,,,pontos corridos,Ferroviário de Maputo,Maxaquene,RSSSF; ogol,
+2003,2003,2003,Liga Moçambicana de Futebol,12,3,,,pontos corridos,Maxaquene,Costa do Sol,RSSSF; ogol,
+2004,2004,2004,Liga Moçambicana de Futebol,12,3,,,pontos corridos,Ferroviário de Nampula,Desportivo de Maputo,RSSSF; ogol,
+2005,2005,2005,Moçambola,12,3,,,pontos corridos,Ferroviário de Maputo,Costa do Sol,RSSSF; ogol,
+2006,2006,2006,Moçambola,12,3,,,pontos corridos,Desportivo de Maputo,Ferroviário de Maputo,RSSSF; ogol,"o play-off de acesso (o Estrela Vermelha de Maputo, 11º, e os vices das zonas da 2ª divisão: Atlético Muçulmano, Textáfrica e Desportivo de Nacala) fica de fora; o Estrela Vermelha ganhou e ficou na 1ª divisão"
+2007,2007,2007,Moçambola,14,3,,,pontos corridos,Costa do Sol,Desportivo de Maputo,RSSSF; ogol,
+2008,2008,2008,Moçambola,14,3,,,pontos corridos,Ferroviário de Maputo,Atlético Muçulmano da Matola,RSSSF; ogol,
+2009,2009,2009,Moçambola,14,3,,,pontos corridos,Ferroviário de Maputo,Desportivo de Maputo,RSSSF; ogol,
+2010,2010,2010,Moçambola,14,3,,,pontos corridos,Liga Desportiva de Maputo,Maxaquene,RSSSF; ogol,
+2011,2011,2011,Moçambola,14,3,,,pontos corridos,Liga Desportiva de Maputo,Maxaquene,RSSSF; ogol; Wikipédia,
+2012,2012,2012,Moçambola,14,3,,,pontos corridos,Maxaquene,Ferroviário da Beira,RSSSF; ogol,
+2013,2013,2013,Moçambola,14,3,,,pontos corridos,Liga Desportiva de Maputo,Ferroviário da Beira,RSSSF; ogol,
+2014,2014,2014,Moçambola,14,3,,,pontos corridos,Liga Desportiva de Maputo,Ferroviário de Nampula,RSSSF; ogol,
+2015,2015,2015,Moçambola,14,3,,,pontos corridos,Ferroviário de Maputo,Costa do Sol,RSSSF; ogol; Wikipédia,
+2016,2016,2016,Moçambola,16,3,,,pontos corridos,Ferroviário da Beira,UD Songo,RSSSF; ogol; Wikipédia,
+2017,2017,2017,Moçambola,16,3,,,pontos corridos,UD Songo,Costa do Sol,RSSSF; ogol; Wikipédia,
+2018,2018,2018,Moçambola,16,3,,,pontos corridos,UD Songo,Ferroviário de Maputo,RSSSF; ogol; Wikipédia,
+2019,2019,2019,Moçambola,16,3,,,pontos corridos,Costa do Sol,UD Songo,RSSSF; ogol; Wikipédia,
+2021,2021,2021,Moçambola,14,3,,,pontos corridos,Black Bulls,Ferroviário da Beira,RSSSF; ogol,"o play-off do rebaixamento (o 12º, o 13º e o 14º) não foi jogado: o Textáfrica e o Desportivo de Maputo desistiram e caíram, e a federação manteve o Matchedje de Mocuba"
+2022,2022,2022,Moçambola,12,3,,,pontos corridos,UD Songo,Black Bulls,RSSSF; ogol; Wikipédia,
+2023,2023,2023,Moçambola,12,3,,,pontos corridos,Ferroviário da Beira,Black Bulls,RSSSF; ogol; Wikipédia,
+2024,2024,2024,Moçambola,12,3,,,pontos corridos,Black Bulls,UD Songo,RSSSF; ogol,"ninguém caiu: o Textáfrica, último, ficou na 1ª divisão com a saída do Brera Tchumene (""Textáfrica were initially relegated but later reprieved due to the withdrawal of Brera Tchumene"")"
+2025,2025,2025,Moçambola,14,3,,,pontos corridos,UD Songo,Black Bulls,RSSSF; ogol,"temporada parada em 18 de dezembro por falta de dinheiro (""championship stopped on Dec 18 for financial reasons; remaining matches not played""), com 158 dos 182 jogos; a tabela da página é a final, com o UD Songo campeão"
+2026,2026,2026,Moçambola,14,3,,,pontos corridos,Black Bulls,Costa do Sol,RSSSF; ogol,

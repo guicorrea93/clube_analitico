@@ -1633,3 +1633,46 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** `moz-1` (Moçambique), depois da decisão do Guilherme sobre o escopo.
 
 País novo: Uganda (UGA).
+
+## Recado de fim de coleta — moz-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `moz-1` (Campeonato Moçambicano), 49 edições de 1976 a 2026, todas com campeão; 5.164 jogos
+   (todos da RSSSF; 25 decididos fora de campo, 18 só com o vencedor, 7 não jogados, 6 abandonados, 6 empates sem
+   placar); 10.403 gols, 91 com autor; 0 cartões; 89 clubes, todos novos; artilheiros em 14 anos (os de duas fontes, como
+   no COD1-009). Fontes: RSSSF (lista de campeões, sem vice; as páginas de temporada de 1976 a 2026: até 1998/99 as zonas
+   e a fase final com parte dos jogos, a temporada inteira de 1999/00 em diante), ogol (Liga Moçambicana: todos os jogos
+   de 1999/00 a 2026, para conferir), Wikipédia (a lista de campeões e vices do artigo pt, a de artilheiros do en, artigos
+   de temporada como 3ª fonte).
+2. **Commit:** o deste recado (`Coleta Moçambique (moz-1): 49 edições, 5.164 jogos`).
+3. **Teste de carga:** `moz-1: 49 edições, 5164 jogos, 89 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `moz-1`; **país novo: MOZ (Moçambique, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil de 1976 a 1997, 1998/99, 1999/00 e 2000/01 em duas metades, ano civil de 2002 em diante;
+     não há edição de 1975, 1998 nem 2020;
+   - **2 pontos por vitória até 1994**, 3 de 1995 em diante;
+   - de 1976 a 1999 a edição tem **zonas (grupos N, C e S) e fase final** (em liga ou em mata-mata); em 1995, segunda e
+     terceira fases em grupos antes das semifinais;
+   - **14 edições com "jogos incompletos"** e 1993 sem jogos (só as tabelas das zonas); classificação incompleta da
+     página em 1982, 1983, 1984 e 1997 (sem os gols, ou só o topo); 1986 só com o campeão;
+   - **2025**: parado em 18/12 com 158 dos 182 jogos, UD Songo campeão pela tabela da página;
+   - **2021**: o play-off do rebaixamento não foi jogado (Textáfrica e Desportivo de Maputo desistiram e caíram).
+5. **Decisões tomadas:** escopo e as três decisões do Guilherme (22/12, opção A); pela mesma regra, fora o torneio de
+   classificação de 1999/00 e o play-off de acesso de 2006; identidade pelas notas das páginas ("now called", "ex-",
+   "formerly", "new name of"): Costa do Sol = Sport Maputo e Benfica, Maxaquene = Sporting de Maputo, Sporting da Beira =
+   Palmeiras da Beira, Sporting de Nampula = Namutequeliua, Muhaivire = Sport Nampula e Benfica, Liga Desportiva de Maputo
+   = Liga Muçulmana, UD Songo = HCB Songo, AD Vilankulo = ENH; separados o Benfica de Nampula de 2000 e o Muhaivire, o
+   Vilankulo FC e o ENH, o Migração da Beira e o da Namaacha, o Matchedje de Maputo e o de Mocuba; 1981 (o "Palmeiras" da
+   Zona Norte é o de Quelimane); 1984 sem rebaixados (a nota da página); jogos repetidos de 1991, 1992 e 2013 pela tabela.
+   Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** a maior parte dos jogos de 1976 a 1998/99 (a RSSSF só tem parte das zonas e da fase
+   final; 1983, 1984, 1986, 1988, 1989 e 1990 quase nada); fonte que resolveria: o arquivo da Federação Moçambicana de
+   Futebol ou a imprensa de Maputo (Notícias, Domingo); quase todos os autores dos gols e os cartões.
+7. **Onde a revisão deve olhar primeiro:** 1976 (três jogos sem o nome do adversário); 1981 e 1989 (o pódio da página);
+   1982 a 1984 e 1997 (classificações incompletas); 1992 (Ferroviário de Maputo x Maxaquene); 1995 (as fases); 2004 (a
+   Wikipédia pt dá outro campeão); a identidade do Benfica de Nampula e do Muhaivire, do Vilankulo FC e do ENH; o FC
+   Lichinga de 2002 a 2005 (o ogol o chama de "UP de Niassa").
+8. **Próxima competição:** `tog-1` (Togo), depois da decisão do Guilherme sobre o escopo.
+
+País novo: Moçambique (MOZ).

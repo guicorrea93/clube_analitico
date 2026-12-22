@@ -30,7 +30,8 @@ def texto(caminho: Path) -> list[str]:
     """Página da RSSSF -> linhas de texto puro (tabulações viram espaços, com paradas de 8)."""
     b = caminho.read_bytes()
     try:
-        t = b.decode("utf-8")
+        # (algumas páginas vêm em UTF-16 com BOM: a de Moçambique 2026, vista em 22/12/2026)
+        t = b.decode("utf-16") if b[:2] in (b"\xff\xfe", b"\xfe\xff") else b.decode("utf-8")
     except UnicodeDecodeError:
         t = b.decode("cp1252", "ignore")
     t = re.sub(r"<br\s*/?>", "\n", t, flags=re.I)

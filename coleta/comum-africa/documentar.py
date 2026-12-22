@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -408,6 +408,26 @@ PENDENCIAS: dict[str, list[str]] = {
         "Gaddafi; Uganda Police FC = Police (Jinja); Kiira Young = Kira Young. Erros de nome do ogol: \"Black Angels\" "
         "(2022/23, o Blacks Power), \"Police Jinja\" (2023/24, o Busoga United), \"Entebbe Young\" (2025/26, o "
         "Entebbe UPPC). Nomes com a cidade: Pamba de Lira (tan-1) e Uganda Police FC (o Police FC da tri-1).",
+    ],
+    "moz-1": [
+        "1976 a 1998/99 pela página de cada temporada da RSSSF: as zonas e a fase final com parte dos jogos; em vários anos "
+        "só a tabela final sem os gols (1982, 1997), só o topo (1983, 1984) ou só o campeão (1986); 1993 só com as "
+        "tabelas da Zona Norte e da Zona Sul; 1988, 1989 e 1990 com alguns jogos e o pódio da página. Fonte que "
+        "resolveria: o arquivo da Federação Moçambicana de Futebol, o Notícias ou o Domingo.",
+        "Decisões do Guilherme (22/12, opção A nas três): a era colonial (1955 a 1974) fora; 1998 (a mini-liga não "
+        "oficial) e 2020 (cancelado antes da 1ª rodada) fora; de 1976 a 1999 as zonas e a fase final, sem os "
+        "campeonatos provinciais. Fora também o torneio de classificação de 1999/00 e o play-off de acesso de 2006.",
+        "1992 com divergências pequenas (sem terceira fonte); 2025 parado em 18/12 com 158 dos 182 jogos (UD Songo "
+        "campeão pela tabela da página). A lista da Wikipédia pt dá outro campeão em 2004 (Ferroviário de Maputo; a "
+        "RSSSF e a Wikipédia en: Ferroviário de Nampula).",
+        "Artilheiros com duas fontes em 14 anos (COD1-009; 2012, 2021 e 2022 divergem); autores dos gols só em uns "
+        "poucos jogos (1999/00 e alguns outros); cartões, nenhum.",
+        "Identidade a conferir: Costa do Sol = Sport Maputo e Benfica; Maxaquene = Sporting de Maputo; Sporting da Beira "
+        "= Palmeiras da Beira; Sporting de Nampula = Namutequeliua; Muhaivire = Sport Nampula e Benfica (o Benfica de "
+        "Nampula de 2000 separado); Liga Desportiva de Maputo = Liga Muçulmana; UD Songo = HCB Songo; AD Vilankulo = "
+        "ENH (o Vilankulo FC de 2010 a 2013 separado); Migração da Beira x Migração da Namaacha; Matchedje de Maputo x "
+        "Matchedje de Mocuba. O ogol chama o FC Lichinga de 2002 a 2005 de \"UP de Niassa\" e troca o mando em 28 "
+        "jogos de 2010 a 2026.",
     ],
 }
 

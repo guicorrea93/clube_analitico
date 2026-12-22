@@ -28,7 +28,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5568 | 359 | 0 | 51 | 21 / 1 | não | 1b976e58 | 16 | [bot-1](bot-1.md) |
 | Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 326 | 0 | 62 | 20 / 8 | não | ecd6e9c8 | 24 | [sen-1](sen-1.md) |
 | Campeonato Queniano | 65 (1961–2025/26) | 19 | 8789 | 2288 | 0 | 131 | 19 / 4 | não | dfcdbe1c | 0 | [ken-1](ken-1.md) |
-| Campeonato Ugandense | 59 (1968/69–2025/26) | 21 | 5990 | 1456 | 0 | 137 | 12 / 10 | não | — | 0 | [uga-1](uga-1.md) |
+| Campeonato Ugandense | 59 (1968/69–2025/26) | 21 | 5990 | 1456 | 0 | 137 | 12 / 10 | não | 7258a226 | 0 | [uga-1](uga-1.md) |
+| Campeonato Moçambicano | 49 (1976–2026) | 2 | 5164 | 91 | 0 | 89 | 32 / 1 | não | — | 0 | [moz-1](moz-1.md) |
 
 ## Pendências de todas as competições
 
@@ -155,6 +156,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **uga-1:** Decisões do Guilherme (22/12, opção A nas três): antes de 1968 fora (a liga de Kampala e os títulos não oficiais de 1966 e 1967); 1972 e 1973 (anulados) sem campeão, com o topo na interrupção; 2012/13 só com a FUFA Super League (KCCA campeão), sem a liga da Bell. Pela RSSSF: 1991 (KCC) e 2019/20 (Vipers), parados com mais de 75%.
 - **uga-1:** O palmarès da Wikipédia fr bate com a lista da RSSSF nos 57 anos. Artilheiros com duas fontes em 1998, 1999, 2002, 2002/03, 2005 e 2006 (COD1-009; 2001, 2004 e 2007/08 divergem); autores dos gols em parte dos jogos de 2004 em diante; cartões, nenhum.
 - **uga-1:** Identidade a conferir: SC Villa = Nakivubo Villa; KCCA FC = KCC; Vipers SC = Bunamwaya; Simba FC = Army; Maroons FC = Prisons; Uganda Electricity Board = UCI = Umeme; Mbale Heroes = Dairy Heroes = Kiboga Young; AT Millers = UT Mills = Uganda Grain Milling; Maji FC = Water; SCOUL = Lugazi United; Proline FC = Nalubaale; UPDF FC = The Saints (o UPDF de Bombo de 2000 separado); Tooro United = Soana; Busoga United = Kirinya-Jinja SS; Entebbe UPPC = Gaddafi; Uganda Police FC = Police (Jinja); Kiira Young = Kira Young. Erros de nome do ogol: "Black Angels" (2022/23, o Blacks Power), "Police Jinja" (2023/24, o Busoga United), "Entebbe Young" (2025/26, o Entebbe UPPC). Nomes com a cidade: Pamba de Lira (tan-1) e Uganda Police FC (o Police FC da tri-1).
+- **moz-1:** 1976 a 1998/99 pela página de cada temporada da RSSSF: as zonas e a fase final com parte dos jogos; em vários anos só a tabela final sem os gols (1982, 1997), só o topo (1983, 1984) ou só o campeão (1986); 1993 só com as tabelas da Zona Norte e da Zona Sul; 1988, 1989 e 1990 com alguns jogos e o pódio da página. Fonte que resolveria: o arquivo da Federação Moçambicana de Futebol, o Notícias ou o Domingo.
+- **moz-1:** Decisões do Guilherme (22/12, opção A nas três): a era colonial (1955 a 1974) fora; 1998 (a mini-liga não oficial) e 2020 (cancelado antes da 1ª rodada) fora; de 1976 a 1999 as zonas e a fase final, sem os campeonatos provinciais. Fora também o torneio de classificação de 1999/00 e o play-off de acesso de 2006.
+- **moz-1:** 1992 com divergências pequenas (sem terceira fonte); 2025 parado em 18/12 com 158 dos 182 jogos (UD Songo campeão pela tabela da página). A lista da Wikipédia pt dá outro campeão em 2004 (Ferroviário de Maputo; a RSSSF e a Wikipédia en: Ferroviário de Nampula).
+- **moz-1:** Artilheiros com duas fontes em 14 anos (COD1-009; 2012, 2021 e 2022 divergem); autores dos gols só em uns poucos jogos (1999/00 e alguns outros); cartões, nenhum.
+- **moz-1:** Identidade a conferir: Costa do Sol = Sport Maputo e Benfica; Maxaquene = Sporting de Maputo; Sporting da Beira = Palmeiras da Beira; Sporting de Nampula = Namutequeliua; Muhaivire = Sport Nampula e Benfica (o Benfica de Nampula de 2000 separado); Liga Desportiva de Maputo = Liga Muçulmana; UD Songo = HCB Songo; AD Vilankulo = ENH (o Vilankulo FC de 2010 a 2013 separado); Migração da Beira x Migração da Namaacha; Matchedje de Maputo x Matchedje de Mocuba. O ogol chama o FC Lichinga de 2002 a 2005 de "UP de Niassa" e troca o mando em 28 jogos de 2010 a 2026.
 
 ## Próximas competições
 
