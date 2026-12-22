@@ -28,7 +28,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Terceira Divisão Uruguaia | 111 (1913–2026) | 82 | 2840 | 7260 | 0 | 71 | 14 / 15 | sim | 04970464 | 21 | [uru-3](uru-3.md) |
 | Terceira Divisão Colombiana | 23 (1991–2026) | 21 | 4 | 0 | 0 | 35 | 1 / 0 | não | 30414096 | 0 | [col-3](col-3.md) |
 | Terceira Divisão Equatoriana | 49 (1971–2026) | 24 | 3602 | 0 | 0 | 350 | 13 / 4 | não | 5bf45d00 | 0 | [ecu-3](ecu-3.md) |
-| Terceira Divisão Paraguaia | 83 (1939–2026) | 59 | 4024 | 0 | 0 | 61 | 7 / 10 | não | — | 0 | [par-3](par-3.md) |
+| Terceira Divisão Paraguaia | 83 (1939–2026) | 59 | 4024 | 0 | 0 | 61 | 7 / 10 | não | 492d2db3 | 0 | [par-3](par-3.md) |
+| Terceira Divisão Venezuelana | 24 (1999/00–2026) | 7 | 2865 | 0 | 0 | 242 | 7 / 8 | não | — | 0 | [ven-3](ven-3.md) |
 
 ## Pendências de todas as competições
 
@@ -139,6 +140,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **par-3:** Divergências jogos x tabela em 10 edições, todas da fonte (explicadas no relatório); 2017 e 2019 com mais de 10 clubes fora na tabela da Wikipédia (sem outra fonte).
 - **par-3:** Identidade a conferir: os três General Caballero de Assunção separados (Zeballos Cué, Campo Grande, San Felipe); a par-copa junta o de Campo Grande ao de Zeballos Cué ("General Caballero (CG)" e "(Campo Grande)", 2018-2023). 2000: o "Silvio Pettirossi (Encarnación)" da RSSSF ficou como o de Assunção.
 - **par-3:** 8 clubes sem cidade (Atlético Juventud, Pilcomayo, 3 de Noviembre, Sport Colonial, Valois Rivarola e Deportivo Pinozá, como já estavam nos outros pacotes; Peñarol e Sport América, novos).
+- **ven-3:** Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível da Venezuela; escopo A: o 3º nível de cada época, 1999/00-2026: Aspirantes, Segunda División B, Tercera División). Ainda não está no banco.
+- **ven-3:** Sem jogos de 1999/00 a 2003/04 e em 2026 (só o campeão e o vice). 2025 fora (a lista da Wikipédia repete 2024).
+- **ven-3:** Sem campeão único em 2004/05 e de 2012/13 a 2015; sem classificação final também de 2016 a 2018 (as páginas da Wikipédia têm só parte dos jogos dos grupos).
+- **ven-3:** Tercera de 2019, 2023 e 2024: só a fase nacional (RSSSF); a 1ª fase de ligas estaduais fica de fora.
+- **ven-3:** Identidade a conferir: a Unión Deportiva Valera de 1980 (ven-2) junto do Deportivo Valera de 2005-2007; o UD Lara da Tercera junto da Unión Deportiva Lara; os dois Hermandad Gallega (Valencia e Caracas) separados; Orinoco FC e Orinoco SC separados; 2019: campeão Fundación Lara Deportiva (RSSSF) e não a Academia Rey (lista da Wikipédia).
+- **ven-3:** 43 clubes sem cidade.
 
 ## Próximas competições
 

@@ -168,7 +168,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **16/12: `uru-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1913-2026).** No GitHub (04970464). Recado no fim de `pedidos-sulamerica.md`. Ficou para trás a Colômbia (10º, antes do Uruguai no ranking): levantar o 3º nível colombiano (escopo antes) e depois o Equador.
 - **16/12: `col-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: a Primera C, 1991-2010 pela RSSSF e 2021-2026 pela ficha da Wikipédia, quase só campeão e vice).** No GitHub (30414096). Recado no fim de `pedidos-sulamerica.md`. Próxima: `ecu-3` (Equador, 3º nível; escopo antes).
 - **22/12: `ecu-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Segunda Categoría nos anos em que ela foi o 3º nível, 1971-1972, 1974-1982 e 1989-2026; só a etapa nacional).** No GitHub (5bf45d00). Recado no fim de `pedidos-sulamerica.md`. Próxima: `par-3` (Paraguai, 3º nível; escopo antes).
-- **22/12: `par-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Primera B da região de Assunção, 1939-2026; o torneio do interior fica de fora).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: `ven-3` (Venezuela, 3º nível; escopo antes).
+- **22/12: `par-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Primera B da região de Assunção, 1939-2026; o torneio do interior fica de fora).** No GitHub (492d2db3). Recado no fim de `pedidos-sulamerica.md`. Próxima: `ven-3` (Venezuela, 3º nível; escopo antes).
+- **22/12: `ven-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: o 3º nível de cada época, 1999/00-2026: Aspirantes, Segunda B, Tercera).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: `chi-3` (Chile, 3º nível; escopo antes).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -194,7 +195,7 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | pronta `bol-2` (16/12) |
 
 **Fase 4 (decisão de 16/12):** a letra a (3ª divisão e abaixo) na região inteira, pelo ranking, antes das letras b
-(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). Equador: `ecu-3` pronta (22/12). Paraguai: `par-3` pronta (22/12). A Copa de la Liga Profesional (2020-2024) e
+(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). Equador: `ecu-3` pronta (22/12). Paraguai: `par-3` pronta (22/12). Venezuela: `ven-3` pronta (22/12). A Copa de la Liga Profesional (2020-2024) e
 a Supercopa Argentina ficam para a letra b.
 
 Fases 1 e 2 terminadas na região. Antes da fase 3: fechar a D5b (abaixo) no que tiver fonte acessível; o que depender de
@@ -503,6 +504,16 @@ abaixo são o histórico; o que está em aberto é esta lista.
       da par-2 pelo caminho do arquivo e tem regras em todos os anos (os três General Caballero separados; o 3 de Febrero
       é o de Assunção); 2004 usa a "Final Standing" da RSSSF (`Edicao.ranking`); "points awarded to" vira W.O. com o placar
       de campo. Pendências na ficha (`documentacao/par-3.md`).
+    - **`ven-3` PRONTA (22/12/2026; fase 4 letra a; escopo A, ok do Guilherme em 22/12).** O 3º nível de cada época: Torneo
+      Aspirantes (1999/00-2005/06), Segunda División B (2006/07-2011/12) e Tercera División (2012/13 em diante; o
+      "Nivelación" do 1º semestre de 2012 ainda era o 4º nível). 24 edições pela lista `venez3champ.html` (2026 pela lista
+      da Wikipédia; 2025 fora). Jogos: RSSSF 2004/05-2010/11 e fases finais da Tercera 2016-2024 (páginas da ven-1);
+      Wikipédia em espanhol 2009/10-2018 (`data/coleta/ven-3/wikipedia/`). Números: 24 edições (6 sem jogos), 2.865
+      jogos, 146 clubes novos. Código em `coleta/ven-3/`: copiado da ven-2; `clubes_ven3.py` encadeia o da ven-2 pelo
+      caminho do arquivo; fases novas na Wikipédia ("Permanencia", "Clasificatorio", "Nivelación" como torneios);
+      `Edicao.sem_campeao` e `importar.SEM_CLASSIF` (2016-2018) deixam a edição sem classificação; times principais
+      escritos sem o "B" no ano em que jogavam a 1ª ou a 2ª entram como reservas (`edicoes._RESERVAS`). Pendências na
+      ficha (`documentacao/ven-3.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

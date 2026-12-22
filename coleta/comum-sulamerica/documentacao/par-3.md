@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4024 (4018 com placar); **gols:** 11607; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 61; **artilheiros:** 5 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 24 edições; **tabelas publicadas guardadas para conferência:** 352 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 492d2db3.
 - **Observação da competição:** 3º nível paraguaio da região de Assunção (a Primera B Metropolitana), 1939 a 2026, com o nome de cada época: Tercera División (1939-1951), Segunda de Ascenso (1952-1996), Primera de Ascenso (1997-2007) e Primera División B (2008 em diante). Uma edição por título da lista da RSSSF (2026 pela Wikipédia). O torneio do interior (Copa de Campeones da UFI, Primera B Nacional) não entra. Jogos de 2000 a 2026 (2000, 2002-2004 e 2012-2013 parciais; 2001, 2011 e 2014 sem jogos; 2020 cancelado) e o fim de 1964; os outros anos com o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -441,14 +441,14 @@ Código em `coleta/par-3/`:
 | `baixar_wikipedia.py` | Baixa da Wikipédia em espanhol o texto-fonte das páginas do 3º nível paraguaio (Primera B, região de Assunção) para |
 | `campeoes_wiki.py` | Segunda fonte do campeão e do vice da par-3 (Wikipédia em espanhol): |
 | `clubes_par3.py` | Clubes do 3º nível paraguaio (par-3): os da par-2 (coleta/par-2/clubes_par2.py, que já inclui a par-copa e a par-1) mais |
-| `conferir.py` | Conferência de cada edição da par-2: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
+| `conferir.py` | Conferência de cada edição da par-3: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
 | `edicoes.py` | Edições do 3º nível paraguaio (par-3): a Primera B da região de Assunção, 1939-2026 (escopo A, ok do Guilherme em |
 | `explicacoes.py` | Correções e explicações da coleta do 3º nível paraguaio (par-3, Primera B), edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes do 3º nível paraguaio (Primera B, região de Assunção) e grava o pacote em data/coleta/par-3/pacote/ e o |
 | `ler_rsssf.py` | Lê os jogos de cada edição da par-3: trechos da seção do 3º nível das páginas anuais da RSSSF (data/coleta/par-1/rsssf/, |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas de classificação das páginas da Wikipédia em espanhol da col-2 (data/coleta/col-2/wikipedia/es_<chave>.txt), para |
-| `wikipedia_jogos.py` | Jogos da Wikipédia em espanhol (data/coleta/par-3/wikipedia/es_<chave>.txt): cópia do leitor da ecu-2 (que veio da col-1), |
+| `wiki_tabelas.py` | Tabelas de classificação das páginas da Wikipédia em espanhol da par-3 (data/coleta/par-3/wikipedia/es_<chave>.txt), para |
+| `wikipedia_jogos.py` | Jogos da Wikipédia em espanhol (data/coleta/par-3/wikipedia/es_<chave>.txt): cópia do leitor da par-2 (que veio da ecu-2 e da col-1), |
 
 - Fontes baixadas: `data/coleta/par-3/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-sulamerica/`.
 - Pacote: `data/coleta/par-3/pacote/`; relatório: `docs/coleta/par-3.md`.

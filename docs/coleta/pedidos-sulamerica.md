@@ -2420,3 +2420,32 @@ ven-1.
    o "Silvio Pettirossi (Encarnación)" da RSSSF ficou como o de Assunção; 2017 e 2019 (tabela da Wikipédia x jogos); o
    "Independiente" de 2000-2008 como o de Campo Grande.
 8. **Próxima competição:** `ven-3` (3º nível da Venezuela), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — ven-3 — 22/12/2026
+
+1. **O que foi feito:** 3º nível venezuelano (`ven-3`), fase 4 do plano, letra a (escopo A, ok do Guilherme em 22/12): o
+   3º nível de cada época, 24 edições de 1999/00 a 2026: Torneo Aspirantes (1999/00-2005/06), Segunda División B
+   (2006/07-2011/12) e Tercera División (2012/13 em diante), pela lista da RSSSF `venez3champ.html` (até 2024; 2026 pela
+   lista da Wikipédia). 2.865 jogos: RSSSF 2004/05-2010/11 e as fases finais da Tercera 2016-2024; Wikipédia em espanhol
+   2009/10-2018. 146 clubes novos.
+2. **Commit:** o deste recado (`Coleta 3º nível venezuelano (ven-3): 24 edições, 2.865 jogos`).
+3. **Teste de carga:** OK nos dois testes (146 clubes novos; aviso: 43 sem cidade).
+4. **Pedidos ao banco/painel (agente 1):** carregar `ven-3` (`tipo` liga, `nivel` 3). Nenhum outro pacote mudou. Edições
+   sem campeão (`campeao` vazio): 2004/05 e 2012/13 a 2015. Edições sem classificação final: essas e 2016-2018. 6 edições
+   sem jogos (1999/00-2003/04 e 2026), com campeão e vice em `edicoes.csv`.
+5. **Decisões:** escopo A. O "Torneo de Nivelación" da Tercera do 1º semestre de 2012 ainda era o 4º nível (correu junto
+   com a última Segunda B) e fica de fora; a Tercera é o 3º nível de 2012/13 em diante (a RSSSF segue chamando-a de 4º).
+   2025 fora (a lista da Wikipédia repete o campeão e o vice de 2024, sem página da temporada); 2026 só com campeão e vice.
+   Tercera de 2019, 2023 e 2024: só a fase nacional (a 1ª fase de ligas estaduais fica de fora). O "Torneo Permanencia
+   2012" entra como fase da Segunda B 2011/12. Times principais escritos sem o "B" num ano em que jogavam a 1ª ou a 2ª
+   divisão (conferido nos pacotes da ven-1 e da ven-2) entram como "(reservas)": 2005/06, 2013/14, 2016, 2017, 2018.
+   2016-2018 sem classificação: as páginas da Wikipédia têm só parte dos jogos dos grupos.
+6. **O que não deu (limite de fonte):** sem jogos de 1999/00 a 2003/04; a Tercera de 2012/13 a 2018 com só parte dos
+   jogos (vários grupos só com a tabela; 2015 só as tabelas); 2019, 2023 e 2024 só o mata-mata final. Sem autores de gol.
+   Conferência: 7 edições fecham, 8 divergem (2004/05 e 2011/12 por 1 gol; as Terceras por jogos faltando na página),
+   9 sem tabela.
+7. **Onde a revisão deve olhar primeiro:** o Deportivo Valera de 2005-2007 junto da Unión Deportiva Valera de 1980
+   (ven-2); o UD Lara da Tercera junto da Unión Deportiva Lara; os dois Hermandad Gallega (Valencia, Caracas) separados;
+   Orinoco FC e Orinoco SC separados; o "San Cristóbal FC" de 2004/05 como o FA San Cristóbal; 2019: campeão Fundación
+   Lara Deportiva (RSSSF e página da temporada) e não a Academia Rey (lista da Wikipédia).
+8. **Próxima competição:** `chi-3` (3º nível do Chile), pelo ranking FIFA; escopo antes.
