@@ -13,10 +13,25 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 2. Edições, fontes e regras
 
-**Como as edições foram definidas** (docstring de `edicoes.py`):
+**Como as edições foram definidas** (docstring de `importar.py`):
 
 ```
+Copa de Tonga (tga-copa): a série de copas de clubes da federação de Tonga, pela lista de copas da RSSSF (tongacuphist,
+a "Tonga Cup" da Wikipédia): Tonga Chronicle Cup nos anos 1980, Coca-Cola Trophy (1994), Knock-Out Competition (2002),
+TFA Cup (2003, 2009) e Challenge Cup (2011, 2020, 2024/25); só clubes de Tongatapu, como a liga. Grava o pacote em
+data/coleta/tga-copa/pacote/ e o relatório em docs/coleta/tga-copa.md.
 
+Escopo aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo: as 15 edições com campeão na lista; 1989
+(Navutoka) e 1999 (Lotoha'apai 3-1 Navutoka) pelas páginas do ano, que a lista dá como "not known"; 2009 sem campeão
+(D-31), com a 1ª fase; 1998: a final que a lista escolhe (Veitongo 5-2 Halapili; a "Inter-club Knockout Championship" do
+Lotoha'apai fica na observação); 2025: a final pela federação (tongafootball.to) e pela Sofascore. Fase 4: a Friendly
+Islands Biscuit Cup (1971-1972). Fora: torneios entre distritos (BP Cup, Independence Trophy) e entre colégios, femininos,
+de pré-temporada e de um dia (King's Birthday Trophy, Patron's Cup). Clubes: os da tga-1 (coleta/tga-1/clubes_tga.py).
+
+Fontes: RSSSF (tongacuphist; tonga85, 88, 89, 94, 98, 99, 02, 09, 2011, 2020), federação (2025) e Wikipédia ("Tonga Cup",
+cópia da lista da RSSSF). Classificação calculada nas edições com mais de uma fase.
+
+Uso: python coleta/tga-copa/importar.py
 ```
 
 ## 3. Conferência

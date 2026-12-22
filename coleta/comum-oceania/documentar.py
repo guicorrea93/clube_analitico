@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-1", "kir-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa", "tah-copa": "copa", "cok-copa": "cok", "sam-copa": "sam", "asa-copa": "asa", "tga-copa": "tga", "tuv-1": "tuv", "kir-1": "kir"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-1", "kir-1", "nzl-2"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa", "tah-copa": "copa", "cok-copa": "cok", "sam-copa": "sam", "asa-copa": "asa", "tga-copa": "tga", "tuv-1": "tuv", "kir-1": "kir", "nzl-2": "nzl2"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -223,6 +223,16 @@ PENDENCIAS: dict[str, list[str]] = {
         "(ou a final de 1984) nos outros anos. 2025 jogado por clubes: campeão o DJ Joren Trading (a RSSSF conta como TUC).",
         "Os vices da Wikipédia de 1987-2009 (sem fonte) só na observação. A KIFF Pro League (2026) fica de fora até ter campeão.",
     ],
+    "nzl-2": [
+        "Parte 1 de 4 (1970-1992): as três ligas regionais (Northern, Central e Southern League) como grupos de uma edição "
+        "por ano; campeão só de 1970 a 1975 (o playoff de acesso à NSL, pela RSSSF); os outros anos sem campeão (D-31).",
+        "Próximas partes, a decidir com o Guilherme: 1993-2003 (as ligas regionais ao lado da Superclub e da Summer "
+        "League; o 2º nível é discutível), 2004/05-2020/21 (as ligas amadoras abaixo da liga de franquias) e 2021-2026.",
+        "Sem os jogos: Central League 1978-1979, Southern League 1970-1979 (salvo o playoff de 1974) e a zona Sul de 1984 "
+        "(só a tabela); o playoff de acesso de 1983-1985 e 1991 (sem os jogos na fonte).",
+        "O \"Courier Rangers\" (Auckland) está junto com o Christchurch Rangers na nzl-1 (NSL 1978-1979) e na nzl-copa: "
+        "a corrigir lá quando o Guilherme mandar. A nzl-2 separa os dois.",
+    ],
 }
 
 # rótulo de cada dicionário de explicacoes.py
@@ -368,8 +378,9 @@ def ficha(slug: str, no_banco: set[str], commits: dict[str, str]) -> tuple[str, 
             f"- **Observação da competição:** {comp.get('observacao') or '—'}", ""]
 
     # ---- 2. definição das edições, fontes e regras
-    out += ["## 2. Edições, fontes e regras", "", "**Como as edições foram definidas** (docstring de `edicoes.py`):", "",
-            "```", docstring(slug, "edicoes"), "```", ""]
+    fonte_ed = "edicoes" if docstring(slug, "edicoes") else "importar"   # sem edicoes.py, as regras estão no importar.py
+    out += ["## 2. Edições, fontes e regras", "", f"**Como as edições foram definidas** (docstring de `{fonte_ed}.py`):", "",
+            "```", docstring(slug, fonte_ed), "```", ""]
     for rot in par:
         if rot in ("Fontes", "Regras", "Clubes", "Edições") or rot.startswith(("Até", "Tabela anual", "1912")):
             out += [f"**{rot}:** {par[rot]}", ""]

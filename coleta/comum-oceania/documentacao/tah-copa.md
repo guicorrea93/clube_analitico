@@ -13,10 +13,27 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 2. Edições, fontes e regras
 
-**Como as edições foram definidas** (docstring de `edicoes.py`):
+**Como as edições foram definidas** (docstring de `importar.py`):
 
 ```
+Copa da FTF (tah-copa): a copa nacional do Taiti e da Polinésia Francesa ("Coupe de Tahiti" nos anos 1960 e 1970,
+"Coupe de Polynésie", "Coupe Tahiti Nui" de 2010 a 2019, "Coupe de Polynésie" de novo desde 2019/20); o campeão vai à 7ª
+fase da Copa da França. Grava o pacote em data/coleta/tah-copa/pacote/ e o relatório em docs/coleta/tah-copa.md.
 
+Escopo aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo: 1938 a 2026 pela lista principal da RSSSF (81
+edições com campeão; não houve em 1993; 2020 parou depois das quartas, pela covid: entra sem campeão, com os jogos, D-31).
+Anos só com o campeão entram assim; finais só com o vencedor ("bt") como W.O. sem gols. Todo o mata-mata que as páginas
+de temporada têm (1969/70, 1970, 1999-2026), com ida e volta como dois jogos; as copas das ilhas que davam vaga ficam de
+fora. A "Coupe de Tahiti" paralela de 2001 a 2006 (outubro a dezembro) fica para a fase 4. Conflitos: vale a lista da
+RSSSF (2001 e 2004 diferem na Wikipédia em francês, que em 2004 põe a final da outra copa). Temporada cruzada quando a
+edição cruza o ano. Fora: o Trophée des Champions, as copas das ilhas e as das divisões inferiores. Clubes: os da tah-1 e
+os que só jogam a copa (clubes_copa.py).
+
+Fontes: RSSSF (tahiticuphist; páginas de temporada), Wikipédia (lista em francês e em inglês; artigos de 2015/16 a
+2020/21) e FTF (calendário de 2016/17 a 2024/25: confere o placar e completa data e estádio). Classificação calculada
+(fase alcançada; depois pontos, 3 por vitória, saldo e gols pró).
+
+Uso: python coleta/tah-copa/importar.py
 ```
 
 ## 3. Conferência

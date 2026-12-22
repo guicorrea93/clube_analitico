@@ -871,3 +871,34 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
 7. **Onde a revisão deve olhar primeiro:** 2025 (DJ Joren Trading x TUC: a RSSSF soma o título ao TUC); 2014 (Christmas pela
    Wikipédia, sem fonte); os vices da Wikipédia de 1987-2009; se a KIFF Pro League (2026) deve continuar a kir-1.
 8. **Próxima competição:** a fase 1 acabou; a próxima é a fase 3 (2ªs divisões), pelo ranking, com pesquisa e escopo antes.
+
+## Recado de fim de coleta — nzl-2 (parte 1) — 22/12/2026
+
+1. **O que foi feito:** Ligas regionais da Nova Zelândia (`nzl-2`), o 2º nível, parte 1 (1970-1992). A Nova Zelândia nunca
+   teve 2ª divisão nacional: abaixo da NSL jogavam em paralelo a Northern, a Central e a Southern League, que aqui são os
+   grupos de uma edição por ano. 23 edições, 6.904 jogos, 121 clubes. Campeão de 1970 a 1975 (o vencedor do playoff de
+   acesso à NSL, pela RSSSF); de 1976 a 1992 sem campeão (D-31), com o campeão de cada liga no 1º lugar do grupo e na
+   observação. **Fase 3 (2ªs divisões) começada.**
+2. **Commit:** o deste recado ("Coleta Oceania: ligas regionais da Nova Zelândia (nzl-2), parte 1").
+3. **Teste de carga:** `nzl-2: 23 edições, 6904 jogos, 13 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:** carregar `nzl-2` (tipo "liga", nível 2, país `NZL`, menu "Nova Zelândia · 2ª
+   divisão"); as edições têm de 3 a 4 grupos na 1ª fase (a Southern League em duas zonas em alguns anos), e algumas têm a
+   decisão da Southern League e o playoff de acesso; 17 edições sem campeão; os jogos não têm data nem rodada (a fonte é a
+   matriz de resultados). 8 times B de clubes da NSL, em 33 temporadas ("Dunedin City B", "Christchurch United B"...).
+5. **Decisões:** as do escopo de 22/12 (grupos regionais; campeão só no playoff de 1970-1975; em partes). Novas, do agente:
+   times reserva dos clubes da NSL como clubes B (a RSSSF confirma todos); "Courier Rangers" (Auckland) separado do
+   Christchurch Rangers; Central 1989 com os nomes da tabela trocados (Wellington Olympic x Wellington United B), corrigido
+   pela RSSSF; "Whangarei" da matriz = "Whangarei City" da tabela (1972-1973); o "Mt Albert-Ponsonby" do playoff de 1970 é
+   o Mount Albert; na Northern 1983 os jogos da classificatória ganham o mando pela matriz do grupo B; os vices de 1973 a
+   1975 são o último da NSL, que jogou o playoff. **Achado para corrigir só com a sua ordem:** a `nzl-1` (NSL 1978-1979) e
+   a `nzl-copa` juntam o "Courier Rangers" de Auckland com o Christchurch Rangers.
+6. **O que não deu para coletar:** os jogos da Central League de 1978-1979, da Southern League de 1970-1979 (salvo o playoff
+   de 1974) e da zona Sul de 1984 (só a tabela); os playoffs de acesso de 1983-1985 e 1991 (sem os jogos na fonte); datas,
+   rodadas, autores dos gols e público. Fora do escopo: as divisões de baixo e os playoffs pós-temporada da Northern e da
+   Central, que não davam título nem acesso.
+7. **Onde a revisão deve olhar primeiro:** as 26 tabelas (de 71) que não fecham com os jogos (no relatório `docs/coleta/nzl-2.md`;
+   quase todas por pontos dados ao adversário ou por um gol de diferença na fonte); os playoffs de 1971 e 1974 (a tabela da
+   RSSSF não bate com os jogos dela); 1987 (o "Waikato" da tabela, que a nzl-copa liga ao Waikato United, é o "AFC Waikato"
+   do quadro de honra); o Courier Rangers na nzl-1 e na nzl-copa.
+8. **Próxima competição:** decidir com o Guilherme as partes 2 a 4 da `nzl-2` (1993-2003, 2004/05-2020/21, 2021-2026), ou
+   passar ao 2º nível das Ilhas Salomão (`sol-2`), com pesquisa e escopo antes.

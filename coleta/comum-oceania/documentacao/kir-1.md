@@ -8,15 +8,28 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 431 (422 com placar); **gols:** 2021; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 137 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 823027d5.
 - **Observação da competição:** O campeonato nacional de Kiribati (Te Runga, desde 1984): torneio entre as seleções das ilhas e dos conselhos de Tarawa, com grupos e mata-mata, parte dos Jogos Nacionais. Uma edição por título da lista da RSSSF (17). Em 2025 jogado por clubes.
 
 ## 2. Edições, fontes e regras
 
-**Como as edições foram definidas** (docstring de `edicoes.py`):
+**Como as edições foram definidas** (docstring de `importar.py`):
 
 ```
+Campeonato Kiribatiano (kir-1): o Te Runga, campeonato nacional de Kiribati (desde 1984), torneio entre as seleções das
+ilhas e dos conselhos de Tarawa (Betio Town Council, Tarawa/Teinainano Urban Council, North Tarawa/Eutan Tarawa Council),
+com grupos e mata-mata, parte dos Jogos Nacionais. Grava o pacote em data/coleta/kir-1/pacote/ e o relatório em
+docs/coleta/kir-1.md.
 
+Escopo aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo: uma edição por título da lista de campeões da
+RSSSF (tablesk/kirichamp.html): 17 edições, de 1984 a 2025; fora 2014 (campeão desconhecido na RSSSF; a Wikipédia dá o
+Christmas, sem fonte) e os anos sem torneio; 2025 com os clubes como a página escreve (campeão DJ Joren Trading; a RSSSF o
+conta como TUC); os vices e placares da Wikipédia de 1987 a 2009 (sem fonte) só na observação; todas as tabelas e jogos das
+páginas de temporada. Times pelo nome da ilha ou do conselho (as siglas BTC, TUC e ETC por extenso; "Christmas" =
+Kiritimati); os segundos times ("Tarawa Urban Council 2", "Arorae 2") à parte. Fora: a KIFF Pro League (2026, sem campeão
+ainda), as copas de clubes de Tarawa (Tarawa Cup, BKL Cup, Tarawa Champions League) e os torneios de empresas.
+
+Uso: python coleta/kir-1/importar.py
 ```
 
 ## 3. Conferência

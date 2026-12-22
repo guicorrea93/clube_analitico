@@ -13,10 +13,24 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 2. Edições, fontes e regras
 
-**Como as edições foram definidas** (docstring de `edicoes.py`):
+**Como as edições foram definidas** (docstring de `importar.py`):
 
 ```
+Coupe de Calédonie (ncl-copa): a copa nacional da Nova Caledônia, desde 1954, aberta a todos os clubes; o campeão vai à
+7ª fase da Copa da França. Grava o pacote em data/coleta/ncl-copa/pacote/ e o relatório em docs/coleta/ncl-copa.md.
 
+Escopo aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo: 1954 a 2026 (não houve em 1955 nem em 2024;
+2021 parou nas quartas, pela covid: entra sem campeão, com as oitavas, D-31); só a fase nacional (a partir de onde entram
+os clubes da 1ª divisão): as eliminatórias das províncias ficam de fora; finais repetidas (1961, 1967, 1968, 1976) com
+os dois jogos; 1964 pela lista da RSSSF, com a versão duvidosa na observação; edições de 2003 a 2009 com a temporada
+cruzada ("2002/03" a "2008/09", como a Wikipédia e a ncl-1). Fora: o Trophée des Champions, a Coupe T.O.M. e as copas de
+futsal, femininas e de base. Clubes: os da ncl-1 e os que só jogam a copa (clubes_copa.py).
+
+Fontes: RSSSF (newcalcuphist: as finais de todos os anos; as páginas de temporada de 1999 a 2026: a fase nacional) e
+Wikipédia (listas de finais em inglês e francês; os artigos de 2018 e 2019). Classificação calculada (fase alcançada;
+depois pontos, 3 por vitória, saldo e gols pró), como nas outras copas.
+
+Uso: python coleta/ncl-copa/importar.py
 ```
 
 ## 3. Conferência

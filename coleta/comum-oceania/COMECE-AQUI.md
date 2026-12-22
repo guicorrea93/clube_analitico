@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (Te Runga de Kiribati, `kir-1`: fase 1 concluída).
+Última atualização: 22/12/2026 (fase 3 começada: ligas regionais da Nova Zelândia, `nzl-2`, parte 1, 1970-1992).
 
 ## 1. Escopo e regras
 
@@ -43,7 +43,8 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `asa-1` Samoano-Americano | 30 (1976–2025, só anos com campeão conhecido; 20 com jogos) | 958 | 39 | "Campeonato Samoano-Americano (asa-1)", no GitHub (5bcde1eb) | não |
 | `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
 | `tuv-1` Tuvaluano | 35 (1980–1990, 2001–2023, 2026; 12 com jogos ou tabela) | 183 | 13 | 47bf8c84 | não |
-| `kir-1` Kiribatiano (Te Runga) | 17 (1984–2025, só anos com campeão conhecido; 9 com jogos) | 431 | 50 | "Campeonato Kiribatiano (kir-1)" | não |
+| `kir-1` Kiribatiano (Te Runga) | 17 (1984–2025, só anos com campeão conhecido; 9 com jogos) | 431 | 50 | 823027d5 | não |
+| `nzl-2` Ligas regionais da NZ (2º nível) | 23 (1970–1992, parte 1 de 4; campeão só em 1970-1975) | 6.904 | 121 | "Ligas regionais da Nova Zelândia (nzl-2), parte 1" | não |
 | `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 14a3c3a7 | parte 1 |
 | `sol-copa` Knockout Championship (copa) | 2 (2011 e 2012) | 24 | 8 (os da sol-1) | "Knockout Championship das Ilhas Salomão (sol-copa)" | não |
 | `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | 8212d77b | não |
@@ -52,7 +53,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `cok-copa` Cook Islands Cup (copa) | 45 (1950, 1978–1985, 1991–2026) | 104 | 8 (os da cok-1) | 960778f4 | não |
 | `sam-copa` Copa de Samoa (copa) | 9 (1997–1999, 2002, 2005, 2009/10–2014) | 58 | 22 (2 só da copa) | ff23b43e | não |
 | `asa-copa` President's Cup (copa) | 4 (2010, 2012–2014) | 17 | 16 (os da asa-1) | d230cb0b | não |
-| `tga-copa` Copa de Tonga (copa) | 18 (1981–2024/25, com lacunas) | 55 | 32 (11 só da copa) | "Copa de Tonga (tga-copa)" | não |
+| `tga-copa` Copa de Tonga (copa) | 18 (1981–2024/25, com lacunas) | 55 | 32 (11 só da copa) | 5dd5645e | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -80,7 +81,7 @@ mais, como manda o plano).
 | 10 | 191 | Samoa Americana | 871,61 | `asa-1` | pronto (15/12, 5bcde1eb) |
 | 11 | 198 | Tonga | 835,64 | `tga-1` | pronto (15/12, e955be10) |
 | — | — | Tuvalu | sem ranking (não é da FIFA) | `tuv-1` | pronto em 22/12 (47bf8c84) |
-| — | — | Kiribati | sem ranking (não é da FIFA) | `kir-1` | pronto em 22/12 (**fase 1 concluída**) |
+| — | — | Kiribati | sem ranking (não é da FIFA) | `kir-1` | pronto em 22/12 (823027d5; **fase 1 concluída**) |
 
 Fase 2 (copas nacionais, `<pais>-copa`), na mesma ordem, começada em 16/12 (o Guilherme concordou em deixar Tuvalu e
 Kiribati para o fim e passar às copas):
@@ -100,8 +101,16 @@ Kiribati para o fim e passar às copas):
 | 11 | Tonga | Tonga Chronicle Cup / Coca-Cola Trophy / TFA Cup / Challenge Cup (18 edições) | `tga-copa` | pronta em 22/12 (5dd5645e) |
 
 **Fase 2 concluída em 22/12.** O Guilherme escolheu fechar a fase 1 primeiro: Tuvalu (`tuv-1`, pronto em 22/12) e Kiribati
-(`kir-1`, pronto em 22/12): **fase 1 concluída**. Próximo: a fase 3 (2ªs divisões), pelo ranking, com pesquisa e escopo
-antes de cada uma.
+(`kir-1`, pronto em 22/12): **fase 1 concluída**.
+
+Fase 3 (2ªs divisões, `<pais>-2`), na mesma ordem, começada em 22/12, com pesquisa e escopo antes de cada uma:
+
+| OFC | Seleção | 2º nível | Slug | Estado |
+|---|---|---|---|---|
+| 1 | Nova Zelândia | ligas regionais em paralelo (Northern, Central e Southern League), como grupos | `nzl-2` | parte 1 (1970-1992) pronta em 22/12 (commit "Ligas regionais da Nova Zelândia (nzl-2), parte 1"); partes 2 a 4 a decidir |
+
+Próximo: decidir com o Guilherme as partes 2 a 4 da `nzl-2` (1993-2003, 2004/05-2020/21, 2021-2026; ver "Nova Zelândia:
+escopo da 2ª divisão") ou passar ao 2º nível das Ilhas Salomão (`sol-2`), com pesquisa e escopo antes.
 
 ### Estado de cada competição
 
@@ -206,8 +215,11 @@ antes de cada uma.
 28. **Tuvalu (`tuv-1`): pronto em 22/12** (escopo aprovado; ver "Tuvalu: escopo"); 35 edições, 183 jogos, 13 clubes; teste
    de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. No GitHub (47bf8c84).
 29. **Kiribati (`kir-1`): pronto em 22/12** (escopo aprovado; ver "Kiribati: escopo"); o Te Runga, 17 edições, 431 jogos, 50
-   times; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 1 concluída.** Próximo: a fase 3
-   (2ªs divisões), com pesquisa e escopo antes.
+   times; teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 1 concluída.** No GitHub (823027d5).
+30. **Nova Zelândia, 2º nível (`nzl-2`), parte 1 (1970-1992): pronta em 22/12** (escopo aprovado; ver "Nova Zelândia:
+   escopo da 2ª divisão"); 23 edições, 6.904 jogos, 121 clubes (8 times B de clubes da NSL); campeão só de 1970 a 1975;
+   teste de carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 3 começada.** Achado para a nzl-1 e a
+   nzl-copa (corrigir só com ordem do Guilherme): o "Courier Rangers" de Auckland está junto com o Christchurch Rangers.
 
 ### Decisões do Guilherme (23/11)
 
@@ -359,6 +371,25 @@ antes de cada uma.
   (Marist nas Ilhas Salomão, Satellite FC na Costa do Marfim). Nomes das edições pelo título da página ("1977/78", não
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
+
+### Nova Zelândia: escopo da 2ª divisão (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
+
+- Nunca houve 2ª divisão nacional: o 2º nível sempre foram ligas regionais em paralelo. `nzl-2` = uma edição por
+  temporada, com as ligas regionais como grupos da 1ª fase; campeão só onde houve decisão nacional (o playoff de acesso à
+  NSL de 1970 a 1975, pela RSSSF); nos outros anos sem campeão (D-31), com o campeão de cada liga no 1º do grupo e na
+  observação.
+- Em partes, um commit cada: **parte 1 = 1970-1992** (pronta 22/12): a divisão de cima da Northern (Premier League em 1970,
+  Div One 1971-1983, Premier 1984-1992), da Central (Div One, Premier em 1992) e da Southern League (Div One; zonas Norte e
+  Sul em 1974 e 1980-1986, com final de ida e volta ou playoff de 4). Partes 2 (1993-2003: as ligas regionais ao lado da
+  Superclub e da Summer League, 2º nível discutível; a Central 2000-2003 tem lacuna), 3 (2004/05-2020/21: as ligas
+  amadoras abaixo da liga de franquias, sem acesso) e 4 (2021-2026: NRFL Championship, Central League 2 e ligas do sul,
+  pela regra da nzl-1 em que as ligas regionais são a 1ª fase da liga nacional): **a decidir com o Guilherme**.
+- Fontes: Ultimate NZ Soccer (ultimatenzsoccer.com, Jeremy Ruane: matriz e tabela de cada liga e ano, notas de rodapé,
+  finais da Southern League, quadro de honra; `coleta/nzl-2/baixar_unzs.py` e `unzs.py`) e RSSSF (`data/coleta/nzl-1/
+  rsssf/`, os playoffs nacionais). Clubes pela nzl-copa (`coleta/nzl-2/clubes_nzl2.py`): times B dos clubes da NSL à
+  parte; "Courier Rangers" (Auckland) separado do Christchurch Rangers.
+- Fora: as divisões de baixo (Div Two em diante), os playoffs pós-temporada da Northern (1984-1992) e da Central (Top Four,
+  1988-1989), que não davam o título nem o acesso, e o playoff da Div Two da Southern.
 
 ### Kiribati: escopo (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
 
@@ -751,3 +782,17 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
   o nome completo ou a cidade ("Central United", "Miramar Rangers"); "Oro" (MEX): o de PNG é "Oro FC"; "Central United"
   (NZL): o de PNG é "Central United Port Moresby"; "Southern United" (NZL), "Northern United" (GHA) e "Kula" (PNG): os das
   Ilhas Salomão são "Southern United Honiara", "Northern United Malaita" e "Kula FC (Ilhas Salomão)".
+- **Ligas regionais da NZ, Ultimate NZ Soccer (`nzl-2`, 22/12):**
+  - a matriz de resultados quase sempre tem as colunas na ordem das linhas, mas às vezes ao contrário (Northern 1983, turno
+    único em triângulo) e às vezes com uma coluna vazia antes das siglas (Central 1970): `unzs.Bloco.colunas` liga cada
+    coluna ao time pela inicial da sigla e lê a célula na posição da sigla no cabeçalho;
+  - matriz em triângulo = turno único sem mando: o 1º time é o da linha, com a nota na observação; na Northern 1983 a
+    matriz do grupo B repete o jogo da classificatória, e é dela que sai o mando desses jogos;
+  - letra minúscula grudada no placar ("0-2c") = nota de rodapé (jogador irregular: o placar fica, os pontos vão para o
+    adversário; a tabela publicada tem os pontos da decisão); letra maiúscula sozinha ("A") = W.O. sem placar; "DNP" = não
+    jogado; "*" = nota solta no texto da página;
+  - o Ultimate NZ Soccer escreve só o nome do clube para o time reserva: se o clube está na NSL no mesmo ano, é o time B (a
+    RSSSF escreve o "B"); a tabela pode trocar nomes (Central 1989: Wellington Olympic x Wellington United B), confira na
+    RSSSF quando a tabela não fecha com os jogos de dois times ao mesmo tempo;
+  - o quadro de honra tem mais de uma tabela na página: vale a 1ª;
+  - a nzl-1 e a nzl-copa juntam o "Courier Rangers" (Auckland) e o Christchurch Rangers: não use o nome delas para esse clube.

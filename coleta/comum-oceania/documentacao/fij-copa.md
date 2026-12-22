@@ -13,10 +13,25 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 2. Edições, fontes e regras
 
-**Como as edições foram definidas** (docstring de `edicoes.py`):
+**Como as edições foram definidas** (docstring de `importar.py`):
 
 ```
+FACT, Fiji FA Cup Tournament (fij-copa): a copa nacional de Fiji, desde 1991, entre os distritos da 1ª divisão (os
+mesmos times da fij-1), num torneio de poucos dias numa sede só: dois grupos (de 5 até 2013, de 4 desde então),
+semifinais e final (às vezes 3º lugar). Grava o pacote em data/coleta/fij-copa/pacote/ e o relatório em
+docs/coleta/fij-copa.md.
 
+Escopo aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo: a FACT de 1991 a 2026 (35 edições; não houve
+em 2021, pela covid). Ficam para a fase 4 (outros torneios nacionais) o Inter-District Championship (IDC, desde 1938), a
+Battle of the Giants (desde 1978), a Champions versus Champions (supercopa) e o National Club Championship. 1997: título
+dividido entre Ba e Labasa (0-0 na final): co-campeões, sem vice (plano de coleta, "Título dividido"). Clubes com os
+nomes da fij-1 (coleta/fij-1/clubes_fij.py).
+
+Fontes: RSSSF (páginas de temporada fiji91 a fiji2026: os jogos; fijicuphist: a lista de finais) e Wikipédia ("Fiji FA
+Cup Tournament": as finais, para conferir). Classificação calculada (fase alcançada; depois pontos, 3 por vitória, saldo
+e gols pró), como nas outras copas.
+
+Uso: python coleta/fij-copa/importar.py
 ```
 
 ## 3. Conferência

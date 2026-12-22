@@ -1,0 +1,39 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1970,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1970,2,Playoff de acesso,liga,,pontos_corridos,"os três campeões regionais em turno e returno; o 1º joga a NSL no ano seguinte e, se vem das ligas regionais, é o campeão da edição"
+1971,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1971,2,Playoff de acesso,liga,,pontos_corridos,"os três campeões regionais e o último da NSL em turno e returno; o 1º joga a NSL no ano seguinte e, se vem das ligas regionais, é o campeão da edição"
+1972,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1972,2,Playoff de acesso,mata_mata,,ida_volta,"os campeões regionais da Northern e da Central League; empatado o agregado, jogo-desempate em campo neutro; o vencedor sobe para a NSL e é o campeão da edição"
+1973,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1973,2,Playoff de acesso,liga,,pontos_corridos,"os três campeões regionais e o último da NSL em turno e returno; o 1º joga a NSL no ano seguinte e, se vem das ligas regionais, é o campeão da edição"
+1974,1,Ligas regionais,grupos,4,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional (a Southern League em duas zonas, com decisão entre elas)"
+1974,2,Southern League: decisão,grupos,1,pontos_corridos,os dois primeiros de cada zona em turno e returno; o 1º é o campeão da Southern League
+1974,3,Playoff de acesso,liga,,pontos_corridos,"os três campeões regionais e o último da NSL em turno e returno; o 1º joga a NSL no ano seguinte e, se vem das ligas regionais, é o campeão da edição"
+1975,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1975,2,Playoff de acesso,liga,,pontos_corridos,"os três campeões regionais e o último da NSL em turno e returno; o 1º joga a NSL no ano seguinte e, se vem das ligas regionais, é o campeão da edição"
+1976,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1977,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1978,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1979,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1980,1,Ligas regionais,grupos,4,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional (a Southern League em duas zonas, com decisão entre elas)"
+1980,2,Southern League: decisão,mata_mata,,ida_volta,os campeões das zonas Norte e Sul; o vencedor no agregado é o campeão da Southern League
+1981,1,Ligas regionais,grupos,4,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional (a Southern League em duas zonas, com decisão entre elas)"
+1981,2,Southern League: decisão,mata_mata,,ida_volta,os campeões das zonas Norte e Sul; o vencedor no agregado é o campeão da Southern League
+1982,1,Ligas regionais,grupos,4,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional (a Southern League em duas zonas, com decisão entre elas)"
+1982,2,Southern League: decisão,mata_mata,,ida_volta,os campeões das zonas Norte e Sul; o vencedor no agregado é o campeão da Southern League
+1983,1,Ligas regionais,grupos,4,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional (a Southern League em duas zonas, com decisão entre elas)"
+1983,2,Northern League: 2ª fase,grupos,2,pontos_corridos,"os 6 primeiros da classificatória em turno e returno (grupo A, que decide o título); os outros 8 em turno único, com os jogos da classificatória entre eles somados (grupo B)"
+1983,3,Southern League: decisão,mata_mata,,ida_volta,os campeões das zonas Norte e Sul; o vencedor no agregado é o campeão da Southern League
+1984,1,Ligas regionais,grupos,4,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional (a Southern League em duas zonas, com decisão entre elas)"
+1984,2,Southern League: decisão,grupos,1,pontos_corridos,os dois primeiros de cada zona em turno e returno; o 1º é o campeão da Southern League
+1985,1,Ligas regionais,grupos,4,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional (a Southern League em duas zonas, com decisão entre elas)"
+1985,2,Southern League: decisão,mata_mata,,ida_volta,os campeões das zonas Norte e Sul; o vencedor no agregado é o campeão da Southern League
+1986,1,Ligas regionais,grupos,4,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional (a Southern League em duas zonas, com decisão entre elas)"
+1986,2,Southern League: decisão,mata_mata,,ida_volta,os campeões das zonas Norte e Sul; o vencedor no agregado é o campeão da Southern League
+1987,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1988,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1989,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1990,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1991,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"
+1992,1,Ligas regionais,grupos,3,pontos_corridos,"as ligas regionais em paralelo, abaixo da National Soccer League; o 1º de cada uma é o campeão regional"

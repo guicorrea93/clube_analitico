@@ -13,10 +13,23 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 2. Edições, fontes e regras
 
-**Como as edições foram definidas** (docstring de `edicoes.py`):
+**Como as edições foram definidas** (docstring de `importar.py`):
 
 ```
+FFAS President's Cup (asa-copa): a copa em mata-mata da federação da Samoa Americana, criada em 2010 ("American Samoa's
+premier knockout tournament", Wikipédia); houve em 2010, 2012, 2013 e 2014 (não em 2011; nenhuma depois de 2014). Grava o
+pacote em data/coleta/asa-copa/pacote/ e o relatório em docs/coleta/asa-copa.md.
 
+Escopo aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo: as 4 edições; 2010 completa (RSSSF); 2012 e 2013
+só a final (RSSSF); 2014 só a final, pelo site da federação (ffas.as, archives-557: Utulei Youth 2-1 Lion Heart no Pago
+Park; o dia fica vazio, porque a FFAS diz "sábado, 28/11" e o sábado foi 29/11). Fora: o "Shield" / "National Cup" (troféu
+de desafio dentro da liga, na asa-1), as Samoa Cups de 2002 e 2004 (convites com clubes das duas Samoas) e a President's
+Cup feminina (7 contra 7). Clubes: os da asa-1 (coleta/asa-1/clubes_asa.py; "Lion Heart A" = Lion Heart).
+
+Fontes: RSSSF (amsamoacuphist; amsamoa2010, 2012, 2013), FFAS (2014) e Wikipédia ("FFAS President's Cup": as finais batem).
+Classificação calculada só em 2010 (fase alcançada; depois pontos, 3 por vitória, saldo e gols pró).
+
+Uso: python coleta/asa-copa/importar.py
 ```
 
 ## 3. Conferência

@@ -13,10 +13,25 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 2. Edições, fontes e regras
 
-**Como as edições foram definidas** (docstring de `edicoes.py`):
+**Como as edições foram definidas** (docstring de `importar.py`):
 
 ```
+Campeonato Tuvaluano (tuv-1): a 1ª divisão de Tuvalu (o torneio de liga de 1980 a 1990 e a A-Division desde 2001, hoje
+"TNPF League Division A"), jogada em Funafuti por clubes que representam as ilhas. Grava o pacote em
+data/coleta/tuv-1/pacote/ e o relatório em docs/coleta/tuv-1.md.
 
+Escopo aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo: uma edição por título da lista de campeões da
+RSSSF (tablest/tuvaluchamp.html): 1980-1990 e 2001-2023 e 2026 (35 edições); fora 1991-1997 (não houve: obra no aeroporto),
+1998-2000 e 2024-2025 (campeão desconhecido; a "liga" de 2024 que a Wikipédia conta foi jogada na Nova Zelândia pela
+comunidade tuvaluana); 2017 e 2018 pela RSSSF (Manu Laeva e a seleção de Tuvalu; a Wikipédia põe o Manu Laeva em 2018 e o
+título de 2017 pode ser dos Tuvalu Games), com a dúvida na observação. Todas as tabelas e jogos das páginas de temporada;
+Wikipédia para conferir o campeão. Clubes: o de cada ilha; os segundos times da 1ª divisão (Nauti A2, Tofaga A2, Lakena
+United A2) são clubes à parte, e o "A1" é o próprio clube; "Destroyer" (2026) = Niutao; "Nui" = Vaoloa; em 2005 e 2006 a
+RSSSF escreve o atol ("Funafuti" = Nauti, "Nanumea" = Lakena United, "Vaitupu" = Tofaga, "Nukufetau" = Tamanuku,
+"Nanumaga" = Ha'apai United, "Nui" = Vaoloa). Fora: as divisões B e C, as copas (Independence, NBT, Christmas, Knock-Out),
+os Tuvalu Games e os torneios na Nova Zelândia.
+
+Uso: python coleta/tuv-1/importar.py
 ```
 
 ## 3. Conferência

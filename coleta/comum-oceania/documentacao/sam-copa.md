@@ -13,10 +13,24 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 2. Edições, fontes e regras
 
-**Como as edições foram definidas** (docstring de `edicoes.py`):
+**Como as edições foram definidas** (docstring de `importar.py`):
 
 ```
+Copa de Samoa (sam-copa): as copas de clubes em mata-mata da federação de Samoa, que nunca teve uma copa contínua: a Cup
+de 1997 a 1999, a FA Cup de 2002, a National Cup de 2005 e a Samoa Cup de 2009/10, 2010/11, 2012/13 e 2014. Grava o pacote
+em data/coleta/sam-copa/pacote/ e o relatório em docs/coleta/sam-copa.md.
 
+Escopo aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo: essas 9 edições (pela lista de copas da RSSSF,
+samoacuphist, e pelas páginas de temporada); 2005 sem campeão conhecido (D-31: sem campeão, com os jogos); 1998, 2002 e
+2014 só com o campeão. Ficam para a fase 4 o Champ of Champs (2000-2008: grupos e mata-mata, clubes de todos os níveis;
+a RSSSF o lista como copa de 2000 a 2003). Fora: a "Samoa Cup" de 2018 e a de junho de 2011 (seleções de zonas), as Samoa
+Cups de 2002 e 2004 (convites com a Samoa Americana), os escudos (Challenge Shield, GM Bakery, President's Cup) e, em
+2009/10, a Plate e a Bowl (consolação). Clubes: os da sam-1 (coleta/sam-1/clubes_sam.py).
+
+Fontes: RSSSF (samoacuphist; samoa97, samoa99, samoa05, samoa2010, samoa2011, samoa2013) e a federação (footballsamoa.ws:
+as finais de 2010 e 2013). Classificação calculada (fase alcançada; depois pontos, 3 por vitória, saldo e gols pró).
+
+Uso: python coleta/sam-copa/importar.py
 ```
 
 ## 3. Conferência

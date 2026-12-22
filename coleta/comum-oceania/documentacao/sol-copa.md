@@ -13,10 +13,23 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 2. Edições, fontes e regras
 
-**Como as edições foram definidas** (docstring de `edicoes.py`):
+**Como as edições foram definidas** (docstring de `importar.py`):
 
 ```
+Knockout Championship das Ilhas Salomão (sol-copa): a copa nacional de clubes, em 2011 e 2012, entre os 8 clubes da
+S-League (quartas de final em ida e volta, semifinais, 3º lugar e final, todos no Lawson Tama, Honiara). Grava o pacote em
+data/coleta/sol-copa/pacote/ e o relatório em docs/coleta/sol-copa.md.
 
+Escopo aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo: é a única copa nacional de clubes que houve nas
+Ilhas Salomão (a liga, sol-1, deixa o Knockout de fora); ficam de fora a Solomon Cup (seleções das províncias, não clubes),
+a President's Cup (a de campo, 2022, cancelada pela covid; as de 2023 em diante são de futsal), os playoffs de 2015/16 e
+de 2018 (decidiram o título da liga e estão na sol-1) e os torneios só de Honiara ou de Malaita. Clubes com os nomes da
+sol-1 (coleta/sol-1/clubes_sol.py).
+
+Fontes: RSSSF (solom2011.html, solom2012.html; os jogos, com data) e OFC (2012: "final of the championship series").
+Classificação calculada (fase alcançada; depois pontos, 3 por vitória, saldo e gols pró), como nas outras copas.
+
+Uso: python coleta/sol-copa/importar.py
 ```
 
 ## 3. Conferência

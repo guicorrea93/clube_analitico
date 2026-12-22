@@ -27,7 +27,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | FFAS President's Cup | 4 (2010–2014) | 0 | 17 | 0 | 0 | 16 | 0 / 0 | não | d230cb0b | 0 | [asa-copa](asa-copa.md) |
 | Copa de Tonga | 18 (1981–2024/25) | 8 | 55 | 0 | 0 | 32 | 0 / 0 | não | 5dd5645e | 0 | [tga-copa](tga-copa.md) |
 | Campeonato Tuvaluano | 35 (1980–2026) | 23 | 183 | 0 | 0 | 13 | 9 / 0 | não | 47bf8c84 | 0 | [tuv-1](tuv-1.md) |
-| Campeonato Kiribatiano | 17 (1984–2025) | 8 | 431 | 0 | 0 | 50 | 7 / 0 | não | — | 0 | [kir-1](kir-1.md) |
+| Campeonato Kiribatiano | 17 (1984–2025) | 8 | 431 | 0 | 0 | 50 | 7 / 0 | não | 823027d5 | 0 | [kir-1](kir-1.md) |
+| Ligas Regionais da Nova Zelândia | 23 (1970–1992) | 0 | 6904 | 0 | 0 | 121 | 6 / 17 | não | — | 0 | [nzl-2](nzl-2.md) |
 
 ## Pendências de todas as competições
 
@@ -117,6 +118,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **kir-1:** O Te Runga (campeonato nacional, desde 1984): torneio entre seleções das ilhas e dos conselhos de Tarawa, grupos e mata-mata; uma edição por título da lista da RSSSF (17); fora 2014 (campeão desconhecido; a Wikipédia dá o Christmas).
 - **kir-1:** Jogos completos em 2004, 2006, 2013, 2017, 2023 e 2025; parciais em 2010 e 2019 (grupos sem placar); só o campeão (ou a final de 1984) nos outros anos. 2025 jogado por clubes: campeão o DJ Joren Trading (a RSSSF conta como TUC).
 - **kir-1:** Os vices da Wikipédia de 1987-2009 (sem fonte) só na observação. A KIFF Pro League (2026) fica de fora até ter campeão.
+- **nzl-2:** Parte 1 de 4 (1970-1992): as três ligas regionais (Northern, Central e Southern League) como grupos de uma edição por ano; campeão só de 1970 a 1975 (o playoff de acesso à NSL, pela RSSSF); os outros anos sem campeão (D-31).
+- **nzl-2:** Próximas partes, a decidir com o Guilherme: 1993-2003 (as ligas regionais ao lado da Superclub e da Summer League; o 2º nível é discutível), 2004/05-2020/21 (as ligas amadoras abaixo da liga de franquias) e 2021-2026.
+- **nzl-2:** Sem os jogos: Central League 1978-1979, Southern League 1970-1979 (salvo o playoff de 1974) e a zona Sul de 1984 (só a tabela); o playoff de acesso de 1983-1985 e 1991 (sem os jogos na fonte).
+- **nzl-2:** O "Courier Rangers" (Auckland) está junto com o Christchurch Rangers na nzl-1 (NSL 1978-1979) e na nzl-copa: a corrigir lá quando o Guilherme mandar. A nzl-2 separa os dois.
 
 ## Próximas competições
 

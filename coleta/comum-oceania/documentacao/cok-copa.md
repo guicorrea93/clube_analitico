@@ -13,10 +13,25 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 2. Edições, fontes e regras
 
-**Como as edições foram definidas** (docstring de `edicoes.py`):
+**Como as edições foram definidas** (docstring de `importar.py`):
 
 ```
+Cook Islands Cup (cok-copa): o Knock-Out Tournament da federação das Ilhas Cook (CIFA), entre os clubes da 1ª divisão de
+Rarotonga (as outras ilhas têm copas próprias). Grava o pacote em data/coleta/cok-copa/pacote/ e o relatório em
+docs/coleta/cok-copa.md.
 
+Escopo aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo: as 45 edições com campeão conhecido na lista da
+RSSSF (1950, 1978-1985, 1991-2026; 1951-1977 e 1986-1990 sem campeão conhecido ficam de fora); anos só com o campeão
+entram assim; finais "bt" como W.O. sem gols; todo o mata-mata das páginas de temporada (a final de 2016 com os dois
+jogos, o primeiro abandonado); temporada pelo ano da lista ("1998/99" como a RSSSF e a cok-1; a de 1999 teve a final em
+29/01/2000, "officially 1999 edition"). Fora: a Air New Zealand Cup (pré-temporada), o Charity Shield, a copa da 2ª
+divisão, as copas das outras ilhas, o National Football Championship e os Cook Islands Games. Clubes: os da cok-1
+(coleta/cok-1/clubes_cok.py); o "Arorangi B" de 1998/99 é o "Puaikura B" da cok-1.
+
+Fontes: RSSSF (cookcuphist e as páginas de temporada) e Wikipédia ("Cook Islands Cup": os campeões; "2025 Cook Islands
+Cup": os jogos de 2025). Classificação calculada (fase alcançada; depois pontos, 3 por vitória, saldo e gols pró).
+
+Uso: python coleta/cok-copa/importar.py
 ```
 
 ## 3. Conferência
