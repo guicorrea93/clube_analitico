@@ -691,7 +691,7 @@ abaixo).
    clubes). Pacote completo: 53 edições, 14.216 jogos (2.923 da parte 2 e 240 de 2000/01), 80 clubes (16 novos), 5.016
    gols com autor, sem cartões. Fonte: RSSSF (as páginas da temporada, lidas por fase: grupos, rodadas, tabelas de
    confrontos e mata-mata). Relatório em `docs/coleta/irq-1.md`.
-2. **Commit:** sem commit (espera o ok do Guilherme).
+2. **Commit:** 32fe060c (22/12, no GitHub).
 3. **Teste de carga:** `testar_carga.py irq-1` -> OK (53 edições, 14.216 jogos, 80 clubes novos). A parte 1 continua
    igual (partidas e classificação conferidas linha a linha com o pacote de fd2311c8). Varreduras: "pontos fora de
    ordem" nas temporadas em fases (a ordem é pela fase alcançada; falso positivo); 1988/89, pontos do grupo de Bagdá
@@ -721,3 +721,36 @@ abaixo).
    1988/89); os pares com o mesmo mando repetido (na parte 1 também há muitos, das temporadas em que a lista da RSSSF não
    diz o mando).
 8. **Próximo:** a Jordânia (`jor-1`), com o escopo antes.
+
+## Recado de fim de coleta — `jor-1` (Campeonato Jordaniano) — 22/12/2026
+
+1. **Feito:** Campeonato Jordaniano, escopo de 22/12 (opção A): de 1944 a 2025/26, as 74 edições da lista de campeões
+   da RSSSF. 4.016 jogos, 40 clubes, 1.836 gols com autor, sem cartões. Fontes: RSSSF (`tablesj/`: tabelas, tabela de
+   confrontos de 1980 a 1990, rodadas com as datas e os autores de 1998 em diante), ogol "liga-jordania" (2008/09 e de
+   2017/18 em diante), Wikipédia en (temporadas com a tabela e, em parte, a matriz; clubes). Relatório em
+   `docs/coleta/jor-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py jor-1` -> OK (74 edições, 4.016 jogos, 40 clubes novos). Varreduras: as
+   edições só com a tabela ("fase sem jogos", "na classificação sem jogar": 1944, 1970 a 1979, 1991/92, 1993/94,
+   1995/96 a 1997, 2010/11), como esperado; 1998, a tabela da RSSSF com 13 jogos e 3-4-5 para o Shabab Al-Hussein;
+   2003/04, "pontos fora de ordem" (a ordem é pela fase); 2025/26, o Al-Baqa'a com dois jogos em 31/10/2025 (ogol) e 45
+   pares com o mesmo mando (três turnos); 31 pares com o mesmo mando de 1998 a 2006/07 (como na RSSSF).
+4. **Ao agente 1:** carregar `jor-1` (país novo: `JOR`, Jordânia, AFC). 19 edições só com o campeão (1945 a 1966,
+   1992/93, 1994/95), sem classificação; 1944 com os quatro participantes sem números; 1993/94 com os dois primeiros
+   (só jogos e pontos). Fase "Desempate do título" (jogo único) em 1972, 1977, 1996/97 e 2011/12; 2003/04 em fases
+   (Primeira fase e Grupo do título). Clubes com a cidade no nome: Al-Faisaly de Amman, Al-Ahli de Amman, Al-Jazeera de
+   Amman, Al-Arabi de Irbid, Al-Hussein de Irbid, Al-Nasr de Amman, Al-Shabab de Amman, Al-Yarmouk de Amman,
+   Homenetmen de Amman, Olympic Club de Amman.
+5. **Decisões:** do agente (regra D-29 a; motivos no `clubes_jor.py`): Al-Wehdat = Al-Deffatain (1986-1989); Al-Ahli =
+   Koban Club (1944); Jordan Club = Al-Urdun; Ittihad Al-Ramtha = "Ramtha Union"; Al-Sarhan = Sama Al-Sarhan; separados:
+   Moghayer Al-Sarhan ≠ Al-Sarhan, Al-Hussein ≠ Shabab Al-Hussein, Al-Ramtha ≠ Ittihad Al-Ramtha, Al-Shabab (1970-71) ≠
+   Shabab Al-Hussein. A confirmar: Shabab Al-Ordon = Al-Qadisiya (o clube é de 2002 e "originated from" o Al-Qadisiya;
+   a RSSSF conta os títulos sob um só nome). As tabelas da Wikipédia de 1992/93 a 1994/95 ficam fora (sem fonte; a de
+   1993/94 contradiz a RSSSF); a de 1996/97 entra (bate com os pontos da RSSSF). **Nada espera o Guilherme.**
+6. **Não deu:** as tabelas de 1944 a 1966, 1992/93 e 1994/95; os jogos de 1970 a 1979, 1991/92, 1995/96 a 1997 e
+   2010/11; as datas de 1980 a 1990 e de 2011/12; 2 jogos de 2011/12; os autores de 2010/11 em diante (a RSSSF quase
+   não tem). Fonte que resolveria: o arquivo da federação jordaniana (JFA) ou o kooora.com.
+7. **Onde a revisão deve olhar primeiro:** Shabab Al-Ordon = Al-Qadisiya; as edições só com o campeão e a de 1993/94;
+   os desempates do título; 2003/04 (fases); a rodada 15 de 2012/13 sem data; os pares com o mesmo mando repetido de
+   1998 a 2006/07.
+8. **Próximo:** o Vietnã (`vie-1`), com o escopo antes.

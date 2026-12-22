@@ -1,0 +1,16 @@
+{
+ "slug": "jor-1",
+ "nome": "Campeonato Jordaniano",
+ "nome_curto": "Jordaniano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "JOR",
+ "pais_nome": "Jordânia",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Jordaniano",
+ "menu_painel": "Jordânia · 1ª divisão",
+ "do_painel": "do Campeonato Jordaniano",
+ "o_painel": "o Campeonato Jordaniano",
+ "observacao": "liga nacional desde 1944 (Jordan League e, desde 2020, Jordanian Pro League); de 1944 a 1966 só os campeões"
+}

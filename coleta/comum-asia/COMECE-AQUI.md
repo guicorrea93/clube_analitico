@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (irq-1 parte 1 no GitHub, fd2311c8; parte 2 pronta, sem commit: espera o ok).
+Última atualização: 22/12/2026 (irq-1 completo no GitHub: fd2311c8 + 32fe060c; jor-1 pronta, sem commit: espera o ok).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -60,7 +60,8 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `aus-1` Australiano | 49 (1977–2025/26) | 6.121 | 55 | 480d940d (no GitHub) | não |
 | `uzb-1` Uzbeque | 35 (1992–2026) | 7.813 | 41 | 8f85e2e7 (no GitHub) | não |
 | `chn-1` Chinês | 67 (1951–2026) | 6.944 | 135 | eaf5088a + b5f8cb16 (no GitHub) | não |
-| `irq-1` Iraquiano | 53 (1974/75–2025/26) | 14.216 | 80 | parte 1 fd2311c8 (no GitHub); parte 2 sem commit (espera o ok) | não |
+| `irq-1` Iraquiano | 53 (1974/75–2025/26) | 14.216 | 80 | fd2311c8 + 32fe060c (no GitHub) | não |
+| `jor-1` Jordaniano | 74 (1944–2025/26) | 4.016 | 40 | sem commit (espera o ok) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -86,8 +87,8 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 9 | Austrália | 46,078 | `aus-1` | pronto (480d940d) |
 | 10 | Uzbequistão | 45,349 | `uzb-1` | pronto (8f85e2e7) |
 | 11 | China | 43,897 | `chn-1` | pronto (eaf5088a + b5f8cb16) |
-| 12 | Iraque | 42,846 | `irq-1` | parte 1 no GitHub (fd2311c8); parte 2 pronta (22/12), **sem commit** |
-| 13 | Jordânia | 40,880 | `jor-1` | |
+| 12 | Iraque | 42,846 | `irq-1` | pronto (fd2311c8 + 32fe060c) |
+| 13 | Jordânia | 40,880 | `jor-1` | pronta (22/12), **sem commit** |
 | 14 | Vietnã | 37,241 | `vie-1` | |
 | 15 | Singapura | 38,088 | `sgp-1` | |
 | 16 | Indonésia | 32,309 | `idn-1` | |
@@ -252,7 +253,7 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
    ano, `OUTRAS`; formatos de tabela de cada época: sem empates de 1981 a 1985, sem gols em 1981, saldo em 1985, pênaltis
    à parte em 1993, meio ponto em 1988, "-." para quem não concorria); identidade antiga em `clubes_chn.ANTIGAS`
    (`NOMES_ANTIGOS` para os sem clube herdeiro). Escopo na seção 7 (opção C, de 1951 a 2026, em duas partes; a parte 2, 1951 a 1993, vem depois, no mesmo
-10. **Iraque (`irq-1`): parte 1 no GitHub (fd2311c8, 22/12); parte 2 pronta em 22/12**, sem commit (teste de carga OK:
+10. **Iraque (`irq-1`): parte 1 no GitHub (fd2311c8, 22/12); parte 2 no GitHub (32fe060c, 22/12)** (teste de carga OK:
    53 edições, 14.216 jogos, 80 clubes). Escopo na seção 7 (opção A, 1974/75 a 2025/26, em duas partes: a 1 com as
    temporadas de tabela única, a 2 com as 11 em fases, `importar.PARTE_2`, montadas pelo `parte2.py`; a de 2000/01 passou
    para a parte 1: a liga é a "Final Stage" de 16 clubes, e a fase de classificação fica fora). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesi/`
@@ -295,6 +296,24 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
    - autores dos gols com os lados separados por ";" (2001 a 2010); a tabela de 1994 a 2000 sem o traço nos gols; o
      "[Relegated]" entre colchetes (`obs_bruta`); a Wikipédia com várias "sports table" (a primeira com todos os clubes)
      e o rebaixado por "status_X=R" ou "resultN=REL".
+
+11. **Jordânia (`jor-1`): pronta em 22/12**, sem commit (teste de carga OK: 74 edições, 4.016 jogos, 40 clubes).
+   Escopo na seção 7 (opção A, 1944 a 2025/26, as 74 edições da lista de campeões da RSSSF). Recado no fim de
+   `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesj/` (as páginas que a `jordchamp.html` liga; o arquivo de cada
+   temporada pelo título, em `rsssf/paginas.json`: `jordsupcup89.html` é a de 1988 e `jordcup91.html` a de 1990), ogol
+   "liga-jordania" (id 592; jogos em 2008/09 e de 2017/18 em diante), Wikipédia (temporadas: tabela de 1970 em diante,
+   matriz em parte; clubes). Modelo: `irq-1` (copiado; `parte2.py` só para 2003/04). O que a liga tem de diferente:
+   - autores com os minutos entre parênteses em 1999 ("Saher Hajjawi (13'; 48')", `ler_rsssf.autores`); placares sem o
+     hífen em 2003/04 (`SEM_HIFEN`); 2001 com o "League Shield" de pré-temporada antes da liga (`VOLTA_A_LIGA`); 1988 com
+     a tabela de confrontos depois da "Relegation Playoff" (`fora_por`); 1986 com uma casa mais larga ("0-11") na
+     tabela de confrontos (a linha pelos espaços);
+   - o desempate do título ("Championship Playoff", 1972, 1977, 1996/97, 2011/12) na fase "Desempate do título"
+     (`fontes.DESEMPATE`, com os pênaltis);
+   - edições sem tabela (só o campeão), 1944 com os participantes (`importar.PARTICIPANTES`), 1993/94 só com os dois
+     primeiros (`SO_PONTOS`), as tabelas da Wikipédia de 1992/93 a 1994/95 fora (`SEM_WIKI`); a tabela comum dos anos 90
+     na Wikipédia (`wiki.tabela_comum`, usada em 1996/97);
+   - nomes com a cidade quando já são de clubes de outro país (Al-Faisaly de Amman, Al-Ahli de Amman, Al-Hussein de
+     Irbid, Olympic Club de Amman...); Al-Wehdat = Al-Deffatain; Shabab Al-Ordon = Al-Qadisiya (a confirmar).
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
@@ -502,6 +521,9 @@ pacotes não mudaram.
   2025/26), opção A, recomendada pelo agente: 1982 é o ano do troféu da liga e o começo das listas de campeões da RSSSF
   e da Wikipédia. Fora: 1979 a 1981 (a liga era só a fase de classificação da Malaysia Cup, sem campeão) e a Malaysia
   Cup (fase das copas). Singapura (até 1994; Lions XII, 2012-2015) e o Brunei (DPMM) entram com o país deles.
+- 22/12, Jordânia: **de 1944 a 2025/26** (opção A, recomendada pelo agente): as 74 edições da lista de campeões da
+  RSSSF (a contagem oficial: Al-Faisaly 35, Al-Wehdat 17, Al-Ahli 8...), de 1944 a 1966 só com o campeão; 2026/27, em
+  andamento, fica de fora; 1998 sem campeão (abandonado).
 - 22/12, Iraque: **de 1974/75 a 2025/26** (opção A, recomendada pelo agente): a liga nacional, criada em 18/08/1974, como a
   contagem de títulos da RSSSF e da Wikipédia (Al-Zawraa 14, Al-Shorta 8, Al-Quwa Al-Jawiya 8...). Fora a liga de Bagdá
   (1948 a 1973), a liga dos institutos de 1973/74, a copa e a repescagem. As abandonadas (1984/85, 2002/03, 2003/04,

@@ -17,7 +17,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Australiano | 49 (1977–2025/26) | 3 | 6121 | 280 | 0 | 55 | 34 / 2 | sim | 480d940d | 28 | [aus-1](aus-1.md) |
 | Campeonato Uzbeque | 35 (1992–2026) | 0 | 7813 | 10030 | 0 | 41 | 26 / 4 | sim | 8f85e2e7 | 24 | [uzb-1](uzb-1.md) |
 | Campeonato Chinês | 67 (1951–2026) | 30 | 6944 | 4930 | 0 | 135 | 32 / 0 | não | b5f8cb16 | 18 | [chn-1](chn-1.md) |
-| Campeonato Iraquiano | 53 (1974/75–2025/26) | 0 | 14216 | 5016 | 0 | 80 | 36 / 8 | não | fd2311c8 | 0 | [irq-1](irq-1.md) |
+| Campeonato Iraquiano | 53 (1974/75–2025/26) | 0 | 14216 | 5016 | 0 | 80 | 36 / 8 | não | 32fe060c | 0 | [irq-1](irq-1.md) |
+| Campeonato Jordaniano | 74 (1944–2025/26) | 34 | 4016 | 1836 | 0 | 40 | 34 / 2 | não | — | 0 | [jor-1](jor-1.md) |
 
 ## Pendências de todas as competições
 
@@ -76,6 +77,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **irq-1:** Muitos jogos sem data (os que só a tabela de confrontos da RSSSF tem, de 1980/81 a 1999/00; os da matriz da Wikipédia em 1979/80, 1989/90 e 2011/12); 1974/75 sem as datas na RSSSF. Fonte que resolveria: o arquivo da IFA ou o kooora.com.
 - **irq-1:** 1991/92: os jogos da lista da RSSSF não fecham a tabela dela (22 pontos de erro em 8 clubes; a própria RSSSF avisa que o mando nem sempre segue a ordem); 1992/93: cinco clubes saíram depois da rodada 46 e os que entraram ficaram com a campanha deles (sem linha na classificação para os que saíram).
 - **irq-1:** Autores dos gols só nos jogos da RSSSF que os têm (poucos); sem cartões e estádio.
+- **jor-1:** Só o campeão de 1944 a 1966 (nenhuma fonte tem as tabelas) e em 1992/93 e 1994/95 (as tabelas da Wikipédia estão sem fonte e a de 1993/94 contradiz a RSSSF); 1993/94 só com os dois primeiros; 1970 a 1979, 1991/92, 1995/96, 1996/97, 1997 e 2010/11 só com a tabela (sem os jogos). Fonte que resolveria: o arquivo da federação jordaniana (JFA) ou o kooora.com.
+- **jor-1:** Jogos de 1980 a 1990 sem data (só a tabela de confrontos da RSSSF); 2011/12 da matriz da Wikipédia, sem data e com 2 jogos a menos; 2012/13, a rodada 15 sem data (a RSSSF repete a da 14).
+- **jor-1:** Identidade a confirmar: Shabab Al-Ordon = Al-Qadisiya (o clube é de 2002, "originated from" o Al-Qadisiya; a RSSSF conta os dois títulos sob um só nome); pares com o mesmo mando nos dois jogos em 1998 a 2006/07 (como na RSSSF).
+- **jor-1:** Diferenças da tabela da RSSSF com os jogos dela (1984: Al-Nasr e Ain Karem; 1998: Shabab Al-Hussein, 13 jogos com 3-4-5), sem outra fonte.
 
 ## Próximas competições
 

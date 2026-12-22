@@ -1,0 +1,576 @@
+[
+{
+"id": 125173,
+"rotulo": "2017/18",
+"jogos": 132,
+"primeira": "2017-09-08",
+"ultima": "2018-05-11"
+},
+{
+"id": 129035,
+"rotulo": "2018/19",
+"jogos": 132,
+"primeira": "2018-08-24",
+"ultima": "2019-05-09"
+},
+{
+"id": 150617,
+"rotulo": "2020/21",
+"jogos": 132,
+"primeira": "2020-03-05",
+"ultima": "2021-01-15"
+},
+{
+"id": 159510,
+"rotulo": "2021",
+"jogos": 132,
+"primeira": "2021-04-08",
+"ultima": "2021-11-04"
+},
+{
+"id": 168526,
+"rotulo": "2022",
+"jogos": 132,
+"primeira": "2022-04-08",
+"ultima": "2022-11-04"
+},
+{
+"id": 176683,
+"rotulo": "2023/24",
+"jogos": 132,
+"primeira": "2023-08-03",
+"ultima": "2024-05-25"
+},
+{
+"id": 188419,
+"rotulo": "2024/25",
+"jogos": 132,
+"primeira": "2024-08-08",
+"ultima": "2025-05-03"
+},
+{
+"id": 202874,
+"rotulo": "2025/26",
+"jogos": 135,
+"primeira": "2025-07-31",
+"ultima": "2026-05-08"
+},
+{
+"id": 31017,
+"rotulo": "1943/44",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31016,
+"rotulo": "1944/45",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31015,
+"rotulo": "1945/46",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31014,
+"rotulo": "1946/47",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31013,
+"rotulo": "1947/48",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31012,
+"rotulo": "1948/49",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31011,
+"rotulo": "1949/50",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31010,
+"rotulo": "1950/51",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31009,
+"rotulo": "1951/52",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31008,
+"rotulo": "1952/53",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31007,
+"rotulo": "1953/54",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31006,
+"rotulo": "1954/55",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31005,
+"rotulo": "1955/56",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31004,
+"rotulo": "1956/57",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31003,
+"rotulo": "1957/58",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31002,
+"rotulo": "1958/59",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31001,
+"rotulo": "1959/60",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 31000,
+"rotulo": "1960/61",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30999,
+"rotulo": "1961/62",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30998,
+"rotulo": "1962/63",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30997,
+"rotulo": "1963/64",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30996,
+"rotulo": "1964/65",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30995,
+"rotulo": "1965/66",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30994,
+"rotulo": "1966/67",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30993,
+"rotulo": "1967/68",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30992,
+"rotulo": "1968/69",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30991,
+"rotulo": "1969/70",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30990,
+"rotulo": "1970/71",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30989,
+"rotulo": "1971/72",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30988,
+"rotulo": "1972/73",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30987,
+"rotulo": "1973/74",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30986,
+"rotulo": "1974/75",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30985,
+"rotulo": "1975/76",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30984,
+"rotulo": "1976/77",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30983,
+"rotulo": "1977/78",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30982,
+"rotulo": "1978/79",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30981,
+"rotulo": "1979/80",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30980,
+"rotulo": "1980/81",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30979,
+"rotulo": "1981/82",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30978,
+"rotulo": "1982/83",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30977,
+"rotulo": "1983/84",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30976,
+"rotulo": "1984/85",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30975,
+"rotulo": "1985/86",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30974,
+"rotulo": "1986/87",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30973,
+"rotulo": "1987/88",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30972,
+"rotulo": "1988/89",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30971,
+"rotulo": "1989/90",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30970,
+"rotulo": "1990/91",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30969,
+"rotulo": "1991/92",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30968,
+"rotulo": "1992/93",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30967,
+"rotulo": "1993/94",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30966,
+"rotulo": "1994/95",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30965,
+"rotulo": "1995/96",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30964,
+"rotulo": "1996/97",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30963,
+"rotulo": "1997/98",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30962,
+"rotulo": "1998/99",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30961,
+"rotulo": "1999/00",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30960,
+"rotulo": "2000/01",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30959,
+"rotulo": "2001/02",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30958,
+"rotulo": "2002/03",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30957,
+"rotulo": "2003/04",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30956,
+"rotulo": "2004/05",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30955,
+"rotulo": "2005/06",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30954,
+"rotulo": "2006/07",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30953,
+"rotulo": "2007/08",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 6329,
+"rotulo": "2008/09",
+"jogos": 90,
+"primeira": "2008-09-11",
+"ultima": "2009-04-11"
+},
+{
+"id": 30952,
+"rotulo": "2009/10",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 30951,
+"rotulo": "2010/11",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 75143,
+"rotulo": "2011/12",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 75142,
+"rotulo": "2012/13",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 75141,
+"rotulo": "2013/14",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 86622,
+"rotulo": "2014/15",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 97727,
+"rotulo": "2015/16",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 105584,
+"rotulo": "2016/17",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+}
+]

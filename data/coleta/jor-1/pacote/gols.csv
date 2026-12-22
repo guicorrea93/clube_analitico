@@ -1,0 +1,1837 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+199697-0001,Al-Wehdat,Abdullah Abu Zamaa,55,,normal,RSSSF
+199697-0001,Al-Faisaly de Amman,Jerus Tadrus,41,,normal,RSSSF
+1999-0001,Al-Arabi de Irbid,Saher Hajjawi,13,,normal,RSSSF
+1999-0001,Al-Arabi de Irbid,Saher Hajjawi,48,,normal,RSSSF
+1999-0001,Al-Arabi de Irbid,Saher Hajjawi,68,,normal,RSSSF
+1999-0001,Al-Arabi de Irbid,Mohamed Harima,16,,normal,RSSSF
+1999-0001,Shabab Al-Hussein,Ra'afat Hammad,70,,normal,RSSSF
+1999-0002,Al-Ahli de Amman,Nart Yedge,16,,normal,RSSSF
+1999-0002,Al-Ahli de Amman,Nart Yedge,84,,normal,RSSSF
+1999-0002,Al-Ahli de Amman,Bassam Al-Khatib,27,,normal,RSSSF
+1999-0002,Al-Ahli de Amman,Bassam Al-Khatib,83,,normal,RSSSF
+1999-0002,Shabab Al-Ordon,Eyhab Ma'ali,33,,normal,RSSSF
+1999-0002,Shabab Al-Ordon,Mahmoud Al-Abdullah,39,,normal,RSSSF
+1999-0002,Shabab Al-Ordon,Issam Abou-Touq,45,,normal,RSSSF
+1999-0003,Kfarsoum,Samer Tbaishat,30,,normal,RSSSF
+1999-0003,Kfarsoum,Samer Tbaishat,80,,normal,RSSSF
+1999-0004,Al-Hussein de Irbid,Khaled Khatatba,29,,normal,RSSSF
+1999-0004,Al-Hussein de Irbid,Khaled Khatatba,90,,normal,RSSSF
+1999-0004,Al-Hussein de Irbid,Yaaser Al-Omari,78,,normal,RSSSF
+1999-0004,Al-Tura,Omar Al-Asha'ab,35,,normal,RSSSF
+1999-0005,Al-Ramtha,Leith Al-Dardour,83,,normal,RSSSF
+1999-0006,Al-Wehdat,Mahmoud Shilbaya,48,,normal,RSSSF
+1999-0006,Al-Wehdat,Ra'afat Ali,67,,normal,RSSSF
+1999-0006,Al-Baqa'a,Riyadh Al-Daqs,75,,normal,RSSSF
+1999-0008,Al-Ramtha,Salim Ziabat,43,,normal,RSSSF
+1999-0009,Al-Faisaly de Amman,Sobhi Suleyman,37,,normal,RSSSF
+1999-0009,Al-Faisaly de Amman,Haytham Shboul,39,,normal,RSSSF
+1999-0009,Al-Faisaly de Amman,Ja'afar Hammad,90,,normal,RSSSF
+1999-0010,Al-Tura,Sultan Al-Khatib,7,,normal,RSSSF
+1999-0010,Al-Tura,Omar Qarba'a,17,,normal,RSSSF
+1999-0010,Al-Jazeera de Amman,Riyadh Azmi,37,,normal,RSSSF
+1999-0010,Al-Jazeera de Amman,Riyadh Azmi,90,,normal,RSSSF
+1999-0010,Al-Jazeera de Amman,Ahmed Rashed,84,,normal,RSSSF
+1999-0011,Shabab Al-Hussein,Ra'afat Hammad,29,,normal,RSSSF
+1999-0011,Shabab Al-Hussein,Maher Sarsour,89,,normal,RSSSF
+1999-0012,Al-Ramtha,Khaled Qowayder,35,,normal,RSSSF
+1999-0012,Al-Ramtha,Khaled Al-Aqqouri,59,,normal,RSSSF
+1999-0012,Al-Ramtha,Leith Al-Dardour,85,,normal,RSSSF
+1999-0012,Al-Ramtha,Badran Al-Shaqran,90,,normal,RSSSF
+1999-0013,Al-Ahli de Amman,Bassam Al-Khatib,2,,normal,RSSSF
+1999-0013,Al-Hussein de Irbid,Raed Rababa'a,71,,normal,RSSSF
+1999-0014,Kfarsoum,Hajem Mohamed,30,,normal,RSSSF
+1999-0014,Kfarsoum,Hajem Mohamed,81,,normal,RSSSF
+1999-0014,Kfarsoum,Suleyman Mohamed,69,,normal,RSSSF
+1999-0014,Kfarsoum,Youssouf Qassem,84,,normal,RSSSF
+1999-0014,Kfarsoum,Shaman Obaydat,90,,normal,RSSSF
+1999-0014,Al-Baqa'a,Jamal Al-Wahidi,15,,normal,RSSSF
+1999-0014,Al-Baqa'a,Khodor Al-Mashayekh,65,,normal,RSSSF
+1999-0014,Al-Baqa'a,Mustapha Abou-Ramah,74,,normal,RSSSF
+1999-0015,Al-Jazeera de Amman,Ali Aqla,43,,normal,RSSSF
+1999-0015,Al-Jazeera de Amman,Ahmed Rashed,65,,normal,RSSSF
+1999-0015,Al-Arabi de Irbid,Mohamed Al-Alawna,89,,normal,RSSSF
+1999-0016,Shabab Al-Ordon,Amjad Al-Taher,71,,normal,RSSSF
+1999-0017,Al-Ahli de Amman,Nart Yedge,6,,normal,RSSSF
+1999-0017,Al-Ahli de Amman,Nart Yedge,37,,normal,RSSSF
+1999-0017,Al-Ahli de Amman,Anzour Nafash,17,,normal,RSSSF
+1999-0018,Al-Arabi de Irbid,Saher Hajjawi,40,,normal,RSSSF
+1999-0018,Al-Ramtha,Khaled Al-Aqqouri,12,,normal,RSSSF
+1999-0018,Al-Ramtha,Salim Zyabat,80,,normal,RSSSF
+1999-0019,Shabab Al-Hussein,Ghanem Hamarsha,31,,normal,RSSSF
+1999-0019,Shabab Al-Hussein,Maher Sarsour,48,,normal,RSSSF
+1999-0019,Al-Hussein de Irbid,Abdullah Al-Shayyab,50,,normal,RSSSF
+1999-0019,Al-Hussein de Irbid,Ayman Abou Habla,81,,normal,RSSSF
+1999-0020,Al-Baqa'a,Riyadh Al-Daqs,28,,normal,RSSSF
+1999-0020,Al-Baqa'a,Mustapha Shahdeh,58,,normal,RSSSF
+1999-0020,Al-Baqa'a,Jamal Mohamed,69,,normal,RSSSF
+1999-0020,Al-Tura,Atallah Mohamed,86,,normal,RSSSF
+1999-0020,Al-Tura,Morad Saber,89,,normal,RSSSF
+1999-0021,Al-Faisaly de Amman,Hatem Aql,34,,normal,RSSSF
+1999-0021,Al-Faisaly de Amman,Mahmoud Manassra,48,,normal,RSSSF
+1999-0022,Al-Baqa'a,Riyadh Al-Daqs,20,,normal,RSSSF
+1999-0022,Al-Baqa'a,Riyadh Al-Daqs,35,,normal,RSSSF
+1999-0022,Al-Baqa'a,Riyadh Al-Daqs,87,,normal,RSSSF
+1999-0022,Al-Baqa'a,Jamal Al-Wahidi,57,,normal,RSSSF
+1999-0022,Al-Baqa'a,Mohamed Jamal,80,,normal,RSSSF
+1999-0022,Al-Arabi de Irbid,Saher Hajjawi,85,,normal,RSSSF
+1999-0022,Al-Arabi de Irbid,Saher Hajjawi,90,,normal,RSSSF
+1999-0023,Al-Faisaly de Amman,Ja'afar Hammad,38,,normal,RSSSF
+1999-0023,Al-Faisaly de Amman,Mouayyed Salim,67,,normal,RSSSF
+1999-0023,Al-Faisaly de Amman,Mansour Al-Tawayha,90,,normal,RSSSF
+1999-0024,Al-Ahli de Amman,Nart Yedge,37,,normal,RSSSF
+1999-0024,Al-Ramtha,Khaled Al-Aqqouri,22,,normal,RSSSF
+1999-0024,Al-Ramtha,Mowaffaq Abou Hadib,32,,penalti,RSSSF
+1999-0024,Al-Ramtha,Salim Ziabat,39,,normal,RSSSF
+1999-0024,Al-Ramtha,Farid Al-Shanayna,82,,normal,RSSSF
+1999-0026,Al-Hussein de Irbid,Khaled Khatatba,40,,normal,RSSSF
+1999-0026,Shabab Al-Ordon,Ahmed Taha,62,,normal,RSSSF
+1999-0026,Shabab Al-Ordon,Mazen Shahine,71,,normal,RSSSF
+1999-0027,Al-Wehdat,Mahmoud Shilbaya,24,,normal,RSSSF
+1999-0027,Al-Wehdat,Mahmoud Shilbaya,66,,normal,RSSSF
+1999-0027,Al-Wehdat,Mahmoud Shilbaya,87,,normal,RSSSF
+1999-0027,Al-Wehdat,Morad Awayna,46,,normal,RSSSF
+1999-0027,Al-Wehdat,Morad Awayna,58,,normal,RSSSF
+1999-0027,Al-Wehdat,Morad Awayna,73,,normal,RSSSF
+1999-0027,Al-Wehdat,Farah Al-Shboul,90,,contra,RSSSF
+1999-0028,Al-Faisaly de Amman,Mouayyed Salim,12,,normal,RSSSF
+1999-0028,Al-Faisaly de Amman,Hatem Aql,26,,normal,RSSSF
+1999-0028,Al-Faisaly de Amman,Jamal Abou Abed,37,,normal,RSSSF
+1999-0028,Al-Faisaly de Amman,Sobhi Suleyman,69,,normal,RSSSF
+1999-0029,Al-Arabi de Irbid,Saher Hajjawi,27,,normal,RSSSF
+1999-0029,Al-Arabi de Irbid,Saher Hajjawi,43,,normal,RSSSF
+1999-0029,Al-Wehdat,Morad Awayna,42,,normal,RSSSF
+1999-0029,Al-Wehdat,Sufian Abdullah,75,,normal,RSSSF
+1999-0030,Shabab Al-Hussein,Maher Sarsour,60,,normal,RSSSF
+1999-0030,Shabab Al-Hussein,Ghanam Hamarsha,78,,normal,RSSSF
+1999-0031,Al-Ahli de Amman,Bassam Al-Khatib,9,,normal,RSSSF
+1999-0031,Al-Ahli de Amman,Bassam Al-Khatib,90,,normal,RSSSF
+1999-0031,Al-Ahli de Amman,Hamdi Saeed,42,,normal,RSSSF
+1999-0031,Al-Ahli de Amman,Majed Qakhoun,50,,normal,RSSSF
+1999-0032,Al-Jazeera de Amman,Ali Aqla,67,,normal,RSSSF
+1999-0032,Al-Jazeera de Amman,Nael Kana'an,74,,normal,RSSSF
+1999-0032,Al-Hussein de Irbid,Walid Al-Khalidi,72,,normal,RSSSF
+1999-0033,Shabab Al-Ordon,Mazen Shahine,1,,normal,RSSSF
+1999-0034,Al-Baqa'a,Jamal Al-Wahidi,35,,normal,RSSSF
+1999-0034,Shabab Al-Hussein,Khaled Nimr,80,,normal,RSSSF
+1999-0034,Shabab Al-Hussein,Ra'afat Hammad,90,,normal,RSSSF
+1999-0035,Al-Wehdat,Morad Awayna,40,,normal,RSSSF
+1999-0035,Al-Wehdat,Morad Awayna,76,,normal,RSSSF
+1999-0035,Al-Wehdat,Ali Juma'a,59,,normal,RSSSF
+1999-0036,Al-Faisaly de Amman,Hassouna Al-Sheikh,15,,normal,RSSSF
+1999-0036,Al-Faisaly de Amman,Sobhi Suleyman,65,,penalti,RSSSF
+1999-0036,Al-Arabi de Irbid,Shadi Akram,60,,normal,RSSSF
+1999-0037,Kfarsoum,Samer Tbaishat,34,,normal,RSSSF
+1999-0037,Kfarsoum,Samer Tbaishat,48,,normal,RSSSF
+1999-0037,Kfarsoum,Samer Tbaishat,88,,normal,RSSSF
+1999-0037,Kfarsoum,Samer Tbaishat,90,,normal,RSSSF
+1999-0037,Kfarsoum,Jamal Othman,56,,normal,RSSSF
+1999-0037,Al-Tura,Mohamed Al-Asha'ab,85,,normal,RSSSF
+1999-0038,Al-Ramtha,Farid Al-Shanayna,90,,normal,RSSSF
+1999-0039,Al-Jazeera de Amman,Ahmed Amin,36,,normal,RSSSF
+1999-0039,Shabab Al-Ordon,Eyhab Ma'ali,38,,normal,RSSSF
+1999-0040,Shabab Al-Ordon,Ismail Al-Awadat,70,,normal,RSSSF
+1999-0041,Al-Baqa'a,Youssouf Al-Fareh,13,,normal,RSSSF
+1999-0041,Al-Baqa'a,Jamal Al-Wahidi,81,,normal,RSSSF
+1999-0041,Al-Hussein de Irbid,Hussein Alwana,48,,normal,RSSSF
+1999-0041,Al-Hussein de Irbid,Hussein Alwana,62,,normal,RSSSF
+1999-0041,Al-Hussein de Irbid,Hussein Alwana,77,,normal,RSSSF
+1999-0042,Al-Wehdat,Mahmoud Shilbaya,51,,normal,RSSSF
+1999-0042,Al-Wehdat,Mahmoud Shilbaya,62,,normal,RSSSF
+1999-0042,Al-Wehdat,Ali Juma'a,78,,normal,RSSSF
+1999-0042,Shabab Al-Hussein,Ghanem Hamarsha,82,,normal,RSSSF
+1999-0043,Al-Faisaly de Amman,Sobhi Suleyman,30,,penalti,RSSSF
+1999-0043,Al-Faisaly de Amman,Haytham Shboul,36,,normal,RSSSF
+1999-0043,Al-Faisaly de Amman,Haytham Shboul,39,,normal,RSSSF
+1999-0043,Al-Faisaly de Amman,Hatem Aql,62,,normal,RSSSF
+1999-0043,Al-Faisaly de Amman,Hatem Aql,70,,normal,RSSSF
+1999-0043,Al-Faisaly de Amman,Hassouna Al-Sheikh,64,,normal,RSSSF
+1999-0043,Al-Faisaly de Amman,Mahmoud Matar,74,,normal,RSSSF
+1999-0043,Al-Faisaly de Amman,Mohamed Al-Tawayha,82,,normal,RSSSF
+1999-0044,Al-Arabi de Irbid,Mohamed Al-Alawna,66,,normal,RSSSF
+1999-0045,Al-Tura,Morad Saber,78,,normal,RSSSF
+1999-0045,Shabab Al-Ordon,Eyhab Ma'ali,2,,normal,RSSSF
+1999-0045,Shabab Al-Ordon,Eyhab Ma'ali,82,,normal,RSSSF
+1999-0045,Shabab Al-Ordon,Mazen Shahine,76,,normal,RSSSF
+1999-0046,Al-Jazeera de Amman,Mohannad Al-Ja'afari,34,,normal,RSSSF
+1999-0046,Al-Jazeera de Amman,Ibrahim Al-Khawaja,38,,normal,RSSSF
+1999-0046,Al-Ramtha,Leith Al-Dardour,22,,normal,RSSSF
+1999-0046,Al-Ramtha,Ahmed Al-Dawood,29,,normal,RSSSF
+1999-0047,Al-Baqa'a,Riyadh Al-Daqs,16,,normal,RSSSF
+1999-0047,Al-Jazeera de Amman,Mohannad Al-Ja'afari,23,,normal,RSSSF
+1999-0048,Al-Wehdat,Abdullah Bou-Zama'a,40,,normal,RSSSF
+1999-0048,Al-Wehdat,Mahmoud Shilbaya,75,,normal,RSSSF
+1999-0048,Al-Hussein de Irbid,Raed Rahahla,60,,normal,RSSSF
+1999-0049,Al-Faisaly de Amman,Haytham Shboul,15,,normal,RSSSF
+1999-0049,Al-Faisaly de Amman,Sobhi Suleyman,20,,penalti,RSSSF
+1999-0049,Al-Faisaly de Amman,Jamal Abou-Abed,40,,normal,RSSSF
+1999-0049,Al-Faisaly de Amman,Mouayyed Salim,75,,normal,RSSSF
+1999-0049,Al-Faisaly de Amman,Ja'afar Hammad,90,,normal,RSSSF
+1999-0049,Shabab Al-Hussein,Ghanem Hamarsha,87,,normal,RSSSF
+1999-0050,Kfarsoum,Youssouf Obaidat,30,,normal,RSSSF
+1999-0050,Al-Ahli de Amman,Anzour Nafash,14,,normal,RSSSF
+1999-0050,Al-Ahli de Amman,Bassam Al-Khatib,33,,normal,RSSSF
+1999-0050,Al-Ahli de Amman,Bassam Al-Khatib,70,,normal,RSSSF
+1999-0050,Al-Ahli de Amman,Mohamed Al-Khawaja,58,,normal,RSSSF
+1999-0051,Al-Tura,Mohamed Al-Asha'ab,52,,normal,RSSSF
+1999-0051,Al-Arabi de Irbid,Mowaffaq Srour,15,,normal,RSSSF
+1999-0051,Al-Arabi de Irbid,Saher Hajjawi,25,,normal,RSSSF
+1999-0053,Kfarsoum,Youssouf Obaidat,58,,normal,RSSSF
+1999-0053,Kfarsoum,Shaman Obaidat,72,,normal,RSSSF
+1999-0053,Al-Wehdat,Mahmoud Shilbaya,29,,normal,RSSSF
+1999-0053,Al-Wehdat,Ali Juma'a,45,,normal,RSSSF
+1999-0053,Al-Wehdat,Morad Awayna,52,,normal,RSSSF
+1999-0053,Al-Wehdat,Anas Kamal,75,,normal,RSSSF
+1999-0054,Al-Ramtha,Salim Zyabat,15,,penalti,RSSSF
+1999-0056,Al-Jazeera de Amman,Samer Jamil,90,,normal,RSSSF
+1999-0056,Al-Wehdat,Abdullah Abou-Zama'a,45,,normal,RSSSF
+1999-0056,Al-Wehdat,Haytham Al-Samrin,49,,normal,RSSSF
+1999-0057,Shabab Al-Ordon,Mazen Shahine,20,,normal,RSSSF
+1999-0057,Shabab Al-Ordon,Mazen Shahine,80,,normal,RSSSF
+1999-0058,Al-Ahli de Amman,Bassam Al-Khatib,36,,normal,RSSSF
+1999-0058,Al-Ahli de Amman,Bassam Al-Khatib,39,,normal,RSSSF
+1999-0058,Al-Ahli de Amman,Bassam Al-Khatib,60,,normal,RSSSF
+1999-0058,Al-Ahli de Amman,Mohamed Al-Khawaja,41,,normal,RSSSF
+1999-0058,Al-Ahli de Amman,Mohamed Badawi,55,,normal,RSSSF
+1999-0058,Al-Ahli de Amman,Moussa Shatyan,85,,normal,RSSSF
+1999-0059,Shabab Al-Hussein,Ra'afat Hammad,44,,normal,RSSSF
+1999-0059,Shabab Al-Hussein,Ra'afat Hammad,54,,normal,RSSSF
+1999-0060,Al-Ramtha,Khaled Qowayder,40,,normal,RSSSF
+1999-0061,Kfarsoum,Shaman Obaydat,14,,normal,RSSSF
+1999-0061,Al-Hussein de Irbid,Ayman Abou-Habla,90,,normal,RSSSF
+1999-0062,Al-Baqa'a,Jamal Al-Wahidi,18,,normal,RSSSF
+1999-0062,Shabab Al-Ordon,Mazen Shahine,14,,normal,RSSSF
+1999-0062,Shabab Al-Ordon,Amjad Al-Taher,60,,normal,RSSSF
+1999-0063,Al-Faisaly de Amman,Haytham Al-Shboul,19,,normal,RSSSF
+1999-0063,Al-Faisaly de Amman,Mohamed Al-Tawayha,67,,normal,RSSSF
+1999-0063,Al-Jazeera de Amman,Ali Aqleh,18,,normal,RSSSF
+1999-0064,Shabab Al-Hussein,Ghanem Hamarsha,42,,normal,RSSSF
+1999-0064,Shabab Al-Hussein,Ghanem Hamarsha,45,,normal,RSSSF
+1999-0064,Shabab Al-Hussein,Wael Katout,77,,normal,RSSSF
+1999-0064,Shabab Al-Hussein,Ra'afat Hammad,78,,normal,RSSSF
+1999-0065,Al-Arabi de Irbid,Saher Hajjawi,63,,penalti,RSSSF
+1999-0065,Al-Arabi de Irbid,Saher Hajjawi,89,,normal,RSSSF
+1999-0065,Al-Ahli de Amman,Nart Yedge,3,,normal,RSSSF
+1999-0065,Al-Ahli de Amman,Bassam Al-Khatib,14,,normal,RSSSF
+1999-0065,Al-Ahli de Amman,Bassam Al-Khatib,54,,normal,RSSSF
+1999-0066,Al-Wehdat,Sufian Abdullah,10,,normal,RSSSF
+1999-0066,Al-Wehdat,Sufian Abdullah,50,,normal,RSSSF
+1999-0066,Al-Wehdat,Sufian Abdullah,61,,normal,RSSSF
+1999-0066,Al-Wehdat,Ra'afat Ali,34,,normal,RSSSF
+1999-0066,Al-Wehdat,Morad Awayna,39,,normal,RSSSF
+1999-0066,Al-Wehdat,Mahmoud Shilbaya,45,,normal,RSSSF
+1999-0066,Al-Wehdat,Jamal Mahmoud,75,,penalti,RSSSF
+1999-0067,Shabab Al-Hussein,Ghanem Hamarsha,75,,normal,RSSSF
+1999-0067,Shabab Al-Hussein,Maher Sarsour,89,,normal,RSSSF
+1999-0068,Shabab Al-Ordon,Ihsan Sharif,89,,normal,RSSSF
+1999-0068,Al-Ahli de Amman,Mohamed Al-Khawaja,18,,normal,RSSSF
+1999-0069,Kfarsoum,Hajem Obaidat,53,,normal,RSSSF
+1999-0070,Al-Tura,Sultan Al-Khatib,2,,normal,RSSSF
+1999-0070,Al-Tura,Sultan Al-Khatib,89,,normal,RSSSF
+1999-0070,Al-Hussein de Irbid,Rashed Rahahla,70,,normal,RSSSF
+1999-0070,Al-Hussein de Irbid,Rashed Rahahla,85,,normal,RSSSF
+1999-0070,Al-Hussein de Irbid,Hussein Al-Alawna,73,,normal,RSSSF
+1999-0070,Al-Hussein de Irbid,Khaled Al-Khatatba,74,,normal,RSSSF
+1999-0070,Al-Hussein de Irbid,Abdullah Al-Shayyab,87,,normal,RSSSF
+1999-0071,Al-Wehdat,Abdullah Abou-Zama'a,62,,normal,RSSSF
+1999-0071,Shabab Al-Ordon,Issam Abou-Toq,78,,normal,RSSSF
+1999-0072,Al-Ahli de Amman,Nart Yedge,72,,normal,RSSSF
+1999-0072,Shabab Al-Hussein,Khaled Nimr,25,,normal,RSSSF
+1999-0072,Shabab Al-Hussein,Maher Sarsour,34,,normal,RSSSF
+1999-0072,Shabab Al-Hussein,Ra'afat Hammad,44,,normal,RSSSF
+1999-0073,Kfarsoum,Hajem Obaidat,85,,normal,RSSSF
+1999-0073,Al-Ramtha,Khaled Al-Aqqouri,27,,normal,RSSSF
+1999-0073,Al-Ramtha,Khaled Al-Aqqouri,62,,normal,RSSSF
+1999-0073,Al-Ramtha,Leith Al-Dardour,87,,normal,RSSSF
+1999-0074,Al-Arabi de Irbid,Saher Hajjawi,68,,normal,RSSSF
+1999-0074,Al-Hussein de Irbid,Raed Rahahla,34,,normal,RSSSF
+1999-0074,Al-Hussein de Irbid,Raed Rahahla,41,,normal,RSSSF
+1999-0075,Al-Jazeera de Amman,Mohannad Al-Ja'afari,12,,normal,RSSSF
+1999-0076,Al-Tura,Hisham Mofdi,28,,normal,RSSSF
+1999-0077,Al-Hussein de Irbid,Hussein Alawna,70,,normal,RSSSF
+1999-0077,Al-Ahli de Amman,Bassam Al-Khatib,12,,normal,RSSSF
+1999-0077,Al-Ahli de Amman,Nart Yedge,42,,normal,RSSSF
+1999-0077,Al-Ahli de Amman,Majed Kakhoun,60,,normal,RSSSF
+1999-0078,Al-Baqa'a,Mustapha Shahda,67,,normal,RSSSF
+1999-0078,Kfarsoum,Shaman Obaidat,56,,normal,RSSSF
+1999-0080,Al-Ahli de Amman,Bassam Al-Khatib,43,,normal,RSSSF
+1999-0081,Al-Ramtha,Salim Ziabat,8,,normal,RSSSF
+1999-0081,Al-Ramtha,Farid Al-Shanayna,45,,normal,RSSSF
+1999-0081,Al-Ramtha,Farid Al-Shanayna,89,,normal,RSSSF
+1999-0081,Al-Ramtha,Ahmed Al-Dawood,65,,normal,RSSSF
+1999-0081,Al-Ramtha,Khaled Al-Aqqouri,81,,normal,RSSSF
+1999-0081,Al-Arabi de Irbid,Ahmed Soboh,7,,normal,RSSSF
+1999-0081,Al-Arabi de Irbid,Ahmed Soboh,72,,normal,RSSSF
+1999-0083,Al-Baqa'a,Jamal Al-wahidi,41,,normal,RSSSF
+1999-0083,Al-Baqa'a,Wael Ahmed,86,,normal,RSSSF
+1999-0084,Al-Wehdat,Morad Awayna,37,,normal,RSSSF
+1999-0084,Al-Wehdat,Mahmoud Shilbaya,55,,normal,RSSSF
+1999-0084,Kfarsoum,Abdullah Obaidat,85,,normal,RSSSF
+1999-0085,Al-Ramtha,Salim Ziabat,37,,normal,RSSSF
+1999-0085,Al-Ramtha,Eissa Azayza,55,,normal,RSSSF
+1999-0085,Al-Ramtha,Khaled Al-Aqqouri,88,,normal,RSSSF
+1999-0085,Al-Ramtha,Khaled Al-Aqqouri,90,,normal,RSSSF
+1999-0085,Al-Ahli de Amman,Nart Yedge,23,,normal,RSSSF
+1999-0085,Al-Ahli de Amman,Anzour Nafash,76,,normal,RSSSF
+1999-0086,Al-Wehdat,Marwan Al-Shamalia,26,,normal,RSSSF
+1999-0086,Al-Wehdat,Marwan Al-Shamalia,47,,normal,RSSSF
+1999-0086,Al-Wehdat,Mahmoud Shilbaya,32,,normal,RSSSF
+1999-0086,Al-Wehdat,Mohamed Mahmoud,76,,normal,RSSSF
+1999-0087,Shabab Al-Ordon,Ismail Awadat,43,,normal,RSSSF
+1999-0087,Shabab Al-Ordon,Mahmoud Abdullah,45,,normal,RSSSF
+1999-0088,Al-Jazeera de Amman,Mohannad Al-Ja'afari,56,,normal,RSSSF
+1999-0088,Shabab Al-Hussein,Ghanem Hamarsha,27,,normal,RSSSF
+1999-0088,Shabab Al-Hussein,Ghanem Hamarsha,63,,normal,RSSSF
+1999-0088,Shabab Al-Hussein,Ra'afat Hammad,16,,normal,RSSSF
+1999-0088,Shabab Al-Hussein,Issam Abou-Hlala,43,,normal,RSSSF
+1999-0088,Shabab Al-Hussein,Issam Abou-Hlala,90,,normal,RSSSF
+1999-0089,Al-Tura,Ashraf Al-Khebb,81,,normal,RSSSF
+1999-0089,Al-Faisaly de Amman,Hassouna Al-Sheikh,48,,normal,RSSSF
+1999-0089,Al-Faisaly de Amman,Mouayyed Salim,58,,normal,RSSSF
+1999-0090,Al-Wehdat,Faysal Ibrahim,3,,normal,RSSSF
+1999-0090,Al-Wehdat,Marwan Al-Shemali,24,,normal,RSSSF
+1999-0090,Al-Wehdat,Morad Awayna,77,,normal,RSSSF
+1999-0090,Al-Wehdat,Mahmoud Shilbaya,86,,normal,RSSSF
+1999-0092,Al-Baqa'a,Riyadh Al-Daqs,16,,penalti,RSSSF
+1999-0092,Al-Ahli de Amman,Nart Yedge,10,,normal,RSSSF
+1999-0092,Al-Ahli de Amman,Nart Yedge,30,,normal,RSSSF
+1999-0092,Al-Ahli de Amman,Nart Yedge,78,,normal,RSSSF
+1999-0093,Al-Hussein de Irbid,Ayman Abou-Habla,74,,normal,RSSSF
+1999-0093,Al-Jazeera de Amman,Ali Aqleh,38,,normal,RSSSF
+1999-0093,Al-Jazeera de Amman,Ali Aqleh,74,,normal,RSSSF
+1999-0093,Al-Jazeera de Amman,Mohamed Badawi,60,,normal,RSSSF
+1999-0093,Al-Jazeera de Amman,Mohannad Al-Ja'afari,60,,normal,RSSSF
+1999-0095,Al-Faisaly de Amman,Jamal Abou-Abed,31,,normal,RSSSF
+1999-0095,Al-Faisaly de Amman,Mohamed Mansour Al-Tawayha,73,,normal,RSSSF
+1999-0096,Al-Wehdat,Mahmoud Shilbaya,17,,normal,RSSSF
+1999-0096,Al-Wehdat,Morad Awayna,81,,penalti,RSSSF
+1999-0096,Al-Wehdat,Ali Juma'a,83,,normal,RSSSF
+1999-0096,Al-Wehdat,Sufian Abdullah,90,,normal,RSSSF
+1999-0097,Al-Arabi de Irbid,Mohamed Al-Alawna,10,,normal,RSSSF
+1999-0097,Al-Faisaly de Amman,Mouayyed Salim,20,,normal,RSSSF
+1999-0097,Al-Faisaly de Amman,Haytham Al-Shboul,78,,normal,RSSSF
+1999-0097,Al-Faisaly de Amman,Mohamed Mansour,89,,normal,RSSSF
+1999-0098,Shabab Al-Hussein,Ghanem Hamarsha,25,,normal,RSSSF
+1999-0098,Shabab Al-Hussein,Ghanem Hamarsha,89,,normal,RSSSF
+1999-0098,Shabab Al-Hussein,Ghanem Hamarsha,90,,normal,RSSSF
+1999-0098,Shabab Al-Hussein,Wael Katkout,48,,normal,RSSSF
+1999-0098,Shabab Al-Hussein,Wael Katkout,51,,normal,RSSSF
+1999-0098,Al-Baqa'a,Jaber Fawzi,56,,normal,RSSSF
+1999-0099,Kfarsoum,Youssouf Obaidat,38,,normal,RSSSF
+1999-0099,Kfarsoum,Youssouf Obaidat,80,,normal,RSSSF
+1999-0099,Kfarsoum,Shaman Obaidat,65,,normal,RSSSF
+1999-0100,Al-Ramtha,Leith Al-Dardour,40,,normal,RSSSF
+1999-0100,Al-Ramtha,Ahmed Al-Dawood,75,,normal,RSSSF
+1999-0100,Al-Hussein de Irbid,Hussein Al-Alawna,49,,normal,RSSSF
+1999-0101,Al-Jazeera de Amman,Riyadh Azmi,77,,normal,RSSSF
+1999-0101,Al-Jazeera de Amman,Ali Aqleh,90,,normal,RSSSF
+1999-0102,Al-Ramtha,Farid Al-Shanayna,45,,normal,RSSSF
+1999-0103,Shabab Al-Ordon,Ousama Al-Wahsh,30,,normal,RSSSF
+1999-0103,Shabab Al-Ordon,Mazen Shahine,90,,normal,RSSSF
+1999-0103,Al-Tura,Faraj Al-Shboul,60,,normal,RSSSF
+1999-0104,Al-Arabi de Irbid,Mohamed Alawi,57,,normal,RSSSF
+1999-0104,Kfarsoum,Othman Obaidat,17,,normal,RSSSF
+1999-0104,Kfarsoum,Fadi Ibrahim,44,,normal,RSSSF
+1999-0104,Kfarsoum,Shaman Obaidat,85,,normal,RSSSF
+1999-0104,Kfarsoum,Youssouf Obaidat,90,,normal,RSSSF
+1999-0105,Al-Ahli de Amman,Mohamed Badawi,61,,normal,RSSSF
+1999-0105,Al-Faisaly de Amman,Hatem Aql,23,,normal,RSSSF
+1999-0106,Shabab Al-Hussein,Maher Sarsour,2,,normal,RSSSF
+1999-0106,Al-Wehdat,Abdullah Abou-Zama'a,57,,normal,RSSSF
+1999-0106,Al-Wehdat,Abdullah Abou-Zama'a,78,,normal,RSSSF
+1999-0106,Al-Wehdat,Morad Awayna,90,,normal,RSSSF
+1999-0107,Al-Hussein de Irbid,Mazen Anbar,70,,normal,RSSSF
+1999-0108,Al-Faisaly de Amman,Haytham Al-Shboul,70,,normal,RSSSF
+1999-0109,Al-Jazeera de Amman,Ahmed Rashed,8,,normal,RSSSF
+1999-0109,Al-Jazeera de Amman,Ahmed Rashed,43,,normal,RSSSF
+1999-0109,Al-Jazeera de Amman,Mohannad Al-Ja'afari,33,,normal,RSSSF
+1999-0109,Al-Jazeera de Amman,Mohamed Al-Azzazi,33,,normal,RSSSF
+1999-0109,Al-Jazeera de Amman,Amer Adas,71,,normal,RSSSF
+1999-0109,Al-Baqa'a,Sufian Jerwan,88,,normal,RSSSF
+1999-0111,Shabab Al-Hussein,Khaled Nimr,11,,normal,RSSSF
+1999-0111,Shabab Al-Hussein,Khaled Nimr,84,,normal,RSSSF
+1999-0111,Shabab Al-Hussein,Ghanem Hamarsha,17,,normal,RSSSF
+1999-0111,Al-Faisaly de Amman,Mouayyed Salim,6,,normal,RSSSF
+1999-0111,Al-Faisaly de Amman,Mouayyed Salim,66,,normal,RSSSF
+1999-0111,Al-Faisaly de Amman,Mohannad Mahadin,35,,normal,RSSSF
+1999-0111,Al-Faisaly de Amman,Sobhi Suleyman,78,,penalti,RSSSF
+1999-0111,Al-Faisaly de Amman,Rateb Al-Awadat,89,,normal,RSSSF
+1999-0114,Shabab Al-Ordon,Ma'amoun Shahine,15,,normal,RSSSF
+1999-0114,Shabab Al-Ordon,Ismail Al-Awadat,55,,normal,RSSSF
+1999-0114,Al-Ramtha,Ahmed Al-Dawood,43,,normal,RSSSF
+1999-0115,Al-Faisaly de Amman,Jamal Abou-Abed,11,,normal,RSSSF
+1999-0115,Al-Faisaly de Amman,Jamal Abou-Abed,41,,normal,RSSSF
+1999-0115,Al-Faisaly de Amman,Mouayyed Salim,21,,normal,RSSSF
+1999-0115,Al-Faisaly de Amman,Rateb Al-Awadat,48,,normal,RSSSF
+1999-0115,Al-Faisaly de Amman,Sobhi Suleyman,57,,penalti,RSSSF
+1999-0115,Al-Hussein de Irbid,Khaled Khatatba,22,,normal,RSSSF
+1999-0115,Al-Hussein de Irbid,Abdullah Al-Shayeb,31,,normal,RSSSF
+1999-0116,Al-Wehdat,Ra'afat Ali,58,,normal,RSSSF
+1999-0116,Al-Wehdat,Morad Awayna,66,,normal,RSSSF
+1999-0116,Al-Jazeera de Amman,Ali Aqleh,35,,normal,RSSSF
+1999-0117,Al-Arabi de Irbid,Nidhal Al-Asdassi,50,,normal,RSSSF
+1999-0117,Shabab Al-Ordon,Eyhab Ma'ali,40,,normal,RSSSF
+1999-0117,Shabab Al-Ordon,Mazen Shahine,80,,normal,RSSSF
+1999-0117,Shabab Al-Ordon,Khaled Lafi,85,,normal,RSSSF
+1999-0118,Al-Tura,Hayyan Mohamed,42,,normal,RSSSF
+1999-0118,Al-Tura,Ashraf Al-Khebb,52,,normal,RSSSF
+1999-0118,Al-Tura,Farah Al-Shboul,66,,normal,RSSSF
+1999-0118,Al-Ahli de Amman,Bassam Al-Khatib,6,,normal,RSSSF
+1999-0118,Al-Ahli de Amman,Bassam Al-Khatib,25,,normal,RSSSF
+1999-0118,Al-Ahli de Amman,Bassam Al-Khatib,52,,normal,RSSSF
+1999-0118,Al-Ahli de Amman,Anzour Nafsh,31,,normal,RSSSF
+1999-0118,Al-Ahli de Amman,Anzour Nafsh,83,,normal,RSSSF
+1999-0118,Al-Ahli de Amman,Nart Yedge,34,,normal,RSSSF
+1999-0119,Shabab Al-Hussein,Ghanem Hamarsha,58,,normal,RSSSF
+1999-0119,Shabab Al-Hussein,Ghanem Hamarsha,87,,normal,RSSSF
+1999-0119,Shabab Al-Hussein,Khaled Nimr,52,,normal,RSSSF
+1999-0121,Shabab Al-Hussein,Ghanem Hamarsha,3,,normal,RSSSF
+1999-0121,Shabab Al-Hussein,Ghanem Hamarsha,67,,normal,RSSSF
+1999-0121,Shabab Al-Hussein,Ghanem Hamarsha,87,,normal,RSSSF
+1999-0121,Shabab Al-Hussein,Ghanem Hamarsha,90,,normal,RSSSF
+1999-0121,Shabab Al-Hussein,Khaled Nimr,38,,normal,RSSSF
+1999-0121,Shabab Al-Hussein,Maher Sarsour,80,,normal,RSSSF
+1999-0122,Al-Ahli de Amman,Mohamed Badawi,10,,normal,RSSSF
+1999-0122,Al-Ahli de Amman,Mohamed Badawi,55,,normal,RSSSF
+1999-0122,Al-Ahli de Amman,Bassam Al-Khatib,17,,normal,RSSSF
+1999-0122,Al-Ahli de Amman,Bassam Al-Khatib,24,,normal,RSSSF
+1999-0122,Al-Ahli de Amman,Bassam Al-Khatib,35,,normal,RSSSF
+1999-0122,Al-Ahli de Amman,Bassam Al-Khatib,39,,normal,RSSSF
+1999-0122,Al-Ahli de Amman,Bassam Al-Khatib,88,,normal,RSSSF
+1999-0122,Al-Arabi de Irbid,Nidhal Al-Assadi,14,,normal,RSSSF
+1999-0122,Al-Arabi de Irbid,Raed Aziz,17,,normal,RSSSF
+1999-0122,Al-Arabi de Irbid,Ahmed Sobh,75,,penalti,RSSSF
+1999-0124,Al-Hussein de Irbid,Khaled Al-Khatatba,17,,normal,RSSSF
+1999-0124,Al-Hussein de Irbid,Abdullah Al-Shayyab,70,,normal,RSSSF
+1999-0124,Kfarsoum,Ibrahim Obaidat,52,,normal,RSSSF
+1999-0125,Shabab Al-Ordon,Issam Abou-Toq,29,,normal,RSSSF
+1999-0125,Shabab Al-Ordon,Eyhab Ma'ali,15,,normal,RSSSF
+1999-0125,Shabab Al-Ordon,Eyhab Ma'ali,54,,normal,RSSSF
+1999-0125,Shabab Al-Ordon,Eyhab Ma'ali,63,,normal,RSSSF
+1999-0125,Shabab Al-Ordon,Amjad Al-Taher,58,,normal,RSSSF
+1999-0125,Shabab Al-Ordon,Mazen Shahine,79,,normal,RSSSF
+1999-0125,Al-Baqa'a,Riyadh Al-Daqs,70,,normal,RSSSF
+1999-0126,Al-Jazeera de Amman,Khalil Fatafta,8,,normal,RSSSF
+1999-0126,Al-Faisaly de Amman,Jamal Abou-Abed,12,,normal,RSSSF
+1999-0126,Al-Faisaly de Amman,Jamal Abou-Abed,85,,normal,RSSSF
+1999-0126,Al-Faisaly de Amman,atem Aql,74,,normal,RSSSF
+1999-0127,Al-Faisaly de Amman,Hassouna Al-Sheikh,18,,normal,RSSSF
+1999-0127,Al-Wehdat,Morad Awayna,21,,normal,RSSSF
+1999-0128,Shabab Al-Hussein,Maher Sarsour,12,,normal,RSSSF
+1999-0128,Shabab Al-Hussein,Maher Sarsour,81,,normal,RSSSF
+1999-0129,Al-Ramtha,Ahmed Khodor,35,,contra,RSSSF
+1999-0129,Al-Ramtha,Khaled Al-Aqqouri,37,,normal,RSSSF
+1999-0129,Al-Ramtha,Khaled Al-Aqqouri,48,,normal,RSSSF
+1999-0129,Al-Ramtha,Khaled Al-Aqqouri,90,,normal,RSSSF
+1999-0129,Al-Ramtha,Ahmed Dawood,65,,normal,RSSSF
+1999-0130,Shabab Al-Ordon,Mazen Shahine,69,,normal,RSSSF
+1999-0130,Al-Faisaly de Amman,Jeries Tadros,10,,normal,RSSSF
+1999-0130,Al-Faisaly de Amman,Jeries Tadros,75,,normal,RSSSF
+1999-0130,Al-Faisaly de Amman,Jeries Tadros,90,,normal,RSSSF
+1999-0130,Al-Faisaly de Amman,Haytham Al-Shboul,90,,normal,RSSSF
+1999-0131,Kfarsoum,Youssouf Obaidat,42,,normal,RSSSF
+1999-0131,Al-Faisaly de Amman,Hassouna Al-Sheikh,54,,normal,RSSSF
+1999-0131,Al-Faisaly de Amman,Hassouna Al-Sheikh,67,,normal,RSSSF
+1999-0131,Al-Faisaly de Amman,Hassouna Al-Sheikh,72,,normal,RSSSF
+1999-0131,Al-Faisaly de Amman,Hassouna Al-Sheikh,80,,normal,RSSSF
+1999-0131,Al-Faisaly de Amman,Jamal Abou-Abed,86,,normal,RSSSF
+1999-0131,Al-Faisaly de Amman,Hatem Aql,66,,normal,RSSSF
+1999-0132,Al-Arabi de Irbid,Hassan Mohamed,71,,normal,RSSSF
+2000-0001,Al-Wehdat,Mahmoud Shilbaya,59,,normal,RSSSF
+2000-0002,Al-Fuheis,Mohamed Hindawi,74,,normal,RSSSF
+2000-0002,Shabab Al-Hussein,Maher Sarsour,35,,normal,RSSSF
+2000-0002,Shabab Al-Hussein,Issam Abou-Hilal,42,,normal,RSSSF
+2000-0002,Shabab Al-Hussein,Ghanem Hamarsha,86,,normal,RSSSF
+2000-0003,Al-Hussein de Irbid,Khaled Khatatba,25,,normal,RSSSF
+2000-0003,Al-Hussein de Irbid,Abdulah Al-Shayyab,45,,penalti,RSSSF
+2000-0004,Al-Ahli de Amman,Bassam Al-Khatib,65,,normal,RSSSF
+2000-0004,Al-Ahli de Amman,Nart Yedge,75,,normal,RSSSF
+2000-0004,Shabab Al-Ordon,Oussama Al-Wahsh,3,,normal,RSSSF
+2000-0005,Al-Jazeera de Amman,Ali Aqla,79,,normal,RSSSF
+2000-0005,Al-Jazeera de Amman,Mohannad Al-Ja'afari,86,,penalti,RSSSF
+2000-0005,Shabab Al-Hussein,Amjad Al-Shoaybi,19,,normal,RSSSF
+2000-0005,Shabab Al-Hussein,Maher Sarsour,66,,normal,RSSSF
+2000-0006,Al-Fuheis,Mohamed Al-Hindawi,70,,normal,RSSSF
+2000-0006,Shabab Al-Ordon,Oussama Al-Wahsh,15,,normal,RSSSF
+2000-0006,Shabab Al-Ordon,Oussama Al-Wahsh,81,,normal,RSSSF
+2000-0006,Shabab Al-Ordon,Mazen Shahine,22,,normal,RSSSF
+2000-0006,Shabab Al-Ordon,Oussama Sarhan,59,,normal,RSSSF
+2000-0006,Shabab Al-Ordon,Ala'a Jawdat,87,,normal,RSSSF
+2000-0007,Al-Wehdat,Sufian Abdullah,12,,normal,RSSSF
+2000-0007,Al-Wehdat,Morad Awayna,33,,normal,RSSSF
+2000-0007,Al-Ramtha,Khaled Qowayder,20,,normal,RSSSF
+2000-0008,Al-Hussein de Irbid,Anas Al-Saboun,25,,normal,RSSSF
+2000-0008,Al-Hussein de Irbid,Anas Al-Saboun,31,,normal,RSSSF
+2000-0008,Al-Hussein de Irbid,Anas Al-Saboun,90,,normal,RSSSF
+2000-0008,Al-Hussein de Irbid,Mohamed Balas,35,,normal,RSSSF
+2000-0008,Al-Hussein de Irbid,Shadi Moshen,44,,normal,RSSSF
+2000-0009,Shabab Al-Hussein,Amjad Al-Shuaybai,6,,penalti,RSSSF
+2000-0009,Shabab Al-Ordon,Mahmoud Abdullah,60,,normal,RSSSF
+2000-0009,Shabab Al-Ordon,Oussama Al-Wahsh,63,,normal,RSSSF
+2000-0010,Sahab,Abdulhadi Mohamed,1,,normal,RSSSF
+2000-0010,Sahab,Mohamed Qandil,64,,normal,RSSSF
+2000-0010,Al-Ahli de Amman,Bassam Al-Khatib,19,,normal,RSSSF
+2000-0010,Al-Ahli de Amman,Bassam Al-Khatib,60,,normal,RSSSF
+2000-0010,Al-Ahli de Amman,Bassam Al-Khatib,86,,normal,RSSSF
+2000-0011,Al-Jazeera de Amman,Khalil Fatafta,90,,normal,RSSSF
+2000-0011,Shabab Al-Ordon,Khaled Lotfi,12,,normal,RSSSF
+2000-0012,Sahab,Mohamed Qandil,14,,normal,RSSSF
+2000-0014,Al-Hussein de Irbid,Shadi Abou-Humaid,81,,normal,RSSSF
+2000-0015,Shabab Al-Hussein,Maher Sarsour,44,,normal,RSSSF
+2000-0015,Sahab,Abdulhadi Al-Maharqa,56,,normal,RSSSF
+2000-0016,Al-Wehdat,Haytham Samerrine,62,,normal,RSSSF
+2000-0016,Al-Wehdat,Ragheb Awad,70,,normal,RSSSF
+2000-0016,Al-Wehdat,Mahmoud Shilbaya,78,,normal,RSSSF
+2000-0016,Al-Wehdat,Ra'afat Ali,84,,normal,RSSSF
+2000-0016,Al-Fuheis,Mohamed Al-Hindawi,58,,normal,RSSSF
+2000-0016,Al-Fuheis,Joseph Hatar,80,,normal,RSSSF
+2000-0017,Al-Faisaly de Amman,Sobhi Suleyman,35,,normal,RSSSF
+2000-0017,Al-Faisaly de Amman,Haytham Al-Shboul,88,,normal,RSSSF
+2000-0018,Al-Faisaly de Amman,Jeries Tadros,27,,penalti,RSSSF
+2000-0018,Al-Faisaly de Amman,Jeries Tadros,29,,normal,RSSSF
+2000-0018,Al-Faisaly de Amman,Jeries Tadros,89,,normal,RSSSF
+2000-0018,Al-Faisaly de Amman,Mohamed Mansour Al-Tawayha,45,,normal,RSSSF
+2000-0019,Al-Ahli de Amman,Mahmoud Al-Hadid,33,,normal,RSSSF
+2000-0019,Al-Ramtha,Khaled Ziabat,6,,normal,RSSSF
+2000-0019,Al-Ramtha,Rami Samara,25,,normal,RSSSF
+2000-0019,Al-Ramtha,Hossam Al-Dardour,31,,normal,RSSSF
+2000-0019,Al-Ramtha,Hossam Al-Dardour,44,,normal,RSSSF
+2000-0020,Al-Hussein de Irbid,Walid Al-Khalidi,62,,normal,RSSSF
+2000-0020,Al-Fuheis,Mohamed Al-Hindawi,20,,normal,RSSSF
+2000-0020,Al-Fuheis,Joseph Hatar,86,,penalti,RSSSF
+2000-0021,Al-Wehdat,Amer Zib,15,,normal,RSSSF
+2000-0021,Al-Wehdat,Sufian Abdullah,25,,normal,RSSSF
+2000-0021,Al-Wehdat,Awadh Ragheb,30,,normal,RSSSF
+2000-0021,Al-Wehdat,Awadh Ragheb,80,,normal,RSSSF
+2000-0021,Al-Wehdat,Awadh Ragheb,87,,normal,RSSSF
+2000-0022,Shabab Al-Ordon,Ismail Al-Awadat,36,,normal,RSSSF
+2000-0022,Shabab Al-Ordon,Ammar Al-Sharayda,41,,normal,RSSSF
+2000-0022,Shabab Al-Ordon,Eyhab Ma'ali,60,,normal,RSSSF
+2000-0022,Sahab,Mohamed Al-Ashhab,15,,normal,RSSSF
+2000-0022,Sahab,Majed Fahad,90,,normal,RSSSF
+2000-0023,Al-Jazeera de Amman,Mohannad Al-Ja'afari,45,,penalti,RSSSF
+2000-0023,Al-Ahli de Amman,Mohamed Al-Khawaja,55,,normal,RSSSF
+2000-0024,Al-Faisaly de Amman,Hassouna Al-Sheikh,33,,normal,RSSSF
+2000-0024,Al-Faisaly de Amman,Hassouna Al-Sheikh,58,,normal,RSSSF
+2000-0024,Al-Faisaly de Amman,Jeries Tadros,36,,normal,RSSSF
+2000-0024,Al-Faisaly de Amman,Jeries Tadros,76,,normal,RSSSF
+2000-0024,Al-Faisaly de Amman,Jamal Abou-Abed,70,,normal,RSSSF
+2000-0025,Al-Fuheis,Khodor Mubarak,13,,normal,RSSSF
+2000-0025,Al-Fuheis,Mouwaffaq Al-Ayyadi,50,,normal,RSSSF
+2000-0026,Al-Wehdat,Haytham Samerrine,73,,penalti,RSSSF
+2000-0026,Al-Wehdat,Hisham Abdulmonhem,74,,normal,RSSSF
+2000-0026,Al-Wehdat,Sufian Abdullah,85,,normal,RSSSF
+2000-0027,Shabab Al-Hussein,Maher Al-Sarsour,85,,normal,RSSSF
+2000-0027,Al-Hussein de Irbid,Khaled Khatatba,31,,normal,RSSSF
+2000-0027,Al-Hussein de Irbid,Abdullah Al-Shayyab,87,,normal,RSSSF
+2000-0028,Al-Faisaly de Amman,Jeries Tadros,23,,normal,RSSSF
+2000-0028,Al-Faisaly de Amman,Jeries Tadros,73,,normal,RSSSF
+2000-0028,Al-Ramtha,Adel Abou-Hadib,36,,normal,RSSSF
+2000-0029,Al-Wehdat,Ali Juma'a,33,,normal,RSSSF
+2000-0029,Al-Wehdat,Sufian Abdullah,72,,normal,RSSSF
+2000-0029,Al-Wehdat,Awad Ragheb,88,,normal,RSSSF
+2000-0030,Al-Hussein de Irbid,Khaled Khatatba,43,,normal,RSSSF
+2000-0030,Al-Hussein de Irbid,Khaled Khatatba,90,,normal,RSSSF
+2000-0031,Al-Ahli de Amman,Bassam Al-Khatib,65,,normal,RSSSF
+2000-0031,Al-Ahli de Amman,Nader Shukri,81,,normal,RSSSF
+2000-0031,Al-Ahli de Amman,Nart Yedge,88,,normal,RSSSF
+2000-0031,Al-Fuheis,Youssouf Awad,11,,normal,RSSSF
+2000-0032,Al-Jazeera de Amman,Mohamed Al-Azzazi,78,,normal,RSSSF
+2000-0033,Shabab Al-Hussein,Ghanem Hamarsha,59,,normal,RSSSF
+2000-0033,Shabab Al-Hussein,Ghanem Hamarsha,68,,penalti,RSSSF
+2000-0033,Shabab Al-Hussein,Ghanem Hamarsha,82,,penalti,RSSSF
+2000-0033,Al-Ramtha,Farid Al-Shanayna,88,,normal,RSSSF
+2000-0034,Al-Ahli de Amman,Nart Yedge,21,,normal,RSSSF
+2000-0034,Al-Ahli de Amman,Bassam Al-Khatib,45,,penalti,RSSSF
+2000-0034,Al-Ahli de Amman,Bassam Al-Khatib,56,,normal,RSSSF
+2000-0034,Al-Ahli de Amman,Moussa Shatian,62,,normal,RSSSF
+2000-0034,Shabab Al-Hussein,Maher Al-Sarsour,79,,normal,RSSSF
+2000-0034,Shabab Al-Hussein,Maher Al-Sarsour,81,,normal,RSSSF
+2000-0035,Al-Ramtha,Farid Al-Shanayna,17,,normal,RSSSF
+2000-0035,Al-Ramtha,Farid Al-Shanayna,87,,normal,RSSSF
+2000-0035,Shabab Al-Ordon,Mahmoud Abdullah,79,,normal,RSSSF
+2000-0036,Al-Jazeera de Amman,Khaled Al-Khalayla,29,,normal,RSSSF
+2000-0036,Al-Jazeera de Amman,Khaled Al-Khalayla,63,,normal,RSSSF
+2000-0037,Al-Faisaly de Amman,Mohamed Al-Tawayha,5,,normal,RSSSF
+2000-0037,Al-Faisaly de Amman,Hassouna Al-Sheikh,33,,normal,RSSSF
+2000-0037,Al-Faisaly de Amman,Jeries Tadros,35,,normal,RSSSF
+2000-0037,Al-Faisaly de Amman,Jeries Tadros,80,,normal,RSSSF
+2000-0037,Al-Faisaly de Amman,Moayyed Salim,65,,normal,RSSSF
+2000-0037,Al-Faisaly de Amman,Moayyed Salim,90,,normal,RSSSF
+2000-0038,Sahab,Majed Fahad,9,,normal,RSSSF
+2000-0038,Sahab,Mohamed Al-Ashhab,85,,normal,RSSSF
+2000-0038,Al-Ramtha,Hossam Al-Dardour,64,,normal,RSSSF
+2000-0039,Al-Faisaly de Amman,Jeries Tadros,15,,normal,RSSSF
+2000-0039,Al-Faisaly de Amman,Qossai Abou-Alyeh,17,,normal,RSSSF
+2000-0040,Al-Faisaly de Amman,Hassouna Al-Sheikh,35,,normal,RSSSF
+2000-0040,Al-Faisaly de Amman,Hassouna Al-Sheikh,65,,normal,RSSSF
+2000-0040,Al-Faisaly de Amman,Hassouna Al-Sheikh,84,,normal,RSSSF
+2000-0040,Al-Faisaly de Amman,Haytham Al-Shboul,61,,normal,RSSSF
+2000-0041,Al-Hussein de Irbid,Mohamed Malas,35,,normal,RSSSF
+2000-0041,Al-Ramtha,Rami Samara,14,,normal,RSSSF
+2000-0041,Al-Ramtha,Leith Al-Dardour,34,,normal,RSSSF
+2000-0041,Al-Ramtha,Badran Al-Shaqran,79,,normal,RSSSF
+2000-0041,Al-Ramtha,Badran Al-Shaqran,88,,penalti,RSSSF
+2000-0042,Al-Faisaly de Amman,Jeries Tadros,35,,normal,RSSSF
+2000-0042,Al-Faisaly de Amman,Jeries Tadros,76,,penalti,RSSSF
+2000-0042,Al-Faisaly de Amman,Sobhi Suleyman,78,,normal,RSSSF
+2000-0043,Al-Faisaly de Amman,Haytham Al-Shboul,77,,normal,RSSSF
+2000-0044,Al-Hussein de Irbid,Aref Hussein,20,,normal,RSSSF
+2000-0044,Al-Hussein de Irbid,Khaled Al-Khatatba,77,,normal,RSSSF
+2000-0044,Sahab,Mohamed Qandil,46,,normal,RSSSF
+2000-0044,Sahab,Mohamed Fahad,70,,normal,RSSSF
+2000-0045,Shabab Al-Hussein,Ghanem Hamarsha,7,,normal,RSSSF
+2000-0045,Shabab Al-Hussein,Ghanem Hamarsha,33,,normal,RSSSF
+2000-0045,Shabab Al-Hussein,Maher Sarsour,47,,normal,RSSSF
+2000-0045,Shabab Al-Hussein,Maher Sarsour,81,,normal,RSSSF
+2000-0045,Shabab Al-Hussein,Maher Sarsour,83,,normal,RSSSF
+2000-0046,Al-Ahli de Amman,Nart Yedge,13,,normal,RSSSF
+2000-0047,Al-Faisaly de Amman,Hassouna Al-Sheikh,17,,normal,RSSSF
+2000-0047,Al-Faisaly de Amman,Hassouna Al-Sheikh,73,,normal,RSSSF
+2000-0047,Al-Faisaly de Amman,Hassouna Al-Sheikh,74,,normal,RSSSF
+2000-0047,Al-Faisaly de Amman,Moayyed Salim,65,,normal,RSSSF
+2000-0048,Shabab Al-Hussein,Ghanem Hamarsha,49,,penalti,RSSSF
+2000-0048,Al-Jazeera de Amman,Mohannad Al-Ja'afari,77,,penalti,RSSSF
+2000-0049,Shabab Al-Ordon,Mazen Shahine,34,,normal,RSSSF
+2000-0049,Shabab Al-Ordon,Khaled Lafi,44,,normal,RSSSF
+2000-0049,Al-Fuheis,Mohamed Al-Safdawi,16,,normal,RSSSF
+2000-0049,Al-Fuheis,Ghaith Hamarsha,62,,normal,RSSSF
+2000-0050,Al-Ramtha,Badran Al-Shaqran,21,,normal,RSSSF
+2000-0050,Al-Ramtha,Badran Al-Shaqran,45,,normal,RSSSF
+2000-0050,Sahab,Majed Fahad,30,,normal,RSSSF
+2000-0051,Al-Faisaly de Amman,Hassouna Al-Sheikh,12,,normal,RSSSF
+2000-0051,Al-Faisaly de Amman,Hassouna Al-Sheikh,61,,normal,RSSSF
+2000-0051,Al-Faisaly de Amman,Moayyed Salim,38,,normal,RSSSF
+2000-0051,Al-Faisaly de Amman,Moayyed Salim,43,,normal,RSSSF
+2000-0052,Al-Jazeera de Amman,Amer Aql,18,,normal,RSSSF
+2000-0052,Al-Jazeera de Amman,Amer Aql,44,,normal,RSSSF
+2000-0052,Al-Jazeera de Amman,Mohannad Al-Ja'afari,90,,penalti,RSSSF
+2000-0052,Al-Hussein de Irbid,Khaled Al-Khatatba,4,,normal,RSSSF
+2000-0052,Al-Hussein de Irbid,Khaled Al-Khatatba,10,,normal,RSSSF
+2000-0052,Al-Hussein de Irbid,Khaled Al-Khatatba,88,,normal,RSSSF
+2000-0052,Al-Hussein de Irbid,Hussein Alawna,13,,normal,RSSSF
+2000-0053,Al-Ahli de Amman,Bassam Al-Khatib,15,,normal,RSSSF
+2000-0053,Al-Ahli de Amman,Bassam Al-Khatib,87,,normal,RSSSF
+2000-0053,Al-Ahli de Amman,Anzour Nafash,35,,normal,RSSSF
+2000-0053,Al-Ahli de Amman,Moussa Shetyan,83,,normal,RSSSF
+2000-0053,Sahab,Mohamed Awda,4,,normal,RSSSF
+2000-0053,Sahab,Mohamed Awda,55,,normal,RSSSF
+2000-0053,Sahab,Salem Fahad,33,,normal,RSSSF
+2000-0054,Shabab Al-Ordon,Mazen Shahine,29,,normal,RSSSF
+2000-0054,Shabab Al-Ordon,Mazen Shahine,47,,normal,RSSSF
+2000-0054,Shabab Al-Ordon,Issam Abou-Touq,69,,normal,RSSSF
+2000-0054,Shabab Al-Hussein,Ghanem Hamarsha,35,,normal,RSSSF
+2000-0054,Shabab Al-Hussein,Ghanem Hamarsha,37,,normal,RSSSF
+2000-0054,Shabab Al-Hussein,Ghanem Hamarsha,89,,normal,RSSSF
+2000-0054,Shabab Al-Hussein,Ghanem Hamarsha,90,,normal,RSSSF
+2000-0054,Shabab Al-Hussein,Ala'a Matalqa,40,,normal,RSSSF
+2000-0054,Shabab Al-Hussein,Khaled Nimr,49,,normal,RSSSF
+2000-0055,Shabab Al-Ordon,Ra'afat Jalal,70,,normal,RSSSF
+2000-0055,Al-Jazeera de Amman,Oussama Al-Wahsh,20,,normal,RSSSF
+2000-0056,Al-Ramtha,Badran Al-Shaqran,10,,normal,RSSSF
+2000-0056,Al-Hussein de Irbid,Mohamed Balas,90,,normal,RSSSF
+2000-0057,Al-Wehdat,Ali Juma'a,61,,normal,RSSSF
+2000-0057,Al-Wehdat,Ali Juma'a,75,,normal,RSSSF
+2000-0057,Al-Wehdat,Haytham Samerrine,71,,normal,RSSSF
+2000-0058,Al-Faisaly de Amman,Jeries Tadros,25,,normal,RSSSF
+2000-0058,Al-Faisaly de Amman,Jeries Tadros,45,,normal,RSSSF
+2000-0058,Al-Faisaly de Amman,Jeries Tadros,47,,normal,RSSSF
+2000-0058,Al-Faisaly de Amman,Jeries Tadros,52,,penalti,RSSSF
+2000-0058,Al-Faisaly de Amman,Jeries Tadros,88,,normal,RSSSF
+2000-0058,Al-Faisaly de Amman,Moayyed Salim,40,,normal,RSSSF
+2000-0058,Al-Faisaly de Amman,Hatem Aql,86,,normal,RSSSF
+2000-0059,Sahab,Majed Fahad,43,,normal,RSSSF
+2000-0059,Al-Fuheis,Ghaith Hamarsha,57,,normal,RSSSF
+2000-0059,Al-Fuheis,Zayed Al-Majali,89,,normal,RSSSF
+2000-0060,Al-Wehdat,Haytham Samerrine,7,,normal,RSSSF
+2000-0060,Al-Wehdat,Awadh Ragheb,30,,normal,RSSSF
+2000-0060,Al-Wehdat,Sufian Abdullah,43,,normal,RSSSF
+2000-0060,Al-Wehdat,Ra'afat Ali,76,,normal,RSSSF
+2000-0061,Al-Faisaly de Amman,Hassouna Al-Sheikh,75,,normal,RSSSF
+2000-0061,Al-Faisaly de Amman,Mohannad Mahadin,90,2,normal,RSSSF
+2000-0061,Shabab Al-Ordon,Issam Abou-Toq,83,,normal,RSSSF
+2000-0062,Al-Fuheis,Joseph Hatar,46,,normal,RSSSF
+2000-0062,Al-Wehdat,Sufian Abdullah,10,,normal,RSSSF
+2000-0062,Al-Wehdat,Sufian Abdullah,37,,normal,RSSSF
+2000-0062,Al-Wehdat,Adnan Al-Tawil,76,,normal,RSSSF
+2000-0062,Al-Wehdat,Ragheb Awadh,90,1,normal,RSSSF
+2000-0063,Shabab Al-Hussein,Amjad Al-Shaybi,35,,normal,RSSSF
+2000-0063,Shabab Al-Hussein,Amjad Al-Shaybi,69,,normal,RSSSF
+2000-0063,Shabab Al-Hussein,Maher Sarsour,79,,normal,RSSSF
+2000-0064,Al-Jazeera de Amman,Ja'afar Amran,45,,normal,RSSSF
+2000-0064,Al-Ramtha,Hossam Al-Dardour,51,,normal,RSSSF
+2000-0064,Al-Ramtha,Badran Al-Shaqran,71,,normal,RSSSF
+2000-0065,Al-Ahli de Amman,Mahmoud Al-Hadid,45,,normal,RSSSF
+2000-0066,Al-Faisaly de Amman,Moayyed Salim,33,,normal,RSSSF
+2000-0067,Al-Wehdat,Awadh Ragheb,7,,normal,RSSSF
+2000-0067,Al-Wehdat,Ra'afat Ali,20,,normal,RSSSF
+2000-0067,Al-Wehdat,Sufian Abdullah,55,,normal,RSSSF
+2000-0067,Al-Wehdat,Sufian Abdullah,79,,normal,RSSSF
+2000-0068,Al-Ahli de Amman,Mahmoud Al-Hadid,11,,normal,RSSSF
+2000-0069,Sahab,Majed Fahad,3,,normal,RSSSF
+2000-0069,Shabab Al-Ordon,Khaled Lafi,37,,normal,RSSSF
+2000-0070,Al-Fuheis,Joseph Hatar,15,,penalti,RSSSF
+2000-0070,Al-Hussein de Irbid,Walid Al-Khalidi,54,,normal,RSSSF
+2000-0070,Al-Hussein de Irbid,Aref Hussein,78,,normal,RSSSF
+2000-0070,Al-Hussein de Irbid,Husein Alawna,90,,normal,RSSSF
+2000-0071,Al-Faisaly de Amman,Jeries Tadros,11,,normal,RSSSF
+2000-0071,Al-Faisaly de Amman,Jeries Tadros,22,,normal,RSSSF
+2000-0072,Al-Ahli de Amman,Anzour Nafash,40,,normal,RSSSF
+2000-0073,Al-Faisaly de Amman,Hatem Aqel,8,,normal,RSSSF
+2000-0073,Al-Faisaly de Amman,Jeries Tadros,53,,normal,RSSSF
+2000-0074,Al-Wehdat,Mahmoud Shilbaya,15,,normal,RSSSF
+2000-0074,Al-Wehdat,Mahmoud Shilbaya,40,,normal,RSSSF
+2000-0074,Al-Wehdat,Mahmoud Shilbaya,50,,normal,RSSSF
+2000-0074,Al-Wehdat,Haytham Samerrine,37,,penalti,RSSSF
+2000-0074,Al-Wehdat,Ali Juma'a,44,,normal,RSSSF
+2000-0074,Al-Wehdat,Ismail Al-Awadat,57,,contra,RSSSF
+2000-0075,Al-Fuheis,Mohamed Al-Hindawi,71,,normal,RSSSF
+2000-0075,Al-Ramtha,Badran Al-Shaqran,41,,penalti,RSSSF
+2000-0075,Al-Ramtha,Badran Al-Shaqran,59,,normal,RSSSF
+2000-0075,Al-Ramtha,Adel Abou-Hadib,87,,normal,RSSSF
+2000-0076,Al-Hussein de Irbid,Khaled Al-Khatatba,73,,normal,RSSSF
+2000-0077,Sahab,Mohamed Al-Ashhab,63,,penalti,RSSSF
+2000-0077,Sahab,Mohamed Awda,90,,normal,RSSSF
+2000-0077,Al-Jazeera de Amman,Mohannad Al-Ja'afari,42,,normal,RSSSF
+2000-0077,Al-Jazeera de Amman,Mohannad Al-Ja'afari,69,,normal,RSSSF
+2000-0079,Al-Fuheis,Joseph Heter,52,,penalti,RSSSF
+2000-0079,Al-Ahli de Amman,Mahmoud Al-Hadid,35,,normal,RSSSF
+2000-0079,Al-Ahli de Amman,Mahmoud Al-Hadid,57,,normal,RSSSF
+2000-0079,Al-Ahli de Amman,Nart Yedge,60,,normal,RSSSF
+2000-0080,Shabab Al-Ordon,Ismail Awadat,14,,normal,RSSSF
+2000-0080,Shabab Al-Ordon,Issam Abou-Touq,90,,normal,RSSSF
+2000-0080,Al-Hussein de Irbid,Khaled Khatatba,9,,normal,RSSSF
+2000-0081,Al-Ramtha,Badran Al-Shaqran,37,,normal,RSSSF
+2000-0081,Al-Ramtha,Farid Al-Shanayna,87,,normal,RSSSF
+2000-0081,Shabab Al-Hussein,Maher Sarsour,33,,normal,RSSSF
+2000-0081,Shabab Al-Hussein,Ghanem Hamarsha,43,,normal,RSSSF
+2000-0081,Shabab Al-Hussein,Khaled Al-Nimr,45,,normal,RSSSF
+2000-0082,Sahab,Majed Qandil,83,,normal,RSSSF
+2000-0082,Al-Wehdat,Mahmoud Shilbaya,22,,normal,RSSSF
+2000-0082,Al-Wehdat,Haytham Samerrine,37,,penalti,RSSSF
+2000-0083,Al-Wehdat,Ghayyath Al-Tamimi,10,,normal,RSSSF
+2000-0083,Al-Wehdat,Sufian Abdullah,16,,normal,RSSSF
+2000-0083,Al-Wehdat,Mahmoud Shilbaya,72,,normal,RSSSF
+2000-0083,Al-Wehdat,Ali Juma'a,90,,penalti,RSSSF
+2000-0083,Sahab,Anas Sabrah,90,,normal,RSSSF
+2000-0084,Al-Fuheis,Nasser Toufiq,35,,normal,RSSSF
+2000-0085,Al-Hussein de Irbid,Khaled Al-Khatatba,71,,normal,RSSSF
+2000-0085,Al-Faisaly de Amman,Jeries Tadros,8,,normal,RSSSF
+2000-0085,Al-Faisaly de Amman,Jeries Tadros,25,,normal,RSSSF
+2000-0085,Al-Faisaly de Amman,Jeries Tadros,84,,normal,RSSSF
+2000-0085,Al-Faisaly de Amman,Haytham Al-Shboul,36,,normal,RSSSF
+2000-0086,Al-Ramtha,Leith Al-Dardour,71,,normal,RSSSF
+2000-0086,Al-Ramtha,Hussein Al-Shanayna,89,,normal,RSSSF
+2000-0087,Al-Ahli de Amman,Mahmoud Al-Hadid,18,,normal,RSSSF
+2000-0087,Al-Ahli de Amman,Mahmoud Al-Hadid,25,,normal,RSSSF
+2000-0087,Al-Ahli de Amman,Mohamed Badawi,82,,normal,RSSSF
+2000-0088,Al-Wehdat,Sufian Abdullah,14,,normal,RSSSF
+2000-0088,Al-Wehdat,Sufian Abdullah,33,,normal,RSSSF
+2000-0088,Al-Jazeera de Amman,Mohannad Al-Ja'afari,38,,normal,RSSSF
+2000-0088,Al-Jazeera de Amman,Khaled Al-Khalayla,67,,normal,RSSSF
+2000-0088,Al-Jazeera de Amman,Khaled Al-Khalayla,88,,normal,RSSSF
+2000-0089,Al-Wehdat,Hisham Abdulmonhem,14,,normal,RSSSF
+2000-0089,Al-Wehdat,Hisham Abdulmonhem,35,,normal,RSSSF
+2000-0089,Al-Wehdat,Ali Juma'a,72,,normal,RSSSF
+2000-0089,Al-Wehdat,Awadh Ragheb,83,,normal,RSSSF
+2000-0089,Al-Hussein de Irbid,Abdullah Shayyab,52,,normal,RSSSF
+2000-0089,Al-Hussein de Irbid,Khaled Khatatba,90,,normal,RSSSF
+2001-0001,Shabab Al-Ordon,Oussama Al-Wahsh,9,,normal,RSSSF
+2001-0001,Shabab Al-Ordon,Ammar Al-Sharayda,68,,normal,RSSSF
+2001-0001,Shabab Al-Hussein,Khaled Nimr,59,,normal,RSSSF
+2001-0002,Al-Hussein de Irbid,Shadi Al-Sharman,20,,normal,RSSSF
+2001-0002,Al-Hussein de Irbid,Shadi Al-Sharman,55,,normal,RSSSF
+2001-0002,Al-Hussein de Irbid,Anas Al-Zaboun,90,,normal,RSSSF
+2001-0002,Al-Ahli de Amman,Bassam Al-Khatib,37,,normal,RSSSF
+2001-0003,Al-Wehdat,Morad Awayna,23,,normal,RSSSF
+2001-0003,Al-Wehdat,Sufian Abdullah,27,,normal,RSSSF
+2001-0003,Al-Wehdat,Sufian Abdullah,50,,normal,RSSSF
+2001-0003,Al-Wehdat,Ashraf Shatat,39,,normal,RSSSF
+2001-0003,Al-Wehdat,Amer Zeeb,46,,normal,RSSSF
+2001-0003,Kfarsoum,Abdulsalam Obaidat,15,,normal,RSSSF
+2001-0004,Al-Faisaly de Amman,Jeries Tadros,16,,normal,RSSSF
+2001-0004,Al-Faisaly de Amman,Jeries Tadros,41,,normal,RSSSF
+2001-0004,Al-Faisaly de Amman,Jeries Tadros,83,,normal,RSSSF
+2001-0004,Al-Faisaly de Amman,Mohamed Al-Tawayha,78,,normal,RSSSF
+2001-0004,Al-Faisaly de Amman,Hatem Aql,90,3,normal,RSSSF
+2001-0005,Al-Ramtha,Badran Al-Shaqran,46,,normal,RSSSF
+2001-0005,Al-Ramtha,Farid Al-Shanayna,83,,normal,RSSSF
+2001-0005,Al-Baqa'a,Riyadh Al-Daqs,77,,normal,RSSSF
+2001-0006,Al-Wehdat,Sufian Abdullah,90,,normal,RSSSF
+2001-0007,Al-Ramtha,Badran Al-Shaqran,34,,normal,RSSSF
+2001-0007,Al-Ramtha,Badran Al-Shaqran,75,,normal,RSSSF
+2001-0007,Al-Ramtha,Khaled Qowayder,75,,normal,RSSSF
+2001-0007,Al-Ramtha,Ahmed Samara,83,,normal,RSSSF
+2001-0007,Al-Ramtha,Farid Al-Shanayna,90,2,normal,RSSSF
+2001-0008,Al-Hussein de Irbid,Ahmed Al-Eissawi,7,,normal,RSSSF
+2001-0008,Al-Hussein de Irbid,Abdullah Al-Shayyab,75,,normal,RSSSF
+2001-0009,Shabab Al-Hussein,Ja'afar Amran,52,,normal,RSSSF
+2001-0010,Al-Jazeera de Amman,Amer Aql,64,,normal,RSSSF
+2001-0010,Al-Jazeera de Amman,Ra'afat Jalal,75,,normal,RSSSF
+2001-0011,Al-Ramtha,Khaled Qowayder,32,,normal,RSSSF
+2001-0011,Al-Ramtha,Hisham Makhadmeh,48,,normal,RSSSF
+2001-0011,Al-Ramtha,Rami Samara,82,,normal,RSSSF
+2001-0012,Shabab Al-Ordon,Oussama Al-Wahsh,52,,normal,RSSSF
+2001-0012,Al-Jazeera de Amman,Mohannad Al-Ja'afari,66,,normal,RSSSF
+2001-0012,Al-Jazeera de Amman,Imad Hamdi,90,1,normal,RSSSF
+2001-0013,Al-Faisaly de Amman,Khaled Al-Khatib,55,,contra,RSSSF
+2001-0013,Al-Faisaly de Amman,Mouayyed Salim,75,,normal,RSSSF
+2001-0014,Al-Ahli de Amman,Ali Al-Zo'obi,40,,normal,RSSSF
+2001-0014,Al-Ahli de Amman,Ali Al-Zo'obi,60,,normal,RSSSF
+2001-0014,Al-Ahli de Amman,Nart Yedge,50,,normal,RSSSF
+2001-0014,Kfarsoum,Shaman Obaidat,82,,normal,RSSSF
+2001-0015,Al-Baqa'a,Jamal Al-Wahidi,38,,normal,RSSSF
+2001-0015,Al-Baqa'a,Jamal Al-Wahidi,47,,normal,RSSSF
+2001-0015,Al-Baqa'a,Moayyed Abou-Kishk,90,4,normal,RSSSF
+2001-0015,Al-Wehdat,Ra'afat Ali,75,,normal,RSSSF
+2001-0016,Al-Wehdat,Fadi Lafi,77,,normal,RSSSF
+2001-0016,Al-Wehdat,Amer Deeb,90,,normal,RSSSF
+2001-0016,Al-Ramtha,Badran Al-Shaqran,31,,normal,RSSSF
+2001-0017,Al-Hussein de Irbid,Hussein Alawneh,75,,normal,RSSSF
+2001-0017,Al-Hussein de Irbid,Abdullah Al-Shayyab,90,2,normal,RSSSF
+2001-0017,Shabab Al-Ordon,Mazen Shahine,18,,normal,RSSSF
+2001-0018,Al-Jazeera de Amman,Khaled Al-Khalayleh,24,,normal,RSSSF
+2001-0018,Shabab Al-Hussein,Ghanem Hamarsha,31,,normal,RSSSF
+2001-0019,Al-Faisaly de Amman,Hatem Aql,59,,normal,RSSSF
+2001-0019,Al-Faisaly de Amman,Haytham Al-Shboul,74,,normal,RSSSF
+2001-0019,Kfarsoum,Bakr Al-Sabouini,84,,normal,RSSSF
+2001-0020,Al-Ahli de Amman,Mohamed Al-Khawaja,22,,normal,RSSSF
+2001-0020,Al-Ahli de Amman,Nart Yedge,60,,normal,RSSSF
+2001-0021,Al-Faisaly de Amman,Nader Jokhdar,36,,normal,RSSSF
+2001-0021,Al-Faisaly de Amman,Nader Jokhdar,42,,normal,RSSSF
+2001-0021,Al-Ahli de Amman,Ali Al-Zo'obi,46,,normal,RSSSF
+2001-0022,Al-Baqa'a,Jamal Al-Wahidi,19,,normal,RSSSF
+2001-0022,Al-Baqa'a,Jamal Al-Wahidi,27,,normal,RSSSF
+2001-0022,Al-Baqa'a,Jamal Al-Wahidi,45,,normal,RSSSF
+2001-0022,Al-Baqa'a,Mustapha Shahda,71,,normal,RSSSF
+2001-0022,Al-Hussein de Irbid,Abdullah Al-Shayyab,64,,normal,RSSSF
+2001-0022,Al-Hussein de Irbid,Imad Abdullah,78,,normal,RSSSF
+2001-0023,Al-Wehdat,Fadi Shahine,51,,normal,RSSSF
+2001-0023,Al-Wehdat,Ihab Ma'ali,53,,normal,RSSSF
+2001-0023,Al-Wehdat,Ra'afat Ali,60,,normal,RSSSF
+2001-0025,Shabab Al-Hussein,Ghanem Hamarsha,82,,normal,RSSSF
+2001-0026,Al-Ahli de Amman,Mohamed Al-Khawaja,60,,normal,RSSSF
+2001-0027,Al-Ramtha,Farid Al-Shanayna,14,,normal,RSSSF
+2001-0027,Al-Ramtha,Badran Al-Shaqran,37,,normal,RSSSF
+2001-0027,Al-Ramtha,Morad Al-Hourani,77,,normal,RSSSF
+2001-0027,Al-Hussein de Irbid,Anas Al-Zaboun,16,,normal,RSSSF
+2001-0027,Al-Hussein de Irbid,Anas Al-Zaboun,22,,normal,RSSSF
+2001-0028,Kfarsoum,Shaman Obaidat,34,,normal,RSSSF
+2001-0028,Kfarsoum,Mouwaffaq Abou-Hadib,88,,normal,RSSSF
+2001-0028,Al-Baqa'a,Jamal Al-Wahidi,90,4,normal,RSSSF
+2001-0029,Al-Faisaly de Amman,Mohamed Al-Tawayha,13,,normal,RSSSF
+2001-0029,Al-Faisaly de Amman,Mohamed Al-Tawayha,50,,normal,RSSSF
+2001-0029,Shabab Al-Hussein,Maher Sarsour,10,,normal,RSSSF
+2001-0030,Al-Wehdat,Mahmoud Shilbaya,2,,normal,RSSSF
+2001-0030,Al-Wehdat,Mahmoud Shilbaya,13,,normal,RSSSF
+2001-0030,Al-Wehdat,Fadi Lafi,22,,normal,RSSSF
+2001-0030,Al-Wehdat,Fadi Lafi,72,,normal,RSSSF
+2001-0030,Al-Wehdat,Mounir Abou-Hantash,83,,normal,RSSSF
+2001-0032,Al-Hussein de Irbid,Hussein Alawneh,83,,normal,RSSSF
+2001-0032,Al-Hussein de Irbid,Hussein Alawneh,90,,normal,RSSSF
+2001-0032,Al-Jazeera de Amman,Mohannad Al-Ja'afari,43,,normal,RSSSF
+2001-0033,Shabab Al-Ordon,Oussama Al-Sarhan,7,,normal,RSSSF
+2001-0033,Shabab Al-Ordon,Oussama Al-Sarhan,11,,normal,RSSSF
+2001-0033,Shabab Al-Ordon,Oussama Al-Wahsh,84,,normal,RSSSF
+2001-0033,Kfarsoum,Ibrahim Obaidat,38,,penalti,RSSSF
+2001-0034,Al-Ahli de Amman,Maahmoud Al-Hadid,16,,normal,RSSSF
+2001-0034,Al-Ramtha,Eissa Azaiza,43,,normal,RSSSF
+2001-0034,Al-Ramtha,Eissa Azaiza,59,,normal,RSSSF
+2001-0035,Al-Faisaly de Amman,Nader Jokhdar,63,,normal,RSSSF
+2001-0036,Al-Wehdat,Fadi Lafi,5,,normal,RSSSF
+2001-0036,Al-Wehdat,Ali Juma'a,60,,normal,RSSSF
+2001-0036,Al-Wehdat,Ali Juma'a,88,,normal,RSSSF
+2001-0036,Al-Wehdat,Ra'afat Ali,75,,normal,RSSSF
+2001-0037,Al-Ramtha,Ahmed Al-Dawood,22,,normal,RSSSF
+2001-0037,Al-Ramtha,Farid Al-Shanayna,80,,normal,RSSSF
+2001-0037,Kfarsoum,Shaman Obaidat,20,,normal,RSSSF
+2001-0037,Kfarsoum,Shaman Obaidat,60,,normal,RSSSF
+2001-0038,Shabab Al-Hussein,Ala'a Matawqa,17,,normal,RSSSF
+2001-0038,Al-Baqa'a,Riyadh Al-Daqs,63,,normal,RSSSF
+2001-0039,Al-Faisaly de Amman,Rateb Al-Awadat,75,,normal,RSSSF
+2001-0039,Al-Faisaly de Amman,Mohamed Mansour Al-Tawayha,76,,normal,RSSSF
+2001-0041,Al-Faisaly de Amman,Mouayyed Salim,51,,normal,RSSSF
+2001-0041,Al-Faisaly de Amman,Nader Jokhdar,60,,normal,RSSSF
+2001-0041,Al-Faisaly de Amman,Nader Jokhdar,65,,normal,RSSSF
+2001-0041,Al-Ramtha,Farid Al-Shanayna,37,,normal,RSSSF
+2001-0042,Al-Hussein de Irbid,Shadi Al-Sharman,57,,normal,RSSSF
+2001-0042,Al-Hussein de Irbid,Mohamed Showayter,65,,normal,RSSSF
+2001-0043,Al-Baqa'a,Mustapha Shahda,27,,normal,RSSSF
+2001-0043,Al-Baqa'a,Mohamed Jamal,47,,normal,RSSSF
+2001-0044,Kfarsoum,Shaman Obaidat,34,,normal,RSSSF
+2001-0044,Kfarsoum,Shaman Obaidat,75,,normal,RSSSF
+2001-0044,Kfarsoum,Mowaffaq Abou-Hadib,55,,normal,RSSSF
+2001-0044,Al-Jazeera de Amman,Ra'afat Jalal,27,,normal,RSSSF
+2001-0045,Al-Wehdat,Ra'afat Ali,23,,normal,RSSSF
+2001-0045,Al-Wehdat,Ali Juma'a,28,,normal,RSSSF
+2001-0045,Al-Wehdat,Fadi Lafi,37,,normal,RSSSF
+2001-0045,Al-Wehdat,Mahmoud Shilbaya,46,,normal,RSSSF
+2001-0046,Al-Faisaly de Amman,Mouayyed Salim,15,,normal,RSSSF
+2001-0047,Shabab Al-Hussein,Ala'a Maatalqa,69,,normal,RSSSF
+2001-0047,Shabab Al-Ordon,Mazeh Shahine,36,,normal,RSSSF
+2001-0048,Kfarsoum,Ibrahim Obaidat,23,,normal,RSSSF
+2001-0048,Al-Wehdat,Mahmoud Shilbaya,15,,normal,RSSSF
+2001-0048,Al-Wehdat,Yanal Abaza,27,,normal,RSSSF
+2001-0048,Al-Wehdat,Amer Zeeb,89,,normal,RSSSF
+2001-0049,Al-Baqa'a,Bashar Srour,12,,normal,RSSSF
+2001-0049,Al-Baqa'a,Mohamed Al-Zamel,48,,normal,RSSSF
+2001-0049,Al-Baqa'a,Riyadh Al-Daqs,84,,normal,RSSSF
+2001-0049,Al-Baqa'a,Mustapha Shahda,87,,normal,RSSSF
+2001-0049,Al-Ramtha,Farid Al-Shanayna,61,,normal,RSSSF
+2001-0049,Al-Ramtha,Hossam Al-Dardour,65,,normal,RSSSF
+2001-0049,Al-Ramtha,Hossam Al-Dardour,75,,normal,RSSSF
+2001-0050,Al-Ahli de Amman,Ali Al-Zo'obi,56,,normal,RSSSF
+2001-0050,Al-Ahli de Amman,Hatem Hani,63,,contra,RSSSF
+2001-0050,Al-Hussein de Irbid,Abdullah Al-Shayyab,39,,normal,RSSSF
+2001-0050,Al-Hussein de Irbid,Anas Al-Zaboun,67,,normal,RSSSF
+2001-0051,Al-Hussein de Irbid,Anas Al-Zaboun,66,,normal,RSSSF
+2001-0051,Kfarsoum,Shaman Obaidat,52,,normal,RSSSF
+2001-0052,Shabab Al-Hussein,Ra'afat Hammad,13,,normal,RSSSF
+2001-0052,Shabab Al-Hussein,Ala'a Jaber,74,,normal,RSSSF
+2001-0053,Al-Baqa'a,Shatrat Al-Shatrat,41,,normal,RSSSF
+2001-0053,Al-Jazeera de Amman,Ra'afat Jalal,36,,normal,RSSSF
+2001-0054,Shabab Al-Ordon,Dayan Saleh,40,,normal,RSSSF
+2001-0054,Shabab Al-Ordon,Ammar Sharida,43,,normal,RSSSF
+2001-0054,Al-Ramtha,Badran Al-Shaqran,56,,normal,RSSSF
+2001-0054,Al-Ramtha,Eissa Azayza,90,,normal,RSSSF
+2001-0055,Al-Faisaly de Amman,Mohamed Al-Tawaba'a,14,,normal,RSSSF
+2001-0055,Al-Faisaly de Amman,Nader Jokhdar,65,,normal,RSSSF
+2001-0056,Al-Ramtha,Badran Al-Shaqran,5,,normal,RSSSF
+2001-0056,Al-Ramtha,Eissa Azayza,85,,normal,RSSSF
+2001-0056,Shabab Al-Hussein,Raed Asfour,42,,normal,RSSSF
+2001-0056,Shabab Al-Hussein,Ghanem Hamarsha,49,,normal,RSSSF
+2001-0056,Shabab Al-Hussein,Ala'a Mmatalqa,90,,normal,RSSSF
+2001-0057,Al-Jazeera de Amman,Nidal Toufiq,42,,normal,RSSSF
+2001-0057,Al-Jazeera de Amman,Khaldoun Fahad,76,,normal,RSSSF
+2001-0057,Al-Jazeera de Amman,Mohannad Al-Ja'afari,89,,normal,RSSSF
+2001-0057,Al-Jazeera de Amman,Amer Aql,90,,normal,RSSSF
+2001-0058,Al-Wehdat,Sufian Abdullah,47,,normal,RSSSF
+2001-0058,Al-Wehdat,Fadi Lafi,90,,normal,RSSSF
+2001-0059,Al-Ahli de Amman,Anzour Nafash,17,,normal,RSSSF
+2001-0060,Al-Faisaly de Amman,Nader Jokhdar,90,,normal,RSSSF
+2001-0061,Al-Ramtha,Rami Samara,28,,normal,RSSSF
+2001-0062,Al-Hussein de Irbid,Walid Al-Khalidi,16,,normal,RSSSF
+2001-0062,Al-Hussein de Irbid,Shadi Al-Sharman,65,,normal,RSSSF
+2001-0062,Al-Baqa'a,Mouayyed Abou-Kishk,60,,normal,RSSSF
+2001-0063,Shabab Al-Ordon,Issam Abou-Touq,23,,penalti,RSSSF
+2001-0063,Al-Wehdat,Abdullah Abou Zama'a,27,,penalti,RSSSF
+2001-0063,Al-Wehdat,Mahmoud Shilbaya,57,,normal,RSSSF
+2001-0064,Kfarsoum,Shaman Obaidat,42,,normal,RSSSF
+2001-0064,Shabab Al-Hussein,Maher Sarsour,40,,normal,RSSSF
+2001-0064,Shabab Al-Hussein,Maher Sarsour,44,,normal,RSSSF
+2001-0064,Shabab Al-Hussein,Maher Sarsour,78,,normal,RSSSF
+2001-0064,Shabab Al-Hussein,Ghanem Hamarsha,54,,normal,RSSSF
+2001-0064,Shabab Al-Hussein,Ghanem Hamarsha,90,,normal,RSSSF
+2001-0064,Shabab Al-Hussein,Khaled Al-Nimr,72,,normal,RSSSF
+2001-0064,Shabab Al-Hussein,Khaled Al-Nimr,83,,normal,RSSSF
+2001-0065,Al-Faisaly de Amman,Khaled Saad,44,,normal,RSSSF
+2001-0065,Al-Faisaly de Amman,Nader Jokhdar,90,,normal,RSSSF
+2001-0066,Shabab Al-Ordon,Issam Abou-Touq,20,,normal,RSSSF
+2001-0066,Shabab Al-Ordon,Issam Abou-Touq,73,,normal,RSSSF
+2001-0066,Shabab Al-Ordon,Ammar Al-Sharayda,62,,normal,RSSSF
+2001-0066,Al-Hussein de Irbid,Shadi Al-Sharman,70,,normal,RSSSF
+2001-0066,Al-Hussein de Irbid,Hussein Alawneh,85,,normal,RSSSF
+2001-0066,Al-Hussein de Irbid,Abdullah Al-Shayyab,90,,normal,RSSSF
+2001-0067,Al-Baqa'a,Riyadh Al-Daqs,88,,normal,RSSSF
+2001-0068,Shabab Al-Hussein,Khaled Al-Nimr,43,,normal,RSSSF
+2001-0068,Al-Jazeera de Amman,Abdulmalek Suwaylem,17,,normal,RSSSF
+2001-0069,Al-Faisaly de Amman,Mouayyed Salim,46,,penalti,RSSSF
+2001-0070,Al-Ramtha,Badran Al-Shaqran,71,,normal,RSSSF
+2001-0070,Al-Wehdat,Fadi Lafi,13,,normal,RSSSF
+2001-0070,Al-Wehdat,Fadi Lafi,90,,normal,RSSSF
+2001-0070,Al-Wehdat,Mahmoud Shilbaya,72,,normal,RSSSF
+2001-0071,Al-Wehdat,Fadi Lafi,26,,normal,RSSSF
+2001-0071,Al-Wehdat,Fadi Lafi,29,,normal,RSSSF
+2001-0071,Al-Wehdat,Fadi Lafi,45,,normal,RSSSF
+2001-0071,Al-Wehdat,Fadi Lafi,86,,normal,RSSSF
+2001-0071,Al-Wehdat,Ali Juma'a,44,,normal,RSSSF
+2001-0071,Al-Wehdat,Mahmoud Shilbaya,83,,normal,RSSSF
+2001-0071,Al-Wehdat,Mahmoud Shilbaya,85,,normal,RSSSF
+2001-0071,Al-Jazeera de Amman,Khaldoun Fahad,65,,normal,RSSSF
+2001-0072,Al-Hussein de Irbid,Ekrami Metwalli,62,,normal,RSSSF
+2001-0073,Shabab Al-Ordon,Majdi Samara,90,,normal,RSSSF
+2001-0073,Al-Ahli de Amman,Haytham Al-Basha,71,,normal,RSSSF
+2001-0074,Shabab Al-Hussein,Maher Sarsour,24,,normal,RSSSF
+2001-0074,Al-Faisaly de Amman,Mohamed Al-Tawayha,3,,normal,RSSSF
+2001-0074,Al-Faisaly de Amman,Mohamed Al-Tawayha,86,,normal,RSSSF
+2001-0074,Al-Faisaly de Amman,Hassouna Al-Sheikh,64,,normal,RSSSF
+2001-0075,Al-Baqa'a,Mustapha Shahda,39,,normal,RSSSF
+2001-0075,Al-Baqa'a,Bashar Srour,44,,normal,RSSSF
+2001-0075,Al-Baqa'a,Riyadh Al-Daqs,63,,normal,RSSSF
+2001-0075,Kfarsoum,Abdulsalam Obaidat,34,,normal,RSSSF
+2001-0075,Kfarsoum,Mohamed Aloush,89,,normal,RSSSF
+2001-0076,Shabab Al-Hussein,Ali Asfour,45,,normal,RSSSF
+2001-0076,Al-Wehdat,Ra'afat Ali,50,,normal,RSSSF
+2001-0076,Al-Wehdat,Mahmoud Shilbaya,57,,normal,RSSSF
+2001-0077,Al-Hussein de Irbid,Shadi Al-Sharman,6,,normal,RSSSF
+2001-0077,Al-Hussein de Irbid,Anas Al-Zaboun,68,,normal,RSSSF
+2001-0078,Kfarsoum,Bakr Abwini,4,,normal,RSSSF
+2001-0078,Kfarsoum,Bakr Abwini,88,,normal,RSSSF
+2001-0078,Kfarsoum,Bakr Abwini,89,,normal,RSSSF
+2001-0078,Kfarsoum,Shaman Obaidat,56,,normal,RSSSF
+2001-0078,Shabab Al-Ordon,Ibrahim Obaidat,26,,contra,RSSSF
+2001-0079,Al-Ramtha,Eissa Azaiza,38,,normal,RSSSF
+2001-0079,Al-Ahli de Amman,Nart Yedge,10,,normal,RSSSF
+2001-0080,Al-Baqa'a,Shatrat Al-Shatrat,6,,normal,RSSSF
+2001-0080,Shabab Al-Hussein,Ghanem Hamarsha,36,,normal,RSSSF
+2001-0081,Al-Faisaly de Amman,Nader Jokhdar,90,,normal,RSSSF
+2001-0081,Al-Faisaly de Amman,Hassouna Al-Sheikh,90,5,normal,RSSSF
+2001-0082,Kfarsoum,Shaman Obaidat,12,,normal,RSSSF
+2001-0082,Kfarsoum,Bakr Abwini,45,,normal,RSSSF
+2001-0082,Al-Ramtha,Rami Samara,44,,normal,RSSSF
+2001-0082,Al-Ramtha,Rami Samara,88,,normal,RSSSF
+2001-0082,Al-Ramtha,Hussein Al-Shanayna,86,,normal,RSSSF
+2001-0084,Al-Hussein de Irbid,Shadi Al-Sharman,38,,normal,RSSSF
+2001-0084,Al-Hussein de Irbid,Hussein Alawneh,60,,normal,RSSSF
+2001-0084,Al-Wehdat,Ra'afat Ali,40,,normal,RSSSF
+2001-0084,Al-Wehdat,Sufian Abdullah,43,,normal,RSSSF
+2001-0086,Shabab Al-Hussein,Issam Abou-Hilala,28,,normal,RSSSF
+2001-0086,Al-Hussein de Irbid,Hussein Alawneh,18,,normal,RSSSF
+2001-0086,Al-Hussein de Irbid,Shadi Al-Sharman,56,,normal,RSSSF
+2001-0087,Al-Faisaly de Amman,Haytham Al-Shboul,20,,normal,RSSSF
+2001-0088,Al-Ahli de Amman,Nart Yedge,24,,normal,RSSSF
+2001-0088,Al-Ahli de Amman,Ra'afat Al-Fahoum,27,,normal,RSSSF
+2001-0088,Al-Wehdat,Fadi Lafi,3,,normal,RSSSF
+2001-0088,Al-Wehdat,Fadi Lafi,52,,normal,RSSSF
+2001-0088,Al-Wehdat,Fadi Lafi,73,,penalti,RSSSF
+2001-0088,Al-Wehdat,Fadi Lafi,78,,normal,RSSSF
+2001-0088,Al-Wehdat,Abdullah Abou-Zama'a,4,,normal,RSSSF
+2001-0089,Al-Baqa'a,Mouayyed Abou-Khasham,89,,normal,RSSSF
+200203-0001,Al-Wehdat,Sufyan Abdulla,60,,normal,RSSSF
+200203-0002,Al-Baqa'a,Mahmood Mohammed,65,,normal,RSSSF
+200203-0003,Al-Ahli de Amman,Mahmood Al-Hadeed,29,,normal,RSSSF
+200203-0003,Al-Ahli de Amman,Bassam Al-Khatib,14,,normal,RSSSF
+200203-0003,Al-Ahli de Amman,Bassam Al-Khatib,73,,normal,RSSSF
+200203-0003,Shabab Al-Hussein,Maher Sarsoor,4,,normal,RSSSF
+200203-0004,Al-Faisaly de Amman,Khaled Saad,23,,normal,RSSSF
+200203-0004,Al-Faisaly de Amman,Khaled Saad,75,,normal,RSSSF
+200203-0004,Al-Faisaly de Amman,Mohammed Al-Tawayha,60,,normal,RSSSF
+200203-0004,Al-Faisaly de Amman,Samaan Halsa,89,,normal,RSSSF
+200203-0004,Al-Jazeera de Amman,Khaldoon Fahad,28,,normal,RSSSF
+200203-0005,Al-Ramtha,Khaled Quwaider,61,,normal,RSSSF
+200203-0006,Shabab Al-Hussein,Maher Sarsoor,17,,normal,RSSSF
+200203-0006,Shabab Al-Hussein,Jasem Shandi,39,,normal,RSSSF
+200203-0006,Al-Ramtha,Badran Al-Shaqran,57,,normal,RSSSF
+200203-0006,Al-Ramtha,Muayad Joda,88,,normal,RSSSF
+200203-0007,Al-Arabi de Irbid,Mohammed Al-Alawna,45,,normal,RSSSF
+200203-0007,Al-Arabi de Irbid,Wa'el Moosa,87,,normal,RSSSF
+200203-0007,Ittihad Al-Ramtha,Muwafaq Abu-Hadheeb,61,,normal,RSSSF
+200203-0007,Ittihad Al-Ramtha,Mohammed Shahri,90,,normal,RSSSF
+200203-0008,Al-Hussein de Irbid,Shadi Al-Sharman,85,,normal,RSSSF
+200203-0008,Al-Hussein de Irbid,Anas Al-Zaboon,86,,normal,RSSSF
+200203-0009,Al-Faisaly de Amman,Muayed Saleem,38,,normal,RSSSF
+200203-0010,Al-Wehdat,Mohammed Shalabaya,53,,normal,RSSSF
+200203-0010,Al-Wehdat,Rafat Ali,73,,normal,RSSSF
+200203-0011,Al-Arabi de Irbid,Abdulhakim Al-Azayma,15,,normal,RSSSF
+200203-0011,Al-Arabi de Irbid,Nedhal Al-Asadi,70,,penalti,RSSSF
+200203-0012,Shabab Al-Hussein,Ghanem Hamarsha,12,,normal,RSSSF
+200203-0012,Shabab Al-Hussein,Ghanem Hamarsha,50,,normal,RSSSF
+200203-0012,Shabab Al-Hussein,Ghanem Hamarsha,85,,normal,RSSSF
+200203-0012,Shabab Al-Hussein,Ghanem Hamarsha,89,,normal,RSSSF
+200203-0012,Shabab Al-Hussein,Jasem Shandi,29,,normal,RSSSF
+200203-0012,Al-Jazeera de Amman,Mohammed Al-Jaish,75,,normal,RSSSF
+200203-0012,Al-Jazeera de Amman,Mohammed Al-Jaish,80,,normal,RSSSF
+200203-0013,Al-Hussein de Irbid,Hatem Bani Hani,55,,normal,RSSSF
+200203-0013,Al-Hussein de Irbid,Anas Al-Zaboon,78,,normal,RSSSF
+200203-0014,Al-Baqa'a,Redhwan Al-Abrash,18,,penalti,RSSSF
+200203-0014,Al-Baqa'a,Muayad Abu Koshk,30,,normal,RSSSF
+200203-0014,Al-Baqa'a,Mohammed Jamal,57,,normal,RSSSF
+200203-0014,Al-Ahli de Amman,Bassam Al-Khatib,56,,normal,RSSSF
+200203-0015,Al-Ramtha,Hussein Al-Shanayna,23,,normal,RSSSF
+200203-0015,Al-Ramtha,Munir Abu-Hantash,87,,normal,RSSSF
+200203-0015,Al-Wehdat,Sufyan Abdulla,36,,penalti,RSSSF
+200203-0015,Al-Wehdat,Rafat Ali,77,,normal,RSSSF
+200203-0015,Al-Wehdat,Ehab Maali,81,,normal,RSSSF
+200203-0016,Al-Baqa'a,Muayad Abu-Koshk,16,,normal,RSSSF
+200203-0016,Al-Baqa'a,Munir Abu-Hantash,87,,normal,RSSSF
+200203-0017,Shabab Al-Hussein,Maher Sarsoor,52,,normal,RSSSF
+200203-0017,Al-Arabi de Irbid,Ahmed Sobh,25,,normal,RSSSF
+200203-0018,Al-Ahli de Amman,Bassam Al-Khatib,73,,normal,RSSSF
+200203-0019,Al-Jazeera de Amman,Murad Oweina,76,,normal,RSSSF
+200203-0019,Ittihad Al-Ramtha,Jaafar Hammad,7,,penalti,RSSSF
+200203-0019,Ittihad Al-Ramtha,Jaafar Hammad,85,,normal,RSSSF
+200203-0020,Al-Baqa'a,Mohammed Jamal,29,,normal,RSSSF
+200203-0020,Al-Baqa'a,Muayad Abu-Koshk,39,,normal,RSSSF
+200203-0020,Al-Baqa'a,Mahmood Abu-Aridha,80,,normal,RSSSF
+200203-0020,Al-Baqa'a,Fadi Al-Hussein,90,,normal,RSSSF
+200203-0021,Al-Ahli de Amman,Naret Yadaj,80,,normal,RSSSF
+200203-0021,Al-Arabi de Irbid,Mahmood Theyab,65,,normal,RSSSF
+200203-0022,Al-Wehdat,Rafat Ali,26,,normal,RSSSF
+200203-0022,Al-Wehdat,Mahmood Shalabaya,71,,normal,RSSSF
+200203-0022,Al-Wehdat,Mahmood Shalabaya,74,,normal,RSSSF
+200203-0022,Al-Wehdat,Mahmood Shalabaya,79,,normal,RSSSF
+200203-0022,Al-Wehdat,Mahmood Shalabaya,83,,normal,RSSSF
+200203-0022,Al-Wehdat,Zeyad Al-Kurd,83,,normal,RSSSF
+200203-0023,Al-Hussein de Irbid,Hussein Alawna,50,,normal,RSSSF
+200203-0023,Al-Hussein de Irbid,Anas Al-Zaboon,56,,normal,RSSSF
+200203-0024,Al-Ramtha,Hussein Shanayna,1,,normal,RSSSF
+200203-0024,Al-Ramtha,Badran Al-Shaqran,83,,normal,RSSSF
+200203-0024,Al-Jazeera de Amman,Murad Oweina,44,,normal,RSSSF
+200203-0025,Al-Arabi de Irbid,Ahmed Sobh,71,,penalti,RSSSF
+200203-0025,Al-Wehdat,Mohammed Shalbaya,53,,normal,RSSSF
+200203-0025,Al-Wehdat,Mohammed Shalbaya,70,,normal,RSSSF
+200203-0026,Shabab Al-Hussein,Alaa Motalqa,18,,normal,RSSSF
+200203-0026,Shabab Al-Hussein,Raafat Hammad,90,,normal,RSSSF
+200203-0027,Ittihad Al-Ramtha,Muwafaq Abu-Hadhib,29,,normal,RSSSF
+200203-0027,Ittihad Al-Ramtha,Muwafaq Abu-Hadhib,35,,normal,RSSSF
+200203-0027,Al-Ahli de Amman,Tareq Faysal,11,,normal,RSSSF
+200203-0028,Shabab Al-Hussein,Amjad Al-Shuaibi,33,,normal,RSSSF
+200203-0028,Al-Hussein de Irbid,Abdullah Al-Shayab,50,,normal,RSSSF
+200203-0029,Al-Arabi de Irbid,Ahmed Sobh,49,,normal,RSSSF
+200203-0029,Al-Arabi de Irbid,Abdulkarim Al-Hazayma,52,,normal,RSSSF
+200203-0029,Al-Arabi de Irbid,Abdulkarim Al-Hazayma,80,,normal,RSSSF
+200203-0029,Al-Faisaly de Amman,Muayad Saleem,29,,normal,RSSSF
+200203-0029,Al-Faisaly de Amman,Muayad Saleem,75,,normal,RSSSF
+200203-0029,Al-Faisaly de Amman,Gres Tadris,47,,normal,RSSSF
+200203-0029,Al-Faisaly de Amman,Haytham Al-Shabool,77,,normal,RSSSF
+200203-0029,Al-Faisaly de Amman,Haytham Al-Shabool,89,,normal,RSSSF
+200203-0029,Al-Faisaly de Amman,Mohammed Zuhair,79,,normal,RSSSF
+200203-0030,Al-Wehdat,Mahmood Shalbaya,6,,normal,RSSSF
+200203-0030,Al-Wehdat,Mahmood Shalbaya,35,,normal,RSSSF
+200203-0030,Al-Wehdat,Mahmood Shalbaya,55,,normal,RSSSF
+200203-0030,Al-Wehdat,Zeyad Al-Kurd,11,,normal,RSSSF
+200203-0030,Al-Wehdat,Raafat Ali,64,,normal,RSSSF
+200203-0030,Al-Wehdat,Raafat Ali,87,,normal,RSSSF
+200203-0030,Al-Wehdat,Raafat Ali,90,,normal,RSSSF
+200203-0030,Al-Wehdat,Ehab Maali,85,,normal,RSSSF
+200203-0032,Al-Faisaly de Amman,Hasoona Al-Shaikh,65,,normal,RSSSF
+200203-0032,Al-Faisaly de Amman,Mohammed Al-Tawayha,75,,normal,RSSSF
+200203-0033,Al-Hussein de Irbid,Shadi Al-Sharman,65,,normal,RSSSF
+200203-0034,Ittihad Al-Ramtha,Mohammed Al-Ashal,67,,normal,RSSSF
+200203-0034,Shabab Al-Hussein,Raafat Hammad,10,,normal,RSSSF
+200203-0034,Shabab Al-Hussein,Raafat Hammad,22,,normal,RSSSF
+200203-0034,Shabab Al-Hussein,Maher Sarsoor,33,,normal,RSSSF
+200203-0034,Shabab Al-Hussein,Amjad Al-Shuaibi,75,,normal,RSSSF
+200203-0035,Al-Wehdat,Abdullah Abu-Zama,14,,penalti,RSSSF
+200203-0035,Al-Wehdat,Sufyan Abdullah,28,,normal,RSSSF
+200203-0035,Al-Wehdat,Raafat Ali,62,,normal,RSSSF
+200203-0035,Al-Wehdat,Mahmood Shalbaya,90,,normal,RSSSF
+200203-0036,Al-Jazeera de Amman,Mohammed Al-Jaish,15,,normal,RSSSF
+200203-0036,Al-Jazeera de Amman,Anas Kamal,87,,normal,RSSSF
+200203-0036,Al-Jazeera de Amman,Mohammed Al-Azazi,90,,normal,RSSSF
+200203-0037,Al-Baqa'a,Mustafa Shahda,51,,normal,RSSSF
+200203-0037,Al-Baqa'a,Muayad Abu-Koshk,60,,normal,RSSSF
+200203-0037,Al-Baqa'a,Ahmed Abdulfattah,90,,normal,RSSSF
+200203-0038,Al-Ahli de Amman,Tareq Faisal,52,,normal,RSSSF
+200203-0038,Al-Ahli de Amman,Pibert Kagdo,79,,normal,RSSSF
+200203-0038,Al-Ahli de Amman,Bassam Al-Khatib,90,,normal,RSSSF
+200203-0038,Shabab Al-Hussein,Maher Sarsoor,37,,normal,RSSSF
+200203-0039,Ittihad Al-Ramtha,Thaer Ibrahim,38,,normal,RSSSF
+200203-0039,Al-Ramtha,Badran Al-Shaqran,50,,normal,RSSSF
+200203-0039,Al-Ramtha,Badran Al-Shaqran,80,,normal,RSSSF
+200203-0039,Al-Ramtha,Hussein Shanayna,65,,penalti,RSSSF
+200203-0039,Al-Ramtha,Ahmed Al-Zobi,85,,normal,RSSSF
+200203-0040,Al-Wehdat,Mahmood Shalbaya,8,,normal,RSSSF
+200203-0040,Al-Wehdat,Amer Theyab,7,,normal,RSSSF
+200203-0041,Al-Faisaly de Amman,Gres Tadris,90,5,penalti,RSSSF
+200203-0042,Al-Ramtha,Adel Abu-Hadheeb,69,,normal,RSSSF
+200203-0042,Al-Ramtha,Khaled Quwaider,82,,normal,RSSSF
+200203-0042,Al-Faisaly de Amman,Samaan Halasa,5,,normal,RSSSF
+200203-0042,Al-Faisaly de Amman,Hasoona Al-Sheikh,67,,normal,RSSSF
+200203-0042,Al-Faisaly de Amman,Mohammed M. Al-Tawayha,89,,normal,RSSSF
+200203-0043,Al-Faisaly de Amman,Hatem Aql,50,,normal,RSSSF
+200203-0043,Al-Faisaly de Amman,Hasoona Al-Sheikh,60,,normal,RSSSF
+200203-0043,Al-Faisaly de Amman,Gres Tadris,90,,normal,RSSSF
+200203-0044,Al-Faisaly de Amman,Haitham Al-Shabool,33,,normal,RSSSF
+200203-0044,Al-Faisaly de Amman,Muayed Saleem,64,,normal,RSSSF
+200203-0044,Al-Faisaly de Amman,Hasoona Al-Sheikh,84,,normal,RSSSF
+200203-0045,Al-Hussein de Irbid,Shadi Al-Sharhan,39,,normal,RSSSF
+200203-0045,Al-Faisaly de Amman,Haitham Al-Shabool,30,,normal,RSSSF
+200203-0045,Al-Faisaly de Amman,Haitham Al-Shabool,69,,penalti,RSSSF
+200203-0045,Al-Faisaly de Amman,Hasoona Al-Sheikh,45,,normal,RSSSF
+200203-0046,Al-Faisaly de Amman,Hasoona Al-Sheikh,7,,normal,RSSSF
+200203-0046,Al-Faisaly de Amman,Haitham Al-Shabool,69,,normal,RSSSF
+200203-0046,Al-Faisaly de Amman,Mohammed M. Al-Tawayha,79,,normal,RSSSF
+200203-0046,Al-Faisaly de Amman,Mohammed M. Al-Tawayha,85,,normal,RSSSF
+200203-0047,Al-Ahli de Amman,Tareq Faisal,33,,normal,RSSSF
+200203-0048,Al-Baqa'a,Mustafa Shahda,35,,normal,RSSSF
+200203-0048,Al-Baqa'a,Reyadh Al-Doqs,59,,normal,RSSSF
+200203-0049,Al-Wehdat,Faysal Ibrahim,3,,normal,RSSSF
+200203-0049,Al-Wehdat,Mahmood Shalabaya,39,,normal,RSSSF
+200203-0049,Al-Wehdat,Mahmood Shalabaya,54,,penalti,RSSSF
+200203-0049,Al-Wehdat,Mahmood Abu-Safeya,70,,normal,RSSSF
+200203-0049,Al-Wehdat,Rafat Ali,90,2,normal,RSSSF
+200203-0049,Ittihad Al-Ramtha,Thaer Ibrahim,48,,normal,RSSSF
+200203-0050,Al-Hussein de Irbid,Walid Al-Khaldi,15,,normal,RSSSF
+200203-0050,Al-Hussein de Irbid,Shadi Al-Sharhan,75,,normal,RSSSF
+200203-0050,Al-Hussein de Irbid,Shadi Al-Sharhan,88,,normal,RSSSF
+200203-0051,Al-Ramtha,Adel Abu-Hadheib,22,,normal,RSSSF
+200203-0051,Al-Ramtha,Hussain Al-Shanayna,60,,normal,RSSSF
+200203-0051,Al-Ramtha,Farid Al-Shanayna,81,,normal,RSSSF
+200203-0051,Al-Ramtha,Omar Kamal,86,,normal,RSSSF
+200203-0051,Shabab Al-Hussein,Alaqa Matalqa,8,,normal,RSSSF
+200203-0051,Shabab Al-Hussein,Khaled Nimr,45,,normal,RSSSF
+200203-0052,Al-Wehdat,Ehab Maali,9,,normal,RSSSF
+200203-0052,Al-Ahli de Amman,Tareq Faysal,48,,normal,RSSSF
+200203-0053,Al-Baqa'a,Mustafa Shahda,48,,normal,RSSSF
+200203-0053,Al-Faisaly de Amman,Hasoona Al-Sheikh,66,,normal,RSSSF
+200203-0053,Al-Faisaly de Amman,Sobhi Salman,85,,normal,RSSSF
+200203-0054,Al-Jazeera de Amman,Ismail Abu-Seif,45,,normal,RSSSF
+200203-0054,Al-Jazeera de Amman,Murad Oweina,84,,normal,RSSSF
+200203-0054,Al-Hussein de Irbid,Ahmed Al-Hatamla,20,,normal,RSSSF
+200203-0054,Al-Hussein de Irbid,Ahmed Al-Hatamla,68,,penalti,RSSSF
+200203-0054,Al-Hussein de Irbid,Shadi Al-Sharman,50,,normal,RSSSF
+200203-0056,Al-Wehdat,Amer Theib,21,,normal,RSSSF
+200203-0056,Al-Wehdat,Zeyad Shalabaya,22,,normal,RSSSF
+200203-0056,Al-Wehdat,Zeyad Shalabaya,48,,normal,RSSSF
+200203-0056,Al-Wehdat,Mahmood Shalabaya,27,,normal,RSSSF
+200203-0056,Al-Wehdat,Mahmood Shalabaya,36,,normal,RSSSF
+200203-0056,Al-Wehdat,Mahmood Shalabaya,60,,normal,RSSSF
+200203-0056,Shabab Al-Hussein,Maher Sarsoor,72,,normal,RSSSF
+200203-0057,Al-Ahli de Amman,Naret Yadaj,56,,normal,RSSSF
+200203-0057,Al-Ahli de Amman,Naret Yadaj,89,,normal,RSSSF
+200203-0057,Al-Ahli de Amman,Bassam Al-Khatib,70,,normal,RSSSF
+200203-0058,Al-Faisaly de Amman,Mohammed M. Al-Tawayha,60,,normal,RSSSF
+200203-0058,Al-Faisaly de Amman,Muayad Saleem,85,,normal,RSSSF
+200203-0058,Al-Ramtha,Hussein Shanaina,22,,normal,RSSSF
+200203-0059,Al-Baqa'a,Walid Ahmed,87,,normal,RSSSF
+200203-0061,Al-Hussein de Irbid,Anas Al-Zaboon,85,,normal,RSSSF
+200203-0062,Al-Ahli de Amman,Muwaffaq Akram,82,,normal,RSSSF
+200203-0062,Al-Jazeera de Amman,Murad Oweina,24,,normal,RSSSF
+200203-0063,Al-Baqa'a,Mohammed Jamal,85,,normal,RSSSF
+200203-0064,Al-Ramtha,Jamal Al-Resheidan,90,,normal,RSSSF
+200203-0065,Shabab Al-Hussein,Maher Sarsoor,53,,normal,RSSSF
+200203-0065,Al-Arabi de Irbid,Abdulla Salah,20,,normal,RSSSF
+200203-0065,Al-Arabi de Irbid,Saher Hajjawi,64,,normal,RSSSF
+200203-0066,Al-Hussein de Irbid,Shadi Sharman,3,,normal,RSSSF
+200203-0066,Al-Hussein de Irbid,Shadi Sharman,75,,normal,RSSSF
+200203-0066,Al-Hussein de Irbid,Ahmed Hatamla,80,,normal,RSSSF
+200203-0066,Al-Hussein de Irbid,Mohammed Balee,89,,normal,RSSSF
+200203-0066,Al-Hussein de Irbid,Ahmed Bataina,90,,normal,RSSSF
+200203-0066,Ittihad Al-Ramtha,Thaer Ibrahim,40,,penalti,RSSSF
+200203-0067,Al-Jazeera de Amman,Muhanad Al-Jaafari,68,,normal,RSSSF
+200203-0067,Al-Jazeera de Amman,Murad Oweina,79,,normal,RSSSF
+200203-0068,Al-Ramtha,Hussein Shanaina,76,,normal,RSSSF
+200203-0068,Al-Arabi de Irbid,Ahmed Makhzoomi,5,,normal,RSSSF
+200203-0068,Al-Arabi de Irbid,Ahmed Sobh,28,,normal,RSSSF
+200203-0068,Al-Arabi de Irbid,Emad Theyabat,64,,normal,RSSSF
+200203-0069,Al-Baqa'a,Mustafa Shahda,9,,normal,RSSSF
+200203-0069,Al-Ahli de Amman,Bassam Al-Khatib,87,,normal,RSSSF
+200203-0070,Al-Wehdat,Mahmood Shalbaya,46,,normal,RSSSF
+200203-0070,Al-Wehdat,Amer Theib,49,,normal,RSSSF
+200203-0070,Al-Wehdat,Rafat Ali,80,,normal,RSSSF
+200203-0070,Al-Faisaly de Amman,Muayed Saleem,32,,normal,RSSSF
+200203-0071,Al-Faisaly de Amman,Fadi Lafi,21,,normal,RSSSF
+200203-0071,Al-Faisaly de Amman,Fadi Lafi,25,,normal,RSSSF
+200203-0071,Al-Faisaly de Amman,Fadi Lafi,73,,normal,RSSSF
+200203-0071,Al-Faisaly de Amman,Muaya Saleem,18,,penalti,RSSSF
+200203-0071,Al-Faisaly de Amman,Haytham Al-Shabool,38,,normal,RSSSF
+200203-0071,Al-Faisaly de Amman,Rateb Al-Awdat,42,,normal,RSSSF
+200203-0071,Al-Faisaly de Amman,Samaan Halsa,85,,normal,RSSSF
+200203-0072,Al-Ramtha,Hussein Al-Shanayna,15,,normal,RSSSF
+200203-0072,Al-Ramtha,Ahmed Samara,72,,normal,RSSSF
+200203-0072,Al-Ramtha,Farid Al-Shanayna,81,,normal,RSSSF
+200203-0072,Al-Ramtha,Badran Al-Shaqran,90,,normal,RSSSF
+200203-0072,Al-Ramtha,Adel Abu-Hadheeb,90,2,normal,RSSSF
+200203-0073,Al-Wehdat,Mohammed Mansoor,5,,normal,RSSSF
+200203-0073,Al-Wehdat,Mohammed Mansoor,61,,normal,RSSSF
+200203-0073,Al-Wehdat,Abdulla Abu-Zumaa,11,,normal,RSSSF
+200203-0073,Al-Wehdat,Abdulla Abu-Zumaa,76,,normal,RSSSF
+200203-0073,Al-Wehdat,Mahmood Shalabaya,31,,normal,RSSSF
+200203-0073,Al-Wehdat,Mahmood Shalabaya,69,,normal,RSSSF
+200203-0074,Al-Hussein de Irbid,Ahmed Hatamla,40,,normal,RSSSF
+200203-0074,Al-Hussein de Irbid,Abdulla Al-Shayab,87,,normal,RSSSF
+200203-0075,Al-Baqa'a,Mustafa Shamda,35,,normal,RSSSF
+200203-0076,Al-Ahli de Amman,Tareq Faysal,28,,normal,RSSSF
+200203-0076,Al-Ahli de Amman,Bassam Al-Khateeb,81,,normal,RSSSF
+200203-0077,Al-Wehdat,Amer Theib,33,,normal,RSSSF
+200203-0077,Al-Wehdat,Mahmoud Shalabaya,64,,normal,RSSSF
+200203-0077,Al-Wehdat,Mahmoud Shalabaya,72,,normal,RSSSF
+200203-0077,Al-Wehdat,Mohammed Mansoor,66,,normal,RSSSF
+200203-0077,Al-Wehdat,Abdulla Abu-Zuma,90,3,normal,RSSSF
+200203-0077,Al-Jazeera de Amman,Nedhal Tawfiq,4,,normal,RSSSF
+200203-0077,Al-Jazeera de Amman,Mohammed Al-Jeish,45,,normal,RSSSF
+200203-0078,Al-Hussein de Irbid,Al-Zaboon,15,,normal,RSSSF
+200203-0078,Al-Hussein de Irbid,Shadi Sharman,73,,normal,RSSSF
+200203-0078,Al-Hussein de Irbid,Abdulla Al-Shayab,77,,normal,RSSSF
+200203-0079,Al-Faisaly de Amman,Khaled Saad,3,,normal,RSSSF
+200203-0079,Al-Faisaly de Amman,Fadi Lafi,4,,normal,RSSSF
+200203-0079,Al-Arabi de Irbid,Abdulkarim Al-Hazayma,89,,normal,RSSSF
+200203-0080,Al-Ramtha,Badran Al-Shaqran,40,,normal,RSSSF
+200203-0080,Al-Baqa'a,Mohammed Jamal,65,,normal,RSSSF
+200203-0081,Al-Wehdat,Abdulla Abu-Zumaa,63,,penalti,RSSSF
+200203-0081,Al-Baqa'a,Mustafa Shahta,61,,normal,RSSSF
+200203-0082,Shabab Al-Hussein,Ghanem Hamarsha,42,,normal,RSSSF
+200203-0082,Shabab Al-Hussein,Ghanem Hamarsha,71,,normal,RSSSF
+200203-0082,Shabab Al-Hussein,Maher Sarsoor,61,,normal,RSSSF
+200203-0083,Al-Faisaly de Amman,Haytham Al-Shabool,55,,penalti,RSSSF
+200203-0083,Al-Faisaly de Amman,Fadi Lafi,64,,normal,RSSSF
+200203-0083,Al-Faisaly de Amman,Khaled Saad,68,,normal,RSSSF
+200203-0084,Al-Arabi de Irbid,Abdulkarim Al-Hazayma,36,,normal,RSSSF
+200203-0084,Al-Arabi de Irbid,Mohammed Al-Alawna,63,,normal,RSSSF
+200203-0084,Al-Jazeera de Amman,Murad Owaina,51,,penalti,RSSSF
+200203-0084,Al-Jazeera de Amman,Mohammed Al-Jaish,73,,normal,RSSSF
+200203-0084,Al-Jazeera de Amman,Mohammed Al-Jaish,78,,normal,RSSSF
+200203-0084,Al-Jazeera de Amman,Khaldoon Fahad,90,2,normal,RSSSF
+200203-0085,Al-Ramtha,Badran Al-Shaqran,8,,normal,RSSSF
+200203-0085,Al-Hussein de Irbid,Walid Al-Khaldi,35,,normal,RSSSF
+200203-0086,Ittihad Al-Ramtha,Thaer Ibrahim,68,,normal,RSSSF
+200203-0086,Al-Wehdat,Amer Theeb,10,,normal,RSSSF
+200203-0086,Al-Wehdat,Sufyan Abdulla,45,,normal,RSSSF
+200203-0086,Al-Wehdat,Sufyan Abdulla,51,,normal,RSSSF
+200203-0086,Al-Wehdat,Sufyan Abdulla,56,,normal,RSSSF
+200203-0087,Al-Jazeera de Amman,Khaldoon Fahad,19,,normal,RSSSF
+200203-0087,Al-Jazeera de Amman,Khaldoon Fahad,39,,normal,RSSSF
+200203-0087,Al-Jazeera de Amman,Ayman Khalifa,24,,normal,RSSSF
+200203-0087,Al-Jazeera de Amman,Murad Owaina,49,,normal,RSSSF
+200203-0087,Al-Baqa'a,Jamal Al-Waheedi,84,,normal,RSSSF
+200203-0088,Al-Faisaly de Amman,Sobhi Sulaiman,20,,normal,RSSSF
+200203-0089,Al-Ramtha,Adel Abu-Hadheeb,29,,normal,RSSSF
+200203-0089,Al-Ramtha,Farid Al-Shanayna,64,,normal,RSSSF
+200203-0089,Al-Ramtha,Badran Al-Shaqran,82,,normal,RSSSF
+200203-0090,Al-Hussein de Irbid,Abdulla Al-Shayab,20,,normal,RSSSF
+200203-0090,Al-Hussein de Irbid,Saheb Abbas,56,,normal,RSSSF
+200203-0090,Al-Hussein de Irbid,Anas Al-Zaboon,78,,normal,RSSSF
+200304-0002,Al-Baqa'a,Rami Hamdan,65,,normal,RSSSF
+200304-0002,Shabab Al-Hussein,Ghanem Hamarsha,31,,penalti,RSSSF
+200304-0003,Al-Faisaly de Amman,Rateb Al-Awadat,29,,penalti,RSSSF
+200304-0003,Al-Faisaly de Amman,Hassouna Al-Sheikh,82,,normal,RSSSF
+200304-0003,Al-Yarmouk de Amman,Nael Al-Dahla,6,,normal,RSSSF
+200304-0004,Al-Ramtha,Adel Abou-Hodaib,13,,normal,RSSSF
+200304-0004,Al-Ramtha,Adel Abou-Hodaib,64,,normal,RSSSF
+200304-0004,Al-Ramtha,Eissa Aziza,24,,normal,RSSSF
+200304-0004,Al-Ramtha,Khaled Qowayder,90,,normal,RSSSF
+200304-0005,Al-Wehdat,Awadh Ragheb,11,,normal,RSSSF
+200304-0005,Al-Wehdat,Awadh Ragheb,65,,normal,RSSSF
+200304-0005,Al-Wehdat,Abdullah Zeeb,23,,normal,RSSSF
+200304-0007,Al-Faisaly de Amman,Rateb Al-Awadat,25,,normal,RSSSF
+200304-0007,Al-Faisaly de Amman,Mohamed Al-Tawayha,76,,normal,RSSSF
+200304-0007,Al-Faisaly de Amman,Haytham Al-Shboul,85,,normal,RSSSF
+200304-0008,Al-Baqa'a,Rami Hamdan,12,,penalti,RSSSF
+200304-0008,Al-Baqa'a,Mohamed Abdulhalim,17,,normal,RSSSF
+200304-0008,Al-Baqa'a,Mustapha Shahda,76,,normal,RSSSF
+200304-0008,Al-Ramtha,Khaled Qowayder,90,,normal,RSSSF
+200304-0009,Al-Yarmouk de Amman,Nael Al-Dahla,56,,normal,RSSSF
+200304-0009,Al-Jazeera de Amman,Dalama Ashour,88,,normal,RSSSF
+200304-0010,Al-Wehdat,Ra'afat Ali,55,,normal,RSSSF
+200304-0010,Al-Wehdat,Ra'afat Ali,85,,normal,RSSSF
+200304-0010,Al-Wehdat,Hassan Abdulfattah,88,,normal,RSSSF
+200304-0010,Shabab Al-Hussein,Ala'a Matalqa,28,,normal,RSSSF
+200304-0011,Al-Ahli de Amman,Ala'a Al-Moumny,6,,normal,RSSSF
+200304-0011,Al-Hussein de Irbid,Abdullah Al-Shayyab,43,,normal,RSSSF
+200304-0011,Al-Hussein de Irbid,Abdullah Al-Shayyab,77,,normal,RSSSF
+200304-0012,Al-Faisaly de Amman,Moayyed Salim,35,,normal,RSSSF
+200304-0012,Al-Faisaly de Amman,Mohamed Al-Tawayha,39,,normal,RSSSF
+200304-0012,Al-Faisaly de Amman,Mohamed Al-Tawayha,46,,normal,RSSSF
+200304-0012,Al-Jazeera de Amman,Amer Aql,61,,normal,RSSSF
+200304-0013,Kfarsoum,Thaer Ibrahim,17,,normal,RSSSF
+200304-0013,Kfarsoum,Thaer Ibrahim,50,,normal,RSSSF
+200304-0013,Kfarsoum,Thaer Ibrahim,78,,normal,RSSSF
+200304-0013,Shabab Al-Hussein,Ala'a Al-Matalqa,32,,normal,RSSSF
+200304-0014,Al-Yarmouk de Amman,Malek Barghouthi,44,,normal,RSSSF
+200304-0014,Al-Ahli de Amman,Sultan Al-Khatib,40,,normal,RSSSF
+200304-0014,Al-Ahli de Amman,Ala'a Al-Moumny,85,,normal,RSSSF
+200304-0016,Al-Wehdat,Eyhab Ma'ali,46,,normal,RSSSF
+200304-0016,Al-Wehdat,Awadh Ragheb,65,,normal,RSSSF
+200304-0016,Al-Wehdat,Ziad Tareq,70,,normal,RSSSF
+200304-0016,Al-Wehdat,Mahmoud Shilbaya,85,,normal,RSSSF
+200304-0017,Al-Wehdat,Ra'afat Ali,37,,penalti,RSSSF
+200304-0017,Al-Wehdat,Emmanuel Amunike,60,,normal,RSSSF
+200304-0018,Al-Faisaly de Amman,Sama'ane Halsa,27,,normal,RSSSF
+200304-0019,Al-Baqa'a,Safwan Al-Khawalda,18,,normal,RSSSF
+200304-0019,Al-Baqa'a,Safwan Al-Khawalda,45,,normal,RSSSF
+200304-0019,Al-Baqa'a,Mustapha Shahda,20,,normal,RSSSF
+200304-0019,Al-Yarmouk de Amman,Malek Al-Barghouthi,23,,normal,RSSSF
+200304-0020,Al-Ramtha,Adel Abou-Hodaib,38,,normal,RSSSF
+200304-0020,Al-Ramtha,Leith Al-Dardour,80,,normal,RSSSF
+200304-0020,Kfarsoum,Samer Tbaishat,78,,normal,RSSSF
+200304-0021,Al-Jazeera de Amman,Taaerq Al-Karnaz,34,,normal,RSSSF
+200304-0021,Al-Jazeera de Amman,Dalama Ashour,87,,normal,RSSSF
+200304-0021,Al-Ahli de Amman,Ala'a Al-Moumny,43,,normal,RSSSF
+200304-0022,Al-Wehdat,Awadh Ragheb,37,,normal,RSSSF
+200304-0022,Al-Wehdat,Awadh Ragheb,45,,normal,RSSSF
+200304-0022,Al-Wehdat,Ra'afat Ali,32,,penalti,RSSSF
+200304-0022,Al-Wehdat,Mossa'ab Al-Rifayi,48,,normal,RSSSF
+200304-0022,Al-Wehdat,Hassan Abdulfattah,54,,normal,RSSSF
+200304-0023,Al-Baqa'a,Mouayyed Abou-Kishk,12,,penalti,RSSSF
+200304-0023,Al-Baqa'a,Ahmed Abdulhalim,35,,normal,RSSSF
+200304-0023,Al-Baqa'a,Rami Hamdan,76,,penalti,RSSSF
+200304-0023,Al-Baqa'a,Mustapha Shahda,83,,penalti,RSSSF
+200304-0024,Shabab Al-Hussein,Ghanem Hamarsha,51,,normal,RSSSF
+200304-0024,Shabab Al-Hussein,Maher Sarsour,90,,normal,RSSSF
+200304-0025,Al-Hussein de Irbid,Omar Athamneh,18,,normal,RSSSF
+200304-0025,Al-Hussein de Irbid,Omar Athamneh,90,,normal,RSSSF
+200304-0025,Al-Hussein de Irbid,Hussein Mohamed Balass,45,,normal,RSSSF
+200304-0025,Al-Hussein de Irbid,Abdullah Al-Shayyab,52,,penalti,RSSSF
+200304-0025,Al-Hussein de Irbid,Ibrahim Rayahneh,74,,normal,RSSSF
+200304-0025,Al-Hussein de Irbid,Ibrahim Rayahneh,80,,normal,RSSSF
+200304-0025,Al-Hussein de Irbid,Bashar Bani-Yassine,90,,normal,RSSSF
+200304-0025,Kfarsoum,Hamad Obaydat,64,,penalti,RSSSF
+200304-0025,Kfarsoum,Thaer Ibrahim,84,,normal,RSSSF
+200304-0027,Al-Ahli de Amman,Ala'a Al-Moumny,29,,normal,RSSSF
+200304-0027,Al-Baqa'a,Mohamed Abdulhalim,26,,normal,RSSSF
+200304-0027,Al-Baqa'a,Rami Hamdan,67,,normal,RSSSF
+200304-0027,Al-Baqa'a,Jamal Al-Wahidi,88,,normal,RSSSF
+200304-0028,Al-Yarmouk de Amman,Malek Al-Barghouthi,24,,normal,RSSSF
+200304-0028,Al-Yarmouk de Amman,Bashar Nassar,85,,normal,RSSSF
+200304-0029,Shabab Al-Hussein,Ala'a Al-Matalqa,8,,penalti,RSSSF
+200304-0029,Shabab Al-Hussein,Maher Sarsour,29,,normal,RSSSF
+200304-0029,Shabab Al-Hussein,Ayyad Abbas,79,,normal,RSSSF
+200304-0029,Al-Hussein de Irbid,Anas Al-Zaboun,4,,normal,RSSSF
+200304-0029,Al-Hussein de Irbid,Abdullah Al-Shayyab,26,,normal,RSSSF
+200304-0029,Al-Hussein de Irbid,Ahmed Al-Hatamla,59,,normal,RSSSF
+200304-0030,Al-Wehdat,Hussein Abdulfattah,85,,normal,RSSSF
+200304-0030,Al-Wehdat,Awadh Ragheb,87,,normal,RSSSF
+200304-0031,Al-Hussein de Irbid,Anas Al-Zaboun,82,,normal,RSSSF
+200304-0032,Shabab Al-Hussein,Ayyad Abbas,16,,normal,RSSSF
+200304-0032,Shabab Al-Hussein,Ayyad Abbas,30,,normal,RSSSF
+200304-0033,Al-Jazeera de Amman,Dalama Ashour,44,,normal,RSSSF
+200304-0033,Al-Jazeera de Amman,Othman Al-Hasanat,57,,normal,RSSSF
+200304-0033,Kfarsoum,Bakr Abouini,56,,normal,RSSSF
+200304-0033,Kfarsoum,Ibrahim Obaidat,90,,normal,RSSSF
+200304-0034,Al-Faisaly de Amman,Rateb Al-Awadat,16,,normal,RSSSF
+200304-0034,Al-Faisaly de Amman,Haytham Al-Shboul,81,,normal,RSSSF
+200304-0034,Al-Ahli de Amman,Bassam Al-Khatib,79,,normal,RSSSF
+200304-0035,Al-Ramtha,Mouwaffaq Abou-Hodaib,22,,normal,RSSSF
+200304-0035,Al-Yarmouk de Amman,Mohamed Hussein,83,,penalti,RSSSF
+200304-0036,Al-Ahli de Amman,Bassam Al-Khatib,7,,normal,RSSSF
+200304-0036,Al-Ahli de Amman,Bassam Al-Khatib,56,,normal,RSSSF
+200304-0036,Kfarsoum,Thaer Ibrahim,29,,normal,RSSSF
+200304-0036,Kfarsoum,Suleyman Obaydat,54,,normal,RSSSF
+200304-0036,Kfarsoum,Suleyman Obaydat,74,,normal,RSSSF
+200304-0036,Kfarsoum,Suleyman Obaydat,87,,normal,RSSSF
+200304-0037,Shabab Al-Hussein,Maher Sarsour,63,,normal,RSSSF
+200304-0037,Shabab Al-Hussein,Ghanem Hamarsha,75,,normal,RSSSF
+200304-0037,Al-Jazeera de Amman,Ahmed Salah Husni,47,,normal,RSSSF
+200304-0038,Al-Baqa'a,Mustapha Shahda,32,,normal,RSSSF
+200304-0038,Al-Baqa'a,Mohamed Abdulhalim,59,,normal,RSSSF
+200304-0038,Al-Wehdat,Hassan Abdulfattah,38,,normal,RSSSF
+200304-0038,Al-Wehdat,Amer Deeb,42,,penalti,RSSSF
+200304-0039,Al-Wehdat,Hassan Abdulfattah,33,,normal,RSSSF
+200304-0039,Al-Wehdat,Hassan Abdulfattah,73,,normal,RSSSF
+200304-0039,Al-Wehdat,Emmanuel Amunike,61,,normal,RSSSF
+200304-0039,Al-Ahli de Amman,Mohamed Al-Khawaja,55,,normal,RSSSF
+200304-0039,Al-Ahli de Amman,Ala'a Al-Moumny,89,,normal,RSSSF
+200304-0040,Al-Hussein de Irbid,Ibrahim Rayahna,88,,normal,RSSSF
+200304-0041,Al-Baqa'a,Mohamed Abdulhalim,35,,normal,RSSSF
+200304-0041,Al-Baqa'a,Mustapha Shahda,62,,normal,RSSSF
+200304-0041,Al-Faisaly de Amman,Hassouna Al-Sheikh,86,,normal,RSSSF
+200304-0042,Al-Jazeera de Amman,Ahmed Salah Husni,28,,normal,RSSSF
+200304-0042,Al-Ramtha,Khaled Qowayder,39,,normal,RSSSF
+200304-0042,Al-Ramtha,Sayyed Helmi,52,,normal,RSSSF
+200304-0042,Al-Ramtha,Badran Al-Shaqran,76,,normal,RSSSF
+200304-0043,Kfarsoum,Thaer Ibrahim,67,,normal,RSSSF
+200304-0043,Al-Baqa'a,Mohamed Abdulhalim,70,,normal,RSSSF
+200304-0044,Al-Faisaly de Amman,Abdulhadi Al-Maharma,47,,normal,RSSSF
+200304-0044,Al-Faisaly de Amman,Hassouna Al-Sheikh,47,,normal,RSSSF
+200304-0044,Al-Hussein de Irbid,Anas Al-Zaboun,25,,normal,RSSSF
+200304-0045,Al-Wehdat,Eyhab Ma'ali,27,,normal,RSSSF
+200304-0045,Al-Faisaly de Amman,Abdulhadi Al-Maharma,47,,normal,RSSSF
+200304-0045,Al-Faisaly de Amman,Siraj Al-Tall,56,,normal,RSSSF
+200304-0047,Al-Faisaly de Amman,Khaled Saad,12,,normal,RSSSF
+200304-0048,Al-Baqa'a,Thabet Obaidat,50,,normal,RSSSF
+200304-0048,Al-Wehdat,Ra'afat Ali,4,,normal,RSSSF
+200304-0048,Al-Wehdat,Sufian Abdullah,56,,penalti,RSSSF
+200304-0048,Al-Wehdat,Emmanuel Amunike,72,,normal,RSSSF
+200304-0049,Al-Hussein de Irbid,Farouq Alawna,67,,normal,RSSSF
+200304-0049,Al-Faisaly de Amman,Hassouna Al-Sheikh,25,,normal,RSSSF
+200304-0049,Al-Faisaly de Amman,Abdulhadi Al-Maharma,66,,normal,RSSSF
+200304-0050,Al-Hussein de Irbid,Anas Al-Zaboun,46,,normal,RSSSF
+200304-0050,Al-Hussein de Irbid,Anas Al-Zaboun,66,,normal,RSSSF
+200304-0050,Al-Hussein de Irbid,Hussein Al-Alawna,54,,normal,RSSSF
+200304-0051,Al-Wehdat,Hassan Abdulfattah,28,,normal,RSSSF
+200304-0051,Al-Faisaly de Amman,Siraj Mounir,62,,normal,RSSSF
+200304-0051,Al-Faisaly de Amman,Abdulhadi Al-Maharma,87,,normal,RSSSF
+200405-0001,Al-Wehdat,Abdullah Al-Dayssi,35,,normal,RSSSF
+200405-0001,Al-Wehdat,Abdullah Al-Dayssi,47,,normal,RSSSF
+200405-0001,Al-Wehdat,Ahmed Abdulhalim,78,,normal,RSSSF
+200405-0001,Kfarsoum,Mohamed Abdulkarim,10,,normal,RSSSF
+200405-0003,Al-Hussein de Irbid,Bashar Bani Yassine,45,,penalti,RSSSF
+200405-0003,Al-Hussein de Irbid,Mazen Abdulsattar,80,,normal,RSSSF
+200405-0003,Al-Hussein de Irbid,Omar Athamneh,90,,normal,RSSSF
+200405-0004,Shabab Al-Hussein,Ghanem Hamarsha,37,,normal,RSSSF
+200405-0004,Shabab Al-Hussein,Ghanem Hamarsha,81,,normal,RSSSF
+200405-0005,Al-Faisaly de Amman,Haytham Al-Shboul,60,,penalti,RSSSF
+200405-0005,Al-Faisaly de Amman,Haytham Al-Shboul,84,,normal,RSSSF
+200405-0005,Al-Faisaly de Amman,Khaled Saad,64,,normal,RSSSF
+200405-0005,Al-Faisaly de Amman,Nader Jokhdar,79,,normal,RSSSF
+200405-0005,Al-Faisaly de Amman,Abdulhadi Al-Maharma,87,,normal,RSSSF
+200405-0006,That Ras,Mohannad Al-Ja'afari,63,,normal,RSSSF
+200405-0006,Kfarsoum,Sharif Habes,84,,normal,RSSSF
+200405-0007,Al-Hussein de Irbid,Hussein Alawneh,23,,normal,RSSSF
+200405-0007,Al-Hussein de Irbid,Abdullah Al-Shayyab,76,,penalti,RSSSF
+200405-0007,Al-Ramtha,Omar Ghazi,42,,normal,RSSSF
+200405-0007,Al-Ramtha,Mohamed Al-Zo'obi,79,,normal,RSSSF
+200405-0007,Al-Ramtha,Farid Al-Shanayneh,90,,normal,RSSSF
+200405-0009,Al-Baqa'a,Mustapha Shahda,11,,normal,RSSSF
+200405-0009,Al-Baqa'a,Mustapha Shahda,42,,normal,RSSSF
+200405-0009,Al-Baqa'a,Mustapha Shahda,69,,normal,RSSSF
+200405-0010,Al-Faisaly de Amman,Nader Jokhdar,16,,normal,RSSSF
+200405-0010,Al-Faisaly de Amman,Khaled Saad,51,,normal,RSSSF
+200405-0010,Shabab Al-Ordon,Saher Al-Hajjawi,10,,normal,RSSSF
+200405-0011,Shabab Al-Hussein,Amjad Al-Shoaybi,4,,normal,RSSSF
+200405-0011,Shabab Al-Hussein,Amjad Al-Shoaybi,21,,normal,RSSSF
+200405-0011,Al-Hussein de Irbid,Anas Al-Zaboun,11,,normal,RSSSF
+200405-0011,Al-Hussein de Irbid,Anas Al-Zaboun,75,,normal,RSSSF
+200405-0011,Al-Hussein de Irbid,Ahmed Hatamneh,65,,penalti,RSSSF
+200405-0011,Al-Hussein de Irbid,Hussein Alawneh,78,,normal,RSSSF
+200405-0012,Al-Faisaly de Amman,Hassouna Al-Sheikh,16,,normal,RSSSF
+200405-0012,Al-Faisaly de Amman,Hassouna Al-Sheikh,90,,normal,RSSSF
+200405-0013,Shabab Al-Ordon,Ammar Al-Sharidah,6,,normal,RSSSF
+200405-0013,Shabab Al-Ordon,Mahmoud Abdullah,35,,normal,RSSSF
+200405-0013,Shabab Al-Ordon,Fadi Lafi,66,,normal,RSSSF
+200405-0013,Shabab Al-Ordon,Bassam Al-Khatib,72,,normal,RSSSF
+200405-0013,Al-Ramtha,Omar Ghazi,23,,normal,RSSSF
+200405-0013,Al-Ramtha,Mahmoud Al-Awaqleh,90,,normal,RSSSF
+200405-0014,Al-Wehdat,Hassan Abdulfattah,89,,normal,RSSSF
+200405-0015,Al-Ahli de Amman,Ahmed Khaled,44,,normal,RSSSF
+200405-0015,That Ras,Mahmoud Ali,59,,normal,RSSSF
+200405-0016,Kfarsoum,Hossam Jeniat,44,,normal,RSSSF
+200405-0016,Al-Ahli de Amman,Mohamed Al-Khawaja,61,,normal,RSSSF
+200405-0018,That Ras,Ali Al-Majali,16,,normal,RSSSF
+200405-0018,Al-Baqa'a,Mustapha Shahda,76,,normal,RSSSF
+200405-0018,Al-Baqa'a,Mustapha Shahda,82,,normal,RSSSF
+200405-0019,Al-Faisaly de Amman,Haytham Al-Shboul,19,,normal,RSSSF
+200405-0019,Al-Faisaly de Amman,Moayyed Salim,46,,normal,RSSSF
+200405-0019,Al-Faisaly de Amman,Arkan Shamoun,67,,normal,RSSSF
+200405-0020,Al-Wehdat,Awadh Ragheb,70,,normal,RSSSF
+200405-0021,Al-Ramtha,Dawood Abou Al-Qassem,7,,normal,RSSSF
+200405-0021,Al-Ramtha,Ahmed Hayel,60,,normal,RSSSF
+200405-0021,Al-Ramtha,Farid Al-Shanayneh,82,,normal,RSSSF
+200405-0021,Shabab Al-Hussein,Ahmed Da'assan,55,,normal,RSSSF
+200405-0022,Al-Baqa'a,Mustapha Shahda,14,,normal,RSSSF
+200405-0022,Al-Baqa'a,Mustapha Shahda,67,,normal,RSSSF
+200405-0023,Al-Faisaly de Amman,Abdulhadi Al-Maharma,56,,normal,RSSSF
+200405-0023,Al-Faisaly de Amman,Abdulhadi Al-Maharma,72,,normal,RSSSF
+200405-0023,Al-Faisaly de Amman,Haytham Al-Shboul,64,,normal,RSSSF
+200405-0023,Al-Faisaly de Amman,Haytham Al-Shboul,79,,normal,RSSSF
+200405-0023,Al-Faisaly de Amman,Nader Jokhdar,67,,normal,RSSSF
+200405-0023,Al-Faisaly de Amman,Nader Jokhdar,74,,normal,RSSSF
+200405-0023,Al-Faisaly de Amman,Nader Jokhdar,85,,normal,RSSSF
+200405-0025,That Ras,Tareq Awadh,11,,normal,RSSSF
+200405-0025,That Ras,Nizar Mahmoud,41,,normal,RSSSF
+200405-0025,Al-Hussein de Irbid,Ahmed Ghazi,24,,normal,RSSSF
+200405-0025,Al-Hussein de Irbid,Mazen Adulsattar,41,,normal,RSSSF
+200405-0025,Al-Hussein de Irbid,Mohamed Raja,45,,normal,RSSSF
+200405-0025,Al-Hussein de Irbid,Hussein Alawneh,78,,normal,RSSSF
+200405-0026,Al-Baqa'a,Mustapha Shahda,47,,normal,RSSSF
+200405-0027,Kfarsoum,Mahmoud Rayahneh,24,,normal,RSSSF
+200405-0027,Kfarsoum,Mahmoud Rayahneh,68,,normal,RSSSF
+200405-0027,Al-Hussein de Irbid,Ahmed Hatamleh,29,,normal,RSSSF
+200405-0027,Al-Hussein de Irbid,Hussein Alawneh,38,,normal,RSSSF
+200405-0027,Al-Hussein de Irbid,Mazen Abdulsattar,60,,normal,RSSSF
+200405-0027,Al-Hussein de Irbid,Shadi Al-Khatib,90,,normal,RSSSF
+200405-0028,That Ras,Nizar Mahmoud,18,,normal,RSSSF
+200405-0028,That Ras,Ibrahim Al-Sha'ar,90,,normal,RSSSF
+200405-0028,Shabab Al-Ordon,Saher Hajjawi,24,,penalti,RSSSF
+200405-0028,Shabab Al-Ordon,Fadi Lafi,64,,normal,RSSSF
+200405-0029,Al-Faisaly de Amman,Haytham Al-Shboul,82,,normal,RSSSF
+200405-0030,Al-Wehdat,Ra'afat Ali,87,,penalti,RSSSF
+200405-0031,Al-Wehdat,Hassan Abdulfattah,28,,normal,RSSSF
+200405-0033,Al-Ramtha,Omar Ghazi,14,,normal,RSSSF
+200405-0033,Al-Ramtha,Ibrahim Al-Saqqar,69,,normal,RSSSF
+200405-0033,Al-Ramtha,Eissa Azayza,90,,normal,RSSSF
+200405-0033,That Ras,Khaled Jamil,4,,normal,RSSSF
+200405-0034,Shabab Al-Ordon,Ohman Al-Hasanat,77,,normal,RSSSF
+200405-0034,Shabab Al-Ordon,Bassam Al-Khatib,88,,normal,RSSSF
+200405-0034,Shabab Al-Ordon,Bassam Al-Khatib,90,,normal,RSSSF
+200405-0035,Al-Baqa'a,Rami Hamdan,15,,normal,RSSSF
+200405-0035,Al-Baqa'a,Mouayyed Abo-Keshek,85,,normal,RSSSF
+200405-0035,Al-Hussein de Irbid,Hatem Bani-Hani,46,,normal,RSSSF
+200405-0036,That Ras,Nizar Mahmoud,72,,normal,RSSSF
+200405-0036,Shabab Al-Hussein,Tayssir Amer,28,,normal,RSSSF
+200405-0036,Shabab Al-Hussein,Ghanem Hamarsheh,59,,normal,RSSSF
+200405-0036,Shabab Al-Hussein,Amjad Al-Shoaybi,68,,normal,RSSSF
+200405-0037,Al-Ahli de Amman,Hamdi Saeed,17,,normal,RSSSF
+200405-0037,Shabab Al-Ordon,Saher Hajjawi,16,,normal,RSSSF
+200405-0037,Shabab Al-Ordon,Saher Hajjawi,87,,normal,RSSSF
+200405-0038,Al-Ramtha,Eissa Azayzeh,90,,normal,RSSSF
+200405-0038,Kfarsoum,Mahmoud Al-Rayahneh,13,,normal,RSSSF
+200405-0038,Kfarsoum,Mahmoud Al-Rayahneh,58,,normal,RSSSF
+200405-0039,Al-Faisaly de Amman,Mouayyed Salim,11,,normal,RSSSF
+200405-0040,That Ras,Nizar Mahmoud,66,,normal,RSSSF
+200405-0040,Al-Wehdat,Ala'a Ibrahim,3,,normal,RSSSF
+200405-0040,Al-Wehdat,Ala'a Ibrahim,44,,normal,RSSSF
+200405-0041,Al-Baqa'a,Thabet A'abidat,5,,normal,RSSSF
+200405-0041,Al-Baqa'a,Othman Al-Khatib,10,,normal,RSSSF
+200405-0041,Al-Baqa'a,Mustapha Shahda,89,,normal,RSSSF
+200405-0041,Shabab Al-Ordon,Saher Hajjawi,74,,normal,RSSSF
+200405-0043,Al-Ramtha,Eissa Azayzeh,23,,normal,RSSSF
+200405-0043,Al-Ramtha,Eissa Azayzeh,44,,normal,RSSSF
+200405-0044,Al-Wehdat,Ala'a Ibrahim,2,,normal,RSSSF
+200405-0044,Al-Wehdat,Ala'a Ibrahim,13,,normal,RSSSF
+200405-0045,Al-Hussein de Irbid,Walid Bani-Yassine,79,,normal,RSSSF
+200405-0045,Al-Hussein de Irbid,Abdullah Al-Shayyab,87,,normal,RSSSF
+200405-0046,Al-Ramtha,Dia'a Zyabat,34,,normal,RSSSF
+200405-0046,Al-Baqa'a,Mustapha Shahda,20,,normal,RSSSF
+200405-0047,Shabab Al-Hussein,Maher Sarsour,10,,normal,RSSSF
+200405-0047,Shabab Al-Hussein,Ra'afat Hammad,90,,normal,RSSSF
+200405-0048,Kfarsoum,Mahmoud Rayahneh,44,,normal,RSSSF
+200405-0048,Al-Wehdat,Ala'a Ibrahim,5,,normal,RSSSF
+200405-0048,Al-Wehdat,Ala'a Ibrahim,30,,normal,RSSSF
+200405-0048,Al-Wehdat,Ra'afat Ali,14,,normal,RSSSF
+200405-0049,Shabab Al-Ordon,Fadi Lafi,71,,normal,RSSSF
+200405-0049,Al-Hussein de Irbid,Ibrahim Rayahneh,33,,normal,RSSSF
+200405-0050,Al-Ramtha,Dia'a Zyabat,17,,normal,RSSSF
+200405-0050,Al-Hussein de Irbid,Hatem Bani-Hani,22,,normal,RSSSF
+200405-0050,Al-Hussein de Irbid,Hatem Bani-Hani,73,,normal,RSSSF
+200405-0050,Al-Hussein de Irbid,Ibrahim Rayahneh,71,,normal,RSSSF
+200405-0051,Al-Ahli de Amman,Mohamed Al-Khawaja,88,,normal,RSSSF
+200405-0051,Al-Wehdat,Ala'a Ibrahim,52,,normal,RSSSF
+200405-0051,Al-Wehdat,Hassan Abdulfattah,82,,normal,RSSSF
+200405-0052,Shabab Al-Hussein,Ahmed Da'assan,33,,normal,RSSSF
+200405-0052,Al-Baqa'a,Mustapha Shahda,11,,penalti,RSSSF
+200405-0052,Al-Baqa'a,Mouayyed Abo-Keshek,45,,normal,RSSSF
+200405-0053,Al-Faisaly de Amman,Nader Jokhdar,17,,normal,RSSSF
+200405-0053,Al-Faisaly de Amman,Nader Jokhdar,20,,normal,RSSSF
+200405-0053,Al-Faisaly de Amman,Siraj Al-Tall,47,,normal,RSSSF
+200405-0054,Kfarsoum,Mahmoud Rayahneh,12,,normal,RSSSF
+200405-0054,That Ras,Mohamed Batayneh,18,,contra,RSSSF
+200405-0054,That Ras,Bahjat Hrayzat,77,,normal,RSSSF
+200405-0055,Al-Ramtha,Farid Al-Shanayneh,23,,normal,RSSSF
+200405-0055,Al-Ramtha,Farid Al-Shanayneh,58,,normal,RSSSF
+200405-0055,Shabab Al-Ordon,Fadi Lafi,9,,normal,RSSSF
+200405-0055,Shabab Al-Ordon,Fadi Lafi,57,,normal,RSSSF
+200405-0055,Shabab Al-Ordon,Bassam Al-Khatib,17,,normal,RSSSF
+200405-0055,Shabab Al-Ordon,Bassam Al-Khatib,81,,normal,RSSSF
+200405-0055,Shabab Al-Ordon,Saher Hajjawi,25,,normal,RSSSF
+200405-0056,Al-Baqa'a,Ashraf Shatat,53,,normal,RSSSF
+200405-0056,Al-Wehdat,Ala'a Ibrahim,15,,normal,RSSSF
+200405-0056,Al-Wehdat,Sufian Abdullah,82,,normal,RSSSF
+200405-0057,Al-Hussein de Irbid,Ibrahim Sedqi,18,,normal,RSSSF
+200405-0057,Al-Hussein de Irbid,Ahmed Ghazi,42,,normal,RSSSF
+200405-0057,Al-Hussein de Irbid,Ali Al-Shaqran,67,,normal,RSSSF
+200405-0057,Al-Hussein de Irbid,Omar Athamneh,78,,normal,RSSSF
+200405-0057,Shabab Al-Hussein,Ganem Hamarsheh,60,,penalti,RSSSF
+200405-0058,Al-Ahli de Amman,Mahmoud Khawja,9,,normal,RSSSF
+200405-0059,Al-Wehdat,Mahmoud Shilbayeh,18,,normal,RSSSF
+200405-0059,Al-Wehdat,Ala'a Ibrahim,45,,normal,RSSSF
+200405-0059,Al-Wehdat,Khaled Al-Khatib,80,,contra,RSSSF
+200405-0059,Al-Hussein de Irbid,Ibrahim Rayahneh,61,,normal,RSSSF
+200405-0059,Al-Hussein de Irbid,Mohamed Daboundi,73,,contra,RSSSF
+200405-0060,Shabab Al-Ordon,Issam Abou-Toq,12,,normal,RSSSF
+200405-0060,Shabab Al-Ordon,Ammar Al-Sharida,44,,normal,RSSSF
+200405-0060,Shabab Al-Ordon,Jamal Al-Wahidi,76,,normal,RSSSF
+200405-0060,Shabab Al-Ordon,Fadi Lafi,89,,normal,RSSSF
+200405-0061,Al-Baqa'a,Mustapha Shahda,17,,penalti,RSSSF
+200405-0061,Al-Baqa'a,Hisham Mohamed,84,,normal,RSSSF
+200405-0061,That Ras,Mohamed Jassem,49,,normal,RSSSF
+200405-0061,That Ras,Ibrahim Eissa,85,,normal,RSSSF
+200405-0062,Kfarsoum,Mamoud Rayahneh,11,,normal,RSSSF
+200405-0062,Kfarsoum,Mamoud Rayahneh,49,,normal,RSSSF
+200405-0063,Shabab Al-Hussein,Ghanem Hamarsheh,30,,normal,RSSSF
+200405-0063,Shabab Al-Hussein,Taysir Amer,51,,normal,RSSSF
+200405-0063,Shabab Al-Hussein,Amjad Al-Shoaybi,81,,normal,RSSSF
+200405-0063,Al-Ramtha,Ibrahim Al-Saqqar,33,,normal,RSSSF
+200405-0064,Al-Wehdat,Hassan Abdulfattah,39,,normal,RSSSF
+200405-0064,Al-Wehdat,Mahmoud Shilbayeh,88,,normal,RSSSF
+200405-0065,Kfarsoum,Mahmoud Rayahneh,88,,normal,RSSSF
+200405-0066,Al-Hussein de Irbid,Omar Athamneh,3,,normal,RSSSF
+200405-0066,Al-Hussein de Irbid,Omar Athamneh,58,,normal,RSSSF
+200405-0066,Al-Hussein de Irbid,Omar Athamneh,60,,normal,RSSSF
+200405-0066,Al-Hussein de Irbid,Mounif Ababneh,84,,normal,RSSSF
+200405-0066,Al-Hussein de Irbid,Hussein Alawneh,74,,normal,RSSSF
+200405-0066,That Ras,Nizar Mahmoud,73,,normal,RSSSF
+200405-0066,That Ras,Bahjat Hrayzat,76,,normal,RSSSF
+200405-0067,Shabab Al-Ordon,Saher Hajjaoui,7,,normal,RSSSF
+200405-0067,Shabab Al-Ordon,Bassam Al-Khatib,88,,normal,RSSSF
+200405-0067,Al-Faisaly de Amman,Khaled Saad,22,,normal,RSSSF
+200405-0067,Al-Faisaly de Amman,Khaled Saad,77,,normal,RSSSF
+200405-0067,Al-Faisaly de Amman,Nader Jokhdar,83,,normal,RSSSF
+200405-0068,Al-Faisaly de Amman,Mouayyed Salim,90,,normal,RSSSF
+200405-0069,Al-Ahli de Amman,Alaa Al-Moumny,55,,normal,RSSSF
+200405-0070,Al-Hussein de Irbid,Ibrahim Rayahneh,8,,normal,RSSSF
+200405-0070,Al-Hussein de Irbid,Ahmed Ghazi,29,,normal,RSSSF
+200405-0070,Al-Hussein de Irbid,Omar Athamneh,90,,normal,RSSSF
+200405-0070,Kfarsoum,Issam Turki,27,,normal,RSSSF
+200405-0070,Kfarsoum,Shaman Obaidat,79,,normal,RSSSF
+200405-0070,Kfarsoum,Mahmoud Rayahneh,90,,normal,RSSSF
+200405-0071,Shabab Al-Hussein,Abdullah Al-Qatati,26,,normal,RSSSF
+200405-0071,Shabab Al-Hussein,Ghanem Hamarsheh,67,,normal,RSSSF
+200405-0072,Al-Ramtha,Mahmoud Awaqbeh,11,,normal,RSSSF
+200405-0072,Al-Wehdat,Alaa Ibrahim,16,,normal,RSSSF
+200405-0072,Al-Wehdat,Alaa Ibrahim,23,,normal,RSSSF
+200405-0072,Al-Wehdat,Alaa Ibrahim,72,,normal,RSSSF
+200405-0072,Al-Wehdat,Raafat Ali,62,,normal,RSSSF
+200405-0073,Shabab Al-Ordon,Fadi Lafi,43,,normal,RSSSF
+200405-0073,Shabab Al-Ordon,Fadi Lafi,84,,normal,RSSSF
+200405-0073,Shabab Al-Ordon,Bassam Al-Khatib,62,,normal,RSSSF
+200405-0073,That Ras,Nizar Sameh,28,,normal,RSSSF
+200405-0074,Al-Wehdat,Alaa Ibrahim,33,,normal,RSSSF
+200405-0075,Shabab Al-Ordon,Saher Hajjawi,30,,normal,RSSSF
+200405-0075,Shabab Al-Ordon,Issam Abou -Touq,38,,normal,RSSSF
+200405-0075,Shabab Al-Ordon,Ammar Al-Sharidah,61,,normal,RSSSF
+200405-0075,Shabab Al-Ordon,Bassam Al-Khatib,67,,normal,RSSSF
+200405-0076,That Ras,Ali Al-Majali,52,,normal,RSSSF
+200405-0076,Al-Ramtha,Farid Al-Shanayneh,59,,normal,RSSSF
+200405-0076,Al-Ramtha,Khaled Qowayder,89,,normal,RSSSF
+200405-0077,Al-Ramtha,Eissa Azayzeh,33,,normal,RSSSF
+200405-0077,Al-Faisaly de Amman,Sama'an Halsa,61,,normal,RSSSF
+200405-0078,Al-Ahli de Amman,Anzour Nafash,90,,normal,RSSSF
+200405-0078,Al-Hussein de Irbid,Abdullah Al-Shayyab,2,,normal,RSSSF
+200405-0078,Al-Hussein de Irbid,Ahmed Hatamneh,22,,normal,RSSSF
+200405-0078,Al-Hussein de Irbid,Anas Al-Zaboun,50,,normal,RSSSF
+200405-0078,Al-Hussein de Irbid,Anas Al-Zaboun,67,,normal,RSSSF
+200405-0079,Al-Ahli de Amman,Hamdi Saeed,90,,normal,RSSSF
+200405-0080,Shabab Al-Ordon,Fadi Lafi,2,,normal,RSSSF
+200405-0080,Al-Ahli de Amman,Hamdi Saeed,53,,normal,RSSSF
+200405-0081,Shabab Al-Hussein,Taysir Amer,8,,normal,RSSSF
+200405-0081,Shabab Al-Hussein,Taysir Amer,35,,normal,RSSSF
+200405-0081,Shabab Al-Hussein,Taysir Amer,75,,normal,RSSSF
+200405-0081,Shabab Al-Hussein,Taysir Amer,85,,normal,RSSSF
+200405-0081,Shabab Al-Hussein,Ra'afat Hammad,84,,normal,RSSSF
+200405-0081,That Ras,Ibrahim Al-Sha'ar,35,,normal,RSSSF
+200405-0082,Kfarsoum,Mahmoud Al-Rayahneh,9,,normal,RSSSF
+200405-0082,Kfarsoum,Mahmoud Al-Rayahneh,48,,normal,RSSSF
+200405-0082,Kfarsoum,Shaman Obaidat,48,,normal,RSSSF
+200405-0082,Al-Ramtha,Ahmed Hayel,10,,normal,RSSSF
+200405-0082,Al-Ramtha,Omar Ghazi Awaqleh,32,,normal,RSSSF
+200405-0083,Al-Baqa'a,Othman Al-Khatib,14,,normal,RSSSF
+200405-0083,Al-Baqa'a,Ja'afar Hammad,90,,normal,RSSSF
+200405-0084,Al-Hussein de Irbid,Ammar Al-Zurayqi,41,,contra,RSSSF
+200405-0084,Al-Hussein de Irbid,Anas Al-Zaboun,55,,normal,RSSSF
+200405-0084,Al-Baqa'a,Rami Hamdan,34,,normal,RSSSF
+200405-0085,Al-Wehdat,Mahmoud Shilbayeh,13,,normal,RSSSF
+200405-0085,Al-Wehdat,Haytham Samerrine,17,,normal,RSSSF
+200405-0086,Al-Faisaly de Amman,Haytham Al-Shboul,89,,normal,RSSSF
+200405-0086,Al-Faisaly de Amman,Arkan Najib,90,,normal,RSSSF
+200405-0086,Al-Hussein de Irbid,Ahmed Ghazi,51,,normal,RSSSF
+200405-0086,Al-Hussein de Irbid,Anas Al-Zaboun,56,,normal,RSSSF
+200405-0086,Al-Hussein de Irbid,Anas Al-Zaboun,90,,normal,RSSSF
+200405-0086,Al-Hussein de Irbid,Omar Athamneh,79,,normal,RSSSF
+200405-0087,Shabab Al-Ordon,Fadi Lafi,20,,normal,RSSSF
+200405-0087,Shabab Al-Ordon,Amar Sharaydeh,65,,normal,RSSSF
+200405-0087,Shabab Al-Ordon,Bassam Al-Khatib,90,,normal,RSSSF
+200405-0087,Al-Baqa'a,Mohamed Abdulhalim,23,,normal,RSSSF
+200405-0087,Al-Baqa'a,Mouayyed Abou-Kishk,49,,normal,RSSSF
+200405-0087,Al-Baqa'a,Mohamed Jamal,90,,normal,RSSSF
+200405-0088,Al-Ahli de Amman,Ala'a Al-Moumny,28,,normal,RSSSF
+200405-0088,Al-Ahli de Amman,Anzour Nafash,29,,normal,RSSSF
+200405-0088,Al-Ahli de Amman,Anzour Nafash,57,,normal,RSSSF
+200405-0088,Al-Ramtha,Omar Ghazi,2,,normal,RSSSF
+200405-0089,Kfarsoum,Mahmoud Rayahneh,49,,normal,RSSSF
+200405-0089,Kfarsoum,Shaman Obaydat,67,,normal,RSSSF
+200405-0089,Shabab Al-Hussein,Ra'afat Hammad,48,,normal,RSSSF
+200405-0090,Al-Wehdat,Hassan Abdulfattah,7,,normal,RSSSF
+200405-0090,Al-Wehdat,Hassan Abdulfattah,66,,normal,RSSSF
+200405-0090,Al-Wehdat,Amer Zeeb,12,,normal,RSSSF
+200405-0090,Al-Wehdat,Amer Zeeb,31,,normal,RSSSF
+200405-0090,Al-Wehdat,Ala'a Ibrahim,22,,normal,RSSSF
+200405-0090,Al-Wehdat,Khaldoun Fahad,34,,normal,RSSSF
+200405-0090,Al-Wehdat,Khaldoun Fahad,71,,normal,RSSSF
+200405-0090,Al-Wehdat,Eissa Al-Sayyah,35,,normal,RSSSF
+200405-0090,Al-Wehdat,Eissa Al-Sayyah,55,,normal,RSSSF
+200405-0090,Al-Wehdat,Awad Ragheb,49,,normal,RSSSF
+200405-0090,Al-Wehdat,Ahmed Adulhalim,81,,normal,RSSSF
+200506-0001,Al-Yarmouk de Amman,Tarek Hazaem,14,,normal,RSSSF
+200506-0001,Al-Yarmouk de Amman,Alaa Jehad,36,,normal,RSSSF
+200506-0001,Al-Yarmouk de Amman,Mouhmed Hussain,43,,normal,RSSSF
+200506-0001,Al-Ramtha,Amjed Al Ersan,86,,normal,RSSSF
+200506-0001,Al-Ramtha,Khaeld Qoweder,90,,normal,RSSSF
+200506-0002,Al-Baqa'a,Moayed Abou Kishik,40,,normal,RSSSF
+200506-0002,Al-Baqa'a,Moayed Abou Kishik,46,,normal,RSSSF
+200506-0002,Shabab Al-Hussein,Maher Sarsoor,84,,normal,RSSSF
+200506-0003,Shabab Al-Ordon,Issam Abou Tawook,9,,normal,RSSSF
+200506-0003,Shabab Al-Ordon,Basam Al Kateeb,18,,normal,RSSSF
+200506-0003,Shabab Al-Ordon,Saleh Al Nemer,29,,normal,RSSSF
+200506-0003,Shabab Al-Ordon,Fadi Lafi,67,,normal,RSSSF
+200506-0003,Kfarsoum,Suliman Azam,67,,normal,RSSSF
+200506-0004,Al-Hussein de Irbid,Omar Athamna,20,,normal,RSSSF
+200506-0004,Al-Hussein de Irbid,Omar Athamna,43,,normal,RSSSF
+200506-0004,Al-Hussein de Irbid,Ahmed Hatamlah,29,,normal,RSSSF
+200506-0004,Al-Jazeera de Amman,Ahmed Hayel,90,,normal,RSSSF
+200506-0005,Shabab Al-Ordon,Basam Al Khateeb,27,,normal,RSSSF
+200506-0005,Shabab Al-Ordon,Basam Al Khateeb,45,,normal,RSSSF
+200506-0006,Al-Baqa'a,Moaeed Abo Kishik,84,,normal,RSSSF
+200506-0008,Al-Ramtha,Adel Abo Hodab,31,,normal,RSSSF
+200506-0008,Al-Ramtha,Tarek Al Misri,88,,normal,RSSSF
+200506-0008,Kfarsoum,Abdallah Mithqal,29,,normal,RSSSF
+200506-0009,Kfarsoum,Mouhamed Habis,82,,normal,RSSSF
+200506-0009,Al-Yarmouk de Amman,Salah al Agrami,38,,normal,RSSSF
+200506-0009,Al-Yarmouk de Amman,Mouhamed Jaber,89,,normal,RSSSF
+200506-0010,Shabab Al-Hussein,Mouhamed Hadi,30,,normal,RSSSF
+200506-0010,Shabab Al-Hussein,Alaa Matalqa,32,,normal,RSSSF
+200506-0010,Al-Jazeera de Amman,Bahaa Abdulmonam,26,,normal,RSSSF
+200506-0010,Al-Jazeera de Amman,Walid Al Khalidi,74,,normal,RSSSF
+200506-0010,Al-Jazeera de Amman,Ahmed Hail,85,,normal,RSSSF
+200506-0011,Al-Ramtha,Mostafah Shehda,20,,normal,RSSSF
+200506-0011,Al-Ramtha,Hassan Abdel Fatah,65,,normal,RSSSF
+200506-0011,Al-Wehdat,Fareed Al Shenanyah,70,,penalti,RSSSF
+200506-0011,Al-Wehdat,Fareed Al Shenanyah,89,,penalti,RSSSF
+200506-0014,Kfarsoum,Mahmoud Al Reyahna,31,,normal,RSSSF
+200506-0014,Kfarsoum,Mahmoud Al Reyahna,48,,normal,RSSSF
+200506-0014,Al-Wehdat,Nader Jo Khadar,5,,normal,RSSSF
+200506-0014,Al-Wehdat,Hasan Abdel Fatah,38,,normal,RSSSF
+200506-0014,Al-Wehdat,Amer Theeb,63,,normal,RSSSF
+200506-0015,Al-Faisaly de Amman,Drako,18,,normal,RSSSF
+200506-0015,Al-Faisaly de Amman,Drako,47,,normal,RSSSF
+200506-0015,Al-Faisaly de Amman,Seraj Al Tal,77,,normal,RSSSF
+200506-0016,Al-Ramtha,Fared Al Shanayna,30,,normal,RSSSF
+200506-0016,Al-Hussein de Irbid,Omar Athamna,2,,normal,RSSSF
+200506-0017,Al-Baqa'a,Rami Hamdan,44,,normal,RSSSF
+200506-0017,Al-Baqa'a,Thabet Ebedat,90,,normal,RSSSF
+200506-0017,Shabab Al-Ordon,Saher Hajawi,28,,normal,RSSSF
+200506-0017,Shabab Al-Ordon,Bassam Al Khateeb,37,,normal,RSSSF
+200506-0017,Shabab Al-Ordon,Bassam Al Khateeb,60,,normal,RSSSF
+200506-0017,Shabab Al-Ordon,Issam Abo Took,56,,normal,RSSSF
+200506-0017,Shabab Al-Ordon,Fadi Lafi,86,,normal,RSSSF
+200506-0018,Al-Faisaly de Amman,Hathem Al Sheboul,68,,normal,RSSSF
+200506-0018,Al-Faisaly de Amman,Abdel Hadi Mahama,70,,normal,RSSSF
+200506-0019,Kfarsoum,Mahmoud Al Rayahna,36,,normal,RSSSF
+200506-0019,Kfarsoum,Suleman Obedat,90,,normal,RSSSF
+200506-0019,Al-Hussein de Irbid,Abdallah Al Sheyab,78,,normal,RSSSF
+200506-0020,Shabab Al-Hussein,Maher Sarsoor,34,,normal,RSSSF
+200506-0020,Shabab Al-Hussein,Alaa Matalqa,83,,normal,RSSSF
+200506-0020,Shabab Al-Ordon,Basam al Khateeb,23,,normal,RSSSF
+200506-0020,Shabab Al-Ordon,Shadi abo Hishhish,45,,normal,RSSSF
+200506-0020,Shabab Al-Ordon,Othman Al Hasanat,79,,normal,RSSSF
+200506-0021,Al-Ramtha,Fared Al Shanynah,25,,normal,RSSSF
+200506-0022,Kfarsoum,Mohamed Al Bataina,22,,normal,RSSSF
+200506-0022,Al-Baqa'a,Moayad Abo Kishik,26,,normal,RSSSF
+200506-0022,Al-Baqa'a,Mohamed Abdel Haleem,82,,normal,RSSSF
+200506-0022,Al-Baqa'a,Mohamed Abdel Haleem,90,,normal,RSSSF
+200506-0023,Al-Faisaly de Amman,Abdel Hadi Maharmah,9,,normal,RSSSF
+200506-0023,Al-Faisaly de Amman,Seraj Al Tal,89,,normal,RSSSF
+200506-0024,Shabab Al-Hussein,Maher Sarsoor,71,,normal,RSSSF
+200506-0024,Al-Ramtha,Omar Gazi,74,,normal,RSSSF
+200506-0024,Al-Ramtha,Badran Al Shagran,77,,normal,RSSSF
+200506-0025,Al-Jazeera de Amman,Hani al Misri,19,,normal,RSSSF
+200506-0025,Al-Jazeera de Amman,Ahmed Hail,35,,normal,RSSSF
+200506-0025,Al-Jazeera de Amman,Ahmed Hail,90,1,normal,RSSSF
+200506-0025,Shabab Al-Ordon,Bahaa Abdel Monam,4,,contra,RSSSF
+200506-0025,Shabab Al-Ordon,Wasim Al Bazor,74,,normal,RSSSF
+200506-0025,Shabab Al-Ordon,Wasim Al Bazor,80,,normal,RSSSF
+200506-0025,Shabab Al-Ordon,Al Khateeb,82,,normal,RSSSF
+200506-0025,Shabab Al-Ordon,Fadi Lafi,90,2,normal,RSSSF
+200506-0026,Al-Faisaly de Amman,Abdel Hadi Maharmah,37,,normal,RSSSF
+200506-0026,Al-Wehdat,Rafat Ali,26,,normal,RSSSF
+200506-0027,Al-Yarmouk de Amman,Nael Al Dahlah,90,,normal,RSSSF
+200506-0027,Al-Hussein de Irbid,Ibrahim Al Riyahna,84,,normal,RSSSF
+200506-0027,Al-Hussein de Irbid,Othman Obidat,87,,normal,RSSSF
+200506-0028,Al-Wehdat,Mahmoud Shilbayah,74,,normal,RSSSF
+200506-0028,Al-Wehdat,Hasan Abdel Fataah,80,,normal,RSSSF
+200506-0028,Al-Baqa'a,Ali Jawad,52,,normal,RSSSF
+200506-0029,Shabab Al-Ordon,Fadi Lafi,49,,normal,RSSSF
+200506-0029,Shabab Al-Ordon,Fadi Lafi,90,,normal,RSSSF
+200506-0031,Kfarsoum,Omar Hamzah,31,,normal,RSSSF
+200506-0031,Kfarsoum,Kamal Azam,46,,normal,RSSSF
+200506-0031,Kfarsoum,Fadi Obidat,85,,normal,RSSSF
+200506-0031,Shabab Al-Hussein,Alaa Matalqa,1,,normal,RSSSF
+200506-0031,Shabab Al-Hussein,Mouhamed Kher,36,,normal,RSSSF
+200506-0031,Shabab Al-Hussein,Mouhamed Hadi,62,,normal,RSSSF
+200506-0032,Al-Hussein de Irbid,Hatim Aqel,43,,contra,RSSSF
+200506-0032,Al-Faisaly de Amman,Khaled Saad,30,,normal,RSSSF
+200506-0032,Al-Faisaly de Amman,Qosai Abou Aliyah,62,,normal,RSSSF
+200506-0032,Al-Faisaly de Amman,Abdel Hadi Maharmah,68,,normal,RSSSF
+200506-0033,Al-Wehdat,Basim Fathi,30,,normal,RSSSF
+200506-0033,Al-Wehdat,Rafat Ali,62,,normal,RSSSF
+200506-0033,Al-Wehdat,Mahmoud Shilbaya,90,,normal,RSSSF
+200506-0034,Al-Wehdat,Mahmoud Shilbayah,4,,normal,RSSSF
+200506-0034,Al-Wehdat,Mouhamed Daboundi,45,,normal,RSSSF
+200506-0034,Al-Wehdat,Ossama Al Khateeb,90,,contra,RSSSF
+200506-0034,Shabab Al-Hussein,Mouhamed Hadi,5,,normal,RSSSF
+200506-0034,Shabab Al-Hussein,Amjed Al Sheebi,10,,normal,RSSSF
+200506-0034,Shabab Al-Hussein,Mouhamed Kher,57,,normal,RSSSF
+200506-0035,Al-Hussein de Irbid,Walid Bani Yas,18,,normal,RSSSF
+200506-0035,Al-Baqa'a,Moayed Abou Kishik,42,,normal,RSSSF
+200506-0035,Al-Baqa'a,Mouhamed Abdel Haleem,80,,normal,RSSSF
+200506-0036,Al-Yarmouk de Amman,Alaa Razoq,65,,normal,RSSSF
+200506-0036,Shabab Al-Ordon,Nezar Mahmoud,31,,normal,RSSSF
+200506-0036,Shabab Al-Ordon,Fadi Lafi,63,,normal,RSSSF
+200506-0036,Shabab Al-Ordon,Saher Hijazi,84,,normal,RSSSF
+200506-0037,Al-Faisaly de Amman,Khaled Saad,40,,normal,RSSSF
+200506-0037,Al-Faisaly de Amman,Abdel Hadi Maharma,83,,normal,RSSSF
+200506-0037,Al-Ramtha,Badran Al Shagran,46,,normal,RSSSF
+200506-0037,Al-Ramtha,Ibrahim Al Saqar,65,,normal,RSSSF
+200506-0039,Al-Faisaly de Amman,Hatham Al Shebool,43,,normal,RSSSF
+200506-0045,Al-Hussein de Irbid,Omar Athamnah,37,,normal,RSSSF

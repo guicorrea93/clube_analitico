@@ -1,0 +1,364 @@
+"""Temporadas da liga jordaniana em fases (2003/04: a fase preliminar em turno único, depois o grupo do título e o do
+rebaixamento), pela página da RSSSF. Cópia do coleta/irq-1/parte2.py (o mesmo mecanismo).
+
+Cada temporada tem em FASES as suas fases, na ordem: o nome, o tipo ("grupos", "liga" ou "mata_mata") e o trecho da
+página (do título "ini" até o título "fim", sem contar as linhas de índice com "|"). O trecho é lido com
+ler_rsssf.pagina(tp, trecho). Classificação: cada fase, da última para a primeira, pela posição e pelos pontos; os
+números somam as tabelas das fases.
+
+Uso: chamado pelo importar.py (edicao(of, I), com I o módulo do importar).
+"""
+from __future__ import annotations
+
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+import fontes as F  # noqa: E402
+import ler_rsssf as L  # noqa: E402
+
+SF, TL, FI = "Semifinais", "Disputa do 3º lugar", "Final"
+FASES: dict[str, list[dict]] = {
+    "2003/04": [
+        {"fase": "Primeira fase", "tipo": "liga", "ini": "Preliminary Round", "fim": "Championship Playoff"},
+        {"fase": "Grupo do título", "tipo": "liga", "ini": "Championship Playoff", "fim": "Relegation Playoff"},
+    ],
+}
+# rebaixados que a tabela não marca (2003/04: o grupo do rebaixamento sem resultados; RSSSF: "results not known;
+# relegated: Al-Jazeera and Al-Yarmouk")
+REBAIXADOS = {"2003/04": {"Al-Jazeera de Amman", "Al-Yarmouk de Amman"}}
+# o título do grupo, na coluna 0 ("Group 1 (North)", "Group 3a (Central; ...)", "Northern Group")
+GRUPO = re.compile(r"^(?:Group\s+(\w+)(?:\s*\(([^);]*))?|(Northern|Southern|Central|Baghdad|Western|Euphrates)\s+Group)\b")
+PT = {"North": "Norte", "South": "Sul", "Central": "Centro", "Northern": "Norte", "Southern": "Sul", "Baghdad": "Bagdá",
+      "Western": "Oeste", "Euphrates": "Eufrates"}
+# 1988/89, grupo de Bagdá: vitórias e empates divididos ("8/6 3/0": 8 vitórias por 2 gols ou mais, que valiam 3
+# pontos, e 6 que valiam 2; 3 empates ganhos nos pênaltis, que valiam 1, e 0 perdidos)
+DIVIDIDA = re.compile(r"^(\s*\d+\.\S.*?\s+\d+)\s+(\d+)/(\d+)\s+(\d+)/(\d+)\s+(\d+)(\s+\d+-\s*\d+\s+\d+.*)$")
+PEN = re.compile(r"(\d+)-(\d+)\s*pen", re.I)
+
+
+def _grupo(linha: str) -> str | None:
+    if linha[:1].isspace() or "|" in linha:
+        return None
+    m = GRUPO.match(linha)
+    if not m:
+        return None
+    if m.group(3):
+        return f"Grupo {PT[m.group(3)]}"
+    reg = (m.group(2) or "").strip()
+    reg = " ".join(PT.get(w, w) for w in reg.split())
+    return f"Grupo {m.group(1)}" + (f" ({reg})" if reg else "")
+
+
+def _trechos(tp: str) -> list[tuple[dict, list[str]]]:
+    linhas = L.texto(tp).split("\n")
+    saida, de = [], 0
+    for f in FASES[tp]:
+        ok = lambda k, t: linhas[k].strip().startswith(t) and "|" not in linhas[k]
+        i = next(k for k in range(de, len(linhas)) if ok(k, f["ini"]))
+        j = next(k for k in range(i + 1, len(linhas)) if ok(k, f["fim"]))
+        trecho = [DIVIDIDA.sub(lambda m: f"{m.group(1)} {int(m.group(2)) + int(m.group(3))} "
+                                         f"{int(m.group(4)) + int(m.group(5))} {m.group(6)}{m.group(7)}", l) for l in linhas[i:j]]
+        saida.append((f, trecho))
+        de = i
+    return saida
+
+
+def _tabelas(tp: str, trecho: list[str], p: dict, tipo: str) -> dict[str, list[dict]]:
+    """grupo -> a última tabela do grupo no trecho (a final)."""
+    cab = {}
+    g = ""
+    for k, l in enumerate(trecho, 1):
+        x = _grupo(l)
+        if x:
+            g = x
+        cab[k] = g
+    blocos: list[tuple[str, list[dict]]] = []
+    for x in p["tabelas"]:
+        g = cab[x["_linha"]] if tipo == "grupos" else ""
+        ant = blocos[-1] if blocos else None
+        # a mesma tabela: só linhas de separação ("- - -", "-----") entre as duas linhas, e a posição sem voltar a 1 (a
+        # ordem às vezes vem trocada: "5., 7., 6., 9., 8.", 2015/16)
+        entre = trecho[ant[1][-1]["_linha"]:x["_linha"] - 1] if ant else []
+        cont = ant and ant[0] == g and all(re.fullmatch(r"[\s-]*", l) for l in entre) and len(entre) <= 2 and \
+            (x["pos"] != 1 or x.get("empatado"))
+        if cont:
+            ant[1].append(x)
+        else:
+            blocos.append((g, [x]))
+    final = {}
+    for g, t in blocos:
+        final[g] = F._com_clube(t, tp)
+    return final
+
+
+def _participantes(tp: str, trecho: list[str]) -> dict[str, list[str]]:
+    """1988/89: os grupos regionais sem resultados (só a lista "Qualified:" / "Other Participants:")."""
+    saida, g, lendo = defaultdict(list), "", False
+    for l in trecho:
+        x = _grupo(l)
+        if x:
+            g, lendo = x, False
+            continue
+        s = l.strip()
+        if s in ("Qualified:", "Other Participants:"):
+            lendo = True
+            continue
+        if lendo and l.startswith("  ") and s:
+            saida[g].append(F._c(s, tp))
+        elif not s:
+            continue
+        else:
+            lendo = False
+    return dict(saida)
+
+
+def _penaltis_cruzada(tp: str, trecho: list[str], jogos: list[dict]) -> None:
+    """1988/89, grupo de Bagdá: as disputas de pênaltis no fim da linha da tabela de confrontos ("Jai 7-6", o clube da
+    linha em casa) e "*" como prorrogação."""
+    cods, nomes, pens = [], [], []
+    for l in trecho:
+        if re.match(r"^\s{10,}([A-Z][a-z]{2}\s+){4,}", l):
+            cods, nomes, pens = re.split(r"\s{2,}(?=[a-z])", l.strip())[0].split(), [], []
+            continue
+        if not cods or not l[:1].strip() or " xxx" not in l:
+            continue
+        mand = F._c(l[:25].strip(), tp)
+        nomes.append(mand)
+        m = re.search(r"\s{2}((?:[A-Z][a-z]{2} \d+-\d+/?)+)\s*$", l)
+        pens += [(mand, cod, int(a), int(b)) for cod, a, b in re.findall(r"([A-Z][a-z]{2}) (\d+)-(\d+)", m.group(1))] if m else []
+        if len(nomes) == len(cods):
+            for mand, cod, a, b in pens:
+                vis = nomes[cods.index(cod)]
+                for j in jogos:
+                    if (j["mandante"], j["visitante"]) == (mand, vis) and j["gm"] == j["gv"]:
+                        j["pm"], j["pv"], j["prorrogacao"] = a, b, True   # o empate ia à prorrogação e aos pênaltis
+            cods = []
+    for j in jogos:   # "*": depois da prorrogação
+        if "*" in (j.get("obs_fonte") or ""):
+            j["prorrogacao"] = True
+
+
+def _mata_mata(tp: str, f: dict, p: dict, fid: str) -> list[dict]:
+    saida = []
+    for x in p["jogos"]:
+        txt = f"{x['obs']} {x.get('autores', '')}"
+        m, v = F._c(x["mandante"], tp), F._c(x["visitante"], tp)
+        perna = 1 if re.match(r"(?i)^first legs?", x["secao"]) else 2 if re.match(r"(?i)^second legs?", x["secao"]) else None
+        pen = PEN.search(txt)
+        publico, autores = F._publico(x.get("autores", ""))
+        j = F._novo(m, v, x["gm"], x["gv"], x["data"], "RSSSF", fid, fase=f["fase"], perna=perna, publico=publico,
+                    autores=autores, obs_fonte=x["obs"], secao=x["secao"], awd=x.get("awd", False), campo=x.get("campo"),
+                    prorrogacao=bool(re.search(r"(?i)\baet\b|extra time", txt)) or bool(pen))
+        if pen:
+            j["pm"], j["pv"] = int(pen.group(1)), int(pen.group(2))
+        saida.append(j)
+    return saida
+
+
+def edicao(of: dict, I) -> dict:
+    tp = of["temporada"]
+    r = {"of": of, "tp": tp, "jogos": [], "clf": [], "pub": [], "fases": [], "difs": [], "obs": [], "conf": {},
+         "fonte_jogos": "RSSSF", "fonte_tabela": "RSSSF", "pv": None, "esperados": None, "esperados_total": None,
+         "formato": "", "n": 0, "ordem_fase": {}}
+    if tp in I.TEXTO_TEMPORADA:
+        r["obs"].append(I.TEXTO_TEMPORADA[tp])
+    r["obs"] += [v for k, v in I.TABELA_RSSSF.items() if k == tp or k.startswith(tp + "/")]
+    fid = L.ARQUIVO[tp][:-5]
+    grupos_fase: list[tuple[dict, dict[str, list[dict]]]] = []
+    sem_numeros: dict[str, list[str]] = {}
+    esperados = n_conf = 0
+    for o, (f, trecho) in enumerate(_trechos(tp)):
+        r["ordem_fase"][f["fase"]] = o
+        p = L.pagina(tp, trecho)
+        if f["tipo"] == "mata_mata":
+            r["jogos"] += _mata_mata(tp, f, p, fid)
+            continue
+        tabs = _tabelas(tp, trecho, p, f["tipo"])
+        if tp == "1988/89" and f["fase"] == "Fase regional":
+            for g, nomes in _participantes(tp, trecho).items():
+                sem_numeros[g] = nomes
+        p["jogos"] = [x for x in p["jogos"] if not (f.get("sem_secao") and re.match(f["sem_secao"], x["secao"]))]
+        jogos = F.rsssf_jogos(tp, p, todos=True)
+        if tp == "1988/89":
+            _penaltis_cruzada(tp, trecho, jogos)
+        for c in p["cruzadas"]:   # turno único: a tabela de confrontos só tem a metade de cima e não diz o mando
+            pares = {(x["mandante"], x["visitante"]) for x in c}
+            if not any((v, m) in pares for m, v in pares):
+                for j in jogos:
+                    if j.get("cruzada") and j["secao"] == c[0]["titulo"]:
+                        j["obs"].append("turno único: o mando não é conhecido (a tabela de confrontos da RSSSF só tem a "
+                                        "metade de cima; fica a ordem dela)")
+        grupo_de = {x["clube"]: g for g, t in tabs.items() for x in t}
+        for j in jogos:
+            gs = {grupo_de.get(j["mandante"]), grupo_de.get(j["visitante"])}
+            if len(gs) != 1 or None in gs:
+                r["difs"].append(f"{f['fase']}: jogo sem grupo {j['mandante']} x {j['visitante']} ({j['data']})")
+                continue
+            j.update(fase=f["fase"], grupo=gs.pop())
+            r["jogos"].append(j)
+        # conferência de cada grupo: a tabela calculada dos jogos x a da RSSSF
+        for g, t in tabs.items():
+            pv = I.pontos_vitoria(t)
+            esp = sum(x["jogos"] or 0 for x in t) // 2   # os jogos da tabela (vale com quem desistiu ou entrou no meio)
+            js = [j for j in r["jogos"] if j["fase"] == f["fase"] and j["grupo"] == g]
+            esperados += esp
+            n_conf += min(len(js), esp)
+            if len(js) > esp:
+                r["difs"].append(f"{f['fase']} {g}: {len(js)} jogos para {esp} esperados")
+            if pv and js and len(js) >= esp:
+                calc = I.tabela([dict(j, fase="Liga") for j in js], pv)
+                for x in t:
+                    cc = calc.get(x["clube"], {})
+                    pub = {"jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
+                           "gols_pro": x["gp"], "gols_contra": x["gc"]}
+                    if any(cc.get(k) != v for k, v in pub.items()):
+                        r["difs"].append(f"tabela, {f['fase']} {g}, {x['clube']}: RSSSF {pub}, jogos { {k: cc.get(k) for k in pub} }")
+            elif js and len(js) < esp:
+                r["obs"].append(f"{f['fase']}{' ' + g if g else ''}: {len(js)} dos {esp} jogos na RSSSF")
+        grupos_fase.append((f, tabs))
+    r["esperados"], r["n_conf"] = esperados, n_conf
+    r["esperados_total"] = esperados + sum(1 for j in r["jogos"] if j["fase"] in (SF, TL, FI) or "Desempate" in j["fase"])
+    # autores
+    for j in r["jogos"]:
+        if j["autores"] and j["gm"] is not None:
+            j["gols"], txt = I.autores(j)
+            if txt and not j["gols"]:
+                j["gols_texto"] = txt
+    r["clf"], r["pub"] = classificacao(tp, of, grupos_fase, sem_numeros, r, I)
+    r["n"] = len(r["clf"])
+    r["pv"] = next((I.pontos_vitoria(t) for _, tabs in reversed(grupos_fase) for t in tabs.values() if I.pontos_vitoria(t)), None)
+    r["fases"] = fases(tp, grupos_fase, r["jogos"])
+    r["formato"] = formato(tp, r, grupos_fase)
+    return r
+
+
+def _vencedor_serie(js: list[dict], I) -> tuple[str, str] | None:
+    """(vencedor, perdedor) do confronto: no jogo único, pelo placar ou pelos pênaltis; na ida e volta, pelo agregado e
+    pelos pênaltis da volta."""
+    if not js:
+        return None
+    a, b = js[0]["mandante"], js[0]["visitante"]
+    if len(js) == 1:
+        v = I.vencedor(js[0])
+        return (v, b if v == a else a) if v else None
+    ga = sum(j["gm"] if j["mandante"] == a else j["gv"] for j in js)
+    gb = sum(j["gv"] if j["mandante"] == a else j["gm"] for j in js)
+    if ga != gb:
+        return (a, b) if ga > gb else (b, a)
+    ult = js[-1]
+    if ult["pm"] is not None:
+        v = ult["mandante"] if ult["pm"] > ult["pv"] else ult["visitante"]
+        return v, b if v == a else a
+    return None
+
+
+def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: dict, I) -> tuple[list, list]:
+    camp = of["campeao"]
+    jogos = r["jogos"]
+    topo, notas = [], {}
+
+    def series(fase: str) -> list[list[dict]]:
+        por = defaultdict(list)
+        for j in jogos:
+            if j["fase"] == fase:
+                por[frozenset((j["mandante"], j["visitante"]))].append(j)
+        return list(por.values())
+
+    for fase, nomes in ((FI, ("campeão", "vice")), (TL, ("3º lugar", "4º lugar"))):
+        for s in series(fase):
+            res = _vencedor_serie(s, I)
+            if res:
+                for c, nome in zip(res, nomes):
+                    if c not in topo:
+                        topo.append(c)
+                        notas[c] = nome
+    for s in series(SF):
+        res = _vencedor_serie(s, I)
+        if res and res[1] not in topo:
+            topo.append(res[1])
+            notas[res[1]] = "semifinalista"
+    if camp and topo and topo[0] != camp:
+        r["difs"].append(f"o campeão da lista ({camp}) não é o vencedor da final ({topo[0]})")
+    pub, linha_de = [], defaultdict(list)
+    for f, tabs in grupos_fase:
+        for g, t in tabs.items():
+            for x in t:
+                pub.append({"fase": f["fase"], "grupo": g, "posicao": x["pos"], "nome_fonte": x["nome"], "clube": x["clube"],
+                            "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
+                            "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
+                            "fonte": f"RSSSF ({L.ARQUIVO[tp][:-5]}: {f['fase']}{', ' + g if g else ''})"})
+                linha_de[x["clube"]].append((f, t, x))
+    ordem = list(topo)
+    for f, tabs in reversed(grupos_fase):
+        resto = [x for t in tabs.values() for x in t if x["clube"] not in ordem]
+        resto.sort(key=lambda x: (x["pos"] or 99, -(x["pontos"] or 0), -((x["gp"] or 0) - (x["gc"] or 0)), -(x["gp"] or 0)))
+        for x in resto:
+            ordem.append(x["clube"])
+            notas.setdefault(x["clube"], f"{f['fase'].lower()}" + (f", {x['pos']}º no grupo" if x["pos"] and f["tipo"] == "grupos" else ""))
+    for g, nomes in sem_numeros.items():
+        for c in nomes:
+            if c not in ordem:
+                ordem.append(c)
+                notas[c] = f"fase regional ({g}; a RSSSF não tem os resultados)"
+    clf = []
+    for i, c in enumerate(ordem, 1):
+        ls = linha_de.get(c, [])
+        soma = lambda k: sum(x[k] for _, _, x in ls) if ls and all(x[k] is not None for _, _, x in ls) else None
+        ajuste = 0
+        for _, t, x in ls:
+            pv = I.pontos_vitoria(t)
+            if pv and x["v"] is not None and x["pontos"] is not None:
+                ajuste += x["pontos"] - (pv * x["v"] + x["e"])
+        if ajuste:
+            r["obs"].append(f"{c}: {ajuste:+d} ponto(s) nas tabelas da RSSSF (punição ou bônus)")
+        caiu = c in REBAIXADOS.get(tp, ()) or any(re.search(r"(?i)^relegated|demot", x.get("obs_bruta") or x.get("obs") or "")
+                                                  for _, _, x in ls)
+        clf.append({"posicao": i, "clube": c, "jogos": soma("jogos"), "vitorias": soma("v"), "empates": soma("e"),
+                    "derrotas": soma("d"), "gols_pro": soma("gp"), "gols_contra": soma("gc"), "pontos": soma("pontos"),
+                    "ajuste_pontos": ajuste or "", "situacao": "campeao" if camp and c == camp else "rebaixado" if caiu else "",
+                    "fonte": "RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada)",
+                    "observacao": notas.get(c, "")})
+    fases_mm = {j["fase"] for j in jogos}
+    if FI in fases_mm:
+        txt = "campeão e vice pela final, " + ("3º e 4º pela disputa do 3º lugar, " if TL in fases_mm else "") + \
+              ("os semifinalistas, " if SF in fases_mm and TL not in fases_mm else "") + "depois cada fase"
+    else:
+        txt = "cada fase"
+    r["obs"].append(f"classificação: {txt}, da última para a primeira, pela posição no grupo e pelos pontos" +
+                    ("; os números somam as tabelas das fases de grupos (sem o mata-mata)" if len(grupos_fase) > 1 or FI in fases_mm
+                     else ""))
+    return clf, pub
+
+
+def fases(tp: str, grupos_fase: list, jogos: list) -> list[tuple]:
+    saida = []
+    tabs_de = {f["fase"]: (f, tabs) for f, tabs in grupos_fase}
+    for f in FASES[tp]:
+        if f["fase"] in tabs_de:
+            _, tabs = tabs_de[f["fase"]]
+            ng = len(tabs) + (len(_SEM.get(tp, ())) if f["fase"] == "Fase regional" else 0)
+            saida.append((f["fase"], "liga" if f["tipo"] == "liga" else "grupos", "pontos_corridos", "" if f["tipo"] == "liga" else ng))
+        else:
+            js = [j for j in jogos if j["fase"] == f["fase"]]
+            if js:
+                saida.append((f["fase"], "mata_mata", "ida_volta" if any(j["perna"] for j in js) else "jogo_unico", ""))
+    return saida
+
+
+_SEM: dict = {}
+
+
+def formato(tp: str, r: dict, grupos_fase: list) -> str:
+    partes = []
+    for f in FASES[tp]:
+        g = next((t for ff, t in grupos_fase if ff["fase"] == f["fase"]), None)
+        if g is not None:
+            ng = len(g) + (len(_SEM.get(tp, ())) if f["fase"] == "Fase regional" else 0)
+            partes.append(f"{f['fase'].lower()}" + ("" if f["tipo"] == "liga" or ng == 1 else f" ({ng} grupos)"))
+        elif any(j["fase"] == f["fase"] for j in r["jogos"]):
+            partes.append(f["fase"].lower())
+    return ", ".join(partes) + (" (abandonada)" if r["of"].get("sem_campeao") else "")

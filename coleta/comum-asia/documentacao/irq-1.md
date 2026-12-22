@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 14216 (14216 com placar); **gols:** 32295; **gols com autor:** 5016 (16%); **cartões:** 0.
 - **Clubes:** 80; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 53 edições; **tabelas publicadas guardadas para conferência:** 1088 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fd2311c8.
+- **No banco:** ainda não; **último commit do pacote:** 32fe060c.
 - **Observação da competição:** liga nacional desde 1974/75 (Iraqi National League, Iraqi Premier League e, desde 2023/24, Iraq Stars League); a liga de Bagdá (1948 a 1973) não entra
 
 ## 2. Edições, fontes e regras
