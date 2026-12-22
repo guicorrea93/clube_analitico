@@ -25,7 +25,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Cook Islands Cup | 45 (1950–2026) | 17 | 104 | 0 | 0 | 8 | 0 / 0 | não | 960778f4 | 0 | [cok-copa](cok-copa.md) |
 | Copa de Samoa | 9 (1997–2014) | 3 | 58 | 0 | 0 | 22 | 0 / 0 | não | ff23b43e | 0 | [sam-copa](sam-copa.md) |
 | FFAS President's Cup | 4 (2010–2014) | 0 | 17 | 0 | 0 | 16 | 0 / 0 | não | d230cb0b | 0 | [asa-copa](asa-copa.md) |
-| Copa de Tonga | 18 (1981–2024/25) | 8 | 55 | 0 | 0 | 32 | 0 / 0 | não | — | 0 | [tga-copa](tga-copa.md) |
+| Copa de Tonga | 18 (1981–2024/25) | 8 | 55 | 0 | 0 | 32 | 0 / 0 | não | 5dd5645e | 0 | [tga-copa](tga-copa.md) |
+| Campeonato Tuvaluano | 35 (1980–2026) | 23 | 183 | 0 | 0 | 13 | 9 / 0 | não | — | 0 | [tuv-1](tuv-1.md) |
 
 ## Pendências de todas as competições
 
@@ -109,6 +110,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **asa-copa:** A FFAS President's Cup: 2010 (completa), 2012 e 2013 (só a final, RSSSF) e 2014 (só a final, pelo site da FFAS; sem data). Não houve em 2011 nem depois de 2014. Clubes = os da asa-1.
 - **tga-copa:** A série de copas de clubes de Tonga (Tongatapu) pela lista de copas da RSSSF: Tonga Chronicle Cup (anos 1980), Coca-Cola Trophy (1994), Knock-Out Competition (2002), TFA Cup (2003, 2009) e Challenge Cup (2011, 2020, 2024/25); 1989 e 1999 pelas páginas do ano (a lista diz "not known"); 2009 sem campeão (D-31).
 - **tga-copa:** Quase só campeões e finais; 2020 com a 1ª e a 11ª rodadas dos grupos e o mata-mata. Clubes da tga-1 e 11 que só jogam a copa. A Friendly Islands Biscuit Cup (1971-72) fica para a fase 4.
+- **tuv-1:** Uma edição por título da lista da RSSSF: 1980-1990 e 2001-2023 e 2026 (35); fora 1991-97 (não houve), 1998-2000 e 2024-25 (campeão desconhecido; a liga de 2024 da Wikipédia foi jogada na Nova Zelândia).
+- **tuv-1:** Jogos completos em 2011-2014, 2020 e 2023; parciais em 2005, 2006, 2019, 2021, 2022 e 2026 (2026: tabela só com o saldo); só o campeão nos outros anos. 2017 (Manu Laeva) e 2018 (a seleção de Tuvalu) pela RSSSF, com a dúvida.
+- **tuv-1:** Clubes pela ilha; os segundos times da 1ª divisão (Nauti A2, Tofaga A2, Lakena United A2) à parte; Destroyer = Niutao; Nui = Vaoloa; 2005-2006 com os nomes dos atóis.
 
 ## Próximas competições
 

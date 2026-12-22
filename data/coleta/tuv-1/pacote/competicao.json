@@ -1,0 +1,16 @@
+{
+ "slug": "tuv-1",
+ "nome": "Campeonato Tuvaluano",
+ "nome_curto": "Tuvaluano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "TUV",
+ "pais_nome": "Tuvalu",
+ "regiao": null,
+ "confederacao": "OFC",
+ "rotulo_painel": "Tuvaluano",
+ "menu_painel": "Tuvalu · 1ª divisão",
+ "do_painel": "do Campeonato Tuvaluano",
+ "o_painel": "o Campeonato Tuvaluano",
+ "observacao": "1ª divisão de Tuvalu (não filiado à OFC nem à FIFA): o torneio de liga de 1980 a 1990 e a A-Division desde 2001, jogada em Funafuti por clubes que representam as ilhas (Nauti = Funafuti, Tofaga = Vaitupu...). Uma edição por título da lista da RSSSF; jogos completos em 2011-2014, 2020 e 2023."
+}

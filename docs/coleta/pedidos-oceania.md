@@ -827,3 +827,25 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
    2024/25 (a RSSSF conta o Nukuhetulu campeão da copa e da liga com o mesmo jogo?).
 8. **Próxima competição:** a fase 2 acabou. Perguntar ao Guilherme: Tuvalu e Kiribati (deixados para o fim da fase 1) ou a
    fase 3 (2ªs divisões).
+
+## Recado de fim de coleta — tuv-1 — 22/12/2026
+
+1. **O que foi feito:** Campeonato Tuvaluano (`tuv-1`), a 1ª divisão de Tuvalu (torneio de liga 1980-1990; A-Division desde
+   2001), jogada em Funafuti por clubes que representam as ilhas: 35 edições (uma por título da lista da RSSSF), 183 jogos,
+   13 clubes. Jogos completos em 2011-2014, 2020 e 2023; parciais em 2005, 2006, 2019, 2021, 2022 e 2026; só o campeão nos
+   outros anos. Fonte: RSSSF; a Wikipédia confere os campeões.
+2. **Commit:** o deste recado ("Coleta Oceania: Campeonato Tuvaluano (tuv-1)").
+3. **Teste de carga:** `tuv-1: 35 edições, 183 jogos, 13 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:** carregar `tuv-1` (tipo "liga", nível 1, país `TUV`, menu "Tuvalu · 1ª divisão"); 23
+   edições só com o campeão; 2019 e 2021 com a tabela parcial (depois da 8ª e da 6ª rodada); 2026 com a tabela só com o
+   saldo; o campeão de 2018 é a seleção ("Tuvalu (seleção)").
+5. **Decisões:** as do escopo de 22/12 (fora 2024, a liga da comunidade na Nova Zelândia; 2017 e 2018 pela RSSSF). Novas, do
+   agente: 2005-2006 com os nomes dos atóis convertidos para os clubes (Funafuti = Nauti, Nanumea = Lakena United, Vaitupu
+   = Tofaga, Nukufetau = Tamanuku, Nanumaga = Ha'apai United, Nui = Vaoloa); a final de 2006 só com o vencedor. Nada esperando
+   o Guilherme.
+6. **O que não deu para coletar:** tabelas e jogos de 1980-1990, 2001-2004, 2007-2010 e 2015-2018; a 9ª rodada de 2019, a
+   7ª de 2021 e quase toda 2022; os gols das rodadas 5-7 de 2026; cartões e público; autores dos gols só em 2019-2021.
+7. **Onde a revisão deve olhar primeiro:** 2017 (o título do Manu Laeva pode ser dos Tuvalu Games) e 2018 (seleção x Manu
+   Laeva); a conversão dos atóis de 2005-2006; 2024 (o Tofaga ganhou a liga na Nova Zelândia: fica de fora).
+8. **Próxima competição:** Kiribati (`kir-1`), a última da fase 1, com pesquisa e escopo antes; depois a fase 3 (2ªs
+   divisões).
