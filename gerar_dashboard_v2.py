@@ -2817,7 +2817,7 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
       return;
     }
     if (nivel === 'mundo') {
-      lista.innerHTML = '<div class="cpn-titulo">Escolha um continente</div><p class="cpn-dica">Ou gire o globo e clique num país com bandeira.</p>' +
+      lista.innerHTML = '<div class="cpn-titulo">Escolha um continente</div><p class="cpn-dica">Ou gire o globo e clique num continente.</p>' +
         conts.map(ct => opcao('data-cont="' + esc(ct) + '"', ct, conta(paises.filter(p => p.cont === ct).length, 'país', 'países'), bola(ct))).join('');
       return;
     }
@@ -2851,7 +2851,7 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
   const RAD = Math.PI / 180, calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let tela = null, ctx = null, proj = null, caminho = null, larg = 0, alt = 0, raio0 = 1;
   let rot = [45, -12], k = 1, girando = !calmo, voo = 0, quadro = 0, carregando = false;
-  let sob = null, realce = '', arrasto = null;   // sob: o que está debaixo do ponteiro ({u} ou {uf})
+  let sob = null, realce = '', arrasto = null, rotCont = [];   // sob: o que está debaixo do ponteiro ({ct}, {u} ou {uf})
   const ufsCom = new Set(COMPS.map(ufDe).filter(Boolean)), bandeiras = {};
   const decod = g => g.map(p => p.map(r => { const o = []; let x = 0, y = 0;
     for (let i = 0; i < r.length; i += 2) { x += r[i]; y += r[i + 1]; o.push([x / 100, y / 100]); } return o; }));
@@ -2861,7 +2861,6 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
     M.mundo.forEach(u => {   // a unidade de cada país é a maior (Portugal, não a Madeira)
       const g = decod(u.g);
       u.forma = { type: 'MultiPolygon', coordinates: g };
-      u.partes = g.map(p => ({ type: 'Polygon', coordinates: p }));
       u.cod = u.f.find(f => comDados.has(f)) || '';
       u.f.forEach(f => { if (comDados.has(f) && (!unidadeDoPais[f] || u.r > unidadeDoPais[f].r)) unidadeDoPais[f] = u; });
       const b = u.cod && (doPais(u.cod)[0] || {}).band;
@@ -2949,18 +2948,11 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
       const cor = COR[u.c] || '#64748b', apagado = confAberto && u.c !== confAberto, aceso = realce && u.c === realce;
       ctx.globalAlpha = apagado ? .35 : 1;
       ctx.beginPath(); caminho(u.forma);
-      if (u.cod) {   // país grande na tela: a bandeira dentro do contorno; pequeno: a cor do continente e uma etiqueta
-        const grande = r * Math.sin(Math.max(u.r, .05) * RAD) >= 26;
+      if (u.cod) {   // país com campeonato: a cor do continente cheia, e um ponto com a etiqueta (bandeirinha e nome)
         ctx.fillStyle = cor; ctx.fill();
-        if (grande && u.band && u.band.complete && u.band.naturalWidth && !(comUf && u.id === 'BRA'))
-          for (const parte of u.partes) {
-            const b = caminho.bounds(parte);
-            if (!isFinite(b[0][0]) || (b[1][0] - b[0][0]) * (b[1][1] - b[0][1]) < 6) continue;
-            ctx.save(); ctx.beginPath(); caminho(parte); ctx.clip(); cobrir(u.band, b); ctx.restore();
-          }
-        ctx.beginPath(); caminho(u.forma);
-        ctx.strokeStyle = sob && sob.u === u ? '#ffffff' : 'rgba(255,255,255,.6)'; ctx.lineWidth = sob && sob.u === u ? 2.2 : .8; ctx.stroke();
-        if (unidadeDoPais[u.cod] === u && !grande && visivel(u.p)) marcas.push(u);
+        const so = nivel !== 'mundo' && sob && sob.u === u;
+        ctx.strokeStyle = so || aceso ? '#ffffff' : 'rgba(255,255,255,.6)'; ctx.lineWidth = so ? 2.2 : aceso ? 1.2 : .8; ctx.stroke();
+        if (unidadeDoPais[u.cod] === u && nivel !== 'mundo' && !apagado && visivel(u.p) && !(comUf && u.id === 'BRA')) marcas.push(u);
       } else {
         ctx.fillStyle = cor; ctx.globalAlpha *= aceso ? .7 : .38; ctx.fill();
         ctx.globalAlpha = apagado ? .35 : 1;
@@ -2989,8 +2981,26 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
     const brilho = ctx.createRadialGradient(cx - r * .45, cy - r * .5, 0, cx - r * .45, cy - r * .5, r * 1.1);   // luz
     brilho.addColorStop(0, 'rgba(255,255,255,.13)'); brilho.addColorStop(.5, 'rgba(255,255,255,0)'); brilho.addColorStop(1, 'rgba(0,0,0,.28)');
     ctx.fillStyle = brilho; ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.fill();
-    // países pequenos: um ponto no lugar e, ao lado, a etiqueta com a bandeirinha e o nome (só as que cabem sem
-    // encostar em outra; o aberto e os maiores primeiro; as do continente apagado ficam só com o ponto)
+    rotCont = [];   // globo inteiro: uma etiqueta por continente (o nível de cima); os países só aparecem no continente aberto
+    if (nivel === 'mundo') for (const ct of conts) {
+      const conf = confDe(ct), c = M.cont[conf];
+      if (!c || !visivel([c[0], c[1]])) continue;
+      const [x, y] = proj([c[0], c[1]]), sub = conta(paises.filter(q => q.cont === ct).length, 'país', 'países');
+      ctx.font = '900 13.5px system-ui,sans-serif'; const w1 = ctx.measureText(ct).width;
+      ctx.font = '700 11px system-ui,sans-serif'; const w2 = ctx.measureText(sub).width;
+      const w = 30 + w1 + 8 + w2 + 12, h = 28, x0 = Math.max(6, Math.min(larg - w - 6, x - w / 2));   // sem sair da tela
+      const q = [x0, y - h / 2, x0 + w, y + h / 2], ativo = sob && sob.ct === ct;
+      rotCont.push({ ct, q });
+      ctx.beginPath(); ctx.roundRect(q[0], q[1], w, h, 14);
+      ctx.fillStyle = ativo ? 'rgba(20,38,60,.97)' : 'rgba(6,13,24,.88)'; ctx.fill();
+      ctx.strokeStyle = ativo ? '#ffffff' : COR[conf]; ctx.lineWidth = ativo ? 2 : 1.6; ctx.stroke();
+      ctx.beginPath(); ctx.arc(q[0] + 15, y, 6, 0, 2 * Math.PI); ctx.fillStyle = COR[conf]; ctx.fill();
+      ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+      ctx.font = '900 13.5px system-ui,sans-serif'; ctx.fillStyle = '#f8fafc'; ctx.fillText(ct, q[0] + 28, y + .5);
+      ctx.font = '700 11px system-ui,sans-serif'; ctx.fillStyle = '#94a3b8'; ctx.fillText(sub, q[0] + 36 + w1, y + .5);
+    }
+    // continente aberto: cada país com campeonato tem um ponto no lugar e, ao lado, a etiqueta com a bandeirinha e o
+    // nome (só as que cabem sem encostar em outra; o aberto e os maiores primeiro; as outras aparecem com o zoom)
     M.mundo.forEach(u => { u.marca = null; u.etiqueta = null; });
     const ordem = marcas.map(u => ({ u, p: proj(u.p), apagado: confAberto && u.c !== confAberto,
       peso: (u === sel ? 1e4 : 0) + u.r }));
@@ -2998,16 +3008,26 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
     const ocupado = [], cabe = (q, meu) => q[0] >= 2 && q[2] <= larg - 2 && q[1] >= 2 && q[3] <= alt - 2 &&
       !ocupado.some(o => o !== meu && q[0] < o[2] && q[2] > o[0] && q[1] < o[3] && q[3] > o[1]);
     ctx.font = '800 11.5px system-ui,sans-serif'; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
-    for (const m of ordem) { m.ponto = [m.p[0] - 4, m.p[1] - 4, m.p[0] + 4, m.p[1] + 4]; ocupado.push(m.ponto); }
+    for (const m of ordem) m.ponto = [m.p[0] - 4, m.p[1] - 4, m.p[0] + 4, m.p[1] + 4];   // o ponto ocupa lugar quando a etiqueta dele entra
     for (const m of ordem) {
       const u = m.u, [x, y] = m.p;
       u.marca = [x, y];
       if (m.apagado) continue;
       const nome = (doPais(u.cod)[0] || {}).pn || u.n, w = 30 + ctx.measureText(nome).width, h = 20;
-      const lados = [[x + 7, y - h / 2], [x - 7 - w, y - h / 2], [x - w / 2, y - h - 7], [x - w / 2, y + 7]];
+      const lados = [[x + 7, y - h / 2], [x - 7 - w, y - h / 2], [x - w / 2, y - h - 7], [x - w / 2, y + 7],
+        [x + 5, y - h - 3], [x + 5, y + 3], [x - 5 - w, y - h - 3], [x - 5 - w, y + 3]];
       const pos = lados.map(([a, b]) => [a, b, a + w, b + h]).find(q => cabe(q, m.ponto));
+      if (pos) { ocupado.push(pos, m.ponto); u.etiqueta = pos; m.nome = nome; m.w = w; }
+    }
+    const ponto = m => {
+      const [x, y] = m.p, u = m.u;
+      ctx.beginPath(); ctx.arc(x, y, sob && sob.u === u ? 5 : 3.6, 0, 2 * Math.PI); ctx.fillStyle = COR[u.c]; ctx.fill();
+      ctx.strokeStyle = u === sel ? '#fbbf24' : '#ffffff'; ctx.lineWidth = 1.5; ctx.stroke();
+    };
+    ordem.filter(m => !m.u.etiqueta).forEach(ponto);   // ponto sem etiqueta fica por baixo das etiquetas
+    for (const m of ordem) {
+      const u = m.u, pos = u.etiqueta, w = m.w, h = 20, nome = m.nome;
       if (!pos) continue;
-      ocupado.push(pos); u.etiqueta = pos;
       const ativo = sob && sob.u === u;
       ctx.beginPath(); ctx.roundRect(pos[0], pos[1], w, h, 6);
       ctx.fillStyle = ativo ? 'rgba(20,38,60,.96)' : 'rgba(6,13,24,.86)'; ctx.fill();
@@ -3017,18 +3037,14 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
       ctx.restore();
       ctx.fillStyle = '#f1f5f9'; ctx.fillText(nome, pos[0] + 26, pos[1] + h / 2 + .5);
     }
-    for (const m of ordem) {   // os pontos por cima de tudo
-      const [x, y] = m.p, u = m.u;
-      ctx.globalAlpha = m.apagado ? .35 : 1;
-      ctx.beginPath(); ctx.arc(x, y, sob && sob.u === u ? 5 : 3.6, 0, 2 * Math.PI); ctx.fillStyle = COR[u.c]; ctx.fill();
-      ctx.strokeStyle = u === sel ? '#fbbf24' : '#ffffff'; ctx.lineWidth = 1.5; ctx.stroke();
-    }
-    ctx.globalAlpha = 1;
+    ordem.filter(m => m.u.etiqueta).forEach(ponto);
   }
   function achar(x, y) {   // o que há no ponto (x, y) da tela
     const M = window.MAPA;
+    for (const e of rotCont) if (x >= e.q[0] && x <= e.q[2] && y >= e.q[1] && y <= e.q[3]) return { ct: e.ct };
+    for (const u of M.mundo) if (u.etiqueta && u.marca && Math.hypot(u.marca[0] - x, u.marca[1] - y) < 6) return { u };
     for (const u of M.mundo) if (u.etiqueta && x >= u.etiqueta[0] && x <= u.etiqueta[2] && y >= u.etiqueta[1] && y <= u.etiqueta[3]) return { u };
-    for (const u of M.mundo) if (u.marca && Math.hypot(u.marca[0] - x, u.marca[1] - y) < 8) return { u };
+    for (const u of M.mundo) if (u.marca && Math.hypot(u.marca[0] - x, u.marca[1] - y) < 6) return { u };
     const r = raio0 * k;
     if (Math.hypot(x - larg / 2, y - alt / 2) > r) return null;
     const g = proj.invert([x, y]);
@@ -3040,11 +3056,12 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
   }
   function clicar(o) {
     if (!o) return;
+    // por níveis: no globo inteiro, qualquer lugar de um continente abre o continente; num continente, o país dele
+    // abre o país (o de outro continente abre aquele continente); no Brasil, o estado
     if (o.uf) { if (ufsCom.has(o.uf.id)) { nivel = 'uf'; uf = o.uf.id; mudou(); } return; }
-    const u = o.u;
-    if (u.cod) { pais = u.cod; cont = contDe(u.cod); uf = ''; nivel = 'pais'; return mudou(); }
-    const ct = CONT_NOME[u.c];
-    if (conts.includes(ct) && (nivel === 'mundo' || ct !== cont)) { nivel = 'cont'; cont = ct; mudou(); }
+    const ct = o.ct || CONT_NOME[o.u.c];
+    if (nivel === 'mundo' || ct !== cont) { if (conts.includes(ct)) { nivel = 'cont'; cont = ct; uf = ''; mudou(); } return; }
+    if (o.u.cod) { pais = o.u.cod; uf = ''; nivel = 'pais'; mudou(); }
   }
   function mostrarDica(o, ev) {
     if (!o || ev.pointerType === 'touch') { dica.hidden = true; return; }
@@ -3052,9 +3069,12 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
     if (o.uf) {
       const n = COMPS.filter(c => ufDe(c) === o.uf.id).length;
       txt = o.uf.n + ' · ' + (n ? conta(n, 'competição', 'competições') : 'em breve');
+    } else if (o.ct || nivel === 'mundo' || CONT_NOME[o.u.c] !== cont) {
+      const ct = o.ct || CONT_NOME[o.u.c], n = paises.filter(q => q.cont === ct).length;
+      txt = (ct || o.u.n) + ' · ' + (n ? conta(n, 'país', 'países') + ' · clique para abrir' : 'em breve');
     } else {
-      const u = o.u, n = u.cod ? codsDe(u.cod).flatMap(doPais).length : 0, ct = CONT_NOME[u.c];
-      txt = u.n + ' · ' + (n ? conta(n, 'competição', 'competições') : 'em breve') + (ct ? ' · ' + ct : '');
+      const u = o.u, n = u.cod ? codsDe(u.cod).flatMap(doPais).length : 0;
+      txt = u.n + ' · ' + (n ? conta(n, 'competição', 'competições') : 'em breve');
     }
     dica.textContent = txt; dica.hidden = false;
     const r = dica.parentNode.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
@@ -3085,9 +3105,13 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
           dica.hidden = true; pedirQuadro(); return;
         }
       }
-      const o = achar(p[0], p[1]), conf = o && o.u && nivel === 'mundo' ? o.u.c : '';
-      tela.style.cursor = o && (o.uf ? ufsCom.has(o.uf.id) : o.u.cod || conts.includes(CONT_NOME[o.u.c])) ? 'pointer' : 'grab';
-      if ((o && (o.u || o.uf)) !== (sob && (sob.u || sob.uf)) || conf !== realce) { sob = o; realce = conf; pedirQuadro(); }
+      const o = achar(p[0], p[1]), confO = o ? (o.ct ? confDe(o.ct) : o.u ? o.u.c : '') : '';
+      const conf = nivel === 'mundo' && conts.includes(CONT_NOME[confO]) ? confO : '';
+      const pode = o && (o.uf ? ufsCom.has(o.uf.id) : o.ct || (nivel === 'mundo' || CONT_NOME[o.u.c] !== cont ? conts.includes(CONT_NOME[o.u.c]) : !!o.u.cod));
+      tela.style.cursor = pode ? 'pointer' : 'grab';
+      if (conf && !o.ct) o.ct = CONT_NOME[conf];   // no globo inteiro, o mouse num país acende o continente todo
+      const chave = x => x && (x.uf || (nivel === 'mundo' ? x.ct : x.u) || x.ct);
+      if (chave(o) !== chave(sob) || conf !== realce) { sob = o; realce = conf; pedirQuadro(); }
       mostrarDica(o, ev);
     });
     const soltar = ev => {
