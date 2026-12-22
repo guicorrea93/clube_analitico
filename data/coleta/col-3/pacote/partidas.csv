@@ -1,0 +1,5 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+2000-0001,2000,Quadrangulares semifinais,A,1,2000-11-05,,Corporación Supía,Millonarios (reservas),0,1,,,,,,,RSSSF,rsssf:col00:1734,,
+2000-0002,2000,Quadrangulares semifinais,A,1,2000-11-05,,Deportivo El Cerrito,América de Cali (reservas),0,2,,,,,,,RSSSF,rsssf:col00:1735,,
+2007-0001,2007,Fase única,B,3,2007-12-12,,Once Caldas (reservas),Independiente Santa Fe (reservas),0,0,,,,,,,RSSSF,rsssf:col07:1783,,
+2007-0002,2007,Fase única,B,3,2007-12-12,,Boca Juniors de Soledad,Alianza Llanos,4,2,,,,,,,RSSSF,rsssf:col07:1784,,

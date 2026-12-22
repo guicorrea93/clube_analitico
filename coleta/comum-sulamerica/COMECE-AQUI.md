@@ -165,7 +165,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **16/12: `per-2` coletada (escopo A, ok do Guilherme em 16/12; anos com dois campeões em duas edições).** No GitHub (48e96788). Recado no fim de `pedidos-sulamerica.md`. Próxima: `bol-2` (escopo antes).
 - **16/12: `bol-2` coletada (escopo A, ok do Guilherme em 16/12; todas as fases da Copa Simón Bolívar, opção 1 do 16/12).** No GitHub (f6d78125). Recado no fim de `pedidos-sulamerica.md`. Com ela a fase 3 (2ªs divisões) fica completa na região. Próxima: fase 4, pela Argentina (escopo com o Guilherme antes).
 - **16/12: `arg-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA; a letra a da fase 4 vai na região inteira antes das letras b e c).** No GitHub (5a2fdd07). Recado no fim de `pedidos-sulamerica.md`. Próxima: perguntar ao Guilherme se a Argentina segue com a 4ª divisão (Primera C) ou se passa ao 3º nível do Uruguai (ele escolheu o Uruguai).
-- **16/12: `uru-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1913-2026).** Recado no fim de `pedidos-sulamerica.md`. Ficou para trás a Colômbia (10º, antes do Uruguai no ranking): levantar o 3º nível colombiano (escopo antes) e depois o Equador.
+- **16/12: `uru-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1913-2026).** No GitHub (04970464). Recado no fim de `pedidos-sulamerica.md`. Ficou para trás a Colômbia (10º, antes do Uruguai no ranking): levantar o 3º nível colombiano (escopo antes) e depois o Equador.
+- **16/12: `col-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: a Primera C, 1991-2010 pela RSSSF e 2021-2026 pela ficha da Wikipédia, quase só campeão e vice).** Recado no fim de `pedidos-sulamerica.md`. Próxima: `ecu-3` (Equador, 3º nível; escopo antes).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -191,7 +192,7 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | pronta `bol-2` (16/12) |
 
 **Fase 4 (decisão de 16/12):** a letra a (3ª divisão e abaixo) na região inteira, pelo ranking, antes das letras b
-(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: falta (pulada; é a próxima). A Copa de la Liga Profesional (2020-2024) e
+(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). A Copa de la Liga Profesional (2020-2024) e
 a Supercopa Argentina ficam para a letra b.
 
 Fases 1 e 2 terminadas na região. Antes da fase 3: fechar a D5b (abaixo) no que tiver fonte acessível; o que depender de
@@ -473,6 +474,13 @@ abaixo são o histórico; o que está em aberto é esta lista.
       arquivo; a limpeza de módulos do clubes_uru2 tirava os da uru-3 em importação (guardados e devolvidos); `_base` tira
       os prefixos formais das listas ("C:A:", "Club Social y Deportivo", "F.C."). Huracán = Paso de la Arena (1954 em
       diante); Italiano = Deportivo Italiano (1990 em diante). Pendências na ficha (`documentacao/uru-3.md`).
+    - **`col-3` PRONTA (16/12/2026; fase 4 letra a; escopo A, ok do Guilherme em 16/12).** A Categoría Primera C: 17
+      edições de 1991-2010 pela lista `col3champ.html` (campeão e vice; 1992, 2002 e 2005 "not played") e 6 de 2021-2026
+      (torneio amador nacional, sem acesso) pela ficha da Wikipédia em espanhol. Jogos só de 2000 e 2007 (parciais); 2003
+      só com a tabela. Código em `coleta/col-3/`: copiado da col-2; `clubes_col3.py` encadeia o da col-2 (times B = "(reservas)";
+      Chicó FC de 2000 = Boyacá Chicó). O importar escreve o vice da lista nas edições sem jogos e põe campeão e vice na
+      lista de clubes; sem classificação quando o campeão não está nos jogos (2000). Divergências de campeão com a
+      Wikipédia (1992, 2000, 2002, 2005) na ficha (`documentacao/col-3.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

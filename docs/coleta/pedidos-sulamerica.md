@@ -2337,3 +2337,26 @@ ven-1.
    da División Extra (clubes novos "de Montevideo" sem outra fonte).
 8. **Próxima competição:** a Colômbia (10º no ranking, antes do Uruguai) ficou para trás: levantar o 3º nível colombiano
    (escopo antes); depois o Equador.
+
+## Recado de fim de coleta — col-3 — 16/12/2026
+
+1. **O que foi feito:** 3º nível colombiano (`col-3`, Categoría Primera C), fase 4 do plano, letra a (escopo A, ok do
+   Guilherme em 16/12): 23 edições, 17 de 1991-2010 pela lista da RSSSF (`col3champ.html`, campeão e vice) e 6 de
+   2021-2026 (a Primera C de volta, torneio nacional amador sem acesso) pela ficha da Wikipédia em espanhol. 4 jogos
+   (2000 e 2007, parciais), 19 clubes novos.
+2. **Commit:** o deste recado (`Coleta 3º nível colombiano (col-3): 23 edições`).
+3. **Teste de carga:** OK nos dois testes (19 clubes novos, quase todos só campeões ou vices: Electrohuila FC, Palmares
+   FC, Paz y Futuro, Boca Juniors de Soledad, Equipo Azul, Total Soccer, Filipenses...; os times B dos clubes
+   profissionais como "(reservas)"). 1 clube sem cidade (Corpach, 2000).
+4. **Pedidos ao banco/painel (agente 1):** carregar `col-3` (`tipo` liga, `nivel` 3). Nenhum outro pacote mudou. Atenção:
+   21 edições sem jogos nem tabela, com campeão e vice em `edicoes.csv` (o carregador põe os dois na classificação);
+   2000 tem 2 jogos de um grupo semifinal mas sem classificação (o campeão não está neles).
+5. **Decisões:** escopo A. 1991-2010 pela RSSSF; os campeões que só a Wikipédia dá (1992 Deportes Quindío B, 2002
+   Expreso Rojo, 2005 La Tebaida FC, com o El Tiempo como fonte) não entram, como na per-2; em 2000 fica o Chicó FC da
+   RSSSF (a Wikipédia dá o El Cerrito). Chicó FC = Boyacá Chicó (como na col-2); Corpereira (1999) = Deportivo Pereira
+   (reservas). Os jogos de 2021-2026 (cerca de 200 clubes amadores por ano) ficaram de fora.
+6. **O que não deu (limite de fonte):** quase sem jogos (a RSSSF não tem o 3º nível; a Wikipédia só de 2021 em diante,
+   com clubes amadores). Fonte que resolveria 1991-2010: o El Tiempo (arquivo) e a Difútbol.
+7. **Onde a revisão deve olhar primeiro:** as divergências de campeão com a Wikipédia (1992, 2000, 2002, 2005); Chicó FC
+   = Boyacá Chicó; os times B.
+8. **Próxima competição:** `ecu-3` (3º nível do Equador, a Segunda Categoría), pelo ranking FIFA; escopo antes.

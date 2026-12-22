@@ -25,7 +25,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4525 | 2484 | 0 | 148 | 17 / 12 | sim | 48e96788 | 0 | [per-2](per-2.md) |
 | Segunda Divisão Boliviana | 38 (1989–2026) | 9 | 2485 | 957 | 0 | 220 | 17 / 7 | sim | f6d78125 | 23 | [bol-2](bol-2.md) |
 | Terceira Divisão Argentina | 139 (1900–2026) | 97 | 14339 | 167 | 0 | 107 | 19 / 21 | sim | 5a2fdd07 | 0 | [arg-3](arg-3.md) |
-| Terceira Divisão Uruguaia | 111 (1913–2026) | 82 | 2840 | 7260 | 0 | 71 | 14 / 15 | não | — | 0 | [uru-3](uru-3.md) |
+| Terceira Divisão Uruguaia | 111 (1913–2026) | 82 | 2840 | 7260 | 0 | 71 | 14 / 15 | sim | 04970464 | 0 | [uru-3](uru-3.md) |
+| Terceira Divisão Colombiana | 23 (1991–2026) | 21 | 4 | 0 | 0 | 35 | 1 / 0 | não | — | 0 | [col-3](col-3.md) |
 
 ## Pendências de todas as competições
 
@@ -119,6 +120,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **uru-3:** Identidade a conferir: "Italiano" de 1990 em diante ficou como o Deportivo Italiano (o Sportivo Italiano, campeão de 1985, é outro); "Huracán" de 1954 em diante, o de Paso de la Arena.
 - **uru-3:** 2026: falta a última rodada do Torneo Final e o Segundo Ascenso (D-30).
 - **uru-3:** Fora do escopo: os torneios do interior (OFI) e a Divisional D (4º nível).
+- **col-3:** Coletada em 16/12/2026 (fase 4 do plano único, letra a: 3ª divisão da Colômbia, a Categoría Primera C; escopo A). Ainda não está no banco.
+- **col-3:** Quase só campeão e vice: 1991-2010 pela lista da RSSSF, 2021-2026 pela ficha da Wikipédia em espanhol; jogos só de 2000 (o começo de um grupo semifinal) e 2007 (2 jogos do grupo final); 2003 só com a tabela do torneio final.
+- **col-3:** Divergências com a Wikipédia em espanhol (fica a RSSSF; terceira fonte pedida): campeões em 1992 (Deportes Quindío B), 2002 (Expreso Rojo) e 2005 (La Tebaida FC), anos "not played" na RSSSF; 2000 (El Cerrito FC x Chicó FC).
+- **col-3:** Identidade a conferir: Chicó FC de 2000 = Boyacá Chicó (como na col-2); Corpereira de 1999 = Deportivo Pereira (reservas); Ferroclub = Santa Rosa de Cabal FC e Seguros La Equidad = Internacional de Bogotá (regras da col-2).
+- **col-3:** Fora: os jogos de 2021-2026 (cerca de 200 clubes amadores por ano, na Wikipédia).
 
 ## Próximas competições
 

@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
         "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2",
-        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3"}
+        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -271,6 +271,17 @@ PENDENCIAS: dict[str, list[str]] = {
         "de 1985, é outro); \"Huracán\" de 1954 em diante, o de Paso de la Arena.",
         "2026: falta a última rodada do Torneo Final e o Segundo Ascenso (D-30).",
         "Fora do escopo: os torneios do interior (OFI) e a Divisional D (4º nível).",
+    ],
+    "col-3": [
+        "Coletada em 16/12/2026 (fase 4 do plano único, letra a: 3ª divisão da Colômbia, a Categoría Primera C; escopo A). "
+        "Ainda não está no banco.",
+        "Quase só campeão e vice: 1991-2010 pela lista da RSSSF, 2021-2026 pela ficha da Wikipédia em espanhol; jogos só de "
+        "2000 (o começo de um grupo semifinal) e 2007 (2 jogos do grupo final); 2003 só com a tabela do torneio final.",
+        "Divergências com a Wikipédia em espanhol (fica a RSSSF; terceira fonte pedida): campeões em 1992 (Deportes Quindío "
+        "B), 2002 (Expreso Rojo) e 2005 (La Tebaida FC), anos \"not played\" na RSSSF; 2000 (El Cerrito FC x Chicó FC).",
+        "Identidade a conferir: Chicó FC de 2000 = Boyacá Chicó (como na col-2); Corpereira de 1999 = Deportivo Pereira "
+        "(reservas); Ferroclub = Santa Rosa de Cabal FC e Seguros La Equidad = Internacional de Bogotá (regras da col-2).",
+        "Fora: os jogos de 2021-2026 (cerca de 200 clubes amadores por ano, na Wikipédia).",
     ],
 }
 
