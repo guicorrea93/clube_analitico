@@ -36,6 +36,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Esloveno | 35 (1991/92–2025/26) | 6860 | 0 | 0 | 47 | 71 / 5 | 0 | [svn-1](svn-1.md) |
 | Campeonato Eslovaco | 33 (1993/94–2025/26) | 6464 | 0 | 0 | 33 | 102 / 13 | 0 | [svk-1](svk-1.md) |
 | Campeonato Búlgaro | 100 (1924/25–2025/26) | 17773 | 55 | 0 | 137 | 176 / 34 | 0 | [bul-1](bul-1.md) |
+| Campeonato Sérvio | 34 (1992/93–2025/26) | 9800 | 0 | 0 | 65 | 116 / 11 | 0 | [srb-1](srb-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -160,6 +161,9 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **bul-1:** Mata-mata em jogo único: o mando não vem nas fontes (fica a ordem da RSSSF).
 - **bul-1:** 22 das 81 temporadas de liga: a matriz ou o ogol não fecham com as tabelas em alguns clubes (quase sempre um gol, com a Wikipédia e a RSSSF de acordo entre si): ficam os números publicados.
 - **bul-1:** Fora do escopo (decisão do Guilherme, 22/12/2026): 1923/24 e 1943/44 (não terminaram), 1926/27 (não houve), 1949/50 (abandonado), as barragens com a 2ª divisão e 2026/27.
+- **srb-1:** Sem datas de 1992/93 a 1995/96 e na maior parte de 1996/97 e 1997/98 (o ogol não tem os jogos; a RSSSF só tem as rodadas da IA, quase sempre sem o dia do jogo); sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas rodadas desde 1998/99, fonte possível para depois).
+- **srb-1:** 1993/94 (a IB: Rudar Pljevlja, Hajduk Kula e Jastrebac) e 1997/98 (a IB): a matriz não fecha com as tabelas e a RSSSF não tem as rodadas da IB para conferir.
+- **srb-1:** Fora do escopo (decisão do Guilherme, 22/12/2026): a liga iugoslava de 1923 a 1991/92 (a competição seguinte, yug-1), as barragens com a 2ª divisão e 2026/27.
 
 ## Com o agente de revisão
 
@@ -241,6 +245,9 @@ Decisões da coleta que a revisão confere.
 - **bul-1:** Base: o mata-mata pela RSSSF (bulghist.html), os clubes pelos links da Wikipédia; a liga pelo ogol desde 1999/00 e pela matriz da Wikipédia antes (com a trava do isr-1). 2 pontos até 1992/93, 3 desde 1993/94; 0-0 sem ponto de 1984/85 a 1986/87.
 - **bul-1:** Anulados: a seleção (VSO) em 1953, o Yantra em 1993/94 e o Pirin em 2005/06 (no fim, sem números). Rebaixados pela marca da Wikipédia em 1939/40, 1948/49 e 1951; não caíram: Slavia 1950, VVS 1955, Spartak Plovdiv 1966/67, Spartak Sofia 1967/68, Yantra 1993/94, Hebar e Velbazhd 2000/01, Pirin 2005/06.
 - **bul-1:** Identidade 1 (22/12/2026): 137 clubes; deriva de link (Vladislav, Ticha, Chernomorets, Vidima-Rakovski, Pirin) e links vermelhos explicados em clubes_bul.py. A final de 1931/32 é um jogo só (bulg32.html e Wikipédia).
+- **srb-1:** Base: o ogol em 1999/00 e desde 2003/04, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF (voto); nos outros anos, a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF (1995/96 a 2002/03: casar_rsssf). 2 pontos até 1994/95, 3 desde 1995/96.
+- **srb-1:** Formato IA/IB de 1993/94 a 1997/98 (liga_ia_ib): as duas ligas são a 1ª divisão; até 1995/96, outono e primavera, com o bônus (em 1993/94, o da "Final table"). 1998/99 parado pela OTAN, com o Partizan declarado campeão. Metade dos pontos nos grupos finais de 2015/16 a 2018/19.
+- **srb-1:** ogol corrigido: 3 datas da 30ª rodada (2015/16 e 2018/19) e 2 placares do play-off de 2015/16; o clube de 2 jogos (Železnik 2004/05, Budućnost Banatski Dvor 2005/06, Vojvodina num jogo de 2004/05); o 2-2 "adiado" de 2024/25. Não caíram: Priština 1998/99, Železnik 2004/05, os montenegrinos e o Budućnost Banatski Dvor em 2005/06, Mladost Apatin 2006/07 e Hajduk Kula 2012/13.
 
 ## Próximas ligas
 

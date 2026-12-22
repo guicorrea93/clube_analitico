@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1", "isr-1", "svn-1", "svk-1", "bul-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1", "isr-1", "svn-1", "svk-1", "bul-1", "srb-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -271,6 +271,15 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga do Estado eslovaco da Segunda Guerra (1939/40 a 1943/44), "
         "os anos na liga tchecoslovaca (no tch-1), as barragens com a 2ª divisão e 2026/27.",
     ],
+    "srb-1": [
+        "Sem datas de 1992/93 a 1995/96 e na maior parte de 1996/97 e 1997/98 (o ogol não tem os jogos; a RSSSF só tem as "
+        "rodadas da IA, quase sempre sem o dia do jogo); sem autores dos gols e cartões (a ESPN e o football-data não têm "
+        "a liga; a RSSSF traz os autores nas rodadas desde 1998/99, fonte possível para depois).",
+        "1993/94 (a IB: Rudar Pljevlja, Hajduk Kula e Jastrebac) e 1997/98 (a IB): a matriz não fecha com as tabelas e a "
+        "RSSSF não tem as rodadas da IB para conferir.",
+        "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga iugoslava de 1923 a 1991/92 (a competição seguinte, "
+        "yug-1), as barragens com a 2ª divisão e 2026/27.",
+    ],
     "bul-1": [
         "Sem datas de 1937/38 a 1998/99 (o ogol não tem os jogos; a base é a matriz da Wikipédia), nem no mata-mata de "
         "1940/41 a 1947/48 fora as finais; sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; só os "
@@ -501,6 +510,18 @@ REVISAO: dict[str, list[str]] = {
         "pela matriz (2006/07, 2017/18); duas datas de 2016/17 pela RSSSF.",
         "Identidade 1 (22/12/2026): VSS Košice (o antigo) e FC Košice (de 2018) separados; 11 clubes são os mesmos do tch-1 "
         "(nomes iguais nos dois cadastros). Não caiu: o Senec em 2007/08 (fusão com o DAC).",
+    ],
+    "srb-1": [
+        "Base: o ogol em 1999/00 e desde 2003/04, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da "
+        "RSSSF (voto); nos outros anos, a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF (1995/96 a "
+        "2002/03: casar_rsssf). 2 pontos até 1994/95, 3 desde 1995/96.",
+        "Formato IA/IB de 1993/94 a 1997/98 (liga_ia_ib): as duas ligas são a 1ª divisão; até 1995/96, outono e primavera, "
+        "com o bônus (em 1993/94, o da \"Final table\"). 1998/99 parado pela OTAN, com o Partizan declarado campeão. "
+        "Metade dos pontos nos grupos finais de 2015/16 a 2018/19.",
+        "ogol corrigido: 3 datas da 30ª rodada (2015/16 e 2018/19) e 2 placares do play-off de 2015/16; o clube de 2 jogos "
+        "(Železnik 2004/05, Budućnost Banatski Dvor 2005/06, Vojvodina num jogo de 2004/05); o 2-2 \"adiado\" de 2024/25. "
+        "Não caíram: Priština 1998/99, Železnik 2004/05, os montenegrinos e o Budućnost Banatski Dvor em 2005/06, Mladost "
+        "Apatin 2006/07 e Hajduk Kula 2012/13.",
     ],
     "bul-1": [
         "Base: o mata-mata pela RSSSF (bulghist.html), os clubes pelos links da Wikipédia; a liga pelo ogol desde 1999/00 "

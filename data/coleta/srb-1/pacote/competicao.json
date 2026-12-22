@@ -1,0 +1,16 @@
+{
+ "slug": "srb-1",
+ "nome": "Campeonato Sérvio",
+ "nome_curto": "Sérvio",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "SRB",
+ "pais_nome": "Sérvia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Sérvio",
+ "menu_painel": "Sérvia · 1ª divisão",
+ "do_painel": "do Campeonato Sérvio",
+ "o_painel": "o Campeonato Sérvio",
+ "observacao": "A liga do país depois da dissolução da Iugoslávia, desde 1992/93: a Primeira Liga da RF Iugoslávia (1992/93 a 2001/02), a da Sérvia e Montenegro (2002/03 a 2005/06, com os clubes montenegrinos) e a SuperLiga da Sérvia (desde 2006/07)."
+}

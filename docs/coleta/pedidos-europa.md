@@ -2760,3 +2760,56 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    1963/64, e 1983/84, 1989/90, 1997/98 e 1998/99), a identidade dos refundados de Burgas e Blagoevgrad e os links
    vermelhos do mata-mata.
 8. **Próxima tarefa:** a Sérvia (rank 29; depois a Iugoslávia), com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — srb-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `srb-1`, Campeonato Sérvio, de 1992/93 a 2025/26: a liga do país depois da dissolução da Iugoslávia
+   (escopo A e identidade 1, aprovados pelo Guilherme em 22/12/2026). A Primeira Liga da RF Iugoslávia (1992/93 a
+   2001/02), a da Sérvia e Montenegro (2002/03 a 2004/05), a SuperLiga da Sérvia e Montenegro (2005/06) e a SuperLiga da
+   Sérvia (desde 2006/07). Ficam de fora a liga iugoslava de 1923 a 1991/92 (a próxima, `yug-1`), as barragens com a 2ª
+   divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Sérvio (srb-1), 1992/93 a 2025/26").
+3. **Números:** 34 edições, 9.800 jogos (7.783 com data, 7.826 com rodada), 24.879 gols, 65 clubes; 127 tabelas
+   conferidas e 11 divergentes (25 das 34 temporadas fecham inteiras; nas outras, quase sempre um erro de digitação de uma
+   das tabelas, com a outra fechando com os jogos). Os 34 campeões batem com a lista da RSSSF (Red Star Belgrade 17,
+   Partizan 16, Obilić 1). Teste de carga "-> OK".
+4. **Pedidos ao banco e ao painel:**
+   - carregar `srb-1` (pacote em `data/coleta/srb-1/pacote/`); países: SRB, e MNE para os clubes montenegrinos (até
+     2005/06), BIH para o Borac Banja Luka (1992/93) e KVX para o Priština (o clube de hoje joga a liga do Kosovo);
+   - de 1993/94 a 1997/98, a 1ª divisão em duas ligas (grupos "Liga IA" e "Liga IB"); até 1995/96, as fases "Primeira
+     fase" (outono) e "Segunda fase" (primavera); a classificação traz a IA e depois a IB, com os pontos oficiais da
+     primavera (com o bônus) e a diferença em `ajuste_pontos`;
+   - grupos finais ("Grupo do título" e "Grupo de rebaixamento") em 2006/07 e desde 2015/16 (menos 2019/20 e 2020/21); de
+     2015/16 a 2018/19, com a metade dos pontos da fase regular (em `ajuste_pontos`);
+   - a varredura acusa "fase fora de ordem" em 2017/18: o grupo de rebaixamento começou um dia antes do grupo do título;
+   - escudos: os do ogol (calendários em `data/cache/ogol-srb-1/`, em 1999/00 e desde 2003/04).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol em 1999/00 e desde 2003/04 (as outras edições vêm vazias), conferido com a matriz da Wikipédia
+     (trava do isr-1) e com as rodadas da RSSSF como voto; nos outros anos, a matriz da Wikipédia;
+   - (b) **RSSSF rodada a rodada (novo, `casar_rsssf`):** de 1995/96 a 2002/03 dá a rodada e a data aos jogos da matriz
+     (1998/99 a 2002/03: todos os jogos) e é a 3ª fonte quando a matriz não fecha com as tabelas: o placar dela só fica
+     quando fecha melhor (9 jogos trocados; 1996/97: um Rad 1-2 Mladost repetido na matriz sai);
+   - (c) **pontos:** 2-1-0 até 1994/95 e 3-1-0 desde 1995/96 (o winpoints das tabelas da Wikipédia);
+   - (d) **IA e IB:** as duas são a 1ª divisão (a "Final table" da Wikipédia de 1993/94 traz as 20); em 1993/94, o bônus e
+     a ordem da primavera vêm da "Final table" (as tabelas da primavera da Wikipédia vêm sem o bônus), como na RSSSF;
+   - (e) **1998/99:** parado em 14/05/1999 pelos bombardeios da OTAN, depois de 24 rodadas; o Partizan foi declarado
+     campeão e ninguém caiu (Wikipédia e RSSSF);
+   - (f) **não caíram** (D-18): Priština 1998/99 (temporada sem rebaixamento; saiu com a guerra do Kosovo), Železnik
+     2004/05 (fusão com o Voždovac), Zeta, Budućnost Podgorica e Jedinstvo Bijelo Polje 2005/06 (foram para a liga de
+     Montenegro), Budućnost Banatski Dvor 2005/06 (fusão no Banat), Mladost Apatin 2006/07 (desistiu) e Hajduk Kula
+     2012/13 (dissolvido);
+   - (g) **ogol corrigido:** o clube trocado (o Železnik de 2004/05 e o Budućnost Banatski Dvor de 2005/06, nas páginas do
+     Voždovac e do Banat; um Smederevo x Vojvodina de 2004/05 dado como x Voždovac); 3 datas da 30ª rodada (2015/16 e
+     2018/19, com a data do reencontro no play-off); 2 placares do play-off de 2015/16 (cópias da fase regular); o 2-2
+     "adiado" de 2024/25;
+   - (h) **identidade** (um clube por artigo da Wikipédia): o Sartid com o Smederevo, o Spartak Zlatibor Voda com o Spartak
+     Subotica; o Železnik e o Voždovac separados; chave "Red Star Belgrade" (o nome do artigo);
+   - (i) **artilheiros:** pela RSSSF (joegtops.html, "Since 1992").
+6. **O que não deu para fazer:** datas de 1992/93 a 1995/96 e da maior parte de 1996/97 e 1997/98 (o ogol não tem os
+   jogos; a RSSSF só tem as rodadas da IA, quase sempre sem o dia); autores dos gols e cartões (a RSSSF traz os autores
+   desde 1998/99: fonte possível para depois).
+7. **Onde a revisão deve olhar primeiro:** a IB de 1993/94 e de 1997/98 (a matriz não fecha e a RSSSF não tem as rodadas
+   dela), o formato IA/IB (o bônus da primavera), os clubes montenegrinos de 2005/06 e as correções do ogol de 2015/16.
+8. **Próxima tarefa:** a Iugoslávia (`yug-1`, de 1923 a 1991/92), com o escopo para o Guilherme antes.

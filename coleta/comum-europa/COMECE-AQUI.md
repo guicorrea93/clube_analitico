@@ -239,7 +239,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 26 | Eslovênia | **pronta** `svn-1` (22/12) |
    | 27 | Eslováquia | **pronta** `svk-1` (22/12) |
    | 28 | Bulgária | **pronta** `bul-1` (22/12) |
-   | 29 | Sérvia | depois a Iugoslávia |
+   | 29 | Sérvia | **pronta** `srb-1` (22/12); depois a Iugoslávia |
    | 30 | Rússia | depois a URSS |
    | 31 | Islândia |  |
    | 32 | Irlanda |  |
@@ -393,7 +393,16 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    refundados que o ogol junta num código (Chernomorets, Etar, Neftochimic, Pirin) ficam em `FAMILIAS`. O importador veio
    do da svk-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
 
-   **Próxima: a Sérvia** (rank 29; depois a Iugoslávia). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Sérvia (`srb-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** as 34 temporadas de
+   1992/93 a 2025/26 (RF Iugoslávia, Sérvia e Montenegro, Sérvia). O ogol tem três competições ("liga-jugoslava",
+   "liga-servia-e-montenegro", "liga-servia": `ogol_competicao` em edicoes.py) e os jogos só em 1999/00 e desde 2003/04;
+   nos outros anos, a matriz da Wikipédia, com a rodada, a data e o 3º placar das rodadas da RSSSF (1995/96 a 2002/03:
+   `rodadas_rsssf`, `nome_rs_curto`, `casar_rsssf`). O formato IA/IB de 1993/94 a 1997/98 está em `liga_ia_ib`. As páginas
+   da RSSSF da Iugoslávia vêm em ISO-8859-2. O importador veio do da bul-1, sem o mata-mata. Recado no fim de
+   `docs/coleta/pedidos-europa.md`.
+
+   **Próxima: a Iugoslávia** (`yug-1`, de 1923 a 1991/92; a Sérvia é a sucessora, como o tch-1 com o cze-1). Pesquisar o
+   escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

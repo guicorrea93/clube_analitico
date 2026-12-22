@@ -917,6 +917,29 @@ MANUAL: dict[str, str | None] = {
         "Karlovac: 1 ponto a menos por não comparecer ao jogo com o Rijeka",
     "Varaždin were deducted 1 point after they failed to play the match against Rijeka due to suspension":
         "Varaždin: 1 ponto a menos por não jogar a partida com o Rijeka (estava suspenso)",
+    # Sérvia (srb-1)
+    "Budućnost Podgorica were deducted 3 points due to leaving the pitch in protest 11 minutes before full time during "
+    "their March 2006 match versus FK Zeta. In the match, FK Zeta had just scored an equalizer that Budućnost felt was "
+    "offside":
+        "Budućnost Podgorica: 3 pontos a menos por deixar o campo em protesto 11 minutos antes do fim do jogo com o Zeta "
+        "(março de 2006), logo depois do empate do Zeta, num gol que o Budućnost achou impedido",
+    "Head to head away goals: Javor 2, TSC 0": "à frente pelos gols fora de casa no confronto direto: Javor 2, TSC 0",
+    "Kolubara got 6 points deducted due to match fixing, and was later relegated to the second tier due to multiple "
+    "irregularities":
+        "Kolubara: 6 pontos a menos por manipulação de resultado; depois, rebaixado à 2ª divisão por várias irregularidades",
+    "Rad finished ahead of Dinamo on regular season points: Rad 21 pts, Dinamo 20 pts":
+        "à frente do Dinamo pelos pontos da fase regular: Rad 21, Dinamo 20",
+    "Radnički Niš finished ahead of Spartak Subotica on regular season points: Radnički 50 pts, Spartak 49 pts":
+        "à frente do Spartak Subotica pelos pontos da fase regular: Radnički 50, Spartak 49",
+    "Spartak Subotica were penalized two points": "Spartak Subotica: 2 pontos a menos",
+    "Tekstilac Odžaci had 6 points deducted for an irregular match against IMT":
+        "Tekstilac Odžaci: 6 pontos a menos por um jogo irregular com o IMT",
+    "Vojvodina finished ahead of Proleter on regular season points: Vojvodina 39 pts, Proleter 38 pts":
+        "à frente do Proleter pelos pontos da fase regular: Vojvodina 39, Proleter 38",
+    "Voždovac finished ahead of Mačva on regular season points: Voždovac 37 pts, Mačva 32 pts":
+        "à frente do Mačva pelos pontos da fase regular: Voždovac 37, Mačva 32",
+    "Zemun were ahead of Mačva Šabac and Rad on regular season points: Zemun 35 pts, Mačva 31 pts, Rad 21 pts":
+        "à frente do Mačva Šabac e do Rad pelos pontos da fase regular: Zemun 35, Mačva 31, Rad 21",
 }
 
 
