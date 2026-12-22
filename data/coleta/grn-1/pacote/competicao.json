@@ -1,0 +1,16 @@
+{
+ "slug": "grn-1",
+ "nome": "Campeonato Granadino",
+ "nome_curto": "Granadino",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "GRN",
+ "pais_nome": "Granada",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Granadino",
+ "menu_painel": "Granada · 1ª divisão",
+ "do_painel": "do Campeonato Granadino",
+ "o_painel": "o Campeonato Granadino",
+ "observacao": "1ª divisão de Granada (Premier League / Premier Division) de 1962 a 2025, uma edição por título da lista de campeões da RSSSF (30 títulos), e as 5 edições sem campeão que têm página (2004, 2009, 2010, 2016 e 2019/20). Até 1997 quase só o campeão; de 1998 em diante os jogos das páginas da RSSSF."
+}

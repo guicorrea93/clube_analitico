@@ -64,7 +64,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `cub-1` Cubano | 107 (1912–2025: clubes até 1977, províncias desde 1978) | 3.724 | 48 | 1c8d53b2 (16/12) | não |
 | `lca-1` Santa-Lucense | 26 (1997–2023, os 25 títulos da lista + 2020 abandonado) | 538 | 52 | d131a004 (16/12) | não |
 | `atg-1` Antiguano | 53 (1961–2025/26, os 52 títulos da lista + 2019/20 abandonado) | 2.328 | 48 | a73b43a4 (16/12) | não |
-| `vin-1` Vicentino | 19 (1961–2026, os 17 títulos da lista + 2007/08 e 2020/21 abandonados) | 768 | 34 | sem commit (16/12, espera o ok) | não |
+| `vin-1` Vicentino | 19 (1961–2026, os 17 títulos da lista + 2007/08 e 2020/21 abandonados) | 768 | 34 | b4f244c8 (16/12) | não |
+| `grn-1` Granadino | 35 (1962–2025, os 30 títulos da lista + 5 sem campeão) | 1.635 | 35 | sem commit (16/12, espera o ok) | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -106,8 +107,8 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 19 | Cuba (162) | `cub-1` | no GitHub 1c8d53b2 (16/12) |
 | 20 | Santa Lúcia (163) | `lca-1` | no GitHub d131a004 (16/12) |
 | 21 | Antígua e Barbuda (164) | `atg-1` | no GitHub a73b43a4 (16/12) |
-| 22 | São Vicente e Granadinas (165) | `vin-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
-| 23 | Granada (168) | `grn-1` | |
+| 22 | São Vicente e Granadinas (165) | `vin-1` | no GitHub b4f244c8 (16/12) |
+| 23 | Granada (168) | `grn-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
 | 24 | Bermudas (171) | `ber-1` | |
 | 25 | Barbados (174) | `brb-1` | |
 | 26 | Montserrat (175) | `msr-1` | |
@@ -162,8 +163,11 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    a 2025/26, e 2019/20 abandonado; fora 1968, sem dados, e 2026/27, em andamento), no GitHub a73b43a4 (16/12). Recado de fim de coleta
    no fim de `docs/coleta/pedidos-concacaf.md`.
    **São Vicente e Granadinas (`vin-1`):** pronta em 16/12 (escopo A aprovado nesse dia: os 17 títulos do campeonato nacional
-   da lista da RSSSF, 1961 a 2026, e 2007/08 e 2020/21 abandonados; os regionais fora), sem commit. Recado de fim de coleta
-   no fim de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Granada (`grn-1`)**, com o escopo antes.
+   da lista da RSSSF, 1961 a 2026, e 2007/08 e 2020/21 abandonados; os regionais fora), no GitHub b4f244c8 (16/12). Recado de fim de coleta
+   no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Granada (`grn-1`):** pronta em 16/12 (escopo A aprovado nesse dia: os 30 títulos da lista da RSSSF, 1962 a 2025, e as 5
+   edições sem campeão com página; fora a GFA Club Championship de 2020 e 2026, em andamento), sem commit. Recado de fim de
+   coleta no fim de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Bermudas (`ber-1`)**, com o escopo antes.
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -574,6 +578,12 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   Real Iberia inclui o Iberia FBC; La Habana FC (1916) = "La Habana"/"Habana" dos anos 1960 (como a RSSSF conta). 2 pontos
   por vitória até 1998; 1999/00 a 2002/03 com os pênaltis nos empates (3-2-1-0). Homônimos com o país: Olimpia SC,
   Deportivo Español, Cerro, Racing e Azucareros (Cuba).
+- **Granada (16/12, opção A, escolhida pelo Guilherme):** os 30 títulos da lista da RSSSF (`grenadachamp.html`, 1962 a 2025) e
+  as 5 edições sem campeão que têm página (2004, 2009 e 2010 abandonadas, 2016 sem final, 2019/20 abandonada depois de um
+  jogo). Até 1997 quase só o campeão (1986 com a tabela, 2 pontos por vitória; 1998 com a final). De cada página só a 1ª
+  divisão; fora as copas, as divisões de baixo, as ligas regionais, a GFA Club Championship de 2020 e 2026 (em andamento).
+  Nomes sem o patrocinador; SAFL = St. Andrew's Football League (o campeão de 1999 da lista). 2021/22: vale a tabela de depois
+  da punição ao Chantimelle. Homônimos com o país: Boca Juniors, Police e Shamrock (Granada).
 - **São Vicente e Granadinas (16/12, opção A, escolhida pelo Guilherme):** os 17 títulos do campeonato nacional de clubes da
   lista da RSSSF (`stvinchamp.html`, "National Club Championship", 1961 a 2026) e os campeonatos de 2007/08 e 2020/21,
   abandonados sem campeão; 1961, 2012 e 2014/15 só com o campeão. De cada página só o campeonato nacional (Premier Division;

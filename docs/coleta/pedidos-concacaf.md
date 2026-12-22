@@ -1350,3 +1350,39 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    com parte dos jogos; o System 3 com dois jogos em 05/02/2004, como a página dá). Os consertos foram feitos antes da
    varredura (a grade de 2005/06, "System 3" lido como número na tabela, o "Digicel Jebelle  FC" de 2009/10).
 8. **Próxima competição:** Granada (`grn-1`), com o escopo antes.
+
+## Recado de fim de coleta — grn-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Granadino (`grn-1`), 35 edições: os 30 títulos da lista de campeões da RSSSF
+   (`grenadachamp.html`), de 1962 a 2025, e as 5 edições sem campeão que têm página (2004, 2009 e 2010 abandonadas, 2016
+   sem final, 2019/20 abandonada depois de um jogo). 1.635 jogos, 35 clubes, 5.196 gols (as páginas não dão os autores),
+   sem cartões. Fonte: RSSSF (a ESPN não cobre a liga; o ogol só para os escudos, em `data/cache/ogol-grn-1/`). Campeão
+   batendo com a lista em todas as edições; as tabelas de 2007 em diante fecham com os jogos, menos as explicadas.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Granadino (grn-1), 35 edições`).
+3. **Teste de carga:** `grn-1: 35 edições, 1635 jogos, 35 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/grn-1/pacote/`;
+   - **país novo: Granada (`GRN`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos: 25 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 10 edições sem jogos (1962 a 1997 só o campeão, menos 1986 com a tabela; 2001 só a tabela) e 8 com parte dos jogos;
+     2 pontos por vitória em 1986; 5 edições sem campeão (a classificação é a tabela da página, quando há).
+5. **Decisões** (16/12, opção A do escopo, escolhida pelo Guilherme): os 30 títulos e as 5 sem campeão; de cada página só a
+   1ª divisão (2005 sem o torneio de pré-temporada); fora as copas, as divisões de baixo, as ligas regionais, a GFA Club
+   Championship de 2020 e 2026 (em andamento). Tabelas: 2002 (depois da 1ª rodada) fora da classificação; 2021/22 com a "Final
+   Table" de depois da punição ao Chantimelle (a "Original Final Table" fora da conferência). Datas: as rodadas 1 a 12 de
+   2021/22 (sem o ano na página) em 2021; os blocos de várias rodadas de 1999 sem data. Identidades: nomes sem o patrocinador
+   (Anchor Queens Park Rangers, Capital Bank Hurricane, ASOMS Paradise, Demerara Mutual Life GBSS, Cable Vision SAFL,
+   VanSigns St. John's Sports...); SAFL = St. Andrew's Football League (o campeão de 1999 da lista é o clube); GBSS = Grenada
+   Boys Secondary School; Carenage FC = Carenage United. Homônimos com o país: Boca Juniors, Police e Shamrock (Granada).
+6. **O que não deu para coletar:** os jogos de 1962 a 1997 (menos a final de 1998) e os títulos dos anos "not known";
+   parte dos jogos de 1999 a 2006 e de 2009; os jogos de 2001; os autores dos gols; hora, estádio e cartões. Fonte que
+   resolveria: a GFA ou a The Grenadian Voice / Grenada Informer da época.
+7. **Onde a revisão deve olhar primeiro:** 1996 (a lista: "Queens Park Rangers [or Barba Super Stars ?]"; ficou o QPR);
+   2016 (sem campeão: Paradise ganhou a fase regular e diz ser campeão; Hard Rock foi o último no playoff); 2018/19 (derrota
+   0-0 para os dois no Eagles x Happy Hill); 1986 (os nomes da fonte: Honved, Uprising Roots, Ball Wizzards). Varreduras do
+   revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 41 achados; 28 viraram consertos (as datas de 1999
+   e de 2021/22); os 13 que ficam são esperados (edições só com o campeão ou a tabela; 2002 com uma rodada; 2009 sem
+   tabela).
+8. **Próxima competição:** Bermudas (`ber-1`), com o escopo antes.
