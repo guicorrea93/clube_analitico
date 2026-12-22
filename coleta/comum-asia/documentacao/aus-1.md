@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 6121 (6121 com placar); **gols:** 17644; **gols com autor:** 280 (2%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 4 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 49 edições; **tabelas publicadas guardadas para conferência:** 642 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 480d940d.
+- **No banco:** sim; **último commit do pacote:** 480d940d.
 - **Observação da competição:** National Soccer League (1977-2003/04) e A-League (2005/06 em diante; A-League Men desde 2021/22); campeão = vencedor da Grand Final desde 1984
 
 ## 2. Edições, fontes e regras

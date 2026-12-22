@@ -1,48 +1,136 @@
 clube,regiao,cidade,pais,nomes_fonte
-Bayi,Beijing,Beijing,CHN,ogol:Bayi:1994-2001|rsssf:August 1st:1994-1998|rsssf:Army August 1st Zhenbang:2001-2002|rsssf:Army August 1st Xiangtan:2003
+1st Ministry Machine Building,Liaoning,Shenyang,CHN,rsssf:1st Ministry Machine Building:1956-1957|rsssf:1st Ministry M.Bdg.:1961-1962|rsssf:Liaoning Workers:1962
+Air Force de Beijing,Beijing,Beijing,CHN,rsssf:Air Force:1973-1982
+Anhui,Anhui,Hefei,CHN,rsssf:Anhui:1963-1984
+Bayi,Beijing,Beijing,CHN,ogol:Bayi:1994-2001|rsssf:Army:1951|rsssf:August 1st:1957-1998|rsssf:August First (Army):1990|rsssf:August 1st (Army):1991-1992|rsssf:August 1st (999):1993|rsssf:Army August 1st Zhenbang:2001-2002|rsssf:Army August 1st Xiangtan:2003|wikipedia:Army:1953
+Bayi Youth,Beijing,Beijing,CHN,rsssf:August 1st Youth:1960-1963
+Beijing Army Unit,Beijing,Beijing,CHN,rsssf:Beijing Army Unit:1963-1988
 Beijing Chengfeng,Beijing,Beijing,CHN,ogol:Shanghai International:2004|ogol:Beijing Renhe:2005-2019|ogol:Xi´an Chanba International:2006|ogol:Shaanxi Baorong:2007|ogol:Shaanxi Neo-China:2008-2009|ogol:Shaanxi Zhongjian:2010|ogol:Shaanxi Renhe:2011-2012|ogol:Guizhou Renhe:2013-2015|rsssf:Shanghai Zhongyuan Huili:2002|rsssf:Shanghai International:2003-2005|rsssf:Xi'an Chanba:2006|rsssf:Shaanxi Baorong:2007|rsssf:Shaanxi Zhongxin:2008|rsssf:Shaanxi Zhongxin (Xi'an):2009|rsssf:Shaanxi Chanba (Xi'an):2010-2011|rsssf:Guizhou Renhe:2012-2015|rsssf:Beijing Renhe:2018-2019
-Beijing Guoan,Beijing,Beijing,CHN,ogol:Beijing Guoan:1994-2026|ogol:Beijing Hongdeng:2004|rsssf:Beijing Guoan:1994-2025|rsssf:Beijing Hyundai Cars:2003-2004|rsssf:Beijing Hyundai:2005|wikipedia:Beijing Guoan:2020-2026
+Beijing Guoan,Beijing,Beijing,CHN,ogol:Beijing Guoan:1994-2026|ogol:Beijing Hongdeng:2004|rsssf:Beijing:1957-1992|rsssf:Beijing Youth:1961-1963|rsssf:Beijing Guoan:1993-2025|rsssf:Beijing Hyundai Cars:2003-2004|rsssf:Beijing Hyundai:2005|wikipedia:Beijing Guoan:2020-2026
+Beijing Sports Institute,Beijing,Beijing,CHN,rsssf:Beijing Sports Institute:1956|rsssf:Beijing Sports Inst.:1962|rsssf:Beijing Sports I.:1964
+Beijing Sports Team,Beijing,Beijing,CHN,rsssf:Beijing Sports T.:1961-1963
+Beijing Sports Team B,Beijing,Beijing,CHN,rsssf:Beijing Sports T. B:1963
+Beijing Sports Team C,Beijing,Beijing,CHN,rsssf:Beijing Sports T. C:1963
+Beijing Workers,Beijing,Beijing,CHN,rsssf:Beijing Workers:1961-1963
+Beijing Youth,Beijing,Beijing,CHN,rsssf:Beijing Youth:1960-1977
+Beijing Youth B,Beijing,Beijing,CHN,rsssf:Beijing Youth B:1956
 Cangzhou Mighty Lions,Hebei,Cangzhou,CHN,ogol:Shijiazhuang Ever Bright:2015-2020|ogol:Cangzhou Mighty Lions:2021-2024|rsssf:Shijiazhuang Yongchang:2015-2016|rsssf:Cangzhou Mighty Lions:2021-2024|wikipedia:Shijiazhuang Ever Bright:2020
+Central Sports Institute,Beijing,Beijing,CHN,rsssf:Central Sports Institute:1955
 Changchun Yatai,Jilin,Changchun,CHN,ogol:Changchun Yatai:2006-2025|rsssf:Changchun Yatai:2006-2025
+Chemicals,Liaoning,Shenyang,CHN,rsssf:Chemicals:1960-1962|rsssf:Liaoning B:1962
+Chengdu,Sichuan,Chengdu,CHN,rsssf:Chengdu:1958
+Chengdu Army Unit,Sichuan,Chengdu,CHN,rsssf:Chengdu Army Unit:1974-1977
 Chengdu Rongcheng,Sichuan,Chengdu,CHN,ogol:Chengdu Rongcheng FC:2022-2026|rsssf:Chengdu Rongcheng:2022-2025|wikipedia:Chengdu Rongcheng:2026
 Chengdu Tiancheng,Sichuan,Chengdu,CHN,ogol:Chengdu Blades:2008-2011|rsssf:Chengdu Blades:2008-2011
+China B,Beijing,Beijing,CHN,rsssf:China B:1988-1989
+China Olympic XI,Beijing,Beijing,CHN,rsssf:China Olympic XI:1990-1991
+Chongqing,Chongqing,Chongqing,CHN,rsssf:Chongqing:1955
 Chongqing Liangjiang Athletic,Chongqing,Chongqing,CHN,ogol:Chongqing Dangdai:1997-2021|rsssf:Qianwei Huandao:1997-1998|rsssf:Chongqing Longxin:1999-2000|rsssf:Chongqing Lifan:2001-2018|rsssf:Chongqing Lifan Xinganjue:2003|rsssf:Chongqing Qiche:2004|rsssf:Chongqing SWM:2019|rsssf:Chongqing Liangjiang Athletic:2021|wikipedia:Chongqing SWM:2020
 Chongqing Tonglianglong,Chongqing,Chongqing,CHN,ogol:Chongqing Tongliang Long:2026|wikipedia:Chongqing Tonglianglong:2026
 Dalian Professional,Liaoning,Dalian,CHN,ogol:Dalian Aerbin:2012-2014|ogol:Dalian Yifang:2018-2019|ogol:Dalian Pro:2020-2023|rsssf:Dalian Aerbin:2012-2014|rsssf:Dalian Yifang:2018-2019|rsssf:Dalian Pro:2021-2023|wikipedia:Dalian Pro:2020
-Dalian Shide,Liaoning,Dalian,CHN,ogol:Dalian Wanda:1994-1997|ogol:Dalian Shide:2000-2012|ogol:Dalian Haichang:2008|rsssf:Dalian Wanda:1994-1998|rsssf:Dalian Wanda Shide:1999|rsssf:Dalian Shide:2000-2012|rsssf:Dalian Haichang:2008
+Dalian Shide,Liaoning,Dalian,CHN,ogol:Dalian Wanda:1994-1997|ogol:Dalian Shide:2000-2012|ogol:Dalian Haichang:2008|rsssf:Dalian:1985-1992|rsssf:Dalian Hualu:1993|rsssf:Dalian Wanda:1994-1998|rsssf:Dalian Wanda Shide:1999|rsssf:Dalian Shide:2000-2012|rsssf:Dalian Haichang:2008
+Dalian Shipyards,Liaoning,Dalian,CHN,rsssf:Dalian Shipyards:1955
 Dalian Yingbo,Liaoning,Dalian,CHN,ogol:Dalian Yingbo FC:2025-2026|rsssf:Dalian Yingbo:2025|wikipedia:Dalian Yingbo:2026
-Guangdong Hongyuan,Guangdong,Guangzhou,CHN,ogol:Guangdong Hongyuan:1994-1997|rsssf:Guangdong Hongyuan:1994-1997
-Guangzhou City,Guangdong,Guangzhou,CHN,ogol:Shenyang Liuyao:1994|ogol:Shenyang Haishi:2000-2001|ogol:Shenyang Ginde:2004-2006|ogol:Changsha Ginde:2007-2010|ogol:Guangzhou City:2012-2022|ogol:Guangzhou R&F:2014-2020|rsssf:Shenyang Liuyao:1994|rsssf:Shenyang Haishi:1998-2000|rsssf:Shenyang Ginde:2001-2006|rsssf:Changsha Ginde:2007-2010|rsssf:Guangzhou R&F:2012-2019|rsssf:Guangzhou City:2021-2022|wikipedia:Guangzhou R&F:2020
-Guangzhou FC,Guangdong,Guangzhou,CHN,ogol:Guangzhou FC:1994-2022|rsssf:Guangzhou Apollo:1994-1998|rsssf:Guangzhou Pharmaceutical:2008-2009|rsssf:Guangzhou Evergrande:2011-2019|rsssf:Guangzhou FC:2021-2022|wikipedia:Guangzhou Evergrande:2020
+East China,Shanghai,Shanghai,CHN,rsssf:East China:1951-1954|wikipedia:East China:1953
+East China Sports Institute,Shanghai,Shanghai,CHN,rsssf:East China Sports Institute:1955
+Engineering Industry,Beijing,Beijing,CHN,rsssf:Engineering Industry:1958
+Foshan,Guangdong,Foshan,CHN,rsssf:Foshan:1993
+Fujian,Fujian,Fuzhou,CHN,rsssf:Fujian:1963-1980
+Gansu,Gansu,Lanzhou,CHN,rsssf:Gansu:1973-1977
+Guangdong Hongyuan,Guangdong,Guangzhou,CHN,ogol:Guangdong Hongyuan:1994-1997|rsssf:Guangdong:1960-1992|rsssf:Guangdong Hongyuan:1993-1997
+Guangdong Meixian,Guangdong,Meizhou,CHN,rsssf:Guangdong Meixian:1963
+Guangdong Youth,Guangdong,Guangzhou,CHN,rsssf:Guangdong Youth:1960-1974
+Guangdong Youth A,Guangdong,Guangzhou,CHN,rsssf:Guangdong Youth A:1977
+Guangdong Youth B,Guangdong,Guangzhou,CHN,rsssf:Guangdong Youth B:1977
+Guangxi,Guangxi,Nanning,CHN,rsssf:Guangxi:1963-1981
+Guangzhou Army Unit,Guangdong,Guangzhou,CHN,rsssf:Guangzhou Army Unit:1973-1982
+Guangzhou City,Guangdong,Guangzhou,CHN,ogol:Shenyang Liuyao:1994|ogol:Shenyang Haishi:2000-2001|ogol:Shenyang Ginde:2004-2006|ogol:Changsha Ginde:2007-2010|ogol:Guangzhou City:2012-2022|ogol:Guangzhou R&F:2014-2020|rsssf:Shenyang:1988-1992|rsssf:Shenyang Liuyao:1994|rsssf:Shenyang Haishi:1998-2000|rsssf:Shenyang Ginde:2001-2006|rsssf:Changsha Ginde:2007-2010|rsssf:Guangzhou R&F:2012-2019|rsssf:Guangzhou City:2021-2022|wikipedia:Guangzhou R&F:2020
+Guangzhou FC,Guangdong,Guangzhou,CHN,ogol:Guangzhou FC:1994-2022|rsssf:Guangzhou:1955-1992|rsssf:Guangzhou Apollo:1993-1998|rsssf:Guangzhou Pharmaceutical:2008-2009|rsssf:Guangzhou Evergrande:2011-2019|rsssf:Guangzhou FC:2021-2022|wikipedia:Guangzhou Evergrande:2020
 Guangzhou Matsunichi,Guangdong,Guangzhou,CHN,ogol:Guangzhou Matsunichi FC:1996|rsssf:Guangzhou Songri:1996-1999
+Guangzhou Qianwei,Guangdong,Guangzhou,CHN,rsssf:Guangzhou Qianwei:1961-1962
+Guiyang,Guizhou,Guiyang,CHN,rsssf:Guiyang:1973
+Guizhou,Guizhou,Guiyang,CHN,rsssf:Guizhou:1973-1977
 Guizhou FC,Guizhou,Guiyang,CHN,ogol:Guizhou Zhicheng:2017|ogol:Guizhou Hengfeng:2018|rsssf:Guizhou Hengfeng Zhicheng (Guiyang):2017|rsssf:Guizhou Hengfeng (Guiyang):2018
 Harbin Guoli,Heilongjiang,Harbin,CHN,ogol:Shaanxi Guoli:2001|rsssf:Shaanxi Guoli Hans Beer:2001|rsssf:Shaanxi Lijun Guoli:2002-2003
 Harbin Yiteng,Heilongjiang,Harbin,CHN,ogol:Harbin Yiteng:2014|rsssf:Harbin Yiteng:2014
+Hebei,Hebei,Shijiazhuang,CHN,rsssf:Hebei:1973-1985
 Hebei FC,Hebei,Langfang,CHN,ogol:Hebei FC:2016-2022|rsssf:Hebei China Fortune (Qinhuangdao):2016-2019|rsssf:Hebei FC:2021-2022|wikipedia:Hebei China Fortune (Qinhuangdao):2020
+Hebei Youth,Hebei,Shijiazhuang,CHN,rsssf:Hebei Youth:1960-1966
+Heilongjiang,Heilongjiang,Harbin,CHN,rsssf:Heilongjiang:1960-1977
+Henan,Henan,Zhengzhou,CHN,rsssf:Henan:1963-1990
 Henan FC,Henan,Zhengzhou,CHN,ogol:Henan Construction:2007-2009|ogol:Henan Jianye:2010-2020|ogol:Henan Songshan Longmen:2021-2022|ogol:Henan FC:2023-2026|rsssf:Henan Jianye:2007-2015|rsssf:Henan Siwu (Zhengzhou):2008|rsssf:Henan Jianye (Zhengzhou):2009-2019|rsssf:Henan Construction (Zhengzhou):2010-2012|rsssf:Henan Songshan Longmen:2021-2022|rsssf:Henan FC:2023-2025|wikipedia:Henan Jianye (Zhengzhou):2020|wikipedia:Henan:2026
-Jiangsu FC,Jiangsu,Nanjing,CHN,ogol:Jiangsu Sainty:1994-2014|ogol:Jiangsu Suning:2015-2020|rsssf:Jiangsu Maint:1994|rsssf:Jiangsu Sainty (Nanjing):2009-2015|rsssf:Jiangsu Suning (Nanjing):2016-2019|wikipedia:Jiangsu Suning (Nanjing):2020
+Hunan,Hunan,Changsha,CHN,rsssf:Hunan:1963-1988
+Inner Mongolia,Inner Mongolia,Hohhot,CHN,rsssf:Inner Mongolia:1973-1977
+Ji'nan Army Unit,Shandong,Jinan,CHN,rsssf:Ji'nan Army Unit:1973-1974
+Jiangsu FC,Jiangsu,Nanjing,CHN,ogol:Jiangsu Sainty:1994-2014|ogol:Jiangsu Suning:2015-2020|rsssf:Jiangsu:1960-1988|rsssf:Jiangsu Maint:1994|rsssf:Jiangsu Sainty (Nanjing):2009-2015|rsssf:Jiangsu Suning (Nanjing):2016-2019|wikipedia:Jiangsu Suning (Nanjing):2020
+Jiangxi,Jiangxi,Nanchang,CHN,rsssf:Jiangxi:1963-1977
+Jilin Youth,Jilin,Changchun,CHN,rsssf:Jilin Youth:1966
+Kunming Army Unit,Yunnan,Kunming,CHN,rsssf:Kunming Army Unit:1973-1984
+Lanzhou Army Unit,Gansu,Lanzhou,CHN,rsssf:Lanzhou Army Unit:1974
+Liaoning B,Liaoning,Shenyang,CHN,rsssf:Liaoning B:1963-1986
 Liaoning Tieren,Liaoning,Shenyang,CHN,ogol:Liaoning Tieren:2026|wikipedia:Liaoning Tieren:2026
-Liaoning Whowin,Liaoning,Shenyang,CHN,ogol:Liaoning Far East:1994|ogol:Liaoning:1995|ogol:Liaoning Fushun Tegang:2000-2001|ogol:Liaoning Zhongyu:2004|ogol:Liaoning FC:2005-2007|ogol:Liaoning Hongyun:2008-2017|rsssf:Liaoning Yuandong:1994|rsssf:Liaoning:1995-2006|rsssf:Liaoning Fushun:1999|rsssf:Liaoning Fushun Tegang:2000-2001|rsssf:Liaoning Bird:2002|rsssf:Liaoning Zhongshun:2003|rsssf:Liaoning Zhongyu:2004|rsssf:Liaoning FC:2007|rsssf:Liaoning Hunyong:2008|rsssf:Liaoning Whowin (Shenyang):2010-2017
+Liaoning Whowin,Liaoning,Shenyang,CHN,ogol:Liaoning Far East:1994|ogol:Liaoning:1995|ogol:Liaoning Fushun Tegang:2000-2001|ogol:Liaoning Zhongyu:2004|ogol:Liaoning FC:2005-2007|ogol:Liaoning Hongyun:2008-2017|rsssf:Liaoning:1960-2006|rsssf:Liaoning Dongyao:1993|rsssf:Liaoning Yuandong:1994|rsssf:Liaoning Fushun:1999|rsssf:Liaoning Fushun Tegang:2000-2001|rsssf:Liaoning Bird:2002|rsssf:Liaoning Zhongshun:2003|rsssf:Liaoning Zhongyu:2004|rsssf:Liaoning FC:2007|rsssf:Liaoning Hunyong:2008|rsssf:Liaoning Whowin (Shenyang):2010-2017
+Liaoning Workers,Liaoning,Shenyang,CHN,rsssf:Liaoning Workers:1963-1966
+Liaoning Youth,Liaoning,Shenyang,CHN,rsssf:Liaoning Youth:1960-1977
+Light Industry,Beijing,Beijing,CHN,rsssf:Light Industry:1956
+Locomotive,Beijing,Beijing,CHN,rsssf:Railways:1951-1954|rsssf:Locomotive (Railways):1955|rsssf:Locomotive:1956-1962|rsssf:Beijing Railways:1962|wikipedia:Railways:1953
 Meizhou Hakka,Guangdong,Meizhou,CHN,ogol:Meizhou Hakka:2022-2025|rsssf:Meizhou Hakka:2022-2025
+Nanjing Army Unit,Jiangsu,Nanjing,CHN,rsssf:Nanjing Army Unit:1956-1985
 Nantong Zhiyun,Jiangsu,Nantong,CHN,ogol:Nantong Zhiyun:2023-2024|rsssf:Nantong Zhiyun:2023-2024
+Navy de Beijing,Beijing,Beijing,CHN,rsssf:Navy:1973
+Ningxia,Ningxia,Yinchuan,CHN,rsssf:Ningxia:1974-1977
+North China,Beijing,Beijing,CHN,rsssf:North China:1951|wikipedia:North China:1953
+North East China,Liaoning,Shenyang,CHN,rsssf:North East China:1951-1954|wikipedia:North East China:1953
+North East Sports Institute,Liaoning,Shenyang,CHN,rsssf:North East Sports Institute:1955
+North West China,Shaanxi,Xi'an,CHN,rsssf:North West China:1951|wikipedia:North West China:1953
 Qingdao FC,Shandong,Qingdao,CHN,ogol:Qingdao Huanghai:2020-2021|rsssf:Qingdao FC:2021|wikipedia:Qingdao Huanghai:2020
 Qingdao Hainiu,Shandong,Qingdao,CHN,ogol:Qingdao Manatee:1995|ogol:Qingdao Etsong Hainiu:1997-2004|ogol:Qingdao Jonoon:2005-2013|ogol:Qingdao Hainiu:2023-2026|rsssf:Qingdao Hainiu:1995-2025|rsssf:Qingdao Yizhong Hainiu:1998-2000|rsssf:Qingdao Beer:2001|rsssf:Qingdao Hademen:2002|rsssf:Qingdao Beilaite:2003-2004|rsssf:Qingdao Zhongneng:2005-2007|rsssf:Qingdao Jonoon:2008-2013|wikipedia:Qingdao Hainiu:2026
 Qingdao West Coast,Shandong,Qingdao,CHN,ogol:Qingdao West Coast:2024-2026|rsssf:Qingdao West Coast:2024-2025|wikipedia:Qingdao West Coast:2026
-Shandong Taishan,Shandong,Jinan,CHN,ogol:Shandong Luneng:1994-2021|ogol:Shandong Taishan:2022-2026|rsssf:Shangdong Taishan:1994|rsssf:Jinan Taishan:1995|rsssf:Jinan Taishan Jiangjun:1996-1997|rsssf:Shangdong Luneng Taishan:1998|rsssf:Shandong Luneng Taishan:1999-2007|rsssf:Shandong Luneng (Ji'nan):2008-2019|rsssf:Shandong Taishan:2021-2025|wikipedia:Shandong Luneng (Ji'nan):2020|wikipedia:Shandong Taishan:2026
+Qinghai,Qinghai,Xining,CHN,rsssf:Qinghai:1973-1980
+Red Flag,Beijing,Beijing,CHN,rsssf:Red Flag:1957-1958
+Shaanxi,Shaanxi,Xi'an,CHN,rsssf:Shaanxi:1960-1988
+Shandong Taishan,Shandong,Jinan,CHN,ogol:Shandong Luneng:1994-2021|ogol:Shandong Taishan:2022-2026|rsssf:Shandong:1963-1989|rsssf:Shangdong Taishan:1994|rsssf:Jinan Taishan:1995|rsssf:Jinan Taishan Jiangjun:1996-1997|rsssf:Shangdong Luneng Taishan:1998|rsssf:Shandong Luneng Taishan:1999-2007|rsssf:Shandong Luneng (Ji'nan):2008-2019|rsssf:Shandong Taishan:2021-2025|wikipedia:Shandong Luneng (Ji'nan):2020|wikipedia:Shandong Taishan:2026
+Shanghai A,Shanghai,Shanghai,CHN,rsssf:Shanghai A:1960
+Shanghai C,Shanghai,Shanghai,CHN,rsssf:Shanghai C:1960
+Shanghai D,Shanghai,Shanghai,CHN,rsssf:Shanghai D:1960
 Shanghai Port,Shanghai,Shanghai,CHN,ogol:Shanghai SIPG:2013-2020|ogol:Shanghai Port:2021-2026|rsssf:Shanghai SIPG:2013-2019|rsssf:Shanghai Port:2021-2025|wikipedia:Shanghai SIPG:2020|wikipedia:Shanghai Port:2026
-Shanghai Shenhua,Shanghai,Shanghai,CHN,ogol:Shanghai Shenhua:1994-2026|rsssf:Shanghai Shenhua:1994-2025|rsssf:Shanghai Shenhua Top:2001|rsssf:Shanghai Shenhua SVA:2002-2004|wikipedia:Shanghai Shenhua:2020-2026
+Shanghai Red Team,Shanghai,Shanghai,CHN,rsssf:Shanghai Red Team:1958
+Shanghai Shenhua,Shanghai,Shanghai,CHN,ogol:Shanghai Shenhua:1994-2026|rsssf:Shanghai:1960-1992|rsssf:Shanghai Agfa:1993|rsssf:Shanghai Shenhua:1994-2025|rsssf:Shanghai Shenhua Top:2001|rsssf:Shanghai Shenhua SVA:2002-2004|wikipedia:Shanghai Shenhua:2020-2026
 Shanghai Shenxin,Shanghai,Shanghai,CHN,ogol:Nanchang FC:2010-2011|ogol:Shanghai Shenxin:2012-2015|rsssf:Nanchang Hengyuan:2010-2011|rsssf:Shanghai Shenxin:2012-2015
+Shanghai Sports Institute,Shanghai,Shanghai,CHN,rsssf:Shanghai Sports Institute:1956-1957
 Shanghai United,Shanghai,Shanghai,CHN,ogol:Shanghai United:2005-2006|rsssf:Shanghai Zobon:2005|rsssf:Shanghai United:2006
+Shanghai Workers,Shanghai,Shanghai,CHN,rsssf:Shanghai Workers:1961-1966
+Shanghai Yangpu,Shanghai,Shanghai,CHN,rsssf:Shanghai Yangpu:1961-1963
+Shanghai Youth,Shanghai,Shanghai,CHN,rsssf:Shanghai Youth:1960-1974
+Shanxi,Shanxi,Taiyuan,CHN,rsssf:Shanxi:1963-1977
+Shenyang,Liaoning,Shenyang,CHN,rsssf:Shenyang:1958
+Shenyang Army Unit,Liaoning,Shenyang,CHN,rsssf:Shenyang Army Unit:1957-1988
+Shenyang Sports Institute,Liaoning,Shenyang,CHN,rsssf:Shenyang Sports Institute:1956-1957
+Shenyang Youth,Liaoning,Shenyang,CHN,rsssf:Shenyang Youth:1964
 Shenzhen FC,Guangdong,Shenzhen,CHN,ogol:Shenzhen Feiyada:1996|ogol:Shenzhen Ping An Kejian:2000-2001|ogol:Shenzhen Jianlibao:2004-2005|ogol:Shenzhen Kingway:2006|ogol:Shenzhen Xiangxue Eisiti:2007-2008|ogol:Shenzhen Ruby:2009-2011|ogol:Shenzhen FC:2019-2023|rsssf:Shenzhen Feiyada:1996|rsssf:Shenzhen Pingan:1998|rsssf:Shenzhen Pingan Insurance:1999|rsssf:Shenzhen Pingan Kejian:2000|rsssf:Shenzhen Kejian Ping'an:2001|rsssf:Shenzhen Ping'an Insurance:2002|rsssf:Shenzhen Jianlibao:2003-2005|rsssf:Shenzhen Kingway:2006|rsssf:Shenzhen Shangqingyin:2007|rsssf:Shenzhen Xiangxue:2008|rsssf:Shenzhen:2009|rsssf:Shenzhen Ruby:2010-2011|rsssf:Shenzhen FC:2019-2023|wikipedia:Shenzhen FC:2020
 Shenzhen Peng City,Guangdong,Shenzhen,CHN,ogol:Shenzhen Peng City:2024-2026|rsssf:Shenzhen Peng City:2024-2025|wikipedia:Shenzhen Peng City:2026
-Sichuan First City,Sichuan,Chengdu,CHN,ogol:Sichuan Guancheng:1994-2005|rsssf:Sichuan Quanxing:1994-1998|rsssf:Sichuang Quanxing:1995|rsssf:Sichuan Quanxing Langjiu:1999|rsssf:Sichuan Quanxing Shuijinfang:2000|rsssf:Sichuan Shangwutong:2001|rsssf:Sichuan Dahe:2002|rsssf:Sichuan Guancheng:2003-2005
-Tianjin Jinmen Tiger,Tianjin,Tianjin,CHN,ogol:Tianjin FC:1995-1997|ogol:Tianjin Teda FC:2000-2020|ogol:Tianjin Jinmen Tiger:2021-2026|rsssf:Tianjin Samsung:1995-1996|rsssf:Tianjin Lifei:1997|rsssf:Tianjin Teda:1999-2019|rsssf:Tianjin Teda Dingxin:2000|rsssf:Tianjin Teda CEC:2001|rsssf:Tianjin Kangshifu:2003-2004|rsssf:Tianjin Tigers:2021|rsssf:Tianjin Jinmen Tiger:2022-2025|wikipedia:Tianjin Teda:2020|wikipedia:Tianjin Jinmen Tiger:2026
+Sichuan First City,Sichuan,Chengdu,CHN,ogol:Sichuan Guancheng:1994-2005|rsssf:Sichuan:1960-1988|rsssf:Sichuan Quanxing:1994-1998|rsssf:Sichuang Quanxing:1995|rsssf:Sichuan Quanxing Langjiu:1999|rsssf:Sichuan Quanxing Shuijinfang:2000|rsssf:Sichuan Shangwutong:2001|rsssf:Sichuan Dahe:2002|rsssf:Sichuan Guancheng:2003-2005
+Sichuan Youth,Sichuan,Chengdu,CHN,rsssf:Sichuan Youth:1961-1963
+South Central China,Hubei,Wuhan,CHN,rsssf:South Central China:1951-1954|wikipedia:South Central China:1953
+South Central Sports Institute,Hubei,Wuhan,CHN,rsssf:South Central Sports Institute:1955
+South West China,Sichuan,Chengdu,CHN,rsssf:South West China:1951-1954|wikipedia:South West China:1953
+South West Sports Institute,Sichuan,Chengdu,CHN,rsssf:South West Sports Institute:1955
+Tianjin B,Tianjin,Tianjin,CHN,rsssf:Tianjin B:1961-1988|rsssf:Tianjin B (Dongya):1986-1988
+Tianjin Jinmen Tiger,Tianjin,Tianjin,CHN,ogol:Tianjin FC:1995-1997|ogol:Tianjin Teda FC:2000-2020|ogol:Tianjin Jinmen Tiger:2021-2026|rsssf:Tianjin:1957-1991|rsssf:Tianjin Samsung:1995-1996|rsssf:Tianjin Lifei:1997|rsssf:Tianjin Teda:1999-2019|rsssf:Tianjin Teda Dingxin:2000|rsssf:Tianjin Teda CEC:2001|rsssf:Tianjin Kangshifu:2003-2004|rsssf:Tianjin Tigers:2021|rsssf:Tianjin Jinmen Tiger:2022-2025|wikipedia:Tianjin Teda:2020|wikipedia:Tianjin Jinmen Tiger:2026
 Tianjin Tianhai,Tianjin,Tianjin,CHN,ogol:Tianjin Quanjian:2017-2018|ogol:Tianjin Tianhai:2019|rsssf:Tianjin Quanjian:2017-2018|rsssf:Tianjin Tianhai:2019
-Wuhan Optics Valley,Hubei,Wuhan,CHN,ogol:Wuhan Guanggu:2005-2008|rsssf:Wuhan Hongjinlong:1998|rsssf:Wuhan Hongtao K:1999|rsssf:Wuhan Huanghelou:2005|rsssf:Wuhan Guanggu:2006-2008
+Tianjin Youth,Tianjin,Tianjin,CHN,rsssf:Tianjin Youth:1974
+Tibet,Tibet,Lhasa,CHN,rsssf:Tibet:1973-1977
+Wuhan,Hubei,Wuhan,CHN,rsssf:Wuhan:1955
+Wuhan Army Unit,Hubei,Wuhan,CHN,rsssf:Wuhan Army Unit:1974
+Wuhan Optics Valley,Hubei,Wuhan,CHN,ogol:Wuhan Guanggu:2005-2008|rsssf:Hubei:1960-1988|rsssf:Wuhan Hongjinlong:1998|rsssf:Wuhan Hongtao K:1999|rsssf:Wuhan Huanghelou:2005|rsssf:Wuhan Guanggu:2006-2008
+Wuhan Sports Institute,Hubei,Wuhan,CHN,rsssf:Wuhan Sports Institute:1956-1957
 Wuhan Three Towns,Hubei,Wuhan,CHN,ogol:Wuhan Three Towns:2022-2026|rsssf:Wuhan Three Towns:2022-2025|wikipedia:Wuhan Three Towns:2026
 Wuhan Yangtze River,Hubei,Wuhan,CHN,ogol:Wuhan Zall:2013-2020|ogol:Wuhan FC:2021|ogol:Wuhan Yangtze River:2022|rsssf:Wuhan Zall:2013-2019|rsssf:Wuhan FC:2021|rsssf:Wuhan Yangtze River:2022|wikipedia:Wuhan Zall:2020
 Xiamen Blue Lions,Fujian,Xiamen,CHN,ogol:Xiamen Lanshi:2000-2007|rsssf:Xiamen Xiaxin:2000|rsssf:Xiamen Lanshi:2006-2007
-Yanbian Funde,Jilin,Yanji,CHN,ogol:Yanbian FC:1994-2017|rsssf:Jilin Samsung:1994|rsssf:Yanbian Hyundai:1995-1996|rsssf:Yanbian Aodong:1997-1998|rsssf:Jilin Aodong:1999-2000|rsssf:Yanbian Fude (Yanji):2016-2017
+Xinjiang,Xinjiang,Ürümqi,CHN,rsssf:Xinjiang:1963-1977
+Yanbian Funde,Jilin,Yanji,CHN,ogol:Yanbian FC:1994-2017|rsssf:Jilin:1955-1988|rsssf:Changchun:1957-1958|rsssf:Jilin Samsung:1994|rsssf:Yanbian Hyundai:1995-1996|rsssf:Yanbian Aodong:1997-1998|rsssf:Jilin Aodong:1999-2000|rsssf:Yanbian Fude (Yanji):2016-2017
+Yunnan,Yunnan,Kunming,CHN,rsssf:Yunnan:1963-1978
 Yunnan Hongta,Yunnan,Kunming,CHN,ogol:Yunnan Hongta:2000-2001|rsssf:Yunnan Hongta:2000-2003
 Yunnan Yukun,Yunnan,Yuxi,CHN,ogol:Yunnan Yukun:2025-2026|rsssf:Yunnan Yukun:2025|wikipedia:Yunnan Yukun:2026
+Zhejiang,Zhejiang,Hangzhou,CHN,rsssf:Zhejiang:1963-1974
 Zhejiang FC,Zhejiang,Hangzhou,CHN,ogol:Zhejiang Greentown:2007-2008|ogol:Hangzhou Greentown:2009-2016|ogol:Hangzhou Nabel Greentown:2010|ogol:Hangzhou 9Top Greentown:2012|ogol:Hangzhou Daikin Greentown:2013|ogol:Zhejiang FC:2022-2026|rsssf:Zhejiang Lucheng:2007|rsssf:Zhejiang Lucheng (Hangzhou):2008|rsssf:Hangzhou Lucheng:2009|rsssf:Hangzhou Greentown:2010-2016|rsssf:Zhejiang FC:2022-2025|wikipedia:Zhejiang:2026

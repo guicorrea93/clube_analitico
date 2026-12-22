@@ -604,7 +604,7 @@ abaixo).
    profissionais, de 1994 a 2026 (Jia-A e Super League). 6.891 jogos, 47 clubes, 4.930 gols com autor, sem cartões.
    Fontes: ogol "china-super-league" (jogos de todas menos 2002 e 2003), RSSSF (`tablesc/`, tabelas e jogos, autores de
    2001 a 2010), Wikipédia en (lista de campeões, temporadas, clubes). Relatório em `docs/coleta/chn-1.md`.
-2. **Commit:** sem commit (espera o ok do Guilherme).
+2. **Commit:** eaf5088a (16/12, no GitHub).
 3. **Teste de carga:** `testar_carga.py chn-1` -> OK (33 edições, 6.891 jogos, 47 clubes novos). Varreduras: nada.
 4. **Ao agente 1:** carregar `chn-1` (país novo: `CHN`, China, AFC). É a parte 1: a parte 2 (1951 a 1993) vem depois no
    mesmo pacote (as edições novas entram com a mesma competição). 2003 sem campeão (título cassado). 2020: "Primeira
@@ -628,3 +628,31 @@ abaixo).
    2007, 2008, 2023).
 8. **Próximo:** a parte 2 da China (1951 a 1993), sem novo escopo (já aprovado); depois o Iraque (`irq-1`), com o
    escopo antes.
+
+## Recado de fim de coleta — `chn-1` (parte 2: 1951 a 1993) — 16/12/2026
+
+1. **Feito:** parte 2 do Campeonato Chinês (escopo de 16/12, opção C): as 34 temporadas de 1951 a 1993 (eras amadora e
+   semiprofissional), no mesmo pacote da parte 1. O pacote fica com 67 edições, 6.944 jogos (53 da parte 2), 135 clubes.
+   Fontes: RSSSF (`chinahist.html`, as tabelas de 1951 a 1989, e as páginas de 1990 a 1993), Wikipédia en (lista de
+   campeões com vice e 3º). Relatório em `docs/coleta/chn-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py chn-1` -> OK (67 edições, 6.944 jogos, 135 clubes novos), depois de dar a cidade
+   a "Air Force" e "Navy" (o teste recusou: já existem na Nova Zelândia e na Tailândia). Varreduras: "na classificação
+   sem jogar" de 1951 a 1992 (a RSSSF só tem as tabelas; esperado) e o Railways de 1953 (jogou a disputa do 4º lugar; a
+   classificação de 1953 é só o pódio).
+4. **Ao agente 1:** recarregar `chn-1` (as edições de 1951 a 1993 são novas). Sem campeão: 1966 e 1976 (não terminados),
+   1983 (Jogos Nacionais). De 1951 a 1977 a fase é "Campeonato" (torneio em fases), com o grupo de cada tabela publicada
+   ("Final Group", "Positions 7-15"...); de 1978 em diante, "Liga". Pontos vazios onde a tabela tem meio ponto (1988),
+   com o valor na observação. A China B (1988 e 1989) e a China Olympic XI (1990 e 1991) são seleções.
+5. **Decisões:** campeão pela lista da RSSSF; vice e 3º de 1951 a 1986 pela lista da Wikipédia. Do agente (regra D-29 a;
+   motivos no `clubes_chn.py`): o time de antes de 1994 só é o clube de hoje quando o artigo dele tem o nome naquela
+   época (Liaoning, Tianjin, Shandong, Hubei, Jilin/Changchun, Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai,
+   Beijing, August 1st/Army = Bayi; Shenyang de 1986 em diante = Guangzhou City); os outros (seleções de região e de
+   província, unidades do exército, institutos de esporte, times B e de juventude) com o nome da RSSSF. **Nada espera o
+   Guilherme.**
+6. **Não deu:** de 1951 a 1992 quase sem jogos; classificação parcial em 1953, 1961 e 1963; 1976 e 1983 sem classificação.
+   Fonte que resolveria: o arquivo da CFA ou o "Zhongguo Zuqiu Yundongshi" (citado pela RSSSF).
+7. **Onde a revisão deve olhar primeiro:** a identidade antiga (Beijing Youth de 1961 a 1963, Shanghai = Shenhua, Henan e
+   Hebei separados dos clubes de hoje); a configuração da classificação dos torneios (`historico.CLASSIFICACAO`); 1988 (a
+   classificação agregada e o meio ponto).
+8. **Próximo:** Iraque (`irq-1`), com o escopo antes.

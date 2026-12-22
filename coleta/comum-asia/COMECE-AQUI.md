@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (uzb-1 no GitHub, 8f85e2e7; chn-1 parte 1 (1994-2026) pronta, sem commit: espera o ok; a parte 2, 1951 a 1993, vem depois).
+Última atualização: 16/12/2026 (chn-1 parte 1 no GitHub, eaf5088a; parte 2, 1951 a 1993, pronta, sem commit: espera o ok).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -59,7 +59,7 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `mas-1` Malaio | 44 (1982–2025/26) | 3.880 | 44 | f3bef587 (no GitHub) | não |
 | `aus-1` Australiano | 49 (1977–2025/26) | 6.121 | 55 | 480d940d (no GitHub) | não |
 | `uzb-1` Uzbeque | 35 (1992–2026) | 7.813 | 41 | 8f85e2e7 (no GitHub) | não |
-| `chn-1` Chinês (parte 1) | 33 (1994–2026) | 6.891 | 47 | sem commit (espera o ok) | não |
+| `chn-1` Chinês | 67 (1951–2026) | 6.944 | 135 | parte 1 eaf5088a (no GitHub); parte 2 sem commit (espera o ok) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -84,7 +84,7 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 8 | Malásia | 45,642 | `mas-1` | pronto (f3bef587) |
 | 9 | Austrália | 46,078 | `aus-1` | pronto (480d940d) |
 | 10 | Uzbequistão | 45,349 | `uzb-1` | pronto (8f85e2e7) |
-| 11 | China | 43,897 | `chn-1` | parte 1 (1994-2026) pronta (16/12), **sem commit**; parte 2 (1951-1993) a fazer |
+| 11 | China | 43,897 | `chn-1` | parte 1 (eaf5088a); parte 2 (1951-1993) pronta (16/12), **sem commit** |
 | 12 | Iraque | 42,846 | `irq-1` | |
 | 13 | Jordânia | 40,880 | `jor-1` | |
 | 14 | Vietnã | 37,241 | `vie-1` | |
@@ -244,8 +244,13 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
    - 1992 com título dividido (Pakhtakor campeão, Neftchi co-campeão, vice vazio; D-07; coluna `co_campeao`);
    - o ogol inverte o mando de 4 jogos (2017 e 2019, `JOGO_CORRIGE`); os autores e o público da RSSSF entram também nos
      jogos do ogol com o mesmo placar; o gol contra vem com o clube entre parênteses ("Nizometdinov(Q) 30 og").
-9. **China (`chn-1`): parte 1 (1994 a 2026) pronta em 16/12**, sem commit (teste de carga OK: 33 edições, 6.891 jogos,
-   47 clubes). Escopo na seção 7 (opção C, de 1951 a 2026, em duas partes; a parte 2, 1951 a 1993, vem depois, no mesmo
+9. **China (`chn-1`): parte 1 (1994 a 2026) no GitHub (eaf5088a); parte 2 (1951 a 1993) pronta em 16/12**, sem commit
+   (teste de carga OK com as duas: 67 edições, 6.944 jogos, 135 clubes). A parte 2 é do `historico.py` (classificação
+   pela configuração `CLASSIFICACAO`: as tabelas de colocação de cada ano; tabelas publicadas, todas as do campeonato) e
+   do `ler_hist.py` (seção do ano no `chinahist.html` e as páginas `china90` a `china93`; para nas outras competições do
+   ano, `OUTRAS`; formatos de tabela de cada época: sem empates de 1981 a 1985, sem gols em 1981, saldo em 1985, pênaltis
+   à parte em 1993, meio ponto em 1988, "-." para quem não concorria); identidade antiga em `clubes_chn.ANTIGAS`
+   (`NOMES_ANTIGOS` para os sem clube herdeiro). Escopo na seção 7 (opção C, de 1951 a 2026, em duas partes; a parte 2, 1951 a 1993, vem depois, no mesmo
    pacote). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: ogol "china-super-league" (id 117; o seletor das
    edições só está na página de uma edição, `temporadas_china-super-league.html` é a de 2022; 2002 e 2003 sem jogos;
    1998 e 1999 sem datas; de 2022 em diante a fase única é "1F"), RSSSF em `tablesc/` (`china90.html` a `china09.html`,

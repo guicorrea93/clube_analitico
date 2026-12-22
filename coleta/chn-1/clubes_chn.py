@@ -91,6 +91,98 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Yunnan Hongta": ("Kunming", "Yunnan", "CHN"),
     "Yunnan Yukun": ("Yuxi", "Yunnan", "CHN"),
     "Zhejiang FC": ("Hangzhou", "Zhejiang", "CHN"),
+    # 1951 a 1993 (parte 2): as seleções de província e de região, as unidades do exército, os institutos de esporte,
+    # os times B e de juventude e as seleções nacionais, sem clube herdeiro
+    "1st Ministry Machine Building": ("Shenyang", "Liaoning", "CHN"),
+    "Air Force de Beijing": ("Beijing", "Beijing", "CHN"),
+    "Anhui": ("Hefei", "Anhui", "CHN"),
+    "Bayi Youth": ("Beijing", "Beijing", "CHN"),
+    "Beijing Army Unit": ("Beijing", "Beijing", "CHN"),
+    "Beijing Sports Institute": ("Beijing", "Beijing", "CHN"),
+    "Beijing Sports Institute B": ("Beijing", "Beijing", "CHN"),
+    "Beijing Sports Team": ("Beijing", "Beijing", "CHN"),
+    "Beijing Sports Team B": ("Beijing", "Beijing", "CHN"),
+    "Beijing Sports Team C": ("Beijing", "Beijing", "CHN"),
+    "Beijing Workers": ("Beijing", "Beijing", "CHN"),
+    "Beijing Youth": ("Beijing", "Beijing", "CHN"),
+    "Beijing Youth B": ("Beijing", "Beijing", "CHN"),
+    "Central Sports Institute": ("Beijing", "Beijing", "CHN"),
+    "Chemicals": ("Shenyang", "Liaoning", "CHN"),
+    "Chengdu": ("Chengdu", "Sichuan", "CHN"),
+    "Chengdu Army Unit": ("Chengdu", "Sichuan", "CHN"),
+    "China B": ("Beijing", "Beijing", "CHN"),
+    "China Olympic XI": ("Beijing", "Beijing", "CHN"),
+    "China national team": ("Beijing", "Beijing", "CHN"),
+    "Chongqing": ("Chongqing", "Chongqing", "CHN"),
+    "Dalian Shipyards": ("Dalian", "Liaoning", "CHN"),
+    "East China": ("Shanghai", "Shanghai", "CHN"),
+    "East China Sports Institute": ("Shanghai", "Shanghai", "CHN"),
+    "Engineering Industry": ("Beijing", "Beijing", "CHN"),
+    "Foshan": ("Foshan", "Guangdong", "CHN"),
+    "Fujian": ("Fuzhou", "Fujian", "CHN"),
+    "Gansu": ("Lanzhou", "Gansu", "CHN"),
+    "Guangdong Meixian": ("Meizhou", "Guangdong", "CHN"),
+    "Guangdong Youth": ("Guangzhou", "Guangdong", "CHN"),
+    "Guangdong Youth A": ("Guangzhou", "Guangdong", "CHN"),
+    "Guangdong Youth B": ("Guangzhou", "Guangdong", "CHN"),
+    "Guangxi": ("Nanning", "Guangxi", "CHN"),
+    "Guangzhou Army Unit": ("Guangzhou", "Guangdong", "CHN"),
+    "Guangzhou Qianwei": ("Guangzhou", "Guangdong", "CHN"),
+    "Guiyang": ("Guiyang", "Guizhou", "CHN"),
+    "Guizhou": ("Guiyang", "Guizhou", "CHN"),
+    "Hebei": ("Shijiazhuang", "Hebei", "CHN"),
+    "Hebei Youth": ("Shijiazhuang", "Hebei", "CHN"),
+    "Heilongjiang": ("Harbin", "Heilongjiang", "CHN"),
+    "Henan": ("Zhengzhou", "Henan", "CHN"),
+    "Hunan": ("Changsha", "Hunan", "CHN"),
+    "Inner Mongolia": ("Hohhot", "Inner Mongolia", "CHN"),
+    "Ji'nan Army Unit": ("Jinan", "Shandong", "CHN"),
+    "Jiangxi": ("Nanchang", "Jiangxi", "CHN"),
+    "Jilin Youth": ("Changchun", "Jilin", "CHN"),
+    "Kunming Army Unit": ("Kunming", "Yunnan", "CHN"),
+    "Lanzhou Army Unit": ("Lanzhou", "Gansu", "CHN"),
+    "Liaoning B": ("Shenyang", "Liaoning", "CHN"),
+    "Liaoning Workers": ("Shenyang", "Liaoning", "CHN"),
+    "Liaoning Youth": ("Shenyang", "Liaoning", "CHN"),
+    "Light Industry": ("Beijing", "Beijing", "CHN"),
+    "Locomotive": ("Beijing", "Beijing", "CHN"),
+    "Nanjing Army Unit": ("Nanjing", "Jiangsu", "CHN"),
+    "Navy de Beijing": ("Beijing", "Beijing", "CHN"),
+    "Ningxia": ("Yinchuan", "Ningxia", "CHN"),
+    "North China": ("Beijing", "Beijing", "CHN"),
+    "North East China": ("Shenyang", "Liaoning", "CHN"),
+    "North East Sports Institute": ("Shenyang", "Liaoning", "CHN"),
+    "North West China": ("Xi'an", "Shaanxi", "CHN"),
+    "Qinghai": ("Xining", "Qinghai", "CHN"),
+    "Red Flag": ("Beijing", "Beijing", "CHN"),
+    "Shaanxi": ("Xi'an", "Shaanxi", "CHN"),
+    "Shanghai A": ("Shanghai", "Shanghai", "CHN"),
+    "Shanghai C": ("Shanghai", "Shanghai", "CHN"),
+    "Shanghai D": ("Shanghai", "Shanghai", "CHN"),
+    "Shanghai Red Team": ("Shanghai", "Shanghai", "CHN"),
+    "Shanghai Sports Institute": ("Shanghai", "Shanghai", "CHN"),
+    "Shanghai Workers": ("Shanghai", "Shanghai", "CHN"),
+    "Shanghai Yangpu": ("Shanghai", "Shanghai", "CHN"),
+    "Shanghai Youth": ("Shanghai", "Shanghai", "CHN"),
+    "Shanxi": ("Taiyuan", "Shanxi", "CHN"),
+    "Shenyang": ("Shenyang", "Liaoning", "CHN"),
+    "Shenyang Army Unit": ("Shenyang", "Liaoning", "CHN"),
+    "Shenyang Sports Institute": ("Shenyang", "Liaoning", "CHN"),
+    "Shenyang Youth": ("Shenyang", "Liaoning", "CHN"),
+    "Sichuan Youth": ("Chengdu", "Sichuan", "CHN"),
+    "South Central China": ("Wuhan", "Hubei", "CHN"),
+    "South Central Sports Institute": ("Wuhan", "Hubei", "CHN"),
+    "South West China": ("Chengdu", "Sichuan", "CHN"),
+    "South West Sports Institute": ("Chengdu", "Sichuan", "CHN"),
+    "Tianjin B": ("Tianjin", "Tianjin", "CHN"),
+    "Tianjin Youth": ("Tianjin", "Tianjin", "CHN"),
+    "Tibet": ("Lhasa", "Tibet", "CHN"),
+    "Wuhan": ("Wuhan", "Hubei", "CHN"),
+    "Wuhan Army Unit": ("Wuhan", "Hubei", "CHN"),
+    "Wuhan Sports Institute": ("Wuhan", "Hubei", "CHN"),
+    "Xinjiang": ("Ürümqi", "Xinjiang", "CHN"),
+    "Yunnan": ("Kunming", "Yunnan", "CHN"),
+    "Zhejiang": ("Hangzhou", "Zhejiang", "CHN"),
 }
 
 # chave normalizada (sem acento, minúscula, sem "F.C."/"FC" no fim, sem a cidade entre parênteses; ', -, . e / viram
@@ -152,6 +244,138 @@ REGRAS: list[tuple[str, str]] = [
 ]
 
 
+# os times de 1951 a 1993 sem clube herdeiro (o nome de exibição é o da RSSSF)
+NOMES_ANTIGOS = {
+    "1st Ministry Machine Building",
+    "Air Force de Beijing",
+    "Anhui",
+    "Bayi Youth",
+    "Beijing Army Unit",
+    "Beijing Sports Institute",
+    "Beijing Sports Institute B",
+    "Beijing Sports Team",
+    "Beijing Sports Team B",
+    "Beijing Sports Team C",
+    "Beijing Workers",
+    "Beijing Youth",
+    "Beijing Youth B",
+    "Central Sports Institute",
+    "Chemicals",
+    "Chengdu",
+    "Chengdu Army Unit",
+    "China B",
+    "China Olympic XI",
+    "China national team",
+    "Chongqing",
+    "Dalian Shipyards",
+    "East China",
+    "East China Sports Institute",
+    "Engineering Industry",
+    "Foshan",
+    "Fujian",
+    "Gansu",
+    "Guangdong Meixian",
+    "Guangdong Youth",
+    "Guangdong Youth A",
+    "Guangdong Youth B",
+    "Guangxi",
+    "Guangzhou Army Unit",
+    "Guangzhou Qianwei",
+    "Guiyang",
+    "Guizhou",
+    "Hebei",
+    "Hebei Youth",
+    "Heilongjiang",
+    "Henan",
+    "Hunan",
+    "Inner Mongolia",
+    "Ji'nan Army Unit",
+    "Jiangxi",
+    "Jilin Youth",
+    "Kunming Army Unit",
+    "Lanzhou Army Unit",
+    "Liaoning B",
+    "Liaoning Workers",
+    "Liaoning Youth",
+    "Light Industry",
+    "Locomotive",
+    "Nanjing Army Unit",
+    "Navy de Beijing",
+    "Ningxia",
+    "North China",
+    "North East China",
+    "North East Sports Institute",
+    "North West China",
+    "Qinghai",
+    "Red Flag",
+    "Shaanxi",
+    "Shanghai A",
+    "Shanghai C",
+    "Shanghai D",
+    "Shanghai Red Team",
+    "Shanghai Sports Institute",
+    "Shanghai Workers",
+    "Shanghai Yangpu",
+    "Shanghai Youth",
+    "Shanxi",
+    "Shenyang",
+    "Shenyang Army Unit",
+    "Shenyang Sports Institute",
+    "Shenyang Youth",
+    "Sichuan Youth",
+    "South Central China",
+    "South Central Sports Institute",
+    "South West China",
+    "South West Sports Institute",
+    "Tianjin B",
+    "Tianjin Youth",
+    "Tibet",
+    "Wuhan",
+    "Wuhan Army Unit",
+    "Wuhan Sports Institute",
+    "Xinjiang",
+    "Yunnan",
+    "Zhejiang",
+}
+
+# 1951 a 1993: chave -> nome de exibição; o clube de hoje só quando o artigo dele tem o nome naquela época (a lista de
+# nomes do artigo ou o link da lista de campeões da Wikipédia): Liaoning, Tianjin, Shandong, Hubei, Jilin (e Changchun,
+# 1957-1958), Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai (o link da lista de campeões é o do Shanghai
+# Shenhua; a RSSSF conta os títulos do "Shanghai" para o Shenhua), Beijing, Army/August 1st (Bayi) e Shenyang (de 1986 em
+# diante, o Guangzhou City). O "Beijing Youth" é o Beijing (Guoan) de 1961 a 1963 (o artigo: "1961-1964: Beijing Youth";
+# em 1960 e de 1973 em diante há os dois); o "Locomotive" é o "Railways" de 1951 a 1954 e o "Beijing Railways" de 1962
+# (RSSSF: "Locomotive were called Beijing Railways"); em 1962, o "Liaoning Workers" é o 1st Ministry Machine Building e o
+# "Liaoning B" o Chemicals (RSSSF); o "Beijing Sports Institute" (a seleção, 1956 a 1965) e o "National Team" (1973), que
+# não concorriam à colocação, separados.
+ANTIGAS: list[tuple[str, str]] = [
+    (r"^(army|august (1st|first)( (army|999))?)$", "Bayi"),
+    (r"^(august 1st youth)$", "Bayi Youth"),
+    (r"^beijing$", "Beijing Guoan"),
+    (r"^beijing guoan$", "Beijing Guoan"),
+    (r"^liaoning( dongyao)?$", "Liaoning Whowin"),
+    (r"^tianjin$", "Tianjin Jinmen Tiger"),
+    (r"^shandong$", "Shandong Taishan"),
+    (r"^hubei$", "Wuhan Optics Valley"),
+    (r"^(jilin|changchun)$", "Yanbian Funde"),
+    (r"^sichuan$", "Sichuan First City"),
+    (r"^guangdong( hongyuan)?$", "Guangdong Hongyuan"),
+    (r"^guangzhou( apollo)?$", "Guangzhou FC"),
+    (r"^dalian( (hualu|pearl))?$", "Dalian Shide"),
+    (r"^jiangsu$", "Jiangsu FC"),
+    (r"^shanghai( agfa)?$", "Shanghai Shenhua"),
+    (r"^(locomotive( railways)?|railways|beijing railways)$", "Locomotive"),
+    (r"^1st ministry (m bdg|machine building)$", "1st Ministry Machine Building"),
+    (r"^beijing (sports i|sports inst|sports institute)$", "Beijing Sports Institute"),
+    (r"^beijing sp inst b$", "Beijing Sports Institute B"),
+    (r"^beijing sports t$", "Beijing Sports Team"),
+    (r"^beijing sports t b$", "Beijing Sports Team B"),
+    (r"^beijing sports t c$", "Beijing Sports Team C"),
+    (r"^national team$", "China national team"),
+    (r"^air force$", "Air Force de Beijing"),   # homônimos de clubes da Nova Zelândia e da Tailândia
+    (r"^navy$", "Navy de Beijing"),
+]
+
+
 def chave(nome: str) -> str:
     s = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower().strip()
     s = re.sub(r"\s*\([^)]*\)$", "", s)                          # "Henan Jianye (Zhengzhou)": a cidade
@@ -164,6 +388,25 @@ def chave(nome: str) -> str:
 def clube(nome: str, tp: str | None = None) -> str | None:
     """Nome de exibição da grafia `nome` na temporada `tp`."""
     k = chave(nome)
+    if tp and int(tp[:4]) <= 1993:
+        a = int(tp[:4])
+        if k == "beijing youth":
+            return "Beijing Guoan" if 1961 <= a <= 1963 else "Beijing Youth"
+        if k == "shenyang":
+            return "Guangzhou City" if a >= 1986 else "Shenyang"
+        if a == 1962 and k == "liaoning workers":
+            return "1st Ministry Machine Building"
+        if a == 1962 and k == "liaoning b":
+            return "Chemicals"
+        for rx, c in ANTIGAS:
+            if re.search(rx, k):
+                return c
+        exibe = {chave(n): n for n in NOMES_ANTIGOS}
+        return exibe.get(k) or clube_moderno(k, tp)
+    return clube_moderno(k, tp)
+
+
+def clube_moderno(k: str, tp: str | None) -> str | None:
     if k == "guangzhou xiangxue" and tp == "2008":   # RSSSF, china08, rodada 30: é o Shenzhen Xiangxue
         return "Shenzhen FC"
     for rx, c in REGRAS:

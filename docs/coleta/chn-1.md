@@ -2,11 +2,15 @@
 
 Gerado por `python coleta/chn-1/relatorio.py` depois do `importar.py`. Pacote em `data/coleta/chn-1/pacote/`.
 
-**Edições:** 33. Parte 1 do escopo aprovado pelo Guilherme em 16/12/2026 (opção C, de 1951 a 2026, em duas partes):
-a era profissional, de 1994 a 2026 (Jia-A League até 2003, Chinese Super League de 2004 em diante). A parte 2 (1951 a
-1993, as eras amadora e semiprofissional) vem depois. Pontos corridos em turno e returno (vitória valendo 2 pontos em
-1994); 2020 e 2021 (covid) com duas fases. Campeão: a lista da RSSSF (`chinachamp.html`); vice: o 2º da classificação.
-2003 sem campeão: o título do Shanghai Shenhua foi cassado em 2013 por manipulação de resultados. Títulos: Dalian Shide 8, Guangzhou FC 8, Shandong Taishan 5, Shanghai Port 4, Shanghai Shenhua 1, Shenzhen FC 1, Changchun Yatai 1, Beijing Guoan 1, Jiangsu FC 1, Wuhan Three Towns 1, Dalian Yingbo 1.
+**Edições:** 67, de 1951 a 2026 (escopo aprovado pelo Guilherme em 16/12/2026, opção C, em duas partes). Parte 1:
+a era profissional, de 1994 a 2026 (Jia-A League até 2003, Chinese Super League de 2004 em diante), pontos corridos em
+turno e returno (vitória valendo 2 pontos em 1994), 2020 e 2021 (covid) com duas fases. Parte 2: as eras amadora e
+semiprofissional, de 1951 a 1993 (`historico.py`): torneios em fases de 1951 a 1977 (grupos em cidades-sede, grupo final
+e grupos de colocação), liga de 1978 em diante, com seleções de região e de província, unidades do exército, institutos
+de esporte e a seleção B; anos sem campeonato não entram. Campeão: a lista da RSSSF (`chinachamp.html`); vice: a lista de
+campeões da Wikipédia (1951 a 1986) ou o 2º da classificação. Sem campeão: 1966 e 1976 (não terminados), 1983 (Jogos
+Nacionais: só os vencedores dos grupos norte e sul) e 2003 (título do Shanghai Shenhua cassado em 2013 por manipulação de
+resultados). Títulos: Liaoning Whowin 8, Dalian Shide 8, Guangzhou FC 8, Beijing Guoan 7, Bayi 5, Shandong Taishan 5, Shanghai Port 4, Shanghai Shenhua 3, North East China 2, Tianjin Jinmen Tiger 2, Central Sports Institute 1, Beijing Youth B 1, Beijing Sports Institute 1, Yanbian Funde 1, Guangdong Hongyuan 1, China B 1, Shenzhen FC 1, Changchun Yatai 1, Jiangsu FC 1, Wuhan Three Towns 1, Dalian Yingbo 1.
 
 **Fora do pacote:** a copa (FA Cup), a supercopa, a 2ª e a 3ª divisão (Jia-B, China League One e Two), a repescagem e o
 jogo das estrelas (2006).
@@ -14,10 +18,14 @@ jogo das estrelas (2006).
 **Fontes:** ogol (competição "china-super-league", id 117: jogos de todas as temporadas menos 2002 e 2003; 1998 e 1999
 sem as datas; `data/coleta/chn-1/ogol/` e `data/cache/ogol-chn-1/`); RSSSF (`data/coleta/chn-1/rsssf/`, pasta
 `tablesc/`: uma página por temporada de 1990 a 2025, com a tabela e, menos em 2011 e 2025, os jogos, com os autores dos
-gols de 2001 a 2010); Wikipédia em inglês (lista de campeões, artigos das temporadas com a tabela e, em várias, a matriz
+gols de 2001 a 2010; `chinahist.html`, as tabelas de 1951 a 1989, com poucos jogos); Wikipédia em inglês (lista de campeões, artigos das temporadas com a tabela e, em várias, a matriz
 de resultados, e os artigos dos clubes, em `data/coleta/chn-1/wikipedia/`).
 
-**Clubes:** 47, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês. Os nomes de patrocínio
+**Clubes:** 135, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times
+sem clube herdeiro com o nome da RSSSF (as seleções de província, as unidades do exército, os institutos, os times B e
+de juventude). O time de antes de 1994 só é o clube de hoje quando o artigo dele tem o nome naquela época (Liaoning,
+Tianjin, Shandong, Hubei, Jilin, Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai, Beijing, August 1st/Army =
+Bayi). Homônimos com a cidade: Air Force de Beijing e Navy de Beijing. Os nomes de patrocínio
 mudam quase todo ano; a identidade segue a regra D-29 a, pelos artigos dos clubes e pelo código do clube no ogol (motivos
 no `coleta/chn-1/clubes_chn.py`): mudança de cidade é o mesmo clube (Beijing Chengfeng = Shanghai Pudong/International =
 Xi'an e Shaanxi Chanba = Guizhou e Beijing Renhe; Guangzhou City = Shenyang Ginde = Changsha Ginde = Guangzhou R&F;
@@ -40,12 +48,47 @@ têm autor.
 tabela da RSSSF contra a da Wikipédia; os placares do ogol contra os da RSSSF e os que ficam contra a matriz da
 Wikipédia.
 
-**Edições sem jogos:** 0 ().
+**Edições sem jogos:** 30 (1951, 1954, 1957, 1958, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1973, 1974, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992) (de 1951 a 1992 a RSSSF quase só tem as tabelas: entram a
+classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, ficam vazios, com o valor na observação).
 
-**Resumo:** 6891 jogos, 4930 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 6944 jogos, 4930 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
+| 1951 | 8 | 0 | 0 | 0 | nenhuma | North East China | East China |
+| 1953 | 8 | 3 | 5 | 0 | RSSSF | Bayi | North East China |
+| 1954 | 5 | 0 | 0 | 0 | nenhuma | North East China | South Central China |
+| 1955 | 11 | 4 | 7 | 0 | RSSSF | Central Sports Institute | Dalian Shipyards |
+| 1956 | 10 | 7 | 19 | 0 | RSSSF | Beijing Youth B | Shanghai Sports Institute |
+| 1957 | 12 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Tianjin Jinmen Tiger |
+| 1958 | 12 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Shenyang |
+| 1960 | 25 | 0 | 0 | 0 | nenhuma | Tianjin Jinmen Tiger | Liaoning Whowin |
+| 1961 | 32 | 0 | 0 | 0 | nenhuma | Shanghai Shenhua | Bayi |
+| 1962 | 29 | 0 | 0 | 0 | nenhuma | Shanghai Shenhua | Bayi |
+| 1963 | 42 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Liaoning Whowin |
+| 1964 | 12 | 0 | 0 | 0 | nenhuma | Beijing Sports Institute | Shanghai Shenhua |
+| 1965 | 12 | 0 | 0 | 0 | nenhuma | Yanbian Funde | Bayi |
+| 1966 | 10 | 0 | 0 | 0 | nenhuma | — | — |
+| 1973 | 41 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Shanghai Shenhua |
+| 1974 | 45 | 0 | 0 | 0 | nenhuma | Bayi | Tianjin Jinmen Tiger |
+| 1976 | 36 | 0 | 0 | 0 | nenhuma | — | — |
+| 1977 | 40 | 0 | 0 | 0 | nenhuma | Bayi | Beijing Guoan |
+| 1978 | 16 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Bayi |
+| 1979 | 16 | 0 | 0 | 0 | nenhuma | Guangdong Hongyuan | Liaoning Whowin |
+| 1980 | 16 | 0 | 0 | 0 | nenhuma | Tianjin Jinmen Tiger | Liaoning Whowin |
+| 1981 | 16 | 0 | 0 | 0 | nenhuma | Bayi | Shandong Taishan |
+| 1982 | 16 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Shandong Taishan |
+| 1983 |  | 0 | 0 | 0 | nenhuma | — | — |
+| 1984 | 16 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Tianjin Jinmen Tiger |
+| 1985 | 16 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Bayi |
+| 1986 | 15 | 0 | 0 | 0 | nenhuma | Bayi | Wuhan Optics Valley |
+| 1987 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Tianjin Jinmen Tiger |
+| 1988 | 21 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | China B |
+| 1989 | 8 | 0 | 0 | 0 | nenhuma | China B | Liaoning Whowin |
+| 1990 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Bayi |
+| 1991 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Shanghai Shenhua |
+| 1992 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Guangzhou FC |
+| 1993 | 8 | 39 | 102 | 0 | RSSSF | Liaoning Whowin | Guangdong Hongyuan |
 | 1994 | 12 | 132 | 354 | 0 | ogol | Dalian Shide | Guangzhou FC |
 | 1995 | 12 | 132 | 337 | 0 | ogol | Shanghai Shenhua | Beijing Guoan |
 | 1996 | 12 | 132 | 292 | 0 | ogol | Dalian Shide | Shanghai Shenhua |
@@ -81,6 +124,200 @@ Wikipédia.
 | 2026 | 16 | 240 | 762 | 0 | ogol | Dalian Yingbo | Chengdu Rongcheng |
 
 ## Conferência e observações, edição a edição
+
+### 1951
+
+- Formato: pontos corridos, 8 clubes (só a tabela).
+- Jogos: nenhuma.
+- times de região e de indústria (Nordeste, Leste, Norte, Centro-Sul, Noroeste, Sudoeste, Exército e Ferrovias), em Tianjin, num turno só.
+
+### 1953
+
+- Formato: torneio em fases, 8 clubes (jogos em parte).
+- Jogos: RSSSF.
+- dois grupos de 4 em Xangai e a final (Exército 2-0 Nordeste); sem tabela de colocação: o pódio é o da lista de campeões da Wikipédia.
+
+### 1954
+
+- Formato: pontos corridos, 5 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1955
+
+- Formato: pontos corridos, 11 clubes (jogos em parte).
+- Jogos: RSSSF.
+- o Central Sports Institute e o Dalian Shipyards terminaram empatados e decidiram o título em jogo extra (1-1 e, na repetição, 2-0).
+
+### 1956
+
+- Formato: torneio em fases, 10 clubes (jogos em parte).
+- Jogos: RSSSF.
+- dois grupos de 5 em Xi'an e jogos de colocação; a classificação é a "Final Placings" da RSSSF (só a ordem).
+
+### 1957
+
+- Formato: pontos corridos, 12 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1958
+
+- Formato: pontos corridos, 12 clubes (só a tabela).
+- Jogos: nenhuma.
+- Bayi ("August 1st") jogou sem concorrer à colocação e fica fora da classificação.
+
+### 1960
+
+- Formato: torneio em fases, 25 clubes (só a tabela).
+- Jogos: nenhuma.
+- Beijing Sports Institute ("Beijing Sports I.") jogou sem concorrer à colocação e fica fora da classificação.
+
+### 1961
+
+- Formato: torneio em fases, 32 clubes (só a tabela).
+- Jogos: nenhuma.
+- torneios em Changchun, Changsha e Xangai e o grupo final em Pequim e Tianjin; a classificação é só a do grupo final (8 times).
+
+### 1962
+
+- Formato: torneio em fases, 29 clubes (só a tabela).
+- Jogos: nenhuma.
+- Beijing Sports Institute ("Beijing Sports Inst.") jogou sem concorrer à colocação e fica fora da classificação.
+
+### 1963
+
+- Formato: torneio em fases, 42 clubes (só a tabela).
+- Jogos: nenhuma.
+- Beijing Sports Institute ("Beijing Sports Inst.") jogou sem concorrer à colocação e fica fora da classificação.
+- Bayi ("August 1st") jogou sem concorrer à colocação e fica fora da classificação.
+
+### 1964
+
+- Formato: pontos corridos, 12 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1965
+
+- Formato: pontos corridos, 12 clubes (só a tabela).
+- Jogos: nenhuma.
+- Beijing Sports Institute ("Beijing Sports I.") jogou sem concorrer à colocação e fica fora da classificação.
+- Shanghai Shenhua ("Shanghai") jogou sem concorrer à colocação e fica fora da classificação.
+
+### 1966
+
+- Formato: pontos corridos, 10 clubes (só a tabela).
+- Jogos: nenhuma.
+- campeonato parado na primeira fase pela Revolução Cultural: a classificação é a tabela no momento da suspensão.
+- sem campeão: campeonato parado na primeira fase pela Revolução Cultural (RSSSF: "not completed"; "tournament suspended during First Round because of Cultural Revolution").
+
+### 1973
+
+- Formato: torneio em fases, 41 clubes (só a tabela).
+- Jogos: nenhuma.
+- China national team ("National Team") jogou sem concorrer à colocação e fica fora da classificação.
+- Bayi ("Army") jogou sem concorrer à colocação e fica fora da classificação.
+
+### 1974
+
+- Formato: torneio em fases, 45 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1976
+
+- Formato: torneio em fases, 36 clubes (só a tabela).
+- Jogos: nenhuma.
+- campeonato não terminado: só a primeira fase (quatro grupos), sem classificação.
+- sem campeão: campeonato não terminado (RSSSF: "not finished"; só a primeira fase).
+
+### 1977
+
+- Formato: torneio em fases, 40 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1978
+
+- Formato: pontos corridos, 16 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1979
+
+- Formato: pontos corridos, 16 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1980
+
+- Formato: pontos corridos, 16 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1981
+
+- Formato: pontos corridos, 16 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1982
+
+- Formato: pontos corridos, 16 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1983
+
+- Formato: torneio em fases, 0 clubes (só a tabela).
+- Jogos: nenhuma.
+- sem campeão nacional (Jogos Nacionais): grupo norte (Tianjin) e grupo sul (Guangdong), sem classificação.
+- sem campeão: sem campeão nacional por causa dos Jogos Nacionais: Tianjin venceu o grupo norte e Guangdong o grupo sul (RSSSF: "No Overall Champion because of National Games").
+
+### 1984
+
+- Formato: pontos corridos, 16 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1985
+
+- Formato: pontos corridos, 16 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1986
+
+- Formato: pontos corridos, 15 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1987
+
+- Formato: pontos corridos, 8 clubes (só a tabela).
+- Jogos: nenhuma.
+- a 1ª divisão dividida em Jia A e Jia B: o pacote tem a Jia A (o campeão sai dela).
+
+### 1988
+
+- Formato: torneio em fases, 21 clubes (só a tabela).
+- Jogos: nenhuma.
+- primeira fase com os 20 times da Jia A e da Jia B de 1987 e a China B; os 12 primeiros em dois grupos de 6; a classificação é a agregada da RSSSF (12 primeiros) e a ordem do 13º ao 21º.
+
+### 1989
+
+- Formato: pontos corridos, 8 clubes (só a tabela).
+- Jogos: nenhuma.
+- a 1ª divisão dividida em Jia A e Jia B: o pacote tem a Jia A (a China B, a seleção B, campeã).
+
+### 1990
+
+- Formato: pontos corridos, 8 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1991
+
+- Formato: pontos corridos, 8 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1992
+
+- Formato: pontos corridos, 8 clubes (só a tabela).
+- Jogos: nenhuma.
+
+### 1993
+
+- Formato: torneio em fases, 8 clubes (jogos em parte).
+- Jogos: RSSSF.
+- campeonato profissional experimental na província de Guangdong (dezembro de 1992 a março de 1993): dois grupos de 4 e a segunda fase com o grupo do título e o de consolação; o empate era decidido nos pênaltis.
 
 ### 1994
 

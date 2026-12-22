@@ -1,4 +1,37 @@
 temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1951,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1953,1,Campeonato,grupos,5,pontos_corridos,"pontos, saldo de gols, gols pró"
+1954,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1955,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1956,1,Campeonato,grupos,7,pontos_corridos,"pontos, saldo de gols, gols pró"
+1957,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1958,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1960,1,Campeonato,grupos,6,pontos_corridos,"pontos, saldo de gols, gols pró"
+1961,1,Campeonato,grupos,5,pontos_corridos,"pontos, saldo de gols, gols pró"
+1962,1,Campeonato,grupos,6,pontos_corridos,"pontos, saldo de gols, gols pró"
+1963,1,Campeonato,grupos,13,pontos_corridos,"pontos, saldo de gols, gols pró"
+1964,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1965,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1966,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1973,1,Campeonato,grupos,8,pontos_corridos,"pontos, saldo de gols, gols pró"
+1974,1,Campeonato,grupos,11,pontos_corridos,"pontos, saldo de gols, gols pró"
+1976,1,Campeonato,grupos,4,pontos_corridos,"pontos, saldo de gols, gols pró"
+1977,1,Campeonato,grupos,13,pontos_corridos,"pontos, saldo de gols, gols pró"
+1978,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1979,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1980,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1981,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1982,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1984,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1985,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1986,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1987,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1988,1,Campeonato,grupos,4,pontos_corridos,"pontos, saldo de gols, gols pró"
+1989,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1990,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1991,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1992,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1993,1,Campeonato,grupos,5,pontos_corridos,"pontos, saldo de gols, gols pró"
 1994,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1995,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1996,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
@@ -26,17 +59,17 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2018,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 2019,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 2020,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
-2020,2,Quartas de final do rebaixamento,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,3,Quartas de final,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,4,Semifinais do 5º ao 8º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,5,Semifinais do 9º ao 12º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,6,Semifinais,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,7,Semifinais do 13º ao 16º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,8,Disputa do 11º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,9,Disputa do 5º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,10,Disputa do 7º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,11,Disputa do 9º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,12,Disputa do 13º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,2,Quartas de final,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,3,Quartas de final do rebaixamento,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,4,Semifinais do 9º ao 12º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,5,Semifinais do 5º ao 8º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,6,Semifinais do 13º ao 16º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,7,Semifinais,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,8,Disputa do 7º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,9,Disputa do 11º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,10,Disputa do 13º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,11,Disputa do 5º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,12,Disputa do 9º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
 2020,13,Disputa do 15º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
 2020,14,Disputa do 3º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
 2020,15,Final,mata_mata,,ida_volta,prorrogação e pênaltis

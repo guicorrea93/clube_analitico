@@ -1,9 +1,10 @@
 """Monta o pacote do Campeonato Chinês (chn-1) em data/coleta/chn-1/pacote/.
 
-- Edições: parte 1 do escopo aprovado pelo Guilherme em 16/12/2026 (opção C, de 1951 a 2026, em duas partes): as 33
-  temporadas profissionais de 1994 a 2026 (Jia-A até 2003, Super League de 2004 em diante), com o campeão da lista da
-  RSSSF (campeoes.py) e o vice da classificação. 2003 sem campeão (título do Shanghai Shenhua cassado em 2013). A parte
-  2 (1951 a 1993) vem depois.
+- Edições: as 67 temporadas de 1951 a 2026 (escopo aprovado pelo Guilherme em 16/12/2026, opção C, em duas partes): a
+  parte 1, as 33 temporadas profissionais de 1994 a 2026 (Jia-A até 2003, Super League de 2004 em diante), montadas aqui
+  (edicao), e a parte 2, as 34 de 1951 a 1993 (amadora e semiprofissional), montadas pelo historico.py; com o campeão da
+  lista da RSSSF (campeoes.py) e o vice da Wikipédia (1951 a 1986) ou da classificação. Sem campeão: 1966 e 1976 (não
+  terminados), 1983 (Jogos Nacionais) e 2003 (título do Shanghai Shenhua cassado em 2013).
 - Jogos: do ogol (a RSSSF completa os que faltam, confere os placares, dá a data quando a do ogol é a do dia seguinte
   ou falta, 1998 e 1999, e os autores dos gols); 2002 e 2003 (o ogol não tem) e 2020 e 2021 (covid, com fases que o
   ogol não separa) pela RSSSF.
@@ -29,6 +30,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
+import historico  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_chn import CLUBES, clube  # noqa: E402
 from explicacoes import AWD, AWD_CLUBE, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
@@ -532,7 +534,9 @@ def main() -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     so = set(sys.argv[1:])
     titulos: dict[str, str] = {}
-    res = [edicao(o) for o in lista() if not so or o["temporada"] in so]
+    # 1951 a 1993 (parte 2): historico.py; 1994 em diante: edicao()
+    res = [historico.edicao_hist(o) if int(o["temporada"]) <= 1993 else edicao(o) for o in lista()
+           if not so or o["temporada"] in so]
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -602,7 +606,7 @@ def main() -> None:
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
-        n_liga = sum(1 for j in jogos if j["fase"] == "Liga")
+        n_liga = sum(1 for j in jogos if j["fase"] == r["fl"])
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",
                      "tabelas_conferidas": 1 if conferida else 0,

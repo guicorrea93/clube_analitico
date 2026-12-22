@@ -14,9 +14,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Catariano | 62 (1963/64–2025/26) | 32 | 3606 | 1950 | 0 | 20 | 27 / 1 | sim | c32d822f | 0 | [qat-1](qat-1.md) |
 | Campeonato Tailandês | 29 (1996/97–2025/26) | 2 | 5866 | 167 | 0 | 56 | 24 / 0 | sim | 68fa7a24 | 16 | [tha-1](tha-1.md) |
 | Campeonato Malaio | 44 (1982–2025/26) | 13 | 3880 | 1596 | 0 | 44 | 26 / 1 | sim | f3bef587 | 21 | [mas-1](mas-1.md) |
-| Campeonato Australiano | 49 (1977–2025/26) | 3 | 6121 | 280 | 0 | 55 | 34 / 2 | não | 480d940d | 28 | [aus-1](aus-1.md) |
-| Campeonato Uzbeque | 35 (1992–2026) | 0 | 7813 | 10030 | 0 | 41 | 26 / 4 | não | 8f85e2e7 | 0 | [uzb-1](uzb-1.md) |
-| Campeonato Chinês | 33 (1994–2026) | 0 | 6891 | 4930 | 0 | 47 | 30 / 0 | não | — | 0 | [chn-1](chn-1.md) |
+| Campeonato Australiano | 49 (1977–2025/26) | 3 | 6121 | 280 | 0 | 55 | 34 / 2 | sim | 480d940d | 28 | [aus-1](aus-1.md) |
+| Campeonato Uzbeque | 35 (1992–2026) | 0 | 7813 | 10030 | 0 | 41 | 26 / 4 | sim | 8f85e2e7 | 24 | [uzb-1](uzb-1.md) |
+| Campeonato Chinês | 67 (1951–2026) | 30 | 6944 | 4930 | 0 | 135 | 32 / 0 | não | eaf5088a | 0 | [chn-1](chn-1.md) |
 
 ## Pendências de todas as competições
 
@@ -65,7 +65,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **uzb-1:** 2001: 4 pares com o mesmo mando duas vezes e dois jogos do Academia (rodada 33) e do Neftchi (rodada 34) na mesma rodada, como na RSSSF; 1995: o Nurafshon 0-3 Neftchi dado com a data de outro jogo do Neftchi. Tabelas da RSSSF com 1 gol de diferença dos jogos em 2005, 2011 e 2012 (listadas em cada edição).
 - **uzb-1:** Identidade a confirmar: o Guliston de 2000 (a RSSSF diz que o Yangiyer mudou para Guliston e trocou de nome; fica com o Guliston, como no artigo dele); Kimyogar Chirchiq = Chirchiq FK (1992-1995); Kimyogar Olmaliq (1992) separado do OKMK; o Kokand (até 2011) separado do Kokand 1912 (revivido em 2012; refundação, D-29 a).
 - **uzb-1:** Autores dos gols só nos jogos da RSSSF que os têm (quase nenhum de 2010 a 2021); sem cartões e estádio. Fonte que resolveria: o site da PFL (pfl.uz) ou o FBref.
-- **chn-1:** Parte 1 (1994 a 2026) pronta; a parte 2 (1951 a 1993, as eras amadora e semiprofissional, com a RSSSF chinahist.html e as páginas de 1990 a 1993) fica para depois, no mesmo pacote.
+- **chn-1:** De 1951 a 1992 quase sem jogos (a RSSSF só tem as tabelas; finais, desempates e jogos de colocação em 1953, 1955 e 1956; 1993 quase todos); classificação parcial em 1953 (só o pódio da Wikipédia), 1961 (só o grupo final), 1963 (sem o 11º e o 12º); 1976 e 1983 sem classificação. Fonte que resolveria: o arquivo da CFA ou o Zhongguo Zuqiu Yundongshi (citado pela RSSSF).
+- **chn-1:** Identidade a confirmar (1951-1993): o Beijing Youth de 1961 a 1963 como o Beijing (Guoan); o Shanghai como o Shanghai Shenhua; Henan e Hebei (seleções de província) separados do Henan FC e do Hebei FC.
 - **chn-1:** Diferenças de placar RSSSF x ogol que nenhuma terceira fonte resolve (2005, 2007: a ida e a volta trocadas numa das duas; 1999: Chongqing x Shandong, 0-0 no ogol e 0-1 na RSSSF, sem data), listadas em cada edição; 2002 com 209 dos 210 jogos (só a RSSSF).
 - **chn-1:** 2020: a classificação sai das disputas de colocação (a RSSSF não dá a tabela final); 2021: o Dalian Pro e o Qingdao FC foram para a repescagem (fora do pacote) e ficam sem a marca de rebaixado.
 - **chn-1:** Autores dos gols só de 2001 a 2010 (a RSSSF de 1994 a 2000 e de 2011 em diante não tem); sem cartões e estádio. Fonte que resolveria: o site da CSL (csl-china.com), o sina.com.cn ou o FBref.

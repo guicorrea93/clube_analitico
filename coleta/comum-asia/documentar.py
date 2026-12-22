@@ -175,8 +175,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "resolveria: o site da PFL (pfl.uz) ou o FBref.",
     ],
     "chn-1": [
-        "Parte 1 (1994 a 2026) pronta; a parte 2 (1951 a 1993, as eras amadora e semiprofissional, com a RSSSF chinahist.html "
-        "e as páginas de 1990 a 1993) fica para depois, no mesmo pacote.",
+        "De 1951 a 1992 quase sem jogos (a RSSSF só tem as tabelas; finais, desempates e jogos de colocação em 1953, 1955 e "
+        "1956; 1993 quase todos); classificação parcial em 1953 (só o pódio da Wikipédia), 1961 (só o grupo final), 1963 "
+        "(sem o 11º e o 12º); 1976 e 1983 sem classificação. Fonte que resolveria: o arquivo da CFA ou o Zhongguo Zuqiu "
+        "Yundongshi (citado pela RSSSF).",
+        "Identidade a confirmar (1951-1993): o Beijing Youth de 1961 a 1963 como o Beijing (Guoan); o Shanghai como o "
+        "Shanghai Shenhua; Henan e Hebei (seleções de província) separados do Henan FC e do Hebei FC.",
         "Diferenças de placar RSSSF x ogol que nenhuma terceira fonte resolve (2005, 2007: a ida e a volta trocadas numa das "
         "duas; 1999: Chongqing x Shandong, 0-0 no ogol e 0-1 na RSSSF, sem data), listadas em cada edição; 2002 com 209 dos 210 "
         "jogos (só a RSSSF).",
