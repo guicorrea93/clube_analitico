@@ -496,6 +496,30 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Uruguai)"; c
 - 2026: falta a última rodada do Torneo Final e o Segundo Ascenso (D-30).
 - Fora do escopo: os torneios do interior (OFI) e a Divisional D (4º nível).
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uru-3.md`):
+
+- URU3-001 (alta) B classificação/jogos — 1999: RSSSF uru3-99: 'Promotion Final' UM 0-0 VT (05/12), VT 1-1 UM (11/12), VT 1-0 UM (19/12); a final decide o título; Wikipédia es (Primera División Amateur, 1999): Villa Teresa '0:0, 1:1 y 1:0', subcampeón Uruguay Montevid
+- URU3-002 (alta) A vice — 2010/11; 2020: RSSSF uru2011 (Playoff): 'Final ... between winners Tabla Anual and winners semifinal': Villa Teresa 4-1 Colón (31/07/2011); uru2020 'Segunda Fase' em mata-mata, Final Colón 1-1 UM e UM 2-1 Colón [aet]; Wikipédia es: 201
+- URU3-003 (alta) A vice / B ordem — 2023; 2025; 2014/15; 2024: RSSSF 'Tabla Anual' (a tabela oficial, que dá o acesso): 2023 Colón 43, Cooper 42 ('Cooper are promoted as well'), Basáñez 40 (uru2023 linha 2573); 2025 Paysandú 36, Huracán 31 'Promoted', Bella Vista 30, Terremoto 29, D
+- URU3-004 (alta) B classificação — 1994: RSSSF uru94 (Third Level, Primera C): First Stage com 10 clubes e 'Liguilla Final': 1 Platense 9 'Promoted', 2 Juventud 8 'Playoff', 3 Villa Teresa 5, 4 Salús 2; Wikipédia es: 1994 Platense, subcampeón Juventud | SUGESTÃ
+- URU3-005 (alta) B classificação — 2026: RSSSF uru2026 'Torneo Final' (turno único dos 18): 1 Bella Vista 37 'Promoted', 2 Deportivo Colonia 34 (17 J), 3 Bella Italia 32 (16 J), 4 Salto 30...; o 'Segundo Ascenso' (Deutscher, campeão do Torneo Inicial, x o 2º do
+- URU3-006 (media) B fases / classificação — 1998: RSSSF uru98: 'Championship and Promotion Playoff' (Cerrito 3-0 e 4-2) e 'an additional playoff for the 14th place' (VT 1-0, 1-2, 1-2 ETS, março de 1999; 'El Tanque Sisley qualified for 1999 second division'); Wikipédia e
+- URU3-007 (media) B fases — 2004; 2024; 2025: RSSSF uru3-04 linhas 107, 216 e 245; uru2024 (Apertura Semifinals 30/09, Apertura Final 06/10, Clausura Final 26/12, Final Promoción 30/12); uru2025 (Apertura Semifinals, Apertura Final, Clausura Final 05/10) | SUGESTÃO:
+- URU3-008 (media) C grupos — 2017; 2024; 2025; 2026: RSSSF uru2017 'Torneo Clausura ... to be played in 2 groups' (Serie A 8, Serie B 7); uru2024 e uru2025 'Clausura ... played in 2 groups'; uru2026 Serie A com o Cooper ('excluded for financial reasons') | SUGESTÃO: grupo 
+- URU3-009 (media) B classificação — 2011/12: RSSSF uru2012 'Segunda División B Amateur' (linha 1316): 1 Torque 64 'Promoted', 2 Canadian 63, 3 Colón 53, 4 Basáñez 51 ... 13 La Luz 9, Parque del Plata (desistiu após o Apertura); Wikipédia es: 2011-12 Torque, subcamp
+- URU3-010 (media) B desempates — 2002; 2006; 2008/09; 2021; 2024: revisao/URU3/recalc_saida.txt (classificação x soma dos jogos sem as fases Desempate); plano de coleta 2.2 | SUGESTÃO: tirar os jogos das fases 'Desempate' da soma (como na par-2, PAR2-006); fonte: docs/coleta/plano-de-c
+- URU3-011 (media) B punições — 1998; 1999; 2002; 2010/11; 2020: RSSSF: uru98 linha 1091 'Platense had 2 points deducted'; uru3-99 linha 27 '5 points deducted' (Platense); uru3-02 linha 28 'Platense have 3 points deducted'; uru2011 linha 1292 'Oriental 12 points deducted'; uru2020 lin
+- URU3-012 (media) E clubes — 2022-2026 (uru-3); 2022-2023 (uru-copa): Wikipédia es (Primera División Amateur, equipos 2026): 'Deportivo Italiano, Montevideo, fundación 1999'; RSSSF uru2023-uru2026 'CD Italiano'; o Sportivo Italiano é o campeão de 1985 (uru3champ 'C.S. Italiano'), na uru-2 
+- URU3-013 (media) D artilheiros — 1999; 2007/08; 2010/11; 2015/16; 2019; 2021; 2022: Wikipédia es, coluna 'Goleador': 1999 Raúl Gervasio Traverso (UM), 2010-11 Jorge Luis Rivero, 2019 Edwin Salazar (Rocha), 2022 Douglas Jardel (Tacuarembó), 2015-16 William Perera e Sebastián Donnángelo, 2021 Guillermo Mé
+- URU3-014 (baixa) D autores — 1999: RSSSF uru3-99 escreve '[41': Jorge Borreani, ...]' (minuto antes do nome) | SUGESTÃO: tirar o ': ' que sobra do minuto; fonte: https://www.rsssf.org/tablesu/uru3-99.html ; mexer em: coleta/uru-3/autores.py (formato "<min
+- URU3-015 (baixa) A vice — 1974; 1979; 1980; 1982; 1989-1993; Extra e Intermedia: Wikipédia es (Primera División Amateur): subcampeón 1974 La Luz, 1979 El Tanque, 1980 Uruguay Montevideo, 1982 Parque del Plata, 1989 La Luz, 1990 La Luz, 1991 Villa Teresa, 1992 Villa Española, 1993 Juventud; Wikipédia 
+- URU3-016 (baixa) A vice — 1996; 2012/13: 1996: a 2ª fase da RSSSF tem só 2 rodadas (ETS e Salus com 4 pts); a es dá subcampeón Salus e 3º El Tanque Sisley. 2012/13: a RSSSF (uru2013) só tem a 'Liguilla Final' (Canadian, Basáñez, Oriental, UM); a es diz que Cana
+- URU3-017 (baixa) A edições — 2007/08: RSSSF uru3-08: 'Two round robins: Apertura 2007 & Clausura 2007 ... single match for the championship 2007'; jogos do pacote de 26/08 a 02/12/2007; Wikipédia es: '2007' | SUGESTÃO: temporada 2007 (início e fim 2007); fon
+- URU3-018 (baixa) B classificação / E clubes — 2006; 2007/08: RSSSF uru3-06: '-.CSyD Huracán Buceo excluded', '-.CSyD Villa Española excluded' (suspensos nas 2 primeiras rodadas e excluídos); '5.CSyD Huracán ... [Paso de la Arena, Montevideo]' | SUGESTÃO: tirar os dois excluídos da
+- URU3-019 (baixa) C jogos — 2006: RSSSF uru3-06 linhas 63-67: 'abandoned at 0-2 in 50'' e '[Nov 1] ... remaining 40' not played due to irrelevance; result stood' (o mesmo jogo; 01/11 é a data da decisão) | SUGESTÃO: um jogo só, 0-2, em 11/10/2006, com a 
+- URU3-020 (media) A campeão — 1913: RSSSF uruexchamp: 1913 Independencia; Wikipédia es (Tercera categoría): 1913 Defensor ('Primera edición de la Tercera Extra'), citando elarea (2022); Wikipédia es (Segunda División de Uruguay): 1913 Independencia | SUGES
+- URU3-021 (media) A edições — 1932-1935: Wikipédia es (Tercera categoría): de 1932 a 1935 o 3º nível é a 'Divisional Intermedia (Liga Amateur)': Wilson 1932, Montevideo Olimpia 1933, Maroñas 1934, Miramar 1935 ('Segunda categoría de la estructura amateur'); a u
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/uru-3/`:

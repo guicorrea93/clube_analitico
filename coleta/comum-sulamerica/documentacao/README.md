@@ -24,9 +24,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Segunda Divisão Chilena | 89 (1935–2026) | 19 | 14187 | 6407 | 0 | 80 | 37 / 30 | não | 7b851971 | 0 | [chi-2](chi-2.md) |
 | Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4525 | 2484 | 0 | 148 | 17 / 12 | sim | 48e96788 | 0 | [per-2](per-2.md) |
 | Segunda Divisão Boliviana | 38 (1989–2026) | 9 | 2485 | 957 | 0 | 220 | 17 / 7 | sim | f6d78125 | 23 | [bol-2](bol-2.md) |
-| Terceira Divisão Argentina | 139 (1900–2026) | 97 | 14339 | 167 | 0 | 107 | 19 / 21 | sim | 5a2fdd07 | 0 | [arg-3](arg-3.md) |
-| Terceira Divisão Uruguaia | 111 (1913–2026) | 82 | 2840 | 7260 | 0 | 71 | 14 / 15 | sim | 04970464 | 0 | [uru-3](uru-3.md) |
-| Terceira Divisão Colombiana | 23 (1991–2026) | 21 | 4 | 0 | 0 | 35 | 1 / 0 | não | — | 0 | [col-3](col-3.md) |
+| Terceira Divisão Argentina | 139 (1900–2026) | 97 | 14339 | 167 | 0 | 107 | 19 / 21 | sim | 5a2fdd07 | 25 | [arg-3](arg-3.md) |
+| Terceira Divisão Uruguaia | 111 (1913–2026) | 82 | 2840 | 7260 | 0 | 71 | 14 / 15 | sim | 04970464 | 21 | [uru-3](uru-3.md) |
+| Terceira Divisão Colombiana | 23 (1991–2026) | 21 | 4 | 0 | 0 | 35 | 1 / 0 | não | 30414096 | 0 | [col-3](col-3.md) |
+| Terceira Divisão Equatoriana | 49 (1971–2026) | 24 | 3602 | 0 | 0 | 350 | 13 / 4 | não | — | 0 | [ecu-3](ecu-3.md) |
 
 ## Pendências de todas as competições
 
@@ -125,6 +126,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **col-3:** Divergências com a Wikipédia em espanhol (fica a RSSSF; terceira fonte pedida): campeões em 1992 (Deportes Quindío B), 2002 (Expreso Rojo) e 2005 (La Tebaida FC), anos "not played" na RSSSF; 2000 (El Cerrito FC x Chicó FC).
 - **col-3:** Identidade a conferir: Chicó FC de 2000 = Boyacá Chicó (como na col-2); Corpereira de 1999 = Deportivo Pereira (reservas); Ferroclub = Santa Rosa de Cabal FC e Seguros La Equidad = Internacional de Bogotá (regras da col-2).
 - **col-3:** Fora: os jogos de 2021-2026 (cerca de 200 clubes amadores por ano, na Wikipédia).
+- **ecu-3:** Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível do Equador, a Segunda Categoría nos anos em que ela foi o 3º nível; escopo A: 1971-1972, 1974-1982 e 1989-2026). Ainda não está no banco.
+- **ecu-3:** Sem jogos de 1971 a 2001 (só o campeão e o vice da lista da RSSSF; 1972 e 1978-1982 sem vice). 2002-2004: só parte dos Zonales (a RSSSF dá alguns resultados). 2011: só a final (a página da Wikipédia tem os resultados vazios).
+- **ecu-3:** Só a etapa nacional: os campeonatos provinciais ficam de fora (centenas de clubes amadores por ano).
+- **ecu-3:** Segunda fonte do campeão só de 2011 em diante (ficha da Wikipédia; bate em todos os anos). 2025 e 2026: campeão e vice só pela Wikipédia.
+- **ecu-3:** Identidade a conferir: "Universidad Técnica de Loja" (2004) e "UTP de Loja" juntos como UT Loja; o Águilas de Sangolquí (2007) junto do de Santo Domingo; "Talleres" de 2011-2017 como o de Santo Domingo (2004); Señor Montúfar (2026) separado do Inter de Quito, que a Wikipédia linka.
+- **ecu-3:** 138 clubes sem cidade (quase todos com a província, pela bandeira da Wikipédia).
 
 ## Próximas competições
 

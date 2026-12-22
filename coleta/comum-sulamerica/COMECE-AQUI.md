@@ -166,7 +166,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **16/12: `bol-2` coletada (escopo A, ok do Guilherme em 16/12; todas as fases da Copa Simón Bolívar, opção 1 do 16/12).** No GitHub (f6d78125). Recado no fim de `pedidos-sulamerica.md`. Com ela a fase 3 (2ªs divisões) fica completa na região. Próxima: fase 4, pela Argentina (escopo com o Guilherme antes).
 - **16/12: `arg-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA; a letra a da fase 4 vai na região inteira antes das letras b e c).** No GitHub (5a2fdd07). Recado no fim de `pedidos-sulamerica.md`. Próxima: perguntar ao Guilherme se a Argentina segue com a 4ª divisão (Primera C) ou se passa ao 3º nível do Uruguai (ele escolheu o Uruguai).
 - **16/12: `uru-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: o 3º nível de cada época, 1913-2026).** No GitHub (04970464). Recado no fim de `pedidos-sulamerica.md`. Ficou para trás a Colômbia (10º, antes do Uruguai no ranking): levantar o 3º nível colombiano (escopo antes) e depois o Equador.
-- **16/12: `col-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: a Primera C, 1991-2010 pela RSSSF e 2021-2026 pela ficha da Wikipédia, quase só campeão e vice).** Recado no fim de `pedidos-sulamerica.md`. Próxima: `ecu-3` (Equador, 3º nível; escopo antes).
+- **16/12: `col-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 16/12: a Primera C, 1991-2010 pela RSSSF e 2021-2026 pela ficha da Wikipédia, quase só campeão e vice).** No GitHub (30414096). Recado no fim de `pedidos-sulamerica.md`. Próxima: `ecu-3` (Equador, 3º nível; escopo antes).
+- **22/12: `ecu-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Segunda Categoría nos anos em que ela foi o 3º nível, 1971-1972, 1974-1982 e 1989-2026; só a etapa nacional).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: `par-3` (Paraguai, 3º nível; escopo antes).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -192,7 +193,7 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | pronta `bol-2` (16/12) |
 
 **Fase 4 (decisão de 16/12):** a letra a (3ª divisão e abaixo) na região inteira, pelo ranking, antes das letras b
-(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). A Copa de la Liga Profesional (2020-2024) e
+(supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). Equador: `ecu-3` pronta (22/12). A Copa de la Liga Profesional (2020-2024) e
 a Supercopa Argentina ficam para a letra b.
 
 Fases 1 e 2 terminadas na região. Antes da fase 3: fechar a D5b (abaixo) no que tiver fonte acessível; o que depender de
@@ -481,6 +482,16 @@ abaixo são o histórico; o que está em aberto é esta lista.
       Chicó FC de 2000 = Boyacá Chicó). O importar escreve o vice da lista nas edições sem jogos e põe campeão e vice na
       lista de clubes; sem classificação quando o campeão não está nos jogos (2000). Divergências de campeão com a
       Wikipédia (1992, 2000, 2002, 2005) na ficha (`documentacao/col-3.md`).
+    - **`ecu-3` PRONTA (22/12/2026; fase 4 letra a; escopo A, ok do Guilherme em 22/12).** A Segunda Categoría nos anos
+      em que foi o 3º nível: 49 edições (1971-1972, 1974-1982 e 1989-2024 pela lista `ecua2champ.html`, com o vice; 2025 e
+      2026 pela ficha da Wikipédia). Jogos da etapa nacional: RSSSF 2002-2010 (seção do 3º nível das páginas da ecu-1) e
+      Wikipédia em espanhol 2011-2026 ("Segunda Categoría de Ecuador <ano>", baixadas em `data/coleta/ecu-3/wikipedia/`);
+      os campeonatos provinciais ficam de fora. Números: 49 edições (24 sem jogos, 1971-2001), 3.602 jogos, 220 clubes
+      novos. Código em `coleta/ecu-3/`: copiado da ecu-2; fase e grupo da RSSSF por faixa de linhas (`Edicao.zonas`, como
+      na arg-3); o leitor da Wikipédia lê as tabelas de chaves de ida e volta de 2020-2025 ("Local en la ida | Global |
+      ..."; a volta vem do lado de quem jogou a ida em casa) e o placar no rótulo do link da súmula (`{{Enlace roto}}`);
+      `clubes_ecu3.py` encadeia o da ecu-2 pelo caminho do arquivo (módulos guardados e devolvidos) e usa as regras da
+      Copa Ecuador em todos os anos. Pendências na ficha (`documentacao/ecu-3.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

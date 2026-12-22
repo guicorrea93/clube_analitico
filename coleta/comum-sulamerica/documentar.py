@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2", "ven-2", "chi-2", "per-2", "bol-2", "arg-3", "uru-3", "col-3", "ecu-3"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
         "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2",
-        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3"}
+        "ven-2": "ven2", "chi-2": "chi2", "per-2": "per2", "bol-2": "bol2", "arg-3": "arg3", "uru-3": "uru3", "col-3": "col3", "ecu-3": "ecu3"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -282,6 +282,19 @@ PENDENCIAS: dict[str, list[str]] = {
         "Identidade a conferir: Chicó FC de 2000 = Boyacá Chicó (como na col-2); Corpereira de 1999 = Deportivo Pereira "
         "(reservas); Ferroclub = Santa Rosa de Cabal FC e Seguros La Equidad = Internacional de Bogotá (regras da col-2).",
         "Fora: os jogos de 2021-2026 (cerca de 200 clubes amadores por ano, na Wikipédia).",
+    ],
+    "ecu-3": [
+        "Coletada em 22/12/2026 (fase 4 do plano único, letra a: 3º nível do Equador, a Segunda Categoría nos anos em que "
+        "ela foi o 3º nível; escopo A: 1971-1972, 1974-1982 e 1989-2026). Ainda não está no banco.",
+        "Sem jogos de 1971 a 2001 (só o campeão e o vice da lista da RSSSF; 1972 e 1978-1982 sem vice). 2002-2004: só parte dos "
+        "Zonales (a RSSSF dá alguns resultados). 2011: só a final (a página da Wikipédia tem os resultados vazios).",
+        "Só a etapa nacional: os campeonatos provinciais ficam de fora (centenas de clubes amadores por ano).",
+        "Segunda fonte do campeão só de 2011 em diante (ficha da Wikipédia; bate em todos os anos). 2025 e 2026: campeão e "
+        "vice só pela Wikipédia.",
+        "Identidade a conferir: \"Universidad Técnica de Loja\" (2004) e \"UTP de Loja\" juntos como UT Loja; o Águilas de "
+        "Sangolquí (2007) junto do de Santo Domingo; \"Talleres\" de 2011-2017 como o de Santo Domingo (2004); Señor Montúfar "
+        "(2026) separado do Inter de Quito, que a Wikipédia linka.",
+        "138 clubes sem cidade (quase todos com a província, pela bandeira da Wikipédia).",
     ],
 }
 

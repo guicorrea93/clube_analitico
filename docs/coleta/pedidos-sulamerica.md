@@ -2360,3 +2360,32 @@ ven-1.
 7. **Onde a revisão deve olhar primeiro:** as divergências de campeão com a Wikipédia (1992, 2000, 2002, 2005); Chicó FC
    = Boyacá Chicó; os times B.
 8. **Próxima competição:** `ecu-3` (3º nível do Equador, a Segunda Categoría), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — ecu-3 — 22/12/2026
+
+1. **O que foi feito:** 3º nível equatoriano (`ecu-3`, a Segunda Categoría nos anos em que ela foi o 3º nível), fase 4
+   do plano, letra a (escopo A, ok do Guilherme em 22/12): 49 edições (1971-1972, 1974-1982 e 1989-2024 pela lista da
+   RSSSF `ecua2champ.html`, com o vice; 2025 e 2026 pela ficha da Wikipédia em espanhol). 3.602 jogos da etapa nacional:
+   RSSSF 2002-2010 (Zonales, playoffs de zona e grupo final) e Wikipédia 2011-2026 (zonas, hexagonais, quadrangulares e,
+   em 2020-2025, os mata-matas de ida e volta). 220 clubes novos.
+2. **Commit:** o deste recado (`Coleta 3º nível equatoriano (ecu-3): 49 edições, 3.602 jogos`).
+3. **Teste de carga:** OK nos dois testes (220 clubes novos; aviso: 138 sem cidade, quase todos com a província pela
+   bandeira da Wikipédia).
+4. **Pedidos ao banco/painel (agente 1):** carregar `ecu-3` (`tipo` liga, `nivel` 3). Nenhum outro pacote mudou. 24
+   edições sem jogos (1971-2001), com campeão e vice em `edicoes.csv`. Fases novas no pacote: "Trinta e dois avos de
+   final" e "Dezesseis avos de final" (2020-2025).
+5. **Decisões:** escopo A; só a etapa nacional (os campeonatos provinciais ficam de fora: centenas de clubes amadores por
+   ano). Os playoffs de zona (2003-2006) e as segundas fases de mata-mata (2002, 2007, 2008) entram como "Quartas de
+   final". Identidade pelo artigo linkado na Wikipédia: Cuniburo = Vinotinto (como na ecu-1); Independiente José Terán =
+   Independiente del Valle; Puerto Quito = Atlético Santo Domingo; Atlético Zamora (2022) = La Castellana; Cimarrón Furia
+   Verde (2023) = 22 de Julio; Independiente de Pindal (2019) = Libertad de Loja; Emanuel (2021) = Brasilia. As regras da
+   Copa Ecuador valem em todos os anos (lá, só de 2018 em diante).
+6. **O que não deu (limite de fonte):** sem jogos de 1971 a 2001; 2002-2004 só parte dos Zonales; 2011 só a final (a
+   página da Wikipédia tem os resultados vazios); 2010 sem Gremio x Venecia (linha cortada na RSSSF); 2004 playoffs de
+   zona sem placar. Sem autores de gol. Conferência: 13 edições fecham, 4 com divergência de 1 gol (2006, 2012, 2014,
+   2015, explicadas), 32 sem tabela. 2014: Anaconda 3-1 Fuerza Amarilla ficou com o placar de campo (a tabela tira os
+   pontos dos dois).
+7. **Onde a revisão deve olhar primeiro:** UT Loja (junta "Universidad Técnica de Loja" e "UTP de Loja"); o Águilas de
+   2007 (Sangolquí) junto do de Santo Domingo; Talleres de 2011-2017 = o de Santo Domingo; Señor Montúfar (2026), que a
+   Wikipédia linka ao Inter de Quito; os nomes com "(Equador)" escolhidos sem cidade.
+8. **Próxima competição:** `par-3` (3º nível do Paraguai), pelo ranking FIFA; escopo antes.
