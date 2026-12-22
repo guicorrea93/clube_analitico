@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1", "isr-1", "svn-1", "svk-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1", "isr-1", "svn-1", "svk-1", "bul-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -271,6 +271,16 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga do Estado eslovaco da Segunda Guerra (1939/40 a 1943/44), "
         "os anos na liga tchecoslovaca (no tch-1), as barragens com a 2ª divisão e 2026/27.",
     ],
+    "bul-1": [
+        "Sem datas de 1937/38 a 1998/99 (o ogol não tem os jogos; a base é a matriz da Wikipédia), nem no mata-mata de "
+        "1940/41 a 1947/48 fora as finais; sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; só os "
+        "das fichas das finais do mata-mata).",
+        "Mata-mata em jogo único: o mando não vem nas fontes (fica a ordem da RSSSF).",
+        "22 das 81 temporadas de liga: a matriz ou o ogol não fecham com as tabelas em alguns clubes (quase sempre um gol, "
+        "com a Wikipédia e a RSSSF de acordo entre si): ficam os números publicados.",
+        "Fora do escopo (decisão do Guilherme, 22/12/2026): 1923/24 e 1943/44 (não terminaram), 1926/27 (não houve), "
+        "1949/50 (abandonado), as barragens com a 2ª divisão e 2026/27.",
+    ],
     "svn-1": [
         "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas das "
         "temporadas, fonte possível para depois). Sem datas nos jogos de 1995/96 e de metade de 1996/97 (o ogol não as tem) "
@@ -491,6 +501,16 @@ REVISAO: dict[str, list[str]] = {
         "pela matriz (2006/07, 2017/18); duas datas de 2016/17 pela RSSSF.",
         "Identidade 1 (22/12/2026): VSS Košice (o antigo) e FC Košice (de 2018) separados; 11 clubes são os mesmos do tch-1 "
         "(nomes iguais nos dois cadastros). Não caiu: o Senec em 2007/08 (fusão com o DAC).",
+    ],
+    "bul-1": [
+        "Base: o mata-mata pela RSSSF (bulghist.html), os clubes pelos links da Wikipédia; a liga pelo ogol desde 1999/00 "
+        "e pela matriz da Wikipédia antes (com a trava do isr-1). 2 pontos até 1992/93, 3 desde 1993/94; 0-0 sem ponto de "
+        "1984/85 a 1986/87.",
+        "Anulados: a seleção (VSO) em 1953, o Yantra em 1993/94 e o Pirin em 2005/06 (no fim, sem números). Rebaixados pela "
+        "marca da Wikipédia em 1939/40, 1948/49 e 1951; não caíram: Slavia 1950, VVS 1955, Spartak Plovdiv 1966/67, "
+        "Spartak Sofia 1967/68, Yantra 1993/94, Hebar e Velbazhd 2000/01, Pirin 2005/06.",
+        "Identidade 1 (22/12/2026): 137 clubes; deriva de link (Vladislav, Ticha, Chernomorets, Vidima-Rakovski, Pirin) e "
+        "links vermelhos explicados em clubes_bul.py. A final de 1931/32 é um jogo só (bulg32.html e Wikipédia).",
     ],
     "svn-1": [
         "Base: o ogol, conferido com a matriz da Wikipédia (com a trava do isr-1). A matriz de 2025/26 usa \"match1_\" e "

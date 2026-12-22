@@ -2705,3 +2705,58 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** as temporadas da matriz (1993/94 a 2001/02), 2006/07 (os grupos) e os 11 clubes
    comuns com o tch-1.
 8. **Próxima tarefa:** a Bulgária (rank 28), com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — bul-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `bul-1`, Campeonato Búlgaro, de 1924/25 a 2025/26: os 100 títulos da RSSSF (escopo A e identidade 1,
+   aprovados pelo Guilherme em 22/12/2026). O mata-mata entre os campeões regionais (Campeonato Estatal e Campeonato da
+   República: 1924/25 a 1936/37 e 1940/41 a 1947/48; 19 edições), a Divisão Nacional (1937/38 a 1939/40) e a A Group (desde
+   1948/49; A PFG, depois Primeira Liga), com os campeonatos de ano civil de 1950 a 1958. Ficam de fora 1923/24 e 1943/44
+   (não terminaram), 1926/27 (não houve), 1949/50 (abandonado), as barragens com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Búlgaro (bul-1), 1924/25 a 2025/26").
+3. **Números:** 100 edições, 17.773 jogos (6.215 com data), 47.723 gols, 137 clubes; 176 tabelas conferidas e 34 divergentes
+   (59 das 81 temporadas de liga fecham inteiras; nas outras, a matriz ou o ogol não fecham em alguns clubes, quase sempre
+   por um gol, com a Wikipédia e a RSSSF de acordo entre si, e a classificação fica com os números publicados). Os 100
+   campeões batem com a lista da RSSSF (CSKA Sofia 31, Levski Sofia 27, Ludogorets 14, Slavia Sofia 7, Lokomotiv Sofia e
+   Litex 4, Vladislav 3, Botev Plovdiv 2, mais 8 com 1). Teste de carga "-> OK".
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bul-1` (pacote em `data/coleta/bul-1/pacote/`); países: BUL, e MKD e GRE para os clubes das terras sob
+     administração búlgara na guerra (Makedonia Skopje, Vardar, ZhSK Skopje, Makedonia Bitola, Gotse Delchev Prilep,
+     Belomorets Kavala, no mata-mata de 1940/41 a 1942/43);
+   - o mata-mata: fases "Primeira fase", "Oitavas", "Quartas", "Semifinal", "Final"; a classificação põe o campeão em 1º,
+     o vice em 2º e depois a fase alcançada (como no rou-1);
+   - desde 2016/17, a fase "Desempate" traz o play-off europeu e o de rebaixamento do ogol; a varredura acusa "pódio x
+     final" em 2025/26 por isso (o último jogo é o play-off europeu, Ludogorets x Lokomotiv Plovdiv);
+   - 1953, 1993/94 e 2005/06: a seleção (VSO), o Yantra e o Pirin com os resultados anulados ficam no fim da classificação,
+     sem números (a varredura acusa "na classificação sem jogar");
+   - escudos: os do ogol (calendários em `data/cache/ogol-bul-1/`, desde 1999/00).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o mata-mata pela RSSSF (bulghist.html), com os clubes pelos links da Wikipédia da temporada, as datas das
+     páginas bulgYY.html (até 1936/37) e as fichas das finais da Wikipédia; a liga pelo ogol desde 1999/00 e pela matriz da
+     Wikipédia antes (trava do isr-1);
+   - (b) **pontos:** 2-1-0 até 1992/93 e 3-1-0 desde 1993/94 (RSSSF); de 1984/85 a 1986/87, o 0-0 sem ponto (RSSSF: "no
+     points are awarded for scoreless draws"), contado como empate sem ponto (a Wikipédia tira esses jogos da tabela);
+   - (c) **1984/85:** o título fica com o Levski (devolvido em 1990), como na RSSSF e na Wikipédia;
+   - (d) **ida e volta no mata-mata:** o primeiro da linha da RSSSF manda na ida e os placares são do ponto de vista dele (a
+     Wikipédia confirma); a final de 1931/32 é um jogo só (1-1 e 1-2 na prorrogação, pela bulg32.html e pela Wikipédia);
+   - (e) **anulados:** a seleção (VSO) em 1953, o Yantra em 1993/94 (suborno) e o Pirin em 2005/06 (dívidas); 1998/99:
+     Velbazhd x CSKA, abandonado, derrota para os dois (como a RSSSF);
+   - (f) **rebaixados pela marca da Wikipédia:** 1939/40 (a Divisão Nacional acabou), 1948/49 (1949/50 abandonado e a
+     reforma das DSO) e 1951 (o Torpedo e o Spartak Pleven no mesmo artigo); **não caíram** (D-18): Slavia 1950 e VVS 1955
+     (reorganizações), Spartak Plovdiv 1966/67 e Spartak Sofia 1967/68 (fusões), Yantra 1993/94 e Pirin 2005/06
+     (exclusões), Hebar e Velbazhd 2000/01 (fusões, com as vagas para o Belasitsa e o Lokomotiv Plovdiv);
+   - (g) **identidade** (um clube por artigo da Wikipédia): CSKA Sofia ≠ CSKA 1948; Levski com o Vitosha; Botev Plovdiv com
+     o Trakia; Cherno More (de 1945) separado do Vladislav e do Ticha; nos links vermelhos, o nome que outra temporada liga a
+     um artigo; deriva de link explicada em `clubes_bul.py` (Vladislav e Ticha ligados ao Cherno More antes de 1945,
+     Chernomorets em 1971/72 e 2000/01, Vidima-Rakovski, Pirin de 2007/08 a 2010/11); o Levski Burgas = Chernomorets Burgas
+     (a Wikipédia de 1943 e o LB 45 de 1945 ligam ao Chernomorets);
+   - (h) **ogol corrigido:** a data do 0-0 Litex x Botev Plovdiv de 2013/14 (3ª rodada, 04/08/2013) pela RSSSF;
+   - (i) **artilheiros:** pela RSSSF (bulgtops.html, desde 1948/49).
+6. **O que não deu para fazer:** datas de 1937/38 a 1998/99 e do mata-mata de 1940/41 a 1947/48 (fora as finais); o mando
+   no mata-mata em jogo único; autores dos gols e cartões (só os das fichas das finais).
+7. **Onde a revisão deve olhar primeiro:** as 22 temporadas de liga com divergência (a maioria da matriz, de 1951 a
+   1963/64, e 1983/84, 1989/90, 1997/98 e 1998/99), a identidade dos refundados de Burgas e Blagoevgrad e os links
+   vermelhos do mata-mata.
+8. **Próxima tarefa:** a Sérvia (rank 29; depois a Iugoslávia), com o escopo para o Guilherme antes.

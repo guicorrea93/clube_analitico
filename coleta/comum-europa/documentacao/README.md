@@ -35,6 +35,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Israelense | 74 (1949/50–2025/26) | 16314 | 301 | 5 | 51 | 170 / 54 | 0 | [isr-1](isr-1.md) |
 | Campeonato Esloveno | 35 (1991/92–2025/26) | 6860 | 0 | 0 | 47 | 71 / 5 | 0 | [svn-1](svn-1.md) |
 | Campeonato Eslovaco | 33 (1993/94–2025/26) | 6464 | 0 | 0 | 33 | 102 / 13 | 0 | [svk-1](svk-1.md) |
+| Campeonato Búlgaro | 100 (1924/25–2025/26) | 17773 | 55 | 0 | 137 | 176 / 34 | 0 | [bul-1](bul-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -155,6 +156,10 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **svk-1:** 1997/98 e 1999/00: a matriz não fecha com as tabelas em 2 clubes (um gol): ficam os números publicados.
 - **svk-1:** 2006/07: o grupo de acesso e rebaixamento (com clubes da 2ª divisão) fica fora, como a Kvalsvenskan no swe-1.
 - **svk-1:** Fora do escopo (decisão do Guilherme, 22/12/2026): a liga do Estado eslovaco da Segunda Guerra (1939/40 a 1943/44), os anos na liga tchecoslovaca (no tch-1), as barragens com a 2ª divisão e 2026/27.
+- **bul-1:** Sem datas de 1937/38 a 1998/99 (o ogol não tem os jogos; a base é a matriz da Wikipédia), nem no mata-mata de 1940/41 a 1947/48 fora as finais; sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; só os das fichas das finais do mata-mata).
+- **bul-1:** Mata-mata em jogo único: o mando não vem nas fontes (fica a ordem da RSSSF).
+- **bul-1:** 22 das 81 temporadas de liga: a matriz ou o ogol não fecham com as tabelas em alguns clubes (quase sempre um gol, com a Wikipédia e a RSSSF de acordo entre si): ficam os números publicados.
+- **bul-1:** Fora do escopo (decisão do Guilherme, 22/12/2026): 1923/24 e 1943/44 (não terminaram), 1926/27 (não houve), 1949/50 (abandonado), as barragens com a 2ª divisão e 2026/27.
 
 ## Com o agente de revisão
 
@@ -233,6 +238,9 @@ Decisões da coleta que a revisão confere.
 - **svk-1:** Base: o ogol desde 2002/03 e a matriz da Wikipédia antes (com a trava do isr-1); 1993/94 com 2 pontos por vitória.
 - **svk-1:** 2006/07: o grupo do título leva só o confronto direto da 1ª fase (14 + 14 jogos). Mando invertido no ogol corrigido pela matriz (2006/07, 2017/18); duas datas de 2016/17 pela RSSSF.
 - **svk-1:** Identidade 1 (22/12/2026): VSS Košice (o antigo) e FC Košice (de 2018) separados; 11 clubes são os mesmos do tch-1 (nomes iguais nos dois cadastros). Não caiu: o Senec em 2007/08 (fusão com o DAC).
+- **bul-1:** Base: o mata-mata pela RSSSF (bulghist.html), os clubes pelos links da Wikipédia; a liga pelo ogol desde 1999/00 e pela matriz da Wikipédia antes (com a trava do isr-1). 2 pontos até 1992/93, 3 desde 1993/94; 0-0 sem ponto de 1984/85 a 1986/87.
+- **bul-1:** Anulados: a seleção (VSO) em 1953, o Yantra em 1993/94 e o Pirin em 2005/06 (no fim, sem números). Rebaixados pela marca da Wikipédia em 1939/40, 1948/49 e 1951; não caíram: Slavia 1950, VVS 1955, Spartak Plovdiv 1966/67, Spartak Sofia 1967/68, Yantra 1993/94, Hebar e Velbazhd 2000/01, Pirin 2005/06.
+- **bul-1:** Identidade 1 (22/12/2026): 137 clubes; deriva de link (Vladislav, Ticha, Chernomorets, Vidima-Rakovski, Pirin) e links vermelhos explicados em clubes_bul.py. A final de 1931/32 é um jogo só (bulg32.html e Wikipédia).
 
 ## Próximas ligas
 

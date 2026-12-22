@@ -314,6 +314,53 @@ MANUAL: dict[str, str | None] = {
     'Ranked on head-to-head points: Ružomberok (4); Trenčín (1)':
         'à frente pelos pontos no confronto direto: Ružomberok 4, Trenčín 1',
     'Ranked by head-to-head points: Trenčín 6, Košice 0': 'à frente pelos pontos no confronto direto: Trenčín 6, Košice 0',
+    # Bulgária (bul-1)
+    '2 points deducted due to the performance of their second team in its level three group':
+        '2 pontos a menos pela campanha do time B no grupo da 3ª divisão',
+    'Botev Plovdiv were expelled from the league during the winter break because they were unable to meet the criteria '
+    'required to continue the season, and deducted six points for administrative irregularities. All of their remaining '
+    'matches have been scratched and will be counted as a 3–0 win for their opponents':
+        'excluído na pausa de inverno por não cumprir os critérios para seguir na temporada, com 6 pontos a menos por '
+        'irregularidades administrativas; os jogos que faltavam valeram 3-0 para os adversários',
+    'Chernomorets Burgas Sofia were docked three points for failing to register enough youth players':
+        '3 pontos a menos por não inscrever jogadores jovens suficientes',
+    'Following the end of the season, after allegations of match fixing and allocation of funds for briberies, Dunav and '
+    'Chernomorets were relegated from the group, while the matches Slavia - Spartak Varna and Spartak Pleven - Tundzha '
+    'were annulled':
+        'depois da temporada, por manipulação de resultados e suborno, o Dunav e o Chernomorets foram rebaixados, e os jogos '
+        'Slavia x Spartak Varna e Spartak Pleven x Tundzha foram anulados',
+    'Head-to-head goals: Dobrudzha 4; Septemvri 2': 'à frente pelos gols no confronto direto: Dobrudzha 4, Septemvri 2',
+    'Head-to-head points (GD): Beroe 3 (+3), Cherno More 3 (-3)':
+        'à frente pelo confronto direto: Beroe 3 pontos (saldo +3), Cherno More 3 (-3)',
+    'Head-to-head points (GD): Botev Vratsa 4, Etar 1': 'à frente pelos pontos no confronto direto: Botev Vratsa 4, Etar 1',
+    'Head-to-head points (GD): Lokomotiv Plovdiv 4, CSKA Sofia 1':
+        'à frente pelos pontos no confronto direto: Lokomotiv Plovdiv 4, CSKA Sofia 1',
+    'Head-to-head points in the regular season: Etar 2, Tsarsko Selo 2; GD 3:3; Etar with more away goals':
+        'confronto direto na fase regular empatado (2 pontos cada, 3-3 nos gols): o Etar à frente pelos gols fora',
+    'Head-to-head points in the regular season: Levski 4, Lokomotiv Plovdiv 1':
+        'à frente pelos pontos no confronto direto da fase regular: Levski 4, Lokomotiv Plovdiv 1',
+    'Levski (Kyustendil) and CSKA (Sofia) awarded no points following April 11 match abandoned at half-time':
+        'sem pontos para o Levski Kyustendil e o CSKA no jogo de 11 de abril, abandonado no intervalo',
+    'Levski and CSKA are excluded from European competitions by Bulgarian Football Union for one season because a '
+    'scandals during 1985 Bulgarian Cup final':
+        'o Levski e o CSKA foram tirados das copas europeias por uma temporada pela federação, pelos incidentes na final da '
+        'Copa da Bulgária de 1985',
+    'Litex (Lovech) have changed name to Lovech': 'o Litex (Lovech) passou a se chamar Lovech',
+    'Litex and Levski three points deducted for winning fixed matches against Metalurg':
+        '3 pontos a menos para o Litex e o Levski por vitórias combinadas contra o Metalurg',
+    'Lokomotiv Plovdiv were docked three points for failure to show in the round 17 match':
+        '3 pontos a menos por não comparecer ao jogo da 17ª rodada',
+    'Lokomotiv Sofia ahead of Litex Lovech on head-to-head away goals scored; Lokomotiv Sofia–Litex Lovech 2–0, Litex '
+    'Lovech–Lokomotiv Sofia 4–2':
+        'o Lokomotiv Sofia à frente do Litex pelos gols fora no confronto direto (2-0 e 2-4)',
+    'Lokomotiv Sofia ahead of Rodopa Smolyan on head-to-head away goals scored; Lokomotiv Sofia–Rodopa Smolyan 1–0, Rodopa '
+    'Smolyan–Lokomotiv Sofia 2–1':
+        'o Lokomotiv Sofia à frente do Rodopa pelos gols fora no confronto direto (1-0 e 1-2)',
+    'Lokomotiv Sofia were docked three points for failure to pay salaries to a former player':
+        '3 pontos a menos por não pagar salários a um ex-jogador',
+    'Rodopa Smolyan ahead of Pirin Blagoevgrad on head-to-head away goals scored; Rodopa Smolyan–Pirin Blagoevgrad 2–0, '
+    'Pirin Blagoevgrad–Rodopa Smolyan 4–2':
+        'o Rodopa à frente do Pirin pelos gols fora no confronto direto (2-0 e 2-4)',
     # Suécia (swe-1)
     'Malmö FF were excluded from Allsvenskan after thirteen rounds for breaking the amateur rules by paying their players. '
     'Their thirteen match results are not included in the table of the other teams':

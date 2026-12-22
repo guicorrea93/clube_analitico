@@ -238,7 +238,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 25 | Israel | **pronta** `isr-1` (16/12) |
    | 26 | Eslovênia | **pronta** `svn-1` (22/12) |
    | 27 | Eslováquia | **pronta** `svk-1` (22/12) |
-   | 28 | Bulgária |  |
+   | 28 | Bulgária | **pronta** `bul-1` (22/12) |
    | 29 | Sérvia | depois a Iugoslávia |
    | 30 | Rússia | depois a URSS |
    | 31 | Islândia |  |
@@ -385,7 +385,15 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    com o mesmo nome do tch-1 (o histórico junta as duas ligas). O importador veio do da svn-1. Recado no fim de
    `docs/coleta/pedidos-europa.md`.
 
-   **Próxima: a Bulgária** (rank 28). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Bulgária (`bul-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** os 100 títulos de
+   1924/25 a 2025/26. O mata-mata (1924/25 a 1947/48, sem a Divisão Nacional) sai da RSSSF (bulghist.html, leitor
+   `coleta/bul-1/rsssf_bul.py`), com os clubes pelos links da Wikipédia da temporada, as datas das páginas bulgYY.html
+   (até 1936/37) e as fichas das finais (`montar_mata`, no fim do importador). A liga: o ogol ("liga-bulgara") desde
+   1999/00 (`OGOL_DESDE`), a matriz da Wikipédia antes. 0-0 sem ponto de 1984/85 a 1986/87 (`SEM_PONTO_0A0`). Os
+   refundados que o ogol junta num código (Chernomorets, Etar, Neftochimic, Pirin) ficam em `FAMILIAS`. O importador veio
+   do da svk-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Próxima: a Sérvia** (rank 29; depois a Iugoslávia). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

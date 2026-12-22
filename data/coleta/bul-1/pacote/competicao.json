@@ -1,0 +1,16 @@
+{
+ "slug": "bul-1",
+ "nome": "Campeonato Búlgaro",
+ "nome_curto": "Búlgaro",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "BUL",
+ "pais_nome": "Bulgária",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Búlgaro",
+ "menu_painel": "Bulgária · 1ª divisão",
+ "do_painel": "do Campeonato Búlgaro",
+ "o_painel": "o Campeonato Búlgaro",
+ "observacao": "Os 100 títulos desde 1924/25: o mata-mata entre os campeões regionais (1924/25 a 1936/37 e 1940/41 a 1947/48), a Divisão Nacional (1937/38 a 1939/40) e a A Group (desde 1948/49; Primeira Liga desde 2016/17), com os campeonatos de ano civil de 1950 a 1958."
+}
