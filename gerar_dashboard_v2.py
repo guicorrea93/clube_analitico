@@ -108,7 +108,7 @@ def catalogo(dados: dict) -> list[dict]:
                 destino = pasta / origem.name
                 if not destino.exists() or destino.read_bytes() != origem.read_bytes():
                     shutil.copyfile(origem, destino)
-                band = "bandeiras/" + origem.name
+                band = versionado("bandeiras/" + origem.name)
         eds = dados[slug]["EDP"]
         rot = (curto if pcod == "BRA" else f"{nivel}ª divisão") if tipo == "liga" and nivel else c["curto"]
         saida.append({"s": slug, "nome": c["nome"], "curto": rot, "pais": pcod or "", "pn": pnome or "", "band": band,
@@ -255,16 +255,19 @@ def abrir(slug: str) -> sqlite3.Connection:
           SELECT x.fase_id AS fase_nacional_id, x.edicao_id AS edicao_nacional_id, x.ordem AS fase_ordem, x.nome AS fase_nome,
                  x.tipo AS fase_tipo, x.num_grupos, x.formato_serie
           FROM f.fase x JOIN dim_edicao_nacional d ON d.edicao_nacional_id = x.edicao_id WHERE NOT d.moderna OR x.nome LIKE 'Desempate%';
+        -- jogos e gols: pelas edições da competição (CROSS JOIN fixa a ordem e usa os índices de partida e gol; o JOIN
+        -- comum varria os 1,3 milhão de jogos em cada competição); o ORDER BY mantém a ordem de antes, que desempata
+        -- curiosidades (a maior goleada entre dois 8 a 1, a ordem dos placares)
         CREATE TABLE fato_partida_nacional_historica AS
           SELECT p.fase_id AS fase_nacional_id, p.edicao_id AS edicao_nacional_id, d.temporada_id, p.mandante_id, p.visitante_id,
                  p.gols_mandante, p.gols_visitante, p.grupo, p.data, p.partida_id AS jogo, p.penaltis_mandante, p.penaltis_visitante
-          FROM f.partida p JOIN dim_edicao_nacional d ON d.edicao_nacional_id = p.edicao_id JOIN f.fase y ON y.fase_id = p.fase_id
-          WHERE (NOT d.moderna OR y.nome LIKE 'Desempate%') AND p.gols_mandante IS NOT NULL;
+          FROM dim_edicao_nacional d CROSS JOIN f.partida p ON p.edicao_id = d.edicao_nacional_id CROSS JOIN f.fase y ON y.fase_id = p.fase_id
+          WHERE (NOT d.moderna OR y.nome LIKE 'Desempate%') AND p.gols_mandante IS NOT NULL ORDER BY p.partida_id;
         CREATE TABLE fato_partida AS
           SELECT d.temporada_id, p.rodada, p.mandante_id, p.visitante_id, p.gols_mandante, p.gols_visitante, p.data,
                  p.partida_id AS jogo, p.penaltis_mandante, p.penaltis_visitante   -- pênaltis também em pontos corridos (RC5-098)
-          FROM f.partida p JOIN dim_edicao_nacional d ON d.edicao_nacional_id = p.edicao_id JOIN f.fase y ON y.fase_id = p.fase_id
-          WHERE d.moderna AND y.nome NOT LIKE 'Desempate%';
+          FROM dim_edicao_nacional d CROSS JOIN f.partida p ON p.edicao_id = d.edicao_nacional_id CROSS JOIN f.fase y ON y.fase_id = p.fase_id
+          WHERE d.moderna AND y.nome NOT LIKE 'Desempate%' ORDER BY p.edicao_id, p.fase_id, p.partida_id;
         CREATE TABLE fato_classificacao_final_nacional AS
           SELECT c.edicao_id AS edicao_nacional_id, c.clube_id, c.posicao,
                  c.jogos, c.vitorias, c.empates, c.derrotas, c.gols_pro, c.gols_contra, c.ajuste_pontos, c.situacao, c.pontos,
@@ -278,8 +281,8 @@ def abrir(slug: str) -> sqlite3.Connection:
           FROM f.artilheiro a JOIN dim_edicao_nacional d ON d.edicao_nacional_id = a.edicao_id WHERE a.gols IS NOT NULL;
         CREATE TABLE fato_gol AS
           SELECT p.edicao_id AS edicao_nacional_id, d.temporada_id, g.jogador, g.clube_id, g.tipo
-          FROM f.gol g JOIN f.partida p USING (partida_id) JOIN dim_edicao_nacional d ON d.edicao_nacional_id = p.edicao_id
-          WHERE g.jogador IS NOT NULL AND g.jogador <> '' AND g.jogador NOT LIKE 'Nao informado%';
+          FROM dim_edicao_nacional d CROSS JOIN f.partida p ON p.edicao_id = d.edicao_nacional_id CROSS JOIN f.gol g ON g.partida_id = p.partida_id
+          WHERE g.jogador IS NOT NULL AND g.jogador <> '' AND g.jogador NOT LIKE 'Nao informado%' ORDER BY g.rowid;
     """)
     return con
 
@@ -374,7 +377,14 @@ def escudos(clubes: set[str]) -> dict[str, str]:
             os.utime(destino)   # igual: só marca como feito, o git não vê diferença
     for velho in set(pasta.glob("*.webp")) - {pasta / Path(x).name for x in saida.values()}:   # escudo que saiu (errado ou clube fora)
         velho.unlink()
-    return saida
+    return {c: versionado(x) for c, x in saida.items()}
+
+
+def versionado(caminho: str) -> str:
+    """"escudos/x.webp" -> "escudos/x.webp?v=<8 do sha1 do arquivo>": o navegador guarda o arquivo por um ano
+    (painel/_headers) e, se ele mudar, o endereço muda junto."""
+    import hashlib
+    return caminho + "?v=" + hashlib.sha1((PAINEL / caminho).read_bytes()).hexdigest()[:8]
 
 
 NAO_CONTA = re.compile(r"clube da Serie B no torneio misto|não conta como participação", re.I)   # observação da linha da tabela (D-21)
@@ -838,8 +848,8 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
                 disputa.append([fn, ft, fsr, ng or 1, len(jk), len({x[2] for x in jk} | {x[3] for x in jk})])
             corrida = None
         ano_i = edp[i]["ano"]
-        ep = {c: n for c in {r[0] for r in tab} | {x for s in sem_placar.get(i, []) for x in s[1:3]} | {x for _, _, m, vv, *_ in xj for x in (m, vv)}
-              for a1, a2, n in epoca.get(c, []) if a1 <= ano_i <= a2}
+        ep = {c: n for c in sorted({r[0] for r in tab} | {x for s in sem_placar.get(i, []) for x in s[1:3]} | {x for _, _, m, vv, *_ in xj for x in (m, vv)})
+              for a1, a2, n in epoca.get(c, []) if a1 <= ano_i <= a2}   # sorted: a ordem do conjunto mudava a cada execução
         nof = nome_of.get(eds[i][0])   # nome oficial da época ("Premier League", "First Division"), quando não tem o ano no meio (EN-015)
         nof = next((curto for ini, curto in epoca_curta if nof and nof.startswith(ini)), nof)
         saida.append({"id": chave, "ano": edp[i]["ano"], "t": edp[i]["t"], "nome": nof if nof and not any(ch.isdigit() for ch in nof) else comp, "mata": tipo == "mata" or tipo_comp == "copa",
@@ -1005,14 +1015,30 @@ def aviso_da_competicao(slug: str) -> str:
 
 
 def cores_auto(clubes: set[str]) -> dict[str, list[str]]:
-    """Cor dos clubes que não estão em CORES, tirada do escudo (quem não tem escudo fica com o verde do tema)."""
+    """Cor dos clubes que não estão em CORES, tirada do escudo (quem não tem escudo fica com o verde do tema).
+    Guarda a cor de cada escudo em data/cache/cores_escudos.json (fora do git): só reabre o escudo que mudou
+    (abrir os 4 mil a cada geração levava 11 s)."""
     from baixar_escudos import arquivo
-    saida = {}
+    guardado = ROOT / "data" / "cache" / "cores_escudos.json"
+    try:
+        cache = json.loads(guardado.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    saida, novo = {}, {}
     for c in sorted(clubes - set(CORES)):
         f = arquivo(c)
-        par = cores_do_escudo(f) if f.exists() else None
+        if not f.exists():
+            continue
+        st = f.stat()
+        marca = [st.st_mtime_ns, st.st_size]
+        antes = cache.get(f.name)
+        par = antes[2] if antes and antes[:2] == marca else cores_do_escudo(f)
+        novo[f.name] = marca + [list(par) if par else None]
         if par:
             saida[c] = list(par)
+    if novo != cache:
+        guardado.parent.mkdir(parents=True, exist_ok=True)
+        guardado.write_text(json.dumps(novo, separators=(",", ":")), encoding="utf-8")
     return saida
 
 
@@ -1613,7 +1639,7 @@ document.write('<script src="dados/' + COMP + '.js?v=' + VERSAO + '"><\\/script>
 """
 # preenche os [data-t] e expõe os dados da competição aberta
 SELECAO = """
-const D = window.DADOS_COMP, EDP = D.EDP, PART = D.PART, VIT = D.VIT, CJV = D.CJV, CUR = D.CUR, EDS = D.EDS, ARTC = D.ARTC, CONF = D.CONF;
+const D = window.DADOS_COMP, CORES = D.COR, ESCUDOS = D.ESC, EDP = D.EDP, PART = D.PART, VIT = D.VIT, CJV = D.CJV, CUR = D.CUR, EDS = D.EDS, ARTC = D.ARTC, CONF = D.CONF;
 document.querySelectorAll('[data-t]').forEach(n => { n.innerHTML = D.TX[n.dataset.t] ?? ''; });
 """
 JS = """
@@ -1678,7 +1704,7 @@ function desenhar() {
   const plural = (n, um, varios) => n + '<small>' + (n === 1 ? um : varios) + '</small>';
   const faixa = (c, x, tipo, cls) => x[tipo].length ? '<div class="trilho' + cls + '">' + x[tipo].map(e => bloco(c, e, tipo)).join('') + '</div>' : '';
   document.getElementById('grafico').innerHTML = clubes.map(([c, x]) => { const [c1, c2] = cor(c);
-    return '<div class="linha"><div class="clube">' + (ESCUDOS[c] ? '<img class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
+    return '<div class="linha"><div class="clube">' + (ESCUDOS[c] ? '<img loading="lazy" decoding="async" class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
         : '<span class="bola" style="background:linear-gradient(90deg,' + c1 + ' 0 55%,' + c2 + ' 55%)"></span>') + '<span>' + esc(c) + '</span></div>' +
       '<div class="trilhos"><div class="trilho">' + x.t.map(e => bloco(c, e, 't')).join('') + '</div>' + faixa(c, x, 'v', ' vices') + faixa(c, x, 'r', ' terc') + '</div>' +
       '<div class="totais"><div class="total">' + plural(x.t.length, 'título', 'títulos') + '</div><div class="total v">' + plural(x.v.length, 'vice', 'vices') + '</div>' +
@@ -1819,7 +1845,7 @@ document.addEventListener('click', ev => {
         const e = EDP[i], m = medalha(i, c);
         return '<i class="on' + (m ? ' m-' + m : '') + '" data-dica="' + esc('<b>' + anoT(e) + (e.comp ? ' · ' + e.comp : '') + '</b><br>' + c + ': ' + onde.get(i) + 'º de ' + e.n + (m ? ' · ' + MEDALHA[m] : '')) + '"></i>';
       }).join('');
-      return '<div class="pt-linha"><div class="clube">' + (ESCUDOS[c] ? '<img class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
+      return '<div class="pt-linha"><div class="clube">' + (ESCUDOS[c] ? '<img loading="lazy" decoding="async" class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
         : '<span class="bola" style="background:linear-gradient(90deg,' + c1 + ' 0 55%,' + c2 + ' 55%)"></span>') + '<span>' + esc(c) + '</span></div>' +
         '<div class="pt-faixa" style="--n:' + N + ';--c:' + cc + '">' + cel + '</div><div class="total">' + ps.length + '</div></div>';
     }).join('');
@@ -1852,7 +1878,7 @@ document.addEventListener('click', ev => {
     box.innerHTML = (todos ? lista : lista.slice(0, TOP)).map(([c, j, v, e, d, gp, gc], k) => { const [c1, c2] = cor(c), ed = (PART[c] || []).length;
       const dica = '<b>' + esc(c) + '</b><br>' + fmtN(j) + ' jogos em ' + ed + (ed === 1 ? ' edição' : ' edições') + '<br>' + fmtN(v) + ' vitórias (' + pct(v, j) + '), ' +
         fmtN(e) + ' empates (' + pct(e, j) + '), ' + fmtN(d) + ' derrotas (' + pct(d, j) + ')<br>gols: ' + fmtN(gp) + ' marcados, ' + fmtN(gc) + ' sofridos';
-      return '<div class="jv-linha"><div class="clube">' + (ESCUDOS[c] ? '<img class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
+      return '<div class="jv-linha"><div class="clube">' + (ESCUDOS[c] ? '<img loading="lazy" decoding="async" class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
         : '<span class="bola" style="background:linear-gradient(90deg,' + c1 + ' 0 55%,' + c2 + ' 55%)"></span>') + '<span>' + esc(c) + '</span></div>' +
         '<div class="jv-area" data-dica="' + esc(dica) + '"><div class="jv-jogos" style="width:' + (100 * j / maxJ).toFixed(2) + '%;--c:' + corBarra(c) + ';animation-delay:' + Math.min(k * 15, 450) + 'ms">' +
         '<i class="v" style="width:' + (100 * v / j).toFixed(2) + '%"></i><i class="e" style="width:' + (100 * e / j).toFixed(2) + '%"></i>' +
@@ -2050,7 +2076,7 @@ function corridaPosicoes(id, medalhas) {
     box.innerHTML = (todos ? lista : lista.slice(0, TOP)).map(([c, j, v, e, d, gp, gc], k) => { const [c1, c2] = cor(c), t = gp + gc;
       const dica = '<b>' + esc(c) + '</b><br>' + fmtN(j) + ' jogos<br>' + fmtN(gp) + ' gols feitos (' + med(gp, j) + ' por jogo)<br>' +
         fmtN(gc) + ' gols tomados (' + med(gc, j) + ' por jogo)<br>saldo ' + saldo(gp - gc);
-      return '<div class="jv-linha"><div class="clube">' + (ESCUDOS[c] ? '<img class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
+      return '<div class="jv-linha"><div class="clube">' + (ESCUDOS[c] ? '<img loading="lazy" decoding="async" class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
         : '<span class="bola" style="background:linear-gradient(90deg,' + c1 + ' 0 55%,' + c2 + ' 55%)"></span>') + '<span>' + esc(c) + '</span></div>' +
         '<div class="jv-area" data-dica="' + esc(dica) + '"><div class="jv-jogos" style="width:' + (100 * t / maxG).toFixed(2) + '%;--c:' + corBarra(c) + ';animation-delay:' + Math.min(k * 15, 450) + 'ms">' +
         '<i class="v" style="width:' + (100 * gp / t).toFixed(2) + '%"></i><i class="d" style="width:' + (100 * gc / t).toFixed(2) + '%"></i></div></div>' +
@@ -2095,7 +2121,7 @@ function corridaPosicoes(id, medalhas) {
     box.innerHTML = (todos ? lista : lista.slice(0, TOP)).map(([c, j, v, e, d], k) => { const [c1, c2] = cor(c), p = 3 * v + e, t = 3 * j;
       const dica = '<b>' + esc(c) + '</b><br>' + fmtN(p) + ' pontos em ' + fmtN(j) + ' jogos (' + aprov(p, j) + ')<br>' +
         fmtN(v) + ' vitórias × 3 = ' + fmtN(3 * v) + '<br>' + fmtN(e) + ' empates × 1 = ' + fmtN(e) + '<br>' + fmtN(t - p) + ' pontos perdidos';
-      return '<div class="jv-linha"><div class="clube">' + (ESCUDOS[c] ? '<img class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
+      return '<div class="jv-linha"><div class="clube">' + (ESCUDOS[c] ? '<img loading="lazy" decoding="async" class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
         : '<span class="bola" style="background:linear-gradient(90deg,' + c1 + ' 0 55%,' + c2 + ' 55%)"></span>') + '<span>' + esc(c) + '</span></div>' +
         '<div class="jv-area" data-dica="' + esc(dica) + '"><div class="jv-jogos" style="width:' + (100 * t / maxP).toFixed(2) + '%;--c:' + corBarra(c) + ';animation-delay:' + Math.min(k * 15, 450) + 'ms">' +
         '<i class="v" style="width:' + (100 * 3 * v / t).toFixed(2) + '%"></i><i class="e" style="width:' + (100 * e / t).toFixed(2) + '%"></i>' +
@@ -2121,7 +2147,7 @@ function corridaPosicoes(id, medalhas) {
   const box = document.getElementById('curiosidades'); if (!box) return;
   const fmtN = n => n.toLocaleString('pt-BR'), pct = x => (100 * x).toFixed(1).replace('.', ',') + '%', dec = x => x.toFixed(2).replace('.', ',');
   const pl = (n, um, varios) => fmtN(n) + ' ' + (n === 1 ? um : varios), sinal = n => (n > 0 ? '+' : n < 0 ? '−' : '') + fmtN(Math.abs(n));
-  const escudo = (c, p) => ESCUDOS[c] ? '<img class="cu-esc' + (p ? ' p' : '') + '" alt="" src="' + ESCUDOS[c] + '" data-dica="' + esc(esc(c)) + '">'
+  const escudo = (c, p) => ESCUDOS[c] ? '<img loading="lazy" decoding="async" class="cu-esc' + (p ? ' p' : '') + '" alt="" src="' + ESCUDOS[c] + '" data-dica="' + esc(esc(c)) + '">'
     : '<span class="cu-esc' + (p ? ' p' : '') + '" style="background:' + cor(c)[0] + '" data-dica="' + esc(esc(c)) + '"></span>';
   const cartao = (rot, corpo, det) => '<div class="cu-card"><span class="cu-rot">' + rot + '</span>' + corpo + '<small>' + det + '</small></div>';
   const jogo = j => '<div class="cu-jogo">' + escudo(j.m) + '<b>' + j.gm + ' × ' + j.gv + '</b>' + escudo(j.v) + '</div>';
@@ -2251,7 +2277,7 @@ function corridaPosicoes(id, medalhas) {
   const IDX = Object.fromEntries(EDS.map((e, i) => [e.id, i])), TOP = 20;
   const fmtN = n => n.toLocaleString('pt-BR');
   const sinal = n => (n > 0 ? '+' : n < 0 ? '−' : '') + fmtN(Math.abs(n));
-  const escudo = (c, cls) => ESCUDOS[c] ? '<img class="cp-esc' + (cls ? ' ' + cls : '') + '" alt="" src="' + ESCUDOS[c] + '">'
+  const escudo = (c, cls) => ESCUDOS[c] ? '<img loading="lazy" decoding="async" class="cp-esc' + (cls ? ' ' + cls : '') + '" alt="" src="' + ESCUDOS[c] + '">'
     : '<span class="cp-esc' + (cls ? ' ' + cls : '') + '" style="background:linear-gradient(90deg,' + cor(c)[0] + ' 0 55%,' + cor(c)[1] + ' 55%)"></span>';
   const MEDIA = EDS.reduce((a, e) => a + e.g, 0) / EDS.reduce((a, e) => a + e.j, 0);
   // lista por década, da mais nova para a mais antiga
@@ -2327,7 +2353,7 @@ function corridaPosicoes(id, medalhas) {
     resumo(e); participantes(e); jogos(e); duelo(e); corrida(e); artilharia(e);
   }
   // ---- Resumo: destaques e como foi a disputa
-  const escP = (c, p) => ESCUDOS[c] ? '<img class="cu-esc' + (p ? ' p' : '') + '" alt="" src="' + ESCUDOS[c] + '">'
+  const escP = (c, p) => ESCUDOS[c] ? '<img loading="lazy" decoding="async" class="cu-esc' + (p ? ' p' : '') + '" alt="" src="' + ESCUDOS[c] + '">'
     : '<span class="cu-esc' + (p ? ' p' : '') + '" style="background:' + cor(c)[0] + '"></span>';
   const cartao = (rot, corpo, det) => '<div class="cu-card"><span class="cu-rot">' + rot + '</span>' + corpo + '<small>' + det + '</small></div>';
   const um = (c, num, txt) => '<div class="cu-um">' + (c ? escP(c) : '') + '<b>' + num + '</b><span>' + txt + '</span></div>';
@@ -2552,7 +2578,7 @@ function corridaPosicoes(id, medalhas) {
   const fmtN = n => n.toLocaleString('pt-BR'), pct = x => (100 * x).toFixed(1).replace('.', ',') + '%', dec = x => x.toFixed(2).replace('.', ',');
   const sinal = n => (n > 0 ? '+' : n < 0 ? '−' : '') + fmtN(Math.abs(n));
   const pl = (n, um, varios) => fmtN(n) + ' ' + (n === 1 ? um : varios);
-  const escP = (c, p) => ESCUDOS[c] ? '<img class="cu-esc' + (p ? ' p' : '') + '" alt="" src="' + ESCUDOS[c] + '">'
+  const escP = (c, p) => ESCUDOS[c] ? '<img loading="lazy" decoding="async" class="cu-esc' + (p ? ' p' : '') + '" alt="" src="' + ESCUDOS[c] + '">'
     : '<span class="cu-esc' + (p ? ' p' : '') + '" style="background:' + cor(c)[0] + '"></span>';
   const cartao = (rot, corpo, det) => '<div class="cu-card"><span class="cu-rot">' + rot + '</span>' + corpo + '<small>' + det + '</small></div>';
   const um = (c, num, txt) => '<div class="cu-um">' + (c ? escP(c) : '') + '<b>' + num + '</b><span>' + txt + '</span></div>';
@@ -2774,7 +2800,7 @@ function escolha(sel, opc = {}) {
 }
 escolha(document.getElementById('cp-sel'), { busca: 'Buscar ano ou competição' });
 escolha(document.getElementById('cpj-sel'));
-escolha(document.getElementById('cl-sel'), { busca: 'Buscar clube', icone: o => ESCUDOS[o.text] ? '<img class="esc-ico" alt="" src="' + ESCUDOS[o.text] + '">' : '' });
+escolha(document.getElementById('cl-sel'), { busca: 'Buscar clube', icone: o => ESCUDOS[o.text] ? '<img loading="lazy" decoding="async" class="esc-ico" alt="" src="' + ESCUDOS[o.text] + '">' : '' });
 escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
 // ---- competição: trocar recarrega a página com ?c= (mesma aba e sub-aba)
 // painel de competições: o globo (mundo > continente > país > estado do Brasil) à esquerda e, à direita, as opções do
@@ -2786,7 +2812,7 @@ escolha(document.getElementById('clj-sel'), { busca: 'Buscar ano' });
   const busca = document.getElementById('comp-busca'), lista = document.getElementById('comp-lista');
   const trilha = document.getElementById('comp-trilha'), caixaMapa = document.getElementById('comp-mapa'), dica = document.getElementById('comp-mapa-dica');
   const atual = COMPS.find(c => c.s === COMP);
-  const band = c => c.band ? '<img class="cpn-band" alt="" src="' + c.band + '">' : '<span class="cpn-band vazio"></span>';
+  const band = c => c.band ? '<img loading="lazy" decoding="async" class="cpn-band" alt="" src="' + c.band + '">' : '<span class="cpn-band vazio"></span>';
   btn.innerHTML = band(atual) + '<span class="cb-txt"><b>' + esc(atual.curto) + '</b><small>' + esc(atual.pn) + '</small></span><i class="esc-seta">▾</i>';
   const paises = [...new Map(COMPS.map(c => [c.pais, c])).values()];   // na ordem do seletor (Brasil primeiro)
   const conts = [...new Set(paises.map(c => c.cont))], comDados = new Set(paises.map(p => p.pais));
@@ -3192,43 +3218,145 @@ desenhar();
 """
 
 
-def main() -> None:
+# cache por competição (data/cache/painel/<slug>.pickle e <slug>.chave, fora do git): o que main() calcula de cada
+# competição e a impressão digital do que entrou no cálculo. Competição que não mudou não é recalculada (um campeonato novo não refaz os
+# outros 111). Muda a digital: qualquer linha da competição no banco (edições, fases, jogos, gols, tabelas, artilharia,
+# co-campeões), os clubes dela e os nomes de época deles, as competições do mesmo país (os níveis do texto), a
+# configuração dela em COMPETICOES e o próprio gerar_dashboard_v2.py (mexeu no código, recalcula tudo).
+CACHE = ROOT / "data" / "cache" / "painel"
+
+
+def digital(b: sqlite3.Connection, slug: str, codigo: str) -> str:
+    import hashlib
+    h = hashlib.sha1((codigo + json.dumps(COMPETICOES[slug], ensure_ascii=False, sort_keys=True)).encode())
+    cid, pais = b.execute("SELECT competicao_id, pais_id FROM competicao WHERE slug = ?", (slug,)).fetchone()
+    b.execute("DROP TABLE IF EXISTS temp.eds")
+    b.execute("CREATE TEMP TABLE eds AS SELECT edicao_id FROM edicao WHERE competicao_id = ?", (cid,))
+    b.execute("DROP TABLE IF EXISTS temp.cls")
+    b.execute("""CREATE TEMP TABLE cls AS
+                 SELECT mandante_id AS c FROM partida WHERE edicao_id IN (SELECT edicao_id FROM eds)
+                 UNION SELECT visitante_id FROM partida WHERE edicao_id IN (SELECT edicao_id FROM eds)
+                 UNION SELECT clube_id FROM classificacao_final WHERE edicao_id IN (SELECT edicao_id FROM eds)
+                 UNION SELECT clube_id FROM classificacao_rodada WHERE edicao_id IN (SELECT edicao_id FROM eds)
+                 UNION SELECT clube_id FROM tabela_publicada WHERE edicao_id IN (SELECT edicao_id FROM eds)
+                 UNION SELECT clube_id FROM artilheiro WHERE edicao_id IN (SELECT edicao_id FROM eds)
+                 UNION SELECT clube_id FROM edicao_co_campeao WHERE edicao_id IN (SELECT edicao_id FROM eds)
+                 UNION SELECT campeao_id FROM edicao WHERE competicao_id = ? UNION SELECT vice_id FROM edicao WHERE competicao_id = ?""",
+              (cid, cid))
+    consultas = [
+        ("SELECT * FROM competicao WHERE pais_id IS ? ORDER BY competicao_id", (pais,)),
+        ("SELECT * FROM pais WHERE pais_id IS ?", (pais,)),
+        ("SELECT * FROM edicao WHERE competicao_id = ? ORDER BY edicao_id", (cid,)),
+        *[(f"SELECT x.* FROM eds CROSS JOIN {tab} x ON x.edicao_id = eds.edicao_id ORDER BY x.rowid", ())
+          for tab in ("fase", "partida", "classificacao_final", "classificacao_rodada", "tabela_publicada", "artilheiro",
+                      "edicao_co_campeao")],
+        ("SELECT g.* FROM eds CROSS JOIN partida p ON p.edicao_id = eds.edicao_id CROSS JOIN gol g ON g.partida_id = p.partida_id ORDER BY g.rowid", ()),
+        ("SELECT x.* FROM cls CROSS JOIN clube x ON x.clube_id = cls.c ORDER BY x.clube_id", ()),
+        ("SELECT x.* FROM cls CROSS JOIN clube_nome x ON x.clube_id = cls.c ORDER BY x.rowid", ()),
+    ]
+    for sql, arg in consultas:
+        h.update(sql.encode())
+        cur = b.execute(sql, arg)
+        while lote := cur.fetchmany(5000):
+            h.update(repr(lote).encode())
+    return h.hexdigest()
+
+
+def calcular(slug: str) -> dict:
+    """Os dados de uma competição para o painel (antes de movimentos(), que cruza as competições)."""
+    con = abrir(slug)
+    try:
+        eds = campeoes(con)
+        edp, part = participacoes(con)
+        jogos, total_gols = gols(con)
+        vit = campanhas(con)
+        cjv = corridas_jv(con)
+        cur = curiosidades(con, eds, edp, part, cjv)
+        det = edicoes_detalhe(con, edp, part, cjv)
+        artc = artilharia_clubes(con)
+        todos_art = artilharia_clubes(con, todos=True)
+    finally:
+        con.close()
+    if len(eds) != len(edp) or len(det) != len(edp):   # o painel liga ED, EDP e EDS pelo índice (PN4-001: medalhas deslocadas)
+        raise SystemExit(f"{slug}: ED {len(eds)}, EDP {len(edp)} e EDS {len(det)} edições; deviam ser iguais")
+    tx, conf = textos(slug, eds, edp, part, jogos, total_gols, det, artc)
+    # quanto dos gols de cada clube tem autor registrado (o cartão "Maior artilheiro" só aparece com 80% ou mais)
+    artcob = {c: round(sum(n for _, n, *_ in todos_art.get(c, [])) / max(1, sum(cjv["gp"].get(c, []))), 2) for c in part}
+    return {"ED": eds, "EDP": edp, "PART": part, "VIT": vit, "CJV": cjv, "CUR": cur, "EDS": det, "ARTC": artc, "TX": tx,
+            "CONF": conf, "ARTCOB": artcob, "_jogos": jogos}
+
+
+_TRABALHO: dict = {}   # em cada processo do laço paralelo: o banco aberto, o código e se é para ignorar o cache
+
+
+def _preparar(sem_cache: bool, codigo: str) -> None:
     competicoes_dos_pacotes()
-    dados, todos_clubes = {}, set()
+    _TRABALHO.update(banco=sqlite3.connect(DB), sem_cache=sem_cache, codigo=codigo)
+
+
+def _uma(slug: str) -> tuple[str, str | None]:
+    """Confere a digital da competição; se mudou (ou não há cache), recalcula e guarda. Devolve o resumo da que refez."""
+    import pickle
+    chave = digital(_TRABALHO["banco"], slug, _TRABALHO["codigo"])
+    arq, marca = CACHE / f"{slug}.pickle", CACHE / f"{slug}.chave"
+    if not _TRABALHO["sem_cache"] and arq.exists() and marca.exists() and marca.read_text(encoding="utf-8") == chave:
+        return slug, None
+    d = calcular(slug)
+    arq.write_bytes(pickle.dumps(d, protocol=pickle.HIGHEST_PROTOCOL))
+    marca.write_text(chave, encoding="utf-8")
+    return slug, f"{len(d['ED'])} edições, {len(d['PART'])} clubes, {d['_jogos']} jogos"
+
+
+def main() -> None:
+    import hashlib
+    import pickle
+    import sys
+    import time
+    from concurrent.futures import ProcessPoolExecutor
+    sem_cache = "--sem-cache" in sys.argv   # recalcula tudo (e regrava o cache)
+    t0 = time.time()
+    competicoes_dos_pacotes()
+    codigo = hashlib.sha1(Path(__file__).read_bytes()).hexdigest()
+    CACHE.mkdir(parents=True, exist_ok=True)
+    # as competições são independentes: até 8 processos ao mesmo tempo (cada um com o seu banco aberto)
+    with ProcessPoolExecutor(max_workers=max(1, min(8, (os.cpu_count() or 2) - 1)), initializer=_preparar,
+                             initargs=(sem_cache, codigo)) as ex:
+        resumos = dict(ex.map(_uma, list(COMPETICOES)))
+    dados, todos_clubes, refeitas = {}, set(), [s for s in COMPETICOES if resumos[s]]
     for slug in COMPETICOES:
-        con = abrir(slug)
-        try:
-            eds = campeoes(con)
-            edp, part = participacoes(con)
-            jogos, total_gols = gols(con)
-            vit = campanhas(con)
-            cjv = corridas_jv(con)
-            cur = curiosidades(con, eds, edp, part, cjv)
-            det = edicoes_detalhe(con, edp, part, cjv)
-            artc = artilharia_clubes(con)
-            todos_art = artilharia_clubes(con, todos=True)
-        finally:
-            con.close()
-        if len(eds) != len(edp) or len(det) != len(edp):   # o painel liga ED, EDP e EDS pelo índice (PN4-001: medalhas deslocadas)
-            raise SystemExit(f"{slug}: ED {len(eds)}, EDP {len(edp)} e EDS {len(det)} edições; deviam ser iguais")
-        tx, conf = textos(slug, eds, edp, part, jogos, total_gols, det, artc)
-        # quanto dos gols de cada clube tem autor registrado (o cartão "Maior artilheiro" só aparece com 80% ou mais)
-        artcob = {c: round(sum(n for _, n, *_ in todos_art.get(c, [])) / max(1, sum(cjv["gp"].get(c, []))), 2) for c in part}
-        dados[slug] = {"ED": eds, "EDP": edp, "PART": part, "VIT": vit, "CJV": cjv, "CUR": cur, "EDS": det, "ARTC": artc, "TX": tx,
-                       "CONF": conf, "ARTCOB": artcob}
-        todos_clubes |= set(part)
-        print(f"  {COMPETICOES[slug]['curto']}: {len(eds)} edições, {len(part)} clubes, {jogos} jogos")
+        if resumos[slug]:
+            print(f"  {COMPETICOES[slug]['curto']}: {resumos[slug]}")
+        d = pickle.loads((CACHE / f"{slug}.pickle").read_bytes())
+        d.pop("_jogos")
+        dados[slug] = d
+        todos_clubes |= set(d["PART"])
+    print(f"  {len(refeitas)} de {len(dados)} competições recalculadas ({time.time() - t0:.0f} s)"
+          + (f": {', '.join(refeitas)}" if len(refeitas) <= 12 else ""))
+    for velho in set(CACHE.glob("*.*")) - {CACHE / f"{s}.{x}" for s in dados for x in ("pickle", "chave")}:   # saiu do painel
+        velho.unlink()
     movimentos(dados)
     comps = catalogo(dados)
     for x in comps:   # cabeçalho da competição: bandeira, "Inglaterra · 1ª divisão · 1888/89 a 2024/25" e o nome
         tx = dados[x["s"]]["TX"]
-        tx["bandeira"] = f'<img class="comp-band" alt="" src="{x["band"]}">' if x["band"] else ""
+        tx["bandeira"] = f'<img loading="lazy" decoding="async" class="comp-band" alt="" src="{x["band"]}">' if x["band"] else ""
         tx["selo"] = " · ".join(filter(None, (x["pn"], x["curto"] if x["curto"] != x["nome"] else "", x["per"])))
         tx["h1"] = x["nome"]
     (PAINEL / "dados").mkdir(parents=True, exist_ok=True)
-    for slug, d in dados.items():
-        (PAINEL / "dados" / f"{slug}.js").write_text(
-            "window.DADOS_COMP = " + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    # cores e escudos vão em cada competição, só dos clubes que aparecem nos dados dela (o index.html levava os 8 mil
+    # clubes): os textos entre aspas do JSON que são nome de clube
+    esc_todos = escudos(todos_clubes)
+    cor_todos = {**cores_auto(todos_clubes), **{k: list(v) for k, v in CORES.items()}}
+    no_json = {json.dumps(n, ensure_ascii=False)[1:-1]: n for n in set(esc_todos) | set(cor_todos)}
+    aspas = re.compile(r'"((?:[^"\\]|\\.)*)"')
+    for slug, d in dados.items():   # só regrava o arquivo que mudou
+        f = PAINEL / "dados" / f"{slug}.js"
+        texto = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
+        nomes = sorted({no_json[s] for s in set(aspas.findall(texto)) if s in no_json})
+        texto = (texto[:-1] + ',"ESC":' + json.dumps({n: esc_todos[n] for n in nomes if n in esc_todos}, ensure_ascii=False, separators=(",", ":"))
+                 + ',"COR":' + json.dumps({n: cor_todos[n] for n in nomes if n in cor_todos}, ensure_ascii=False, separators=(",", ":")) + "}")
+        novo = ("window.DADOS_COMP = " + texto + ";" + os.linesep).encode("utf-8")   # como write_text
+        if not f.exists() or f.read_bytes() != novo:
+            f.write_bytes(novo)
     import hashlib
     versao = hashlib.sha1(b"".join((PAINEL / "dados" / f"{s}.js").read_bytes() for s in dados)).hexdigest()[:10]
     pagina = (
@@ -3360,9 +3488,7 @@ def main() -> None:
         '<div class="cpn-corpo"><div class="cpn-lado-mapa"><nav class="cpn-trilha" id="comp-trilha" aria-label="Onde você está"></nav>'
         '<div class="cpn-mapa" id="comp-mapa"><p class="cpn-carregando">Carregando o globo…</p></div><div class="cpn-mapa-dica" id="comp-mapa-dica" hidden></div></div>'
         '<div class="cpn-lista" id="comp-lista"></div></div></div></div>'
-        f"<script>const CORES = {json.dumps({**cores_auto(todos_clubes), **{k: list(v) for k, v in CORES.items()}}, ensure_ascii=False)};\n"
-        f"const ESCUDOS = {json.dumps(escudos(todos_clubes))};\n"
-        f"const COMPS = {json.dumps(comps, ensure_ascii=False)};\n"
+        f"<script>const COMPS = {json.dumps(comps, ensure_ascii=False)};\n"
         f"const VERSAO = '{versao}';\nconst CONT_NOME = {json.dumps(CONTINENTE, ensure_ascii=False)};\n{ESCOLHA}</script>"
         f"<script>{SELECAO}{JS}</script>"
         "</body></html>"

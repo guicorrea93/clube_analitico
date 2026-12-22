@@ -800,3 +800,20 @@ Pedido do Guilherme: no lugar do mapa plano, um globo que gira, colorido por con
 - Conferido: fotos no computador e no celular (entrada, girar, Europa, clique, Brasil com estados, Oceania, CONCACAF, botão no Paulista), 0 erro de JS; testar_telas 292 telas, 0 erro.
 - **Ajuste (22/12, pedido do Guilherme):** bandeira dentro do contorno só em país grande na tela (raio ≥ 26 px); país pequeno fica com a cor do continente, um ponto e uma etiqueta com bandeirinha e nome ao lado. As etiquetas não se encostam: entram primeiro o país aberto e os maiores, as outras aparecem com o zoom; país do continente apagado fica só com o ponto. Etiqueta e ponto são clicáveis.
 - **Ajuste 2 (22/12, pedido do Guilherme): por níveis e etiqueta em todos.** Nenhum país com bandeira dentro do contorno: todo país com campeonato fica na cor do continente, com ponto e etiqueta (bandeirinha + nome). No globo inteiro só aparecem as etiquetas dos continentes ("Europa · 23 países"); clicar em qualquer lugar de um continente abre o continente (o mouse acende o continente todo). No continente aparecem as etiquetas dos países dele; clicar abre o país; país de outro continente abre aquele continente. No Brasil, os estados. Ponto sem etiqueta fica por baixo das etiquetas.
+
+## Agente 1 (22/12/2026): painel mais rápido (gerador e site)
+
+Pedido do Guilherme: o painel estava lento e cada campeonato novo refazia tudo. Medido antes de mexer.
+
+**Gerador (`gerar_dashboard_v2.py`): de ~3 min para ~16 s (tudo) e ~8 s (nada mudou); saída idêntica byte a byte.**
+- `abrir()` gastava 111 s dos 184: as cópias de jogos e gols varriam os 1,3 milhão de jogos em cada competição. Agora partem das edições da competição (CROSS JOIN, usa os índices); ORDER BY mantém a ordem antiga (ela desempata curiosidades, ex.: a maior goleada entre dois 8 a 1).
+- Cache por competição em `data/cache/painel/` (fora do git): só recalcula a competição cuja impressão digital mudou (linhas dela no banco, clubes e nomes de época, competições do mesmo país, configuração, código do gerador). Testado numa cópia do banco: placar em Tonga muda só tga-1; nome de clube inglês muda só eng-1. `--sem-cache` recalcula tudo.
+- As competições rodam em paralelo (até 8 processos).
+- Cor tirada do escudo guardada em `data/cache/cores_escudos.json` (abrir os 4 mil escudos levava 11 s).
+- Só regrava `painel/dados/<slug>.js` que mudou; a ordem do dicionário "ep" ficou fixa (aut-1 e esp-1 mudavam à toa a cada geração).
+
+**Site: menos coisa para baixar e cache no navegador.**
+- `index.html` de 543 para 222 KB (48 KB comprimido): cores e escudos saem dele e vão em cada `dados/<slug>.js`, só dos clubes daquela competição (ESC, COR).
+- Escudos e bandeiras com a versão no endereço (`?v=` do arquivo) e `painel/_headers`: escudos, bandeiras, dados, mapa e d3 guardados por um ano no navegador (antes `max-age=0`: a cada visita conferia as ~160 imagens uma a uma).
+- `<img>` com `loading="lazy"`: aba escondida não baixa escudo.
+- Conferido: testar_telas completo 2.128 telas, 0 erro; globo sem erro; fotos com escudos e cores.

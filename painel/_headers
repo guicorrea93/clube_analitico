@@ -1,0 +1,13 @@
+# Cloudflare Pages: o navegador guarda por um ano o que o painel sempre pede com a versão no endereço (?v=):
+# escudos e bandeiras (?v= do próprio arquivo), dados das competições, mapa e d3 (?v= da VERSAO). Mudou o arquivo,
+# muda o endereço. O index.html fica como está (o navegador confere a cada visita). Escrito à mão (gerar_dashboard_v2.py).
+/escudos/*
+  Cache-Control: public, max-age=31536000, immutable
+/bandeiras/*
+  Cache-Control: public, max-age=31536000, immutable
+/dados/*
+  Cache-Control: public, max-age=31536000, immutable
+/mapa.js
+  Cache-Control: public, max-age=31536000, immutable
+/d3-geo.js
+  Cache-Control: public, max-age=31536000, immutable
