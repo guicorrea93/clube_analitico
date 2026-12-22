@@ -1,0 +1,445 @@
+{
+ "jogos_registrados": "48",
+ "jogos_com_resultado": "48",
+ "gols": "112",
+ "completude": "78.04",
+ "artilheiro": "Ariel (Genus) 11 gols",
+ "observacoes": "Gazin Porto Velho campeão e Guaporé vice-campeão. União Cacoalense desistiu de disputar a competição e foi rebaixado. VEC também foi rebaixado",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-01",
+   "mandante": "Rolim de Moura",
+   "placar": "2-0",
+   "visitante": "VEC",
+   "code": "89E8B0D50E40C4AF39362FE6B40955BC",
+   "nota": "[Kellyson 83 (contra), Andrey 88]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-01",
+   "mandante": "Gazin Porto Velho",
+   "placar": "3-1",
+   "visitante": "Barcelona",
+   "code": "22B0C171DECB0197D48FDBF38A4131CE",
+   "nota": "[Erik Robert 02, Edrean 61, Gabriel Conceição 88 | Bletson 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-02",
+   "mandante": "Ji-Paraná",
+   "placar": "1-3",
+   "visitante": "Guaporé",
+   "code": "F7C5861DA0EF9A26DDED81C46AD5C29C",
+   "nota": "[Jhonatan 86 | Lucas Vinícius 14, Lukinhas (2) 40, 67]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-08",
+   "mandante": "Barcelona",
+   "placar": "0-1",
+   "visitante": "Ji-Paraná",
+   "code": "2A2B33DD49DF00F1BBD7B9FA6BC23FA4",
+   "nota": "[Cristiano Tyla 73]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Guaporé",
+   "placar": "0-0",
+   "visitante": "Genus",
+   "code": "C349BF60CBF972027CBE38967FD3A98B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "VEC",
+   "placar": "1-2",
+   "visitante": "Gazin Porto Velho",
+   "code": "B462F8A3650395557A1E2E888AFE3C7C",
+   "nota": "[Giovany Botia 11 | Erivan 44, Anderson Silva 45+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-12",
+   "mandante": "Genus",
+   "placar": "5-0",
+   "visitante": "VEC",
+   "code": "646BAB806F471C78F1C13C1AE1742B4B",
+   "nota": "[Ariel (2) 13, 49, Japa 24, Marcinho 32, Adrian 56]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-12",
+   "mandante": "Ji-Paraná",
+   "placar": "1-1",
+   "visitante": "Rolim de Moura",
+   "code": "26A7A85CB1C6651BCADE21AC5E2E0E48",
+   "nota": "[Nathanael 58 | Luiz Boone 29]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "Genus",
+   "placar": "2-0",
+   "visitante": "Gazin Porto Velho",
+   "code": "1DABED88271B28F8CD8C7D3103F9F700",
+   "nota": "[Ariel 06, Maurício 90+2 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-16",
+   "mandante": "VEC",
+   "placar": "0-3",
+   "visitante": "Ji-Paraná",
+   "code": "8F862A549596AD66D52B2DB28664AFCE",
+   "nota": "[Jhonatan 02, Vagno 29, Nuno 90+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-16",
+   "mandante": "Rolim de Moura",
+   "placar": "0-1",
+   "visitante": "Barcelona",
+   "code": "EAC1AC2AB56FA8B9060346C81D350C6B",
+   "nota": "[Abdio 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-19",
+   "mandante": "Guaporé",
+   "placar": "0-1",
+   "visitante": "Rolim de Moura",
+   "code": "98FB423475A93547174B6CF78CBA16E9",
+   "nota": "[Cesinha 42]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-19",
+   "mandante": "Ji-Paraná",
+   "placar": "1-1",
+   "visitante": "Genus",
+   "code": "726653FDCDEC2D7FFF2E5AE5414B1911",
+   "nota": "[Edinho 37 | Ariel 73]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-22",
+   "mandante": "Gazin Porto Velho",
+   "placar": "2-0",
+   "visitante": "Rolim de Moura",
+   "code": "1E58B8AEE8D93C21DB94FA2F46040605",
+   "nota": "[Erivan (2) 83, 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-23",
+   "mandante": "Guaporé",
+   "placar": "2-0",
+   "visitante": "VEC",
+   "code": "22A575C376B772B15E74BA6C444EB3F4",
+   "nota": "[Maurício (2) 87, 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-23",
+   "mandante": "Genus",
+   "placar": "0-1",
+   "visitante": "Barcelona",
+   "code": "50160CA08D5E5398FD6D96E2940FD5CF",
+   "nota": "[Everton 23]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-25",
+   "mandante": "Gazin Porto Velho",
+   "placar": "2-0",
+   "visitante": "Ji-Paraná",
+   "code": "D27D1BC938EB42F245CB127469A2314C",
+   "nota": "[Raphael Luz 19, Edrean 30]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-26",
+   "mandante": "Rolim de Moura",
+   "placar": "1-1",
+   "visitante": "Genus",
+   "code": "C269537CA0B23DE88C77791D9F354D14",
+   "nota": "[Tiago Marques 56 | Ariel 77]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-02",
+   "mandante": "VEC",
+   "placar": "0-3",
+   "visitante": "Rolim de Moura",
+   "code": "FA7F495CEEB61B178A25A590A7E45769",
+   "nota": "[Cesinha 16, Alex 85, Luiz Boone 90+7]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-02",
+   "mandante": "Guaporé",
+   "placar": "1-0",
+   "visitante": "Ji-Paraná",
+   "code": "B8685FDE8579745E121417C437F18454",
+   "nota": "[Thiago 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-05",
+   "mandante": "Gazin Porto Velho",
+   "placar": "2-1",
+   "visitante": "Guaporé",
+   "code": "20E52E3502FCED86A4DFA5263513837D",
+   "nota": "[Erivan 81, Anderson Silva 90+5 | Edson Lulinha 27]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-06",
+   "mandante": "Barcelona",
+   "placar": "7-0",
+   "visitante": "VEC",
+   "code": "399C51307F6E09BEA7F30C8107026AD6",
+   "nota": "[Cleiton 42, Abdio (3) 43, 48, 51, Lucão (2) 54, 79, Castedo 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-08",
+   "mandante": "Genus",
+   "placar": "1-3",
+   "visitante": "Guaporé",
+   "code": "A6206C4ACA6FB45CACFB5CA8B3D111FE",
+   "nota": "[Ariel 05 | Vinicius Almeida (2) 38, 57, Lulinha 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-09",
+   "mandante": "Gazin Porto Velho",
+   "placar": "3-0",
+   "visitante": "VEC",
+   "code": "86F3AD2BCFCCE9D2CB2D06E151245751",
+   "nota": "[Erik Robert 03, Bruno Ernandes 26, Will 65]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-12",
+   "mandante": "VEC",
+   "placar": "0-3",
+   "visitante": "Genus",
+   "code": "33AA5199A6977E62EE2C7CDC0A154D73",
+   "nota": "[Ariel 54, Kayky 71]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-12",
+   "mandante": "Rolim de Moura",
+   "placar": "1-2",
+   "visitante": "Ji-Paraná",
+   "code": "61006DFC1C08F899BA3150EDCEC132B5",
+   "nota": "[Felipe Negão 03 | Marcos Goiano 38, Bruno Henrique 64]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-12",
+   "mandante": "Barcelona",
+   "placar": "0-1",
+   "visitante": "Guaporé",
+   "code": "8ED134A126D771782E60DD6C346EACDF",
+   "nota": "[Vinicius Almeida 40]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-15",
+   "mandante": "Barcelona",
+   "placar": "1-0",
+   "visitante": "Rolim de Moura",
+   "code": "4FA57AFDA33C417BE7753D9BA7860443",
+   "nota": "[Pelezin 09]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-16",
+   "mandante": "Ji-Paraná",
+   "placar": "2-0",
+   "visitante": "VEC",
+   "code": "65768478666BDBCAEC1DAF8BCEF7B524",
+   "nota": "[Witalo 77, Breno 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-16",
+   "mandante": "Gazin Porto Velho",
+   "placar": "2-1",
+   "visitante": "Genus",
+   "code": "D85998BD114FDCAE1A3A3E01AE2B9871",
+   "nota": "[Will 36, Luan Viana 74 | Ariel 40]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-19",
+   "mandante": "Barcelona",
+   "placar": "1-2",
+   "visitante": "Gazin Porto Velho",
+   "code": "FBCC2A476B9B939C0DE3D7C719936CDD",
+   "nota": "[Tevez 66 | Bruno 51 (contra), Edrean 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-22",
+   "mandante": "Genus",
+   "placar": "0-1",
+   "visitante": "Ji-Paraná",
+   "code": "253505494261921378843049F8148D8E",
+   "nota": "[Léo Mineiro 17]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-22",
+   "mandante": "Rolim de Moura",
+   "placar": "2-2",
+   "visitante": "Guaporé",
+   "code": "4E37B658CD72E73F679A73F0D1DC9169",
+   "nota": "[Andrey 24, Cesar Julio 71 | Bacabal 85, Erik 90+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-23",
+   "mandante": "VEC",
+   "placar": "0-3",
+   "visitante": "Barcelona",
+   "code": "8374CBB5F2785123B917B31D0937692F",
+   "nota": "[Tevez (2) 47, 51, Cirilo 65]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-26",
+   "mandante": "Guaporé",
+   "placar": "0-1",
+   "visitante": "Gazin Porto Velho",
+   "code": "486113F8B28766C86E83F511DA3D5CC3",
+   "nota": "[Erivan 51]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-26",
+   "mandante": "Ji-Paraná",
+   "placar": "2-0",
+   "visitante": "Barcelona",
+   "code": "54AEE23653123CC88CB46BC99AE0F3C9",
+   "nota": "[Léo Mineiro 03, Breno 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-29",
+   "mandante": "Barcelona",
+   "placar": "0-0",
+   "visitante": "Genus",
+   "code": "A1263BEE271EE971AA83C52DEC4511A3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-30",
+   "mandante": "VEC",
+   "placar": "3-3",
+   "visitante": "Guaporé",
+   "code": "4F7EDB892092AE1F4A14F908F1002B39",
+   "nota": "[Scooby 20, Tuquinha 72, Diogo Arthur 75 | Vinicius Almeida 27, Mano (2) 67, 90+6]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-30",
+   "mandante": "Rolim de Moura",
+   "placar": "0-1",
+   "visitante": "Gazin Porto Velho",
+   "code": "EEC5B32EA9BD8B3DC134C66A7279368C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-04-02",
+   "mandante": "Genus",
+   "placar": "4-1",
+   "visitante": "Rolim de Moura",
+   "code": "F6BF2F4C415D9AB50D0F2E9315F05C28",
+   "nota": "[Ariel (3) 26, 89, 90+1, Cabelo 79 | Cesinha 03]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-04-02",
+   "mandante": "Ji-Paraná",
+   "placar": "0-0",
+   "visitante": "Gazin Porto Velho",
+   "code": "950DB2E1F8FC9FE7A71971E259A20AA3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-04-02",
+   "mandante": "Guaporé",
+   "placar": "3-0",
+   "visitante": "Barcelona",
+   "code": "C818B4C9B9AA1363A4B9D074224CDFE8",
+   "nota": "[Mano 14, Tico 21, Damião 90+1]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-04-05",
+   "mandante": "Barcelona",
+   "placar": "1-1",
+   "visitante": "Gazin Porto Velho",
+   "code": "13564D73AD84D8C47F7E3DFB17433762",
+   "nota": "[Cleiton Grefe 17 | Emerson Bacas 90+1]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-04-06",
+   "mandante": "Ji-Paraná",
+   "placar": "0-0",
+   "visitante": "Guaporé",
+   "code": "2F66F2A7249E331BFC5A23ABE1B2E2BC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-04-09",
+   "mandante": "Gazin Porto Velho",
+   "placar": "1-0",
+   "visitante": "Barcelona",
+   "code": "82A09E92D1493D7C3D737901465CE3A2",
+   "nota": "[Erivan 33]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-04-10",
+   "mandante": "Guaporé",
+   "placar": "2-1",
+   "visitante": "Ji-Paraná",
+   "code": "9B426EC977BE54167B248D7FD0A0B2B0",
+   "nota": "[Mano 21, Thiago 68 | Rafael Tanque 83]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2025-04-13",
+   "mandante": "Guaporé",
+   "placar": "1-2",
+   "visitante": "Gazin Porto Velho",
+   "code": "ECC17D5CD588BAF0225B0BEFE8656175",
+   "nota": "[Lulinha 56 | Luan Viana (2) 32, 73]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2025-04-16",
+   "mandante": "Gazin Porto Velho",
+   "placar": "0-1",
+   "visitante": "Guaporé",
+   "code": "0F31F76358CEEC6E15F8E32D369046B9",
+   "nota": "[Pen 4-2] [Nathan 90+1]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=83726F68FA7ED1DD790BF82B59545622&lang=pt-br",
+ "campeao": "Gazin Porto Velho",
+ "vice": "Guaporé"
+}

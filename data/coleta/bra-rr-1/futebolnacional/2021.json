@@ -1,0 +1,220 @@
+{
+ "jogos_registrados": "23",
+ "jogos_com_resultado": "23",
+ "gols": "75",
+ "completude": "79.01",
+ "artilheiro": "Edinho Canutama (GAS), Max (Náutico) 6 gols",
+ "observacoes": "Súmulas e Regulamento foram conseguidos por Artur Mendes junto a FRF",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "2021-05-01",
+   "mandante": "São Raimundo",
+   "placar": "10-0",
+   "visitante": "Rio Negro",
+   "code": "E6934FE10261D153969171B3CF2C49A5",
+   "nota": "[Tavinho (2) 10, 37f, Nilsão (2) 41, 75, Eric 45+3, Carlinhos (2) 60, 82, Stanley 65, Juninho 69, Rian 78]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2021-05-01",
+   "mandante": "GAS",
+   "placar": "1-2",
+   "visitante": "Náutico",
+   "code": "6E16BDB6A40133DA243144EDD51FBD53",
+   "nota": "[Edinho Canutama 47c | Victor 40, Max 90+7]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2021-05-04",
+   "mandante": "Rio Negro",
+   "placar": "1-2",
+   "visitante": "GAS",
+   "code": "C6CCC81B1FF293199DAB3361617696DB",
+   "nota": "[Ricardo Loiola 90+1 | Edinho Canutama (2) 03p, 60]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2021-05-04",
+   "mandante": "Náutico",
+   "placar": "3-2",
+   "visitante": "Roraima",
+   "code": "F9FB3E0577B32CB789ABAB6D6C226914",
+   "nota": "[Wesley (2) 09, 21p, Adalton 55 | Anderson Berrio 24c, André Marques 90+3f]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2021-05-06",
+   "mandante": "Náutico",
+   "placar": "1-1",
+   "visitante": "São Raimundo",
+   "code": "C09464EB3F9E6483A736A5ADE7646F5F",
+   "nota": "[Max 72f | Juninho 40c]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2021-05-06",
+   "mandante": "GAS",
+   "placar": "1-2",
+   "visitante": "Roraima",
+   "code": "56F00D7AFA6FB2B78D56FF99F7A4AE26",
+   "nota": "[Lídio 38 | Lídio 58 (contra), Francisco Araya 90+5p]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2021-05-08",
+   "mandante": "Roraima",
+   "placar": "0-3",
+   "visitante": "São Raimundo",
+   "code": "F068E1757993473E99DDDFE6B319DF38",
+   "nota": "[Eric 10, Selson 19, Romário 81]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2021-05-08",
+   "mandante": "Rio Negro",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "code": "C94EC5BD96ADDBF35C20F8A8D9758E5F",
+   "nota": "[Benfica 30]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2021-05-11",
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "Rio Negro",
+   "code": "C01973E46BB2AD1BCE4E45C42A0E3C99",
+   "nota": "[Paulo Ferreira 23]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2021-05-11",
+   "mandante": "São Raimundo",
+   "placar": "1-0",
+   "visitante": "GAS",
+   "code": "BA6621F96BF826183363CCA05BFA575A",
+   "nota": "[Tavinho 45p]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "2021-05-13",
+   "mandante": "São Raimundo",
+   "placar": "2-2",
+   "visitante": "Náutico",
+   "code": "6D35639D812AD4573E1EB3E9760D37C4",
+   "nota": "[Pen 6-7] [Eric 13p, Fininho 23 | Wesley 50, Max 90+5] [Náutico conquistou o 1º Turno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2021-05-15",
+   "mandante": "Náutico",
+   "placar": "0-2",
+   "visitante": "GAS",
+   "code": "2536400E8151C6FE0DA3C282849B8BDF",
+   "nota": "[Binho 84, Edinho Canutama 90+5]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2021-05-15",
+   "mandante": "Rio Negro",
+   "placar": "1-3",
+   "visitante": "São Raimundo",
+   "code": "E0E239F8C7EB427DE3E6DB6C03765322",
+   "nota": "[Hugo Carioca 40 | Eric (2) 28p, 41p, Selson 51]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2021-05-18",
+   "mandante": "Roraima",
+   "placar": "2-1",
+   "visitante": "Náutico",
+   "code": "7DBCFACD4315BFE8F5A8E58A3F6D2F62",
+   "nota": "[Anderson Berrio 10L, Tayuri 22 | Vitinho 82]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2021-05-18",
+   "mandante": "GAS",
+   "placar": "2-0",
+   "visitante": "Rio Negro",
+   "code": "B03D7B10D014268DEAE916B21F0F4BB1",
+   "nota": "[Edinho Canutama 24, Fred 73]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2021-05-20",
+   "mandante": "GAS",
+   "placar": "1-0",
+   "visitante": "São Raimundo",
+   "code": "DB75D91D7707CAA2C3C396583DC25AB1",
+   "nota": "[Edinho Canutama 46]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2021-05-20",
+   "mandante": "Rio Negro",
+   "placar": "1-6",
+   "visitante": "Roraima",
+   "code": "3849737DF1F1FDD3467142D43DA1F1E3",
+   "nota": "[Ruan Rosa 14 | Roberto Sanchez 26, Carlinhos (2) 52, 74, Eric Cena 65, Marcelo 80, Juan Carlos 87]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2021-05-22",
+   "mandante": "São Raimundo",
+   "placar": "3-2",
+   "visitante": "Náutico",
+   "code": "1960D73AD35A659FBDB5E36B58C70D27",
+   "nota": "[Elicley 02, Leandrinho 57, Tavinho 73 | Max 60, Rogério 90+3]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2021-05-22",
+   "mandante": "Roraima",
+   "placar": "2-1",
+   "visitante": "GAS",
+   "code": "0DAB1CF2EB05F4BBA643823C5514696C",
+   "nota": "[Marcelo 80, Carlinhos 83 | Fred 46]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2021-05-25",
+   "mandante": "Náutico",
+   "placar": "4-1",
+   "visitante": "Rio Negro",
+   "code": "CEE3E3FF5EC72B8AD2EE5C155AB05D8D",
+   "nota": "[Max (2) 15, 30f, Michael (2) 74, 84 | Everton 21]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2021-05-25",
+   "mandante": "São Raimundo",
+   "placar": "3-0",
+   "visitante": "Roraima",
+   "code": "520F2CF8D1EC175BF8085E7980F21CB1",
+   "nota": "[Fininho 15, Elicley 38, Juninho 47]"
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2021-06-01",
+   "mandante": "GAS",
+   "placar": "0-1",
+   "visitante": "São Raimundo",
+   "code": "6CEF640665CC26F810D5CF9DFFCFDCCC",
+   "nota": "[Rian 90+7] [São Raimundo conquistou o 2º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "2021-06-03",
+   "mandante": "Náutico",
+   "placar": "1-2",
+   "visitante": "São Raimundo",
+   "code": "F85254623B496B0D2E39572BEC89BE6A",
+   "nota": "[Richard 66 | Tavinho 60, Léo 79 (contra)] [São Raimundo campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=CF0AEAD87DC4CE10B45C31A22984657E&lang=pt-br",
+ "campeao": "São Raimundo",
+ "vice": "Náutico"
+}

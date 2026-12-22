@@ -1,0 +1,391 @@
+{
+ "jogos_registrados": "42",
+ "jogos_com_resultado": "42",
+ "gols": "217",
+ "completude": "59.48",
+ "artilheiro": "Luiz Henrique (Atlético Roraima) 15 gols",
+ "observacoes": "As oito equipes se enfrentam em dois turnos. No primeiro, todos jogam contra todos. No segundo, os times se dividem em dois grupos, onde enfrentam dentro das chaves. Os campeões de cada grupo decidem uma vaga na final, para enfrentar o campeão do turno na grande final",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "2005-02-19",
+   "mandante": "Baré",
+   "placar": "4-0",
+   "visitante": "Náutico",
+   "code": "2A5E7F273D40E7DF135566FDB67D36A7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-02-19",
+   "mandante": "São Raimundo",
+   "placar": "6-2",
+   "visitante": "Progresso",
+   "code": "0D49704AEC3AD539FF2D71BE65CABD18",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-02-20",
+   "mandante": "Rio Negro",
+   "placar": "1-3",
+   "visitante": "River",
+   "code": "F7547A3EB89E3701DAD49C32D791E2E7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-02-20",
+   "mandante": "Roraima",
+   "placar": "9-0",
+   "visitante": "GAS",
+   "code": "D9A447DD2074D8A87F295066DF9B4FEC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-02-23",
+   "mandante": "Náutico",
+   "placar": "0-3",
+   "visitante": "São Raimundo",
+   "code": "3ACF0B71B02ADF360559829C13187965",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-02-23",
+   "mandante": "Baré",
+   "placar": "4-0",
+   "visitante": "Progresso",
+   "code": "4CBF0B1A8F718DC56417936CE2FBD386",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-02-26",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "GAS",
+   "code": "A7C370E51BB2BFD152A86EDA016504D6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-02-26",
+   "mandante": "Rio Negro",
+   "placar": "0-7",
+   "visitante": "Roraima",
+   "code": "3AEE3BBCE8454A810700536336ED46FD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-03-05",
+   "mandante": "Baré",
+   "placar": "1-2",
+   "visitante": "São Raimundo",
+   "code": "AFF98F462D05D26C380E3141625AB243",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-03-05",
+   "mandante": "Progresso",
+   "placar": "4-4",
+   "visitante": "Náutico",
+   "code": "1AECED5370B496B34525E51165AE809F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-03-12",
+   "mandante": "Rio Negro",
+   "placar": "3-1",
+   "visitante": "GAS",
+   "code": "733139CA2D550D8E7F40BCC889239B95",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-03-12",
+   "mandante": "Roraima",
+   "placar": "2-0",
+   "visitante": "River",
+   "code": "18265AB7279E2D41EFB4DE6FA36D91FC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-03-16",
+   "mandante": "São Raimundo",
+   "placar": "6-1",
+   "visitante": "GAS",
+   "code": "211AE88D7CC32BD45E2F79DCA7BC1CDD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-03-16",
+   "mandante": "Baré",
+   "placar": "3-3",
+   "visitante": "Rio Negro",
+   "code": "91AAB24B132D6DE7C3D1FAC8F0A2702B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-03-19",
+   "mandante": "Roraima",
+   "placar": "6-1",
+   "visitante": "Progresso",
+   "code": "02817BE972708152B53785D5B9E1E682",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-03-19",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "code": "30D8B39E628385E50CDC9AFF9FA70C02",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-02",
+   "mandante": "São Raimundo",
+   "placar": "5-0",
+   "visitante": "Rio Negro",
+   "code": "7A7A5C13DF7ACEE8A31052FA03A05533",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-02",
+   "mandante": "GAS",
+   "placar": "4-6",
+   "visitante": "Progresso",
+   "code": "9345D4A1101AF8D80EEEBC63FA887402",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-09",
+   "mandante": "Náutico",
+   "placar": "0-5",
+   "visitante": "Roraima",
+   "code": "119E37A86B0339B3910EC690AC8A8037",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-09",
+   "mandante": "Baré",
+   "placar": "3-2",
+   "visitante": "River",
+   "code": "E7F775851CEDE1951E94AAB69708F926",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-16",
+   "mandante": "Rio Negro",
+   "placar": "1-0",
+   "visitante": "Progresso",
+   "code": "42A33AE7088600C022AD7EDE41C82084",
+   "nota": "[Joabe 01]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-16",
+   "mandante": "Roraima",
+   "placar": "0-2",
+   "visitante": "São Raimundo",
+   "code": "C104597D65C6CD9E8DB47644F4CE2C0A",
+   "nota": "[Garrincha (2) 08, 73]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-20",
+   "mandante": "GAS",
+   "placar": "1-3",
+   "visitante": "Náutico",
+   "code": "B696866D99611C87E1F14411B129D3EC",
+   "nota": "[Mário 67 | Ronny (2) 09, 54, Talis 86]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-20",
+   "mandante": "River",
+   "placar": "1-2",
+   "visitante": "Progresso",
+   "code": "8B23E702EAF1F3B7F1E41EBE54570832",
+   "nota": "[Romarinho 12 | Reginaldo 39p, Adalberto 86]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-23",
+   "mandante": "Baré",
+   "placar": "9-2",
+   "visitante": "GAS",
+   "code": "B64803F208A005EC2E361361CC42CB5D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-23",
+   "mandante": "River",
+   "placar": "0-0",
+   "visitante": "São Raimundo",
+   "code": "A1FF0DF58BC91FBF34E8EE4A60FA5BE2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-30",
+   "mandante": "Baré",
+   "placar": "2-1",
+   "visitante": "Roraima",
+   "code": "6AE6441DBAB9DB1DE47E4DA94DD09982",
+   "nota": "[Marcos Cruz 38, Betinho 65 | Wagner]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2005-04-30",
+   "mandante": "Rio Negro",
+   "placar": "3-6",
+   "visitante": "Náutico",
+   "code": "C026FEDF47D6A3F156CA5D2A136597CA",
+   "nota": "[Serginho (2) 07, 72, Valdo 69 | Cleyber (2) 19, 49, Chiquinho (3) 36, 42, 44, Pinduka 84]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-05-07",
+   "mandante": "Roraima",
+   "placar": "3-0",
+   "visitante": "Rio Negro",
+   "code": "C722C352D7A18A42BD69C9CB0450CA7A",
+   "nota": "[Luiz Henrique 37, Ney Júnior 42, Márcio 80]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-05-07",
+   "mandante": "River",
+   "placar": "3-1",
+   "visitante": "GAS",
+   "code": "4C7F3C0442BE9B4193448CEE953F3758",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-05-14",
+   "mandante": "São Raimundo",
+   "placar": "3-3",
+   "visitante": "Progresso",
+   "code": "8AD9D05FF927520F12D33E7CFD1A210A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-05-14",
+   "mandante": "Náutico",
+   "placar": "2-7",
+   "visitante": "Baré",
+   "code": "7C439AC80CC5104F6C312DAEAAFA1993",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-05-21",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Rio Negro",
+   "code": "5E1448ED4C1014ECD0654FD6862CC004",
+   "nota": "[Thiago | Aluízio]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-05-21",
+   "mandante": "Roraima",
+   "placar": "10-0",
+   "visitante": "GAS",
+   "code": "CC2C4A9DC93DDA552B79037AE5D17733",
+   "nota": "[Márcio Baiano (2) 20, 52, Júnior César (2) 31, 41, Evandro Gaúcho (2) 36, 47, Cione (3) 60, 62, 77, Furtado 71]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-05-28",
+   "mandante": "São Raimundo",
+   "placar": "9-2",
+   "visitante": "Náutico",
+   "code": "BB3362657B1C81BEAC109030E0F7EA4F",
+   "nota": "[Garrincha (2) 01, 37, Cacau (2) 16, 23, Ronei (2) 34, 71, Filho 52, Tomáz (2) 74, 77 | Pinduka 44, Cicareli 86]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-05-28",
+   "mandante": "Baré",
+   "placar": "6-0",
+   "visitante": "Progresso",
+   "code": "D944FDFA7321D9EBAFA2F078E7500D29",
+   "nota": "[Marcos Cruz (2) 12, 70, Nailson (3) 23, 31, 41, Macalé 87]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-06-04",
+   "mandante": "Rio Negro",
+   "placar": "6-1",
+   "visitante": "GAS",
+   "code": "BD446D0AB3F6449774EC790F34A7371E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-06-04",
+   "mandante": "River",
+   "placar": "1-2",
+   "visitante": "Roraima",
+   "code": "5B5B01EE639D13A6580606F7F70A4E70",
+   "nota": "[Josué 79 | Furtado 34, Evandro Gaúcho 67]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-06-11",
+   "mandante": "Progresso",
+   "placar": "3-1",
+   "visitante": "Náutico",
+   "code": "82BF60D6BE8534A6230EAD02C7CC792B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2005-06-11",
+   "mandante": "Baré",
+   "placar": "2-2",
+   "visitante": "São Raimundo",
+   "code": "8BE1FDC944CE5E121E5DF8496FC5971F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2005-06-18",
+   "mandante": "Roraima",
+   "placar": "3-3",
+   "visitante": "Baré",
+   "code": "7DB2EADEACDC3A342774AE77A4787B1D",
+   "nota": "[Pro 1-1] [Pen 3-1] [Roraima campeão do 2º turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "2005-06-25",
+   "mandante": "Roraima",
+   "placar": "1-1",
+   "visitante": "São Raimundo",
+   "code": "015B3B9E8FE5E09F8DCA5CBE1AFFCF27",
+   "nota": "[Pro 0-0] [Pen 4-5] [São Raimundo sagrou-se campeão roraimense]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=18DF25A5A7C1135A8273B23C092AFA8A&lang=pt-br",
+ "campeao": "São Raimundo",
+ "vice": "Roraima"
+}

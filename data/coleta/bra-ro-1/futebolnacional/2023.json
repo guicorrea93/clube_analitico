@@ -1,0 +1,337 @@
+{
+ "jogos_registrados": "36",
+ "jogos_com_resultado": "36",
+ "gols": "68",
+ "completude": "86.56",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-25",
+   "mandante": "Rondoniense",
+   "placar": "0-2",
+   "visitante": "União Cacoalense",
+   "code": "6211A88AE3E0B303D3CA8D71CC962D04",
+   "nota": "[Rodrigo Maciel 06, Yuri 44]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-25",
+   "mandante": "Vilhenense",
+   "placar": "2-2",
+   "visitante": "Porto Velho",
+   "code": "F4E9623725202FF4E9361FE601CFDF0F",
+   "nota": "[Gabriel (2) 20, 27 | Maciel Cabelo 53, Emerson Bacas 90+5p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-26",
+   "mandante": "Ji-Paraná",
+   "placar": "3-0",
+   "visitante": "Genus",
+   "code": "28B2FCCFC7476732663CD4A33B0EA494",
+   "nota": "[Sávio 06c, Manjuba 10, Everton 74 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-02-26",
+   "mandante": "Real Ariquemes",
+   "placar": "1-0",
+   "visitante": "Guaporé",
+   "code": "EF5877C84908926DC9A3A2D4DC6C40FF",
+   "nota": "[André 38]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-04",
+   "mandante": "Porto Velho",
+   "placar": "3-0",
+   "visitante": "Rondoniense",
+   "code": "606AC6552E2EC15D3B3E304EED0155CF",
+   "nota": "[Pablo 60, Cabigol 64, Felipe Xavão 87p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-04",
+   "mandante": "União Cacoalense",
+   "placar": "3-0",
+   "visitante": "Vilhenense",
+   "code": "ADE92BDB0233E8F1CCD3579B21C96A05",
+   "nota": "[França 02, Ronaldo 09, Gabriel Pedra 54]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-05",
+   "mandante": "Genus",
+   "placar": "0-3",
+   "visitante": "Real Ariquemes",
+   "code": "59A80CE33BA4397A123CDB5525635CA6",
+   "nota": "[Izaías 12, Thiago 40, Léo Mineiro 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-05",
+   "mandante": "Guaporé",
+   "placar": "0-0",
+   "visitante": "Ji-Paraná",
+   "code": "0AE9E0CA6E0291D9310A14F5F7F9BC37",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-11",
+   "mandante": "Real Ariquemes",
+   "placar": "1-2",
+   "visitante": "Porto Velho",
+   "code": "E44E66D3DDB48438A6AB548A95A82598",
+   "nota": "[Yan 82 | Douglas 37, Rennã 90+6]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-11",
+   "mandante": "Vilhenense",
+   "placar": "1-0",
+   "visitante": "Guaporé",
+   "code": "9036403C40996A4D1DC3554BBC1551B7",
+   "nota": "[Leonardo 19]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-12",
+   "mandante": "Rondoniense",
+   "placar": "0-1",
+   "visitante": "Genus",
+   "code": "809B78680E1FB0660C7304DFF2BD499E",
+   "nota": "[Richard 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-12",
+   "mandante": "Ji-Paraná",
+   "placar": "3-0",
+   "visitante": "União Cacoalense",
+   "code": "42D9A6B5C24CEE9731113565682196FA",
+   "nota": "[Nildo 15, Vitinho 17, Manjuba 90+6]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-18",
+   "mandante": "Porto Velho",
+   "placar": "1-0",
+   "visitante": "Ji-Paraná",
+   "code": "70AE77941420AA9CF78573632AFD8CD9",
+   "nota": "[Rennã 02]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-18",
+   "mandante": "União Cacoalense",
+   "placar": "3-0",
+   "visitante": "Real Ariquemes",
+   "code": "2586E774C4C41D9FD5B7025ACB9E9EB0",
+   "nota": "[França 06, Lucão 45+9, Euller 51]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-18",
+   "mandante": "Vilhenense",
+   "placar": "0-0",
+   "visitante": "Genus",
+   "code": "2E5592231A3D3C9A917BC3B9F323F696",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-19",
+   "mandante": "Guaporé",
+   "placar": "1-0",
+   "visitante": "Rondoniense",
+   "code": "85424EC52337CC3DD5FE046FCB98213F",
+   "nota": "[Mael 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-25",
+   "mandante": "Genus",
+   "placar": "1-4",
+   "visitante": "Porto Velho",
+   "code": "FD9AFA627255AB19C042C805BCE65741",
+   "nota": "[Aldair 37p | William Amendoim 18, Watthimen (2) 35p, 75, Maurício Leal 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-25",
+   "mandante": "Real Ariquemes",
+   "placar": "0-0",
+   "visitante": "Vilhenense",
+   "code": "4EBA80CD492C74DA41001AA637CAF366",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-26",
+   "mandante": "Ji-Paraná",
+   "placar": "1-1",
+   "visitante": "Rondoniense",
+   "code": "61363816202AF3F89F334B344A6ACCFF",
+   "nota": "[Lucas Santos 88 | Tiago Amazonense 45+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-03-26",
+   "mandante": "Guaporé",
+   "placar": "0-1",
+   "visitante": "União Cacoalense",
+   "code": "98BD90C9BE51726B5B7E9ACA8DEEF913",
+   "nota": "[Paulinho 26]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-04-01",
+   "mandante": "Rondoniense",
+   "placar": "0-3",
+   "visitante": "Real Ariquemes",
+   "code": "164EB6BF2F49E62CFC36888A80E0B365",
+   "nota": "[Diego Rosa 30, Léo Mineiro 44p, Renato 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-04-01",
+   "mandante": "Porto Velho",
+   "placar": "1-0",
+   "visitante": "União Cacoalense",
+   "code": "3FC6D9F00CFAADE252B9AF3DB9FCD52A",
+   "nota": "[William Amendoim 02]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-04-02",
+   "mandante": "Genus",
+   "placar": "1-3",
+   "visitante": "Guaporé",
+   "code": "6DE135138D7F41BD7656641A698A3802",
+   "nota": "[Fábio 48 | Mael 05, Damião 29, Belo Vale 74]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-04-02",
+   "mandante": "Ji-Paraná",
+   "placar": "1-0",
+   "visitante": "Vilhenense",
+   "code": "FE765FFC0EEB76A50C65D7022611A2DC",
+   "nota": "[Nildo 40]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-04-08",
+   "mandante": "Guaporé",
+   "placar": "1-0",
+   "visitante": "Porto Velho",
+   "code": "70A2FC9B8E0670CF03C94FC6DF6D5D58",
+   "nota": "[Jean 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-04-08",
+   "mandante": "Real Ariquemes",
+   "placar": "2-0",
+   "visitante": "Ji-Paraná",
+   "code": "1E6FAA8EE935199FD5C43EA971F0EB05",
+   "nota": "[Léo Mineiro 24, Renatinho 44]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-04-08",
+   "mandante": "Vilhenense",
+   "placar": "1-0",
+   "visitante": "Rondoniense",
+   "code": "5F2D78DBD36DF8BED20FDFC6D8088B28",
+   "nota": "[Leonardo 07]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2023-04-08",
+   "mandante": "União Cacoalense",
+   "placar": "2-1",
+   "visitante": "Genus",
+   "code": "11B4922F0DFC577C421D011BB9B4B148",
+   "nota": "[Rafael Fávero 32, Gabriel Pedra 77 | Victor Gustavo 67]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2023-04-16",
+   "mandante": "Ji-Paraná",
+   "placar": "2-1",
+   "visitante": "Porto Velho",
+   "code": "6360096B9ED518833E428213E87DA31F",
+   "nota": "[Luan Viana (2) 28, 49p | Rennã 82]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2023-04-16",
+   "mandante": "Real Ariquemes",
+   "placar": "0-0",
+   "visitante": "União Cacoalense",
+   "code": "25B69146D89908BB3BA72463CC606539",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2023-04-22",
+   "mandante": "Porto Velho",
+   "placar": "1-0",
+   "visitante": "Ji-Paraná",
+   "code": "3E54566DB8AC42B842665F82A747FA57",
+   "nota": "[Pen 2-3] [Maurício Leal 90+3]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2023-04-23",
+   "mandante": "União Cacoalense",
+   "placar": "0-2",
+   "visitante": "Real Ariquemes",
+   "code": "F7202DADE5036FBD25119712C76E3A9A",
+   "nota": "[Allysson 70, LÃ©o Mineiro 90+3] [Adiado do dia 22/04/2023 devido Ã s chuvas]"
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "2023-04-30",
+   "mandante": "Ji-Paraná",
+   "placar": "1-0",
+   "visitante": "Real Ariquemes",
+   "code": "B23E5CEC6F15FDECDCBC40029C3653A1",
+   "nota": "[Vitinho 79]"
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "2023-05-10",
+   "mandante": "Real Ariquemes",
+   "placar": "2-2",
+   "visitante": "Ji-Paraná",
+   "code": "41B6AF3CAAB92ABC5CB264EEC03AA186",
+   "nota": "[Kemerson 21 (contra), Lucas Lempê 90+1 | Kattê 07, Luan Viana 88]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2023-05-14",
+   "mandante": "Ji-Paraná",
+   "placar": "0-1",
+   "visitante": "Porto Velho",
+   "code": "F3FA471085A23321BF1961B3F333B529",
+   "nota": "[William Amendoim 14]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2023-05-20",
+   "mandante": "Porto Velho",
+   "placar": "0-0",
+   "visitante": "Ji-Paraná",
+   "code": "1F631960DEE03F13AE3C21C0EDE10D8E",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=6B6ADE471DD44B423402EFC5227D3F83&lang=pt-br",
+ "campeao": "Porto Velho",
+ "vice": "Ji-Paraná"
+}

@@ -1,0 +1,121 @@
+{
+ "jogos_registrados": "12",
+ "jogos_com_resultado": "6",
+ "gols": "29",
+ "completude": "61.44",
+ "artilheiro": null,
+ "observacoes": "Roraima campeão segundo pesquisa de Carlos Santos. Ainda encontrei fonte que informa que o campeão foi o Baré ou o Rio Branco Pesquisa: Guillermo Alexander Rivera, Gerson Rodrigues Fonte: Folha de Boa Vista",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1954-10-31",
+   "mandante": "Roraima",
+   "placar": "-",
+   "visitante": "Operário",
+   "code": "3066E41872D91DA4451DCE480D41051B",
+   "nota": "[Roraima venceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1954-11-07",
+   "mandante": "Baré",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "038399945EDEE5F45FB52B4C89D80CCB",
+   "nota": "[Jogo interrompido faltando 10 min para o término] [Jogo concluído em 24/11/1954]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1954-11-14",
+   "mandante": "Roraima",
+   "placar": "-",
+   "visitante": "Rio Branco",
+   "code": "432CF451CED56663F6B682B054B83465",
+   "nota": "[Roraima venceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1954-11-21",
+   "mandante": "Baré",
+   "placar": "3-1",
+   "visitante": "Operário",
+   "code": "E3C54068282EF0D2596E950BE5F5A198",
+   "nota": "[Chagas 10, Canhotinho 35, Pará 60 | Didico 80p]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1954-11-28",
+   "mandante": "Operário",
+   "placar": "0-6",
+   "visitante": "Rio Branco",
+   "code": "2295104905BFA57103DB3B9C99A59038",
+   "nota": "[Delegado (3), Carlos, Sá Barreto (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1954-12-05",
+   "mandante": "Baré",
+   "placar": "4-1",
+   "visitante": "Roraima",
+   "code": "2EA674CE8CF053ACD43C99F87EDF333A",
+   "nota": "[Canhotinho 01, Caveira (3) 27p, 59, 89p | Agenor 47]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1954-12-12",
+   "mandante": "Operário",
+   "placar": "2-5",
+   "visitante": "Roraima",
+   "code": "FCF89E76E84190AD8B592E0AB97ED6CD",
+   "nota": "[Ribeiro 30, Pompílio 85 | Agenor 01, Piranha 49, Aderaldo (2) 67, 88, Pagão 84]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1954-12-19",
+   "mandante": "Rio Branco",
+   "placar": "3-3",
+   "visitante": "Baré",
+   "code": "19407AB9EE894C82F52C3DC2DACAB878",
+   "nota": "[Carlos 10, Cavalinho 21, Dermário 43 | Fassanaro 1T, Caveira (2) 56, 71]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1954-12-26",
+   "mandante": "Rio Branco",
+   "placar": "-",
+   "visitante": "Roraima",
+   "code": "C7085220805A484FA9CEB5A3C0ABBCB7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1955-01-02",
+   "mandante": "Operário",
+   "placar": "-",
+   "visitante": "Baré",
+   "code": "2BFF9F28F8C91C5AF8A482687FEF9D02",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1955-01-09",
+   "mandante": "Rio Branco",
+   "placar": "-",
+   "visitante": "Operário",
+   "code": "924315BEF53BFDFDF253E671D77A4246",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1955-01-16",
+   "mandante": "Roraima",
+   "placar": "-",
+   "visitante": "Baré",
+   "code": "58A184B0CB272659B370A4281489974A",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=6DEDACF70446A03D0DB193F42703A638&lang=pt-br",
+ "campeao": "Baré",
+ "vice": "-"
+}

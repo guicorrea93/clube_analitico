@@ -1,0 +1,292 @@
+{
+ "jogos_registrados": "31",
+ "jogos_com_resultado": "14",
+ "gols": "35",
+ "completude": "50.98",
+ "artilheiro": "Cícero (Roraima) 12 gols",
+ "observacoes": "Pesquisa: Gerson Rodrigues Fonte: Folha de Boa vista (BN Digital)",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio Negro",
+   "placar": "2-0",
+   "visitante": "River",
+   "code": "D990F8C81AB248B5B61608AAAC4D5B5C",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio Negro",
+   "placar": "3-2",
+   "visitante": "Roraima",
+   "code": "98D59A71424B8392B8DE3C1938B74A3D",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-04-10",
+   "mandante": "Rio Negro",
+   "placar": "-",
+   "visitante": "Progresso",
+   "code": "F16930C6E3124F062A816071C880707C",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-04-13",
+   "mandante": "River",
+   "placar": "-",
+   "visitante": "Náutico",
+   "code": "C42C84EC18CD8A863893BFB6B182AED6",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-04-17",
+   "mandante": "Baré",
+   "placar": "-",
+   "visitante": "São Raimundo",
+   "code": "991ADFD58C0B808AC2905AC8F4E7275F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-04-18",
+   "mandante": "Roraima",
+   "placar": "-",
+   "visitante": "GAS",
+   "code": "E3CAAC01E3BBD51C360EA1A073824A9F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-04-24",
+   "mandante": "Progresso",
+   "placar": "-",
+   "visitante": "Náutico",
+   "code": "76CF8CD70A3B530C2F36CF57D1210FB9",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-04-27",
+   "mandante": "Baré",
+   "placar": "-",
+   "visitante": "Rio Negro",
+   "code": "F3E2A042281C25A4040A789D72D40501",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-05-01",
+   "mandante": "River",
+   "placar": "-",
+   "visitante": "Roraima",
+   "code": "EEEB890B9CB87DCB78B844B1BFD7B72A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-05-04",
+   "mandante": "São Raimundo",
+   "placar": "-",
+   "visitante": "GAS",
+   "code": "A69CF7090391CD35AC91A1205DD632E0",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-05-08",
+   "mandante": "Náutico",
+   "placar": "-",
+   "visitante": "Rio Negro",
+   "code": "8EAA4081A07F883FADA5834FFA3940D2",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-05-11",
+   "mandante": "Progresso",
+   "placar": "-",
+   "visitante": "Baré",
+   "code": "2D981F37458FFFF12589DCDBA6163268",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-05-15",
+   "mandante": "GAS",
+   "placar": "-",
+   "visitante": "River",
+   "code": "5D751F97EA30FDF92938D974DECB10B8",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-05-18",
+   "mandante": "Roraima",
+   "placar": "-",
+   "visitante": "São Raimundo",
+   "code": "0393AC55736BFF39012C9C8CCBFF3BED",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "Rio Negro",
+   "code": "A5DD2E99E384CB5B01E4B4446A0CCFBC",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-09-19",
+   "mandante": "Progresso",
+   "placar": "1-0",
+   "visitante": "São Raimundo",
+   "code": "226AD485D5097BD1B688A41C7D7EA412",
+   "nota": "[Dúvida] [Cabu 07] [Confirmar data do jogo]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-10-09",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "GAS",
+   "code": "2B18D34B06F6E6183684C7EC30DDBBD7",
+   "nota": "[Bibi (2) 03, 1T]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-10-13",
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "São Raimundo",
+   "code": "0077B9E7E5099543EA68FC77FD1111A3",
+   "nota": "[Dúvida] [Cícero ?p] [Confirmar data do jogo]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-10-18",
+   "mandante": "GAS",
+   "placar": "-",
+   "visitante": "Progresso",
+   "code": "473A9F1AB2E324C158B88B8D1AFB8108",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-10-20",
+   "mandante": "Roraima",
+   "placar": "2-0",
+   "visitante": "Náutico",
+   "code": "7A635B453CFEB9CB1A49AF464D990417",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-10-23",
+   "mandante": "River",
+   "placar": "6-1",
+   "visitante": "Náutico",
+   "code": "259BAC1FF27F25C36919F28866F552BC",
+   "nota": "[Dúvida] [Confirmar a data do jogo]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-10-27",
+   "mandante": "Baré",
+   "placar": "0-0",
+   "visitante": "Roraima",
+   "code": "ABC4A190F140AB0AB5ADA5D5FEBE9989",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-10-27",
+   "mandante": "River",
+   "placar": "5-0",
+   "visitante": "São Raimundo",
+   "code": "EE4F37632F9B7AF60994446154577166",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-11-06",
+   "mandante": "River",
+   "placar": "-",
+   "visitante": "Roraima",
+   "code": "1534D4F50B9432C306D9E9D94DAEBDA2",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1984-11-09",
+   "mandante": "River",
+   "placar": "1-3",
+   "visitante": "Baré",
+   "code": "BC9773885EE239BC35AF641A517A2CC8",
+   "nota": "[Marnildes 83 | Romildo 02, Junior 57f, Peixoto 87] [Baré conquistou o 2º Turno]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-21",
+   "mandante": "Rio Negro",
+   "placar": "2-1",
+   "visitante": "Roraima",
+   "code": "C461C93B711877EA736FB7110A07FA7C",
+   "nota": "[Paulinho 2Tc, Romeu 47c | William 00'26]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-23",
+   "mandante": "Baré",
+   "placar": "-",
+   "visitante": "River",
+   "code": "B630A767553245A0A069A7A420E2D40A",
+   "nota": "[Dúvida] [este jogo terminou empatado]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-25",
+   "mandante": "Baré",
+   "placar": "-",
+   "visitante": "Rio Negro",
+   "code": "2E97231710378B941D3784FF47C54032",
+   "nota": "[Dúvida] [Baré venceu o jogo]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-11-27",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Roraima",
+   "code": "76AFC7421654B53A47BA21347E6993EE",
+   "nota": "[Marnildes 83 | Cândido (contra)]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-12-05",
+   "mandante": "Rio Negro",
+   "placar": "0-0",
+   "visitante": "River",
+   "code": "10910A51DE55B002568B463515D4A84F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1984-12-07",
+   "mandante": "Baré",
+   "placar": "-",
+   "visitante": "Roraima",
+   "code": "566C658D671BC51E485895A41D050A3A",
+   "nota": "[Dúvida]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C4E44CCBBDA89D7AF3DAA4834706F3E5&lang=pt-br",
+ "campeao": "Baré",
+ "vice": "Rio Negro"
+}

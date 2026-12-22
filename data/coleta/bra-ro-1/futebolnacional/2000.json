@@ -1,0 +1,238 @@
+{
+ "jogos_registrados": "25",
+ "jogos_com_resultado": "22",
+ "gols": "77",
+ "completude": "52.00",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-20",
+   "mandante": "União Cacoalense",
+   "placar": "1-1",
+   "visitante": "Ajax",
+   "code": "615FC39AE8F2D1C660005D8DDB9B10B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "Ariquemes",
+   "placar": "3-1",
+   "visitante": "Shallon",
+   "code": "231A6BDDFCDAE571DD9850F9B016725D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "Guajará",
+   "placar": "2-1",
+   "visitante": "Genus Rondoniense",
+   "code": "BA5269111E03AB8BCDE27689B9B98CDC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "VEC",
+   "placar": "-",
+   "visitante": "Pinheiros",
+   "code": "74D106D80CB0449417ABA55BAD1B6CCF",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-27",
+   "mandante": "Grêmio Esportivo",
+   "placar": "1-0",
+   "visitante": "VEC",
+   "code": "2D3D8DB3C0FF9C23903450072F6D5001",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-27",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Ajax",
+   "code": "3BB5CF0FB1C28917E825D9C0A592D496",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-27",
+   "mandante": "Cruzeiro",
+   "placar": "1-3",
+   "visitante": "Guajará",
+   "code": "05E947667F6E64FDFDF1EC79DA8D12A8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-30",
+   "mandante": "Shallon",
+   "placar": "-",
+   "visitante": "Porto Velho FC",
+   "code": "1E4BA75C3534B94F6742D114652D4A33",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-02",
+   "mandante": "Genus Rondoniense",
+   "placar": "4-0",
+   "visitante": "Shallon",
+   "code": "85C96622B61B532D548B22BA010C44B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-04",
+   "mandante": "União Cacoalense",
+   "placar": "2-0",
+   "visitante": "Grêmio Esportivo",
+   "code": "29048E2AE50BCE90A8CBA51FA70504E1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-04",
+   "mandante": "Shallon",
+   "placar": "3-4",
+   "visitante": "Porto Velho FC",
+   "code": "CF59EE4A400590DFEF59B2B8D2E9E1B1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-04",
+   "mandante": "Ariquemes",
+   "placar": "2-3",
+   "visitante": "Guajará",
+   "code": "8D864B37851AF183AC0A4D248CE0FE04",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-04",
+   "mandante": "Ajax",
+   "placar": "0-3",
+   "visitante": "VEC",
+   "code": "975932BFEBDD324205B87FAD57EA9F5B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-08",
+   "mandante": "Genus Rondoniense",
+   "placar": "3-3",
+   "visitante": "Cruzeiro",
+   "code": "657A76DB29CE342A4DAEFF5831E5FB08",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-11",
+   "mandante": "Ariquemes",
+   "placar": "5-1",
+   "visitante": "Porto Velho FC",
+   "code": "56430E48901A073E804AAECDDBE0AF60",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-13",
+   "mandante": "Cruzeiro",
+   "placar": "3-1",
+   "visitante": "Ariquemes",
+   "code": "0DD69A659026273A20F3A875A37A737F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-13",
+   "mandante": "Porto Velho FC",
+   "placar": "-",
+   "visitante": "Genus Rondoniense",
+   "code": "88C8FD58E9CFB00B5378D55A6842E484",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Grêmio Esportivo",
+   "code": "94038AF3F9BABAF54ADA5699081A96F2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Shallon",
+   "placar": "0-2",
+   "visitante": "Guajará",
+   "code": "B230FE7C6061759A425B2C6B032230EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "União Cacoalense",
+   "placar": "0-0",
+   "visitante": "VEC",
+   "code": "81160B53BAE7FBB8473139CAA84F7058",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-20",
+   "mandante": "Cruzeiro",
+   "placar": "1-2",
+   "visitante": "Porto Velho FC",
+   "code": "F84042E46D045463C0E4924D79CF979E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-22",
+   "mandante": "Genus Rondoniense",
+   "placar": "4-3",
+   "visitante": "Ariquemes",
+   "code": "73F4E355F26B75A2E3DBB3B2E3DB327E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-24",
+   "mandante": "União Cacoalense",
+   "placar": "3-2",
+   "visitante": "Pinheiros",
+   "code": "1CC88BBE32217E38E7A9FCCFE1FD4485",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-25",
+   "mandante": "Grêmio Esportivo",
+   "placar": "1-2",
+   "visitante": "Ajax",
+   "code": "5011D218EDFAFE37884CDA213EBF01C6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-25",
+   "mandante": "Porto Velho FC",
+   "placar": "1-2",
+   "visitante": "Guajará",
+   "code": "76640247501964955EE75324FAFA2A5B",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C4248F09741D5A04BFB59F3EC2FB56AE&lang=pt-br",
+ "campeao": "Guajará",
+ "vice": "Genus Rondoniense"
+}

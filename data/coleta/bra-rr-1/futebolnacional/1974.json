@@ -1,0 +1,76 @@
+{
+ "jogos_registrados": "7",
+ "jogos_com_resultado": "7",
+ "gols": "15",
+ "completude": "56.53",
+ "artilheiro": "Roberto Silva (Baré)",
+ "observacoes": "Iniciado em Outubro de 1974 Pesquisa: Carlos Santos Fonte: Jornal do Comércio - Manaus (AM) (05/04/1975)",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "São Francisco",
+   "placar": "1-0",
+   "visitante": "São Raimundo",
+   "code": "44526D41D31207CBA22687ACFDA1810C",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "São Francisco",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "code": "8E95A6CDE2AFC0069ADEEFE65C93512A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "São Francisco",
+   "placar": "1-0",
+   "visitante": "River",
+   "code": "6C576E473884B317556A91F4C331AB27",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "São Francisco",
+   "placar": "2-1",
+   "visitante": "Rio Negro",
+   "code": "78E1A80D62229F89C5373BD89B9DDC34",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "São Francisco",
+   "placar": "1-1",
+   "visitante": "Baré",
+   "code": "2E3EDB70FD5186F5BB591BF845DE5349",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "São Francisco",
+   "placar": "1-2",
+   "visitante": "GAS",
+   "code": "EC9C6D83BA3A8BE6CA6CF463B4BD09C7",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "São Francisco",
+   "placar": "3-1",
+   "visitante": "Roraima",
+   "code": "C2BB529B7224EDA0B57F3B5443FC216C",
+   "nota": "[Willes, Marcos, Velho | Borges]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0C0A651B062F556CA4F6705B6DF86E0F&lang=pt-br",
+ "campeao": "São Francisco",
+ "vice": "-"
+}

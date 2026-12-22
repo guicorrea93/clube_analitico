@@ -1,0 +1,148 @@
+{
+ "jogos_registrados": "15",
+ "jogos_com_resultado": "15",
+ "gols": "41",
+ "completude": "64.94",
+ "artilheiro": null,
+ "observacoes": "Troféu Joaquim Pereira da Rocha",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1982-11-21",
+   "mandante": "Flamengo",
+   "placar": "3-1",
+   "visitante": "Ajax",
+   "code": "7E30BDCD9BF76CE24287F3C625A89AE2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-11-21",
+   "mandante": "Vera Cruz",
+   "placar": "2-0",
+   "visitante": "Municipal",
+   "code": "162CA099ADBFC49336358F9F55435F5E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-11-21",
+   "mandante": "América(GM)",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "code": "52C7F1C02521A4ED3038C28A072D8CA5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-11-21",
+   "mandante": "Ypiranga",
+   "placar": "4-1",
+   "visitante": "Rio Branco",
+   "code": "7B751163E7F58E7A7A776EDA80DCA1DC",
+   "nota": "[Toinho, Assis, Paulo, Neca | Vicente]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-11-28",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "5B621A16C878EE685F6840833A1727A2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-11-28",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "América(GM)",
+   "code": "EB27AFD49A36D75908FD7CFFAC6477DE",
+   "nota": "[Carlinhos]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-11-28",
+   "mandante": "Vera Cruz",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "4039D655551F5525C635325FED7A17BE",
+   "nota": "[Ednarde, Maurino]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-11-28",
+   "mandante": "Ajax",
+   "placar": "0-3",
+   "visitante": "Municipal",
+   "code": "7E85C74DF45294CC6C376CB6CCF30696",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-12-05",
+   "mandante": "Rio Branco",
+   "placar": "5-1",
+   "visitante": "América(GM)",
+   "code": "5D8A95497E3B681AAD6272F3196A61C4",
+   "nota": "[Vicente 2T]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-12-05",
+   "mandante": "Ajax",
+   "placar": "1-1",
+   "visitante": "Vera Cruz",
+   "code": "5E7DFD50F4DEA7B4843BE0E75FBB9522",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-12-05",
+   "mandante": "Ypiranga",
+   "placar": "0-3",
+   "visitante": "Ferroviário",
+   "code": "15598C8A549FF21A23B6CBECD79BDF2E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1982-12-05",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Municipal",
+   "code": "93C96666224A4E35F3390E9F24C00AAD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1982-12-12",
+   "mandante": "Ferroviário",
+   "placar": "3-0",
+   "visitante": "Vera Cruz",
+   "code": "2FB150046E494BB6B2E5FA2422C0AD47",
+   "nota": "[Batista (3) 28, 57, 80]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1982-12-12",
+   "mandante": "Flamengo",
+   "placar": "4-1",
+   "visitante": "Ypiranga",
+   "code": "2A078196BA168589ABB6BC6234839FA5",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1982-12-19",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "code": "14C6E9B3515DA66873F89E2CE17C139D",
+   "nota": "[Dinho 03, Irineu 73] [Flamengo campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=40B05E724F74A848699E7FF891A4F1B5&lang=pt-br",
+ "campeao": "Flamengo",
+ "vice": "Ferroviário"
+}

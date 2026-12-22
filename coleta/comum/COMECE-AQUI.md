@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; seção 3, item 1).
+Última atualização: 22/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -134,8 +134,8 @@ As 27 posições foram conferidas no PDF.
 | 21 | ES | 2.623 | `bra-es-1` Capixaba | falta |
 | 22 | TO | 2.435 | `bra-to-1` Tocantinense | falta |
 | 23 | AC | 2.306 | `bra-ac-1` Acreano | falta |
-| 24 | RO | 1.648 | `bra-ro-1` Rondoniense | falta |
-| 25 | RR | 1.598 | `bra-rr-1` Roraimense | falta |
+| 24 | RO | 1.648 | `bra-ro-1` Rondoniense | **pronto** (22/12; falta o agente 1 carregar) |
+| 25 | RR | 1.598 | `bra-rr-1` Roraimense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
 | 26 | MS | 1.450 | `bra-ms-1` Sul-Mato-Grossense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
 | 27 | AP | 1.375 | `bra-ap-1` Amapaense | falta |
 
@@ -201,6 +201,25 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    - Ficam para a etapa 4: a Série B, o Torneio Início e as taças.
    **Brasiliense (`bra-df-1`, 19º) feito em 22/12** numa cópia separada (registro "Brasiliense" no fim de
    `pedidos.md`; as páginas vieram do site da RSSSF, que voltou no meio da construção).
+   **Roraimense (`bra-rr-1`, 25º) feito em 22/12** numa cópia separada (registro "Roraimense" no fim de `pedidos.md`;
+   as páginas da RSSSF vieram do Internet Archive, com o site fora do ar).
+   **Escopo do Roraimense (`bra-rr-1`, 25º do RNF), aprovado pelo Guilherme em 22/12:**
+   - 1946 a 2026, 73 edições: 1946, 1948-1956, 1960-1965, 1967-1970 e 1974-2026. Ficam de fora o campeonato da cidade de
+     Boa Vista (1924-1942), 1943-1945, 1947, 1959, 1966 e 1973 (campeão desconhecido ou não disputado), 1957 e 1958 (não
+     concluído e não realizado; a RSSSF dá o Baré), 1971 (cancelado pelo TJD), 1972 (campeão incerto), o amador de 1995
+     (River, "doubtful") e 2027. 1946 entra com nota (organizado pelos clubes, antes da federação).
+   - Campeão: RSSSF (`tablesr/rrcamp.htm`), Wikipédia (seção "O Estadual") e Futebol Nacional; com divergência, duas das
+     três: 1954 Baré (com nota), 1960 Baré, 1967 Baré, 1968 Baré, 1976 Atlético Roraima (com nota; a Wikipédia dá o Baré),
+     1979 Atlético Roraima; 2025 e 2026 (GAS) pela Wikipédia e pelo Futebol Nacional. Vice por duas das três fontes
+     (Wikipédia, Futebol Nacional e a tabela ou a final da página); com uma fonte só, ou nenhuma, indefinido.
+   - Jogos: RSSSF (`tablesr/rr{ano}.htm` e `rr199597.htm`: 1953, 1961, 1970, 1974, 1977, 1978, 1981, 1985, 1986 e
+     1995-2022); ogol de 2008 a 2026; Futebol Nacional em 1983 e 1984 (sem página), 1954, 2021 e 2024 (D-60) e 2023, 2025 e
+     2026 (sem página). Sem jogos (só pódio): 29 edições (as 27 com 0 a 2 jogos em todas as fontes e 1989 e 1994, com uns
+     poucos jogos soltos; decisão do Guilherme).
+   - Clubes: o River (15722, fundado em 1973) pelo ogol; Flamengo, Operário, Rio Branco, São Francisco e São Paulo só pela
+     RSSSF (`rs-rr1-`), sem casar com os homônimos de outros estados; "Roraima" é o Atlético Roraima e "Sampaio"/"Grêmio"
+     é o GAS.
+   - Ficam para a etapa 4: a 2ª divisão (amadora), o Torneio Início, os turnos e a seletiva da Série D.
    **Escopo do Brasiliense (`bra-df-1`, 19º do RNF), aprovado pelo Guilherme em 22/12:**
    - 1959 a 2026, 68 anos e 71 edições: em 1964, 1965 e 1966 houve um campeonato amador e um profissional (as três
      fontes dão os dois campeões); o amador é a edição "<ano> Amador", só com campeão e vice (como as duas ligas do
@@ -217,6 +236,30 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
      Sobradinho EC; o CFZ de Brasília é o "Candango EC" do cadastro comum (3191); o Dom Pedro (3228) e o Real Brasília
      (115301) ficam separados, como no ogol.
    - Ficam para a etapa 4: a 2ª divisão, o Torneio Início e as taças.
+   **Rondoniense (`bra-ro-1`, 24º) feito em 22/12** numa cópia separada (registro "Rondoniense" no fim de
+   `pedidos.md`; as páginas vieram do site da RSSSF, que voltou no meio da construção, menos a de 1998 e a de 1999, que no
+   site são o feminino: ficam as cópias antigas do Internet Archive).
+   **Escopo do Rondoniense (`bra-ro-1`, 24º do RNF), aprovado pelo Guilherme em 22/12:**
+   - 1945 a 2026, 82 edições. 1945-1990 é a era amadora: até 1981, o campeonato da liga de Porto Velho (a lista de
+     campeões rondonienses mais usada, RSSSF; até 1982 não havia estadual oficial); de 1982 a 1990, o estadual amador, com
+     1988 (Paulistano) e 1990 (Ferroviário), que a Wikipédia e o Futebol Nacional dão e a RSSSF diz "not disputed".
+     Profissional desde 1991. Ficam de fora os títulos de 1923-1926, o Torneio Territorial (1962, 1965, 1967 e 1974 no
+     Futebol Nacional; fica para a etapa 4) e 2027.
+   - Campeão: RSSSF (`tablesr/rocamp.htm`) e Wikipédia concordam em 1945-1986 e 1989; o Futebol Nacional só diverge nos
+     anos do Torneio Territorial (fica a liga de Porto Velho, duas das três). 1987 só o Ferroviário, com nota sobre o São
+     Paulo de Ji-Paraná, que a RSSSF também lista; 1991-2024 as três concordam; 2025 (Porto Velho EC) e 2026 (Guaporé) pela
+     Wikipédia e pelo Futebol Nacional. Vice por duas das três fontes (Wikipédia, Futebol Nacional e a tabela da página);
+     1946 e 1955 sem vice (sem acordo ou só uma fonte); nas 33 edições só com o pódio, nenhum vice tem duas fontes.
+   - Jogos: RSSSF (`tablesr/ro{ano}.htm`: 1946, 1951, 1954, 1955, 1973 (só a final), 1975, 1976, 1985, 1986, 1991-2022,
+     2024 e 2026); ogol em 1991 e de 2007 a 2026; Futebol Nacional em 1982-1984 e 1987 (sem página; 1987 com os 9 jogos
+     com placar), 2023 (D-60) e 2025 (sem página). Sem jogos (só pódio): 33 edições (1945, 1947-1950, 1952, 1953,
+     1956-1972, 1974, 1977-1981, 1988-1990).
+   - Clubes: os Ariquemes (a SE Ariquemes, 214025, em 1992-2001; o Ariquemes AC em 1996; o Ariquemes FC, 11647, de 2008);
+     o Porto Velho FC (1993-2000) à parte do Porto Velho EC (234449, "Gazin Porto Velho" no Futebol Nacional); o Jaru FC à
+     parte do Jaruense; o CA Vilhenense e o EC Colorado (Pimenta Bueno) de 1991 no lugar das fichas mais novas do ogol;
+     Real Desportivo = Real Ariquemes (62320); Ypiranga = Ipiranga; os clubes de Porto Velho da era amadora pelo nome, com
+     "-RO" quando o nome já existe.
+   - Ficam para a etapa 4: a 2ª divisão, o Torneio Territorial, o Torneio Início e as taças.
    **Escopo do Sergipano (`bra-se-1`, 18º do RNF), aprovado pelo Guilherme em 22/12:**
    - 1918 a 2026, 103 edições. Ficam de fora 1919, 1925, 1926, 1930, 1931 e 1938 (não disputados; as três fontes
      concordam) e 2027.

@@ -1,0 +1,1998 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1946-0001,Ferroviário-RO,Sebastião,,,normal,RSSSF
+1946-0001,Ferroviário-RO,Sebastião,,,normal,RSSSF
+1946-0001,Ferroviário-RO,Osvaldo,,,normal,RSSSF
+1946-0002,Ypiranga-RO,Brandão,12,,normal,RSSSF
+1946-0002,Ypiranga-RO,Passarinho,43,,normal,RSSSF
+1946-0002,Nacional-RO,Deraldo,7,,normal,RSSSF
+1946-0002,Nacional-RO,?',,,normal,RSSSF
+1955-0003,Ypiranga-RO,Nézio,,,normal,RSSSF
+1955-0003,Bancrévea,Pará,,,normal,RSSSF
+1955-0007,Bancrévea,Félix,,,normal,RSSSF
+1955-0007,Moto Clube-RO,Nestor,,,normal,RSSSF
+1955-0007,Moto Clube-RO,Normando,,,normal,RSSSF
+1955-0007,Moto Clube-RO,Normando,,,normal,RSSSF
+1955-0013,Ypiranga-RO,Nézio,,,normal,RSSSF
+1982-0013,Ferroviário-RO,Batista,28,,normal,RSSSF
+1982-0013,Ferroviário-RO,Batista,57,,normal,RSSSF
+1982-0013,Ferroviário-RO,Batista,80,,normal,RSSSF
+1982-0015,Flamengo-RO,Dinho,3,,normal,RSSSF
+1982-0015,Flamengo-RO,Irineu,73,,normal,RSSSF
+1984-0014,Moto Clube-RO,Ary,,,normal,RSSSF
+1984-0014,Moto Clube-RO,Caetano,52,,normal,RSSSF
+1984-0014,Moto Clube-RO,Caetano,54,,normal,RSSSF
+1984-0014,Pérola do Mamoré,Deca,,,contra,RSSSF
+1984-0015,Flamengo-RO,Roberto Soares,50,,normal,RSSSF
+1984-0015,Flamengo-RO,Xisto,80,,normal,RSSSF
+1984-0015,Guajará,Brando,44,,normal,RSSSF
+1984-0015,Guajará,Paulo Brás,51,,normal,RSSSF
+1984-0021,Flamengo-RO,Maurino,18,,normal,RSSSF
+1984-0021,Flamengo-RO,Maurino,55,,normal,RSSSF
+1984-0021,Flamengo-RO,Maurino,70,,normal,RSSSF
+1984-0021,Flamengo-RO,Maurino,86,,normal,RSSSF
+1984-0021,CAV,Roberto,14,,normal,RSSSF
+1984-0021,CAV,Farias,42,,normal,RSSSF
+1984-0027,Rio Branco-RO,Carlindo,45,1,normal,RSSSF
+1984-0027,Ypiranga-RO,Pedro,28,,penalti,RSSSF
+1984-0027,Ypiranga-RO,Gílson,78,,normal,RSSSF
+1984-0028,Ypiranga-RO,Jorge Luiz,14,,normal,RSSSF
+1984-0028,Rio Branco-RO,Macedo,47,,normal,RSSSF
+1985-0001,Corinthians (Cacoal),Elias,23,,normal,RSSSF
+1985-0001,Corinthians (Cacoal),Nílton,72,,normal,RSSSF
+1985-0001,Moto Clube-RO,Edu,34,,penalti,RSSSF
+1985-0001,Moto Clube-RO,Coutinho,,,normal,RSSSF
+1985-0001,Moto Clube-RO,Ary,,,normal,RSSSF
+1985-0002,Ypiranga-RO,Vágner,38,,normal,RSSSF
+1985-0002,Ypiranga-RO,Zé Carlos,,,normal,RSSSF
+1985-0002,Ypiranga-RO,Enésio,82,,normal,RSSSF
+1985-0002,Rio Branco-RO,Macedo,20,,normal,RSSSF
+1985-0003,Vera Cruz (Ji-Paraná),Zebo,59,,normal,RSSSF
+1985-0003,Flamengo-RO,Gílson,11,,normal,RSSSF
+1985-0003,Flamengo-RO,Maurino,33,,normal,RSSSF
+1985-0004,Ferroviário-RO,Sandro,11,,normal,RSSSF
+1985-0005,Ypiranga-RO,Zé Carlos,,,normal,RSSSF
+1985-0005,Ferroviário-RO,Belica,6,,normal,RSSSF
+1985-0006,Grêmio (Pimenta Bueno),Júlio César,10,,contra,RSSSF
+1985-0006,Grêmio (Pimenta Bueno),Francismar,27,,normal,RSSSF
+1985-0006,Grêmio (Pimenta Bueno),Piá,70,,normal,RSSSF
+1985-0006,Rio Branco-RO,Tancego,48,,normal,RSSSF
+1985-0006,Rio Branco-RO,Edson,73,,normal,RSSSF
+1985-0008,Moto Clube-RO,Caetano,40,,normal,RSSSF
+1985-0008,Flamengo-RO,Gino,18,,normal,RSSSF
+1985-0008,Flamengo-RO,Tom,41,,normal,RSSSF
+1985-0008,Flamengo-RO,Gílson,58,,normal,RSSSF
+1985-0010,Ferroviário-RO,Márcio,68,,normal,RSSSF
+1985-0010,Ferroviário-RO,Marquinhos,,,normal,RSSSF
+1985-0012,Rio Branco-RO,João do Pulo,70,,normal,RSSSF
+1985-0012,Ferroviário-RO,Belica,25,,normal,RSSSF
+1985-0012,Ferroviário-RO,Belica,82,,normal,RSSSF
+1985-0013,Moto Clube-RO,Ary,67,,normal,RSSSF
+1985-0013,Moto Clube-RO,Edu,,,normal,RSSSF
+1985-0013,CAV,Natanael,50,,normal,RSSSF
+1985-0016,Flamengo-RO,Gílson,,,normal,RSSSF
+1985-0016,Flamengo-RO,Gino,,,normal,RSSSF
+1985-0019,Flamengo-RO,Maurino,20,,normal,RSSSF
+1985-0019,Flamengo-RO,Maurino,35,,normal,RSSSF
+1985-0019,Flamengo-RO,Gilson,34,,normal,RSSSF
+1985-0019,Flamengo-RO,Gino,,,normal,RSSSF
+1985-0020,Vera Cruz (Ji-Paraná),Zebo,,,normal,RSSSF
+1985-0021,Flamengo-RO,Gílson,36,,normal,RSSSF
+1985-0021,Flamengo-RO,Pedro,39,,penalti,RSSSF
+1985-0021,Flamengo-RO,Gino,59,,normal,RSSSF
+1985-0021,Ypiranga-RO,Said,,,normal,RSSSF
+1985-0022,Rio Branco-RO,Carlindo,,,normal,RSSSF
+1985-0022,Corinthians (Cacoal),?,,,normal,RSSSF
+1985-0023,Flamengo-RO,Waldecir/OG,,,normal,RSSSF
+1985-0023,Flamengo-RO,Ricardo Dante,69,,normal,RSSSF
+1985-0023,Flamengo-RO,Gílson,72,,normal,RSSSF
+1985-0023,Grêmio (Pimenta Bueno),Francisnei,37,,normal,RSSSF
+1985-0023,Grêmio (Pimenta Bueno),Francisnei,43,,normal,RSSSF
+1985-0025,Rio Branco-RO,Carlito,,,normal,RSSSF
+1985-0026,Ferroviário-RO,Alexandre,,,normal,RSSSF
+1985-0026,Corinthians (Cacoal),Walter,10,,normal,RSSSF
+1985-0026,Corinthians (Cacoal),Jacozinho,,,normal,RSSSF
+1985-0026,Corinthians (Cacoal),Nilton,,,normal,RSSSF
+1985-0026,Corinthians (Cacoal),Japonês,,,normal,RSSSF
+1985-0029,Ferroviário-RO,Belica,44,,normal,RSSSF
+1985-0030,Flamengo-RO,Gílson,27,,normal,RSSSF
+1985-0030,Flamengo-RO,Roberto Soares,89,,normal,RSSSF
+1985-0031,Ferroviário-RO,Veloso,72,,normal,RSSSF
+1985-0031,Flamengo-RO,Gino,,,normal,RSSSF
+1985-0032,Rio Branco-RO,Carlito,,,normal,RSSSF
+1985-0032,Rio Branco-RO,Carlito,,,normal,RSSSF
+1985-0032,Rio Branco-RO,Fábio,,,normal,RSSSF
+1985-0033,Flamengo-RO,Gino,20,,normal,RSSSF
+1985-0033,Flamengo-RO,Rui,60,,normal,RSSSF
+1985-0037,Flamengo-RO,Rui,5,,normal,RSSSF
+1985-0037,Moto Clube-RO,Paulinho,10,,normal,RSSSF
+1985-0037,Moto Clube-RO,Caetano,85,,normal,RSSSF
+1985-0040,Rio Branco-RO,Vicente,75,,normal,RSSSF
+1985-0040,Rio Branco-RO,Erivelton,80,,normal,RSSSF
+1985-0041,Moto Clube-RO,Marilton,,,normal,RSSSF
+1985-0041,Moto Clube-RO,Mário Cléber,,,normal,RSSSF
+1985-0043,Flamengo-RO,Gilson,,,normal,RSSSF
+1985-0043,Flamengo-RO,Gilson,,,normal,RSSSF
+1985-0043,Flamengo-RO,Gino,,,normal,RSSSF
+1985-0053,Ferroviário-RO,Marcinho,,,normal,RSSSF
+1985-0054,Flamengo-RO,Pedro,,,normal,RSSSF
+1985-0054,Flamengo-RO,Gílson,,,normal,RSSSF
+1985-0059,Moto Clube-RO,Paulinho,,,normal,RSSSF
+1985-0059,Moto Clube-RO,Caetano,,,normal,RSSSF
+1985-0059,Moto Clube-RO,Caetano,,,normal,RSSSF
+1985-0059,Moto Clube-RO,Rodilha,,,normal,RSSSF
+1985-0063,Ypiranga-RO,Washington,20,,normal,RSSSF
+1985-0063,Flamengo-RO,Gílson,31,,normal,RSSSF
+1985-0064,Grêmio (Pimenta Bueno),?,,,normal,RSSSF
+1985-0064,Moto Clube-RO,Marílton,,,normal,RSSSF
+1985-0064,Moto Clube-RO,Caetano,,,normal,RSSSF
+1986-0001,Flamengo-RO,Gílson,,,normal,RSSSF
+1986-0002,Botafogo-RO,Manoel,,,normal,RSSSF
+1986-0002,Mixto-RO,Bacu,,,normal,RSSSF
+1986-0002,Mixto-RO,Flávio or Mario,,,normal,RSSSF
+1986-0003,Moto Clube-RO,Manoel,30,,normal,RSSSF
+1986-0003,Moto Clube-RO,Manoel,75,,normal,RSSSF
+1986-0003,Moto Clube-RO,Toinho,,,normal,RSSSF
+1986-0005,Ferroviário-RO,Coutinho,43,,normal,RSSSF
+1986-0005,Ferroviário-RO,?',,,normal,RSSSF
+1986-0006,Moto Clube-RO,Caetano,,,normal,RSSSF
+1986-0006,Moto Clube-RO,Caetano,,,normal,RSSSF
+1986-0006,São Domingos-RO,Santos or Paulo,,,normal,RSSSF
+1986-0008,Flamengo-RO,Pingo,15,,falta,RSSSF
+1986-0008,Mixto-RO,Chiquinho,41,,normal,RSSSF
+1986-0008,Mixto-RO,Olavo,58,,normal,RSSSF
+1986-0010,São Domingos-RO,Santos,2,,normal,RSSSF
+1986-0010,São Domingos-RO,Santos,44,,penalti,RSSSF
+1986-0010,São Domingos-RO,Santos,60,,normal,RSSSF
+1986-0010,São Domingos-RO,Dinal,10,,normal,RSSSF
+1986-0010,Botafogo-RO,Assis,89,,normal,RSSSF
+1986-0011,Ferroviário-RO,Carlindo,51,,normal,RSSSF
+1986-0011,Ypiranga-RO,Nonato,3,,normal,RSSSF
+1986-0012,Moto Clube-RO,Algean,61,,penalti,RSSSF
+1986-0012,Moto Clube-RO,Algean,75,,normal,RSSSF
+1986-0012,Moto Clube-RO,Algean,86,,normal,RSSSF
+1986-0013,Botafogo-RO,Alberto,,,normal,RSSSF
+1986-0013,Flamengo-RO,Lulu,,,normal,RSSSF
+1986-0013,Flamengo-RO,Lulu,,,normal,RSSSF
+1986-0013,Flamengo-RO,Lulu,,,normal,RSSSF
+1986-0013,Flamengo-RO,Gino,,,normal,RSSSF
+1986-0013,Flamengo-RO,Roberto Soares,,,normal,RSSSF
+1986-0014,São Domingos-RO,Santos,33,,penalti,RSSSF
+1986-0014,São Domingos-RO,Santos,78,,normal,RSSSF
+1986-0014,Ypiranga-RO,Rodilha,30,,normal,RSSSF
+1986-0015,Mixto-RO,Flávio,52,,normal,RSSSF
+1986-0015,Mixto-RO,Pereira,58,,normal,RSSSF
+1986-0015,Mixto-RO,Pereira,74,,normal,RSSSF
+1986-0017,Moto Clube-RO,Algean,,,normal,RSSSF
+1986-0017,Moto Clube-RO,Caíca,,,normal,RSSSF
+1986-0017,Moto Clube-RO,Marílton,,,normal,RSSSF
+1986-0018,Moto Clube-RO,Caetano,,,normal,RSSSF
+1986-0018,Moto Clube-RO,Manoel,,,normal,RSSSF
+1986-0019,Ferroviário-RO,Maurino,71,,penalti,RSSSF
+1986-0019,Ferroviário-RO,Maurino,84,,normal,RSSSF
+1986-0019,Mixto-RO,Carlinhos,44,,falta,RSSSF
+1986-0019,Mixto-RO,Flávio,77,,penalti,RSSSF
+1986-0020,Flamengo-RO,Gino,,,normal,RSSSF
+1986-0020,Flamengo-RO,Roberto Soares,,,normal,RSSSF
+1986-0020,Ypiranga-RO,Rodilha,,,normal,RSSSF
+1986-0021,Flamengo-RO,Gino,50,,normal,RSSSF
+1986-0021,Flamengo-RO,Lulu,64,,normal,RSSSF
+1986-0022,São Domingos-RO,Torres,29,,normal,RSSSF
+1986-0022,Moto Clube-RO,Zequinha,56,,penalti,RSSSF
+1986-0023,Flamengo-RO,Nenego,15,,normal,RSSSF
+1986-0023,Flamengo-RO,Lulu,56,,normal,RSSSF
+1986-0023,Flamengo-RO,Roberto Soares,67,,normal,RSSSF
+1986-0024,Moto Clube-RO,Caetano,18,,normal,RSSSF
+1986-0024,Moto Clube-RO,Caetano,51,,normal,RSSSF
+1986-0024,Moto Clube-RO,Caetano,63,,normal,RSSSF
+1986-0024,Moto Clube-RO,Dimas Júnior,40,,normal,RSSSF
+1986-0024,Moto Clube-RO,Bezerra,65,,normal,RSSSF
+1986-0025,Ferroviário-RO,Maurino,4,,normal,RSSSF
+1986-0025,Ferroviário-RO,Carlindo,62,,normal,RSSSF
+1986-0025,São Domingos-RO,Santos,86,,penalti,RSSSF
+1986-0026,Flamengo-RO,Gino,,,normal,RSSSF
+1986-0026,Flamengo-RO,Gino,,,normal,RSSSF
+1986-0028,Botafogo-RO,Paraná,40,,normal,RSSSF
+1986-0029,Ypiranga-RO,James,,,normal,RSSSF
+1986-0029,Ferroviário-RO,Maurino,,,normal,RSSSF
+1986-0030,Ferroviário-RO,Carlindo,24,,normal,RSSSF
+1986-0030,Ferroviário-RO,Carlindo,77,,normal,RSSSF
+1986-0030,Ferroviário-RO,Maurino,48,,normal,RSSSF
+1986-0030,Ferroviário-RO,Egildomar,85,,normal,RSSSF
+1986-0031,Mixto-RO,Chiquinho,18,,normal,RSSSF
+1986-0031,Mixto-RO,Chiquinho,30,,normal,RSSSF
+1986-0031,Mixto-RO,Wilson,29,,normal,RSSSF
+1986-0031,Mixto-RO,Carlinhos,41,,normal,RSSSF
+1986-0032,Moto Clube-RO,Dimas Júnior,52,,normal,RSSSF
+1986-0032,Flamengo-RO,Lulu,62,,normal,RSSSF
+1986-0033,Ferroviário-RO,Maurino,32,,penalti,RSSSF
+1986-0034,Botafogo-RO,Paraná,64,,normal,RSSSF
+1986-0035,Flamengo-RO,Carimbó,33,,normal,RSSSF
+1986-0035,Flamengo-RO,Jânio/OG,,,normal,RSSSF
+1986-0035,São Domingos-RO,Ribamar,50,,normal,RSSSF
+1986-0036,Mixto-RO,Oswaldo,,,normal,RSSSF
+1986-0036,Flamengo-RO,Gino,,,normal,RSSSF
+1986-0036,Flamengo-RO,Carimbó,,,normal,RSSSF
+1986-0037,Mixto-RO,Olavo,65,,normal,RSSSF
+1986-0037,Mixto-RO,Chiquinho,,,normal,RSSSF
+1986-0038,Ferroviário-RO,Maurino,55,,normal,RSSSF
+1986-0038,Moto Clube-RO,Caetano,23,,normal,RSSSF
+1986-0039,Botafogo-RO,Paraná,20,,normal,RSSSF
+1986-0039,Botafogo-RO,Paraná,25,,normal,RSSSF
+1986-0039,Botafogo-RO,Chaguinhas,83,,normal,RSSSF
+1986-0040,Moto Clube-RO,Dimas Júnior,,,normal,RSSSF
+1986-0040,Moto Clube-RO,?,,,normal,RSSSF
+1986-0041,Ypiranga-RO,Fleming,18,,normal,RSSSF
+1986-0041,Ypiranga-RO,Nonato,80,,penalti,RSSSF
+1986-0041,São Domingos-RO,Torres,25,,normal,RSSSF
+1986-0041,São Domingos-RO,Marcos,33,,normal,RSSSF
+1986-0042,Flamengo-RO,Gino,40,,normal,RSSSF
+1986-0042,Flamengo-RO,Carimbó,46,,normal,RSSSF
+1986-0042,Ferroviário-RO,Jorge Luiz,26,,normal,RSSSF
+1986-0043,Ferroviário-RO,Ary,75,,normal,RSSSF
+1986-0045,Ferroviário-RO,Carlindo,24,,normal,RSSSF
+1986-0046,Ferroviário-RO,Evandro,27,,normal,RSSSF
+1986-0046,Ferroviário-RO,Carlindo,78,,normal,RSSSF
+1987-0001,Mixto-RO,Wilsinho,5,,normal,RSSSF
+1987-0001,Mixto-RO,Ermínio,90,1,normal,RSSSF
+1987-0001,Moto Clube-RO,Lulu,43,,normal,RSSSF
+1987-0002,Botafogo-RO,Rodilha,15,,normal,RSSSF
+1987-0007,São Domingos-RO,Chaguinha,56,,normal,RSSSF
+1987-0007,São Domingos-RO,Chaguinha,83,,normal,RSSSF
+1987-0009,Ferroviário-RO,Manicoré,2,,normal,RSSSF
+1987-0009,Ferroviário-RO,Carlindo,8,,normal,RSSSF
+1987-0009,Ferroviário-RO,Carlindo,75,,normal,RSSSF
+2003-0002,Guajará,César Albino,,,normal,RSSSF
+2003-0003,CFA,Quintino,,,normal,RSSSF
+2003-0003,CFA,Fábio,,,normal,RSSSF
+2003-0003,CFA,Fábio,,,normal,RSSSF
+2003-0003,CFA,Fábio,,,normal,RSSSF
+2003-0003,Shallon,Ricardo,,,normal,RSSSF
+2003-0004,Genus,Gílson,,,normal,RSSSF
+2003-0004,Genus,Gílson,,,normal,RSSSF
+2003-0004,Shallon,Merinha,,,normal,RSSSF
+2003-0004,Shallon,Julinho,,,normal,RSSSF
+2003-0005,CFA,Marcelo Souza,,,normal,RSSSF
+2003-0005,CFA,Marcelo Souza,,,normal,RSSSF
+2003-0005,CFA,Marcelo Souza,,,normal,RSSSF
+2003-0005,CFA,Fabrício,,,normal,RSSSF
+2003-0005,CFA,Vagner,,,normal,RSSSF
+2003-0005,CFA,Ivan,,,normal,RSSSF
+2003-0006,Guajará,Denílson,,,normal,RSSSF
+2003-0008,Cruzeiro-RO,Bielzinho,,,normal,RSSSF
+2003-0008,Cruzeiro-RO,Jacaré,,,normal,RSSSF
+2003-0008,Shallon,Juninho,,,normal,RSSSF
+2003-0009,Cruzeiro-RO,Dênis,,,normal,RSSSF
+2003-0009,Cruzeiro-RO,Fredson,,,normal,RSSSF
+2003-0009,Genus,Gílson,,,normal,RSSSF
+2003-0012,CFA,Marcelo Souza,,,normal,RSSSF
+2003-0012,CFA,Marcelo Souza,,,normal,RSSSF
+2003-0012,CFA,Saulo,,,normal,RSSSF
+2003-0012,CFA,Saulo,,,normal,RSSSF
+2003-0012,CFA,Fabrício,,,normal,RSSSF
+2003-0012,CFA,Fábio,,,normal,RSSSF
+2003-0012,CFA,Ludson,,,normal,RSSSF
+2003-0012,Shallon,Perez,,,normal,RSSSF
+2003-0014,Genus,Pana,,,normal,RSSSF
+2003-0014,Guajará,Zezinho,,,normal,RSSSF
+2003-0014,Guajará,Zezinho,,,normal,RSSSF
+2003-0014,Guajará,Sandro,,,normal,RSSSF
+2003-0016,Guajará,Cesar Albino,,,normal,RSSSF
+2003-0016,Guajará,Zezinho,,,normal,RSSSF
+2003-0016,Guajará,Buchudo,,,normal,RSSSF
+2003-0016,CFA,Marcelo Souza,,,normal,RSSSF
+2003-0016,CFA,Saulo,,,normal,RSSSF
+2003-0016,CFA,Saulo,,,normal,RSSSF
+2003-0018,CFA,Saulo,,,normal,RSSSF
+2003-0018,CFA,Marcelo Souza,,,normal,RSSSF
+2003-0018,CFA,Marcelo Souza,,,normal,RSSSF
+2003-0018,CFA,Fabricio,,,normal,RSSSF
+2003-0018,CFA,Rodrigo Tutti,,,normal,RSSSF
+2003-0018,CFA,Edvan,,,normal,RSSSF
+2003-0019,CFA,Marcelo Souza,,,normal,RSSSF
+2003-0019,CFA,Bruno José,,,normal,RSSSF
+2003-0019,CFA,Gilmar,,,normal,RSSSF
+2003-0019,Genus,?,,,normal,RSSSF
+2003-0022,Ji-Paraná,Ednaldo,,,normal,RSSSF
+2003-0022,Ji-Paraná,Jorge Ifrain,,,normal,RSSSF
+2003-0022,Ji-Paraná,Cezinha,,,normal,RSSSF
+2003-0023,Vilhena,Juliano,,,normal,RSSSF
+2003-0024,União Cacoalense,Luciano,,,normal,RSSSF
+2003-0024,União Cacoalense,Luciano,,,normal,RSSSF
+2003-0024,União Cacoalense,Luciano,,,normal,RSSSF
+2003-0024,União Cacoalense,Luciano,,,normal,RSSSF
+2003-0024,União Cacoalense,Betinho,,,normal,RSSSF
+2003-0025,Pinheiros-RO,Bruno,,,normal,RSSSF
+2003-0025,Pinheiros-RO,Bruno,,,normal,RSSSF
+2003-0026,Ji-Paraná,Ifrain,,,normal,RSSSF
+2003-0026,Ji-Paraná,Ifrain,,,normal,RSSSF
+2003-0026,União Cacoalense,Jardel,,,normal,RSSSF
+2003-0027,Ji-Paraná,Dunant,,,normal,RSSSF
+2003-0029,Pinheiros-RO,Kurimba,,,normal,RSSSF
+2003-0029,União Cacoalense,Jardel,,,normal,RSSSF
+2003-0029,União Cacoalense,Luciano,,,normal,RSSSF
+2003-0029,União Cacoalense,Luciano,,,normal,RSSSF
+2003-0030,União Cacoalense,Wanderson,,,normal,RSSSF
+2003-0032,Ji-Paraná,Edvaldo,,,normal,RSSSF
+2003-0032,Ji-Paraná,Jorge Ifrain,,,normal,RSSSF
+2003-0033,Guajará,Agnaldo,,,normal,RSSSF
+2003-0034,Ji-Paraná,Jorge Ifrain,,,normal,RSSSF
+2003-0034,Ji-Paraná,Jorge Ifrain,,,normal,RSSSF
+2003-0034,Ji-Paraná,Denílson,,,normal,RSSSF
+2003-0034,CFA,Bruno José,,,normal,RSSSF
+2003-0034,CFA,Saulo,,,normal,RSSSF
+2003-0034,CFA,Roni,,,normal,RSSSF
+2003-0035,União Cacoalense,Anderson,,,normal,RSSSF
+2003-0035,União Cacoalense,Sílvio,,,normal,RSSSF
+2003-0035,União Cacoalense,Luciano,,,normal,RSSSF
+2003-0035,União Cacoalense,Jardel,,,normal,RSSSF
+2003-0035,União Cacoalense,Fio,,,normal,RSSSF
+2003-0035,Guajará,Ronildes,,,normal,RSSSF
+2003-0036,CFA,Saulo,,,normal,RSSSF
+2003-0036,Ji-Paraná,Ednaldo,,,normal,RSSSF
+2005-0001,União Cacoalense,Andrade,,,normal,RSSSF
+2005-0001,União Cacoalense,Andrade,,,normal,RSSSF
+2005-0001,União Cacoalense,Luciano,,,normal,RSSSF
+2005-0001,União Cacoalense,Tupã,,,normal,RSSSF
+2005-0001,União Cacoalense,Vladimir,,,normal,RSSSF
+2005-0002,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0002,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0002,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0002,Ji-Paraná,Augusto,,,normal,RSSSF
+2005-0002,Ji-Paraná,Souza,,,normal,RSSSF
+2005-0003,Vilhena,Jorge Efraim,,,normal,RSSSF
+2005-0003,Vilhena,Jorge Efraim,,,normal,RSSSF
+2005-0003,Vilhena,Jorge Efraim,,,normal,RSSSF
+2005-0003,Vilhena,Quintino,,,normal,RSSSF
+2005-0003,Vilhena,Edinaldo,,,normal,RSSSF
+2005-0004,Genus,Vagner,,,normal,RSSSF
+2005-0004,Genus,Vaguinho,,,normal,RSSSF
+2005-0004,Pimentense,Zé Antônio,,,normal,RSSSF
+2005-0005,Cruzeiro-RO,Marquinhos,,,normal,RSSSF
+2005-0005,Ji-Paraná,Souza,,,normal,RSSSF
+2005-0005,Ji-Paraná,Tarobáá,,,normal,RSSSF
+2005-0006,Shallon,Dudu,,,normal,RSSSF
+2005-0006,União Cacoalense,Jardel,,,normal,RSSSF
+2005-0007,Cruzeiro-RO,Vanderson,,,normal,RSSSF
+2005-0007,Shallon,Neguinho,,,normal,RSSSF
+2005-0007,Shallon,Batata,,,normal,RSSSF
+2005-0007,Shallon,Juninho,,,normal,RSSSF
+2005-0008,Vilhena,Jorge Efraim,,,normal,RSSSF
+2005-0008,Vilhena,Elinho,,,normal,RSSSF
+2005-0008,Vilhena,Edinaldo,,,normal,RSSSF
+2005-0009,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0010,Vilhena,Edvaldo,,,normal,RSSSF
+2005-0010,Vilhena,Elinho,,,normal,RSSSF
+2005-0010,Vilhena,Simônio,,,normal,RSSSF
+2005-0010,União Cacoalense,Keid,,,normal,RSSSF
+2005-0011,Genus,Babá,,,normal,RSSSF
+2005-0011,Cruzeiro-RO,Anderson Cleiton,,,normal,RSSSF
+2005-0012,Shallon,Gleidsson,,,normal,RSSSF
+2005-0012,Shallon,Wanderson,,,normal,RSSSF
+2005-0012,Shallon,Ernesto JUniãor,,,normal,RSSSF
+2005-0012,Pimentense,Luís Paulo,,,normal,RSSSF
+2005-0012,Pimentense,Marcus Vinícius,,,normal,RSSSF
+2005-0013,Cruzeiro-RO,Neto,,,normal,RSSSF
+2005-0014,União Cacoalense,Vladimir,,,normal,RSSSF
+2005-0014,Ji-Paraná,Souza,,,normal,RSSSF
+2005-0014,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0015,Vilhena,Simônio,,,normal,RSSSF
+2005-0015,Vilhena,Jonas,,,normal,RSSSF
+2005-0015,Genus,Sid,,,normal,RSSSF
+2005-0015,Genus,Chita,,,normal,RSSSF
+2005-0016,Pimentense,Marcus Vinícius,,,normal,RSSSF
+2005-0016,União Cacoalense,Zezinho,,,normal,RSSSF
+2005-0016,União Cacoalense,Leivinha,,,normal,RSSSF
+2005-0017,Genus,Marcos,,,normal,RSSSF
+2005-0018,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0018,Vilhena,Edinaldo,,,normal,RSSSF
+2005-0019,União Cacoalense,Saulo,,,normal,RSSSF
+2005-0019,União Cacoalense,Saulo,,,normal,RSSSF
+2005-0019,União Cacoalense,Vladimir,,,normal,RSSSF
+2005-0019,União Cacoalense,Leivinha,,,normal,RSSSF
+2005-0020,Vilhena,Carlos,,,normal,RSSSF
+2005-0020,Vilhena,Jorge Efraim,,,normal,RSSSF
+2005-0020,Vilhena,Hélio,,,normal,RSSSF
+2005-0020,Shallon,Ernesto,,,normal,RSSSF
+2005-0021,Ji-Paraná,Souza,,,normal,RSSSF
+2005-0021,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0021,Ji-Paraná,Heitor,,,normal,RSSSF
+2005-0021,Ji-Paraná,Heitor,,,normal,RSSSF
+2005-0021,Ji-Paraná,Tarobáá,,,normal,RSSSF
+2005-0022,União Cacoalense,Keid,,,normal,RSSSF
+2005-0022,União Cacoalense,Leivinha,,,normal,RSSSF
+2005-0022,União Cacoalense,Régis,,,normal,RSSSF
+2005-0023,Shallon,Gleidson,,,normal,RSSSF
+2005-0023,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0023,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0023,Ji-Paraná,Heitor,,,normal,RSSSF
+2005-0024,Cruzeiro-RO,Vanderson,,,normal,RSSSF
+2005-0024,Vilhena,Edinaldo,,,normal,RSSSF
+2005-0024,Vilhena,Quintino,,,normal,RSSSF
+2005-0025,União Cacoalense,Leivinha,,,normal,RSSSF
+2005-0025,União Cacoalense,Keid,,,normal,RSSSF
+2005-0025,União Cacoalense,Keid,,,normal,RSSSF
+2005-0025,União Cacoalense,Keid,,,normal,RSSSF
+2005-0026,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0026,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0026,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0026,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0026,Ji-Paraná,Souza,,,normal,RSSSF
+2005-0026,Ji-Paraná,Souza,,,normal,RSSSF
+2005-0026,Ji-Paraná,Wanderson,,,normal,RSSSF
+2005-0026,Ji-Paraná,Wanderson,,,normal,RSSSF
+2005-0026,Ji-Paraná,Heitor,,,normal,RSSSF
+2005-0026,Ji-Paraná,Tarobá,,,normal,RSSSF
+2005-0027,Pimentense,Luiz Paulo,,,normal,RSSSF
+2005-0027,Pimentense,Antônio Paiva,,,normal,RSSSF
+2005-0027,Genus,Renato,,,normal,RSSSF
+2005-0028,Shallon,Juninho,,,normal,RSSSF
+2005-0028,Shallon,Juninho,,,normal,RSSSF
+2005-0028,Shallon,Rafinha,,,normal,RSSSF
+2005-0028,Cruzeiro-RO,Ânderson,,,normal,RSSSF
+2005-0029,Vilhena,Edinaldo,,,normal,RSSSF
+2005-0029,Vilhena,Jorge Efraim,,,normal,RSSSF
+2005-0029,Vilhena,Cézar Baiano,,,normal,RSSSF
+2005-0029,Vilhena,Welber,,,normal,RSSSF
+2005-0030,Genus,Jorge Mercado,,,normal,RSSSF
+2005-0031,Genus,Chita,,,normal,RSSSF
+2005-0031,Genus,Chita,,,normal,RSSSF
+2005-0031,Genus,Chita,,,normal,RSSSF
+2005-0031,Genus,Edson,,,normal,RSSSF
+2005-0031,Genus,Jorge Mercado,,,normal,RSSSF
+2005-0031,Genus,Sid,,,normal,RSSSF
+2005-0031,Genus,Valmir,,,normal,RSSSF
+2005-0031,Genus,Valmir,,,normal,RSSSF
+2005-0031,Genus,Geovane,,,normal,RSSSF
+2005-0032,Pimentense,Adriano,,,normal,RSSSF
+2005-0032,Pimentense,Hugo,,,normal,RSSSF
+2005-0032,Shallon,Wanderson,,,normal,RSSSF
+2005-0033,União Cacoalense,Keid,,,normal,RSSSF
+2005-0033,União Cacoalense,Luciano,,,normal,RSSSF
+2005-0033,Vilhena,Expedito Júnior,,,normal,RSSSF
+2005-0033,Vilhena,Simônio,,,normal,RSSSF
+2005-0034,Ji-Paraná,Edelson,,,normal,RSSSF
+2005-0034,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0034,União Cacoalense,Leivinha,,,normal,RSSSF
+2005-0034,União Cacoalense,Leivinha,,,normal,RSSSF
+2005-0038,Shallon,Rafael,,,normal,RSSSF
+2005-0038,Shallon,Nilo,,,normal,RSSSF
+2005-0038,Shallon,Edvaldo,,,normal,RSSSF
+2005-0038,Genus,Edson,,,normal,RSSSF
+2005-0038,Genus,Chita,,,normal,RSSSF
+2005-0038,Genus,Jorge Mercado,,,normal,RSSSF
+2005-0038,Genus,Sid,,,normal,RSSSF
+2005-0039,Vilhena,Edinaldo,,,normal,RSSSF
+2005-0039,Vilhena,Edinaldo,,,normal,RSSSF
+2005-0039,Ji-Paraná,Heitor,,,normal,RSSSF
+2005-0040,Shallon,Bruno,,,normal,RSSSF
+2005-0040,Vilhena,Jorge Efraim,,,normal,RSSSF
+2005-0040,Vilhena,Jorge Efraim,,,normal,RSSSF
+2005-0040,Vilhena,Jorge Efraim,,,normal,RSSSF
+2005-0040,Vilhena,Miro,,,normal,RSSSF
+2005-0042,Genus,Chita,,,normal,RSSSF
+2005-0042,Genus,Pingo,,,normal,RSSSF
+2005-0042,Vilhena,Santos,,,normal,RSSSF
+2005-0042,Vilhena,Jonas,,,normal,RSSSF
+2005-0043,União Cacoalense,Totinga,,,normal,RSSSF
+2005-0043,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0043,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0044,Vilhena,Santos,,,normal,RSSSF
+2005-0044,Vilhena,Santos,,,normal,RSSSF
+2005-0044,Vilhena,Miro,,,normal,RSSSF
+2005-0045,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0045,Ji-Paraná,Cézar,,,normal,RSSSF
+2005-0045,Ji-Paraná,Fio,,,normal,RSSSF
+2005-0045,Ji-Paraná,Souza,,,normal,RSSSF
+2005-0046,Ji-Paraná,Cézar,54,,penalti,RSSSF
+2005-0046,Ji-Paraná,Toninho,71,,normal,RSSSF
+2005-0046,Vilhena,Jorge Efraim,26,,normal,RSSSF
+2005-0047,Vilhena,Tarobá/OG,11,,normal,RSSSF
+2005-0047,Vilhena,Jorge Efraim,21,,penalti,RSSSF
+2005-0047,Vilhena,Miro,50,,normal,RSSSF
+2005-0047,Vilhena,Elinho,84,,normal,RSSSF
+2005-0047,Ji-Paraná,Cézar,7,,normal,RSSSF
+2005-0047,Ji-Paraná,Robert,75,,normal,RSSSF
+2006-0042,Ulbra-RO,César,,,normal,RSSSF
+2006-0042,Ulbra-RO,César,,,normal,RSSSF
+2006-0042,Ulbra-RO,César,,,normal,RSSSF
+2006-0042,Ulbra-RO,César,,,normal,RSSSF
+2006-0042,Ulbra-RO,César,,,normal,RSSSF
+2006-0042,Ulbra-RO,César,,,normal,RSSSF
+2006-0042,Ulbra-RO,Lima,,,normal,RSSSF
+2006-0042,Ulbra-RO,Lima,,,normal,RSSSF
+2006-0042,Ulbra-RO,Lima,,,normal,RSSSF
+2006-0042,Ulbra-RO,Lima,,,normal,RSSSF
+2006-0042,Ulbra-RO,Edelson,,,normal,RSSSF
+2006-0042,Ulbra-RO,Edelson,,,normal,RSSSF
+2006-0042,Ulbra-RO,Roney,,,normal,RSSSF
+2006-0042,Ulbra-RO,Roney,,,normal,RSSSF
+2006-0042,Ulbra-RO,Fio,,,normal,RSSSF
+2006-0042,Ulbra-RO,Fio,,,normal,RSSSF
+2006-0042,Ulbra-RO,Da Costa,,,normal,RSSSF
+2006-0042,Ulbra-RO,Ramon,,,normal,RSSSF
+2006-0042,Ulbra-RO,Silmar,,,normal,RSSSF
+2006-0042,Ulbra-RO,Diego Villela,,,normal,RSSSF
+2006-0042,Ulbra-RO,Rudson,,,normal,RSSSF
+2010-0005,Shallon,Kastor,45,3,normal,RSSSF
+2010-0005,Genus,Edílson,52,,normal,RSSSF
+2010-0006,Ariquemes,Cezar,,,normal,RSSSF
+2010-0006,Ariquemes,Saulo,,,normal,RSSSF
+2010-0006,Cruzeiro-RO,Renato,,,normal,RSSSF
+2010-0007,Rolim de Moura,Abílio,23,,normal,RSSSF
+2010-0007,Vilhena,Edílson Pereira,67,,normal,RSSSF
+2010-0008,Espigão,Geílson,,,normal,RSSSF
+2010-0008,Moto Clube-RO,Alex Carioca,,,normal,RSSSF
+2010-0008,Moto Clube-RO,Alex Carioca,,,normal,RSSSF
+2010-0008,Moto Clube-RO,Alex Carioca,,,normal,RSSSF
+2010-0008,Moto Clube-RO,Marcos Canhoto,,,normal,RSSSF
+2010-0008,Moto Clube-RO,Pipa,,,normal,RSSSF
+2010-0011,Rolim de Moura,Abílio,,,normal,RSSSF
+2010-0011,Rolim de Moura,Abílio,,,normal,RSSSF
+2010-0011,Rolim de Moura,Fernandinho,,,normal,RSSSF
+2010-0011,Espigão,Abelar,,,normal,RSSSF
+2010-0012,Moto Clube-RO,Marcos Canhoto,,,normal,RSSSF
+2010-0012,Ariquemes,Sharlon,,,normal,RSSSF
+2010-0012,Ariquemes,Tardeli,,,normal,RSSSF
+2010-0014,Vilhena,Edinho,85,,contra,RSSSF
+2010-0014,Vilhena,Souza,17,,normal,RSSSF
+2010-0014,Vilhena,Augusto César,23,,normal,RSSSF
+2010-0014,Vilhena,Augusto César,44,,normal,RSSSF
+2010-0014,Vilhena,Elsinho,46,,normal,RSSSF
+2010-0014,Vilhena,Elsinho,52,,normal,RSSSF
+2010-0014,Vilhena,Pereira,82,,normal,RSSSF
+2010-0014,Vilhena,Rui,84,,normal,RSSSF
+2010-0014,Vilhena,Edilson Pereira,88,,normal,RSSSF
+2010-0020,Espigão,Reinaldo,78,,normal,RSSSF
+2010-0020,Espigão,Aderlan,90,,normal,RSSSF
+2010-0021,Rolim de Moura,Abimael,,,normal,RSSSF
+2010-0021,Rolim de Moura,Abílio,,,normal,RSSSF
+2010-0021,Rolim de Moura,Gil,,,normal,RSSSF
+2010-0021,Genus,Grafite,,,normal,RSSSF
+2010-0022,Ariquemes,Marcone,,,normal,RSSSF
+2010-0022,Ariquemes,Reinaldo,,,normal,RSSSF
+2010-0023,Vilhena,Erivelton,,,normal,RSSSF
+2010-0023,Vilhena,Edílson Pereira,,,normal,RSSSF
+2010-0023,Vilhena,Augusto Cesar,,,normal,RSSSF
+2010-0024,Moto Clube-RO,Alex Carioca,10,,normal,RSSSF
+2010-0024,Moto Clube-RO,Alex Carioca,35,,normal,RSSSF
+2010-0024,Moto Clube-RO,Dilson,47,,normal,RSSSF
+2010-0024,Moto Clube-RO,Quel,55,,normal,RSSSF
+2010-0024,Moto Clube-RO,Del,61,,normal,RSSSF
+2010-0024,Moto Clube-RO,Jiuliano,77,,normal,RSSSF
+2010-0024,Moto Clube-RO,Jiuliano,86,,normal,RSSSF
+2010-0024,Moto Clube-RO,Pipa,80,,normal,RSSSF
+2010-0025,Shallon,Palermo,41,,normal,RSSSF
+2010-0025,Rolim de Moura,Paulinho,59,,normal,RSSSF
+2010-0025,Rolim de Moura,Paulinho,81,,normal,RSSSF
+2010-0026,Ariquemes,Léo,12,,contra,RSSSF
+2010-0026,Ariquemes,Saulo,56,,normal,RSSSF
+2010-0026,Ariquemes,Biro,68,,normal,RSSSF
+2010-0026,Ariquemes,Tardelli,84,,normal,RSSSF
+2010-0027,Vilhena,Edílson Pereira,17,,normal,RSSSF
+2010-0028,Cruzeiro-RO,Thiago Vela,15,,normal,RSSSF
+2010-0028,Espigão,Claudinho,21,,normal,RSSSF
+2010-0028,Espigão,Reinaldo,29,,normal,RSSSF
+2010-0028,Espigão,Reinaldo,38,,normal,RSSSF
+2010-0028,Espigão,Aloisio,35,,normal,RSSSF
+2010-0028,Espigão,Aloisio,87,,normal,RSSSF
+2010-0028,Espigão,Aderlan,90,1,normal,RSSSF
+2010-0030,Cruzeiro-RO,Jeferson Lopes,16,,normal,RSSSF
+2010-0030,Cruzeiro-RO,Jeferson Lopes,33,,penalti,RSSSF
+2010-0030,Genus,Vada,20,,normal,RSSSF
+2010-0030,Genus,Pinduca,28,,normal,RSSSF
+2010-0030,Genus,Pablo,30,,penalti,RSSSF
+2010-0030,Genus,Rinaldo,57,,normal,RSSSF
+2010-0030,Genus,Ganso,87,,normal,RSSSF
+2010-0032,Shallon,Castor,39,,normal,RSSSF
+2010-0032,Ariquemes,Henrique,12,,normal,RSSSF
+2010-0032,Ariquemes,Tardelli,6,,normal,RSSSF
+2010-0033,Ariquemes,César Baiano,45,,normal,RSSSF
+2010-0033,Ariquemes,Rafael,64,,normal,RSSSF
+2010-0034,Vilhena,Marcelo Soares,52,,normal,RSSSF
+2010-0034,Vilhena,Marcelo Soares,84,,normal,RSSSF
+2010-0034,Rolim de Moura,Fialho,20,,normal,RSSSF
+2010-0034,Rolim de Moura,Fialho,71,,normal,RSSSF
+2010-0035,Genus,Pinduca,,,normal,RSSSF
+2010-0035,Genus,Anderson,45,1,normal,RSSSF
+2010-0035,Genus,Rinaldo,54,,normal,RSSSF
+2010-0035,Shallon,Kastor,22,,normal,RSSSF
+2010-0035,Shallon,Castro,60,,normal,RSSSF
+2010-0036,Espigão,Aderlan,8,,normal,RSSSF
+2010-0036,Espigão,Rincon,61,,normal,RSSSF
+2010-0036,Espigão,Claudinho,66,,normal,RSSSF
+2010-0037,Shallon,Castor,12,,normal,RSSSF
+2010-0037,Shallon,Diego Flores,22,,normal,RSSSF
+2010-0037,Shallon,Diego Flores,40,,normal,RSSSF
+2010-0037,Shallon,João Mauri,77,,normal,RSSSF
+2010-0037,Cruzeiro-RO,Thiago Vela,8,,normal,RSSSF
+2010-0038,Genus,Anderson,38,,penalti,RSSSF
+2010-0038,Vilhena,Jessé,8,,normal,RSSSF
+2010-0038,Vilhena,Luizinho,77,,normal,RSSSF
+2010-0038,Vilhena,Souza,81,,normal,RSSSF
+2010-0041,Moto Clube-RO,Bruno Braúna,,,normal,RSSSF
+2010-0041,Moto Clube-RO,Pipa,43,,normal,RSSSF
+2010-0041,Genus,Rinaldo,35,,normal,RSSSF
+2010-0042,Vilhena,Raul,,,normal,RSSSF
+2010-0042,Vilhena,Edilson,,,normal,RSSSF
+2010-0042,Vilhena,Marcelo Soares,,,normal,RSSSF
+2010-0042,Vilhena,Augusto César,,,normal,RSSSF
+2010-0042,Vilhena,Cabixi,,,normal,RSSSF
+2010-0043,Rolim de Moura,Fernandinho,24,,normal,RSSSF
+2010-0043,Rolim de Moura,Paulinho,41,,normal,RSSSF
+2010-0043,Rolim de Moura,Paulinho,52,,normal,RSSSF
+2010-0043,Rolim de Moura,Gil,90,,normal,RSSSF
+2010-0044,Shallon,Lento,61,,normal,RSSSF
+2010-0044,Espigão,Geílson,39,,normal,RSSSF
+2010-0044,Espigão,Lulu,54,,normal,RSSSF
+2010-0045,Shallon,João Mauri,15,,normal,RSSSF
+2010-0045,Shallon,João Mauri,74,,normal,RSSSF
+2010-0045,Moto Clube-RO,Alex Carioca,44,,penalti,RSSSF
+2010-0045,Moto Clube-RO,Bruno Brauna,45,6,normal,RSSSF
+2010-0045,Moto Clube-RO,Robi,73,,normal,RSSSF
+2010-0047,Ariquemes,Marcone,86,,normal,RSSSF
+2010-0047,Vilhena,Jessé,78,,normal,RSSSF
+2010-0048,Rolim de Moura,Fernandinho,7,,normal,RSSSF
+2010-0048,Rolim de Moura,Gil,17,,normal,RSSSF
+2010-0048,Rolim de Moura,Gil,36,,normal,RSSSF
+2010-0048,Rolim de Moura,Fialho,63,,normal,RSSSF
+2010-0048,Rolim de Moura,Paulinho,71,,normal,RSSSF
+2010-0049,Moto Clube-RO,Marcos Canhoto,,,normal,RSSSF
+2010-0049,Moto Clube-RO,Marcos Canhoto,,,normal,RSSSF
+2010-0049,Moto Clube-RO,André Merenda,,,normal,RSSSF
+2010-0049,Moto Clube-RO,Guarate,,,normal,RSSSF
+2010-0049,Cruzeiro-RO,Brasília,,,normal,RSSSF
+2010-0049,Cruzeiro-RO,Bruno,,,normal,RSSSF
+2010-0057,Ariquemes,Henrique,2,,normal,RSSSF
+2010-0057,Rolim de Moura,Paulinho,80,,normal,RSSSF
+2010-0058,Espigão,Aderlan,85,,normal,RSSSF
+2010-0059,Rolim de Moura,Fernandinho,35,,normal,RSSSF
+2010-0059,Rolim de Moura,Abilio,70,,normal,RSSSF
+2010-0059,Ariquemes,César Baiano,58,,penalti,RSSSF
+2010-0059,Ariquemes,Marcone,90,2,normal,RSSSF
+2010-0060,Vilhena,Souza,27,,normal,RSSSF
+2010-0060,Vilhena,Thiaguinho,86,,normal,RSSSF
+2010-0061,Ariquemes,César Baiano,34,,penalti,RSSSF
+2010-0061,Vilhena,Souza,25,,normal,RSSSF
+2010-0061,Vilhena,Marcelo Soares,84,,normal,RSSSF
+2010-0062,Vilhena,Edilson,5,,normal,RSSSF
+2010-0062,Vilhena,Edilson,39,,normal,RSSSF
+2010-0062,Vilhena,Souza,51,,normal,RSSSF
+2010-0062,Ariquemes,Cezar Baiano,19,,penalti,RSSSF
+2010-0062,Ariquemes,Andrade,81,,normal,RSSSF
+2010-0062,Ariquemes,Tardelli,84,,normal,RSSSF
+2014-0001,Ji-Paraná,Dan,26,,normal,RSSSF
+2014-0001,Ji-Paraná,Dan,76,,normal,RSSSF
+2014-0002,Vilhena,Wallace,12,,normal,RSSSF
+2014-0002,Vilhena,Wallace,72,,normal,RSSSF
+2014-0002,Vilhena,Edilsinho,48,,normal,RSSSF
+2014-0003,União Cacoalense,Guilherme,61,,normal,RSSSF
+2014-0003,União Cacoalense,Guilherme,79,,normal,RSSSF
+2014-0003,Pimentense,Ronald,67,,normal,RSSSF
+2014-0004,Ariquemes,Souza,9,,normal,RSSSF
+2014-0004,Ariquemes,Edson Bahia,30,,normal,RSSSF
+2014-0004,Ariquemes,Edson Bahia,71,,falta,RSSSF
+2014-0004,União Cacoalense,João Paulo,69,,normal,RSSSF
+2014-0005,Vilhena,Edilsinho,83,,normal,RSSSF
+2014-0005,Vilhena,Edilsinho,90,,normal,RSSSF
+2014-0006,União Cacoalense,Keide,18,,normal,RSSSF
+2014-0006,União Cacoalense,Michel,27,,normal,RSSSF
+2014-0006,União Cacoalense,Bruno,49,,normal,RSSSF
+2014-0006,Rolim de Moura,Robson Lino,10,,normal,RSSSF
+2014-0006,Rolim de Moura,Cissé,13,,normal,RSSSF
+2014-0006,Rolim de Moura,Gerson,88,,normal,RSSSF
+2014-0007,Ariquemes,Matheus,30,,normal,RSSSF
+2014-0008,União Cacoalense,Rodrigo,79,,normal,RSSSF
+2014-0008,Genus,Nê,55,,contra,RSSSF
+2014-0008,Genus,Ricardo,70,,falta,RSSSF
+2014-0009,Ariquemes,Souza,4,,normal,RSSSF
+2014-0010,Pimentense,Nino,25,,normal,RSSSF
+2014-0010,Pimentense,Careca,40,,normal,RSSSF
+2014-0011,Pimentense,Fernandão,24,,normal,RSSSF
+2014-0011,Pimentense,Careca,51,,normal,RSSSF
+2014-0011,Pimentense,Careca,70,,normal,RSSSF
+2014-0011,Pimentense,Alex Lennon,81,,normal,RSSSF
+2014-0012,Rolim de Moura,Felipinho,52,,normal,RSSSF
+2014-0012,Ariquemes,Magno Ribeiro,90,2,normal,RSSSF
+2014-0013,União Cacoalense,Ito,20,,normal,RSSSF
+2014-0013,União Cacoalense,Ito,22,,normal,RSSSF
+2014-0013,União Cacoalense,Ito,63,,normal,RSSSF
+2014-0013,União Cacoalense,Ito,81,,normal,RSSSF
+2014-0013,União Cacoalense,Rodrigo,50,,normal,RSSSF
+2014-0013,Ji-Paraná,Demétrius,57,,normal,RSSSF
+2014-0014,Rolim de Moura,Cleiton,47,,normal,RSSSF
+2014-0015,Ariquemes,Souza,62,,normal,RSSSF
+2014-0016,Vilhena,Wallace,41,,normal,RSSSF
+2014-0016,Vilhena,Edilsinho,56,,penalti,RSSSF
+2014-0016,Vilhena,Sandro,74,,normal,RSSSF
+2014-0016,União Cacoalense,Ailton,79,,normal,RSSSF
+2014-0017,Vilhena,Junior,75,,normal,RSSSF
+2014-0018,Pimentense,Alex Lennon,15,,normal,RSSSF
+2014-0018,Pimentense,Alex Lennon,39,,normal,RSSSF
+2014-0018,Pimentense,Alex Bahia,49,,normal,RSSSF
+2014-0018,Pimentense,Everton,60,,normal,RSSSF
+2014-0018,Pimentense,Geílson,63,,normal,RSSSF
+2014-0018,Rolim de Moura,Nino,53,,contra,RSSSF
+2014-0018,Rolim de Moura,Cleiton,2,,normal,RSSSF
+2014-0018,Rolim de Moura,Wellington,90,1,normal,RSSSF
+2014-0019,Rolim de Moura,Maicon,42,,normal,RSSSF
+2014-0019,Genus,Roger,86,,normal,RSSSF
+2014-0019,Genus,Richard,90,,normal,RSSSF
+2014-0020,Ariquemes,Matheus,33,,normal,RSSSF
+2014-0020,Ariquemes,Magno Ribeiro,36,,normal,RSSSF
+2014-0020,Ariquemes,Souza,69,,normal,RSSSF
+2014-0021,Pimentense,Alex,82,,normal,RSSSF
+2014-0021,Vilhena,Wallace,43,,normal,RSSSF
+2014-0022,Genus,Marcos Canhoto,19,,normal,RSSSF
+2014-0022,Genus,Ricardo,34,,normal,RSSSF
+2014-0022,Genus,Luís Cláudio,73,,normal,RSSSF
+2014-0022,Ji-Paraná,Dan,71,,normal,RSSSF
+2014-0023,Pimentense,Geílson,10,,normal,RSSSF
+2014-0023,Pimentense,Careca,13,,normal,RSSSF
+2014-0023,Pimentense,Careca,17,,normal,RSSSF
+2014-0023,União Cacoalense,Nino,72,,normal,RSSSF
+2014-0023,União Cacoalense,Nino,80,,contra,RSSSF
+2014-0024,Genus,Raik,43,,normal,RSSSF
+2014-0024,Genus,Luís Cláudio,44,,normal,RSSSF
+2014-0024,Rolim de Moura,Robson Lino,19,,normal,RSSSF
+2014-0025,Ji-Paraná,Rafael Pato,7,,normal,RSSSF
+2014-0025,Ji-Paraná,Maranhão,90,1,normal,RSSSF
+2014-0025,Vilhena,Cabixi,12,,normal,RSSSF
+2014-0025,Vilhena,João Leandro,32,,normal,RSSSF
+2014-0025,Vilhena,Junior,45,,normal,RSSSF
+2014-0025,Vilhena,Roallase,88,,normal,RSSSF
+2014-0026,União Cacoalense,Francis,27,,normal,RSSSF
+2014-0026,União Cacoalense,Adriano,72,,normal,RSSSF
+2014-0027,Genus,Claudio Paulista,37,,normal,RSSSF
+2014-0027,Ariquemes,Robson,26,,normal,RSSSF
+2014-0027,Ariquemes,Edson Bahia,39,,normal,RSSSF
+2014-0027,Ariquemes,Matheus,69,,normal,RSSSF
+2014-0028,Vilhena,Cabixi,62,,normal,RSSSF
+2014-0028,Vilhena,Cabixi,90,7,normal,RSSSF
+2014-0029,Rolim de Moura,Kaíque,,,normal,RSSSF
+2014-0029,Rolim de Moura,Robson Lino,76,,normal,RSSSF
+2014-0029,Rolim de Moura,Robson Lino,90,1,normal,RSSSF
+2014-0030,Genus,Choco,10,,normal,RSSSF
+2014-0030,Genus,Fernandinho,48,,normal,RSSSF
+2014-0030,União Cacoalense,Guilherme,84,,normal,RSSSF
+2014-0030,União Cacoalense,Rivaldo,89,,normal,RSSSF
+2014-0032,Ji-Paraná,Roberto,62,,normal,RSSSF
+2014-0032,Pimentense,Douglas,57,,normal,RSSSF
+2014-0032,Pimentense,Júlio Brasília,87,,normal,RSSSF
+2014-0033,Rolim de Moura,Robson Lino,84,,penalti,RSSSF
+2014-0034,Genus,Eduardo,22,,normal,RSSSF
+2014-0034,Pimentense,Maranhão,79,,normal,RSSSF
+2014-0035,Ariquemes,Souza,6,,normal,RSSSF
+2014-0035,Ariquemes,Souza,55,,normal,RSSSF
+2014-0035,Ariquemes,Diego Siqueira,38,,normal,RSSSF
+2014-0035,Rolim de Moura,João Medeiros,31,,normal,RSSSF
+2014-0036,Ji-Paraná,Athos,49,,normal,RSSSF
+2014-0036,União Cacoalense,Danilo,64,,normal,RSSSF
+2014-0036,União Cacoalense,Ailton,69,,normal,RSSSF
+2014-0037,Ji-Paraná,Pítico,24,,normal,RSSSF
+2014-0037,Rolim de Moura,Batista,63,,normal,RSSSF
+2014-0038,Vilhena,Gilsinho,6,,normal,RSSSF
+2014-0038,Vilhena,Edilsinho,34,,normal,RSSSF
+2014-0038,Vilhena,Cabixi,44,,normal,RSSSF
+2014-0039,Pimentense,Geílson,52,,normal,RSSSF
+2014-0039,Pimentense,Careca,66,,normal,RSSSF
+2014-0040,Ariquemes,Souza,16,,normal,RSSSF
+2014-0040,Ariquemes,Talisson,34,,normal,RSSSF
+2014-0040,Ariquemes,Cesar,57,,normal,RSSSF
+2014-0040,Ariquemes,Diego Siqueira,65,,normal,RSSSF
+2014-0041,Rolim de Moura,Felipinho,3,,normal,RSSSF
+2014-0041,Rolim de Moura,Felipinho,28,,normal,RSSSF
+2014-0041,Pimentense,Oliveira,1,,normal,RSSSF
+2014-0042,Genus,Choco,45,1,normal,RSSSF
+2014-0042,Vilhena,Cabixi,2,,normal,RSSSF
+2014-0042,Vilhena,Cabixi,32,,normal,RSSSF
+2014-0043,Vilhena,Jal,90,1,normal,RSSSF
+2014-0044,Pimentense,Careca,31,,normal,RSSSF
+2014-0044,Pimentense,Geílson,90,1,normal,RSSSF
+2014-0044,Ariquemes,Edson Bahia,4,,normal,RSSSF
+2014-0044,Ariquemes,Edson Bahia,42,,normal,RSSSF
+2014-0044,Ariquemes,Edson Bahia,79,,normal,RSSSF
+2014-0044,Ariquemes,Souza,13,,normal,RSSSF
+2014-0044,Ariquemes,Souza,88,,normal,RSSSF
+2014-0045,Vilhena,Cabixi,48,,normal,RSSSF
+2014-0045,Vilhena,Roallase,83,,normal,RSSSF
+2014-0046,Pimentense,Júlio Brasília,49,,normal,RSSSF
+2014-0048,Vilhena,Edilsinho,51,,normal,RSSSF
+2015-0001,Ji-Paraná,Rodolfo,1,,normal,RSSSF
+2015-0001,Ji-Paraná,Leandro Rodrigues,55,,normal,RSSSF
+2015-0001,Ji-Paraná,André Morozini,65,,normal,RSSSF
+2015-0002,Vilhena,Salatiel,14,,normal,RSSSF
+2015-0003,Ariquemes,Cesar,35,,normal,RSSSF
+2015-0003,Ariquemes,Cezinha,61,,normal,RSSSF
+2015-0004,Vilhena,Salatiel,35,,normal,RSSSF
+2015-0004,Ariquemes,Roalisse,44,,normal,RSSSF
+2015-0005,Ji-Paraná,Leandro Rodrigues,90,4,normal,RSSSF
+2015-0006,Ji-Paraná,André Morozini,55,,normal,RSSSF
+2015-0006,Vilhena,Rai,4,,normal,RSSSF
+2015-0007,Ariquemes,Rob,27,,normal,RSSSF
+2015-0007,Genus,Maicon,37,,normal,RSSSF
+2015-0009,Genus,Maicon,76,,normal,RSSSF
+2015-0009,Ji-Paraná,Rodolfo,61,,normal,RSSSF
+2015-0010,Vilhena,Diego Siqueira,34,,normal,RSSSF
+2015-0010,Vilhena,Souza,56,,normal,RSSSF
+2015-0010,Vilhena,Souza,65,,normal,RSSSF
+2015-0010,Vilhena,Cabixi,84,,normal,RSSSF
+2015-0011,Ji-Paraná,André Morozini,46,,normal,RSSSF
+2015-0011,Vilhena,Cabixi,38,,penalti,RSSSF
+2015-0012,Vilhena,Cabixi,22,,normal,RSSSF
+2015-0012,Vilhena,Cabixi,72,,normal,RSSSF
+2015-0012,Vilhena,Edilsinho,51,,normal,RSSSF
+2015-0012,Vilhena,Salatiel,86,,normal,RSSSF
+2015-0013,Genus,Fernandinho,18,,normal,RSSSF
+2015-0013,Genus,Tharles,41,,normal,RSSSF
+2015-0013,Genus,Tharles,89,,normal,RSSSF
+2015-0013,Genus,Alex,44,,falta,RSSSF
+2015-0014,Ariquemes,Lenno,23,,normal,RSSSF
+2015-0014,Ariquemes,Lenno,64,,normal,RSSSF
+2015-0014,Ariquemes,Careca,56,,normal,RSSSF
+2015-0014,Ariquemes,Rob,83,,normal,RSSSF
+2015-0016,Vilhena,Henrique,16,,normal,RSSSF
+2015-0017,Ji-Paraná,Leandro Rodrigues,21,,normal,RSSSF
+2015-0017,Ji-Paraná,Alan,36,,normal,RSSSF
+2015-0017,Ji-Paraná,Róbson Baiano,81,,normal,RSSSF
+2015-0017,Ji-Paraná,Rodolfo,87,,normal,RSSSF
+2015-0018,Vilhena,Roallase,52,,normal,RSSSF
+2015-0019,Genus,Fernandinho,86,,normal,RSSSF
+2015-0019,Genus,João Pedro,89,,normal,RSSSF
+2015-0020,Vilhena,Edilsinho,33,,falta,RSSSF
+2015-0020,Vilhena,Cabixi,52,,normal,RSSSF
+2015-0020,Vilhena,Salatiel,86,,normal,RSSSF
+2015-0020,Ji-Paraná,Washington,66,,falta,RSSSF
+2015-0021,Vilhena,Salatiel,64,,normal,RSSSF
+2015-0021,Vilhena,Roallase,68,,normal,RSSSF
+2015-0021,Vilhena,Jonatas,80,,normal,RSSSF
+2015-0021,Vilhena,Maicon,85,,normal,RSSSF
+2015-0022,Ji-Paraná,Bruninho,47,,normal,RSSSF
+2015-0022,Genus,Fernandinho,16,,normal,RSSSF
+2015-0022,Genus,Jobert,35,,normal,RSSSF
+2015-0022,Genus,Dimas,86,,normal,RSSSF
+2015-0023,Genus,Fernandinho,65,,normal,RSSSF
+2015-0024,Vilhena,Cabixi,90,3,normal,RSSSF
+2015-0024,Genus,Tharles,16,,normal,RSSSF
+2015-0025,Genus,Tharles,7,,normal,RSSSF
+2015-0025,Genus,Tharles,38,,normal,RSSSF
+2015-0025,Vilhena,Cabixi,63,,normal,RSSSF
+2015-0026,Vilhena,Edilsinho,10,,normal,RSSSF
+2015-0026,Vilhena,Cabixi,40,,normal,RSSSF
+2015-0026,Vilhena,Cabixi,66,,normal,RSSSF
+2015-0026,Genus,Fernandinho,50,,penalti,RSSSF
+2015-0026,Genus,Thiago Xuxa,60,,normal,RSSSF
+2015-0026,Genus,Thiago Xuxa,67,,normal,RSSSF
+2015-0026,Genus,Guarate,79,,normal,RSSSF
+2016-0001,Rolim de Moura,Michael,47,,normal,RSSSF
+2016-0001,Rolim de Moura,Robson Lino,55,,normal,RSSSF
+2016-0001,Rolim de Moura,Luan,75,,normal,RSSSF
+2016-0001,Ji-Paraná,Marlon,86,,contra,RSSSF
+2016-0002,Guajará,Tanaka,33,,normal,RSSSF
+2016-0002,Rondoniense,Marco Aurélio 'Bochecha',12,,normal,RSSSF
+2016-0003,Genus,Vitão,61,,normal,RSSSF
+2016-0003,Genus,Carlinhos,90,1,normal,RSSSF
+2016-0003,Genus,Alex,90,,penalti,RSSSF
+2016-0004,Ariquemes,Gustavo,24,,normal,RSSSF
+2016-0005,Armazém Morumbi,Belovy,90,3,normal,RSSSF
+2016-0005,Genus,Cabixi,18,,normal,RSSSF
+2016-0005,Genus,Rob,82,,normal,RSSSF
+2016-0006,Ariquemes,Kastor,33,,normal,RSSSF
+2016-0006,Ariquemes,Assis,65,,falta,RSSSF
+2016-0007,Rondoniense,Rerison,36,,normal,RSSSF
+2016-0007,Rondoniense,Rerison,61,,normal,RSSSF
+2016-0007,Rondoniense,Marco Aurélio 'Bochecha',47,,normal,RSSSF
+2016-0008,Real Ariquemes,Gustavo,71,,normal,RSSSF
+2016-0009,Guajará,Pelezinho,81,,normal,RSSSF
+2016-0009,Rolim de Moura,Michel,35,,penalti,RSSSF
+2016-0010,Rondoniense,João Paulo,9,,normal,RSSSF
+2016-0010,Rondoniense,Lucas Freire,26,,normal,RSSSF
+2016-0011,Real Ariquemes,Gustavo,7,,normal,RSSSF
+2016-0011,Real Ariquemes,Figurinha,67,,normal,RSSSF
+2016-0012,Ji-Paraná,Lambari,3,,normal,RSSSF
+2016-0012,Ji-Paraná,Tião Poneis,78,,normal,RSSSF
+2016-0012,Armazém Morumbi,Thiago,30,,normal,RSSSF
+2016-0012,Armazém Morumbi,Belovy,83,,penalti,RSSSF
+2016-0013,Genus,Tcharlles,22,,normal,RSSSF
+2016-0013,Genus,Tcharlles,27,,normal,RSSSF
+2016-0013,Genus,Cabixi,85,,normal,RSSSF
+2016-0014,Armazém Morumbi,Guga,33,,normal,RSSSF
+2016-0014,Armazém Morumbi,Ronaldo,66,,normal,RSSSF
+2016-0014,Guajará,Anderson,21,,normal,RSSSF
+2016-0014,Guajará,Testa,87,,normal,RSSSF
+2016-0016,Rondoniense,Marco Aurélio 'Bochecha',1,,normal,RSSSF
+2016-0016,Rondoniense,Robert,81,,normal,RSSSF
+2016-0016,Rondoniense,Lenno,90,,normal,RSSSF
+2016-0016,Ariquemes,Kastor,40,,normal,RSSSF
+2016-0017,Rolim de Moura,Luan,35,,normal,RSSSF
+2016-0017,Rolim de Moura,Matheus Carvalho,54,,normal,RSSSF
+2016-0017,Armazém Morumbi,Parrudo,26,,normal,RSSSF
+2016-0017,Armazém Morumbi,Thiago,84,,normal,RSSSF
+2016-0018,Genus,Fernandinho,24,,normal,RSSSF
+2016-0018,Genus,Wellington,66,,normal,RSSSF
+2016-0019,Real Ariquemes,Lucas,,,normal,RSSSF
+2016-0019,Rondoniense,Lucas Freire,,,normal,RSSSF
+2016-0020,Guajará,Tanaka,46,,penalti,RSSSF
+2016-0022,Ji-Paraná,Lambari,11,,normal,RSSSF
+2016-0022,Ji-Paraná,Lambari,57,,normal,RSSSF
+2016-0022,Ji-Paraná,Douglas,54,,normal,RSSSF
+2016-0022,Ji-Paraná,Róbson Baiano,59,,normal,RSSSF
+2016-0022,Ji-Paraná,Róbson Baiano,72,,normal,RSSSF
+2016-0022,Guajará,Anderson,19,,normal,RSSSF
+2016-0022,Guajará,Tanaka,68,,normal,RSSSF
+2016-0023,Rondoniense,Marco Aurélio 'Bochecha',67,,normal,RSSSF
+2016-0023,Rondoniense,Marco Aurélio 'Bochecha',86,,normal,RSSSF
+2016-0023,Rolim de Moura,Adriano,14,,normal,RSSSF
+2016-0024,Ariquemes,Felipe,12,,normal,RSSSF
+2016-0024,Ariquemes,Felipe,49,,normal,RSSSF
+2016-0024,Genus,Wellington,40,,normal,RSSSF
+2016-0024,Genus,Wellington,72,,normal,RSSSF
+2016-0024,Genus,Alex,66,,normal,RSSSF
+2016-0025,Rondoniense,Marco Aurélio 'Bochecha',4,,penalti,RSSSF
+2016-0025,Rondoniense,Marco Aurélio 'Bochecha',7,,normal,RSSSF
+2016-0025,Rondoniense,Marco Aurélio 'Bochecha',37,,normal,RSSSF
+2016-0025,Rondoniense,Marco Aurélio 'Bochecha',85,,penalti,RSSSF
+2016-0025,Rondoniense,Cássio,28,,normal,RSSSF
+2016-0026,Guajará,Tanaka,71,,normal,RSSSF
+2016-0026,Genus,Tcharlles,13,,normal,RSSSF
+2016-0026,Genus,Rob,46,,normal,RSSSF
+2016-0026,Genus,Dodô,74,,normal,RSSSF
+2016-0027,Real Ariquemes,Lucas Andrade,33,,normal,RSSSF
+2016-0027,Real Ariquemes,Figurinha,71,,normal,RSSSF
+2016-0027,Real Ariquemes,Figurinha,78,,normal,RSSSF
+2016-0027,Real Ariquemes,Eduardo Costa,90,1,normal,RSSSF
+2016-0028,Ariquemes,Andrey,70,,normal,RSSSF
+2016-0028,Ariquemes,Andrey,83,,normal,RSSSF
+2016-0029,Rondoniense,Fernandinho,34,,normal,RSSSF
+2016-0029,Genus,Júlio Cesar,45,,normal,RSSSF
+2016-0031,Guajará,Anderson,,,normal,RSSSF
+2016-0031,Real Ariquemes,Figurinha,,,normal,RSSSF
+2016-0032,Ji-Paraná,Jailson,29,,normal,RSSSF
+2016-0032,Rondoniense,Lenno,49,,normal,RSSSF
+2016-0033,Ariquemes,Felipe,1,,normal,RSSSF
+2016-0033,Rolim de Moura,Vitor,87,,normal,RSSSF
+2016-0037,Armazém Morumbi,Gabriel,40,,normal,RSSSF
+2016-0037,Armazém Morumbi,Joélson,57,,normal,RSSSF
+2016-0037,Armazém Morumbi,Belovy,81,,normal,RSSSF
+2016-0037,Ji-Paraná,Lambari,5,,normal,RSSSF
+2016-0037,Ji-Paraná,Douglas,16,,normal,RSSSF
+2016-0038,Guajará,Marlon,19,,contra,RSSSF
+2016-0038,Guajará,Tanaka,67,,normal,RSSSF
+2016-0039,Real Ariquemes,Figurinha,39,,normal,RSSSF
+2016-0039,Real Ariquemes,Lucas,54,,normal,RSSSF
+2016-0041,Ji-Paraná,Bruno Picolé,90,,normal,RSSSF
+2016-0041,Real Ariquemes,Miranda,90,,normal,RSSSF
+2016-0042,Genus,Wellington,5,,normal,RSSSF
+2016-0042,Genus,Wellington,52,,normal,RSSSF
+2016-0042,Genus,Tcharlles,36,,normal,RSSSF
+2016-0042,Genus,Pemaza,66,,normal,RSSSF
+2016-0042,Genus,Pemaza,86,,normal,RSSSF
+2016-0042,Rolim de Moura,Vitor,75,,normal,RSSSF
+2016-0043,Guajará,Anderson,5,,normal,RSSSF
+2016-0044,Ariquemes,Andrey,57,,normal,RSSSF
+2016-0044,Rondoniense,Quintino,43,,normal,RSSSF
+2016-0045,Genus,Tcharlles,35,,normal,RSSSF
+2016-0045,Genus,Pemaza,88,,normal,RSSSF
+2016-0047,Rondoniense,Marco Aurélio 'Bochecha',45,1,normal,RSSSF
+2016-0047,Rondoniense,Marco Aurélio 'Bochecha',57,,normal,RSSSF
+2016-0048,Ji-Paraná,Piquê,75,,normal,RSSSF
+2016-0048,Ji-Paraná,Erick,82,,normal,RSSSF
+2016-0049,Guajará,Tanaka,30,,normal,RSSSF
+2016-0050,Genus,Pemaza,20,,normal,RSSSF
+2016-0050,Genus,Wellington,23,,normal,RSSSF
+2016-0050,Genus,Rob,25,,normal,RSSSF
+2016-0050,Genus,Alex,59,,normal,RSSSF
+2016-0050,Genus,Carlinhos,61,,normal,RSSSF
+2016-0050,Genus,Guarate,89,,normal,RSSSF
+2016-0052,Real Ariquemes,Biscola,3,,normal,RSSSF
+2016-0052,Real Ariquemes,Biscola,15,,normal,RSSSF
+2016-0052,Real Ariquemes,Lucas,5,,normal,RSSSF
+2016-0052,Real Ariquemes,Lucas,74,,normal,RSSSF
+2016-0052,Real Ariquemes,Jeferson,40,,normal,RSSSF
+2016-0052,Real Ariquemes,Rocha,45,1,penalti,RSSSF
+2016-0052,Real Ariquemes,Antony,85,,normal,RSSSF
+2016-0053,Genus,Pemaza,15,,normal,RSSSF
+2016-0053,Genus,Pemaza,71,,normal,RSSSF
+2016-0053,Genus,Pemaza,76,,normal,RSSSF
+2016-0053,Genus,Wellington,66,,normal,RSSSF
+2016-0053,Genus,Mourão,87,,normal,RSSSF
+2016-0054,Guajará,Gilson,35,,normal,RSSSF
+2016-0054,Ji-Paraná,Jordan,10,,contra,RSSSF
+2016-0054,Ji-Paraná,Piquê,80,,normal,RSSSF
+2016-0058,Rondoniense,Fernandinho,,,normal,RSSSF
+2016-0058,Rondoniense,Fernandinho,,,normal,RSSSF
+2016-0058,Rondoniense,Fernandinho,,,normal,RSSSF
+2016-0058,Rondoniense,Cássio,,,normal,RSSSF
+2016-0058,Rondoniense,Baia,,,normal,RSSSF
+2016-0059,Genus,Alex,20,,normal,RSSSF
+2016-0059,Genus,Alex,36,,normal,RSSSF
+2016-0059,Rondoniense,Lenno,12,,normal,RSSSF
+2016-0059,Rondoniense,Quintino,29,,normal,RSSSF
+2016-0060,Rondoniense,Alisson,53,,normal,RSSSF
+2017-0001,Vilhena,Luiz Henrique,49,,normal,RSSSF
+2017-0001,Real Ariquemes,Vágner,85,,normal,RSSSF
+2017-0001,Real Ariquemes,Marco Aurélio,89,,normal,RSSSF
+2017-0002,Barcelona-RO,Cabixi,13,,normal,RSSSF
+2017-0003,Rondoniense,Alesson,16,,normal,RSSSF
+2017-0003,Rondoniense,Pemaza,87,,normal,RSSSF
+2017-0003,Guajará,Tiago,90,3,penalti,RSSSF
+2017-0005,Genus,Vagner,20,,normal,RSSSF
+2017-0005,Genus,Tardelli,90,3,normal,RSSSF
+2017-0005,Ariquemes,Xana,38,,contra,RSSSF
+2017-0005,Ariquemes,Souza,30,,normal,RSSSF
+2017-0006,Barcelona-RO,Tuquinha,48,,normal,RSSSF
+2017-0006,Barcelona-RO,Tuquinha,76,,normal,RSSSF
+2017-0006,Barcelona-RO,Cabixi,71,,normal,RSSSF
+2017-0006,Barcelona-RO,Edilsinho,90,4,penalti,RSSSF
+2017-0006,Ji-Paraná,Lambari,70,,normal,RSSSF
+2017-0006,Ji-Paraná,Márcio,74,,normal,RSSSF
+2017-0007,Guajará,Robson,21,,normal,RSSSF
+2017-0007,Vilhena,Luiz Henrique,29,,normal,RSSSF
+2017-0007,Vilhena,Marlon,84,,normal,RSSSF
+2017-0008,Real Ariquemes,Marco Aurélio,10,,falta,RSSSF
+2017-0008,Real Ariquemes,Marco Aurélio,38,,falta,RSSSF
+2017-0008,Rondoniense,Careca,20,,normal,RSSSF
+2017-0009,Vilhena,Alex Barcelos,43,,normal,RSSSF
+2017-0009,Genus,Luciano Mourão,38,,penalti,RSSSF
+2017-0010,Ariquemes,Souza,38,,normal,RSSSF
+2017-0010,Ariquemes,Souza,43,,normal,RSSSF
+2017-0010,Ariquemes,Feijão,49,,normal,RSSSF
+2017-0010,Ariquemes,Feijão,71,,normal,RSSSF
+2017-0010,Ariquemes,Feijão,90,,normal,RSSSF
+2017-0010,Ariquemes,Téo,84,,normal,RSSSF
+2017-0010,Guajará,Max,41,,normal,RSSSF
+2017-0011,Ji-Paraná,Márcio,52,,normal,RSSSF
+2017-0011,Real Ariquemes,Marco Aurélio,41,,normal,RSSSF
+2017-0011,Real Ariquemes,Marco Aurélio,78,,normal,RSSSF
+2017-0012,Barcelona-RO,Pablo,45,,normal,RSSSF
+2017-0013,Guajará,Lambari,68,,contra,RSSSF
+2017-0013,Guajará,Tiago,12,,normal,RSSSF
+2017-0013,Guajará,Lucas,54,,normal,RSSSF
+2017-0013,Ji-Paraná,Piu Piu,75,,normal,RSSSF
+2017-0014,Genus,Alisson,29,,normal,RSSSF
+2017-0014,Genus,Mourão,88,,normal,RSSSF
+2017-0014,Rondoniense,Pemaza,15,,penalti,RSSSF
+2017-0014,Rondoniense,Careca,32,,normal,RSSSF
+2017-0016,Real Ariquemes,Bida,80,,normal,RSSSF
+2017-0016,Ariquemes,Mailson,8,,falta,RSSSF
+2017-0018,Genus,Marlon,6,,normal,RSSSF
+2017-0018,Real Ariquemes,Marco Aurélio,90,3,normal,RSSSF
+2017-0019,Ji-Paraná,Fernandinho,68,,penalti,RSSSF
+2017-0020,Ariquemes,Feijão,73,,normal,RSSSF
+2017-0020,Rondoniense,Alegol,88,,normal,RSSSF
+2017-0021,Rondoniense,Careca,20,,normal,RSSSF
+2017-0021,Rondoniense,Pemaza,45,,normal,RSSSF
+2017-0021,Rondoniense,Alegol,90,3,normal,RSSSF
+2017-0021,Ji-Paraná,Márcio,73,,normal,RSSSF
+2017-0022,Vilhena,Salsicha,15,,normal,RSSSF
+2017-0023,Genus,Luciano Mourão,66,,normal,RSSSF
+2017-0023,Genus,Luan Fernando,76,,normal,RSSSF
+2017-0024,Real Ariquemes,Vágner,90,2,normal,RSSSF
+2017-0025,Real Ariquemes,Bidu,45,,normal,RSSSF
+2017-0025,Real Ariquemes,Marcelo,75,,normal,RSSSF
+2017-0025,Real Ariquemes,Marco Aurélio,90,2,normal,RSSSF
+2017-0026,Barcelona-RO,Cabixi,34,,normal,RSSSF
+2017-0026,Barcelona-RO,Edilsinho,81,,normal,RSSSF
+2017-0026,Genus,Luciano Mourão,17,,penalti,RSSSF
+2017-0027,Ji-Paraná,Nino,90,3,normal,RSSSF
+2017-0027,Ariquemes,Mailson,47,,normal,RSSSF
+2017-0028,Rondoniense,Biscola,55,,normal,RSSSF
+2017-0028,Rondoniense,Fernandinho,68,,normal,RSSSF
+2017-0028,Vilhena,Rafael Carioca,10,,normal,RSSSF
+2017-0029,Barcelona-RO,Cabixi,15,,normal,RSSSF
+2017-0029,Barcelona-RO,Zé Clock,50,,normal,RSSSF
+2017-0029,Ariquemes,Mailson,44,,normal,RSSSF
+2017-0030,Genus,Luciano Mourão,4,,penalti,RSSSF
+2017-0030,Genus,Eduardo,46,,normal,RSSSF
+2017-0030,Ji-Paraná,Nino,8,,normal,RSSSF
+2017-0031,Guajará,Sande,,,normal,RSSSF
+2017-0031,Rondoniense,Tanaka,,,normal,RSSSF
+2017-0032,Real Ariquemes,Michel,53,,normal,RSSSF
+2017-0033,Vilhena,Cauã,65,,normal,RSSSF
+2017-0033,Vilhena,Luiz Henrique,78,,normal,RSSSF
+2017-0033,Vilhena,Alemão,85,,normal,RSSSF
+2017-0034,Ariquemes,Andrey,80,,normal,RSSSF
+2017-0034,Genus,Giovane,75,,normal,RSSSF
+2017-0035,Ji-Paraná,Matheusinho,56,,normal,RSSSF
+2017-0035,Ji-Paraná,Walter,89,,normal,RSSSF
+2017-0035,Barcelona-RO,Chavão,40,,normal,RSSSF
+2017-0037,Ariquemes,Kastor,5,,normal,RSSSF
+2017-0037,Ariquemes,Felipe,22,,normal,RSSSF
+2017-0037,Ariquemes,Felipe,43,,normal,RSSSF
+2017-0037,Ariquemes,Souza,64,,normal,RSSSF
+2017-0037,Ariquemes,Roalisse,84,,normal,RSSSF
+2017-0039,Barcelona-RO,Edilsinho,17,,normal,RSSSF
+2017-0039,Barcelona-RO,Edilsinho,90,,normal,RSSSF
+2017-0040,Vilhena,Alemão,12,,normal,RSSSF
+2017-0043,Genus,Luciano Mourão,8,,normal,RSSSF
+2017-0043,Genus,Hurtado,82,,normal,RSSSF
+2017-0045,Vilhena,Kaio Gustavo,33,,normal,RSSSF
+2017-0045,Vilhena,Robinho,45,2,normal,RSSSF
+2017-0045,Vilhena,Luiz Henrique,55,,normal,RSSSF
+2017-0045,Ji-Paraná,Vinícius,10,,normal,RSSSF
+2017-0045,Ji-Paraná,Márcio,13,,normal,RSSSF
+2017-0046,Barcelona-RO,Cabixi,1,,normal,RSSSF
+2017-0046,Barcelona-RO,Jonathan Pato,65,,normal,RSSSF
+2017-0047,Rondoniense,Careca,37,,normal,RSSSF
+2017-0047,Ariquemes,Rob,25,,normal,RSSSF
+2017-0052,Genus,Eduardo,5,,normal,RSSSF
+2017-0052,Genus,Tcharlles,23,,normal,RSSSF
+2017-0052,Genus,Charlinho,40,,normal,RSSSF
+2017-0053,Guajará,Ferreira,77,,normal,RSSSF
+2017-0053,Real Ariquemes,Vágner Júnior,5,,normal,RSSSF
+2017-0053,Real Ariquemes,Marco Aurélio,23,,normal,RSSSF
+2017-0053,Real Ariquemes,Marco Aurélio,45,,normal,RSSSF
+2017-0053,Real Ariquemes,Índio,83,,normal,RSSSF
+2017-0054,Ariquemes,Souza,7,,normal,RSSSF
+2017-0054,Ariquemes,Souza,29,,normal,RSSSF
+2017-0054,Ji-Paraná,Vinícius,11,,normal,RSSSF
+2017-0055,Genus,Leivinha,88,,normal,RSSSF
+2017-0055,Barcelona-RO,Edilsinho,27,,normal,RSSSF
+2017-0055,Barcelona-RO,Cabixi,45,2,normal,RSSSF
+2017-0056,Vilhena,Caio,28,,normal,RSSSF
+2017-0056,Vilhena,Caio,46,,normal,RSSSF
+2017-0056,Vilhena,Thiago,35,,normal,RSSSF
+2017-0056,Rondoniense,Pemaza,71,,normal,RSSSF
+2017-0056,Rondoniense,Careca,80,,normal,RSSSF
+2017-0058,Barcelona-RO,Cabixi,23,,normal,RSSSF
+2017-0058,Barcelona-RO,Edilsinho,79,,falta,RSSSF
+2017-0058,Barcelona-RO,Edilsinho,86,,normal,RSSSF
+2017-0060,Vilhena,Dadá,40,,normal,RSSSF
+2017-0060,Barcelona-RO,Cabixi,71,,normal,RSSSF
+2017-0062,Real Ariquemes,Índio,83,,normal,RSSSF
+2018-0002,Ji-Paraná,Tukinha,45,2,normal,RSSSF
+2018-0002,Vilhenense,China,45,,normal,RSSSF
+2018-0002,Vilhenense,Leandrinho,47,,normal,RSSSF
+2018-0003,Genus,Leivinha,53,,normal,RSSSF
+2018-0003,Guajará,Marcos Bahia,1,,normal,RSSSF
+2018-0003,Guajará,Peixe,43,,normal,RSSSF
+2018-0003,Guajará,Lucas Vieira,77,,normal,RSSSF
+2018-0004,Real Ariquemes,Pacujá,24,,normal,RSSSF
+2018-0004,Real Ariquemes,Edilsinho,49,,penalti,RSSSF
+2018-0004,Real Ariquemes,Valtinho,59,,normal,RSSSF
+2018-0004,Real Ariquemes,Valtinho,78,,normal,RSSSF
+2018-0004,Vilhena,Igor,70,,penalti,RSSSF
+2018-0005,Vilhenense,Leandrinho,12,,normal,RSSSF
+2018-0005,Vilhenense,Wellington Rolim,75,,normal,RSSSF
+2018-0005,Genus,Charlinho,88,,normal,RSSSF
+2018-0006,Guajará,Peixe,45,3,normal,RSSSF
+2018-0006,Barcelona-RO,Robinho,18,,normal,RSSSF
+2018-0006,Barcelona-RO,André,49,,normal,RSSSF
+2018-0006,Barcelona-RO,Xavão,70,,normal,RSSSF
+2018-0007,Rondoniense,Marcolino,29,,normal,RSSSF
+2018-0007,Rondoniense,Marcolino,64,,normal,RSSSF
+2018-0007,Rondoniense,Marcolino,73,,normal,RSSSF
+2018-0007,Real Ariquemes,Edilsinho,38,,penalti,RSSSF
+2018-0008,Vilhena,João Baiano,60,,normal,RSSSF
+2018-0009,Ji-Paraná,Dick,19,,normal,RSSSF
+2018-0009,Ji-Paraná,Assis,81,,normal,RSSSF
+2018-0010,Genus,Juninho,40,,normal,RSSSF
+2018-0010,Genus,Juninho,90,6,normal,RSSSF
+2018-0010,Vilhena,Kastor,90,3,penalti,RSSSF
+2018-0011,Barcelona-RO,Calado,25,,falta,RSSSF
+2018-0011,Barcelona-RO,Robinho,28,,normal,RSSSF
+2018-0011,Barcelona-RO,André,59,,penalti,RSSSF
+2018-0011,Vilhenense,Ariel,42,,normal,RSSSF
+2018-0011,Vilhenense,Ariel,71,,normal,RSSSF
+2018-0012,Guajará,Jaiminho,81,,normal,RSSSF
+2018-0013,Vilhenense,Lagoa,13,,normal,RSSSF
+2018-0013,Vilhenense,Lagoa,60,,normal,RSSSF
+2018-0014,Guajará,Welliton Imperador,65,,penalti,RSSSF
+2018-0015,Rondoniense,Vinícius,43,,penalti,RSSSF
+2018-0015,Rondoniense,Maranhão,77,,normal,RSSSF
+2018-0015,Rondoniense,Boka,85,,normal,RSSSF
+2018-0016,Vilhena,Figurinha,54,,normal,RSSSF
+2018-0016,Vilhena,Marco Aurélio,70,,normal,RSSSF
+2018-0016,Barcelona-RO,Jadson,90,3,normal,RSSSF
+2018-0018,Real Ariquemes,Leleco,87,,normal,RSSSF
+2018-0019,Rondoniense,Lucas Daniel,3,,normal,RSSSF
+2018-0021,Barcelona-RO,Calado,33,,falta,RSSSF
+2018-0021,Barcelona-RO,Bertozzi,85,,normal,RSSSF
+2018-0021,Real Ariquemes,Valtinho,50,,normal,RSSSF
+2018-0022,Genus,Deivid,36,,normal,RSSSF
+2018-0022,Genus,Deivid,42,,normal,RSSSF
+2018-0022,Ji-Paraná,Helbert,65,,normal,RSSSF
+2018-0024,Vilhena,Kastor,80,,normal,RSSSF
+2018-0024,Vilhenense,Geovani,48,,normal,RSSSF
+2018-0024,Vilhenense,Geovani,74,,normal,RSSSF
+2018-0024,Vilhenense,Wellitinho,58,,normal,RSSSF
+2018-0024,Vilhenense,Ariel,85,,normal,RSSSF
+2018-0024,Vilhenense,Ariel,88,,normal,RSSSF
+2018-0024,Vilhenense,Lagoa,90,2,normal,RSSSF
+2018-0025,Real Ariquemes,Leonardo,16,,normal,RSSSF
+2018-0025,Real Ariquemes,Valtinho,43,,normal,RSSSF
+2018-0025,Genus,Juninho,62,,falta,RSSSF
+2018-0025,Genus,Juninho,90,3,falta,RSSSF
+2018-0026,Vilhena,Júnior Porto,3,,normal,RSSSF
+2018-0026,Vilhena,Robinho,45,,normal,RSSSF
+2018-0026,Guajará,Welliton Imperador,52,,normal,RSSSF
+2018-0027,Rondoniense,Vinícius,28,,penalti,RSSSF
+2018-0027,Vilhenense,Wellitinho,46,,normal,RSSSF
+2018-0028,Ji-Paraná,Valker,2,,normal,RSSSF
+2018-0028,Ji-Paraná,Valker,31,,normal,RSSSF
+2018-0028,Ji-Paraná,Assis,11,,normal,RSSSF
+2018-0028,Ji-Paraná,Helbert,45,1,normal,RSSSF
+2018-0028,Ji-Paraná,Tukinha,76,,normal,RSSSF
+2018-0028,Barcelona-RO,Emerson Bacas,22,,normal,RSSSF
+2018-0028,Barcelona-RO,André,56,,falta,RSSSF
+2018-0029,Rondoniense,Paulinho,69,,normal,RSSSF
+2018-0030,Barcelona-RO,Fernando,90,2,falta,RSSSF
+2018-0030,Ji-Paraná,Vinícius Conceição,69,,normal,RSSSF
+2018-0031,Genus,Juninho,59,,penalti,RSSSF
+2018-0031,Real Ariquemes,Valtinho,74,,penalti,RSSSF
+2018-0031,Real Ariquemes,Pretinho,82,,normal,RSSSF
+2018-0032,Guajará,Dadai,28,,normal,RSSSF
+2018-0032,Guajará,Thiago Oliveira,74,,normal,RSSSF
+2018-0033,Vilhena,Thiaguinho,60,,normal,RSSSF
+2018-0033,Vilhena,Thiaguinho,62,,normal,RSSSF
+2018-0033,Real Ariquemes,Geovane,58,,normal,RSSSF
+2018-0034,Guajará,Marcos Bahia,1,,normal,RSSSF
+2018-0035,Rondoniense,Vinícius,65,,penalti,RSSSF
+2018-0035,Rondoniense,Paulinho,76,,normal,RSSSF
+2018-0035,Rondoniense,Maranhão,90,,normal,RSSSF
+2018-0035,Barcelona-RO,Calado,13,,normal,RSSSF
+2018-0035,Barcelona-RO,Victor Palito,86,,normal,RSSSF
+2018-0035,Barcelona-RO,Ítalo,90,4,normal,RSSSF
+2018-0036,Vilhenense,Ariel,20,,normal,RSSSF
+2018-0036,Vilhenense,Leandrinho,62,,normal,RSSSF
+2018-0037,Genus,Leandro,83,,normal,RSSSF
+2018-0037,Genus,Leandro,86,,normal,RSSSF
+2018-0037,Vilhenense,Wembley,80,,normal,RSSSF
+2018-0038,Ji-Paraná,Assis,37,,normal,RSSSF
+2018-0038,Ji-Paraná,Valker,45,1,normal,RSSSF
+2018-0038,Ji-Paraná,Valker,65,,normal,RSSSF
+2018-0039,Barcelona-RO,Robinho,46,,normal,RSSSF
+2018-0039,Barcelona-RO,Jorginho,61,,normal,RSSSF
+2018-0040,Real Ariquemes,Pretinho,10,,normal,RSSSF
+2018-0040,Real Ariquemes,Wanderson,45,1,normal,RSSSF
+2018-0040,Real Ariquemes,Matheus,75,,normal,RSSSF
+2018-0040,Rondoniense,Sidney,66,,normal,RSSSF
+2018-0041,Rondoniense,Índio,10,,normal,RSSSF
+2018-0041,Rondoniense,Maranhão,87,,normal,RSSSF
+2018-0043,Vilhenense,Alemão,60,,normal,RSSSF
+2018-0043,Vilhenense,Lagoa,72,,normal,RSSSF
+2018-0043,Vilhenense,Geovani,90,,normal,RSSSF
+2018-0043,Barcelona-RO,André,15,,normal,RSSSF
+2018-0044,Ji-Paraná,Assis,68,,normal,RSSSF
+2018-0044,Ji-Paraná,Assis,79,,normal,RSSSF
+2018-0044,Guajará,Dadai,25,,normal,RSSSF
+2018-0044,Guajará,Jaiminho,56,,normal,RSSSF
+2018-0044,Guajará,Bibio,64,,normal,RSSSF
+2018-0047,Rondoniense,Bú,78,,normal,RSSSF
+2018-0048,Vilhena,Marco Aurélio,8,,normal,RSSSF
+2018-0048,Genus,Jobert,58,,normal,RSSSF
+2018-0048,Genus,Deivid,81,,penalti,RSSSF
+2018-0049,Real Ariquemes,Pretinho,29,,normal,RSSSF
+2018-0049,Real Ariquemes,Pretinho,34,,normal,RSSSF
+2018-0049,Real Ariquemes,Pretinho,55,,normal,RSSSF
+2018-0050,Genus,Pemazza,28,,normal,RSSSF
+2018-0050,Barcelona-RO,André,15,,normal,RSSSF
+2018-0050,Barcelona-RO,Emerson Bacas,79,,normal,RSSSF
+2018-0052,Real Ariquemes,Valtinho,16,,normal,RSSSF
+2018-0052,Real Ariquemes,Maycon,45,1,normal,RSSSF
+2018-0053,Rondoniense,Marcolino,10,,normal,RSSSF
+2018-0053,Rondoniense,Marcolino,52,,normal,RSSSF
+2018-0053,Rondoniense,Marcolino,54,,normal,RSSSF
+2018-0053,Rondoniense,Vinícius,87,,normal,RSSSF
+2018-0053,Guajará,Jaiminho,7,,normal,RSSSF
+2018-0055,Real Ariquemes,Valtinho,18,,normal,RSSSF
+2018-0055,Real Ariquemes,Valtinho,61,,normal,RSSSF
+2018-0055,Real Ariquemes,Victor Hugo,75,,normal,RSSSF
+2018-0055,Barcelona-RO,André,47,,normal,RSSSF
+2018-0056,Ji-Paraná,Assis,9,,normal,RSSSF
+2018-0056,Ji-Paraná,Assis,85,,normal,RSSSF
+2018-0056,Ji-Paraná,Araújo,11,,normal,RSSSF
+2018-0056,Ji-Paraná,Valker,37,,normal,RSSSF
+2018-0056,Ji-Paraná,Valker,56,,normal,RSSSF
+2018-0056,Genus,Charlinho,10,,normal,RSSSF
+2018-0056,Genus,Kevin,57,,normal,RSSSF
+2018-0056,Genus,Deivid,66,,normal,RSSSF
+2018-0057,Barcelona-RO,André,46,,normal,RSSSF
+2018-0057,Barcelona-RO,Bertozzi,89,,normal,RSSSF
+2018-0057,Vilhenense,Ariel,72,,normal,RSSSF
+2018-0058,Real Ariquemes,Mário Paiva,29,,normal,RSSSF
+2018-0059,Real Ariquemes,Hércules,58,,contra,RSSSF
+2018-0059,Real Ariquemes,Alex,54,,normal,RSSSF
+2018-0059,Real Ariquemes,Mário Paiva,61,,normal,RSSSF
+2018-0059,Rondoniense,Joilso,67,,normal,RSSSF
+2018-0059,Rondoniense,Sidney,68,,normal,RSSSF
+2018-0060,Vilhenense,Geovani,74,,normal,RSSSF
+2018-0060,Barcelona-RO,Emerson Bacas,56,,normal,RSSSF
+2018-0061,Barcelona-RO,Guarate,41,,normal,RSSSF
+2018-0061,Real Ariquemes,Mário Paiva,8,,normal,RSSSF
+2018-0062,Real Ariquemes,Maycon,79,,normal,RSSSF
+2019-0001,Gazin Porto Velho EC,Fernandinho,9,,normal,RSSSF
+2019-0001,Gazin Porto Velho EC,Robby,53,,normal,RSSSF
+2019-0001,Gazin Porto Velho EC,Robby,60,,normal,RSSSF
+2019-0001,Gazin Porto Velho EC,Alesson,72,,normal,RSSSF
+2019-0002,Real Ariquemes,Mário Paiva,29,,normal,RSSSF
+2019-0002,Real Ariquemes,Leleco,90,1,normal,RSSSF
+2019-0002,Rondoniense,Fred,61,,normal,RSSSF
+2019-0002,Rondoniense,Lucas,90,14,normal,RSSSF
+2019-0003,Gazin Porto Velho EC,Robby,53,,penalti,RSSSF
+2019-0004,Guajará,Marco Bahia,90,2,normal,RSSSF
+2019-0004,Real Ariquemes,Leandro,14,,normal,RSSSF
+2019-0005,Rondoniense,Souza,1,,normal,RSSSF
+2019-0005,Guajará,Thaulan,36,,normal,RSSSF
+2019-0006,Real Ariquemes,Maranhão,63,,normal,RSSSF
+2019-0006,Real Ariquemes,Leandro Augusto,80,,normal,RSSSF
+2019-0007,Gazin Porto Velho EC,Guarate,83,,normal,RSSSF
+2019-0007,Gazin Porto Velho EC,Fernandinho,90,3,normal,RSSSF
+2019-0008,Genus,Dadai,26,,normal,RSSSF
+2019-0009,Genus,Santiago,11,,normal,RSSSF
+2019-0009,Rondoniense,Yuri,50,,normal,RSSSF
+2019-0010,Gazin Porto Velho EC,Ávila,5,,normal,RSSSF
+2019-0010,Gazin Porto Velho EC,Alex,85,,normal,RSSSF
+2019-0010,Real Ariquemes,Maranhão,3,,normal,RSSSF
+2019-0010,Real Ariquemes,Maranhão,43,,normal,RSSSF
+2019-0010,Real Ariquemes,Hércules,10,,normal,RSSSF
+2019-0010,Real Ariquemes,Leleco,20,,normal,RSSSF
+2019-0010,Real Ariquemes,Leandro Augusto,61,,normal,RSSSF
+2019-0011,Rondoniense,Matheus Castro,9,,normal,RSSSF
+2019-0011,Real Ariquemes,Maranhão,17,,normal,RSSSF
+2019-0011,Real Ariquemes,Mário Paiva,34,,normal,RSSSF
+2019-0011,Real Ariquemes,Leleco,66,,normal,RSSSF
+2019-0011,Real Ariquemes,Leonardo,88,,normal,RSSSF
+2019-0012,Gazin Porto Velho EC,Robby,43,,normal,RSSSF
+2019-0012,Gazin Porto Velho EC,Ávila,60,,normal,RSSSF
+2019-0012,Gazin Porto Velho EC,Ávila,71,,normal,RSSSF
+2019-0013,Gazin Porto Velho EC,Fernandinho,65,,normal,RSSSF
+2019-0013,Gazin Porto Velho EC,Ávila,81,,normal,RSSSF
+2019-0013,Genus,Imperador,49,,normal,RSSSF
+2019-0013,Genus,Jaiminho,67,,normal,RSSSF
+2019-0013,Genus,Dadai,72,,normal,RSSSF
+2019-0014,Real Ariquemes,Leleco,68,,normal,RSSSF
+2019-0014,Real Ariquemes,Leleco,71,,normal,RSSSF
+2019-0014,Real Ariquemes,Leleco,73,,normal,RSSSF
+2019-0014,Guajará,Érik,5,,normal,RSSSF
+2019-0014,Guajará,João Victor,57,,normal,RSSSF
+2019-0015,Guajará,Thaylan,27,,normal,RSSSF
+2019-0015,Rondoniense,Souza,77,,penalti,RSSSF
+2019-0016,Real Ariquemes,Leandro,57,,normal,RSSSF
+2019-0017,Rondoniense,Souza,35,,penalti,RSSSF
+2019-0017,Gazin Porto Velho EC,Cabelo,14,,normal,RSSSF
+2019-0017,Gazin Porto Velho EC,Leandro,32,,normal,RSSSF
+2019-0017,Gazin Porto Velho EC,Leandro,41,,normal,RSSSF
+2019-0018,Genus,Imperador,14,,normal,RSSSF
+2019-0018,Genus,Dadai,52,,normal,RSSSF
+2019-0018,Genus,Victor José,90,1,normal,RSSSF
+2019-0018,Guajará,Érik,6,,normal,RSSSF
+2019-0018,Guajará,Érik,8,,normal,RSSSF
+2019-0020,Real Ariquemes,Maranhão,27,,normal,RSSSF
+2019-0020,Real Ariquemes,Nathan,53,,normal,RSSSF
+2019-0020,Real Ariquemes,Almir,83,,normal,RSSSF
+2019-0020,Gazin Porto Velho EC,Alegol,55,,normal,RSSSF
+2019-0020,Gazin Porto Velho EC,Jobert,81,,normal,RSSSF
+2019-0021,Ji-Paraná,Marcelo,7,,normal,RSSSF
+2019-0021,Ji-Paraná,Vanderson,50,,normal,RSSSF
+2019-0021,Ji-Paraná,Charlin,90,,normal,RSSSF
+2019-0022,Guaporé,Alemão,9,,normal,RSSSF
+2019-0022,Guaporé,Roni Gleison,68,,normal,RSSSF
+2019-0022,Vilhenense,Lagoa,41,,normal,RSSSF
+2019-0023,Ji-Paraná,Ricardinho,38,,normal,RSSSF
+2019-0024,União Cacoalense,Renato,85,,normal,RSSSF
+2019-0024,Guaporé,Roni Gleison,69,,normal,RSSSF
+2019-0024,Guaporé,Rodrigão,77,,normal,RSSSF
+2019-0025,Vilhenense,Dilsinho,85,,penalti,RSSSF
+2019-0026,Guaporé,Renato,12,,normal,RSSSF
+2019-0026,Guaporé,Roni,56,,normal,RSSSF
+2019-0026,Guaporé,Mael,64,,normal,RSSSF
+2019-0026,Barcelona-RO,Léo,20,,penalti,RSSSF
+2019-0027,Barcelona-RO,Baiano,8,,normal,RSSSF
+2019-0027,Barcelona-RO,Robinho,30,,normal,RSSSF
+2019-0027,Vilhenense,Edilsinho,,,normal,RSSSF
+2019-0027,Vilhenense,Lagoa,,,normal,RSSSF
+2019-0027,Vilhenense,Ariel,,,normal,RSSSF
+2019-0027,Vilhenense,Tuquinha,,,normal,RSSSF
+2019-0028,Ji-Paraná,Assis,6,,normal,RSSSF
+2019-0028,Ji-Paraná,Wathima,84,,normal,RSSSF
+2019-0028,Guaporé,Rodrigão,65,,normal,RSSSF
+2019-0029,Vilhenense,Ariel,50,,normal,RSSSF
+2019-0031,União Cacoalense,Careca,76,,penalti,RSSSF
+2019-0031,Ji-Paraná,Watthimen,18,,normal,RSSSF
+2019-0031,Ji-Paraná,Jonathan,81,,normal,RSSSF
+2019-0032,Vilhenense,China,71,,normal,RSSSF
+2019-0033,Ji-Paraná,Watthimen,71,,penalti,RSSSF
+2019-0033,Ji-Paraná,Valderez,80,,normal,RSSSF
+2019-0034,Guaporé,Pedro Paulo,43,,normal,RSSSF
+2019-0034,Guaporé,Pedro Paulo,51,,normal,RSSSF
+2019-0034,Guaporé,Rodrigão,75,,normal,RSSSF
+2019-0035,União Cacoalense,Wendell,58,,falta,RSSSF
+2019-0035,União Cacoalense,Luiz Guilherme,66,,normal,RSSSF
+2019-0035,Vilhenense,China,21,,normal,RSSSF
+2019-0035,Vilhenense,China,59,,normal,RSSSF
+2019-0035,Vilhenense,Zé Maria,82,,normal,RSSSF
+2019-0035,Vilhenense,Lagoa,86,,normal,RSSSF
+2019-0036,Barcelona-RO,Patrick,51,,normal,RSSSF
+2019-0036,Guaporé,Rodrigão,45,,penalti,RSSSF
+2019-0036,Guaporé,Rodrigão,71,,normal,RSSSF
+2019-0037,Ji-Paraná,André Morosini,44,,normal,RSSSF
+2019-0038,Vilhenense,Pablo,74,,normal,RSSSF
+2019-0038,Vilhenense,Zé Maria,90,4,normal,RSSSF
+2019-0039,Barcelona-RO,Queiroz,82,,normal,RSSSF
+2019-0039,União Cacoalense,Careca,13,,normal,RSSSF
+2019-0039,União Cacoalense,Careca,36,,normal,RSSSF
+2019-0039,União Cacoalense,Luiz Guilherme,18,,normal,RSSSF
+2019-0039,União Cacoalense,Alisson Mineiro,45,1,normal,RSSSF
+2019-0040,Ji-Paraná,Luciano Mourão,44,,normal,RSSSF
+2019-0040,Vilhenense,Pablo,78,,normal,RSSSF
+2019-0041,Gazin Porto Velho EC,Tafarel,46,,normal,RSSSF
+2019-0041,Vilhenense,Tuquinha,22,,normal,RSSSF
+2019-0043,Vilhenense,China,26,,normal,RSSSF
+2019-0043,Vilhenense,China,44,,normal,RSSSF
+2019-0043,Vilhenense,Cartilhagem,85,,normal,RSSSF
+2019-0043,Gazin Porto Velho EC,Rogério,39,,normal,RSSSF
+2019-0044,Ji-Paraná,André Morosini,85,,normal,RSSSF
+2019-0045,Vilhenense,Ariel,62,,normal,RSSSF
+2019-0046,Vilhenense,Ariel,4,,normal,RSSSF
+2019-0046,Ji-Paraná,Pablo,59,,contra,RSSSF
+2020-0001,Gazin Porto Velho EC,Bala,13,,normal,RSSSF
+2020-0001,Gazin Porto Velho EC,Sodré,15,,normal,RSSSF
+2020-0001,Genus,Marcos,61,,normal,RSSSF
+2020-0002,Real Ariquemes,Raí,37,,normal,RSSSF
+2020-0002,Guajará,Carneiro,3,,normal,RSSSF
+2020-0002,Guajará,Paulão,42,,normal,RSSSF
+2020-0002,Guajará,Fernando,67,,normal,RSSSF
+2020-0003,Real Ariquemes,Raí,82,,normal,RSSSF
+2020-0005,Gazin Porto Velho EC,Renan,64,,normal,RSSSF
+2020-0005,Gazin Porto Velho EC,Maurício,75,,normal,RSSSF
+2020-0007,Real Ariquemes,Raí,53,,normal,RSSSF
+2020-0007,Real Ariquemes,Cajano,74,,normal,RSSSF
+2020-0008,Rondoniense,Alisson,20,,penalti,RSSSF
+2020-0008,Rondoniense,Alisson,90,1,normal,RSSSF
+2020-0008,Rondoniense,Xana,35,,normal,RSSSF
+2020-0010,Genus,Marcos Malta,76,,normal,RSSSF
+2020-0010,Genus,Marcinho,84,,normal,RSSSF
+2020-0010,Rondoniense,Janilson Xana,57,,normal,RSSSF
+2020-0010,Rondoniense,Guarate,80,,normal,RSSSF
+2020-0011,Gazin Porto Velho EC,Juninho,41,,normal,RSSSF
+2020-0011,Gazin Porto Velho EC,Leandro,84,,normal,RSSSF
+2020-0012,Real Ariquemes,Gomes,62,,normal,RSSSF
+2020-0013,Gazin Porto Velho EC,Emerson Bacas,30,,normal,RSSSF
+2020-0013,Gazin Porto Velho EC,Ávila,41,,normal,RSSSF
+2020-0014,Real Ariquemes,André Beleza,42,,normal,RSSSF
+2020-0020,Vilhenense,Dilsinho,81,,normal,RSSSF
+2020-0020,União Cacoalense,Ramon,51,,normal,RSSSF
+2020-0021,Pimentense,Bruno,70,,normal,RSSSF
+2020-0021,Guaporé,Jonilson,90,1,falta,RSSSF
+2020-0022,Ji-Paraná,Watthimen,18,,normal,RSSSF
+2020-0022,Ji-Paraná,Watthimen,23,,normal,RSSSF
+2020-0022,Barcelona-RO,Charlinho,17,,normal,RSSSF
+2020-0022,Barcelona-RO,Zumba,75,,normal,RSSSF
+2020-0023,Guaporé,Marco Aurélio,40,,normal,RSSSF
+2020-0023,Vilhenense,Danilo,45,,normal,RSSSF
+2020-0023,Vilhenense,Willian,58,,normal,RSSSF
+2020-0024,União Cacoalense,Fabinho,44,,normal,RSSSF
+2020-0024,Ji-Paraná,Marabá,68,,normal,RSSSF
+2020-0025,Barcelona-RO,Matheus,57,,penalti,RSSSF
+2020-0025,Pimentense,Marquinhos,75,,normal,RSSSF
+2020-0029,União Cacoalense,Lucão,9,,normal,RSSSF
+2020-0030,Ji-Paraná,Watthimen,8,,normal,RSSSF
+2020-0030,Ji-Paraná,Dida,54,,normal,RSSSF
+2020-0030,Ji-Paraná,Araújo,64,,normal,RSSSF
+2020-0031,Vilhenense,Ariel,60,,normal,RSSSF
+2020-0031,Vilhenense,Ariel,64,,normal,RSSSF
+2020-0032,Vilhenense,Ariel,78,,normal,RSSSF
+2020-0032,Vilhenense,Ariel,79,,normal,RSSSF
+2020-0032,Pimentense,Marquinhos,6,,normal,RSSSF
+2020-0033,União Cacoalense,Careca,14,,penalti,RSSSF
+2020-0033,União Cacoalense,Maicon,40,,normal,RSSSF
+2020-0034,Guaporé,Kevin,45,,normal,RSSSF
+2020-0034,Guaporé,Renato,83,,normal,RSSSF
+2020-0034,Ji-Paraná,Watthimen,26,,normal,RSSSF
+2020-0034,Ji-Paraná,Maranhão,90,,normal,RSSSF
+2020-0035,Ji-Paraná,Maranhão,76,,normal,RSSSF
+2020-0036,Guaporé,Davidson,36,,normal,RSSSF
+2020-0036,Guaporé,Rabiola,84,,normal,RSSSF
+2020-0037,União Cacoalense,Wanderson,55,,normal,RSSSF
+2020-0038,Vilhenense,Júnior Porto,77,,contra,RSSSF
+2020-0039,Pimentense,Marquinhos,61,,normal,RSSSF
+2020-0039,Pimentense,Alex Leno,63,,normal,RSSSF
+2020-0039,Pimentense,Andrezinho,87,,normal,RSSSF
+2020-0039,Barcelona-RO,Bill,4,,normal,RSSSF
+2020-0039,Barcelona-RO,Marcos Vinícius,49,,falta,RSSSF
+2020-0040,Ji-Paraná,Kasado,85,,normal,RSSSF
+2020-0047,União Cacoalense,Wellington,90,2,normal,RSSSF
+2020-0048,Real Ariquemes,Alisson,2,,normal,RSSSF
+2020-0048,Real Ariquemes,Wilker,63,,normal,RSSSF
+2020-0048,Real Ariquemes,Douglas,76,,normal,RSSSF
+2020-0048,Ji-Paraná,Maranhão,13,,normal,RSSSF
+2020-0049,Gazin Porto Velho EC,Emerson Bacas,13,,normal,RSSSF
+2020-0049,Gazin Porto Velho EC,Rennã,90,8,normal,RSSSF
+2020-0049,União Cacoalense,Wellington,83,,normal,RSSSF
+2020-0051,Gazin Porto Velho EC,Ariel,1,,normal,RSSSF
+2020-0051,Gazin Porto Velho EC,Lagoa,86,,normal,RSSSF
+2020-0051,Real Ariquemes,Batista,90,3,normal,RSSSF
+2020-0052,Gazin Porto Velho EC,Emerson Bacas,22,,normal,RSSSF
+2021-0002,Real Ariquemes,Édson,51,,normal,RSSSF
+2021-0002,Real Ariquemes,Rai,84,,normal,RSSSF
+2021-0003,Real Ariquemes,Édson,89,,normal,RSSSF
+2021-0004,Gazin Porto Velho EC,Gleisson,75,,normal,RSSSF
+2021-0004,Gazin Porto Velho EC,Xavão,80,,normal,RSSSF
+2021-0004,Gazin Porto Velho EC,Ariel,90,3,penalti,RSSSF
+2021-0005,Real Ariquemes,Édson,84,,normal,RSSSF
+2021-0006,Genus,Júnior Gaúcho,17,,normal,RSSSF
+2021-0006,Rondoniense,Marco Aurélio,62,,normal,RSSSF
+2021-0006,Rondoniense,Cabelo,90,1,normal,RSSSF
+2021-0007,Rondoniense,Marco Aurélio,90,4,penalti,RSSSF
+2021-0007,Gazin Porto Velho EC,Ariel,21,,normal,RSSSF
+2021-0007,Gazin Porto Velho EC,Lucas Bala,76,,normal,RSSSF
+2021-0007,Gazin Porto Velho EC,Keko,84,,normal,RSSSF
+2021-0008,Real Ariquemes,Barão,2,,normal,RSSSF
+2021-0008,Real Ariquemes,Rai,19,,penalti,RSSSF
+2021-0008,Real Ariquemes,Rai,47,,penalti,RSSSF
+2021-0008,Real Ariquemes,Alex Rocha,39,,normal,RSSSF
+2021-0008,Real Ariquemes,Juninho,74,,normal,RSSSF
+2021-0009,Gazin Porto Velho EC,Ariel,28,,normal,RSSSF
+2021-0010,Real Ariquemes,Diego Rosa,45,3,normal,RSSSF
+2021-0011,Real Ariquemes,Marcos Junior,7,,normal,RSSSF
+2021-0012,Rondoniense,Lucas,9,,normal,RSSSF
+2021-0012,Rondoniense,Samuel/OG,37,,normal,RSSSF
+2021-0012,Rondoniense,Francisco,54,,normal,RSSSF
+2021-0012,Rondoniense,Jobert,78,,normal,RSSSF
+2021-0012,Rondoniense,Guarate,90,,normal,RSSSF
+2021-0012,Genus,John,42,,normal,RSSSF
+2021-0013,Barcelona-RO,Tukinha,44,,normal,RSSSF
+2021-0013,União Cacoalense,Lucão,90,5,normal,RSSSF
+2021-0014,Guaporé,Rabiola,88,,normal,RSSSF
+2021-0014,Ji-Paraná,Wilker,33,,normal,RSSSF
+2021-0015,Ji-Paraná,Wilker,15,,penalti,RSSSF
+2021-0015,Barcelona-RO,Wagner Alagoano,45,3,normal,RSSSF
+2021-0015,Barcelona-RO,Tukinha,87,,normal,RSSSF
+2021-0016,União Cacoalense,Tatuí,55,,normal,RSSSF
+2021-0017,Ji-Paraná,Wilker,57,,normal,RSSSF
+2021-0017,União Cacoalense,Jobson,39,,normal,RSSSF
+2021-0017,União Cacoalense,Tatuí,64,,normal,RSSSF
+2021-0018,Guaporé,Damião,82,,normal,RSSSF
+2021-0018,Guaporé,Damião,86,,normal,RSSSF
+2021-0020,Guaporé,Ismael Campelo,57,,penalti,RSSSF
+2021-0021,Guaporé,Marcelo,61,,normal,RSSSF
+2021-0021,União Cacoalense,Lucão,90,,normal,RSSSF
+2021-0022,Barcelona-RO,Cartilagem,45,1,normal,RSSSF
+2021-0022,Barcelona-RO,Maurício Lana,49,,normal,RSSSF
+2021-0022,Barcelona-RO,Tukinha,90,4,normal,RSSSF
+2021-0022,Ji-Paraná,Wilker,25,,normal,RSSSF
+2021-0022,Ji-Paraná,Darlon,38,,normal,RSSSF
+2021-0023,União Cacoalense,Douglas,31,,normal,RSSSF
+2021-0023,União Cacoalense,Douglas,67,,normal,RSSSF
+2021-0023,União Cacoalense,Jobson,89,,normal,RSSSF
+2021-0023,Ji-Paraná,Wanderson,75,,normal,RSSSF
+2021-0024,Guaporé,Rabiola,69,,normal,RSSSF
+2021-0025,Guaporé,Damião,78,,normal,RSSSF
+2021-0026,Gazin Porto Velho EC,Wembley,42,,normal,RSSSF
+2021-0027,Real Ariquemes,Gabriel Renan,18,,normal,RSSSF
+2021-0028,União Cacoalense,Douglas,40,,normal,RSSSF
+2021-0028,União Cacoalense,Douglas,50,,normal,RSSSF
+2021-0028,Gazin Porto Velho EC,Felipe,27,,normal,RSSSF
+2021-0029,Real Ariquemes,Alex,48,,normal,RSSSF
+2021-0029,Gazin Porto Velho EC,Sander,90,5,normal,RSSSF
+2021-0030,Gazin Porto Velho EC,Emerson,17,,normal,RSSSF
+2021-0030,Real Ariquemes,Wembley/OG,47,,normal,RSSSF
+2022-0001,Real Ariquemes,Édson Amorim,30,,normal,RSSSF
+2022-0001,Real Ariquemes,Léo Mineiro,63,,normal,RSSSF
+2022-0001,Genus,Fábio Santos,90,,normal,RSSSF
+2022-0002,União Cacoalense,Cristiano,29,,normal,RSSSF
+2022-0002,União Cacoalense,Wilker,80,,normal,RSSSF
+2022-0002,União Cacoalense,Wilker,90,4,normal,RSSSF
+2022-0002,Rondoniense,Alesson,70,,normal,RSSSF
+2022-0002,Rondoniense,Anderson,90,,normal,RSSSF
+2022-0003,Genus,Luan Fernando,88,,normal,RSSSF
+2022-0003,União Cacoalense,Cristiano,66,,normal,RSSSF
+2022-0004,Pimentense,Matheus RO,,,normal,RSSSF
+2022-0004,Real Ariquemes,Kennedy,7,,normal,RSSSF
+2022-0004,Real Ariquemes,Juninho Rosa,,,normal,RSSSF
+2022-0004,Real Ariquemes,Léo Mineiro,,,normal,RSSSF
+2022-0005,Rondoniense,Anderson,24,,penalti,RSSSF
+2022-0005,Rondoniense,Fernandinho,30,,normal,RSSSF
+2022-0005,Gazin Porto Velho EC,Fagner,2,,normal,RSSSF
+2022-0005,Gazin Porto Velho EC,Johnnatan,39,,normal,RSSSF
+2022-0005,Gazin Porto Velho EC,Kiko Alagoano,57,,normal,RSSSF
+2022-0005,Gazin Porto Velho EC,Yan Philippe,63,,normal,RSSSF
+2022-0007,União Cacoalense,Cristiano,44,,normal,RSSSF
+2022-0007,Gazin Porto Velho EC,Yan Philippe,66,,normal,RSSSF
+2022-0008,Genus,Jeferson,9,,normal,RSSSF
+2022-0008,Genus,Jeferson,87,,normal,RSSSF
+2022-0009,Gazin Porto Velho EC,Júnior Porto,56,,normal,RSSSF
+2022-0009,Genus,Anaílson,80,,normal,RSSSF
+2022-0010,Real Ariquemes,Juninho Oliveira,53,,normal,RSSSF
+2022-0011,Rondoniense,Juninho,27,,normal,RSSSF
+2022-0011,Rondoniense,Juninho,73,,normal,RSSSF
+2022-0011,Pimentense,Careca,37,,normal,RSSSF
+2022-0012,Gazin Porto Velho EC,Fagner,12,,normal,RSSSF
+2022-0012,Gazin Porto Velho EC,Kiko Alagoano,19,,normal,RSSSF
+2022-0012,Gazin Porto Velho EC,Ariel,29,,normal,RSSSF
+2022-0012,Gazin Porto Velho EC,Ariel,42,,normal,RSSSF
+2022-0012,Gazin Porto Velho EC,Ariel,47,,normal,RSSSF
+2022-0012,Gazin Porto Velho EC,Ariel,69,,normal,RSSSF
+2022-0012,Gazin Porto Velho EC,Johnnatan,51,,normal,RSSSF
+2022-0012,Pimentense,Pablo Guatarzinho,88,,normal,RSSSF
+2022-0012,Pimentense,Bruno Kiper,90,2,normal,RSSSF
+2022-0013,Real Ariquemes,Luiz Boone,1,,normal,RSSSF
+2022-0013,Gazin Porto Velho EC,Ramon Tanque,67,,normal,RSSSF
+2022-0014,Pimentense,Lucas Augusto,89,,normal,RSSSF
+2022-0014,União Cacoalense,Cristiano,3,,normal,RSSSF
+2022-0014,União Cacoalense,Lucão,6,,normal,RSSSF
+2022-0014,União Cacoalense,Allysson,62,,normal,RSSSF
+2022-0014,União Cacoalense,Wilker,90,3,normal,RSSSF
+2022-0015,Genus,Leandro Nobre,4,,normal,RSSSF
+2022-0015,Genus,Anaílson,28,,normal,RSSSF
+2022-0015,Genus,Marcinho,61,,normal,RSSSF
+2022-0015,Rondoniense,Alesson,90,,normal,RSSSF
+2022-0017,Gazin Porto Velho EC,Yan Philippe,,,normal,RSSSF
+2022-0017,Gazin Porto Velho EC,Yan Philippe,,,normal,RSSSF
+2022-0017,Real Ariquemes,Léo Mineiro,,,normal,RSSSF
+2022-0018,Real Ariquemes,Juninho Rosa,58,,normal,RSSSF
+2022-0018,Real Ariquemes,Léo Mineiro,90,5,penalti,RSSSF
+2022-0018,Gazin Porto Velho EC,Fagner,25,,normal,RSSSF
+2022-0019,União Cacoalense,Wellinghton,74,,normal,RSSSF
+2022-0019,União Cacoalense,Fabrício,86,,normal,RSSSF
+2022-0021,União Cacoalense,Tafarel,42,,normal,RSSSF
+2022-0022,Real Ariquemes,Edson,67,,normal,RSSSF
+2022-0023,Real Ariquemes,Léo Mineiro,52,,normal,RSSSF
+2022-0023,União Cacoalense,Fabrício,61,,normal,RSSSF
+2023-0001,União Cacoalense,Rodrigo Maciel,6,,normal,RSSSF
+2023-0001,União Cacoalense,Yuri,44,,normal,RSSSF
+2023-0002,Vilhenense,Gabriel,20,,normal,RSSSF
+2023-0002,Vilhenense,Gabriel,27,,normal,RSSSF
+2023-0002,Gazin Porto Velho EC,Maciel Cabelo,53,,normal,RSSSF
+2023-0002,Gazin Porto Velho EC,Emerson Bacas,90,5,penalti,RSSSF
+2023-0003,Ji-Paraná,Sávio,6,,normal,RSSSF
+2023-0003,Ji-Paraná,Manjuba,10,,normal,RSSSF
+2023-0003,Ji-Paraná,Everton,74,,contra,RSSSF
+2023-0004,Real Ariquemes,André,38,,normal,RSSSF
+2023-0005,Gazin Porto Velho EC,Pablo,60,,normal,RSSSF
+2023-0005,Gazin Porto Velho EC,Cabigol,64,,normal,RSSSF
+2023-0005,Gazin Porto Velho EC,Felipe Xavão,87,,penalti,RSSSF
+2023-0006,União Cacoalense,França,2,,normal,RSSSF
+2023-0006,União Cacoalense,Ronaldo,9,,normal,RSSSF
+2023-0006,União Cacoalense,Gabriel Pedra,54,,normal,RSSSF
+2023-0007,Real Ariquemes,Izaías,12,,normal,RSSSF
+2023-0007,Real Ariquemes,Thiago,40,,normal,RSSSF
+2023-0007,Real Ariquemes,Léo Mineiro,85,,normal,RSSSF
+2023-0009,Real Ariquemes,Yan,82,,normal,RSSSF
+2023-0009,Gazin Porto Velho EC,Douglas,37,,normal,RSSSF
+2023-0009,Gazin Porto Velho EC,Rennã,90,6,normal,RSSSF
+2023-0010,Vilhenense,Leonardo,19,,normal,RSSSF
+2023-0011,Genus,Richard,85,,normal,RSSSF
+2023-0012,Ji-Paraná,Nildo,15,,normal,RSSSF
+2023-0012,Ji-Paraná,Vitinho,17,,normal,RSSSF
+2023-0012,Ji-Paraná,Manjuba,90,6,normal,RSSSF
+2023-0013,Gazin Porto Velho EC,Rennã,2,,normal,RSSSF
+2023-0014,União Cacoalense,França,6,,normal,RSSSF
+2023-0014,União Cacoalense,Lucão,45,9,normal,RSSSF
+2023-0014,União Cacoalense,Euller,51,,normal,RSSSF
+2023-0016,Guaporé,Mael,84,,normal,RSSSF
+2023-0017,Genus,Aldair,37,,penalti,RSSSF
+2023-0017,Gazin Porto Velho EC,William Amendoim,18,,normal,RSSSF
+2023-0017,Gazin Porto Velho EC,Watthimen,35,,penalti,RSSSF
+2023-0017,Gazin Porto Velho EC,Watthimen,75,,normal,RSSSF
+2023-0017,Gazin Porto Velho EC,Maurício Leal,84,,normal,RSSSF
+2023-0019,Ji-Paraná,Lucas Santos,88,,normal,RSSSF
+2023-0019,Rondoniense,Tiago Amazonense,45,3,normal,RSSSF
+2023-0020,União Cacoalense,Paulinho,26,,normal,RSSSF
+2023-0021,Real Ariquemes,Diego Rosa,30,,normal,RSSSF
+2023-0021,Real Ariquemes,Léo Mineiro,44,,penalti,RSSSF
+2023-0021,Real Ariquemes,Renato,81,,normal,RSSSF
+2023-0022,Gazin Porto Velho EC,William Amendoim,2,,normal,RSSSF
+2023-0023,Genus,Fábio,48,,normal,RSSSF
+2023-0023,Guaporé,Mael,5,,normal,RSSSF
+2023-0023,Guaporé,Damião,29,,normal,RSSSF
+2023-0023,Guaporé,Belo Vale,74,,normal,RSSSF
+2023-0024,Ji-Paraná,Nildo,40,,normal,RSSSF
+2023-0025,Guaporé,Jean,55,,normal,RSSSF
+2023-0026,Real Ariquemes,Léo Mineiro,24,,normal,RSSSF
+2023-0026,Real Ariquemes,Renatinho,44,,normal,RSSSF
+2023-0027,Vilhenense,Leonardo,7,,normal,RSSSF
+2023-0028,União Cacoalense,Rafael Fávero,32,,normal,RSSSF
+2023-0028,União Cacoalense,Gabriel Pedra,77,,normal,RSSSF
+2023-0028,Genus,Victor Gustavo,67,,normal,RSSSF
+2023-0029,Ji-Paraná,Luan Viana,28,,normal,RSSSF
+2023-0029,Ji-Paraná,Luan Viana,49,,penalti,RSSSF
+2023-0029,Gazin Porto Velho EC,Rennã,82,,normal,RSSSF
+2023-0031,Gazin Porto Velho EC,Maurício Leal,90,3,normal,RSSSF
+2023-0032,Real Ariquemes,Allysson,70,,normal,RSSSF
+2023-0032,Real Ariquemes,LÃ©o Mineiro,90,3,normal,RSSSF
+2023-0033,Ji-Paraná,Vitinho,79,,normal,RSSSF
+2023-0034,Real Ariquemes,Kemerson,21,,contra,RSSSF
+2023-0034,Real Ariquemes,Lucas Lempê,90,1,normal,RSSSF
+2023-0034,Ji-Paraná,Kattê,7,,normal,RSSSF
+2023-0034,Ji-Paraná,Luan Viana,88,,normal,RSSSF
+2023-0035,Gazin Porto Velho EC,William Amendoim,14,,normal,RSSSF
+2024-0001,Barcelona-RO,Samuel,83,,normal,RSSSF
+2024-0003,Ji-Paraná,Douglas,62,,normal,RSSSF
+2024-0004,Genus,Ariel,83,,normal,RSSSF
+2024-0004,Barcelona-RO,Bletson,42,,normal,RSSSF
+2024-0005,Ji-Paraná,Samuel,8,,normal,RSSSF
+2024-0006,União Cacoalense,Willian Carvalho,16,,normal,RSSSF
+2024-0006,Barcelona-RO,Bletson,90,,normal,RSSSF
+2024-0007,Genus,Ariel,34,,normal,RSSSF
+2024-0007,Genus,Elder,88,,normal,RSSSF
+2024-0007,Vilhena,João,41,,normal,RSSSF
+2024-0007,Vilhena,Brendon,45,2,normal,RSSSF
+2024-0007,Vilhena,Deco,65,,normal,RSSSF
+2024-0008,Ji-Paraná,Ruan,40,,normal,RSSSF
+2024-0008,Ji-Paraná,Raul,90,1,falta,RSSSF
+2024-0008,União Cacoalense,Vitinho,45,6,normal,RSSSF
+2024-0009,Genus,Eri Gomes,14,,normal,RSSSF
+2024-0009,Genus,Panda,31,,penalti,RSSSF
+2024-0009,Gazin Porto Velho EC,Luan Viana,72,,normal,RSSSF
+2024-0009,Gazin Porto Velho EC,Marcos Goiano,87,,normal,RSSSF
+2024-0010,Vilhena,Deco,42,,normal,RSSSF
+2024-0010,Barcelona-RO,Márcio Weslei,58,,normal,RSSSF
+2024-0011,Barcelona-RO,Erik Oliveira,32,,normal,RSSSF
+2024-0011,Barcelona-RO,Bletson,79,,normal,RSSSF
+2024-0012,Gazin Porto Velho EC,Fagner,6,,normal,RSSSF
+2024-0012,Gazin Porto Velho EC,Luan Viana,56,,normal,RSSSF
+2024-0013,Gazin Porto Velho EC,Marcos Goiano,5,,normal,RSSSF
+2024-0013,Gazin Porto Velho EC,Luan Viana,39,,normal,RSSSF
+2024-0014,União Cacoalense,Hícaro Reis,45,,normal,RSSSF
+2024-0015,Gazin Porto Velho EC,Luan Viana,42,,normal,RSSSF
+2024-0015,Gazin Porto Velho EC,Luan Viana,53,,normal,RSSSF
+2024-0015,Gazin Porto Velho EC,Marcos Goiano,57,,normal,RSSSF
+2024-0015,Gazin Porto Velho EC,Cristiano,87,,normal,RSSSF
+2024-0015,Vilhena,Douglas,26,,contra,RSSSF
+2024-0015,Vilhena,João Paulo,45,1,normal,RSSSF
+2024-0016,Gazin Porto Velho EC,Marcos Goiano,46,,normal,RSSSF
+2024-0016,Gazin Porto Velho EC,Lucas Lourenço,88,,normal,RSSSF
+2024-0016,Barcelona-RO,Weslei,57,,normal,RSSSF
+2024-0017,Genus,Hygor Cabixi,61,,normal,RSSSF
+2024-0017,Genus,Hygor Cabixi,68,,normal,RSSSF
+2024-0017,Ji-Paraná,Nildo,14,,normal,RSSSF
+2024-0019,Barcelona-RO,Éverton,46,,normal,RSSSF
+2024-0019,Barcelona-RO,Felipe Hulk,85,,normal,RSSSF
+2024-0019,Barcelona-RO,Felipe Hulk,89,,normal,RSSSF
+2024-0019,Genus,Adrian,1,,normal,RSSSF
+2024-0020,Gazin Porto Velho EC,Marcos Goiano,56,,normal,RSSSF
+2024-0021,Vilhena,Erivan,19,,normal,RSSSF
+2024-0021,Vilhena,Jean Filder,90,1,normal,RSSSF
+2024-0022,Gazin Porto Velho EC,Luan Viana,42,,normal,RSSSF
+2024-0022,Gazin Porto Velho EC,Emerson Bacas,69,,normal,RSSSF
+2024-0022,Gazin Porto Velho EC,Watthimem,90,,normal,RSSSF
+2024-0022,Ji-Paraná,João Pedro,90,2,normal,RSSSF
+2024-0023,União Cacoalense,Vitinho Caiçara,53,,normal,RSSSF
+2024-0023,União Cacoalense,Pecel,56,,normal,RSSSF
+2024-0024,Vilhena,Erivan,17,,normal,RSSSF
+2024-0024,Genus,Hygor Cabixi,21,,normal,RSSSF
+2024-0025,Barcelona-RO,Jadiel,25,,normal,RSSSF
+2024-0025,Barcelona-RO,Felipe Hulk,67,,normal,RSSSF
+2024-0025,Barcelona-RO,Felipe Hulk,70,,normal,RSSSF
+2024-0025,Barcelona-RO,Bletson,80,,normal,RSSSF
+2024-0025,Vilhena,João Paulo,44,,normal,RSSSF
+2024-0027,Gazin Porto Velho EC,Luan Viana,12,,normal,RSSSF
+2024-0027,Gazin Porto Velho EC,Marcos Goiano,41,,normal,RSSSF
+2024-0027,Gazin Porto Velho EC,Caio Vinicius,67,,normal,RSSSF
+2024-0028,União Cacoalense,Vitinho Caiçara,25,,normal,RSSSF
+2024-0028,União Cacoalense,Pecel,44,,normal,RSSSF
+2024-0030,Vilhena,Kemerson,30,,normal,RSSSF
+2024-0030,Vilhena,Erivan,47,,normal,RSSSF
+2024-0030,Gazin Porto Velho EC,Alifi,9,,normal,RSSSF
+2024-0031,Barcelona-RO,Felipe Hulk,40,,normal,RSSSF
+2024-0032,Vilhena,Erivan,59,,normal,RSSSF
+2024-0032,Vilhena,Mina,90,1,normal,RSSSF
+2024-0032,Gazin Porto Velho EC,Douglas,2,,normal,RSSSF
+2024-0032,Gazin Porto Velho EC,Emerson Bacas,32,,normal,RSSSF
+2024-0032,Gazin Porto Velho EC,Marcos Goiano,41,,normal,RSSSF
+2024-0032,Gazin Porto Velho EC,Caio Vinicius,54,,normal,RSSSF
+2024-0032,Gazin Porto Velho EC,Watthimem,82,,normal,RSSSF
+2024-0033,Barcelona-RO,Márcio Weslei,90,4,penalti,RSSSF
+2024-0034,Gazin Porto Velho EC,Lucas Lisboa,5,,normal,RSSSF
+2024-0034,Vilhena,Erivan,8,,normal,RSSSF
+2024-0034,Vilhena,Neto,60,,normal,RSSSF
+2024-0035,Gazin Porto Velho EC,Maurício Leal,38,,normal,RSSSF
+2025-0001,Rolim de Moura,Kellyson,83,,contra,RSSSF
+2025-0001,Rolim de Moura,Andrey,88,,normal,RSSSF
+2025-0002,Gazin Porto Velho EC,Erik Robert,2,,normal,RSSSF
+2025-0002,Gazin Porto Velho EC,Edrean,61,,normal,RSSSF
+2025-0002,Gazin Porto Velho EC,Gabriel Conceição,88,,normal,RSSSF
+2025-0002,Barcelona-RO,Bletson,86,,normal,RSSSF
+2025-0003,Ji-Paraná,Jhonatan,86,,normal,RSSSF
+2025-0003,Guaporé,Lucas Vinícius,14,,normal,RSSSF
+2025-0003,Guaporé,Lukinhas,40,,normal,RSSSF
+2025-0003,Guaporé,Lukinhas,67,,normal,RSSSF
+2025-0004,Ji-Paraná,Cristiano Tyla,73,,normal,RSSSF
+2025-0006,Vilhena,Giovany Botia,11,,normal,RSSSF
+2025-0006,Gazin Porto Velho EC,Erivan,44,,normal,RSSSF
+2025-0006,Gazin Porto Velho EC,Anderson Silva,45,3,normal,RSSSF
+2025-0007,Genus,Ariel,13,,normal,RSSSF
+2025-0007,Genus,Ariel,49,,normal,RSSSF
+2025-0007,Genus,Japa,24,,normal,RSSSF
+2025-0007,Genus,Marcinho,32,,normal,RSSSF
+2025-0007,Genus,Adrian,56,,normal,RSSSF
+2025-0008,Ji-Paraná,Nathanael,58,,normal,RSSSF
+2025-0008,Rolim de Moura,Luiz Boone,29,,normal,RSSSF
+2025-0009,Genus,Ariel,6,,normal,RSSSF
+2025-0009,Genus,Maurício,90,2,contra,RSSSF
+2025-0010,Ji-Paraná,Jhonatan,2,,normal,RSSSF
+2025-0010,Ji-Paraná,Vagno,29,,normal,RSSSF
+2025-0010,Ji-Paraná,Nuno,90,3,normal,RSSSF
+2025-0011,Barcelona-RO,Abdio,81,,normal,RSSSF
+2025-0012,Rolim de Moura,Cesinha,42,,normal,RSSSF
+2025-0013,Ji-Paraná,Edinho,37,,normal,RSSSF
+2025-0013,Genus,Ariel,73,,normal,RSSSF
+2025-0014,Gazin Porto Velho EC,Erivan,83,,normal,RSSSF
+2025-0014,Gazin Porto Velho EC,Erivan,86,,normal,RSSSF
+2025-0015,Guaporé,Maurício,87,,normal,RSSSF
+2025-0015,Guaporé,Maurício,89,,normal,RSSSF
+2025-0016,Barcelona-RO,Everton,23,,normal,RSSSF
+2025-0017,Gazin Porto Velho EC,Raphael Luz,19,,normal,RSSSF
+2025-0017,Gazin Porto Velho EC,Edrean,30,,normal,RSSSF
+2025-0018,Rolim de Moura,Tiago Marques,56,,normal,RSSSF
+2025-0018,Genus,Ariel,77,,normal,RSSSF
+2025-0019,Rolim de Moura,Cesinha,16,,normal,RSSSF
+2025-0019,Rolim de Moura,Alex,85,,normal,RSSSF
+2025-0019,Rolim de Moura,Luiz Boone,90,7,normal,RSSSF
+2025-0020,Guaporé,Thiago,84,,normal,RSSSF
+2025-0021,Gazin Porto Velho EC,Erivan,81,,normal,RSSSF
+2025-0021,Gazin Porto Velho EC,Anderson Silva,90,5,normal,RSSSF
+2025-0021,Guaporé,Edson Lulinha,27,,normal,RSSSF
+2025-0022,Barcelona-RO,Cleiton,42,,normal,RSSSF
+2025-0022,Barcelona-RO,Abdio,43,,normal,RSSSF
+2025-0022,Barcelona-RO,Abdio,48,,normal,RSSSF
+2025-0022,Barcelona-RO,Abdio,51,,normal,RSSSF
+2025-0022,Barcelona-RO,Lucão,54,,normal,RSSSF
+2025-0022,Barcelona-RO,Lucão,79,,normal,RSSSF
+2025-0022,Barcelona-RO,Castedo,70,,normal,RSSSF
+2025-0023,Genus,Ariel,5,,normal,RSSSF
+2025-0023,Guaporé,Vinicius Almeida,38,,normal,RSSSF
+2025-0023,Guaporé,Vinicius Almeida,57,,normal,RSSSF
+2025-0023,Guaporé,Lulinha,86,,normal,RSSSF
+2025-0024,Gazin Porto Velho EC,Erik Robert,3,,normal,RSSSF
+2025-0024,Gazin Porto Velho EC,Bruno Ernandes,26,,normal,RSSSF
+2025-0024,Gazin Porto Velho EC,Will,65,,normal,RSSSF
+2025-0026,Rolim de Moura,Felipe Negão,3,,normal,RSSSF
+2025-0026,Ji-Paraná,Marcos Goiano,38,,normal,RSSSF
+2025-0026,Ji-Paraná,Bruno Henrique,64,,normal,RSSSF
+2025-0027,Guaporé,Vinicius Almeida,40,,normal,RSSSF
+2025-0028,Barcelona-RO,Pelezin,9,,normal,RSSSF
+2025-0029,Ji-Paraná,Witalo,77,,normal,RSSSF
+2025-0029,Ji-Paraná,Breno,84,,normal,RSSSF
+2025-0030,Gazin Porto Velho EC,Will,36,,normal,RSSSF
+2025-0030,Gazin Porto Velho EC,Luan Viana,74,,normal,RSSSF
+2025-0030,Genus,Ariel,40,,normal,RSSSF
+2025-0031,Barcelona-RO,Tevez,66,,normal,RSSSF
+2025-0031,Gazin Porto Velho EC,Bruno,51,,contra,RSSSF
+2025-0031,Gazin Porto Velho EC,Edrean,55,,normal,RSSSF
+2025-0032,Ji-Paraná,Léo Mineiro,17,,normal,RSSSF
+2025-0033,Rolim de Moura,Andrey,24,,normal,RSSSF
+2025-0033,Rolim de Moura,Cesar Julio,71,,normal,RSSSF
+2025-0033,Guaporé,Bacabal,85,,normal,RSSSF
+2025-0033,Guaporé,Erik,90,3,normal,RSSSF
+2025-0034,Barcelona-RO,Tevez,47,,normal,RSSSF
+2025-0034,Barcelona-RO,Tevez,51,,normal,RSSSF
+2025-0034,Barcelona-RO,Cirilo,65,,normal,RSSSF
+2025-0035,Gazin Porto Velho EC,Erivan,51,,normal,RSSSF
+2025-0036,Ji-Paraná,Léo Mineiro,3,,normal,RSSSF
+2025-0036,Ji-Paraná,Breno,72,,normal,RSSSF
+2025-0038,Vilhena,Scooby,20,,normal,RSSSF
+2025-0038,Vilhena,Tuquinha,72,,normal,RSSSF
+2025-0038,Vilhena,Diogo Arthur,75,,normal,RSSSF
+2025-0038,Guaporé,Vinicius Almeida,27,,normal,RSSSF
+2025-0038,Guaporé,Mano,67,,normal,RSSSF
+2025-0038,Guaporé,Mano,90,6,normal,RSSSF
+2025-0040,Genus,Ariel,26,,normal,RSSSF
+2025-0040,Genus,Ariel,89,,normal,RSSSF
+2025-0040,Genus,Ariel,90,1,normal,RSSSF
+2025-0040,Genus,Cabelo,79,,normal,RSSSF
+2025-0040,Rolim de Moura,Cesinha,3,,normal,RSSSF
+2025-0042,Guaporé,Mano,14,,normal,RSSSF
+2025-0042,Guaporé,Tico,21,,normal,RSSSF
+2025-0042,Guaporé,Damião,90,1,normal,RSSSF
+2025-0043,Barcelona-RO,Cleiton Grefe,17,,normal,RSSSF
+2025-0043,Gazin Porto Velho EC,Emerson Bacas,90,1,normal,RSSSF
+2025-0045,Gazin Porto Velho EC,Erivan,33,,normal,RSSSF
+2025-0046,Guaporé,Mano,21,,normal,RSSSF
+2025-0046,Guaporé,Thiago,68,,normal,RSSSF
+2025-0046,Ji-Paraná,Rafael Tanque,83,,normal,RSSSF
+2025-0047,Guaporé,Lulinha,56,,normal,RSSSF
+2025-0047,Gazin Porto Velho EC,Luan Viana,32,,normal,RSSSF
+2025-0047,Gazin Porto Velho EC,Luan Viana,73,,normal,RSSSF
+2025-0048,Guaporé,Nathan,90,1,normal,RSSSF
+2026-0002,Barcelona-RO,Lucas Guedes,38,,normal,RSSSF
+2026-0002,Barcelona-RO,Erik Robert,79,,normal,RSSSF
+2026-0003,Ji-Paraná,Patrick Felipe,33,,normal,RSSSF
+2026-0003,Ji-Paraná,Lelo,45,2,normal,RSSSF
+2026-0004,Barcelona-RO,Pedro Henrique,12,,normal,RSSSF
+2026-0004,Barcelona-RO,Jararaca,90,3,normal,RSSSF
+2026-0004,Gazin Porto Velho EC,Emerson Bacas,17,,normal,RSSSF
+2026-0004,Gazin Porto Velho EC,Emerson Bacas,32,,normal,RSSSF
+2026-0004,Gazin Porto Velho EC,Anderson Silva,47,,normal,RSSSF
+2026-0005,Rondoniense,Erik,42,,normal,RSSSF
+2026-0005,Rondoniense,Robertinho,65,,normal,RSSSF
+2026-0006,Guaporé,Mano,25,,normal,RSSSF
+2026-0006,Guaporé,Watthimen,85,,normal,RSSSF
+2026-0008,Ji-Paraná,Lelo,90,8,normal,RSSSF
+2026-0009,Rondoniense,Álvaro,4,,normal,RSSSF
+2026-0009,Rondoniense,Marcelo,15,,normal,RSSSF
+2026-0009,Rondoniense,Mário Victor,39,,normal,RSSSF
+2026-0009,Barcelona-RO,Lucas Guedes,10,,normal,RSSSF
+2026-0009,Barcelona-RO,Pedro Henrique,56,,normal,RSSSF
+2026-0010,Rondoniense,Lucas Gomes,90,1,normal,RSSSF
+2026-0012,Genus,Maurício,47,,normal,RSSSF
+2026-0012,Guaporé,Mano,17,,normal,RSSSF
+2026-0013,Guaporé,Marquinhos,6,,normal,RSSSF
+2026-0013,Guaporé,Mano,57,,normal,RSSSF
+2026-0014,Ji-Paraná,Juan Palacios,90,3,normal,RSSSF
+2026-0015,Gazin Porto Velho EC,Gabriel Davis,10,,normal,RSSSF
+2026-0015,Gazin Porto Velho EC,Pablinho,39,,normal,RSSSF
+2026-0015,Genus,Fernandinho,90,5,normal,RSSSF
+2026-0016,Guaporé,Nathan,35,,normal,RSSSF
+2026-0016,Guaporé,Nathan,90,6,normal,RSSSF
+2026-0016,Gazin Porto Velho EC,Gabriel Davis,24,,normal,RSSSF
+2026-0016,Gazin Porto Velho EC,Rennã,90,1,normal,RSSSF
+2026-0017,Barcelona-RO,Lucas Guedes,45,4,normal,RSSSF
+2026-0017,Barcelona-RO,Pelezin,52,,normal,RSSSF
+2026-0017,Barcelona-RO,Jararaca,77,,normal,RSSSF
+2026-0017,Genus,Lucas Lobo,45,3,normal,RSSSF
+2026-0018,Ji-Paraná,Palacios,78,,normal,RSSSF
+2026-0019,Ji-Paraná,Aisley,11,,normal,RSSSF
+2026-0019,Ji-Paraná,Bahia,84,,normal,RSSSF
+2026-0020,Guaporé,Marquinhos,24,,normal,RSSSF
+2026-0021,União Cacoalense,Machado,8,,normal,RSSSF
+2026-0021,Gazin Porto Velho EC,Lucas Bala,16,,normal,RSSSF
+2026-0021,Gazin Porto Velho EC,Ruan Costa,86,,normal,RSSSF
+2026-0022,Guaporé,Daniel Felipe,24,,normal,RSSSF
+2026-0022,Guaporé,Diego Hoffmann,62,,normal,RSSSF
+2026-0022,Guaporé,Marquinhos,71,,normal,RSSSF
+2026-0023,Gazin Porto Velho EC,Ruan,87,,normal,RSSSF
+2026-0024,Ji-Paraná,Wembley,90,4,normal,RSSSF
+2026-0025,Gazin Porto Velho EC,Reninha,12,,normal,RSSSF
+2026-0025,Gazin Porto Velho EC,Ruan Costa,50,,normal,RSSSF
+2026-0025,Gazin Porto Velho EC,Anderson Silva,57,,normal,RSSSF
+2026-0025,Gazin Porto Velho EC,Tcharlles,76,,normal,RSSSF
+2026-0026,Guaporé,Lucas,20,,normal,RSSSF
+2026-0026,Guaporé,Brayan Damian,71,,normal,RSSSF
+2026-0028,Barcelona-RO,Lucas Guedes,36,,normal,RSSSF
+2026-0028,Barcelona-RO,Erik Robert,46,,normal,RSSSF
+2026-0028,Barcelona-RO,Ariel,82,,normal,RSSSF
+2026-0028,União Cacoalense,Guarate,1,,normal,RSSSF
+2026-0028,União Cacoalense,Alfredo Machado,32,,normal,RSSSF
+2026-0029,Gazin Porto Velho EC,Maurício Leal,56,,normal,RSSSF
+2026-0030,Rondoniense,Marcelo,17,,normal,RSSSF
+2026-0030,Rondoniense,Marcelo,37,,normal,RSSSF
+2026-0030,Rondoniense,Robertinho,84,,normal,RSSSF
+2026-0030,Rondoniense,Rafinha,90,5,normal,RSSSF
+2026-0030,União Cacoalense,Aguero,19,,normal,RSSSF
+2026-0031,Ji-Paraná,Palacios,76,,normal,RSSSF
+2026-0031,Ji-Paraná,Palacios,90,2,normal,RSSSF
+2026-0032,Guaporé,Will,25,,normal,RSSSF
+2026-0032,Guaporé,Mano,49,,normal,RSSSF
+2026-0032,Guaporé,Mano,82,,normal,RSSSF
+2026-0032,Genus,Matheus Felipe,90,4,normal,RSSSF
+2026-0033,Rondoniense,Edson,26,,normal,RSSSF
+2026-0034,União Cacoalense,Guegue,90,6,normal,RSSSF
+2026-0034,Genus,Fernandinho,45,,normal,RSSSF
+2026-0034,Genus,Fernandinho,90,4,normal,RSSSF
+2026-0035,Genus,Fernandinho,48,,normal,RSSSF
+2026-0035,Genus,Ronaldinho,62,,normal,RSSSF
+2026-0036,Ji-Paraná,Marquinhos Bala,8,,normal,RSSSF
+2026-0036,Ji-Paraná,Marquinhos Bala,22,,normal,RSSSF
+2026-0036,Ji-Paraná,Bahia,15,,normal,RSSSF
+2026-0036,Ji-Paraná,Bahia,69,,normal,RSSSF
+2026-0036,Ji-Paraná,Fuzari,54,,contra,RSSSF
+2026-0036,Ji-Paraná,Mano Walter,62,,normal,RSSSF
+2026-0036,Ji-Paraná,Caio Mello,65,,normal,RSSSF
+2026-0036,Ji-Paraná,William Wallace,80,,normal,RSSSF
+2026-0036,Ji-Paraná,Patrick Reis,90,2,normal,RSSSF
+2026-0037,Gazin Porto Velho EC,Diego Hoffmann,45,,contra,RSSSF
+2026-0037,Gazin Porto Velho EC,Edrean,79,,normal,RSSSF
+2026-0039,Gazin Porto Velho EC,Luan Viana,45,5,normal,RSSSF
+2026-0039,Gazin Porto Velho EC,Douglas,52,,normal,RSSSF
+2026-0039,Gazin Porto Velho EC,Tcharlles,75,,normal,RSSSF
+2026-0039,Gazin Porto Velho EC,Rafael,89,,normal,RSSSF
+2026-0039,União Cacoalense,Wesley Rafael,42,,normal,RSSSF
+2026-0040,Guaporé,Gabriel Cassimiro,16,,normal,RSSSF
+2026-0040,Ji-Paraná,Palacios,10,,normal,RSSSF
+2026-0041,Ji-Paraná,Palacios,3,,normal,RSSSF
+2026-0041,Ji-Paraná,Patrick Felipe,15,,normal,RSSSF
+2026-0041,Ji-Paraná,Caio,89,,normal,RSSSF
+2026-0042,Guaporé,Mano,27,,normal,RSSSF
+2026-0042,Guaporé,Mano,47,,normal,RSSSF
+2026-0042,Rondoniense,Robertinho,18,,normal,RSSSF
+2026-0042,Rondoniense,Robertinho,44,,normal,RSSSF
+2026-0043,Rondoniense,Lucas Gomes,66,,normal,RSSSF
+2026-0043,Ji-Paraná,Palacios,74,,normal,RSSSF
+2026-0044,Guaporé,Mano,38,,normal,RSSSF
+2026-0044,Guaporé,Mano,42,,normal,RSSSF
+2026-0044,Gazin Porto Velho EC,Jeferson,51,,normal,RSSSF
+2026-0045,Rondoniense,Marcelo,81,,normal,RSSSF
+2026-0046,Guaporé,Gabriel Cassimiro,15,,normal,RSSSF
+2026-0047,Guaporé,Watthimen,90,4,normal,RSSSF

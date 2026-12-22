@@ -1,0 +1,346 @@
+{
+ "jogos_registrados": "37",
+ "jogos_com_resultado": "28",
+ "gols": "65",
+ "completude": "50.69",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Guillermo Alexander Rivera, Sérgio Mello Fonte: Jornal \"O Alto Madeira\"",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "Corinthians",
+   "placar": "-",
+   "visitante": "União Cacoalense",
+   "code": "5B86095201B7CD134D1B19C5987F82AD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "Grêmio",
+   "placar": "-",
+   "visitante": "Paulista",
+   "code": "3AD8C8CEE6BAEA47BA515F07368AE0AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "Vasco(JP)",
+   "placar": "-",
+   "visitante": "Vera Cruz",
+   "code": "78740E00DAE90352726C42DC5FF8C87A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "Guajará",
+   "placar": "-",
+   "visitante": "Pérola do Mamoré",
+   "code": "BC38C062421456F23F53DAF226A841DA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "CAV",
+   "placar": "-",
+   "visitante": "Canarinho",
+   "code": "197EE512A213AE67A969CBC140A7B1F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "Moto Clube",
+   "placar": "-",
+   "visitante": "Flamengo",
+   "code": "6B8A46524EFBA7441EE526A28F0EA6B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-10",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Operário FC",
+   "code": "40209186080AE9DE86CC63F3659C4839",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-12",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "GESA",
+   "code": "E89F7A58C4215DA991A593303AA5B17D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-15",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "Operário FC",
+   "code": "234996B55D8B99E558A68FA5B79F20A4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-15",
+   "mandante": "Vera Cruz",
+   "placar": "1-1",
+   "visitante": "Ypiranga(JP)",
+   "code": "4D0487B8FBE6F54C1A964ED24B3EB418",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-15",
+   "mandante": "CAV",
+   "placar": "2-1",
+   "visitante": "Grêmio",
+   "code": "BFE0D976BEB9AA0CC84F59E820C2267C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-15",
+   "mandante": "GESA",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "9F54A146608AF5115533AE52AA73C3BE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-15",
+   "mandante": "Guajará",
+   "placar": "1-2",
+   "visitante": "Moto Clube",
+   "code": "3F1A7D917299338221DF27F3DABB0B88",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-28",
+   "mandante": "União Cacoalense",
+   "placar": "2-0",
+   "visitante": "Ypiranga(JP)",
+   "code": "240C06C071CDA72849BFFE922DAD78A9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-10-28",
+   "mandante": "Corinthians",
+   "placar": "0-0",
+   "visitante": "Vera Cruz",
+   "code": "D393FEBD1D689B7BFE48E1CEBD44F923",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-11-11",
+   "mandante": "Pérola do Mamoré",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "49FE19297974CFFE9AB40B054253E446",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-11-15",
+   "mandante": "Moto Clube",
+   "placar": "3-1",
+   "visitante": "Pérola do Mamoré",
+   "code": "83FAABBDE7D96010243E6E9E3C25A069",
+   "nota": "[Ary, Caetano (2) 52, 54 | Deca (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1984-11-15",
+   "mandante": "Flamengo",
+   "placar": "2-2",
+   "visitante": "Guajará",
+   "code": "F12169BCC0657B2B08BF3BA3A392D2E2",
+   "nota": "[Roberto Soares 50, Xisto 80 | Brando 44, Paulo Brás 51]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "3A0600325260CA7FA486C48A9840AA99",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Ypiranga(JP)",
+   "placar": "2-2",
+   "visitante": "Rio Branco",
+   "code": "DFFDA3F42552BD569EBD8B527B831BB9",
+   "nota": "[Mando de campo desconhecido]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Guajará",
+   "placar": "-",
+   "visitante": "Pérola do Mamoré",
+   "code": "75ABB269726BC45007316E94EB4A5697",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Flamengo",
+   "placar": "-",
+   "visitante": "Moto Clube",
+   "code": "6BF37CA4B951205785205035B1468AD8",
+   "nota": "[Dúvida] [Flamengo venceu]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Ypiranga",
+   "placar": "WO-0",
+   "visitante": "GESA",
+   "code": "D39F9CBD7388271198023B8228CDBE49",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1984-11-04",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "União Cacoalense",
+   "code": "61803C7089F0C496268A385B5D7E72D7",
+   "nota": "[Carlito]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1984-11-11",
+   "mandante": "Vera Cruz",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "7D054DC342BD84F5ADE28E96F75BC150",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1984-11-11",
+   "mandante": "União Cacoalense",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "6F72836D13000F35B37367F04F2AFBD4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1984-11-18",
+   "mandante": "Ypiranga",
+   "placar": "WO-0",
+   "visitante": "Vera Cruz",
+   "code": "2062906C7CA02E9EE7DB01576BDB5F46",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1984-11-21",
+   "mandante": "CAV",
+   "placar": "3-1",
+   "visitante": "Flamengo",
+   "code": "ABECD9C92A63C865D1185E043A2D16D5",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1984-11-21",
+   "mandante": "Moto Clube",
+   "placar": "-",
+   "visitante": "Canarinho",
+   "code": "D2BF20CC56D1FEF75D1074F1431C7688",
+   "nota": "[Moto venceu o Canarinho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1984-11-24",
+   "mandante": "Flamengo",
+   "placar": "4-2",
+   "visitante": "CAV",
+   "code": "543F1F09CE8E078380CFB238BF6022C6",
+   "nota": "[Maurino (4) 18, 55, 70, 86 | Roberto 14, Farias 42]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1984-11-24",
+   "mandante": "Canarinho",
+   "placar": "2-1",
+   "visitante": "Moto Clube",
+   "code": "8C877CA723D20534DD570BB6DA86E57B",
+   "nota": "[Pontos dados ao Moto em sessão no dia 22/12] [Moto Clube ganhou os pontos da partida]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1984-11-28",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "2EA910CF5F0CDDB4EB9555EBBC6C8ABB",
+   "nota": "[Erivélton]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1984-12-02",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "923444FF894D92F949FB7532AD51845F",
+   "nota": "[Erivélton | Mário Cléber ?p]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1984-12-30",
+   "mandante": "Moto Clube",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "66F927C94A43ECA9ED189B3291AB517E",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1985-01-06",
+   "mandante": "Ypiranga",
+   "placar": "5-2",
+   "visitante": "Moto Clube",
+   "code": "E5B2BDDA0D5D6404FBE89C75D2F0D650",
+   "nota": "[Ivan, Gino (2) 05, 40, Dóris 81 (contra), Said ? | Edu (2) ?, 43]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1985-01-13",
+   "mandante": "Rio Branco",
+   "placar": "1-2",
+   "visitante": "Ypiranga",
+   "code": "FA8B8C29A8F6F98AD32C589B1057F83C",
+   "nota": "[Carlindo 45+1 | Pedro 28p, Gílson 78]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1985-01-20",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "916C38A9F4B30A1BB9FB651B8F23D503",
+   "nota": "[Jorge Luiz 14 | Macedo 47] [Ypiranga campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B5019F6493197D4E9A4890C51100D57E&lang=pt-br",
+ "campeao": "Ypiranga",
+ "vice": "Rio Branco"
+}

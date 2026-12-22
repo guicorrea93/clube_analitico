@@ -1,0 +1,130 @@
+{
+ "jogos_registrados": "13",
+ "jogos_com_resultado": "13",
+ "gols": "31",
+ "completude": "76.89",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Carlos Santos Jr. Fontes: Jornal do Comércio (AM) (entre 11/78 e 03/79), Revista Placar (entre 11/1978 e 02/1979)",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-11-04",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "Roraima",
+   "code": "34CC14886CC11E07697C0C0ED5AA2A45",
+   "nota": "[Silvestre, Betas | Edmar]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1978-11-05",
+   "mandante": "GAS",
+   "placar": "2-0",
+   "visitante": "Baré",
+   "code": "CA752141D6137887C9AA4A1870CE0E99",
+   "nota": "[Paulo Roberto 94 (contra), Caboré 18]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1978-11-08",
+   "mandante": "GAS",
+   "placar": "1-1",
+   "visitante": "River",
+   "code": "BBE708DE552DD099A02BC57260E241C8",
+   "nota": "[Pen 4-3] [Magno | Hugo] [GAS campeão do 1º Turno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1978-12-13",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "São Francisco",
+   "code": "4BB3A3530D9AF18F60D47F139418AFBF",
+   "nota": "[Clóvis (2) | Roberto]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1978-12-16",
+   "mandante": "GAS",
+   "placar": "4-1",
+   "visitante": "Rio Negro",
+   "code": "21DA06316AC8F4705C4CC968F3DF3BF9",
+   "nota": "[Hugo (2), Caboré, Onetti | Vicente]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1978-12-17",
+   "mandante": "Baré",
+   "placar": "1-0",
+   "visitante": "São Raimundo",
+   "code": "3A8E54F13EDCE344905B5203DAC0B069",
+   "nota": "[Nélson 85]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1979-01-06",
+   "mandante": "Baré",
+   "placar": "1-0",
+   "visitante": "GAS",
+   "code": "38A4A3BD0A820E40CE25373194ECE0FF",
+   "nota": "[William 84]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1979-01-07",
+   "mandante": "São Francisco",
+   "placar": "2-0",
+   "visitante": "São Raimundo",
+   "code": "2787B38835720B25CE40DC15C492B939",
+   "nota": "[Roberto 86, Jajá 88]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1979-01-20",
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "São Raimundo",
+   "code": "D77B920EC8F33F76EF81273EAAB8FA7C",
+   "nota": "[Valdir 87]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1979-01-21",
+   "mandante": "Rio Negro",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "code": "EBA2C0824E4149F66C8E1594CFCB83E0",
+   "nota": "[Mano 79]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1979-01-27",
+   "mandante": "Roraima",
+   "placar": "5-2",
+   "visitante": "São Francisco",
+   "code": "286A5504CE40776ED70D56E18B98BEC8",
+   "nota": "[Dias (3), Paulo, João | Barrote, Cléber (contra)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1979-01-28",
+   "mandante": "Baré",
+   "placar": "2-0",
+   "visitante": "Rio Negro",
+   "code": "2F8D77BE9DD6B5E483E6E3FC9ABD7699",
+   "nota": "[Chico Roberto, Wellington]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "GAS",
+   "code": "FBE940B160315C9D9F46BD9B58FEC7FA",
+   "nota": "[Dias] [Roraima campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A101283D863CC8503059490C5AA10423&lang=pt-br",
+ "campeao": "Roraima",
+ "vice": "-"
+}

@@ -1,0 +1,1004 @@
+temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
+1978,2º Turno,1,Atlético Roraima,1,0,0,0,0,0,0,0,meio
+1978,2º Turno,1,Baré,2,0,0,0,0,0,0,0,meio
+1978,2º Turno,1,GAS,3,0,0,0,0,0,0,0,meio
+1978,2º Turno,1,Náutico-RR,4,0,0,0,0,0,0,0,meio
+1978,2º Turno,1,Rio Negro-RR,5,0,0,0,0,0,0,0,meio
+1978,2º Turno,1,River-RR,6,0,0,0,0,0,0,0,meio
+1978,2º Turno,1,São Francisco-RR,7,0,0,0,0,0,0,0,meio
+1978,2º Turno,1,São Raimundo-RR,8,0,0,0,0,0,0,0,meio
+1978,2º Turno,2,Atlético Roraima,1,0,0,0,0,0,0,0,meio
+1978,2º Turno,2,Baré,2,0,0,0,0,0,0,0,meio
+1978,2º Turno,2,GAS,3,0,0,0,0,0,0,0,meio
+1978,2º Turno,2,Náutico-RR,4,0,0,0,0,0,0,0,meio
+1978,2º Turno,2,Rio Negro-RR,5,0,0,0,0,0,0,0,meio
+1978,2º Turno,2,River-RR,6,0,0,0,0,0,0,0,meio
+1978,2º Turno,2,São Francisco-RR,7,0,0,0,0,0,0,0,meio
+1978,2º Turno,2,São Raimundo-RR,8,0,0,0,0,0,0,0,meio
+1978,2º Turno,3,GAS,1,2,1,1,0,0,4,1,meio
+1978,2º Turno,3,River-RR,2,2,1,1,0,0,2,1,meio
+1978,2º Turno,3,Baré,3,2,1,1,0,0,1,0,meio
+1978,2º Turno,3,Atlético Roraima,4,0,0,0,0,0,0,0,meio
+1978,2º Turno,3,Náutico-RR,5,0,0,0,0,0,0,0,meio
+1978,2º Turno,3,São Francisco-RR,6,0,1,0,0,1,1,2,meio
+1978,2º Turno,3,São Raimundo-RR,7,0,1,0,0,1,0,1,meio
+1978,2º Turno,3,Rio Negro-RR,8,0,1,0,0,1,1,4,meio
+1978,2º Turno,4,Baré,1,4,2,2,0,0,2,0,meio
+1978,2º Turno,4,GAS,2,2,2,1,0,1,4,2,meio
+1978,2º Turno,4,São Francisco-RR,3,2,2,1,0,1,3,2,meio
+1978,2º Turno,4,River-RR,4,2,1,1,0,0,2,1,meio
+1978,2º Turno,4,Atlético Roraima,5,0,0,0,0,0,0,0,meio
+1978,2º Turno,4,Náutico-RR,6,0,0,0,0,0,0,0,meio
+1978,2º Turno,4,Rio Negro-RR,7,0,1,0,0,1,1,4,meio
+1978,2º Turno,4,São Raimundo-RR,8,0,2,0,0,2,0,3,meio
+1978,2º Turno,5,Baré,1,4,2,2,0,0,2,0,meio
+1978,2º Turno,5,GAS,2,2,2,1,0,1,4,2,meio
+1978,2º Turno,5,São Francisco-RR,3,2,2,1,0,1,3,2,meio
+1978,2º Turno,5,River-RR,4,2,1,1,0,0,2,1,meio
+1978,2º Turno,5,Atlético Roraima,5,0,0,0,0,0,0,0,meio
+1978,2º Turno,5,Náutico-RR,6,0,0,0,0,0,0,0,meio
+1978,2º Turno,5,Rio Negro-RR,7,0,1,0,0,1,1,4,meio
+1978,2º Turno,5,São Raimundo-RR,8,0,2,0,0,2,0,3,meio
+1978,2º Turno,6,Baré,1,4,2,2,0,0,2,0,meio
+1978,2º Turno,6,GAS,2,2,2,1,0,1,4,2,meio
+1978,2º Turno,6,São Francisco-RR,3,2,2,1,0,1,3,2,meio
+1978,2º Turno,6,River-RR,4,2,1,1,0,0,2,1,meio
+1978,2º Turno,6,Atlético Roraima,5,2,1,1,0,0,1,0,meio
+1978,2º Turno,6,Rio Negro-RR,6,2,2,1,0,1,2,4,meio
+1978,2º Turno,6,Náutico-RR,7,0,1,0,0,1,0,1,meio
+1978,2º Turno,6,São Raimundo-RR,8,0,3,0,0,3,0,4,meio
+1978,2º Turno,7,Baré,1,6,3,3,0,0,4,0,meio
+1978,2º Turno,7,Atlético Roraima,2,4,2,2,0,0,6,2,meio
+1978,2º Turno,7,GAS,3,2,2,1,0,1,4,2,meio
+1978,2º Turno,7,River-RR,4,2,1,1,0,0,2,1,meio
+1978,2º Turno,7,São Francisco-RR,5,2,3,1,0,2,5,7,meio
+1978,2º Turno,7,Rio Negro-RR,6,2,3,1,0,2,2,6,meio
+1978,2º Turno,7,Náutico-RR,7,0,1,0,0,1,0,1,meio
+1978,2º Turno,7,São Raimundo-RR,8,0,3,0,0,3,0,4,meio
+1986,1º Turno,1,Atlético Roraima,1,2,1,1,0,0,2,0,meio
+1986,1º Turno,1,Rio Negro-RR,2,2,1,1,0,0,1,0,meio
+1986,1º Turno,1,River-RR,3,2,1,1,0,0,1,0,meio
+1986,1º Turno,1,GAS,4,0,0,0,0,0,0,0,meio
+1986,1º Turno,1,Progresso-RR,5,0,0,0,0,0,0,0,meio
+1986,1º Turno,1,Baré,6,0,1,0,0,1,0,1,meio
+1986,1º Turno,1,Náutico-RR,7,0,1,0,0,1,0,1,meio
+1986,1º Turno,1,São Raimundo-RR,8,0,1,0,0,1,0,2,meio
+1986,1º Turno,2,Atlético Roraima,1,4,2,2,0,0,8,0,meio
+1986,1º Turno,2,Progresso-RR,2,2,1,1,0,0,1,0,meio
+1986,1º Turno,2,River-RR,3,2,1,1,0,0,1,0,meio
+1986,1º Turno,2,Baré,4,2,2,1,0,1,1,1,meio
+1986,1º Turno,2,Rio Negro-RR,5,2,2,1,0,1,1,1,meio
+1986,1º Turno,2,Náutico-RR,6,0,1,0,0,1,0,1,meio
+1986,1º Turno,2,São Raimundo-RR,7,0,2,0,0,2,0,3,meio
+1986,1º Turno,2,GAS,8,0,1,0,0,1,0,6,meio
+1986,1º Turno,3,Atlético Roraima,1,6,3,3,0,0,11,0,meio
+1986,1º Turno,3,Rio Negro-RR,2,4,3,2,0,1,4,2,meio
+1986,1º Turno,3,São Raimundo-RR,3,2,3,1,0,2,3,3,meio
+1986,1º Turno,3,Náutico-RR,4,2,2,1,0,1,1,1,meio
+1986,1º Turno,3,River-RR,5,2,2,1,0,1,2,3,meio
+1986,1º Turno,3,Baré,6,2,3,1,0,2,1,2,meio
+1986,1º Turno,3,Progresso-RR,7,2,2,1,0,1,1,3,meio
+1986,1º Turno,3,GAS,8,0,2,0,0,2,0,9,meio
+1986,1º Turno,4,Atlético Roraima,1,6,4,3,0,1,12,2,meio
+1986,1º Turno,4,Rio Negro-RR,2,5,4,2,1,1,5,3,meio
+1986,1º Turno,4,Baré,3,4,4,2,0,2,6,2,meio
+1986,1º Turno,4,Náutico-RR,4,4,3,2,0,1,3,1,meio
+1986,1º Turno,4,River-RR,5,4,3,2,0,1,4,4,meio
+1986,1º Turno,4,Progresso-RR,6,3,3,1,1,1,2,4,meio
+1986,1º Turno,4,São Raimundo-RR,7,2,4,1,0,3,3,5,meio
+1986,1º Turno,4,GAS,8,0,3,0,0,3,0,14,meio
+1986,1º Turno,5,Rio Negro-RR,1,7,5,3,1,1,6,3,meio
+1986,1º Turno,5,Atlético Roraima,2,6,5,3,0,2,12,3,meio
+1986,1º Turno,5,Baré,3,6,5,3,0,2,7,2,meio
+1986,1º Turno,5,River-RR,4,6,4,3,0,1,8,5,meio
+1986,1º Turno,5,Náutico-RR,5,5,4,2,1,1,4,2,meio
+1986,1º Turno,5,Progresso-RR,6,4,4,1,2,1,3,5,meio
+1986,1º Turno,5,São Raimundo-RR,7,2,5,1,0,4,3,6,meio
+1986,1º Turno,5,GAS,8,0,4,0,0,4,1,18,meio
+1986,1º Turno,6,Baré,1,8,6,4,0,2,9,3,meio
+1986,1º Turno,6,Atlético Roraima,2,7,6,3,1,2,14,5,meio
+1986,1º Turno,6,River-RR,3,7,5,3,1,1,8,5,meio
+1986,1º Turno,6,Rio Negro-RR,4,7,6,3,1,2,6,4,meio
+1986,1º Turno,6,Náutico-RR,5,6,5,2,2,1,6,4,meio
+1986,1º Turno,6,Progresso-RR,6,4,5,1,2,2,4,7,meio
+1986,1º Turno,6,São Raimundo-RR,7,3,6,1,1,4,3,6,meio
+1986,1º Turno,6,GAS,8,2,5,1,0,4,2,18,meio
+1986,1º Turno,7,Baré,1,10,7,5,0,2,10,3,meio
+1986,1º Turno,7,Rio Negro-RR,2,9,7,4,1,2,9,4,meio
+1986,1º Turno,7,Náutico-RR,3,8,6,3,2,1,13,4,meio
+1986,1º Turno,7,River-RR,4,8,6,3,2,1,9,6,meio
+1986,1º Turno,7,Atlético Roraima,5,7,7,3,1,3,14,6,meio
+1986,1º Turno,7,Progresso-RR,6,5,6,1,3,2,5,8,meio
+1986,1º Turno,7,São Raimundo-RR,7,3,7,1,1,5,3,9,meio
+1986,1º Turno,7,GAS,8,2,6,1,0,5,2,25,meio
+1986,2º Turno,1,Atlético Roraima,1,2,1,1,0,0,4,2,titulo
+1986,2º Turno,1,Progresso-RR,2,2,1,1,0,0,3,2,meio
+1986,2º Turno,1,Rio Negro-RR,3,1,1,0,1,0,2,2,meio
+1986,2º Turno,1,São Raimundo-RR,4,1,1,0,1,0,2,2,meio
+1986,2º Turno,1,Baré,5,1,1,0,1,0,0,0,meio
+1986,2º Turno,1,Náutico-RR,6,1,1,0,1,0,0,0,meio
+1986,2º Turno,1,GAS,7,0,1,0,0,1,2,3,meio
+1986,2º Turno,1,River-RR,8,0,1,0,0,1,2,4,meio
+1986,2º Turno,2,Náutico-RR,1,3,2,1,1,0,2,0,titulo
+1986,2º Turno,2,Atlético Roraima,2,2,1,1,0,0,4,2,meio
+1986,2º Turno,2,Progresso-RR,3,2,2,1,0,1,3,4,meio
+1986,2º Turno,2,Rio Negro-RR,4,2,2,0,2,0,3,3,meio
+1986,2º Turno,2,Baré,5,2,2,0,2,0,1,1,meio
+1986,2º Turno,2,São Raimundo-RR,6,1,1,0,1,0,2,2,meio
+1986,2º Turno,2,GAS,7,0,1,0,0,1,2,3,meio
+1986,2º Turno,2,River-RR,8,0,1,0,0,1,2,4,meio
+1986,2º Turno,3,Atlético Roraima,1,4,2,2,0,0,7,3,titulo
+1986,2º Turno,3,Náutico-RR,2,3,2,1,1,0,2,0,meio
+1986,2º Turno,3,Progresso-RR,3,2,2,1,0,1,3,4,meio
+1986,2º Turno,3,Rio Negro-RR,4,2,2,0,2,0,3,3,meio
+1986,2º Turno,3,Baré,5,2,2,0,2,0,1,1,meio
+1986,2º Turno,3,São Raimundo-RR,6,1,1,0,1,0,2,2,meio
+1986,2º Turno,3,River-RR,7,0,1,0,0,1,2,4,meio
+1986,2º Turno,3,GAS,8,0,2,0,0,2,3,6,meio
+1986,2º Turno,4,Atlético Roraima,1,4,3,2,0,1,9,6,titulo
+1986,2º Turno,4,Progresso-RR,2,4,3,2,0,1,4,4,meio
+1986,2º Turno,4,Náutico-RR,3,4,3,1,2,0,2,0,meio
+1986,2º Turno,4,Rio Negro-RR,4,4,3,1,2,0,6,5,meio
+1986,2º Turno,4,São Raimundo-RR,5,2,2,0,2,0,2,2,meio
+1986,2º Turno,4,Baré,6,2,2,0,2,0,1,1,meio
+1986,2º Turno,4,GAS,7,0,2,0,0,2,3,6,meio
+1986,2º Turno,4,River-RR,8,0,2,0,0,2,2,5,meio
+1986,2º Turno,5,Atlético Roraima,1,4,3,2,0,1,9,6,titulo
+1986,2º Turno,5,Progresso-RR,2,4,4,2,0,2,6,7,meio
+1986,2º Turno,5,Náutico-RR,3,4,3,1,2,0,2,0,meio
+1986,2º Turno,5,Baré,4,4,3,1,2,0,4,3,meio
+1986,2º Turno,5,Rio Negro-RR,5,4,4,1,2,1,6,6,meio
+1986,2º Turno,5,GAS,6,2,3,1,0,2,4,6,meio
+1986,2º Turno,5,São Raimundo-RR,7,2,2,0,2,0,2,2,meio
+1986,2º Turno,5,River-RR,8,0,2,0,0,2,2,5,meio
+1986,2º Turno,6,Atlético Roraima,1,6,4,3,0,1,14,7,titulo
+1986,2º Turno,6,Baré,2,6,4,2,2,0,6,3,meio
+1986,2º Turno,6,Náutico-RR,3,5,4,1,3,0,2,0,meio
+1986,2º Turno,6,Progresso-RR,4,4,5,2,0,3,7,12,meio
+1986,2º Turno,6,Rio Negro-RR,5,4,4,1,2,1,6,6,meio
+1986,2º Turno,6,GAS,6,3,4,1,1,2,4,6,meio
+1986,2º Turno,6,São Raimundo-RR,7,2,3,0,2,1,2,4,meio
+1986,2º Turno,6,River-RR,8,0,2,0,0,2,2,5,meio
+1986,2º Turno,7,Atlético Roraima,1,7,5,3,1,1,16,9,titulo
+1986,2º Turno,7,Baré,2,7,5,2,3,0,8,5,meio
+1986,2º Turno,7,Náutico-RR,3,6,5,1,4,0,3,1,meio
+1986,2º Turno,7,Progresso-RR,4,4,5,2,0,3,7,12,meio
+1986,2º Turno,7,Rio Negro-RR,5,4,4,1,2,1,6,6,meio
+1986,2º Turno,7,GAS,6,3,4,1,1,2,4,6,meio
+1986,2º Turno,7,São Raimundo-RR,7,2,3,0,2,1,2,4,meio
+1986,2º Turno,7,River-RR,8,1,3,0,1,2,3,6,meio
+2000,1º Turno,1,Rio Negro-RR,1,3,1,1,0,0,3,0,meio
+2000,1º Turno,1,Progresso-RR,2,3,1,1,0,0,1,0,meio
+2000,1º Turno,1,Atlético Roraima,3,0,0,0,0,0,0,0,meio
+2000,1º Turno,1,Baré,4,0,0,0,0,0,0,0,meio
+2000,1º Turno,1,São Raimundo-RR,5,0,0,0,0,0,0,0,meio
+2000,1º Turno,1,Náutico-RR,6,0,1,0,0,1,0,1,meio
+2000,1º Turno,1,GAS,7,0,1,0,0,1,0,3,meio
+2000,1º Turno,2,Baré,1,3,1,1,0,0,6,0,meio
+2000,1º Turno,2,Rio Negro-RR,2,3,1,1,0,0,3,0,meio
+2000,1º Turno,2,Atlético Roraima,3,3,1,1,0,0,3,2,meio
+2000,1º Turno,2,Progresso-RR,4,3,1,1,0,0,1,0,meio
+2000,1º Turno,2,São Raimundo-RR,5,0,1,0,0,1,2,3,meio
+2000,1º Turno,2,Náutico-RR,6,0,1,0,0,1,0,1,meio
+2000,1º Turno,2,GAS,7,0,2,0,0,2,0,9,meio
+2000,1º Turno,3,Baré,1,4,2,1,1,0,8,2,meio
+2000,1º Turno,3,Rio Negro-RR,2,4,2,1,1,0,5,2,meio
+2000,1º Turno,3,Atlético Roraima,3,3,1,1,0,0,3,2,meio
+2000,1º Turno,3,Progresso-RR,4,3,1,1,0,0,1,0,meio
+2000,1º Turno,3,São Raimundo-RR,5,0,1,0,0,1,2,3,meio
+2000,1º Turno,3,Náutico-RR,6,0,1,0,0,1,0,1,meio
+2000,1º Turno,3,GAS,7,0,2,0,0,2,0,9,meio
+2000,1º Turno,4,Rio Negro-RR,1,7,3,2,1,0,8,4,meio
+2000,1º Turno,4,Baré,2,4,2,1,1,0,8,2,meio
+2000,1º Turno,4,Atlético Roraima,3,3,1,1,0,0,3,2,meio
+2000,1º Turno,4,Progresso-RR,4,3,2,1,0,1,3,3,meio
+2000,1º Turno,4,Náutico-RR,5,3,2,1,0,1,1,1,meio
+2000,1º Turno,4,São Raimundo-RR,6,0,2,0,0,2,2,4,meio
+2000,1º Turno,4,GAS,7,0,2,0,0,2,0,9,meio
+2000,1º Turno,5,Baré,1,7,3,2,1,0,12,2,meio
+2000,1º Turno,5,Rio Negro-RR,2,7,3,2,1,0,8,4,meio
+2000,1º Turno,5,Atlético Roraima,3,6,2,2,0,0,6,4,meio
+2000,1º Turno,5,Náutico-RR,4,3,2,1,0,1,1,1,meio
+2000,1º Turno,5,Progresso-RR,5,3,3,1,0,2,3,7,meio
+2000,1º Turno,5,São Raimundo-RR,6,0,2,0,0,2,2,4,meio
+2000,1º Turno,5,GAS,7,0,3,0,0,3,2,12,meio
+2000,1º Turno,6,Baré,1,10,4,3,1,0,16,4,meio
+2000,1º Turno,6,Atlético Roraima,2,9,3,3,0,0,11,8,meio
+2000,1º Turno,6,Rio Negro-RR,3,7,3,2,1,0,8,4,meio
+2000,1º Turno,6,Náutico-RR,4,3,2,1,0,1,1,1,meio
+2000,1º Turno,6,Progresso-RR,5,3,4,1,0,3,7,12,meio
+2000,1º Turno,6,São Raimundo-RR,6,0,3,0,0,3,4,8,meio
+2000,1º Turno,6,GAS,7,0,3,0,0,3,2,12,meio
+2000,1º Turno,7,Baré,1,10,4,3,1,0,16,4,meio
+2000,1º Turno,7,Atlético Roraima,2,9,3,3,0,0,11,8,meio
+2000,1º Turno,7,Rio Negro-RR,3,7,4,2,1,1,9,6,meio
+2000,1º Turno,7,Náutico-RR,4,6,3,2,0,1,3,1,meio
+2000,1º Turno,7,São Raimundo-RR,5,3,4,1,0,3,6,9,meio
+2000,1º Turno,7,Progresso-RR,6,3,4,1,0,3,7,12,meio
+2000,1º Turno,7,GAS,7,0,4,0,0,4,2,14,meio
+2000,1º Turno,8,Baré,1,10,4,3,1,0,16,4,meio
+2000,1º Turno,8,Atlético Roraima,2,10,4,3,1,0,13,10,meio
+2000,1º Turno,8,Rio Negro-RR,3,7,4,2,1,1,9,6,meio
+2000,1º Turno,8,Náutico-RR,4,7,4,2,1,1,5,3,meio
+2000,1º Turno,8,Progresso-RR,5,6,5,2,0,3,10,14,meio
+2000,1º Turno,8,São Raimundo-RR,6,3,4,1,0,3,6,9,meio
+2000,1º Turno,8,GAS,7,0,5,0,0,5,4,17,meio
+2000,1º Turno,9,Baré,1,10,4,3,1,0,16,4,meio
+2000,1º Turno,9,Rio Negro-RR,2,10,5,3,1,1,10,6,meio
+2000,1º Turno,9,Atlético Roraima,3,10,5,3,1,1,13,11,meio
+2000,1º Turno,9,Náutico-RR,4,7,4,2,1,1,5,3,meio
+2000,1º Turno,9,São Raimundo-RR,5,6,5,2,0,3,8,10,meio
+2000,1º Turno,9,Progresso-RR,6,6,5,2,0,3,10,14,meio
+2000,1º Turno,9,GAS,7,0,6,0,0,6,5,19,meio
+2000,1º Turno,10,Baré,1,13,5,4,1,0,19,6,meio
+2000,1º Turno,10,Rio Negro-RR,2,10,5,3,1,1,10,6,meio
+2000,1º Turno,10,Atlético Roraima,3,10,5,3,1,1,13,11,meio
+2000,1º Turno,10,São Raimundo-RR,4,9,6,3,0,3,12,11,meio
+2000,1º Turno,10,Náutico-RR,5,7,5,2,1,2,7,6,meio
+2000,1º Turno,10,Progresso-RR,6,6,6,2,0,4,11,18,meio
+2000,1º Turno,10,GAS,7,0,6,0,0,6,5,19,meio
+2000,1º Turno,11,Baré,1,13,6,4,1,1,19,8,meio
+2000,1º Turno,11,Rio Negro-RR,2,13,6,4,1,1,13,6,meio
+2000,1º Turno,11,Atlético Roraima,3,13,6,4,1,1,15,11,meio
+2000,1º Turno,11,São Raimundo-RR,4,9,6,3,0,3,12,11,meio
+2000,1º Turno,11,Náutico-RR,5,7,6,2,1,3,7,9,meio
+2000,1º Turno,11,Progresso-RR,6,6,6,2,0,4,11,18,meio
+2000,1º Turno,11,GAS,7,0,6,0,0,6,5,19,meio
+2003,Primeira fase,1,São Raimundo-RR,1,3,1,1,0,0,3,1,meio
+2003,Primeira fase,1,Progresso-RR,2,3,1,1,0,0,2,0,meio
+2003,Primeira fase,1,Atlético Roraima,3,0,0,0,0,0,0,0,meio
+2003,Primeira fase,1,Baré,4,0,0,0,0,0,0,0,meio
+2003,Primeira fase,1,Rio Negro-RR,5,0,0,0,0,0,0,0,meio
+2003,Primeira fase,1,GAS,6,0,1,0,0,1,1,3,meio
+2003,Primeira fase,1,Náutico-RR,7,0,1,0,0,1,0,2,meio
+2003,Primeira fase,2,Atlético Roraima,1,3,1,1,0,0,5,1,meio
+2003,Primeira fase,2,Baré,2,3,1,1,0,0,4,1,meio
+2003,Primeira fase,2,São Raimundo-RR,3,3,1,1,0,0,3,1,meio
+2003,Primeira fase,2,Progresso-RR,4,3,1,1,0,0,2,0,meio
+2003,Primeira fase,2,Náutico-RR,5,0,1,0,0,1,0,2,meio
+2003,Primeira fase,2,Rio Negro-RR,6,0,1,0,0,1,1,5,meio
+2003,Primeira fase,2,GAS,7,0,2,0,0,2,2,7,meio
+2003,Primeira fase,3,São Raimundo-RR,1,4,2,1,1,0,4,2,meio
+2003,Primeira fase,3,Progresso-RR,2,4,2,1,1,0,3,1,meio
+2003,Primeira fase,3,Atlético Roraima,3,3,1,1,0,0,5,1,meio
+2003,Primeira fase,3,Baré,4,3,1,1,0,0,4,1,meio
+2003,Primeira fase,3,Rio Negro-RR,5,3,2,1,0,1,6,5,meio
+2003,Primeira fase,3,GAS,6,0,2,0,0,2,2,7,meio
+2003,Primeira fase,3,Náutico-RR,7,0,2,0,0,2,0,7,meio
+2003,Primeira fase,4,Atlético Roraima,1,6,2,2,0,0,7,1,meio
+2003,Primeira fase,4,São Raimundo-RR,2,4,2,1,1,0,4,2,meio
+2003,Primeira fase,4,Progresso-RR,3,4,2,1,1,0,3,1,meio
+2003,Primeira fase,4,Baré,4,3,1,1,0,0,4,1,meio
+2003,Primeira fase,4,Rio Negro-RR,5,3,2,1,0,1,6,5,meio
+2003,Primeira fase,4,GAS,6,0,3,0,0,3,2,9,meio
+2003,Primeira fase,4,Náutico-RR,7,0,2,0,0,2,0,7,meio
+2003,Primeira fase,5,São Raimundo-RR,1,7,3,2,1,0,12,2,meio
+2003,Primeira fase,5,Atlético Roraima,2,6,2,2,0,0,7,1,meio
+2003,Primeira fase,5,Baré,3,6,2,2,0,0,7,1,meio
+2003,Primeira fase,5,Progresso-RR,4,4,2,1,1,0,3,1,meio
+2003,Primeira fase,5,Rio Negro-RR,5,3,3,1,0,2,6,8,meio
+2003,Primeira fase,5,GAS,6,0,3,0,0,3,2,9,meio
+2003,Primeira fase,5,Náutico-RR,7,0,3,0,0,3,0,15,meio
+2003,Primeira fase,6,Baré,1,9,3,3,0,0,8,1,meio
+2003,Primeira fase,6,São Raimundo-RR,2,7,4,2,1,1,12,3,meio
+2003,Primeira fase,6,Atlético Roraima,3,6,2,2,0,0,7,1,meio
+2003,Primeira fase,6,Rio Negro-RR,4,6,4,2,0,2,9,8,meio
+2003,Primeira fase,6,Progresso-RR,5,4,2,1,1,0,3,1,meio
+2003,Primeira fase,6,GAS,6,0,4,0,0,4,2,12,meio
+2003,Primeira fase,6,Náutico-RR,7,0,3,0,0,3,0,15,meio
+2003,Primeira fase,7,Atlético Roraima,1,9,3,3,0,0,18,2,meio
+2003,Primeira fase,7,Baré,2,9,3,3,0,0,8,1,meio
+2003,Primeira fase,7,São Raimundo-RR,3,7,4,2,1,1,12,3,meio
+2003,Primeira fase,7,Rio Negro-RR,4,6,4,2,0,2,9,8,meio
+2003,Primeira fase,7,Progresso-RR,5,5,3,1,2,0,7,5,meio
+2003,Primeira fase,7,GAS,6,1,5,0,1,4,6,16,meio
+2003,Primeira fase,7,Náutico-RR,7,0,4,0,0,4,1,26,meio
+2003,Primeira fase,8,Atlético Roraima,1,9,3,3,0,0,18,2,meio
+2003,Primeira fase,8,Baré,2,9,3,3,0,0,8,1,meio
+2003,Primeira fase,8,São Raimundo-RR,3,7,4,2,1,1,12,3,meio
+2003,Primeira fase,8,Rio Negro-RR,4,7,5,2,1,2,11,10,meio
+2003,Primeira fase,8,Progresso-RR,5,6,4,1,3,0,9,7,meio
+2003,Primeira fase,8,GAS,6,4,6,1,1,4,9,17,meio
+2003,Primeira fase,8,Náutico-RR,7,0,5,0,0,5,2,29,meio
+2003,Primeira fase,9,Atlético Roraima,1,12,4,4,0,0,23,3,meio
+2003,Primeira fase,9,Baré,2,12,4,4,0,0,12,2,meio
+2003,Primeira fase,9,São Raimundo-RR,3,7,5,2,1,2,13,8,meio
+2003,Primeira fase,9,Rio Negro-RR,4,7,5,2,1,2,11,10,meio
+2003,Primeira fase,9,Progresso-RR,5,6,5,1,3,1,10,11,meio
+2003,Primeira fase,9,GAS,6,4,6,1,1,4,9,17,meio
+2003,Primeira fase,9,Náutico-RR,7,0,5,0,0,5,2,29,meio
+2003,Primeira fase,10,Atlético Roraima,1,15,5,5,0,0,30,3,meio
+2003,Primeira fase,10,Baré,2,15,5,5,0,0,19,2,meio
+2003,Primeira fase,10,São Raimundo-RR,3,7,5,2,1,2,13,8,meio
+2003,Primeira fase,10,Rio Negro-RR,4,7,5,2,1,2,11,10,meio
+2003,Primeira fase,10,Progresso-RR,5,6,6,1,3,2,10,18,meio
+2003,Primeira fase,10,GAS,6,4,6,1,1,4,9,17,meio
+2003,Primeira fase,10,Náutico-RR,7,0,6,0,0,6,2,36,meio
+2003,Primeira fase,11,Baré,1,18,6,6,0,0,21,3,meio
+2003,Primeira fase,11,Atlético Roraima,2,15,6,5,0,1,31,5,meio
+2003,Primeira fase,11,São Raimundo-RR,3,10,6,3,1,2,17,9,meio
+2003,Primeira fase,11,Rio Negro-RR,4,7,6,2,1,3,12,14,meio
+2003,Primeira fase,11,Progresso-RR,5,6,6,1,3,2,10,18,meio
+2003,Primeira fase,11,GAS,6,4,6,1,1,4,9,17,meio
+2003,Primeira fase,11,Náutico-RR,7,0,6,0,0,6,2,36,meio
+2003,Segunda fase,1,Baré,1,3,1,1,0,0,2,0,meio
+2003,Segunda fase,1,Atlético Roraima,2,3,1,1,0,0,1,0,meio
+2003,Segunda fase,1,Rio Negro-RR,3,0,1,0,0,1,0,1,meio
+2003,Segunda fase,1,São Raimundo-RR,4,0,1,0,0,1,0,2,meio
+2003,Segunda fase,2,Atlético Roraima,1,6,2,2,0,0,5,2,meio
+2003,Segunda fase,2,Baré,2,3,2,1,0,1,4,4,meio
+2003,Segunda fase,2,Rio Negro-RR,3,1,2,0,1,1,2,3,meio
+2003,Segunda fase,2,São Raimundo-RR,4,1,2,0,1,1,2,4,meio
+2003,Segunda fase,3,Atlético Roraima,1,9,3,3,0,0,7,3,meio
+2003,Segunda fase,3,Baré,2,6,3,2,0,1,9,5,meio
+2003,Segunda fase,3,São Raimundo-RR,3,1,3,0,1,2,3,6,meio
+2003,Segunda fase,3,Rio Negro-RR,4,1,3,0,1,2,3,8,meio
+2003,Segunda fase,4,Atlético Roraima,1,12,4,4,0,0,10,3,meio
+2003,Segunda fase,4,Baré,2,6,4,2,0,2,11,8,meio
+2003,Segunda fase,4,São Raimundo-RR,3,4,4,1,1,2,6,8,meio
+2003,Segunda fase,4,Rio Negro-RR,4,1,4,0,1,3,3,11,meio
+2003,Segunda fase,5,Atlético Roraima,1,13,5,4,1,0,11,4,meio
+2003,Segunda fase,5,Baré,2,7,5,2,1,2,12,9,meio
+2003,Segunda fase,5,São Raimundo-RR,3,7,5,2,1,2,8,9,meio
+2003,Segunda fase,5,Rio Negro-RR,4,1,5,0,1,4,4,13,meio
+2003,Segunda fase,6,Atlético Roraima,1,13,6,4,1,1,11,5,meio
+2003,Segunda fase,6,Baré,2,10,6,3,1,2,16,10,meio
+2003,Segunda fase,6,São Raimundo-RR,3,10,6,3,1,2,9,9,meio
+2003,Segunda fase,6,Rio Negro-RR,4,1,6,0,1,5,5,17,meio
+2004,Primeira fase,1,São Raimundo-RR,1,3,1,1,0,0,5,0,meio
+2004,Primeira fase,1,Baré,2,3,1,1,0,0,3,2,meio
+2004,Primeira fase,1,Atlético Roraima,3,1,1,0,1,0,1,1,meio
+2004,Primeira fase,1,River-RR,4,1,1,0,1,0,1,1,meio
+2004,Primeira fase,1,Náutico-RR,5,1,1,0,1,0,0,0,meio
+2004,Primeira fase,1,Rio Negro-RR,6,1,1,0,1,0,0,0,meio
+2004,Primeira fase,1,Progresso-RR,7,0,1,0,0,1,2,3,meio
+2004,Primeira fase,1,GAS,8,0,1,0,0,1,0,5,meio
+2004,Primeira fase,2,São Raimundo-RR,1,6,2,2,0,0,8,2,meio
+2004,Primeira fase,2,Baré,2,6,2,2,0,0,5,3,meio
+2004,Primeira fase,2,River-RR,3,4,2,1,1,0,4,2,meio
+2004,Primeira fase,2,Atlético Roraima,4,4,2,1,1,0,3,1,meio
+2004,Primeira fase,2,Náutico-RR,5,1,2,0,1,1,1,3,meio
+2004,Primeira fase,2,Rio Negro-RR,6,1,2,0,1,1,0,2,meio
+2004,Primeira fase,2,Progresso-RR,7,0,2,0,0,2,4,6,meio
+2004,Primeira fase,2,GAS,8,0,2,0,0,2,1,7,meio
+2004,Primeira fase,3,São Raimundo-RR,1,9,3,3,0,0,9,2,meio
+2004,Primeira fase,3,River-RR,2,7,3,2,1,0,7,2,meio
+2004,Primeira fase,3,Baré,3,6,3,2,0,1,5,4,meio
+2004,Primeira fase,3,Atlético Roraima,4,4,3,1,1,1,4,3,meio
+2004,Primeira fase,3,Náutico-RR,5,4,3,1,1,1,3,4,meio
+2004,Primeira fase,3,Progresso-RR,6,3,3,1,0,2,8,7,meio
+2004,Primeira fase,3,Rio Negro-RR,7,1,3,0,1,2,0,5,meio
+2004,Primeira fase,3,GAS,8,0,3,0,0,3,2,11,meio
+2004,Primeira fase,4,São Raimundo-RR,1,9,3,3,0,0,9,2,meio
+2004,Primeira fase,4,River-RR,2,7,3,2,1,0,7,2,meio
+2004,Primeira fase,4,Atlético Roraima,3,7,4,2,1,1,7,3,meio
+2004,Primeira fase,4,Baré,4,6,3,2,0,1,5,4,meio
+2004,Primeira fase,4,Náutico-RR,5,5,4,1,2,1,6,7,meio
+2004,Primeira fase,4,Progresso-RR,6,4,4,1,1,2,11,10,meio
+2004,Primeira fase,4,Rio Negro-RR,7,1,3,0,1,2,0,5,meio
+2004,Primeira fase,4,GAS,8,0,4,0,0,4,2,14,meio
+2004,Primeira fase,5,River-RR,1,10,4,3,1,0,8,2,meio
+2004,Primeira fase,5,São Raimundo-RR,2,9,3,3,0,0,9,2,meio
+2004,Primeira fase,5,Atlético Roraima,3,7,4,2,1,1,7,3,meio
+2004,Primeira fase,5,Baré,4,6,4,2,0,2,8,10,meio
+2004,Primeira fase,5,Náutico-RR,5,5,4,1,2,1,6,7,meio
+2004,Primeira fase,5,Progresso-RR,6,4,4,1,1,2,11,10,meio
+2004,Primeira fase,5,Rio Negro-RR,7,4,4,1,1,2,6,8,meio
+2004,Primeira fase,5,GAS,8,0,5,0,0,5,2,15,meio
+2004,Primeira fase,6,Atlético Roraima,1,10,5,3,1,1,11,4,meio
+2004,Primeira fase,6,River-RR,2,10,4,3,1,0,8,2,meio
+2004,Primeira fase,6,São Raimundo-RR,3,9,4,3,0,1,10,6,meio
+2004,Primeira fase,6,Progresso-RR,4,7,5,2,1,2,18,11,meio
+2004,Primeira fase,6,Baré,5,6,4,2,0,2,8,10,meio
+2004,Primeira fase,6,Náutico-RR,6,5,4,1,2,1,6,7,meio
+2004,Primeira fase,6,Rio Negro-RR,7,4,5,1,1,3,7,15,meio
+2004,Primeira fase,6,GAS,8,0,5,0,0,5,2,15,meio
+2004,Primeira fase,7,São Raimundo-RR,1,12,5,4,0,1,12,7,meio
+2004,Primeira fase,7,Atlético Roraima,2,10,5,3,1,1,11,4,meio
+2004,Primeira fase,7,River-RR,3,10,4,3,1,0,8,2,meio
+2004,Primeira fase,7,Baré,4,9,5,3,0,2,11,10,meio
+2004,Primeira fase,7,Progresso-RR,5,7,5,2,1,2,18,11,meio
+2004,Primeira fase,7,Náutico-RR,6,5,5,1,2,2,6,10,meio
+2004,Primeira fase,7,Rio Negro-RR,7,4,6,1,1,4,8,17,meio
+2004,Primeira fase,7,GAS,8,0,5,0,0,5,2,15,meio
+2004,Primeira fase,8,River-RR,1,13,5,4,1,0,11,4,meio
+2004,Primeira fase,8,São Raimundo-RR,2,12,6,4,0,2,14,10,meio
+2004,Primeira fase,8,Atlético Roraima,3,10,5,3,1,1,11,4,meio
+2004,Primeira fase,8,Baré,4,9,5,3,0,2,11,10,meio
+2004,Primeira fase,8,Náutico-RR,5,8,6,2,2,2,9,12,meio
+2004,Primeira fase,8,Progresso-RR,6,7,5,2,1,2,18,11,meio
+2004,Primeira fase,8,Rio Negro-RR,7,4,6,1,1,4,8,17,meio
+2004,Primeira fase,8,GAS,8,0,6,0,0,6,4,18,meio
+2004,Primeira fase,9,River-RR,1,14,6,4,2,0,12,5,meio
+2004,Primeira fase,9,Atlético Roraima,2,13,6,4,1,1,19,4,meio
+2004,Primeira fase,9,São Raimundo-RR,3,12,6,4,0,2,14,10,meio
+2004,Primeira fase,9,Baré,4,9,6,3,0,3,11,18,meio
+2004,Primeira fase,9,Progresso-RR,5,8,6,2,2,2,19,12,meio
+2004,Primeira fase,9,Náutico-RR,6,8,6,2,2,2,9,12,meio
+2004,Primeira fase,9,Rio Negro-RR,7,4,6,1,1,4,8,17,meio
+2004,Primeira fase,9,GAS,8,0,6,0,0,6,4,18,meio
+2004,Primeira fase,10,Atlético Roraima,1,16,7,5,1,1,26,6,meio
+2004,Primeira fase,10,São Raimundo-RR,2,15,7,5,0,2,19,11,meio
+2004,Primeira fase,10,River-RR,3,15,7,4,3,0,13,6,meio
+2004,Primeira fase,10,Baré,4,10,7,3,1,3,12,19,meio
+2004,Primeira fase,10,Progresso-RR,5,8,7,2,2,3,21,19,meio
+2004,Primeira fase,10,Náutico-RR,6,8,7,2,2,3,10,17,meio
+2004,Primeira fase,10,Rio Negro-RR,7,4,7,1,1,5,9,22,meio
+2004,Primeira fase,10,GAS,8,3,7,1,0,6,9,19,meio
+2006,1º Turno,1,Atlético Roraima,1,3,1,1,0,0,2,1,meio
+2006,1º Turno,1,Baré,2,3,1,1,0,0,1,0,meio
+2006,1º Turno,1,Progresso-RR,3,3,1,1,0,0,1,0,meio
+2006,1º Turno,1,Náutico-RR,4,1,1,0,1,0,1,1,meio
+2006,1º Turno,1,River-RR,5,1,1,0,1,0,1,1,meio
+2006,1º Turno,1,Rio Negro-RR,6,0,1,0,0,1,1,2,meio
+2006,1º Turno,1,GAS,7,0,1,0,0,1,0,1,meio
+2006,1º Turno,1,São Raimundo-RR,8,0,1,0,0,1,0,1,meio
+2006,1º Turno,2,Atlético Roraima,1,6,2,2,0,0,6,1,meio
+2006,1º Turno,2,Baré,2,6,2,2,0,0,3,1,meio
+2006,1º Turno,2,São Raimundo-RR,3,3,2,1,0,1,6,1,meio
+2006,1º Turno,2,Progresso-RR,4,3,2,1,0,1,1,6,meio
+2006,1º Turno,2,River-RR,5,2,2,0,2,0,2,2,meio
+2006,1º Turno,2,Náutico-RR,6,1,2,0,1,1,2,3,meio
+2006,1º Turno,2,Rio Negro-RR,7,1,2,0,1,1,2,3,meio
+2006,1º Turno,2,GAS,8,0,2,0,0,2,0,5,meio
+2006,1º Turno,3,São Raimundo-RR,1,6,3,2,0,1,12,1,meio
+2006,1º Turno,3,Atlético Roraima,2,6,2,2,0,0,6,1,meio
+2006,1º Turno,3,Baré,3,6,2,2,0,0,3,1,meio
+2006,1º Turno,3,Rio Negro-RR,4,4,3,1,1,1,4,4,meio
+2006,1º Turno,3,Progresso-RR,5,3,3,1,0,2,2,8,meio
+2006,1º Turno,3,River-RR,6,2,3,0,2,1,2,8,meio
+2006,1º Turno,3,Náutico-RR,7,1,2,0,1,1,2,3,meio
+2006,1º Turno,3,GAS,8,0,2,0,0,2,0,5,meio
+2006,1º Turno,4,Baré,1,9,3,3,0,0,6,1,meio
+2006,1º Turno,4,São Raimundo-RR,2,6,3,2,0,1,12,1,meio
+2006,1º Turno,4,Atlético Roraima,3,6,3,2,0,1,6,2,meio
+2006,1º Turno,4,Progresso-RR,4,6,4,2,0,2,3,8,meio
+2006,1º Turno,4,Rio Negro-RR,5,4,3,1,1,1,4,4,meio
+2006,1º Turno,4,River-RR,6,2,3,0,2,1,2,8,meio
+2006,1º Turno,4,Náutico-RR,7,1,2,0,1,1,2,3,meio
+2006,1º Turno,4,GAS,8,0,3,0,0,3,0,8,meio
+2006,1º Turno,5,São Raimundo-RR,1,9,4,3,0,1,14,1,meio
+2006,1º Turno,5,Baré,2,9,3,3,0,0,6,1,meio
+2006,1º Turno,5,Rio Negro-RR,3,7,4,2,1,1,6,4,meio
+2006,1º Turno,5,Atlético Roraima,4,6,3,2,0,1,6,2,meio
+2006,1º Turno,5,Progresso-RR,5,6,4,2,0,2,3,8,meio
+2006,1º Turno,5,River-RR,6,2,3,0,2,1,2,8,meio
+2006,1º Turno,5,Náutico-RR,7,1,3,0,1,2,2,5,meio
+2006,1º Turno,5,GAS,8,0,4,0,0,4,0,10,meio
+2006,1º Turno,6,Rio Negro-RR,1,10,5,3,1,1,7,4,meio
+2006,1º Turno,6,São Raimundo-RR,2,9,5,3,0,2,14,2,meio
+2006,1º Turno,6,Baré,3,9,3,3,0,0,6,1,meio
+2006,1º Turno,6,Progresso-RR,4,9,5,3,0,2,6,9,meio
+2006,1º Turno,6,Atlético Roraima,5,6,3,2,0,1,6,2,meio
+2006,1º Turno,6,River-RR,6,2,4,0,2,2,3,11,meio
+2006,1º Turno,6,Náutico-RR,7,1,3,0,1,2,2,5,meio
+2006,1º Turno,6,GAS,8,0,4,0,0,4,0,10,meio
+2006,1º Turno,7,Baré,1,12,4,4,0,0,13,1,meio
+2006,1º Turno,7,Rio Negro-RR,2,10,5,3,1,1,7,4,meio
+2006,1º Turno,7,São Raimundo-RR,3,9,5,3,0,2,14,2,meio
+2006,1º Turno,7,Progresso-RR,4,9,6,3,0,3,6,16,meio
+2006,1º Turno,7,Atlético Roraima,5,6,4,2,0,2,7,4,meio
+2006,1º Turno,7,Náutico-RR,6,4,4,1,1,2,4,6,meio
+2006,1º Turno,7,River-RR,7,2,4,0,2,2,3,11,meio
+2006,1º Turno,7,GAS,8,0,4,0,0,4,0,10,meio
+2006,1º Turno,8,São Raimundo-RR,1,12,6,4,0,2,17,2,meio
+2006,1º Turno,8,Baré,2,12,4,4,0,0,13,1,meio
+2006,1º Turno,8,Rio Negro-RR,3,10,5,3,1,1,7,4,meio
+2006,1º Turno,8,Progresso-RR,4,9,6,3,0,3,6,16,meio
+2006,1º Turno,8,Atlético Roraima,5,6,5,2,0,3,7,7,meio
+2006,1º Turno,8,River-RR,6,5,5,1,2,2,4,11,meio
+2006,1º Turno,8,Náutico-RR,7,4,4,1,1,2,4,6,meio
+2006,1º Turno,8,GAS,8,0,5,0,0,5,0,11,meio
+2006,1º Turno,9,Baré,1,15,5,5,0,0,15,2,meio
+2006,1º Turno,9,São Raimundo-RR,2,12,6,4,0,2,17,2,meio
+2006,1º Turno,9,Rio Negro-RR,3,10,6,3,1,2,8,6,meio
+2006,1º Turno,9,Progresso-RR,4,9,6,3,0,3,6,16,meio
+2006,1º Turno,9,Atlético Roraima,5,7,6,2,1,3,9,9,meio
+2006,1º Turno,9,River-RR,6,6,6,1,3,2,6,13,meio
+2006,1º Turno,9,Náutico-RR,7,4,4,1,1,2,4,6,meio
+2006,1º Turno,9,GAS,8,0,5,0,0,5,0,11,meio
+2006,1º Turno,10,São Raimundo-RR,1,15,7,5,0,2,21,2,meio
+2006,1º Turno,10,Baré,2,15,5,5,0,0,15,2,meio
+2006,1º Turno,10,Rio Negro-RR,3,10,7,3,1,3,8,8,meio
+2006,1º Turno,10,Progresso-RR,4,9,6,3,0,3,6,16,meio
+2006,1º Turno,10,Atlético Roraima,5,7,6,2,1,3,9,9,meio
+2006,1º Turno,10,Náutico-RR,6,7,5,2,1,2,6,6,meio
+2006,1º Turno,10,River-RR,7,6,6,1,3,2,6,13,meio
+2006,1º Turno,10,GAS,8,0,6,0,0,6,0,15,meio
+2006,1º Turno,11,Baré,1,18,6,6,0,0,17,2,meio
+2006,1º Turno,11,São Raimundo-RR,2,15,7,5,0,2,21,2,meio
+2006,1º Turno,11,Náutico-RR,3,10,6,3,1,2,16,7,meio
+2006,1º Turno,11,Rio Negro-RR,4,10,7,3,1,3,8,8,meio
+2006,1º Turno,11,Progresso-RR,5,9,7,3,0,4,7,26,meio
+2006,1º Turno,11,Atlético Roraima,6,7,6,2,1,3,9,9,meio
+2006,1º Turno,11,River-RR,7,6,7,1,3,3,6,15,meio
+2006,1º Turno,11,GAS,8,0,6,0,0,6,0,15,meio
+2006,1º Turno,12,Baré,1,21,7,7,0,0,18,2,meio
+2006,1º Turno,12,São Raimundo-RR,2,15,7,5,0,2,21,2,meio
+2006,1º Turno,12,Náutico-RR,3,13,7,4,1,2,20,7,meio
+2006,1º Turno,12,Rio Negro-RR,4,10,7,3,1,3,8,8,meio
+2006,1º Turno,12,Progresso-RR,5,9,7,3,0,4,7,26,meio
+2006,1º Turno,12,Atlético Roraima,6,7,7,2,1,4,9,10,meio
+2006,1º Turno,12,River-RR,7,6,7,1,3,3,6,15,meio
+2006,1º Turno,12,GAS,8,0,7,0,0,7,0,19,meio
+2007,1º Turno,1,Baré,1,3,1,1,0,0,5,0,meio
+2007,1º Turno,1,São Raimundo-RR,2,3,1,1,0,0,2,1,meio
+2007,1º Turno,1,Atlético Roraima,3,0,0,0,0,0,0,0,meio
+2007,1º Turno,1,Rio Negro-RR,4,0,0,0,0,0,0,0,meio
+2007,1º Turno,1,River-RR,5,0,1,0,0,1,1,2,meio
+2007,1º Turno,1,GAS,6,0,1,0,0,1,0,5,meio
+2007,1º Turno,2,Baré,1,3,1,1,0,0,5,0,meio
+2007,1º Turno,2,Atlético Roraima,2,3,1,1,0,0,3,1,meio
+2007,1º Turno,2,São Raimundo-RR,3,3,1,1,0,0,2,1,meio
+2007,1º Turno,2,GAS,4,3,2,1,0,1,4,8,meio
+2007,1º Turno,2,Rio Negro-RR,5,0,1,0,0,1,3,4,meio
+2007,1º Turno,2,River-RR,6,0,2,0,0,2,2,5,meio
+2007,1º Turno,3,Baré,1,6,2,2,0,0,10,0,meio
+2007,1º Turno,3,Atlético Roraima,2,6,2,2,0,0,9,1,meio
+2007,1º Turno,3,São Raimundo-RR,3,3,1,1,0,0,2,1,meio
+2007,1º Turno,3,GAS,4,3,2,1,0,1,4,8,meio
+2007,1º Turno,3,Rio Negro-RR,5,0,2,0,0,2,3,10,meio
+2007,1º Turno,3,River-RR,6,0,3,0,0,3,2,10,meio
+2007,1º Turno,4,Atlético Roraima,1,9,3,3,0,0,15,3,meio
+2007,1º Turno,4,Baré,2,9,3,3,0,0,12,1,meio
+2007,1º Turno,4,São Raimundo-RR,3,3,2,1,0,1,3,3,meio
+2007,1º Turno,4,GAS,4,3,3,1,0,2,6,14,meio
+2007,1º Turno,4,Rio Negro-RR,5,0,2,0,0,2,3,10,meio
+2007,1º Turno,4,River-RR,6,0,3,0,0,3,2,10,meio
+2007,1º Turno,5,Atlético Roraima,1,9,3,3,0,0,15,3,meio
+2007,1º Turno,5,Baré,2,9,3,3,0,0,12,1,meio
+2007,1º Turno,5,São Raimundo-RR,3,6,3,2,0,1,4,3,meio
+2007,1º Turno,5,River-RR,4,3,4,1,0,3,5,11,meio
+2007,1º Turno,5,GAS,5,3,4,1,0,3,7,17,meio
+2007,1º Turno,5,Rio Negro-RR,6,0,3,0,0,3,3,11,meio
+2007,1º Turno,6,Atlético Roraima,1,12,4,4,0,0,16,3,meio
+2007,1º Turno,6,Baré,2,12,4,4,0,0,14,1,meio
+2007,1º Turno,6,São Raimundo-RR,3,6,4,2,0,2,4,4,meio
+2007,1º Turno,6,River-RR,4,3,4,1,0,3,5,11,meio
+2007,1º Turno,6,GAS,5,3,4,1,0,3,7,17,meio
+2007,1º Turno,6,Rio Negro-RR,6,0,4,0,0,4,3,13,meio
+2007,1º Turno,7,Atlético Roraima,1,12,4,4,0,0,16,3,meio
+2007,1º Turno,7,Baré,2,12,4,4,0,0,14,1,meio
+2007,1º Turno,7,São Raimundo-RR,3,9,5,3,0,2,6,5,meio
+2007,1º Turno,7,River-RR,4,6,5,2,0,3,6,11,meio
+2007,1º Turno,7,GAS,5,3,5,1,0,4,8,19,meio
+2007,1º Turno,7,Rio Negro-RR,6,0,5,0,0,5,3,14,meio
+2007,1º Turno,8,Atlético Roraima,1,15,5,5,0,0,17,3,meio
+2007,1º Turno,8,Baré,2,12,5,4,0,1,14,2,meio
+2007,1º Turno,8,São Raimundo-RR,3,9,5,3,0,2,6,5,meio
+2007,1º Turno,8,River-RR,4,6,5,2,0,3,6,11,meio
+2007,1º Turno,8,GAS,5,3,5,1,0,4,8,19,meio
+2007,1º Turno,8,Rio Negro-RR,6,0,5,0,0,5,3,14,meio
+2009,1º Turno,1,São Raimundo-RR,1,3,1,1,0,0,6,2,meio
+2009,1º Turno,1,Atlético Roraima,2,3,1,1,0,0,4,0,meio
+2009,1º Turno,1,Progresso-RR,3,0,0,0,0,0,0,0,meio
+2009,1º Turno,1,Rio Negro-RR,4,0,1,0,0,1,2,6,meio
+2009,1º Turno,1,GAS,5,0,1,0,0,1,0,4,meio
+2009,1º Turno,2,Atlético Roraima,1,6,2,2,0,0,6,1,meio
+2009,1º Turno,2,São Raimundo-RR,2,3,1,1,0,0,6,2,meio
+2009,1º Turno,2,GAS,3,3,2,1,0,1,3,5,meio
+2009,1º Turno,2,Progresso-RR,4,0,1,0,0,1,1,2,meio
+2009,1º Turno,2,Rio Negro-RR,5,0,2,0,0,2,3,9,meio
+2009,1º Turno,3,Atlético Roraima,1,9,3,3,0,0,12,1,meio
+2009,1º Turno,3,São Raimundo-RR,2,3,2,1,0,1,6,3,meio
+2009,1º Turno,3,Progresso-RR,3,3,2,1,0,1,2,2,meio
+2009,1º Turno,3,GAS,4,3,2,1,0,1,3,5,meio
+2009,1º Turno,3,Rio Negro-RR,5,0,3,0,0,3,3,15,meio
+2009,1º Turno,4,Atlético Roraima,1,9,3,3,0,0,12,1,meio
+2009,1º Turno,4,São Raimundo-RR,2,6,3,2,0,1,13,3,meio
+2009,1º Turno,4,Progresso-RR,3,6,3,2,0,1,5,4,meio
+2009,1º Turno,4,GAS,4,3,3,1,0,2,3,12,meio
+2009,1º Turno,4,Rio Negro-RR,5,0,4,0,0,4,5,18,meio
+2009,1º Turno,5,Atlético Roraima,1,10,4,3,1,0,13,2,meio
+2009,1º Turno,5,São Raimundo-RR,2,7,4,2,1,1,14,4,meio
+2009,1º Turno,5,Progresso-RR,3,6,4,2,0,2,8,9,meio
+2009,1º Turno,5,GAS,4,6,4,2,0,2,8,15,meio
+2009,1º Turno,5,Rio Negro-RR,5,0,4,0,0,4,5,18,meio
+2009,2º Turno,1,Progresso-RR,1,3,1,1,0,0,5,0,meio
+2009,2º Turno,1,São Raimundo-RR,2,3,1,1,0,0,4,0,meio
+2009,2º Turno,1,Atlético Roraima,3,0,0,0,0,0,0,0,meio
+2009,2º Turno,1,GAS,4,0,1,0,0,1,0,4,meio
+2009,2º Turno,1,Rio Negro-RR,5,0,1,0,0,1,0,5,meio
+2009,2º Turno,2,São Raimundo-RR,1,3,1,1,0,0,4,0,meio
+2009,2º Turno,2,Progresso-RR,2,3,2,1,0,1,5,2,meio
+2009,2º Turno,2,Atlético Roraima,3,3,1,1,0,0,2,0,meio
+2009,2º Turno,2,GAS,4,3,2,1,0,1,3,5,meio
+2009,2º Turno,2,Rio Negro-RR,5,0,2,0,0,2,1,8,meio
+2009,2º Turno,3,São Raimundo-RR,1,6,2,2,0,0,13,1,meio
+2009,2º Turno,3,Atlético Roraima,2,6,2,2,0,0,6,0,meio
+2009,2º Turno,3,Progresso-RR,3,3,2,1,0,1,5,2,meio
+2009,2º Turno,3,GAS,4,3,3,1,0,2,3,9,meio
+2009,2º Turno,3,Rio Negro-RR,5,0,3,0,0,3,2,17,meio
+2009,2º Turno,4,São Raimundo-RR,1,9,3,3,0,0,16,1,meio
+2009,2º Turno,4,Atlético Roraima,2,9,3,3,0,0,15,1,meio
+2009,2º Turno,4,Progresso-RR,3,3,3,1,0,2,5,5,meio
+2009,2º Turno,4,GAS,4,3,3,1,0,2,3,9,meio
+2009,2º Turno,4,Rio Negro-RR,5,0,4,0,0,4,3,26,meio
+2009,2º Turno,5,São Raimundo-RR,1,12,4,4,0,0,19,1,meio
+2009,2º Turno,5,Atlético Roraima,2,9,4,3,0,1,15,4,meio
+2009,2º Turno,5,Progresso-RR,3,6,4,2,0,2,13,5,meio
+2009,2º Turno,5,GAS,4,3,4,1,0,3,3,17,meio
+2009,2º Turno,5,Rio Negro-RR,5,0,4,0,0,4,3,26,meio
+2011,2º Turno,1,São Raimundo-RR,1,3,1,1,0,0,2,0,titulo
+2011,2º Turno,1,Atlético Roraima,2,3,1,1,0,0,2,1,meio
+2011,2º Turno,1,GAS,3,3,1,1,0,0,2,1,meio
+2011,2º Turno,1,Real-RR,4,0,1,0,0,1,1,2,meio
+2011,2º Turno,1,Rio Negro-RR,5,0,1,0,0,1,1,2,meio
+2011,2º Turno,1,Náutico-RR,6,0,1,0,0,1,0,2,meio
+2011,2º Turno,2,São Raimundo-RR,1,6,2,2,0,0,5,0,titulo
+2011,2º Turno,2,Atlético Roraima,2,4,2,1,1,0,6,5,meio
+2011,2º Turno,2,Real-RR,3,3,2,1,0,1,4,4,meio
+2011,2º Turno,2,GAS,4,3,2,1,0,1,2,4,meio
+2011,2º Turno,2,Náutico-RR,5,1,2,0,1,1,4,6,meio
+2011,2º Turno,2,Rio Negro-RR,6,0,2,0,0,2,3,5,meio
+2011,2º Turno,3,São Raimundo-RR,1,7,3,2,1,0,6,1,titulo
+2011,2º Turno,3,Real-RR,2,6,3,2,0,1,5,4,meio
+2011,2º Turno,3,Atlético Roraima,3,5,3,1,2,0,7,6,meio
+2011,2º Turno,3,Rio Negro-RR,4,3,3,1,0,2,5,6,meio
+2011,2º Turno,3,GAS,5,3,3,1,0,2,3,6,meio
+2011,2º Turno,3,Náutico-RR,6,1,3,0,1,2,4,7,meio
+2011,2º Turno,4,Real-RR,1,9,4,3,0,1,8,4,titulo
+2011,2º Turno,4,São Raimundo-RR,2,7,4,2,1,1,6,4,meio
+2011,2º Turno,4,Atlético Roraima,3,5,3,1,2,0,7,6,meio
+2011,2º Turno,4,Náutico-RR,4,4,4,1,1,2,8,9,meio
+2011,2º Turno,4,Rio Negro-RR,5,3,3,1,0,2,5,6,meio
+2011,2º Turno,4,GAS,6,3,4,1,0,3,5,10,meio
+2011,2º Turno,5,Real-RR,1,9,4,3,0,1,8,4,titulo
+2011,2º Turno,5,São Raimundo-RR,2,7,4,2,1,1,6,4,meio
+2011,2º Turno,5,Atlético Roraima,3,6,4,1,3,0,7,6,meio
+2011,2º Turno,5,Náutico-RR,4,5,5,1,2,2,10,11,meio
+2011,2º Turno,5,Rio Negro-RR,5,4,4,1,1,2,7,8,meio
+2011,2º Turno,5,GAS,6,4,5,1,1,3,5,10,meio
+2011,2º Turno,6,Real-RR,1,10,5,3,1,1,9,5,titulo
+2011,2º Turno,6,São Raimundo-RR,2,10,5,3,1,1,8,5,meio
+2011,2º Turno,6,Atlético Roraima,3,7,5,1,4,0,8,7,meio
+2011,2º Turno,6,Náutico-RR,4,5,5,1,2,2,10,11,meio
+2011,2º Turno,6,Rio Negro-RR,5,4,5,1,1,3,8,10,meio
+2011,2º Turno,6,GAS,6,4,5,1,1,3,5,10,meio
+2012,1º Turno,1,Rio Negro-RR,1,3,1,1,0,0,6,0,meio
+2012,1º Turno,1,Náutico-RR,2,1,1,0,1,0,2,2,meio
+2012,1º Turno,1,São Raimundo-RR,3,1,1,0,1,0,2,2,meio
+2012,1º Turno,1,Atlético Roraima,4,0,0,0,0,0,0,0,meio
+2012,1º Turno,1,Real-RR,5,0,0,0,0,0,0,0,meio
+2012,1º Turno,1,GAS,6,0,1,0,0,1,0,6,meio
+2012,1º Turno,2,Náutico-RR,1,4,2,1,1,0,12,2,meio
+2012,1º Turno,2,São Raimundo-RR,2,4,2,1,1,0,6,3,meio
+2012,1º Turno,2,Rio Negro-RR,3,3,1,1,0,0,6,0,meio
+2012,1º Turno,2,Atlético Roraima,4,0,0,0,0,0,0,0,meio
+2012,1º Turno,2,Real-RR,5,0,1,0,0,1,1,4,meio
+2012,1º Turno,2,GAS,6,0,2,0,0,2,0,16,meio
+2012,1º Turno,3,São Raimundo-RR,1,7,3,2,1,0,7,3,meio
+2012,1º Turno,3,Náutico-RR,2,4,2,1,1,0,12,2,meio
+2012,1º Turno,3,Rio Negro-RR,3,3,2,1,0,1,6,1,meio
+2012,1º Turno,3,Real-RR,4,3,2,1,0,1,7,5,meio
+2012,1º Turno,3,Atlético Roraima,5,0,1,0,0,1,1,6,meio
+2012,1º Turno,3,GAS,6,0,2,0,0,2,0,16,meio
+2012,1º Turno,4,Náutico-RR,1,7,3,2,1,0,16,2,meio
+2012,1º Turno,4,São Raimundo-RR,2,7,3,2,1,0,7,3,meio
+2012,1º Turno,4,Real-RR,3,3,2,1,0,1,7,5,meio
+2012,1º Turno,4,Rio Negro-RR,4,3,3,1,0,2,6,5,meio
+2012,1º Turno,4,Atlético Roraima,5,3,2,1,0,1,6,9,meio
+2012,1º Turno,4,GAS,6,0,3,0,0,3,3,21,meio
+2012,1º Turno,5,São Raimundo-RR,1,10,4,3,1,0,11,3,meio
+2012,1º Turno,5,Náutico-RR,2,7,3,2,1,0,16,2,meio
+2012,1º Turno,5,Real-RR,3,6,3,2,0,1,9,5,meio
+2012,1º Turno,5,Rio Negro-RR,4,3,4,1,0,3,6,7,meio
+2012,1º Turno,5,Atlético Roraima,5,3,3,1,0,2,6,13,meio
+2012,1º Turno,5,GAS,6,0,3,0,0,3,3,21,meio
+2012,1º Turno,6,Náutico-RR,1,10,4,3,1,0,25,3,meio
+2012,1º Turno,6,São Raimundo-RR,2,10,4,3,1,0,11,3,meio
+2012,1º Turno,6,Real-RR,3,9,4,3,0,1,15,5,meio
+2012,1º Turno,6,Rio Negro-RR,4,3,4,1,0,3,6,7,meio
+2012,1º Turno,6,Atlético Roraima,5,3,4,1,0,3,7,22,meio
+2012,1º Turno,6,GAS,6,0,4,0,0,4,3,27,meio
+2012,1º Turno,7,São Raimundo-RR,1,13,5,4,1,0,15,3,meio
+2012,1º Turno,7,Náutico-RR,2,11,5,3,2,0,26,4,meio
+2012,1º Turno,7,Real-RR,3,10,5,3,1,1,16,6,meio
+2012,1º Turno,7,Rio Negro-RR,4,6,5,2,0,3,7,7,meio
+2012,1º Turno,7,Atlético Roraima,5,3,5,1,0,4,7,23,meio
+2012,1º Turno,7,GAS,6,0,5,0,0,5,3,31,meio
+2013,1º Turno,1,Baré,1,1,1,0,1,0,1,1,meio
+2013,1º Turno,1,GAS,2,1,1,0,1,0,1,1,meio
+2013,1º Turno,1,Náutico-RR,3,1,1,0,1,0,0,0,meio
+2013,1º Turno,1,São Raimundo-RR,4,1,1,0,1,0,0,0,meio
+2013,1º Turno,1,Atlético Roraima,5,0,0,0,0,0,0,0,meio
+2013,1º Turno,2,Náutico-RR,1,4,2,1,1,0,1,0,meio
+2013,1º Turno,2,Baré,2,2,2,0,2,0,2,2,meio
+2013,1º Turno,2,Atlético Roraima,3,1,1,0,1,0,1,1,meio
+2013,1º Turno,2,São Raimundo-RR,4,1,1,0,1,0,0,0,meio
+2013,1º Turno,2,GAS,5,1,2,0,1,1,1,2,meio
+2013,1º Turno,3,Náutico-RR,1,5,3,1,2,0,3,2,meio
+2013,1º Turno,3,São Raimundo-RR,2,4,2,1,1,0,3,0,meio
+2013,1º Turno,3,Atlético Roraima,3,2,2,0,2,0,3,3,meio
+2013,1º Turno,3,Baré,4,2,2,0,2,0,2,2,meio
+2013,1º Turno,3,GAS,5,1,3,0,1,2,1,5,meio
+2013,1º Turno,4,Náutico-RR,1,8,4,2,2,0,7,5,meio
+2013,1º Turno,4,São Raimundo-RR,2,7,3,2,1,0,5,1,meio
+2013,1º Turno,4,Baré,3,2,3,0,2,1,5,6,meio
+2013,1º Turno,4,Atlético Roraima,4,2,3,0,2,1,4,5,meio
+2013,1º Turno,4,GAS,5,1,3,0,1,2,1,5,meio
+2013,1º Turno,5,Náutico-RR,1,8,4,2,2,0,7,5,meio
+2013,1º Turno,5,São Raimundo-RR,2,7,4,2,1,1,5,2,meio
+2013,1º Turno,5,Baré,3,5,4,1,2,1,6,6,meio
+2013,1º Turno,5,Atlético Roraima,4,3,4,0,3,1,6,7,meio
+2013,1º Turno,5,GAS,5,2,4,0,2,2,3,7,meio
+2013,2º Turno,1,São Raimundo-RR,1,3,1,1,0,0,4,1,meio
+2013,2º Turno,1,Náutico-RR,2,3,1,1,0,0,2,1,meio
+2013,2º Turno,1,Baré,3,0,0,0,0,0,0,0,meio
+2013,2º Turno,1,Atlético Roraima,4,0,1,0,0,1,1,2,meio
+2013,2º Turno,1,GAS,5,0,1,0,0,1,1,4,meio
+2013,2º Turno,2,São Raimundo-RR,1,3,2,1,0,1,4,2,meio
+2013,2º Turno,2,Baré,2,3,1,1,0,0,1,0,meio
+2013,2º Turno,2,GAS,3,3,2,1,0,1,3,4,meio
+2013,2º Turno,2,Náutico-RR,4,3,2,1,0,1,2,3,meio
+2013,2º Turno,2,Atlético Roraima,5,0,1,0,0,1,1,2,meio
+2013,2º Turno,3,São Raimundo-RR,1,6,3,2,0,1,7,2,meio
+2013,2º Turno,3,Baré,2,6,2,2,0,0,4,1,meio
+2013,2º Turno,3,Náutico-RR,3,3,2,1,0,1,2,3,meio
+2013,2º Turno,3,GAS,4,3,3,1,0,2,4,7,meio
+2013,2º Turno,3,Atlético Roraima,5,0,2,0,0,2,1,5,meio
+2013,2º Turno,4,Baré,1,7,3,2,1,0,6,3,meio
+2013,2º Turno,4,São Raimundo-RR,2,6,3,2,0,1,7,2,meio
+2013,2º Turno,4,GAS,3,6,4,2,0,2,7,9,meio
+2013,2º Turno,4,Náutico-RR,4,4,3,1,1,1,4,5,meio
+2013,2º Turno,4,Atlético Roraima,5,0,3,0,0,3,3,8,meio
+2013,2º Turno,5,São Raimundo-RR,1,9,4,3,0,1,12,2,meio
+2013,2º Turno,5,Baré,2,7,4,2,1,1,6,4,meio
+2013,2º Turno,5,GAS,3,6,4,2,0,2,7,9,meio
+2013,2º Turno,5,Náutico-RR,4,4,4,1,1,2,4,10,meio
+2013,2º Turno,5,Atlético Roraima,5,3,4,1,0,3,4,8,meio
+2014,1º Turno,1,Baré,1,3,1,1,0,0,4,0,meio
+2014,1º Turno,1,Rio Negro-RR,2,3,1,1,0,0,2,0,meio
+2014,1º Turno,1,Náutico-RR,3,0,0,0,0,0,0,0,meio
+2014,1º Turno,1,São Raimundo-RR,4,0,0,0,0,0,0,0,meio
+2014,1º Turno,1,GAS,5,0,1,0,0,1,0,2,meio
+2014,1º Turno,1,Atlético Roraima,6,0,1,0,0,1,0,4,meio
+2014,1º Turno,2,Baré,1,6,2,2,0,0,10,0,meio
+2014,1º Turno,2,Rio Negro-RR,2,3,2,1,0,1,2,6,meio
+2014,1º Turno,2,Náutico-RR,3,1,1,0,1,0,1,1,meio
+2014,1º Turno,2,São Raimundo-RR,4,1,1,0,1,0,1,1,meio
+2014,1º Turno,2,GAS,5,0,1,0,0,1,0,2,meio
+2014,1º Turno,2,Atlético Roraima,6,0,1,0,0,1,0,4,meio
+2014,1º Turno,3,Baré,1,9,3,3,0,0,13,1,meio
+2014,1º Turno,3,Rio Negro-RR,2,4,3,1,1,1,4,8,meio
+2014,1º Turno,3,Náutico-RR,3,1,1,0,1,0,1,1,meio
+2014,1º Turno,3,São Raimundo-RR,4,1,1,0,1,0,1,1,meio
+2014,1º Turno,3,Atlético Roraima,5,1,2,0,1,1,2,6,meio
+2014,1º Turno,3,GAS,6,0,2,0,0,2,1,5,meio
+2014,1º Turno,4,Baré,1,9,3,3,0,0,13,1,meio
+2014,1º Turno,4,São Raimundo-RR,2,4,2,1,1,0,5,2,meio
+2014,1º Turno,4,Rio Negro-RR,3,4,3,1,1,1,4,8,meio
+2014,1º Turno,4,Náutico-RR,4,2,2,0,2,0,4,4,meio
+2014,1º Turno,4,Atlético Roraima,5,2,3,0,2,1,5,9,meio
+2014,1º Turno,4,GAS,6,0,3,0,0,3,2,9,meio
+2014,1º Turno,5,Baré,1,9,4,3,0,1,13,3,meio
+2014,1º Turno,5,Náutico-RR,2,5,3,1,2,0,6,4,meio
+2014,1º Turno,5,Atlético Roraima,3,5,4,1,2,1,7,10,meio
+2014,1º Turno,5,São Raimundo-RR,4,4,2,1,1,0,5,2,meio
+2014,1º Turno,5,Rio Negro-RR,5,4,3,1,1,1,4,8,meio
+2014,1º Turno,5,GAS,6,0,4,0,0,4,3,11,meio
+2014,1º Turno,6,Baré,1,9,4,3,0,1,13,3,meio
+2014,1º Turno,6,São Raimundo-RR,2,7,3,2,1,0,8,3,meio
+2014,1º Turno,6,Rio Negro-RR,3,7,4,2,1,1,6,8,meio
+2014,1º Turno,6,Náutico-RR,4,5,4,1,2,1,6,6,meio
+2014,1º Turno,6,Atlético Roraima,5,5,5,1,2,2,8,13,meio
+2014,1º Turno,6,GAS,6,0,4,0,0,4,3,11,meio
+2014,1º Turno,7,São Raimundo-RR,1,10,4,3,1,0,11,4,meio
+2014,1º Turno,7,Baré,2,9,4,3,0,1,13,3,meio
+2014,1º Turno,7,Náutico-RR,3,8,5,2,2,1,11,7,meio
+2014,1º Turno,7,Rio Negro-RR,4,7,5,2,1,2,7,11,meio
+2014,1º Turno,7,Atlético Roraima,5,5,5,1,2,2,8,13,meio
+2014,1º Turno,7,GAS,6,0,5,0,0,5,4,16,meio
+2014,1º Turno,8,São Raimundo-RR,1,13,5,4,1,0,12,4,meio
+2014,1º Turno,8,Baré,2,9,5,3,0,2,13,4,meio
+2014,1º Turno,8,Náutico-RR,3,8,5,2,2,1,11,7,meio
+2014,1º Turno,8,Rio Negro-RR,4,7,5,2,1,2,7,11,meio
+2014,1º Turno,8,Atlético Roraima,5,5,5,1,2,2,8,13,meio
+2014,1º Turno,8,GAS,6,0,5,0,0,5,4,16,meio
+2016,1º Turno,1,Baré,1,3,1,1,0,0,4,0,meio
+2016,1º Turno,1,Náutico-RR,2,3,1,1,0,0,1,0,meio
+2016,1º Turno,1,São Raimundo-RR,3,0,1,0,0,1,0,1,meio
+2016,1º Turno,1,Atlético Roraima,4,0,1,0,0,1,0,4,meio
+2016,1º Turno,2,Baré,1,6,2,2,0,0,6,1,meio
+2016,1º Turno,2,Náutico-RR,2,4,2,1,1,0,2,1,meio
+2016,1º Turno,2,Atlético Roraima,3,1,2,0,1,1,1,5,meio
+2016,1º Turno,2,São Raimundo-RR,4,0,2,0,0,2,1,3,meio
+2016,1º Turno,3,Náutico-RR,1,7,3,2,1,0,4,1,meio
+2016,1º Turno,3,Baré,2,6,3,2,0,1,6,3,meio
+2016,1º Turno,3,São Raimundo-RR,3,3,3,1,0,2,4,4,meio
+2016,1º Turno,3,Atlético Roraima,4,1,3,0,1,2,2,8,meio
+2016,2º Turno,1,Náutico-RR,1,3,1,1,0,0,2,0,meio
+2016,2º Turno,1,Baré,2,1,1,0,1,0,2,2,meio
+2016,2º Turno,1,São Raimundo-RR,3,1,1,0,1,0,2,2,meio
+2016,2º Turno,1,Atlético Roraima,4,0,1,0,0,1,0,2,meio
+2016,2º Turno,2,Náutico-RR,1,6,2,2,0,0,4,1,meio
+2016,2º Turno,2,São Raimundo-RR,2,4,2,1,1,0,5,3,meio
+2016,2º Turno,2,Baré,3,1,2,0,1,1,3,4,meio
+2016,2º Turno,2,Atlético Roraima,4,0,2,0,0,2,1,5,meio
+2016,2º Turno,3,São Raimundo-RR,1,7,3,2,1,0,6,3,meio
+2016,2º Turno,3,Náutico-RR,2,6,3,2,0,1,4,2,meio
+2016,2º Turno,3,Baré,3,4,3,1,1,1,6,4,meio
+2016,2º Turno,3,Atlético Roraima,4,0,3,0,0,3,1,8,meio
+2017,2º Turno,1,São Raimundo-RR,1,3,1,1,0,0,9,1,meio
+2017,2º Turno,1,Baré,2,3,1,1,0,0,4,0,meio
+2017,2º Turno,1,Atlético Roraima,3,0,0,0,0,0,0,0,meio
+2017,2º Turno,1,Náutico-RR,4,0,0,0,0,0,0,0,meio
+2017,2º Turno,1,GAS,5,0,1,0,0,1,0,4,meio
+2017,2º Turno,1,Real-RR,6,0,1,0,0,1,1,9,meio
+2017,2º Turno,2,São Raimundo-RR,1,6,2,2,0,0,10,1,meio
+2017,2º Turno,2,Baré,2,3,2,1,0,1,4,1,meio
+2017,2º Turno,2,Atlético Roraima,3,3,1,1,0,0,3,0,meio
+2017,2º Turno,2,Náutico-RR,4,0,1,0,0,1,0,3,meio
+2017,2º Turno,2,GAS,5,0,1,0,0,1,0,4,meio
+2017,2º Turno,2,Real-RR,6,0,1,0,0,1,1,9,meio
+2017,2º Turno,3,São Raimundo-RR,1,9,3,3,0,0,17,2,meio
+2017,2º Turno,3,Baré,2,3,2,1,0,1,4,1,meio
+2017,2º Turno,3,Atlético Roraima,3,3,1,1,0,0,3,0,meio
+2017,2º Turno,3,Real-RR,4,3,2,1,0,1,3,10,meio
+2017,2º Turno,3,GAS,5,0,2,0,0,2,1,6,meio
+2017,2º Turno,3,Náutico-RR,6,0,2,0,0,2,1,10,meio
+2017,2º Turno,4,São Raimundo-RR,1,9,3,3,0,0,17,2,meio
+2017,2º Turno,4,Atlético Roraima,2,4,2,1,1,0,5,2,meio
+2017,2º Turno,4,Real-RR,3,4,3,1,1,1,5,12,meio
+2017,2º Turno,4,Baré,4,3,2,1,0,1,4,1,meio
+2017,2º Turno,4,GAS,5,1,3,0,1,2,2,7,meio
+2017,2º Turno,4,Náutico-RR,6,1,3,0,1,2,2,11,meio
+2017,2º Turno,5,São Raimundo-RR,1,9,3,3,0,0,17,2,meio
+2017,2º Turno,5,Atlético Roraima,2,5,3,1,2,0,7,4,meio
+2017,2º Turno,5,Baré,3,4,3,1,1,1,6,3,meio
+2017,2º Turno,5,Real-RR,4,4,3,1,1,1,5,12,meio
+2017,2º Turno,5,GAS,5,1,3,0,1,2,2,7,meio
+2017,2º Turno,5,Náutico-RR,6,1,3,0,1,2,2,11,meio
+2018,2º Turno,1,Baré,1,3,1,1,0,0,3,0,meio
+2018,2º Turno,1,Rio Negro-RR,2,3,1,1,0,0,3,2,meio
+2018,2º Turno,1,GAS,3,1,1,0,1,0,1,1,meio
+2018,2º Turno,1,São Raimundo-RR,4,1,1,0,1,0,1,1,meio
+2018,2º Turno,1,Atlético Roraima,5,1,1,0,1,0,0,0,meio
+2018,2º Turno,1,Náutico-RR,6,1,1,0,1,0,0,0,meio
+2018,2º Turno,1,Real-RR,7,0,1,0,0,1,2,3,meio
+2018,2º Turno,1,Progresso-RR,8,0,1,0,0,1,0,3,meio
+2018,2º Turno,2,Baré,1,6,2,2,0,0,6,1,meio
+2018,2º Turno,2,São Raimundo-RR,2,4,2,1,1,0,6,1,meio
+2018,2º Turno,2,GAS,3,4,2,1,1,0,4,2,meio
+2018,2º Turno,2,Atlético Roraima,4,4,2,1,1,0,3,2,meio
+2018,2º Turno,2,Rio Negro-RR,5,3,2,1,0,1,4,5,meio
+2018,2º Turno,2,Náutico-RR,6,1,2,0,1,1,1,3,meio
+2018,2º Turno,2,Progresso-RR,7,0,2,0,0,2,2,6,meio
+2018,2º Turno,2,Real-RR,8,0,2,0,0,2,2,8,meio
+2018,2º Turno,3,Atlético Roraima,1,7,3,2,1,0,8,2,meio
+2018,2º Turno,3,Baré,2,7,3,2,1,0,6,1,meio
+2018,2º Turno,3,São Raimundo-RR,3,5,3,1,2,0,6,1,meio
+2018,2º Turno,3,GAS,4,5,3,1,2,0,7,5,meio
+2018,2º Turno,3,Rio Negro-RR,5,3,3,1,0,2,4,10,meio
+2018,2º Turno,3,Náutico-RR,6,2,3,0,2,1,2,4,meio
+2018,2º Turno,3,Progresso-RR,7,1,3,0,1,2,5,9,meio
+2018,2º Turno,3,Real-RR,8,1,3,0,1,2,3,9,meio
+2018,2º Turno,4,Baré,1,10,4,3,1,0,8,2,meio
+2018,2º Turno,4,São Raimundo-RR,2,8,4,2,2,0,8,1,meio
+2018,2º Turno,4,Atlético Roraima,3,7,4,2,1,1,8,4,meio
+2018,2º Turno,4,Rio Negro-RR,4,6,4,2,0,2,6,11,meio
+2018,2º Turno,4,GAS,5,5,4,1,2,1,8,7,meio
+2018,2º Turno,4,Progresso-RR,6,4,4,1,1,2,9,10,meio
+2018,2º Turno,4,Náutico-RR,7,2,4,0,2,2,3,6,meio
+2018,2º Turno,4,Real-RR,8,1,4,0,1,3,4,13,meio
+2019,1º Turno,1,Atlético Roraima,1,3,1,1,0,0,2,1,meio
+2019,1º Turno,1,Baré,2,3,1,1,0,0,1,0,meio
+2019,1º Turno,1,GAS,3,0,0,0,0,0,0,0,meio
+2019,1º Turno,1,São Raimundo-RR,4,0,0,0,0,0,0,0,meio
+2019,1º Turno,1,Rio Negro-RR,5,0,1,0,0,1,1,2,meio
+2019,1º Turno,1,Náutico-RR,6,0,1,0,0,1,0,1,meio
+2019,1º Turno,2,Baré,1,6,2,2,0,0,4,0,meio
+2019,1º Turno,2,São Raimundo-RR,2,3,1,1,0,0,4,0,meio
+2019,1º Turno,2,Atlético Roraima,3,3,1,1,0,0,2,1,meio
+2019,1º Turno,2,Náutico-RR,4,0,1,0,0,1,0,1,meio
+2019,1º Turno,2,Rio Negro-RR,5,0,2,0,0,2,1,5,meio
+2019,1º Turno,2,GAS,6,0,1,0,0,1,0,4,meio
+2019,1º Turno,3,São Raimundo-RR,1,6,2,2,0,0,9,0,meio
+2019,1º Turno,3,Baré,2,6,2,2,0,0,4,0,meio
+2019,1º Turno,3,Atlético Roraima,3,3,1,1,0,0,2,1,meio
+2019,1º Turno,3,GAS,4,3,2,1,0,1,3,4,meio
+2019,1º Turno,3,Náutico-RR,5,0,2,0,0,2,0,4,meio
+2019,1º Turno,3,Rio Negro-RR,6,0,3,0,0,3,1,10,meio
+2019,1º Turno,4,São Raimundo-RR,1,6,2,2,0,0,9,0,meio
+2019,1º Turno,4,Atlético Roraima,2,6,2,2,0,0,6,1,meio
+2019,1º Turno,4,Baré,3,6,3,2,0,1,6,3,meio
+2019,1º Turno,4,GAS,4,6,3,2,0,1,6,6,meio
+2019,1º Turno,4,Náutico-RR,5,0,3,0,0,3,0,8,meio
+2019,1º Turno,4,Rio Negro-RR,6,0,3,0,0,3,1,10,meio
+2019,1º Turno,5,São Raimundo-RR,1,9,3,3,0,0,10,0,meio
+2019,1º Turno,5,Atlético Roraima,2,9,3,3,0,0,8,2,meio
+2019,1º Turno,5,Baré,3,6,4,2,0,2,6,4,meio
+2019,1º Turno,5,GAS,4,6,4,2,0,2,7,8,meio
+2019,1º Turno,5,Náutico-RR,5,0,3,0,0,3,0,8,meio
+2019,1º Turno,5,Rio Negro-RR,6,0,3,0,0,3,1,10,meio
+2019,1º Turno,6,São Raimundo-RR,1,12,4,4,0,0,17,1,meio
+2019,1º Turno,6,Atlético Roraima,2,9,3,3,0,0,8,2,meio
+2019,1º Turno,6,GAS,3,7,5,2,1,2,10,11,meio
+2019,1º Turno,6,Baré,4,6,4,2,0,2,6,4,meio
+2019,1º Turno,6,Rio Negro-RR,5,1,4,0,1,3,4,13,meio
+2019,1º Turno,6,Náutico-RR,6,0,4,0,0,4,1,15,meio
+2019,1º Turno,7,São Raimundo-RR,1,12,4,4,0,0,17,1,meio
+2019,1º Turno,7,Atlético Roraima,2,12,4,4,0,0,10,3,meio
+2019,1º Turno,7,GAS,3,7,5,2,1,2,10,11,meio
+2019,1º Turno,7,Baré,4,6,5,2,0,3,7,6,meio
+2019,1º Turno,7,Rio Negro-RR,5,2,5,0,2,3,5,14,meio
+2019,1º Turno,7,Náutico-RR,6,1,5,0,1,4,2,16,meio
+2019,1º Turno,8,São Raimundo-RR,1,15,5,5,0,0,21,2,meio
+2019,1º Turno,8,Atlético Roraima,2,12,5,4,0,1,11,7,meio
+2019,1º Turno,8,GAS,3,7,5,2,1,2,10,11,meio
+2019,1º Turno,8,Baré,4,6,5,2,0,3,7,6,meio
+2019,1º Turno,8,Rio Negro-RR,5,2,5,0,2,3,5,14,meio
+2019,1º Turno,8,Náutico-RR,6,1,5,0,1,4,2,16,meio
+2020,1º Turno,1,GAS,1,3,1,1,0,0,4,1,meio
+2020,1º Turno,1,São Raimundo-RR,2,3,1,1,0,0,1,0,meio
+2020,1º Turno,1,Atlético Roraima,3,0,0,0,0,0,0,0,meio
+2020,1º Turno,1,Rio Negro-RR,4,0,1,0,0,1,0,1,meio
+2020,1º Turno,1,Baré,5,0,1,0,0,1,1,4,meio
+2020,1º Turno,2,GAS,1,4,2,1,1,0,6,3,meio
+2020,1º Turno,2,São Raimundo-RR,2,4,2,1,1,0,3,2,meio
+2020,1º Turno,2,Rio Negro-RR,3,3,2,1,0,1,1,1,meio
+2020,1º Turno,2,Atlético Roraima,4,0,1,0,0,1,0,1,meio
+2020,1º Turno,2,Baré,5,0,1,0,0,1,1,4,meio
+2020,1º Turno,3,GAS,1,7,3,2,1,0,8,4,meio
+2020,1º Turno,3,São Raimundo-RR,2,4,2,1,1,0,3,2,meio
+2020,1º Turno,3,Atlético Roraima,3,3,2,1,0,1,5,3,meio
+2020,1º Turno,3,Rio Negro-RR,4,3,3,1,0,2,2,3,meio
+2020,1º Turno,3,Baré,5,0,2,0,0,2,3,9,meio
+2020,1º Turno,4,GAS,1,10,4,3,1,0,11,4,meio
+2020,1º Turno,4,São Raimundo-RR,2,7,3,2,1,0,5,2,meio
+2020,1º Turno,4,Atlético Roraima,3,3,3,1,0,2,5,6,meio
+2020,1º Turno,4,Rio Negro-RR,4,3,3,1,0,2,2,3,meio
+2020,1º Turno,4,Baré,5,0,3,0,0,3,3,11,meio
+2020,1º Turno,5,GAS,1,10,4,3,1,0,11,4,meio
+2020,1º Turno,5,São Raimundo-RR,2,8,4,2,2,0,6,3,meio
+2020,1º Turno,5,Atlético Roraima,3,4,4,1,1,2,6,7,meio
+2020,1º Turno,5,Rio Negro-RR,4,4,4,1,1,2,2,3,meio
+2020,1º Turno,5,Baré,5,1,4,0,1,3,3,11,meio
+2022,1º Turno,1,Rio Negro-RR,1,3,1,1,0,0,3,0,meio
+2022,1º Turno,1,São Raimundo-RR,2,3,1,1,0,0,2,1,meio
+2022,1º Turno,1,Atlético Roraima,3,0,0,0,0,0,0,0,meio
+2022,1º Turno,1,Real-RR,4,0,0,0,0,0,0,0,meio
+2022,1º Turno,1,Náutico-RR,5,0,1,0,0,1,1,2,meio
+2022,1º Turno,1,Baré,6,0,1,0,0,1,0,3,meio
+2022,1º Turno,2,São Raimundo-RR,1,6,2,2,0,0,6,2,meio
+2022,1º Turno,2,Rio Negro-RR,2,3,1,1,0,0,3,0,meio
+2022,1º Turno,2,Atlético Roraima,3,1,1,0,1,0,2,2,meio
+2022,1º Turno,2,Real-RR,4,1,1,0,1,0,2,2,meio
+2022,1º Turno,2,Náutico-RR,5,0,1,0,0,1,1,2,meio
+2022,1º Turno,2,Baré,6,0,2,0,0,2,1,7,meio
+2022,1º Turno,3,São Raimundo-RR,1,6,2,2,0,0,6,2,meio
+2022,1º Turno,3,Real-RR,2,4,2,1,1,0,5,2,meio
+2022,1º Turno,3,Náutico-RR,3,3,2,1,0,1,4,3,meio
+2022,1º Turno,3,Rio Negro-RR,4,3,2,1,0,1,3,3,meio
+2022,1º Turno,3,Atlético Roraima,5,1,2,0,1,1,3,5,meio
+2022,1º Turno,3,Baré,6,0,2,0,0,2,1,7,meio
+2022,1º Turno,4,São Raimundo-RR,1,6,2,2,0,0,6,2,meio
+2022,1º Turno,4,Real-RR,2,5,3,1,2,0,6,3,meio
+2022,1º Turno,4,Náutico-RR,3,4,3,1,1,1,5,4,meio
+2022,1º Turno,4,Rio Negro-RR,4,3,2,1,0,1,3,3,meio
+2022,1º Turno,4,Baré,5,3,3,1,0,2,5,8,meio
+2022,1º Turno,4,Atlético Roraima,6,1,3,0,1,2,4,9,meio
+2022,1º Turno,5,São Raimundo-RR,1,9,3,3,0,0,8,3,meio
+2022,1º Turno,5,Baré,2,6,4,2,0,2,6,8,meio
+2022,1º Turno,5,Real-RR,3,5,4,1,2,1,6,4,meio
+2022,1º Turno,5,Náutico-RR,4,4,3,1,1,1,5,4,meio
+2022,1º Turno,5,Rio Negro-RR,5,3,3,1,0,2,4,5,meio
+2022,1º Turno,5,Atlético Roraima,6,1,3,0,1,2,4,9,meio
+2022,1º Turno,6,São Raimundo-RR,1,12,4,4,0,0,11,4,meio
+2022,1º Turno,6,Náutico-RR,2,7,4,2,1,1,6,4,meio
+2022,1º Turno,6,Baré,3,6,4,2,0,2,6,8,meio
+2022,1º Turno,6,Real-RR,4,5,4,1,2,1,6,4,meio
+2022,1º Turno,6,Rio Negro-RR,5,3,4,1,0,3,4,6,meio
+2022,1º Turno,6,Atlético Roraima,6,1,4,0,1,3,5,12,meio
+2022,1º Turno,7,São Raimundo-RR,1,12,4,4,0,0,11,4,meio
+2022,1º Turno,7,Baré,2,9,5,3,0,2,10,9,meio
+2022,1º Turno,7,Náutico-RR,3,7,5,2,1,2,7,8,meio
+2022,1º Turno,7,Real-RR,4,5,4,1,2,1,6,4,meio
+2022,1º Turno,7,Atlético Roraima,5,4,5,1,1,3,9,15,meio
+2022,1º Turno,7,Rio Negro-RR,6,3,5,1,0,4,7,10,meio
+2022,1º Turno,8,São Raimundo-RR,1,15,5,5,0,0,17,7,meio
+2022,1º Turno,8,Baré,2,9,5,3,0,2,10,9,meio
+2022,1º Turno,8,Náutico-RR,3,7,5,2,1,2,7,8,meio
+2022,1º Turno,8,Real-RR,4,5,5,1,2,2,9,10,meio
+2022,1º Turno,8,Atlético Roraima,5,4,5,1,1,3,9,15,meio
+2022,1º Turno,8,Rio Negro-RR,6,3,5,1,0,4,7,10,meio

@@ -1,0 +1,175 @@
+{
+ "jogos_registrados": "18",
+ "jogos_com_resultado": "18",
+ "gols": "69",
+ "completude": "49.69",
+ "artilheiro": "Elles (Baré) 12 gols",
+ "observacoes": "Pesquisa: Roberto Silva, Júlio Diogo, Carlos Santos Fonte: Arquivos do autor e Jornal Folha Esportiva, Jornal Diário de Notícias (RJ) (05/06/1961).",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1961-06-04",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Roraima",
+   "code": "BE6A53DFBA563EE93C61D37DBF3E6E9F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 1º Turno",
+   "data": null,
+   "mandante": "Baré",
+   "placar": "4-1",
+   "visitante": "Rio Branco",
+   "code": "EF50B2FB533C437DA260DE6EF2110033",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 1º Turno",
+   "data": null,
+   "mandante": "Roraima",
+   "placar": "1-1",
+   "visitante": "Baré",
+   "code": "48C992ED6D3B101956E433F53B1E02E3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 1º Turno",
+   "data": null,
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "6EDD9A1742F148EC7E1B875F5ED0648D",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 1º Turno",
+   "data": null,
+   "mandante": "Baré",
+   "placar": "3-1",
+   "visitante": "Flamengo",
+   "code": "A8588802F727AAB52C9B1D77A627D8C3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 1º Turno",
+   "data": null,
+   "mandante": "Roraima",
+   "placar": "6-0",
+   "visitante": "Rio Branco",
+   "code": "FF03F0967913F894AD02A237D2E7994F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 2º Turno",
+   "data": null,
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "AFCFD73083A02956710B970CD1C2D743",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 2º Turno",
+   "data": null,
+   "mandante": "Baré",
+   "placar": "3-3",
+   "visitante": "Rio Branco",
+   "code": "FF21D0E8B2285F84A2CC89D14CABC534",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 2º Turno",
+   "data": null,
+   "mandante": "Baré",
+   "placar": "3-1",
+   "visitante": "Roraima",
+   "code": "0C69F1F01F915E24D6E486A4130B7469",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 2º Turno",
+   "data": null,
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "E05C27EC0CD66EC3666D5CC085BEB2FC",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 2º Turno",
+   "data": null,
+   "mandante": "Baré",
+   "placar": "2-0",
+   "visitante": "Flamengo",
+   "code": "F4CA711D53FC52F5DA7239A8027460C9",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 2º Turno",
+   "data": null,
+   "mandante": "Roraima",
+   "placar": "2-1",
+   "visitante": "Rio Branco",
+   "code": "F3699C8D87C622EA6D4A6179773A2C86",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 3º Turno",
+   "data": null,
+   "mandante": "Flamengo",
+   "placar": "5-2",
+   "visitante": "Roraima",
+   "code": "3144F6AB91386D8BBB80C10583ED0E16",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 3º Turno",
+   "data": null,
+   "mandante": "Baré",
+   "placar": "4-0",
+   "visitante": "Rio Branco",
+   "code": "045BB63E45BB60A4397A31DC1A9AD494",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 3º Turno",
+   "data": null,
+   "mandante": "Roraima",
+   "placar": "2-0",
+   "visitante": "Baré",
+   "code": "B9CA68D2C9FDA20524683FC4D59E4CE3",
+   "nota": "[Confirmar se a renda foi deste jogo ou do 1º Turno]"
+  },
+  {
+   "fase": "__/__/____ - 3º Turno",
+   "data": null,
+   "mandante": "Flamengo",
+   "placar": "3-2",
+   "visitante": "Rio Branco",
+   "code": "0D56321C83A1279DDAEADD8540883699",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 3º Turno",
+   "data": null,
+   "mandante": "Baré",
+   "placar": "2-1",
+   "visitante": "Flamengo",
+   "code": "DD1666F66033570275E886094BC659D0",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 3º Turno",
+   "data": null,
+   "mandante": "Roraima",
+   "placar": "4-3",
+   "visitante": "Rio Branco",
+   "code": "65403055212EF24377D3E44038CD6C14",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3AE34FCC9D00EE74F90034482628EAAB&lang=pt-br",
+ "campeao": "Baré",
+ "vice": "Roraima"
+}

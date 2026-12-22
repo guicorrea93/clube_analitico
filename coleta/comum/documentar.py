@@ -29,7 +29,7 @@ RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
 COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "bra-sp-2", "bra-rj-1", "bra-mg-1", "bra-rs-1",
                "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1", "bra-mt-1", "bra-am-1",
-               "bra-rn-1", "bra-pb-1", "bra-ma-1", "bra-se-1", "bra-ms-1", "bra-df-1"]
+               "bra-rn-1", "bra-pb-1", "bra-ma-1", "bra-se-1", "bra-ms-1", "bra-df-1", "bra-rr-1", "bra-ro-1"]
 
 # o que falta em cada competição (manter à mão; a ordem geral está em COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
@@ -400,6 +400,45 @@ PENDENCIAS: dict[str, list[str]] = {
         "1987: Operário x Aquidauana sem placar (\"bt\", vitória do Operário) no mesmo dia de outro jogo do Aquidauana. "
         "1988: 5 vitórias sem placar (\"won\"/\"lost\") e os empates sem placar fora. Autores dos gols: 25%. O ogol tem jogos de "
         "2008 em diante.",
+    ],
+    "bra-rr-1": [
+        "Escopo de 22/12/2026: 1946 a 2026, 73 edições (1946, 1948-1956, 1960-1965, 1967-1970 e 1974-2026; fora o campeonato "
+        "da cidade de Boa Vista, 1943-1945, 1947, 1957-1959, 1966, 1971 (cancelado), 1972 (campeão incerto), 1973, o amador "
+        "de 1995 e 2027). 29 edições sem jogos (27 com 0 a 2 jogos em todas as fontes, mais 1989 e 1994, com 5 e 3 jogos "
+        "soltos). 1946 com nota (antes da federação); campeão de 1954 e 1967 o Baré (duas das três listas), 1976 o Atlético "
+        "Roraima, com nota. Futebol Nacional em 1954, 1983, 1984, 2021 e 2023-2026 (D-60).",
+        "Todas as páginas da RSSSF vieram do Internet Archive (o site não respondeu em 22/12; origem.json): conferir com o "
+        "site quando ele voltar e baixar as de 2025 e 2026 (a current.htm liga a de 2026) e, se existir, a de 2023.",
+        "Vice por duas das três fontes; 2003: Baré (Wikipédia e Futebol Nacional), mas a página da RSSSF dá a final contra o "
+        "São Raimundo (a conferir); 1986 Náutico (Wikipédia e Futebol Nacional, sem final). Vice indefinido em 1954, 1974, "
+        "1975, 1979, 1985, 1988, 1989, 1992 e 1994 (só uma fonte ou nenhuma) e em mais 15 edições sem jogos.",
+        "Identidade: o River (15722, fundado em 1973) entra pelo ogol desde 1974; Flamengo, Operário, Rio Branco, São Francisco "
+        "e São Paulo só pela RSSSF (rs-rr1-, nunca casados com os de outros estados); a cidade do GAS e do Náutico no cadastro "
+        "comum é Caracaraí (o ogol), mas os dois são de Boa Vista (só parcerias com Caracaraí: Náutico 2012-2016, GAS "
+        "2018-2023): a cidade única fica errada para os jogos antigos (a decidir); o Rio Negro representou Mucajaí em 2006.",
+        "Tabelas divergentes a explicar (16, contra 75 que batem; 1986: a página diz que faltam resultados; 1999, 2000, 2006 "
+        "e 2012: os W.O. contam como vitória sem gols). 30 jogos sem data (1961: 17; 1974: 7). Autores dos gols: 49%. O ogol "
+        "tem jogos de 2008 em diante.",
+    ],
+    "bra-ro-1": [
+        "Escopo de 22/12/2026: 1945 a 2026, 82 edições. 1945-1990 é a era amadora (até 1981, a liga de Porto Velho, a lista "
+        "mais usada; de 1982 a 1990, o estadual amador, com 1988 e 1990, que a RSSSF diz não disputados: decisão do "
+        "Guilherme). 33 edições sem jogos (só o pódio; nenhum vice nelas tem duas fontes). 1987 só com o Ferroviário (decisão "
+        "do Guilherme). Fora: 1923-1926 e o Torneio Territorial. Futebol Nacional em 1982-1984 e 1987 (sem página), 2023 "
+        "(D-60) e 2025 (sem página); 2024 e 2026 pelas páginas da RSSSF.",
+        "Páginas da RSSSF do site (parou de responder no começo da construção e voltou), menos a ro1998 e a ro1999: no "
+        "site são o \"Rondônia - Feminino\" e ficam as cópias antigas do Internet Archive (rsssfbrasil/origem.json). Sem "
+        "página: 2025 (404; Futebol Nacional). A de 2023 só tem 12 jogos (Futebol Nacional, D-60).",
+        "Vice por duas das três fontes: 1946 e 1955 sem vice (sem acordo ou só uma fonte); 1985 Ferroviário (Futebol Nacional "
+        "e a classificação final da página); 1992 Grêmio, 1993 Porto Velho FC e 1996 Cruzeiro (VICE_PELA_WIKI).",
+        "Identidade: os Ariquemes (SE Ariquemes 214025 em 1992-2001, Ariquemes AC em 1996, Ariquemes FC 11647 de 2008); o "
+        "CA Vilhenense e o EC Colorado de 1991 no lugar das fichas mais novas do ogol (CORRIGE_OGOL); o Porto Velho FC "
+        "(1993-2000) à parte do Porto Velho EC (234449, \"Gazin Porto Velho\" no Futebol Nacional); o Jaru FC à parte do "
+        "Jaruense; os Grêmios de Pimenta Bueno (1984-1985) e de Espigão do Oeste (1992-2000); Real Desportivo = Real "
+        "Ariquemes (62320); o Ajax de 1982 (Futebol Nacional, sem cidade) à parte do de Vilhena (2000-2001).",
+        "A revisar: 2000 (rodadas com várias datas: 29 jogos sem data, o Futebol Nacional não tem os placares); 1 caso de "
+        "clube com 2 jogos no mesmo dia (Genus, 17/05/2003); 1975 e 1976 (tabelas que não fecham, jogos anulados, W.O.); "
+        "tabelas divergentes (42, contra 104 que batem). Autores dos gols: 34%. O ogol tem jogos de 2007 em diante (e 1991).",
     ],
 }
 

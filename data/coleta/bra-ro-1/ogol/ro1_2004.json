@@ -1,0 +1,32 @@
+[
+{
+"id": "5636326",
+"data": "2004-07-18",
+"hora": null,
+"mandante": "Ji-Paraná",
+"visitante": "União Cacoalense",
+"mandante_id": "3316",
+"visitante_id": "3514",
+"gols_mandante": 2,
+"gols_visitante": 2,
+"resultado": "2-2",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2004-07-18-ji-parana-uniao-cacoalense/5636326"
+},
+{
+"id": "5636327",
+"data": "2004-07-25",
+"hora": null,
+"mandante": "União Cacoalense",
+"visitante": "Ji-Paraná",
+"mandante_id": "3514",
+"visitante_id": "3316",
+"gols_mandante": 2,
+"gols_visitante": 1,
+"resultado": "2-1",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2004-07-25-uniao-cacoalense-ji-parana/5636327"
+}
+]

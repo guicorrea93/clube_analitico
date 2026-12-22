@@ -1,0 +1,364 @@
+{
+ "jogos_registrados": "39",
+ "jogos_com_resultado": "39",
+ "gols": "132",
+ "completude": "83.66",
+ "artilheiro": "Vanilson (GAS) 10 gols",
+ "observacoes": "GAS campeão e Baré vice-campeão. Roraima foi rebaixado",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-24",
+   "mandante": "Monte Roraima",
+   "placar": "2-1",
+   "visitante": "Baré",
+   "code": "315A4D250F64779B296A21AAFE57BF9C",
+   "nota": "[Luis Gustavo 20, Romarinho 43 | Kakim 36]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-24",
+   "mandante": "GAS",
+   "placar": "2-2",
+   "visitante": "River",
+   "code": "701DDE2FF213E7BBEBC069D6A6D42584",
+   "nota": "[João Cardoso 30, Vanilson 58 | Tikó 35, Alexsander Coca 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-27",
+   "mandante": "São Raimundo",
+   "placar": "5-0",
+   "visitante": "Progresso",
+   "code": "12B6697E11141C3D3E3BBB06A89F0A8B",
+   "nota": "[Lucão 21, Rafael Carioca (2) 47, 67, Paulo Meneses 53, Ygor 63p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-27",
+   "mandante": "Rio Negro",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "code": "E06EF22D9C065016C02A6E4911FC9895",
+   "nota": "[Gullyt 62]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-31",
+   "mandante": "Baré",
+   "placar": "3-0",
+   "visitante": "Roraima",
+   "code": "40A713FE6D607ED49E7C3C7379B18C6E",
+   "nota": "[Barrozo (3) 37, 45+2, 54]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-01-31",
+   "mandante": "São Raimundo",
+   "placar": "2-1",
+   "visitante": "Rio Negro",
+   "code": "0F539DB5DA964AAF8A96280A23A55E29",
+   "nota": "[Fininho 46, Rafael Carioca 79 | Denílson 76p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-03",
+   "mandante": "Progresso",
+   "placar": "1-2",
+   "visitante": "Monte Roraima",
+   "code": "52BB44799DE8C9AEDCE979880ADF7A66",
+   "nota": "[Rondon 15 | Romarinho 48, Germano 90+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-03",
+   "mandante": "Roraima",
+   "placar": "1-2",
+   "visitante": "River",
+   "code": "4A486F97375114F363B3842A9B01F007",
+   "nota": "[Luís Fernando 42 | Picadinho 69, Tikó 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-07",
+   "mandante": "GAS",
+   "placar": "6-1",
+   "visitante": "Roraima",
+   "code": "47A470FD7C529299889F4822E22DE209",
+   "nota": "[Vanilson 13p, Railson Queiroz (2) 32, 72, Eric Santos (2) 61, 68, Elmi 78 | Maranhão 59]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-07",
+   "mandante": "São Raimundo",
+   "placar": "1-1",
+   "visitante": "Monte Roraima",
+   "code": "028334518F93F540B22369031D040AF8",
+   "nota": "[Paulo Meneses 18 | Romarinho 70p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-10",
+   "mandante": "Náutico",
+   "placar": "0-2",
+   "visitante": "Baré",
+   "code": "DA66561B0BD6FE66C564E335F85BBD42",
+   "nota": "[Kakim 33, Muniz 45+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-10",
+   "mandante": "River",
+   "placar": "2-2",
+   "visitante": "São Raimundo",
+   "code": "5CBC0B205825962C86F1EE70829EE3C0",
+   "nota": "[Picadinho 08, Coca 69 | Paulo Meneses 38, Fininho 45+5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-14",
+   "mandante": "Monte Roraima",
+   "placar": "5-1",
+   "visitante": "Roraima",
+   "code": "19871CC4775C9BCF55FF8386CAF37467",
+   "nota": "[Diego Rocha 07, Felipe Brisola 09, Romailson 61, Jonathan 66, Romarinho 84 | Marquinhos 45]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-14",
+   "mandante": "Progresso",
+   "placar": "0-3",
+   "visitante": "GAS",
+   "code": "32E3356847567B3A9FAFB3453C3FA2E2",
+   "nota": "[Railson 01, Vanilson 10, Eric 61]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-16",
+   "mandante": "Rio Negro",
+   "placar": "0-2",
+   "visitante": "River",
+   "code": "65F3199843EF2A3E216A6501EFA26DBD",
+   "nota": "[Picadinho 04, Bruno Costa 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-16",
+   "mandante": "Náutico",
+   "placar": "0-4",
+   "visitante": "São Raimundo",
+   "code": "9ECB398C6D0A5B7336FC90890808BA0F",
+   "nota": "[Rafael Carioca 01, Rian 24, Vera Cruz (2) 52, 66]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-21",
+   "mandante": "Monte Roraima",
+   "placar": "3-0",
+   "visitante": "Rio Negro",
+   "code": "A3000F8B599422045950400F4640F9BC",
+   "nota": "[Romarinho 32, Gustavo 78, Jefer 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-21",
+   "mandante": "São Raimundo",
+   "placar": "11-0",
+   "visitante": "Roraima",
+   "code": "A3D08276B2BE21B7DB589EAF6E67A0AB",
+   "nota": "[Rian 01, Santarém (3) 17, 68, 74, Talles 24, Lucas Guerreiro 39, Guigui 58, Matheus Tomaz 60, Quinha 75, Guilherme 86, Cássio 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-24",
+   "mandante": "Roraima",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "code": "D264CE56261AA9846921B13E811D6D3A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-28",
+   "mandante": "Baré",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "45855ADAF186F1C15A13DBA3B234D4DD",
+   "nota": "[Danilo Pires 23, Negueba 88 (contra) | Tita 82]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-02-28",
+   "mandante": "Progresso",
+   "placar": "3-1",
+   "visitante": "Rio Negro",
+   "code": "771701FAFB2B88B09123E60D3CA91D78",
+   "nota": "[Mono 29, Léo (2) 66, 90+5 | Gullyt 22]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-01",
+   "mandante": "GAS",
+   "placar": "0-1",
+   "visitante": "São Raimundo",
+   "code": "EC87B12EB6D97544607422B18BF00496",
+   "nota": "[Paulo Meneses 26]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-04",
+   "mandante": "Rio Negro",
+   "placar": "0-2",
+   "visitante": "GAS",
+   "code": "169D2EE4D604C2BFD88C13D770031632",
+   "nota": "[Vanilson (2) 02, 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-04",
+   "mandante": "Náutico",
+   "placar": "0-1",
+   "visitante": "Monte Roraima",
+   "code": "CF13F76AC4BFBC896D28EEA7FBA87670",
+   "nota": "[Romarinho 45+5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-06",
+   "mandante": "Progresso",
+   "placar": "0-7",
+   "visitante": "River",
+   "code": "C745239176AE527D904CFAB84ED28638",
+   "nota": "[Pedro Dias (3) 07, 51, 82, Lucas Cipoal 39, Flávio Tico 43, Picadinho 56, Tita 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-07",
+   "mandante": "Baré",
+   "placar": "1-2",
+   "visitante": "São Raimundo",
+   "code": "3FD83D672DAF557CE696A22645298594",
+   "nota": "[Deco 42 | Rafael Carioca (2) 05, 09]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-07",
+   "mandante": "GAS",
+   "placar": "4-1",
+   "visitante": "Náutico",
+   "code": "71D7C01ADB579551BA7D66DA94B06290",
+   "nota": "[João Vitor 04, Vanilson (2) 46, 47, Lucas Martins 81 | Fernando 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-10",
+   "mandante": "River",
+   "placar": "1-1",
+   "visitante": "Monte Roraima",
+   "code": "4C3D4877D384E5BA55C6B78A92B29E4A",
+   "nota": "[Weslley 90+1 | Júnior Palmares 29]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-10",
+   "mandante": "Rio Negro",
+   "placar": "1-4",
+   "visitante": "Baré",
+   "code": "C17C6215C376B8D7541C2C6BBFF8DF66",
+   "nota": "[Gabriel 47 | Muniz 17, Danilo 27, Deco 45, Carlinhos 45+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-11",
+   "mandante": "Roraima",
+   "placar": "1-4",
+   "visitante": "Progresso",
+   "code": "722BF545F470195CA6917DDC61C71DF6",
+   "nota": "[Emanuel 89 | Felipe (2) 55, 69, Júnior 62, Léo 74]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-14",
+   "mandante": "Baré",
+   "placar": "4-0",
+   "visitante": "Progresso",
+   "code": "57504EEE9EBDC8E6AA352E2A0D20838B",
+   "nota": "[Carlinhos 01, Anderson 23, Airton Júnior 78, Daniel 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-14",
+   "mandante": "Monte Roraima",
+   "placar": "3-3",
+   "visitante": "GAS",
+   "code": "2E5F1213988B262AA14CD870B8925F24",
+   "nota": "[Camilo (2) 05, 45+2, Leandro Germano 82 | Vanilson (2) 44, 62, Lucas Martins 78]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-15",
+   "mandante": "River",
+   "placar": "5-0",
+   "visitante": "Náutico",
+   "code": "87F197956B97FB13A43D123C8FDC6E4E",
+   "nota": "[Picadinho 23, Pedro Dias 40, Lucas Cipoal 45, Flávio Tico 53, Igor Trindade 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-17",
+   "mandante": "GAS",
+   "placar": "1-0",
+   "visitante": "Baré",
+   "code": "AD74E4B7F04732A461BD7ED03C017F5B",
+   "nota": "[Vanílson 61]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-18",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Progresso",
+   "code": "4A764F020292986B83111FC933A97C0F",
+   "nota": "[Fernando 25, Anderson Barbosa 35]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2026-03-18",
+   "mandante": "Roraima",
+   "placar": "1-3",
+   "visitante": "Rio Negro",
+   "code": "64939E4A4DBC2A656EDE3FD689362302",
+   "nota": "[Marquinhos 20 | Gil 34, Junior Paiva 34, Gullyt 52, Joel 90+3]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "2026-03-21",
+   "mandante": "São Raimundo",
+   "placar": "0-1",
+   "visitante": "Baré",
+   "code": "5240FF3B15BBB1F25C4E2212AEAB3A00",
+   "nota": "[Emerson 62 (contra)]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "2026-03-21",
+   "mandante": "Monte Roraima",
+   "placar": "0-0",
+   "visitante": "GAS",
+   "code": "47D2CAAB8EC06345FE2EE11D5218B204",
+   "nota": "[Pen 4-5]"
+  },
+  {
+   "fase": "Final",
+   "data": "2026-04-01",
+   "mandante": "GAS",
+   "placar": "2-0",
+   "visitante": "Baré",
+   "code": "93A4A1B5923E0DDBFFF9728B20813C8D",
+   "nota": "[Vanilson 34, Digão 45+6]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=64E1E7FAC38ADDE63CB9BAE4631C6A1B&lang=pt-br",
+ "campeao": "GAS",
+ "vice": "Baré"
+}

@@ -1,0 +1,391 @@
+{
+ "jogos_registrados": "42",
+ "jogos_com_resultado": "42",
+ "gols": "159",
+ "completude": "77.91",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-03-12",
+   "mandante": "Náutico",
+   "placar": "2-3",
+   "visitante": "GAS",
+   "code": "DA659B18465A334C4755AB076D41FC67",
+   "nota": "[Juan 40, Guilherme Capota 81 | Robemar (2) 12, 75, Matheus Henrique 87]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-03-12",
+   "mandante": "River",
+   "placar": "1-4",
+   "visitante": "São Raimundo",
+   "code": "D21AD9183611677AF89DA709121444EF",
+   "nota": "[Rafael Batatinha 74 | Juninho 50, Paulo Meneses 59, Guigui 63, Carlos Sá 78]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-03-21",
+   "mandante": "Rio Negro",
+   "placar": "0-4",
+   "visitante": "Náutico",
+   "code": "C37A26C197207800E1A88B5D59029D76",
+   "nota": "[Ruan 10, Wallace 17, Luiz Eduardo 45+1, Negão 90+5]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-03-21",
+   "mandante": "Real",
+   "placar": "1-0",
+   "visitante": "Progresso",
+   "code": "F5DB4D08DE7703D4700C6EADA1C0D470",
+   "nota": "[Blaise 66]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-03-25",
+   "mandante": "Baré",
+   "placar": "1-0",
+   "visitante": "Roraima",
+   "code": "C6925DFAB02610DFD8959263FC05E34D",
+   "nota": "[Matheus Brito 90+5]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-03-25",
+   "mandante": "River",
+   "placar": "1-3",
+   "visitante": "Real",
+   "code": "BD80E0040802546F201C9145A465CE08",
+   "nota": "[Batatinha 76 | Capixaba 28, Sérgio Baiano 60, Júnior Souop 64]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-03-28",
+   "mandante": "GAS",
+   "placar": "5-1",
+   "visitante": "Rio Negro",
+   "code": "262EF7D72EEFE119FD0EFE687C037F95",
+   "nota": "[Raylson 18, Bacural 25, Diego Jurandir 44, Jorel 57, Sudário 89 | Leonam 74]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-03-28",
+   "mandante": "Progresso",
+   "placar": "0-6",
+   "visitante": "São Raimundo",
+   "code": "CDCB110D4639FCB0EF4AA59AEA6A9E8F",
+   "nota": "[Paulo Meneses 05, Raí 19, Luã 22, Juninho 41, Panda 45+1, Jerinha 80]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-03-30",
+   "mandante": "Rio Negro",
+   "placar": "0-0",
+   "visitante": "Baré",
+   "code": "08AA720C49F61AF1174A27071A397B10",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-03-30",
+   "mandante": "Progresso",
+   "placar": "1-3",
+   "visitante": "River",
+   "code": "C760312A11E52AE0C86597F2DFC89E13",
+   "nota": "[Celsinho 04]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-04-01",
+   "mandante": "Roraima",
+   "placar": "6-0",
+   "visitante": "Rio Negro",
+   "code": "E3F003D2EF0ACEF3E10295A5A7C11C63",
+   "nota": "[Daniel (4) 08, 19, 46, 87, Marquinhos 57, Joelson 84]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-04-01",
+   "mandante": "Baré",
+   "placar": "2-2",
+   "visitante": "Náutico",
+   "code": "2EE51046208116425ECB1D1CB196AC50",
+   "nota": "[Kiki 41 (contra), Soter 42 | Denner 14, Luciano Pit 89]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-04-04",
+   "mandante": "Náutico",
+   "placar": "3-1",
+   "visitante": "Roraima",
+   "code": "3B7E6BD66CDAE72C1B5F8253B0B02D84",
+   "nota": "[Nailson 22, Guilherme Capota 73, Kewyn 90+7 | Damasceno 84]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-04-04",
+   "mandante": "GAS",
+   "placar": "4-2",
+   "visitante": "Baré",
+   "code": "B8A207E3CDAA3775D06FB2CCF798E1B5",
+   "nota": "[Wesley Bigode 59, Diguinho 63, Robemar 74, Mateus Neymar 90 | Índio (2) 82, 89]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-04-06",
+   "mandante": "São Raimundo",
+   "placar": "0-0",
+   "visitante": "Real",
+   "code": "D08232C057B51DBA8615BABEE9D77170",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2023-04-06",
+   "mandante": "Roraima",
+   "placar": "1-6",
+   "visitante": "GAS",
+   "code": "8ABCA18B5F220A473BF798D8C7138C62",
+   "nota": "[Alemão 18 | Robemar (2) 08, 41, Enival (2) 48, 64, Jardeson 51, Wesley Bigode 58]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2023-04-08",
+   "mandante": "GAS",
+   "placar": "3-2",
+   "visitante": "Real",
+   "code": "450466C2EFF5F83E9F6B804A53098378",
+   "nota": "[Robemar (2) 06, 89, Mateus Neymar 76 | Blaise (2) 15, 66]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2023-04-08",
+   "mandante": "São Raimundo",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "code": "AFD86B70FEE7B229BF733BA7E390E07A",
+   "nota": "[Paulo Meneses 58]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "2023-04-11",
+   "mandante": "GAS",
+   "placar": "0-2",
+   "visitante": "São Raimundo",
+   "code": "58F6E408B93628505780EAC05BDF8AA6",
+   "nota": "[Juninho 55, Juca Maranhão 89]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-04-15",
+   "mandante": "Baré",
+   "placar": "1-0",
+   "visitante": "Progresso",
+   "code": "4B295387B2E9D808F8C79145C5921031",
+   "nota": "[Klebinho 71]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-04-18",
+   "mandante": "Rio Negro",
+   "placar": "0-4",
+   "visitante": "Real",
+   "code": "1DF00B68A866F6879AAAFAD907623A45",
+   "nota": "[Leandro Silva 41, Blaise (2) 59, 89, Mosquito 90+4]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-04-18",
+   "mandante": "São Raimundo",
+   "placar": "4-0",
+   "visitante": "Náutico",
+   "code": "ADB6984FA12500C132EFF0CA86C6635A",
+   "nota": "[Reina 07, Jerinha 21, Kanté (2) 36, 66]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-04-22",
+   "mandante": "GAS",
+   "placar": "2-0",
+   "visitante": "River",
+   "code": "C9175565DB9A67A759527E3E30704290",
+   "nota": "[Raylson 78, Enival 85]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-04-22",
+   "mandante": "Baré",
+   "placar": "0-3",
+   "visitante": "São Raimundo",
+   "code": "6899DB52F696456A95EC53571803FF66",
+   "nota": "[Rafael Barros 06, Allan Rosário 21, Jerinha 86]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-04-25",
+   "mandante": "São Raimundo",
+   "placar": "3-0",
+   "visitante": "Rio Negro",
+   "code": "540A65D1D8700D8AC1F99A834876C786",
+   "nota": "[Rafael Barros 64, Guigui 84, Juninho 85]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-04-25",
+   "mandante": "Real",
+   "placar": "3-0",
+   "visitante": "Roraima",
+   "code": "F1DDB37BCD0809D7A362E00B9D123D31",
+   "nota": "[Raí (2) 02, 54, Blaise 27]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-04-28",
+   "mandante": "Roraima",
+   "placar": "0-0",
+   "visitante": "São Raimundo",
+   "code": "15C35BEF7BCB2C2942245C2255976511",
+   "nota": "[Adiado do dia 15/04 por falta de energia elétrica]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-04-29",
+   "mandante": "Náutico",
+   "placar": "5-3",
+   "visitante": "Progresso",
+   "code": "EE4AD9D556E527A7A135E4083D8C5563",
+   "nota": "[Kiki (2) 31, 63, Guilherme Capota 41, Kewyn 83 | Cleiton 44, Cristiann 59]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-04-29",
+   "mandante": "Real",
+   "placar": "0-0",
+   "visitante": "GAS",
+   "code": "BDDB7DD846FE76A36B0ECD5DA9E5C84F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-05-02",
+   "mandante": "River",
+   "placar": "3-2",
+   "visitante": "Baré",
+   "code": "E28CBD92269C511EBB99CD553D404DF8",
+   "nota": "[Edevithy (2) 19, 34, Batatinha 90+4 | Willyan 50, Tony Love 77]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-05-02",
+   "mandante": "Progresso",
+   "placar": "1-2",
+   "visitante": "Roraima",
+   "code": "9C3074719155B2D610C2DF0EA2FC90BE",
+   "nota": "[Jadson 43 | Joelson 45+4, Victor Peres 90+12]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-05-03",
+   "mandante": "São Raimundo",
+   "placar": "3-0",
+   "visitante": "GAS",
+   "code": "C0296EC0E7EB53892812ECB394FDBFFE",
+   "nota": "[Rafael Barros 46, Raí Teles 75, Kanté 90+1]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-05-06",
+   "mandante": "Náutico",
+   "placar": "4-4",
+   "visitante": "Real",
+   "code": "41432C7EEAAF2FA248B86E3610C1E1DC",
+   "nota": "[Wesley 04, Luiz Eduardo 57, Guilherme Capota 77, Denison 90+2 | Sérgio Baiano 17, Blaise (2) 45+5, 81, Branco 88]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-05-06",
+   "mandante": "Rio Negro",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "F5A3B50CB362D2FB1AA12925AC14CFE5",
+   "nota": "[Ricardo Loiola 53, Manuel 66 | Foguinho 14]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-05-09",
+   "mandante": "Real",
+   "placar": "3-1",
+   "visitante": "Baré",
+   "code": "ED96DED3F106129E1B7043B304841579",
+   "nota": "[Lucas Capixaba 37, Jairo 50, Lucas Sousa 82 | Tony Love 71]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-05-09",
+   "mandante": "Roraima",
+   "placar": "2-0",
+   "visitante": "River",
+   "code": "8869EB4A5E2D34FEC564AA16F8455020",
+   "nota": "[Joelson 74, Victor Recife 88]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-05-10",
+   "mandante": "GAS",
+   "placar": "4-0",
+   "visitante": "Progresso",
+   "code": "8DF591F7073E1FCD49771EFD05013D44",
+   "nota": "[Matheus Henrique (3) 21, 24, 44, Raylson 55]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-05-13",
+   "mandante": "Progresso",
+   "placar": "4-4",
+   "visitante": "Rio Negro",
+   "code": "0DD7D46659464DFAA858A5184347C044",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2023-05-14",
+   "mandante": "River",
+   "placar": "1-5",
+   "visitante": "Náutico",
+   "code": "307E7E67EBC13674EBF597C95AA576AF",
+   "nota": "[Leandro Verón 51 | Guilherme Capota 10, Wallace 33, Kiki (2) 71, 86, Kewyn 77]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2023-05-17",
+   "mandante": "GAS",
+   "placar": "2-2",
+   "visitante": "Real",
+   "code": "A9C8E0E47384D1619F591A5A46776060",
+   "nota": "[Pen 1-4] [Matheus Henrique 45+5, Robemar 74 | Blaise (2) 34, 46]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2023-05-17",
+   "mandante": "São Raimundo",
+   "placar": "4-2",
+   "visitante": "Roraima",
+   "code": "0AEF9EFE13477AE4365DD2FD1ECA83D4",
+   "nota": "[Carlinhos Souza (2) 25, 31, Juninho 36, Allan Rosário 47 | Kayo Fernando 10 (contra), Joelson 58]"
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2023-05-24",
+   "mandante": "Real",
+   "placar": "2-2",
+   "visitante": "São Raimundo",
+   "code": "ECE8B26D413EA6F069C762BAFDCA3A92",
+   "nota": "[Pen 2-4] [Gonzaga 81, Lucas Capixaba 90 | Kanté 18, Carlinhos Souza 44]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=67B407C0907A3943B154DA05B976C141&lang=pt-br",
+ "campeao": "São Raimundo",
+ "vice": "GAS"
+}

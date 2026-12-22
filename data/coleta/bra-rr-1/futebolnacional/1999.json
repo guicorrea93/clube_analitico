@@ -1,0 +1,220 @@
+{
+ "jogos_registrados": "23",
+ "jogos_com_resultado": "23",
+ "gols": "82",
+ "completude": "57.21",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Náutico",
+   "placar": "1-1",
+   "visitante": "Progresso",
+   "code": "CAB3495764B87BAC2504C7385E7DC8C7",
+   "nota": "[Beckman | Paulista]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-03-21",
+   "mandante": "Baré",
+   "placar": "1-1",
+   "visitante": "GAS",
+   "code": "A501A507DFE09D16E8783E612F024E4C",
+   "nota": "[Evandro | Zezinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Rio Negro",
+   "placar": "5-0",
+   "visitante": "Náutico",
+   "code": "3672C7CB1913844E6A1E96AFE816B61A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-11",
+   "mandante": "Roraima",
+   "placar": "3-0",
+   "visitante": "Progresso",
+   "code": "1725F38F433871A1D65B8B8FCF786A6D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "Baré",
+   "placar": "1-2",
+   "visitante": "Rio Negro",
+   "code": "84924ADF3954CCC16FFA1468D561C902",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-18",
+   "mandante": "GAS",
+   "placar": "2-3",
+   "visitante": "Roraima",
+   "code": "65C6FBF29AD3C4D8CE8C3338EE563A34",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "Náutico",
+   "placar": "3-3",
+   "visitante": "GAS",
+   "code": "FEEBB00A67A26EF2404A49C96DA2D4B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-04-25",
+   "mandante": "Rio Negro",
+   "placar": "5-0",
+   "visitante": "Progresso",
+   "code": "B114863D2DED740D02CD14FA612FC15F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-02",
+   "mandante": "Náutico",
+   "placar": "1-1",
+   "visitante": "Baré",
+   "code": "D4FFF20050FCEBD16CDBB5A7EC2B60D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-02",
+   "mandante": "Roraima",
+   "placar": "0-3",
+   "visitante": "Rio Negro",
+   "code": "97A1A11C06E1D68FCD3837D635CB136C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "GAS",
+   "placar": "1-2",
+   "visitante": "Progresso",
+   "code": "10CC5B6C03FDE0734A399CD49B32EFF2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-09",
+   "mandante": "Baré",
+   "placar": "4-1",
+   "visitante": "Roraima",
+   "code": "449D1538027A71A8CD92F09EA788451A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Progresso",
+   "placar": "1-6",
+   "visitante": "Baré",
+   "code": "EF803A5A9A2C0D287C448C91685BA1EE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-16",
+   "mandante": "Rio Negro",
+   "placar": "2-1",
+   "visitante": "GAS",
+   "code": "383FA192DDE5EB3A88890A55029E3374",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-05-23",
+   "mandante": "Náutico",
+   "placar": "2-2",
+   "visitante": "Roraima",
+   "code": "CC60D7DF8989CD1C5CF39027F53CB470",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1999-05-30",
+   "mandante": "Baré",
+   "placar": "3-3",
+   "visitante": "Roraima",
+   "code": "D75E94D4DF3F1D1B167042F4D29C01BC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1999-05-30",
+   "mandante": "Rio Negro",
+   "placar": "2-0",
+   "visitante": "Progresso",
+   "code": "452ABD088C9E61C4EF58D030CC5918ED",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1999-06-05",
+   "mandante": "Rio Negro",
+   "placar": "0-2",
+   "visitante": "Baré",
+   "code": "74F2769E3866174DCAE0D30CBB5DDD93",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1999-06-05",
+   "mandante": "Roraima",
+   "placar": "2-0",
+   "visitante": "Progresso",
+   "code": "808B478C388FA50E88F308EA06B0D467",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1999-06-12",
+   "mandante": "Rio Negro",
+   "placar": "2-2",
+   "visitante": "Roraima",
+   "code": "4C75751A3ACFB60611235AAC642104AE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1999-06-12",
+   "mandante": "Baré",
+   "placar": "WO-0",
+   "visitante": "Progresso",
+   "code": "7A168BC1D259C2DA5B45755E46D7E0C4",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1999-06-19",
+   "mandante": "Rio Negro",
+   "placar": "1-1",
+   "visitante": "Baré",
+   "code": "A046C18C3A2DDF9D0FCAB0F1F1AD28EB",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1999-07-09",
+   "mandante": "Baré",
+   "placar": "3-3",
+   "visitante": "Rio Negro",
+   "code": "2909D753DE6D16F5D05D1CC43AA77EC8",
+   "nota": "[Pen 4-3] [Prorrogacao : 1x1. O Bare sagrou-se campeao Roraimense.]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=747F7B22994C42B8716ECF324E66BEDE&lang=pt-br",
+ "campeao": "Baré",
+ "vice": "Rio Negro"
+}

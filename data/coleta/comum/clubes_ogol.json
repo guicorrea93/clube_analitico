@@ -208,7 +208,8 @@
   "uf": "RO",
   "cidade": "Ariquemes",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-ro-1"
   ]
  },
  "12036": {
@@ -257,7 +258,8 @@
   "cidade": "Ji-Paraná",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "13252": {
@@ -304,7 +306,8 @@
   "uf": "RR",
   "cidade": "Mucajaí",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-rr-1"
   ]
  },
  "13681": {
@@ -811,13 +814,30 @@
    "bra-rn-1"
   ]
  },
+ "15717": {
+  "clube": "Rolim de Moura",
+  "uf": "RO",
+  "cidade": "Rolim de Moura",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "15718": {
+  "clube": "Pimentense",
+  "uf": "RO",
+  "cidade": "Pimenta Bueno",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
  "15720": {
   "clube": "Rio Negro-RR",
   "uf": "RR",
   "cidade": "Boa Vista",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rr-1"
   ]
  },
  "15721": {
@@ -827,7 +847,16 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rr-1"
+  ]
+ },
+ "15722": {
+  "clube": "River-RR",
+  "uf": "RR",
+  "cidade": "Boa Vista",
+  "competicoes": [
+   "bra-rr-1"
   ]
  },
  "15723": {
@@ -1296,7 +1325,8 @@
   "uf": "RO",
   "cidade": "Porto Velho",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "208784": {
@@ -1322,7 +1352,8 @@
   "cidade": "Porto Velho",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "21214": {
@@ -1343,13 +1374,38 @@
    "bra-pb-1"
   ]
  },
+ "213626": {
+  "clube": "Ferroviário-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "213774": {
+  "clube": "Flamengo-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "214010": {
+  "clube": "Operário-RO",
+  "uf": "RO",
+  "cidade": "Colorado do Oeste",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
  "214025": {
   "clube": "SE Ariquemes",
   "uf": "RO",
   "cidade": "Ariquemes",
   "competicoes": [
    "bra-copa-do-brasil",
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-ro-1"
   ]
  },
  "214050": {
@@ -1521,7 +1577,8 @@
   "cidade": "Vilhena",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "2244": {
@@ -1833,7 +1890,8 @@
   "cidade": "Porto Velho",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "23445": {
@@ -1890,7 +1948,8 @@
   "cidade": "Rolim de Moura",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "237679": {
@@ -2270,7 +2329,8 @@
   "uf": "RO",
   "cidade": "Espigão do Oeste",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "246193": {
@@ -2661,6 +2721,14 @@
   "cidade": "Santarém",
   "competicoes": [
    "bra-pa-1"
+  ]
+ },
+ "265780": {
+  "clube": "Rio Branco-RO",
+  "uf": "RO",
+  "cidade": "Ariquemes",
+  "competicoes": [
+   "bra-ro-1"
   ]
  },
  "26607": {
@@ -3165,7 +3233,8 @@
   "cidade": "Boa Vista",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rr-1"
   ]
  },
  "3108": {
@@ -3368,7 +3437,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rr-1"
   ]
  },
  "3141": {
@@ -3752,7 +3822,8 @@
   "cidade": "Porto Velho",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "3191": {
@@ -3999,6 +4070,14 @@
   "cidade": "Cruz das Almas",
   "competicoes": [
    "bra-ba-1"
+  ]
+ },
+ "3216": {
+  "clube": "Cruzeiro-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
   ]
  },
  "3217": {
@@ -4320,7 +4399,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "3257": {
@@ -4397,7 +4477,8 @@
   "uf": "RO",
   "cidade": "Guajará-Mirim",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "3272": {
@@ -4797,7 +4878,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "3317": {
@@ -5171,7 +5253,8 @@
   "cidade": "Caracaraí",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rr-1"
   ]
  },
  "3363": {
@@ -5498,7 +5581,8 @@
   "uf": "RO",
   "cidade": "Rolim de Moura",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "3399": {
@@ -5788,7 +5872,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rr-1"
   ]
  },
  "3441": {
@@ -6036,7 +6121,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rr-1"
   ]
  },
  "3473": {
@@ -6086,6 +6172,14 @@
   "competicoes": [
    "bra-serie-c",
    "bra-pe-1"
+  ]
+ },
+ "3479": {
+  "clube": "Shallon",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
   ]
  },
  "3480": {
@@ -6365,7 +6459,8 @@
   "uf": "RO",
   "cidade": "Cacoal",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "35142": {
@@ -6523,7 +6618,8 @@
   "cidade": "Vilhena",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "3536": {
@@ -6705,6 +6801,14 @@
   "cidade": "Pau dos Ferros",
   "competicoes": [
    "bra-rn-1"
+  ]
+ },
+ "37912": {
+  "clube": "Moto Clube-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
   ]
  },
  "38520": {
@@ -7442,7 +7546,8 @@
   "uf": "RR",
   "cidade": "São Luiz do Anauá",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-rr-1"
   ]
  },
  "58463": {
@@ -7626,7 +7731,8 @@
   "cidade": "Ariquemes",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "64527": {
@@ -7957,6 +8063,14 @@
   "cidade": "Maceió",
   "competicoes": [
    "bra-al-1"
+  ]
+ },
+ "76231": {
+  "clube": "Armazém Morumbi",
+  "uf": "RO",
+  "cidade": "Guajará-Mirim",
+  "competicoes": [
+   "bra-ro-1"
   ]
  },
  "76869": {
@@ -8704,7 +8818,8 @@
   "cidade": "Porto Velho",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ro-1"
   ]
  },
  "94759": {
@@ -8774,7 +8889,8 @@
   "uf": "RO",
   "cidade": "Jaru",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-ro-1"
   ]
  },
  "9781": {
@@ -13939,6 +14055,350 @@
   "cidade": "Natal",
   "competicoes": [
    "bra-rn-1"
+  ]
+ },
+ "rs-ro1-agronomico": {
+  "clube": "Agronômico",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-ajax": {
+  "clube": "Ajax-RO",
+  "uf": "RO",
+  "cidade": null,
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-ajax-vilhena": {
+  "clube": "Ajax (Vilhena)",
+  "uf": "RO",
+  "cidade": "Vilhena",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-america-gm": {
+  "clube": "América (GM)",
+  "uf": "RO",
+  "cidade": null,
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-ariquemes-ac": {
+  "clube": "Ariquemes AC",
+  "uf": "RO",
+  "cidade": "Ariquemes",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-bancrevea": {
+  "clube": "Bancrévea",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-botafogo": {
+  "clube": "Botafogo-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-ca-vilhenense": {
+  "clube": "CA Vilhenense",
+  "uf": "RO",
+  "cidade": "Vilhena",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-cacoal-ec": {
+  "clube": "Cacoal EC",
+  "uf": "RO",
+  "cidade": "Cacoal",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-canarinho": {
+  "clube": "Canarinho-RO",
+  "uf": "RO",
+  "cidade": null,
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-cav": {
+  "clube": "CAV",
+  "uf": "RO",
+  "cidade": "Vilhena",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-cerejeiras": {
+  "clube": "Cerejeiras",
+  "uf": "RO",
+  "cidade": "Cerejeiras",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-colorado-pimenta-bueno": {
+  "clube": "Colorado (Pimenta Bueno)",
+  "uf": "RO",
+  "cidade": "Pimenta Bueno",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-comercial-v": {
+  "clube": "Comercial (V)",
+  "uf": "RO",
+  "cidade": null,
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-corinthians-cacoal": {
+  "clube": "Corinthians (Cacoal)",
+  "uf": "RO",
+  "cidade": "Cacoal",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-ec-rondonia": {
+  "clube": "EC Rondônia",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-gesa": {
+  "clube": "GESA",
+  "uf": "RO",
+  "cidade": null,
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-gremio-espigao-do-oeste": {
+  "clube": "Grêmio (Espigão do Oeste)",
+  "uf": "RO",
+  "cidade": "Espigão do Oeste",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-gremio-pimenta-bueno": {
+  "clube": "Grêmio (Pimenta Bueno)",
+  "uf": "RO",
+  "cidade": "Pimenta Bueno",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-independencia": {
+  "clube": "Independência-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-industrial-ouro-preto": {
+  "clube": "Industrial (Ouro Preto)",
+  "uf": "RO",
+  "cidade": "Ouro Preto do Oeste",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-jaru-fc": {
+  "clube": "Jaru FC",
+  "uf": "RO",
+  "cidade": "Jaru",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-mixto": {
+  "clube": "Mixto-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-municipal": {
+  "clube": "Municipal-RO",
+  "uf": "RO",
+  "cidade": null,
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-nacional": {
+  "clube": "Nacional-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-operario-fc": {
+  "clube": "Operário FC-RO",
+  "uf": "RO",
+  "cidade": null,
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-ouro-preto": {
+  "clube": "Ouro Preto",
+  "uf": "RO",
+  "cidade": "Ouro Preto do Oeste",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-paulistano": {
+  "clube": "Paulistano-RO",
+  "uf": "RO",
+  "cidade": null,
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-perola-do-mamore": {
+  "clube": "Pérola do Mamoré",
+  "uf": "RO",
+  "cidade": null,
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-porto-velho-fc": {
+  "clube": "Porto Velho FC",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-santos-jaru": {
+  "clube": "Santos (Jaru)",
+  "uf": "RO",
+  "cidade": "Jaru",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-sao-domingos": {
+  "clube": "São Domingos-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-uniao": {
+  "clube": "União-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-vasco-da-gama": {
+  "clube": "Vasco da Gama-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-vera-cruz-ji-parana": {
+  "clube": "Vera Cruz (Ji-Paraná)",
+  "uf": "RO",
+  "cidade": "Ji-Paraná",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-vila-nova-ji-parana": {
+  "clube": "Vila Nova (Ji-Paraná)",
+  "uf": "RO",
+  "cidade": "Ji-Paraná",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-ypiranga": {
+  "clube": "Ypiranga-RO",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-ro1-ypiranga-jp": {
+  "clube": "Ypiranga (JP)",
+  "uf": "RO",
+  "cidade": null,
+  "competicoes": [
+   "bra-ro-1"
+  ]
+ },
+ "rs-rr1-flamengo": {
+  "clube": "Flamengo-RR",
+  "uf": "RR",
+  "cidade": "Boa Vista",
+  "competicoes": [
+   "bra-rr-1"
+  ]
+ },
+ "rs-rr1-operario": {
+  "clube": "Operário-RR",
+  "uf": "RR",
+  "cidade": "Boa Vista",
+  "competicoes": [
+   "bra-rr-1"
+  ]
+ },
+ "rs-rr1-rio-branco": {
+  "clube": "Rio Branco-RR",
+  "uf": "RR",
+  "cidade": "Boa Vista",
+  "competicoes": [
+   "bra-rr-1"
+  ]
+ },
+ "rs-rr1-sao-francisco": {
+  "clube": "São Francisco-RR",
+  "uf": "RR",
+  "cidade": "Boa Vista",
+  "competicoes": [
+   "bra-rr-1"
+  ]
+ },
+ "rs-rr1-sao-paulo": {
+  "clube": "São Paulo-RR",
+  "uf": "RR",
+  "cidade": null,
+  "competicoes": [
+   "bra-rr-1"
   ]
  },
  "rs-rs1-14-de-julho-erechim": {

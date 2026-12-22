@@ -1,0 +1,157 @@
+{
+ "jogos_registrados": "16",
+ "jogos_com_resultado": "14",
+ "gols": "34",
+ "completude": "51.75",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Julio Diogo ( http://cacellain.com.br/blog/?p=110295 ) Fonte: Jornal \"Alto Madeira\" As chaves de A a F (1ª Fase da competição) são os campeonatos das Ligas de A-Vilhena, B-Cacoal, C-Ji-Paraná, D-Ariquemes, E-Porto Velho e F-Guajará-Mirim, respectivamente. Classifica-se para a 2ª Fase o campeão de cada chave, exceto a chave E onde os 3 melhores colocados são classificados. A Chave E também foi conhecida como Taça Cidade Porto Velho. O São Domingos conquistou o título. Caetano (São Domingos), Irineu (Flamengo) com 7 gols foram os artilheiros. O Ferroviário, Rondônia e o Moto Clube licenciaram-se em 1983. Vasco também licencou mas iria disputar a Segunda Divisão.",
+ "jogos": [
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1983-03-26",
+   "mandante": "Mixto",
+   "placar": "-",
+   "visitante": "Ypiranga",
+   "code": "30A6CC6B1A8E4F59573DD6C53B8C6ECE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1º Turno",
+   "data": "1983-03-27",
+   "mandante": "Flamengo",
+   "placar": "-",
+   "visitante": "São Domingos",
+   "code": "06A5A56B8BB8435B825A3698416A7021",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1983-10-16",
+   "mandante": "Municipal",
+   "placar": "1-1",
+   "visitante": "Comercial(V)",
+   "code": "C9A50E141D46DD2D01272AC309EC091A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1983-10-16",
+   "mandante": "Rio Branco",
+   "placar": "0-2",
+   "visitante": "Vera Cruz",
+   "code": "FB88BD70F9A46729DC02BBCA7F7EE25C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1983-10-23",
+   "mandante": "América(GM)",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "A002682F3013CFA8D901DD40F0A0B0A9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1983-10-23",
+   "mandante": "Comercial(V)",
+   "placar": "1-1",
+   "visitante": "Municipal",
+   "code": "0CB55F2D761CE87AC9EA47E8E3D8885E",
+   "nota": "[Pen 2-3]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1983-10-23",
+   "mandante": "Vera Cruz",
+   "placar": "0-5",
+   "visitante": "Rio Branco",
+   "code": "D407717F0E7E8FACCD62141B4FB1E62F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1983-10-30",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "América(GM)",
+   "code": "F90DA88FFE1BD1D973AA9B9DFF803F0D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1984-01-25",
+   "mandante": "São Domingos",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "code": "7904FB8D83013546A5068BDD70642173",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1984-01-29",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "São Domingos",
+   "code": "9285D20A9AB724BAC592B39BC001B175",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1983-12-04",
+   "mandante": "Municipal",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "234FE58B2D99AFDEC99488F50016A6CD",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1983-12-11",
+   "mandante": "Rio Branco",
+   "placar": "1-2",
+   "visitante": "Municipal",
+   "code": "3A40FD19A530D7C7AB2C9C6AF9F27465",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1984-02-01",
+   "mandante": "Flamengo",
+   "placar": "5-1",
+   "visitante": "São Domingos",
+   "code": "11845ECD190F33A358DEB783DA017FB5",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1984-02-05",
+   "mandante": "São Domingos",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "98525A24E2DB7B28218B97193A6CA4E9",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1984-02-12",
+   "mandante": "Municipal",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "502450E0A1D19EA9313A5B475CF79E9D",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "1984-02-19",
+   "mandante": "Flamengo",
+   "placar": "4-0",
+   "visitante": "Municipal",
+   "code": "A4B2A5029A53434E47EB609E8F272129",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8F47EA8378062B3BF4C9637CD4F288DC&lang=pt-br",
+ "campeao": "Flamengo",
+ "vice": "Municipal"
+}

@@ -1,0 +1,1406 @@
+temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
+1975,1º Turno,1,São Domingos-RO,1,2,1,1,0,0,4,1,meio
+1975,1º Turno,1,Moto Clube-RO,2,1,1,0,1,0,2,2,meio
+1975,1º Turno,1,Vasco da Gama-RO,3,1,1,0,1,0,2,2,meio
+1975,1º Turno,1,Botafogo-RO,4,1,1,0,1,0,1,1,meio
+1975,1º Turno,1,Cruzeiro-RO,5,1,1,0,1,0,1,1,meio
+1975,1º Turno,1,Ferroviário-RO,6,1,1,0,1,0,1,1,meio
+1975,1º Turno,1,Ypiranga-RO,7,1,1,0,1,0,1,1,meio
+1975,1º Turno,1,Flamengo-RO,8,0,0,0,0,0,0,0,meio
+1975,1º Turno,1,EC Rondônia,9,0,1,0,0,1,1,4,meio
+1975,1º Turno,2,São Domingos-RO,1,4,2,2,0,0,8,2,meio
+1975,1º Turno,2,Moto Clube-RO,2,3,2,1,1,0,8,3,meio
+1975,1º Turno,2,Botafogo-RO,3,3,2,1,1,0,4,2,meio
+1975,1º Turno,2,Ferroviário-RO,4,3,2,1,1,0,4,3,meio
+1975,1º Turno,2,Ypiranga-RO,5,1,1,0,1,0,1,1,meio
+1975,1º Turno,2,Cruzeiro-RO,6,1,2,0,1,1,2,4,meio
+1975,1º Turno,2,Vasco da Gama-RO,7,1,2,0,1,1,3,6,meio
+1975,1º Turno,2,Flamengo-RO,8,0,1,0,0,1,2,3,meio
+1975,1º Turno,2,EC Rondônia,9,0,2,0,0,2,2,10,meio
+1975,1º Turno,3,São Domingos-RO,1,5,3,2,1,0,8,2,meio
+1975,1º Turno,3,Ferroviário-RO,2,5,3,2,1,0,5,3,meio
+1975,1º Turno,3,Moto Clube-RO,3,4,3,1,2,0,8,3,meio
+1975,1º Turno,3,Botafogo-RO,4,3,2,1,1,0,4,2,meio
+1975,1º Turno,3,Flamengo-RO,5,2,2,1,0,1,6,3,meio
+1975,1º Turno,3,EC Rondônia,6,2,3,1,0,2,3,10,meio
+1975,1º Turno,3,Ypiranga-RO,7,1,2,0,1,1,1,2,meio
+1975,1º Turno,3,Cruzeiro-RO,8,1,3,0,1,2,2,5,meio
+1975,1º Turno,3,Vasco da Gama-RO,9,1,3,0,1,2,3,10,meio
+1975,1º Turno,4,Ferroviário-RO,1,7,4,3,1,0,6,3,meio
+1975,1º Turno,4,Botafogo-RO,2,5,3,2,1,0,8,3,meio
+1975,1º Turno,4,São Domingos-RO,3,5,4,2,1,1,9,6,meio
+1975,1º Turno,4,Moto Clube-RO,4,5,4,1,3,0,10,5,meio
+1975,1º Turno,4,Flamengo-RO,5,4,3,2,0,1,9,3,meio
+1975,1º Turno,4,EC Rondônia,6,2,4,1,0,3,3,13,meio
+1975,1º Turno,4,Cruzeiro-RO,7,2,4,0,2,2,4,7,meio
+1975,1º Turno,4,Ypiranga-RO,8,1,3,0,1,2,1,3,meio
+1975,1º Turno,4,Vasco da Gama-RO,9,1,3,0,1,2,3,10,meio
+1975,1º Turno,5,Ferroviário-RO,1,9,5,4,1,0,9,3,meio
+1975,1º Turno,5,Botafogo-RO,2,6,4,2,2,0,10,5,meio
+1975,1º Turno,5,São Domingos-RO,3,6,5,2,2,1,11,8,meio
+1975,1º Turno,5,Flamengo-RO,4,5,4,2,1,1,11,5,meio
+1975,1º Turno,5,Moto Clube-RO,5,5,4,1,3,0,10,5,meio
+1975,1º Turno,5,Cruzeiro-RO,6,4,5,1,2,2,7,7,meio
+1975,1º Turno,5,EC Rondônia,7,2,5,1,0,4,3,16,meio
+1975,1º Turno,5,Ypiranga-RO,8,2,4,0,2,2,3,5,meio
+1975,1º Turno,5,Vasco da Gama-RO,9,1,4,0,1,3,3,13,meio
+1975,1º Turno,6,Ferroviário-RO,1,11,6,5,1,0,12,3,meio
+1975,1º Turno,6,Botafogo-RO,2,8,5,3,2,0,13,5,meio
+1975,1º Turno,6,Moto Clube-RO,3,7,5,2,3,0,13,7,meio
+1975,1º Turno,6,São Domingos-RO,4,7,6,2,3,1,12,9,meio
+1975,1º Turno,6,Flamengo-RO,5,6,5,2,2,1,12,6,meio
+1975,1º Turno,6,Cruzeiro-RO,6,4,5,1,2,2,7,7,meio
+1975,1º Turno,6,EC Rondônia,7,2,6,1,0,5,3,19,meio
+1975,1º Turno,6,Ypiranga-RO,8,2,5,0,2,3,5,8,meio
+1975,1º Turno,6,Vasco da Gama-RO,9,1,5,0,1,4,3,16,meio
+1975,1º Turno,7,Ferroviário-RO,1,11,6,5,1,0,12,3,meio
+1975,1º Turno,7,Botafogo-RO,2,8,6,3,2,1,13,7,meio
+1975,1º Turno,7,Moto Clube-RO,3,8,6,2,4,0,14,8,meio
+1975,1º Turno,7,Flamengo-RO,4,7,6,2,3,1,13,7,meio
+1975,1º Turno,7,São Domingos-RO,5,7,7,2,3,2,12,11,meio
+1975,1º Turno,7,Cruzeiro-RO,6,6,6,2,2,2,9,7,meio
+1975,1º Turno,7,Ypiranga-RO,7,4,6,1,2,3,7,8,meio
+1975,1º Turno,7,EC Rondônia,8,3,7,1,1,5,5,21,meio
+1975,1º Turno,7,Vasco da Gama-RO,9,2,6,0,2,4,5,18,meio
+1975,1º Turno,8,Ferroviário-RO,1,12,7,5,2,0,13,4,meio
+1975,1º Turno,8,Botafogo-RO,2,9,7,3,3,1,14,8,meio
+1975,1º Turno,8,Moto Clube-RO,3,9,7,2,5,0,15,9,meio
+1975,1º Turno,8,Cruzeiro-RO,4,8,7,3,2,2,10,7,meio
+1975,1º Turno,8,São Domingos-RO,5,8,8,2,4,2,13,12,meio
+1975,1º Turno,8,Flamengo-RO,6,7,7,2,3,2,13,8,meio
+1975,1º Turno,8,Ypiranga-RO,7,6,7,2,2,3,9,8,meio
+1975,1º Turno,8,EC Rondônia,8,3,7,1,1,5,5,21,meio
+1975,1º Turno,8,Vasco da Gama-RO,9,2,7,0,2,5,5,20,meio
+1975,1º Turno,9,Ferroviário-RO,1,12,8,5,2,1,13,5,meio
+1975,1º Turno,9,Moto Clube-RO,2,11,8,3,5,0,16,9,meio
+1975,1º Turno,9,Cruzeiro-RO,3,10,8,4,2,2,16,7,meio
+1975,1º Turno,9,Botafogo-RO,4,10,8,3,4,1,14,8,meio
+1975,1º Turno,9,Flamengo-RO,5,8,8,2,4,2,13,8,meio
+1975,1º Turno,9,São Domingos-RO,6,8,8,2,4,2,13,12,meio
+1975,1º Turno,9,Ypiranga-RO,7,7,8,2,3,3,9,8,meio
+1975,1º Turno,9,EC Rondônia,8,3,8,1,1,6,5,27,meio
+1975,1º Turno,9,Vasco da Gama-RO,9,3,8,0,3,5,5,20,meio
+1975,3º Turno,1,Flamengo-RO,1,1,1,0,1,0,1,1,meio
+1975,3º Turno,1,Ypiranga-RO,2,1,1,0,1,0,1,1,meio
+1975,3º Turno,1,Moto Clube-RO,3,0,0,0,0,0,0,0,meio
+1975,3º Turno,2,Moto Clube-RO,1,2,1,1,0,0,1,0,meio
+1975,3º Turno,2,Ypiranga-RO,2,1,1,0,1,0,1,1,meio
+1975,3º Turno,2,Flamengo-RO,3,1,2,0,1,1,1,2,meio
+1975,3º Turno,3,Moto Clube-RO,1,3,2,1,1,0,1,0,meio
+1975,3º Turno,3,Ypiranga-RO,2,2,2,0,2,0,1,1,meio
+1975,3º Turno,3,Flamengo-RO,3,1,2,0,1,1,1,2,meio
+1985,Primeira fase,1,Ypiranga-RO,1,2,1,1,0,0,3,1,meio
+1985,Primeira fase,1,Moto Clube-RO,2,2,1,1,0,0,3,2,meio
+1985,Primeira fase,1,Flamengo-RO,3,2,1,1,0,0,2,1,meio
+1985,Primeira fase,1,Ferroviário-RO,4,2,1,1,0,0,1,0,meio
+1985,Primeira fase,1,Grêmio (Pimenta Bueno),5,0,0,0,0,0,0,0,meio
+1985,Primeira fase,1,Corinthians (Cacoal),6,0,1,0,0,1,2,3,meio
+1985,Primeira fase,1,Vera Cruz (Ji-Paraná),7,0,1,0,0,1,1,2,meio
+1985,Primeira fase,1,CAV,8,0,1,0,0,1,0,1,rebaixamento
+1985,Primeira fase,1,Rio Branco-RO,9,0,1,0,0,1,1,3,rebaixamento
+1985,Primeira fase,2,Flamengo-RO,1,4,2,2,0,0,6,1,meio
+1985,Primeira fase,2,Ypiranga-RO,2,3,2,1,1,0,4,2,meio
+1985,Primeira fase,2,Ferroviário-RO,3,3,2,1,1,0,2,1,meio
+1985,Primeira fase,2,Grêmio (Pimenta Bueno),4,2,1,1,0,0,3,2,meio
+1985,Primeira fase,2,Moto Clube-RO,5,2,1,1,0,0,3,2,meio
+1985,Primeira fase,2,CAV,6,2,2,1,0,1,1,1,meio
+1985,Primeira fase,2,Vera Cruz (Ji-Paraná),7,0,2,0,0,2,1,3,meio
+1985,Primeira fase,2,Rio Branco-RO,8,0,2,0,0,2,3,6,rebaixamento
+1985,Primeira fase,2,Corinthians (Cacoal),9,0,2,0,0,2,2,7,rebaixamento
+1985,Primeira fase,3,Flamengo-RO,1,6,3,3,0,0,9,2,meio
+1985,Primeira fase,3,Ferroviário-RO,2,5,3,2,1,0,4,1,meio
+1985,Primeira fase,3,Ypiranga-RO,3,4,3,1,2,0,4,2,meio
+1985,Primeira fase,3,Moto Clube-RO,4,2,2,1,0,1,4,5,meio
+1985,Primeira fase,3,Grêmio (Pimenta Bueno),5,2,2,1,0,1,3,4,meio
+1985,Primeira fase,3,CAV,6,2,3,1,0,2,1,2,meio
+1985,Primeira fase,3,Corinthians (Cacoal),7,2,3,1,0,2,3,7,meio
+1985,Primeira fase,3,Vera Cruz (Ji-Paraná),8,1,3,0,1,2,1,3,rebaixamento
+1985,Primeira fase,3,Rio Branco-RO,9,0,2,0,0,2,3,6,rebaixamento
+1985,Primeira fase,4,Ferroviário-RO,1,7,4,3,1,0,6,2,meio
+1985,Primeira fase,4,Flamengo-RO,2,6,3,3,0,0,9,2,meio
+1985,Primeira fase,4,Ypiranga-RO,3,5,4,1,3,0,4,2,meio
+1985,Primeira fase,4,Moto Clube-RO,4,4,3,2,0,1,6,6,meio
+1985,Primeira fase,4,Grêmio (Pimenta Bueno),5,4,3,2,0,1,5,5,meio
+1985,Primeira fase,4,Corinthians (Cacoal),6,3,4,1,1,2,3,7,meio
+1985,Primeira fase,4,CAV,7,2,4,1,0,3,2,4,meio
+1985,Primeira fase,4,Vera Cruz (Ji-Paraná),8,1,4,0,1,3,2,5,rebaixamento
+1985,Primeira fase,4,Rio Branco-RO,9,0,3,0,0,3,4,8,rebaixamento
+1985,Primeira fase,5,Flamengo-RO,1,8,4,4,0,0,11,2,meio
+1985,Primeira fase,5,Ferroviário-RO,2,7,4,3,1,0,6,2,meio
+1985,Primeira fase,5,Ypiranga-RO,3,6,5,1,4,0,4,2,meio
+1985,Primeira fase,5,Moto Clube-RO,4,5,4,2,1,1,6,6,meio
+1985,Primeira fase,5,Grêmio (Pimenta Bueno),5,4,3,2,0,1,5,5,meio
+1985,Primeira fase,5,Corinthians (Cacoal),6,3,4,1,1,2,3,7,meio
+1985,Primeira fase,5,Rio Branco-RO,7,2,4,1,0,3,7,9,meio
+1985,Primeira fase,5,CAV,8,2,5,1,0,4,2,6,rebaixamento
+1985,Primeira fase,5,Vera Cruz (Ji-Paraná),9,1,5,0,1,4,3,8,rebaixamento
+1985,Primeira fase,6,Flamengo-RO,1,10,5,5,0,0,14,3,meio
+1985,Primeira fase,6,Ferroviário-RO,2,7,5,3,1,1,6,3,meio
+1985,Primeira fase,6,Ypiranga-RO,3,6,6,1,4,1,5,5,meio
+1985,Primeira fase,6,Moto Clube-RO,4,5,4,2,1,1,6,6,meio
+1985,Primeira fase,6,Grêmio (Pimenta Bueno),5,4,3,2,0,1,5,5,meio
+1985,Primeira fase,6,Corinthians (Cacoal),6,4,5,1,2,2,4,8,meio
+1985,Primeira fase,6,Rio Branco-RO,7,3,5,1,1,3,8,10,meio
+1985,Primeira fase,6,Vera Cruz (Ji-Paraná),8,3,6,1,1,4,4,8,rebaixamento
+1985,Primeira fase,6,CAV,9,2,5,1,0,4,2,6,rebaixamento
+1985,Primeira fase,7,Flamengo-RO,1,12,6,6,0,0,17,5,meio
+1985,Primeira fase,7,Ferroviário-RO,2,7,6,3,1,2,7,7,meio
+1985,Primeira fase,7,Ypiranga-RO,3,7,7,1,5,1,6,6,meio
+1985,Primeira fase,7,Corinthians (Cacoal),4,6,6,2,2,2,8,9,meio
+1985,Primeira fase,7,Rio Branco-RO,5,5,6,2,1,3,9,10,meio
+1985,Primeira fase,7,Moto Clube-RO,6,5,5,2,1,2,6,7,meio
+1985,Primeira fase,7,Grêmio (Pimenta Bueno),7,4,4,2,0,2,7,8,meio
+1985,Primeira fase,7,Vera Cruz (Ji-Paraná),8,3,6,1,1,4,4,8,rebaixamento
+1985,Primeira fase,7,CAV,9,3,6,1,1,4,3,7,rebaixamento
+1985,Primeira fase,8,Flamengo-RO,1,14,7,7,0,0,19,5,meio
+1985,Primeira fase,8,Ferroviário-RO,2,9,7,4,1,2,8,7,meio
+1985,Primeira fase,8,Corinthians (Cacoal),3,7,7,2,3,2,9,10,meio
+1985,Primeira fase,8,Ypiranga-RO,4,7,7,1,5,1,6,6,meio
+1985,Primeira fase,8,CAV,5,5,7,2,1,4,9,7,meio
+1985,Primeira fase,8,Moto Clube-RO,6,5,6,2,1,3,6,8,meio
+1985,Primeira fase,8,Rio Branco-RO,7,5,7,2,1,4,9,12,meio
+1985,Primeira fase,8,Grêmio (Pimenta Bueno),8,4,5,2,0,3,7,14,rebaixamento
+1985,Primeira fase,8,Vera Cruz (Ji-Paraná),9,4,7,1,2,4,5,9,rebaixamento
+1985,Primeira fase,9,Flamengo-RO,1,15,8,7,1,0,20,6,meio
+1985,Primeira fase,9,Ferroviário-RO,2,10,8,4,2,2,9,8,meio
+1985,Primeira fase,9,Corinthians (Cacoal),3,7,7,2,3,2,9,10,meio
+1985,Primeira fase,9,Ypiranga-RO,4,7,7,1,5,1,6,6,meio
+1985,Primeira fase,9,CAV,5,5,7,2,1,4,9,7,meio
+1985,Primeira fase,9,Moto Clube-RO,6,5,6,2,1,3,6,8,meio
+1985,Primeira fase,9,Rio Branco-RO,7,5,7,2,1,4,9,12,meio
+1985,Primeira fase,9,Grêmio (Pimenta Bueno),8,4,5,2,0,3,7,14,rebaixamento
+1985,Primeira fase,9,Vera Cruz (Ji-Paraná),9,4,7,1,2,4,5,9,rebaixamento
+1998,1º Turno,1,Guajará,1,2,1,1,0,0,1,0,meio
+1998,1º Turno,1,Ji-Paraná,2,2,1,1,0,0,1,0,meio
+1998,1º Turno,1,Cruzeiro-RO,3,0,1,0,0,1,0,1,meio
+1998,1º Turno,1,Genus,4,0,1,0,0,1,0,1,meio
+1998,1º Turno,2,Ji-Paraná,1,4,2,2,0,0,3,1,meio
+1998,1º Turno,2,Cruzeiro-RO,2,2,2,1,0,1,2,2,meio
+1998,1º Turno,2,Guajará,3,2,2,1,0,1,2,2,meio
+1998,1º Turno,2,Genus,4,0,2,0,0,2,1,3,meio
+1998,1º Turno,3,Ji-Paraná,1,6,3,3,0,0,7,2,meio
+1998,1º Turno,3,Cruzeiro-RO,2,4,3,2,0,1,7,4,meio
+1998,1º Turno,3,Guajará,3,2,3,1,0,2,4,7,meio
+1998,1º Turno,3,Genus,4,0,3,0,0,3,2,7,meio
+1998,2º Turno,1,Ji-Paraná,1,2,1,1,0,0,2,1,titulo
+1998,2º Turno,1,Guajará,2,2,1,1,0,0,1,0,meio
+1998,2º Turno,1,Cruzeiro-RO,3,0,1,0,0,1,1,2,meio
+1998,2º Turno,1,Genus,4,0,1,0,0,1,0,1,meio
+1998,2º Turno,2,Ji-Paraná,1,4,2,2,0,0,4,1,titulo
+1998,2º Turno,2,Cruzeiro-RO,2,2,2,1,0,1,6,4,meio
+1998,2º Turno,2,Guajará,3,2,2,1,0,1,1,2,meio
+1998,2º Turno,2,Genus,4,0,2,0,0,2,2,6,meio
+1998,2º Turno,3,Ji-Paraná,1,6,3,3,0,0,6,1,titulo
+1998,2º Turno,3,Cruzeiro-RO,2,4,3,2,0,1,9,6,meio
+1998,2º Turno,3,Guajará,3,2,3,1,0,2,3,5,meio
+1998,2º Turno,3,Genus,4,0,3,0,0,3,2,8,meio
+2001,Segunda fase,1,União Cacoalense,1,3,1,1,0,0,1,0,meio
+2001,Segunda fase,1,Ji-Paraná,2,1,1,0,1,0,0,0,meio
+2001,Segunda fase,1,Shallon,3,1,1,0,1,0,0,0,meio
+2001,Segunda fase,1,Genus,4,0,1,0,0,1,0,1,meio
+2001,Segunda fase,2,União Cacoalense,1,4,2,1,1,0,2,1,meio
+2001,Segunda fase,2,Genus,2,3,2,1,0,1,1,1,meio
+2001,Segunda fase,2,Ji-Paraná,3,2,2,0,2,0,1,1,meio
+2001,Segunda fase,2,Shallon,4,1,2,0,1,1,0,1,meio
+2001,Segunda fase,3,União Cacoalense,1,7,3,2,1,0,5,1,meio
+2001,Segunda fase,3,Ji-Paraná,2,5,3,1,2,0,3,2,meio
+2001,Segunda fase,3,Genus,3,3,3,1,0,2,2,3,meio
+2001,Segunda fase,3,Shallon,4,1,3,0,1,2,0,4,meio
+2001,Segunda fase,4,União Cacoalense,1,8,4,2,2,0,6,2,meio
+2001,Segunda fase,4,Ji-Paraná,2,8,4,2,2,0,7,4,meio
+2001,Segunda fase,4,Genus,3,4,4,1,1,2,3,4,meio
+2001,Segunda fase,4,Shallon,4,1,4,0,1,3,2,8,meio
+2001,Segunda fase,5,União Cacoalense,1,9,5,2,3,0,8,4,meio
+2001,Segunda fase,5,Ji-Paraná,2,9,5,2,3,0,9,6,meio
+2001,Segunda fase,5,Genus,3,7,5,2,1,2,16,4,meio
+2001,Segunda fase,5,Shallon,4,1,5,0,1,4,2,21,meio
+2001,Segunda fase,6,União Cacoalense,1,12,6,3,3,0,13,4,meio
+2001,Segunda fase,6,Ji-Paraná,2,10,6,2,4,0,11,8,meio
+2001,Segunda fase,6,Genus,3,8,6,2,2,2,18,6,meio
+2001,Segunda fase,6,Shallon,4,1,6,0,1,5,2,26,meio
+2002,Fase final,1,União Cacoalense,1,3,1,1,0,0,2,0,meio
+2002,Fase final,1,Ji-Paraná,2,3,1,1,0,0,4,3,meio
+2002,Fase final,1,CFA,3,0,1,0,0,1,3,4,meio
+2002,Fase final,1,Cruzeiro-RO,4,0,1,0,0,1,0,2,meio
+2002,Fase final,2,União Cacoalense,1,6,2,2,0,0,3,0,meio
+2002,Fase final,2,CFA,2,3,2,1,0,1,4,4,meio
+2002,Fase final,2,Ji-Paraná,3,3,2,1,0,1,4,4,meio
+2002,Fase final,2,Cruzeiro-RO,4,0,2,0,0,2,0,3,meio
+2002,Fase final,3,União Cacoalense,1,6,3,2,0,1,4,2,meio
+2002,Fase final,3,CFA,2,6,3,2,0,1,6,5,meio
+2002,Fase final,3,Ji-Paraná,3,3,3,1,0,2,4,5,meio
+2002,Fase final,3,Cruzeiro-RO,4,3,3,1,0,2,1,3,meio
+2002,Fase final,4,CFA,1,9,4,3,0,1,9,6,meio
+2002,Fase final,4,União Cacoalense,2,9,4,3,0,1,5,2,meio
+2002,Fase final,4,Ji-Paraná,3,3,4,1,0,3,5,8,meio
+2002,Fase final,4,Cruzeiro-RO,4,3,4,1,0,3,1,4,meio
+2002,Fase final,5,CFA,1,12,5,4,0,1,11,6,meio
+2002,Fase final,5,União Cacoalense,2,10,5,3,1,1,5,2,meio
+2002,Fase final,5,Ji-Paraná,3,4,5,1,1,3,5,8,meio
+2002,Fase final,5,Cruzeiro-RO,4,3,5,1,0,4,1,6,meio
+2002,Fase final,6,CFA,1,13,6,4,1,1,12,7,meio
+2002,Fase final,6,União Cacoalense,2,11,6,3,2,1,6,3,meio
+2002,Fase final,6,Ji-Paraná,3,7,6,2,1,3,7,8,meio
+2002,Fase final,6,Cruzeiro-RO,4,3,6,1,0,5,1,8,meio
+2004,Segunda fase,1,Ji-Paraná,1,3,1,1,0,0,5,3,meio
+2004,Segunda fase,1,União Cacoalense,2,3,1,1,0,0,1,0,meio
+2004,Segunda fase,1,Cruzeiro-RO,3,0,1,0,0,1,0,1,meio
+2004,Segunda fase,1,Genus,4,0,1,0,0,1,3,5,meio
+2004,Segunda fase,2,União Cacoalense,1,6,2,2,0,0,3,0,meio
+2004,Segunda fase,2,Ji-Paraná,2,3,2,1,0,1,5,5,meio
+2004,Segunda fase,2,Cruzeiro-RO,3,1,2,0,1,1,1,2,meio
+2004,Segunda fase,2,Genus,4,1,2,0,1,1,4,6,meio
+2004,Segunda fase,3,União Cacoalense,1,7,3,2,1,0,4,1,meio
+2004,Segunda fase,3,Ji-Paraná,2,6,3,2,0,1,12,7,meio
+2004,Segunda fase,3,Genus,3,2,3,0,2,1,5,7,meio
+2004,Segunda fase,3,Cruzeiro-RO,4,1,3,0,1,2,3,9,meio
+2004,Segunda fase,4,União Cacoalense,1,10,4,3,1,0,6,2,meio
+2004,Segunda fase,4,Ji-Paraná,2,9,4,3,0,1,15,8,meio
+2004,Segunda fase,4,Genus,3,2,4,0,2,2,6,9,meio
+2004,Segunda fase,4,Cruzeiro-RO,4,1,4,0,1,3,4,12,meio
+2004,Segunda fase,5,União Cacoalense,1,13,5,4,1,0,8,3,meio
+2004,Segunda fase,5,Ji-Paraná,2,9,5,3,0,2,16,10,meio
+2004,Segunda fase,5,Cruzeiro-RO,3,4,5,1,1,3,6,13,meio
+2004,Segunda fase,5,Genus,4,2,5,0,2,3,7,11,meio
+2004,Segunda fase,6,União Cacoalense,1,16,6,5,1,0,16,5,meio
+2004,Segunda fase,6,Ji-Paraná,2,12,6,4,0,2,18,10,meio
+2004,Segunda fase,6,Cruzeiro-RO,3,4,6,1,1,4,8,21,meio
+2004,Segunda fase,6,Genus,4,2,6,0,2,4,7,13,meio
+2006,Primeira fase,1,Ji-Paraná,1,3,1,1,0,0,3,0,meio
+2006,Primeira fase,1,Ulbra-RO,2,3,1,1,0,0,2,1,meio
+2006,Primeira fase,1,Genus,3,3,1,1,0,0,1,0,meio
+2006,Primeira fase,1,Pimentense,4,0,0,0,0,0,0,0,meio
+2006,Primeira fase,1,Vilhena,5,0,1,0,0,1,1,2,meio
+2006,Primeira fase,1,União Cacoalense,6,0,1,0,0,1,0,1,meio
+2006,Primeira fase,1,Shallon,7,0,1,0,0,1,0,3,rebaixamento
+2006,Primeira fase,2,Ulbra-RO,1,6,2,2,0,0,6,1,meio
+2006,Primeira fase,2,Ji-Paraná,2,3,1,1,0,0,3,0,meio
+2006,Primeira fase,2,União Cacoalense,3,3,2,1,0,1,2,1,meio
+2006,Primeira fase,2,Vilhena,4,3,2,1,0,1,2,2,meio
+2006,Primeira fase,2,Genus,5,3,2,1,0,1,1,4,meio
+2006,Primeira fase,2,Pimentense,6,0,1,0,0,1,0,2,meio
+2006,Primeira fase,2,Shallon,7,0,2,0,0,2,0,4,rebaixamento
+2006,Primeira fase,3,Ulbra-RO,1,6,2,2,0,0,6,1,meio
+2006,Primeira fase,3,Vilhena,2,6,3,2,0,1,3,2,meio
+2006,Primeira fase,3,Genus,3,6,3,2,0,1,2,4,meio
+2006,Primeira fase,3,Ji-Paraná,4,4,2,1,1,0,3,0,meio
+2006,Primeira fase,3,União Cacoalense,5,3,3,1,0,2,2,2,meio
+2006,Primeira fase,3,Pimentense,6,1,2,0,1,1,0,2,meio
+2006,Primeira fase,3,Shallon,7,0,3,0,0,3,0,5,rebaixamento
+2006,Primeira fase,4,Ji-Paraná,1,7,3,2,1,0,5,1,meio
+2006,Primeira fase,4,Ulbra-RO,2,6,3,2,0,1,7,3,meio
+2006,Primeira fase,4,União Cacoalense,3,6,4,2,0,2,4,2,meio
+2006,Primeira fase,4,Vilhena,4,6,3,2,0,1,3,2,meio
+2006,Primeira fase,4,Genus,5,6,4,2,0,2,2,6,meio
+2006,Primeira fase,4,Pimentense,6,4,3,1,1,1,2,2,meio
+2006,Primeira fase,4,Shallon,7,0,4,0,0,4,0,7,rebaixamento
+2006,Primeira fase,5,Ji-Paraná,1,8,4,2,2,0,6,2,meio
+2006,Primeira fase,5,Ulbra-RO,2,7,4,2,1,1,8,4,meio
+2006,Primeira fase,5,União Cacoalense,3,7,5,2,1,2,5,3,meio
+2006,Primeira fase,5,Vilhena,4,7,4,2,1,1,4,3,meio
+2006,Primeira fase,5,Genus,5,6,4,2,0,2,2,6,meio
+2006,Primeira fase,5,Pimentense,6,5,4,1,2,1,4,4,meio
+2006,Primeira fase,5,Shallon,7,1,5,0,1,4,2,9,rebaixamento
+2006,Primeira fase,6,Ulbra-RO,1,10,5,3,1,1,9,4,meio
+2006,Primeira fase,6,Vilhena,2,10,5,3,1,1,7,4,meio
+2006,Primeira fase,6,Ji-Paraná,3,9,5,2,3,0,6,2,meio
+2006,Primeira fase,6,União Cacoalense,4,8,6,2,2,2,5,3,meio
+2006,Primeira fase,6,Genus,5,6,5,2,0,3,3,9,meio
+2006,Primeira fase,6,Pimentense,6,5,5,1,2,2,4,5,meio
+2006,Primeira fase,6,Shallon,7,1,5,0,1,4,2,9,rebaixamento
+2006,Primeira fase,7,Ulbra-RO,1,13,6,4,1,1,15,6,meio
+2006,Primeira fase,7,Ji-Paraná,2,12,6,3,3,0,11,2,meio
+2006,Primeira fase,7,Vilhena,3,11,6,3,2,1,10,7,meio
+2006,Primeira fase,7,União Cacoalense,4,8,6,2,2,2,5,3,meio
+2006,Primeira fase,7,Genus,5,6,6,2,0,4,3,14,meio
+2006,Primeira fase,7,Pimentense,6,6,6,1,3,2,7,8,meio
+2006,Primeira fase,7,Shallon,7,1,6,0,1,5,4,15,rebaixamento
+2006,Primeira fase,8,Ulbra-RO,1,16,7,5,1,1,17,7,meio
+2006,Primeira fase,8,Ji-Paraná,2,12,7,3,3,1,11,6,meio
+2006,Primeira fase,8,União Cacoalense,3,11,7,3,2,2,6,3,meio
+2006,Primeira fase,8,Vilhena,4,11,7,3,2,2,11,9,meio
+2006,Primeira fase,8,Genus,5,6,7,2,0,5,3,15,meio
+2006,Primeira fase,8,Pimentense,6,6,6,1,3,2,7,8,meio
+2006,Primeira fase,8,Shallon,7,4,7,1,1,5,8,15,rebaixamento
+2006,Primeira fase,9,Ulbra-RO,1,19,8,6,1,1,22,8,meio
+2006,Primeira fase,9,Vilhena,2,14,8,4,2,2,15,9,meio
+2006,Primeira fase,9,União Cacoalense,3,14,8,4,2,2,8,4,meio
+2006,Primeira fase,9,Ji-Paraná,4,12,7,3,3,1,11,6,meio
+2006,Primeira fase,9,Genus,5,6,8,2,0,6,4,20,meio
+2006,Primeira fase,9,Pimentense,6,6,7,1,3,3,8,10,meio
+2006,Primeira fase,9,Shallon,7,4,8,1,1,6,8,19,rebaixamento
+2006,Primeira fase,10,Ulbra-RO,1,19,8,6,1,1,22,8,meio
+2006,Primeira fase,10,Vilhena,2,17,9,5,2,2,17,9,meio
+2006,Primeira fase,10,Ji-Paraná,3,15,8,4,3,1,12,6,meio
+2006,Primeira fase,10,União Cacoalense,4,14,9,4,2,3,8,6,meio
+2006,Primeira fase,10,Genus,5,9,9,3,0,6,12,24,meio
+2006,Primeira fase,10,Pimentense,6,6,8,1,3,4,8,11,meio
+2006,Primeira fase,10,Shallon,7,4,9,1,1,7,12,27,rebaixamento
+2006,Primeira fase,11,Ulbra-RO,1,22,9,7,1,1,24,9,meio
+2006,Primeira fase,11,Vilhena,2,17,9,5,2,2,17,9,meio
+2006,Primeira fase,11,União Cacoalense,3,17,10,5,2,3,15,8,meio
+2006,Primeira fase,11,Ji-Paraná,4,15,9,4,3,2,13,8,meio
+2006,Primeira fase,11,Genus,5,9,10,3,0,7,14,27,meio
+2006,Primeira fase,11,Pimentense,6,9,9,2,3,4,11,13,meio
+2006,Primeira fase,11,Shallon,7,4,10,1,1,8,14,34,rebaixamento
+2006,Primeira fase,12,Ulbra-RO,1,22,10,7,1,2,24,10,meio
+2006,Primeira fase,12,Vilhena,2,20,10,6,2,2,21,10,meio
+2006,Primeira fase,12,União Cacoalense,3,20,11,6,2,3,16,8,meio
+2006,Primeira fase,12,Ji-Paraná,4,15,10,4,3,3,14,12,meio
+2006,Primeira fase,12,Pimentense,5,12,10,3,3,4,20,13,meio
+2006,Primeira fase,12,Genus,6,9,10,3,0,7,14,27,meio
+2006,Primeira fase,12,Shallon,7,4,11,1,1,9,14,43,rebaixamento
+2006,Primeira fase,13,Ulbra-RO,1,25,11,8,1,2,26,10,meio
+2006,Primeira fase,13,Vilhena,2,20,11,6,2,3,22,12,meio
+2006,Primeira fase,13,União Cacoalense,3,20,12,6,2,4,16,10,meio
+2006,Primeira fase,13,Ji-Paraná,4,18,11,5,3,3,16,12,meio
+2006,Primeira fase,13,Genus,5,12,11,4,0,7,16,28,meio
+2006,Primeira fase,13,Pimentense,6,12,11,3,3,5,20,15,meio
+2006,Primeira fase,13,Shallon,7,4,11,1,1,9,14,43,rebaixamento
+2006,Primeira fase,14,Ulbra-RO,1,28,12,9,1,2,47,10,meio
+2006,Primeira fase,14,Vilhena,2,23,12,7,2,3,25,13,meio
+2006,Primeira fase,14,União Cacoalense,3,20,12,6,2,4,16,10,meio
+2006,Primeira fase,14,Ji-Paraná,4,18,12,5,3,4,18,15,meio
+2006,Primeira fase,14,Genus,5,15,12,5,0,7,19,30,meio
+2006,Primeira fase,14,Pimentense,6,12,12,3,3,6,21,18,meio
+2006,Primeira fase,14,Shallon,7,4,12,1,1,10,14,64,rebaixamento
+2007,Primeira fase,1,Ulbra-RO,1,3,1,1,0,0,3,0,meio
+2007,Primeira fase,1,União Cacoalense,2,1,1,0,1,0,1,1,meio
+2007,Primeira fase,1,Vilhena,3,1,1,0,1,0,1,1,meio
+2007,Primeira fase,1,Jaruense,4,1,1,0,1,0,0,0,meio
+2007,Primeira fase,1,Ji-Paraná,5,1,1,0,1,0,0,0,meio
+2007,Primeira fase,1,Genus,6,0,0,0,0,0,0,0,meio
+2007,Primeira fase,1,Pimentense,7,0,1,0,0,1,0,3,rebaixamento
+2007,Primeira fase,2,Ulbra-RO,1,6,2,2,0,0,5,0,meio
+2007,Primeira fase,2,Jaruense,2,4,2,1,1,0,7,0,meio
+2007,Primeira fase,2,União Cacoalense,3,2,2,0,2,0,2,2,meio
+2007,Primeira fase,2,Genus,4,1,1,0,1,0,1,1,meio
+2007,Primeira fase,2,Vilhena,5,1,1,0,1,0,1,1,meio
+2007,Primeira fase,2,Ji-Paraná,6,1,2,0,1,1,0,2,meio
+2007,Primeira fase,2,Pimentense,7,0,2,0,0,2,0,10,rebaixamento
+2007,Primeira fase,3,Jaruense,1,7,3,2,1,0,10,0,meio
+2007,Primeira fase,3,Ulbra-RO,2,6,2,2,0,0,5,0,meio
+2007,Primeira fase,3,Vilhena,3,4,2,1,1,0,3,1,meio
+2007,Primeira fase,3,Pimentense,4,3,3,1,0,2,1,10,meio
+2007,Primeira fase,3,União Cacoalense,5,2,3,0,2,1,2,3,meio
+2007,Primeira fase,3,Genus,6,1,2,0,1,1,1,4,meio
+2007,Primeira fase,3,Ji-Paraná,7,1,3,0,1,2,0,4,rebaixamento
+2007,Primeira fase,4,Ulbra-RO,1,9,3,3,0,0,7,0,meio
+2007,Primeira fase,4,Jaruense,2,7,4,2,1,1,10,2,meio
+2007,Primeira fase,4,União Cacoalense,3,5,4,1,2,1,4,4,meio
+2007,Primeira fase,4,Genus,4,4,3,1,1,1,6,5,meio
+2007,Primeira fase,4,Vilhena,5,4,3,1,1,1,4,6,meio
+2007,Primeira fase,4,Pimentense,6,3,3,1,0,2,1,10,meio
+2007,Primeira fase,4,Ji-Paraná,7,1,4,0,1,3,1,6,rebaixamento
+2007,Primeira fase,5,Jaruense,1,10,5,3,1,1,12,3,meio
+2007,Primeira fase,5,Ulbra-RO,2,10,4,3,1,0,7,0,meio
+2007,Primeira fase,5,Genus,3,7,4,2,1,1,8,5,meio
+2007,Primeira fase,5,União Cacoalense,4,5,5,1,2,2,5,6,meio
+2007,Primeira fase,5,Vilhena,5,5,4,1,2,1,4,6,meio
+2007,Primeira fase,5,Pimentense,6,3,4,1,0,3,1,12,meio
+2007,Primeira fase,5,Ji-Paraná,7,1,4,0,1,3,1,6,rebaixamento
+2007,Primeira fase,6,Ulbra-RO,1,13,5,4,1,0,10,0,meio
+2007,Primeira fase,6,Jaruense,2,10,5,3,1,1,12,3,meio
+2007,Primeira fase,6,Genus,3,10,5,3,1,1,10,6,meio
+2007,Primeira fase,6,Vilhena,4,6,5,1,3,1,4,6,meio
+2007,Primeira fase,6,União Cacoalense,5,5,6,1,2,3,5,9,meio
+2007,Primeira fase,6,Pimentense,6,4,5,1,1,3,1,12,meio
+2007,Primeira fase,6,Ji-Paraná,7,1,5,0,1,4,2,8,rebaixamento
+2007,Primeira fase,7,Ulbra-RO,1,16,6,5,1,0,12,0,meio
+2007,Primeira fase,7,Jaruense,2,13,6,4,1,1,14,3,meio
+2007,Primeira fase,7,Genus,3,10,6,3,1,2,10,8,meio
+2007,Primeira fase,7,Vilhena,4,6,6,1,3,2,4,8,meio
+2007,Primeira fase,7,União Cacoalense,5,5,6,1,2,3,5,9,meio
+2007,Primeira fase,7,Ji-Paraná,6,4,6,1,1,4,6,10,meio
+2007,Primeira fase,7,Pimentense,7,4,6,1,1,4,3,16,rebaixamento
+2007,Primeira fase,8,Ulbra-RO,1,19,7,6,1,0,15,1,meio
+2007,Primeira fase,8,Jaruense,2,16,7,5,1,1,18,3,meio
+2007,Primeira fase,8,Genus,3,10,6,3,1,2,10,8,meio
+2007,Primeira fase,8,Vilhena,4,9,7,2,3,2,6,9,meio
+2007,Primeira fase,8,União Cacoalense,5,5,7,1,2,4,6,11,meio
+2007,Primeira fase,8,Ji-Paraná,6,4,7,1,1,5,6,14,meio
+2007,Primeira fase,8,Pimentense,7,4,7,1,1,5,4,19,rebaixamento
+2007,Primeira fase,9,Ulbra-RO,1,20,8,6,2,0,15,1,meio
+2007,Primeira fase,9,Jaruense,2,19,8,6,1,1,24,4,meio
+2007,Primeira fase,9,Genus,3,10,7,3,1,3,11,12,meio
+2007,Primeira fase,9,Vilhena,4,9,7,2,3,2,6,9,meio
+2007,Primeira fase,9,União Cacoalense,5,8,8,2,2,4,10,12,meio
+2007,Primeira fase,9,Ji-Paraná,6,5,8,1,2,5,6,14,meio
+2007,Primeira fase,9,Pimentense,7,4,8,1,1,6,5,25,rebaixamento
+2007,Primeira fase,10,Jaruense,1,22,9,7,1,1,28,6,meio
+2007,Primeira fase,10,Ulbra-RO,2,20,8,6,2,0,15,1,meio
+2007,Primeira fase,10,União Cacoalense,3,11,9,3,2,4,13,12,meio
+2007,Primeira fase,10,Genus,4,10,8,3,1,4,13,16,meio
+2007,Primeira fase,10,Vilhena,5,10,8,2,4,2,8,11,meio
+2007,Primeira fase,10,Ji-Paraná,6,6,9,1,3,5,8,16,meio
+2007,Primeira fase,10,Pimentense,7,4,9,1,1,7,5,28,rebaixamento
+2007,Primeira fase,11,Jaruense,1,23,10,7,2,1,28,6,meio
+2007,Primeira fase,11,Ulbra-RO,2,21,9,6,3,0,15,1,meio
+2007,Primeira fase,11,União Cacoalense,3,14,10,4,2,4,17,13,meio
+2007,Primeira fase,11,Vilhena,4,13,9,3,4,2,12,12,meio
+2007,Primeira fase,11,Genus,5,10,9,3,1,5,14,20,meio
+2007,Primeira fase,11,Ji-Paraná,6,6,10,1,3,6,9,20,meio
+2007,Primeira fase,11,Pimentense,7,4,9,1,1,7,5,28,rebaixamento
+2007,Primeira fase,12,Jaruense,1,24,11,7,3,1,29,7,meio
+2007,Primeira fase,12,Ulbra-RO,2,22,10,6,4,0,16,2,meio
+2007,Primeira fase,12,União Cacoalense,3,15,11,4,3,4,18,14,meio
+2007,Primeira fase,12,Vilhena,4,14,10,3,5,2,13,13,meio
+2007,Primeira fase,12,Genus,5,13,10,4,1,5,20,20,meio
+2007,Primeira fase,12,Ji-Paraná,6,6,10,1,3,6,9,20,meio
+2007,Primeira fase,12,Pimentense,7,4,10,1,1,8,5,34,rebaixamento
+2007,Primeira fase,13,Jaruense,1,24,11,7,3,1,29,7,meio
+2007,Primeira fase,13,Ulbra-RO,2,23,11,6,5,0,19,5,meio
+2007,Primeira fase,13,Vilhena,3,17,11,4,5,2,16,13,meio
+2007,Primeira fase,13,Genus,4,16,11,5,1,5,23,20,meio
+2007,Primeira fase,13,União Cacoalense,5,16,12,4,4,4,21,17,meio
+2007,Primeira fase,13,Ji-Paraná,6,6,11,1,3,7,9,23,meio
+2007,Primeira fase,13,Pimentense,7,4,11,1,1,9,5,37,rebaixamento
+2007,Primeira fase,14,Jaruense,1,24,12,7,3,2,29,9,meio
+2007,Primeira fase,14,Ulbra-RO,2,24,12,6,6,0,20,6,meio
+2007,Primeira fase,14,Vilhena,3,20,12,5,5,2,18,13,meio
+2007,Primeira fase,14,Genus,4,17,12,5,2,5,24,21,meio
+2007,Primeira fase,14,União Cacoalense,5,16,12,4,4,4,21,17,meio
+2007,Primeira fase,14,Pimentense,6,7,12,2,1,9,8,39,meio
+2007,Primeira fase,14,Ji-Paraná,7,6,12,1,3,8,11,26,rebaixamento
+2008,Primeira fase,1,Ulbra-RO,1,3,1,1,0,0,4,2,meio
+2008,Primeira fase,1,Vilhena,2,3,1,1,0,0,2,0,meio
+2008,Primeira fase,1,Jaruense,3,3,1,1,0,0,1,0,meio
+2008,Primeira fase,1,Pimentense,4,1,1,0,1,0,0,0,meio
+2008,Primeira fase,1,União Cacoalense,5,1,1,0,1,0,0,0,meio
+2008,Primeira fase,1,Ariquemes,6,0,1,0,0,1,0,1,meio
+2008,Primeira fase,1,Genus,7,0,1,0,0,1,2,4,meio
+2008,Primeira fase,1,Rolim de Moura,8,0,1,0,0,1,0,2,rebaixamento
+2008,Primeira fase,2,Jaruense,1,6,2,2,0,0,3,1,meio
+2008,Primeira fase,2,Ulbra-RO,2,4,2,1,1,0,4,2,meio
+2008,Primeira fase,2,Vilhena,3,4,2,1,1,0,2,0,meio
+2008,Primeira fase,2,Rolim de Moura,4,3,2,1,0,1,2,2,meio
+2008,Primeira fase,2,Pimentense,5,2,2,0,2,0,0,0,meio
+2008,Primeira fase,2,Ariquemes,6,1,2,0,1,1,0,1,meio
+2008,Primeira fase,2,União Cacoalense,7,1,2,0,1,1,0,2,meio
+2008,Primeira fase,2,Genus,8,0,2,0,0,2,3,6,rebaixamento
+2008,Primeira fase,3,Vilhena,1,7,3,2,1,0,9,1,meio
+2008,Primeira fase,3,Jaruense,2,6,3,2,0,1,3,2,meio
+2008,Primeira fase,3,Ulbra-RO,3,5,3,1,2,0,5,3,meio
+2008,Primeira fase,3,União Cacoalense,4,4,3,1,1,1,1,2,meio
+2008,Primeira fase,3,Genus,5,3,3,1,0,2,7,6,meio
+2008,Primeira fase,3,Rolim de Moura,6,3,3,1,0,2,2,6,meio
+2008,Primeira fase,3,Ariquemes,7,2,3,0,2,1,1,2,meio
+2008,Primeira fase,3,Pimentense,8,2,3,0,2,1,1,7,rebaixamento
+2008,Primeira fase,4,Jaruense,1,9,4,3,0,1,4,2,meio
+2008,Primeira fase,4,Vilhena,2,7,4,2,1,1,9,2,meio
+2008,Primeira fase,4,Ulbra-RO,3,6,4,1,3,0,6,4,meio
+2008,Primeira fase,4,União Cacoalense,4,5,4,1,2,1,2,3,meio
+2008,Primeira fase,4,Pimentense,5,5,4,1,2,1,3,7,meio
+2008,Primeira fase,4,Rolim de Moura,6,4,4,1,1,2,4,8,meio
+2008,Primeira fase,4,Genus,7,3,4,1,0,3,7,8,meio
+2008,Primeira fase,4,Ariquemes,8,3,4,0,3,1,3,4,rebaixamento
+2008,Primeira fase,5,Jaruense,1,12,5,4,0,1,6,3,meio
+2008,Primeira fase,5,Vilhena,2,10,5,3,1,1,12,2,meio
+2008,Primeira fase,5,Ulbra-RO,3,9,5,2,3,0,9,4,meio
+2008,Primeira fase,5,União Cacoalense,4,6,5,1,3,1,3,4,meio
+2008,Primeira fase,5,Pimentense,5,5,5,1,2,2,4,9,meio
+2008,Primeira fase,5,Rolim de Moura,6,4,5,1,1,3,4,11,meio
+2008,Primeira fase,5,Ariquemes,7,4,5,0,4,1,4,5,meio
+2008,Primeira fase,5,Genus,8,3,5,1,0,4,7,11,rebaixamento
+2008,Primeira fase,6,Vilhena,1,13,6,4,1,1,15,2,meio
+2008,Primeira fase,6,Jaruense,2,13,6,4,1,1,7,4,meio
+2008,Primeira fase,6,Ulbra-RO,3,10,6,2,4,0,10,5,meio
+2008,Primeira fase,6,Rolim de Moura,4,7,6,2,1,3,5,11,meio
+2008,Primeira fase,6,Ariquemes,5,7,6,1,4,1,5,5,meio
+2008,Primeira fase,6,União Cacoalense,6,6,6,1,3,2,3,7,meio
+2008,Primeira fase,6,Pimentense,7,5,6,1,2,3,4,10,meio
+2008,Primeira fase,6,Genus,8,3,6,1,0,5,7,12,rebaixamento
+2008,Primeira fase,7,Vilhena,1,16,7,5,1,1,16,2,meio
+2008,Primeira fase,7,Jaruense,2,16,7,5,1,1,9,4,meio
+2008,Primeira fase,7,Ulbra-RO,3,13,7,3,4,0,12,5,meio
+2008,Primeira fase,7,Rolim de Moura,4,7,7,2,1,4,5,13,meio
+2008,Primeira fase,7,Ariquemes,5,7,7,1,4,2,5,6,meio
+2008,Primeira fase,7,União Cacoalense,6,7,7,1,4,2,5,9,meio
+2008,Primeira fase,7,Pimentense,7,5,7,1,2,4,4,12,meio
+2008,Primeira fase,7,Genus,8,4,7,1,1,5,9,14,rebaixamento
+2008,Primeira fase,8,Jaruense,1,17,8,5,2,1,9,4,meio
+2008,Primeira fase,8,Vilhena,2,16,8,5,1,2,17,4,meio
+2008,Primeira fase,8,Ulbra-RO,3,16,8,4,4,0,15,7,meio
+2008,Primeira fase,8,Rolim de Moura,4,10,8,3,1,4,7,14,meio
+2008,Primeira fase,8,Ariquemes,5,8,8,1,5,2,5,6,meio
+2008,Primeira fase,8,União Cacoalense,6,8,8,1,5,2,6,10,meio
+2008,Primeira fase,8,Pimentense,7,6,8,1,3,4,5,13,meio
+2008,Primeira fase,8,Genus,8,4,8,1,1,6,11,17,rebaixamento
+2008,Primeira fase,9,Vilhena,1,17,9,5,2,2,17,4,meio
+2008,Primeira fase,9,Jaruense,2,17,9,5,2,2,9,6,meio
+2008,Primeira fase,9,Ulbra-RO,3,17,9,4,5,0,15,7,meio
+2008,Primeira fase,9,Rolim de Moura,4,13,9,4,1,4,9,15,meio
+2008,Primeira fase,9,Ariquemes,5,9,9,1,6,2,5,6,meio
+2008,Primeira fase,9,União Cacoalense,6,8,9,1,5,3,7,12,meio
+2008,Primeira fase,9,Genus,7,7,9,2,1,6,13,17,meio
+2008,Primeira fase,9,Pimentense,8,7,9,1,4,4,5,13,rebaixamento
+2008,Primeira fase,10,Ulbra-RO,1,20,10,5,5,0,20,9,meio
+2008,Primeira fase,10,Vilhena,2,18,10,5,3,2,18,5,meio
+2008,Primeira fase,10,Jaruense,3,18,10,5,3,2,9,6,meio
+2008,Primeira fase,10,Rolim de Moura,4,16,10,5,1,4,13,16,meio
+2008,Primeira fase,10,Ariquemes,5,9,10,1,6,3,7,11,meio
+2008,Primeira fase,10,União Cacoalense,6,9,10,1,6,3,7,12,meio
+2008,Primeira fase,10,Pimentense,7,8,10,1,5,4,6,14,meio
+2008,Primeira fase,10,Genus,8,7,10,2,1,7,14,21,rebaixamento
+2008,Primeira fase,11,Ulbra-RO,1,23,11,6,5,0,22,9,meio
+2008,Primeira fase,11,Vilhena,2,21,11,6,3,2,21,5,meio
+2008,Primeira fase,11,Jaruense,3,18,11,5,3,3,9,9,meio
+2008,Primeira fase,11,Rolim de Moura,4,17,11,5,2,4,14,17,meio
+2008,Primeira fase,11,Genus,5,10,11,3,1,7,20,22,meio
+2008,Primeira fase,11,Ariquemes,6,10,11,1,7,3,8,12,meio
+2008,Primeira fase,11,União Cacoalense,7,9,11,1,6,4,7,14,meio
+2008,Primeira fase,11,Pimentense,8,8,11,1,5,5,7,20,rebaixamento
+2008,Primeira fase,12,Ulbra-RO,1,23,12,6,5,1,22,10,meio
+2008,Primeira fase,12,Vilhena,2,21,12,6,3,3,21,7,meio
+2008,Primeira fase,12,Jaruense,3,21,12,6,3,3,12,10,meio
+2008,Primeira fase,12,Rolim de Moura,4,20,12,6,2,4,15,17,meio
+2008,Primeira fase,12,Genus,5,13,12,4,1,7,22,22,meio
+2008,Primeira fase,12,Ariquemes,6,13,12,2,7,3,10,13,meio
+2008,Primeira fase,12,União Cacoalense,7,9,12,1,6,5,8,16,meio
+2008,Primeira fase,12,Pimentense,8,8,12,1,5,6,8,23,rebaixamento
+2008,Primeira fase,13,Vilhena,1,24,13,7,3,3,23,8,meio
+2008,Primeira fase,13,Ulbra-RO,2,24,13,6,6,1,23,11,meio
+2008,Primeira fase,13,Jaruense,3,22,13,6,4,3,13,11,meio
+2008,Primeira fase,13,Rolim de Moura,4,21,13,6,3,4,16,18,meio
+2008,Primeira fase,13,Genus,5,16,13,5,1,7,25,23,meio
+2008,Primeira fase,13,Ariquemes,6,13,13,2,7,4,11,16,meio
+2008,Primeira fase,13,União Cacoalense,7,9,13,1,6,6,9,18,meio
+2008,Primeira fase,13,Pimentense,8,9,13,1,6,6,9,24,rebaixamento
+2008,Primeira fase,14,Vilhena,1,27,14,8,3,3,25,9,meio
+2008,Primeira fase,14,Jaruense,2,25,14,7,4,3,14,11,meio
+2008,Primeira fase,14,Ulbra-RO,3,24,14,6,6,2,24,13,meio
+2008,Primeira fase,14,Rolim de Moura,4,21,14,6,3,5,16,19,meio
+2008,Primeira fase,14,Genus,5,19,14,6,1,7,28,25,meio
+2008,Primeira fase,14,Ariquemes,6,13,14,2,7,5,12,18,meio
+2008,Primeira fase,14,Pimentense,7,12,14,2,6,6,11,25,meio
+2008,Primeira fase,14,União Cacoalense,8,9,14,1,6,7,11,21,rebaixamento
+2009,Primeira fase,1,Espigão,1,3,1,1,0,0,8,1,meio
+2009,Primeira fase,1,Ariquemes,2,3,1,1,0,0,4,2,meio
+2009,Primeira fase,1,Genus,3,3,1,1,0,0,3,1,meio
+2009,Primeira fase,1,Vilhena,4,3,1,1,0,0,2,1,meio
+2009,Primeira fase,1,Rolim de Moura,5,0,1,0,0,1,1,2,meio
+2009,Primeira fase,1,Jaruense,6,0,1,0,0,1,2,4,meio
+2009,Primeira fase,1,Shallon,7,0,1,0,0,1,1,3,meio
+2009,Primeira fase,1,Pimentense,8,0,1,0,0,1,1,8,rebaixamento
+2009,Primeira fase,2,Ariquemes,1,6,2,2,0,0,6,3,meio
+2009,Primeira fase,2,Espigão,2,4,2,1,1,0,10,3,meio
+2009,Primeira fase,2,Genus,3,4,2,1,1,0,4,2,meio
+2009,Primeira fase,2,Vilhena,4,4,2,1,1,0,3,2,meio
+2009,Primeira fase,2,Rolim de Moura,5,1,2,0,1,1,3,4,meio
+2009,Primeira fase,2,Jaruense,6,1,2,0,1,1,3,5,meio
+2009,Primeira fase,2,Shallon,7,1,2,0,1,1,2,4,meio
+2009,Primeira fase,2,Pimentense,8,0,2,0,0,2,2,10,rebaixamento
+2009,Primeira fase,3,Ariquemes,1,9,3,3,0,0,8,3,meio
+2009,Primeira fase,3,Vilhena,2,7,3,2,1,0,16,2,meio
+2009,Primeira fase,3,Genus,3,5,3,1,2,0,6,4,meio
+2009,Primeira fase,3,Espigão,4,4,3,1,1,1,10,4,meio
+2009,Primeira fase,3,Jaruense,5,4,3,1,1,1,4,5,meio
+2009,Primeira fase,3,Rolim de Moura,6,2,3,0,2,1,5,6,meio
+2009,Primeira fase,3,Shallon,7,1,3,0,1,2,2,6,meio
+2009,Primeira fase,3,Pimentense,8,0,3,0,0,3,2,23,rebaixamento
+2009,Primeira fase,4,Vilhena,1,10,4,3,1,0,18,3,meio
+2009,Primeira fase,4,Ariquemes,2,9,4,3,0,1,11,7,meio
+2009,Primeira fase,4,Genus,3,8,4,2,2,0,12,4,meio
+2009,Primeira fase,4,Espigão,4,5,4,1,2,1,13,7,meio
+2009,Primeira fase,4,Rolim de Moura,5,5,4,1,2,1,9,9,meio
+2009,Primeira fase,4,Jaruense,6,4,4,1,1,2,5,7,meio
+2009,Primeira fase,4,Shallon,7,2,4,0,2,2,5,9,meio
+2009,Primeira fase,4,Pimentense,8,0,4,0,0,4,2,29,rebaixamento
+2009,Primeira fase,5,Vilhena,1,13,5,4,1,0,20,4,meio
+2009,Primeira fase,5,Ariquemes,2,9,5,3,0,2,14,12,meio
+2009,Primeira fase,5,Espigão,3,8,5,2,2,1,18,10,meio
+2009,Primeira fase,5,Genus,4,8,5,2,2,1,13,6,meio
+2009,Primeira fase,5,Jaruense,5,7,5,2,1,2,6,7,meio
+2009,Primeira fase,5,Shallon,6,5,5,1,2,2,9,10,meio
+2009,Primeira fase,5,Rolim de Moura,7,5,5,1,2,2,10,13,meio
+2009,Primeira fase,5,Pimentense,8,0,5,0,0,5,2,30,rebaixamento
+2009,Primeira fase,6,Vilhena,1,16,6,5,1,0,21,4,meio
+2009,Primeira fase,6,Genus,2,11,6,3,2,1,16,8,meio
+2009,Primeira fase,6,Ariquemes,3,9,6,3,0,3,16,15,meio
+2009,Primeira fase,6,Espigão,4,8,6,2,2,2,18,11,meio
+2009,Primeira fase,6,Rolim de Moura,5,8,6,2,2,2,13,14,meio
+2009,Primeira fase,6,Jaruense,6,8,6,2,2,2,8,9,meio
+2009,Primeira fase,6,Shallon,7,6,6,1,3,2,11,12,meio
+2009,Primeira fase,6,Pimentense,8,0,6,0,0,6,3,33,rebaixamento
+2009,Primeira fase,7,Vilhena,1,19,7,6,1,0,24,5,meio
+2009,Primeira fase,7,Espigão,2,11,7,3,2,2,22,13,meio
+2009,Primeira fase,7,Genus,3,11,7,3,2,2,18,12,meio
+2009,Primeira fase,7,Rolim de Moura,4,11,7,3,2,2,16,15,meio
+2009,Primeira fase,7,Ariquemes,5,9,7,3,0,4,17,18,meio
+2009,Primeira fase,7,Shallon,6,9,7,2,3,2,21,12,meio
+2009,Primeira fase,7,Jaruense,7,8,7,2,2,3,9,12,meio
+2009,Primeira fase,7,Pimentense,8,0,7,0,0,7,3,43,rebaixamento
+2009,Primeira fase,8,Vilhena,1,22,8,7,1,0,26,6,meio
+2009,Primeira fase,8,Genus,2,14,8,4,2,2,20,13,meio
+2009,Primeira fase,8,Ariquemes,3,12,8,4,0,4,19,19,meio
+2009,Primeira fase,8,Espigão,4,11,8,3,2,3,23,15,meio
+2009,Primeira fase,8,Rolim de Moura,5,11,8,3,2,3,17,17,meio
+2009,Primeira fase,8,Shallon,6,9,8,2,3,3,22,14,meio
+2009,Primeira fase,8,Jaruense,7,8,8,2,2,4,10,14,meio
+2009,Primeira fase,8,Pimentense,8,3,8,1,0,7,5,44,rebaixamento
+2009,Primeira fase,9,Vilhena,1,25,9,8,1,0,27,6,meio
+2009,Primeira fase,9,Ariquemes,2,15,9,5,0,4,25,20,meio
+2009,Primeira fase,9,Espigão,3,14,9,4,2,3,24,15,meio
+2009,Primeira fase,9,Genus,4,14,9,4,2,3,21,15,meio
+2009,Primeira fase,9,Rolim de Moura,5,11,9,3,2,4,17,18,meio
+2009,Primeira fase,9,Jaruense,6,11,9,3,2,4,12,15,meio
+2009,Primeira fase,9,Shallon,7,9,9,2,3,4,22,15,meio
+2009,Primeira fase,9,Pimentense,8,3,9,1,0,8,6,50,rebaixamento
+2009,Primeira fase,10,Vilhena,1,28,10,9,1,0,31,6,meio
+2009,Primeira fase,10,Ariquemes,2,18,10,6,0,4,28,21,meio
+2009,Primeira fase,10,Genus,3,15,10,4,3,3,22,16,meio
+2009,Primeira fase,10,Espigão,4,14,10,4,2,4,25,17,meio
+2009,Primeira fase,10,Jaruense,5,14,10,4,2,4,14,16,meio
+2009,Primeira fase,10,Rolim de Moura,6,12,10,3,3,4,18,19,meio
+2009,Primeira fase,10,Shallon,7,9,10,2,3,5,23,18,meio
+2009,Primeira fase,10,Pimentense,8,3,10,1,0,9,6,54,rebaixamento
+2009,Primeira fase,11,Vilhena,1,31,11,10,1,0,32,6,meio
+2009,Primeira fase,11,Ariquemes,2,21,11,7,0,4,31,23,meio
+2009,Primeira fase,11,Genus,3,18,11,5,3,3,32,17,meio
+2009,Primeira fase,11,Espigão,4,17,11,5,2,4,28,18,meio
+2009,Primeira fase,11,Jaruense,5,14,11,4,2,5,14,17,meio
+2009,Primeira fase,11,Rolim de Moura,6,12,11,3,3,5,20,22,meio
+2009,Primeira fase,11,Shallon,7,9,11,2,3,6,24,21,meio
+2009,Primeira fase,11,Pimentense,8,3,11,1,0,10,7,64,rebaixamento
+2009,Primeira fase,12,Vilhena,1,32,12,10,2,0,33,7,meio
+2009,Primeira fase,12,Ariquemes,2,21,12,7,0,5,32,25,meio
+2009,Primeira fase,12,Espigão,3,20,12,6,2,4,30,19,meio
+2009,Primeira fase,12,Genus,4,19,12,5,4,3,33,18,meio
+2009,Primeira fase,12,Jaruense,5,17,12,5,2,5,18,19,meio
+2009,Primeira fase,12,Rolim de Moura,6,15,12,4,3,5,25,23,meio
+2009,Primeira fase,12,Shallon,7,9,12,2,3,7,25,26,meio
+2009,Primeira fase,12,Pimentense,8,3,12,1,0,11,9,68,rebaixamento
+2009,Primeira fase,13,Vilhena,1,35,13,11,2,0,35,7,meio
+2009,Primeira fase,13,Genus,2,22,13,6,4,3,36,20,meio
+2009,Primeira fase,13,Ariquemes,3,21,13,7,0,6,34,28,meio
+2009,Primeira fase,13,Espigão,4,20,13,6,2,5,30,21,meio
+2009,Primeira fase,13,Jaruense,5,20,13,6,2,5,21,20,meio
+2009,Primeira fase,13,Rolim de Moura,6,18,13,5,3,5,32,23,meio
+2009,Primeira fase,13,Shallon,7,9,13,2,3,8,26,29,meio
+2009,Primeira fase,13,Pimentense,8,3,13,1,0,12,9,75,rebaixamento
+2009,Primeira fase,14,Vilhena,1,35,14,11,2,1,36,11,meio
+2009,Primeira fase,14,Genus,2,25,14,7,4,3,37,20,meio
+2009,Primeira fase,14,Ariquemes,3,24,14,8,0,6,38,29,meio
+2009,Primeira fase,14,Rolim de Moura,4,21,14,6,3,5,36,24,meio
+2009,Primeira fase,14,Espigão,5,20,14,6,2,6,30,22,meio
+2009,Primeira fase,14,Jaruense,6,20,14,6,2,6,22,24,meio
+2009,Primeira fase,14,Shallon,7,10,14,2,4,8,28,31,meio
+2009,Primeira fase,14,Pimentense,8,4,14,1,1,12,11,77,rebaixamento
+2011,Primeira fase,1,Vilhena,1,3,1,1,0,0,2,0,meio
+2011,Primeira fase,1,Moto Clube-RO,2,3,1,1,0,0,2,1,meio
+2011,Primeira fase,1,Rolim de Moura,3,3,1,1,0,0,1,0,meio
+2011,Primeira fase,1,Genus,4,0,1,0,0,1,1,2,meio
+2011,Primeira fase,1,Espigão,5,0,1,0,0,1,0,1,meio
+2011,Primeira fase,1,Ariquemes,6,0,1,0,0,1,0,2,meio
+2011,Primeira fase,2,Moto Clube-RO,1,6,2,2,0,0,4,1,meio
+2011,Primeira fase,2,Vilhena,2,3,2,1,0,1,2,1,meio
+2011,Primeira fase,2,Espigão,3,3,2,1,0,1,1,1,meio
+2011,Primeira fase,2,Ariquemes,4,3,2,1,0,1,1,2,meio
+2011,Primeira fase,2,Rolim de Moura,5,3,2,1,0,1,1,2,meio
+2011,Primeira fase,2,Genus,6,0,2,0,0,2,1,3,meio
+2011,Primeira fase,3,Ariquemes,1,6,3,2,0,1,7,3,meio
+2011,Primeira fase,3,Espigão,2,6,3,2,0,1,4,1,meio
+2011,Primeira fase,3,Moto Clube-RO,3,6,3,2,0,1,5,7,meio
+2011,Primeira fase,3,Vilhena,4,4,3,1,1,1,4,3,meio
+2011,Primeira fase,3,Rolim de Moura,5,4,3,1,1,1,3,4,meio
+2011,Primeira fase,3,Genus,6,0,3,0,0,3,1,6,meio
+2011,Primeira fase,4,Ariquemes,1,9,4,3,0,1,8,3,meio
+2011,Primeira fase,4,Espigão,2,9,4,3,0,1,6,2,meio
+2011,Primeira fase,4,Vilhena,3,7,4,2,1,1,7,5,meio
+2011,Primeira fase,4,Moto Clube-RO,4,6,4,2,0,2,6,9,meio
+2011,Primeira fase,4,Rolim de Moura,5,4,4,1,1,2,3,5,meio
+2011,Primeira fase,4,Genus,6,0,4,0,0,4,3,9,meio
+2011,Primeira fase,5,Vilhena,1,10,5,3,1,1,11,5,meio
+2011,Primeira fase,5,Ariquemes,2,10,5,3,1,1,9,4,meio
+2011,Primeira fase,5,Espigão,3,10,5,3,1,1,7,3,meio
+2011,Primeira fase,5,Moto Clube-RO,4,6,5,2,0,3,6,13,meio
+2011,Primeira fase,5,Rolim de Moura,5,4,5,1,1,3,5,9,meio
+2011,Primeira fase,5,Genus,6,3,5,1,0,4,7,11,meio
+2011,Primeira fase,6,Vilhena,1,13,6,4,1,1,13,5,meio
+2011,Primeira fase,6,Espigão,2,13,6,4,1,1,8,3,meio
+2011,Primeira fase,6,Ariquemes,3,10,6,3,1,2,9,6,meio
+2011,Primeira fase,6,Genus,4,6,6,2,0,4,10,12,meio
+2011,Primeira fase,6,Moto Clube-RO,5,6,6,2,0,4,7,16,meio
+2011,Primeira fase,6,Rolim de Moura,6,4,6,1,1,4,5,10,meio
+2011,Primeira fase,7,Vilhena,1,14,7,4,2,1,14,6,meio
+2011,Primeira fase,7,Espigão,2,14,7,4,2,1,9,4,meio
+2011,Primeira fase,7,Ariquemes,3,11,7,3,2,2,9,6,meio
+2011,Primeira fase,7,Genus,4,7,7,2,1,4,10,12,meio
+2011,Primeira fase,7,Rolim de Moura,5,7,7,2,1,4,6,10,meio
+2011,Primeira fase,7,Moto Clube-RO,6,6,7,2,0,5,7,17,meio
+2011,Primeira fase,8,Vilhena,1,15,8,4,3,1,14,6,meio
+2011,Primeira fase,8,Ariquemes,2,14,8,4,2,2,11,7,meio
+2011,Primeira fase,8,Espigão,3,14,8,4,2,2,10,6,meio
+2011,Primeira fase,8,Genus,4,10,8,3,1,4,12,13,meio
+2011,Primeira fase,8,Rolim de Moura,5,8,8,2,2,4,6,10,meio
+2011,Primeira fase,8,Moto Clube-RO,6,6,8,2,0,6,8,19,meio
+2011,Primeira fase,9,Espigão,1,17,9,5,2,2,13,6,meio
+2011,Primeira fase,9,Ariquemes,2,17,9,5,2,2,13,7,meio
+2011,Primeira fase,9,Vilhena,3,16,9,4,4,1,14,6,meio
+2011,Primeira fase,9,Genus,4,11,9,3,2,4,12,13,meio
+2011,Primeira fase,9,Rolim de Moura,5,8,9,2,2,5,6,12,meio
+2011,Primeira fase,9,Moto Clube-RO,6,6,9,2,0,7,8,22,meio
+2011,Primeira fase,10,Ariquemes,1,20,10,6,2,2,17,10,meio
+2011,Primeira fase,10,Vilhena,2,19,10,5,4,1,17,7,meio
+2011,Primeira fase,10,Espigão,3,17,10,5,2,3,16,10,meio
+2011,Primeira fase,10,Genus,4,12,10,3,3,4,13,14,meio
+2011,Primeira fase,10,Rolim de Moura,5,9,10,2,3,5,7,13,meio
+2011,Primeira fase,10,Moto Clube-RO,6,6,10,2,0,8,9,25,meio
+2013,Primeira fase,1,Genus,1,3,1,1,0,0,3,2,meio
+2013,Primeira fase,1,Rolim de Moura,2,3,1,1,0,0,3,2,meio
+2013,Primeira fase,1,Espigão,3,3,1,1,0,0,2,1,meio
+2013,Primeira fase,1,Vilhena,4,0,0,0,0,0,0,0,meio
+2013,Primeira fase,1,Ji-Paraná,5,0,1,0,0,1,2,3,meio
+2013,Primeira fase,1,Pimentense,6,0,1,0,0,1,2,3,meio
+2013,Primeira fase,1,Ariquemes,7,0,1,0,0,1,1,2,rebaixamento
+2013,Primeira fase,2,Rolim de Moura,1,6,2,2,0,0,4,2,meio
+2013,Primeira fase,2,Genus,2,4,2,1,1,0,5,4,meio
+2013,Primeira fase,2,Pimentense,3,3,2,1,0,1,5,5,meio
+2013,Primeira fase,2,Espigão,4,3,2,1,0,1,4,4,meio
+2013,Primeira fase,2,Ariquemes,5,1,2,0,1,1,3,4,meio
+2013,Primeira fase,2,Ji-Paraná,6,0,1,0,0,1,2,3,meio
+2013,Primeira fase,2,Vilhena,7,0,1,0,0,1,0,1,rebaixamento
+2013,Primeira fase,3,Genus,1,7,3,2,1,0,7,4,meio
+2013,Primeira fase,3,Pimentense,2,6,3,2,0,1,6,5,meio
+2013,Primeira fase,3,Rolim de Moura,3,6,3,2,0,1,4,4,meio
+2013,Primeira fase,3,Ariquemes,4,4,3,1,1,1,5,5,meio
+2013,Primeira fase,3,Espigão,5,3,2,1,0,1,4,4,meio
+2013,Primeira fase,3,Ji-Paraná,6,0,2,0,0,2,3,5,meio
+2013,Primeira fase,3,Vilhena,7,0,2,0,0,2,0,2,rebaixamento
+2013,Primeira fase,4,Genus,1,7,3,2,1,0,7,4,meio
+2013,Primeira fase,4,Pimentense,2,7,4,2,1,1,7,6,meio
+2013,Primeira fase,4,Espigão,3,6,3,2,0,1,5,4,meio
+2013,Primeira fase,4,Rolim de Moura,4,6,4,2,0,2,4,5,meio
+2013,Primeira fase,4,Ariquemes,5,5,4,1,2,1,5,5,meio
+2013,Primeira fase,4,Ji-Paraná,6,1,3,0,1,2,4,6,meio
+2013,Primeira fase,4,Vilhena,7,1,3,0,1,2,0,2,rebaixamento
+2013,Primeira fase,5,Genus,1,8,4,2,2,0,8,5,meio
+2013,Primeira fase,5,Pimentense,2,8,5,2,2,1,9,8,meio
+2013,Primeira fase,5,Espigão,3,7,4,2,1,1,6,5,meio
+2013,Primeira fase,5,Rolim de Moura,4,6,4,2,0,2,4,5,meio
+2013,Primeira fase,5,Ariquemes,5,6,5,1,3,1,7,7,meio
+2013,Primeira fase,5,Vilhena,6,4,4,1,1,2,2,3,meio
+2013,Primeira fase,5,Ji-Paraná,7,1,4,0,1,3,5,8,rebaixamento
+2013,Primeira fase,6,Pimentense,1,11,6,3,2,1,14,9,meio
+2013,Primeira fase,6,Genus,2,11,5,3,2,0,11,7,meio
+2013,Primeira fase,6,Espigão,3,7,5,2,1,2,7,7,meio
+2013,Primeira fase,6,Rolim de Moura,4,6,5,2,0,3,5,10,meio
+2013,Primeira fase,6,Ariquemes,5,6,5,1,3,1,7,7,meio
+2013,Primeira fase,6,Ji-Paraná,6,4,5,1,1,3,7,9,meio
+2013,Primeira fase,6,Vilhena,7,4,5,1,1,3,4,6,rebaixamento
+2013,Primeira fase,7,Genus,1,14,6,4,2,0,13,7,meio
+2013,Primeira fase,7,Pimentense,2,11,6,3,2,1,14,9,meio
+2013,Primeira fase,7,Espigão,3,10,6,3,1,2,8,7,meio
+2013,Primeira fase,7,Ariquemes,4,9,6,2,3,1,9,8,meio
+2013,Primeira fase,7,Rolim de Moura,5,6,6,2,0,4,6,12,meio
+2013,Primeira fase,7,Vilhena,6,4,6,1,1,4,4,7,meio
+2013,Primeira fase,7,Ji-Paraná,7,4,6,1,1,4,7,11,rebaixamento
+2013,Primeira fase,8,Pimentense,1,14,7,4,2,1,16,10,meio
+2013,Primeira fase,8,Genus,2,14,7,4,2,1,14,9,meio
+2013,Primeira fase,8,Espigão,3,11,7,3,2,2,9,8,meio
+2013,Primeira fase,8,Ariquemes,4,10,7,2,4,1,10,9,meio
+2013,Primeira fase,8,Rolim de Moura,5,9,7,3,0,4,8,13,meio
+2013,Primeira fase,8,Vilhena,6,4,6,1,1,4,4,7,meio
+2013,Primeira fase,8,Ji-Paraná,7,4,7,1,1,5,8,13,rebaixamento
+2013,Primeira fase,9,Pimentense,1,17,8,5,2,1,20,12,meio
+2013,Primeira fase,9,Genus,2,15,8,4,3,1,16,11,meio
+2013,Primeira fase,9,Espigão,3,11,8,3,2,3,11,12,meio
+2013,Primeira fase,9,Ariquemes,4,11,8,2,5,1,12,11,meio
+2013,Primeira fase,9,Rolim de Moura,5,9,8,3,0,5,9,16,meio
+2013,Primeira fase,9,Vilhena,6,7,7,2,1,4,7,8,meio
+2013,Primeira fase,9,Ji-Paraná,7,4,7,1,1,5,8,13,rebaixamento
+2013,Primeira fase,10,Genus,1,18,9,5,3,1,20,12,meio
+2013,Primeira fase,10,Pimentense,2,17,9,5,2,2,22,15,meio
+2013,Primeira fase,10,Ariquemes,3,12,9,2,6,1,13,12,meio
+2013,Primeira fase,10,Espigão,4,11,8,3,2,3,11,12,meio
+2013,Primeira fase,10,Vilhena,5,10,8,3,1,4,10,10,meio
+2013,Primeira fase,10,Rolim de Moura,6,9,9,3,0,6,10,20,meio
+2013,Primeira fase,10,Ji-Paraná,7,5,8,1,2,5,9,14,rebaixamento
+2013,Primeira fase,11,Pimentense,1,20,10,6,2,2,23,15,meio
+2013,Primeira fase,11,Genus,2,18,9,5,3,1,20,12,meio
+2013,Primeira fase,11,Ariquemes,3,15,10,3,6,1,14,12,meio
+2013,Primeira fase,11,Rolim de Moura,4,12,10,4,0,6,12,21,meio
+2013,Primeira fase,11,Espigão,5,11,9,3,2,4,12,14,meio
+2013,Primeira fase,11,Vilhena,6,10,9,3,1,5,10,11,meio
+2013,Primeira fase,11,Ji-Paraná,7,5,9,1,2,6,9,15,rebaixamento
+2013,Primeira fase,12,Pimentense,1,21,11,6,3,2,23,15,meio
+2013,Primeira fase,12,Genus,2,19,10,5,4,1,22,14,meio
+2013,Primeira fase,12,Ariquemes,3,16,11,3,7,1,14,12,meio
+2013,Primeira fase,12,Rolim de Moura,4,12,10,4,0,6,12,21,meio
+2013,Primeira fase,12,Espigão,5,12,10,3,3,4,14,16,meio
+2013,Primeira fase,12,Vilhena,6,11,10,3,2,5,11,12,meio
+2013,Primeira fase,12,Ji-Paraná,7,6,10,1,3,6,10,16,rebaixamento
+2013,Primeira fase,13,Pimentense,1,21,12,6,3,3,24,17,meio
+2013,Primeira fase,13,Genus,2,19,11,5,4,2,22,15,meio
+2013,Primeira fase,13,Ariquemes,3,16,11,3,7,1,14,12,meio
+2013,Primeira fase,13,Rolim de Moura,4,15,11,5,0,6,14,22,meio
+2013,Primeira fase,13,Espigão,5,15,11,4,3,4,15,16,meio
+2013,Primeira fase,13,Vilhena,6,14,11,4,2,5,12,12,meio
+2013,Primeira fase,13,Ji-Paraná,7,6,11,1,3,7,10,17,rebaixamento
+2013,Primeira fase,14,Pimentense,1,21,12,6,3,3,24,17,meio
+2013,Primeira fase,14,Genus,2,20,12,5,5,2,24,17,meio
+2013,Primeira fase,14,Ariquemes,3,19,12,4,7,1,15,12,meio
+2013,Primeira fase,14,Vilhena,4,17,12,5,2,5,15,13,meio
+2013,Primeira fase,14,Rolim de Moura,5,15,12,5,0,7,14,23,meio
+2013,Primeira fase,14,Espigão,6,15,12,4,3,5,16,19,meio
+2013,Primeira fase,14,Ji-Paraná,7,7,12,1,4,7,12,19,rebaixamento
+2014,Primeira fase,1,Vilhena,1,3,1,1,0,0,3,0,meio
+2014,Primeira fase,1,Ji-Paraná,2,3,1,1,0,0,2,0,meio
+2014,Primeira fase,1,União Cacoalense,3,3,1,1,0,0,2,1,meio
+2014,Primeira fase,1,Ariquemes,4,0,0,0,0,0,0,0,meio
+2014,Primeira fase,1,Pimentense,5,0,1,0,0,1,1,2,meio
+2014,Primeira fase,1,Genus,6,0,1,0,0,1,0,2,meio
+2014,Primeira fase,1,Rolim de Moura,7,0,1,0,0,1,0,3,meio
+2014,Primeira fase,2,Vilhena,1,6,2,2,0,0,5,0,meio
+2014,Primeira fase,2,Ariquemes,2,3,1,1,0,0,3,1,meio
+2014,Primeira fase,2,Ji-Paraná,3,3,2,1,0,1,2,2,meio
+2014,Primeira fase,2,União Cacoalense,4,3,2,1,0,1,3,4,meio
+2014,Primeira fase,2,Genus,5,3,2,1,0,1,2,3,meio
+2014,Primeira fase,2,Pimentense,6,0,1,0,0,1,1,2,meio
+2014,Primeira fase,2,Rolim de Moura,7,0,2,0,0,2,1,5,meio
+2014,Primeira fase,3,Vilhena,1,7,3,2,1,0,6,1,meio
+2014,Primeira fase,3,Ariquemes,2,6,2,2,0,0,4,1,meio
+2014,Primeira fase,3,União Cacoalense,3,4,3,1,1,1,6,7,meio
+2014,Primeira fase,3,Ji-Paraná,4,3,2,1,0,1,2,2,meio
+2014,Primeira fase,3,Genus,5,3,3,1,0,2,2,4,meio
+2014,Primeira fase,3,Pimentense,6,1,2,0,1,1,2,3,meio
+2014,Primeira fase,3,Rolim de Moura,7,1,3,0,1,2,4,8,meio
+2014,Primeira fase,4,Ariquemes,1,9,3,3,0,0,5,1,meio
+2014,Primeira fase,4,Vilhena,2,7,4,2,1,1,6,2,meio
+2014,Primeira fase,4,Genus,3,6,4,2,0,2,4,5,meio
+2014,Primeira fase,4,Pimentense,4,4,3,1,1,1,4,3,meio
+2014,Primeira fase,4,União Cacoalense,5,4,4,1,1,2,7,9,meio
+2014,Primeira fase,4,Ji-Paraná,6,3,3,1,0,2,2,4,meio
+2014,Primeira fase,4,Rolim de Moura,7,1,3,0,1,2,4,8,meio
+2014,Primeira fase,5,Ariquemes,1,10,4,3,1,0,6,2,meio
+2014,Primeira fase,5,Pimentense,2,7,4,2,1,1,8,3,meio
+2014,Primeira fase,5,Vilhena,3,7,4,2,1,1,6,2,meio
+2014,Primeira fase,5,União Cacoalense,4,7,5,2,1,2,12,10,meio
+2014,Primeira fase,5,Genus,5,6,5,2,0,3,4,9,meio
+2014,Primeira fase,5,Ji-Paraná,6,3,4,1,0,3,3,9,meio
+2014,Primeira fase,5,Rolim de Moura,7,2,4,0,2,2,5,9,meio
+2014,Primeira fase,6,Ariquemes,1,13,5,4,1,0,7,2,meio
+2014,Primeira fase,6,Vilhena,2,10,5,3,1,1,9,3,meio
+2014,Primeira fase,6,Pimentense,3,7,5,2,1,2,8,4,meio
+2014,Primeira fase,6,União Cacoalense,4,7,6,2,1,3,13,13,meio
+2014,Primeira fase,6,Genus,5,6,5,2,0,3,4,9,meio
+2014,Primeira fase,6,Rolim de Moura,6,5,5,1,2,2,6,9,meio
+2014,Primeira fase,6,Ji-Paraná,7,3,5,1,0,4,3,10,meio
+2014,Primeira fase,7,Ariquemes,1,16,6,5,1,0,10,2,meio
+2014,Primeira fase,7,Vilhena,2,13,6,4,1,1,10,3,meio
+2014,Primeira fase,7,Pimentense,3,10,6,3,1,2,13,7,meio
+2014,Primeira fase,7,União Cacoalense,4,7,6,2,1,3,13,13,meio
+2014,Primeira fase,7,Genus,5,6,6,2,0,4,4,10,meio
+2014,Primeira fase,7,Rolim de Moura,6,5,6,1,2,3,9,14,meio
+2014,Primeira fase,7,Ji-Paraná,7,3,6,1,0,5,3,13,meio
+2014,Primeira fase,8,Ariquemes,1,16,6,5,1,0,10,2,meio
+2014,Primeira fase,8,Pimentense,2,13,7,4,1,2,16,9,meio
+2014,Primeira fase,8,Vilhena,3,13,7,4,1,2,10,4,meio
+2014,Primeira fase,8,Genus,4,9,7,3,0,4,7,11,meio
+2014,Primeira fase,8,Rolim de Moura,5,8,7,2,2,3,10,14,meio
+2014,Primeira fase,8,União Cacoalense,6,7,7,2,1,4,15,16,meio
+2014,Primeira fase,8,Ji-Paraná,7,3,7,1,0,6,4,16,meio
+2014,Primeira fase,9,Vilhena,1,16,8,5,1,2,14,6,meio
+2014,Primeira fase,9,Ariquemes,2,16,7,5,1,1,10,4,meio
+2014,Primeira fase,9,Pimentense,3,13,7,4,1,2,16,9,meio
+2014,Primeira fase,9,Genus,4,12,8,4,0,4,9,12,meio
+2014,Primeira fase,9,União Cacoalense,5,10,8,3,1,4,17,16,meio
+2014,Primeira fase,9,Rolim de Moura,6,8,8,2,2,4,11,16,meio
+2014,Primeira fase,9,Ji-Paraná,7,3,8,1,0,7,6,20,meio
+2014,Primeira fase,10,Vilhena,1,19,9,6,1,2,16,6,meio
+2014,Primeira fase,10,Ariquemes,2,19,8,6,1,1,13,5,meio
+2014,Primeira fase,10,Pimentense,3,13,8,4,1,3,16,11,meio
+2014,Primeira fase,10,Genus,4,12,9,4,0,5,10,15,meio
+2014,Primeira fase,10,Rolim de Moura,5,11,9,3,2,4,14,16,meio
+2014,Primeira fase,10,União Cacoalense,6,10,9,3,1,5,17,19,meio
+2014,Primeira fase,10,Ji-Paraná,7,3,8,1,0,7,6,20,meio
+2014,Primeira fase,11,Vilhena,1,20,10,6,2,2,16,6,meio
+2014,Primeira fase,11,Ariquemes,2,20,9,6,2,1,13,5,meio
+2014,Primeira fase,11,Pimentense,3,16,9,5,1,3,18,12,meio
+2014,Primeira fase,11,Genus,4,13,10,4,1,5,12,17,meio
+2014,Primeira fase,11,União Cacoalense,5,11,10,3,2,5,19,21,meio
+2014,Primeira fase,11,Rolim de Moura,6,11,9,3,2,4,14,16,meio
+2014,Primeira fase,11,Ji-Paraná,7,3,9,1,0,8,7,22,meio
+2014,Primeira fase,12,Ariquemes,1,23,10,7,2,1,16,6,meio
+2014,Primeira fase,12,Vilhena,2,20,10,6,2,2,16,6,meio
+2014,Primeira fase,12,Pimentense,3,17,10,5,2,3,19,13,meio
+2014,Primeira fase,12,União Cacoalense,4,14,11,4,2,5,21,22,meio
+2014,Primeira fase,12,Genus,5,14,11,4,2,5,13,18,meio
+2014,Primeira fase,12,Rolim de Moura,6,11,10,3,2,5,15,19,meio
+2014,Primeira fase,12,Ji-Paraná,7,3,10,1,0,9,8,24,meio
+2014,Primeira fase,13,Vilhena,1,23,11,7,2,2,19,6,meio
+2014,Primeira fase,13,Ariquemes,2,23,11,7,2,2,16,8,meio
+2014,Primeira fase,13,Pimentense,3,20,11,6,2,3,21,13,meio
+2014,Primeira fase,13,União Cacoalense,4,14,12,4,2,6,21,25,meio
+2014,Primeira fase,13,Genus,5,14,11,4,2,5,13,18,meio
+2014,Primeira fase,13,Rolim de Moura,6,12,11,3,3,5,16,20,meio
+2014,Primeira fase,13,Ji-Paraná,7,4,11,1,1,9,9,25,meio
+2014,Primeira fase,14,Vilhena,1,26,12,8,2,2,21,7,meio
+2014,Primeira fase,14,Ariquemes,2,26,12,8,2,2,20,8,meio
+2014,Primeira fase,14,Pimentense,3,20,12,6,2,4,22,15,meio
+2014,Primeira fase,14,Rolim de Moura,4,15,12,4,3,5,18,21,meio
+2014,Primeira fase,14,União Cacoalense,5,14,12,4,2,6,21,25,meio
+2014,Primeira fase,14,Genus,6,14,12,4,2,6,14,20,meio
+2014,Primeira fase,14,Ji-Paraná,7,4,12,1,1,10,9,29,meio
+2015,1º Turno,1,Ji-Paraná,1,3,1,1,0,0,3,0,meio
+2015,1º Turno,1,Genus,2,1,1,0,1,0,0,0,meio
+2015,1º Turno,1,Guajará,3,1,1,0,1,0,0,0,meio
+2015,1º Turno,1,Vilhena,4,0,0,0,0,0,0,0,meio
+2015,1º Turno,1,Ariquemes,5,0,1,0,0,1,0,3,meio
+2015,1º Turno,2,Ji-Paraná,1,3,1,1,0,0,3,0,meio
+2015,1º Turno,2,Vilhena,2,3,1,1,0,0,1,0,meio
+2015,1º Turno,2,Ariquemes,3,3,2,1,0,1,2,3,meio
+2015,1º Turno,2,Genus,4,1,2,0,1,1,0,1,meio
+2015,1º Turno,2,Guajará,5,1,2,0,1,1,0,2,meio
+2015,1º Turno,3,Ji-Paraná,1,6,2,2,0,0,4,0,meio
+2015,1º Turno,3,Vilhena,2,4,2,1,1,0,2,1,meio
+2015,1º Turno,3,Ariquemes,3,4,3,1,1,1,3,4,meio
+2015,1º Turno,3,Genus,4,1,2,0,1,1,0,1,meio
+2015,1º Turno,3,Guajará,5,1,3,0,1,2,0,3,meio
+2015,1º Turno,4,Ji-Paraná,1,7,3,2,1,0,5,1,meio
+2015,1º Turno,4,Vilhena,2,5,3,1,2,0,3,2,meio
+2015,1º Turno,4,Ariquemes,3,5,4,1,2,1,4,5,meio
+2015,1º Turno,4,Genus,4,2,3,0,2,1,1,2,meio
+2015,1º Turno,4,Guajará,5,1,3,0,1,2,0,3,meio
+2015,1º Turno,5,Vilhena,1,8,4,2,2,0,7,2,meio
+2015,1º Turno,5,Ji-Paraná,2,8,4,2,2,0,6,2,meio
+2015,1º Turno,5,Ariquemes,3,5,4,1,2,1,4,5,meio
+2015,1º Turno,5,Genus,4,3,4,0,3,1,2,3,meio
+2015,1º Turno,5,Guajará,5,1,4,0,1,3,0,7,meio
+2015,2º Turno,1,Ariquemes,1,3,1,1,0,0,4,0,meio
+2015,2º Turno,1,Genus,2,3,1,1,0,0,4,0,meio
+2015,2º Turno,1,Vilhena,3,0,0,0,0,0,0,0,meio
+2015,2º Turno,1,Guajará,4,0,1,0,0,1,0,4,meio
+2015,2º Turno,1,Ji-Paraná,5,0,1,0,0,1,0,4,meio
+2015,2º Turno,2,Ariquemes,1,4,2,1,1,0,4,0,meio
+2015,2º Turno,2,Genus,2,3,2,1,0,1,4,1,meio
+2015,2º Turno,2,Vilhena,3,3,1,1,0,0,1,0,meio
+2015,2º Turno,2,Guajará,4,1,2,0,1,1,0,4,meio
+2015,2º Turno,2,Ji-Paraná,5,0,1,0,0,1,0,4,meio
+2015,2º Turno,3,Vilhena,1,6,2,2,0,0,2,0,meio
+2015,2º Turno,3,Ariquemes,2,4,3,1,1,1,4,1,meio
+2015,2º Turno,3,Genus,3,3,2,1,0,1,4,1,meio
+2015,2º Turno,3,Ji-Paraná,4,3,2,1,0,1,4,4,meio
+2015,2º Turno,3,Guajará,5,1,3,0,1,2,0,8,meio
+2015,2º Turno,4,Vilhena,1,9,3,3,0,0,5,1,meio
+2015,2º Turno,4,Genus,2,6,3,2,0,1,6,1,meio
+2015,2º Turno,4,Ariquemes,3,4,4,1,1,2,4,3,meio
+2015,2º Turno,4,Ji-Paraná,4,3,3,1,0,2,5,7,meio
+2015,2º Turno,4,Guajará,5,1,3,0,1,2,0,8,meio
+2015,2º Turno,5,Vilhena,1,12,4,4,0,0,9,1,meio
+2015,2º Turno,5,Genus,2,9,4,3,0,1,9,2,meio
+2015,2º Turno,5,Ariquemes,3,4,4,1,1,2,4,3,meio
+2015,2º Turno,5,Ji-Paraná,4,3,4,1,0,3,6,10,meio
+2015,2º Turno,5,Guajará,5,1,4,0,1,3,0,12,meio
+2016,1º Turno,1,Genus,1,3,1,1,0,0,3,0,meio
+2016,1º Turno,1,Rolim de Moura,2,3,1,1,0,0,3,1,meio
+2016,1º Turno,1,Ariquemes,3,3,1,1,0,0,1,0,meio
+2016,1º Turno,1,Guajará,4,1,1,0,1,0,1,1,meio
+2016,1º Turno,1,Rondoniense,5,1,1,0,1,0,1,1,meio
+2016,1º Turno,1,Armazém Morumbi,6,0,1,0,0,1,0,1,meio
+2016,1º Turno,1,Ji-Paraná,7,0,1,0,0,1,1,3,meio
+2016,1º Turno,1,Real Ariquemes,8,0,1,0,0,1,0,3,meio
+2016,1º Turno,2,Genus,1,6,2,2,0,0,5,1,meio
+2016,1º Turno,2,Ariquemes,2,6,2,2,0,0,3,0,meio
+2016,1º Turno,2,Rondoniense,3,4,2,1,1,0,4,1,meio
+2016,1º Turno,2,Rolim de Moura,4,3,2,1,0,1,3,3,meio
+2016,1º Turno,2,Real Ariquemes,5,3,2,1,0,1,1,3,meio
+2016,1º Turno,2,Guajará,6,1,2,0,1,1,1,2,meio
+2016,1º Turno,2,Armazém Morumbi,7,0,2,0,0,2,1,3,meio
+2016,1º Turno,2,Ji-Paraná,8,0,2,0,0,2,1,6,meio
+2016,1º Turno,3,Rondoniense,1,7,3,2,1,0,6,1,meio
+2016,1º Turno,3,Genus,2,6,3,2,0,1,5,3,meio
+2016,1º Turno,3,Ariquemes,3,6,3,2,0,1,3,2,meio
+2016,1º Turno,3,Real Ariquemes,4,6,3,2,0,1,3,3,meio
+2016,1º Turno,3,Rolim de Moura,5,4,3,1,1,1,4,4,meio
+2016,1º Turno,3,Guajará,6,2,3,0,2,1,2,3,meio
+2016,1º Turno,3,Armazém Morumbi,7,1,3,0,1,2,3,5,meio
+2016,1º Turno,3,Ji-Paraná,8,1,3,0,1,2,3,8,meio
+2016,1º Turno,4,Rondoniense,1,10,4,3,1,0,9,2,meio
+2016,1º Turno,4,Genus,2,9,4,3,0,1,8,3,meio
+2016,1º Turno,4,Real Ariquemes,3,7,4,2,1,1,3,3,meio
+2016,1º Turno,4,Ariquemes,4,6,4,2,0,2,4,5,meio
+2016,1º Turno,4,Rolim de Moura,5,4,4,1,1,2,4,7,meio
+2016,1º Turno,4,Guajará,6,3,4,0,3,1,4,5,meio
+2016,1º Turno,4,Armazém Morumbi,7,2,4,0,2,2,5,7,meio
+2016,1º Turno,4,Ji-Paraná,8,2,4,0,2,2,3,8,meio
+2016,1º Turno,5,Genus,1,12,5,4,0,1,10,3,meio
+2016,1º Turno,5,Rondoniense,2,11,5,3,2,0,10,3,meio
+2016,1º Turno,5,Real Ariquemes,3,8,5,2,2,1,4,4,meio
+2016,1º Turno,5,Ariquemes,4,6,5,2,0,3,4,6,meio
+2016,1º Turno,5,Guajará,5,6,5,1,3,1,5,5,meio
+2016,1º Turno,5,Rolim de Moura,6,5,5,1,2,2,6,9,meio
+2016,1º Turno,5,Armazém Morumbi,7,3,5,0,3,2,7,9,meio
+2016,1º Turno,5,Ji-Paraná,8,2,5,0,2,3,3,10,meio
+2016,1º Turno,6,Genus,1,15,6,5,0,1,13,5,meio
+2016,1º Turno,6,Rondoniense,2,14,6,4,2,0,12,4,meio
+2016,1º Turno,6,Real Ariquemes,3,11,6,3,2,1,6,4,meio
+2016,1º Turno,6,Ariquemes,4,6,6,2,0,4,6,9,meio
+2016,1º Turno,6,Guajará,5,6,6,1,3,2,7,10,meio
+2016,1º Turno,6,Ji-Paraná,6,5,6,1,2,3,8,12,meio
+2016,1º Turno,6,Rolim de Moura,7,5,6,1,2,3,7,11,meio
+2016,1º Turno,6,Armazém Morumbi,8,3,6,0,3,3,7,11,meio
+2016,1º Turno,7,Genus,1,18,7,6,0,1,16,6,meio
+2016,1º Turno,7,Rondoniense,2,17,7,5,2,0,17,4,meio
+2016,1º Turno,7,Real Ariquemes,3,14,7,4,2,1,10,4,meio
+2016,1º Turno,7,Ariquemes,4,9,7,3,0,4,8,9,meio
+2016,1º Turno,7,Guajará,5,6,7,1,3,3,8,13,meio
+2016,1º Turno,7,Ji-Paraná,6,5,7,1,2,4,8,14,meio
+2016,1º Turno,7,Rolim de Moura,7,5,7,1,2,4,7,15,meio
+2016,1º Turno,7,Armazém Morumbi,8,3,7,0,3,4,7,16,meio
+2017,Primeira fase,1,Real Ariquemes,1,3,1,1,0,0,2,1,meio
+2017,Primeira fase,1,Rondoniense,2,3,1,1,0,0,2,1,meio
+2017,Primeira fase,1,Barcelona-RO,3,3,1,1,0,0,1,0,meio
+2017,Primeira fase,1,Genus,4,1,1,0,1,0,0,0,meio
+2017,Primeira fase,1,Ji-Paraná,5,1,1,0,1,0,0,0,meio
+2017,Primeira fase,1,Guajará,6,0,1,0,0,1,1,2,meio
+2017,Primeira fase,1,Vilhena,7,0,1,0,0,1,1,2,meio
+2017,Primeira fase,1,Ariquemes,8,0,1,0,0,1,0,1,meio
+2017,Primeira fase,2,Barcelona-RO,1,6,2,2,0,0,5,2,meio
+2017,Primeira fase,2,Real Ariquemes,2,6,2,2,0,0,4,2,meio
+2017,Primeira fase,2,Rondoniense,3,3,2,1,0,1,3,3,meio
+2017,Primeira fase,2,Vilhena,4,3,2,1,0,1,3,3,meio
+2017,Primeira fase,2,Genus,5,2,2,0,2,0,2,2,meio
+2017,Primeira fase,2,Ariquemes,6,1,2,0,1,1,2,3,meio
+2017,Primeira fase,2,Ji-Paraná,7,1,2,0,1,1,2,4,meio
+2017,Primeira fase,2,Guajará,8,0,2,0,0,2,2,4,meio
+2017,Primeira fase,3,Barcelona-RO,1,9,3,3,0,0,6,2,meio
+2017,Primeira fase,3,Real Ariquemes,2,9,3,3,0,0,6,3,meio
+2017,Primeira fase,3,Ariquemes,3,4,3,1,1,1,8,4,meio
+2017,Primeira fase,3,Vilhena,4,4,3,1,1,1,4,4,meio
+2017,Primeira fase,3,Rondoniense,5,3,3,1,0,2,3,4,meio
+2017,Primeira fase,3,Genus,6,3,3,0,3,0,3,3,meio
+2017,Primeira fase,3,Ji-Paraná,7,1,3,0,1,2,3,6,meio
+2017,Primeira fase,3,Guajará,8,0,3,0,0,3,3,10,meio
+2017,Primeira fase,4,Barcelona-RO,1,10,4,3,1,0,6,2,meio
+2017,Primeira fase,4,Real Ariquemes,2,10,4,3,1,0,7,4,meio
+2017,Primeira fase,4,Ariquemes,3,5,4,1,2,1,9,5,meio
+2017,Primeira fase,4,Vilhena,4,5,4,1,2,1,4,4,meio
+2017,Primeira fase,4,Rondoniense,5,4,4,1,1,2,5,6,meio
+2017,Primeira fase,4,Genus,6,4,4,0,4,0,5,5,meio
+2017,Primeira fase,4,Guajará,7,3,4,1,0,3,6,11,meio
+2017,Primeira fase,4,Ji-Paraná,8,1,4,0,1,3,4,9,meio
+2017,Primeira fase,5,Barcelona-RO,1,13,5,4,1,0,10,3,meio
+2017,Primeira fase,5,Real Ariquemes,2,11,5,3,2,0,8,5,meio
+2017,Primeira fase,5,Ariquemes,3,6,5,1,3,1,10,6,meio
+2017,Primeira fase,5,Rondoniense,4,5,5,1,2,2,6,7,meio
+2017,Primeira fase,5,Vilhena,5,5,5,1,2,2,4,5,meio
+2017,Primeira fase,5,Genus,6,5,5,0,5,0,6,6,meio
+2017,Primeira fase,5,Ji-Paraná,7,4,5,1,1,3,5,9,meio
+2017,Primeira fase,5,Guajará,8,3,5,1,0,4,7,15,meio
+2017,Primeira fase,6,Real Ariquemes,1,14,6,4,2,0,9,5,meio
+2017,Primeira fase,6,Barcelona-RO,2,13,6,4,1,1,10,4,meio
+2017,Primeira fase,6,Rondoniense,3,8,6,2,2,2,9,8,meio
+2017,Primeira fase,6,Vilhena,4,8,6,2,2,2,5,5,meio
+2017,Primeira fase,6,Genus,5,8,6,1,5,0,8,6,meio
+2017,Primeira fase,6,Ariquemes,6,6,6,1,3,2,10,7,meio
+2017,Primeira fase,6,Ji-Paraná,7,4,6,1,1,4,6,12,meio
+2017,Primeira fase,6,Guajará,8,3,6,1,0,5,7,17,meio
+2017,Primeira fase,7,Real Ariquemes,1,17,7,5,2,0,12,5,meio
+2017,Primeira fase,7,Barcelona-RO,2,16,7,5,1,1,12,5,meio
+2017,Primeira fase,7,Rondoniense,3,11,7,3,2,2,11,9,meio
+2017,Primeira fase,7,Vilhena,4,8,7,2,2,3,6,7,meio
+2017,Primeira fase,7,Genus,5,8,7,1,5,1,9,8,meio
+2017,Primeira fase,7,Ariquemes,6,7,7,1,4,2,11,8,meio
+2017,Primeira fase,7,Ji-Paraná,7,5,7,1,2,4,7,13,meio
+2017,Primeira fase,7,Guajará,8,3,7,1,0,6,7,20,meio
+2017,Segunda fase,1,Barcelona-RO,1,3,1,1,0,0,2,1,meio
+2017,Segunda fase,1,Genus,2,3,1,1,0,0,2,1,meio
+2017,Segunda fase,1,Real Ariquemes,3,3,1,1,0,0,1,0,meio
+2017,Segunda fase,1,Guajará,4,1,1,0,1,0,1,1,meio
+2017,Segunda fase,1,Rondoniense,5,1,1,0,1,0,1,1,meio
+2017,Segunda fase,1,Ariquemes,6,0,1,0,0,1,1,2,meio
+2017,Segunda fase,1,Ji-Paraná,7,0,1,0,0,1,1,2,meio
+2017,Segunda fase,1,Vilhena,8,0,1,0,0,1,0,1,meio
+2017,Segunda fase,2,Genus,1,4,2,1,1,0,3,2,meio
+2017,Segunda fase,2,Real Ariquemes,2,4,2,1,1,0,1,0,meio
+2017,Segunda fase,2,Vilhena,3,3,2,1,0,1,3,1,meio
+2017,Segunda fase,2,Barcelona-RO,4,3,2,1,0,1,3,3,meio
+2017,Segunda fase,2,Ji-Paraná,5,3,2,1,0,1,3,3,meio
+2017,Segunda fase,2,Rondoniense,6,2,2,0,2,0,1,1,meio
+2017,Segunda fase,2,Ariquemes,7,1,2,0,1,1,2,3,meio
+2017,Segunda fase,2,Guajará,8,1,2,0,1,1,1,4,meio
+2017,Segunda fase,3,Vilhena,1,6,3,2,0,1,4,1,meio
+2017,Segunda fase,3,Barcelona-RO,2,6,3,2,0,1,5,3,meio
+2017,Segunda fase,3,Real Ariquemes,3,5,3,1,2,0,2,1,meio
+2017,Segunda fase,3,Ariquemes,4,4,3,1,1,1,7,3,meio
+2017,Segunda fase,3,Ji-Paraná,5,4,3,1,1,1,4,4,meio
+2017,Segunda fase,3,Genus,6,4,3,1,1,1,3,3,meio
+2017,Segunda fase,3,Rondoniense,7,2,3,0,2,1,1,3,meio
+2017,Segunda fase,3,Guajará,8,1,3,0,1,2,1,9,meio
+2017,Segunda fase,4,Ji-Paraná,1,7,4,2,1,1,9,4,meio
+2017,Segunda fase,4,Vilhena,2,7,4,2,1,1,4,1,meio
+2017,Segunda fase,4,Barcelona-RO,3,7,4,2,1,1,5,3,meio
+2017,Segunda fase,4,Genus,4,7,4,2,1,1,5,3,meio
+2017,Segunda fase,4,Real Ariquemes,5,6,4,1,3,0,2,1,meio
+2017,Segunda fase,4,Ariquemes,6,5,4,1,2,1,7,3,meio
+2017,Segunda fase,4,Rondoniense,7,2,4,0,2,2,1,5,meio
+2017,Segunda fase,4,Guajará,8,1,4,0,1,3,1,14,meio
+2017,Segunda fase,5,Barcelona-RO,1,10,5,3,1,1,7,3,meio
+2017,Segunda fase,5,Vilhena,2,10,5,3,1,1,7,3,meio
+2017,Segunda fase,5,Genus,3,8,5,2,2,1,5,3,meio
+2017,Segunda fase,5,Ji-Paraná,4,7,5,2,1,2,11,7,meio
+2017,Segunda fase,5,Real Ariquemes,5,7,5,1,4,0,2,1,meio
+2017,Segunda fase,5,Ariquemes,6,6,5,1,3,1,8,4,meio
+2017,Segunda fase,5,Rondoniense,7,3,5,0,3,2,2,6,meio
+2017,Segunda fase,5,Guajará,8,1,5,0,1,4,1,16,meio
+2017,Segunda fase,6,Genus,1,11,6,3,2,1,8,3,meio
+2017,Segunda fase,6,Vilhena,2,11,6,3,2,1,9,5,meio
+2017,Segunda fase,6,Barcelona-RO,3,11,6,3,2,1,7,3,meio
+2017,Segunda fase,6,Real Ariquemes,4,8,6,1,5,0,2,1,meio
+2017,Segunda fase,6,Ji-Paraná,5,7,6,2,1,3,13,10,meio
+2017,Segunda fase,6,Ariquemes,6,7,6,1,4,1,10,6,meio
+2017,Segunda fase,6,Rondoniense,7,6,6,1,3,2,5,8,meio
+2017,Segunda fase,6,Guajará,8,1,6,0,1,5,1,19,meio
+2017,Segunda fase,7,Vilhena,1,14,7,4,2,1,12,7,meio
+2017,Segunda fase,7,Barcelona-RO,2,14,7,4,2,1,9,4,meio
+2017,Segunda fase,7,Genus,3,11,7,3,2,2,9,5,meio
+2017,Segunda fase,7,Real Ariquemes,4,11,7,2,5,0,6,2,meio
+2017,Segunda fase,7,Ariquemes,5,10,7,2,4,1,12,7,meio
+2017,Segunda fase,7,Ji-Paraná,6,7,7,2,1,4,14,12,meio
+2017,Segunda fase,7,Rondoniense,7,6,7,1,3,3,7,11,meio
+2017,Segunda fase,7,Guajará,8,1,7,0,1,6,2,23,meio
+2018,Primeira fase,1,Real Ariquemes,1,3,1,1,0,0,4,1,meio
+2018,Primeira fase,1,Guajará,2,3,1,1,0,0,3,1,meio
+2018,Primeira fase,1,Vilhenense,3,3,1,1,0,0,2,1,meio
+2018,Primeira fase,1,Barcelona-RO,4,1,1,0,1,0,1,1,meio
+2018,Primeira fase,1,Rondoniense,5,1,1,0,1,0,1,1,meio
+2018,Primeira fase,1,Ji-Paraná,6,0,1,0,0,1,1,2,meio
+2018,Primeira fase,1,Genus,7,0,1,0,0,1,1,3,meio
+2018,Primeira fase,1,Vilhena,8,0,1,0,0,1,1,4,meio
+2018,Primeira fase,2,Vilhenense,1,6,2,2,0,0,4,2,meio
+2018,Primeira fase,2,Barcelona-RO,2,4,2,1,1,0,4,2,meio
+2018,Primeira fase,2,Rondoniense,3,4,2,1,1,0,4,2,meio
+2018,Primeira fase,2,Real Ariquemes,4,3,2,1,0,1,5,4,meio
+2018,Primeira fase,2,Guajará,5,3,2,1,0,1,4,4,meio
+2018,Primeira fase,2,Vilhena,6,3,2,1,0,1,2,4,meio
+2018,Primeira fase,2,Ji-Paraná,7,0,2,0,0,2,1,3,meio
+2018,Primeira fase,2,Genus,8,0,2,0,0,2,2,5,meio
+2018,Primeira fase,3,Barcelona-RO,1,7,3,2,1,0,7,4,meio
+2018,Primeira fase,3,Vilhenense,2,6,3,2,0,1,6,5,meio
+2018,Primeira fase,3,Guajará,3,6,3,2,0,1,5,4,meio
+2018,Primeira fase,3,Rondoniense,4,4,3,1,1,1,4,4,meio
+2018,Primeira fase,3,Real Ariquemes,5,3,3,1,0,2,5,5,meio
+2018,Primeira fase,3,Ji-Paraná,6,3,3,1,0,2,3,3,meio
+2018,Primeira fase,3,Genus,7,3,3,1,0,2,4,6,meio
+2018,Primeira fase,3,Vilhena,8,3,3,1,0,2,3,6,meio
+2018,Primeira fase,4,Vilhenense,1,9,4,3,0,1,8,5,meio
+2018,Primeira fase,4,Guajará,2,9,4,3,0,1,6,4,meio
+2018,Primeira fase,4,Rondoniense,3,7,4,2,1,1,7,4,meio
+2018,Primeira fase,4,Barcelona-RO,4,7,4,2,1,1,8,6,meio
+2018,Primeira fase,4,Vilhena,5,6,4,2,0,2,5,7,meio
+2018,Primeira fase,4,Ji-Paraná,6,3,4,1,0,3,3,4,meio
+2018,Primeira fase,4,Real Ariquemes,7,3,4,1,0,3,5,7,meio
+2018,Primeira fase,4,Genus,8,3,4,1,0,3,4,9,meio
+2018,Primeira fase,5,Rondoniense,1,10,5,3,1,1,8,4,meio
+2018,Primeira fase,5,Vilhenense,2,10,5,3,1,1,8,5,meio
+2018,Primeira fase,5,Guajará,3,10,5,3,1,1,6,4,meio
+2018,Primeira fase,5,Barcelona-RO,4,8,5,2,2,1,8,6,meio
+2018,Primeira fase,5,Real Ariquemes,5,6,5,2,0,3,6,7,meio
+2018,Primeira fase,5,Vilhena,6,6,5,2,0,3,5,8,meio
+2018,Primeira fase,5,Genus,7,4,5,1,1,3,4,9,meio
+2018,Primeira fase,5,Ji-Paraná,8,3,5,1,0,4,3,5,meio
+2018,Primeira fase,6,Vilhenense,1,13,6,4,1,1,14,6,meio
+2018,Primeira fase,6,Rondoniense,2,11,6,3,2,1,8,4,meio
+2018,Primeira fase,6,Barcelona-RO,3,11,6,3,2,1,10,7,meio
+2018,Primeira fase,6,Guajará,4,11,6,3,2,1,6,4,meio
+2018,Primeira fase,6,Genus,5,7,6,2,1,3,6,10,meio
+2018,Primeira fase,6,Real Ariquemes,6,6,6,2,0,4,7,9,meio
+2018,Primeira fase,6,Vilhena,7,6,6,2,0,4,6,14,meio
+2018,Primeira fase,6,Ji-Paraná,8,3,6,1,0,5,4,7,meio
+2018,Primeira fase,7,Vilhenense,1,14,7,4,2,1,15,7,meio
+2018,Primeira fase,7,Rondoniense,2,12,7,3,3,1,9,5,meio
+2018,Primeira fase,7,Guajará,3,11,7,3,2,2,7,6,meio
+2018,Primeira fase,7,Barcelona-RO,4,11,7,3,2,2,12,12,meio
+2018,Primeira fase,7,Vilhena,5,9,7,3,0,4,8,15,meio
+2018,Primeira fase,7,Genus,6,8,7,2,2,3,8,12,meio
+2018,Primeira fase,7,Real Ariquemes,7,7,7,2,1,4,9,11,meio
+2018,Primeira fase,7,Ji-Paraná,8,6,7,2,0,5,9,9,meio
+2022,1º Turno,1,Gazin Porto Velho EC,1,3,1,1,0,0,7,2,meio
+2022,1º Turno,1,União Cacoalense,2,3,1,1,0,0,3,2,meio
+2022,1º Turno,1,Real Ariquemes,3,3,1,1,0,0,2,1,meio
+2022,1º Turno,1,Rondoniense,4,0,1,0,0,1,2,3,meio
+2022,1º Turno,1,Genus,5,0,1,0,0,1,1,2,meio
+2022,1º Turno,1,Pimentense,6,0,1,0,0,1,2,7,meio
+2022,1º Turno,2,Gazin Porto Velho EC,1,6,2,2,0,0,11,4,meio
+2022,1º Turno,2,Real Ariquemes,2,6,2,2,0,0,5,2,meio
+2022,1º Turno,2,União Cacoalense,3,4,2,1,1,0,4,3,meio
+2022,1º Turno,2,Genus,4,1,2,0,1,1,2,3,meio
+2022,1º Turno,2,Rondoniense,5,0,2,0,0,2,4,7,meio
+2022,1º Turno,2,Pimentense,6,0,2,0,0,2,3,10,meio
+2022,1º Turno,3,Real Ariquemes,1,9,3,3,0,0,8,3,meio
+2022,1º Turno,3,Gazin Porto Velho EC,2,7,3,2,1,0,12,5,meio
+2022,1º Turno,3,União Cacoalense,3,5,3,1,2,0,5,4,meio
+2022,1º Turno,3,Genus,4,4,3,1,1,1,4,3,meio
+2022,1º Turno,3,Rondoniense,5,0,3,0,0,3,5,10,meio
+2022,1º Turno,3,Pimentense,6,0,3,0,0,3,3,12,meio
+2022,1º Turno,4,Real Ariquemes,1,12,4,4,0,0,9,3,meio
+2022,1º Turno,4,Gazin Porto Velho EC,2,8,4,2,2,0,13,6,meio
+2022,1º Turno,4,Genus,3,5,4,1,2,1,5,4,meio
+2022,1º Turno,4,União Cacoalense,4,5,4,1,2,1,5,5,meio
+2022,1º Turno,4,Rondoniense,5,3,4,1,0,3,7,11,meio
+2022,1º Turno,4,Pimentense,6,0,4,0,0,4,4,14,meio
+2022,1º Turno,5,Real Ariquemes,1,13,5,4,1,0,10,4,meio
+2022,1º Turno,5,Gazin Porto Velho EC,2,9,5,2,3,0,14,7,meio
+2022,1º Turno,5,União Cacoalense,3,8,5,2,2,1,9,6,meio
+2022,1º Turno,5,Genus,4,8,5,2,2,1,8,5,meio
+2022,1º Turno,5,Rondoniense,5,3,5,1,0,4,8,14,meio
+2022,1º Turno,5,Pimentense,6,0,5,0,0,5,5,18,meio
+2024,Primeira fase,1,Barcelona-RO,1,3,1,1,0,0,1,0,meio
+2024,Primeira fase,1,Ji-Paraná,2,3,1,1,0,0,1,0,meio
+2024,Primeira fase,1,União Cacoalense,3,1,1,0,1,0,0,0,meio
+2024,Primeira fase,1,Vilhena,4,1,1,0,1,0,0,0,meio
+2024,Primeira fase,1,Gazin Porto Velho EC,5,0,1,0,0,1,0,1,meio
+2024,Primeira fase,1,Genus,6,0,1,0,0,1,0,1,meio
+2024,Primeira fase,2,Ji-Paraná,1,6,2,2,0,0,2,0,meio
+2024,Primeira fase,2,Barcelona-RO,2,4,2,1,1,0,2,1,meio
+2024,Primeira fase,2,Gazin Porto Velho EC,3,3,2,1,0,1,2,1,meio
+2024,Primeira fase,2,Genus,4,1,2,0,1,1,1,2,meio
+2024,Primeira fase,2,Vilhena,5,1,2,0,1,1,0,1,meio
+2024,Primeira fase,2,União Cacoalense,6,1,2,0,1,1,0,2,meio
+2024,Primeira fase,3,Gazin Porto Velho EC,1,6,3,2,0,1,4,1,meio
+2024,Primeira fase,3,Ji-Paraná,2,6,3,2,0,1,2,2,meio
+2024,Primeira fase,3,Barcelona-RO,3,5,3,1,2,0,3,2,meio
+2024,Primeira fase,3,Vilhena,4,4,3,1,1,1,3,3,meio
+2024,Primeira fase,3,União Cacoalense,5,2,3,0,2,1,1,3,meio
+2024,Primeira fase,3,Genus,6,1,3,0,1,2,3,5,meio
+2024,Primeira fase,4,Gazin Porto Velho EC,1,9,4,3,0,1,7,1,meio
+2024,Primeira fase,4,Ji-Paraná,2,9,4,3,0,1,4,3,meio
+2024,Primeira fase,4,Barcelona-RO,3,6,4,1,3,0,4,3,meio
+2024,Primeira fase,4,Vilhena,4,5,4,1,2,1,4,4,meio
+2024,Primeira fase,4,União Cacoalense,5,2,4,0,2,2,2,5,meio
+2024,Primeira fase,4,Genus,6,1,4,0,1,3,3,8,meio
+2024,Primeira fase,5,Gazin Porto Velho EC,1,12,5,4,0,1,11,3,meio
+2024,Primeira fase,5,Ji-Paraná,2,9,5,3,0,2,4,5,meio
+2024,Primeira fase,5,Barcelona-RO,3,9,5,2,3,0,6,3,meio
+2024,Primeira fase,5,Vilhena,4,5,5,1,2,2,6,8,meio
+2024,Primeira fase,5,União Cacoalense,5,5,5,1,2,2,3,5,meio
+2024,Primeira fase,5,Genus,6,1,5,0,1,4,3,9,meio
+2024,Primeira fase,6,Gazin Porto Velho EC,1,15,6,5,0,1,13,4,meio
+2024,Primeira fase,6,Ji-Paraná,2,9,6,3,0,3,5,7,meio
+2024,Primeira fase,6,Barcelona-RO,3,9,6,2,3,1,7,5,meio
+2024,Primeira fase,6,Vilhena,4,6,6,1,3,2,6,8,meio
+2024,Primeira fase,6,União Cacoalense,5,6,6,1,3,2,3,5,meio
+2024,Primeira fase,6,Genus,6,4,6,1,1,4,5,10,meio
+2024,Primeira fase,7,Gazin Porto Velho EC,1,18,7,6,0,1,14,4,meio
+2024,Primeira fase,7,Barcelona-RO,2,12,7,3,3,1,10,6,meio
+2024,Primeira fase,7,Ji-Paraná,3,9,7,3,0,4,5,9,meio
+2024,Primeira fase,7,Vilhena,4,9,7,2,3,2,8,8,meio
+2024,Primeira fase,7,União Cacoalense,5,6,7,1,3,3,3,6,meio
+2024,Primeira fase,7,Genus,6,4,7,1,1,5,6,13,meio
+2024,Primeira fase,8,Gazin Porto Velho EC,1,21,8,7,0,1,17,5,meio
+2024,Primeira fase,8,Barcelona-RO,2,12,8,3,3,2,10,8,meio
+2024,Primeira fase,8,Vilhena,3,10,8,2,4,2,9,9,meio
+2024,Primeira fase,8,Ji-Paraná,4,9,8,3,0,5,6,12,meio
+2024,Primeira fase,8,União Cacoalense,5,9,8,2,3,3,5,6,meio
+2024,Primeira fase,8,Genus,6,5,8,1,2,5,7,14,meio
+2024,Primeira fase,9,Gazin Porto Velho EC,1,22,9,7,1,1,19,7,meio
+2024,Primeira fase,9,Barcelona-RO,2,15,9,4,3,2,14,9,meio
+2024,Primeira fase,9,Ji-Paraná,3,10,9,3,1,5,6,12,meio
+2024,Primeira fase,9,União Cacoalense,4,10,9,2,4,3,5,6,meio
+2024,Primeira fase,9,Vilhena,5,10,9,2,4,3,10,13,meio
+2024,Primeira fase,9,Genus,6,6,9,1,3,5,9,16,meio
+2024,Primeira fase,10,Gazin Porto Velho EC,1,22,10,7,1,2,20,9,meio
+2024,Primeira fase,10,Barcelona-RO,2,16,10,4,4,2,14,9,meio
+2024,Primeira fase,10,União Cacoalense,3,13,10,3,4,3,7,6,meio
+2024,Primeira fase,10,Vilhena,4,13,10,3,4,3,12,14,meio
+2024,Primeira fase,10,Ji-Paraná,5,11,10,3,2,5,6,12,meio
+2024,Primeira fase,10,Genus,6,6,10,1,3,6,9,18,meio
+2026,Primeira fase,1,Barcelona-RO,1,3,1,1,0,0,2,0,meio
+2026,Primeira fase,1,Ji-Paraná,2,3,1,1,0,0,2,0,meio
+2026,Primeira fase,1,Gazin Porto Velho EC,3,1,1,0,1,0,2,2,meio
+2026,Primeira fase,1,Rondoniense,4,1,1,0,1,0,2,2,meio
+2026,Primeira fase,1,Genus,5,0,0,0,0,0,0,0,meio
+2026,Primeira fase,1,Guaporé,6,0,1,0,0,1,0,2,meio
+2026,Primeira fase,1,União Cacoalense,7,0,1,0,0,1,0,2,meio
+2026,Primeira fase,2,Rondoniense,1,4,2,1,1,0,4,2,meio
+2026,Primeira fase,2,Gazin Porto Velho EC,2,4,2,1,1,0,5,4,meio
+2026,Primeira fase,2,Ji-Paraná,3,3,1,1,0,0,2,0,meio
+2026,Primeira fase,2,Barcelona-RO,4,3,2,1,0,1,4,3,meio
+2026,Primeira fase,2,Guaporé,5,3,2,1,0,1,2,2,meio
+2026,Primeira fase,2,Genus,6,0,1,0,0,1,0,2,meio
+2026,Primeira fase,2,União Cacoalense,7,0,2,0,0,2,0,4,meio
+2026,Primeira fase,3,Rondoniense,1,7,3,2,1,0,7,4,meio
+2026,Primeira fase,3,Ji-Paraná,2,6,2,2,0,0,3,0,meio
+2026,Primeira fase,3,Gazin Porto Velho EC,3,4,3,1,1,1,5,5,meio
+2026,Primeira fase,3,Barcelona-RO,4,3,3,1,0,2,6,6,meio
+2026,Primeira fase,3,Guaporé,5,3,2,1,0,1,2,2,meio
+2026,Primeira fase,3,Genus,6,1,2,0,1,1,0,2,meio
+2026,Primeira fase,3,União Cacoalense,7,1,3,0,1,2,0,4,meio
+2026,Primeira fase,4,Rondoniense,1,10,4,3,1,0,8,4,meio
+2026,Primeira fase,4,Ji-Paraná,2,7,3,2,1,0,3,0,meio
+2026,Primeira fase,4,Barcelona-RO,3,4,4,1,1,2,6,6,meio
+2026,Primeira fase,4,Gazin Porto Velho EC,4,4,3,1,1,1,5,5,meio
+2026,Primeira fase,4,Guaporé,5,4,3,1,1,1,3,3,meio
+2026,Primeira fase,4,Genus,6,2,3,0,2,1,1,3,meio
+2026,Primeira fase,4,União Cacoalense,7,1,4,0,1,3,0,5,meio
+2026,Primeira fase,5,Ji-Paraná,1,10,4,3,1,0,4,0,meio
+2026,Primeira fase,5,Rondoniense,2,10,5,3,1,1,8,5,meio
+2026,Primeira fase,5,Guaporé,3,7,4,2,1,1,5,3,meio
+2026,Primeira fase,5,Gazin Porto Velho EC,4,7,4,2,1,1,7,6,meio
+2026,Primeira fase,5,Barcelona-RO,5,4,5,1,1,3,6,8,meio
+2026,Primeira fase,5,Genus,6,2,4,0,2,2,2,5,meio
+2026,Primeira fase,5,União Cacoalense,7,1,4,0,1,3,0,5,meio
+2026,Primeira fase,6,Ji-Paraná,1,13,5,4,1,0,5,0,meio
+2026,Primeira fase,6,Rondoniense,2,10,5,3,1,1,8,5,meio
+2026,Primeira fase,6,Guaporé,3,8,5,2,2,1,7,5,meio
+2026,Primeira fase,6,Gazin Porto Velho EC,4,8,5,2,2,1,9,8,meio
+2026,Primeira fase,6,Barcelona-RO,5,7,6,2,1,3,9,9,meio
+2026,Primeira fase,6,Genus,6,2,5,0,2,3,3,8,meio
+2026,Primeira fase,6,União Cacoalense,7,1,5,0,1,4,0,6,meio
+2026,Primeira fase,7,Ji-Paraná,1,16,6,5,1,0,7,0,meio
+2026,Primeira fase,7,Guaporé,2,11,6,3,2,1,8,5,meio
+2026,Primeira fase,7,Gazin Porto Velho EC,3,11,6,3,2,1,11,9,meio
+2026,Primeira fase,7,Rondoniense,4,10,6,3,1,2,8,6,meio
+2026,Primeira fase,7,Barcelona-RO,5,7,6,2,1,3,9,9,meio
+2026,Primeira fase,7,Genus,6,2,6,0,2,4,3,10,meio
+2026,Primeira fase,7,União Cacoalense,7,1,6,0,1,5,1,8,meio
+2026,Primeira fase,8,Ji-Paraná,1,17,7,5,2,0,8,1,meio
+2026,Primeira fase,8,Gazin Porto Velho EC,2,14,7,4,2,1,12,9,meio
+2026,Primeira fase,8,Guaporé,3,12,7,3,3,1,9,6,meio
+2026,Primeira fase,8,Barcelona-RO,4,10,7,3,1,3,12,11,meio
+2026,Primeira fase,8,Rondoniense,5,10,7,3,1,3,8,7,meio
+2026,Primeira fase,8,Genus,6,2,6,0,2,4,3,10,meio
+2026,Primeira fase,8,União Cacoalense,7,1,7,0,1,6,3,11,meio
+2026,Primeira fase,9,Gazin Porto Velho EC,1,17,8,5,2,1,16,9,meio
+2026,Primeira fase,9,Ji-Paraná,2,17,7,5,2,0,8,1,meio
+2026,Primeira fase,9,Guaporé,3,15,8,4,3,1,11,6,meio
+2026,Primeira fase,9,Rondoniense,4,11,8,3,2,3,8,7,meio
+2026,Primeira fase,9,Barcelona-RO,5,10,8,3,1,4,12,15,meio
+2026,Primeira fase,9,Genus,6,3,7,0,3,4,3,10,meio
+2026,Primeira fase,9,União Cacoalense,7,1,8,0,1,7,3,13,meio
+2026,Primeira fase,10,Gazin Porto Velho EC,1,18,9,5,3,1,16,9,meio
+2026,Primeira fase,10,Ji-Paraná,2,18,8,5,3,0,8,1,meio
+2026,Primeira fase,10,Guaporé,3,15,8,4,3,1,11,6,meio
+2026,Primeira fase,10,Rondoniense,4,14,9,4,2,3,9,7,meio
+2026,Primeira fase,10,Barcelona-RO,5,10,9,3,1,5,12,16,meio
+2026,Primeira fase,10,Genus,6,6,8,1,3,4,5,11,meio
+2026,Primeira fase,10,União Cacoalense,7,1,9,0,1,8,4,15,meio
+2026,Primeira fase,11,Ji-Paraná,1,21,9,6,3,0,10,1,meio
+2026,Primeira fase,11,Gazin Porto Velho EC,2,18,9,5,3,1,16,9,meio
+2026,Primeira fase,11,Guaporé,3,18,9,5,3,1,14,7,meio
+2026,Primeira fase,11,Rondoniense,4,17,10,5,2,3,13,8,meio
+2026,Primeira fase,11,Barcelona-RO,5,10,10,3,1,6,12,18,meio
+2026,Primeira fase,11,Genus,6,6,9,1,3,5,6,14,meio
+2026,Primeira fase,11,União Cacoalense,7,1,10,0,1,9,5,19,meio
+2026,Primeira fase,12,Ji-Paraná,1,24,10,7,3,0,11,1,meio
+2026,Primeira fase,12,Guaporé,2,21,10,6,3,1,17,7,meio
+2026,Primeira fase,12,Gazin Porto Velho EC,3,21,10,6,3,1,17,9,meio
+2026,Primeira fase,12,Rondoniense,4,17,11,5,2,4,13,9,meio
+2026,Primeira fase,12,Barcelona-RO,5,10,11,3,1,7,12,21,meio
+2026,Primeira fase,12,Genus,6,6,10,1,3,6,6,15,meio
+2026,Primeira fase,12,União Cacoalense,7,1,10,0,1,9,5,19,meio
+2026,Primeira fase,13,Ji-Paraná,1,27,11,8,3,0,20,1,meio
+2026,Primeira fase,13,Gazin Porto Velho EC,2,24,11,7,3,1,19,9,meio
+2026,Primeira fase,13,Guaporé,3,21,11,6,3,2,17,9,meio
+2026,Primeira fase,13,Rondoniense,4,17,11,5,2,4,13,9,meio
+2026,Primeira fase,13,Barcelona-RO,5,10,12,3,1,8,12,23,meio
+2026,Primeira fase,13,Genus,6,9,11,2,3,6,8,15,meio
+2026,Primeira fase,13,União Cacoalense,7,1,11,0,1,10,5,28,meio
+2026,Primeira fase,14,Ji-Paraná,1,30,12,9,3,0,23,1,meio
+2026,Primeira fase,14,Gazin Porto Velho EC,2,27,12,8,3,1,23,10,meio
+2026,Primeira fase,14,Guaporé,3,22,12,6,4,2,19,11,meio
+2026,Primeira fase,14,Rondoniense,4,18,12,5,3,4,15,11,meio
+2026,Primeira fase,14,Barcelona-RO,5,10,12,3,1,8,12,23,meio
+2026,Primeira fase,14,Genus,6,9,12,2,3,7,8,18,meio
+2026,Primeira fase,14,União Cacoalense,7,1,12,0,1,11,6,32,meio

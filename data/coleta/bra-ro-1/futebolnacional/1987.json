@@ -1,0 +1,121 @@
+{
+ "jogos_registrados": "12",
+ "jogos_com_resultado": "9",
+ "gols": "25",
+ "completude": "66.01",
+ "artilheiro": null,
+ "observacoes": "Ferroviário campeão e São Domingos vice-campeão Os campeões dos dois primeiros turnos ganham um ponto extra para o 3º Turno. Os 4 melhores nos 2 primeiros turnos disputam o 3º Turno. O campeão do 3º Turno é finalista com 1 ponto extra. Os 2º e 3º colocados do 3º Turno disputam uma Semifinal.",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1987-06-24",
+   "mandante": "Moto Clube",
+   "placar": "-",
+   "visitante": "São Domingos",
+   "code": "366C8F4E8CBAD18D11E20B5231FA6FC8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-08-08",
+   "mandante": "Mixto",
+   "placar": "2-1",
+   "visitante": "Moto Clube",
+   "code": "91644AC918EAD42352C09059C7957187",
+   "nota": "[Wilsinho 05, Ermínio 90+1 | Lulu 43]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-08-12",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "São Domingos",
+   "code": "F514A28F95E44A2C755A6F3496043F65",
+   "nota": "[Rodilha 15]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-09-04",
+   "mandante": "Mixto",
+   "placar": "3-1",
+   "visitante": "São Domingos",
+   "code": "A8AC3372A81FF93EDA80068F04F1FEC6",
+   "nota": "[Mixto fez uma substituição irregular e perdeu 5 pontos]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1987-09-06",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Moto Clube",
+   "code": "466554437FC56CE6F365D931D32E428F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "São Domingos",
+   "code": "9B3CF39691B367521948672602B8D16C",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1987-09-24",
+   "mandante": "Moto Clube",
+   "placar": "-",
+   "visitante": "Botafogo",
+   "code": "7241CA27983F0E8DD318A04BEED6861B",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1987-10-29",
+   "mandante": "São Domingos",
+   "placar": "-",
+   "visitante": "Botafogo",
+   "code": "27C52C72D5FE0F3A78AE4FB959DD348F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1987-11-20",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Moto Clube",
+   "code": "C78E83C04B9E0D061340B232D9D56125",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1987-12-10",
+   "mandante": "São Domingos",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "EC72DE221993155E9F4712C3A58671D4",
+   "nota": "[Chaguinha (2) 56, 83]"
+  },
+  {
+   "fase": "Final",
+   "data": "1987-04-15",
+   "mandante": "São Domingos",
+   "placar": "0-6",
+   "visitante": "Ferroviário",
+   "code": "6DFB865C25626201C10F7C060DAEB47D",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1987-12-20",
+   "mandante": "Ferroviário",
+   "placar": "3-0",
+   "visitante": "São Domingos",
+   "code": "605112ABC7149A49CEF89F2334751571",
+   "nota": "[Manicoré 02c, Carlindo (2) 08, 75]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C84B012617FA470E151056988C2F435E&lang=pt-br",
+ "campeao": "Ferroviário",
+ "vice": "São Domingos"
+}

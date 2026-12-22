@@ -1,0 +1,211 @@
+{
+ "jogos_registrados": "22",
+ "jogos_com_resultado": "22",
+ "gols": "74",
+ "completude": "66.09",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "2007-03-31",
+   "mandante": "Baré",
+   "placar": "5-0",
+   "visitante": "GAS",
+   "code": "94912CB2CCC016DD73E6034DE374AFB6",
+   "nota": "[Vítor (2), Stanley, Cacau, Sadac]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-03-31",
+   "mandante": "São Raimundo",
+   "placar": "2-1",
+   "visitante": "River",
+   "code": "62D132952DAF658E862453D5AF487A10",
+   "nota": "[Nilsinho (2) | Cicareli]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-03",
+   "mandante": "GAS",
+   "placar": "4-3",
+   "visitante": "Rio Negro",
+   "code": "A10B3BEE2117CB927CE1228D1DC2C28E",
+   "nota": "[Josué, Marcão (2), Josias | Gustavo, Ritler, Romarinho]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-03",
+   "mandante": "River",
+   "placar": "1-3",
+   "visitante": "Roraima",
+   "code": "26C1848DF4063517EA8E5251E2232730",
+   "nota": "[Cicareli | Fellipe (2), Rigoberto]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-07",
+   "mandante": "Roraima",
+   "placar": "6-0",
+   "visitante": "Rio Negro",
+   "code": "CD8685E5CDB9750923B183CD1C902679",
+   "nota": "[Fellipe (2), Rigoberto, Jéfferson (2), Clayton]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-07",
+   "mandante": "Baré",
+   "placar": "5-0",
+   "visitante": "River",
+   "code": "A71C8BF8C982BDEC36F8FD118FB0C4ED",
+   "nota": "[Léo Cotia, Stanley (2), Cacau, Vítor]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-14",
+   "mandante": "Roraima",
+   "placar": "6-2",
+   "visitante": "GAS",
+   "code": "E185F19C5E59F8333381712DD3B8A1CC",
+   "nota": "[Gidélson, Jéfferson, Rigoberto (4) | Marcão (2)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-14",
+   "mandante": "Baré",
+   "placar": "2-1",
+   "visitante": "São Raimundo",
+   "code": "5834AB920751966D133AAAD1D08078FF",
+   "nota": "[Stanley, Sadac | Nilsinho]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-21",
+   "mandante": "São Raimundo",
+   "placar": "1-0",
+   "visitante": "Rio Negro",
+   "code": "E0E934DC3FE1B6212D5F99C6DDB4D994",
+   "nota": "[Joélson 35]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-21",
+   "mandante": "River",
+   "placar": "3-1",
+   "visitante": "GAS",
+   "code": "A48368881F46480F14690968ED590BD6",
+   "nota": "[Rudson (3) | Josias]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-24",
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "São Raimundo",
+   "code": "95DFDF0CBE573FD109BC47533F51E632",
+   "nota": "[Castrinho]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-24",
+   "mandante": "Rio Negro",
+   "placar": "0-2",
+   "visitante": "Baré",
+   "code": "E2558E7015A40E652F859F6C8C48868A",
+   "nota": "[Rodrigo Soares, Sadac]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-28",
+   "mandante": "São Raimundo",
+   "placar": "2-1",
+   "visitante": "GAS",
+   "code": "6D573217AB41E77D22A6E1E946419776",
+   "nota": "[Gerson, Adaílton | Marcão]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-04-28",
+   "mandante": "Rio Negro",
+   "placar": "0-1",
+   "visitante": "River",
+   "code": "D5DE3EC26EFB28ADED486F6C024F88FC",
+   "nota": "[Cicareli]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2007-05-05",
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "Baré",
+   "code": "0CD22D7E8E4C65554158036DBD9FC31A",
+   "nota": "[Diogo 45+2p] [Roraima campeão do 1º Turno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2007-05-12",
+   "mandante": "São Raimundo",
+   "placar": "1-0",
+   "visitante": "GAS",
+   "code": "45346E4F4ECC893B4D233DBD9C780B47",
+   "nota": "[Totó]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2007-05-12",
+   "mandante": "Rio Negro",
+   "placar": "1-2",
+   "visitante": "River",
+   "code": "AAAF9C2646A57CF924220B31EFDBDC33",
+   "nota": "[Bruno 47c | Cicareli, Chiquinho]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2007-05-19",
+   "mandante": "Baré",
+   "placar": "6-0",
+   "visitante": "GAS",
+   "code": "D094E265451E834AA0460AF9342B62DB",
+   "nota": "[Stanley (2), Cacau (2), Sadac, Willer]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2007-05-19",
+   "mandante": "Roraima",
+   "placar": "2-0",
+   "visitante": "River",
+   "code": "EAE5A88999C1711E307CA1D0DDF88B9A",
+   "nota": "[Rigoberto, Castrinho]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2007-05-26",
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "Rio Negro",
+   "code": "07257BDF44C3BC7B2E810BA1C96E14D0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2007-05-26",
+   "mandante": "Baré",
+   "placar": "2-0",
+   "visitante": "São Raimundo",
+   "code": "33FA2439E93C41AC1ED973C1D531E84F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2007-06-02",
+   "mandante": "Baré",
+   "placar": "2-2",
+   "visitante": "Roraima",
+   "code": "E72A7C16390BDBF27A19AA002CDA73EA",
+   "nota": "[Pro 0-1] [Stanley (2) | Diogo, Izaías, Rigoberto 105+2] [Atlético Roraima campeão do 2º turno e consequentemente campeão roraimense]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=4D9BAE217465738FFD492E35ED11D15C&lang=pt-br",
+ "campeao": "Roraima",
+ "vice": "Baré"
+}

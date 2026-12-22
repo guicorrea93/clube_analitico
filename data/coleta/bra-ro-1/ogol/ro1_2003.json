@@ -1,0 +1,32 @@
+[
+{
+"id": "5636328",
+"data": "2003-06-08",
+"hora": null,
+"mandante": "CFA",
+"visitante": "União Cacoalense",
+"mandante_id": "3190",
+"visitante_id": "3514",
+"gols_mandante": 1,
+"gols_visitante": 1,
+"resultado": "1-1",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2003-06-08-cfa-uniao-cacoalense/5636328"
+},
+{
+"id": "5636329",
+"data": "2003-06-15",
+"hora": null,
+"mandante": "União Cacoalense",
+"visitante": "CFA",
+"mandante_id": "3514",
+"visitante_id": "3190",
+"gols_mandante": 3,
+"gols_visitante": 2,
+"resultado": "3-2",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2003-06-15-uniao-cacoalense-cfa/5636329"
+}
+]

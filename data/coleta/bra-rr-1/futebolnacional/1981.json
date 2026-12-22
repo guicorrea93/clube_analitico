@@ -1,0 +1,40 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "10",
+ "completude": "63.79",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Carlos Santos Jr. Fonte: Jornal dos Sports (18/12 e 22/12/1981)",
+ "jogos": [
+  {
+   "fase": "__/__/____ - 1ª Rodada",
+   "data": null,
+   "mandante": "Roraima",
+   "placar": "2-0",
+   "visitante": "GAS",
+   "code": "83945224017F0E79620D0BFD673FB032",
+   "nota": "[Querido, Tevaldo]"
+  },
+  {
+   "fase": "__/__/____ - 1ª Rodada",
+   "data": "1981-12-18",
+   "mandante": "São Raimundo",
+   "placar": "5-0",
+   "visitante": "GAS",
+   "code": "5B763B285D744D42003F5354AF058A50",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 1ª Rodada",
+   "data": "1981-12-22",
+   "mandante": "Roraima",
+   "placar": "2-1",
+   "visitante": "São Raimundo",
+   "code": "4D39A26D3CED9C1ED90E34E6508A2EDB",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F2BD65CDD87F810730130238CA979EDC&lang=pt-br",
+ "campeao": "Roraima",
+ "vice": "São Raimundo"
+}

@@ -1,0 +1,130 @@
+{
+ "jogos_registrados": "13",
+ "jogos_com_resultado": "11",
+ "gols": "36",
+ "completude": "60.15",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Gerson Rodrigues Fonte: Folha de Boa Vista",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1985-05-17",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Roraima",
+   "code": "5E5B2F65C831C575767A7691DEE6D616",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1985-05-19",
+   "mandante": "Rio Negro",
+   "placar": "2-1",
+   "visitante": "GAS",
+   "code": "41021E541E6E80CD5AD73E2A27D092BB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1985-05-22",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Baré",
+   "code": "E6E05F636AF4125FB42B7C2B73059747",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1985-05-24",
+   "mandante": "GAS",
+   "placar": "2-1",
+   "visitante": "Roraima",
+   "code": "F48452DC74D81531D92AD813EE3DF1E5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1985-05-26",
+   "mandante": "São Raimundo",
+   "placar": "2-1",
+   "visitante": "Progresso",
+   "code": "94E21788879293D916EDF761545E93E3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1985-05-28",
+   "mandante": "Baré",
+   "placar": "5-3",
+   "visitante": "São Raimundo",
+   "code": "8696C586FCBF66D3DC039155ABE44DE0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1985-06-04",
+   "mandante": "Rio Negro",
+   "placar": "4-1",
+   "visitante": "Progresso",
+   "code": "52947F67548B4B129C47B222DE58A7CB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1985-06-05",
+   "mandante": "São Raimundo",
+   "placar": "3-1",
+   "visitante": "GAS",
+   "code": "BF29508CFF9A24E5A4D6D0279D02055B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1985-06-07",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Progresso",
+   "code": "F089A08A22586B216AB1C4471920AC05",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1985-06-12",
+   "mandante": "Roraima",
+   "placar": "2-1",
+   "visitante": "Baré",
+   "code": "B72F10C8C210EDEC01D61812D8B77571",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1985-10-13",
+   "mandante": "Roraima",
+   "placar": "2-0",
+   "visitante": "Rio Negro",
+   "code": "0741DFDAFD6F58C4CA3919A45A144F39",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1985-12-12",
+   "mandante": "São Raimundo",
+   "placar": "-",
+   "visitante": "Náutico",
+   "code": "8C5C343000E3392A99D94763AE118676",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1985-12-12",
+   "mandante": "Baré",
+   "placar": "-",
+   "visitante": "River",
+   "code": "EFDEDA60C809DBF07E958326C3DED113",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B1C85DAA442D7D29B8620064BADEC674&lang=pt-br",
+ "campeao": "River",
+ "vice": "-"
+}

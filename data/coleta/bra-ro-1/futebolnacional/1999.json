@@ -1,0 +1,355 @@
+{
+ "jogos_registrados": "38",
+ "jogos_com_resultado": "38",
+ "gols": "109",
+ "completude": "55.50",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-01",
+   "mandante": "Guajará",
+   "placar": "1-1",
+   "visitante": "Porto Velho FC",
+   "code": "C5D2AA2572A7C12351B30B5B1460D6D0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-01",
+   "mandante": "Ouro Preto",
+   "placar": "1-0",
+   "visitante": "Jaru",
+   "code": "7DC4EEEAA1C0718D7AB5DD822DCB39B1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-01",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Ji-Paraná",
+   "code": "4116C8EF4166E0E0CE5D2AFA35994B8C",
+   "nota": "[Dúvida] [1x1 ou 0x0 (?)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-01",
+   "mandante": "Genus Rondoniense",
+   "placar": "3-3",
+   "visitante": "Cruzeiro",
+   "code": "82F905D9FDCE28CE97FBD4A86BD5B095",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-08",
+   "mandante": "Cruzeiro",
+   "placar": "2-0",
+   "visitante": "Guajará",
+   "code": "3E5336712B52A278B2D8F8EAA9D03BBF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-08",
+   "mandante": "Ji-Paraná",
+   "placar": "0-0",
+   "visitante": "Ouro Preto",
+   "code": "B59A7DC0F46530EB3039248E9DA346F9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-08",
+   "mandante": "União Cacoalense",
+   "placar": "0-1",
+   "visitante": "Pinheiros",
+   "code": "93D780D097A7A50474816B6B45F43D50",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-15",
+   "mandante": "Jaru",
+   "placar": "1-3",
+   "visitante": "Pinheiros",
+   "code": "687042A63B36C6385410D55BA0439485",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-15",
+   "mandante": "Porto Velho FC",
+   "placar": "1-4",
+   "visitante": "Genus Rondoniense",
+   "code": "076C4D21D7BC4BAEDB8F66510A7732F8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-15",
+   "mandante": "União Cacoalense",
+   "placar": "0-3",
+   "visitante": "Ji-Paraná",
+   "code": "743C527F59AF46F6A8D77BFADF0972E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-22",
+   "mandante": "Cruzeiro",
+   "placar": "3-0",
+   "visitante": "Porto Velho FC",
+   "code": "7A3AE47EFA198860B74CDAB28ACD36B4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-22",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Ouro Preto",
+   "code": "EA7A4BD38F3320F5D6781AC9CA9907B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-22",
+   "mandante": "Jaru",
+   "placar": "1-1",
+   "visitante": "União Cacoalense",
+   "code": "6F01F731D7BF17322B04FC311D710E8A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-26",
+   "mandante": "Ji-Paraná",
+   "placar": "3-0",
+   "visitante": "Jaru",
+   "code": "B1085BADCC0D8AEB435F9597CD5A3098",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-29",
+   "mandante": "Guajará",
+   "placar": "4-5",
+   "visitante": "Genus Rondoniense",
+   "code": "34273273C6553ED34D720D04E58312FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-08-29",
+   "mandante": "Ouro Preto",
+   "placar": "7-0",
+   "visitante": "União Cacoalense",
+   "code": "0D50C3B5507B151DA2B53B9C7648EC12",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-05",
+   "mandante": "Genus Rondoniense",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "code": "705294B2D9DE4CA2B16AFA223EAF57EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-05",
+   "mandante": "Jaru",
+   "placar": "0-1",
+   "visitante": "Ouro Preto",
+   "code": "AB436221CACAF39ED6D9B0BBE1D9F0F4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-05",
+   "mandante": "Pinheiros",
+   "placar": "3-0",
+   "visitante": "União Cacoalense",
+   "code": "A1A7D9DBF1194C26CC4A16D21E53731A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-12",
+   "mandante": "Ji-Paraná",
+   "placar": "2-1",
+   "visitante": "Pinheiros",
+   "code": "C660BBDBF7DFFB50DAFBA10DA0AE15F0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-12",
+   "mandante": "União Cacoalense",
+   "placar": "1-1",
+   "visitante": "Jaru",
+   "code": "854A2DF3B5E0E2FE38A1086A6AC8BBEB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-12",
+   "mandante": "Porto Velho FC",
+   "placar": "2-2",
+   "visitante": "Guajará",
+   "code": "AB49AB87300135949C6485ED221BAD17",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-15",
+   "mandante": "Ouro Preto",
+   "placar": "0-0",
+   "visitante": "Ji-Paraná",
+   "code": "65C749CF79DAC7C5BD0175DFAE1D7191",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-19",
+   "mandante": "Genus Rondoniense",
+   "placar": "4-0",
+   "visitante": "Porto Velho FC",
+   "code": "78803E495A1CA7F4D72A26279E6389C2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-19",
+   "mandante": "Guajará",
+   "placar": "3-3",
+   "visitante": "Cruzeiro",
+   "code": "5E98A50FABAD2EAB94876F7E8F83D46F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-19",
+   "mandante": "Pinheiros",
+   "placar": "3-0",
+   "visitante": "Jaru",
+   "code": "03F47898F5D4493AE8D39AEDDAE9E5A0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-26",
+   "mandante": "Cruzeiro",
+   "placar": "5-2",
+   "visitante": "Porto Velho FC",
+   "code": "51CAF174349D3710996C89761FDAE71B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-09-26",
+   "mandante": "Ouro Preto",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "AF4D491841ABC9859D1A61DD6CF4DD00",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-10-03",
+   "mandante": "União Cacoalense",
+   "placar": "3-3",
+   "visitante": "Ouro Preto",
+   "code": "D98114E7E49AC0E16434C808457A95E9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-10-03",
+   "mandante": "Genus Rondoniense",
+   "placar": "3-0",
+   "visitante": "Guajará",
+   "code": "BC6DADF5BDB35D6330E9849ED8322B61",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-10-05",
+   "mandante": "Ji-Paraná",
+   "placar": "WO-0",
+   "visitante": "União Cacoalense",
+   "code": "5CCEA878458FFA806E704237B804D77B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1999-10-07",
+   "mandante": "Jaru",
+   "placar": "0-3",
+   "visitante": "Ji-Paraná",
+   "code": "37A575D490BA200348E604511D037CF9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-10-10",
+   "mandante": "Pinheiros",
+   "placar": "3-1",
+   "visitante": "Genus Rondoniense",
+   "code": "74A6D1B6DED56977EC833BF552B0D728",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-10-14",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Ji-Paraná",
+   "code": "7CBC26B7E8217ADD4054F88ACB7146A4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-10-17",
+   "mandante": "Genus Rondoniense",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "FE233BA60A2C4EA185E8B1693F5A8C39",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1999-10-17",
+   "mandante": "Ji-Paraná",
+   "placar": "2-0",
+   "visitante": "Cruzeiro",
+   "code": "092ED296276450B352303F8AB689CFCC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1999-10-24",
+   "mandante": "Ji-Paraná",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "664B520E28C36597A5AEDA11D278CDF2",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1999-10-31",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Ji-Paraná",
+   "code": "147AB904A6211009CA02FFF7953C0178",
+   "nota": "[Bilu 43 | Rivair 22] [O Ji-Paraná sagrou-se campeão Rondoniense de 1999.]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EB02E5D483F06E7724EDAD67AA66920A&lang=pt-br",
+ "campeao": "Ji-Paraná",
+ "vice": "Pinheiros"
+}

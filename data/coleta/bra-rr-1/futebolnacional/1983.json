@@ -1,0 +1,148 @@
+{
+ "jogos_registrados": "15",
+ "jogos_com_resultado": "11",
+ "gols": "24",
+ "completude": "63.62",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Gerson Rodrigues Fonte: Folha da Boa Vista de 23/12/1983",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Baré",
+   "placar": "3-0",
+   "visitante": "São Raimundo",
+   "code": "B80AE3927EC138F29DE3591FE655EF53",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1983-10-19",
+   "mandante": "River",
+   "placar": "2-1",
+   "visitante": "São Raimundo",
+   "code": "024ADE89A4E822F65516112284D894B5",
+   "nota": "[Né 05c, Wilson 14 | Cleber 89]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1983-10-30",
+   "mandante": "River",
+   "placar": "2-0",
+   "visitante": "Progresso",
+   "code": "721A99E6CE7BE22A6C290D9638927BF4",
+   "nota": "[Dé 02, Cândido 17]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1983-11-13",
+   "mandante": "GAS",
+   "placar": "3-0",
+   "visitante": "Baré",
+   "code": "68468E15F2E5F143CF2310B8F10EC824",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1983-11-20",
+   "mandante": "Baré",
+   "placar": "-",
+   "visitante": "Rio Negro",
+   "code": "39D95676611FE74CF09746DB89F66D14",
+   "nota": "[Dúvida] [Baré venceu. Data incerta]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1983-11-23",
+   "mandante": "Baré",
+   "placar": "2-1",
+   "visitante": "Progresso",
+   "code": "B2E05B0189D9928D09A0B3062B9BCE3A",
+   "nota": "[Ramalho 22, Romildo 29 | Evano 34]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1983-11-23",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Rio Negro",
+   "code": "33A4ABAC21F5833D73ECECDEF0661507",
+   "nota": "[Paulo Henrique 34, Téo 50]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1983-11-27",
+   "mandante": "Baré",
+   "placar": "-",
+   "visitante": "Náutico",
+   "code": "7D0A8C2C0A85E2D6A45516F9A1178100",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1983-11-27",
+   "mandante": "River",
+   "placar": "-",
+   "visitante": "Roraima",
+   "code": "CBFB238E7247DC71298D2454D31E0382",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1983-12-03",
+   "mandante": "Roraima",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "code": "2465A8DC18F48A108E4ADF2230015EC6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1983-12-03",
+   "mandante": "River",
+   "placar": "1-0",
+   "visitante": "Baré",
+   "code": "990261282960E00650BA32531D3F205B",
+   "nota": "[Cândido]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1983-12-06",
+   "mandante": "Baré",
+   "placar": "3-1",
+   "visitante": "Náutico",
+   "code": "27E94E02D2E1471DDAD15C52F7FE0C8C",
+   "nota": "[Gilvandro (2) 38, 43c]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1983-12-06",
+   "mandante": "Roraima",
+   "placar": "-",
+   "visitante": "River",
+   "code": "801BF20D731A2B6DABDD274587B62E3A",
+   "nota": "[Dúvida] [Roraima venceu]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1983-12-14",
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "Baré",
+   "code": "BEC8DEA5880CECD92507046D70155DFA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1983-12-14",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "River",
+   "code": "9EA2C4376D79ECE5CAC2D4E07A47E6E7",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D62E88F0DB9C4247B7CA3B8D1BE4DBEF&lang=pt-br",
+ "campeao": "Roraima",
+ "vice": "Náutico"
+}

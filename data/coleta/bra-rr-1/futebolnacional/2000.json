@@ -1,0 +1,112 @@
+{
+ "jogos_registrados": "11",
+ "jogos_com_resultado": "11",
+ "gols": "49",
+ "completude": "55.00",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-20",
+   "mandante": "GAS",
+   "placar": "0-3",
+   "visitante": "Rio Negro",
+   "code": "BAB76D9464CA3042389C2164DDE10B30",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-20",
+   "mandante": "Progresso",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "code": "3DDC9941F02411E82E174C312CBA8749",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-27",
+   "mandante": "Baré",
+   "placar": "6-0",
+   "visitante": "GAS",
+   "code": "9CEEA016D73011AA979F742C6CD024E7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-05-27",
+   "mandante": "Roraima",
+   "placar": "3-2",
+   "visitante": "São Raimundo",
+   "code": "5BCD29E24237EDFB433FF951F5A3DE81",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-03",
+   "mandante": "Rio Negro",
+   "placar": "2-2",
+   "visitante": "Baré",
+   "code": "3B000E7DFFE5461F6987613FB325722C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-10",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "São Raimundo",
+   "code": "CD93378A966C71182595274ED70BA705",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-10",
+   "mandante": "Rio Negro",
+   "placar": "3-2",
+   "visitante": "Progresso",
+   "code": "59853FF1F65FA096FBC9100821CA1A59",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-19",
+   "mandante": "Progresso",
+   "placar": "0-4",
+   "visitante": "Baré",
+   "code": "110D6FA3180727428052A128C3FA4A9E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-19",
+   "mandante": "Roraima",
+   "placar": "3-2",
+   "visitante": "GAS",
+   "code": "57EA807B4B5528586AF04781C6C0523B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-22",
+   "mandante": "Progresso",
+   "placar": "4-5",
+   "visitante": "Roraima",
+   "code": "88CC71AD6722498BB97EFFDDFCEB0EDE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-06-22",
+   "mandante": "São Raimundo",
+   "placar": "2-4",
+   "visitante": "Baré",
+   "code": "6408C8CEFB164AD137A992594FEC3C20",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3DA127C41803C98515DB8C4EBDDC99DB&lang=pt-br",
+ "campeao": "Rio Negro",
+ "vice": "Roraima"
+}

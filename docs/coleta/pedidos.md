@@ -2693,3 +2693,164 @@ Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pel
    1976, em que a federação tirou pontos do CEUB (1976: o CEUB vai para o fim da classificação, `NO_FIM`).
 8. **Próximos campeonatos:** o Piauiense (`bra-pi-1`, 20º do RNF) e os outros estaduais que faltam, com o escopo de cada
    um esperando o Guilherme.
+
+## Recado de fim de coleta — bra-rr-1 (Roraimense) — 22/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 22/12.
+
+1. **O que foi feito:**
+   - **Números:** 73 edições (1946, 1948-1956, 1960-1965, 1967-1970 e 1974-2026), 44 com jogos e 29 só com campeão e vice;
+     1.000 jogos; 15 clubes (6 novos no banco); gols com autor: 49% (1.779 de 3.641); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesr/rr{ano}.htm` e `rr199597.htm`, 38 páginas, mais `rrcamp.htm` e `rrtops.htm`; o site
+     não respondeu em 22/12 e todas vieram do Internet Archive, as mesmas cópias da pesquisa, `rsssfbrasil/origem.json`);
+     ogol (jogos de 2008 a 2026; as edições de 1960-2007 do ogol estão vazias); Futebol Nacional (1983 e 1984, sem página;
+     1954, 2021 e 2024, D-60; 2023, 2025 e 2026, sem página; o resumo da competição como 3ª lista); Wikipédia pt (campeão e
+     vice, seção "O Estadual").
+   - **Código:** `coleta/bra-rr-1/`, copiado do Sergipano. Novidades: a `rr199597.htm` traz 1995, 1996 e 1997 (cada
+     temporada lê o seu pedaço, `rsssf_rr1._texto`; 1997 vem da `rr1997.htm`); os dois turnos ("FIRST STAGE" / "SECOND
+     STAGE", com fases, semifinal e final dentro) em 2000 e de 2005 a 2022 (`rsssf_rr1.ANOS_TURNOS`, com a final do
+     campeonato em `FIM_DOS_TURNOS` como regex: "LEAGUE FINALS:", "FINAL STAGE:", "FINAL PLAYOFF:", "Final"); 1997 por
+     função própria (`_turnos_1997`); os acentos perdidos das páginas de 2000-2007 (`_ACENTOS_PERDIDOS`); a lista de
+     artilheiros com o empate nas linhas de baixo, sem os gols (`pacote.artilheiros`).
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 73 edições, 1.000 jogos, 6 clubes novos, nenhuma trava (aviso: 1 clube sem cidade, o São
+   Paulo-RR, só no pódio de 1955).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-rr-1` (competição nova: nome curto "Roraimense", região RR);
+   - nenhum título dividido; 29 edições só com campeão e vice (21 delas sem vice);
+   - os W.O. vêm como "awd" sem gols (D-59 A), 6 jogos;
+   - o River-RR (15722, ogol) entra no cadastro comum por esta coleta.
+5. **Decisões:**
+   - **Escopo (Guilherme, 22/12, com as recomendações):** 1946 entra com nota; 1957, 1958, 1972 e o amador de 1995 ficam de
+     fora; 1989 e 1994 só com o pódio; 1976 Atlético Roraima, com nota (a Wikipédia dá o Baré).
+   - **Mudou na construção:** 2023, 2025 e 2026 pelo Futebol Nacional (o escopo previa a página da RSSSF ou o ogol; as
+     páginas não vieram e o calendário do ogol de 2023 não separa os dois turnos); o 1999 da página tem o 3-3 da final já
+     com a prorrogação (o 1-1 não se soma, pela Wikipédia e pelo Futebol Nacional); o jogo GAS 2-1 Rio Negro de 2020
+     (interrompido em 14/03 e concluído em 05/11) fica uma vez só, em 14/03 (`OGOL_IGNORAR`).
+   - **Campeão:** pelas três listas; à mão 1954 e 1967 (Baré, Wikipédia e Futebol Nacional) e 2025-2026 (GAS; a lista da
+     RSSSF vai até 2024); o 1995 "doubtful" da lista (River, amador) sai.
+   - **Vice:** por duas das três fontes; VICE_PELA_WIKI (1986: Náutico, sem final), VICES_MANUAIS (2003: Baré, Wikipédia e
+     Futebol Nacional, contra a final da página), SEM_VICE (1954, 1974 e 1985).
+   - **Decisão nova, pela recomendação mais conservadora:** 2003 — a Wikipédia (final 4-1 contra o Baré) e o Futebol
+     Nacional dão o Baré de vice, mas a página da RSSSF põe o São Raimundo na final (4-1) e o Baré em 3º na 2ª fase.
+     Ficou a regra das duas das três (o Baré), com nota; **o Guilherme pode preferir o São Raimundo (o finalista da
+     página) ou deixar sem vice**.
+   - **Identidade dos clubes:**
+     - "Roraima" é o Atlético Roraima (3440); "Sampaio", "Grêmio", "Gremio (GAS)" e "Grêmio Sampaio" são o GAS (15721);
+     - o River Esporte Clube (15722, fundado em 1973) desde 1974 ("RÍVER Esporte Clube" no cabeçalho);
+     - só pela RSSSF, com código `rs-rr1-`: Flamengo (1961), Operário (1953-1954), Rio Branco (1952-1961, campeão de 1952),
+       São Francisco (1974-1978, campeão de 1974) e São Paulo (vice de 1955); nenhum casado com os homônimos de outros
+       estados (Flamengo-RJ, Rio Branco-AC, São Paulo FC...);
+     - cidades de 4 deles pelas páginas (`cidades_rsssf.csv`: todos de Boa Vista).
+   - **Datas corrigidas:** nenhuma (`datas_corrigidas.csv` não foi preciso); 1961: "[unknown dates]" vira "[unknown]" (os 17
+     jogos sem data ficavam com a de 04/06, do 1º jogo).
+6. **O que não deu e pendências:**
+   - **RSSSF fora do ar:** reconferir todas as páginas com o site; baixar a de 2026 (a `current.htm` a liga), a de 2025 (a
+     página de 2024 a liga) e, se existir, a de 2023 (a lista a liga; o Internet Archive só tem um 404, de 2023).
+   - **Cidade do GAS e do Náutico:** o cadastro comum (e o ogol) dá Caracaraí aos dois, mas eles são de Boa Vista; só
+     fizeram parcerias com Caracaraí (Náutico 2012-2016, GAS 2018-2023, pela Wikipédia; a RSSSF diz que o Náutico "se
+     mudou"). A cidade única fica errada para os jogos antigos: **a decidir pelo Guilherme** (não mexi no cadastro).
+   - **2003:** o vice (ver o item 5).
+   - **1999:** a final de volta é de 27/06 na página e de 09/07 no Futebol Nacional (ficou a da página).
+   - **30 jogos sem data:** 1961 (17), 1974 (7, a página só traz os jogos do campeão), 1984 (3), 1978, 1981 e 1983 (1 cada).
+   - **Sem cidade:** São Paulo-RR (só no pódio de 1955).
+   - **2ª divisão, Torneio Início, turnos e a seletiva da Série D:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:** as tabelas que não batem (16, contra 75 que batem): 1986 (a página diz que faltam
+   resultados), 1999, 2000, 2006 e 2012 (W.O. sem gols), 2004 e 2005 (gols e vitórias da tabela diferentes dos jogos); as fases dos anos
+   de turnos (2000 e 2005-2022) e de 1978, 1981 e 1997; o 1974 (jogos do campeão sem data e sem fase).
+8. **Próximos campeonatos:** os outros estaduais que faltam (PI, ES, TO, AC, RO, AP), na construção em lotes do Guilherme;
+   a reconferência das páginas do Internet Archive quando a RSSSF voltar.
+
+## Recado de fim de coleta — bra-ro-1 (Rondoniense) — 22/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 22/12.
+
+1. **O que foi feito:**
+   - **Números:** 82 edições (1945 a 2026; 1945-1990 é a era amadora), 49 com jogos e 33 só com campeão e vice; 2.097
+     jogos; 67 clubes (49 novos no banco); gols com autor: 34% (1.997 de 5.820); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesr/ro{ano}.htm`, 44 páginas, mais `rocamp.htm` e `rotops.htm`; o site parou de
+     responder no começo da construção e voltou depois: as páginas vieram dele, menos a `ro1998.htm` e a `ro1999.htm`, que
+     no site são o "Rondônia - Feminino" (atualizado em 15/09/2024) e ficam com as cópias antigas do masculino, do Internet
+     Archive, `rsssfbrasil/origem.json`); ogol (jogos de 1991 e de 2007 a 2026; 2002-2004 só as finais; as edições
+     amadoras do ogol estão vazias); Futebol Nacional (1982-1984 e 1987, sem página; 2023, D-60; 2025, sem página; as
+     datas que faltam em 1999 e 2000; o resumo como 3ª lista); Wikipédia pt (campeão e vice).
+   - **Código:** `coleta/bra-ro-1/`, copiado do Sul-Mato-Grossense. A tabela da Wikipédia tem duas partes (a "Fase amadora",
+     com a liga de cada linha: em 1982, 1984 e 1985 vale a do estadual, "T.E.R."/"C.E.R.", e não a do Campeonato Municipal
+     de Porto Velho; a "Fase profissional", com a coluna "Final" entre o campeão e o vice: `importar.campeoes`); as
+     vitórias sem placar ("bt", "[Ferroviário won]") como "awd" com o vencedor na nota; as observações da era amadora em
+     todas as edições de 1945 a 1990 (`importar.OBS_EDICAO`).
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 82 edições, 2.097 jogos, 49 clubes novos, nenhuma trava (aviso: 10 clubes sem cidade).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-ro-1` (competição nova: nome curto "Rondoniense", região RO);
+   - 1945-1990: era amadora (observação da competição e de cada edição); 33 edições só com o campeão, sem vice (nenhuma
+     com duas fontes que concordem); 1946 e 1955 também sem vice;
+   - 1987 só com o Ferroviário (decisão do Guilherme; nota sobre o São Paulo de Ji-Paraná); 1988 e 1990 com o campeão
+     pela Wikipédia e pelo Futebol Nacional (a RSSSF diz "not disputed");
+   - os W.O. e as vitórias sem placar vêm como "awd" sem gols (D-59 A), 48 jogos; 2 jogos "n/p";
+   - 1998 com 2 pontos por vitória (a página: "2 points for win").
+5. **Decisões:**
+   - **Escopo (Guilherme, 22/12):** 1945-2026 com a liga de Porto Velho e 1988/1990; o Torneio Territorial fora; 1987 só
+     o Ferroviário; 1987 com os 9 jogos do Futebol Nacional.
+   - **Mudou na construção:** 2024 e 2026 pelas páginas da RSSSF (o site voltou; o escopo previa o Futebol Nacional);
+     2023 continua pelo Futebol Nacional (a página do site, de 13/03/2023, tem 12 dos 36 jogos); 1985: o Flamengo 1-1
+     Vera Cruz que o Vera Cruz abandonou e a federação deu ao Flamengo entra como vitória sem gols (a tabela da página conta
+     a vitória; o placar de campo vai na nota); 1954: o "Ferroviário x Ipiranga" que a própria página dá como dúvida
+     ("Ipiranga most likely won") fica de fora; 1995: os jogos da SE Rondoniense, desclassificada e com todos os jogos
+     anulados, ficam de fora (`importar.RSSSF_FORA`).
+   - **Campeão:** pelas três listas; à mão 1987 (Ferroviário), 1988 (Paulistano), 1990 (Ferroviário), 2025 e 2026 (a
+     lista vai até 2024).
+   - **Vice:** por duas das três fontes; VICE_PELA_WIKI (1992 Grêmio e 1993 Porto Velho FC: Wikipédia e Futebol Nacional;
+     1996 Cruzeiro: Wikipédia e a classificação final da página), VICES_MANUAIS (1985 Ferroviário: Futebol Nacional e a
+     classificação final da página) e SEM_VICE (1946: Wikipédia Operário x tabela Nacional; 1955: só a tabela).
+   - **Identidade dos clubes:**
+     - os Ariquemes: a Sociedade Esportiva Ariquemes (214025, do cadastro comum, `DE_OUTRAS_COLETAS`) em 1992-1995, 2000
+       e 2001 (campeã de 1993 e 1994); o Ariquemes Atlético Clube em 1996 (o "Ariquemes AC" do Futebol Nacional); o
+       Ariquemes FC (11647, de 23/10/1996) de 2008 em diante;
+     - 1991: o ogol põe o Vilhenense Esportivo Clube (223977, de 2017) e o Colorado-RO (102879, de Colorado do Oeste, de
+       2013); a página dá o Clube Atlético Vilhenense e o Esporte Clube Colorado, de Pimenta Bueno (`CORRIGE_OGOL`);
+     - o Porto Velho Futebol Clube (1993-2000, vice de 1993) à parte do Porto Velho EC (234449, de 2018; "Porto Velho" e
+       "Gazin Porto Velho" no Futebol Nacional e na página de 2024, o mesmo clube);
+     - o Jaru Futebol Clube (1993, 1995 e 1999) à parte da AD Jaruense (9780, de 07/09/1995);
+     - os Grêmios: o Grêmio Recreativo de Pimenta Bueno (1985; o "Grêmio" do Futebol Nacional de 1984) e o Grêmio
+       Recreativo e Esportivo de Espigão do Oeste (1992-2000);
+     - o Ajax de Vilhena (2000-2001) à parte do "Ajax" do Futebol Nacional de 1982 (sem cidade);
+     - mesmo clube: Real Desportivo Ariquemes = Real Ariquemes (62320); Ypiranga = Ipiranga; VEC = Vilhena (3535); Genus
+       Rondoniense = Genus (3256); Ulbra = Ulbra-RO (13251); Shallon = Shallom (3479); Morumbi = Armazém Morumbi (76231);
+       Barcelona de Vilhena = Barcelona-RO (209129); Palmares = Palmares-RO (20700, `DE_OUTRAS_COLETAS`);
+     - os clubes de Porto Velho da era amadora (Ypiranga, Botafogo, Vasco da Gama, São Domingos, Nacional, União, Mixto,
+       EC Rondônia, Bancrévea, Independência, Agronômico) entram só pela RSSSF, com "-RO" quando o nome já existe; o
+       Ferroviário (213626), o Moto Clube (37912), o Flamengo (213774) e o Cruzeiro (3216) pelas fichas do ogol;
+     - cidades de 28 clubes que só a RSSSF tem, pelos cabeçalhos e pela frase "all teams from Porto Velho" das páginas
+       (`cidades_rsssf.csv`); a cidade de 3 fichas novas do ogol corrigida para o nome do município
+       (`clubes_ro1.FICHA_CORRIGIDA`: Porto Velho, Colorado do Oeste, Guajará-Mirim).
+   - **Correções nas páginas** (`rsssf_ro1.py`): 1951, 1976 e 1985 ("bt" sem placar); 1954 ("[X won]"); 1975 (o jogo
+     anulado de 21/05 e o W.O. anulado depois, de 01/10, saem; "(rematch)" no nome); 1976 (os desempates de grupo dentro
+     dos grupos; as finais de cada turno com o turno no título; o jogo anulado de 24/06; a 2ª final do 2º turno sem data);
+     1998 (as datas "April 19th:"); 2000 (as rodadas com várias datas ficam sem data; o Futebol Nacional completa 21); as
+     fases de 1955, 1975, 1976, 1992, 1993, 1998, 2004, 2022, 2024 e 2026 em `FASE_ANO`; 7 palavras sem acento.
+   - **ogol ignorado** (`importar.OGOL_IGNORAR`): as finais de 2002 e 2004 (o calendário só tem as finais e elas casavam
+     com jogos da fase anterior) e o Genus 2-2 Rondoniense com a data de 23/02/2016 (é o de 23/06).
+   - **Datas corrigidas** (`datas_corrigidas.csv`, 3): 1999 (a 2ª semifinal, 17/10) e 2018 (Rondoniense x Ji-Paraná, 14/04;
+     Guajará x Vilhenense, 21/04), pelo Futebol Nacional.
+6. **O que não deu e pendências:**
+   - **2000:** 29 jogos sem data (a página dá várias datas por rodada; o Futebol Nacional não tem esses placares);
+   - **outros 6 jogos sem data:** 1973 (a final), 1976 (a 2ª final do 2º turno), 1984 (3) e 1987 (1), sem data também no
+     Futebol Nacional;
+   - **1 caso de clube com 2 jogos no mesmo dia:** Genus em 17/05/2003 (sem Futebol Nacional nesse ano);
+   - **RSSSF:** a `ro1998.htm` e a `ro1999.htm` do site são o feminino (o masculino só no Internet Archive); 2025 sem
+     página (404);
+   - **a revisar:** o Jaru FC x Jaruense (fundado em 07/09/1995, no meio do campeonato de 1995); os dois Grêmios (Pimenta
+     Bueno e Espigão do Oeste) e o "Grêmio" de 1984; o "Ajax" de 1982; o Rio Branco (265780, sem fundação na ficha) de
+     1982-1991; o Real Desportivo x Real Ariquemes (a Wikipédia liga dois artigos);
+   - **sem cidade:** os clubes só do Futebol Nacional de 1982-1984 (Ajax, América (GM), Canarinho, Comercial (V), GESA,
+     Municipal, Operário FC, Pérola do Mamoré, Ypiranga (JP)) e o Paulistano (só no pódio de 1988);
+   - **2ª divisão, Torneio Territorial, Torneio Início e taças:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:**
+   - as tabelas que não batem (42, contra 104 que batem), mais em 1985 (5), 1975 e 2012 (3 cada);
+   - 1975 e 1976 (turnos, W.O., jogos anulados e clubes expulsos; tabelas da página que não fecham) e o jogo de 15/12/1976
+     (Ferroviário 1-2 Ipiranga), que a tabela do 3º turno não conta;
+   - 2020 (as tabelas contam os W.O. como 3-0);
+   - 1991 (as fichas do ogol trocadas pelo CORRIGE_OGOL).
+8. **Próximos campeonatos:** os outros estaduais que faltam (PI, ES, TO, AC, RR, AP), na construção em lotes do
+   Guilherme.

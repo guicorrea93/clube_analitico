@@ -1,0 +1,367 @@
+{
+ "102879": {
+  "id": "102879",
+  "nome_completo": "Associação Atlética de Colorado",
+  "cidade": "Colorado do Oeste",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "2013-01-12",
+  "titulo": "Colorado-RO - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Colorado-RO"
+  ]
+ },
+ "11647": {
+  "id": "11647",
+  "nome_completo": "Ariquemes Futebol Clube",
+  "cidade": "Ariquemes",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1996-10-23",
+  "titulo": "Ariquemes - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Ariquemes"
+  ]
+ },
+ "13251": {
+  "id": "13251",
+  "nome_completo": "Sport Club Ulbra Ji-Paraná",
+  "cidade": "Ji-Paraná",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "2005-04-01",
+  "titulo": "Ulbra-RO - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Ulbra-RO"
+  ]
+ },
+ "15717": {
+  "id": "15717",
+  "nome_completo": "Rolim de Moura Esporte Clube",
+  "cidade": "Rolim de Moura",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": null,
+  "fundacao": "2002-11-04",
+  "titulo": "Rolim de Moura - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Rolim de Moura"
+  ]
+ },
+ "15718": {
+  "id": "15718",
+  "nome_completo": "Clube Atlético Pimentense",
+  "cidade": "Pimenta Bueno",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1987-03-08",
+  "titulo": "Pimentense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Pimentense"
+  ]
+ },
+ "209129": {
+  "id": "209129",
+  "nome_completo": "Barcelona Futebol Clube",
+  "cidade": "Porto Velho",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": null,
+  "fundacao": "2016-10-07",
+  "titulo": "Barcelona-RO - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Barcelona-RO"
+  ]
+ },
+ "213626": {
+  "id": "213626",
+  "nome_completo": "Ferroviário Atlético Clube",
+  "cidade": "Porto  Velho",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1943-07-10",
+  "titulo": "Ferroviário-RO - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Ferroviário-RO"
+  ]
+ },
+ "213774": {
+  "id": "213774",
+  "nome_completo": "Clube de Regatas Flamengo",
+  "cidade": "Porto Velho",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1955-11-15",
+  "titulo": "Flamengo-RO - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Flamengo-RO"
+  ]
+ },
+ "214010": {
+  "id": "214010",
+  "nome_completo": "Associação Beneficente Operário",
+  "cidade": "Colorado d´Oeste",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1983-09-24",
+  "titulo": "Operário-RO - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Operário-RO"
+  ]
+ },
+ "223977": {
+  "id": "223977",
+  "nome_completo": "Vilhenense Esportivo Clube",
+  "cidade": "Vilhena",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "2017-10-10",
+  "titulo": "Vilhenense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Vilhenense"
+  ]
+ },
+ "234449": {
+  "id": "234449",
+  "nome_completo": "Gazin Porto Velho Esporte Clube",
+  "cidade": "Porto Velho",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": null,
+  "fundacao": "2018-04-23",
+  "titulo": "Gazin Porto Velho EC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Gazin Porto Velho EC",
+   "Porto Velho Esporte Clube"
+  ]
+ },
+ "237494": {
+  "id": "237494",
+  "nome_completo": "Guaporé Futebol Clube",
+  "cidade": "Rolim De Moura",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": null,
+  "fundacao": "2014-04-21",
+  "titulo": "Guaporé - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Guaporé"
+  ]
+ },
+ "24619": {
+  "id": "24619",
+  "nome_completo": "Esporte Clube Espigão",
+  "cidade": "Espigão do Oeste",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "2008-05-07",
+  "titulo": "Espigão - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Espigão"
+  ]
+ },
+ "265780": {
+  "id": "265780",
+  "nome_completo": "Rio Branco Esporte Clube",
+  "cidade": "Ariquemes",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "0000-00-00",
+  "titulo": "Rio Branco-RO - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Rio Branco-RO"
+  ]
+ },
+ "3190": {
+  "id": "3190",
+  "nome_completo": "Clube de Futebol da Amazônia",
+  "cidade": "Porto Velho",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "2001-01-17",
+  "titulo": "CFA - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "CFA"
+  ]
+ },
+ "3216": {
+  "id": "3216",
+  "nome_completo": "Cruzeiro Esporte Clube",
+  "cidade": "Porto Velho",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1963-05-01",
+  "titulo": "Cruzeiro-RO - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Cruzeiro-RO"
+  ]
+ },
+ "3256": {
+  "id": "3256",
+  "nome_completo": "Sport Club Genus de Porto Velho",
+  "cidade": "Porto Velho",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": null,
+  "fundacao": "1991-11-15",
+  "titulo": "Genus - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Genus"
+  ]
+ },
+ "3271": {
+  "id": "3271",
+  "nome_completo": "Guajará Esporte Clube",
+  "cidade": "Guajará-Mirim",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1952-10-31",
+  "titulo": "Guajará - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Guajará"
+  ]
+ },
+ "3316": {
+  "id": "3316",
+  "nome_completo": "Ji-Paraná Futebol Clube",
+  "cidade": "Ji-Paraná",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": null,
+  "fundacao": "1991-04-22",
+  "titulo": "Ji-Paraná - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Ji-Paraná"
+  ]
+ },
+ "3397": {
+  "id": "3397",
+  "nome_completo": "Associação Pinheiros Futebol Clube",
+  "cidade": "Rolim de Moura",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1989-04-01",
+  "titulo": "Pinheiros-RO - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Pinheiros-RO"
+  ]
+ },
+ "3479": {
+  "id": "3479",
+  "nome_completo": "Sport Clube Shallon",
+  "cidade": "Porto Velho",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1991-01-05",
+  "titulo": "Shallon - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Shallon"
+  ]
+ },
+ "3514": {
+  "id": "3514",
+  "nome_completo": "Sociedade Esportiva União Cacoalense",
+  "cidade": "Cacoal",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": null,
+  "fundacao": "1982-01-01",
+  "titulo": "União Cacoalense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "União Cacoalense"
+  ]
+ },
+ "3535": {
+  "id": "3535",
+  "nome_completo": "Vilhena Esporte Clube",
+  "cidade": "Vilhena",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": null,
+  "fundacao": "1991-06-03",
+  "titulo": "Vilhena - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Vilhena"
+  ]
+ },
+ "37912": {
+  "id": "37912",
+  "nome_completo": "Moto Esporte Clube",
+  "cidade": "Porto Velho",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1952-05-13",
+  "titulo": "Moto Clube-RO - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Moto Clube-RO"
+  ]
+ },
+ "62320": {
+  "id": "62320",
+  "nome_completo": "Real Ariquemes Esporte Clube",
+  "cidade": "Ariquemes",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "2011-04-25",
+  "titulo": "Real Ariquemes - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Real Ariquemes"
+  ]
+ },
+ "76231": {
+  "id": "76231",
+  "nome_completo": "Armazém Morumbi Futebol Clube",
+  "cidade": "Guajara Mirim",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1999-03-16",
+  "titulo": "Armazém Morumbi - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Armazém Morumbi"
+  ]
+ },
+ "94626": {
+  "id": "94626",
+  "nome_completo": "Rondoniense Social Clube",
+  "cidade": "Porto Velho",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": null,
+  "fundacao": "2010-03-01",
+  "titulo": "Rondoniense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Rondoniense"
+  ]
+ },
+ "9780": {
+  "id": "9780",
+  "nome_completo": "Associação Desportiva Jaruense",
+  "cidade": "Jaru",
+  "uf": "RO",
+  "estado": "Rondônia",
+  "pais": "Brasil",
+  "fundacao": "1995-09-07",
+  "titulo": "Jaruense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Jaruense"
+  ]
+ }
+}

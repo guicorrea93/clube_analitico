@@ -1,0 +1,32 @@
+[
+{
+"id": "5636332",
+"data": "2002-06-29",
+"hora": null,
+"mandante": "União Cacoalense",
+"visitante": "CFA",
+"mandante_id": "3514",
+"visitante_id": "3190",
+"gols_mandante": 1,
+"gols_visitante": 1,
+"resultado": "1-1",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2002-06-29-uniao-cacoalense-cfa/5636332"
+},
+{
+"id": "5636333",
+"data": "2002-07-07",
+"hora": null,
+"mandante": "CFA",
+"visitante": "União Cacoalense",
+"mandante_id": "3190",
+"visitante_id": "3514",
+"gols_mandante": 2,
+"gols_visitante": 1,
+"resultado": "2-1",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2002-07-07-cfa-uniao-cacoalense/5636333"
+}
+]

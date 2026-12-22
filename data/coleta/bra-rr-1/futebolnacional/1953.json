@@ -1,0 +1,85 @@
+{
+ "jogos_registrados": "8",
+ "jogos_com_resultado": "6",
+ "gols": "30",
+ "completude": "70.29",
+ "artilheiro": null,
+ "observacoes": "Baré campeão e Roraima vice-campeão",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1953-08-30",
+   "mandante": "Roraima",
+   "placar": "12-0",
+   "visitante": "Operário",
+   "code": "F015EDB117244F404D9542F6212C4B3D",
+   "nota": "[Piranha (2), Walter (5), Aderaldo (5)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1953-09-06",
+   "mandante": "Baré",
+   "placar": "4-1",
+   "visitante": "Rio Branco",
+   "code": "AFF067BAED57AA615B475E4B6A639D72",
+   "nota": "[Chico Santos 1T, Bebeto 1T, Chagas 2T, Chico 2T | Sá Barreto 2T]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1953-09-20",
+   "mandante": "Baré",
+   "placar": "8-1",
+   "visitante": "Operário",
+   "code": "A41FCE6B4240647F0A90DEDF4533A8B2",
+   "nota": "[Átino, Chagas (2), Chico (3), Canhotinho, Edson 2Tp | Braulino]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1953-09-27",
+   "mandante": "Roraima",
+   "placar": "-",
+   "visitante": "Rio Branco",
+   "code": "120FBD59F41A14F2EA91D1B4E1D490C7",
+   "nota": "[Dúvida] [Este jogo terminou empatado]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1953-10-04",
+   "mandante": "Rio Branco",
+   "placar": "-",
+   "visitante": "Operário",
+   "code": "FC247E47B2CBA33FF4939FE896230A36",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1953-10-11",
+   "mandante": "Baré",
+   "placar": "1-0",
+   "visitante": "Roraima",
+   "code": "3650064A984A51DE6B25514DC1061897",
+   "nota": "[Chico 1T]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1953-10-18",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Roraima",
+   "code": "1EB64E7D6DE04F4FCFBE9491B5BED813",
+   "nota": "[Nelson]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1953-10-25",
+   "mandante": "Baré",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "01FBF5658C82C65F9D389434463AD933",
+   "nota": "[Caveira 33 | Batata 24]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8BB94BD6FF2D7BA1FA71E200A33ED6AC&lang=pt-br",
+ "campeao": "Baré",
+ "vice": "Roraima"
+}

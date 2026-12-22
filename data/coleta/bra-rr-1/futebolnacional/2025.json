@@ -1,0 +1,292 @@
+{
+ "jogos_registrados": "31",
+ "jogos_com_resultado": "31",
+ "gols": "97",
+ "completude": "78.90",
+ "artilheiro": "Alexsander Coca (Baré), Kanté (São Raimundo) 6 gols",
+ "observacoes": "GAS campeão e Monte Roraima vice-campeão. Real e River desistiram de disputar a competição",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-08",
+   "mandante": "GAS",
+   "placar": "2-0",
+   "visitante": "Baré",
+   "code": "BE3A5BF38EEAA58C681E13AD66E76FF0",
+   "nota": "[João Vitor 04, Raylson 90+5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-08",
+   "mandante": "Náutico",
+   "placar": "1-1",
+   "visitante": "Roraima",
+   "code": "60CC05CFB631B4A9B87DCFBDA8DC619C",
+   "nota": "[Antônio 14 (contra) | Renê 62]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-11",
+   "mandante": "Monte Roraima",
+   "placar": "1-0",
+   "visitante": "Rio Negro",
+   "code": "E06CEC3FEACDA13A89BC67CD65384654",
+   "nota": "[Eric 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "Baré",
+   "placar": "4-0",
+   "visitante": "Rio Negro",
+   "code": "C6B2CC415C0584BFE1A37944ED5962F0",
+   "nota": "[Alexsander Coca (3) 06, 45+2, 64, Anderson Banana 54]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "Progresso",
+   "placar": "1-2",
+   "visitante": "GAS",
+   "code": "FC9DF6C73E44217E3DD55ED57BF5E0AA",
+   "nota": "[Josué 59 | João Vitor (2) 14, 45+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-18",
+   "mandante": "Náutico",
+   "placar": "1-4",
+   "visitante": "Monte Roraima",
+   "code": "D54D86999A867744F62539CD56FF9309",
+   "nota": "[Guilherme Capota 56 | Eric (2) 18, 23, Max Nóbrega 77, Anthony 90+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-22",
+   "mandante": "São Raimundo",
+   "placar": "2-0",
+   "visitante": "Náutico",
+   "code": "979BDB35BAB47D5B30F061304B4349FB",
+   "nota": "[Luã Niger (2) 28, 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-22",
+   "mandante": "GAS",
+   "placar": "0-0",
+   "visitante": "Monte Roraima",
+   "code": "BB59AE6B76B1DD5DC907B8A4BACC9777",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-25",
+   "mandante": "Roraima",
+   "placar": "0-0",
+   "visitante": "Baré",
+   "code": "3243FCBCCCFE4E1EB8309369B9147A91",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-25",
+   "mandante": "Rio Negro",
+   "placar": "0-0",
+   "visitante": "Progresso",
+   "code": "05F75B2192B552AA86FBBB340E1A851B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-01",
+   "mandante": "Monte Roraima",
+   "placar": "1-2",
+   "visitante": "Baré",
+   "code": "B3F93D209731050A81E173118818D43A",
+   "nota": "[Kayo Vieira 81 | Gilberto 36 (contra), Anderson Banana 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-02",
+   "mandante": "GAS",
+   "placar": "1-2",
+   "visitante": "São Raimundo",
+   "code": "F965137341284EF5A9E3D78A2F2D81BA",
+   "nota": "[Railson Queiroz 35 | Kanté 83, Raí 90+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-04",
+   "mandante": "Náutico",
+   "placar": "5-0",
+   "visitante": "Progresso",
+   "code": "14A3023251902E1C8FF9EF00CA3ECBF8",
+   "nota": "[Kauan 31, Matheus 44, Capota 60, Adrianinho 82, Gustavo 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-04",
+   "mandante": "Roraima",
+   "placar": "0-2",
+   "visitante": "Rio Negro",
+   "code": "2C6BE914236852B33B17E86CD14D96C6",
+   "nota": "[Matheus Dantas 07, Carlos Sá 17]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-07",
+   "mandante": "São Raimundo",
+   "placar": "3-0",
+   "visitante": "Progresso",
+   "code": "D5A566814BC426DDD98D1E8B9FDBB6E3",
+   "nota": "[Juninho 37, Kanté 77, Rian 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-08",
+   "mandante": "Monte Roraima",
+   "placar": "3-0",
+   "visitante": "Roraima",
+   "code": "7D8B740E115AB66D67A0A71BE8FAE316",
+   "nota": "[Eric (2) 12, 32, Alvinho 90+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-08",
+   "mandante": "Rio Negro",
+   "placar": "0-4",
+   "visitante": "GAS",
+   "code": "27F073E69C4033428976C2492644B85B",
+   "nota": "[Genilson 37, Nelson Reina 46, Julio 62, Patrick 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-10",
+   "mandante": "Baré",
+   "placar": "4-0",
+   "visitante": "Náutico",
+   "code": "9B7B36E1563534410A8AFD37ED19CF79",
+   "nota": "[Alexsander Coca 06, Pedrinho (2) 53, 80, Ely 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-10",
+   "mandante": "Progresso",
+   "placar": "0-0",
+   "visitante": "Roraima",
+   "code": "630EF87DF384222C2B34AD2499ED32B3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-15",
+   "mandante": "Roraima",
+   "placar": "1-8",
+   "visitante": "GAS",
+   "code": "71CB962A76B52DE8DE94BCDFD57E664C",
+   "nota": "[Bolota 84 | Diego Chapa 08, Raylson (2) 28, 66, Vitinho 33, Xaropinho 40 (contra), João Cardoso 52, Nelson Reina 60, Marudá 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-15",
+   "mandante": "Baré",
+   "placar": "2-0",
+   "visitante": "São Raimundo",
+   "code": "C2594F5C70696E697D15252A49FF6EDB",
+   "nota": "[Pedrinho 45, Anderson Banana 90+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-18",
+   "mandante": "Progresso",
+   "placar": "0-2",
+   "visitante": "Monte Roraima",
+   "code": "EE8BABC34446ACE2EF8D32C14652AFFD",
+   "nota": "[Josué 34 (contra), Roney 57]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-18",
+   "mandante": "Rio Negro",
+   "placar": "5-1",
+   "visitante": "Náutico",
+   "code": "5A61469CEFD5EC0CFBB996923D76686A",
+   "nota": "[Giovanni 14, Matheus Dantas (2) 45+1, 51, Mendes (2) 90+2, 90+4 | Kauan 30]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-22",
+   "mandante": "Náutico",
+   "placar": "1-6",
+   "visitante": "GAS",
+   "code": "759D7E49340A839901048E076750B31B",
+   "nota": "[Matheus Julio 06 | Diego Chapa 16, Romário 37, Railson Queiroz (3) 44, 56, 81, Josivan 88]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-22",
+   "mandante": "Rio Negro",
+   "placar": "2-1",
+   "visitante": "São Raimundo",
+   "code": "075E6144F48394D676270E553089A9B1",
+   "nota": "[Matheus Dantas (2) 52, 54 | Marcos Felipe 42]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-24",
+   "mandante": "Roraima",
+   "placar": "1-6",
+   "visitante": "São Raimundo",
+   "code": "E1BFE1AF320FDB9127584E40FD83A84B",
+   "nota": "[Dudu 90+3 | Kanté (3) 06, 30, 57, Guigui 19, Ygor 23, Maicon Firmino 34]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-26",
+   "mandante": "Progresso",
+   "placar": "0-7",
+   "visitante": "Baré",
+   "code": "AB8C1B96263B0393526E2452198C4616",
+   "nota": "[Maicon Marinho (2) 18, 41, Matheus Santos (2) 38, 46, Di Santo 55, Alexsander Coca (2) 79, 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-26",
+   "mandante": "São Raimundo",
+   "placar": "1-1",
+   "visitante": "Monte Roraima",
+   "code": "D782BC9571383544AFD3BADCF47854E6",
+   "nota": "[Raí 86 | Iury Tanque 45+2]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "2025-03-29",
+   "mandante": "GAS",
+   "placar": "2-1",
+   "visitante": "São Raimundo",
+   "code": "2B3EEADCACD770C2EDB3DCC31E0E6A5D",
+   "nota": "[Mateus Lopes 45+3, Railson Queiroz 66 | Kanté 24]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "2025-03-29",
+   "mandante": "Baré",
+   "placar": "0-1",
+   "visitante": "Monte Roraima",
+   "code": "7F70EFFB4E5E521250F48FE58F8374C7",
+   "nota": "[Luiz Gustavo 45]"
+  },
+  {
+   "fase": "Final",
+   "data": "2025-04-05",
+   "mandante": "GAS",
+   "placar": "1-1",
+   "visitante": "Monte Roraima",
+   "code": "BD1ABF64A57B78838E4033707E8C39BF",
+   "nota": "[Pen 4-3] [Genilson 46 | Raimundinho 53]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=AC815EBFE76CC87E533AABCCE7CCC2C7&lang=pt-br",
+ "campeao": "GAS",
+ "vice": "Monte Roraima"
+}

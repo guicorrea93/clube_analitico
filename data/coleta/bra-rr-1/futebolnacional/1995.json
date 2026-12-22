@@ -1,0 +1,103 @@
+{
+ "jogos_registrados": "10",
+ "jogos_com_resultado": "10",
+ "gols": "26",
+ "completude": "56.00",
+ "artilheiro": "Souza (Atlético Roraima) 7 gols",
+ "observacoes": "Primeiro campeonato da era profissional. O River, Náutico, GAS, São Raimundo e Rio Negro disputaram o campeonato amador.",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1995-05-28",
+   "mandante": "Baré",
+   "placar": "4-0",
+   "visitante": "Progresso",
+   "code": "80EB048CB34A5306577C6909806C912F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1995-06-04",
+   "mandante": "Roraima",
+   "placar": "0-0",
+   "visitante": "Progresso",
+   "code": "5C8E094D59E951E25CF90941593780AF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1995-06-11",
+   "mandante": "Baré",
+   "placar": "1-1",
+   "visitante": "Roraima",
+   "code": "F3E9D2B59BD5D4062190A28285DE5FF4",
+   "nota": "[Baré campeão do 1o. turno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1995-06-18",
+   "mandante": "Roraima",
+   "placar": "1-1",
+   "visitante": "Progresso",
+   "code": "C7D75A0F8388246C2CF33F01177A1709",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1995-06-24",
+   "mandante": "Baré",
+   "placar": "2-0",
+   "visitante": "Progresso",
+   "code": "43FE1F250F01EA96FA121B0B6EBBFF5C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1995-07-02",
+   "mandante": "Roraima",
+   "placar": "1-0",
+   "visitante": "Baré",
+   "code": "1DC477B9DB75B76EFC65BD955B48000C",
+   "nota": "[Roraima campeão do 2o. turno]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1995-07-09",
+   "mandante": "Roraima",
+   "placar": "2-1",
+   "visitante": "Progresso",
+   "code": "0062E7D3DC40D6627348B404E97FFB00",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1995-07-16",
+   "mandante": "Baré",
+   "placar": "4-1",
+   "visitante": "Progresso",
+   "code": "830D4AAC0C5199E8ED0BB2B6D57EEE3E",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1995-07-23",
+   "mandante": "Roraima",
+   "placar": "3-2",
+   "visitante": "Baré",
+   "code": "F36BA61783429D6361465AA35AB2BC7E",
+   "nota": "[Roraima campeão do 3o. turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1995-07-30",
+   "mandante": "Roraima",
+   "placar": "2-0",
+   "visitante": "Baré",
+   "code": "B9845D7B1193FDFE045703AFBDAD75AA",
+   "nota": "[Roraima campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=34F07DBB269D8D6FF06A47109C375AB4&lang=pt-br",
+ "campeao": "Roraima",
+ "vice": "Baré"
+}

@@ -1,0 +1,256 @@
+{
+ "jogos_registrados": "27",
+ "jogos_com_resultado": "27",
+ "gols": "108",
+ "completude": "55.37",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-27",
+   "mandante": "Progresso",
+   "placar": "0-1",
+   "visitante": "Roraima",
+   "code": "1A517EC0F0E6C4B06DA434742EB7EA39",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-03-27",
+   "mandante": "Baré",
+   "placar": "2-0",
+   "visitante": "Rio Negro",
+   "code": "9A8481C1A97EB62BF876DFCE8EAD68E3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-02",
+   "mandante": "GAS",
+   "placar": "2-9",
+   "visitante": "Baré",
+   "code": "215331ED6B4918180C1F64B3C31A4E6E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-03",
+   "mandante": "São Raimundo",
+   "placar": "4-0",
+   "visitante": "Progresso",
+   "code": "520328881F925F26CB213FFA5E6F8292",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-07",
+   "mandante": "Náutico",
+   "placar": "2-3",
+   "visitante": "Roraima",
+   "code": "39B2DF7183DD888796F9D0DF5BEE5923",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-07",
+   "mandante": "Progresso",
+   "placar": "5-1",
+   "visitante": "Rio Negro",
+   "code": "4D29269B5FAD868256B6B64380A28380",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-15",
+   "mandante": "Baré",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "code": "F4780D3F6C2FF4F58116FF8EDEF80608",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-17",
+   "mandante": "Progresso",
+   "placar": "2-1",
+   "visitante": "GAS",
+   "code": "FA2F3010C15DFD1C20169FD2C165F461",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-22",
+   "mandante": "Náutico",
+   "placar": "1-5",
+   "visitante": "São Raimundo",
+   "code": "52BDF3486F4E62ACC99A7B7F0C9623D5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-24",
+   "mandante": "GAS",
+   "placar": "4-1",
+   "visitante": "Rio Negro",
+   "code": "DD8375A279E3BF84C27AC2657FE31BAB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-30",
+   "mandante": "Progresso",
+   "placar": "2-1",
+   "visitante": "Náutico",
+   "code": "AEBCC204BA318037C17D8209D18EB45D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-04-30",
+   "mandante": "Roraima",
+   "placar": "0-0",
+   "visitante": "GAS",
+   "code": "1305DFCF7BFAB586CC54D9AEEBD11F82",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-05",
+   "mandante": "Baré",
+   "placar": "1-1",
+   "visitante": "Progresso",
+   "code": "9907DC903B7C7BF7FF5838BA9B5C89EE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-08",
+   "mandante": "São Raimundo",
+   "placar": "4-0",
+   "visitante": "GAS",
+   "code": "EEA805BB29BCB12E65187ACDCAB43111",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-12",
+   "mandante": "GAS",
+   "placar": "4-4",
+   "visitante": "Náutico",
+   "code": "D6D9AC067DA4E185AAD5712713CEA678",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-12",
+   "mandante": "Rio Negro",
+   "placar": "1-6",
+   "visitante": "Roraima",
+   "code": "BAD136131F7812CE93B724B3881B0334",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-15",
+   "mandante": "Baré",
+   "placar": "2-2",
+   "visitante": "São Raimundo",
+   "code": "FA68C986BDAF678E9280B5EB61853A13",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-20",
+   "mandante": "Náutico",
+   "placar": "4-0",
+   "visitante": "Rio Negro",
+   "code": "6B57E3C09799E8E728D5995A40FB6065",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-20",
+   "mandante": "São Raimundo",
+   "placar": "1-1",
+   "visitante": "Roraima",
+   "code": "6C7950314DCDFBF777180A3F31C708CC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-28",
+   "mandante": "São Raimundo",
+   "placar": "2-1",
+   "visitante": "Rio Negro",
+   "code": "BF8DB1DAA0B000DDDC169C7C8CEF05E1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1998-05-29",
+   "mandante": "Roraima",
+   "placar": "1-1",
+   "visitante": "Baré",
+   "code": "FAAE97068066913A213253D1CB6425F1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-07-19",
+   "mandante": "Baré",
+   "placar": "1-1",
+   "visitante": "Roraima",
+   "code": "A0A2C485FEDE62EC1D698D0CA56598CA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-07-19",
+   "mandante": "Progresso",
+   "placar": "1-0",
+   "visitante": "São Raimundo",
+   "code": "C908451F4F20FA79858CA3D06C1321EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-07-22",
+   "mandante": "Baré",
+   "placar": "6-0",
+   "visitante": "Progresso",
+   "code": "04E9645AB81E1A023025110F74AE95EE",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-07-22",
+   "mandante": "São Raimundo",
+   "placar": "1-3",
+   "visitante": "Roraima",
+   "code": "7FA1817D214BEF6D70F7645FB741ACD8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-07-26",
+   "mandante": "Baré",
+   "placar": "3-0",
+   "visitante": "São Raimundo",
+   "code": "4C8708A152B2D9E5B4BFB93D7633B6B6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular",
+   "data": "1998-07-26",
+   "mandante": "Roraima",
+   "placar": "8-1",
+   "visitante": "Progresso",
+   "code": "AF89F234F0AF41559D41DBA5B882657A",
+   "nota": "[O Roraima sagrou-se campeão Roraimense de 1998.]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A433456AB88DB77CAECF4D8ACF96BEDA&lang=pt-br",
+ "campeao": "Roraima",
+ "vice": "Baré"
+}
