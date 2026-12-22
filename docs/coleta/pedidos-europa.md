@@ -2669,3 +2669,39 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** 2004/05 (os dissolvidos e os grupos finais pela matriz), 2002/03 (Korotan) e a
    identidade dos refundados.
 8. **Próxima tarefa:** a Eslováquia (rank 27), com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — svk-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `svk-1`, Campeonato Eslovaco, de 1993/94 a 2025/26: a liga da Eslováquia independente, as 33 temporadas
+   (escopo A e identidade 1, aprovados pelo Guilherme em 22/12/2026). Ficam de fora a liga do Estado eslovaco da Segunda
+   Guerra (1939/40 a 1943/44), os anos na liga tchecoslovaca (1945 a 1993, no tch-1), as barragens com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Eslovaco (svk-1), 1993/94 a 2025/26").
+3. **Números:** 33 edições, 6.464 jogos (4.568 com data), 17.000 gols, 33 clubes; 102 tabelas conferidas e 13 divergentes (26
+   temporadas fecham inteiras; as outras fecham com uma das tabelas, menos 1997/98 e 1999/00, da matriz, com um gol de
+   diferença em 2 clubes e os números publicados na classificação). 33 campeões iguais aos da RSSSF e da Wikipédia
+   (Slovan Bratislava 16, Žilina 7, Inter Bratislava, VSS Košice, Petržalka e AS Trenčín 2, Ružomberok e Spartak Trnava 1).
+   Teste de carga "-> OK"; varreduras da revisão sem nada.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `svk-1` (pacote em `data/coleta/svk-1/pacote/`); país: SVK;
+   - 11 clubes têm o mesmo nome no tch-1 (Slovan Bratislava, Spartak Trnava, Inter Bratislava, VSS Košice, DAC Dunajská
+     Streda, Žilina, Nitra, Tatran Prešov, Dukla Banská Bystrica, Lokomotíva Košice, Petržalka): são os mesmos clubes, e o
+     histórico deles passa a juntar as duas ligas;
+   - 2006/07: "Fase regular" e "Grupo do título" (o grupo de acesso e rebaixamento com a 2ª divisão fica fora);
+   - escudos: os do ogol (calendários em `data/cache/ogol-svk-1/`, desde 2002/03).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol desde 2002/03 (as edições de antes vêm vazias), conferido com a matriz da Wikipédia; de 1993/94 a
+     2001/02, a matriz, sem datas; trava das trocas pela matriz (isr-1);
+   - (b) **pontos:** 2-1-0 em 1993/94 (como a Wikipédia e a RSSSF) e 3-1-0 depois;
+   - (c) **2006/07:** o grupo do título leva só o confronto direto da 1ª fase (a tabela da Wikipédia dá 14 + 14 jogos);
+   - (d) **ogol corrigido:** mando invertido em Dubnica x Ružomberok (2006/07, 19ª rodada) e Michalovce x Nitra (2017/18, 13ª
+     rodada), pela matriz; duas datas de 2016/17 (15ª rodada) pela RSSSF;
+   - (e) **identidade** (um clube por artigo da Wikipédia): VSS Košice (o antigo 1. FC Košice) e FC Košice (de 2018)
+     separados; Petržalka = Artmedia; Trenčín = Ozeta Dukla;
+   - (f) **não caiu** (D-18): o Senec em 2007/08 (fundiu-se com o DAC, que ficou com a vaga);
+   - (g) **artilheiros:** pela RSSSF (slowtops.html).
+6. **O que não deu para fazer:** datas de 1993/94 a 2001/02; autores dos gols e cartões.
+7. **Onde a revisão deve olhar primeiro:** as temporadas da matriz (1993/94 a 2001/02), 2006/07 (os grupos) e os 11 clubes
+   comuns com o tch-1.
+8. **Próxima tarefa:** a Bulgária (rank 28), com o escopo para o Guilherme antes.

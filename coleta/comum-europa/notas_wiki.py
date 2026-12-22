@@ -304,6 +304,16 @@ MANUAL: dict[str, str | None] = {
     'Head-to-head goal difference: Maribor +1, Olimpija −1': 'à frente pelo saldo no confronto direto: Maribor +1, Olimpija -1',
     'Ranked on head-to-head points: Mura 9, Domžale 3': 'à frente pelos pontos no confronto direto: Mura 9, Domžale 3',
     'Ranked on head-to-head points: Mura 9, Radomlje 3': 'à frente pelos pontos no confronto direto: Mura 9, Radomlje 3',
+    # Eslováquia (svk-1)
+    'Nitra was docked three points by the Slovak Football Association (Incident in match between FC Nitra – Spartak Trnava)':
+        '3 pontos a menos (federação eslovaca), por um incidente no jogo Nitra x Spartak Trnava',
+    'Dunajská Streda were deducted six points at the end of the season due to match-fixing':
+        '6 pontos a menos no fim da temporada por manipulação de resultados',
+    'Ranked on head-to-head points: Podbrezová 11, Ružomberok 9, Trenčín 8, Dukla Banská Bystrica 3':
+        'ordem pelos pontos no confronto direto: Podbrezová 11, Ružomberok 9, Trenčín 8, Dukla Banská Bystrica 3',
+    'Ranked on head-to-head points: Ružomberok (4); Trenčín (1)':
+        'à frente pelos pontos no confronto direto: Ružomberok 4, Trenčín 1',
+    'Ranked by head-to-head points: Trenčín 6, Košice 0': 'à frente pelos pontos no confronto direto: Trenčín 6, Košice 0',
     # Suécia (swe-1)
     'Malmö FF were excluded from Allsvenskan after thirteen rounds for breaking the amateur rules by paying their players. '
     'Their thirteen match results are not included in the table of the other teams':

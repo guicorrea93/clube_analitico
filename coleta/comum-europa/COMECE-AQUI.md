@@ -237,7 +237,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 24 | Azerbaijão | **pronta** `aze-1` (16/12) |
    | 25 | Israel | **pronta** `isr-1` (16/12) |
    | 26 | Eslovênia | **pronta** `svn-1` (22/12) |
-   | 27 | Eslováquia |  |
+   | 27 | Eslováquia | **pronta** `svk-1` (22/12) |
    | 28 | Bulgária |  |
    | 29 | Sérvia | depois a Iugoslávia |
    | 30 | Rússia | depois a URSS |
@@ -379,7 +379,13 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    entra jogo da matriz quando o ogol já tem todos. Artilheiros pela RSSSF (slovtops.html). O importador veio do da
    isr-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
 
-   **Próxima: a Eslováquia** (rank 27). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Eslováquia (`svk-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** as 33 temporadas
+   de 1993/94 a 2025/26. O ogol ("liga-eslovaca") só tem os jogos desde 2002/03 (`OGOL_DESDE`); antes, a matriz da
+   Wikipédia. RSSSF: slowYY.html / slowYYYY.html; campeões em slowchamp.html e artilheiros em slowtops.html. 11 clubes
+   com o mesmo nome do tch-1 (o histórico junta as duas ligas). O importador veio do da svn-1. Recado no fim de
+   `docs/coleta/pedidos-europa.md`.
+
+   **Próxima: a Bulgária** (rank 28). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

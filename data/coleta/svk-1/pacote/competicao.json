@@ -1,0 +1,16 @@
+{
+ "slug": "svk-1",
+ "nome": "Campeonato Eslovaco",
+ "nome_curto": "Eslovaco",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "SVK",
+ "pais_nome": "Eslováquia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Eslovaco",
+ "menu_painel": "Eslováquia · 1ª divisão",
+ "do_painel": "do Campeonato Eslovaco",
+ "o_painel": "o Campeonato Eslovaco",
+ "observacao": "A liga da Eslováquia independente, desde 1993/94. Não inclui a liga do Estado eslovaco da Segunda Guerra (1939/40 a 1943/44) nem os anos na liga tchecoslovaca (1945 a 1993, no Campeonato Tchecoslovaco)."
+}

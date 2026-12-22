@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1", "isr-1", "svn-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1", "isr-1", "svn-1", "svk-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -263,6 +263,14 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 16/12/2026): o torneio de guerra de 1942/43, as fases regionais de 1921/22 a "
         "1931/32, os play-offs pela vaga europeia e as barragens com a 2ª divisão, e 2026/27.",
     ],
+    "svk-1": [
+        "Sem datas de 1993/94 a 2001/02 (o ogol não tem os jogos; a base é a matriz da Wikipédia) e sem autores dos gols e "
+        "cartões (a ESPN e o football-data não têm a liga).",
+        "1997/98 e 1999/00: a matriz não fecha com as tabelas em 2 clubes (um gol): ficam os números publicados.",
+        "2006/07: o grupo de acesso e rebaixamento (com clubes da 2ª divisão) fica fora, como a Kvalsvenskan no swe-1.",
+        "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga do Estado eslovaco da Segunda Guerra (1939/40 a 1943/44), "
+        "os anos na liga tchecoslovaca (no tch-1), as barragens com a 2ª divisão e 2026/27.",
+    ],
     "svn-1": [
         "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas das "
         "temporadas, fonte possível para depois). Sem datas nos jogos de 1995/96 e de metade de 1996/97 (o ogol não as tem) "
@@ -476,6 +484,13 @@ REVISAO: dict[str, list[str]] = {
         "Dinamo Brașov com o código do FC Brașov e as edições com o ano seguinte.",
         "W.O. da matriz (3-0) que as tabelas contam sem os gols e derrota para os dois (1936/37, 1940/41) pelas notas da "
         "matriz e da RSSSF; 1989/90: a matriz troca o Petrolul e o Politehnica Timișoara (fica o ogol).",
+    ],
+    "svk-1": [
+        "Base: o ogol desde 2002/03 e a matriz da Wikipédia antes (com a trava do isr-1); 1993/94 com 2 pontos por vitória.",
+        "2006/07: o grupo do título leva só o confronto direto da 1ª fase (14 + 14 jogos). Mando invertido no ogol corrigido "
+        "pela matriz (2006/07, 2017/18); duas datas de 2016/17 pela RSSSF.",
+        "Identidade 1 (22/12/2026): VSS Košice (o antigo) e FC Košice (de 2018) separados; 11 clubes são os mesmos do tch-1 "
+        "(nomes iguais nos dois cadastros). Não caiu: o Senec em 2007/08 (fusão com o DAC).",
     ],
     "svn-1": [
         "Base: o ogol, conferido com a matriz da Wikipédia (com a trava do isr-1). A matriz de 2025/26 usa \"match1_\" e "

@@ -1,0 +1,1091 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1993/94,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,17,3,2,45,15,37,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,2,Inter Bratislava,Inter Bratislava,22,14,2,6,49,28,30,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,3,DAC Dunajská Streda,DAC Dunajská Streda,22,11,4,7,38,26,26,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,4,Žilina,Žilina,22,9,6,7,32,22,24,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,5,1. FC Košice,VSS Košice,22,7,8,7,25,31,22,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,6,Tatran Prešov,Tatran Prešov,22,6,9,7,24,28,21,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,7,Dukla Banská Bystrica,Dukla Banská Bystrica,22,8,5,9,23,29,21,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,8,Spartak Trnava,Spartak Trnava,22,5,8,9,19,26,18,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,9,Lokomotíva Košice,Lokomotíva Košice,22,4,9,9,21,40,17,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,10,Chemlon Humenné,Futura Humenné,22,5,7,10,22,34,17,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,11,Nitra,Nitra,22,7,2,13,24,30,16,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Fase regular,,12,Baník Prievidza,Baník Prievidza,22,5,5,12,21,34,15,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,20,10,2,63,28,50,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo do título,,2,Inter Bratislava,Inter Bratislava,32,18,4,10,65,45,40,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo do título,,3,DAC Dunajská Streda,DAC Dunajská Streda,32,13,10,9,62,47,36,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo do título,,4,Tatran Prešov,Tatran Prešov,32,10,14,8,47,43,34,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo do título,,5,Žilina,Žilina,32,11,11,10,50,42,33,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo do título,,6,1. FC Košice,VSS Košice,32,8,11,13,35,54,27,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,20,10,2,63,28,50,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo do título,,2,Inter Bratislava,Inter Bratislava,32,18,4,10,65,45,40,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo do título,,3,DAC Dunajska Streda,DAC Dunajská Streda,32,13,10,9,62,47,36,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo do título,,4,Tatran Presov,Tatran Prešov,32,10,14,8,47,43,34,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo do título,,5,SK Zilina,Žilina,32,11,11,10,50,42,33,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo do título,,6,1.FC Kosice,VSS Košice,32,8,11,13,35,54,27,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo de rebaixamento,,1,Spartak Trnava,Spartak Trnava,32,8,12,12,25,32,28,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo de rebaixamento,,2,Lokomotíva Košice,Lokomotíva Košice,32,7,14,11,30,47,28,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo de rebaixamento,,3,Dukla Banská Bystrica,Dukla Banská Bystrica,32,9,9,14,31,43,27,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo de rebaixamento,,4,Chemlon Humenné,Futura Humenné,32,7,13,12,31,43,27,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo de rebaixamento,,5,Baník Prievidza,Baník Prievidza,32,9,9,14,34,42,27,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo de rebaixamento,,6,Nitra,Nitra,32,12,3,17,39,46,27,https://en.wikipedia.org/wiki/1993–94_Slovak_Superliga
+1993/94,Grupo de rebaixamento,,7,Spartak Trnava,Spartak Trnava,32,8,12,12,25,32,28,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo de rebaixamento,,8,Lokomotiva Kosice,Lokomotíva Košice,32,7,14,11,30,47,28,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo de rebaixamento,,9,Dukla Banska Bystrica,Dukla Banská Bystrica,32,9,9,14,31,43,27,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo de rebaixamento,,10,Chemlon Humenne,Futura Humenné,32,7,13,12,31,43,27,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo de rebaixamento,,11,Banik Prievidza,Baník Prievidza,32,9,9,14,34,42,27,https://www.rsssf.org/tabless/slow94.html
+1993/94,Grupo de rebaixamento,,12,FC Nitra,Nitra,32,12,3,17,39,46,27,https://www.rsssf.org/tabless/slow94.html
+1994/95,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,15,6,1,45,16,51,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,2,1. FC Košice,VSS Košice,22,11,5,6,42,28,38,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,3,Dukla Banská Bystrica,Dukla Banská Bystrica,22,10,6,6,38,22,36,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,4,Spartak Trnava,Spartak Trnava,22,10,5,7,33,23,35,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,5,DAC Dunajská Streda,DAC Dunajská Streda,22,10,5,7,27,22,35,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,6,Inter Bratislava,Inter Bratislava,22,8,6,8,28,34,30,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,7,Lokomotíva Košice,Lokomotíva Košice,22,9,2,11,34,43,29,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,8,Bardejov,Partizán Bardejov,22,7,5,10,28,29,26,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,9,Tatran Prešov,Tatran Prešov,22,6,7,9,26,34,25,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,10,Prievidza,Baník Prievidza,22,7,4,11,20,36,25,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,11,Chemlon Humenné,Futura Humenné,22,5,6,11,22,39,21,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,12,Žilina,Žilina,22,4,3,15,22,39,15,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,15,6,1,45,16,51,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,2,1.FC Kosice,VSS Košice,22,11,5,6,42,28,38,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,3,Dukla Banska Bystrica,Dukla Banská Bystrica,22,10,6,6,38,22,36,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,4,Spartak Trnava,Spartak Trnava,22,10,5,7,33,23,35,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,5,DAC Dunajska Streda,DAC Dunajská Streda,22,10,5,7,27,22,35,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,6,Inter Bratislava,Inter Bratislava,22,8,6,8,28,34,30,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,7,Lokomotiva Kosice,Lokomotíva Košice,22,9,2,11,34,43,29,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,8,BSC JAS Bardejov,Partizán Bardejov,22,7,5,10,28,29,26,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,9,Tatran Presov,Tatran Prešov,22,6,7,9,26,34,25,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,10,MFK Prievidza,Baník Prievidza,22,7,4,11,20,36,25,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,11,Chemlon Humenne,Futura Humenné,22,5,6,11,22,39,21,https://www.rsssf.org/tabless/slow95.html
+1994/95,Fase regular,,12,SK Zilina,Žilina,22,4,3,15,22,39,15,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,21,9,2,63,25,72,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo do título,,2,1. FC Košice,VSS Košice,32,15,7,10,54,42,52,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo do título,,3,Inter Bratislava,Inter Bratislava,32,14,8,10,47,45,50,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo do título,,4,DAC Dunajská Streda,DAC Dunajská Streda,32,13,7,12,41,42,46,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo do título,,5,Dukla Banská Bystrica,Dukla Banská Bystrica,32,12,8,12,53,44,44,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo do título,,6,Spartak Trnava,Spartak Trnava,32,12,8,12,43,35,44,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,21,9,2,63,25,72,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo do título,,2,1.FC Kosice,VSS Košice,32,15,7,10,54,42,52,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo do título,,3,Inter Bratislava,Inter Bratislava,32,14,8,10,47,45,50,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo do título,,4,DAC Dunajska Streda,DAC Dunajská Streda,32,13,7,12,41,42,46,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo do título,,5,Dukla Banska Bystrica,Dukla Banská Bystrica,32,12,8,12,53,44,44,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo do título,,6,Spartak Trnava,Spartak Trnava,32,12,8,12,43,35,44,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo de rebaixamento,,1,Bardejov,Partizán Bardejov,32,12,7,13,46,46,43,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo de rebaixamento,,2,Lokomotíva Košice,Lokomotíva Košice,32,13,3,16,55,60,42,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo de rebaixamento,,3,Prievidza,Baník Prievidza,32,12,6,14,35,50,42,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo de rebaixamento,,4,Tatran Prešov,Tatran Prešov,32,9,10,13,42,49,37,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo de rebaixamento,,5,Chemlon Humenné,Futura Humenné,32,8,8,16,32,57,32,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo de rebaixamento,,6,Žilina,Žilina,32,9,3,20,37,53,30,https://en.wikipedia.org/wiki/1994–95_Slovak_Superliga
+1994/95,Grupo de rebaixamento,,1,BSC JAS Bardejov,Partizán Bardejov,32,12,7,13,46,46,43,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo de rebaixamento,,2,Lokomotiva Kosice,Lokomotíva Košice,32,13,3,16,55,60,42,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo de rebaixamento,,3,MFK Prievidza,Baník Prievidza,32,12,6,14,35,50,42,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo de rebaixamento,,4,Tatran Presov,Tatran Prešov,32,9,10,13,42,49,37,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo de rebaixamento,,5,Chemlon Humenne,Futura Humenné,32,8,8,16,32,57,32,https://www.rsssf.org/tabless/slow95.html
+1994/95,Grupo de rebaixamento,,6,SK Zilina,Žilina,32,9,3,20,37,53,30,https://www.rsssf.org/tabless/slow95.html
+1995/96,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,15,6,1,62,16,51,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,2,1. FC Košice,VSS Košice,22,15,1,6,47,25,46,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,3,Spartak Trnava,Spartak Trnava,22,14,4,4,40,22,46,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,4,Dukla Banská Bystrica,Dukla Banská Bystrica,22,11,5,6,32,24,38,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,5,Bardejov,Partizán Bardejov,22,12,1,9,34,25,37,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,6,Tatran Prešov,Tatran Prešov,22,10,5,7,28,24,35,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,7,Chemlon Humenné,Futura Humenné,22,8,4,10,38,33,28,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,8,Lokomotíva Košice,Lokomotíva Košice,22,9,1,12,26,33,28,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,9,Inter Bratislava,Inter Bratislava,22,6,5,11,27,37,23,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,10,DAC Dunajská Streda,DAC Dunajská Streda,22,6,3,13,29,56,21,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,11,Nitra,Nitra,22,3,4,15,20,47,13,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,12,Petrimex Prievidza,Baník Prievidza,22,2,3,17,13,54,9,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Fase regular,,1,SK Slovan Bratislava,Slovan Bratislava,22,15,6,1,62,16,51,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,2,1.FC Kosice,VSS Košice,22,15,1,6,47,25,46,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,3,FC Spartak Trnava,Spartak Trnava,22,14,4,4,40,22,46,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,4,FC Dukla Banska Bystrica,Dukla Banská Bystrica,22,11,5,6,32,24,38,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,5,BSC JAS Bardejov,Partizán Bardejov,22,12,1,9,34,25,37,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,6,FC Tatran Presov,Tatran Prešov,22,10,5,7,28,24,35,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,7,FC Chemlon Humenne,Futura Humenné,22,8,4,10,38,33,28,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,8,FK Lokomotiva Kosice,Lokomotíva Košice,22,9,1,12,26,33,28,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,9,ASK InterSlovnaft B'lava,Inter Bratislava,22,6,5,11,27,37,23,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,10,FC DAC Dunajska Streda,DAC Dunajská Streda,22,6,3,13,29,56,21,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,11,FC Nitra,Nitra,22,3,4,15,20,47,13,https://www.rsssf.org/tabless/slow96.html
+1995/96,Fase regular,,12,MFK Prievidza,Baník Prievidza,22,2,3,17,13,54,9,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,22,9,1,79,20,75,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo do título,,2,1. FC Košice,VSS Košice,32,21,2,9,62,33,65,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo do título,,3,Spartak Trnava,Spartak Trnava,32,19,6,7,54,32,63,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo do título,,4,Dukla Banská Bystrica,Dukla Banská Bystrica,32,12,11,9,39,36,47,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo do título,,5,Tatran Prešov,Tatran Prešov,32,12,7,13,34,36,43,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo do título,,6,Bardejov,Partizán Bardejov,32,13,3,16,38,42,42,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo do título,,1,SK Slovan Bratislava,Slovan Bratislava,32,22,9,1,79,20,75,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo do título,,2,1.FC Kosice,VSS Košice,32,21,2,9,62,33,65,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo do título,,3,FC Spartak Trnava,Spartak Trnava,32,19,6,7,54,32,63,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo do título,,4,FC Dukla Banska Bystrica,Dukla Banská Bystrica,32,12,11,9,39,36,47,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo do título,,5,FC Tatran Presov,Tatran Prešov,32,12,7,13,34,36,43,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo do título,,6,BSC JAS Bardejov,Partizán Bardejov,32,13,3,16,38,42,42,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo de rebaixamento,,1,Chemlon Humenné,Futura Humenné,32,13,5,14,50,44,44,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo de rebaixamento,,2,Lokomotíva Košice,Lokomotíva Košice,32,13,2,17,37,49,41,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo de rebaixamento,,3,Inter Bratislava,Inter Bratislava,32,11,7,14,42,45,40,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo de rebaixamento,,4,DAC Dunajská Streda,DAC Dunajská Streda,32,10,3,19,41,76,33,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo de rebaixamento,,5,Nitra,Nitra,32,7,5,20,30,59,26,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo de rebaixamento,,6,Petrimex Prievidza,Baník Prievidza,32,7,4,21,31,65,25,https://en.wikipedia.org/wiki/1995–96_Slovak_Superliga
+1995/96,Grupo de rebaixamento,,7,FC Chemlon Humenne,Futura Humenné,32,13,5,14,50,44,44,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo de rebaixamento,,8,FK Lokomotiva Kosice,Lokomotíva Košice,32,13,2,17,37,49,41,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo de rebaixamento,,9,ASK Inter Slovnaft B'lava,Inter Bratislava,32,11,7,14,42,45,40,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo de rebaixamento,,10,FC DAC Dunajska Streda,DAC Dunajská Streda,32,10,3,19,41,76,33,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo de rebaixamento,,11,FC Nitra,Nitra,32,7,5,20,30,59,26,https://www.rsssf.org/tabless/slow96.html
+1995/96,Grupo de rebaixamento,,12,MFK Prievidza,Baník Prievidza,32,7,4,21,31,65,25,https://www.rsssf.org/tabless/slow96.html
+1996/97,Liga,,1,1. FC Košice,VSS Košice,30,21,7,2,61,19,70,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,2,Spartak Trnava,Spartak Trnava,30,21,6,3,66,24,69,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,3,Slovan Bratislava,Slovan Bratislava,30,15,5,10,49,33,50,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,4,Inter Bratislava,Inter Bratislava,30,13,9,8,38,35,48,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,5,Dukla Banská Bystrica,Dukla Banská Bystrica,30,13,5,12,48,37,44,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,6,Tatran Prešov,Tatran Prešov,30,12,7,11,37,38,43,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,7,Bardejov,Partizán Bardejov,30,11,7,12,34,36,40,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,8,Petrimex Prievidza,Baník Prievidza,30,10,7,13,41,43,37,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,9,Žilina,Žilina,30,11,4,15,30,34,37,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,10,Lokomotíva Košice,Lokomotíva Košice,30,8,13,9,27,31,37,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,11,Chemlon Humenné,Futura Humenné,30,11,3,16,34,44,36,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,12,Rimavská Sobota,Rimavská Sobota,30,11,3,16,31,46,36,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,13,Artmedia Petržalka,Petržalka,30,9,8,13,29,49,35,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,14,DAC Dunajská Streda,DAC Dunajská Streda,30,9,7,14,29,45,34,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,15,ZTS Kerametal Dubnica,Spartak Dubnica,30,8,8,14,29,43,32,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,16,Nitra,Nitra,30,5,5,20,22,48,20,https://en.wikipedia.org/wiki/1996–97_Slovak_Superliga
+1996/97,Liga,,1,1.FC Kosice,VSS Košice,30,21,7,2,61,19,70,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,2,FC Spartak Trnava,Spartak Trnava,30,21,6,3,66,24,69,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,3,SK Slovan Bratislava,Slovan Bratislava,30,15,5,10,49,33,50,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,4,ASK Inter Slovnaft Bratislava,Inter Bratislava,30,13,9,8,38,35,48,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,5,FC Dukla Banska Bystrica,Dukla Banská Bystrica,30,13,5,12,48,37,44,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,6,FC Tatran Presov,Tatran Prešov,30,12,7,11,37,38,43,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,7,BSC JAS Bardejov,Partizán Bardejov,30,11,7,12,34,36,40,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,8,MFK Petrimex Prievidza,Baník Prievidza,30,10,7,13,41,43,37,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,9,MSK Zilina,Žilina,30,11,4,15,30,34,37,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,10,FK Lokomotiva Kosice,Lokomotíva Košice,30,8,13,9,27,31,37,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,11,FC Chemlon Humenné,Futura Humenné,30,11,3,16,34,44,36,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,12,FC Tauris Rimavska Sobota,Rimavská Sobota,30,11,3,16,31,46,36,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,13,Artmedia Petrzalka,Petržalka,30,9,8,13,29,49,35,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,14,FC DAC Dunajska Streda,DAC Dunajská Streda,30,9,7,14,29,45,34,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,15,ZTS Kerametal Dubnica,Spartak Dubnica,30,8,8,14,29,43,32,https://www.rsssf.org/tabless/slow97.html
+1996/97,Liga,,16,FC Nitra,Nitra,30,5,5,20,22,48,20,https://www.rsssf.org/tabless/slow97.html
+1997/98,Liga,,1,1. FC Košice,VSS Košice,30,21,5,4,71,24,68,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,2,Spartak Trnava,Spartak Trnava,30,20,6,4,61,34,66,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,3,Inter Bratislava,Inter Bratislava,30,18,6,6,55,25,60,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,4,Ozeta Dukla Trenčín,AS Trenčín,30,16,5,9,47,31,53,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,5,Slovan Bratislava,Slovan Bratislava,30,12,9,9,41,36,45,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,6,Rimavská Sobota,Rimavská Sobota,30,12,8,10,39,34,44,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,7,Žilina,Žilina,30,11,9,10,23,25,42,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,8,Artmedia Petržalka,Petržalka,30,11,6,13,27,28,39,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,9,Humenné,Futura Humenné,30,12,2,16,36,55,38,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,10,Tatran Prešov,Tatran Prešov,30,9,9,12,29,39,36,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,11,Ružomberok,Ružomberok,30,9,9,12,35,49,36,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,12,Petrimex Prievidza,Baník Prievidza,30,9,8,13,35,42,35,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,13,Dukla Banská Bystrica,Dukla Banská Bystrica,30,7,9,14,32,46,30,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,14,Bardejov,Partizán Bardejov,30,7,6,17,27,42,27,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,15,Lokomotíva Košice,Lokomotíva Košice,30,7,5,18,31,54,26,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,16,DAC Dunajská Streda,DAC Dunajská Streda,30,5,6,19,26,51,21,https://en.wikipedia.org/wiki/1997–98_Slovak_Superliga
+1997/98,Liga,,1,1.FC Kosice,VSS Košice,30,21,5,4,71,24,68,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,2,FC Spartak Trnava,Spartak Trnava,30,20,6,4,61,34,66,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,3,ASK Inter Slovnaft Bratislava,Inter Bratislava,30,18,6,6,55,25,60,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,4,OD Trencin,AS Trenčín,30,16,5,9,47,31,53,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,5,SK Slovan Bratislava,Slovan Bratislava,30,12,9,9,41,36,45,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,6,FC Tauris Rimavska Sobota,Rimavská Sobota,30,12,8,10,39,34,44,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,7,MSK Zilina,Žilina,30,11,9,10,23,25,42,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,8,Artmedia Petrzalka,Petržalka,30,11,6,13,27,28,39,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,9,FC Chemlon Humenné,Futura Humenné,30,12,2,16,36,55,38,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,10,FC Tatran Presov,Tatran Prešov,30,9,9,12,29,39,36,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,11,MSK SCP Ruzomberok,Ružomberok,30,9,9,12,35,49,36,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,12,MFK Petrimex Prievidza,Baník Prievidza,30,9,8,13,35,42,35,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,13,FC Dukla Banska Bystrica,Dukla Banská Bystrica,30,7,9,14,32,46,30,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,14,BSC JAS Bardejov,Partizán Bardejov,30,7,6,17,27,42,27,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,15,FK Lokomotiva Kosice,Lokomotíva Košice,30,7,5,18,31,54,26,https://www.rsssf.org/tabless/slow98.html
+1997/98,Liga,,16,FC DAC Dunajska Streda,DAC Dunajská Streda,30,5,6,19,26,51,21,https://www.rsssf.org/tabless/slow98.html
+1998/99,Liga,,1,Slovan Bratislava,Slovan Bratislava,30,21,7,2,56,11,70,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,2,Inter Bratislava,Inter Bratislava,30,21,5,4,64,15,68,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,3,Spartak Trnava,Spartak Trnava,30,19,7,4,59,20,64,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,4,1. FC Košice,VSS Košice,30,19,4,7,51,26,61,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,5,Ozeta Dukla Trenčín,AS Trenčín,30,15,8,7,53,25,53,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,6,Žilina,Žilina,30,15,3,12,36,42,48,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,7,Ružomberok,Ružomberok,30,12,10,8,31,31,46,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,8,Tatran Prešov,Tatran Prešov,30,11,10,9,38,35,43,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,9,Artmedia Petržalka,Petržalka,30,11,6,13,37,42,39,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,10,Humenné,Futura Humenné,30,10,5,15,24,37,35,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,11,Dukla Banská Bystrica,Dukla Banská Bystrica,30,8,10,12,34,46,34,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,12,Nitra,Nitra,30,7,7,16,28,48,28,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,13,ZTS Dubnica,Spartak Dubnica,30,8,4,18,28,60,28,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,14,Baník Prievidza,Baník Prievidza,30,6,6,18,34,56,24,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,15,Rimavská Sobota,Rimavská Sobota,30,5,7,18,29,56,22,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,16,Bardejov,Partizán Bardejov,30,2,1,27,14,66,7,https://en.wikipedia.org/wiki/1998–99_Slovak_Superliga
+1998/99,Liga,,1,SK Slovan Bratislava,Slovan Bratislava,30,21,7,2,56,11,70,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,2,ASK Inter Slovnaft Bratislava,Inter Bratislava,30,21,5,4,64,15,68,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,3,FC Spartak Trnava,Spartak Trnava,30,19,7,4,59,20,64,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,4,1.FC Kosice,VSS Košice,30,19,4,7,51,26,61,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,5,Ozeta Dukla Trencín,AS Trenčín,30,15,8,7,53,25,53,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,6,MSK Zilina,Žilina,30,15,3,12,36,42,48,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,7,MSK SCP Ruzomberok,Ružomberok,30,12,10,8,31,31,46,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,8,FC Tatran Presov,Tatran Prešov,30,11,10,9,38,35,43,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,9,Artmedia Petrzalka,Petržalka,30,11,6,13,37,42,39,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,10,HFC Humenné,Futura Humenné,30,10,5,15,24,37,35,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,11,FC Dukla Banská Bystrica,Dukla Banská Bystrica,30,8,10,12,34,46,34,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,12,FC Nitra,Nitra,30,7,7,16,28,48,28,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,13,ZTS Kerametal Dubnica,Spartak Dubnica,30,8,4,18,28,60,28,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,14,MFK Baník Prievidza,Baník Prievidza,30,6,6,18,34,56,24,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,15,FC Tauris Rimavska Sobota,Rimavská Sobota,30,5,7,18,29,56,22,https://www.rsssf.org/tabless/slow99.html
+1998/99,Liga,,16,BSC JAS Bardejov,Partizán Bardejov,30,2,1,27,14,66,7,https://www.rsssf.org/tabless/slow99.html
+1999/00,Liga,,1,Inter Bratislava,Inter Bratislava,30,21,7,2,65,16,70,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,2,1. FC Košice,VSS Košice,30,19,4,7,57,31,61,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,3,Slovan Bratislava,Slovan Bratislava,30,16,9,5,52,18,57,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,4,Spartak Trnava,Spartak Trnava,30,15,8,7,38,21,53,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,5,Ozeta Dukla Trenčín,AS Trenčín,30,13,8,9,38,29,47,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,6,Tatran Prešov,Tatran Prešov,30,14,5,11,38,42,47,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,7,Ružomberok,Ružomberok,30,13,7,10,29,26,46,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,8,Žilina,Žilina,30,12,5,13,39,37,41,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,9,Artmedia Petržalka,Petržalka,30,11,6,13,43,48,39,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,10,Koba Senec,Senec,30,9,10,11,33,36,37,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,11,ZTS Dubnica,Spartak Dubnica,30,9,7,14,25,35,34,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,12,Humenné,Futura Humenné,30,10,7,13,31,43,37,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,13,Nitra,Nitra,30,8,4,18,24,44,28,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,14,DAC Dunajská Streda,DAC Dunajská Streda,30,6,9,15,24,42,27,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,15,Dukla Banská Bystrica,Dukla Banská Bystrica,30,7,2,21,27,53,23,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,16,Baník Prievidza,Baník Prievidza,30,6,4,20,29,71,22,https://en.wikipedia.org/wiki/1999–2000_Slovak_Superliga
+1999/00,Liga,,1,ASK Inter Slovnaft Bratislava,Inter Bratislava,30,21,7,2,65,16,70,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,2,1.FC Kosice,VSS Košice,30,19,4,7,57,31,61,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,3,SK Slovan Bratislava,Slovan Bratislava,30,16,9,5,52,18,57,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,4,FC Spartak Trnava,Spartak Trnava,30,15,8,7,38,21,53,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,5,Ozeta Dukla Trencín,AS Trenčín,30,13,8,9,38,29,47,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,6,FC Tatran Presov,Tatran Prešov,30,14,5,11,38,42,47,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,7,MSK SCP Ruzomberok,Ružomberok,30,13,7,10,29,26,46,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,8,MSK Zilina,Žilina,30,12,5,13,39,37,41,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,9,Artmedia Petrzalka,Petržalka,30,11,6,13,43,48,39,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,10,FK VTJ KOBA Senec,Senec,30,9,10,11,33,36,37,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,11,ZTS Kerametal Dubnica,Spartak Dubnica,30,9,7,14,25,35,34,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,12,HFC Humenné,Futura Humenné,30,10,7,13,31,43,34,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,13,FC Nitra,Nitra,30,8,4,18,24,44,28,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,14,FC DAC Dunajska Streda,DAC Dunajská Streda,30,6,9,15,24,42,27,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,15,FC Dukla Banská Bystrica,Dukla Banská Bystrica,30,7,2,21,27,53,23,https://www.rsssf.org/tabless/slow00.html
+1999/00,Liga,,16,MFK Baník Prievidza,Baník Prievidza,30,6,4,20,29,71,22,https://www.rsssf.org/tabless/slow00.html
+2000/01,Liga,,1,Inter Bratislava,Inter Bratislava,36,25,5,6,73,28,80,https://en.wikipedia.org/wiki/2000–01_Slovak_Superliga
+2000/01,Liga,,2,Slovan Bratislava,Slovan Bratislava,36,21,8,7,84,49,71,https://en.wikipedia.org/wiki/2000–01_Slovak_Superliga
+2000/01,Liga,,3,Ružomberok,Ružomberok,36,15,10,11,51,48,55,https://en.wikipedia.org/wiki/2000–01_Slovak_Superliga
+2000/01,Liga,,4,Artmedia Petržalka,Petržalka,36,15,9,12,59,55,54,https://en.wikipedia.org/wiki/2000–01_Slovak_Superliga
+2000/01,Liga,,5,Žilina,Žilina,36,11,12,13,41,46,45,https://en.wikipedia.org/wiki/2000–01_Slovak_Superliga
+2000/01,Liga,,6,Matador Púchov,Púchov,36,9,13,14,47,53,40,https://en.wikipedia.org/wiki/2000–01_Slovak_Superliga
+2000/01,Liga,,7,Tatran Prešov,Tatran Prešov,36,10,10,16,44,54,40,https://en.wikipedia.org/wiki/2000–01_Slovak_Superliga
+2000/01,Liga,,8,Ozeta Dukla Trenčín,AS Trenčín,36,11,6,19,35,59,39,https://en.wikipedia.org/wiki/2000–01_Slovak_Superliga
+2000/01,Liga,,9,1. FC Košice,VSS Košice,36,10,7,19,42,61,37,https://en.wikipedia.org/wiki/2000–01_Slovak_Superliga
+2000/01,Liga,,10,Spartak Trnava,Spartak Trnava,36,8,10,18,39,62,34,https://en.wikipedia.org/wiki/2000–01_Slovak_Superliga
+2000/01,Liga,,1,ASK Inter Slovnaft Bratislava,Inter Bratislava,36,25,5,6,73,28,80,https://www.rsssf.org/tabless/slow01.html
+2000/01,Liga,,2,SK Slovan Bratislava,Slovan Bratislava,36,21,8,7,84,49,71,https://www.rsssf.org/tabless/slow01.html
+2000/01,Liga,,3,MSK SCP Ruzomberok,Ružomberok,36,15,10,11,51,48,55,https://www.rsssf.org/tabless/slow01.html
+2000/01,Liga,,4,Artmedia Petrzalka,Petržalka,36,15,9,12,59,55,54,https://www.rsssf.org/tabless/slow01.html
+2000/01,Liga,,5,MSK Zilina,Žilina,36,11,12,13,41,46,45,https://www.rsssf.org/tabless/slow01.html
+2000/01,Liga,,6,Matador Puchov,Púchov,36,9,13,14,47,53,40,https://www.rsssf.org/tabless/slow01.html
+2000/01,Liga,,7,FC Tatran Presov,Tatran Prešov,36,10,10,16,44,54,40,https://www.rsssf.org/tabless/slow01.html
+2000/01,Liga,,8,Ozeta Dukla Trencín,AS Trenčín,36,11,6,19,35,59,39,https://www.rsssf.org/tabless/slow01.html
+2000/01,Liga,,9,1.FC Kosice,VSS Košice,36,10,7,19,42,61,37,https://www.rsssf.org/tabless/slow01.html
+2000/01,Liga,,10,FC Spartak Trnava,Spartak Trnava,36,8,10,18,39,62,34,https://www.rsssf.org/tabless/slow01.html
+2001/02,Liga,,1,Žilina,Žilina,36,21,6,9,62,37,69,https://en.wikipedia.org/wiki/2001–02_Slovak_Superliga
+2001/02,Liga,,2,Matador Púchov,Púchov,36,18,8,10,48,33,62,https://en.wikipedia.org/wiki/2001–02_Slovak_Superliga
+2001/02,Liga,,3,Inter Bratislava,Inter Bratislava,36,16,8,12,53,39,56,https://en.wikipedia.org/wiki/2001–02_Slovak_Superliga
+2001/02,Liga,,4,Ružomberok,Ružomberok,36,15,9,12,49,41,54,https://en.wikipedia.org/wiki/2001–02_Slovak_Superliga
+2001/02,Liga,,5,Ozeta Dukla Trenčín,AS Trenčín,36,15,9,12,45,43,54,https://en.wikipedia.org/wiki/2001–02_Slovak_Superliga
+2001/02,Liga,,6,Slovan Bratislava,Slovan Bratislava,36,14,9,13,42,39,51,https://en.wikipedia.org/wiki/2001–02_Slovak_Superliga
+2001/02,Liga,,7,Artmedia Petržalka,Petržalka,36,11,14,11,51,45,47,https://en.wikipedia.org/wiki/2001–02_Slovak_Superliga
+2001/02,Liga,,8,ZTS Dubnica,Spartak Dubnica,36,9,11,16,38,48,38,https://en.wikipedia.org/wiki/2001–02_Slovak_Superliga
+2001/02,Liga,,9,1. FC Košice,VSS Košice,36,6,13,17,30,62,31,https://en.wikipedia.org/wiki/2001–02_Slovak_Superliga
+2001/02,Liga,,10,Tatran Prešov,Tatran Prešov,36,8,7,21,35,66,31,https://en.wikipedia.org/wiki/2001–02_Slovak_Superliga
+2001/02,Liga,,1,MSK Zilina,Žilina,36,21,6,9,62,37,69,https://www.rsssf.org/tabless/slow02.html
+2001/02,Liga,,2,Matador Púchov,Púchov,36,18,8,10,48,33,62,https://www.rsssf.org/tabless/slow02.html
+2001/02,Liga,,3,ASK Inter Slovnaft Bratislava,Inter Bratislava,36,16,8,12,53,39,56,https://www.rsssf.org/tabless/slow02.html
+2001/02,Liga,,4,MSK SCP Ruzomberok,Ružomberok,36,15,9,12,49,41,54,https://www.rsssf.org/tabless/slow02.html
+2001/02,Liga,,5,Ozeta Dukla Trencín,AS Trenčín,36,15,9,12,45,43,54,https://www.rsssf.org/tabless/slow02.html
+2001/02,Liga,,6,SK Slovan Bratislava,Slovan Bratislava,36,14,9,13,42,39,51,https://www.rsssf.org/tabless/slow02.html
+2001/02,Liga,,7,Artmedia Petrzalka,Petržalka,36,11,14,11,51,45,47,https://www.rsssf.org/tabless/slow02.html
+2001/02,Liga,,8,ZTS Kerametal Dubnica n/Vahom,Spartak Dubnica,36,9,11,16,38,48,38,https://www.rsssf.org/tabless/slow02.html
+2001/02,Liga,,9,1.FC Kosice,VSS Košice,36,6,13,17,30,62,31,https://www.rsssf.org/tabless/slow02.html
+2001/02,Liga,,10,FC Tatran Presov,Tatran Prešov,36,8,7,21,35,66,31,https://www.rsssf.org/tabless/slow02.html
+2002/03,Liga,,1,Žilina,Žilina,36,21,7,8,69,31,70,https://en.wikipedia.org/wiki/2002–03_Slovak_Superliga
+2002/03,Liga,,2,Artmedia Petržalka,Petržalka,36,20,7,9,49,32,67,https://en.wikipedia.org/wiki/2002–03_Slovak_Superliga
+2002/03,Liga,,3,Slovan Bratislava,Slovan Bratislava,36,19,6,11,60,42,63,https://en.wikipedia.org/wiki/2002–03_Slovak_Superliga
+2002/03,Liga,,4,Spartak Trnava,Spartak Trnava,36,15,11,10,55,47,56,https://en.wikipedia.org/wiki/2002–03_Slovak_Superliga
+2002/03,Liga,,5,Matador Púchov,Púchov,36,14,8,14,46,47,50,https://en.wikipedia.org/wiki/2002–03_Slovak_Superliga
+2002/03,Liga,,6,Inter Bratislava,Inter Bratislava,36,12,7,17,48,58,43,https://en.wikipedia.org/wiki/2002–03_Slovak_Superliga
+2002/03,Liga,,7,ZTS Dubnica,Spartak Dubnica,36,12,7,17,41,52,43,https://en.wikipedia.org/wiki/2002–03_Slovak_Superliga
+2002/03,Liga,,8,Ružomberok,Ružomberok,36,12,6,18,45,60,42,https://en.wikipedia.org/wiki/2002–03_Slovak_Superliga
+2002/03,Liga,,9,Trenčín,AS Trenčín,36,11,5,20,48,69,38,https://en.wikipedia.org/wiki/2002–03_Slovak_Superliga
+2002/03,Liga,,10,1. FC Košice,VSS Košice,36,6,12,18,41,64,30,https://en.wikipedia.org/wiki/2002–03_Slovak_Superliga
+2002/03,Liga,,1,MSK Zilina,Žilina,36,21,7,8,69,31,70,https://www.rsssf.org/tabless/slow03.html
+2002/03,Liga,,2,FC Artmedia Petrzalka,Petržalka,36,20,7,9,49,32,67,https://www.rsssf.org/tabless/slow03.html
+2002/03,Liga,,3,SK Slovan Bratislava,Slovan Bratislava,36,19,6,11,60,42,63,https://www.rsssf.org/tabless/slow03.html
+2002/03,Liga,,4,FC Spartak Trnava,Spartak Trnava,36,15,11,10,55,47,56,https://www.rsssf.org/tabless/slow03.html
+2002/03,Liga,,5,SK Matador Púchov,Púchov,36,14,8,14,46,47,50,https://www.rsssf.org/tabless/slow03.html
+2002/03,Liga,,6,ASK Inter Slovnaft Bratislava,Inter Bratislava,36,12,7,17,48,58,43,https://www.rsssf.org/tabless/slow03.html
+2002/03,Liga,,7,FK ZTS Dubnica n/Vahom,Spartak Dubnica,36,12,7,17,41,52,43,https://www.rsssf.org/tabless/slow03.html
+2002/03,Liga,,8,MSK SCP Ruzomberok,Ružomberok,36,12,6,18,45,60,42,https://www.rsssf.org/tabless/slow03.html
+2002/03,Liga,,9,Laugaricio Trencín,AS Trenčín,36,11,5,20,48,69,38,https://www.rsssf.org/tabless/slow03.html
+2002/03,Liga,,10,1.FC Kosice,VSS Košice,36,6,12,18,41,64,30,https://www.rsssf.org/tabless/slow03.html
+2003/04,Liga,,1,Žilina,Žilina,36,17,13,6,62,35,64,https://en.wikipedia.org/wiki/2003–04_Slovak_Superliga
+2003/04,Liga,,2,Dukla Banská Bystrica,Dukla Banská Bystrica,36,17,13,6,58,36,64,https://en.wikipedia.org/wiki/2003–04_Slovak_Superliga
+2003/04,Liga,,3,Ružomberok,Ružomberok,36,15,10,11,53,47,55,https://en.wikipedia.org/wiki/2003–04_Slovak_Superliga
+2003/04,Liga,,4,Spartak Trnava,Spartak Trnava,36,15,8,13,46,46,53,https://en.wikipedia.org/wiki/2003–04_Slovak_Superliga
+2003/04,Liga,,5,Trenčín,AS Trenčín,36,13,9,14,37,43,48,https://en.wikipedia.org/wiki/2003–04_Slovak_Superliga
+2003/04,Liga,,6,ZTS Dubnica,Spartak Dubnica,36,12,10,14,41,42,46,https://en.wikipedia.org/wiki/2003–04_Slovak_Superliga
+2003/04,Liga,,7,Inter Bratislava,Inter Bratislava,36,12,9,15,38,44,45,https://en.wikipedia.org/wiki/2003–04_Slovak_Superliga
+2003/04,Liga,,8,Artmedia Petržalka,Petržalka,36,10,14,12,43,44,44,https://en.wikipedia.org/wiki/2003–04_Slovak_Superliga
+2003/04,Liga,,9,Matador Púchov,Púchov,36,10,9,17,34,54,39,https://en.wikipedia.org/wiki/2003–04_Slovak_Superliga
+2003/04,Liga,,10,Slovan Bratislava,Slovan Bratislava,36,6,11,19,37,58,29,https://en.wikipedia.org/wiki/2003–04_Slovak_Superliga
+2003/04,Liga,,1,MSK Zilina,Žilina,36,17,13,6,62,35,64,https://www.rsssf.org/tabless/slow04.html
+2003/04,Liga,,2,Dukla Banská Bystrica,Dukla Banská Bystrica,36,17,13,6,58,36,64,https://www.rsssf.org/tabless/slow04.html
+2003/04,Liga,,3,MSK SCP Ruzomberok,Ružomberok,36,15,10,11,53,47,55,https://www.rsssf.org/tabless/slow04.html
+2003/04,Liga,,4,FC Spartak Trnava,Spartak Trnava,36,15,8,13,46,46,53,https://www.rsssf.org/tabless/slow04.html
+2003/04,Liga,,5,Laugaricio Trencín,AS Trenčín,36,13,9,14,37,43,48,https://www.rsssf.org/tabless/slow04.html
+2003/04,Liga,,6,FK ZTS Dubnica n/Vahom,Spartak Dubnica,36,12,10,14,41,42,46,https://www.rsssf.org/tabless/slow04.html
+2003/04,Liga,,7,ASK Inter Slovnaft Bratislava,Inter Bratislava,36,12,9,15,38,44,45,https://www.rsssf.org/tabless/slow04.html
+2003/04,Liga,,8,FC Artmedia Petrzalka,Petržalka,36,10,14,12,43,44,44,https://www.rsssf.org/tabless/slow04.html
+2003/04,Liga,,9,SK Matador Púchov,Púchov,36,10,9,17,34,54,39,https://www.rsssf.org/tabless/slow04.html
+2003/04,Liga,,10,SK Slovan Bratislava,Slovan Bratislava,36,6,11,19,37,58,29,https://www.rsssf.org/tabless/slow04.html
+2004/05,Liga,,1,Artmedia Bratislava,Petržalka,36,20,12,4,64,28,72,https://en.wikipedia.org/wiki/2004–05_Slovak_Superliga
+2004/05,Liga,,2,Žilina,Žilina,36,19,8,9,73,34,65,https://en.wikipedia.org/wiki/2004–05_Slovak_Superliga
+2004/05,Liga,,3,Dukla Banská Bystrica,Dukla Banská Bystrica,36,13,13,10,45,38,52,https://en.wikipedia.org/wiki/2004–05_Slovak_Superliga
+2004/05,Liga,,4,ZTS Dubnica,Spartak Dubnica,36,13,12,11,42,43,51,https://en.wikipedia.org/wiki/2004–05_Slovak_Superliga
+2004/05,Liga,,5,Spartak Trnava,Spartak Trnava,36,12,10,14,39,37,46,https://en.wikipedia.org/wiki/2004–05_Slovak_Superliga
+2004/05,Liga,,6,Matador Púchov,Púchov,36,12,10,14,31,43,46,https://en.wikipedia.org/wiki/2004–05_Slovak_Superliga
+2004/05,Liga,,7,Ružomberok,Ružomberok,36,11,10,15,50,57,43,https://en.wikipedia.org/wiki/2004–05_Slovak_Superliga
+2004/05,Liga,,8,Trenčín,AS Trenčín,36,12,7,17,36,50,43,https://en.wikipedia.org/wiki/2004–05_Slovak_Superliga
+2004/05,Liga,,9,Inter Bratislava,Inter Bratislava,36,9,11,16,37,60,38,https://en.wikipedia.org/wiki/2004–05_Slovak_Superliga
+2004/05,Liga,,10,Rimavská Sobota,Rimavská Sobota,36,7,11,18,30,57,32,https://en.wikipedia.org/wiki/2004–05_Slovak_Superliga
+2004/05,Liga,,1,Artmedia Bratislava,Petržalka,36,20,12,4,64,28,72,https://www.rsssf.org/tabless/slow05.html
+2004/05,Liga,,2,MK ilina,Žilina,36,19,8,9,73,34,65,https://www.rsssf.org/tabless/slow05.html
+2004/05,Liga,,3,Dukla Banská Bystrica,Dukla Banská Bystrica,36,13,13,10,45,38,52,https://www.rsssf.org/tabless/slow05.html
+2004/05,Liga,,4,FK ZTS Dubnica nad Vahom,Spartak Dubnica,36,13,12,11,42,43,51,https://www.rsssf.org/tabless/slow05.html
+2004/05,Liga,,5,FC Spartak Trnava,Spartak Trnava,36,12,10,14,39,37,46,https://www.rsssf.org/tabless/slow05.html
+2004/05,Liga,,6,K Matador Púchov,Púchov,36,12,10,14,31,43,46,https://www.rsssf.org/tabless/slow05.html
+2004/05,Liga,,7,MFK Ruomberok,Ružomberok,36,11,10,15,50,57,43,https://www.rsssf.org/tabless/slow05.html
+2004/05,Liga,,8,AS Trenèín,AS Trenčín,36,12,7,17,36,50,43,https://www.rsssf.org/tabless/slow05.html
+2004/05,Liga,,9,AK Inter Bratislava,Inter Bratislava,36,9,11,16,37,60,38,https://www.rsssf.org/tabless/slow05.html
+2004/05,Liga,,10,FC Rimavská Sobota,Rimavská Sobota,36,7,11,18,30,57,32,https://www.rsssf.org/tabless/slow05.html
+2005/06,Liga,,1,Ružomberok,Ružomberok,36,26,2,8,65,28,80,https://en.wikipedia.org/wiki/2005–06_Slovak_Superliga
+2005/06,Liga,,2,Artmedia Bratislava,Petržalka,36,23,5,8,58,33,74,https://en.wikipedia.org/wiki/2005–06_Slovak_Superliga
+2005/06,Liga,,3,Spartak Trnava,Spartak Trnava,36,21,5,10,57,31,68,https://en.wikipedia.org/wiki/2005–06_Slovak_Superliga
+2005/06,Liga,,4,Žilina,Žilina,36,18,6,12,69,44,60,https://en.wikipedia.org/wiki/2005–06_Slovak_Superliga
+2005/06,Liga,,5,Nitra,Nitra,36,12,9,15,42,48,45,https://en.wikipedia.org/wiki/2005–06_Slovak_Superliga
+2005/06,Liga,,6,Dukla Banská Bystrica,Dukla Banská Bystrica,36,12,6,18,37,42,42,https://en.wikipedia.org/wiki/2005–06_Slovak_Superliga
+2005/06,Liga,,7,Trenčín,AS Trenčín,36,11,9,16,31,49,42,https://en.wikipedia.org/wiki/2005–06_Slovak_Superliga
+2005/06,Liga,,8,ZTS Dubnica,Spartak Dubnica,36,10,10,16,41,55,40,https://en.wikipedia.org/wiki/2005–06_Slovak_Superliga
+2005/06,Liga,,9,Inter Bratislava,Inter Bratislava,36,7,9,20,27,62,30,https://en.wikipedia.org/wiki/2005–06_Slovak_Superliga
+2005/06,Liga,,10,Matador Púchov,Púchov,36,7,5,24,29,64,26,https://en.wikipedia.org/wiki/2005–06_Slovak_Superliga
+2005/06,Liga,,1,MFK Ruomberok,Ružomberok,36,26,2,8,65,28,80,https://www.rsssf.org/tabless/slow06.html
+2005/06,Liga,,2,Artmedia Bratislava,Petržalka,36,23,5,8,58,33,74,https://www.rsssf.org/tabless/slow06.html
+2005/06,Liga,,3,Spartak Trnava,Spartak Trnava,36,21,5,10,57,31,68,https://www.rsssf.org/tabless/slow06.html
+2005/06,Liga,,4,MK ilina,Žilina,36,18,6,12,69,44,60,https://www.rsssf.org/tabless/slow06.html
+2005/06,Liga,,5,FC Nitra,Nitra,36,12,9,15,42,48,45,https://www.rsssf.org/tabless/slow06.html
+2005/06,Liga,,6,Dukla Banská Bystrica,Dukla Banská Bystrica,36,12,6,18,37,42,42,https://www.rsssf.org/tabless/slow06.html
+2005/06,Liga,,7,AS Trenèín,AS Trenčín,36,11,9,16,31,49,42,https://www.rsssf.org/tabless/slow06.html
+2005/06,Liga,,8,ZTS Dubnica nad Váhom,Spartak Dubnica,36,10,10,16,41,55,39,https://www.rsssf.org/tabless/slow06.html
+2005/06,Liga,,9,Inter Bratislava,Inter Bratislava,36,7,9,20,27,62,30,https://www.rsssf.org/tabless/slow06.html
+2005/06,Liga,,10,Matador Púchov,Púchov,36,7,5,24,29,64,26,https://www.rsssf.org/tabless/slow06.html
+2006/07,Fase regular,,1,Žilina,Žilina,22,16,4,2,53,13,52,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,2,Artmedia Bratislava,Petržalka,22,13,3,6,40,28,42,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,3,Košice,VSS Košice,22,10,4,8,29,29,34,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,4,Ružomberok,Ružomberok,22,8,7,7,26,18,31,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,5,Dukla Banská Bystrica,Dukla Banská Bystrica,22,8,7,7,23,25,31,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,6,Senec,Senec,22,9,4,9,22,30,31,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,7,Nitra,Nitra,22,9,3,10,16,21,30,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,8,Slovan Bratislava,Slovan Bratislava,22,7,5,10,24,32,26,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,9,Inter Bratislava,Inter Bratislava,22,6,7,9,25,25,25,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,10,ZTS Dubnica,Spartak Dubnica,22,6,7,9,24,35,25,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,11,Spartak Trnava,Spartak Trnava,22,6,6,10,22,33,24,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,12,Trenčín,AS Trenčín,22,3,5,14,17,32,14,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Fase regular,,1,MK ilina,Žilina,22,16,4,2,53,13,52,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,2,Artmedia Bratislava,Petržalka,22,13,3,6,40,28,42,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,3,MFK Koice,VSS Košice,22,10,4,8,29,29,34,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,4,MFK Ruomberok,Ružomberok,22,8,7,7,26,18,31,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,5,Dukla Banská Bystrica,Dukla Banská Bystrica,22,8,7,7,24,26,31,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,6,FC Senec,Senec,22,9,4,9,22,30,31,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,7,FC Nitra,Nitra,22,9,3,10,16,21,30,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,8,Slovan Bratislava,Slovan Bratislava,22,7,5,10,24,32,26,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,9,Inter Bratislava,Inter Bratislava,22,6,7,9,25,25,25,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,10,ZTS Dubnica nad Váhom,Spartak Dubnica,22,6,7,9,24,35,25,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,11,Spartak Trnava,Spartak Trnava,22,6,6,10,22,33,24,https://www.rsssf.org/tabless/slow07.html
+2006/07,Fase regular,,12,AS Trenèín,AS Trenčín,22,3,5,14,18,33,14,https://www.rsssf.org/tabless/slow07.html
+2006/07,Grupo do título,,1,Žilina,Žilina,28,22,3,3,80,17,69,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Grupo do título,,2,Artmedia Bratislava,Petržalka,28,17,5,6,56,38,56,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Grupo do título,,3,Slovan Bratislava,Slovan Bratislava,28,11,8,9,35,33,41,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Grupo do título,,4,Ružomberok,Ružomberok,28,10,7,11,25,29,37,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Grupo do título,,5,Košice,VSS Košice,28,10,5,13,31,35,35,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Grupo do título,,6,Nitra,Nitra,28,9,4,15,21,33,31,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Grupo do título,,7,Dukla Banská Bystrica,Dukla Banská Bystrica,28,7,6,15,24,46,27,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Grupo do título,,8,Senec,Senec,28,3,8,17,22,63,17,https://en.wikipedia.org/wiki/2006–07_Slovak_Superliga
+2006/07,Grupo do título,,1,MK ilina,Žilina,28,22,3,3,80,17,69,https://www.rsssf.org/tabless/slow07.html
+2006/07,Grupo do título,,2,Artmedia Bratislava,Petržalka,28,17,5,6,56,38,56,https://www.rsssf.org/tabless/slow07.html
+2006/07,Grupo do título,,3,Slovan Bratislava,Slovan Bratislava,28,11,8,9,35,33,41,https://www.rsssf.org/tabless/slow07.html
+2006/07,Grupo do título,,4,MFK Ruomberok,Ružomberok,28,10,7,11,25,29,37,https://www.rsssf.org/tabless/slow07.html
+2006/07,Grupo do título,,5,MFK Koice,VSS Košice,28,10,5,13,31,35,35,https://www.rsssf.org/tabless/slow07.html
+2006/07,Grupo do título,,6,FC Nitra,Nitra,28,9,4,15,21,33,31,https://www.rsssf.org/tabless/slow07.html
+2006/07,Grupo do título,,7,Dukla Banská Bystrica,Dukla Banská Bystrica,28,7,6,15,24,46,25,https://www.rsssf.org/tabless/slow07.html
+2006/07,Grupo do título,,8,FC Senec,Senec,28,3,8,17,22,63,17,https://www.rsssf.org/tabless/slow07.html
+2007/08,Liga,,1,Artmedia Bratislava,Petržalka,33,27,3,3,77,30,84,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,2,Žilina,Žilina,33,22,7,4,75,30,73,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,3,Nitra,Nitra,33,17,6,10,40,26,57,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,4,Spartak Trnava,Spartak Trnava,33,15,7,11,52,40,52,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,5,Slovan Bratislava,Slovan Bratislava,33,15,6,12,46,37,51,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,6,Košice,VSS Košice,33,13,6,14,45,44,45,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,7,Ružomberok,Ružomberok,33,10,14,9,46,43,44,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,8,Dukla Banská Bystrica,Dukla Banská Bystrica,33,10,9,14,41,37,39,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,9,ZTS Dubnica,Spartak Dubnica,33,7,12,14,34,53,33,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,10,FC Senec,Senec,33,6,10,17,30,51,28,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,11,ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,6,7,20,22,66,25,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,12,Trenčín,AS Trenčín,33,3,7,23,26,77,16,https://en.wikipedia.org/wiki/2007–08_Slovak_Superliga
+2007/08,Liga,,1,Artmedia Petržalka,Petržalka,33,27,3,3,77,30,84,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,2,MŠK Žilina,Žilina,33,22,7,4,75,30,73,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,3,FC Nitra,Nitra,33,17,6,10,40,26,57,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,4,Spartak Trnava,Spartak Trnava,33,15,7,11,52,40,52,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,5,Slovan Bratislava,Slovan Bratislava,33,15,6,12,46,37,51,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,6,MFK Košice,VSS Košice,33,13,6,14,45,44,45,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,7,MFK Ružomberok,Ružomberok,33,10,14,9,46,43,44,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,8,Dukla Banská Bystrica,Dukla Banská Bystrica,33,10,9,14,41,37,39,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,9,ZTS Dubnica,Spartak Dubnica,33,7,12,14,34,53,33,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,10,FC Senec,Senec,33,6,10,17,30,51,28,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,11,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,6,7,20,22,66,25,https://www.rsssf.org/tabless/slow08.html
+2007/08,Liga,,12,AS Trenčín,AS Trenčín,33,3,7,23,26,77,16,https://www.rsssf.org/tabless/slow08.html
+2008/09,Liga,,1,Slovan Bratislava,Slovan Bratislava,33,21,7,5,69,25,70,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,2,Žilina,Žilina,33,18,8,7,56,26,62,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,3,Spartak Trnava,Spartak Trnava,33,15,10,8,45,38,55,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,4,Košice,VSS Košice,33,14,10,9,48,42,52,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,5,Ružomberok,Ružomberok,33,12,11,10,48,34,47,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,6,Artmedia Petržalka,Petržalka,33,12,11,10,50,38,47,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,7,Tatran Prešov,Tatran Prešov,33,10,11,12,40,50,41,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,8,ZTS Dubnica,Spartak Dubnica,33,10,7,16,43,49,37,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,9,DAC Dunajská Streda,DAC Dunajská Streda,33,9,9,15,32,59,36,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,10,Dukla Banská Bystrica,Dukla Banská Bystrica,33,9,8,16,30,39,35,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,11,Nitra,Nitra,33,9,8,16,34,53,35,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,12,ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,5,8,20,21,63,23,https://en.wikipedia.org/wiki/2008–09_Slovak_Superliga
+2008/09,Liga,,1,ŠK Slovan Bratislava,Slovan Bratislava,33,21,7,5,69,25,70,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,2,MŠK Žilina,Žilina,33,18,8,7,56,26,62,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,3,FC Spartak Trnava,Spartak Trnava,33,15,10,8,45,38,55,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,4,MFK Košice,VSS Košice,33,14,10,9,48,42,52,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,5,MFK Ružomberok,Ružomberok,33,12,11,10,48,34,47,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,6,FC Artmedia Petržalka,Petržalka,33,12,11,10,50,38,47,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,7,1.FC Tatran Prešov,Tatran Prešov,33,10,11,12,40,50,41,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,8,MFK Dubnica nad Vahom,Spartak Dubnica,33,10,7,16,43,49,37,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,9,FK DAC Dunajská Streda,DAC Dunajská Streda,33,9,9,15,32,59,36,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,10,FK Dukla Banská Bystrica,Dukla Banská Bystrica,33,9,8,16,30,39,35,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,11,FC Nitra,Nitra,33,9,8,16,34,53,35,https://www.rsssf.org/tabless/slow09.html
+2008/09,Liga,,12,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,5,8,20,21,63,23,https://www.rsssf.org/tabless/slow09.html
+2009/10,Liga,,1,Žilina,Žilina,33,23,4,6,59,17,73,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,2,Slovan Bratislava,Slovan Bratislava,33,21,7,5,54,24,70,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,3,Dukla Banská Bystrica,Dukla Banská Bystrica,33,15,11,7,45,30,56,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,4,Nitra,Nitra,33,14,6,13,42,40,48,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,5,Ružomberok,Ružomberok,33,13,8,12,33,35,47,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,6,Senica,Senica,33,12,7,14,34,44,43,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,7,Spartak Trnava,Spartak Trnava,33,12,5,16,52,46,41,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,8,Tatran Prešov,Tatran Prešov,33,11,5,17,32,38,38,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,9,Dubnica,Spartak Dubnica,33,8,12,13,27,42,36,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,10,DAC Dunajská Streda,DAC Dunajská Streda,33,7,12,14,28,47,33,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,11,Košice,VSS Košice,33,8,9,16,32,57,33,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,12,Petržalka,Petržalka,33,7,8,18,33,51,29,https://en.wikipedia.org/wiki/2009–10_Slovak_Superliga
+2009/10,Liga,,1,MŠK Žilina,Žilina,33,23,4,6,59,17,73,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,2,ŠK Slovan Bratislava,Slovan Bratislava,33,21,7,5,54,24,70,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,3,FK Dukla Banská Bystrica,Dukla Banská Bystrica,33,15,11,7,45,30,56,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,4,FC Nitra,Nitra,33,14,6,13,42,40,48,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,5,MFK Ružomberok,Ružomberok,33,13,8,12,33,35,47,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,6,FK Senica,Senica,33,12,7,14,34,44,43,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,7,FC Spartak Trnava,Spartak Trnava,33,12,5,16,52,46,41,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,8,1.FC Tatran Prešov,Tatran Prešov,33,11,5,17,32,38,38,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,9,MFK Dubnica nad Vahom,Spartak Dubnica,33,8,12,13,27,42,36,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,10,FK DAC Dunajská Streda,DAC Dunajská Streda,33,7,12,14,28,47,33,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,11,MFK Košice,VSS Košice,33,8,9,16,32,57,33,https://www.rsssf.org/tabless/slow2010.html
+2009/10,Liga,,12,MFK Petržalka,Petržalka,33,7,8,18,33,51,29,https://www.rsssf.org/tabless/slow2010.html
+2010/11,Liga,,1,Slovan Bratislava,Slovan Bratislava,33,20,8,5,63,22,68,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,2,Senica,Senica,33,18,7,8,54,30,61,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,3,Žilina,Žilina,33,14,12,7,47,28,54,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,4,Spartak Trnava,Spartak Trnava,33,13,10,10,40,30,49,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,5,Dukla Banská Bystrica,Dukla Banská Bystrica,33,13,9,11,39,32,48,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,6,ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,12,10,11,35,31,46,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,7,Ružomberok,Ružomberok,33,10,11,12,23,33,41,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,8,Nitra,Nitra,33,11,7,15,30,51,40,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,9,DAC Dunajská Streda,DAC Dunajská Streda,33,9,9,15,24,39,36,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,10,Košice,VSS Košice,33,8,9,16,28,44,33,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,11,Tatran Prešov,Tatran Prešov,33,9,6,18,30,49,33,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,12,Dubnica,Spartak Dubnica,33,7,10,16,23,47,31,https://en.wikipedia.org/wiki/2010–11_Slovak_Superliga
+2010/11,Liga,,1,ŠK Slovan Bratislava,Slovan Bratislava,33,20,8,5,63,22,68,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,2,FK Senica,Senica,33,18,7,8,54,30,61,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,3,MŠK Žilina,Žilina,33,14,12,7,47,28,54,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,4,FC Spartak Trnava,Spartak Trnava,33,13,10,10,40,30,49,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,5,FK Dukla Banská Bystrica,Dukla Banská Bystrica,33,13,9,11,39,32,48,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,6,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,12,10,11,35,31,46,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,7,MFK Ružomberok,Ružomberok,33,10,11,12,23,33,41,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,8,FC Nitra,Nitra,33,11,7,15,30,51,40,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,9,FK DAC Dunajská Streda,DAC Dunajská Streda,33,9,9,15,24,39,36,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,10,MFK Košice,VSS Košice,33,8,9,16,28,44,33,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,11,1.FC Tatran Prešov,Tatran Prešov,33,9,6,18,30,49,33,https://www.rsssf.org/tabless/slow2011.html
+2010/11,Liga,,12,MFK Dubnica nad Vahom,Spartak Dubnica,33,7,10,16,23,47,31,https://www.rsssf.org/tabless/slow2011.html
+2011/12,Liga,,1,Žilina,Žilina,33,19,10,4,52,27,67,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,2,Spartak Trnava,Spartak Trnava,33,19,8,6,44,22,65,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,3,Slovan Bratislava,Slovan Bratislava,33,16,11,6,48,35,59,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,4,Senica,Senica,33,15,12,6,47,23,57,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,5,Trenčín,AS Trenčín,33,12,12,9,51,49,48,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,6,Ružomberok,Ružomberok,33,11,11,11,39,34,44,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,7,ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,11,8,14,34,43,41,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,8,Nitra,Nitra,33,9,12,12,33,39,39,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,9,Dukla Banská Bystrica,Dukla Banská Bystrica,33,9,10,14,37,44,37,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,10,Tatran Prešov,Tatran Prešov,33,7,12,14,23,35,33,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,11,Košice,VSS Košice,33,6,11,16,25,40,29,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,12,DAC Dunajská Streda,DAC Dunajská Streda,33,5,1,27,21,63,16,https://en.wikipedia.org/wiki/2011–12_Slovak_First_Football_League
+2011/12,Liga,,1,MŠK Žilina,Žilina,33,19,10,4,52,27,67,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,2,FC Spartak Trnava,Spartak Trnava,33,19,8,6,44,22,65,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,3,ŠK Slovan Bratislava,Slovan Bratislava,33,16,11,6,48,35,59,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,4,FK Senica,Senica,33,15,12,6,47,23,57,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,5,AS Trenčín,AS Trenčín,33,12,12,9,51,49,48,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,6,MFK Ružomberok,Ružomberok,33,11,11,11,39,34,44,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,7,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,11,8,14,34,43,41,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,8,FC Nitra,Nitra,33,9,12,12,33,39,39,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,9,FK Dukla Banská Bystrica,Dukla Banská Bystrica,33,9,10,14,37,44,37,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,10,1.FC Tatran Prešov,Tatran Prešov,33,7,12,14,23,35,33,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,11,VSS Košice,VSS Košice,33,6,11,16,25,40,29,https://www.rsssf.org/tabless/slow2012.html
+2011/12,Liga,,12,FK DAC Dunajská Streda,DAC Dunajská Streda,33,5,1,27,21,63,16,https://www.rsssf.org/tabless/slow2012.html
+2012/13,Liga,,1,Slovan Bratislava,Slovan Bratislava,33,16,11,6,56,33,59,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,2,Senica,Senica,33,16,7,10,40,34,55,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,3,Trenčín,AS Trenčín,33,14,11,8,52,34,53,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,4,Spartak Myjava,Spartak Myjava,33,13,9,11,43,37,48,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,5,Košice,VSS Košice,33,12,11,10,38,33,47,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,6,Ružomberok,Ružomberok,33,12,9,12,36,46,45,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,7,Žilina,Žilina,33,9,15,9,37,28,42,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,8,ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,11,8,14,42,43,41,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,9,Dukla Banská Bystrica,Dukla Banská Bystrica,33,9,11,13,28,32,38,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,10,Nitra,Nitra,33,11,6,16,39,54,36,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,11,Spartak Trnava,Spartak Trnava,33,8,11,14,34,51,35,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,12,Tatran Prešov,Tatran Prešov,33,8,9,16,21,41,33,https://en.wikipedia.org/wiki/2012–13_Slovak_First_Football_League
+2012/13,Liga,,1,ŠK Slovan Bratislava,Slovan Bratislava,33,16,11,6,56,33,59,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,2,FK Senica,Senica,33,16,7,10,40,34,55,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,3,AS Trenčín,AS Trenčín,33,14,11,8,52,34,53,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,4,Spartak Myjava,Spartak Myjava,33,13,9,11,43,37,48,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,5,MFK Košice,VSS Košice,33,12,11,10,38,33,47,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,6,MFK Ružomberok,Ružomberok,33,12,9,12,36,46,45,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,7,MŠK Žilina,Žilina,33,9,15,9,37,28,42,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,8,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,11,8,14,42,43,41,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,9,FK Dukla Banská Bystrica,Dukla Banská Bystrica,33,9,11,13,28,32,38,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,10,FC Nitra,Nitra,33,11,6,16,39,54,36,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,11,FC Spartak Trnava,Spartak Trnava,33,8,11,14,34,51,35,https://www.rsssf.org/tabless/slow2013.html
+2012/13,Liga,,12,1.FC Tatran Prešov,Tatran Prešov,33,8,9,16,21,41,33,https://www.rsssf.org/tabless/slow2013.html
+2013/14,Liga,,1,Slovan Bratislava,Slovan Bratislava,33,24,3,6,63,32,75,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,2,Trenčín,AS Trenčín,33,19,6,8,74,35,63,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,3,Spartak Trnava,Spartak Trnava,33,16,5,12,47,42,53,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,4,Ružomberok,Ružomberok,33,15,5,13,56,51,50,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,5,Košice,VSS Košice,33,13,7,13,41,40,46,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,6,Senica,Senica,33,13,7,13,45,47,46,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,7,Myjava,Spartak Myjava,33,13,6,14,45,54,45,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,8,Dukla Banská Bystrica,Dukla Banská Bystrica,33,11,9,13,48,48,42,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,9,Žilina,Žilina,33,11,7,15,49,50,40,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,10,ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,11,5,17,36,47,38,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,11,DAC Dunajská Streda,DAC Dunajská Streda,33,8,8,17,29,57,26,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,12,Nitra,Nitra,33,6,8,19,33,63,26,https://en.wikipedia.org/wiki/2013–14_Slovak_First_Football_League
+2013/14,Liga,,1,ŠK Slovan Bratislava,Slovan Bratislava,33,24,3,6,63,32,75,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,2,AS Trenčín,AS Trenčín,33,19,6,8,74,35,63,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,3,FC Spartak Trnava,Spartak Trnava,33,16,5,12,47,42,53,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,4,MFK Ružomberok,Ružomberok,33,15,5,13,56,51,50,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,5,VSS Košice,VSS Košice,33,13,7,13,41,40,46,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,6,FK Senica,Senica,33,13,7,13,45,47,46,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,7,Spartak Myjava,Spartak Myjava,33,13,6,14,45,54,45,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,8,FK Dukla Banská Bystrica,Dukla Banská Bystrica,33,11,9,13,48,48,42,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,9,MŠK Žilina,Žilina,33,11,7,15,49,50,40,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,10,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,11,5,17,36,47,38,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,11,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,33,8,8,17,29,57,26,https://www.rsssf.org/tabless/slow2014.html
+2013/14,Liga,,12,FC Nitra,Nitra,33,6,8,19,33,63,26,https://www.rsssf.org/tabless/slow2014.html
+2014/15,Liga,,1,Trenčín,AS Trenčín,33,23,5,5,67,28,74,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,2,Žilina,Žilina,33,20,9,4,68,25,69,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,3,Slovan Bratislava,Slovan Bratislava,33,18,3,12,49,42,57,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,4,Spartak Trnava,Spartak Trnava,33,16,8,9,53,31,56,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,5,Senica,Senica,33,12,11,10,52,50,47,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,6,Košice,VSS Košice,33,11,8,14,43,48,41,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,7,Ružomberok,Ružomberok,33,10,10,13,41,45,40,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,8,DAC Dunajská Streda,DAC Dunajská Streda,33,9,12,12,32,44,39,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,9,Spartak Myjava,Spartak Myjava,33,11,6,16,38,53,39,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,10,ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,8,8,17,27,54,32,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,11,Podbrezová,Železiarne Podbrezová,33,7,8,18,32,54,29,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,12,Dukla Banská Bystrica,Dukla Banská Bystrica,33,4,10,19,29,57,22,https://en.wikipedia.org/wiki/2014–15_Slovak_First_Football_League
+2014/15,Liga,,1,AS Trenčín,AS Trenčín,33,23,5,5,67,28,74,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,2,MŠK Žilina,Žilina,33,20,9,4,68,25,69,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,3,ŠK Slovan Bratislava,Slovan Bratislava,33,18,3,12,49,42,57,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,4,FC Spartak Trnava,Spartak Trnava,33,16,8,9,53,31,56,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,5,FK Senica,Senica,33,12,11,10,52,50,47,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,6,MFK Košice,VSS Košice,33,11,8,14,43,48,41,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,7,MFK Ružomberok,Ružomberok,33,10,10,13,41,45,40,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,8,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,33,9,12,12,32,44,39,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,9,Spartak Myjava,Spartak Myjava,33,11,6,16,38,53,39,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,10,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,8,8,17,27,54,32,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,11,ŽP Šport Podbrezová,Železiarne Podbrezová,33,7,8,18,32,54,29,https://www.rsssf.org/tabless/slow2015.html
+2014/15,Liga,,12,FK Dukla Banská Bystrica,Dukla Banská Bystrica,33,4,10,19,29,57,22,https://www.rsssf.org/tabless/slow2015.html
+2015/16,Liga,,1,Trenčín,AS Trenčín,33,26,3,4,73,28,81,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,2,Slovan Bratislava,Slovan Bratislava,33,20,9,4,50,25,69,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,3,Spartak Myjava,Spartak Myjava,33,18,6,9,41,33,60,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,4,Spartak Trnava,Spartak Trnava,33,16,6,11,49,41,54,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,5,Žilina,Žilina,33,14,6,13,58,46,48,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,6,Ružomberok,Ružomberok,33,12,9,12,42,41,45,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,7,DAC Dunajská Streda,DAC Dunajská Streda,33,12,7,14,38,42,43,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,8,Podbrezová,Železiarne Podbrezová,33,10,7,16,43,46,37,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,9,ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,7,10,16,38,57,31,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,10,Senica,Senica,33,7,9,17,30,48,30,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,11,Zemplín Michalovce,Zemplín Michalovce,33,7,8,18,32,55,29,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,12,Skalica,Skalica,33,6,6,21,30,62,24,https://en.wikipedia.org/wiki/2015–16_Slovak_First_Football_League
+2015/16,Liga,,1,AS Trenčín,AS Trenčín,33,26,3,4,73,28,81,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,2,ŠK Slovan Bratislava,Slovan Bratislava,33,20,9,4,50,25,69,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,3,Spartak Myjava,Spartak Myjava,33,18,6,9,41,33,60,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,4,FC Spartak Trnava,Spartak Trnava,33,16,6,11,49,41,54,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,5,MŠK Žilina,Žilina,33,14,6,13,58,46,48,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,6,MFK Ružomberok,Ružomberok,33,12,9,12,42,41,45,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,7,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,33,12,7,14,38,42,43,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,8,ŽP Šport Podbrezová,Železiarne Podbrezová,33,10,7,16,43,46,37,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,9,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,33,7,10,16,38,57,31,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,10,FK Senica,Senica,33,7,9,17,30,48,30,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,11,MFK Zemplín Michalovce,Zemplín Michalovce,33,7,8,18,32,55,29,https://www.rsssf.org/tabless/slow2016.html
+2015/16,Liga,,12,MFK Skalica,Skalica,33,6,6,21,30,62,24,https://www.rsssf.org/tabless/slow2016.html
+2016/17,Liga,,1,Žilina,Žilina,30,23,4,3,82,25,73,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,2,Slovan Bratislava,Slovan Bratislava,30,18,3,9,54,34,57,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,3,Ružomberok,Ružomberok,30,15,7,8,55,38,52,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,4,Trenčín,AS Trenčín,30,14,5,11,53,48,47,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,5,Podbrezová,Železiarne Podbrezová,30,12,9,9,34,31,45,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,6,Spartak Trnava,Spartak Trnava,30,12,7,11,34,37,43,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,7,DAC Dunajská Streda,DAC Dunajská Streda,30,10,12,8,37,34,42,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,8,Zemplín Michalovce,Zemplín Michalovce,30,8,5,17,35,55,29,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,9,Senica,Senica,30,7,7,16,25,35,28,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,10,ViOn Zlaté Moravce,ViOn Zlaté Moravce,30,5,7,18,29,55,22,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,11,Tatran Prešov,Tatran Prešov,30,3,10,17,17,63,19,https://en.wikipedia.org/wiki/2016–17_Slovak_First_Football_League
+2016/17,Liga,,1,MŠK Žilina,Žilina,30,23,4,3,82,25,73,https://www.rsssf.org/tabless/slow2017.html
+2016/17,Liga,,2,ŠK Slovan Bratislava,Slovan Bratislava,30,18,3,9,54,34,57,https://www.rsssf.org/tabless/slow2017.html
+2016/17,Liga,,3,MFK Ružomberok,Ružomberok,30,15,7,8,55,38,52,https://www.rsssf.org/tabless/slow2017.html
+2016/17,Liga,,4,AS Trenčín,AS Trenčín,30,14,5,11,53,48,47,https://www.rsssf.org/tabless/slow2017.html
+2016/17,Liga,,5,ŽP Šport Podbrezová,Železiarne Podbrezová,30,12,9,9,34,31,45,https://www.rsssf.org/tabless/slow2017.html
+2016/17,Liga,,6,FC Spartak Trnava,Spartak Trnava,30,12,7,11,34,37,43,https://www.rsssf.org/tabless/slow2017.html
+2016/17,Liga,,7,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,30,10,12,8,37,34,42,https://www.rsssf.org/tabless/slow2017.html
+2016/17,Liga,,8,MFK Zemplín Michalovce,Zemplín Michalovce,30,8,5,17,35,55,29,https://www.rsssf.org/tabless/slow2017.html
+2016/17,Liga,,9,FK Senica,Senica,30,7,7,16,25,35,28,https://www.rsssf.org/tabless/slow2017.html
+2016/17,Liga,,10,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,30,5,7,18,29,55,22,https://www.rsssf.org/tabless/slow2017.html
+2016/17,Liga,,11,1. FC Tatran Prešov,Tatran Prešov,30,3,10,17,17,63,19,https://www.rsssf.org/tabless/slow2017.html
+2017/18,Fase regular,,1,Spartak Trnava,Spartak Trnava,22,16,2,4,34,16,50,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,2,Slovan Bratislava,Slovan Bratislava,22,11,8,3,45,26,41,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,3,DAC Dunajská Streda,DAC Dunajská Streda,22,10,9,3,29,20,39,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,4,Žilina,Žilina,22,12,1,9,42,35,37,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,5,Trenčín,AS Trenčín,22,10,6,6,54,32,36,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,6,Ružomberok,Ružomberok,22,8,9,5,31,21,33,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,7,Nitra,Nitra,22,7,9,6,19,14,30,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,8,Zemplín Michalovce,Zemplín Michalovce,22,6,6,10,18,25,24,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,9,Podbrezová,Železiarne Podbrezová,22,6,2,14,19,37,20,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,10,ViOn Zlaté Moravce,ViOn Zlaté Moravce,22,7,4,11,28,37,25,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,11,Senica,Senica,22,3,5,14,17,42,14,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,12,Tatran Prešov,Tatran Prešov,22,3,5,14,13,44,14,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Fase regular,,1,FC Spartak Trnava,Spartak Trnava,22,16,2,4,34,16,50,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,2,ŠK Slovan Bratislava,Slovan Bratislava,22,11,8,3,45,26,41,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,3,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,22,10,9,3,29,20,39,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,4,MŠK Žilina,Žilina,22,12,1,9,42,35,37,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,5,AS Trenčín,AS Trenčín,22,10,6,6,54,32,36,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,6,MFK Ružomberok,Ružomberok,22,8,9,5,31,21,33,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,7,FC Nitra,Nitra,22,7,9,6,19,14,30,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,8,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,22,7,4,11,28,37,25,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,9,MFK Zemplín Michalovce,Zemplín Michalovce,22,6,6,10,18,25,24,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,10,ŽP Šport Podbrezová,Železiarne Podbrezová,22,6,2,14,19,37,20,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,11,FK Senica,Senica,22,3,5,14,17,42,14,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Fase regular,,12,1. FC Tatran Prešov,Tatran Prešov,22,3,5,14,13,44,14,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo do título,,1,Spartak Trnava,Spartak Trnava,32,20,4,8,41,28,64,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo do título,,2,Slovan Bratislava,Slovan Bratislava,32,17,8,7,58,37,59,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo do título,,3,DAC Dunajská Streda,DAC Dunajská Streda,32,16,9,7,46,32,57,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo do título,,4,Žilina,Žilina,32,17,2,13,63,51,53,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo do título,,5,Trenčín,AS Trenčín,32,15,6,11,75,47,51,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo do título,,6,Ružomberok,Ružomberok,32,10,10,12,36,39,40,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo do título,,1,FC Spartak Trnava,Spartak Trnava,32,20,4,8,41,28,64,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo do título,,2,ŠK Slovan Bratislava,Slovan Bratislava,32,17,8,7,58,37,59,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo do título,,3,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,32,16,9,7,46,32,57,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo do título,,4,MŠK Žilina,Žilina,32,17,2,13,63,51,53,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo do título,,5,AS Trenčín,AS Trenčín,32,15,6,11,75,47,51,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo do título,,6,MFK Ružomberok,Ružomberok,32,10,10,12,36,39,40,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo de rebaixamento,,1,Nitra,Nitra,32,11,12,9,33,29,45,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo de rebaixamento,,2,Zemplín Michalovce,Zemplín Michalovce,32,11,8,13,35,34,41,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo de rebaixamento,,3,Podbrezová,Železiarne Podbrezová,32,11,5,16,29,43,38,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo de rebaixamento,,4,ViOn Zlaté Moravce,ViOn Zlaté Moravce,32,8,7,17,39,52,31,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo de rebaixamento,,5,Senica,Senica,32,6,8,18,29,58,26,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo de rebaixamento,,6,Tatran Prešov,Tatran Prešov,32,5,11,16,22,56,26,https://en.wikipedia.org/wiki/2017–18_Slovak_First_Football_League
+2017/18,Grupo de rebaixamento,,7,FC Nitra,Nitra,32,11,12,9,33,29,45,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo de rebaixamento,,8,MFK Zemplín Michalovce,Zemplín Michalovce,32,11,8,13,35,34,41,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo de rebaixamento,,9,ŽP Šport Podbrezová,Železiarne Podbrezová,32,11,5,16,29,43,38,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo de rebaixamento,,10,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,32,8,7,17,39,52,31,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo de rebaixamento,,11,FK Senica,Senica,32,6,8,18,29,58,26,https://www.rsssf.org/tabless/slow2018.html
+2017/18,Grupo de rebaixamento,,12,1. FC Tatran Prešov,Tatran Prešov,32,5,11,16,22,56,26,https://www.rsssf.org/tabless/slow2018.html
+2018/19,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,18,4,0,53,18,58,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,2,Žilina,Žilina,22,13,5,4,39,23,44,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,3,DAC Dunajská Streda,DAC Dunajská Streda,22,13,5,4,42,27,44,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,4,Ružomberok,Ružomberok,22,9,9,4,34,20,36,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,5,Zemplín Michalovce,Zemplín Michalovce,22,9,5,8,29,33,32,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,6,Sereď,Sereď,22,9,4,9,27,29,31,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,7,Nitra,Nitra,22,7,5,10,27,30,26,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,8,Spartak Trnava,Spartak Trnava,22,7,4,11,28,28,25,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,9,Trenčín,AS Trenčín,22,6,4,12,30,40,22,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,10,Železiarne Podbrezová,Železiarne Podbrezová,22,6,3,13,22,35,21,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,11,Senica,Senica,22,3,6,13,20,43,15,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,12,ViOn Zlaté Moravce,ViOn Zlaté Moravce,22,4,2,16,19,44,14,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Fase regular,,1,ŠK Slovan Bratislava,Slovan Bratislava,22,18,4,0,53,18,58,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,2,MŠK Žilina,Žilina,22,13,5,4,39,23,44,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,3,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,22,13,5,4,42,27,44,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,4,MFK Ružomberok,Ružomberok,22,9,9,4,34,20,36,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,5,MFK Zemplín Michalovce,Zemplín Michalovce,22,9,5,8,29,33,32,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,6,ŠKF Sereď,Sereď,22,9,4,9,27,29,31,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,7,FC Nitra,Nitra,22,7,5,10,27,30,26,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,8,FC Spartak Trnava,Spartak Trnava,22,7,4,11,28,28,25,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,9,AS Trenčín,AS Trenčín,22,6,4,12,30,40,22,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,10,ŽP Šport Podbrezová,Železiarne Podbrezová,22,6,3,13,22,35,21,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,11,FK Senica,Senica,22,3,6,13,20,43,15,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Fase regular,,12,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,22,4,2,16,19,44,14,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,25,5,2,84,33,80,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo do título,,2,DAC Dunajská Streda,DAC Dunajská Streda,32,19,6,7,63,37,63,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo do título,,3,Ružomberok,Ružomberok,32,15,11,6,50,31,56,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo do título,,4,Žilina,Žilina,32,16,6,10,56,44,54,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo do título,,5,Zemplín Michalovce,Zemplín Michalovce,32,11,7,14,39,58,40,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo do título,,6,Sereď,Sereď,32,11,5,16,39,54,38,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo do título,,1,ŠK Slovan Bratislava,Slovan Bratislava,32,25,5,2,84,33,80,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo do título,,2,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,32,19,6,7,63,37,63,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo do título,,3,MFK Ružomberok,Ružomberok,32,15,11,6,50,31,56,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo do título,,4,MŠK Žilina,Žilina,32,16,6,10,56,44,54,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo do título,,5,MFK Zemplín Michalovce,Zemplín Michalovce,32,11,7,14,39,58,40,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo do título,,6,ŠKF Sereď,Sereď,32,11,5,16,39,54,38,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo de rebaixamento,,1,Spartak Trnava,Spartak Trnava,32,10,8,14,35,35,38,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo de rebaixamento,,2,Senica,Senica,32,10,7,15,42,53,37,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo de rebaixamento,,3,Nitra,Nitra,32,8,10,14,42,48,34,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo de rebaixamento,,4,ViOn Zlaté Moravce,ViOn Zlaté Moravce,32,10,4,18,33,55,34,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo de rebaixamento,,5,Trenčín,AS Trenčín,32,8,7,17,41,56,31,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo de rebaixamento,,6,Železiarne Podbrezová,Železiarne Podbrezová,32,7,8,17,28,48,29,https://en.wikipedia.org/wiki/2018–19_Slovak_First_Football_League
+2018/19,Grupo de rebaixamento,,7,FC Spartak Trnava,Spartak Trnava,32,10,8,14,35,35,38,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo de rebaixamento,,8,FK Senica,Senica,32,10,7,15,42,53,37,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo de rebaixamento,,9,FC Nitra,Nitra,32,8,10,14,42,48,34,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo de rebaixamento,,10,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,32,10,4,18,33,55,34,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo de rebaixamento,,11,AS Trenčín,AS Trenčín,32,8,7,17,41,56,31,https://www.rsssf.org/tabless/slow2019.html
+2018/19,Grupo de rebaixamento,,12,ŽP Šport Podbrezová,Železiarne Podbrezová,32,7,8,17,28,48,29,https://www.rsssf.org/tabless/slow2019.html
+2019/20,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,17,4,1,46,11,55,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,2,Žilina,Žilina,22,13,6,3,38,17,45,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,3,DAC Dunajská Streda,DAC Dunajská Streda,22,11,5,6,31,25,38,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,4,Spartak Trnava,Spartak Trnava,22,9,3,10,25,26,30,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,5,Zemplín Michalovce,Zemplín Michalovce,22,8,6,8,28,32,30,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,6,Ružomberok,Ružomberok,22,6,10,6,25,27,28,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,7,Trenčín,AS Trenčín,22,7,6,9,39,35,27,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,8,Zlaté Moravce,ViOn Zlaté Moravce,22,6,8,8,22,28,26,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,9,Senica,Senica,22,6,6,10,24,33,24,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,10,Sereď,Sereď,22,5,7,10,23,34,22,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,11,Nitra,Nitra,22,5,4,13,17,31,19,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,12,Pohronie,Pohronie,22,3,7,12,19,38,16,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Fase regular,,1,ŠK Slovan Bratislava,Slovan Bratislava,22,17,4,1,46,11,55,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,2,MŠK Žilina,Žilina,22,13,6,3,38,17,45,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,3,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,22,11,5,6,31,25,38,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,4,MFK Zemplín Michalovce,Zemplín Michalovce,22,8,6,8,28,32,30,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,5,FC Spartak Trnava,Spartak Trnava,22,9,3,10,25,26,30,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,6,MFK Ružomberok,Ružomberok,22,6,10,6,25,27,28,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,7,AS Trenčín,AS Trenčín,22,7,6,9,39,35,27,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,8,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,22,6,8,8,22,28,26,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,9,FK Senica,Senica,22,6,6,10,24,33,24,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,10,ŠKF Sereď,Sereď,22,5,7,10,23,34,22,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,11,FC Nitra,Nitra,22,5,4,13,17,31,19,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Fase regular,,12,FK Pohronie Žiar n.H.Dolná Ždaňa,Pohronie,22,3,7,12,19,38,16,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,27,21,5,1,57,14,68,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo do título,,2,Žilina,Žilina,27,15,6,6,48,25,51,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo do título,,3,DAC Dunajská Streda,DAC Dunajská Streda,27,15,5,7,42,28,50,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo do título,,4,Spartak Trnava,Spartak Trnava,27,10,5,12,30,32,35,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo do título,,5,Ružomberok,Ružomberok,27,7,11,9,28,33,32,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo do título,,6,Zemplín Michalovce,Zemplín Michalovce,27,8,8,11,31,49,32,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo do título,,1,ŠK Slovan Bratislava,Slovan Bratislava,27,21,5,1,57,14,68,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo do título,,2,MŠK Žilina,Žilina,27,15,6,6,48,25,51,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo do título,,3,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,27,15,5,7,42,28,50,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo do título,,4,FC Spartak Trnava,Spartak Trnava,27,10,5,12,30,32,35,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo do título,,5,MFK Ružomberok,Ružomberok,27,7,11,9,28,33,32,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo do título,,6,MFK Zemplín Michalovce,Zemplín Michalovce,27,8,8,11,31,49,32,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo de rebaixamento,,1,Trenčín,AS Trenčín,27,11,6,10,52,43,39,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo de rebaixamento,,2,Zlaté Moravce,ViOn Zlaté Moravce,27,8,9,10,27,33,33,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo de rebaixamento,,3,Sereď,Sereď,27,6,9,12,29,41,27,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo de rebaixamento,,4,Senica,Senica,27,6,8,13,26,40,26,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo de rebaixamento,,5,Pohronie,Pohronie,27,6,8,13,25,44,26,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo de rebaixamento,,6,Nitra,Nitra,27,7,4,16,23,36,25,https://en.wikipedia.org/wiki/2019–20_Slovak_First_Football_League
+2019/20,Grupo de rebaixamento,,7,AS Trenčín,AS Trenčín,27,11,6,10,52,43,39,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo de rebaixamento,,8,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,27,8,9,10,27,33,33,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo de rebaixamento,,9,ŠKF Sereď,Sereď,27,6,9,12,29,41,27,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo de rebaixamento,,10,FK Senica,Senica,27,6,8,13,26,40,26,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo de rebaixamento,,11,FK Pohronie Žiar n.H.Dolná Ždaňa,Pohronie,27,6,8,13,25,44,26,https://www.rsssf.org/tabless/slow2020.html
+2019/20,Grupo de rebaixamento,,12,FC Nitra,Nitra,27,7,4,16,23,36,25,https://www.rsssf.org/tabless/slow2020.html
+2020/21,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,17,3,2,54,12,54,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,2,DAC Dunajská Streda,DAC Dunajská Streda,22,13,5,4,48,28,44,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,3,Žilina,Žilina,22,11,4,7,49,33,37,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,4,Spartak Trnava,Spartak Trnava,22,11,2,9,32,29,35,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,5,Zlaté Moravce,ViOn Zlaté Moravce,22,9,6,7,38,29,33,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,6,Trenčín,AS Trenčín,22,7,7,8,30,38,28,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,7,Ružomberok,Ružomberok,22,5,8,9,31,37,23,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,8,Nitra,Nitra,22,6,4,12,21,38,22,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,9,Zemplín Michalovce,Zemplín Michalovce,22,5,7,10,22,42,22,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,10,Sereď,Sereď,22,5,7,10,22,39,22,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,11,Senica,Senica,22,5,6,11,23,40,21,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,12,Pohronie,Pohronie,22,3,11,8,27,32,20,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Fase regular,,1,ŠK Slovan Bratislava,Slovan Bratislava,22,17,3,2,54,12,54,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,2,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,22,13,5,4,48,28,44,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,3,MŠK Žilina,Žilina,22,11,4,7,49,33,37,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,4,FC Spartak Trnava,Spartak Trnava,22,11,2,9,32,29,35,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,5,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,22,9,6,7,38,29,33,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,6,AS Trenčín,AS Trenčín,22,7,7,8,30,38,28,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,7,MFK Ružomberok,Ružomberok,22,5,8,9,31,37,23,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,8,FC Nitra,Nitra,22,6,4,12,21,38,22,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,9,MFK Zemplín Michalovce,Zemplín Michalovce,22,5,7,10,22,42,22,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,10,ŠKF Sereď,Sereď,22,5,7,10,22,39,22,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,11,FK Senica,Senica,22,5,6,11,23,40,21,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Fase regular,,12,FK Pohronie Žiar n.H.Dolná Ždaňa,Pohronie,22,3,11,8,27,32,20,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,22,5,5,78,28,71,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo do título,,2,DAC Dunajská Streda,DAC Dunajská Streda,32,19,8,5,66,38,65,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo do título,,3,Spartak Trnava,Spartak Trnava,32,17,4,11,48,37,55,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo do título,,4,Žilina,Žilina,32,15,7,10,73,52,52,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo do título,,5,Zlaté Moravce,ViOn Zlaté Moravce,32,11,7,14,42,51,40,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo do título,,6,Trenčín,AS Trenčín,32,8,8,16,42,61,32,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo do título,,1,ŠK Slovan Bratislava,Slovan Bratislava,32,22,5,5,78,28,71,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo do título,,2,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,32,19,8,5,66,38,65,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo do título,,3,FC Spartak Trnava,Spartak Trnava,32,17,4,11,48,37,55,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo do título,,4,MŠK Žilina,Žilina,32,15,7,10,73,52,52,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo do título,,5,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,32,11,7,14,42,51,40,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo do título,,6,AS Trenčín,AS Trenčín,32,8,8,16,42,61,32,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo de rebaixamento,,1,Sereď,Sereď,32,11,8,13,37,48,41,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo de rebaixamento,,2,Ružomberok,Ružomberok,32,10,9,13,41,44,39,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo de rebaixamento,,3,Pohronie,Pohronie,32,8,14,10,38,38,38,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo de rebaixamento,,4,Zemplín Michalovce,Zemplín Michalovce,32,8,11,13,34,53,35,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo de rebaixamento,,5,Senica,Senica,32,8,9,15,31,51,33,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo de rebaixamento,,6,Nitra,Nitra,32,7,6,19,26,55,27,https://en.wikipedia.org/wiki/2020–21_Slovak_First_Football_League
+2020/21,Grupo de rebaixamento,,7,ŠKF Sereď,Sereď,32,11,8,13,37,48,41,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo de rebaixamento,,8,MFK Ružomberok,Ružomberok,32,10,9,13,41,44,39,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo de rebaixamento,,9,FK Pohronie Žiar n.H.Dolná Ždaňa,Pohronie,32,8,14,10,38,38,38,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo de rebaixamento,,10,MFK Zemplín Michalovce,Zemplín Michalovce,32,8,11,13,34,53,35,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo de rebaixamento,,11,FK Senica,Senica,32,8,9,15,31,51,33,https://www.rsssf.org/tabless/slow2021.html
+2020/21,Grupo de rebaixamento,,12,FC Nitra,Nitra,32,7,6,19,26,55,27,https://www.rsssf.org/tabless/slow2021.html
+2021/22,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,16,5,1,52,16,53,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,2,Spartak Trnava,Spartak Trnava,22,13,6,3,29,12,45,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,3,Ružomberok,Ružomberok,22,11,8,3,39,17,41,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,4,DAC Dunajská Streda,DAC Dunajská Streda,22,10,6,6,28,23,36,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,5,Sereď,Sereď,22,9,5,8,28,28,32,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,6,Žilina,Žilina,22,8,6,8,34,33,30,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,7,Senica,Senica,22,7,6,9,21,32,27,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,8,Trenčín,AS Trenčín,22,6,7,9,32,33,25,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,9,Zemplín Michalovce,Zemplín Michalovce,22,7,2,13,20,31,23,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,10,Tatran Liptovský Mikuláš,Tatran Liptovský Mikuláš,22,5,6,11,27,43,21,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,11,Zlaté Moravce,ViOn Zlaté Moravce,22,4,7,11,22,36,19,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,12,Pohronie,Pohronie,22,2,4,16,19,47,10,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Fase regular,,1,ŠK Slovan Bratislava,Slovan Bratislava,22,16,5,1,52,16,53,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,2,FC Spartak Trnava,Spartak Trnava,22,13,6,3,29,12,45,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,3,MFK Ružomberok,Ružomberok,22,11,8,3,39,17,41,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,4,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,22,10,6,6,28,23,36,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,5,ŠKF Sereď,Sereď,22,9,5,8,28,28,32,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,6,MŠK Žilina,Žilina,22,8,6,8,34,33,30,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,7,FK Senica,Senica,22,7,6,9,21,32,27,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,8,AS Trenčín,AS Trenčín,22,6,7,9,32,33,25,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,9,MFK Zemplín Michalovce,Zemplín Michalovce,22,7,2,13,20,31,23,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,10,MFK Tatran Liptovský Mikuláš,Tatran Liptovský Mikuláš,22,5,6,11,27,43,21,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,11,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,22,4,7,11,22,36,19,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Fase regular,,12,FK Pohronie Žiar n.H.Dolná Ždaňa,Pohronie,22,2,4,16,19,47,10,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,22,8,2,71,25,74,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo do título,,2,Ružomberok,Ružomberok,32,17,12,3,58,23,63,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo do título,,3,Spartak Trnava,Spartak Trnava,32,17,9,6,36,17,60,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo do título,,4,DAC Dunajská Streda,DAC Dunajská Streda,32,12,10,10,39,37,46,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo do título,,5,Sereď,Sereď,32,10,9,13,34,46,39,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo do título,,6,Žilina,Žilina,32,8,10,14,43,52,34,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo do título,,1,ŠK Slovan Bratislava,Slovan Bratislava,32,22,8,2,71,25,74,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo do título,,2,MFK Ružomberok,Ružomberok,32,17,12,3,58,23,63,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo do título,,3,FC Spartak Trnava,Spartak Trnava,32,17,9,6,36,17,60,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo do título,,4,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,32,12,10,10,39,37,46,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo do título,,5,ŠKF Sereď,Sereď,32,10,9,13,34,46,39,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo do título,,6,MŠK Žilina,Žilina,32,8,10,14,43,52,34,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo de rebaixamento,,1,Trenčín,AS Trenčín,32,13,9,10,58,43,48,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo de rebaixamento,,2,Tatran Liptovský Mikuláš,Tatran Liptovský Mikuláš,32,11,7,14,42,57,40,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo de rebaixamento,,3,Zemplín Michalovce,Zemplín Michalovce,32,12,4,16,32,42,40,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo de rebaixamento,,4,Senica,Senica,32,9,7,16,29,51,34,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo de rebaixamento,,5,Zlaté Moravce,ViOn Zlaté Moravce,32,7,9,16,33,50,30,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo de rebaixamento,,6,Pohronie,Pohronie,32,4,6,22,27,59,18,https://en.wikipedia.org/wiki/2021–22_Slovak_First_Football_League
+2021/22,Grupo de rebaixamento,,7,AS Trenčín,AS Trenčín,32,13,9,10,58,43,48,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo de rebaixamento,,8,MFK Tatran Liptovský Mikuláš,Tatran Liptovský Mikuláš,32,11,7,14,42,57,40,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo de rebaixamento,,9,MFK Zemplín Michalovce,Zemplín Michalovce,32,12,4,16,32,42,40,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo de rebaixamento,,10,FK Senica,Senica,32,9,7,16,29,51,34,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo de rebaixamento,,11,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,32,7,9,16,33,50,30,https://www.rsssf.org/tabless/slow2022.html
+2021/22,Grupo de rebaixamento,,12,FK Pohronie Žiar n.H.Dolná Ždaňa,Pohronie,32,4,6,22,27,59,18,https://www.rsssf.org/tabless/slow2022.html
+2022/23,Fase regular,,1,DAC Dunajská Streda,DAC Dunajská Streda,22,14,6,2,39,17,48,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,2,Slovan Bratislava,Slovan Bratislava,22,14,5,3,47,23,47,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,3,Spartak Trnava,Spartak Trnava,22,12,4,6,39,26,40,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,4,Podbrezová,Železiarne Podbrezová,22,9,8,5,32,24,35,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,5,Žilina,Žilina,22,9,4,9,34,33,31,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,6,Dukla Banská Bystrica,Dukla Banská Bystrica,22,9,4,9,34,37,31,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,7,Ružomberok,Ružomberok,22,7,9,6,24,22,30,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,8,Zemplín Michalovce,Zemplín Michalovce,22,6,5,11,22,34,23,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,9,Zlaté Moravce,ViOn Zlaté Moravce,22,4,11,7,28,35,23,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,10,Trenčín,AS Trenčín,22,5,7,10,20,33,22,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,11,Skalica,Skalica,22,4,7,11,19,31,19,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,12,Tatran Liptovský Mikuláš,Tatran Liptovský Mikuláš,22,1,6,15,17,40,9,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Fase regular,,1,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,22,14,6,2,39,17,48,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,2,ŠK Slovan Bratislava,Slovan Bratislava,22,14,5,3,47,23,47,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,3,FC Spartak Trnava,Spartak Trnava,22,12,4,6,39,26,40,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,4,FK Železiarne Podbrezová,Železiarne Podbrezová,22,9,8,5,32,24,35,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,5,MŠK Žilina,Žilina,22,9,4,9,34,33,31,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,6,MFK Dukla Banská Bystrica,Dukla Banská Bystrica,22,9,4,9,34,37,31,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,7,MFK Ružomberok,Ružomberok,22,7,9,6,24,22,30,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,8,MFK Zemplín Michalovce,Zemplín Michalovce,22,6,5,11,22,34,23,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,9,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,22,4,11,7,28,35,23,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,10,AS Trenčín,AS Trenčín,22,5,7,10,20,33,22,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,11,MFK Skalica,Skalica,22,4,7,11,19,31,19,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Fase regular,,12,MFK Tatran Liptovský Mikuláš,Tatran Liptovský Mikuláš,22,1,6,15,17,40,9,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,21,6,5,65,32,69,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo do título,,2,DAC Dunajská Streda,DAC Dunajská Streda,32,20,7,5,54,29,67,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo do título,,3,Spartak Trnava,Spartak Trnava,32,15,7,10,55,38,52,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo do título,,4,Podbrezová,Železiarne Podbrezová,32,13,8,11,44,44,47,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo do título,,5,Dukla Banská Bystrica,Dukla Banská Bystrica,32,13,5,14,50,56,44,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo do título,,6,Žilina,Žilina,32,11,6,15,49,53,39,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo do título,,1,ŠK Slovan Bratislava,Slovan Bratislava,32,21,6,5,65,32,69,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo do título,,2,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,32,20,7,5,54,29,67,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo do título,,3,FC Spartak Trnava,Spartak Trnava,32,15,7,10,55,38,52,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo do título,,4,FK Železiarne Podbrezová,Železiarne Podbrezová,32,13,8,11,44,44,47,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo do título,,5,MFK Dukla Banská Bystrica,Dukla Banská Bystrica,32,13,5,14,50,56,44,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo do título,,6,MŠK Žilina,Žilina,32,11,6,15,49,53,39,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo de rebaixamento,,1,Ružomberok,Ružomberok,32,12,11,9,43,31,47,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo de rebaixamento,,2,Skalica,Skalica,32,10,10,12,38,38,40,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo de rebaixamento,,3,Trenčín,AS Trenčín,32,9,9,14,35,52,36,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo de rebaixamento,,4,Zemplín Michalovce,Zemplín Michalovce,32,9,9,14,39,50,36,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo de rebaixamento,,5,Zlaté Moravce,ViOn Zlaté Moravce,32,6,13,13,35,49,31,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo de rebaixamento,,6,Tatran Liptovský Mikuláš,Tatran Liptovský Mikuláš,32,3,9,20,24,59,18,https://en.wikipedia.org/wiki/2022–23_Slovak_First_Football_League
+2022/23,Grupo de rebaixamento,,7,MFK Ružomberok,Ružomberok,32,12,11,9,43,31,47,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo de rebaixamento,,8,MFK Skalica,Skalica,32,10,10,12,38,38,40,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo de rebaixamento,,9,AS Trenčín,AS Trenčín,32,9,9,14,35,52,36,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo de rebaixamento,,10,MFK Zemplín Michalovce,Zemplín Michalovce,32,9,9,14,39,50,36,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo de rebaixamento,,11,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,32,6,13,13,35,49,31,https://www.rsssf.org/tabless/slow2023.html
+2022/23,Grupo de rebaixamento,,12,MFK Tatran Liptovský Mikuláš,Tatran Liptovský Mikuláš,32,3,9,20,24,59,18,https://www.rsssf.org/tabless/slow2023.html
+2023/24,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,18,3,1,57,16,57,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,2,Žilina,Žilina,22,12,5,5,40,30,41,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,3,Spartak Trnava,Spartak Trnava,22,12,3,7,31,22,39,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,4,DAC Dunajská Streda,DAC Dunajská Streda,22,10,7,5,31,21,37,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,5,Podbrezová,Železiarne Podbrezová,22,10,4,8,40,34,34,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,6,Ružomberok,Ružomberok,22,9,7,6,28,31,34,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,7,Trenčín,AS Trenčín,22,9,7,6,31,23,34,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,8,Dukla Banská Bystrica,Dukla Banská Bystrica,22,9,7,6,38,30,34,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,9,Skalica,Skalica,22,6,5,11,19,25,23,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,10,Košice,FC Košice,22,4,5,13,19,45,17,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,11,Zemplín Michalovce,Zemplín Michalovce,22,1,7,14,19,42,10,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,12,Zlaté Moravce,ViOn Zlaté Moravce,22,0,4,18,14,48,4,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Fase regular,,1,ŠK Slovan Bratislava,Slovan Bratislava,22,18,3,1,57,16,57,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,2,MŠK Žilina,Žilina,22,12,5,5,40,30,41,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,3,FC Spartak Trnava,Spartak Trnava,22,12,3,7,31,22,39,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,4,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,22,10,7,5,31,21,37,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,5,FK Železiarne Podbrezová,Železiarne Podbrezová,22,10,4,8,40,34,34,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,6,MFK Ružomberok,Ružomberok,22,9,7,6,28,31,34,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,7,AS Trenčín,AS Trenčín,22,9,7,6,31,23,34,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,8,MFK Dukla Banská Bystrica,Dukla Banská Bystrica,22,9,7,6,38,30,34,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,9,MFK Skalica,Skalica,22,6,5,11,19,25,23,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,10,FC Košice,FC Košice,22,4,5,13,19,45,17,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,11,MFK Zemplín Michalovce,Zemplín Michalovce,22,1,7,14,19,42,10,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Fase regular,,12,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,22,0,4,18,14,48,4,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,23,4,5,76,31,73,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo do título,,2,DAC Dunajská Streda,DAC Dunajská Streda,32,16,10,6,49,32,58,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo do título,,3,Spartak Trnava,Spartak Trnava,32,18,3,11,47,29,57,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo do título,,4,Žilina,Žilina,32,16,7,9,54,45,55,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo do título,,5,Ružomberok,Ružomberok,32,12,11,9,38,43,47,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo do título,,6,Podbrezová,Železiarne Podbrezová,32,11,4,17,49,60,37,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo do título,,1,ŠK Slovan Bratislava,Slovan Bratislava,32,23,4,5,76,31,73,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo do título,,2,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,32,16,10,6,49,32,58,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo do título,,3,FC Spartak Trnava,Spartak Trnava,32,18,3,11,47,29,57,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo do título,,4,MŠK Žilina,Žilina,32,16,7,9,54,45,55,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo do título,,5,MFK Ružomberok,Ružomberok,32,12,11,9,38,43,47,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo do título,,6,FK Železiarne Podbrezová,Železiarne Podbrezová,32,11,4,17,49,60,37,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo de rebaixamento,,1,Dukla Banská Bystrica,Dukla Banská Bystrica,32,14,9,9,50,41,51,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo de rebaixamento,,2,Trenčín,AS Trenčín,32,13,10,9,48,34,49,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo de rebaixamento,,3,Skalica,Skalica,32,11,7,14,35,38,40,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo de rebaixamento,,4,Košice,FC Košice,32,7,6,19,27,56,27,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo de rebaixamento,,5,Zemplín Michalovce,Zemplín Michalovce,32,6,9,17,29,48,27,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo de rebaixamento,,6,Zlaté Moravce,ViOn Zlaté Moravce,32,2,6,24,21,66,12,https://en.wikipedia.org/wiki/2023–24_Slovak_First_Football_League
+2023/24,Grupo de rebaixamento,,7,MFK Dukla Banská Bystrica,Dukla Banská Bystrica,32,14,9,9,50,41,51,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo de rebaixamento,,8,AS Trenčín,AS Trenčín,32,13,10,9,48,34,49,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo de rebaixamento,,9,MFK Skalica,Skalica,32,11,7,14,35,38,40,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo de rebaixamento,,10,FC Košice,FC Košice,32,7,6,19,27,56,27,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo de rebaixamento,,11,MFK Zemplín Michalovce,Zemplín Michalovce,32,6,9,17,29,48,27,https://www.rsssf.org/tabless/slow2024.html
+2023/24,Grupo de rebaixamento,,12,FC ViOn Zlaté Moravce,ViOn Zlaté Moravce,32,2,6,24,21,66,12,https://www.rsssf.org/tabless/slow2024.html
+2024/25,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,15,4,3,48,25,49,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,2,Žilina,Žilina,22,13,6,3,42,20,45,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,3,Spartak Trnava,Spartak Trnava,22,12,8,2,34,17,44,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,4,DAC Dunajská Streda,DAC Dunajská Streda,22,8,8,6,32,22,32,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,5,Podbrezová,Železiarne Podbrezová,22,7,9,6,31,29,30,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,6,Košice,FC Košice,22,7,8,7,31,25,29,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,7,Zemplín Michalovce,Zemplín Michalovce,22,6,9,7,28,34,27,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,8,Komárno,KFC Komárno,22,6,4,12,24,38,22,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,9,Ružomberok,Ružomberok,22,5,5,12,22,39,20,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,10,Trenčín,AS Trenčín,22,3,11,8,22,35,20,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,11,Skalica,Skalica,22,4,7,11,21,35,19,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,12,Dukla Banská Bystrica,Dukla Banská Bystrica,22,4,5,13,22,38,17,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Fase regular,,1,ŠK Slovan Bratislava,Slovan Bratislava,22,15,4,3,48,25,49,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,2,MŠK Žilina,Žilina,22,13,6,3,42,20,45,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,3,FC Spartak Trnava,Spartak Trnava,22,12,8,2,34,17,44,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,4,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,22,8,8,6,32,22,32,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,5,FK Železiarne Podbrezová,Železiarne Podbrezová,22,7,9,6,31,29,30,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,6,FC Košice,FC Košice,22,7,8,7,31,25,29,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,7,MFK Zemplín Michalovce,Zemplín Michalovce,22,6,9,7,28,34,27,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,8,KFC Komárno,KFC Komárno,22,6,4,12,24,38,22,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,9,MFK Ružomberok,Ružomberok,22,5,5,12,22,39,20,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,10,AS Trenčín,AS Trenčín,22,3,11,8,22,35,20,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,11,MFK Skalica,Skalica,22,4,7,11,21,35,19,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Fase regular,,12,MFK Dukla Banská Bystrica,Dukla Banská Bystrica,22,4,5,13,22,38,17,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,22,6,4,74,39,72,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo do título,,2,Žilina,Žilina,32,15,9,8,55,40,54,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo do título,,3,Spartak Trnava,Spartak Trnava,32,14,10,8,46,34,52,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo do título,,4,DAC Dunajská Streda,DAC Dunajská Streda,32,13,12,7,48,34,51,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo do título,,5,Košice,FC Košice,32,11,11,10,45,38,44,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo do título,,6,Železiarne Podbrezová,Železiarne Podbrezová,32,8,13,11,40,43,37,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo do título,,1,ŠK Slovan Bratislava,Slovan Bratislava,32,22,6,4,74,39,72,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo do título,,2,MŠK Žilina,Žilina,32,15,9,8,55,40,54,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo do título,,3,FC Spartak Trnava,Spartak Trnava,32,14,10,8,46,34,52,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo do título,,4,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,32,13,12,7,48,34,51,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo do título,,5,FC Košice,FC Košice,32,11,11,10,45,38,44,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo do título,,6,FK Železiarne Podbrezová,Železiarne Podbrezová,32,8,13,11,40,43,37,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo de rebaixamento,,1,Zemplín Michalovce,Zemplín Michalovce,32,10,10,12,48,56,40,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo de rebaixamento,,2,Komárno,KFC Komárno,32,11,6,15,36,48,39,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo de rebaixamento,,3,Skalica,Skalica,32,10,8,14,36,45,38,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo de rebaixamento,,4,Ružomberok,Ružomberok,32,10,6,16,35,50,36,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo de rebaixamento,,5,Trenčín,AS Trenčín,32,7,14,11,37,48,35,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo de rebaixamento,,6,Dukla Banská Bystrica,Dukla Banská Bystrica,32,5,7,20,35,60,22,https://en.wikipedia.org/wiki/2024–25_Slovak_First_Football_League
+2024/25,Grupo de rebaixamento,,7,MFK Zemplín Michalovce,Zemplín Michalovce,32,10,10,12,48,56,40,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo de rebaixamento,,8,KFC Komárno,KFC Komárno,32,11,6,15,36,48,39,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo de rebaixamento,,9,MFK Skalica,Skalica,32,10,8,14,36,45,38,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo de rebaixamento,,10,MFK Ružomberok,Ružomberok,32,10,6,16,35,50,36,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo de rebaixamento,,11,AS Trenčín,AS Trenčín,32,7,14,11,37,48,35,https://www.rsssf.org/tabless/slow2025.html
+2024/25,Grupo de rebaixamento,,12,MFK Dukla Banská Bystrica,Dukla Banská Bystrica,32,5,7,20,35,60,22,https://www.rsssf.org/tabless/slow2025.html
+2025/26,Fase regular,,1,Slovan Bratislava,Slovan Bratislava,22,14,4,4,47,30,46,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,2,DAC Dunajská Streda,DAC Dunajská Streda,22,12,7,3,39,20,43,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,3,Žilina,Žilina,22,11,7,4,45,27,40,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,4,Spartak Trnava,Spartak Trnava,22,11,4,7,35,28,37,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,5,Podbrezová,Železiarne Podbrezová,22,11,3,8,46,29,36,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,6,Zemplín Michalovce,Zemplín Michalovce,22,8,5,9,32,36,29,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,7,Ružomberok,Ružomberok,22,6,7,9,24,34,25,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,8,Trenčín,AS Trenčín,22,7,3,12,18,37,24,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,9,Košice,FC Košice,22,7,3,12,35,42,24,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,10,Komárno,KFC Komárno,22,5,7,10,24,34,22,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,11,Tatran Prešov,Tatran Prešov,22,4,9,9,22,35,21,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,12,Skalica,Skalica,22,3,7,12,20,35,16,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Fase regular,,1,ŠK Slovan Bratislava,Slovan Bratislava,22,14,4,4,47,30,46,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,2,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,22,12,7,3,39,20,43,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,3,MŠK Žilina,Žilina,22,11,7,4,45,27,40,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,4,FC Spartak Trnava,Spartak Trnava,22,11,4,7,35,28,37,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,5,FK Železiarne Podbrezová,Železiarne Podbrezová,22,11,3,8,46,29,36,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,6,MFK Zemplín Michalovce,Zemplín Michalovce,22,8,5,9,32,36,29,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,7,MFK Ružomberok,Ružomberok,22,6,7,9,24,34,25,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,8,AS Trenčín,AS Trenčín,22,7,3,12,18,37,24,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,9,FC Košice,FC Košice,22,7,3,12,35,42,24,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,10,KFC Komárno,KFC Komárno,22,5,7,10,24,34,22,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,11,FC Tatran Prešov,Tatran Prešov,22,4,9,9,22,35,21,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Fase regular,,12,MFK Skalica,Skalica,22,3,7,12,20,35,16,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo do título,,1,Slovan Bratislava,Slovan Bratislava,32,21,5,6,62,37,68,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo do título,,2,DAC Dunajská Streda,DAC Dunajská Streda,32,17,7,8,55,34,58,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo do título,,3,Spartak Trnava,Spartak Trnava,32,17,5,10,51,37,56,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo do título,,4,Žilina,Žilina,32,15,7,10,59,41,52,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo do título,,5,Zemplín Michalovce,Zemplín Michalovce,32,13,5,14,44,52,44,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo do título,,6,Podbrezová,Železiarne Podbrezová,32,13,3,16,55,51,42,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo do título,,1,ŠK Slovan Bratislava,Slovan Bratislava,32,21,5,6,62,37,68,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo do título,,2,FK DAC 1904 Dunajská Streda,DAC Dunajská Streda,32,17,7,8,55,34,58,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo do título,,3,FC Spartak Trnava,Spartak Trnava,32,17,5,10,51,37,56,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo do título,,4,MŠK Žilina,Žilina,32,15,7,10,59,41,52,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo do título,,5,MFK Zemplín Michalovce,Zemplín Michalovce,32,13,5,14,44,52,44,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo do título,,6,FK Železiarne Podbrezová,Železiarne Podbrezová,32,13,3,16,55,51,42,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo de rebaixamento,,1,Košice,FC Košice,32,13,4,15,51,55,43,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo de rebaixamento,,2,Trenčín,AS Trenčín,32,13,3,16,34,51,42,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo de rebaixamento,,3,Skalica,Skalica,32,9,8,15,34,45,35,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo de rebaixamento,,4,Ružomberok,Ružomberok,32,8,11,13,34,50,35,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo de rebaixamento,,5,Komárno,KFC Komárno,32,8,8,16,34,46,32,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo de rebaixamento,,6,Tatran Prešov,Tatran Prešov,32,6,12,14,29,43,30,https://en.wikipedia.org/wiki/2025–26_Slovak_First_Football_League
+2025/26,Grupo de rebaixamento,,7,FC Košice,FC Košice,32,13,4,15,51,55,43,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo de rebaixamento,,8,AS Trenčín,AS Trenčín,32,13,3,16,34,51,42,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo de rebaixamento,,9,MFK Skalica,Skalica,32,9,8,15,34,45,35,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo de rebaixamento,,10,MFK Ružomberok,Ružomberok,32,8,11,13,34,50,35,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo de rebaixamento,,11,KFC Komárno,KFC Komárno,32,8,8,16,34,46,32,https://www.rsssf.org/tabless/slow2026.html
+2025/26,Grupo de rebaixamento,,12,FC Tatran Prešov,Tatran Prešov,32,6,12,14,29,43,30,https://www.rsssf.org/tabless/slow2026.html
