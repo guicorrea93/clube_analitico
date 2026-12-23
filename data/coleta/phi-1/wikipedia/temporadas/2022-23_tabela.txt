@@ -1,0 +1,40 @@
+{{#invoke:Sports table|main|style=WDL
+
+|source=[https://pfl.org.ph/standings/ PFL]<ref>{{cite web |title=Philippines Football League Season 2022-2023 kicks off |url=https://pfl.org.ph/philippines-football-league-season-2022-2023-kicks-off/ |publisher=pfl.org.ph |access-date=5 August 2022 |date=5 August 2022}}</ref>
+|team1=KAY|team2=CEB|team3=STA|team4=UCT|team5=ADT|team6=MEN|team7=MAH
+
+|result1=1st |result2=2nd |result3=2nd |result4=WD |result5=WD
+
+|update=complete
+|win_ADT=6|draw_ADT=3|loss_ADT=13|gf_ADT=26|ga_ADT=39|status_ADT=G
+|win_CEB=15|draw_CEB=6|loss_CEB=1|gf_CEB=52|ga_CEB=23|status_CEB=
+|win_KAY=18|draw_KAY=1|loss_KAY=3|gf_KAY=70|ga_KAY=20|status_KAY=C
+|win_MAH=2|draw_MAH=1|loss_MAH=19|gf_MAH=14|ga_MAH=60|status_MAH=
+|win_MEN=5|draw_MEN=0|loss_MEN=17|gf_MEN=19|ga_MEN=66|status_MEN=
+|win_STA=11|draw_STA=2|loss_STA=9|gf_STA=39|ga_STA=26|status_STA=
+|win_UCT=7|draw_UCT=3|loss_UCT=2|gf_UCT=27|ga_UCT=13|status_UCT=
+
+|note_ADT=The Azkals Development Team were a guest team for the PFL and ineligible to qualify for AFC club competitions.
+
+|name_ADT=[[Azkals Development Team]]
+|name_CEB=[[Cebu F.C.|Dynamic Herb Cebu]]
+|name_KAY=[[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+|name_MAH=[[Maharlika Manila F.C.|Maharlika Manila]]
+|name_MEN=[[Mendiola F.C. 1991|Mendiola 1991]]
+|name_STA=[[Stallion Laguna F.C.|Stallion Laguna]]
+|name_UCT=[[United City F.C.|United City]]
+
+|class_rules =1) Points; 2) Goal Difference; 3) Goals scored
+
+|res_col_header=QR
+|col_1st=green1 |text_1st=Qualification for the [[2023–24 AFC Champions League]]
+|col_2nd=blue1 |text_2nd=Qualification for the [[2023–24 AFC Cup]]
+|col_WD=black3 |text_WD=Withdrew
+
+|pos_UCT= —
+|pos_ADT= —
+|pos_MEN= 4
+|pos_MAH= 5
+}}<noinclude>
+[[Category:Philippines Football League templates]]
+</noinclude>

@@ -1,0 +1,13 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+2017,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2017,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, pênaltis"
+2017,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2017,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2018,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2019,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2020,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2022/23,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2024,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2024/25,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2025/26,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2025/26,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"

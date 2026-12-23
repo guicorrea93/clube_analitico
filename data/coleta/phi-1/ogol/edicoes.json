@@ -1,0 +1,72 @@
+[
+{
+"id": 41330,
+"rotulo": "2010",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 66504,
+"rotulo": "2014",
+"jogos": 108,
+"primeira": "2014-01-11",
+"ultima": "2014-06-26"
+},
+{
+"id": 121459,
+"rotulo": "2017",
+"jogos": 5,
+"primeira": "2017-12-02",
+"ultima": "2017-12-16"
+},
+{
+"id": 126453,
+"rotulo": "2018",
+"jogos": 75,
+"primeira": "2018-03-03",
+"ultima": "2018-08-22"
+},
+{
+"id": 140583,
+"rotulo": "2019",
+"jogos": 84,
+"primeira": "2019-05-25",
+"ultima": "2019-10-19"
+},
+{
+"id": 150979,
+"rotulo": "2020",
+"jogos": 15,
+"primeira": "2020-10-28",
+"ultima": "2020-11-09"
+},
+{
+"id": 179386,
+"rotulo": "2023",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 187260,
+"rotulo": "2024",
+"jogos": 105,
+"primeira": "2024-04-06",
+"ultima": "2024-07-14"
+},
+{
+"id": 190353,
+"rotulo": "2024/25",
+"jogos": 90,
+"primeira": "2024-09-28",
+"ultima": "2025-04-13"
+},
+{
+"id": 220734,
+"rotulo": "2026",
+"jogos": 135,
+"primeira": "2025-08-30",
+"ultima": "2026-05-30"
+}
+]

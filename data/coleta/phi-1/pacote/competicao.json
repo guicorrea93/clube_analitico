@@ -1,0 +1,16 @@
+{
+ "slug": "phi-1",
+ "nome": "Campeonato Filipino",
+ "nome_curto": "Filipino",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "PHI",
+ "pais_nome": "Filipinas",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Filipino",
+ "menu_painel": "Filipinas · 1ª divisão",
+ "do_painel": "do Campeonato Filipino",
+ "o_painel": "o Campeonato Filipino",
+ "observacao": "Philippines Football League (PFL), a liga nacional profissional, desde 2017 (8 edições até 2025/26; 2021 não houve); a UFL (liga de Manila, 2009/10 a 2016), a lista antiga de campeões nacionais (1911 a 2014/15) e as copas não entram"
+}

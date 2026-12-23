@@ -1,0 +1,41 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://philippinesfootballleague.com/table/philippines-football-league-2017 Philippines Football League]
+
+<!--Update team positions here-->
+|team1=MER|team2=CER|team3=KAY|team4=GLO|team5=STA|team6=JPV|team7=DAV|team8=ILO
+
+<!--Update team qualifications here (defined below)-->
+|result1=PFLFS|result2=PFLFS|result3=PFLFS|result4=PFLFS
+
+<!--Update team results here and then (if needed) positions above. Don't forget to UPDATE THE DATE (update parameter).-->
+|update=complete
+|win_CER=17|draw_CER=6 |loss_CER=5 |gf_CER=76|ga_CER=27|status_CER=C  <!--Ceres-Negros-->
+|win_DAV=4 |draw_DAV=10|loss_DAV=14|gf_DAV=35|ga_DAV=56|status_DAV=  <!--Davao Aguilas-->
+|win_GLO=13|draw_GLO=8 |loss_GLO=7 |gf_GLO=47|ga_GLO=37|status_GLO=  <!--Global Cebu-->
+|win_ILO=1 |draw_ILO=6 |loss_ILO=21|gf_ILO=24|ga_ILO=73|status_ILO=  <!--Ilocos United-->
+|win_JPV=9 |draw_JPV=6 |loss_JPV=13|gf_JPV=42|ga_JPV=48|status_JPV=  <!--JPV Marikina-->
+|win_KAY=14|draw_KAY=5 |loss_KAY=9 |gf_KAY=52|ga_KAY=35|status_KAY=  <!--Kaya FC-Makati-->
+|win_MER=17|draw_MER=7 |loss_MER=4 |gf_MER=43|ga_MER=33|status_MER=  <!--Meralco Manila-->
+|win_STA=9 |draw_STA=8 |loss_STA=11|gf_STA=39|ga_STA=49|status_STA=  <!--Stallion Laguna-->
+
+<!--Team definitions (wikilinks in table)-->
+|name_CER=[[Ceres–Negros F.C.|Ceres–Negros]]
+|name_DAV=[[Davao Aguilas F.C.|Davao Aguilas]]
+|name_GLO=[[Global Cebu F.C.|Global Cebu]]
+|name_ILO=[[Ilocos United F.C.|Ilocos United]]
+|name_JPV=[[JPV Marikina F.C.|JPV Marikina]]
+|name_KAY=[[Kaya F.C.|Kaya FC–Makati]]
+|name_MER=[[F.C. Meralco Manila|Meralco Manila]]
+|name_STA=[[Stallion Laguna F.C.|Stallion Laguna]]
+
+<!--Table settings and rules-->
+|show_limit=8
+|class_rules =1) Points; 2) Goal Difference; 3) Goals Scored
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_PFLFS=green1|text_PFLFS=Qualification for [[2017 Philippines Football League#Finals series|finals series]]
+}}<noinclude>
+[[Category:Philippines Football League templates]]
+</noinclude>

@@ -1,0 +1,48 @@
+{{#invoke:Sports table|main|style=WDL
+|section = League table
+|source = [http://archive.today/2025.04.22-142607/https://www.matchday.ph/Content/Post/Watch/269 Matchday+]
+
+<!--Update team positions here-->
+|team_order= KAY, MAD, TAG, DHC, STA, DAV, MAH, LFC, PFF, MEN
+
+<!--Update team results here and then (if needed) positions above. Don't forget to UPDATE THE DATE (update parameter).-->
+|update=complete
+
+|win_DAV=7 |draw_DAV=4 |loss_DAV=7 |gf_DAV=24|ga_DAV=16|status_DAV= <!-- Davao Aguilas -->
+|win_DHC=9 |draw_DHC=4 |loss_DHC=5 |gf_DHC=33|ga_DHC=18|status_DHC=<!-- Dynamic Herb Cebu -->
+|win_KAY=14 |draw_KAY=2 |loss_KAY=2 |gf_KAY=48|ga_KAY=15|status_KAY=C <!-- Kaya–Iloilo -->
+|win_LFC=5 |draw_LFC=2 |loss_LFC=11 |gf_LFC=20|ga_LFC=39|status_LFC= <!-- Loyola -->
+|win_MAH=5 |draw_MAH=3 |loss_MAH=10 |gf_MAH=21|ga_MAH=37|status_MAH= <!-- Maharlika Taguig -->
+|win_MAD=14 |draw_MAD=1 |loss_MAD=3 |gf_MAD=56|ga_MAD=10|status_MAD=<!-- Manila Digger -->
+|win_MEN=1 |draw_MEN=2 |loss_MEN=15 |gf_MEN=14|ga_MEN=85|status_MEN= <!-- Mendiola 1991 -->
+|win_PFF=3 |draw_PFF=4 |loss_PFF=11 |gf_PFF=16|ga_PFF=49|status_PFF= <!-- PFF Developmental Team -->
+|win_TAG=10 |draw_TAG=3 |loss_TAG=5 |gf_TAG=39|ga_TAG=13|status_TAG= <!-- One Taguig -->
+|win_STA=8 |draw_STA=3 |loss_STA=7 |gf_STA=36|ga_STA=25|status_STA= <!-- Stallion Laguna -->
+
+<!--Update team qualifications here (defined below)-->
+|result1=PFLGS|result2=PFLPO|result4=ACCPO
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=Q
+|col_PFLGS=green1 |text_PFLGS=
+Qualification for the<br>[[2025–26 AFC Champions League Two#Group stage|2025–26 AFC Champions League Two Group stage]]
+|col_PFLPO=green2 |text_PFLPO=
+Qualification for the<br>[[2025–26 AFC Champions League Two#Qualifying play-offs|2025–26 AFC Champions League Two Qualifying play-offs]]
+|col_ACCPO=yellow1|text_ACCPO={{nowrap|Qualification for the<br>[[2025–26 ASEAN Club Championship|2025–26 ASEAN Club Championship Qualifying play-offs]]}}
+
+
+<!--Team definitions (wikilinks in table)-->
+|name_DAV = [[Davao Aguilas F.C.|Davao Aguilas]]
+|name_DHC = [[Cebu F.C.|Dynamic Herb Cebu]]
+|name_KAY = [[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+|name_LFC = [[Loyola F.C.|Loyola]]
+|name_MAH = [[Maharlika Taguig F.C.|Maharlika Taguig]]
+|name_MAD = [[Manila Digger F.C.|Manila Digger]]
+|name_MEN = [[Mendiola F.C. 1991|Mendiola 1991]]
+|name_PFF = [[Philippines national under-20 football team|Philippine YNT]]
+|note_res_ACCPO=Qualified for [[2025–26 ASEAN Club Championship|2025–26 ASEAN Club Championship Qualifying play-offs]] as the [[2024–25 Philippines Football League Finals Series]] winners.
+|name_TAG = [[One Taguig F.C.|One Taguig]]
+|name_STA = [[Stallion Laguna F.C.|Stallion Laguna]]
+}}<noinclude>
+[[Category:Philippines Football League templates]]
+</noinclude>

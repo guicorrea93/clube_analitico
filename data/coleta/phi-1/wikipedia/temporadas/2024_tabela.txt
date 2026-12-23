@@ -1,0 +1,59 @@
+{{#invoke:Sports table|main|style=WDL
+|section=League table
+|source=[https://web.archive.org/web/20240715105250/https://pfl.org.ph/standings/ PFL]
+
+<!--Update team positions here-->
+|team_order=KAY, DHC, STA, DAV, TAG, UCC, MAD, LFC, MAH, MEN, DBG, TFC, PAF, PAR, MMF
+
+<!--Update team results here and then (if needed) positions above. Don't forget to UPDATE THE DATE (update parameter).-->
+|update=complete
+|win_DAV=10 |draw_DAV=2 |loss_DAV=2 |gf_DAV=39|ga_DAV=6 <!-- Davao Aguilas -->
+|win_DBG=4 |draw_DBG=0 |loss_DBG=10 |gf_DBG=15|ga_DBG=85<!-- Don Bosco Garelli -->
+|win_DHC=12|draw_DHC=0 |loss_DHC=2 |gf_DHC=66|ga_DHC=9 <!-- Dynamic Herb Cebu -->
+|win_KAY=13|draw_KAY=1 |loss_KAY=0 |gf_KAY=82|ga_KAY=5|status_KAY=C <!-- Kaya-Iloilo -->
+|win_LFC=5 |draw_LFC=1 |loss_LFC=8 |gf_LFC=32|ga_LFC=45<!-- Loyola -->
+|win_MAH=5 |draw_MAH=1 |loss_MAH=8 |gf_MAH=23|ga_MAH=53<!-- Maharlika Taguig -->
+|win_MAD=8 |draw_MAD=0 |loss_MAD=6 |gf_MAD=35|ga_MAD=25<!-- Manila Digger -->
+|win_MMF=0 |draw_MMF=0 |loss_MMF=14|gf_MMF=3 |ga_MMF=103 <!-- Manila Montet -->
+|win_MEN=4 |draw_MEN=1 |loss_MEN=9 |gf_MEN=27|ga_MEN=46<!-- Mendiola 1991 -->
+|win_PAF=3 |draw_PAF=0 |loss_PAF=11|gf_PAF=19|ga_PAF=59<!-- Philippine Air Force -->
+|win_PAR=2 |draw_PAR=1 |loss_PAR=11 |gf_PAR=15|ga_PAR=42<!-- Philippine Army -->
+|win_STA=10 |draw_STA=2 |loss_STA=2 |gf_STA=65|ga_STA=12 <!-- Stallion Laguna -->
+|win_TAG=9 |draw_TAG=4 |loss_TAG=1 |gf_TAG=69|ga_TAG=14<!-- Taguig -->
+|win_TFC=3 |draw_TFC=0 |loss_TFC=11|gf_TFC=28|ga_TFC=52<!-- Tuloy -->
+|win_UCC=9 |draw_UCC=3 |loss_UCC=2 |gf_UCC=51|ga_UCC=13 <!-- United City -->
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CLGS |result11= |result12=|result13= |result14= |result15=
+|note_KAY=Assured a place in the AFC Champions League Two Group stage as [[2023 Copa Paulino Alcantara]] Winners
+<!---Ties--->
+|pos_UCC=
+
+<!--Team definitions (wikilinks in table)-->
+|name_DBG=[[Don Bosco Garelli F.C.|DB Garelli United]]
+|name_KAY=[[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+|name_MAH=[[Maharlika Taguig F.C.|Maharlika Taguig]]
+|name_MEN=[[Mendiola F.C. 1991|Mendiola 1991]]
+|name_STA=[[Stallion Laguna F.C.|Stallion Laguna]]
+|name_LFC=[[Loyola F.C.|Loyola]]
+|name_DHC=[[Cebu F.C.|Dynamic Herb Cebu]]
+|name_DAV=[[Davao Aguilas F.C.|Davao Aguilas]]
+|name_MMF=[[Manila Montet F.C.|Manila Montet]]
+|name_MAD=[[Manila Digger F.C.|Manila Digger]]
+|name_TAG=[[One Taguig F.C.|One Taguig]]
+|name_PAF=[[Philippine Air Force F.C.|Philippine Air Force]]
+|name_PAR=[[Philippine Army F.C.|Philippine Army]]
+|name_TFC=[[Tuloy F.C.|Tuloy]]
+|name_UCC=[[United City F.C.|United City]]
+<!--Table settings and rules-->
+|show_limit=6
+|class_rules=1) Points; 2) Goal difference; 3) Goals scored.
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=Q
+|col_CLGS=green1 |text_CLGS=Qualification for [[2024–25 AFC Champions League Two#Group stage|2024–25 AFC Champions League Two Group stage]]
+<!--|col_ACCGS=green3  |text_ACCGS=Qualification for [[2024-25 ASEAN Club Championship#Group Stage|2024-25 ASEAN Club Championship group stage]]-->
+|col_REL=red1    |text_REL=Relegation to PFL Division 2
+}}<noinclude>
+[[Category:Philippines Football League templates]]
+</noinclude>

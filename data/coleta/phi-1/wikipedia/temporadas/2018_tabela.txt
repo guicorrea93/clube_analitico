@@ -1,0 +1,38 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://philippinesfootballleague.com/table/philippines-football-league-2018 Philippines Football League]
+
+<!--Update team positions here-->
+|team1=CER|team2=KAY|team3=DAV|team4=STA|team5=JPV|team6=GLO
+
+<!--Update team qualifications here (defined below)-->
+|result1=1st
+
+<!--Update team results here and then (if needed) positions above. Don't forget to UPDATE THE DATE (update parameter).-->
+|update=complete
+|win_CER=19|draw_CER=3|loss_CER=3 |gf_CER=66|ga_CER=25|status_CER=C<!--Ceres–Negros-->
+|win_DAV=11|draw_DAV=6|loss_DAV=8 |gf_DAV=52|ga_DAV=39|status_DAV=<!--Davao Aguilas-->
+|win_GLO=1 |draw_GLO=2|loss_GLO=22|gf_GLO=18|ga_GLO=85|status_GLO=<!--Global Cebu-->
+|win_JPV=7 |draw_JPV=2|loss_JPV=16|gf_JPV=46|ga_JPV=63|status_JPV=<!--JPV Marikina--> |hth_JPV=Three points were deducted from JPV Marikina due to the club's failure to comply with Liga Futbol Inc. Disciplinary Committee’s Decision No. 010318DC02.<ref>{{cite web |title=Point Deduction for JPV Marikina FC |url=http://philippinesfootballleague.com/advisory-point-deduction-jpv-marikina-fc/ |website=Philippines Football League |publisher=Liga Futbol, Inc. |access-date=1 August 2018 |date=31 July 2018}}</ref>|adjust_points_JPV=-3 <!--- -3 pts deduction as per Jul 31 LFI Advisory--->
+|win_KAY=15|draw_KAY=4|loss_KAY=6 |gf_KAY=58|ga_KAY=32|status_KAY=<!--Kaya–Makati-->
+|win_STA=12|draw_STA=3|loss_STA=10 |gf_STA=49|ga_STA=45|status_STA=<!--Stallion Laguna--> |hth_STA=Three points were deducted from Stallion Laguna due to the club's failure to comply with Liga Futbol Inc. Disciplinary Committee’s Decision No. 010318DC03.<ref>{{cite news|title=Point Deduction for Stallion Laguna FC|url=http://philippinesfootballleague.com/advisory-point-deduction-stallion-laguna-fc/|access-date=12 April 2018|work=Philippines Football League|publisher=Liga Futbol Inc.|date=12 April 2018}}</ref>|adjust_points_STA=-3 <!--- -3 pts deduction as per Apr 12 LFI Advisory--->
+
+<!--Team definitions (wikilinks in table)-->
+|name_CER=[[Ceres–Negros F.C.|Ceres–Negros]]
+|name_DAV=[[Davao Aguilas F.C.|Davao Aguilas]]
+|name_GLO=[[Global Cebu F.C.|Global Cebu]]
+|name_JPV=[[JPV Marikina F.C.|JPV Marikina]]
+|name_KAY=[[Kaya F.C.|Kaya–Iloilo]]
+|name_STA=[[Stallion Laguna F.C.|Stallion Laguna]]
+
+<!--Table settings and rules-->
+|class_rules =1) Points; 2) Goal Difference; 3) Goals Scored
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_1st=green1 |text_1st=Qualification for the<br>{{nowrap|[[2019 AFC Champions League#Qualifying play-off|AFC Champions League Preliminary Round 1]]}}<br>'''or''' {{nowrap|[[2019 AFC Cup|AFC Cup Group Stage]]}}
+
+|col_REL=red1      |text_REL=Relegation to the [[2019 PFL Division 2]]-->
+}}<noinclude>
+[[Category:Philippines Football League templates]]
+</noinclude>
