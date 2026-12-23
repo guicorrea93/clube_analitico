@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -574,6 +574,33 @@ PENDENCIAS: dict[str, list[str]] = {
         "= ASJA; USC = Cheminots; UAC = UNB. Separados: Cavaliers de Parakou x AS Cavaliers de Nikki; AS Porto-Novo x"
         " AS Oussou Saka (a Wikipédia en liga os dois). O ogol troca o mando em 2 jogos, põe 0-0 nos jogos sem "
         "resultado (uns 70 em 2023/24 e 2024/25) e chama o AS Sobemap de \"USSK\".",
+    ],
+    "gab-1": [
+        "1977/78 a 1983/84 só com a fase final entre os campeões provinciais (sem as ligas provinciais). Só a tabela "
+        "final em 1984/85 a 1986/87, 1989/90 e 1990/91 (essas duas sem os gols), 2010/11 (só com o saldo) e 2011/12. "
+        "Parte dos jogos de 1987/88 a 2000 e em 2009/10 (26 jogos sem placar). Classificação incompleta da página em "
+        "1991/92 (o topo), 1993 a 1995 (só os pontos), 1997 (a ordem dos 3 primeiros), 1998 (o 1º e o 2º) e 2000 (sem"
+        " os gols). Fonte que resolveria: o arquivo da FEGAFOOT ou da LINAF, ou o jornal L'Union.",
+        "Decisões do Guilherme (23/12, opção A em todas): a era do Championnat de l'Estuaire (1966/67 a 1976/77) fica"
+        " fora; 1997 sem campeão (as Wikipédias dão o FC 105); 1999, 2000 e 2004 com o campeão atribuído; 2003 com o "
+        "US Bitam (título primeiro negado por corrupção, depois dado sob pressão da CAF); os rótulos são os da RSSSF;"
+        " de 1977/78 a 1983/84 só a fase final; os resultados anulados seguem a tabela oficial (1996 com 5 clubes; "
+        "2016/17 sem o 2º turno do Port-Gentil FC). 2020 e 2022/23 sem campeão (abandonadas).",
+        "Divergências que ficam (sem terceira fonte): 2001 (a tabela do jornal não fecha com os jogos em 10 clubes; a"
+        " tabela da RSSSF dos jogos conhecidos e deduzidos não fecha em 4), 2002 (falta o 2º jogo JS Libreville x US "
+        "Bitam; gols do AO Evizo e do Aigles de Bélinga) e 2006 (um jogo a mais do Stade Mandji e um a menos do Sogéa"
+        " FC). 2008/09 pela tabela da LINAF: as 5 derrotas de 0-3 dadas ao Mangasport, que a FEGAFOOT revogou; a "
+        "tabela da FEGAFOOT fica fora.",
+        "Artilheiros com duas fontes em 5 anos: 1985/86, 1987/88, 2001, 2007/08 e 2015/16 (COD1-009; 1977/78 "
+        "diverge). Autores em 79 gols; cartões, nenhum. A lista de campeões da Wikipédia en bate com a da RSSSF nos "
+        "44 anos com campeão (1997 diverge). O ogol casa 765 jogos em 8 edições, sem nenhum com o mando trocado.",
+        "Identidade a conferir: FC 105 = ASMO = Football Canon 105; JAC = AS OPRAG (o AS Douanes de 1989/90 e 1990/91"
+        " separado); Mbilinga FC = Shellsport FC; O'Mbilia Nzami = USM; Delta Téléstar = Delta Sports FC = AS OPT = "
+        "Gabon Télécom FC = En Avant Estuaire FC; JS Libreville = Ndella Energie; Stade Mandji = Royal FC (2005); "
+        "Sogéa FC = Faucons FC; AS Pélican = Lambaréné AC; Vautour Club Mangoungou (o de 1977/78 a 1988/89 e o de "
+        "2022/23 em diante, ligados só pelo nome); separados o CF Mounana (Libreville) e o ASCM (Moanda), o Stade "
+        "Mandji e o Olympique de Mandji, o US Oyem e o Oyem AC (o ogol junta os dois em 2025/26). Nome com o país: AS"
+        " Douanes (Gabão), porque o da mtn-1 e o da nig-1 já existem.",
     ],
 }
 

@@ -105,8 +105,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 28 | — | 59 | Burkina Faso (BFA) | `bfa-1` | pronto |
 | 29 | — | 71 | Cabo Verde (CPV) | `cpv-1` | pronto |
 | 30 | — | 85 | Benin (BEN) | `ben-1` | pronto |
-| 31 | — | 87 | Gabão (GAB) | `gab-1` |  |
-| 32 | — | 105 | Comores (COM) | `com-1` |  |
+| 31 | — | 87 | Gabão (GAB) | `gab-1` | pronto |
+| 32 | — | 105 | Comores (COM) | `com-1` | **próximo** |
 | 33 | — | 107 | Gâmbia (GAM) | `gam-1` |  |
 | 34 | — | 108 | Guiné Equatorial (EQG) | `eqg-1` |  |
 | 35 | — | 109 | Madagascar (MAD) | `mad-1` |  |
@@ -161,7 +161,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `swz-1` Essuatiniano | 51 (1971–2025/26) | 4.322 | 58 | "Coleta Essuatíni (swz-1)..." (23/12; teste OK) | sim (23/12) |
 | `bfa-1` Burquinense | 64 (1960/61–2025/26) | 5.502 | 48 | "Coleta Burkina Faso (bfa-1)..." (23/12; teste OK) | sim (23/12) |
 | `cpv-1` Cabo-Verdiano | 45 (1976–2026) | 989 | 68 | "Coleta Cabo Verde (cpv-1)..." (23/12; teste OK) | sim (23/12) |
-| `ben-1` Beninense | 49 (1969–2025/26) | 5.708 | 61 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `ben-1` Beninense | 49 (1969–2025/26) | 5.708 | 61 | "Coleta Benin (ben-1)..." (23/12; teste OK) | sim (23/12) |
+| `gab-1` Gabonês | 47 (1977/78–2026) | 3.588 | 67 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -247,7 +248,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13q. `ben-1` (Benin): escopo aprovado pelo Guilherme em 23/12, com a opção A nas 9 decisões. Vai de 1969 a 2025/26: 49
     edições, 43 campeões e 6 sem campeão (2004, 2008/09, 2010/11, 2014/15, 2016 e 2019/20). Ficam fora a era colonial,
     1975 a 1977, 1988, 2000 e 2000/01; de 1969 a 1997 só o campeão. Pacote pronto em 23/12 (teste de carga OK; recado no
-    fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    fim de `docs/coleta/pedidos-africa.md`); no GitHub (180e9d4c).
+13r. `gab-1` (Gabão): escopo aprovado pelo Guilherme em 23/12 (1977/78 a 2026, 47 edições: 44 campeões e 1997, 2020 e
+    2022/23 sem campeão; o Championnat de l'Estuaire, 1966/67 a 1976/77, fora; de 1977/78 a 1983/84 só a fase final;
+    opção A em todas as decisões). Pacote pronto em 23/12 (teste de carga OK; recado no fim de
+    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `com-1` (Comores): escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -505,6 +510,37 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Gabão (`gab-1`):**
+- **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o Championnat National desde a primeira edição jogada (1977/78), como a parte "Championnat National" da lista da RSSSF (`tablesg/gabchamp.html`, "Number of Titles (since 1977; 44)"). São 47 edições: 44 com campeão e 3 sem (1997, 2020 e 2022/23, abandonadas).
+  - Rótulos da RSSSF: duas metades de 1977/78 a 1991/92; ano civil de 1993 a 2006; duas metades de 2006/07 a 2013/14; depois 2015, 2015/16, 2016/17, 2018, 2019, 2020, 2022, 2022/23, 2024/25 e 2026.
+  - A "2001" vai de novembro de 2000 a 2001 (`ano_inicio` 2000).
+  - Fora: o torneio de 1976/77 ("cancelled"), 2021 e 2023/24 ("not held"), a 2026/27, as copas, a 2ª divisão e os play-offs de acesso contra a 2ª divisão.
+- **Decisões do Guilherme (23/12, opção A em todas):**
+  - a era regional do Championnat de l'Estuaire (1966/67 a 1976/77) fica fora;
+  - 1997 entra sem campeão, com a ordem dos 3 primeiros (as Wikipédias dão o FC 105);
+  - 1999, 2000 e 2004 entram com o campeão atribuído;
+  - 2003 entra com o US Bitam;
+  - os rótulos são os da RSSSF;
+  - de 1977/78 a 1983/84 entra só a fase final (`ANO_UNICO`: o ano do fim; em 1983/84 o trecho começa na "Phase Final");
+  - os resultados anulados seguem a tabela oficial (1996 com 5 clubes, o Wongosport no `ANULA_CLUBE`; 2016/17 sem o 2º turno do Port-Gentil FC).
+- **Edições com dados faltando:**
+  - só a tabela (`Edicao.tabelas`): 1984/85 a 1986/87 e 2011/12;
+  - classificação incompleta (`Edicao.parcial`): 1989/90 e 1990/91 sem os gols, 1991/92 só o topo, 1993 a 1995 só os pontos, 1997, 1998, e 2000 e 2010/11 com o saldo;
+  - jogos incompletos (`incompleta`): 1987/88, 1988/89, 1991/92, 1993 a 2000 e 2009/10.
+- **Pontos:** 2 por vitória até 1991/92; 3-2-1-0 em 1993 e 1994 (empate decidido nos pênaltis); 3-1-0 depois.
+- **Casos especiais:**
+  - 2001: duas tabelas, a do jornal (a classificação) e a dos resultados conhecidos e deduzidos;
+  - 2008/09: as 5 derrotas dadas ao Mangasport pela LINAF entram pelo `CORRIGE`, com o placar oficial; a tabela da FEGAFOOT ("invalidated") fica no `TABELAS_FORA`;
+  - 2002 (W.O. revogado), 2005 (jogo repetido), 2006 (W.O. lido como "n/p") e 2016/17 (W.O. anulado): `CORRIGE`;
+  - 1999, 2001 e 2016/17: linhas de tabela consertadas (`CONSERTA_TEXTO`);
+  - 2019, 2020 e 2022: as rodadas misturam os grupos (`GRUPO_PELA_TABELA`);
+  - 2020 ("Halfway Tables (and at abandonment)") e 2022/23 ("Table at suspension"): a tabela da interrupção é a classificação (o `conferir.py` não as marca como parciais).
+- **Identidade, pelas notas da lista e das páginas** (ver `clubes_gab.py`): FC 105 = ASMO; JAC = AS OPRAG; Mbilinga FC = Shellsport; O'Mbilia Nzami = USM; Delta Téléstar = Delta Sports FC = AS OPT = Gabon Télécom = En Avant Estuaire; JS Libreville = Ndella Energie; Stade Mandji = Royal FC; Sogéa FC = Faucons FC; AS Pélican = Lambaréné AC. O "AS Douanes (Gabão)" leva o país no nome (mtn-1 e nig-1).
+- **ogol** ("Liga do Gabão", `ogol.com.br/competicao/liga-do-gabao`): o menu vem em duas metades (`edicoes._OGOL_ROTULO`: 2025/26 = 2026, 2021/22 = 2022, 2019/20 (150133) = 2020, 2018/19 = 2019, 2017/18 = 2018, 2014/15 = 2015). Há jogos só em 8 edições, de 2013/14 em diante; 765 casados, nenhum com o mando trocado.
+  - Na 2016/17 o ogol desloca rodadas inteiras em 4 a 18 dias (o 2º passo casa pelo par de clubes até 30 dias).
+  - Na 2025/26 o ogol junta o US Oyem e o Oyem AC num clube só (`outras_fontes.OUTRO_NOME`).
+- **Wikipédia:** a lista "Previous winners" do artigo en "National Foot 1" é a 2ª fonte do campeão. Até 1983 ela desloca os rótulos (`baixar_wikipedia.ROTULO_WIKI`); bate nos 44 anos com campeão, e 1997 diverge. A lista "Top goalscorers" dá os artilheiros com duas fontes em 5 anos.
 
 **Benin (`ben-1`):**
 - **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12):** o campeonato nacional desde 1969 (o Daomé até 1975; Championnat National, Première Division, Ligue 1, Ligue de Football Pro), como a lista da RSSSF (`tablesb/beninchamp.html`, "Number of Championships (43)"). São 49 edições: 43 com campeão e 6 sem campeão (2004, 2008/09, 2010/11, 2014/15, 2016 e 2019/20). Rótulos como a RSSSF: ano civil de 1969 a 1999 e em 2003, 2004, 2007, 2016, 2017 e 2021; duas metades nas outras. Fora: a era colonial (1949 a 1959), 1975 a 1977 e 1988 ("no competition"), 2000 e 2000/01 ("no official championship"), a 2026/27, as copas, a 2ª e a 3ª divisões e os play-offs de acesso.
@@ -1195,6 +1231,19 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Gabão):**
+- **Páginas:** `gab78` a `gab92` são 1977/78 a 1991/92 (o ano do fim); `gab93` a `gab06` são 1993 a 2006; `gab07` a `gab09` são 2006/07 a 2008/09; de `gab2010` em diante, o ano do fim (`gab2015` é a 2015 e `gab2016` é a 2015/16). A `gab2021` não existe; a `gab77` e a `gab2024` são baixadas e ficam fora.
+- **Onde começa a 1ª divisão:** no título "Championnat National", "Championnat National Expérimental", "Championnat National de D1", "Championnat National Professionnel", "Gabon Oil National Foot 1" ou "LINAF National Foot 1". De 2009/10 em diante o topo tem um índice, e vale o último título dos 40 primeiros. Em 1996, 1997 e 1999 a 2001 não há título, e o trecho começa no início da página.
+- **Onde acaba:** nas copas (Coupe du Gabon, Interclubs, Coupe de l'Indépendance, Super Coupe, Coupe de la Ligue, FA Cup), na 2ª e na 3ª divisões, nos play-offs de acesso ("Promotion/Relegation Playoff", "Tournoi de la Montée") e nos torneios regionais (Ligue des Champions de Woleu, Tournoi Interclubs de Port-Gentil, Provincial Leagues).
+- **O "105" do FC 105 antes dos números numa linha de tabela** ("14.FC 105  26 ...", "11.F Canon 105  26 ..."): o leitor comum tomava o 105 por número e recusava a linha, e a tabela se partia. Vira "FC-105" só nessas linhas. O `parcial()` não parte o nome no número ("FC 105", "FC 120", "Munadji 76").
+- **Grupos:** "Poule A" e "Groupe A" viram "Group A". "A  bye B" (os dois clubes de folga lado a lado, de 2019 a 2022) sai.
+- **Marcas soltas:**
+  - "1t" é o "lt" digitado com o número 1;
+  - "(by 2 goals)" vira nota do bt/lt;
+  - "unk" (2001) entra pelo `CONSERTA_TEXTO`;
+  - a continuação recuada "10) awarded 0-3 losses ..." (2008/09) era lida como jogo e entra no `IGNORAR`.
+- **Tabelas parciais e da interrupção:** "Table (with nine matches left)" e "Table mid-June 1998" são parciais. "Halfway Tables (and at abandonment)" (2020) e "Table at suspension" (2022/23) são a classificação.
 
 **RSSSF (Benin):**
 - Páginas em `tablesb/` (`benin82`, `benin96` a `benin99`, `benin00` a `benin08`, `benin2010` a `benin2027`). Dão 404: `benin83` a `benin95`, `benin06`, `benin09`, `benin2007` a `benin2009` e `benin2018`.

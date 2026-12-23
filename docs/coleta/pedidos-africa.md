@@ -2090,3 +2090,82 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Benin (BEN).
+
+## Recado de fim de coleta — gab-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `gab-1` (Campeonato Gabonês), 47 edições de 1977/78 a 2026, 44 com campeão e 3 sem (1997, 2020 e 2022/23, abandonadas). São 3.588 jogos, todos da RSSSF: 95 decididos fora de campo, 21 só com o vencedor, 31 não jogados ou anulados, 11 abandonados e 7 empates sem placar. Há 8.317 gols, 79 com autor, e nenhum cartão. São 67 clubes, todos novos. Há artilheiros em 5 anos, os de duas fontes, como no COD1-009. Fontes:
+   - RSSSF: a lista de campeões, com o vice só nas finais de 1978/79 a 1981/82, e as páginas de temporada de 1977/78 a 2026. Até 1983/84 vem a fase final; de 1984/85 a 2000, só a tabela ou parte dos jogos; de 2001 em diante, a temporada quase inteira, com lacunas.
+   - ogol (Liga do Gabão): os jogos de 2013/14, 2016/17, 2018, 2019, 2020, 2022, 2024/25 e 2026, para conferir. São 765 casados.
+   - Wikipédia: a lista de campeões e a de artilheiros do artigo en "National Foot 1", e 6 artigos de temporada como 3ª fonte.
+2. **Commit:** o deste recado (`Coleta Gabão (gab-1): 47 edições, 3.588 jogos`).
+3. **Teste de carga:** `gab-1: 47 edições, 3588 jogos, 67 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `gab-1`. **País novo: GAB (Gabão, CAF)**, criado pelo `competicao.json` (conferir a bandeira).
+   - **Temporadas com os rótulos da RSSSF:**
+     - duas metades de 1977/78 a 1991/92;
+     - ano civil de 1993 a 2006;
+     - duas metades de 2006/07 a 2013/14;
+     - depois 2015, 2015/16, 2016/17, 2018, 2019, 2020, 2022, 2022/23, 2024/25 e 2026.
+     - Não há edição de 1976/77, 1992, 2014, 2017, 2021, 2023 nem 2023/24.
+     - A edição "2001" vai de novembro de 2000 a agosto de 2001 (`ano_inicio` 2000).
+   - **Pontos:** 2 por vitória até 1991/92. Em 1993 e 1994, 3-2-1-0: o empate é decidido nos pênaltis, e as tabelas da página só trazem os pontos. Depois, 3-1-0.
+   - **Formatos:**
+     - de 1977/78 a 1983/84, fase final entre os campeões provinciais: um grupo, ou dois grupos com semifinais e final;
+     - 2005: dois grupos e uma fase final;
+     - 2018: 10 rodadas e um mata-mata de 4;
+     - 2019: 4 grupos e uma fase final;
+     - 2020 e 2022: 2 grupos (2022 com a fase final).
+   - **Edições incompletas:**
+     - jogos incompletos em 1987/88, 1988/89, 1991/92, 1993 a 2000 e 2009/10;
+     - sem jogos (só a tabela) em 1984/85 a 1986/87, 1989/90, 1990/91, 2010/11 e 2011/12;
+     - classificação incompleta da página em 1989/90, 1990/91, 1991/92, 1993 a 1995, 1997, 1998, 2000 e 2010/11.
+   - **Sem campeão:**
+     - 1997: só a ordem dos 3 primeiros;
+     - 2020: as tabelas dos 2 grupos na interrupção;
+     - 2022/23: a tabela na suspensão.
+   - **1999:** o FC 105, campeão, fica em 1º, à frente do Pétrosport (1º na interrupção, "Petrosport dns").
+   - **2008/09:** classificação pela tabela da LINAF, com as 5 derrotas de 0-3 do Mangasport e o placar de campo na observação.
+   - **2016/17:** o Port-Gentil FC, excluído, fica em 14º, com os 13 jogos do 1º turno.
+   - **1996:** o Wongosport, desclassificado com os resultados anulados, fica no fim, com zero jogos.
+5. **Decisões tomadas:** escopo e as decisões do Guilherme (23/12, opção A em todas). Pela mesma regra, ficam fora os play-offs de acesso contra a 2ª divisão (1988/89, 2001) e as tabelas do meio da temporada.
+   - **Identidade, pelas notas das páginas:**
+     - FC 105 = ASMO;
+     - JAC = AS OPRAG;
+     - Mbilinga FC = Shellsport;
+     - O'Mbilia Nzami = USM;
+     - Delta Téléstar = Delta Sports FC = AS OPT = Gabon Télécom FC = En Avant Estuaire;
+     - JS Libreville = Ndella Energie;
+     - Stade Mandji = Royal FC;
+     - Sogéa FC = Faucons FC;
+     - AS Pélican = Lambaréné AC.
+   - **Separados:** o AS Douanes e o JAC, o CF Mounana e o ASCM, o Stade Mandji e o Olympique de Mandji, o US Oyem e o Oyem AC. O AS Douanes leva o país no nome ("AS Douanes (Gabão)"), porque o da mtn-1 e o da nig-1 já existem.
+   - **Correções pela página e pela tabela:**
+     - 2001: uma linha da tabela do jornal com as derrotas erradas, e o "unk" que a página deduz como derrota para os dois;
+     - 1999: os jogos do Stade d'Akébé digitados errados;
+     - 2002: o W.O. revogado (vale o 0-0);
+     - 2005: o jogo mandado repetir;
+     - 2006: o W.O. do Munadji 76, que estava como "n/p";
+     - 2016/17: o W.O. anulado do Port-Gentil FC.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos das ligas provinciais de 1977/78 a 1983/84;
+   - quase todos os jogos de 1984/85 a 2000 (1984/85 a 1986/87, 1989/90 e 1990/91 sem nenhum jogo; 1993 a 1997 com quase nada);
+   - os 26 jogos sem placar de 2009/10 e os de 2010/11 e 2011/12;
+   - os gols que faltam em 6 jogos de 1999 ("0-" sem o placar do adversário);
+   - a cidade do AS Douanes e do AS Lowe;
+   - quase todos os autores dos gols e os cartões.
+
+   Fonte que resolveria: o arquivo da FEGAFOOT ou da LINAF, ou o jornal L'Union.
+7. **Onde a revisão deve olhar primeiro:**
+   - 2001: as duas tabelas, a do jornal e a dos jogos deduzidos;
+   - 2002 e 2006: as divergências que ficam;
+   - 2008/09: a tabela da LINAF contra a da FEGAFOOT;
+   - 1997, 1999, 2000 e 2003: campeão e classificação;
+   - 1991/92: os pontos de bônus, que não fecham;
+   - a identidade do Delta Téléstar (o AS OPT de 1986/87 até o En Avant Estuaire de 2009/10), do Vautour Club Mangoungou (o de 1977 e o de 2022) e do JS Libreville com o Ndella Energie;
+   - o ogol de 2025/26, que junta o US Oyem e o Oyem AC.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Gabão (GAB).
