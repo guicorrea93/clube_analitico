@@ -1,0 +1,107 @@
+"""Escreve o relatório da coleta (docs/coleta/tkm-1.md) a partir do pacote e de data/coleta/tkm-1/conferencia_detalhe.json.
+
+Uso: python coleta/tkm-1/relatorio.py   (rode depois do importar.py)
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+RAIZ = AQUI.parent.parent
+PACOTE = RAIZ / "data" / "coleta" / "tkm-1" / "pacote"
+ARQ = RAIZ / "docs" / "coleta" / "tkm-1.md"
+
+CABECALHO = """# Campeonato Turcomeno (Ýokary Liga, 1ª divisão) — coleta de dados
+
+Gerado por `python coleta/tkm-1/relatorio.py` depois do `importar.py`. Pacote em `data/coleta/tkm-1/pacote/`.
+
+**Edições:** {n_ed}. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A: de 1992 a 2026, as 34 edições da Ýokary Liga
+desde a independência, da lista de campeões da RSSSF, `turkmchamp.html`). Não houve temporada 1997 nem 1999 separada (a
+liga passou para outono e primavera em 1997/98 e 1998/99 e voltou ao ano civil em 2000). Em fases: 1993 (primeira fase
+e os grupos do título e do rebaixamento) e 1997/98 (fase preliminar e campeonato), pelo `parte2.py`; 1995 e 1996 só com
+a tabela da fase final (que soma a primeira). Campeão: a lista da RSSSF; o vice, da tabela. Títulos: {titulos}.
+
+**Fora do pacote:** o campeonato da RSS Turcomena (1937/38 a 1991: uma liga regional, sem os clubes que jogavam as
+divisões soviéticas), a copa, a supercopa, a copa da federação e a Birinji Liga (2ª divisão).
+
+**Fontes:** RSSSF (`data/coleta/tkm-1/rsssf/`, pasta `tablest/`: uma página por temporada; de 1992 a 1994 a tabela de
+confrontos, sem datas; de 1996 a 1998/99 jogos soltos; de 2002 em diante as rodadas, com a data de 2002 e de 2004 em
+diante, e os autores de 2002 a 2007 e de 2025 e 2026); ogol (competição "liga-turcomenistao", id 1962, jogos de 2012 em
+diante, menos 2016; `data/coleta/tkm-1/ogol/` e `data/cache/ogol-tkm-1/`); Wikipédia em inglês (artigos das temporadas,
+com a tabela e, em 2009 a 2011, 2013 a 2015 e de 2019 em diante, a matriz de resultados; os artigos dos clubes, em
+`data/coleta/tkm-1/wikipedia/`).
+
+**Clubes:** {n_cl}, todos do Turcomenistão. Nome na grafia turcomena (Köpetdag, Nebitçi, Şagadam, Aşgabat), com a cidade
+quando o nome sozinho é genérico (Turan Daşoguz, Energetik Mary). Identidade pela regra D-29 a, pelos artigos dos clubes,
+pelas notas de troca de nome da RSSSF e pelo código do clube no ogol (motivos no `coleta/tkm-1/clubes_tkm.py`): Nebitçi
+= FC Balkan (2010 a 2018); Lebap = Exkavatorshchik-Lebap = Jeýhun = Garagum = Bagtyýarlyk = Bagtyýarlyk-Lebap; Turan
+Daşoguz = Zarya-MALS Dashkovuz = FK Daşoguz; Ahal = Akhal Akdashayak = Ahal Annau; HTTU = ITTU = Ýedigen; Asudalyk =
+Galkan; Büzmeýin = Sport Byuzmeyin = Bezmeyin; Şagadam = Khazar Krasnovodsk (a confirmar: a RSSSF tem os dois em 1993, em
+divisões diferentes); Pagtaçy Çärjew = Hlopkovik (a confirmar); separados: Dagdan e Köpetdag-2 (times B do Köpetdag),
+Arlan Nebit-Dag (o "Balkan Nebit-Dag" de 1993) ≠ Nebitçi, Jeýhun Seýdi ≠ Lebap.
+
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; de 2012 em diante a RSSSF dá os jogos dados sem gols
+("awarded 0-0 win to X"), e a tabela conta a vitória sem os gols: o jogo fica sem placar, com o vencedor na observação;
+os W.O. da tabela de confrontos de 1992 e 1993 ("+:-") também; a derrota dada aos dois (2011) fica sem placar. Jogos: a
+RSSSF quando tem todos; o ogol em 2012 e 2015 (a RSSSF tem 143 e 179 dos jogos), com o placar e o mando da RSSSF onde
+ela fecha a tabela; a matriz da Wikipédia em 2011. Correções com prova em `coleta/tkm-1/explicacoes.py`. Classificação:
+a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada. Pontos por vitória tirados
+da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao
+menos 95% dos gols têm autor.
+
+**Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
+da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
+
+**Edições sem jogos:** {sem_jogos}.
+
+**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+"""
+
+
+def ler(nome: str) -> list[dict]:
+    with (PACOTE / f"{nome}.csv").open(encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    ed, part, gols, clubes, conf, art = (ler(n) for n in ("edicoes", "partidas", "gols", "clubes", "conferencia", "artilheiros"))
+    det = {x["temporada"]: x for x in json.loads((PACOTE.parent / "conferencia_detalhe.json").read_text(encoding="utf-8"))}
+    por = Counter(p["temporada"] for p in part)
+    sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
+    tit = Counter(e["campeao"] for e in ed if e["campeao"])
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+                            titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
+                            sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
+           "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]
+    cf = {c["temporada"]: c for c in conf}
+    for e in ed:
+        t = e["temporada"]
+        out.append(f"| {t} | {e['num_clubes']} | {cf[t]['jogos']} | {cf[t]['gols']} | {cf[t]['gols_com_autor']} | "
+                   f"{det[t]['fonte_jogos']} | {e['campeao'] or '—'}{' e ' + e['co_campeao'] if e.get('co_campeao') else ''} | {e['vice'] or '—'} |")
+    out += ["", "## Conferência e observações, edição a edição", ""]
+    arts = {}
+    for a in art:
+        arts.setdefault(a["temporada"], []).append(a)
+    for e in ed:
+        t = e["temporada"]
+        d = det[t]
+        linhas = [f"### {t}", "", f"- Formato: {d['formato']}.", f"- Jogos: {d['fonte_jogos']}."]
+        linhas += [f"- {o.rstrip('.')}." for o in d["obs"]]
+        for fonte, (ok, dif) in d["conf"].items():
+            linhas.append(f"- {fonte}: {ok} placares iguais, {dif} diferentes.")
+        if d["difs"]:
+            linhas.append("- Diferenças: " + "; ".join(d["difs"]) + ".")
+        if t in arts:
+            linhas.append("- Artilheiro: " + "; ".join(f"{a['jogador']} ({a['clube']}), {a['gols']}" for a in arts[t]) + ".")
+        out += linhas + [""]
+    ARQ.write_text("\n".join(out), encoding="utf-8")
+    print("relatório:", ARQ)
+
+
+if __name__ == "__main__":
+    main()

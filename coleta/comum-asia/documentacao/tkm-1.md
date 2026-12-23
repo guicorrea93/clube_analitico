@@ -1,0 +1,372 @@
+# Campeonato Turcomeno (`tkm-1`) — documentação
+
+Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/coleta/tkm-1/pacote/`, do código `coleta/tkm-1/` e do relatório `docs/coleta/tkm-1.md` (que tem o detalhe edição a edição).
+
+## 1. O que temos
+
+- **Edições:** 34, de 1992 a 2026; 3 sem jogos.
+- **Jogos:** 3740 (3664 com placar); **gols:** 11031; **gols com autor:** 2091 (19%); **cartões:** 0.
+- **Clubes:** 33; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
+- **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 332 linhas.
+- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Observação da competição:** Ýokary Liga (Türkmenistan 1. Toparlar), a liga nacional desde a independência, em 1992; o campeonato da RSS Turcomena (1937/38 a 1991), uma liga regional sem os clubes das divisões soviéticas, não entra
+
+## 2. Edições, fontes e regras
+
+**Como as edições foram definidas** (docstring de `edicoes.py`):
+
+```
+
+```
+
+**Edições:** 34. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A: de 1992 a 2026, as 34 edições da Ýokary Liga desde a independência, da lista de campeões da RSSSF, `turkmchamp.html`). Não houve temporada 1997 nem 1999 separada (a liga passou para outono e primavera em 1997/98 e 1998/99 e voltou ao ano civil em 2000). Em fases: 1993 (primeira fase e os grupos do título e do rebaixamento) e 1997/98 (fase preliminar e campeonato), pelo `parte2.py`; 1995 e 1996 só com a tabela da fase final (que soma a primeira). Campeão: a lista da RSSSF; o vice, da tabela. Títulos: Altyn Asyr 8, Köpetdag 6, Nisa 4, Nebitçi 4, HTTU 4, Arkadag 4, FK Aşgabat 2, Şagadam 1, Ahal 1.
+
+**Fontes:** RSSSF (`data/coleta/tkm-1/rsssf/`, pasta `tablest/`: uma página por temporada; de 1992 a 1994 a tabela de confrontos, sem datas; de 1996 a 1998/99 jogos soltos; de 2002 em diante as rodadas, com a data de 2002 e de 2004 em diante, e os autores de 2002 a 2007 e de 2025 e 2026); ogol (competição "liga-turcomenistao", id 1962, jogos de 2012 em diante, menos 2016; `data/coleta/tkm-1/ogol/` e `data/cache/ogol-tkm-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, em 2009 a 2011, 2013 a 2015 e de 2019 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/tkm-1/wikipedia/`).
+
+**Clubes:** 33, todos do Turcomenistão. Nome na grafia turcomena (Köpetdag, Nebitçi, Şagadam, Aşgabat), com a cidade quando o nome sozinho é genérico (Turan Daşoguz, Energetik Mary). Identidade pela regra D-29 a, pelos artigos dos clubes, pelas notas de troca de nome da RSSSF e pelo código do clube no ogol (motivos no `coleta/tkm-1/clubes_tkm.py`): Nebitçi = FC Balkan (2010 a 2018); Lebap = Exkavatorshchik-Lebap = Jeýhun = Garagum = Bagtyýarlyk = Bagtyýarlyk-Lebap; Turan Daşoguz = Zarya-MALS Dashkovuz = FK Daşoguz; Ahal = Akhal Akdashayak = Ahal Annau; HTTU = ITTU = Ýedigen; Asudalyk = Galkan; Büzmeýin = Sport Byuzmeyin = Bezmeyin; Şagadam = Khazar Krasnovodsk (a confirmar: a RSSSF tem os dois em 1993, em divisões diferentes); Pagtaçy Çärjew = Hlopkovik (a confirmar); separados: Dagdan e Köpetdag-2 (times B do Köpetdag), Arlan Nebit-Dag (o "Balkan Nebit-Dag" de 1993) ≠ Nebitçi, Jeýhun Seýdi ≠ Lebap.
+
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; de 2012 em diante a RSSSF dá os jogos dados sem gols ("awarded 0-0 win to X"), e a tabela conta a vitória sem os gols: o jogo fica sem placar, com o vencedor na observação; os W.O. da tabela de confrontos de 1992 e 1993 ("+:-") também; a derrota dada aos dois (2011) fica sem placar. Jogos: a RSSSF quando tem todos; o ogol em 2012 e 2015 (a RSSSF tem 143 e 179 dos jogos), com o placar e o mando da RSSSF onde ela fecha a tabela; a matriz da Wikipédia em 2011. Correções com prova em `coleta/tkm-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada. Pontos por vitória tirados da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+
+## 3. Conferência
+
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+
+- **Edições em que todas as tabelas fecham com os jogos:** 22.
+- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 1992, 2012.
+- **Edições sem tabela para conferir** (10): 1995, 1996, 1997/98, 1998/99, 2000, 2001, 2002, 2004, 2006, 2008.
+- **Edições com menos jogos que o esperado:** 1996 (4 de 127), 1997/98 (75 de 79), 1998/99 (52 de 144), 2002 (143 de 144), 2004 (121 de 180), 2006 (80 de 112), 2008 (85 de 110).
+
+## 4. Cobertura de cada campo, por década
+
+Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos gols). Década pelo ano de início da edição.
+
+| Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1990s | 7 | 561 | 0% | 0% | 21% | 0% | 0% | 0% | 6% | 0.0 |
+| 2000s | 10 | 937 | 72% | 0% | 98% | 0% | 0% | 1% | 49% | 0.0 |
+| 2010s | 10 | 1502 | 88% | 2% | 88% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 740 | 100% | 0% | 100% | 0% | 0% | 0% | 30% | 0.0 |
+
+Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
+
+## 5. Formato do campeonato ao longo do tempo
+
+**Número de clubes:**
+
+- 1992: 15 clubes
+- 1993 a 1994: 10 clubes
+- 1995: 6 clubes
+- 1996: 8 clubes
+- 1997/98: 11 clubes
+- 1998/99: 9 clubes
+- 2000: 11 clubes
+- 2001 a 2002: 9 clubes
+- 2003 a 2004: 10 clubes
+- 2005: 9 clubes
+- 2006 a 2007: 8 clubes
+- 2008: 11 clubes
+- 2009: 9 clubes
+- 2010 a 2011: 10 clubes
+- 2012: 9 clubes
+- 2013 a 2016: 10 clubes
+- 2017: 9 clubes
+- 2018 a 2022: 8 clubes
+- 2023 a 2024: 9 clubes
+- 2025 a 2026: 8 clubes
+
+**Pontos por vitória:**
+
+- 1992 a 1994: 2
+- 1995 a 2026: 3
+
+**Nome oficial:**
+
+- 1992 a 2026: Ýokary Liga <ano>
+
+**Formato** (fases na ordem, do edicoes.csv):
+
+- 1992: pontos corridos, 15 clubes
+- 1993: primeira fase, segunda fase (2 grupos)
+- 1994: pontos corridos, 10 clubes
+- 1995: pontos corridos, 6 clubes (sem jogos: só a tabela final)
+- 1996: pontos corridos, 8 clubes (jogos incompletos)
+- 1997/98: fase preliminar, campeonato (jogos incompletos)
+- 1998/99: pontos corridos, 9 clubes (jogos incompletos)
+- 2000: pontos corridos, 11 clubes (sem jogos: só a tabela final)
+- 2001: pontos corridos, 9 clubes (sem jogos: só a tabela final)
+- 2002: pontos corridos, 9 clubes (jogos incompletos)
+- 2003: pontos corridos, 10 clubes
+- 2004: pontos corridos, 10 clubes (jogos incompletos)
+- 2005: pontos corridos, 9 clubes
+- 2006: pontos corridos, 8 clubes (jogos incompletos)
+- 2007: pontos corridos, 8 clubes
+- 2008: pontos corridos, 11 clubes (jogos incompletos)
+- 2009: pontos corridos, 9 clubes
+- 2010 a 2011: pontos corridos, 10 clubes
+- 2012: pontos corridos, 9 clubes
+- 2013 a 2016: pontos corridos, 10 clubes
+- 2017: pontos corridos, 9 clubes
+- 2018 a 2022: pontos corridos, 8 clubes
+- 2023 a 2024: pontos corridos, 9 clubes
+- 2025 a 2026: pontos corridos, 8 clubes
+
+**Fases e grupos de cada edição com mais de uma fase:**
+
+- 1993: Primeira fase (liga); Segunda fase (grupos, 2 grupos)
+- 1997/98: Fase preliminar (liga); Campeonato (liga)
+
+**Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
+
+- RSSSF: 34 edições
+
+**Observações das edições:**
+
+- 1992: os W.O. da tabela de confrontos da RSSSF ("+:-" e "-:+") ficam sem placar, com o vencedor: a tabela final conta a vitória e não conta gols; a tabela de confrontos da RSSSF não fecha com a tabela final dela em 4 clubes, por 1 gol (3 no Nebitçi): o Nebitçi tem 96 gols pró na tabela e 93 nos confrontos, e o TSHT Aşgabat, o Lebap e o Umyt Baýramaly, 1 gol contra a mais na tabela (os três jogaram com o Nebitçi; três casas com 1 gol a menos para o Nebitçi, sem dizer quais); sem outra fonte (a tabela da Wikipédia é cópia da RSSSF, com o Büzmeýin 63-55 no lugar de 49-37), ficam os confrontos; 210 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
+- 1993: na classificação, o 5º (Turan Daşoguz, 23 pontos nas duas fases) fica acima do 6º (Arlan Nebit-Dag, 30): o 5º é o último do grupo do título e o 6º o primeiro do grupo do rebaixamento, como a RSSSF numera; classificação: o grupo do título (1º a 5º) e o do rebaixamento (6º a 10º), com os números das duas fases somados
+- 1994: nenhum rebaixado (a liga cresceu: RSSSF, "No team relegated because of league expansion"); 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
+- 1995: a RSSSF e a Wikipédia só têm a tabela da segunda fase ("Second Stage Final Standings": 6 clubes, 32 jogos cada, com os da primeira fase somados); a primeira fase e os jogos não estão em nenhuma fonte
+- 1996: campeonato não terminado: o Nisa foi aclamado campeão (RSSSF: "Championship not completely finished. Nisa were acclaimed champions"); a tabela é a da fase final dos 8 melhores, com os pontos da primeira fase somados (RSSSF: "8 best teams, 1st stage points count"); só os 4 jogos da 1ª rodada da fase final
+- 1997/98: a tabela da Wikipédia (28 jogos por clube) não fecha (100 vitórias para 99 derrotas, 386 gols pró para 376 contra) e cita a RSSSF, que diz "Final table unavailable": fica a tabela da RSSSF de 20 rodadas; Fase preliminar: a RSSSF só tem os pontos (18 rodadas) e 5 jogos (a 15ª rodada); Campeonato: 70 dos 79 jogos na RSSSF; classificação: os 8 do campeonato pela tabela dele (20 das 28 rodadas), depois os eliminados na fase preliminar
+- 1998/99: a RSSSF só tem parte dos jogos ("Known scores", rodadas 7 a 9, 15 a 19 e 23 a 32 em parte) e vários resultados sem placar ("drw", "won", "lst" e as rodadas 20 a 22, 27 e 29 a 31 só com o resumo), que ficam de fora
+- 2003: o Garagum foi suspenso depois do 2º turno, e todos os jogos dele no 3º e no 4º turnos foram dados 0-3 (RSSSF: "Garagum were suspended due to repeated failures to show up"); a RSSSF dá três dos quatro jogos entre Asudalyk e Şagadam com o Asudalyk em casa (o 3-0 dado da 6ª rodada, "for Shagadam's breach of regulations", o 0-2 da 15ª e o 2-2 da 33ª); um deve ter o mando trocado, sem dizer qual: fica como na RSSSF (a tabela fecha com os jogos)
+- 2004: o Garagum Türkmenabat (o Lebap) desistiu antes do campeonato, por problemas financeiros (RSSSF)
+- 2005: o Asudalyk desistiu antes do campeonato (RSSSF: "apparently withdrew")
+- 2008: o Köpetdag desistiu antes do campeonato, por problemas financeiros; o Bagtyýarlyk (o Lebap, com o nome de julho em diante) desistiu no meio da temporada, e os jogos restantes dele foram dados 0-3 (RSSSF); a tabela da Wikipédia tem outros gols no FK Aşgabat (48-4) e no Şagadam (20-19); fica a da RSSSF
+- 2010: a tabela da Wikipédia dá 15 gols pró ao Şagadam, e a da RSSSF 12 (a da RSSSF fecha com os jogos); 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
+- 2011: a RSSSF só tem a tabela, e o ogol não tem os jogos: os jogos são os das duas matrizes de resultados da Wikipédia (turnos 1 e 2, turnos 3 e 4), sem a data; FK Aşgabat x Altyn Asyr (7ª rodada) foi dado como derrota aos dois (RSSSF: "awarded a 0-0 loss to both"; Wikipédia: "Both credited with a forfeit"): fica sem placar; a RSSSF conta o FK Aşgabat x Altyn Asyr da 7ª rodada como derrota dos dois ("2 more losses than wins"), e a Wikipédia como empate com 1 ponto a menos para cada um: os pontos são os mesmos; fica a RSSSF
+- 2012: a RSSSF dá o Şagadam x HTTU da 33ª rodada só com o vencedor ("Şagadam bt HTTU"; "[*] missing goals match rd 33"), e a tabela dela não conta os gols desse jogo: o jogo é o do ogol (1-0), com o qual o HTTU fica com 48-20 e o Şagadam com 43-39, como na tabela da Wikipédia; a tabela da Wikipédia tem outros gols no Lebap (30-69) e no FK Aşgabat (28-80); FK Aşgabat x Ahal (2012-04-10): corrigido: mando da RSSSF (Ahal 4-3 FK Aşgabat, 1ª rodada): o ogol dá FK Aşgabat 3-4 Ahal, e com ele o FK Aşgabat teria 3 dos 4 jogos do par em casa; com o da RSSSF, 2 em cada mando; Altyn Asyr x Ahal (2012-10-03): corrigido: mando da RSSSF (Ahal 2-2 Altyn Asyr, 31ª rodada): o ogol dá Altyn Asyr 2-2 Ahal, e com ele o Altyn Asyr teria 3 dos 4 jogos do par em casa; com o da RSSSF, 2 em cada mando; Altyn Asyr x Şagadam: placar da RSSSF (o ogol dá 0-1); Şagadam x Lebap: placar da RSSSF (o ogol dá 1-1); HTTU x Nebitçi: placar da RSSSF (o ogol dá 1-3); Şagadam x Nebitçi: placar da RSSSF (o ogol dá 0-3); 67 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
+- 2013: a tabela da Wikipédia tem outros gols em 5 clubes (Nebitçi 86-25, Merw 52-37, Şagadam 44-54, Lebap 40-82, Talyp Sporty 22-108); fica a da RSSSF, que fecha com os jogos; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2014: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2015: a tabela da Wikipédia dá ao Ahal 16-10-10 e 67-54, e a da RSSSF 15-10-11 e 68-55 (que fecha com os jogos); Ahal x Altyn Asyr (2015-06-23): corrigido: placar da RSSSF: com os três placares dela juntos (Ahal 0-2 Altyn Asyr em 24/6, Ahal 3-5 FK Aşgabat em 26/9 e Altyn Asyr 2-1 FK Aşgabat em 25/11) a tabela da RSSSF fecha nos três clubes (Ahal 68-55); com os do ogol (0-1, 2-5 e 3-1), o Ahal fica com 67-54; Ahal x FK Aşgabat (2015-09-25): corrigido: placar da RSSSF: com os três placares dela juntos (Ahal 0-2 Altyn Asyr em 24/6, Ahal 3-5 FK Aşgabat em 26/9 e Altyn Asyr 2-1 FK Aşgabat em 25/11) a tabela da RSSSF fecha nos três clubes (Ahal 68-55); com os do ogol (0-1, 2-5 e 3-1), o Ahal fica com 67-54; Altyn Asyr x FK Aşgabat (2015-11-24): corrigido: placar da RSSSF: com os três placares dela juntos (Ahal 0-2 Altyn Asyr em 24/6, Ahal 3-5 FK Aşgabat em 26/9 e Altyn Asyr 2-1 FK Aşgabat em 25/11) a tabela da RSSSF fecha nos três clubes (Ahal 68-55); com os do ogol (0-1, 2-5 e 3-1), o Ahal fica com 67-54; Hazyna x Energetik Mary: placar da RSSSF (o ogol dá 4-1); 177 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
+- 2016: o HTTU, com o nome Ýedigen, desistiu depois da pausa do meio da temporada, e os jogos restantes dele foram dados como derrota sem gols (RSSSF: "withdrew after the mid-season break and had all remaining matches awarded technical losses against them"); a tabela da Wikipédia tem 35 jogos do Köpetdag (11-6-18) e 20 gols pró do Şagadam; fica a da RSSSF, que fecha com os jogos
+- 2017: a tabela da Wikipédia tem 54 gols pró do Nebitçi e 89 contra do Turan Daşoguz; fica a da RSSSF, que fecha com os jogos; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2018: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2019: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2020: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2021: temporada curta (de outubro a dezembro, 14 rodadas); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
+- 2022: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2023: o Arkadag, clube novo da cidade nova de Arkadag, manda os jogos em Aşgabat; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2024: o Energetik Mary desistiu ou foi excluído na metade da temporada, depois de 16 jogos, e fica na tabela sem posição (RSSSF: "-.", "withdrew or excluded at halfway stage"); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2025: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2026: a tabela da Wikipédia é de antes da última rodada (26 e 27 jogos por clube); fica a da RSSSF, que fecha com os jogos; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+
+## 6. Campeões, rebaixados e ajustes de pontos
+
+**Títulos:**
+
+- Altyn Asyr: 8
+- Köpetdag: 6
+- Nisa: 4
+- Nebitçi: 4
+- HTTU: 4
+- Arkadag: 4
+- FK Aşgabat: 2
+- Şagadam: 1
+- Ahal: 1
+
+**Campeão e vice de cada edição:**
+
+| Edição | Campeão | Vice |
+|---|---|---|
+| 1992 | Köpetdag | Nebitçi |
+| 1993 | Köpetdag | Büzmeýin |
+| 1994 | Köpetdag | Nisa |
+| 1995 | Köpetdag | Nisa |
+| 1996 | Nisa | Köpetdag |
+| 1997/98 | Köpetdag | Nisa |
+| 1998/99 | Nisa | Köpetdag |
+| 2000 | Köpetdag | Nebitçi |
+| 2001 | Nisa | Köpetdag |
+| 2002 | Şagadam | Nisa |
+| 2003 | Nisa | Nebitçi |
+| 2004 | Nebitçi | Nisa |
+| 2005 | HTTU | Gazçy Gazojak |
+| 2006 | HTTU | Nebitçi |
+| 2007 | FK Aşgabat | HTTU |
+| 2008 | FK Aşgabat | HTTU |
+| 2009 | HTTU | Nebitçi |
+| 2010 | Nebitçi | Altyn Asyr |
+| 2011 | Nebitçi | HTTU |
+| 2012 | Nebitçi | Merw |
+| 2013 | HTTU | Nebitçi |
+| 2014 | Altyn Asyr | Ahal |
+| 2015 | Altyn Asyr | Nebitçi |
+| 2016 | Altyn Asyr | Nebitçi |
+| 2017 | Altyn Asyr | Ahal |
+| 2018 | Altyn Asyr | Ahal |
+| 2019 | Altyn Asyr | Ahal |
+| 2020 | Altyn Asyr | Ahal |
+| 2021 | Altyn Asyr | Ahal |
+| 2022 | Ahal | Altyn Asyr |
+| 2023 | Arkadag | Altyn Asyr |
+| 2024 | Arkadag | Ahal |
+| 2025 | Arkadag | Ahal |
+| 2026 | Arkadag | Altyn Asyr |
+
+**Rebaixados marcados na classificação:** 5 em 2 edições (só onde a tabela publicada marca a queda); quem mais caiu: Bereket Tejen (1), Jeýhun Seýdi (1), Arkaç Gyzylarbat (1), Umyt Baýramaly (1), Ahal (1).
+
+**Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
+
+- nenhum
+
+## 7. Correções e decisões (com o motivo)
+
+Registradas em `coleta/tkm-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 3)
+
+- **2003 · 1:** «Garagum   0-5 Misa» → «Garagum   0-5 Nisa»: "Misa" no lugar de "Nisa" (2ª volta: não há clube Misa; o Nisa é o único que falta jogar com o Garagum na rodada)
+- **2006 · 1:** «Merw     awd Nebitçi           [awarded; Merw dns]» → «Merw     awd Nebitçi           [awarded 0-3; Merw dns]»: o jogo dado sem o placar (o Merw não compareceu): as páginas da RSSSF de 2002 a 2011 dão os jogos dados por 3-0 (a de 2005 conta os "AWARDED GOALS: 15" de 5 jogos), e o Nebitçi é o vencedor
+- **2009 · 1:** «9.Bagtyýarlyk (Türkmenabat) 16   1  3 13   6-30   5» → «9.Bagtyýarlyk (Türkmenabat) 16   1  2 13   6-30   5»: a tabela da RSSSF dá ao Bagtyýarlyk (o Lebap) 1-3-13 em 16 jogos (17) e 5 pontos (1 vitória e 2 empates); os jogos da RSSSF e a tabela da Wikipédia dão 1-2-13
+
+### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 13)
+
+- **1993:** na classificação, o 5º (Turan Daşoguz, 23 pontos nas duas fases) fica acima do 6º (Arlan Nebit-Dag, 30): o 5º é o último do grupo do título e o 6º o primeiro do grupo do rebaixamento, como a RSSSF numera
+- **1992:** a tabela de confrontos da RSSSF não fecha com a tabela final dela em 4 clubes, por 1 gol (3 no Nebitçi): o Nebitçi tem 96 gols pró na tabela e 93 nos confrontos, e o TSHT Aşgabat, o Lebap e o Umyt Baýramaly, 1 gol contra a mais na tabela (os três jogaram com o Nebitçi; três casas com 1 gol a menos para o Nebitçi, sem dizer quais); sem outra fonte (a tabela da Wikipédia é cópia da RSSSF, com o Büzmeýin 63-55 no lugar de 49-37), ficam os confrontos
+- **1997/98:** a tabela da Wikipédia (28 jogos por clube) não fecha (100 vitórias para 99 derrotas, 386 gols pró para 376 contra) e cita a RSSSF, que diz "Final table unavailable": fica a tabela da RSSSF de 20 rodadas
+- **2003:** a RSSSF dá três dos quatro jogos entre Asudalyk e Şagadam com o Asudalyk em casa (o 3-0 dado da 6ª rodada, "for Shagadam's breach of regulations", o 0-2 da 15ª e o 2-2 da 33ª); um deve ter o mando trocado, sem dizer qual: fica como na RSSSF (a tabela fecha com os jogos)
+- **2008:** a tabela da Wikipédia tem outros gols no FK Aşgabat (48-4) e no Şagadam (20-19); fica a da RSSSF
+- **2010:** a tabela da Wikipédia dá 15 gols pró ao Şagadam, e a da RSSSF 12 (a da RSSSF fecha com os jogos)
+- **2011:** a RSSSF conta o FK Aşgabat x Altyn Asyr da 7ª rodada como derrota dos dois ("2 more losses than wins"), e a Wikipédia como empate com 1 ponto a menos para cada um: os pontos são os mesmos; fica a RSSSF
+- **2012:** a RSSSF dá o Şagadam x HTTU da 33ª rodada só com o vencedor ("Şagadam bt HTTU"; "[*] missing goals match rd 33"), e a tabela dela não conta os gols desse jogo: o jogo é o do ogol (1-0), com o qual o HTTU fica com 48-20 e o Şagadam com 43-39, como na tabela da Wikipédia; a tabela da Wikipédia tem outros gols no Lebap (30-69) e no FK Aşgabat (28-80)
+- **2013:** a tabela da Wikipédia tem outros gols em 5 clubes (Nebitçi 86-25, Merw 52-37, Şagadam 44-54, Lebap 40-82, Talyp Sporty 22-108); fica a da RSSSF, que fecha com os jogos
+- **2015:** a tabela da Wikipédia dá ao Ahal 16-10-10 e 67-54, e a da RSSSF 15-10-11 e 68-55 (que fecha com os jogos)
+- **2016:** a tabela da Wikipédia tem 35 jogos do Köpetdag (11-6-18) e 20 gols pró do Şagadam; fica a da RSSSF, que fecha com os jogos
+- **2017:** a tabela da Wikipédia tem 54 gols pró do Nebitçi e 89 contra do Turan Daşoguz; fica a da RSSSF, que fecha com os jogos
+- **2026:** a tabela da Wikipédia é de antes da última rodada (26 e 27 jogos por clube); fica a da RSSSF, que fecha com os jogos
+
+### Jogos do ogol com placar, mando ou data corrigidos, ou com divergência (com a prova) (`JOGO_CORRIGE`, 5)
+
+- **2012 · 2012-04-10 · FK Aşgabat · Ahal:** [mandante = Ahal, visitante = FK Aşgabat, gm = 4, gv = 3] mando da RSSSF (Ahal 4-3 FK Aşgabat, 1ª rodada): o ogol dá FK Aşgabat 3-4 Ahal, e com ele o FK Aşgabat teria 3 dos 4 jogos do par em casa; com o da RSSSF, 2 em cada mando
+- **2012 · 2012-10-03 · Altyn Asyr · Ahal:** [mandante = Ahal, visitante = Altyn Asyr, gm = 2, gv = 2] mando da RSSSF (Ahal 2-2 Altyn Asyr, 31ª rodada): o ogol dá Altyn Asyr 2-2 Ahal, e com ele o Altyn Asyr teria 3 dos 4 jogos do par em casa; com o da RSSSF, 2 em cada mando
+- **2015 · 2015-06-23 · Ahal · Altyn Asyr:** [gm = 0, gv = 2] placar da RSSSF: com os três placares dela juntos (Ahal 0-2 Altyn Asyr em 24/6, Ahal 3-5 FK Aşgabat em 26/9 e Altyn Asyr 2-1 FK Aşgabat em 25/11) a tabela da RSSSF fecha nos três clubes (Ahal 68-55); com os do ogol (0-1, 2-5 e 3-1), o Ahal fica com 67-54
+- **2015 · 2015-09-25 · Ahal · FK Aşgabat:** [gm = 3, gv = 5] placar da RSSSF: com os três placares dela juntos (Ahal 0-2 Altyn Asyr em 24/6, Ahal 3-5 FK Aşgabat em 26/9 e Altyn Asyr 2-1 FK Aşgabat em 25/11) a tabela da RSSSF fecha nos três clubes (Ahal 68-55); com os do ogol (0-1, 2-5 e 3-1), o Ahal fica com 67-54
+- **2015 · 2015-11-24 · Altyn Asyr · FK Aşgabat:** [gm = 2, gv = 1] placar da RSSSF: com os três placares dela juntos (Ahal 0-2 Altyn Asyr em 24/6, Ahal 3-5 FK Aşgabat em 26/9 e Altyn Asyr 2-1 FK Aşgabat em 25/11) a tabela da RSSSF fecha nos três clubes (Ahal 68-55); com os do ogol (0-1, 2-5 e 3-1), o Ahal fica com 67-54
+
+### Identidade dos clubes
+
+Regras em `coleta/tkm-1/clubes_tkm.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+
+```
+Identidade dos clubes da liga do Turcomenistão (Ýokary Liga): cada grafia de cada fonte (RSSSF, ogol, Wikipédia, lista
+de campeões) aponta para um clube.
+
+Nome de exibição: o nome do clube na grafia turcomena, com os diacríticos da Wikipédia e da RSSSF de 2006 em diante
+(Köpetdag, Nebitçi, Şagadam, Aşgabat, Daşoguz) e sem o "FK"/"FC" (menos no FK Aşgabat, em que o nome é o da cidade), com
+a cidade quando o nome sozinho é genérico ou já existe em outro país (Turan Daşoguz: há o Turan Tovuz do Azerbaijão;
+Energetik Mary: há os Energetik de Mingəçevir e de Əli-Bayramlı), no padrão dos vizinhos ex-soviéticos (aze-1, uzb-1:
+"Energetik Mingəçevir", "Neftchi Fergana"). As grafias mudam de fonte para fonte: a RSSSF usa a transliteração russa
+até 2005 (Kopet-Dag Ashkhabad, Nebitchi Nebit-Dag, Shagadam Krasnovodsk, Jeykhun Charjou) e a turcomena depois (Köpetdag,
+Nebitçi, Şagadam, com a cidade entre parênteses: "Nebitçi (Balkanabat)"); o ogol escreve sem diacríticos ("FK Sagadam",
+"Nebitci FT", "Kopetdag FC"). A chave tira os diacríticos, a cidade entre parênteses e o "FK"/"FC"/"FT".
+
+Identidade (regra D-29 a: troca de nome na mesma cidade é o mesmo clube; a compra ou a transferência da vaga e a
+refundação geram outro clube; a fusão só continua um clube quando o novo fica com a história dele). Do agente, pelos
+artigos dos clubes na Wikipédia em inglês (data/coleta/tkm-1/wikipedia/clubes/, consulta de 23/12/2026), pelas notas das
+páginas da RSSSF ("Name changes before or during season", "renamed", "reverted to their former name"), pelo código do
+clube no ogol e pelas tabelas dos artigos das temporadas (o artigo ligado a cada linha, casado com a tabela da RSSSF
+pelos números):
+- troca de nome, o mesmo clube:
+  - Nebitçi = Nebitchi Nebit-Dag = Nebitçi Balkanabat (a cidade de Nebit-Dag passou a se chamar Balkanabat em 2000) =
+    FC Balkan (de maio de 2010 a setembro de 2018: "In May 2010 the club changed its name to Balkan Balkanabat ... From
+    September 2018 it again received the name Nebitchi") = Nebitçi de novo; o ogol tem o mesmo código (31452) para os
+    dois nomes, e a lista de campeões da RSSSF conta um título só ("Balkan Balkanabat (includes Nebitçi Balkanabat)");
+  - Köpetdag = Kopetdag Ashabad = Kopet-Dag Ashkhabad (o clube de 1947 das divisões soviéticas; desistiu em 2008 e voltou
+    em 2016, "Köpetdag (Aşgabat) [P]");
+  - Ahal = Akhal Akdashayak (1992; "disbanded" em 1993) = Akhal Ak-Dashayak (de volta em 1998/99) = Ahal Annau (2004 e
+    2005) = Ahal (Ahalskaya oblast, Änew): o artigo "FC Ahal" conta a mesma história ("played in the top division of
+    Turkmenistan in 1992, winning bronze ... the following year the team was disbanded. The returning season was 1998–99");
+  - Merw = Merv Mary = FK Merv = FK Merw (o artigo "Merw Mary": "1990-until now – Merw Mary");
+  - Turan Daşoguz = Zarya-MALS Dashkovuz (1992) = Dashkovuz Tashauz (1993) = Turan Tashauz/Dashhowuz (1994 a 2009) = FK
+    Daşoguz (2010 a 2015: "Turan (Daşoguz) were renamed FK Daşoguz during the season") = Turan (2016 e 2017: "FK Daşoguz
+    reverted to their former name Turan"); as notas da RSSSF de 1993, 1994, 2010 e 2016 e o artigo "FC Daşoguz";
+  - Lebap = Lebap Chardzhou = Exkavatorshchik-Lebap (1996) = Jeykhun Charjou/Türkmenabat (de 1997/98 a 2001: "Lebap
+    Charjou changed name to Jeykhun Charjou during the winter break") = Garagum Türkmenabat (2002 a 2004: "Jeykhun renamed
+    Garagum"; desistiu em 2004) = Lebap (2008) = Bagtyýarlyk (de julho de 2008 a 2009) = Lebap (2010 a 2012:
+    "Bagtyýarlyk reverted to their former name Lebap") = Bagtyýarlyk-Lebap (2013 e 2014); o artigo "FC Lebap" conta a
+    linha inteira ("has taken part in the championship of Turkmenistan since 1992 ... From 1996 the club added
+    Eskavatorshik to their name ... Jeyhun ... Since 2002, the club has been called Garagum ... did not participate in the
+    championship of Turkmenistan until 2008 ... Bagtyyarlyk-Lebap"); ≠ Jeýhun Seýdi (1992, o clube de Seýdi);
+  - Şagadam = Khazar Krasnovodsk/Turkmenbashi (1992 e 1993) = Shagadam Turkmenbashi (de 1994 em diante): o artigo
+    "Şagadam FK" põe o Hazar na história do clube ("In 1992, until June, they were playing under the name Neftyanik and
+    then – Hazar. In August 1993 the club was renamed Şagadam"), e as tabelas de 1992 e 1993 da Wikipédia ligam o "Hazar"
+    ao Şagadam; a confirmar: a RSSSF de 1993 tem ao mesmo tempo o Khazar Turkmenbashi na 1ª divisão e o "Shagadam
+    Turkmenbashi" na 2ª ("Shagadam Krasnovodsk to Shagadam Turkmenbashi"), e diz que em 1994 o Khazar "desapareceu" e o
+    Shagadam subiu no lugar dele; como o clube conta o Hazar como a sua história, fica um clube só (D-29 a: o novo fica com
+    a história do antigo);
+  - Büzmeýin = Sport Byuzmeyin (1992) = Byuzmeyin (1993: "Sport Byuzmeyin to Byuzmeyin") = Bezmeyin/Bezmein (de 1995 a
+    1997/98);
+  - Nisa = Nissa Ashabad (1994, "apparently newly formed"; o artigo: "founded 1994") = Nisa-Çandybil (2006);
+  - HTTU = ITTU Aşgabat (2004; "ITTU stands for International Turkish-Turkmen University") = HTTU Aşgabat ("Halkara
+    Türkmen Türk Uniwersitedi") = Ýedigen (2016: "HTTU (Aşgabat) were renamed Ýedigen"; o artigo "FC HTTU", fundado em
+    2003); fica o nome HTTU, o dos quatro títulos na lista de campeões da RSSSF e da Wikipédia;
+  - Asudalyk = Galkan Ashgabat (2000 a 2002: "Galkan renamed Asudalyk; they represent the police");
+  - Pagtaçy Çärjew = Khlopkovik/Hlopkovik Chardzhou (1994) = Pakhtachi Charjou (1996, "Pagatchi" na lista da 1ª rodada):
+    "hlopkovik" (russo) e "pagtaçy" (turcomeno) são a mesma palavra ("cotonicultor"), na mesma cidade; a confirmar;
+  - Babadaýhan = Gaiya Babadayhan (1993, na 2ª divisão; 1994: "Gaiya Babadayhan to Babadayhan");
+  - Energetik Mary = Energetik (Mary) da RSSSF (2015 a 2024; o artigo "FC Energetik Mary": fundado em 2010 como Kuwwat,
+    Mary GES em 2014, Energetik em 2015; as tabelas da Wikipédia de 2015 a 2018 ligam ao redirecionamento "FC Energetik
+    Türkmenbaşy", que é o mesmo artigo: o clube fica na vila de Türkmenbaşy, na província de Mary).
+- separados:
+  - Dagdan ≠ Köpetdag ("Dagdan is in fact Kopet-Dag's B-team", 1997/98; jogou a 1ª divisão de 1997/98 a 2000) ≠
+    Köpetdag-2 (o outro time do Köpetdag na fase preliminar de 1997/98, que tinha também o Dagdan);
+  - Arlan Nebit-Dag (1992; "Arlan Nebit-Dag to Shazada Nebit-Dag to Balkan Nebit-Dag" em 1993, e "desapareceu" em 1994)
+    ≠ Nebitçi/FC Balkan; o "Balkan" da fase preliminar de 1997/98 é outro clube sem ligação conhecida com os dois (Balkan
+    (1997/98), a confirmar);
+  - Altyn Asyr (fundado em 2008), FK Aşgabat (2006), Talyp Sporty (2007), Gara Altyn (2008; em 2011 "was called Balkan in
+    the first round"), Hazyna (2015, extinto em 2016) e Arkadag (fundado em 2023: "Arkadag are a newly founded club from
+    the new city of Arkadag") são clubes novos, sem ligação com os antigos;
+  - Jeýhun Seýdi (1992) ≠ Lebap; Ýalkym Gazojak (fase preliminar de 1997/98) ≠ Gazçy Gazojak (2003 a 2005), sem fonte que
+    ligue os dois.
+```
+
+## 8. O que não deu para coletar
+
+- **Fora do pacote:** o campeonato da RSS Turcomena (1937/38 a 1991: uma liga regional, sem os clubes que jogavam as divisões soviéticas), a copa, a supercopa, a copa da federação e a Birinji Liga (2ª divisão).
+- **Edições sem jogos:** 3 (1995, 2000, 2001).
+- **Edições sem jogos** (3): 1995, 2000, 2001.
+- **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- Estatísticas de jogo (chutes, faltas, escanteios): não coletadas.
+
+## 9. Pendências e próximos passos
+
+- Faltam jogos em 1995, 2000 e 2001 (só há a tabela final), em 1996 (4 de 127), 1997/98 (80, sem a tabela final), 1998/99 (52 de 144) e em 2002, 2004, 2006 e 2008 (143/144, 121/180, 80/112, 85/110). O ogol não tem jogos antes de 2012; resolveriam as fontes russas (footballfacts.ru, KLISF, ru.wikipedia, 'Чемпионат Туркменистана по футболу') ou a imprensa turcomena da época.
+- Identidade a confirmar: Şagadam = Khazar Krasnovodsk/Türkmenbaşy (a RSSSF de 1993 tem os dois, em divisões diferentes; o artigo do Şagadam conta o Hazar na história do clube); Pagtaçy Çärjew = Hlopkovik Chardzhou (1994); o 'Balkan' da fase preliminar de 1997/98 ficou como um clube à parte. Resolveriam os artigos da ru.wikipedia ou o site da federação (ff.gov.tm).
+- 1992: a tabela de confrontos dá 3 gols a menos ao Nebitçi do que a tabela final (três casas com 1 gol a menos, sem saber quais); 2003: um dos três Asudalyk x Şagadam com o Asudalyk em casa deve ter o mando trocado. Resolveria um jornal da época ou o KLISF.
+- Sem cartões em nenhuma temporada e sem autores de 2008 a 2024 (a RSSSF não os dá; o ogol só tem os placares). As fichas de jogo do ogol ou do site da federação resolveriam.
+- 1997/98: a tabela final de 28 rodadas não existe (RSSSF: 'Final table unavailable'; a da Wikipédia não fecha); ficou a de 20 rodadas.
+
+## 10. Arquivos e comandos
+
+Código em `coleta/tkm-1/`:
+
+| Arquivo | O que faz |
+|---|---|
+| `baixar_ogol.py` | Baixa o calendário de cada edição da liga do Turcomenistão no ogol ("liga-turcomenistao", id 1962) para |
+| `baixar_rsssf.py` | Baixa as páginas da RSSSF da liga do Turcomenistão para data/coleta/tkm-1/rsssf/: a lista de campeões |
+| `baixar_wikipedia.py` | Baixa da Wikipédia em inglês, para data/coleta/tkm-1/wikipedia/: |
+| `campeoes.py` | Campeão de cada temporada da liga do Turcomenistão pela lista da RSSSF (data/coleta/tkm-1/rsssf/turkmchamp.html, de |
+| `clubes_tkm.py` | Identidade dos clubes da liga do Turcomenistão (Ýokary Liga): cada grafia de cada fonte (RSSSF, ogol, Wikipédia, lista |
+| `explicacoes.py` | Correções e casos especiais da liga do Turcomenistão, com a prova de cada um. |
+| `fontes.py` | Jogos e tabelas de cada fonte da liga do Turcomenistão, já com o nome de exibição dos clubes (clubes_tkm.py). A |
+| `importar.py` | Monta o pacote do Campeonato Turcomeno (tkm-1, Ýokary Liga) em data/coleta/tkm-1/pacote/. Cópia adaptada do |
+| `ler_rsssf.py` | Lê as páginas da RSSSF da liga do Turcomenistão (data/coleta/tkm-1/rsssf/, pasta tablest/ da RSSSF; a temporada de |
+| `parte2.py` | Temporadas da liga do Turcomenistão em fases, pela página da RSSSF (o mesmo mecanismo do coleta/vie-1/parte2.py, com |
+| `relatorio.py` | Escreve o relatório da coleta (docs/coleta/tkm-1.md) a partir do pacote e de data/coleta/tkm-1/conferencia_detalhe.json. |
+| `wiki.py` | Tabela final e matriz de resultados dos artigos de temporada da Wikipédia em inglês |
+
+- Fontes baixadas: `data/coleta/tkm-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-asia/`, do ogol em `data/cache/ogol-tkm-1/`.
+- Pacote: `data/coleta/tkm-1/pacote/`; relatório: `docs/coleta/tkm-1.md`.
+- Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
+
+```
+python coleta/tkm-1/baixar_ogol.py
+python coleta/tkm-1/baixar_rsssf.py
+python coleta/tkm-1/baixar_wikipedia.py
+python coleta/tkm-1/importar.py
+python coleta/tkm-1/conferir.py [-v temporada]   # divergências
+python coleta/comum-asia/testar_carga.py tkm-1 <scratchpad>
+python coleta/comum-asia/documentar.py
+```
+
