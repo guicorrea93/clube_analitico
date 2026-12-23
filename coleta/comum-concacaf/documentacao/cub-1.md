@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3729 (3607 com placar); **gols:** 8676; **gols com autor:** 3460 (40%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 10 edições com artilheiro (11 linhas, com empates).
 - **Classificação final:** 107 edições; **tabelas publicadas guardadas para conferência:** 478 linhas.
-- **No banco:** sim; **último commit do pacote:** 1c8d53b2.
+- **No banco:** sim; **último commit do pacote:** 56be6d25.
 - **Observação da competição:** Campeonato Nacional de Fútbol de Cuba de 1912 a 2025, uma edição por título, como a lista de campeões da RSSSF (107 títulos): clubes até 1977 (quase só o campeão) e seleções das províncias de 1978 em diante. O Campeonato Cubano Profesional (1948 a 1956), liga paralela, fica de fora.
 
 ## 2. Edições, fontes e regras

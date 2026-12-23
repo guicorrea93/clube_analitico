@@ -161,7 +161,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "FC = Masachapa FC; Deportivo Jalapa e ART Jalapa, Deportivo Masachapa e San Francisco Masachapa separados. Club de "
         "Sébaco (2001/02) e Deportivo Sébaco (2014-2018) separados sem fonte que diga se são o mesmo clube.",
         "A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-nca-1/).",
-        "O Apertura 2026 (nica2027.html) entra depois da final.",
+        "O Apertura 2026 (nica2027.html) entrou em 23/12, depois da final de 19/12 (Real Estelí nos pênaltis), nas pendências da revisão.",
     ],
     "dom-1": [
         "29 edições só com o campeão (o Campeonato Nacional de 1970 a 2000/01 e a Liga Mayor de 2001/02, 2002/03 e 2004/05): "
@@ -373,7 +373,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "2001 sem campeão (\"not known\"; a página tem só os 7 participantes); 2002, 2005, 2005/06, 2006/07 e 2015 só com o campeão (2005/06 também com o vice NAGICO, da final sem placar); 2025/26 só com as tabelas; 1975/76 (3 jogos e tabelas só com os pontos), 2018/19 (parte da fase regular, muitos jogos só com o vencedor) e 2022/23 (rodadas 1 a 9) com parte dos jogos. Fonte que resolveria: a SXMFF (Sint Maarten Football Federation, página no Facebook), The Daily Herald e, para 1975/76, o Amigoe di Curaçao no Delpher.",
         "Título a confirmar: 2005 (C&D, com \"(?)\") e 2005/06 (C&D) podem ser o mesmo título contado duas vezes; 2002 (Victory Boys) também tem \"(?)\". Decidir com o Guilherme ou com uma 3ª fonte; as duas edições ficam como na lista.",
         "Identidades: o Flamingo de 1975/76 é de Saint-Martin (país SMN) e ficou como \"Flamingo (Saint-Martin)\", separado de um Flamingo da smn-1; Hot Spurs = \"Veendam/Hot Spurs A\" e Veendam = \"Veendam/Hot Spurs B\" em 2018/19, como a página diz (\"aka\"); o Jah Rebels de 2006/07 (participante) pode ser o campeão de Saint-Martin de 1997/98.",
-        "Fora: as copas (Firgos-beker, SXMFF Cup, League Cup, Super Cup), o torneio de empresas de 2014, o torneio misto de 2001 e os torneios da ilha inteira (Division Excellence 2011/12 e 2012/13, SXM Elite 2022/23). A ESPN não cobre a liga; o ogol (/competicao/campeonato-de-sao-martinho-paises-baixos/2998, 10 edições de 2001/02 a 2022/23) só para os escudos; em 23/12 o ogol devolveu páginas de outras competições no endereço das edições: baixar_ogol.py a rodar de novo.",
+        "Fora: as copas (Firgos-beker, SXMFF Cup, League Cup, Super Cup), o torneio de empresas de 2014, o torneio misto de 2001 e os torneios da ilha inteira (Division Excellence 2011/12 e 2012/13, SXM Elite 2022/23). A ESPN não cobre a liga; o ogol (/competicao/campeonato-de-sao-martinho-paises-baixos/2998, 10 edições de 2001/02 a 2022/23) só para os escudos; o endereço da edição de 2022 (181761) às vezes cai na lista de competições, e o baixar_ogol.py parte da 2020/21 (163993); nomes do ogol em 13 clubes (23/12).",
     ],
     "smn-1": [
         "1970/71 a 1998/99, 2001/02, 2003/04 a 2007/08, 2021/22 e 2023/24 só com o campeão; 1970 só com as tabelas dos grupos (campeão desconhecido); 2000/01 e 2024/25 só com a tabela; 1999/00, 2002/03, 2008/09 a 2012/13, 2014/15 e 2023 com parte dos jogos; 2020/21 sem uma semifinal (Phoenicks x Attackers) e com a final sem placar. Fonte que resolveria: a Ligue de Football de Saint-Martin (saintmartinfootball.com, a fonte da página de 2020/21) ou os jornais locais da época.",

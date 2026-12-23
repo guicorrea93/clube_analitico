@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4857 (4741 com placar); **gols:** 16448; **gols com autor:** 1472 (9%); **cartões:** 0.
 - **Clubes:** 102; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 86 edições; **tabelas publicadas guardadas para conferência:** 594 linhas.
-- **No banco:** sim; **último commit do pacote:** 48550716.
+- **No banco:** sim; **último commit do pacote:** 56be6d25.
 - **Observação da competição:** A liga da federação oficial (S.V.B., filiada à FIFA), de 1923/24 a 2025/26, como a lista de campeões da RSSSF (83 títulos). Ficam fora as tentativas anteriores (1914/15 a 1921), os títulos da R.K.S.C. (1922 e 1923) e as ligas das federações rivais (K.V.B./N.G.V.B. 1924-1955, U.V.V. 1932/33).
 
 ## 2. Edições, fontes e regras

@@ -62,7 +62,7 @@ EDICAO_ATUAL = {
     "guf-1": "/edicao/liga-da-guiana-francesa-2026-27/222067",
     "glp-1": "/edicao/division-d-honneur-2026-27/223631",
     "mtq-1": "/edicao/liga-martinica-2025-26/206445",
-    "sxm-1": "/edicao/campeonato-de-sao-martinho-paises-baixos-2022/181761",
+    "sxm-1": "/edicao/sxmff-league-2020-21/163993",   # a de 2022 (181761) às vezes cai na lista de competições (23/12)
     "smn-1": "/edicao/saint-martin-ligue-2020-21/163996",
     "bon-1": "/edicao/kampionato-2021/165052",
     "usa-1": "/edicao/major-league-soccer-2026/210285",   # USA1-015 (10/12/2026; só a MLS: a NASL e a ASL não estão no ogol)

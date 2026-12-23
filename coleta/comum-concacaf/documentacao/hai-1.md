@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4241 (4182 com placar); **gols:** 7497; **gols com autor:** 992 (13%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 669 linhas.
-- **No banco:** sim; **último commit do pacote:** 48550716.
+- **No banco:** sim; **último commit do pacote:** 56be6d25.
 - **Observação da competição:** Coupe Vincent (1932/33 a 1971, o campeonato nacional entre os campeões regionais) e Championnat National (1987/88 a 2025/26, com os torneios de cada ano como edições à parte), como a lista da RSSSF. Ficam fora o Championnat de Port-au-Prince (liga da capital), o Trophée des Champions e o Super Huit.
 
 ## 2. Edições, fontes e regras

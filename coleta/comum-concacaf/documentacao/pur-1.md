@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1228 (1225 com placar); **gols:** 5413; **gols com autor:** 223 (4%); **cartões:** 0.
 - **Clubes:** 78; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 90 edições; **tabelas publicadas guardadas para conferência:** 238 linhas.
-- **No banco:** sim; **último commit do pacote:** 2fd710ea.
+- **No banco:** sim; **último commit do pacote:** 56be6d25.
 - **Observação da competição:** 1ª divisão de Porto Rico de 1911 ao Apertura 2026, uma edição por título da linha oficial da lista de campeões da RSSSF (88 títulos) e as de 1982 e 1990, que a lista não tem (futbolboricua e Wikipédia en; 90 edições): Torneo Nacional Superior (1911 a 2001/02; até 1997/98 só o campeão), Campeonato Nacional (2005 a 2007), Puerto Rico Soccer League e Liga Nacional (2008 a 2016) e Liga Puerto Rico (2018/19 em diante, com Apertura e Clausura de 2022 em diante). Fica de fora a Liga Mayor dissidente (1997 a 2005).
 
 ## 2. Edições, fontes e regras

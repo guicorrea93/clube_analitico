@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1036 (1014 com placar); **gols:** 3548; **gols com autor:** 472 (13%); **cartões:** 0.
 - **Clubes:** 44; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 22 edições; **tabelas publicadas guardadas para conferência:** 140 linhas.
-- **No banco:** sim; **último commit do pacote:** e3514d61.
+- **No banco:** sim; **último commit do pacote:** 56be6d25.
 - **Observação da competição:** Campeonato nacional de clubes da Guiana de 1977/78 a 2025, uma edição por título, como a lista de campeões da RSSSF (22 títulos): Champions of Champions (1977/78 a 1992), Carib League (1994/95 a 1997), NBIC (1998), National Football League, Super League e Premier League (2000/01 a 2013/14) e Elite League (2015/16 em diante). Os anos sem campeonato não têm edição.
 
 ## 2. Edições, fontes e regras

@@ -1,5 +1,5 @@
 """Edições da 1ª divisão da Nicarágua (nca-1): o Campeonato Nacional, uma edição por título, como na lista de campeões da
-RSSSF (tablesn/nicachamp.html, 94 títulos). Escopo aprovado pelo Guilherme em 15/12/2026 (opção A: a lista inteira):
+RSSSF (tablesn/nicachamp.html, 95 títulos). Escopo aprovado pelo Guilherme em 15/12/2026 (opção A: a lista inteira):
 
 - 1933 a 1984: um campeão por ano; os anos "not played" da lista (1935-38, 1952, 1957, 1962-64, 1978-79) não têm edição.
   Quase só o campeão (a RSSSF não tem tabelas nem jogos; páginas curtas de 1933, 1934, 1948, 1981 e 1982).
@@ -9,8 +9,8 @@ RSSSF (tablesn/nicachamp.html, 94 títulos). Escopo aprovado pelo Guilherme em 1
 - 2003/04 e 2004/05: Apertura e Clausura, um título cada ("2003 Apertura", "2004 Clausura", "2004 Apertura", "2005 Clausura").
 - 2005/06 a 2016/17: um título por temporada (Apertura e Clausura são fases da edição; o título é da final entre os dois
   campeões, ou de quem ganhou os dois).
-- 2017/18 em diante: Apertura e Clausura, um título cada ("2017 Apertura", "2018 Clausura"), até o Clausura 2026. O Apertura
-  2026 (nica2027.html) fica para depois da final.
+- 2017/18 em diante: Apertura e Clausura, um título cada ("2017 Apertura", "2018 Clausura"), até o Apertura 2026
+  (nica2027.html, depois da final de 19/12/2026; ordem do Guilherme de 23/12, nas pendências da revisão).
 """
 from __future__ import annotations
 
@@ -209,6 +209,9 @@ for _a in range(2017, 2026):
     for _ano, _tor, _ini, _f in ((_a, "Apertura", _ap, _cl), (_a + 1, "Clausura", _cl, _fm)):
         _t = f"{_ano} {_tor}"
         EDICOES.append(_da_pagina(_t, _ano, _ano, _pg, _ini, _f, _nome(f"{_tor} {_ano}")))
+# 2026/27: só o Apertura (o Clausura 2027 ainda não foi jogado; a página já tem o título dele, sem nada)
+_ap, _cl, _fm = _dois("nica2027", 14)
+EDICOES.append(_da_pagina("2026 Apertura", 2026, 2026, "nica2027", _ap, _cl, _nome("Apertura 2026")))
 
 # 1997/98 e 2011/12: a página não tem todos os jogos da fase de liga (1997/98: só os adiados e alguns resultados; 2011/12: só
 # as tabelas e as finais); entram os jogos que ela tem, e a classificação é a tabela publicada (`incompleta`)

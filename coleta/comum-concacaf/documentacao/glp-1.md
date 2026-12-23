@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4012 (3999 com placar); **gols:** 9226; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 58; **artilheiros:** 3 edições com artilheiro (18 linhas, com empates).
 - **Classificação final:** 87 edições; **tabelas publicadas guardadas para conferência:** 392 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fb33efef.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
 - **Observação da competição:** Campeonato de Guadalupe (Ligue Guadeloupéenne de Football) de 1937 a 2025/26: a Division d'Honneur e, de 2017/18 em diante, a Régional 1, uma edição por título da lista de campeões da RSSSF (86 títulos; 1945/46 e 1958/59 com o campeão desconhecido; 1938 não foi disputado). Até 1943 as ligas de Grande-Terre e de Basse-Terre e uma final; 1944/45 e 1945/46 em dois grupos e uma final; depois, liga única, com grupos e playoff de 2020/21 a 2022/23. Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota. 1996/97 foi a liga conjunta das Antilhas, com a Martinica: o campeão de Guadalupe é o Etoile, o clube de Guadalupe mais bem colocado (3º). Até 1998/99 quase só o campeão; de 1999/00 em diante os jogos das páginas da RSSSF (2019/20, 2020/21, 2024/25 e 2025/26 só com a tabela). A Ligue des Antilles, as copas e as divisões de baixo ficam de fora.
 
 ## 2. Edições, fontes e regras

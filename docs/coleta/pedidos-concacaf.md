@@ -2061,7 +2061,8 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    - `paises.csv` também traz **Saint-Martin (`SMN`)**, o país do Flamingo de 1975/76; o código e o nome devem ser os
      mesmos da `smn-1`;
    - escudos pelo ogol: o endereço da edição (`/edicao/campeonato-de-sao-martinho-paises-baixos-2022/181761`) devolveu uma
-     página genérica em 23/12 (ogol lento); o agente principal tenta de novo, e os nomes do ogol entram no `clubes.csv` num commit seguinte;
+     página genérica em 23/12 (ogol lento); o agente principal tenta de novo, e os nomes do ogol entram no `clubes.csv` num commit seguinte
+     (feito no mesmo dia, a partir da edição 2020/21, `/edicao/sxmff-league-2020-21/163993`: 13 clubes com o nome do ogol);
    - a edição 2001 não tem classificação (campeão desconhecido): o painel deve mostrar "campeão desconhecido", não um buraco;
    - liga de dado mínimo até 2015 (quase só o campeão).
 5. **Decisões** (23/12, opção A do escopo, escolhida pelo Guilherme):
@@ -2410,3 +2411,27 @@ Para o agente de revisão (reconferir) e para o agente 1 (banco e painel). Ordem
 - `eh_mata()` dos conferir.py copiados toma "Finale"/"Finalización" por "Final" (consertado só na guy-1).
 
 Ao terminar a reconferência, o revisor fecha os ids no `docs/revisao/achados.csv`.
+
+## Pendências da revisão: Apertura 2026 e ogol de São Martinho — 23/12/2026
+
+Para o agente 1 (banco e painel) e o revisor. Continuação das pendências da revisão (ordem do Guilherme de 23/12: só as
+pendências, sem a fase 2); a parte anterior está no GitHub em 56be6d25.
+
+1. **O que foi feito:** o Apertura 2026 da Nicarágua (`nca-1`) entrou como a 95ª edição (`2026 Apertura`), com a página
+   `nica2027.html` da RSSSF (atualizada em 21/12) e a lista de campeões nova (`nicachamp.html`, 95 títulos, atualizada em
+   20/12). Escolha do Guilherme (23/12): a Nicarágua agora e as outras ligas quando as páginas saírem.
+2. **Dados:** 98 jogos (18 rodadas com 10 clubes, repescagem, semifinais e final), classificação de 10 clubes, campeão Real
+   Estelí (1-2 e 2-1 na final com o Managua FC, 4-3 nos pênaltis, 19/12), vice Managua FC. Diriangén x San Marcos da 1ª
+   rodada: W.O. 3-0 (`awd`; "originally 1-1").
+3. **Identidade:** o San Marcos que subiu é o San Marcos FC de 1995-2013 (La Prensa, 16/06/2026: "regresó a la Liga
+   Primera"); nenhum clube novo.
+4. **Conferências:** `importar.py` com 0 divergência, `conferir.py` e `testar_carga.py` OK (95 edições, 4.776 jogos, 0 clubes
+   novos); as 7 linhas de tabela não lidas são as antigas (2006, 2007 e 2013).
+5. **Ogol de São Martinho (`sxm-1`):** o `baixar_ogol.py` parte agora da edição 2020/21 (`/edicao/sxmff-league-2020-21/163993`),
+   porque a de 2022 cai às vezes na lista de competições; 13 clubes ganharam o nome do ogol no `clubes.csv` (escudos).
+6. **Esperam página da RSSSF (404 em 23/12):** o Apertura 2026 de `mex-1` (mex2027), `hon-1` (hond2027), `gua-1` (guat2027),
+   `slv-1` (elsal2027), `crc-1` (tablesc/cos2027) e `pan-1` (panama2027) e a MLS 2026 (usa2026). A `can-1` 2026 já entrou
+   pelo ogol.
+7. **Para o agente 1:** recarregar a `nca-1` e a `sxm-1` (junto com a recarga das 41 do recado anterior) e religar os escudos
+   da `sxm-1` pelos nomes do ogol.
+8. **Para o revisor:** conferir a edição `2026 Apertura` da `nca-1` (campeão, vice, W.O. e a ordem da fase final).

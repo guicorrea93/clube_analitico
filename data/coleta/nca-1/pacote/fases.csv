@@ -203,3 +203,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2026 Clausura,2,Repescagem,mata_mata,,jogo_unico,
 2026 Clausura,3,Semifinal,mata_mata,,ida_volta,
 2026 Clausura,4,Final,mata_mata,,ida_volta,
+2026 Apertura,1,Primeira fase,liga,,pontos_corridos,
+2026 Apertura,2,Repescagem,mata_mata,,jogo_unico,
+2026 Apertura,3,Semifinal,mata_mata,,ida_volta,
+2026 Apertura,4,Final,mata_mata,,ida_volta,

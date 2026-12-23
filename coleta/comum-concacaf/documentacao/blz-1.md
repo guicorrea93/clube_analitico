@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2908 (2860 com placar); **gols:** 8729; **gols com autor:** 2098 (24%); **cartões:** 0.
 - **Clubes:** 63; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 409 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 52c66471.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
 - **Observação da competição:** Liga nacional de Belize de 1991 (Semi-Pro League; depois BPFL, Premier Football League e Premier League of Belize) ao Apertura 2026, uma edição por título da lista de campeões da RSSSF (53 títulos, com o vice), e 2011 e 2020 Clausura, abandonados sem campeão. De 2009 em diante dois torneios por temporada (Apertura e Clausura). Até 1997/98 quase só o campeão; de 1998/99 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras

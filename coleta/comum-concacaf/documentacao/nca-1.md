@@ -4,12 +4,12 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 ## 1. O que temos
 
-- **Edições:** 94, de 1933 a 2026 Clausura; 46 sem jogos.
-- **Jogos:** 4678 (4664 com placar); **gols:** 13676; **gols com autor:** 3389 (25%); **cartões:** 0.
+- **Edições:** 95, de 1933 a 2026 Apertura; 46 sem jogos.
+- **Jogos:** 4776 (4762 com placar); **gols:** 13970; **gols com autor:** 3389 (24%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
-- **Classificação final:** 94 edições; **tabelas publicadas guardadas para conferência:** 542 linhas.
-- **No banco:** sim; **último commit do pacote:** e3514d61.
-- **Observação da competição:** Campeonato Nacional da Nicarágua de 1933 ao Clausura 2026, uma edição por título, como a lista de campeões da RSSSF (94 títulos): um campeão por ano até 2002/03 (de 1933 a 1984 só o campeão; anos sem campeonato sem edição), Apertura e Clausura em 2003/04 e 2004/05, um título por temporada de 2005/06 a 2016/17 (final entre os campeões do Apertura e do Clausura) e Apertura e Clausura de 2017/18 em diante.
+- **Classificação final:** 95 edições; **tabelas publicadas guardadas para conferência:** 552 linhas.
+- **No banco:** sim; **último commit do pacote:** 56be6d25.
+- **Observação da competição:** Campeonato Nacional da Nicarágua de 1933 ao Apertura 2026, uma edição por título, como a lista de campeões da RSSSF (95 títulos): um campeão por ano até 2002/03 (de 1933 a 1984 só o campeão; anos sem campeonato sem edição), Apertura e Clausura em 2003/04 e 2004/05, um título por temporada de 2005/06 a 2016/17 (final entre os campeões do Apertura e do Clausura) e Apertura e Clausura de 2017/18 em diante.
 
 ## 2. Edições, fontes e regras
 
@@ -17,7 +17,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 ```
 Edições da 1ª divisão da Nicarágua (nca-1): o Campeonato Nacional, uma edição por título, como na lista de campeões da
-RSSSF (tablesn/nicachamp.html, 94 títulos). Escopo aprovado pelo Guilherme em 15/12/2026 (opção A: a lista inteira):
+RSSSF (tablesn/nicachamp.html, 95 títulos). Escopo aprovado pelo Guilherme em 15/12/2026 (opção A: a lista inteira):
 
 - 1933 a 1984: um campeão por ano; os anos "not played" da lista (1935-38, 1952, 1957, 1962-64, 1978-79) não têm edição.
   Quase só o campeão (a RSSSF não tem tabelas nem jogos; páginas curtas de 1933, 1934, 1948, 1981 e 1982).
@@ -27,11 +27,11 @@ RSSSF (tablesn/nicachamp.html, 94 títulos). Escopo aprovado pelo Guilherme em 1
 - 2003/04 e 2004/05: Apertura e Clausura, um título cada ("2003 Apertura", "2004 Clausura", "2004 Apertura", "2005 Clausura").
 - 2005/06 a 2016/17: um título por temporada (Apertura e Clausura são fases da edição; o título é da final entre os dois
   campeões, ou de quem ganhou os dois).
-- 2017/18 em diante: Apertura e Clausura, um título cada ("2017 Apertura", "2018 Clausura"), até o Clausura 2026. O Apertura
-  2026 (nica2027.html) fica para depois da final.
+- 2017/18 em diante: Apertura e Clausura, um título cada ("2017 Apertura", "2018 Clausura"), até o Apertura 2026
+  (nica2027.html, depois da final de 19/12/2026; ordem do Guilherme de 23/12, nas pendências da revisão).
 ```
 
-**Edições:** 94, uma por título, como a lista de campeões da RSSSF (`nicachamp.html`, 94 títulos). Escopo aprovado pelo Guilherme em 15/12/2026 (opção A: a lista inteira). Um campeão por ano de 1933 a 2002/03 (os anos "not played" da lista, 1935-38, 1952, 1957, 1962-64 e 1978-79, não têm edição); Apertura e Clausura em 2003/04 e 2004/05; um título por temporada de 2005/06 a 2016/17 (o Apertura e o Clausura são fases da edição; decide a final entre os dois campeões, ou ganha quem venceu os dois); Apertura e Clausura de 2017/18 ao Clausura 2026. O Apertura 2026 (`nica2027.html`) fica para depois da final.
+**Edições:** 95, uma por título, como a lista de campeões da RSSSF (`nicachamp.html`, 95 títulos). Escopo aprovado pelo Guilherme em 15/12/2026 (opção A: a lista inteira). Um campeão por ano de 1933 a 2002/03 (os anos "not played" da lista, 1935-38, 1952, 1957, 1962-64 e 1978-79, não têm edição); Apertura e Clausura em 2003/04 e 2004/05; um título por temporada de 2005/06 a 2016/17 (o Apertura e o Clausura são fases da edição; decide a final entre os dois campeões, ou ganha quem venceu os dois); Apertura e Clausura de 2017/18 ao Apertura 2026 (`nica2027.html`, depois da final de 19/12/2026; ordem do Guilherme de 23/12).
 
 **Clubes:** nomes e identidades no começo de `coleta/nca-1/clubes_nca.py` (MINT = Walter Ferretti; Municipal Jalapa = ART Jalapa; Export Sébaco = Club Sport Sébaco; San Francisco FC = Masachapa FC = San Francisco Masachapa; Indígenas de Matagalpa = Matagalpa FC; Deportivo Jalapa e ART Jalapa, Deportivo Masachapa e San Francisco Masachapa separados). Homônimos de clubes de outros países levam a cidade ou o país: América de Managua, Juventus de Managua, Ferrocarril de Managua, Club Atlético de Managua, La Salle (Nicarágua), León (Nicarágua), UCA (Nicarágua).
 
@@ -39,7 +39,7 @@ RSSSF (tablesn/nicachamp.html, 94 títulos). Escopo aprovado pelo Guilherme em 1
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 37.
+- **Edições em que todas as tabelas fecham com os jogos:** 38.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (57): 1933, 1934, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1953, 1954, 1955, 1956, 1958, 1959, 1960, 1961, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 2011/12.
 - **Edições com menos jogos que o esperado:** nenhuma.
@@ -60,7 +60,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 11 | 332 | 83% | 0% | 85% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 12 | 1510 | 93% | 0% | 93% | 0% | 0% | 0% | 31% | 0.0 |
 | 2010s | 12 | 1556 | 100% | 0% | 94% | 0% | 0% | 0% | 45% | 0.0 |
-| 2020s | 13 | 1274 | 100% | 0% | 92% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 14 | 1372 | 100% | 0% | 92% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -83,12 +83,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004 Clausura: 8 clubes
 - 2004 Apertura a 2008/09: 10 clubes
 - 2009/10 a 2012/13: 8 clubes
-- 2013/14 a 2026 Clausura: 10 clubes
+- 2013/14 a 2026 Apertura: 10 clubes
 
 **Pontos por vitória:**
 
 - 1933 a 1994/95: 2
-- 1995/96 a 2026 Clausura: 3
+- 1995/96 a 2026 Apertura: 3
 
 **Nome oficial:**
 
@@ -116,6 +116,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025 Clausura: Campeonato Nacional de Fútbol de Nicaragua Clausura <ano>
 - 2025 Apertura: Campeonato Nacional de Fútbol de Nicaragua Apertura <ano>
 - 2026 Clausura: Campeonato Nacional de Fútbol de Nicaragua Clausura <ano>
+- 2026 Apertura: Campeonato Nacional de Fútbol de Nicaragua Apertura <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
@@ -133,7 +134,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2005/06 a 2010/11: pontos corridos + mata-mata + pontos corridos + mata-mata
 - 2011/12: jogos incompletos; mata-mata
 - 2012/13 a 2015/16: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 2016/17 a 2026 Clausura: pontos corridos + mata-mata
+- 2016/17 a 2026 Apertura: pontos corridos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -183,11 +184,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025 Clausura: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2025 Apertura: Primeira fase (liga); Repescagem (mata_mata, jogo_unico); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2026 Clausura: Primeira fase (liga); Repescagem (mata_mata, jogo_unico); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2026 Apertura: Primeira fase (liga); Repescagem (mata_mata, jogo_unico); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
 - lista de campeões da RSSSF: 54 edições
-- RSSSF: 39 edições
+- RSSSF: 40 edições
 - calculada: 1 edições
 
 **Observações das edições:**
@@ -254,7 +256,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Títulos:**
 
 - Diriangén: 34
-- Real Estelí: 22
+- Real Estelí: 23
 - Santa Cecilia: 5
 - UCA (Nicarágua): 4
 - Walter Ferretti: 4
@@ -372,6 +374,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Clausura | Managua FC | Real Estelí |
 | 2025 Apertura | Diriangén | Managua FC |
 | 2026 Clausura | Real Estelí | Diriangén |
+| 2026 Apertura | Real Estelí | Managua FC |
 
 **Rebaixados marcados na classificação:** 32 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: Chinandega FC (4), Barrio Cuba (2), San Marcos FC (2), Xilotepelt (2), Real Madriz (2).
 
@@ -476,7 +479,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 1989: a final da página é a de 1990 repetida; vale o campeão da lista (Diriangén) e a linha sai.
 - Identidades pela lista de fundações da RSSSF (nicafound.html): Indígenas de Matagalpa = Matagalpa FC; San Francisco FC = Masachapa FC; Deportivo Jalapa e ART Jalapa, Deportivo Masachapa e San Francisco Masachapa separados. Club de Sébaco (2001/02) e Deportivo Sébaco (2014-2018) separados sem fonte que diga se são o mesmo clube.
 - A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-nca-1/).
-- O Apertura 2026 (nica2027.html) entra depois da final.
+- O Apertura 2026 (nica2027.html) entrou em 23/12, depois da final de 19/12 (Real Estelí nos pênaltis), nas pendências da revisão.
 
 ## 10. Arquivos e comandos
 

@@ -213,8 +213,8 @@ def gravar(eds: list[dict]) -> None:
         "slug": SLUG, "nome": "Campeonato Nicaraguense", "nome_curto": "Nicaraguense", "tipo": "liga", "nivel": 1,
         "pais": "NCA", "pais_nome": "Nicarágua", "regiao": None, "confederacao": "CONCACAF", "rotulo_painel": "Nicaraguense",
         "menu_painel": "Nicarágua · 1ª divisão", "do_painel": "do Campeonato Nicaraguense", "o_painel": "o Campeonato Nicaraguense",
-        "observacao": "Campeonato Nacional da Nicarágua de 1933 ao Clausura 2026, uma edição por título, como a lista de campeões "
-                      "da RSSSF (94 títulos): um campeão por ano até 2002/03 (de 1933 a 1984 só o campeão; anos sem campeonato "
+        "observacao": "Campeonato Nacional da Nicarágua de 1933 ao Apertura 2026, uma edição por título, como a lista de campeões "
+                      "da RSSSF (95 títulos): um campeão por ano até 2002/03 (de 1933 a 1984 só o campeão; anos sem campeonato "
                       "sem edição), Apertura e Clausura em 2003/04 e 2004/05, um título por temporada de 2005/06 a 2016/17 "
                       "(final entre os campeões do Apertura e do Clausura) e Apertura e Clausura de 2017/18 em diante."},
         ensure_ascii=False, indent=1), encoding="utf-8")
@@ -521,12 +521,12 @@ def relatorio(eds: list[dict]) -> None:
     n_inc = sum(1 for d in eds if d["e"].incompleta)
     linhas = ["# Campeonato Nicaraguense (Campeonato Nacional / Liga Primera) — coleta de dados", "",
               "Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacote/`.", "",
-              f"**Edições:** {n_ed}, uma por título, como a lista de campeões da RSSSF (`nicachamp.html`, 94 títulos). Escopo "
+              f"**Edições:** {n_ed}, uma por título, como a lista de campeões da RSSSF (`nicachamp.html`, 95 títulos). Escopo "
               "aprovado pelo Guilherme em 15/12/2026 (opção A: a lista inteira). Um campeão por ano de 1933 a 2002/03 (os anos "
               "\"not played\" da lista, 1935-38, 1952, 1957, 1962-64 e 1978-79, não têm edição); Apertura e Clausura em 2003/04 "
               "e 2004/05; um título por temporada de 2005/06 a 2016/17 (o Apertura e o Clausura são fases da edição; decide a "
-              "final entre os dois campeões, ou ganha quem venceu os dois); Apertura e Clausura de 2017/18 ao Clausura 2026. O "
-              "Apertura 2026 (`nica2027.html`) fica para depois da final.", "",
+              "final entre os dois campeões, ou ganha quem venceu os dois); Apertura e Clausura de 2017/18 ao Apertura 2026 "
+              "(`nica2027.html`, depois da final de 19/12/2026; ordem do Guilherme de 23/12).", "",
               f"**Edições sem jogos ({n_sem}) e com parte dos jogos ({n_inc}):** de 1933 a 1984 só o campeão; de 1985 a 1996/97 o "
               "campeão, o vice e as finais ou semifinais que as páginas trazem; 1997/98 e 2011/12, as tabelas e a fase final "
               "(a página não tem todos os jogos da fase de liga).", "",

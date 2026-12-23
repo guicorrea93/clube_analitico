@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 839 (821 com placar); **gols:** 3030; **gols com autor:** 229 (8%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 18 edições; **tabelas publicadas guardadas para conferência:** 201 linhas.
-- **No banco:** sim; **último commit do pacote:** b4f244c8.
+- **No banco:** sim; **último commit do pacote:** 56be6d25.
 - **Observação da competição:** Campeonato nacional de clubes de São Vicente e Granadinas (Premier Division) de 1961 a 2026, uma edição por título (16 títulos: a lista de campeões da RSSSF, com 2003/04 e 2004/05 pela imprensa da época e sem a 2005/06, que é a liga de 2004/05), e os campeonatos de 2007/08 e 2020/21, abandonados sem campeão. Os campeonatos regionais da mesma lista ficam de fora.
 
 ## 2. Edições, fontes e regras

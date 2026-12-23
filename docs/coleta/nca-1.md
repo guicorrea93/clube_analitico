@@ -2,7 +2,7 @@
 
 Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacote/`.
 
-**Edições:** 94, uma por título, como a lista de campeões da RSSSF (`nicachamp.html`, 94 títulos). Escopo aprovado pelo Guilherme em 15/12/2026 (opção A: a lista inteira). Um campeão por ano de 1933 a 2002/03 (os anos "not played" da lista, 1935-38, 1952, 1957, 1962-64 e 1978-79, não têm edição); Apertura e Clausura em 2003/04 e 2004/05; um título por temporada de 2005/06 a 2016/17 (o Apertura e o Clausura são fases da edição; decide a final entre os dois campeões, ou ganha quem venceu os dois); Apertura e Clausura de 2017/18 ao Clausura 2026. O Apertura 2026 (`nica2027.html`) fica para depois da final.
+**Edições:** 95, uma por título, como a lista de campeões da RSSSF (`nicachamp.html`, 95 títulos). Escopo aprovado pelo Guilherme em 15/12/2026 (opção A: a lista inteira). Um campeão por ano de 1933 a 2002/03 (os anos "not played" da lista, 1935-38, 1952, 1957, 1962-64 e 1978-79, não têm edição); Apertura e Clausura em 2003/04 e 2004/05; um título por temporada de 2005/06 a 2016/17 (o Apertura e o Clausura são fases da edição; decide a final entre os dois campeões, ou ganha quem venceu os dois); Apertura e Clausura de 2017/18 ao Apertura 2026 (`nica2027.html`, depois da final de 19/12/2026; ordem do Guilherme de 23/12).
 
 **Edições sem jogos (46) e com parte dos jogos (10):** de 1933 a 1984 só o campeão; de 1985 a 1996/97 o campeão, o vice e as finais ou semifinais que as páginas trazem; 1997/98 e 2011/12, as tabelas e a fase final (a página não tem todos os jogos da fase de liga).
 
@@ -108,6 +108,7 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 | 2025 Clausura | 10 | 98 (98) | 263 | 0 | 1 / 0 | Managua FC | RSSSF (nica2025 + jogos da fase final) |
 | 2025 Apertura | 10 | 98 (98) | 299 | 0 | 1 / 0 | Diriangén | RSSSF (nica2026 + jogos da fase final) |
 | 2026 Clausura | 10 | 98 (98) | 280 | 0 | 1 / 0 | Real Estelí | RSSSF (nica2026 + jogos da fase final) |
+| 2026 Apertura | 10 | 98 (98) | 294 | 0 | 1 / 0 | Real Estelí | RSSSF (nica2027 + jogos da fase final) |
 
 ## Conferência e correções, edição a edição
 
@@ -557,4 +558,9 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 ### 2026 Clausura
 
 - sem ocorrências
+
+### 2026 Apertura
+
+- decidido fora de campo — Diriangén San Marcos FC (2026-07-17): awarded 3-0, originally 1-1
+- decidido fora de campo — San Marcos FC Matagalpa FC (2026-10-24): awarded 0-3; originally 0-0
 

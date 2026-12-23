@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2481 (2414 com placar); **gols:** 8715; **gols com autor:** 802 (9%); **cartões:** 0.
 - **Clubes:** 49; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 88 edições; **tabelas publicadas guardadas para conferência:** 642 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 970f7a5d.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
 - **Observação da competição:** Liga da A.V.B. (Arubaanse Voetbal Bond) de 1930/31 (o Escudo Rodger) a 2025/26 (a Division di Honor), uma edição por título da lista de campeões da RSSSF (87 títulos, com o vice; 1944 com o campeão desconhecido), e 1933/34 e 2019/20, abandonados sem campeão. De 1960 a 1985 o campeão e o vice iam para a Kopa Antiano das Antilhas Holandesas; até 1974 pontos corridos, depois fase regular e playoffs. Até 2002 muitos anos só com o campeão, só com a tabela ou com parte dos jogos; de 2003/04 em diante os jogos das páginas da RSSSF. A LIPROF de 1990 (liga dissidente) e o Torneo AVB 2021 ficam de fora.
 
 ## 2. Edições, fontes e regras

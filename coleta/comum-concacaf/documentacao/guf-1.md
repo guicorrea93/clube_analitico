@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3113 (3095 com placar); **gols:** 9469; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 3 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 319 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fb33efef.
+- **No banco:** ainda não; **último commit do pacote:** 56be6d25.
 - **Observação da competição:** Liga da Ligue de Football de la Guyane (criada em 1962), a Division d'Honneur até 2016/17 e a Régional 1 desde 2017/18, de 1962/63 a 2024/25: uma edição por título da lista de campeões da RSSSF (61 títulos) e 2020/21 e 2021/22, abandonados sem campeão. Pontos corridos (2021/22 e 2022/23 em dois grupos; 2022/23 com o playoff do título). Pontuação de 4 por vitória, 2 por empate e 1 por derrota de 1996/97 em diante (3-2-1 em 1992/93). Até 1995/96 quase só o campeão (e algumas tabelas finais); jogos de 1996/97 em diante (sem 2000/01, 2001/02, 2019/20, 2020/21 e 2024/25). Ficam de fora os títulos de antes da liga, as copas, as divisões de baixo e a 2025/26.
 
 ## 2. Edições, fontes e regras
