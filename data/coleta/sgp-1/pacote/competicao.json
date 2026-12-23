@@ -1,0 +1,16 @@
+{
+ "slug": "sgp-1",
+ "nome": "Campeonato Singapuriano",
+ "nome_curto": "Singapuriano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "SGP",
+ "pais_nome": "Singapura",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Singapuriano",
+ "menu_painel": "Singapura · 1ª divisão",
+ "do_painel": "do Campeonato Singapuriano",
+ "o_painel": "o Campeonato Singapuriano",
+ "observacao": "liga nacional desde 1975: National Football League Division One (1975-1987), FAS Premier League (1988-1995, semiprofissional), S.League (1996-2017, profissional) e Singapore Premier League (desde 2018); a liga da FAS de 1904 a 1974 não entra"
+}

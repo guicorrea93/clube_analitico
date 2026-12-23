@@ -1,0 +1,144 @@
+"""Correções e casos especiais da liga de Singapura, com a prova de cada um.
+
+- CONSERTA_TEXTO: erros de digitação da página da RSSSF, corrigidos antes da leitura: chave (temporada, nº) -> (texto
+  da página, texto corrigido, motivo).
+- OGOL_CORRIGE: clubes com o nome errado no calendário do ogol: chave (temporada, nome no ogol) -> {"clube": clube
+  certo, "motivo": a prova}.
+- AWD: jogos decididos fora de campo que a fonte não marca: chave (temporada, mandante, visitante) -> {"gm", "gv" (o
+  placar dado), "campo" (o de campo), "motivo"}.
+- JOGO_CORRIGE: jogos do ogol com placar, mando ou data errados: chave (temporada, data no ogol, mandante e visitante no
+  ogol) -> {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}; sem campo a mudar, só a observação
+  com a divergência.
+- TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
+  "temporada/assunto" para uma segunda nota).
+- CAMPEAO: o campeão da lista da RSSSF trocado: temporada -> (campeão, motivo).
+- VICE: o vice das temporadas sem a tabela inteira (a lista da RSSSF só tem o campeão): temporada -> (vice, motivo).
+"""
+from __future__ import annotations
+
+CONSERTA_TEXTO: dict = {
+    ("1985", 1): (" 3.Singapore Armed Forces SA 18   9  1  8  25-25  38",
+                  " 3.Singapore Armed Forces SA 18   9  1  8  25-25  28",
+                  "o SAFSA com 38 pontos em 9 vitórias e 1 empate (3 pontos por vitória desde 1981): são 28 (9 x 3 + 1), "
+                  "o que também o deixa entre o 2º (38) e o 4º (27), como está na tabela"),
+    ("1994", 1): ("{Jun ?]", "[date ?]",
+                  "a data do Jurong Town 0-3 Perth Kangaroos (\"{Jun ?]\", com chave) não era lida e o jogo ficava com a "
+                  "data do anterior (11/06), com o Perth em dois jogos no dia: fica sem a data (junho de 1994)"),
+    ("2001", 1): ("Clementi Khalsa        0-0 Tampines Rovers         \n[May 25]",
+                  "Clementi Khalsa        0-0 Tampines Rovers         \n[date ?]",
+                  "a 22ª rodada (de 08 a 10/08) traz o Gombak United 0-3 Home United e o Geylang United 2-1 Jurong em "
+                  "\"[May 25]\", o dia dos jogos dos quatro na 11ª rodada (Home United 2-0 Gombak United e Jurong 3-2 "
+                  "Geylang United): a data está errada e os dois ficam sem a data (agosto de 2001)"),
+    ("2004", 1): ("Masrezwan Masturi 87\n[Aug 25]", "Masrezwan Masturi 87]\n[Aug 25]",
+                  "o colchete dos autores do Tanjong Pagar United 3-3 Woodlands Wellington (24/08) não fecha e engolia a "
+                  "data da linha de baixo"),
+    ("2010", 1): ("Young Lions            1-1 Beijing Guoan          [abandoned at 1-1 in 88';\n"
+                  "[Sep 8]                                            result stood; both clubs \n"
+                  "Tampines Rovers        1-2 Etoile                  5 points deducted]",
+                  "Young Lions            1-1 Beijing Guoan          [abandoned at 1-1 in 88'; result stood; both clubs "
+                  "5 points deducted]\n[Sep 8]\nTampines Rovers        1-2 Etoile",
+                  "a nota do Young Lions 1-1 Beijing Guoan (abandonado aos 88 minutos, \"result stood\", 5 pontos a menos "
+                  "aos dois) vem partida em três linhas, ao lado da data e do jogo seguintes: o jogo ficava de fora como "
+                  "abandonado"),
+}
+OGOL_CORRIGE: dict = {}
+AWD: dict = {
+    ("2020", "Tanjong Pagar United", "Geylang International"): {
+        "gm": 0, "gv": 3, "campo": (0, 1), "data": "2020-11-04",
+        "motivo": "a RSSSF dá o placar de campo (0-1) sem marcar o jogo dado; a matriz da Wikipédia dá 0-3, com a nota da "
+                  "liga \"Tanjong Pagar United sanctioned for infringement of substitution regulations\" "
+                  "(spl.sg/tanjong-pagar-sanctioned-geylang-3-0-awarded), e a tabela da Wikipédia conta o 0-3 (Geylang "
+                  "18-22, Tanjong Pagar 14-33); a da RSSSF, o 0-1 (16-22 e 14-31)"},
+}
+JOGO_CORRIGE: dict = {}
+AWD_SEM_GOLS: set = set()
+# rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
+SEM_DATA_RODADA: dict = {}
+CAMPEAO: dict = {
+    "1995": ("Geylang International",
+             "decisão do Guilherme (23/12/2026): a lista da RSSSF dá o título às Singapore Lions (a seleção de Singapura, "
+             "1ª da tabela), mas a seleção não podia ser campeã pelo regulamento (\"not entitled to the league's prize if "
+             "they won the league\") e o título ficou com o Geylang International, 2º colocado (Wikipédia, \"FAS Premier "
+             "League\", com o Straits Times de 11/03 e 02/10/1995)"),
+}
+VICE: dict = {
+    "1975": ("Warriors", "a lista da RSSSF só tem o campeão; o vice SAFSA pela Wikipédia (\"Singapore National Football "
+                         "League\", com o Straits Times de 13/04/1976)"),
+    "1976": ("Farrer Park United", "a lista da RSSSF só tem o campeão; o vice pela Wikipédia (\"Singapore National "
+                                   "Football League\", com o GIFFA e o Straits Times de 15/03/1977)"),
+    "1977": ("Toa Payoh United", "a lista da RSSSF só tem o campeão; o vice pela Wikipédia (\"Singapore National Football "
+                                 "League\", com o Straits Times de 12/08/1977)"),
+    "1978": ("Tampines Rovers", "a lista da RSSSF só tem o campeão; o vice pela Wikipédia (\"Singapore National Football "
+                                "League\", com o New Nation de 06/09/1978 e o Straits Times de 02/01/1979)"),
+    "1980": ("Warriors", "a lista da RSSSF só tem o campeão; o vice SAFSA pela Wikipédia (\"Singapore National Football "
+                         "League\", com o Straits Times de 18/08/1980, \"Rovers are NFL champions again\") e pela página "
+                         "sing74 da RSSSF (ver a observação da temporada)"),
+    "1981": ("Farrer Park United", "a lista da RSSSF só tem o campeão; o vice pela Wikipédia (\"Singapore National "
+                                   "Football League\", com o Straits Times de 05/11/1981, \"Police's loss is F.Park's "
+                                   "gain\")"),
+    "1993": ("Tanjong Pagar United", "a RSSSF dá só os dois primeiros (\"Top Final Table\": Geylang International, Tiong "
+                                     "Bahru)"),
+    "1995": ("Singapore FA", "a seleção de Singapura (\"Singapore Lions\"), 1ª da tabela da RSSSF e fora da disputa do "
+                             "título: fica em 2º, atrás do campeão; o 2º com direito ao título foi o Tiong Bahru (o "
+                             "Tanjong Pagar United), 3º da tabela"),
+}
+# os pontos tirados na tabela, com o motivo: (temporada, clube) -> motivo
+PUNICAO: dict = {
+    ("2005", "Sinchi"): "RSSSF: \"3 points deducted for gross misconduct\"",
+    ("2007", "Woodlands Wellington"): "RSSSF: \"6 points deducted for abandoning match on Sep 5\" (o Woodlands Wellington x "
+                                      "Tampines Rovers, dado 0-2)",
+    ("2010", "Young Lions"): "RSSSF: \"5 points deducted because of incidents in their match on Sep 7\" (o Young Lions 1-1 "
+                             "Beijing Guoan Talent, abandonado aos 88 minutos)",
+    ("2010", "Beijing Guoan Talent"): "RSSSF: \"5 points deducted because of incidents in their match on Sep 7\" (o Young "
+                                      "Lions 1-1 Beijing Guoan Talent, abandonado aos 88 minutos)",
+    ("2011", "Étoile FC"): "Wikipédia: \"deducted five points each for gross misconduct and bringing the game into "
+                           "disrepute which led to their match on 23 May 2011 being called off before kick-off\" (o jogo com "
+                           "o Hougang United)",
+    ("2011", "Hougang United"): "Wikipédia: \"deducted five points each for gross misconduct and bringing the game into "
+                                "disrepute which led to their match on 23 May 2011 being called off before kick-off\" (o "
+                                "jogo com o Étoile FC)",
+}
+# os números da tabela da RSSSF que mudam com um jogo dado que ela não marca (AWD): a classificação fica com os
+# corrigidos e o tabelas_publicadas.csv com os da RSSSF: temporada -> {clube: {campo: valor}}
+TABELA_CORRIGE: dict = {
+    "2020": {"Geylang International": {"gp": 18}, "Tanjong Pagar United": {"gc": 33}},
+}
+TABELA_RSSSF: dict = {
+    "2020": "a tabela da RSSSF conta o Tanjong Pagar United 0-1 Geylang International (04/11) com o placar de campo; o "
+            "jogo foi dado 0-3 ao Geylang (a matriz e a tabela da Wikipédia, com a nota da liga): a classificação fica "
+            "com os gols do 0-3 (Geylang 18-22, Tanjong Pagar 14-33) e a tabela publicada, com os da RSSSF (16-22 e 14-31)",
+    "2005": "os jogos da RSSSF dão o Home United (o Lion City Sailors) 3-2 Balestier Khalsa (31/05, com os 5 autores) e a "
+            "tabela dela conta esse jogo como empate por 3-3 (o Home United com 14-4-9 e 62-44 na tabela e 15-3-9 e 62-43 "
+            "nos jogos; o Balestier com 10-6-11 e 45-52 na tabela e 10-5-12 e 44-52 nos jogos); a tabela da Wikipédia é "
+            "igual à da RSSSF; sem outra fonte (o ogol não tem os jogos de 2005), ficam o jogo e a tabela da RSSSF",
+    "2003": "o Singapore Armed Forces (o Warriors) x Tampines Rovers da 19ª rodada foi adiado (\"p-p\", 13/08) e a RSSSF "
+            "não dá o placar do jogo remarcado: ficam 197 dos 198 jogos (pela tabela da RSSSF, foi 1-3, a confirmar)",
+    "2008": "o ogol dá outro placar em 5 jogos (Tampines Rovers x Home United e Balestier Khalsa x Gombak United em 27/02, "
+            "Geylang United x Home United em 01/07, Gombak United x Tampines Rovers em 29/08, Gombak United x Young Lions "
+            "em 18/09): ficam os da RSSSF, que fecham a tabela dela e a da Wikipédia",
+    "2009": "o ogol dá Singapore Armed Forces 1-1 Albirex Niigata (S) (23/09) e a RSSSF 2-1, que fecha a tabela dela e a da "
+            "Wikipédia: fica a RSSSF",
+    "2010": "o ogol dá outro placar em 4 jogos (Hougang United x Singapore Armed Forces em 08/06, Woodlands Wellington x "
+            "Albirex Niigata (S) em 15/07, Singapore Armed Forces x Hougang United em 02/09, Singapore Armed Forces 5-2 "
+            "Young Lions em 07/10, 0-1 no ogol): ficam os da RSSSF, que fecham a tabela dela e a da Wikipédia",
+    "2011": "a RSSSF só tem a tabela: os 198 jogos são do ogol (as datas do ogol, que às vezes grava o dia seguinte nos jogos "
+            "da noite) e fecham a tabela da RSSSF sem nenhuma diferença; a matriz da Wikipédia tem só dois dos três turnos",
+    "2018": "o ogol dá Warriors 0-3 DPMM (15/09) e Balestier Khalsa 2-2 DPMM (29/09); a RSSSF, 1-2 e 0-0, que fecham a "
+            "tabela dela e a da Wikipédia: fica a RSSSF",
+    "2025/26": "o ogol repete o Albirex Niigata (S) 3-0 Young Lions de 16/05 e não tem o Albirex Niigata (S) 1-0 Young Lions "
+               "de 04/05 (a RSSSF tem os dois, e a tabela dela e a da Wikipédia fecham com eles); o Hougang United 2-0 "
+               "Young Lions de 30/01 foi dado 0-3 por escalação irregular (Gloire Amanda; a RSSSF, \"awarded 0-3\", e a "
+               "Wikipédia)",
+    "2001": "a tabela da Wikipédia dá ao Woodlands Wellington 27 jogos (3-5-19, 40-64); a da RSSSF, 33 (5-9-19, 40-64), "
+            "que fecha com os jogos",
+    "2016": "a tabela da Wikipédia dá ao Hougang United 35 gols pró; a da RSSSF, 33, que fecha com os jogos",
+    "1984": "a RSSSF dá entre colchetes, como de outra fonte ([Sim 85]), outros gols para o Farrer Park United (37-16), o "
+            "Tiong Bahru (24-19) e o Jubilee SA (12-35); ficam os da tabela",
+    "1985": "a RSSSF anota \"total goal difference -5\" (a soma dos saldos da tabela não fecha em zero); ficam os números "
+            "da tabela, com os 28 pontos do SAFSA (ver CONSERTA_TEXTO)",
+    "1992": "a soma dos saldos da tabela da RSSSF dá -10: o Gibraltar Crescent e o Police SA têm os mesmos gols (21-45), e "
+            "o Tyrwhitt Soccerites e o Redhill Rangers também (15-33), o que sugere linhas copiadas; sem outra fonte, ficam "
+            "os números da tabela",
+    "1994": "a RSSSF anota \"total goal difference +6\" (a soma dos saldos da tabela não fecha em zero); ficam os números "
+            "da tabela",
+}
