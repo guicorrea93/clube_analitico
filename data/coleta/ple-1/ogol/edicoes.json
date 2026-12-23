@@ -1,0 +1,212 @@
+[
+{
+"id": 83123,
+"rotulo": "1976/77",
+"nome": "liga-da-palestina-1976-77",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83122,
+"rotulo": "1981/82",
+"nome": "liga-da-palestina-1981-82",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83121,
+"rotulo": "1983/84",
+"nome": "liga-da-palestina-1983-84",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83120,
+"rotulo": "1984/85",
+"nome": "liga-da-palestina-1984-85",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83119,
+"rotulo": "1996/97",
+"nome": "liga-da-palestina-1996-97",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83118,
+"rotulo": "1999/00",
+"nome": "liga-da-palestina-1999-00",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83117,
+"rotulo": "2005/06",
+"nome": "liga-da-palestina-2005-06",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83116,
+"rotulo": "2006/07",
+"nome": "liga-da-palestina-2006-07",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83115,
+"rotulo": "2008/09",
+"nome": "liga-da-palestina-2008-09",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83114,
+"rotulo": "2009/10",
+"nome": "liga-da-palestina-2009-10",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83113,
+"rotulo": "2010/11",
+"nome": "liga-da-palestina-2010-11",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83112,
+"rotulo": "2011/12",
+"nome": "liga-da-palestina-2011-12",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83111,
+"rotulo": "2012/13",
+"nome": "liga-da-palestina-2012-13",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 83110,
+"rotulo": "2013/14",
+"nome": "liga-da-palestina-2013-14",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 82949,
+"rotulo": "2014/2015",
+"nome": "west-bank-premier-league-2014-2015",
+"jogos": 132,
+"inteiro": true,
+"primeira": "2014-09-13",
+"ultima": "2015-05-02"
+},
+{
+"id": 97208,
+"rotulo": "2015/16",
+"nome": "liga-da-palestina-2015-16",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 125016,
+"rotulo": "2016/17",
+"nome": "liga-da-palestina-2016-17",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 125239,
+"rotulo": "2017/18",
+"nome": "west-bank-professional-league-2017-18",
+"jogos": 132,
+"inteiro": true,
+"primeira": "2017-09-22",
+"ultima": "2018-04-29"
+},
+{
+"id": 129043,
+"rotulo": "2018/19",
+"nome": "west-bank-professional-league-2018-19",
+"jogos": 132,
+"inteiro": true,
+"primeira": "2018-08-30",
+"ultima": "2019-05-10"
+},
+{
+"id": 150978,
+"rotulo": "2019/20",
+"nome": "west-bank-league-2019-20",
+"jogos": 132,
+"inteiro": true,
+"primeira": "2019-09-26",
+"ultima": "2020-06-20"
+},
+{
+"id": 154084,
+"rotulo": "2020/21",
+"nome": "west-bank-league-2020-21",
+"jogos": 132,
+"inteiro": true,
+"primeira": "2020-10-30",
+"ultima": "2021-04-12"
+},
+{
+"id": 159680,
+"rotulo": "2021/22",
+"nome": "west-bank-league-2021-22",
+"jogos": 132,
+"inteiro": true,
+"primeira": "2021-09-14",
+"ultima": "2022-04-19"
+},
+{
+"id": 167902,
+"rotulo": "2022/23",
+"nome": "west-bank-league-2022-23",
+"jogos": 132,
+"inteiro": true,
+"primeira": "2022-09-09",
+"ultima": "2023-03-06"
+},
+{
+"id": 177586,
+"rotulo": "2023/24",
+"nome": "west-bank-league-23-24",
+"jogos": 24,
+"inteiro": true,
+"primeira": "2023-08-17",
+"ultima": "2023-10-07"
+}
+]

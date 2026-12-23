@@ -1,0 +1,16 @@
+{
+ "slug": "ple-1",
+ "nome": "Campeonato Palestino",
+ "nome_curto": "Palestino",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "PLE",
+ "pais_nome": "Palestina",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Palestino",
+ "menu_painel": "Palestina · 1ª divisão",
+ "do_painel": "do Campeonato Palestino",
+ "o_painel": "o Campeonato Palestino",
+ "observacao": "a liga da Cisjordânia (West Bank Premier League, a que dá a vaga na AFC), de 1976/77 a 2023/24, pela lista de campeões da RSSSF; as temporadas antigas (até 1997 e 2006/07) só com o campeão ou os primeiros; 1986/87, 2005/06 e 2023/24 sem campeão; a liga de Gaza, o \"Palestine Championship\" de 1996 a 2002 e o campeonato do Mandato não entram"
+}
