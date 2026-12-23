@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 694 (694 com placar); **gols:** 2804; **gols com autor:** 5 (0%); **cartões:** 0.
 - **Clubes:** 21; **artilheiros:** 8 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 8 edições; **tabelas publicadas guardadas para conferência:** 81 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 8b6bf073.
 - **Observação da competição:** Philippines Football League (PFL), a liga nacional profissional, desde 2017 (8 edições até 2025/26; 2021 não houve); a UFL (liga de Manila, 2009/10 a 2016), a lista antiga de campeões nacionais (1911 a 2014/15) e as copas não entram
 
 ## 2. Edições, fontes e regras

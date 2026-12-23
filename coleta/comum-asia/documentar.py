@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1", "aus-1", "uzb-1", "chn-1", "irq-1", "jor-1", "vie-1", "sgp-1", "idn-1", "cam-1", "oma-1", "kuw-1", "bhr-1", "tkm-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
-PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas", "aus-1": "aus", "uzb-1": "uzb", "chn-1": "chn", "irq-1": "irq", "jor-1": "jor", "vie-1": "vie", "sgp-1": "sgp", "idn-1": "idn", "cam-1": "cam", "oma-1": "oma", "kuw-1": "kuw", "bhr-1": "bhr", "tkm-1": "tkm"}  # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1", "aus-1", "uzb-1", "chn-1", "irq-1", "jor-1", "vie-1", "sgp-1", "idn-1", "cam-1", "oma-1", "kuw-1", "bhr-1", "tkm-1", "hkg-1", "lib-1", "ind-1", "kgz-1", "tjk-1", "ban-1", "phi-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
+PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas", "aus-1": "aus", "uzb-1": "uzb", "chn-1": "chn", "irq-1": "irq", "jor-1": "jor", "vie-1": "vie", "sgp-1": "sgp", "idn-1": "idn", "cam-1": "cam", "oma-1": "oma", "kuw-1": "kuw", "bhr-1": "bhr", "tkm-1": "tkm", "hkg-1": "hkg", "lib-1": "lib", "ind-1": "ind", "kgz-1": "kgz", "tjk-1": "tjk", "ban-1": "ban", "phi-1": "phi"}  # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -341,6 +341,100 @@ PENDENCIAS: dict[str, list[str]] = {
         "fichas de jogo do ogol ou do site da federação resolveriam.",
         "1997/98: a tabela final de 28 rodadas não existe (RSSSF: 'Final table unavailable'; a da Wikipédia não fecha); "
         "ficou a de 20 rodadas.",
+    ],
+    "hkg-1": [
+        "Os jogos de 1908/09 a 1994/95 não existem nas fontes acessíveis. Só há as tabelas, o campeão e os jogos de "
+        "1963/64. Os arquivos de jornal de Hong Kong (South China Morning Post, Hong Kong Sunday Herald) e o blog "
+        "elevenstrokes, citado pela RSSSF, resolveriam.",
+        "Faltam os autores dos gols antes de 2004/05 e em parte de 2004/05, 2006/07, 2011/12, 2013/14 e 2023/24. 2016/17, "
+        "2024/25 e 2025/26 ficam sem nenhum, porque a Wikipédia não tem caixas de jogo. As súmulas da HKFA (hkfa.com) "
+        "resolveriam, e trariam os cartões.",
+        "Cinco tabelas não fecham com os jogos (1995/96, 1996/97, 1997/98, 1998/99 e 2010/11). O Tai Chung x South China "
+        "de 2009/10 também está em aberto (1-1 ou 0-3). Os relatórios da HKFA ou os jornais da época resolveriam.",
+        "As datas de três jogos da tabela de confrontos de 1996/97 estão erradas, e 2010/11 está sem datas. As súmulas da "
+        "HKFA resolveriam.",
+        "Identidades a confirmar com a HKFA ou com os clubes: Sun Hei = Michelotti = Voicelink; Metro Gallery separado do "
+        "Fourway Rangers; o Po Chai Pills de 2000/01; os três Xiangxue Pharmaceutical; o país CHN do R&F (Hong Kong).",
+    ],
+    "lib-1": [
+        "2025/26: faltam 5 jogos da fase regular (Racing x Safa, Safa x Shabab Al-Sahel, Shabab Al-Sahel x Al-Ansar, "
+        "Al-Ansar x Al-Bourj; Racing x Al-Mabarra, \"ANU\" no ogol) e todos os jogos da segunda fase (só as tabelas); "
+        "resolveriam o Kooora/Goalzz, a Global Sports Archive ou o site da federação (the-lfa.com.lb).",
+        "2010/11 e 2011/12 sem as datas (jogos da matriz da Wikipédia; a RSSSF só tem a tabela) e 2011/12 com 9 jogos a "
+        "menos, mais 1997/98 sem as rodadas 24 a 26: Kooora ou os jornais da época (An-Nahar, As-Safir).",
+        "O mando de 68 pares de 1987/88 a 2021/22, em que a lista da RSSSF põe o mesmo clube na frente nos dois jogos: só "
+        "uma matriz de resultados ou a escala da federação resolveria (Kooora).",
+        "Autores de gol só em 1987/88 e de 1998/99 a 2007/08; nas outras temporadas, só o artilheiro da RSSSF: Kooora ou "
+        "a federação.",
+        "De 1934/35 a 1972/73 só o campeão (e 1962/63 só jogos e pontos): as tabelas sairiam dos jornais Le Jour e "
+        "L'Orient ou do livro de Sakr (1992), citado pela Wikipédia; a confirmar também o Al-Irshad de 2007/08 (= Shabab "
+        "Al-Bourj?) e a Jeunesse sportive de 1962/63 (= Shabiba Mazraa?).",
+    ],
+    "ind-1": [
+        "Autores de 2009/10 em diante (I-League e ISL) e cartões de todas as edições: a RSSSF não tem. Resolveriam as "
+        "páginas de jogo do ogol (não baixadas) ou o site oficial da ISL e da AIFF.",
+        "NFL 1996/97: os 30 jogos da primeira fase estão sem data, porque a RSSSF dá só os dias da rodada e o ogol só tem "
+        "a segunda fase. Resolveriam jornais da época (The Telegraph, Sportstar).",
+        "Mando de 37 pares das NFL de 1996/97 a 2005/06: a RSSSF e o ogol põem o mesmo clube na frente nos dois jogos, e "
+        "a Wikipédia não tem a matriz. Resolveriam o arquivo da AIFF (the-aiff.com) ou o Indian Football Network.",
+        "ISL 2025/26: o Odisha 2-3 Punjab veio só da matriz da Wikipédia, sem data, e o mando de Inter Kashi x NorthEast "
+        "diverge entre o ogol e a Wikipédia. Resolveria o site da ISL (indiansuperleague.com).",
+        "26 jogos de 1997/98 a 2008/09 têm os autores só no gols_texto (marca de clube ambígua, \"2x\" sem minuto, minuto "
+        "com \"?\"). Resolveria a revisão à mão contra o ogol ou o Sportstar.",
+    ],
+    "kgz-1": [
+        "1999, 2000 e 2001 têm só parte dos jogos (92 de 132, 70 de 132 e 65 de 112). A RSSSF não tem o resto, o ogol não "
+        "cobre esses anos e a Wikipédia só tem a tabela. A imprensa quirguiz da época (por exemplo, o arquivo do "
+        "kyrgyzfootball/ffkr) ou o klisf.info poderiam completar.",
+        "Os autores dos gols faltam em 1992 a 1996, em 2003 (liga) e de 2010 a 2021, 2023 e 2024: a RSSSF não os publica. "
+        "O ogol tem os jogos de 2010 a 2013 e de 2016 em diante, mas o calendário não traz autores; as fichas dos jogos "
+        "do ogol ou o kpl.kg resolveriam.",
+        "1996 e a Zona B de 1995: a tabela de confrontos da RSSSF não fecha com a tabela final (casas trocadas). Só outra "
+        "fonte com os jogos, como o klisf.info ou a imprensa de 1995 e 1996, diria quais casas estão erradas.",
+        "Mando incerto em uns 15 pares de ligas de 2 turnos (1997, 2002, 2003, 2008, 2013), em que a lista da RSSSF põe o "
+        "mesmo clube em casa nos dois jogos. Não há outra fonte de mando para esses anos.",
+        "Identidade a confirmar com fonte do clube ou da federação (kfu.kg): a volta do Alga em 2010 e do Ala-Too em 2012 "
+        "(refundação ou o mesmo clube), o Erkin Farm de 2001 no Dinamo Bishkek, e o Dinamo Osh de 1995 (o Alai-Oshpirim "
+        "renomeado, pela RSSSF, ou um clube novo, pela Wikipédia).",
+    ],
+    "tjk-1": [
+        "De 1992 a 1996 só a tabela final, e de 1997 a 2003 e em 2006 só parte dos jogos (a RSSSF tem os \"Known "
+        "results\"); jornais da época (Varzish Sport) ou o arquivo da federação (fft.tj) completariam.",
+        "2011: os jogos são os do ogol, que não fecham a tabela da RSSSF em 3 clubes (Energetik, Khayr Vahdat, CSKA "
+        "Pamir) e têm 3 datas erradas; uma segunda fonte com os jogos (fft.tj, transfermarkt) resolveria.",
+        "Autores dos gols quase só em 2000, 2022, 2025 e 2026 (e em parte de 2004, 2005, 2007 e 2008); os boletins da "
+        "federação (fft.tj) ou o transfermarkt teriam os outros anos; sem cartões em nenhuma fonte.",
+        "Identidades a confirmar: o Pamir Dushanbe de 1992 a 1995 separado do CSKA Pamir (a Wikipédia junta os dois e dá "
+        "a ele os 2 títulos), o Istaravshan e o Hulbuk Vose um clube só apesar das paradas, Khuja Karim = Safarbek "
+        "Karimov e Umed = Samar-Umed; os artigos da Wikipédia em russo e tajique ou a federação resolveriam.",
+    ],
+    "ban-1": [
+        "Só o campeão em 29 edições da liga de Dhaka (1949 a 1961, 1967, 1968, 1970 e 1973 a 1983) e só a tabela de 1984 "
+        "a 1996, sem jogos: o arquivo do Pakistan Observer e do Bangladesh Observer no gpa.eastview.com, que a Wikipédia "
+        "já usa para as fichas de 1962 a 1969, resolveria.",
+        "1969 tem 121 fichas para 124 jogos da tabela da Wikipédia e não fecha em 11 clubes; 1964 a 1966 não têm tabela "
+        "publicada (a classificação é a calculada dos jogos); faltam fichas de 1967, 1968 e 1970 (o mesmo arquivo de "
+        "jornais).",
+        "1997/98: a tabela da 1ª fase da RSSSF não fecha em si (61 vitórias, 60 derrotas) e o grupo do rebaixamento tem 5 "
+        "dos 10 jogos; 1999: o grupo do rebaixamento só até a 12ª rodada; 2001: só as tabelas da Wikipédia, sem jogos "
+        "(não há página da RSSSF); 2012: só a tabela (o ogol e a Wikipédia não têm os jogos). A Daily Star e o arquivo da "
+        "BFF resolveriam.",
+        "2010/11: o 2º turno só pelo ogol, sem segunda fonte; autores só de 1962 a 1969 (Wikipédia) e em 2008/09 e "
+        "2009/10 (RSSSF); sem cartões; o mando de quase todos os jogos é o da ordem da lista da RSSSF (jogos em campo "
+        "neutro em Dhaka).",
+        "Pontos sem explicação na RSSSF: Muktijoddha +1 em 1996 e Abahani -3 em 1997/98.",
+    ],
+    "phi-1": [
+        "Autores de gol só na final de 2017 (5 gols) e nenhum cartão: a RSSSF, o ogol e a Wikipédia não têm os outros; o "
+        "site da PFL (pfl.org.ph) ou o Matchday.ph (citado pela Wikipédia) poderiam resolver.",
+        "2022/23: o mando dos dois jogos do returno Mendiola 1991 x Kaya-Iloilo diverge entre a RSSSF e a matriz da "
+        "Wikipédia, e o ogol tem a edição vazia; o transfermarkt ou o site da PFL resolveriam.",
+        "2019: United City x Kaya-Iloilo de 18/09 (0-2 na RSSSF, 0-1 na Wikipédia) não tem terceira fonte (o ogol de 2019 "
+        "confirma só o 1-0 de 03/08).",
+        "Confirmar se o Philippine Youth National Team (2024/25) continua o Azkals Development Team (2020, 2022/23): hoje "
+        "ficam separados; um comunicado da PFF resolveria.",
+        "O ogol de 2017 só tem a Final Series e o de 2022/23 está vazio: os jogos dessas temporadas ficam conferidos só "
+        "com a matriz da Wikipédia.",
     ],
 }
 

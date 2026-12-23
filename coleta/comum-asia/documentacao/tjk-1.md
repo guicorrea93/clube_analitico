@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2944 (2941 com placar); **gols:** 8925; **gols com autor:** 1415 (16%); **cartões:** 0.
 - **Clubes:** 56; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 417 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 7b354562.
 - **Observação da competição:** Higher League (Ligai Olii Tojikiston), a liga nacional desde a independência, em 1992; o campeonato da RSS Tajique (1937 a 1991), uma liga regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras

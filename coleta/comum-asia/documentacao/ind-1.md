@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4295 (4294 com placar); **gols:** 11105; **gols com autor:** 3083 (28%); **cartões:** 0.
 - **Clubes:** 56; **artilheiros:** 10 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 38 edições; **tabelas publicadas guardadas para conferência:** 467 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 8eea412c.
 - **Observação da competição:** a liga nacional desde 1996/97: a National Football League (1996/97 a 2006/07), a I-League (2007/08 a 2021/22) e a Indian Super League (desde 2014; não oficial de 2014 a 2016); de 2017/18 a 2021/22 as duas ligas dividiram o 1º nível e cada uma é uma edição da temporada ("2017/18 I-League" e "2017/18 ISL"); desde 2022/23 a ISL é a única 1ª divisão
 
 ## 2. Edições, fontes e regras

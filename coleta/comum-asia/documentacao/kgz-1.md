@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4200 (4173 com placar); **gols:** 13731; **gols com autor:** 5205 (38%); **cartões:** 0.
 - **Clubes:** 70; **artilheiros:** 5 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 414 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 55d8eb18.
 - **Observação da competição:** Top Liga / Premier League / Jogorku Liga, a liga nacional desde a independência, em 1992; o campeonato da RSS Quirguiz (1934 a 1991), um torneio regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras

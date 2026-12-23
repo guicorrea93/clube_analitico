@@ -1121,3 +1121,297 @@ abaixo).
    - 2011, que vem só da Wikipédia;
    - ogol de 2024 com 30 placares diferentes (0-0 provisórios): os jogos são os da RSSSF, que fecha a tabela.
 8. **Próximo:** o lote 2 (Hong Kong, Líbano, Índia, Quirguistão, Tajiquistão, Bangladesh, Filipinas), com os escopos antes.
+
+## Recado de fim de coleta — `hkg-1` (Campeonato de Hong Kong) — 23/12/2026
+
+1. **Feito.** Campeonato Honconguês, de 1908/09 a 2025/26: 115 edições, 2.707 jogos, 122 clubes (114 HKG, 8 CHN) e 4.055 gols com autor. Não há cartões.
+   - Fontes:
+     - RSSSF: 98 páginas, com as tabelas, as tabelas de confrontos e as rodadas;
+     - ogol: 2008/09 em diante;
+     - Wikipédia: tabelas, matrizes, as caixas de jogo com os autores (de 2004/05 em diante, em parte) e os artigos dos clubes.
+   - O que há em cada período:
+     - 17 edições só com o campeão, e 1941/42 sem dados;
+     - tabela sem jogos até 1994/95;
+     - jogos de 1995/96 em diante, mais 1963/64.
+2. **Commit:** 56a20e18 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `hkg-1: 115 edições, 2707 jogos, 122 clubes novos -> OK`.
+4. **Ao agente 1:**
+   - Países novos: **HKG (Hong Kong)** e **CHN (China)**, que também não está na tabela pais. Os dois vão no paises.csv.
+   - Clubes chineses com país CHN: Xiangxue Pharmaceutical de Zhaoqing, de Guangzhou e de Changsha; Nancheng Real Estate; Lanwa; Sunray Cave; Xiangxue Eisiti; R&F (Hong Kong).
+   - Colunas e formatos:
+     - edicoes.csv traz a coluna `oficial` = "sim" em todas;
+     - tabelas_publicadas tem pontos vazios onde a fonte dá meio ponto ("26,5", de 1997/98 a 2000/01). O valor está no texto da coluna fonte.
+   - Casos especiais:
+     - 1987/88 e 1988/89: o empate decidido nos pênaltis, com o ponto a mais em ajuste_pontos;
+     - 2003/04: uma derrota de 0-3 dada aos dois clubes;
+     - 1921/22 sem número de clubes.
+5. **Decisões:**
+   - Do Guilherme: antes da guerra oficial, com a nota; South China B à parte; 1941/42 e 2021/22 sem campeão; 2019/20 com a tabela oficial.
+   - Do agente:
+     - o campeão da Grand Final de 1995/96 a 2000/01;
+     - o vice de 1993/94 pela tabela;
+     - três placares virados corrigidos com prova;
+     - Tai Chung x South China de 2009/10 fica 1-1.
+     - Identidade, com os motivos em clubes_hkg.py:
+       - Sun Hei = Michelotti/Voicelink/Golden;
+       - Rangers ≠ Fourway Rangers ≠ Metro Gallery (pela compra da vaga em 2012);
+       - três times "Xiangxue Pharmaceutical";
+       - Sapling ≠ Dreams.
+   - A confirmar: Sun Hei = Michelotti, Metro Gallery separado, o Po Chai Pills de 2000/01, os Xiangxue e o país do R&F.
+6. **Não deu:**
+   - os jogos antes de 1995/96 (só as tabelas; resolveriam os jornais da época ou o blog citado pela RSSSF);
+   - os autores antes de 2004/05 e de 2016/17, 2024/25 e 2025/26 (resolveriam as súmulas da HKFA, que trariam também os cartões);
+   - 5 tabelas que não fecham por 1 ou 2 gols ou um resultado (1995/96 a 1998/99, 2010/11);
+   - as datas de 2010/11 e três datas erradas em 1996/97.
+7. **Onde a revisão deve olhar primeiro:**
+   - a identidade em clubes_hkg.py (Sun Hei e Michelotti, Fourway e Metro Gallery, os Xiangxue);
+   - as temporadas em fases de 1995/96 a 2000/01 (parte2.py: o meio ponto, a final, a ordem da classificação);
+   - o 2-2 de 1998/99 que a tabela conta como 3-0;
+   - o 1-1 ou 0-3 de 2009/10;
+   - os autores vindos das caixas da Wikipédia (nomes de jogo curtos, como "Giovane" e "Lucas").
+8. **Próximo:** Líbano (`lib-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `lib-1` (Campeonato Libanês) — 23/12/2026
+
+1. **Feito:** Campeonato Libanês (`lib-1`), 66 edições de 1933/34 a 2025/26:
+   - 64 com campeão; 2000/01 e 2019/20 sem campeão;
+   - 5.115 jogos, 43 clubes, 3.008 gols com autor (1987/88 e de 1998/99 a 2007/08), sem cartões;
+   - artilheiro da RSSSF em 15 temporadas;
+   - fontes: RSSSF (`tablesl/`), ogol ("liga-libano", 826; jogos em 2009/10, 2015/16 e de 2017/18 em diante) e Wikipédia em inglês (tabelas, 4 matrizes e os clubes).
+2. **Commit:** fb443c91 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `lib-1: 66 edições, 5115 jogos, 43 clubes novos -> OK`.
+4. **Ao agente 1:**
+   - país novo: Líbano, com o código `LBN` (o da FIFA, como o banco usa);
+   - edições sem jogos: 27 só com o campeão; 1962/63 e 1974/75 só com a tabela;
+   - 1933/34 só com a final, com campeão e vice na classificação;
+   - 2000/01: 6 jogos com `awd` de derrota dada aos dois (0-2 no placar ao mandante);
+   - 2022/23 a 2025/26: `ajuste_pontos` negativo, que é a metade dos pontos da fase regular que não passou para o grupo, e não punição;
+   - 2025/26: a segunda fase só nas `tabelas_publicadas`;
+   - `oficial` = "sim" em todas.
+5. **Decisões:**
+   - do Guilherme, aplicadas: títulos [*] oficiais; 2000/01 com os jogos e a tabela revogada; 1933/34 com a final; 2019/20 como no Iraque;
+   - minhas, pela D-29 a: Tripoli SC ≠ Olympic Beirut (vaga vendida em 2005); Salam Zgharta ≠ Salam Achrafieh (vaga comprada em 1971); Olympic = Al-Majd; Sagesse = Al-Hikma; Shabab Baalbek = Nabi Sheet = Bekaa;
+   - a confirmar: Al-Irshad (2007/08) = Shabab Al-Bourj; Jeunesse sportive (1962/63) = Shabiba Mazraa;
+   - 2025/26: 4 correções do ogol, com prova pela tabela da RSSSF; os 5 jogos que faltam não entram;
+   - 2013/14: Ansar x Racing fica 1-1, o placar que a RSSSF e a Wikipédia contam.
+6. **Não deu:**
+   - 2025/26: 5 jogos da fase regular e a segunda fase inteira;
+   - datas de 2010/11 e 2011/12, e 9 jogos de 2011/12;
+   - rodadas 24 a 26 de 1997/98;
+   - o mando de 68 pares da lista da RSSSF;
+   - autores fora de 1987/88 e de 1998/99 a 2007/08;
+   - tabelas de 1934/35 a 1972/73.
+   Fontes que resolveriam: Kooora/Goalzz, Global Sports Archive, a federação (the-lfa.com.lb), os jornais Le Jour e L'Orient e o livro de Sakr (1992).
+7. **Onde a revisão deve olhar primeiro:**
+   - 2025/26 (as correções do ogol em `explicacoes.JOGO_CORRIGE`);
+   - a classificação das temporadas com metade dos pontos (`parte2.edicao_metade`);
+   - 2000/01 (jogos "ambos");
+   - as 13 correções em `CONSERTA_TEXTO`;
+   - as identidades a confirmar;
+   - 2010/11: a matriz da Wikipédia tem 1 gol a mais que a tabela da RSSSF (Safa 3-0 Shabab Al-Ghazieh).
+8. **Próximo:** Índia (`ind-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `ind-1` (Campeonato Indiano) — 23/12/2026
+
+1. **Feito:** Campeonato Indiano, 38 edições: NFL 1996/97 a 2006/07 (11), I-League 2007/08 a 2021/22 (15) e ISL 2014 a 2025/26 (12; 2014, 2015 e 2016 não oficiais).
+   - Números: 4.295 jogos, 56 clubes (todos IND), 3.083 gols com autor (1997/98 a 2008/09, 96% dos gols desses anos); sem cartões.
+   - Fontes: RSSSF (`tablesi/`, base dos jogos); ogol (as 38 edições; base de 2010/11, 2011/12 e 2025/26); Wikipédia en (tabelas, matrizes, clubes, lista de campeões).
+   - Em fases: 1996/97, 1998/99, I-League 2020/21 e 2021/22, e a ISL com playoff.
+   - Artilheiros: 7 da lista da RSSSF e 3 pela soma dos autores.
+   - Relatório em `docs/coleta/ind-1.md`.
+2. **Commit:** 8eea412c (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `ind-1: 38 edições, 4295 jogos, 56 clubes novos -> OK`.
+4. **Ao agente 1:**
+   - carregar o pacote; país novo: **IND** (Índia, bandeira a baixar);
+   - **duas edições na mesma temporada** de 2017/18 a 2021/22 ("2017/18 I-League" e "2017/18 ISL"), como o bra-sp-1 em 1913 a 1916: o seletor do painel precisa mostrar as duas;
+   - a ISL de 2014, 2015 e 2016 tem `oficial` = "não" (sem contar título);
+   - 1996/97: Salgaocar x Air India é uma derrota dada aos dois, sem placar (`awd`, gols vazios); a tabela conta derrota para os dois;
+   - nas edições de playoff da ISL, a classificação é a da fase de liga, com o campeão e o vice em cima;
+   - em 2023/24 e 2024/25 o campeão é o do Shield: em 2023/24 o Mumbai City venceu a final, mas o campeão é o Mohun Bagan;
+   - os escudos estão nas páginas de calendário em `data/cache/ogol-ind-1/`;
+   - `explicacoes.py` tem dois dicionários que o `documentar.py` ainda não lista: `DERROTA_DUPLA` e `PONTO_DADO`.
+5. **Decisões:**
+   - do Guilherme (23/12): opção A; o campeão da ISL de cada época; Mohun Bagan = ATK Mohun Bagan = MBSG; ATK separado; Mohun Bagan campeão de 2019/20. O Mohun Bagan fica com 8 títulos (a Wikipédia conta 7, porque dá 2022/23 ao Mumbai City).
+   - do agente, com os motivos no `clubes_ind.py` e no `explicacoes.py`:
+     - o nome da liga no rótulo só onde as edições têm o mesmo rótulo;
+     - identidade: East Bengal (Quess/SC); Punjab FC = Minerva Punjab; United SC = Chirag/Prayag United; Viva Kerala = Chirag Kerala; Indian Arrows = Pailan Arrows;
+     - "Mohammedan de Calcutá", com a cidade;
+     - os pontos dados de 2018/19 (Real Kashmir e Punjab FC, +1 cada, pela AIFF);
+     - o mando corrigido de 2015 (ATK x FC Goa);
+     - a tabela de 1997/98 corrigida (Mohun Bagan 9-7-2).
+   - **A confirmar:** Odisha FC = Delhi Dynamos e Sporting Club Delhi = Hyderabad FC. São mudanças de cidade com troca de dono; os artigos e a liga contam a história junta.
+   - Combinar o nome do Mohammedan de Daca com o agente do `ban-1`.
+6. **Não deu:**
+   - autores de 2009/10 em diante e cartões (resolveriam as páginas de jogo do ogol ou o site da ISL/AIFF);
+   - datas dos 30 jogos da primeira fase de 1996/97 (só os dias da rodada);
+   - o mando de 37 pares das NFL antigas (a RSSSF e o ogol repetem o mesmo clube na frente);
+   - a data de Odisha x Punjab em 2025/26 (só a matriz da Wikipédia);
+   - 26 jogos com os autores só em `gols_texto`.
+7. **Onde a revisão deve olhar primeiro:**
+   - a ISL de 2023/24 (o campeão do Shield diferente do da final e da RSSSF);
+   - 2018/19 I-League (os pontos dados e a ordem Punjab 9º, Gokulam 10º);
+   - a identidade de Odisha FC e Sporting Club Delhi;
+   - 1996/97 (a derrota dupla e a classificação que soma as fases);
+   - 2025/26 (o ogol filtrado pela data, o jogo da Wikipédia e o mando de Inter Kashi x NorthEast);
+   - os marcadores de lado dos autores de 1997/98, quando a marca vem sem ";".
+8. **Próximo:** Quirguistão (`kgz-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `kgz-1` (Campeonato Quirguiz) — 23/12/2026
+
+1. **Feito:** Campeonato Quirguiz (`kgz-1`), de 1992 a 2026.
+   - 35 edições, 4.200 jogos, 70 clubes (todos KGZ) e 5.205 gols com autor. Sem cartões.
+   - Fontes: RSSSF (`tablesk/`, a base), ogol (liga-quirguizistao, id 1528: confere de 2010 a 2013 e de 2016 em diante, e completa 1 jogo em 2018) e Wikipédia en (tabelas, matrizes e artigos dos clubes).
+   - 7 temporadas em fases: 1995, 1998, 2003, 2006, 2009, 2013 e 2014.
+   - 5 desempates do título: os jogos de ouro de 1996, 2006, 2008 e 2009, e o play-off de 2005.
+2. **Commit:** 55d8eb18 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `kgz-1: 35 edições, 4200 jogos, 70 clubes novos -> OK`.
+4. **Ao agente 1 (banco e painel):**
+   - País novo: KGZ (Quirguistão), para a bandeira.
+   - Jogos sem placar:
+     - o W.O. sem gols de 2007 e o jogo dado sem gols de 2026 (`awd`, com o vencedor na observação);
+     - a derrota dupla de 1994 e de 2004 (`awd`, gols vazios);
+     - o "bt" de 1998 (sem resultado especial; a observação diz o vencedor).
+   - Fases:
+     - "Desempate do título" fora da tabela;
+     - em 2013 e 2014, a "Segunda fase" tem os grupos com os pontos da primeira somados nas tabelas publicadas;
+     - nas temporadas em fases, a classificação final segue a fase alcançada, e por isso a varredura avisa "pontos fora de ordem".
+   - Jogos sem data: 1992 a 1997 e parte de 1999 a 2003.
+5. **Decisões:**
+   - Escopo: opção A, do Guilherme.
+   - Identidade, do agente (D-29 a; motivos no `clubes_kgz.py`):
+     - Alga = SKA-PVO = o Alga de 2010, como a RSSSF e a federação contam. A confirmar: o clube acabou em 2005 e voltou em 2010.
+     - Alga-RIIF (1993) fica à parte, como a RSSSF. A Wikipédia dá o título ao Alga.
+     - Dinamo Bishkek = CAG-Dinamo = Erkin Farm = Dinamo MVD.
+     - Alay Osh ≠ Dinamo-UVD Osh ≠ SKA-Alay Osh.
+     - Kyrgyzaltyn = KVT Khimik = Kara-Balta.
+     - Metallurg Kadamjay ≠ Semetey.
+     - OshMU ≠ Aldiyer.
+   - Edição:
+     - W.O. por 3-0 onde a tabela conta assim; sem gols na primeira fase de 1995 e em 2007;
+     - os 10 jogos dados do Al Fagir (2005), que a página não lista, entram;
+     - o mando do ogol entra onde a lista da RSSSF repete o mando do par;
+     - o artilheiro sai da soma só com os jogos completos.
+   - A contagem de títulos fecha com a da RSSSF: Dordoi 13, Alga 4, Alay 4, Dinamo 3, Abdysh-Ata 3, Kant-Oil 2, Bars 2, e 1 para Alga-RIIF, Metallurg, Zhashtyk-Ak-Altyn e Neftchi.
+6. **Não deu:**
+   - jogos de 1999 (92 de 132), 2000 (70 de 132) e 2001 (65 de 112): nenhuma fonte acessível tem o resto (klisf.info ou imprensa da época);
+   - autores de 1992 a 1996, de 2003 e de 2010 a 2021, 2023 e 2024 (fichas do ogol ou kpl.kg);
+   - os confrontos de 1996 e da Zona B de 1995, que não fecham com a tabela;
+   - o mando de uns 15 pares de 1997, 2002, 2003, 2008 e 2013.
+7. **Onde a revisão deve olhar primeiro:**
+   - as identidades a confirmar: o Alga de 2010, o Ala-Too de 2012, o Erkin Farm, e o Dinamo Osh de 1995 contra o Alai-Oshpirim;
+   - o Alga-RIIF separado;
+   - as tabelas que não fecham (1995 Zona B, 1996, 1998 Zona Sul e 2003), em `explicacoes.TABELA_RSSSF`;
+   - o W.O. sem gols da primeira fase de 1995;
+   - a derrota dupla de 1994.
+8. **Próximo:** Tajiquistão (`tjk-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `tjk-1` (Campeonato Tajique) — 23/12/2026
+
+1. **Feito:** Campeonato Tajique (`tjk-1`, Higher League / Ligai Olii), 35 edições (1992 a 2026), 2.944 jogos, 56 clubes (todos TJK), 1.415 gols com autor, sem cartões. Fontes: RSSSF (`tablest/`, 35 páginas), ogol (`liga-tajiquistao`, 2011 a 2026), Wikipédia em inglês (temporadas e artigos dos clubes). Jogos completos em 2005 e de 2007 em diante (2004 com 176 de 180, sem datas); parciais de 1997 a 2003 e em 2006; só a tabela de 1992 a 1996; 2011 pelo ogol. Artilheiro pela soma dos autores em 2022, 2025 e 2026.
+2. **Commit:** 7b354562 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `tjk-1: 35 edições, 2944 jogos, 56 clubes novos -> OK`.
+4. **Ao agente 1 (banco e painel):** carregar o `tjk-1`. País novo: TJK (Tajiquistão, AFC; bandeira). Casos especiais: 2022 e 2023 com duas fases ("Fase regular" e "Fase final" em dois grupos, a classificação pelos grupos, com os pontos acumulados); a derrota dada aos dois sem placar (`resultado_especial` = awd, sem gols) em 1999, 2004 e 2012; edições só com a tabela (1992 a 1996) e com jogos incompletos (1997 a 2004 e 2006); 1992 a 1994 com 2 pontos por vitória; 2004 sem datas.
+5. **Decisões:** do Guilherme: opção A; 1995 com o Pamir campeão; 2022 e 2023 numa edição só; 2000, 2009 e 2013 pela tabela da RSSSF (em 2009 a RSSSF dá 0-3 os jogos restantes do Spitamen, não anula). Do agente (D-29 a, motivos no `clubes_tjk.py`): o Pamir Dushanbe de 1992 a 1995 é outro clube do CSKA Pamir (dissolvido em 1996, recriado em 1997; a Wikipédia junta os dois e dá a ele os 2 títulos: **a confirmar**); CSKA Dushanbe separado; Vakhsh = Khatlon; Barkchi = Energetik; Istaravshan e Hulbuk Vose um clube só apesar das paradas (**a confirmar**); Daleron-Uroteppa, Lokomotiv-Pamir, Eskhata e Oriyono separados.
+6. **Não deu:** os jogos de 1992 a 1996 e boa parte de 1997 a 2003 e 2006 (nenhuma fonte acessível; jornais da época ou a federação); 2011 sem segunda fonte (os jogos do ogol não fecham a tabela em 3 clubes); autores fora de 2000, 2022, 2025 e 2026 (fft.tj, transfermarkt); cartões.
+7. **Onde a revisão deve olhar primeiro:** a identidade do Pamir x CSKA Pamir (quem fica com os títulos de 1992 e 1995); 2011 (jogos do ogol, `explicacoes.TABELA_RSSSF["2011"]`); os 4 mandos de 2017 corrigidos pela matriz e pelo ogol; 2022 e 2023 (`parte2.py`); 1993 (o Khulbuk com 30 jogos e 7-6-15).
+8. **Próximo:** Bangladesh (`ban-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `ban-1` (Campeonato Bangladês) — 23/12/2026
+
+1. **Feito:** Campeonato Bangladês (`ban-1`), de 1948 a 2025/26 (opção A).
+   - Números: 71 edições, 3.232 jogos, 55 clubes, 2.878 gols com autor, sem cartões.
+   - Fontes:
+     - RSSSF (tablesb/): 2.232 jogos;
+     - Wikipédia em inglês: 868 jogos, das fichas de 1962 a 1966 e 1969 e da matriz de 1997/98; mais as tabelas e os clubes;
+     - ogol (liga-bangladexe): 132 jogos, a 2010/11 inteira (o 1º turno confere com a RSSSF, o 2º só pelo ogol); nas outras temporadas, só confere.
+   - O que há em cada período:
+     - só o campeão em 29 edições: 1949 a 1961, 1967, 1968, 1970 e 1973 a 1983. 1948 tem os participantes; 1972 não tem nada;
+     - só a tabela: 1984 a 1996 e 2012. 1987 tem o jogo extra do título, e 2001 só as tabelas da Wikipédia;
+     - jogos: 1962 a 1966 e 1969, de 1997/98 a 2005 (1997/98 a 2002 em fases) e de 2007 a 2025/26, menos 2012 (2020 até a parada).
+2. **Commit:** 33a0b02e (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `ban-1: 71 edições, 3232 jogos, 55 clubes novos -> OK`.
+4. **Ao agente 1:**
+   - **País novo: Bangladesh (BAN, AFC)**, em `paises.csv`; precisa da bandeira.
+   - Calendários do ogol em `data/cache/ogol-ban-1/`, para os escudos.
+   - Campos vazios:
+     - edições só com o campeão: sem fases e sem classificação;
+     - edições só com a tabela: sem jogos;
+     - 1948: classificação só com os participantes;
+     - 1973 e 1981: vice vazio;
+     - 123 jogos sem data: a matriz de 1997/98 sem os "Known results", a 2ª fase de 1997/98 e algumas rodadas de Dhaka.
+   - 2000 a 2002: `ajuste_pontos` tem o ponto a mais das vitórias nos pênaltis.
+   - Jogos sem placar com vencedor (`awd`): os "bt" e os W.O. das fichas. Em 2000, um empate sem placar ("drw").
+   - Hora só nos jogos do ogol.
+5. **Decisões:**
+   - Identidade (D-29 a):
+     - Abahani de Dhaka = Abahani KC;
+     - Dhanmondi SC = Dhanmondi Club = Lt. Sheikh Jamal Dhanmondi Club (o nome de 08/05/2026 é Dhanmondi Sports Club);
+     - Team BJMC = EPIDC/BIDC/BJIC;
+     - Bangladesh Police = Police AC;
+     - PWD SC = B.P.W.D.; BG Press = EGP Press; Bangladesh Railway = P.E. Railway; Border Guard Bangladesh = EP Rifles;
+     - três Abahani e dois Mohammedan separados, com a cidade no nome.
+   - Rótulos: os da lista da RSSSF, que batem com as datas; só a "2004/05" virou "2005".
+   - Correções com prova (explicacoes.py):
+     - os gols de 1994 e 1996, que a própria RSSSF marca como errados;
+     - o placar dado de 2003/04;
+     - o jogo repetido de 1999;
+     - o jogo abandonado e repetido de 1997/98 na matriz;
+     - o 1987 anulado;
+     - as grafias dos autores;
+     - o vice de 1962.
+   - O ogol junta os dois Mohammedan (2008/09 a 2010/11): qual é qual sai da RSSSF, em 42 jogos.
+   - **A confirmar com o Guilherme:** o vice de 1962 (Dhaka Wanderers, pela tabela; a RSSSF dá o Mohammedan), o nome "Dhanmondi SC" e Police AC = Bangladesh Police.
+6. **Não deu:**
+   - 29 edições só com o campeão, e de 1984 a 1996 sem jogos.
+   - 1969 não fecha (121 fichas para 124 jogos); 1964 a 1966 sem tabela publicada.
+   - 1997/98: a tabela da 1ª fase da RSSSF não fecha em si, e o rebaixamento tem 5 de 10 jogos.
+   - 1999: o rebaixamento só até a 12ª rodada.
+   - 2001 e 2012: só tabelas.
+   - Pontos sem explicação: Muktijoddha +1 (1996) e Abahani -3 (1997/98).
+   - Fontes que resolveriam: o arquivo do Pakistan Observer e do Bangladesh Observer (gpa.eastview.com), a Daily Star e o arquivo da BFF.
+7. **Onde a revisão deve olhar primeiro:**
+   - as fichas de 1962 a 1969 (o que ficou de fora e as tabelas calculadas de 1964 a 1966);
+   - 1997/98 a 2002 (parte2.py, as fases e a classificação pela última fase);
+   - a separação dos dois Mohammedan no ogol de 2010/11;
+   - o vice de 1962;
+   - os 319 avisos de "mesmo mando repetido": campo neutro nos anos 60 e três turnos em 2013/14.
+8. **Próximo:** Filipinas (`phi-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `phi-1` (Campeonato Filipino) — 23/12/2026
+
+1. **Feito.**
+   - Campeonato Filipino (`phi-1`, país PHI, novo; AFC): 8 edições da Philippines Football League (2017, 2018, 2019, 2020, 2022/23, 2024, 2024/25, 2025/26), 694 jogos e 21 clubes, todos novos.
+   - Gols com autor: 5 (só a final de 2017). Sem cartões. Artilheiro das 8 edições pela Wikipédia.
+   - Fontes: a RSSSF (base: todas as tabelas e todos os jogos com data e rodada), o ogol (conferência) e a Wikipédia (matriz, tabela, artilheiros e os artigos dos clubes).
+   - Títulos: United City 4 (inclui o Ceres-Negros), Kaya-Iloilo 3, Manila Digger 1.
+2. **Commit:** 8b6bf073 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `phi-1: 8 edições, 694 jogos, 21 clubes novos -> OK`. Varredura: 158 "mesmo mando repetido na fase" (temporadas de quatro e cinco turnos, esperado) e 2 "pontos fora de ordem" (2017 pela Final Series; 2022/23 com o ADT fora da classificação).
+4. **Ao agente 1 (banco e painel):**
+   - país novo PHI (Filipinas, AFC): baixar a bandeira;
+   - 2017 tem semifinais em ida e volta, disputa do 3º lugar e final;
+   - 2025/26 tem a segunda fase em dois grupos ("Grupo do título" e "Grupo de classificação") com os pontos acumulados;
+   - 2022/23 tem dois clubes fora da classificação (6º e 7º, com a nota);
+   - estádio e cidade nos jogos de 2024/25 e 2025/26 e no mata-mata de 2017;
+   - `clubes.csv` com a coluna `observacao` (a cidade de cada época);
+   - não há rebaixamento.
+5. **Decisões:**
+   - Escopo A aprovado em 23/12: 2017 com o campeão da Final Series; 2025/26 com os dois grupos; 2024/25 sem a Final Series.
+   - Do agente:
+     - identidade pela D-29 a (United City = Ceres-Negros; Loyola = Meralco Manila; Aguilas-UMak = Davao Aguilas; Maharlika, Kaya, Mendiola e Global pelas trocas de nome e de cidade);
+     - o ADT e o Philippine Youth National Team separados, a confirmar;
+     - os nomes "Loyola (Filipinas)", "Philippine Air Force" e "Philippine Army" (os curtos já existem no banco);
+     - os 6 jogos não jogados do Global Cebu em 2019 como dados 0-3 (a RSSSF presume, e as duas tabelas contam assim);
+     - a data marcada nos jogos dados do ADT em 2022/23;
+     - o mando de 5 jogos de 2024/25 pelo ogol e pela Wikipédia, que concordam contra a RSSSF.
+6. **Não deu:**
+   - os autores e os cartões (só a final de 2017);
+   - o mando dos dois Mendiola x Kaya-Iloilo do returno de 2022/23 (a RSSSF e a Wikipédia divergem, e não há ogol);
+   - o Kaya-Iloilo x United City de 18/09/2019 (0-2 x 0-1) sem terceira fonte;
+   - o ogol de 2017 (só a Final Series) e o de 2022/23 (vazio).
+   O site da PFL, o Matchday.ph ou o transfermarkt resolveriam.
+7. **Onde a revisão deve olhar primeiro:**
+   - o mando de 2024/25: 5 jogos virados. O Kaya-Iloilo fica em casa nos dois jogos contra o Philippine Youth National Team (19/01, pela RSSSF e pelo ogol; 09/02, pelo ogol e pela Wikipédia);
+   - os 6 jogos presumidos de 2019;
+   - a identidade Loyola = Meralco Manila e a separação ADT x Philippine Youth National Team;
+   - o artilheiro de 2017 (a contagem da Wikipédia pode somar a Final Series).
+8. **Próximo:** o lote 3 (Taipé Chinesa, Síria, Mianmar, Mongólia, Butão, Coreia do Norte, Maldivas), escopos aprovados em 23/12, em coleta.

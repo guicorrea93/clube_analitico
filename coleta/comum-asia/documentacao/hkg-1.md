@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2707 (2707 com placar); **gols:** 9294; **gols com autor:** 4055 (44%); **cartões:** 0.
 - **Clubes:** 122; **artilheiros:** 12 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 98 edições; **tabelas publicadas guardadas para conferência:** 1091 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 56a20e18.
 - **Observação da competição:** liga desde 1908/09 (Hong Kong First Division League até 2013/14; Hong Kong Premier League de 2014/15 em diante); de 1942 a 1945 não houve campeonato (a guerra); antes de 1995/96 só as tabelas (e o campeão nos anos sem tabela); a federação só reconhece os títulos desde 1945 (RSSSF), mas os de antes da guerra entram, como na Wikipédia e no South China
 
 ## 2. Edições, fontes e regras
