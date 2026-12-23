@@ -1,0 +1,16 @@
+{
+ "slug": "ind-1",
+ "nome": "Campeonato Indiano",
+ "nome_curto": "Indiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "IND",
+ "pais_nome": "Índia",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Indiano",
+ "menu_painel": "Índia · 1ª divisão",
+ "do_painel": "do Campeonato Indiano",
+ "o_painel": "o Campeonato Indiano",
+ "observacao": "a liga nacional desde 1996/97: a National Football League (1996/97 a 2006/07), a I-League (2007/08 a 2021/22) e a Indian Super League (desde 2014; não oficial de 2014 a 2016); de 2017/18 a 2021/22 as duas ligas dividiram o 1º nível e cada uma é uma edição da temporada (\"2017/18 I-League\" e \"2017/18 ISL\"); desde 2022/23 a ISL é a única 1ª divisão"
+}

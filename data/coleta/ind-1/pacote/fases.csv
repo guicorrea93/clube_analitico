@@ -1,0 +1,68 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1996/97,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1996/97,2,Segunda fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1997/98,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1998/99,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1998/99,2,Segunda fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1999/00,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2000/01,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2001/02,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2002/03,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2003/04,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2004/05,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2005/06,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2006/07,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2007/08,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2008/09,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2009/10,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2010/11,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2011/12,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2012/13,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2013/14,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2014,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2014,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2014,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2014/15,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2015,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2015,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2015,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2015/16,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2016,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2016,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2016,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2016/17,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2017/18 I-League,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2017/18 ISL,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2017/18 ISL,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2017/18 ISL,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2018/19 I-League,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2018/19 ISL,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2018/19 ISL,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2018/19 ISL,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2019/20 I-League,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2019/20 ISL,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2019/20 ISL,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2019/20 ISL,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2020/21 I-League,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2020/21 I-League,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2020/21 ISL,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2020/21 ISL,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2020/21 ISL,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2021/22 I-League,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2021/22 I-League,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2021/22 ISL,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2021/22 ISL,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2021/22 ISL,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2022/23,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2022/23,2,Eliminatória,mata_mata,,jogo_unico,prorrogação e pênaltis
+2022/23,3,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2022/23,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2023/24,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2023/24,2,Eliminatória,mata_mata,,jogo_unico,prorrogação e pênaltis
+2023/24,3,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2023/24,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2024/25,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2024/25,2,Eliminatória,mata_mata,,jogo_unico,prorrogação e pênaltis
+2024/25,3,Semifinais,mata_mata,,ida_volta,"gols no agregado, prorrogação e pênaltis"
+2024/25,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2025/26,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"

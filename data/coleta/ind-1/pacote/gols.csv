@@ -1,0 +1,3084 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+199798-0002,Air India,Anthony Fernandes,25,,normal,RSSSF
+199798-0003,Air India,P J Jose,88,,normal,RSSSF
+199798-0004,FC Kochin,Mohammed Salissu,,,normal,RSSSF
+199798-0004,FC Kochin,I M Vijayan,,,normal,RSSSF
+199798-0004,East Bengal,Bhaichang Bhutia,,,normal,RSSSF
+199798-0006,Mohun Bagan,Dipendu Biswa,16,,normal,RSSSF
+199798-0006,Mohun Bagan,Chima Okiere,61,,normal,RSSSF
+199798-0006,Churchill Brothers,Rashit Jamal,44,,normal,RSSSF
+199798-0007,FC Kochin,Jo Paul Ancheri,,,normal,RSSSF
+199798-0007,FC Kochin,Mohammed Salissu,,,normal,RSSSF
+199798-0007,FC Kochin,Raman Vijayan,,,normal,RSSSF
+199798-0007,FC Kochin,I M Vijayan,,,normal,RSSSF
+199798-0008,Dempo,Francis Silviera,24,,normal,RSSSF
+199798-0011,Mohun Bagan,Satyajit Chatterjee,13,,normal,RSSSF
+199798-0012,Mahindra United,Herbert Philip,43,,normal,RSSSF
+199798-0014,Mohun Bagan,Chima Okiere,38,,normal,RSSSF
+199798-0014,Mohun Bagan,Dipendu Biswa,60,,normal,RSSSF
+199798-0014,East Bengal,Felix Ijabandenyi,59,,normal,RSSSF
+199798-0015,Air India,Khenteng Paite,14,,normal,RSSSF
+199798-0015,Churchill Brothers,Kasif Jamal,28,,normal,RSSSF
+199798-0016,Indian Bank,Sabir Pasha,49,,normal,RSSSF
+199798-0016,Indian Bank,Sabir Pasha,60,,normal,RSSSF
+199798-0017,FC Kochin,Jo Paul Ancheri,29,,normal,RSSSF
+199798-0018,Salgaocar,Jude Odegah,16,,normal,RSSSF
+199798-0018,Salgaocar,Bruno Coutinho,37,,normal,RSSSF
+199798-0018,Dempo,Camilo Gonsalves,90,,normal,RSSSF
+199798-0019,Churchill Brothers,Samuel Harineki,15,,normal,RSSSF
+199798-0019,Churchill Brothers,George Fernandes,53,,contra,RSSSF
+199798-0019,Churchill Brothers,Bibian Fernandes,84,,normal,RSSSF
+199798-0020,Air India,Khambiton Singh,18,,normal,RSSSF
+199798-0020,Air India,Jenanpen Subir Sinha,38,,normal,RSSSF
+199798-0020,Indian Bank,Amul Raj,33,,normal,RSSSF
+199798-0022,East Bengal,Renedy Singh,73,,normal,RSSSF
+199798-0023,Churchill Brothers,Chibuzor Nwakanma,68,,normal,RSSSF
+199798-0023,Salgaocar,Jude Odegah,13,,normal,RSSSF
+199798-0024,Mohun Bagan,Ranjan Dey,82,,normal,RSSSF
+199798-0024,Dempo,Franco Silveira,35,,normal,RSSSF
+199798-0025,East Bengal,Bhaichung Bhutia,10,,normal,RSSSF
+199798-0025,East Bengal,Bhaichung Bhutia,40,,normal,RSSSF
+199798-0025,East Bengal,Renedy Singh,12,,normal,RSSSF
+199798-0025,Dempo,Marcelo Antonio,44,,normal,RSSSF
+199798-0026,Mahindra United,Herbert Philip,23,,normal,RSSSF
+199798-0026,Mahindra United,Herbert Philip,55,,normal,RSSSF
+199798-0026,Air India,Anthony Fernandes,14,,normal,RSSSF
+199798-0026,Air India,Abbas Ali Rivzi,75,,normal,RSSSF
+199798-0027,FC Kochin,Anit Gosh,21,,normal,RSSSF
+199798-0027,FC Kochin,Anit Gosh,35,,normal,RSSSF
+199798-0027,FC Kochin,Raman Vijayan,60,,normal,RSSSF
+199798-0027,Churchill Brothers,Chibuzor,23,,normal,RSSSF
+199798-0027,Churchill Brothers,Samuel Harinkiy,54,,normal,RSSSF
+199798-0029,Salgaocar,Bruno Coutinho,4,,normal,RSSSF
+199798-0029,Salgaocar,S Venkatesh,33,,normal,RSSSF
+199798-0029,Salgaocar,S Venkatesh,60,,normal,RSSSF
+199798-0030,Air India,PJ Jose,67,,normal,RSSSF
+199798-0030,East Bengal,Bhaichung Bhutia,79,,normal,RSSSF
+199798-0031,Dempo,Francis Silveira,36,,normal,RSSSF
+199798-0031,Dempo,Gautam Ghosh,42,,normal,RSSSF
+199798-0031,Dempo,Gautam Ghosh,65,,normal,RSSSF
+199798-0031,Dempo,Gautam Ghosh,77,,normal,RSSSF
+199798-0031,Dempo,Mauricio Alfonso,80,,normal,RSSSF
+199798-0031,FC Kochin,Raman Vijayan,11,,normal,RSSSF
+199798-0031,FC Kochin,Mohammed Salissu,34,,normal,RSSSF
+199798-0031,FC Kochin,Carlton Vijayan,67,,normal,RSSSF
+199798-0032,JCT,Bhupinder Singh,43,,normal,RSSSF
+199798-0033,Mohun Bagan,Dipendu Biswa,27,,normal,RSSSF
+199798-0034,Churchill Brothers,Chibuzor Nwakanma,53,,normal,RSSSF
+199798-0035,Mohun Bagan,Chima Okiere,61,,normal,RSSSF
+199798-0036,Salgaocar,Francis Coleho,90,,normal,RSSSF
+199798-0037,Churchill Brothers,Samuel Harneiki,22,,normal,RSSSF
+199798-0037,Churchill Brothers,Khasit Jamal,83,,normal,RSSSF
+199798-0037,Dempo,Matthew Rodrigues,62,,normal,RSSSF
+199798-0038,Air India,Jacinto da Silva,45,,penalti,RSSSF
+199798-0039,Indian Bank,J Kumareshan,17,,normal,RSSSF
+199798-0039,Indian Bank,Selva Kumar,37,,normal,RSSSF
+199798-0041,Mohun Bagan,Dipendu Biswa,60,,normal,RSSSF
+199798-0041,Mohun Bagan,Chima Okiere,90,,normal,RSSSF
+199798-0042,JCT,Bhupinder Singh,1,,normal,RSSSF
+199798-0042,JCT,Hardip Singh,66,,normal,RSSSF
+199798-0042,JCT,DeSouza,72,,penalti,RSSSF
+199798-0042,Dempo,Antonio,5,,normal,RSSSF
+199798-0043,East Bengal,Somatai Shaiza,43,,normal,RSSSF
+199798-0044,FC Kochin,Raman Vijayan,57,,normal,RSSSF
+199798-0045,Air India,Khenthang Paite,38,,normal,RSSSF
+199798-0045,Air India,Nitin Shetty,79,,normal,RSSSF
+199798-0046,Indian Bank,Syed Sabir Pasha,64,,normal,RSSSF
+199798-0046,Indian Bank,Syed Sabir Pasha,75,,normal,RSSSF
+199798-0046,JCT,Emeka Achilefu,9,,normal,RSSSF
+199798-0046,JCT,Stephen Abrowei,89,,normal,RSSSF
+199798-0048,Dempo,Joao Soares,75,,normal,RSSSF
+199798-0048,Churchill Brothers,Chibuzor Nwakanma,45,,normal,RSSSF
+199798-0049,Air India,P J Jose,14,,normal,RSSSF
+199798-0049,JCT,Sukhder Singh,83,,normal,RSSSF
+199798-0050,Indian Bank,Akham Mahesh Singh,51,,normal,RSSSF
+199798-0050,Indian Bank,D C Nathaniel,70,,normal,RSSSF
+199798-0052,Mohun Bagan,Chima Okiere,61,,normal,RSSSF
+199798-0053,Churchill Brothers,Marcus Carvalho,5,,normal,RSSSF
+199798-0053,Churchill Brothers,Chibuzor,65,,normal,RSSSF
+199798-0054,JCT,Harjinder Singh,47,,normal,RSSSF
+199798-0054,Dempo,Marcelo Antonio,63,,normal,RSSSF
+199798-0056,Salgaocar,Omolaja Olaleklan,22,,normal,RSSSF
+199798-0058,Salgaocar,Robert Fernandes,4,,normal,RSSSF
+199798-0058,Salgaocar,Amir Abbas,17,,normal,RSSSF
+199798-0058,Salgaocar,Omolaja Olalekan,58,,normal,RSSSF
+199798-0058,Mahindra United,Khalid Jamil,90,,normal,RSSSF
+199798-0059,Dempo,Francis Silveira,10,,normal,RSSSF
+199798-0059,Dempo,Marcelo Antonio,62,,normal,RSSSF
+199798-0059,Indian Bank,Amal Raj,34,,penalti,RSSSF
+199798-0060,JCT,Stephen Abarowei,63,,normal,RSSSF
+199798-0060,Churchill Brothers,Marcus Carvalho,35,,normal,RSSSF
+199798-0061,Dempo,Francis Silveira,32,,normal,RSSSF
+199798-0063,Churchill Brothers,Chibuzor Nwakama,55,,normal,RSSSF
+199798-0063,Mohun Bagan,David Dako,45,,normal,RSSSF
+199798-0064,Salgaocar,Olalekan Omolaja,87,,normal,RSSSF
+199798-0065,East Bengal,Somatai Shaiza,78,,penalti,RSSSF
+199798-0067,JCT,Hardip Singh,28,,normal,RSSSF
+199798-0067,FC Kochin,Jo Paul Ancheri,90,,normal,RSSSF
+199798-0069,Dempo,Marcelo Antonio,53,,normal,RSSSF
+199798-0071,JCT,Stephan Abarowei,29,,normal,RSSSF
+199798-0071,JCT,Stephan Abarowei,36,,normal,RSSSF
+199798-0071,JCT,Emeka Achilefu,32,,normal,RSSSF
+199798-0071,JCT,Emeka Achilefu,45,,normal,RSSSF
+199798-0074,Mohun Bagan,Chima Okiere,9,,normal,RSSSF
+199798-0075,Air India,Abbas Ali-Rivzi,57,,normal,RSSSF
+199798-0075,Air India,P J Jose,80,,normal,RSSSF
+199798-0075,Mahindra United,Khalid Jamal,45,,normal,RSSSF
+199798-0076,FC Kochin,IM Vijayan,,,normal,RSSSF
+199798-0076,FC Kochin,Raman Vijayan,,,normal,RSSSF
+199798-0076,FC Kochin,Mohammed Salissu,,,normal,RSSSF
+199798-0076,Churchill Brothers,Khasif Jamal,,,normal,RSSSF
+199798-0078,Air India,P J Jose,,,normal,RSSSF
+199798-0078,Indian Bank,Mahesh Singh,,,normal,RSSSF
+199798-0079,Indian Bank,Karunakur Raj,2,,normal,RSSSF
+199798-0081,Salgaocar,Omolaja Olalekan,50,,penalti,RSSSF
+199798-0082,Air India,Lolendra Singh,45,,normal,RSSSF
+199798-0082,Air India,Subir Sinha,88,,penalti,RSSSF
+199798-0082,Mohun Bagan,P J Jose,43,,normal,RSSSF
+199798-0082,Mohun Bagan,Roshan Pereira,66,,normal,RSSSF
+199798-0083,East Bengal,Bhaichung Bhutia,90,,normal,RSSSF
+199798-0085,Air India,Nitan Shetty,85,,normal,RSSSF
+199798-0085,East Bengal,Bhaichung Bhutia,13,,normal,RSSSF
+199798-0085,East Bengal,Abayomi Telix,67,,normal,RSSSF
+199798-0086,Mohun Bagan,Chima OKiere,45,,penalti,RSSSF
+199798-0086,Mohun Bagan,Chima OKiere,77,,normal,RSSSF
+199798-0086,Mohun Bagan,Chima OKiere,89,,normal,RSSSF
+199798-0088,Indian Bank,Bobby Hamilton,2,,normal,RSSSF
+199798-0088,Indian Bank,Anandu Rajan,60,,normal,RSSSF
+199798-0088,Indian Bank,Akham Mahesh Singh,61,,normal,RSSSF
+199798-0088,Churchill Brothers,Kasif Jamal,34,,normal,RSSSF
+199798-0088,Churchill Brothers,Raton Singh,41,,normal,RSSSF
+199798-0088,Churchill Brothers,Chibuzor,79,,normal,RSSSF
+199798-0090,JCT,Hardip Singh,60,,normal,RSSSF
+199798-0090,JCT,Bhupinder Singh,85,,normal,RSSSF
+199798-0090,JCT,Bhupinder Singh,88,,normal,RSSSF
+199899-0002,Tollygunge Agragami,Biswarup Biswas,63,,normal,RSSSF
+199899-0002,Tollygunge Agragami,Roshan Pereira,85,,normal,RSSSF
+199899-0002,Tollygunge Agragami,Roshan Pereira,87,,normal,RSSSF
+199899-0004,Dempo,Henry Okara,8,,normal,RSSSF
+199899-0004,Dempo,Joao Soares,15,,normal,RSSSF
+199899-0004,JCT,Hardip Gill,60,,normal,RSSSF
+199899-0005,Mohun Bagan,IM Vijayan,59,,normal,RSSSF
+199899-0005,Mohun Bagan,IM Vijayan,62,,normal,RSSSF
+199899-0006,Tollygunge Agragami,Felix Abayomi,1,,normal,RSSSF
+199899-0006,Churchill Brothers,Cyril Barreto,42,,normal,RSSSF
+199899-0007,Air India,Khalid Jameel,2,,normal,RSSSF
+199899-0007,Air India,Subir Sinha,84,,normal,RSSSF
+199899-0007,JCT,Hardip Sangha,37,,normal,RSSSF
+199899-0007,JCT,Jasbir Singh,39,,normal,RSSSF
+199899-0007,JCT,Hardip Gill,68,,normal,RSSSF
+199899-0008,Mohun Bagan,Khemtang Paite,6,,normal,RSSSF
+199899-0008,Churchill Brothers,Cyril Barreto,37,,normal,RSSSF
+199899-0009,Tollygunge Agragami,Chibuzor,44,,normal,RSSSF
+199899-0010,Mohun Bagan,IM Vijayan,,,normal,RSSSF
+199899-0010,Dempo,Francis Silveira,,,normal,RSSSF
+199899-0011,Churchill Brothers,Jose Martin,38,,normal,RSSSF
+199899-0011,Churchill Brothers,Philip Mensah,42,,normal,RSSSF
+199899-0011,Churchill Brothers,Philip Mensah,52,,normal,RSSSF
+199899-0011,Churchill Brothers,Cyril Barreto,72,,normal,RSSSF
+199899-0011,Churchill Brothers,Cyril Barreto,88,,normal,RSSSF
+199899-0011,Air India,Taposh Ghosh,90,,normal,RSSSF
+199899-0013,Air India,Godfrey Pereira,78,,normal,RSSSF
+199899-0015,Churchill Brothers,Somatai Shaiza,80,,normal,RSSSF
+199899-0015,JCT,Hardip Gill,50,,normal,RSSSF
+199899-0016,Mohun Bagan,Khemtang Paite,30,,normal,RSSSF
+199899-0016,JCT,Jasbir Singh,36,,normal,RSSSF
+199899-0016,JCT,Sukhjit Singh,85,,normal,RSSSF
+199899-0018,Churchill Brothers,Philip Mensah,57,,normal,RSSSF
+199899-0018,Churchill Brothers,Philip Mensah,65,,normal,RSSSF
+199899-0018,Dempo,Francis Silveira,25,,normal,RSSSF
+199899-0019,Tollygunge Agragami,Chibuzor,80,,normal,RSSSF
+199899-0019,Mohun Bagan,Jo Paul Ancheri,44,,normal,RSSSF
+199899-0019,Mohun Bagan,Chima Okerie,48,,normal,RSSSF
+199899-0019,Mohun Bagan,RP Singh,49,,normal,RSSSF
+199899-0020,JCT,Hardip Gill,18,,normal,RSSSF
+199899-0021,Dempo,Joao Soares,55,,normal,RSSSF
+199899-0022,Mohun Bagan,Chima Okerie,45,,normal,RSSSF
+199899-0023,JCT,Hardip Singh,10,,normal,RSSSF
+199899-0023,Dempo,Francis Silveira,61,,normal,RSSSF
+199899-0024,Churchill Brothers,Philip Mensah,54,,normal,RSSSF
+199899-0024,Churchill Brothers,Philip Mensah,70,,normal,RSSSF
+199899-0024,Churchill Brothers,Cyril Barreto,86,,normal,RSSSF
+199899-0024,Tollygunge Agragami,Roshan Pereira,22,,normal,RSSSF
+199899-0025,Churchill Brothers,Jose Martin,15,,normal,RSSSF
+199899-0025,Churchill Brothers,Jose Martin,48,,normal,RSSSF
+199899-0025,Mohun Bagan,Jo Paul Ancheri,46,,normal,RSSSF
+199899-0025,Mohun Bagan,Satyabrata Bhowmick,82,,normal,RSSSF
+199899-0026,JCT,Deepak Mondal,67,,normal,RSSSF
+199899-0026,JCT,Hardip Sangha,77,,normal,RSSSF
+199899-0027,Tollygunge Agragami,Chibuzor,5,,normal,RSSSF
+199899-0028,Mohun Bagan,Jo Paul Ancheri,18,,normal,RSSSF
+199899-0028,Mohun Bagan,Jo Paul Ancheri,45,,normal,RSSSF
+199899-0028,Mohun Bagan,Satyajit Chatterjee,65,,normal,RSSSF
+199899-0029,Air India,Nitin Shetty,86,,normal,RSSSF
+199899-0030,Tollygunge Agragami,Prodyut Singh,62,,normal,RSSSF
+199899-0030,JCT,Surjit Singh,35,,normal,RSSSF
+199899-0031,ITI,Aleksey Drobotov,23,,normal,RSSSF
+199899-0032,Salgaocar,Bruno Coutinho,19,,normal,RSSSF
+199899-0032,Salgaocar,Venkatesh,25,,normal,RSSSF
+199899-0032,Salgaocar,Jude Odegah,57,,normal,RSSSF
+199899-0033,East Bengal,Baichung Bhutia,35,,normal,RSSSF
+199899-0033,East Bengal,Baichung Bhutia,87,,normal,RSSSF
+199899-0035,FC Kochin,Wilson,9,,normal,RSSSF
+199899-0035,FC Kochin,Jomo,45,,normal,RSSSF
+199899-0035,FC Kochin,Shafeeq,62,,normal,RSSSF
+199899-0035,FC Kochin,Shafeeq,80,,normal,RSSSF
+199899-0035,FC Kochin,Najeeb,90,,normal,RSSSF
+199899-0035,Indian Bank,Fatai,25,,normal,RSSSF
+199899-0036,ITI,Susanta Majumdar,,,contra,RSSSF
+199899-0036,Mahindra United,Shamzi Raza,50,,normal,RSSSF
+199899-0036,Mahindra United,Manjeet Singh,82,,normal,RSSSF
+199899-0037,Indian Bank,Syed Minhajul Islam,74,,normal,RSSSF
+199899-0037,Indian Bank,Syed Shabir Pasha,89,,normal,RSSSF
+199899-0038,FC Kochin,Mir Farooq Hyder,25,,normal,RSSSF
+199899-0038,FC Kochin,Nitin Pradhan,80,,normal,RSSSF
+199899-0038,Salgaocar,Bruno Coutinho,29,,normal,RSSSF
+199899-0038,Salgaocar,Alvito D'Cunha,72,,normal,RSSSF
+199899-0040,Salgaocar,Bruno Coutinho,49,,normal,RSSSF
+199899-0040,Salgaocar,Venkatesh,65,,normal,RSSSF
+199899-0040,Salgaocar,Shabir Ali Mondal,76,,normal,RSSSF
+199899-0041,Indian Bank,Syed Shabir Pasha,,,normal,RSSSF
+199899-0041,East Bengal,Raman Vijayan,35,,normal,RSSSF
+199899-0041,East Bengal,Raman Vijayan,81,,normal,RSSSF
+199899-0042,FC Kochin,K Naushad,72,,normal,RSSSF
+199899-0042,FC Kochin,Nitin Pradhan,81,,normal,RSSSF
+199899-0043,Indian Bank,David Gerald,,,normal,RSSSF
+199899-0044,East Bengal,Baichung Bhutia,16,,normal,RSSSF
+199899-0044,East Bengal,Dipendu Biswas,86,,normal,RSSSF
+199899-0046,FC Kochin,Md Najeeb,5,,normal,RSSSF
+199899-0046,East Bengal,Raman Vijayan,36,,normal,RSSSF
+199899-0046,East Bengal,Baichung Bhutia,40,,normal,RSSSF
+199899-0046,East Bengal,Baichung Bhutia,60,,normal,RSSSF
+199899-0047,Mahindra United,Md Shakeel,89,,normal,RSSSF
+199899-0047,Salgaocar,William Inganga,45,,normal,RSSSF
+199899-0048,Indian Bank,David Gerald,44,,normal,RSSSF
+199899-0048,Indian Bank,Anton Silva,88,,normal,RSSSF
+199899-0048,ITI,Kiril Keker,39,,normal,RSSSF
+199899-0048,ITI,Aleksey Drobotov,55,,normal,RSSSF
+199899-0049,FC Kochin,Nitin Pradhan,24,,normal,RSSSF
+199899-0049,FC Kochin,Karunakar Raj,85,,normal,RSSSF
+199899-0049,FC Kochin,Md Najeeb,90,,normal,RSSSF
+199899-0050,East Bengal,Raman Vijayan,36,,normal,RSSSF
+199899-0051,Mahindra United,Manjeet Singh,15,,normal,RSSSF
+199899-0051,Mahindra United,Manjeet Singh,42,,normal,RSSSF
+199899-0051,Mahindra United,Manjeet Singh,53,,normal,RSSSF
+199899-0051,Mahindra United,Manjeet Singh,87,,normal,RSSSF
+199899-0051,Mahindra United,Sanjay Rawal,21,,normal,RSSSF
+199899-0051,Mahindra United,Rajesh Pandey,22,,normal,RSSSF
+199899-0052,Mahindra United,Manjeet Singh,13,,normal,RSSSF
+199899-0052,Mahindra United,Manjeet Singh,18,,normal,RSSSF
+199899-0052,Mahindra United,Shamshi Raza,59,,normal,RSSSF
+199899-0052,Mahindra United,Khalid Siddique,89,,normal,RSSSF
+199899-0052,Indian Bank,Anton Silva,12,,normal,RSSSF
+199899-0052,Indian Bank,Syed Shabir Pasha,35,,normal,RSSSF
+199899-0052,Indian Bank,Selva Kumar,37,,normal,RSSSF
+199899-0053,Salgaocar,Venkatesh,7,,normal,RSSSF
+199899-0053,Salgaocar,Habib Adenkule,75,,normal,RSSSF
+199899-0053,FC Kochin,Md Najeeb,53,,normal,RSSSF
+199899-0053,FC Kochin,Md Najeeb,58,,normal,RSSSF
+199899-0054,East Bengal,Emmanuel Opoku,2,,normal,RSSSF
+199899-0054,East Bengal,Raman Vijayan,56,,normal,RSSSF
+199899-0055,East Bengal,Raman Vijayan,29,,normal,RSSSF
+199899-0055,East Bengal,Raman Vijayan,57,,normal,RSSSF
+199899-0055,East Bengal,Bijen Singh,44,,normal,RSSSF
+199899-0056,Salgaocar,Venkatesh,39,,normal,RSSSF
+199899-0057,FC Kochin,Nitin Pradhan,32,,normal,RSSSF
+199899-0058,East Bengal,Raman Vijayan,27,,normal,RSSSF
+199899-0058,East Bengal,Dipendu Biswas,60,,normal,RSSSF
+199899-0058,East Bengal,Dipendu Biswas,70,,normal,RSSSF
+199899-0058,East Bengal,Emmanuel Opoku,71,,normal,RSSSF
+199899-0059,Salgaocar,Bruno Coutinho,23,,normal,RSSSF
+199899-0059,Salgaocar,Bruno Coutinho,82,,normal,RSSSF
+199899-0059,Salgaocar,Alvito D'Cunha,35,,normal,RSSSF
+199899-0059,Salgaocar,Jude Odegah,72,,normal,RSSSF
+199899-0059,Salgaocar,William Inganga,89,,normal,RSSSF
+199899-0059,Indian Bank,Amalraj,74,,normal,RSSSF
+199899-0060,ITI,Einstein Abraham,76,,normal,RSSSF
+199899-0062,FC Kochin,Noel Wilson,5,,normal,RSSSF
+199899-0062,East Bengal,Emmanuel Opoku,32,,normal,RSSSF
+199899-0062,East Bengal,Baichung Bhutia,55,,normal,RSSSF
+199899-0063,Churchill Brothers,Osumani Hussein,87,,normal,RSSSF
+199899-0063,Salgaocar,Alvito D´Cunha,3,,normal,RSSSF
+199899-0065,Churchill Brothers,Somatai Shaiza,17,,normal,RSSSF
+199899-0065,Churchill Brothers,Somatai Shaiza,90,,normal,RSSSF
+199899-0066,Salgaocar,Bruno Coutinho,59,,normal,RSSSF
+199899-0066,Salgaocar,Jules Alberto,61,,normal,RSSSF
+199899-0066,Salgaocar,Shabir Ali Mondal,90,,normal,RSSSF
+199899-0067,Mohun Bagan,IM Vijayan,63,,normal,RSSSF
+199899-0068,Churchill Brothers,Mario Soares,20,,normal,RSSSF
+199899-0068,Churchill Brothers,Philip Mensah,29,,normal,RSSSF
+199899-0069,Salgaocar,Alvito D´Cunha,51,,normal,RSSSF
+199899-0069,Salgaocar,Bruno Coutinho,54,,normal,RSSSF
+199899-0069,East Bengal,Dipendu Biswas,75,,normal,RSSSF
+199899-0070,Churchill Brothers,Philip Mensah,19,,normal,RSSSF
+199899-0070,Churchill Brothers,Philip Mensah,26,,normal,RSSSF
+199899-0071,Salgaocar,Augustine Rodrigues,90,,normal,RSSSF
+199899-0071,JCT,Hardip Gill,77,,normal,RSSSF
+199899-0072,East Bengal,Saroj Das,87,,normal,RSSSF
+199899-0072,Mohun Bagan,Jo Paul Ancheri,77,,normal,RSSSF
+199899-0073,Churchill Brothers,Philip Mensah,48,,normal,RSSSF
+199899-0073,East Bengal,Ranjan Dey,23,,normal,RSSSF
+199899-0074,JCT,Surjit Singh,45,,normal,RSSSF
+199899-0074,FC Kochin,Md Najeeb,30,,normal,RSSSF
+199899-0075,Salgaocar,S Venkatesh,26,,normal,RSSSF
+199899-0075,Salgaocar,Jules Alberto,28,,normal,RSSSF
+199899-0075,Salgaocar,Bruno Coutinho,54,,normal,RSSSF
+199899-0075,Mohun Bagan,IM Vijayan,22,,normal,RSSSF
+199899-0076,JCT,Jasbir Singh,19,,normal,RSSSF
+199899-0076,JCT,Surjit Singh,42,,normal,RSSSF
+199899-0076,JCT,Surjit Singh,87,,normal,RSSSF
+199899-0076,JCT,Daljit Singh,75,,normal,RSSSF
+199899-0076,JCT,Hardip Saini,79,,normal,RSSSF
+199899-0077,Salgaocar,Alvito D´Cunha,45,,normal,RSSSF
+199899-0078,East Bengal,Dipendu Biswas,32,,normal,RSSSF
+199899-0078,East Bengal,Carlton Chapman,64,,normal,RSSSF
+199899-0081,East Bengal,Dipendu Biswas,44,,normal,RSSSF
+199899-0081,East Bengal,Suley Musah,55,,normal,RSSSF
+199899-0081,Salgaocar,Jules Alberto,26,,normal,RSSSF
+199899-0082,Mohun Bagan,Satyajit Chatterjee,41,,normal,RSSSF
+199899-0082,JCT,Surjit Singh,59,,normal,RSSSF
+199899-0083,East Bengal,Raman Vijayan,81,,normal,RSSSF
+199899-0083,FC Kochin,Kaustav Ghosh,90,,normal,RSSSF
+199899-0084,Salgaocar,Jules Alberto,56,,normal,RSSSF
+199899-0084,Salgaocar,Domingos Vas,76,,normal,RSSSF
+199899-0085,East Bengal,Raman Vijayan,23,,normal,RSSSF
+199899-0085,East Bengal,Emmanuel Opoku,63,,normal,RSSSF
+199899-0086,Salgaocar,Shabir Ali Mondal,81,,normal,RSSSF
+199899-0087,Churchill Brothers,Mario Soares,7,,normal,RSSSF
+199899-0087,Churchill Brothers,Philip Mensah,35,,normal,RSSSF
+199899-0087,Churchill Brothers,KV Dhanesh,87,,contra,RSSSF
+199899-0088,Salgaocar,Shabir Ali Mondal,37,,normal,RSSSF
+199899-0088,Salgaocar,Bruno Coutinho,80,,normal,RSSSF
+199899-0089,Mohun Bagan,Adebayo Gbadabo,74,,normal,RSSSF
+199899-0090,East Bengal,Baichung Bhutia,71,,normal,RSSSF
+199899-0090,East Bengal,Suley Musah,84,,normal,RSSSF
+199899-0090,Churchill Brothers,Somazai Shaiza,7,,normal,RSSSF
+199900-0001,Salgaocar,Dennis Cabral,29,,normal,RSSSF
+199900-0002,Mohun Bagan,Abdul Khalique,75,,normal,RSSSF
+199900-0003,Tollygunge Agragami,Chandan Das,29,,normal,RSSSF
+199900-0005,Churchill Brothers,Teononio Fernandes,25,,contra,RSSSF
+199900-0005,Churchill Brothers,Francis Silveira,50,,normal,RSSSF
+199900-0005,Churchill Brothers,Francis Silveira,60,,normal,RSSSF
+199900-0005,Churchill Brothers,Francis Silveira,84,,normal,RSSSF
+199900-0005,Churchill Brothers,Roque Barreto,89,,normal,RSSSF
+199900-0006,JCT,Hardip Sangha,43,,normal,RSSSF
+199900-0006,JCT,Hardip Saini,87,,normal,RSSSF
+199900-0006,Mohun Bagan,Kausif Jamal,34,,normal,RSSSF
+199900-0007,FC Kochin,Biswanath Mondal,59,,contra,RSSSF
+199900-0007,Tollygunge Agragami,Moses Owira,67,,normal,RSSSF
+199900-0008,East Bengal,Willie Brown,55,,normal,RSSSF
+199900-0008,East Bengal,Rennedy Singh,67,,normal,RSSSF
+199900-0008,East Bengal,Bijen Singh,87,,normal,RSSSF
+199900-0008,ITI,RC Prakash,62,,normal,RSSSF
+199900-0009,Salgaocar,Joao dos Santos,82,,normal,RSSSF
+199900-0010,Border Security Force,Gurjit Atwal,89,,normal,RSSSF
+199900-0011,Churchill Brothers,Francis Silveira,6,,normal,RSSSF
+199900-0011,Churchill Brothers,Francis Silveira,35,,normal,RSSSF
+199900-0013,Tollygunge Agragami,Srikanta Datta,30,,normal,RSSSF
+199900-0014,Mohun Bagan,Abdul Khalique,37,,normal,RSSSF
+199900-0014,Mahindra United,Mohammed Najeeb,75,,normal,RSSSF
+199900-0016,East Bengal,Raman Vijayan,69,,normal,RSSSF
+199900-0017,Churchill Brothers,Andriy Malchevky,14,,normal,RSSSF
+199900-0017,Churchill Brothers,Kaustav Ghosh,85,,normal,RSSSF
+199900-0019,Churchill Brothers,Rocky Barreto,60,,normal,RSSSF
+199900-0019,Churchill Brothers,Francis Silveira,80,,normal,RSSSF
+199900-0019,ITI,Muralidharan,87,,normal,RSSSF
+199900-0020,Mahindra United,Bernard Operanozie,,,normal,RSSSF
+199900-0020,FC Kochin,Jo Paul Ancheri,19,,normal,RSSSF
+199900-0021,Border Security Force,DS Negi,51,,normal,RSSSF
+199900-0021,Tollygunge Agragami,Kajal Bhattacharjee,65,,normal,RSSSF
+199900-0021,Tollygunge Agragami,Chandan Das,87,,normal,RSSSF
+199900-0022,Mohun Bagan,Dipendu Biswas,45,,normal,RSSSF
+199900-0022,Mohun Bagan,Dipendu Biswas,85,,normal,RSSSF
+199900-0022,State Bank of Travancore,Vinu Jose,15,,normal,RSSSF
+199900-0025,JCT,Hardip Gill,22,,normal,RSSSF
+199900-0025,JCT,Hardip Gill,90,,normal,RSSSF
+199900-0026,Dempo,Saeed Ahamadi,83,,normal,RSSSF
+199900-0026,Mahindra United,Mohammed Najeeb,4,,normal,RSSSF
+199900-0026,Mahindra United,Mohammed Najeeb,40,,normal,RSSSF
+199900-0026,Mahindra United,Mohammed Najeeb,43,,normal,RSSSF
+199900-0026,Mahindra United,Ramesh Razak,42,,normal,RSSSF
+199900-0026,Mahindra United,Shamshi Raza,57,,normal,RSSSF
+199900-0026,Mahindra United,Shamshi Raza,70,,normal,RSSSF
+199900-0026,Mahindra United,Abbas Ali Rizvi,62,,normal,RSSSF
+199900-0027,State Bank of Travancore,T Shabir Ali,74,,normal,RSSSF
+199900-0028,Mohun Bagan,James Singh,74,,normal,RSSSF
+199900-0029,Salgaocar,Gbenga Lawal,32,,normal,RSSSF
+199900-0031,ITI,RC Prakash,15,,normal,RSSSF
+199900-0031,ITI,George Ekeh,74,,normal,RSSSF
+199900-0032,Mahindra United,Satish Minz,2,,normal,RSSSF
+199900-0032,Mahindra United,Bassam Khatib,86,,normal,RSSSF
+199900-0032,JCT,Hardip Saini,26,,normal,RSSSF
+199900-0033,State Bank of Travancore,Asif Saheer,14,,normal,RSSSF
+199900-0033,State Bank of Travancore,Abdul Hakkim,48,,normal,RSSSF
+199900-0033,State Bank of Travancore,Sylvester Ignatius,67,,normal,RSSSF
+199900-0033,Churchill Brothers,Andriy Malchevky,75,,normal,RSSSF
+199900-0034,FC Kochin,IM Vijayan,14,,normal,RSSSF
+199900-0034,Mohun Bagan,Igor Shkvyrin,83,,normal,RSSSF
+199900-0035,Salgaocar,S Venkatesh,3,,normal,RSSSF
+199900-0035,Salgaocar,Joao Dos Santos,35,,normal,RSSSF
+199900-0035,Salgaocar,Jules Alberto,40,,normal,RSSSF
+199900-0035,Salgaocar,Jules Alberto,43,,normal,RSSSF
+199900-0036,East Bengal,Tushar Rakshit,75,,normal,RSSSF
+199900-0036,Dempo,Saeed Ahamadi,17,,normal,RSSSF
+199900-0037,FC Kochin,Noel Wilson,48,,normal,RSSSF
+199900-0037,FC Kochin,IM Vijayan,74,,normal,RSSSF
+199900-0037,JCT,Hardip Gill,32,,normal,RSSSF
+199900-0037,JCT,Hardip Gill,75,,normal,RSSSF
+199900-0038,Mahindra United,Satish Minz,30,,normal,RSSSF
+199900-0038,Mahindra United,Bassam Khatib,48,,normal,RSSSF
+199900-0038,Mahindra United,Bassam Khatib,59,,normal,RSSSF
+199900-0039,Churchill Brothers,Francis Silveira,31,,normal,RSSSF
+199900-0039,Churchill Brothers,Mikolo Sevchenko,49,,normal,RSSSF
+199900-0044,Mahindra United,Bernard Operanozie,58,,normal,RSSSF
+199900-0045,ITI,RC Prakash,2,,normal,RSSSF
+199900-0045,ITI,George Ekeh,7,,normal,RSSSF
+199900-0045,FC Kochin,Jo Paul Ancheri,34,,normal,RSSSF
+199900-0047,Churchill Brothers,Andriy Malchevky,5,,normal,RSSSF
+199900-0047,Churchill Brothers,Roque Barreto,65,,normal,RSSSF
+199900-0047,Churchill Brothers,Somatai Shaiza,88,,normal,RSSSF
+199900-0048,Dempo,Kannan Priolkar,44,,normal,RSSSF
+199900-0048,Dempo,Mohammed Reza Ebrahim,90,,normal,RSSSF
+199900-0048,Mohun Bagan,James Singh,13,,normal,RSSSF
+199900-0048,Mohun Bagan,Dipendu Biswas,65,,normal,RSSSF
+199900-0048,Mohun Bagan,Jose Barreto,90,,normal,RSSSF
+199900-0049,FC Kochin,Eugene Gray,12,,normal,RSSSF
+199900-0050,Tollygunge Agragami,Abdullatif Sekiri,65,,normal,RSSSF
+199900-0050,Mahindra United,Mohammed Najeeb,43,,normal,RSSSF
+199900-0051,JCT,Jaswinder Singh,24,,normal,RSSSF
+199900-0052,Churchill Brothers,Roque Barreto,5,,normal,RSSSF
+199900-0052,Mohun Bagan,Igor Shkvyrin,79,,normal,RSSSF
+199900-0053,State Bank of Travancore,Sylvester Ignatius,7,,normal,RSSSF
+199900-0053,State Bank of Travancore,Sylvester Ignatius,25,,normal,RSSSF
+199900-0053,East Bengal,Dipankar Roy,84,,normal,RSSSF
+199900-0053,East Bengal,Emmanuel Opoku,87,,normal,RSSSF
+199900-0054,Dempo,Remus Gomes,60,,normal,RSSSF
+199900-0054,ITI,George Ekeh,47,,normal,RSSSF
+199900-0055,State Bank of Travancore,Abdul Hakkim,48,,normal,RSSSF
+199900-0056,Mohun Bagan,Jose Barreto,83,,normal,RSSSF
+199900-0057,FC Kochin,IM Vijayan,60,,normal,RSSSF
+199900-0059,Churchill Brothers,Somatai Shaiza,18,,normal,RSSSF
+199900-0060,ITI,George Ekeh,28,,normal,RSSSF
+199900-0060,JCT,Hardip Sangha,41,,normal,RSSSF
+199900-0060,JCT,Ram Pal,53,,normal,RSSSF
+199900-0060,JCT,Hardip Saini,74,,normal,RSSSF
+199900-0061,East Bengal,Willy Brown,34,,normal,RSSSF
+199900-0061,East Bengal,Willy Brown,37,,normal,RSSSF
+199900-0061,East Bengal,Emmanuel Opoku,60,,normal,RSSSF
+199900-0061,FC Kochin,Jo Paul Ancheri,30,,normal,RSSSF
+199900-0061,FC Kochin,Isaac Tondo,45,,normal,RSSSF
+199900-0064,State Bank of Travancore,S Ignatius,35,,normal,RSSSF
+199900-0065,Tollygunge Agragami,Sasthi Duley,59,,normal,RSSSF
+199900-0065,Mohun Bagan,Igor Shkvyrin,11,,normal,RSSSF
+199900-0065,Mohun Bagan,Stephen Abarowei,16,,normal,RSSSF
+199900-0065,Mohun Bagan,Stephen Abarowei,51,,normal,RSSSF
+199900-0066,JCT,Hardip Sangha,18,,normal,RSSSF
+199900-0066,Churchill Brothers,Marcus Carvalho,65,,normal,RSSSF
+199900-0067,Mohun Bagan,Igor Shkvyrin,40,,normal,RSSSF
+199900-0067,Mohun Bagan,Basudeb Mondal,74,,normal,RSSSF
+199900-0067,ITI,Yusuf Mohammed,80,,normal,RSSSF
+199900-0068,State Bank of Travancore,Asif Saheer,18,,normal,RSSSF
+199900-0069,Salgaocar,Dharamjit Singh,31,,normal,RSSSF
+199900-0069,Salgaocar,Dharamjit Singh,89,,normal,RSSSF
+199900-0069,East Bengal,Willie Brown,49,,normal,RSSSF
+199900-0070,Border Security Force,Satinder Singh,75,,normal,RSSSF
+199900-0070,Churchill Brothers,Somatai Shaiza,64,,normal,RSSSF
+199900-0072,Tollygunge Agragami,Chandan Das,28,,normal,RSSSF
+199900-0073,State Bank of Travancore,VP Shaji,15,,normal,RSSSF
+199900-0074,Mohun Bagan,Jose Barreto,10,,normal,RSSSF
+199900-0074,Mohun Bagan,Jose Barreto,78,,normal,RSSSF
+199900-0075,JCT,Ram Pal,31,,normal,RSSSF
+199900-0076,Churchill Brothers,Roque Barreto,60,,normal,RSSSF
+199900-0076,Churchill Brothers,Andriy Malchevky,78,,normal,RSSSF
+199900-0077,Mahindra United,Aqueel Ansari,35,,normal,RSSSF
+199900-0078,Churchill Brothers,Roque Barreto,24,,normal,RSSSF
+199900-0079,Border Security Force,Saney Lama,19,,normal,RSSSF
+199900-0079,Salgaocar,Gbenga Lawal,29,,normal,RSSSF
+199900-0079,Salgaocar,Jules Alberto,89,,normal,RSSSF
+199900-0080,Mahindra United,Manjit Singh,5,,normal,RSSSF
+199900-0080,Mahindra United,Bassam Khatib,12,,normal,RSSSF
+199900-0080,Mahindra United,Bassam Khatib,55,,normal,RSSSF
+199900-0081,Tollygunge Agragami,Sasthi Duley,59,,normal,RSSSF
+199900-0081,Tollygunge Agragami,Abdullatif Sekiri,73,,normal,RSSSF
+199900-0081,Tollygunge Agragami,Isiaka Awayomi,86,,normal,RSSSF
+199900-0081,Tollygunge Agragami,Moses Owira,89,,normal,RSSSF
+199900-0081,ITI,RC Prakash,5,,normal,RSSSF
+199900-0081,ITI,RC Prakash,9,,normal,RSSSF
+199900-0082,FC Kochin,IM Vijayan,20,,normal,RSSSF
+199900-0083,Dempo,Mohammed Reza Ebrahim,30,,normal,RSSSF
+199900-0083,Dempo,Edwin Fernandes,38,,normal,RSSSF
+199900-0084,JCT,Hardip Gill,87,,normal,RSSSF
+199900-0085,Mahindra United,Manjit Singh,38,,normal,RSSSF
+199900-0085,Tollygunge Agragami,Kajal Bhattacharjee,63,,normal,RSSSF
+199900-0086,East Bengal,Ossius Luiz Ferreira,3,,normal,RSSSF
+199900-0086,East Bengal,Ossius Luiz Ferreira,20,,normal,RSSSF
+199900-0086,East Bengal,Ossius Luiz Ferreira,50,,normal,RSSSF
+199900-0087,Mohun Bagan,Stephen Abarowei,4,,normal,RSSSF
+199900-0087,Mohun Bagan,Igor Shkvyrin,60,,normal,RSSSF
+199900-0087,Churchill Brothers,Francis Silveira,8,,normal,RSSSF
+199900-0087,Churchill Brothers,Osumani Husseini,67,,normal,RSSSF
+199900-0089,Border Security Force,J. Joseph,70,,normal,RSSSF
+199900-0089,Border Security Force,J. Joseph,83,,normal,RSSSF
+199900-0090,JCT,Hardip Saini,35,,normal,RSSSF
+199900-0090,JCT,Prabhjot Singh,72,,normal,RSSSF
+199900-0091,Salgaocar,Bruno Coutinho,24,,normal,RSSSF
+199900-0091,Tollygunge Agragami,Abdullatif Sekiri,29,,normal,RSSSF
+199900-0092,East Bengal,Ossius Luiz Ferreira,25,,normal,RSSSF
+199900-0092,East Bengal,Dipankar Roy,46,,normal,RSSSF
+199900-0092,Churchill Brothers,Andriy Malchevky,23,,normal,RSSSF
+199900-0093,FC Kochin,Isaac Tondo,68,,normal,RSSSF
+199900-0094,Mohun Bagan,Igor Shkvyrin,75,,normal,RSSSF
+199900-0095,FC Kochin,IM Vijayan,57,,normal,RSSSF
+199900-0095,Churchill Brothers,Marcus Carvalho,46,,normal,RSSSF
+199900-0096,Tollygunge Agragami,Abdullatif Sekiri,38,,normal,RSSSF
+199900-0096,Tollygunge Agragami,Partha Sarathi Dey,41,,normal,RSSSF
+199900-0096,Tollygunge Agragami,Felix Abayomi,61,,normal,RSSSF
+199900-0096,State Bank of Travancore,Asif Saheer,2,,normal,RSSSF
+199900-0096,State Bank of Travancore,Sylvester Ignatius,32,,normal,RSSSF
+199900-0097,Salgaocar,Joao Dos Santos,14,,normal,RSSSF
+199900-0097,Salgaocar,Joao Dos Santos,54,,normal,RSSSF
+199900-0097,ITI,John Kennethraj,53,,normal,RSSSF
+199900-0098,Mohun Bagan,Samuel Omollo,70,,normal,RSSSF
+199900-0099,JCT,Jaswinder Singh,44,,normal,RSSSF
+199900-0099,JCT,Harinder Singh,53,,normal,RSSSF
+199900-0100,East Bengal,Sheikh Sanjib,44,,normal,RSSSF
+199900-0100,East Bengal,Jackson Egygpong,90,,normal,RSSSF
+199900-0100,East Bengal,Dipankar Roy,90,,normal,RSSSF
+199900-0100,Border Security Force,DS Negi,82,,normal,RSSSF
+199900-0101,FC Kochin,Isaac Tondo,20,,normal,RSSSF
+199900-0101,FC Kochin,Sunday Esah,73,,normal,RSSSF
+199900-0101,FC Kochin,K Naushad,84,,normal,RSSSF
+199900-0101,State Bank of Travancore,Sylvester Ignatius,45,,normal,RSSSF
+199900-0101,State Bank of Travancore,Sylvester Ignatius,53,,normal,RSSSF
+199900-0102,Salgaocar,Gbenga Lawal,69,,normal,RSSSF
+199900-0104,Mohun Bagan,Stephen Abarowei,17,,normal,RSSSF
+199900-0104,Mohun Bagan,Dipendu Biswas,83,,normal,RSSSF
+199900-0105,Churchill Brothers,Roque Barreto,22,,normal,RSSSF
+199900-0105,Churchill Brothers,Oscar Hunda,88,,normal,RSSSF
+199900-0107,ITI,Sunil Kumar,85,,normal,RSSSF
+199900-0107,East Bengal,Dipankar Roy,18,,normal,RSSSF
+199900-0108,Mohun Bagan,Igor Shkvyrin,20,,normal,RSSSF
+199900-0108,Mohun Bagan,RP Singh,31,,normal,RSSSF
+199900-0108,Mohun Bagan,Basudeb Mondal,59,,normal,RSSSF
+199900-0108,JCT,Hardip Gill,76,,normal,RSSSF
+199900-0109,Border Security Force,Harvinder Singh,83,,normal,RSSSF
+199900-0110,Tollygunge Agragami,Abdullatif Seriki,9,,normal,RSSSF
+199900-0110,FC Kochin,IM Vijayan,7,,normal,RSSSF
+199900-0110,FC Kochin,Isaac Tondo,77,,normal,RSSSF
+199900-0110,FC Kochin,Isaac Tondo,83,,normal,RSSSF
+199900-0111,Salgaocar,Jules Alberto,54,,normal,RSSSF
+199900-0111,Salgaocar,S. Venkatesh,64,,normal,RSSSF
+199900-0111,Salgaocar,Ravichandran,82,,normal,RSSSF
+199900-0111,Salgaocar,Alvito D'Cunha,88,,normal,RSSSF
+199900-0112,Mahindra United,Manjit Singh,85,,normal,RSSSF
+199900-0115,Salgaocar,Sherifdeen Adenekan,75,,normal,RSSSF
+199900-0115,Salgaocar,Jules Alberto,85,,normal,RSSSF
+199900-0115,Dempo,Saeed Ahamadi,11,,normal,RSSSF
+199900-0116,Mohun Bagan,Igor Shkvyrin,10,,normal,RSSSF
+199900-0116,Mohun Bagan,Igor Shkvyrin,78,,normal,RSSSF
+199900-0116,Mohun Bagan,Basudeb Mondal,68,,normal,RSSSF
+199900-0118,Mahindra United,Mohammed Najeeb,16,,normal,RSSSF
+199900-0118,Mahindra United,Mohammed Najeeb,86,,normal,RSSSF
+199900-0119,FC Kochin,Isaac Tondo,18,,normal,RSSSF
+199900-0119,FC Kochin,Noel Wilson,86,,normal,RSSSF
+199900-0121,Border Security Force,Harvinder Singh,18,,normal,RSSSF
+199900-0123,JCT,Deepak Mondal,40,,normal,RSSSF
+199900-0124,East Bengal,Jackson Egypong,19,,normal,RSSSF
+199900-0124,East Bengal,Falguni Datta,26,,normal,RSSSF
+199900-0124,East Bengal,Falguni Datta,78,,normal,RSSSF
+199900-0124,Mohun Bagan,Jose Barreto,22,,normal,RSSSF
+199900-0126,FC Kochin,Isaac Tondo,28,,normal,RSSSF
+199900-0126,FC Kochin,Isaac Tondo,71,,normal,RSSSF
+199900-0126,FC Kochin,Tejinder Kumar,83,,normal,RSSSF
+199900-0126,FC Kochin,Sunday Seah,85,,normal,RSSSF
+199900-0128,Churchill Brothers,Roque Barreto,4,,normal,RSSSF
+199900-0128,Churchill Brothers,Somatai Shaiza,86,,normal,RSSSF
+199900-0128,Churchill Brothers,Francis Silveira,88,,normal,RSSSF
+199900-0129,Salgaocar,Sherifdeen Adenekan,11,,normal,RSSSF
+199900-0129,Salgaocar,Joao Dos Santos,14,,normal,RSSSF
+199900-0129,Salgaocar,Dharamjit Singh,30,,normal,RSSSF
+199900-0129,Salgaocar,Bruno Coutinho,85,,normal,RSSSF
+199900-0129,Mahindra United,Abbas Ali Rizvi,2,,normal,RSSSF
+199900-0129,Mahindra United,Mohammed Najeeb,87,,normal,RSSSF
+199900-0130,Mohun Bagan,Jose Barreto,17,,normal,RSSSF
+199900-0130,Mohun Bagan,Igor Shkvyrin,30,,normal,RSSSF
+199900-0130,Mohun Bagan,Igor Shkvyrin,38,,normal,RSSSF
+199900-0130,Mohun Bagan,Rashmohan Mallick,75,,contra,RSSSF
+199900-0131,State Bank of Travancore,Asif Saheer,13,,normal,RSSSF
+199900-0131,Dempo,Levy Coelho,19,,normal,RSSSF
+199900-0132,FC Kochin,K Naudhad,11,,normal,RSSSF
+199900-0132,East Bengal,Emmanuel Opoku,12,,normal,RSSSF
+199900-0132,East Bengal,Carlton Chapman,75,,normal,RSSSF
+200001-0001,JCT,Hardip Gill,55,,normal,RSSSF
+200001-0001,JCT,Ram Pal,73,,normal,RSSSF
+200001-0001,Mohun Bagan,Basudeb Mondal,46,,normal,RSSSF
+200001-0001,Mohun Bagan,Jose Barreto,65,,normal,RSSSF
+200001-0002,Vasco Sports Club,Kashimov Awazbek,78,,normal,RSSSF
+200001-0004,East Bengal,Bijen Singh,26,,normal,RSSSF
+200001-0004,East Bengal,Suley Musah,52,,normal,RSSSF
+200001-0005,Mahindra United,Ali Abbas Rizvi,15,,normal,RSSSF
+200001-0005,Air India,Radhakrishna Dubey,12,,normal,RSSSF
+200001-0005,Air India,Bungo Singh,89,,normal,RSSSF
+200001-0006,Salgaocar,Dennis Cabral,45,,normal,RSSSF
+200001-0006,Salgaocar,Climax Lawrence,82,,normal,RSSSF
+200001-0006,FC Kochin,Sunday Seah,53,,normal,RSSSF
+200001-0006,FC Kochin,IM Vijayan,81,,normal,RSSSF
+200001-0006,FC Kochin,Jo Paul Ancheri,90,,normal,RSSSF
+200001-0007,Vasco Sports Club,Rustam Zabirov,19,,normal,RSSSF
+200001-0007,FC Kochin,IM Vijayan,74,,normal,RSSSF
+200001-0008,Tollygunge Agragami,Abdullatif Seriki,25,,normal,RSSSF
+200001-0008,Mohun Bagan,Joao dos Santos,56,,normal,RSSSF
+200001-0008,Mohun Bagan,RC Prakash,90,,normal,RSSSF
+200001-0009,Mahindra United,Habib Adenkule,48,,normal,RSSSF
+200001-0009,JCT,Ram Pal,34,,normal,RSSSF
+200001-0010,ITI,Pralad Rawat,8,,normal,RSSSF
+200001-0012,Salgaocar,Bruno Coutinho,13,,normal,RSSSF
+200001-0012,Salgaocar,Bruno Coutinho,45,,normal,RSSSF
+200001-0012,Salgaocar,Dennis Cabral,25,,normal,RSSSF
+200001-0012,Salgaocar,Alvito D'Cunha,73,,normal,RSSSF
+200001-0012,Air India,Anthony Fernandes,61,,normal,RSSSF
+200001-0013,FC Kochin,Jo Paul Ancheri,43,,normal,RSSSF
+200001-0013,FC Kochin,TS Anoj,87,,normal,RSSSF
+200001-0013,Churchill Brothers,Francis Silveira,60,,normal,RSSSF
+200001-0014,Vasco Sports Club,Kashimov Avazbek,30,,normal,RSSSF
+200001-0014,Air India,Narender Meetei,54,,normal,RSSSF
+200001-0015,East Bengal,Dipendu Biswas,27,,normal,RSSSF
+200001-0015,East Bengal,Dipankar Roy,35,,normal,RSSSF
+200001-0015,East Bengal,Omolaja Olalekan,71,,normal,RSSSF
+200001-0015,State Bank of Travancore,T Shabir Ali,6,,normal,RSSSF
+200001-0016,Mohun Bagan,RC Prakash,62,,normal,RSSSF
+200001-0017,Salgaocar,Climax Lawrence,29,,normal,RSSSF
+200001-0019,Mohun Bagan,Jose Barreto,3,,normal,RSSSF
+200001-0019,Mohun Bagan,Debjit Ghosh,32,,normal,RSSSF
+200001-0019,Mohun Bagan,RP Singh,74,,normal,RSSSF
+200001-0020,FC Kochin,Eugene Gray,68,,normal,RSSSF
+200001-0020,FC Kochin,Aaron Cole,80,,normal,RSSSF
+200001-0020,Air India,Khalid Jamil,89,,normal,RSSSF
+200001-0021,Mahindra United,Manjit Singh,17,,normal,RSSSF
+200001-0022,Vasco Sports Club,Peter Rodrigues,21,,normal,RSSSF
+200001-0023,Churchill Brothers,Rajesh Meetei,36,,normal,RSSSF
+200001-0023,East Bengal,Omolaja Olalekan,51,,normal,RSSSF
+200001-0024,Salgaocar,Dharamjit Singh,57,,normal,RSSSF
+200001-0024,Salgaocar,Bruno Coutinho,65,,normal,RSSSF
+200001-0025,Mohun Bagan,Jose Barreto,55,,normal,RSSSF
+200001-0026,FC Kochin,Jo Paul Ancheri,53,,normal,RSSSF
+200001-0026,ITI,KV Dhanesh,45,,normal,RSSSF
+200001-0027,Vasco Sports Club,Ravi Babu,50,,normal,RSSSF
+200001-0027,Vasco Sports Club,Kashimov Awazbek,90,,normal,RSSSF
+200001-0027,State Bank of Travancore,Jiju Jacob,83,,normal,RSSSF
+200001-0028,Churchill Brothers,Edson de Crasto,8,,normal,RSSSF
+200001-0028,Churchill Brothers,Igor Shkvyrin,25,,normal,RSSSF
+200001-0028,Churchill Brothers,Igor Shkvyrin,39,,normal,RSSSF
+200001-0028,Churchill Brothers,Somatai Shaiza,70,,normal,RSSSF
+200001-0030,East Bengal,Dipendu Biswas,34,,normal,RSSSF
+200001-0030,East Bengal,Surkumar Singh,65,,normal,RSSSF
+200001-0032,Tollygunge Agragami,Abdullatif Seriki,30,,normal,RSSSF
+200001-0033,FC Kochin,Eugene Gray,24,,normal,RSSSF
+200001-0033,FC Kochin,Jo Paul Ancheri,52,,normal,RSSSF
+200001-0033,Mohun Bagan,RC Prakash,9,,normal,RSSSF
+200001-0033,Mohun Bagan,James Singh,36,,normal,RSSSF
+200001-0034,Churchill Brothers,Edson de Crasto,17,,normal,RSSSF
+200001-0034,Salgaocar,Climax Lawrence,48,,normal,RSSSF
+200001-0034,Salgaocar,Dharamjit Singh,80,,normal,RSSSF
+200001-0035,State Bank of Travancore,Abdul Hakkim,53,,normal,RSSSF
+200001-0035,JCT,Harinder Singh,85,,normal,RSSSF
+200001-0036,East Bengal,Dipendu Biswas,54,,normal,RSSSF
+200001-0037,State Bank of Travancore,Abdul Hakkim,26,,normal,RSSSF
+200001-0037,State Bank of Travancore,Abdul Hakkim,53,,normal,RSSSF
+200001-0037,Mahindra United,Manjit Singh,29,,normal,RSSSF
+200001-0037,Mahindra United,Raman Vijayan,49,,normal,RSSSF
+200001-0038,FC Kochin,Aaron Cole,75,,normal,RSSSF
+200001-0040,Churchill Brothers,Kaustav Ghosh,76,,normal,RSSSF
+200001-0041,East Bengal,Omolaja Olalekan,48,,normal,RSSSF
+200001-0042,Salgaocar,Alvito D'Cunha,12,,normal,RSSSF
+200001-0045,East Bengal,Dipankar Roy,40,,normal,RSSSF
+200001-0045,East Bengal,Omalaja Olalekan,69,,normal,RSSSF
+200001-0045,East Bengal,Suley Musah,85,,normal,RSSSF
+200001-0046,State Bank of Travancore,Shabir Ali,10,,normal,RSSSF
+200001-0046,FC Kochin,TS Anoj,17,,normal,RSSSF
+200001-0046,FC Kochin,Aaron Cole,54,,normal,RSSSF
+200001-0046,FC Kochin,Sunday Seah,75,,normal,RSSSF
+200001-0046,FC Kochin,Sunday Seah,89,,normal,RSSSF
+200001-0047,Mahindra United,Davoud Hosseini,52,,normal,RSSSF
+200001-0047,Mahindra United,Raman Vijayan,63,,normal,RSSSF
+200001-0050,Churchill Brothers,Igor Shkvyrin,62,,normal,RSSSF
+200001-0050,Churchill Brothers,Andre Requena,89,,normal,RSSSF
+200001-0051,JCT,Hardip Gill,14,,normal,RSSSF
+200001-0051,JCT,Hardip Gill,31,,normal,RSSSF
+200001-0051,JCT,Jaswinder Singh,44,,normal,RSSSF
+200001-0051,Air India,Anthony Fernandes,29,,normal,RSSSF
+200001-0051,Air India,Anthony Fernandes,75,,normal,RSSSF
+200001-0051,Air India,Taposh Ghosh,80,,normal,RSSSF
+200001-0051,Air India,Henry Picardo,87,,normal,RSSSF
+200001-0052,East Bengal,Christopher,36,,contra,RSSSF
+200001-0052,East Bengal,Surkumar Singh,77,,normal,RSSSF
+200001-0053,FC Kochin,Sunday Seah,65,,normal,RSSSF
+200001-0054,Salgaocar,Alex Ambrose,10,,normal,RSSSF
+200001-0054,Salgaocar,Jules Alberto,15,,normal,RSSSF
+200001-0055,Churchill Brothers,Francis Silveira,3,,normal,RSSSF
+200001-0055,Churchill Brothers,Igor Shkvyrin,55,,normal,RSSSF
+200001-0055,ITI,KV Dhanesh,33,,normal,RSSSF
+200001-0056,Salgaocar,Bruno Coutinho,15,,normal,RSSSF
+200001-0056,Vasco Sports Club,Seby Dias,57,,normal,RSSSF
+200001-0056,Vasco Sports Club,Kishore Palkar,90,,normal,RSSSF
+200001-0057,FC Kochin,TS Anoj,41,,normal,RSSSF
+200001-0058,Tollygunge Agragami,Bhabani Mohanty,8,,normal,RSSSF
+200001-0058,Tollygunge Agragami,Emeka Achilefu,55,,normal,RSSSF
+200001-0058,State Bank of Travancore,Abdul Naushad,5,,normal,RSSSF
+200001-0058,State Bank of Travancore,Abdul Hakkim,30,,normal,RSSSF
+200001-0059,East Bengal,Srikanta Datta,89,,normal,RSSSF
+200001-0060,Mohun Bagan,RC Prakash,10,,normal,RSSSF
+200001-0060,Mohun Bagan,RC Prakash,44,,normal,RSSSF
+200001-0060,Mohun Bagan,RC Prakash,89,,normal,RSSSF
+200001-0063,Air India,Bungo Singh,37,,normal,RSSSF
+200001-0063,Air India,Bungo Singh,48,,normal,RSSSF
+200001-0063,Air India,Bungo Singh,50,,normal,RSSSF
+200001-0063,Air India,Bungo Singh,65,,normal,RSSSF
+200001-0063,Air India,Anthony Fernandes,81,,normal,RSSSF
+200001-0063,Air India,PJ Jose,90,,normal,RSSSF
+200001-0063,State Bank of Travancore,Asif Saheer,30,,normal,RSSSF
+200001-0064,Mahindra United,Raman Vijayan,17,,normal,RSSSF
+200001-0064,Mahindra United,Habib Adenkule,80,,normal,RSSSF
+200001-0064,Salgaocar,Covan Lawrence,44,,normal,RSSSF
+200001-0065,Mohun Bagan,Jose Barreto,40,,normal,RSSSF
+200001-0065,Mohun Bagan,RC Prakash,66,,normal,RSSSF
+200001-0065,Mohun Bagan,James Singh,69,,normal,RSSSF
+200001-0067,FC Kochin,Dinesh Nair,90,,normal,RSSSF
+200001-0067,Tollygunge Agragami,Abdullatif Seriki,62,,normal,RSSSF
+200001-0069,Mohun Bagan,RC Prakash,10,,normal,RSSSF
+200001-0069,Mohun Bagan,Basudeb Mondal,62,,normal,RSSSF
+200001-0069,Churchill Brothers,Francis Silveira,63,,normal,RSSSF
+200001-0069,Churchill Brothers,Jose Colaco,90,,normal,RSSSF
+200001-0072,State Bank of Travancore,Asif Saheer,73,,normal,RSSSF
+200001-0072,State Bank of Travancore,Asif Saheer,88,,normal,RSSSF
+200001-0073,Air India,Taposh Ghosh,80,,normal,RSSSF
+200001-0073,FC Kochin,Eugene Gray,25,,normal,RSSSF
+200001-0073,FC Kochin,Aaron Cole,59,,normal,RSSSF
+200001-0074,East Bengal,Dipankar Roy,5,,normal,RSSSF
+200001-0074,East Bengal,Carlton Chapman,31,,normal,RSSSF
+200001-0074,Churchill Brothers,Igor Shkvyrin,75,,normal,RSSSF
+200001-0075,State Bank of Travancore,Asif Saheer,8,,normal,RSSSF
+200001-0075,State Bank of Travancore,Asif Saheer,38,,normal,RSSSF
+200001-0075,State Bank of Travancore,Abdul Hakkim,11,,normal,RSSSF
+200001-0075,State Bank of Travancore,Shabir Ali,55,,normal,RSSSF
+200001-0075,Mohun Bagan,Jose Barreto,45,,normal,RSSSF
+200001-0075,Mohun Bagan,Jose Barreto,75,,normal,RSSSF
+200001-0077,ITI,Kenneth Ugwo,43,,normal,RSSSF
+200001-0078,Tollygunge Agragami,Abdul Wastu Saliu,27,,normal,RSSSF
+200001-0080,ITI,George Ekeh,17,,normal,RSSSF
+200001-0080,ITI,K Naushad,44,,normal,RSSSF
+200001-0080,ITI,K Naushad,59,,normal,RSSSF
+200001-0080,FC Kochin,Jo Paul Ancheri,58,,normal,RSSSF
+200001-0082,Churchill Brothers,Francis Silveira,76,,normal,RSSSF
+200001-0083,Mohun Bagan,RC Prakash,1,,normal,RSSSF
+200001-0083,Mohun Bagan,Jose Barreto,25,,normal,RSSSF
+200001-0083,Mohun Bagan,Jose Barreto,59,,normal,RSSSF
+200001-0083,Mohun Bagan,Jose Barreto,86,,normal,RSSSF
+200001-0083,Mohun Bagan,Naushad Moosa,34,,contra,RSSSF
+200001-0083,Mohun Bagan,Bernard Operanozie,54,,contra,RSSSF
+200001-0084,Tollygunge Agragami,Abdullatif Seriki,71,,normal,RSSSF
+200001-0084,Air India,Arun Malhotra,88,,normal,RSSSF
+200001-0085,State Bank of Travancore,CV Sunny,15,,normal,RSSSF
+200001-0085,State Bank of Travancore,Asif Saheer,82,,normal,RSSSF
+200001-0085,Churchill Brothers,Roque Barreto,13,,normal,RSSSF
+200001-0085,Churchill Brothers,Igor Shkvyrin,58,,normal,RSSSF
+200001-0085,Churchill Brothers,Francis Silveira,78,,normal,RSSSF
+200001-0086,Salgaocar,Jules Alberto,33,,normal,RSSSF
+200001-0087,Vasco Sports Club,Kashimov Awazbek,35,,normal,RSSSF
+200001-0088,Mohun Bagan,RC Prakash,58,,normal,RSSSF
+200001-0089,JCT,Hardip Gill,55,,normal,RSSSF
+200001-0090,East Bengal,Omolaja Olalekan,56,,normal,RSSSF
+200001-0091,Mohun Bagan,Amar Ganguly,70,,normal,RSSSF
+200001-0092,ITI,Gyanaprakash,64,,normal,RSSSF
+200001-0092,Churchill Brothers,Francis Silveira,70,,normal,RSSSF
+200001-0092,Churchill Brothers,Igor Shkvyrin,88,,normal,RSSSF
+200001-0093,Tollygunge Agragami,Abdullatif Seriki,30,,normal,RSSSF
+200001-0094,Mahindra United,Shamshi Raza,24,,normal,RSSSF
+200001-0094,Mahindra United,Bernard Operanozie,31,,normal,RSSSF
+200001-0094,Mahindra United,Bernard Operanozie,66,,normal,RSSSF
+200001-0094,Mahindra United,Syed Hussein,87,,normal,RSSSF
+200001-0095,East Bengal,Dipendu Biswas,11,,normal,RSSSF
+200001-0095,East Bengal,Omolaja Olalekan,66,,normal,RSSSF
+200001-0095,JCT,Sameer,57,,normal,RSSSF
+200001-0095,JCT,Sukhjit Singh,58,,normal,RSSSF
+200001-0096,Mohun Bagan,Lorendra Singh,56,,normal,RSSSF
+200001-0096,Mohun Bagan,Amar Ganguly,77,,normal,RSSSF
+200001-0096,JCT,Sukhjit Singh,27,,normal,RSSSF
+200001-0096,JCT,Hardip Gill,39,,normal,RSSSF
+200001-0097,State Bank of Travancore,Suresh Babu,50,,normal,RSSSF
+200001-0097,ITI,Kenneth Ugwo,7,,normal,RSSSF
+200001-0098,FC Kochin,Sunday Seah,2,,normal,RSSSF
+200001-0098,FC Kochin,Sunday Seah,44,,normal,RSSSF
+200001-0098,Salgaocar,Tejani Ahmad,69,,normal,RSSSF
+200001-0099,East Bengal,Falguni Datta,36,,normal,RSSSF
+200001-0099,East Bengal,Srikanta Datta,77,,normal,RSSSF
+200001-0099,East Bengal,Carlton Chapman,87,,normal,RSSSF
+200001-0099,Air India,Ratan Singh,57,,normal,RSSSF
+200001-0101,Mohun Bagan,Jose Barreto,40,,normal,RSSSF
+200001-0101,Mohun Bagan,Jose Barreto,65,,normal,RSSSF
+200001-0101,Mohun Bagan,Jose Barreto,76,,normal,RSSSF
+200001-0101,Mohun Bagan,Sumit Sengupta,70,,normal,RSSSF
+200001-0101,FC Kochin,Sunday Seah,32,,normal,RSSSF
+200001-0101,FC Kochin,Sunday Seah,61,,normal,RSSSF
+200001-0102,Tollygunge Agragami,Emeka Achilefu,12,,normal,RSSSF
+200001-0103,Air India,Shabir Ali Mondal,25,,normal,RSSSF
+200001-0104,JCT,Hardip Gill,61,,normal,RSSSF
+200001-0105,Salgaocar,Dennis Cabral,7,,normal,RSSSF
+200001-0105,Churchill Brothers,Ior Shkvyrin,83,,normal,RSSSF
+200001-0105,Churchill Brothers,Osumanu Husseini,90,,normal,RSSSF
+200001-0106,Tollygunge Agragami,Abdullatif Seriki,58,,normal,RSSSF
+200001-0106,Tollygunge Agragami,Abdul Wastu Saliu,,,normal,RSSSF
+200001-0106,ITI,Kenneth Ugwo,2,,normal,RSSSF
+200001-0106,ITI,George Ekeh,58,,normal,RSSSF
+200001-0109,Salgaocar,Bruno Coutinho,68,,normal,RSSSF
+200001-0110,Mahindra United,Raman Vijayan,43,,normal,RSSSF
+200001-0110,Mahindra United,Shamshi Raza,90,,normal,RSSSF
+200001-0110,State Bank of Travancore,Abdul Naushad,27,,normal,RSSSF
+200001-0110,State Bank of Travancore,Sylvester Ignatius,65,,normal,RSSSF
+200001-0110,State Bank of Travancore,Shabir Ali,89,,normal,RSSSF
+200001-0111,Churchill Brothers,Francis Silveira,44,,normal,RSSSF
+200001-0111,Churchill Brothers,Igor Shkvyrin,85,,normal,RSSSF
+200001-0111,Air India,Anthony Fernandes,70,,normal,RSSSF
+200001-0113,Salgaocar,Bruno Coutinho,36,,normal,RSSSF
+200001-0113,ITI,John Kennethraj,63,,normal,RSSSF
+200001-0113,ITI,Kenneth Ugwo,78,,normal,RSSSF
+200001-0115,Churchill Brothers,Osumanu Husseini,20,,normal,RSSSF
+200001-0115,Tollygunge Agragami,Abdullatif Seriki,11,,normal,RSSSF
+200001-0116,Vasco Sports Club,Vishant Pednekar,81,,normal,RSSSF
+200001-0116,East Bengal,Suley Musah,53,,normal,RSSSF
+200001-0117,Mohun Bagan,Jose Barreto,7,,normal,RSSSF
+200001-0117,Mohun Bagan,Jose Barreto,55,,normal,RSSSF
+200001-0117,Salgaocar,Climax Lawrence,59,,normal,RSSSF
+200001-0118,ITI,Kenneth Ugwo,70,,normal,RSSSF
+200001-0118,Air India,Anthony Fernandes,25,,normal,RSSSF
+200001-0119,Churchill Brothers,Igor Shkvyrin,18,,normal,RSSSF
+200001-0119,Mahindra United,Manjit Singh,44,,normal,RSSSF
+200001-0119,Mahindra United,Ali Abbas Rizvi,85,,normal,RSSSF
+200001-0119,Mahindra United,Naushad Moosa,90,,normal,RSSSF
+200001-0120,Tollygunge Agragami,Emeka Achilefu,68,,normal,RSSSF
+200001-0120,JCT,Jaswinder Singh,76,,normal,RSSSF
+200001-0120,JCT,Hardip Gill,80,,normal,RSSSF
+200001-0121,Vasco Sports Club,Edson Wanderley,39,,normal,RSSSF
+200001-0121,Vasco Sports Club,Vishant Pednekar,71,,normal,RSSSF
+200001-0121,Churchill Brothers,Igor Shkvyrin,73,,normal,RSSSF
+200001-0121,Churchill Brothers,Abhishek Yadav,84,,normal,RSSSF
+200001-0122,State Bank of Travancore,Asif Saheer,33,,normal,RSSSF
+200001-0122,State Bank of Travancore,VP Shaji,79,,normal,RSSSF
+200001-0122,Air India,Ratan Singh,59,,normal,RSSSF
+200001-0123,East Bengal,Falguni Datta,22,,normal,RSSSF
+200001-0123,East Bengal,Dipendu Biswas,29,,normal,RSSSF
+200001-0123,East Bengal,Suley Musah,64,,normal,RSSSF
+200001-0124,Salgaocar,Bruno Coutinho,85,,normal,RSSSF
+200001-0124,Mahindra United,Mohammed Najeeb,49,,normal,RSSSF
+200001-0124,Mahindra United,Mohammed Najeeb,63,,normal,RSSSF
+200001-0126,Mohun Bagan,Abdul Khalique,24,,normal,RSSSF
+200001-0127,Mahindra United,Bernard Operanozie,75,,normal,RSSSF
+200001-0127,Tollygunge Agragami,Emeka Achilefu,48,,normal,RSSSF
+200001-0128,Air India,Khemtang Paite,15,,normal,RSSSF
+200001-0128,Air India,Ratan Singh,90,,normal,RSSSF
+200001-0128,Vasco Sports Club,Vishant Pednekar,18,,normal,RSSSF
+200001-0129,Churchill Brothers,Igor Shkvyrin,47,,normal,RSSSF
+200001-0129,Churchill Brothers,Abhishek Yadav,52,,normal,RSSSF
+200001-0129,Churchill Brothers,Ajay Singh,73,,normal,RSSSF
+200001-0129,FC Kochin,Aaron Cole,31,,normal,RSSSF
+200001-0130,East Bengal,Omolaja Olalekan,43,,normal,RSSSF
+200001-0130,East Bengal,Omolaja Olalekan,74,,normal,RSSSF
+200001-0131,Mohun Bagan,Basudeb Mondal,42,,normal,RSSSF
+200001-0131,Mohun Bagan,Amar Ganguly,56,,normal,RSSSF
+200001-0132,JCT,Ram Pal,37,,normal,RSSSF
+200001-0132,JCT,Hardip Gill,77,,normal,RSSSF
+200102-0001,Punjab Police,Praveen Kumar,2,,normal,RSSSF
+200102-0001,East Bengal,Suley Musah,20,,normal,RSSSF
+200102-0001,East Bengal,Suley Musah,69,,normal,RSSSF
+200102-0001,East Bengal,IM Vijayan,89,,normal,RSSSF
+200102-0002,Salgaocar,Glador Zaire,47,,normal,RSSSF
+200102-0003,Mohun Bagan,Abdullatif Seriki,47,,normal,RSSSF
+200102-0003,Mohun Bagan,James Singh,50,,normal,RSSSF
+200102-0004,JCT,Hardip Singh Gill,55,,normal,RSSSF
+200102-0004,Churchill Brothers,Osumanu Husseini,41,,normal,RSSSF
+200102-0004,Churchill Brothers,Francis Coelho,75,,normal,RSSSF
+200102-0006,Vasco Sports Club,Peter Rodrigues,25,,normal,RSSSF
+200102-0006,Hindustan Aeronautics,Sunil Kumar,36,,normal,RSSSF
+200102-0007,Mohun Bagan,Jose Barreto,26,,normal,RSSSF
+200102-0008,Churchill Brothers,Abdul Ganiyu Saley,24,,normal,RSSSF
+200102-0008,Churchill Brothers,Noel Wilson,57,,normal,RSSSF
+200102-0008,Churchill Brothers,Somatai Shaiza,70,,normal,RSSSF
+200102-0009,Mahindra United,Austin Okolo,10,,normal,RSSSF
+200102-0009,Mahindra United,Bala Usman,54,,normal,RSSSF
+200102-0010,ITI,CK Jiteesh,43,,normal,RSSSF
+200102-0010,Tollygunge Agragami,Pralad Singh Rawat,90,,normal,RSSSF
+200102-0011,FC Kochin,VP Shaji,53,,normal,RSSSF
+200102-0011,JCT,Hardip Singh Sangha,17,,normal,RSSSF
+200102-0012,Hindustan Aeronautics,Raja Baliev Nurlan,60,,normal,RSSSF
+200102-0012,Hindustan Aeronautics,Raja Baliev Nurlan,77,,normal,RSSSF
+200102-0012,Salgaocar,Dennis Cabral,66,,normal,RSSSF
+200102-0013,Mahindra United,Musa Isa Eroje,14,,normal,RSSSF
+200102-0013,East Bengal,Omolaja Olalekan,80,,normal,RSSSF
+200102-0015,Vasco Sports Club,Satish Minz,16,,normal,RSSSF
+200102-0015,Vasco Sports Club,Rui Wanderley Weis,84,,normal,RSSSF
+200102-0015,Punjab Police,Praveen Kumar,41,,normal,RSSSF
+200102-0016,Churchill Brothers,Roque Barreto,48,,normal,RSSSF
+200102-0016,ITI,Kenneth Onu,51,,normal,RSSSF
+200102-0019,Mahindra United,Mohammed Najeeb,54,,normal,RSSSF
+200102-0019,Mahindra United,Khalid Jamil,90,,normal,RSSSF
+200102-0019,Tollygunge Agragami,Akeem Abul Alem,20,,normal,RSSSF
+200102-0020,ITI,Kenneth Onu,62,,normal,RSSSF
+200102-0020,ITI,Kenneth Onu,65,,normal,RSSSF
+200102-0021,Salgaocar,Eugene Gray,44,,normal,RSSSF
+200102-0021,Salgaocar,Bruno Coutinho,71,,normal,RSSSF
+200102-0022,Hindustan Aeronautics,Rajendra Prasad,18,,normal,RSSSF
+200102-0022,Hindustan Aeronautics,Raja Baliev Nurlan,29,,normal,RSSSF
+200102-0022,Hindustan Aeronautics,Raja Baliev Nurlan,90,,normal,RSSSF
+200102-0022,Mohun Bagan,Jose Barreto,35,,normal,RSSSF
+200102-0023,East Bengal,Omolaja Olalekan,23,,normal,RSSSF
+200102-0023,East Bengal,Dipendu Biswas,68,,normal,RSSSF
+200102-0023,JCT,Hardip Singh Saini,17,,normal,RSSSF
+200102-0024,Vasco Sports Club,Riu Wanderley Weis,90,,normal,RSSSF
+200102-0024,Churchill Brothers,Yakubu Yusif,37,,normal,RSSSF
+200102-0025,FC Kochin,Sushanth Mathew,42,,normal,RSSSF
+200102-0025,FC Kochin,VP Shaji,60,,normal,RSSSF
+200102-0028,Hindustan Aeronautics,Dayanand,8,,normal,RSSSF
+200102-0029,East Bengal,Suley Musah,80,,normal,RSSSF
+200102-0030,Vasco Sports Club,Rui Wanderly Weis,7,,normal,RSSSF
+200102-0030,Vasco Sports Club,Satish Minz,28,,normal,RSSSF
+200102-0031,JCT,Hardip Singh Gill,70,,normal,RSSSF
+200102-0031,Mahindra United,Khalid Jamil,27,,normal,RSSSF
+200102-0031,Mahindra United,Austin Okolo,75,,normal,RSSSF
+200102-0032,Punjab Police,Praveen Kumar,17,,normal,RSSSF
+200102-0033,East Bengal,Omolaja Olalekan,9,,normal,RSSSF
+200102-0033,ITI,Mohammed Salissu,11,,normal,RSSSF
+200102-0033,ITI,Kenneth Onu,37,,normal,RSSSF
+200102-0034,FC Kochin,Josiah Seton,85,,normal,RSSSF
+200102-0034,Churchill Brothers,Rajesh Meetei,34,,normal,RSSSF
+200102-0035,Salgaocar,Sunday Seah,60,,normal,RSSSF
+200102-0035,Tollygunge Agragami,Akeem Abul Alem,11,,normal,RSSSF
+200102-0036,Mohun Bagan,Jose Barreto,70,,normal,RSSSF
+200102-0036,Vasco Sports Club,Rui Wanderley Weis,52,,normal,RSSSF
+200102-0037,Salgaocar,Alvito D'Cunha,36,,normal,RSSSF
+200102-0037,Salgaocar,Bello Rasaq,90,,normal,RSSSF
+200102-0037,Salgaocar,Alex Ambrose,90,,normal,RSSSF
+200102-0038,FC Kochin,VP Shaji,21,,normal,RSSSF
+200102-0039,Vasco Sports Club,Peter Rodrigues,11,,normal,RSSSF
+200102-0040,Churchill Brothers,Noel Wilson,4,,normal,RSSSF
+200102-0040,Churchill Brothers,Roque Barreto,55,,normal,RSSSF
+200102-0040,Mahindra United,Khalid Jamil,61,,normal,RSSSF
+200102-0041,Mohun Bagan,Abdullatif Seriki,39,,normal,RSSSF
+200102-0041,Mohun Bagan,Basudeb Mondal,61,,normal,RSSSF
+200102-0042,Tollygunge Agragami,Sasthi Duley,37,,normal,RSSSF
+200102-0042,Tollygunge Agragami,Ashim Biswas,50,,normal,RSSSF
+200102-0042,Punjab Police,Praveen Kumar,6,,normal,RSSSF
+200102-0043,Mohun Bagan,Jose Barreto,30,,normal,RSSSF
+200102-0044,Vasco Sports Club,Denzil Coutinho,40,,normal,RSSSF
+200102-0045,Mahindra United,Bala Usman,46,,normal,RSSSF
+200102-0045,Mahindra United,Austin Okolo,59,,normal,RSSSF
+200102-0046,ITI,Mohammed Salissu,86,,normal,RSSSF
+200102-0047,Churchill Brothers,Yakubu Yusif,28,,normal,RSSSF
+200102-0047,Churchill Brothers,Yakubu Yusif,71,,normal,RSSSF
+200102-0047,Churchill Brothers,Yakubu Yusif,83,,normal,RSSSF
+200102-0047,Churchill Brothers,Somatai Shaiza,90,,normal,RSSSF
+200102-0048,Hindustan Aeronautics,Sunil Kumar,13,,normal,RSSSF
+200102-0049,Vasco Sports Club,Agnelo Colaco,48,,normal,RSSSF
+200102-0049,JCT,Hardip Singh Gill,9,,normal,RSSSF
+200102-0049,JCT,Hardip Singh Gill,36,,normal,RSSSF
+200102-0050,Hindustan Aeronautics,Raja Baliev Nurlan,85,,normal,RSSSF
+200102-0050,Mahindra United,Jules Alberto,41,,normal,RSSSF
+200102-0051,ITI,Mike Okoro,48,,normal,RSSSF
+200102-0051,ITI,Mike Okoro,53,,normal,RSSSF
+200102-0051,ITI,Mike Okoro,83,,normal,RSSSF
+200102-0052,Mohun Bagan,Jose Barreto,23,,normal,RSSSF
+200102-0052,Mohun Bagan,Jose Barreto,43,,normal,RSSSF
+200102-0052,Churchill Brothers,Abdul Ganiyu Saley,34,,normal,RSSSF
+200102-0053,Salgaocar,Eugene Gray,9,,normal,RSSSF
+200102-0053,Salgaocar,Eugene Gray,74,,normal,RSSSF
+200102-0053,Salgaocar,Sunday Seah,53,,normal,RSSSF
+200102-0053,Salgaocar,Sunday Seah,78,,normal,RSSSF
+200102-0054,Tollygunge Agragami,Sasthi Duley,59,,normal,RSSSF
+200102-0055,ITI,Mike Okoro,45,,normal,RSSSF
+200102-0055,ITI,George Ekeh,64,,normal,RSSSF
+200102-0055,ITI,George Ekeh,90,,normal,RSSSF
+200102-0055,Vasco Sports Club,Rui Wanderley Weis,30,,normal,RSSSF
+200102-0056,Churchill Brothers,Abdul Ganiyu Saley,2,,normal,RSSSF
+200102-0056,Churchill Brothers,Abdul Ganiyu Saley,9,,normal,RSSSF
+200102-0056,Churchill Brothers,Abdul Ganiyu Saley,22,,normal,RSSSF
+200102-0056,Churchill Brothers,Yakubu Yusif,12,,normal,RSSSF
+200102-0056,Churchill Brothers,Yakubu Yusif,67,,normal,RSSSF
+200102-0056,Churchill Brothers,Inacio Afonso,85,,normal,RSSSF
+200102-0058,East Bengal,Dipendu Biswas,15,,normal,RSSSF
+200102-0058,East Bengal,Jiten Rai,74,,normal,RSSSF
+200102-0058,FC Kochin,Kalia Kulothongan,50,,normal,RSSSF
+200102-0058,FC Kochin,E Muhammed,61,,normal,RSSSF
+200102-0059,Tollygunge Agragami,Akeem Abul Alem,24,,normal,RSSSF
+200102-0059,Tollygunge Agragami,Ashim Biswas,90,,normal,RSSSF
+200102-0059,JCT,Hardip Singh Gill,13,,normal,RSSSF
+200102-0061,Vasco Sports Club,Marcos Pereira,54,,normal,RSSSF
+200102-0061,Vasco Sports Club,Marcos Pereira,58,,normal,RSSSF
+200102-0062,East Bengal,Suley Musah,1,,normal,RSSSF
+200102-0062,East Bengal,Jo Paul Ancheri,28,,normal,RSSSF
+200102-0062,Tollygunge Agragami,Sasthi Duley,3,,normal,RSSSF
+200102-0064,Hindustan Aeronautics,Jimmy Mulisa,27,,normal,RSSSF
+200102-0065,Salgaocar,Alvito D'Cunha,32,,normal,RSSSF
+200102-0065,Churchill Brothers,Osumanu Husseini,37,,normal,RSSSF
+200102-0066,Mahindra United,Shanmugam Venkatesh,18,,normal,RSSSF
+200102-0066,Mahindra United,Austin Okolo,82,,normal,RSSSF
+200102-0067,East Bengal,Chandan Das,41,,normal,RSSSF
+200102-0068,Churchill Brothers,Yakubu Yusif,31,,normal,RSSSF
+200102-0068,Churchill Brothers,Yakubu Yusif,68,,normal,RSSSF
+200102-0068,Churchill Brothers,Noel Wilson,65,,normal,RSSSF
+200102-0068,Churchill Brothers,Peter Mascarenhas,84,,normal,RSSSF
+200102-0068,FC Kochin,Niyaz Rahaman,30,,normal,RSSSF
+200102-0069,Mahindra United,Abhishek Yadav,87,,normal,RSSSF
+200102-0069,JCT,Surjit Singh,27,,normal,RSSSF
+200102-0070,Vasco Sports Club,Rui Wanderley Weis,26,,normal,RSSSF
+200102-0070,Vasco Sports Club,Rui Wanderley Weis,57,,normal,RSSSF
+200102-0070,Mohun Bagan,Abdullatif Seriki,33,,normal,RSSSF
+200102-0071,Hindustan Aeronautics,Raja Baliev Nurlan,49,,normal,RSSSF
+200102-0072,Tollygunge Agragami,Akeem Abul Alem,49,,normal,RSSSF
+200102-0072,Salgaocar,Alex Ambrose,13,,normal,RSSSF
+200102-0072,Salgaocar,Sunday Seah,32,,normal,RSSSF
+200102-0072,Salgaocar,Sunday Seah,35,,normal,RSSSF
+200102-0072,Salgaocar,Majekodunmi Bolaji,45,,normal,RSSSF
+200102-0073,East Bengal,Dipendu Biswas,68,,normal,RSSSF
+200102-0073,East Bengal,Suley Musah,71,,normal,RSSSF
+200102-0073,Mahindra United,Shanmugam Venkatesh,66,,normal,RSSSF
+200102-0074,ITI,Mohammed Salissu,13,,normal,RSSSF
+200102-0074,Churchill Brothers,Yakubu Yusif,23,,normal,RSSSF
+200102-0074,Churchill Brothers,Roque Barreto,64,,normal,RSSSF
+200102-0074,Churchill Brothers,Ratan Singh,88,,normal,RSSSF
+200102-0075,Punjab Police,Gurinder Pal Singh,90,,normal,RSSSF
+200102-0075,Vasco Sports Club,Angelo Jose Gomes,36,,normal,RSSSF
+200102-0075,Vasco Sports Club,Rui Wanderley Weis,63,,normal,RSSSF
+200102-0076,Tollygunge Agragami,Akeem Abul Alem,4,,normal,RSSSF
+200102-0076,Tollygunge Agragami,Akeem Abul Alem,43,,normal,RSSSF
+200102-0076,Tollygunge Agragami,Akeem Abul Alem,67,,normal,RSSSF
+200102-0076,Hindustan Aeronautics,Sunil Kumar,19,,normal,RSSSF
+200102-0076,Hindustan Aeronautics,Daniar Abdyraimov,47,,normal,RSSSF
+200102-0077,Salgaocar,Alex Ambrose,71,,normal,RSSSF
+200102-0078,Mohun Bagan,RC Prakash,4,,normal,RSSSF
+200102-0078,Mohun Bagan,Abdullatif Seriki,9,,normal,RSSSF
+200102-0078,Mohun Bagan,Abdullatif Seriki,73,,normal,RSSSF
+200102-0079,Tollygunge Agragami,Akeem Abul Alem,89,,normal,RSSSF
+200102-0080,Mohun Bagan,Renedy Singh,30,,normal,RSSSF
+200102-0080,Mohun Bagan,Jose Barreto,81,,normal,RSSSF
+200102-0080,Hindustan Aeronautics,Jimmy Mulisa,85,,normal,RSSSF
+200102-0081,Salgaocar,Sunday Seah,70,,normal,RSSSF
+200102-0082,JCT,Shaminder Singh,23,,normal,RSSSF
+200102-0082,JCT,Balkar Singh,68,,normal,RSSSF
+200102-0082,East Bengal,Omolaja Olalekan,58,,normal,RSSSF
+200102-0083,ITI,Mohammed Salissu,36,,normal,RSSSF
+200102-0083,ITI,Mike Okoro,74,,normal,RSSSF
+200102-0085,Vasco Sports Club,Marcos Pereira,36,,normal,RSSSF
+200102-0086,JCT,Ranjit Singh,30,,normal,RSSSF
+200102-0086,FC Kochin,Kalia Kulothongan,79,,normal,RSSSF
+200102-0088,Tollygunge Agragami,Sasthi Duley,61,,normal,RSSSF
+200102-0088,Tollygunge Agragami,Moses Owira,77,,normal,RSSSF
+200102-0088,ITI,Mohammed Salissu,26,,normal,RSSSF
+200102-0088,ITI,Nitin Pradhan,66,,normal,RSSSF
+200102-0088,ITI,Mike Okoro,72,,normal,RSSSF
+200102-0089,Mohun Bagan,Jose Barreto,56,,normal,RSSSF
+200102-0090,Punjab Police,Gurbinder Singh,85,,normal,RSSSF
+200102-0091,Salgaocar,Jules Alberto,32,,normal,RSSSF
+200102-0091,Mahindra United,Majekodunmi Bolaji,43,,normal,RSSSF
+200102-0092,Tollygunge Agragami,Ashim Biswas,66,,normal,RSSSF
+200102-0092,Vasco Sports Club,Rui Wanderley Weis,45,,normal,RSSSF
+200102-0092,Vasco Sports Club,Marcos Pereira,50,,normal,RSSSF
+200102-0093,Mohun Bagan,Abdullatif Seriki,32,,normal,RSSSF
+200102-0093,Mohun Bagan,Jose Barreto,36,,normal,RSSSF
+200102-0093,ITI,Mike Okoro,3,,normal,RSSSF
+200102-0093,ITI,Syed Hussein,90,,normal,RSSSF
+200102-0094,Hindustan Aeronautics,Jimmy Mulisa,30,,normal,RSSSF
+200102-0094,Hindustan Aeronautics,Raja Baliev Nurlan,37,,normal,RSSSF
+200102-0094,JCT,Harvinder Singh,61,,normal,RSSSF
+200102-0095,Churchill Brothers,Yakubu Yusif,25,,normal,RSSSF
+200102-0095,Churchill Brothers,Yakubu Yusif,41,,normal,RSSSF
+200102-0095,Churchill Brothers,Roque Barreto,30,,normal,RSSSF
+200102-0095,Churchill Brothers,Sayed Amin Mousavi,53,,normal,RSSSF
+200102-0095,Churchill Brothers,Somatai Shaiza,77,,normal,RSSSF
+200102-0095,Punjab Police,Praveen Kumar,50,,normal,RSSSF
+200102-0096,East Bengal,Jose Carlos da Silva,49,,normal,RSSSF
+200102-0097,FC Kochin,Kalia Kulothungan,77,,normal,RSSSF
+200102-0098,ITI,John Kennethraj,57,,normal,RSSSF
+200102-0098,Salgaocar,Dennis Cabral,71,,normal,RSSSF
+200102-0099,JCT,Hardip Singh Saini,61,,normal,RSSSF
+200102-0099,Mohun Bagan,RC Prakash,52,,normal,RSSSF
+200102-0099,Mohun Bagan,Uday Kumar Konar,76,,normal,RSSSF
+200102-0100,Churchill Brothers,Osumanu Husseini,81,,normal,RSSSF
+200102-0102,JCT,Hardip Singh Saini,13,,normal,RSSSF
+200102-0102,JCT,Hardip Singh Saini,90,,normal,RSSSF
+200102-0102,ITI,Mohammed Salissu,73,,normal,RSSSF
+200102-0103,Salgaocar,Alvito D'Cunha,28,,normal,RSSSF
+200102-0103,Salgaocar,Alvito D'Cunha,72,,normal,RSSSF
+200102-0103,Salgaocar,Bruno Coutinho,86,,normal,RSSSF
+200102-0103,Vasco Sports Club,Rui Wanderley Weis,85,,normal,RSSSF
+200102-0103,Vasco Sports Club,Marcos Pereira,87,,normal,RSSSF
+200102-0104,Mahindra United,Mohammed Najeeb,34,,normal,RSSSF
+200102-0104,Mahindra United,Abhishek Yadav,84,,normal,RSSSF
+200102-0104,Churchill Brothers,Yakubu Yusif,8,,normal,RSSSF
+200102-0104,Churchill Brothers,Yakubu Yusif,15,,normal,RSSSF
+200102-0104,Churchill Brothers,Yakubu Yusif,42,,normal,RSSSF
+200102-0105,Punjab Police,Praveen Kumar,20,,normal,RSSSF
+200102-0105,Mohun Bagan,Jose Barreto,18,,normal,RSSSF
+200102-0105,Mohun Bagan,Jose Barreto,58,,normal,RSSSF
+200102-0105,Mohun Bagan,Abdullatif Seriki,28,,normal,RSSSF
+200102-0106,East Bengal,Jose Carlos da Silva,15,,normal,RSSSF
+200102-0106,East Bengal,Jose Carlos da Silva,25,,normal,RSSSF
+200102-0106,East Bengal,Soumitra Chakraborty,63,,normal,RSSSF
+200102-0106,East Bengal,Bijen Singh,80,,normal,RSSSF
+200102-0107,Mahindra United,Austin Okolo,21,,normal,RSSSF
+200102-0109,Churchill Brothers,Yakubu Yusif,8,,normal,RSSSF
+200102-0109,Churchill Brothers,Somatai Shaiza,90,,normal,RSSSF
+200102-0109,Tollygunge Agragami,Ashim Biswas,30,,normal,RSSSF
+200102-0109,Tollygunge Agragami,Moses Owira,65,,normal,RSSSF
+200102-0110,ITI,George Ekeh,70,,normal,RSSSF
+200102-0111,Vasco Sports Club,Jose Luciano,37,,normal,RSSSF
+200102-0112,Mohun Bagan,Jose Barreto,69,,normal,RSSSF
+200102-0113,Churchill Brothers,Yakubu Yusif,2,,normal,RSSSF
+200102-0113,Salgaocar,Sunday Seah,54,,normal,RSSSF
+200102-0113,Salgaocar,Alex Ambrose,71,,normal,RSSSF
+200102-0114,Tollygunge Agragami,Moses Owira,60,,normal,RSSSF
+200102-0114,East Bengal,Omolaja Olalekan,28,,normal,RSSSF
+200102-0114,East Bengal,Bijen Singh,30,,normal,RSSSF
+200102-0114,East Bengal,Jose Carlos da Silva,38,,normal,RSSSF
+200102-0114,East Bengal,Dipankar Roy,55,,normal,RSSSF
+200102-0114,East Bengal,Dipankar Roy,57,,normal,RSSSF
+200102-0115,Vasco Sports Club,Satish Minz,30,,normal,RSSSF
+200102-0116,Churchill Brothers,Yakubu Yusif,32,,normal,RSSSF
+200102-0116,Churchill Brothers,Osumanu Husseini,38,,normal,RSSSF
+200102-0117,Mahindra United,Shanmugam Venkatesh,65,,normal,RSSSF
+200102-0117,Mahindra United,Abhishek Yadav,67,,normal,RSSSF
+200102-0117,ITI,Mohammed Salissu,40,,normal,RSSSF
+200102-0118,Tollygunge Agragami,Sasthi Duley,28,,normal,RSSSF
+200102-0118,Mohun Bagan,Jose Barreto,38,,normal,RSSSF
+200102-0118,Mohun Bagan,Uday Kumar Konar,85,,normal,RSSSF
+200102-0119,FC Kochin,Kalia Kulothongan,40,,normal,RSSSF
+200102-0119,FC Kochin,K Bijumon,43,,normal,RSSSF
+200102-0119,Salgaocar,Alex Ambrose,33,,normal,RSSSF
+200102-0120,East Bengal,Omolaja Olalekan,30,,normal,RSSSF
+200102-0120,East Bengal,Omolaja Olalekan,52,,normal,RSSSF
+200102-0120,East Bengal,Dipendu Biswas,89,,normal,RSSSF
+200102-0120,Punjab Police,Praveen Kumar,3,,normal,RSSSF
+200102-0121,Vasco Sports Club,Rui Wanderley Weis,9,,normal,RSSSF
+200102-0121,Vasco Sports Club,Rui Wanderley Weis,34,,normal,RSSSF
+200102-0121,Vasco Sports Club,Jose Luciano,38,,normal,RSSSF
+200102-0122,Churchill Brothers,Yakubu Yusif,30,,normal,RSSSF
+200102-0123,JCT,Hardip Singh Saini,84,,normal,RSSSF
+200102-0124,Mahindra United,Austin Okolo,2,,normal,RSSSF
+200102-0124,Mahindra United,Mohammed Najeeb,75,,normal,RSSSF
+200102-0125,Salgaocar,Sunday Seah,32,,normal,RSSSF
+200102-0125,Salgaocar,Sunday Seah,76,,normal,RSSSF
+200102-0125,Salgaocar,Alvito DCunha,41,,normal,RSSSF
+200102-0125,Salgaocar,Alex Ambrose,73,,normal,RSSSF
+200102-0125,Mohun Bagan,Jose Barreto,2,,normal,RSSSF
+200102-0125,Mohun Bagan,Jose Barreto,15,,normal,RSSSF
+200102-0125,Mohun Bagan,Basudeb Mondal,28,,normal,RSSSF
+200102-0126,East Bengal,Dipendu Biswas,75,,normal,RSSSF
+200102-0127,East Bengal,Jose Carlos da Silva,41,,normal,RSSSF
+200102-0127,Salgaocar,Alex Ambrose,60,,normal,RSSSF
+200102-0128,Hindustan Aeronautics,Rajendra Prasad,59,,normal,RSSSF
+200102-0128,Hindustan Aeronautics,Dayanand,79,,normal,RSSSF
+200102-0129,JCT,Hardip Singh Saini,3,,normal,RSSSF
+200102-0129,JCT,Stephen Abarowei,47,,normal,RSSSF
+200102-0129,Vasco Sports Club,Peter Rodrigues,71,,normal,RSSSF
+200102-0130,Tollygunge Agragami,Ashim Biswas,10,,normal,RSSSF
+200102-0130,Tollygunge Agragami,Ashim Biswas,75,,normal,RSSSF
+200102-0130,Tollygunge Agragami,Mehtab Hussein,58,,normal,RSSSF
+200102-0130,Tollygunge Agragami,Akeem Abul Alem,70,,normal,RSSSF
+200102-0130,Tollygunge Agragami,Moses Owira,77,,normal,RSSSF
+200102-0131,Punjab Police,Kuldip Singh,47,,normal,RSSSF
+200102-0131,Punjab Police,Rajesh Kumar,65,,normal,RSSSF
+200102-0131,ITI,George Ekeh,78,,normal,RSSSF
+200102-0132,Mohun Bagan,Abdul Wastu Saliu,73,,normal,RSSSF
+200203-0001,Churchill Brothers,Yakubu Yusif,12,,normal,RSSSF
+200203-0001,Churchill Brothers,Tiken Singh,18,,normal,RSSSF
+200203-0001,Salgaocar,Sunday Seah,2,,normal,RSSSF
+200203-0001,Salgaocar,Bungo Singh,74,,normal,RSSSF
+200203-0002,Dempo,Francis Silveira,75,,normal,RSSSF
+200203-0003,East Bengal,Shanmugam Venkatesh,44,,normal,RSSSF
+200203-0003,East Bengal,Mike Okoro,58,,normal,RSSSF
+200203-0004,Mahindra United,RC Prakash,22,,normal,RSSSF
+200203-0005,ITI,Mohammed Najeeb,8,,normal,RSSSF
+200203-0005,Indian Bank,Imran Mohammed,60,,normal,RSSSF
+200203-0005,Indian Bank,Imran Mohammed,81,,normal,RSSSF
+200203-0006,Vasco Sports Club,Rui Wanderley Weis,67,,normal,RSSSF
+200203-0006,Mohun Bagan,Sheikh Sanjib,7,,normal,RSSSF
+200203-0007,Dempo,Lazarus Fernandes,64,,normal,RSSSF
+200203-0007,Dempo,Ratan Singh,73,,normal,RSSSF
+200203-0007,Salgaocar,Dennis Cabral,71,,normal,RSSSF
+200203-0008,Tollygunge Agragami,Ashim Biswas,19,,normal,RSSSF
+200203-0008,Tollygunge Agragami,Laltu Das,54,,normal,RSSSF
+200203-0008,Tollygunge Agragami,Akeem Abul Alem,67,,normal,RSSSF
+200203-0008,Mahindra United,Odartey Lawson,42,,normal,RSSSF
+200203-0008,Mahindra United,Monga Aby Samson,90,,normal,RSSSF
+200203-0009,Churchill Brothers,Isa Muash Eroje,45,,contra,RSSSF
+200203-0009,Churchill Brothers,Roque Barreto,58,,normal,RSSSF
+200203-0009,Mohun Bagan,Baichung Bhutia,20,,normal,RSSSF
+200203-0009,Mohun Bagan,George Ekeh,29,,normal,RSSSF
+200203-0009,Mohun Bagan,Jose Barreto,67,,normal,RSSSF
+200203-0010,Salgaocar,Tomba Singh,7,,normal,RSSSF
+200203-0012,East Bengal,Alvito D'Cunha,25,,normal,RSSSF
+200203-0013,Churchill Brothers,Yakubu Yusif,15,,normal,RSSSF
+200203-0014,Indian Bank,Syed Shabir Pasha,54,,normal,RSSSF
+200203-0014,Indian Bank,Syed Shabir Pasha,81,,normal,RSSSF
+200203-0014,Indian Bank,Kasun Nadika Jayasuriya,60,,normal,RSSSF
+200203-0014,Dempo,Francis Silveira,63,,normal,RSSSF
+200203-0015,Hindustan Aeronautics,Ishfaq Ahmed,54,,normal,RSSSF
+200203-0015,Vasco Sports Club,Marcos Pereira,39,,normal,RSSSF
+200203-0015,Vasco Sports Club,Sushanth Mathew,42,,normal,RSSSF
+200203-0016,East Bengal,Mike Okoro,59,,normal,RSSSF
+200203-0017,Dempo,Mario Soares,87,,normal,RSSSF
+200203-0018,Indian Bank,Kasun Nadika Jayasuriya,40,,normal,RSSSF
+200203-0018,Churchill Brothers,Noel Wilson,42,,normal,RSSSF
+200203-0019,Mohun Bagan,George Ekeh,4,,normal,RSSSF
+200203-0019,Mohun Bagan,George Ekeh,32,,normal,RSSSF
+200203-0019,Mohun Bagan,George Ekeh,60,,normal,RSSSF
+200203-0019,JCT,Harvinder Singh,56,,normal,RSSSF
+200203-0019,JCT,Harvinder Singh,88,,normal,RSSSF
+200203-0019,JCT,Kwabena Yeboah,62,,normal,RSSSF
+200203-0020,Salgaocar,MacPherlin Dudu Omagbemi,27,,normal,RSSSF
+200203-0020,Salgaocar,Alex Ambrose,64,,normal,RSSSF
+200203-0021,Mahindra United,Odartey Lawswon,23,,normal,RSSSF
+200203-0021,Mohun Bagan,Baichung Bhutia,90,,normal,RSSSF
+200203-0022,Vasco Sports Club,Marcos Pereira,2,,normal,RSSSF
+200203-0022,Vasco Sports Club,Marcos Pereira,35,,normal,RSSSF
+200203-0022,Indian Bank,Kasun Nadika Jayasuriya,15,,normal,RSSSF
+200203-0023,Hindustan Aeronautics,Raja Baliev Nurlan,24,,normal,RSSSF
+200203-0025,Vasco Sports Club,Rui Wanderley Weis,5,,normal,RSSSF
+200203-0026,East Bengal,Subhashish Roy Chowdhury,70,,normal,RSSSF
+200203-0026,East Bengal,Alvito D'Cunha,90,,normal,RSSSF
+200203-0028,Tollygunge Agragami,Ashim Biswas,51,,normal,RSSSF
+200203-0028,Churchill Brothers,Yakubu Yusif,50,,normal,RSSSF
+200203-0029,JCT,Kwabena Yeboah,4,,normal,RSSSF
+200203-0029,JCT,Harvinder Singh,90,,normal,RSSSF
+200203-0029,Indian Bank,Mohammed Quizar,10,,normal,RSSSF
+200203-0030,Vasco Sports Club,Marcos Pereira,43,,normal,RSSSF
+200203-0030,Vasco Sports Club,Marcos Pereira,70,,normal,RSSSF
+200203-0030,Mahindra United,RC Prakash,30,,normal,RSSSF
+200203-0030,Mahindra United,Abhishek Yadav,89,,normal,RSSSF
+200203-0032,East Bengal,Gilmar,21,,normal,RSSSF
+200203-0032,East Bengal,Mike Okoro,90,,normal,RSSSF
+200203-0032,Salgaocar,MacPherlin Dudu Omagbemi,68,,normal,RSSSF
+200203-0033,Hindustan Aeronautics,Kenneth Onu,9,,normal,RSSSF
+200203-0033,Mohun Bagan,George Ekeh,11,,normal,RSSSF
+200203-0033,Mohun Bagan,George Ekeh,38,,normal,RSSSF
+200203-0033,Mohun Bagan,George Ekeh,82,,normal,RSSSF
+200203-0034,Churchill Brothers,Yakubu Yusif,80,,normal,RSSSF
+200203-0034,Churchill Brothers,Roque Barreto,85,,normal,RSSSF
+200203-0035,Dempo,Majekodunmi Bolaji,20,,normal,RSSSF
+200203-0035,Dempo,Wilton Gomes,24,,normal,RSSSF
+200203-0035,Dempo,Francis Silveira,90,,normal,RSSSF
+200203-0035,Dempo,Francis Silveira,90,,normal,RSSSF
+200203-0035,Tollygunge Agragami,Akeem Abul Alem,49,,normal,RSSSF
+200203-0036,Indian Bank,Syed Shabir Pasha,12,,normal,RSSSF
+200203-0036,Indian Bank,Imran Mohamed,90,,normal,RSSSF
+200203-0036,Salgaocar,Dharamjit Singh,3,,normal,RSSSF
+200203-0036,Salgaocar,MacPherlin Dudu Omagbemi,20,,normal,RSSSF
+200203-0036,Salgaocar,MacPherlin Dudu Omagbemi,25,,normal,RSSSF
+200203-0036,Salgaocar,MacPherlin Dudu Omagbemi,84,,normal,RSSSF
+200203-0037,Vasco Sports Club,Marcos Pereira,72,,normal,RSSSF
+200203-0037,East Bengal,Alvito D'Cunha,33,,normal,RSSSF
+200203-0038,Churchill Brothers,Yakubu Yusif,25,,normal,RSSSF
+200203-0039,Mohun Bagan,Jose Barreto,43,,normal,RSSSF
+200203-0040,Dempo,Francis Silveira,15,,normal,RSSSF
+200203-0040,Dempo,Sergey Andreev,18,,normal,RSSSF
+200203-0040,Dempo,Majekodunmi Bolaji,22,,normal,RSSSF
+200203-0041,JCT,Hardip Singh Gill,23,,normal,RSSSF
+200203-0041,JCT,Harvinder Singh,88,,normal,RSSSF
+200203-0042,Salgaocar,Sunday Seah,76,,normal,RSSSF
+200203-0043,Indian Bank,Kasun Nadika Jayasuriya,21,,normal,RSSSF
+200203-0043,Indian Bank,Kasun Nadika Jayasuriya,22,,normal,RSSSF
+200203-0043,Indian Bank,Kasun Nadika Jayasuriya,53,,normal,RSSSF
+200203-0043,East Bengal,Gilmar,51,,normal,RSSSF
+200203-0043,East Bengal,Chandan Das,58,,normal,RSSSF
+200203-0043,East Bengal,Shanmugam Venkatesh,59,,normal,RSSSF
+200203-0044,ITI,Mohammed Najeeb,80,,normal,RSSSF
+200203-0044,Vasco Sports Club,Jules Alberto,34,,normal,RSSSF
+200203-0044,Vasco Sports Club,Akshay Das,66,,contra,RSSSF
+200203-0045,Tollygunge Agragami,Ashim Biswas,84,,normal,RSSSF
+200203-0046,Dempo,Sameer Naik,55,,normal,RSSSF
+200203-0047,Indian Bank,Syed Shabir Pasha,17,,normal,RSSSF
+200203-0048,Hindustan Aeronautics,Jagadish Kumar,90,,normal,RSSSF
+200203-0048,Tollygunge Agragami,Moses Owira,32,,normal,RSSSF
+200203-0048,Tollygunge Agragami,Akeem Abul Alem,70,,normal,RSSSF
+200203-0050,Mahindra United,Ednei Jose Damasio,39,,normal,RSSSF
+200203-0050,ITI,James Singh,63,,normal,RSSSF
+200203-0051,Hindustan Aeronautics,Kenneth Onu,81,,normal,RSSSF
+200203-0051,Hindustan Aeronautics,Kenneth Onu,85,,normal,RSSSF
+200203-0051,Hindustan Aeronautics,Mahendra Mani,90,,normal,RSSSF
+200203-0051,East Bengal,Alvito D'Cunha,33,,normal,RSSSF
+200203-0051,East Bengal,Alvito D'Cunha,46,,normal,RSSSF
+200203-0051,East Bengal,Alvito D'Cunha,72,,normal,RSSSF
+200203-0051,East Bengal,Subhas Chakraborty,48,,normal,RSSSF
+200203-0051,East Bengal,Mike Okoro,64,,normal,RSSSF
+200203-0052,Mohun Bagan,Renedy Singh,12,,normal,RSSSF
+200203-0052,Mohun Bagan,George Ekeh,60,,normal,RSSSF
+200203-0052,Mohun Bagan,Jose Barreto,81,,normal,RSSSF
+200203-0052,Mohun Bagan,Jose Barreto,85,,normal,RSSSF
+200203-0053,Vasco Sports Club,Marcos Pereira,8,,normal,RSSSF
+200203-0053,Vasco Sports Club,Marcos Pereira,70,,normal,RSSSF
+200203-0053,JCT,Kwabena Yeboah,26,,normal,RSSSF
+200203-0054,Salgaocar,Jatin Singh Bisht,35,,normal,RSSSF
+200203-0054,Salgaocar,Sunday Seah,36,,normal,RSSSF
+200203-0054,Salgaocar,Alex Ambrose,66,,normal,RSSSF
+200203-0055,Mohun Bagan,Lorendra Singh,45,,normal,RSSSF
+200203-0055,Mohun Bagan,Jose Barreto,47,,normal,RSSSF
+200203-0055,Mohun Bagan,Jose Barreto,55,,normal,RSSSF
+200203-0055,Mohun Bagan,George Ekeh,58,,normal,RSSSF
+200203-0055,Mohun Bagan,Stanley Colaco,83,,contra,RSSSF
+200203-0055,Dempo,Sergey Andreev,81,,normal,RSSSF
+200203-0056,JCT,Harvinder Singh,24,,normal,RSSSF
+200203-0056,JCT,Jo Paul Ancheri,68,,normal,RSSSF
+200203-0057,Vasco Sports Club,Rui Wanderley Weis,48,,normal,RSSSF
+200203-0058,Mahindra United,Ednei Jose Damasio,1,,normal,RSSSF
+200203-0058,Mahindra United,Ednei Jose Damasio,89,,normal,RSSSF
+200203-0059,ITI,Ibrahim Karim Al Hasan,60,,normal,RSSSF
+200203-0059,East Bengal,Sasthi Duley,17,,normal,RSSSF
+200203-0059,East Bengal,Suley Musah,36,,normal,RSSSF
+200203-0059,East Bengal,Mike Okoro,83,,normal,RSSSF
+200203-0060,Salgaocar,Sunday Seah,4,,normal,RSSSF
+200203-0060,Salgaocar,Samson Singh,40,,normal,RSSSF
+200203-0061,JCT,Jaswinder Singh,1,,normal,RSSSF
+200203-0061,JCT,Jo Paul Ancheri,12,,normal,RSSSF
+200203-0061,JCT,Jo Paul Ancheri,54,,normal,RSSSF
+200203-0061,JCT,Jo Paul Ancheri,90,,normal,RSSSF
+200203-0061,JCT,Harvinder Singh Jr,56,,normal,RSSSF
+200203-0061,JCT,Harvinder Singh Jr,78,,normal,RSSSF
+200203-0061,Mahindra United,Ednei Jose Damasio,19,,normal,RSSSF
+200203-0061,Mahindra United,Monga Aby Samson,60,,normal,RSSSF
+200203-0062,Churchill Brothers,Yakubu Yusif,55,,normal,RSSSF
+200203-0062,Churchill Brothers,Yakubu Yusif,64,,normal,RSSSF
+200203-0063,Hindustan Aeronautics,Kenneth Onu,37,,normal,RSSSF
+200203-0064,Salgaocar,Bello Rasaq,15,,normal,RSSSF
+200203-0064,Salgaocar,Climax Lawrence,73,,normal,RSSSF
+200203-0065,East Bengal,EB Channa,3,,contra,RSSSF
+200203-0065,East Bengal,Mike Okoro,54,,normal,RSSSF
+200203-0065,East Bengal,Mike Okoro,69,,normal,RSSSF
+200203-0065,Dempo,Raman Vijayan,4,,normal,RSSSF
+200203-0065,Dempo,EB Channa,14,,normal,RSSSF
+200203-0066,Tollygunge Agragami,Ashim Biswas,5,,normal,RSSSF
+200203-0066,Tollygunge Agragami,Moses Owira,57,,normal,RSSSF
+200203-0066,Tollygunge Agragami,Moses Owira,90,,normal,RSSSF
+200203-0066,ITI,Ibrahim Karim Al Hasan,13,,normal,RSSSF
+200203-0066,ITI,Raghuveer Singh,15,,normal,RSSSF
+200203-0067,Tollygunge Agragami,Ashim Biswas,2,,normal,RSSSF
+200203-0067,Salgaocar,Sunday Seah,41,,normal,RSSSF
+200203-0069,Mohun Bagan,George Ekeh,84,,normal,RSSSF
+200203-0070,Mahindra United,Ednei Jose Damasio,90,,normal,RSSSF
+200203-0071,East Bengal,Mike Okoro,21,,normal,RSSSF
+200203-0071,East Bengal,Mike Okoro,44,,normal,RSSSF
+200203-0071,East Bengal,Mike Okoro,75,,normal,RSSSF
+200203-0071,East Bengal,Suley Musah,38,,normal,RSSSF
+200203-0071,Hindustan Aeronautics,Kenneth Onu,77,,normal,RSSSF
+200203-0072,Churchill Brothers,Yakubu Yusif,11,,normal,RSSSF
+200203-0072,Churchill Brothers,Yakubu Yusif,23,,normal,RSSSF
+200203-0073,Tollygunge Agragami,Moses Owira,18,,normal,RSSSF
+200203-0073,Tollygunge Agragami,Ashim Biswas,21,,normal,RSSSF
+200203-0073,Tollygunge Agragami,Ashim Biswas,34,,normal,RSSSF
+200203-0073,Tollygunge Agragami,Akeem Abul Alem,67,,normal,RSSSF
+200203-0073,Indian Bank,Syed Shabir Pasha,73,,normal,RSSSF
+200203-0073,Indian Bank,Basheer Ahmed,87,,normal,RSSSF
+200203-0076,JCT,IM Vijayan,82,,normal,RSSSF
+200203-0077,Churchill Brothers,Ratan Singh,35,,normal,RSSSF
+200203-0077,East Bengal,Douglas da Silva,27,,normal,RSSSF
+200203-0077,East Bengal,Alvito D'Cunha,46,,normal,RSSSF
+200203-0077,East Bengal,Mike Okoro,88,,normal,RSSSF
+200203-0078,Mohun Bagan,Jose Barreto,89,,normal,RSSSF
+200203-0078,Mahindra United,Ednei Jose Damasio,41,,normal,RSSSF
+200203-0079,Tollygunge Agragami,Ashim Biswas,35,,normal,RSSSF
+200203-0079,Tollygunge Agragami,Ashim Biswas,88,,normal,RSSSF
+200203-0079,Tollygunge Agragami,Akeem Abul Alem,90,,normal,RSSSF
+200203-0079,Tollygunge Agragami,Moses Owira,90,,normal,RSSSF
+200203-0080,Indian Bank,KG Joseph,55,,normal,RSSSF
+200203-0080,Indian Bank,Kasun Nadika Jayasuriya,85,,normal,RSSSF
+200203-0080,Hindustan Aeronautics,Rajendra Prasad,56,,normal,RSSSF
+200203-0081,Dempo,Jose Colaco,32,,normal,RSSSF
+200203-0081,Dempo,Mario Soares,36,,normal,RSSSF
+200203-0081,East Bengal,Mike Okoro,18,,normal,RSSSF
+200203-0081,East Bengal,Douglas da Silva,20,,normal,RSSSF
+200203-0082,Churchill Brothers,Ratan Singh,11,,normal,RSSSF
+200203-0082,Vasco Sports Club,Jules Alberto,39,,normal,RSSSF
+200203-0083,Mohun Bagan,Baichung Bhutia,58,,normal,RSSSF
+200203-0084,Mahindra United,Mongba Aby Samson,26,,normal,RSSSF
+200203-0084,JCT,Hardip Singh Saini,42,,normal,RSSSF
+200203-0084,JCT,Kwabena Yeboah,47,,normal,RSSSF
+200203-0085,Mahindra United,Ednei Jose Damasio,32,,normal,RSSSF
+200203-0085,Indian Bank,VK Harish,12,,normal,RSSSF
+200203-0085,Indian Bank,Stanley Festus,60,,normal,RSSSF
+200203-0087,Tollygunge Agragami,Akeem Abul Alem,49,,normal,RSSSF
+200203-0087,Vasco Sports Club,Marcos Pereira,20,,normal,RSSSF
+200203-0088,East Bengal,Mike Okoro,11,,normal,RSSSF
+200203-0089,JCT,Hardip Singh Saini,21,,normal,RSSSF
+200203-0089,JCT,Jo Paul Ancheri,,,normal,RSSSF
+200203-0089,Churchill Brothers,Yakubu Yusif,76,,normal,RSSSF
+200203-0090,Salgaocar,Climax Lawrence,6,,normal,RSSSF
+200203-0090,Salgaocar,Sunday Seah,19,,normal,RSSSF
+200203-0090,Salgaocar,Dharmajit Singh,40,,normal,RSSSF
+200203-0091,Mahindra United,Ednei Jose Damasio,8,,normal,RSSSF
+200203-0091,Mahindra United,Mongba Aby Samson,53,,normal,RSSSF
+200203-0092,East Bengal,Alvito D'Cunha,11,,normal,RSSSF
+200203-0092,East Bengal,Mike Okoro,73,,normal,RSSSF
+200203-0092,Mohun Bagan,Jose Barreto,54,,normal,RSSSF
+200203-0093,Indian Bank,Kasun Nadika Jayasuriya,56,,normal,RSSSF
+200203-0093,Vasco Sports Club,Satish Minz,31,,normal,RSSSF
+200203-0093,Vasco Sports Club,Riston Rodrigues,55,,normal,RSSSF
+200203-0093,Vasco Sports Club,Agnelo Colaco,84,,normal,RSSSF
+200203-0093,Vasco Sports Club,Marcos Pereira,90,,normal,RSSSF
+200203-0094,JCT,Hardip Singh Saini,1,,normal,RSSSF
+200203-0094,JCT,Jaswinder Singh,48,,normal,RSSSF
+200203-0094,JCT,Kwabena Yeboah,79,,normal,RSSSF
+200203-0095,Salgaocar,Sunday Seah,66,,normal,RSSSF
+200203-0095,Salgaocar,Sebastiao Endro,73,,normal,RSSSF
+200203-0095,Churchill Brothers,Benjamin Ansah,28,,normal,RSSSF
+200203-0095,Churchill Brothers,Yakubu Yusif,67,,normal,RSSSF
+200203-0096,Tollygunge Agragami,Srikanta Datta,33,,normal,RSSSF
+200203-0096,Tollygunge Agragami,Moses Owira,57,,normal,RSSSF
+200203-0096,Tollygunge Agragami,Sujoy Datta,75,,normal,RSSSF
+200203-0096,Hindustan Aeronautics,Kenneth Onu,32,,normal,RSSSF
+200203-0096,Hindustan Aeronautics,Kenneth Onu,78,,normal,RSSSF
+200203-0096,Hindustan Aeronautics,Satish Kumar,80,,normal,RSSSF
+200203-0097,Vasco Sports Club,Marcos Pereira,76,,normal,RSSSF
+200203-0097,Vasco Sports Club,Riston Rodrigues,87,,normal,RSSSF
+200203-0098,East Bengal,Douglas da Silva,67,,normal,RSSSF
+200203-0098,East Bengal,Kalia Kulothungan,89,,normal,RSSSF
+200203-0099,Mahindra United,R.C. Prakash,32,,normal,RSSSF
+200203-0099,Mahindra United,Ednei Jose Damasio,41,,normal,RSSSF
+200203-0099,Mahindra United,Ednei Jose Damasio,45,,normal,RSSSF
+200203-0099,Mahindra United,Mongba Aby Samson,66,,normal,RSSSF
+200203-0099,Mahindra United,Naushad Pari,82,,normal,RSSSF
+200203-0100,JCT,IM Vijayan,43,,normal,RSSSF
+200203-0100,Salgaocar,Sunday Seah,73,,normal,RSSSF
+200203-0102,JCT,Jo Paul Ancheri,44,,normal,RSSSF
+200203-0102,JCT,IM Vijayan,70,,normal,RSSSF
+200203-0103,Mohun Bagan,Sunil Chetri,77,,normal,RSSSF
+200203-0103,Mohun Bagan,Baichung Bhutia,87,,normal,RSSSF
+200203-0103,Vasco Sports Club,Marcos Pereira,15,,normal,RSSSF
+200203-0103,Vasco Sports Club,Marcos Pereira,40,,normal,RSSSF
+200203-0103,Vasco Sports Club,Agnelo Jose Gomes,21,,normal,RSSSF
+200203-0104,Mahindra United,Mongba Aby Samson,68,,normal,RSSSF
+200203-0104,Mahindra United,Ednei Jose Damasio,90,,normal,RSSSF
+200203-0104,Tollygunge Agragami,Akeem Abul Alem,4,,normal,RSSSF
+200203-0105,ITI,Jude Nwadu,5,,normal,RSSSF
+200203-0105,ITI,Louis Nickson,77,,normal,RSSSF
+200203-0105,ITI,Louis Nickson,86,,normal,RSSSF
+200203-0105,Hindustan Aeronautics,Raja Baliev Nurlan,37,,normal,RSSSF
+200203-0106,Salgaocar,Sunday Seah,7,,normal,RSSSF
+200203-0106,Salgaocar,Jatin Singh Bisht,18,,normal,RSSSF
+200203-0106,Salgaocar,Sabastiao Endro,32,,normal,RSSSF
+200203-0106,Dempo,Mario Soares,85,,normal,RSSSF
+200203-0107,Churchill Brothers,Nascimento Silveira,17,,normal,RSSSF
+200203-0107,Churchill Brothers,Yakubu Yusif,28,,normal,RSSSF
+200203-0107,Churchill Brothers,Yakubu Yusif,31,,normal,RSSSF
+200203-0107,Churchill Brothers,Yakubu Yusif,53,,normal,RSSSF
+200203-0107,Churchill Brothers,Benjamin Ansah,70,,normal,RSSSF
+200203-0108,Indian Bank,Syed Shabir Pasha,29,,normal,RSSSF
+200203-0108,Indian Bank,Syed Shabir Pasha,40,,normal,RSSSF
+200203-0108,Indian Bank,Kasun Nadika Jayasuriya,38,,normal,RSSSF
+200203-0108,Indian Bank,Kasun Nadika Jayasuriya,54,,normal,RSSSF
+200203-0108,Indian Bank,Kasun Nadika Jayasuriya,56,,normal,RSSSF
+200203-0108,Indian Bank,Basheer Ahmed,90,,normal,RSSSF
+200203-0108,ITI,Mohammed Najeeb,43,,normal,RSSSF
+200203-0109,Dempo,Clifford Miranda,15,,normal,RSSSF
+200203-0109,Dempo,Bijen Singh,29,,normal,RSSSF
+200203-0109,Dempo,Jose Colaco,50,,normal,RSSSF
+200203-0109,Dempo,Jose Colaco,90,,normal,RSSSF
+200203-0109,Dempo,EB Channa,52,,normal,RSSSF
+200203-0109,Indian Bank,VK Harish,18,,normal,RSSSF
+200203-0110,JCT,Jo Paul Ancheri,50,,normal,RSSSF
+200203-0111,Mahindra United,Mongba Aby Samson,33,,normal,RSSSF
+200203-0111,Mahindra United,James Singh,66,,normal,RSSSF
+200203-0112,Vasco Sports Club,Marcos Pereira,4,,normal,RSSSF
+200203-0112,Vasco Sports Club,Marcos Pereira,15,,normal,RSSSF
+200203-0112,Vasco Sports Club,Agnelo Jose Gomes,32,,normal,RSSSF
+200203-0112,Vasco Sports Club,Agnelo Jose Gomes,55,,normal,RSSSF
+200203-0112,Vasco Sports Club,Agnelo Jose Gomes,56,,normal,RSSSF
+200203-0112,Vasco Sports Club,Agnelo Jose Gomes,58,,normal,RSSSF
+200203-0112,Vasco Sports Club,Menino Fernandes,35,,normal,RSSSF
+200203-0112,Vasco Sports Club,Rui Wanderlei Weis,82,,normal,RSSSF
+200203-0113,Salgaocar,Jatin Singh Bisht,73,,normal,RSSSF
+200203-0113,Salgaocar,Climax Lawrence,80,,normal,RSSSF
+200203-0113,Salgaocar,Dharamjit Singh,90,,normal,RSSSF
+200203-0114,Churchill Brothers,Yakubu Yusif,69,,normal,RSSSF
+200203-0115,East Bengal,Mike Okoro,16,,normal,RSSSF
+200203-0115,East Bengal,Mike Okoro,85,,normal,RSSSF
+200203-0115,East Bengal,Douglas da Silva,53,,normal,RSSSF
+200203-0116,JCT,Hardip Singh Gill,40,,normal,RSSSF
+200203-0116,Dempo,Ratan Singh,28,,normal,RSSSF
+200203-0116,Dempo,EB Channa,65,,normal,RSSSF
+200203-0116,Dempo,Bijen Singh,71,,normal,RSSSF
+200203-0117,Vasco Sports Club,Rui Wanderley Weis,20,,normal,RSSSF
+200203-0117,Vasco Sports Club,Rui Wanderley Weis,40,,normal,RSSSF
+200203-0117,Vasco Sports Club,Rui Wanderley Weis,88,,normal,RSSSF
+200203-0117,Vasco Sports Club,Angelo Gomes,57,,normal,RSSSF
+200203-0117,Vasco Sports Club,Jules Alberto,59,,normal,RSSSF
+200203-0118,Hindustan Aeronautics,Ishfaq Ahmed,25,,normal,RSSSF
+200203-0118,Churchill Brothers,Yakubu Yusif,35,,normal,RSSSF
+200203-0118,Churchill Brothers,Yakubu Yusif,37,,normal,RSSSF
+200203-0119,Salgaocar,Tomba Singh,22,,normal,RSSSF
+200203-0119,Salgaocar,Sunday Seah,33,,normal,RSSSF
+200203-0119,Salgaocar,Climax Lawrence,67,,normal,RSSSF
+200203-0119,Salgaocar,Sebastiao Endro,75,,normal,RSSSF
+200203-0119,Salgaocar,Sebastiao Endro,83,,normal,RSSSF
+200203-0120,Mohun Bagan,Jose Barreto,6,,normal,RSSSF
+200203-0120,Mohun Bagan,Sunil Chetri,22,,normal,RSSSF
+200203-0121,Hindustan Aeronautics,Dayanand,49,,normal,RSSSF
+200203-0121,Dempo,Bijen Singh,16,,normal,RSSSF
+200203-0121,Dempo,Jose Luciano,38,,normal,RSSSF
+200203-0121,Dempo,Levy Coelho,77,,normal,RSSSF
+200203-0121,Dempo,Levy Coelho,90,,normal,RSSSF
+200203-0122,Mohun Bagan,Baichung Bhutia,2,,normal,RSSSF
+200203-0122,Mohun Bagan,Baichung Bhutia,80,,normal,RSSSF
+200203-0122,Mohun Bagan,Sunil Chetri,76,,normal,RSSSF
+200203-0122,ITI,Mohammed Najeeb,62,,normal,RSSSF
+200203-0122,ITI,Mohammed Najeeb,75,,normal,RSSSF
+200203-0122,ITI,Tejinder Kumar,70,,normal,RSSSF
+200203-0123,Churchill Brothers,Yakubu Yusif,85,,normal,RSSSF
+200203-0124,Salgaocar,Sebastiao Endro,52,,normal,RSSSF
+200203-0124,Salgaocar,Climax Lawrence,60,,normal,RSSSF
+200203-0124,Salgaocar,Climax Lawrence,75,,normal,RSSSF
+200203-0124,Salgaocar,Alex Ambrose,76,,normal,RSSSF
+200203-0124,Indian Bank,KG Joseph,27,,normal,RSSSF
+200203-0124,Indian Bank,J Anandavasan,70,,normal,RSSSF
+200203-0125,Tollygunge Agragami,Ashim Biswas,8,,normal,RSSSF
+200203-0125,Tollygunge Agragami,Akeem Abul Alem,89,,normal,RSSSF
+200203-0125,JCT,Hardip Singh Gill,65,,normal,RSSSF
+200203-0125,JCT,Hardip Singh Gill,75,,normal,RSSSF
+200203-0126,East Bengal,Douglas da Silva,13,,normal,RSSSF
+200203-0126,East Bengal,Douglas da Silva,47,,normal,RSSSF
+200203-0126,East Bengal,Malswam Tulunga,67,,normal,RSSSF
+200203-0126,East Bengal,Mike Okoro,,,normal,RSSSF
+200203-0127,Tollygunge Agragami,Niladri Chakraborty,67,,normal,RSSSF
+200203-0127,Tollygunge Agragami,Ashim Biswas,69,,normal,RSSSF
+200203-0127,Dempo,Clifford Miranda,12,,normal,RSSSF
+200203-0127,Dempo,EB Channa,52,,normal,RSSSF
+200203-0127,Dempo,Stanley Colaco,68,,normal,RSSSF
+200203-0129,Mahindra United,Odartey Lawson,54,,normal,RSSSF
+200203-0129,Vasco Sports Club,Menino Fernandes,53,,normal,RSSSF
+200203-0129,Vasco Sports Club,Agnelo Jose Gomes,80,,normal,RSSSF
+200203-0130,Salgaocar,Sebastiao Endro,22,,normal,RSSSF
+200203-0130,Salgaocar,Sunday Seah,54,,normal,RSSSF
+200203-0131,Indian Bank,Kasun Nadika Jayasuriya,70,,normal,RSSSF
+200203-0131,JCT,IM Vijayan,71,,normal,RSSSF
+200203-0131,JCT,Charanjit Kumar,79,,normal,RSSSF
+200203-0131,JCT,Charanjit Kumar,80,,normal,RSSSF
+200203-0132,Hindustan Aeronautics,Sunil Kumar,69,,normal,RSSSF
+200304-0001,Mohun Bagan,Renedy Singh,34,,normal,RSSSF
+200304-0001,Mohun Bagan,Jose Barreto,85,,normal,RSSSF
+200304-0002,Vasco Sports Club,Edson de Crasto,8,,normal,RSSSF
+200304-0002,Vasco Sports Club,Kamal Thapa,87,,normal,RSSSF
+200304-0002,Sporting Clube de Goa,Bibiano Fernandes,43,,normal,RSSSF
+200304-0002,Sporting Clube de Goa,Louis Aniweta,83,,normal,RSSSF
+200304-0003,Salgaocar,Felix Ibrebru,24,,normal,RSSSF
+200304-0003,Salgaocar,Micky Fernandes,29,,normal,RSSSF
+200304-0003,East Bengal,Douglas Da Silva,38,,normal,RSSSF
+200304-0004,Dempo,Sameer Naik,27,,normal,RSSSF
+200304-0004,Dempo,Clifford Miranda,90,,normal,RSSSF
+200304-0005,JCT,Stephen Abarowei,12,,normal,RSSSF
+200304-0005,JCT,Sukhjinder Singh,19,,normal,RSSSF
+200304-0005,JCT,Charanjit Kumar,68,,normal,RSSSF
+200304-0007,Vasco Sports Club,Amaechi Nwabunwanne Tochukwu,82,,normal,RSSSF
+200304-0007,East Bengal,Dipankar Roy,83,,normal,RSSSF
+200304-0008,Mahindra United,James Singh,55,,normal,RSSSF
+200304-0008,Mahindra United,Felix Aboagye,79,,normal,RSSSF
+200304-0008,Mohun Bagan,Jose Barreto,75,,normal,RSSSF
+200304-0009,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,16,,normal,RSSSF
+200304-0009,Sporting Clube de Goa,Abdullatif Seriki,28,,normal,RSSSF
+200304-0009,Sporting Clube de Goa,Abdullatif Seriki,42,,normal,RSSSF
+200304-0009,Sporting Clube de Goa,Avinash Thapa,67,,normal,RSSSF
+200304-0009,JCT,IM Vijayan,18,,normal,RSSSF
+200304-0010,Churchill Brothers,Yakubu Yusif,70,,normal,RSSSF
+200304-0011,Dempo,Francis Silveira,85,,normal,RSSSF
+200304-0011,Tollygunge Agragami,Akeem Abul Alem,90,,normal,RSSSF
+200304-0012,Salgaocar,Bello Rasaq,59,,normal,RSSSF
+200304-0012,Salgaocar,Samson Singh,77,,normal,RSSSF
+200304-0012,Salgaocar,Felix Ibrebru,90,,normal,RSSSF
+200304-0014,Vasco Sports Club,Amaechi Nwabunwanne Tochukwu,77,,normal,RSSSF
+200304-0016,Mahindra United,Felix Aboagye,23,,normal,RSSSF
+200304-0016,Mahindra United,Raphael Patron Akakpo,50,,normal,RSSSF
+200304-0016,Mahindra United,Khalid Jamil,60,,normal,RSSSF
+200304-0016,Mahindra United,Abhiskek Yadav,73,,normal,RSSSF
+200304-0016,Mohammedan de Calcutá,Amjad Ali Khan,9,,normal,RSSSF
+200304-0016,Mohammedan de Calcutá,Chidi Edeh,70,,normal,RSSSF
+200304-0016,Mohammedan de Calcutá,Dipendu Biswas,80,,normal,RSSSF
+200304-0017,Dempo,Sunday Seah,15,,normal,RSSSF
+200304-0017,Dempo,Mohammed Gafari,38,,normal,RSSSF
+200304-0018,Churchill Brothers,Riston Rodrigues,18,,normal,RSSSF
+200304-0018,Churchill Brothers,Osumanu Husseini,47,,normal,RSSSF
+200304-0018,Churchill Brothers,Tiken Singh,70,,normal,RSSSF
+200304-0018,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,65,,normal,RSSSF
+200304-0020,JCT,IM Vijayan,17,,normal,RSSSF
+200304-0021,Mohun Bagan,Ashim Biswas,6,,normal,RSSSF
+200304-0021,Mohun Bagan,Ashim Biswas,21,,normal,RSSSF
+200304-0021,Mohun Bagan,Ashim Biswas,52,,normal,RSSSF
+200304-0022,Dempo,Sunday Seah,34,,normal,RSSSF
+200304-0023,East Bengal,Cristiano Junior,45,,normal,RSSSF
+200304-0023,East Bengal,Baichung Bhutia,90,,normal,RSSSF
+200304-0023,Churchill Brothers,Yakubu Yusif,4,,normal,RSSSF
+200304-0024,Tollygunge Agragami,Akeem Abul Alem,50,,normal,RSSSF
+200304-0024,Tollygunge Agragami,Jiten Rai,,,normal,RSSSF
+200304-0024,Mahindra United,Raphael Patron Akapko,16,,normal,RSSSF
+200304-0025,Mohun Bagan,Renedy Singh,32,,normal,RSSSF
+200304-0025,Mohun Bagan,Jose Barreto,54,,normal,RSSSF
+200304-0026,Mohammedan de Calcutá,Chidi Edeh,56,,normal,RSSSF
+200304-0026,Churchill Brothers,AS Firoze,89,,normal,RSSSF
+200304-0026,Churchill Brothers,Yakubu Yusif,90,,normal,RSSSF
+200304-0027,Dempo,Sunday Seah,3,,normal,RSSSF
+200304-0027,Dempo,Sunday Seah,47,,normal,RSSSF
+200304-0028,Indian Bank,Syed Shabir Pasha,26,,normal,RSSSF
+200304-0028,Indian Bank,Mahendra Mani,68,,normal,RSSSF
+200304-0028,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,51,,normal,RSSSF
+200304-0028,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,83,,normal,RSSSF
+200304-0028,Sporting Clube de Goa,Abdullatif Seriki,60,,normal,RSSSF
+200304-0028,Sporting Clube de Goa,Avinash Thapa,82,,normal,RSSSF
+200304-0029,East Bengal,Cristiano Junior,1,,normal,RSSSF
+200304-0030,Mahindra United,Shanmugam Venkatesh,24,,normal,RSSSF
+200304-0032,Mohammedan de Calcutá,Sheikh Sanjib,87,,normal,RSSSF
+200304-0033,Mahindra United,Shanmugam Venkatesh,40,,normal,RSSSF
+200304-0033,Mahindra United,Abhishek Yadav,89,,normal,RSSSF
+200304-0034,Dempo,Stanley Colaco,8,,normal,RSSSF
+200304-0034,Dempo,Sunday Seah,25,,normal,RSSSF
+200304-0034,Dempo,Nacimento Silveira,75,,normal,RSSSF
+200304-0034,East Bengal,Cristiano Junior,1,,normal,RSSSF
+200304-0034,East Bengal,Baichung Bhutia,7,,normal,RSSSF
+200304-0035,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,14,,normal,RSSSF
+200304-0035,Sporting Clube de Goa,Francis Andrade,31,,normal,RSSSF
+200304-0035,Mohun Bagan,Jose Barreto,12,,normal,RSSSF
+200304-0035,Mohun Bagan,Jose Barreto,54,,normal,RSSSF
+200304-0036,Salgaocar,Freddy Mascarenhas,14,,normal,RSSSF
+200304-0036,Salgaocar,Jatin Singh Bisht,51,,normal,RSSSF
+200304-0036,Churchill Brothers,Ratan Singh,15,,normal,RSSSF
+200304-0036,Churchill Brothers,Roque Pereira,44,,normal,RSSSF
+200304-0037,East Bengal,Cristiano Junior,68,,normal,RSSSF
+200304-0039,Salgaocar,Felix Ibrebru,34,,normal,RSSSF
+200304-0040,Churchill Brothers,Yakubu Yusif,85,,normal,RSSSF
+200304-0040,JCT,IM Vijayan,20,,normal,RSSSF
+200304-0040,JCT,IM Vijayan,69,,normal,RSSSF
+200304-0041,Sporting Clube de Goa,Jerose Oliveira,75,,normal,RSSSF
+200304-0043,Churchill Brothers,Francisco Afonso,45,,normal,RSSSF
+200304-0045,Salgaocar,Remus Gomes,10,,normal,RSSSF
+200304-0045,Salgaocar,Felix Ibrebru,48,,normal,RSSSF
+200304-0045,Salgaocar,Bello Rasaq,53,,normal,RSSSF
+200304-0045,Indian Bank,Kasun Nadika Jayasuriya,76,,normal,RSSSF
+200304-0045,Indian Bank,Kasun Nadika Jayasuriya,80,,normal,RSSSF
+200304-0046,East Bengal,Baichung Bhutia,38,,normal,RSSSF
+200304-0046,East Bengal,Cristiano Junior,73,,normal,RSSSF
+200304-0048,Dempo,Sunday Seah,17,,normal,RSSSF
+200304-0049,JCT,Jo Paul Ancheri,21,,normal,RSSSF
+200304-0050,Salgaocar,Dharamjit Singh,5,,normal,RSSSF
+200304-0050,Salgaocar,Freddy Mascarenhas,25,,normal,RSSSF
+200304-0051,Mohammedan de Calcutá,Chidi Edeh,75,,normal,RSSSF
+200304-0051,Sporting Clube de Goa,Abdullatif Seriki,5,,normal,RSSSF
+200304-0052,Indian Bank,Kamaldeen Fuard,25,,normal,RSSSF
+200304-0052,East Bengal,Cristiano Junior,22,,normal,RSSSF
+200304-0053,Mahindra United,Jules Alberto,,,normal,RSSSF
+200304-0053,Mahindra United,Shanmugam Venkatesh,,,normal,RSSSF
+200304-0053,Mahindra United,Abhishek Yadav,,,normal,RSSSF
+200304-0054,Mohun Bagan,Renedy Singh,57,,normal,RSSSF
+200304-0055,JCT,Jo Paul Ancheri,13,,normal,RSSSF
+200304-0055,JCT,IM Vijayan,61,,normal,RSSSF
+200304-0056,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,17,,normal,RSSSF
+200304-0057,East Bengal,Alvito D'Cunha,45,,normal,RSSSF
+200304-0057,East Bengal,Baichung Bhutia,70,,normal,RSSSF
+200304-0057,East Bengal,Cristiano Junior,75,,normal,RSSSF
+200304-0057,East Bengal,Mike Okoro,89,,normal,RSSSF
+200304-0058,Vasco Sports Club,Edson de Crasto,73,,normal,RSSSF
+200304-0058,Vasco Sports Club,Dennis Cabral,84,,normal,RSSSF
+200304-0059,Churchill Brothers,Yakubu Yusif,12,,normal,RSSSF
+200304-0060,Mohammedan de Calcutá,Syed Rahim Nabi,5,,normal,RSSSF
+200304-0060,Mohammedan de Calcutá,Syed Rahim Nabi,19,,normal,RSSSF
+200304-0060,Mohammedan de Calcutá,Dipendu Biswas,14,,normal,RSSSF
+200304-0060,JCT,Jo Paul Ancheri,78,,normal,RSSSF
+200304-0062,Vasco Sports Club,Amaechi Nwabunwanne Tochukwu,24,,normal,RSSSF
+200304-0062,Vasco Sports Club,Amaechi Nwabunwanne Tochukwu,82,,normal,RSSSF
+200304-0062,Churchill Brothers,Yakubu Yusif,89,,normal,RSSSF
+200304-0063,Tollygunge Agragami,Sheikh Habeeb Ali,54,,normal,RSSSF
+200304-0063,Tollygunge Agragami,Sheikh Habeeb Ali,69,,normal,RSSSF
+200304-0063,Tollygunge Agragami,Akeem Abul Alem,85,,normal,RSSSF
+200304-0063,Indian Bank,Kasun Nadika Jayasuriya,45,,normal,RSSSF
+200304-0063,Indian Bank,KG Joseph,75,,normal,RSSSF
+200304-0064,Sporting Clube de Goa,Bibiano Fernandes,45,,normal,RSSSF
+200304-0064,Mahindra United,Shanmugam Venkatesh,79,,normal,RSSSF
+200304-0064,Mahindra United,Steven B Dias,83,,normal,RSSSF
+200304-0065,East Bengal,Dipankar Roy,24,,normal,RSSSF
+200304-0065,East Bengal,Mike Okoro,73,,normal,RSSSF
+200304-0065,Mohun Bagan,Ashim Biswas,42,,normal,RSSSF
+200304-0067,Sporting Clube de Goa,Alvito Rodrigues,90,,normal,RSSSF
+200304-0067,Vasco Sports Club,Marcos Pereira,59,,normal,RSSSF
+200304-0068,Tollygunge Agragami,Akeem Abul Alem,24,,normal,RSSSF
+200304-0068,Tollygunge Agragami,Akeem Abul Alem,33,,normal,RSSSF
+200304-0068,Churchill Brothers,Yakubu Yusif,56,,normal,RSSSF
+200304-0068,Churchill Brothers,Yakubu Yusif,61,,normal,RSSSF
+200304-0068,Churchill Brothers,Noel Wilson,89,,normal,RSSSF
+200304-0069,JCT,Harvinder Singh,25,,normal,RSSSF
+200304-0069,JCT,Harvinder Singh,45,,normal,RSSSF
+200304-0069,JCT,Stephen Abarowei,58,,normal,RSSSF
+200304-0069,Indian Bank,Mahendra Mani,20,,normal,RSSSF
+200304-0070,Mohun Bagan,Manitombi Singh,83,,normal,RSSSF
+200304-0070,Mohammedan de Calcutá,Chidi Edeh,52,,normal,RSSSF
+200304-0071,Dempo,Clifford Miranda,44,,normal,RSSSF
+200304-0071,Dempo,RC Prakash,86,,normal,RSSSF
+200304-0071,Mahindra United,Abhishek Yadav,68,,normal,RSSSF
+200304-0071,Mahindra United,Abhishek Yadav,78,,normal,RSSSF
+200304-0072,Mohammedan de Calcutá,Dipendu Biswas,73,,normal,RSSSF
+200304-0074,East Bengal,Baichung Bhutia,5,,normal,RSSSF
+200304-0074,East Bengal,Baichung Bhutia,45,,normal,RSSSF
+200304-0074,East Bengal,Subhas Chakraborty,53,,normal,RSSSF
+200304-0074,Salgaocar,Bello Rasaq,40,,normal,RSSSF
+200304-0075,Dempo,Sunday Seah,65,,normal,RSSSF
+200304-0075,Vasco Sports Club,Amaechi Nwabunwanne Tochukwu,71,,normal,RSSSF
+200304-0076,Mahindra United,Abhishek Yadav,30,,normal,RSSSF
+200304-0076,Mahindra United,Shanmugam Venkatesh,53,,normal,RSSSF
+200304-0077,Tollygunge Agragami,Sandip Das,45,,normal,RSSSF
+200304-0077,Tollygunge Agragami,Sheikh Habeeb Ali,49,,normal,RSSSF
+200304-0077,Sporting Clube de Goa,Abdullatif Seriki,13,,normal,RSSSF
+200304-0078,Mohun Bagan,Eduardo Ribeiro,51,,normal,RSSSF
+200304-0079,East Bengal,Cristiano Junior,35,,normal,RSSSF
+200304-0079,East Bengal,Baichung Bhutia,87,,normal,RSSSF
+200304-0080,Churchill Brothers,Yakubu Yusif,3,,normal,RSSSF
+200304-0080,Churchill Brothers,Yakubu Yusif,15,,normal,RSSSF
+200304-0080,Churchill Brothers,Yakubu Yusif,75,,normal,RSSSF
+200304-0080,Churchill Brothers,Sukhdev Arwade,65,,normal,RSSSF
+200304-0080,Indian Bank,Kasun Nadika Jayasuriya,30,,normal,RSSSF
+200304-0081,JCT,Harvinder Singh,16,,normal,RSSSF
+200304-0081,Sporting Clube de Goa,Jerose Oliveira,2,,normal,RSSSF
+200304-0081,Sporting Clube de Goa,Abdullatif Seriki,60,,normal,RSSSF
+200304-0081,Sporting Clube de Goa,Abdullatif Seriki,69,,normal,RSSSF
+200304-0082,Mohammedan de Calcutá,Syed Rahim Nabi,74,,normal,RSSSF
+200304-0082,Salgaocar,Jatin Singh Bisht,42,,normal,RSSSF
+200304-0084,Tollygunge Agragami,Gouranda Datta,73,,normal,RSSSF
+200304-0084,Dempo,Clifford Miranda,68,,normal,RSSSF
+200304-0084,Dempo,Wilton Gomes,77,,normal,RSSSF
+200304-0085,East Bengal,Cristiano Junior,43,,normal,RSSSF
+200304-0086,Mohun Bagan,Sunil Chetri,49,,normal,RSSSF
+200304-0086,Sporting Clube de Goa,Dudu MacPherlin Omagbemi,20,,normal,RSSSF
+200304-0086,Sporting Clube de Goa,Dudu MacPherlin Omagbemi,68,,normal,RSSSF
+200304-0087,Churchill Brothers,Yakubu Yusif,1,,normal,RSSSF
+200304-0087,Churchill Brothers,Noel Wilson,44,,normal,RSSSF
+200304-0087,Salgaocar,Prashant Jaggi,17,,normal,RSSSF
+200304-0088,Mohammedan de Calcutá,Syed Rahim Nabi,11,,normal,RSSSF
+200304-0088,Tollygunge Agragami,Gouranga Datta,60,,normal,RSSSF
+200304-0090,JCT,IM Vijayan,64,,normal,RSSSF
+200304-0091,Tollygunge Agragami,Akeem Abul Alem,83,,normal,RSSSF
+200304-0092,Sporting Clube de Goa,Jerose Oliveira,20,,normal,RSSSF
+200304-0092,Churchill Brothers,Yakubu Yusif,49,,normal,RSSSF
+200304-0093,Mohammedan de Calcutá,Dipendu Biswas,59,,normal,RSSSF
+200304-0093,Mahindra United,Raphael Patron Akakpo,9,,normal,RSSSF
+200304-0093,Mahindra United,Felix Aboagye,40,,normal,RSSSF
+200304-0093,Mahindra United,Felix Aboagye,69,,normal,RSSSF
+200304-0093,Mahindra United,Felix Aboagye,74,,normal,RSSSF
+200304-0093,Mahindra United,Madhab Das,76,,normal,RSSSF
+200304-0094,Dempo,Clifford Miranda,46,,normal,RSSSF
+200304-0095,Vasco Sports Club,Marcos Pereira,19,,normal,RSSSF
+200304-0095,Vasco Sports Club,Agnelo Colaco,43,,normal,RSSSF
+200304-0095,Vasco Sports Club,Kamal Thapa,45,,normal,RSSSF
+200304-0095,Salgaocar,Climax Lawrence,46,,normal,RSSSF
+200304-0096,East Bengal,Baichung Bhutia,45,,normal,RSSSF
+200304-0096,East Bengal,Mike Okoro,51,,normal,RSSSF
+200304-0096,East Bengal,Cristiano Junior,60,,normal,RSSSF
+200304-0097,Mohammedan de Calcutá,Syed Rahim Nabi,36,,normal,RSSSF
+200304-0097,Mohammedan de Calcutá,Okoli Onyeka Odofa,80,,normal,RSSSF
+200304-0098,Sporting Clube de Goa,Dudu MacPherlin Omagbemi,16,,normal,RSSSF
+200304-0098,Sporting Clube de Goa,Dudu MacPherlin Omagbemi,73,,normal,RSSSF
+200304-0098,Sporting Clube de Goa,Dudu MacPherlin Omagbemi,89,,normal,RSSSF
+200304-0098,Sporting Clube de Goa,Abdullatif Seriki,48,,normal,RSSSF
+200304-0098,Indian Bank,Syed Shabir Pasha,57,,normal,RSSSF
+200304-0100,Salgaocar,Tomba Singh,31,,normal,RSSSF
+200304-0100,Mahindra United,Raphael Patron Akakpo,43,,normal,RSSSF
+200304-0100,Mahindra United,Abhishek Yadav,53,,normal,RSSSF
+200304-0101,East Bengal,Baichung Bhutia,,,normal,RSSSF
+200304-0102,Vasco Sports Club,Edson de Castro,30,,normal,RSSSF
+200304-0102,Indian Bank,K Aseem,6,,normal,RSSSF
+200304-0102,Indian Bank,KG Joseph,74,,normal,RSSSF
+200304-0103,Dempo,Sunday Seah,44,,normal,RSSSF
+200304-0103,Dempo,RC Prakash,46,,normal,RSSSF
+200304-0103,Mohun Bagan,Renedy Singh,8,,normal,RSSSF
+200304-0104,Salgaocar,Remus Gomes,52,,normal,RSSSF
+200304-0104,Salgaocar,Freddy Mascarenhas,80,,normal,RSSSF
+200304-0105,East Bengal,Cristiano Junior,59,,normal,RSSSF
+200304-0105,East Bengal,Cristiano Junior,62,,normal,RSSSF
+200304-0105,East Bengal,Baichung Bhutia,65,,normal,RSSSF
+200304-0106,Mahindra United,Shanmugam Venkatesh,3,,normal,RSSSF
+200304-0106,Mahindra United,Odartey Lawson,45,,normal,RSSSF
+200304-0106,Churchill Brothers,Roque Pereira,12,,normal,RSSSF
+200304-0107,Vasco Sports Club,Dennis Cabral,5,,normal,RSSSF
+200304-0107,Vasco Sports Club,Marcos Pereira,16,,normal,RSSSF
+200304-0107,Vasco Sports Club,Marcos Pereira,34,,normal,RSSSF
+200304-0107,Vasco Sports Club,Marcos Pereira,50,,normal,RSSSF
+200304-0107,Vasco Sports Club,Levy Coelho,,,normal,RSSSF
+200304-0107,Mohun Bagan,Renedy Singh,48,,normal,RSSSF
+200304-0108,JCT,Manjit Singh,12,,normal,RSSSF
+200304-0108,Tollygunge Agragami,Sheikh Habeeb Ali,88,,normal,RSSSF
+200304-0110,Churchill Brothers,Benjamin Ansah,45,,normal,RSSSF
+200304-0110,Churchill Brothers,Yakubu Yusif,55,,normal,RSSSF
+200304-0110,Vasco Sports Club,Marcos Pereira,51,,normal,RSSSF
+200304-0111,JCT,Baldeep Singh,2,,normal,RSSSF
+200304-0111,JCT,Harvinder Singh,47,,normal,RSSSF
+200304-0111,JCT,Harvinder Singh,87,,normal,RSSSF
+200304-0112,Indian Bank,Syed Shabir Pasha,68,,normal,RSSSF
+200304-0113,Dempo,RC Prakash,34,,normal,RSSSF
+200304-0113,Dempo,RC Prakash,64,,normal,RSSSF
+200304-0115,Mohun Bagan,Ashim Biswas,16,,normal,RSSSF
+200304-0115,East Bengal,Baichung Bhutia,53,,normal,RSSSF
+200304-0115,East Bengal,Cristiano Junior,60,,normal,RSSSF
+200304-0116,Mahindra United,Raphael Patron Akakpo,31,,normal,RSSSF
+200304-0116,Mahindra United,Raphael Patron Akakpo,90,,normal,RSSSF
+200304-0116,Mahindra United,Felix Aboagye,69,,normal,RSSSF
+200304-0116,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,44,,normal,RSSSF
+200304-0117,East Bengal,Baichung Bhutia,19,,normal,RSSSF
+200304-0117,East Bengal,Douglas da Silva,73,,normal,RSSSF
+200304-0117,East Bengal,Dipankar Roy,83,,normal,RSSSF
+200304-0120,Indian Bank,Mahendra Mani,57,,normal,RSSSF
+200304-0120,Salgaocar,Samson Singh,5,,normal,RSSSF
+200304-0120,Salgaocar,Felix Ibrebru,45,,normal,RSSSF
+200304-0120,Salgaocar,Freddy Mascarenhas,89,,normal,RSSSF
+200304-0121,Sporting Clube de Goa,Abdullatif Seriki,46,,normal,RSSSF
+200304-0121,Dempo,Louis Aniweta,54,,contra,RSSSF
+200304-0121,Dempo,Sunday Seah,58,,normal,RSSSF
+200304-0121,Dempo,RC Prakash,83,,normal,RSSSF
+200304-0124,Sporting Clube de Goa,Abdullatif Seriki,17,,normal,RSSSF
+200304-0124,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,56,,normal,RSSSF
+200304-0124,Mohammedan de Calcutá,Dipendu Biswas,54,,normal,RSSSF
+200304-0124,Mohammedan de Calcutá,Sheikh Sanjib,69,,normal,RSSSF
+200304-0125,Salgaocar,Felix Ibrebru,50,,normal,RSSSF
+200304-0125,JCT,Harvinder Singh,36,,normal,RSSSF
+200304-0126,Vasco Sports Club,Krishnan Nair Ajayan,80,,normal,RSSSF
+200304-0126,Vasco Sports Club,Amaechi Nwabunwanne Tochukwu,90,,normal,RSSSF
+200304-0127,Churchill Brothers,Santa Singh,75,,normal,RSSSF
+200304-0129,Indian Bank,Ravi Babu,87,,normal,RSSSF
+200304-0129,Mohun Bagan,Mehtab Hussain,2,,normal,RSSSF
+200304-0129,Mohun Bagan,Noel Tafadzwa Kaseka,54,,normal,RSSSF
+200304-0129,Mohun Bagan,Noel Tafadzwa Kaseka,65,,normal,RSSSF
+200304-0129,Mohun Bagan,Sunil Chetri,84,,normal,RSSSF
+200304-0130,Sporting Clube de Goa,Abdullatif Seriki,84,,normal,RSSSF
+200304-0130,East Bengal,Cristiano Junior,46,,normal,RSSSF
+200304-0130,East Bengal,Cristiano Junior,60,,normal,RSSSF
+200304-0131,Dempo,Ishfaq Ahmed,12,,normal,RSSSF
+200304-0131,Dempo,Ishfaq Ahmed,55,,normal,RSSSF
+200304-0131,Dempo,Alex Ambrose,69,,normal,RSSSF
+200304-0131,Mohammedan de Calcutá,Syed Rahim Nabi,79,,normal,RSSSF
+200304-0131,Mohammedan de Calcutá,Syed Rahim Nabi,85,,normal,RSSSF
+200304-0132,Mahindra United,Syed Altafuddin Ahmed,20,,normal,RSSSF
+200304-0132,Mahindra United,Syed Altafuddin Ahmed,40,,normal,RSSSF
+200304-0132,Mahindra United,Raphael Patron Akakpo,35,,normal,RSSSF
+200304-0132,Tollygunge Agragami,Jiten Rai,30,,normal,RSSSF
+200304-0132,Tollygunge Agragami,Akeem Abul Alem,50,,normal,RSSSF
+200405-0002,Fransa-Pax,Sebastiao Endro,30,,normal,RSSSF
+200405-0002,Fransa-Pax,Sebastiao Endro,90,,normal,RSSSF
+200405-0003,Salgaocar,Francis Andrade,35,,normal,RSSSF
+200405-0003,Salgaocar,Samson Singh,70,,normal,RSSSF
+200405-0003,Salgaocar,Felix Ibrebru,72,,normal,RSSSF
+200405-0003,State Bank of Travancore,M Mohammed Rafi,5,,normal,RSSSF
+200405-0003,State Bank of Travancore,M Mohammed Rafi,50,,normal,RSSSF
+200405-0003,State Bank of Travancore,Sylvester Ignatius,65,,normal,RSSSF
+200405-0003,State Bank of Travancore,Mohammed Aslam,82,,normal,RSSSF
+200405-0005,Sporting Clube de Goa,Wilton Gomes,22,,normal,RSSSF
+200405-0005,Sporting Clube de Goa,Chidi Edeh,53,,normal,RSSSF
+200405-0005,Sporting Clube de Goa,N Rajesh Meetei,70,,normal,RSSSF
+200405-0005,Tollygunge Agragami,Surojit Bose,63,,normal,RSSSF
+200405-0005,Tollygunge Agragami,Suley Musah,90,1,normal,RSSSF
+200405-0005,Tollygunge Agragami,Akeem Abul Alem,90,4,normal,RSSSF
+200405-0006,Dempo,Riston Rodrigues,63,,normal,RSSSF
+200405-0007,Salgaocar,Felix Ibrebru,90,1,normal,RSSSF
+200405-0008,Churchill Brothers,IM Vijayan,87,,normal,RSSSF
+200405-0008,Tollygunge Agragami,Surajit Bose,2,,normal,RSSSF
+200405-0008,Tollygunge Agragami,Dinesh Swar,47,,normal,RSSSF
+200405-0009,Mahindra United,Flavio de Oliveira Rodrigues,87,,normal,RSSSF
+200405-0010,Dempo,Ranty Martins Soleye,6,,normal,RSSSF
+200405-0012,Sporting Clube de Goa,Adebayo Adewusi,19,,normal,RSSSF
+200405-0012,Sporting Clube de Goa,Chidi Edeh,77,,normal,RSSSF
+200405-0013,Salgaocar,A Jyothi Kumar,17,,normal,RSSSF
+200405-0013,Salgaocar,Felix Ibrebru,20,,normal,RSSSF
+200405-0013,Salgaocar,Felix Ibrebru,53,,normal,RSSSF
+200405-0013,Salgaocar,Francis Andrade,41,,normal,RSSSF
+200405-0013,Salgaocar,Bernard Pires,69,,normal,RSSSF
+200405-0013,Tollygunge Agragami,Suley Musah,27,,normal,RSSSF
+200405-0014,East Bengal,Malswam Tulunga,8,,normal,RSSSF
+200405-0014,East Bengal,Alvito D'Cunha,38,,normal,RSSSF
+200405-0015,Mahindra United,Flavio de Oliveira Rodrigues,12,,normal,RSSSF
+200405-0015,Dempo,Ranty Martins Soleye,28,,normal,RSSSF
+200405-0015,Dempo,Ranty Martins Soleye,61,,normal,RSSSF
+200405-0017,JCT,Baldeep Singh,70,,normal,RSSSF
+200405-0018,Mohun Bagan,Roberto Mendes Silva,6,,normal,RSSSF
+200405-0019,East Bengal,Selwyn Fernandes,31,,normal,RSSSF
+200405-0019,East Bengal,Climax Lawrence,74,,normal,RSSSF
+200405-0019,East Bengal,Baichung Bhutia,90,,normal,RSSSF
+200405-0021,Fransa-Pax,Benjamin Owusu Ansah,31,,normal,RSSSF
+200405-0021,Fransa-Pax,Jules Alberto Dias,71,,normal,RSSSF
+200405-0022,Churchill Brothers,Yakubu Yusif,19,,normal,RSSSF
+200405-0022,Mohun Bagan,Sunil Chetri,53,,normal,RSSSF
+200405-0022,Mohun Bagan,Roberto Mendes Silva,89,,normal,RSSSF
+200405-0023,JCT,Hardeep Singh Gill,54,,normal,RSSSF
+200405-0023,JCT,Sukhjinder Singh,74,,normal,RSSSF
+200405-0023,JCT,Surjit Singh,89,,normal,RSSSF
+200405-0023,Salgaocar,Bernard Pires,86,,normal,RSSSF
+200405-0024,State Bank of Travancore,NP Pradeep,29,,normal,RSSSF
+200405-0024,State Bank of Travancore,M Lanel Thomas,78,,normal,RSSSF
+200405-0024,East Bengal,Climax Lawrence,12,,normal,RSSSF
+200405-0024,East Bengal,Climax Lawrence,37,,normal,RSSSF
+200405-0024,East Bengal,Baichung Bhutia,81,,normal,RSSSF
+200405-0024,East Bengal,Baichung Bhutia,90,2,normal,RSSSF
+200405-0025,Tollygunge Agragami,Dinesh Swar,25,,normal,RSSSF
+200405-0025,Tollygunge Agragami,Dinesh Swar,78,,normal,RSSSF
+200405-0025,Fransa-Pax,Sebastiao Endro,27,,normal,RSSSF
+200405-0026,Dempo,Ranty Martins Soleye,17,,normal,RSSSF
+200405-0026,Dempo,Ranty Martins Soleye,62,,normal,RSSSF
+200405-0028,Mahindra United,Flavio de Oliveira Rodrigues,58,,normal,RSSSF
+200405-0029,Mohun Bagan,Roberto Mendes Silva,69,,normal,RSSSF
+200405-0029,Fransa-Pax,Jules Alberto Dias,18,,normal,RSSSF
+200405-0029,Fransa-Pax,Joseph Toochukwu Ogor,77,,normal,RSSSF
+200405-0030,East Bengal,Juliano Martins,31,,normal,RSSSF
+200405-0030,East Bengal,Climax Lawrence,74,,normal,RSSSF
+200405-0032,Vasco Sports Club,Sidney Santana Rodrigues,45,1,normal,RSSSF
+200405-0032,Vasco Sports Club,Sidney Santana Rodrigues,57,,normal,RSSSF
+200405-0032,Mahindra United,Jatin Singh Bisht,43,,normal,RSSSF
+200405-0032,Mahindra United,Jatin Singh Bisht,70,,normal,RSSSF
+200405-0032,Mahindra United,Kalia Kulothungan,90,3,normal,RSSSF
+200405-0033,Churchill Brothers,Marcos Pereira,5,,normal,RSSSF
+200405-0033,Salgaocar,Felix Ibrebru,60,,normal,RSSSF
+200405-0034,Mohun Bagan,Ashim Biswas,16,,normal,RSSSF
+200405-0035,Fransa-Pax,Sebastiao Endro,70,,normal,RSSSF
+200405-0036,Mahindra United,Rodrigo Calisto de Almeida,10,,normal,RSSSF
+200405-0036,Tollygunge Agragami,Surajit Bose,8,,normal,RSSSF
+200405-0037,State Bank of Travancore,MA Abdul Hakkim,49,,normal,RSSSF
+200405-0037,State Bank of Travancore,MA Abdul Hakkim,68,,normal,RSSSF
+200405-0037,State Bank of Travancore,KM Abdul Naushad,80,,normal,RSSSF
+200405-0037,Churchill Brothers,Yakubu Yusif,7,,normal,RSSSF
+200405-0038,East Bengal,Baichung Bhutia,81,,normal,RSSSF
+200405-0039,Fransa-Pax,Santa Saikhom Singh,78,,normal,RSSSF
+200405-0039,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,24,,normal,RSSSF
+200405-0039,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,53,,normal,RSSSF
+200405-0039,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,58,,normal,RSSSF
+200405-0039,Sporting Clube de Goa,Nicholas L Rodrigues,89,,normal,RSSSF
+200405-0040,Mahindra United,Abhishek Yadav,,,normal,RSSSF
+200405-0040,JCT,Harpreet Singh,16,,normal,RSSSF
+200405-0041,East Bengal,Shylo Malswam Tulunga,13,,normal,RSSSF
+200405-0041,East Bengal,Climax Lawrence,53,,normal,RSSSF
+200405-0041,East Bengal,Chandan Das,57,,normal,RSSSF
+200405-0041,East Bengal,Baichung Bhutia,66,,normal,RSSSF
+200405-0041,East Bengal,Baichung Bhutia,76,,normal,RSSSF
+200405-0042,Churchill Brothers,Yakubu Yusif,25,,normal,RSSSF
+200405-0042,Churchill Brothers,Yakubu Yusif,39,,normal,RSSSF
+200405-0042,Vasco Sports Club,Sidney Santana Rodrigues,9,,normal,RSSSF
+200405-0043,Mohun Bagan,Mehtab Hussein,61,,normal,RSSSF
+200405-0043,State Bank of Travancore,Asif Saheer,81,,normal,RSSSF
+200405-0045,East Bengal,Climax Lawrence,8,,normal,RSSSF
+200405-0045,Mahindra United,Shanmugam Venkatesh,43,,normal,RSSSF
+200405-0046,Sporting Clube de Goa,Adebayo Adewusi,61,,normal,RSSSF
+200405-0046,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,64,,normal,RSSSF
+200405-0046,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,82,,normal,RSSSF
+200405-0046,State Bank of Travancore,M Lanel Thomas,57,,normal,RSSSF
+200405-0048,Vasco Sports Club,Alex Ambrose,21,,normal,RSSSF
+200405-0048,Dempo,Clifford Miranda,40,,normal,RSSSF
+200405-0048,Dempo,RC Prakash,48,,normal,RSSSF
+200405-0049,Salgaocar,Felix Ibrebru,9,,normal,RSSSF
+200405-0049,Salgaocar,Remus Gomes,90,,normal,RSSSF
+200405-0049,Fransa-Pax,Hardip Singh Saini,69,,normal,RSSSF
+200405-0050,JCT,Sukhwinder Singh,84,,normal,RSSSF
+200405-0050,Tollygunge Agragami,Saumik Dey,42,,normal,RSSSF
+200405-0051,Mahindra United,Flavio de Oliveira Rodrigues,38,,normal,RSSSF
+200405-0051,Mahindra United,Rodrigo Calisto de Almeida,87,,normal,RSSSF
+200405-0051,Mahindra United,Rodrigo Calisto de Almeida,90,1,normal,RSSSF
+200405-0051,State Bank of Travancore,AB Kabeer,12,,normal,RSSSF
+200405-0052,Dempo,Ranty Martins Soleye,10,,normal,RSSSF
+200405-0052,Dempo,Ranty Martins Soleye,46,,normal,RSSSF
+200405-0052,Dempo,Ranty Martins Soleye,73,,normal,RSSSF
+200405-0052,East Bengal,Baichung Bhutia,22,,normal,RSSSF
+200405-0052,East Bengal,Juliano Martins,90,1,normal,RSSSF
+200405-0053,Vasco Sports Club,Alex Ambrose,25,,normal,RSSSF
+200405-0054,Churchill Brothers,Marcos Pereira,85,,normal,RSSSF
+200405-0054,Fransa-Pax,Anbalath Suliman Firoze,52,,normal,RSSSF
+200405-0055,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,7,,normal,RSSSF
+200405-0056,Tollygunge Agragami,Surojit Bose,18,,normal,RSSSF
+200405-0056,Vasco Sports Club,Sidney Santana Rodrigues,65,,normal,RSSSF
+200405-0056,Vasco Sports Club,K Anees,73,,normal,RSSSF
+200405-0057,JCT,Harvinder Singh,3,,normal,RSSSF
+200405-0058,Fransa-Pax,Benjamin Owusu Ansah,19,,normal,RSSSF
+200405-0058,Fransa-Pax,Sebastiao Endro,31,,normal,RSSSF
+200405-0058,Mahindra United,Shanmugam Venkatesh,33,,normal,RSSSF
+200405-0058,Mahindra United,Rodrigo Marcos Marques da Silva,41,,normal,RSSSF
+200405-0059,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,61,,normal,RSSSF
+200405-0059,East Bengal,Climax Lawrence,55,,normal,RSSSF
+200405-0059,East Bengal,Earnest Jemeriah,67,,normal,RSSSF
+200405-0062,Mahindra United,Khalid Jamil,85,,normal,RSSSF
+200405-0062,Sporting Clube de Goa,Nicholas L Rodrigues,30,,normal,RSSSF
+200405-0063,Mohun Bagan,Basudeb Mondal,14,,normal,RSSSF
+200405-0063,Mohun Bagan,Ashim Biswas,90,1,normal,RSSSF
+200405-0063,Tollygunge Agragami,Gouranga Datta,44,,normal,RSSSF
+200405-0064,Sporting Clube de Goa,Chidi Edeh,25,,normal,RSSSF
+200405-0064,Churchill Brothers,Yakubu Yusif,34,,normal,RSSSF
+200405-0064,Churchill Brothers,Yakubu Yusif,63,,normal,RSSSF
+200405-0064,Churchill Brothers,Yakubu Yusif,87,,normal,RSSSF
+200405-0065,Sporting Clube de Goa,Joseph Pereira,12,,normal,RSSSF
+200405-0065,Sporting Clube de Goa,Joseph Pereira,61,,normal,RSSSF
+200405-0065,Sporting Clube de Goa,Alvito Rodrigues,37,,normal,RSSSF
+200405-0066,Tollygunge Agragami,Suley Musah,30,,normal,RSSSF
+200405-0067,Churchill Brothers,Yakubu Yusif,45,,normal,RSSSF
+200405-0068,Fransa-Pax,Peter Rodrigues,15,,normal,RSSSF
+200405-0068,Fransa-Pax,Benjamin Owusu Ansah,66,,normal,RSSSF
+200405-0068,Mohun Bagan,Roberto Mendes Silva,81,,normal,RSSSF
+200405-0069,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,31,,normal,RSSSF
+200405-0069,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,35,,normal,RSSSF
+200405-0069,Sporting Clube de Goa,Chidi Edeh,50,,normal,RSSSF
+200405-0069,Sporting Clube de Goa,Chidi Edeh,72,,normal,RSSSF
+200405-0070,Mahindra United,Rogerio Calisto de Almeida,26,,normal,RSSSF
+200405-0070,Vasco Sports Club,Fabio Xavier Soares,16,,normal,RSSSF
+200405-0071,Salgaocar,Felix Ibrebru,74,,normal,RSSSF
+200405-0072,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,90,,normal,RSSSF
+200405-0072,Dempo,Ranty Martins Soleye,27,,normal,RSSSF
+200405-0072,Dempo,Majekodumni Bolaji,85,,normal,RSSSF
+200405-0073,Fransa-Pax,Jules Alberto Dias,25,,normal,RSSSF
+200405-0074,East Bengal,Earnest Jemeriah,43,,normal,RSSSF
+200405-0075,Churchill Brothers,Marcos Pereira,85,,normal,RSSSF
+200405-0075,Dempo,RC Prakash,57,,normal,RSSSF
+200405-0075,Dempo,Osumanu Husseini,90,,contra,RSSSF
+200405-0076,Vasco Sports Club,Sidney Santana Rodrigues,15,,normal,RSSSF
+200405-0076,Vasco Sports Club,Sidney Santana Rodrigues,36,,normal,RSSSF
+200405-0076,Vasco Sports Club,K Aseem,28,,normal,RSSSF
+200405-0076,Vasco Sports Club,Samson Fernandes,31,,normal,RSSSF
+200405-0076,Vasco Sports Club,K Anees,56,,normal,RSSSF
+200405-0077,State Bank of Travancore,NP Pradeep,18,,normal,RSSSF
+200405-0077,JCT,Alexander Jebba,44,,normal,RSSSF
+200405-0077,JCT,Harvinder Singh,61,,normal,RSSSF
+200405-0078,East Bengal,Syed Rahim Nabi,52,,normal,RSSSF
+200405-0078,East Bengal,Baichung Bhutia,90,1,normal,RSSSF
+200405-0078,Sporting Clube de Goa,MacPherlin Dudu Oamgbemi,34,,normal,RSSSF
+200405-0078,Sporting Clube de Goa,Adebayo Adewusi,44,,normal,RSSSF
+200405-0078,Sporting Clube de Goa,Chidi Edeh,56,,normal,RSSSF
+200405-0080,Salgaocar,Bernard Pires,42,,normal,RSSSF
+200405-0080,Salgaocar,Bello Rasaq,82,,normal,RSSSF
+200405-0080,Mahindra United,Flavio de Oliveira Rodrigues,64,,normal,RSSSF
+200405-0080,Mahindra United,Flavio de Oliveira Rodrigues,90,,normal,RSSSF
+200405-0082,East Bengal,Baichung Bhutia,20,,normal,RSSSF
+200405-0082,East Bengal,Subhas Chakraborty,90,,normal,RSSSF
+200405-0083,Vasco Sports Club,Francis Fernandes,63,,normal,RSSSF
+200405-0083,JCT,Julius Irabor Akpele,70,,normal,RSSSF
+200405-0083,JCT,Alexander Jebba,82,,normal,RSSSF
+200405-0084,Sporting Clube de Goa,Bibiano Fernandes,64,,normal,RSSSF
+200405-0084,Sporting Clube de Goa,Joseph Pereira,72,,normal,RSSSF
+200405-0084,Sporting Clube de Goa,Joseph Pereira,74,,normal,RSSSF
+200405-0084,Sporting Clube de Goa,Adebayo Adewusi,79,,normal,RSSSF
+200405-0085,Salgaocar,Bello Rasaq,37,,normal,RSSSF
+200405-0085,Salgaocar,Felix Ibrebru,85,,normal,RSSSF
+200405-0085,Dempo,Ranty Martins Soleye,19,,normal,RSSSF
+200405-0085,Dempo,Nacimento Silveira,45,,normal,RSSSF
+200405-0085,Dempo,Kasun Nadika Jayasuriya,82,,normal,RSSSF
+200405-0086,East Bengal,Bijen Singh,67,,normal,RSSSF
+200405-0087,JCT,Harvinder Singh,73,,normal,RSSSF
+200405-0087,Mahindra United,Abhishek Yadav,90,,normal,RSSSF
+200405-0088,Vasco Sports Club,Fabio Xavier Soares,90,,normal,RSSSF
+200405-0088,Churchill Brothers,Yakubu Yusif,27,,normal,RSSSF
+200405-0089,Sporting Clube de Goa,Chidi Edeh,37,,normal,RSSSF
+200405-0089,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,43,,normal,RSSSF
+200405-0090,State Bank of Travancore,MA Abdul Hakkim,19,,normal,RSSSF
+200405-0090,Mohun Bagan,Eduardo Chacon Coelho Lacerda,71,,normal,RSSSF
+200405-0091,Salgaocar,Fabio dos Passos,35,,normal,RSSSF
+200405-0092,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,20,,normal,RSSSF
+200405-0093,Mahindra United,Rodrigo Calisto de Almeida,54,,normal,RSSSF
+200405-0093,Mahindra United,Flavio de Oliveira Rodrigues,88,,normal,RSSSF
+200405-0094,Tollygunge Agragami,Saumik Dey,56,,normal,RSSSF
+200405-0094,Tollygunge Agragami,Tarif Ahmed,83,,normal,RSSSF
+200405-0094,Churchill Brothers,Yakubu Yusif,7,,normal,RSSSF
+200405-0094,Churchill Brothers,Yakubu Yusif,44,,normal,RSSSF
+200405-0094,Churchill Brothers,Marcos Pereira,52,,normal,RSSSF
+200405-0094,Churchill Brothers,Marcos Pereira,89,,normal,RSSSF
+200405-0095,State Bank of Travancore,M Mohammed Rafi,86,,normal,RSSSF
+200405-0095,Dempo,Ranty Martins Soleye,34,,normal,RSSSF
+200405-0095,Dempo,Valeriano Rebello,89,,normal,RSSSF
+200405-0096,Fransa-Pax,Peter Rodrigues,87,,normal,RSSSF
+200405-0097,State Bank of Travancore,NP Pradeep,29,,normal,RSSSF
+200405-0097,State Bank of Travancore,M Mohammed Rafi,70,,normal,RSSSF
+200405-0097,State Bank of Travancore,S Anil Kumar,83,,normal,RSSSF
+200405-0097,State Bank of Travancore,T Asif Saheer,89,,normal,RSSSF
+200405-0097,Vasco Sports Club,Sidney Santana Rodrigues,62,,normal,RSSSF
+200405-0098,Tollygunge Agragami,Akeem Abul Alem,70,,normal,RSSSF
+200405-0098,Salgaocar,Felix Ibrebru,59,,normal,RSSSF
+200405-0098,Salgaocar,Felix Ibrebru,77,,normal,RSSSF
+200405-0100,East Bengal,Alvito D'Cunha,19,,normal,RSSSF
+200405-0100,East Bengal,Alvito D'Cunha,45,,normal,RSSSF
+200405-0102,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,76,,normal,RSSSF
+200405-0103,State Bank of Travancore,AG Mohammed Aslam,90,2,normal,RSSSF
+200405-0103,Mahindra United,Jatin Singh Bisht,57,,normal,RSSSF
+200405-0103,Mahindra United,Abhishek Yadav,61,,normal,RSSSF
+200405-0104,Vasco Sports Club,Levy Coelho,90,,normal,RSSSF
+200405-0104,Mohun Bagan,Roberto Mendes Silva,68,,normal,RSSSF
+200405-0105,Fransa-Pax,Benjamin Owusu Ansah,3,,normal,RSSSF
+200405-0105,Fransa-Pax,Benjamin Owusu Ansah,20,,normal,RSSSF
+200405-0105,Churchill Brothers,Marcos Pereira,89,,normal,RSSSF
+200405-0106,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,42,,normal,RSSSF
+200405-0107,Tollygunge Agragami,Suman Dutta Jr,86,,normal,RSSSF
+200405-0107,JCT,Manjit Singh,90,86,normal,RSSSF
+200405-0107,JCT,Sakatar Singh,30,,normal,RSSSF
+200405-0107,JCT,Harvinder Singh,73,,normal,RSSSF
+200405-0108,Fransa-Pax,Joseph Toochukwu Ogor,28,,normal,RSSSF
+200405-0108,Fransa-Pax,Joseph Toochukwu Ogor,76,,normal,RSSSF
+200405-0108,Vasco Sports Club,Sidney Santana Rodrigues,22,,normal,RSSSF
+200405-0108,Vasco Sports Club,Francis Fernandes,43,,normal,RSSSF
+200405-0108,Vasco Sports Club,Levy Coelho,86,,normal,RSSSF
+200405-0109,Churchill Brothers,Yakubu Yusif,10,,normal,RSSSF
+200405-0109,Churchill Brothers,Marcos Pereira,73,,normal,RSSSF
+200405-0109,Mahindra United,Rodrigo Marcos Marques da Silva,21,,normal,RSSSF
+200405-0110,East Bengal,Syed Rahim Nabi,76,,normal,RSSSF
+200405-0111,State Bank of Travancore,M Mohammed Rafi,15,,normal,RSSSF
+200405-0111,Salgaocar,Bello Rasaq,76,,normal,RSSSF
+200405-0112,Tollygunge Agragami,Akeem Abul Alem,32,,normal,RSSSF
+200405-0112,Tollygunge Agragami,Gouranga Datta,81,,normal,RSSSF
+200405-0112,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,34,,normal,RSSSF
+200405-0112,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,68,,normal,RSSSF
+200405-0113,Dempo,Ranty Martins Soleye,,,normal,RSSSF
+200405-0114,Churchill Brothers,Marcos Pereira,37,,normal,RSSSF
+200405-0114,State Bank of Travancore,MA Abdul Hakkim,45,,normal,RSSSF
+200405-0115,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,8,,normal,RSSSF
+200405-0115,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,50,,normal,RSSSF
+200405-0115,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,86,,normal,RSSSF
+200405-0115,Sporting Clube de Goa,Chidi Edeh,37,,normal,RSSSF
+200405-0115,Sporting Clube de Goa,Wilton Gomes,68,,normal,RSSSF
+200405-0115,Vasco Sports Club,Sidney Santana Rodrigues,34,,normal,RSSSF
+200405-0115,Vasco Sports Club,Levy Coelho,75,,normal,RSSSF
+200405-0116,Tollygunge Agragami,Surojit Bose,9,,normal,RSSSF
+200405-0116,Mahindra United,Manju Nanjangud Shivananju,77,,normal,RSSSF
+200405-0118,Fransa-Pax,TV Biju Kumar,90,,normal,RSSSF
+200405-0118,Dempo,Clifford Miranda,20,,normal,RSSSF
+200405-0118,Dempo,RC Prakash,45,,normal,RSSSF
+200405-0120,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,52,,normal,RSSSF
+200405-0120,Sporting Clube de Goa,Bibiano Fernandes,60,,normal,RSSSF
+200405-0121,Churchill Brothers,Marcos Pereira,34,,normal,RSSSF
+200405-0121,JCT,Harvinder Singh,20,,normal,RSSSF
+200405-0122,Mahindra United,Abhishek Yadav,75,,normal,RSSSF
+200405-0123,Mohun Bagan,Jerry Zirsanga,8,,normal,RSSSF
+200405-0123,Mohun Bagan,Sunil Chetri,29,,normal,RSSSF
+200405-0123,Mohun Bagan,Sunil Chetri,59,,normal,RSSSF
+200405-0123,Mohun Bagan,Sunil Chetri,61,,normal,RSSSF
+200405-0124,Dempo,Ranty Martins Soleye,25,,normal,RSSSF
+200405-0124,Dempo,Ranty Martins Soleye,32,,normal,RSSSF
+200405-0125,Fransa-Pax,Jules Alberto Dias,85,,normal,RSSSF
+200405-0125,Fransa-Pax,TV Biju Kumar,90,,normal,RSSSF
+200405-0125,Salgaocar,Felix Ibrebru,47,,normal,RSSSF
+200405-0125,Salgaocar,Bento Vaz,89,,normal,RSSSF
+200405-0126,East Bengal,Earnest Jeremiah,19,,normal,RSSSF
+200405-0126,East Bengal,Syed Rahim Nabi,31,,normal,RSSSF
+200405-0126,Dempo,Clifford Miranda,83,,normal,RSSSF
+200405-0127,Mohun Bagan,Roberto Mendes Silva,19,,normal,RSSSF
+200405-0127,Churchill Brothers,Marcos Pereira,76,,normal,RSSSF
+200405-0128,Salgaocar,Felix Ibrebru,78,,normal,RSSSF
+200405-0128,Salgaocar,Felix Ibrebru,84,,normal,RSSSF
+200405-0129,East Bengal,Sandip Das,53,,normal,RSSSF
+200405-0129,Vasco Sports Club,Anthony Pereira,22,,normal,RSSSF
+200405-0129,Vasco Sports Club,Anthony Pereira,65,,normal,RSSSF
+200405-0129,Vasco Sports Club,Fabio Xavier Soares,48,,normal,RSSSF
+200405-0130,Dempo,RC Prakash,65,,normal,RSSSF
+200405-0130,Dempo,Ranty Martins Soleye,78,,normal,RSSSF
+200405-0131,State Bank of Travancore,T Asif Saheer,27,,normal,RSSSF
+200405-0131,State Bank of Travancore,MA Abdul Hakkim,50,,normal,RSSSF
+200405-0132,Sporting Clube de Goa,Wilton Gomes,42,,normal,RSSSF
+200405-0132,Mahindra United,Flavio de Oliveira Rodrigues,40,,normal,RSSSF
+200405-0132,Mahindra United,Flavio de Oliveira Rodrigues,86,,normal,RSSSF
+200405-0132,Mahindra United,Kalia Kulothungan,81,,normal,RSSSF
+200506-0001,East Bengal,Baichung Bhutia,78,,normal,RSSSF
+200506-0005,Salgaocar,Ashim Biswas,55,,normal,RSSSF
+200506-0005,Salgaocar,Samson Singh,69,,normal,RSSSF
+200506-0005,Salgaocar,Fabio dos Passos,79,,normal,RSSSF
+200506-0005,Air India,Sunil Thapa,9,,normal,RSSSF
+200506-0007,Mohammedan de Calcutá,Okonji Onyelo Patrick,44,,normal,RSSSF
+200506-0008,Sporting Clube de Goa,Chidi Edeh,62,,normal,RSSSF
+200506-0008,JCT,Johnson Segun Banner,11,,normal,RSSSF
+200506-0009,East Bengal,Baichung Bhutia,33,,normal,RSSSF
+200506-0009,Salgaocar,Fabio dos Passos,60,,normal,RSSSF
+200506-0010,Dempo,Ranty Martins Soleye,16,,normal,RSSSF
+200506-0010,Dempo,Ranty Martins Soleye,34,,normal,RSSSF
+200506-0010,Dempo,Ranty Martins Soleye,57,,normal,RSSSF
+200506-0010,Mahindra United,Steven Dias,28,,normal,RSSSF
+200506-0010,Mahindra United,Yakubu Yusif,50,,normal,RSSSF
+200506-0010,Mahindra United,Yakubu Yusif,70,,normal,RSSSF
+200506-0010,Mahindra United,Jose Ramirez Barreto,62,,normal,RSSSF
+200506-0011,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,68,,normal,RSSSF
+200506-0011,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,70,,normal,RSSSF
+200506-0011,Sporting Clube de Goa,Bibiano Fernandes,90,1,normal,RSSSF
+200506-0011,Air India,Haobijam Napoleon Singh,41,,normal,RSSSF
+200506-0012,Mahindra United,Krishnan Nair Ajayan,69,,normal,RSSSF
+200506-0012,Mahindra United,Jose Ramirez Barreto,89,,normal,RSSSF
+200506-0012,JCT,Parveen Kumar,21,,normal,RSSSF
+200506-0013,Mohammedan de Calcutá,Nitin Pradhan,83,,normal,RSSSF
+200506-0014,Air India,Hamza Zaheer Abbas,62,,normal,RSSSF
+200506-0014,Air India,Bashiree Mohammed Abbas,65,,normal,RSSSF
+200506-0016,Mohammedan de Calcutá,Bijen Singh,45,2,normal,RSSSF
+200506-0016,Sporting Clube de Goa,Chidi Edeh,42,,normal,RSSSF
+200506-0017,East Bengal,Mike Okoro,8,,normal,RSSSF
+200506-0017,East Bengal,Baichung Bhutia,82,,normal,RSSSF
+200506-0018,JCT,Johnson Segun Banner,34,,normal,RSSSF
+200506-0018,JCT,Parveen Kumar,38,,normal,RSSSF
+200506-0019,Mohammedan de Calcutá,Bijen Singh,26,,normal,RSSSF
+200506-0019,Mohammedan de Calcutá,Mohammed Mukhtar,71,,normal,RSSSF
+200506-0019,JCT,Parveen Kumar,73,,normal,RSSSF
+200506-0020,Sporting Clube de Goa,N Rajesh Meetei,2,,normal,RSSSF
+200506-0022,Dempo,Majekodunmi Bolaji,62,,normal,RSSSF
+200506-0022,Mohun Bagan,Mehtab Hussain,65,,normal,RSSSF
+200506-0023,Fransa-Pax,Ivan Fiel da Silva,11,,normal,RSSSF
+200506-0023,Mahindra United,Jose Ramirez Barreto,20,,normal,RSSSF
+200506-0023,Mahindra United,Jose Ramirez Barreto,87,,normal,RSSSF
+200506-0025,East Bengal,Narinder Singh,9,,contra,RSSSF
+200506-0026,Salgaocar,Bruno Oliveira,90,,normal,RSSSF
+200506-0026,Mahindra United,Yakubu Yusif,4,,normal,RSSSF
+200506-0026,Mahindra United,Yakubu Yusif,26,,normal,RSSSF
+200506-0027,Dempo,Ranty Martins Soleye,24,,normal,RSSSF
+200506-0027,Dempo,Ranty Martins Soleye,44,,normal,RSSSF
+200506-0029,Salgaocar,Agnelo Colaco,15,,normal,RSSSF
+200506-0029,Mohun Bagan,Dipendu Biswas,81,,normal,RSSSF
+200506-0030,Mahindra United,Jose Ramirez Barreto,68,,normal,RSSSF
+200506-0032,Air India,Bashiree Mohammed Abbas,69,,normal,RSSSF
+200506-0033,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,52,,normal,RSSSF
+200506-0033,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,57,,normal,RSSSF
+200506-0033,Sporting Clube de Goa,Bibiano Fernandes,87,,normal,RSSSF
+200506-0034,Salgaocar,Samson Singh,68,,normal,RSSSF
+200506-0034,Fransa-Pax,Santa Saikhom Singh,61,,normal,RSSSF
+200506-0035,JCT,Marcos Pereira,12,,normal,RSSSF
+200506-0035,JCT,Marcos Pereira,35,,normal,RSSSF
+200506-0035,Air India,Benoy Kuruvilla,90,,normal,RSSSF
+200506-0036,Mahindra United,Steven Dias,22,,normal,RSSSF
+200506-0036,Mahindra United,Yakubu Yusif,86,,normal,RSSSF
+200506-0037,Dempo,Roberto Mendes Silva,67,,normal,RSSSF
+200506-0037,Dempo,Ranty Martins Soleye,89,,normal,RSSSF
+200506-0037,Salgaocar,John Charles Dias,70,,contra,RSSSF
+200506-0038,Mohun Bagan,Sushil Kumar Singh,24,,normal,RSSSF
+200506-0038,Mohun Bagan,Coffe Edem Agbessi,30,,normal,RSSSF
+200506-0039,East Bengal,Baichung Bhutia,38,,normal,RSSSF
+200506-0039,East Bengal,Baichung Bhutia,60,,normal,RSSSF
+200506-0039,East Bengal,Baichung Bhutia,87,,normal,RSSSF
+200506-0039,East Bengal,Syed Rahim Nabi,65,,normal,RSSSF
+200506-0039,Sporting Clube de Goa,Hardip Singh Saini,45,,normal,RSSSF
+200506-0039,Sporting Clube de Goa,Chidi Edeh,55,,normal,RSSSF
+200506-0039,Sporting Clube de Goa,Bibiano Fernandes,86,,normal,RSSSF
+200506-0042,Mohun Bagan,Dharamjit Singh,7,,normal,RSSSF
+200506-0042,Mohun Bagan,Coffe Edem Agbessi,90,2,normal,RSSSF
+200506-0043,Mohun Bagan,Sushil Kumar Singh,39,,normal,RSSSF
+200506-0043,Mohun Bagan,Awudu Ibrahim,78,,normal,RSSSF
+200506-0043,Mohun Bagan,Eduardo Chacon Coelho Lacerda,85,,normal,RSSSF
+200506-0044,Mohammedan de Calcutá,Okonji Onyelo Patrick,17,,normal,RSSSF
+200506-0045,East Bengal,Ndem A Guy Kiyeck Herve,13,,normal,RSSSF
+200506-0045,East Bengal,Baichung Bhutia,24,,normal,RSSSF
+200506-0045,East Bengal,Debabrata Roy,69,,normal,RSSSF
+200506-0045,East Bengal,Debabrata Roy,77,,normal,RSSSF
+200506-0045,East Bengal,Syed Rahim Nabi,71,,normal,RSSSF
+200506-0045,Dempo,Majekodumni Bolaji,34,,normal,RSSSF
+200506-0045,Dempo,Ranty Martins Soleye,76,,normal,RSSSF
+200506-0045,Dempo,Ranty Martins Soleye,85,,normal,RSSSF
+200506-0046,Sporting Clube de Goa,Chidi Edeh,55,,normal,RSSSF
+200506-0047,Dempo,Nacimento Silveira,21,,normal,RSSSF
+200506-0047,Dempo,Ranty Martins Soleye,25,,normal,RSSSF
+200506-0047,Dempo,Ishfaq Ahmed,28,,normal,RSSSF
+200506-0048,East Bengal,Ndem A Guy Kiyeck Herve,2,,normal,RSSSF
+200506-0048,East Bengal,Baichung Bhutia,52,,normal,RSSSF
+200506-0049,Mohun Bagan,Dharamjit Singh,67,,normal,RSSSF
+200506-0050,Mahindra United,Yakubu Yusif,8,,normal,RSSSF
+200506-0050,Mahindra United,Mahesh Gawli,69,,normal,RSSSF
+200506-0050,Salgaocar,Samson Singh,19,,normal,RSSSF
+200506-0050,Salgaocar,A Jyothi Kumar,53,,normal,RSSSF
+200506-0051,Air India,Bashiree Mohammed Abbas,45,,normal,RSSSF
+200506-0051,Air India,Paresh Shivalkar,58,,normal,RSSSF
+200506-0051,Mahindra United,Jose Ramirez Barreto,90,2,normal,RSSSF
+200506-0052,JCT,Sunil Chetri,7,,normal,RSSSF
+200506-0052,JCT,Sunil Chetri,14,,normal,RSSSF
+200506-0052,JCT,Jaswinder Singh,37,,normal,RSSSF
+200506-0053,East Bengal,Baichung Bhutia,48,,normal,RSSSF
+200506-0053,East Bengal,Shylo Malswam Tulunga,62,,normal,RSSSF
+200506-0053,East Bengal,Gouranga Datta,89,,normal,RSSSF
+200506-0053,Mohun Bagan,Mehtab Hussain,72,,normal,RSSSF
+200506-0054,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,23,,normal,RSSSF
+200506-0054,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,29,,normal,RSSSF
+200506-0054,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,65,,normal,RSSSF
+200506-0055,Dempo,Ishfaq Ahmed,33,,normal,RSSSF
+200506-0055,Dempo,Ishfaq Ahmed,76,,normal,RSSSF
+200506-0055,Dempo,Roberto Mendes Silva,80,,normal,RSSSF
+200506-0055,Dempo,Ranty Martins Soleye,88,,normal,RSSSF
+200506-0055,Air India,Bashiree Mohammed Abbas,26,,normal,RSSSF
+200506-0056,Dempo,Sameer Naik,6,,normal,RSSSF
+200506-0056,Dempo,Ishfaq Ahmed,54,,normal,RSSSF
+200506-0056,Dempo,Roberto Mendes Silva,63,,normal,RSSSF
+200506-0056,Mohammedan de Calcutá,Dhanraj Ravanan,47,,contra,RSSSF
+200506-0057,Mohun Bagan,Mehtab Hussain,10,,normal,RSSSF
+200506-0057,Mohun Bagan,Eduardo Chacon Coelho Lacerda,75,,normal,RSSSF
+200506-0057,Air India,Haobijam Napoleon Singh,71,,normal,RSSSF
+200506-0059,Dempo,Johnny D'Cruz,35,,normal,RSSSF
+200506-0059,East Bengal,Baichung Bhutia,63,,normal,RSSSF
+200506-0059,East Bengal,Syed Rahim Nabi,71,,normal,RSSSF
+200506-0059,East Bengal,Dipankar Roy,85,,normal,RSSSF
+200506-0061,Mahindra United,Yakubu Yusif,45,1,normal,RSSSF
+200506-0063,Air India,Vijith Shetty,17,,normal,RSSSF
+200506-0063,East Bengal,Baichung Bhutia,29,,normal,RSSSF
+200506-0064,JCT,Renedy Singh,48,,normal,RSSSF
+200506-0064,JCT,Parveen Kumar,64,,normal,RSSSF
+200506-0065,Mahindra United,Shanmugam Venkatesh,45,3,normal,RSSSF
+200506-0066,Salgaocar,Micky Fernandes,,,normal,RSSSF
+200506-0067,JCT,Sunil Chetri,54,,normal,RSSSF
+200506-0067,JCT,Johnson Segun Banner,70,,normal,RSSSF
+200506-0067,Sporting Clube de Goa,Nicholas L Rodrigues,50,,normal,RSSSF
+200506-0069,Salgaocar,John Charles Dias,10,,contra,RSSSF
+200506-0069,Salgaocar,Bruno Oliveira,77,,normal,RSSSF
+200506-0069,Dempo,Ranty Martins Soleye,35,,normal,RSSSF
+200506-0069,Dempo,Ranty Martins Soleye,90,,normal,RSSSF
+200506-0069,Dempo,Roberto Mendes Silva,45,,normal,RSSSF
+200506-0069,Dempo,Roberto Mendes Silva,52,,normal,RSSSF
+200506-0069,Dempo,Clifford Miranda,90,,normal,RSSSF
+200506-0070,Sporting Clube de Goa,Chidi Edeh,11,,normal,RSSSF
+200506-0070,Sporting Clube de Goa,Hardip Singh Saini,33,,normal,RSSSF
+200506-0070,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,35,,normal,RSSSF
+200506-0070,East Bengal,Baichung Bhutia,28,,normal,RSSSF
+200506-0071,Mahindra United,Surajit Bose,15,,normal,RSSSF
+200506-0071,Mahindra United,Shanmugam Venkatesh,70,,normal,RSSSF
+200506-0072,Sporting Clube de Goa,Chidi Edeh,47,,normal,RSSSF
+200506-0072,Sporting Clube de Goa,Chidi Edeh,87,,normal,RSSSF
+200506-0072,Dempo,Ranty Martins Soleye,6,,normal,RSSSF
+200506-0072,Dempo,Nacimento Silveira,80,,normal,RSSSF
+200506-0073,Mahindra United,Rauf Kher Khan,61,,normal,RSSSF
+200506-0073,Mohun Bagan,Dipendu Biswas,23,,normal,RSSSF
+200506-0073,Mohun Bagan,Dharamjit Singh,44,,normal,RSSSF
+200506-0074,Air India,Paresh Shivalkar,57,,normal,RSSSF
+200506-0075,East Bengal,Jayanta Sen,25,,normal,RSSSF
+200506-0076,Mohun Bagan,Eduardo Chacon Coelho Lacerda,68,,normal,RSSSF
+200506-0077,Salgaocar,Fabio dos Passos,69,,normal,RSSSF
+200506-0077,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,82,,normal,RSSSF
+200506-0078,Salgaocar,Fabio dos Passos,87,,normal,RSSSF
+200506-0078,Mohammedan de Calcutá,Okonji Onyelo Patrick,13,,normal,RSSSF
+200506-0078,Mohammedan de Calcutá,Gley Yao Rodrigue,56,,normal,RSSSF
+200506-0078,Mohammedan de Calcutá,Gley Yao Rodrigue,82,,normal,RSSSF
+200506-0078,Mohammedan de Calcutá,Satyajit Bose,70,,normal,RSSSF
+200506-0079,Air India,Paresh Shivalkar,,,normal,RSSSF
+200506-0079,Sporting Clube de Goa,Joe Rodrigues,,,normal,RSSSF
+200506-0080,Mohun Bagan,Eduardo Chacon Coelho Lacerda,,,normal,RSSSF
+200607-0003,Air India,Kumar Samson Singh,71,,normal,RSSSF
+200607-0004,Churchill Brothers,Odafe Onkeya Okolie,29,,normal,RSSSF
+200607-0004,Churchill Brothers,Odafe Onkeya Okolie,61,,normal,RSSSF
+200607-0005,Mahindra United,Andrews Pomeyie Mensah,10,,normal,RSSSF
+200607-0005,Mahindra United,Yakubu Yusif,81,,normal,RSSSF
+200607-0005,Dempo,Jerry Zirsanga,4,,normal,RSSSF
+200607-0006,JCT,Sunil Chetri,7,,normal,RSSSF
+200607-0006,JCT,Sunil Chetri,36,,normal,RSSSF
+200607-0007,Hindustan Aeronautics,Sampath Kumar Kuttimani,49,,normal,RSSSF
+200607-0007,East Bengal,Ashim Biswas,5,,normal,RSSSF
+200607-0007,East Bengal,Bibiano Fernandes,20,,normal,RSSSF
+200607-0007,East Bengal,Izumi Arata,80,,normal,RSSSF
+200607-0008,Mahindra United,Andrews Mensah Pomeyie,38,,normal,RSSSF
+200607-0008,Churchill Brothers,Odafa Onyeka Okolie,79,,normal,RSSSF
+200607-0009,Dempo,Anthony Pereira,1,,normal,RSSSF
+200607-0009,Dempo,Anthony Pereira,41,,normal,RSSSF
+200607-0009,Dempo,Ranty Martins Soleye,11,,normal,RSSSF
+200607-0009,Dempo,Ranty Martins Soleye,67,,normal,RSSSF
+200607-0009,Dempo,Peter Carvalho,83,,normal,RSSSF
+200607-0010,Air India,T Narender Meetei,90,,normal,RSSSF
+200607-0010,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,68,,normal,RSSSF
+200607-0011,Mahindra United,Andrews Mensah Pomeyie,25,,normal,RSSSF
+200607-0011,Mahindra United,Yakubu Yusif,29,,normal,RSSSF
+200607-0011,Mahindra United,Yakubu Yusif,35,,normal,RSSSF
+200607-0011,Mahindra United,Abhishek Yadav,90,3,normal,RSSSF
+200607-0011,Mohun Bagan,Baichung Bhutia,17,,normal,RSSSF
+200607-0012,Air India,Bashiree Mohammed Abbas,33,,normal,RSSSF
+200607-0012,Air India,Noel Fernandes,40,,normal,RSSSF
+200607-0012,Air India,T Narender Meetei,70,,normal,RSSSF
+200607-0012,Hindustan Aeronautics,Xavier Vijayakumar,42,,normal,RSSSF
+200607-0015,Mohammedan de Calcutá,Habibur Rehman Mondal,52,,normal,RSSSF
+200607-0015,East Bengal,Ashim Biswas,33,,normal,RSSSF
+200607-0015,East Bengal,Boniface Ngairah Ambani,58,,normal,RSSSF
+200607-0016,Mohun Bagan,Fabio Cortez Vidal,55,,normal,RSSSF
+200607-0016,Mohun Bagan,Jose Ramirez Barreto,61,,normal,RSSSF
+200607-0016,Air India,Benoy Kuruvilla,83,,normal,RSSSF
+200607-0017,East Bengal,Boniface Ngairah Ambani,41,,normal,RSSSF
+200607-0017,East Bengal,Boniface Ngairah Ambani,65,,normal,RSSSF
+200607-0017,Churchill Brothers,Khemtang Paite,3,,normal,RSSSF
+200607-0017,Churchill Brothers,D Raju,83,,normal,RSSSF
+200607-0019,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,42,,normal,RSSSF
+200607-0022,Mohun Bagan,Baichung Bhutia,24,,normal,RSSSF
+200607-0022,Dempo,Ranty Martins Soleye,35,,normal,RSSSF
+200607-0022,Dempo,Climax Lawrence,60,,normal,RSSSF
+200607-0023,Hindustan Aeronautics,Xavier Vijayakumar,44,,normal,RSSSF
+200607-0023,Hindustan Aeronautics,M Satish Kumar,82,,normal,RSSSF
+200607-0023,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,69,,normal,RSSSF
+200607-0024,Air India,Kumar Samson Singh,11,,normal,RSSSF
+200607-0024,Air India,Kumar Samson Singh,69,,normal,RSSSF
+200607-0025,JCT,Baldeep Singh Sr,90,2,normal,RSSSF
+200607-0025,East Bengal,Edmilson Marques Pardal,14,,normal,RSSSF
+200607-0025,East Bengal,Edmilson Marques Pardal,31,,normal,RSSSF
+200607-0026,Hindustan Aeronautics,C Prakash,1,,normal,RSSSF
+200607-0026,Churchill Brothers,Robert Lalthalma,69,,normal,RSSSF
+200607-0027,Mahindra United,Naduparambil Pappachan Pradeep,61,,normal,RSSSF
+200607-0028,Sporting Clube de Goa,Wilton Gomes,17,,normal,RSSSF
+200607-0028,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,45,1,normal,RSSSF
+200607-0029,Mohun Bagan,Dipendu Biswas,89,,normal,RSSSF
+200607-0032,East Bengal,Soumik Dey,15,,normal,RSSSF
+200607-0033,Mahindra United,Yakubu Yusif,71,,normal,RSSSF
+200607-0035,Dempo,Clifford Miranda,62,,normal,RSSSF
+200607-0035,Dempo,Ranty Martins Soleye,82,,normal,RSSSF
+200607-0036,JCT,Chidi Edeh,18,,normal,RSSSF
+200607-0036,JCT,Chidi Edeh,90,,normal,RSSSF
+200607-0036,JCT,Sunil Chetri,20,,normal,RSSSF
+200607-0037,Churchill Brothers,Odafe Onyeka Okolie,61,,normal,RSSSF
+200607-0037,Churchill Brothers,Odafe Onyeka Okolie,66,,normal,RSSSF
+200607-0037,Churchill Brothers,George Ekeh,90,,normal,RSSSF
+200607-0037,Mohammedan de Calcutá,Subhashish Roy Chowdhury,19,,normal,RSSSF
+200607-0038,Dempo,Anthony Pereira,19,,normal,RSSSF
+200607-0038,Dempo,Ranty Martins Soleye,40,,normal,RSSSF
+200607-0038,Air India,Paresh Shivalkar,87,,normal,RSSSF
+200607-0040,Mahindra United,Abhishek Yadav,70,,normal,RSSSF
+200607-0040,Mahindra United,Andrews Pomeyie Mensah,89,,normal,RSSSF
+200607-0040,East Bengal,Edmilson Marques Pardal,31,,normal,RSSSF
+200607-0040,East Bengal,Edmilson Marques Pardal,58,,normal,RSSSF
+200607-0041,Hindustan Aeronautics,J Muralidharan,42,,normal,RSSSF
+200607-0041,Dempo,Ranty Martins Soleye,12,,normal,RSSSF
+200607-0041,Dempo,Clifford Miranda,18,,normal,RSSSF
+200607-0041,Dempo,Roberto Mendes Silva,47,,normal,RSSSF
+200607-0042,Mohammedan de Calcutá,Ndem A Guy Kiyeck Herve,57,,normal,RSSSF
+200607-0042,Mohammedan de Calcutá,Basudeb Mondal,69,,normal,RSSSF
+200607-0042,Mohammedan de Calcutá,Raman Vijayan,74,,normal,RSSSF
+200607-0042,Air India,Kumar Samson Singh,37,,normal,RSSSF
+200607-0042,Air India,Kumar Samson Singh,52,,normal,RSSSF
+200607-0042,Air India,Bashiree Mohammed Abbas,82,,normal,RSSSF
+200607-0043,Sporting Clube de Goa,Earnest Jeremiah,20,,normal,RSSSF
+200607-0043,Sporting Clube de Goa,Earnest Jeremiah,50,,normal,RSSSF
+200607-0044,Mohun Bagan,Pachau Lalam Puia,62,,normal,RSSSF
+200607-0044,Churchill Brothers,Vanlal Rova,43,,normal,RSSSF
+200607-0045,Mahindra United,Yakubu Yusif,7,,normal,RSSSF
+200607-0045,Mahindra United,Mbaka Bokembe Dady,22,,normal,RSSSF
+200607-0045,Mahindra United,Andrews Mensah Pomeyie,58,,normal,RSSSF
+200607-0045,JCT,Sunil Chetri,11,,normal,RSSSF
+200607-0045,JCT,Chidi Edeh,18,,normal,RSSSF
+200607-0046,East Bengal,Edmilson Marques Pardal,90,3,normal,RSSSF
+200607-0046,Air India,Kumar Samson Singh,73,,normal,RSSSF
+200607-0047,Mahindra United,M Mohammed Rafi,73,,normal,RSSSF
+200607-0048,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,41,,normal,RSSSF
+200607-0048,Churchill Brothers,Odafa Onyeka Okolie,,,normal,RSSSF
+200607-0049,JCT,Baldeep Singh Sr,9,,normal,RSSSF
+200607-0049,JCT,Sunil Chetri,43,,normal,RSSSF
+200607-0050,Mohun Bagan,Lal Kamal Bhowmick,15,,normal,RSSSF
+200607-0052,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,40,,normal,RSSSF
+200607-0052,Air India,Kumar Samson Singh,7,,normal,RSSSF
+200607-0053,Mohun Bagan,Lal Kamal Bhowmick,57,,normal,RSSSF
+200607-0053,JCT,Sunil Chetri,19,,normal,RSSSF
+200607-0053,JCT,Chidi Edeh,24,,normal,RSSSF
+200607-0053,JCT,Adebayo Tokunbo Adewusi,72,,normal,RSSSF
+200607-0054,Mohammedan de Calcutá,Eric Bolwe Mputu,6,,normal,RSSSF
+200607-0054,Mohammedan de Calcutá,Preston Papai Corporal,49,,normal,RSSSF
+200607-0054,Mohammedan de Calcutá,Preston Papai Corporal,79,,normal,RSSSF
+200607-0054,Dempo,Joaquim Abranches,64,,normal,RSSSF
+200607-0054,Dempo,Ranty Martins Soleye,90,4,normal,RSSSF
+200607-0055,East Bengal,Edmilson Marques Pardal,8,,normal,RSSSF
+200607-0055,East Bengal,Edmilson Marques Pardal,80,,normal,RSSSF
+200607-0055,East Bengal,Boniface Ngairah Ambani,19,,normal,RSSSF
+200607-0055,Hindustan Aeronautics,Sampath Kumar Kuttimani,27,,normal,RSSSF
+200607-0055,Hindustan Aeronautics,Xavier Vijayakumar,81,,normal,RSSSF
+200607-0056,Mohun Bagan,Baichung Bhutia,90,4,normal,RSSSF
+200607-0056,Mahindra United,Andrews Pomeyie Mensah,57,,normal,RSSSF
+200607-0057,Churchill Brothers,George Ekeh,78,,normal,RSSSF
+200607-0057,Churchill Brothers,Odafe Onkeya Okolie,81,,normal,RSSSF
+200607-0057,Churchill Brothers,Odafe Onkeya Okolie,87,,normal,RSSSF
+200607-0057,Churchill Brothers,Louis Joseph Daniel Martins,89,,normal,RSSSF
+200607-0057,JCT,Sunil Chetri,43,,normal,RSSSF
+200607-0057,JCT,Chidi Edeh,68,,normal,RSSSF
+200607-0057,JCT,Chidi Edeh,82,,normal,RSSSF
+200607-0058,East Bengal,Edmilson Marques Pardal,4,,normal,RSSSF
+200607-0058,East Bengal,Edmilson Marques Pardal,82,,normal,RSSSF
+200607-0058,Mohammedan de Calcutá,Jatin Singh Bisht,8,,normal,RSSSF
+200607-0059,Air India,Hamza Zaheer Abbas,61,,normal,RSSSF
+200607-0060,Dempo,Anthony Pereira,12,,normal,RSSSF
+200607-0060,Dempo,Samir Naik,24,,normal,RSSSF
+200607-0061,Churchill Brothers,Vanlal Rova,26,,normal,RSSSF
+200607-0061,Churchill Brothers,Odafe Onkeya Okolie,54,,normal,RSSSF
+200607-0061,Churchill Brothers,Odafe Onkeya Okolie,86,,normal,RSSSF
+200607-0061,East Bengal,Edmilson Marques Pardal,40,,normal,RSSSF
+200607-0061,East Bengal,Alvito D'Cunha,85,,normal,RSSSF
+200607-0062,Hindustan Aeronautics,S Sunil Kumar,5,,normal,RSSSF
+200607-0062,Hindustan Aeronautics,J Muralidharan,54,,normal,RSSSF
+200607-0062,Mohammedan de Calcutá,Eric Bolwe Mputu,82,,normal,RSSSF
+200607-0062,Mohammedan de Calcutá,Eric Bolwe Mputu,87,,normal,RSSSF
+200607-0063,Dempo,Anthony Pereira,60,,normal,RSSSF
+200607-0063,Dempo,Roberto Mendes Silva,84,,normal,RSSSF
+200607-0063,JCT,Sunil Chetri,30,,normal,RSSSF
+200607-0063,JCT,Sunil Chetri,56,,normal,RSSSF
+200607-0063,JCT,Sukhjinder Singh,78,,normal,RSSSF
+200607-0064,Sporting Clube de Goa,Macpherlin Dudu Omagbemi,68,,normal,RSSSF
+200607-0064,Mahindra United,Andrews Pomeyie Mensah,17,,normal,RSSSF
+200607-0064,Mahindra United,Andrews Pomeyie Mensah,86,,normal,RSSSF
+200607-0064,Mahindra United,Steven Dias,36,,normal,RSSSF
+200607-0065,Mohun Bagan,Jose Ramirez Barreto,45,2,normal,RSSSF
+200607-0065,Mohun Bagan,Douglas da Silva,71,,normal,RSSSF
+200607-0065,East Bengal,Edmilson Marques Pardal,30,,normal,RSSSF
+200607-0066,Mohammedan de Calcutá,Raman Vijayan,85,,normal,RSSSF
+200607-0066,Sporting Clube de Goa,Macpherlin Dudu Omagbemi,50,,normal,RSSSF
+200607-0066,Sporting Clube de Goa,Macpherlin Dudu Omagbemi,71,,normal,RSSSF
+200607-0066,Sporting Clube de Goa,Joseph Pereira,75,,normal,RSSSF
+200607-0067,JCT,Chidi Edeh,16,,normal,RSSSF
+200607-0067,JCT,Chidi Edeh,63,,normal,RSSSF
+200607-0067,JCT,Sunil Chetri,72,,normal,RSSSF
+200607-0068,Hindustan Aeronautics,M Satish Kumar,90,2,normal,RSSSF
+200607-0069,Dempo,Ranty Martins Soleye,49,,normal,RSSSF
+200607-0069,Dempo,Ranty Martins Soleye,61,,normal,RSSSF
+200607-0069,Dempo,Roberto Mendes Silva,65,,normal,RSSSF
+200607-0069,Churchill Brothers,Odafe Onkeya Okolie,24,,normal,RSSSF
+200607-0070,Mohun Bagan,Baichung Bhutia,66,,normal,RSSSF
+200607-0071,JCT,Sakatar Singh,90,,normal,RSSSF
+200607-0071,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,82,,normal,RSSSF
+200607-0072,Dempo,Roberto Mendes Silva,2,,normal,RSSSF
+200607-0072,Dempo,Roberto Mendes Silva,73,,normal,RSSSF
+200607-0072,Dempo,Ranty Martins Soleye,19,,normal,RSSSF
+200607-0072,Dempo,Ranty Martins Soleye,86,,normal,RSSSF
+200607-0072,Dempo,John Charles Dias,84,,normal,RSSSF
+200607-0072,East Bengal,Edmilson Marques Pardal,32,,normal,RSSSF
+200607-0072,East Bengal,Edmilson Marques Pardal,46,,normal,RSSSF
+200607-0072,East Bengal,Ashim Biswas,44,,normal,RSSSF
+200607-0073,Churchill Brothers,D Raju,61,,normal,RSSSF
+200607-0074,Air India,Kumar Samson Sing,20,,normal,RSSSF
+200607-0074,Air India,Kumar Samson Sing,45,2,normal,RSSSF
+200607-0074,Mohammedan de Calcutá,Eric Bolwe Mputu,37,,normal,RSSSF
+200607-0074,Mohammedan de Calcutá,Eric Bolwe Mputu,81,,normal,RSSSF
+200607-0075,Sporting Clube de Goa,Earnest Jeremiah,6,,normal,RSSSF
+200607-0075,East Bengal,Ashim Biswas,80,,normal,RSSSF
+200607-0076,Dempo,Ranty Martins Soleye,11,,penalti,RSSSF
+200607-0076,Dempo,Roberto Mendes Silva,72,,normal,RSSSF
+200607-0076,Hindustan Aeronautics,Sampath Kumar Kuttimani,44,,normal,RSSSF
+200607-0078,Churchill Brothers,Nicholas Muyoti,58,,normal,RSSSF
+200607-0078,Churchill Brothers,Odafe Onkeya Okolie,66,,normal,RSSSF
+200607-0078,Mohun Bagan,Jose Ramirez Barreto,72,,normal,RSSSF
+200607-0078,Mohun Bagan,Jose Ramirez Barreto,85,,normal,RSSSF
+200607-0079,JCT,Chidi Edeh,71,,normal,RSSSF
+200607-0080,Mohammedan de Calcutá,K Muhammed Nisam,69,,normal,RSSSF
+200607-0080,Churchill Brothers,Odafe Onyeka Okolie,31,,normal,RSSSF
+200607-0080,Churchill Brothers,Odafe Onyeka Okolie,46,,normal,RSSSF
+200607-0080,Churchill Brothers,Odafe Onyeka Okolie,63,,normal,RSSSF
+200607-0080,Churchill Brothers,Odafe Onyeka Okolie,76,,normal,RSSSF
+200607-0082,JCT,Sunil Chetri,1,,normal,RSSSF
+200607-0082,JCT,Chidi Edeh,23,,normal,RSSSF
+200607-0082,JCT,Parveen Kumar,61,,normal,RSSSF
+200607-0083,Air India,Bashiree Mohammed Abbas,33,,normal,RSSSF
+200607-0083,Air India,Suley Musah,86,,normal,RSSSF
+200607-0083,Dempo,Anthony Pereira,13,,normal,RSSSF
+200607-0083,Dempo,Ranty Martins Soleye,63,,normal,RSSSF
+200607-0084,Mohun Bagan,Jose Ramirez Barreto,80,,normal,RSSSF
+200607-0084,Sporting Clube de Goa,Denzil Franco,35,,normal,RSSSF
+200607-0084,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,89,,normal,RSSSF
+200607-0085,East Bengal,Boniface Ngairah Ambani,45,,normal,RSSSF
+200607-0085,East Bengal,Boniface Ngairah Ambani,52,,normal,RSSSF
+200607-0085,Mahindra United,Andrews Pomeyie Mensah,28,,normal,RSSSF
+200607-0086,Sporting Clube de Goa,Earnest Jeremiah,45,2,normal,RSSSF
+200607-0086,Sporting Clube de Goa,Earnest Jeremiah,90,5,normal,RSSSF
+200607-0086,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,70,,normal,RSSSF
+200607-0086,Sporting Clube de Goa,Mauricio Freeman Peixoto,76,,normal,RSSSF
+200607-0087,Dempo,Ranty Martins Soleye,63,,normal,RSSSF
+200607-0088,Mahindra United,M Mohammed Rafi,3,,normal,RSSSF
+200607-0088,Mahindra United,M Mohammed Rafi,46,,normal,RSSSF
+200607-0088,Mahindra United,M Mohammed Rafi,50,,normal,RSSSF
+200607-0088,Mahindra United,Samson Fernandes,43,,normal,RSSSF
+200607-0088,Mahindra United,Rauf Sher Khan,47,,normal,RSSSF
+200607-0088,Mahindra United,Andrews Pomeyie Mensah,61,,normal,RSSSF
+200607-0088,Mahindra United,Andrews Pomeyie Mensah,64,,normal,RSSSF
+200607-0088,Mahindra United,Steven Dias,79,,normal,RSSSF
+200607-0088,Mahindra United,Bhola Prasad,84,,normal,RSSSF
+200708-0001,Dempo,Chidi Edeh,4,,normal,RSSSF
+200708-0001,Dempo,Chidi Edeh,25,,normal,RSSSF
+200708-0001,Dempo,Ranty Martins Soleye,68,,normal,RSSSF
+200708-0002,Churchill Brothers,Odafe Onyeka Okolie,,,normal,RSSSF
+200708-0002,Churchill Brothers,Mboyo Iyomi,,,normal,RSSSF
+200708-0002,Churchill Brothers,Reisangmi Vashum,,,normal,RSSSF
+200708-0003,Mahindra United,Yakubu Yusif,,,normal,RSSSF
+200708-0003,Air India,Bashiree Mohammed Abbas,,,normal,RSSSF
+200708-0004,East Bengal,Edmilson Marques Pardal,73,,normal,RSSSF
+200708-0004,East Bengal,Alvito D'Cunha,79,,normal,RSSSF
+200708-0005,Mohun Bagan,Shanmugam Venkatesh,90,3,normal,RSSSF
+200708-0005,JCT,Eduardo da Silva Escobar,13,,normal,RSSSF
+200708-0005,JCT,Eduardo da Silva Escobar,77,,normal,RSSSF
+200708-0006,Dempo,Roberto Mendes Silva,80,,normal,RSSSF
+200708-0007,Mohun Bagan,Ishfaq Ahmed,68,,normal,RSSSF
+200708-0007,Viva Kerala,Badmus Baba Thunde,16,,normal,RSSSF
+200708-0007,Viva Kerala,Wisdom Abbey,25,,normal,RSSSF
+200708-0007,Viva Kerala,Wisdom Abbey,88,,normal,RSSSF
+200708-0008,Salgaocar,Milagres Gonsalves,79,,normal,RSSSF
+200708-0008,Air India,Santosh Koli,86,,normal,RSSSF
+200708-0009,Mahindra United,Yakubu Yusif,67,,normal,RSSSF
+200708-0009,Churchill Brothers,Mboyo Iyomi,12,,normal,RSSSF
+200708-0009,Churchill Brothers,Mboyo Iyomi,89,,normal,RSSSF
+200708-0009,Churchill Brothers,Khemtang Paite,20,,normal,RSSSF
+200708-0009,Churchill Brothers,Odafe Onyeka Okolie,37,,normal,RSSSF
+200708-0009,Churchill Brothers,Reisangmi Vashum,45,2,normal,RSSSF
+200708-0010,East Bengal,Edmilson Marques Pardal,50,,penalti,RSSSF
+200708-0010,JCT,Eduardo da Silva Escobar,43,,normal,RSSSF
+200708-0010,JCT,Eduardo da Silva Escobar,67,,normal,RSSSF
+200708-0010,JCT,Eduardo da Silva Escobar,83,,normal,RSSSF
+200708-0011,Mohun Bagan,Jose Ramirez Barreto,47,,normal,RSSSF
+200708-0011,Sporting Clube de Goa,Elijah Obagbemiro,56,,normal,RSSSF
+200708-0012,Air India,Bashiree Mohammed Abbas,20,,normal,RSSSF
+200708-0012,Viva Kerala,Othallo Tabia,17,,normal,RSSSF
+200708-0013,East Bengal,Edmilson Marques Pardal,20,,normal,RSSSF
+200708-0013,East Bengal,Edmilson Marques Pardal,66,,penalti,RSSSF
+200708-0013,East Bengal,Ashim Biswas,53,,normal,RSSSF
+200708-0013,Salgaocar,TV Biju Kumar,49,,normal,RSSSF
+200708-0013,Salgaocar,Shylo Malswam Tulunga,75,,normal,RSSSF
+200708-0014,Dempo,Roberto Mendes Silva,45,3,normal,RSSSF
+200708-0014,Dempo,Ranty Martins Soleye,65,,normal,RSSSF
+200708-0016,JCT,Marcos Pereira,51,,normal,RSSSF
+200708-0016,JCT,Abdul Latif Seriki,57,,normal,RSSSF
+200708-0016,JCT,Sunil Chetri,69,,normal,RSSSF
+200708-0017,Mohun Bagan,Baichung Bhutia,21,,normal,RSSSF
+200708-0017,Mohun Bagan,Baichung Bhutia,84,,normal,RSSSF
+200708-0019,Dempo,Valeriano Rebello,26,,normal,RSSSF
+200708-0019,Dempo,Roberto Mendes Silva,86,,normal,RSSSF
+200708-0019,East Bengal,McDonald Mukansi,25,,normal,RSSSF
+200708-0019,East Bengal,Edmilson Marques Pardal,59,,normal,RSSSF
+200708-0020,Salgaocar,Milagres Gonsalves,48,,normal,RSSSF
+200708-0020,Sporting Clube de Goa,Elijah Obagbemiro,61,,normal,RSSSF
+200708-0021,Dempo,Nicolau Borges,14,,normal,RSSSF
+200708-0021,Dempo,Nicolau Borges,73,,normal,RSSSF
+200708-0023,Churchill Brothers,Odafe Onyeka Okolie,32,,normal,RSSSF
+200708-0023,Churchill Brothers,Odafe Onyeka Okolie,41,,normal,RSSSF
+200708-0023,Churchill Brothers,Odafe Onyeka Okolie,44,,penalti,RSSSF
+200708-0023,East Bengal,Edmilson Marques Pardal,26,,normal,RSSSF
+200708-0023,East Bengal,Mehtab Hussain,85,,normal,RSSSF
+200708-0024,Mahindra United,Pierre Djidjia Douhou,1,,normal,RSSSF
+200708-0024,Mahindra United,Steven Dias,50,,normal,RSSSF
+200708-0024,Mahindra United,Tarif Ahmed,90,1,normal,RSSSF
+200708-0025,Viva Kerala,Wisdom Abbey,40,,normal,RSSSF
+200708-0025,Viva Kerala,Badmus Baba Thunde,54,,normal,RSSSF
+200708-0025,Viva Kerala,Shahbas Shaleel,73,,normal,RSSSF
+200708-0025,Salgaocar,Boniface Ngairah Ambani,48,,normal,RSSSF
+200708-0026,Churchill Brothers,Odafe Onyeka Okolie,67,,normal,RSSSF
+200708-0026,Churchill Brothers,Mboyo Iyomi,71,,normal,RSSSF
+200708-0026,Mohun Bagan,Dharamjit Singh,47,,normal,RSSSF
+200708-0026,Mohun Bagan,Baichung Bhutia,70,,normal,RSSSF
+200708-0028,Air India,Paresh Shivalkar,62,,normal,RSSSF
+200708-0031,Air India,Njoh Jean,44,,normal,RSSSF
+200708-0031,Dempo,Chidi Edeh,35,,normal,RSSSF
+200708-0031,Dempo,Chidi Edeh,62,,normal,RSSSF
+200708-0031,Dempo,Ranty Martins Soleye,69,,normal,RSSSF
+200708-0031,Dempo,Ranty Martins Soleye,78,,normal,RSSSF
+200708-0032,Salgaocar,Boniface Ngairah Ambani,13,,normal,RSSSF
+200708-0032,Salgaocar,Felix Chimaokwu,22,,normal,RSSSF
+200708-0032,Salgaocar,Felix Chimaokwu,53,,normal,RSSSF
+200708-0032,Salgaocar,Felix Chimaokwu,63,,penalti,RSSSF
+200708-0032,Mohun Bagan,Baichung Bhutia,3,,normal,RSSSF
+200708-0032,Mohun Bagan,Jose Ramirez Barreto,32,,normal,RSSSF
+200708-0032,Mohun Bagan,Jose Ramirez Barreto,35,,normal,RSSSF
+200708-0032,Mohun Bagan,Jonathan Bobo,45,,normal,RSSSF
+200708-0032,Mohun Bagan,James Lukram Singh,69,,normal,RSSSF
+200708-0033,Mahindra United,Debabrata Roy,31,,contra,RSSSF
+200708-0033,Mahindra United,Mohammed Rafi,72,,normal,RSSSF
+200708-0033,East Bengal,Edmilson Marques Pardal,50,,normal,RSSSF
+200708-0034,Churchill Brothers,Mboyo Iyomi,10,,normal,RSSSF
+200708-0034,Churchill Brothers,Mboyo Iyomi,75,,normal,RSSSF
+200708-0034,Churchill Brothers,Robert Lalthalma,62,,normal,RSSSF
+200708-0034,Churchill Brothers,Odafe Onyeka Okolie,66,,normal,RSSSF
+200708-0034,Churchill Brothers,Odafe Onyeka Okolie,90,4,normal,RSSSF
+200708-0035,JCT,Eduardo da Silva Escobar,3,,normal,RSSSF
+200708-0035,JCT,Eduardo da Silva Escobar,46,,normal,RSSSF
+200708-0035,JCT,Baljit Singh Sahni,8,,normal,RSSSF
+200708-0035,JCT,Baldeep Singh Sr,19,,normal,RSSSF
+200708-0035,Sporting Clube de Goa,Denzil Franco,22,,normal,RSSSF
+200708-0035,Sporting Clube de Goa,Lawrence Adjei,68,,normal,RSSSF
+200708-0036,Dempo,Nicolau Borges,,,normal,RSSSF
+200708-0036,Mahindra United,Krishnan Nair Ajayan,,,normal,RSSSF
+200708-0037,Sporting Clube de Goa,Elijah Obagbemiro,40,,normal,RSSSF
+200708-0038,JCT,Sunil Chetri,25,,normal,RSSSF
+200708-0038,JCT,Baljit Singh Sahni,69,,normal,RSSSF
+200708-0039,Mohun Bagan,Baichung Bhutia,61,,normal,RSSSF
+200708-0040,Salgaocar,Felix Chimaokwu,40,,normal,RSSSF
+200708-0040,Churchill Brothers,Odafe Onyeka Okolie,42,,normal,RSSSF
+200708-0040,Churchill Brothers,Odafe Onyeka Okolie,80,,normal,RSSSF
+200708-0040,Churchill Brothers,Odafe Onyeka Okolie,85,,normal,RSSSF
+200708-0040,Churchill Brothers,Odafe Onyeka Okolie,86,,normal,RSSSF
+200708-0040,Churchill Brothers,Rowilson Rodrigues,79,,normal,RSSSF
+200708-0041,Salgaocar,Felix Chimaokwu,39,,normal,RSSSF
+200708-0041,Salgaocar,Joe Rodrigues,60,,normal,RSSSF
+200708-0041,Salgaocar,Nicholas L Rodrigues,68,,normal,RSSSF
+200708-0041,JCT,Eduardo da Silva Escobar,11,,penalti,RSSSF
+200708-0041,JCT,Marcos Pereira,46,,normal,RSSSF
+200708-0041,JCT,Anwar Ali,64,,normal,RSSSF
+200708-0042,Dempo,Valeriano Rebello,33,,normal,RSSSF
+200708-0042,Dempo,Ranty Martins Soleye,61,,normal,RSSSF
+200708-0042,Dempo,Clifton Gonsalves,63,,normal,RSSSF
+200708-0042,Dempo,Roberto Mendes Silva,71,,normal,RSSSF
+200708-0043,Sporting Clube de Goa,Lawrence Adjei,52,,normal,RSSSF
+200708-0044,Mohun Bagan,Jose Ramirez Barreto,66,,normal,RSSSF
+200708-0047,Sporting Clube de Goa,Elijah Obagbemiro Junior,85,,normal,RSSSF
+200708-0048,Dempo,Chidi Edeh,44,,normal,RSSSF
+200708-0048,Dempo,Ranty Martins Soleye,68,,normal,RSSSF
+200708-0048,Dempo,Anthony Pereira,69,,normal,RSSSF
+200708-0048,Dempo,Joaquim Abranches,90,,normal,RSSSF
+200708-0048,Churchill Brothers,Mboyo Iyomi,85,,normal,RSSSF
+200708-0049,Mahindra United,Andrews Pomeyie Mensah,10,,normal,RSSSF
+200708-0049,Mahindra United,Andrews Pomeyie Mensah,65,,normal,RSSSF
+200708-0049,Mahindra United,Pierre Djidjia Douhou,87,,normal,RSSSF
+200708-0049,JCT,Eduardo da Silva Escobar,7,,normal,RSSSF
+200708-0050,Viva Kerala,Wisdom Abbey,52,,normal,RSSSF
+200708-0050,Viva Kerala,Wisdom Abbey,83,,normal,RSSSF
+200708-0050,Viva Kerala,Khelemba Singh,62,,normal,RSSSF
+200708-0050,Air India,Bashiree Mohammed Abbas,53,,normal,RSSSF
+200708-0050,Air India,Suley Musah,64,,normal,RSSSF
+200708-0051,Dempo,Ranty Martins Soleye,16,,normal,RSSSF
+200708-0051,Dempo,Ranty Martins Soleye,42,,normal,RSSSF
+200708-0051,Dempo,Ranty Martins Soleye,90,,normal,RSSSF
+200708-0051,Dempo,Chidi Edeh,23,,normal,RSSSF
+200708-0051,Sporting Clube de Goa,Freddy Mascarenhas,64,,normal,RSSSF
+200708-0052,Mohun Bagan,Baichung Bhutia,36,,normal,RSSSF
+200708-0052,Mohun Bagan,Ishfaq Ahmed,88,,normal,RSSSF
+200708-0053,JCT,Baljit Singh Sahni,5,,normal,RSSSF
+200708-0053,JCT,Baldeep Singh Sr,8,,normal,RSSSF
+200708-0053,JCT,Eduardo de Silva Escobar,38,,normal,RSSSF
+200708-0054,Air India,Paresh Shivalkar,29,,normal,RSSSF
+200708-0054,Air India,Kumar Samson Singh,44,,normal,RSSSF
+200708-0054,Salgaocar,Felix Chimaokwu,23,,normal,RSSSF
+200708-0055,Churchill Brothers,Odafe Onyeka Okolie,1,,normal,RSSSF
+200708-0055,Churchill Brothers,Odafe Onyeka Okolie,62,,normal,RSSSF
+200708-0055,Churchill Brothers,Odafe Onyeka Okolie,65,,normal,RSSSF
+200708-0055,Churchill Brothers,Odafe Onyeka Okolie,88,,normal,RSSSF
+200708-0055,Mahindra United,Andrews Pomeyie Mensah,52,,normal,RSSSF
+200708-0055,Mahindra United,Steven Dias,64,,normal,RSSSF
+200708-0056,Churchill Brothers,Mboyo Iyomi,75,,normal,RSSSF
+200708-0056,Churchill Brothers,Odafe Onyeka Okolie,90,7,normal,RSSSF
+200708-0056,Salgaocar,Rocus Lamare,42,,normal,RSSSF
+200708-0057,Mahindra United,Sukhwinder Singh,18,,normal,RSSSF
+200708-0057,Mahindra United,Andrews Pomeyie Mensah,31,,normal,RSSSF
+200708-0057,Mahindra United,Pierre Djidjia Douhou,55,,normal,RSSSF
+200708-0057,Dempo,Ranty Martins Soleye,89,,normal,RSSSF
+200708-0058,JCT,Eduardo da Silva Escobar,58,,normal,RSSSF
+200708-0058,JCT,Sunil Chetri,62,,normal,RSSSF
+200708-0059,Air India,Bashiree Mohammed Abbas,90,,normal,RSSSF
+200708-0060,Mohun Bagan,Baichung Bhutia,29,,normal,RSSSF
+200708-0060,Mohun Bagan,Baichung Bhutia,62,,normal,RSSSF
+200708-0061,Mahindra United,Andrews Pomeyie Mensah,47,,normal,RSSSF
+200708-0061,Mahindra United,M Mohammed Rafi,72,,normal,RSSSF
+200708-0062,Sporting Clube de Goa,Denzil Franco,64,,penalti,RSSSF
+200708-0062,Salgaocar,Felix Chimaokwu,26,,normal,RSSSF
+200708-0063,Churchill Brothers,Mboyo Iyomi,10,,normal,RSSSF
+200708-0064,East Bengal,Mahesh Gawli,69,,contra,RSSSF
+200708-0066,Sporting Clube de Goa,Harmanjot Khabra,20,,normal,RSSSF
+200708-0066,Sporting Clube de Goa,Elijah Obagmeriro,33,,normal,RSSSF
+200708-0066,Sporting Clube de Goa,Elijah Obagmeriro,61,,normal,RSSSF
+200708-0067,Mahindra United,M Mohammed Rafi,45,1,penalti,RSSSF
+200708-0067,Mahindra United,Khangemban Thoi Singh,63,,normal,RSSSF
+200708-0067,Salgaocar,Shylo Malswam Tulunga,25,,normal,RSSSF
+200708-0067,Salgaocar,Shylo Malswam Tulunga,64,,normal,RSSSF
+200708-0069,Mohun Bagan,Baichung Bhutia,4,,normal,RSSSF
+200708-0069,Mohun Bagan,Habibur Rehman Mondal,31,,normal,RSSSF
+200708-0069,Churchill Brothers,Mboyo Iyomi,38,,normal,RSSSF
+200708-0070,Dempo,Climax Lawrence,43,,normal,RSSSF
+200708-0070,Dempo,Climax Lawrence,90,,normal,RSSSF
+200708-0070,JCT,Sunil Chetri,18,,normal,RSSSF
+200708-0071,East Bengal,Syed Rahim Nabi,5,,normal,RSSSF
+200708-0073,Mohun Bagan,Jose Ramirez Barreto,34,,normal,RSSSF
+200708-0074,Viva Kerala,Shahbas Shaleel,21,,normal,RSSSF
+200708-0074,Churchill Brothers,Odafe Onyeka Okolie,11,,normal,RSSSF
+200708-0074,Churchill Brothers,Odafe Onyeka Okolie,29,,normal,RSSSF
+200708-0074,Churchill Brothers,Mboyo Iyomi,87,,normal,RSSSF
+200708-0076,Salgaocar,Bevan D'Mello,66,,normal,RSSSF
+200708-0077,Mahindra United,Yakubu Yusif,32,,normal,RSSSF
+200708-0077,Mahindra United,Yakubu Yusif,51,,normal,RSSSF
+200708-0077,Mahindra United,Andrews Pomeyie Mensah,75,,normal,RSSSF
+200708-0079,JCT,Eduardo da Silva Escobar,52,,normal,RSSSF
+200708-0079,JCT,Daljit Singh,65,,normal,RSSSF
+200708-0080,Churchill Brothers,Mboyo Iyomi,77,,normal,RSSSF
+200708-0081,JCT,Sunil Chetri,75,,normal,RSSSF
+200708-0081,Mohun Bagan,Habibur Rehman Mondal,26,,normal,RSSSF
+200708-0082,Mahindra United,Yakubu Yusif,85,,normal,RSSSF
+200708-0083,Sporting Clube de Goa,Freddy Mascarenhas,73,,normal,RSSSF
+200708-0083,Churchill Brothers,Odafe Onyeka Okolie,11,,normal,RSSSF
+200708-0084,Viva Kerala,Ebin Rose,45,1,normal,RSSSF
+200708-0084,East Bengal,Syed Rahim Nabi,20,,normal,RSSSF
+200708-0084,East Bengal,Alvito D'Cunha,57,,normal,RSSSF
+200708-0084,East Bengal,Edmilson Marques Pardal,90,,normal,RSSSF
+200708-0085,Salgaocar,Joe Rodrigues,29,,normal,RSSSF
+200708-0085,Dempo,Ranty Martins Soleye,37,,normal,RSSSF
+200708-0086,Viva Kerala,Shahbas Shaleel,35,,normal,RSSSF
+200708-0086,Dempo,Chidi Edeh,27,,normal,RSSSF
+200708-0086,Dempo,Chidi Edeh,45,,normal,RSSSF
+200708-0086,Dempo,Ranty Martins Soleye,31,,penalti,RSSSF
+200708-0086,Dempo,Roberto Mendes Silva,80,,normal,RSSSF
+200708-0087,East Bengal,Syed Rahim Nabi,56,,normal,RSSSF
+200708-0087,Sporting Clube de Goa,Joseph Pereira,21,,normal,RSSSF
+200708-0088,JCT,Sunil Chetri,30,,normal,RSSSF
+200708-0088,JCT,Sunil Chetri,43,,normal,RSSSF
+200708-0088,JCT,Eduardo da Silva Escobar,36,,normal,RSSSF
+200708-0088,JCT,Eduardo da Silva Escobar,47,,normal,RSSSF
+200708-0090,Churchill Brothers,Odafe Onyeka Okolie,30,,normal,RSSSF
+200708-0090,Churchill Brothers,Odafe Onyeka Okolie,59,,normal,RSSSF
+200708-0090,Churchill Brothers,D Raju,51,,normal,RSSSF
+200809-0001,Mahindra United,Mohammad Rafi,39,,normal,RSSSF
+200809-0001,Mahindra United,Chidi Edeh,78,,normal,RSSSF
+200809-0001,Mahindra United,Djidjia Douhou Pierre,83,,normal,RSSSF
+200809-0001,Dempo,Roberto Mendes Silva,49,,normal,RSSSF
+200809-0002,Mumbai FC,Riston Rodrigues,35,,normal,RSSSF
+200809-0002,Mumbai FC,Kalia Kulothungan,44,,normal,RSSSF
+200809-0002,Mumbai FC,Abhishek Yadav,74,,normal,RSSSF
+200809-0003,East Bengal,Irungbam Surkumar Singh,10,,normal,RSSSF
+200809-0003,East Bengal,Yakubu Yusif,19,,normal,RSSSF
+200809-0003,East Bengal,Sunil Chetri,28,,normal,RSSSF
+200809-0003,United SC,Shankar Oraon,79,,normal,RSSSF
+200809-0004,Sporting Clube de Goa,Elijah Obagbemiro Junior,90,1,normal,RSSSF
+200809-0005,Mohun Bagan,Pachau Lalam Puia,77,,normal,RSSSF
+200809-0005,Mumbai FC,Abel Hammond,9,,normal,RSSSF
+200809-0005,Mumbai FC,Kalia Kulothungan,24,,normal,RSSSF
+200809-0006,Churchill Brothers,Odafe Onyeka Okolie,61,,normal,RSSSF
+200809-0006,Churchill Brothers,Odafe Onyeka Okolie,88,,normal,RSSSF
+200809-0006,Mahindra United,Sushil Kumar Singh,83,,normal,RSSSF
+200809-0007,Dempo,Nicolau Borges,77,,normal,RSSSF
+200809-0007,JCT,Eduardo da Silva Escobar,17,,normal,RSSSF
+200809-0007,JCT,Balwant Singh,64,,normal,RSSSF
+200809-0008,Mohammedan de Calcutá,Theodore Sunday Wrobeh,59,,normal,RSSSF
+200809-0008,Air India,Surojit Roy,23,,normal,RSSSF
+200809-0009,Mumbai FC,Ahmed Felix Aboagye,23,,normal,RSSSF
+200809-0011,Mohun Bagan,Branco Vincent Cardozo,71,,normal,RSSSF
+200809-0011,Air India,Soccor Velho,45,1,normal,RSSSF
+200809-0012,Sporting Clube de Goa,Elijah Obagbemiro Junior,63,,normal,RSSSF
+200809-0012,Sporting Clube de Goa,Elijah Obagbemiro Junior,77,,normal,RSSSF
+200809-0012,Sporting Clube de Goa,Micky Fernandes,76,,normal,RSSSF
+200809-0013,Mahindra United,Sushil Kumar Singh,12,,normal,RSSSF
+200809-0013,United SC,Subair Muritala Ali,46,,normal,RSSSF
+200809-0013,United SC,Gouranga Datta,52,,normal,RSSSF
+200809-0013,United SC,Hardip Singh Saini,87,,normal,RSSSF
+200809-0014,JCT,Baljit Singh Sahni,45,1,normal,RSSSF
+200809-0014,JCT,Eduardo da Silva Escobar,68,,normal,RSSSF
+200809-0015,Mumbai FC,Kalia Kulothungan,23,,normal,RSSSF
+200809-0016,Sporting Clube de Goa,Wilton Gomes,26,,normal,RSSSF
+200809-0016,Sporting Clube de Goa,Nathaniel Amos,47,,normal,RSSSF
+200809-0018,Air India,Surojit Roy,48,,normal,RSSSF
+200809-0018,Air India,Michael Segum Tayo,79,,normal,RSSSF
+200809-0019,Dempo,Roberto Mendes Silva,24,,normal,RSSSF
+200809-0019,Dempo,Ranty Martins Soleye,30,,normal,RSSSF
+200809-0019,Vasco Sports Club,Ravshan Teshabaev,32,,normal,RSSSF
+200809-0020,Mahindra United,Sukhwinder Singh,53,,normal,RSSSF
+200809-0021,Air India,Surojit Roy,71,,normal,RSSSF
+200809-0022,East Bengal,Yakubu Yusif,7,,normal,RSSSF
+200809-0022,East Bengal,Yakubu Yusif,90,,normal,RSSSF
+200809-0023,Mohammedan de Calcutá,Gautam Thakur,3,,normal,RSSSF
+200809-0023,Mohun Bagan,Jose Ramirez Barreto,24,,normal,RSSSF
+200809-0026,Mohammedan de Calcutá,Mike Okoro,74,,normal,RSSSF
+200809-0027,Sporting Clube de Goa,Elijah Obagbemiro Junior,18,,normal,RSSSF
+200809-0028,Mohun Bagan,Baichung Bhutia,2,,normal,RSSSF
+200809-0028,East Bengal,Syed Rahim Nabi,39,,normal,RSSSF
+200809-0029,Vasco Sports Club,Agnelo Colaco,70,,normal,RSSSF
+200809-0029,Churchill Brothers,Odafe Onyeka Okolie,39,,normal,RSSSF
+200809-0029,Churchill Brothers,Odafe Onyeka Okolie,44,,normal,RSSSF
+200809-0029,Churchill Brothers,Odafe Onyeka Okolie,62,,normal,RSSSF
+200809-0029,Churchill Brothers,Felix Chimaokwu,41,,normal,RSSSF
+200809-0030,Dempo,Ranty Martins Soleye,38,,normal,RSSSF
+200809-0030,Dempo,Ranty Martins Soleye,78,,penalti,RSSSF
+200809-0030,Dempo,Climax Lawrence,55,,normal,RSSSF
+200809-0030,Air India,Ravinder Singh,60,,normal,RSSSF
+200809-0031,Mohun Bagan,Jose Ramirez Barreto,52,,penalti,RSSSF
+200809-0032,Sporting Clube de Goa,Joseph Pereira,74,,normal,RSSSF
+200809-0033,Air India,Soccor Velho,20,,normal,RSSSF
+200809-0033,Air India,Singam Subash Singh,33,,normal,RSSSF
+200809-0034,Mahindra United,Chidi Edeh,41,,normal,RSSSF
+200809-0034,Mahindra United,Sushil Kumar Singh,49,,normal,RSSSF
+200809-0035,Churchill Brothers,Odafe Onyeka Okolie,28,,normal,RSSSF
+200809-0035,JCT,Amandeep Singh,48,,normal,RSSSF
+200809-0037,Churchill Brothers,Felix Chimaokwu,14,,normal,RSSSF
+200809-0037,Churchill Brothers,Felix Chimaokwu,20,,normal,RSSSF
+200809-0037,Churchill Brothers,Odafe Onyeka Okolie,32,,normal,RSSSF
+200809-0037,Dempo,Mboyo Iyomi,38,,normal,RSSSF
+200809-0037,Dempo,Mboyo Iyomi,45,,normal,RSSSF
+200809-0037,Dempo,Mboyo Iyomi,75,,normal,RSSSF
+200809-0038,East Bengal,Sunil Chetri,61,,normal,RSSSF
+200809-0038,Mahindra United,Paresh Shivalkar,58,,normal,RSSSF
+200809-0039,Mumbai FC,Kalia Kulothungan,25,,normal,RSSSF
+200809-0039,Vasco Sports Club,Abhishek Yadav,70,,normal,RSSSF
+200809-0040,Sporting Clube de Goa,Elijah Obagbemiro Junior,82,,normal,RSSSF
+200809-0041,United SC,Gouranga Datta,62,,normal,RSSSF
+200809-0042,Mohun Bagan,Pachau Lalam Puia,14,,normal,RSSSF
+200809-0043,Air India,Samson Singh,85,,normal,RSSSF
+200809-0045,Mohammedan de Calcutá,Vimal Pariyar,86,,normal,RSSSF
+200809-0046,Mahindra United,Sushil Kumar Singh,53,,normal,RSSSF
+200809-0046,Air India,Singam Subash Singh,68,,normal,RSSSF
+200809-0047,East Bengal,Sunil Chetri,14,,normal,RSSSF
+200809-0047,East Bengal,Syed Rahim Nabi,27,,normal,RSSSF
+200809-0047,East Bengal,Syed Rahim Nabi,32,,normal,RSSSF
+200809-0047,Sporting Clube de Goa,Harmanjot Singh Khabra,54,,normal,RSSSF
+200809-0048,Churchill Brothers,Odafe Onyeka Okolie,21,,normal,RSSSF
+200809-0048,Churchill Brothers,Reisangmi Vashum,70,,normal,RSSSF
+200809-0048,Mumbai FC,Abhishek Yadav,10,,normal,RSSSF
+200809-0048,Mumbai FC,Kalia Kulothungan,75,,normal,RSSSF
+200809-0049,Mohun Bagan,Ishfaq Ahmed,15,,normal,RSSSF
+200809-0049,Mohun Bagan,Jose Ramirez Barreto,30,,penalti,RSSSF
+200809-0050,Dempo,Ranty Martins Soleye,4,,normal,RSSSF
+200809-0050,Dempo,Ranty Martins Soleye,70,,normal,RSSSF
+200809-0050,Dempo,Joaquim Abranches,45,1,normal,RSSSF
+200809-0050,Dempo,Roberto Mendes Silva,58,,normal,RSSSF
+200809-0051,Churchill Brothers,Felix Chimaokwu,38,,normal,RSSSF
+200809-0051,Air India,Michael Segum Tayo,90,3,normal,RSSSF
+200809-0053,Dempo,Anthony Pereira,9,,normal,RSSSF
+200809-0053,Dempo,Ranty Martins Soleye,40,,normal,RSSSF
+200809-0054,Vasco Sports Club,Lalnun Puia,30,,normal,RSSSF
+200809-0054,Mohun Bagan,Rakesh Masih,33,,normal,RSSSF
+200809-0054,Mohun Bagan,Lal Kamal Bhowmick,53,,normal,RSSSF
+200809-0055,United SC,Shankar Oraon,12,,normal,RSSSF
+200809-0055,Mumbai FC,Riston Rodrigues,60,,normal,RSSSF
+200809-0056,JCT,Eduardo da Silva Escobar,68,,penalti,RSSSF
+200809-0057,Churchill Brothers,Odafe Onyeka Okolie,70,,normal,RSSSF
+200809-0058,Sporting Clube de Goa,Joseph Pereira,24,,normal,RSSSF
+200809-0058,Sporting Clube de Goa,Nathaniel Amos,43,,normal,RSSSF
+200809-0058,Air India,Singam Subash Singh,2,,normal,RSSSF
+200809-0059,Mohun Bagan,Baichung Bhutia,46,,normal,RSSSF
+200809-0060,United SC,Fulganco Cardozo,45,2,contra,RSSSF
+200809-0060,United SC,Snehasish Chakraborty,54,,normal,RSSSF
+200809-0060,United SC,Subair Muritala Ali,89,,normal,RSSSF
+200809-0060,Vasco Sports Club,Sherzod Nazarov,90,1,normal,RSSSF
+200809-0061,Dempo,Climax Lawrence,79,,normal,RSSSF
+200809-0062,Mumbai FC,Abel Hammond,58,,normal,RSSSF
+200809-0062,Mumbai FC,Ahmed Felix Aboagye,64,,normal,RSSSF
+200809-0062,Mumbai FC,Abhishek Yadav,88,,normal,RSSSF
+200809-0062,JCT,Balwant Singh,38,,normal,RSSSF
+200809-0062,JCT,Eduardo da Silva Escobar,50,,normal,RSSSF
+200809-0063,Mohun Bagan,Jose Ramirez Barreto,16,,normal,RSSSF
+200809-0063,Mohun Bagan,Baichung Bhutia,30,,normal,RSSSF
+200809-0064,Vasco Sports Club,Ravshan Teshabaev,65,,normal,RSSSF
+200809-0065,Sporting Clube de Goa,Elijah Obagbemiro Junior,28,,normal,RSSSF
+200809-0065,Sporting Clube de Goa,Elijah Obagbemiro Junior,48,,normal,RSSSF
+200809-0065,JCT,Jagpreet Singh,58,,normal,RSSSF
+200809-0066,East Bengal,Chitrasen Chandam Singh,2,,contra,RSSSF
+200809-0066,Churchill Brothers,Ogba Kalu Nnanna,32,,normal,RSSSF
+200809-0066,Churchill Brothers,Mehraj din Wadoo,61,,contra,RSSSF
+200809-0067,Mohun Bagan,Baichung Bhutia,73,,normal,RSSSF
+200809-0067,Mohun Bagan,Jose Ramirez Barreto,80,,normal,RSSSF
+200809-0067,Mohun Bagan,Pachau Lalam Puia,90,,normal,RSSSF
+200809-0068,JCT,Baljit Singh Sahni,2,,normal,RSSSF
+200809-0068,JCT,Baljit Singh Sahni,19,,normal,RSSSF
+200809-0068,Dempo,Anthony Pereira,86,,normal,RSSSF
+200809-0070,Mahindra United,Djidjia Douhou Pierre,89,,normal,RSSSF
+200809-0070,Churchill Brothers,Felix Chimaokwu,39,,normal,RSSSF
+200809-0070,Churchill Brothers,Odafe Onyeka Okolie,63,,normal,RSSSF
+200809-0070,Churchill Brothers,Odafe Onyeka Okolie,82,,normal,RSSSF
+200809-0071,Vasco Sports Club,Nestor,70,,normal,RSSSF
+200809-0072,Air India,Singam Subash Singh,19,,normal,RSSSF
+200809-0072,Mohammedan de Calcutá,Eugene Gray,61,,normal,RSSSF
+200809-0073,Mumbai FC,Abhishek Yadav,47,,normal,RSSSF
+200809-0073,Mumbai FC,Abel Hammond,88,,normal,RSSSF
+200809-0073,East Bengal,Yakubu Yusif,13,,normal,RSSSF
+200809-0074,JCT,Baljit Singh Sahni,62,,normal,RSSSF
+200809-0074,Vasco Sports Club,Agnelo Colaco,23,,normal,RSSSF
+200809-0075,Sporting Clube de Goa,Joseph Pereira,16,,normal,RSSSF
+200809-0076,Air India,Singbam Subash Singh,19,,normal,RSSSF
+200809-0076,Mohun Bagan,Jose Ramirez Barreto,45,,normal,RSSSF
+200809-0076,Mohun Bagan,Jose Ramirez Barreto,69,,normal,RSSSF
+200809-0077,Mahindra United,Steven Dias,51,,normal,RSSSF
+200809-0077,Mahindra United,Chidi Edeh,72,,normal,RSSSF
+200809-0078,Dempo,Anthony Pereira,45,,normal,RSSSF
+200809-0078,Churchill Brothers,Felix Chimaokwu,75,,normal,RSSSF
+200809-0080,Mohun Bagan,Baichung Bhutia,76,,normal,RSSSF
+200809-0081,Mohammedan de Calcutá,A Jothi Kumar,73,,normal,RSSSF
+200809-0081,Mohammedan de Calcutá,Mike Okoro,79,,normal,RSSSF
+200809-0082,Churchill Brothers,Ogba Kalu Nnanna,5,,normal,RSSSF
+200809-0082,Churchill Brothers,Felix Chimaokwu,44,,normal,RSSSF
+200809-0082,Churchill Brothers,Felix Chimaokwu,75,,normal,RSSSF
+200809-0083,East Bengal,Yakubu Yusif,49,,normal,RSSSF
+200809-0083,East Bengal,Sunil Chetri,56,,normal,RSSSF
+200809-0083,East Bengal,Sanju Pradhan,81,,normal,RSSSF
+200809-0083,Air India,Singam Subash Singh,88,,normal,RSSSF
+200809-0084,Vasco Sports Club,Sherzod Nazarov,3,,normal,RSSSF
+200809-0084,Vasco Sports Club,Yorkin Nazarov,78,,normal,RSSSF
+200809-0084,Dempo,Clifford Miranda,27,,normal,RSSSF
+200809-0084,Dempo,Climax Lawrence,87,,normal,RSSSF
+200809-0085,Dempo,Ranty Martins Soleye,14,,normal,RSSSF
+200809-0085,Dempo,Clifford Miranda,28,,normal,RSSSF
+200809-0085,Dempo,Clifton Gonsalves,83,,normal,RSSSF
+200809-0087,United SC,Ayeni Bidemi Daniel,24,,normal,RSSSF
+200809-0088,Vasco Sports Club,Sherzod Nazarov,52,,normal,RSSSF
+200809-0088,East Bengal,Sunil Chetri,28,,normal,RSSSF
+200809-0088,East Bengal,Sunil Chetri,90,,normal,RSSSF
+200809-0088,East Bengal,Yakubu Yusif,46,,normal,RSSSF
+200809-0088,East Bengal,Yakubu Yusif,56,,normal,RSSSF
+200809-0089,Mohun Bagan,James Lukram Singh,14,,normal,RSSSF
+200809-0090,Sporting Clube de Goa,Chinta Chandrashekar Rao,7,,normal,RSSSF
+200809-0092,Churchill Brothers,Odafe Onyeka Okolie,42,,normal,RSSSF
+200809-0092,Churchill Brothers,Odafe Onyeka Okolie,50,,normal,RSSSF
+200809-0092,Churchill Brothers,Odafe Onyeka Okolie,57,,normal,RSSSF
+200809-0092,Churchill Brothers,Odafe Onyeka Okolie,82,,normal,RSSSF
+200809-0092,Churchill Brothers,Odafe Onyeka Okolie,89,,normal,RSSSF
+200809-0092,Churchill Brothers,Odafe Onyeka Okolie,90,,normal,RSSSF
+200809-0092,Churchill Brothers,Felix Chimaokwu,44,,normal,RSSSF
+200809-0092,Churchill Brothers,Felix Chimaokwu,72,,normal,RSSSF
+200809-0092,Churchill Brothers,Reisangmi Vashum,77,,normal,RSSSF
+200809-0092,Vasco Sports Club,Lester Mark Fernandez,68,,normal,RSSSF
+200809-0093,United SC,Ayeni Bidemi Daniel,38,,normal,RSSSF
+200809-0095,Mumbai FC,Alex Mario Ambrose,81,,penalti,RSSSF
+200809-0095,Sporting Clube de Goa,Joseph Pereira,8,,normal,RSSSF
+200809-0095,Sporting Clube de Goa,Wilton Gomes,76,,normal,RSSSF
+200809-0096,East Bengal,Syed Rahim Nabi,22,,normal,RSSSF
+200809-0096,East Bengal,Syed Rahim Nabi,40,,normal,RSSSF
+200809-0096,East Bengal,Sunil Chetri,47,,normal,RSSSF
+200809-0097,JCT,Jagpreet Singh,15,,normal,RSSSF
+200809-0097,Churchill Brothers,Odafe Onyeka Okolie,50,,normal,RSSSF
+200809-0097,Churchill Brothers,Ogba Kalu Nnanna,85,,normal,RSSSF
+200809-0098,Sporting Clube de Goa,Nathaniel Amos,15,,normal,RSSSF
+200809-0098,Sporting Clube de Goa,Wilton Gomes,88,,normal,RSSSF
+200809-0098,United SC,Denson Debdas,49,,normal,RSSSF
+200809-0098,United SC,Subair Muritala Ali,85,,normal,RSSSF
+200809-0099,Mumbai FC,Kalia Kulothungan,38,,normal,RSSSF
+200809-0099,Air India,Emanuel Ovieghara,63,,normal,RSSSF
+200809-0100,East Bengal,Nirmal Chetri,49,,normal,RSSSF
+200809-0100,East Bengal,Sunil Chetri,54,,normal,RSSSF
+200809-0100,Mohammedan de Calcutá,Mike Okoro,4,,normal,RSSSF
+200809-0100,Mohammedan de Calcutá,Eugene Gray,30,,normal,RSSSF
+200809-0101,Mahindra United,Sushil Kumar Singh,31,,normal,RSSSF
+200809-0101,Mahindra United,M Mohammed Rafi,35,,normal,RSSSF
+200809-0101,Mahindra United,M Mohammed Rafi,76,,normal,RSSSF
+200809-0101,Mahindra United,Chidi Edeh,36,,normal,RSSSF
+200809-0102,Churchill Brothers,Odafe Onyeka Okolie,45,2,normal,RSSSF
+200809-0102,Churchill Brothers,Ogba Kalu Nnanna,57,,normal,RSSSF
+200809-0102,Churchill Brothers,Ogba Kalu Nnanna,77,,normal,RSSSF
+200809-0102,Mohun Bagan,Jose Ramirez Barreto,28,,normal,RSSSF
+200809-0103,Sporting Clube de Goa,Nathaniel Amos,42,,normal,RSSSF
+200809-0103,Sporting Clube de Goa,Joseph Pereira,65,,normal,RSSSF
+200809-0103,Dempo,Peter Carvalho,17,,normal,RSSSF
+200809-0104,Mahindra United,Chidi Edeh,54,,penalti,RSSSF
+200809-0104,Mahindra United,Chidi Edeh,70,,penalti,RSSSF
+200809-0104,East Bengal,Sunil Chetri,50,,normal,RSSSF
+200809-0105,Mohammedan de Calcutá,Suraj Mondal,58,,normal,RSSSF
+200809-0105,Mohammedan de Calcutá,Mike Okoro,79,,normal,RSSSF
+200809-0105,United SC,Subair Muritala Ali,18,,normal,RSSSF
+200809-0105,United SC,Shankar Oraon,73,,normal,RSSSF
+200809-0106,JCT,Eduardo da Silva Escobar,90,,normal,RSSSF
+200809-0106,Air India,Gouranga Biswas,26,,normal,RSSSF
+200809-0107,Vasco Sports Club,Sherzod Nazarov,6,,penalti,RSSSF
+200809-0107,Mumbai FC,Abhishek Yadav,10,,normal,RSSSF
+200809-0107,Mumbai FC,Kalia Kulothungan,89,,normal,RSSSF
+200809-0108,Mohammedan de Calcutá,Suraj Mondal,18,,normal,RSSSF
+200809-0109,Air India,Kailash Patil,90,4,normal,RSSSF
+200809-0109,Mahindra United,Chidi Edeh,24,,normal,RSSSF
+200809-0109,Mahindra United,Chidi Edeh,30,,normal,RSSSF
+200809-0109,Mahindra United,Sushil Kumar Singh,56,,normal,RSSSF
+200809-0110,Sporting Clube de Goa,Joseph Pereira,64,,normal,RSSSF
+200809-0110,East Bengal,Ismael Addo,42,,normal,RSSSF
+200809-0111,Mumbai FC,Anees Kutty,15,,normal,RSSSF
+200809-0111,Mumbai FC,Robert Lalthalma,84,,contra,RSSSF
+200809-0111,Churchill Brothers,Robert Lalthalma,27,,normal,RSSSF
+200809-0111,Churchill Brothers,Robert Lalthalma,56,,normal,RSSSF
+200809-0111,Churchill Brothers,Odafe Onyeka Okolie,85,,normal,RSSSF
+200809-0112,JCT,Paul Macjames Nwachukwu,11,,normal,RSSSF
+200809-0112,JCT,Jagpreet Singh,81,,normal,RSSSF
+200809-0113,Air India,Singam Subash Singh,67,,normal,RSSSF
+200809-0114,Churchill Brothers,Odafe Onyeka Okolie,33,,normal,RSSSF
+200809-0114,Churchill Brothers,Odafe Onyeka Okolie,74,,normal,RSSSF
+200809-0114,Churchill Brothers,Ogba Kalu Nnanna,47,,normal,RSSSF
+200809-0114,East Bengal,Yakubu Yusif,90,,normal,RSSSF
+200809-0115,Mohammedan de Calcutá,Satyajit Bose,14,,normal,RSSSF
+200809-0115,Mohammedan de Calcutá,Eugene Gray,72,,penalti,RSSSF
+200809-0116,Dempo,Roberto Mendes Silva,45,,normal,RSSSF
+200809-0116,Dempo,Ranty Martins Soleye,46,,normal,RSSSF
+200809-0116,Dempo,Ranty Martins Soleye,88,,normal,RSSSF
+200809-0116,Mahindra United,Izumi Arata,1,,normal,RSSSF
+200809-0116,Mahindra United,Sushil Kumar Singh,65,,normal,RSSSF
+200809-0117,United SC,Snehasish Chakraborty,77,,normal,RSSSF
+200809-0117,Mohun Bagan,Arnab Mondal,45,,contra,RSSSF
+200809-0117,Mohun Bagan,Baichung Bhutia,79,,normal,RSSSF
+200809-0118,JCT,Rahul Kumar,78,,contra,RSSSF
+200809-0118,Mohun Bagan,Nanjangud Shivananju Manju,10,,normal,RSSSF
+200809-0120,Air India,Emmanuel Ovieghara,89,,normal,RSSSF
+200809-0120,Churchill Brothers,Felix Chimaokwu,45,2,normal,RSSSF
+200809-0121,Sporting Clube de Goa,Elijah Obagbemiro Junior,28,,penalti,RSSSF
+200809-0121,Sporting Clube de Goa,Elijah Obagbemiro Junior,77,,normal,RSSSF
+200809-0121,Mahindra United,Chidi Edeh,35,,penalti,RSSSF
+200809-0121,Mahindra United,Djidjia Douhou Pierre,53,,normal,RSSSF
+200809-0123,Dempo,Ranty Martins Soleye,8,,normal,RSSSF
+200809-0123,Dempo,Ranty Martins Soleye,22,,normal,RSSSF
+200809-0123,Dempo,Roberto Mendes Silva,34,,normal,RSSSF
+200809-0123,Dempo,Joaquim Abranches,88,,normal,RSSSF
+200809-0123,Mohammedan de Calcutá,Mike Okoro,68,,penalti,RSSSF
+200809-0124,Mohun Bagan,Ishfaq Ahmed,42,,normal,RSSSF
+200809-0124,Mohun Bagan,Jose Ramirez Barreto,62,,normal,RSSSF
+200809-0124,Mohun Bagan,Nanjangud Shivananju Manju,81,,normal,RSSSF
+200809-0125,East Bengal,Yakubu Yusif,35,,normal,RSSSF
+200809-0125,East Bengal,Yakubu Yusif,69,,normal,RSSSF
+200809-0125,JCT,Eduardo da Silva Escobar,76,,normal,RSSSF
+200809-0126,Mohun Bagan,Jose Ramirez Barreto,28,,normal,RSSSF
+200809-0126,Mohun Bagan,Nanjangud Shivananju Manju,90,4,normal,RSSSF
+200809-0126,Dempo,Ranty Martins Soleye,55,,normal,RSSSF
