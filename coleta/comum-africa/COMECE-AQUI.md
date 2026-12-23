@@ -100,7 +100,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 23 | 23 | 89 | Uganda (UGA) | `uga-1` | pronto |
 | 24 | 23 | 98 | Moçambique (MOZ) | `moz-1` | pronto |
 | 25 | 23 | 113 | Togo (TOG) | `tog-1` | pronto |
-| 26 | 26 | 114 | Níger (NIG) | `nig-1` |  |
+| 26 | 26 | 114 | Níger (NIG) | `nig-1` | pronto |
 | 27 | 26 | 166 | Essuatíni (SWZ) | `swz-1` |  |
 | 28 | — | 59 | Burkina Faso (BFA) | `bfa-1` |  |
 | 29 | — | 71 | Cabo Verde (CPV) | `cpv-1` |  |
@@ -156,7 +156,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `ken-1` Queniano | 65 (1961–2025/26) | 8.789 | 131 | "Coleta Quênia (ken-1)..." (22/12; teste OK) | sim (22/12) |
 | `uga-1` Ugandense | 59 (1968/69–2025/26) | 5.990 | 137 | "Coleta Uganda (uga-1)..." (22/12; teste OK) | sim (22/12) |
 | `moz-1` Moçambicano | 49 (1976–2026) | 5.164 | 89 | "Coleta Moçambique (moz-1)..." (22/12; teste OK) | sim (22/12) |
-| `tog-1` Togolês | 56 (1961–2025/26) | 3.593 | 41 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `tog-1` Togolês | 56 (1961–2025/26) | 3.593 | 41 | "Coleta Togo (tog-1)..." (23/12; teste OK) | sim (23/12) |
+| `nig-1` Nigerino | 56 (1966–2025/26) | 3.808 | 46 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -222,8 +223,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13l. `tog-1` (Togo): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 56 edições de 1961 a
     2025/26: 55 campeões e 2000 sem campeão (a Super-Division não foi jogada). Ficam fora a era colonial, 1963 e os anos
     sem competição (1977, 1991, 1998, 2008, 2010 e 2015). O Lomé 1 é um clube próprio; AS Douane = AS OTR; jogos só de
-    2001 em diante. Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit
-    e push com o ok do Guilherme.
+    2001 em diante. Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no
+    GitHub (e213ead4).
+13m. `nig-1` (Níger): escopo aprovado pelo Guilherme em 23/12 (1966 a 2025/26, 56 edições: 55 campeões e 2019/20 sem
+    campeão; a era colonial, 1972, 1979, 1995, 2002 e 2026/27 fora; de 1966 a 1987 e em 1990 só o campeão). Pacote
+    pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do
+    Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -481,6 +486,56 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Níger (`nig-1`):**
+- **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12):** o campeonato nacional desde a independência
+  (Championnat National, Ligue 1, Superligue), como a lista da RSSSF (`tablesn/nigerchamp.html`, "Championships (55;
+  since independence)"): 56 edições, 55 com campeão e 2019/20 sem campeão.
+  - Temporadas como a lista: ano civil de 1966 a 1996, 1997/98, ano civil de 1999 a 2004, 2004/05 a 2006/07 em duas
+    metades, ano civil em 2008, 2009 e 2010, duas metades de 2010/11 em diante.
+  - Fora: as copas, a 2ª divisão, as ligas regionais e a repescagem com a 2ª divisão.
+- **Decisões do Guilherme (23/12, opção A em todas):**
+  - a era colonial (1952/53 a 1955/56) fica de fora; 1972, 1979, 1995 e 2002 (sem campeonato) e 2026/27 (em andamento)
+    também;
+  - 2019/20 (abandonada e anulada pela Covid-19) entra sem campeão, com os jogos e a tabela da interrupção;
+  - Secteur 6 e Secteur 7 são o Olympic FC e o Sahel SC, e o AS-FNIS é o AS GNN; o nome da época vai no `nomes_fonte`
+    (`importar.EPOCAS`);
+  - o rótulo de 1988 é "1988";
+  - os anos com dados parciais entram com o que a página tem.
+- **Anos sem jogos ou com poucos jogos:**
+  - de 1966 a 1987, em 1990 e em 2000, só o campeão;
+  - 1989, 1991, 1992, 1994, 1997/98 e 1999: a classificação incompleta da página (`Edicao.parcial`);
+  - 1993: só a tabela do playoff; 1996: só a final; 1988: só a 11ª rodada (`SO_CAMPEAO`).
+- **Ajudas novas em `edicoes.py`:**
+  - `Edicao.parcial` aceita uma lista de trechos: o primeiro dá o topo e os outros o resto (2001, 2009, 2010, 2012/13);
+  - `Edicao.confere`: em edição com jogos incompletos, as tabelas das fases completas são conferidas (1ª fase de 2009,
+    fases finais de 2005/06 e 2010);
+  - `Edicao.sistema_fase`: 3-1-0 na fase final de 2003 (3-2-1 na 1ª fase).
+- **Casos especiais:**
+  - 2003: `CORRIGE` em Sahel x Entente e em Olympic x AS CBK;
+  - 2004: Olympic, JS Ténéré e Entente desclassificados (`ANULA_CLUBE`); `ORDEM_FINAL` pela final e pelo 3º lugar;
+  - 2004/05: a fase final não está na página (`PRIMEIRA_FASE`, `SEM_VICE`);
+  - 2006/07: o Espoir é o vice pela nota da página (`VICE_PAGINA`);
+  - 2010/11: faltam as rodadas 21 a 26, e o "annulment revoked" vale;
+  - 2012/13: sem vice (`SEM_VICE`);
+  - 2015/16: um jogo repetido na página sai (`CORRIGE`);
+  - tabelas do meio da temporada ficam em `TABELAS_FORA`;
+  - os rebaixados da repescagem vão em `SITUACAO_FIXA` (2008, 2009, 2010);
+  - `NUM_CLUBES` e `OBS_LINHA` ficam no importar.
+- **Identidade:** pela lista de títulos (Secteur 6 e 7, AS-FNIS) e pelas siglas (ver `clubes_nig.py`). Nomes com a
+  cidade: AS Douanes de Niamey (por causa da mtn-1 e da gab-1) e AS Police de Niamey (da mli-1 e da ben-1).
+- **ogol** ("Campeonato do Níger", `ogol.com.br/competicao/campeonato-do-niger/3285`; menu da edição 2015/16; o rótulo é
+  o ano do fim):
+  - tem os jogos de 2016/17 a 2022/23, menos 2019/20: 1.150, todos casados;
+  - o `outras_fontes.casar` ganhou um 3º passo: mesmo par, mesmo mando e mesmo placar, em qualquer data, porque o ogol
+    erra o ano em 2016/17 e em 2022/23;
+  - as páginas são pedidas pelo endereço com o nome da edição (`baixar_ogol.SLUGS`): o "/edicao/-/<id>" devolvia outras
+    competições.
+- **Wikipédia:**
+  - 2ª fonte do campeão: a lista "Previous champions" do artigo en "Super Ligue (Niger)" e o "Palmarès" do fr; batem nos
+    55 anos;
+  - 3ª fonte das tabelas: os artigos de temporada en de 2015/16 a 2018/19;
+  - artilheiros com duas fontes: nenhum.
 
 **Togo (`tog-1`):**
 - **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde a independência (Championnat National de 1ère Division), como a lista da RSSSF (`tablest/togochamp.html`, "Championships (55; since independence (April 1960))"). São 56 edições de 1961 a 2025/26: 55 com campeão e 2000 sem campeão ("not finished": a Super-Division não foi jogada).
@@ -973,6 +1028,36 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Níger):**
+- **Lista e páginas:**
+  - A lista (`tablesn/nigerchamp.html`) só tem o campeão.
+  - Não há página de 1966 a 1987, de 1990, de 1995 nem de 1997 (niger80 e niger81 são só da copa).
+  - De 1988 a 2000 as páginas só trazem uma tabela (muitas vezes só com jogos e pontos), a ordem dos primeiros ou a
+    final.
+  - A niger88 tem o título "Niger 1987/88" (a lista diz 1988), e um placar "2-ß" que não se lê.
+- **Onde a 1ª divisão começa e acaba:**
+  - Começa no título: "Championnat national de première division", "Ligue 1 Orange", "Ligue 1" ou "Superligue".
+  - De 2013/14 em diante o topo repete os títulos num índice: vale o último dos 40 primeiros.
+  - Acaba na Coupe Nationale, na Super Coupe, nas copas da liga de Niamey de 2001, na 2ª divisão ("Deuxième Division",
+    "Ligue Nationale"), nas ligas regionais e na repescagem ("Promotion/Relegation Playoff").
+- **Grupos e fases (2001 a 2010):**
+  - os grupos vêm como "Poule A" ou "Groupe B (Niamey-Diffa)" e viram "Group A" e "Group B";
+  - a fase final muda de nome a cada ano: "Super League", "Super Division", "Super Ligue", "Super Huit" ou "Carré d'As";
+  - os grupos da fase final de 2004 ficam na fase final.
+- **Vitória dada fora de campo:**
+  - "A awd B [awarded to A]", "[X dns]" e "[forfait X]" vêm sem placar, e a tabela conta a vitória sem gols: viram "w-l"
+    ou "l-w";
+  - o "originally 1-1" não entra nos gols;
+  - "[awarded as win to X; goal records unchanged]" (2010/11 em diante) dá os pontos ao clube e mantém os gols do campo;
+  - "Malbaza n/p Racing [awarded 0-3]" vira "awd".
+- **Notas que enganavam o leitor:**
+  - "[annulment revoked]" (2010/11) não é anulação: o leitor anulava o jogo;
+  - "[tba]" no lugar da data era lido como o autor dos gols;
+  - o apóstrofo ("Akokana FC d'Arlit") fazia o jogo sumir;
+  - a cidade entre colchetes ("[Niamey]", "[Agadez]") partia as tabelas.
+- **Tabelas do meio da temporada:** só com o título "Table:" (2006/07, 2009, 2010, 2010/11, 2012/13); ficam em
+  `TABELAS_FORA`.
 
 **RSSSF (Togo):**
 - **Lista e páginas:**

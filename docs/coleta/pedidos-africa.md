@@ -1749,3 +1749,84 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Togo (TOG).
+
+## Recado de fim de coleta — nig-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `nig-1` (Campeonato Nigerino), 56 edições de 1966 a 2025/26: 55 com campeão e 2019/20 sem
+   campeão (abandonada e anulada pela Covid-19).
+   - 3.808 jogos, todos da RSSSF: 82 decididos fora de campo, 18 W.O. sem placar, 16 só com o vencedor, 30 anulados
+     (2004), 4 empates sem placar e 1 abandonado.
+   - 8.152 gols, nenhum com autor; 0 cartões; 46 clubes, todos novos.
+   - Nenhum artilheiro: nenhum ano tem duas fontes (COD1-009).
+   - Fontes:
+     - RSSSF: a lista de campeões, sem vice, e as páginas de 1988 a 2025/26. Até 2000 elas só têm tabelas, pontos ou a
+       ordem dos primeiros; de 2001 em diante têm os jogos.
+     - ogol (Campeonato do Níger): os 1.150 jogos de 2016/17 a 2022/23 (menos 2019/20), todos casados, para conferir.
+     - Wikipédia: a lista de campeões do artigo en e o palmarès do fr (2ª fonte do campeão) e os artigos de temporada en
+       de 2015/16 a 2018/19 (3ª fonte das tabelas).
+2. **Commit:** o deste recado (`Coleta Níger (nig-1): 56 edições, 3.808 jogos`).
+3. **Teste de carga:** `nig-1: 56 edições, 3808 jogos, 46 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `nig-1`. **País novo: NIG (Níger, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas:**
+     - ano civil de 1966 a 1996, 1997/98 e ano civil de 1999 a 2004;
+     - 2004/05, 2005/06 e 2006/07 em duas metades;
+     - ano civil em 2008, 2009 e 2010, e duas metades de 2010/11 em diante;
+     - **"2004" e "2004/05", "2010" e "2010/11" são edições diferentes**;
+     - não há edição de 1972, 1979, 1995 nem 2002;
+   - **pontos:**
+     - 3-2-1 (vitória, empate, derrota) em 1991, 1992, 2001 e na 1ª fase de 2003, e 3-1-0 na fase final de 2003;
+     - 2 por vitória até 1990 e no playoff de 1993 (só 1988 e 1989 têm tabela que confirma);
+     - 3-1-0 no resto (de 1994 a 2000 a página não diz o sistema);
+   - **28 edições sem jogos:** 22 só com o campeão, 5 com a classificação incompleta da página e 1993 com a tabela do
+     playoff. **10 com "jogos incompletos"**. 2004/05 tem só os grupos da 1ª fase e o campeão (a fase final não está na
+     página): fica sem vice;
+   - de 2001 a 2010, a edição tem **1ª fase em grupos e fase final** (Super League, Super Division, Super Ligue, Super
+     Huit, Carré d'As). 2004 tem semifinais, 3º lugar e final;
+   - **2019/20:** sem campeão, com 138 jogos e a tabela da interrupção (20 rodadas), sem rebaixados;
+   - **nome da época** no `nomes_fonte` (`epoca:`): Secteur 6 (Olympic FC, 1966 a 1970), Secteur 7 (Sahel SC, 1973) e
+     AS-FNIS (AS GNN, 2001 a 2010).
+5. **Decisões tomadas:**
+   - O escopo e as decisões do Guilherme (23/12, opção A em todas):
+     - fora a era colonial;
+     - 2019/20 sem campeão;
+     - Secteur 6 e Secteur 7 = Olympic FC e Sahel SC;
+     - AS-FNIS = AS GNN;
+     - o rótulo de 1988 é "1988";
+     - os anos parciais com o que a página tem.
+   - Pela mesma regra, ficam fora as repescagens com a 2ª divisão (2005/06 e de 2011/12 em diante).
+   - Identidade pelas siglas e pela lista de títulos:
+     - AS FAN = ASFAN;
+     - US Gendarmerie Nationale = USGN;
+     - ASN Nigelec = AS NIGELEC;
+     - Alkali Nassara = Nassara AC;
+     - Tagour Provincial Club = Tagour PC;
+     - Soniantcha FC = AS Sonintcha;
+     - Niima FC = Niima du Manga;
+     - separados o Ader FC (Tahoua) e a JS Ader.
+   - Nomes com a cidade, porque o nome já existe em outros países: AS Douanes de Niamey e AS Police de Niamey.
+   - 2003: Sahel x Entente foi dado ao Entente, e Olympic x AS CBK (2-0) valeu.
+   - 2004: Olympic, JS Ténéré e Entente foram desclassificados, com os jogos anulados.
+   - 2006/07: o Espoir é o vice pela nota da página.
+   - 2015/16: um jogo repetido na página sai.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - 1960 a 1965 (nada conhecido); 1966 a 1987 e 1990 (só o campeão); a maior parte de 1988 a 2000;
+   - a 1ª fase de 2005/06 e a fase final de 2004/05;
+   - rodadas inteiras de 2001, 2006/07, 2009 (5 rodadas da fase final), 2010, 2010/11 (rodadas 21 a 26) e 2012/13;
+   - os autores dos gols, os cartões e os artilheiros (cada ano tem uma fonte só);
+   - fonte que resolveria: o arquivo da FENIFOOT ou o jornal Le Sahel (Niamey).
+7. **Onde a revisão deve olhar primeiro:**
+   - 2006/07: o Espoir 2º pela nota da página, fora do topo da tabela da 28ª rodada;
+   - 2010 e 2012/13: classificações montadas com tabelas de antes do fim;
+   - 2004: a ordem do 5º lugar em diante (`ORDEM_FINAL`);
+   - 1991: as três pontuações que a própria página põe em dúvida;
+   - 2004/05: a linha do Dan Gourmou consertada (5 vitórias viraram 6);
+   - 2003: os jogos dados fora de campo entram sem os gols do campo;
+   - os sistemas de pontos antes de 2001;
+   - o "AS Douanes (Tillabéry)" de 2004 e 2004/05, tratado como o de Niamey.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Níger (NIG).

@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -455,6 +455,28 @@ PENDENCIAS: dict[str, list[str]] = {
         " = \"Kakadl FC (Doufelgou)\" e \"Kakadi\" no ogol. Nome com a cidade: Etoile Filante de Lomé (há o de Koutiala "
         "no mli-1). O ogol dá datas erradas: um ano depois em 15 jogos de 2017/18 e semanas antes em 39 de 2023/24. "
         "Ele também dá 0-0 em 13 jogos de 2024/25 que a RSSSF tem com outro placar.",
+    ],
+    "nig-1": [
+        "1966 a 1987 e 1990 só com o campeão (não há página da RSSSF); de 1988 a 2000 só a tabela (1991; 1993, só o "
+        "playoff), os pontos (1989, 1992, 1999), a ordem dos primeiros (1994, 1997/98) ou a final (1996); jogos "
+        "incompletos em 2001, 2005/06 (só a fase final), 2006/07, 2009, 2010, 2010/11 e 2012/13; 2004/05 sem a fase "
+        "final. Fonte que resolveria: o arquivo da FENIFOOT ou o jornal Le Sahel (Niamey).",
+        "Decisões do Guilherme (23/12, opção A em todas): a era colonial (1952/53 a 1955/56) fora; 1972, 1979, 1995, "
+        "2002 e 2026/27 fora; 2019/20 (abandonada e anulada) sem campeão, com os jogos e a tabela da interrupção; "
+        "Secteur 6 e Secteur 7 = Olympic FC e Sahel SC, e AS-FNIS = AS GNN (nome da época no nomes_fonte); o rótulo "
+        "de 1988 é \"1988\". Fora também as repescagens com a 2ª divisão.",
+        "2006/07 com o Espoir vice pela nota da página (fora do topo da tabela da 28ª rodada); 2010 e 2012/13 com "
+        "classificações de antes do fim; 1991 com três pontuações em dúvida na própria página; o sistema de pontos de"
+        " 1966 a 1990 (2 por vitória, só 1988 e 1989 confirmam) e de 1994 a 2000 (3-1-0, a página não diz) sem "
+        "confirmação.",
+        "Artilheiros: nenhum (COD1-009: a RSSSF só dá o artilheiro em 2013/14 e 2016/17, e a Wikipédia en só de "
+        "2023/24 a 2025/26; nenhum ano tem as duas); autores dos gols, nenhum; cartões, nenhum.",
+        "Identidade a conferir: Olympic FC = Secteur 6; Sahel SC = Secteur 7; AS GNN = AS-FNIS; AS FAN = ASFAN; US "
+        "Gendarmerie Nationale = USGN; ASN Nigelec = AS NIGELEC; Alkali Nassara = Nassara AC (Zinder); Tagour "
+        "Provincial Club = Tagour PC; Soniantcha FC = AS Sonintcha; Niima FC = Niima du Manga; o \"AS Douanes "
+        "(Tillabéry)\" de 2004 e 2004/05 = AS Douanes de Niamey; separados o Ader FC (Tahoua) e a JS Ader. Nomes com a"
+        " cidade: AS Douanes de Niamey (mtn-1, gab-1) e AS Police de Niamey (mli-1, ben-1). O ogol erra o ano em "
+        "2016/17 e 2022/23.",
     ],
 }
 

@@ -1,0 +1,16 @@
+{
+ "slug": "nig-1",
+ "nome": "Campeonato Nigerino",
+ "nome_curto": "Nigerino",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "NIG",
+ "pais_nome": "Níger",
+ "regiao": null,
+ "confederacao": "CAF",
+ "rotulo_painel": "Nigerino",
+ "menu_painel": "Níger · 1ª divisão",
+ "do_painel": "do Campeonato Nigerino",
+ "o_painel": "o Campeonato Nigerino",
+ "observacao": "Campeonato nacional do Níger (Championnat National, Ligue 1, Superligue) de 1966 a 2025/26, como a lista de campeões da RSSSF: 55 campeões e 2019/20 sem campeão (abandonada e anulada pela Covid-19). A era colonial (1952/53 a 1955/56) e os anos sem campeonato (1972, 1979, 1995 e 2002) ficam de fora. De 1966 a 1987 e em 1990, só o campeão."
+}

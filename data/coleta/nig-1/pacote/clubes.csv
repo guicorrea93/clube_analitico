@@ -1,0 +1,47 @@
+clube,regiao,cidade,pais,nomes_fonte
+AS CBK,Tahoua,Birni N'Konni,NIG,rsssf:AS CBK:2001-2003|rsssf:AS CBK de Birni n Konni (Tahoua):2003|rsssf:AS-CBK:2003|rsssf:CBK:2001
+AS Douanes de Niamey,Niamey,Niamey,NIG,ogol:AS Douanes Niamey:2016-2022|rsssf:AS Douane:2006-2009|rsssf:AS Douanes:2004-2025|rsssf:AS Douanes (Niamey):2005-2025|rsssf:AS Douanes (Tillabéry):2004|rsssf:Douane:2006-2008|rsssf:Douanes:2010
+AS FAN,Niamey,Niamey,NIG,ogol:ASFAN:2016-2022|rsssf:AS FAN:2003-2025|rsssf:AS FAN (Niamey):2010-2025|rsssf:AS-FAN:2003-2009|rsssf:AS-FAN (Niamey):2003-2004|rsssf:ASFAN:1997-2010|rsssf:ASFAN (Niamey):1971-2024
+AS GNN,Niamey,Niamey,NIG,ogol:AS GNN Niamey:2016-2022|rsssf:AS FNIS:2003|rsssf:AS GNN:2012-2025|rsssf:AS GNN (Niamey):2012-2025|rsssf:AS Garde Nationale (Niamey):2010-2023|rsssf:AS-FINIS:2003|rsssf:AS-FNIS:2003-2009|rsssf:AS-FNIS (Niamey):2003-2005|rsssf:ASFNIS:2004-2010|rsssf:ASFNIS (Niamey):2010|rsssf:ASGNN:2010-2011|rsssf:ASGNN (Niamey):2010-2011|epoca:AS-FNIS:2001-2010
+AS Madaoua,Tahoua,Madaoua,NIG,rsssf:AS Madaoua:2009-2010|rsssf:AS Madaoua FC:2009|rsssf:Madaoua:2010
+AS Niamey,Niamey,Niamey,NIG,rsssf:AS Niamey (Niamey):1980-1982
+AS Police de Niamey,Niamey,Niamey,NIG,ogol:AS Police:2016-2022|rsssf:AS Police:2004-2025|rsssf:AS Police (Niamey):2004-2025|rsssf:Police:2006-2010
+AS Renaissance,Niamey,Niamey,NIG,rsssf:AS Renaissance:2023-2025|rsssf:AS Renaissance (Niamey):2023-2025
+AS SONIDEP,Niamey,Niamey,NIG,ogol:Sonidep:2016-2021|rsssf:AS SONIDEP:2015-2021|rsssf:AS SONIDEP (Niamey):2015-2021
+AS UAM,Niamey,Niamey,NIG,rsssf:AS UAM:2024-2025|rsssf:AS UAM (Niamey):2024-2025
+AS ZAM,Niamey,Niamey,NIG,rsssf:AS ZAM:2025|rsssf:AS ZAM de Goudel (Niamey):2025
+ASAF,Zinder,Zinder,NIG,rsssf:ASAF:2008-2010|rsssf:ASAF (Zinder):2010|rsssf:ASAF Zinder:2006-2009
+ASN Nigelec,Niamey,Niamey,NIG,ogol:NIGELEC:2016-2022|rsssf:AS NIGELEC:2008-2012|rsssf:AS NIGELEC (Niamey):2010-2012|rsssf:ASN NIGELEC:2011-2025|rsssf:ASN NIGELEC (Niamey):2010-2025|rsssf:ASN Nigelec (Niamey):2021-2025|rsssf:NIGELEC:2008-2010
+Abzin FC,Agadez,Agadez,NIG,rsssf:Abzin:1988
+Ader FC,Tahoua,Tahoua,NIG,rsssf:Ader:1988-2010|rsssf:Ader FC (Tahoua):2010
+Aigle d'Agadez,Agadez,Agadez,NIG,rsssf:Aigle:1992-1993|rsssf:Aigles:2003-2004|rsssf:Aigles (Agadez):2003-2004
+Akokana FC,Agadez,Arlit,NIG,ogol:Akokana:2016-2022|rsssf:Akokana:1992-2010|rsssf:Akokana (Agadez):2001|rsssf:Akokana Agadez:1991|rsssf:Akokana FC:2008-2023|rsssf:Akokana FC (Arlit):2010-2023|rsssf:Akokana FC d Arlit (Agadez):2004-2005|rsssf:Akokana d Arlit (Agadez):2003
+Alkali Nassara,Zinder,Zinder,NIG,rsssf:Alkali NC:2011|rsssf:Alkali Nassara:1991-2013|rsssf:Alkali Nassara (Zinder):2003-2010|rsssf:Alkali Nassara Club (Zinder):2001-2011|rsssf:Nassara:1988-2010|rsssf:Nassara AC:2012-2013|rsssf:Nassara Alkali Club (Zinder):2012-2013
+Askia FC,Tillabéri,Téra,NIG,rsssf:Askia:2010
+Dan Baskoré,Maradi,Maradi,NIG,rsssf:Dan Baskoré:2003-2004|rsssf:Dan Baskoré (Maradi):2003-2005|rsssf:Dan Baskoré Maradi:1991-1992|rsssf:Danbaskoré:2001-2008|rsssf:Danbaskoré (Maradi):2001|rsssf:Danbaskoré FC:2006-2008
+Dan Gourmou FC,Tahoua,Tahoua,NIG,rsssf:Dan Gourmou:2003-2010|rsssf:Dan Gourmou (Tahoua):2003-2010|rsssf:Dan Gourmou FC:2009|rsssf:Dan Gourmou FC (Tahoua):2004|rsssf:Dangourmou:2001-2008|rsssf:Dangourmou FC:2008
+Dan Kassawa FC,Maradi,Maradi,NIG,rsssf:Dan Kassawa:2010|rsssf:Dan Kassawa FC:2012-2015|rsssf:Dan Kassawa FC (Maradi):2010-2015|rsssf:Dankassawa:2010|rsssf:Dankassawa FC:2011|rsssf:Dankassawa FC (Maradi):2010-2011
+Entente FC,Dosso,Dosso,NIG,ogol:Entente FC:2017|rsssf:Entente:2001-2010|rsssf:Entente FC:2006-2017|rsssf:Entente FC (Dosso):2003-2017
+Espoir FC,Zinder,Zinder,NIG,ogol:Espoir:2017-2022|rsssf:Espoir:1988-2009|rsssf:Espoir FC:2008-2025|rsssf:Espoir FC (Zinder):1984-2025|rsssf:Espoir Zinder:1989-1992|rsssf:Espoir Zinder (31?):1991
+Gourama FC,Tahoua,Birni N'Konni,NIG,rsssf:Gourama:2003|rsssf:Gourama FC de Birni n Konni (Tahoua):2003
+Générateur FC,Agadez,Agadez,NIG,rsssf:Generateur FC Agadez:1991
+JS Ader,Tahoua,,NIG,ogol:JS Ader:2020|rsssf:JS Ader:2019-2020|rsssf:JS Ader (Ader):2019-2020
+JS Tahoua FC,Tahoua,Tahoua,NIG,ogol:JS Tahoua:2017-2022|rsssf:JS Tahoua:2017-2018|rsssf:JS Tahoua FC:2017-2025|rsssf:JS Tahoua FC (Tahoua):2021-2025
+JS Ténéré,Niamey,Niamey,NIG,rsssf:JS Ténéré:1999-2004|rsssf:JS Ténéré (Niamey):1996-2001|rsssf:JST:1997-2003|rsssf:Jeunesse Sportive du Ténéré:1997|rsssf:Jeunesse Sportive du Ténéré (Niamey):2001-2003|rsssf:Ténéré:2001
+Jangorzo FC,Maradi,Maradi,NIG,ogol:Jangorzo FC:2016-2022|rsssf:Jangorzo:1991-2010|rsssf:Jangorzo (Maradi):2001|rsssf:Jangorzo FC:2008-2024|rsssf:Jangorzo FC (Maradi):1983-2024
+Kandadji Sport,Niamey,Niamey,NIG,rsssf:Kandadji:2009-2014|rsssf:Kandadji Sport:2009|rsssf:Kandadji Sport (Niamey):2013-2014
+Lada FC,Diffa,Diffa,NIG,rsssf:Lada:2008|rsssf:Lada FC:2008
+Liberté FC,Niamey,Niamey,NIG,ogol:Liberté:2022|rsssf:Liberté:1988-2003|rsssf:Liberté FC:2022-2025|rsssf:Liberté FC (Niamey):2003-2025|rsssf:Liberté FC Niamey:1991-1992
+Malbaza FC,Tahoua,Malbaza,NIG,rsssf:Malbaza:2004-2010|rsssf:Malbaza FC:2004-2010|rsssf:Malbaza FC (Malbaza):2010
+National Dendi,Dosso,Gaya,NIG,rsssf:National Dendi:2003|rsssf:National Dendi de Gaya (Dosso):2003
+Niima FC,Diffa,Diffa,NIG,rsssf:Niima:2009-2010|rsssf:Niima du Manga (Diffa):2010
+Olympic FC,Niamey,Niamey,NIG,ogol:Olympic Niamey:2016-2022|rsssf:Olympic:1988-2010|rsssf:Olympic FC:2003-2025|rsssf:Olympic FC (Niamey):1976-2025|rsssf:Olympic FC Niamey:1991-1999|rsssf:Olympique FC:1997|rsssf:Olympique Niamey:1989|rsssf:Secteur 6 (Niamey):1966-1970|epoca:Secteur 6:1966-1970
+Racing FC de Boukoki,Niamey,Niamey,NIG,ogol:Racing Niamey:2016-2021|rsssf:AS Racing FC de Boukoki (Niamey):2016-2021|rsssf:Racing:2010|rsssf:Racing FC:2016-2021|rsssf:Racing FC de Boukoki (Niamey):2010
+Sahel SC,Niamey,Niamey,NIG,ogol:Sahel SC:2016-2022|rsssf:Sahel:2003-2010|rsssf:Sahel FC:2005|rsssf:Sahel FC Niamey:1992-1994|rsssf:Sahel FC Niamey (46?):1991|rsssf:Sahel SC:1989-2025|rsssf:Sahel SC (Niamey):1974-2025|rsssf:Sahel Sporting Club (Niamey):2003-2005|rsssf:Secteur 7 (Niamey):1973|epoca:Secteur 7:1973
+Soniantcha FC,Tillabéri,Tillabéri,NIG,rsssf:AS Sonintcha:2009|rsssf:Soniantcha:2008
+Tagour Provincial Club,Dosso,Dosso,NIG,ogol:Tagour PC:2016|rsssf:Tagour Club:2015-2016|rsssf:Tagour PC:2023-2025|rsssf:Tagour PC (Dosso):2023-2025|rsssf:Tagour Provincial Club (Dosso):2015-2016
+US Gendarmerie Nationale,Niamey,Niamey,NIG,ogol:USGN:2016-2022|rsssf:Gendarmerie:2001-2016|rsssf:US GN:2009|rsssf:US Gendarmerie:1999-2025|rsssf:US Gendarmerie Nationale (Niamey):2010-2025|rsssf:USG:2003|rsssf:USGN:2003-2010|rsssf:USGN (Tillabéri):2003-2004|rsssf:USGN Gendarmerie:2001
+Urana FC,Agadez,Arlit,NIG,ogol:Urana FC:2016-2022|rsssf:Urana:2001-2010|rsssf:Urana (Agadez):2001|rsssf:Urana FC:2006-2025|rsssf:Urana FC (Arlit):2010-2025|rsssf:Urana FC d Arlit (Agadez):2004|rsssf:Urana d Arlit (Agadez):2003
+Wombèye AC,Maradi,Maradi,NIG,rsssf:Wombèye AC:2024|rsssf:Wombèye AC (Maradi):2024
+Yadio,,,NIG,rsssf:Yadio:1988
+Zumunta AC,Niamey,Niamey,NIG,rsssf:Zumunta:1988-2008|rsssf:Zumunta AC:1989-2023|rsssf:Zumunta AC (Niamey):1985-2023|rsssf:Zumunta AC Niamey:1992-1994|rsssf:Zumunta AC Niamey (45?):1991
