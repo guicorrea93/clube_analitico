@@ -82,9 +82,9 @@ a Colômbia antes de 1948). As decisões, uma por linha e com fonte, estão em `
 - **Colômbia:** o Campeonato Nacional de 1918 virou local (Bogotá); entraram Magdalena e Bolívar antes de 1948; a Copa
   Restrepo e os Juegos Nacionales ficaram fora.
 
-**Para o Guilherme decidir:** o **Torneio Octogonal Rivadávia Corrêa Meyer (1953)**. As pesquisas divergem: uma diz convite
-(4 estrangeiros convidados); a outra, que a CBD o organizou com autorização da FIFA, no lugar da Copa Rio, e que pela
-seção 3.6 entraria. Está fora.
+**Decidido pelo Guilherme (23/12):** o **Torneio Octogonal Rivadávia Corrêa Meyer (1953)** entra como linha própria (MUNDO,
+intercontinental), sucessora da Copa Rio. Uma pesquisa em mais fontes mostrou que a CBD o organizou com autorização da FIFA
+(O Estado de S. Paulo, 15/02/1953), com os brasileiros pelo Rio-São Paulo de 1953; sem reconhecimento da FIFA.
 
 **Continuam abertas (detalhe nos dois arquivos de decisões):**
 - Paraguai: a Federación Paraguaya de Deportes (1936-1949) e as Copas Italia e Manila de 1920;

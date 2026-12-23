@@ -298,13 +298,13 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 **Etapa 1 (América do Sul): feita em 23/12/2026 pelo agente do inventário.** No GitHub: 5a87ad37 (1ª rodada) e
 50281e3e (2ª rodada) e 96d91a82 (3ª rodada), todos de 23/12. A 4ª rodada está descrita abaixo.
-- Total do inventário (depois da quarta rodada, abaixo): 1.079 linhas, com 938 competições e 141 partes. Situação: 40
-  no site, 8 no banco, 24 coletadas e 866 faltam.
+- Total do inventário (depois da quarta rodada, abaixo): 1.080 linhas, com 939 competições e 141 partes (com o Octogonal
+  de 1953, decidido depois). Situação: 40 no site, 8 no banco, 24 coletadas e 867 faltam.
 - Por país (competições, partes, quantas já temos):
 
 | Onde | Competições | Partes | Já temos |
 |---|---|---|---|
-| Mundo | 9 | 3 | 0 |
+| Mundo | 10 | 3 | 0 |
 | CONMEBOL | 19 | 1 | 0 |
 | Argentina | 302 | 16 | 9 |
 | Colômbia | 17 | 5 | 4 |
@@ -347,7 +347,6 @@ contas e acusa erro de JavaScript e rolagem lateral.
 - As dúvidas estão em `duvidas.md`: as decididas, as abertas de cada rodada, depois as das frentes e da conferência.
 
 **Pendências da América do Sul:**
-- O Octogonal de 1953: o Guilherme decide (`duvidas.md`, "Quarta rodada").
 - As abertas da quarta rodada (lista em `duvidas.md`).
 - 42 ligas e torneios provinciais argentinos sem ano de início (as fichas dizem "Sin datos").
 - As 195 ligas da UFI vêm de uma fonte só, e 167 delas estão sem ano.
