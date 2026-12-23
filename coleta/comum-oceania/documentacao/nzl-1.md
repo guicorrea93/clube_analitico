@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 55, de 1970 a 2025; 0 sem jogos.
 - **Jogos:** 7481 (7479 com placar); **gols:** 26367; **gols com autor:** 2894 (11%); **cartões:** 0.
-- **Clubes:** 99; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 100; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 792 linhas.
-- **No banco:** sim; **último commit do pacote:** 1f28933d.
+- **No banco:** sim; **último commit do pacote:** 88c708c3.
 - **Observação da competição:** 1ª divisão da Nova Zelândia de 1970 a 2025, uma edição por título, como na lista de campeões nacionais da RSSSF: National Soccer League (1970-1992, pontos corridos), Superclub (1993-1995: ligas regionais, fase nacional e mata-mata), Summer Soccer League (1996-1997/98), North e South Island League com final (1999), National League (2000-2003), NZFC/Premiership (2004/05 a 2020/21, liga e mata-mata) e National League (2022-2025: ligas regionais, fase nacional e final). Desde 1993 o campeão é o da final; 2004 e 2021 não tiveram campeão. Sem jogos só a fase nacional de 1994.
 
 ## 2. Edições, fontes e regras
@@ -368,8 +368,11 @@ Decisões (critério: o mesmo clube com outro nome é um clube só; fusão ou fr
   contagem de títulos da RSSSF ("Wellington United 3", com 1976 e 1981);
 - University-Mount Wellington (fusão do Mount Wellington com a Auckland University em 2000) entra como Mount Wellington, como
   na contagem da RSSSF ("Uni - Mt Wellington 6, includes Mt Wellington");
-- Trans Tours United (1977) é o Christchurch United com nome de patrocinador; Courier Rangers (1978-1979) é o Rangers de
-  Christchurch ("Christchurch Rangers", porque "Rangers" é o da Escócia);
+- Trans Tours United (1977) é o Christchurch United com nome de patrocinador; o "Rangers" da RSSSF é o de Christchurch
+  ("Christchurch Rangers", porque "Rangers" é o da Escócia); o Courier Rangers (1978-1979) é outro clube, o de Auckland
+  (Otahuhu; campeão da Northern League de 1977, "Courier Rangers [aka Otahuhu Courier]" na RSSSF de 1979), que jogava
+  a Northern League enquanto o Christchurch Rangers jogava a Southern (corrigido em 22/12/2026, por ordem do Guilherme;
+  antes os dois eram um clube só);
 - Otago United (2004-2012) mudou de nome para Southern United em 2013: um clube só, "Southern United";
 - Waikato FC (2004-2013), WaiBOP United (2014-2015) e Hamilton Wanderers (2016 em diante) são franquias diferentes, uma no
   lugar da outra: três clubes;

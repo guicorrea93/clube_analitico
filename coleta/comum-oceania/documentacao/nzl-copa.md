@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 98, de 1923 a 2026; 0 sem jogos.
 - **Jogos:** 8360 (8327 com placar); **gols:** 36782; **gols com autor:** 4501 (12%); **cartões:** 0.
-- **Clubes:** 673; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 674; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 97 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** 14a3c3a7.
+- **No banco:** sim; **último commit do pacote:** 88c708c3.
 - **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida).
 
 ## 2. Edições, fontes e regras
@@ -96,19 +96,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1965: 101 clubes
 - 1966: 90 clubes
 - 1967: 93 clubes
-- 1968 a 1969: 88 clubes
+- 1968: 89 clubes
+- 1969: 88 clubes
 - 1970: 104 clubes
-- 1971: 96 clubes
-- 1972: 95 clubes
-- 1973: 102 clubes
-- 1974: 114 clubes
-- 1975: 122 clubes
-- 1976: 145 clubes
-- 1977: 142 clubes
-- 1978: 144 clubes
-- 1979: 130 clubes
-- 1980: 136 clubes
-- 1981: 123 clubes
+- 1971 a 1972: 96 clubes
+- 1973: 103 clubes
+- 1974: 115 clubes
+- 1975: 123 clubes
+- 1976: 146 clubes
+- 1977: 143 clubes
+- 1978: 145 clubes
+- 1979: 131 clubes
+- 1980: 137 clubes
+- 1981: 124 clubes
 - 1982: 125 clubes
 - 1983: 139 clubes
 - 1984: 127 clubes
@@ -622,7 +622,8 @@ Decisões (1923-1964):
   = Invercargill Brigadiers; Navy = Royal Navy (Auckland); Pukemiro Junction Athletic = Pukemiro Junction;
 - separados: Tramways, Manurewa e Tramurewa (a fusão dos dois, 1931-1932); Ponsonby e Mt Albert-Ponsonby (fusão de
   1970); Hospital e Western Suburbs; Swifts (= Karori Swifts) e
-  Waterside Karori (a fusão de 1988); Diamond e Wellington United; Brooklyn e Institute Old Boys;
+  Waterside Karori (a fusão de 1988); Diamond e Wellington United; Courier Rangers (Auckland, Northern League) e
+  Christchurch Rangers (Southern League: jogam a mesma copa nos mesmos anos; pela regra da nzl-1, corrigida em 22/12/2026); Brooklyn e Institute Old Boys;
   Pukemiro e Pukemiro Junction; Millerton All Blacks e Millerton Thistle; Oamaru e Oamaru Rangers; Cobden e
   Cobden-Greymouth; Belmont e North Shore United; Waterside (Wellington) e Waterside Canterbury; Huntly e Huntly Thistle
   (jogam um contra o outro em 1928; o finalista da ilha Norte de 1923 é o Huntly pela Wikipédia, que cita os jornais, e

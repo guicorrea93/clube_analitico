@@ -6,7 +6,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7481 | 2894 | 0 | 99 | 46 / 9 | sim | 1f28933d | 1 | [nzl-1](nzl-1.md) |
+| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7481 | 2894 | 0 | 100 | 46 / 9 | sim | 88c708c3 | 1 | [nzl-1](nzl-1.md) |
 | Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 112 | 0 | 35 | 23 / 0 | sim | 1f28933d | 1 | [tah-1](tah-1.md) |
 | Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | sim | 1f28933d | 0 | [ncl-1](ncl-1.md) |
 | Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 191 | 0 | 17 | 20 / 1 | sim | 1f28933d | 0 | [fij-1](fij-1.md) |
@@ -17,7 +17,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | sim | 1f28933d | 0 | [sam-1](sam-1.md) |
 | Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | sim | 5bcde1eb | 0 | [asa-1](asa-1.md) |
 | Campeonato Tonganês | 43 (1969/70–2025) | 25 | 201 | 3 | 0 | 46 | 3 / 0 | sim | e955be10 | 0 | [tga-1](tga-1.md) |
-| Chatham Cup | 98 (1923–2026) | 0 | 8360 | 4501 | 0 | 673 | 0 / 8 | sim | 14a3c3a7 | 0 | [nzl-copa](nzl-copa.md) |
+| Chatham Cup | 98 (1923–2026) | 0 | 8360 | 4501 | 0 | 674 | 0 / 8 | sim | 88c708c3 | 0 | [nzl-copa](nzl-copa.md) |
 | Knockout Championship (Ilhas Salomão) | 2 (2011–2012) | 0 | 24 | 0 | 0 | 8 | 0 / 0 | sim | fd6bf7f1 | 0 | [sol-copa](sol-copa.md) |
 | Fiji FA Cup Tournament | 35 (1991–2026) | 0 | 518 | 0 | 0 | 14 | 23 / 3 | sim | 8212d77b | 0 | [fij-copa](fij-copa.md) |
 | Coupe de Calédonie | 71 (1954–2026) | 0 | 549 | 0 | 0 | 112 | 0 / 0 | sim | 426942c3 | 0 | [ncl-copa](ncl-copa.md) |
@@ -28,7 +28,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Copa de Tonga | 18 (1981–2024/25) | 8 | 55 | 0 | 0 | 32 | 0 / 0 | não | 5dd5645e | 0 | [tga-copa](tga-copa.md) |
 | Campeonato Tuvaluano | 35 (1980–2026) | 23 | 183 | 0 | 0 | 13 | 9 / 0 | não | 47bf8c84 | 0 | [tuv-1](tuv-1.md) |
 | Campeonato Kiribatiano | 17 (1984–2025) | 8 | 431 | 0 | 0 | 50 | 7 / 0 | não | 823027d5 | 0 | [kir-1](kir-1.md) |
-| Ligas Regionais da Nova Zelândia | 23 (1970–1992) | 0 | 6904 | 0 | 0 | 121 | 6 / 17 | não | — | 0 | [nzl-2](nzl-2.md) |
+| Ligas Regionais da Nova Zelândia | 57 (1970–2026) | 0 | 20670 | 0 | 0 | 246 | 20 / 37 | não | 0403fba9 | 0 | [nzl-2](nzl-2.md) |
 
 ## Pendências de todas as competições
 
@@ -118,10 +118,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **kir-1:** O Te Runga (campeonato nacional, desde 1984): torneio entre seleções das ilhas e dos conselhos de Tarawa, grupos e mata-mata; uma edição por título da lista da RSSSF (17); fora 2014 (campeão desconhecido; a Wikipédia dá o Christmas).
 - **kir-1:** Jogos completos em 2004, 2006, 2013, 2017, 2023 e 2025; parciais em 2010 e 2019 (grupos sem placar); só o campeão (ou a final de 1984) nos outros anos. 2025 jogado por clubes: campeão o DJ Joren Trading (a RSSSF conta como TUC).
 - **kir-1:** Os vices da Wikipédia de 1987-2009 (sem fonte) só na observação. A KIFF Pro League (2026) fica de fora até ter campeão.
-- **nzl-2:** Parte 1 de 4 (1970-1992): as três ligas regionais (Northern, Central e Southern League) como grupos de uma edição por ano; campeão só de 1970 a 1975 (o playoff de acesso à NSL, pela RSSSF); os outros anos sem campeão (D-31).
-- **nzl-2:** Próximas partes, a decidir com o Guilherme: 1993-2003 (as ligas regionais ao lado da Superclub e da Summer League; o 2º nível é discutível), 2004/05-2020/21 (as ligas amadoras abaixo da liga de franquias) e 2021-2026.
-- **nzl-2:** Sem os jogos: Central League 1978-1979, Southern League 1970-1979 (salvo o playoff de 1974) e a zona Sul de 1984 (só a tabela); o playoff de acesso de 1983-1985 e 1991 (sem os jogos na fonte).
-- **nzl-2:** O "Courier Rangers" (Auckland) está junto com o Christchurch Rangers na nzl-1 (NSL 1978-1979) e na nzl-copa: a corrigir lá quando o Guilherme mandar. A nzl-2 separa os dois.
+- **nzl-2:** As 4 partes (1970-2026): as ligas regionais e das federações como grupos de uma edição por ano; campeão só onde houve playoff nacional com os jogos na fonte (1970-1975, 2000-2002); os outros anos sem campeão (D-31).
+- **nzl-2:** Sem os jogos: Central League 1978-1979, Southern League 1970-1979 (salvo o playoff de 1974), a zona Sul de 1984, Canterbury e Nelson 2023-2025 (só a tabela); fora Canterbury e Nelson de 2022 e 2026 (só o campeão, na observação); o playoff de acesso de 1983-1985 e 1991 (sem os jogos na fonte).
+- **nzl-2:** 2000: campeão o Caversham, vencedor da série entre os campeões de zona, que depois perdeu o jogo de acesso para o Metro (último da liga nacional): confirmado pelo Guilherme em 23/12.
+- **nzl-2:** Achados para decidir (não mexidos): a nzl-copa junta FC Nelson e Nelson Suburbs; "Woolston Working Mens Club" (nzl-2) x "Woolston" (nzl-1, nzl-copa); Queenstown x Queenstown Rovers, Red Sox x Red Sox Riverside x Red Sox Manawatu, Tauranga City United x Tauranga City, separados como na nzl-copa.
 
 ## Próximas competições
 

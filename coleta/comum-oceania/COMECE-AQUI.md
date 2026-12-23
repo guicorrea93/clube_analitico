@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (fase 3 começada: ligas regionais da Nova Zelândia, `nzl-2`, parte 1, 1970-1992).
+Última atualização: 22/12/2026 (`nzl-2` completa, 1970-2026; escopos da fase 3 dos outros países pesquisados, à espera do Guilherme).
 
 ## 1. Escopo e regras
 
@@ -44,7 +44,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
 | `tuv-1` Tuvaluano | 35 (1980–1990, 2001–2023, 2026; 12 com jogos ou tabela) | 183 | 13 | 47bf8c84 | não |
 | `kir-1` Kiribatiano (Te Runga) | 17 (1984–2025, só anos com campeão conhecido; 9 com jogos) | 431 | 50 | 823027d5 | não |
-| `nzl-2` Ligas regionais da NZ (2º nível) | 23 (1970–1992, parte 1 de 4; campeão só em 1970-1975) | 6.904 | 121 | 0403fba9 | não |
+| `nzl-2` Ligas regionais da NZ (2º nível) | 57 (1970–2026; campeão só em 1970-1975 e 2000-2002) | 20.670 | 246 | parte 1 0403fba9; partes 2-4 "Ligas regionais da Nova Zelândia (nzl-2), partes 2 a 4" | não |
 | `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 14a3c3a7 | parte 1 |
 | `sol-copa` Knockout Championship (copa) | 2 (2011 e 2012) | 24 | 8 (os da sol-1) | "Knockout Championship das Ilhas Salomão (sol-copa)" | não |
 | `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | 8212d77b | não |
@@ -107,10 +107,23 @@ Fase 3 (2ªs divisões, `<pais>-2`), na mesma ordem, começada em 22/12, com pes
 
 | OFC | Seleção | 2º nível | Slug | Estado |
 |---|---|---|---|---|
-| 1 | Nova Zelândia | ligas regionais em paralelo (Northern, Central e Southern League), como grupos | `nzl-2` | parte 1 (1970-1992) pronta em 22/12 (0403fba9); partes 2 a 4 a decidir |
+| 1 | Nova Zelândia | ligas regionais e das federações em paralelo, como grupos | `nzl-2` | pronta em 22/12: parte 1 (1970-1992, 0403fba9) e partes 2 a 4 (1993-2026, commit "Ligas regionais da Nova Zelândia (nzl-2), partes 2 a 4") |
+| 2 | Ilhas Salomão | não há 2ª divisão nacional (liga de Honiara em paralelo à S-League) | — | escopo proposto 22/12: pular |
+| 3 | Fiji | zonas do 2º nível + final nacional (26 edições, 1985-2026) | `fij-2` | escopo proposto 22/12 |
+| 4 | Nova Caledônia | Promotion d'Honneur (Nord, Sud, Îles; 2002-2026) | `ncl-2` | escopo proposto 22/12 (2 partes) |
+| 5 | Taiti | 2ª divisão de Tahiti (1965-2025/26) | `tah-2` | escopo proposto 22/12 |
+| 6 | Vanuatu | 1ª liga de Port Vila como feeder do nacional (2009/10-2025/26) | `van-2` | escopo proposto 22/12 |
+| 7 | Papua-Nova Guiné | não há 2ª divisão nacional (NSL/PSL fechada) | — | escopo proposto 22/12: pular |
+| 8 | Ilhas Cook | liga de reservas extinta (só campeões) | — | escopo proposto 22/12: pular |
+| 9 | Samoa | 2º nível de Upolu (13 edições, 1984-2023) | `sam-2` | escopo proposto 22/12 |
+| 10 | Samoa Americana | Division 2 da FFAS Senior League (2012-2015) | `asa-2` | escopo proposto 22/12 |
+| 11 | Tonga | 2ª divisão de Tongatapu com acesso (6 edições, 2009-2023) | `tga-2` | escopo proposto 22/12 |
+| — | Tuvalu | B e C-Division são ligas de times B e C, sem acesso | — | escopo proposto 22/12: pular |
+| — | Kiribati | não há 2º nível com fonte | — | escopo proposto 22/12: pular |
 
-Próximo: decidir com o Guilherme as partes 2 a 4 da `nzl-2` (1993-2003, 2004/05-2020/21, 2021-2026; ver "Nova Zelândia:
-escopo da 2ª divisão") ou passar ao 2º nível das Ilhas Salomão (`sol-2`), com pesquisa e escopo antes.
+Pesquisas de escopo dos outros países (workflow multiagente de 22/12): `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`,
+com recomendação, alternativas e as decisões de cada um. Próximo: o Guilherme aprova os escopos; depois construir, um
+commit por competição.
 
 ### Estado de cada competição
 
@@ -222,7 +235,15 @@ escopo da 2ª divisão") ou passar ao 2º nível das Ilhas Salomão (`sol-2`), c
 31. **Correção do Courier Rangers (22/12, por ordem do Guilherme):** o "Courier Rangers" de Auckland (Otahuhu) passa a ser
    um clube à parte na nzl-1 (NSL 1978-1979: regra em `coleta/nzl-1/clubes_nzl.py`) e, por herança, na nzl-copa (1968,
    1972-1981: antes o "Christchurch Rangers" somava os jogos dos dois na mesma copa). Pacotes refeitos, carga OK nas duas
-   (1 clube novo cada); falta o agente 1 recarregar.
+   (1 clube novo cada); falta o agente 1 recarregar. No GitHub (88c708c3).
+32. **Nova Zelândia, 2º nível (`nzl-2`), partes 2 a 4 (1993-2026): prontas em 22/12** (feitas por um subagente do
+   workflow multiagente, conferidas pelo agente: carga OK, parte 1 idêntica); a nzl-2 fica com 57 edições, 20.670 jogos e
+   246 clubes; recado no fim de `docs/coleta/pedidos-oceania.md`. Achados abertos (não mexidos): a nzl-copa junta FC Nelson
+   e Nelson Suburbs; "Woolston Working Mens Club" (nzl-2) x "Woolston" (nzl-1, nzl-copa); Queenstown x Queenstown Rovers;
+   Red Sox x Red Sox Riverside x Red Sox Manawatu; Tauranga City United x Tauranga City.
+33. **Fase 3, os outros países (22/12):** pesquisas de escopo em `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`
+   (8 subagentes); propostas: pular Ilhas Salomão, PNG, Ilhas Cook, Tuvalu e Kiribati; fazer fij-2, ncl-2, tah-2, van-2,
+   sam-2, asa-2 e tga-2. **Aprovadas pelo Guilherme em 23/12 (todas as recomendações, inclusive as das decisões menores).**
 
 ### Decisões do Guilherme (23/11)
 
@@ -386,7 +407,16 @@ escopo da 2ª divisão") ou passar ao 2º nível das Ilhas Salomão (`sol-2`), c
   Sul em 1974 e 1980-1986, com final de ida e volta ou playoff de 4). Partes 2 (1993-2003: as ligas regionais ao lado da
   Superclub e da Summer League, 2º nível discutível; a Central 2000-2003 tem lacuna), 3 (2004/05-2020/21: as ligas
   amadoras abaixo da liga de franquias, sem acesso) e 4 (2021-2026: NRFL Championship, Central League 2 e ligas do sul,
-  pela regra da nzl-1 em que as ligas regionais são a 1ª fase da liga nacional): **a decidir com o Guilherme**.
+  pela regra da nzl-1 em que as ligas regionais são a 1ª fase da liga nacional): **feitas em 22/12** (o Guilherme mandou
+  finalizar a fase 3 pela recomendação). Detalhe na docstring de `coleta/nzl-2/importar.py`: 1993-1999 Northern e
+  Central Premier e Southern (zonas ou Premier; Mainland em 1998-1999); 2000-2003 as cinco ligas das federações (Northern,
+  Capital, Central Federation, Mainland, Football South) com finais de zona e série de acesso pela RSSSF (campeão 2000
+  Caversham, que perdeu depois o jogo com o último da liga nacional: confirmado pelo Guilherme em 23/12; 2001 North Shore United; 2002
+  Caversham); 2004-2020 Northern (2009 com playoff do título; 2010 classificatória G e Premier P), Central League,
+  Mainland e Football South (2018-2019 com a Southern League na 2ª fase); 2021-2026 NRFL Championship, Capital e Central
+  Federation (2021-2024), Central League 2 (2025-2026), Mainland (2021), Canterbury e Nelson (2023-2025, só tabela da
+  RSSSF) e Football South. Times B só nos anos em que a liga nacional era do mesmo inverno (1970-1995, 1999-2003,
+  2021-2026).
 - Fontes: Ultimate NZ Soccer (ultimatenzsoccer.com, Jeremy Ruane: matriz e tabela de cada liga e ano, notas de rodapé,
   finais da Southern League, quadro de honra; `coleta/nzl-2/baixar_unzs.py` e `unzs.py`) e RSSSF (`data/coleta/nzl-1/
   rsssf/`, os playoffs nacionais). Clubes pela nzl-copa (`coleta/nzl-2/clubes_nzl2.py`): times B dos clubes da NSL à

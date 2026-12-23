@@ -224,14 +224,16 @@ PENDENCIAS: dict[str, list[str]] = {
         "Os vices da Wikipédia de 1987-2009 (sem fonte) só na observação. A KIFF Pro League (2026) fica de fora até ter campeão.",
     ],
     "nzl-2": [
-        "Parte 1 de 4 (1970-1992): as três ligas regionais (Northern, Central e Southern League) como grupos de uma edição "
-        "por ano; campeão só de 1970 a 1975 (o playoff de acesso à NSL, pela RSSSF); os outros anos sem campeão (D-31).",
-        "Próximas partes, a decidir com o Guilherme: 1993-2003 (as ligas regionais ao lado da Superclub e da Summer "
-        "League; o 2º nível é discutível), 2004/05-2020/21 (as ligas amadoras abaixo da liga de franquias) e 2021-2026.",
-        "Sem os jogos: Central League 1978-1979, Southern League 1970-1979 (salvo o playoff de 1974) e a zona Sul de 1984 "
-        "(só a tabela); o playoff de acesso de 1983-1985 e 1991 (sem os jogos na fonte).",
-        "O \"Courier Rangers\" (Auckland) está junto com o Christchurch Rangers na nzl-1 (NSL 1978-1979) e na nzl-copa: "
-        "a corrigir lá quando o Guilherme mandar. A nzl-2 separa os dois.",
+        "As 4 partes (1970-2026): as ligas regionais e das federações como grupos de uma edição por ano; campeão só onde "
+        "houve playoff nacional com os jogos na fonte (1970-1975, 2000-2002); os outros anos sem campeão (D-31).",
+        "Sem os jogos: Central League 1978-1979, Southern League 1970-1979 (salvo o playoff de 1974), a zona Sul de 1984, "
+        "Canterbury e Nelson 2023-2025 (só a tabela); fora Canterbury e Nelson de 2022 e 2026 (só o campeão, na "
+        "observação); o playoff de acesso de 1983-1985 e 1991 (sem os jogos na fonte).",
+        "2000: campeão o Caversham, vencedor da série entre os campeões de zona, que depois perdeu o jogo de acesso para "
+        "o Metro (último da liga nacional): confirmado pelo Guilherme em 23/12.",
+        "Achados para decidir (não mexidos): a nzl-copa junta FC Nelson e Nelson Suburbs; \"Woolston Working Mens Club\" "
+        "(nzl-2) x \"Woolston\" (nzl-1, nzl-copa); Queenstown x Queenstown Rovers, Red Sox x Red Sox Riverside x Red Sox "
+        "Manawatu, Tauranga City United x Tauranga City, separados como na nzl-copa.",
     ],
 }
 

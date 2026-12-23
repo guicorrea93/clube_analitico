@@ -1,122 +1,247 @@
 clube,regiao,cidade,pais,nomes_fonte
 AC Otago,,,NZL,unzs:AC Otago:1974
+Albany United,,,NZL,unzs:Albany United:2006-2022
+Alexandra,,,NZL,unzs:Alexandra:1999
+Ashburton,,,NZL,unzs:Ashburton:1996-1999
+Ashburton Collegiate,,,NZL,unzs:Ashburton Collegiate:1999
+Auckland United,Auckland,Auckland,NZL,unzs:Auckland United:2020
 Auckland University,Auckland,Auckland,NZL,unzs:University:1983-1991
-Birkenhead United,Auckland,Auckland,NZL,unzs:Birkenhead United:1970-1981
-Blockhouse Bay,Auckland,Auckland,NZL,unzs:Blockhouse Bay:1981-1992
-Brooklyn Northern United,,,NZL,unzs:Brooklyn Northern United:1979
+Avon United,,,NZL,unzs:Avon United:1996-2006
+Bay Olympic,Auckland,Auckland,NZL,unzs:Bay Olympic:1998-2020
+Birkenhead United,Auckland,Auckland,NZL,unzs:Birkenhead United:1970-2020
+Blockhouse Bay,Auckland,Auckland,NZL,unzs:Blockhouse Bay:1981-1997
+Brooklyn Northern United,,,NZL,unzs:Brooklyn Northern United:1979-2004
+Bucklands Beach,,,NZL,unzs:Bucklands Beach:2021
 Burndale United,,,NZL,unzs:Burndale United:1981-1992
-Cashmere Wanderers,Canterbury,Christchurch,NZL,unzs:Cashmere Wanderers:1976-1986
-Caversham,Otago,Dunedin,NZL,rsssf:Caversham:1970-1974|unzs:Caversham:1970-1989
-Central United,Auckland,Auckland,NZL,unzs:Central:1989-1992
-Christchurch City AFC,Canterbury,Christchurch,NZL,unzs:Christchurch City:1970-1972
-Christchurch Rangers,Canterbury,Christchurch,NZL,rsssf:Rangers:1973-1975|unzs:Christchurch Rangers:1970-1992
-Christchurch Technical,Canterbury,Christchurch,NZL,unzs:Christchurch Technical:1970-1992
-Christchurch United B,Canterbury,Christchurch,NZL,unzs:Christchurch United:1982-1992
+Burnside,Canterbury,Christchurch,NZL,unzs:Burnside:1996-2010
+Burwood,,,NZL,rsssf:Burwood:2023-2025|unzs:Burwood:1993-1999
+Cambridge,,,NZL,unzs:Cambridge:1996-2026
+Cashmere Technical,Canterbury,Christchurch,NZL,unzs:Cashmere Technical:2012-2021
+Cashmere Technical B,Canterbury,Christchurch,NZL,rsssf:Cashmere Technical B:2023-2025
+Cashmere Wanderers,Canterbury,Christchurch,NZL,unzs:Cashmere Wanderers:1976-2003
+Caversham,Otago,Dunedin,NZL,rsssf:CAVERSHAM (Dunedin):2002|rsssf:Caversham:1970-2002|unzs:Caversham:1970-2020
+Caversham B,Otago,Dunedin,NZL,unzs:Caversham:1999-2003
+Central United,Auckland,Auckland,NZL,unzs:Central:1989-1992|unzs:Central United:1997-2020
+Central United B,Auckland,Auckland,NZL,unzs:Central United:2001-2003
+Christchurch City AFC,Canterbury,Christchurch,NZL,unzs:Christchurch City:1970-2001
+Christchurch High School Old Boys,Canterbury,Christchurch,NZL,unzs:Christchurch HSOB:1999
+Christchurch Rangers,Canterbury,Christchurch,NZL,rsssf:Rangers:1973-1975|unzs:Christchurch Rangers:1970-2007
+Christchurch Technical,Canterbury,Christchurch,NZL,unzs:Christchurch Technical:1970-2006
+Christchurch Technical B,Canterbury,Christchurch,NZL,unzs:Christchurch Technical:1999
+Christchurch United,Canterbury,Christchurch,NZL,rsssf:Christchurch Utd:2000|unzs:Christchurch United:1997-2021
+Christchurch United B,Canterbury,Christchurch,NZL,rsssf:Christchurch United B:2024-2025|unzs:Christchurch United:1982-1992
 Christian Youth,,,NZL,unzs:Christian Youth:1978-1981
 Claudelands Rovers,Waikato,Hamilton,NZL,unzs:Claudelands Rovers:1988
+Coastal Spirit,Canterbury,Christchurch,NZL,unzs:Coastal Spirit:2011-2021
 Courier Rangers,Auckland,Auckland,NZL,unzs:Courier Rangers:1970-1981
+Douglas Villa,,,NZL,unzs:Douglas Villa:2025-2026
 Dunedin City,Otago,Dunedin,NZL,unzs:Dunedin City:1974-1991
 Dunedin City B,Otago,Dunedin,NZL,unzs:Dunedin City:1980-1987
-Dunedin Technical,Otago,Dunedin,NZL,unzs:Dunedin Technical:1980-1992
-Dunedin Technical B,Otago,Dunedin,NZL,unzs:Dunedin Technical:1983
-East Coast Bays,Auckland,Auckland,NZL,unzs:East Coast Bays:1971-1992
-Eastern Suburbs,Auckland,Auckland,NZL,unzs:Eastern Suburbs:1980-1983
-Eden,Auckland,Auckland,NZL,rsssf:Eden:1974|unzs:Eden:1970-1983
-Ellerslie,Auckland,Auckland,NZL,unzs:Ellerslie:1972-1992
-Gisborne City,Gisborne,Gisborne,NZL,unzs:Gisborne City:1977-1992
-Glenfield Rovers,,,NZL,unzs:Glenfield Rovers:1977-1979
-Grant Braes,,,NZL,unzs:Grant Braes:1983-1985
-Green Island,Otago,Dunedin,NZL,unzs:Green Island:1974-1990
-Halswell United,Canterbury,Christchurch,NZL,unzs:Halswell United:1974-1992
+Dunedin City Royals,Otago,Dunedin,NZL,unzs:South City Royals:2021
+Dunedin City Royals B,Otago,Dunedin,NZL,unzs:Dunedin City Royals:2022-2026
+Dunedin Technical,Otago,Dunedin,NZL,unzs:Dunedin Technical:1980-2020
+Dunedin Technical B,Otago,Dunedin,NZL,unzs:Dunedin Technical:1983-2003
+East Coast Bays,Auckland,Auckland,NZL,unzs:East Coast Bays:1971-2023
+Eastern Suburbs,Auckland,Auckland,NZL,unzs:Eastern Suburbs:1980-2020
+Eden,Auckland,Auckland,NZL,rsssf:Eden:1974|unzs:Eden:1970-1996
+Ellerslie,Auckland,Auckland,NZL,unzs:Ellerslie:1972-2026
+FC Nelson,Nelson,Nelson,NZL,rsssf:FC Nelson:2023-2025
+FC Nelson B,Nelson,Nelson,NZL,rsssf:FC Nelson B:2023
+FC Nelson Karenni,Nelson,Nelson,NZL,rsssf:FC Nelson Karenni:2024-2025
+FC Twenty 11,Canterbury,Christchurch,NZL,rsssf:FC Twenty 11:2025|unzs:FC Twenty11:2012-2021
+FC Western,,,NZL,unzs:FC Western:2024-2025
+Fencibles United,Auckland,Auckland,NZL,unzs:Fencibles United:1996-2024
+Ferrymead Bays,Canterbury,Christchurch,NZL,unzs:Ferrymead Bays:2002-2021
+Ferrymead Bays B,Canterbury,Christchurch,NZL,rsssf:Ferrymead Bays B:2024-2025
+Forrest Hill-Milford United,,,NZL,unzs:Forrest Hill-Milford United:2010-2020
+Franklin United,,,NZL,unzs:Franklin United:2024
+Gisborne City,Gisborne,Gisborne,NZL,unzs:Gisborne City:1977-2007
+Gisborne City Marist,,,NZL,unzs:Gisborne City Marist:2004
+Gisborne Thistle,Poverty Bay,Gisborne,NZL,unzs:Gisborne Thistle:2021-2024
+Glenfield Rovers,,,NZL,rsssf:Glenfield Rov:2002|rsssf:Glenfield Rovers:2002|rsssf:Glenfield Rovers (Auckland):2002|unzs:Glenfield Rovers:1977-2019
+Golden Bay,Nelson,Takaka,NZL,rsssf:Golden Bay:2024
+Gore Wanderers,,,NZL,unzs:Gore Wanderers:1995
+Grant Braes,,,NZL,unzs:Grant Braes:1983-1985|unzs:Grants Braes:2004-2013|unzs:Gtants Braes:2006
+Green Island,Otago,Dunedin,NZL,unzs:Green Island:1974-2026
+Green Island B,Otago,Dunedin,NZL,unzs:Green Island:1993-2023
+Halswell United,Canterbury,Christchurch,NZL,rsssf:Halswell United:2023-2025|unzs:Halswell United:1974-2021
 Hamilton AFC,Waikato,Hamilton,NZL,rsssf:Hamilton:1972|unzs:Hamilton:1970-1987
-Havelock North Wanderers,Hawke's Bay,Havelock North,NZL,unzs:Havelock North Wanderers:1988-1990
-Howick,,,NZL,unzs:Howick:1985-1992
+Hamilton Wanderers,Waikato,Hamilton,NZL,unzs:Hamilton Wanderers:1996-2026
+Havelock North Wanderers,Hawke's Bay,Havelock North,NZL,rsssf:Havelock North:2000-2001|rsssf:Havelock North Wanderers:2002|unzs:Havelock North Wanderers:1988-2024
+Hibiscus Coast,,,NZL,unzs:Hibiscus Coast:2023-2026
+Howick,,,NZL,unzs:Howick:1985-1995
 Hungaria,Wellington,Wellington,NZL,unzs:Hungaria:1975-1977
 Huntly Thistle,Waikato,Huntly,NZL,unzs:Huntly Thistle:1971
 Invercargill City,,,NZL,unzs:Invercargill City:1972-1974
-Invercargill Old Boys,Southland,Invercargill,NZL,unzs:Old Boys:1980-1986
-Invercargill Thistle,Southland,Invercargill,NZL,unzs:Invercargill Thistle:1975-1986
+Invercargill Old Boys,Southland,Invercargill,NZL,unzs:Invercargill Old Boys:2013-2026|unzs:Old Boys:1980-1995
+Invercargill Thistle,Southland,Invercargill,NZL,unzs:Invercargill Thistle:1975-1996
 Invercargill Thistle B,Southland,Invercargill,NZL,unzs:Invercargill Thistle:1982
-Island Bay United,Wellington,Wellington,NZL,unzs:Island Bay United:1984-1986
-Kawerau Town,,,NZL,unzs:Kawerau Town:1992
+Island Bay United,Wellington,Wellington,NZL,unzs:Island Bay United:1984-2023
+Kaiapoi Town,,,NZL,unzs:Kaiapoi Town:1993-1999
+Kawerau Town,,,NZL,unzs:Kawerau Town:1992-1994
 Kiwi United,Manawatu,Palmerston North,NZL,unzs:Kiwi United:1970-1981
-Lower Hutt City,Wellington,Lower Hutt,NZL,unzs:Lower Hutt City:1976-1992
-Lynndale,,,NZL,unzs:Lynndale:1973-1992
-Manawatu United,Manawatu-Whanganui,Palmerston North,NZL,unzs:Manawatu:1989|unzs:Manawatu United:1974-1985
+Levin,,,NZL,unzs:Levin:2021-2022
+Lower Hutt City,Wellington,Lower Hutt,NZL,unzs:Lower Hutt CIty:1998|unzs:Lower Hutt City:1976-2026
+Lower Hutt City B,Wellington,Lower Hutt,NZL,unzs:Lower Hutt City:1993-2021
+Lynn-Avon United,,,NZL,unzs:Lynn-Avon United:1996-2010
+Lynndale,,,NZL,unzs:Lynndale:1973-1995
+Manawatu AFC,Manawatu-Whanganui,Palmerston North,NZL,unzs:Manawatu:2004
+Manawatu AFC B,Manawatu-Whanganui,Palmerston North,NZL,unzs:Manawatu:2000-2003
+Manawatu United,Manawatu-Whanganui,Palmerston North,NZL,unzs:Manawatu:1989-1998|unzs:Manawatu United:1974-1985
 Manawatu United B,Manawatu-Whanganui,Palmerston North,NZL,unzs:Manawatu:1987-1988
-Manukau City,,,NZL,unzs:Manukau CIty:1988|unzs:Manukau City:1988-1990
-Manurewa,Auckland,Auckland,NZL,rsssf:Manurewa:1975|unzs:Manurewa:1974-1978
+Mangere United,,,NZL,unzs:Mangere United:2004-2006
+Manukau City,,,NZL,unzs:Manukau CIty:1988|unzs:Manukau City:1988-2002
+Manukau United,Auckland,Auckland,NZL,unzs:Manukau United:2018-2025
+Manurewa,Auckland,Auckland,NZL,rsssf:Manurewa:1975|unzs:Manurewa:1974-2026
 Maori Hill,Otago,Dunedin,NZL,unzs:Maori Hill:1971
+Marist Napier,,,NZL,unzs:Marist Napier:2021-2022
+Marist Palmerston North,,,NZL,unzs:Marist Palmerston North:2000-2026
+Marlborough United,,,NZL,unzs:Marlborough United:2000-2001
 Massey,,,NZL,unzs:Massey:1990-1991
-Massey University,,,NZL,unzs:Massey University:1985-1988
+Massey University,,,NZL,unzs:Massey University:1985-2022
 Masterton,Wairarapa,Masterton,NZL,unzs:Masterton:1979-1985
-Metro FC,Auckland,Auckland,NZL,unzs:Metro College:1972-1985
-Miramar Rangers,Wellington,Wellington,NZL,unzs:Miramar Rangers:1970-1980
-Miramar Rangers B,Wellington,Wellington,NZL,unzs:Miramar Rangers:1989-1992
-Mosgiel,Otago,Mosgiel,NZL,unzs:Mosgiel:1972-1990
-Moturoa,Taranaki,New Plymouth,NZL,unzs:Moturoa:1974
+Maycenvale United,,,NZL,unzs:Maycenvale United:2011-2012
+Melville United,Waikato,Hamilton,NZL,unzs:Melville:1994-1995|unzs:Melville United:1997-2025
+Metro FC,Auckland,Auckland,NZL,rsssf:Metro:2000|unzs:Metro:1995-2024|unzs:Metro College:1972-1985
+Mid-Canterbury United,,,NZL,unzs:Mid-Canterbury United:2001
+Miramar Rangers,Wellington,Wellington,NZL,unzs:Miramar Rangers:1970-2020
+Miramar Rangers B,Wellington,Wellington,NZL,unzs:Miramar Rangers:1989-2024
+Mosgiel,Otago,Mosgiel,NZL,unzs:Mosgiel:1972-2026
+Mosgiel B,Otago,Mosgiel,NZL,unzs:Mosgiel:2022
+Motueka,Nelson,Motueka,NZL,rsssf:Motueka:2023-2024
+Moturoa,Taranaki,New Plymouth,NZL,unzs:Moturoa:1974-2003
 Mount Albert,Auckland,Auckland,NZL,rsssf:Mt Albert-Ponsonby:1970|unzs:Mt. Albert:1970
-Mount Maunganui,Bay of Plenty,Mount Maunganui,NZL,unzs:Mt Maunganui:1986
-Mount Roskill,Auckland,Auckland,NZL,unzs:Mt Roskill:1978-1992
-Mt Albert-Ponsonby,Auckland,Auckland,NZL,unzs:Mt Albert-Ponsonby:1975-1992|unzs:Mt. Albert-Ponsonby:1973-1974
+Mount Maunganui,Bay of Plenty,Mount Maunganui,NZL,unzs:Mt Maunganui:1986-1994
+Mount Roskill,Auckland,Auckland,NZL,unzs:Mt Roskill:1978-1993
+Mount Wellington,Auckland,Auckland,NZL,unzs:Mt. Wellington:1997-1998|unzs:Univ.-Mt. Wellington:2003-2005|unzs:University-Mt. Wellington:2004-2006
+Mt Albert-Ponsonby,Auckland,Auckland,NZL,unzs:Mt Albert-Ponsonby:1975-1992|unzs:Mt. Albert-Ponsonby:1973-2026
 Naenae Old Boys,,,NZL,unzs:Naenae Old Boys:1970-1974
-Napier City Rovers,Hawke's Bay,Napier,NZL,unzs:Napier City Rovers:1976-1986
-Napier City Rovers B,Hawke's Bay,Napier,NZL,unzs:Napier City Rovers:1992
+Napier City Rovers,Hawke's Bay,Napier,NZL,unzs:Napier City Rovers:1976-2020
+Napier City Rovers B,Hawke's Bay,Napier,NZL,unzs:Napier City Rovers:1992-2023
 Napier Rovers,Hawke's Bay,Napier,NZL,unzs:Napier Rovers:1970-1972
+Nelson Suburbs,Nelson,Nelson,NZL,unzs:Nelson Suburbs:2001-2021
+Nelson Suburbs B,Nelson,Nelson,NZL,rsssf:Nelson Suburbs B:2023-2025|unzs:Nelson Suburbs:2000
+Nelson Suburbs C,Nelson,Nelson,NZL,rsssf:Nelson Suburbs C:2023
+Nelson Suburbs U18,,,NZL,rsssf:Nelson Suburbs U18:2025
 Nelson United,Nelson,Nelson,NZL,unzs:Nelson United:1971-1990
-New Brighton,Canterbury,Christchurch,NZL,rsssf:New Brighton:1971|unzs:New Brighton:1970-1986
-New Plymouth City,,,NZL,unzs:New Plymouth City:1990
+New Brighton,Canterbury,Christchurch,NZL,rsssf:New Brighton:1971|unzs:New Brighton:1970-2006
+New Plymouth City,,,NZL,unzs:New Plymouth City:1990-1996
 New Plymouth Old Boys,Taranaki,New Plymouth,NZL,unzs:New Plymouth Old Boys:1988-1989
-Nomads United,Canterbury,Christchurch,NZL,unzs:Nomads United:1980-1986
+New Plymouth Rangers,Taranaki,New Plymouth,NZL,unzs:New Plymouth Rangers:2021-2024
+Ngaruawahia United,,,NZL,unzs:Ngaruawahia United:1995-2025
+Nomads United,Canterbury,Christchurch,NZL,unzs:Nomads United:1980-2021
+Nomads United B,Canterbury,Christchurch,NZL,rsssf:Nomads United B:2023-2025
 North End United,,,NZL,unzs:North End United:1972-1986
-North Shore United,Auckland,Auckland,NZL,rsssf:North Shore Utd:1973|unzs:North Shore United:1970-1973
-North Wellington,Wellington,Wellington,NZL,unzs:North Wellington:1983-1992
-Northern AFC,Otago,Dunedin,NZL,unzs:Northern:1970-1992
-Northern Hearts,Otago,Dunedin,NZL,unzs:Northern Hearts:1977-1981
-Oamaru,Otago,Oamaru,NZL,unzs:Oamaru:1984-1991
-Oratia United,Auckland,Auckland,NZL,unzs:Oratia United:1987-1992
-Otago University,,,NZL,unzs:Otago University:1982
+North Shore United,Auckland,Auckland,NZL,rsssf:North Shore Utd:1973-2001|unzs:North Shore United:1970-2026
+North Wellington,Wellington,Wellington,NZL,unzs:North Wellington:1983-2026
+North Wellington B,Wellington,Wellington,NZL,unzs:North Wellington:2021-2022
+Northern AFC,Otago,Dunedin,NZL,unzs:Northern:1970-2025
+Northern AFC B,Otago,Dunedin,NZL,unzs:Northern:2026
+Northern Hearts,Otago,Dunedin,NZL,unzs:Northern Hearts:1977-2026
+Northern Rovers,,,NZL,unzs:Northern Rovers:2022-2026
+Northland United,,,NZL,unzs:Northland United:1996
+Oamaru,Otago,Oamaru,NZL,unzs:Oamaru:1984-1994
+Onehunga Sports,,,NZL,unzs:Onehunga Sports:1994-2019
+Onehunga-Mangere United,,,NZL,unzs:Onehunga-Mangere United:2022-2026
+Oratia United,Auckland,Auckland,NZL,unzs:Oratia United:1987-1996
+Otago University,,,NZL,unzs:Otago University:1982-2026
+Otago Youth,,,NZL,unzs:Otago Youth:2009
 Otara Rangers,,,NZL,unzs:Otara Rangers:1986
+Pakuranga Town,,,NZL,unzs:Pakuranga Town:1993-1995
 Palmerston City,,,NZL,unzs:Palmerston City:1970-1973
-Papakura City,,,NZL,unzs:Papakura City:1973-1992
+Palmerston North End,,,NZL,unzs:Palmerston North End:2021-2022
+Palmerston North United,,,NZL,unzs:Palmerston North United:2023-2026
+Papakura City,,,NZL,unzs:Papakura City:1973-2005
+Papanui Redwood,,,NZL,unzs:Papanui Redwood:1999
 Papanui Working Mens Club,,,NZL,unzs:Papanui Working Mens Club:1979
-Papatoetoe,Auckland,Auckland,NZL,unzs:Papatoetoe:1971-1991
-Petone,Wellington,Lower Hutt,NZL,unzs:Petone:1970-1992
+Papatoetoe,Auckland,Auckland,NZL,unzs:Papatoetoe:1971-2010
+Paraparaumu United,,,NZL,unzs:Paraparaumu United:1999-2001
+Parklands,,,NZL,unzs:Parklands:1996
+Parklands United,,,NZL,rsssf:Parklands United:2023-2024
+Peringa United,,,NZL,unzs:Peringa United:2024
+Petone,Wellington,Lower Hutt,NZL,unzs:Petone:1970-2020
+Petone B,Wellington,Lower Hutt,NZL,unzs:Petone:2024
 Ponsonby,Auckland,Auckland,NZL,unzs:Ponsonby:1970
 Porirua United,Wellington,Porirua,NZL,rsssf:Porirua Utd:1974|unzs:Porirua United:1973-1982
 Porirua Viard United,,,NZL,unzs:Porirua Viard United:1987-1991
-Queens Park (Invercargill),Southland,Invercargill,NZL,unzs:Queens Park:1973-1986
+Queens Park (Invercargill),Southland,Invercargill,NZL,unzs:Queens Park:1973-2026
+Queenstown,,,NZL,unzs:Queenstown:2009-2010
+Queenstown Rovers,,,NZL,unzs:Queenstown Rovers:2001-2024
+Rangers AFC Blenheim,Marlborough,Blenheim,NZL,rsssf:Rangers AFC Blenheim:2023-2025
+Raumati Hearts,,,NZL,unzs:Raumati Hearts:1993-1999
+Red Sox,,,NZL,unzs:Red Sox:2002-2004
+Red Sox Manawatu,,,NZL,unzs:Red Sox Manawatu:2005-2006
+Red Sox Riverside,,,NZL,unzs:Red Sox Riverside:2000-2001
+Riccarton,Canterbury,Christchurch,NZL,unzs:Riccarton:1993-1995
+Richmond,Nelson,Richmond,NZL,rsssf:Richmond:2023-2025
+Richmond Athletic,,,NZL,unzs:Richmond Athletic:2008
+Richmond City,,,NZL,unzs:Richmond City:2007
 Rose City,,,NZL,unzs:Rose City:1986
-Roslyn-Wakari,Otago,Dunedin,NZL,unzs:Roslyn Wakari:1970-1992
-Rotorua City,,,NZL,unzs:Rotorua City:1976-1992
-Seatoun,Wellington,Wellington,NZL,unzs:Seatoun:1970-1992
-Shamrock (Christchurch),Canterbury,Christchurch,NZL,unzs:Shamrock:1970-1986
+Roslyn-Wakari,Otago,Dunedin,NZL,unzs:Roslyn Wakari:1970-2026
+Roslyn-Wakari B,Otago,Dunedin,NZL,unzs:Roslyn Wakari:1993-1995
+Rotorua City,,,NZL,unzs:Rotorua City:1976-1994
+Seatoun,Wellington,Wellington,NZL,unzs:Seatoun:1970-2026
+Selwyn United,Canterbury,Rolleston,NZL,unzs:Selwyn United:2018-2021
+Selwyn United B,Canterbury,Rolleston,NZL,rsssf:Selwyn United B:2024-2025
+Shamrock (Christchurch),Canterbury,Christchurch,NZL,unzs:Shamrock:1970-1995
+Soccersouth Youth,,,NZL,unzs:Soccersouth Youth:2006-2008
 South Auckland Rangers,,,NZL,unzs:South Auckland Rangers:1987-1989
-South Canterbury United,,,NZL,unzs:South Canterbury United:1982-1988
-Southland United,,,NZL,unzs:Southland United:1990-1991
+South Canterbury United,,,NZL,unzs:South Canterbury United:1982-2007
+Southland United,,,NZL,unzs:Southland Spirit:2001-2011|unzs:Southland United:1990-2019
+St Albans Shirley,,,NZL,unzs:St. Albans-Shirley:1994
 St Kilda-Mornington,,,NZL,unzs:St. Kilda - Mornington:1970-1971
-Stokes Valley,,,NZL,unzs:Stokes Valley:1980
-Stop Out,Wellington,Lower Hutt,NZL,unzs:Stop Out:1981-1992
-Takapuna,Auckland,Auckland,NZL,rsssf:Takapuna City:1971|unzs:Takapuna CIty:1977|unzs:Takapuna City:1971-1989
+Stokes Valley,,,NZL,unzs:Stokes Valley:1980-1996
+Stop Out,Wellington,Lower Hutt,NZL,unzs:Stop Out:1981-2026
+Tahuna,Nelson,Nelson,NZL,rsssf:Tahuna:2023-2025
+Takapuna,Auckland,Auckland,NZL,rsssf:Takapuna City:1971|unzs:Takapuna:1996-2026|unzs:Takapuna CIty:1977|unzs:Takapuna City:1971-1989
+Taradale,,,NZL,unzs:Taradale:2000-2026
 Taranaki United,,,NZL,unzs:Taranaki United:1978-1984
-Tawa,Wellington,Wellington,NZL,unzs:Tawa:1982-1991
-Timaru City,,,NZL,unzs:Timaru City:1972-1981
-University of Canterbury,Canterbury,Christchurch,NZL,unzs:Canterbury University:1974
+Tararua United,,,NZL,unzs:Tararua United:1995-1996
+Taupo,,,NZL,unzs:Taupo:2026
+Tauranga City,Bay of Plenty,Tauranga,NZL,unzs:Tauranga City:1993-2023|unzs:Tauranga City United:2004-2016
+Tauranga City United,,,NZL,rsssf:Tauranga City:2000|unzs:Tauranga City United:2000
+Tawa,Wellington,Wellington,NZL,unzs:Tawa:1982-2026
+Te Kotahitanga,,,NZL,unzs:Te Kotahitanga:2024-2025
+Team Taranaki,,,NZL,unzs:Team Taranaki:2004-2017
+Three Kings United,,,NZL,unzs:Three Kings United:1999-2018
+Timaru City,,,NZL,unzs:Timaru City:1972-1999
+University of Canterbury,Canterbury,Christchurch,NZL,rsssf:Universities:2023|unzs:Canterbury Universities:2016-2018|unzs:Canterbury University:1974-2015
+University of Canterbury B,Canterbury,Christchurch,NZL,rsssf:Universities B:2025
+Upper Hutt City,Wellington,Upper Hutt,NZL,unzs:Upper Hutt City:1999-2024
 Upper Hutt United,,,NZL,unzs:Upper Hutt United:1973-1975
 Viard Old Boys,,,NZL,unzs:Viard Old Boys:1982-1984
+Waiheke United,Auckland,Auckland,NZL,unzs:Waiheke United:2021-2023
+Waihopai,Southland,Invercargill,NZL,unzs:Waihopai:1993-2000
 Waikato United,Waikato,Hamilton,NZL,unzs:Waikato:1987
-Wainuiomata,,,NZL,unzs:Wainuiomata:1970-1992
+Waimakariri United,,,NZL,rsssf:Waimakariri United:2023-2025|unzs:Waimakariri United:2021
+Wainuiomata,,,NZL,unzs:Wainuiomata:1970-2026
+Wairarapa United,,,NZL,unzs:Wairarapa United:2002-2020
+Waitakere City,Auckland,Auckland,NZL,rsssf:Waitakere City:2002|rsssf:Waitakere City (Auckland):2002|unzs:Waitakere City:1997-2020
+Waitemata,,,NZL,unzs:Waitemata:2021-2022
 Waitemata City,,,NZL,unzs:Waitemata City:1980-1987
-Wanganui East Athletic,,,NZL,unzs:Wanganui East Athletic:1982-1992
+Wanaka,Otago,Wanaka,NZL,unzs:Wanaka:2019-2024
+Wanganui City,,,NZL,unzs:Wanganui City:2000-2002
+Wanganui East Athletic,,,NZL,unzs:Wanganui East Athletic:1982-2004
 Waterside,Wellington,Wellington,NZL,rsssf:Waterside:1970-1973|unzs:Waterside:1970-1987
-Waterside Karori,Wellington,Wellington,NZL,unzs:Waterside Karori:1988-1992
+Waterside Karori,Wellington,Wellington,NZL,unzs:Waterside Karori:1988-2020
+Waterside Karori B,Wellington,Wellington,NZL,unzs:Waterside Karori:2023-2024
 Wellington City,Wellington,Wellington,NZL,rsssf:Wellington City:1975|unzs:Wellington City:1976-1985
-Wellington Olympic,Wellington,Wellington,NZL,unzs:Wellington Olympic:1983-1992
-Wellington United,Wellington,Wellington,NZL,rsssf:Wellington D.U.:1972-1975|unzs:Wellington Diamond United:1970-1975
-Wellington United B,Wellington,Wellington,NZL,unzs:Wellington United:1986-1991
+Wellington Marist,Wellington,Wellington,NZL,unzs:Marist Wellington:2002
+Wellington Olympic,Wellington,Wellington,NZL,unzs:Wellington Olympic:1983-2020
+Wellington Olympic B,Wellington,Wellington,NZL,unzs:Wellington Olympic:2021-2024
+Wellington Phoenix C,Wellington,Wellington,NZL,unzs:Wellington Phoenix:2023-2024
+Wellington United,Wellington,Wellington,NZL,rsssf:Wellington D.U.:1972-1975|rsssf:Wellington Utd:2001|unzs:Wellington Diamond United:1970-1975|unzs:Wellington United:1996-2021
+Wellington United B,Wellington,Wellington,NZL,unzs:Wellington United:1986-1995
 West Auckland,,,NZL,unzs:West Auckland:1987-1989
-Western AFC,Canterbury,Christchurch,NZL,unzs:Western:1970-1992
-Western Suburbs,Wellington,Porirua,NZL,rsssf:Western Suburbs:1971|unzs:Western Suburbs:1972
+West Coast Rangers,Auckland,Auckland,NZL,unzs:West Coast Rangers:2022-2026
+Western AFC,Canterbury,Christchurch,NZL,rsssf:Western:2023-2025|unzs:Western:1970-2021
+Western Rangers,,,NZL,unzs:Western Rangers:1999
+Western Springs,Auckland,Auckland,NZL,unzs:Western Springs:2015-2020
+Western Suburbs,Wellington,Porirua,NZL,rsssf:Western Suburbs:1971-2002|rsssf:Western Suburbs (Wellington):2002|unzs:Western Suburbs:1972-2020
+Western Suburbs B,Wellington,Porirua,NZL,unzs:Western Suburbs:2021
+Whanganui Athletic,Wanganui,Wanganui,NZL,unzs:Wanganui Athletic:2021-2022|unzs:Whanganui Athletic:2024
 Whangarei,,,NZL,unzs:Whangarei:1970-1971
 Whangarei City,,,NZL,unzs:Whangarei:1972-1973|unzs:Whangarei City:1972-1982
-Woolston Working Mens Club,,,NZL,unzs:Woolston Working Mens Club:1973-1992
+Woolston Technical,,,NZL,unzs:Woolston Technical:2007-2011
+Woolston WMC,,,NZL,unzs:Woolston WMC:2002
+Woolston Working Mens Club,,,NZL,unzs:Woolston Working Mens Club:1973-1999

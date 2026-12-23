@@ -911,3 +911,34 @@ da NSL de 1978-1979) e na `nzl-copa` (1968 e 1972-1981, quando os dois jogaram a
 somava os jogos dos dois). Regra em `coleta/nzl-1/clubes_nzl.py`. Testes de carga: `nzl-1: 55 edições, 7481 jogos, 1
 clubes novos -> OK`; `nzl-copa: 98 edições, 8360 jogos, 1 clubes novos -> OK`. **Pedido ao agente 1:** recarregar a
 `nzl-1` e a `nzl-copa` (o Christchurch Rangers perde os jogos de 1978-1979 na NSL e os do Courier Rangers na copa).
+
+## Recado de fim de coleta — nzl-2 (partes 2 a 4) — 22/12/2026
+
+1. **O que foi feito:** as partes 2 a 4 da `nzl-2` (2º nível da Nova Zelândia, 1993-2026), pela recomendação de escopo de
+   22/12; com a parte 1, a nzl-2 fica completa: 57 edições, 20.670 jogos, 246 clubes. Parte 2 (1993-2003): 11 edições,
+   5.123 jogos; parte 3 (2004-2020): 17 edições, 6.542 jogos; parte 4 (2021-2026): 6 edições, 2.101 jogos. Campeão só
+   onde houve série de acesso com jogos na fonte: 2000 Caversham, 2001 North Shore United, 2002 Caversham (e 1970-1975 da
+   parte 1); os outros anos sem campeão (D-31).
+2. **Commit:** o deste recado ("Coleta Oceania: ligas regionais da Nova Zelândia (nzl-2), partes 2 a 4").
+3. **Teste de carga:** `nzl-2: 57 edições, 20670 jogos, 44 clubes novos -> OK` (a parte 1 sai idêntica à do GitHub).
+4. **Pedidos ao banco e ao painel:** recarregar a `nzl-2` inteira; de 2000 em diante há até 5 grupos (as ligas das
+   federações) e fases de finais de zona e série de acesso; jogos sem data nem rodada, salvo os playoffs da RSSSF de
+   2000-2002.
+5. **Decisões:** as do escopo (as ligas abaixo da liga nacional em cada época, como grupos). Novas: 1996-1999 entram com
+   observação (liga nacional de verão ao lado); times B só nos anos em que a liga nacional era do mesmo inverno
+   (1970-1995, 1999-2003, 2021-2026); 2004 entra (a liga de franquias só começou em outubro); 2009, o título da Northern
+   pelo playoff dos 4 primeiros (Melville United); 2010, a Northern em classificatória e Premier (só os jogos novos);
+   2018-2019, a Southern League como 2ª fase da Mainland e da Football South; 2021, a Southern League fica de fora (é da
+   nzl-1); 2025-2026, a Central League 2 no lugar da Capital e da Central Federation (que caíram para o 3º nível).
+   **Confirmado pelo Guilherme em 23/12:** 2000 = Caversham campeão (venceu a série entre os campeões de zona, mas perdeu depois
+   o jogo de acesso para o Metro, último da liga nacional).
+6. **O que não deu para coletar:** Canterbury e Nelson de 2022 e 2026 (só o campeão, na observação); os jogos de
+   Canterbury e Nelson de 2023-2025 (só a tabela da RSSSF); a South Island Football Championship (2008-2017); os playoffs
+   de acesso e rebaixamento entre divisões; datas, autores e público.
+7. **Onde a revisão deve olhar primeiro:** 29 das 149 tabelas novas não fecham com os jogos (1993 Southern Norte, 1995
+   Central com "7" gols do Tararua, 1999 Southern Sul; o resto, pontos dados ao adversário ou um gol; lista em
+   `docs/coleta/nzl-2.md`); a 2000; os achados de clubes: a nzl-copa junta FC Nelson e Nelson Suburbs; "Woolston Working
+   Mens Club" x "Woolston"; Queenstown x Queenstown Rovers; Red Sox x Red Sox Riverside x Red Sox Manawatu; Tauranga City
+   United x Tauranga City (mantidos separados, como na nzl-copa).
+8. **Próxima competição:** a fase 3 dos outros países, com os escopos já pesquisados
+   (`coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`), depois do ok do Guilherme.
