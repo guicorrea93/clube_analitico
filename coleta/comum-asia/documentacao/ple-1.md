@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1902 (1902 com placar); **gols:** 5341; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 250 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** ac6cfb3b.
 - **Observação da competição:** a liga da Cisjordânia (West Bank Premier League, a que dá a vaga na AFC), de 1976/77 a 2023/24, pela lista de campeões da RSSSF; as temporadas antigas (até 1997 e 2006/07) só com o campeão ou os primeiros; 1986/87, 2005/06 e 2023/24 sem campeão; a liga de Gaza, o "Palestine Championship" de 1996 a 2002 e o campeonato do Mandato não entram
 
 ## 2. Edições, fontes e regras

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1445 (1445 com placar); **gols:** 4125; **gols com autor:** 1119 (27%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 13 edições com artilheiro (16 linhas, com empates).
 - **Classificação final:** 16 edições; **tabelas publicadas guardadas para conferência:** 215 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 9cc9eef7.
 - **Observação da competição:** a Martyr's Memorial A-Division League, a liga de Kathmandu (a 1ª divisão de fato), de 1954/55 a 2023: as 45 edições da lista de campeões da RSSSF; de 1954/55 a 1998 quase só o campeão; a National League e a Nepal Super League ficam fora
 
 ## 2. Edições, fontes e regras

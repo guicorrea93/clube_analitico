@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1847 (1820 com placar); **gols:** 7958; **gols com autor:** 692 (9%); **cartões:** 0.
 - **Clubes:** 44; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 41 edições; **tabelas publicadas guardadas para conferência:** 272 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 04914df9.
 - **Observação da competição:** a 1ª divisão de Macau desde 1984/85, como a contagem de títulos da RSSSF (Campeonato da 1ª Divisão do Futebol; Liga de Elite desde 2017); de 1984/85 a 1998/99 só o campeão; 2020 não oficial (a Macau Cup, na covid-19); os campeões soltos de antes de 1984 não entram
 
 ## 2. Edições, fontes e regras

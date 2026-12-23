@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 371 (371 com placar); **gols:** 1115; **gols com autor:** 52 (5%); **cartões:** 0.
 - **Clubes:** 16; **artilheiros:** 8 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 8 edições; **tabelas publicadas guardadas para conferência:** 68 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** a828b944.
 - **Observação da competição:** Primeira Divisão da Liga Futebol Amadora (LFA, até 2019) e da Liga Futebol Timor-Leste (LFTL, desde 2020), a liga nacional, desde 2016 (8 edições até 2026; 2020, 2022 e 2024 não houve); a Faze Apuramentu de 2015/16, a Copa FFTL (2020 e 2024), os campeonatos da colônia (1973 e 1974), os nacionais sem campeão conhecido (2001 a 2006) e as copas não entram
 
 ## 2. Edições, fontes e regras

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 481 (481 com placar); **gols:** 1668; **gols com autor:** 221 (13%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 7 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 37 edições; **tabelas publicadas guardadas para conferência:** 139 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** a669f0df.
 - **Observação da competição:** a liga da cidade de Cabul (1946 a 2011, a 1ª divisão de fato, só nos anos com campeão conhecido; quase sempre só o campeão), a Afghan Premier League (2012 a 2020, as 8 franquias regionais, em grupos e mata-mata) e a Afghanistan Champions League (2021 em diante; 2023 não houve)
 
 ## 2. Edições, fontes e regras

@@ -41,6 +41,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Butanês | 32 (1986–2026) | 8 | 1077 | 31 | 0 | 49 | 19 / 0 | não | 264383a9 | 0 | [bhu-1](bhu-1.md) |
 | Campeonato Norte-Coreano | 41 (1985–2025/26) | 35 | 417 | 18 | 0 | 23 | 3 / 3 | não | 27fbda50 | 0 | [prk-1](prk-1.md) |
 | Campeonato Maldívio | 24 (2000–2025/26) | 0 | 1411 | 1772 | 30 | 38 | 23 / 0 | não | c2d2801a | 0 | [mdv-1](mdv-1.md) |
+| Campeonato Palestino | 26 (1976/77–2023/24) | 11 | 1902 | 0 | 0 | 35 | 15 / 0 | não | ac6cfb3b | 0 | [ple-1](ple-1.md) |
+| Campeonato Bruneano | 24 (1984–2025/26) | 6 | 1396 | 701 | 0 | 43 | 16 / 2 | não | 696ad3e7 | 0 | [bru-1](bru-1.md) |
+| Campeonato Laosiano | 34 (1990–2025/26) | 10 | 1213 | 14 | 0 | 56 | 15 / 0 | não | 833110ad | 0 | [lao-1](lao-1.md) |
+| Campeonato Macaense | 42 (1984/85–2026) | 15 | 1847 | 692 | 0 | 44 | 22 / 1 | não | 04914df9 | 0 | [mac-1](mac-1.md) |
+| Campeonato Afegão | 37 (1946–2026) | 20 | 481 | 221 | 0 | 48 | 14 / 0 | não | a669f0df | 0 | [afg-1](afg-1.md) |
+| Campeonato Nepalês | 45 (1954/55–2023) | 33 | 1445 | 1119 | 0 | 34 | 12 / 0 | não | 9cc9eef7 | 0 | [nep-1](nep-1.md) |
+| Campeonato Timorense | 8 (2016–2026) | 0 | 371 | 52 | 0 | 16 | 8 / 0 | não | a828b944 | 0 | [tls-1](tls-1.md) |
 
 ## Pendências de todas as competições
 
@@ -211,6 +218,41 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **mdv-1:** O ogol só tem jogos de 2017 em diante, e 2018 incompleto (34 de 73); de 2000 a 2016 não há uma segunda fonte para os placares, fora a tabela e a matriz da Wikipédia de 2007 em diante.
 - **mdv-1:** A confirmar a identidade de Thoddoo FC = Kalhaidhoo ZJ (renomeado e mudou de ilha) e de Mahibadhoo ZG = Mahibadhoo ZJ; a FAM ou os artigos dos clubes em divehi resolveriam.
 - **mdv-1:** Diferenças que ficaram com a RSSSF: o Victory de 2014 (8-2-9 na Wikipédia), 4 placares das caixas de 2018 e o Eagles x Maziya de 2023 (0-0 no ogol); um relatório de jogo resolveria.
+- **ple-1:** 2005/06 só tem as 7 primeiras rodadas e fica sem campeão ("not known, possibly abandoned"). O fim da temporada e o campeão que o ogol e a Wikipédia dão (Markaz Tulkarm) poderiam sair do kooora.com ou do arquivo da federação (pfa.ps).
+- **ple-1:** 2010/11 e 2011/12 só têm a tabela final da RSSSF: nem o ogol nem a Wikipédia têm os jogos. As rodadas poderiam vir do kooora.com ou do goalzz. Em 2011/12 elas também decidiriam a divergência Jabal Al-Mukaber x Thaqafi Tulkarm com a Wikipédia.
+- **ple-1:** De 1976/77 a 1997 e em 2006/07 só há o campeão ou os primeiros colocados. As tabelas completas poderiam vir da fonte [Kha 13] da RSSSF (Issam Khalidi) ou da imprensa da época (al-Fajr). A Wikipédia dá números sem fonte para 1981/82, 1984, 1985/86 e 1997.
+- **ple-1:** Identidade a confirmar (artigos em árabe da Wikipédia ou o site da federação): o Silwan campeão de 1976/77 x o Silwan fundado em 1992; o Al-Bireh Group de 1976/77 x o Mosaset Al-Bireh; o Shabab Azzaririya de 1981/82; o Al-Islam de 2005/06 como Islami Bethlehem.
+- **ple-1:** Nenhuma fonte tem os autores dos gols nem os cartões; o kooora.com tem as súmulas das temporadas recentes. Em 2009/10 o Jabal Al-Mukaber x Hilal Al-Quds tem o mesmo mando nos dois turnos, sem outra fonte para decidir.
+- **bru-1:** As tabelas de 2002 são parciais: a RSSSF não tem 9 dos 56 jogos da 1ª fase nem 9 dos 28 da 2ª (um deles, Army x Kasuka, só com o vencedor). As tabelas finais dos grupos e os placares que faltam podem estar nos PDFs da Pelita Brunei de 2002 (pelitabrunei.gov.bn, Arkib Dokumen).
+- **bru-1:** 1984 a 1993 têm só o campeão: não há vice, tabela nem jogos do playoff entre os campeões distritais. A fonte da RSSSF é [Grü 07]; um arquivo do Borneo Bulletin ou da Pelita Brunei resolveria. A final da President's Cup de 1984 (ABDB 1-0 Belait District) está só na observação.
+- **bru-1:** Identidades a confirmar (clubes_bru.py): Kasuka de 2002 a 2007/08 = o de 2016 em diante (reformed in 2014; o ogol dá outro código); Najip I-Team x Bakes (compra de 2018, a RSSSF diz renamed). Os sites dos clubes ou da FABD (the-fabd.com) resolveriam.
+- **bru-1:** Autores dos gols só em 2007/08 e 2009/10 (701 de 822 gols), da RSSSF. As outras temporadas não têm autores em nenhuma das fontes baixadas. Os relatórios de jogo da FABD (2023 em diante) ou o Borneo Bulletin poderiam completar.
+- **bru-1:** Mando desconhecido em 10 pares (2004, 2005/06, 2007/08, 2015 e 2018/19), em que a RSSSF põe o mesmo clube na frente nos dois jogos. Não há matriz de resultados na Wikipédia nesses anos.
+- **lao-1:** De 1990 a 2003 só há o campeão (às vezes o vice ou a final): nem a RSSSF, nem a Wikipédia, nem o ogol têm tabela ou jogos; jornais laosianos (Vientiane Times) ou a federação (LFF) resolveriam.
+- **lao-1:** 2002, 2003, 2005/06, 2006/07, 2008, 2010, 2011 e 2012 têm só parte dos jogos (de 3 a 18) e, de 2002 a 2008, nenhuma tabela final; os blogs citados pela RSSSF (Lao Football Fanclub, laofootball.blogspot.com, Kanlagna FC) e o arquivo do Vientiane Times poderiam completar.
+- **lao-1:** O mando de 37 pares de 2004, 2005, 2008, 2014 e 2015 não é conhecido (a RSSSF põe o mesmo clube na frente nos dois jogos; a matriz da Wikipédia de 2004 não fecha com a tabela do próprio artigo); uma súmula oficial ou o soccerway resolveriam.
+- **lao-1:** Identidades a confirmar: Vientiane FC = Vientiane Capital (o escopo separava os dois), Vientiane Municipality x Vientiane FC, CSC Champa x SHB Vientiane, Savannakhet FC de 2025/26 x Savan United, Luang Prabang FC x Luang Prabang United e a data de fundação do Lanexang United; a LFF ou os artigos em lao dos clubes resolveriam.
+- **lao-1:** Não há autores de gol fora de 3 jogos de 2003 e 1 de 2010, nem cartões; as caixas de jogo da Wikipédia não existem para a liga e o ogol não foi aberto jogo a jogo.
+- **mac-1:** De 1984/85 a 1998/99 só há o campeão (a RSSSF não tem a página do ano): a imprensa de Macau (Jornal Tribuna de Macau, Ponto Final, Macao Daily) ou o arquivo da AFM resolveriam tabelas e vices.
+- **mac-1:** 2001/02, 2002/03 e 2003/04 têm só 34, 13 e 21 dos 56 jogos, muitos sem placar, e 2003/04 não tem a tabela final (vice pela Wikipédia em português, a confirmar); a mesma imprensa resolveria.
+- **mac-1:** Números da RSSSF a confirmar: 2006 (um gol a mais num dos dois jogos Polícia x sub-18), Polícia 2000/01 (20 pontos para 6-5-3) e Sporting de Macau 2024 (9 pontos para 3-3-11, os jogos dão 12); os relatórios de jogo da AFM (macaufa.com) resolveriam.
+- **mac-1:** Autores só em 2007/08, 2009, parte de 2005 e 2011 (RSSSF) e nas caixas da Wikipédia de 2014 a 2016; cartões nenhum: os PDFs de jogo da AFM (macaufa.com/pdf/<ano>/match_info, citados nas caixas de 2014) dariam autores e cartões de 2014 em diante.
+- **mac-1:** Identidade a confirmar: as seleções de base de 2006 a 2011 e o MFA Development como um clube só; o Leng Ngan de 1992/93 = o de 2000/01; a página do Leng Ngan, do Hap Kuan e do Wa Seng não existe na Wikipédia em inglês.
+- **afg-1:** A liga de Cabul (1946 a 2011) tem só o campeão em 18 das 22 edições, de fonte secundária ([Grü 07]). Há o pódio de 1984, a tabela de 2007 e 3 jogos soltos de 2006 e 2010. Os anos 'not known' (1956 a 1982, 1985 a 1994, 1996, 1999 a 2002) ficaram sem edição. O Kabul New Times e os jornais persas citados na Wikipédia (avapress, 8am) resolveriam parte.
+- **afg-1:** A Champions League de 2021 só tem 5 placares (3 jogos sem placar), o campeão e o vice (este pela Wikipédia). Os relatórios da federação (aff.org.af) ou da Ariana News/Tolo News resolveriam a tabela e os jogos.
+- **afg-1:** Autores dos gols só em 2012 (2 jogos), 2014, 2015, 2018 (final), 2020 e 2024 (30 jogos), pelas caixas da Wikipédia e pela RSSSF. Faltam 2013, 2016 a 2019, 2022 e de 2024/25 em diante. O site da Afghan Premier League (arquivado) e a Sofascore resolveriam.
+- **afg-1:** A identidade de três clubes fica a confirmar: Shiva = Shiwa (vice de 1984); o Toofan Herat (o Sarrafan renomeado em 2026) à parte do Toofan Harirod da APL; o Ariana Khost (2026) à parte do Ariana de Cabul. Os artigos dos clubes ou a imprensa afegã decidiriam.
+- **afg-1:** O ogol não tem 2021 nem de 2024 em diante, e em 2016 e 2017 só tem o mata-mata. A ACL de 2026 não tem artigo na Wikipédia: a ACL de 2024/25 a 2026 fica só com a RSSSF (mais a Wikipédia em 2024/25 e 2025).
+- **nep-1:** As 29 edições de 1954/55 a 1998 sem tabela (só o campeão) e as tabelas de 1981/82 (só o pódio) e 1985 (só os 4 primeiros): os arquivos da ANFA ou dos jornais nepaleses (The Rising Nepal, Gorkhapatra, Kathmandu Post) resolveriam.
+- **nep-1:** Identidade a confirmar: a "Police Force" de 1955/56 e 1956/57 e o "Army XI" de 1957/58 entram como Nepal Police Club e Tribhuvan Army Club (a Wikipédia junta, a RSSSF conta à parte). O Annapurna Club fica separado do Ranipokhari (a Wikipédia cita uma fusão sem fonte). O site da ANFA ou a história dos clubes resolveria.
+- **nep-1:** 1997: a tabela da RSSSF não fecha nos pontos do Three Star (24 com 8-3-0) e do Friends Club (15 com 7-1-3), e a causa não é conhecida. Os jogos de 1997 (ou outra fonte da tabela) resolveriam.
+- **nep-1:** 2000: os jogos estão sem a data (a RSSSF dá só o intervalo de cada rodada), e 7 jogos têm os autores incompletos. Faltam os autores de 2005/06 a 2023 (menos o 8-9 de 2006): o goalnepal.com ou as caixas de jogo da Wikipédia resolveriam.
+- **nep-1:** 2023: o caso Jawalakhel x Three Star (3-0 dado em 2025, revogado pelo Tribunal de Patan em 25/02/2026) foi mandado julgar de novo pela ANFA. Se sair decisão nova, rever o placar e a tabela (explicacoes.CAMPO).
+- **tls-1:** Autores de gol só em 2021 (52 de 52). De 2016 a 2019 e em 2023, 2025 e 2026 nenhuma fonte acessível tem os autores. As páginas da LFTL no Facebook e as fichas do ogol de cada jogo poderiam resolver.
+- **tls-1:** Sem cartões em nenhuma temporada. Só as súmulas da FFTL/LFTL teriam.
+- **tls-1:** Mando sem prova em dois jogos. Em 2017, Carsae x Cacusan de 01/07: a Wikipédia dá o mando ao Cacusan, a RSSSF e o ogol ao Carsae. Em 2026, Emmanuel x Aitana de 27/06: o ogol dá ao Aitana. As postagens da LFTL ou o globalsportsarchive poderiam decidir.
+- **tls-1:** Artilheiros só pela Wikipédia (o artigo da Primeira Divisão). Em 2026 o artigo da temporada dá 7 gols ao Ítalo Pimentel e a tabela dá 8. Em 2021 a RSSSF tem um "Husen Costa" que deve ser o Hasan Costa. Falta uma fonte oficial da LFTL.
+- **tls-1:** Não há artigo da temporada 2023 na Wikipédia (404). A conferência dessa edição foi só com o ogol.
 
 ## Próximas competições
 

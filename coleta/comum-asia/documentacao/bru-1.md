@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1396 (1396 com placar); **gols:** 6012; **gols com autor:** 701 (12%); **cartões:** 0.
 - **Clubes:** 43; **artilheiros:** 16 edições com artilheiro (17 linhas, com empates).
 - **Classificação final:** 18 edições; **tabelas publicadas guardadas para conferência:** 244 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 696ad3e7.
 - **Observação da competição:** o playoff entre os campeões dos 4 distritos (1984 a 1993, só o campeão), a B-League e a Premier League (2002 a 2011) e a Brunei Super League (2012/13 em diante); 2011, 2020 e 2021 abandonadas, sem campeão
 
 ## 2. Edições, fontes e regras

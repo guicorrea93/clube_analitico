@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1213 (1213 com placar); **gols:** 4589; **gols com autor:** 14 (0%); **cartões:** 0.
 - **Clubes:** 56; **artilheiros:** 10 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 181 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 833110ad.
 - **Observação da competição:** a lista de campeões da RSSSF inteira, de 1990 a 2025/26 (L-League, Lao League, Lao Premier League e Lao League 1); de 1990 a 2003 só o campeão ou dados parciais (em 1993, 1995 e 1997 dois campeões, D-07); 2021 sem campeão (abandonada); 1999 e 2009 sem edição
 
 ## 2. Edições, fontes e regras
