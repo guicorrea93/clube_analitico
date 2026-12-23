@@ -1,0 +1,16 @@
+{
+ "slug": "afg-1",
+ "nome": "Campeonato Afegão",
+ "nome_curto": "Afegão",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "AFG",
+ "pais_nome": "Afeganistão",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Afegão",
+ "menu_painel": "Afeganistão · 1ª divisão",
+ "do_painel": "do Campeonato Afegão",
+ "o_painel": "o Campeonato Afegão",
+ "observacao": "a liga da cidade de Cabul (1946 a 2011, a 1ª divisão de fato, só nos anos com campeão conhecido; quase sempre só o campeão), a Afghan Premier League (2012 a 2020, as 8 franquias regionais, em grupos e mata-mata) e a Afghanistan Champions League (2021 em diante; 2023 não houve)"
+}

@@ -1,0 +1,611 @@
+[
+{
+"temporada": "1946",
+"difs": [],
+"obs": [
+"a liga da cidade de Cabul (\"Kabul City League\", 12 clubes), criada em 1946, a primeira liga de clubes do país; só o campeão (lista da RSSSF, de fonte secundária: [Grü 07])"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1947",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1948",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1949",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1950",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1951",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1952",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1953",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1954",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1955",
+"difs": [],
+"obs": [
+"só o campeão; de 1956 a 1982 não há campeão conhecido (\"temporarily no championship played but resumed in 1970/71\", RSSSF) e não há edição"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1983",
+"difs": [],
+"obs": [
+"só o campeão (lista da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1984",
+"difs": [],
+"obs": [
+"\"1984 Championship\", no estádio nacional, de 27 de maio ao fim de junho, com 13 clubes (\"a mixture of state organizations and 'free' clubs\"); a RSSSF só tem os 3 primeiros (fonte: Kabul New Times); de 1985 a 1994 não há campeão conhecido e não há edição"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 13 clubes (só os 3 primeiros)"
+},
+{
+"temporada": "1995",
+"difs": [],
+"obs": [
+"só o campeão (\"Champions 1995: Karlappan\", RSSSF); 1996 não tem campeão conhecido e não tem edição"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1997/98",
+"difs": [],
+"obs": [
+"só o campeão: o Maiwand CSC (\"1376 (1997/98) Maiwand CSC won Kabul City League\", RSSSF, dos dados do próprio clube)",
+"a RSSSF anota que \"Pamir Kabul FC claim to have won 5 consecutive titles between 1997 and 2001\" (wikipedia page on Pamir Kabul FC): de 1999 a 2002 não há campeão conhecido (\"not known\") e não há edição; fica o Maiwand CSC, da RSSSF"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "2003",
+"difs": [],
+"obs": [
+"só o campeão: o \"Red Crescent Society\" da RSSSF é o Seramiasht (o clube do Crescente Vermelho afegão; \"In 2003, the team won the Kabul A Division Football League\", Wikipédia)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "2004",
+"difs": [],
+"obs": [
+"só o campeão (lista da RSSSF; o artigo do Ordu na Wikipédia conta os títulos de 2004, 2005 e 2006)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "2005",
+"difs": [],
+"obs": [
+"só o campeão; a página da RSSSF de 2005 só tem o \"Kabul Tournament\", um torneio de seleção (\"trials for picking a new Kabul football team\"), que não entra"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "2006",
+"difs": [],
+"obs": [
+"a \"Kabul League\" em dois grupos; a RSSSF só tem um jogo do grupo B e o topo dos grupos em 25 de junho (grupo A: Urdo, Sanayi, Shoa; grupo B: Kabul Bank, Maiwand, Solh) e o campeão (\"Champions: Ordu (presumably identical to Urdo)\")"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em 2 grupos (só o campeão e 1 jogo)"
+},
+{
+"temporada": "2007",
+"difs": [],
+"obs": [
+"a Kabul Premier League, criada pela federação com os 12 melhores clubes da A-Division de Cabul; início em 7 de junho, todos os jogos no Ghazi Stadium; a RSSSF tem a tabela final (fonte: AFF), sem os jogos; ela anota \"2 more losses than wins; apparently one match awarded against both clubs\" (47 vitórias e 49 derrotas); 2008 não foi disputada e não tem edição"
+],
+"conf": {
+"tabela da Wikipédia": [
+12,
+0
+]
+},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 12 clubes, turno único (só a tabela final, sem os jogos)"
+},
+{
+"temporada": "2009",
+"difs": [],
+"obs": [
+"só o campeão; a RSSSF só tem o topo da tabela em 8 de julho (Kabul Bank FC: 5 jogos, 5 vitórias, 15 pontos)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "2010",
+"difs": [],
+"obs": [
+"o Kabul \"A\" League; a RSSSF só tem 2 jogos do campeão (rodadas 1 e 2); a lista de campeões dá \"Feruzi FC [formerly Kabul Bank FC]\""
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos (só o campeão e 2 jogos)"
+},
+{
+"temporada": "2011",
+"difs": [],
+"obs": [
+"só o campeão; a página da RSSSF de 2011 não tem a liga de Cabul (só o Inter-zone Soccer Trophy e torneios regionais); de 2012 em diante a liga de Cabul é regional e fica fora (a 1ª divisão é a Afghan Premier League)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "2012",
+"difs": [],
+"obs": [
+"primeira Afghan Premier League (\"Roshan Afghan Premier League\"), com as 8 franquias regionais criadas para ela (os jogadores escolhidos num programa de televisão, \"Maidan-e-Sabz\"); todos os jogos no estádio da federação, em Cabul",
+"autores dos gols de 2 jogo(s) pelas caixas de jogo da Wikipédia (13 gols)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos",
+"Grupo 1: De Maiwand Atalan à frente de De Spin Ghar Bazan com os mesmos 7 pontos (pelo saldo de gols)",
+"Grupo 2: Oqaban Hindukush à frente de Mawjhai Amu com 1 ponto cada (pelo saldo de gols)"
+],
+"conf": {
+"tabela da Wikipédia": [
+8,
+0
+],
+"ogol": {
+"iguais": 14,
+"diferentes": 0,
+"mando_trocado": 1,
+"datas_diferentes": 0,
+"sem_par": 1,
+"jogos_ogol": 15
+},
+"caixas da Wikipédia": [
+15,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos de 4, turno único), semifinais em jogo único, disputa do 3º lugar, final"
+},
+{
+"temporada": "2013",
+"difs": [
+"tabela RSSSF x Wikipédia, Mawjhai Amu: (3, 0, 1, 2, 3, 7) x (3, 0, 2, 1, 3, 7)",
+"tabela RSSSF x Wikipédia, Oqaban Hindukush: (3, 2, 1, 0, 8, 3) x (3, 2, 1, 0, 8, 2)",
+"2013-08-29 Simorgh Alborz 2-2 Mawjhai Amu (ogol 12-0)"
+],
+"obs": [
+"o Shaheen Asmayee 3-1 Oqaban Hindukush de 23/08 foi anulado (\"annulled as both clubs fielded ineligible players\") e jogado de novo em 23/09 (1-1): fica só o jogo de novo",
+"a tabela da Wikipédia dá 0-2-1 ao Mawjhai Amu no grupo 1 (com 1 ponto: a soma não fecha) e 8-2 de gols ao Oqaban Hindukush no grupo 2; a RSSSF dá 0-1-2 e 8-3, que os jogos confirmam (Simorgh 2-2 Mawjhai, Toofan 3-0 Mawjhai, Mawjhai 1-2 Spinghar; Shaheen 1-1 Oqaban, Maiwand 1-2 Oqaban, Abasin 1-5 Oqaban); o ogol dá Simorgh Alborz 12-0 Mawjhai Amu (29/08; a RSSSF e a caixa da Wikipédia 2-2, que fecha a tabela) e só tem o Shaheen 3-1 Oqaban anulado de 23/08, sem o jogo de novo de 23/09; fica a RSSSF",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos",
+"Grupo 2: Oqaban Hindukush à frente de Shaheen Asmayee com os mesmos 7 pontos (pelo saldo de gols)",
+"fora dos jogos (anulado): 2013-08-23 Shaheen Asmayee 3-1 Oqaban Hindukush (RSSSF: \"annulled as both clubs fielded ineligible players\")",
+"correção na página da RSSSF: grupo 1: a tabela dá \"4.\" ao De Spinghar Bazan (3 pontos) e \"3.\" ao Mawjhai Amu (1 ponto), nessa ordem; pelos pontos e pela Wikipédia o De Spinghar Bazan é o 3º e o Mawjhai Amu o 4º",
+"correção na página da RSSSF: grupo 1: a outra metade da troca das posições"
+],
+"conf": {
+"tabela da Wikipédia": [
+6,
+2
+],
+"ogol": {
+"iguais": 16,
+"diferentes": 1,
+"mando_trocado": 0,
+"datas_diferentes": 0,
+"sem_par": 1,
+"jogos_ogol": 18
+},
+"caixas da Wikipédia": [
+16,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos de 4, turno único), semifinais em ida e volta, disputa do 3º lugar, final"
+},
+{
+"temporada": "2014",
+"difs": [
+"tabela RSSSF x Wikipédia, Mawjhai Amu: (3, 1, 0, 2, 6, 9) x (3, 1, 0, 2, 6, 10)",
+"tabela RSSSF x Wikipédia, De Maiwand Atalan: (3, 2, 0, 1, 4, 2) x (3, 2, 0, 1, 5, 2)",
+"tabela RSSSF x Wikipédia, Toofan Harirod: (3, 1, 1, 1, 4, 3) x (3, 1, 1, 1, 4, 4)",
+"2014-09-11 Toofan Harirod 0-1 De Maiwand Atalan (caixa da Wikipédia 0-2)"
+],
+"obs": [
+"a caixa de jogo e a tabela da Wikipédia dão Toofan Harirod 0-2 De Maiwand Atalan (11/09); a RSSSF e o ogol dão 0-1, que fecha a tabela da RSSSF; a Wikipédia também dá 10 gols sofridos ao Mawjhai Amu (a RSSSF 9, que os jogos confirmam: Oqaban 5-2, Shaheen 4-2 e 2-0 no Abasin); fica a RSSSF",
+"autores dos gols de 7 jogo(s) pelas caixas de jogo da Wikipédia (33 gols)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos"
+],
+"conf": {
+"tabela da Wikipédia": [
+5,
+3
+],
+"ogol": {
+"iguais": 17,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 0,
+"sem_par": 1,
+"jogos_ogol": 19
+},
+"caixas da Wikipédia": [
+17,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos de 4, turno único), semifinais em ida e volta, disputa do 3º lugar, final"
+},
+{
+"temporada": "2015",
+"difs": [
+"tabela RSSSF x Wikipédia, Mawjhai Amu: (3, 1, 1, 1, 3, 3) x (3, 2, 1, 0, 3, 3)",
+"tabela RSSSF x Wikipédia, Oqaban Hindukush: (3, 1, 1, 1, 2, 3) x (3, 1, 1, 2, 2, 3)"
+],
+"obs": [
+"a tabela da Wikipédia dá 2-1-0 ao Mawjhai Amu e 1-1-2 em 3 jogos ao Oqaban Hindukush no grupo A, e 2 pontos ao Simorgh Alborz (1-0-2) no grupo B (as somas não fecham); a RSSSF dá 1-1-1, 1-1-1 e 3 pontos, que os jogos (os mesmos 18 placares no ogol e nas caixas da Wikipédia) confirmam; fica a RSSSF",
+"autores dos gols de 13 jogo(s) pelas caixas de jogo da Wikipédia (34 gols)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos",
+"Grupo A: Mawjhai Amu à frente de Oqaban Hindukush com os mesmos 4 pontos (pelo saldo de gols)",
+"Grupo B: De Maiwand Atalan à frente de Toofan Harirod com os mesmos 4 pontos (pelo saldo de gols)"
+],
+"conf": {
+"tabela da Wikipédia": [
+6,
+2
+],
+"ogol": {
+"iguais": 18,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 1,
+"sem_par": 0,
+"jogos_ogol": 18
+},
+"caixas da Wikipédia": [
+18,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos de 4, turno único), semifinais em ida e volta, disputa do 3º lugar, final"
+},
+{
+"temporada": "2016",
+"difs": [],
+"obs": [
+"grupo A: De Maiwand Atalan, Shaheen Asmayee e Toofan Harirod com 6 pontos; \"De Maiwand Atalan second thanks to head-to-head tie-breaker\" (RSSSF)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos",
+"Grupo A: Shaheen Asmayee à frente de De Maiwand Atalan com os mesmos 6 pontos (pelo saldo de gols)",
+"Grupo A: De Maiwand Atalan à frente de Toofan Harirod com os mesmos 6 pontos",
+"Grupo B: Simorgh Alborz à frente de Oqaban Hindukush com os mesmos 4 pontos (pelo saldo de gols)"
+],
+"conf": {
+"tabela da Wikipédia": [
+8,
+0
+],
+"ogol": {
+"iguais": 6,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 1,
+"sem_par": 12,
+"jogos_ogol": 6
+},
+"caixas da Wikipédia": [
+6,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos de 4, turno único), semifinais em ida e volta, disputa do 3º lugar, final"
+},
+{
+"temporada": "2017",
+"difs": [],
+"obs": [
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos",
+"Grupo A: Shaheen Asmayee à frente de De Spin Ghar Bazan com os mesmos 6 pontos (pelos gols pró)",
+"Grupo A: Oqaban Hindukush à frente de Mawjhai Amu com os mesmos 3 pontos (pelo saldo de gols)"
+],
+"conf": {
+"tabela da Wikipédia": [
+8,
+0
+],
+"ogol": {
+"iguais": 4,
+"diferentes": 0,
+"mando_trocado": 1,
+"datas_diferentes": 0,
+"sem_par": 13,
+"jogos_ogol": 5
+},
+"caixas da Wikipédia": [
+6,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos de 4, turno único), semifinais em ida e volta, disputa do 3º lugar, final"
+},
+{
+"temporada": "2018",
+"difs": [],
+"obs": [
+"sem disputa do 3º lugar: os semifinalistas eliminados ficam em 3º e 4º pela campanha na fase de grupos (pontos, saldo, gols pró)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos"
+],
+"conf": {
+"tabela da Wikipédia": [
+8,
+0
+],
+"ogol": {
+"iguais": 15,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 0,
+"sem_par": 0,
+"jogos_ogol": 15
+},
+"caixas da Wikipédia": [
+15,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos de 4, turno único), semifinais em jogo único, final"
+},
+{
+"temporada": "2019",
+"difs": [],
+"obs": [
+"sem disputa do 3º lugar: os semifinalistas eliminados ficam em 3º e 4º pela campanha na fase de grupos (pontos, saldo, gols pró)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos",
+"Grupo 1: Mawjhai Amu à frente de De Maiwand Atalan com 1 ponto cada (pelo saldo de gols)"
+],
+"conf": {
+"tabela da Wikipédia": [
+8,
+0
+],
+"ogol": {
+"iguais": 14,
+"diferentes": 0,
+"mando_trocado": 1,
+"datas_diferentes": 0,
+"sem_par": 0,
+"jogos_ogol": 15
+}
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos de 4, turno único), semifinais em jogo único, final"
+},
+{
+"temporada": "2020",
+"difs": [],
+"obs": [
+"a última Afghan Premier League (\"discontinued after 2020\", RSSSF)",
+"autores dos gols de 14 jogo(s) pelas caixas de jogo da Wikipédia (42 gols)",
+"sem disputa do 3º lugar: os semifinalistas eliminados ficam em 3º e 4º pela campanha na fase de grupos (pontos, saldo, gols pró)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos",
+"Grupo B: De Maiwand Atalan à frente de Oqaban Hindukush com os mesmos 2 pontos (pelo saldo de gols)"
+],
+"conf": {
+"tabela da Wikipédia": [
+8,
+0
+],
+"ogol": {
+"iguais": 15,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 0,
+"sem_par": 0,
+"jogos_ogol": 15
+},
+"caixas da Wikipédia": [
+15,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase (2 grupos de 4, turno único), semifinais em jogo único, final"
+},
+{
+"temporada": "2021",
+"difs": [],
+"obs": [
+"primeira Afghanistan Champions League, de 23 de março a 20 de agosto, em Cabul, Balkh e Herat, com 12 clubes de 6 zonas (Atalan Club, Jabal Siraj, Jawanan, Istiqlal, Sorkh Poshan, Esmat Laghmani, Abu Muslim, Mawj Sahel, Aino Mina, Khadim FC, Wahidy, Khurasan FC); a RSSSF só tem 8 jogos (5 com placar) e o campeão (Sorkh Poshan, \"aka Red Army\"); o vice (Istiqlal) é o da lista da Wikipédia; rebaixados: Jabal Siraj e Jawanan (Laghman); a classificação só tem o campeão e o vice",
+"sem placar na RSSSF, fora dos jogos: Istiqlal x Jabal Siraj (2021-03-28)",
+"sem placar na RSSSF, fora dos jogos: Mawj Sahel x Wahidy (2021-04-04)",
+"sem placar na RSSSF, fora dos jogos: Maiwand de Helmand x Sorkh Poshan (2021-04-14)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes (só o campeão, o vice e 5 jogos)"
+},
+{
+"temporada": "2022",
+"difs": [],
+"obs": [
+"o Esmat Laghmani de 2021 joga como Maiwand FC (\"apparently renamed\", RSSSF)",
+"Mawj Sahel à frente de Maiwand de Helmand com os mesmos 17 pontos (pelo saldo de gols)",
+"Sorkh Poshan à frente de Istiqlal com os mesmos 12 pontos (pelo saldo de gols)"
+],
+"conf": {
+"tabela da Wikipédia": [
+12,
+0
+],
+"ogol": {
+"iguais": 66,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 0,
+"sem_par": 0,
+"jogos_ogol": 66
+},
+"caixas da Wikipédia": [
+64,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes, turno único"
+},
+{
+"temporada": "2024",
+"difs": [],
+"obs": [
+"autores dos gols de 30 jogo(s) pelas caixas de jogo da Wikipédia (97 gols)",
+"Sarsabz Yashlar à frente de Istiqlal com os mesmos 15 pontos (pelo saldo de gols)"
+],
+"conf": {
+"tabela da Wikipédia": [
+12,
+0
+],
+"caixas da Wikipédia": [
+66,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes, turno único"
+},
+{
+"temporada": "2024/25",
+"difs": [
+"2024-12-30 Jawanan Perozi 2-3 Abu Muslim (matriz da Wikipédia 1-2)",
+"2025-01-07 Adalat 2-3 Khurasan (matriz da Wikipédia 3-2)"
+],
+"obs": [
+"de 6 de dezembro de 2024 a 7 de janeiro de 2025; o MGM Khadim foi excluído depois da 9ª rodada (\"failing to show for their match in round 10\") e todos os seus resultados foram anulados (RSSSF: \"all their results were annulled\"): os 9 jogos dele ficam fora e a tabela tem 11 clubes com 10 jogos cada; o Khadim tinha 9 jogos, 0-4-5, 8-20, 4 pontos; a Wikipédia conta que o Attack Energy acusou o Abu Muslim de combinar o 8-0 contra o Adalat (os dois clubes do mesmo dono), a federação manteve o título e o Attack Energy se dissolveu em janeiro de 2025",
+"a matriz de resultados da Wikipédia (de um turno, com cada par numa casa só) dá 1-2 no Jawanan Perozi x Abu Muslim de 30/12 (a RSSSF 2-3) e põe o Adalat 2-3 Khurasan de 07/01 na casa do Khurasan; a tabela da Wikipédia é igual à da RSSSF, que fecha com os jogos da RSSSF; fica a RSSSF",
+"9 jogos anulados fora dos jogos: 2024-12-07 Khadim 1-3 Abu Muslim; 2024-12-09 Sorkh Poshan 0-0 Khadim; 2024-12-12 Khadim 0-3 Mawj Sahel; 2024-12-15 Istiqlal 3-3 Khadim; 2024-12-19 Khadim 0-1 Khurasan; 2024-12-22 Sarsabz Yashlar 1-1 Khadim; 2024-12-26 Khadim 2-2 Toofan Herat; 2024-12-29 Khadim 1-2 Aino Mina; 2025-01-01 Khadim 0-5 Adalat",
+"Abu Muslim à frente de Attack Energy com os mesmos 28 pontos (pelo saldo de gols)",
+"Toofan Herat à frente de Khurasan com os mesmos 12 pontos (pelo saldo de gols)",
+"Aino Mina à frente de Jawanan Perozi com os mesmos 8 pontos (pelo saldo de gols)"
+],
+"conf": {
+"tabela da Wikipédia": [
+11,
+0
+],
+"matriz da Wikipédia": [
+52,
+54
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 11 clubes, turno único"
+},
+{
+"temporada": "2025",
+"difs": [
+"tabela RSSSF x Wikipédia, Khurasan: (9, 3, 3, 3, 9, 10) x (9, 3, 3, 3, 10, 11)"
+],
+"obs": [
+"todos os jogos em Cabul, de 22 de novembro a 18 de dezembro de 2025 (a \"2025–26\" da Wikipédia); \"Arman FC were admitted for unknown reasons, whereas three clubs which had qualified to enter did not: Attack Energy FC (Herat), Mawj Sahel (Takhar) and promoted side Piruzi (Kunduz)\" (RSSSF)",
+"a tabela da Wikipédia dá 10-11 de gols ao Khurasan (a RSSSF 9-10, que os 9 jogos da RSSSF confirmam); fica a RSSSF",
+"Istiqlal à frente de Sarsabz Yashlar com os mesmos 8 pontos (pelo confronto direto, RSSSF: \"[3-1]\" e \"[1-3]\")"
+],
+"conf": {
+"tabela da Wikipédia": [
+9,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes, turno único"
+},
+{
+"temporada": "2026",
+"difs": [],
+"obs": [
+"dois turnos, de 10 de setembro a 16 de novembro, no estádio da federação, em Cabul; o Sarrafan joga como Toofan Herat (\"Sarrafan were renamed Toofan Herat\", RSSSF)",
+"Arman de Cabul à frente de Ariana Khost com os mesmos 25 pontos (o confronto direto empatado, RSSSF: \"[2 1 0 1 3-3 3]\" para os dois, e à frente pelo saldo de gols)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes, dois turnos"
+}
+]

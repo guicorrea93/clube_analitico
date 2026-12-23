@@ -1,0 +1,92 @@
+[
+{
+"id": 55300,
+"rotulo": "2012",
+"nome": "liga-afeganistao-2012",
+"jogos": 15,
+"inteiro": true,
+"primeira": "2012-09-18",
+"ultima": "2012-10-19"
+},
+{
+"id": 62544,
+"rotulo": "2013",
+"nome": "liga-afeganistao-2013",
+"jogos": 18,
+"inteiro": true,
+"primeira": "2013-08-22",
+"ultima": "2013-10-11"
+},
+{
+"id": 84026,
+"rotulo": "2014",
+"nome": "liga-afeganistao-2014",
+"jogos": 19,
+"inteiro": true,
+"primeira": "2014-08-28",
+"ultima": "2014-10-03"
+},
+{
+"id": 92302,
+"rotulo": "2015",
+"nome": "liga-afeganistao-2015",
+"jogos": 18,
+"inteiro": true,
+"primeira": "2015-08-27",
+"ultima": "2015-10-02"
+},
+{
+"id": 101925,
+"rotulo": "2016",
+"nome": "liga-afeganistao-2016",
+"jogos": 6,
+"inteiro": true,
+"primeira": "2016-09-22",
+"ultima": "2016-09-30"
+},
+{
+"id": 120193,
+"rotulo": "2017",
+"nome": "liga-afeganistao-2017",
+"jogos": 5,
+"inteiro": true,
+"primeira": "2017-10-12",
+"ultima": "2017-10-27"
+},
+{
+"id": 131161,
+"rotulo": "2018",
+"nome": "liga-afeganistao-2018",
+"jogos": 15,
+"inteiro": true,
+"primeira": "2018-10-07",
+"ultima": "2018-10-25"
+},
+{
+"id": 147480,
+"rotulo": "2019",
+"nome": "liga-afeganistao-2019",
+"jogos": 15,
+"inteiro": true,
+"primeira": "2019-08-20",
+"ultima": "2019-09-20"
+},
+{
+"id": 150045,
+"rotulo": "2020",
+"nome": "liga-afeganistao-2020",
+"jogos": 15,
+"inteiro": true,
+"primeira": "2020-09-24",
+"ultima": "2020-10-16"
+},
+{
+"id": 175688,
+"rotulo": "2022",
+"nome": "liga-afeganistao-2022",
+"jogos": 66,
+"inteiro": true,
+"primeira": "2022-11-06",
+"ultima": "2022-12-09"
+}
+]
