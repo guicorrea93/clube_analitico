@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2410 (2408 com placar); **gols:** 6325; **gols com autor:** 2489 (39%); **cartões:** 0.
 - **Clubes:** 73; **artilheiros:** 9 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 336 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** e755b474.
 - **Observação da competição:** o National Football Championship de 1948 a 2003 (torneio anual em sede única, de seleções de província e de divisão e times de departamento; edições 1 a 49, com duas em 1975, 1989 e 1997) e a liga nacional de 2004 a 2021/22 (National A Division Football League em 2004, Pakistan Premier League depois; edições 50 a 62): as 62 edições da lista da RSSSF; 2021/22 abandonada, sem campeão; de 1948 a 1991 quase só o campeão e o vice
 
 ## 2. Edições, fontes e regras

@@ -48,6 +48,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Afegão | 37 (1946–2026) | 20 | 481 | 221 | 0 | 48 | 14 / 0 | não | a669f0df | 0 | [afg-1](afg-1.md) |
 | Campeonato Nepalês | 45 (1954/55–2023) | 33 | 1445 | 1119 | 0 | 34 | 12 / 0 | não | 9cc9eef7 | 0 | [nep-1](nep-1.md) |
 | Campeonato Timorense | 8 (2016–2026) | 0 | 371 | 52 | 0 | 16 | 8 / 0 | não | a828b944 | 0 | [tls-1](tls-1.md) |
+| Campeonato Cingalês | 35 (1985–2021) | 11 | 2152 | 140 | 0 | 50 | 13 / 1 | não | c7c8569f | 0 | [sri-1](sri-1.md) |
+| Campeonato Iemenita | 26 (1990/91–2023/24) | 1 | 2524 | 862 | 0 | 52 | 13 / 1 | não | ec9feac4 | 0 | [yem-1](yem-1.md) |
+| Campeonato Paquistanês | 62 (1948–2021/22) | 31 | 2410 | 2489 | 0 | 73 | 15 / 3 | não | e755b474 | 0 | [pak-1](pak-1.md) |
+| Campeonato Guamês | 35 (1990–2026) | 10 | 1328 | 12 | 0 | 59 | 19 / 1 | não | 423e02bb | 0 | [gum-1](gum-1.md) |
+| Campeonato Norte-Marianense | 33 (2006/07–2026) | 2 | 703 | 77 | 0 | 35 | 26 / 6 | não | 9505066b | 0 | [nmi-1](nmi-1.md) |
 
 ## Pendências de todas as competições
 
@@ -253,6 +258,31 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **tls-1:** Mando sem prova em dois jogos. Em 2017, Carsae x Cacusan de 01/07: a Wikipédia dá o mando ao Cacusan, a RSSSF e o ogol ao Carsae. Em 2026, Emmanuel x Aitana de 27/06: o ogol dá ao Aitana. As postagens da LFTL ou o globalsportsarchive poderiam decidir.
 - **tls-1:** Artilheiros só pela Wikipédia (o artigo da Primeira Divisão). Em 2026 o artigo da temporada dá 7 gols ao Ítalo Pimentel e a tabela dá 8. Em 2021 a RSSSF tem um "Husen Costa" que deve ser o Hasan Costa. Falta uma fonte oficial da LFTL.
 - **tls-1:** Não há artigo da temporada 2023 na Wikipédia (404). A conferência dessa edição foi só com o ogol.
+- **sri-1:** Super League 2026 fora por decisão do Guilherme: está em andamento (grupo, Super 6 e rodada do rebaixamento; ogol 221143 e RSSSF srilanka2026.html). Entra quando acabar.
+- **sri-1:** Anos antigos só com o campeão (1986, 1987, 1990, 1992 a 1995, 1997, 1999/00) e o vice de 1991: a RSSSF não tem as tabelas. Jornais cingaleses (Daily News, Sunday Observer, The Island) ou o AFC Media Guide poderiam dar tabelas e jogos.
+- **sri-1:** Jogos parciais e tabelas parciais em 1996, 1998/99, 2000/01, 2001/02, 2002 e 2003; 8 jogos de 2005/06 só com o vencedor ou o empate. O arquivo do Daily News e do Sunday Times do Sri Lanka resolveria.
+- **sri-1:** 2011/12: os jogos do ogol não fecham a tabela da RSSSF em 4 clubes (Navy, Don Bosco, Air Force, New Young's). Um placar de New Young's x Air Force e um de Navy x Don Bosco a confirmar na imprensa local.
+- **sri-1:** Autores de gol só em 140 gols (as finais e o mata-mata na RSSSF; 2021 pelas caixas da Wikipédia); faltam o York SC de 1996 (Kandy ou Colombo) e a cidade do Sunny Mount e do Serendib.
+- **yem-1:** A 2025/26, suspensa desde 04/10/2026 pela volta da guerra, ficou fora (decisão do Guilherme): entra quando acabar ou for encerrada. O ogol já tem 83 jogos com placar (edição 218934) e a RSSSF tem 76 até a 11ª rodada (yemen2026.html), as duas já baixadas.
+- **yem-1:** Edições sem os jogos: só as tabelas nos grupos de 1990/91, de 1991/92 a 1997/98, em 2010/11, em 2011/12 e nas duas fases de grupos de 2019/20. Faltam ainda 43 jogos de 1998/99, 121 de 2000/01 e 15 de 2002, sem resultado na RSSSF. O yemsport.com (a fonte da RSSSF) ou o kooora.com resolveriam.
+- **yem-1:** Sem a data de cada jogo, só o intervalo dos dias da rodada: a maior parte de 1998/99, 1999/2000, 2002/03 e 2003/04. Há também 44 pares com o mesmo mandante nos dois jogos na lista da RSSSF (28 só em 2002/03), sem matriz de resultados para decidir o mando. O kooora resolveria.
+- **yem-1:** 2002/03: o Al-Ahli de Hodeida x Al-Ahli de Sanaa da 15ª rodada vem 0-1, e a tabela da RSSSF só fecha com 1-0. Ficou a lista. Os autores dos gols de 2002/03 estão incompletos (103 de 314), e não há autores antes de 2002/03 nem depois de 2005.
+- **yem-1:** Identidade a confirmar: o Al-Samoun (Shihr) de 1990/91 a 1991/92 = o Samoon de 2023/24; o Al-Salam do grupo de Mukalla de 2019/20 = o Al-Salam de Al-Garfa. As cidades do Al-Ain, Al-Intilaq, Al-Fath e Al-Tadamun "(Iêmen)", da fase regional de 2019/20, também faltam. As páginas dos clubes no kooora resolveriam.
+- **pak-1:** De 1948 a 1991, 28 edições só com o campeão e o vice e 3 só com a final da lista (1975-1, 1982, 1995); os jornais da época (Dawn, The Pakistan Observer e o Civil & Military Gazette no British Newspaper Archive, as fontes dos artigos de 1957 a 1961/62) dariam os jogos.
+- **pak-1:** 1985, 1992/93, 1993/94 e 1994 só com as tabelas; 1981, 1991, 1997-1 e 1997-2 sem a fase de grupos; 1983 e 1984 com fichas sem placar ("N/A"): a RSSSF e a Wikipédia não têm mais.
+- **pak-1:** 2004: 51 jogos sem data (pela matriz de resultados da Wikipédia) e a tabela da RSSSF não fecha em 4 clubes (Navy 2-0 KPT ou 1-1; os gols de Naka x Mardan); 2005 sem o segundo PTCL x WAPDA; 2011 sem os jogos (a RSSSF só tem a tabela; o ogol só o campeão).
+- **pak-1:** Autores de gols só até 2009 (RSSSF) e nas fichas da Wikipédia; de 2010 a 2021/22 nenhum (a RSSSF quase não dá e o ogol só tem o calendário de 2018/19 e 2021/22, sem os eventos baixados).
+- **pak-1:** Identidade a confirmar: o Karachi Greens de 1984 como Karachi B (nenhum dos dois times de Karachi foi finalista) e os segundos times "B" das seleções de 1997 a 2003 (regra do agente).
+- **gum-1:** De 1990 a 1997 só há o campeão, e de 1998 e 1999 o campeão e o vice, sem o placar da final geral: a RSSSF não tem as páginas; o arquivo do Pacific Daily News (o jornal de Guam) ou o site antigo da GFA (guamfa.com no Web Archive) poderia dar as tabelas e as finais.
+- **gum-1:** De 2000 a 2006 os dados são falhos: muitos jogos sem placar na RSSSF (bt, lt, drw, w/o; a fase regular da Spring de 2002 sem nenhum placar; a Spring de 2000 só com o campeão) e tabelas parciais ou presumidas; o Pacific Daily News e as notas da GFA resolveriam.
+- **gum-1:** Identidades a confirmar: Tigers FC (Guam) como um clube só de 2002-2006 e 2024; University of Guam = Tumon FC University of Guam (2024); Anderson Bombers = Wild Bill's II (a RSSSF de 2007/08 chama o Big Navy de Wild Bill's II); Carpet Masters como sucessor do Tumon Taivon (deixado à parte).
+- **gum-1:** Autores dos gols só nas finais de 2017/18 e de 2024; os PDFs de estatísticas da GFA (citados pela Wikipédia, no Web Archive) dariam os autores e os artilheiros, inclusive o de 2026, que nenhuma fonte tem.
+- **gum-1:** O ogol não tem jogos de 2015/16, 2016/17 e 2019/20 e tem só 28 dos 60 jogos de 2025: a conferência dessas edições ficou só com a Wikipédia (até 2019/20).
+- **nmi-1:** Jogos incompletos em 2010 (36 de 56), 2011, 2013/14 (55 de 84), 2016 Fall, 2021 Fall, 2022 Spring (8 de 14), 2023 Spring, 2023 Fall e 2024 Spring (15 de 20): a RSSSF não tem os outros. Os resultados semanais da NMIFA (nmifa.com, nmifa.powerupsports.com) e as notas do Saipan Tribune e do Marianas Variety resolveriam.
+- **nmi-1:** 2013 Spring e 2016 Spring estão sem jogos: só os 2 primeiros da tabela final e a tabela de 21/04, e 2016 Spring sem vice. 2010, 2011, 2021 Fall e 2023 Fall estão só com o topo da classificação. Os jornais de Saipan (Saipan Tribune, Marianas Variety) dariam a tabela final.
+- **nmi-1:** 2011: falta confirmar se o título é o da Division A (o que a RSSSF marca) ou o da Cup/Fall League de dezembro, que o Marianas Variety de 19/12/2011 chama de "men's league title"; os dois são do Inter Godfather's.
+- **nmi-1:** Artilheiros sem edição certa: Martin Jambor (Tan Holdings, 14, "2016") e Sunjoon Tenorio (MP United, 15, "2018") na Wikipédia, sem dizer se Spring ou Fall; Masatoshi Otsuka (2007) sem o número. O artigo "Marianas Soccer League 1" e as fontes dele resolveriam.
+- **nmi-1:** Identidade a confirmar: se o Men's Development Team 1 de 2025 é o Development Team de 2024 e 2026, se o Korean One de 2006/07 é outro clube que o KFAS, e se o Wild Bill's deve aparecer com o nome sem patrocinador (Independents FC); um artigo da NMIFA ou dos jornais sobre os clubes resolveria.
 
 ## Próximas competições
 

@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1", "aus-1", "uzb-1", "chn-1", "irq-1", "jor-1", "vie-1", "sgp-1", "idn-1", "cam-1", "oma-1", "kuw-1", "bhr-1", "tkm-1", "hkg-1", "lib-1", "ind-1", "kgz-1", "tjk-1", "ban-1", "phi-1", "tpe-1", "syr-1", "mya-1", "mng-1", "bhu-1", "prk-1", "mdv-1", "ple-1", "bru-1", "lao-1", "mac-1", "afg-1", "nep-1", "tls-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
-PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas", "aus-1": "aus", "uzb-1": "uzb", "chn-1": "chn", "irq-1": "irq", "jor-1": "jor", "vie-1": "vie", "sgp-1": "sgp", "idn-1": "idn", "cam-1": "cam", "oma-1": "oma", "kuw-1": "kuw", "bhr-1": "bhr", "tkm-1": "tkm", "hkg-1": "hkg", "lib-1": "lib", "ind-1": "ind", "kgz-1": "kgz", "tjk-1": "tjk", "ban-1": "ban", "phi-1": "phi", "tpe-1": "tpe", "syr-1": "syr", "mya-1": "mya", "mng-1": "mng", "bhu-1": "bhu", "prk-1": "prk", "mdv-1": "mdv", "ple-1": "ple", "bru-1": "bru", "lao-1": "lao", "mac-1": "mac", "afg-1": "afg", "nep-1": "nep", "tls-1": "tls"}  # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1", "tha-1", "mas-1", "aus-1", "uzb-1", "chn-1", "irq-1", "jor-1", "vie-1", "sgp-1", "idn-1", "cam-1", "oma-1", "kuw-1", "bhr-1", "tkm-1", "hkg-1", "lib-1", "ind-1", "kgz-1", "tjk-1", "ban-1", "phi-1", "tpe-1", "syr-1", "mya-1", "mng-1", "bhu-1", "prk-1", "mdv-1", "ple-1", "bru-1", "lao-1", "mac-1", "afg-1", "nep-1", "tls-1", "sri-1", "yem-1", "pak-1", "gum-1", "nmi-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
+PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat", "tha-1": "tha", "mas-1": "mas", "aus-1": "aus", "uzb-1": "uzb", "chn-1": "chn", "irq-1": "irq", "jor-1": "jor", "vie-1": "vie", "sgp-1": "sgp", "idn-1": "idn", "cam-1": "cam", "oma-1": "oma", "kuw-1": "kuw", "bhr-1": "bhr", "tkm-1": "tkm", "hkg-1": "hkg", "lib-1": "lib", "ind-1": "ind", "kgz-1": "kgz", "tjk-1": "tjk", "ban-1": "ban", "phi-1": "phi", "tpe-1": "tpe", "syr-1": "syr", "mya-1": "mya", "mng-1": "mng", "bhu-1": "bhu", "prk-1": "prk", "mdv-1": "mdv", "ple-1": "ple", "bru-1": "bru", "lao-1": "lao", "mac-1": "mac", "afg-1": "afg", "nep-1": "nep", "tls-1": "tls", "sri-1": "sri", "yem-1": "yem", "pak-1": "pak", "gum-1": "gum", "nmi-1": "nmi"}  # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -643,6 +643,81 @@ PENDENCIAS: dict[str, list[str]] = {
         "Pimentel e a tabela dá 8. Em 2021 a RSSSF tem um \"Husen Costa\" que deve ser o Hasan Costa. Falta uma fonte "
         "oficial da LFTL.",
         "Não há artigo da temporada 2023 na Wikipédia (404). A conferência dessa edição foi só com o ogol.",
+    ],
+    "sri-1": [
+        "Super League 2026 fora por decisão do Guilherme: está em andamento (grupo, Super 6 e rodada do rebaixamento; "
+        "ogol 221143 e RSSSF srilanka2026.html). Entra quando acabar.",
+        "Anos antigos só com o campeão (1986, 1987, 1990, 1992 a 1995, 1997, 1999/00) e o vice de 1991: a RSSSF não tem "
+        "as tabelas. Jornais cingaleses (Daily News, Sunday Observer, The Island) ou o AFC Media Guide poderiam dar "
+        "tabelas e jogos.",
+        "Jogos parciais e tabelas parciais em 1996, 1998/99, 2000/01, 2001/02, 2002 e 2003; 8 jogos de 2005/06 só com o "
+        "vencedor ou o empate. O arquivo do Daily News e do Sunday Times do Sri Lanka resolveria.",
+        "2011/12: os jogos do ogol não fecham a tabela da RSSSF em 4 clubes (Navy, Don Bosco, Air Force, New Young's). Um "
+        "placar de New Young's x Air Force e um de Navy x Don Bosco a confirmar na imprensa local.",
+        "Autores de gol só em 140 gols (as finais e o mata-mata na RSSSF; 2021 pelas caixas da Wikipédia); faltam o York "
+        "SC de 1996 (Kandy ou Colombo) e a cidade do Sunny Mount e do Serendib.",
+    ],
+    "yem-1": [
+        "A 2025/26, suspensa desde 04/10/2026 pela volta da guerra, ficou fora (decisão do Guilherme): entra quando "
+        "acabar ou for encerrada. O ogol já tem 83 jogos com placar (edição 218934) e a RSSSF tem 76 até a 11ª rodada "
+        "(yemen2026.html), as duas já baixadas.",
+        "Edições sem os jogos: só as tabelas nos grupos de 1990/91, de 1991/92 a 1997/98, em 2010/11, em 2011/12 e nas "
+        "duas fases de grupos de 2019/20. Faltam ainda 43 jogos de 1998/99, 121 de 2000/01 e 15 de 2002, sem resultado na "
+        "RSSSF. O yemsport.com (a fonte da RSSSF) ou o kooora.com resolveriam.",
+        "Sem a data de cada jogo, só o intervalo dos dias da rodada: a maior parte de 1998/99, 1999/2000, 2002/03 e "
+        "2003/04. Há também 44 pares com o mesmo mandante nos dois jogos na lista da RSSSF (28 só em 2002/03), sem matriz "
+        "de resultados para decidir o mando. O kooora resolveria.",
+        "2002/03: o Al-Ahli de Hodeida x Al-Ahli de Sanaa da 15ª rodada vem 0-1, e a tabela da RSSSF só fecha com 1-0. "
+        "Ficou a lista. Os autores dos gols de 2002/03 estão incompletos (103 de 314), e não há autores antes de 2002/03 "
+        "nem depois de 2005.",
+        "Identidade a confirmar: o Al-Samoun (Shihr) de 1990/91 a 1991/92 = o Samoon de 2023/24; o Al-Salam do grupo de "
+        "Mukalla de 2019/20 = o Al-Salam de Al-Garfa. As cidades do Al-Ain, Al-Intilaq, Al-Fath e Al-Tadamun \"(Iêmen)\", "
+        "da fase regional de 2019/20, também faltam. As páginas dos clubes no kooora resolveriam.",
+    ],
+    "pak-1": [
+        "De 1948 a 1991, 28 edições só com o campeão e o vice e 3 só com a final da lista (1975-1, 1982, 1995); os "
+        "jornais da época (Dawn, The Pakistan Observer e o Civil & Military Gazette no British Newspaper Archive, as "
+        "fontes dos artigos de 1957 a 1961/62) dariam os jogos.",
+        "1985, 1992/93, 1993/94 e 1994 só com as tabelas; 1981, 1991, 1997-1 e 1997-2 sem a fase de grupos; 1983 e 1984 "
+        "com fichas sem placar (\"N/A\"): a RSSSF e a Wikipédia não têm mais.",
+        "2004: 51 jogos sem data (pela matriz de resultados da Wikipédia) e a tabela da RSSSF não fecha em 4 clubes (Navy "
+        "2-0 KPT ou 1-1; os gols de Naka x Mardan); 2005 sem o segundo PTCL x WAPDA; 2011 sem os jogos (a RSSSF só tem a "
+        "tabela; o ogol só o campeão).",
+        "Autores de gols só até 2009 (RSSSF) e nas fichas da Wikipédia; de 2010 a 2021/22 nenhum (a RSSSF quase não dá e "
+        "o ogol só tem o calendário de 2018/19 e 2021/22, sem os eventos baixados).",
+        "Identidade a confirmar: o Karachi Greens de 1984 como Karachi B (nenhum dos dois times de Karachi foi finalista) "
+        "e os segundos times \"B\" das seleções de 1997 a 2003 (regra do agente).",
+    ],
+    "gum-1": [
+        "De 1990 a 1997 só há o campeão, e de 1998 e 1999 o campeão e o vice, sem o placar da final geral: a RSSSF não "
+        "tem as páginas; o arquivo do Pacific Daily News (o jornal de Guam) ou o site antigo da GFA (guamfa.com no Web "
+        "Archive) poderia dar as tabelas e as finais.",
+        "De 2000 a 2006 os dados são falhos: muitos jogos sem placar na RSSSF (bt, lt, drw, w/o; a fase regular da Spring "
+        "de 2002 sem nenhum placar; a Spring de 2000 só com o campeão) e tabelas parciais ou presumidas; o Pacific Daily "
+        "News e as notas da GFA resolveriam.",
+        "Identidades a confirmar: Tigers FC (Guam) como um clube só de 2002-2006 e 2024; University of Guam = Tumon FC "
+        "University of Guam (2024); Anderson Bombers = Wild Bill's II (a RSSSF de 2007/08 chama o Big Navy de Wild Bill's "
+        "II); Carpet Masters como sucessor do Tumon Taivon (deixado à parte).",
+        "Autores dos gols só nas finais de 2017/18 e de 2024; os PDFs de estatísticas da GFA (citados pela Wikipédia, no "
+        "Web Archive) dariam os autores e os artilheiros, inclusive o de 2026, que nenhuma fonte tem.",
+        "O ogol não tem jogos de 2015/16, 2016/17 e 2019/20 e tem só 28 dos 60 jogos de 2025: a conferência dessas "
+        "edições ficou só com a Wikipédia (até 2019/20).",
+    ],
+    "nmi-1": [
+        "Jogos incompletos em 2010 (36 de 56), 2011, 2013/14 (55 de 84), 2016 Fall, 2021 Fall, 2022 Spring (8 de 14), "
+        "2023 Spring, 2023 Fall e 2024 Spring (15 de 20): a RSSSF não tem os outros. Os resultados semanais da NMIFA "
+        "(nmifa.com, nmifa.powerupsports.com) e as notas do Saipan Tribune e do Marianas Variety resolveriam.",
+        "2013 Spring e 2016 Spring estão sem jogos: só os 2 primeiros da tabela final e a tabela de 21/04, e 2016 Spring "
+        "sem vice. 2010, 2011, 2021 Fall e 2023 Fall estão só com o topo da classificação. Os jornais de Saipan (Saipan "
+        "Tribune, Marianas Variety) dariam a tabela final.",
+        "2011: falta confirmar se o título é o da Division A (o que a RSSSF marca) ou o da Cup/Fall League de dezembro, "
+        "que o Marianas Variety de 19/12/2011 chama de \"men's league title\"; os dois são do Inter Godfather's.",
+        "Artilheiros sem edição certa: Martin Jambor (Tan Holdings, 14, \"2016\") e Sunjoon Tenorio (MP United, 15, \"2018\") "
+        "na Wikipédia, sem dizer se Spring ou Fall; Masatoshi Otsuka (2007) sem o número. O artigo \"Marianas Soccer "
+        "League 1\" e as fontes dele resolveriam.",
+        "Identidade a confirmar: se o Men's Development Team 1 de 2025 é o Development Team de 2024 e 2026, se o Korean "
+        "One de 2006/07 é outro clube que o KFAS, e se o Wild Bill's deve aparecer com o nome sem patrocinador "
+        "(Independents FC); um artigo da NMIFA ou dos jornais sobre os clubes resolveria.",
     ],
 }
 

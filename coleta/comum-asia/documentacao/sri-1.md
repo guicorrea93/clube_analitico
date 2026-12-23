@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2152 (2150 com placar); **gols:** 6337; **gols com autor:** 140 (2%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 10 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 363 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** c7c8569f.
 - **Observação da competição:** a 1ª divisão do Sri Lanka de 1985 a 2021/22: as 35 edições da lista de campeões da RSSSF (Colombo Football League 1985-1988, Bristol League 1989-1998/99, Premier League 1999/00-2008/09, Champions League 2009/10-2018/19, Super League 2021); os anos antigos só com o campeão ou com parte da tabela; a Super League de 2026 entra quando acabar
 
 ## 2. Edições, fontes e regras

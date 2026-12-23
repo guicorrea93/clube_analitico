@@ -1999,3 +1999,198 @@ abaixo).
    - os dois jogos completados (2019 e 2026), com a data do dia em que acabaram;
    - a identidade Carsae = Boavista e Ultramar = Coração.
 8. **Próximo:** o lote 5, o último da fase 1 (Sri Lanka, Iêmen, Paquistão, Guam, Ilhas Marianas do Norte), escopos aprovados em 23/12, em coleta. Depois da fase 1, parar e esperar o Guilherme.
+
+## Recado de fim de coleta — `sri-1` (Campeonato Cingalês) — 23/12/2026
+
+1. **Feito.**
+   - O pacote `data/coleta/sri-1/pacote/` (Campeonato Cingalês): 35 edições (1985 a 2021), 2.152 jogos, 50 clubes, 140 gols com autor, sem cartões.
+   - Fontes: RSSSF (a fonte principal), ogol (2010/11, 2011/12, 2017/18, 2018/19 e 2021) e Wikipédia (tabelas, matrizes, caixas de jogo de 2021, lista de campeões e artilheiros).
+   - Títulos: Saunders 12, Ratnam 5, Renown 4, Colombo FC 3; Negombo Youth, Blue Star e Defenders 2; Old Bens, Pettah United, Don Bosco, Blue Eagles e Solid 1.
+2. **Commit:** c7c8569f (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `sri-1: 35 edições, 2152 jogos, 50 clubes novos -> OK`.
+4. **Ao agente 1:**
+   - País novo SRI (Sri Lanka, AFC): precisa da bandeira.
+   - Carregar quando o Guilherme liberar.
+   - Formatos e casos especiais:
+     - 11 edições sem jogos: 9 só com o campeão, 1991 com o vice e 1985 só com a tabela;
+     - 1996 tem só o campeão na classificação; 2002, só os dois primeiros;
+     - edições em fases: 1988, 1989, 1997/98, 1998/99, 2007, 2008, 2009, 2013, 2015 e 2016/17;
+     - jogos dados sem placar (resultado_especial "awd" e placar vazio): 1989 e 2003;
+     - muitos jogos sem data nas edições antigas;
+     - 2021 e 2002 terminam no ano seguinte (ano_fim 2022 e 2003).
+5. **Decisões:**
+   - Do Guilherme, em 23/12: opção A (35 edições); a Super League 2026 fora até acabar; rótulos civis em 2002, 2007, 2008, 2009 e 2021; 1988 Old Bens; o Champions of Champions fora.
+   - Do agente, identidade pela D-29 a, com os motivos no `clubes_sri.py`:
+     - Defenders = Army; Blue Eagles = Air Force; Navy Sea Hawks = Navy; Civil Security = Nandimithra; Matara City = Matara SC;
+     - dois York SC (Colombo e Kandy);
+     - a cidade entre parênteses nos nomes que já existem no banco.
+   - Do agente, nas edições: jogo com data incerta fica sem a data; sem placar fica fora; os placares "[inferred]" da RSSSF entram, com a nota; os anulados ficam fora; em 2002 saem os repetidos e os contraditórios; em 2010/11 fica a segunda tabela.
+   - A confirmar: o York de 1996 e a cidade do Sunny Mount e do Serendib.
+6. **Não deu:**
+   - as tabelas e os jogos dos anos antigos (1986 a 1997, 1999/00) e os jogos parciais de 1996 a 2003: jornais cingaleses ou o AFC Media Guide;
+   - 2011/12: dois placares do ogol que não fecham a tabela;
+   - os autores, que faltam quase sempre;
+   - a Super League 2026, que entra quando acabar.
+7. **Onde a revisão deve olhar primeiro:**
+   - 2002 (os jogos repetidos e contraditórios tirados);
+   - 2003 (a tabela parcial digitada, com o 10º ao 13º sem ordem);
+   - 2011/12 (os jogos do ogol x a tabela da RSSSF);
+   - 1989 (a tabela de confrontos sem mando e a semifinal dada);
+   - o York SC de Colombo x Kandy;
+   - o "Sri Lanka SC" do ogol como Air Force.
+8. **Próximo:** Iêmen (`yem-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `yem-1` (Campeonato Iemenita) — 23/12/2026
+
+1. **Feito:**
+   - `yem-1` (Campeonato Iemenita, 1ª divisão): 26 edições, de 1990/91 a 2023/24 (25 campeões e 2014/15 sem campeão);
+   - 2.524 jogos, 52 clubes (todos novos, país YEM), 862 gols com autor (2002/03, 2003/04 e 2005), sem cartões;
+   - fontes: RSSSF (`tablesy/`, base de tudo), ogol (confere 1999/00, 2019/20, 2021 e 2023/24) e Wikipédia em inglês (lista de campeões, tabelas das temporadas, clubes).
+   - Pacote em `data/coleta/yem-1/pacote/`; relatório em `docs/coleta/yem-1.md`.
+2. **Commit:** ec9feac4 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `yem-1: 26 edições, 2524 jogos, 52 clubes novos -> OK`.
+4. **Ao agente 1 (banco e painel):**
+   - país novo YEM (Iêmen, AFC): baixar a bandeira;
+   - formatos e fases:
+     - edições só com a tabela, com 1 ou 2 jogos soltos sem data (1991/92 a 1997/98);
+     - 2010/11 sem jogos;
+     - temporadas de ano civil ("2002", "2005", "2006", "2007", "2013", "2021");
+     - fases de grupos sem jogos (1990/91 e as duas de 2019/20);
+     - a fase "Desempate do 1º lugar do grupo" (2019/20) e o "Desempate do 2º lugar" (2007/08);
+   - jogos sem data, com o intervalo da rodada na observação: a maior parte de 1998/99 a 2003/04;
+   - um gol contra com o jogador vazio (200304-0089).
+5. **Decisões:**
+   - do Guilherme (23/12): opção A; 2025/26 fora; 2019/20 oficial em duas fases; rótulos da RSSSF; anulados fora; desempate do título de 2011/12 em fase própria; Norte e Sul só na observação da competição;
+   - do agente:
+     - o Al-Taliya de Taiz, também excluído em 2023/24, teve os jogos anulados fora, pela mesma regra;
+     - repescagens internas fora (1999/00, 2005, 2007, 2021);
+     - o desempate do 2º lugar de 2007/08 em fase própria;
+     - vice e 3º pela tabela nas edições de tabela única;
+     - os resultados soltos entram, com nota;
+     - identidade pela D-29 a: Al-Yarmuk Al-Rawda = Al-Yarmouk (Sanaa); Al-Tadamun Hadramaut = Al-Tadamon (Mukalla); Al-Ahli de Hodeida ≠ Al-Hilal de Hodeida;
+     - a confirmar: Al-Samoon e Al-Salam de Al-Garfa.
+6. **Não deu:**
+   - a 2025/26 (suspensa), já baixada no ogol e na RSSSF;
+   - os jogos das edições só com a tabela;
+   - os 179 jogos sem placar de 1998/99, 2000/01 e 2002;
+   - as datas das rodadas com só o intervalo;
+   - o mando de 44 pares repetidos;
+   - os autores fora de 2002/03 a 2005.
+   O yemsport.com (fonte da RSSSF) e o kooora.com resolveriam.
+7. **Onde a revisão deve olhar primeiro:**
+   - 2002/03: 28 pares com o mesmo mandante e o Ahli H x Ahli S da 15ª rodada (0-1 na lista; a tabela fecha com 1-0);
+   - 2005: a correção "Shabab H" = Al-Sha'ab Hadramaut;
+   - 2019/20: a classificação, que mistura a fase final com 26 clubes da fase regional;
+   - a identidade dos clubes "(Iêmen)", do Al-Samoon e do Al-Salam;
+   - o ogol de 2023/24, com quatro jogos 0-0.
+8. **Próximo:** Paquistão (`pak-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `pak-1` (Campeonato Paquistanês) — 23/12/2026
+
+1. **Feito:** Campeonato Paquistanês (`pak-1`), opção A: as 62 edições da lista de campeões da RSSSF, em duas partes no mesmo pacote. Parte 1, a liga (2004 a 2021/22): 13 edições, 2.132 jogos. Parte 2, o National Football Championship (1948 a 2003): 49 edições, 278 jogos. Total: 62 edições, 2.410 jogos, 73 clubes (67 do Paquistão, 6 de Bangladesh), 2.489 gols com autor, sem cartões. Fontes: RSSSF (`tablesp/`), Wikipédia em inglês (28 artigos de temporada e os dos clubes), ogol (2018/19 e 2021/22).
+2. **Commit:** e755b474 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `pak-1: 62 edições, 2410 jogos, 73 clubes novos -> OK`. Nenhum nome repete o banco nem os outros pacotes.
+4. **Ao agente 1:**
+   - país novo PAK (Paquistão, AFC: bandeira); os 6 clubes de Bangladesh (East Pakistan, East Pakistan B, Dacca, Chittagong, Rajshahi e Khulna Division) usam BAN, que vem também no `paises.csv`;
+   - rótulos novos: duas edições no mesmo ano com hífen ("1975-1", "1975-2", "1989-1", "1989-2", "1997-1", "1997-2"), como o arg-1 tem duas por ano;
+   - 31 edições sem jogos (28 só com campeão e vice; 1992/93, 1993/94 e 2011 só com a tabela); 2021/22 sem campeão;
+   - jogos sem placar: 2005 Afghan x Panther ("bt", só o vencedor) e 2000 Navy x HBL (semifinal dada ao HBL, `awd` sem placar);
+   - num_clubes do campeonato nacional é o de clubes conhecidos.
+5. **Decisões:** as do Guilherme aplicadas (PFF não reconhece 4: oficiais com nota; seleções como clubes com as cores juntas; BAN; 1948 Sindh Red; 2018/19 KRL; 2021/22 sem campeão). Do agente: o segundo time da mesma seleção no mesmo ano é "<seleção> B" (as "Green" de 1997 a 2003, East Pakistan Green 1957, Karachi Greens e Punjab Reds 1960, Karachi Whites 1961/62, Karachi Greens 1984); "Pakistan" na frente de Army, Navy, Air Force, Railways e Police; replay: vale o último jogo; estrutura do campeonato pelas fichas da Wikipédia conferidas pela RSSSF; 2004 completado pela matriz da Wikipédia. A confirmar: Karachi B de 1984.
+6. **Não deu:** de 1948 a 1991 quase só campeão e vice (os jornais da época resolveriam); 1985, 1992/93, 1993/94 e 1994 sem jogos; 1997-1 e 1997-2 sem a fase de grupos; 2004 com 51 jogos sem data e 4 clubes sem fechar a tabela por 1 gol; 2005 sem um jogo; 2011 sem jogos; autores só até 2009 e nas fichas.
+7. **Onde a revisão deve olhar primeiro:** 2004 (os 51 jogos da matriz e as duas correções `CORRIGE_RSSSF`); os segundos times "B" das seleções (`clubes_pak.SEGUNDO` e as "Green"); 1957 (NWFP x Bahawalpur com três jogos; a semifinal repetida depois da briga); 1984 (a final 0-2 da Wikipédia trocada pelo 1-0 da RSSSF); a ordem dos grupos de 1999 a 2001 trocada pela da RSSSF; 2018/19 (pares com o mesmo mando confirmados pelo ogol).
+8. **Próximo:** Guam (`gum-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `gum-1` (Campeonato Guamês) — 23/12/2026
+
+1. **Feito:**
+   - Campeonato Guamês (`gum-1`, 1ª divisão de Guam), de 1990 a 2026.
+   - 35 edições: 34 com campeão e 2019/20 abandonada, sem campeão.
+   - 1.328 jogos, 59 clubes (país novo: **GUM**), 12 gols com autor (só as finais de 2017/18 e 2024), sem cartões.
+   - Fontes: RSSSF (jogos e tabelas), ogol (só conferência) e Wikipédia en (campeões, artilheiros, tabelas e os artigos dos clubes).
+   - O que há em cada período:
+     - 1990 a 1997: só o campeão;
+     - 1998 e 1999: o campeão e o vice;
+     - 2000 a 2006: a Spring e a Fall com o que houver;
+     - de 2007 em diante: todos os jogos.
+2. **Commit:** 423e02bb (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `gum-1: 35 edições, 1328 jogos, 59 clubes novos -> OK`. Varredura: 293 "mesmo mando repetido" (turnos repetidos no mesmo campo), 5 "pontos fora de ordem" (classificação pelo playoff em 2024 e 2025) e 1 "na classificação sem jogar" (GKTV 2004, só resultados sem placar). Todos esperados.
+4. **Ao agente 1 (banco e painel):**
+   - Carregar o país novo GUM (bandeira de Guam).
+   - De 2000 a 2006 a edição tem a Spring League e a Fall League como fases ("Spring League: fase regular", "Fall League: final"...), e 2000 tem a fase "Final geral".
+   - Nessas edições a classificação_final não tem números (só a ordem e a observação), e o vice está vazio de 2001 a 2006.
+   - 1998 e 1999 só têm o campeão e o vice, sem a classificação no pacote (o carregador põe os dois).
+   - Em 2017/18 um jogo tem `resultado_especial` "awd" sem gols: a derrota por 0-3 dada aos dois clubes.
+   - Muitos jogos de 2000 a 2006 ficam sem data.
+5. **Decisões:**
+   - Do Guilherme (23/12): (1) seleções de base como clubes, a U-18 campeã de 2004 e os "hors concours" de 2005 com placar e fora da tabela; (2) os jogos com placar e os W.O. com placar dado, as tabelas em tabelas_publicadas e o "quem ganhou" na observação; (3) Spring e Fall na mesma edição; (4) Rovers campeão de 2017/18; (5) o pré-temporada de 2022/23 fora; (6) a Fall Classic e a GFA Cup fora.
+   - Do agente:
+     - a classificação de 2000 a 2006 pela Fall e depois pela Spring, sem números;
+     - o vice de 1998 e 1999 é o outro finalista;
+     - os anulados de 2025 ficam fora;
+     - fica a data da RSSSF, e a hora do ogol não entra.
+   - Identidades pela D-29 a, com os motivos no `clubes_gum.py`: Shipyard = G-Force = Coors Light = Staywell Zoom; University of Guam = Tumon FC University of Guam; Strykers FC = Paintco = Bank of Guam; Southern Cobras = No Ka Oi; Anderson Bombers = Wild Bill's II.
+   - **A confirmar:**
+     - Tigers FC num clube só (2002-2006 e 2024);
+     - University of Guam = Tumon FC University of Guam;
+     - Anderson = Wild Bill's II;
+     - a classificação de 2000 a 2006 sem os números e sem o vice.
+6. **Não deu:**
+   - As tabelas e os jogos de 1990 a 1999 (a RSSSF não tem as páginas).
+   - Muitos placares de 2000 a 2006 (só "bt/lt/drw" na RSSSF).
+   - Os autores, menos as duas finais.
+   - O artilheiro de 2026.
+   - O ogol não tem 2015/16, 2016/17 e 2019/20, e a de 2025 está incompleta.
+   - Fontes que resolveriam: o Pacific Daily News e o site e os PDFs de estatísticas da GFA, no Web Archive.
+7. **Onde a revisão deve olhar primeiro:**
+   - A classificação de 2000 a 2006 (`parte2.classificacao`): ordem pela Fall e depois pela Spring.
+   - As identidades a confirmar (Tigers FC, University of Guam e Tumon FC, Anderson e Wild Bill's II).
+   - 2024: as três fases de grupos redistribuídas e o playoff do 5º ao 8º lugar.
+   - 2016/17: a Wikipédia (Soccerway) difere da RSSSF num jogo.
+8. **Próximo:** Ilhas Marianas do Norte (`nmi-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `nmi-1` (Campeonato Norte-Marianense) — 23/12/2026
+
+1. **Feito:**
+   - Campeonato Norte-Marianense (`nmi-1`), escopo aprovado em 23/12 (opção A): 33 edições, de 2006/07 a 2026. São 31 títulos e 2018 Fall e 2020 Spring, abandonados, sem campeão.
+   - 703 jogos, 35 clubes, 77 gols com autor (51 deles em 2012 Fall, o resto em finais), sem cartões.
+   - Fontes: RSSSF (jogos e tabelas), Wikipédia en (conferência, artilheiros, identidade) e ogol (só o campeão de cada ano).
+   - Pacote em `data/coleta/nmi-1/pacote/`, relatório em `docs/coleta/nmi-1.md`.
+2. **Commit:** 9505066b (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `nmi-1: 33 edições, 703 jogos, 35 clubes novos -> OK`. A varredura só dá avisos esperados (ver o item 7).
+4. **Ao agente 1:**
+   - País novo: NMI (Ilhas Marianas do Norte), na AFC. Falta a bandeira.
+   - O `painel/mapa.js` tem a unidade "MNP" com f ["MNP"] e "c":"OFC". Para casar com o banco, o f teria de levar "NMI" (como TWN leva ["TPE"]), e a confederação é a AFC (membro desde 2020).
+   - As temporadas têm nome com espaço ("2012 Spring", "2012 Fall"), como o Belize ("2009 Apertura"). O id da partida é "2012-spring-0001".
+   - Há jogos com `resultado_especial` vit_m, vit_v, emp, wo_m, wo_v e awd, todos sem gols, menos o awd.
+   - 2011 não tem classificação: o carregador põe o campeão em 1º.
+5. **Decisões:**
+   - Do Guilherme: os nomes das edições; 2021 Fall com o CNMI U-18 (Teen Ayuyu) campeão e o All Blue da Wikipédia na observação; as seleções de base como clubes; Eleven Tiger = Matansa; o país NMI.
+   - Minhas, pela D-29 a, com os motivos em `clubes_nmi.py`:
+     - Latte = Tan Holdings (os 6 títulos ficam com o Latte);
+     - Wild Bill's = Independents;
+     - MP United = PTI Guardians/Pacific Telecom;
+     - KFAS = Korean FA/FC Arirang/Korean Senior;
+     - Paire = os times conjuntos Paire/Inter (2016) e Paire/Hawaiian Rock (2017);
+     - The Old B Bank ≠ Okadaya;
+     - Matansa de 2009 a 2019 = Matansa/Eleven Tiger.
+   - Em 2011 a edição é a Division A; a Cup/Fall League fica de fora.
+   - A classificação põe o campeão e o vice (o finalista) em cima e o resto na ordem da tabela.
+   - A confirmar com o Guilherme:
+     - qual torneio de 2011 é o título;
+     - o Wild Bill's com esse nome ou como "Independents";
+     - o Development Team 1 de 2025 = o de 2024/2026.
+6. **Não deu:**
+   - Jogos incompletos em 2010, 2011, 2013/14, 2016 Fall, 2021 Fall, 2022 Spring, 2023 Spring, 2023 Fall e 2024 Spring.
+   - 2013 Spring e 2016 Spring só com a tabela.
+   - O topo da classificação só em 2010, 2011, 2021 Fall e 2023 Fall.
+   - Os artilheiros de 2016 e 2018 (sem dizer se Spring ou Fall) e o de 2007 (sem o número).
+   - Fontes que resolveriam: NMIFA (nmifa.com, powerupsports), Saipan Tribune e Marianas Variety.
+7. **Onde a revisão deve olhar primeiro:**
+   - as classificações parciais: 2008 Spring (do 4º ao 6º sem números), 2008 Fall e 2023 Spring (pelo playoff) e 2023 Fall (o Kanoa em 2º pela Wikipédia);
+   - 2016 Fall: a tabela conta resultados que a lista não tem;
+   - 2025 Spring: o MP United x Development Team de 30/03, 2-0 na RSSSF e 2-1 na Wikipédia;
+   - os 74 "mesmo mando repetido": a liga joga num campo só por vez;
+   - a skunk rule (2021 em diante): o placar que conta e o de campo na observação;
+   - os autores da final de 2021 Fall (o Sunjoon Tenorio pelo Tan Holdings, na ordem da RSSSF).
+8. **Próximo:** a fase 1 da Ásia acaba aqui (a 1ª divisão de todas as federações da AFC). Parar e esperar o Guilherme: a fase 2 (copas) só com ordem dele (pedido de 23/12).
