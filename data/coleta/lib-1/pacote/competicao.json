@@ -1,0 +1,16 @@
+{
+ "slug": "lib-1",
+ "nome": "Campeonato Libanês",
+ "nome_curto": "Libanês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "LBN",
+ "pais_nome": "Líbano",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Libanês",
+ "menu_painel": "Líbano · 1ª divisão",
+ "do_painel": "do Campeonato Libanês",
+ "o_painel": "o Campeonato Libanês",
+ "observacao": "liga nacional desde 1933/34 (a Edmond Rubeiz Cup, em mata-mata; depois Lebanese Premier League), com muitos anos sem campeonato (a guerra civil de 1975 a 1987); de 1934/35 a 1972/73 só os campeões; 2000/01 (anulada) e 2019/20 (cancelada) sem campeão"
+}

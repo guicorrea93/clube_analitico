@@ -1,0 +1,491 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1933/34,1,Al-Nahda de Beirute,,,,,,,,,campeao,RSSSF (a final),campeão (venceu a final)
+1933/34,2,DPHB,,,,,,,,,,RSSSF (a final),vice (perdeu a final)
+1962/63,1,Homenetmen de Beirute,7,,,,,,12,,campeao,RSSSF (com o campeão da lista em cima),
+1962/63,2,Racing Beirut,7,,,,,,10,,,RSSSF (com o campeão da lista em cima),
+1962/63,3,Shabiba Mazraa,7,,,,,,10,,,RSSSF (com o campeão da lista em cima),
+1962/63,4,Nejmeh,7,,,,,,8,,,RSSSF (com o campeão da lista em cima),
+1962/63,5,Homenmen de Beirute,7,,,,,,7,,,RSSSF (com o campeão da lista em cima),
+1962/63,6,Safa,7,,,,,,5,,,RSSSF (com o campeão da lista em cima),
+1962/63,7,Sagesse,7,,,,,,4,,,RSSSF (com o campeão da lista em cima),
+1962/63,8,Salam Achrafieh,7,,,,,,0,,,RSSSF (com o campeão da lista em cima),
+1974/75,1,Nejmeh,22,18,4,0,43,4,40,,campeao,RSSSF (com o campeão da lista em cima),
+1974/75,2,Al-Ansar de Beirute,22,13,7,2,24,7,33,,,RSSSF (com o campeão da lista em cima),
+1974/75,3,Safa,22,12,2,8,25,23,26,,,RSSSF (com o campeão da lista em cima),
+1974/75,4,Al-Tadamon de Beirute,22,11,4,7,17,15,26,,,RSSSF (com o campeão da lista em cima),
+1974/75,5,Racing Beirut,22,9,6,7,14,11,24,,,RSSSF (com o campeão da lista em cima),
+1974/75,6,Sagesse,22,9,4,9,10,26,22,,,RSSSF (com o campeão da lista em cima),
+1974/75,7,Homenmen de Beirute,22,6,6,10,9,22,18,,,RSSSF (com o campeão da lista em cima),
+1974/75,8,Shabiba Mazraa,22,7,3,12,20,19,17,,,RSSSF (com o campeão da lista em cima),
+1974/75,9,Homenetmen de Beirute,22,6,5,11,7,22,17,,,RSSSF (com o campeão da lista em cima),
+1974/75,10,Al-Istiklal,22,4,8,10,10,29,16,,,RSSSF (com o campeão da lista em cima),
+1974/75,11,Riyada Wal Adab,22,4,3,15,22,12,11,,rebaixado,RSSSF (com o campeão da lista em cima),
+1974/75,12,Salam Zgharta,22,1,2,19,6,17,4,,rebaixado,RSSSF (com o campeão da lista em cima),
+1987/88,1,Al-Ansar de Beirute,8,6,2,0,20,4,14,,campeao,RSSSF (com o campeão da lista em cima),
+1987/88,2,Riyada Wal Adab,8,3,3,2,7,5,9,,,RSSSF (com o campeão da lista em cima),
+1987/88,3,Safa,5,3,2,0,10,2,4,-4,,RSSSF (com o campeão da lista em cima),
+1987/88,4,Salam Zgharta,8,2,2,4,8,10,2,-4,,RSSSF (com o campeão da lista em cima),
+1987/88,5,Shabab Al-Sahel,8,1,1,6,6,21,-1,-4,,RSSSF (com o campeão da lista em cima),
+1987/88,6,Shabiba Mazraa,5,1,0,4,2,11,-2,-4,,RSSSF (com o campeão da lista em cima),
+1989/90,1,Al-Ansar de Beirute,12,9,3,0,25,3,21,,campeao,RSSSF (com o campeão da lista em cima),
+1989/90,2,Nejmeh,12,6,3,3,18,9,15,,,RSSSF (com o campeão da lista em cima),
+1989/90,3,Safa,12,6,3,3,19,12,15,,,RSSSF (com o campeão da lista em cima),
+1989/90,4,Al-Tadamon de Beirute,12,4,4,4,16,14,12,,,RSSSF (com o campeão da lista em cima),
+1989/90,5,Salam Zgharta,12,4,3,5,9,13,11,,,RSSSF (com o campeão da lista em cima),
+1989/90,6,Shabab Al-Sahel,12,3,3,6,9,17,9,,,RSSSF (com o campeão da lista em cima),
+1989/90,7,Shabiba Mazraa,12,0,1,11,5,33,1,,,RSSSF (com o campeão da lista em cima),
+1990/91,1,Al-Ansar de Beirute,26,23,3,0,67,8,49,,campeao,RSSSF (com o campeão da lista em cima),
+1990/91,2,Safa,26,16,5,5,55,35,37,,,RSSSF (com o campeão da lista em cima),
+1990/91,3,Salam Zgharta,26,14,7,5,53,28,35,,,RSSSF (com o campeão da lista em cima),
+1990/91,4,Riyada Wal Adab,26,13,7,6,37,21,33,,,RSSSF (com o campeão da lista em cima),
+1990/91,5,Nejmeh,26,10,8,8,42,26,28,,,RSSSF (com o campeão da lista em cima),
+1990/91,6,Al-Tadamon de Tiro,26,11,6,9,33,26,28,,,RSSSF (com o campeão da lista em cima),
+1990/91,7,Harakat Al-Shabab,26,8,12,6,23,22,28,,,RSSSF (com o campeão da lista em cima),
+1990/91,8,Al-Tadamon de Beirute,26,8,10,8,32,29,26,,,RSSSF (com o campeão da lista em cima),
+1990/91,9,Al-Ahli de Saida,26,7,11,8,35,39,25,,,RSSSF (com o campeão da lista em cima),
+1990/91,10,Shabab Al-Sahel,26,7,9,10,26,26,23,,,RSSSF (com o campeão da lista em cima),
+1990/91,11,Al-Arz,26,7,7,12,29,47,21,,,RSSSF (com o campeão da lista em cima),
+1990/91,12,Fityan Saida,26,5,6,15,23,41,16,,,RSSSF (com o campeão da lista em cima),
+1990/91,13,Shabiba Mazraa,26,2,6,18,34,67,10,,,RSSSF (com o campeão da lista em cima),
+1990/91,14,Al-Shaala de Tiro,26,2,1,23,15,89,5,,rebaixado,RSSSF (com o campeão da lista em cima),
+1991/92,1,Al-Ansar de Beirute,18,16,2,0,62,5,34,,campeao,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),campeão
+1991/92,2,Al-Tadamon de Beirute,18,11,6,1,24,10,28,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),vice
+1991/92,3,Safa,18,14,2,2,58,14,30,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),3º lugar
+1991/92,4,Salam Zgharta,18,8,6,4,26,17,22,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),4º lugar
+1991/92,5,Riyada Wal Adab,18,7,8,3,25,18,22,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 3º no grupo"
+1991/92,6,Nejmeh,18,8,5,5,23,21,21,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 3º no grupo"
+1991/92,7,Al-Tadamon de Tiro,18,8,4,6,28,24,20,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 4º no grupo"
+1991/92,8,Homenetmen de Beirute,18,7,6,5,18,19,20,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 4º no grupo"
+1991/92,9,Harakat Al-Shabab,18,6,7,5,18,14,19,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 5º no grupo"
+1991/92,10,Al-Bourj,18,4,10,4,20,20,18,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 5º no grupo"
+1991/92,11,Shabab Al-Sahel,18,6,5,7,22,12,17,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 6º no grupo"
+1991/92,12,Al-Ahli de Sarba,18,4,9,5,11,11,17,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 6º no grupo"
+1991/92,13,Racing Beirut,18,5,7,6,11,15,17,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 7º no grupo"
+1991/92,14,Al-Ahli de Saida,18,4,6,8,18,32,14,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 7º no grupo"
+1991/92,15,Homenmen de Beirute,18,7,2,9,18,22,16,,,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),ficou na 1ª divisão pela repescagem do rebaixamento
+1991/92,16,Shabiba Mazraa,18,5,3,10,24,52,13,,rebaixado,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),rebaixado pela repescagem do rebaixamento
+1991/92,17,Sagesse,18,3,8,7,15,22,14,,rebaixado,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 9º no grupo"
+1991/92,18,Al-Arz,18,4,2,12,15,39,10,,rebaixado,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 9º no grupo"
+1991/92,19,Al-Tadamon de Trípoli (Líbano),18,1,3,14,13,31,5,,rebaixado,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 10º no grupo"
+1991/92,20,Al-Istiklal,18,1,1,16,8,59,-1,-4,rebaixado,RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo),"primeira fase, 10º no grupo"
+1992/93,1,Al-Ansar de Beirute,32,24,6,2,79,17,54,,campeao,RSSSF (com o campeão da lista em cima),
+1992/93,2,Safa,32,16,11,5,57,28,43,,,RSSSF (com o campeão da lista em cima),
+1992/93,3,Nejmeh,32,18,7,7,59,41,43,,,RSSSF (com o campeão da lista em cima),
+1992/93,4,Racing Beirut,32,10,17,5,37,31,37,,,RSSSF (com o campeão da lista em cima),
+1992/93,5,Homenmen de Beirute,32,13,10,9,47,33,36,,,RSSSF (com o campeão da lista em cima),
+1992/93,6,Riyada Wal Adab,32,12,11,9,36,35,35,,,RSSSF (com o campeão da lista em cima),
+1992/93,7,Al-Bourj,32,9,16,7,38,30,34,,,RSSSF (com o campeão da lista em cima),
+1992/93,8,Al-Tadamon de Tiro,32,11,10,11,50,52,32,,,RSSSF (com o campeão da lista em cima),
+1992/93,9,Al-Ahli de Sarba,32,9,13,10,26,34,31,,,RSSSF (com o campeão da lista em cima),
+1992/93,10,Homenetmen de Beirute,32,10,14,8,45,36,30,-4,,RSSSF (com o campeão da lista em cima),
+1992/93,11,Shabab Al-Sahel,32,7,16,9,29,32,30,,,RSSSF (com o campeão da lista em cima),
+1992/93,12,Salam Zgharta,32,8,14,10,39,48,30,,,RSSSF (com o campeão da lista em cima),ficou na 1ª divisão pela repescagem do rebaixamento
+1992/93,13,Harakat Al-Shabab,32,7,16,9,23,32,30,,rebaixado,RSSSF (com o campeão da lista em cima),rebaixado pela repescagem do rebaixamento
+1992/93,14,Al-Tadamon de Beirute,32,6,11,15,23,52,23,,rebaixado,RSSSF (com o campeão da lista em cima),
+1992/93,15,Al-Ijtimai,32,3,13,16,22,49,19,,rebaixado,RSSSF (com o campeão da lista em cima),
+1992/93,16,Olympic Beirut,32,3,12,17,34,54,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+1992/93,17,Al-Ahli de Saida,32,3,9,20,22,62,15,,rebaixado,RSSSF (com o campeão da lista em cima),
+1993/94,1,Al-Ansar de Beirute,26,13,11,2,32,13,37,,campeao,RSSSF (com o campeão da lista em cima),
+1993/94,2,Safa,26,10,10,6,34,25,30,,,RSSSF (com o campeão da lista em cima),
+1993/94,3,Al-Akha'a Al-Ahli,26,9,11,6,31,24,29,,,RSSSF (com o campeão da lista em cima),
+1993/94,4,Racing Beirut,26,9,11,6,25,23,29,,,RSSSF (com o campeão da lista em cima),
+1993/94,5,Nejmeh,26,9,9,8,35,28,27,,,RSSSF (com o campeão da lista em cima),
+1993/94,6,Homenetmen de Beirute,26,10,7,9,35,36,27,,,RSSSF (com o campeão da lista em cima),
+1993/94,7,Homenmen de Beirute,26,6,14,6,21,18,26,,,RSSSF (com o campeão da lista em cima),
+1993/94,8,Sagesse,26,6,12,8,16,19,24,,,RSSSF (com o campeão da lista em cima),
+1993/94,9,Al-Ahli de Sarba,26,5,14,7,22,26,24,,,RSSSF (com o campeão da lista em cima),
+1993/94,10,Salam Zgharta,26,7,10,9,24,29,24,,,RSSSF (com o campeão da lista em cima),
+1993/94,11,Al-Tadamon de Tiro,26,8,8,10,25,33,24,,,RSSSF (com o campeão da lista em cima),
+1993/94,12,Al-Bourj,26,8,7,11,21,26,23,,,RSSSF (com o campeão da lista em cima),
+1993/94,13,Shabab Al-Sahel,26,6,11,9,22,30,23,,rebaixado,RSSSF (com o campeão da lista em cima),
+1993/94,14,Riyada Wal Adab,26,1,15,10,11,24,17,,rebaixado,RSSSF (com o campeão da lista em cima),
+1994/95,1,Al-Ansar de Beirute,26,18,7,1,47,13,61,,campeao,RSSSF (com o campeão da lista em cima),
+1994/95,2,Nejmeh,26,15,9,2,33,16,54,,,RSSSF (com o campeão da lista em cima),
+1994/95,3,Homenetmen de Beirute,26,15,6,5,38,22,51,,,RSSSF (com o campeão da lista em cima),
+1994/95,4,Homenmen de Beirute,26,12,11,3,37,22,47,,,RSSSF (com o campeão da lista em cima),
+1994/95,5,Al-Tadamon de Tiro,26,11,5,10,38,31,38,,,RSSSF (com o campeão da lista em cima),
+1994/95,6,Sagesse,26,7,14,5,28,26,35,,,RSSSF (com o campeão da lista em cima),
+1994/95,7,Al-Akha'a Al-Ahli,26,8,7,11,25,24,31,,,RSSSF (com o campeão da lista em cima),
+1994/95,8,Safa,26,6,12,8,33,30,30,,,RSSSF (com o campeão da lista em cima),
+1994/95,9,Al-Bourj,26,6,11,9,21,26,29,,,RSSSF (com o campeão da lista em cima),
+1994/95,10,Racing Beirut,26,6,10,10,22,29,28,,,RSSSF (com o campeão da lista em cima),
+1994/95,11,Harakat Al-Shabab,26,6,7,13,36,55,25,,,RSSSF (com o campeão da lista em cima),
+1994/95,12,Al-Ahli de Sarba,26,6,6,14,25,40,24,,,RSSSF (com o campeão da lista em cima),
+1994/95,13,Salam Zgharta,26,6,2,18,31,54,20,,rebaixado,RSSSF (com o campeão da lista em cima),
+1994/95,14,Al-Ahli de Saida,26,2,9,15,13,39,15,,rebaixado,RSSSF (com o campeão da lista em cima),
+1995/96,1,Al-Ansar de Beirute,26,18,6,2,52,11,60,,campeao,RSSSF (com o campeão da lista em cima),
+1995/96,2,Safa,26,14,7,5,43,22,49,,,RSSSF (com o campeão da lista em cima),
+1995/96,3,Al-Bourj,26,11,10,5,28,23,43,,,RSSSF (com o campeão da lista em cima),
+1995/96,4,Nejmeh,26,11,9,6,33,28,42,,,RSSSF (com o campeão da lista em cima),
+1995/96,5,Al-Tadamon de Tiro,26,10,10,6,38,32,40,,,RSSSF (com o campeão da lista em cima),
+1995/96,6,Homenetmen de Beirute,26,11,6,9,47,35,39,,,RSSSF (com o campeão da lista em cima),
+1995/96,7,Homenmen de Beirute,26,9,10,7,41,34,37,,,RSSSF (com o campeão da lista em cima),
+1995/96,8,Al-Akha'a Al-Ahli,26,8,8,10,28,27,32,,,RSSSF (com o campeão da lista em cima),
+1995/96,9,Sagesse,26,6,14,6,32,31,32,,,RSSSF (com o campeão da lista em cima),
+1995/96,10,Shabab Al-Sahel,26,7,9,10,27,32,30,,,RSSSF (com o campeão da lista em cima),
+1995/96,11,Riyada Wal Adab,26,7,9,10,28,38,30,,,RSSSF (com o campeão da lista em cima),
+1995/96,12,Racing Beirut,26,6,9,11,30,38,27,,,RSSSF (com o campeão da lista em cima),
+1995/96,13,Harakat Al-Shabab,26,6,5,15,27,44,23,,rebaixado,RSSSF (com o campeão da lista em cima),
+1995/96,14,Al-Ahli de Sarba,26,0,4,22,11,70,4,,rebaixado,RSSSF (com o campeão da lista em cima),
+1996/97,1,Al-Ansar de Beirute,26,20,5,1,59,7,65,,campeao,RSSSF (com o campeão da lista em cima),
+1996/97,2,Nejmeh,26,18,4,4,52,22,58,,,RSSSF (com o campeão da lista em cima),
+1996/97,3,Homenetmen de Beirute,26,15,4,7,55,30,49,,,RSSSF (com o campeão da lista em cima),
+1996/97,4,Homenmen de Beirute,26,15,3,8,47,35,48,,,RSSSF (com o campeão da lista em cima),
+1996/97,5,Safa,26,10,8,8,30,22,38,,,RSSSF (com o campeão da lista em cima),
+1996/97,6,Al-Akha'a Al-Ahli,26,10,8,8,29,30,38,,,RSSSF (com o campeão da lista em cima),
+1996/97,7,Riyada Wal Adab,26,8,9,9,19,20,33,,,RSSSF (com o campeão da lista em cima),
+1996/97,8,Al-Tadamon de Tiro,26,9,5,12,25,35,32,,,RSSSF (com o campeão da lista em cima),
+1996/97,9,Shabab Al-Sahel,26,7,7,12,20,32,28,,,RSSSF (com o campeão da lista em cima),
+1996/97,10,Al-Bourj,26,7,7,12,19,31,28,,,RSSSF (com o campeão da lista em cima),
+1996/97,11,Sagesse,26,6,6,14,30,42,24,,,RSSSF (com o campeão da lista em cima),
+1996/97,12,Racing Beirut,26,5,7,14,18,38,22,,,RSSSF (com o campeão da lista em cima),
+1996/97,13,Salam Zgharta,26,3,11,12,23,48,20,,rebaixado,RSSSF (com o campeão da lista em cima),
+1996/97,14,Shabiba Mazraa,26,2,10,14,19,53,16,,rebaixado,RSSSF (com o campeão da lista em cima),
+1997/98,1,Al-Ansar de Beirute,26,21,4,1,70,19,63,-4,campeao,RSSSF (com o campeão da lista em cima),
+1997/98,2,Nejmeh,26,15,8,3,37,16,53,,,RSSSF (com o campeão da lista em cima),
+1997/98,3,Al-Tadamon de Tiro,26,12,7,7,32,26,43,,,RSSSF (com o campeão da lista em cima),
+1997/98,4,Homenmen de Beirute,26,9,9,8,38,38,36,,,RSSSF (com o campeão da lista em cima),
+1997/98,5,Safa,26,9,9,8,25,30,36,,,RSSSF (com o campeão da lista em cima),
+1997/98,6,Al-Ahed,26,7,13,6,25,31,34,,,RSSSF (com o campeão da lista em cima),
+1997/98,7,Shabab Al-Sahel,26,8,8,10,29,33,32,,,RSSSF (com o campeão da lista em cima),
+1997/98,8,Al-Akha'a Al-Ahli,26,8,7,11,30,34,31,,,RSSSF (com o campeão da lista em cima),
+1997/98,9,Al-Ahli de Saida,26,8,7,11,26,28,31,,,RSSSF (com o campeão da lista em cima),
+1997/98,10,Al-Bourj,26,6,12,8,29,31,30,,,RSSSF (com o campeão da lista em cima),
+1997/98,11,Homenetmen de Beirute,26,8,6,12,36,41,30,,,RSSSF (com o campeão da lista em cima),
+1997/98,12,Sagesse,26,6,10,10,29,37,28,,,RSSSF (com o campeão da lista em cima),
+1997/98,13,Racing Beirut,26,4,8,14,14,33,20,,,RSSSF (com o campeão da lista em cima),
+1997/98,14,Riyada Wal Adab,26,3,8,15,17,40,17,,,RSSSF (com o campeão da lista em cima),
+1998/99,1,Al-Ansar de Beirute,22,14,6,2,35,13,48,,campeao,RSSSF (com o campeão da lista em cima),
+1998/99,2,Safa,22,11,5,6,36,23,38,,,RSSSF (com o campeão da lista em cima),
+1998/99,3,Al-Tadamon de Tiro,22,11,3,8,39,27,36,,,RSSSF (com o campeão da lista em cima),
+1998/99,4,Shabab Al-Sahel,22,8,6,8,25,22,30,,,RSSSF (com o campeão da lista em cima),
+1998/99,5,Homenmen de Beirute,22,7,9,6,28,32,30,,,RSSSF (com o campeão da lista em cima),
+1998/99,6,Al-Akha'a Al-Ahli,22,7,7,8,31,30,28,,,RSSSF (com o campeão da lista em cima),
+1998/99,7,Nejmeh,22,6,9,7,22,15,27,,,RSSSF (com o campeão da lista em cima),
+1998/99,8,Salam Zgharta,22,5,11,6,14,13,26,,,RSSSF (com o campeão da lista em cima),
+1998/99,9,Al-Ahed,22,6,8,8,30,36,26,,,RSSSF (com o campeão da lista em cima),
+1998/99,10,Homenetmen de Beirute,22,7,5,10,21,33,26,,,RSSSF (com o campeão da lista em cima),
+1998/99,11,Al-Ahli de Saida,22,5,7,10,25,38,22,,rebaixado,RSSSF (com o campeão da lista em cima),
+1998/99,12,Al-Bourj,22,4,6,12,15,39,12,-6,rebaixado,RSSSF (com o campeão da lista em cima),
+1999/00,1,Nejmeh,22,13,8,1,34,15,47,,campeao,RSSSF (com o campeão da lista em cima),
+1999/00,2,Al-Ansar de Beirute,22,12,8,2,38,17,44,,,RSSSF (com o campeão da lista em cima),
+1999/00,3,Al-Akha'a Al-Ahli,22,9,6,7,32,24,33,,,RSSSF (com o campeão da lista em cima),
+1999/00,4,Al-Tadamon de Tiro,22,7,8,7,28,26,29,,,RSSSF (com o campeão da lista em cima),
+1999/00,5,Safa,22,7,8,7,24,26,29,,,RSSSF (com o campeão da lista em cima),
+1999/00,6,Sagesse,22,6,10,6,25,23,28,,,RSSSF (com o campeão da lista em cima),
+1999/00,7,Salam Zgharta,22,7,6,9,32,30,27,,,RSSSF (com o campeão da lista em cima),
+1999/00,8,Homenmen de Beirute,22,6,9,7,26,27,27,,,RSSSF (com o campeão da lista em cima),
+1999/00,9,Shabab Al-Sahel,22,6,8,8,18,23,26,,,RSSSF (com o campeão da lista em cima),
+1999/00,10,Homenetmen de Beirute,22,7,5,10,25,34,26,,,RSSSF (com o campeão da lista em cima),
+1999/00,11,Al-Ahed,22,7,3,12,29,42,24,,rebaixado,RSSSF (com o campeão da lista em cima),
+1999/00,12,Olympic Beirut,22,2,7,13,20,44,13,,rebaixado,RSSSF (com o campeão da lista em cima),
+2000/01,1,Nejmeh,22,14,4,4,47,22,46,,,RSSSF,
+2000/01,2,Sagesse,22,14,4,4,49,27,46,,,RSSSF,
+2000/01,3,Al-Tadamon de Tiro,22,14,3,5,49,21,45,,,RSSSF,
+2000/01,4,Al-Akha'a Al-Ahli,22,13,4,5,43,26,43,,,RSSSF,
+2000/01,5,Salam Zgharta,22,9,7,6,33,29,34,,,RSSSF,
+2000/01,6,Al-Ansar de Beirute,22,9,6,7,39,30,33,,,RSSSF,
+2000/01,7,Safa,22,7,5,10,26,35,26,,,RSSSF,
+2000/01,8,Shabab Al-Sahel,22,4,7,11,23,44,19,,,RSSSF,
+2000/01,9,Racing Beirut,22,3,6,13,22,45,15,,,RSSSF,
+2000/01,10,Al-Ahli de Saida,22,4,3,15,17,46,15,,,RSSSF,
+2000/01,11,Homenmen de Beirute,22,2,7,13,23,43,13,,,RSSSF,
+2000/01,12,Homenetmen de Beirute,22,2,6,14,22,49,12,,,RSSSF,
+2001/02,1,Nejmeh,26,18,7,1,61,24,61,,campeao,RSSSF (com o campeão da lista em cima),
+2001/02,2,Sagesse,26,18,6,2,52,30,60,,,RSSSF (com o campeão da lista em cima),
+2001/02,3,Al-Tadamon de Tiro,26,17,8,1,59,16,59,,,RSSSF (com o campeão da lista em cima),
+2001/02,4,Shabab Al-Sahel,26,15,4,7,43,27,49,,,RSSSF (com o campeão da lista em cima),
+2001/02,5,Safa,26,14,3,9,49,35,45,,,RSSSF (com o campeão da lista em cima),
+2001/02,6,Salam Zgharta,26,12,5,9,40,29,41,,,RSSSF (com o campeão da lista em cima),
+2001/02,7,Al-Bourj,26,10,5,11,42,42,35,,,RSSSF (com o campeão da lista em cima),
+2001/02,8,Al-Ansar de Beirute,26,8,10,8,31,28,34,,,RSSSF (com o campeão da lista em cima),
+2001/02,9,Al-Ahed,26,8,10,8,36,36,34,,,RSSSF (com o campeão da lista em cima),
+2001/02,10,Al-Akha'a Al-Ahli,26,9,6,11,27,33,33,,,RSSSF (com o campeão da lista em cima),
+2001/02,11,Homenmen de Beirute,26,8,5,13,32,45,29,,rebaixado,RSSSF (com o campeão da lista em cima),
+2001/02,12,Homenetmen de Beirute,26,1,6,19,18,48,9,,rebaixado,RSSSF (com o campeão da lista em cima),
+2001/02,13,Al-Ahli de Saida,26,2,3,21,20,64,9,,rebaixado,RSSSF (com o campeão da lista em cima),
+2001/02,14,Racing Beirut,26,0,6,20,15,68,6,,rebaixado,RSSSF (com o campeão da lista em cima),
+2002/03,1,Olympic Beirut,25,17,3,5,40,14,54,,campeao,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2002/03,2,Nejmeh,25,16,5,4,49,26,53,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2002/03,3,Al-Ahed,25,15,5,5,44,22,50,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2002/03,4,Al-Ansar de Beirute,25,9,10,6,32,25,37,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2002/03,5,Al-Tadamon de Tiro,22,8,8,6,30,27,32,,,RSSSF (a tabela da fase regular),só a fase regular (não jogou a segunda fase)
+2002/03,6,Safa,22,7,6,9,25,31,27,,,RSSSF (a tabela da fase regular),só a fase regular (não jogou a segunda fase)
+2002/03,7,Shabab Al-Sahel,22,5,8,9,29,34,23,,,RSSSF (a tabela da fase regular),só a fase regular (não jogou a segunda fase)
+2002/03,8,Sagesse,22,5,8,9,25,32,23,,,RSSSF (a tabela da fase regular),só a fase regular (não jogou a segunda fase)
+2002/03,9,Al-Mabarra,25,8,8,9,39,38,32,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2002/03,10,Salam Zgharta,25,7,5,13,41,44,26,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2002/03,11,Al-Akha'a Al-Ahli,25,5,4,16,21,46,19,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2002/03,12,Al-Bourj,25,6,2,17,25,61,14,-6,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2003/04,1,Nejmeh,22,17,3,2,67,18,54,,campeao,RSSSF (com o campeão da lista em cima),
+2003/04,2,Al-Ahed,22,14,5,3,39,20,47,,,RSSSF (com o campeão da lista em cima),
+2003/04,3,Olympic Beirut,22,10,5,7,32,27,35,,,RSSSF (com o campeão da lista em cima),
+2003/04,4,Safa,22,7,10,5,32,34,31,,,RSSSF (com o campeão da lista em cima),
+2003/04,5,Al-Mabarra,22,7,7,8,27,26,28,,,RSSSF (com o campeão da lista em cima),
+2003/04,6,Al-Ansar de Beirute,22,7,7,8,26,27,28,,,RSSSF (com o campeão da lista em cima),
+2003/04,7,Sagesse,22,7,6,9,28,31,27,,,RSSSF (com o campeão da lista em cima),
+2003/04,8,Shabab Al-Sahel,22,6,8,8,27,38,26,,,RSSSF (com o campeão da lista em cima),
+2003/04,9,Al-Tadamon de Tiro,22,7,4,11,30,34,25,,,RSSSF (com o campeão da lista em cima),
+2003/04,10,Salam Zgharta,22,5,8,9,24,33,23,,rebaixado,RSSSF (com o campeão da lista em cima),
+2003/04,11,Homenmen de Beirute,22,6,3,13,16,37,21,,rebaixado,RSSSF (com o campeão da lista em cima),
+2003/04,12,Homenetmen de Beirute,22,4,4,14,31,54,16,,rebaixado,RSSSF (com o campeão da lista em cima),
+2004/05,1,Nejmeh,20,13,5,2,56,18,44,,campeao,RSSSF (com o campeão da lista em cima),
+2004/05,2,Al-Ansar de Beirute,20,13,5,2,35,17,44,,,RSSSF (com o campeão da lista em cima),
+2004/05,3,Al-Ahed,20,11,3,6,37,22,36,,,RSSSF (com o campeão da lista em cima),
+2004/05,4,Olympic Beirut,20,9,6,5,33,22,33,,,RSSSF (com o campeão da lista em cima),
+2004/05,5,Safa,20,7,7,6,26,23,28,,,RSSSF (com o campeão da lista em cima),
+2004/05,6,Al-Tadamon de Tiro,20,6,6,8,17,26,24,,,RSSSF (com o campeão da lista em cima),
+2004/05,7,Al-Mabarra,20,6,6,8,18,28,24,,,RSSSF (com o campeão da lista em cima),
+2004/05,8,Al-Rayyan de Sarafand,20,5,6,9,19,28,21,,,RSSSF (com o campeão da lista em cima),
+2004/05,9,Sagesse,20,6,3,11,12,32,21,,rebaixado,RSSSF (com o campeão da lista em cima),
+2004/05,10,Shabab Al-Sahel,20,3,7,10,23,31,16,,rebaixado,RSSSF (com o campeão da lista em cima),
+2004/05,11,Al-Akha'a Al-Ahli,20,1,6,13,16,45,3,-6,rebaixado,RSSSF (com o campeão da lista em cima),
+2005/06,1,Al-Ansar de Beirute,18,15,2,1,50,14,47,,campeao,RSSSF (com o campeão da lista em cima),
+2005/06,2,Nejmeh,18,13,2,3,45,16,41,,,RSSSF (com o campeão da lista em cima),
+2005/06,3,Safa,18,9,5,4,21,21,32,,,RSSSF (com o campeão da lista em cima),
+2005/06,4,Al-Mabarra,18,9,2,7,34,21,29,,,RSSSF (com o campeão da lista em cima),
+2005/06,5,Al-Ahed,18,8,3,7,37,19,27,,,RSSSF (com o campeão da lista em cima),
+2005/06,6,Salam Zgharta,18,6,5,7,19,29,23,,,RSSSF (com o campeão da lista em cima),
+2005/06,7,Al-Tadamon de Tiro,18,3,6,9,13,26,15,,,RSSSF (com o campeão da lista em cima),
+2005/06,8,Tripoli SC,18,2,8,8,8,21,14,,,RSSSF (com o campeão da lista em cima),
+2005/06,9,Al-Rayyan de Sarafand,18,4,2,12,10,30,14,,,RSSSF (com o campeão da lista em cima),
+2005/06,10,Racing Beirut,18,1,5,12,12,52,8,,rebaixado,RSSSF (com o campeão da lista em cima),
+2006/07,1,Al-Ansar de Beirute,22,15,4,3,42,24,49,,campeao,RSSSF (com o campeão da lista em cima),
+2006/07,2,Safa,22,13,6,3,47,16,45,,,RSSSF (com o campeão da lista em cima),
+2006/07,3,Al-Mabarra,22,12,3,7,31,17,39,,,RSSSF (com o campeão da lista em cima),
+2006/07,4,Nejmeh,22,10,6,6,51,22,36,,,RSSSF (com o campeão da lista em cima),
+2006/07,5,Al-Ahed,22,9,9,4,43,23,36,,,RSSSF (com o campeão da lista em cima),
+2006/07,6,Sagesse,22,10,5,7,39,32,35,,,RSSSF (com o campeão da lista em cima),
+2006/07,7,Al-Ahli de Saida,22,5,9,8,25,27,24,,,RSSSF (com o campeão da lista em cima),
+2006/07,8,Shabab Al-Sahel,22,6,6,10,24,37,24,,,RSSSF (com o campeão da lista em cima),
+2006/07,9,Al-Tadamon de Tiro,22,5,9,8,20,34,24,,,RSSSF (com o campeão da lista em cima),
+2006/07,10,Tripoli SC,22,5,7,10,27,33,22,,,RSSSF (com o campeão da lista em cima),
+2006/07,11,Al-Rayyan de Sarafand,22,5,7,10,21,45,22,,rebaixado,RSSSF (com o campeão da lista em cima),
+2006/07,12,Salam Zgharta,22,0,3,19,8,68,-3,-6,rebaixado,RSSSF (com o campeão da lista em cima),
+2007/08,1,Al-Ahed,22,15,4,3,41,15,49,,campeao,RSSSF (com o campeão da lista em cima),
+2007/08,2,Nejmeh,22,15,3,4,49,18,48,,,RSSSF (com o campeão da lista em cima),
+2007/08,3,Al-Ansar de Beirute,22,14,6,2,41,16,48,,,RSSSF (com o campeão da lista em cima),
+2007/08,4,Al-Mabarra,22,10,7,5,27,14,37,,,RSSSF (com o campeão da lista em cima),
+2007/08,5,Safa,22,10,5,7,31,30,35,,,RSSSF (com o campeão da lista em cima),
+2007/08,6,Shabab Al-Sahel,22,7,7,8,28,30,28,,,RSSSF (com o campeão da lista em cima),
+2007/08,7,Tripoli SC,22,6,5,11,26,40,23,,,RSSSF (com o campeão da lista em cima),
+2007/08,8,Al-Tadamon de Tiro,22,5,6,11,25,35,21,,,RSSSF (com o campeão da lista em cima),
+2007/08,9,Racing Beirut,22,4,8,10,23,28,20,,,RSSSF (com o campeão da lista em cima),
+2007/08,10,Sagesse,22,4,8,10,20,42,20,,,RSSSF (com o campeão da lista em cima),
+2007/08,11,Shabab Al-Bourj,22,4,4,14,25,36,16,,rebaixado,RSSSF (com o campeão da lista em cima),
+2007/08,12,Al-Ahli de Saida,22,3,7,12,11,43,16,,rebaixado,RSSSF (com o campeão da lista em cima),
+2008/09,1,Nejmeh,20,16,2,2,44,14,50,,campeao,RSSSF (com o campeão da lista em cima),
+2008/09,2,Al-Ahed,20,15,4,1,45,22,49,,,RSSSF (com o campeão da lista em cima),
+2008/09,3,Safa,20,12,4,4,35,15,40,,,RSSSF (com o campeão da lista em cima),
+2008/09,4,Al-Ansar de Beirute,20,10,6,4,25,17,36,,,RSSSF (com o campeão da lista em cima),
+2008/09,5,Shabab Al-Sahel,20,7,9,4,29,26,30,,,RSSSF (com o campeão da lista em cima),
+2008/09,6,Al-Mabarra,20,6,8,6,24,21,26,,,RSSSF (com o campeão da lista em cima),
+2008/09,7,Racing Beirut,20,5,4,11,19,25,19,,,RSSSF (com o campeão da lista em cima),
+2008/09,8,Al-Tadamon de Tiro,20,4,3,13,20,37,15,,,RSSSF (com o campeão da lista em cima),
+2008/09,9,Sagesse,20,3,5,12,14,30,14,,,RSSSF (com o campeão da lista em cima),
+2008/09,10,Shabab Al-Ghazieh,20,4,2,14,19,37,14,,,RSSSF (com o campeão da lista em cima),
+2008/09,11,Salam Zgharta,20,2,5,13,14,44,11,,rebaixado,RSSSF (com o campeão da lista em cima),
+2009/10,1,Al-Ahed,22,17,5,0,49,11,56,,campeao,RSSSF (com o campeão da lista em cima),
+2009/10,2,Nejmeh,22,14,3,5,48,21,45,,,RSSSF (com o campeão da lista em cima),
+2009/10,3,Safa,22,13,6,3,42,20,45,,,RSSSF (com o campeão da lista em cima),
+2009/10,4,Al-Ansar de Beirute,22,12,8,2,33,14,44,,,RSSSF (com o campeão da lista em cima),
+2009/10,5,Racing Beirut,22,7,8,7,21,21,29,,,RSSSF (com o campeão da lista em cima),
+2009/10,6,Al-Mabarra,22,8,5,9,33,37,29,,,RSSSF (com o campeão da lista em cima),
+2009/10,7,Shabab Al-Sahel,22,6,7,9,20,35,25,,,RSSSF (com o campeão da lista em cima),
+2009/10,8,Al-Tadamon de Tiro,22,7,3,12,21,28,24,,,RSSSF (com o campeão da lista em cima),
+2009/10,9,Islah Burj Al-Shamali,22,5,5,12,23,37,20,,,RSSSF (com o campeão da lista em cima),
+2009/10,10,Shabab Al-Ghazieh,22,4,6,12,20,37,18,,,RSSSF (com o campeão da lista em cima),
+2009/10,11,Al-Ahli de Saida,22,4,5,13,12,34,17,,rebaixado,RSSSF (com o campeão da lista em cima),
+2009/10,12,Sagesse,22,2,5,15,18,45,11,,rebaixado,RSSSF (com o campeão da lista em cima),
+2010/11,1,Al-Ahed,22,17,4,1,51,18,55,,campeao,RSSSF (com o campeão da lista em cima),
+2010/11,2,Safa,22,14,3,5,37,21,45,,,RSSSF (com o campeão da lista em cima),
+2010/11,3,Nejmeh,22,13,5,4,34,19,44,,,RSSSF (com o campeão da lista em cima),
+2010/11,4,Al-Ansar de Beirute,22,12,7,3,40,15,43,,,RSSSF (com o campeão da lista em cima),
+2010/11,5,Al-Mabarra,22,10,6,6,34,26,36,,,RSSSF (com o campeão da lista em cima),
+2010/11,6,Racing Beirut,22,7,8,7,26,20,29,,,RSSSF (com o campeão da lista em cima),
+2010/11,7,Al-Akha'a Al-Ahli,22,6,6,10,17,25,24,,,RSSSF (com o campeão da lista em cima),
+2010/11,8,Al-Salam de Tiro,22,7,2,13,19,45,23,,,RSSSF (com o campeão da lista em cima),
+2010/11,9,Shabab Al-Sahel,22,6,4,12,21,33,22,,,RSSSF (com o campeão da lista em cima),
+2010/11,10,Al-Tadamon de Tiro,22,4,8,10,15,23,20,,,RSSSF (com o campeão da lista em cima),
+2010/11,11,Shabab Al-Ghazieh,22,5,5,12,17,36,20,,rebaixado,RSSSF (com o campeão da lista em cima),
+2010/11,12,Islah Burj Al-Shamali,22,0,4,18,14,44,4,,rebaixado,RSSSF (com o campeão da lista em cima),
+2011/12,1,Safa,22,17,4,1,50,15,55,,campeao,RSSSF (com o campeão da lista em cima),
+2011/12,2,Nejmeh,22,16,3,3,37,16,51,,,RSSSF (com o campeão da lista em cima),
+2011/12,3,Al-Ahed,22,14,6,2,41,17,48,,,RSSSF (com o campeão da lista em cima),
+2011/12,4,Al-Ansar de Beirute,22,12,5,5,35,24,41,,,RSSSF (com o campeão da lista em cima),
+2011/12,5,Al-Akha'a Al-Ahli,22,8,4,10,29,33,28,,,RSSSF (com o campeão da lista em cima),
+2011/12,6,Shabab Al-Sahel,22,7,6,9,23,27,27,,,RSSSF (com o campeão da lista em cima),
+2011/12,7,Tripoli SC,22,5,9,8,27,27,24,,,RSSSF (com o campeão da lista em cima),
+2011/12,8,Racing Beirut,22,5,8,9,18,24,23,,,RSSSF (com o campeão da lista em cima),
+2011/12,9,Al-Salam de Tiro,22,5,6,11,28,38,21,,,RSSSF (com o campeão da lista em cima),
+2011/12,10,Al-Tadamon de Tiro,22,3,11,8,14,26,20,,,RSSSF (com o campeão da lista em cima),
+2011/12,11,Al-Mabarra,22,3,4,15,21,42,13,,rebaixado,RSSSF (com o campeão da lista em cima),
+2011/12,12,Al-Ahli de Saida,22,2,4,16,19,53,10,,rebaixado,RSSSF (com o campeão da lista em cima),
+2012/13,1,Safa,22,17,2,3,47,20,53,,campeao,RSSSF (com o campeão da lista em cima),
+2012/13,2,Nejmeh,22,14,3,5,47,22,45,,,RSSSF (com o campeão da lista em cima),
+2012/13,3,Racing Beirut,22,13,1,8,38,32,40,,,RSSSF (com o campeão da lista em cima),
+2012/13,4,Al-Akha'a Al-Ahli,22,11,6,5,33,22,39,,,RSSSF (com o campeão da lista em cima),
+2012/13,5,Al-Ahed,22,11,4,7,49,28,37,,,RSSSF (com o campeão da lista em cima),
+2012/13,6,Shabab Al-Sahel,22,11,4,7,38,30,37,,,RSSSF (com o campeão da lista em cima),
+2012/13,7,Al-Ansar de Beirute,22,8,8,6,35,24,32,,,RSSSF (com o campeão da lista em cima),
+2012/13,8,Al-Tadamon de Tiro,22,8,4,10,33,38,28,,,RSSSF (com o campeão da lista em cima),
+2012/13,9,Al-Ijtimai,22,7,5,10,36,41,26,,,RSSSF (com o campeão da lista em cima),
+2012/13,10,Tripoli SC,22,6,6,10,27,30,24,,,RSSSF (com o campeão da lista em cima),
+2012/13,11,Shabab Al-Ghazieh,22,3,2,17,44,67,11,,rebaixado,RSSSF (com o campeão da lista em cima),
+2012/13,12,Al-Salam de Tiro,22,0,1,21,18,91,1,,rebaixado,RSSSF (com o campeão da lista em cima),
+2013/14,1,Nejmeh,22,12,8,2,48,24,44,,campeao,RSSSF (com o campeão da lista em cima),
+2013/14,2,Safa,22,11,8,3,42,23,41,,,RSSSF (com o campeão da lista em cima),
+2013/14,3,Racing Beirut,22,11,5,6,38,31,38,,,RSSSF (com o campeão da lista em cima),
+2013/14,4,Al-Ahed,22,10,7,5,30,26,37,,,RSSSF (com o campeão da lista em cima),
+2013/14,5,Al-Akha'a Al-Ahli,22,7,10,5,36,26,31,,,RSSSF (com o campeão da lista em cima),
+2013/14,6,Tripoli SC,22,8,7,7,23,26,31,,,RSSSF (com o campeão da lista em cima),
+2013/14,7,Shabab Al-Sahel,22,6,12,4,40,26,30,,,RSSSF (com o campeão da lista em cima),
+2013/14,8,Al-Ansar de Beirute,22,7,9,6,28,23,30,,,RSSSF (com o campeão da lista em cima),
+2013/14,9,Al-Tadamon de Tiro,22,5,7,10,22,31,22,,,RSSSF (com o campeão da lista em cima),
+2013/14,10,Salam Zgharta,22,6,4,12,27,46,22,,,RSSSF (com o campeão da lista em cima),
+2013/14,11,Al-Mabarra,22,5,3,14,21,50,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+2013/14,12,Al-Ijtimai,22,2,4,16,26,49,10,,rebaixado,RSSSF (com o campeão da lista em cima),
+2014/15,1,Al-Ahed,22,16,3,3,42,10,51,,campeao,RSSSF (com o campeão da lista em cima),
+2014/15,2,Al-Ansar de Beirute,22,13,4,5,31,19,43,,,RSSSF (com o campeão da lista em cima),
+2014/15,3,Nejmeh,22,11,6,5,26,18,39,,,RSSSF (com o campeão da lista em cima),
+2014/15,4,Tripoli SC,22,10,3,9,36,24,33,,,RSSSF (com o campeão da lista em cima),
+2014/15,5,Safa,22,8,6,8,26,28,30,,,RSSSF (com o campeão da lista em cima),
+2014/15,6,Shabab Baalbek,22,8,6,8,30,36,30,,,RSSSF (com o campeão da lista em cima),
+2014/15,7,Salam Zgharta,22,7,6,9,32,40,27,,,RSSSF (com o campeão da lista em cima),
+2014/15,8,Shabab Al-Sahel,22,7,3,12,25,28,24,,,RSSSF (com o campeão da lista em cima),
+2014/15,9,Shabab Al-Ghazieh,22,6,6,10,29,38,24,,,RSSSF (com o campeão da lista em cima),
+2014/15,10,Racing Beirut,22,6,5,11,18,30,23,,,RSSSF (com o campeão da lista em cima),
+2014/15,11,Al-Tadamon de Tiro,22,5,7,10,17,30,22,,rebaixado,RSSSF (com o campeão da lista em cima),
+2014/15,12,Al-Akha'a Al-Ahli,22,5,5,12,18,29,20,,rebaixado,RSSSF (com o campeão da lista em cima),
+2015/16,1,Safa,22,16,4,2,46,18,52,,campeao,RSSSF (com o campeão da lista em cima),
+2015/16,2,Al-Ahed,22,16,3,3,54,14,51,,,RSSSF (com o campeão da lista em cima),
+2015/16,3,Nejmeh,22,13,6,3,35,19,45,,,RSSSF (com o campeão da lista em cima),
+2015/16,4,Al-Ansar de Beirute,22,12,6,4,37,20,42,,,RSSSF (com o campeão da lista em cima),
+2015/16,5,Shabab Al-Sahel,22,10,5,7,37,27,35,,,RSSSF (com o campeão da lista em cima),
+2015/16,6,Tripoli SC,22,7,6,9,28,31,27,,,RSSSF (com o campeão da lista em cima),
+2015/16,7,Racing Beirut,22,7,5,10,19,27,26,,,RSSSF (com o campeão da lista em cima),
+2015/16,8,Shabab Baalbek,22,9,2,11,31,30,23,-6,,RSSSF (com o campeão da lista em cima),
+2015/16,9,Al-Ijtimai,22,6,5,11,29,43,23,,,RSSSF (com o campeão da lista em cima),
+2015/16,10,Salam Zgharta,22,4,4,14,25,44,16,,,RSSSF (com o campeão da lista em cima),
+2015/16,11,Shabab Al-Ghazieh,22,0,10,12,18,41,10,,rebaixado,RSSSF (com o campeão da lista em cima),
+2015/16,12,Sagesse,22,1,6,15,17,62,9,,rebaixado,RSSSF (com o campeão da lista em cima),
+2016/17,1,Al-Ahed,22,15,4,3,41,14,49,,campeao,RSSSF (com o campeão da lista em cima),
+2016/17,2,Salam Zgharta,22,12,4,6,35,29,40,,,RSSSF (com o campeão da lista em cima),
+2016/17,3,Nejmeh,22,11,6,5,36,22,39,,,RSSSF (com o campeão da lista em cima),
+2016/17,4,Al-Ansar de Beirute,22,9,5,8,35,40,32,,,RSSSF (com o campeão da lista em cima),
+2016/17,5,Shabab Baalbek,22,9,4,9,26,24,31,,,RSSSF (com o campeão da lista em cima),
+2016/17,6,Safa,22,8,6,8,32,32,30,,,RSSSF (com o campeão da lista em cima),
+2016/17,7,Al-Tadamon de Tiro,22,9,3,10,25,25,30,,,RSSSF (com o campeão da lista em cima),
+2016/17,8,Racing Beirut,22,8,6,8,26,30,30,,,RSSSF (com o campeão da lista em cima),
+2016/17,9,Al-Akha'a Al-Ahli,22,9,2,11,35,37,29,,,RSSSF (com o campeão da lista em cima),
+2016/17,10,Tripoli SC,22,8,4,10,34,31,28,,,RSSSF (com o campeão da lista em cima),
+2016/17,11,Shabab Al-Sahel,22,7,4,11,21,23,25,,rebaixado,RSSSF (com o campeão da lista em cima),
+2016/17,12,Al-Ijtimai,22,2,2,18,21,60,8,,rebaixado,RSSSF (com o campeão da lista em cima),
+2017/18,1,Al-Ahed,22,16,6,0,50,9,54,,campeao,RSSSF (com o campeão da lista em cima),
+2017/18,2,Nejmeh,22,15,2,5,40,22,47,,,RSSSF (com o campeão da lista em cima),
+2017/18,3,Safa,22,10,6,6,31,25,36,,,RSSSF (com o campeão da lista em cima),
+2017/18,4,Al-Ansar de Beirute,22,9,6,7,33,24,33,,,RSSSF (com o campeão da lista em cima),
+2017/18,5,Al-Akha'a Al-Ahli,22,7,12,3,23,19,33,,,RSSSF (com o campeão da lista em cima),
+2017/18,6,Salam Zgharta,22,9,5,8,30,31,32,,,RSSSF (com o campeão da lista em cima),
+2017/18,7,Al-Tadamon de Tiro,22,8,5,9,28,27,29,,,RSSSF (com o campeão da lista em cima),
+2017/18,8,Tripoli SC,22,6,7,9,28,33,25,,,RSSSF (com o campeão da lista em cima),
+2017/18,9,Racing Beirut,22,7,4,11,21,29,25,,,RSSSF (com o campeão da lista em cima),
+2017/18,10,Shabab Baalbek,22,5,5,12,21,35,20,,,RSSSF (com o campeão da lista em cima),
+2017/18,11,Al-Shabab Al-Arabi de Beirute,22,4,5,13,16,31,17,,rebaixado,RSSSF (com o campeão da lista em cima),
+2017/18,12,Islah Burj Al-Shamali,22,2,5,15,14,50,11,,rebaixado,RSSSF (com o campeão da lista em cima),
+2018/19,1,Al-Ahed,22,19,2,1,40,9,59,,campeao,RSSSF (com o campeão da lista em cima),
+2018/19,2,Al-Ansar de Beirute,22,15,4,3,53,18,49,,,RSSSF (com o campeão da lista em cima),
+2018/19,3,Nejmeh,22,15,3,4,36,17,48,,,RSSSF (com o campeão da lista em cima),
+2018/19,4,Al-Akha'a Al-Ahli,22,10,3,9,28,32,33,,,RSSSF (com o campeão da lista em cima),
+2018/19,5,Shabab Al-Sahel,22,8,4,10,32,32,28,,,RSSSF (com o campeão da lista em cima),
+2018/19,6,Shabab Al-Ghazieh,22,6,6,10,24,31,24,,,RSSSF (com o campeão da lista em cima),
+2018/19,7,Al-Tadamon de Tiro,22,5,8,9,16,21,23,,,RSSSF (com o campeão da lista em cima),
+2018/19,8,Tripoli SC,22,5,8,9,14,26,23,,,RSSSF (com o campeão da lista em cima),
+2018/19,9,Safa,22,5,7,10,16,29,22,,,RSSSF (com o campeão da lista em cima),
+2018/19,10,Salam Zgharta,22,5,7,10,15,30,22,,,RSSSF (com o campeão da lista em cima),
+2018/19,11,Racing Beirut,22,5,6,11,22,32,21,,rebaixado,RSSSF (com o campeão da lista em cima),
+2018/19,12,Shabab Baalbek,22,3,4,15,19,38,13,,rebaixado,RSSSF (com o campeão da lista em cima),
+2019/20,1,Al-Ansar de Beirute,3,2,0,1,7,3,6,,,RSSSF,
+2019/20,2,Al-Bourj,2,2,0,0,3,0,6,,,RSSSF,
+2019/20,3,Nejmeh,2,2,0,0,3,1,6,,,RSSSF,
+2019/20,4,Shabab Al-Sahel,3,1,1,1,4,4,4,,,RSSSF,
+2019/20,5,Al-Akha'a Al-Ahli,3,1,1,1,3,3,4,,,RSSSF,
+2019/20,6,Safa,3,1,1,1,3,4,4,,,RSSSF,
+2019/20,7,Al-Ahed,1,1,0,0,3,1,3,,,RSSSF,
+2019/20,8,Salam Zgharta,2,1,0,1,2,2,3,,,RSSSF,
+2019/20,9,Tripoli SC,2,1,0,1,2,3,3,,,RSSSF,
+2019/20,10,Shabab Al-Bourj,3,1,0,2,3,5,3,,,RSSSF,
+2019/20,11,Al-Tadamon de Tiro,3,0,1,2,2,4,1,,,RSSSF,
+2019/20,12,Shabab Al-Ghazieh,3,0,0,3,2,7,0,,,RSSSF,
+2020/21,1,Al-Ansar de Beirute,16,13,1,2,37,8,40,,campeao,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2020/21,2,Nejmeh,16,10,5,1,31,10,35,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2020/21,3,Shabab Al-Sahel,16,8,3,5,15,11,27,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2020/21,4,Al-Ahed,16,6,6,4,20,16,24,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2020/21,5,Safa,16,7,3,6,24,25,24,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2020/21,6,Al-Akha'a Al-Ahli,16,5,5,6,8,12,20,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2020/21,7,Al-Bourj,16,5,8,3,18,13,23,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2020/21,8,Shabab Al-Bourj,16,6,5,5,22,14,23,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2020/21,9,Tripoli SC,16,5,4,7,11,15,19,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2020/21,10,Al-Tadamon de Tiro,16,3,7,6,7,11,16,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2020/21,11,Shabab Al-Ghazieh,16,3,2,11,12,26,11,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2020/21,12,Salam Zgharta,16,0,1,15,6,50,1,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2021/22,1,Al-Ahed,19,14,5,0,37,6,47,,campeao,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2021/22,2,Al-Ansar de Beirute,19,10,5,4,34,13,35,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2021/22,3,Al-Bourj,19,9,7,3,22,16,34,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2021/22,4,Shabab Al-Sahel,19,8,3,8,28,32,27,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2021/22,5,Al-Tadamon de Tiro,19,3,5,11,15,28,14,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2021/22,6,Shabab Al-Bourj,11,4,2,5,15,17,14,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)","grupo do título; desclassificado na fase do título, com os jogos dela anulados (RSSSF: ""Shabab Bourj were disqualified and all their results in the playoff annulled""); rebaixado para a 2ª divisão"
+2021/22,7,Nejmeh,21,9,9,3,29,16,30,-6,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2021/22,8,Tripoli SC,21,8,5,8,23,24,29,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2021/22,9,Sagesse,21,8,3,10,17,32,27,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2021/22,10,Al-Akha'a Al-Ahli,21,7,4,10,18,24,25,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2021/22,11,Safa,21,6,4,11,19,29,22,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2021/22,12,Sporting Club Beirut,21,3,2,16,16,36,11,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2022/23,1,Al-Ahed,21,14,6,1,39,11,36,-12,campeao,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2022/23,2,Nejmeh,21,13,6,2,34,14,34,-11,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2022/23,3,Al-Ansar de Beirute,21,13,6,2,45,16,29,-16,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo, menos a punição)"
+2022/23,4,Shabab Al-Sahel,21,10,5,6,28,23,23,-12,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2022/23,5,Al-Bourj,21,9,5,7,25,26,21,-11,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2022/23,6,Shabab Al-Ghazieh,21,3,3,15,16,39,6,-6,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2022/23,7,Al-Tadamon de Tiro,21,8,6,7,30,24,25,-5,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2022/23,8,Tripoli SC,21,5,8,8,19,35,21,-2,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2022/23,9,Sagesse,21,6,3,12,18,26,18,-3,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2022/23,10,Safa,21,4,8,9,18,30,15,-5,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2022/23,11,Salam Zgharta,21,4,6,11,15,26,15,-3,rebaixado,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2022/23,12,Al-Akha'a Al-Ahli,21,4,4,13,20,37,13,-3,rebaixado,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,1,Nejmeh,26,19,3,4,44,20,46,-14,campeao,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,2,Al-Ansar de Beirute,26,16,7,3,55,24,45,-10,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,3,Al-Ahed,26,15,5,6,54,22,36,-14,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,4,Safa,26,8,10,8,35,38,26,-8,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,5,Al-Bourj,26,9,8,9,26,32,25,-10,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,6,Racing Beirut,26,3,10,13,29,50,12,-7,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,7,Shabab Al-Sahel,26,10,9,7,30,23,32,-7,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,8,Al-Tadamon de Tiro,26,7,7,12,16,28,26,-2,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,9,Sagesse,26,7,6,13,21,30,24,-3,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,10,Shabab Al-Ghazieh,26,6,7,13,22,41,23,-2,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,11,Al-Ahli de Nabatieh,26,5,10,11,16,32,22,-3,rebaixado,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2023/24,12,Tripoli SC,26,7,6,13,21,29,21,-6,rebaixado,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,1,Al-Ansar de Beirute,26,20,3,3,58,15,48,-15,campeao,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,2,Safa,26,18,6,2,59,19,46,-14,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,3,Al-Ahed,26,14,5,7,55,34,33,-14,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,4,Nejmeh,26,11,7,8,41,30,32,-8,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,5,Sagesse,26,8,6,12,28,37,22,-8,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,6,Al-Tadamon de Tiro,26,5,5,16,23,52,13,-7,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,7,Al-Bourj,26,13,3,10,30,32,39,-3,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,8,Shabab Al-Sahel,26,12,3,11,44,41,33,-6,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,9,Racing Beirut,26,8,7,11,24,39,27,-4,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,10,Riyadi Al-Abbassieh,26,7,10,9,32,27,27,-4,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,11,Shabab Baalbek,26,4,6,16,17,55,16,-2,rebaixado,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2024/25,12,Shabab Al-Ghazieh,26,2,7,17,19,49,10,-3,rebaixado,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2025/26,1,Al-Ansar de Beirute,27,20,5,2,64,16,39,-26,campeao,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2025/26,2,Nejmeh,27,17,6,4,50,15,34,-23,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2025/26,3,Jwaya,27,12,7,8,37,22,24,-19,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2025/26,4,Al-Ahed,27,13,4,10,41,34,23,-20,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do título; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2025/26,5,Safa,21,11,3,7,30,17,36,,,RSSSF (a tabela da fase regular),só a fase regular (não jogou a segunda fase)
+2025/26,6,Sagesse,21,9,3,9,29,27,30,,,RSSSF (a tabela da fase regular),só a fase regular (não jogou a segunda fase)
+2025/26,7,Shabab Al-Sahel,21,7,6,8,22,21,27,,,RSSSF (a tabela da fase regular),só a fase regular (não jogou a segunda fase)
+2025/26,8,Al-Mabarra,21,5,7,9,12,36,22,,,RSSSF (a tabela da fase regular),só a fase regular (não jogou a segunda fase)
+2025/26,9,Riyadi Al-Abbassieh,25,8,6,11,24,32,20,-10,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2025/26,10,Al-Tadamon de Tiro,25,5,9,11,17,29,16,-8,,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2025/26,11,Racing Beirut,25,0,1,24,6,71,1,,rebaixado,RSSSF (a tabela final do grupo; os números da temporada inteira),"grupo do rebaixamento; pontos da tabela final do grupo (a metade dos da fase regular, arredondada para cima, mais os do grupo)"
+2025/26,12,Al-Bourj,11,3,1,7,8,20,10,,rebaixado,RSSSF (a tabela da fase regular),"desistiu na fase regular (RSSSF: ""Withdrew""; os jogos que faltavam foram cancelados) e foi rebaixado"

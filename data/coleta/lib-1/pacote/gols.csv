@@ -1,0 +1,3009 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+198788-0001,Al-Ansar de Beirute,Omar Edelbi,7,,normal,RSSSF
+198788-0001,Al-Ansar de Beirute,Omar Edelbi,50,,normal,RSSSF
+198788-0001,Salam Zgharta,Said Frangieh,55,,normal,RSSSF
+198788-0002,Riyada Wal Adab,Bilal El-Soufi,82,,normal,RSSSF
+198788-0002,Safa,Walid Dahrouj,30,,normal,RSSSF
+198788-0003,Al-Ansar de Beirute,Fouad Saad,19,,normal,RSSSF
+198788-0003,Al-Ansar de Beirute,Fouad Saad,60,,normal,RSSSF
+198788-0003,Al-Ansar de Beirute,Jamal Taha,62,,normal,RSSSF
+198788-0003,Al-Ansar de Beirute,Fouad Saad,65,,normal,RSSSF
+198788-0003,Al-Ansar de Beirute,Fouad Saad,76,,normal,RSSSF
+198788-0004,Salam Zgharta,Fadi El-Oumari,74,,normal,RSSSF
+198788-0006,Salam Zgharta,Claude Bou Nehme,17,,normal,RSSSF
+198788-0006,Safa,Sindibad El-Bahri,48,,normal,RSSSF
+198788-0006,Safa,Walid Dahrouj,50,,normal,RSSSF
+198788-0008,Salam Zgharta,Elie Saba,60,,normal,RSSSF
+198788-0008,Salam Zgharta,Raymond Abdallah,69,,normal,RSSSF
+198788-0009,Al-Ansar de Beirute,Fadi Allouch,39,,normal,RSSSF
+198788-0010,Shabiba Mazraa,Imad Farchoukh,39,,normal,RSSSF
+198788-0010,Shabiba Mazraa,Imad Farchoukh,82,,normal,RSSSF
+198788-0010,Shabab Al-Sahel,Mohammad Kheireddine,17,,normal,RSSSF
+198788-0012,Riyada Wal Adab,Wassef El-Soufi,87,,normal,RSSSF
+198788-0014,Riyada Wal Adab,Wassef El-Soufi,15,,normal,RSSSF
+198788-0015,Al-Ansar de Beirute,Fadi Allouch,10,,normal,RSSSF
+198788-0015,Al-Ansar de Beirute,Fouad Saad,40,,normal,RSSSF
+198788-0015,Al-Ansar de Beirute,Nour El-Jamal,47,,normal,RSSSF
+198788-0017,Riyada Wal Adab,Salah Dalal,85,,normal,RSSSF
+198788-0017,Shabab Al-Sahel,Hussein Asaad,66,,normal,RSSSF
+198788-0018,Salam Zgharta,Ghassan Moussawi,90,,penalti,RSSSF
+198788-0018,Al-Ansar de Beirute,Amin El-Jamal,70,,normal,RSSSF
+198788-0019,Al-Ansar de Beirute,Samir Melki,1,,normal,RSSSF
+198788-0019,Al-Ansar de Beirute,Nour El-Jamal,30,,normal,RSSSF
+198788-0019,Riyada Wal Adab,Mohammad Mansour,25,,normal,RSSSF
+199899-0001,Al-Akha'a Al-Ahli,Nasser Adel,23,,penalti,RSSSF
+199899-0001,Al-Akha'a Al-Ahli,Ahmed Mansour,90,,normal,RSSSF
+199899-0001,Al-Ahed,Ahmed Itani,5,,normal,RSSSF
+199899-0002,Nejmeh,Wael Nazha,53,,normal,RSSSF
+199899-0002,Safa,Mohamed al-Noamani,84,,normal,RSSSF
+199899-0003,Homenetmen de Beirute,Wartan Ghazarian,70,,normal,RSSSF
+199899-0003,Homenetmen de Beirute,Krekor Alozian,73,,normal,RSSSF
+199899-0003,Al-Tadamon de Tiro,Hassan Jawad,68,,normal,RSSSF
+199899-0004,Safa,Othman Saleh,48,,normal,RSSSF
+199899-0004,Safa,Walid al-Miri,66,,normal,RSSSF
+199899-0004,Safa,Walid Dahrouj,72,,normal,RSSSF
+199899-0004,Safa,Nabih al-Jurdi,76,,normal,RSSSF
+199899-0004,Al-Ahed,Ma'amoun Diop,16,,normal,RSSSF
+199899-0005,Shabab Al-Sahel,Mahmoud Majid,65,,penalti,RSSSF
+199899-0005,Shabab Al-Sahel,Mahmoud Majid,80,,normal,RSSSF
+199899-0005,Salam Zgharta,Mohannad Lewis,15,,normal,RSSSF
+199899-0006,Al-Ahli de Saida,Boubacar Bah,20,,normal,RSSSF
+199899-0006,Al-Bourj,Mustapha Zoayter,11,,normal,RSSSF
+199899-0006,Al-Bourj,Abdulrahman Shawmar,69,,normal,RSSSF
+199899-0007,Al-Ansar de Beirute,Laith Hussein,23,,normal,RSSSF
+199899-0008,Homenmen de Beirute,Abdullatif al-Helou,14,,normal,RSSSF
+199899-0009,Homenetmen de Beirute,Didier Tanboura,38,,normal,RSSSF
+199899-0009,Homenetmen de Beirute,Garbis Caloian,84,,normal,RSSSF
+199899-0010,Al-Tadamon de Tiro,Hussein Fara,27,,normal,RSSSF
+199899-0013,Al-Ahli de Saida,Salim Jiblawi,1,,normal,RSSSF
+199899-0013,Al-Akha'a Al-Ahli,Nasser Adel,25,,normal,RSSSF
+199899-0014,Shabab Al-Sahel,Mahmoud Majid,68,,normal,RSSSF
+199899-0014,Al-Ansar de Beirute,Ahmed Jradi,35,,normal,RSSSF
+199899-0014,Al-Ansar de Beirute,Fadi Hallaq,90,,normal,RSSSF
+199899-0015,Homenmen de Beirute,Abdullatif al-Helou,59,,normal,RSSSF
+199899-0015,Shabab Al-Sahel,Mahmoud Majid,76,,normal,RSSSF
+199899-0016,Salam Zgharta,Ghassan Assa'ad,52,,normal,RSSSF
+199899-0016,Salam Zgharta,Tony Bou Francis,84,,normal,RSSSF
+199899-0016,Al-Tadamon de Tiro,Ali Hawila,37,,normal,RSSSF
+199899-0016,Al-Tadamon de Tiro,Khaled Afara,67,,normal,RSSSF
+199899-0017,Al-Akha'a Al-Ahli,Ahmed Mansour,76,,normal,RSSSF
+199899-0017,Nejmeh,Armen Sanamian,88,,penalti,RSSSF
+199899-0018,Safa,Walid al-Miri,57,,normal,RSSSF
+199899-0018,Safa,Issam Moussa,73,,normal,RSSSF
+199899-0019,Al-Ahli de Saida,Boubacar Bah,32,,normal,RSSSF
+199899-0019,Al-Ahli de Saida,Boubacar Bah,48,,normal,RSSSF
+199899-0019,Al-Ahli de Saida,Boubacar Bah,65,,penalti,RSSSF
+199899-0020,Al-Ahed,Moussa Diop,89,,normal,RSSSF
+199899-0021,Safa,Walid al-Miri,82,,normal,RSSSF
+199899-0022,Homenmen de Beirute,Samir Bakri,30,,normal,RSSSF
+199899-0022,Al-Ahed,Ma'amoun Diop,64,,normal,RSSSF
+199899-0022,Al-Ahed,Mohamed Mortada,70,,normal,RSSSF
+199899-0023,Al-Ansar de Beirute,Ahmed Saqsouq,85,,normal,RSSSF
+199899-0023,Homenetmen de Beirute,Vatché Tarazian,80,,normal,RSSSF
+199899-0024,Nejmeh,Fadi Natour,6,,normal,RSSSF
+199899-0024,Nejmeh,Bilal Flayfel,27,,normal,RSSSF
+199899-0025,Al-Tadamon de Tiro,Haydar Najm,5,,normal,RSSSF
+199899-0025,Al-Tadamon de Tiro,Ibrahim Manasri,29,,normal,RSSSF
+199899-0025,Shabab Al-Sahel,Mahmoud Majid,66,,penalti,RSSSF
+199899-0027,Nejmeh,Mohamed Halawi,40,,normal,RSSSF
+199899-0027,Nejmeh,Saheb Abbas,78,,normal,RSSSF
+199899-0029,Al-Bourj,Mazen Jradi,3,,normal,RSSSF
+199899-0031,Safa,Hamza Hadi,22,,normal,RSSSF
+199899-0032,Salam Zgharta,Mohammed Lewis,1,,normal,RSSSF
+199899-0032,Al-Akha'a Al-Ahli,Mohamed Moussa,27,,normal,RSSSF
+199899-0034,Al-Tadamon de Tiro,Haytham Zein,14,,normal,RSSSF
+199899-0034,Al-Tadamon de Tiro,Haytham Zein,52,,normal,RSSSF
+199899-0034,Al-Tadamon de Tiro,Haytham Zein,58,,normal,RSSSF
+199899-0034,Al-Tadamon de Tiro,Fayez Ftouni,20,,normal,RSSSF
+199899-0035,Al-Ahed,Ma'moun Diop,47,,normal,RSSSF
+199899-0035,Al-Bourj,Abdulqader al-Rifayi,80,,penalti,RSSSF
+199899-0036,Safa,Othman Saleh,40,,normal,RSSSF
+199899-0036,Safa,Othman Saleh,83,,normal,RSSSF
+199899-0038,Nejmeh,Wael Nazha,76,,normal,RSSSF
+199899-0039,Homenmen de Beirute,Samir Bakri,10,,normal,RSSSF
+199899-0039,Salam Zgharta,Fouad Fahad,30,,normal,RSSSF
+199899-0040,Nejmeh,Mohamed Halawi,25,,normal,RSSSF
+199899-0040,Nejmeh,Saheb Abbas,72,,normal,RSSSF
+199899-0040,Nejmeh,Mohamed Alaiwa,83,,normal,RSSSF
+199899-0040,Nejmeh,Moussa Hjeij,90,,normal,RSSSF
+199899-0041,Al-Akha'a Al-Ahli,Ahmed Mansour,21,,normal,RSSSF
+199899-0041,Al-Akha'a Al-Ahli,Mohamed Moussa,37,,normal,RSSSF
+199899-0041,Al-Akha'a Al-Ahli,Zaher al-Indari,59,,normal,RSSSF
+199899-0041,Al-Akha'a Al-Ahli,Zaher al-Indari,60,,normal,RSSSF
+199899-0041,Homenetmen de Beirute,Vatché Tarazian,41,,normal,RSSSF
+199899-0041,Homenetmen de Beirute,Didier Tanboura,61,,normal,RSSSF
+199899-0042,Al-Ahed,Ma'amoun Diop,29,,normal,RSSSF
+199899-0042,Al-Ahed,Ma'amoun Diop,79,,normal,RSSSF
+199899-0042,Shabab Al-Sahel,Hassan Nashabe,45,,normal,RSSSF
+199899-0043,Al-Ansar de Beirute,Peter Prospar,10,,normal,RSSSF
+199899-0043,Al-Ansar de Beirute,Jamal Taha,64,,normal,RSSSF
+199899-0043,Al-Ansar de Beirute,Ahmed Saqsouq,70,,normal,RSSSF
+199899-0043,Al-Ansar de Beirute,Mohamed Jawad,90,,normal,RSSSF
+199899-0044,Al-Tadamon de Tiro,Ridha Antar,27,,normal,RSSSF
+199899-0044,Al-Tadamon de Tiro,Haytham Zein,37,,normal,RSSSF
+199899-0044,Al-Tadamon de Tiro,Ali Hawila,66,,normal,RSSSF
+199899-0044,Safa,Hamza Hadi,80,,penalti,RSSSF
+199899-0045,Al-Bourj,Ghassan Showaikh,68,,normal,RSSSF
+199899-0045,Al-Akha'a Al-Ahli,Mohamed Moussa,8,,normal,RSSSF
+199899-0045,Al-Akha'a Al-Ahli,Rami Kfouri,15,,normal,RSSSF
+199899-0046,Safa,Walid Dahrouj,60,,normal,RSSSF
+199899-0046,Safa,Wali Othman,77,,normal,RSSSF
+199899-0046,Shabab Al-Sahel,Bilal Hashem,3,,contra,RSSSF
+199899-0047,Al-Tadamon de Tiro,Haytham Zein,11,,normal,RSSSF
+199899-0047,Al-Tadamon de Tiro,Haytham Zein,23,,normal,RSSSF
+199899-0047,Al-Tadamon de Tiro,Haytham Zein,44,,normal,RSSSF
+199899-0047,Al-Tadamon de Tiro,Haytham Zein,55,,normal,RSSSF
+199899-0047,Al-Tadamon de Tiro,Ibrahim Manasri,64,,normal,RSSSF
+199899-0047,Al-Tadamon de Tiro,Haydar Najm,81,,normal,RSSSF
+199899-0047,Al-Ahli de Saida,Hassan Sabbagh,30,,normal,RSSSF
+199899-0048,Nejmeh,Fadi Natour,88,,normal,RSSSF
+199899-0048,Al-Ahed,Mahmoud Tahhan,9,,normal,RSSSF
+199899-0049,Homenmen de Beirute,Vatché Bagdsarian,12,,normal,RSSSF
+199899-0049,Homenmen de Beirute,Samir Bakri,35,,normal,RSSSF
+199899-0049,Homenmen de Beirute,Abdullatif al-Hélou,49,,normal,RSSSF
+199899-0049,Homenetmen de Beirute,Ara Nikoyan,61,,penalti,RSSSF
+199899-0050,Al-Ansar de Beirute,Peter Prospar,12,,normal,RSSSF
+199899-0050,Al-Ansar de Beirute,Malek Hassoun,74,,normal,RSSSF
+199899-0050,Salam Zgharta,Haidar Jabbar,55,,normal,RSSSF
+199899-0051,Al-Ahed,Moussa Bedyan,33,,normal,RSSSF
+199899-0051,Safa,Nabih Al-Jurdi,14,,normal,RSSSF
+199899-0051,Safa,Andrew Lawrence,23,,normal,RSSSF
+199899-0051,Safa,Othman Saleh,80,,normal,RSSSF
+199899-0052,Shabab Al-Sahel,Toufiq Haidar,71,,normal,RSSSF
+199899-0053,Al-Ahli de Saida,Mohamed Nasser,36,,normal,RSSSF
+199899-0053,Al-Ahli de Saida,Mohamed Nasser,86,,normal,RSSSF
+199899-0053,Al-Ahli de Saida,Boubacar Bah,43,,normal,RSSSF
+199899-0054,Al-Tadamon de Tiro,Haidar Najm,26,,normal,RSSSF
+199899-0054,Al-Tadamon de Tiro,Haytham Zein,54,,normal,RSSSF
+199899-0054,Al-Tadamon de Tiro,Haytham Zein,90,,normal,RSSSF
+199899-0055,Nejmeh,Moussa Hjeij,79,,penalti,RSSSF
+199899-0055,Homenmen de Beirute,Sarkis Abajian,61,,normal,RSSSF
+199899-0055,Homenmen de Beirute,Sarkis Abajian,69,,normal,RSSSF
+199899-0056,Al-Ansar de Beirute,Peter Prospar,15,,normal,RSSSF
+199899-0056,Al-Ansar de Beirute,Peter Prospar,18,,normal,RSSSF
+199899-0056,Al-Ansar de Beirute,Peter Prospar,49,,normal,RSSSF
+199899-0056,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,45,,normal,RSSSF
+199899-0056,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,72,,normal,RSSSF
+199899-0057,Al-Ahed,Ahmad Itani,24,,normal,RSSSF
+199899-0058,Homenetmen de Beirute,Agop Freij,80,,normal,RSSSF
+199899-0060,Al-Tadamon de Tiro,Ibrahim Manasri,8,,normal,RSSSF
+199899-0060,Al-Tadamon de Tiro,Haytham Zein,70,,penalti,RSSSF
+199899-0060,Nejmeh,Arthur Adimola,33,,normal,RSSSF
+199899-0061,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,2,,normal,RSSSF
+199899-0061,Al-Akha'a Al-Ahli,Jamal Yahya,61,,normal,RSSSF
+199899-0061,Al-Ahli de Saida,Boubacar Bah,47,,normal,RSSSF
+199899-0061,Al-Ahli de Saida,Boubacar Bah,87,,normal,RSSSF
+199899-0061,Al-Ahli de Saida,Salim Jabalawi,80,,normal,RSSSF
+199899-0061,Al-Ahli de Saida,Salim Jabalawi,84,,penalti,RSSSF
+199899-0062,Al-Ansar de Beirute,Laith Hussein,44,,normal,RSSSF
+199899-0062,Al-Ansar de Beirute,Ahmad Saqsouq,68,,normal,RSSSF
+199899-0063,Safa,Nazih Tay,10,,contra,RSSSF
+199899-0063,Safa,Walid Dahrouj,32,,normal,RSSSF
+199899-0063,Safa,Walid Dahrouj,54,,normal,RSSSF
+199899-0063,Safa,Abdullah Homsi,77,,normal,RSSSF
+199899-0063,Safa,Abdullah Homsi,90,,normal,RSSSF
+199899-0063,Safa,Issam Qaddah,84,,normal,RSSSF
+199899-0064,Shabab Al-Sahel,Adnan Mohamed,37,,normal,RSSSF
+199899-0064,Shabab Al-Sahel,Mohamed Majid,61,,normal,RSSSF
+199899-0064,Shabab Al-Sahel,Mohamed Majid,73,,normal,RSSSF
+199899-0064,Shabab Al-Sahel,Hassan Nashabé,77,,normal,RSSSF
+199899-0064,Homenmen de Beirute,Vatché Bagdsarian,19,,normal,RSSSF
+199899-0065,Al-Ansar de Beirute,Peter Prospar,26,,normal,RSSSF
+199899-0067,Al-Tadamon de Tiro,Khaled Afara,90,3,penalti,RSSSF
+199899-0067,Salam Zgharta,Tony Bou Francis,55,,normal,RSSSF
+199899-0068,Nejmeh,Moussa Hjeij,55,,normal,RSSSF
+199899-0068,Nejmeh,Saheb Abbas,64,,normal,RSSSF
+199899-0068,Nejmeh,Sunday,84,,normal,RSSSF
+199899-0069,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,87,,normal,RSSSF
+199899-0069,Safa,Hamza Hadi,63,,penalti,RSSSF
+199899-0070,Homenmen de Beirute,Abdullatif al-Helou,18,,normal,RSSSF
+199899-0070,Homenmen de Beirute,Abdullatif al-Helou,40,,normal,RSSSF
+199899-0070,Homenmen de Beirute,Abdullatif al-Helou,41,,normal,RSSSF
+199899-0070,Al-Ahed,Ali Darwish,55,,normal,RSSSF
+199899-0070,Al-Ahed,Oday Attar,86,,normal,RSSSF
+199899-0071,Al-Ansar de Beirute,Peter Prospar,73,,normal,RSSSF
+199899-0071,Al-Ansar de Beirute,Mohamed Jawad,84,,normal,RSSSF
+199899-0073,Shabab Al-Sahel,Mahmoud Majid,64,,normal,RSSSF
+199899-0073,Shabab Al-Sahel,Hassan Nashabeh,90,,normal,RSSSF
+199899-0074,Al-Bourj,Abdulrahman Shawmar,13,,normal,RSSSF
+199899-0075,Al-Ahli de Saida,Boubacar Bah,43,,normal,RSSSF
+199899-0075,Al-Ahli de Saida,Boubacar Bah,87,,normal,RSSSF
+199899-0075,Al-Ahli de Saida,Dmondi,76,,normal,RSSSF
+199899-0075,Safa,Walid Dahrouj,48,,normal,RSSSF
+199899-0075,Safa,Walid Dahrouj,70,,normal,RSSSF
+199899-0076,Salam Zgharta,Fadi al-Omari,49,,normal,RSSSF
+199899-0076,Salam Zgharta,Mohannad Louis,75,,normal,RSSSF
+199899-0077,Nejmeh,Wael Nazha,60,,normal,RSSSF
+199899-0077,Homenetmen de Beirute,Tero Kehyeyan,47,,normal,RSSSF
+199899-0077,Homenetmen de Beirute,Wartan Ghazarian,50,,normal,RSSSF
+199899-0078,Al-Bourj,Hassan al-Sek,2,,normal,RSSSF
+199899-0080,Al-Tadamon de Tiro,Ibrahim Manasri,49,,normal,RSSSF
+199899-0080,Al-Tadamon de Tiro,Adnan Najjar,84,,contra,RSSSF
+199899-0081,Shabab Al-Sahel,Yasser Mansour,59,,normal,RSSSF
+199899-0081,Al-Akha'a Al-Ahli,Zaher al-Andari,88,,normal,RSSSF
+199899-0082,Al-Bourj,Ghassan Showaikh,13,,normal,RSSSF
+199899-0082,Al-Bourj,Ghassan Showaikh,16,,normal,RSSSF
+199899-0082,Al-Bourj,Abdulrahman Shoumari,74,,normal,RSSSF
+199899-0082,Al-Ahed,Mamoun Dioub,4,,normal,RSSSF
+199899-0082,Al-Ahed,Moussa Bedian,33,,normal,RSSSF
+199899-0082,Al-Ahed,Wissam al-Hakim,38,,normal,RSSSF
+199899-0083,Homenmen de Beirute,Abdullatif al-Helou,16,,normal,RSSSF
+199899-0083,Homenmen de Beirute,Samir Bakri,33,,normal,RSSSF
+199899-0084,Homenetmen de Beirute,Wartan Ghazarian,50,,normal,RSSSF
+199899-0084,Homenetmen de Beirute,Tero Kehyeyan,89,,normal,RSSSF
+199899-0084,Safa,Walid Dahrouj,75,,normal,RSSSF
+199899-0085,Salam Zgharta,Salah Dallal,67,,normal,RSSSF
+199899-0086,Nejmeh,Wael Nazha,21,,normal,RSSSF
+199899-0086,Al-Ansar de Beirute,Peter Prospar,90,,normal,RSSSF
+199899-0088,Shabab Al-Sahel,Mahmoud Majid,2,,normal,RSSSF
+199899-0088,Shabab Al-Sahel,Adnan Abou Sa'adiyyah,12,,normal,RSSSF
+199899-0088,Shabab Al-Sahel,Mohamed Khaireddine,52,,normal,RSSSF
+199899-0088,Shabab Al-Sahel,Toufiq Haidar,75,,normal,RSSSF
+199899-0088,Al-Ahed,Wissam Al-Hakim,25,,normal,RSSSF
+199899-0088,Al-Ahed,Ali Qobaissi,40,,normal,RSSSF
+199899-0090,Al-Ansar de Beirute,Peter Prospar,77,,normal,RSSSF
+199899-0090,Al-Ansar de Beirute,Jamal Taha,81,,normal,RSSSF
+199899-0090,Al-Ahli de Saida,Moussa Diop,22,,normal,RSSSF
+199899-0091,Homenetmen de Beirute,Wartan Ghazarian,6,,normal,RSSSF
+199899-0091,Homenetmen de Beirute,Tero Kehyeyan,90,,normal,RSSSF
+199899-0091,Al-Akha'a Al-Ahli,Ali Hassoun,42,,normal,RSSSF
+199899-0092,Safa,Othman Saleh,33,,normal,RSSSF
+199899-0092,Safa,Walid Dahrouj,75,,normal,RSSSF
+199899-0092,Safa,Abdullah Homsi,90,,normal,RSSSF
+199899-0092,Al-Tadamon de Tiro,Ali Hawila,78,,normal,RSSSF
+199899-0093,Shabab Al-Sahel,Mahmoud Majid,36,,normal,RSSSF
+199899-0093,Shabab Al-Sahel,Ali Ghanoum,45,,normal,RSSSF
+199899-0095,Al-Ansar de Beirute,Leith Hussein,32,,normal,RSSSF
+199899-0095,Al-Ansar de Beirute,Fadi Hallaq,39,,normal,RSSSF
+199899-0095,Al-Ansar de Beirute,Henri Ikobo,67,,normal,RSSSF
+199899-0095,Al-Tadamon de Tiro,Ibrahim Manasri,58,,normal,RSSSF
+199899-0096,Al-Bourj,Tony Amado,21,,penalti,RSSSF
+199899-0096,Al-Bourj,Mustapha Zoayter,79,,normal,RSSSF
+199899-0096,Al-Bourj,Ghassan Showaikh,90,,normal,RSSSF
+199899-0096,Homenmen de Beirute,Samir Bakri,23,,normal,RSSSF
+199899-0096,Homenmen de Beirute,Samir Bakri,51,,normal,RSSSF
+199899-0096,Homenmen de Beirute,Samir Bakri,56,,normal,RSSSF
+199899-0097,Al-Ahed,Mohamed Mortada,3,,normal,RSSSF
+199899-0097,Al-Ahed,Mohamed Mortada,74,,normal,RSSSF
+199899-0097,Al-Ahli de Saida,Salim Jabalawi,5,,normal,RSSSF
+199899-0097,Al-Ahli de Saida,Abdulfattah Shéhab,64,,normal,RSSSF
+199899-0098,Shabab Al-Sahel,Mahmoud Majid,37,,normal,RSSSF
+199899-0099,Salam Zgharta,Mohannad Lewis,39,,normal,RSSSF
+199899-0100,Al-Akha'a Al-Ahli,Zaher al-Andari,51,,normal,RSSSF
+199899-0100,Al-Akha'a Al-Ahli,Ahmed Mansour,64,,normal,RSSSF
+199899-0100,Al-Akha'a Al-Ahli,Ahmed Mansour,74,,normal,RSSSF
+199899-0100,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,75,,normal,RSSSF
+199899-0101,Al-Tadamon de Tiro,Ali Hawila,89,,normal,RSSSF
+199899-0102,Safa,Othman Saleh,85,,normal,RSSSF
+199899-0102,Al-Ansar de Beirute,Peter Prospar,75,,normal,RSSSF
+199899-0103,Shabab Al-Sahel,Mahmoud Majid,83,,normal,RSSSF
+199899-0104,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,72,,normal,RSSSF
+199899-0104,Al-Akha'a Al-Ahli,Kohdr Fayyadh,89,,normal,RSSSF
+199899-0104,Al-Tadamon de Tiro,Haytham Zein,28,,normal,RSSSF
+199899-0104,Al-Tadamon de Tiro,Haytham Zein,73,,normal,RSSSF
+199899-0104,Al-Tadamon de Tiro,Hassan Sabra,77,,normal,RSSSF
+199899-0104,Al-Tadamon de Tiro,Ali Hawila,80,,normal,RSSSF
+199899-0105,Homenetmen de Beirute,Didier Tanboura,73,,normal,RSSSF
+199899-0105,Al-Ahed,Ma'amoun Diop,87,,normal,RSSSF
+199899-0106,Al-Ahli de Saida,Moussa Diop,29,,normal,RSSSF
+199899-0106,Homenmen de Beirute,Vatché Bagdasarian,44,,normal,RSSSF
+199899-0107,Safa,Nabih al-Jurdi,49,,normal,RSSSF
+199899-0108,Al-Ansar de Beirute,Peter Prospar,8,,normal,RSSSF
+199899-0108,Al-Ansar de Beirute,Mohamed Jawad,24,,normal,RSSSF
+199899-0108,Al-Ansar de Beirute,Fadi Ayyad,45,,normal,RSSSF
+199899-0109,Shabab Al-Sahel,Hassan Nashabeh,29,,normal,RSSSF
+199899-0109,Safa,Abdullah al-Homsi,27,,normal,RSSSF
+199899-0109,Safa,Abdullah al-Homsi,44,,normal,RSSSF
+199899-0109,Safa,Abdullah al-Homsi,90,,normal,RSSSF
+199899-0110,Al-Tadamon de Tiro,Haytham Zein,28,,normal,RSSSF
+199899-0110,Al-Ahli de Saida,Salim Jabalawi,53,,normal,RSSSF
+199899-0110,Al-Ahli de Saida,Boubacar Bah,80,,normal,RSSSF
+199899-0113,Homenetmen de Beirute,Anto Bedoyan,52,,normal,RSSSF
+199899-0113,Homenetmen de Beirute,Sami Qleit,88,,contra,RSSSF
+199899-0113,Homenmen de Beirute,Samir Bakri,20,,normal,RSSSF
+199899-0116,Nejmeh,Moussa Hjeij,9,,normal,RSSSF
+199899-0116,Nejmeh,Saheb Abbas,77,,normal,RSSSF
+199899-0117,Al-Ahed,Moussa Bedian,23,,normal,RSSSF
+199899-0117,Al-Akha'a Al-Ahli,Ahmed Mansour,3,,normal,RSSSF
+199899-0117,Al-Akha'a Al-Ahli,Ahmed Mansour,13,,normal,RSSSF
+199899-0117,Al-Akha'a Al-Ahli,Ahmed Mansour,61,,normal,RSSSF
+199899-0117,Al-Akha'a Al-Ahli,Zaher al-Indari,66,,normal,RSSSF
+199899-0118,Homenmen de Beirute,Gaghik,13,,normal,RSSSF
+199899-0118,Homenmen de Beirute,Samir Bakri,24,,normal,RSSSF
+199899-0118,Al-Bourj,Mazen Jradi,9,,normal,RSSSF
+199899-0119,Salam Zgharta,Youssouf Barakat,25,,normal,RSSSF
+199899-0120,Al-Tadamon de Tiro,Ali Hawila,9,,normal,RSSSF
+199899-0120,Al-Ansar de Beirute,Mohamed Jawad,34,,normal,RSSSF
+199899-0120,Al-Ansar de Beirute,Mohamed Jawad,45,,normal,RSSSF
+199899-0121,Al-Ahed,Moussa Bedian,34,,normal,RSSSF
+199899-0121,Al-Ahed,Moussa Bedian,67,,normal,RSSSF
+199899-0121,Al-Ahed,Ma'amoun Diop,90,,normal,RSSSF
+199899-0122,Al-Akha'a Al-Ahli,Nasser Adel,41,,normal,RSSSF
+199899-0122,Al-Akha'a Al-Ahli,Zaher al-Indari,45,,normal,RSSSF
+199899-0123,Al-Bourj,Lamine Bob,22,,normal,RSSSF
+199899-0123,Al-Tadamon de Tiro,Ibrahim Manasri,34,,normal,RSSSF
+199899-0123,Al-Tadamon de Tiro,Nasrat al-Jamal,68,,normal,RSSSF
+199899-0123,Al-Tadamon de Tiro,Haytham Zein,73,,normal,RSSSF
+199899-0126,Al-Ansar de Beirute,Peter Prospar,61,,normal,RSSSF
+199899-0126,Al-Ansar de Beirute,Peter Prospar,63,,normal,RSSSF
+199899-0126,Al-Ansar de Beirute,Salim Hamzé,76,,normal,RSSSF
+199899-0126,Safa,Idriss Harouna,47,,normal,RSSSF
+199899-0127,Salam Zgharta,Fadi al-Omari,72,,normal,RSSSF
+199899-0127,Salam Zgharta,Fadi al-Omari,79,,penalti,RSSSF
+199899-0128,Al-Akha'a Al-Ahli,Zaher al-Indari,66,,normal,RSSSF
+199899-0129,Al-Ahed,Ma'amoun Diop,7,,normal,RSSSF
+199899-0129,Al-Ahed,Ma'amoun Diop,19,,penalti,RSSSF
+199899-0129,Al-Ahed,Ma'amoun Diop,30,,normal,RSSSF
+199899-0129,Al-Ahed,Moussa Bedian,46,,normal,RSSSF
+199899-0129,Al-Ahed,Gholam Ghader,71,,normal,RSSSF
+199899-0129,Homenetmen de Beirute,Tero Kehyeyan,44,,normal,RSSSF
+199899-0129,Homenetmen de Beirute,Wartan Ghazarian,77,,penalti,RSSSF
+199899-0129,Homenetmen de Beirute,Wartan Ghazarian,90,,normal,RSSSF
+199899-0130,Homenmen de Beirute,Samir Bakri,26,,normal,RSSSF
+199899-0130,Homenmen de Beirute,Samir Bakri,83,,normal,RSSSF
+199899-0130,Homenmen de Beirute,Rabih Abou Sha'aya,30,,normal,RSSSF
+199899-0130,Homenmen de Beirute,Rabih Abou Sha'aya,81,,normal,RSSSF
+199899-0130,Homenmen de Beirute,Ja'afar Mursil,84,,normal,RSSSF
+199899-0130,Homenmen de Beirute,Abdullatif al-Helou,85,,normal,RSSSF
+199899-0130,Al-Ahli de Saida,Mohamed Dabondi,18,,normal,RSSSF
+199899-0130,Al-Ahli de Saida,Boubacar Bah,36,,penalti,RSSSF
+199899-0130,Al-Ahli de Saida,Boubacar Bah,78,,normal,RSSSF
+199899-0131,Shabab Al-Sahel,Hassan Nashabé,36,,normal,RSSSF
+199899-0131,Nejmeh,Moussa Hjeij,59,,normal,RSSSF
+199899-0132,Al-Ansar de Beirute,Ahmed Jradi,37,,normal,RSSSF
+199899-0132,Al-Ansar de Beirute,Ahmed Jradi,64,,normal,RSSSF
+199900-0001,Al-Ahed,Gholam Ghader,31,,normal,RSSSF
+199900-0001,Nejmeh,Erol McPharlane,23,,normal,RSSSF
+199900-0001,Nejmeh,Erol McPharlane,64,,normal,RSSSF
+199900-0001,Nejmeh,Moussa Hojeij,62,,normal,RSSSF
+199900-0002,Homenmen de Beirute,Abdullatif Al-Helou,25,,penalti,RSSSF
+199900-0002,Al-Tadamon de Tiro,Ibrahim Manassri,79,,normal,RSSSF
+199900-0003,Al-Ansar de Beirute,Toninho Santos,53,,normal,RSSSF
+199900-0003,Homenetmen de Beirute,Didier Tanboura,28,,normal,RSSSF
+199900-0004,Shabab Al-Sahel,Mahmoud Majid,21,,normal,RSSSF
+199900-0004,Shabab Al-Sahel,Mohamed Qassas,46,,normal,RSSSF
+199900-0005,Al-Akha'a Al-Ahli,Zaher Al-Indari,15,,normal,RSSSF
+199900-0005,Al-Akha'a Al-Ahli,Zaher Al-Indari,86,,normal,RSSSF
+199900-0005,Al-Akha'a Al-Ahli,Mazhar Khalaf,69,,normal,RSSSF
+199900-0006,Salam Zgharta,Artach,10,,penalti,RSSSF
+199900-0006,Sagesse,Nestoroski,88,,normal,RSSSF
+199900-0007,Homenetmen de Beirute,Mhair Barbarian,71,,normal,RSSSF
+199900-0007,Safa,Marius Pietnick,76,,normal,RSSSF
+199900-0007,Safa,Jean Koukir,82,,normal,RSSSF
+199900-0009,Al-Tadamon de Tiro,Nabiou Torai,12,,normal,RSSSF
+199900-0009,Al-Tadamon de Tiro,Haytham Zein,26,,normal,RSSSF
+199900-0009,Al-Tadamon de Tiro,Haytham Zein,41,,normal,RSSSF
+199900-0009,Al-Tadamon de Tiro,Haytham Zein,90,,normal,RSSSF
+199900-0009,Al-Ahed,Youssouf Al-Jawhari,45,,normal,RSSSF
+199900-0010,Nejmeh,Erol McPharlane,67,,normal,RSSSF
+199900-0010,Nejmeh,Erol McPharlane,81,,normal,RSSSF
+199900-0011,Homenmen de Beirute,Abdullatif Al-Helou,47,,normal,RSSSF
+199900-0011,Homenmen de Beirute,Abdullatif Al-Helou,62,,normal,RSSSF
+199900-0011,Homenmen de Beirute,Garabet Krekorian,57,,normal,RSSSF
+199900-0011,Homenmen de Beirute,Gaghik Simonian,71,,normal,RSSSF
+199900-0011,Olympic Beirut,Abdulhamid Karaki,19,,normal,RSSSF
+199900-0011,Olympic Beirut,Ghassan Showaikh,40,,normal,RSSSF
+199900-0011,Olympic Beirut,Ghassan Showaikh,77,,normal,RSSSF
+199900-0011,Olympic Beirut,Ghassan Showaikh,79,,normal,RSSSF
+199900-0012,Al-Akha'a Al-Ahli,Mazhar Khalaf,30,,normal,RSSSF
+199900-0012,Al-Akha'a Al-Ahli,Mazhar Khalaf,85,,normal,RSSSF
+199900-0013,Salam Zgharta,Rabih Othman,1,,normal,RSSSF
+199900-0013,Salam Zgharta,Saheb Abbas,14,,normal,RSSSF
+199900-0013,Salam Zgharta,Saheb Abbas,35,,normal,RSSSF
+199900-0013,Homenetmen de Beirute,Anas Sari,19,,normal,RSSSF
+199900-0014,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,22,,normal,RSSSF
+199900-0015,Nejmeh,Erol McPharlane,54,,normal,RSSSF
+199900-0015,Nejmeh,Mahmoud Karnib,60,,normal,RSSSF
+199900-0015,Nejmeh,Mohamed Halawi,83,,normal,RSSSF
+199900-0016,Al-Ahed,Abdulqader Al-Rifayi,45,,penalti,RSSSF
+199900-0016,Al-Ansar de Beirute,Jamal Taha,37,,normal,RSSSF
+199900-0016,Al-Ansar de Beirute,Habib Ja'afar,62,,normal,RSSSF
+199900-0016,Al-Ansar de Beirute,Fadi Ghosn,65,,normal,RSSSF
+199900-0017,Al-Tadamon de Tiro,Haytham Zein,15,,normal,RSSSF
+199900-0017,Al-Tadamon de Tiro,Haytham Zein,90,,normal,RSSSF
+199900-0018,Sagesse,Vartan Ghazarian,38,,normal,RSSSF
+199900-0019,Nejmeh,Edimola Ekodaissi,37,,normal,RSSSF
+199900-0019,Nejmeh,Edimola Ekodaissi,87,,normal,RSSSF
+199900-0019,Salam Zgharta,Saheb Abbas,46,,normal,RSSSF
+199900-0019,Salam Zgharta,Saheb Abbas,66,,normal,RSSSF
+199900-0020,Al-Ahed,Abou Al-Aynain Al-Ashmawi,41,,normal,RSSSF
+199900-0020,Olympic Beirut,Ghassan Showaikh,25,,normal,RSSSF
+199900-0021,Al-Ansar de Beirute,Ahmed Saqsouq,41,,normal,RSSSF
+199900-0021,Safa,Walid Dahrouj,54,,normal,RSSSF
+199900-0022,Al-Tadamon de Tiro,Rida Antar,2,,normal,RSSSF
+199900-0022,Al-Tadamon de Tiro,Nabiouh Torai,47,,normal,RSSSF
+199900-0022,Sagesse,Salomon Salha,20,,penalti,RSSSF
+199900-0022,Sagesse,Vartan Ghazarian,72,,normal,RSSSF
+199900-0024,Shabab Al-Sahel,Yasser Mansour,76,,normal,RSSSF
+199900-0025,Homenmen de Beirute,Sami Qleit,50,,normal,RSSSF
+199900-0025,Homenmen de Beirute,Samir Bakri,58,,normal,RSSSF
+199900-0025,Homenmen de Beirute,Viken Abrahimian,69,,normal,RSSSF
+199900-0026,Shabab Al-Sahel,Mahmoud Tahhan,90,,normal,RSSSF
+199900-0026,Nejmeh,Moussa Hojeij,32,,normal,RSSSF
+199900-0027,Safa,Issam Moussa,5,,normal,RSSSF
+199900-0028,Sagesse,Vartan Ghazarian,3,,normal,RSSSF
+199900-0028,Sagesse,Khalil Watfa,65,,normal,RSSSF
+199900-0028,Sagesse,Salomon Salha,86,,normal,RSSSF
+199900-0028,Sagesse,Fouad Hijazi,90,,normal,RSSSF
+199900-0029,Salam Zgharta,Youssouf Barakat,90,,normal,RSSSF
+199900-0029,Al-Ansar de Beirute,Salim Hamzé,54,,penalti,RSSSF
+199900-0029,Al-Ansar de Beirute,Toninho Santos,77,,normal,RSSSF
+199900-0030,Al-Tadamon de Tiro,Haytham Zein,58,,normal,RSSSF
+199900-0031,Al-Ahed,Ali Kazem,75,,normal,RSSSF
+199900-0031,Al-Ahed,Ali Darwish,86,,normal,RSSSF
+199900-0031,Al-Ahed,Abou Al-Aynain Al-Ashmawi,90,,normal,RSSSF
+199900-0031,Sagesse,Karen Keusherian,77,,normal,RSSSF
+199900-0031,Sagesse,Karen Keusherian,88,,normal,RSSSF
+199900-0032,Nejmeh,Edimola Ekodaissi,88,,normal,RSSSF
+199900-0032,Homenmen de Beirute,Viken Abrahimian,4,,normal,RSSSF
+199900-0033,Safa,Walid Dahrouj,90,,normal,RSSSF
+199900-0034,Olympic Beirut,Sila Lansana,70,,normal,RSSSF
+199900-0034,Al-Akha'a Al-Ahli,Zaher Al-Indari,30,,normal,RSSSF
+199900-0034,Al-Akha'a Al-Ahli,Abdulwahhab Abou Al-Heil,43,,normal,RSSSF
+199900-0034,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,45,,normal,RSSSF
+199900-0034,Al-Akha'a Al-Ahli,Maher Hamze,69,,normal,RSSSF
+199900-0035,Al-Tadamon de Tiro,Mohannad Lewis,37,,normal,RSSSF
+199900-0035,Al-Tadamon de Tiro,Nasrat Al-Jamal,69,,normal,RSSSF
+199900-0035,Al-Tadamon de Tiro,Haytham Zein,79,,normal,RSSSF
+199900-0035,Homenetmen de Beirute,Tanios Merhej,47,,normal,RSSSF
+199900-0035,Homenetmen de Beirute,Didier Tanboura,55,,normal,RSSSF
+199900-0036,Al-Ansar de Beirute,Habib Ja'afar,25,,normal,RSSSF
+199900-0036,Al-Ansar de Beirute,Habib Ja'afar,58,,normal,RSSSF
+199900-0036,Al-Ansar de Beirute,Ahmed Saqsouq,45,,normal,RSSSF
+199900-0036,Al-Ansar de Beirute,Salim Hamzé,68,,penalti,RSSSF
+199900-0036,Al-Ansar de Beirute,Leith Hussein,72,,normal,RSSSF
+199900-0036,Shabab Al-Sahel,Mohamed Sbeih,46,,normal,RSSSF
+199900-0037,Homenetmen de Beirute,Didier Tanboura,56,,normal,RSSSF
+199900-0037,Homenetmen de Beirute,Didier Tanboura,68,,normal,RSSSF
+199900-0037,Olympic Beirut,Levon Khatshadorian,70,,contra,RSSSF
+199900-0038,Al-Akha'a Al-Ahli,Zaher Al-Indari,86,,normal,RSSSF
+199900-0038,Sagesse,Vartan Ghazarian,62,,normal,RSSSF
+199900-0039,Shabab Al-Sahel,Jihad Qassab,36,,normal,RSSSF
+199900-0039,Shabab Al-Sahel,Jihad Qassab,43,,normal,RSSSF
+199900-0039,Safa,Marius Pietnick,20,,normal,RSSSF
+199900-0039,Safa,Marius Pietnick,33,,normal,RSSSF
+199900-0040,Al-Ansar de Beirute,Toninho Santos,38,,normal,RSSSF
+199900-0040,Al-Ansar de Beirute,Toninho Santos,44,,normal,RSSSF
+199900-0040,Homenmen de Beirute,Samir Bakri,68,,normal,RSSSF
+199900-0041,Salam Zgharta,Tony Bou-Francis,15,,normal,RSSSF
+199900-0041,Salam Zgharta,Claude Kharma,37,,normal,RSSSF
+199900-0041,Salam Zgharta,Rabih Othman,48,,normal,RSSSF
+199900-0041,Salam Zgharta,Ilia Sivada,90,,normal,RSSSF
+199900-0041,Al-Ahed,Mohamed Mortada,22,,normal,RSSSF
+199900-0042,Nejmeh,Mohamed Halawi,45,,normal,RSSSF
+199900-0042,Nejmeh,Edimola Ekodaissi,48,,normal,RSSSF
+199900-0042,Al-Tadamon de Tiro,Ridha Antar,11,,normal,RSSSF
+199900-0043,Shabab Al-Sahel,Hassan Nashabe,36,,normal,RSSSF
+199900-0044,Homenetmen de Beirute,Anas Sari,25,,normal,RSSSF
+199900-0044,Homenetmen de Beirute,Didier Tanboura,35,,normal,RSSSF
+199900-0044,Homenetmen de Beirute,Didier Tanboura,85,,normal,RSSSF
+199900-0045,Al-Ahed,Ali Kazem,12,,normal,RSSSF
+199900-0045,Al-Ahed,Abdulqader Al-Rifayi,87,,normal,RSSSF
+199900-0045,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,36,,normal,RSSSF
+199900-0045,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,86,,normal,RSSSF
+199900-0045,Al-Akha'a Al-Ahli,Ahmed Mansour,77,,normal,RSSSF
+199900-0045,Al-Akha'a Al-Ahli,Tareq Saadoun,83,,normal,RSSSF
+199900-0045,Al-Akha'a Al-Ahli,Zaher Al-Indari,89,,normal,RSSSF
+199900-0046,Safa,Marius Pietnick,26,,penalti,RSSSF
+199900-0046,Homenmen de Beirute,Ibrahim Hammoud,24,,normal,RSSSF
+199900-0046,Homenmen de Beirute,Ibrahim Hammoud,30,,normal,RSSSF
+199900-0046,Homenmen de Beirute,Abdullatif Al-Helou,32,,normal,RSSSF
+199900-0046,Homenmen de Beirute,Samir Bakri,79,,normal,RSSSF
+199900-0047,Olympic Beirut,Ghassan Showaikh,81,,normal,RSSSF
+199900-0047,Nejmeh,Moussa Hojeij,56,,normal,RSSSF
+199900-0047,Nejmeh,Mohamed Halawi,84,,normal,RSSSF
+199900-0048,Al-Ansar de Beirute,Fadi Ghosn,47,,normal,RSSSF
+199900-0048,Al-Ansar de Beirute,Fadi Ghosn,81,,normal,RSSSF
+199900-0049,Nejmeh,Mohamed Halawi,45,,normal,RSSSF
+199900-0050,Salam Zgharta,Ilia Sivada,6,,normal,RSSSF
+199900-0050,Salam Zgharta,Rabih Othman,16,,normal,RSSSF
+199900-0050,Salam Zgharta,Saheb Abbas,70,,normal,RSSSF
+199900-0050,Salam Zgharta,Saheb Abbas,90,,penalti,RSSSF
+199900-0050,Salam Zgharta,Mohsen Nassif,73,,penalti,RSSSF
+199900-0050,Homenmen de Beirute,Samir Bakri,26,,normal,RSSSF
+199900-0050,Homenmen de Beirute,Tony Bou-Francis,63,,contra,RSSSF
+199900-0051,Shabab Al-Sahel,Hassan Nashabe,36,,normal,RSSSF
+199900-0052,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,4,,normal,RSSSF
+199900-0052,Al-Akha'a Al-Ahli,Sadeq Saadoun,51,,normal,RSSSF
+199900-0052,Al-Akha'a Al-Ahli,Abdulwahhab Abou Al-Heil,68,,normal,RSSSF
+199900-0052,Homenetmen de Beirute,Didier Tanboura,82,,normal,RSSSF
+199900-0054,Al-Ansar de Beirute,Peter Prospar,16,,normal,RSSSF
+199900-0054,Olympic Beirut,Ghassan Showaikh,48,,normal,RSSSF
+199900-0054,Olympic Beirut,Ghassan Showaikh,56,,normal,RSSSF
+199900-0057,Homenetmen de Beirute,Hisham Ali,20,,normal,RSSSF
+199900-0057,Homenetmen de Beirute,Didier Tanboura,85,,normal,RSSSF
+199900-0058,Shabab Al-Sahel,Mahmoud Majid,3,,normal,RSSSF
+199900-0058,Shabab Al-Sahel,Hassan Nashabe,14,,normal,RSSSF
+199900-0058,Homenmen de Beirute,Abdullatif Al-Helou,34,,normal,RSSSF
+199900-0059,Al-Tadamon de Tiro,Ibrahim Manassri,51,,normal,RSSSF
+199900-0059,Al-Tadamon de Tiro,Ibrahim Manassri,53,,normal,RSSSF
+199900-0060,Olympic Beirut,Ghassan Showaikh,22,,normal,RSSSF
+199900-0060,Safa,Marius Pietnick,18,,normal,RSSSF
+199900-0060,Safa,Walid Al-Miri,70,,normal,RSSSF
+199900-0060,Safa,Nabil Shaikho,78,,normal,RSSSF
+199900-0061,Shabab Al-Sahel,Mahmoud Majid,34,,normal,RSSSF
+199900-0061,Al-Tadamon de Tiro,Nasrat Al-Jamal,12,,normal,RSSSF
+199900-0062,Nejmeh,Hisham Ali,3,,normal,RSSSF
+199900-0062,Nejmeh,Moussa Hojeij,24,,normal,RSSSF
+199900-0062,Nejmeh,Moussa Hojeij,38,,normal,RSSSF
+199900-0062,Nejmeh,Jamal Al-Hajj,68,,normal,RSSSF
+199900-0062,Homenetmen de Beirute,Didier Tandoura,60,,normal,RSSSF
+199900-0063,Olympic Beirut,Ali Moussa,41,,normal,RSSSF
+199900-0064,Safa,Marius Pietnick,70,,penalti,RSSSF
+199900-0064,Sagesse,Vartan Ghazarian,45,,normal,RSSSF
+199900-0065,Al-Ahed,Youssouf Farhat,51,,normal,RSSSF
+199900-0065,Al-Ahed,Ahmed Itani,54,,normal,RSSSF
+199900-0065,Al-Ahed,Ahmed Itani,69,,normal,RSSSF
+199900-0066,Al-Ansar de Beirute,Mohamed Jawad,83,,normal,RSSSF
+199900-0066,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,32,,normal,RSSSF
+199900-0067,Al-Akha'a Al-Ahli,Mazhar Khalaf,54,,normal,RSSSF
+199900-0067,Safa,Walid Dahrouj,85,,normal,RSSSF
+199900-0068,Nejmeh,Mohamed Halawi,26,,normal,RSSSF
+199900-0068,Nejmeh,Moussa Hojeij,58,,normal,RSSSF
+199900-0068,Nejmeh,Tero Kehyeyan,62,,normal,RSSSF
+199900-0068,Nejmeh,Tero Kehyeyan,63,,normal,RSSSF
+199900-0068,Al-Ahed,Wissam Al-Hakim,40,,normal,RSSSF
+199900-0068,Al-Ahed,Abou Al-Aynain Al-Ashmawi,88,,normal,RSSSF
+199900-0069,Homenetmen de Beirute,Anas Sari,61,,normal,RSSSF
+199900-0069,Al-Ansar de Beirute,Toninho Santos,33,,normal,RSSSF
+199900-0069,Al-Ansar de Beirute,Toninho Santos,40,,normal,RSSSF
+199900-0069,Al-Ansar de Beirute,Leith Hussein,43,,normal,RSSSF
+199900-0069,Al-Ansar de Beirute,Leith Hussein,69,,normal,RSSSF
+199900-0070,Al-Tadamon de Tiro,Haytham Zein,26,,normal,RSSSF
+199900-0070,Homenmen de Beirute,Samir Bakri,46,,normal,RSSSF
+199900-0070,Homenmen de Beirute,Samir Bakri,80,,normal,RSSSF
+199900-0072,Sagesse,Vartan Ghazarian,12,,normal,RSSSF
+199900-0072,Salam Zgharta,Saheb Abbas,19,,normal,RSSSF
+199900-0073,Sagesse,Florian Nistoroschi,41,,normal,RSSSF
+199900-0073,Sagesse,Vartan Ghazarian,90,,normal,RSSSF
+199900-0074,Olympic Beirut,Ibrahima Camara,29,,normal,RSSSF
+199900-0074,Olympic Beirut,Hashem Kandoura,56,,normal,RSSSF
+199900-0074,Homenmen de Beirute,Gaghik Simonian,9,,normal,RSSSF
+199900-0074,Homenmen de Beirute,"Garabet ""Garo"" Krekorian",57,,normal,RSSSF
+199900-0075,Safa,Nabih Al-Jurdi,72,,normal,RSSSF
+199900-0075,Safa,Marius Pietnick,77,,normal,RSSSF
+199900-0077,Salam Zgharta,Artach,25,,normal,RSSSF
+199900-0077,Salam Zgharta,Saheb Abbas,73,,penalti,RSSSF
+199900-0077,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,45,,normal,RSSSF
+199900-0077,Al-Akha'a Al-Ahli,Sadeq Saadoun,69,,normal,RSSSF
+199900-0077,Al-Akha'a Al-Ahli,Zaher Al-Indari,76,,normal,RSSSF
+199900-0077,Al-Akha'a Al-Ahli,Zaher Al-Indari,83,,normal,RSSSF
+199900-0079,Nejmeh,Tero Kehyeyan,44,,normal,RSSSF
+199900-0079,Nejmeh,Moussa Hojeij,56,,normal,RSSSF
+199900-0079,Safa,Shadi Karnib,47,,normal,RSSSF
+199900-0080,Homenetmen de Beirute,Didier Tanboura,45,,normal,RSSSF
+199900-0081,Shabab Al-Sahel,Mahmoud Majid,66,,normal,RSSSF
+199900-0081,Shabab Al-Sahel,Mohamed Qassas,87,,normal,RSSSF
+199900-0082,Al-Tadamon de Tiro,Mohannad Lewis,50,,normal,RSSSF
+199900-0083,Al-Ansar de Beirute,Peter Prospar,17,,normal,RSSSF
+199900-0083,Al-Ansar de Beirute,Toninho Santos,81,,normal,RSSSF
+199900-0083,Al-Ansar de Beirute,Mohamed Jawad,90,,normal,RSSSF
+199900-0083,Al-Ahed,Abou Al-Ainain Al-Ashmawi,4,,normal,RSSSF
+199900-0084,Al-Ahed,Mahmoud Shahoud,51,,normal,RSSSF
+199900-0085,Salam Zgharta,Rabih Othman,83,,normal,RSSSF
+199900-0085,Nejmeh,Erol McPharlane,23,,normal,RSSSF
+199900-0086,Sagesse,Vartan Ghazarian,81,,normal,RSSSF
+199900-0086,Al-Tadamon de Tiro,Hawila,31,,normal,RSSSF
+199900-0087,Homenmen de Beirute,Abdullatif Al-Helou,90,,normal,RSSSF
+199900-0088,Shabab Al-Sahel,Hassan Nashabe,12,,normal,RSSSF
+199900-0088,Shabab Al-Sahel,Yasser Mansour,75,,normal,RSSSF
+199900-0088,Shabab Al-Sahel,Stepan Bagdsarian,90,,contra,RSSSF
+199900-0088,Homenetmen de Beirute,Didier Tanboura,33,,normal,RSSSF
+199900-0088,Homenetmen de Beirute,Krekor Alozian,49,,normal,RSSSF
+199900-0088,Homenetmen de Beirute,Mheir Barbarian,79,,normal,RSSSF
+199900-0090,Al-Ahed,Mahmoud Shahoud,3,,normal,RSSSF
+199900-0090,Al-Ahed,Ali Kazem,61,,normal,RSSSF
+199900-0090,Safa,Lawrence Ozoma,51,,normal,RSSSF
+199900-0091,Nejmeh,Moussa Hojeij,16,,normal,RSSSF
+199900-0093,Olympic Beirut,Hashem Kandoura,6,,normal,RSSSF
+199900-0093,Sagesse,Papken Malikijan,74,,normal,RSSSF
+199900-0094,Al-Akha'a Al-Ahli,Shakreddine Giwa,58,,normal,RSSSF
+199900-0095,Al-Ansar de Beirute,Salim Hamze,54,,normal,RSSSF
+199900-0095,Al-Ansar de Beirute,Toninho Santos,64,,normal,RSSSF
+199900-0095,Al-Ansar de Beirute,Toninho Santos,71,,normal,RSSSF
+199900-0095,Al-Ansar de Beirute,Toninho Santos,79,,normal,RSSSF
+199900-0095,Salam Zgharta,Rabih Othman,39,,normal,RSSSF
+199900-0097,Homenetmen de Beirute,Didier Tanboura,58,,normal,RSSSF
+199900-0097,Homenetmen de Beirute,Didier Tanboura,71,,normal,RSSSF
+199900-0097,Al-Tadamon de Tiro,Haytham Zein,51,,normal,RSSSF
+199900-0098,Al-Ansar de Beirute,Jamal Taha,24,,normal,RSSSF
+199900-0099,Al-Ahed,Ali Kazem,24,,normal,RSSSF
+199900-0099,Al-Ahed,Ali Kazem,54,,normal,RSSSF
+199900-0099,Al-Ahed,Ahmed Itani,86,,normal,RSSSF
+199900-0100,Nejmeh,Bilal Flayfel,81,,normal,RSSSF
+199900-0101,Al-Akha'a Al-Ahli,Mahmoud Nasser,19,,normal,RSSSF
+199900-0101,Al-Akha'a Al-Ahli,Abdulwahhab Abou Al-Heil,27,,normal,RSSSF
+199900-0101,Al-Akha'a Al-Ahli,Zaher Al-Indari,85,,normal,RSSSF
+199900-0101,Olympic Beirut,Ghassan Showaikh,21,,penalti,RSSSF
+199900-0101,Olympic Beirut,Ali Diab,81,,normal,RSSSF
+199900-0103,Salam Zgharta,Saheb Abbas,8,,normal,RSSSF
+199900-0103,Salam Zgharta,Saheb Abbas,25,,normal,RSSSF
+199900-0103,Salam Zgharta,Fadi Al-Omari,48,,normal,RSSSF
+199900-0105,Olympic Beirut,Hashem Kandoura,51,,normal,RSSSF
+199900-0105,Homenetmen de Beirute,Stepan,90,,normal,RSSSF
+199900-0106,Al-Tadamon de Tiro,Ali Hawila,14,,normal,RSSSF
+199900-0106,Al-Tadamon de Tiro,Ridha Antar,33,,normal,RSSSF
+199900-0106,Nejmeh,Erol McPharlane,77,,normal,RSSSF
+199900-0107,Sagesse,Vartan Ghazarian,19,,normal,RSSSF
+199900-0107,Sagesse,Florin Nistoroschi,30,,normal,RSSSF
+199900-0107,Sagesse,Salomon Salha,39,,normal,RSSSF
+199900-0107,Al-Akha'a Al-Ahli,Sadeq Saadoun,86,,normal,RSSSF
+199900-0108,Safa,Youssouf Mohamed,71,,normal,RSSSF
+199900-0108,Shabab Al-Sahel,Adnan Mohamed,64,,normal,RSSSF
+199900-0109,Homenmen de Beirute,Samir Bakri,89,,normal,RSSSF
+199900-0110,Al-Ansar de Beirute,Ahmed Saqsouq,64,,normal,RSSSF
+199900-0110,Al-Tadamon de Tiro,Al-Hawila,27,,normal,RSSSF
+199900-0111,Salam Zgharta,Saheb Abbas,31,,normal,RSSSF
+199900-0111,Salam Zgharta,Saheb Abbas,45,,penalti,RSSSF
+199900-0112,Sagesse,Salomon Salha,74,,normal,RSSSF
+199900-0113,Al-Ahed,Ali Kazem,53,,normal,RSSSF
+199900-0113,Al-Ahed,Mahmoud Shahoud,56,,normal,RSSSF
+199900-0115,Sagesse,Robert Dani-Barna,36,,normal,RSSSF
+199900-0115,Nejmeh,Tero Kehyeyan,34,,normal,RSSSF
+199900-0115,Nejmeh,Tero Kehyeyan,44,,normal,RSSSF
+199900-0116,Al-Akha'a Al-Ahli,Abdulwahhab Abou Al-Heil,31,,normal,RSSSF
+199900-0116,Homenetmen de Beirute,Hisham Ali,48,,normal,RSSSF
+199900-0118,Al-Ahed,Abdulqader Al-Rifayi,90,,normal,RSSSF
+199900-0119,Safa,Walid Dahrouj,68,,normal,RSSSF
+199900-0119,Safa,Walid Dahrouj,77,,normal,RSSSF
+199900-0120,Al-Ansar de Beirute,Malek Hassoun,38,,normal,RSSSF
+199900-0120,Al-Ansar de Beirute,Toninho Santos,55,,normal,RSSSF
+199900-0120,Al-Ansar de Beirute,Toninho Santos,61,,penalti,RSSSF
+199900-0121,Homenmen de Beirute,Fadi Alloush,75,,normal,RSSSF
+199900-0122,Nejmeh,Ali Hassoun,88,,normal,RSSSF
+199900-0123,Safa,Marius Pietnick,16,,normal,RSSSF
+199900-0123,Safa,Marius Pietnick,61,,normal,RSSSF
+199900-0123,Safa,Walid Dahrouj,71,,normal,RSSSF
+199900-0123,Safa,Shadi Al-Shami,75,,normal,RSSSF
+199900-0123,Olympic Beirut,Hashem Kandoura,70,,penalti,RSSSF
+199900-0124,Al-Ansar de Beirute,Peter Prospar,4,,normal,RSSSF
+199900-0124,Al-Ansar de Beirute,Peter Prospar,21,,normal,RSSSF
+199900-0124,Sagesse,Vartan Ghazarian,12,,normal,RSSSF
+199900-0125,Salam Zgharta,Ilia Sivada,8,,normal,RSSSF
+199900-0125,Salam Zgharta,Ilia Sivada,13,,normal,RSSSF
+199900-0125,Salam Zgharta,Rahih Othman,66,,normal,RSSSF
+199900-0125,Al-Tadamon de Tiro,Faysal Antar,6,,normal,RSSSF
+199900-0125,Al-Tadamon de Tiro,Ridha Antar,90,,normal,RSSSF
+199900-0126,Homenetmen de Beirute,Stepan Bagdsarian,35,,normal,RSSSF
+199900-0127,Al-Akha'a Al-Ahli,Zaher Al-Indari,6,,normal,RSSSF
+199900-0127,Al-Ansar de Beirute,Toninho Santos,16,,normal,RSSSF
+199900-0127,Al-Ansar de Beirute,Toninho Santos,83,,normal,RSSSF
+199900-0130,Olympic Beirut,Abdulhamid Karaki,45,,normal,RSSSF
+199900-0130,Salam Zgharta,Saheb Abbas,13,,normal,RSSSF
+199900-0130,Salam Zgharta,Saheb Abbas,64,,normal,RSSSF
+199900-0130,Salam Zgharta,Rabih Othman,26,,normal,RSSSF
+199900-0131,Sagesse,Florin Nistoroschi,69,,normal,RSSSF
+199900-0131,Sagesse,Florin Nistoroschi,89,,normal,RSSSF
+199900-0132,Al-Ahed,Abdulqader Al-Rifayi,11,,penalti,RSSSF
+199900-0132,Al-Ahed,Ali Kazem,45,,normal,RSSSF
+199900-0132,Homenmen de Beirute,Fadi Alloush,51,,normal,RSSSF
+199900-0132,Homenmen de Beirute,Abdullatif Al-Helou,88,,normal,RSSSF
+200001-0001,Homenmen de Beirute,Ammar Rihawi,7,,normal,RSSSF
+200001-0001,Homenmen de Beirute,Samir Bakri,68,,normal,RSSSF
+200001-0001,Sagesse,Salomao Salha,21,,normal,RSSSF
+200001-0001,Sagesse,Salomao Salha,55,,normal,RSSSF
+200001-0001,Sagesse,Tommy Giacomeli,76,,normal,RSSSF
+200001-0001,Sagesse,Tommy Giacomeli,84,,normal,RSSSF
+200001-0002,Al-Akha'a Al-Ahli,Zaher Al-Indari,21,,normal,RSSSF
+200001-0002,Al-Akha'a Al-Ahli,Zaher Al-Indari,41,,normal,RSSSF
+200001-0002,Al-Akha'a Al-Ahli,Bilal Zaghloul,81,,normal,RSSSF
+200001-0002,Al-Akha'a Al-Ahli,Ali Awada,83,,normal,RSSSF
+200001-0002,Racing Beirut,Armen Sanamian,61,,normal,RSSSF
+200001-0003,Nejmeh,Kendal Felox,24,,normal,RSSSF
+200001-0003,Al-Ansar de Beirute,Salim Hamze,68,,normal,RSSSF
+200001-0003,Al-Ansar de Beirute,Jamal Taha,71,,normal,RSSSF
+200001-0004,Homenetmen de Beirute,Mheir Barbarian,55,,normal,RSSSF
+200001-0004,Homenetmen de Beirute,Hagop Donabidian,78,,normal,RSSSF
+200001-0004,Homenetmen de Beirute,Vassili Mokan,90,2,normal,RSSSF
+200001-0005,Salam Zgharta,Mohsen Nassif,30,,normal,RSSSF
+200001-0005,Salam Zgharta,Artach Adamian,37,,penalti,RSSSF
+200001-0005,Salam Zgharta,Rabih Othman,65,,normal,RSSSF
+200001-0005,Salam Zgharta,Rabih Othman,80,,normal,RSSSF
+200001-0005,Salam Zgharta,Sha'abane Hamade,90,4,normal,RSSSF
+200001-0005,Shabab Al-Sahel,Mohannad Zaidan,8,,normal,RSSSF
+200001-0005,Shabab Al-Sahel,Mohamed Khaireddine,59,,normal,RSSSF
+200001-0005,Shabab Al-Sahel,Ghassan Showeikh,67,,normal,RSSSF
+200001-0006,Al-Tadamon de Tiro,Haydar Najm,37,,normal,RSSSF
+200001-0006,Al-Tadamon de Tiro,Didier Tamboura,42,,normal,RSSSF
+200001-0006,Al-Tadamon de Tiro,Haytham Zein,72,,normal,RSSSF
+200001-0006,Al-Tadamon de Tiro,Haytham Zein,90,2,normal,RSSSF
+200001-0006,Al-Tadamon de Tiro,Haytham Zein,90,3,normal,RSSSF
+200001-0007,Al-Ansar de Beirute,Kevork Guarbetian,90,,normal,RSSSF
+200001-0007,Shabab Al-Sahel,Ali Hassoun,66,,normal,RSSSF
+200001-0008,Salam Zgharta,Sha'abane Hamade,50,,normal,RSSSF
+200001-0008,Salam Zgharta,Mohsen Nassif,80,,normal,RSSSF
+200001-0008,Salam Zgharta,Rabih Othman,86,,normal,RSSSF
+200001-0009,Safa,Bassel Taleb,77,,normal,RSSSF
+200001-0009,Safa,Bala Onana,85,,normal,RSSSF
+200001-0010,Homenetmen de Beirute,Vassili Mokan,69,,normal,RSSSF
+200001-0010,Nejmeh,Ahmed Qobaissi,37,,normal,RSSSF
+200001-0010,Nejmeh,Khaled Hamieh,90,2,normal,RSSSF
+200001-0011,Sagesse,Vartan Ghazarian,36,,normal,RSSSF
+200001-0011,Sagesse,Tommy Giacomeli,64,,normal,RSSSF
+200001-0011,Al-Ahli de Saida,Mohamed Nasser,90,2,normal,RSSSF
+200001-0012,Al-Akha'a Al-Ahli,Zaher Al-Indari,11,,normal,RSSSF
+200001-0012,Al-Akha'a Al-Ahli,Oko Bonia,16,,normal,RSSSF
+200001-0012,Al-Akha'a Al-Ahli,Gilberto Dos Santos,25,,normal,RSSSF
+200001-0012,Homenmen de Beirute,Ali Sheikh-Dib,66,,normal,RSSSF
+200001-0012,Homenmen de Beirute,Ammar Rihawi,87,,penalti,RSSSF
+200001-0013,Nejmeh,Hussein Suwaidan,74,,contra,RSSSF
+200001-0013,Nejmeh,Kendal Felox,80,,normal,RSSSF
+200001-0013,Shabab Al-Sahel,Ghassan Showaikh,37,,normal,RSSSF
+200001-0014,Racing Beirut,Sampakor Sissi,32,,normal,RSSSF
+200001-0015,Safa,Youssouf Mohamed,35,,normal,RSSSF
+200001-0015,Safa,Emerson,82,,contra,RSSSF
+200001-0015,Sagesse,Tommy Giacomeli,53,,normal,RSSSF
+200001-0015,Sagesse,Vartan Ghazarian,64,,normal,RSSSF
+200001-0015,Sagesse,Hassan Ayyoub,86,,normal,RSSSF
+200001-0016,Al-Ahli de Saida,Konati Madio,31,,normal,RSSSF
+200001-0016,Al-Akha'a Al-Ahli,Gilberto Dos Santos,56,,normal,RSSSF
+200001-0016,Al-Akha'a Al-Ahli,Gilberto Dos Santos,85,,normal,RSSSF
+200001-0017,Al-Tadamon de Tiro,Haytham Zein,30,,normal,RSSSF
+200001-0017,Al-Tadamon de Tiro,Faysal Antar,78,,normal,RSSSF
+200001-0019,Sagesse,Tommy Giacomeli,11,,normal,RSSSF
+200001-0019,Sagesse,Tommy Giacomeli,47,,normal,RSSSF
+200001-0019,Sagesse,Tommy Giacomeli,69,,normal,RSSSF
+200001-0019,Homenetmen de Beirute,Vassili Mokan,21,,normal,RSSSF
+200001-0019,Homenetmen de Beirute,Hagop Donabidian,43,,normal,RSSSF
+200001-0020,Al-Akha'a Al-Ahli,Gilberto Dos Santos,36,,normal,RSSSF
+200001-0020,Al-Akha'a Al-Ahli,Gilberto Dos Santos,45,,penalti,RSSSF
+200001-0020,Al-Akha'a Al-Ahli,Gilberto Dos Santos,86,,normal,RSSSF
+200001-0020,Al-Akha'a Al-Ahli,Fadi Zein,90,3,normal,RSSSF
+200001-0021,Homenmen de Beirute,Sarkis Abajian,31,,normal,RSSSF
+200001-0021,Homenmen de Beirute,Ibrahim Al-Atrash,53,,normal,RSSSF
+200001-0021,Homenmen de Beirute,Ammar Rihawi,89,,normal,RSSSF
+200001-0021,Al-Ansar de Beirute,Marcelo Sander,28,,normal,RSSSF
+200001-0021,Al-Ansar de Beirute,Fadi Ghoson,33,,normal,RSSSF
+200001-0021,Al-Ansar de Beirute,Fadi Ghoson,45,,normal,RSSSF
+200001-0022,Shabab Al-Sahel,Ghassan Showaikh,52,,normal,RSSSF
+200001-0022,Shabab Al-Sahel,Ghassan Showaikh,72,,normal,RSSSF
+200001-0022,Shabab Al-Sahel,Louis Fernandez,61,,normal,RSSSF
+200001-0022,Racing Beirut,Abbas Harb,21,,normal,RSSSF
+200001-0022,Racing Beirut,Sampakor Sissi,57,,normal,RSSSF
+200001-0022,Racing Beirut,Rabih Najjar,66,,normal,RSSSF
+200001-0023,Salam Zgharta,Haydar Jabbar,8,,normal,RSSSF
+200001-0023,Salam Zgharta,Sha'abane Hamade,9,,normal,RSSSF
+200001-0023,Salam Zgharta,Rabih Othman,45,,normal,RSSSF
+200001-0023,Salam Zgharta,Rabih Othman,56,,normal,RSSSF
+200001-0023,Al-Ahli de Saida,Mohamed Nasser,87,,normal,RSSSF
+200001-0025,Al-Akha'a Al-Ahli,Gilberto Dos Santos,49,,normal,RSSSF
+200001-0025,Al-Akha'a Al-Ahli,Abdulwahhab Abou Al-Heil,60,,normal,RSSSF
+200001-0026,Nejmeh,Erol McPharlane,13,,normal,RSSSF
+200001-0026,Nejmeh,Erol McPharlane,37,,normal,RSSSF
+200001-0026,Nejmeh,Tero Kehyeyan,24,,normal,RSSSF
+200001-0026,Nejmeh,Rani Assa'ad,39,,normal,RSSSF
+200001-0026,Nejmeh,Kendal Felox,90,2,normal,RSSSF
+200001-0027,Sagesse,Salomao Salha,10,,penalti,RSSSF
+200001-0027,Sagesse,Salomao Salha,35,,penalti,RSSSF
+200001-0027,Sagesse,Vartan Ghazarian,50,,normal,RSSSF
+200001-0027,Al-Tadamon de Tiro,Haytham Zein,34,,penalti,RSSSF
+200001-0027,Al-Tadamon de Tiro,Kamokai Kallon,90,3,normal,RSSSF
+200001-0028,Homenmen de Beirute,Samir Bakri,24,,normal,RSSSF
+200001-0028,Homenmen de Beirute,Ali Sheikh-Dib,68,,normal,RSSSF
+200001-0028,Shabab Al-Sahel,Toufiq Haydar,36,,normal,RSSSF
+200001-0028,Shabab Al-Sahel,Mohannad Lewis,90,1,normal,RSSSF
+200001-0028,Shabab Al-Sahel,Ghassan Showaikh,90,2,normal,RSSSF
+200001-0029,Al-Ahli de Saida,Qassem Ghaddar,74,,normal,RSSSF
+200001-0029,Al-Ansar de Beirute,Fadi Ghoson,40,,normal,RSSSF
+200001-0029,Al-Ansar de Beirute,Fadi Ghoson,87,,normal,RSSSF
+200001-0029,Al-Ansar de Beirute,Marcelo Sander,50,,normal,RSSSF
+200001-0030,Safa,Walid Al-Miri,15,,normal,RSSSF
+200001-0030,Salam Zgharta,Andre Kharma,69,,normal,RSSSF
+200001-0031,Nejmeh,Tero Kehyeyan,23,,normal,RSSSF
+200001-0032,Racing Beirut,Sampakor Sissi,58,,normal,RSSSF
+200001-0032,Racing Beirut,Abbas Harb,88,,normal,RSSSF
+200001-0032,Homenmen de Beirute,Ali Sheikh-Dib,49,,normal,RSSSF
+200001-0032,Homenmen de Beirute,Samir Bakri,55,,normal,RSSSF
+200001-0032,Homenmen de Beirute,Samir Bakri,90,,normal,RSSSF
+200001-0033,Al-Tadamon de Tiro,Haytham Zein,20,,normal,RSSSF
+200001-0033,Al-Tadamon de Tiro,Haytham Zein,77,,penalti,RSSSF
+200001-0033,Al-Tadamon de Tiro,Faysal Antar,88,,normal,RSSSF
+200001-0033,Al-Akha'a Al-Ahli,Gilberto Dos Santos,89,,penalti,RSSSF
+200001-0033,Al-Akha'a Al-Ahli,Oko Ponia Timindo,90,4,normal,RSSSF
+200001-0034,Al-Ansar de Beirute,Peter Prospar,78,,penalti,RSSSF
+200001-0035,Salam Zgharta,Rabih Othman,3,,normal,RSSSF
+200001-0035,Salam Zgharta,Rabih Othman,80,,normal,RSSSF
+200001-0035,Salam Zgharta,Youssouf Barakat,31,,normal,RSSSF
+200001-0035,Salam Zgharta,Youssouf Barakat,51,,normal,RSSSF
+200001-0035,Salam Zgharta,Ezzat Agha,84,,normal,RSSSF
+200001-0035,Homenetmen de Beirute,Ezzat Agha,4,,contra,RSSSF
+200001-0035,Homenetmen de Beirute,Vatche,40,,normal,RSSSF
+200001-0035,Homenetmen de Beirute,Hagop Donabidian,48,,normal,RSSSF
+200001-0036,Shabab Al-Sahel,Yasser Mansour,22,,normal,RSSSF
+200001-0036,Shabab Al-Sahel,Ghassan Showaikh,45,,penalti,RSSSF
+200001-0036,Al-Ahli de Saida,Hassan Ashour,76,,normal,RSSSF
+200001-0036,Al-Ahli de Saida,Boubacar Bah,90,5,normal,RSSSF
+200001-0037,Al-Akha'a Al-Ahli,Gilberto Dos Santos,84,,penalti,RSSSF
+200001-0039,Nejmeh,Tero Kehyeyan,8,,normal,RSSSF
+200001-0039,Nejmeh,Erol McPharlane,41,,normal,RSSSF
+200001-0040,Al-Tadamon de Tiro,Faysal Antar,44,,normal,RSSSF
+200001-0040,Al-Tadamon de Tiro,Haydar Najm,84,,normal,RSSSF
+200001-0042,Homenetmen de Beirute,Hagop Donabidian,29,,normal,RSSSF
+200001-0042,Homenetmen de Beirute,Vassili Mokan,39,,normal,RSSSF
+200001-0042,Al-Ansar de Beirute,Marcelo Sander,46,,normal,RSSSF
+200001-0042,Al-Ansar de Beirute,Fadi Ghoson,83,,normal,RSSSF
+200001-0043,Al-Akha'a Al-Ahli,Gilberto Dos Santos,90,5,normal,RSSSF
+200001-0043,Nejmeh,Tero Kehyeyan,38,,normal,RSSSF
+200001-0043,Nejmeh,Erol McPharlane,70,,normal,RSSSF
+200001-0044,Homenmen de Beirute,Ammar Rihawi,4,,normal,RSSSF
+200001-0044,Al-Ahli de Saida,Abbas Shoghari,52,,penalti,RSSSF
+200001-0045,Salam Zgharta,Artach Adamian,70,,normal,RSSSF
+200001-0046,Safa,Shadi Al-Shami,8,,normal,RSSSF
+200001-0047,Al-Ansar de Beirute,Mohamed Shahrour,86,,normal,RSSSF
+200001-0047,Al-Tadamon de Tiro,Ridha Antar,19,,normal,RSSSF
+200001-0047,Al-Tadamon de Tiro,Ridha Antar,65,,normal,RSSSF
+200001-0047,Al-Tadamon de Tiro,Haytham Zein,33,,normal,RSSSF
+200001-0047,Al-Tadamon de Tiro,Ibrahim Manassri,40,,normal,RSSSF
+200001-0048,Shabab Al-Sahel,Mohannad Lewis,8,,normal,RSSSF
+200001-0049,Al-Akha'a Al-Ahli,Zaher Al-Indari,27,,normal,RSSSF
+200001-0049,Al-Akha'a Al-Ahli,Oko Ponia Timindo,33,,normal,RSSSF
+200001-0049,Al-Akha'a Al-Ahli,Gilberto Dos Santos,78,,normal,RSSSF
+200001-0050,Sagesse,Tommy Giacomeli,9,,normal,RSSSF
+200001-0050,Al-Ansar de Beirute,Peter Prospar,90,4,penalti,RSSSF
+200001-0051,Nejmeh,Moussa Hojeij,60,,normal,RSSSF
+200001-0051,Nejmeh,Mohamed Halawi,83,,normal,RSSSF
+200001-0051,Nejmeh,Erol McPharlane,87,,normal,RSSSF
+200001-0052,Al-Tadamon de Tiro,Didier Tamboura,28,,normal,RSSSF
+200001-0052,Al-Tadamon de Tiro,Mahmoud Majid,90,2,normal,RSSSF
+200001-0053,Homenetmen de Beirute,Vassili Mokan,21,,normal,RSSSF
+200001-0053,Homenetmen de Beirute,Sarkis Donabidian,62,,normal,RSSSF
+200001-0053,Racing Beirut,Sampakor Sissi,77,,penalti,RSSSF
+200001-0054,Safa,Bala Onana,70,,normal,RSSSF
+200001-0054,Safa,Abdullah Al-Homsi,87,,normal,RSSSF
+200001-0055,Shabab Al-Sahel,Hussein Ballout,83,,normal,RSSSF
+200001-0055,Sagesse,Tommy Giacomeli,19,,normal,RSSSF
+200001-0056,Racing Beirut,Armen Sanamian,6,,normal,RSSSF
+200001-0056,Al-Tadamon de Tiro,Ibrahim Manassri,41,,normal,RSSSF
+200001-0057,Nejmeh,Moussa Hojeij,37,,normal,RSSSF
+200001-0057,Nejmeh,Erol McPharlane,68,,normal,RSSSF
+200001-0057,Nejmeh,Erol McPharlane,90,,penalti,RSSSF
+200001-0057,Nejmeh,Kendal Felox,89,,normal,RSSSF
+200001-0057,Salam Zgharta,Fouad Fahad,71,,normal,RSSSF
+200001-0058,Al-Akha'a Al-Ahli,Zaher Al-Indari,44,,normal,RSSSF
+200001-0058,Al-Akha'a Al-Ahli,Jadir Morgenstern,62,,contra,RSSSF
+200001-0059,Homenetmen de Beirute,Hagop Donabidian,50,,normal,RSSSF
+200001-0059,Homenmen de Beirute,Garo Krekorian,18,,normal,RSSSF
+200001-0060,Safa,Marius Betik,21,,normal,RSSSF
+200001-0060,Safa,Marius Betik,60,,normal,RSSSF
+200001-0060,Safa,Marius Betik,73,,normal,RSSSF
+200001-0061,Al-Akha'a Al-Ahli,Ahmed Mansour,13,,normal,RSSSF
+200001-0061,Al-Akha'a Al-Ahli,Gilberto Dos Santos,34,,normal,RSSSF
+200001-0061,Al-Akha'a Al-Ahli,Gilberto Dos Santos,81,,normal,RSSSF
+200001-0062,Racing Beirut,Raymond Odaymi,11,,normal,RSSSF
+200001-0062,Sagesse,Vartan Ghazarian,7,,normal,RSSSF
+200001-0062,Sagesse,Tommy Giacomeli,29,,normal,RSSSF
+200001-0062,Sagesse,Tommy Giacomeli,42,,normal,RSSSF
+200001-0062,Sagesse,Tommy Giacomeli,46,,normal,RSSSF
+200001-0062,Sagesse,Tommy Giacomeli,52,,normal,RSSSF
+200001-0062,Sagesse,Tommy Giacomeli,57,,normal,RSSSF
+200001-0063,Safa,Walid Al-Miri,24,,normal,RSSSF
+200001-0063,Safa,Khodor Salame,45,,normal,RSSSF
+200001-0063,Safa,Hisham Shleikh,64,,penalti,RSSSF
+200001-0063,Nejmeh,Erol McPharlane,60,,normal,RSSSF
+200001-0063,Nejmeh,Erol McPharlane,90,2,normal,RSSSF
+200001-0063,Nejmeh,Jamal Al-Hajj,78,,normal,RSSSF
+200001-0064,Homenetmen de Beirute,Mohamed Hassoun,83,,normal,RSSSF
+200001-0064,Al-Ahli de Saida,Madio,43,,normal,RSSSF
+200001-0064,Al-Ahli de Saida,Mohamed Daboundi,85,,normal,RSSSF
+200001-0065,Salam Zgharta,Sha'abane Hamade,87,,normal,RSSSF
+200001-0065,Salam Zgharta,Sha'abane Hamade,89,,normal,RSSSF
+200001-0065,Al-Ansar de Beirute,Marcelo Sander,7,,normal,RSSSF
+200001-0065,Al-Ansar de Beirute,Fadi Ghosson,74,,penalti,RSSSF
+200001-0065,Al-Ansar de Beirute,Newton De Oliveira,85,,normal,RSSSF
+200001-0066,Al-Tadamon de Tiro,Haytham Zein,15,,normal,RSSSF
+200001-0066,Al-Tadamon de Tiro,Haytham Zein,37,,normal,RSSSF
+200001-0066,Al-Tadamon de Tiro,Imad Al-Miri,38,,normal,RSSSF
+200001-0066,Al-Tadamon de Tiro,Ibrahim Manassri,49,,normal,RSSSF
+200001-0066,Al-Tadamon de Tiro,Bilal Hajo,88,,normal,RSSSF
+200001-0066,Homenmen de Beirute,Anas Sari,41,,normal,RSSSF
+200001-0066,Homenmen de Beirute,Ammar Rihawi,45,,penalti,RSSSF
+200001-0066,Homenmen de Beirute,Samir Bakri,68,,normal,RSSSF
+200001-0067,Sagesse,Vartan Ghazarian,55,,normal,RSSSF
+200001-0067,Sagesse,Tommy Giacomeli,68,,normal,RSSSF
+200001-0067,Sagesse,Salomao Salha,73,,normal,RSSSF
+200001-0067,Homenmen de Beirute,Ammar Rihawi,7,,penalti,RSSSF
+200001-0067,Homenmen de Beirute,Ammar Rihawi,81,,normal,RSSSF
+200001-0068,Racing Beirut,Armen Sanamian,75,,penalti,RSSSF
+200001-0068,Racing Beirut,Sampakor Sissi,87,,normal,RSSSF
+200001-0068,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,39,,normal,RSSSF
+200001-0068,Al-Akha'a Al-Ahli,Bilal Zaghloul,71,,penalti,RSSSF
+200001-0069,Al-Ansar de Beirute,Fadi Ghoson,40,,normal,RSSSF
+200001-0069,Al-Ansar de Beirute,Malek Hassoun,58,,normal,RSSSF
+200001-0069,Nejmeh,Moussa Hojeij,23,,normal,RSSSF
+200001-0069,Nejmeh,Erol McPharlane,45,,normal,RSSSF
+200001-0070,Homenetmen de Beirute,Sarkis Donabidian,38,,normal,RSSSF
+200001-0070,Safa,Marius Betik,15,,normal,RSSSF
+200001-0070,Safa,Marius Betik,47,,normal,RSSSF
+200001-0070,Safa,Ahmed Na'amani,17,,normal,RSSSF
+200001-0071,Salam Zgharta,Sha'bane Hamade,60,,normal,RSSSF
+200001-0072,Al-Tadamon de Tiro,Ali Mtayrek,63,,normal,RSSSF
+200001-0072,Al-Tadamon de Tiro,Ridha Antar,84,,normal,RSSSF
+200001-0072,Al-Tadamon de Tiro,Didier Tamboura,87,,normal,RSSSF
+200001-0073,Nejmeh,Erol McPharlane,58,,normal,RSSSF
+200001-0073,Nejmeh,Kendal Felox,90,,normal,RSSSF
+200001-0075,Al-Ansar de Beirute,Jadir Morgenstern,21,,normal,RSSSF
+200001-0075,Al-Ansar de Beirute,Newton De Oliveira,25,,normal,RSSSF
+200001-0075,Al-Ansar de Beirute,Marcelo Sander,64,,normal,RSSSF
+200001-0076,Al-Tadamon de Tiro,Didier Tamboura,73,,normal,RSSSF
+200001-0077,Sagesse,Salomao Salha,13,,normal,RSSSF
+200001-0078,Homenmen de Beirute,Ali Sheikh-Dib,69,,normal,RSSSF
+200001-0078,Al-Akha'a Al-Ahli,Fadi Al-Omari,46,,normal,RSSSF
+200001-0078,Al-Akha'a Al-Ahli,Zaher Al-Indari,63,,normal,RSSSF
+200001-0078,Al-Akha'a Al-Ahli,Gilberto Dos Santos,66,,penalti,RSSSF
+200001-0079,Shabab Al-Sahel,Ghassan Showaikh,89,,penalti,RSSSF
+200001-0079,Nejmeh,Erol McPharlane,6,,normal,RSSSF
+200001-0079,Nejmeh,Erol McPharlane,24,,normal,RSSSF
+200001-0079,Nejmeh,Erol McPharlane,54,,normal,RSSSF
+200001-0079,Nejmeh,Tero Kehyeyan,71,,normal,RSSSF
+200001-0079,Nejmeh,Mohamed Abou-Aleywah,90,2,normal,RSSSF
+200001-0080,Salam Zgharta,Artach Adamian,67,,normal,RSSSF
+200001-0081,Al-Tadamon de Tiro,Haydar Najm,14,,normal,RSSSF
+200001-0081,Al-Tadamon de Tiro,Didier Tamboura,22,,normal,RSSSF
+200001-0081,Al-Tadamon de Tiro,Faysal Antar,40,,normal,RSSSF
+200001-0081,Al-Tadamon de Tiro,Haytham Zein,42,,normal,RSSSF
+200001-0081,Al-Tadamon de Tiro,Haytham Zein,45,,normal,RSSSF
+200001-0081,Al-Tadamon de Tiro,Haytham Zein,54,,normal,RSSSF
+200001-0081,Al-Tadamon de Tiro,Ridha Antar,52,,normal,RSSSF
+200001-0081,Al-Tadamon de Tiro,Ridha Antar,56,,normal,RSSSF
+200001-0082,Sagesse,Salomao Salha,10,,normal,RSSSF
+200001-0082,Sagesse,Salomao Salha,12,,normal,RSSSF
+200001-0082,Sagesse,Tommy Giacomeli,90,2,penalti,RSSSF
+200001-0083,Al-Ansar de Beirute,Fadi Ghoson,21,,normal,RSSSF
+200001-0084,Al-Akha'a Al-Ahli,Riyadh Mezher,64,,normal,RSSSF
+200001-0085,Racing Beirut,Wissam Abdullah,39,,normal,RSSSF
+200001-0085,Shabab Al-Sahel,Hussein Suwaydan,23,,normal,RSSSF
+200001-0085,Shabab Al-Sahel,Hussein Ollaiq,47,,normal,RSSSF
+200001-0086,Homenetmen de Beirute,Vassili Mokan,52,,normal,RSSSF
+200001-0086,Homenetmen de Beirute,Hagop Donabidian,85,,normal,RSSSF
+200001-0086,Sagesse,Mohamed Qassas,14,,normal,RSSSF
+200001-0086,Sagesse,Salomao Salha,75,,penalti,RSSSF
+200001-0087,Al-Tadamon de Tiro,Haytham Zein,17,,normal,RSSSF
+200001-0087,Al-Tadamon de Tiro,Haydar Najm,5,,normal,RSSSF
+200001-0087,Al-Tadamon de Tiro,Didier Tamboura,73,,normal,RSSSF
+200001-0088,Safa,Hisham Shleikh,63,,penalti,RSSSF
+200001-0088,Al-Akha'a Al-Ahli,Gilberto Dos Santos,86,,penalti,RSSSF
+200001-0090,Salam Zgharta,Dikran Yassian,28,,normal,RSSSF
+200001-0090,Salam Zgharta,Mohamed Daboundi,61,,contra,RSSSF
+200001-0091,Racing Beirut,Mounir Hussein,40,,normal,RSSSF
+200001-0091,Nejmeh,Saeed Abboushi,76,,normal,RSSSF
+200001-0092,Al-Akha'a Al-Ahli,Oko Ponia Timindo,5,,normal,RSSSF
+200001-0092,Al-Akha'a Al-Ahli,Fadi Al-Omari,85,,normal,RSSSF
+200001-0092,Al-Akha'a Al-Ahli,Shakreddine Giwa,90,,penalti,RSSSF
+200001-0093,Shabab Al-Sahel,Ghassan Showaikh,78,,penalti,RSSSF
+200001-0093,Homenmen de Beirute,Anas Sari,5,,normal,RSSSF
+200001-0094,Al-Tadamon de Tiro,Ridha Antar,22,,normal,RSSSF
+200001-0094,Sagesse,Vartan Ghazarian,4,,normal,RSSSF
+200001-0095,Al-Ansar de Beirute,Mohamed Jawad,12,,normal,RSSSF
+200001-0095,Al-Ansar de Beirute,Mohamed Jawad,55,,normal,RSSSF
+200001-0095,Al-Ansar de Beirute,Mohamed Jawad,75,,normal,RSSSF
+200001-0095,Al-Ansar de Beirute,Malek Hassoun,64,,normal,RSSSF
+200001-0095,Al-Ansar de Beirute,Fadi Ghoson,70,,normal,RSSSF
+200001-0095,Al-Ansar de Beirute,Fadi Ghoson,74,,normal,RSSSF
+200001-0095,Al-Ahli de Saida,Boubacar Bah,43,,normal,RSSSF
+200001-0096,Salam Zgharta,Rabih Othman,8,,penalti,RSSSF
+200001-0096,Salam Zgharta,Dikran Yassian,36,,normal,RSSSF
+200001-0096,Safa,Youssouf Mohamed,28,,normal,RSSSF
+200001-0096,Safa,Walid Dahrouj,85,,normal,RSSSF
+200001-0097,Homenetmen de Beirute,Stepan Bagdsarian,85,,normal,RSSSF
+200001-0097,Salam Zgharta,Rabih Othman,56,,normal,RSSSF
+200001-0098,Nejmeh,Erol McPharlane,7,,normal,RSSSF
+200001-0098,Sagesse,Mohamed Qassas,53,,normal,RSSSF
+200001-0098,Sagesse,Tommy Giacomeli,54,,normal,RSSSF
+200001-0099,Homenmen de Beirute,Rafi Joulfagi,90,,penalti,RSSSF
+200001-0100,Safa,Hisham Shleikh,4,,penalti,RSSSF
+200001-0100,Safa,Hisham Shleikh,82,,penalti,RSSSF
+200001-0100,Safa,Khodor Salame,58,,normal,RSSSF
+200001-0100,Al-Ansar de Beirute,Marcelo Sander,79,,penalti,RSSSF
+200001-0100,Al-Ansar de Beirute,Peter Prospar,88,,penalti,RSSSF
+200001-0102,Al-Ahli de Saida,Hassan Ashour,62,,normal,RSSSF
+200001-0102,Shabab Al-Sahel,Hassan Nashabe,5,,normal,RSSSF
+200001-0102,Shabab Al-Sahel,Louis Fernandez,39,,normal,RSSSF
+200001-0103,Sagesse,Vartan Ghazarian,10,,normal,RSSSF
+200001-0103,Sagesse,Vartan Ghazarian,45,,normal,RSSSF
+200001-0103,Sagesse,Vartan Ghazarian,46,,normal,RSSSF
+200001-0103,Sagesse,Vartan Ghazarian,85,,normal,RSSSF
+200001-0103,Sagesse,Marcelo Gwalosa,28,,normal,RSSSF
+200001-0103,Al-Akha'a Al-Ahli,Abdulwahhab Abou Al-Heil,20,,normal,RSSSF
+200001-0103,Al-Akha'a Al-Ahli,Gilberto Dos Santos,47,,penalti,RSSSF
+200001-0104,Racing Beirut,Sampakor Sissi,23,,normal,RSSSF
+200001-0104,Al-Ahli de Saida,Madio Konati,69,,normal,RSSSF
+200001-0104,Al-Ahli de Saida,Hassan Khaskiyeh,77,,normal,RSSSF
+200001-0106,Nejmeh,Erol McPharlane,17,,normal,RSSSF
+200001-0106,Nejmeh,Erol McPharlane,48,,normal,RSSSF
+200001-0107,Shabab Al-Sahel,Mahmoud Tahhan,34,,normal,RSSSF
+200001-0107,Safa,Hisham Shleikh,86,,penalti,RSSSF
+200001-0107,Safa,Ahmed Na'amani,87,,normal,RSSSF
+200001-0108,Al-Ansar de Beirute,Mohamed Jawad,7,,normal,RSSSF
+200001-0108,Al-Ansar de Beirute,Marcelo Sander,21,,penalti,RSSSF
+200001-0108,Al-Ansar de Beirute,Peter Prospar,42,,normal,RSSSF
+200001-0108,Al-Ansar de Beirute,Fadi Ghoson,78,,normal,RSSSF
+200001-0109,Nejmeh,Saeed Abboushi,19,,normal,RSSSF
+200001-0109,Nejmeh,Ali Assa'ad,73,,normal,RSSSF
+200001-0109,Nejmeh,Erol McPharlane,84,,normal,RSSSF
+200001-0110,Al-Ahli de Saida,Boubacar Bah,56,,normal,RSSSF
+200001-0110,Al-Ahli de Saida,Madio Konati,68,,normal,RSSSF
+200001-0111,Sagesse,Vartan Ghazarian,88,,normal,RSSSF
+200001-0112,Racing Beirut,Mounir Hussein,66,,normal,RSSSF
+200001-0112,Racing Beirut,Rabih Najjar,71,,normal,RSSSF
+200001-0113,Homenetmen de Beirute,Hagop Donabidian,3,,normal,RSSSF
+200001-0113,Shabab Al-Sahel,Ghassan Showaikh,5,,normal,RSSSF
+200001-0114,Al-Tadamon de Tiro,Faysal Antar,6,,normal,RSSSF
+200001-0114,Al-Tadamon de Tiro,Didier Tamboura,80,,normal,RSSSF
+200001-0114,Al-Ansar de Beirute,Marcelo Sander,55,,penalti,RSSSF
+200001-0116,Al-Ansar de Beirute,Marcelo Sander,20,,normal,RSSSF
+200001-0116,Al-Ansar de Beirute,Marcelo Sander,79,,normal,RSSSF
+200001-0116,Sagesse,Salomao Salha,43,,normal,RSSSF
+200001-0117,Salam Zgharta,Dikran Yassian,39,,normal,RSSSF
+200001-0117,Salam Zgharta,Rabih Othman,62,,normal,RSSSF
+200001-0117,Al-Akha'a Al-Ahli,Ali Awada,28,,normal,RSSSF
+200001-0117,Al-Akha'a Al-Ahli,Zaher Al-Indari,78,,normal,RSSSF
+200001-0118,Racing Beirut,Rabih Najjar,53,,normal,RSSSF
+200001-0118,Racing Beirut,Sampakor Sissi,57,,penalti,RSSSF
+200001-0118,Homenetmen de Beirute,Vassili Mokan,41,,penalti,RSSSF
+200001-0120,Nejmeh,Erol McPharlane,63,,normal,RSSSF
+200001-0120,Nejmeh,Erol McPharlane,73,,normal,RSSSF
+200001-0120,Al-Ahli de Saida,Madio Konati,10,,penalti,RSSSF
+200001-0121,Sagesse,Vartan Ghazarian,12,,normal,RSSSF
+200001-0121,Sagesse,Tommy Giacomeli,46,,normal,RSSSF
+200001-0121,Sagesse,Hassan Ayyoub,57,,normal,RSSSF
+200001-0121,Sagesse,Mohamed Mortada,75,,normal,RSSSF
+200001-0122,Al-Akha'a Al-Ahli,Marselio Da Silva,50,,normal,RSSSF
+200001-0122,Al-Akha'a Al-Ahli,Shakreddine Giwa,58,,normal,RSSSF
+200001-0122,Al-Ansar de Beirute,Fadi Ghoson,61,,penalti,RSSSF
+200001-0123,Homenmen de Beirute,Ammar Rihawi,4,,normal,RSSSF
+200001-0123,Homenetmen de Beirute,Sarkis Donabidian,17,,normal,RSSSF
+200001-0124,Al-Tadamon de Tiro,Ridha Antar,7,,normal,RSSSF
+200001-0124,Al-Tadamon de Tiro,Haytham Zein,16,,normal,RSSSF
+200001-0124,Al-Tadamon de Tiro,Haytham Zein,61,,normal,RSSSF
+200001-0124,Al-Tadamon de Tiro,Faysal Antar,54,,normal,RSSSF
+200001-0124,Racing Beirut,Moussa Moussa,45,,normal,RSSSF
+200001-0126,Salam Zgharta,Mohsen Nassif,74,,normal,RSSSF
+200001-0126,Nejmeh,Kendal Felox,40,,normal,RSSSF
+200001-0127,Salam Zgharta,Mohsen Nassif,32,,normal,RSSSF
+200001-0129,Al-Ahli de Saida,Boubacar Bah,37,,normal,RSSSF
+200001-0131,Racing Beirut,Dory Zakhour,59,,normal,RSSSF
+200001-0131,Racing Beirut,Raymond Odaymi,68,,normal,RSSSF
+200001-0131,Sagesse,Mohamed Qassas,1,,normal,RSSSF
+200001-0131,Sagesse,Tommy Giacomeli,12,,normal,RSSSF
+200001-0131,Sagesse,Ahmed Jradi,65,,normal,RSSSF
+200001-0132,Nejmeh,Tero Kehyeyan,53,,normal,RSSSF
+200001-0132,Nejmeh,Erol McPharlane,90,,penalti,RSSSF
+200001-0132,Nejmeh,Erol McPharlane,90,1,normal,RSSSF
+200001-0132,Safa,Bala Onana,20,,normal,RSSSF
+200102-0001,Al-Bourj,Darlington Chigoze,55,,normal,RSSSF
+200102-0001,Al-Bourj,Fadl Al-Sayyed,63,,normal,RSSSF
+200102-0001,Al-Ahed,Youssouf Al-Jawhari,7,,normal,RSSSF
+200102-0001,Al-Ahed,Youssouf Al-Jawhari,36,,normal,RSSSF
+200102-0001,Al-Ahed,Ali Al-Attar,21,,normal,RSSSF
+200102-0002,Salam Zgharta,Muhsin Nassif,8,,normal,RSSSF
+200102-0002,Salam Zgharta,Rabih Othman,23,,normal,RSSSF
+200102-0002,Salam Zgharta,Rabih Othman,51,,normal,RSSSF
+200102-0003,Al-Ansar de Beirute,Fadi Ghosson,65,,normal,RSSSF
+200102-0004,Al-Akha'a Al-Ahli,Fadi Al-Omari,52,,normal,RSSSF
+200102-0004,Al-Tadamon de Tiro,Ibrahim Manassri,18,,normal,RSSSF
+200102-0005,Shabab Al-Sahel,Mahmoud Majid,61,,normal,RSSSF
+200102-0005,Shabab Al-Sahel,Hussein Ballout,73,,normal,RSSSF
+200102-0006,Al-Ahli de Saida,Issam Hamad,61,,penalti,RSSSF
+200102-0006,Safa,Abdullah Al-Homsi,21,,normal,RSSSF
+200102-0006,Safa,Ali Wassef,31,,normal,RSSSF
+200102-0006,Safa,Hisham Shleikh,73,,normal,RSSSF
+200102-0007,Nejmeh,Abbas Atwi,9,,normal,RSSSF
+200102-0007,Nejmeh,Zenulabidin Saad,68,,normal,RSSSF
+200102-0007,Nejmeh,Mahmoud Karnib,85,,normal,RSSSF
+200102-0007,Nejmeh,Bilal Flayfel,90,5,normal,RSSSF
+200102-0007,Sagesse,Tommy Giacomeli,2,,normal,RSSSF
+200102-0007,Sagesse,Vartan Ghazarian,39,,normal,RSSSF
+200102-0007,Sagesse,Vartan Ghazarian,61,,normal,RSSSF
+200102-0007,Sagesse,Vartan Ghazarian,83,,normal,RSSSF
+200102-0007,Sagesse,Mohamed Qassas,51,,normal,RSSSF
+200102-0008,Sagesse,Vartan Ghazarian,45,,normal,RSSSF
+200102-0008,Sagesse,Fouad Hijazi,90,,normal,RSSSF
+200102-0008,Al-Bourj,Fadl Al-Sayyed,40,,normal,RSSSF
+200102-0008,Al-Bourj,Abbas Atwi,78,,normal,RSSSF
+200102-0009,Homenmen de Beirute,Gevorg Guarbetian,78,,normal,RSSSF
+200102-0009,Safa,Ali Wassef Mohamed,46,,normal,RSSSF
+200102-0010,Al-Ahed,Youssouf Al-Jawhari,56,,normal,RSSSF
+200102-0010,Racing Beirut,Louis Tarantik,90,3,normal,RSSSF
+200102-0011,Al-Ansar de Beirute,Peter Prospar,20,,normal,RSSSF
+200102-0011,Shabab Al-Sahel,Adnan Mohamed,8,,normal,RSSSF
+200102-0012,Al-Akha'a Al-Ahli,Andre Silva,30,,normal,RSSSF
+200102-0012,Salam Zgharta,Wahbi Al-Douwaihi,11,,normal,RSSSF
+200102-0012,Salam Zgharta,Haydar Boubacar,81,,normal,RSSSF
+200102-0012,Salam Zgharta,Muhsin Nassif,89,,normal,RSSSF
+200102-0014,Al-Tadamon de Tiro,Popoya Kennedy,35,,normal,RSSSF
+200102-0014,Al-Tadamon de Tiro,Korken Yinkibarian,67,,penalti,RSSSF
+200102-0014,Al-Tadamon de Tiro,Ghassan Showaikh,87,,normal,RSSSF
+200102-0015,Sagesse,Hassan Ayyoub,5,,normal,RSSSF
+200102-0015,Sagesse,Mohamed Qassas,31,,normal,RSSSF
+200102-0015,Sagesse,Tommy Giacomeli,50,,normal,RSSSF
+200102-0015,Racing Beirut,Ahmed Jradi,45,,normal,RSSSF
+200102-0015,Racing Beirut,Ahmed Jradi,81,,normal,RSSSF
+200102-0016,Shabab Al-Sahel,Mahmoud Majid,21,,normal,RSSSF
+200102-0017,Al-Ahed,Hassan Deeb,77,,normal,RSSSF
+200102-0017,Al-Ansar de Beirute,Mahmoud Itani,17,,normal,RSSSF
+200102-0018,Safa,Salomao Salha,80,,normal,RSSSF
+200102-0019,Salam Zgharta,Hassan Istanbouli,51,,normal,RSSSF
+200102-0019,Al-Ahli de Saida,Rabih Othman,89,,normal,RSSSF
+200102-0020,Al-Bourj,Darlington Chigoze,86,,normal,RSSSF
+200102-0021,Nejmeh,Erol McPharlane,9,,normal,RSSSF
+200102-0021,Nejmeh,Erol McPharlane,16,,penalti,RSSSF
+200102-0021,Nejmeh,Erol McPharlane,90,2,normal,RSSSF
+200102-0022,Homenetmen de Beirute,Mohamed Tahhan,42,,penalti,RSSSF
+200102-0022,Racing Beirut,Hassan Khatoun,39,,normal,RSSSF
+200102-0023,Shabab Al-Sahel,Mahmoud Majid,31,,normal,RSSSF
+200102-0023,Al-Ahed,Youssouf Al-Jawhari,90,3,normal,RSSSF
+200102-0024,Al-Ansar de Beirute,Peter Prospar,27,,normal,RSSSF
+200102-0024,Al-Ansar de Beirute,Peter Prospar,50,,normal,RSSSF
+200102-0024,Al-Ansar de Beirute,Peter Prospar,60,,normal,RSSSF
+200102-0024,Sagesse,Mohamed Qassas,19,,normal,RSSSF
+200102-0024,Sagesse,Mohamed Qassas,77,,normal,RSSSF
+200102-0024,Sagesse,Hassan Ayyoub,33,,penalti,RSSSF
+200102-0024,Sagesse,Vartan Ghazarian,88,,normal,RSSSF
+200102-0025,Nejmeh,Erol McPharlane,18,,normal,RSSSF
+200102-0025,Nejmeh,Tero Kehyeyan,23,,normal,RSSSF
+200102-0025,Nejmeh,Abbas Atwi,69,,normal,RSSSF
+200102-0026,Safa,Walid Al-Miri,47,,normal,RSSSF
+200102-0026,Salam Zgharta,Rabih Othman,2,,normal,RSSSF
+200102-0026,Salam Zgharta,Rabih Othman,90,3,normal,RSSSF
+200102-0026,Salam Zgharta,Moussa Boubacar,85,,normal,RSSSF
+200102-0027,Al-Bourj,Darlington Chigodze,18,,normal,RSSSF
+200102-0028,Al-Tadamon de Tiro,Nasrat Al-Jamal,57,,normal,RSSSF
+200102-0028,Al-Tadamon de Tiro,Nasrat Al-Jamal,73,,normal,RSSSF
+200102-0029,Al-Bourj,Mohamed Al-Daqqa,32,,normal,RSSSF
+200102-0029,Al-Bourj,Khalil Watfa,45,,normal,RSSSF
+200102-0029,Al-Bourj,Toray Toronka,89,,normal,RSSSF
+200102-0030,Homenmen de Beirute,Hassan Ibrahim,7,,normal,RSSSF
+200102-0030,Al-Ahed,David Amanye,29,,normal,RSSSF
+200102-0030,Al-Ahed,Hassan Deeb,45,,normal,RSSSF
+200102-0030,Al-Ahed,Didier Tamboura,59,,normal,RSSSF
+200102-0031,Nejmeh,Moussa Hojeij,90,,normal,RSSSF
+200102-0032,Al-Akha'a Al-Ahli,Gilberto Dos Santos,4,,normal,RSSSF
+200102-0033,Salam Zgharta,Wahbi Al-Douwaihi,45,,normal,RSSSF
+200102-0033,Al-Tadamon de Tiro,Faysal Antar,81,,normal,RSSSF
+200102-0034,Al-Ansar de Beirute,David Nakid,13,,normal,RSSSF
+200102-0034,Al-Ansar de Beirute,David Nakid,23,,normal,RSSSF
+200102-0034,Al-Ansar de Beirute,Peter Prospar,67,,normal,RSSSF
+200102-0034,Homenetmen de Beirute,Sarkis Donabidian,17,,normal,RSSSF
+200102-0034,Homenetmen de Beirute,Krekor Alozian,44,,normal,RSSSF
+200102-0035,Shabab Al-Sahel,Ali Moussa,55,,normal,RSSSF
+200102-0035,Shabab Al-Sahel,Mahmoud Majid,68,,normal,RSSSF
+200102-0036,Al-Ahli de Saida,Hussein Hassoun,45,,normal,RSSSF
+200102-0036,Al-Ahli de Saida,Madio Konati,61,,normal,RSSSF
+200102-0036,Al-Ahli de Saida,Rashid Al-Bobbo,88,,normal,RSSSF
+200102-0037,Al-Ahed,Youssouf Al-Jawhari,30,,normal,RSSSF
+200102-0037,Sagesse,Mohamed Qassas,38,,normal,RSSSF
+200102-0038,Shabab Al-Sahel,Ahmed Al-Safah,84,,normal,RSSSF
+200102-0039,Safa,Salomao Salha,6,,normal,RSSSF
+200102-0039,Safa,Ali Wassef Mohamed,35,,normal,RSSSF
+200102-0039,Safa,Walid Al-Miri,64,,normal,RSSSF
+200102-0040,Homenmen de Beirute,Hassan Ibrahim,68,,normal,RSSSF
+200102-0040,Salam Zgharta,Moussa Boubacar,52,,normal,RSSSF
+200102-0041,Nejmeh,Moussa Hojeij,11,,normal,RSSSF
+200102-0041,Al-Tadamon de Tiro,Haydar Najm,83,,normal,RSSSF
+200102-0042,Al-Ahli de Saida,Maher Hamdar,90,,normal,RSSSF
+200102-0042,Al-Ansar de Beirute,Mohamed Jawad,49,,normal,RSSSF
+200102-0042,Al-Ansar de Beirute,Jamal Taha,78,,normal,RSSSF
+200102-0043,Al-Ahed,Abbas Kana'an,45,,normal,RSSSF
+200102-0044,Al-Akha'a Al-Ahli,Zaher Al-Indari,65,,normal,RSSSF
+200102-0044,Al-Akha'a Al-Ahli,Zaher Al-Indari,84,,normal,RSSSF
+200102-0044,Al-Akha'a Al-Ahli,Gilberto Dos Santos,90,,normal,RSSSF
+200102-0045,Al-Bourj,Mustapha Za'ayter,85,,normal,RSSSF
+200102-0045,Al-Tadamon de Tiro,Haydar Najm,30,,normal,RSSSF
+200102-0045,Al-Tadamon de Tiro,Nasrat Al-Jamal,47,,normal,RSSSF
+200102-0045,Al-Tadamon de Tiro,Faysal Antar,59,,normal,RSSSF
+200102-0046,Safa,Nabil Shaikho,1,,normal,RSSSF
+200102-0046,Safa,Ahmed Al-Na'amani,51,,normal,RSSSF
+200102-0046,Safa,Abdullah Homsi,72,,normal,RSSSF
+200102-0046,Safa,Ziad Rahil,75,,normal,RSSSF
+200102-0047,Sagesse,Mohamed Qassas,29,,normal,RSSSF
+200102-0047,Sagesse,Mohamed Qassas,53,,normal,RSSSF
+200102-0047,Sagesse,Mohamed Qassas,86,,normal,RSSSF
+200102-0047,Sagesse,Tommy Giacomeli,44,,normal,RSSSF
+200102-0047,Sagesse,Vartan Ghazarian,70,,normal,RSSSF
+200102-0047,Homenmen de Beirute,Hamlet Makhtarian,77,,normal,RSSSF
+200102-0047,Homenmen de Beirute,Hassan Ibrahim,90,,penalti,RSSSF
+200102-0048,Nejmeh,Abbas Atwi,77,,normal,RSSSF
+200102-0049,Al-Akha'a Al-Ahli,Mohamed Nasser,67,,normal,RSSSF
+200102-0049,Al-Akha'a Al-Ahli,Zaher Al-Indari,88,,normal,RSSSF
+200102-0050,Al-Akha'a Al-Ahli,Gilberto Dos Santos,20,,normal,RSSSF
+200102-0051,Shabab Al-Sahel,Hussein Ollaiq,45,,normal,RSSSF
+200102-0051,Shabab Al-Sahel,Hussein Ollaiq,65,,normal,RSSSF
+200102-0051,Shabab Al-Sahel,Hussein Suwaidan,81,,normal,RSSSF
+200102-0051,Shabab Al-Sahel,Othman Saleh,90,,normal,RSSSF
+200102-0051,Al-Ahli de Saida,Madio Konati,56,,normal,RSSSF
+200102-0052,Nejmeh,Moussa Hojeij,28,,normal,RSSSF
+200102-0052,Nejmeh,Erol McPharlane,49,,normal,RSSSF
+200102-0052,Nejmeh,Erol McPharlane,88,,normal,RSSSF
+200102-0052,Nejmeh,Abbas Atwi,81,,normal,RSSSF
+200102-0052,Homenmen de Beirute,Bernard Al-Sha'ar,62,,normal,RSSSF
+200102-0053,Safa,Salomao Salha,4,,normal,RSSSF
+200102-0053,Safa,Abdullah Al-Homsi,90,,normal,RSSSF
+200102-0053,Al-Ansar de Beirute,Jamal Taha,35,,normal,RSSSF
+200102-0054,Al-Tadamon de Tiro,Faysal Antar,12,,normal,RSSSF
+200102-0054,Al-Tadamon de Tiro,Haytham Zein,18,,normal,RSSSF
+200102-0054,Al-Tadamon de Tiro,Haydar Najm,51,,normal,RSSSF
+200102-0054,Al-Tadamon de Tiro,Adham Ghaddar,73,,normal,RSSSF
+200102-0054,Al-Tadamon de Tiro,Youssouf Ba'albaki,75,,normal,RSSSF
+200102-0054,Al-Tadamon de Tiro,Ibrahim Manassri,88,,normal,RSSSF
+200102-0054,Al-Tadamon de Tiro,Nasrat Al-Jamal,90,,normal,RSSSF
+200102-0055,Al-Bourj,Darlington Chigoze,63,,penalti,RSSSF
+200102-0055,Salam Zgharta,Rabih Othman,48,,penalti,RSSSF
+200102-0055,Salam Zgharta,Wahbi Al-Douwaihi,75,,normal,RSSSF
+200102-0056,Homenetmen de Beirute,Jean Kottani,7,,normal,RSSSF
+200102-0056,Sagesse,Tommy Giacomeli,11,,normal,RSSSF
+200102-0056,Sagesse,Ricardo Gacomeli,40,,normal,RSSSF
+200102-0056,Sagesse,Paul Rustom,90,,normal,RSSSF
+200102-0057,Sagesse,Hassan Ayyoub,4,,penalti,RSSSF
+200102-0057,Sagesse,Mohamed Qassas,53,,normal,RSSSF
+200102-0058,Salam Zgharta,Sampakor Sisse,42,,normal,RSSSF
+200102-0058,Salam Zgharta,Wahbi Al-Douwaihi,52,,normal,RSSSF
+200102-0058,Racing Beirut,Wissam Abdullah,90,,penalti,RSSSF
+200102-0059,Nejmeh,Mohamed Halawi,35,,normal,RSSSF
+200102-0059,Al-Bourj,Mustapha Za'ayter,2,,normal,RSSSF
+200102-0060,Homenetmen de Beirute,Sarkis Donabidian,55,,normal,RSSSF
+200102-0060,Homenmen de Beirute,Hassan Ibrahim,28,,penalti,RSSSF
+200102-0060,Homenmen de Beirute,Ahmed Krayyem,44,,normal,RSSSF
+200102-0060,Homenmen de Beirute,Hamlet Makhtarian,88,,normal,RSSSF
+200102-0061,Al-Ansar de Beirute,David Nakid,13,,normal,RSSSF
+200102-0061,Al-Tadamon de Tiro,Haytham Zein,40,,normal,RSSSF
+200102-0062,Shabab Al-Sahel,Mahmoud Majid,44,,normal,RSSSF
+200102-0062,Shabab Al-Sahel,Mahmoud Majid,61,,penalti,RSSSF
+200102-0062,Safa,Ali Wassef Mohamed,22,,normal,RSSSF
+200102-0063,Al-Ahed,David Amanye,32,,normal,RSSSF
+200102-0063,Al-Ahed,Ali Al-Attar,81,,normal,RSSSF
+200102-0064,Nejmeh,Moussa Hojeij,51,,normal,RSSSF
+200102-0064,Nejmeh,Moussa Hojeij,67,,normal,RSSSF
+200102-0064,Nejmeh,Bilal Flayfel,88,,normal,RSSSF
+200102-0064,Nejmeh,Sarkis Abajian,90,,normal,RSSSF
+200102-0065,Homenmen de Beirute,Hassan Ibrahim,19,,normal,RSSSF
+200102-0065,Homenmen de Beirute,Hassan Ibrahim,55,,penalti,RSSSF
+200102-0065,Al-Bourj,Hussein Tahhan,53,,normal,RSSSF
+200102-0065,Al-Bourj,Darlington Chigodze,90,,penalti,RSSSF
+200102-0066,Al-Akha'a Al-Ahli,Zaher Al-Indari,29,,penalti,RSSSF
+200102-0066,Al-Akha'a Al-Ahli,Zaher Al-Indari,34,,normal,RSSSF
+200102-0066,Al-Akha'a Al-Ahli,Marcilio Silva,62,,normal,RSSSF
+200102-0066,Homenetmen de Beirute,Ezzat Khalil,81,,normal,RSSSF
+200102-0067,Al-Tadamon de Tiro,Ghassan Showaikh,6,,normal,RSSSF
+200102-0067,Al-Tadamon de Tiro,Korken Yinkibarian,43,,penalti,RSSSF
+200102-0067,Shabab Al-Sahel,Mahmoud Majid,14,,penalti,RSSSF
+200102-0067,Shabab Al-Sahel,Mahmoud Majid,69,,normal,RSSSF
+200102-0068,Sagesse,Paul Rustom,21,,normal,RSSSF
+200102-0068,Sagesse,Mohamed Qassas,59,,normal,RSSSF
+200102-0068,Sagesse,Eissa Ramadan,88,,normal,RSSSF
+200102-0068,Al-Ahli de Saida,Hassan Ajjour,9,,normal,RSSSF
+200102-0068,Al-Ahli de Saida,Issam Hamad,23,,normal,RSSSF
+200102-0069,Al-Ahed,Youssouf Farhat,49,,normal,RSSSF
+200102-0069,Al-Ahed,Youssouf Al-Jawhari,85,,normal,RSSSF
+200102-0069,Safa,Ahmed Al-Na'amani,10,,normal,RSSSF
+200102-0069,Safa,Ahmed Al-Na'amani,43,,normal,RSSSF
+200102-0069,Safa,Salomao Salha,30,,penalti,RSSSF
+200102-0070,Salam Zgharta,Rabih Othman,60,,normal,RSSSF
+200102-0071,Safa,Gerard Boyam,60,,normal,RSSSF
+200102-0071,Sagesse,Eissa Ramadan,58,,normal,RSSSF
+200102-0071,Sagesse,Paul Rustom,90,,normal,RSSSF
+200102-0072,Homenmen de Beirute,Hassan Ibrahim,57,,normal,RSSSF
+200102-0072,Al-Akha'a Al-Ahli,Rami Kfouri,88,,normal,RSSSF
+200102-0072,Al-Akha'a Al-Ahli,Ali Awada,90,,normal,RSSSF
+200102-0073,Racing Beirut,Ahmed Jradi,23,,normal,RSSSF
+200102-0073,Racing Beirut,Hassan Khatoun,81,,normal,RSSSF
+200102-0073,Al-Bourj,Abbas Atwi,28,,normal,RSSSF
+200102-0073,Al-Bourj,Abbas Atwi,69,,normal,RSSSF
+200102-0074,Al-Tadamon de Tiro,Haytham Zein,63,,normal,RSSSF
+200102-0074,Al-Ahed,Hassan Deeb,85,,normal,RSSSF
+200102-0075,Al-Ahli de Saida,Madio Konati,31,,penalti,RSSSF
+200102-0076,Shabab Al-Sahel,Othman Saleh,57,,normal,RSSSF
+200102-0076,Shabab Al-Sahel,Othman Saleh,85,,normal,RSSSF
+200102-0076,Shabab Al-Sahel,Mahmoud Majid,82,,normal,RSSSF
+200102-0076,Salam Zgharta,Rabih Othman,6,,normal,RSSSF
+200102-0077,Nejmeh,Moussa Hojeij,90,,normal,RSSSF
+200102-0077,Al-Ansar de Beirute,Jamal Taha,46,,normal,RSSSF
+200102-0078,Homenmen de Beirute,Abbas Yassine,60,,normal,RSSSF
+200102-0078,Homenmen de Beirute,Ibrahim Hammoud,65,,normal,RSSSF
+200102-0079,Safa,Ahmed Al-Na'amani,80,,normal,RSSSF
+200102-0079,Homenetmen de Beirute,Petar Pasic,34,,normal,RSSSF
+200102-0080,Al-Bourj,Darlington Chigoze,6,,normal,RSSSF
+200102-0080,Al-Bourj,Abbas Atwi,13,,normal,RSSSF
+200102-0081,Al-Akha'a Al-Ahli,Zaher Al-Indari,18,,normal,RSSSF
+200102-0081,Al-Akha'a Al-Ahli,Gilberto Dos Santos,70,,normal,RSSSF
+200102-0082,Sagesse,Mohamed Qassas,52,,normal,RSSSF
+200102-0082,Al-Tadamon de Tiro,Ghassan Showaikh,74,,normal,RSSSF
+200102-0083,Salam Zgharta,Sampakor Sisse,27,,normal,RSSSF
+200102-0083,Al-Ahed,Didier Tamboura,5,,normal,RSSSF
+200102-0083,Al-Ahed,Youssouf Al-Jawhari,10,,normal,RSSSF
+200102-0084,Nejmeh,Bilal Flayfel,21,,normal,RSSSF
+200102-0084,Nejmeh,Moussa Hojeij,62,,normal,RSSSF
+200102-0085,Al-Ahli de Saida,Mahmoud Wahbi,52,,normal,RSSSF
+200102-0085,Al-Ahli de Saida,Fadi Baalbaki,90,3,normal,RSSSF
+200102-0085,Homenmen de Beirute,Fadi Zein,20,,normal,RSSSF
+200102-0085,Homenmen de Beirute,Youssouf Qaterji,27,,normal,RSSSF
+200102-0086,Al-Ansar de Beirute,Fadi Ghosson,45,,normal,RSSSF
+200102-0086,Al-Ansar de Beirute,Fadi Ghosson,85,,normal,RSSSF
+200102-0086,Racing Beirut,Imad Waked,82,,normal,RSSSF
+200102-0087,Safa,Walid Al-Miri,1,,normal,RSSSF
+200102-0087,Safa,Marius Pietnick,11,,normal,RSSSF
+200102-0087,Safa,Marius Pietnick,61,,normal,RSSSF
+200102-0087,Al-Akha'a Al-Ahli,Mohamed Nasser,25,,normal,RSSSF
+200102-0087,Al-Akha'a Al-Ahli,Artach Adamian,53,,normal,RSSSF
+200102-0088,Sagesse,Paul Rustom,90,3,normal,RSSSF
+200102-0089,Al-Ahed,Youssouf Al-Jawhari,90,4,normal,RSSSF
+200102-0089,Nejmeh,Moussa Hojeij,65,,normal,RSSSF
+200102-0089,Nejmeh,Bilal Flayfel,70,,normal,RSSSF
+200102-0089,Nejmeh,Mohamed Halawi,90,3,normal,RSSSF
+200102-0090,Al-Bourj,Darlington Chigoze,2,,normal,RSSSF
+200102-0090,Al-Bourj,Darlington Chigoze,45,,normal,RSSSF
+200102-0090,Al-Bourj,Hussein Tahhan,32,,normal,RSSSF
+200102-0090,Al-Bourj,Abbas Atwi,40,,normal,RSSSF
+200102-0090,Shabab Al-Sahel,Hussein Ollaiq,22,,normal,RSSSF
+200102-0090,Shabab Al-Sahel,Othman Saleh,27,,normal,RSSSF
+200102-0090,Shabab Al-Sahel,Mahmoud Majid,90,,normal,RSSSF
+200102-0091,Al-Tadamon de Tiro,Ghassan Showaikh,13,,normal,RSSSF
+200102-0091,Al-Tadamon de Tiro,Ghassan Showaikh,45,,normal,RSSSF
+200102-0091,Al-Tadamon de Tiro,Haydar Najm,15,,normal,RSSSF
+200102-0091,Homenetmen de Beirute,Krekor Alozian,16,,normal,RSSSF
+200102-0091,Homenetmen de Beirute,Hagop Donabidian,88,,normal,RSSSF
+200102-0092,Shabab Al-Sahel,Mahmoud Majid,20,,penalti,RSSSF
+200102-0092,Shabab Al-Sahel,Ahmed Al-Safah,41,,normal,RSSSF
+200102-0093,Sagesse,Mohamed Qassas,33,,normal,RSSSF
+200102-0094,Al-Bourj,Abbas Atwi,4,,normal,RSSSF
+200102-0094,Al-Bourj,Abbas Atwi,87,,normal,RSSSF
+200102-0094,Al-Bourj,Darlington Chigoze,48,,normal,RSSSF
+200102-0095,Safa,Gerard Boyam,39,,normal,RSSSF
+200102-0095,Safa,Marius Pietnick,74,,normal,RSSSF
+200102-0095,Homenmen de Beirute,Hassan Ibrahim,4,,normal,RSSSF
+200102-0096,Nejmeh,Bilal Flayfel,47,,normal,RSSSF
+200102-0096,Nejmeh,Bilal Flayfel,75,,normal,RSSSF
+200102-0096,Nejmeh,Abbas Atwi,55,,normal,RSSSF
+200102-0096,Nejmeh,Tero Kehyeyan,90,,normal,RSSSF
+200102-0096,Nejmeh,Mohamed Halawi,90,,normal,RSSSF
+200102-0096,Homenetmen de Beirute,Petar Pasic,49,,normal,RSSSF
+200102-0096,Homenetmen de Beirute,Ezzat Khalil,88,,penalti,RSSSF
+200102-0097,Al-Tadamon de Tiro,Nasrat Al-Jamal,75,,normal,RSSSF
+200102-0098,Salam Zgharta,Sayed Bou-Antoun,16,,normal,RSSSF
+200102-0098,Salam Zgharta,Sampakor Sisse,90,,normal,RSSSF
+200102-0099,Nejmeh,Hassan Al-Husseini,6,,normal,RSSSF
+200102-0099,Nejmeh,Bilal Flayfel,41,,normal,RSSSF
+200102-0099,Nejmeh,Bilal Flayfel,69,,normal,RSSSF
+200102-0099,Nejmeh,Abbas Atwi,57,,normal,RSSSF
+200102-0099,Al-Ahli de Saida,Marwan Khaled,68,,normal,RSSSF
+200102-0100,Shabab Al-Sahel,Mahmoud Majid,17,,normal,RSSSF
+200102-0100,Shabab Al-Sahel,Mahmoud Majid,24,,normal,RSSSF
+200102-0100,Shabab Al-Sahel,Luis Fernandez,30,,normal,RSSSF
+200102-0101,Al-Tadamon de Tiro,Haydar Najm,48,,normal,RSSSF
+200102-0102,Al-Ansar de Beirute,David Nakid,9,,normal,RSSSF
+200102-0102,Safa,Salomao Salha,35,,normal,RSSSF
+200102-0103,Sagesse,Tommy Giacomeli,51,,normal,RSSSF
+200102-0104,Al-Ahed,Didier Tamboura,85,,normal,RSSSF
+200102-0104,Al-Akha'a Al-Ahli,Ali Badawi,45,,normal,RSSSF
+200102-0105,Salam Zgharta,Wahbi Al-Douwaihi,17,,normal,RSSSF
+200102-0105,Salam Zgharta,Sampakor Sisse,65,,normal,RSSSF
+200102-0105,Salam Zgharta,Sampakor Sisse,77,,normal,RSSSF
+200102-0105,Salam Zgharta,Sampakor Sisse,90,,normal,RSSSF
+200102-0106,Al-Ahli de Saida,Marwan Khaled,83,,normal,RSSSF
+200102-0106,Sagesse,Paul Rustom,6,,normal,RSSSF
+200102-0106,Sagesse,Tommy Giacomeli,21,,normal,RSSSF
+200102-0106,Sagesse,Tommy Giacomeli,44,,normal,RSSSF
+200102-0107,Nejmeh,Moussa Jojeij,26,,normal,RSSSF
+200102-0107,Nejmeh,Bilal Flayfel,47,,normal,RSSSF
+200102-0107,Nejmeh,Abbas Atawi,79,,normal,RSSSF
+200102-0108,Salam Zgharta,Moussa Boubacar,52,,normal,RSSSF
+200102-0108,Salam Zgharta,Moussa Boubacar,81,,normal,RSSSF
+200102-0108,Salam Zgharta,Sampakor Sisse,56,,normal,RSSSF
+200102-0108,Salam Zgharta,Fouad Fahad,90,,normal,RSSSF
+200102-0109,Racing Beirut,Jean-Claude Kamal,35,,normal,RSSSF
+200102-0109,Racing Beirut,Friday,80,,normal,RSSSF
+200102-0109,Homenetmen de Beirute,Rafi Joulfaji,36,,normal,RSSSF
+200102-0109,Homenetmen de Beirute,Vladimir,75,,normal,RSSSF
+200102-0110,Al-Ahed,Youssouf Al-Jawhari,40,,normal,RSSSF
+200102-0110,Al-Tadamon de Tiro,Nasrat Al-Jamal,70,,normal,RSSSF
+200102-0110,Al-Tadamon de Tiro,Kennedy Popoyeh,47,,normal,RSSSF
+200102-0110,Al-Tadamon de Tiro,Kennedy Popoyeh,86,,penalti,RSSSF
+200102-0111,Al-Bourj,Darlington Chigoze,1,,normal,RSSSF
+200102-0111,Al-Bourj,Hussein Tahhan,4,,normal,RSSSF
+200102-0111,Al-Bourj,Hussein Tahhan,86,,normal,RSSSF
+200102-0111,Al-Bourj,Abbas Atwi,22,,normal,RSSSF
+200102-0111,Safa,Marius Pietnick,2,,normal,RSSSF
+200102-0111,Safa,Marius Pietnick,53,,normal,RSSSF
+200102-0111,Safa,Khodor Salame,76,,normal,RSSSF
+200102-0112,Shabab Al-Sahel,Mahmoud Majid,28,,normal,RSSSF
+200102-0113,Al-Akha'a Al-Ahli,Artach Adamian,39,,normal,RSSSF
+200102-0113,Racing Beirut,Imad Waked,87,,normal,RSSSF
+200102-0114,Homenetmen de Beirute,Petar Pasic,5,,normal,RSSSF
+200102-0114,Homenetmen de Beirute,Madio Konati,43,,normal,RSSSF
+200102-0114,Homenetmen de Beirute,Krekor Alozian,87,,normal,RSSSF
+200102-0114,Al-Ahli de Saida,Marwan Khaled,11,,normal,RSSSF
+200102-0114,Al-Ahli de Saida,Mahmoud Tahhan,61,,penalti,RSSSF
+200102-0115,Shabab Al-Sahel,Mohamed Al-Hassan,10,,normal,RSSSF
+200102-0115,Shabab Al-Sahel,Adnan Mohamed,80,,normal,RSSSF
+200102-0115,Shabab Al-Sahel,Othman Saleh,90,,normal,RSSSF
+200102-0115,Al-Bourj,Darlington Chigoze,89,,normal,RSSSF
+200102-0116,Safa,Marius Pietnick,6,,normal,RSSSF
+200102-0116,Safa,Ahmed Al-Na'amani,41,,normal,RSSSF
+200102-0116,Safa,Salomao Salha,58,,normal,RSSSF
+200102-0116,Al-Ahed,Youssouf Al-Jawhari,44,,penalti,RSSSF
+200102-0117,Al-Tadamon de Tiro,Faysal Antar,12,,normal,RSSSF
+200102-0117,Al-Tadamon de Tiro,Kennedy Popoyeh,38,,normal,RSSSF
+200102-0117,Al-Tadamon de Tiro,Kennedy Popoyeh,56,,normal,RSSSF
+200102-0117,Al-Tadamon de Tiro,Haydar Najm,46,,normal,RSSSF
+200102-0117,Al-Tadamon de Tiro,Imad Al-Miri,62,,normal,RSSSF
+200102-0118,Homenmen de Beirute,Garo,90,,normal,RSSSF
+200102-0118,Sagesse,Michel Gibran,39,,normal,RSSSF
+200102-0118,Sagesse,Tommy Giacomeli,75,,normal,RSSSF
+200102-0119,Nejmeh,Bilal Flayfel,23,,normal,RSSSF
+200102-0119,Nejmeh,Bilal Flayfel,38,,normal,RSSSF
+200102-0121,Homenmen de Beirute,Hassan Ibrahim,25,,normal,RSSSF
+200102-0121,Homenmen de Beirute,Hassan Ibrahim,45,,normal,RSSSF
+200102-0122,Al-Ahed,Yooussouf Al-Jawhari,13,,normal,RSSSF
+200102-0122,Al-Ahed,Didier Tamboura,87,,normal,RSSSF
+200102-0122,Shabab Al-Sahel,Othman Saleh,77,,normal,RSSSF
+200102-0122,Shabab Al-Sahel,Mahmoud Majid,88,,normal,RSSSF
+200102-0123,Al-Tadamon de Tiro,Kennedy Popoyeh,57,,normal,RSSSF
+200102-0123,Al-Tadamon de Tiro,Kennedy Popoyeh,80,,normal,RSSSF
+200102-0124,Homenmen de Beirute,Ahmed Krayyem,14,,normal,RSSSF
+200102-0124,Homenmen de Beirute,Hassan Ibrahim,29,,normal,RSSSF
+200102-0124,Homenmen de Beirute,Hamlet Makhtarian,71,,normal,RSSSF
+200102-0124,Al-Ahli de Saida,Madio Konati,17,,normal,RSSSF
+200102-0125,Sagesse,Tommy Giacomeli,54,,normal,RSSSF
+200102-0125,Sagesse,Mohamed Qassas,86,,normal,RSSSF
+200102-0126,Shabab Al-Sahel,Mahmoud Majid,18,,normal,RSSSF
+200102-0126,Shabab Al-Sahel,Mahmoud Majid,43,,normal,RSSSF
+200102-0127,Nejmeh,Mohamed Halawi,34,,normal,RSSSF
+200102-0127,Nejmeh,Bilal Flayfel,42,,normal,RSSSF
+200102-0127,Nejmeh,Bilal Flayfel,90,,normal,RSSSF
+200102-0127,Al-Ahed,Ahmed Itani,65,,normal,RSSSF
+200102-0127,Al-Ahed,Youssouf Al-Jawhari,75,,normal,RSSSF
+200102-0128,Homenetmen de Beirute,Petar Pasic,60,,normal,RSSSF
+200102-0128,Al-Ansar de Beirute,Ahmed Al-Shoum,29,,normal,RSSSF
+200102-0128,Al-Ansar de Beirute,Ahmed Al-Shoum,71,,normal,RSSSF
+200102-0129,Al-Akha'a Al-Ahli,Ahmed Mansour,72,,normal,RSSSF
+200102-0129,Safa,Abdullah Homsi,14,,normal,RSSSF
+200102-0129,Safa,Ali Wassef Mohamed,76,,normal,RSSSF
+200102-0130,Homenmen de Beirute,Hassan Ibrahim,5,,normal,RSSSF
+200102-0130,Homenmen de Beirute,Hassan Ibrahim,80,,normal,RSSSF
+200102-0130,Homenmen de Beirute,Ahmed Krayyem,53,,normal,RSSSF
+200102-0131,Al-Akha'a Al-Ahli,Mohamed Khaireddine,37,,contra,RSSSF
+200102-0132,Safa,Salomao Salha,47,,normal,RSSSF
+200102-0132,Al-Tadamon de Tiro,Kennedy Popoyeh,13,,penalti,RSSSF
+200102-0132,Al-Tadamon de Tiro,Nasrat Al-Jamal,76,,normal,RSSSF
+200102-0133,Sagesse,Tommy Giacomeli,12,,normal,RSSSF
+200102-0133,Sagesse,Tommy Giacomeli,62,,normal,RSSSF
+200102-0133,Al-Ahed,Youssouf Al-Jawhari,57,,normal,RSSSF
+200102-0134,Nejmeh,Moussa Hojeij,73,,normal,RSSSF
+200102-0135,Al-Bourj,Levon Khatchadorian,31,,contra,RSSSF
+200102-0135,Al-Bourj,Darlington Chigoze,44,,penalti,RSSSF
+200102-0136,Al-Ansar de Beirute,Issam Hamad,24,,contra,RSSSF
+200102-0136,Al-Ansar de Beirute,Peter Prospar,28,,normal,RSSSF
+200102-0136,Al-Ansar de Beirute,Fadi Ghosson,41,,normal,RSSSF
+200102-0136,Al-Ansar de Beirute,Khaled Nasrah,90,,normal,RSSSF
+200102-0138,Al-Ansar de Beirute,Abbas Saleh,28,,normal,RSSSF
+200102-0138,Al-Ansar de Beirute,Fadi Ghosson,44,,normal,RSSSF
+200102-0138,Al-Ansar de Beirute,Peter Prospar,67,,normal,RSSSF
+200102-0138,Homenmen de Beirute,Hassan Ibrahim,52,,normal,RSSSF
+200102-0139,Al-Tadamon de Tiro,Ghassan Showaikh,36,,normal,RSSSF
+200102-0139,Al-Tadamon de Tiro,Kennedy Popoyeh,77,,normal,RSSSF
+200102-0140,Salam Zgharta,Rabih Othman,16,,normal,RSSSF
+200102-0140,Sagesse,Vartan Ghazarian,64,,penalti,RSSSF
+200102-0141,Al-Bourj,Darlington Chigoze,85,,normal,RSSSF
+200102-0142,Al-Akha'a Al-Ahli,Ali Badawi,59,,normal,RSSSF
+200102-0142,Al-Akha'a Al-Ahli,Marcilio Silva,90,,normal,RSSSF
+200102-0142,Nejmeh,Erol McPharlane,1,,normal,RSSSF
+200102-0142,Nejmeh,Mahmoud Karnib,86,,normal,RSSSF
+200102-0143,Racing Beirut,Imad Waked,64,,penalti,RSSSF
+200102-0143,Safa,Marius Pienick,27,,normal,RSSSF
+200102-0143,Safa,Marius Pienick,38,,normal,RSSSF
+200102-0143,Safa,Walid Al-Miri,54,,normal,RSSSF
+200102-0143,Safa,Ahmed Al-Na'amani,69,,normal,RSSSF
+200102-0144,Al-Ahed,Didier Tamboura,14,,normal,RSSSF
+200102-0144,Al-Ahed,Hassan Baydoun,71,,normal,RSSSF
+200102-0144,Al-Ahli de Saida,Mustapha Faqih,67,,normal,RSSSF
+200102-0145,Homenmen de Beirute,Marwan Nakhle,52,,normal,RSSSF
+200102-0146,Al-Tadamon de Tiro,Kennedy Popoyeh,37,,penalti,RSSSF
+200102-0146,Nejmeh,Jamal Al-Hajj,85,,normal,RSSSF
+200102-0147,Sagesse,Mohamed Qassas,72,,normal,RSSSF
+200102-0148,Al-Ansar de Beirute,Ahmed Al-Shoum,12,,normal,RSSSF
+200102-0148,Al-Ansar de Beirute,Fadi Ghosson,41,,normal,RSSSF
+200102-0148,Al-Ansar de Beirute,Khaled Nasrah,72,,normal,RSSSF
+200102-0149,Salam Zgharta,Rabih Othman,88,,normal,RSSSF
+200102-0150,Shabab Al-Sahel,Mahmoud Majid,43,,normal,RSSSF
+200102-0152,Salam Zgharta,Sampakor Sisse,75,,normal,RSSSF
+200102-0152,Safa,Ahmed Al-Na'amani,51,,normal,RSSSF
+200102-0152,Safa,Ahmed Al-Na'amani,55,,normal,RSSSF
+200102-0153,Al-Tadamon de Tiro,Nasrat Al-Jamal,73,,normal,RSSSF
+200102-0154,Al-Bourj,Darlington Chigoze,51,,normal,RSSSF
+200102-0154,Al-Bourj,Darlington Chigoze,67,,normal,RSSSF
+200102-0154,Nejmeh,Bilal Flayfel,44,,normal,RSSSF
+200102-0154,Nejmeh,Jamal Al-Hajj,56,,normal,RSSSF
+200102-0154,Nejmeh,Hassan Al-Husseini,90,,normal,RSSSF
+200102-0155,Shabab Al-Sahel,Mahmoud Majid,21,,normal,RSSSF
+200102-0155,Shabab Al-Sahel,Mahmoud Majid,36,,normal,RSSSF
+200102-0155,Shabab Al-Sahel,Mahmoud Majid,41,,normal,RSSSF
+200102-0155,Shabab Al-Sahel,Mahmoud Majid,70,,normal,RSSSF
+200102-0155,Shabab Al-Sahel,Othman Saleh,77,,normal,RSSSF
+200102-0155,Racing Beirut,Jean-Claude Kamal,30,,normal,RSSSF
+200102-0157,Al-Ahed,Youssouf Al-Jawhari,33,,penalti,RSSSF
+200102-0157,Homenmen de Beirute,Hassan Ibrahim,31,,penalti,RSSSF
+200102-0158,Salam Zgharta,Ma'arouf Al-Na'amani,28,,contra,RSSSF
+200102-0158,Salam Zgharta,Rabih Othman,58,,normal,RSSSF
+200102-0158,Salam Zgharta,Ibrahim Youssouf,86,,normal,RSSSF
+200102-0158,Salam Zgharta,Sampakor Sisse,90,,normal,RSSSF
+200102-0159,Safa,Walid Al-Miri,85,,normal,RSSSF
+200102-0159,Nejmeh,Moussa Hojeij,13,,normal,RSSSF
+200102-0159,Nejmeh,Bilal Flayfel,17,,normal,RSSSF
+200102-0160,Al-Tadamon de Tiro,Nasrat Al-Jamal,18,,normal,RSSSF
+200102-0160,Al-Tadamon de Tiro,Imad Al-Miri,38,,normal,RSSSF
+200102-0160,Al-Tadamon de Tiro,Ghassan Showaikh,40,,normal,RSSSF
+200102-0160,Sagesse,Hassan Ayyoub,43,,penalti,RSSSF
+200102-0161,Al-Bourj,Fadl Al-Sayyed,40,,normal,RSSSF
+200102-0161,Al-Ansar de Beirute,Fadi Ghosson,17,,penalti,RSSSF
+200102-0162,Al-Bourj,Darlington Chigoze,40,,normal,RSSSF
+200102-0162,Al-Bourj,Hussein Tahhan,42,,normal,RSSSF
+200102-0162,Al-Bourj,Hussein Tahhan,75,,normal,RSSSF
+200102-0162,Racing Beirut,Imad Waked,58,,normal,RSSSF
+200102-0164,Al-Ahli de Saida,Madio Konati,86,,normal,RSSSF
+200102-0164,Al-Akha'a Al-Ahli,Zaher Al-Indari,30,,normal,RSSSF
+200102-0164,Al-Akha'a Al-Ahli,Mohamed Nasser,67,,normal,RSSSF
+200102-0165,Salam Zgharta,Moussa Boubakar,9,,normal,RSSSF
+200102-0165,Homenmen de Beirute,Gaghik Simonian,50,,normal,RSSSF
+200102-0165,Homenmen de Beirute,Hassan Ibrahim,61,,normal,RSSSF
+200102-0166,Sagesse,Paul Rustom,21,,normal,RSSSF
+200102-0166,Sagesse,Michel Gibran,86,,normal,RSSSF
+200102-0167,Al-Tadamon de Tiro,Kennedy Popoyeh,23,,penalti,RSSSF
+200102-0167,Al-Tadamon de Tiro,Ibrahim Manassri,83,,normal,RSSSF
+200102-0167,Al-Tadamon de Tiro,Nabil Ba'albaki,87,,normal,RSSSF
+200102-0168,Nejmeh,Eerol McPharlane,57,,normal,RSSSF
+200102-0168,Nejmeh,Eerol McPharlane,70,,normal,RSSSF
+200102-0168,Shabab Al-Sahel,Mahmoud Majid,6,,normal,RSSSF
+200102-0169,Homenetmen de Beirute,Vatche Bagdsarian,75,,normal,RSSSF
+200102-0169,Safa,Salomao Salha,58,,penalti,RSSSF
+200102-0169,Safa,Ahmed Al-Na'amani,79,,normal,RSSSF
+200102-0169,Safa,Youssouf Mohamed,87,,normal,RSSSF
+200102-0170,Homenmen de Beirute,Hassan Ibrahim,90,,normal,RSSSF
+200102-0171,Al-Ahed,Mahmoud Shahoud,17,,normal,RSSSF
+200102-0171,Al-Ahed,David Amanye,29,,normal,RSSSF
+200102-0171,Al-Ahed,David Amanye,39,,normal,RSSSF
+200102-0171,Al-Bourj,Kalil Watfa,77,,normal,RSSSF
+200102-0173,Sagesse,Fouad Hijazi,51,,normal,RSSSF
+200102-0173,Sagesse,Tommy Giacomeli,70,,normal,RSSSF
+200102-0174,Nejmeh,Bilal Flayfel,29,,normal,RSSSF
+200102-0174,Nejmeh,Abbas Atwi,73,,normal,RSSSF
+200102-0174,Nejmeh,Sarkis Abajian,77,,normal,RSSSF
+200102-0175,Al-Tadamon de Tiro,Youssouf Ba'albaki,6,,penalti,RSSSF
+200102-0175,Al-Tadamon de Tiro,Hassan Nasrallah,40,,normal,RSSSF
+200102-0175,Al-Tadamon de Tiro,Kennedy Popoyeh,56,,normal,RSSSF
+200102-0175,Al-Tadamon de Tiro,Haytham Zein,71,,normal,RSSSF
+200102-0175,Al-Tadamon de Tiro,Haytham Zein,77,,normal,RSSSF
+200102-0176,Shabab Al-Sahel,Mahmoud Majid,12,,normal,RSSSF
+200102-0177,Safa,Mohamed Salhab,38,,normal,RSSSF
+200102-0177,Safa,Mohamed Salhab,67,,normal,RSSSF
+200102-0177,Safa,Ahmed Al-Na'amani,56,,normal,RSSSF
+200102-0177,Al-Ahli de Saida,Ma'arouf Al-Na'amani,90,,penalti,RSSSF
+200102-0178,Al-Tadamon de Tiro,Kennedy Popoyeh,42,,normal,RSSSF
+200102-0178,Al-Tadamon de Tiro,Kennedy Popoyeh,43,,normal,RSSSF
+200102-0178,Al-Tadamon de Tiro,Faysal Antar,51,,normal,RSSSF
+200102-0178,Al-Tadamon de Tiro,Adham Ghaddar,89,,normal,RSSSF
+200102-0179,Salam Zgharta,Sampakor Sisse,21,,normal,RSSSF
+200102-0179,Salam Zgharta,Sampakor Sisse,59,,normal,RSSSF
+200102-0179,Salam Zgharta,Mohsen Nassif,30,,normal,RSSSF
+200102-0179,Al-Bourj,Darlington Chigoze,71,,normal,RSSSF
+200102-0179,Al-Bourj,Darlington Chigoze,75,,penalti,RSSSF
+200102-0180,Al-Akha'a Al-Ahli,Gilberto Dos Santos,45,,normal,RSSSF
+200102-0180,Al-Ansar de Beirute,David Nakid,43,,normal,RSSSF
+200102-0181,Racing Beirut,Jean-Claude Kamal,22,,normal,RSSSF
+200102-0181,Al-Ahed,Wissam Al-Hakim,3,,normal,RSSSF
+200102-0181,Al-Ahed,Youssouf Al-Jawhari,20,,normal,RSSSF
+200102-0181,Al-Ahed,Mahmoud Shahoud,55,,normal,RSSSF
+200102-0182,Sagesse,Mohamed Qassas,42,,normal,RSSSF
+200102-0182,Sagesse,Fouad Hijazi,90,,normal,RSSSF
+200102-0182,Nejmeh,Erol McPharlane,73,,normal,RSSSF
+200102-0182,Nejmeh,Bilal Flayfel,88,,normal,RSSSF
+200203-0001,Nejmeh,Youssouf Mezian,13,,contra,RSSSF
+200203-0001,Nejmeh,Mohamed Halawi,30,,normal,RSSSF
+200203-0001,Nejmeh,Mahmoud Majid,62,,normal,RSSSF
+200203-0001,Nejmeh,Yahya Hashem,75,,normal,RSSSF
+200203-0002,Olympic Beirut,Silvio Costa,51,,normal,RSSSF
+200203-0002,Sagesse,Marcelo Sander,61,,normal,RSSSF
+200203-0003,Al-Tadamon de Tiro,Darlington Chigodze,16,,normal,RSSSF
+200203-0003,Al-Tadamon de Tiro,Hamlet Makhtarian,33,,normal,RSSSF
+200203-0003,Al-Tadamon de Tiro,Haytham Zein,48,,normal,RSSSF
+200203-0004,Shabab Al-Sahel,Eid Al-Harakeh,67,,normal,RSSSF
+200203-0004,Al-Ahed,Ahmed Itani,5,,normal,RSSSF
+200203-0004,Al-Ahed,Ahmed Itani,23,,normal,RSSSF
+200203-0007,Al-Ahed,Boubacar Bah,47,,normal,RSSSF
+200203-0007,Al-Ahed,Mahmoud Shahoud,77,,normal,RSSSF
+200203-0007,Al-Tadamon de Tiro,Haytham Zein,16,,normal,RSSSF
+200203-0007,Al-Tadamon de Tiro,Riyadh Qobaissi,30,,normal,RSSSF
+200203-0008,Al-Mabarra,Mohamed Mortada,90,,normal,RSSSF
+200203-0008,Salam Zgharta,Rami Al-Hassan,86,,normal,RSSSF
+200203-0009,Al-Akha'a Al-Ahli,Andre Silva,39,,penalti,RSSSF
+200203-0010,Al-Ansar de Beirute,Peter Prospar,7,,normal,RSSSF
+200203-0010,Al-Ansar de Beirute,Peter Prospar,68,,normal,RSSSF
+200203-0010,Al-Ansar de Beirute,Peter Prospar,77,,normal,RSSSF
+200203-0010,Al-Ansar de Beirute,Fadi Ghosson,18,,normal,RSSSF
+200203-0010,Al-Ansar de Beirute,Fadi Ghosson,21,,normal,RSSSF
+200203-0010,Al-Ansar de Beirute,Hamza Al-Masry,87,,normal,RSSSF
+200203-0010,Shabab Al-Sahel,Salah Haddad,51,,normal,RSSSF
+200203-0011,Al-Bourj,Bilal Hammoud,90,,normal,RSSSF
+200203-0012,Nejmeh,Moussa Hojeij,9,,normal,RSSSF
+200203-0013,Al-Akha'a Al-Ahli,Andre Silva,88,,penalti,RSSSF
+200203-0013,Nejmeh,Gilberto Dos Santos,27,,normal,RSSSF
+200203-0013,Nejmeh,Gilberto Dos Santos,48,,normal,RSSSF
+200203-0013,Nejmeh,Mohamed Halawi,45,,normal,RSSSF
+200203-0014,Al-Mabarra,Madio Konati,41,,normal,RSSSF
+200203-0014,Al-Mabarra,Ali Ahmed,45,,normal,RSSSF
+200203-0015,Al-Ansar de Beirute,Peter Prospar,34,,normal,RSSSF
+200203-0015,Al-Tadamon de Tiro,Korken Yinkibarian,8,,normal,RSSSF
+200203-0016,Al-Ahed,Ahmed Itani,14,,normal,RSSSF
+200203-0017,Al-Bourj,Rami Qaddoura,13,,normal,RSSSF
+200203-0018,Olympic Beirut,Silvio Costa,2,,normal,RSSSF
+200203-0018,Olympic Beirut,Silvio Costa,36,,normal,RSSSF
+200203-0018,Olympic Beirut,Silvio Costa,48,,normal,RSSSF
+200203-0019,Al-Tadamon de Tiro,Oussama Haydar,10,,normal,RSSSF
+200203-0019,Al-Tadamon de Tiro,Riyadh Qobaissi,45,,normal,RSSSF
+200203-0019,Al-Tadamon de Tiro,Korken Yinkibarian,81,,penalti,RSSSF
+200203-0019,Al-Bourj,Kenneth Oliseh,3,,normal,RSSSF
+200203-0019,Al-Bourj,Kenneth Oliseh,65,,normal,RSSSF
+200203-0020,Al-Akha'a Al-Ahli,Khodor Hassan,64,,normal,RSSSF
+200203-0020,Salam Zgharta,Rami Al-Hassan,27,,normal,RSSSF
+200203-0020,Salam Zgharta,Ghassan Germanos,90,,normal,RSSSF
+200203-0021,Al-Ahed,Ali Al-Attar,61,,normal,RSSSF
+200203-0021,Al-Ahed,Ahmed Itani,77,,normal,RSSSF
+200203-0021,Nejmeh,Gilberto Dos Santos,13,,normal,RSSSF
+200203-0022,Sagesse,Paul Rustom,15,,normal,RSSSF
+200203-0022,Sagesse,Paul Rustom,56,,normal,RSSSF
+200203-0022,Sagesse,Marcelo Sander,73,,normal,RSSSF
+200203-0022,Al-Ansar de Beirute,Hassan Darwishe,90,,normal,RSSSF
+200203-0023,Al-Mabarra,Madio Konati,20,,normal,RSSSF
+200203-0023,Al-Mabarra,Madio Konati,60,,normal,RSSSF
+200203-0023,Shabab Al-Sahel,Hussein Ballout,11,,normal,RSSSF
+200203-0023,Shabab Al-Sahel,Hussein Ballout,45,,normal,RSSSF
+200203-0027,Salam Zgharta,Ghassan Germanos,39,,normal,RSSSF
+200203-0027,Al-Ahed,Bassam Assa'ad,55,,contra,RSSSF
+200203-0027,Al-Ahed,Ahmed Itani,61,,normal,RSSSF
+200203-0032,Olympic Beirut,Faysal Antar,28,,normal,RSSSF
+200203-0032,Al-Tadamon de Tiro,Korken Yinkibarian,7,,penalti,RSSSF
+200203-0032,Al-Tadamon de Tiro,Darlington Chigodze,49,,normal,RSSSF
+200203-0033,Sagesse,Youssoud Al-Jawhari,8,,normal,RSSSF
+200203-0033,Sagesse,Youssoud Al-Jawhari,36,,normal,RSSSF
+200203-0033,Sagesse,Tommy Giacomeli,57,,normal,RSSSF
+200203-0033,Al-Mabarra,Mahmoud Tahhan,86,,normal,RSSSF
+200203-0034,Al-Ansar de Beirute,Shadi Al-Shami,1,,normal,RSSSF
+200203-0034,Al-Ansar de Beirute,Shadi Al-Shami,24,,normal,RSSSF
+200203-0034,Al-Ansar de Beirute,Fadi Ghosson,50,,normal,RSSSF
+200203-0034,Al-Ansar de Beirute,Peter Prospar,16,,normal,RSSSF
+200203-0034,Al-Ansar de Beirute,Peter Prospar,69,,normal,RSSSF
+200203-0034,Salam Zgharta,Pierre Boyam,56,,normal,RSSSF
+200203-0034,Salam Zgharta,Pierre Boyam,87,,normal,RSSSF
+200203-0034,Salam Zgharta,Rami Al-Hassan,74,,penalti,RSSSF
+200203-0035,Al-Bourj,Tanko Saleh,60,,normal,RSSSF
+200203-0036,Al-Ahed,Ali Al-Attar,19,,normal,RSSSF
+200203-0037,Al-Bourj,Hussein Tahhan,14,,normal,RSSSF
+200203-0038,Al-Ahed,Mahmoud Shahoud,67,,normal,RSSSF
+200203-0038,Al-Ahed,Mahmoud Shahoud,90,,normal,RSSSF
+200203-0038,Al-Ahed,Ahmed Itani,87,,normal,RSSSF
+200203-0039,Salam Zgharta,Peter Boyam,60,,normal,RSSSF
+200203-0039,Salam Zgharta,Jad Mouawwadh,68,,normal,RSSSF
+200203-0039,Nejmeh,Mahmoud Majid,45,,normal,RSSSF
+200203-0039,Nejmeh,Mahmoud Majid,70,,normal,RSSSF
+200203-0039,Nejmeh,Abbas Atwi,65,,penalti,RSSSF
+200203-0040,Safa,Hassan Ibrahim,34,,normal,RSSSF
+200203-0040,Safa,Hassan Ibrahim,51,,penalti,RSSSF
+200203-0040,Sagesse,Fouad Hijazi,62,,normal,RSSSF
+200203-0040,Sagesse,Fouad Hijazi,90,,normal,RSSSF
+200203-0041,Al-Tadamon de Tiro,Korken Yinkibarian,36,,penalti,RSSSF
+200203-0041,Al-Tadamon de Tiro,Ibrahim Manasri,68,,normal,RSSSF
+200203-0041,Shabab Al-Sahel,Jardel,23,,normal,RSSSF
+200203-0041,Shabab Al-Sahel,Salah Haddad,86,,normal,RSSSF
+200203-0042,Olympic Beirut,Abbas Atwi,28,,normal,RSSSF
+200203-0042,Olympic Beirut,Mohamed Qassas,68,,normal,RSSSF
+200203-0134,Al-Mabarra,Ali Ahmed,7,,normal,RSSSF
+200203-0134,Al-Mabarra,Madio Konati,33,,normal,RSSSF
+200203-0134,Al-Mabarra,Madio Konati,67,,normal,RSSSF
+200203-0134,Al-Akha'a Al-Ahli,Luis Trentik,11,,normal,RSSSF
+200203-0135,Salam Zgharta,Pierre Boyam,31,,normal,RSSSF
+200203-0135,Al-Akha'a Al-Ahli,Luis Trentik,39,,normal,RSSSF
+200203-0135,Al-Akha'a Al-Ahli,Luis Trentik,55,,normal,RSSSF
+200203-0136,Al-Mabarra,Ali Dabbous,11,,normal,RSSSF
+200203-0136,Al-Mabarra,Ali Dabbous,14,,normal,RSSSF
+200203-0136,Al-Mabarra,Hassan Nasrallah,18,,normal,RSSSF
+200203-0136,Al-Mabarra,Ahmed Taha,44,,normal,RSSSF
+200203-0136,Al-Mabarra,Ali Ahmed,59,,normal,RSSSF
+200203-0136,Al-Mabarra,Ali Haydar,86,,normal,RSSSF
+200203-0137,Salam Zgharta,Jad Mouawwadh,19,,normal,RSSSF
+200203-0137,Salam Zgharta,Jad Mouawwadh,74,,normal,RSSSF
+200203-0137,Salam Zgharta,Pierre Boyam,21,,normal,RSSSF
+200203-0137,Al-Mabarra,Madio Konati,26,,penalti,RSSSF
+200203-0137,Al-Mabarra,Ali Ahmed,47,,normal,RSSSF
+200203-0137,Al-Mabarra,Rabih Al-Ghoul,48,,normal,RSSSF
+200203-0137,Al-Mabarra,Rabih Al-Ghoul,72,,normal,RSSSF
+200203-0137,Al-Mabarra,Ali Dabbous,90,,normal,RSSSF
+200203-0138,Al-Akha'a Al-Ahli,Mahmoud Wahbi,74,,normal,RSSSF
+200203-0138,Al-Bourj,Hassan Abdullah,11,,normal,RSSSF
+200203-0138,Al-Bourj,Bassel Hadid,38,,normal,RSSSF
+200203-0138,Al-Bourj,Mohamed Ghalayyini,55,,normal,RSSSF
+200203-0138,Al-Bourj,Hassan Meqdad,78,,normal,RSSSF
+200203-0139,Olympic Beirut,Edilson Silva,88,,normal,RSSSF
+200203-0140,Nejmeh,Gilberto Da Silva,23,,penalti,RSSSF
+200203-0140,Nejmeh,Mohamed Ghaddar,73,,normal,RSSSF
+200203-0140,Nejmeh,Moussa Hojeij,90,,penalti,RSSSF
+200203-0140,Al-Ahed,Mahmoud Shahoud,9,,normal,RSSSF
+200203-0140,Al-Ahed,Mahmoud Shahoud,48,,normal,RSSSF
+200203-0140,Al-Ahed,Ahmed Itani,57,,normal,RSSSF
+200203-0140,Al-Ahed,Boubacar Bah,61,,normal,RSSSF
+200203-0142,Nejmeh,Mohamed Ghaddar,29,,normal,RSSSF
+200203-0143,Al-Ahed,Ahmed Itani,43,,normal,RSSSF
+200203-0143,Al-Ahed,Bassem Marmar,53,,normal,RSSSF
+200203-0143,Al-Ahed,Ahmed Trad,86,,normal,RSSSF
+200203-0143,Al-Ahed,Ahmed Trad,87,,normal,RSSSF
+200203-0144,Nejmeh,Abbas Atwi,62,,normal,RSSSF
+200203-0144,Nejmeh,Mahmoud Majid,66,,normal,RSSSF
+200304-0001,Nejmeh,Mohamed Halawi,10,,normal,RSSSF
+200304-0001,Nejmeh,Moussa Hojeij,20,,normal,RSSSF
+200304-0001,Nejmeh,Mohamed Qassas,80,,normal,RSSSF
+200304-0001,Homenetmen de Beirute,Vartan Ghazarian,7,,normal,RSSSF
+200304-0002,Sagesse,Paul Rustom,4,,normal,RSSSF
+200304-0003,Olympic Beirut,Silvio Costa,25,,penalti,RSSSF
+200304-0004,Safa,Koder Ibrahim,14,,normal,RSSSF
+200304-0004,Safa,Koder Ibrahim,38,,normal,RSSSF
+200304-0004,Shabab Al-Sahel,Hussein Ballout,70,,normal,RSSSF
+200304-0004,Shabab Al-Sahel,Toufik Haydar,75,,normal,RSSSF
+200304-0005,Salam Zgharta,Mohammad Obeid,12,,normal,RSSSF
+200304-0005,Salam Zgharta,Mohsen Nassif,77,,normal,RSSSF
+200304-0005,Al-Ahed,Ali al Attar,23,,normal,RSSSF
+200304-0005,Al-Ahed,Bassem Marmar,62,,normal,RSSSF
+200304-0005,Al-Ahed,Mahmoud Chahoud,90,,normal,RSSSF
+200304-0006,Al-Mabarra,Madio Konati,10,,normal,RSSSF
+200304-0006,Al-Mabarra,Ali Ahmed,37,,normal,RSSSF
+200304-0006,Al-Ansar de Beirute,Mohamed Jawad,39,,normal,RSSSF
+200304-0006,Al-Ansar de Beirute,Malek Hassoun,89,,normal,RSSSF
+200304-0007,Nejmeh,Mohamed Halawi,12,,normal,RSSSF
+200304-0007,Nejmeh,Mohamed Qassas,45,,penalti,RSSSF
+200304-0007,Nejmeh,Ali Nasereddine,63,,normal,RSSSF
+200304-0007,Salam Zgharta,Jad Mouawwadh,82,,normal,RSSSF
+200304-0008,Shabab Al-Sahel,Hussein Ballout,81,,normal,RSSSF
+200304-0009,Al-Ahed,Ahmed Itani,26,,normal,RSSSF
+200304-0009,Al-Ahed,Riyadh Qobeissi,55,,normal,RSSSF
+200304-0010,Olympic Beirut,Mohamed Youssouf,79,,normal,RSSSF
+200304-0010,Olympic Beirut,Silvio Costa,85,,normal,RSSSF
+200304-0010,Homenetmen de Beirute,Vartan Ghazarian,17,,normal,RSSSF
+200304-0011,Sagesse,Mazen Jradi,21,,normal,RSSSF
+200304-0011,Sagesse,Mazen Jradi,55,,normal,RSSSF
+200304-0011,Sagesse,Tommy Giacomeli,80,,normal,RSSSF
+200304-0011,Al-Ansar de Beirute,Fadi Ghoson,64,,normal,RSSSF
+200304-0011,Al-Ansar de Beirute,Malek Hassoun,90,,normal,RSSSF
+200304-0012,Homenmen de Beirute,Adham Ghaddar,40,,normal,RSSSF
+200304-0012,Homenmen de Beirute,Adham Ghaddar,76,,normal,RSSSF
+200304-0012,Homenmen de Beirute,Jean-Caude Kamal,90,,contra,RSSSF
+200304-0014,Homenetmen de Beirute,Vartan Ghazarian,7,,normal,RSSSF
+200304-0014,Safa,Salomao Salha,68,,normal,RSSSF
+200304-0015,Al-Tadamon de Tiro,Hamid Basma,83,,normal,RSSSF
+200304-0015,Al-Tadamon de Tiro,Nasrat Al-Jamal,87,,normal,RSSSF
+200304-0016,Al-Mabarra,Ali Ahmed,16,,normal,RSSSF
+200304-0016,Al-Mabarra,Ali Ahmed,51,,normal,RSSSF
+200304-0016,Al-Mabarra,Madio Konati,45,,normal,RSSSF
+200304-0016,Nejmeh,Yahya Hashem,55,,normal,RSSSF
+200304-0016,Nejmeh,Gilberto Dos Santos,78,,normal,RSSSF
+200304-0016,Nejmeh,Moussa Hojeij,86,,normal,RSSSF
+200304-0017,Al-Ansar de Beirute,Abdullah Moussa,45,,normal,RSSSF
+200304-0017,Al-Ansar de Beirute,Mohamed Jawad,90,,normal,RSSSF
+200304-0017,Shabab Al-Sahel,Carlos Jose Sousa Silva,84,,normal,RSSSF
+200304-0018,Olympic Beirut,Abbas Atwi,17,,normal,RSSSF
+200304-0018,Olympic Beirut,Youssouf Mohamed,77,,normal,RSSSF
+200304-0019,Al-Ahed,Ahmed Itani,3,,normal,RSSSF
+200304-0020,Al-Tadamon de Tiro,Khodor Najde,47,,normal,RSSSF
+200304-0020,Al-Tadamon de Tiro,Haytham Zein,56,,normal,RSSSF
+200304-0020,Homenetmen de Beirute,Hagop Donabidian,53,,normal,RSSSF
+200304-0021,Homenmen de Beirute,Marwan Nakhle,4,,normal,RSSSF
+200304-0022,Safa,Ghassan Showaikh,2,,normal,RSSSF
+200304-0022,Safa,Ghassan Showaikh,10,,normal,RSSSF
+200304-0022,Salam Zgharta,Rami Al-Hassan,27,,normal,RSSSF
+200304-0023,Al-Mabarra,Ali Ahmed,3,,normal,RSSSF
+200304-0023,Al-Mabarra,Ali Ahmed,74,,penalti,RSSSF
+200304-0023,Al-Mabarra,Youssouf Mezian,9,,normal,RSSSF
+200304-0023,Al-Mabarra,Ali Dabbous,90,,normal,RSSSF
+200304-0024,Nejmeh,Gilberto Dos Santos,29,,penalti,RSSSF
+200304-0024,Nejmeh,Mohamed Ghaddar,89,,normal,RSSSF
+200304-0025,Al-Ansar de Beirute,Sami Al-Shoum,18,,normal,RSSSF
+200304-0025,Al-Ansar de Beirute,Abdullah Moussa,36,,normal,RSSSF
+200304-0025,Al-Ansar de Beirute,Abdullah Moussa,73,,normal,RSSSF
+200304-0025,Homenetmen de Beirute,Tero Kehyeyan,81,,penalti,RSSSF
+200304-0025,Homenetmen de Beirute,Artur Kosherian,89,,normal,RSSSF
+200304-0026,Al-Ahed,Ali Al-Attar,38,,normal,RSSSF
+200304-0026,Al-Ahed,Ahmed Itani,41,,normal,RSSSF
+200304-0026,Al-Ahed,Gholam Ghader,90,,normal,RSSSF
+200304-0026,Homenmen de Beirute,Marwan Nakhle,47,,normal,RSSSF
+200304-0027,Nejmeh,Errol McPharlane,90,,normal,RSSSF
+200304-0028,Olympic Beirut,Abbas Atwi,30,,normal,RSSSF
+200304-0028,Olympic Beirut,Hussein Ollaiq,75,,normal,RSSSF
+200304-0028,Olympic Beirut,Edilson Da Silva,54,,normal,RSSSF
+200304-0028,Olympic Beirut,Youssouf Ba'albaki,79,,normal,RSSSF
+200304-0028,Sagesse,Tommy Giacomeli,90,,normal,RSSSF
+200304-0029,Salam Zgharta,Youssouf Hijazi,60,,contra,RSSSF
+200304-0029,Salam Zgharta,Rami Al-Hassan,90,,normal,RSSSF
+200304-0030,Al-Mabarra,Ali Ahmed,35,,normal,RSSSF
+200304-0030,Safa,Ghassan Showaikh,29,,normal,RSSSF
+200304-0031,Sagesse,Walid Shehade,33,,normal,RSSSF
+200304-0031,Safa,Khodor Ibrahim,23,,normal,RSSSF
+200304-0031,Safa,Ghassan Showaikh,72,,normal,RSSSF
+200304-0032,Al-Ahed,Ali Al-Attar,32,,normal,RSSSF
+200304-0032,Al-Ahed,Mahmoud Shahoud,34,,normal,RSSSF
+200304-0032,Al-Ahed,Mahmoud Shahoud,49,,normal,RSSSF
+200304-0032,Al-Ahed,Gholam Ghader,71,,normal,RSSSF
+200304-0032,Homenetmen de Beirute,Artur Kosherian,90,,normal,RSSSF
+200304-0035,Al-Tadamon de Tiro,Haytham Zein,75,,normal,RSSSF
+200304-0035,Al-Tadamon de Tiro,Khodor Najde,86,,normal,RSSSF
+200304-0036,Nejmeh,Mohamed Qassas,19,,normal,RSSSF
+200304-0036,Nejmeh,Mohamed Qassas,60,,penalti,RSSSF
+200304-0036,Nejmeh,Mohamed Qassas,64,,normal,RSSSF
+200304-0036,Nejmeh,Moussa Hojeij,50,,normal,RSSSF
+200304-0036,Nejmeh,Errol McPharlane,75,,normal,RSSSF
+200304-0036,Nejmeh,Mohamed Halawi,77,,normal,RSSSF
+200304-0037,Shabab Al-Sahel,Hussein Ballout,53,,normal,RSSSF
+200304-0037,Shabab Al-Sahel,Hussein Ballout,78,,normal,RSSSF
+200304-0037,Shabab Al-Sahel,Bassem Nehme,82,,normal,RSSSF
+200304-0037,Salam Zgharta,Francois Kharma,59,,normal,RSSSF
+200304-0037,Salam Zgharta,Muhsin Nassif,67,,normal,RSSSF
+200304-0037,Salam Zgharta,Bourtos Karam,90,,normal,RSSSF
+200304-0038,Olympic Beirut,Edilson Da Silva,78,,normal,RSSSF
+200304-0038,Olympic Beirut,Hussein Ollaiq,80,,normal,RSSSF
+200304-0039,Homenmen de Beirute,Kenneth,90,,contra,RSSSF
+200304-0039,Al-Mabarra,Ali Ahmed,43,,normal,RSSSF
+200304-0040,Homenetmen de Beirute,Artur Kkosherian,19,,normal,RSSSF
+200304-0040,Homenetmen de Beirute,Hagop Donabidian,35,,normal,RSSSF
+200304-0040,Sagesse,Paul Rustom,27,,normal,RSSSF
+200304-0041,Nejmeh,Mohamed Qassas,9,,normal,RSSSF
+200304-0041,Nejmeh,Ali Nasereddine,26,,normal,RSSSF
+200304-0041,Nejmeh,Ala'a Shahine,64,,normal,RSSSF
+200304-0041,Nejmeh,Mohamed Ghaddar,84,,normal,RSSSF
+200304-0042,Al-Ahed,Mahmoud Shahoud,47,,normal,RSSSF
+200304-0043,Homenetmen de Beirute,Toufiq Haydar,12,,contra,RSSSF
+200304-0043,Homenetmen de Beirute,Hagop Donabidian,51,,normal,RSSSF
+200304-0043,Homenetmen de Beirute,Vartan Ghazarian,68,,normal,RSSSF
+200304-0043,Shabab Al-Sahel,Hussein Ballout,7,,normal,RSSSF
+200304-0043,Shabab Al-Sahel,Luiz Fernandez,13,,normal,RSSSF
+200304-0043,Shabab Al-Sahel,Jardel,83,,normal,RSSSF
+200304-0043,Shabab Al-Sahel,Jardel,86,,normal,RSSSF
+200304-0044,Al-Ahed,Issam Ayyoub,68,,normal,RSSSF
+200304-0044,Safa,Salomao Salha,89,,normal,RSSSF
+200304-0045,Sagesse,Youssouf Al-Jawhari,30,,normal,RSSSF
+200304-0046,Salam Zgharta,Abdulfattah Al-Samad,23,,normal,RSSSF
+200304-0046,Al-Mabarra,Madio Konati,34,,normal,RSSSF
+200304-0047,Olympic Beirut,Krekor Alozian,2,,normal,RSSSF
+200304-0047,Al-Tadamon de Tiro,Haytham Zein,3,,normal,RSSSF
+200304-0047,Al-Tadamon de Tiro,Haytham Zein,43,,normal,RSSSF
+200304-0048,Al-Ansar de Beirute,Abdullah Moussa,79,,normal,RSSSF
+200304-0048,Nejmeh,Hussein Daher,42,,normal,RSSSF
+200304-0048,Nejmeh,Abbas Atwi,68,,normal,RSSSF
+200304-0049,Al-Mabarra,Madio Konati,76,,normal,RSSSF
+200304-0050,Homenmen de Beirute,Kaghik Simonian,55,,normal,RSSSF
+200304-0051,Safa,Zaher Al-Indari,51,,normal,RSSSF
+200304-0051,Safa,Walid Al-Miri,90,,normal,RSSSF
+200304-0051,Al-Tadamon de Tiro,Ibrahim Manasri,86,,normal,RSSSF
+200304-0052,Nejmeh,Mohamed Halawi,76,,normal,RSSSF
+200304-0052,Al-Ahed,Bilal Najjarine,13,,contra,RSSSF
+200304-0052,Al-Ahed,Issam Ayyoub,16,,normal,RSSSF
+200304-0053,Salam Zgharta,Levon Khashadorian,48,,contra,RSSSF
+200304-0053,Salam Zgharta,Rami Al-Hassan,69,,normal,RSSSF
+200304-0053,Homenetmen de Beirute,Samuel Boghossian,80,,normal,RSSSF
+200304-0054,Olympic Beirut,Pierre Issa,26,,normal,RSSSF
+200304-0055,Al-Mabarra,Madio Konati,83,,normal,RSSSF
+200304-0056,Al-Ahed,Boubacar Bah,51,,normal,RSSSF
+200304-0056,Olympic Beirut,Krekor Alozian,49,,normal,RSSSF
+200304-0057,Salam Zgharta,Francois Kharma,24,,normal,RSSSF
+200304-0057,Salam Zgharta,Wael Mouawwadh,60,,normal,RSSSF
+200304-0058,Al-Tadamon de Tiro,Haytham Zein,82,,penalti,RSSSF
+200304-0058,Al-Ansar de Beirute,Abdullah Moussa,6,,normal,RSSSF
+200304-0058,Al-Ansar de Beirute,Fadi Ghosson,8,,normal,RSSSF
+200304-0058,Al-Ansar de Beirute,Ahmed Al-Shoum,14,,normal,RSSSF
+200304-0059,Nejmeh,Abbas Atwi,4,,normal,RSSSF
+200304-0059,Nejmeh,Mohamed Qassas,41,,normal,RSSSF
+200304-0059,Nejmeh,Marko Ivankovic,70,,normal,RSSSF
+200304-0059,Nejmeh,Errol McPharlane,90,,normal,RSSSF
+200304-0060,Shabab Al-Sahel,Fadhl Al-Sayyed,73,,normal,RSSSF
+200304-0060,Sagesse,Paul Rustom,55,,normal,RSSSF
+200304-0061,Sagesse,Paul Rustom,45,,normal,RSSSF
+200304-0061,Salam Zgharta,Michel Gibran,49,,contra,RSSSF
+200304-0062,Al-Ahed,Ali Al-Attar,33,,normal,RSSSF
+200304-0063,Al-Ansar de Beirute,Abbas Saleh,78,,normal,RSSSF
+200304-0063,Safa,Salomao Salha,42,,normal,RSSSF
+200304-0064,Al-Mabarra,Madio Konati,39,,normal,RSSSF
+200304-0064,Shabab Al-Sahel,Hussein Ballout,88,,normal,RSSSF
+200304-0064,Shabab Al-Sahel,Abdulrahman Al-Moussaoui,90,,normal,RSSSF
+200304-0065,Nejmeh,Mohamed Halawi,49,,normal,RSSSF
+200304-0065,Nejmeh,Ali Naserreddine,56,,normal,RSSSF
+200304-0067,Al-Tadamon de Tiro,Qassem Daher,22,,normal,RSSSF
+200304-0067,Al-Tadamon de Tiro,Haytham Zein,57,,normal,RSSSF
+200304-0067,Olympic Beirut,Silvio Costa,17,,normal,RSSSF
+200304-0067,Olympic Beirut,Abbas Atwi,55,,normal,RSSSF
+200304-0067,Olympic Beirut,Marcilio Silva,79,,normal,RSSSF
+200304-0068,Nejmeh,Errol McPharlane,6,,normal,RSSSF
+200304-0068,Nejmeh,Errol McPharlane,42,,normal,RSSSF
+200304-0068,Nejmeh,Mohamed Halawi,34,,normal,RSSSF
+200304-0068,Nejmeh,Mohamed Halawi,38,,normal,RSSSF
+200304-0068,Nejmeh,Mohamed Qassas,51,,normal,RSSSF
+200304-0068,Nejmeh,Mohamed Qassas,61,,normal,RSSSF
+200304-0068,Nejmeh,Mohamed Qassas,68,,normal,RSSSF
+200304-0068,Homenetmen de Beirute,Karen Barsekhian,71,,normal,RSSSF
+200304-0069,Al-Ahed,Ahmed Itani,90,,normal,RSSSF
+200304-0070,Safa,Hassan Ibrahim,45,,normal,RSSSF
+200304-0070,Safa,Salomao Salha,84,,normal,RSSSF
+200304-0070,Al-Ansar de Beirute,Ahmed Al-Shoum,15,,normal,RSSSF
+200304-0070,Al-Ansar de Beirute,Fadi Ghosson,66,,normal,RSSSF
+200304-0072,Sagesse,Hassan Nasrallah,3,,normal,RSSSF
+200304-0072,Sagesse,Youssouf Al-Jawhari,30,,normal,RSSSF
+200304-0073,Nejmeh,Mohamed Halawi,11,,normal,RSSSF
+200304-0073,Nejmeh,Mohamed Qassas,13,,normal,RSSSF
+200304-0073,Nejmeh,Mohamed Qassas,17,,normal,RSSSF
+200304-0073,Nejmeh,Errol McPharlane,89,,normal,RSSSF
+200304-0074,Al-Tadamon de Tiro,Haytham Zein,26,,normal,RSSSF
+200304-0074,Al-Tadamon de Tiro,Oussama Haydar,40,,normal,RSSSF
+200304-0074,Al-Ahed,Mahmoud Shahoud,16,,normal,RSSSF
+200304-0074,Al-Ahed,Boubacar Bah,67,,normal,RSSSF
+200304-0075,Al-Ansar de Beirute,Abdullah Moussa,90,,normal,RSSSF
+200304-0076,Salam Zgharta,Jad Mouawwadh,83,,normal,RSSSF
+200304-0077,Shabab Al-Sahel,Hussein Ballout,84,,normal,RSSSF
+200304-0077,Shabab Al-Sahel,Jardel,90,,normal,RSSSF
+200304-0077,Safa,Ghassan Showaikh,21,,normal,RSSSF
+200304-0077,Safa,Ghassan Showaikh,50,,normal,RSSSF
+200304-0077,Safa,Ghassan Showaikh,88,,normal,RSSSF
+200304-0077,Safa,Hassan Ibrahim,62,,normal,RSSSF
+200304-0078,Sagesse,Paul Rustom,70,,normal,RSSSF
+200304-0078,Al-Mabarra,Youssouf Mezian,35,,normal,RSSSF
+200304-0078,Al-Mabarra,Ali Ahmed,45,,normal,RSSSF
+200304-0079,Safa,Ghassan Showaikh,25,,normal,RSSSF
+200304-0079,Safa,Ghassan Showaikh,71,,penalti,RSSSF
+200304-0079,Homenetmen de Beirute,Tero Kehyeyan,67,,normal,RSSSF
+200304-0080,Sagesse,Walid Shehade,23,,normal,RSSSF
+200304-0080,Sagesse,Youssouf Al-Jawhari,68,,normal,RSSSF
+200304-0080,Sagesse,Tommy Giacomeli,83,,normal,RSSSF
+200304-0080,Al-Ahed,Boubacar Bah,11,,normal,RSSSF
+200304-0080,Al-Ahed,Mahmoud Shahoud,31,,normal,RSSSF
+200304-0080,Al-Ahed,Mahmoud Shahoud,42,,normal,RSSSF
+200304-0081,Homenmen de Beirute,Ja'afar Mersel,38,,normal,RSSSF
+200304-0082,Olympic Beirut,Youssouf Mohamed,18,,normal,RSSSF
+200304-0082,Olympic Beirut,Edilson Da Silva,33,,normal,RSSSF
+200304-0082,Olympic Beirut,Edilson Da Silva,61,,normal,RSSSF
+200304-0082,Al-Ansar de Beirute,Abbas Saleh,79,,normal,RSSSF
+200304-0083,Nejmeh,Mohamed Qassas,14,,penalti,RSSSF
+200304-0083,Nejmeh,Moussa Hojeij,53,,normal,RSSSF
+200304-0083,Nejmeh,Abbas Atwi,85,,normal,RSSSF
+200304-0083,Al-Tadamon de Tiro,Hassan Nasrallah,78,,normal,RSSSF
+200304-0085,Olympic Beirut,Edilson Da Silva,90,,normal,RSSSF
+200304-0085,Shabab Al-Sahel,Fadhl Al-Sayyed,33,,normal,RSSSF
+200304-0086,Sagesse,Paul Rustom,68,,normal,RSSSF
+200304-0086,Sagesse,Tommy Giacolemi,86,,normal,RSSSF
+200304-0086,Nejmeh,Moussa Hojeij,44,,normal,RSSSF
+200304-0086,Nejmeh,Mohamed Qassas,61,,normal,RSSSF
+200304-0086,Nejmeh,Ali Nassereddine,74,,normal,RSSSF
+200304-0086,Nejmeh,Ali Nassereddine,82,,normal,RSSSF
+200304-0087,Homenetmen de Beirute,Artur Kosherian,83,,normal,RSSSF
+200304-0088,Salam Zgharta,Jad Mouawwadh,54,,normal,RSSSF
+200304-0088,Salam Zgharta,Rami Al-Hassan,80,,normal,RSSSF
+200304-0088,Al-Tadamon de Tiro,Nasrat Al-Jamal,13,,normal,RSSSF
+200304-0088,Al-Tadamon de Tiro,Nasrat Al-Jamal,30,,normal,RSSSF
+200304-0088,Al-Tadamon de Tiro,Nasrat Al-Jamal,52,,normal,RSSSF
+200304-0088,Al-Tadamon de Tiro,Haytham Zein,58,,normal,RSSSF
+200304-0089,Al-Ahed,Mahmoud Shahoud,32,,normal,RSSSF
+200304-0090,Shabab Al-Sahel,Hussein Ballout,41,,normal,RSSSF
+200304-0091,Al-Tadamon de Tiro,Haytham Zein,9,,normal,RSSSF
+200304-0091,Al-Tadamon de Tiro,Nasrat Al-Jamal,20,,normal,RSSSF
+200304-0091,Al-Tadamon de Tiro,Ibrahim Bitar,64,,normal,RSSSF
+200304-0091,Safa,Ghassan Showaikh,12,,normal,RSSSF
+200304-0091,Safa,Salomao Salha,24,,normal,RSSSF
+200304-0091,Safa,Zaher Al-Indari,42,,normal,RSSSF
+200304-0091,Safa,Khodor Salameh,82,,normal,RSSSF
+200304-0092,Homenetmen de Beirute,Tero Kehyeyan,4,,normal,RSSSF
+200304-0092,Homenetmen de Beirute,Artur Kosherian,8,,normal,RSSSF
+200304-0092,Homenetmen de Beirute,Artur Kosherian,42,,normal,RSSSF
+200304-0092,Homenetmen de Beirute,Artur Kosherian,52,,penalti,RSSSF
+200304-0092,Olympic Beirut,Abbas Atwi,43,,normal,RSSSF
+200304-0092,Olympic Beirut,Amir Al-Haf,55,,normal,RSSSF
+200304-0092,Olympic Beirut,Pierre Eissa,66,,normal,RSSSF
+200304-0093,Nejmeh,Mohamed Qassas,69,,normal,RSSSF
+200304-0093,Nejmeh,Errol McPharlane,80,,normal,RSSSF
+200304-0093,Nejmeh,Ali Nassereddine,90,,normal,RSSSF
+200304-0094,Salam Zgharta,Mohamed Obaid,78,,penalti,RSSSF
+200304-0094,Sagesse,Paul Rustom,16,,normal,RSSSF
+200304-0094,Sagesse,Youssouf Al-Jawhari,90,,penalti,RSSSF
+200304-0095,Shabab Al-Sahel,Hussein Ballout,43,,penalti,RSSSF
+200304-0095,Nejmeh,Abbas Atwi,3,,normal,RSSSF
+200304-0095,Nejmeh,Moussa Hojeij,12,,normal,RSSSF
+200304-0095,Nejmeh,Mohamed Qassas,17,,normal,RSSSF
+200304-0095,Nejmeh,Mohamed Qassas,65,,normal,RSSSF
+200304-0095,Nejmeh,Mohamed Qassas,90,,normal,RSSSF
+200304-0095,Nejmeh,Khaled Hamiyyeh,40,,normal,RSSSF
+200304-0095,Nejmeh,Sarkis Abajian,70,,normal,RSSSF
+200304-0095,Nejmeh,Wahid Fattal,80,,penalti,RSSSF
+200304-0096,Olympic Beirut,Edilson Da Silva,8,,normal,RSSSF
+200304-0096,Olympic Beirut,Abbas Atwi,15,,normal,RSSSF
+200304-0096,Olympic Beirut,Abbas Atwi,30,,normal,RSSSF
+200304-0096,Olympic Beirut,Youssouf Ba'albaki,67,,normal,RSSSF
+200304-0096,Olympic Beirut,Youssouf Mohamed,82,,normal,RSSSF
+200304-0096,Homenmen de Beirute,Gaghik Simonian,40,,normal,RSSSF
+200304-0097,Al-Mabarra,Ali Ahmed,14,,normal,RSSSF
+200304-0097,Al-Tadamon de Tiro,Haytham Zein,69,,normal,RSSSF
+200304-0097,Al-Tadamon de Tiro,Haytham Zein,86,,penalti,RSSSF
+200304-0098,Homenetmen de Beirute,Hagop Donabidian,71,,normal,RSSSF
+200304-0098,Homenetmen de Beirute,Mheir Barbarian,84,,normal,RSSSF
+200304-0098,Al-Ahed,Gholam Ghader,61,,normal,RSSSF
+200304-0098,Al-Ahed,Ahmed Trad,66,,normal,RSSSF
+200304-0098,Al-Ahed,Mahmoud Shahoud,79,,normal,RSSSF
+200304-0098,Al-Ahed,Mahmoud Shahoud,90,,normal,RSSSF
+200304-0100,Safa,Salomao Salha,1,,normal,RSSSF
+200304-0100,Sagesse,Paul Rustom,24,,normal,RSSSF
+200304-0101,Safa,Saadallah Badawi,40,,normal,RSSSF
+200304-0101,Safa,Khodor Salameh,76,,normal,RSSSF
+200304-0102,Homenetmen de Beirute,Artur Kosherian,89,,normal,RSSSF
+200304-0103,Safa,Zaher Al-Indari,70,,normal,RSSSF
+200304-0103,Al-Ahed,Mahmoud Shahoud,11,,normal,RSSSF
+200304-0103,Al-Ahed,Abbas Khalifa,30,,normal,RSSSF
+200304-0104,Al-Mabarra,Madio Konati,42,,normal,RSSSF
+200304-0104,Al-Mabarra,Ali Ahmed,49,,normal,RSSSF
+200304-0105,Al-Ansar de Beirute,Zoheir Morad,23,,normal,RSSSF
+200304-0107,Salam Zgharta,Francois Kharma,58,,normal,RSSSF
+200304-0107,Nejmeh,Moussa Hojeij,44,,normal,RSSSF
+200304-0108,Homenmen de Beirute,Ja'afar Mersel,57,,normal,RSSSF
+200304-0109,Nejmeh,Mohamed Qassas,7,,penalti,RSSSF
+200304-0109,Nejmeh,Mohamed Halawi,49,,normal,RSSSF
+200304-0109,Safa,Hussein Daher,90,,contra,RSSSF
+200304-0110,Shabab Al-Sahel,Sha'abane Hamade,21,,normal,RSSSF
+200304-0110,Shabab Al-Sahel,Luiz Fernandez,86,,penalti,RSSSF
+200304-0110,Homenmen de Beirute,Ja'afar Mersel,42,,normal,RSSSF
+200304-0111,Al-Tadamon de Tiro,Nasrat Al-Jamal,60,,normal,RSSSF
+200304-0111,Sagesse,Youssouf Al-Jawhari,83,,normal,RSSSF
+200304-0112,Homenetmen de Beirute,Artur Kosherian,60,,normal,RSSSF
+200304-0112,Al-Ansar de Beirute,Milos Manolovic,87,,normal,RSSSF
+200304-0113,Al-Mabarra,Ali Ahmed,10,,normal,RSSSF
+200304-0114,Salam Zgharta,Mohamed Obaid,14,,normal,RSSSF
+200304-0115,Olympic Beirut,Marcilio Silva,76,,normal,RSSSF
+200304-0115,Olympic Beirut,Ali Mtayrek,87,,penalti,RSSSF
+200304-0115,Al-Ahed,Mahmoud Shahoud,55,,normal,RSSSF
+200304-0116,Nejmeh,Mohamed Qassas,9,,normal,RSSSF
+200304-0116,Nejmeh,Mohamed Qassas,24,,normal,RSSSF
+200304-0116,Nejmeh,Moussa Hojeij,51,,normal,RSSSF
+200304-0116,Al-Mabarra,Ali Ahmed,12,,normal,RSSSF
+200304-0117,Al-Ansar de Beirute,Ahmed Al-Shoum,68,,normal,RSSSF
+200304-0117,Al-Ansar de Beirute,Milos Manolovic,79,,normal,RSSSF
+200304-0117,Sagesse,Fouad Hijazi,44,,normal,RSSSF
+200304-0118,Homenmen de Beirute,Daniel Al-A'awar,10,,normal,RSSSF
+200304-0119,Shabab Al-Sahel,Jardel,9,,normal,RSSSF
+200304-0119,Shabab Al-Sahel,Luiz Fernandez,9,,normal,RSSSF
+200304-0119,Shabab Al-Sahel,Ahmed Al-Soufi,46,,normal,RSSSF
+200304-0119,Shabab Al-Sahel,Ahmed Al-Soufi,70,,normal,RSSSF
+200304-0119,Shabab Al-Sahel,Hussein Baallout,69,,normal,RSSSF
+200304-0119,Shabab Al-Sahel,Ali Awada,90,,normal,RSSSF
+200304-0119,Homenetmen de Beirute,Hagop Donabidian,19,,normal,RSSSF
+200304-0119,Homenetmen de Beirute,Artur Kosherian,40,,normal,RSSSF
+200304-0119,Homenetmen de Beirute,Artur Kosherian,58,,penalti,RSSSF
+200304-0119,Homenetmen de Beirute,Artur Kosherian,76,,normal,RSSSF
+200304-0120,Salam Zgharta,Jad Mouawwadh,69,,normal,RSSSF
+200304-0120,Safa,Ghassan Showaikh,71,,normal,RSSSF
+200304-0121,Safa,Walid al Miri,75,,normal,RSSSF
+200304-0121,Al-Mabarra,Ali Ahmad,60,,normal,RSSSF
+200304-0122,Al-Ahed,Mahmoud Chahoud,60,,normal,RSSSF
+200304-0122,Al-Ahed,Abou Baker Bah,62,,normal,RSSSF
+200304-0122,Al-Ahed,Abou Baker Bah,70,,normal,RSSSF
+200304-0122,Al-Ahed,Ahmad Itani,86,,normal,RSSSF
+200304-0124,Homenmen de Beirute,Armen Bedikian,45,,normal,RSSSF
+200304-0124,Sagesse,Paul Roustom,16,,normal,RSSSF
+200304-0124,Sagesse,Paul Roustom,58,,penalti,RSSSF
+200304-0124,Sagesse,Tomy Giacomelly,83,,normal,RSSSF
+200304-0125,Al-Ansar de Beirute,Mohammad Jawad,42,,normal,RSSSF
+200304-0125,Al-Ansar de Beirute,Dani Nahle,47,,normal,RSSSF
+200304-0125,Al-Ansar de Beirute,Ahmad al Choum,90,2,normal,RSSSF
+200304-0126,Al-Tadamon de Tiro,Haitam Zein,3,,normal,RSSSF
+200304-0126,Al-Tadamon de Tiro,Haitam Zein,90,3,normal,RSSSF
+200304-0126,Al-Tadamon de Tiro,Hamid Basma,61,,normal,RSSSF
+200304-0126,Al-Tadamon de Tiro,Hamid Basma,90,2,normal,RSSSF
+200304-0127,Al-Mabarra,Madio Konati,24,,normal,RSSSF
+200304-0127,Al-Mabarra,Madio Konati,75,,normal,RSSSF
+200304-0127,Al-Mabarra,Ali al Atat,52,,normal,RSSSF
+200304-0127,Al-Mabarra,Ali Ahmad,67,,normal,RSSSF
+200304-0127,Salam Zgharta,Mohammad Obeid,12,,normal,RSSSF
+200304-0127,Salam Zgharta,Bassam Asaad,74,,normal,RSSSF
+200304-0128,Sagesse,Tomy Giacomelly,25,,normal,RSSSF
+200304-0128,Sagesse,Tomy Giacomelly,77,,normal,RSSSF
+200304-0129,Al-Ansar de Beirute,Fadi Ghossen,18,,normal,RSSSF
+200304-0129,Al-Tadamon de Tiro,Kassem Daher,19,,normal,RSSSF
+200304-0130,Olympic Beirut,Walid al Miri,80,,penalti,RSSSF
+200304-0130,Safa,Ahmad Nohmani,76,,normal,RSSSF
+200304-0131,Homenmen de Beirute,Daniel al Ahwar,62,,normal,RSSSF
+200304-0131,Homenmen de Beirute,Gagik Simoyan,81,,normal,RSSSF
+200304-0131,Homenmen de Beirute,Gagik Simoyan,88,,penalti,RSSSF
+200304-0131,Homenetmen de Beirute,Arthur Kotcharian,3,,normal,RSSSF
+200304-0131,Homenetmen de Beirute,Arthur Kotcharian,45,,normal,RSSSF
+200304-0131,Homenetmen de Beirute,Arthur Kotcharian,88,,normal,RSSSF
+200304-0132,Nejmeh,Moussa Hojeij,51,,normal,RSSSF
+200304-0132,Al-Ahed,Ahmad Trad,4,,normal,RSSSF
+200304-0132,Al-Ahed,Mohammad Halawi,20,,contra,RSSSF
+200405-0001,Al-Akha'a Al-Ahli,Newton De Oliveira,19,,normal,RSSSF
+200405-0001,Olympic Beirut,Abbas Atwi,53,,normal,RSSSF
+200405-0002,Al-Tadamon de Tiro,Hussein Hassoun,83,,normal,RSSSF
+200405-0002,Safa,Mustapha Zoayter,30,,normal,RSSSF
+200405-0003,Al-Mabarra,Jerome Randolph,61,,normal,RSSSF
+200405-0004,Al-Ansar de Beirute,Mohamed Jawad,17,,normal,RSSSF
+200405-0004,Al-Ansar de Beirute,Mahmoud Shahoud,25,,normal,RSSSF
+200405-0004,Al-Ansar de Beirute,Mahmoud Shahoud,26,,normal,RSSSF
+200405-0004,Al-Ansar de Beirute,Mahmoud Shahoud,71,,normal,RSSSF
+200405-0004,Al-Ansar de Beirute,Hassan Hassan,56,,normal,RSSSF
+200405-0005,Al-Ahed,Jamal Khalifa,86,,normal,RSSSF
+200405-0006,Olympic Beirut,Wagner Dos Santos,10,,normal,RSSSF
+200405-0006,Olympic Beirut,Abbas Atwi,48,,normal,RSSSF
+200405-0006,Olympic Beirut,Faysal Antar,59,,normal,RSSSF
+200405-0007,Safa,Walid Al-Miri,41,,normal,RSSSF
+200405-0007,Safa,Ramez Dioub,45,,normal,RSSSF
+200405-0007,Safa,Ghassan Showaikh,78,,normal,RSSSF
+200405-0007,Safa,Ghassan Showaikh,88,,normal,RSSSF
+200405-0007,Shabab Al-Sahel,Bassem Azar,4,,normal,RSSSF
+200405-0007,Shabab Al-Sahel,Hassanein Daaboul,90,,normal,RSSSF
+200405-0008,Al-Ahed,Ali Al-Attar,34,,normal,RSSSF
+200405-0008,Al-Ahed,Ali Al-Attar,53,,normal,RSSSF
+200405-0008,Al-Ahed,Oussama Haydar,45,,normal,RSSSF
+200405-0008,Al-Ahed,Bassem Marmar,46,,normal,RSSSF
+200405-0009,Sagesse,Marcelio,27,,normal,RSSSF
+200405-0009,Al-Mabarra,Ali Ahmed,26,,normal,RSSSF
+200405-0009,Al-Mabarra,Rani Assaad,90,,normal,RSSSF
+200405-0010,Nejmeh,Mohamed Qassas,43,,normal,RSSSF
+200405-0010,Nejmeh,Mohamed Qassas,52,,normal,RSSSF
+200405-0010,Nejmeh,Moussa Hojeij,47,,normal,RSSSF
+200405-0010,Nejmeh,Ali Wassef Mohamed,53,,normal,RSSSF
+200405-0010,Nejmeh,Osman Safani,54,,normal,RSSSF
+200405-0010,Nejmeh,Mohamed Halawi,90,,normal,RSSSF
+200405-0011,Al-Rayyan de Sarafand,Mohamed Qabbout,27,,normal,RSSSF
+200405-0011,Al-Ansar de Beirute,Mahmoud Shahoud,65,,normal,RSSSF
+200405-0011,Al-Ansar de Beirute,Wassim Abdulhadi,82,,normal,RSSSF
+200405-0012,Al-Akha'a Al-Ahli,Peter Prospar,45,,normal,RSSSF
+200405-0012,Nejmeh,Mohamed Qassas,10,,normal,RSSSF
+200405-0012,Nejmeh,Mohamed Qassas,48,,normal,RSSSF
+200405-0012,Nejmeh,Mohamed Qassas,55,,normal,RSSSF
+200405-0012,Nejmeh,Mohamed Qassas,75,,penalti,RSSSF
+200405-0013,Al-Ahed,Youssouf Hijazi,38,,contra,RSSSF
+200405-0013,Al-Ahed,Armen Shahgeldian,43,,normal,RSSSF
+200405-0013,Al-Ahed,Issam Ayyoub,64,,normal,RSSSF
+200405-0014,Shabab Al-Sahel,Bassem Azar,35,,normal,RSSSF
+200405-0014,Shabab Al-Sahel,Ahmed Al-Safah,70,,normal,RSSSF
+200405-0014,Olympic Beirut,Jose Carlos,65,,normal,RSSSF
+200405-0014,Olympic Beirut,Jose Carlos,73,,normal,RSSSF
+200405-0014,Olympic Beirut,Rabih Othman,63,,normal,RSSSF
+200405-0015,Safa,Salomao Salha,10,,normal,RSSSF
+200405-0016,Al-Ansar de Beirute,Ahmed Al-Shoum,5,,normal,RSSSF
+200405-0017,Nejmeh,Mohamed Qassas,25,,normal,RSSSF
+200405-0017,Nejmeh,Emmanuel Duah,48,,normal,RSSSF
+200405-0017,Nejmeh,Moussa Hojeij,90,,normal,RSSSF
+200405-0018,Al-Rayyan de Sarafand,Mohamed Qabbout,90,,normal,RSSSF
+200405-0019,Sagesse,Paul Rustom,2,,penalti,RSSSF
+200405-0020,Al-Ahed,Ahmed Itani,47,,normal,RSSSF
+200405-0021,Safa,Ghassan Showaikh,33,,normal,RSSSF
+200405-0021,Safa,Salomaro Salha,57,,normal,RSSSF
+200405-0022,Nejmeh,Mohamed Qassas,42,,normal,RSSSF
+200405-0022,Nejmeh,Moussa Hojeij,90,,penalti,RSSSF
+200405-0024,Al-Ansar de Beirute,Mahmoud Shahoud,55,,normal,RSSSF
+200405-0025,Al-Ahed,Ahmed Itani,34,,normal,RSSSF
+200405-0025,Al-Ahed,Ousama Haydar,58,,normal,RSSSF
+200405-0025,Al-Ahed,Riyadh Qobaissi,81,,normal,RSSSF
+200405-0025,Al-Ahed,Ali Al-Attar,85,,normal,RSSSF
+200405-0026,Al-Ansar de Beirute,Mahmoud Shahoud,45,,normal,RSSSF
+200405-0026,Al-Ansar de Beirute,Wassim Abdulhadi,82,,normal,RSSSF
+200405-0026,Al-Ansar de Beirute,Felix Kennedy,87,,penalti,RSSSF
+200405-0027,Safa,Amer Khan,69,,normal,RSSSF
+200405-0027,Safa,Ghassan Showaikh,86,,normal,RSSSF
+200405-0027,Safa,Ahmed Al-Na'amani,88,,normal,RSSSF
+200405-0027,Al-Akha'a Al-Ahli,Nazih Tayy,24,,contra,RSSSF
+200405-0027,Al-Akha'a Al-Ahli,Leonardo Bou-Harb,41,,normal,RSSSF
+200405-0027,Al-Akha'a Al-Ahli,Ali Hwila,50,,normal,RSSSF
+200405-0027,Al-Akha'a Al-Ahli,Zein Al-Abedin Saad,64,,normal,RSSSF
+200405-0028,Al-Tadamon de Tiro,Hamid Basma,44,,normal,RSSSF
+200405-0029,Olympic Beirut,Krekor Alozian,26,,normal,RSSSF
+200405-0029,Olympic Beirut,Faysal Antar,58,,normal,RSSSF
+200405-0029,Olympic Beirut,Faysal Antar,59,,normal,RSSSF
+200405-0029,Al-Rayyan de Sarafand,Ahmed Krayyem,33,,normal,RSSSF
+200405-0030,Nejmeh,Mohamed Qassas,60,,normal,RSSSF
+200405-0030,Nejmeh,Emmanuel Duah,73,,normal,RSSSF
+200405-0031,Al-Ahed,Armen Shahgeldian,13,,normal,RSSSF
+200405-0031,Al-Ahed,Jamal Khalifa,86,,normal,RSSSF
+200405-0032,Olympic Beirut,Jose Carlos,31,,normal,RSSSF
+200405-0032,Olympic Beirut,Faysal Antar,40,,normal,RSSSF
+200405-0032,Safa,wAlid Al-Miri,57,,normal,RSSSF
+200405-0033,Shabab Al-Sahel,Adnan Mohamed,6,,penalti,RSSSF
+200405-0034,Sagesse,Paul Rustom,90,,normal,RSSSF
+200405-0034,Al-Akha'a Al-Ahli,Ricardo Rocha,23,,normal,RSSSF
+200405-0035,Nejmeh,Mohamed Halawi,90,,normal,RSSSF
+200405-0035,Nejmeh,Ali Nassereddine,90,,normal,RSSSF
+200405-0035,Al-Ansar de Beirute,Felix Kennedy,43,,penalti,RSSSF
+200405-0035,Al-Ansar de Beirute,Malek Hassoun,87,,normal,RSSSF
+200405-0036,Al-Ansar de Beirute,Nasrat Al-Jamal,57,,normal,RSSSF
+200405-0037,Al-Rayyan de Sarafand,Ahmed Krayyem,7,,normal,RSSSF
+200405-0037,Al-Rayyan de Sarafand,Mohamed Qabbout,40,,normal,RSSSF
+200405-0037,Al-Rayyan de Sarafand,Mahmoud Al-Ali,58,,normal,RSSSF
+200405-0038,Nejmeh,Ali Wasser Mohamed,36,,normal,RSSSF
+200405-0038,Nejmeh,Abbas Atwi,51,,normal,RSSSF
+200405-0038,Nejmeh,Mohamed Qassas,68,,penalti,RSSSF
+200405-0038,Nejmeh,Emmanuel Duah,71,,normal,RSSSF
+200405-0038,Nejmeh,Ali Nassereddine,74,,normal,RSSSF
+200405-0038,Nejmeh,Ali Nassereddine,83,,normal,RSSSF
+200405-0038,Nejmeh,Ali Nassereddine,86,,normal,RSSSF
+200405-0040,Al-Ahed,Ali Al-Attar,45,,normal,RSSSF
+200405-0040,Safa,Gassan Showaikh,62,,normal,RSSSF
+200405-0041,Olympic Beirut,Jose Carlos,16,,normal,RSSSF
+200405-0041,Al-Ahed,Armen Shahgeldian,78,,normal,RSSSF
+200405-0042,Al-Ansar de Beirute,Mohamed Shahrour,38,,normal,RSSSF
+200405-0042,Al-Ansar de Beirute,Wassim Abdulhadi,67,,normal,RSSSF
+200405-0043,Safa,Walid Al-Miri,19,,normal,RSSSF
+200405-0043,Nejmeh,Mohamed Qassas,59,,normal,RSSSF
+200405-0043,Nejmeh,Moussa Hojeij,90,,normal,RSSSF
+200405-0044,Al-Akha'a Al-Ahli,Leonardo Bou-Harb,17,,normal,RSSSF
+200405-0044,Al-Akha'a Al-Ahli,Zainulabidin Saad,42,,normal,RSSSF
+200405-0044,Al-Rayyan de Sarafand,Ali Assa'ad,2,,normal,RSSSF
+200405-0044,Al-Rayyan de Sarafand,Mahmoud Al-Ali,57,,normal,RSSSF
+200405-0044,Al-Rayyan de Sarafand,Samer Hawi,76,,normal,RSSSF
+200405-0045,Al-Tadamon de Tiro,Ali Layla,63,,normal,RSSSF
+200405-0045,Al-Tadamon de Tiro,Hamid Basma,86,,normal,RSSSF
+200405-0046,Al-Ansar de Beirute,Nasrat Al-Jamal,37,,normal,RSSSF
+200405-0047,Sagesse,Paul Rustom,2,,penalti,RSSSF
+200405-0047,Shabab Al-Sahel,Abdulrahman Bella,32,,normal,RSSSF
+200405-0047,Shabab Al-Sahel,Abdulrahman Bella,90,,normal,RSSSF
+200405-0048,Al-Tadamon de Tiro,Ali Bitar,44,,normal,RSSSF
+200405-0049,Nejmeh,Mohamed Halawi,2,,normal,RSSSF
+200405-0049,Nejmeh,Mohamed Qassas,59,,penalti,RSSSF
+200405-0049,Nejmeh,Mohamed Qassas,86,,normal,RSSSF
+200405-0049,Nejmeh,Moussa Hojeij,72,,normal,RSSSF
+200405-0049,Olympic Beirut,Faysal Antar,90,,normal,RSSSF
+200405-0050,Safa,Mahmoud Al-Zoghbi,82,,normal,RSSSF
+200405-0050,Safa,Walid Al-Miri,89,,normal,RSSSF
+200405-0050,Al-Mabarra,Youssouf Al-Jawhari,4,,normal,RSSSF
+200405-0050,Al-Mabarra,Jerome Randolph,82,,normal,RSSSF
+200405-0050,Al-Mabarra,Jerome Randolph,90,,normal,RSSSF
+200405-0051,Al-Mabarra,Ali Ahmed,25,,normal,RSSSF
+200405-0052,Safa,Ahmed Al-Na'amani,51,,normal,RSSSF
+200405-0053,Al-Tadamon de Tiro,Hamid Basma,65,,normal,RSSSF
+200405-0054,Al-Akha'a Al-Ahli,Newton De Oliveira,24,,normal,RSSSF
+200405-0054,Al-Akha'a Al-Ahli,Peter Prospar,86,,normal,RSSSF
+200405-0054,Shabab Al-Sahel,Hassan Daher,33,,normal,RSSSF
+200405-0054,Shabab Al-Sahel,Hassan Daher,72,,normal,RSSSF
+200405-0055,Nejmeh,Emmanuel Duah,33,,normal,RSSSF
+200405-0055,Nejmeh,Mohamed Ghaddar,86,,normal,RSSSF
+200405-0056,Shabab Al-Sahel,Bassem Ghaddar,2,,normal,RSSSF
+200405-0056,Shabab Al-Sahel,Bassem Ghaddar,78,,normal,RSSSF
+200405-0056,Al-Ahed,Youssouf Salman,57,,normal,RSSSF
+200405-0056,Al-Ahed,Youssouf Salman,65,,normal,RSSSF
+200405-0057,Al-Ansar de Beirute,Hussein Amin,62,,normal,RSSSF
+200405-0057,Al-Ansar de Beirute,Fabio Santos Da Silva,76,,normal,RSSSF
+200405-0058,Al-Rayyan de Sarafand,Ali Assaad,12,,normal,RSSSF
+200405-0058,Al-Rayyan de Sarafand,Issam Qosaybani,82,,normal,RSSSF
+200405-0058,Olympic Beirut,Faysal Antar,29,,normal,RSSSF
+200405-0058,Olympic Beirut,Jose Carlos,52,,penalti,RSSSF
+200405-0060,Al-Akha'a Al-Ahli,Ricardo Rocha,52,,penalti,RSSSF
+200405-0060,Safa,Mustapha Zoayter,17,,normal,RSSSF
+200405-0062,Nejmeh,Bilal Sheikh Al-Najjarine,45,,normal,RSSSF
+200405-0062,Nejmeh,Mohamed Qassas,71,,normal,RSSSF
+200405-0062,Nejmeh,Mohamed Qassas,89,,normal,RSSSF
+200405-0062,Nejmeh,Ali Nassereddine,85,,normal,RSSSF
+200405-0063,Al-Mabarra,Randolph Jerome,70,,normal,RSSSF
+200405-0063,Olympic Beirut,Abbas Atwi,87,,penalti,RSSSF
+200405-0063,Olympic Beirut,Faysal Antar,89,,normal,RSSSF
+200405-0064,Al-Ansar de Beirute,Claudio Junior,7,,normal,RSSSF
+200405-0064,Al-Ansar de Beirute,Hamza Al-Jamal,64,,normal,RSSSF
+200405-0064,Shabab Al-Sahel,Abdulrahman Bella,37,,normal,RSSSF
+200405-0065,Sagesse,Artur Kotcherian,18,,normal,RSSSF
+200405-0066,Al-Ansar de Beirute,Fabio Santos Da Silva,81,,penalti,RSSSF
+200405-0067,Nejmeh,Moussa Hojeij,5,,normal,RSSSF
+200405-0067,Shabab Al-Sahel,Abdulrahman Bella,54,,normal,RSSSF
+200405-0069,Al-Ahed,Ahmed Trad,38,,normal,RSSSF
+200405-0069,Al-Ahed,Hassan Ma'atouq,75,,normal,RSSSF
+200405-0069,Al-Rayyan de Sarafand,Mohamed Qabbout,66,,normal,RSSSF
+200405-0071,Al-Mabarra,Hassan Baydoun,41,,normal,RSSSF
+200405-0071,Al-Mabarra,Jerome Randolph,90,,normal,RSSSF
+200405-0071,Al-Ahed,Youssouf Salman,71,,normal,RSSSF
+200405-0072,Nejmeh,Emmanuel Duah,22,,normal,RSSSF
+200405-0072,Nejmeh,Moussa Hojeij,48,,penalti,RSSSF
+200405-0072,Nejmeh,Mohamed Qassas,56,,normal,RSSSF
+200405-0072,Nejmeh,Mohamed Qassas,72,,normal,RSSSF
+200405-0072,Nejmeh,Ali Nassereddine,75,,normal,RSSSF
+200405-0072,Al-Akha'a Al-Ahli,Leonardo Bou-Harb,51,,normal,RSSSF
+200405-0073,Al-Tadamon de Tiro,Ibrahim Manasri,42,,normal,RSSSF
+200405-0073,Shabab Al-Sahel,Ahmed Al-Safah,90,,normal,RSSSF
+200405-0074,Al-Ansar de Beirute,Claudio Junior,47,,normal,RSSSF
+200405-0074,Al-Ansar de Beirute,Fabio Santos Da Silva,75,,penalti,RSSSF
+200405-0074,Al-Rayyan de Sarafand,Mahmoud Al-Ali,37,,normal,RSSSF
+200405-0074,Al-Rayyan de Sarafand,Issam Qossaybani,90,,normal,RSSSF
+200405-0075,Al-Ahed,Issam Ayyoub,16,,normal,RSSSF
+200405-0075,Al-Ahed,Issam Ayyoub,88,,normal,RSSSF
+200405-0075,Al-Ahed,Silva Rocha,28,,contra,RSSSF
+200405-0075,Al-Ahed,Boubacar Bah,34,,normal,RSSSF
+200405-0077,Al-Tadamon de Tiro,Bassem Daher,82,,normal,RSSSF
+200405-0078,Olympic Beirut,Faysal Antar,72,,normal,RSSSF
+200405-0078,Shabab Al-Sahel,Hassan Daher,90,,normal,RSSSF
+200405-0079,Al-Ansar de Beirute,Claudio Junior,59,,penalti,RSSSF
+200405-0079,Al-Mabarra,Ali Ahmed,15,,normal,RSSSF
+200405-0080,Al-Rayyan de Sarafand,Mahmoud Al-Ali,16,,normal,RSSSF
+200405-0081,Nejmeh,Moussa Hojeij,23,,normal,RSSSF
+200405-0081,Nejmeh,Moussa Hojeij,36,,normal,RSSSF
+200405-0081,Al-Mabarra,Youssouf Al-Jawhari,9,,normal,RSSSF
+200405-0081,Al-Mabarra,Nabih Al-Jurdi,60,,normal,RSSSF
+200405-0082,Olympic Beirut,Jose Carlos,6,,normal,RSSSF
+200405-0082,Olympic Beirut,Jose Carlos,16,,normal,RSSSF
+200405-0082,Olympic Beirut,Hussein Ollaiq,73,,normal,RSSSF
+200405-0082,Al-Akha'a Al-Ahli,Peter Prospar,25,,normal,RSSSF
+200405-0083,Safa,Ghassan Showaikh,32,,normal,RSSSF
+200405-0084,Al-Ahed,Abbas Kana'ane,26,,normal,RSSSF
+200405-0084,Al-Ahed,Armen Shahgeldian,66,,normal,RSSSF
+200405-0085,Al-Rayyan de Sarafand,Mahmoud Al-Ali,5,,normal,RSSSF
+200405-0085,Al-Rayyan de Sarafand,Mohamed Qabbout,49,,normal,RSSSF
+200405-0085,Al-Tadamon de Tiro,Ibrahim Manasri,2,,normal,RSSSF
+200405-0085,Al-Tadamon de Tiro,Qassem Daher,37,,penalti,RSSSF
+200405-0086,Olympic Beirut,Jose Carlos,15,,normal,RSSSF
+200405-0086,Olympic Beirut,Abbas Atwi,45,,normal,RSSSF
+200405-0086,Olympic Beirut,Hussein Ollaiq,80,,normal,RSSSF
+200405-0087,Sagesse,Paul Rustom,5,,normal,RSSSF
+200405-0088,Al-Tadamon de Tiro,Hamid Basma,21,,normal,RSSSF
+200405-0088,Al-Tadamon de Tiro,Qassem Daher,85,,penalti,RSSSF
+200405-0088,Nejmeh,Moussa Hojeij,77,,normal,RSSSF
+200405-0088,Nejmeh,Ali Nassereddine,83,,normal,RSSSF
+200405-0089,Shabab Al-Sahel,Ahmed Al-Safah,49,,normal,RSSSF
+200405-0089,Al-Mabarra,Wissam Nassar,14,,normal,RSSSF
+200405-0090,Safa,Ghassan Showaikh,88,,normal,RSSSF
+200405-0090,Al-Ahed,Issam Ayyoub,26,,normal,RSSSF
+200405-0090,Al-Ahed,Issam Ayyoub,30,,normal,RSSSF
+200405-0090,Al-Ahed,Bassem Marmar,48,,normal,RSSSF
+200405-0091,Safa,Hussein Tahhan,90,,normal,RSSSF
+200405-0091,Al-Ansar de Beirute,Mahmoud Shahoud,67,,normal,RSSSF
+200405-0092,Shabab Al-Sahel,Abdulrahman Bella,15,,normal,RSSSF
+200405-0092,Shabab Al-Sahel,Abdulrahman Bella,36,,normal,RSSSF
+200405-0092,Shabab Al-Sahel,Hassan Daher,48,,normal,RSSSF
+200405-0092,Shabab Al-Sahel,Bassem Attar,59,,normal,RSSSF
+200405-0092,Shabab Al-Sahel,Bassem Attar,67,,normal,RSSSF
+200405-0092,Shabab Al-Sahel,Bassem Attar,76,,normal,RSSSF
+200405-0092,Al-Akha'a Al-Ahli,Fadi Al-Kakhi,34,,normal,RSSSF
+200405-0093,Al-Mabarra,Ali Ahmed,52,,normal,RSSSF
+200405-0093,Sagesse,Artur Kotcherian,12,,normal,RSSSF
+200405-0093,Sagesse,Paul Rustom,56,,normal,RSSSF
+200405-0094,Olympic Beirut,Mohamed Atwi,77,,normal,RSSSF
+200405-0095,Al-Ahed,Hassan Maatouq,72,,normal,RSSSF
+200405-0095,Al-Ahed,Hassan Maatouq,79,,normal,RSSSF
+200405-0096,Nejmeh,Ali Wassef Mohamed,76,,normal,RSSSF
+200405-0096,Nejmeh,Mohamed Halawi,80,,normal,RSSSF
+200405-0096,Safa,Zaher Al-Indari,25,,normal,RSSSF
+200405-0097,Al-Ahed,Ousama Haydar,85,,penalti,RSSSF
+200405-0097,Al-Ansar de Beirute,Felix Kennedy,7,,penalti,RSSSF
+200405-0097,Al-Ansar de Beirute,Claudio Junior,90,,normal,RSSSF
+200405-0098,Shabab Al-Sahel,Abdulrhman Bella,43,,normal,RSSSF
+200405-0098,Sagesse,Paul Rustom,41,,normal,RSSSF
+200405-0098,Sagesse,Artur Kotcherian,89,,normal,RSSSF
+200405-0099,Al-Tadamon de Tiro,Haytham Zein,53,,normal,RSSSF
+200405-0099,Olympic Beirut,Faysal Antar,64,,normal,RSSSF
+200405-0100,Al-Rayyan de Sarafand,Samer Hawi,60,,normal,RSSSF
+200405-0101,Safa,Zaher Al-Indari,6,,normal,RSSSF
+200405-0101,Safa,Zaher Al-Indari,35,,normal,RSSSF
+200405-0101,Olympic Beirut,Ali Mtayrek,59,,normal,RSSSF
+200405-0103,Al-Rayyan de Sarafand,Ali Al-Zahri,90,,normal,RSSSF
+200405-0103,Al-Mabarra,Bilal Hajo,73,,normal,RSSSF
+200405-0104,Al-Ahed,Issam Ayyoub,7,,normal,RSSSF
+200405-0104,Al-Ahed,Boubacar Bah,62,,normal,RSSSF
+200405-0104,Nejmeh,Abbas Atwi,19,,normal,RSSSF
+200405-0104,Nejmeh,Abbas Atwi,55,,normal,RSSSF
+200405-0104,Nejmeh,Mohamed Qassas,70,,normal,RSSSF
+200405-0104,Nejmeh,Moussa Hojeij,73,,normal,RSSSF
+200405-0105,Al-Ansar de Beirute,Fabio Santos Da Silva,9,,penalti,RSSSF
+200405-0105,Al-Ansar de Beirute,Claudio Junior,40,,normal,RSSSF
+200405-0105,Al-Ansar de Beirute,Claudio Junior,65,,normal,RSSSF
+200405-0105,Al-Ansar de Beirute,Mohamed Jawad,45,,normal,RSSSF
+200405-0105,Al-Tadamon de Tiro,Haytham Zein,35,,normal,RSSSF
+200405-0105,Al-Tadamon de Tiro,Hamid Basma,87,,normal,RSSSF
+200405-0107,Al-Ahed,Ahmed Itani,30,,normal,RSSSF
+200405-0107,Olympic Beirut,Abbas Atwi,47,,normal,RSSSF
+200405-0107,Olympic Beirut,Samer Yahya,72,,normal,RSSSF
+200405-0107,Olympic Beirut,Ali Safwan,75,,normal,RSSSF
+200405-0107,Olympic Beirut,Ali Safwan,81,,normal,RSSSF
+200405-0107,Olympic Beirut,Mustapha Al-Touski,83,,normal,RSSSF
+200405-0108,Safa,Mustapha Zoayter,28,,normal,RSSSF
+200405-0108,Safa,Ahmed Al-Naamani,85,,penalti,RSSSF
+200405-0109,Al-Mabarra,Bilal Hajo,30,,penalti,RSSSF
+200405-0109,Al-Mabarra,Ali Ahmed,72,,normal,RSSSF
+200405-0110,Al-Ansar de Beirute,Felix Kennedy,80,,normal,RSSSF
+200405-0110,Al-Ansar de Beirute,Mahmoud Shahoud,82,,normal,RSSSF
+200405-0110,Nejmeh,Abbas Awi,55,,normal,RSSSF
+200405-0110,Nejmeh,Mohamed Qassas,81,,normal,RSSSF
+200506-0001,Safa,Khoder Salami,89,,normal,RSSSF
+200506-0002,Nejmeh,Mohammad Ghaddar,24,,normal,RSSSF
+200506-0002,Nejmeh,Mohammad Ghaddar,43,,normal,RSSSF
+200506-0002,Nejmeh,Moussa Hojeij,33,,normal,RSSSF
+200506-0002,Al-Mabarra,Esteban Gabriel,80,,normal,RSSSF
+200506-0003,Al-Ansar de Beirute,Mahmoud Shahoud,16,,normal,RSSSF
+200506-0003,Al-Ansar de Beirute,Mahmoud Shahoud,45,,normal,RSSSF
+200506-0003,Al-Ansar de Beirute,Mahmoud Shahoud,90,1,normal,RSSSF
+200506-0004,Al-Rayyan de Sarafand,Samer Hawi,5,,normal,RSSSF
+200506-0004,Al-Rayyan de Sarafand,Hussein Malek,44,,normal,RSSSF
+200506-0004,Racing Beirut,Ali Mamo Jalo,70,,normal,RSSSF
+200506-0005,Al-Tadamon de Tiro,Ali Bitar,6,,normal,RSSSF
+200506-0005,Tripoli SC,Eddy Lee,19,,normal,RSSSF
+200506-0006,Al-Ansar de Beirute,Ahmad al Choum,18,,normal,RSSSF
+200506-0006,Al-Ansar de Beirute,Saleh Sadir,57,,normal,RSSSF
+200506-0007,Al-Mabarra,Esteban Gabriel,21,,normal,RSSSF
+200506-0008,Racing Beirut,Rabih Abou Chahya,78,,normal,RSSSF
+200506-0008,Nejmeh,Ali Nassereddine,4,,normal,RSSSF
+200506-0008,Nejmeh,Ali Nassereddine,89,,normal,RSSSF
+200506-0008,Nejmeh,Abbas Atwi,16,,normal,RSSSF
+200506-0008,Nejmeh,Abbas Atwi,35,,normal,RSSSF
+200506-0008,Nejmeh,Abbas Atwi,58,,normal,RSSSF
+200506-0009,Al-Rayyan de Sarafand,Ghassan Chwayeikh,78,,normal,RSSSF
+200506-0010,Safa,Ahmad Jradi,65,,penalti,RSSSF
+200506-0010,Al-Tadamon de Tiro,Ali Bitar,40,,normal,RSSSF
+200506-0011,Al-Mabarra,Esteban Gabriel,38,,normal,RSSSF
+200506-0011,Al-Mabarra,Hussen Hammoud,58,,normal,RSSSF
+200506-0012,Safa,Wassim Abdel Hadi,6,,normal,RSSSF
+200506-0013,Al-Tadamon de Tiro,Mohammad Bochkar,52,,normal,RSSSF
+200506-0013,Al-Ansar de Beirute,Adham Ghaddar,67,,normal,RSSSF
+200506-0014,Al-Ahed,Bassem Marmar,59,,normal,RSSSF
+200506-0014,Al-Ahed,Hassan Tahmaz,74,,normal,RSSSF
+200506-0014,Salam Zgharta,Marwan Hamza,26,,normal,RSSSF
+200506-0014,Salam Zgharta,Ghassan Germanos,38,,normal,RSSSF
+200506-0015,Tripoli SC,Mohammad Atwi,77,,normal,RSSSF
+200506-0016,Al-Ansar de Beirute,Ahmad al Choum,83,,normal,RSSSF
+200506-0016,Al-Ansar de Beirute,Nabil Baalbaki,90,,normal,RSSSF
+200506-0016,Al-Rayyan de Sarafand,Youssef Salman,44,,normal,RSSSF
+200506-0017,Salam Zgharta,Mohammad Obeid,23,,normal,RSSSF
+200506-0017,Salam Zgharta,Whebe Dwayhi,41,,normal,RSSSF
+200506-0017,Racing Beirut,Hassan Khatoun,12,,normal,RSSSF
+200506-0017,Racing Beirut,Saeed Abouchi,62,,normal,RSSSF
+200506-0018,Al-Ahed,"Abbas Atwi ""Unica""",8,,normal,RSSSF
+200506-0019,Al-Mabarra,Victor Hugo,34,,normal,RSSSF
+200506-0019,Al-Mabarra,Esteban Gabriel,42,,normal,RSSSF
+200506-0020,Nejmeh,Abbas Atwi,43,,normal,RSSSF
+200506-0020,Nejmeh,Mohammad Ghaddar,65,,normal,RSSSF
+200506-0020,Nejmeh,Ali Nassereddine,74,,normal,RSSSF
+200506-0020,Nejmeh,Ali Nassereddine,88,,normal,RSSSF
+200506-0021,Safa,Wassim Abdel Hadi,14,,normal,RSSSF
+200506-0022,Al-Ahed,Ahmad Trad,6,,normal,RSSSF
+200506-0022,Al-Ahed,Bassem Marmar,67,,normal,RSSSF
+200506-0022,Al-Ahed,"Abbas Atwi ""Unica""",85,,normal,RSSSF
+200506-0023,Al-Tadamon de Tiro,Ali Bitar,22,,normal,RSSSF
+200506-0024,Racing Beirut,Ali Mamo Jalo,12,,normal,RSSSF
+200506-0025,Nejmeh,Abbas Atwi,34,,penalti,RSSSF
+200506-0026,Al-Ansar de Beirute,Fadi Ghossen,22,,normal,RSSSF
+200506-0026,Al-Ansar de Beirute,Fadi Ghossen,27,,normal,RSSSF
+200506-0026,Al-Ansar de Beirute,Fadi Ghossen,80,,normal,RSSSF
+200506-0026,Al-Mabarra,Esteban Gabriel,48,,normal,RSSSF
+200506-0026,Al-Mabarra,Tarek Mohammad,67,,normal,RSSSF
+200506-0027,Salam Zgharta,Wehbe Dwahyi,58,,normal,RSSSF
+200506-0029,Safa,Egnaldo Santos,41,,normal,RSSSF
+200506-0029,Safa,Khoder Salami,53,,normal,RSSSF
+200506-0029,Safa,Khoder Salami,62,,normal,RSSSF
+200506-0029,Safa,Khoder Salami,72,,normal,RSSSF
+200506-0029,Safa,Mostafa Zhaytir,60,,normal,RSSSF
+200506-0029,Racing Beirut,Hassan Khatoun,25,,normal,RSSSF
+200506-0029,Racing Beirut,Ali Mamo Jalo,34,,normal,RSSSF
+200506-0030,Al-Ahed,Mahmoud al Ali,40,,normal,RSSSF
+200506-0030,Al-Ahed,"Abbas Atwi ""Unica""",45,,normal,RSSSF
+200506-0030,Nejmeh,Faysal Antar,70,,normal,RSSSF
+200506-0031,Al-Ansar de Beirute,Hawwar Mohammad,9,,normal,RSSSF
+200506-0031,Al-Ansar de Beirute,Saleh Sadir,13,,normal,RSSSF
+200506-0031,Al-Ansar de Beirute,Imad al Miri,29,,normal,RSSSF
+200506-0031,Al-Ansar de Beirute,Mahmoud Chahoud,45,,normal,RSSSF
+200506-0031,Al-Ansar de Beirute,Fadi Ghossen,88,,normal,RSSSF
+200506-0031,Al-Ansar de Beirute,Fadi Ghossen,90,3,normal,RSSSF
+200506-0033,Salam Zgharta,Wehbe Dwahyi,35,,normal,RSSSF
+200506-0033,Salam Zgharta,Wehbe Dwahyi,44,,normal,RSSSF
+200506-0033,Salam Zgharta,Ekomi Obina,40,,normal,RSSSF
+200506-0034,Al-Mabarra,Victor Hugo,45,,normal,RSSSF
+200506-0034,Al-Ahed,Mahmoud al Ali,33,,normal,RSSSF
+200506-0035,Nejmeh,Abbas Atwi,6,,normal,RSSSF
+200506-0035,Nejmeh,Abbas Atwi,90,,normal,RSSSF
+200506-0036,Nejmeh,Abbas Atwi,3,,penalti,RSSSF
+200506-0036,Nejmeh,Akram al Moghrabi,11,,normal,RSSSF
+200506-0037,Al-Ahed,Abou Baker Bah,27,,normal,RSSSF
+200506-0037,Al-Ahed,Bassem Marmar,80,,normal,RSSSF
+200506-0037,Al-Ahed,Hassan Mahtouk,85,,normal,RSSSF
+200506-0037,Al-Ahed,"Abbas Atwi ""Unica""",90,3,normal,RSSSF
+200506-0038,Salam Zgharta,Mohssen Nassif,90,5,normal,RSSSF
+200506-0038,Safa,Ali al Sahdi,32,,normal,RSSSF
+200506-0039,Al-Mabarra,Esteban Gabriel,23,,normal,RSSSF
+200506-0039,Al-Mabarra,Abbas Saleh,78,,normal,RSSSF
+200506-0040,Al-Ansar de Beirute,Fadi Ghossen,84,,normal,RSSSF
+200506-0041,Nejmeh,Abbas Atwi,39,,normal,RSSSF
+200506-0041,Nejmeh,Ali Nassereddine,72,,normal,RSSSF
+200506-0042,Al-Ansar de Beirute,Hawwar Mohammad,15,,normal,RSSSF
+200506-0042,Al-Ansar de Beirute,Nasrat al Jamal,27,,normal,RSSSF
+200506-0042,Al-Ansar de Beirute,Fadi Ghossen,50,,normal,RSSSF
+200506-0042,Al-Ansar de Beirute,Fadi Ghossen,82,,normal,RSSSF
+200506-0042,Al-Ansar de Beirute,Fadi Ghossen,89,,normal,RSSSF
+200506-0043,Al-Mabarra,Esteban Gabriel,42,,normal,RSSSF
+200506-0043,Al-Mabarra,Esteban Gabriel,45,,normal,RSSSF
+200506-0043,Al-Mabarra,Esteban Gabriel,51,,normal,RSSSF
+200506-0043,Al-Mabarra,Ali Ahmad,83,,normal,RSSSF
+200506-0043,Al-Mabarra,Bilal Hajo,90,,normal,RSSSF
+200506-0045,Tripoli SC,Biko Kofe,85,,normal,RSSSF
+200506-0045,Al-Ahed,Hassan Mahtouk,66,,normal,RSSSF
+200506-0046,Nejmeh,Ali Nassereddine,13,,normal,RSSSF
+200506-0046,Nejmeh,Ali Nassereddine,20,,penalti,RSSSF
+200506-0046,Nejmeh,Ali Nassereddine,55,,normal,RSSSF
+200506-0046,Nejmeh,Ali Nassereddine,75,,normal,RSSSF
+200506-0046,Tripoli SC,Koma Bajo,27,,normal,RSSSF
+200506-0047,Al-Rayyan de Sarafand,Adyel Bresioz,61,,normal,RSSSF
+200506-0047,Al-Mabarra,Mohammad al Haraki,4,,contra,RSSSF
+200506-0047,Al-Mabarra,Victor Hugo,27,,normal,RSSSF
+200506-0049,Al-Ansar de Beirute,Ahmad al Choum,36,,normal,RSSSF
+200506-0049,Al-Ansar de Beirute,Hawwar Mohammad,39,,normal,RSSSF
+200506-0049,Al-Ansar de Beirute,Malek Hassoun,50,,normal,RSSSF
+200506-0049,Al-Ansar de Beirute,Adham Ghaddar,85,,normal,RSSSF
+200506-0049,Al-Ansar de Beirute,Salah Sadir,89,,normal,RSSSF
+200506-0049,Racing Beirut,Sarkis Abajian,47,,penalti,RSSSF
+200506-0050,Al-Ahed,Bassem Marmar,15,,normal,RSSSF
+200506-0050,Al-Ahed,Salah Abelyouni,51,,penalti,RSSSF
+200506-0050,Al-Ahed,"Abbas Atwi ""Unica""",59,,normal,RSSSF
+200506-0050,Al-Ahed,"Abbas Atwi ""Unica""",82,,normal,RSSSF
+200506-0050,Al-Ahed,"Abbas Atwi ""Unica""",85,,normal,RSSSF
+200506-0050,Al-Ahed,Hassan Mahtouk,62,,normal,RSSSF
+200506-0050,Al-Ahed,Hassan Mahtouk,72,,normal,RSSSF
+200506-0050,Al-Ahed,Hassan Mahtouk,79,,penalti,RSSSF
+200506-0051,Safa,Nouray Kari,26,,normal,RSSSF
+200506-0052,Al-Ansar de Beirute,Saleh Sadir,67,,normal,RSSSF
+200506-0052,Al-Ansar de Beirute,Saleh Sadir,74,,normal,RSSSF
+200506-0053,Al-Tadamon de Tiro,Ahmad Rajab,63,,normal,RSSSF
+200506-0053,Al-Tadamon de Tiro,Mahmoud Bouchkar,69,,normal,RSSSF
+200506-0053,Al-Mabarra,Esteban Gabriel,65,,penalti,RSSSF
+200506-0054,Racing Beirut,Luis Trantik,79,,normal,RSSSF
+200506-0054,Al-Rayyan de Sarafand,Ali Layla,30,,normal,RSSSF
+200506-0057,Al-Ahed,Abou Baker Bah,6,,normal,RSSSF
+200506-0057,Al-Mabarra,Tarek al Ali,60,,normal,RSSSF
+200506-0057,Al-Mabarra,Ali al Atat,63,,normal,RSSSF
+200506-0058,Al-Rayyan de Sarafand,Ali Asaad,36,,normal,RSSSF
+200506-0058,Al-Ansar de Beirute,Fabio da Silva,15,,normal,RSSSF
+200506-0058,Al-Ansar de Beirute,Fabio da Silva,59,,normal,RSSSF
+200506-0058,Al-Ansar de Beirute,Hamid Basma,35,,normal,RSSSF
+200506-0058,Al-Ansar de Beirute,Malek Hassoun,53,,normal,RSSSF
+200506-0059,Tripoli SC,Eddy Lee,13,,normal,RSSSF
+200506-0059,Tripoli SC,Ibrahim Manasri,63,,normal,RSSSF
+200506-0059,Salam Zgharta,Wehbe Dwayhi,46,,normal,RSSSF
+200506-0059,Salam Zgharta,Ghassan Germanos,65,,normal,RSSSF
+200506-0061,Al-Mabarra,Victor Hugo,2,,normal,RSSSF
+200506-0061,Al-Mabarra,Esteban Gabriel,23,,normal,RSSSF
+200506-0061,Nejmeh,Ali Nassreddine,44,,normal,RSSSF
+200506-0061,Nejmeh,Ali Nassreddine,60,,normal,RSSSF
+200506-0061,Nejmeh,Khaled Hamiyeh,65,,normal,RSSSF
+200506-0062,Salam Zgharta,Ghassan Germanos,71,,normal,RSSSF
+200506-0062,Al-Ansar de Beirute,Fabio da Silva,28,,normal,RSSSF
+200506-0062,Al-Ansar de Beirute,Fabio da Silva,77,,penalti,RSSSF
+200506-0062,Al-Ansar de Beirute,Fabio da Silva,90,,penalti,RSSSF
+200506-0062,Al-Ansar de Beirute,Nasrat al Jamal,38,,normal,RSSSF
+200506-0063,Al-Rayyan de Sarafand,Hassan Hassan,24,,penalti,RSSSF
+200506-0063,Al-Rayyan de Sarafand,Darsi Monteiro,32,,normal,RSSSF
+200506-0063,Al-Tadamon de Tiro,Ahmad Khoder,61,,normal,RSSSF
+200506-0064,Al-Ahed,Issam Ayyoub,45,,normal,RSSSF
+200506-0064,Al-Ahed,Mahmoud al Ali,83,,normal,RSSSF
+200506-0064,Al-Ahed,Hassan Mahtouk,88,,normal,RSSSF
+200506-0066,Al-Ansar de Beirute,Fadi Ghossen,52,,normal,RSSSF
+200506-0066,Al-Ansar de Beirute,Mahmoud Chahoud,90,,normal,RSSSF
+200506-0066,Al-Tadamon de Tiro,Bilal Bourji,8,,normal,RSSSF
+200506-0067,Salam Zgharta,Francois Kharma,19,,normal,RSSSF
+200506-0067,Salam Zgharta,Francois Kharma,33,,normal,RSSSF
+200506-0068,Al-Rayyan de Sarafand,Hassan Hassan,54,,penalti,RSSSF
+200506-0070,Nejmeh,Abbas Atwi,15,,normal,RSSSF
+200506-0070,Nejmeh,Abbas Atwi,54,,normal,RSSSF
+200506-0070,Nejmeh,Abbas Atwi,59,,normal,RSSSF
+200506-0070,Nejmeh,Mohammad Ghaddar,16,,normal,RSSSF
+200506-0070,Nejmeh,Emmanuel Doa,26,,normal,RSSSF
+200506-0070,Nejmeh,Akram al Moghrabi,87,,normal,RSSSF
+200506-0070,Racing Beirut,Sergei Arzromian,19,,normal,RSSSF
+200506-0072,Nejmeh,Abbas Atwi,66,,normal,RSSSF
+200506-0072,Nejmeh,Mohammad Ghaddar,77,,normal,RSSSF
+200506-0073,Al-Ansar de Beirute,Hawwar Mohammad,7,,normal,RSSSF
+200506-0073,Al-Ansar de Beirute,Malek Hassoun,40,,normal,RSSSF
+200506-0073,Al-Ansar de Beirute,Fabio da Silva,63,,normal,RSSSF
+200506-0073,Safa,Rony Azar,53,,normal,RSSSF
+200506-0073,Safa,Rami Kaddoura,75,,normal,RSSSF
+200506-0074,Al-Tadamon de Tiro,Youssef Hijazi,57,,normal,RSSSF
+200506-0074,Al-Ahed,Ousama Haydar,30,,normal,RSSSF
+200506-0074,Al-Ahed,Abou Baker Bah,45,,normal,RSSSF
+200506-0074,Al-Ahed,Issam Ayyoub,81,,normal,RSSSF
+200506-0075,Al-Mabarra,Victor Hugo,5,,normal,RSSSF
+200506-0075,Al-Mabarra,Victor Hugo,20,,normal,RSSSF
+200506-0075,Al-Mabarra,Youssef Barakat,34,,contra,RSSSF
+200506-0075,Salam Zgharta,Youssef Barakat,18,,normal,RSSSF
+200506-0076,Al-Ahed,"Abbas Atwi ""Unica""",38,,normal,RSSSF
+200506-0076,Al-Ansar de Beirute,Fabio da Silva,49,,normal,RSSSF
+200506-0076,Al-Ansar de Beirute,Hamid Basma,62,,normal,RSSSF
+200506-0077,Safa,Rony Azar,2,,normal,RSSSF
+200506-0077,Safa,Hamza Salami,26,,normal,RSSSF
+200506-0077,Al-Mabarra,Bilal Hajo,11,,normal,RSSSF
+200506-0078,Tripoli SC,Abdel Rahman Bella,79,,normal,RSSSF
+200506-0080,Al-Tadamon de Tiro,Ali Bitar,69,,normal,RSSSF
+200506-0080,Nejmeh,Mohammad Ghaddar,19,,normal,RSSSF
+200506-0080,Nejmeh,Moussa Hojeij,62,,normal,RSSSF
+200506-0080,Nejmeh,Ali Nassereddine,70,,normal,RSSSF
+200506-0080,Nejmeh,Ali Nassereddine,77,,normal,RSSSF
+200506-0080,Nejmeh,Abbas Atwi,85,,normal,RSSSF
+200506-0082,Racing Beirut,Sarkis Abajian,4,,normal,RSSSF
+200506-0082,Safa,Hamza Salami,5,,normal,RSSSF
+200506-0082,Safa,Ali al Sahdi,60,,normal,RSSSF
+200506-0083,Salam Zgharta,Bassam Asaad,66,,normal,RSSSF
+200506-0084,Al-Ansar de Beirute,Fabio da Silva,18,,normal,RSSSF
+200506-0084,Al-Ansar de Beirute,Hawwar Mohamad,52,,normal,RSSSF
+200506-0084,Al-Ansar de Beirute,Nasrat al Jamal,63,,normal,RSSSF
+200506-0085,Nejmeh,Ali Nassereddine,39,,normal,RSSSF
+200506-0085,Nejmeh,Ali Nassereddine,50,,normal,RSSSF
+200506-0085,Nejmeh,Moussa Hojeij,45,,normal,RSSSF
+200506-0085,Al-Ahed,Abou Baker Bah,67,,normal,RSSSF
+200506-0085,Al-Ahed,Ali al Attar,88,,normal,RSSSF
+200506-0086,Safa,Egnaldo Santos,45,,normal,RSSSF
+200506-0087,Salam Zgharta,Ghassan Germanos,37,,normal,RSSSF
+200506-0088,Al-Ahed,Mahmoud al Ali,11,,normal,RSSSF
+200506-0088,Al-Ahed,Hassan Mahtouk,51,,normal,RSSSF
+200506-0088,Al-Ahed,Hassan Mahtouk,58,,normal,RSSSF
+200506-0088,Al-Ahed,"Abbas Atwi ""Unica""",67,,penalti,RSSSF
+200506-0088,Al-Ahed,Hassan Mezher,72,,normal,RSSSF
+200506-0088,Tripoli SC,Ibrahim Manah,64,,normal,RSSSF
+200506-0089,Al-Mabarra,Victor Hugo,30,,normal,RSSSF
+200506-0089,Al-Mabarra,Keneth,38,,normal,RSSSF
+200506-0089,Al-Mabarra,Tarek al Ali,39,,normal,RSSSF
+200506-0089,Al-Mabarra,Tarek al Ali,49,,normal,RSSSF
+200506-0089,Al-Mabarra,Esteban Gabriel,65,,penalti,RSSSF
+200506-0089,Al-Mabarra,Esteban Gabriel,90,3,normal,RSSSF
+200506-0089,Al-Mabarra,Bilal Hajo,80,,normal,RSSSF
+200506-0090,Al-Ansar de Beirute,Hawwar Mohammad,52,,normal,RSSSF
+200506-0090,Al-Ansar de Beirute,Fadi Ghossen,65,,normal,RSSSF
+200506-0090,Nejmeh,Ali Nassereddine,32,,normal,RSSSF
+200506-0090,Nejmeh,Ali Nassereddine,39,,normal,RSSSF
+200607-0002,Nejmeh,Ali Nassereddine,20,,normal,RSSSF
+200607-0002,Nejmeh,Ali Nassereddine,39,,normal,RSSSF
+200607-0002,Nejmeh,Abbas Atwi,56,,normal,RSSSF
+200607-0004,Al-Ansar de Beirute,Fadi Ghossen,84,,normal,RSSSF
+200607-0006,Al-Tadamon de Tiro,Seck Pierre Mignane,36,,normal,RSSSF
+200607-0007,Safa,Khoder Salameh,60,,normal,RSSSF
+200607-0007,Safa,Rami Kaddoura,65,,normal,RSSSF
+200607-0007,Safa,Hussein Tahhan,75,,normal,RSSSF
+200607-0008,Al-Ansar de Beirute,Saleh Sadir,33,,normal,RSSSF
+200607-0008,Al-Ansar de Beirute,Saleh Sadir,89,,penalti,RSSSF
+200607-0009,Al-Rayyan de Sarafand,Haitham Atwi,28,,normal,RSSSF
+200607-0009,Al-Rayyan de Sarafand,Haitham Atwi,85,,penalti,RSSSF
+200607-0010,Al-Ahli de Saida,Ali Ahmad,72,,normal,RSSSF
+200607-0010,Al-Ahed,Hassan Maatouk,7,,normal,RSSSF
+200607-0011,Nejmeh,Ali Nassereddine,45,,normal,RSSSF
+200607-0011,Nejmeh,Mohammad Ghaddar,69,,normal,RSSSF
+200607-0011,Nejmeh,Mohammad Ghaddar,90,4,normal,RSSSF
+200607-0011,Al-Mabarra,Wissam Nassar,48,,normal,RSSSF
+200607-0013,Al-Ahed,Andre Barako,14,,normal,RSSSF
+200607-0013,Al-Ahed,Andre Barako,42,,normal,RSSSF
+200607-0013,Al-Ahed,Hassan Nasrallah,16,,normal,RSSSF
+200607-0013,Al-Ahed,Hassan Nasrallah,33,,normal,RSSSF
+200607-0013,Al-Ahed,Mahmoud al Ali,41,,normal,RSSSF
+200607-0014,Al-Ansar de Beirute,Nasrat al Jamal,62,,normal,RSSSF
+200607-0014,Al-Ansar de Beirute,Ahmad Abbas,83,,penalti,RSSSF
+200607-0014,Al-Ansar de Beirute,Hamid Basma,87,,normal,RSSSF
+200607-0014,Tripoli SC,Ibrahim Manah,75,,normal,RSSSF
+200607-0015,Sagesse,Tomy Giacomeli,7,,normal,RSSSF
+200607-0015,Sagesse,Tomy Giacomeli,74,,normal,RSSSF
+200607-0015,Sagesse,Wartan Ghazarian,45,,normal,RSSSF
+200607-0015,Sagesse,Wartan Ghazarian,68,,normal,RSSSF
+200607-0015,Sagesse,Mohammad Kassas,48,,normal,RSSSF
+200607-0015,Al-Ahli de Saida,Menetyr Donald,13,,normal,RSSSF
+200607-0015,Al-Ahli de Saida,Abbas Saleh,23,,normal,RSSSF
+200607-0015,Al-Ahli de Saida,Ali Ahmad,28,,normal,RSSSF
+200607-0016,Safa,Hussein Tahhan,53,,normal,RSSSF
+200607-0018,Nejmeh,Ali Nassereddine,3,,normal,RSSSF
+200607-0018,Nejmeh,Ali Nassereddine,21,,normal,RSSSF
+200607-0018,Nejmeh,Abbas Atwi,32,,normal,RSSSF
+200607-0018,Nejmeh,Abbas Atwi,80,,normal,RSSSF
+200607-0018,Nejmeh,Akram Moghrabi,38,,normal,RSSSF
+200607-0018,Nejmeh,Mohammad Ghaddar,70,,normal,RSSSF
+200607-0018,Nejmeh,Mohammad Ghaddar,74,,normal,RSSSF
+200607-0018,Nejmeh,Mohammad Ghaddar,88,,normal,RSSSF
+200607-0018,Nejmeh,Khaled Hamieh,72,,normal,RSSSF
+200607-0019,Al-Ahed,Hassan Maatouk,10,,normal,RSSSF
+200607-0019,Al-Ahed,Mahmoud al Ali,51,,normal,RSSSF
+200607-0019,Al-Ahed,Mahmoud al Ali,75,,normal,RSSSF
+200607-0019,Al-Ahed,Mahmoud al Ali,79,,normal,RSSSF
+200607-0019,Sagesse,Paul Roustom,37,,penalti,RSSSF
+200607-0019,Sagesse,Paul Roustom,66,,normal,RSSSF
+200607-0019,Sagesse,Tomy Giacomeli,80,,normal,RSSSF
+200607-0020,Al-Ahli de Saida,Ali Hamieh,70,,normal,RSSSF
+200607-0020,Al-Tadamon de Tiro,Mahmoud Bashkar,57,,normal,RSSSF
+200607-0022,Nejmeh,Mohammad Hammoud,17,,contra,RSSSF
+200607-0022,Al-Ansar de Beirute,Ahmad Abbas,14,,normal,RSSSF
+200607-0022,Al-Ansar de Beirute,Fadi Ghossen,25,,normal,RSSSF
+200607-0023,Al-Mabarra,Esteban Gabriel,39,,normal,RSSSF
+200607-0024,Al-Ansar de Beirute,Nasrat al Jamal,52,,normal,RSSSF
+200607-0024,Al-Ansar de Beirute,Fadi Ghossen,59,,penalti,RSSSF
+200607-0025,Tripoli SC,Ibrahim Manah,5,,penalti,RSSSF
+200607-0025,Al-Ahli de Saida,Mahmoud al Bsatt,76,,normal,RSSSF
+200607-0026,Al-Rayyan de Sarafand,Diaa Berrou,65,,contra,RSSSF
+200607-0026,Al-Rayyan de Sarafand,Abbas Kteish,90,4,normal,RSSSF
+200607-0027,Sagesse,Mohammad Kassas,44,,normal,RSSSF
+200607-0027,Sagesse,Tomy Giacomeli,73,,normal,RSSSF
+200607-0027,Al-Tadamon de Tiro,Mahmoud Bashkar,79,,normal,RSSSF
+200607-0027,Al-Tadamon de Tiro,Mahmoud Bashkar,90,1,normal,RSSSF
+200607-0028,Safa,Amer Khan,5,,normal,RSSSF
+200607-0028,Safa,Ramez Dayoub,35,,normal,RSSSF
+200607-0028,Safa,Hussein Tahhan,40,,normal,RSSSF
+200607-0028,Safa,Hussein Tahhan,41,,normal,RSSSF
+200607-0028,Safa,Rami Kaddoura,59,,normal,RSSSF
+200607-0028,Safa,Khoder Salami,83,,normal,RSSSF
+200607-0029,Shabab Al-Sahel,Mohammad Itani,66,,normal,RSSSF
+200607-0029,Al-Mabarra,Esteban Gabriel,80,,normal,RSSSF
+200607-0029,Al-Mabarra,Rami Asaad,90,7,normal,RSSSF
+200607-0030,Nejmeh,Abbas Atwi,27,,normal,RSSSF
+200607-0030,Nejmeh,Hagop Donabedian,57,,normal,RSSSF
+200607-0030,Nejmeh,Mohammad Ghaddar,72,,normal,RSSSF
+200607-0030,Nejmeh,Ali Nassereddine,89,,normal,RSSSF
+200607-0031,Shabab Al-Sahel,Abbas Sweidan,24,,normal,RSSSF
+200607-0031,Shabab Al-Sahel,Ghassan Chwayeikh,76,,normal,RSSSF
+200607-0031,Salam Zgharta,Husseim Mostafa,8,,normal,RSSSF
+200607-0032,Nejmeh,Mohammad Ghaddar,11,,normal,RSSSF
+200607-0032,Nejmeh,Ahmad Nohmani,57,,normal,RSSSF
+200607-0032,Sagesse,Tomy Giacomeli,9,,normal,RSSSF
+200607-0032,Sagesse,Tomy Giacomeli,64,,normal,RSSSF
+200607-0032,Sagesse,Ahmad Ayyoub,90,5,normal,RSSSF
+200607-0033,Al-Ansar de Beirute,Malek Hassoun,16,,normal,RSSSF
+200607-0033,Al-Ansar de Beirute,Malek Hassoun,21,,normal,RSSSF
+200607-0033,Al-Ansar de Beirute,Hamid Basma,81,,normal,RSSSF
+200607-0034,Tripoli SC,Massel Joseph,13,,normal,RSSSF
+200607-0034,Tripoli SC,Ali Safwan,63,,normal,RSSSF
+200607-0034,Al-Tadamon de Tiro,Bilal Bourji,85,,normal,RSSSF
+200607-0034,Al-Tadamon de Tiro,Wassim Abdelhadi,87,,normal,RSSSF
+200607-0034,Al-Tadamon de Tiro,Gerard Dakach,11,,normal,RSSSF
+200607-0035,Safa,Mohammad Karhani,48,,normal,RSSSF
+200607-0035,Safa,Ramez Dyoub,49,,penalti,RSSSF
+200607-0035,Safa,Khoder Salami,79,,normal,RSSSF
+200607-0035,Al-Ahli de Saida,Fadi Baalbaki,7,,normal,RSSSF
+200607-0037,Al-Ansar de Beirute,Ali Layla,5,,normal,RSSSF
+200607-0037,Al-Ansar de Beirute,Saleh Sadir,59,,normal,RSSSF
+200607-0037,Al-Rayyan de Sarafand,Hassan Mallah,65,,normal,RSSSF
+200607-0038,Nejmeh,Wassim Abdelhadi,40,,normal,RSSSF
+200607-0038,Nejmeh,Nasrat Fouhani,84,,normal,RSSSF
+200607-0038,Al-Tadamon de Tiro,Mohammad Ghaddar,59,,normal,RSSSF
+200607-0038,Al-Tadamon de Tiro,Mohammad Ghaddar,67,,normal,RSSSF
+200607-0039,Sagesse,Mohammad Kassas,29,,normal,RSSSF
+200607-0041,Al-Ahli de Saida,Aboubaker Bah,40,,penalti,RSSSF
+200607-0041,Al-Ahli de Saida,Ali Hamam,65,,normal,RSSSF
+200607-0041,Shabab Al-Sahel,Ghassan Chwayeikh,79,,normal,RSSSF
+200607-0041,Shabab Al-Sahel,Ghassan Chwayeikh,81,,normal,RSSSF
+200607-0042,Al-Mabarra,Esteban Gabriel,40,,normal,RSSSF
+200607-0042,Al-Mabarra,Esteban Gabriel,45,,penalti,RSSSF
+200607-0042,Al-Mabarra,Esteban Gabriel,90,,normal,RSSSF
+200607-0042,Al-Mabarra,Tarek al Ali,80,,normal,RSSSF
+200607-0043,Al-Ahli de Saida,Walid al Miri,75,,normal,RSSSF
+200607-0044,Al-Ahed,"Abbas Atwi ""Unica""",20,,normal,RSSSF
+200607-0044,Al-Ahed,Mahmoud al Ali,24,,normal,RSSSF
+200607-0044,Al-Ahed,Ahmad Trad,27,,normal,RSSSF
+200607-0044,Al-Ansar de Beirute,Saleh Sadir,50,,penalti,RSSSF
+200607-0044,Al-Ansar de Beirute,Saleh Sadir,80,,normal,RSSSF
+200607-0044,Al-Ansar de Beirute,Abbas Kenaan,61,,contra,RSSSF
+200607-0044,Al-Ansar de Beirute,Nasrat al Jamal,90,1,normal,RSSSF
+200607-0045,Tripoli SC,Mohammad Kabbout,37,,normal,RSSSF
+200607-0045,Tripoli SC,Mohammad al Ayyoubi,82,,normal,RSSSF
+200607-0045,Nejmeh,Abbas Atwi,22,,normal,RSSSF
+200607-0045,Nejmeh,Abbas Atwi,28,,normal,RSSSF
+200607-0045,Nejmeh,Abbas Atwi,90,1,normal,RSSSF
+200607-0045,Nejmeh,Faysal Antar,42,,normal,RSSSF
+200607-0045,Nejmeh,Faysal Antar,51,,penalti,RSSSF
+200607-0045,Nejmeh,Ali Nassereddine,59,,normal,RSSSF
+200607-0048,Shabab Al-Sahel,Ghassan Chwayeikh,4,,normal,RSSSF
+200607-0048,Sagesse,Tomy Giacomeli,75,,normal,RSSSF
+200607-0050,Al-Ahli de Saida,Donald Menetyr,20,,normal,RSSSF
+200607-0050,Al-Ahli de Saida,Aboubaker Bah,69,,normal,RSSSF
+200607-0050,Al-Ahli de Saida,Ezzat Khalil,77,,normal,RSSSF
+200607-0051,Sagesse,Mohammad Kassas,1,,normal,RSSSF
+200607-0051,Sagesse,Fagner Dos Santos,68,,normal,RSSSF
+200607-0051,Al-Mabarra,Ahmad Itani,87,,normal,RSSSF
+200607-0053,Safa,Amer Khan,16,,normal,RSSSF
+200607-0054,Salam Zgharta,Mohammad Obeid,85,,penalti,RSSSF
+200607-0054,Salam Zgharta,Sayed Basim,90,3,normal,RSSSF
+200607-0054,Al-Ansar de Beirute,Malek Hassoun,10,,normal,RSSSF
+200607-0054,Al-Ansar de Beirute,Malek Hassoun,62,,normal,RSSSF
+200607-0054,Al-Ansar de Beirute,Ahmad Mnajed Abbas,66,,normal,RSSSF
+200607-0054,Al-Ansar de Beirute,Hamza al Masri,73,,normal,RSSSF
+200607-0055,Al-Mabarra,Hassan Hamdan,14,,normal,RSSSF
+200607-0055,Al-Mabarra,Esteban Gabriel,45,,normal,RSSSF
+200607-0057,Sagesse,Tomy Giacomeli,49,,normal,RSSSF
+200607-0058,Tripoli SC,Mohammad Tahan,20,,normal,RSSSF
+200607-0058,Tripoli SC,Mohammad Kabbout,45,,normal,RSSSF
+200607-0058,Shabab Al-Sahel,Hussein Ballout,9,,normal,RSSSF
+200607-0058,Shabab Al-Sahel,Abbas Sweidan,65,,normal,RSSSF
+200607-0058,Shabab Al-Sahel,Abbas Sweidan,67,,normal,RSSSF
+200607-0058,Shabab Al-Sahel,Ghassan Chwayeikh,90,2,normal,RSSSF
+200607-0059,Nejmeh,Mohammad Ghaddar,90,,penalti,RSSSF
+200607-0059,Safa,Khoder Salami,63,,normal,RSSSF
+200607-0059,Safa,Ramez Dayoub,83,,penalti,RSSSF
+200607-0060,Al-Ansar de Beirute,Saleh Sadir,16,,normal,RSSSF
+200607-0060,Al-Ansar de Beirute,Saleh Sadir,54,,normal,RSSSF
+200607-0060,Al-Ansar de Beirute,Ahmad Mnajed Abbas,65,,normal,RSSSF
+200607-0060,Al-Ahli de Saida,Abbas Saleh,3,,normal,RSSSF
+200607-0060,Al-Ahli de Saida,Donald Menetyr,68,,normal,RSSSF
+200607-0061,Nejmeh,Abbas Atwi,7,,normal,RSSSF
+200607-0063,Al-Tadamon de Tiro,Seck Pierre Mignane,21,,normal,RSSSF
+200607-0063,Al-Ahed,Ali al Attar,43,,normal,RSSSF
+200607-0063,Al-Ahed,Ali al Attar,46,,normal,RSSSF
+200607-0063,Al-Ahed,"Abbas Atwi ""Unica""",65,,normal,RSSSF
+200607-0063,Al-Ahed,Samer Zeineldin,90,2,normal,RSSSF
+200607-0064,Al-Mabarra,Esteban Gabriel,7,,normal,RSSSF
+200607-0064,Al-Mabarra,Ahmad Itani,89,,normal,RSSSF
+200607-0065,Sagesse,Tomy Giacomeli,50,,normal,RSSSF
+200607-0065,Sagesse,Paul Roustom,71,,normal,RSSSF
+200607-0065,Sagesse,Paul Roustom,73,,normal,RSSSF
+200607-0065,Tripoli SC,Mohammad Tahhan,3,,normal,RSSSF
+200607-0065,Tripoli SC,Abelrahman Bella,87,,normal,RSSSF
+200607-0066,Safa,Rami Kaddoura,16,,normal,RSSSF
+200607-0066,Safa,Hussein Tahhan,24,,normal,RSSSF
+200607-0066,Safa,Hussein Tahhan,36,,normal,RSSSF
+200607-0068,Al-Ansar de Beirute,Hamid Basma,50,,normal,RSSSF
+200607-0068,Al-Ansar de Beirute,Fadi Ghossen,67,,normal,RSSSF
+200607-0069,Tripoli SC,Ibrahim Manah,47,,penalti,RSSSF
+200607-0069,Safa,Amer Khan,41,,normal,RSSSF
+200607-0070,Sagesse,Tomy Giacomeli,46,,normal,RSSSF
+200607-0070,Al-Rayyan de Sarafand,Jamal Khalifeh,64,,normal,RSSSF
+200607-0071,Al-Ahed,"Abbas Atwi ""Unica""",58,,normal,RSSSF
+200607-0071,Al-Tadamon de Tiro,Seck Pierre Mignane,21,,normal,RSSSF
+200708-0001,Shabab Al-Bourj,Hussein Sweidan,41,,normal,RSSSF
+200708-0001,Tripoli SC,Anthoni Alexander,63,,normal,RSSSF
+200708-0002,Nejmeh,Ahmad Nohmani,49,,normal,RSSSF
+200708-0002,Nejmeh,Mohammad Ghaddar,51,,normal,RSSSF
+200708-0002,Nejmeh,Ali Nassereddine,66,,normal,RSSSF
+200708-0002,Nejmeh,Ali Nassereddine,74,,normal,RSSSF
+200708-0002,Nejmeh,Abbas Ahmad Atwi,71,,penalti,RSSSF
+200708-0004,Racing Beirut,Donald Menetyr,52,,normal,RSSSF
+200708-0004,Racing Beirut,Donald Menetyr,55,,normal,RSSSF
+200708-0005,Al-Mabarra,Errol McFarlane,36,,normal,RSSSF
+200708-0005,Al-Mabarra,Peter Prospar,56,,normal,RSSSF
+200708-0006,Al-Ansar de Beirute,Paul Roustom,30,,normal,RSSSF
+200708-0006,Al-Ansar de Beirute,Saleh Sadir,90,3,normal,RSSSF
+200708-0007,Al-Ahed,Mohammad Kassas,1,,penalti,RSSSF
+200708-0007,Al-Ahed,"Abbas Atwi ""Unica""",12,,normal,RSSSF
+200708-0007,Al-Ahed,Carnero Sandro,60,,normal,RSSSF
+200708-0007,Al-Tadamon de Tiro,Derick Obe,37,,normal,RSSSF
+200708-0007,Al-Tadamon de Tiro,Ghassan Chwayekh,70,,normal,RSSSF
+200708-0008,Nejmeh,Abbas Ahmad Atwi,19,,normal,RSSSF
+200708-0008,Nejmeh,Abbas Ahmad Atwi,37,,normal,RSSSF
+200708-0009,Al-Ansar de Beirute,Abbas Cheet,65,,contra,RSSSF
+200708-0009,Al-Ansar de Beirute,Saleh Sadir,70,,normal,RSSSF
+200708-0009,Shabab Al-Sahel,Andre Baracho,51,,normal,RSSSF
+200708-0010,Tripoli SC,Mohammad Ghado,40,,normal,RSSSF
+200708-0010,Al-Mabarra,Faysal Antar,2,,normal,RSSSF
+200708-0010,Al-Mabarra,Faysal Antar,26,,normal,RSSSF
+200708-0011,Sagesse,Wartan Ghazarian,49,,normal,RSSSF
+200708-0011,Sagesse,Mahmoud Chahoud,72,,normal,RSSSF
+200708-0012,Safa,Myassi Rafael,7,,normal,RSSSF
+200708-0014,Nejmeh,Mohammad Ghaddar,38,,normal,RSSSF
+200708-0014,Nejmeh,Bilal Cheik el Najjarin,57,,normal,RSSSF
+200708-0014,Tripoli SC,Abdelrahman Bella,70,,normal,RSSSF
+200708-0015,Al-Ansar de Beirute,Saleh Sadir,39,,normal,RSSSF
+200708-0016,Safa,Myassi Rafael,83,,normal,RSSSF
+200708-0016,Al-Ahli de Saida,Abbas Saleh,47,,normal,RSSSF
+200708-0016,Al-Ahli de Saida,Mahmoud al Bsat,52,,normal,RSSSF
+200708-0017,Al-Mabarra,Erol Mcpherlane,36,,normal,RSSSF
+200708-0017,Al-Mabarra,Faysal Antar,76,,normal,RSSSF
+200708-0018,Sagesse,Wartan Ghazarian,53,,normal,RSSSF
+200708-0019,Al-Ansar de Beirute,Saleh Sadir,10,,normal,RSSSF
+200708-0019,Al-Ansar de Beirute,Saleh Sadir,52,,normal,RSSSF
+200708-0019,Al-Ansar de Beirute,Fadi Ghossen,76,,normal,RSSSF
+200708-0020,Al-Mabarra,Peter Prospar,13,,normal,RSSSF
+200708-0020,Al-Mabarra,Errol McFarlane,29,,normal,RSSSF
+200708-0021,Al-Ahed,Mohammad kassas,23,,normal,RSSSF
+200708-0021,Al-Ahed,Carnero Sandro,37,,normal,RSSSF
+200708-0021,Al-Ahed,"Abbas Atwi ""Unica""",40,,normal,RSSSF
+200708-0021,Al-Ahed,Hassan Serhal,75,,contra,RSSSF
+200708-0022,Al-Ahli de Saida,Bilal Arkadan,18,,normal,RSSSF
+200708-0022,Racing Beirut,Ali Ahmad,89,,normal,RSSSF
+200708-0024,Safa,Rami Kaddoura,20,,normal,RSSSF
+200708-0025,Al-Ahed,Carnero Sandro,3,,normal,RSSSF
+200708-0025,Al-Ahed,Hassan Maatouk,6,,normal,RSSSF
+200708-0025,Al-Ahed,Hassan Maatouk,26,,normal,RSSSF
+200708-0025,Al-Ahed,Hassan Maatouk,57,,normal,RSSSF
+200708-0025,Al-Ahed,"Abbas Atwi ""Unica""",74,,normal,RSSSF
+200708-0025,Al-Ahed,Mohammad Abou Atik,75,,normal,RSSSF
+200708-0025,Al-Ahed,Mahmoud al Ali,84,,normal,RSSSF
+200708-0025,Tripoli SC,Mostafa Kasaa,30,,normal,RSSSF
+200708-0027,Al-Mabarra,Faysal Antar,56,,normal,RSSSF
+200708-0027,Al-Mabarra,Errol McFarlane,59,,normal,RSSSF
+200708-0027,Al-Mabarra,Errol McFarlane,88,,normal,RSSSF
+200708-0027,Al-Mabarra,Moussa Hojeij,82,,normal,RSSSF
+200708-0028,Nejmeh,Akram Moghrabi,18,,normal,RSSSF
+200708-0028,Al-Ansar de Beirute,Imad al Miri,9,,normal,RSSSF
+200708-0028,Al-Ansar de Beirute,Imad al Miri,48,,normal,RSSSF
+200708-0028,Al-Ansar de Beirute,Fadi Ghossen,33,,normal,RSSSF
+200708-0030,Shabab Al-Bourj,Issam Abdelsamih,9,,normal,RSSSF
+200708-0030,Shabab Al-Bourj,Issam Abdelsamih,52,,normal,RSSSF
+200708-0030,Shabab Al-Bourj,Issam Abdelsamih,62,,normal,RSSSF
+200708-0030,Sagesse,Wartan Ghazarian,2,,penalti,RSSSF
+200708-0032,Nejmeh,Akram Moghrabi,44,,normal,RSSSF
+200708-0032,Al-Ahed,Bassem Marmar,21,,normal,RSSSF
+200708-0032,Al-Ahed,Hassan Maatouk,73,,normal,RSSSF
+200708-0033,Racing Beirut,Donald Menetyr,82,,normal,RSSSF
+200708-0033,Shabab Al-Sahel,Ahmad Jradi,70,,normal,RSSSF
+200708-0035,Tripoli SC,Anthoni Alexander,90,4,normal,RSSSF
+200708-0035,Sagesse,Ahmad Ayyoub,82,,normal,RSSSF
+200708-0036,Al-Ahli de Saida,Abbas Saleh,22,,normal,RSSSF
+200708-0037,Shabab Al-Bourj,Issam Abdelsamih,42,,normal,RSSSF
+200708-0037,Shabab Al-Bourj,Issam Abdelsamih,47,,normal,RSSSF
+200708-0037,Racing Beirut,Luis Trantik,34,,normal,RSSSF
+200708-0038,Al-Ansar de Beirute,Fadi Ghossen,39,,normal,RSSSF
+200708-0038,Al-Ansar de Beirute,Saleh Sadir,55,,normal,RSSSF
+200708-0039,Shabab Al-Sahel,Ahmad Jradi,40,,normal,RSSSF
+200708-0039,Shabab Al-Sahel,Ahmad Jradi,56,,normal,RSSSF
+200708-0039,Shabab Al-Sahel,Mahmoud Itani,48,,normal,RSSSF
+200708-0039,Shabab Al-Sahel,Hassan Tahmaz,57,,normal,RSSSF
+200708-0039,Al-Ahli de Saida,Hassan al Mohammad,26,,normal,RSSSF
+200708-0040,Sagesse,Ali Bazzi,50,,penalti,RSSSF
+200708-0040,Nejmeh,Abbas Ahmad Atwi,4,,normal,RSSSF
+200708-0040,Nejmeh,Abbas Ahmad Atwi,47,,normal,RSSSF
+200708-0040,Nejmeh,Zakaria Chrara,37,,normal,RSSSF
+200708-0040,Nejmeh,Mohammad Ghaddar,44,,normal,RSSSF
+200708-0040,Nejmeh,Mohammad Ghaddar,56,,normal,RSSSF
+200708-0040,Nejmeh,Mohammad Ghaddar,87,,normal,RSSSF
+200708-0040,Nejmeh,Akram Moghrabi,58,,normal,RSSSF
+200708-0040,Nejmeh,Ali Wassef Mohammad,62,,normal,RSSSF
+200708-0041,Safa,Myassi Rafael,23,,normal,RSSSF
+200708-0041,Safa,Mahoud al Zoghbi,46,,normal,RSSSF
+200708-0043,Nejmeh,Mohammad Ghaddar,32,,normal,RSSSF
+200708-0043,Nejmeh,Mohammad Ghaddar,90,2,normal,RSSSF
+200708-0043,Safa,Mohammad Karhani,65,,normal,RSSSF
+200708-0044,Al-Ahed,Mahmoud al Ali,86,,normal,RSSSF
+200708-0045,Shabab Al-Sahel,Hassan Tahmaz,18,,normal,RSSSF
+200708-0045,Shabab Al-Sahel,Hassan Tahmaz,29,,normal,RSSSF
+200708-0045,Shabab Al-Sahel,Hassan Tahmaz,40,,normal,RSSSF
+200708-0045,Al-Tadamon de Tiro,Hisham Chehemi,24,,normal,RSSSF
+200708-0045,Al-Tadamon de Tiro,Derick Ozuma,70,,normal,RSSSF
+200708-0046,Al-Ansar de Beirute,Malek Hassoun,80,,normal,RSSSF
+200708-0046,Al-Ansar de Beirute,Fadi Ghossen,87,,normal,RSSSF
+200708-0047,Shabab Al-Bourj,Ahmad Trad,16,,normal,RSSSF
+200708-0047,Shabab Al-Bourj,Ali Fedawss,24,,normal,RSSSF
+200708-0047,Shabab Al-Bourj,Abbas Tahan,64,,normal,RSSSF
+200708-0047,Shabab Al-Bourj,Issam Abdelsamih,83,,normal,RSSSF
+200708-0047,Shabab Al-Bourj,Issam Abdelsamih,90,2,normal,RSSSF
+200708-0048,Tripoli SC,Mohammad Tahan,59,,normal,RSSSF
+200708-0048,Racing Beirut,Ali Ahmad,28,,normal,RSSSF
+200708-0049,Nejmeh,Mohammad Ghaddar,88,,normal,RSSSF
+200708-0049,Nejmeh,Mohammad Ghaddar,90,3,normal,RSSSF
+200708-0050,Safa,Ali al Saadi,63,,normal,RSSSF
+200708-0050,Al-Ansar de Beirute,Mootaz Bellah al Jouneydi,90,2,normal,RSSSF
+200708-0051,Sagesse,Mostafa Tosky,28,,normal,RSSSF
+200708-0051,Al-Ahed,Bassem Marmar,10,,normal,RSSSF
+200708-0051,Al-Ahed,Hassan Maatouk,90,2,normal,RSSSF
+200708-0052,Al-Tadamon de Tiro,Ahmad al Hassan,27,,normal,RSSSF
+200708-0052,Al-Tadamon de Tiro,Ghassan Chwayekh,90,1,penalti,RSSSF
+200708-0052,Shabab Al-Bourj,Abbas Kteicch,12,,normal,RSSSF
+200708-0052,Shabab Al-Bourj,Ali Khalil,82,,normal,RSSSF
+200708-0053,Tripoli SC,Mohammad Kabbout,15,,normal,RSSSF
+200708-0053,Tripoli SC,Mostafa Kasaa,68,,normal,RSSSF
+200708-0053,Al-Ahli de Saida,Ali Hamiyeh,40,,normal,RSSSF
+200708-0053,Al-Ahli de Saida,Abbas Saleh,58,,penalti,RSSSF
+200708-0054,Al-Mabarra,Moussa Hojeij,60,,normal,RSSSF
+200708-0054,Shabab Al-Sahel,Hassan Tahmaz,52,,normal,RSSSF
+200708-0056,Nejmeh,Mohammad Ghaddar,45,,normal,RSSSF
+200708-0056,Nejmeh,Mohammad Ghaddar,59,,normal,RSSSF
+200708-0056,Nejmeh,Mohammad Ghaddar,67,,normal,RSSSF
+200708-0057,Tripoli SC,Mostafa Kasaa,49,,normal,RSSSF
+200708-0057,Al-Tadamon de Tiro,Ahmad al Hassan,63,,normal,RSSSF
+200708-0058,Al-Ansar de Beirute,Imad al Miri,7,,normal,RSSSF
+200708-0058,Al-Ansar de Beirute,Edilsson Dasilva,40,,normal,RSSSF
+200708-0058,Al-Ansar de Beirute,Saleh Sadir,86,,normal,RSSSF
+200708-0058,Racing Beirut,Hassan Khatoun,3,,normal,RSSSF
+200708-0060,Shabab Al-Bourj,Julius Jiachio,1,,normal,RSSSF
+200708-0060,Shabab Al-Sahel,Hassan Tahmaz,9,,normal,RSSSF
+200708-0060,Shabab Al-Sahel,Mahmoud Itani,36,,normal,RSSSF
+200708-0060,Shabab Al-Sahel,Hassan Daher,90,1,normal,RSSSF
+200708-0062,Safa,Hussein Tahhan,25,,normal,RSSSF
+200708-0062,Safa,Ali al Saadi,30,,normal,RSSSF
+200708-0062,Sagesse,Youssef al Jawhari,61,,normal,RSSSF
+200708-0062,Sagesse,Youssef al Jawhari,85,,normal,RSSSF
+200708-0063,Al-Ahed,Carnero Sandro,15,,normal,RSSSF
+200708-0063,Al-Ahed,Edvaldo Dos Santos,86,,normal,RSSSF
+200708-0064,Nejmeh,Abbas Ahmad Atwi,76,,penalti,RSSSF
+200708-0065,Al-Ansar de Beirute,Ahmad Mnajed Abbas,7,,normal,RSSSF
+200708-0065,Al-Ansar de Beirute,Saleh Sadir,31,,normal,RSSSF
+200708-0065,Al-Ansar de Beirute,Saleh Sadir,51,,normal,RSSSF
+200708-0065,Al-Ansar de Beirute,Fadi Ghossen,90,,normal,RSSSF
+200708-0066,Shabab Al-Sahel,Mahmoud Itani,8,,normal,RSSSF
+200708-0066,Shabab Al-Sahel,Mahmoud Itani,55,,normal,RSSSF
+200708-0066,Shabab Al-Sahel,Ahmad Jradi,61,,normal,RSSSF
+200708-0066,Tripoli SC,Eddy Lee,32,,normal,RSSSF
+200708-0066,Tripoli SC,Mohammad Obeid,71,,penalti,RSSSF
+200708-0067,Al-Ansar de Beirute,Malek Hassoun,60,,normal,RSSSF
+200708-0067,Al-Ansar de Beirute,Fadi Ghossen,83,,penalti,RSSSF
+200708-0067,Al-Ansar de Beirute,Nasrat al Jamal,90,3,normal,RSSSF
+200708-0068,Nejmeh,Abbas Ahmad Atwi,90,3,normal,RSSSF
+200708-0069,Al-Ahed,Mohammad Halawi,72,,normal,RSSSF
+200708-0070,Shabab Al-Sahel,Hussein Oleik,9,,normal,RSSSF
+200708-0070,Shabab Al-Bourj,Julius Jiachio,63,,normal,RSSSF
+200708-0071,Al-Mabarra,Faysal Antar,9,,penalti,RSSSF
+200708-0071,Al-Mabarra,Faysal Antar,49,,normal,RSSSF
+200708-0071,Al-Mabarra,Errol McFarlane,63,,normal,RSSSF
+200708-0072,Sagesse,Melat Pierre Policabi,30,,contra,RSSSF
+200708-0072,Safa,Ali al Saadi,26,,normal,RSSSF
+200708-0072,Safa,Khoder Salami,53,,normal,RSSSF
