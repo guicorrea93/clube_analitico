@@ -109,7 +109,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 32 | — | 105 | Comores (COM) | `com-1` | pronto |
 | 33 | — | 107 | Gâmbia (GAM) | `gam-1` | pronto |
 | 34 | — | 108 | Guiné Equatorial (EQG) | `eqg-1` | pronto |
-| 35 | — | 109 | Madagascar (MAD) | `mad-1` |  |
+| 35 | — | 109 | Madagascar (MAD) | `mad-1` | pronto |
 | 36 | — | 120 | Guiné-Bissau (GNB) | `gnb-1` |  |
 | 37 | — | 125 | Ruanda (RWA) | `rwa-1` |  |
 | 38 | — | 126 | Zimbábue (ZIM) | `zim-1` |  |
@@ -165,7 +165,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `gab-1` Gabonês | 47 (1977/78–2026) | 3.588 | 67 | "Coleta Gabão (gab-1)..." (23/12; teste OK) | sim (23/12) |
 | `com-1` Comorense | 34 (1979/80–2025/26) | 89 | 24 | "Coleta Comores (com-1)..." (23/12; teste OK) | sim (23/12) |
 | `gam-1` Gambiano | 60 (1965/66–2025/26) | 3.604 | 43 | "Coleta Gâmbia (gam-1)..." (23/12; teste OK) | sim (23/12) |
-| `eqg-1` Equato-Guineense | 44 (1979–2026) | 1.529 | 74 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `eqg-1` Equato-Guineense | 44 (1979–2026) | 1.529 | 74 | "Coleta Guiné Equatorial (eqg-1)..." (23/12; teste OK) | sim (23/12) |
+| `mad-1` Malgaxe | 62 (1960–2025/26) | 2.119 | 228 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -268,7 +269,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13u. `eqg-1` (Guiné Equatorial): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões (1979 a 2026, 44
     edições: 43 campeões e a 2019/20 sem campeão; a era colonial, 1993 a 1995, 2020/21 e 2026/27 fora; de 2000 em diante
     os grupos regionais e a Liguilla Nacional; até 2012 quase só o campeão). Pacote pronto em 23/12 (teste de carga OK;
-    recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (f670e0d5).
+13v. `mad-1` (Madagascar): o Guilherme aprovou o escopo em 23/12, com a opção A em todas as decisões. São 62 edições, de
+    1960 a 2025/26: 61 com campeão e a 2019/20 sem campeão (abandonada pela Covid-19). Ficam fora 1956 e o regional de
+    Antananarivo, 1957 a 1959 e 1964 a 1966 (campeão desconhecido), 1976 e 1984. De 1960 a 1997 só o campeão; até 2019
+    só a fase nacional entre os campeões regionais; a 2024/25 com o grupo nacional e o playoff. Pacote pronto em 23/12
+    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -526,6 +532,48 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Madagascar (`mad-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde a independência, pela lista da RSSSF (`tablesm/madagchamp.html`, "National Championship"). Teve vários nomes: Championnat National, Ligue des Champions, THB Champions League, Pro League e Pureplay Football League. São 62 edições, de 1960 a 2025/26: 61 com campeão e a 2019/20 sem campeão (Pro League abandonada pela Covid-19, com a tabela da interrupção). Os rótulos são os da lista: ano civil até 2019 (1999 e 2000 separados), depois 2019/20, 2021, 2021/22, 2022/23, 2024 (a página se chama 2023/24), 2024/25 e 2025/26. Ficam fora:
+  - o regional de Antananarivo (1935 a 1937) e 1956, da era colonial;
+  - 1957 a 1959 e 1964 a 1966, com campeão "not known" (as Wikipédias dão COSFAP em 1964 a 1966, sem fonte);
+  - 1976 e 1984, sem competição;
+  - as 22 ligas regionais, a Division 2 de 2019 e a Ligue des Champions de 2020 em diante (o 2º nível), as copas e a 2026/27.
+- **Decisões do Guilherme (23/12, opção A em todas):**
+  - começa em 1960;
+  - 1969 com o US Fonctionnaires (as Wikipédias en e fr dão o USCA Foot);
+  - 1962 e 1963 com a AS Fortior e a nota de dúvida da RSSSF;
+  - até 2019 entra só a fase nacional entre os campeões regionais, com todas as fases e sedes;
+  - em 2019, a Phase 1 e a Division 1;
+  - na 2024/25, o grupo nacional único (com o 1º jogo transportado) e o playoff; as três conferências anuladas viram nota;
+  - AS Saint-Michel = ASSM Elgeco Plus; CNaPS Sport e Disciples FC separados (fusão em 2021); BTM e BFV pela lista ano a ano.
+- **Jogos:**
+  - de 1960 a 1997 só o campeão: não há página da RSSSF com a fase nacional, e a `madag92` só traz a liga de Antananarivo;
+  - de 1998 a 2002 os trechos vêm por linha (`_TRECHOS` em `edicoes.py`), e de 1998 a 2001 só parte dos jogos (`incompleta`);
+  - de 2003 em diante o trecho vem pela seção (`ler_rsssf.secao` e `FIM_SEMPRE`);
+  - a 2024/25 começa no "Regular Stage" (linha 129).
+- **Fases (`FASES`):**
+  - 1ª, 2ª e 3ª fase de grupos, em sedes diferentes;
+  - "Fase final" para Final Stage, Groupe/Poule des As, Carré d'As, a Division 1 de 2019 e o Championship Playoff de 2021 (um quadrangular);
+  - semifinais e final em 2001, 2003 a 2005 e de 2021/22 em diante;
+  - em 2010, dois "Grupo de desempate" de três clubes (`Edicao.fases`);
+  - em 2024, o "Grupo do rebaixamento".
+- **Classificação:** a tabela da fase final dá o topo. Os outros clubes vêm pela fase em que pararam: a última tabela em que aparecem, no `importar.py` (tabelas em ordem reversa e nível que ignora os jogos não jogados). Em 2010, 2011 e 2012 o empate ia aos pênaltis: 2 pontos para quem ganhava a disputa e 1 para quem perdia (`PONTOS_PENALTIS`). Clubes que desistiram antes de jogar ou foram excluídos com os W.O. anulados estão em `ANULA_CLUBE` (2002, 2006, 2007, 2010 e 2019).
+- **Casos especiais:**
+  - 2002: o AS Adema 149-0 SOE (placar de três algarismos) entra por `EXTRAS`;
+  - 2003: o "FC Jirama" de cada grupo da 2ª fase vem por `TROCA_FAIXA`, e a escalação da final sai;
+  - 2005: cinco jogos do grupo B listados no grupo F, e o jogo dado ao USJF, por `CORRIGE`; a final foi 0-0 e o desempate de 2006, W.O. para o USCA Foot;
+  - 2007: duas linhas de tabela com 2 resultados em 3 jogos, por `CONSERTA_TEXTO`;
+  - 2008: o Varatraza dos jogos do Carré d'As é o Voromaherin'Alaotra, por `CONSERTA_TEXTO`;
+  - 2011: uma divergência pequena que fica (Académie Ny Antsika).
+- **Identidade:** pelas notas das páginas ("renamed", "aka", "formerly", "merged"; ver `clubes_mad.py`). Fusão faz clube novo: A Dato FC, Mama FCA, AS JET-Kintana FC, AS Avenir Sainte-Anne e CS-DFC (= Disciples FC). Nomes genéricos levam a cidade ou o país: FC Lazio de Antananarivo, FC Tigre de Morondava, FC Transport de Tôlanaro, US Fonctionnaires de Antananarivo, BTM Antananarivo, FC Black Star (Madagascar) e FC Léopard (Madagascar).
+- **ogol** ("Campeonato do Madagáscar", `ogol.com.br/competicao/campeonato-do-madagascar/3257`; as edições vão por id em `edicoes.OGOL_ID`):
+  - jogos de 2014 em diante, poucos até 2019; sem a 2019/20; só o playoff em 2021/22 e 2022/23;
+  - 443 jogos casados;
+  - chama a Disciples FC de "CNaPS Sport" de 2021/22 em diante, a COSFA de "COSFAP" e a ASA Diana de "ASED Diana" (2024);
+  - troca o mando em 4 jogos (2024/25 e 2025/26) e diverge em 1 placar (2024/25);
+  - tem 8 jogos "ANU" em 2021 e põe a ida das quartas de final de 2021/22 em 17/03 (a RSSSF diz 10/04).
+- **Wikipédia:** a lista "Palmarès" do artigo fr "Championnat de Madagascar de football" é a 2ª fonte do campeão (bate em 58 anos; 1969 diverge; 1960 e 1961 faltam). As tabelas dos artigos fr de temporada, de 2010 em diante, são a 3ª fonte (citam a RSSSF). Artilheiro com duas fontes só em 2015 (en e fr).
 
 **Guiné Equatorial (`eqg-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** a Primera División desde 1979 (o primeiro ano com as ligas de europeus e de locais unidas), como a lista da RSSSF (`tablese/eqguineachamp.html`; o radical é "eqguinea") e as Wikipédias en, fr, pt e es: 44 edições, 43 com campeão e a 2019/20 sem (abandonada pela Covid-19, com as tabelas e os jogos da interrupção). Temporadas: ano civil de 1979 a 2015, duas metades de 2015/16 a 2021/22 (a 2018/19 e a 2019/20 jogadas inteiras no ano de fim: `ANO_UNICO`), "2023" em ano civil, 2023/24 e 2024/25 em duas metades, "2026" em ano civil (no papel a 2025/26). Fora: as copas, a supercopa, os troféus e a 2ª e a 3ª divisões.
@@ -1339,6 +1387,31 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Madagascar):**
+- **Páginas:**
+  - a lista é `tablesm/madagchamp.html`;
+  - as páginas de temporada são `madag98`, `madag99`, `madag00` a `madag09` e `madag2010` a `madag2026`;
+  - a `madag92` só traz a liga de Antananarivo; as `madag35`, `36`, `37` e `41` são do regional de Antananarivo;
+  - de 1960 a 1997 não há página (dá 404).
+- **Rótulos:** a `madag00` se chama "1999/2000" (é a 2000), a `madag2020` é a 2019/20 e a `madag2024` se chama "2023/24" (é a 2024).
+- **Onde começa a fase nacional:**
+  - 1998 a 2002, por linha: "Championship Final", "Final Tournament 1999", "Ligue de Champions", "Ligue des Champions";
+  - depois, nos títulos "National Championship" (2003, 2004), "Ligue des champions 2005/2006/2007", "THB Champion's League" (2008, 2009), "THB Champions League" (2010 a 2019), "Pro League" e "Pureplay Football League";
+  - de 2009 em diante o topo repete os títulos num índice: vale o último dos 40 primeiros.
+- **Onde acaba:** nas ligas regionais ("Regional Championship", "Regional Leagues", ALFA, a "NB: there are (theoretically) 22 leagues"), nas copas (Coupe de Madagascar, Telma Coupe, Yas Coupe, Super Coupe) e na "Division 2" de 2019.
+- **Formatos que o leitor comum não conhecia:**
+  - grupos "Vondrona A" / "Vondrona 1" (malgaxe), "Poule", "Groupe", "GRoup" e as conferências "Conference/Conférence Nord, Sud, Centre", que viram os grupos N, S e C;
+  - linha de tabela empatada sem número de posição (2010);
+  - nome que começa com número numa tabela ("3FB Toliara", "3FA Antalaha", que ganham um "#" na leitura) ou que termina com número ("COSRM 21");
+  - empates com pênaltis "0/1" nas tabelas de 2010 a 2012;
+  - "o/w" (o mandante não compareceu) e "w/o" sem placar dado;
+  - linhas de jogo recuadas (a 1ª fase de 2005);
+  - o placar de três algarismos (149-0, 2002);
+  - título de fase com as datas ("Second Stage (Oct 16-24 ...)", o "16-24" era lido como placar);
+  - a linha "record at withdrawal:" (2016);
+  - nas segundas fases de 2005 e 2009, as tabelas dos grupos vêm antes das rodadas, com os jogos de todos os grupos juntos (o grupo de cada jogo sai das tabelas, no `conferir.py`).
+- **Notas que o leitor tomava por autores** (`CONSERTA_TEXTO`): "[DSA = ...]", "[AS Fortior won 4-3 on penalties]", "[no extra time played]" e a escalação da final de 2003.
 
 **RSSSF (Guiné Equatorial):**
 - O radical da pasta `tablese/` é "eqguinea" (não "eqguichamp"); a página de 1997 é a `eqguineacup97`; de 2015/16 em diante a página leva o ano do fim (`eqguinea2016` é a 2015/16, `eqguinea2022` a 2021/22, `eqguinea2026` a "2026"). Antes de 2000 só existem 1979, 1987, 1990 e 1997 a 1999.

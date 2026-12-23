@@ -1,0 +1,16 @@
+{
+ "slug": "mad-1",
+ "nome": "Campeonato Malgaxe",
+ "nome_curto": "Malgaxe",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MAD",
+ "pais_nome": "Madagascar",
+ "regiao": null,
+ "confederacao": "CAF",
+ "rotulo_painel": "Malgaxe",
+ "menu_painel": "Madagascar · 1ª divisão",
+ "do_painel": "do Campeonato Malgaxe",
+ "o_painel": "o Campeonato Malgaxe",
+ "observacao": "Campeonato nacional de Madagascar (Championnat National, Ligue des Champions, THB Champions League, Pro League, Pureplay Football League) de 1960 a 2025/26, como a lista de campeões da RSSSF: 61 campeões e a 2019/20 sem campeão (abandonada pela Covid-19). Ficam de fora 1956 (era colonial), 1957 a 1959 e 1964 a 1966 (campeão desconhecido) e 1976 e 1984 (sem campeonato). De 1960 a 1997 só o campeão; até 2019, a fase nacional entre os campeões regionais (sem as ligas regionais)."
+}

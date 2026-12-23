@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -670,6 +670,32 @@ PENDENCIAS: dict[str, list[str]] = {
         "Vesper; o Real Rebola de 1979 e o de 2017/18 em diante como um só. O Akonanguí fica sem cidade (a RSSSF dá "
         "Malabo, Bata e Ebebiyin). O ogol só tem as liguillas de 2018/19, 2021/22 e 2023 (45 jogos casados, sem mando"
         " trocado).",
+    ],
+    "mad-1": [
+        "1960 a 1997 só com o campeão: a RSSSF não tem página da fase nacional desses anos (a madag92 só traz a liga "
+        "de Antananarivo). 1998 a 2001 com parte dos jogos: em 1998 e 2000 só a final, em 2001 só as semifinais e a "
+        "final, em 1999 o torneio final incompleto. Fonte que resolveria: o arquivo da Fédération Malagasy de "
+        "Football ou a imprensa de Antananarivo (Midi Madagasikara, L'Express de Madagascar, Les Nouvelles).",
+        "Decisões do Guilherme (23/12, opção A em todas): começa em 1960 (fora 1956 e o regional de Antananarivo de "
+        "1935 a 1937); 1964 a 1966 fora (RSSSF: \"not known\"; as Wikipédias dão o COSFAP, sem fonte); 1969 com o US "
+        "Fonctionnaires (a Wikipédia fr e a en dão o USCA Foot); 1962 e 1963 com a AS Fortior e a nota de dúvida da "
+        "RSSSF; até 2019 só a fase nacional, sem as ligas regionais; em 2019 a Phase 1 e a Division 1, sem a Division"
+        " 2; 2019/20 sem campeão; 2024/25 com o grupo nacional único e o playoff, sem as conferências anuladas.",
+        "Tabelas que faltam nas páginas: a 1ª fase de 2005, de 2006 em parte e de 2009 não traz tabelas com números "
+        "(os clubes que pararam ali ficam com a campanha calculada). 2011 com uma divergência pequena (Académie Ny "
+        "Antsika: a tabela dá 2-2 nos gols, os jogos 3-3; a Wikipédia fr copia a RSSSF). Tabelas que a página erra e "
+        "ficam como publicadas: 8 pontos do FC Jirama de Antsirabe em 2003 (os jogos dão 7) e 1 ponto do FC JEM em "
+        "2007.",
+        "Artilheiro com duas fontes só em 2015 (Elvi Brunat Baritoa, FC Prescoi, 11: Wikipédia en e fr; COD1-009); a "
+        "RSSSF não dá artilheiro em nenhum ano. Autores dos gols só em 96 dos 6.101 gols (alguns jogos das fases "
+        "finais); cartões, nenhum.",
+        "Identidade a conferir: AS Fortior = AS Fortior de la Côte Est (Toamasina); Fortior Club de la Côte Ouest = "
+        "FCO (Mahajanga); Olympique de Menabe = FC Grand Olympique; AS Andry = RFM Mahasolo = RFM/AS Andry; AS JET "
+        "Mada = RTS-Jet Mada; JSA Antalaha = o \"Antalaha\" campeão de 1973; Racing Club de Nosy Be de 1967 = o de "
+        "2010; ASJF Capricorne = AS JFC Capricorne; Ajesaia de Analamanga e de Bongolava; COSFAP (1988) e COSFA "
+        "separados (o ogol e a Wikipédia fr os juntam). Fusões fazem clube novo: A Dato FC, Mama FCA, AS JET-Kintana "
+        "FC, AS Avenir Sainte-Anne, CS-DFC (= Disciples FC). O ogol chama a Disciples FC de \"CNaPS Sport\" de 2021/22 "
+        "em diante e troca o mando em 4 jogos.",
     ],
 }
 

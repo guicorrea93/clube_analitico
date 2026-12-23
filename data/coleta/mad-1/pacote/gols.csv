@@ -1,0 +1,97 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2000-0001,AS Fortior,Dada,65,,normal,RSSSF
+2000-0001,AS Fortior,Dada,74,,normal,RSSSF
+2000-0001,AS Fortior,Lydien,,,penalti,RSSSF
+2000-0001,Club S Namakia,Angelo,3,,normal,RSSSF
+2000-0001,Club S Namakia,Livamiraho,5,,normal,RSSSF
+2001-0005,Stade Olympique de l'Emyrne,Solo Hery,34,,normal,RSSSF
+2003-0067,Ecoredipharm,Carlos Rakotozafy,119,,normal,RSSSF
+2004-0063,USJF/Ravinala,Rata,45,,normal,RSSSF
+2004-0063,USJF/Ravinala,Coco,55,,normal,RSSSF
+2004-0063,AS Fortior,Lova,23,,normal,RSSSF
+2005-0079,AS Adema,"Guy ""Beloha""",39,,normal,RSSSF
+2005-0079,USCA Foot,Faneva Ima,5,,normal,RSSSF
+2005-0079,USCA Foot,Faneva Ima,18,,normal,RSSSF
+2005-0079,USCA Foot,Eric Faneva,56,,normal,RSSSF
+2006-0075,Académie Ny Antsika,Claudio Ramiadamanana,50,,normal,RSSSF
+2006-0075,Académie Ny Antsika,Mamitiana Rakotoalison,53,,normal,RSSSF
+2006-0075,Académie Ny Antsika,Dimitri Carlos Zozimar,75,,normal,RSSSF
+2006-0075,ASCUM,Ali Mohamed,40,,normal,RSSSF
+2006-0076,AS Adema,Jean de l Or Tsaralaza,7,,normal,RSSSF
+2006-0077,Académie Ny Antsika,Tovohery Rabenandrasana,2,,normal,RSSSF
+2006-0077,Académie Ny Antsika,Tovohery Rabenandrasana,86,,normal,RSSSF
+2006-0077,Académie Ny Antsika,Ravo Elois Mario,83,,normal,RSSSF
+2006-0077,Académie Ny Antsika,Claudio Ramiadamanana,90,,normal,RSSSF
+2006-0077,AS Fortior,Romuald,28,,normal,RSSSF
+2006-0077,AS Fortior,Herman Elodie Rasoloherinjaka,41,,normal,RSSSF
+2006-0079,AS Adema,"Gilbert Raherisoa ""Hery""",48,,normal,RSSSF
+2007-0067,Top Sport,Alexis Mananjara,44,,normal,RSSSF
+2007-0068,Ajesaia,Bolida,85,,normal,RSSSF
+2007-0068,Ajesaia,Satraka,88,,normal,RSSSF
+2007-0069,Top Sport,Barthélemy Rafanomezantsoa,,,normal,RSSSF
+2007-0070,Ajesaia,Setrarivo Rajaonaritiana,22,,normal,RSSSF
+2007-0070,Ajesaia,Maminirina Ramamiharisoa,49,,penalti,RSSSF
+2007-0070,Ajesaia,Velontsiory Rakotondramanana,,,normal,RSSSF
+2007-0074,Académie Ny Antsika,Melin,,,normal,RSSSF
+2007-0074,Académie Ny Antsika,Carlos,,,normal,RSSSF
+2007-0074,Académie Ny Antsika,Carlos,,,normal,RSSSF
+2007-0075,USCA Foot,William S Bota,1,,normal,RSSSF
+2007-0075,USCA Foot,Jimmy Elysé Kano,50,,normal,RSSSF
+2007-0075,USCA Foot,Rija Juvence,70,,normal,RSSSF
+2007-0076,AS Adema,Niasexe,31,,normal,RSSSF
+2007-0076,AS Adema,Niasexe,73,,normal,RSSSF
+2007-0076,AS Adema,Onja,,,normal,RSSSF
+2007-0078,USCA Foot,"Jimmy ""Kanu""",80,,normal,RSSSF
+2007-0079,USCA Foot,Sidoré,44,,normal,RSSSF
+2007-0079,USCA Foot,Bota,58,,normal,RSSSF
+2007-0079,Top Sport,Rahira,80,,normal,RSSSF
+2007-0080,Ajesaia,Julio Razafimahatratra,19,,normal,RSSSF
+2007-0080,Ajesaia,Yvan Rajoarimanana,50,,normal,RSSSF
+2007-0080,Ajesaia,Velontsiory Rakotondramanana,75,,normal,RSSSF
+2007-0080,AS Adema,Jean Christian Rakotonirina,80,,normal,RSSSF
+2007-0082,AS Adema,Jean Fidèle Randriamalala,18,,normal,RSSSF
+2007-0082,AS Adema,Milson Niasexe,30,,normal,RSSSF
+2007-0082,AS Adema,Jean Christian Rakotonirina,59,,normal,RSSSF
+2007-0082,AS Adema,Jean Christian Rakotonirina,70,,normal,RSSSF
+2007-0083,Ajesaia,Yvan Rakotoarimanana,23,,normal,RSSSF
+2007-0083,Ajesaia,Yvan Rakotoarimanana,28,,normal,RSSSF
+2007-0083,Ajesaia,Lalaina Nomenjanahary,42,,normal,RSSSF
+2007-0083,Ajesaia,Lalaina Nomenjanahary,58,,normal,RSSSF
+2007-0083,Ajesaia,Velontsiory Rakotondramanana,62,,normal,RSSSF
+2007-0083,Ajesaia,Njaka,81,,normal,RSSSF
+2007-0084,AS Adema,Jaspers,63,,normal,RSSSF
+2008-0065,AS Adema,Pamphil Rabefitia,44,,normal,RSSSF
+2008-0065,AS Adema,Christian,49,,normal,RSSSF
+2008-0066,Académie Ny Antsika,Olivier,20,,penalti,RSSSF
+2008-0066,Académie Ny Antsika,Carolus Andriamahitsinoro,72,,penalti,RSSSF
+2008-0068,Académie Ny Antsika,Michael Fetraniaina Rabeson,7,,normal,RSSSF
+2008-0068,Académie Ny Antsika,Melin Vitazara,73,,normal,RSSSF
+2009-0029,Académie Ny Antsika,Jimmy,66,,normal,RSSSF
+2009-0030,Ajesaia,Setrarivo,25,,normal,RSSSF
+2009-0030,Ajesaia,Nomenjanahary Lalaina,38,,normal,RSSSF
+2009-0031,Académie Ny Antsika,Carolus Andriamahitsinoro,18,,normal,RSSSF
+2009-0031,Académie Ny Antsika,Carolus Andriamahitsinoro,63,,normal,RSSSF
+2009-0032,Ajesaia,Dora,64,,normal,RSSSF
+2009-0033,Académie Ny Antsika,Carolus Andriamahitsinoro,,,normal,RSSSF
+2009-0033,Académie Ny Antsika,Carolus Andriamahitsinoro,,,normal,RSSSF
+2009-0033,Académie Ny Antsika,Carolus Andriamahitsinoro,,,normal,RSSSF
+2009-0033,Académie Ny Antsika,Tovo Hery Rabenandrasana,,,normal,RSSSF
+2010-0058,Japan Actuel's FC,Rajoarimanana Avotriniaina Yvan,72,,normal,RSSSF
+2010-0058,Japan Actuel's FC,Rajoarimanana Avotriniaina Yvan,86,,normal,RSSSF
+2010-0058,Académie Ny Antsika,Sandratriniaina Njakanirina,77,,normal,RSSSF
+2010-0058,Académie Ny Antsika,Baggio Rakotonomenjanahary,80,,normal,RSSSF
+2010-0059,Japan Actuel's FC,Rajoarimanana Avotriniaina Yvan,38,,normal,RSSSF
+2010-0059,Japan Actuel's FC,Anderson,41,,contra,RSSSF
+2010-0060,CNaPS Sport,José Jean Tigana Razafimanindry,23,,normal,RSSSF
+2010-0060,CNaPS Sport,José Jean Tigana Razafimanindry,34,,normal,RSSSF
+2010-0060,Académie Ny Antsika,Baggio Rakotonomenjanahary,88,,normal,RSSSF
+2010-0061,CNaPS Sport,Rija Juvence Rakotomandimby,20,,normal,RSSSF
+2010-0061,CNaPS Sport,Jeannot Vombola,80,,normal,RSSSF
+2010-0062,AS Adema,Arimanana Rakotoarinosy,31,,normal,RSSSF
+2010-0062,Académie Ny Antsika,Bernard Wilder Nomenjanahary,20,,normal,RSSSF
+2010-0062,Académie Ny Antsika,José Jean Tigana Razafimanindry,90,2,normal,RSSSF
+2021-22-0126,CFFA,Koloina,14,,normal,RSSSF
+2021-22-0126,CFFA,Lalaina,26,,normal,RSSSF
+2021-22-0126,CFFA,Yvan,90,3,normal,RSSSF
+2022-23-0126,Fosa Juniors FC,Vévé,22,,normal,RSSSF
+2024-0081,Disciples FC,Tsila,94,,contra,RSSSF

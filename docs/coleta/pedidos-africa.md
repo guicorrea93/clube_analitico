@@ -2326,3 +2326,69 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Guiné Equatorial (EQG).
+
+## Recado de fim de coleta — mad-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `mad-1` (Campeonato Malgaxe), 62 edições de 1960 a 2025/26: 61 com campeão e a 2019/20 sem campeão.
+   - **Jogos:** 2.119, todos da RSSSF:
+     - 28 decididos fora de campo;
+     - 19 W.O. (16 só com o vencedor);
+     - 41 não jogados ou anulados;
+     - 10 abandonados;
+     - 4 empates sem placar.
+   - **Gols:** 6.101, 96 com autor; 0 cartões.
+   - **Clubes:** 228, todos novos.
+   - **Artilheiro:** em 1 ano (2015, o único com duas fontes, como no COD1-009).
+   - **Fontes:**
+     - RSSSF: a lista de campeões, sem vice, e as páginas de temporada de 1998 a 2025/26, só com a fase nacional (de 1998 a 2001, só parte dos jogos);
+     - ogol (Campeonato do Madagáscar): 443 jogos de 2014 a 2025/26, para conferir;
+     - Wikipédia: a lista de campeões do artigo fr, como 2ª fonte; os artigos fr de temporada de 2010 em diante, como 3ª fonte; os artilheiros dos artigos en e fr.
+2. **Commit:** o deste recado (`Coleta Madagascar (mad-1): 62 edições, 2.119 jogos`).
+3. **Teste de carga:** `mad-1: 62 edições, 2119 jogos, 228 clubes novos -> OK` (numa cópia do banco de 16/12). O `carga_slugs.py` da raiz do scratchpad não existia mais; usei um equivalente meu, com a mesma lógica do `testar_carga.py`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `mad-1`; **país novo: MAD (Madagascar, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas:** ano civil até 2019, depois 2019/20, 2021, 2021/22, 2022/23, 2024, 2024/25 e 2025/26. Não há edição de 1964 a 1966, 1976 nem 1984;
+   - **1960 a 1997 só com o campeão** (34 edições sem jogos), e **1998 a 2001 com "jogos incompletos"**;
+   - **de 2002 a 2019** a edição tem de duas a quatro fases de grupos e uma fase final (Poule des As) ou semifinais e final. A classificação vem da tabela da fase em que cada clube parou;
+   - **de 2021 em diante**, conferências (grupos N e S) e playoff. Em 2021 o playoff é um quadrangular; em 2024 há um grupo do rebaixamento;
+   - **2010 a 2012:** o empate ia aos pênaltis (2 pontos para quem ganhava a disputa, 1 para quem perdia). O ajuste de pontos da classificação é isso;
+   - **2019/20:** sem campeão, com a tabela da interrupção;
+   - **2002:** AS Adema 149-0 SOE (gols contra em protesto), que a tabela conta.
+5. **Decisões tomadas:**
+   - escopo e as decisões do Guilherme (23/12, opção A em todas);
+   - identidade pelas notas das páginas ("renamed", "aka", "formerly", "merged"):
+     - ASSM Elgeco Plus = AS Saint-Michel;
+     - Disciples FC = CS-DFC;
+     - FC Rouge = Inate FC Rouge;
+     - Tanora Heranton'i Manakara = Tiavo Tem;
+     - ASA Diana = ASA Nosy Be;
+     - DCF Tôlanaro = DCF Fort Dauphin;
+     - Olympique de Menabe = FC Grand Olympique;
+     - AS Fortior = AS Fortior de la Côte Est;
+   - fusão faz clube novo: CNaPS Sport, A Dato FC, Mama FCA, AS JET-Kintana FC e AS Avenir Sainte-Anne;
+   - 2008: o Varatraza dos jogos do Carré d'As é o Voromaherin'Alaotra, pela tabela e pela 2ª fase;
+   - 2005: o título é do USCA Foot, que ganhou por W.O. o desempate de 2006.
+
+   Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de 1960 a 1997 (a RSSSF não tem página da fase nacional) e a maior parte dos de 1998 a 2001;
+   - as tabelas da 1ª fase de 2005 e 2009;
+   - o vice antes de 1998;
+   - quase todos os autores dos gols, os cartões e os artilheiros (a RSSSF não dá artilheiro; só 2015 tem duas fontes).
+
+   Fonte que resolveria: o arquivo da Fédération Malagasy de Football ou a imprensa de Antananarivo (Midi Madagasikara, L'Express de Madagascar, Les Nouvelles).
+7. **Onde a revisão deve olhar primeiro:**
+   - 1969 (a Wikipédia fr e a en dão o USCA Foot);
+   - 1962 e 1963 (a dúvida da RSSSF);
+   - COSFAP (1988) x COSFA (o ogol e a Wikipédia fr juntam os dois);
+   - as identidades AS Fortior = Côte Est, Olympique de Menabe = FC Grand Olympique, AS Andry = RFM Mahasolo, AS JET Mada = RTS-Jet Mada, JSA Antalaha = o "Antalaha" de 1973 e o Racing Club de Nosy Be de 1967;
+   - 2003 (os três Jirama e os 8 pontos do FC Jirama de Antsirabe);
+   - 2005 (a final e a 1ª fase sem tabelas);
+   - 2008 (o Carré d'As);
+   - 2011 (Académie Ny Antsika);
+   - o ogol, que chama a Disciples FC de "CNaPS Sport" de 2021/22 em diante.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Madagascar (MAD).
