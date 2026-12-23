@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5995 (5995 com placar); **gols:** 14168; **gols com autor:** 2762 (19%); **cartões:** 0.
 - **Clubes:** 36; **artilheiros:** 12 edições com artilheiro (13 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 751 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 72c57628.
 - **Observação da competição:** liga nacional desde 1966/67 (Syrian League; First Division; Syrian Premier League); sem liga em 1970/71, 1971/72, 1973/74, 1977/78 e 1980/81; 2013 e 2014 em ano civil; 2010/11 sem campeão (abandonada pela guerra civil); dos anos 60 e 70 só as tabelas ou a ordem final
 
 ## 2. Edições, fontes e regras

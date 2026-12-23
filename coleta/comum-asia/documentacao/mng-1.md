@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1725 (1724 com placar); **gols:** 7413; **gols com autor:** 195 (3%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 58 edições; **tabelas publicadas guardadas para conferência:** 241 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** f8b16502.
 - **Observação da competição:** o campeonato nacional desde 1955 (National Championship até 1995, só com os campeões e alguns pódios) e a MFF League desde 1996 (Niislel Lig de 2012 a 2014, National Premier League desde 2015); 2006 sem campeão (a MFF não conta o título); a temporada de transição de 2026 não entra
 
 ## 2. Edições, fontes e regras

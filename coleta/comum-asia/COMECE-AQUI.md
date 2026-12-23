@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 23/12/2026 (lote 2 do multiagente no GitHub: hkg-1 56a20e18, lib-1 fb443c91, ind-1 8eea412c, kgz-1 55d8eb18, tjk-1 7b354562, ban-1 33a0b02e, phi-1 8b6bf073; lote 1 no GitHub, docs 96e0cf99).
+Última atualização: 23/12/2026 (lote 3 do multiagente no GitHub: tpe-1 acd8cbbb, syr-1 72c57628, mya-1 4e11f77a, mng-1 f8b16502, bhu-1 264383a9, prk-1 27fbda50, mdv-1 c2d2801a; lotes 1 e 2 no GitHub, docs 96e0cf99 e 0035936d).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -77,6 +77,13 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `tjk-1` Tajique | 35 (1992–2026) | 2.944 | 56 | 7b354562 (no GitHub) | não |
 | `ban-1` Bangladês | 71 (1948–2025/26) | 3.232 | 55 | 33a0b02e (no GitHub) | não |
 | `phi-1` Filipino | 8 (2017–2025/26) | 694 | 21 | 8b6bf073 (no GitHub) | não |
+| `tpe-1` Taiwanês | 41 (1983–2025/26) | 1.229 | 37 | acd8cbbb (no GitHub) | não |
+| `syr-1` Sírio | 55 (1966/67–2025/26) | 5.995 | 36 | 72c57628 (no GitHub) | não |
+| `mya-1` Birmanês | 30 (1995/96–2025/26) | 2.192 | 45 | 4e11f77a (no GitHub) | não |
+| `mng-1` Mongol | 58 (1955–2025/26) | 1.725 | 57 | f8b16502 (no GitHub) | não |
+| `bhu-1` Butanês | 32 (1986–2026) | 1.077 | 49 | 264383a9 (no GitHub) | não |
+| `prk-1` Norte-Coreano | 41 (1985–2025/26) | 417 | 23 | 27fbda50 (no GitHub) | não |
+| `mdv-1` Maldivo | 24 (2000–2025/26) | 1.411 | 38 | c2d2801a (no GitHub) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -119,13 +126,13 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 26 | Tajiquistão | 18,989 | `tjk-1` | pronto (7b354562) |
 | 27 | Bangladesh | 17,155 | `ban-1` | pronto (33a0b02e) |
 | 28 | Filipinas | 17,037 | `phi-1` | pronto (8b6bf073) |
-| 29 | Taipé Chinesa | 16,140 | `tpe-1` | |
-| 30 | Síria | 15,260 | `syr-1` | |
-| 31 | Mianmar | 14,272 | `mya-1` | |
-| 32 | Mongólia | 9,736 | `mng-1` | |
-| 33 | Butão | 7,535 | `bhu-1` | |
-| 34 | Coreia do Norte | 6,657 | `prk-1` | |
-| 35 | Maldivas | 6,606 | `mdv-1` | |
+| 29 | Taipé Chinesa | 16,140 | `tpe-1` | pronto (acd8cbbb) |
+| 30 | Síria | 15,260 | `syr-1` | pronto (72c57628) |
+| 31 | Mianmar | 14,272 | `mya-1` | pronto (4e11f77a) |
+| 32 | Mongólia | 9,736 | `mng-1` | pronto (f8b16502) |
+| 33 | Butão | 7,535 | `bhu-1` | pronto (264383a9) |
+| 34 | Coreia do Norte | 6,657 | `prk-1` | pronto (27fbda50) |
+| 35 | Maldivas | 6,606 | `mdv-1` | pronto (c2d2801a) |
 | 36 | Palestina | 4,085 | `ple-1` | |
 | 37 | Brunei | 3,620 | `bru-1` | |
 | 38 | Laos | 3,463 | `lao-1` | |
@@ -740,6 +747,234 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      - "Philippine Air Force", "Philippine Army" e "Loyola (Filipinas)" porque "Air Force", "Army" e "Loyola" já existem no banco;
      - a cidade de cada época vai na observação do `clubes.csv`.
 
+27. **Taipé Chinesa (`tpe-1`): no GitHub (acd8cbbb, 23/12)** (teste de carga OK: 41 edições, 1.229 jogos, 37 clubes). Escopo na seção 7: opção A, de 1983 a 2025/26, as 41 edições da lista de campeões da RSSSF (`taiwanchamp.html`): National Football League, Fubon Enterprise, Intercity/City A-League/National Urban League e TFPL. Decisões do Guilherme de 23/12: 1994 com o Taipower campeão; a 2016/17 se chama "2017"; ficam fora 1967/68 e a Intercity de 2007 e 2008; a sub-23 (China Steel 2006, Fubon Financial 2007-08) como clubes com a nota. Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes:
+   - RSSSF em `tablest/` (28 páginas; a temporada pelo título, e as páginas de vários anos, "1986-1993" e "1995-1996", cortadas pela linha do ano);
+   - ogol "liga-taipe" (id 745; jogos de 2009, de 2011 a 2014 e de 2017 em diante; a edição pelas datas, `fontes.edicao_ogol`, porque o rótulo "2010" tem os jogos de 2009);
+   - Wikipédia (tabelas, matrizes com "match1_", caixas de jogo de 2005 a 2007 com autores, cartões e estádio, e os artigos dos clubes).
+   Modelo: `bhr-1` (fontes e relatório) e `sgp-1` (fase acumulada); o `importar.py` e o `parte2.py` foram reescritos para a liga. O que a liga tem de diferente:
+   - o trecho da liga em cada página está em `ler_rsssf.TRECHO`: a mesma página traz a Intercity de 2007 e 2008, a Division B/B League, os classificatórios e a repescagem;
+   - por período:
+     - só o top-4 (`SO_TOP4`): 1984, 1998, 1999, 2001/02, 2002/03, 2004;
+     - top-4 e participantes sem ordem (`PARTICIPANTES`): 1983, 1986 a 1993, 1995, 1996;
+     - só a tabela: 1985, 1997, 2000/01; 1994 com a tabela só em tabelas_publicadas (`TABELA_SO_PUBLICADA`);
+   - em fases (`parte2.FASES`):
+     - 2010: fase final com os números da 1ª fase (tipo "acumulada", conferida com a "Table at start");
+     - 2014 e 2015/16: duas fases e a classificação pela "Aggregate Table";
+     - 2017: final e 3º lugar de ida e volta, com o título pelo gol fora (`_serie`);
+   - jogos especiais:
+     - dados: 2008, 2018, 2020 (o placar de campo pelo "originally");
+     - abandonados: fora; entra o replay (2025/26) ou o jogo terminado em outro dia (2020);
+     - as notas que continuam na coluna da direita vão no `CONSERTA_TEXTO`;
+   - o mando: nas temporadas de sede fixa a RSSSF repete o mesmo clube na frente; fica a ordem dela, com a nota (`mando_repetido`); em 2005 três jogos com o mando da caixa da Wikipédia;
+   - o ogol troca nomes: "Tainan City" em 2009 = Taipei PEC; "Taichung City" em 2019 = Taipei Red Lions; em 2013 um só código para dois clubes; em 2023 troca o mando sem trocar o placar (`OGOL_CORRIGE`, `TABELA_RSSSF`);
+   - identidade (`clubes_tpe.py`, D-29 a):
+     - NSTC = Lu Kuang/Army = Fubon Financial 2006 = Chateau Kenting 2007;
+     - NTUS = Taiwan PEC = Molten Tso I = Kaohsiung Yaoti = Hasus TSU = TSU = Taichung City 2013;
+     - Taipei PEC = Hun Sing = Tainan County 2009;
+     - Ming Chuan = Jing-feng (a confirmar) = Bros 2008;
+     - Tainan City = Taiwan Steel (2012 a 2014 a confirmar);
+     - Hang Yuan = Air Source = Fujen University;
+     - Taipei Elite ≠ Taipei Red Lions (licença assumida em 2021);
+     - nome sem patrocinador.
+
+28. **Síria (`syr-1`): no GitHub (72c57628, 23/12)** (teste de carga OK: 55 edições, 5.995 jogos, 36 clubes). Escopo na seção 7: opção A, de 1966/67 a 2025/26, as 55 edições da lista de campeões da RSSSF (`syrchamp.html`). Decisões do Guilherme de 23/12: 2010/11 sem campeão (54 títulos no pacote; o Al-Shorta fica com 2); os anos antigos com o que houver; 2025/26 só com a tabela. Fora: 2026/27, as copas e as divisões de baixo. Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes:
+   - RSSSF em `tabless/`: a temporada sai do título da página, em `rsssf/paginas.json` ("Syria First Division 2002/03"; "Syria 2013" e "Syria 2014" são de ano civil). Mais `syr72.html`, com as trocas de nome de 1971/72, e `syrfound.html`.
+   - ogol "liga-siria" (id 484): jogos em 2008/09, 2009/10 e de 2016/17 a 2024/25; 2018/19 só com 91. O rótulo "2012/13" é a 2013 e o "2013/14" é a 2014 (`fontes.OGOL_ROTULO`). Cache em `data/cache/ogol-syr-1/`.
+   - Wikipédia: as temporadas de 2006/07 em diante, com a matriz de resultados em 2010/11 e de 2017/18 a 2024/25, e os clubes.
+   Modelo: `bhr-1` (copiado). O que a liga tem de diferente:
+   - por período:
+     - só o campeão, o vice e o 3º da lista: 1994/95 (`SO_CAMPEAO`);
+     - só a ordem: 1968/69, 1972/73, 1974/75 e 1976/77 (`ORDEM`);
+     - tabela digitada com números faltando: 1978/79 e 1984/85 (`MANUAL`);
+     - só a tabela: 1967/68, 1969/70, 1975/76, 1988/89, 1990/91 e 2025/26;
+     - tabela de confrontos sem data: 1966/67, 1981/82 a 1983/84 e 1991/92; a linha de um clube pode faltar (`ler_rsssf.COLUNA_SEM_LINHA`);
+     - 4 pontos por vitória e 2 por empate em 1978/79, 1983/84 e 1993/94 (`importar.PE`, coluna `pontos_empate`);
+   - em fases (`parte2.py`):
+     - 1979/80 e 2024/25: grupos ou turno e quadrangular;
+     - 1995/96: quadrangular com os pontos acumulados (opção "clf": "acumulada");
+     - 2011/12: só tabelas, ordem em `ORDEM_FINAL`;
+     - 2013 a 2015/16: dois grupos e a fase final, com bônus ("pv");
+     - 2014: desempate do título;
+   - 2010/11 sem campeão:
+     - os jogos vêm da matriz da Wikipédia, com uma casa trocada (`explicacoes.WIKI_CORRIGE`);
+     - a final pela vaga na Copa da AFC fica em fase à parte;
+   - 2008/09: desempates do título e do 5º lugar;
+   - anulados: 2001/02 (Al-Jihad e Teshrin, "[annulled]") e 2022/23 (Al-Jazira, `fontes.ANULADOS`); as linhas "-." saem da tabela (`fontes.EXCLUIDOS`);
+   - leitura:
+     - o visitante leva a cidade entre parênteses (o `JOGO` não corta no "(");
+     - a cidade entre colchetes da tabela separa os dois Al-Shourta de 1998/99 e 2000/01;
+     - o ano das fases de julho vem do "virou" das fases anteriores;
+     - a 2004/05 corta na "Preliminary Round" da copa, sem título;
+   - artilheiro publicado pela RSSSF (`ARTILHEIRO_RSSSF`, 11 temporadas);
+   - identidade (`clubes_syr.py`, D-29 a):
+     - pela reforma de 1971/72: Al-Ittihad de Alepo = Al-Ahly (Aleppo); Al-Ahli de Damasco = Al-Majd; Homs Al-Fidaa = Al-Wathba = Al-Fidaa; Al-Karama = Al-Wahda (Homs); Al-Wahda de Damasco = Qasioun; Al-Foutoua = Ghazy; Al-Horriya = Al-Arabi (Aleppo); Homenetmen Aleppo = Al-Soori = Al-Yarmouk; Al-Jazira de Hasaka = Al-Hasaka; Hottin = Al-Sahel (Latakia); Teshrin = Al-Jalaa = Al-Qadisiya;
+     - separados: Barada ≠ Barada (1992) (refundação, a confirmar); Al-Shorta de Damasco ≠ de Alepo;
+     - cidades em português (Damasco, Alepo).
+
+29. **Mianmar (`mya-1`): no GitHub (4e11f77a, 23/12)** (teste de carga OK: 30 edições, 2.192 jogos, 45 clubes novos).
+
+**Escopo** (seção 7): opção A, de 1995/96 a 2025/26, as 30 edições da lista de campeões da RSSSF (`myanchamp.html`).
+- Entram a Premier League de Rangum (1995/96 a 2008/09) e a Myanmar National League (2009/10 em diante).
+- 2021 (cancelada, golpe militar) fica sem edição.
+- 2020 entra com a tabela válida (10 clubes, 90 jogos), sem os 21 jogos anulados do Chin United e do Zwekapin United.
+- Os rótulos são os de dois anos da RSSSF; o ano da Wikipédia fica na observação.
+- 2007/08 entra com a tabela incoerente da RSSSF, como publicada.
+- Ficam fora a Rangoon League (1947 a 1987/88), as copas e a 2026/27.
+
+Recado no fim de `docs/coleta/pedidos-asia.md`.
+
+**Fontes:**
+- RSSSF em `tablesm/`: as páginas que a lista liga, com a temporada pelo título, e a `myanfound.html` (datas de fundação, para a identidade).
+- ogol "liga-myanmar": jogos de 2010 em diante. Os rótulos "2009", "2024" e "2025" são 2009/10, 2023 e 2024/25 (`baixar_ogol.ROTULO`). O ogol ficou instável e foi preciso rodar de novo as edições incompletas.
+- Wikipédia em inglês: tabelas da MNL e, de 2013 em diante, a matriz e as caixas de jogo com os autores; os artigos dos clubes.
+
+**Modelo:** `hkg-1` (copiado). Sem o `parte2.py`, porque todas as edições são de tabela única.
+
+O que a liga tem de diferente:
+- **Trecho da liga:**
+  - nas páginas antigas, por títulos de começo e fim (`ler_rsssf.TRECHO`);
+  - nas da MNL, pelo índice do começo da página: do título da liga, na 2ª vez, ao título seguinte do índice;
+  - a data pode vir no título da rodada ("Round 22 [Oct 29]").
+- **Edições incompletas:**
+  - só o campeão: 1995/96 a 1998/99, 2000/01 e 2001/02 (`SO_CAMPEAO` para as páginas de 1997/98 e 2001/02);
+  - 2006/07 só com os 14 participantes (`PARTICIPANTES`);
+  - 1999/00 e 2007/08 só com a tabela;
+  - jogos parciais em 2002/03, 2003/04 e 2004/05. O "Infantry" de 2002/03 sai (`fontes.FORA_DA_TABELA`), os jogos de 2004 da página de 2004/05 também (`fontes.ANTES`), e o Padamya Naga entra sem números (`LINHAS_EXTRA`);
+  - 2008/09 com a tabela de março em tabelas_publicadas e a classificação pela ordem dos 5 primeiros (`PARCIAL_MARCO`).
+- **Jogos:**
+  - 2011 e 2012 pelo ogol (a RSSSF só tem a tabela);
+  - 2017 com os 6 jogos dados (awd; o Nay Pyi Taw abandonou);
+  - mando repetido em 2009/10 e 2010, sem outra fonte, com nota;
+  - 2014: um jogo com o mando corrigido com prova (`CONSERTA_TEXTO`).
+- **Autores:**
+  - pelas caixas da Wikipédia (`importar.caixas_wiki`): só quando o placar é o mesmo e a caixa tem o autor de todos os gols;
+  - a data da caixa vale também com o ano errado (o mesmo dia e mês, 2017, 2018 e 2025/26);
+  - datas das caixas em três formatos: "5 January 2013", ISO e dia/mês/ano;
+  - o número de homônimo da Wikipédia vira "Nyi Nyi Aung (2)".
+- **Identidade** (`clubes_mya.py`, D-29 a):
+  - Shan United = Kanbawza; Yangon United = Air Bagan; Finance and Revenue = Customs;
+  - Ayeyawady = Delta United; Hantharwady = Okkthar; Rakhine = Rakhapura; Chinland = GFA; Sagaing = Mahar United; City Yangon = Horizon;
+  - YCDC = "Municipal"; MAPT = Ministry of Communications, Posts and Telegraphs;
+  - à parte: Myawady, Tatmadaw e Mawyawadi (a confirmar);
+  - "(Mianmar)" em Ministry of Commerce, Ministry of Transport e Royal FC.
+
+30. **Mongólia (`mng-1`): no GitHub (f8b16502, 23/12)** (teste de carga OK: 58 edições, 1.725 jogos, 57 clubes novos). Escopo na seção 7: opção A, de 1955 a 2025/26, as 58 edições da lista de campeões da RSSSF (`mongchamp.html`).
+   - De 1955 a 1995 (27 edições) só o campeão.
+   - De 1996 a 2025/26 (31 edições), a MFF League com tudo que houver.
+   - 2006 entra sem campeão (a MFF não conta o título); a transição de 2026 e os campeões que só a Wikipédia dá (1986, 1991, 1992, 1993) ficam fora.
+   - Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes:
+   - RSSSF em `tablesm/`: as 38 páginas que a lista liga, com a temporada pelo título (`mong2022.html` é a 2021/22, `mong2026.html` a 2025/26; a `mong2026a.html` é a transição, fora).
+   - ogol "liga-mongolia" (id 2627): jogos de 2011 a 2025/26, menos 2016. A edição de cada temporada está em `fontes.OGOL_ID`, pelas datas: o rótulo "2015/16" é a de 2015, "2018/19" a de 2019, "2011/12" a de 2012.
+   - Wikipédia em inglês: temporadas (tabela de 2006 em diante; matriz em 1997, 2003, 2007, 2009, 2013 a 2017 e 2020) e os artigos dos clubes em `wikipedia/clubes/`.
+   Modelo: `kuw-1` (copiado). `parte2.py` com `FASES` e `edicao_acumulada`; `importar.edicao_podio` para os anos só com o campeão ou o pódio. O que a liga tem de diferente:
+   - por período:
+     - só o campeão: 1955 a 1995;
+     - só o pódio (`importar.PODIO`): 1970, 1974, 1985, 1987 e 1989, com as finais de 1987 e 1989 em `explicacoes.EXTRAS`; 1996 e 1998 a 2002 (em 2002 o 3º lugar é dividido);
+     - só o mata-mata: 2004 e 2005 (os eliminados antes em `parte2.ELIMINADOS`);
+   - formatos:
+     - em fases (`parte2.FASES`): 1997, 2003 a 2011, 2013 (com a disputa da 4ª vaga) e 2014;
+     - fase regular e grupos do título e de baixo com os pontos levados (`ACUMULADAS`): 2019 e 2025/26;
+     - três turnos: 2003 e 2022/23 a 2024/25;
+   - 1997: os dois turnos vêm só em tabelas de confrontos com os dois lados do placar e sem o mando (`parte2.cruzada_1997`). O HET entrou só nas semifinais. A casa 8:1 do Erchim virou 8:0 (`CONSERTA_TEXTO`).
+   - páginas em cp1252: o travessão 0x96 é o separador do placar (o "placar sem hífen" de 2007 era isso) e o 0x9e é o "ž" dos nomes de 2003.
+   - notas da RSSSF que continuam na coluna da direita das linhas de baixo (2022/23, 2024/25): `CONSERTA_TEXTO`.
+   - jogos anulados de quem desistiu (2012 Mazaalaynuud, 2022/23 Ulaanbaatar City, 2025/26 SP Falcons): ficam fora também no ogol (`fontes.ANULADOS`).
+   - 2010: um jogo só com o vencedor ("lt"), sem placar. A 1ª rodada só tem o intervalo dos dias ("[Jul 30-Aug 1]", `ler_rsssf.FAIXA`).
+   - mando: a lista repete a ordem do 1º turno em 1997, 2007 e 2008; a matriz da Wikipédia decide onde bate (`importar.mando_repetido`).
+   - 2008: ±3 pontos sem motivo na tabela (`TABELA_RSSSF`).
+   - identidade (`clubes_mng.py`; regra D-29 a):
+     - Erchim = Khaan Khuns-Erchim (a fusão de 2020 ficou com a história do Erchim); o Khaan Khuns Titem é outro clube;
+     - Ulaanbaataryn Unaganuud = Ulaanbaatar University/DS/IS/UB College;
+     - Ulaanbaatar City é clube novo (comprou a vaga do Khangarid City);
+     - SP Falcons = Selenge Press; Central Stallions = Tuv Buganuud = Tuv Azarganuud; Brera Ilch = Erdenes Ilch; Anduud City = Goyo; Khovdyn Khuleguud = Khovd (o Khovd Western é outro);
+     - Khuch = "Strength", vice de 1987;
+     - Darkhan, Zamchin e Udriin Od a confirmar.
+
+31. **Butão (`bhu-1`): no GitHub (264383a9, 23/12)** (teste de carga OK: 32 edições, 1.077 jogos, 49 clubes novos).
+   Escopo na seção 7: opção A, 32 edições. Entram a A-Division de Thimphu de 1986 e de 1996 a 2011 (a 1ª divisão de fato) e a liga nacional de 2012/13 a 2026 (National League até 2018, Premier League depois). Decisões do Guilherme de 23/12:
+   - 1996 e 2000: Druk Pol campeão; as finais das páginas são de outros torneios;
+   - 1987 a 1995: sem edição;
+   - 2001: a Super League em fases;
+   - ficam fora a A-Division de 2012, a Thimphu League de 2013 a 2018 e a Super League de 2019 e 2020;
+   - 2026 entra.
+   Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes:
+   - RSSSF em `tablesb/`: as 29 páginas que a `bhutanchamp.html` liga e a lista de fundação `bhutanfound.html`. A temporada sai do título: `bhutan2012.html` é a 2012/13 e a "2022/23" é a 2022.
+   - ogol "liga-butanesa" (id 2084): os rótulos estão deslocados, e a edição de cada temporada sai das datas (`fontes.OGOL_EDICAO`). O endereço leva o nome da edição (`baixar_ogol.py` próprio). Não há jogos antes de 2010 nem em 2014.
+   - Wikipédia: as temporadas, com a tabela, e os clubes. 2023 não tem artigo e 2026 redireciona.
+   Modelo: `bhr-1`, com o `ler_rsssf.py` refeito para as páginas do Butão. O que a liga tem de diferente:
+   - o trecho da liga sai do índice do topo da página (2012/13 em diante) ou de `ler_rsssf.TRECHO` (antes);
+   - por período:
+     - só o campeão: 1996 a 2000, 2002 e 2004;
+     - só o campeão e 6 jogos: 2006;
+     - só a ordem: 2011;
+     - tabela sem os gols e 5 jogos: 2003 e 2005;
+     - tabela parcial: 2007 (a ordem dos 8) e 2008 (só os 3 primeiros);
+     - tabela e todos os jogos: 1986 (pela tabela de confrontos, sem data e sem mando), 2009, 2010 e de 2012/13 a 2026;
+   - 2001 em fases (`parte2.py`): grupos de 3, semifinais, 3º lugar e final, com os autores do mata-mata;
+   - resultados sem placar ("bt", "lt", "drw", "-") fora dos jogos, na observação;
+   - jogos dados: 2009, 2016 (5 do Bhutan Clearing) e 2024;
+   - jogos interrompidos e completados no dia seguinte (2024, 2025) com o placar final;
+   - pontos: 2 por vitória em 1986;
+   - identidade (`clubes_bhu.py`):
+     - Druk Pol = Royal Bhutan Police;
+     - Tensung = Royal Bhutan Army (a confirmar);
+     - Thimphu City = Zimdra; Drukpa = Namlha;
+     - Phuentsholing City = Phuentsholing FC (a confirmar);
+     - Druk United de 2003 = o de 2014 (a confirmar);
+     - Paro FC, Thimphu FC e Samtse FC de 2001 e o Thimphu FC de 2026 à parte, com o ano entre parênteses.
+
+32. **Coreia do Norte (`prk-1`): no GitHub (27fbda50, 23/12)** (teste de carga OK: 41 edições, 417 jogos, 23 clubes novos). Escopo na seção 7: opção A, de 1985 a 2025/26, 41 edições. A base é a lista de campeões da RSSSF (`nkorchamp.html`, 1985 a 2023/24), mais 2017, 2024/25 e 2025/26 pela Wikipédia e pelo ogol. Decisões do Guilherme: 2020/21 sem edição (Ryomyong com 2 títulos), 1984 fora, 2007 com o Pyongyang City campeão, 2014 com o Hwaebul campeão, 2019/20 sem campeão. Ficam fora a era antiga (1947-1960), as copas e os "Prizes". País novo: PRK. Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes:
+   - RSSSF em `tablesn/`: a lista de campeões e 24 páginas de temporada. O `baixar_rsssf.py` segue os links "anterior/seguinte", porque a lista não liga 2005, 2008, 2010 e 2012, e pula as páginas femininas. Baixa também a `nkorfound.html` (datas de fundação). Nenhuma página tem autores de gol.
+   - Wikipédia em inglês: o artigo da liga (campeões e artilheiros), as temporadas (tabelas, a matriz completa de 2017/18 e as caixas de jogo de 2012 e 2013) e os artigos dos clubes (`wikipedia/clubes/`).
+   - ogol "campeonato-da-coreia-do-norte" (id 3037): só os campeões, sem jogos. O rótulo é o ano em que a temporada termina ("2018" = 2017/18; "2013/14" = a liga de 2014).
+   Modelo: `bhr-1`, reescrito enxuto. `parte2.py` só para 2007, 2011 e 2012; `campeoes.py` com a lista da RSSSF, mais `EDICOES_EXTRA`, e a conferência com a Wikipédia (`wiki_lista`) e o ogol.
+   O que a liga tem de diferente:
+   - por período:
+     - só o campeão: 1985 a 1994, 1997 a 2001, 2003 a 2006, 2008, 2009 e 2025/26;
+     - só o pódio (às vezes com os números do campeão): 2002, 2010, 2014 a 2017 e de 2021/22 a 2024/25;
+     - só a tabela: 1995 (completa) e 1996 (os 3 primeiros, jogos e pontos);
+     - em fases: 2007 (o mata-mata), 2011 (o quadrangular final, só a tabela) e 2012 (grupos e mata-mata, só pela Wikipédia);
+     - com jogos: 2013 (38 de 45), 2017/18 (completa), 2018/19 (os 152 jogados) e 2019/20 (abandonada, 35 jogos);
+   - datas: a RSSSF dá os dois dias do fim de semana ("[Dec 2,3]"), intervalos ("[Sep 1-16]") e datas com "?". O jogo fica sem data, com o texto na observação (`ler_rsssf._cabecalho`). A temporada vai de dezembro a outubro desde 2017/18;
+   - 2017/18:
+     - a lista do fim da página põe o mesmo clube em casa nos dois jogos do par: o mando vem da matriz de resultados da Wikipédia;
+     - os 10 jogos que a RSSSF não tem também vêm da matriz;
+     - o jogo "apparently reported erroneously" fica de fora (`JOGO_FORA`);
+     - a tabela da RSSSF não fecha ("total goal difference -1"; `TABELA_RSSSF`);
+   - jogos sem placar ("-", "bt", "probably won") ficam de fora;
+   - a lista de campeões da RSSSF troca o 3º de 2021/22 e de 2022/23: vale a página da temporada (`PODIO_PAGINA`);
+   - identidade (`clubes_prk.py`):
+     - April 25 = Central Sports Training School SC;
+     - Pyongyang City = Pyongyang Club = Pyongyang SC;
+     - Kyonggongopsong = Ministry of Light Industry;
+     - Kigwancha = Locomotive;
+     - Chadongcha = Jadongcha = Chandongcha, o campeão de 1989 (a confirmar);
+     - Sobaeksu, Ryomyong e Jebi separados do April 25.
+
+33. **Maldivas (`mdv-1`): no GitHub (c2d2801a, 23/12)** (teste de carga OK: 24 edições, 1.411 jogos, 38 clubes novos). Escopo na seção 7: opção A, só a liga, de 2000 a 2025/26, as 24 edições da lista de campeões da RSSSF e da Wikipédia (a Dhivehi League de 2000 a 2014 e a Dhivehi Premier League de 2015 em diante). 2024 e 2025 sem campeonato. De 2000 a 2008 o campeão é o da liga, com o vencedor do playoff nacional na observação. Ficam de fora o National Championship / President's Cup, a Malé League, a repescagem e a 2026/27. Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes:
+   - RSSSF em `tablesm/`: a temporada sai do título da página, em `rsssf/paginas.json`; a `maled2023.html` tem o título "2022/23", mas é a liga de 2023 (`ler_rsssf.ARQUIVO_EXTRA`);
+   - ogol "liga-das-maldivas" (id 3340): jogos de 2017 em diante; o rótulo "2019" é a 2019/20, o "2021" é a 2020/21 e o "2020" fica de fora (`baixar_ogol.ROTULO`); cache em `data/cache/ogol-mdv-1/`;
+   - Wikipédia: o artigo da liga; as temporadas de 2007 em diante, com a tabela, a matriz e as caixas de jogo (os autores e os cartões em 2015, 2017, 2023 e 2025/26); os clubes, em `wikipedia/clubes/`.
+   Modelo: `sgp-1` (copiado), com o caixas_wiki do `hkg-1`. O que a liga tem de diferente:
+   - a página de cada ano traz todo o futebol do país: a liga é lida só no trecho de cada fase (`edicoes.FASES`: regex "ini" e "fim"; "n" para pular o índice do começo da página, de 2010 em diante);
+   - duas fases com os pontos levados: a "Segunda fase" (a "Second Stage", de 2002 a 2008) e a "Fase do título" (o "Championship Playoff", de 2011 a 2014 e em 2019/20). A classificação é a tabela da 2ª fase e, depois, os outros clubes pela 1ª;
+   - 2018 numa tabela só (o turno de 10 clubes e o returno dos 8 primeiros); em 2019/20 o Victory foi excluído e todos os jogos que faltavam viraram W.O.; em 2023 houve as desistências do Valencia e do Green Streets (8 jogos dados sem data);
+   - todos os jogos no Estádio Nacional: o mandante é só a designação, há pares com o mesmo mandante nos dois jogos, e as matrizes da Wikipédia são por turno. A conferência com as matrizes, com as caixas e com a tabela de confrontos da RSSSF de 2025/26 é pelo par de clubes; as caixas com o mando trocado entram com os lados trocados;
+   - 2025/26 pelo ogol (`JOGO_CORRIGE`: um mando e 3 placares, um deles o W.O. do Green Streets); 2015 com as datas das rodadas 3 a 6 pelas caixas da Wikipédia (`DATA_CAIXA`);
+   - autores da RSSSF sem minuto ("Fazeel (2)", "Ismail Anil og"; `ler_rsssf._lado`);
+   - identidade (`clubes_mdv.py`):
+     - VB Addu FC = VB Sports = IFC = New Lagoons;
+     - Thoddoo FC = Kalhaidhoo ZJ (a confirmar);
+     - Foakaidhoo FC = Foakaidhoo EJ/ZJ;
+     - Mahibadhoo SC ≠ Mahibadhoo ZJ; os times de ilha da Minivan Championship com o código do atol ("AA. Maalhos");
+     - nomes por extenso: Victory Sports Club, Club Valencia, Club Eagles, Club Green Streets.
+
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
 | Arquivo | O que faz |
@@ -936,6 +1171,23 @@ pacotes não mudaram.
 
 ## 7. Decisões do Guilherme já tomadas
 
+- 23/12, lote 3 (multiagente, opção A nas 7, recomendada pelo agente; identidade dos clubes do agente, pela regra
+  D-29 a, com os motivos no `clubes_<pais>.py`):
+  - Taipé Chinesa: **de 1983 a 2025/26** (41 edições, a lista da RSSSF): 1994 Taipower campeão (o Ta Tung desclassificado
+    só em tabelas_publicadas); a 1ª TFPL se chama "2017"; fora 1967/68 e a Intercity de 2007 e 2008; os times da
+    seleção sub-23 como clubes com o nome da época.
+  - Síria: **de 1966/67 a 2025/26** (55 edições): 2010/11 SEM campeão (decisão da federação), a final Shorta x Jaish
+    como fase à parte (valeu a vaga na Copa da AFC); os anos antigos com o que houver.
+  - Mianmar: **de 1995/96 a 2025/26** (30 edições: Premier League de Rangum e MNL): 2021 sem edição (cancelada pelo
+    golpe); 2020 sem os jogos anulados; rótulos da RSSSF.
+  - Mongólia: **de 1955 a 2025/26** (58 edições; 1955 a 1995 só o campeão): 2006 sem campeão (a federação não conta);
+    fora a transição de 2026 e os campeões que só a Wikipédia dá.
+  - Butão: **32 edições** (a A-Division de Thimphu em 1986 e de 1996 a 2011; a liga nacional de 2012/13 a 2026): Druk Pol
+    em 1996 e 2000; 2001 pela Super League; fora a A-Division de 2012 e as eliminatórias.
+  - Coreia do Norte: **de 1985 a 2025/26** (41 edições, quase só campeões): 2020/21 sem edição; 2017 entra; 1984 fora;
+    2007 Pyongyang City; 2014 Hwaebul; 2019/20 sem campeão.
+  - Maldivas: **de 2000 a 2025/26** (24 edições, só a liga): de 2000 a 2008 o campeão é o 1º da liga (o playoff
+    nacional na observação; entra com a President's Cup na fase das copas).
 - 23/12, lote 2 (multiagente, opção A nas 7, recomendada pelo agente; identidade dos clubes do agente, pela regra
   D-29 a, com os motivos no `clubes_<pais>.py`):
   - Hong Kong: **de 1908/09 a 2025/26** (115 edições, a história inteira, como a Wikipédia e os clubes: South China 41).

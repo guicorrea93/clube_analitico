@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 417 (417 com placar); **gols:** 1078; **gols com autor:** 18 (2%); **cartões:** 0.
 - **Clubes:** 23; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 19 edições; **tabelas publicadas guardadas para conferência:** 86 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 27fbda50.
 - **Observação da competição:** liga nacional desde 1985 (Technical Innovation Contest até 2009, Highest Class Football League de 2010 a 2017, DPR Korea Premier Football League desde 2017/18); a maioria das edições só com o campeão; 2019/20 abandonada; 2020/21 não disputada; 1984 (só na Wikipédia) e a era 1947-1960 fora
 
 ## 2. Edições, fontes e regras

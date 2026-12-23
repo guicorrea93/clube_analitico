@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1229 (1229 com placar); **gols:** 4514; **gols com autor:** 143 (3%); **cartões:** 67.
 - **Clubes:** 37; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 41 edições; **tabelas publicadas guardadas para conferência:** 217 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** acd8cbbb.
 - **Observação da competição:** 1ª divisão de Taipé Chinesa (Taiwan) desde 1983: National Football League (1983-2005), Fubon Enterprise Football League (2006-2008), Intercity Football League / City A-League / National Urban League (2009-2015/16) e Taiwan Football Premier League (2017 em diante); de 1983 a 2004 só os quatro primeiros, a lista dos participantes ou a tabela final
 
 ## 2. Edições, fontes e regras

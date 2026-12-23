@@ -34,6 +34,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Tajique | 35 (1992–2026) | 5 | 2944 | 1415 | 0 | 56 | 20 / 1 | não | 7b354562 | 0 | [tjk-1](tjk-1.md) |
 | Campeonato Bangladês | 71 (1948–2025/26) | 40 | 3232 | 2878 | 0 | 55 | 23 / 2 | não | 33a0b02e | 0 | [ban-1](ban-1.md) |
 | Campeonato Filipino | 8 (2017–2025/26) | 0 | 694 | 5 | 0 | 21 | 8 / 0 | não | 8b6bf073 | 0 | [phi-1](phi-1.md) |
+| Campeonato Taiwanês | 41 (1983–2025/26) | 21 | 1229 | 143 | 67 | 37 | 20 / 0 | não | acd8cbbb | 0 | [tpe-1](tpe-1.md) |
+| Campeonato Sírio | 55 (1966/67–2025/26) | 13 | 5995 | 2762 | 0 | 36 | 38 / 0 | não | 72c57628 | 0 | [syr-1](syr-1.md) |
+| Campeonato Birmanês | 30 (1995/96–2025/26) | 9 | 2192 | 4052 | 0 | 45 | 17 / 0 | não | 4e11f77a | 0 | [mya-1](mya-1.md) |
+| Campeonato Mongol | 58 (1955–2025/26) | 31 | 1725 | 195 | 0 | 57 | 23 / 0 | não | f8b16502 | 0 | [mng-1](mng-1.md) |
+| Campeonato Butanês | 32 (1986–2026) | 8 | 1077 | 31 | 0 | 49 | 19 / 0 | não | 264383a9 | 0 | [bhu-1](bhu-1.md) |
+| Campeonato Norte-Coreano | 41 (1985–2025/26) | 35 | 417 | 18 | 0 | 23 | 3 / 3 | não | 27fbda50 | 0 | [prk-1](prk-1.md) |
+| Campeonato Maldívio | 24 (2000–2025/26) | 0 | 1411 | 1772 | 30 | 38 | 23 / 0 | não | c2d2801a | 0 | [mdv-1](mdv-1.md) |
 
 ## Pendências de todas as competições
 
@@ -169,6 +176,41 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **phi-1:** 2019: United City x Kaya-Iloilo de 18/09 (0-2 na RSSSF, 0-1 na Wikipédia) não tem terceira fonte (o ogol de 2019 confirma só o 1-0 de 03/08).
 - **phi-1:** Confirmar se o Philippine Youth National Team (2024/25) continua o Azkals Development Team (2020, 2022/23): hoje ficam separados; um comunicado da PFF resolveria.
 - **phi-1:** O ogol de 2017 só tem a Final Series e o de 2022/23 está vazio: os jogos dessas temporadas ficam conferidos só com a matriz da Wikipédia.
+- **tpe-1:** Autores dos gols só de 2005 a 2007, das caixas de jogo da Wikipédia (143 de 319 gols; completos em 2007), muitos nomes em caracteres chineses sem romanização. Nenhuma página da RSSSF tem autores; resolveria o site da CTFA (ctfa.com.tw, os boletins da TFPL) ou o Soccerway.
+- **tpe-1:** De 1983 a 2004 não há jogos. 1984, 1998, 1999, 2001/02, 2002/03 e 2004 só têm o top-4; 1983, 1986 a 1993, 1995 e 1996 só têm o top-4 e a lista dos participantes, sem pontos. Resolveriam o site de Michael Chen (em chinês, fonte da RSSSF) ou os jornais de Taiwan (United Daily News, China Times).
+- **tpe-1:** O mando de 2005 a 2013 é a ordem da lista da RSSSF: os jogos eram em sede fixa por rodada, e em 2023 o ogol troca o mando de 24 jogos. Uma fonte de mando e estádio por jogo (os boletins da CTFA) resolveria.
+- **tpe-1:** Identidades a confirmar: Jing-feng = Ming Chuan (1989 a 1993); o Tainan City de 2012 a 2014 = Taiwan Steel (ou o Taipei PEC renomeado); Taipei County Hanchuang ≠ Ming Chuan; Air Source = Hang Yuan. Resolveriam a Wikipédia em chinês (zh) dos clubes e a CTFA.
+- **tpe-1:** O ogol não tem 1983 a 2008, 2010 e 2015/16, e em 2013 dá o mesmo código ao Taichung City e aos Taipei City Dragons; em 2010 e 2015/16 só a RSSSF e a Wikipédia conferem.
+- **syr-1:** 1978/79 só com a linha inteira do Al-Jaish e os pontos dos outros, e os grupos de 1979/80 sem jogos: os 28 resultados do Al-Jaish e os 12 do Al-Shorta da RSSSF vêm sem o mando; um jornal sírio da época (Tishreen, Al-Thawra) ou o kooora diriam o mando.
+- **syr-1:** Sem os jogos em 1967/68, 1969/70, 1975/76, 1984/85, 1988/89, 1990/91, 2011/12 e 2025/26, e com só 49 dos 182 jogos em 1996/97; em 1991/92 faltam os 11 jogos em casa do Al-Foutoua (a linha que falta na tabela de confrontos da RSSSF): o kooora e o goalzz têm partes desses anos.
+- **syr-1:** Datas: os jogos de 1966/67 a 1996/97 não têm data, e de 1997/98 a 2002/03 parte dos jogos só tem o intervalo dos dias da rodada; 2010/11 (pela matriz da Wikipédia) também sem data. O ogol não tem esses anos; o kooora teria.
+- **syr-1:** O mando da lista da RSSSF repete o mesmo clube nos dois jogos do par em 78 casos (1985/86 a 2003/04, 1995/96, 2013 e 2014); sem matriz de resultados nesses anos, não há como conferir.
+- **syr-1:** Identidade a confirmar com o Guilherme: Barada (1926) ≠ Barada (1992) (refundação pela Wikipédia; a RSSSF dá os títulos ao clube de hoje, "temporarily known as Thowra"); e a cidade em português (Al-Ittihad de Alepo, e não de Aleppo).
+- **mya-1:** Premier League de Rangum: 1995/96, 1996/97, 1997/98, 1998/99, 2000/01 e 2001/02 só com o campeão, e 2006/07 só com os participantes. Uma fonte birmanesa (New Light of Myanmar, Myanmar Times, arquivos da MFF) poderia dar as tabelas.
+- **mya-1:** Jogos parciais: 2002/03 (42 dos 91), 2003/04 (7 dos 120) e 2004/05 (41 dos 120; o Padamya Naga sem os números). 2008/09 tem só a tabela de março, os 5 primeiros e 2 jogos. 1999/00 e 2007/08 não têm jogos, e a tabela de 2007/08 é incoerente. A imprensa birmanesa da época resolveria.
+- **mya-1:** Mando de 2009/10 (20 pares) e de 2010 (12 pares) com o mesmo clube na frente nos dois jogos, na RSSSF e no ogol. Em 2011, 1 par no ogol. O site da MNL (themnl.com, arquivado) ou o soccermyanmar.com resolveriam.
+- **mya-1:** Autores: só de 2013 em diante, pelas caixas da Wikipédia (2015 quase sem autores). 2009/10 a 2012 estão sem autores; a imprensa ou o arquivo do themnl.com dariam. 2016-08-13 Ayeyawady United 3-1 Zeyar Shwe Myay: a RSSSF dá 3-1; o ogol e a Wikipédia dão 2-1.
+- **mya-1:** Identidade a confirmar: Myawady (2009) x Tatmadaw x Mawyawadi; Banner x Myanmar Railways ("renamed or merged into MRT", 2006); Royal FC (1999/00) x Royal Eleven (2007/08).
+- **mng-1:** Os anos de 1955 a 1995 têm só o campeão (e o pódio em 5 anos): a RSSSF não tem as tabelas e diz 'not known' para 1956-63, 1986 e 1991-93; os jornais mongóis da época (Novosti Mongolii, Unen) ou a MFF poderiam completar.
+- **mng-1:** De 1996 e de 1998 a 2002 só os três primeiros, e de 2004 e 2005 só o mata-mata; a fonte da RSSSF (mujweb.cz/maramara, de Hans Schöggl) ou o arquivo da MFF poderiam dar as tabelas.
+- **mng-1:** Sem data: 1997, 2003 e 2006 inteiros, as semifinais de 2005, a final de 1989 e um jogo de 2009 (data da RSSSF errada); o mando de 1997, 2003 e 2008 não é conhecido (a lista repete a ordem do 1º turno). A Wikipédia em mongol ou o site da MFF poderiam resolver.
+- **mng-1:** Identidade a confirmar: Darkhan (1968 e 2005/06), Zamchin (1978 e 2006) e Udriin Od = Ordiin-Od = Odriin-Od; ITR Bank (1997) x ITI Bank-Bars (1999). Os artigos dos clubes na Wikipédia em mongol poderiam decidir.
+- **mng-1:** 2008: a RSSSF dá -3 pontos ao Ulaanbaataryn Unaganuud e +3 ao Mazaalaynuud sem motivo (talvez o 3-1 da 12ª rodada dado ao Mazaalaynuud); sem cartões e com poucos autores de gol fora de 2003 em todas as temporadas.
+- **bhu-1:** De 1996 a 2000, em 2002, 2004 e 2006 só há o campeão, e em 2003, 2005, 2007 e 2008 a tabela é sem os gols ou parcial, com 5 a 10 jogos. Resolveriam o arquivo do jornal Kuensel (kuenselonline.com) ou o arquivo da federação (bhutanfootball.org).
+- **bhu-1:** Identidade a confirmar: Tensung = Royal Bhutan Army (a lista de fundação da RSSSF de 2022 traz os dois separados); Phuentsholing City = Phuentsholing FC (a lista de fundação dá 2017 ao City); Samtse de 2024 e 2025 = o de 2012/13 (o quadro da Wikipédia diz '2023 (refounded)', sem fonte); Druk United de 2003 = o de 2014 ('revived 2009'). Resolveriam o diretório de clubes da BFF ou a Kuensel.
+- **bhu-1:** Sem autores dos gols e sem cartões de 2009 a 2026: a RSSSF não os dá e o ogol só tem os placares. As fichas de jogo do ogol, do soccerway ou do Facebook da BFF/BPL resolveriam.
+- **bhu-1:** 1986, 2009 e 2010: o mando não é conhecido (todos os jogos em Thimphu, e a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 19 pares em 2009 e em 2010); 1986 também não tem as datas. A Kuensel da época resolveria.
+- **bhu-1:** O ogol não tem a National League de 2014 e está incompleto em 2017, 2018, 2019 e 2021; o 2016 tem o Paro United x Druk United em 03/06, um mês antes da 1ª rodada (a RSSSF dá o mesmo dia, e não há terceira fonte).
+- **prk-1:** 2013: faltam 7 dos 45 jogos (3 sem resultado conhecido e 4 só com o vencedor provável); os boletins da KCNA e do Pyongyang Times de outubro de 2013 (arquivados no Naenara ou no KCNA Watch) resolveriam.
+- **prk-1:** 2014 e 2016 ficaram sem jogos: os 16 resultados soltos de 2014 misturam a liga com o Pochonbo Torch Prize, e de 2016 só há 2 jogos das quartas; as notas da KCNA e do Pyongyang Times desses anos diriam quais jogos são da liga.
+- **prk-1:** 26 edições só com o campeão e 12 só com o pódio (1985-1994, os anos 2000, 2010, 2015 a 2017 e de 2021/22 em diante); as tabelas poderiam vir do livro norte-coreano citado pela Wikipédia (현대조선축구가 걸어온 길, 2014) ou do KCNA Watch.
+- **prk-1:** 2017/18: o placar do Sobaeksu x Ryomyong da 8ª rodada (0-1 na RSSSF, 0-2 na matriz da Wikipédia) e as datas exatas (a RSSSF só dá os dois dias do fim de semana; 10 jogos vêm da matriz, sem data); os boletins da KCNA de 2017-2018 ("Result of 2017-2018 DPRK Premier Football League") resolveriam.
+- **prk-1:** Identidade a confirmar: o Chandongcha campeão de 1989 é o Chadongcha de Chongjin (mesmo nome em coreano e mesma cidade, mas nenhuma fonte liga os dois de forma explícita); a Wikipédia em coreano ou a enciclopédia da KBS sobre o futebol do Norte poderiam confirmar.
+- **mdv-1:** Autores dos gols só onde há fonte: RSSSF de 2001 a 2004 e de 2007 a 2009, e caixas da Wikipédia em 2015, 2017, 2023 e 2025/26. Faltam 2000, 2005, 2006, 2010 a 2014, 2016, 2018, 2019/20, 2020/21 e 2022 (as caixas de 2016, 2018 e 2019/20 estão sem os gols); os relatórios de jogo do Sun Online, do Maldives Soccer e do adhadhu.com, ligados nas caixas, resolveriam.
+- **mdv-1:** 2000 tem só os 22 jogos conhecidos da RSSSF (um 23º sem placar), e o número de jogos da liga não é conhecido; um jornal da época (Haveeru) ou a FAM resolveriam.
+- **mdv-1:** O ogol só tem jogos de 2017 em diante, e 2018 incompleto (34 de 73); de 2000 a 2016 não há uma segunda fonte para os placares, fora a tabela e a matriz da Wikipédia de 2007 em diante.
+- **mdv-1:** A confirmar a identidade de Thoddoo FC = Kalhaidhoo ZJ (renomeado e mudou de ilha) e de Mahibadhoo ZG = Mahibadhoo ZJ; a FAM ou os artigos dos clubes em divehi resolveriam.
+- **mdv-1:** Diferenças que ficaram com a RSSSF: o Victory de 2014 (8-2-9 na Wikipédia), 4 placares das caixas de 2018 e o Eagles x Maziya de 2023 (0-0 no ogol); um relatório de jogo resolveria.
 
 ## Próximas competições
 

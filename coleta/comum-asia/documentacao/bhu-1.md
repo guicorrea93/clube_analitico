@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1077 (1077 com placar); **gols:** 4825; **gols com autor:** 31 (1%); **cartões:** 0.
 - **Clubes:** 49; **artilheiros:** 8 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 178 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 264383a9.
 - **Observação da competição:** a A-Division de Thimphu (1986 e de 1996 a 2011, a 1ª divisão de fato) e a liga nacional (National League de 2012/13 a 2018, Premier League de 2019 em diante); de 1987 a 1995 não há edição; de 1996 a 2008 e em 2011 só o campeão ou dados parciais
 
 ## 2. Edições, fontes e regras

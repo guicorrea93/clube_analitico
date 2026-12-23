@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2192 (2192 com placar); **gols:** 6627; **gols com autor:** 4052 (61%); **cartões:** 0.
 - **Clubes:** 45; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
 - **Classificação final:** 24 edições; **tabelas publicadas guardadas para conferência:** 301 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 4e11f77a.
 - **Observação da competição:** a Premier League de Rangum (1995/96 a 2008/09, liga dos clubes dos ministérios, a 1ª divisão do país) e a Myanmar National League (2009/10 em diante, profissional); 2021 não foi disputada (o golpe militar); de 1995/96 a 2001/02 e em 2006/07 só o campeão
 
 ## 2. Edições, fontes e regras
