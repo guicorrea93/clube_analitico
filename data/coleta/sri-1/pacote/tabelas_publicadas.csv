@@ -1,0 +1,364 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1985,Liga,,1,Saunders SC,Saunders SC,16,13,2,1,,,28,RSSSF (srilanka85: Final Table)
+1985,Liga,,2,York SC,York SC (Colombo),16,13,1,2,,,27,RSSSF (srilanka85: Final Table)
+1985,Liga,,3,Old Bens,Old Bens SC,16,11,3,2,,,25,RSSSF (srilanka85: Final Table)
+1985,Liga,,4,Sunny Mount,Sunny Mount SC,16,10,3,3,,,23,RSSSF (srilanka85: Final Table)
+1985,Liga,,5,Ratnam SC,Ratnam SC,16,11,1,4,,,23,RSSSF (srilanka85: Final Table)
+1985,Liga,,6,Renown SC,Renown SC (Colombo),16,11,0,5,,,22,RSSSF (srilanka85: Final Table)
+1985,Liga,,7,Black Square,Black Square SC,16,7,5,4,,,19,RSSSF (srilanka85: Final Table)
+1985,Liga,,8,Victory SC,Victory SC (Colombo),16,8,2,6,,,18,RSSSF (srilanka85: Final Table)
+1985,Liga,,9,Java Lane,Java Lane SC,16,7,4,5,,,18,RSSSF (srilanka85: Final Table)
+1985,Liga,,10,Nomads,Nomads SC,16,6,5,5,,,17,RSSSF (srilanka85: Final Table)
+1985,Liga,,11,Cooray,Cooray SC,16,6,2,8,,,14,RSSSF (srilanka85: Final Table)
+1985,Liga,,12,Serendib,Serendib SC,16,6,1,9,,,13,RSSSF (srilanka85: Final Table)
+1985,Liga,,13,Aluthkade Rangers,Aluthkade Rangers SC,16,3,3,10,,,9,RSSSF (srilanka85: Final Table)
+1985,Liga,,14,Colpetty United,Colpetty United SC,16,2,2,12,,,6,RSSSF (srilanka85: Final Table)
+1985,Liga,,15,New York,New York SC,16,2,1,13,,,5,RSSSF (srilanka85: Final Table)
+1985,Liga,,16,XI Youngsters,XI Youngsters SC,16,1,1,14,,,3,RSSSF (srilanka85: Final Table)
+1985,Liga,,17,Youngsters SC,Youngsters SC,16,1,0,15,,,2,RSSSF (srilanka85: Final Table)
+1988,Primeira fase,Grupo A,1,Saunders SC,Saunders SC,12,11,1,0,24,2,34,"RSSSF (srilanka88: Primeira fase, Grupo A)"
+1988,Primeira fase,Grupo A,2,Old Bens,Old Bens SC,12,6,1,5,16,14,19,"RSSSF (srilanka88: Primeira fase, Grupo A)"
+1988,Primeira fase,Grupo A,3,Army Bullets,Army Bullets SC,12,6,1,5,13,16,19,"RSSSF (srilanka88: Primeira fase, Grupo A)"
+1988,Primeira fase,Grupo A,4,Madyamalanka,Madyamalanka SC,12,5,2,5,14,14,17,"RSSSF (srilanka88: Primeira fase, Grupo A)"
+1988,Primeira fase,Grupo A,5,Black Square,Black Square SC,11,3,4,4,17,15,13,"RSSSF (srilanka88: Primeira fase, Grupo A)"
+1988,Primeira fase,Grupo A,6,Negombo Youth,Negombo Youth SC,12,3,0,9,10,24,9,"RSSSF (srilanka88: Primeira fase, Grupo A)"
+1988,Primeira fase,Grupo A,7,Sunny Mount,Sunny Mount SC,11,2,1,8,10,19,7,"RSSSF (srilanka88: Primeira fase, Grupo A)"
+1988,Primeira fase,Grupo B,1,Renown,Renown SC (Colombo),10,7,2,1,20,8,23,"RSSSF (srilanka88: Primeira fase, Grupo B)"
+1988,Primeira fase,Grupo B,2,York SC,York SC (Colombo),10,5,4,1,19,8,19,"RSSSF (srilanka88: Primeira fase, Grupo B)"
+1988,Primeira fase,Grupo B,3,Air Force,Blue Eagles SC (Colombo),10,2,7,1,12,7,13,"RSSSF (srilanka88: Primeira fase, Grupo B)"
+1988,Primeira fase,Grupo B,4,Red Diamonds,Red Diamonds SC,9,3,2,4,9,15,11,"RSSSF (srilanka88: Primeira fase, Grupo B)"
+1988,Primeira fase,Grupo B,5,CTB,CTB SC,10,1,4,5,7,7,7,"RSSSF (srilanka88: Primeira fase, Grupo B)"
+1988,Primeira fase,Grupo B,6,Municipal SC,Municipal SC (Colombo),9,1,1,7,6,24,4,"RSSSF (srilanka88: Primeira fase, Grupo B)"
+1989,Primeira fase,Grupo A,1,Ratnam,Ratnam SC,4,3,1,0,14,4,10,"RSSSF (srilanka89: Primeira fase, Grupo A)"
+1989,Primeira fase,Grupo A,2,Victory,Victory SC (Colombo),4,2,1,1,9,6,7,"RSSSF (srilanka89: Primeira fase, Grupo A)"
+1989,Primeira fase,Grupo A,3,York,York SC (Colombo),4,2,1,1,8,7,7,"RSSSF (srilanka89: Primeira fase, Grupo A)"
+1989,Primeira fase,Grupo A,4,Black Square,Black Square SC,4,1,1,2,8,12,4,"RSSSF (srilanka89: Primeira fase, Grupo A)"
+1989,Primeira fase,Grupo A,5,Sunny Mount,Sunny Mount SC,4,0,0,4,10,20,0,"RSSSF (srilanka89: Primeira fase, Grupo A)"
+1989,Primeira fase,Grupo B,1,Renown,Renown SC (Colombo),3,2,1,0,8,0,7,"RSSSF (srilanka89: Primeira fase, Grupo B)"
+1989,Primeira fase,Grupo B,2,Saunders,Saunders SC,3,1,2,0,4,3,5,"RSSSF (srilanka89: Primeira fase, Grupo B)"
+1989,Primeira fase,Grupo B,3,Old Benedictans,Old Bens SC,3,1,1,1,3,2,4,"RSSSF (srilanka89: Primeira fase, Grupo B)"
+1989,Primeira fase,Grupo B,4,Nomads,Nomads SC,3,0,0,3,2,12,0,"RSSSF (srilanka89: Primeira fase, Grupo B)"
+1996,Liga,,1,Police SC (Colombo),Sri Lanka Police SC,16,12,2,2,,,38,"RSSSF (srilanka96: Final Table, só parte dos números)"
+1996,Liga,,2,Saunders SC (Colombo),Saunders SC,,,,,,,,"RSSSF (srilanka96: Final Table, só parte dos números)"
+1996,Liga,,3,Jupiter SC (Negombo),Jupiters SC,,,,,,,,"RSSSF (srilanka96: Final Table, só parte dos números)"
+1997/98,Primeira fase,Grupo A,1,Saunders SC,Saunders SC,8,6,2,0,,,20,"RSSSF (srilanka98: Primeira fase, Grupo A)"
+1997/98,Primeira fase,Grupo A,2,Ratnam SC,Ratnam SC,8,4,3,1,,,15,"RSSSF (srilanka98: Primeira fase, Grupo A)"
+1997/98,Primeira fase,Grupo A,3,Cooray SC,Cooray SC,8,4,2,2,,,14,"RSSSF (srilanka98: Primeira fase, Grupo A)"
+1997/98,Primeira fase,Grupo A,4,Sri Lanka Navy SC,Navy Sea Hawks FC,8,3,4,1,,,13,"RSSSF (srilanka98: Primeira fase, Grupo A)"
+1997/98,Primeira fase,Grupo A,5,Pettah United SC,Pettah United SC,8,4,1,3,,,13,"RSSSF (srilanka98: Primeira fase, Grupo A)"
+1997/98,Primeira fase,Grupo A,6,Wanathamulla Youth SC,Wanathamulla Youth SC,8,2,3,3,,,9,"RSSSF (srilanka98: Primeira fase, Grupo A)"
+1997/98,Primeira fase,Grupo A,7,Red Diamond SC (Kandy),Red Diamonds SC,8,2,3,3,,,9,"RSSSF (srilanka98: Primeira fase, Grupo A)"
+1997/98,Primeira fase,Grupo A,8,New Youngs SC (Wennappuwa),New Young's FC,8,1,0,7,,,3,"RSSSF (srilanka98: Primeira fase, Grupo A)"
+1997/98,Primeira fase,Grupo A,9,Maligawatte Youth SC,Maligawatte Youth SC,8,0,2,6,,,2,"RSSSF (srilanka98: Primeira fase, Grupo A)"
+1997/98,Primeira fase,Grupo B,1,Renown SC,Renown SC (Colombo),,,,,,,,"RSSSF (srilanka98: Primeira fase, Grupo B, só a ordem)"
+1997/98,Primeira fase,Grupo B,2,Air Force,Blue Eagles SC (Colombo),,,,,,,,"RSSSF (srilanka98: Primeira fase, Grupo B, só a ordem)"
+1998/99,Primeira fase,,1,Saunders SC (Colombo),Saunders SC,19,16,2,1,71,10,50,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,2,Renown SC (Colombo),Renown SC (Colombo),19,14,3,2,59,16,45,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,3,Air Force SC (Colombo),Blue Eagles SC (Colombo),19,14,3,2,33,7,45,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,4,Ratnam SC (Colombo),Ratnam SC,19,12,5,2,44,21,41,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,5,Jupiter SC (Negombo),Jupiters SC,19,11,8,0,37,15,41,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,6,Navy SC (Colombo),Navy Sea Hawks FC,19,11,5,3,39,15,38,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,7,Youngsters SC (Kandona),Youngsters SC,19,9,4,6,33,27,31,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,8,Army SC (Colombo),Defenders FC,19,9,3,7,37,23,30,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,9,Negombo Youth SC,Negombo Youth SC,19,9,2,8,33,27,29,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,10,Police SC (Colombo),Sri Lanka Police SC,19,7,4,8,39,29,25,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,11,Cooray SC (Colombo),Cooray SC,19,7,3,9,26,35,24,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,12,Old Bens SC (Colombo),Old Bens SC,19,7,2,10,30,35,23,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,13,Java Lane SC (Colombo),Java Lane SC,19,3,13,3,15,58,22,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,14,Wanathamulla Youth SC (Colombo),Wanathamulla Youth SC,19,5,6,8,23,27,21,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,15,New Youngs SC (Wennapuwa),New Young's FC,19,7,0,12,28,52,21,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,16,Maligawatte Youth SC (Colombo),Maligawatte Youth SC,19,4,4,11,20,36,16,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,17,Red Diamond SC (Kandy),Red Diamonds SC,19,4,2,13,21,49,14,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,18,Hyline SC (Kandy),Hyline SC,19,3,3,13,15,58,12,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,19,York SC (Kandy),York SC (Kandy),19,1,5,13,16,51,8,RSSSF (srilanka99: Primeira fase)
+1998/99,Primeira fase,,20,Pettah United SC (Colombo),Pettah United SC,19,1,3,15,17,58,6,RSSSF (srilanka99: Primeira fase)
+2000/01,Liga,,1,Saunders SC,Saunders SC,21,18,1,2,81,10,55,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,2,Negombo Youth SC,Negombo Youth SC,21,16,3,2,55,16,51,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,3,Jupiter SC,Jupiters SC,21,16,1,4,41,19,49,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,4,Pettah United,Pettah United SC,21,14,3,4,57,18,45,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,5,Air Force SC,Blue Eagles SC (Colombo),21,14,2,5,43,18,44,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,6,Navy SC,Navy Sea Hawks FC,21,13,4,4,42,17,43,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,7,Renown SC,Renown SC (Colombo),21,12,5,4,45,17,41,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,8,Ratnam SC,Ratnam SC,21,11,3,7,48,23,36,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,9,Cooray SC,Cooray SC,21,10,2,9,32,33,32,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,10,Wanathamulia Youth SC,Wanathamulla Youth SC,21,9,4,8,36,26,31,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,11,Blue Star,Blue Star SC,21,10,1,10,36,33,31,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,12,Army SC,Defenders FC,21,9,4,8,33,42,31,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,13,Java Lane SC,Java Lane SC,21,8,6,7,41,38,30,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,14,Old Bens SC,Old Bens SC,21,9,1,11,27,35,28,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,15,Police SC,Sri Lanka Police SC,21,8,4,9,23,32,28,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,16,Maligawatta Youth SC,Maligawatte Youth SC,21,5,4,12,23,54,19,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,17,New Youngs SC,New Young's FC,21,5,2,14,35,52,17,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,18,Red Diamond SC,Red Diamonds SC,21,5,2,14,24,47,17,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,19,Pelicans,Pelicans SC,21,5,1,15,24,59,16,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,20,Hyline SC,Hyline SC,21,3,2,16,17,57,11,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,21,Youngsters SC,Youngsters SC,21,3,1,17,25,63,10,RSSSF (srilanka01: Final Table)
+2000/01,Liga,,22,York SC,York SC (Kandy),21,0,0,21,15,94,0,RSSSF (srilanka01: Final Table)
+2001/02,Liga,,1,Saunders SC,Saunders SC,13,9,4,0,24,10,31,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,2,Negombo Youth SC,Negombo Youth SC,13,6,6,1,,,24,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,3,Jupiters SC Negombo,Jupiters SC,13,6,6,1,,,24,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,4,Air Force SC,Blue Eagles SC (Colombo),13,7,3,3,,,24,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,5,Blue Star SC Kalutara,Blue Star SC,13,6,4,3,,,22,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,6,Renown SC,Renown SC (Colombo),13,,,,,,20,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,7,Java Lane SC,Java Lane SC,13,,,,,,17,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,8,Victory SC,Victory SC (Colombo),13,,,,,,16,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,9,Navy SC,Navy Sea Hawks FC,13,,,,,,16,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,10,Pettah United SC,Pettah United SC,13,,,,,,12,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,11,Old Bens SC,Old Bens SC,13,,,,,,12,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,12,Army SC,Defenders FC,13,,,,,,10,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,13,Cooray SC,Cooray SC,13,,,,,,10,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2001/02,Liga,,14,Ratnam SC,Ratnam SC,13,,,,,,9,"RSSSF (srilanka02: Final Table, só parte dos números)"
+2002,Liga,,1,Negombo Youth,Negombo Youth SC,26,18,3,5,,,57,"RSSSF (srilanka03: Final Table, só parte dos números)"
+2002,Liga,,2,Police,Sri Lanka Police SC,26,,,,,,51,"RSSSF (srilanka03: Final Table, só parte dos números)"
+2002,Liga,,,Pettah United,Pettah United SC,26,2,12,12,,,18,"RSSSF (srilanka03: Final Table, só parte dos números)"
+2003,Liga,,1,Blue Star SC (Kalutara),Blue Star SC,28,16,9,3,44,25,57,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,2,Ratnam SC,Ratnam SC,28,,,,,,53,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,3,Negombo Youth SC,Negombo Youth SC,28,15,5,8,,,50,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,4,Air Force SC,Blue Eagles SC (Colombo),28,,,,,,50,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,5,Police SC,Sri Lanka Police SC,,,,,,,,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,6,Army SC,Defenders FC,,,,,,,,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,7,Navy SC,Navy Sea Hawks FC,,,,,,,,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,8,Jupiters SC (Negombo),Jupiters SC,,,,,,,,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,9,Saunders SC,Saunders SC,,,,,,,,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,10,Java Lane SC,Java Lane SC,,,,,,,,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,11,Old Bens SC,Old Bens SC,,,,,,,,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,12,Renown SC,Renown SC (Colombo),,,,,,,,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,13,Victory SC,Victory SC (Colombo),,,,,,,,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,14,Matara SC,Matara City SC,28,,,,,,21,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2003,Liga,,15,Hyline SC (Dangolla),Hyline SC,28,,,,,,21,"RSSSF (srilanka04: Final Table, só parte dos números)"
+2004/05,Liga,,1,Saunders SC,Saunders SC,30,21,6,3,63,28,69,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,2,Ratnam SC,Ratnam SC,30,20,4,6,61,31,64,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,3,Blue Star SC (Kalutara),Blue Star SC,30,19,5,6,62,37,62,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,4,Negombo Youth SC,Negombo Youth SC,30,17,11,2,61,25,62,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,5,Army SC,Defenders FC,30,15,4,11,63,41,49,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,6,Air Force SC,Blue Eagles SC (Colombo),30,13,8,9,44,33,47,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,7,Renown SC,Renown SC (Colombo),30,12,8,10,37,36,44,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,8,Java Lane SC,Java Lane SC,30,11,10,9,54,48,43,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,9,Police SC,Sri Lanka Police SC,30,11,10,9,42,34,43,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,10,Jupiters SC (Negombo),Jupiters SC,30,9,7,14,40,44,34,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,11,Navy SC,Navy Sea Hawks FC,30,7,8,15,33,38,29,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,12,York SC (Kandy),York SC (Kandy),30,8,5,17,25,56,29,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,13,Matara SC,Matara City SC,30,8,4,18,29,56,28,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,14,Old Bens SC,Old Bens SC,30,6,6,18,33,54,24,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,15,Victory SC,Victory SC (Colombo),30,6,6,18,21,51,24,RSSSF (srilanka05: Final Table)
+2004/05,Liga,,16,New Young SC (Wennapuwa),New Young's FC,30,3,6,21,29,85,15,RSSSF (srilanka05: Final Table)
+2005/06,Liga,,1,Negombo Youth SC,Negombo Youth SC,18,14,2,2,44,14,44,RSSSF (srilanka06: Final Table)
+2005/06,Liga,,2,Ratnam SC,Ratnam SC,18,11,4,3,36,16,37,RSSSF (srilanka06: Final Table)
+2005/06,Liga,,3,Blue Star SC (Kalutara),Blue Star SC,18,9,3,6,27,33,30,RSSSF (srilanka06: Final Table)
+2005/06,Liga,,4,Police SC,Sri Lanka Police SC,18,7,5,6,27,20,26,RSSSF (srilanka06: Final Table)
+2005/06,Liga,,5,Air Force SC,Blue Eagles SC (Colombo),18,7,4,7,15,21,25,RSSSF (srilanka06: Final Table)
+2005/06,Liga,,6,Army SC,Defenders FC,18,6,5,7,25,31,23,RSSSF (srilanka06: Final Table)
+2005/06,Liga,,7,Saunders SC,Saunders SC,18,4,7,7,18,24,19,RSSSF (srilanka06: Final Table)
+2005/06,Liga,,8,Renown SC,Renown SC (Colombo),18,4,6,8,25,25,18,RSSSF (srilanka06: Final Table)
+2005/06,Liga,,9,Jupiters SC (Negombo),Jupiters SC,18,4,6,8,18,24,18,RSSSF (srilanka06: Final Table)
+2005/06,Liga,,10,Java Lane SC,Java Lane SC,18,1,4,13,21,48,7,RSSSF (srilanka06: Final Table)
+2006/07,Liga,,1,Ratnam SC,Ratnam SC,16,13,2,1,43,12,41,RSSSF (srilanka07: Final Table)
+2006/07,Liga,,2,Blue Star SC (Kalutara),Blue Star SC,16,12,1,3,26,20,37,RSSSF (srilanka07: Final Table)
+2006/07,Liga,,3,Negombo Youth SC,Negombo Youth SC,16,10,2,4,35,19,32,RSSSF (srilanka07: Final Table)
+2006/07,Liga,,4,Saunders SC,Saunders SC,16,8,2,6,22,16,26,RSSSF (srilanka07: Final Table)
+2006/07,Liga,,5,Army SC,Defenders FC,16,6,2,8,23,22,20,RSSSF (srilanka07: Final Table)
+2006/07,Liga,,6,Renown SC,Renown SC (Colombo),16,4,2,10,17,28,14,RSSSF (srilanka07: Final Table)
+2006/07,Liga,,7,Air Force SC,Blue Eagles SC (Colombo),16,3,4,9,17,32,13,RSSSF (srilanka07: Final Table)
+2006/07,Liga,,8,Police SC,Sri Lanka Police SC,16,3,3,10,18,29,12,RSSSF (srilanka07: Final Table)
+2006/07,Liga,,9,York SC (Kandy),York SC (Kandy),16,3,2,11,14,37,11,RSSSF (srilanka07: Final Table)
+2007,Primeira fase,Grupo 1,1,Negombo Youth SC,Negombo Youth SC,10,7,1,2,22,9,22,"RSSSF (srilanka08: Primeira fase, Grupo 1)"
+2007,Primeira fase,Grupo 1,2,Ratnam SC,Ratnam SC,10,5,2,3,22,15,17,"RSSSF (srilanka08: Primeira fase, Grupo 1)"
+2007,Primeira fase,Grupo 1,3,Army SC,Defenders FC,10,4,2,4,13,14,14,"RSSSF (srilanka08: Primeira fase, Grupo 1)"
+2007,Primeira fase,Grupo 1,4,Jupiters SC (Negombo),Jupiters SC,10,3,4,3,13,14,13,"RSSSF (srilanka08: Primeira fase, Grupo 1)"
+2007,Primeira fase,Grupo 1,5,Air Force SC,Blue Eagles SC (Colombo),10,2,4,4,12,14,10,"RSSSF (srilanka08: Primeira fase, Grupo 1)"
+2007,Primeira fase,Grupo 1,6,York SC (Kandy),York SC (Kandy),10,1,3,6,5,21,6,"RSSSF (srilanka08: Primeira fase, Grupo 1)"
+2007,Primeira fase,Grupo 2,1,New Young SC (Wennapuwa),New Young's FC,10,7,2,1,23,11,23,"RSSSF (srilanka08: Primeira fase, Grupo 2)"
+2007,Primeira fase,Grupo 2,2,Saunders SC,Saunders SC,10,7,2,1,14,4,23,"RSSSF (srilanka08: Primeira fase, Grupo 2)"
+2007,Primeira fase,Grupo 2,3,Police SC,Sri Lanka Police SC,10,3,3,4,14,16,12,"RSSSF (srilanka08: Primeira fase, Grupo 2)"
+2007,Primeira fase,Grupo 2,4,Blue Star SC (Kalutara),Blue Star SC,10,4,0,6,13,15,12,"RSSSF (srilanka08: Primeira fase, Grupo 2)"
+2007,Primeira fase,Grupo 2,5,Renown SC,Renown SC (Colombo),10,3,1,6,16,16,10,"RSSSF (srilanka08: Primeira fase, Grupo 2)"
+2007,Primeira fase,Grupo 2,6,Old Bens SC,Old Bens SC,10,1,2,7,6,24,5,"RSSSF (srilanka08: Primeira fase, Grupo 2)"
+2008,Primeira fase,Grupo 1,1,Army SC,Defenders FC,10,6,4,0,23,7,22,"RSSSF (srilanka08a: Primeira fase, Grupo 1)"
+2008,Primeira fase,Grupo 1,2,Negombo Youth SC,Negombo Youth SC,10,5,4,1,18,7,19,"RSSSF (srilanka08a: Primeira fase, Grupo 1)"
+2008,Primeira fase,Grupo 1,3,Renown SC,Renown SC (Colombo),10,5,1,4,16,14,16,"RSSSF (srilanka08a: Primeira fase, Grupo 1)"
+2008,Primeira fase,Grupo 1,4,Blue Star SC (Kalutara),Blue Star SC,10,3,3,4,13,14,12,"RSSSF (srilanka08a: Primeira fase, Grupo 1)"
+2008,Primeira fase,Grupo 1,5,New Young SC (Wennapuwa),New Young's FC,10,2,3,5,10,16,9,"RSSSF (srilanka08a: Primeira fase, Grupo 1)"
+2008,Primeira fase,Grupo 1,6,Pelicans SC (Kurunegala),Pelicans SC,10,1,1,8,8,30,4,"RSSSF (srilanka08a: Primeira fase, Grupo 1)"
+2008,Primeira fase,Grupo 2,1,Ratnam SC (Kotahena),Ratnam SC,10,9,0,1,26,13,27,"RSSSF (srilanka08a: Primeira fase, Grupo 2)"
+2008,Primeira fase,Grupo 2,2,Air Force SC,Blue Eagles SC (Colombo),10,7,1,2,17,9,22,"RSSSF (srilanka08a: Primeira fase, Grupo 2)"
+2008,Primeira fase,Grupo 2,3,Saunders SC (Pettah),Saunders SC,10,3,1,6,8,11,10,"RSSSF (srilanka08a: Primeira fase, Grupo 2)"
+2008,Primeira fase,Grupo 2,4,Jupiters SC (Negombo),Jupiters SC,10,2,4,4,13,18,10,"RSSSF (srilanka08a: Primeira fase, Grupo 2)"
+2008,Primeira fase,Grupo 2,5,Police SC,Sri Lanka Police SC,10,2,4,4,11,16,10,"RSSSF (srilanka08a: Primeira fase, Grupo 2)"
+2008,Primeira fase,Grupo 2,6,Java Lane SC (Slave Island),Java Lane SC,10,0,4,6,8,16,4,"RSSSF (srilanka08a: Primeira fase, Grupo 2)"
+2009,Primeira fase,Grupo A,1,Renown SC,Renown SC (Colombo),10,7,3,0,36,14,24,"RSSSF (srilanka2010: Primeira fase, Grupo A)"
+2009,Primeira fase,Grupo A,2,Air Force SC,Blue Eagles SC (Colombo),10,7,2,1,19,6,23,"RSSSF (srilanka2010: Primeira fase, Grupo A)"
+2009,Primeira fase,Grupo A,3,Ratnam SC (Kotahena),Ratnam SC,10,5,1,4,20,10,16,"RSSSF (srilanka2010: Primeira fase, Grupo A)"
+2009,Primeira fase,Grupo A,4,Saunders SC (Pettah),Saunders SC,10,4,3,3,13,13,15,"RSSSF (srilanka2010: Primeira fase, Grupo A)"
+2009,Primeira fase,Grupo A,5,Jupiters SC (Negombo),Jupiters SC,10,1,2,7,10,32,5,"RSSSF (srilanka2010: Primeira fase, Grupo A)"
+2009,Primeira fase,Grupo A,6,Old Bens SC (Kotahena),Old Bens SC,10,0,1,9,6,29,1,"RSSSF (srilanka2010: Primeira fase, Grupo A)"
+2009,Primeira fase,Grupo B,1,Don Bosco SC (Negombo),Don Bosco SC (Negombo),10,7,0,3,24,14,21,"RSSSF (srilanka2010: Primeira fase, Grupo B)"
+2009,Primeira fase,Grupo B,2,Blue Star SC (Kalutara),Blue Star SC,10,6,3,1,20,12,21,"RSSSF (srilanka2010: Primeira fase, Grupo B)"
+2009,Primeira fase,Grupo B,3,Police SC,Sri Lanka Police SC,10,6,0,4,22,15,18,"RSSSF (srilanka2010: Primeira fase, Grupo B)"
+2009,Primeira fase,Grupo B,4,Army SC,Defenders FC,10,3,2,5,18,21,11,"RSSSF (srilanka2010: Primeira fase, Grupo B)"
+2009,Primeira fase,Grupo B,5,New Young SC (Wennapuwa),New Young's FC,10,3,2,5,13,19,11,"RSSSF (srilanka2010: Primeira fase, Grupo B)"
+2009,Primeira fase,Grupo B,6,Negombo Youth SC,Negombo Youth SC,10,1,1,8,10,26,4,"RSSSF (srilanka2010: Primeira fase, Grupo B)"
+2010/11,Liga,,1,Don Bosco SC (Negombo),Don Bosco SC (Negombo),22,13,5,4,37,17,44,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,2,SL Army SC,Defenders FC,22,11,9,2,44,16,42,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,3,Ratnam SC (Kotahena),Ratnam SC,22,12,5,5,46,33,41,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,4,SL Police SC,Sri Lanka Police SC,22,11,8,3,42,22,41,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,5,New Young's SC (Wennapuwa),New Young's FC,22,11,4,7,43,38,37,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,6,SL Air Force SC,Blue Eagles SC (Colombo),22,9,6,7,26,21,33,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,7,Blue Star SC (Kalutara),Blue Star SC,22,8,7,7,25,21,31,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,8,Saunders SC (Pettah),Saunders SC,22,6,7,9,19,25,25,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,9,Java Lane SC (Slave Island),Java Lane SC,22,4,8,10,26,36,20,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,10,Renown SC,Renown SC (Colombo),22,4,7,11,36,44,19,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,11,Kalutara Park SC,Kalutara Park SC,22,3,7,12,21,45,16,RSSSF (srilanka2011: Final Table)
+2010/11,Liga,,12,Jupiter's SC (Negombo),Jupiters SC,22,2,3,17,17,64,9,RSSSF (srilanka2011: Final Table)
+2011/12,Liga,,1,Ratnam SC (Kotahena),Ratnam SC,22,15,2,5,37,20,47,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,2,SL Army SC,Defenders FC,22,11,9,2,31,15,42,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,3,SL Navy SC,Navy Sea Hawks FC,22,12,5,5,31,12,41,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,4,Don Bosco SC (Negombo),Don Bosco SC (Negombo),22,10,7,5,27,20,37,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,5,SL Air Force SC,Blue Eagles SC (Colombo),22,7,10,5,24,20,31,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,6,Renown SC,Renown SC (Colombo),22,8,7,7,28,25,31,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,7,SL Police SC,Sri Lanka Police SC,22,7,9,6,23,21,30,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,8,Blue Star SC (Kalutara),Blue Star SC,22,7,2,13,23,32,23,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,9,Saunders SC (Pettah),Saunders SC,22,4,10,8,18,21,22,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,10,New Young's SC (Wennapuwa),New Young's FC,22,3,8,11,22,42,17,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,11,Nandimithra SC,Civil Security SC,22,3,8,11,19,44,17,RSSSF (srilanka2012: Final Table)
+2011/12,Liga,,12,Java Lane SC (Slave Island),Java Lane SC,22,2,9,11,16,27,15,RSSSF (srilanka2012: Final Table)
+2013,Primeira fase,Grupo A,1,Colombo FC,Colombo FC,18,12,4,2,50,12,40,"RSSSF (srilanka2013: Primeira fase, Grupo A)"
+2013,Primeira fase,Grupo A,2,Ratnam SC (Kotahena),Ratnam SC,18,11,4,3,37,20,37,"RSSSF (srilanka2013: Primeira fase, Grupo A)"
+2013,Primeira fase,Grupo A,3,Blue Star SC (Kalutara),Blue Star SC,18,10,5,3,25,11,35,"RSSSF (srilanka2013: Primeira fase, Grupo A)"
+2013,Primeira fase,Grupo A,4,SL Air Force SC,Blue Eagles SC (Colombo),18,8,4,6,25,17,28,"RSSSF (srilanka2013: Primeira fase, Grupo A)"
+2013,Primeira fase,Grupo A,5,SL Navy SC,Navy Sea Hawks FC,18,7,5,6,24,20,26,"RSSSF (srilanka2013: Primeira fase, Grupo A)"
+2013,Primeira fase,Grupo A,6,Saunders SC (Pettah),Saunders SC,16,5,6,5,14,11,21,"RSSSF (srilanka2013: Primeira fase, Grupo A)"
+2013,Primeira fase,Grupo A,7,Matara City SC,Matara City SC,17,3,6,8,18,33,15,"RSSSF (srilanka2013: Primeira fase, Grupo A)"
+2013,Primeira fase,Grupo A,8,Java Lane SC (Slave Island),Java Lane SC,17,3,6,8,16,38,15,"RSSSF (srilanka2013: Primeira fase, Grupo A)"
+2013,Primeira fase,Grupo A,9,Negombo Youth SC,Negombo Youth SC,17,1,7,9,13,33,10,"RSSSF (srilanka2013: Primeira fase, Grupo A)"
+2013,Primeira fase,Grupo A,10,Super Sun SC (Beruwela),Super Sun SC,17,1,5,11,10,37,8,"RSSSF (srilanka2013: Primeira fase, Grupo A)"
+2013,Primeira fase,Grupo B,1,SL Army SC,Defenders FC,18,12,4,2,47,14,40,"RSSSF (srilanka2013: Primeira fase, Grupo B)"
+2013,Primeira fase,Grupo B,2,Renown SC,Renown SC (Colombo),18,10,5,3,33,23,35,"RSSSF (srilanka2013: Primeira fase, Grupo B)"
+2013,Primeira fase,Grupo B,3,Solid SC (Anuradhapura),Solid SC,18,9,5,4,31,20,32,"RSSSF (srilanka2013: Primeira fase, Grupo B)"
+2013,Primeira fase,Grupo B,4,Don Bosco SC (Negombo),Don Bosco SC (Negombo),18,8,4,6,30,20,28,"RSSSF (srilanka2013: Primeira fase, Grupo B)"
+2013,Primeira fase,Grupo B,5,Nandimithra SC,Civil Security SC,18,7,5,6,24,32,26,"RSSSF (srilanka2013: Primeira fase, Grupo B)"
+2013,Primeira fase,Grupo B,6,Upcountry Lions (Nawalapitiya),Upcountry Lions SC,18,6,4,8,26,35,22,"RSSSF (srilanka2013: Primeira fase, Grupo B)"
+2013,Primeira fase,Grupo B,7,New Young's SC (Wennapuwa),New Young's FC,18,5,3,10,24,31,18,"RSSSF (srilanka2013: Primeira fase, Grupo B)"
+2013,Primeira fase,Grupo B,8,Kalutara Park SC,Kalutara Park SC,18,4,5,9,20,30,17,"RSSSF (srilanka2013: Primeira fase, Grupo B)"
+2013,Primeira fase,Grupo B,9,Pelicans SC (Kurunegala),Pelicans SC,18,4,5,9,22,34,17,"RSSSF (srilanka2013: Primeira fase, Grupo B)"
+2013,Primeira fase,Grupo B,10,SL Police SC,Sri Lanka Police SC,18,3,4,11,20,38,13,"RSSSF (srilanka2013: Primeira fase, Grupo B)"
+2014/15,Liga,,1,Solid SC (Anuradhapura),Solid SC,20,15,3,2,44,14,48,RSSSF (srilanka2014: Table)
+2014/15,Liga,,2,Colombo FC,Colombo FC,19,13,3,3,45,24,42,RSSSF (srilanka2014: Table)
+2014/15,Liga,,3,Negombo Youth SC,Negombo Youth SC,20,12,5,3,33,16,41,RSSSF (srilanka2014: Table)
+2014/15,Liga,,4,SL Navy SC,Navy Sea Hawks FC,20,12,4,4,30,15,40,RSSSF (srilanka2014: Table)
+2014/15,Liga,,5,SL Army SC,Defenders FC,19,12,3,4,72,16,39,RSSSF (srilanka2014: Table)
+2014/15,Liga,,6,Blue Star SC (Kalutara),Blue Star SC,20,8,8,4,25,23,32,RSSSF (srilanka2014: Table)
+2014/15,Liga,,7,Upcountry Lions (Nawalapitiya),Upcountry Lions SC,18,9,3,6,25,17,30,RSSSF (srilanka2014: Table)
+2014/15,Liga,,8,SL Air Force SC,Blue Eagles SC (Colombo),19,7,8,4,21,16,29,RSSSF (srilanka2014: Table)
+2014/15,Liga,,9,Super Sun SC (Beruwela),Super Sun SC,18,7,7,4,30,23,28,RSSSF (srilanka2014: Table)
+2014/15,Liga,,10,Renown SC,Renown SC (Colombo),20,7,6,7,34,37,27,RSSSF (srilanka2014: Table)
+2014/15,Liga,,11,New Young's SC (Wennapuwa),New Young's FC,19,8,1,10,26,32,25,RSSSF (srilanka2014: Table)
+2014/15,Liga,,12,Nandimithra SC,Civil Security SC,20,7,3,10,30,38,24,RSSSF (srilanka2014: Table)
+2014/15,Liga,,13,Java Lane SC (Slave Island),Java Lane SC,20,6,5,9,22,29,23,RSSSF (srilanka2014: Table)
+2014/15,Liga,,14,Pelicans SC (Kurunegala),Pelicans SC,19,5,7,7,22,39,22,RSSSF (srilanka2014: Table)
+2014/15,Liga,,15,Crystal Palace SC (Gampola),Crystal Palace SC (Gampola),20,5,5,10,33,46,20,RSSSF (srilanka2014: Table)
+2014/15,Liga,,16,Don Bosco SC (Negombo),Don Bosco SC (Negombo),20,5,5,10,21,39,20,RSSSF (srilanka2014: Table)
+2014/15,Liga,,17,Saunders SC (Pettah),Saunders SC,18,4,5,9,15,25,17,RSSSF (srilanka2014: Table)
+2014/15,Liga,,18,Matara City SC,Matara City SC,20,3,7,10,16,33,16,RSSSF (srilanka2014: Table)
+2014/15,Liga,,19,SL Police SC,Sri Lanka Police SC,20,2,7,11,22,35,13,RSSSF (srilanka2014: Table)
+2014/15,Liga,,20,Thihariya Youth SC,Thihariya Youth SC,20,3,2,15,16,48,11,RSSSF (srilanka2014: Table)
+2014/15,Liga,,21,Kalutara Park SC,Kalutara Park SC,17,1,7,9,12,29,10,RSSSF (srilanka2014: Table)
+2015,Primeira fase,Grupo A,1,SL Army SC,Defenders FC,10,8,1,1,26,5,25,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo A,2,SL Air Force SC,Blue Eagles SC (Colombo),10,6,3,1,14,7,21,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo A,3,Crystal Palace SC (Gampola),Crystal Palace SC (Gampola),10,5,4,1,26,14,19,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo A,4,Renown SC,Renown SC (Colombo),10,5,3,2,17,12,18,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo A,5,Solid SC (Anuradhapura),Solid SC,10,4,3,3,21,15,15,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo A,6,Saunders SC (Pettah),Saunders SC,10,4,3,3,16,10,15,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo A,7,Nandimithra SC,Civil Security SC,10,4,1,5,8,16,13,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo A,8,SL Police SC,Sri Lanka Police SC,10,3,2,5,16,18,11,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo A,9,Upcountry Lions (Nawalapitiya),Upcountry Lions SC,10,1,4,5,6,12,7,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo A,10,Pelicans SC (Kurunegala),Pelicans SC,10,2,1,7,13,28,7,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo A,11,High Landers SC (Ratnapura),High Landers SC,10,0,1,9,3,29,1,"RSSSF (srilanka2016: Primeira fase, Grupo A)"
+2015,Primeira fase,Grupo B,1,Colombo FC,Colombo FC,9,7,2,0,27,5,23,"RSSSF (srilanka2016: Primeira fase, Grupo B)"
+2015,Primeira fase,Grupo B,2,Blue Star SC (Kalutara),Blue Star SC,9,5,2,2,18,3,17,"RSSSF (srilanka2016: Primeira fase, Grupo B)"
+2015,Primeira fase,Grupo B,3,Java Lane SC (Slave Island),Java Lane SC,9,5,2,2,10,6,17,"RSSSF (srilanka2016: Primeira fase, Grupo B)"
+2015,Primeira fase,Grupo B,4,SL Navy SC,Navy Sea Hawks FC,9,5,1,3,15,10,16,"RSSSF (srilanka2016: Primeira fase, Grupo B)"
+2015,Primeira fase,Grupo B,5,New Young's SC (Wennapuwa),New Young's FC,9,4,3,2,13,11,15,"RSSSF (srilanka2016: Primeira fase, Grupo B)"
+2015,Primeira fase,Grupo B,6,Negombo Youth SC,Negombo Youth SC,9,4,1,4,16,20,13,"RSSSF (srilanka2016: Primeira fase, Grupo B)"
+2015,Primeira fase,Grupo B,7,Super Sun SC (Beruwela),Super Sun SC,9,3,2,4,13,12,11,"RSSSF (srilanka2016: Primeira fase, Grupo B)"
+2015,Primeira fase,Grupo B,8,Matara City SC,Matara City SC,9,3,0,6,11,17,9,"RSSSF (srilanka2016: Primeira fase, Grupo B)"
+2015,Primeira fase,Grupo B,9,Thihariya Youth SC,Thihariya Youth SC,9,1,2,6,7,22,5,"RSSSF (srilanka2016: Primeira fase, Grupo B)"
+2015,Primeira fase,Grupo B,10,Kalutara Park SC,Kalutara Park SC,9,0,1,8,2,26,1,"RSSSF (srilanka2016: Primeira fase, Grupo B)"
+2015,Super 8,,1,Colombo FC,Colombo FC,7,4,2,1,17,7,17,RSSSF (srilanka2016: Super 8)
+2015,Super 8,,2,Renown SC,Renown SC (Colombo),7,5,2,0,17,8,17,RSSSF (srilanka2016: Super 8)
+2015,Super 8,,3,SL Army SC,Defenders FC,7,3,3,1,15,10,15,RSSSF (srilanka2016: Super 8)
+2015,Super 8,,4,SL Air Force SC,Blue Eagles SC (Colombo),7,2,2,3,8,10,10,RSSSF (srilanka2016: Super 8)
+2015,Super 8,,5,Crystal Palace SC (Gampola),Crystal Palace SC (Gampola),7,2,3,2,12,15,10,RSSSF (srilanka2016: Super 8)
+2015,Super 8,,6,SL Navy SC,Navy Sea Hawks FC,7,2,3,2,14,16,9,RSSSF (srilanka2016: Super 8)
+2015,Super 8,,7,Blue Star SC (Kalutara),Blue Star SC,7,0,4,3,7,11,6,RSSSF (srilanka2016: Super 8)
+2015,Super 8,,8,Java Lane SC (Slave Island),Java Lane SC,7,0,1,6,4,17,2,RSSSF (srilanka2016: Super 8)
+2016/17,Primeira fase,Grupo A,1,SL Army SC,Defenders FC,8,7,1,0,24,4,22,"RSSSF (srilanka2017: Primeira fase, Grupo A)"
+2016/17,Primeira fase,Grupo A,2,Solid SC (Anuradhapura),Solid SC,8,4,3,1,17,6,15,"RSSSF (srilanka2017: Primeira fase, Grupo A)"
+2016/17,Primeira fase,Grupo A,3,Colombo FC,Colombo FC,8,5,0,3,17,9,15,"RSSSF (srilanka2017: Primeira fase, Grupo A)"
+2016/17,Primeira fase,Grupo A,4,Blue Star SC (Kalutara),Blue Star SC,8,4,1,3,11,13,13,"RSSSF (srilanka2017: Primeira fase, Grupo A)"
+2016/17,Primeira fase,Grupo A,5,Negombo Youth SC,Negombo Youth SC,8,4,0,4,26,13,12,"RSSSF (srilanka2017: Primeira fase, Grupo A)"
+2016/17,Primeira fase,Grupo A,6,Crystal Palace SC (Gampola),Crystal Palace SC (Gampola),8,3,1,4,17,19,10,"RSSSF (srilanka2017: Primeira fase, Grupo A)"
+2016/17,Primeira fase,Grupo A,7,Upcountry Lions (Nawalapitiya),Upcountry Lions SC,8,2,3,3,8,16,9,"RSSSF (srilanka2017: Primeira fase, Grupo A)"
+2016/17,Primeira fase,Grupo A,8,Matara City SC,Matara City SC,8,2,1,5,8,17,7,"RSSSF (srilanka2017: Primeira fase, Grupo A)"
+2016/17,Primeira fase,Grupo A,9,Civil Security SC,Civil Security SC,8,0,0,8,2,33,0,"RSSSF (srilanka2017: Primeira fase, Grupo A)"
+2016/17,Primeira fase,Grupo B,1,Renown SC,Renown SC (Colombo),8,7,0,1,26,7,21,"RSSSF (srilanka2017: Primeira fase, Grupo B)"
+2016/17,Primeira fase,Grupo B,2,New Young's SC (Wennapuwa),New Young's FC,8,5,1,2,15,11,16,"RSSSF (srilanka2017: Primeira fase, Grupo B)"
+2016/17,Primeira fase,Grupo B,3,SL Navy SC,Navy Sea Hawks FC,8,4,2,2,12,10,14,"RSSSF (srilanka2017: Primeira fase, Grupo B)"
+2016/17,Primeira fase,Grupo B,4,SL Air Force SC,Blue Eagles SC (Colombo),8,4,1,3,12,7,13,"RSSSF (srilanka2017: Primeira fase, Grupo B)"
+2016/17,Primeira fase,Grupo B,5,Super Sun SC (Beruwela),Super Sun SC,8,4,0,4,12,11,12,"RSSSF (srilanka2017: Primeira fase, Grupo B)"
+2016/17,Primeira fase,Grupo B,6,Saunders SC (Pettah),Saunders SC,8,3,1,4,12,12,10,"RSSSF (srilanka2017: Primeira fase, Grupo B)"
+2016/17,Primeira fase,Grupo B,7,SL Police SC,Sri Lanka Police SC,8,2,2,4,10,17,8,"RSSSF (srilanka2017: Primeira fase, Grupo B)"
+2016/17,Primeira fase,Grupo B,8,Java Lane SC (Slave Island),Java Lane SC,8,1,3,4,10,13,6,"RSSSF (srilanka2017: Primeira fase, Grupo B)"
+2016/17,Primeira fase,Grupo B,9,Thihariya Youth SC,Thihariya Youth SC,8,0,2,6,4,25,2,"RSSSF (srilanka2017: Primeira fase, Grupo B)"
+2016/17,Super 8,,1,Colombo FC,Colombo FC,7,5,1,1,13,5,16,RSSSF (srilanka2017: Super 8)
+2016/17,Super 8,,2,Renown SC,Renown SC (Colombo),7,5,0,2,14,7,15,RSSSF (srilanka2017: Super 8)
+2016/17,Super 8,,3,Blue Star SC (Kalutara),Blue Star SC,7,4,2,1,11,9,14,RSSSF (srilanka2017: Super 8)
+2016/17,Super 8,,4,SL Army SC,Defenders FC,7,4,1,2,25,12,13,RSSSF (srilanka2017: Super 8)
+2016/17,Super 8,,5,New Young's SC (Wennapuwa),New Young's FC,7,2,2,3,7,10,8,RSSSF (srilanka2017: Super 8)
+2016/17,Super 8,,6,SL Air Force SC,Blue Eagles SC (Colombo),7,1,2,4,6,8,5,RSSSF (srilanka2017: Super 8)
+2016/17,Super 8,,7,SL Navy SC,Navy Sea Hawks FC,7,1,1,5,8,19,4,RSSSF (srilanka2017: Super 8)
+2016/17,Super 8,,8,Solid SC (Anuradhapura),Solid SC,7,1,1,5,6,20,4,RSSSF (srilanka2017: Super 8)
+2017/18,Liga,,1,Colombo FC,Colombo FC,17,12,4,1,46,11,40,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,2,Renown SC,Renown SC (Colombo),17,12,4,1,44,18,40,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,3,New Young's SC (Wennapuwa),New Young's FC,17,9,5,3,33,15,32,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,4,Super Sun SC (Beruwela),Super Sun SC,17,9,4,4,27,17,31,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,5,Pelicans SC (Kurunegala),Pelicans SC,17,8,5,4,24,16,29,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,6,SL Air Force SC,Blue Eagles SC (Colombo),17,7,7,3,24,14,28,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,7,Matara City SC,Matara City SC,17,7,6,4,28,17,27,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,8,Solid SC (Anuradhapura),Solid SC,17,6,5,6,26,28,23,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,9,SL Army SC,Defenders FC,17,6,4,7,26,17,22,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,10,Saunders SC (Pettah),Saunders SC,17,5,7,5,21,23,22,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,11,SL Navy SC,Navy Sea Hawks FC,17,6,2,9,23,26,20,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,12,Upcountry Lions (Nawalapitiya),Upcountry Lions SC,17,6,2,9,36,51,20,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,13,Blue Star SC (Kalutara),Blue Star SC,17,4,6,7,18,27,18,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,14,Java Lane SC (Slave Island),Java Lane SC,17,4,5,8,19,30,17,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,15,Negombo Youth SC,Negombo Youth SC,17,5,2,10,24,41,17,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,16,Crystal Palace SC (Gampola),Crystal Palace SC (Gampola),17,4,4,9,23,39,16,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,17,SL Police SC,Sri Lanka Police SC,17,4,1,12,18,41,13,RSSSF (srilanka2018: Final Table)
+2017/18,Liga,,18,Moragasmulla SC (Rajagiriya),Moragasmulla SC,17,1,3,13,19,48,6,RSSSF (srilanka2018: Final Table)
+2018/19,Liga,,1,Defenders FC,Defenders FC,16,10,4,2,35,25,34,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,2,Colombo FC,Colombo FC,16,9,5,2,40,20,32,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,3,Blue Star SC (Kalutara),Blue Star SC,16,10,2,4,23,16,32,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,4,Navy Sea Hawks SC,Navy Sea Hawks FC,16,9,3,4,30,19,30,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,5,Renown SC,Renown SC (Colombo),16,8,3,5,29,20,27,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,6,Ratnam SC (Kotahena),Ratnam SC,16,8,3,5,23,19,27,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,7,Upcountry Lions (Nawalapitiya),Upcountry Lions SC,16,8,0,8,30,22,24,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,8,Red Stars SC (Ratmalana),Red Star FC (Ratmalana),16,6,5,5,31,21,23,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,9,Matara City SC,Matara City SC,16,6,5,5,25,24,23,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,10,SL Air Force SC,Blue Eagles SC (Colombo),16,6,5,5,18,20,23,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,11,Solid SC (Anuradhapura),Solid SC,16,5,3,8,36,34,18,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,12,New Young's SC (Wennapuwa),New Young's FC,16,5,2,9,22,25,17,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,13,Java Lane SC (Slave Island),Java Lane SC,16,4,5,7,24,32,17,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,14,Pelicans SC (Kurunegala),Pelicans SC,16,4,5,7,19,30,17,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,15,Saunders SC (Pettah),Saunders SC,16,4,2,10,22,35,14,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,16,Crystal Palace SC (Gampola),Crystal Palace SC (Gampola),16,3,4,9,14,31,13,RSSSF (srilanka2019: Final Table)
+2018/19,Liga,,17,Negombo Youth SC,Negombo Youth SC,16,1,4,11,18,46,7,RSSSF (srilanka2019: Final Table)
+2021,Liga,,1,Blue Star SC (Kalutara),Blue Star SC,9,7,1,1,21,9,22,RSSSF (srilanka2022: Final Table)
+2021,Liga,,2,Sea Hawks FC,Navy Sea Hawks FC,9,6,1,2,16,11,19,RSSSF (srilanka2022: Final Table)
+2021,Liga,,3,Colombo FC,Colombo FC,9,6,1,2,22,11,19,RSSSF (srilanka2022: Final Table)
+2021,Liga,,4,Renown SC,Renown SC (Colombo),9,5,2,2,10,7,17,RSSSF (srilanka2022: Final Table)
+2021,Liga,,5,Upcountry Lions (Nawalapitiya),Upcountry Lions SC,9,5,1,3,17,8,16,RSSSF (srilanka2022: Final Table)
+2021,Liga,,6,Red Star FC (Ratmalana),Red Star FC (Ratmalana),9,2,4,3,18,16,10,RSSSF (srilanka2022: Final Table)
+2021,Liga,,7,Defenders FC,Defenders FC,9,2,4,3,12,12,10,RSSSF (srilanka2022: Final Table)
+2021,Liga,,8,New Young's FC (Wennapuwa),New Young's FC,9,2,1,6,13,31,7,RSSSF (srilanka2022: Final Table)
+2021,Liga,,9,Ratnam SC (Kotahena),Ratnam SC,9,0,3,6,5,16,3,RSSSF (srilanka2022: Final Table)
+2021,Liga,,10,Blue Eagles SC,Blue Eagles SC (Colombo),9,0,2,7,3,16,2,RSSSF (srilanka2022: Final Table)
